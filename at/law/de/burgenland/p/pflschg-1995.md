@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Pflichtschulgesetz 1995
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40020747","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
+<!-- {"label":"§ 1","id":"LBG40020144","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **Abschnitt I**
 **Allgemeine Bestimmungen**
@@ -39,7 +39,7 @@ language_status: "official"
 (7) Zum Zwecke der Besorgung von Aufgaben, die ihnen als gesetzliche Schulerhalter obliegen, können sich Gemeinden durch Vereinbarung zu einem Gemeindeverband (Schulgemeinde) zusammenschließen; aus den gleichen Gründen kann die Bildungsdirektion einen solchen Gemeindeverband durch Verordnung bilden. Hiefür gelten die Bestimmungen des Gemeindeverbandsgesetzes, LGBl. Nr. 20/1987, in der jeweils geltenden Fassung sinngemäß.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12005254","since":"1995-06-23"} -->
+<!-- {"label":"§ 3","id":"LBG40020146","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 3**
 **Allgemeine Zugänglichkeit der Pflichtschulen**
@@ -48,7 +48,7 @@ language_status: "official"
 - a) wenn der Schüler die schulrechtlichen Aufnahmsbedingungen nicht erfüllt;
 - b) wenn der Schüler dem für die Schule vorgesehenen Schulsprengel nicht angehört, soferne nicht die Voraussetzungen nach § 38 Abs. 8 letzter Satz vorliegen;
 - c) wenn für die Schule kein Schulsprengel vorgesehen ist, wegen Überfüllung der Schule.
-(3) Die Landesregierung hat vor der Festlegung der Geschlechtertrennung (Abs. 1) den Schulerhalter und die Schulbehörde erster Instanz (Kollegium) zu hören.
+(3) Über die Geschlechtertrennung nach Abs. 1 entscheidet die Bildungsdirektion. Sie hat vor Festlegung der Geschlechtertrennung den Schulerhalter und das Schulforum bzw. den Schulgemeinschaftsausschuss zu hören.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40007430","since":"2006-09-01","amended_by":"LGBl. Nr. 65/2006"} -->
@@ -99,7 +99,7 @@ entgegenzunehmen und darüber zu verfügen. Im Rahmen dieser Teilrechtsfähigkei
 (Anm.: entfallen mit LGBl. Nr. 44/2018)
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40020193","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 7","id":"LBG40020149","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 7**
 **Führung ganztägiger Schulformen (Schulen mit Tagesbetreuung)**
@@ -221,7 +221,7 @@ zu führen.
 (4) Neue Mittelschulen können als ganztägige Neue Mittelschulen geführt werden.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"LBG40016237","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 17b","id":"LBG40020156","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 17b**
 **Organisationsformen**
@@ -235,7 +235,7 @@ zu führen.
 - 3. eine Neue Mittelschule mit kroatischer und deutscher Unterrichtssprache (zweisprachige Neue Mittelschule) in Großwarasdorf,
 - 4. Klassen mit kroatischer und deutscher Unterrichtssprache (zweisprachige Klassen) an der Neuen Mittelschule Sankt Michael im Burgenland.
 Die in Z 3 genannte Neue Mittelschule und die in Z 4 genannten Klassen der Neuen Mittelschule dürfen nur geführt werden, wenn die Voraussetzungen der äußeren Organisation (insbesondere der Schülerzahlen) im Wesentlichen jenen des bis zum Schuljahr 1993/94 geführten zweisprachigen Schulversuchs entsprechen.
-(4) Über die Organisationsform gemäß Abs. 1 Z 1 und 2 sowie Abs. 2 und 3 entscheidet die Landesregierung nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates (Kollegium) sowie des beim Bundeskanzleramt eingerichteten Volksgruppenbeirats für die kroatische bzw. ungarische Volksgruppe.
+(4) Über die Organisationsform gemäß Abs. 1 Z 1 und 2 sowie Abs. 2 und 3 entscheidet die Bildungsdirektion nach Anhörung des Schulforums und des Schulerhalters sowie des beim Bundeskanzleramt eingerichteten Volksgruppenbeirats für die kroatische bzw. ungarische Volksgruppe.
 
 ## § 17c
 <!-- {"label":"§ 17c","id":"LBG40020157","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
@@ -357,14 +357,14 @@ Die Zahl der Schülerinnen und Schüler in einer Klasse einer Polytechnischen Sc
 (2) Die Bestimmungen des § 10 Abs. 4 sind anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG12005266","since":"1995-06-23"} -->
+<!-- {"label":"§ 27","id":"LBG40020164","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 27**
 **Organisationsformen**
 (1) Die Berufsschulen sind als Berufsschulen für einen oder mehrere Lehrberufe zu führen.
-(2) Die Berufsschulen sind - bei gleichem Unterrichtsausmaß – als lehrgangsmäßige Berufsschulen mit einem in jeder Schulstufe mindestens acht - in Schulstufen, die einem halben Jahr des Lehrverhältnisses entsprechen, mindestens vier - Wochen dauernden Unterricht zu führen; die dem halben Jahr des Lehrverhältnisses entsprechende Unterrichtszeit kann auch auf die vorhergehenden Schulstufen aufgeteilt werden.
+(2) Die Berufsschulen sind - bei gleichem Unterrichtsausmaß - als lehrgangsmäßige Berufsschulen mit einem in jeder Schulstufe mindestens acht - in Schulstufen, die einem halben Jahr des Lehrverhältnisses entsprechen, mindestens vier - Wochen dauernden Unterricht zu führen; die dem halben Jahr des Lehrverhältnisses entsprechende Unterrichtszeit kann auch auf die vorhergehenden Schulstufen aufgeteilt werden.
 (3) Eine Unterbrechung des Lehrganges aus Anlaß von Ferien ist zulässig. Durch Verlängerung des Lehrganges ist die volle Gesamtdauer des lehrplanmäßig vorgesehenen Unterrichts anzustreben; keinesfalls darf die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für die jeweilige Schulstufe um mehr als ein Zehntel unterschritten werden.
-(4) Über die Organisationsform gemäß Abs. 1 und 2 entscheidet die Landesregierung nach Anhörung des Schulerhalters und des Landesschulrates (Kollegium).
+(4) Über die Organisationsform gemäß Abs. 1 und 2 entscheidet die Bildungsdirektion nach Anhörung des Schulerhalters.
 
 ## § 28
 <!-- {"label":"§ 28","id":"LBG40020165","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
@@ -390,7 +390,7 @@ Die Schulleiterin oder der Schulleiter einer Berufsschule hat unter Bedachtnahme
 Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefasst werden. § 8a Abs. 2 Schulorganisationsgesetz, BGBl. Nr. 242/1962, ist anzuwenden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG12005268","since":"1995-06-23"} -->
+<!-- {"label":"§ 30","id":"LBG40020167","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **Abschnitt III**
 **Errichtung, Erhaltung, Auflassung und Sprengel der öffentlichen Pflichtschulen; öffentliche Schülerheime**
@@ -398,14 +398,14 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 **Errichtung**
 (1) Im Sinne dieses Gesetzes ist unter Errichtung einer Schule ihre Gründung und die Festsetzung ihrer örtlichen Lage zu verstehen.
 (2) Bei der Errichtung öffentlicher Pflichtschulen ist auch auf den Bestand gleichartiger Privatschulen mit Öffentlichkeitsrecht Bedacht zu nehmen.
-(3) Wenn für die Errichtung einer öffentlichen Pflichtschule zwei oder mehrere Gemeinden in Betracht kommen und diese sich über die örtliche Lage der Schule nicht einigen können, so hat nach den örtlichen Erfordernissen die Landesregierung zu entscheiden, welche Gemeinde die öffentliche Pflichtschule zu errichten hat.
+(3) Wenn für die Errichtung einer öffentlichen Pflichtschule zwei oder mehrere Gemeinden in Betracht kommen und diese sich über die örtliche Lage der Schule nicht einigen können, so hat nach den örtlichen Erfordernissen die Bildungsdirektion zu entscheiden, welche Gemeinde die öffentliche Pflichtschule zu errichten hat.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40014518","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 31","id":"LBG40020168","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 31**
 **Errichtungsbewilligung**
-(1) Die Errichtung, Erweiterung oder bauliche Umgestaltung einer öffentlichen Pflichtschule, die Verwendung von Gebäuden, einzelner Räume, Liegenschaften oder Liegenschaftsteile für schulische Zwecke sowie die Bestimmung einer öffentlichen Schule als ganztägige Schulform bedarf der Bewilligung der Landesregierung nach Anhörung des Landesschulrates (Kollegium). Im Verfahren zur Bestimmung einer öffentlichen Schule als ganztägige Schulform ist überdies das Schulforum (der Schulgemeinschaftsausschuss) zu hören.
+(1) Die Errichtung, Erweiterung oder bauliche Umgestaltung einer öffentlichen Pflichtschule, die Verwendung von Gebäuden, einzelner Räume, Liegenschaften oder Liegenschaftsteile für schulische Zwecke sowie die Bestimmung einer öffentlichen Schule als ganztägige Schulform bedarf der Bewilligung der Bildungsdirektion. Im Verfahren zur Bestimmung einer öffentlichen Schule als ganztägige Schulform ist überdies das Schulforum (der Schulgemeinschaftsausschuss) zu hören.
 (2) Bei der Errichtung, Erweiterung oder baulichen Umgestaltung einer allgemeinbildenden öffentlichen Pflichtschule ist die Bewilligung nach Anhörung der dem Pflichtsprengel angehörigen Gemeinden zu erteilen, wenn die beabsichtigten baulichen Maßnahmen den Vorschriften über die Schulerhaltung entsprechen und auf die finanzielle Leistungsfähigkeit der Gemeinden des Pflichtsprengels Bedacht nehmen.
 
 ## § 32
@@ -516,6 +516,18 @@ würde.
 - 3. an welcher Schule die Clusterleitung eingerichtet wird und
 - 4. zu welchem Zeitpunkt die Errichtung des Schulclusters wirksam wird.
 
+## § 38b
+<!-- {"label":"§ 38b","id":"LBG40020187","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
+
+**§ 38b**
+**Schulcluster mit Bundes- und Pflichtschulen**
+(1) Öffentliche allgemeinbildende Pflichtschulen und berufsbildende Pflichtschulen, ausgenommen öffentliche Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes und die im Art. V Z 1 der 5. Schulorganisationsgesetz-Novelle, BGBl. Nr. 323/1975, genannten öffentlichen Schulen, können auch im organisatorischen Verbund mit anderen öffentlichen Schulen, die in die Zuständigkeit des Bundes fallen, als Schulcluster mit Bundes- und Pflichtschulen geführt werden, mit der Maßgabe, dass
+- 1. die Schulerhalter zustimmen,
+- 2. für jeden solchen Schulcluster eine Leiterin oder ein Leiter des Schulclusters zu bestellen ist,
+- 3. die Leiterin oder der Leiter des Schulclusters einen Organisationsplan festzulegen hat und
+- 4. die von der Bildungsdirektion für die Besorgung der Verwaltungs- und Managementaufgaben im Schulcluster zuzuteilenden Personalressourcen (Verwaltungsplanstellen und Lehrerwochenstunden) sich für die an einem solchen Schulcluster beteiligten allgemeinbildenden und berufsbildenden Pflichtschulen, ausgenommen öffentliche Praxisschulen und die im Art. V Z 1 der 5. Schulorganisationsgesetz-Novelle, BGBl. Nr. 323/1975, genannten öffentlichen Schulen, nach den Bestimmungen des Pflichtschulerhaltungs-Grundsatzgesetzes, und für die übrigen beteiligten Schulen nach den Bestimmungen des Schulorganisationsgesetzes richten.
+(2) Die Bildung solcher Schulcluster erfolgt nach den Bestimmungen des Schulorganisationsgesetzes.
+
 ## § 39
 <!-- {"label":"§ 39","id":"LBG40020762","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
@@ -526,7 +538,7 @@ würde.
 (3) Die Schulen, insbesondere die Volksschulen, Neuen Mittelschulen und Sonderschulen, die Polytechnischen Schulen sowie die Berufsschulen, haben nach Tunlichkeit mit einem Turn- und Spielplatz und - vor allem die Neuen Mittelschulen - mit einem Turnsaal, ferner nach Bedarf mit einer Schulküche, einer Schulwerkstätte und einem Schulgarten, die Polytechnischen Schulen sowie die Berufsschulen mit den für die praktischen Unterrichtsgegenstände erforderlichen Lehrwerkstätten und Unterrichtsräumen ausgestattet zu sein. Die Bildungsdirektion hat nähere Vorschriften über den Bau und die Einrichtung der öffentlichen Pflichtschulen durch Verordnung zu regeln; diese Vorschriften haben Bestimmungen über Lage, Ausmaß und Anlage der Gebäude und sonstigen Schulliegenschaften sowie über Art, Größe, Belichtung, Beleuchtung, Belüftung, Beheizung und Einrichtung der Räume sowie über die Wasserversorgung und behindertengerechte Gestaltung zu enthalten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40020196","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 40","id":"LBG40020172","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 40**
 **Bauplatz-, Bauplan- und Verwendungsbewilligung; Widmung, widmungsgemäße Verwendung und Entwidmung**
@@ -624,7 +636,7 @@ dies gilt auch für Schüler, deren Hauptwohnsitz in einem anderen Bundesland li
 Wenn ein gesetzlicher Schulerhalter oder eine zur Leistung von Schulerhaltungsbeiträgen verpflichtete Gebietskörperschaft den gesetzlichen Verpflichtungen nicht nachkommt, ist nach den Bestimmungen der Gemeindeordnung sowie des Eisenstädter und Ruster Stadtrechtes vorzugehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40020197","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 47","id":"LBG40020175","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 47**
 **Auflassung**
@@ -737,11 +749,11 @@ anzuordnen.
 (2) Auf Schullandwochen, Schulschikursen und ähnlichen Veranstaltungen, bei denen die Schüler außerhalb ihres gewöhnlichen Aufenthaltes untergebracht werden, finden die Bestimmungen des Abschnittes IV keine Anwendung.
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG12005282","since":"1995-06-23"} -->
+<!-- {"label":"§ 55","id":"LBG40020182","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 55**
 **Schulversuche**
-Die Landesregierung kann zur Erprobung von Schulzeitregelungen Schulversuche durchführen, bei denen von den Bestimmungen der Unterabschnitte A und B über die Unterrichtszeit abgewichen wird. Die Anzahl der Klassen, an denen solche Schulversuche durchgeführt werden, darf 5 v.H. der Anzahl der in der jeweiligen Schulart bestehenden Klassen nicht übersteigen. Derartige Schulversuche dürfen nur soweit durchgeführt werden, als dadurch in die Vollziehung des Bundes fallende Angelegenheiten nicht berührt werden.
+Die Bildungsdirektion kann zur Erprobung von Schulzeitregelungen Schulversuche durchführen, bei denen von den Bestimmungen der Unterabschnitte A und B über die Unterrichtszeit abgewichen wird. Die Anzahl der Klassen, an denen solche Schulversuche durchgeführt werden, darf 5 v.H. der Anzahl der in der jeweiligen Schulart bestehenden Klassen nicht übersteigen. Derartige Schulversuche dürfen nur soweit durchgeführt werden, als dadurch in die Vollziehung des Bundes fallende Angelegenheiten nicht berührt werden.
 
 ## § 56
 <!-- {"label":"§ 56","id":"LBG40020183","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->

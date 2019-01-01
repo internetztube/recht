@@ -13,45 +13,28 @@ language_status: "official"
 # Burgenländisches Landeslehrerinnen und -lehrer Diensthoheitsgesetz 1995
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40016246","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 1","id":"LBG40020202","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 1**
 **Allgemeines**
-(1) Die Ausübung der Diensthoheit des Landes über die in einem öffentlich-rechtlichen Dienstverhältnis zum Land stehenden Lehrer (Landeslehrer) für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen und Polytechnische Schulen sowie für Berufsschulen und über die Personen, die einen Anspruch auf Ruhe- und Versorgungsbezug aus einem solchen Dienstverhältnis eines Landeslehrers haben, obliegt den im folgenden genannten Dienstbehörden.
-(2) Hinsichtlich der dem Dienstgeber der Landesvertragslehrerinnen und Landesvertragslehrer zukommenden Zuständigkeiten gilt § 6 sinngemäß mit der Maßgabe, dass für die nach den für Landesvertragslehrerinnen und Landesvertragslehrer geltenden dienstrechtlichen Bestimmungen der Landesschulrat zuständig ist.
+(1) Die Ausübung der Diensthoheit über die in einem öffentlich-rechtlichen Dienstverhältnis zum Land stehenden Lehrerinnen oder Lehrer (Landeslehrerinnen oder -lehrer) für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen und Polytechnische Schulen sowie für Berufsschulen und über die Personen, die einen Anspruch auf Ruhe- und Versorgungsbezug aus einem solchen Dienstverhältnis einer Landeslehrerin oder eines Landeslehrers haben, sowie über Landesvertragslehrerinnen und Landesvertragslehrer obliegt den im folgenden genannten Dienstbehörden.
+(2) Bei der Besetzung der Schulcluster-Leitung von Schulclustern, an denen Bundes- und Pflichtschulen beteiligt sind, sind § 14a Abs. 11 Landesvertragslehrpersonengesetz 1966 - LVG, BGBl. Nr. 172/1966, in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017, iVm. § 26f Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017, § 2 Abs. 1 lit. e und f auf Landesvertragslehrpersonen sinngemäß anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40016247","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 2","id":"LBG40020205","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 2**
-**Landesregierung**
-(1) Der Landesregierung obliegt unbeschadet der ihr als oberstem Vollzugsorgan des Landes zustehenden Befugnisse
-- a) die Festsetzung des Dienstpostenplanes (Stellenplanes) gemäß Art. IV Abs. 2 Bundesverfassungsgesetz, BGBl. Nr. 215/1962;
-- b) (Anm.: entfallen mit LGBl. Nr. 35/2013)
-- c) die Entscheidung betreffend neuerliche Ausschreibung von Leiterinnen- und Leiterstellen gemäß § 26 Abs. 6 letzter Satz Landeslehrer-Dienstrechtsgesetz 1984;
-- d) die Bewilligung des Diensttausches zwischen Inhabern schulfester Stellen gemäß § 20 Landeslehrer-Dienstrechtsgesetz 1984;
-- e) die Ausübung des Gnadenrechtes gemäß § 105 Landeslehrer-Dienstrechtsgesetz 1984.
-(2) Die Schulbehörden des Bundes (§§ 3 und 6) haben bei den im Abs. 1 angeführten Aufgaben in nachstehender Weise mitzuwirken:
-- a) vor Festsetzung des Stellenplanes ist dem Landesschulrat Gelegenheit zur Stellungnahme zu geben;
-- b) vor Bewilligung des Diensttausches zwischen Inhaberinnen und Inhabern schulfester Stellen an Volks- und Hauptschulen, Neuen Mittelschulen, Sonderschulen, Polytechnischen Schulen sowie an Berufsschulen ist das Kollegium des Landesschulrates zu hören;
-- c) vor Ausübung des Gnadenrechtes hinsichtlich der Landeslehrerinnen und Landeslehrer für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen, Polytechnische Schulen sowie für Berufsschulen ist dem Landesschulrat Gelegenheit zur Stellungnahme zu geben.
+**Zuständigkeit der Landesregierung**
+Der Landesregierung obliegt unbeschadet der ihr als oberstem Vollzugsorgan des Landes zustehenden Befugnisse
+- a) die Festsetzung des Dienstpostenplanes (Stellenplanes) gemäß Art. VI Abs. 2 Bundesverfassungsgesetz, BGBl. Nr. 215/1962;
+- b) die Entsendung eines Mitglieds in die Begutachtungskommission für die Besetzung der an einer Pflichtschule errichteten Schulcluster-Leitung gemäß § 26f Abs. 2 Z 1 lit. b LDG 1984;
+- c) die Mitwirkung bei der Auswahl bezüglich der Schulcluster-Leitung gemäß § 26f Abs. 2 Z 3 LDG 1984.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40016248","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 3","id":"LBG40020206","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 3**
-**Kollegium des Landesschulrates**
-Dem Kollegium des Landesschulrates obliegt
-- a) die Erstattung von Vorschlägen zur Ernennung gemäß § 6 Landeslehrer-Dienstrechtsgesetz 1984 hinsichtlich der Landeslehrer für Berufsschulen;
-- b) (Anm: entfallen mit LGBl. Nr. 35/2013)
-- c) die Erstattung von Besetzungsvorschlägen für die Verleihung von Leiterinnen- und Leiterstellen gemäß § 26 Abs. 5 Landeslehrer-Dienstrechtsgesetz 1984 mit den damit verbundenen Ernennungen auf eine andere Planstelle gemäß § 8 Landeslehrer-Dienstrechtsgesetz 1984;
-- d) die Erstattung von Vorschlägen betreffend neuerliche Ausschreibung von Leiterinnen- und Leiterstellen an Berufsschulen gemäß § 26 Abs. 6 letzter Satz Landeslehrer-Dienstrechtsgesetz 1984;
-- e) die Stellungnahme zur Bewilligung des Diensttausches zwischen Inhabern schulfester Stellen an Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen sowie an Polytechnischen Schulen und an Berufsschulen gemäß § 20 Landeslehrer- Dienstrechtsgesetz 1984;
-- f) die Versetzung von Inhabern schulfester Stellen;
-- g) die Erstattung von Vorschlägen für die Betrauung mit der Leitung einer Berufsschule gemäß § 27 Abs. 2 Landeslehrer-Dienstrechtsgesetz 1984;
-- h) die Erstattung von Vorschlägen zur Bestellung eines Stellvertreters des Leiters einer Berufsschule gemäß § 52 Abs. 11 Landeslehrer-Dienstrechtsgesetz 1984, ausgenommen im Falle der Errichtung einer Berufsschule;
-- i) die Kündigung provisorischer Dienstverhältnisse gemäß § 9 Abs. 4 Z 4 Landeslehrer-Dienstrechtsgesetz 1984;
-- j) die Antragstellung betreffend Verleihung von Amtstiteln gemäß § 55 Landeslehrer-Dienstrechtsgesetz 1984, Berufstiteln und Ehrenzeichen für Landeslehrer für Berufsschulen.
+(Anm.: entfallen mit LGBl. Nr. 44/2018)
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40016249","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
@@ -66,27 +49,12 @@ Dem Kollegium des Landesschulrates obliegt
 (Anm.: entfallen mit LGBl. Nr. 32/2014)
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40016251","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 6","id":"LBG40020207","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 6**
-**Landesschulrat**
-Dem Landesschulrat obliegt die Durchführung der nicht in den §§ 2 und 3 angeführten Maßnahmen, insbesondere
-- a) die Versetzung eines Landeslehrers von einem Verwaltungsbezirk in den anderen (§ 19 Abs. 2 Landeslehrer-Dienstrechtsgesetz 1984);
-- b) die Betrauung mit der Leitung einer Schule gemäß § 27 Abs. 2 Landeslehrer-Dienstrechtsgesetz 1984;
-- c) die Verleihung von Amtstiteln gemäß § 55 Abs. 2 Landeslehrer-Dienstrechtsgesetz 1984 und die Antragstellung betreffend die Verleihung von Berufstiteln und Ehrenzeichen;
-- d) die Verhängung der vorläufigen Suspendierung gemäß § 80 Abs. 1 Landeslehrer-Dienstrechtsgesetz 1984;
-- e) die Erlassung einer Disziplinarverfügung gemäß § 100 Landeslehrer-Dienstrechtsgesetz 1984;
-- f) die Verleihung von Leiterinnen- und Leiterstellen gemäß § 26 Landeslehrer-Dienstrechtsgesetz 1984 mit den damit verbundenen Ernennungen auf eine andere Planstelle gemäß § 8 Landeslehrer-Dienstrechtsgesetz 1984. Der Landesschulrat kann eine Leiterinnen- und Leiterstelle nur an eine Bewerberin oder einen Bewerber verleihen, die oder der im Besetzungsvorschlag des Kollegiums des Landesschulrates aufscheint;
-- g) die vorübergehende Zuweisung von Landeslehrern gemäß § 21 Landeslehrer-Dienstrechtsgesetz 1984;
-- h) die Bewilligung des Diensttausches gemäß § 20 Landeslehrer-Dienstrechtsgesetz 1984;
-- i) die Stellungnahme in Angelegenheiten des Gnadenrechtes gemäß § 105 Landeslehrer-Dienstrechtsgesetz 1984;
-- j) die Erteilung von Dienstreiseaufträgen für Dienstreisen;
-- k) die Anordnung von Mehrdienstleistungen gemäß § 43 Abs. 3 Landeslehrer-Dienstrechtsgesetz 1984 und deren Überprüfung;
-- l) die Gewährung eines Sonderurlaubes bis zu drei Tagen gemäß § 57 Landeslehrer-Dienstrechtsgesetz 1984;
-- m) die Gewährung einer Pflegefreistellung gemäß § 59 Landeslehrer-Dienstrechtsgesetz 1984;
-- n) Ernennung gemäß § 6 Landeslehrer-Dienstrechtsgesetz 1984;
-- o) neuerliche Ausschreibung von Leiterinnen- und Leiterstellen gemäß § 26 Abs. 6 letzter Satz Landeslehrer-Dienstrechtsgesetz 1984;
-- q) Zuweisung von Landeslehrern an eine Schule gemäß § 19 Abs. 1 Landeslehrer-Dienstrechtsgesetz 1984.
+**Zuständigkeit der Bildungsdirektion**
+(1) Die Durchführung der nicht in § 2 angeführten Maßnahmen zur Ausübung der Diensthoheit obliegt der Bildungsdirektion.
+(2) Die Bildungsdirektion hat die Landesregierung regelmäßig über den Stellenplanvollzug zu unterrichten. Zeichnet sich die Gefahr der Überschreitung des vom Bund genehmigten Stellenplans ab, so hat die Bildungsdirektion die Landesregierung ohne Verzug davon in Kenntnis zu setzen.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"LBG40016245","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
@@ -100,36 +68,38 @@ Der Schulleiterin oder dem Schulleiter obliegt hinsichtlich der an der Schule al
 - d) die Führung der personenbezogenen Daten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40016252","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 7","id":"LBG40020208","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 7**
 **Sachlich in Betracht kommene Oberbehörde**
-In Angelegenheiten dieses Gesetzes ist gegenüber dem Landesschulrat die Landesregierung die sachlich in Betracht kommende Oberbehörde.
+In Angelegenheiten dieses Gesetzes ist gegenüber der Bildungsdirektion die Landesregierung die sachlich in Betracht kommende Oberbehörde.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40016253","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 8","id":"LBG40020209","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 8**
 **Leistungsfeststellungskommission für Landeslehrer für allgemeinbildende Pflichtschulen**
-(1) Zur Vornahme der Leistungsfeststellung gemäß §§ 61 ff Landeslehrer-Dienstrechtsgesetz 1984 der Landeslehrer für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen sowie für Polytechnische Schulen ist beim Landesschulrat eine Leistungsfeststellungskommission einzurichten.
+(1) Zur Vornahme der Leistungsfeststellung gemäß §§ 61 ff Landeslehrer-Dienstrechtsgesetz 1984 der Landeslehrer für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen sowie für Polytechnische Schulen ist bei der Bildungsdirektion eine Leistungsfeststellungskommission einzurichten.
 (2) Der Leistungsfeststellungskommission gehören an:
-- a) die Amtsdirektorin oder der Amtsdirektor des Landesschulrates oder ihre bzw. seine Vertretung im Amte als Vorsitzende oder Vorsitzender;
-- b) die örtlich zuständige Pflichtschulinspektorin oder der örtlich zuständige Pflichtschulinspektor für allgemein bildende Pflichtschulen;
-- c) vier Vertreter der Landeslehrer für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen sowie für Polytechnische Schulen.
-(3) (Anm.: entfallen mit laut LGBl. Nr. 32/2014)
+- a) eine rechtskundige Bedienstete/ein rechtskundiger Bediensteter der Bildungsdirektion als Vorsitzende/Vorsitzender,
+- b) eine Bedienstete/ein Bediensteter der Schulaufsicht für allgemein bildende Pflichtschulen der Bildungsdirektion,
+- c) vier Vertreterinnen/Vertreter der Lehrpersonen für allgemein bildende Pflichtschulen.
+Bei Stimmengleichheit entscheidet die/der Vorsitzende.
+(3) (Anm.: entfallen mit LGBl. Nr. 32/2014)
 (4) Bei der Leistungsfeststellung eines Landeslehrers, der in einer Schulklasse mit kroatischer Unterrichtssprache wirkt, ist der Leistungsfeststellungskommission der Schulinspektor für das kroatische Schulwesen als stimmberechtigtes Mitglied beizuziehen.
-(5) Bei der Leistungsfeststellung eines Landeslehrers, der in einer Schulklasse mit ungarischer Unterrichtssprache wirkt, ist der Leistungsfeststellungskommission ein vom Landesschulrat bestellter Vertreter aus dem Kreise jener Landeslehrer, die in Klassen mit ungarischer Unterrichtssprache unterrichten, als stimmberechtigtes Mitglied beizuziehen.
+(5) Bei der Leistungsfeststellung eines Landeslehrers, der in einer Schulklasse mit ungarischer Unterrichtssprache wirkt, ist der Leistungsfeststellungskommission ein von der Bildungsdirektion Landesschulrat bestellter Vertreter aus dem Kreise jener Landeslehrer, die in Klassen mit ungarischer Unterrichtssprache unterrichten, als stimmberechtigtes Mitglied beizuziehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12005323","since":"1995-10-11"} -->
+<!-- {"label":"§ 9","id":"LBG40020210","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 9**
 **Leistungsfeststellungskommission für Landeslehrer für Berufsschulen**
-(1) Zur Vornahme der Leistungsfeststellung gemäß §§ 61 ff Landeslehrer-Dienstrechtsgesetz 1984 der Landeslehrer für Berufsschulen ist beim Landesschulrat eine Leistungsfeststellungskommission einzurichten.
+(1) Zur Vornahme der Leistungsfeststellung gemäß §§ 61 ff Landeslehrer-Dienstrechtsgesetz 1984 der Landeslehrer für Berufsschulen ist bei der Bildungsdirektion eine Leistungsfeststellungskommission einzurichten.
 (2) Der Leistungsfeststellungskommission gehören an:
-- a) der Amtsdirektor des Landesschulrates oder sein Vertreter im Amte als Vorsitzender;
-- b) der Landesschulinspektor für Berufsschulen;
-- c) vier Vertreter der Landeslehrer für Berufsschulen.
+- a) eine rechtskundige Bedienstete/ein rechtskundiger Bediensteter der Bildungsdirektion als Vorsitzende/Vorsitzender,
+- b) eine Bedienstete/ein Bediensteter der Schulaufsicht für berufsbildende Pflichtschulen bei der Bildungsdirektion,
+- c) vier Vertreterinnen/Vertreter der Lehrpersonen für berufsbildende Pflichtschulen.
+Bei Stimmengleichheit entscheidet die/der Vorsitzende.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40015683","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
@@ -144,21 +114,20 @@ In Angelegenheiten dieses Gesetzes ist gegenüber dem Landesschulrat die Landesr
 (Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40016254","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 12","id":"LBG40020211","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 12**
 **Disziplinarkommission für Landeslehrer für allgemeinbildende Pflichtschulen**
-(1) Zur Ahndung von Dienstpflichtverletzungen gemäß § 69 Landeslehrer-Dienstrechtsgesetz 1984 der Landeslehrer für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen sowie für Polytechnische Schulen - mit Ausnahme der Verhängung der vorläufigen Suspendierung gemäß § 80 Abs. 1 Landeslehrer- Dienstrechtsgesetz 1984 und der Erlassung einer Disziplinarverfügung gemäß § 100 Landeslehrer-Dienstrechtsgesetz 1984
-- ist beim Landesschulrat eine Disziplinarkommission einzurichten.
+(1) Zur Ahndung von Dienstpflichtverletzungen gemäß § 69 Landeslehrer-Dienstrechtsgesetz 1984 der Landeslehrer für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen sowie für Polytechnische Schulen - mit Ausnahme der Verhängung der vorläufigen Suspendierung gemäß § 80 Abs. 1 Landeslehrer- Dienstrechtsgesetz 1984 und der Erlassung einer Disziplinarverfügung gemäß § 100 Landeslehrer-Dienstrechtsgesetz 1984 - ist bei der Bildungsdirektion eine Disziplinarkommission einzurichten.
 (2) Der Disziplinarkommission gehören an:
-- a) der Amtsdirektor des Landesschulrates oder sein Vertreter im Amte als Vorsitzender;
-- b) ein vom Landesschulrat aus dem Kreise der Pflichtschulinspektorinnen und Pflichtschulinspektoren für allgemein bildende Pflichtschulen bestelltes Mitglied oder dessen in gleicher Weise bestellter Vertreter;
-- c) ein vom Landeshauptmann bestellter rechtskundiger Beamter des Amtes des Landesschulrates oder des Amtes der Landesregierung oder dessen in gleicher Weise bestellter Vertreter;
-- d) vier Vertreter der Landeslehrer für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen sowie für Polytechnische Schulen.
-(3) Zur Vertretung der durch eine Pflichtwidrigkeit verletzten dienstlichen Interessen sind vom Landeshauptmann ein rechtskundiger Beamter des Amtes des Landesschulrates oder des Amtes der Landesregierung als Disziplinaranwalt und dessen Stellvertreter zu bestellen.
+- a) eine rechtskundige Bedienstete/ein rechtskundiger Bediensteter der Bildungsdirektion als Vorsitzende/Vorsitzender,
+- b) eine oder ein vom Landeshauptmann bestellte rechtskundige Bedienstete /bestellter rechtskundiger Bediensteter der Bildungsdirektion oder des Amtes der Burgenländischen Landesregierung,
+- c) eine Bedienstete/ein Bediensteter der Schulaufsicht für allgemein bildende Pflichtschulen der Bildungsdirektion,
+- d) vier Vertreterinnen/Vertreter der Lehrpersonen für allgemein bildende Pflichtschulen.
+(3) Zur Vertretung der durch eine Pflichtwidrigkeit verletzten dienstlichen Interessen sind von der Landeshauptfrau oder vom Landeshauptmann eine rechtskundige Bedienstete oder ein rechtskundiger Bediensteter der Bildungsdirektion oder des Amtes der Landesregierung als Disziplinaranwältin oder Disziplinaranwalt und deren bzw. dessen Stellvertreterin bzw. Stellvertreter zu bestellen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12005327","since":"1995-10-11"} -->
+<!-- {"label":"§ 13","id":"LBG40020786","since":"2019-01-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 13**
 **Disziplinarkommission für Landeslehrer für Berufsschulen**
@@ -196,7 +165,7 @@ In Angelegenheiten dieses Gesetzes ist gegenüber dem Landesschulrat die Landesr
 (9) Wenn es sich um die Leistungsfeststellung oder ein Disziplinarverfahren eines als Landeslehrer angestellten Religionslehrers handelt, steht der betreffenden gesetzlich anerkannten Kirche oder Religionsgesellschaft das Recht zu, anstelle eines durch das Los auszuscheidenden Vertreters der Landeslehrer einen eigenen Vertreter als Mitglied zu entsenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40020204","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 17","id":"LBG40020787","since":"2019-01-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 17**
 **Inkrafttreten, Verweise, Außerkrafttreten**

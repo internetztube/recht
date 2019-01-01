@@ -126,7 +126,7 @@ beinhalten.
 (2) Der Gemeinderat kann Ausnahmen von den Verwendungsbeschränkungen des Abs. 1 genehmigen, wenn aus besonderen Gründen eine Beeinträchtigung dienstlicher Interessen nicht zu befürchten ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40016370","since":"2015-01-01"} -->
+<!-- {"label":"§ 11","id":"LBG40020490","since":"2019-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
 
 **3. Abschnitt**
 **Beginn des Dienstverhältnisses**
@@ -707,7 +707,7 @@ der Verwendungsgruppe P4 die Entlohnungsgruppe gh4,
 der Verwendungsgruppe P5 die Entlohnungsgruppe gh5.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40020492","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
+<!-- {"label":"§ 57","id":"LBG40020969","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
 
 **§ 57**
 **Monatsentgelt des Entlohnungsschemas I**
@@ -728,7 +728,7 @@ Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungssch
 | 12 | - | 3.797,10 | 2.685,50 | 2.309,80 | 2.174,10 |
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40020493","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
+<!-- {"label":"§ 58","id":"LBG40020982","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
 
 **§ 58**
 **Monatsentgelt des Entlohnungsschemas II**
@@ -784,7 +784,7 @@ Nicht vollbeschäftigte Gemeindebedienstete erhalten den ihrer Arbeitszeit entsp
 (5) Die Gemeindebediensteten sind verpflichtet, alle Tatsachen, die für den Anfall, die Änderung oder die Einstellung der Kinderzulage von Bedeutung sind, binnen einem Monat nach dem Eintritt der Tatsache, wenn sie aber nachweisen, dass sie von dieser Tatsache erst später Kenntnis erlangt haben, binnen einem Monat nach Kenntnis, ihrer Gemeinde zu melden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"LBG40020494","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
+<!-- {"label":"§ 62","id":"LBG40020970","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
 
 **§ 62**
 **Funktionszulage**
@@ -1135,7 +1135,7 @@ Nach Maßgabe der vorhandenen Mittel können Gemeindebediensteten für besondere
 (5) Die Abs. 1 bis 4 sind auf Gemeindebedienstete, die eine Dienstzulage gemäß § 151e Abs. 1 beziehen, und auf Gemeindebedienstete, die die Sprache einer Volksgruppe im Sinne des Abs. 1 ausschließlich in ihrer Eigenschaft als hiefür bestellte Dolmetscherinnen oder Dolmetscher oder Übersetzerinnen oder Übersetzer verwenden, nicht anzuwenden.
 
 ## § 88
-<!-- {"label":"§ 88","id":"LBG40020496","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
+<!-- {"label":"§ 88","id":"LBG40020971","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
 
 **3. Abschnitt**
 **Sonstige Zuwendungen**
@@ -1314,12 +1314,12 @@ so ist den Gemeindebediensteten im Fall der Z 1 innerhalb von zwei Monaten nach 
 Den Gemeindebediensteten, die sich um das Amt der Bundespräsidentin oder des Bundespräsidenten oder ein Mandat im Nationalrat, im Europäischen Parlament oder in einem Landtag bewerben, ist ab der Einbringung des Wahlvorschlags bei der zuständigen Wahlbehörde bis zur Bekanntgabe des amtlichen Wahlergebnisses die erforderliche freie Zeit zu gewähren.
 
 ## § 102
-<!-- {"label":"§ 102","id":"LBG40016461","since":"2015-01-01"} -->
+<!-- {"label":"§ 102","id":"LBG40020217","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 102**
 **Außerdienststellung**
 Gemeindebedienstete sind, solange sie die folgenden Funktionen bekleiden, unter Entfall der Bezüge außer Dienst zu stellen:
-- 1. Bundespräsidentin oder Bundespräsident, Mitglied der Bundesregierung, Staatssekretärin oder Staatssekretär, Präsidentin oder Präsident des Rechnungshofes, Präsidentin oder Präsident des Nationalrates, Obfrau oder Obmann eines Klubs des Nationalrates, Amtsführende Präsidentin oder Amtsführender Präsident des Landesschulrates (Stadtschulrates für Wien), Mitglied der Volksanwaltschaft, Mitglied einer Landesregierung (in Wien die Bürgermeisterin oder der Bürgermeister oder Amtsführende Stadträtin oder Amtsführender Stadtrat), Direktorin oder Direktor des Landes-Rechnungshofes oder
+- 1. Bundespräsidentin oder Bundespräsident, Mitglied der Bundesregierung, Staatssekretärin oder Staatssekretär, Präsidentin oder Präsident des Rechnungshofes, Präsidentin oder Präsident des Nationalrates, Obfrau oder Obmann eines Klubs des Nationalrates, Mitglied der Volksanwaltschaft, Mitglied einer Landesregierung (in Wien die Bürgermeisterin oder der Bürgermeister oder Amtsführende Stadträtin oder Amtsführender Stadtrat), Direktorin oder Direktor des Landes-Rechnungshofes oder
 - 2. Mitglied
   - a) des Europäischen Parlaments oder
   - b) der Kommission der Europäischen Union.
@@ -1365,17 +1365,14 @@ Die Bezüge von Gemeindebediensteten, die gemäß § 100 Abs. 3 oder 4 letzter S
 (4) Dienstbezüge im Sinne des Abs. 1 sind alle auf Grund des Dienstverhältnisses nach dienst- und besoldungsrechtlichen Vorschriften gebührenden Geldleistungen mit Ausnahme jener Geldleistungen, mit denen zeit- oder mengenmäßige Mehrleistungen abgegolten werden. Geldleistungen für zeit- oder mengenmäßige Mehrleistungen gebühren im Durchrechnungszeitraum nur, wenn die Gemeindebediensteten die volle Wochendienstleistung überschreiten.
 
 ## § 106
-<!-- {"label":"§ 106","id":"LBG40016465","since":"2015-01-01"} -->
+<!-- {"label":"§ 106","id":"LBG40020218","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **7. Abschnitt**
 **Karenzurlaub, Sonderurlaub und sonstige Dienstbefreiungen**
 **§ 106**
 **Karenzurlaub**
 (1) Den Gemeindebediensteten kann auf Antrag ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
-(2) Gemeindebedienstete,
-- 1. die befristet zum Mitglied eines Organs einer zwischenstaatlichen Einrichtung über Vorschlag der oder im Einvernehmen mit der Republik Österreich bestellt werden oder
-- 2. die zur Vizepräsidentin oder zum Vizepräsidenten eines Landesschulrates oder des Stadtschulrates für Wien bestellt werden,
-sind für die Dauer dieser Mitgliedschaft gegen Entfall des Monatsentgeltes beurlaubt.
+(2) Gemeindebedienstete, die befristet zum Mitglied eines Organs einer zwischenstaatlichen Einrichtung über Vorschlag der oder im Einvernehmen mit der Republik Österreich bestellt werden, sind für die Dauer dieser Mitgliedschaft gegen Entfall des Monatsentgeltes beurlaubt.
 (3) Ein Karenzurlaub endet spätestens mit Ablauf des Kalendermonats, in dem er gemeinsam mit früheren Karenzurlauben eine Gesamtdauer von zehn Jahren erreicht. Auf die Gesamtdauer von zehn Jahren sind frühere, nach dienstrechtlichen Vorschriften des Landes gewährte Karenzurlaube anzurechnen, ausgenommen Zeiten von Karenzen nach dem Bgld. MVKG.
 (4) Abs. 3 gilt nicht für Karenzurlaube,
 - 1. die zur Betreuung
@@ -2038,7 +2035,7 @@ Bei Betreuungspersonen mit einer Gesamtverwendungsdauer von weniger als fünf Ja
 Unbeschadet des § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist dieser Abschnitt auf jene Betreuungspersonen anzuwenden, die bereits am 31. August 2016 als Betreuungsperson oder als pädagogische Fachkraft (§ 151a Abs. 1) in einem Dienstverhältnis zu einer burgenländischen Gemeinde gestanden sind und keine Erklärung nach § 157g abgegeben haben.
 
 ## § 150c
-<!-- {"label":"§ 150c","id":"LBG40020500","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
+<!-- {"label":"§ 150c","id":"LBG40020972","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
 
 **§ 150c**
 **Monatsentgelt**
@@ -2084,7 +2081,7 @@ Dieser Abschnitt ist auf jene Betreuungspersonen anzuwenden, die ab dem 1. Septe
 Mindestens die Hälfte der Vor- und Nachbereitungszeit (§ 148 Abs. 2 und 4) ist in der Schule abzuleisten. Die in der Schule abzuleistende Vor- und Nachbereitungszeit ist unter Berücksichtigung der dienstlichen Erfordernisse durch einen Dienstplan möglichst gleichmäßig bleibend aufzuteilen. § 151o Abs. 2 und 3 ist mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle einer wöchentlichen Aufsichtspflicht von zwei Stunden eine solche von einer Stunde tritt.
 
 ## § 151
-<!-- {"label":"§ 151","id":"LBG40020501","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
+<!-- {"label":"§ 151","id":"LBG40020973","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
 
 **§ 151**
 **Monatsentgelt**
@@ -2126,7 +2123,7 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 (2) Auf Helferinnen und Helfer sind die Aufnahmevoraussetzungen des § 14 Abs. 2 Bgld. KBBG 2009 anzuwenden.
 
 ## § 151c
-<!-- {"label":"§ 151c","id":"LBG40020502","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
+<!-- {"label":"§ 151c","id":"LBG40020974","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
 
 **§ 151c**
 **Einstufung**
@@ -2167,7 +2164,7 @@ getrennt festzulegen.
 (2) Der Dienstvertrag hat den Namen der vertretenen Person (die Namen der vertretenen Personen) zu enthalten.
 
 ## § 151e
-<!-- {"label":"§ 151e","id":"LBG40020503","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
+<!-- {"label":"§ 151e","id":"LBG40020975","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
 
 **§ 151e**
 **Dienstzulagen**
@@ -2568,7 +2565,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40020505","since":"2018-12-20","amended_by":"LGBl. Nr. 74/2018"} -->
+<!-- {"label":"§ 162","id":"LBG40020976","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
