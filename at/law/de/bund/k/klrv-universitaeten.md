@@ -195,7 +195,7 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 § 19. Die auf dem Kostenträger gemäß § 16 Abs. 2 Z 10 ausgewiesenen Kosten sind gemäß den Regelungen der §§ 17 Abs. 1 und 2 sowie 18 auf die Kostenträger gemäß § 16 Abs. 2 Z 1 bis 8 zu verrechnen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40191613","since":"2017-03-01"} -->
+<!-- {"label":"§ 20","id":"NOR40191623","since":"2019-01-01"} -->
 
 § 20. (1) Leistungszeitanteile zur Erbringung der Leistungen gemäß § 16 Abs. 2 sind grundsätzlich zu schätzen, sofern die Kosten der einzelnen Mitarbeiterinnen und Mitarbeiter nicht direkt einer Leistung gemäß § 16 Abs. 2 zugeordnet werden können.
 (2) Eine Schätzung der Leistungszeitanteile ist grundsätzlich für die Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 4 durchzuführen. Ausgenommen davon sind Mitarbeiterinnen und Mitarbeiter der Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 4, die überwiegend in der Verwaltung tätig sind. Eine Schätzung der Leistungszeitanteile für einzelne Mitarbeiterinnen und Mitarbeiter des allgemeinen Personals (§ 7 Abs. 1 Z 5) ist nur dann vorzunehmen, wenn diese überwiegend direkt für die Erbringung von Leistungen gemäß § 16 Abs. 2 eingesetzt werden.
@@ -204,7 +204,7 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 (5) Die gemäß Abs. 3 erhobenen Leistungszeitanteile für sonstige Tätigkeiten sind grundsätzlich dem Leistungszeitanteil für Forschung und Entwicklung/EEK zuzurechnen. Umfassen die sonstigen Tätigkeiten auch Leistungen gemäß § 16 Abs. 2 Z 7 (sonstige wirtschaftliche Leistungen) und 8 (sonstige nichtwirtschaftliche Leistungen), sind die Leistungszeitanteile entsprechend aufzuteilen.
 (6) Die Qualität der erhobenen Leistungszeitanteile ist universitätsintern unter Heranziehung geeigneter Kriterien und im Bedarfsfall unter Einbeziehung der Leiterinnen und Leiter der Organisationseinheiten gemäß § 20 Abs. 5 bzw. § 32 UG abzusichern.
 (7) Die erhobenen Leistungszeitanteile sind unter Heranziehung geeigneter Kriterien auf die Leistungen gemäß § 16 Abs. 2 aufzuteilen. Die Ergebnisse der Aufteilung sind einem Qualitätssicherungsprozess, im Bedarfsfall unter Einbeziehung der Leiterinnen und Leiter der Organisationseinheiten gemäß § 20 Abs. 5 bzw. § 32 UG, zu unterziehen.
-(Anm.: Abs. 8 tritt mit 1.1.2019 in Kraft)
+(8) Bei der Überprüfung der Qualität der Leistungszeitanteile für Lehre und Ausbildung sowie deren Aufteilung auf die Leistungen gemäß § 16 Abs. 2 Z 1, 5 und 6 sind Vor- und Nachbereitungszeiten gewichtet nach Lehrkategorien zu berücksichtigen.
 (9) Die Zuordnung von bewerteten Forschungsleistungen/Leistungen aus EEK zu einer KLR-Disziplinengruppe ist aus der Zuordnung der Organisationseinheiten, denen die Mitarbeiterinnen und Mitarbeiter zuzurechnen sind, abzuleiten. Die Zuordnung von bewerteten Lehrleistungen zu einer KLR-Disziplinengruppe folgt den Regelungen gemäß § 21.
 (10) Die Erhebung und Verteilung der Leistungszeitanteile ist in angemessener und nachvollziehbarer Form zu dokumentieren.
 
