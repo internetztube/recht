@@ -258,7 +258,7 @@ an Dienstleistung entfallen.
 (2) Die Inhaberin oder der Inhaber der Leitungsfunktion hat für ihre oder seine Vertretung eine Diensteinteilung dahingehend zu treffen, dass während ihrer oder seiner Abwesenheit eine dauernde Vertretung sicher gestellt ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40205849","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40211730","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Entgelt**
 § 19. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -284,7 +284,7 @@ an Dienstleistung entfallen.
 (5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 2 lit. c gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40199795","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 20","id":"NOR40211732","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 20. (1) Einer Landesvertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
@@ -303,7 +303,7 @@ an Dienstleistung entfallen.
 (8) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 und 2 und gemäß Abs. 6 und Abs. 7 ist § 21 Abs. 1 VBG nicht anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40199796","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 21","id":"NOR40211733","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Dienstzulage für Schulleitung.**
 § 21. (1) Landesvertragslehrpersonen, die zur Schulleiterin oder zum Schulleiter bestellt oder mit der Schulleitungsfunktion provisorisch betraut sind, gebührt eine Dienstzulage. Die Schulen (Leitungsfunktionen) sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers den Kategorien A bis D zuzuweisen; dabei ist auf die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten und die KompleXität der Struktur der Schule (der Schulen) Bedacht zu nehmen.
@@ -316,7 +316,7 @@ an Dienstleistung entfallen.
 (3) Bei Leitung mehrerer Schulen ist die Dienstzulage nach der den Schulen insgesamt zugewiesenen Lehrkräften in Vollbeschäftigungsäquivalenten und der Komplexität der Struktur der Schulen zu bemessen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40199797","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 22","id":"NOR40211734","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Dienstzulage für die Abteilungsvorstehung**
 § 22. (1) Landesvertragslehrpersonen, die in die Funktion Abteilungsvorstehung bestellt oder mit einer solchen Funktion provisorisch betraut sind, gebührt eine Dienstzulage.
@@ -331,7 +331,7 @@ an Dienstleistung entfallen.
 § 22a. Der mit Leitungsaufgaben teilbetrauten Landesvertragslehrperson (§ 18a Abs. 1) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 20 Abs. 6 oder § 21 und dem Ausmaß der Teilbetrauung zu bemessen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40199798","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 23","id":"NOR40211735","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Fächervergütung**
 § 23. (1) Landesvertragsbediensteten im Pädagogischen Dienst gebührt eine monatliche Vergütung, wenn sie im Rahmen der Lehrfächerverteilung
@@ -344,7 +344,7 @@ an Dienstleistung entfallen.
 (4) Auf die Vergütung ist § 15 Abs. 5 GehG sinngemäß mit der Maßgabe anzuwenden, dass an die Stelle der Monatsfrist ein Zeitraum von zwei Wochen tritt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40199799","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 24","id":"NOR40211736","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 24. (1) Überschreitet die Landesvertragslehrperson durch dauernde Unterrichtserteilung oder Betreuung von Lernzeiten gemäß § 8 Abs. 2 Z 1 das Ausmaß von 24 Wochenstunden gemäß § 8 Abs. 3 so gebührt ihr hiefür an Stelle der in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren eine besondere Vergütung. Aus Tätigkeiten gemäß § 8 Abs. 3 dritter Satz besteht weder Anspruch auf besondere Vergütung noch auf die in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren. Im Vertretungsfall ist die Lehrfächerverteilung entsprechend abzuändern, sobald feststeht, dass die Vertretungsdauer zwei Wochen übersteigen wird.
@@ -356,7 +356,7 @@ an Dienstleistung entfallen.
 - 2. Für Zeiten, mit denen die Landesvertragslehrperson lediglich das Ausmaß des herabgesetzten – und nicht des vollen – Unterrichtsausmaßes überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Monatsentgeltes gemäß § 19.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40199800","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 25","id":"NOR40211737","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Abgeltung für mehrtägige Schulveranstaltungen**
 § 25. (1) Der Vertragslehrperson gebührt für die Teilnahme an mindestens zweitägigen Schulveranstaltungen, sofern sie die pädagogisch-inhaltliche Betreuung einer Schülergruppe innehat, eine Abgeltung in Höhe von 39,9 € pro Tag.
@@ -494,8 +494,8 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 (2) Verordnungen auf Grund dieses Bundesgesetzes sind von der Bundesministerin oder dem Bundesminister für Nachhaltigkeit und Tourismus zu erlassen. Sofern die Bundesministerin oder der Bundesminister für Nachhaltigkeit und Tourismus für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die auf Bundesvertragslehrpersonen anwendbar sind, das Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport herzustellen hat, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß § 27 auf Landesvertragslehrpersonen anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40159380","since":"2013-12-28","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40197232","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Anlage zu § 8**
 - 1. Verwaltung von Lehrmittelsammlungen im Sinne landesgesetzlicher Bestimmungen (§ 61e GehG),
-- 2. Sofern landesgesetzlich ein Qualitätsmanagement im Sinne des § 18 Bundes-Schulaufsichtsgesetz, BGBl. Nr. 240/1962, an den Schulen vorgesehen ist, die Wahrnehmung der Aufgaben des Qualitätsmanagements auf Schulebene (Qualitätsinitiative Berufsbildung- QIBB).
+- 2. Sofern landesgesetzlich ein Qualitätsmanagement im Sinne des § 6 des Bundesgesetzes über die Einrichtung von Bildungsdirektionen in den Ländern (Bildungsdirektionen-Einrichtungsgesetz – BD-EG), BGBl. I Nr. 138/2017,, an den Schulen vorgesehen ist, die Wahrnehmung der Aufgaben des Qualitätsmanagements auf Schulebene (Qualitätsinitiative Berufsbildung- QIBB).
