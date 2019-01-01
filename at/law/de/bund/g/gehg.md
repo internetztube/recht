@@ -1146,15 +1146,15 @@ Es gebührt die jeweils höchste Funktionsstufe, zumindest aber die Funktionsstu
 § 31. (1) Dem Beamten der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe A 1 gebührt anstelle des Gehaltes nach § 28, einer allfälligen Dienstalterszulage nach § 29 und einer Funktionszulage ein Gehalt (Fixgehalt) nach Abs. 2.
 (2) Das Fixgehalt beträgt für Beamtinnen und Beamte
 - 1. in der Funktionsgruppe 7
-  - a) für die ersten fünf Jahre 8 811,2 €,
-  - b) ab dem sechsten Jahr 9 336,3 €,
+  - a) für die ersten fünf Jahre 9 036,0 €,
+  - b) ab dem sechsten Jahr 9 573,3 €,
 - 2. in der Funktionsgruppe 8
-  - a) für die ersten fünf Jahre 9 433,9 €,
-  - b) ab dem sechsten Jahr 9 960,0 €,
+  - a) für die ersten fünf Jahre 9 673,2 €,
+  - b) ab dem sechsten Jahr 10 211,6 €,
 - 3. in der Funktionsgruppe 9
-  - a) für die ersten fünf Jahre 9 960,0 €,
-  - b) ab dem sechsten Jahr 10 690,9 €.
-Abweichend von lit. a und b gebührt der Beamtin oder dem Beamten der Funktionsgruppe 9 bei Verwendung als Generalsekretärin oder Generalsekretär gemäß § 7 Abs. 11 des Bundesministeriengesetzes 1986 – BMG, BGBl. Nr. 76/1986 oder als Sprecherin der Bundesregierung oder Sprecher der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG ein Fixgehalt nach lit. b.
+  - a) für die ersten fünf Jahre 10 211,6 €,
+  - b) ab dem sechsten Jahr 10 959,5 €.
+Abweichend von lit. a und b gebührt der Beamtin oder dem Beamten der Funktionsgruppe 9 bei Verwendung als Generalsekretärin oder Generalsekretär gemäß § 7 Abs. 11 des Bundesministeriengesetzes 1986 – BMG, BGBl. Nr. 76/1986, oder als Sprecherin der Bundesregierung oder Sprecher der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG ein Fixgehalt nach lit. b.
 (3) Für die Vorrückung in das höhere Fixgehalt der betreffenden Funktionsgruppe sind
 - 1. § 10 anzuwenden und
 - 2. Zeiten einzurechnen, die
