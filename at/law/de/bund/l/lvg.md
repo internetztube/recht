@@ -171,7 +171,7 @@ Eine volle Lehrverpflichtung (§ 8 Abs. 3; § 43, §§ 52 und 53 LDG 1984) entsp
 (22) Die Verminderung der Unterrichtungsverpflichtung der Landesvertragslehrperson, die nach Beendigung der leitenden Funktion gemäß § 14a Abs. 1 die Schulcluster-Leitung in ihrem gesamten Aufgabenbereich unterstützt, beträgt im ersten Jahr nach der Beendigung 100%, im zweiten Jahr nach der Beendigung 70% und im dritten Jahr nach der Beendigung 50% des Ausmaßes, das der Minderung der Unterrichtsverpflichtung unmittelbar vor der Beendigung der leitenden Funktion entspricht. Eine Zuweisung für die Funktion Bereichsleitung ist auf das Ausmaß der Verminderung der Unterrichtsverpflichtung anzurechnen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40197214","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 9","id":"NOR40211716","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Verwendung, Dienstzuteilung und Mitverwendung**
 § 9. (1) Die Landesvertragslehrperson ist entweder unmittelbar einer Schule oder der Lehrerreserve zur Dienstleistung zuzuweisen. Die Verwendung in der Lehrerreserve darf ohne Zustimmung der Landesvertragslehrperson zwei Jahre nicht überschreiten.
@@ -229,11 +229,11 @@ an Dienstleistung entfallen.
 § 13. Landesvertragslehrpersonen führen die Verwendungsbezeichnung Professorin oder Professor.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40172147","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 14","id":"NOR40197215","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Schulleitung**
 § 14. (1) Wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten (§ 8 Abs. 17 vorletzter Satz) mindestens zehn beträgt, ist eine Schulleitung einzurichten. Mit der Ausübung der Schulleitung in den übrigen Fällen hat die Personalstelle eine geeignete Lehrkraft zu betrauen (§ 8 Abs. 17).
-(2) Auf die Ausschreibung von Planstellen für die Schulleitung sind die §§ 26 und 26a LDG 1984 sinngemäß anzuwenden.
+(2) Auf die Ausschreibung von Planstellen für die Schulcluster-Leitung oder die Schulleitung sind die §§ 26 bis 26d LDG 1984 sinngemäß anzuwenden.
 (3) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes für die Schulleitung (Abs. 1 erster Satz) ausgewählt und bestellt, sind auf sie die §§ 15, 16 und 20 anzuwenden. Wird eine Lehrperson im Sinne des § 2 Z 4 Gehaltsgesetz 1956 – GehG, BGBl. Nr. 54, für die Schulleitung (Abs. 1 erster Satz) ausgewählt und ernannt, sind auf sie die Bestimmungen über die Besetzung von Planstellen für leitende Funktionen (§§ 26 und 26a LDG 1984) sowie die §§ 51 und 52 LDG 1984 und § 106 Abs. 2 Z 9 LDG 1984 anzuwenden. Wird eine Landesvertragslehrperson im Sinne des § 26 Abs. 1a für die Schulleitung (Abs. 1 erster Satz) ausgewählt und bestellt, sind auf sie § 26 Abs. 2 lit. j sowie die §§ 51 und 52 LDG 1984 und § 26 Abs. 2 lit. p anzuwenden.
 (4) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie § 8 Abs. 17 und gegebenenfalls § 19 Abs. 4 anzuwenden. Wird eine Lehrperson im Sinne des § 2 Z 4 GehG mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie §§ 51 und 52 LDG 1984 sowie § 106 Abs. 2 Z 9 LDG 1984 anzuwenden. Wird eine Landesvertragslehrperson im Sinne des § 26 Abs. 1a mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie § 106 Abs. 1 Z 1 LDG 1984 in Verbindung mit § 59 GehG und § 26 Abs. 2 lit. p anzuwenden.
 
@@ -254,14 +254,14 @@ an Dienstleistung entfallen.
 (11) Bei einem aus Pflicht- und Bundesschulen bestehenden Schulcluster ist § 26f LDG 1984 sinngemäß anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40159344","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40197216","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Bestellung der Schulleitung**
 § 15. (1) Wird eine Landesvertragslehrperson zur Schulleiterin oder zum Schulleiter (§ 14 Abs. 1 erster Satz) bestellt, sind auf sie anstelle der §§ 26 und 26a LDG 1984 die nachstehenden Absätze anzuwenden.
-(2) Voraussetzung für die Bestellung zur Schulleiterin oder zum Schulleiter ist eine mindestens sechsjährige Berufserfahrung als Lehrperson an einer Schule, deren Schulart im Schulorganisationsgesetz, im Land- und forstwirtschaftlichen Bundesschulgesetz, im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Berufsschulen oder im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen geregelt ist, und die Absolvierung des Hochschullehrganges „Schulmanagement: Professionell führen – nachhaltig entwickeln“ im Umfang von 90 ECTS.
-(3) Die Bestellung einer Landesvertragslehrperson zur Schulleiterin oder zum Schulleiter ist für einen Zeitraum von fünf Jahren wirksam. Die Personalstelle kann die Landesvertragslehrperson in der Funktion Schulleitung bei Nichtbewährung vorzeitig abberufen.
+(2) Voraussetzung für die Bestellung zur Schulleiterin oder zum Schulleiter ist eine mindestens fünfjährige Berufserfahrung als Lehrperson an einer Schule, deren Schulart im Schulorganisationsgesetz, im Land- und forstwirtschaftlichen Bundesschulgesetz, im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Berufsschulen oder im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen geregelt ist, und die Absolvierung des ersten Teiles (20 ECTS) des Hochschullehrganges „Schulen professionell führen“ oder einer inhaltlich gleichwertigen Ausbildung.
+(3) Die Bestellung einer Landesvertragslehrperson zur Schulleiterin oder zum Schulleiter ist für einen Zeitraum von fünf Jahren wirksam. Die Landesvertragslehrperson in der Funktion Schulleitung ist verpflichtet, binnen vier Jahren und sechs Monaten den Hochschullehrgang „Schulen professionell führen“ im Gesamtumfang von 60 ECTS erfolgreich zu absolvieren. Auf diesen Hochschullehrgang können Ausbildungen oder Lehrgänge angerechnet werden, soweit sie gleichwertig sind und dies im Hinblick auf die Ziele des Hochschullehrganges „Schulen professionell führen“ zweckmäßig ist; auch die gänzliche Anrechnung ist zulässig. Die Personalstelle kann die Landesvertragslehrperson in der Funktion Schulleitung bei Nichtbewährung vorzeitig abberufen.
 (4) Eine Wiederbestellung ist zulässig. Die Personalstelle hat der zur Schulleiterin oder zum Schulleiter bestellten Landesvertragslehrperson frühestens sechs und spätestens drei Monate vor Ablauf der Frist gemäß Abs. 3 schriftlich mitzuteilen, ob sie wiederbestellt wird. Eine Wiederbestellung bedarf keines Ausschreibungs- und Besetzungsverfahrens; sie ist auf unbestimmte Zeit wirksam. Wird von einer Wiederbestellung abgesehen, wird das Dienstverhältnis in ein Dienstverhältnis als Landesvertragslehrperson ohne Schulleitungsfunktion umgewandelt und ist die Schulleitungsplanstelle auszuschreiben, soweit die Voraussetzungen gemäß § 14 Abs. 1 erster Satz vorliegen.
-(5) Abweichend von Abs. 2 dürfen bis zum Schuljahr 2029/2030 auch Landesvertragslehrpersonen als Schulleiterin oder als Schulleiter bestellt werden, die einen einschlägigen Lehrgang im Umfang von 30 ECTS absolviert haben.
+(5) Die Personalstelle kann die Landesvertragslehrperson in der Funktion Schulleitung bei Nichtbewährung nach Befassung des zuständigen Personalvertretungsorganes gemäß § 9 Abs. 3 lit. a Bundes-Personalvertretungsgesetz (PVG), BGBl. Nr. 133/1967, von der Leitungsfunktion (vorzeitig) abberufen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40197217","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -294,7 +294,7 @@ an Dienstleistung entfallen.
 (3) Soweit für den Bereich der Berufsschulen eine Stellvertretung für die Leiterin oder den Leiter bestellt ist, übt diese oder dieser die teilweise Vertretung gemäß Abs. 1 aus. Sofern durch die Maßnahme die Stellvertreterin oder der Stellvertreter mehr als eine volle Freistellung aufweisen würde, ist für die aus Anlass der Vertretung anfallenden zusätzlichen Abzugsstunden eine Landesvertragslehrperson mit der zusätzlichen Unterstützung zu betrauen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40206281","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40211718","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Entgelt**
 § 18. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -320,7 +320,7 @@ an Dienstleistung entfallen.
 (5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 2 lit. d gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40199678","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 19","id":"NOR40211720","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 19. (1) Einer Landesvertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
@@ -342,7 +342,7 @@ an Dienstleistung entfallen.
 (11) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 bis 4 und gemäß Abs. 10 ist § 21 Abs. 1 VBG nicht anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40199680","since":"2018-09-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 20","id":"NOR40211721","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Dienstzulage für Schulcluster-Leitung und Schulleitung**
 § 20. (1) Landesvertragslehrpersonen, die zur Schulcluster-Leiterin oder zum Schulcluster-Leiter, zur Schulleiterin oder zum Schulleiter bestellt oder mit der Schulcluster-Leitung oder mit der Schulleitung (§ 14 Abs. 1 erster Satz) provisorisch betraut sind, gebührt eine Dienstzulage. Die Schulen (Leitungsfunktionen) sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers den Kategorien A bis D zuzuweisen; dabei ist auf die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten und die Komplexität der Struktur der Schule (der Schulen) Bedacht zu nehmen.
@@ -366,7 +366,7 @@ an Dienstleistung entfallen.
   - d) Überstellung in eine andere Entlohnungsgruppe.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40199685","since":"2018-09-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 21","id":"NOR40211722","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Dienstzulage für die Funktion Stellvertretung der Leitung an Berufsschulen und Bereichsleitung**
 § 21. (1) Landesvertragslehrpersonen, die mit der Funktion
@@ -385,13 +385,13 @@ betraut sind, gebührt eine Dienstzulage. In den Fällen des § 14a Abs. 1 gebü
 § 21a. Der mit Leitungsaufgaben teilbetrauten Landesvertragslehrperson (§ 17a Abs. 1) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 19 Abs. 10 oder § 20 und dem Ausmaß der Teilbetrauung zu bemessen.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40199688","since":"2018-09-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 21b","id":"NOR40211723","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Dienstzulage für die Koordination im Fachbereich Inklusiv- und Sonderpädagogik an der Bildungsdirektion**
 § 21b. Der Koordinatorin oder dem Koordinator im Fachbereich Inklusiv- und Sonderpädagogik an der Bildungsdirektion gebührt eine Dienstzulage in der Höhe von 904,9 €.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40205845","since":"2018-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 22","id":"NOR40211724","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Fächervergütung**
 § 22. (1) Vertragsbediensteten im Pädagogischen Dienst gebührt eine monatliche Vergütung, wenn sie im Rahmen der Lehrfächerverteilung
@@ -404,7 +404,7 @@ betraut sind, gebührt eine Dienstzulage. In den Fällen des § 14a Abs. 1 gebü
 (4) Auf die Vergütung ist § 15 Abs. 5 GehG sinngemäß mit der Maßgabe anzuwenden, dass an die Stelle der Monatsfrist ein Zeitraum von zwei Wochen tritt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40199690","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 23","id":"NOR40211725","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 23. (1) Überschreitet die Landesvertragslehrperson durch dauernde Unterrichtserteilung oder qualifizierte Betreuung von Lernzeiten gemäß § 8 Abs. 2 Z 1 das Ausmaß von 24 Wochenstunden gemäß § 8 Abs. 3, so gebührt ihr hiefür an Stelle der in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren eine besondere Vergütung. Aus Tätigkeiten gemäß § 8 Abs. 3 dritter Satz besteht weder Anspruch auf eine besondere Vergütung noch auf die in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren. Im Vertretungsfall ist die Lehrfächerverteilung entsprechend abzuändern, sobald feststeht, dass die Vertretungsdauer zwei Wochen übersteigen wird.
@@ -416,7 +416,7 @@ betraut sind, gebührt eine Dienstzulage. In den Fällen des § 14a Abs. 1 gebü
 - 2. Für Zeiten, mit denen die Landesvertragslehrperson lediglich das Ausmaß des herabgesetzten – und nicht des vollen – Unterrichtsausmaßes überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Monatsentgeltes gemäß § 18.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40199691","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 24","id":"NOR40211726","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Abgeltung für mehrtägige Schulveranstaltungen**
 § 24. (1) Der Vertragslehrperson gebührt für die Teilnahme an mindestens zweitägigen Schulveranstaltungen, sofern sie die pädagogisch-inhaltliche Betreuung einer Schülergruppe innehat, eine Abgeltung in Höhe von 39,9 € pro Tag.
@@ -586,10 +586,10 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 (2) Verordnungen auf Grund dieses Bundesgesetzes sind von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zu erlassen. Sofern die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die auf Bundesvertragslehrpersonen anwendbar sind, das Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport herzustellen hat, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß § 26 auf Landesvertragslehrpersonen anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40172154","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"Anl. 1","id":"NOR40197222","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Anlage zu § 8**
-- 1. Verwaltung von Lehrmittelsammlungen im Sinne des § 52 SchUG (Anlage 5 zum GehG)
-- 2. Wahrnehmung der Aufgaben des Qualitätsmanagements auf Schulebene (Qualitätsinitiative Berufsbildung- QIBB, Schulqualität Allgemeinbildung – SQA) im Sinne des § 18 Bundes-Schulaufsichtsgesetz, BGBl. Nr. 240/1962
+- 1. Verwaltung von Lehrmittelsammlungen im Sinne des § 52 SchUG
+- 2. Wahrnehmung der Aufgaben des Qualitätsmanagements auf Schulebene (Qualitätsinitiative Berufsbildung- QIBB, Schulqualität Allgemeinbildung – SQA) im Sinne des § 6 des Bundesgesetzes über die Einrichtung von Bildungsdirektionen in den Ländern (Bildungsdirektionen-Einrichtungsgesetz – BD-EG), BGBl. I Nr. 138/2017
 - 3. Fachkoordination im Sinne des § 54a Abs. 1 lit. b SchUG
 - 4. Koordination an Neuen Mittelschulen (§ 59b Abs. 1a Z 2 GehG)
