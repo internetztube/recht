@@ -1550,8 +1550,8 @@ Artikel 129. Für jedes Land besteht ein Verwaltungsgericht des Landes. Für den
 Artikel 130. (1) Die Verwaltungsgerichte erkennen über Beschwerden
 - 1. gegen den Bescheid einer Verwaltungsbehörde wegen Rechtswidrigkeit;
 - 2. gegen die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt wegen Rechtswidrigkeit;
-- 3. wegen Verletzung der Entscheidungspflicht durch eine Verwaltungsbehörde;
-- 4. gegen Weisungen gemäß Art. 81a Abs. 4.
+- 3. wegen Verletzung der Entscheidungspflicht durch eine Verwaltungsbehörde.
+(Anm:: Z 4 aufgehoben durch Art. 1 Z 13, BGBl. I Nr. 138/2017)
 (1a) Das Verwaltungsgericht des Bundes erkennt über die Anwendung von Zwangsmitteln gegenüber Auskunftspersonen eines Untersuchungsausschusses des Nationalrates nach Maßgabe des Bundesgesetzes über die Geschäftsordnung des Nationalrates.
 (2) Durch Bundes- oder Landesgesetz können sonstige Zuständigkeiten der Verwaltungsgerichte zur Entscheidung über
 - 1. Beschwerden wegen Rechtswidrigkeit eines Verhaltens einer Verwaltungsbehörde in Vollziehung der Gesetze oder
@@ -1607,8 +1607,8 @@ Artikel 133. (1) Der Verwaltungsgerichtshof erkennt über
 (6) Gegen das Erkenntnis eines Verwaltungsgerichtes kann wegen Rechtswidrigkeit Revision erheben:
 - 1. wer durch das Erkenntnis in seinen Rechten verletzt zu sein behauptet;
 - 2. die belangte Behörde des Verfahrens vor dem Verwaltungsgericht;
-- 3. der zuständige Bundesminister in den im Art. 132 Abs. 1 Z 2 genannten Rechtssachen;
-- 4. der Landesschulrat auf Grund eines Beschlusses des Kollegiums in den im Art. 132 Abs. 4 genannten Rechtssachen.
+- 3. der zuständige Bundesminister in den im Art. 132 Abs. 1 Z 2 genannten Rechtssachen.
+(Anm.: Z 4 aufgehoben durch Art. 1 Z 18, BGBl. I Nr. 138/2017)
 (7) Wegen Verletzung der Entscheidungspflicht kann einen Antrag auf Fristsetzung stellen, wer im Verfahren vor dem Verwaltungsgericht als Partei zur Geltendmachung der Entscheidungspflicht berechtigt zu sein behauptet.
 (8) Wer in anderen als den in Abs. 6 genannten Fällen wegen Rechtswidrigkeit Revision erheben kann, bestimmen die Bundes- oder Landesgesetze.
 (9) Auf die Beschlüsse der Verwaltungsgerichte sind die für ihre Erkenntnisse geltenden Bestimmungen dieses Artikels sinngemäß anzuwenden. Inwieweit gegen Beschlüsse der Verwaltungsgerichte Revision erhoben werden kann, bestimmt das die Organisation und das Verfahren des Verwaltungsgerichtshofes regelnde besondere Bundesgesetz.
