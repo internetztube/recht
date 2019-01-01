@@ -125,10 +125,10 @@ An zumindest dreijährigen mittleren und höheren Schulen haben die Lehrpläne d
 (9) Jeder Schulversuch ist von der zuständigen Schulbehörde zu betreuen, zu beaufsichtigen und nach den Vorgaben der Geschäftsstelle für Qualitätsentwicklung gemäß § 5 Abs. 3 des Bundesgesetzes über die Einrichtung von Bildungsdirektionen in den Ländern zu evaluieren, wobei Einrichtungen der Lehreraus- und -fortbildung herangezogen werden können. Hiebei kommt dem Bundesinstitut für Bildungsforschung, Innovation und Entwicklung des österreichischen Schulwesens gemäß dem BIFIE-Gesetz 2008, BGBl. I Nr. 25/2008, beratende Tätigkeit zu. Zum Zeitpunkt der Beendigung eines Schulversuches hat eine Abschlussevaluierung auch im Hinblick auf eine allfällige Überführung des Schulversuches in das Regelschulwesen zu erfolgen.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40138310","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 7a","id":"NOR40197601","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Modellversuche an allgemein bildenden höheren Schulen**
-§ 7a. (1) An allgemein bildenden höheren Schulen können zur Verschiebung der Bildungslaufbahnentscheidung Modellversuche zur Weiterentwicklung der Sekundarstufe I im Sinne der §§ 21a bis c geführt werden. Die Einrichtung erfolgt durch den zuständigen Bundesminister auf Antrag des Landesschulrates und hat alle Klassen der Unterstufe zu umfassen. Der zuständige Bundesminister kann auf Grundlage des Antrages des Landesschulrates die Modellpläne, die die Details der Umsetzung des Antrages regeln, erlassen. Die Modellpläne sind in den betreffenden Schulen durch Anschlag während eines Monats kund zu machen und anschließend bei den Schulleitungen zu hinterlegen. Den Schülern und Erziehungsberechtigten ist auf Verlangen Einsicht zu gewähren.
+§ 7a. (1) An allgemein bildenden höheren Schulen können zur Verschiebung der Bildungslaufbahnentscheidung Modellversuche zur Weiterentwicklung der Sekundarstufe I im Sinne der §§ 21a bis c geführt werden. Die Einrichtung erfolgt durch den zuständigen Bundesminister auf Antrag der Bildungsdirektion und hat alle Klassen der Unterstufe zu umfassen. Der zuständige Bundesminister kann auf Grundlage des Antrages der Bildungsdirektion die Modellpläne, die die Details der Umsetzung des Antrages regeln, erlassen. Die Modellpläne sind in den betreffenden Schulen durch Anschlag während eines Monats kund zu machen und anschließend bei den Schulleitungen zu hinterlegen. Den Schülern und Erziehungsberechtigten ist auf Verlangen Einsicht zu gewähren.
 (2) Jeder Modellversuch zur Individualisierung von Bildungslaufbahnen gemäß Abs. 1 hat sich auf klar definierte Schulstandorte zu beziehen und auf einen Zeitraum von vier Jahren zu erstrecken. Bestehende allgemein bildende höhere Schulen innerhalb des politischen Bezirkes haben in erforderlicher Anzahl und Klassen weiterzubestehen.
 (3) Die Schüler können nach Schulstufen oder schulstufenübergreifend durch Maßnahmen der inneren und temporär der äußeren Differenzierung individuell gefördert werden.
 (4) Vor der Einführung eines Modellversuches ist der Schulgemeinschaftsausschuss zu hören.
@@ -191,7 +191,7 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 (4) Die Festlegungen gemäß Abs. 1 bis 3 sind vom Schulleiter oder von der Schulleiterin zu treffen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 8c
-<!-- {"label":"§ 8c","id":"NOR40163182","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 8c","id":"NOR40197610","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Ersatz der Reifeprüfung als Aufnahmsvoraussetzung**
 § 8c. (1) Sofern im II. Hauptstück dieses Bundesgesetzes die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule als Aufnahmsvoraussetzung festgelegt wird, wird diese ersetzt durch
@@ -209,7 +209,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (4) Der zuständige Bundesminister hat durch Verordnung unter Bedachtnahme auf die Aufgabe der Studienberechtigungsprüfung und die einzelnen Schularten nähere Bestimmungen betreffend den Aufsatz zu erlassen sowie die Pflichtfächer und die Art der Durchführung der Prüfung (schriftlich, mündlich oder praktisch) festzulegen. Hiebei können für die einzelnen Prüfungsfächer Kurse zur Ergänzung des Selbststudiums vorgesehen werden.
 (5) Für die Zulassung und Durchführung der Studienberechtigungsprüfung ist § 42 des Schulunterrichtsgesetzes anzuwenden, soweit in den vorstehenden Absätzen nicht anderes bestimmt wird.
 (6) Die Studienberechtigungsprüfung ist an der Schule abzulegen, die der Aufnahmsbewerber besuchen will. Eine erfolgreich abgelegte Studienberechtigungsprüfung gilt auch für andere Schulen gleicher Art (Fachrichtung).
-(7) Die erfolgreich abgelegte Abschlußprüfung eines als gleichwertig anerkannten Lehrganges einer Einrichtung der Erwachsenenbildung ist als Fachprüfung der Studienberechtigungsprüfung im entsprechenden Fach (in den entsprechenden Fächern), mit Ausnahme eines Faches gemäß Abs. 3 Z 2, anzuerkennen. Der zuständige Bundesminister kann einen zur Vorbereitung auf die Studienberechtigungsprüfung eingerichteten Lehrgang einer Einrichtung der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt ist, nach Anhörung des Landesschulrates als einen gemäß Abs. 4 letzter Satz gleichwertigen Kurs anerkennen, sofern der Vergleich mit den entsprechenden öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen die gleichen Anforderungen im Prüfungsvorgang erwarten läßt und ein Mitglied einer Externistenprüfungskommission für die Studienberechtigungsprüfungen der betreffenden Schulart Mitglied der Kommission für die Abschlußprüfung ist. Die Anerkennung ist jeweils für höchstens fünf Jahre auszusprechen; sie ist zu widerrufen, wenn eine der erforderlichen Vorraussetzungen nicht mehr vorliegt.
+(7) Die erfolgreich abgelegte Abschlußprüfung eines als gleichwertig anerkannten Lehrganges einer Einrichtung der Erwachsenenbildung ist als Fachprüfung der Studienberechtigungsprüfung im entsprechenden Fach (in den entsprechenden Fächern), mit Ausnahme eines Faches gemäß Abs. 3 Z 2, anzuerkennen. Der zuständige Bundesminister kann einen zur Vorbereitung auf die Studienberechtigungsprüfung eingerichteten Lehrgang einer Einrichtung der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt ist, nach Anhörung der Bildungsdirektion als einen gemäß Abs. 4 letzter Satz gleichwertigen Kurs anerkennen, sofern der Vergleich mit den entsprechenden öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen die gleichen Anforderungen im Prüfungsvorgang erwarten läßt und ein Mitglied einer Externistenprüfungskommission für die Studienberechtigungsprüfungen der betreffenden Schulart Mitglied der Kommission für die Abschlußprüfung ist. Die Anerkennung ist jeweils für höchstens fünf Jahre auszusprechen; sie ist zu widerrufen, wenn eine der erforderlichen Vorraussetzungen nicht mehr vorliegt.
 (8) Erfolgreich abgelegte Studienberechtigungsprüfungen nach dem Studienberechtigungsgesetz, BGBl. Nr. 292/1985 in der jeweils geltenden Fassung, und Teile von solchen Prüfungen sowie erfolgreich abgelegte Teile einer Reifeprüfung an höheren Schulen für Berufstätige sind als Prüfungen gemäß Abs. 3 anzuerkennen, soweit sie diesen nach Inhalt und Umfang entsprechen.
 
 ## § 8d
@@ -397,7 +397,7 @@ zu führen.
 (4) Hauptschulen können als ganztägige Hauptschulen geführt werden.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40197622","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 18a","id":"NOR40197665","since":"2019-01-01"} -->
 
 **Organisationsformen der Hauptschule**
 § 18a. (Grundsatzbestimmung) Hauptschulen sind je nach den örtlichen Erfordernissen zu führen
@@ -435,7 +435,7 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 (2) Unter Beachtung des Prinzips der inklusiven Pädagogik ist Schülern mit sonderpädagogischem Förderbedarf, die in eine Neue Mittelschule aufgenommen wurden, eine der Aufgabe der Sonderschule (§ 22) entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen des Schülers die Unterrichtsziele der Neuen Mittelschule anzustreben sind.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40197627","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 21b","id":"NOR40197667","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Lehrplan der Neuen Mittelschule**
 § 21b. (1) Im Lehrplan (§ 6) der Neuen Mittelschule sind vorzusehen:
@@ -468,7 +468,7 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 (4) Mittelschulen können als ganztägige Schulen geführt werden.
 
 ## § 21e
-<!-- {"label":"§ 21e","id":"NOR40197629","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 21e","id":"NOR40197668","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Organisationsformen der Neuen Mittelschule**
 § 21e. (Grundsatzbestimmung) Neue Mittelschulen sind je nach den örtlichen Erfordernissen zu führen
@@ -588,7 +588,7 @@ die im Hinblick auf die Berufsgrundbildung sowie zur Erweiterung und Vertiefung 
 (4) Polytechnische Schulen können als ganztägige Polytechnische Schulen geführt werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40212690","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40212167","since":"2019-01-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Organisationsformen der Polytechnischen Schule**
 § 31. (Grundsatzbestimmung) Polytechnische Schulen sind je nach den örtlichen Erfordernissen zu führen
@@ -1227,10 +1227,10 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 erster Satz gelten für Pflichtschulen, ausgenommen Praxisschulen gemäß § 33a Abs. 1, als Grundsatzbestimmung.
 
 ## § 130a
-<!-- {"label":"§ 130a","id":"NOR40138345","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 130a","id":"NOR40197657","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Übergangsbestimmung zur Einführung der Neuen Mittelschule**
-§ 130a. (1) Ab dem Schuljahr 2012/13 sind erste Klassen der Hauptschulen nach Maßgabe des II. Hauptstück, Teil A, Abschnitt I, 2a. Unterabschnitt (§§ 21a bis 21h) und unter Beachtung der Kontingente gemäß Abs. 3 als Neue Mittelschulen zu führen. Die Führung ist durch den Landesschulrat zu beantragen und durch den zuständigen Bundesminister zu genehmigen.
+§ 130a. (1) Ab dem Schuljahr 2012/13 sind erste Klassen der Hauptschulen nach Maßgabe des II. Hauptstück, Teil A, Abschnitt I, 2a. Unterabschnitt (§§ 21a bis 21h) und unter Beachtung der Kontingente gemäß Abs. 3 als Neue Mittelschulen zu führen. Die Führung ist durch die Bildungsdirektion zu beantragen und durch den zuständigen Bundesminister zu genehmigen.
 (2) Hauptschulklassen, die vor Beginn des Schuljahres 2012/13 als Modellversuchsklassen gemäß § 7a SchOG (in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2008) geführt wurden, sind ab 1. September 2012 nach Maßgabe der Bestimmungen zur Neuen Mittelschule weiterzuführen.
 (3) Die Anzahl der Klassen an öffentlichen Hauptschulen und an privaten Hauptschulen mit Öffentlichkeitsrecht, die als Neue Mittelschule geführt werden, darf ab den Schuljahren 2012/13 660 zusätzliche erste Klassen, 2013/2014 496 zusätzliche erste Klassen und 2014/15 314 zusätzliche erste Klassen im Bundesgebiet nicht überschreiten. Im Schuljahr 2015/16 ist die Neue Mittelschule an den restlichen ersten Klassen der Hauptschule zu führen, sodass mit Beginn des Schuljahres 2018/19 die Hauptschule durch die Neue Mittelschule ersetzt wird.
 
