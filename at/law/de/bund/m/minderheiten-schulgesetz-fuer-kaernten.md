@@ -159,9 +159,9 @@ language_status: "official"
 (2) Für das Aufsteigen in die nächsthöhere Schulstufe oder Klasse sowie für den Übertritt von der Volksschule in die Hauptschule sind in allen Fällen überdies die hiefür allgemein geltenden Vorschriften zu beachten.
 
 ## Art. 3 § 19
-<!-- {"label":"Art. 3 § 19","id":"NOR40163021","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"Art. 3 § 19","id":"NOR40196883","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-§ 19. Die für den Unterricht an den in den §§ 15 und 16 Abs. 1 angeführten Schulen (Klassen, Abteilungen) und für den in den §§ 16 Abs. 3 und 17 angeführten Slowenischunterricht anzuwendenden Lehrpläne sind unter Bedachtnahme auf die für die österreichischen Volks- und Hauptschulen allgemein geltenden Lehrpläne und unter Zugrundelegung der in diesem Artikel festgesetzten Bestimmungen vom zuständigen Bundesminister nach Anhören des Landesschulrates für Kärnten durch Verordnung zu erlassen. Hiebei ist die Didaktik des zweisprachigen Unterrichtes darzulegen, der Aspekt des interkulturellen Lernens zu verankern, insbesondere das Kulturgut der Slowenen unter besonderer Berücksichtigung von Gemeinsamkeiten zu vermitteln, wobei auch klassenübergreifende und gemeinschaftsfördernde Maßnahmen mit deutschsprachigen Klassen an derselben Schule vorzusehen sind.
+§ 19. Die für den Unterricht an den in den §§ 15 und 16 Abs. 1 angeführten Schulen (Klassen, Abteilungen) und für den in den §§ 16 Abs. 3 und 17 angeführten Slowenischunterricht anzuwendenden Lehrpläne sind unter Bedachtnahme auf die für die österreichischen Volks- und Hauptschulen allgemein geltenden Lehrpläne und unter Zugrundelegung der in diesem Artikel festgesetzten Bestimmungen vom zuständigen Bundesminister nach Anhören der Bildungsdirektion für Kärnten durch Verordnung zu erlassen. Hiebei ist die Didaktik des zweisprachigen Unterrichtes darzulegen, der Aspekt des interkulturellen Lernens zu verankern, insbesondere das Kulturgut der Slowenen unter besonderer Berücksichtigung von Gemeinsamkeiten zu vermitteln, wobei auch klassenübergreifende und gemeinschaftsfördernde Maßnahmen mit deutschsprachigen Klassen an derselben Schule vorzusehen sind.
 
 ## Art. 3 § 20
 <!-- {"label":"Art. 3 § 20","id":"NOR12118263","since":"1988-09-01","amended_by":"BGBl. Nr. 326/1988"} -->
@@ -184,9 +184,9 @@ language_status: "official"
 (2) Desgleichen können sich Lehrpersonen nach der mit Erfolg abgelegten Lehrbefähigungsprüfung für Volksschulen der ergänzenden Lehrbefähigungsprüfung für den Unterricht an Volksschulen mit slowenischer oder mit deutscher und slowenischer Unterrichtssprache und Lehrpersonen nach der mit Erfolg abgelegten Lehrbefähigungsprüfung für Hauptschulen der ergänzenden Lehrbefähigungsprüfung für den Unterricht an Hauptschulen mit slowenischer Unterrichtssprache oder für den Slowenischunterricht an sonstigen Hauptschulen in Kärnten unterziehen.
 
 ## Art. 4 § 23
-<!-- {"label":"Art. 4 § 23","id":"NOR40163022","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"Art. 4 § 23","id":"NOR40196884","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-§ 23. Den Lehrplan für den ergänzenden Unterricht (§ 21) und die näheren Vorschriften für die ergänzenden Prüfungen (§ 22) erläßt der zuständige Bundesminister nach Anhören des Landesschulrates für Kärnten durch Verordnung. Hiebei ist darauf Bedacht zu nehmen, daß den Anforderungen für die Erteilung des Unterrichtes in slowenischer oder in deutscher und slowenischer Unterrichtssprache beziehungsweise für die Erteilung des Slowenischunterrichtes Rechnung getragen wird.
+§ 23. Den Lehrplan für den ergänzenden Unterricht (§ 21) und die näheren Vorschriften für die ergänzenden Prüfungen (§ 22) erläßt der zuständige Bundesminister nach Anhören der Bildungsdirektion für Kärnten durch Verordnung. Hiebei ist darauf Bedacht zu nehmen, daß den Anforderungen für die Erteilung des Unterrichtes in slowenischer oder in deutscher und slowenischer Unterrichtssprache beziehungsweise für die Erteilung des Slowenischunterrichtes Rechnung getragen wird.
 
 ## Art. 5 § 24
 <!-- {"label":"Art. 5 § 24","id":"NOR12118267","since":"1959-04-15"} -->
@@ -218,9 +218,9 @@ language_status: "official"
 § 28. Das Reifezeugnis der Bundesmittelschule mit slowenischer Unterrichtssprache gibt die gleichen Berechtigungen, insbesondere auch hinsichtlich der Zulassung zum Hochschulstudium, wie das Reifezeugnis einer gleichartigen österreichischen Bundesmittelschule mit deutscher Unterrichtssprache.
 
 ## Art. 5 § 29
-<!-- {"label":"Art. 5 § 29","id":"NOR40163023","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"Art. 5 § 29","id":"NOR40196885","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-§ 29. Den Lehrplan und die Reifeprüfungsvorschrift für die Bundesmittelschule mit slowenischer Unterrichtssprache erläßt unter Bedachtnahme auf die für die österreichischen Mittelschulen allgemein geltenden Lehrpläne und Reifeprüfungsvorschriften und unter Zugrundelegung der in diesem Artikel festgesetzten Bestimmungen der zuständige Bundesminister nach Anhören des Landesschulrates für Kärnten durch Verordnung.
+§ 29. Den Lehrplan und die Reifeprüfungsvorschrift für die Bundesmittelschule mit slowenischer Unterrichtssprache erläßt unter Bedachtnahme auf die für die österreichischen Mittelschulen allgemein geltenden Lehrpläne und Reifeprüfungsvorschriften und unter Zugrundelegung der in diesem Artikel festgesetzten Bestimmungen der zuständige Bundesminister nach Anhören der Bildungsdirektion für Kärnten durch Verordnung.
 
 ## Art. 5 § 30
 <!-- {"label":"Art. 5 § 30","id":"NOR12118273","since":"1959-04-15"} -->
@@ -237,11 +237,11 @@ language_status: "official"
 (3) Mit der Vollziehung dieses Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, sowie mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 B-VG zustehenden Rechte auf den durch dieses Bundesgesetz geregelten Gebieten ist der Bundesminister für Unterricht, Kunst und Sport betraut.
 
 ## Art. 6 § 31
-<!-- {"label":"Art. 6 § 31","id":"NOR12118274","since":"1990-07-14","amended_by":"BGBl. Nr. 420/1990"} -->
+<!-- {"label":"Art. 6 § 31","id":"NOR40196886","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Artikel VI.**
 **Schulaufsicht.**
-§ 31. Beim Landesschulrat für Kärnten ist eine Abteilung für die Angelegenheiten
+§ 31. Bei der Bildungsdirektion für Kärnten ist eine Abteilung für die Angelegenheiten
 - a) der Volks- und Hauptschulen mit slowenischer Unterrichtssprache,
 - b) des Unterrichtes in slowenischer Sprache an den zweisprachigen Volksschulen (Volksschulklassen, Volksschulabteilungen) und an den slowenischsprachigen Hauptschulabteilungen, sowie
 - c) der Bundesmittelschule mit slowenischer Unterrichtssprache und der zweisprachigen Handelsakademie
