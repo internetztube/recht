@@ -78,11 +78,11 @@ language_status: "official"
 (4) Eine Vereinbarung, durch welche der Versicherungsnehmer darauf verzichtet, den Vertrag wegen Irrtums anzufechten, ist unwirksam.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40200782","since":"2018-10-01","amended_by":"BGBl. I Nr. 16/2018"} -->
+<!-- {"label":"§ 5a","id":"NOR40204671","since":"2019-01-01","amended_by":"BGBl. I Nr. 51/2018"} -->
 
 **Elektronische Kommunikation**
 § 5a. (1) Die Vereinbarung der elektronischen Kommunikation bedarf der ausdrücklichen Zustimmung des Versicherungsnehmers, die gesondert erklärt werden muss. Sie kann von jeder der Vertragsparteien jederzeit widerrufen werden. Auf dieses Recht ist der Versicherungsnehmer vor Einholung seiner Zustimmung hinzuweisen.
-(2) Bei Vereinbarung der elektronischen Kommunikation können sich die Vertragsparteien die Schriftform nur für Erklärungen, die Bestand oder Inhalt des Versicherungsverhältnisses betreffen, ausbedingen, sofern dies aus Gründen der Rechtssicherheit sachlich gerechtfertigt und für den Versicherungsnehmer nicht gröblich benachteiligend ist. Eine solche Vereinbarung der Schriftform bedarf der ausdrücklichen Zustimmung des Versicherungsnehmers, die gesondert erklärt werden muss.
+(2) Bei Vereinbarung der elektronischen Kommunikation können sich die Vertragsparteien die Schriftform nur für Erklärungen, die Bestand oder Inhalt des Versicherungsverhältnisses betreffen, ausbedingen, sofern dies aus Gründen der Rechtssicherheit sachlich gerechtfertigt und für den Versicherungsnehmer nicht gröblich benachteiligend ist. Eine solche Vereinbarung der Schriftform bedarf der ausdrücklichen Zustimmung des Versicherungsnehmers, die gesondert erklärt werden muss. Die Vereinbarung der Schriftform für Rücktrittserklärungen nach § 5c ist unzulässig.
 (3) Bei Vereinbarung der elektronischen Kommunikation kann der Versicherer Versicherungsbedingungen, Versicherungsscheine nach Maßgabe des § 3 Abs. 1, Erklärungen und andere Informationen, der Versicherungsnehmer Erklärungen und andere Informationen elektronisch übermitteln. Die elektronische Übermittlung durch den Versicherer kann auf einem anderen dauerhaften Datenträger als Papier oder über eine Website (Abs. 9) erfolgen, wenn die übrigen Voraussetzungen des § 128a Abs. 2 Z 1 und Z 2 VAG 2016 erfüllt sind.
 (4) Auch bei Vereinbarung der elektronischen Kommunikation haben die Vertragsparteien das Recht, ihre Erklärungen und Informationen auf Papier zu übermitteln. Macht der Versicherer davon oder vom Recht des Widerrufs dieser Vereinbarung Gebrauch, so muss er den Versicherungsnehmer rechtzeitig elektronisch davon verständigen und ihn dabei auf die Rechtsfolgen des § 10 hinweisen.
 (5) Hat der Versicherungsnehmer Versicherungsbedingungen, Versicherungsscheine, Erklärungen oder andere Informationen nur elektronisch erhalten, so ist ihm auf Verlangen unentgeltlich eine Papierfassung zu überlassen. Auf dieses Recht ist der Versicherungsnehmer vor Einholung seiner Zustimmung zur elektronischen Kommunikation hinzuweisen.
@@ -94,28 +94,30 @@ language_status: "official"
 (11) Die Abs. 1 bis 10 gelten auch für die elektronische Kommunikation zwischen dem Versicherer und einem Versicherten oder einem sonstigen Dritten.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40200783","since":"2018-10-01","amended_by":"BGBl. I Nr. 16/2018"} -->
+<!-- {"label":"§ 5b","id":"NOR40204672","since":"2019-01-01","amended_by":"BGBl. I Nr. 51/2018"} -->
 
 § 5b. (1) Gibt der Versicherungsnehmer seine Vertragserklärung dem Versicherer oder seinem Beauftragten persönlich ab, so hat dieser ihm unverzüglich eine Kopie dieser Vertragserklärung auszuhändigen.
-(2) Der Versicherungsnehmer kann binnen zweier Wochen vom Vertrag zurücktreten, sofern er
-- 1. entgegen Abs. 1 keine Kopie seiner Vertragserklärung erhalten hat,
-- 2. die Versicherungsbedingungen einschließlich der Bestimmungen über die Festsetzung der Prämie, soweit diese nicht im Antrag bestimmt ist, und über vorgesehene Änderungen der Prämie nicht vor Abgabe seiner Vertragserklärung erhalten hat oder
-- 3. die in den § 130, § 135c und § 135e VAG 2016 und, sofern die Vermittlung durch einen Versicherungsvermittler in der Form „Versicherungsagent“ erfolgte, die in den §§ 137f Abs. 7 bis 8 und 137g GewO 1994 unter Beachtung des § 137h GewO 1994 vorgesehenen Mitteilungen nicht erhalten hat.
-(3) Dem Versicherer obliegt der Beweis, daß die in Abs. 2 Z 1 und 2 angeführten Urkunden rechtzeitig ausgefolgt und die in Abs. 2 Z 3 angeführten Mitteilungspflichten rechtzeitig erfüllt worden sind.
-(4) Die Frist zum Rücktritt nach Abs. 2 beginnt erst zu laufen, wenn die in Abs. 2 Z 3 angeführten Mitteilungspflichten erfüllt worden sind, dem Versicherungsnehmer der Versicherungsschein und die Versicherungsbedingungen ausgefolgt worden sind und er über sein Rücktrittsrecht belehrt worden ist.
-(5) Der Rücktritt bedarf zu seiner Rechtwirksamkeit der geschriebenen Form; es genügt, wenn die Erklärung innerhalb der Frist abgesendet wird. Das Rücktrittsrecht erlischt spätestens einen Monat nach Zugang des Versicherungsscheins einschließlich einer Belehrung über das Rücktrittsrecht. Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm hiefür die ihrer Dauer entsprechende Prämie.
-(6) Das Rücktrittsrecht gilt nicht, wenn die Vertragslaufzeit weniger als sechs Monate beträgt.
+(Anm.: Abs. 2 bis 6 aufgehoben durch Art. 1 Z 2, BGBl. I Nr. 51/2018)
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR40200784","since":"2018-10-01","amended_by":"BGBl. I Nr. 16/2018"} -->
+<!-- {"label":"§ 5c","id":"NOR40204673","since":"2019-01-01","amended_by":"BGBl. I Nr. 51/2018"} -->
 
-§ 5c. (1) Ist der Versicherungsnehmer Verbraucher (§ 1 Abs. 1 Z 2 KSchG), so kann er vom Versicherungsvertrag oder seiner Vertragserklärung ohne Angabe von Gründen binnen 14 Tagen in geschriebener Form zurücktreten. Hat der Versicherer dem Versicherungsnehmer vorläufige Deckung gewährt, so gebührt ihm dafür die ihrer Dauer entsprechende Prämie.
-(2) Die Frist zur Ausübung des Rücktrittsrechts beginnt mit dem Tag zu laufen, an dem dem Versicherungsnehmer
-- 1. der Versicherungsschein und die Versicherungsbedingungen einschließlich der Bestimmungen über die Prämienfestsetzung oder änderung,
-- 2. die in § 130, § 135c und § 135e VAG 2016 sowie in den §§ 137f Abs. 7 und 8 und 137g in Verbindung mit § 137h GewO 1994 vorgesehenen Informationen und
-- 3. eine Belehrung über das Rücktrittsrecht
-zugegangen sind.
-(3) Das Rücktrittsrecht nach Abs. 1 steht dem Versicherungsnehmer nicht zu, wenn die Vertragslaufzeit weniger als sechs Monate beträgt. Es erlischt spätestens einen Monat nach dem Zugang des Versicherungsscheins und einer Belehrung über das Rücktrittsrecht.
+**Rücktrittsrecht**
+§ 5c. (1) Der Versicherungsnehmer kann vom Versicherungsvertrag innerhalb von 14 Tagen, bei Lebensversicherungen innerhalb von 30 Tagen, ohne Angabe von Gründen zurücktreten.
+(2) Die Frist für die Ausübung des Rücktrittsrechts beginnt mit dem Tag, an dem der Versicherungsvertrag zustande gekommen ist und der Versicherungsnehmer darüber informiert worden ist, jedoch nicht bevor der Versicherungsnehmer folgende Informationen erhalten hat:
+- 1. den Versicherungsschein (§ 3),
+- 2. die Versicherungsbedingungen,
+- 3. die Bestimmungen über die Festsetzung der Prämie, soweit diese nicht im Antrag bestimmt ist, und über vorgesehene Änderungen der Prämie sowie
+- 4. eine Belehrung über das Rücktrittsrecht (Abs. 3).
+(3) Die nach Abs. 2 Z 4 zu erteilende Rücktrittsbelehrung muss enthalten:
+- 1. Informationen über die Rücktrittsfrist und deren Beginn,
+- 2. die Anschrift des Adressaten der Rücktrittserklärung,
+- 3. einen Hinweis auf die Regelungen der Abs. 4 bis 6.
+Die Rücktrittsbelehrung genügt jedenfalls diesen Anforderungen, wenn das Muster gemäß Anlage A verwendet wird.
+(4) Der Rücktritt ist in geschriebener Form gegenüber dem Versicherer zu erklären. § 45 Abs. 1 Z 2 bleibt unberührt. Die Rücktrittsfrist ist gewahrt, wenn die Rücktrittserklärung innerhalb der Frist abgesendet wird.
+(5) Das Rücktrittsrecht erlischt spätestens einen Monat nach Zugang des Versicherungsscheins einschließlich einer Belehrung über das Rücktrittsrecht.
+(6) Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm die der Dauer der Deckung entsprechende Prämie.
+(7) Die vorstehenden Absätze gelten nicht für Versicherungsverträge über Großrisiken gemäß § 5 Z 34 VAG 2016.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40138451","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
@@ -227,10 +229,10 @@ unerläßlich ist. Das Verbot der Verarbeitung von Daten aus genetischen Analyse
 § 15. Soweit sich die Versicherung auf unpfändbare Sachen bezieht, kann die Forderung aus der Versicherung nur an solche Gläubiger des Versicherungsnehmers übertragen werden, die diesem zum Ersatz der zerstörten oder beschädigten Sachen andere Sachen geliefert haben. Die Zwangsvollstreckung in die Forderung aus der Versicherung unterliegt denselben Beschränkungen.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40144618","since":"2013-01-12","amended_by":"BGBl. I Nr. 12/2013"} -->
+<!-- {"label":"§ 15a","id":"NOR40204674","since":"2019-01-01","amended_by":"BGBl. I Nr. 51/2018"} -->
 
 § 15a. (1) Auf eine Vereinbarung, die von den Vorschriften der § 1a, § 1b, § 1c, § 1d, § 3, § 5 Abs. 1 bis 3, § 5a, § 5b, § 5c, § 6 Abs. 1 bis 3 und Abs. 5, § 8 Abs. 2 und 3, § 11, § 11a, § 11b, § 11c, § 11d, § 12 und § 14 zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen.
-(2) Wenn die Vertragsparteien nicht die elektronische Kommunikation (§ 5a) vereinbart haben, können sie die Schriftform ausbedingen, sofern dies aus Gründen der Rechtssicherheit sachlich gerechtfertigt und für den Versicherungsnehmer nicht gröblich benachteiligend ist. Eine solche Vereinbarung der Schriftform bedarf der ausdrücklichen Zustimmung des Versicherungsnehmers, die gesondert erklärt werden muss.
+(2) Wenn die Vertragsparteien nicht die elektronische Kommunikation (§ 5a) vereinbart haben, können sie die Schriftform ausbedingen, sofern dies aus Gründen der Rechtssicherheit sachlich gerechtfertigt und für den Versicherungsnehmer nicht gröblich benachteiligend ist. Eine solche Vereinbarung der Schriftform bedarf der ausdrücklichen Zustimmung des Versicherungsnehmers, die gesondert erklärt werden muss. Die Vereinbarung der Schriftform für Rücktrittserklärungen nach § 5c ist unzulässig.
 
 ## § 15b
 <!-- {"label":"§ 15b","id":"NOR12039848","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
@@ -1291,14 +1293,6 @@ unerläßlich ist. Das Verbot der Verarbeitung von Daten aus genetischen Analyse
 § 165. (1) Sind laufende Prämien zu entrichten, so kann der Versicherungsnehmer das Versicherungsverhältnis jederzeit für den Schluß der laufenden Versicherungsperiode kündigen.
 (2) Ist eine Kapitalversicherung für den Todesfall in der Art genommen, daß der Eintritt der Verpflichtung des Versicherers zur Zahlung des vereinbarten Kapitals gewiß ist, so steht das Kündigungsrecht dem Versicherungsnehmer auch dann zu, wenn die Prämie in einer einmaligen Zahlung besteht.
 
-## § 165a
-<!-- {"label":"§ 165a","id":"NOR40200794","since":"2018-10-01"} -->
-
-§ 165a. (1) Der Versicherungsnehmer ist berechtigt, binnen 30 Tagen nach seiner Verständigung vom Zustandekommen des Vertrags von diesem zurückzutreten. Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm hiefür die ihrer Dauer entsprechende Prämie.
-(2) Hat der Versicherer der Verpflichtung zur Bekanntgabe seiner Anschrift (§ 130 Abs. 1 Z 1 VAG 2016) nicht entsprochen, so beginnt die Frist zum Rücktritt nach Abs. 1 nicht zu laufen, bevor dem Versicherungsnehmer diese Anschrift bekannt wird.
-(2a) Ist der Versicherungsnehmer Verbraucher (§ 1 Abs. 1 Z 2 KSchG), so beginnt die Frist zum Rücktritt nach Abs. 1 und 2 erst dann zu laufen, wenn er auch über dieses Rücktrittsrecht belehrt worden ist.
-(3) Die vorstehenden Absätze gelten nicht für Gruppenversicherungsverträge und für Verträge mit einer Laufzeit von höchstens sechs Monaten.
-
 ## § 166
 <!-- {"label":"§ 166","id":"NOR12026604","since":"1959-04-06"} -->
 
@@ -1359,16 +1353,19 @@ unerläßlich ist. Das Verbot der Verarbeitung von Daten aus genetischen Analyse
 (3) Die im § 39 vorgesehene Bestimmung einer Zahlungsfrist muß einen Hinweis auf die eintretende Umwandlung der Versicherung enthalten.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40138470","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+<!-- {"label":"§ 176","id":"NOR40204675","since":"2019-01-01","amended_by":"BGBl. I Nr. 51/2018"} -->
 
 § 176. (1) Wird eine Kapitalversicherung für den Todesfall, die in der Art genommen ist, daß der Eintritt der Verpflichtung des Versicherers zur Zahlung des vereinbarten Kapitals gewiß ist, durch Rücktritt, Kündigung oder Anfechtung aufgehoben, so hat der Versicherer den auf die Versicherung entfallenden Rückkaufswert zu erstatten.
+(Anm.: (1a)) Sind nicht alle Voraussetzungen für den Beginn der Rücktrittsfrist gemäß § 5c Abs. 2 erfüllt, so gebührt dem Versicherungsnehmer bei einem Rücktritt von einer Kapitalversicherung
+- – innerhalb eines Jahres nach Vertragsabschluss die für das erste Jahr gezahlten Prämien;
+- – ab dem zweiten bis zum Ablauf des fünften Jahres nach Vertragsabschluss der Rückkaufswert ohne Berücksichtigung der tariflichen Abschlusskosten und des Abzugs gemäß § 176 Abs. 4. Trägt der Versicherungsnehmer das Veranlagungsrisiko, so kann der Versicherer allfällige bis zum Rücktritt eingetretene Veranlagungsverluste berücksichtigen.
 (2) Das gleiche gilt bei einer Versicherung der in Abs. 1 bezeichneten Art auch dann, wenn nach dem Eintritt des Versicherungsfalls der Versicherer von der Verpflichtung zur Zahlung des vereinbarten Kapitals frei ist. Im Fall des § 170 Abs. 1 ist jedoch der Versicherer zur Erstattung des Rückkaufswerts nicht verpflichtet.
 (2a) Bei der Berechnung des Rückkaufswertes eines Vertrages, der von einem Versicherungsvermittler (§ 137 Abs. 1 GewO 1994) vermittelt wurde, der zum Zeitpunkt des Versicherungsvertrages nicht in das Register eingetragen war, darf die Provision nicht berücksichtigt werden.
 (2b) Bei der Berechnung der prämienfreien Versicherungsleistung für einen Vertrag, der von einem Versicherungsvermittler (§ 137 Abs. GewO 1994) vermittelt wurde, der zum Zeitpunkt des Versicherungsvertrages nicht in das Register eingetragen war, darf die Provision nicht berücksichtigt werden.
 (3) Der Rückkaufswert ist nach den anerkannten Regeln der Versicherungsmathematik auf Grund der Rechnungsgrundlagen der Prämienkalkulation für den Schluß der laufenden Versicherungsperiode als Zeitwert der Versicherung zu berechnen. Prämienrückstände werden vom Rückkaufswert abgesetzt.
 (4) Der Versicherer ist zu einem Abzug nur berechtigt, wenn dieser vereinbart und angemessen ist.
-(5) Wird eine kapitalbildende Lebensversicherung vor dem Ablauf von fünf Jahren oder einer vereinbarten kürzeren Laufzeit beendet, so dürfen bei der Berechnung des Rückkaufswerts die rechnungsmäßig einmaligen Abschlusskosten höchstens mit jenem Anteil berücksichtigt werden, der dem Verhältnis zwischen der tatsächlichen Laufzeit und dem Zeitraum von fünf Jahren oder der vereinbarten kürzeren Laufzeit entspricht. Ebenso sind diese Kosten bei der Umwandlung in eine prämienfreie Versicherung für die Berechnung der Grundlage der prämienfreien Versicherungsleistung höchstens nach dem Verhältnis zwischen der tatsächlichen Prämienzahlungsdauer und dem Zeitraum von fünf Jahren oder einer vereinbarten kürzeren Prämienzahlungsdauer zu berücksichtigen.
-(6) Der Vermittler hat in den Fällen des Abs. 5 Anspruch auf jenen Teil der Provision samt Nebengebühren, der dem Verhältnis zwischen der tatsächlichen Laufzeit (Prämienzahlungsdauer) und dem Zeitraum von fünf Jahren oder der vereinbarten kürzeren Laufzeit (Prämienzahlungsdauer) entspricht. Eine Vereinbarung, wonach dem Vermittler ein höherer Provisionsanspruch zusteht, ist unwirksam. Der Vermittler hat dem Versicherer eine Provision insoweit zurückzuzahlen, als sie das Ausmaß des anteiligen Provisionsanspruchs übersteigt.Die voranstehenden Bestimmungen sind auf Vereinbarungen, nach denen der Versicherungsnehmer die Provision unmittelbar dem Vermittler zu leisten hat, sinngemäß anzuwenden.
+(5) Wird eine kapitalbildende Lebensversicherung innerhalb des ersten Jahres beendet, so dürfen bei der Berechnung des Rückkaufswerts die rechnungsmäßig einmaligen Abschlusskosten nicht berücksichtigt werden. Wird eine kapitalbildende Lebensversicherung nach dem ersten Jahr und vor dem Ablauf von fünf Jahren oder einer vereinbarten kürzeren Laufzeit beendet, so dürfen bei der Berechnung des Rückkaufswerts die rechnungsmäßig einmaligen Abschlusskosten höchstens mit jenem Anteil berücksichtigt werden, der dem Verhältnis zwischen der tatsächlichen Laufzeit und dem Zeitraum von fünf Jahren oder der vereinbarten kürzeren Laufzeit entspricht. Ebenso sind diese Kosten bei der Umwandlung in eine prämienfreie Versicherung für die Berechnung der Grundlage der prämienfreien Versicherungsleistung höchstens nach dem Verhältnis zwischen der tatsächlichen Prämienzahlungsdauer und dem Zeitraum von fünf Jahren oder einer vereinbarten kürzeren Prämienzahlungsdauer zu berücksichtigen.
+(6) Der Vermittler hat in den Fällen des Abs. 5 erster Satz keinen Anspruch auf Provision samt Nebengebühren. Der Vermittler hat in den Fällen des Abs. 5 zweiter Satz Anspruch auf jenen Teil der Provision samt Nebengebühren, der dem Verhältnis zwischen der tatsächlichen Laufzeit (Prämienzahlungsdauer) und dem Zeitraum von fünf Jahren oder der vereinbarten kürzeren Laufzeit (Prämienzahlungsdauer) entspricht. Eine Vereinbarung, wonach dem Vermittler ein höherer Provisionsanspruch zusteht, ist unwirksam. Der Vermittler hat dem Versicherer eine Provision insoweit zurückzuzahlen, als sie das Ausmaß des anteiligen Provisionsanspruchs übersteigt. Die voranstehenden Bestimmungen sind auf Vereinbarungen, nach denen der Versicherungsnehmer die Provision unmittelbar dem Vermittler zu leisten hat, sinngemäß anzuwenden.
 
 ## § 177
 <!-- {"label":"§ 177","id":"NOR40119970","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
@@ -1383,9 +1380,9 @@ unerläßlich ist. Das Verbot der Verarbeitung von Daten aus genetischen Analyse
 § 177a. Gepfändete Ansprüche aus einem Lebensversicherungsvertrag werden durch Überweisung zur Einziehung verwertet. Diese ermächtigt den betreibenden Gläubiger insbesondere, namens des Verpflichteten das Versicherungsverhältnis zu kündigen.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR40138471","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+<!-- {"label":"§ 178","id":"NOR40204676","since":"2019-01-01","amended_by":"BGBl. I Nr. 51/2018"} -->
 
-§ 178. (1) Auf eine Vereinbarung, die von den Vorschriften der §§ 162 bis 164, der §§ 165, 165a und 169 oder des § 171 Abs. 1 Satz 2 zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen. Jedoch kann für die Kündigung, zu der nach § 165 der Versicherungsnehmer berechtigt ist, geschriebene Form ausbedungen werden; die Schriftform nur unter den Voraussetzungen des § 5a Abs. 2 bei elektronischer Kommunikation bzw. des § 15a Abs. 2 außerhalb der elektronischen Kommunikation.
+§ 178. (1) Auf eine Vereinbarung, die von den Vorschriften der §§ 162 bis 164, der §§ 165 und 169 oder des § 171 Abs. 1 Satz 2 zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen. Jedoch kann für die Kündigung, zu der nach § 165 der Versicherungsnehmer berechtigt ist, geschriebene Form ausbedungen werden; die Schriftform nur unter den Voraussetzungen des § 5a Abs. 2 bei elektronischer Kommunikation bzw. des § 15a Abs. 2 außerhalb der elektronischen Kommunikation.
 (2) Auf eine Vereinbarung, die von den Vorschriften der §§ 172 bis 177 zum Nachteil des Versicherungsnehmers oder des Eintrittsberechtigten abweicht, kann sich der Versicherer nicht berufen.
 
 ## § 178a
@@ -1680,3 +1677,17 @@ Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1
 (Anm.: Z 3 bis Z 7 ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
 - 8. Die Art. VI Z 1 bis 9 lit. a (§§ 7a, 27a, 28, 29, 32, 42 bis 44 und 49 Abs. 1 JN), 10 bis 12 (§§ 51, 52 und 56 JN) und 14 (§ 104 JN), VII Z 1 und 2 (§§ 27 und 29 ZPO), 11 bis 18 (§§ 182, 230, 230a, 239, 240, 243, 260 und 261 ZPO), 24 und 25 (§§ 448 und 451 ZPO), 29, 31 und 32 (§§ 471, 475 und 477 ZPO), 35 (§ 501 ZPO), 44 und 45 (§§ 517 und 518 ZPO) und 49 (§ 550 ZPO), VIII Z 1 bis 3 (§§ 38, 54b und 66 EO), XIII (§ 15b VersVG), XV Z 1 (§ 2 GEG 1962), XVIII (§ 1 des Bundesgesetzes über die Bestimmung der Kosten, die einem durch die Bezirksverwaltungsbehörde vertretenen Minderjährigen in gerichtlichen Verfahren zu ersetzen sind), XXIII (§ 14 KSchG), XXVI Z 1, 3 und 4 (§§ 9, 38 und 44 ASGG soweit sich dessen Abs. 1 nicht auf den § 508 ZPO bezieht), XXVII Z 2 (§ 32 UVG 1985) und XXVIII (§§ 19 und 22 RpflG) sind auf Verfahren anzuwenden, in denen die Klagen oder verfahrenseinleitenden Anträge bei Gericht nach dem 31. Dezember 1997 angebracht werden.
 (Anm.: Z 9 bis Z 20 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40204679","since":"2019-01-01","amended_by":"BGBl. I Nr. 51/2018"} -->
+
+**Anlage A**
+**Belehrung über das Rücktrittsrecht**
+(1) Sie können von Ihrem Versicherungsvertrag innerhalb von [14 Tagen]1 ohne Angabe von Gründen in geschriebener Form (z. B. Brief, Fax, E-Mail) zurücktreten.
+(2) Die Rücktrittsfrist beginnt mit der Verständigung vom Zustandekommen des Versicherungsvertrages (= Zusendung der Polizze bzw. Versicherungsschein), jedoch nicht, bevor Sie den Versicherungsschein und die Versicherungsbedingungen einschließlich der Bestimmungen über die Prämienfestsetzung oder -änderung und diese Belehrung über das Rücktrittsrecht erhalten haben.
+(3) Die Rücktrittserklärung ist zu richten an: […]2. Zur Wahrung der Rücktrittsfrist reicht es aus, dass Sie die Rücktrittserklärung vor Ablauf der Rücktrittsfrist absenden. Die Erklärung ist auch wirksam, wenn sie in den Machtbereich Ihres Versicherungsvertreters gelangt.
+(4) Mit dem Rücktritt enden ein allfällig bereits gewährter Versicherungsschutz und Ihre künftigen Verpflichtungen aus dem Versicherungsvertrag. Hat der Versicherer bereits Deckung gewährt, so gebührt ihm eine der Deckungsdauer entsprechende Prämie. Wenn Sie bereits Prämien an den Versicherer geleistet haben, die über diese Prämie hinausgehen, so hat sie Ihnen der Versicherer ohne Abzüge zurückzuzahlen.
+(5) Ihr Rücktrittsrecht erlischt spätestens einen Monat, nachdem Sie den Versicherungsschein einschließlich dieser Belehrung über das Rücktrittsrecht erhalten haben.
+**Gestaltungshinweise:**
+- 1) Im Fall der Lebensversicherung lautet der Klammerzusatz: „30 Tagen“
+- 2) Hier sind einzusetzen: Name/Firma und ladungsfähige Anschrift des Adressaten der Rücktrittserklärung. Zusätzlich können angegeben werden: Telefaxnummer und E-Mail-Adresse.
