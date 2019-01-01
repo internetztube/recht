@@ -27,20 +27,20 @@ language_status: "official"
 - 6. „ausgegliederte Verwaltungseinrichtungen“ vom Bund verschiedene Rechtsträger, deren Raumbedarf nach den Rechtsvorschriften über den Wirkungsbereich eines haushaltsleitenden Organs einem Eigenbedarf von diesem gleichzuhalten ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40137906","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40210485","since":"2019-01-01","amended_by":"BGBl. I Nr. 96/2018"} -->
 
 **2. Abschnitt**
 **Neuausrichtung der Bundesimmobiliengesellschaft**
 **Unternehmensgegenstand**
-§ 2. (1) Der Bund hält 100 vH der Geschäftsanteile an der auf Grund des BIG-Gesetzes, BGBl. Nr. 419/1992, errichteten Bundesimmobiliengesellschaft mbH. Der Gesellschaftsvertrag der Bundesimmobiliengesellschaft mbH ist dahin abzuändern, dass insbesondere folgender Unternehmensgegenstand vorgesehen wird: die Bereitstellung von Raum für Bundeszwecke allein oder gemeinsam mit Dritten und zu diesem Zweck, unter besonderer Berücksichtigung der Bedürfnisse des Bundes, insbesondere der Erwerb, die Nutzung, die Verwaltung, die Vermietung und die Veräußerung von Liegenschaften und Räumlichkeiten, die Errichtung und die Erhaltung von Bauten, zentrale Gebäudebewirtschaftungsdienstleistungen, sowie die Durchführung sonstiger mit dem Unternehmensgegenstand in Zusammenhang stehender Hilfs- und Nebengeschäfte, diese jedoch unter Ausschluss aller den Bestimmungen des Kreditwesengesetzes unterliegenden Geschäfte.
+§ 2. (1) Die Österreichische Beteiligungs AG (ÖBAG) hält 100 vH der Geschäftsanteile an der auf Grund des BIG-Gesetzes, BGBl. Nr. 419/1992, errichteten Bundesimmobiliengesellschaft mbH. Der Gesellschaftsvertrag der Bundesimmobiliengesellschaft mbH ist dahin abzuändern, dass insbesondere folgender Unternehmensgegenstand vorgesehen wird: die Bereitstellung von Raum für Bundeszwecke allein oder gemeinsam mit Dritten und zu diesem Zweck, unter besonderer Berücksichtigung der Bedürfnisse des Bundes, insbesondere der Erwerb, die Nutzung, die Verwaltung, die Vermietung und die Veräußerung von Liegenschaften und Räumlichkeiten, die Errichtung und die Erhaltung von Bauten, zentrale Gebäudebewirtschaftungsdienstleistungen, sowie die Durchführung sonstiger mit dem Unternehmensgegenstand in Zusammenhang stehender Hilfs- und Nebengeschäfte, diese jedoch unter Ausschluss aller den Bestimmungen des Kreditwesengesetzes unterliegenden Geschäfte.
 (2) Die Bundesimmobiliengesellschaft mbH ist ermächtigt, Liegenschaften an eine zu 100% in ihrem Eigentum stehende Tochtergesellschaft zu übertragen. Ausgenommen davon sind Liegenschaften, die unmittelbar für Bildungszwecke und für Zwecke des Justizvollzuges genutzt werden, soweit es sich dabei nicht um reine Büronutzungen handelt. Die Tochtergesellschaft ist in der Rechtsform einer Gesellschaft mit beschränkter Haftung zu führen.
 (3) Mit der Übertragung von Liegenschaften an eine Tochtergesellschaft gemäß Abs. 2 gehen die der Bundesimmobiliengesellschaft mbH in Bezug auf diese Liegenschaften übertragenen Aufgaben, Rechte und Pflichten gemäß §§ 4, 32 und 33, jedoch mit Ausnahme von § 4 Abs. 2 zweiter Satz, auf diese Tochtergesellschaft über.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40014498","since":"2000-12-30"} -->
+<!-- {"label":"§ 3","id":"NOR40210486","since":"2019-01-01","amended_by":"BGBl. I Nr. 96/2018"} -->
 
 **Aufsichtsrat**
-§ 3. (1) Der Gesellschaftsvertrag hat einen Aufsichtsrat mit höchstens vier Kapitalvertretern vorzusehen, die von der Generalversammlung gewählt werden.
+§ 3. (1) Der Gesellschaftsvertrag hat einen Aufsichtsrat mit höchstens sechs Kapitalvertretern vorzusehen, die von der Generalversammlung gewählt werden.
 (2) Der Gesellschaftsvertrag kann die Bindung bestimmter Rechtsgeschäfte an die Zustimmung des Aufsichtsrates vorsehen. Eine solche Zustimmungsbindung ist jedenfalls für Immobilienverkäufe vorzusehen, die nach Wert oder nach dem kulturellen oder sicherheitspolitischen Stellenwert der zu veräußernden Immobilie als bedeutend anzusehen sind; von derartigen beabsichtigten Veräußerungen ist der Eigentümer im Vorhinein zu informieren.
 
 ## § 4
