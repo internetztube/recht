@@ -79,10 +79,11 @@ language_status: "official"
 § 5. Die in dieser Verordnung zitierten Unterlagen mit technischem Inhalt liegen beim Bundesministerium für Verkehr, Innovation und Technologie während der Amtsstunden zur Einsicht auf.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40025343","since":"2001-12-01"} -->
+<!-- {"label":"§ 6","id":"NOR40211364","since":"2019-01-03","amended_by":"BGBl. II Nr. 4/2019"} -->
 
 **Zeitlicher Geltungsbereich**
 § 6. (1) Die mit den §§ 3 und 4 auferlegten Verpflichtungen bestehen ab dem Zeitpunkt, in dem die Erbringung des Telekommunikationsdienstes aufgenommen wird. Dies gilt sinngemäß auch für jede Erweiterung oder Änderung des Telekommunikationsdienstes oder der Telekommunikationseinrichtungen, mit welchen der Telekommunikationsdienst erbracht wird.
 (2) Betreiber von Telekommunikationseinrichtungen, mittels derer zum Zeitpunkt des In-Kraft-Tretens dieser Verordnung bereits Telekommunikationsdienste erbracht werden, haben die Verpflichtungen gemäß §§ 3 und 4 unverzüglich, spätestens jedoch sechs Monate nach In-Kraft-Treten dieser Verordnung zu erfüllen.
 (3) § 4 Abs. 1 Z 4 tritt mit 1. Jänner 2005 in Kraft.
 (4) § 4 Abs. 2 tritt hinsichtlich der Übermittlung von Vermittlungsdaten mit 1. Jänner 2005 in Kraft.
+(5) § 2 Z 3a und § 4 Abs. 1 Z 4 in der Fassung der Verordnung BGBl. II Nr. 4/2019 treten drei Monate nach deren Kundmachung in Kraft.
