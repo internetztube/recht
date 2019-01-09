@@ -20,6 +20,13 @@ language_status: "official"
 (1) Die Höhe der Gebühren gemäß § 2 des Burgenländischen Lebensmittelkontrollgebührengesetzes - Bgld. LMKGG, LGBl. Nr. 12/2008, in der Fassung des Gesetzes LGBl. Nr. 79/2013, sowie die Höhe der Zuschläge zu den Gebühren werden in der Anlage 1 festgesetzt. Sollte die Zusammenrechnung aller Untersuchungstätigkeiten der Schlachttier- und Fleischuntersuchung die Höhe der Mindestgebühr nicht erreichen, ist die Mindestgebühr zu verrechnen.
 (2) Die Gebühren gemäß Abs. 1 gelten nicht für Großbetriebe im Sinne des § 64 Abs. 4 Lebensmittelsicherheits- und Verbraucherschutzgesetz - LMSVG, BGBl. I Nr. 13/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018.
 
+## § 2
+<!-- {"label":"§ 2","id":"LBG40021637","since":"2019-01-09","amended_by":"LGBl. Nr. 84/2019"} -->
+
+**§ 2**
+**Entschädigung der Aufsichtsorgane**
+Die Höhe der Entschädigung gemäß § 7 Burgenländisches Lebensmittelkontrollgebührengesetz - Bgld. LMKGG, LGBl. Nr. 12/2008, in der Fassung des Gesetzes LGBl. Nr. 73/2019, die den Aufsichtsorganen gebührt, wird in der Anlage 2 festgesetzt. Die darin festgesetzte Mindestentschädigung ist die jedenfalls dem Aufsichtsorgan zustehende Entschädigung für die Durchführung der Schlachttier- und Fleischuntersuchung in einem Betrieb, wenn die nach Anzahl der untersuchten Tiere berechnete Entschädigung geringer wäre, oder die Entschädigung, die dem Aufsichtsorgan je angefangene halbe Stunde im Falle von seitens der oder des Verfügungsberechtigten verursachten Verzögerungen oder Wartezeiten oder dem durch die verfügungsberechtigte Person verursachten gänzlichen Ausbleiben der Untersuchung zusteht.
+
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40020529","since":"2019-01-09"} -->
 
@@ -43,3 +50,8 @@ language_status: "official"
 <!-- {"label":"Anl. 1","id":"LBG40020560","since":"2019-01-09"} -->
 
 **Anlage 1**
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"LBG40021640","since":"2019-01-09","amended_by":"LGBl. Nr. 84/2019"} -->
+
+**Anlage 2**
