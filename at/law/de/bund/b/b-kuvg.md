@@ -3024,6 +3024,12 @@ Hinsichtlich der Z 1 bis 3 gilt dies nur insofern, als Personen aus dem Kreis de
 (10) Abweichend von § 63 Abs. 4 ist von den nach § 1 Abs. 1 Z 37 Versicherten, die am 31. Dezember 2019 bei der Betriebskrankenkasse der Wiener Linien versichert sind, bis zum 31. Dezember 2024 ein Behandlungsbeitrag nicht zu entrichten.
 (11) Abweichend von § 158 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 ist der Abschnitt VII des Achten Teiles des ASVG in der am 31. Dezember 2018 geltenden Fassung bis zum Ablauf des 31. Dezember 2019 weiterhin auf die am 31. Dezember 2018 bestehenden Verwaltungskörper anzuwenden.
 
+## § 256
+<!-- {"label":"§ 256","id":"NOR40211649","since":"2019-01-10","amended_by":"BGBl. I Nr. 7/2019"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 7/2019**
+§ 256. § 65a Abs. 2 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2019 tritt mit 1. Jänner 2019 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
