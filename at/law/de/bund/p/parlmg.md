@@ -13,10 +13,11 @@ language_status: "official"
 # Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40125902","since":"2011-01-01","amended_by":"BGBl. I Nr. 113/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40211270","since":"2019-01-10","amended_by":"BGBl. I Nr. 1/2019"} -->
 
 **Vergütungsanspruch für parlamentarische Mitarbeiterinnen und Mitarbeiter**
 § 1. (1) Jedem Mitglied des Nationalrates, das zur Unterstützung seiner parlamentarischen Tätigkeit einen Dienstvertrag unter Berücksichtigung der Erfordernisse des § 5 oder einen Werkvertrag mit einer physischen Person (Parlamentarischer Mitarbeiter) abgeschlossen hat, gebührt nach den folgenden Bestimmungen eine Vergütung der aus dem Vertrag oder dessen Beendigung erwachsenden Aufwendungen.
+(1a) Jedem Vorsitzenden einer Fraktion im Sinne von § 14 der Geschäftsordnung des Bundesrates, BGBl. Nr. 361/1988 in der geltenden Fassung, der zur Unterstützung seiner parlamentarischen Tätigkeit einen Dienstvertrag unter Berücksichtigung der Erfordernisse des § 5 oder einen Werkvertrag mit einer physischen Person (Parlamentarischer Mitarbeiter) abgeschlossen hat, gebührt nach der sinngemäßen Anwendung der folgenden Bestimmungen eine Vergütung der aus dem Vertrag oder dessen Beendigung erwachsenden Aufwendungen.
 (2) Als parlamentarische Unterstützung im Sinne des Abs. 1 gelten insbesondere die Hilfestellungen im Zusammenhang mit
 - 1. der Vorbereitung aller Aufgaben in den Ausschuß- und Plenarsitzungen des Nationalrates einschließlich der damit zusammenhängenden Aktivitäten,
 - 2. der Wahrnehmung aller sich sonst aus dem Geschäftsordnungsgesetz 1975, BGBl. Nr. 410, oder aus anderen Bundesgesetzen ergebenden Rechte und Pflichten,
