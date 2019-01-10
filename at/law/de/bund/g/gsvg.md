@@ -5512,6 +5512,12 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (2) Der Abschnitt III des Ersten Teiles samt Überschrift, die §§ 43 bis 44 samt Überschriften, der Abschnitt VI des Ersten Teiles samt Überschrift, § 127b Abs. 3, der Abschnitt IV des Dritten Teiles samt Überschrift, die Abschnitte I bis VI, VIII und IX des Vierten Teiles samt Überschriften sowie § 250 samt Überschrift treten mit Ablauf des 31. Dezember 2019 außer Kraft.
 (3) Für die Erstattung von Beiträgen, die vor dem 1. Jänner 2019 entrichtet wurden, sind weiterhin die §§ 36 und 127b in der am 31. Dezember 2019 geltenden Fassung anzuwenden; dies gilt nicht, soweit diese Beiträge zusammen mit Beiträgen, die ab 1. Jänner 2019 entrichtet wurden, für ein bestimmtes Kalenderjahr entrichtet wurden.
 
+## § 374
+<!-- {"label":"§ 374","id":"NOR40211379","since":"2019-01-10","amended_by":"BGBl. I Nr. 7/2019"} -->
+
+**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 7/2019**
+§ 374. § 160 Abs. 1 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2019 tritt mit 1. Jänner 2019 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
