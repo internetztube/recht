@@ -22,12 +22,12 @@ language_status: "official"
 (Anm.: Abs. 3 bis 5 aufgehoben durch BGBl. I Nr. 151/2009)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12053447","since":"1995-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40211344","since":"2019-01-10","amended_by":"BGBl. I Nr. 6/2019"} -->
 
 § 2. Tabakwaren im Sinne dieses Bundesgesetzes sind:
 - 1. Zigaretten;
 - 2. Zigarren und Zigarillos;
-- 3. Rauchtabak (Feinschnitt für selbstgedrehte Zigaretten und anderer Rauchtabak).
+- 3. Rauchtabak (Feinschnitt für selbstgedrehte Zigaretten und anderer Rauchtabak);
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40124362","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -62,7 +62,7 @@ language_status: "official"
   - b) beim Eingang aus Drittgebieten der Ort, an dem die Tabakwaren in sinngemäßer Anwendung von Art. 139 des Zollkodex zu gestellen sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40194198","since":"2018-04-01","amended_by":"BGBl. I Nr. 90/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40211345","since":"2019-01-10","amended_by":"BGBl. I Nr. 6/2019"} -->
 
 **Steuersätze**
 § 4. (1) Die Tabaksteuer beträgt:
@@ -73,7 +73,7 @@ language_status: "official"
 - 3. für Feinschnitt
   - a) wenn die Tabaksteuerschuld nach dem 31. März 2017 und vor dem 1. April 2018 entsteht, 56% des Kleinverkaufspreises, mindestens aber 100 Euro je Kilogramm;
   - b) wenn die Tabaksteuerschuld nach dem 31. März 2018 entsteht, 56% des Kleinverkaufspreises, mindestens aber 110 Euro je Kilogramm;
-- 4. für anderen Rauchtabak 34% des Kleinverkaufspreises.
+- 4. für anderen Rauchtabak 34% des Kleinverkaufspreises;
 (2) Für Zigaretten wird der stückbezogene Steueranteil für zwei Zigaretten erhoben, wenn der Tabakstrang, Filter und Mundstück nicht inbegriffen, eine Länge von mehr als 8 cm, jedoch höchstens 11 cm hat. Wenn der Tabakstrang, Filter und Mundstück nicht inbegriffen, eine Länge von mehr als 11 cm hat, wird darüber hinaus der stückbezogene Steueranteil je weitere begonnene 3 cm Länge erhoben.
 (3) Liegt die Tabaksteuerbelastung je 1 000 Stück Zigaretten einer Preisklasse unter 98% der gesamten Tabaksteuerbelastung der Zigaretten des gewichteten Durchschnittspreises (Abs. 4) oder unter 123 Euro je 1 000 Stück Zigaretten, so beträgt die Tabaksteuer für diese Preisklasse 98% der gesamten Tabaksteuerbelastung der Zigaretten des gewichteten Durchschnittspreises, mindestens jedoch 123 Euro je 1 000 Stück. Abs. 6 letzter Satz ist anzuwenden.
 (4) Der gewichtete durchschnittliche Kleinverkaufspreis von Zigaretten wird aus dem Gesamtwert aller in den steuerrechtlich freien Verkehr überführten Zigaretten auf der Grundlage der Kleinverkaufspreise einschließlich sämtlicher Steuern, geteilt durch die Gesamtmenge der in den steuerrechtlich freien Verkehr überführten Zigaretten, berechnet.
@@ -701,6 +701,12 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 
 § 44p. (1) § 4 Abs. 1 Z 1 und 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2017, treten mit 1. April 2018 in Kraft.
 2) § 4 Abs. 1 Z 1 und 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015, sind weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. April 2018 entstanden ist.
+
+## § 44q
+<!-- {"label":"§ 44q","id":"NOR40211341","since":"2019-01-10","amended_by":"BGBl. I Nr. 6/2019"} -->
+
+§ 44q. (1) § 2 Z 4, § 3 Abs. 7 und 8, § 4 Abs. 1 Z 5, § 4 Abs. 6 bis 8, § 5 Abs. 3, § 11 Abs. 2, § 12 Abs. 1 erster Satz und § 28b, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2019, treten mit 1. April 2019 in Kraft.
+(2) § 4 Abs. 6 und Abs. 7 lit. c, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2019, sind erstmals zum 1. März 2021 für jene Tabakwaren nach § 2 Z 4 anzuwenden, die nach dem 31. Dezember 2019 in den steuerrechtlich freien Verkehr überführt wurden.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12053490","since":"1995-01-01"} -->
