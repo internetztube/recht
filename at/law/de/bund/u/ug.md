@@ -2455,7 +2455,7 @@ und damit die quantitativen Entwicklungen dieser Aspekte zu dokumentieren und na
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40206142","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 143","id":"NOR40211288","since":"2019-01-10","amended_by":"BGBl. I Nr. 3/2019"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -2518,6 +2518,7 @@ und damit die quantitativen Entwicklungen dieser Aspekte zu dokumentieren und na
 (55) Die §§ 60 Abs. 6 und 63 Abs. 1 Z 3, Abs. 10, 10a und 10b in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 sind auf Anträge für die Zulassung zu Studien ab dem Sommersemester 2019 anzuwenden.
 (56) § 29 Abs. 6, § 35, § 35a Abs. 2 und 3 sowie § 35b in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2018 treten an dem Tag in Kraft, der der Kundmachung folgt. § 52 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2018 tritt mit 1. Oktober 2018 in Kraft.
 (57) § 125 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2018 tritt an dem Tag in Kraft, der der Kundmachung folgt. Allfällige vor Inkrafttreten dieser Regelung durch den Bund geleistete und noch nicht refundierte sozialversicherungsrechtliche Überweisungsbeträge sind dem Bund durch die Universität zu ersetzen.
+(58) § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2019 tritt mit 1. Jänner 2019 in Kraft. Für die Universität für Weiterbildung Krems (Donau-Universität Krems) gemäß § 6 Abs. 1 Z 22 ist das Bundesgesetz über die Universität für Weiterbildung Krems (UWK-Gesetz – UWKG), BGBl. I Nr. 22/2004, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 31/2018, anzuwenden.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40202293","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
