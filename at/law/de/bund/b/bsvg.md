@@ -5955,6 +5955,12 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (2) Der Abschnitt III des Ersten Teiles samt Überschrift, die §§ 41 bis 42 samt Überschriften, der Abschnitt VI des Ersten Teiles samt Überschrift, § 118b Abs. 3, der Abschnitt IV des Dritten Teiles samt Überschrift sowie die Abschnitte I bis VI, VIII und IX des Vierten Teiles samt Überschriften treten mit Ablauf des 31. Dezember 2019 außer Kraft.
 (3) Für die Erstattung von Beiträgen, die vor dem 1. Jänner 2019 entrichtet wurden, sind weiterhin die §§ 33c und 118b in der am 31. Dezember 2019 geltenden Fassung anzuwenden; dies gilt nicht, soweit diese Beiträge zusammen mit Beiträgen, die ab 1. Jänner 2019 entrichtet wurden, für ein bestimmtes Kalenderjahr entrichtet wurden.
 
+## § 367
+<!-- {"label":"§ 367","id":"NOR40211485","since":"2019-01-10","amended_by":"BGBl. I Nr. 7/2019"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 7/2019**
+§ 367. § 152 Abs. 1 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2019 tritt mit 1. Jänner 2019 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
