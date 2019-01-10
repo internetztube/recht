@@ -139,10 +139,10 @@ Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändl
 (2) Die Gesellschaft führt die Firma „Monopolverwaltungsgesellschaft mit beschränkter Haftung“ (im folgenden Monopolverwaltung GmbH). Ihre Anteile sind zu 100% dem Bund vorbehalten. Die Verwaltung der Anteilsrechte für den Bund obliegt dem Bundesminister für Finanzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40034631","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
+<!-- {"label":"§ 14","id":"NOR40211330","since":"2019-01-10","amended_by":"BGBl. I Nr. 5/2019"} -->
 
-**Aufgaben und Befugnisse der Monopolverwaltung GmbH**
-§ 14. (1) Zu der Monopolverwaltung, die von der Monopolverwaltung GmbH zu besorgen ist, gehören die Angelegenheiten des Kleinhandels mit Tabakerzeugnissen. Dazu zählen insbesondere die Bestellung einer Zahl von Tabaktrafikanten, die zur Nahversorgung mit Tabakerzeugnissen erforderlich ist, und die damit im Zusammenhang stehenden Angelegenheiten. Sie hat Bewerber um Tabaktrafiken zu beraten und auf die Einhaltung der für den Kleinhandel geltenden Rechtsvorschriften und Bestellungsverträge zu achten. Sie hat alle organisatorischen Vorkehrungen zu treffen, um diese Aufgaben erfüllen zu können.
+**Aufgaben, Ziele und Befugnisse der Monopolverwaltung GmbH**
+§ 14. (1) Zu der Monopolverwaltung, die von der Monopolverwaltung GmbH zu besorgen ist, gehören die Angelegenheiten des Kleinhandels mit Tabakerzeugnissen unter Verfolgung von gesundheits-, sozial- und fiskalpolitischen Zielsetzungen. Dazu zählen insbesondere die Bestellung einer Zahl von Tabaktrafikanten, die zur Nahversorgung mit Tabakerzeugnissen erforderlich ist, und die damit im Zusammenhang stehenden Angelegenheiten. Die Monopolverwaltung GmbH hat Bewerber um Tabaktrafiken zu beraten und auf die Einhaltung der für den Kleinhandel geltenden Rechtsvorschriften und Bestellungsverträge zu achten. Sie hat durch unterstützende Tätigkeiten zur Gewährleistung eines den gesetzlichen Vorschriften entsprechenden Handelsverkehrs mit Tabakerzeugnissen beizutragen und ist Ausgabestelle nach Art. 3 der Durchführungsverordnung (EU) 2018/574 der Kommission über technische Standards für die Errichtung und den Betrieb eines Rückverfolgbarkeitssystems für Tabakerzeugnisse, ABl. EU Nr. L 96 vom 16.4.2018, S. 7. Sie hat alle organisatorischen Vorkehrungen zu treffen, um diese Aufgaben erfüllen zu können.
 (2) Soweit die der Monopolverwaltung GmbH übertragenen Aufgaben nach dem Tabakmonopolgesetz 1968, BGBl. Nr. 38, der Austria Tabak Aktiengesellschaft (Monopolverwaltungsstellen) übertragen waren, gehen diese auf die Monopolverwaltung GmbH über. Die zur Durchführung der Aufgaben erforderlichen Daten und Unterlagen sind der Gesellschaft unentgeltlich zu übertragen.
 (3) Die Gesellschaft hat in der erforderlichen Anzahl Außenstellen einzurichten.
 (4) Die Gesellschaft hat ihre Geschäfte nach den Grundsätzen der Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit zu führen.
@@ -176,7 +176,7 @@ Den Vorsitz führt das vom Bundesministerium für Finanzen namhaft gemachte Mitg
 (2) Die Gesellschaft hat jedem Großhändler alle für seine Tätigkeit notwendigen Daten, insbesondere die Bestellung von Tabaktrafikanten und das Erlöschen einer Bestellung ehestmöglich zu übermitteln.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12054697","since":"1996-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40211331","since":"2019-01-10","amended_by":"BGBl. I Nr. 5/2019"} -->
 
 **Entgelte**
 § 16. (1) Die Monopolverwaltung GmbH hat für ihre Leistungen Entgelte zu verlangen. Solche Entgelte sind
@@ -185,6 +185,7 @@ Den Vorsitz führt das vom Bundesministerium für Finanzen namhaft gemachte Mitg
 zu leisten.
 (2) Die Höhe der Entgelte ist in einer von der Gesellschaft mit Zustimmung des Bundesministers für Finanzen zu erlassenden Entgeltordnung so festzulegen, daß die Gesellschaft voraussichtlich ihre Kosten decken kann. Die Entgeltordnung und jede Änderung sind von der Gesellschaft im Amtsblatt zur Wiener Zeitung zu veröffentlichen. Darin ist auch die Form der Abfuhr und der Verrechnung der Entgelte zu regeln.
 (3) Schuldner der nach Abs. 1 zu leistenden Entgelte sind der Tabaktrafikant und der Bewerber um eine Tabaktrafik. Die nach Abs. 1 Z 2 zu leistenden Entgelte sind durch den Großhändler dem Tabaktrafikanten anläßlich der Lieferung der Tabakerzeugnisse in Rechnung zu stellen und spätestens bis zum 25. des Kalendermonats, der dem Monat der Lieferung folgt, vom Großhändler an die Gesellschaft abzuführen. Das Risiko der Einbringlichkeit der vom Großhändler in Rechnung gestellten Entgelte trägt die Monopolverwaltung GmbH. Der Großhändler und der Tabaktrafikant sind verpflichtet, über Verlangen der Gesellschaft die erforderlichen Auskünfte zu erteilen.
+(4) Die Monopolverwaltung GmbH hat für ihre Leistungen als für das Generieren und die Ausgabe von individuellen Erkennungsmerkmalen zuständige Ausgabestelle (§ 14 Abs. 1) Ausgabeentgelte zu verlangen. Schuldner der Ausgabeentgelte sind die im Art. 6 der Durchführungsverordnung (EU) 2018/574 angeführten Hersteller und Importeure. Die Entgelte sind in der nach Abs. 2 zu erlassenden Entgeltordnung festzulegen und müssen diskriminierungsfrei und im Verhältnis zur Anzahl der generierten und an die Wirtschaftsteilnehmer ausgegebenen individuellen Erkennungsmerkmale angemessen sein und der Art der Zustellung Rechnung tragen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40190054","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
@@ -636,3 +637,8 @@ Dieser Zuschlag ist jeweils dem Solidaritäts- und Strukturfonds für Tabaktrafi
 <!-- {"label":"§ 47i","id":"NOR40194201","since":"2017-07-18","amended_by":"BGBl. I Nr. 90/2017"} -->
 
 § 47i. § 38 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2017 tritt mit 1. August 2017 in Kraft.
+
+## § 47j
+<!-- {"label":"§ 47j","id":"NOR40211333","since":"2019-01-10","amended_by":"BGBl. I Nr. 5/2019"} -->
+
+§ 47j. § 9 Abs. 1 zweiter Satz, § 11 Abs. 1, § 38 Abs. 3 Z 4a und Abs. 4 Z 4a und § 38 Abs. 5 letzter Satz und Abs. 6, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2019, treten mit 1. April 2019 in Kraft.
