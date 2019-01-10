@@ -62,7 +62,7 @@ language_status: "official"
 (5) Die Österreichische Ärztekammer hat dem Bundesminister für Gesundheit jährlich bis längstens 31. Jänner schriftlich über die Entwicklungen bei der Organisation und Durchführung der Weiterbildung in den Bundesländern im vorangegangenen Kalenderjahr zu berichten. Der Bericht hat jeweils auch die Zahl jener Ärzte/Ärztinnen und Amtsärzte/Amtsärztinnen mit einzuschließen, die im Berichtsjahr die Weiterbildung im Rahmen der Basismodule begonnen, fortgesetzt oder abgeschlossen haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40198777","since":"2018-01-01","amended_by":"BGBl. II Nr. 293/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40211666","since":"2019-01-10","amended_by":"BGBl. II Nr. 11/2019"} -->
 
 **Liste der zur Substitutionsbehandlung qualifizierten Ärzte und Ärztinnen**
 § 5. (1) Ärzte und Ärztinnen, die beabsichtigen, sich im Rahmen ihrer Berufsausübung der Substitutionsbehandlung zuzuwenden, haben der Bezirksverwaltungsbehörde das Vorliegen der entsprechenden Qualifikation nachzuweisen. Die Zuständigkeit der Bezirksverwaltungsbehörde richtet sich nach dem Berufssitz oder Dienstort, an dem sich der Arzt oder die Ärztin der Durchführung der Substitutionsbehandlung zuwenden will.
@@ -78,8 +78,10 @@ language_status: "official"
 - 5. Berufssitz oder Dienstort, an dem der Arzt oder die Ärztin die Substitutionsbehandlung durchführt,
 - 6. Art der Qualifikation (Indikation und Einstellung, ausschließlich Weiterbehandlung),
 - 7. Datum der Eintragung in die Liste sowie jeder Änderung.
-Die Liste ist auf einer vom Bundesministerium für Gesundheit und Frauen dafür zur Verfügung gestellten und entsprechend dem Stand der Technik gesicherten, nach Bundesländern und Bezirken gegliederten Datenbank zu führen und vom Bundesministerium für Gesundheit und Frauen hinsichtlich der Daten gemäß Z 1 und 3 bis 6 der Öffentlichkeit in der jeweils aktuellen Fassung in elektronischer Form zugänglich zu machen.
-(3a) Das Bundesministerium für Gesundheit und Frauen darf die Daten gemäß Abs. 3 Z 1, 3 und 5 für den online-Betrieb des bundesweiten Substitutionsregisters gemäß § 25 Abs. 2 in Verbindung mit § 24b Abs. 1 Z 2 des Suchtmittelgesetzes verwenden.
+Die Liste ist auf einer vom Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz dafür zur Verfügung gestellten und entsprechend dem Stand der Technik gesicherten, nach Bundesländern und Bezirken gegliederten Datenbank zu führen und vom Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz hinsichtlich der Daten gemäß Z 1 und 3 bis 6 der Öffentlichkeit in der jeweils aktuellen Fassung in elektronischer Form zugänglich zu machen.
+(3a) Das Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz darf die Daten gemäß Abs. 3 Z 1, 3 und 5 für den online-Betrieb des bundesweiten Substitutionsregisters gemäß § 25 Abs. 2 in Verbindung mit § 24b Abs. 1 Z 2 des Suchtmittelgesetzes verarbeiten.
+(3b) Bezirksverwaltungsbehörden dürfen personenbezogene Daten gemäß Abs. 3 insoweit verarbeiten, als diese für die Erreichung der in dieser Verordnung festgelegten Zwecke erforderlich sind.
+(3c) Die Erfüllung von Informations-, Auskunfts-, Berichtigungs- und Löschungspflichten sowie sonstiger Pflichten nach der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, obliegt jeder Bezirksverwaltungsbehörde hinsichtlich jener Daten, die im Zusammenhang mit den von ihr geführten Verfahren oder den von ihr gesetzten Maßnahmen verarbeitet wurden.
 (4) Die Bezirksverwaltungsbehörde hat im In- oder Ausland absolvierte Weiterbildungszeiten nach Anhörung der Österreichischen Ärztekammer unter der Voraussetzung der Gleichwertigkeit auf die für die Basisweiterbildung vorgesehene Dauer anzurechnen. Als gleichwertig gilt eine im In- oder Ausland absolvierte Weiterbildung, wenn sie die umfassende Qualifikation für Indikationstellung und Einstellung (§ 3 Abs. 1) oder die für die Weiterbehandlung (§ 3 Abs. 1a) erforderlichen Kenntnisse vermittelt hat.
 
 ## § 6
@@ -120,7 +122,7 @@ Die Liste ist auf einer vom Bundesministerium für Gesundheit und Frauen dafür 
 (2) Der Arzt oder die Ärztin hat der Bezirksverwaltungsbehörde unverzüglich jede Änderung von Umständen, die seine/ihre Eintragung in die jeweilige Liste betreffen, mitzuteilen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40198778","since":"2017-10-31","amended_by":"BGBl. II Nr. 293/2017"} -->
+<!-- {"label":"§ 9","id":"NOR40211667","since":"2019-01-10","amended_by":"BGBl. II Nr. 11/2019"} -->
 
 **Übergangs- und In-Kraft-Tretensbestimmungen**
 § 9. (1) Diese Verordnung tritt mit 1. März 2007 in Kraft.
@@ -134,3 +136,4 @@ Die Liste ist auf einer vom Bundesministerium für Gesundheit und Frauen dafür 
 (9) Bis zum Ablauf des 31.12.2010 ist der amtsärztlichen Weiterbildung gemäß § 1 Abs. 3 eine ununterbrochene amtsärztliche Tätigkeit im Bereich der Kontrolle der Substitutionsbehandlung in der Dauer von zumindest sechs Monaten gleichzuhalten, sofern deren Ende nicht länger als zwölf Monate zurückliegt.
 (10) Die Einräumung des Zugangs gemäß § 5 Abs. 3a Z 1 lit. g in der Fassung der Novelle BGBl. II Nr. 179/2011 wird für die in die Ärzteliste eingetragenen Ärzte und Ärztinnen und für die Krankenanstalten mit der in Betriebnahme des eHealth-Verzeichnisdienstes (eHVD) durch den Bundesminister für Gesundheit wirksam.
 (11) § 4 Abs. 2a, § 5 Abs. 3 und Abs. 3a (neu) sowie § 7a in der Fassung der Verordnung BGBl. II Nr. 293/2017 treten mit 01. Jänner 2018 in Kraft. § 5 Abs. 3a bis 3c in der Fassung der Verordung BGBl. II Nr. 179/2011 tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
+(12) § 5 Abs. 3, 3a, 3b und 3c treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 11/2019 in Kraft.
