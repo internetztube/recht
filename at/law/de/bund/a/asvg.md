@@ -1004,11 +1004,11 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 11,95 €)
 (6) Die Dienstgeber haben die Adresse der Arbeitsstätte am 31. Dezember oder am letzten Beschäftigungstag des Jahres zu melden. Die Meldung hat mittels elektronischer Datenfernübertragung bis Ende Februar des folgenden Kalenderjahres zu erfolgen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40176636","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 35","id":"NOR40211780","since":"2019-01-10","amended_by":"BGBl. I Nr. 8/2019"} -->
 
 **Dienstgeber**
 § 35. (1) Als Dienstgeber im Sinne dieses Bundesgesetzes gilt derjenige, für dessen Rechnung der Betrieb (die Verwaltung, die Hauswirtschaft, die Tätigkeit) geführt wird, in dem der Dienstnehmer (Lehrling) in einem Beschäftigungs(Lehr)verhältnis steht, auch wenn der Dienstgeber den Dienstnehmer durch Mittelspersonen in Dienst genommen hat oder ihn ganz oder teilweise auf Leistungen Dritter an Stelle des Entgeltes verweist. Dies gilt entsprechend auch für die gemäß § 4 Abs. 1 Z. 3 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen.
-(2) Bei den nach § 4 Abs. 1 Z 4 und 5 Pflichtversicherten sowie den nach § 8 Abs. 1 Z 3 lit. c und m Teilversicherten gilt der Träger der Einrichtung, in der die Ausbildung, Beschäftigungstherapie oder Unterbringung erfolgt, bei den nach § 4 Abs. 1 Z 8 Pflichtversicherten der Versicherungsträger, der die berufliche Ausbildung gewährt, bei den nach § 4 Abs. 1 Z 9 Pflichtversicherten die Entwicklungshilfeorganisation, bei der die Versicherten beschäftigt oder ausgebildet werden, bei den nach § 4 Abs. 1 Z 11 und § 8 Abs. 1 Z 4a Pflichtversicherten der jeweilige Träger nach dem Freiwilligengesetz als Dienstgeber. Bei Heimarbeitern (§ 4 Abs. 1 Z. 7) gilt als Dienstgeber der Auftraggeber im Sinne der gesetzlichen Vorschriften über die Heimarbeit, auch wenn sich der Auftraggeber zur Weitergabe der Arbeit an die Heimarbeiter einer Mittelsperson bedient. Bei den im § 3 Abs. 3 vorletzter Satz genannten Personen gilt der Beschäftiger im Sinne des § 3 Abs. 3 des Arbeitskräfteüberlassungsgesetzes als Dienstgeber.
+(2) Bei den nach § 4 Abs. 1 Z 4 und 5 Pflichtversicherten sowie den nach § 8 Abs. 1 Z 3 lit. c und m Teilversicherten gilt der Träger der Einrichtung, in der die Ausbildung, Beschäftigungstherapie oder Unterbringung erfolgt, bei den nach § 4 Abs. 1 Z 8 Pflichtversicherten der Versicherungsträger, der die berufliche Ausbildung gewährt, bei den nach § 4 Abs. 1 Z 9 Pflichtversicherten die Entwicklungshilfeorganisation, bei der die Versicherten beschäftigt oder ausgebildet werden, bei den nach § 4 Abs. 1 Z 11 und § 8 Abs. 1 Z 4a Pflichtversicherten der jeweilige Träger nach dem Freiwilligengesetz als Dienstgeber. Bei Heimarbeitern (§ 4 Abs. 1 Z. 7) gilt als Dienstgeber der Auftraggeber im Sinne der gesetzlichen Vorschriften über die Heimarbeit, auch wenn sich der Auftraggeber zur Weitergabe der Arbeit an die Heimarbeiter einer Mittelsperson bedient. Bei den im § 3 Abs. 3 vorletzter Satz genannten Personen gilt der Beschäftiger im Sinne des § 3 Abs. 3 des Arbeitskräfteüberlassungsgesetzes als Dienstgeber. Bei der Überlassung von Arbeitskräften innerhalb eines Zusammenschlusses rechtlich selbständiger Unternehmen unter einheitlicher Leitung insbesondere zur Übernahme einer Organfunktion gilt der/die Beschäftiger/in nicht als Dienstgeber/in; dies gilt sinngemäß auch für Körperschaften des öffentlichen Rechts.
 (3) Der Dienstgeber kann die Erfüllung der ihm nach den §§ 33 und 34 obliegenden Pflichten auf Bevollmächtigte übertragen. Name und Anschrift dieser Bevollmächtigten sind unter deren Mitfertigung dem zuständigen Versicherungsträger bekanntzugeben.
 (4) Der Dienstnehmer hat die in den §§ 33 und 34 vorgeschriebenen Meldungen selbst zu erstatten,
 - a) wenn der Dienstgeber die Vorrechte der Exterritorialität genießt oder wenn dem Dienstgeber im Zusammenhang mit einem zwischenstaatlichen Vertrag oder der Mitgliedschaft Österreichs bei einer internationalen Organisation besondere Privilegien oder Immunitäten eingeräumt sind, oder
@@ -11373,7 +11373,7 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 (4) Der für das Jahr 2015 fällig werdende Bundesbeitrag nach § 74a Abs. 2 und der Kostenersatz nach § 132a Abs. 4 sind vom Bund nicht mehr zu leisten. § 132b Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2015 ist bereits auf im Jahr 2015 durchgeführte Vorsorgeuntersuchungen anzuwenden.
 
 ## § 694
-<!-- {"label":"§ 694","id":"NOR40178799","since":"2015-12-29","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 694","id":"NOR40211784","since":"2019-01-10","amended_by":"BGBl. I Nr. 8/2019"} -->
 
 **Schlussbestimmungen zu Art. 1 Teil 1 des Bundesgesetzes BGBl. I Nr. 162/2015 (86. Novelle)**
 § 694. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 in Kraft:
@@ -11384,6 +11384,7 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 - 2. mit Ablauf des 31. Dezember 2016 § 5 Abs. 1 Z 9.
 (3) War eine Person nach § 3 Abs. 2 lit. f oder nach § 5 Abs. 1 Z 9 in der am 31. Dezember 2016 geltenden Fassung pflichtversichert oder von der Pflichtversicherung befreit und würde § 3 Abs. 2 lit. f in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 oder die Aufhebung des § 5 Abs. 1 Z 9 eine bestehende Pflichtversicherung oder Befreiung von der Pflichtversicherung beenden, so bleibt die bisherige Pflichtversicherung oder Befreiung von der Pflichtversicherung so lange aufrecht, als das zugrunde liegende Dienstverhältnis fortbesteht, es sei denn, die betreffende Person wünscht die Anwendung der Rechtslage in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015; eine solche Erklärung ist bis zum 31. März 2017 abzugeben und bewirkt die Anwendung der neuen Rechtslage ab dem 1. Jänner 2017.
 (4) Auf Immobilienfonds, in die vor dem 1. Jänner 2016 veranlagt worden ist, ist § 446 in der am 31. Dezember 2015 geltenden Fassung weiterhin anzuwenden.
+(5) § 49 Abs. 3 Z 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 ist auch auf Sachverhalte anzuwenden, die vor dem 1. Jänner 2016 verwirklicht wurden, wenn über diese noch keine rechtskräftige Entscheidung im Verfahren in Verwaltungssachen vorliegt.
 
 ## § 695
 <!-- {"label":"§ 695","id":"NOR40181331","since":"2016-07-01","amended_by":"BGBl. I Nr. 44/2016"} -->
@@ -11711,6 +11712,15 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 98/2018**
 § 721. § 41a in der Fassung des Bundesgesetzes, BGBl. I Nr. 98/2018, tritt mit 1. Jänner 2020 in Kraft.
+
+## § 722
+<!-- {"label":"§ 722","id":"NOR40211785","since":"2019-01-10","amended_by":"BGBl. I Nr. 8/2019"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 8/2019**
+§ 722. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2019 in Kraft:
+- 1. mit 1. Jänner 2019 die §§ 58 Abs. 1a und 302 Abs. 1 Z 1a;
+- 2. mit 1. Juli 2019 § 5 Abs. 1 Z 16 und 17.
+(2) § 5 Abs. 1 Z 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2019 ist auch auf Sachverhalte anzuwenden, die vor dem 1. Juli 2019 verwirklicht wurden, wenn über diese noch keine rechtskräftige Entscheidung im Verfahren in Verwaltungssachen vorliegt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
