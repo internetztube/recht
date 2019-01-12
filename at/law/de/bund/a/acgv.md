@@ -42,7 +42,7 @@ language_status: "official"
 § 5. Die Gebühr ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die gebührenpflichtige Tätigkeit jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40206294","since":"2018-08-25","amended_by":"BGBl. II Nr. 213/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40211874","since":"2019-01-12","amended_by":"BGBl. II Nr. 13/2018"} -->
 
 **Schlußbestimmungen**
 § 6. (1) Diese Verordnung tritt am 1. Jänner 1994 in Kraft.
@@ -60,6 +60,7 @@ language_status: "official"
 (13) Der II. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 379/2016 tritt mit dem der Kundmachung folgenden Tag in Kraft. Für zu diesem Zeitpunkt anhängige Verwaltungsverfahren sind, soweit für diese Verwaltungsverfahren Gebühren festgesetzt waren, die Gebühren in der Fassung vor dem BGBl. II Nr. 379/2016 anzuwenden. Im Hinblick auf zu diesem Zeitpunkt anhängige Verwaltungsverfahren, für die gemäß den Bestimmungen dieser Verordnung in der Fassung vor dem BGBl. II Nr. 379/2016 keine Verpflichtung zur Entrichtung von Gebühren enthalten war, sind die entsprechenden Gebührentatbestände nicht anzuwenden.
 (14) Der II. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 274/2017 tritt mit dem der Kundmachung folgenden Tag in Kraft. Für zu diesem Zeitpunkt anhängige Verwaltungsverfahren sind, soweit für diese Verwaltungsverfahren Gebühren festgesetzt waren, die Gebühren in der Fassung vor dem BGBl. II Nr. 274/2017 anzuwenden. Auf zu diesem Zeitpunkt anhängige Verwaltungsverfahren, für die gemäß den Bestimmungen dieser Verordnung in der Fassung vor dem BGBl. II Nr. 274/2017 keine Verpflichtung zur Entrichtung von Gebühren enthalten war, sind die entsprechenden Gebührentatbestände nicht anzuwenden.
 (15) Der II. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 213/2018 tritt mit 1. September 2018 in Kraft. Für zu diesem Zeitpunkt anhängige Verwaltungsverfahren sind, soweit für diese Verwaltungsverfahren Gebühren festgesetzt waren, die Gebühren in der Fassung vor dem BGBl. II Nr. 213/2018 anzuwenden.
+(16) Der II. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 13/2019 tritt mit dem 15. Jänner 2019 in Kraft. Für zu diesem Zeitpunkt anhängige Verwaltungsverfahren sind, soweit für diese Verwaltungsverfahren Gebühren festgesetzt waren, die Gebühren in der Fassung der Verordnung BGBl. II Nr. 13/2019 anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40206295","since":"2018-09-01","amended_by":"BGBl. II Nr. 213/2018"} -->
