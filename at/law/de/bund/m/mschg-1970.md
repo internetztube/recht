@@ -13,35 +13,40 @@ language_status: "official"
 # Markenschutzgesetz 1970
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12041051","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 1","id":"NOR40209561","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 **I. ABSCHNITT**
 **Allgemeine Bestimmungen**
-§ 1. Marken können alle Zeichen sein, die sich graphisch darstellen lassen, insbesondere Wörter einschließlich Personennamen, Abbildungen, Buchstaben, Zahlen und die Form oder Aufmachung der Ware, soweit solche Zeichen geeignet sind, Waren oder Dienstleistungen eines Unternehmens von denjenigen anderer Unternehmen zu unterscheiden.
+§ 1. Marken können Zeichen aller Art sein, insbesondere Wörter, einschließlich Personennamen, oder Abbildungen, Buchstaben, Zahlen, Farben, die Form oder Verpackung der Ware oder Klänge, soweit solche Zeichen geeignet sind,
+- 1) Waren oder Dienstleistungen eines Unternehmens von denjenigen anderer Unternehmen zu unterscheiden und
+- 2) im Markenregister in einer Weise dargestellt zu werden, dass die zuständigen Behörden und das Publikum den Gegenstand des ihrem Inhaber gewährten Schutzes klar und eindeutig bestimmen können.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40208700","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40209562","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 § 2. (1) Der Erwerb des Markenrechtes erfordert die Eintragung der Marke in das Markenregister.
 (2) Für Markenrechte, die für das Gebiet von Österreich auf Grund zwischenstaatlicher Vereinbarungen erworben werden, gilt dieses Bundesgesetz sinngemäß. Solche Marken sind außerdem auf Gesetzmäßigkeit (§ 20) zu prüfen.
-(3) Markenrechte, die aufgrund der Verordnung (EG) Nr. 207/2009 über die Unionsmarke, ABl. Nr. L 78 vom 26.2.2009, S 1, erworben werden, sind aufgrund dieses Bundesgesetzes erworbenen Markenrechten gleichzuhalten, sofern aus gemeinschaftsrechtlichen Bestimmungen betreffend das Markenwesen nichts Gegenteiliges hervorgeht. Im Übrigen sind die Vorschriften des VIII. Abschnittes anzuwenden.
+(3) Markenrechte, die aufgrund der Verordnung (EU) 2017/1001 über die Unionsmarke, ABl. Nr. L 154 vom 16.06.2017 S.1, erworben werden, sind aufgrund dieses Bundesgesetzes erworbenen Markenrechten gleichzuhalten, sofern aus unionsrechtlichen Bestimmungen betreffend das Markenwesen nichts Gegenteiliges hervorgeht. Im Übrigen sind die Vorschriften des VIII. Abschnittes anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12041054","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 4","id":"NOR40209563","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 § 4. (1) Von der Registrierung ausgeschlossen sind Zeichen, die
 - 1. ausschließlich bestehen
   - a) aus Staatswappen, aus Staatsfahnen oder anderen staatlichen Hoheitszeichen oder aus Wappen inländischer Gebietskörperschaften,
   - b) aus amtlichen Prüfungs- oder Gewährzeichen, die im Inland oder nach Maßgabe einer im Bundesgesetzblatt zu verlautbarenden Kundmachung (§ 6 Abs. 2) in einem ausländischen Staat für dieselben Waren oder Dienstleistungen, für die die Marke bestimmt ist, oder für ähnliche Waren oder Dienstleistungen eingeführt sind,
-  - c) aus Zeichen internationaler Organisationen, denen ein Mitgliedsland des Pariser Verbandes zum Schutz des gewerblichen Eigentums als Mitglied angehört, sofern die Zeichen im Bundesgesetzblatt kundgemacht worden sind. Für die Kundmachung gilt § 6 Abs. 2 letzter Satz;
+  - c) aus Zeichen internationaler Organisationen, denen ein Mitgliedsland des Pariser Verbandes zum Schutz des gewerblichen Eigentums als Mitglied angehört, sofern die Zeichen im Bundesgesetzblatt kundgemacht worden sind und ihre Eintragung als Marke geeignet ist, beim Publikum den Eindruck einer Verbindung zu der betreffenden Organisation hervorzurufen oder das Publikum über das Bestehen einer solchen Verbindung irrezuführen. Für die Kundmachung gilt § 6 Abs. 2 letzter Satz;
 - 2. nicht als Marke gemäß § 1 eintragungsfähig sind;
 - 3. keine Unterscheidungskraft haben;
 - 4. ausschließlich aus Zeichen oder Angaben bestehen, welche im Verkehr zur Bezeichnung der Art, der Beschaffenheit, der Menge, der Bestimmung, des Wertes, der geographischen Herkunft oder der Zeit der Herstellung der Ware oder der Erbringung der Dienstleistung oder zur Bezeichnung sonstiger Merkmale der Ware oder Dienstleistung dienen können;
 - 5. ausschließlich aus Zeichen oder Angaben bestehen, die im allgemeinen Sprachgebrauch oder in den redlichen und ständigen Verkehrsgepflogenheiten zur Bezeichnung der Ware oder Dienstleistung üblich sind;
-- 6. ausschließlich aus der Form bestehen, die durch die Art der Ware selbst bedingt ist, oder aus der Form der Ware, die zur Herstellung einer technischen Wirkung erforderlich ist, oder aus der Form, die der Ware einen wesentlichen Wert verleiht;
+- 6. ausschließlich aus der Form oder einem anderen charakteristischen Merkmal bestehen, die beziehungsweise das durch die Art der Ware selbst bedingt ist oder zur Erreichung einer technischen Wirkung erforderlich ist oder der Ware einen wesentlichen Wert verleiht;
 - 7. gegen die öffentliche Ordnung oder gegen die guten Sitten verstoßen;
 - 8. geeignet sind, das Publikum zum Beispiel über die Art, die Beschaffenheit oder die geographische Herkunft der Ware oder Dienstleistung zu täuschen;
-- 9. eine geographische Angabe enthalten oder aus ihr bestehen, durch die Weine gekennzeichnet werden und die für Weine bestimmt sind, die diesen Ursprung nicht haben, oder durch die Spirituosen gekennzeichnet werden und die für Spirituosen bestimmt sind, die diesen Ursprung nicht haben.
+- 9. nach Maßgabe von Unionsvorschriften oder von österreichischen Rechtsvorschriften einschließlich internationaler Übereinkünfte, denen die Union oder die Republik Österreich angehört, und die Ursprungsbezeichnungen und geografische Angaben schützen, vom Markenschutz ausgeschlossen sind;
+- 10. nach Maßgabe von Unionsvorschriften oder von internationalen Übereinkünften, denen die Union angehört, und die dem Schutz von traditionellen Bezeichnungen für Weine dienen, vom Markenschutz ausgeschlossen sind;
+- 11. nach Maßgabe von Unionsvorschriften oder von internationalen Übereinkünften, denen die Union angehört, und die dem Schutz von traditionellen Spezialitäten dienen, vom Markenschutz ausgeschlossen sind;
+- 12. aus einer im Einklang mit den Unionsvorschriften oder den österreichischen Rechtsvorschriften oder internationalen Übereinkünften, denen die Union oder die Republik Österreich angehört, zu Sortenschutzrechten eingetragenen früheren Sortenbezeichnung bestehen oder diese in ihren wesentlichen Elementen wiedergeben und die sich auf Pflanzensorten derselben Art oder eng verwandter Arten beziehen.
 (2) Die Registrierung wird jedoch in den Fällen des Abs. 1 Z 3, 4 und 5 zugelassen, wenn das Zeichen innerhalb der beteiligten Verkehrskreise vor der Anmeldung infolge seiner Benutzung Unterscheidungskraft im Inland erworben hat.
 
 ## § 5
@@ -68,26 +73,32 @@ language_status: "official"
 § 9. Der Bundesminister für wirtschaftliche Angelegenheiten kann, wenn dies zur leichteren Feststellung der Herkunft von Waren einer bestimmten Gattung wegen ihrer Beschaffenheit, insbesondere Gefährlichkeit, oder aus volkswirtschaftlichen Gründen geboten ist, anordnen, daß derartige Waren nur in Verkehr gesetzt werden dürfen, wenn sie mit einer eingetragenen Marke in einer durch die Verordnung zu bezeichnenden Weise versehen sind.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12041057","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 10","id":"NOR40209564","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 § 10. (1) Vorbehaltlich der Wahrung älterer Rechte gewährt die eingetragene Marke ihrem Inhaber das ausschließliche Recht, Dritten zu verbieten, ohne seine Zustimmung im geschäftlichen Verkehr
 - 1. ein mit der Marke gleiches Zeichen für Waren oder Dienstleistungen zu benutzen (§ 10a), die mit denjenigen gleich sind, für die die Marke eingetragen ist;
 - 2. ein mit der Marke gleiches oder ähnliches Zeichen für gleiche oder ähnliche Waren oder Dienstleistungen zu benutzen (§ 10a), wenn dadurch für das Publikum die Gefahr von Verwechslungen besteht, die die Gefahr einschließt, daß das Zeichen mit der Marke gedanklich in Verbindung gebracht wird.
-(2) Dem Inhaber einer eingetragenen Marke ist es auch gestattet, Dritten zu verbieten, ohne seine Zustimmung im geschäftlichen Verkehr ein mit der Marke gleiches oder ihr ähnliches Zeichen für Waren oder Dienstleistungen zu benutzen (§ 10a), die nicht denen ähnlich sind, für die die Marke eingetragen ist, wenn diese im Inland bekannt ist und die Benutzung des Zeichens die Unterscheidungskraft oder die Wertschätzung der Marke ohne rechtfertigenden Grund in unlauterer Weise ausnutzt oder beeinträchtigt. Die Bekanntheit der älteren Marke muß spätestens am Tag der Anmeldung der jüngeren Marke, gegebenenfalls am prioritäts- oder zeitrangbegründenden Tag, oder im Entstehungszeitpunkt des jüngeren sonstigen Kennzeichenrechts vorgelegen sein.
+(2) Der Inhaber einer eingetragenen Marke hat auch das Recht, Dritten zu verbieten, ohne seine Zustimmung im geschäftlichen Verkehr ein mit der Marke gleiches oder ihr ähnliches Zeichen für Waren oder Dienstleistungen zu benutzen (§ 10a), unabhängig davon, ob diese Waren oder Dienstleistungen gleich oder ähnlich oder nicht ähnlich sind mit denjenigen, für die die Marke eingetragen ist, wenn diese im Inland bekannt ist und die Benutzung des Zeichens die Unterscheidungskraft oder die Wertschätzung der Marke ohne rechtfertigenden Grund in unlauterer Weise ausnutzt oder beeinträchtigt. Die Bekanntheit der älteren Marke muss spätestens am Tag der Anmeldung der jüngeren Marke, gegebenenfalls am prioritäts- oder zeitrangbegründenden Tag, oder im Entstehungszeitpunkt des jüngeren sonstigen Kennzeichenrechts vorgelegen sein.
+(2a) Unbeschadet älterer Rechte ist der Inhaber einer eingetragenen Marke auch berechtigt, Dritten zu untersagen, im geschäftlichen Verkehr Waren ins Inland zu verbringen, ohne die Waren in den zollrechtlich freien Verkehr zu überführen, wenn die Waren, einschließlich ihrer Verpackung, aus Drittstaaten stammen und ohne Zustimmung eine Marke aufweisen, die mit der für derartige Waren eingetragenen Marke gleich ist oder in ihren wesentlichen Aspekten nicht von dieser Marke zu unterscheiden ist. Diese Berechtigung des Markeninhabers erlischt, wenn während eines Verfahrens, das der Feststellung dient, ob eine eingetragene Marke verletzt wurde, und das gemäß der Verordnung (EU) Nr. 608/2013 zur Durchsetzung der Rechte geistigen Eigentums durch die Zollbehörden, ABl. Nr. L 181 vom 29.06.2013 S. 15, eingeleitet wurde, der zollrechtliche Anmelder oder der Besitzer der Waren nachweist, dass der Inhaber der eingetragenen Marke nicht berechtigt ist, das Inverkehrbringen der Waren im endgültigen Bestimmungsland zu untersagen.
+(2b) Besteht die Gefahr, dass die Verpackung, Etiketten, Anhänger, Sicherheits- oder Echtheitshinweise oder –nachweise oder andere Kennzeichnungsmittel, auf denen die Marke angebracht wird, für Waren oder Dienstleistungen benutzt werden und dass diese Benutzung eine Verletzung der Rechte des Markeninhabers gemäß Abs. 1 oder 2 darstellt, so hat der Inhaber der Marke das Recht, die folgenden Handlungen zu verbieten, wenn diese im geschäftlichen Verkehr vorgenommen werden:
+- 1. das Anbringen eines mit der Marke gleichen oder eines ihr ähnlichen Zeichens auf diesen Kennzeichnungsmitteln;
+- 2. das Anbieten, Inverkehrbringen oder Besitzen für diese Zwecke oder die Einfuhr oder Ausfuhr von diesen Kennzeichnungsmitteln, auf denen die Marke oder ein ihr ähnliches Zeichen angebracht wird.
 (3) Die eingetragene Marke gewährt ihrem Inhaber nicht das Recht, einem Dritten zu verbieten,
-- 1. seinen Namen oder seine Anschrift,
-- 2. Angaben über die Art, die Beschaffenheit, die Menge, die Bestimmung, den Wert, die geographische Herkunft oder die Zeit der Herstellung der Ware oder der Erbringung der Dienstleistung oder über andere Merkmale der Ware oder Dienstleistung,
-- 3. die Marke, falls dies notwendig ist, als Hinweis auf die Bestimmung einer Ware, insbesondere als Zubehör oder Ersatzteil, oder einer Dienstleistung
-im geschäftlichen Verkehr zu benutzen, sofern dies den anständigen Gepflogenheiten in Gewerbe oder Handel entspricht.
+- 1. den Namen oder die Adresse des Dritten, wenn es sich bei diesem um eine natürliche Person handelt,
+- 2. Zeichen oder Angaben ohne Unterscheidungskraft oder über die Art, die Beschaffenheit, die Menge, die Bestimmung, den Wert, die geografische Herkunft oder die Zeit der Herstellung der Ware oder der Erbringung der Dienstleistung oder über andere Merkmale der Ware oder Dienstleistung,
+- 3. die Marke zu Zwecken der Identifizierung von oder zum Verweis auf Waren oder Dienstleistungen als die des Inhabers dieser Marke, insbesondere wenn die Benutzung der Marke als Hinweis auf die Bestimmung einer Ware oder einer Dienstleistung, beispielsweise als Zubehör oder Ersatzteil, erforderlich ist,
+im geschäftlichen Verkehr zu benutzen, sofern dies den anständigen Gepflogenheiten in Gewerbe und Handel entspricht.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR12041059","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 10a","id":"NOR40209565","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 § 10a. Als Benutzung eines Zeichens zur Kennzeichnung einer Ware oder Dienstleistung wird insbesondere angesehen:
-- 1. das Zeichen auf Waren, auf deren Aufmachung oder auf Gegenständen, an denen die Dienstleistung ausgeführt wird oder ausgeführt werden soll, anzubringen,
-- 2. unter dem Zeichen Waren anzubieten, in den Verkehr zu bringen oder zu den genannten Zwecken zu besitzen oder unter dem Zeichen Dienstleistungen anzubieten oder zu erbringen,
-- 3. Waren unter dem Zeichen einzuführen oder auszuführen,
-- 4. das Zeichen in den Geschäftspapieren, in Ankündigungen oder in der Werbung zu benutzen.
+- 1. das Zeichen auf Waren, auf deren Verpackung oder auf Gegenständen, an denen die Dienstleistung ausgeführt wird oder ausgeführt werden soll, anzubringen;
+- 2. unter dem Zeichen Waren anzubieten, in den Verkehr zu bringen oder zu den genannten Zwecken zu besitzen oder unter dem Zeichen Dienstleistungen anzubieten oder zu erbringen;
+- 3. Waren unter dem Zeichen einzuführen oder auszuführen;
+- 4. das Zeichen als Handelsnamen oder Unternehmensbezeichnung oder als Teil von solchen zu benutzen;
+- 5. das Zeichen in den Geschäftspapieren, in Ankündigungen oder in der Werbung zu benutzen;
+- 6. das Zeichen in der vergleichenden Werbung in einer den Bestimmungen des Bundesgesetzes gegen den unlauteren Wettbewerb, BGBl. Nr. 448/1984, in der jeweils geltenden Fassung, zur Umsetzung der Richtlinie 2006/114/EG über irreführende und vergleichende Werbung, ABl. Nr. L 376 vom 27.12.2006 S. 21, zuwiderlaufenden Weise zu benutzen.
 
 ## § 10b
 <!-- {"label":"§ 10b","id":"NOR12041058","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -108,13 +119,12 @@ im geschäftlichen Verkehr zu benutzen, sofern dies den anständigen Gepflogenhe
 § 12. Niemand darf ohne Zustimmung des Berechtigten den Namen, die Firma oder die besondere Bezeichnung des Unternehmens eines anderen zur Kennzeichnung von Waren oder Dienstleistungen benutzen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12041062","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 13","id":"NOR40209566","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
-§ 13. (1) Erweckt die Wiedergabe einer eingetragenen Marke in einem Wörterbuch, Lexikon oder ähnlichem Nachschlagewerk den Eindruck, als sei sie eine Gattungsbezeichnung der Waren oder Dienstleistungen, für die sie eingetragen ist, so hat der Verleger des Werkes auf Verlangen des Inhabers der Marke sicherzustellen, daß der Wiedergabe der Marke spätestens bei einer Neuauflage des Werkes der Hinweis beigefügt wird, daß es sich um eine eingetragene Marke handelt.
-(2) Abs. 1 gilt auch für Nachschlagewerke, die elektronisch gespeichert sind und der Öffentlichkeit über elektronische Netze zugänglich gemacht werden. Als Neuauflage gilt in diesem Fall jede wesentliche inhaltliche Änderung des Nachschlagewerks.
+§ 13. Erweckt die Wiedergabe einer eingetragenen Marke in einem Wörterbuch, Lexikon oder ähnlichem Nachschlagewerk in gedruckter oder elektronischer Form den Eindruck, als sei sie eine Gattungsbezeichnung der Waren oder Dienstleistungen, für die sie eingetragen ist, so hat der Verleger des Werkes auf Verlangen des Inhabers der Marke sicherzustellen, dass der Wiedergabe der Marke unverzüglich, bei Druckererzeugnissen spätestens bei einer Neuauflage des Werkes, der Hinweis beigefügt wird, dass es sich um eine eingetragene Marke handelt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12041063","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 14","id":"NOR40209567","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 § 14. (1) Die Marke kann für alle oder einen Teil der Waren oder Dienstleistungen, für die sie eingetragen ist, und für das gesamte Bundesgebiet oder einen Teil davon Gegenstand von ausschließlichen oder nicht ausschließlichen Lizenzen sein.
 (2) Der Inhaber einer Marke kann die Rechte aus der Marke gegen einen Lizenznehmer geltend machen, der hinsichtlich
@@ -124,23 +134,26 @@ im geschäftlichen Verkehr zu benutzen, sofern dies den anständigen Gepflogenhe
 - 4. des Gebietes, in dem die Marke verwendet werden darf, oder
 - 5. der Qualität der vom Lizenznehmer hergestellten Waren oder erbrachten Dienstleistungen
 gegen eine Bestimmung des Lizenzvertrages verstößt.
+(3) Der Lizenznehmer kann ein Verfahren wegen Verletzung einer Marke nur mit Zustimmung ihres Inhabers anhängig machen. Der Inhaber einer ausschließlichen Lizenz kann dies jedoch auch, wenn der Inhaber der Marke nach ausdrücklicher Aufforderung nicht selbst innerhalb einer angemessenen Frist Verletzungsklage erhoben hat.
+(4) Jeder Lizenznehmer kann einer vom Inhaber der Marke erhobenen Verletzungsklage als Nebenintervenient beitreten. Das Interesse an der künftigen Geltendmachung seines eigenen Schadens in einem eigenen Verfahren begründet das rechtliche Interesse am Beitritt als Nebenintervenient.
+(5) Die Abs. 1 bis 4 gelten auch für angemeldete Marken.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12041064","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 16","id":"NOR40209568","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 **II. ABSCHNITT**
 **Registrierung, Umschreibung und Löschung der Marken**
 **1. Registrierung**
 § 16. (1) Das Markenregister wird vom Patentamt geführt.
-(2) Die Marke muß beim Patentamt zur Registrierung schriftlich angemeldet werden. Sofern sie nicht bloß aus Zahlen, Buchstaben oder Worten ohne bildmäßige Ausgestaltung besteht und hiefür keine bestimmte Schriftform beansprucht wird, ist eine Darstellung der Marke, bei Klangmarken zusätzlich zu einer Darstellung der Marke in Notenschrift oder Sonagramm überdies eine klangliche Wiedergabe der Marke auf einem Datenträger zu überreichen. Die Zahl der vorzulegenden Markendarstellungen, ihre Beschaffenheit und Abmessungen sowie die für die klangliche Wiedergabe zu verwendenden Datenträger und Einzelheiten der klanglichen Wiedergabe wie Formatierung, Abtastfrequenz, Auflösung und Spieldauer werden durch Verordnung festgesetzt.
-(3) In der Anmeldung ist anzugeben, für welche Waren und Dienstleistungen die Marke bestimmt ist (Waren- und Dienstleistungsverzeichnis); die näheren Erfordernisse des Waren- und Dienstleistungsverzeichnisses und die Zahl der vorzulegenden Stücke werden durch Verordnung bestimmt.
-(4) Bei den vom Präsidenten des Patentamtes zu erlassenden Verordnungen nach den Abs. 2 und 3 ist auf die Erfordernisse des Registrierungsverfahrens sowie der Registrierung, der Drucklegung und der Veröffentlichung der Marke Bedacht zu nehmen.
+(2) Die Marke muss beim Patentamt schriftlich angemeldet werden. Sofern sie nicht bloß aus Zahlen, Buchstaben oder aus Worten besteht und hierfür keine bestimmte Schriftform beansprucht wird, ist eine Wiedergabe der Marke in Form von Abbildungen oder als Datei und erforderlichenfalls zusätzlich eine mit der Wiedergabe in Einklang stehende, den Schutzgegenstand nicht erweiternde Beschreibung zu überreichen. Die Zahl der vorzulegenden Markendarstellungen, ihre Beschaffenheit und Abmessungen, die der Markenart entsprechende Dateiart und das Dateiformat sowie der zur Vorlage zulässige Datenträger, der notwendige Inhalt und der Umfang der Beschreibung sowie die Art der Zeichen in Standardschrift, beispielsweise Satzzeichen, die wie Buchstaben oder Zahlen behandelt werden, werden durch Verordnung festgesetzt.
+(3) In der Anmeldung sind die Waren und Dienstleistungen, für die Markenschutz beantragt wird, so klar und eindeutig anzugeben (Waren- und Dienstleistungsverzeichnis), dass jedermann allein auf dieser Grundlage den beantragten Schutzumfang bestimmen kann. Allgemeine Begriffe einschließlich Oberbegriffe der Nizzaer Klassifikation (Abkommen von Nizza über die Internationale Klassifikation von Waren und Dienstleistungen für die Eintragung von Marken, BGBl. Nr. 401/1973 in der jeweils geltenden Fassung) schließen alle Waren oder Dienstleistungen ein, die eindeutig von der wörtlichen Bedeutung des jeweiligen Begriffs erfasst sind. Die näheren Erfordernisse des Waren- und Dienstleistungsverzeichnisses werden durch Verordnung bestimmt.
+(4) Bei den von der Präsidentin oder dem Präsidenten des Patentamtes zu erlassenden Verordnungen nach den Abs. 2 und 3 ist auf die Erfordernisse des Registrierungsverfahrens sowie der Registrierung und der Veröffentlichung der Marke Bedacht zu nehmen, insbesondere sind die Erfordernisse für die Markenwiedergabe so festzulegen, dass die Wiedergabe im Register eindeutig, präzise, abgeschlossen, leicht zugänglich, verständlich, dauerhaft und objektiv dargestellt werden kann, sodass jedermann klar und präzise feststellen kann, für welchen Gegenstand Schutz gewährt wird.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40194824","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 17","id":"NOR40209569","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 § 17. (1) In das Markenregister sind bei der Registrierung einzutragen:
-- 1. die Marke,
+- 1. die Marke und gegebenenfalls eine Beschreibung der Marke,
 - 2. die Registernummer,
 - 3. der Tag der Anmeldung und gegebenenfalls die beanspruchte Priorität,
 - 4. der Inhaber der Marke und gegebenenfalls dessen Vertreter,
@@ -148,11 +161,11 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 - 6. der Beginn der Schutzdauer,
 - 7. gegebenenfalls der Hinweis, daß die Marke auf Grund eines Verkehrsgeltungsnachweises registriert worden ist.
 (2) Erfolgt die Registrierung auf Grund eines Umwandlungsantrages, so ist ein Hinweis darauf ins Register aufzunehmen. Außerdem gilt folgendes:
-- 1. Beruht die Registrierung auf einem Umwandlungsantrag gemäß Art. 112 der Verordnung (EG) Nr. 207/2009, so gilt als Tag der Anmeldung im Sinne des Abs. 1 Z 3 der Anmeldetag der Unionsmarke im Sinne des Art. 27 dieser Verordnung. Gegebenenfalls ist auch der gemäß Art. 34 oder 35 dieser Verordnung zustehende Zeitrang im Register einzutragen.
+- 1. Beruht die Registrierung auf einem Umwandlungsantrag gemäß Art. 139 der Verordnung (EU) 2017/1001, so gilt als Tag der Anmeldung im Sinne des Abs. 1 Z 3 der Anmeldetag der Unionsmarke im Sinne des Art. 32 dieser Verordnung. Gegebenenfalls ist auch der gemäß Art. 39 oder 40 dieser Verordnung zustehende Zeitrang im Register einzutragen.
 - 2. Beruht die Registrierung auf einem Umwandlungsantrag gemäß Art. 9quinquies des Protokolls zum Madrider Abkommen über die internationale Registrierung von Marken, BGBl. III Nr. 32/1999, so gilt als Tag der Anmeldung im Sinne des Abs. 1 Z 3 das Datum der internationalen Registrierung im Sinne des Art. 3 Abs. 4 oder das Datum der Eintragung der territorialen Ausdehnung im Sinne des Art. 3ter Abs. 2 des Protokolls. Gegebenenfalls ist auch der der Marke gemäß Art. 4bis des Protokolls zukommende Zeitrang im Register einzutragen.
 (2a) Erfolgt die Registrierung auf Grund der Teilung einer Anmeldung oder Registrierung, so ist ein Hinweis auf die Teilung und das Aktenzeichen der Anmeldung, von der die Teilung ursprünglich ausgegangen ist, ins Register aufzunehmen. Als Tag der Anmeldung im Sinne des Abs. 1 Z 3 gilt der Tag der Anmeldung, von der die Teilung ausgegangen ist; ebenso gelten eine für diese Anmeldung beanspruchte Priorität oder ein zustehender Zeitrang gemäß Abs. 2 auch für die Teilung, sofern die Waren oder Dienstleistungen der Teilung von der Priorität oder dem Zeitrang erfasst sind.
-(3) Marken, die bloß aus Zahlen, Buchstaben oder Worten ohne bildmäßige Ausgestaltung bestehen und für die keine bestimmte Schriftform beansprucht wurde, sind in Großbuchstaben oder arabischen Ziffern einzutragen.
-(4) Über die Registereintragungen gemäß Abs. 1 und Abs. 2a erhält der Markeninhaber eine amtliche Bestätigung.
+(3) Marken, die bloß aus Zahlen, Buchstaben oder Worten ohne bildmäßige Ausgestaltung bestehen und für die keine bestimmte Schriftform beansprucht wurde, sind in Großbuchstaben und Kleinbuchstaben oder arabischen Ziffern sowie den nach § 16 Abs. 2 zulässigen weiteren Zeichen einzutragen. Für Marken, deren Wiedergabe nur in einer Datei ohne Abbildung besteht, erfolgt die Eintragung gemäß Abs. 1 Z 1 durch einen Hinweis auf die Zugänglichmachung der Datei in elektronischer Form.
+(4) Über die Registereintragungen gemäß Abs. 1 und Abs. 2a erhält der Markeninhaber eine amtliche Bestätigung. Diese umfasst gegebenenfalls auch die Eintragungen gemäß § 28a.
 (5) Die Marke ist nach ihrer Registrierung zu veröffentlichen.
 (6) Das Markenregister und die über seinen Inhalt anzulegenden Kataloge stehen jedermann zur Einsicht offen. Von den Eintragungen ist auf Verlangen eine beglaubigte Abschrift auszustellen.
 
@@ -234,16 +247,21 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (5) Wird die Prioritätserklärung nicht rechtzeitig abgegeben oder werden die Prioritätsbelege nach amtlicher Aufforderung nicht fristgerecht vorgelegt, so bestimmt sich die Priorität nach dem Tag der Anmeldung.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40194828","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 28","id":"NOR40209570","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 **2. Änderungen des Registerstandes**
-§ 28. (1) Die Umschreibung der Marke, die Eintragung und Löschung von Lizenz- und Pfandrechten erfolgen auf schriftlichen Antrag eines Beteiligten. Die Eintragung und Löschung von Pfandrechten erfolgt auch auf gerichtliches Ersuchen.
+§ 28. (1) Die Umschreibung der Marke, die Eintragung und Löschung von Lizenzrechten sowie von Pfandrechten und sonstigen dinglichen Rechten und Maßnahmen der Zwangsvollstreckung erfolgen auf schriftlichen Antrag eines Beteiligten. Die Eintragung und Löschung von Pfandrechten, sonstigen dinglichen Rechten und Maßnahmen der Zwangsvollstreckung erfolgt auch auf gerichtliches Ersuchen.
 (2) Mit dem Antrag ist die Urkunde, auf Grund der die Eintragung geschehen soll, in Kopie vorzulegen. Wenn das Original der Urkunde keine öffentliche Urkunde ist, muss sie mit der beglaubigten Unterschrift des über sein Recht Verfügenden versehen sein. Im Fall der Umschreibung der Marke kann an Stelle der Urkunde auch eine übereinstimmende Erklärung der Parteien oder ihrer Vertreter zur Umschreibung vorgelegt werden.
 (3) Der Antrag, die Urkunde und die Erklärungen unterliegen nach Form und Inhalt der Prüfung des Patentamts. Das Patentamt kann, wenn sich begründete Zweifel ergeben, Originale oder beglaubigte Kopien oder weitere Unterlagen verlangen.
 (4) Rechtsstreitigkeiten über Rechte an Marken sowie die Verfahren auf Löschung (§§ 30 bis 34 und §§ 66 bis 66a), auf Übertragung (§ 30a) sowie auf nachträgliche Feststellung der Ungültigkeit einer Marke (§ 69a) sind auf Antrag im Markenregister anzumerken (Streitanmerkung).
 (5) Im Übrigen gelten § 43 Abs. 3 und 4 sowie § 45 Abs. 2 des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß.
 (6) Die im Abs. 1 erwähnten Eintragungen sind auf Antrag in der amtlichen Bestätigung über die Registereintragung (§ 17 Abs. 4) zu vermerken.
 (7) Die Umschreibung der Marke ist zu veröffentlichen.
+
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR40209594","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
+
+§ 28a. Die Übertragung von angemeldeten Marken wird auf schriftlichen Antrag eines Beteiligten in das Register eingetragen. Ebenso erfolgt die Eintragung und Löschung von Lizenzrechten sowie von Pfandrechten und sonstigen dinglichen Rechten und Maßnahmen der Zwangsvollstreckung zu angemeldeten Marken im Register. § 28 Abs. 1 letzter Satz und Abs. 2 und 3 sowie § 43 Abs. 3 und 4 des Patentgesetzes 1970 gelten für Registereintragungen bei angemeldeten Marken sinngemäß.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40113521","since":"2010-07-01","amended_by":"BGBl. I Nr. 126/2009"} -->
@@ -258,9 +276,10 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (2) Die Löschung ist im Markenregister (§ 17) einzutragen und zu veröffentlichen.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR40152723","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 29a","id":"NOR40209571","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
-§ 29a. (1) Innerhalb von drei Monaten ab dem Tag der Veröffentlichung der Registrierung der Marke (§ 17 Abs. 5) kann gegen die Registrierung Widerspruch erhoben werden. Dieser kann nur auf eine Marke unter den Voraussetzungen des § 30 Abs. 1 gestützt werden. Dies gilt auch für angemeldete Marken vorbehaltlich ihrer Registrierung.
+§ 29a. (1) Innerhalb von drei Monaten ab dem Tag der Veröffentlichung der Registrierung der Marke (§ 17 Abs. 5) kann gegen die Registrierung Widerspruch erhoben werden. Dieser kann nur auf eine Marke unter den Voraussetzungen des § 30 Abs. 1 oder 2, eine notorisch bekannte Marke gemäß Art. 6bis der Pariser Verbandsübereinkunft oder auf eine Ursprungsbezeichnung oder geografische Angabe gemäß § 32a gestützt werden.
+(1a) Ein Widerspruch kann auf ein oder mehrere ältere Rechte gemäß Abs. 1 gestützt werden, vorausgesetzt, sie gehören demselben Inhaber oder Anmelder. Wird ein Widerspruch auf eine ältere Unionsmarke gestützt, so gilt § 30 Abs. 4 sinngemäß. Wird ein Widerspruch auf der Grundlage einer notorisch bekannten Marke erhoben, muss die notorische Bekanntheit gemäß Art. 6bis der Pariser Verbandsübereinkunft am Anmelde- oder Prioritätstag vorgelegen sein. Ein Widerspruch kann auf einen Teil oder die Gesamtheit der von einem älteren Recht umfassten Waren und Dienstleistungen gestützt und gegen einen Teil oder die Gesamtheit der Waren und Dienstleistungen der Marke gerichtet sein.
 (2) Bei Registrierung einer Marke nach dem Madrider Abkommen über die internationale Registrierung von Marken, BGBl. Nr. 400/1973, und dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken, BGBl. III Nr. 32/1999, tritt die Veröffentlichung in dem vom Internationalen Büro der Weltorganisation für geistiges Eigentum herausgegebenen Veröffentlichungsblatt an die Stelle der nach Abs. 1 genannten Veröffentlichung. Die Widerspruchsfrist beginnt mit dem ersten Tag des Monats, der dem Monat folgt, der als Ausgabemonat jenes Veröffentlichungsblattes angegeben ist, in dem die Veröffentlichung der international registrierten Marke enthalten ist.
 (3) Der begründete Widerspruch muss spätestens am letzten Tag der Frist im Patentamt eingelangt sein. Er ist schriftlich zusammen mit allen Beilagen in zweifacher Ausfertigung einzubringen.
 (4) Wird die Entrichtung der Widerspruchsgebühr nicht innerhalb der Widerspruchsfrist veranlasst, so gilt der Widerspruch als nicht eingebracht.
@@ -268,90 +287,114 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (6) Die Möglichkeiten einer Antragstellung an die Nichtigkeitsabteilung bleiben unberührt.
 
 ## § 29b
-<!-- {"label":"§ 29b","id":"NOR40152724","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 29b","id":"NOR40209572","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 § 29b. (1) Der Markeninhaber ist nach Ablauf der Widerspruchsfrist über alle fristgerecht eingelangten Widersprüche in Kenntnis zu setzen und es ist ihm zur Erstattung einer schriftlichen Äußerung eine angemessene, aus rücksichtswürdigen Gründen verlängerbare Frist einzuräumen. Innerhalb dieser Frist hat der Markeninhaber gegebenenfalls auch die Einrede der mangelnden Benutzung der widerspruchsbegründenden Marke (Abs. 3) zu erheben. Bringt der Markeninhaber innerhalb der ihm gesetzten Frist keine Äußerung ein, so ist ohne weiteres Verfahren antragsgemäß die gänzliche oder teilweise Aufhebung der Marke zu verfügen, selbst wenn der Widerspruch auf einer Anmeldung beruht, die zum Entscheidungszeitpunkt noch nicht zur Registrierung geführt hat. Die im § 35 Abs. 5 angeführten Bestimmungen über die Anfechtung sind im Widerspruchsverfahren anzuwenden, soweit im Folgenden nichts Gegenteiliges bestimmt ist.
 (2) Nach fristgerechter Äußerung des Markeninhabers trifft das nach § 35 Abs. 1 zuständige Mitglied wegen eines etwa notwendigen Schriftwechsels, Herbeischaffung der von den Parteien angebotenen Beweismittel sowie der Aufnahme von Beweisen die entsprechenden Verfügungen. Es hat auf Antrag einer Partei, oder wenn es dies im Einzelfall zur Entscheidung über den Widerspruch für erforderlich hält, von Amts wegen eine mündliche Verhandlung anzuberaumen. Das Mitglied hat unter freier Würdigung des vorliegenden Tatsachen- und Beweismaterials Beschluss zu fassen.
-(3) Sofern ein Widerspruch auf eine im Veröffentlichungszeitpunkt der Marke, gegen die er sich richtet, seit mehr als fünf Jahren registrierte Marke gestützt ist, kann ihm nur stattgegeben werden, wenn auf Verlangen des Markeninhabers innerhalb einer angemessenen Frist glaubhaft gemacht wird, dass ein § 33a entsprechender Löschungsgrund nicht vorliegt. Bringt der Markeninhaber innerhalb einer Frist von zwei Monaten ab Zustellung der zur Glaubhaftmachung der Benutzung vorgelegten Unterlagen bei der zuständigen Stelle einen § 33a entsprechenden Löschungsantrag gegen die Marke des Widersprechenden ein, und weist dies innerhalb einer angemessenen Frist nach, so ist das Widerspruchsverfahren zu unterbrechen und nach rechtskräftiger Entscheidung dieses Verfahrens von Amts wegen oder über Antrag aufzunehmen.
+(3) Sofern ein Widerspruch auf eine am Anmelde- oder Prioritätstag der Marke, gegen die er sich richtet, seit mehr als fünf Jahren registrierte Marke gestützt ist, kann ihm nur stattgegeben werden, wenn auf Verlangen des Markeninhabers innerhalb einer angemessenen Frist glaubhaft gemacht wird, dass ein § 33a entsprechender Verfallsgrund zum Anmelde- oder Prioritätstag der jüngeren Marke nicht vorliegt. Die zum Nachweis der Markenbenutzung vorgelegten Unterlagen sind dem Markeninhaber zur Ermöglichung einer Stellungnahme zuzustellen. Bringt der Markeninhaber innerhalb einer Frist von zwei Monaten ab Zustellung der zur Glaubhaftmachung der Benutzung vorgelegten Unterlagen bei der zuständigen Stelle einen § 33a entsprechenden Verfallsantrag gegen die Marke des Widersprechenden ein, und weist dies innerhalb einer angemessenen Frist nach, so ist das Widerspruchsverfahren zu unterbrechen und nach rechtskräftiger Entscheidung dieses Verfahrens von Amts wegen oder über Antrag aufzunehmen. Die Marke des Widersprechenden gilt für das Widerspruchsverfahren nur für den Teil der Waren und Dienstleistungen als zu Recht bestehend, für den sie benutzt worden ist.
+(3a) Bis zum Ablauf der Äußerungsfrist gemäß Abs. 1 oder gegebenenfalls der Frist zur Stellungnahme gemäß Abs. 3 ist über gemeinsamen Antrag der Parteien eine Frist zur Ermöglichung einer gütlichen Einigung auch ohne weitere Begründung im Ausmaß von insgesamt maximal sechs Monaten ab dem Antragszeitpunkt einzuräumen. Offene Fristen gemäß Abs. 1 oder Abs. 3 enden, vorbehaltlich ihrer sonstigen Verlängerungsmöglichkeit bei Vorliegen rücksichtswürdiger Gründe, zeitgleich mit der Frist zur Ermöglichung einer gütlichen Einigung.
 (4) Ergänzend kann ein Widerspruchsverfahren gemäß § 190 ZPO unterbrochen werden, wenn der Widerspruch auf eine Anmeldung gestützt ist, bei einer streitverfangenen internationalen Registrierung die Gesetzmäßigkeitsprüfung (§ 20) noch nicht rechtskräftig abgeschlossen ist, eine der streitverfangenen Marken in ihrem Bestand angefochten oder die widerspruchsbegründende Marke selbst widerspruchsverfangen ist, oder mehrere Widersprüche gegen dieselbe Markenregistrierung eingereicht wurden. Im letztgenannten Fall ist im Wege einer Vorprüfung unter Einbeziehung der schriftlichen Äußerungen darauf abzustellen, ob die Markenregistrierung aufgrund eines anderen oder mehrerer anderer Widersprüche voraussichtlich aufgehoben wird.
 (5) Die aus einem Widerspruch resultierende gänzliche oder teilweise Aufhebung einer Marke wirkt auf den Beginn der Schutzdauer zurück.
-(6) Soweit eine Marke rechtskräftig aufgehoben wurde oder einer internationalen Registrierung im Rahmen der Gesetzmäßigkeitsprüfung (§ 20) rechtskräftig der Schutz verweigert wurde oder soweit eine Marke aufgrund einer rechtskräftigen Entscheidung, mit der einem bei der Nichtigkeitsabteilung gestellten Löschungsantrag mit Wirkung auf den Beginn der Schutzdauer zurück stattgegeben wurde, gelöscht wurde, gilt ein anhängiges Widerspruchsverfahren gegen diese Marke im entsprechenden Umfang als erledigt und sind die Parteien darüber in Kenntnis zu setzen. In gleicher Weise wird ein Widerspruchsverfahren beendet, wenn während des Verfahrens das Eintragungsverfahren bezüglich der widerspruchsbegründenden Anmeldung ohne Registrierung beendet wird oder die widerspruchsbegründende Marke rechtskräftig ihren Schutz für Österreich verliert.
+(6) Soweit eine Marke rechtskräftig aufgehoben wurde oder einer internationalen Registrierung im Rahmen der Gesetzmäßigkeitsprüfung (§ 20) rechtskräftig der Schutz verweigert wurde oder soweit eine Marke aufgrund einer rechtskräftigen Entscheidung, mit der einem bei der Nichtigkeitsabteilung gestellten Löschungsantrag mit Wirkung auf den Beginn der Schutzdauer zurück stattgegeben wurde, gelöscht wurde, gilt ein anhängiges Widerspruchsverfahren gegen diese Marke im entsprechenden Umfang als erledigt und sind die Parteien darüber in Kenntnis zu setzen. In gleicher Weise wird ein Widerspruchsverfahren beendet, wenn während des Verfahrens das Eintragungsverfahren bezüglich der widerspruchsbegründenden Anmeldung ohne Registrierung beendet wird oder die widerspruchsbegründende Marke oder Ursprungsbezeichnung oder geografische Angabe rechtsgültig ihren Schutz für Österreich verliert.
 (7) Die Parteien haben die Kosten des Widerspruchsverfahrens selbst zu tragen.
 
 ## § 29c
-<!-- {"label":"§ 29c","id":"NOR40113528","since":"2010-07-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 29c","id":"NOR40209573","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 § 29c. (1) Das zuständige Mitglied hat die mündliche Verhandlung zu eröffnen und zu leiten. Es hat sich von der Identität der Erschienenen zu überzeugen sowie ihre Parteistellung und die etwaige Vertretungsbefugnis zu prüfen. Es hat die Verhandlung ohne Zulassung von Abschweifungen oder Weitläufigkeiten so zu führen, dass den Parteien das Recht auf Gehör gewahrt wird. Als Verhandlungsleiter bestimmt das Mitglied die Reihenfolge, in der die Parteien zu hören, die Beweise aufzunehmen und die Ergebnisse früher aufgenommener Beweise oder Erhebungen vorzutragen und zu erörtern sind. Es entscheidet über Beweisanträge und hat offensichtlich unerhebliche Anträge zurückzuweisen. Ihm steht auch die Befugnis zu, die Verhandlung nach Bedarf zu unterbrechen und zu vertagen und den Zeitpunkt für die Fortsetzung der Verhandlung mündlich zu bestimmen. Über die Verhandlung ist ein Protokoll aufzunehmen.
 (2) Das Gebührenanspruchsgesetz – GebAG ist anzuwenden.
+(3) Der jeweilige Zeitpunkt des Beginns der Fünfjahresfrist gemäß § 33a Abs. 1a wird für die jeweils betreffenden Waren und Dienstleistungen einer Marke in das Register eingetragen. Für diese Zwecke gilt eine Ruhensanzeige als Beendigung des Verfahrens.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40208702","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 30","id":"NOR40209574","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
-§ 30. (1) Der Inhaber einer früher angemeldeten, noch zu Recht bestehenden Marke kann die Löschung einer Marke begehren, sofern entweder
+§ 30. (1) Der Inhaber einer früher angemeldeten Marke kann die Löschung einer Marke beantragen, sofern entweder
 - 1. die beiden Marken und die Waren oder Dienstleistungen, für die die Marken eingetragen sind, gleich sind, oder
-- 2. die beiden Marken und die Waren oder Dienstleistungen, für die die Marken eingetragen sind, gleich oder ähnlich sind und dadurch für das Publikum die Gefahr von Verwechslungen besteht, die die Gefahr einschließt, daß die Marke mit der älteren Marke gedanklich in Verbindung gebracht würde.
-(2) Der Inhaber einer früher angemeldeten, noch zu Recht bestehenden Marke, die im Inland bekannt ist, kann die Löschung einer Marke auch begehren, sofern die beiden Marken gleich oder ähnlich, aber für nicht ähnliche Waren oder Dienstleistungen eingetragen sind und die Benutzung der jüngeren Marke die Unterscheidungskraft oder die Wertschätzung der bekannten Marke ohne rechtfertigenden Grund in unlauterer Weise ausnutzen oder beeinträchtigen würde. Die Bekanntheit der älteren Marke muß spätestens am Tag der Anmeldung der jüngeren Marke, gegebenenfalls am prioritäts- oder zeitrangbegründenden Tag, vorgelegen sein.
+- 2. die beiden Marken und die Waren oder Dienstleistungen, für die die Marken eingetragen sind, gleich oder ähnlich sind und dadurch für das Publikum die Gefahr von Verwechslungen besteht, die die Gefahr einschließt, dass die Marke mit der älteren Marke gedanklich in Verbindung gebracht würde.
+(2) Der Inhaber einer früher angemeldeten Marke, die im Inland bekannt ist, kann die Löschung einer Marke auch beantragen, sofern die beiden Marken gleich oder ähnlich sind, unabhängig davon, ob die Waren oder Dienstleistungen gleich oder ähnlich oder nicht ähnlich sind und sofern die Benutzung der jüngeren Marke die Unterscheidungskraft oder die Wertschätzung der bekannten Marke ohne rechtfertigenden Grund in unlauterer Weise ausnutzen oder beeinträchtigen würde. Die Bekanntheit der älteren Marke muss spätestens am Tag der Anmeldung der jüngeren Marke, gegebenenfalls am prioritäts- oder zeitrangbegründenden Tag, vorgelegen sein.
+(2a) Wenn der Löschungsantrag gemäß Abs. 1 oder 2 auf eine Anmeldung gestützt ist, kann dem Antrag nur vorbehaltlich der Markenregistrierung stattgegeben werden.
 (3) Anträge nach Abs. 1 oder 2 sind abzuweisen, wenn der Antragsteller die Benutzung der jüngeren eingetragenen Marke während eines Zeitraumes von fünf aufeinanderfolgenden Jahren in Kenntnis dieser Benutzung geduldet hat. Dies gilt nur für die Waren oder Dienstleistungen, für die die jüngere Marke benutzt worden ist, und auch nur dann, wenn die Anmeldung der jüngeren Marke nicht bösgläubig vorgenommen worden ist.
-(4) Wird ein Löschungsantrag gemäß Abs. 2 auf eine ältere Unionsmarke gestützt, so ist anstelle der Bekanntheit im Inland die Bekanntheit in der Europäischen Gemeinschaft nachzuweisen.
-(5) Das Löschungserkenntnis wirkt auf den Beginn der Schutzdauer (§ 19 Abs. 1) zurück.
+(4) Wird ein Löschungsantrag gemäß Abs. 2 auf eine ältere Unionsmarke gestützt, so ist anstelle der Bekanntheit im Inland die Bekanntheit in der Europäischen Union nachzuweisen.
+(5) Anträge nach Abs. 1 oder 2 sind abzuweisen, wenn die ältere Marke aus den Gründen des § 4 Abs. 1 Z 3, 4 oder 5 bei einer Antragstellung zum Zeitpunkt der Anmeldung oder am Prioritätstag der jüngeren Marke gelöscht bzw. nichtig erklärt werden könnte und nicht bis zu diesem Zeitpunkt Unterscheidungskraft im Sinne des § 33 Abs. 2 erworben hat oder wenn die ältere Marke bis zu diesem Zeitpunkt keine hinreichende Unterscheidungskraft erworben hat, um zu einer Verwechslungsgefahr gemäß Abs. 1 zu führen.
+(6) Anträge nach Abs. 1 oder 2 sind abzuweisen, wenn die ältere Marke für die jeweiligen Waren oder Dienstleistungen vor dem Tag dieser Antragstellung im Sinne des § 33a Abs. 1 ohne berechtigte Gründe nicht benutzt wurde und bei der Antragstellung die Fünfjahresfrist gemäß § 33a Abs. 1a oder 1b vorüber ist. Wenn diese Fünfjahresfrist bereits am Anmelde- oder Prioritätstag der später angemeldeten Marke vorüber ist, hat der Inhaber der älteren Marke zusätzlich den Nachweis zu erbringen, dass die Marke in den fünf Jahren vor dem Anmelde- oder Prioritätstag der später angemeldeten Marke ernsthaft benutzt worden ist oder berechtigte Gründe für die Nichtbenutzung vorlagen. Hinsichtlich Unionsmarken ist die ernsthafte Benutzung nach Art. 18 Verordnung (EU) 2017/1001 zu beurteilen.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR12041080","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 30a","id":"NOR40209575","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
-§ 30a. (1) Wer im Ausland durch Registrierung oder Benutzung Rechte an einem Zeichen erworben hat, kann begehren, daß eine gleiche oder ähnliche, für dieselben oder ähnliche Waren oder Dienstleistungen später angemeldete Marke gelöscht wird, wenn deren Inhaber zur Wahrung der geschäftlichen Interessen des Antragstellers verpflichtet ist oder war und die Marke ohne dessen Zustimmung und ohne tauglichen Rechtfertigungsgrund registrieren ließ.
-(2) Das Löschungserkenntnis wirkt auf den Beginn der Schutzdauer (§ 19 Abs. 1) zurück.
-(3) Anstelle der Löschung nach Abs. 1 kann der Antragsteller begehren, daß ihm die Marke übertragen wird.
+§ 30a. (1) Bewirkt der Agent oder Vertreter dessen, der im Inland oder im Ausland durch Registrierung oder Benutzung ein Markenrecht erworben hat, ohne dessen Zustimmung die Eintragung dieser Marke auf seinen eigenen Namen, so kann der Inhaber die Löschung dieser Marke beantragen, es sei denn, der Agent oder Vertreter rechtfertigt seine Handlungsweise.
+(2) Anstelle der Löschung der Marke nach Abs. 1 kann der Antragsteller die Übertragung auf ihn beantragen.
+(3) Wenn der Antrag auf eine registrierte Marke gestützt ist, gilt § 30 Abs. 6 sinngemäß.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12041081","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 31","id":"NOR40209576","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 § 31. (1) Die Löschung einer Marke kann begehren, wer nachweist, daß das von ihm für dieselben oder für ähnliche Waren oder Dienstleistungen geführte nichtregistrierte Zeichen bereits zur Zeit der Anmeldung der angefochtenen, seinem nichtregistrierten Zeichen gleichen oder ähnlichen Marke innerhalb beteiligter Verkehrskreise als Kennzeichen der Waren oder Dienstleistungen seines Unternehmens gegolten hat, es sei denn, die Marke wurde vom Markeninhaber mindestens ebenso lange unregistriert geführt, wie vom Unternehmen des Antragstellers.
 (2) Der Antrag ist abzuweisen, wenn der Antragsteller die Benutzung der eingetragenen Marke während eines Zeitraumes von fünf aufeinanderfolgenden Jahren in Kenntnis dieser Benutzung geduldet hat. Dies gilt nur für die Waren und Dienstleistungen, für die die eingetragene Marke benutzt worden ist, und auch nur dann, wenn die Anmeldung der eingetragenen Marke nicht bösgläubig vorgenommen worden ist.
-(3) Das Löschungserkenntnis wirkt auf den Beginn der Schutzdauer (§ 19 Abs. 1) zurück.
+(Anm.: Abs. 3 aufgehoben durch Z 25, BGBl. I Nr. 91/2018)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12041082","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 32","id":"NOR40209577","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 § 32. (1) Ein Unternehmer kann die Löschung einer Marke begehren, wenn sein Name, seine Firma oder die besondere Bezeichnung seines Unternehmens oder eine diesen Bezeichnungen ähnliche Bezeichnung ohne seine Zustimmung als Marke oder als Bestandteil einer Marke registriert worden ist (§ 12) und wenn die Benutzung der Marke geeignet wäre, im geschäftlichen Verkehr die Gefahr von Verwechslungen mit einem der vorerwähnten Unternehmenskennzeichen des Antragstellers hervorzurufen.
 (2) Der Antrag ist abzuweisen, wenn der Antragsteller die Benutzung der eingetragenen Marke während eines Zeitraumes von fünf aufeinanderfolgenden Jahren in Kenntnis dieser Benutzung geduldet hat. Dies gilt nur für die Waren und Dienstleistungen, für die die eingetragene Marke benutzt worden ist, und auch nur dann, wenn die Anmeldung der eingetragenen Marke nicht bösgläubig vorgenommen worden ist.
-(3) Das Löschungserkenntnis wirkt auf den Beginn der Schutzdauer (§ 19 Abs. 1) zurück.
+(Anm.: Abs. 3 aufgehoben durch Z 25, BGBl. I Nr. 91/2018)
+
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR40209595","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
+
+§ 32a. Wer nach Maßgabe von Unionsvorschriften zum Schutz von Ursprungsbezeichnungen und geografischen Angaben oder nach österreichischen Rechtsvorschriften einschließlich internationaler Übereinkünfte, denen die Union oder die Republik Österreich angehört, berechtigt ist, aufgrund einer Ursprungsbezeichnung oder geografischen Angabe die Benutzung einer jüngeren Marke zu untersagen, kann die Löschung der Marke beantragen, sofern der Antrag auf Eintragung der Ursprungsbezeichnung oder geografischen Angabe vorbehaltlich deren späterer Eintragung bereits vor dem Anmelde- oder Prioritätstag der Marke gestellt wurde.
+
+## § 32b
+<!-- {"label":"§ 32b","id":"NOR40209596","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
+
+§ 32b. Wer nach §§ 81 oder 84 Abs. 2 des Urheberrechtsgesetzes, BGBl. Nr. 111/1936, einen Unterlassungsanspruch aufgrund fehlender Zustimmung des Urhebers zur Nutzung des Werkes als Marke hat, kann die Löschung der Marke beantragen. § 31 Abs. 2 gilt sinngemäß.
+
+## § 32c
+<!-- {"label":"§ 32c","id":"NOR40209597","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
+
+§ 32c. Wer nach § 34 des Musterschutzgesetzes 1990, BGBl. Nr. 497, einen Unterlassungsanspruch gegen die Benutzung einer Marke hat, kann die Löschung der Marke beantragen. § 31 Abs. 2 gilt sinngemäß.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12036279","since":"1994-01-01","amended_by":"BGBl. Nr. 773/1992"} -->
+<!-- {"label":"§ 33","id":"NOR40209578","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 § 33. (1) Aus einem von Amts wegen wahrzunehmenden Grund kann die Löschung einer Marke von jedermann begehrt werden.
-(2) Wird die Marke deshalb gelöscht, weil sie nicht hätte registriert werden dürfen, wirkt das Löschungserkenntnis auf den Beginn der Schutzdauer (§ 19 Abs. 1) zurück.
+(2) Eine Marke wird in den Fällen des § 4 Abs. 1 Z 3, 4 oder 5 nicht gelöscht, wenn sie vor der Antragstellung nach Abs. 1 infolge ihrer Benutzung Unterscheidungskraft im Sinne des § 4 Abs. 2 erworben hat.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR12041083","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 33a","id":"NOR40209579","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
-§ 33a. (1) Jedermann kann die Löschung einer seit mindestens fünf Jahren im Inland registrierten oder gemäß § 2 Abs. 2 in Österreich Schutz genießenden Marke begehren, soweit diese für die Waren oder Dienstleistungen, für die sie eingetragen ist, innerhalb der letzten fünf Jahre vor dem Tag der Antragstellung im Inland weder vom Markeninhaber noch mit dessen Zustimmung von einem Dritten ernsthaft kennzeichenmäßig benutzt (§ 10a) wurde, es sei denn, daß der Markeninhaber die Nichtbenutzung rechtfertigen kann.
-(2) Soweit Marken infolge gesetzlicher Beschränkungen des Verkehrs mit den Waren oder Dienstleistungen, für die sie eingetragen sind, nicht benutzt wurden, unterliegen sie der Löschung gemäß Abs. 1 nur dann nicht, wenn wegen der ernsthaften Benutzung des Zeichens im Ausland oder auf Grund anderer berücksichtigungswürdiger Umstände ein schutzwürdiges Interesse am Markenschutz in Österreich anzuerkennen ist.
-(3) Auf eine Benutzung der Marke, die erst aufgenommen wurde, nachdem
-- 1. sich der Markeninhaber oder ein Lizenznehmer gegenüber dem Antragsteller auf das Markenrecht berufen hatte oder
-- 2. der Antragsteller den Markeninhaber oder einen Lizenznehmer auf die Nichtbenutzung hingewiesen hatte,
-kann sich der Markeninhaber jedoch nicht berufen, sofern der Löschungsantrag innerhalb von drei Monaten, nachdem es erstmals zu einer der unter Z 1 oder Z 2 erwähnten Handlungen gekommen war, überreicht wurde.
-(4) Der Benutzung der Marke steht die Benutzung der Marke in einer Form, die von der Eintragung nur in Bestandteilen abweicht, ohne daß dadurch die Unterscheidungskraft der Marke beeinflußt wird, gleich.
-(5) Die Benutzung (Abs. 1) ist vom Markeninhaber nachzuweisen.
-(6) Das Löschungserkenntnis wirkt fünf Jahre, gerechnet vom Tag der Antragstellung an, zurück, jedoch höchstens bis zum Ablauf des fünften Jahres der Schutzdauer.
+§ 33a. (1) Jedermann kann die Löschung einer im Inland registrierten oder gemäß § 2 Abs. 2 in Österreich Schutz genießenden Marke beantragen, soweit diese für die Waren oder Dienstleistungen, für die sie eingetragen ist, innerhalb der letzten fünf Jahre vor dem Tag der Antragstellung im Inland weder vom Markeninhaber noch mit dessen Zustimmung von einem Dritten ernsthaft kennzeichenmäßig im Sinne des § 10a benutzt wurde, es sei denn, dass der Markeninhaber die Nichtbenutzung rechtfertigen kann.
+(1a) Ein Antrag gemäß Abs. 1 kann bei einer im Inland registrierten Marke, wenn kein Widerspruch erfolgt ist, frühestens fünf Jahre nach dem Ende der Widerspruchsfrist gemäß § 29a Abs. 1 oder nach rechtskräftiger Entscheidung eines Widerspruchsverfahrens oder dessen Beendigung nach § 29b Abs. 6 oder § 29c Abs. 3 2. Satz für die jeweils betreffenden Waren und Dienstleistungen eingebracht werden.
+(1b) Bei einer gemäß § 2 Abs. 2 in Österreich Schutz genießenden Marke kann, wenn kein Widerspruch erfolgt ist, ein Antrag gemäß Abs. 1 frühestens fünf Jahre ab dem Zeitpunkt eingereicht werden, zu dem die Frist des Art. 5 Abs. 2 des Protokolls zum Madrider Markenabkommen zur Mitteilung einer Schutzverweigerung ungenützt verstrichen ist. Wenn eine vorläufige Schutzverweigerung ergangen ist, kann der Antrag gemäß Abs. 1 frühestens fünf Jahre nach dem Tag der Rechtskraft einer Entscheidung über die Schutzzulassung gemäß Regel 18ter Abs. 2 der Gemeinsamen Ausführungsordnung zum Madrider Abkommen über die internationale Registrierung von Marken und zum Protokoll zu diesem Abkommen, BGBl. III Nr. 109/1997, unabhängig davon, ob das Verfahren auf absolute Schutzverweigerungsgründe oder auf einen Widerspruch gestützt war, oder eine Beendigung nach § 29b Abs. 6 oder § 29c Abs. 3 2. Satz vorliegt, für die jeweils betreffenden Waren und Dienstleistungen eingebracht werden.
+(2) Soweit Marken infolge gesetzlicher Beschränkungen des Verkehrs mit den Waren oder Dienstleistungen, für die sie eingetragen sind, nicht benutzt wurden, unterliegen sie der Löschung gemäß Abs. 1 nur dann nicht, wenn wegen der ernsthaften Benutzung des Zeichens im Ausland oder aufgrund anderer berücksichtigungswürdiger Umstände ein schutzwürdiges Interesse am Markenschutz in Österreich anzuerkennen ist.
+(3) Eine erstmalige oder wiederaufgenommene Benutzung nach einem ununterbrochenen Zeitraum der Nichtbenutzung von fünf Jahren, die innerhalb von drei Monaten vor einem Löschungsantrag gemäß Abs. 1 erfolgt ist, bleibt unberücksichtigt, wenn die Vorbereitungen für diese Benutzung erst stattgefunden haben, nachdem der Markeninhaber Kenntnis davon erlangt hat, dass der Löschungsantrag gestellt werden könnte.
+(4) Als Benutzung einer Marke gilt auch:
+- 1. die Benutzung der Marke in einer Form, die von der Eintragung nur in Bestandteilen abweicht, ohne dass dadurch die Unterscheidungskraft der Marke beeinflusst wird, unabhängig davon, ob die Marke in der benutzten Form auch auf den Namen des Inhabers eingetragen ist;
+- 2. das Anbringen der Marke auf Waren oder deren Verpackung ausschließlich für den Export.
+(5) Die Benutzung ist vom Markeninhaber nachzuweisen.
 
 ## § 33b
-<!-- {"label":"§ 33b","id":"NOR12036281","since":"1994-01-01","amended_by":"BGBl. Nr. 773/1992"} -->
+<!-- {"label":"§ 33b","id":"NOR40209580","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
-§ 33b. (1) Jedermann kann die Löschung einer Marke begehren, wenn sie nach dem Zeitpunkt ihrer Eintragung infolge des Verhaltens oder der Untätigkeit ihres Inhabers im geschäftlichen Verkehr zur gebräuchlichen Bezeichnung einer Ware oder Dienstleistung, für die sie eingetragen ist, geworden ist.
-(2) Das Löschungserkenntnis wirkt auf den Zeitpunkt zurück, für den die abgeschlossene Entwicklung der Marke zur gebräuchlichen Bezeichnung (Freizeichen) nachgewiesen wurde.
+§ 33b. Jedermann kann die Löschung einer Marke begehren, wenn sie nach dem Zeitpunkt ihrer Eintragung infolge des Verhaltens oder der Untätigkeit ihres Inhabers im geschäftlichen Verkehr zur gebräuchlichen Bezeichnung einer Ware oder Dienstleistung, für die sie eingetragen ist, geworden ist.
 
 ## § 33c
-<!-- {"label":"§ 33c","id":"NOR12036282","since":"1994-01-01","amended_by":"BGBl. Nr. 773/1992"} -->
+<!-- {"label":"§ 33c","id":"NOR40209581","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
-§ 33c. (1) Jedermann kann die Löschung einer Marke begehren, wenn sie nach dem Zeitpunkt ihrer Eintragung infolge ihrer Benutzung durch den Inhaber oder mit seiner Zustimmung für Waren oder Dienstleistungen, für die sie eingetragen ist, geeignet ist, das Publikum insbesondere über die Art, die Beschaffenheit oder die geographische Herkunft dieser Waren oder Dienstleistungen irrezuführen.
-(2) Das Löschungserkenntnis wirkt auf den Zeitpunkt zurück, für den die irreführende Benutzung der Marke nachgewiesen wurde.
+§ 33c. Jedermann kann die Löschung einer Marke begehren, wenn sie nach dem Zeitpunkt ihrer Eintragung infolge ihrer Benutzung durch den Inhaber oder mit seiner Zustimmung für Waren oder Dienstleistungen, für die sie eingetragen ist, geeignet ist, das Publikum insbesondere über die Art, die Beschaffenheit oder die geographische Herkunft dieser Waren oder Dienstleistungen irrezuführen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12041084","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 34","id":"NOR40209582","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
-§ 34. (1) Jedermann kann die Löschung einer Marke begehren, wenn der Anmelder bei der Anmeldung bösgläubig war.
-(2) Das Löschungserkenntnis wirkt auf den Beginn der Schutzdauer (§ 19 Abs. 1) zurück.
+§ 34. Jedermann kann die Löschung einer Marke begehren, wenn der Anmelder bei der Anmeldung bösgläubig war.
+
+## § 34a
+<!-- {"label":"§ 34a","id":"NOR40209598","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
+
+§ 34a. (1) Eine Entscheidung mit der einem bei der Nichtigkeitsabteilung gestellten Löschungsantrag stattgegeben wird, kann einen Teil oder die Gesamtheit der Waren und Dienstleistungen einer Marke betreffen. Ebenso gilt hinsichtlich der Einrede der Nichtbenutzung im Sinne des § 30 Abs. 6 eine Marke für dieses Verfahren nur für den Teil der Waren und Dienstleistungen als zu Recht bestehend, für den sie benutzt worden ist.
+(2) Bei einer Zustimmung des Inhabers der älteren Marke oder des älteren Rechts zur Eintragung der jüngeren Marke kann unter geeigneten Umständen ein auf die Bestimmungen gemäß §§ 30 bis 32c gestützter Löschungsantrag abgewiesen werden.
+(3) Mit einem Löschungserkenntnis gemäß §§ 30 bis 33, 34, 66 Abs. 2 oder § 66a Abs. 2 wird die Marke mit Wirkung zum Beginn der Schutzdauer (§ 19 Abs. 1) nichtig erklärt. Wenn der Löschungsgrund gemäß § 66 Abs. 2 oder § 66a Abs. 2 in einer geänderten Satzung begründet ist, wird die Marke mit Wirkung zum Zeitpunkt der Eintragung der Satzung im Register nichtig erklärt.
+(4) Mit einem Löschungserkenntnis gemäß §§ 33a, 33b, 33c, 66 Abs. 1 oder § 66a Abs. 1 wird die Marke mit Wirkung zum Zeitpunkt der Antragstellung für verfallen erklärt. Über Antrag einer Partei kann bei einem früheren Eintritt des Verfallsgrundes ein früherer Zeitpunkt der Wirksamkeit festgesetzt werden, bei einem Löschungserkenntnis gemäß § 33a jedoch höchstens bis zum Ablauf des fünften Jahres nach dem Zeitpunkt gemäß § 33a Abs. 1a oder 1b.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40152725","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
@@ -387,12 +430,13 @@ kann sich der Markeninhaber jedoch nicht berufen, sofern der Löschungsantrag in
 § 38. Gegen einen im Rahmen des Rekursverfahrens ergangenen Beschluss des Rekursgerichts ist der Revisionsrekurs nach Maßgabe des § 62 AußStrG zulässig. Auf das Verfahren ist § 140 Abs. 2 des Patentgesetzes 1970 sinngemäß anzuwenden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40152729","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40209583","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
-**Nichtigkeitsverfahren**
-§ 39. (1) Über Anträge auf Löschung einer registrierten Marke (§§ 30 bis 34 und § 66), über Anträge auf Übertragung (§ 30a) sowie über Anträge auf nachträgliche Feststellung der Ungültigkeit einer Marke (§ 69a) entscheidet die Nichtigkeitsabteilung durch drei Mitglieder, von denen eines den Vorsitz führt. Der Vorsitzende und ein weiteres Mitglied müssen rechtskundig sein.
+**Verfahren zur Verfallserklärung oder Nichtigerklärung**
+§ 39. (1) Über Anträge auf Löschung einer registrierten Marke (§§ 30 bis 34 und 66 bis 66a), über Anträge auf Übertragung (§ 30a) sowie über Anträge auf nachträgliche Feststellung der Ungültigkeit einer Marke (§ 69a) entscheidet die Nichtigkeitsabteilung durch drei Mitglieder, von denen eines den Vorsitz führt. Der Vorsitzende und ein weiteres Mitglied müssen rechtskundig sein.
+(1a) Hinsichtlich der Einreden gemäß § 30 Abs. 3, 5 und 6 sowie § 30a Abs. 3 genügt die Glaubhaftmachung wie bei der Einrede nach § 29b Abs. 3. Die Einreden gemäß § 30 Abs. 3, 5 und 6 sowie § 30a Abs. 3 sind ausdrücklich und bei sonstigem Ausschluss innerhalb der Frist zur Erstattung der Gegenschrift zu erheben. Eine gesonderte Wiedereinsetzung zur Erhebung der Einreden findet nicht statt, sondern kann eine Wiedereinsetzung nur gemeinsam mit der Wiedereinsetzung in die Frist zur Erstattung der Gegenschrift erfolgen. Wenn eine Einrede fristgerecht erhoben wird, ist diese dem Antragsteller zuzustellen und die Möglichkeit einer Stellungnahme vor der Ausschreibung der Verhandlung im Sinne des § 118 des Patentgesetzes 1970 einzuräumen. Zur möglichst abschließenden Erörterung einer Einrede zwischen den Parteien im Vorverfahren (§ 116 des Patentgesetzes 1970), insbesondere wenn Nachweismittel zur Entgegnung einer Einrede vorgelegt worden sind, ist dem Antragsgegner im Vorverfahren Gelegenheit zur schriftlichen Äußerung zur Stellungnahme des Antragstellers zu geben. § 115 Abs. 2 des Patentgesetzes 1970 ist mit der Maßgabe anzuwenden, dass die Fristen zur Stellungnahme und Äußerung mindestens ein Monat dauern.
 (2) Abweichend von Abs. 1 erfolgen verfahrenseinstellende Entscheidungen ohne Erfordernis einer Entscheidung in der Sache selbst, Entscheidungen der Nichtigkeitsabteilung nach Abs. 3 sowie Beschlüsse über Ansprüche nach dem Gebührenanspruchsgesetz durch den Vorsitzenden.
-(3) Bringt der belangte Markeninhaber innerhalb der ihm gesetzten Frist keine Gegenschrift ein, so hat die Nichtigkeitsabteilung ohne weiteres Verfahren antragsgemäß die gänzliche oder teilweise Löschung oder Übertragung der Marke zu verfügen oder die gänzliche oder teilweise Ungültigkeit der Marke nachträglich festzustellen. Wenn in einem Verfahren sowohl die Löschung als auch die Übertragung einer Marke beantragt wird, so hat die Nichtigkeitsabteilung, sofern sich aus dem Antrag nichts Gegenteiliges ergibt, die Übertragung zu verfügen.
+(3) Bringt der belangte Markeninhaber innerhalb der ihm gesetzten Frist keine Gegenschrift ein, so hat die Nichtigkeitsabteilung ohne weiteres Verfahren antragsgemäß die gänzliche oder teilweise Löschung oder Übertragung der Marke zu verfügen oder die gänzliche oder teilweise Ungültigkeit der Marke nachträglich festzustellen. Bei einer Antragstellung gemäß § 30 Abs. 2a gilt dies ungeachtet der Registrierung der Antragsmarke im Entscheidungszeitpunkt. Wenn in einem Verfahren sowohl die Löschung als auch die Übertragung einer Marke beantragt wird, so hat die Nichtigkeitsabteilung, sofern sich aus dem Antrag nichts Gegenteiliges ergibt, die Übertragung zu verfügen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40152749","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
@@ -433,11 +477,12 @@ kann sich der Markeninhaber jedoch nicht berufen, sofern der Löschungsantrag in
 Das Recht auf Erhalt einer Kopie dieser Daten gemäß Art. 15 Abs. 3 DSGVO wird dadurch erfüllt, dass die betroffene Person Einsicht in das Markenregister oder in öffentlich zugängliche elektronische Informationsdienste des Patentamts nehmen kann.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12041090","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 51","id":"NOR40209584","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 **III. ABSCHNITT**
 **Zivilrechtliche Ansprüche bei Markenrechtsverletzungen**
-§ 51. Wer in einer der ihm aus einer Marke zustehenden Befugnisse verletzt wird oder eine solche Verletzung zu besorgen hat, kann auf Unterlassung klagen.
+§ 51. (1) Wer in einer der ihm aus einer Marke zustehenden Befugnisse verletzt wird oder eine solche Verletzung zu besorgen hat, kann auf Unterlassung klagen.
+(2) Abs. 1 gilt sinngemäß für einen Anspruchsberechtigten nach § 30a.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12041091","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -485,9 +530,9 @@ verlangen.
 - 2. die Mengen der hergestellten, ausgelieferten, erhaltenen oder bestellten Waren und die Preise, die für die Waren oder Dienstleistungen bezahlt wurden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40078577","since":"2006-06-24","amended_by":"BGBl. I Nr. 96/2006"} -->
+<!-- {"label":"§ 56","id":"NOR40209585","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
-§ 56. (1) Mit Beziehung auf Ansprüche auf Unterlassung, Beseitigung, angemessenes Entgelt, Schadenersatz und Herausgabe des Gewinns nach diesem Gesetz können einstweilige Verfügungen sowohl zur Sicherung des Anspruchs selbst als auch zur Sicherung von Beweismitteln erlassen werden. Jedoch kann eine einstweilige Verfügung, die auf eine seit mehr als fünf Jahren eingetragene Marke gestützt wird, nur erlassen werden, wenn glaubhaft gemacht ist, dass der Löschungsgrund nach § 33a nicht vorliegt.
+§ 56. (1) Mit Beziehung auf Ansprüche auf Unterlassung, Beseitigung, angemessenes Entgelt, Schadenersatz und Herausgabe des Gewinns nach diesem Gesetz können einstweilige Verfügungen sowohl zur Sicherung des Anspruchs selbst als auch zur Sicherung von Beweismitteln erlassen werden. Jedoch kann eine einstweilige Verfügung, die auf eine Marke gestützt wird, gegen die ein Verfallsantrag gemäß § 33a Abs. 1a oder 1b möglich ist, nur erlassen werden, wenn glaubhaft gemacht wird, dass der Verfallsgrund des § 33a im Zeitpunkt der Klagserhebung und Antragstellung, gegebenenfalls auch im Zeitpunkt gemäß § 30 Abs. 6 2. und 3. Satz nicht vorliegt.
 (2) Zur Sicherung von Ansprüchen auf angemessenes Entgelt, Schadenersatz und Herausgabe des Gewinns können im Fall von gewerbsmäßig begangenen Rechtsverletzungen einstweilige Verfügungen erlassen werden, wenn wahrscheinlich ist, dass die Erfüllung dieser Forderungen gefährdet ist.
 (3) Zur Sicherung von Unterlassungs- und Beseitigungsansprüchen können einstweilige Verfügungen erlassen werden, auch wenn die im § 381 der Exekutionsordnung bezeichneten Voraussetzungen nicht zutreffen.
 (4) Einstweilige Verfügungen nach Abs. 1 sind auf Antrag der gefährdeten Partei ohne Anhörung des Gegners zu erlassen, wenn der gefährdeten Partei durch eine Verzögerung wahrscheinlich ein nicht wieder gut zu machender Schaden entstünde oder wenn die Gefahr besteht, dass Beweise vernichtet werden.
@@ -497,16 +542,25 @@ verlangen.
 
 § 56a. Für Klagen und einstweilige Verfügungen nach diesem Abschnitt ist ausschließlich das Handelsgericht Wien zuständig.
 
+## § 56b
+<!-- {"label":"§ 56b","id":"NOR40209599","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
+
+§ 56b. (1) Der Inhaber einer Marke kann sich der Benutzung eines Zeichens nur soweit widersetzen, als die Marke im Zeitpunkt der Klagserhebung nicht gemäß § 33a gelöscht werden könnte.
+(2) Die Benutzung einer jüngeren Marke kann vom Inhaber einer älteren Marke nicht untersagt werden, sofern gemäß § 30 Abs. 2 oder 4 bis 6 kein Löschungsanspruch besteht.
+(3) Die Benutzung einer jüngeren Unionsmarke kann nach Abs. 1 nicht untersagt werden, wenn diese nicht entsprechend Art. 60 Abs. 1, 3 oder 4 oder Art. 64 Abs. 2 der Verordnung (EU) 2017/1001 nichtig erklärt werden könnte.
+(4) Im Fall der Abs. 2 bis 3 kann sich der Inhaber der jüngeren Marke der Benutzung der älteren Marke nicht widersetzen, obwohl diese ihm gegenüber nicht mehr geltend gemacht werden kann.
+
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12028579","since":"1970-12-01"} -->
 
 § 57. Ergibt sich im Lauf eines gerichtlichen Verfahrens, daß die Entscheidung von der Vorfrage abhängt, ob das Markenrecht, dessen Verletzung behauptet wird, nach Maßgabe der Bestimmungen dieses Gesetzes besteht, und hat das Gericht das Verfahren bis zur rechtskräftigen Entscheidung der Vorfrage durch das Patentamt, bei dem die Vorfrage schon vor Beginn oder während des gerichtlichen Verfahrens anhängig gemacht worden ist, unterbrochen, so ist diese Entscheidung dem Urteil zugrunde zu legen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12041096","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 58","id":"NOR40209586","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
-§ 58. (1) Hat der Inhaber einer älteren registrierten Marke die Benutzung eines jüngeren Kennzeichens im Inland während eines Zeitraumes von fünf aufeinanderfolgenden Jahren in Kenntnis dieser Benutzung geduldet, so kann er sich hinsichtlich der Waren oder Dienstleistungen, für die dieses jüngere Kennzeichen benutzt worden ist, nicht auf Grund seines älteren Rechts der Benutzung widersetzen, es sei denn, daß der Benutzer des jüngeren Kennzeichens bei Aufnahme der Benutzung bösgläubig war oder, sofern es sich bei dem jüngeren Kennzeichen um eine registrierte Marke handelt, deren Anmeldung bösgläubig vorgenommen wurde.
-(2) Im Fall des Abs. 1 kann sich der Inhaber der jüngeren Marke oder der Benutzer des jüngeren Kennzeichens der Benutzung der älteren registrierten Marke nicht widersetzen, obwohl diese ihm gegenüber nicht mehr geltend gemacht werden kann.
+§ 58. (1) Hat der Inhaber einer älteren Marke die Benutzung eine jüngeren registrierten Marke im Inland während eines Zeitraumes von fünf aufeinanderfolgenden Jahren in Kenntnis dieser Benutzung geduldet, so kann er sich hinsichtlich der Waren oder Dienstleistungen, für die diese jüngere Marke benutzt worden ist, nicht aufgrund seines älteren Rechts der Benutzung widersetzen, es sei denn, die Anmeldung der jüngeren Marke wurde bösgläubig vorgenommen. Bei der älteren Marke kann es sich um eine registrierte Marke oder um eine angemeldete Marke vorbehaltlich ihrer Registrierung oder um eine notorisch bekannte Marke gemäß Art. 6bis der Pariser Verbandsübereinkunft handeln.
+(2) Im Fall des Abs. 1 kann sich der Inhaber der jüngeren Marke der Benutzung der älteren Marke nicht widersetzen, obwohl diese ihm gegenüber nicht mehr geltend gemacht werden kann.
+(3) Gegenüber einer jüngeren Unionsmarke gilt das Untersagungsrecht gemäß Abs. 1 als verwirkt, wenn die Unionsmarke gemäß Art. 61 Abs. 1 oder 2 der Verordnung (EU) 2017/1001 nicht mehr nichtig erklärt werden könnte.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40078578","since":"2006-06-24","amended_by":"BGBl. I Nr. 96/2006"} -->
@@ -544,14 +598,14 @@ verlangen.
 § 60c. Wer den Vorschriften einer auf Grund des § 9 erlassenen Verordnung zuwiderhandelt, wird von der Bezirksverwaltungsbehörde mit Geld bis zu 72 € oder mit Arrest bis zu einem Monat bestraft. Bei erschwerenden Umständen können diese Strafen auch nebeneinander verhängt werden. Im Fall der Verurteilung ist stets auf den Verfall der betreffenden Waren zu erkennen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40152733","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 61","id":"NOR40209587","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 **V. ABSCHNITT**
 **Vertreter**
-§ 61. (1) Wer als Vertreter vor dem Patentamt einschreitet, muss seinen Wohnsitz oder Niederlassung im Inland haben; für Rechtsanwälte, Patentanwälte und Notare gelten allerdings die berufsrechtlichen Vorschriften. Der Vertreter hat seine Bevollmächtigung durch eine schriftliche Vollmacht darzutun, die in Urschrift oder in ordnungsgemäß beglaubigter Abschrift vorzulegen ist. Sind mehrere Personen bevollmächtigt, so ist auch jeder einzelne allein zur Vertretung befugt.
+§ 61. (1) Wer als Vertreter vor dem Patentamt einschreitet, muss seinen Wohnsitz oder Niederlassung im EWR oder in der Schweizerischen Eidgenossenschaft haben; für Rechtsanwälte, Patentanwälte oder Notare gelten allerdings die berufsrechtlichen Vorschriften. Der Vertreter hat seine Bevollmächtigung durch eine schriftliche Vollmacht darzutun, die in Urschrift oder in ordnungsgemäß beglaubigter Abschrift vorzulegen ist. Sind mehrere Personen bevollmächtigt, so ist auch jeder einzelne allein zur Vertretung befugt.
 (2) Schreitet ein Rechtsanwalt, Patentanwalt oder Notar ein, so ersetzt die Berufung auf die ihm erteilte Bevollmächtigung deren urkundlichen Nachweis.
 (3) Schreitet ein Vertreter ohne Vollmacht ein oder, im Fall des Abs. 2, ohne sich auf die ihm erteilte Bevollmächtigung zu berufen, so ist die von ihm vorgenommene Verfahrenshandlung nur unter der Bedingung wirksam, daß er innerhalb der ihm gesetzten angemessenen Frist eine ordnungsgemäße Vollmacht vorlegt oder sich auf die ihm erteilte Bevollmächtigung beruft.
-(4) Wer im Inland weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor dem Patentamt nur geltend machen, wenn er einen Vertreter hat, der die Erfordernisse des Abs. 1 erfüllt. Vor der Nichtigkeitsabteilung des Patentamtes kann er diese Rechte nur geltend machen, wenn er durch einen Rechtsanwalt, Patentanwalt oder Notar vertreten ist. Sofern sich Wohnsitz oder Niederlassung im EWR oder in der Schweizerischen Eidgenossenschaft befinden, genügt jedoch für die Geltendmachung von Rechten aus diesem Bundesgesetz die Bestellung eines im Inland wohnhaften Zustellungsbevollmächtigten. Das Erfordernis des Hauptwohnsitzes im Inland gilt nicht für Staatsangehörige von EWR-Vertragsstaaten, falls Zustellungen durch Staatsverträge mit dem Vertragsstaat des Wohnsitzes des Zustellungsbevollmächtigten oder auf andere Weise sichergestellt sind. Für die Inanspruchnahme von Service- und Informationsleistungen des Patentamtes ist weder die Bestellung eines Vertreters noch eines Zustellungsbevollmächtigten erforderlich.
+(4) Wer im EWR oder in der Schweizerischen Eidgenossenschaft weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor dem Patentamt nur geltend machen, wenn er einen Vertreter hat, der die Erfordernisse des Abs. 1 erfüllt. Vor der Nichtigkeitsabteilung des Patentamtes kann er diese Rechte nur geltend machen, wenn er durch einen Rechtsanwalt, Patentanwalt oder Notar vertreten ist. Für die Inanspruchnahme von Service- und Informationsleistungen des Patentamtes ist keine Bestellung eines Vertreters erforderlich.
 (5) Die einem Rechtsanwalt, Patentanwalt oder Notar zur Vertretung vor dem Patentamt erteilte Bevollmächtigung ermächtigt ihn kraft Gesetzes, alle Rechte aus diesem Bundesgesetz vor dem Patentamt und – soweit er gesetzlich dazu befugt ist – vor den Rechtsmittelinstanzen geltend zu machen, insbesondere Marken anzumelden, Anmeldungen zurückzuziehen, auf Markenrechte zu verzichten, von der Nichtigkeitsabteilung zu behandelnde Anträge sowie Rechtsmittel einzubringen und zurückzuziehen, ferner Vergleiche zu schließen, Zustellungen aller Art sowie amtliche Gebühren und die vom Gegner zu erstattenden Verfahrens- und Vertretungskosten anzunehmen sowie einen Stellvertreter zu bestellen.
 (6) Die Bevollmächtigung gemäß Abs. 5 kann auf ein bestimmtes Schutzrecht und auf die Vertretung in einem bestimmten Verfahren beschränkt werden. Sie wird jedoch weder durch den Tod des Vollmachtgebers noch durch eine Veränderung in seiner Handlungsfähigkeit aufgehoben.
 (7) Soll ein Vertreter, der nicht Rechtsanwalt, Patentantwalt oder Notar ist, auch ermächtigt sein, auf eine Marke ganz oder zum Teil zu verzichten, so muß er hiezu ausdrücklich bevollmächtigt sein.
@@ -613,12 +667,11 @@ für die die Marke betreffenden Angelegenheiten als Wohnsitz oder Niederlassung 
 - 2. die Gefahr besteht, dass das Publikum über den Charakter oder die Bedeutung der Marke irregeführt wird, insbesondere wenn diese Marke den Eindruck erwecken kann, als wäre sie etwas anderes als eine Gewährleistungsmarke.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40194834","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 64","id":"NOR40209588","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
-§ 64. (1) Bei der Registrierung von Verbandsmarken hat das Patentamt in das Markenregister und in die der Partei auszufolgende Bestätigung die im § 17 Abs. 1 und Abs. 2a vorgeschriebenen Angaben mit folgender Ergänzung und Änderung aufzunehmen:
+§ 64. (1) Bei der Registrierung von Verbandsmarken hat das Patentamt in das Markenregister und in die der Partei auszufolgende Bestätigung die im § 17 Abs. 1 und 2a vorgeschriebenen Angaben, gegebenenfalls auch die Eintragungen gemäß § 28a, mit folgender Ergänzung und Änderung aufzunehmen:
 - 1. unter der Registernummer das Wort „Verbandsmarke“,
-- 2. einen Hinweis auf die Satzung und ihr Datum.
-(2) Auf Gewährleistungsmarken ist Abs. 1 sinngemäß anzuwenden.
+- 2. einen Hinweis auf die Satzung und ihr Datum.(2) Auf Gewährleistungsmarken ist Abs. 1 sinngemäß anzuwenden.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40194835","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
@@ -747,20 +800,19 @@ ist vom Gericht mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer die Tat
 (Anm.: § 69 aufgehoben durch Art. 1 Z 12, BGBl. I Nr. 124/2017)
 
 ## § 69a
-<!-- {"label":"§ 69a","id":"NOR40208703","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 69a","id":"NOR40209589","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
-§ 69a. (1) Wurde für eine angemeldete oder eingetragene Unionsmarke gemäß Art. 34 oder 35 der Verordnung (EG) Nr. 207/2009 der Zeitrang einer in das Markenregister des Patentamtes eingetragenen Marke oder einer Marke, die aufgrund internationaler Registrierung in Österreich Schutz genießt, in Anspruch genommen und ist diese, den Zeitrang begründende Marke wegen Verzichts des Inhabers oder wegen nicht rechtzeitiger Erneuerung gelöscht worden, so kann, gestützt auf die Löschungstatbestände der §§ 30 bis 34 und des § 66, die Ungültigkeit der Marke nachträglich festgestellt werden.
-(2) Anträge nach Abs. 1 sind gegen den eingetragenen Gemeinschaftsmarkeninhaber zu richten.
-(3) Wird die nachträgliche Feststellung der Ungültigkeit einer Marke nach Abs. 1 im Zusammenhang mit § 33a beantragt, so ist statt auf den im § 33a Abs. 1 und 6 genannten Tag der Antragstellung auf den Wirksamkeitszeitpunkt der Löschung der den Zeitrang begründenden Marke wegen Verzichts des Inhabers oder wegen nicht rechtzeitiger Erneuerung abzustellen.
+§ 69a. (1) Wurde für eine angemeldete oder eingetragene Unionsmarke gemäß Art. 39 oder 40 der Verordnung (EU) 2017/1001 der Zeitrang einer in das Markenregister des Patentamtes eingetragenen Marke oder einer Marke, die aufgrund internationaler Registrierung in Österreich Schutz genießt, in Anspruch genommen und ist diese, den Zeitrang begründende Marke wegen Verzichts des Inhabers oder wegen nicht rechtzeitiger Erneuerung gelöscht worden, so kann, gestützt auf die Löschungstatbestände der §§ 30 bis 34 und 66 und 66a, die Ungültigkeit der Marke nachträglich festgestellt werden, sofern der Nichtigkeits- oder Verfallsanspruch zum Zeitpunkt des Verzichts oder Erlöschens hätte durchgesetzt werden können.
+(2) Anträge nach Abs. 1 sind gegen den eingetragenen Unionsmarkeninhaber zu richten.
 
 ## § 69b
-<!-- {"label":"§ 69b","id":"NOR40208704","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 69b","id":"NOR40209590","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 § 69b. Zu einem vom Amt der Europäischen Union für Geistiges Eigentum übermittelten Antrag auf Umwandlung einer angemeldeten oder eingetragenen Unionsmarke in eine nationale Anmeldung hat der Anmelder nach Aufforderung durch das Patentamt innerhalb einer auf Antrag verlängerbaren Frist von zwei Monaten
 - 1. die für eine nationale Anmeldung zu zahlenden Gebühren zu zahlen,
-- 2. die geforderten Darstellungen der Marke, bei Klangmarken überdies eine klangliche Wiedergabe der Marke auf einem Datenträger, gemäß § 16 Abs. 2 vorzulegen,
+- 2. die geforderten Darstellungen der Marke und gegebenenfalls die Beschreibung vorzulegen,
 - 3. eine deutschsprachige Übersetzung des Umwandlungsantrages und der ihm beigefügten Unterlagen vorzulegen, wenn der Umwandlungsantrag oder die ihm beigefügten Unterlagen nicht bereits in deutscher Sprache übermittelt wurden, und
-- 4. sofern er nicht gemäß § 61 durch einen befugten Vertreter vertreten ist oder einen Zustellungsbevollmächtigten namhaft gemacht hat, eine Anschrift gemäß Art. 114 Abs. 3 lit. c der Verordnung (EG) Nr. 207/2009 bekannt zu geben.
+- 4. sofern er nicht gemäß § 61 durch einen befugten Vertreter vertreten ist, eine Anschrift im EWR oder in der Schweizerischen Eidgenossenschaft bekannt zu geben.
 Andernfalls ist die aus dem Umwandlungsantrag hervorgegangene Anmeldung mit Beschluss zurückzuweisen.
 
 ## § 69c
@@ -770,10 +822,15 @@ Andernfalls ist die aus dem Umwandlungsantrag hervorgegangene Anmeldung mit Besc
 (2) Betrifft der Umwandlungsantrag eine Marke, die bereits als Unionsmarke eingetragen war, so ist die Marke nicht auf Gesetzmäßigkeit (§ 20) zu prüfen und besteht nach erfolgter Registrierung keine Möglichkeit des Widerspruchs (§ 29a).
 
 ## § 69d
-<!-- {"label":"§ 69d","id":"NOR40208706","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 69d","id":"NOR40209591","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
-§ 69d. (1) Unionsmarkengericht erster Instanz im Sinne des Art. 95 Abs. 1 der Verordnung (EG) Nr. 207/2009 ist ohne Rücksicht auf den Streitwert das Handelsgericht Wien. In Rechtssachen, in denen das Unionsmarkengericht für Klagen zuständig ist, kommt diesem auch die ausschließliche Zuständigkeit für einstweilige Verfügungen zu.
+§ 69d. (1) Unionsmarkengericht erster Instanz im Sinne des Art. 123 Abs. 1 der Verordnung (EU) 2017/1001 ist ohne Rücksicht auf den Streitwert das Handelsgericht Wien. In Rechtssachen, in denen das Unionsmarkengericht für Klagen zuständig ist, kommt diesem auch die ausschließliche Zuständigkeit für einstweilige Verfügungen zu.
 (2) Die Gerichtsbarkeit in Strafsachen betreffend Unionsmarken steht dem Landesgericht für Strafsachen Wien zu.
+
+## § 69e
+<!-- {"label":"§ 69e","id":"NOR40209600","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
+
+§ 69e. Für die Erteilung der Vollstreckungsklausel gemäß Art. 110 der Verordnung (EU) 2017/1001 ist das Patentamt zuständig.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40152746","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
@@ -874,6 +931,14 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 (2) Auf vor dem Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 124/2017 eingereichte Anträge auf Löschung einer Marke gemäß § 66 ist diese Bestimmung in der vor dem Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 124/2017 geltenden Fassung weiter anzuwenden.
 (3) Wird nach dem Inkrafttreten des BGBl. I Nr. 124/2017 ein Antrag auf Löschung einer vorher registrierten Marke gemäß § 66 eingereicht, so kann dieser Antrag nicht mehr auf § 66 in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung, sondern nur auf § 66 in der nach dem Inkrafttreten dieses Bundesgesetzes geltenden Fassung gestützt werden.
 
+## § 77f
+<!-- {"label":"§ 77f","id":"NOR40209601","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
+
+§ 77f. (1) Auf vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2018 eingereichte Anträge auf Löschung einer Marke gemäß §§ 30 bis 32 sowie 33 in Verbindung mit den §§ 1 oder 4 und gemäß §§ 33a bis 34 sind diese Bestimmungen in der vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2018 geltenden Fassung weiter anzuwenden. Auf vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2018 eingereichte Anträge auf Löschung sind die §§ 34a und 39 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2018 nicht anzuwenden, sondern ist § 39 in der vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2018 geltenden Fassung weiter anzuwenden.
+(2) Wird nach dem Inkrafttreten des im Abs. 1 genannten Bundesgesetzes ein Antrag auf Löschung einer vorher registrierten Marke gemäß § 33 eingereicht, so kann dieser Antrag nur auf § 33 in Verbindung mit §§ 1 oder 4 in der nach dem Inkrafttreten des in Abs. 1 genannten Bundesgesetzes geltenden Fassung gestützt werden.
+(3) Bei vor dem 1. Juli 2010 veröffentlichten Markenregistrierungen im Sinne des § 77b Abs. 1 ist der Beginn der Frist nach § 33a Abs. 1a und 1b ungeachtet des Umstandes, dass kein Widerspruch möglich war, drei Monate nach der Veröffentlichung der Markenregistrierung.
+(4) Auf vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2018 eingebrachte Klagen und Anträge sind die Bestimmungen des III. Abschnittes in der vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2018 geltenden Fassung weiter anzuwenden.
+
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12041131","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
 
@@ -892,14 +957,13 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 § 79a. Die in diesem Bundesgesetz enthaltenen Begriffe „Gemeinschaftsmarke“ und „Gemeinschaftsmarkengericht“ werden durch die Begriffe „Unionsmarke“ bzw. “Unionsmarkengericht“, die Bezeichnung „Harmonisierungsamt für den Binnenmarkt (Marken, Muster und Modelle)“ durch die Bezeichnung „Amt der Europäischen Union für Geistiges Eigentum“ in der jeweils grammatikalisch richtigen Form ersetzt.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40152747","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 80","id":"NOR40209592","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 § 80. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§ 10, 10a, 10b, 12, 14, 23, 37, 38, 40 bis 43 und 57 der Bundesminister für Verkehr, Innovation und Technologie und der Bundesminister für Justiz,
 - 2. hinsichtlich des § 6 Abs. 2 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten,
-- 3. hinsichtlich der §§ 13, 51 bis 56a, 58 bis 60b, des § 67 und der §§ 68f bis 68j der Bundesminister für Justiz,
-- 4. hinsichtlich des § 68d Abs. 2 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Gesundheit, Familie und Jugend,
-- 5. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Verkehr, Innovation und Technologie.
+- 3. hinsichtlich der §§ 13, 51 bis 56a, 58 bis 60b, 67, 68f bis 68j und 69d der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz,
+- 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Verkehr, Innovation und Technologie.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40071372","since":"2005-12-24","amended_by":"BGBl. I Nr. 151/2005"} -->
@@ -946,10 +1010,11 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 § 82. Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40194874","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 83","id":"NOR40209593","since":"2019-01-14","amended_by":"BGBl. I Nr. 91/2018"} -->
 
 § 83. (1) Mit diesem Bundesgesetz wird das Markenschutzgesetz an die Richtlinie 2004/48/EG des Europäischen Parlaments und des Rates zur Durchsetzung der Rechte des geistigen Eigentums, ABl. Nr. L 157 vom 30.4. 2004, Seite 45, angepasst.
 (2) Mit dem Bundesgesetz BGBl. I Nr. 124/2017 wird das Markenschutzgesetz in § 17 Abs. 2a, §§ 19, 19a, 23a, 63 bis 67, 77d und 81b Abs. 3 bis 6 an die Richtlinie 2015/2436/EU des Europäischen Parlaments und des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Marken, ABl. Nr. L 336 vom 23.12.2015, Seite 1, angepasst.
+(3) Mit dem in Abs. 2 genannten Bundesgesetz sowie dem Bundesgesetz BGBl. I Nr. 91/2018 wird das Markenschutzgesetz an die Richtlinie 2015/2436/EU zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Marken, ABl. Nr. L 336 vom 23.12.2015 S.1, angepasst.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160216","since":"1977-08-01"} -->
