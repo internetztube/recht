@@ -174,7 +174,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 § 16. Die Meldungen sind in standardisierter Form mittels elektronischer Übermittlung an die Oesterreichische Nationalbank zu erstatten. Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt gegebenen Mindestanforderungen entsprechen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40202899","since":"2018-06-05","amended_by":"BGBl. II Nr. 111/2018"} -->
+<!-- {"label":"§ 17","id":"NOR40211876","since":"2019-01-15","amended_by":"BGBl. II Nr. 14/2018"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 17. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft. § 5 Abs. 1 Z 1 sowie die §§ 7 bis 14, ausgenommen § 9 Abs. 1 Z 4 in Verbindung mit § 10, und § 13 Abs. 1 Z 3 sind erstmalig auf Meldungen zum Stichtag 31. März 2008 anzuwenden.
@@ -194,6 +194,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (15) § 5, § 6 Abs. 3 sowie die Anlage A3g in der Fassung der Verordnung BGBl. II Nr. 100/2017 treten mit 31. Dezember 2017 in Kraft und sind erstmalig auf Meldungen zum Meldestichtag 31. Dezember 2017 anzuwenden. Die Anlage F3f tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (16) § 2, § 4, § 5 Abs. 1 Z 5, § 6, § 10b und § 11 Abs. 3 sowie die Anlage A1a und die Anlage G1 in der Fassung der Verordnung BGBl. II Nr. 277/2017 treten mit 31. Dezember 2017 in Kraft und sind erstmalig auf Meldungen zum Meldestichtag 31. Dezember 2017 anzuwenden.
 (17) Die Anlagen A1a, A3f und F3f in der Fassung der Verordnung BGBl. II Nr. 111/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(18) § 6a samt Überschrift sowie die Anlage H in der Fassung der Verordnung BGBl. II Nr. 14/2019 treten mit 1. Jänner 2020 in Kraft. Meldungen gemäß § 6a Abs. 1 sind erstmals zum Meldestichtag 30. Juni 2020 zu erstatten.
 
 ## Anl. 1/1a
 <!-- {"label":"Anl. 1/1a","id":"NOR40202900","since":"2018-06-05","amended_by":"BGBl. II Nr. 111/2018"} -->
