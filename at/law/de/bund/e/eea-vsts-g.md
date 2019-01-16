@@ -219,11 +219,13 @@ Können besondere Formvorschriften oder Verfahrensvorschriften gemäß Z 1 nicht
 (2) (Verfassungsbestimmung) Mit der Vollziehung des § 3 Abs. 2 ist die Bundesregierung betraut.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40206137","since":"2018-08-15"} -->
+<!-- {"label":"§ 22","id":"NOR40211962","since":"2019-01-16","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 **Inkrafttreten**
 § 22. (1) Dieses Bundesgesetz mit Ausnahme des § 3 Abs. 2 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (2) (Verfassungsbestimmung) § 3 Abs. 2 tritt mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
+(3) (Verfassungsbestimmung) § 3 Abs. 2 und § 21 Abs. 2 treten mit Ablauf des Monats der Kundmachung des Bundesgesetzes BGBl. I Nr. 14/2019 außer Kraft.
+(4) Der Titel und § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2019 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft; gleichzeitig tritt die Überschrift nach der Promulgationsklausel außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40206138","since":"2018-08-15"} -->
