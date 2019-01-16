@@ -576,6 +576,12 @@ Anm. 1: vgl. BGBl. II Nr. 216/2009)
 **Inkrafttreten der Novelle BGBl. I Nr. 32/2018**
 § 36. § 14 Abs. 4 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft. § 5 Abs. 5 tritt mit Ablauf des 24. Mai 2018 außer Kraft.
 
+## § 37
+<!-- {"label":"§ 37","id":"NOR40212484","since":"2019-01-16"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 16/2019**
+§ 37. § 13e Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2019 tritt rückwirkend mit 1. Jänner 2018 in Kraft.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40210613","since":"2018-12-23"} -->
 
