@@ -44,3 +44,9 @@ language_status: "official"
 <!-- {"label":"§ 6","id":"NOR12001923","since":"1925-08-15"} -->
 
 § 6. Mit der Vollziehung dieses Bundesverfassungsgesetzes ist die Bundesregierung betraut.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40212003","since":"2019-01-16","amended_by":"BGBl. I Nr. 14/2019"} -->
+
+§ 7. (1) Der Titel, § 1 Abs. 3, § 2 und § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2019 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft. Für Personen, die bis zu diesem Zeitpunkt zum Stellvertreter des Landesamtsdirektors bestellt wurden, gelten die Voraussetzungen des § 1 Abs. 3 in der Fassung dieses Bundesgesetzes als erfüllt.
+(2) Die mit Ablauf des Monats der Kundmachung des Bundesgesetzes BGBl. I Nr. 14/2019 bestehenden Geschäftseinteilungen der Ämter der Landesregierungen außer Wien bleiben unberührt; sie gelten als Geschäftseinteilungen im Sinne des § 2 in der Fassung dieses Bundesgesetzes und können vom Landeshauptmann mit Zustimmung der Landesregierung geändert werden. Die in Ausführung des § 2 in der Fassung dieses Bundesgesetzes zu erlassenden Landesgesetze und Geschäftseinteilungen sind spätestens bis zum Ablauf des 30. Juni 2019 zu erlassen.
