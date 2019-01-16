@@ -233,12 +233,13 @@ Sie hat insbesondere folgende Rechte und Aufgaben:
 § 20. Sofern der Heimträger eine gesetzlich anerkannte Kirche oder Religionsgesellschaft oder eine deren Einrichtungen ist, gelten § 6 Abs. 1 sowie die §§ 7 bis 12 mit der Maßgabe, daß dadurch nicht in die gemäß Art. 15 des Staatsgrundgesetzes über die allgemeinen Rechte der Staatsbürger, RGBl. Nr. 142/1867, bzw. gemäß dem Konkordat zwischen dem Heiligen Stuhl und der Republik Österreich vom 5. Juni 1933, BGBl. II Nr. 2/1934, in der jeweils geltenden Fassung, eingeräumten Rechte eingegriffen wird.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12128409","since":"1999-09-01","amended_by":"BGBl. I Nr. 24/1999"} -->
+<!-- {"label":"§ 21","id":"NOR40212092","since":"2019-01-16","amended_by":"BGBl. I Nr. 15/2019"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz tritt mit 1. September 1986 in Kraft.
 (2) Der § 4 erster Satz und der § 21 in der Fassung des Bundesgesetzes BGBl. Nr. 342/1993 tritt mit 1. Oktober 1993 in Kraft.
 (3) Der § 1, der § 2, der § 4, der § 5 Abs. 2, 3 und 6, der § 5a, der § 7 Abs. 4, der § 8 Abs. 4 und 5, der § 11 Abs. 1, der § 12 Abs. 3, der § 15 Abs. 2, der § 16 Abs. 1 Z 1 und Abs. 2, der § 17, der § 17a, der § 17b, der § 18 Abs. 3 und der § 21 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/1999 treten mit 1. September 1999 in Kraft. Auf zum Zeitpunkt des Inkrafttretens bestehende Verträge sind die Bestimmungen ab 1. September 2000 anzuwenden.
+(4) Das Inhaltsverzeichnis, § 1 Abs. 1, § 2, die Überschrift zu § 3, § 3, § 4, § 5, die Überschrift zu § 5a, § 5a, die Überschrift zu § 5b, § 5b, § 6 Abs. 1 und 3, § 7, die Überschrift zu § 8, § 8, § 9 Abs. 1 und 2, die Überschrift zu § 10, § 10, § 11, § 12, § 13, die Überschrift zu § 14, § 14, die Überschrift zu § 15, § 15, die Überschrift zu § 17, § 17, § 17a, § 17b, die Überschrift zu § 18, § 18, die Überschrift zu § 19, § 19, § 20, die Überschrift zu § 22 sowie § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2019 treten mit 1. September 2019 in Kraft. § 16 und § 19 treten mit Ablauf des 31. August 2019 außer Kraft.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12121607","since":"1986-09-01"} -->
