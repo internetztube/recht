@@ -26,7 +26,7 @@ language_status: "official"
 § 2. Die Mittel des Fonds werden durch Anteile am Aufkommen an Einkommensteuer und Körperschaftsteuer gemäß dem jeweils geltenden Finanzausgleichsgesetz aufgebracht. Sie sind dem Fonds jeweils monatlich zu überweisen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40181251","since":"2016-06-14","amended_by":"BGBl. I Nr. 46/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40211805","since":"2019-01-16","amended_by":"BGBl. I Nr. 11/2019"} -->
 
 **Verwendung der Fondsmittel**
 § 3. Die Mittel des Fonds gemäß § 2, jedoch ab dem Jahr 2008 mit Ausnahme von 10 Millionen Euro jährlich und von allfälligen Aufstockungsbeträgen, sind wie folgt zu verwenden:
@@ -55,6 +55,7 @@ weiters
     - – zur Abfederung von außerordentlichen Schäden bei Ackerkulturen und Dauerkulturen auf Grund widriger Witterungsverhältnisse des Jahres 2013, insbesondere Dürre,
 in der Höhe von bis zu 50 Millionen Euro als Hälfteanteil der Gesamtentschädigung. Dabei ist ein gleich hoher Betrag der betroffenen Länder vorzusehen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit der Bundesministerin für Finanzen die Höhe der Vergütung sowie die Abwicklung festzulegen.
   - n) zur Deckung außerordentlicher Erfordernisse, die dem Bund durch finanzielle Hilfe zur Abfederung von außerordentlichen Schäden bei landwirtschaftlichen Kulturen auf Grund von Frost im Jahr 2016 entstehen, in der Höhe von bis zu 50 Millionen Euro als Hälfteanteil der Gesamtentschädigung. Dabei ist ein gleich hoher Betrag der betroffenen Länder vorzusehen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundeskanzler in einer Richtlinie die Höhe der Vergütung sowie die Abwicklung festzulegen.
+  - o) zur Finanzierung von bis zu 3,2 Millionen Euro der Gemeindemittel der Gemeinde Gasen sowie von bis zu 2 Millionen Euro der Landesmittel des Landes Steiermark gemäß dem Wasserbautenförderungsgesetz 1985 für Hochwasserschutzmaßnahmen am Gasenbach und dessen Zubringern.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40097797","since":"2008-05-08","amended_by":"BGBl. I Nr. 66/2008"} -->
