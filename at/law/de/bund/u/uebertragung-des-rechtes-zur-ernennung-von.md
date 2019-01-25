@@ -35,7 +35,7 @@ language_status: "official"
 § 3. Die in dieser Verordnung verwendeten geschlechtsspezifischen Begriffe und Bezeichnungen gelten für weibliche und männliche Bedienstete gleichermaßen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40186488","since":"2016-08-20","amended_by":"BGBl. II Nr. 232/2016"} -->
+<!-- {"label":"§ 4","id":"NOR40212261","since":"2019-01-25","amended_by":"BGBl. II Nr. 20/2019"} -->
 
 § 4. (1) Diese Verordnung tritt mit 1. Juli 2005 in Kraft.
 (2) Gleichzeitig tritt die Verordnung des Bundesministers für Inneres betreffend die Übertragung des Rechts zur Ernennung von Bundesbeamten an Leiter von Dienstbehörden erster Instanz, BGBl. Nr. 627/1995, außer Kraft.
@@ -43,3 +43,4 @@ language_status: "official"
 (4) § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 287/2012 tritt mit 1. September 2012 in Kraft.
 (5) § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 215/2013 tritt mit 1. Jänner 2014 in Kraft.
 (6) § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 232/2016 tritt mit 1. September 2016 in Kraft.
+(7) § 1 tritt mit Ablauf des 31. Dezember 2018 außer Kraft.
