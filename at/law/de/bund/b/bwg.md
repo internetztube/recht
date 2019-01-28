@@ -548,7 +548,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (4) Werden der FMA zwei oder mehrere Vorhaben betreffend den Erwerb oder die Erhöhung von qualifizierten Beteiligungen an ein und demselben Kreditinstitut angezeigt, so hat die FMA alle interessierten Erwerber auf nicht diskriminierende Art und Weise zu behandeln.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40208443","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40212693","since":"2019-01-28","amended_by":"BGBl. I Nr. 112/2018"} -->
 
 **Bewilligungen**
 § 21. (1) Eine besondere Bewilligung der FMA ist erforderlich:
@@ -568,10 +568,10 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 - 1. Es besteht keine Versicherungs- und Garantiepflicht gemäß § 137c GewO 1994; bei Schadensfällen gemäß § 137c GewO 1994 haften Kreditinstitute mit ihren Eigenmitteln;
 - 2. § 137b GewO 1994 ist auf Geschäftsleiter von Kreditinstituten nicht anzuwenden;
 - 3. die FMA hat unverzüglich alle Daten betreffend die Tätigkeit von Kreditinstituten als Versicherungsvermittler in das Gewerbeinformationssystem Austria – GISA (§ 365 GewO 1994) einzutragen; zu diesem Zweck und zur Wahrnehmung ihrer Aufsicht über die Tätigkeit von Kreditinstituten als Versicherungsvermittler ist der FMA ein gebühren- und kostenfreier Datenzugriff auf das GISA zu ermöglichen.
-- 4. § 137 Abs. 2a GewO 1994 ist auf Kreditinstitute nicht anzuwenden.
-Im übrigen haben Kreditinstitute die die Versicherungsvermittlung betreffenden Ausübungsbestimmungen der GewO 1994 einzuhalten.
-(5) Kreditinstitute, die unmittelbar vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 131/2004 die Tätigkeit der Versicherungsvermittlung allein auf der Grundlage des § 1 Abs. 3 BWG ausgeübt haben, haben dies der FMA innerhalb von sechs Monaten ab In-Kraft-Treten dieses Bundesgesetzes zum Zweck der Eintragung in das Gewerberegister und das Versicherungsvermittlerregister anzuzeigen. Dabei ist anzugeben, in welcher Form die Versicherungsvermittlung ausgeübt werden soll, ob dies als Nebengewerbe erfolgen soll und ob eine Berechtigung zum Empfang von Prämien oder von für den Kunden bestimmten Beträgen besteht. Erfolgt diese Anzeige nicht rechtzeitig, so darf die Tätigkeit der Versicherungsvermittlung nach Ablauf dieser Frist erst wieder auf Grund einer Bewilligung gemäß Abs. 1 Z 8 ausgeübt werden.
-(6) Dienstnehmer, die für ein Kreditinstitut, das unter Abs. 5 fällt, vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 131/2004 regelmäßig direkt bei der Versicherungsvermittlung mitgewirkt haben, gelten als für diese Tätigkeit fachlich geeignet.
+- 4. § 376 Z 18 Abs. 11 GewO 1994 ist auf Kreditinstitute nicht anzuwenden.
+Im Übrigen haben Kreditinstitute die die Versicherungsvermittlung betreffenden Ausübungsbestimmungen gemäß den §§ 137 bis 138 GewO 1994 sowie alle Bestimmungen einer auf Grund des § 69 Abs. 2 GewO 1994 erlassenen Verordnung im Hinblick auf die Ausübung des Gewerbes der Versicherungsvermittlung gemäß den §§ 137 bis 138 GewO 1994 (Standesregeln für Versicherungsvermittlung) einzuhalten; Verstöße sind keine Verwaltungsübertretung gemäß der GewO 1994.
+(5) Abweichend von § 70 Abs. 1 Z 3 sind Vor-Ort-Prüfungen in Bezug auf die Einhaltung der die Versicherungsvermittlung betreffenden Ausübungsbestimmungen gemäß den §§ 137 bis 138 GewO 1994 durch Kreditinstitute von der FMA durchzuführen; § 70 Abs. 1a und 1b sowie § 79 Abs. 4 sind diesbezüglich nicht anwendbar. Die Kosten der Aufsicht über Kreditinstitute im Hinblick auf die Einhaltung der die Versicherungsvermittlung betreffenden Ausübungsbestimmungen gemäß den §§ 137 bis 138 GewO 1994 sind Kosten der Versicherungsaufsicht und dem Rechnungskreis 2 gemäß § 19 Abs. 1 Z 2 FMABG zuzuordnen.
+(6) Auf Dienstnehmer, die für ein Kreditinstitut vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 112/2018 regelmäßig direkt bei der Versicherungsvermittlung mitgewirkt haben, ist § 376 Z 18 Abs. 10 GewO 1994 anzuwenden.
 (7) Bei der Erteilung und der Rücknahme von Bewilligungen gemäß Abs. 1 Z 9 hat die FMA die Bestimmungen gemäß Art. 59 der Verordnung (EU) Nr. 1031/2010 anzuwenden.
 
 ## § 21a
@@ -2529,7 +2529,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40203204","since":"2019-01-01","amended_by":"BGBl. I Nr. 36/2018"} -->
+<!-- {"label":"§ 98","id":"NOR40212694","since":"2019-01-28","amended_by":"BGBl. I Nr. 112/2018"} -->
 
 § 98. (1) Wer Bankgeschäfte gemäß Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 ohne die erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (1a) Wer andere als die in Abs. 1 angeführten Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
@@ -2608,6 +2608,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1, 2,
 - 7. die Sorgfaltspflichten des § 36 verletzt;
 - 8. die Pflichten des § 39 verletzt;
 begeht, soweit die genannten Bestimmungen gemäß § 11 Abs. 5 oder § 13 Abs. 4 vom Finanzinstitut für die von ihm erbrachten Tätigkeiten einzuhalten sind, eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1 und 2 mit Geldstrafe bis zu 60 000 Euro, hinsichtlich der Z 3 bis 7 mit Geldstrafe bis zu 10 000 Euro und hinsichtlich der Z 8 mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
+(5d) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstituts gegen die Bestimmungen einer auf Grund des § 69 Abs. 2 GewO 1994 erlassenen Verordnung im Hinblick auf die Ausübung des Gewerbes der Versicherungsvermittlung gemäß den §§ 137 bis 138 GewO 1994 (Standesregeln für Versicherungsvermittlung) verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 700 000 Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens einschließlich eines vermiedenen Verlustes, soweit sich dieser beziffern lässt, zu bestrafen.
 (6) Bei Verletzung einer Verpflichtung gemäß § 10 Abs. 5 über die Anzeige von Änderungen der Bedingungen der Angaben nach § 10 Abs. 2 Z 2 bis 4 und Abs. 4 Z 2, § 10 Abs. 6, § 20 Abs. 3, § 73 Abs. 1 Z 1 hinsichtlich Satzungsänderungen, § 73 Abs. 1 Z 4 und 7, § 73 Abs. 1 Z 11 und 14 sowie § 73 Abs. 2 hat die FMA von der Einleitung und Durchführung eines Verwaltungsstrafverfahrens abzusehen, wenn die nicht ordnungsgemäß erstattete Anzeige nachgeholt wurde, bevor die FMA oder die Oesterreichische Nationalbank Kenntnis von dieser Übertretung erlangt hat. Dies gilt auch für Verfahren nach § 99d Abs. 1 und 2.
 
 ## § 99
@@ -2646,7 +2647,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60
 (3) Der Treuhänder hat Anspruch auf Ersatz seiner Auslagen und auf Vergütung für seine Tätigkeit, deren Höhe vom Gericht festzusetzen ist. Die Finanz-Holdinggesellschaft und das betroffene nachgeordnete Institut haften dafür zur ungeteilten Hand. Gegen Beschlüsse, womit die Höhe der Vergütung des Treuhänders und der ihm zu ersetzenden Auslagen bestimmt wird, steht den Verpflichteten der Rekurs offen. Gegen die Entscheidung des Oberlandesgerichtes findet ein weiterer Rechtszug nicht statt.
 
 ## § 99c
-<!-- {"label":"§ 99c","id":"NOR40156212","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 99c","id":"NOR40212695","since":"2019-01-28","amended_by":"BGBl. I Nr. 112/2018"} -->
 
 § 99c. (1) Die FMA kann den Namen der Person, des Kreditinstitutes, der Finanzholdinggesellschaft oder der gemischten Finanzholdinggesellschaft bei einem Verstoß gemäß §§ 98 Abs. 1, Abs. 2 Z 7 und 11, Abs. 5, Abs. 5a oder § 99 Abs. 1 Z 3 oder 4 oder einem Verstoß gegen die Bestimmungen der § 5 Abs. 1 Z 6 bis 9a oder § 28a Abs. 5 Z 1 bis 5 unter Anführung des begangenen Verstoßes bekannt machen, sofern eine solche Bekanntgabe die Stabilität der Finanzmärkte nicht ernstlich gefährdet oder den Beteiligten keinen unverhältnismäßig hohen Schaden zufügt.
 (2) Rechtskräftig verhängte Geldstrafen wegen Verstößen gemäß §§ 98 Abs. 1, Abs. 2 Z 7 und 11, Abs. 5, Abs. 5a oder § 99 Abs. 1 Z 3 oder 4 und 99d sind von der FMA mitsamt der Identität der sanktionierten Person und den Informationen zu Art und Charakter des zu Grunde liegenden Verstoßes umgehend im Internet bekannt zu machen.
@@ -2658,17 +2659,18 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60
 Liegen Gründe für eine anonyme Veröffentlichung gemäß Z 1 bis 4 vor, ist jedoch davon auszugehen, dass diese Gründe in absehbarer Zeit nicht mehr vorliegen werden, so kann die FMA von der Vornahme einer anonymen Veröffentlichung absehen und die Sanktion nach Wegfall der Gründe gemäß Z 1 bis 4 auch gemäß Abs. 1 bekannt geben.
 (4) Der von einer Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung gemäß Abs. 1, 2 oder 3 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat in diesem Falle die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 1, 2 oder 3 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
 (5) Ist eine Veröffentlichung gemäß Abs. 2 oder 3 nicht aufgrund einer Entscheidung gemäß Abs. 4 zu widerrufen oder aus den Internetauftritt zu entfernen, so ist sie für mindestens fünf Jahre aufrecht zu erhalten. Dabei ist die Veröffentlichung personenbezogener Daten jedoch nur so lange aufrecht zu erhalten, so lange nicht eines der Kriterien gemäß Abs. 3 Z 1 bis 4 erfüllt werden würde.
+(6) Bei Verstößen gemäß § 98 Abs. 5d ist § 256a VAG 2016 anzuwenden.
 
 ## § 99d
-<!-- {"label":"§ 99d","id":"NOR40195817","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 99d","id":"NOR40212696","since":"2019-01-28","amended_by":"BGBl. I Nr. 112/2018"} -->
 
 § 99d. (1) Die FMA kann Geldstrafen gegen juristische Personen verhängen, wenn Personen, die entweder allein oder als Teil eines Organs der juristischen Person gehandelt haben und eine Führungsposition innerhalb der juristischen Person aufgrund
 - 1. der Befugnis zur Vertretung der juristischen Person,
 - 2. der Befugnis, Entscheidungen im Namen der juristischen Person zu treffen, oder
 - 3. einer Kontrollbefugnis innerhalb der juristischen Person
-innehaben, gegen die in § 98 Abs. 1, Abs. 2 Z 7 und 11, Abs. 5, Abs. 5a oder § 99 Abs. 1 Z 3 oder 4 angeführten Verpflichtungen verstoßen haben.
-(2) Juristische Personen können wegen Verstößen gegen die in § 98 Abs. 1, Abs. 2 Z 7 und 11, Abs. 5, Abs. 5a oder § 99 Abs. 1 Z 3 oder 4 angeführten Pflichten auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 1 genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat.
-(3) Die Geldstrafe gemäß Abs. 1 oder 2 beträgt bis zu 10 vH des jährlichen Gesamtnettoumsatzes gemäß Abs. 4 oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt.
+innehaben, gegen die in § 98 Abs. 1, Abs. 2 Z 7 und 11, Abs. 5, Abs. 5a, Abs. 5d oder § 99 Abs. 1 Z 3 oder 4 angeführten Verpflichtungen verstoßen haben.
+(2) Juristische Personen können wegen Verstößen gegen die in § 98 Abs. 1, Abs. 2 Z 7 und 11, Abs. 5, Abs. 5a, Abs. 5d oder § 99 Abs. 1 Z 3 oder 4 angeführten Pflichten auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 1 genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat.
+(3) Die Geldstrafe gemäß Abs. 1 oder 2 beträgt bis zu 10 vH des jährlichen Gesamtnettoumsatzes gemäß Abs. 4 oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, im Falle eines Verstoßes gegen § 98 Abs. 5d jedoch bis zu 5 Millionen Euro oder bis zu 5 vH des jährlichen Gesamtumsatzes oder bis zum Zweifachen des aus dem Verstoß gezogenen Nutzens einschließlich eines vermiedenen Verlustes, soweit sich diese beziffern lassen.
 (4) Der jährliche Gesamtnettoumsatz gemäß Abs. 3 ist bei Kreditinstituten der Gesamtbetrag aller in Z 1 bis 7 der Anlage 2 zu § 43 angeführten Erträge abzüglich der dort angeführten Aufwendungen; handelt es sich bei dem Unternehmen um eine Tochtergesellschaft, ist auf den jährlichen Gesamtnettoumsatz abzustellen, der im vorangegangenen Geschäftsjahr im konsolidierten Abschluss der Muttergesellschaft an der Spitze der Gruppe ausgewiesen ist. Bei sonstigen juristischen Personen ist der jährliche Gesamtumsatz maßgeblich. Soweit die FMA die Grundlagen für den Gesamtumsatz nicht ermitteln oder berechnen kann, hat sie diese zu schätzen. Dabei sind alle Umstände zu berücksichtigen, die für die Schätzung von Bedeutung sind.
 (Anm.: Abs. 5 aufgehoben durch Art. 9 Z 37, BGBl. I Nr. 107/2017)
 
@@ -2687,9 +2689,11 @@ innehaben, gegen die in § 98 Abs. 1, Abs. 2 Z 7 und 11, Abs. 5, Abs. 5a oder §
 Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 
 ## § 99f
-<!-- {"label":"§ 99f","id":"NOR40156215","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 99f","id":"NOR40212697","since":"2019-01-28","amended_by":"BGBl. I Nr. 112/2018"} -->
 
-§ 99f. Die FMA hat alle Sanktionen wegen Verstößen gemäß §§ 98 Abs. 1, Abs. 2 Z 7 und 11, Abs. 5, Abs. 5a oder § 99 Abs. 1 Z 3 oder 4 und 99d an die EBA zu melden. Wurde eine Überprüfung der Rechtmäßigkeit einer von der FMA verhängten Sanktion eingeleitet, so ist sowohl diese Tatsache als auch der Ausgang des Rechtsmittelverfahrens ebenfalls an die EBA zu melden.
+§ 99f. (1) Die FMA hat alle Sanktionen wegen Verstößen gemäß §§ 98 Abs. 1, Abs. 2 Z 7 und 11, Abs. 5, Abs. 5a oder § 99 Abs. 1 Z 3 oder 4 und 99d an die EBA zu melden. Wurde eine Überprüfung der Rechtmäßigkeit einer von der FMA verhängten Sanktion eingeleitet, so ist sowohl diese Tatsache als auch der Ausgang des Rechtsmittelverfahrens ebenfalls an die EBA zu melden.
+(2) Hat die FMA wegen Verstößen gemäß § 98 Abs. 5d rechtskräftig verhängte Geldstrafen und Maßnahmen gemäß § 99c Abs. 6 veröffentlicht, so unterrichtet sie gleichzeitig die EIOPA darüber.
+(3) Darüber hinaus hat die FMA auch alle wegen Verstößen gemäß § 98 Abs. 5d verhängten Geldstrafen und Maßnahmen, die nicht gemäß § 99c Abs. 6 veröffentlicht wurden, der EIOPA mitzuteilen. Wurde ein Rechtsmittelverfahren eingeleitet, hat die FMA auch diese Tatsache sowie den Ausgang des Rechtsmittelverfahrens der EIOPA mitzuteilen.
 
 ## § 99g
 <!-- {"label":"§ 99g","id":"NOR40203191","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
@@ -3115,9 +3119,9 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Handel auf eigene oder fremde Rechnung mit Finanzinstrumenten gemäß § 1 Abs. 1 Z 6 lit. e bis g und j Wertpapieraufsichtsgesetz 2007 – WAG 2007, BGBl. I Nr. 60/2007, vor dem Zeitpunkt des Inkrafttretens dieses nunmehrigen Bundesgesetzes durch Personen gemäß § 2 Abs. 1 Z 11 und 13 WAG 2007 durchgeführt wurde, gilt für solche Personen die Konzession zum Handel auf eigene oder fremde Rechnung mit Finanzinstrumenten gemäß § 1 Z 7 lit. e bis g und j WAG 2018, als zu diesem Zeitpunkt vorläufig erteilt, wenn sie bis zum 2.7.2018 einen vollständigen, bewilligungsfähigen Antrag auf Konzession zur Durchführung der von ihnen durchgeführten Geschäfte gestellt haben und die Konzession danach auch erteilt wird. Anträge gemäß § 4 sind ab Kundmachung des Bundesgesetzes BGBl. I Nr. 107/2017 zulässig.
 
 ## § 103v
-<!-- {"label":"§ 103v","id":"NOR40198752","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
+<!-- {"label":"§ 103v","id":"NOR40212699","since":"2019-01-28","amended_by":"BGBl. I Nr. 112/2018"} -->
 
-§ 103v. Die Funktionsperiode von Staatskommissären und deren Stellvertretern, die zum Zeitpunkt der Kundmachung des Bundesgesetzes BGBl. I Nr. 149/2017 ohne Befristung in ihre Funktionen bei Kreditinstituten bestellt sind, endet mit Ablauf des 31. Dezember 2019; eine befristete Wiederbestellung der betroffenen Personen gemäß den Vorgaben des § 76 Abs. 1 ist zulässig.
+§ 103v. Kreditinstitute, die vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 112/2018 der Anzeigepflicht gemäß § 21 Abs. 5 BWG idF BGBl. I Nr. 131/2004 nachgekommen sind, können die Tätigkeit der Versicherungsvermittlung auch ohne besondere Bewilligung gemäß § 21 Abs. 1 Z 8 ausüben.
 
 ## § 103w
 <!-- {"label":"§ 103w","id":"NOR40203207","since":"2019-01-01","amended_by":"BGBl. I Nr. 36/2018"} -->
