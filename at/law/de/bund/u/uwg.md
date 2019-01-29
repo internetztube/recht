@@ -180,10 +180,10 @@ kann auf Unterlassung in Anspruch genommen werden.
 (3) Die Verfolgung findet nur auf Verlangen des Verletzten statt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12033586","since":"1984-11-23"} -->
+<!-- {"label":"§ 13","id":"NOR40212403","since":"2019-01-29","amended_by":"BGBl. I Nr. 109/2018"} -->
 
-**Zivilrechtliche Ansprüche in den Fällen der §§ 10 bis 12**
-§ 13. Wer den §§ 10 bis 12 zuwiderhandelt, kann außerdem auf Unterlassung und Schadenersatz in Anspruch genommen werden.
+**Zivilrechtliche Ansprüche im Falle des § 10**
+§ 13. Wer dem § 10 zuwiderhandelt, kann außerdem auf Unterlassung und Schadenersatz in Anspruch genommen werden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40146378","since":"2013-01-12","amended_by":"BGBl. I Nr. 13/2013"} -->
@@ -258,12 +258,12 @@ kann auf Unterlassung in Anspruch genommen werden.
 § 24. Zur Sicherung der in diesem Gesetz bezeichneten Ansprüche auf Unterlassung können einstweilige Verfügungen erlassen werden, auch wenn die im § 381 EO bezeichneten Voraussetzungen nicht zutreffen. (BGBl. Nr. 135/1983, Art. XVII § 3 Z 3)
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40091900","since":"2007-11-14","amended_by":"BGBl. I Nr. 79/2007"} -->
+<!-- {"label":"§ 25","id":"NOR40212404","since":"2019-01-29","amended_by":"BGBl. I Nr. 109/2018"} -->
 
 **Urteilsveröffentlichung**
 § 25. (1) In den Fällen der §§ 4 und 10 kann angeordnet werden, daß das verurteilende Erkenntnis auf Kosten des Verurteilten zu veröffentlichen sei.
 (2) In den Fällen der §§ 4 und 10 kann das Gericht dem freigesprochenen Angeklagten auf seinen Antrag die Befugnis zusprechen, das freisprechende Urteil innerhalb bestimmter Frist auf Kosten des Privatanklägers zu veröffentlichen.
-(3) Wird, ausgenommen die Fälle der §§ 11 und 12, auf Unterlassung geklagt, so hat das Gericht der obsiegenden Partei, wenn diese daran ein berechtigtes Interesse hat, auf Antrag die Befugnis zuzusprechen, das Urteil innerhalb bestimmter Frist auf Kosten des Gegners zu veröffentlichen
+(3) Wird auf Unterlassung geklagt, so hat das Gericht der obsiegenden Partei, wenn diese daran ein berechtigtes Interesse hat, auf Antrag die Befugnis zuzusprechen, das Urteil innerhalb bestimmter Frist auf Kosten des Gegners zu veröffentlichen
 (4) Die Veröffentlichung umfaßt den Urteilsspruch. Die Art der Veröffentlichung ist im Urteil zu bestimmen.
 (5) Im Zivilverfahren kann das Gericht auf Antrag der obsiegenden Partei einen vom Urteilsspruch nach Umfang oder Wortlaut abweichenden oder ihn ergänzenden Inhalt der Veröffentlichung bestimmen. Dieser Antrag ist spätestens vier Wochen nach Rechtskraft des Urteils zu stellen. Ist der Antrag erst nach Schluß der mündlichen Streitverhandlung gestellt worden, so hat hierüber das Erstgericht nach Rechtskraft des Urteils mit Beschluß zu entscheiden.
 (6) Das Gericht erster Instanz hat auf Antrag der obsiegenden Partei die Kosten der Veröffentlichung festzusetzen und dem Gegner deren Ersatz aufzutragen. Auf Antrag der obsiegenden Partei kann es der unterlegenen Partei auch die Vorauszahlung der voraussichtlich für die Veröffentlichung auflaufenden Kosten binnen einer Frist von vier Wochen auftragen. Von einem Auftrag zur Vorauszahlung der Kosten ist abzusehen, wenn die unterlegene Partei bescheinigt, dass ihre Einkommens- und Vermögensverhältnisse eine solche Leistung derzeit nicht zulassen. Der Lauf der Frist zur Urteilsveröffentlichung wird durch einen Antrag auf Erlag der voraussichtlichen Veröffentlichungskosten bis zum Tag des Einlangens der Vorauszahlung oder der Abweisung dieses Antrags gehemmt. Die obsiegende Partei hat nach erfolgter Veröffentlichung der unterlegenen Partei hierüber unter Bekanntgabe der tatsächlich aufgelaufenen Kosten einen Mehrbetrag samt Zinsen zurückzuerstatten.
@@ -274,6 +274,129 @@ kann auf Unterlassung in Anspruch genommen werden.
 
 **Ausschließung der Öffentlichkeit der Verhandlung**
 § 26. Die Öffentlichkeit der Verhandlung über eine Anklage oder einen zivilrechtlichen Anspruch auf Grund dieses Gesetzes kann auf Antrag ausgeschlossen werden, wenn durch die Öffentlichkeit der Verhandlung ein Geschäfts- oder Betriebsgeheimnis gefährdet würde.
+
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40212407","since":"2019-01-29","amended_by":"BGBl. I Nr. 109/2018"} -->
+
+**3. Zivilrechtliche Sonderbestimmungen zum Schutz von Geschäftsgeheimnissen**
+**Geltungsbereich**
+§ 26a. (1) Die Bestimmungen dieses Unterabschnitts enthalten zivil- und zivilverfahrensrechtliche Sonderbestimmungen für den Schutz von Geschäftsgeheimnissen.
+(2) Folgende Vorschriften bleiben von den Bestimmungen dieses Unterabschnitts unberührt:
+- 1. Vorschriften, nach denen die Inhaber von Geschäftsgeheimnissen verpflichtet sind, aus Gründen des öffentlichen Interesses Informationen, auch Geschäftsgeheimnisse, gegenüber der Öffentlichkeit oder den Verwaltungsbehörden oder den Gerichten offenzulegen, damit diese ihre Aufgaben wahrnehmen können;
+- 2. Vorschriften, die den Organen und Einrichtungen der Union oder den nationalen Behörden vorschreiben oder gestatten, von Unternehmen vorgelegte Informationen offenzulegen, über die diese Organe, Einrichtungen oder Behörden in Einhaltung der Pflichten und gemäß den Rechten, die im Unionsrecht oder im nationalen Recht niedergelegt sind, verfügen;
+- 3. Vorschriften über Sozialpartner und ihr Recht, Kollektivverträge einzugehen.
+
+## § 26b
+<!-- {"label":"§ 26b","id":"NOR40212408","since":"2019-01-29","amended_by":"BGBl. I Nr. 109/2018"} -->
+
+**Begriffsbestimmungen**
+§ 26b. (1) Geschäftsgeheimnis ist eine Information, die
+- 1. geheim ist, weil sie weder in ihrer Gesamtheit noch in der genauen Anordnung und Zusammensetzung ihrer Bestandteile den Personen in den Kreisen, die üblicherweise mit dieser Art von Informationen zu tun haben, allgemein bekannt noch ohne weiteres zugänglich ist,
+- 2. von kommerziellem Wert ist, weil sie geheim ist, und
+- 3. Gegenstand von den Umständen entsprechenden angemessenen Geheimhaltungsmaßnahmen durch die Person ist, welche die rechtmäßige Verfügungsgewalt über diese Informationen ausübt.
+(2) Inhaber eines Geschäftsgeheimnisses ist jede natürliche oder juristische Person, welche die rechtmäßige Verfügungsgewalt über ein Geschäftsgeheimnis besitzt.
+(3) Rechtsverletzer ist jede natürliche oder juristische Person, die rechtswidrig Geschäftsgeheimnisse erwirbt, nutzt oder offenlegt.
+(4) Rechtsverletzende Produkte sind Produkte, deren Konzeption, Merkmale, Funktionsweise, Herstellungsprozess oder Marketing in erheblichem Umfang auf rechtswidrig erworbenen, genutzten oder offengelegten Geschäftsgeheimnissen beruhen.
+
+## § 26c
+<!-- {"label":"§ 26c","id":"NOR40212409","since":"2019-01-29","amended_by":"BGBl. I Nr. 109/2018"} -->
+
+**Rechtswidriger Erwerb, rechtswidrige Nutzung und rechtswidrige Offenlegung von Geschäftsgeheimnissen**
+§ 26c. (1) Der Erwerb eines Geschäftsgeheimnisses ist rechtswidrig, wenn er erfolgt durch
+- 1. unbefugten Zugang zu, unbefugte Aneignung oder unbefugtes Kopieren von Dokumenten, Gegenständen, Materialien, Stoffen oder elektronischen Dateien, die der rechtmäßigen Verfügungsgewalt durch den Inhaber des Geschäftsgeheimnisses unterliegen und die das Geschäftsgeheimnis enthalten oder aus denen sich das Geschäftsgeheimnis ableiten lässt;
+- 2. jedes sonstige Verhalten, das unter den jeweiligen Umständen mit einer seriösen Geschäftspraktik nicht vereinbar ist.
+(2) Die Nutzung oder Offenlegung eines Geschäftsgeheimnisses ist rechtswidrig, wenn sie durch eine Person erfolgt, die
+- 1. das Geschäftsgeheimnis auf rechtswidrige Weise erworben hat oder
+- 2. gegen eine Vertraulichkeitsvereinbarung oder eine vertragliche oder sonstige Verpflichtung, das Geschäftsgeheimnis nicht offenzulegen oder nur beschränkt zu nutzen, verstößt.
+(3) Der Erwerb, die Nutzung oder die Offenlegung eines Geschäftsgeheimnisses ist weiters rechtswidrig, wenn eine Person zum Zeitpunkt des Erwerbs, der Nutzung oder der Offenlegung wusste oder unter den gegebenen Umständen hätte wissen müssen, dass ihr das Geschäftsgeheimnis unmittelbar oder mittelbar über eine andere Person, die dieses rechtswidrig im Sinne des Abs. 2 genutzt oder offengelegt hat, bekannt geworden ist.
+(4) Das Herstellen, Anbieten oder Inverkehrbringen von rechtsverletzenden Produkten oder die Einfuhr, Ausfuhr oder Lagerung von rechtsverletzenden Produkten für diese Zwecke ist ebenfalls eine rechtswidrige Nutzung eines Geschäftsgeheimnisses, wenn die Person, die diese Tätigkeiten durchführt, wusste oder unter den gegebenen Umständen hätte wissen müssen, dass das Geschäftsgeheimnis rechtswidrig im Sinne des Abs. 2 genutzt oder offengelegt wurde.
+
+## § 26d
+<!-- {"label":"§ 26d","id":"NOR40212410","since":"2019-01-29","amended_by":"BGBl. I Nr. 109/2018"} -->
+
+**Rechtmäßiger Erwerb, rechtmäßige Nutzung und rechtmäßige Offenlegung von Geschäftsgeheimnissen sowie Ausnahmen**
+§ 26d. (1) Mit Zustimmung des Inhabers eines Geschäftsgeheimnisses sind der Erwerb, die Nutzung und Offenlegung eines Geschäftsgeheimnisses rechtmäßig.
+(2) Der Erwerb eines Geschäftsgeheimnisses ist rechtmäßig, wenn das Geschäftsgeheimnis
+- 1. durch unabhängige Entdeckung oder Schöpfung,
+- 2. durch Beobachtung, Untersuchung, Rückbau oder Testen eines Produkts oder Gegenstands, das bzw. der öffentlich verfügbar gemacht wurde oder sich im rechtmäßigen Besitz des Erwerbers der Information befindet, der keiner rechtsgültigen Pflicht zur Beschränkung des Erwerbs des Geschäftsgeheimnisses unterliegt,
+- 3. durch Inanspruchnahme des Rechts der Arbeitnehmer oder Arbeitnehmervertreter auf Information und Anhörung gemäß den bestehenden Vorschriften oder
+- 4. durch jede andere Vorgehensweise, die unter den gegebenen Umständen mit einer seriösen Geschäftspraktik vereinbar ist,
+bekannt wird.
+(3) Der Erwerb, die Nutzung oder die Offenlegung eines Geschäftsgeheimnisses ist rechtmäßig, wenn dies
+- 1. durch Unionsrecht oder nationales Recht vorgeschrieben oder erlaubt ist, oder
+- 2. in einem der folgenden Fälle erfolgt:
+  - a) zur Ausübung des Rechts der Freiheit der Meinungsäußerung und Informationsfreiheit gemäß der Charta der Grundrechte der Europäischen Union, einschließlich der Achtung der Freiheit und der Pluralität der Medien;
+  - b) zur Aufdeckung einer rechtswidrigen Handlung in Verbindung mit einem beruflichen Fehlverhalten oder einer illegalen Tätigkeit im Zusammenhang mit dem Geschäftsgeheimnis, sofern die Person, welche das Geschäftsgeheimnis erwirbt, nutzt oder offenlegt, in der Absicht gehandelt hat, das allgemeine öffentliche Interesse zu schützen;
+  - c) durch die Offenlegung von Arbeitnehmern gegenüber ihren Vertretern im Rahmen der rechtmäßigen Erfüllung der Aufgaben dieser Vertreter gemäß dem Unionsrecht oder dem nationalen Recht, sofern die Offenlegung zur Erfüllung dieser Aufgaben erforderlich war;
+  - d) zum Schutz eines durch das Unionsrecht oder das nationale Recht anerkannten legitimen Interesses.
+
+## § 26e
+<!-- {"label":"§ 26e","id":"NOR40212411","since":"2019-01-29","amended_by":"BGBl. I Nr. 109/2018"} -->
+
+**Zivilrechtliche Ansprüche zum Schutz von Geschäftsgeheimnissen, Verjährung**
+§ 26e. (1) Wer Geschäftsgeheimnisse rechtswidrig erwirbt, nutzt oder offenlegt, kann auf Unterlassung, Beseitigung und bei Verschulden auf Schadenersatz im Sinne des § 16 in Anspruch genommen werden. Darüber hinaus kann der Geschädigte etwaige durch den Rechtsverletzer erzielte Gewinne aus dem rechtswidrigen Erwerb, der rechtswidrigen Nutzung oder rechtswidrigen Offenlegung des Geschäftsgeheimnisses fordern. Zur Klage ist der Inhaber des Geschäftsgeheimnisses berechtigt.
+(2) Unabhängig vom Nachweis der Höhe des Schadens kann der Inhaber des Geschäftsgeheimnisses als Ersatz des ihm schuldhaft zugefügten Vermögensschadens das Entgelt begehren, das ihm im Falle seiner Einwilligung in den Erwerb, die Nutzung oder Offenlegung gebührt hätte.
+(3) Auf Antrag der Person, gegen die sich ein Unterlassungs- oder Beseitigungsbegehren nach Abs. 1 richtet, kann das Gericht dem Beklagten anstelle der Unterlassung oder Beseitigung die Zahlung einer angemessenen Entschädigung für die Fortsetzung der rechtswidrigen Nutzung des Geschäftsgeheimnisses auftragen, wenn
+- 1. der Nutzer oder Offenleger erst nach Beginn der Nutzung oder Offenlegung Kenntnis von Tatsachen erlangt, aufgrund derer er wusste oder hätte wissen müssen, dass ihm das Geschäftsgeheimnis unmittelbar oder mittelbar über eine andere Person, die dieses rechtswidrig genutzt oder offengelegt hat, bekannt geworden ist,
+- 2. dem Nutzer oder Offenleger durch die Unterlassung oder Beseitigung ein unverhältnismäßig großer Schaden entsteht und
+- 3. diese Entschädigung für den Kläger ein angemessener Ersatz für den Unterlassungsanspruch ist.
+(4) Ansprüche nach diesem Unterabschnitt verjähren in drei Jahren ab Kenntnis der Gesetzesverletzung und der Person des Rechtsverletzers, längstens aber nach sechs Jahren.
+
+## § 26f
+<!-- {"label":"§ 26f","id":"NOR40212412","since":"2019-01-29","amended_by":"BGBl. I Nr. 109/2018"} -->
+
+**Unterlassungsanspruch und dessen Erlöschen**
+§ 26f. (1) Der Unterlassungsanspruch kann sich gegen die bereits erfolgte oder drohende rechtswidrige Verletzung eines Geschäftsgeheimnisses durch dessen Erwerb, Nutzung oder Offenlegung richten. Er umfasst auch das Verbot des Herstellens, Anbietens, Vermarktens oder der Nutzung rechtsverletzender Produkte und das Verbot der Einfuhr, Ausfuhr oder Lagerung rechtsverletzender Produkte für diese Zwecke.
+(2) Der Anspruch auf Unterlassung erlischt, sobald die betroffenen Informationen aus Gründen, die dem Rechtsverletzer nicht zuzurechnen sind, kein Geschäftsgeheimnis mehr darstellen.
+
+## § 26g
+<!-- {"label":"§ 26g","id":"NOR40212413","since":"2019-01-29","amended_by":"BGBl. I Nr. 109/2018"} -->
+
+**Beseitigungsanspruch**
+§ 26g. (1) Im Rahmen des Beseitigungsanspruchs kann der Inhaber des Geschäftsgeheimnisses verlangen, dass auf Kosten des Rechtsverletzers die rechtsverletzenden Produkte und die Dokumente, Gegenstände, Materialien, Stoffe oder elektronischen Dateien, die das Geschäftsgeheimnis enthalten oder verkörpern, vernichtet werden. Er kann überdies den Rückruf der rechtsverletzenden Produkte vom Markt und die Beseitigung der rechtsverletzenden Qualität der rechtsverletzenden Produkte verlangen.
+(2) Enthalten die in Abs. 1 genannten Gegenstände Teile, deren unveränderter Bestand und deren Gebrauch das Geschäftsgeheimnis nicht verletzen, so hat das Gericht diese Teile in dem die Vernichtung aussprechenden Urteil zu bezeichnen. Bei der Vollstreckung sind diese Teile, soweit es möglich ist, von der Vernichtung auszunehmen, wenn der Verpflichtete die damit verbundenen Kosten im Voraus bezahlt.
+(3) Bei der Beurteilung eines Anspruchs nach Abs. 1 ist zu prüfen, ob die beantragten Maßnahmen nach den besonderen Umständen des Falls verhältnismäßig sind. Kann der dem Gesetz widerstreitende Zustand durch eine andere als die in Abs. 1 genannte, mit keiner oder einer geringeren Wertvernichtung verbundene Art beseitigt werden, so kann der Inhaber des Geschäftsgeheimnisses nur Maßnahmen dieser Art begehren.
+(4) Statt der Vernichtung von Gegenständen sowie beim Rückruf der rechtsverletzenden Produkte vom Markt kann der Inhaber des Geschäftsgeheimnisses verlangen, dass ihm die Gegenstände überlassen werden, wobei das Gericht dem Rechtsverletzer auf dessen Antrag unter Berücksichtigung der Verhältnismäßigkeit gemäß den besonderen Umständen des Falls eine angemessene, die Herstellungskosten nicht übersteigende Vergütung zusprechen kann.
+(5) Der Beseitigungsanspruch richtet sich gegen den Rechtsverletzer, soweit ihm die Verfügung über die Gegenstände zusteht.
+
+## § 26h
+<!-- {"label":"§ 26h","id":"NOR40212414","since":"2019-01-29","amended_by":"BGBl. I Nr. 109/2018"} -->
+
+**Wahrung der Vertraulichkeit von Geschäftsgeheimnissen im Verlauf von Gerichtsverfahren**
+§ 26h. (1) Die Information, von welcher der Inhaber behauptet, dass sie ein Geschäftsgeheimnis sei, ist im Verfahren zunächst nur so weit offenzulegen, als es unumgänglich ist, um das Vorliegen der Voraussetzungen eines Geschäftsgeheimnisses sowie seiner Verletzung glaubhaft darzulegen. In dem erstmals das Vorliegen eines Geschäftsgeheimnisses behauptenden Schriftsatz ist es hinreichend, wenn das Vorliegen eines Geschäftsgeheimnisses von der Partei vorgebracht wird und das Vorbringen zumindest soweit substanziiert ist, dass sich das Vorliegen eines Geschäftsgeheimnisses und der geltend gemachte Anspruch daraus schlüssig ableiten lassen.
+(2) Das Gericht hat auf Antrag oder von Amts wegen Maßnahmen zu treffen, dass der Verfahrensgegner und Dritte keine Informationen über das Geschäftsgeheimnis erhalten, welche über ihren bisherigen diesbezüglichen Wissensstand hinausgehen. Die allenfalls zu treffenden Maßnahmen können auch umfassen, dass die Offenlegung des behaupteten Geschäftsgeheimnisses nur gegenüber einem vom Gericht bestellten Sachverständigen erfolgt. Der bestellte Sachverständige ist anzuweisen, dem Gericht eine Zusammenfassung vorzulegen, die keine vertraulichen Informationen über das Geschäftsgeheimnis enthält. Darüber hinaus hat er dem Gericht zur Beurteilung sämtliche Unterlagen, den Befund und das Gutachten zu den Geschäftsgeheimnissen vorzulegen und Geschäftsgeheimnisse als solche zu kennzeichnen. Diese Aktenbestandteile sind vom Recht auf Akteneinsicht ausgenommen. Das Gericht hat unbeschadet des Abs. 3 diese schriftlichen Aufzeichnungen über ein Geschäftsgeheimnis in einem gesonderten Aktenteil zu verwahren, der weder dem Verfahrensgegner noch Dritten zugänglich ist.
+(3) Auf begründeten Antrag einer Partei kann das Gericht die Offenlegung des behaupteten Geschäftsgeheimnisses im Verfahren auftragen, wenn die Kenntnis für die eigene Rechtsverfolgung oder Rechtsverteidigung im Interesse eines fairen Verfahrens oder zur Durchsetzung legitimer Interessen dieser Partei erforderlich ist. Dabei ist insbesondere auch der mögliche Schaden zu berücksichtigen, der einer Partei und gegebenenfalls etwaigen Dritten durch die Gewährung oder Ablehnung dieser Offenlegung entsteht. Die Entscheidung, in der die Offenlegung angeordnet wird, kann von dem zur Offenlegung Verpflichteten angefochten werden.
+(4) Alle Personen, die ausschließlich aufgrund der Teilnahme an dem Verfahren oder des Zugangs zu den Dokumenten von einem Geschäftsgeheimnis oder einem behaupteten Geschäftsgeheimnis Kenntnis erlangen, sind verpflichtet, das Geschäftsgeheimnis oder behauptete Geschäftsgeheimnis geheim zu halten. Dies gilt auch nach Abschluss des Gerichtsverfahrens. Die betroffenen Personen sind vom Gericht über die Verpflichtung zu belehren, dass das Geschäftsgeheimnis weder genutzt noch offengelegt werden darf. Das Gericht hat die Vornahme der Belehrung im Akt festzuhalten.
+(5) Die Verpflichtung zur Geheimhaltung nach Abs. 4 besteht auch noch nach Abschluss des Gerichtsverfahrens. Diese Verpflichtung endet jedoch, wenn durch rechtskräftige Entscheidung festgestellt wird,
+- 1. dass kein Geschäftsgeheimnis vorliegt, oder
+- 2. im Laufe der Zeit die in Frage stehenden Informationen für Personen in den Kreisen, die üblicherweise mit der betreffenden Art von Informationen umgehen, allgemein bekannt oder ohne weiteres zugänglich werden.
+(6) Bei der Beurteilung des berechtigten Interesses nach § 25 Abs. 3 auf Urteilsveröffentlichung und deren Verhältnismäßigkeit ist den besonderen Umständen des Falls Rechnung zu tragen.
+(7) Das Gericht hat von der schriftlichen Abfassung der Entscheidung auch eine Fassung herzustellen, in der die Geschäftsgeheimnisse enthaltenden Passagen gelöscht werden. Diese nicht vertrauliche Fassung ist als solche zu kennzeichnen und auch für Personenkreise außerhalb des Inhabers des Geschäftsgeheimnisses und des Gerichts zu verwenden bzw. der Veröffentlichung zugrunde zu legen.
+
+## § 26i
+<!-- {"label":"§ 26i","id":"NOR40212415","since":"2019-01-29","amended_by":"BGBl. I Nr. 109/2018"} -->
+
+**Einstweilige Verfügung zur Sicherung vor Eingriffen in Geschäftsgeheimnisse**
+§ 26i. (1) Der Anspruch auf Unterlassung des rechtswidrigen Erwerbs, der rechtswidrigen Nutzung oder der rechtswidrigen Offenlegung eines Geschäftsgeheimnisses kann entsprechend § 24 mittels einstweiliger Verfügung insbesondere durch folgende Mittel gesichert werden:
+- 1. Anordnung der Einstellung oder Verbot der Nutzung oder Offenlegung des Geschäftsgeheimnisses,
+- 2. Verbot des Herstellens, Anbietens, Vermarktens oder der Nutzung rechtsverletzender Produkte oder der Ausfuhr oder Lagerung rechtsverletzender Produkte für diese Zwecke,
+- 3. Beschlagnahme oder Herausgabe der rechtsverletzenden Produkte, einschließlich eingeführter Produkte, um deren Inverkehrbringen oder ihren Umlauf im Markt zu verhindern.
+Sofern in diesem Gesetz nichts anderes geregelt ist, sind die §§ 379 bis 402 EO anzuwenden. Die einstweilige Verfügung kann auch zur Sicherung von Beweismitteln erlassen werden. § 26h gilt sinngemäß.
+(2) Die Vollziehung der einstweiligen Verfügung ist auch dann zulässig, wenn seit deren Bewilligung mehr als ein Monat vergangen ist.
+(3) Das Gericht kann anstelle der in Abs. 1 genannten Maßnahmen die Fortsetzung der behaupteten rechtswidrigen Nutzung eines Geschäftsgeheimnisses vom Erlag einer Sicherheit abhängig machen, die die Entschädigung des Inhabers des Geschäftsgeheimnisses sicherstellen soll. Die Offenlegung eines Geschäftsgeheimnisses gegen die Stellung von Sicherheiten darf nicht erlaubt werden.
+
+## § 26j
+<!-- {"label":"§ 26j","id":"NOR40212416","since":"2019-01-29","amended_by":"BGBl. I Nr. 109/2018"} -->
+
+**Voraussetzungen für Antragstellung der einstweiligen Verfügung sowie Sicherungsmittel**
+§ 26j. (1) Der Antragsteller nach § 26i Abs. 1 hat zu bescheinigen, dass
+- 1. ein Geschäftsgeheimnis vorliegt,
+- 2. er Inhaber dieses Geschäftsgeheimnisses ist und
+- 3. das Geschäftsgeheimnis rechtswidrig erworben, genutzt oder offengelegt wurde oder eine solche Verletzung droht.
+(2) Bei der Entscheidung über den Antrag und die Beurteilung der Verhältnismäßigkeit ist den besonderen Umständen des Falls Rechnung zu tragen.
+(3) Die einstweilige Verfügung darf bei nicht ausreichender Bescheinigung des Anspruchs nicht gegen eine Sicherheitsleistung erlassen werden.
+(4) Die einstweilige Verfügung ist auf Antrag des Antragsgegners aufzuheben, wenn die in Frage stehenden Informationen aus Gründen, die dem Antragsgegner nicht zuzurechnen sind, nicht mehr die in § 26b Abs. 1 genannten Kriterien erfüllen.
+(5) Wenn die in § 26i genannten Maßnahmen auf der Grundlage von § 391 Abs. 2 EO aufgehoben oder aufgrund einer Handlung oder Unterlassung des Antragstellers hinfällig werden oder in der Folge festgestellt wird, dass das Geschäftsgeheimnis nicht rechtswidrig erworben, genutzt oder offengelegt wurde und eine solche Verletzung auch nicht drohte, hat das Gericht auf Antrag des Antragsgegners oder eines unmittelbar geschädigten Dritten anzuordnen, dass der Antragsteller dem Antragsgegner oder dem geschädigten Dritten angemessenen Ersatz für den durch diese Maßnahmen entstandenen Schaden zu leisten hat.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40091901","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
