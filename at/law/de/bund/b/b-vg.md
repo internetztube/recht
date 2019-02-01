@@ -246,7 +246,7 @@ Gemeinden gelten unabhängig von der Zahl ihrer Einwohner als Rechtsträger, die
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 51/2012)
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR40139712","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 15","id":"NOR40211946","since":"2019-02-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 Artikel 15. (1) Soweit eine Angelegenheit nicht ausdrücklich durch die Bundesverfassung der Gesetzgebung oder auch der Vollziehung des Bundes übertragen ist, verbleibt sie im selbständigen Wirkungsbereich der Länder.
 (2) In den Angelegenheiten der örtlichen Sicherheitspolizei, das ist des Teiles der Sicherheitspolizei, der im ausschließlichen oder überwiegenden Interesse der in der Gemeinde verkörperten örtlichen Gemeinschaft gelegen und geeignet ist, durch die Gemeinschaft innerhalb ihrer örtlichen Grenzen besorgt zu werden, wie die Wahrung des öffentlichen Anstandes und die Abwehr ungebührlicherweise hervorgerufenen störenden Lärmes, steht dem Bund die Befugnis zu, die Führung dieser Angelegenheiten durch die Gemeinde zu beaufsichtigen und wahrgenommene Mängel durch Weisungen an den Landeshauptmann (Art. 103) abzustellen. Zu diesem Zweck können auch Inspektionsorgane des Bundes in die Gemeinde entsendet werden; hievon ist in jedem einzelnen Fall der Landeshauptmann zu verständigen.
@@ -254,12 +254,11 @@ Artikel 15. (1) Soweit eine Angelegenheit nicht ausdrücklich durch die Bundesve
 (4) Inwieweit in den Angelegenheiten der Straßenpolizei mit Ausnahme der örtlichen Straßenpolizei (Art. 118 Abs. 3 Z 4) und der Strom- und Schifffahrtspolizei auf Binnengewässern mit Ausnahme der Donau, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer für das Gebiet einer Gemeinde, in dem die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion die Vollziehung übertragen wird, wird durch übereinstimmende Gesetze des Bundes und des betreffenden Landes geregelt.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 51/2012)
 (6) Soweit dem Bund bloß die Gesetzgebung über die Grundsätze vorbehalten ist, obliegt innerhalb des bundesgesetzlich festgelegten Rahmens die nähere Ausführung der Landesgesetzgebung. Das Bundesgesetz kann für die Erlassung der Ausführungsgesetze eine Frist bestimmen, die ohne Zustimmung des Bundesrates nicht kürzer als sechs Monate und nicht länger als ein Jahr sein darf. Wird diese Frist von einem Land nicht eingehalten, so geht die Zuständigkeit zur Erlassung des Ausführungsgesetzes für dieses Land auf den Bund über. Sobald das Land das Ausführungsgesetz erlassen hat, tritt das Ausführungsgesetz des Bundes außer Kraft. Sind vom Bund keine Grundsätze aufgestellt, so kann die Landesgesetzgebung solche Angelegenheiten frei regeln. Sobald der Bund Grundsätze aufgestellt hat, sind die landesgesetzlichen Bestimmungen binnen der bundesgesetzlich zu bestimmenden Frist dem Grundsatzgesetz anzupassen.
-(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 51/2012)
+(7) Die Kundmachung der im Landesgesetzblatt zu verlautbarenden Rechtsvorschriften (Art. 97 Abs. 1) sowie der Rechtsvorschriften der Gemeinden, der Gemeindeverbände und der sonstigen im Bereich der Vollziehung der Länder eingerichteten Behörden kann im Rahmen des Rechtsinformationssystems des Bundes erfolgen.
 (8) In den Angelegenheiten, die nach Art. 11 und 12 der Bundesgesetzgebung vorbehalten sind, steht dem Bund das Recht zu, die Einhaltung der von ihm erlassenen Vorschriften wahrzunehmen.
 (9) Die Länder sind im Bereich ihrer Gesetzgebung befugt, die zur Regelung des Gegenstandes erforderlichen Bestimmungen auch auf dem Gebiet des Straf- und Zivilrechtes zu treffen.
-(10) Landesgesetze, durch die die bestehende Organisation der Behörden der allgemeinen staatlichen Verwaltung in den Ländern geändert oder neu geregelt wird, dürfen nur mit Zustimmung der Bundesregierung kundgemacht werden. In solchen Landesgesetzen kann eine sprengelübergreifende Zusammenarbeit von Bezirksverwaltungsbehörden einschließlich der Städte mit eigenem Statut (Art. 116 Abs. 3), insbesondere auch die Übertragung behördlicher Zuständigkeiten, vorgesehen werden,
-- 1. wenn es sich um Verfahren geringer Häufigkeit handelt, die ein hohes Ausmaß an Sachverstand voraussetzen, oder
-- 2. um die Wahrnehmung von Zuständigkeiten außerhalb der für den Parteienverkehr bestimmten Zeiten zu erleichtern.
+(10) In Landesgesetzen, durch die die bestehende Organisation der Behörden der allgemeinen staatlichen Verwaltung in den Ländern geändert oder neu geregelt wird, kann eine sprengelübergreifende Zusammenarbeit von Bezirksverwaltungsbehörden einschließlich der Organe der Städte mit eigenem Statut (Art. 116 Abs. 3), insbesondere auch die Übertragung behördlicher Zuständigkeiten, vorgesehen werden.
+(11) Die Sprengel der politischen Bezirke sind durch Verordnung der Landesregierung festzulegen.
 
 ## Art. 15a
 <!-- {"label":"Art. 15a","id":"NOR40045742","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -1077,9 +1076,9 @@ Artikel 82. (1) Die ordentliche Gerichtsbarkeit geht vom Bund aus.
 (2) Die Urteile und Erkenntnisse werden im Namen der Republik verkündet und ausgefertigt.
 
 ## Art. 83
-<!-- {"label":"Art. 83","id":"NOR40139672","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 83","id":"NOR40211947","since":"2019-02-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
-Artikel 83. (1) Die Organisation und die Zuständigkeit der ordentlichen Gerichte werden durch Bundesgesetz geregelt.
+Artikel 83. (1) Die Organisation und die Zuständigkeit der ordentlichen Gerichte werden durch Bundesgesetz geregelt. Die Sprengel der Bezirksgerichte sind durch Verordnung der Bundesregierung festzulegen.
 (2) Niemand darf seinem gesetzlichen Richter entzogen werden.
 (Anm.: Abs. 3 aufgehoben durch Art. I Z 1 BGBl. Nr. 73/1968)
 
@@ -1188,12 +1187,17 @@ Artikel 96. (1) Die Mitglieder des Landtages genießen die gleiche Immunität wi
 (3) Durch Landesgesetz kann für Mitglieder des Landtages, die aus Anlass ihrer Wahl in den Bundesrat oder in die Landesregierung auf ihr Mandat verzichten, eine dem Art. 56 Abs. 2 bis 4 entsprechende Regelung getroffen werden.
 
 ## Art. 97
-<!-- {"label":"Art. 97","id":"NOR40139680","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 97","id":"NOR40211948","since":"2019-02-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 Artikel 97. (1) Zu einem Landesgesetz sind der Beschluss des Landtages, die Beurkundung und Gegenzeichnung nach den Bestimmungen der Landesverfassung und die Kundmachung durch den Landeshauptmann im Landesgesetzblatt erforderlich.
-(2) Insoweit ein Landesgesetz bei der Vollziehung die Mitwirkung von Bundesorganen vorsieht, muss hiezu die Zustimmung der Bundesregierung eingeholt werden. Solche Gesetzesbeschlüsse sind unmittelbar nach der Beschlussfassung des Landtages vom Landeshauptmann dem Bundeskanzleramt bekanntzugeben. Die Zustimmung gilt als erteilt, wenn die Bundesregierung nicht innerhalb von acht Wochen nach dem Tag, an dem der Gesetzesbeschluss beim Bundeskanzleramt eingelangt ist, dem Landeshauptmann mitgeteilt hat, dass die Mitwirkung der Bundesorgane verweigert wird. Vor Ablauf dieser Frist darf die Kundmachung des Gesetzesbeschlusses nur erfolgen, wenn die Bundesregierung ausdrücklich zugestimmt hat.
+(2) Insoweit ein Landesgesetz bei der Vollziehung die Mitwirkung von Bundesorganen vorsieht, muss hiezu die Zustimmung der Bundesregierung eingeholt werden.
 (3) Wenn die sofortige Erlassung von Maßnahmen, die verfassungsgemäß einer Beschlussfassung des Landtages bedürfen, zur Abwehr eines offenkundigen, nicht wieder gutzumachenden Schadens für die Allgemeinheit zu einer Zeit notwendig wird, in der der Landtag nicht rechtzeitig zusammentreten kann oder in seiner Tätigkeit durch höhere Gewalt behindert ist, kann die Landesregierung im Einvernehmen mit einem nach dem Grundsatz der Verhältniswahl bestellten Ausschuss des Landtages diese Maßnahmen durch vorläufige gesetzändernde Verordnungen treffen. Sie sind von der Landesregierung unverzüglich der Bundesregierung zur Kenntnis zu bringen. Sobald das Hindernis für das Zusammentreten des Landtages weggefallen ist, ist dieser einzuberufen. Art. 18 Abs. 4 gilt sinngemäß.
 (4) Die im Abs. 3 bezeichneten Verordnungen dürfen jedenfalls nicht eine Abänderung landesverfassungsgesetzlicher Bestimmungen bedeuten und weder eine dauernde finanzielle Belastung des Landes, noch eine finanzielle Belastung des Bundes oder der Gemeinden, noch finanzielle Verpflichtungen der Staatsbürger, noch eine Veräußerung von Landesvermögen, noch Maßnahmen in den im Art. 12 Abs. 1 Z 6 bezeichneten Angelegenheiten, noch endlich solche in Angelegenheiten der Kammern für Arbeiter und Angestellte auf land- und forstwirtschaftlichem Gebiet zum Gegenstand haben.
+
+## Art. 98
+<!-- {"label":"Art. 98","id":"NOR40211954","since":"2019-02-01","amended_by":"BGBl. I Nr. 14/2019"} -->
+
+Artikel 98. Insoweit ein Gesetzesbeschluss der Zustimmung der Bundesregierung bedarf, ist er unmittelbar nach der Beschlussfassung des Landtages vom Landeshauptmann dem Bundeskanzleramt bekanntzugeben. Die Zustimmung gilt als erteilt, wenn die Bundesregierung nicht innerhalb von acht Wochen nach dem Tag, an dem der Gesetzesbeschluss beim Bundeskanzleramt eingelangt ist, dem Landeshauptmann mitgeteilt hat, dass die Zustimmung verweigert wird. Vor Ablauf dieser Frist darf die Kundmachung des Gesetzesbeschlusses nur erfolgen, wenn die Bundesregierung die ausdrückliche Zustimmung mitgeteilt hat.
 
 ## Art. 99
 <!-- {"label":"Art. 99","id":"NOR12002773","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -1214,11 +1218,6 @@ Artikel 101. (1) Die Vollziehung jedes Landes übt eine vom Landtag zu wählende
 (2) Die Mitglieder der Landesregierung müssen nicht dem Landtag angehören, aber zum Landtag wählbar sein.
 (3) Die Landesregierung besteht aus dem Landeshauptmann, der erforderlichen Zahl von Stellvertretern und weiteren Mitgliedern.
 (4) Der Landeshauptmann wird vom Bundespräsidenten, die anderen Mitglieder der Landesregierung werden vom Landeshauptmann vor Antritt des Amtes auf die Bundesverfassung angelobt. Die Beifügung einer religiösen Beteuerung ist zulässig.
-
-## Art. 101a
-<!-- {"label":"Art. 101a","id":"NOR40139714","since":"2012-07-01"} -->
-
-Artikel 101a. Die Kundmachung der im Landesgesetzblatt zu verlautbarenden Rechtsvorschriften kann im Rahmen des Rechtsinformationssystems des Bundes erfolgen.
 
 ## Art. 102
 <!-- {"label":"Art. 102","id":"NOR40197295","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -1252,9 +1251,9 @@ Artikel 105. (1) Der Landeshauptmann vertritt das Land. Er trägt in den Angeleg
 (3) Zu einem Beschluss, mit dem eine Anklage im Sinne des Art. 142 erhoben wird, bedarf es der Anwesenheit der Hälfte der Mitglieder.
 
 ## Art. 106
-<!-- {"label":"Art. 106","id":"NOR12002781","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 106","id":"NOR40211950","since":"2019-02-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
-Artikel 106. Zur Leitung des inneren Dienstes des Amtes der Landesregierung wird ein rechtskundiger Verwaltungsbeamter als Landesamtsdirektor bestellt. Er ist auch in den Angelegenheiten der mittelbaren Bundesverwaltung das Hilfsorgan des Landeshauptmannes.
+Artikel 106. Zur Leitung des inneren Dienstes des Amtes der Landesregierung wird ein rechtskundiger Bediensteter des Amtes der Landesregierung als Landesamtsdirektor bestellt. Er ist auch in den Angelegenheiten der mittelbaren Bundesverwaltung das Hilfsorgan des Landeshauptmannes.
 
 ## Art. 108
 <!-- {"label":"Art. 108","id":"NOR40045817","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -1299,11 +1298,11 @@ Artikel 115. (1) Soweit in den folgenden Artikeln von Gemeinden die Rede ist, si
 (3) Der Österreichische Gemeindebund und der Österreichische Städtebund sind berufen, die Interessen der Gemeinden zu vertreten.
 
 ## Art. 116
-<!-- {"label":"Art. 116","id":"NOR40045821","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 116","id":"NOR40211951","since":"2019-02-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 Artikel 116. (1) Jedes Land gliedert sich in Gemeinden. Die Gemeinde ist Gebietskörperschaft mit dem Recht auf Selbstverwaltung und zugleich Verwaltungssprengel. Jedes Grundstück muss zu einer Gemeinde gehören.
 (2) Die Gemeinde ist selbständiger Wirtschaftskörper. Sie hat das Recht, innerhalb der Schranken der allgemeinen Bundes- und Landesgesetze Vermögen aller Art zu besitzen, zu erwerben und darüber zu verfügen, wirtschaftliche Unternehmungen zu betreiben sowie im Rahmen der Finanzverfassung ihren Haushalt selbständig zu führen und Abgaben auszuschreiben.
-(3) Einer Gemeinde mit mindestens 20 000 Einwohnern ist, wenn Landesinteressen hiedurch nicht gefährdet werden, auf ihren Antrag durch Landesgesetz ein eigenes Statut (Stadtrecht) zu verleihen. Ein solcher Gesetzesbeschluss darf nur mit Zustimmung der Bundesregierung kundgemacht werden. Die Zustimmung gilt als gegeben, wenn die Bundesregierung nicht binnen acht Wochen von dem Tag, an dem der Gesetzesbeschluss bei dem zuständigen Bundesministerium eingelangt ist, dem Landeshauptmann mitgeteilt hat, dass diese verweigert wird. Eine Stadt mit eigenem Statut hat neben den Aufgaben der Gemeindeverwaltung auch die der Bezirksverwaltung zu besorgen.
+(3) Einer Gemeinde mit mindestens 20 000 Einwohnern ist, wenn Landesinteressen hiedurch nicht gefährdet werden, auf ihren Antrag durch Landesgesetz ein eigenes Statut (Stadtrecht) zu verleihen. Eine Stadt mit eigenem Statut hat neben den Aufgaben der Gemeindeverwaltung auch die der Bezirksverwaltung zu besorgen.
 (Anm.: Abs. 4 aufgehoben durch Art. I Z 14 BVG, BGBl. Nr. 490/1984.)
 
 ## Art. 116a
@@ -1324,7 +1323,7 @@ Artikel 116a. (1) Zur Besorgung ihrer Angelegenheiten können sich Gemeinden dur
 Artikel 116b. Gemeinden eines Landes können untereinander Vereinbarungen über ihren jeweiligen Wirkungsbereich abschließen, wenn die Landesgesetzgebung dies vorsieht. Die Landesgesetzgebung hat dabei auch Regelungen über die Kundmachung derartiger Vereinbarungen sowie über die Entscheidung von Meinungsverschiedenheiten zu treffen. Für Vereinbarungen von Gemeinden verschiedener Länder gilt Art. 116a Abs. 6 sinngemäß.
 
 ## Art. 117
-<!-- {"label":"Art. 117","id":"NOR40139687","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 117","id":"NOR40211952","since":"2019-02-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 Artikel 117. (1) Als Organe der Gemeinde sind jedenfalls vorzusehen:
 - a) der Gemeinderat, das ist ein von den Wahlberechtigten der Gemeinde zu wählender allgemeiner Vertretungskörper;
@@ -1335,7 +1334,7 @@ Artikel 117. (1) Als Organe der Gemeinde sind jedenfalls vorzusehen:
 (4) Die Sitzungen des Gemeinderates sind öffentlich, es können jedoch Ausnahmen vorgesehen werden. Wenn der Gemeindevoranschlag oder der Gemeinderechnungsabschluss behandelt wird, darf die Öffentlichkeit nicht ausgeschlossen werden.
 (5) Im Gemeinderat vertretene Wahlparteien haben nach Maßgabe ihrer Stärke Anspruch auf Vertretung im Gemeindevorstand.
 (6) Der Bürgermeister wird vom Gemeinderat gewählt. In der Landesverfassung kann vorgesehen werden, dass die zur Wahl des Gemeinderates Berechtigten den Bürgermeister wählen. In diesem Fall ist Art. 26 Abs. 6 sinngemäß anzuwenden.
-(7) Die Geschäfte der Gemeinden werden durch das Gemeindeamt (Stadtamt), jene der Städte mit eigenem Statut durch den Magistrat besorgt. Zum Leiter des inneren Dienstes des Magistrates ist ein rechtskundiger Verwaltungsbeamter als Magistratsdirektor zu bestellen.
+(7) Die Geschäfte der Gemeinden werden durch das Gemeindeamt (Stadtamt), jene der Städte mit eigenem Statut durch den Magistrat besorgt. Zum Leiter des inneren Dienstes des Magistrates ist ein rechtskundiger Bediensteter des Magistrates als Magistratsdirektor zu bestellen.
 (8) In Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann die Landesgesetzgebung die unmittelbare Teilnahme und Mitwirkung der zum Gemeinderat Wahlberechtigten vorsehen.
 
 ## Art. 118
@@ -1545,7 +1544,7 @@ Artikel 128. Die näheren Bestimmungen über die Einrichtung und Tätigkeit des 
 Artikel 129. Für jedes Land besteht ein Verwaltungsgericht des Landes. Für den Bund bestehen ein als Bundesverwaltungsgericht zu bezeichnendes Verwaltungsgericht des Bundes und ein als Bundesfinanzgericht zu bezeichnendes Verwaltungsgericht des Bundes für Finanzen.
 
 ## Art. 130
-<!-- {"label":"Art. 130","id":"NOR40201322","since":"2019-01-01","amended_by":"BGBl. I Nr. 22/2018"} -->
+<!-- {"label":"Art. 130","id":"NOR40211956","since":"2019-02-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 Artikel 130. (1) Die Verwaltungsgerichte erkennen über Beschwerden
 - 1. gegen den Bescheid einer Verwaltungsbehörde wegen Rechtswidrigkeit;
@@ -1556,8 +1555,9 @@ Artikel 130. (1) Die Verwaltungsgerichte erkennen über Beschwerden
 (2) Durch Bundes- oder Landesgesetz können sonstige Zuständigkeiten der Verwaltungsgerichte zur Entscheidung über
 - 1. Beschwerden wegen Rechtswidrigkeit eines Verhaltens einer Verwaltungsbehörde in Vollziehung der Gesetze oder
 - 2. Beschwerden wegen Rechtswidrigkeit eines Verhaltens eines Auftraggebers in den Angelegenheiten des öffentlichen Auftragswesens oder
-- 3. Streitigkeiten in dienstrechtlichen Angelegenheiten der öffentlich Bediensteten
-vorgesehen werden. In den Angelegenheiten der Vollziehung des Bundes, die nicht unmittelbar von Bundesbehörden besorgt werden, sowie in den Angelegenheiten der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3 und 4 dürfen Bundesgesetze gemäß Z 1 nur mit Zustimmung der Länder kundgemacht werden.
+- 3. Streitigkeiten in dienstrechtlichen Angelegenheiten der öffentlich Bediensteten oder
+- 4. Beschwerden, Streitigkeiten oder Anträge in sonstigen Angelegenheiten
+vorgesehen werden. In den Angelegenheiten der Vollziehung des Bundes, die nicht unmittelbar von Bundesbehörden besorgt werden, sowie in den Angelegenheiten der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3 und 4 dürfen Bundesgesetze gemäß Z 1 und 4 nur mit Zustimmung der Länder kundgemacht werden.
 (2a) Die Verwaltungsgerichte erkennen über Beschwerden von Personen, die durch das jeweilige Verwaltungsgericht in Ausübung seiner gerichtlichen Zuständigkeiten in ihren Rechten gemäß der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) – DSGVO, ABl. Nr. L 119 vom 4. 5. 2016 S. 1, verletzt zu sein behaupten.
 (3) Außer in Verwaltungsstrafsachen und in den zur Zuständigkeit des Verwaltungsgerichtes des Bundes für Finanzen gehörenden Rechtssachen liegt Rechtswidrigkeit nicht vor, soweit das Gesetz der Verwaltungsbehörde Ermessen einräumt und sie dieses im Sinne des Gesetzes geübt hat.
 (4) Über Beschwerden gemäß Abs. 1 Z 1 in Verwaltungsstrafsachen hat das Verwaltungsgericht in der Sache selbst zu entscheiden. Über Beschwerden gemäß Abs. 1 Z 1 in sonstigen Rechtssachen hat das Verwaltungsgericht dann in der Sache selbst zu entscheiden, wenn
@@ -1566,7 +1566,7 @@ vorgesehen werden. In den Angelegenheiten der Vollziehung des Bundes, die nicht 
 (5) Von der Zuständigkeit der Verwaltungsgerichte ausgeschlossen sind Rechtssachen, die zur Zuständigkeit der ordentlichen Gerichte oder des Verfassungsgerichtshofes gehören sofern nicht in diesem Gesetz anderes bestimmt ist.
 
 ## Art. 131
-<!-- {"label":"Art. 131","id":"NOR40197301","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"Art. 131","id":"NOR40211957","since":"2019-02-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 Artikel 131. (1) Soweit sich aus Abs. 2 und 3 nicht anderes ergibt, erkennen über Beschwerden nach Art. 130 Abs. 1 die Verwaltungsgerichte der Länder.
 (2) Soweit sich aus Abs. 3 nicht anderes ergibt, erkennt das Verwaltungsgericht des Bundes über Beschwerden gemäß Art. 130 Abs. 1 in Rechtssachen in den Angelegenheiten der Vollziehung des Bundes, die unmittelbar von Bundesbehörden besorgt werden. Sieht ein Gesetz gemäß Art. 130 Abs. 2 Z 2 eine Zuständigkeit der Verwaltungsgerichte vor, erkennt das Verwaltungsgericht des Bundes über Beschwerden in Rechtssachen in den Angelegenheiten des öffentlichen Auftragswesens, die gemäß Art. 14b Abs. 2 Z 1 in Vollziehung Bundessache sind. Sieht ein Gesetz gemäß Art. 130 Abs. 2 Z 3 eine Zuständigkeit der Verwaltungsgerichte vor, erkennt das Verwaltungsgericht des Bundes über Streitigkeiten in dienstrechtlichen Angelegenheiten der öffentlich Bediensteten des Bundes.
@@ -1579,7 +1579,7 @@ Artikel 131. (1) Soweit sich aus Abs. 2 und 3 nicht anderes ergibt, erkennen üb
   - c) in sonstigen Rechtssachen in den Angelegenheiten der Vollziehung des Bundes, die nicht unmittelbar von Bundesbehörden besorgt werden, sowie in den Angelegenheiten der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3.
 Bundesgesetze gemäß Z 1 und Z 2 lit. c dürfen nur mit Zustimmung der Länder kundgemacht werden.
 (5) Durch Landesgesetz kann in Rechtssachen in den Angelegenheiten des selbständigen Wirkungsbereiches der Länder eine Zuständigkeit der Verwaltungsgerichte des Bundes vorgesehen werden. Art. 97 Abs. 2 gilt sinngemäß.
-(6) Über Beschwerden in Rechtssachen, in denen ein Gesetz gemäß Art. 130 Abs. 2 Z 1 eine Zuständigkeit der Verwaltungsgerichte vorsieht, erkennen die in dieser Angelegenheit gemäß den Abs. 1 bis 4 dieses Artikels zuständigen Verwaltungsgerichte. Ist gemäß dem ersten Satz keine Zuständigkeit gegeben, erkennen über solche Beschwerden die Verwaltungsgerichte der Länder.
+(6) Über Beschwerden in Rechtssachen, in denen ein Gesetz gemäß Art. 130 Abs. 2 Z 1 und 4 eine Zuständigkeit der Verwaltungsgerichte vorsieht, erkennen die in dieser Angelegenheit gemäß den Abs. 1 bis 4 dieses Artikels zuständigen Verwaltungsgerichte. Ist gemäß dem ersten Satz keine Zuständigkeit gegeben, erkennen über solche Beschwerden die Verwaltungsgerichte der Länder.
 
 ## Art. 132
 <!-- {"label":"Art. 132","id":"NOR40197302","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -1641,12 +1641,13 @@ Artikel 135a. (1) Im Gesetz über die Organisation des Verwaltungsgerichtes kann
 (3) Bei der Besorgung der im Abs. 1 bezeichneten Geschäfte sind die nichtrichterlichen Bediensteten nur an die Weisungen des nach der Geschäftsverteilung zuständigen Mitgliedes des Verwaltungsgerichtes gebunden. Art. 20 Abs. 1 dritter Satz ist anzuwenden.
 
 ## Art. 136
-<!-- {"label":"Art. 136","id":"NOR40166549","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+<!-- {"label":"Art. 136","id":"NOR40211958","since":"2019-02-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 Artikel 136. (1) Die Organisation der Verwaltungsgerichte der Länder wird durch Landesgesetz geregelt, die Organisation der Verwaltungsgerichte des Bundes durch Bundesgesetz.
 (2) Das Verfahren der Verwaltungsgerichte mit Ausnahme des Verwaltungsgerichtes des Bundes für Finanzen wird durch ein besonderes Bundesgesetz einheitlich geregelt. Der Bund hat den Ländern Gelegenheit zu geben, an der Vorbereitung solcher Gesetzesvorhaben mitzuwirken. Durch Bundes- oder Landesgesetz können Regelungen über das Verfahren der Verwaltungsgerichte getroffen werden, wenn sie zur Regelung des Gegenstandes erforderlich sind oder soweit das im ersten Satz genannte besondere Bundesgesetz dazu ermächtigt.
 (3) Das Verfahren des Verwaltungsgerichtes des Bundes für Finanzen wird durch Bundesgesetz geregelt. Durch Bundesgesetz kann auch das Abgabenverfahren vor den Verwaltungsgerichten der Länder geregelt werden.
 (3a) Das Bundesgesetz über die Geschäftsordnung des Nationalrates kann für das Verfahren des Verwaltungsgerichtes des Bundes gemäß Art. 130 Abs. 1a besondere Bestimmungen treffen.
+(3b) In den Fällen des Art. 130 Abs. 2 Z 4 können für das Verfahren der Verwaltungsgerichte durch Bundes- oder Landesgesetz besondere Bestimmungen getroffen werden.
 (4) Die Organisation und das Verfahren des Verwaltungsgerichtshofes werden durch ein besonderes Bundesgesetz geregelt.
 (5) Die Vollversammlungen der Verwaltungsgerichte und des Verwaltungsgerichtshofes beschließen auf Grund der nach den vorstehenden Absätzen erlassenen Gesetze Geschäftsordnungen.
 
