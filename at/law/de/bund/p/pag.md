@@ -295,13 +295,19 @@ der zu zahlenden Anmeldegebühr;
 (2) Die Erneuerungsgebühr kann frühestens ein Jahr vor dem Ende der Schutzdauer und spätestens sechs Monate nach deren Ende eingezahlt werden. Bei jeder Zahlung nach dem Ende der Schutzdauer ist außer der Erneuerungsgebühr ein Zuschlag von 20 vH dieser Gebühr zu zahlen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40209613","since":"2019-01-01","amended_by":"BGBl. I Nr. 89/2018"} -->
+<!-- {"label":"§ 25","id":"NOR40209612","since":"2019-02-01","amended_by":"BGBl. I Nr. 89/2018"} -->
 
 **10. Abschnitt**
 **Internationale Markenanmeldungen**
 **Inlandsgebühr**
 § 25. (1) Für den Antrag auf internationale Registrierung einer Marke nach dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken ist neben der an das Internationale Büro zu zahlenden Gebühr eine Inlandsgebühr von 141 Euro zu zahlen.
 (2) Wird der Antrag gemäß Abs. 1 elektronisch unter Verwendung des „Madrid eFiling“-Systems des Internationalen Büros eingereicht, ist als Teil der an das Internationale Büro zu zahlenden Gebühr eine Inlandsgebühr von 141 Schweizer Franken zu entrichten.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40194916","since":"2019-02-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+
+**Gebühr bei Teilung der internationalen Registrierung**
+§ 25a. Für den Antrag auf Teilung einer internationalen Registrierung (§ 70a Markenschutzgesetz) ist neben der direkt an das Internationale Büro zu zahlenden Gebühr eine Antragsgebühr von 100 Euro zu zahlen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40092104","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
