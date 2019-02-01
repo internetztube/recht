@@ -25,12 +25,12 @@ language_status: "official"
 (3) Die Bestimmungen des Teils M dieser Verordnung finden auf österreichische Staatsbürger nach Maßgabe des § 194 Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40140082","since":"2012-05-26","amended_by":"BGBl. II Nr. 169/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40212977","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung gilt als
 - 1. „Österreichisches Seeschiff“: ein Seeschiff, das nach dem Seeschifffahrtsgesetz zur Seeschifffahrt zugelassen ist (im folgenden kurz Schiff genannt);
-- 2. „Seeschiff“: ein Fahrzeug, das nach Größe, Bauart und Ausrüstung für Fahrten auf See verwendet werden kann (Fahrgastschiff, Frachtschiff, Jacht, Sonderfahrzeug). Als solches gilt nicht ein Ruder- und Paddelboot, Schlauchboot sowie ein Bootstyp, der in der Regel nur für Fahrten in unmittelbarer Nähe der Küste verwendbar ist;
+- 2. „Seeschiff“: ein Fahrzeug, das nach Größe, Bauart und Ausrüstung für Fahrten auf See verwendet werden kann (Fahrgastschiff, Frachtschiff, Jacht, Sonderfahrzeug). Als solches gilt nicht ein Ruder- und Paddelboot sowie ein Bootstyp, der in der Regel nur für Fahrten in unmittelbarer Nähe der Küste verwendbar ist;
 - 3. „Fahrgastschiff“: ein Fahrzeug, das für die Beförderung von mehr als zwölf Fahrgästen bestimmt ist;
 - 4. „Frachtschiff“: ein Fahrzeug, das für die Beförderung von Gütern bestimmt ist;
 - 5. „Jacht“: ein Fahrzeug, das für Sport- oder Vergnügungszwecke bestimmt ist;
@@ -2122,10 +2122,10 @@ diese Angaben sind von der untersuchten Person durch Unterschrift zu bestätigen
 § 199. Die Vorschriften dieses Teils gelten für die Ausstellung von Internationalen Zertifikaten für die Führung von Jachten.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40140089","since":"2012-05-26","amended_by":"BGBl. II Nr. 169/2012"} -->
+<!-- {"label":"§ 200","id":"NOR40212978","since":"2019-02-01"} -->
 
 **Form und Inhalt des Internationalen Zertifikats**
-§ 200. Form und Inhalt des Internationalen Zertifikats müssen dem Muster der Anlage 30 unter Einhaltung von Sicherheitsvorschriften (Sicherheitsdruck) gemäß § 2 Abs. 3 des Staatsdruckereigesetzes 1996, BGBl. I Nr. 1/1997, entsprechen.
+§ 200. Form und Inhalt des Internationalen Zertifikats müssen dem Muster der Anlage 30 unter Einhaltung von Sicherheitsvorschriften (Sicherheitsdruck) entsprechen.
 
 ## § 201
 <!-- {"label":"§ 201","id":"NOR40140090","since":"2012-05-26"} -->
@@ -2194,13 +2194,14 @@ diese Angaben sind von der untersuchten Person durch Unterschrift zu bestätigen
 (4) Abweichend von § 204 Abs. 2 Z 2 lit. f dürfen Prüferinnen und Prüfer, die über eine Prüferinnen- bzw. Prüferbestellung einer Prüfungsorganisation gemäß § 15 Abs. 1 SeeSchFG für den Fahrtbereich 2 für Motorjachten verfügen, auch Prüfungen für den Fahrtbereich 2 für Segeljachten abnehmen, wenn sie einen Befähigungsausweis für den Fahrtbereich 2 oder höherwertig für Segeljachten besitzen und 1 000 Seemeilen seemännische Praxis und Seefahrterfahrung auf Segeljachten als Schiffsführer nachweisen können.
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR40171792","since":"2015-06-26","amended_by":"BGBl. II Nr. 169/2015"} -->
+<!-- {"label":"§ 209","id":"NOR40212979","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
 
 **TEIL O**
 **Inkrafttreten**
 § 209. (1) Diese Verordnung tritt mit 15. April 1981 in Kraft.
 (2) § 2 Z 7 und Teil N in der Fassung BGBl. II Nr. 169/2012 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (3) § 202, § 204 und § 204a in der Fassung BGBl. II Nr. 169/2015 treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig tritt § 203 außer Kraft.
+(4) § 2 Z 2 und § 200 in der Fassung der Verordnung BGBl. II Nr. 32/2019 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12149121","since":"1981-04-15"} -->
