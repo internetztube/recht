@@ -13,11 +13,11 @@ language_status: "official"
 # Buschenschankgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40007498","since":"2007-01-20","amended_by":"LGBl. Nr. 2/2007"} -->
+<!-- {"label":"§ 1","id":"LBG40020591","since":"2019-02-01","amended_by":"LGBl. Nr. 6/2019"} -->
 
 **§ 1**
 **Ausschankberechtigte**
-Besitzer von Weingärten und Obstgärten sind berechtigt, nach Maßgabe der Bestimmungen dieses Gesetzes Wein und Obstwein, Trauben- und Obstmost, Trauben- und Obstsaft und Gemüsesäfte aus eigener Fechsung sowie selbst gebrannte geistige Getränke entgeltlich auszuschenken (Buschenschank).
+Besitzerinnen und Besitzer von Weingärten und Obstgärten sind berechtigt, nach Maßgabe der Bestimmungen dieses Gesetzes Wein und Obstwein, Trauben- und Obstmost, Trauben-, Obst- und Gemüsesaft sowie selbstgebrannte geistige Getränke, soweit es sich um deren eigene Erzeugnisse handelt, entgeltlich auszuschenken (Buschenschank).
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40018228","since":"2016-10-06","amended_by":"LGBl. Nr. 68/2016"} -->
@@ -32,14 +32,14 @@ Besitzer von Weingärten und Obstgärten sind berechtigt, nach Maßgabe der Best
 (3) Ist deren Rohprodukt zwar außerhalb des Landesgebietes aber innerhalb des Bundesgebietes erzeugt worden, dürfen die im Abs. 1 bezeichneten Getränke jedoch dann ausgeschenkt werden, wenn der Weingarten oder der Obstgarten oder das Grundstück, auf dem er angelegt wurde, von einer im Burgenland gelegenen landwirtschaftlichen Hauptbetriebsstätte aus bewirtschaftet wird und von der Grenze der Gemeinde der landwirtschaftlichen Hauptbetriebsstätte nicht mehr als 10 km (Luftlinie) entfernt ist. Grundstücke, deren Fläche zum Teil über diese Entfernung reicht, gelten als mit der Gesamtfläche innerhalb dieser Entfernung gelegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40018229","since":"2016-10-06","amended_by":"LGBl. Nr. 68/2016"} -->
+<!-- {"label":"§ 3","id":"LBG40020592","since":"2019-02-01","amended_by":"LGBl. Nr. 6/2019"} -->
 
 **§ 3**
 **Ausübung des Buschenschankes**
 (1) Den Buschenschank dürfen nur die im § 1 genannten Personen ausüben.
-(2) Der Ausschank von zugekauftem Wein oder von zugekauften Trauben hergestelltem Wein im Buschenschank ist grundsätzlich verboten. Als Ausnahme von diesem Verbot kann die Landesregierung aber mit Verordnung jeweils für ein Jahr ab dem Inkrafttreten derselben den Zukauf von höchstens 1500 l Wein oder 2000 kg Trauben pro Hektar bewirtschafteter Betriebsfläche (Weinbau) ermöglichen. Die Landesregierung kann eine solche Verordnung erlassen, wenn durch regionale Elementarereignisse wie Hagel, Frost, Hochwasser, Hangrutschungen Vermurungen, Erdbeben, Schneedruck, Orkan oder Bergstürze ein Schaden an den Weinbaukulturen eingetreten ist, der schwere Zerstörungen an der Substanz hervorgerufen hat und wenn dieser in der Regel über den Kreis einzelner Schadensfälle hinausgeht. Dass ein solcher Schaden vorliegt, ist durch einen landwirtschaftlichen Sachverständigen des Amtes der Burgenländischen Landesregierung festzustellen.
+(2) Der Ausschank von zugekauftem Wein oder von aus zugekauften Trauben hergestelltem Wein ist grundsätzlich verboten. Im Falle von Ernteausfällen aufgrund von Elementarereignissen wie Hagel, Frost, Hochwasser, Hangrutschung, Vermurung, Erdrutschung, Erdbeben, Schneedruck, Orkan, Bergsturz, Dürre oder Hitze dürfen im Ausmaß des Ernteausfalls Trauben, maximal jedoch 2 000 kg pro Hektar bewirtschafteter Weinbaufläche, zugekauft und aus diesen zugekauften Trauben hergestellter Wein ausgeschenkt werden.
 (3) Der Buschenschank darf sowohl in der Gemeinde der Erzeugungsstätte als auch in der Gemeinde der landwirtschaftlichen Hauptbetriebsstätte oder Nebenbetriebsstätte ausgeübt werden.
-(4) Ausschankberechtigten, die die Landwirtschaft im Nebenberuf ausüben, steht das Recht des Ausschankes in der Gemeinde der landwirtschaftlichen Hauptbetriebsstätte oder der Nebenbetriebsstätte jedoch nur dann zu, wenn die Gemeinde der landwirtschaftlichen Hauptbetriebsstätte oder Nebenbetriebsstätte an die Gemeinde der Erzeugungsstätte angrenzt oder von dieser nicht mehr als 10 km (Luftlinie), gemessen von Ortsmitte zur Ortsmitte, entfernt ist.
+(4) (Anm.: entfallen mit LGBl. Nr. 6/2019)
 (5) Erzeugungsstätte ist jene Liegenschaft, auf der das Rohprodukt erzeugt worden ist.
 (6) Landwirtschaftliche Hauptbetriebsstätte ist jene Stelle, von der aus die Erzeugungsstätten als landwirtschaftliche Einheit bewirtschaftet werden.
 (7) Als landwirtschaftliche Nebenbetriebsstätte ist der Wein- und Obstkeller (Preßhaus) anzusehen.
@@ -59,33 +59,33 @@ Besitzer von Weingärten und Obstgärten sind berechtigt, nach Maßgabe der Best
 Der Buschenschenker hat während der Dauer des Ausschankes am Ausschanklokal das ortsübliche Buschenschankzeichen auszustecken. Zur Führung des Buschenschankzeichens sind ausschließlich Buschenschenker berechtigt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12002292","since":"1979-09-27"} -->
+<!-- {"label":"§ 6","id":"LBG40020593","since":"2019-02-01","amended_by":"LGBl. Nr. 6/2019"} -->
 
 **§ 6**
 **Ausschankzeit**
-(1) Die Ausübung des Buschenschankes zwischen 24 und 6 Uhr und das Verweilen von Gästen in den Ausschankräumen und sonstigen Betriebsflächen während dieser Zeit ist nicht gestattet.
+(1) Die Ausübung des Buschenschankes ist zwischen 6 und 24 Uhr gestattet.
 (2) Aussnahmen von der Bestimmung des Abs. 1 können von der Gemeinde allgemein aus besonderen Anlässen wie z. B. bei Ausstellungen, zu Silvester, im Fasching und während der Fremdenverkehrssaison oder auch aus berücksichtungswürdigen Gründen in Einzelfällen bewilligt werden.
-(3) Der Buschenschank darf ohne Unterbrechung höchstens durch drei Monate ausgeübt werden.
-(4) Bei Wiederholung des Ausschankes innerhalb der gleichen Ortsgemeinde muß zwischen der Beendigung und dem Wiederbeginn des Ausschankes ein Zeitraum von mindestens vier Wochen liegen.
+(3) Der Buschenschank darf ohne Unterbrechung höchstens durch sechs Monate ausgeübt werden. Die gesamte Ausschankzeit pro Kalenderjahr darf jedoch neun Monate nicht überschreiten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40007501","since":"2007-01-20","amended_by":"LGBl. Nr. 2/2007"} -->
+<!-- {"label":"§ 7","id":"LBG40020594","since":"2019-02-01","amended_by":"LGBl. Nr. 6/2019"} -->
 
 **§ 7**
 **Nebenbefugnisse**
 (1) Bei der Ausübung des Buschenschankes ist außer den im § 2 angeführten Getränken auch der Ausschank von Mineralwasser, Sodawasser, kohlesäurehältigen Erfrischungsgetränken (alkoholfrei) und Milch gestattet.
-(2) Im Rahmen des Buschenschankes ist auch die Verabreichung von Schinken und geräuchertem Fleisch, allen heimischen Wurst- und Käsesorten, Speck, kaltem Fleisch und Geflügel, Salaten, Essiggemüse, hartgekochten Eiern, Brotaufstrichen aller Art, Grammeln, Salzmandeln, Erdnüssen, Weinbeissern, Kartoffelrohscheiben und Salzgebäck, Brot und Gebäck, sowie heimischem Obst und Gemüse in rohem Zustand gestattet.
+(2) Im Rahmen des Buschenschankes ist auch die Verabreichung von Schinken und geräuchertem Fleisch, allen heimischen Wurst- und Käsesorten, Speck, kaltem Fleisch und Geflügel, Salaten, Essiggemüse, hartgekochten Eiern, Brotaufstrichen aller Art, Grammeln, Salzmandeln, Erdnüssen, Weinbeissern, Kartoffelrohscheiben und Salzgebäck, Brot und Gebäck, sowie heimischem Obst und Gemüse in rohem Zustand gestattet. Zusätzlich dürfen selbst zubereitete kalte Speisen aus landwirtschaftlichen Produkten und nach bäuerlichen Rezepten selbst hergestellte Süßspeisen verabreicht werden, sofern diese dem Herkommen in Buschenschenken im Burgenland entsprechen. Das Speisenangebot darf jedoch keinem gewerblichen Betrieb, insbesondere keinem gastgewerblichen, entsprechen oder einen solchen annehmen lassen.
 (3) Die Verabreichung von warmen Speisen ist nicht gestattet.
 (4) Es ist dem Buschenschenker verboten, bei Ausübung des Buschenschankes Tanzunterhaltungen sowie Spiele, mit Ausnahme von erlaubten Kartenspielen, zu veranstalten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40007502","since":"2007-01-20","amended_by":"LGBl. Nr. 2/2007"} -->
+<!-- {"label":"§ 8","id":"LBG40020595","since":"2019-02-01","amended_by":"LGBl. Nr. 6/2019"} -->
 
 **§ 8**
 **Meldeverfahren**
 (1) Der Buschenschenker hat die Ausübung des Buschenschankes spätestens 2 Wochen vor Beginn des Ausschankes bei der Gemeinde des Ausschankortes anzumelden.
 (2) Die Anmeldung hat zu enthalten:
 Name und Wohnort des Buschenschenkers, Betriebsstandort (Erzeugungsstätte), die genaue Bezeichnung der Ausschankräumlichkeiten oder allfälliger sonstiger Betriebsflächen, Menge und Gattung der zum Ausschank bestimmten Getränke und die kalendermäßige Bezeichnung der Ausschankzeit.
+(3) Die einmalige Anmeldung aller Ausschankzeiten innerhalb eines Kalenderjahres im Vorhinein ist zulässig. Nachträgliche Änderungen der gemeldeten Ausschankzeiten sind der Gemeinde spätestens fünf Werktage vor Beginn des Ausschankes am geänderten Termin anzuzeigen. Außerhalb der gemeldeten Ausschankzeiten ist die Ausübung des Buschenschankes nicht zulässig.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG12002295","since":"1979-09-27"} -->
@@ -103,9 +103,10 @@ Name und Wohnort des Buschenschenkers, Betriebsstandort (Erzeugungsstätte), die
 (2) Im Falle einer Bestrafung nach Abs. 1 oder einer solchen wegen unbefugter Ausübung des Gastgewerbes nach den Vorschriften der Gewerbeordnung hat die Bezirksverwaltungsbehörde dem Buschenschenker die Ausübung des Buschenschankes dann zu untersagen, wenn nach den Umständen des Einzelfalles eine Wiederholungsgefahr zu erkennen ist, so insbesondere bei wiederholter einschlägiger Bestrafung. Die Untersagung kann auf die Dauer des jeweilig laufenden Buschenschankes oder auch auf einen nach Monaten oder Jahren kalendermäßig zu bemessenden Zeitraum ausgesprochen werden, jedoch darf der Untersagungszeitraum zwei Jahre nicht übersteigen. Von der Untersagung ist die Gemeinde zu verständigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40018230","since":"2016-10-06","amended_by":"LGBl. Nr. 68/2016"} -->
+<!-- {"label":"§ 11","id":"LBG40020596","since":"2019-02-01","amended_by":"LGBl. Nr. 6/2019"} -->
 
 **§ 11**
 **Schlußbestimmung**
 (1) Mit Inkrafttreten dieses Gesetzes tritt das Buschenschankgesetz, LGBl. Nr. 8/1957, außer Kraft.
 (2) § 2 Abs. 1 Z 2 und § 3 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 68/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) §§ 1, 3 Abs. 2, § 6 Abs. 1 und 3, § 7 Abs. 2 und § 8 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 6/2019 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten § 3 Abs. 4 und § 6 Abs. 4 außer Kraft.
