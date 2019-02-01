@@ -833,16 +833,22 @@ Andernfalls ist die aus dem Umwandlungsantrag hervorgegangene Anmeldung mit Besc
 § 69e. Für die Erteilung der Vollstreckungsklausel gemäß Art. 110 der Verordnung (EU) 2017/1001 ist das Patentamt zuständig.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40152746","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 70","id":"NOR40194840","since":"2019-02-01","amended_by":"BGBl. I Nr. 124/2017"} -->
 
 **IX. Abschnitt**
-**Marken nach dem Protokoll zum Madrider Markenabkommen**
+**Marken nach dem Madrider Markenabkommen und dem Protokoll zu diesem Abkommen**
 § 70. (1) Ein Antrag auf Umwandlung einer internationalen Registrierung ist als solcher zu bezeichnen und hat die Nummer der internationalen Registrierung zu enthalten. Darüber hinaus sind innerhalb einer über Antrag verlängerbaren Frist von zwei Monaten
 - 1. eine Bescheinigung des Internationalen Büros der Weltorganisation für geistiges Eigentum im Original oder in beglaubigter Kopie, aus der sich die Marke und die Waren oder Dienstleistungen ergeben, auf die sich der Schutz der internationalen Registrierung bis zum Zeitpunkt der Löschung im internationalen Register auf das Gebiet der Republik Österreich erstreckt hatte, und
 - 2. eine deutschsprachige Übersetzung aller Unterlagen, sofern sie nicht in deutscher Sprache abgefaßt sind,
 vorzulegen. Entspricht der Antrag nicht den genannten Voraussetzungen, ist er mit Beschluß zurückzuweisen.
 (2) Der Antrag ist wie eine nationale Markenanmeldung zu behandeln und mit Ausnahme des im Abs. 3 geregelten Falles auf Gesetzmäßigkeit (§ 20) zu prüfen.
 (3) Betrifft der Antrag eine internationale Registrierung, bei der zum Zeitpunkt der Löschung bereits eine Erklärung über die Schutzgewährung nach Regel 18ter Abs. 1 oder 2 der Gemeinsamen Ausführungsordnung zum Madrider Abkommen über die internationale Registrierung von Marken und zum Protokoll zu diesem Abkommen, BGBl. III Nr. 109/1997, übermittelt wurde oder die Frist zur Schutzverweigerung gemäß Artikel 5 Abs. 2 des Protokolls bereits ungenützt verstrichen ist, so ist die Marke nicht auf Gesetzmäßigkeit (§ 20) zu prüfen und besteht nach erfolgter Registrierung keine Möglichkeit des Widerspruchs (§ 29a).
+
+## § 70a
+<!-- {"label":"§ 70a","id":"NOR40194841","since":"2019-02-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+
+§ 70a. (1) Ein Antrag nach Regel 27bis der Gemeinsamen Ausführungsordnung zum Madrider Abkommen über die internationale Registrierung von Marken und zum Protokoll zu diesem Abkommen, BGBl. III Nr. 21/2017 auf Weiterleitung eines Gesuchs auf Teilung einer internationalen Registrierung mit Schutz in Österreich ist als solcher zu bezeichnen und hat die Nummer der internationalen Registrierung sowie eine nach den Klassen der betreffenden internationalen Registrierung geordnete Zusammenstellung der abzutrennenden Waren oder Dienstleistungen zu enthalten. Im Übrigen ist, vorbehaltlich des Abs. 2, § 23a sinngemäß anzuwenden.
+(2) Vor Ablauf der Widerspruchsfrist (§ 29a Abs. 2) ist ein Antrag auf Weiterleitung eines Gesuchs auf Teilung einer internationalen Registrierung nicht zulässig. Entspricht der Antrag nicht den genannten Voraussetzungen, ist er mit Beschluss zurückzuweisen.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40024995","since":"2002-01-01","amended_by":"BGBl. I Nr. 143/2001"} -->
