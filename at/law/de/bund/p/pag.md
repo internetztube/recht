@@ -298,7 +298,7 @@ der zu zahlenden Anmeldegebühr;
 <!-- {"label":"§ 25","id":"NOR40209612","since":"2019-02-01","amended_by":"BGBl. I Nr. 89/2018"} -->
 
 **10. Abschnitt**
-**Internationale Markenanmeldungen**
+**Internationale Marken**
 **Inlandsgebühr**
 § 25. (1) Für den Antrag auf internationale Registrierung einer Marke nach dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken ist neben der an das Internationale Büro zu zahlenden Gebühr eine Inlandsgebühr von 141 Euro zu zahlen.
 (2) Wird der Antrag gemäß Abs. 1 elektronisch unter Verwendung des „Madrid eFiling“-Systems des Internationalen Büros eingereicht, ist als Teil der an das Internationale Büro zu zahlenden Gebühr eine Inlandsgebühr von 141 Schweizer Franken zu entrichten.
