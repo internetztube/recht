@@ -13,22 +13,22 @@ language_status: "official"
 # Schleusenaufsichtsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40072035","since":"2005-12-16"} -->
+<!-- {"label":"§ 1","id":"NOR40212973","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
 
 **Geltungsbereich**
-§ 1. Diese Verordnung gilt für die Schleusenaufsichten bei den Schleusen der Staustufen der Wasserstraße Donau gemäß § 11.02 Z 3 der Wasserstraßen-Verkehrsordnung, BGBl. II Nr. 248/2005.
+§ 1. Diese Verordnung gilt für die Schleusenaufsichten bei den Schleusen der Staustufen der Wasserstraße Donau gemäß § 11.02 Z 3 der Wasserstraßen-Verkehrsordnung, BGBl. II Nr. 31/2019.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40072036","since":"2005-12-16"} -->
+<!-- {"label":"§ 2","id":"NOR40212974","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
 
 **Schifffahrtspolizeiliche Aufgaben im Rahmen der Schleusenaufsicht**
 **Überwachung und Einleitung von Verwaltungsstrafverfahren**
 § 2. (1) Die Schleusenaufsichten sind verpflichtet, bei Verdacht einer Verwaltungsübertretung auf Grund von offensichtlichen technischen Mängeln an Fahrzeugen die zuständige Schifffahrtsaufsicht zu verständigen.
 (2) Die Schleusenaufsichten sind verpflichtet, bei Beschädigungen der Schleusenanlage die zuständige Schifffahrtsaufsicht und den Verfügungsberechtigten der Anlage zu verständigen.
-(3) Die Schleusenaufsichten sind ermächtigt, bei Vorliegen eines dringenden Verdachts einer Verwaltungsübertretung auf Grund eigener dienstlicher Wahrnehmung sowie auf Weisung der Schifffahrtsaufsicht die Vorlage von Schiffsurkunden gemäß § 1.10 der Wasserstraßen-Verkehrsordnung sowie von Befähigungsausweisen gemäß 7. Teil des Schifffahrtsgesetzes und Schifferdienstbüchern gemäß § 6 der Schiffsbesatzungsverordnung, BGBl. II Nr. 518/2004, zu verlangen und Kopien an die zuständige Schifffahrtsaufsicht weiterzuleiten.
+(3) Die Schleusenaufsichten sind ermächtigt, bei Vorliegen eines dringenden Verdachts einer Verwaltungsübertretung auf Grund eigener dienstlicher Wahrnehmung sowie auf Weisung der Schifffahrtsaufsicht die Vorlage von Schiffsurkunden gemäß § 1.10 der Wasserstraßen-Verkehrsordnung sowie von Befähigungsausweisen gemäß 7. Teil des Schifffahrtsgesetzes und Schifferdienstbüchern gemäß § 6 der Schiffsbesatzungsverordnung, BGBl. II Nr. 518/2004, zuletzt geändert durch BGBl. II Nr. 32/2019,, zu verlangen und Kopien an die zuständige Schifffahrtsaufsicht weiterzuleiten.
 (4) Die Schleusenaufsichten sind ermächtigt, bei Vorliegen eines dringenden Verdachts einer Verwaltungsübertretung auf Grund eigener dienstlicher Wahrnehmung sowie auf Weisung der Schifffahrtsaufsicht die für die Einleitung eines Verwaltungsstrafverfahrens erforderlichen Daten von Schiffsführern und Besatzungsmitgliedern aufzunehmen und die Einhaltung der Vorschriften betreffend die Mindestbesatzung einschließlich der Ruhezeiten zu kontrollieren.
 (5) Die Schleusenaufsichten sind verpflichtet, auf Weisung der Schifffahrtsaufsicht die Erfüllung von schifffahrtspolizeilichen Anordnungen zu überprüfen.
-(6) Die Schleusenaufsichten sind mit der Kontrolle von Schifferdienstbüchern und der Eintragung von Kontrollvermerken gemäß § 6 Abs. 2 der Schiffsbesatzungsverordnung, BGBl. II Nr. 518/2004, beauftragt.
+(6) Die Schleusenaufsichten sind mit der Kontrolle von Schifferdienstbüchern und der Eintragung von Kontrollvermerken gemäß § 6 Abs. 2 der Schiffsbesatzungsverordnung,, beauftragt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40072037","since":"2005-12-16"} -->
@@ -39,11 +39,11 @@ language_status: "official"
 (3) Die Schleusenaufsichten sind verpflichtet, auf Weisung der Schifffahrtsaufsicht schifffahrtspolizeiliche Anordnungen an die Schiffsführer schriftlich, mündlich, fernmündlich, über UKW-Schiffsfunk oder über Binnenschifffahrts-Informationsdienste weiterzuleiten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40072038","since":"2005-12-16"} -->
+<!-- {"label":"§ 4","id":"NOR40212975","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
 
 **Regelung der Schifffahrt**
 § 4. (1) Die Schleusenaufsichten sind berechtigt, zur Regelung der Schifffahrt im Schleusenbereich Schifffahrtszeichen anzubringen und zu entfernen und Signalanlagen zu betreiben.
-(2) Die Aufgaben der Schleusenaufsichten umfassen insbesondere die schifffahrtspolizeiliche Verkehrsregelung gemäß §§ 6.28 bis 6.29 sowie 16.02 bis 16.04 der Wasserstraßen-Verkehrsordnung unter Berücksichtigung der mit dem Verfügungsberechtigten der Schleusenanlage abgestimmten Betriebsvorschrift. Die Verheftung bzw. Kontrolle der Verheftung von schwimmenden Anlagen, die im Bereich der Wartelände für Kleinfahrzeuge erforderlich sind, erfolgt durch die Schleusenaufsicht.
+(2) Die Aufgaben der Schleusenaufsichten umfassen insbesondere die schifffahrtspolizeiliche Verkehrsregelung gemäß §§ 6.28 bis 6.29 der Wasserstraßen-Verkehrsordnung unter Berücksichtigung der mit dem Verfügungsberechtigten der Schleusenanlage abgestimmten Betriebsvorschrift. Die Verheftung bzw. Kontrolle der Verheftung von schwimmenden Anlagen, die im Bereich der Wartelände für Kleinfahrzeuge erforderlich sind, erfolgt durch die Schleusenaufsicht.
 (3) Die Schleusenaufsichten sind verpflichtet, auf Grund eigener dienstlicher Wahrnehmung sowie auf Weisung der Schifffahrtsaufsicht Informationen über Schifffahrtshindernisse an die Schiffsführer schriftlich, mündlich, fernmündlich, über UKW-Schiffsfunk oder über Binnenschifffahrts-Informationsdienste weiterzuleiten.
 (4) Die Schleusenaufsichten sind verpflichtet, eingehende Meldungen über Hochwasserereignisse sowie Eis-, Wind- und Wetterwarnungen unverzüglich telefonisch und bei Bedarf schriftlich an die zuständige Schifffahrtsaufsicht weiterzuleiten. Die Verhängung und die Aufhebung von Schleusensperren auf Grund von Hochwasserereignissen, Eis-, Wind- oder anderer Wetterbedingungen hat im Einvernehmen mit der Schifffahrtsaufsicht zu erfolgen. Das Bundesministerium für Verkehr, Innovation und Technologie als Oberste Schifffahrtsbehörde, alle Schifffahrtsaufsichten und alle Schleusenaufsichten sind umgehend zu informieren.
 (5) Die Schleusenaufsichten sind verpflichtet, bei Hochwasserereignissen und Eisbildung den Fahrzeugen im Schleusenbereich in Absprache mit der Schifffahrtsaufsicht geeignete Liegeplätze zuzuweisen.
@@ -122,10 +122,10 @@ language_status: "official"
   - b) Maßnahmen zum Schutz der Fahrgäste im Allgemeinen sowie insbesondere bei Evakuierung, Havarie, Kollision, Auflaufen, Brand, Explosion und anderen Panik auslösenden Situationen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40072043","since":"2005-12-16"} -->
+<!-- {"label":"§ 9","id":"NOR40212976","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
 
 **Bestellung und Abberufung**
-§ 9. (1) Bedienstete der Schleusenaufsicht sind auf Antrag der via donau – Österreichische Wasserstraßen-Gesellschaft m. b. H. bei Vorliegen der Voraussetzungen gemäß § 38 Abs. 8 des Schifffahrtsgesetzes, des § 7 sowie eines Zeugnisses für den Schiffsfunkdienst vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid zu bestellen, auf ihre Dienstpflichten zu vereidigen und mit dem Dienstausweis gemäß Anhang 6 der Wasserstraßen-Verkehrsordnung sowie dem Dienstabzeichen gemäß Anhang 7 leg. cit. zu versehen. Die Bestellung kann für eine oder mehrere Schleusenanlagen erfolgen. Die Bestellung ist – soweit noch keine Betrauungsprüfung abgelegt wurde – auf zwei Jahre ab erfolgreicher Ablegung der ersten Schleusenbefragung zu befristen.
+§ 9. (1) Bedienstete der Schleusenaufsicht sind auf Antrag der via donau – Österreichische Wasserstraßen-Gesellschaft m. b. H. bei Vorliegen der Voraussetzungen gemäß § 38 Abs. 8 des Schifffahrtsgesetzes, des § 7 sowie eines Zeugnisses für den Schiffsfunkdienst vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid zu bestellen, auf ihre Dienstpflichten zu vereidigen und mit dem Dienstausweis gemäß Anhang 8 der Wasserstraßen-Verkehrsordnung sowie dem Dienstabzeichen gemäß Anhang 9 leg. cit. zu versehen. Die Bestellung kann für eine oder mehrere Schleusenanlagen erfolgen. Die Bestellung ist – soweit noch keine Betrauungsprüfung abgelegt wurde – auf zwei Jahre ab erfolgreicher Ablegung der ersten Schleusenbefragung zu befristen.
 (2) Die Bestellung ist zu widerrufen, wenn Umstände eintreten, die der Ausübung des Dienstes abträglich sind. Dies ist insbesondere der Fall, wenn das Dienstverhältnis aufgelöst wird oder Bestellungserfordernisse nicht mehr erfüllt werden. Dienstausweis und Dienstabzeichen sind im Falle eines Widerrufs sowie im Falle des Erlöschens der Bestellung zurückzustellen; der Bedienstete darf daher nicht weiter in der Schleusenaufsicht eingesetzt werden.
 
 ## § 10
