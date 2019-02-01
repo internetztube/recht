@@ -40,13 +40,13 @@ soweit nicht das Bundesgesetz über die justizielle Zusammenarbeit in Strafsache
 - 5. „Vollstreckungsstaat“ den Mitgliedstaat, der die Europäische Ermittlungsanordnung vollstrecken soll.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40206118","since":"2018-08-15"} -->
+<!-- {"label":"§ 3","id":"NOR40211960","since":"2019-02-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 **2. Abschnitt**
 **Erwirkung der Vollstreckung einer Europäischen Ermittlungsanordnung in einem anderen Mitgliedstaat (§ 1 Abs. 1 Z 1)**
 **Vorverfahren**
 § 3. (1) Für ausgehende Europäische Ermittlungsanordnungen ist das Formblatt gemäß Anlage 1 zu verwenden; die Europäische Ermittlungsanordnung ist von der Verwaltungsstrafbehörde oder dem Verwaltungsgericht, die bzw. das die Erhebung von Beweismitteln anordnet, zur Bestätigung der Richtigkeit ihres Inhalts zu unterzeichnen. Sofern der andere Mitgliedstaat nicht die Erklärung abgegeben hat, das Formblatt auch in deutscher Sprache zu akzeptieren, ist das Formblatt in die Amtssprache oder eine der Amtssprachen des Mitgliedstaates oder, wenn der Mitgliedstaat die Erklärung abgegeben hat, eine Übersetzung in eine oder mehrere Amtssprachen der Europäischen Union zu akzeptieren, in eine dieser Amtssprachen zu übersetzen.
-(2) (Verfassungsbestimmung) Im Verfahren betreffend die Erwirkung der Vollstreckung einer Europäischen Ermittlungsanordnung in einem anderen Mitgliedstaat in Verwaltungsstrafsachen können Zuständigkeiten der Verwaltungsgerichte vorgesehen werden. Art. 131 Abs. 1 bis 5 B-VG ist sinngemäß anzuwenden.
+(Anm.: Abs. 2 (Verfassungsbestimmung) aufgehoben durch Art. 8 Z 3, BGBl. I Nr. 14/2019)
 (3) Soweit nicht das Bundesverwaltungsgericht sachlich zuständig ist, sind die Landesverwaltungsgerichte sachlich zuständig. Örtlich zuständig ist jenes Landesverwaltungsgericht, in dessen Sprengel die Verwaltungsstrafbehörde ihren Sitz hat.
 (4) Die Europäische Ermittlungsanordnung ist, wenn die Erhebung von Beweismitteln nicht von einem Verwaltungsgericht angeordnet worden ist, vor der Übermittlung an die zuständige Behörde des Vollstreckungsstaates dem Verwaltungsgericht zur Bestätigung (Abschnitt L des Formblattes gemäß Anlage 1) vorzulegen.
 (5) Die Bestätigung nach Abs. 4 erfolgt, nachdem das Verwaltungsgericht festgestellt hat, dass die Voraussetzungen für die Erlassung einer Europäischen Ermittlungsanordnung vorliegen, insbesondere darüber, dass
@@ -212,11 +212,11 @@ Können besondere Formvorschriften oder Verfahrensvorschriften gemäß Z 1 nicht
 § 20. Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40206136","since":"2018-08-15"} -->
+<!-- {"label":"§ 21","id":"NOR40211961","since":"2019-02-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 **Vollziehung**
-§ 21. (1) Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme des § 3 Abs. 2 ist die Bundesregierung betraut.
-(2) (Verfassungsbestimmung) Mit der Vollziehung des § 3 Abs. 2 ist die Bundesregierung betraut.
+§ 21. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
+(Anm.: Abs. 2 (Verfassungsbestimmung) aufgehoben durch Art. 8 Z 5, BGBl. I Nr. 14/2019)
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40211962","since":"2019-01-16","amended_by":"BGBl. I Nr. 14/2019"} -->
