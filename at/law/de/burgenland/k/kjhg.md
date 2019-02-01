@@ -82,32 +82,32 @@ Im Sinne dieses Gesetzes bedeuten die Begriffe:
 (4) Bei Wechsel des Hauptwohnsitzes, gewöhnlichen Aufenthalts oder Aufenthalts in ein anderes Bundesland geht die Zuständigkeit auf den Träger der Kinder- und Jugendhilfe des neuen Hauptwohnsitzes, gewöhnlichen Aufenthalts oder Aufenthalts über. Ein Zuständigkeitswechsel tritt nicht ein, wenn sich Kinder und Jugendliche im Rahmen einer Erziehungshilfe in einem anderen Bundesland oder im Ausland aufhalten und wichtige Gründe nicht dafür sprechen. Der Kinder- und Jugendhilfeträger, der Kenntnis von Umständen erhält, die den Wechsel der Zuständigkeit zur Folge haben, hat den anderen Kinder- und Jugendhilfeträger unverzüglich davon zu verständigen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40014884","since":"2013-12-01"} -->
+<!-- {"label":"§ 6","id":"LBG40020571","since":"2019-02-01","amended_by":"LGBl. Nr. 4/2019"} -->
 
 **§ 6**
 **Träger der Kinder- und Jugendhilfe**
 (1) Träger der Kinder- und Jugendhilfe ist das Land Burgenland.
 (2) Die Durchführung der sich aus diesem Gesetz sowie aus anderen landes- und bundesrechtlichen Regelungen ergebenden Aufgaben obliegt der Landesregierung sowie den Bezirksverwaltungsbehörden nach Maßgabe der näheren Regelungen dieses Landesgesetzes.
-(3) Der Landesregierung obliegt jedenfalls die Besorgung folgender Aufgaben:
+(3) Der Landesregierung obliegt die Besorgung folgender Aufgaben:
 - 1. die Vorsorge für die Bereitstellung von sozialen Diensten im Rahmen der Kinder- und Jugendhilfe;
 - 2. die fachliche Beaufsichtigung der Tätigkeiten der Bezirksverwaltungsbehörden im Rahmen der Kinder- und Jugendhilfe;
 - 3. die Organisation einer fachlichen Aus- und Weiterbildung sowie Supervision für das Fachpersonal;
 - 4. die Beratung und Information der Organe, die mit der Vollziehung dieses Gesetzes beauftragt sind;
-- 5. die Erteilung von Errichtungs- und Betriebsbewilligungen für stationäre und teilstationäre Einrichtungen sowie deren Beaufsichtigung und Abschlüsse von Leistungsverträgen mit diesen Einrichtungen;
+- 5. die Erteilung von Bewilligungen für stationäre und teilstationäre Einrichtungen sowie deren Beaufsichtigung und Abschlüsse von Leistungsverträgen mit diesen Einrichtungen;
 - 6. die Erlassung von Verordnungen;
 - 7. die Mitwirkung an grenzüberschreitenden Adoptionen durch Entgegennahme und Übermittlung von Urkunden und Berichten im internationalen Austausch mit den zuständigen Behörden im Ausland;
 - 8. die Organisation von Schulungen für Pflegepersonen sowie Adoptionswerberinnen und Adoptionswerber;
 - 9. die bescheidmäßige Feststellung der Eignung von Einrichtungen, die ambulante und mobile Leistungen im Rahmen der Kinder- und Jugendhilfe erbringen sowie Abschlüsse von Leistungsverträgen mit diesen Einrichtungen, sofern die Leistungen nicht nur in einem Bezirk oder Magistrat erbracht werden;
 - 10. Aufsicht über private Leistungserbringerinnen oder Leistungserbringer;
 - 11. Planungen im Rahmen der Vollziehung dieses Gesetzes;
-- 12. Besorgung jener Aufgaben, die in anderen Rechtsvorschriften dem Land als Träger der öffentlichen Jugendwohlfahrt oder als Träger der Kinder- und Jugendhilfe übertragen werden;
+- 12. (Anm.: entfallen mit LGBl. Nr. 4/2019)
 - 13. Öffentlichkeitsarbeit zu Zielen, Aufgaben und Arbeitsweisen der Kinder- und Jugendhilfe;
 - 14. die Anregung und Förderung von Forschung im Bereich der Kinder- und Jugendhilfe nach Maßgabe der budgetären Vorgaben.
-(4) Im Übrigen obliegt die Vollziehung dieses Gesetzes den Bezirksverwaltungsbehörden nach Maßgabe der näheren Regelungen dieses Landesgesetzes.
+(4) Die Besorgung jener Aufgaben, die in anderen Rechtsvorschriften dem Land als Träger der öffentlichen Jugendwohlfahrt oder als Träger der Kinder- und Jugendhilfe übertragen werden, sowie die Vollziehung aller übrigen in Abs. 3 nicht genannten Aufgaben dieses Gesetzes obliegen den Bezirksverwaltungsbehörden.
 (5) Mit der Besorgung der Aufgaben - die nicht dem Kinder- und Jugendhilfeträger vorbehalten sind - können auch private Leistungserbringerinnen oder Leistungserbringer beauftragt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40014885","since":"2013-12-01"} -->
+<!-- {"label":"§ 7","id":"LBG40020572","since":"2019-02-01","amended_by":"LGBl. Nr. 4/2019"} -->
 
 **§ 7**
 **Personal**
@@ -116,8 +116,7 @@ Im Sinne dieses Gesetzes bedeuten die Begriffe:
 (3) Die leitende Sachbearbeiterin oder der leitende Sachbearbeiter des mit den Aufgaben der Kinder- und Jugendhilfe betrauten Referates bei den Bezirksverwaltungsbehörden muss die Reifeprüfung an einer höheren allgemein bildenden oder die Reife- und Diplomprüfung an einer höheren berufsbildenden Schule erfolgreich abgelegt haben, fachlich entsprechend ausgebildet und persönlich geeignet sein. Sie oder er muss überdies im Bereich der Jugendwohlfahrt oder Kinder- und Jugendhilfe in einer Bezirksverwaltungsbehörde mindestens drei Jahre einschlägig tätig gewesen sein.
 (4) Mit Aufgaben der Sozialarbeit dürfen nur folgende Personen betraut werden:
 - 1. Absolventinnen und Absolventen einer in der Republik Österreich gültigen Ausbildung für Sozialarbeit;
-- 2. Absolventinnen und Absolventen einer anerkannten gleichwertigen Ausbildung, die in einem anderen Staat erworben wurde;
-- 3. Psychologinnen und Psychologen.
+- 2. Absolventinnen und Absolventen einer anerkannten gleichwertigen Ausbildung, die in einem anderen Staat erworben wurde.
 (5) Die Heranziehung sonstiger geeigneter Fachkräfte mit besonderen Kenntnissen, wie zB Absolventinnen und Absolventen von Ausbildungen auf dem Gebiet der Pädagogik, Familienpädagogik, Sozialpädagogik, Familienarbeit und Erziehungswissenschaften, ist möglich.
 (6) Die Landesregierung hat den Studentinnen und Studenten von Fachhochschulstudienlehrgängen für Soziale Arbeit Möglichkeiten der praktischen Ausbildung zu ermöglichen.
 (7) Die Landesregierung hat die Weiterbildung des Fachpersonals sicherzustellen. Dabei hat sie die Erfordernisse der praktischen Arbeit zu berücksichtigen und entsprechende Veranstaltungen anzubieten. Sie kann den betroffenen Personenkreis zur Teilnahme an Fortbildungsveranstaltungen verpflichten.
@@ -303,7 +302,7 @@ verfügt.
 (2) Bei Fragen mit länderübergreifender Bedeutung können mehrere Kinder- und Jugendhilfeträger zusammenwirken.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40014895","since":"2013-12-01"} -->
+<!-- {"label":"§ 17","id":"LBG40020573","since":"2019-02-01","amended_by":"LGBl. Nr. 4/2019"} -->
 
 **§ 17**
 **Statistik**
@@ -316,7 +315,7 @@ verfügt.
 - 6. Anzahl der jungen Erwachsenen, die Hilfen gemäß § 35 erhalten haben;
 - 7. Anzahl der Kinder und Jugendlichen, für die an einer inländischen Adoption mitgewirkt wurde;
 - 8. Anzahl der Kinder und Jugendlichen, für die an einer grenzüberschreitenden Adoption mitgewirkt wurde;
-- 9. Anzahl der Kinder und Jugendlichen, für die Rechtsvertretungen im Sinne der §§ 207 bis 209 und § 211 ABGB, § 9 UVG, § 16 AsylG 2005 und § 12 FPG erfolgt sind;
+- 9. Anzahl der Kinder und Jugendlichen, für die Rechtsvertretungen im Sinne der §§ 207 bis 209 und § 211 ABGB, § 9 UVG, § 10 BFA-Verfahrensgesetz (BFA-VG) und § 12 FPG erfolgt sind;
 - 10. Ausgaben und Einnahmen der öffentlichen Kinder- und Jugendhilfe.
 (2) Zahlen gemäß Abs. 1 Z 2, 3, 6, 7 und 8 sind nach Alter und Geschlecht aufzuschlüsseln.
 (3) Die Daten sind für das Berichtsjahr zusammenzufassen und in einem Kinder- und Jugendhilfebericht zu veröffentlichen.
@@ -340,49 +339,52 @@ verfügt.
 (3) Mobile, ambulante und teilstationäre Dienste können von (werdenden) Eltern, Familien, Kindern und Jugendlichen nach eigenem Ermessen in Anspruch genommen werden. Über die Inanspruchnahme stationärer Dienste entscheidet die Bezirksverwaltungsbehörde.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40014897","since":"2013-12-01"} -->
+<!-- {"label":"§ 19","id":"LBG40020574","since":"2019-02-01","amended_by":"LGBl. Nr. 4/2019"} -->
 
 **5. Abschnitt**
 **Sozialpädagogische Einrichtungen**
 **§ 19**
 **Stationäre und teilstationäre Einrichtungen**
 (1) Der Kinder- und Jugendhilfeträger hat vorzusorgen, dass zur Pflege und Erziehung von Kindern und Jugendlichen im Rahmen der vollen Erziehung (§ 32) stationäre Einrichtungen und im Rahmen der Unterstützung der Erziehung (§ 31) teilstationäre Einrichtungen zur Verfügung stehen. Dabei ist auf die unterschiedlichen Problemlagen und die altersgemäßen Bedürfnisse von Kindern und Jugendlichen Bedacht zu nehmen.
-(2) Für die Errichtung und den Betrieb einer stationären oder teilstationären Einrichtung zur Pflege und Betreuung von Kindern und Jugendlichen ist eine Bewilligung der Landesregierung erforderlich. Unter Errichtung ist sowohl der Neubau und Umbau eines Gebäudes für Zwecke der Kinder- und Jugendhilfe als auch die Verwendung eines bestehenden, bisher nicht als Einrichtung der Kinder- und Jugendhilfe verwendeten Gebäudes zu verstehen.
+(2) Die Bewilligung einer stationären oder teilstationären Einrichtung zur Pflege und Betreuung von Kindern und Jugendlichen ist erforderlich und von der Landesregierung auf Antrag zu erteilen, wenn die Eignung der Einrichtung (§ 20 Abs. 8) gegeben ist.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40014898","since":"2013-12-01"} -->
+<!-- {"label":"§ 20","id":"LBG40020575","since":"2019-02-01","amended_by":"LGBl. Nr. 4/2019"} -->
 
 **§ 20**
 **Voraussetzungen und Verfahren**
-(1) Die Errichtungs- und Betriebsbewilligung einer stationären oder teilstationären Einrichtung ist zu beantragen. Mit dem Antrag sind folgende Nachweise zu erbringen:
+(1) Die Feststellung der Eignung ist zu beantragen. Dem Antrag sind folgende Nachweise anzuschließen:
 - 1. der Bedarf im Hinblick auf den Einrichtungszweck in der in Aussicht genommenen Region;
 - 2. das Eigentumsrecht oder sonstige Recht zur Benützung der für die Einrichtung in Betracht kommenden Gebäude und Anlagen;
-- 3. bei bereits bestehenden Gebäuden die baubehördliche Bewilligung;
-- 4. die zivilrechtlichen und finanziellen Grundlagen, die die Errichtung und den Betrieb einer derartigen Einrichtung zulassen;
+- 3. eine auf den geplanten Verwendungszweck abstellende baubehördliche Bewilligung;
+- 4. ein Konzept zur Finanzierung des laufenden Betriebes der Einrichtung;
 - 5. eine Strafregisterbescheinigung der Bewilligungswerberin oder des Bewilligungswerbers;
 - 6. ein fachlich fundiertes Konzept;
 - 7. die Anzahl der Kinder und Jugendlichen, die gepflegt und betreut werden sollen;
 - 8. ein planlich und beschreibungsmäßig dargestelltes Raum- und Funktionsprogramm;
 - 9. die personellen Voraussetzungen hinsichtlich Anzahl, Qualifikation und Funktion.
+(1a) Voraussetzung für die Feststellung der Eignung ist insbesondere die Erfüllung der fachlichen Anforderungen der gemäß § 20 Abs. 8 erlassenen Verordnung.
 (2) Der Bedarf gemäß Abs. 1 Z 1 ist als gegeben anzusehen, wenn unter Bedachtnahme auf die regionalen Bedürfnisse eine Nachfrage nach einer sozialpädagogischen Einrichtung besteht und die Nachfrage nicht durch bereits bestehende Einrichtungen befriedigt werden kann.
-(3) Die Mindestanzahl von Kindern und Jugendlichen, die in einer stationären oder teilstationären Einrichtung betreut werden können, hat fünf zu betragen.
+(3) Die Mindestanzahl von Kindern und Jugendlichen, die in einer stationären oder teilstationären Einrichtung betreut werden können, hat vier zu betragen.
 (4) Der Antrag gemäß Abs. 1 ist ohne mündliche Verhandlung zurückzuweisen, wenn trotz Erteilung eines Verbesserungsauftrages nicht die im Abs. 1 genannten Nachweise erbracht werden. Ist auf Grund dieser vorgelegten Nachweise ersichtlich, dass es für die Erteilung der Bewilligung an den Voraussetzungen mangelt, ist der Antrag abzuweisen.
-(5) In allen anderen Fällen hat der Erteilung der Errichtungs- und Betriebsbewilligung eine mündliche Verhandlung vorauszugehen. Zur mündlichen Verhandlung ist neben den erforderlichen Sachverständigen auch die Standortgemeinde zu laden.
-(6) Änderungen einer bereits erteilten Errichtungs- und Betriebsbewilligung sind der Landesregierung unter Anschluss der damit in Zusammenhang stehenden Unterlagen anzuzeigen. Anzuzeigende Änderungen sind jedenfalls:
+(5) In allen anderen Fällen hat der Erteilung der Bewilligung eine mündliche Verhandlung vorauszugehen. Zur mündlichen Verhandlung ist neben den erforderlichen Sachverständigen auch die Standortgemeinde zu laden.
+(6) Änderungen einer bereits erteilten Bewilligung sind der Landesregierung unter Anschluss der damit in Zusammenhang stehenden Unterlagen anzuzeigen. Anzuzeigende Änderungen sind jedenfalls:
 - 1. Wechsel der Leistungserbringerin oder des Leistungserbringers;
 - 2. Personelle Wechsel in der Einrichtung;
-- 3. Ersatz der von der Errichtungs- und Betriebsbewilligung umfassten infrastrukturellen technischen Ausrüstung.
+- 3. Ersatz der von der Bewilligung umfassten infrastrukturellen technischen Ausrüstung;
+- 4. Eine Einstellung des Betriebes durch die Betreiberin oder den Betreiber. Mit dieser Anzeige erlischt die Bewilligung.
 Liegen hinsichtlich Z 1 und 2 die persönlichen Voraussetzungen nicht vor, so hat die Behörde innerhalb von sechs Wochen den Wechsel zu untersagen.
-(7) Sofern Interessen der Kinder- und Jugendhilfe verletzt werden könnten, ist ein Bewilligungsverfahren durchzuführen. Änderungen gemäß Abs. 6 Z 1 bis 3 bleiben davon unberührt.
+(7) Werden bei beantragten Änderungen einer bereits erteilten Bewilligung die Interessen der Kinder- und Jugendhilfe verletzt, ist ein Bewilligungsverfahren durchzuführen. Änderungen gemäß Abs. 6 Z 1 bis 3 bleiben davon unberührt.
 (8) Die Landesregierung hat durch Verordnung die Mindestanforderungen hinsichtlich räumlicher, personeller, ausstattungsmäßiger, therapeutischer und organisatorischer Voraussetzungen festzulegen.
+(9) Die Aufnahme von Kindern und Jugendlichen aus anderen Bundesländern oder aus dem Ausland bedarf der vorherigen schriftlichen Zustimmung der Landesregierung, wenn die Anzahl der Kinder und Jugendlichen aus anderen Bundesländern oder aus dem Ausland in den im Burgenland gelegenen stationären Einrichtungen der jeweiligen Betreiberin oder des jeweiligen Betreibers zum Zeitpunkt der Aufnahme 15% der Gesamtzahl aller betreuten Kinder und Jugendlichen übersteigt. Die Zustimmung setzt ein begründetes Ersuchen des jeweiligen Kinder- und Jugendhilfeträgers des anderen Bundeslandes oder des ausländischen Staates voraus und ist zu erteilen, wenn die Kinder und Jugendlichen zu Personen mit einem Hauptwohnsitz in räumlicher Nähe zur Einrichtung eine Beziehung haben, die für die Entwicklung und Betreuung der Kinder und Jugendlichen wichtig ist. Darüber hinaus kann bei Vorliegen sonstiger wichtiger Gründe die Zustimmung im Einzelfall über begründeten Antrag des jeweiligen Kinder- und Jugendhilfeträgers des anderen Bundeslandes oder des anderen ausländischen Staates erteilt werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40014899","since":"2013-12-01"} -->
+<!-- {"label":"§ 21","id":"LBG40020576","since":"2019-02-01","amended_by":"LGBl. Nr. 4/2019"} -->
 
 **§ 21**
-**Errichtungs- und Betriebsbewilligung**
-(1) Die Errichtungs- und Betriebsbewilligung ist bescheidmäßig zu erteilen und es sind im Hinblick auf den Zweck der Einrichtung die nach dem jeweiligen Stand der Wissenschaft und Technik entsprechenden Auflagen vorzuschreiben. Die Bewilligung kann auch befristet und an Bedingungen geknüpft erteilt werden. Dies gilt auch für Änderungen bereits erteilter Errichtungs- und Betriebsbewilligungen.
-(2) Die Fertigstellung der Einrichtung ist durch die Leistungserbringerin oder den Leistungserbringer der Behörde schriftlich unter Anschluss einer Bestätigung über die Erfüllung der einzelnen im Errichtungs- und Betriebsbewilligungsbescheid vorgeschriebenen Bedingungen und Auflagen anzuzeigen. Die Verantwortung für die Richtigkeit der Bestätigungen trägt die Bewilligungsinhaberin oder der Bewilligungsinhaber.
+**Feststellung der Eignung**
+(1) Die Eignung der Einrichtung ist mit Bescheid festzustellen und es sind im Hinblick auf den Zweck der Einrichtung die notwendigen fachlichen Auflagen vorzuschreiben. Die Bewilligung kann auch befristet und an Bedingungen geknüpft erteilt werden. Dies gilt auch für Änderungen bereits erteilter Errichtungs- und Betriebsbewilligungen.
+(2) Die Fertigstellung der Einrichtung ist durch die Leistungserbringerin oder den Leistungserbringer der Behörde schriftlich unter Anschluss einer Bestätigung über die Erfüllung der einzelnen im Bewilligungsbescheid vorgeschriebenen Bedingungen und Auflagen anzuzeigen. Die Verantwortung für die Richtigkeit der Bestätigungen trägt die Ausstellerin oder der Aussteller.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG40014900","since":"2013-12-01"} -->
@@ -673,7 +675,7 @@ Alle Eingaben, Amtshandlungen und schriftlichen Ausfertigungen in den Angelegenh
 (2) Verweise in diesem Gesetz auf landesrechtliche Regelungen sind - sofern keine besonderen Anordnungen getroffen wurden - als Verweise auf die jeweils geltende Fassung zu verstehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40017834","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+<!-- {"label":"§ 47","id":"LBG40020578","since":"2019-02-01","amended_by":"LGBl. Nr. 4/2019"} -->
 
 **§ 47**
 **Umsetzungshinweise**
@@ -686,29 +688,33 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft um
 - 6. Richtlinie 2011/36/EU zur Verhütung und Bekämpfung des Menschenhandels und zum Schutz seiner Opfer sowie zur Ersetzung des Rahmenbeschlusses 2002/629/JI, ABl. Nr. L 101 vom 15.04.2011 S. 1;
 - 7. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung des Anwendungsbereichs auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1;
 - 8. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1;
-- 9. Richtlinie 2013/55/EU.
+- 9. Richtlinie 2013/55/EU zur Änderung der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen und der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems („IMI-Verordnung“)“, ABl. Nr. L 354 vom 28.12.2013 S. 132;
+- 10. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 018 vom 21.01.2012 S. 7 (2011/93);
+- 11. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9, in der Fassung der Berichtigung, ABl. Nr. L 167 vom 30.06.2017 S. 58 (2011/95/EU).
 
 ## § 48
-<!-- {"label":"§ 48","id":"LBG40014926","since":"2013-12-01"} -->
+<!-- {"label":"§ 48","id":"LBG40020579","since":"2019-02-01","amended_by":"LGBl. Nr. 4/2019"} -->
 
 **§ 48**
 **Übergangsbestimmungen**
 (1) Hilfen zur Erziehung nach dem Burgenländischen Jugendwohlfahrtsgesetz, LGBl. Nr. 32/1992, in der Fassung des Gesetzes LGBl. Nr. 75/2009, sind als Erziehungshilfen nach diesem Gesetz weiterzuführen.
 (2) Bewilligungen nach § 17 Abs. 1, § 22a Abs. 2 und § 23 Abs. 1 Burgenländisches Jugendwohlfahrtsgesetz, LGBl. Nr. 32/1992, in der Fassung des Gesetzes LGBl. Nr. 75/2009, gelten als Bewilligungen nach diesem Gesetz. Die Aufsicht über deren ordnungsgemäße Ausübung richtet sich nach den Vorschriften dieses Gesetzes. Werden im Zuge der Aufsicht Abweichungen von den nunmehr geltenden Bestimmungen in inhaltlicher oder organisatorischer Hinsicht festgestellt, kann die Behörde mit Bescheid ergänzende Auflagen vorschreiben.
-(3) Anerkennungen von Einrichtungen der freien Jugendwohlfahrt gemäß § 9 Abs. 2 Burgenländisches Jugendwohlfahrtsgesetz, LGBl. Nr. 32/1992, in der Fassung des Gesetzes LGBl. Nr. 75/2009, bleiben aufrecht und gelten als Bewilligungen nach diesem Gesetz.
+(3) Anerkennungen von Einrichtungen der freien Jugendwohlfahrt gemäß § 9 Abs. 2 Burgenländisches Jugendwohlfahrtsgesetz, LGBl. Nr. 32/1992, in der Fassung des Gesetzes LGBl. Nr. 75/2009, und Errichtungs- und Betriebsbewilligungen gemäß § 19 Abs. 2 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013, in der Fassung des Gesetzes LGBl. Nr. 40/2018, bleiben aufrecht und gelten als Bewilligungen nach diesem Gesetz.
 (4) Verträge mit Heimen und sonstigen Einrichtungen sowie Einrichtungen der freien Jugendwohlfahrt gemäß §§ 23 und 9 Burgenländisches Jugendwohlfahrtsgesetz, LGBl. Nr. 32/1992, in der Fassung des Gesetzes LGBl. Nr. 75/2009, sowie Verträge im Rahmen der Erbringung von Hilfen zur Erziehung, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes bestanden haben, bleiben bestehen und gelten als Leistungsverträge im Sinne dieses Gesetzes.
 (5) Der zum Zeitpunkt des Inkrafttretens dieses Gesetzes, LGBl. Nr. 62/2013, gemäß § 11 Abs. 1 Burgenländisches Jugendwohlfahrtsgesetz, LGBl. Nr. 32/1992, in der Fassung des Gesetzes LGBl. Nr. 75/2009, bestellte und im Amt befindliche Kinder- und Jugendanwalt gilt bis zum Ende der Dauer, für die er bestellt ist, als gemäß § 39 Abs. 1 bestellt.
+(6) Personen, welche gemäß § 7 Abs. 4 Z 3 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013, in der Fassung des Gesetzes LGBl. Nr. 40/2018, mit Aufgaben der Sozialarbeit betraut waren, dürfen ihre bisherige Tätigkeit auch nach Entfall der Z 3 fortsetzen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40020061","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+<!-- {"label":"§ 49","id":"LBG40020580","since":"2019-02-01","amended_by":"LGBl. Nr. 4/2019"} -->
 
 **§ 49**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit 1. Dezember 2013 in Kraft.
 (2) (Verfassungsbestimmung) § 39 Abs. 3 tritt mit 1. Dezember 2013 in Kraft.
 (3) Verordnungen auf Grund dieses Gesetzes dürfen rückwirkend in Kraft gesetzt werden.
-(4) §§ 8, 8a bis 8d und § 47 Z 9 und 10 in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(4) §§ 8, 8a bis 8d und § 47 Z 9 in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) §§ 11 und 12 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft; gleichzeitig entfällt § 46 Abs. 1 Z 3.
+(6) Das Inhaltsverzeichnis, § 6 Abs. 3 und 4, § 7 Abs. 4, § 17 Abs. 1, § 19 Abs. 2, § 20 Abs. 1, 1a, 3, 5, 6, 7 und 9, §§ 21, 47 sowie 48 Abs. 3 und 6 in der Fassung des Gesetzes LGBl. Nr. 4/2019 treten mit dem der Kundmachung folgenden Tag in Kraft; § 43 entfällt rückwirkend mit 1. Jänner 2018.
 
 ## § 50
 <!-- {"label":"§ 50","id":"LBG40014928","since":"2013-12-01"} -->
