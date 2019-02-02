@@ -13,11 +13,10 @@ language_status: "official"
 # Gebrauchsinformationsverordnung 2008
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40098794","since":"2008-05-29"} -->
+<!-- {"label":"§ 1","id":"NOR40213020","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
 
 **Allgemeine Bestimmungen**
-§ 1. (1) Arzneispezialitäten, die gemäß § 7 des Arzneimittelgesetzes, BGBl. Nr. 185/1983, zuletzt geändert durch BGBl. I Nr. 52/2008, der Zulassung bzw. gemäß §§ 11 oder 12 des Arzneimittelgesetzes der Registrierung unterliegen, dürfen nur in Verkehr gebracht werden, wenn deren Handelspackung eine Gebrauchsinformation enthält.
-(2) Arzneispezialitäten, die ausschließlich dazu bestimmt oder geeignet sind, vom Anwender am Patienten angewendet zu werden und nicht dazu bestimmt sind, an den Verbraucher abgegeben zu werden, dürfen anstelle der Gebrauchsinformation die Fachinformation in der jeweiligen Handelspackung enthalten.
+§ 1. Arzneispezialitäten, die gemäß § 7 des Arzneimittelgesetzes, BGBl. Nr. 185/1983, in der geltenden Fassung, der Zulassung bzw. gemäß §§ 11, 11a oder 12 des Arzneimittelgesetzes der Registrierung unterliegen, dürfen nur in Verkehr gebracht werden, wenn deren Handelspackung eine Gebrauchsinformation enthält.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40098795","since":"2008-05-29"} -->
@@ -108,11 +107,12 @@ auftreten können, und
 (2) Die Gebrauchsinformation hat einen geeigneten Hinweis darauf zu enthalten, dass vor Einnahme der Arzneispezialität während der Schwangerschaft oder der Stillzeit jedenfalls ein Arzt zu konsultieren ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40098807","since":"2008-05-29"} -->
+<!-- {"label":"§ 14","id":"NOR40213021","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
 
 **Auswirkungen auf die Verkehrstüchtigkeit und die Fähigkeit zum Bedienen von Maschinen**
-§ 14. (1) Die Gebrauchsinformation hat zutreffendenfalls Angaben über die Beeinflussung der Reaktionsfähigkeit sowie der Verkehrstüchtigkeit und der Fähigkeit zum Bedienen von Maschinen und einen Hinweis mit dem folgenden Wortlaut zu enthalten: „Achtung:
-Dieses Arzneimittel kann die Reaktionsfähigkeit und Verkehrstüchtigkeit beeinträchtigen“. Diesem Hinweis ist ein deutlich sicht- und erkennbares Gefahrenzeichen gemäß § 50 Z 16 Straßenverkehrsordnung 1960, BGBl. Nr. 159, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 2/2008, voranzustellen, ohne dass dabei den Bestimmungen hinsichtlich der Farbe des Gefahrenzeichens entsprochen werden muss.
+§ 14. (1) Die Gebrauchsinformation hat zutreffendenfalls Angaben über die Beeinflussung der Reaktionsfähigkeit sowie der Verkehrstüchtigkeit und der Fähigkeit zum Bedienen von Maschinen und einen Hinweis mit dem folgenden Wortlaut zu enthalten:
+„Achtung: Dieses Arzneimittel kann die Reaktionsfähigkeit und Verkehrstüchtigkeit beeinträchtigen“.
+Diesem Hinweis kann ein deutlich sicht- und erkennbares Gefahrenzeichen gemäß § 50 Z 16 Straßenverkehrsordnung 1960, BGBl. Nr. 159/1960, in der geltenden Fassung, vorangestellt werden, ohne dass dabei den Bestimmungen hinsichtlich der Farbe des Gefahrenzeichens entsprochen werden muss.
 (2) Als Maschinen gemäß Abs. 1 gelten alle Geräte, deren Bedienen ein gewisses Ausmaß an Reaktions- bzw. Konzentrationsfähigkeit erfordert.
 
 ## § 15
@@ -150,9 +150,9 @@ Dieses Arzneimittel kann die Reaktionsfähigkeit und Verkehrstüchtigkeit beeint
 (3) Die Gebrauchsinformation hat eine Aufforderung zu enthalten, den Arzt, Zahnarzt, Tierarzt oder Apotheker über jede erhebliche Beeinträchtigung durch eine in der Gebrauchsinformation genannte Nebenwirkung sowie über jede nicht in der Gebrauchsinformation genannte Nebenwirkungen zu informieren.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40098812","since":"2008-05-29"} -->
+<!-- {"label":"§ 19","id":"NOR40213022","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
 
-**Hinweis auf Aufbewahrung, Lagerung und Verfalldatum**
+**Hinweis auf Aufbewahrung, Lagerung, Verfalldatum und Chargennummer**
 § 19. (1) Die Gebrauchsinformation hat einen Hinweis zu enthalten, dass die Arzneispezialität außerhalb der Reich- und Sichtweite von Kindern aufzubewahren ist.
 (2) Die Gebrauchsinformation hat einen Hinweis auf die Lagerungsbedingungen zu enthalten.
 (3) Die Gebrauchsinformation hat zu enthalten:
@@ -160,13 +160,15 @@ Dieses Arzneimittel kann die Reaktionsfähigkeit und Verkehrstüchtigkeit beeint
 - 2. eine Warnung vor dem Überschreiten dieses Datums,
 - 3. gegebenenfalls einen Hinweis auf bestimmte sichtbare Anzeichen dafür, dass die Arzneispezialität nicht mehr zu verwenden ist, und gegebenenfalls
 - 4. Angaben über die Haltbarkeit der Arzneispezialität nach Anbruch des Behältnisses oder nach Gebrauchsfertigmachung der Arzneispezialität.
+(3a) Wird dem Verfalldatum in der Kennzeichnung die Bezeichnung „EXP“ oder „Exp.“ vorangestellt, hat an entsprechender Stelle der Hinweis „Sie dürfen dieses Arzneimittel nach dem auf dem Umkarton nach „EXP“ oder „Exp.“ angegebenen Verfalldatum nicht mehr verwenden.“ zu erfolgen.
+(3b) Wird der Chargennummer in der Kennzeichnung die Bezeichnung „Lot.“ vorangestellt, hat an entsprechender Stelle der Hinweis „Die Chargennummer bzw. Chargenbezeichnung wird nach der Abkürzung „Lot.“ angeführt.“ zu erfolgen.
 (4) Die Gebrauchsinformation hat Angaben über die besonderen Vorsichtsmaßnahmen für die schadlose Beseitigung der nicht verwendeten Arzneispezialität oder davon stammenden Abfallmaterialien zu enthalten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40098813","since":"2008-05-29"} -->
+<!-- {"label":"§ 20","id":"NOR40213023","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
 
 **Zusammensetzung**
-§ 20. (1) Die Gebrauchsinformation hat Angaben über die qualitative und quantitative Zusammensetzung an Wirkstoffen nach Dosierungseinheit oder je nach Form der Verabreichung für ein bestimmtes Volumen oder Gewicht unter Verwendung des internationalen Freinamens (INN) oder der Bezeichnung einer entsprechenden Monographie des Arzneibuchs gemäß § 1 des Arzneibuchgesetzes, BGBl. Nr. 195/1980, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 33/2002 und BGBl. I Nr. 6/2007, oder des Arzneibuchs einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, oder falls diese nicht existieren der gebräuchlichen Bezeichnungen zu enthalten. Sofern die Arzneispezialität Wirkstoffe in Form von Salzen enthält, sind diese in geeigneter Form anzugeben.
+§ 20. (1) Die Gebrauchsinformation hat Angaben über die qualitative und quantitative Zusammensetzung an Wirkstoffen nach Dosierungseinheit oder je nach Form der Verabreichung für ein bestimmtes Volumen oder Gewicht unter Verwendung des internationalen Freinamens (INN) oder der Bezeichnung einer entsprechenden Monographie des Arzneibuchs gemäß § 1 des Arzneibuchgesetzes, BGBl. Nr. 195/1980, in der geltenden Fassung, oder des Arzneibuchs einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, oder falls diese nicht existieren der gebräuchlichen Bezeichnungen zu enthalten. Sofern die Arzneispezialität Wirkstoffe in Form von Salzen enthält, sind diese in geeigneter Form anzugeben.
 (2) Bei Sera hat die Gebrauchsinformation die Angabe von Gattung und Art des Lebewesens zu enthalten, das als Spender gedient hat.
 (3) Bei Impfstoffen hat die Gebrauchsinformation die Angabe des Mediums zu enthalten, das zur Vermehrung der Erreger gedient hat.
 
@@ -186,11 +188,11 @@ Dieses Arzneimittel kann die Reaktionsfähigkeit und Verkehrstüchtigkeit beeint
 anzugeben.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40098816","since":"2008-05-29"} -->
+<!-- {"label":"§ 23","id":"NOR40213024","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
 
 § 23. (1) Maßeinheiten sind in der Gebrauchsinformation unter Verwendung jener Maßeinheiten anzugeben, die
 - 1. dem Arzneibuch im Sinne des § 1 Arzneibuchgesetz,
-- 2. sofern keine Normen nach Z 1 bestehen, dem Maß- und Eichgesetz, BGBl. Nr. 152/1950, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 137/2004 und BGBl. I Nr. 6/2007, oder
+- 2. sofern keine Normen nach Z 1 bestehen, dem Maß- und Eichgesetz, BGBl. Nr. 152/1950, in der geltenden Fassung, oder
 - 3. sofern keine Normen nach Z 1 oder Z 2 bestehen, international anerkannt und gebräuchlich sind,
 entsprechen.
 (2) Bei der Angabe von Maßeinheiten sind Dezimalstellen zu vermeiden. Bei Angabe in der Maßeinheit „Mikrogramm“ oder „Million(en)“ oder „Nanogramm“ ist die Maßeinheit auszuschreiben und nicht abzukürzen.
@@ -298,9 +300,9 @@ voranzustellen. Weitere geeignete und allgemein verständliche Abkürzungen wie 
 - 4. Angaben über Art und Menge der im Futtermittelanteil enthaltenen Bestandteile.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40098829","since":"2008-05-29"} -->
+<!-- {"label":"§ 36","id":"NOR40213025","since":"2019-02-02"} -->
 
-§ 36. (1) Bei Arzneispezialitäten, die Fütterungsarzneimittel oder Fütterungsarzneimittel-Vormischungen sind, hat die Gebrauchsinformation die Kennzeichnung gemäß dem Futtermittelgesetz 1999, BGBl. I Nr. 139/1999, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 87/2005 und BGBl. I Nr. 6/2007, und der darauf basierenden Futtermittelverordnung, BGBl. II Nr. 93/2000, zuletzt geändert durch BGBl. II Nr. 24/2006, zu enthalten.
+§ 36. (1) Bei Arzneispezialitäten, die Fütterungsarzneimittel oder Fütterungsarzneimittel-Vormischungen sind, hat die Gebrauchsinformation die Kennzeichnung gemäß dem Futtermittelgesetz 1999, BGBl. I Nr. 139/1999, in der geltenden Fassung, und der darauf basierenden Futtermittelverordnung 2010, BGBl. II Nr. 316/2010, in der geltenden Fassung, zu enthalten.
 (2) Für Arzneispezialitäten, die Fütterungsarzneimittel oder medizinische Gase sind, die gemäß § 61 Abs. 1 Z 3 oder Z 4 des Arzneimittelgesetzes in Losebelieferung abgegeben werden, gilt diese Verordnung mit der Maßgabe, dass die Gebrauchsinformation auf einem Begleitpapier enthalten sein muss, das dem Verbraucher oder Anwender bei Abgabe der Arzneispezialität zu übergeben ist.
 
 ## § 37
@@ -349,3 +351,8 @@ voranzustellen. Weitere geeignete und allgemein verständliche Abkürzungen wie 
 <!-- {"label":"§ 42","id":"NOR40098835","since":"2008-05-29"} -->
 
 § 42. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Gesundheit und Konsumentenschutz über die Gebrauchsinformation für Arzneispezialitäten, BGBl. Nr. 570/1995, außer Kraft.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR40213026","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
+
+§ 43. Mit dem Inkrafttreten dieser Verordnung in der Fassung BGBl. II Nr. 35/2019, tritt die Verordnung der Bundesministerin für Gesundheit und Frauen betreffend Angaben der Fach- und Gebrauchsinformation bei Arzneispezialitäten zur Hormonersatztherapie bei peri- und postmenopausalen Frauen, BGBl. II Nr. 48/2004, außer Kraft.
