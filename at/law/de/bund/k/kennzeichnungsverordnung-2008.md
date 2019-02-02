@@ -13,10 +13,10 @@ language_status: "official"
 # Kennzeichnungsverordnung 2008
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40098604","since":"2008-05-29"} -->
+<!-- {"label":"§ 1","id":"NOR40213027","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
 
 **Allgemeine Bestimmungen**
-§ 1. (1) Arzneispezialitäten, die gemäß § 7 Arzneimittelgesetz, BGBl. Nr. 185/1983, zuletzt geändert durch BGBl. I Nr. 52/2008, der Zulassung bzw. gemäß §§ 11 und 12 Arzneimittelgesetz der Registrierung unterliegen, dürfen nur in Verkehr gebracht werden, wenn sie auf den Primärverpackungen und Außenverpackungen gekennzeichnet sind.
+§ 1. (1) Arzneispezialitäten, die gemäß § 7 Arzneimittelgesetz, BGBl. Nr. 185/1983, in der geltenden Fassung, der Zulassung bzw. gemäß §§ 11 und 12 Arzneimittelgesetz der Registrierung unterliegen, dürfen nur in Verkehr gebracht werden, wenn sie auf den Primärverpackungen und Außenverpackungen gekennzeichnet sind.
 (2) Soweit die §§ 29 bis 50 nichts anderes bestimmen, hat die Kennzeichnung zumindest allen Angaben gemäß den §§ 3 bis 28 zu entsprechen.
 (3) Diese Verordnung gilt nicht für Arzneispezialitäten, die gemäß § 61 Abs. 1 Z 1 und 2 des Arzneimittelgesetzes nicht in den vorgesehenen Handelspackungen abgegeben werden. Für Arzneispezialitäten, die gemäß § 61 Abs. 1 Z 3 (Fütterungsarzneimittel) und Z 4 (medizinische Gase) Arzneimittelgesetz abgegeben werden, gilt diese Verordnung mit der Maßgabe, dass die Kennzeichnung auf einem Begleitpapier enthalten sein muss, das dem Verbraucher oder Anwender bei der Abgabe der Arzneispezialität zu übergeben ist.
 
@@ -43,11 +43,11 @@ language_status: "official"
 § 4. Sofern die Arzneispezialität bis zu drei Wirkstoffe enthält, muss der internationale Freiname (INN) aufgeführt werden oder, falls dieser nicht existiert, der gebräuchliche Name.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40098608","since":"2008-05-29"} -->
+<!-- {"label":"§ 5","id":"NOR40213028","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
 
 **Wirkstoffe**
 **Qualitative und quantitative Zusammensetzung**
-§ 5. Die Kennzeichnung hat Angaben über die qualitative und quantitative Zusammensetzung an Wirkstoffen nach Dosierungseinheit oder je nach Form der Verabreichung für ein bestimmtes Volumen oder Gewicht unter Verwendung des internationalen Freinamens (INN) oder der Bezeichnung einer entsprechenden Monographie des Arzneibuchs gemäß § 1 des Arzneibuchgesetzes, BGBl. Nr. 195/1980, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 33/2002 und BGBl. I Nr. 6/2007, oder des Arzneibuchs einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, oder, falls diese nicht existieren, der gebräuchlichen Bezeichnungen zu enthalten. Sofern die Arzneispezialität Wirkstoffe in Form von Salzen enthält, sind diese in geeigneter Form anzugeben.
+§ 5. Die Kennzeichnung hat Angaben über die qualitative und quantitative Zusammensetzung an Wirkstoffen nach Dosierungseinheit oder je nach Form der Verabreichung für ein bestimmtes Volumen oder Gewicht unter Verwendung des internationalen Freinamens (INN) oder der Bezeichnung einer entsprechenden Monographie des Arzneibuchs gemäß § 1 des Arzneibuchgesetzes, BGBl. Nr. 195/1980, in der geltenden Fassung, oder des Arzneibuchs einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, oder, falls diese nicht existieren, der gebräuchlichen Bezeichnungen zu enthalten. Sofern die Arzneispezialität Wirkstoffe in Form von Salzen enthält, sind diese in geeigneter Form anzugeben.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40098609","since":"2008-05-29"} -->
@@ -56,11 +56,11 @@ language_status: "official"
 (2) Die Mengenangabe der Bestandteile im Sinne des § 5 hat sich bei nicht abgeteilten Darreichungsformen und Flüssigkeiten zur Infusion auf eine Einheit zu beziehen, die für die Berechnung der Menge der Bestandteile je Einzeldosis zweckmäßig ist. Falls es für diese Berechnung erforderlich ist, ist auch das Verhältnis zwischen der Einheit und der Einzeldosis anzugeben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40098610","since":"2008-05-29"} -->
+<!-- {"label":"§ 7","id":"NOR40213029","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
 
 § 7. (1) Mengen sind unter Verwendung jener Maßeinheiten anzugeben, die
 - 1. dem Arzneibuch im Sinne des § 1 Arzneibuchgesetz entsprechen,
-- 2. dem Maß- und Eichgesetz, BGBl. Nr. 152/1950, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 137/2004 und BGBl. I Nr. 6/2007, entsprechen, sofern keine Normen nach Z 1 bestehen, oder
+- 2. dem Maß- und Eichgesetz, BGBl. Nr. 152/1950, in der geltenden Fassung, entsprechen, sofern keine Normen nach Z 1 bestehen, oder
 - 3. international anerkannt und gebräuchlich sind, sofern keine Normen nach Z 1 und 2 bestehen.
 (2) Bei der Angabe von Maßeinheiten sind Dezimalstellen zu vermeiden. Bei Angabe in der Maßeinheit „Mikrogramm“ oder „Million(en)“ oder „Nanogramm“ ist die Maßeinheit auszuschreiben und nicht abzukürzen.
 
@@ -112,12 +112,11 @@ Dieses Arzneimittel kann die Reaktionsfähigkeit und Verkehrstüchtigkeit beeint
 (4) Besondere Warnhinweise, die entsprechend Art. 65 lit. a der Richtlinie 2001/83/EG in der Fassung der Richtlinien 2004/24/EG und 2004/27/EG in die Gebrauchsinformation aufzunehmen sind, sind nach den Vorgaben des Bundesamtes für Sicherheit im Gesundheitswesen auch in der Kennzeichnung anzugeben.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40098618","since":"2008-05-29"} -->
+<!-- {"label":"§ 15","id":"NOR40213030","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
 
 **Verfalldatum**
-§ 15. (1) Die Kennzeichnung hat ein unverschlüsseltes Verfalldatum zu enthalten, das zumindest nach Monat und Jahr einen Zeitpunkt angibt, der das Ende der Laufzeit, berechnet vom Herstellungsdatum an, angibt, oder innerhalb dieser Laufzeit liegt.
-(2) Dem Verfalldatum ist der Begriff „Verwendbar bis“ oder „Verw. bis“ voranzustellen.
-(3) Sofern die Jahreszahl nicht vierstellig angegeben wird, hat die Monatsangabe ausgeschrieben zu erfolgen, wobei die Abkürzung des jeweiligen Monats unter Angabe der ersten drei Buchstaben desselbigen gefolgt von einem Punkt erfolgen kann.
+§ 15. (1) Die Kennzeichnung hat ein unverschlüsseltes Verfalldatum zu enthalten, das zumindest nach Monat und Jahr einen Zeitpunkt angibt, der das Ende der Laufzeit, berechnet vom Herstellungsdatum an, angibt, oder innerhalb dieser Laufzeit liegt. Geeignete und allgemein verständliche Abkürzungen für die Monatsangabe sind zulässig. Wird die Monatsangabe als Wort geschrieben, hat die allfällige Abkürzung des jeweiligen Monats unter Angabe der ersten drei Buchstaben desselbigen gefolgt von einem Punkt zu erfolgen.
+(2) Dem Verfalldatum ist der Begriff „Verwendbar bis“, „Verw. bis“, „EXP“ oder „Exp.“ voranzustellen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40098619","since":"2008-05-29"} -->
@@ -155,10 +154,10 @@ voranzustellen. Weitere geeignete und allgemein verständliche Abkürzungen wie 
 (2) Die Zulassungsnummer bzw. die Registrierungsnummer kann zusätzlich auch auf eine Weise angebracht werden, die eine elektronische Ablesbarkeit ermöglicht. Dadurch darf jedoch die Leserlichkeit der Zulassungsnummer bzw. der Registrierungsnummer und der übrigen Kennzeichnung nicht beeinträchtigt werden. Für diesen Fall ist auf der Außenverpackung oder bei Arzneispezialitäten ohne Außenverpackung auf dem Behältnis eine entsprechende Fläche vorzusehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40098623","since":"2008-05-29"} -->
+<!-- {"label":"§ 20","id":"NOR40213031","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
 
 **Chargenbezeichnung**
-§ 20. Die Kennzeichnung hat die Chargenbezeichnung gemäß § 2 Abs. 5 des Arzneimittelgesetzes zu enthalten. Der Chargenbezeichnung ist eine der Bezeichnungen „Charg. B“, „Ch. B.“, „Ch.-B“, „Charg. Nr.“, „Ch. Nr.“ oder „Ch.“ voranzustellen. Weitere geeignete und allgemein verständliche Abkürzungen sind zulässig.
+§ 20. Die Kennzeichnung hat die Chargenbezeichnung gemäß § 2 Abs. 5 des Arzneimittelgesetzes zu enthalten. Der Chargenbezeichnung ist eine der Bezeichnungen „Charg. B“, „Ch. B.“, „Ch.-B“, „Charg. Nr.“, „Ch. Nr.“, „Ch.“ oder „Lot.“ voranzustellen. Weitere geeignete und allgemein verständliche Abkürzungen sind zulässig.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40098624","since":"2008-05-29"} -->
@@ -257,7 +256,7 @@ voranzustellen. Weitere geeignete und allgemein verständliche Abkürzungen wie 
 § 33. Bei registrierten homöopathischen Arzneispezialitäten ist auf den Außenverpackungen und den Primärverpackungen der wissenschaftliche Name der Ursubstanz bzw. Ursubstanzen und deren Verdünnung anzugeben. Dabei sind die im Europäischen Arzneibuch oder in Ermangelung dessen in einem in den derzeit offiziell gebräuchlichen Pharmakopöen der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum enthaltenen Symbole zu verwenden. Setzt sich die Arzneispezialität aus zwei oder mehr Ursubstanzen zusammen, so kann der wissenschaftliche Name der Ursubstanzen durch einen Phantasienamen ersetzt werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40098637","since":"2008-05-29"} -->
+<!-- {"label":"§ 34","id":"NOR40213032","since":"2019-02-02"} -->
 
 **Arzneispezialitäten für Tiere, Wartezeit**
 § 34. (1) Bei Arzneispezialitäten zur ausschließlichen Anwendung an Tieren hat die Kennzeichnung die Worte „für Tiere“ unter Angabe der Zieltierarten zu enthalten.
@@ -267,7 +266,7 @@ voranzustellen. Weitere geeignete und allgemein verständliche Abkürzungen wie 
 - 2. Wartezeiten für tierisches Gewebe und tierische Produkte wie Milch und Eier.
 Diesen Angaben ist die Bezeichnung „Wartezeit“ voranzustellen.
 (4) Arzneispezialitäten zur ausschließlichen Anwendung an Tieren, aus denen keine Lebensmittel oder Arzneimittel gewonnen werden, sind durch den Hinweis „Nicht bei Tieren anwenden, die der Gewinnung von Lebensmitteln oder Arzneimitteln dienen“ zu kennzeichnen.
-(5) Arzneispezialitäten, die Fütterungsarzneimittel sind, sind gemäß dem Futtermittelgesetz 1999, BGBl. I Nr. 139/1999, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 87/2005 und BGBl. I Nr. 6/2007, und durch den Hinweis „Fütterungsarzneimittel“ zu kennzeichnen.
+(5) Arzneispezialitäten, die Fütterungsarzneimittel sind, sind gemäß dem Futtermittelgesetz 1999, BGBl. I Nr. 139/1999, in der geltenden Fassung, und durch den Hinweis „Fütterungsarzneimittel“ zu kennzeichnen.
 (6) Arzneispezialitäten, die Fütterungsarzneimittel-Vormischungen sind, sind
 - 1. gemäß dem Futtermittelgesetz 1999,
 - 2. durch Angabe von Art und Menge der im Futtermittelanteil enthaltenen Bestandteile, und
@@ -306,10 +305,10 @@ zu kennzeichnen.
 (2) In begründeten Ausnahmefällen und in Übereinstimmung mit dem Bundesamt für Sicherheit im Gesundheitswesen gelten abweichend von § 30 Abs. 1 Abpackungen, deren Rauminhalt 20 ml nicht übersteigt, als kleinvolumige Abpackungen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40098641","since":"2008-05-29"} -->
+<!-- {"label":"§ 38","id":"NOR40213033","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
 
-§ 38. (1) Bei der Angabe der Chargenbezeichnung auf Primärverpackungen in Form von Blisterpackungen und kleinvolumigen Abpackungen kann diesen abweichend von § 20 die Kurzbezeichnung „Lot“ vorangestellt werden.
-(2) Bei der Angabe des Verfalldatums auf Primärverpackungen in Form von Blisterpackungen und kleinvolumigen Abpackungen kann diesen abweichend von § 15 Abs. 2 die Kurzbezeichnung „Exp“ vorangestellt werden.
+§ 38. (1) Bei der Angabe der Chargenbezeichnung auf Primärverpackungen in Form von Blisterpackungen und kleinvolumigen Abpackungen kann diesen abweichend von § 20 die Kurzbezeichnung „Lot.“ vorangestellt werden.
+(2) Bei der Angabe des Verfalldatums auf Primärverpackungen in Form von Blisterpackungen und kleinvolumigen Abpackungen kann diesen abweichend von § 15 Abs. 2 die Kurzbezeichnung „EXP“ oder „Exp.“ vorangestellt werden.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40098642","since":"2008-05-29"} -->
@@ -405,6 +404,30 @@ Wenn Primärverpackung und Außenverpackung fest verbunden sind, ist die Kennzei
 (5) Angaben nach Abs. 2, die zusätzlich in einer anderen Sprache wiedergegeben werden, müssen in beiden Sprachversionen inhaltsgleich sein. Weitere Angaben sind zulässig, sofern sie mit der Verwendung des Prüfpräparates in Zusammenhang stehen, für die gesundheitliche Aufklärung wichtig sind und den Angaben nach Abs. 2 nicht widersprechen.
 (6) Wenn die Dauer der Verwendbarkeit nachträglich verlängert werden soll, ist ein zusätzliches Etikett auf der Primärverpackung und, soweit verwendet, auf der Außenverpackung anzubringen, das das neue Verfalldatum oder das Datum der Nachtestung sowie die Chargenbezeichnung aufweist. Mit dem Etikett kann das frühere Datum, nicht aber die bereits vorhandene Chargenbezeichnung überdeckt werden.
 (7) Sofern es sich bei Prüfpräparaten um zugelassene oder registrierte Arzneispezialitäten handelt, die ohne zusätzliche Herstellungsmaßnahmen zur Verwendung in der klinischen Prüfung bestimmt sind, kann auf besondere Kennzeichnungen auf der Primärverpackung und Außenverpackung nach den Abs. 2 bis 6 verzichtet werden, soweit es das Konzept der klinischen Prüfung erlaubt. Angaben nach Abs. 1 können auch in einem Begleitdokument aufgeführt werden.
+
+## § 50a
+<!-- {"label":"§ 50a","id":"NOR40213034","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
+
+**Identifizierungserfordernisse für bestimmte Arzneispezialitäten**
+§ 50a. (1) Arzneispezialitäten gemäß § 26 Abs. 1 des Arzneimittelgesetzes,
+- 1. die unter Verwendung von menschlichem Blut oder Blutplasma als Ausgangsstoff hergestellt wurden, mit Ausnahme solcher Arzneispezialitäten, die diese Voraussetzung ausschließlich dadurch erfüllen, dass sie Humanalbumin als Hilfsstoff zur Stabilisierung enthalten, und
+- 2. Impfstoffe zur Anwendung am Menschen sowie Impfstoffe zur Anwendung an Hunden, Katzen und Pferden
+dürfen gemäß § 57 Arzneimittelgesetz nur abgegeben werden, wenn den Anforderungen der §§ 50b und 50c entsprechende Selbstklebeetiketten der Handelspackung beigefügt sind.
+(2) Die Anzahl der gemäß Abs. 1 der Handelspackung beizufügenden Selbstklebeetiketten hat der in der Handelspackung enthaltenen Stückzahl oder der Zahl der möglichen Einzeldosierungen zu entsprechen.
+(3) Die Beifügung nach Abs. 1 hat durch Anbringung an die Innenverpackung zu erfolgen.
+
+## § 50b
+<!-- {"label":"§ 50b","id":"NOR40213035","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
+
+§ 50b. Die Selbstklebeetiketten gemäß § 50a haben folgende Information zu enthalten:
+- 1. die die eindeutige Identifizierbarkeit gewährleistende Bezeichnung der Arzneispezialität,
+- 2. das Verfalldatum unter Voranstellung einer Abkürzung nach § 15,
+- 3. die Chargenbezeichnung unter Voranstellung einer Abkürzung nach § 20.
+
+## § 50c
+<!-- {"label":"§ 50c","id":"NOR40213036","since":"2019-02-02","amended_by":"BGBl. II Nr. 35/2019"} -->
+
+§ 50c. Die Selbstklebeetiketten gemäß § 50a haben – insbesondere im Hinblick auf Haftbarkeit sowie Abrieb- und Ausbleichfestigkeit – aus geeignetem Material, das die Dokumentationsfunktion gewährleistet, zu bestehen und in geeigneter Größe die Informationen gemäß § 50b in deutlich sicht- und lesbarer Form zu enthalten. Die Schriftgröße (Höhe der Großbuchstaben) hat zumindest 1,6 mm zu betragen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40098654","since":"2008-05-29"} -->
