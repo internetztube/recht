@@ -350,7 +350,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 15.07.2016 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40204203","since":"2018-07-01","amended_by":"BGBl. II Nr. 132/2018"} -->
+<!-- {"label":"Anl. 3","id":"NOR40212675","since":"2019-02-15","amended_by":"BGBl. II Nr. 25/2019"} -->
 
 **Anhang 3**
 | Niederösterreich |
@@ -771,12 +771,12 @@ language_status: "official"
 | ALTLAST N51: Berndorf Objekt 92 |
 | Bezirk: | Baden |
 | Gemeinde: | Berndorf |
-| Katastralgemeinde: | Berndorf I (4302) |
+| Katastralgemeinde: | Berndorf I (04302) |
 | Grundstücksnummern: | 727/3 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 4.4.2003 |
-| Prioritätenklasse: | 2 |
-| Datum der Prioritätenklassifizierung: | 5.9.2003 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.02.2019 |
 | ALTLAST N52: Angerler Grube |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Wiener Neustadt Land Theresienfeld Theresienfeld (23436) 473 |
 | Art der Altlast: | Altablagerung |
@@ -1021,9 +1021,27 @@ language_status: "official"
 | Datum der Altlastausweisung: | 1.7.2018 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 1.7.2018 |
+| ALTLAST N84: Deponie B 9 Beim Weißen Kreuz |
+| Bezirk: | Bruck an der Leitha |
+| Gemeinde: | Schwechat |
+| Katastralgemeinde: | Mannswörth (05211) |
+| Grundstücksnummern: | 687/1, 690/2, 691/1, 691/2 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 15.02.2019 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.02.2019 |
+| ALTLAST N85: Klederinger Mineralölraffinerie |
+| Bezirk: | Bruck an der Leitha |
+| Gemeinde: | Schwechat |
+| Katastralgemeinde: | Kledering (05208) |
+| Grundstücksnummern: | 111/17, 111/18, 111/19, 111/61, 111/62, 196, 1045, 1154, 1155 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.02.2019 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.02.2019 |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40204204","since":"2018-07-01","amended_by":"BGBl. II Nr. 132/2018"} -->
+<!-- {"label":"Anl. 4","id":"NOR40212676","since":"2019-02-15","amended_by":"BGBl. II Nr. 25/2019"} -->
 
 **Anhang 4**
 | Oberösterreich |
@@ -1624,11 +1642,12 @@ language_status: "official"
 | Bezirk: | Urfahr-Umgebung |
 | Gemeinde: | Gallneukirchen |
 | Katastralgemeinde: | Gallneukirchen (45624) |
-| Grundstücksnummern: | .93 |
+| Grundstücksnummern*): | 104/1, 105/4 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 1.11.2006 |
 | Prioritätenklasse: | 1 |
 | Datum der Prioritätenklassifizierung: | 1.11.2006 |
+| *) Mit der Verordnung BGBl. II Nr. 25/2019 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 93 wurde gestrichen, die Grundstücksnummern 104/1 und 105/4 wurden ergänzt. |
 | ALTLAST O73: Tankstelle Stiglechner |
 | Bezirk: | Urfahr-Umgebung |
 | Gemeinde: | Gallneukirchen |
@@ -1811,7 +1830,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.7.2018 |
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40204206","since":"2018-07-01","amended_by":"BGBl. II Nr. 132/2018"} -->
+<!-- {"label":"Anl. 6","id":"NOR40212677","since":"2019-02-15","amended_by":"BGBl. II Nr. 25/2019"} -->
 
 **Anhang 6**
 | Steiermark |
@@ -1855,11 +1874,12 @@ language_status: "official"
 | Bezirk: | Graz-Umgebung |
 | Gemeinde: | Deutschfeistritz |
 | Katastralgemeinde: | Prenning (63021) |
-| Grundstücksnummern: | 555/1, 555/2, 557/1, 558/2, 559, 560, 566, 567, 568, 570/1, 570/2, 570/3, 574/1, 574/2 |
+| Grundstücksnummern*): | 555/1, 555/2, 557/1, 558/2, 567, 568, 570/1, 570/2, 570/3, 574/1, 574/2 |
 | Art der Altlast: | Altablagerung |
 | Datum der Altlastausweisung: | 9.3.1992 |
 | Prioritätenklasse: | 1 |
 | Datum der Prioritätenklassifizierung: | 20.4.1992 |
+| *) Mit der Verordnung BGBl. II Nr. 25/2019 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 559, 560 und 566 wurden gestrichen. |
 | ALTLAST ST7: Gärtnerei Thianich |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz-Umgebung Zettling Zettling (63294) 51/5 |
 | Art der Altlast: | Altstandort |
@@ -2163,7 +2183,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.7.2017 |
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40204207","since":"2018-07-01","amended_by":"BGBl. II Nr. 132/2018"} -->
+<!-- {"label":"Anl. 8","id":"NOR40212678","since":"2019-02-15","amended_by":"BGBl. II Nr. 25/2019"} -->
 
 **Anhang 8**
 **Vorarlberg**
@@ -2197,7 +2217,7 @@ language_status: "official"
 | Datum der Altlastausweisung: | 1.7.2018 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 1.7.2018 |
-| ALTLAST V6: Galvanikschlammdeonie Collini |
+| ALTLAST V6: Galvanikschlammdeponie Collini |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Dornbirn Hohenems Hohenems (92004) 7897 |
 | Art der Altlast: | Altablagerung |
 | Datum der Altlastausweisung: | 1.7.2018 |
