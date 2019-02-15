@@ -13,13 +13,13 @@ language_status: "official"
 # Kurordnung für den Kurort Bad Sauerbrunn
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12005450","since":"1995-11-01"} -->
+<!-- {"label":"§ 1","id":"LBG40020645","since":"2019-02-15","amended_by":"LGBl. Nr. 9/2019"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **§ 1**
 **Kurort**
-(1) Bad Sauerbrunn ist ein Kurort im Sinne des 2. Abschnittes des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963, LGBl. Nr. 15, zuletzt geändert durch das Gesetz LGBl. Nr. 7/1994.
+(1) Bad Sauerbrunn ist ein Kurort im Sinne des 2. Abschnittes des Burgenländischen Heilvorkommen- und Kurortegesetzes - Bgld. HeiKuG, LGBl. Nr. 15/1963, in der Fassung des Gesetzes LGBl. Nr. 54/2018.
 (2) Sein Name lautet “Bad Sauerbrunn”.
 (3) Weiters kann sich der Kurort im Sinne des § 14 Abs. 1 lit. a des im Abs. 1 zitierten Gesetzes als “Heilbad” bezeichnen.
 
@@ -33,22 +33,22 @@ Der Kurbezirk umfaßt
 - 2. die an die Katastralgemeinde Bad Sauerbrunn angrenzenden Teile der Gemeinden Neudörfl, Pöttsching und Wiesen, die im Flächenwidmungsplan dieser Gemeinden als “Bauland-Wohngebiet”, “Bauland-gemischtes Baugebiet” oder als “Bauland für Erholungs- und Fremdenverkehrseinrichtungen” sowie als forstwirtschaftlich genützte Flächen gewidmet sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12005452","since":"1995-11-01"} -->
+<!-- {"label":"§ 3","id":"LBG40020646","since":"2019-02-15","amended_by":"LGBl. Nr. 9/2019"} -->
 
 **§ 3**
 **Kurfonds**
 (1) Der Kurfonds führt die Bezeichnung “Kurfonds Bad Sauerbrunn”. Er hat seinen Sitz in der Gemeinde Bad Sauerbrunn.
-(2) Der Kurfonds Bad Sauerbrunn besitzt eigene Rechtspersönlichkeit und ist im Sinne des § 17 Abs. 1 des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 berechtigt, Vermögen aller Art zu besitzen, zu erwerben und darüber zu verfügen, Dienstverträge abzuschließen, den Haushalt selbständig zu führen und wirtschaftliche Unternehmungen zu betreiben, soweit diese zur Erfüllung seiner Aufgaben unerläßlich sind.
+(2) Der Kurfonds Bad Sauerbrunn besitzt eigene Rechtspersönlichkeit und ist im Sinne des § 17 Abs. 1 Bgld. HeiKuG berechtigt, Vermögen aller Art zu besitzen, zu erwerben und darüber zu verfügen, Dienstverträge abzuschließen, den Haushalt selbständig zu führen und wirtschaftliche Unternehmungen zu betreiben, soweit diese zur Erfüllung seiner Aufgaben unerläßlich sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12005453","since":"1995-11-01"} -->
+<!-- {"label":"§ 4","id":"LBG40020647","since":"2019-02-15","amended_by":"LGBl. Nr. 9/2019"} -->
 
 **§ 4**
 **Mittel des Kurfonds**
-Die Mittel des Kurfonds werden gemäß den Bestimmungen des § 17 Abs. 3 des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 aufgebracht.
+Die Mittel des Kurfonds werden gemäß den Bestimmungen des § 17 Abs. 3 Bgld. HeiKuG aufgebracht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12005454","since":"1995-11-01"} -->
+<!-- {"label":"§ 5","id":"LBG40020648","since":"2019-02-15","amended_by":"LGBl. Nr. 9/2019"} -->
 
 **§ 5**
 **Aufgaben des Kurfonds**
@@ -61,7 +61,7 @@ Die Mittel des Kurfonds werden gemäß den Bestimmungen des § 17 Abs. 3 des Bur
 - 5. auf eine entsprechende Unterbringung und Verpflegung der Kurgäste durch außerbehördliche Maßnahmen Einfluß zu nehmen;
 - 6. allgemeine und im Interesse des Kurbetriebes gelegene Informationen, Kundmachungen sowie Verlautbarungen (wie z. B. Broschüren, Kurzeitungen) herauszugeben;
 - 7. die Entwicklungen und Veränderungen im Bereich der Infrastruktur (Verkehr, Betriebsanlagen, Ortsbildgestaltung) des Kurbezirkes zu verfolgen, etwaige auftretende Mißstände durch Rauch-, Staub-, Lärm- und Geruchsbelästigungen aufzuzeigen und, sofern deren Abhilfe nicht umgehend möglich ist, entsprechende Verbesserungsvorschläge an die zuständigen Stellen zu erstatten;
-- 8. die Angelegenheiten im Sinne der Bestimmungen des § 17 Abs. 4 lit. e bis g des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 zu besorgen.
+- 8. die Angelegenheiten im Sinne der Bestimmungen des § 17 Abs. 4 lit. e bis g Bgld. HeiKuG zu besorgen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG12005455","since":"1995-11-01"} -->
@@ -73,19 +73,19 @@ Die Mittel des Kurfonds werden gemäß den Bestimmungen des § 17 Abs. 3 des Bur
 Die Aufgaben des Kurfonds werden durch seine Organe (Kurversammlung, Kurkommission und Vorsitzender der Kurkommission) wahrgenommen, wobei eine umfassende Zuständigkeit für alle Angelegenheiten des Kurwesens der Kurkommission zukommt, sofern nicht einzelne Angelegenheiten ausdrücklich anderen Organen zugewiesen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12005456","since":"1995-11-01"} -->
+<!-- {"label":"§ 7","id":"LBG40020649","since":"2019-02-15","amended_by":"LGBl. Nr. 9/2019"} -->
 
 **§ 7**
 **Kurversammlung**
-(1) Die Kurversammlung wird von sämtlichen Unternehmern, die im Kurbezirk eine Tätigkeit im Sinne des § 3 Abs. 6 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36, in der Fassung des Gesetzes LGBl. Nr. 33/1994, ausüben, gebildet.
-(2) Die Kurversammlung ist zur Wahrnehmung der im § 17 a Abs. 1 lit. a bis e des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 festgelegten Aufgaben berufen. Hinsichtlich der Agenden Einberufung zu Sitzungen (konstituierend und periodisch), Durchführung der Sitzungen und Abstimmungen ist im Sinne der Bestimmungen des § 17a Abs. 3 bis 5 des vorzitierten Gesetzes vorzugehen.
+(1) Die Kurversammlung wird von sämtlichen Unternehmern, die im Kurbezirk eine Tätigkeit im Sinne des § 2 Abs. 1 des Burgenländischen Tourismusgesetzes 2014 - Bgld. TG 2014, LGBl. Nr. 63/2014, in der Fassung des Gesetzes LGBl. Nr. 62/2018, ausüben, gebildet.
+(2) Die Kurversammlung ist zur Wahrnehmung der im § 17a Abs. 1 lit. a und b Bgld. HeiKuG festgelegten Aufgaben berufen. Hinsichtlich der Agenden Einberufung zu Sitzungen (konstituierend und periodisch), Durchführung der Sitzungen und Abstimmungen ist im Sinne der Bestimmungen des § 17a Abs. 3 bis 5 Bgld. HeiKuG vorzugehen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12005457","since":"1995-11-01"} -->
+<!-- {"label":"§ 8","id":"LBG40020650","since":"2019-02-15","amended_by":"LGBl. Nr. 9/2019"} -->
 
 **§ 8**
 **Kurkommission**
-Hinsichtlich der die Kurkommission betreffenden Belange und Aufgaben wie beispielsweise Zusammensetzung, Delegierung von Mitgliedern und Ersatzmitgliedern, Einberufung zu Sitzungen, Abstimmungen und Funktionsperiode ist unter Beachtung der Bestimmungen des 3. Abschnittes gemäß § 18 des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 vorzugehen.
+Hinsichtlich der die Kurkommission betreffenden Belange und Aufgaben wie beispielsweise Zusammensetzung, Delegierung von Mitgliedern und Ersatzmitgliedern, Einberufung zu Sitzungen, Abstimmungen und Funktionsperiode ist unter Beachtung der Bestimmungen des 3. Abschnittes gemäß § 18 Bgld. HeiKuG vorzugehen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG12005458","since":"1995-11-01"} -->
@@ -112,11 +112,11 @@ Hinsichtlich der die Kurkommission betreffenden Belange und Aufgaben wie beispie
 Dieses Gelöbnis ist von den Mitgliedern (Ersatzmitgliedern) der Kurkommission durch die Worte “Ich gelobe” vor dem Vorsitzenden abzulegen. Über die Angelobung ist eine Niederschrift anzufertigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12005460","since":"1995-11-01"} -->
+<!-- {"label":"§ 11","id":"LBG40020651","since":"2019-02-15","amended_by":"LGBl. Nr. 9/2019"} -->
 
 **§ 11**
 **Sitzungen der Kurkommission**
-(1) Die Kurkommission wird vom Vorsitzenden (Vorsitzenden-Stellvertreter) nach Maßgabe des Bedarfes zu Sitzungen einberufen. Sie muß mindestens einmal jährlich oder auf Verlangen von mehr als der Hälfte der Mitglieder unter Beachtung des § 17 a Abs. 3 des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 zu Sitzungen einberufen werden.
+(1) Die Kurkommission wird vom Vorsitzenden (Vorsitzenden-Stellvertreter) nach Maßgabe des Bedarfes zu Sitzungen einberufen. Sie muß mindestens einmal jährlich oder auf Verlangen von mehr als der Hälfte der Mitglieder unter Beachtung des § 17 a Abs. 3 Bgld. HeiKuG zu Sitzungen einberufen werden.
 (2) Der Vorsitzende (Vorsitzende-Stellvertreter) eröffnet und schließt die Sitzung, nimmt die Sitzungspolizei wahr und kann bei Bedarf zu den Sitzungen Sachverständige mit beratender Stimme beiziehen.
 (3) Hiebei hat der Vorsitzende (Vorsitzende-Stellvertreter) - unbeschadet der Regelungen des 3. Abschnittes - im Sinne des § 17a Abs. 3 bis 5 des im Abs. 1 zitierten Gesetzes vorzugehen.
 
@@ -209,11 +209,11 @@ Die Sitzungen der Kurkommission sind öffentlich, doch kann ausnahmsweise die Au
 Die Kurkommission hat aus ihrer Mitte einen aus mindenstens drei Mitgliedern bestehenden Kontrollausschuß zu wählen, der verpflichtet ist, die laufende Gebarung zu überprüfen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG12005471","since":"1995-11-01"} -->
+<!-- {"label":"§ 22","id":"LBG40020652","since":"2019-02-15","amended_by":"LGBl. Nr. 9/2019"} -->
 
 **§ 22**
 **Haushaltsführung des Kurfonds**
-Für die Führung des Haushaltes des Kurfonds gilt, soweit in dieser Verordnung keine ergänzenden Regelungen enthalten sind, § 19 des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963.
+Für die Führung des Haushaltes des Kurfonds gilt, soweit in dieser Verordnung keine ergänzenden Regelungen enthalten sind, § 19 Bgld. HeiKuG.
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG12005472","since":"1995-11-01"} -->
@@ -225,38 +225,38 @@ Für die Führung des Haushaltes des Kurfonds gilt, soweit in dieser Verordnung 
 (3) Die Nachsaison beginnt am 16. Oktober und endet am 31. Dezember.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40014495","since":"2013-06-07","amended_by":"LGBl. Nr. 33/2013"} -->
+<!-- {"label":"§ 24","id":"LBG40020653","since":"2019-02-15","amended_by":"LGBl. Nr. 9/2019"} -->
 
 **§ 24**
 **Kurtaxe**
-(1) An Kurtaxe sind für jede Nächtigung 2 Euro zu entrichten.
-(2) Bei Vorliegen der Voraussetzungen gemäß §§ 23 und 24 lit. a bis c des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 ist eine Befreiung bzw. eine Ermäßigung der Kurtaxe im festgelegten Ausmaß vorzunehmen.
+(1) An Kurtaxe sind für jede Nächtigung 2,50 Euro zu entrichten.
+(2) Bei Vorliegen der Voraussetzungen gemäß §§ 23 und 24 lit. a bis c Bgld. HeiKuG ist eine Befreiung bzw. eine Ermäßigung der Kurtaxe im festgelegten Ausmaß vorzunehmen.
 (3) Bei der Berechnung der Kurtaxe wird bei einem mehr als dreitägigen Aufenthalt der Ankunfts- und Abreisetag zusammen als ein Tag gezählt. Die Kurtaxe darf nur für eine Aufenthaltsdauer bis zu drei Monaten berechnet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG12005474","since":"1995-11-01"} -->
+<!-- {"label":"§ 25","id":"LBG40020654","since":"2019-02-15","amended_by":"LGBl. Nr. 9/2019"} -->
 
 **§ 25**
 **Pflichten der Unterkunftsgeber**
-(1) Die Unterkunftsgeber sind bei entgelticher Gewährung von Unterkunft verpflichtet, die bezughabenden Bestimmungen des Meldegesetzes 1991, BGBl. Nr. 9/1992, in der Fassung der Kundmachung BGBl. Nr. 549/1994, einzuhalten.
-(2) Hinsichtlich der Einhebung und Abführung der Kurtaxe ist nach § 26 des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 vorzugehen.
+(1) Die Unterkunftsgeber sind bei entgeltlicher Gewährung von Unterkunft verpflichtet, die bezughabenden Bestimmungen des Meldegesetzes 1991 - MeldeG, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018, einzuhalten.
+(2) Hinsichtlich der Einhebung und Abführung der Kurtaxe ist nach § 26 Bgld. HeiKuG vorzugehen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG12005475","since":"1995-11-01"} -->
+<!-- {"label":"§ 26","id":"LBG40020655","since":"2019-02-15","amended_by":"LGBl. Nr. 9/2019"} -->
 
 **5. Abschnitt**
 **Kurmittel und Aufsicht**
 **§ 26**
 **Kurmittel**
-Als ortsgebundene Kurmittel gelten Heilquellen und Heilpeloide (Heilmoorschlamm oder -schlick) in ihren verschiedenen Anwendungsformen gemäß §§ 1 und 10 des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963.
+Als ortsgebundene Kurmittel gelten Heilquellen und Heilpeloide (Heilmoorschlamm oder -schlick) in ihren verschiedenen Anwendungsformen gemäß §§ 1 und 10 Bgld. HeiKuG.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40018238","since":"2016-11-01","amended_by":"LGBl. Nr. 69/2016"} -->
+<!-- {"label":"§ 27","id":"LBG40020656","since":"2019-02-15","amended_by":"LGBl. Nr. 9/2019"} -->
 
 **§ 27**
 **Verabreichung der Kurmittel**
 (1) Ortsgebundene Kurmittel dürfen nur verabreicht werden
-- 1. in Kuranstalten und Kureinrichtungen im Sinne des 3. Abschnittes des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963;
+- 1. in Kuranstalten und Kureinrichtungen im Sinne des 3. Abschnittes Bgld. HeiKuG;
 - 2. gegen Vorlage einer - im Rahmen einer längstens drei Tage vor Kurbeginn durchgeführten ärztlichen Eingangsuntersuchung ausgestellten - ärztlichen Kurverordnung;
 - 3. im Rahmen von Kuraufenthalten, deren Mindestdauer aufgrund wissenschaftlicher Forschungsarbeit und kurärztlicher Erfahrung festgelegt wird;
 - 4. unter laufender Betreuung eines Kurarztes; die Betreuung besteht mindestens aus Anfangs-, Zwischen- und Abschlußuntersuchung.
@@ -277,17 +277,17 @@ Als ortsgebundene Kurmittel gelten Heilquellen und Heilpeloide (Heilmoorschlamm 
 (2) Die Kurmittelaufzeichnungen sind drei Jahre aufzubewahren und für die zur Einsichtnahme legitimierten Organe der sanitären Aufsicht bereitzustellen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG12005478","since":"1995-11-01"} -->
+<!-- {"label":"§ 29","id":"LBG40020657","since":"2019-02-15","amended_by":"LGBl. Nr. 9/2019"} -->
 
 **§ 29**
 **Aufsichtsbehörde**
 (1) Der Kurfonds steht unter Aufsicht der Landesregierung.
-(2) Die Einhebung und Verwendung der vereinnahmten Kurtaxen durch die Gemeinden unterliegt der Aufsicht und Überwachung der Landesregierung. Hiebei ist im Sinne des § 28 des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 vorzugehen.
+(2) Die Einhebung und Verwendung der vereinnahmten Kurtaxen durch die Gemeinden unterliegt der Aufsicht und Überwachung der Landesregierung. Hiebei ist im Sinne des § 28 Bgld. HeiKuG vorzugehen.
 (3) Die Landesregierung kann die Bezirkshauptmannschaft Mattersburg beauftragen, aufsichtsbehördliche Maßnahmen auf Weisung und im Namen der Landesregierung als Aufsichtsbehörde durchzuführen. In diesem Falle kommt der beauftragten Bezirkshauptmannschaft die Stellung der Aufsichtsbehörde zu.
 (4) Für die Ausübung des Aufsichtsrechts sind die Bestimmungen der jeweiligen Burgenländischen Gemeindeordnung mit der Maßgabe sinngemäß anzuwenden, daß an Stelle der Gemeinde der Kurfonds, an Stelle des Gemeinderates und des Gemeindevorstandes die Kurkommission und an Stelle des Bürgermeisters der Vorsitzende der Kurkommission zu treten haben.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40018239","since":"2016-10-12","amended_by":"LGBl. Nr. 69/2016"} -->
+<!-- {"label":"§ 30","id":"LBG40020658","since":"2019-02-15","amended_by":"LGBl. Nr. 9/2019"} -->
 
 **§ 30**
 **Inkraftreten; Außerkrafttreten**
@@ -296,3 +296,4 @@ Als ortsgebundene Kurmittel gelten Heilquellen und Heilpeloide (Heilmoorschlamm 
 (3) § 24 Abs. 1 in der Fassung der Novelle LGBl. Nr. 23/2008 tritt mit dem auf die Kundmachung folgenden Ersten des nächsten Monats in Kraft.
 (4) § 24 Abs. 1 in der Fassung der Novelle LGBl. Nr. 33/2013 tritt mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
 (5) § 27 Abs. 1 Z 2 und § 27 Abs. 3 in der Fassung der Verordnung LGBl. Nr. 69/2016 treten mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
+(6) Die Promulgationsklausel, § 1 Abs. 1, § 3 Abs. 2, §§ 4 und 5 Abs. 2, §§ 7, 8, 11 Abs. 1, §§ 22, 24 Abs. 1 und 2, § 25 Abs. 1 und 2, §§ 26, 27 Abs. 1 und § 29 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 9/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
