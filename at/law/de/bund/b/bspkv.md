@@ -13,17 +13,17 @@ language_status: "official"
 # Bausparkassengesetzverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40111263","since":"2010-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40213304","since":"2019-02-26","amended_by":"BGBl. II Nr. 52/2019"} -->
 
 **Höchstbetrag der von einem Bausparer erlangbaren Bauspardarlehen**
-§ 1. (1) Die Summe der von einem Bausparer erlangbaren Bauspardarlehen darf einschließlich noch aushaftender Bauspardarlehen insgesamt 180 000 Euro nicht übersteigen.
+§ 1. (1) Die Summe der von einem Bausparer erlangbaren Bauspardarlehen darf einschließlich noch aushaftender Bauspardarlehen insgesamt 220 000 Euro nicht übersteigen.
 (2) Ausgenommen von der Beschränkung gemäß Abs. 1 sind Bauspardarlehen aus Großbausparverträgen, Bauspardarlehen bis zu deren Aufteilung auf Wohnungen im Wohnungseigentum sowie Bauspardarlehen für Großbauvorhaben, an denen kein Wohnungseigentum begründet wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40111264","since":"2010-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40213305","since":"2019-02-26","amended_by":"BGBl. II Nr. 52/2019"} -->
 
 **Großbausparverträge**
-§ 2. (1) Großbausparverträge sind Verträge, deren Darlehenssumme 360 000 Euro übersteigt; diese werden zur Finanzierung eines bestimmten Großbauvorhabens abgeschlossen. Eine teilweise oder gänzliche Umwidmung auf andere Großbauvorhaben ist aus berücksichtigungswürdigen Gründen zulässig.
+§ 2. (1) Großbausparverträge sind Verträge, deren Darlehenssumme 440 000 Euro übersteigt; diese werden zur Finanzierung eines bestimmten Großbauvorhabens abgeschlossen. Eine teilweise oder gänzliche Umwidmung auf andere Großbauvorhaben ist aus berücksichtigungswürdigen Gründen zulässig.
 (2) Der Anteil der nicht zugeteilten Großbausparverträge an der gesamten nicht zugeteilten Vertragssumme einer Bausparkasse darf 10 vH nicht übersteigen.
 (3) Der Anteil der innerhalb eines Kalenderjahres abgeschlossenen Großbausparverträge darf, gemessen an der gesamten Vertragssumme der in diesem Jahr von der Bausparkasse abgeschlossenen Bausparverträge, 5 vH nicht übersteigen.
 
@@ -50,10 +50,10 @@ language_status: "official"
 - 2. der auf den Wohnungseigentümer übertragene Teil des Bausparvertrages oder der auf die einzelne Wohnung (Miet- oder Genossenschaftswohnung) entfallende Teil der Gesamtvertragssumme darf den in § 2 Abs. 1 festgesetzten Betrag nicht übersteigen; der in § 1 Abs. 1 genannte Darlehenshöchstbetrag ist zu beachten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40111267","since":"2010-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40213306","since":"2019-02-26","amended_by":"BGBl. II Nr. 52/2019"} -->
 
 **Darlehen ohne Besicherung**
-§ 5. Darlehen, bei denen gemäß § 10 Abs. 4 Z 2 Bausparkassengesetz eine Besicherung nicht erforderlich erscheint, dürfen einem Bausparer bis insgesamt 25 000 Euro gewährt werden.
+§ 5. Darlehen, bei denen gemäß § 10 Abs. 4 Z 2 Bausparkassengesetz eine Besicherung nicht erforderlich erscheint, dürfen einem Bausparer bis insgesamt 30 000 Euro gewährt werden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40111268","since":"2010-01-01"} -->
@@ -71,10 +71,10 @@ language_status: "official"
 (2) Soweit es zur Abwehr einer dringenden Gefahr für die Aufrechterhaltung der Zuteilungsfähigkeit geboten ist, können die Mittel des Fonds mit Zustimmung des Bundesministers für Finanzen auch dann eingesetzt werden, wenn die in Abs. 1 genannten Voraussetzungen nicht vorliegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40111270","since":"2010-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40213307","since":"2019-02-26","amended_by":"BGBl. II Nr. 52/2019"} -->
 
 **Darlehen an Beteiligungsunternehmen**
-§ 8. Darlehen nach § 2 Abs. 1 Z 2 lit. d Bausparkassengesetz dürfen insgesamt bis zu 60 vH der gemäß § 23 Bankwesengesetz anrechenbaren Eigenmittel der Bausparkasse gewährt werden; für ein einzelnes Unternehmen beträgt der zulässige Rahmen 15 vH.
+§ 8. Darlehen nach § 2 Abs. 1 Z 2 lit. d Bausparkassengesetz dürfen insgesamt bis zu 60 vH der gemäß Teil 2 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Verordnung (EU) 2017/2401, ABl. Nr. L 347 vom 28.12.2017 S. 1, anrechenbaren Eigenmittel der Bausparkasse gewährt werden; für ein einzelnes Unternehmen beträgt der zulässige Rahmen 15 vH.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40111271","since":"2010-01-01"} -->
