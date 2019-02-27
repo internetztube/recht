@@ -13,7 +13,7 @@ language_status: "official"
 # ELGA-Verordnung 2015
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40170380","since":"2015-05-15"} -->
+<!-- {"label":"§ 1","id":"NOR40213309","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -26,15 +26,16 @@ language_status: "official"
   - a) von Struktur, Format und Standards von ELGA-Gesundheitsdaten (§§ 14 und 16),
   - b) der wechselwirkungsrelevanten, nicht verschreibungspflichtigen Arzneimittel (§ 15),
   - c) der Mindestanforderungen für den Inhalt eines Aushanges bei ELGA-Gesundheitsdiensteanbietern (§ 18),
-  - d) der Zugriffsregeln auf ELGA für unmündige Minderjährige (§ 19) sowie
-  - e) der Betreiber des Berechtigungs- und Protokollierungssystems (§ 20).
+  - d) der Zugriffsregeln auf ELGA für unmündige Minderjährige (§ 19),
+  - e) der Betreiber des Berechtigungs- und Protokollierungssystems (§ 20) sowie
+  - f) des Beginns der Speicherverpflichtung von ELGA-Gesundheitsdiensteanbietern (§§ 21 und 21a).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40176230","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40213310","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung bedeuten:
-- 1. „CDA“: Clinical Document Architecture, ein internationaler, auf XML basierender Standard für die Speicherung und die Weitergabe von Gesundheitsdaten.
+- 1. „CDA“: Clinical Document Architecture, ein internationaler, auf XML basierender Standard für die Speicherung und die Übermittlung von Gesundheitsdaten.
 - 2. „ELGA-Interoperabilitätsstufe“: das Ausmaß der Standardisierung und Vereinheitlichung von ELGA-Gesundheitsdaten, wobei mit
   - a) „EIS Basic“ jene ELGA-Interoperabilitätsstufe bezeichnet wird, bei der der Kopfteil von ELGA-Gesundheitsdaten standardkonform (Z 1) gemäß § 16 Abs. 1 strukturiert und codiert ist.
   - b) „EIS Structured“ jene ELGA-Interoperabilitätsstufe bezeichnet wird, bei der der Kopfteil standardkonform (Z 1) gemäß § 16 Abs. 1 strukturiert und codiert ist und die in den Hauptteil eingebundenen ELGA-Gesundheitsdaten eine einheitliche Gliederung der Inhalte aufweisen, die mit den Vorgaben von „EIS Enhanced“ oder „EIS Full Support“ übereinstimmt.
@@ -64,12 +65,12 @@ angegeben werden dürfen,
     - bb) Gründe, weshalb keine tatsächlichen Werte angegeben werden können,
 angegeben werden dürfen,
   - f) „Konformitätskriterium [C]“ jene Felder bezeichnet werden, deren zulässige Verwendung von weiteren, in der Folge angegebenen Voraussetzungen, abhängig ist.
-- 3a. „Sicherheitstoken“: indirekt personenbezogene Datenstrukturen, die die korrekte Authentifizierung
+- 3a. „Sicherheitstoken“: pseudonymisierte Datenstrukturen im Sinne des Art. 4 Z 5 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (im Folgenden: DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, die die korrekte Authentifizierung
   - a) bei der Zuweisung (§ 14 Abs. 2 Z 1 lit. b GTelG 2012) oder
   - b) innerhalb eines bestimmten Zeitraumes ohne neuerliche Identitätsprüfung gemäß § 18 Abs. 4 GTelG 2012 (§ 18 Abs. 6 GTelG 2012)
-sicherstellen.
+sicherstellen, wobei die Identität der betroffenen Person mit rechtlich zulässigen Mitteln nicht bestimmt werden kann.
 - 3b. „Wiederherstellungspunkt“: der Zeitpunkt einer Sicherungskopie in Bezug auf die zu sichernden Daten.
-- 4. „Terminologie“: eine Sammlung von Fachausdrücken und zulässigen Werten eines Fachgebietes in einer Form, die automationsunterstützt verwendet werden kann.
+- 4. „Terminologie“: eine Sammlung von Fachausdrücken und zulässigen Werten eines Fachgebietes in einer Form, die automationsunterstützt verarbeitet werden kann.
 - 5. „Widerspruch“ („Opt-Out“): Willenserklärung gemäß § 15 Abs. 2 des Gesundheitstelematikgesetzes 2012 (GTelG 2012), BGBl. I Nr. 111/2012, in der Fassung der DSG-Novelle 2014, BGBl. I Nr. 83/2013, ungeachtet dessen, ob sie
   - a) schriftlich vor der Widerspruchstelle oder elektronisch im Wege des Zugangsportals eingebracht wurde und
   - b) sich auf alle oder einzelne Arten von ELGA-Gesundheitsdaten (§ 2 Z 9 GTelG 2012) bezieht.
@@ -122,18 +123,18 @@ sicherstellen.
 (8) Widersprüche gemäß § 15 Abs. 2 GTelG 2012 und Widerrufe gemäß § 15 Abs. 4 GTelG 2012 können nur ausdrücklich erklärt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40170384","since":"2015-05-15"} -->
+<!-- {"label":"§ 5","id":"NOR40213311","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
 
 **Identifikation von Mitarbeiter/inne/n der Widerspruchstelle**
 § 5. (1) Mitarbeiter/innen der Widerspruchstelle dürfen nur tätig werden, wenn ihre eindeutige Identität (§ 2 Z 2 E-GovG) festgestellt wurde.
-(2) Mitarbeiter/innen der Widerspruchstelle dürfen gemäß § 14 Abs. 3 Z 1 GTelG 2012 durch ELGA verfügbar gemachte ELGA-Gesundheitsdaten weder verlangen, noch auf sie zugreifen noch diese verwenden.
+(2) Mitarbeiter/innen der Widerspruchstelle dürfen gemäß § 14 Abs. 3 Z 1 GTelG 2012 durch ELGA verfügbar gemachte ELGA-Gesundheitsdaten weder verlangen, noch auf sie zugreifen noch diese verarbeiten.
 (3) Der Hauptverband der österreichischen Sozialversicherungsträger hat organisatorisch sicherzustellen, dass der Zugriff der Mitarbeiter/innen der Widerspruchstelle auf ELGA-Gesundheitsdaten ausgeschlossen ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40170385","since":"2015-05-15"} -->
+<!-- {"label":"§ 6","id":"NOR40213312","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
 
 **Besondere Anforderungen an die Mitarbeiter/innen der Widerspruchstelle**
-§ 6. (1) Die Mitarbeiter/innen der Widerspruchstelle sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Tatsachen verpflichtet. Diese Pflicht besteht auch nach Beendigung ihrer Tätigkeit bei der Widerspruchstelle. Insbesondere ist für die Einhaltung der Datenverwendungsgrundsätze gemäß § 6 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, in der Fassung der DSG-Novelle 2014, BGBl. I Nr. 83/2013, sowie der Datensicherheitsmaßnahmen gemäß § 14 DSG 2000 zu sorgen.
+§ 6. (1) Die Mitarbeiter/innen der Widerspruchstelle sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Tatsachen verpflichtet. Diese Pflicht besteht auch nach Beendigung ihrer Tätigkeit bei der Widerspruchstelle. Insbesondere ist für die Einhaltung der Datenverarbeitungsgrundsätze gemäß Art. 5 DSGVO sowie der Datensicherheitsmaßnahmen gemäß Art. 32 DSGVO zu sorgen.
 (2) Die Mitarbeiter/innen der Widerspruchstelle müssen über ihre nach den innerorganisatorischen Datenschutzvorschriften, einschließlich der Datensicherheitsvorschriften, bestehenden Pflichten belehrt werden. Über die Verschwiegenheitsverpflichtung sind die Mitarbeiter/innen vor Aufnahme ihrer Tätigkeit nachweislich zu informieren.
 (3) Die Mitarbeiter/innen der Widerspruchstelle haben vor Aufnahme ihrer Tätigkeit ein Dokument zu unterschreiben, in dem sie bestätigen, die Pflicht gemäß Abs. 1 zu erfüllen und die Belehrung gemäß Abs. 2 erhalten zu haben.
 
@@ -150,7 +151,7 @@ sicherstellen.
 (5) Über Eingaben, denen nicht entsprochen wird, hat der Hauptverband der österreichischen Sozialversicherungsträger mittels Bescheid zu entscheiden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40199713","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40213313","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
 
 **Serviceline**
 § 8. (1) Gemäß § 28 Abs. 2 Z 9 GTelG 2012 wird festgelegt, dass der Hauptverband der österreichischen Sozialversicherungsträger zur Sicherstellung der Wahrnehmung der Teilnehmer/innen/rechte gemäß den §§ 15 und 16 in Verbindung mit § 23 Abs. 2 Z 2 GTelG 2012 die Funktion der Serviceline („Service-Center“) im Wege des § 31d ASVG übernimmt.
@@ -158,30 +159,30 @@ sicherstellen.
 - 1. Entgegennahme und Beantwortung allgemeiner Fragen zu ELGA, sowohl telefonisch, als auch schriftlich, insbesondere zu den Teilnehmer/innen/rechten (§ 16 GTelG 2012),
 - 2. Entgegennahme und Beantwortung allgemeiner Fragen zu ELGA, sowohl telefonisch, als auch schriftlich für Gesundheitsdiensteanbieter,
 - 3. Entgegennahme und Beantwortung von technischen Fragen im Zusammenhang mit ELGA für ELGA-Teilnehmer/innen,
-- 4. Entgegennahme von technischen Fragen im Zusammenhang mit ELGA für ELGA-Gesundheitsdiensteanbieter bzw. ihre Dienstleister, Voreingrenzung technischer Probleme und gegebenenfalls elektronische Weiterleitung eines Störungstickets an den zuständigen Betreiber,
+- 4. Entgegennahme von technischen Fragen im Zusammenhang mit ELGA für ELGA-Gesundheitsdiensteanbieter bzw. ihre Auftragsverarbeiter, Voreingrenzung technischer Probleme und gegebenenfalls elektronische Weiterleitung eines Störungstickets an den zuständigen Betreiber,
 - 5. Beratung von ELGA-Teilnehmer/inne/n bei der Abgabe von Widersprüchen, insbesondere hinsichtlich der möglichen Rechtsfolgen gemäß §§ 15 Abs. 3 und 4 sowie 16 Abs. 3 GTelG 2012,
 - 6. Beratung über Widerrufsmöglichkeiten,
 - 7. Zusenden des Formulars zur Erklärung eines Widerspruchs bzw. Widerrufs des Widerspruchs,
 - 8. Auskunftserteilung über den Bearbeitungsstatus der Willenserklärung sowie
 - 9. Anfragen, die nicht in den Aufgabenbereich der Serviceline fallen, an die richtige Stelle im Sinne des § 6 Abs. 1 AVG zu verweisen.
-(3) Mitarbeiter/innen der Serviceline dürfen gemäß § 14 Abs. 3 Z 1 GTelG 2012 durch ELGA verfügbar gemachte ELGA-Gesundheitsdaten weder verlangen noch auf sie zugreifen noch diese verwenden.
+(3) Mitarbeiter/innen der Serviceline dürfen gemäß § 14 Abs. 3 Z 1 GTelG 2012 durch ELGA verfügbar gemachte ELGA-Gesundheitsdaten weder verlangen noch auf sie zugreifen noch diese verarbeiten.
 (4) Der Hauptverband der österreichischen Sozialversicherungsträger hat sicherzustellen, dass der Zugriff der Mitarbeiter/innen der Serviceline auf ELGA-Gesundheitsdaten ausgeschlossen ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40170388","since":"2015-05-15"} -->
+<!-- {"label":"§ 9","id":"NOR40213314","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
 
 **Besondere Anforderungen an die Mitarbeiter/innen der Serviceline**
-§ 9. (1) Die Mitarbeiter/innen der Serviceline sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Tatsachen verpflichtet. Diese Pflicht besteht auch nach Beendigung ihrer Tätigkeit bei der Serviceline. Insbesondere ist für die Einhaltung der Datenverwendungsgrundsätze gemäß § 6 DSG 2000 sowie der Datensicherheitsmaßnahmen gemäß § 14 DSG 2000 zu sorgen.
+§ 9. (1) Die Mitarbeiter/innen der Serviceline sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Tatsachen verpflichtet. Diese Pflicht besteht auch nach Beendigung ihrer Tätigkeit bei der Serviceline. Insbesondere ist für die Einhaltung der Datenverarbeitungsgrundsätze gemäß Art. 5 DSGVO sowie der Datensicherheitsmaßnahmen gemäß Art. 32 DSGVO zu sorgen.
 (2) Die Mitarbeiter/innen der Serviceline müssen über ihre nach den innerorganisatorischen Datenschutzvorschriften, einschließlich der Datensicherheitsvorschriften, bestehenden Pflichten belehrt werden. Über die Verschwiegenheitsverpflichtung sind die Mitarbeiter/innen vor Aufnahme ihrer Tätigkeit nachweislich zu informieren.
 (3) Die Mitarbeiter/innen der Serviceline haben vor Aufnahme ihrer Tätigkeit ein Dokument zu unterschreiben, in dem sie bestätigen, die Pflicht gemäß Abs. 1 zu erfüllen und die Belehrung gemäß Abs. 2 erhalten zu haben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40170389","since":"2015-05-15"} -->
+<!-- {"label":"§ 10","id":"NOR40213315","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
 
 **3. Abschnitt**
 **ELGA-Ombudsstelle**
 **ELGA-Ombudsstelle und ihre Aufgaben**
-§ 10. (1) Die Bundesministerin für Gesundheit betreibt die ELGA-Ombudsstelle. Sofern die Bundesministerin für Gesundheit diese Aufgabe nicht selbst wahrnimmt, darf sie dabei im Sinne des Art. 7 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, BGBl. I Nr. 105/2008, in der Fassung der Vereinbarung, BGBl. I Nr. 199/2013, und nach Abschluss einer entsprechenden Vereinbarung (Art. 17 B-VG), ausschließlich die mit den Aufgaben der Patientenvertretung betrauten Stellen in den Ländern gemäß § 11e des Bundesgesetzes über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, als Dienstleister gemäß § 4 Z 5 DSG 2000 heranziehen. Eine Beauftragung Dritter ist unzulässig.
+§ 10. (1) Die Bundesministerin für Gesundheit betreibt die ELGA-Ombudsstelle. Sofern die Bundesministerin für Gesundheit diese Aufgabe nicht selbst wahrnimmt, darf sie dabei im Sinne des Art. 7 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, BGBl. I Nr. 105/2008, in der Fassung der Vereinbarung, BGBl. I Nr. 199/2013, und nach Abschluss einer entsprechenden Vereinbarung (Art. 17 B-VG), ausschließlich die mit den Aufgaben der Patientenvertretung betrauten Stellen in den Ländern gemäß § 11e des Bundesgesetzes über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, als Auftragsverarbeiter gemäß Art. 28 DSGVO heranziehen. Eine Beauftragung Dritter ist unzulässig.
 (2) Die ELGA-Ombudsstelle ist ein Gesundheitsdiensteanbieter im Sinne des § 2 Z 2 lit. e GTelG 2012. Daher gelten für sie insbesondere die Bestimmungen des 2. Abschnittes des Gesundheitstelematikgesetzes 2012.
 (3) Die Aufgaben der ELGA-Ombudsstelle gemäß § 16 Abs. 1 GTelG 2012 in Verbindung mit § 17 Abs. 2 GTelG 2012 sind insbesondere:
 - 1. rechtliche Beratung der ELGA-Teilnehmer/innen im Zusammenhang mit Rechtsfragen zu deren persönlicher ELGA oder der ELGA einer von ihnen vertretenen Person in einem konkreten Anlassfall und in Angelegenheiten des Datenschutzes,
@@ -202,11 +203,11 @@ sicherstellen.
 (3) Der Tätigkeitsbericht ist den ELGA-Systempartnern (§ 2 Z 11 GTelG 2012) und den dezentralen Standorten der ELGA-Ombudsstelle zur Kenntnisnahme zu übermitteln sowie auf www.bmg.gv.at zu veröffentlichen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40170391","since":"2015-05-15"} -->
+<!-- {"label":"§ 12","id":"NOR40213316","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
 
 **Besondere Anforderungen an die Mitarbeiter/innen der ELGA-Ombudsstelle**
 § 12. (1) Mitarbeiter/innen der ELGA-Ombudsstelle müssen einschlägige Rechtskenntnisse aufweisen, wobei der Abschluss eines Studiums der Rechtswissenschaften keine Voraussetzung ist.
-(2) Die Mitarbeiter/innen der ELGA-Ombudsstelle sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Tatsachen verpflichtet. Die Pflicht besteht auch nach Beendigung ihrer Tätigkeit bei der ELGA-Ombudsstelle. Insbesondere ist für die Einhaltung der Datenverwendungsgrundsätze gemäß § 6 DSG 2000 sowie der Datensicherheitsmaßnahmen gemäß § 14 DSG 2000 zu sorgen.
+(2) Die Mitarbeiter/innen der ELGA-Ombudsstelle sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Tatsachen verpflichtet. Die Pflicht besteht auch nach Beendigung ihrer Tätigkeit bei der ELGA-Ombudsstelle. Insbesondere ist für die Einhaltung der Datenverarbeitungsgrundsätze gemäß Art. 5 DSGVO sowie der Datensicherheitsmaßnahmen gemäß Art. 32 DSGVO zu sorgen.
 (3) Die Mitarbeiter/innen der ELGA-Ombudsstelle müssen über ihre nach den innerorganisatorischen Datenschutzvorschriften, einschließlich der Datensicherheitsvorschriften, bestehenden Pflichten belehrt werden. Über die Verschwiegenheitsverpflichtung sind die Mitarbeiter/innen vor Aufnahme ihrer Tätigkeit nachweislich zu informieren.
 (4) Die Mitarbeiter/innen der ELGA-Ombudsstelle haben vor Aufnahme ihrer Tätigkeit ein Dokument zu unterschreiben, in dem sie bestätigen, die Pflicht gemäß Abs. 2 zu erfüllen und die Belehrung gemäß Abs. 3 erhalten zu haben.
 (5) Mitarbeiter/innen der ELGA-Ombudsstelle dürfen nur dann tätig werden, wenn:
@@ -243,17 +244,17 @@ sicherstellen.
 (3) Auskünfte über ELGA-Gesundheitsdaten sowie Protokolldaten gemäß § 22 GTelG 2012, die gemäß Abs. 1 Z 3 und 4 angefragt werden, dürfen nur erteilt werden, wenn sich die ELGA-Ombudsstelle – soweit organisatorisch möglich – unter Wahrung eines Vier-Augen-Prinzips von der eindeutigen Identität der anfragenden ELGA-Teilnehmerin/des anfragenden ELGA-Teilnehmers überzeugt hat. Sind in der ELGA-Ombudsstelle regelmäßig weniger als zwei Personen tätig, so hat die ELGA-Ombudsstelle mittels eines adäquaten innerorganisatorischen und schriftlich festgelegten Kontrollmechanismus die Durchführung der Identitätsfeststellungen gemäß Abs. 1 zu kontrollieren und sicherzustellen. Über die Identitätsfeststellungen sowie über die Durchführung eines innerorganisatorischen Kontrollmechanismus hat die ELGA-Ombudsstelle schriftliche Aufzeichnungen zu führen. Die Bundesministerin für Gesundheit hat dafür zu sorgen, dass regelmäßig risikobasierte Kontrollen durchgeführt werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40170393","since":"2015-05-15"} -->
+<!-- {"label":"§ 14","id":"NOR40213317","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
 
 **4. Abschnitt**
 **Struktur, Format und Standards für ELGA-Gesundheitsdaten**
 **Struktur und Format für Medikationsdaten**
 § 14. (1) Datensätze zur Verordnung und Abgabe von Arzneimitteln gemäß § 2 Z 9 lit. b GTelG 2012 haben zu enthalten:
-- 1. die Identität der ELGA-Teilnehmer/innen, an die das Arzneimittel verordnet bzw. abgegeben wird, durch Verwendung entsprechender eindeutiger Identifikatoren des Patientenindex gemäß § 18 GTelG 2012,
-- 2. die Identität des tatsächlich verordnenden bzw. abgebenden ELGA-Gesundheitsdiensteanbieters durch Verwendung entsprechender eindeutiger Identifikatoren des Gesundheitsdiensteanbieterindex gemäß § 19 GTelG 2012,
+- 1. die Identität der ELGA-Teilnehmer/innen, an die das Arzneimittel verordnet bzw. abgegeben wird, durch Verarbeitung entsprechender eindeutiger Identifikatoren des Patientenindex gemäß § 18 GTelG 2012,
+- 2. die Identität des tatsächlich verordnenden bzw. abgebenden ELGA-Gesundheitsdiensteanbieters durch Verarbeitung entsprechender eindeutiger Identifikatoren des Gesundheitsdiensteanbieterindex gemäß § 19 GTelG 2012,
 - 3. den Handelsnamen bzw. den Wirkstoff,
-- 4. die Verordnungs-ID als eindeutigen, maschinell ermittelten und maschinell lesbaren Identifikator der Verordnung sowie
-- 5. die Abgabe-ID als eindeutigen, maschinell ermittelten Identifikator der Abgabe.
+- 4. die Verordnungs-ID als eindeutigen, maschinell erhobenen und maschinell lesbaren Identifikator der Verordnung sowie
+- 5. die Abgabe-ID als eindeutigen, maschinell erhobenen Identifikator der Abgabe.
 (2) Zum Zweck der Vollständigkeit und Eindeutigkeit der wechselwirkungsrelevanten Informationen bei Arzneispezialitäten reicht die Angabe des Handelsnamens, wenn Stärke und Darreichungsform miterfasst werden, aus. Andernfalls sind zusätzlich zum Handelsnamen sämtliche Wirkstoffe
 - 1. bei Arzneispezialitäten mit deren ATC-Code (anatomisch-therapeutisch-chemisches Klassifikationssystem der Weltgesundheitsorganisation) und
 - 2. bei magistralen Zubereitungen mit deren Bezeichnung
@@ -296,12 +297,12 @@ zu erfassen.
 (4) Aktualisierungen, die Konformitätskriterien „Mandatory“ (M) und „Required“ (R) betreffen („Hauptversionen“) sind im Rahmen dieser Verordnung kundzumachen. Andere Aktualisierungen („Nebenversionen“) dürfen auch ohne Änderung dieser Verordnung unter www.gesundheit.gv.at veröffentlicht und verwendet werden. Hauptversionen und erstmalig in die Verordnung aufgenommene Implementierungsleitfäden dürfen mit Inkrafttreten dieser Verordnung verwendet werden, spätestens nach einer Übergangsfrist von 18 Monaten müssen sie verwendet werden, sofern dies gemäß Abs. 2 erforderlich ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40176235","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40213318","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
 
 **Terminologien**
 § 17. (1) Terminologien sowie ihre eindeutigen Kennungen (OID gemäß § 10 Abs. 5 GTelG 2012) werden als kontrollierte Vokabulare in elektronischer Form von der Bundesministerin für Gesundheit unter www.gesundheit.gv.at veröffentlicht.
 (2) Aktualisierte Terminologien sind von der Bundesministerin für Gesundheit gemäß Abs. 1 zu veröffentlichen.
-(3) Sofern eine Pflicht zur Verwendung von Daten im Sinne von § 14 oder § 16 Abs. 2 besteht, sind auch die dafür erforderlichen Terminologien verpflichtend zu verwenden.
+(3) Sofern eine Pflicht zur Verarbeitung von Daten im Sinne von § 14 oder § 16 Abs. 2 besteht, sind auch die dafür erforderlichen Terminologien verpflichtend zu verwenden.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40176241","since":"2015-11-27"} -->
@@ -333,12 +334,12 @@ bis auf maximal elf Stunden pro Kalendervierteljahr immer gegeben ist und
 - 2. die Einhaltung der genannten Sicherheitsanforderungen laufend zu überwachen.
 
 ## § 17c
-<!-- {"label":"§ 17c","id":"NOR40176243","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
+<!-- {"label":"§ 17c","id":"NOR40213319","since":"2019-02-27"} -->
 
 **Beauftragte/r für die Informationssicherheit**
 § 17c. (1) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben aus ihren Mitarbeiter/innen eine/n Beauftragte/n für die Informationssicherheit zu benennen.
 (2) Mitarbeiter/innen haben Sicherheitszwischenfälle und -probleme, die direkt oder indirekt eine Gefährdung von ELGA bedingen können, unmittelbar der/dem Beauftragten für die Informationssicherheit zu melden, die/der diese Informationen gegebenenfalls den Beauftragten anderer Betreiber übermittelt.
-(3) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) dürfen folgende Informationen auch mit Koordinationsnetzen zur IT-Sicherheit, die von Auftraggebern des öffentlichen Bereichs (§ 5 DSG 2000) betrieben werden, austauschen:
+(3) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) dürfen folgende Informationen auch mit Koordinationsnetzen zur IT-Sicherheit, die von Verantwortlichen (Art. 4 Z 7 DSGVO) des öffentlichen Bereichs betrieben werden, austauschen:
 - 1. Warnungen vor Sicherheitslücken sowie
 - 2. Lösungsansätze zur Schließung von Sicherheitslücken.
 
@@ -368,22 +369,22 @@ bis auf maximal elf Stunden pro Kalendervierteljahr immer gegeben ist und
 gemäß § 8 GTelG 2012 zu dokumentieren.
 
 ## § 17f
-<!-- {"label":"§ 17f","id":"NOR40176246","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
+<!-- {"label":"§ 17f","id":"NOR40213320","since":"2019-02-27"} -->
 
 **Technische Sicherheitsanforderungen**
 § 17f. (1) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben für die Aktualität der für Zwecke von ELGA eingesetzten Software zu sorgen.
-(2) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben durch geeignete technische Maßnahmen dafür zu sorgen, dass die von ihnen weitergegebenen Daten frei von Viren oder anderer Schadsoftware sind.
-(3) ELGA-Gesundheitsdiensteanbieter und Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) dürfen, bei der Weitergabe von Gesundheitsdaten an Betreiber von ELGA-Komponenten (§ 24 GTelG 2012), nur die von diesen Betreibern zur Verfügung gestellten Zertifikate verwenden.
+(2) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben durch geeignete technische Maßnahmen dafür zu sorgen, dass die von ihnen übermittelten Daten frei von Viren oder anderer Schadsoftware sind.
+(3) ELGA-Gesundheitsdiensteanbieter und Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) dürfen, bei der Übermittlung von Gesundheitsdaten an Betreiber von ELGA-Komponenten (§ 24 GTelG 2012), nur die von diesen Betreibern zur Verfügung gestellten Zertifikate verwenden.
 (4) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben die Ausführungsbestimmungen der in Abs. 3 angeführten Zertifikate gemäß § 8 GTelG 2012 zu dokumentieren.
 (5) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben die zeitliche Synchronität der ELGA-Komponenten zu gewährleisten.
 (6) Zu entsorgende Datenträger und Unterlagen sind so zu zerstören, dass sie nicht mehr gelesen werden können. Die verwendete Methode ist gemäß § 8 GTelG 2012 zu dokumentieren.
 (7) Endgeräte, über die ELGA genutzt werden kann, sind vor unbefugtem Zugang und Gebrauch zu schützen.
 
 ## § 17g
-<!-- {"label":"§ 17g","id":"NOR40176247","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
+<!-- {"label":"§ 17g","id":"NOR40213321","since":"2019-02-27"} -->
 
 **Sicherheitsanforderungen an die Authentifizierung**
-§ 17g. (1) Zur Sicherstellung der bereits erfolgten Authentifizierung dürfen indirekt personenbezogene Sicherheitstoken verwendet werden.
+§ 17g. (1) Zur Sicherstellung der bereits erfolgten Authentifizierung dürfen Sicherheitstoken gemäß § 2 Z 3a verarbeitet werden.
 (2) Sicherheitstoken gemäß Abs. 1 dürfen folgende Datenarten umfassen:
 - 1. die eindeutige Kennung des Softwareservices, das den Sicherheitstoken ausgestellt hat,
 - 2. das Datum sowie den Zeitpunkt der Identitätsfeststellung,
@@ -412,17 +413,17 @@ gültig sein.
 - 2. ein angemessener baulicher und technischer Einbruchsschutz für Räumlichkeiten im Sinne der Z 1 vorgesehen ist.
 
 ## § 17j
-<!-- {"label":"§ 17j","id":"NOR40176250","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
+<!-- {"label":"§ 17j","id":"NOR40213322","since":"2019-02-27"} -->
 
 **Sicherheitsanforderungen an das Personal**
 § 17j. (1) Die Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) haben
 - 1. ihre Mitarbeiter/innen über die einschlägigen Rechtsvorschriften zu belehren,
-- 2. technisch zu gewährleisten, dass es keine Verwendung von Gesundheitsdaten außerhalb der zulässigen Rollen gibt,
+- 2. technisch zu gewährleisten, dass es keine Verarbeitung von Gesundheitsdaten außerhalb der zulässigen Rollen gibt,
 - 3. bei der Vergabe von Benutzerberechtigungen sicherzustellen, dass Mitarbeiter/inne/n nicht einander ausschließende Rollen zugeteilt werden und
 - 4. bei Austritt und Wechsel von Mitarbeiter/inne/n dafür zu sorgen, dass eine vollständige Rücksetzung der Berechtigungen erfolgt.
-(2) Bei der Weitergabe von Authentifizierungsdaten haftet derjenige, der die Authentifizierungsdaten weitergegeben hat.
+(2) Bei der Übermittlung von Authentifizierungsdaten haftet derjenige, der die Authentifizierungsdaten übermittelt hat.
 (3) Bei Beendigung der Tätigkeit sind allfällige Betriebsmittel, die ELGA-Gesundheitsdaten enthalten können, zurückzustellen.
-(4) Die Mitarbeiter/innen der Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Tatsachen verpflichtet. Diese Pflicht besteht auch nach Beendigung ihrer Tätigkeit bei dem jeweiligen Betreiber. Insbesondere ist für die Einhaltung der Datenverwendungsgrundsätze gemäß § 6 DSG 2000 sowie der Datensicherheitsmaßnahmen gemäß § 14 DSG 2000 zu sorgen.
+(4) Die Mitarbeiter/innen der Betreiber von ELGA-Komponenten (§ 24 GTelG 2012) sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Tatsachen verpflichtet. Diese Pflicht besteht auch nach Beendigung ihrer Tätigkeit bei dem jeweiligen Betreiber. Insbesondere ist für die Einhaltung der Datenverarbeitungsgrundsätze gemäß Art. 5 DSGVO sowie der Datensicherheitsmaßnahmen gemäß Art. 32 DSGVO zu sorgen.
 
 ## § 17k
 <!-- {"label":"§ 17k","id":"NOR40176251","since":"2015-11-27"} -->
@@ -462,18 +463,25 @@ gültig sein.
 § 19. Obsorgeberechtigte dürfen die ELGA von Kindern, für die sie obsorgeberechtigt sind, bis zur Vollendung des 14. Lebensjahres zu den in § 14 Abs. 2 GTelG 2012 genannten Zwecken der Gesundheitsversorgung sowie der Wahrnehmung der Teilnehmer/innen/rechte verwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40170399","since":"2015-05-15"} -->
+<!-- {"label":"§ 20","id":"NOR40213323","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
 
 **Betreiberfestlegungen**
-§ 20. Das Berechtigungssystem (§ 21 GTelG 2012) sowie das Protokollierungssystem (§ 22 GTelG 2012) sind von der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung im Sinne des § 28 Abs. 2 Z 11 GTelG 2012 zu betreiben.
+§ 20. (1) Der Bundesrechenzentrum GmbH obliegt die Wartung und der Betrieb sowie die betriebliche Weiterentwicklung nachstehender zentraler ELGA-Services:
+- 1. Berechtigungssystem (§ 21 GTelG 2012),
+- 2. Protokollierungssystem (§ 22 GTelG 2012),
+- 3. Gesundheitsdiensteanbieterindex (§ 19 GTelG 2012).
+(2) Der Bundesrechenzentrum GmbH obliegt die Koordination und Steuerung des Betriebs der zentralen ELGA-Services.
+(3) Der Bundesrechenzentrum GmbH obliegt die Erbringung unterstützender Dienstleistungen im Zusammenhang mit der Ausrollung und der systematischen Weiterentwicklung der ELGA.
+(4) Sofern für die Nutzung der ELGA-Services gemäß Abs. 1 oder Leistungen gemäß den Abs. 2 und 3 Entgelte eingehoben werden, kann die Bundesrechenzentrum GmbH auch mit den Aufgaben der Verrechnungsstelle betraut werden.
+(5) Art, Umfang und Dauer der jeweiligen Aufgabenstellung sowie der für die damit verbundenen Leistungen zu entrichtende Kostenersatz sind mittels vertraglicher Grundlage zu konkretisieren.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40199715","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
+<!-- {"label":"§ 21","id":"NOR40213324","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
 
 **Beginn der Speicherverpflichtung für Krankenanstalten und weitere Übergangsbestimmungen**
-§ 21. (1) Beginnend mit 1. Dezember 2015 haben gemäß § 27 Abs. 2 GTelG 2012 in Verbindung mit § 13 Abs. 3 GTelG 2012 Krankenanstalten gemäß § 3 Abs. 2b KAKuG, die über Landesgesundheitsfonds abgerechnet werden, die Allgemeine Unfallversicherungsanstalt, soweit sie gemäß § 24 Abs. 2 ASVG Krankenanstalten betreibt, sowie Einrichtungen der Pflege gemäß § 2 Z 10 lit. e GTelG 2012 ELGA zu verwenden, soweit die Nutzung der ELGA-Komponenten (§ 24 GTelG 2012) zur Verwendung von ELGA-Gesundheitsdaten technisch möglich ist.
+§ 21. (1) Beginnend mit 1. Dezember 2015 haben gemäß § 27 Abs. 2 GTelG 2012 in Verbindung mit § 13 Abs. 3 GTelG 2012 Krankenanstalten gemäß § 3 Abs. 2b KAKuG, die über Landesgesundheitsfonds abgerechnet werden, die Allgemeine Unfallversicherungsanstalt, soweit sie gemäß § 24 Abs. 2 ASVG Krankenanstalten betreibt, sowie Einrichtungen der Pflege gemäß § 2 Z 10 lit. e GTelG 2012 ELGA zu verwenden, soweit die Nutzung der ELGA-Komponenten (§ 24 GTelG 2012) zur Verarbeitung von ELGA-Gesundheitsdaten technisch möglich ist.
 (1a) ELGA-Gesundheitsdaten gemäß § 16 Abs. 1 Z 8 sind nicht von der Pflicht gemäß Abs. 1 umfasst.
-(2) Der Beginn einer Verwendung von ELGA gemäß Abs. 1 kann regional und zeitlich, soweit die Nutzung der ELGA-Komponenten (§ 24 GTelG 2012) zur Verwendung von ELGA-Gesundheitsdaten technisch möglich ist, gestaffelt erfolgen. ELGA-Gesundheitsdiensteanbieter gemäß Abs. 1 dürfen nach den im Gesundheitstelematikgesetz 2012 geltenden Regeln ELGA regional erproben (Testphasen), bevor ELGA im Echtbetrieb eingesetzt wird.
+(2) Der Beginn einer Verwendung von ELGA gemäß Abs. 1 kann regional und zeitlich, soweit die Nutzung der ELGA-Komponenten (§ 24 GTelG 2012) zur Verarbeitung von ELGA-Gesundheitsdaten technisch möglich ist, gestaffelt erfolgen. ELGA-Gesundheitsdiensteanbieter gemäß Abs. 1 dürfen nach den im Gesundheitstelematikgesetz 2012 geltenden Regeln ELGA regional erproben (Testphasen), bevor ELGA im Echtbetrieb eingesetzt wird.
 (3) Abs. 1 und 2 gelten nur für stationäre Einrichtungen der Pflege (Anlage 1 Teil 2 Z 10 der Gesundheitstelematikverordnung 2013 [GTelV 2013], BGBl. II Nr. 506/2013). § 27 Abs. 2 GTelG 2012 in Verbindung mit § 13 Abs. 3 GTelG 2012 ist bis zur Festlegung des Verwendungsbeginns von ELGA auf die mobile Pflege nicht anzuwenden.
 (4) Sobald ELGA in einer Region erprobt wird bzw. der Echtbetrieb startet, hat auch die ELGA-Ombudsstelle gemäß § 10 ihren Betrieb in dieser Region aufzunehmen.
 (5) Ab 1. Dezember 2015 sind jedenfalls Geburtsdatum und Geburtsort gemäß § 4 Abs. 2 Z 2 bzw. Abs. 3 Z 2 zur eindeutigen Identifikation zu verwenden.
@@ -485,7 +493,7 @@ gültig sein.
 (8) Bis zum Ablauf des 30. Juni 2016 gelten Meldungen gemäß § 17k Abs. 1 auch dann als vollständig, wenn sie die Voraussetzungen des § 17k Abs. 2 nicht erfüllen.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40199718","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
+<!-- {"label":"§ 21a","id":"NOR40213325","since":"2019-02-27"} -->
 
 **Beginn der Speicherverpflichtung für den niedergelassenen Bereich, selbstständige Ambulatorien und Apotheken**
 § 21a. (1) Gemäß § 27 Abs. 3 GTelG 2012 in Verbindung mit § 13 Abs. 3 Z 4 und 5 GTelG 2012 haben Apotheken gemäß § 1 des Apothekengesetzes, RGBl. Nr. 5/1907 und, sofern sie in einem Vertragsverhältnis zu einem Träger der gesetzlichen Sozialversicherung stehen, freiberuflich tätige Ärztinnen und Ärzte gemäß § 3 des Ärztegesetzes 1998 (ÄrzteG 1998), BGBl. I Nr. 169/1998, sowie Gruppenpraxen und selbstständige Ambulatorien gemäß § 3a KAKuG, deren Leistungsspektrum Aufgaben der ärztlichen Berufe im Sinne des § 2 Z 10 GTelG 2012 umfasst, Medikationsdaten (§ 2 Z 9 lit. b GTelG 2012) zu speichern
@@ -514,7 +522,7 @@ gültig sein.
 - 23. ab dem 8. August 2019 in den folgenden Wiener Gemeindebezirken: 1. Bezirk, 3. Bezirk, 4. Bezirk, 5. Bezirk, 6. Bezirk, 7. Bezirk, 8. Bezirk, und 9. Bezirk;
 - 24. ab dem 29. August 2019 in den folgenden Wiener Gemeindebezirken: 16. Bezirk, 17. Bezirk, 18. Bezirk, 19. Bezirk und 20. Bezirk;
 - 25. ab dem 19. September 2019 in den folgenden Wiener Gemeindebezirken: 12. Bezirk, 13. Bezirk, 14. Bezirk, 15. Bezirk und 23. Bezirk.
-(2) Der Beginn der Verpflichtungen gemäß Abs. 1 ist im Einzelfall gehemmt, solange die Nutzung der ELGA-Komponenten (§ 24 GTelG 2012) zur Verwendung von ELGA-Gesundheitsdaten technisch nicht möglich ist.
+(2) Der Beginn der Verpflichtungen gemäß Abs. 1 ist im Einzelfall gehemmt, solange die Nutzung der ELGA-Komponenten (§ 24 GTelG 2012) zur Verarbeitung von ELGA-Gesundheitsdaten technisch nicht möglich ist.
 (3) Unbeschadet der Verpflichtung gemäß § 13 Abs. 3 Z 4 GTelG 2012 in Verbindung mit § 27 Abs. 3 Z 2 und 3 GTelG 2012, gelten die Verpflichtungstermine nach Abs. 1 ausschließlich für Vertragsärztinnen und Vertragsärzte (auch Vertragsgruppenpraxen), soweit sie
 - 1. Ärztinnen oder Ärzte der Allgemeinmedizin oder
 - 2. Fachärztinnen oder Fachärzte einer der internistischen Sonderfächer im Sinne des § 15 Abs. 1 Z 11 Ärztinnen-/Ärzte-Ausbildungsordnung 2015 oder
@@ -541,7 +549,7 @@ gültig sein.
 Für Vertragsärztinnen und Vertragsärzte, die entgegen der schriftlichen Verpflichtungserklärung gemäß Z 2 nach Ablauf der einjährigen Frist in einem aufrechten Vertragsverhältnis zu einem Träger der Krankenversicherung stehen, gilt die Speicherpflicht nach Abs. 1 ab Ende der einjährigen Frist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40199716","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
+<!-- {"label":"§ 22","id":"NOR40213326","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
 
 **6. Abschnitt**
 **Schlussbestimmungen**
@@ -549,6 +557,7 @@ Für Vertragsärztinnen und Vertragsärzte, die entgegen der schriftlichen Verpf
 § 22. (1) Diese Verordnung tritt mit 15. Mai 2015 in Kraft.
 (1a) § 2 Z 2a, 3a, 3b und 6, § 4 Abs. 6 und 8, § 11 Abs. 3, § 13 Abs. 1 Z 3 und 4 sowie Abs 1a bis 1c, § 16, § 17 Abs. 3, die §§ 17a bis 17k samt Überschriften, § 18 Abs. 5, § 19, § 21 Abs. 1a und 8, § 23 sowie die Anlage, in der Fassung der ELGA-Verordnungsnovelle 2015, BGBl. II Nr. 373/2015, treten mit 27. November 2015 in Kraft.
 (1b) § 3 Abs. 1, § 8 Abs. 1 und 3, § 18 Abs. 5, § 21 Abs. 8, die Überschrift des § 21, § 21a sowie die Anlagen, in der Fassung der ELGA-Verordnungsnovelle 2017, BGBl. II Nr. 380/2017, treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
+(1c) § 1 Z 2 lit. d bis f, § 2 Z 1, 3a und 4, § 5 Abs. 2, § 6 Abs. 1, § 8 Abs. 2 Z 4 und Abs. 3, § 9 Abs. 1, § 10 Abs. 1, § 12 Abs. 2, § 14 Abs. 1 Z 1, 2, 4 und 5, § 17 Abs. 3, § 17c Abs. 3, § 17f Abs. 2 und 3, § 17g Abs. 1, § 17j Abs. 1 Z 2, Abs. 2 und 4, § 20, § 21 Abs. 1 und 2 sowie § 21a Abs. 2, in der Fassung der ELGA-Verordnungsnovelle 2018, BGBl. II Nr. 54/2019, treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 (2) Die ELGA-Verordnung (ELGA-VO), BGBl. II Nr. 505/2013, tritt mit Ablauf des 14. Mai 2015 außer Kraft.
 
 ## § 23
