@@ -13,12 +13,18 @@ language_status: "official"
 # Speichelvortestgeräteverordnung 2017
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40191489","since":"2017-03-09"} -->
+<!-- {"label":"§ 1","id":"NOR40213308","since":"2019-02-27","amended_by":"BGBl. II Nr. 53/2019"} -->
 
 **Gerät**
-§ 1. Als zur Überprüfung des Speichels von Fahrzeuglenkern auf das Vorhandensein von Suchtgift im Sinne des § 5 Abs. 9a StVO 1960 geeignetes Gerät wird bestimmt:
-Gerätebezeichnung: Speicheltest P.I.A.² 613S
+§ 1. Als zur Überprüfung des Speichels von Fahrzeuglenkern auf das Vorhandensein von Suchtgift im Sinne des § 5 Abs. 9a StVO geeignete Geräte werden bestimmt:
+- 1. Bezeichnung: Speicheltest; P.I.A.2 613S
 Hersteller: Protzek Gesellschaft für Biomedizinische Technik mbH
+- 2. Bezeichnung: Speicheltest; Dräger Drug Test 5000 STK 5, DrugTest 5000
+Hersteller: Dräger Safety AG und Co.KGaA
+- 3. Bezeichnung: Speicheltest; DrugWipe 5 S,WipeAlyser
+Hersteller: Securetec Detektions-Systeme AG
+- 4. Bezeichnung: Speicheltest; Rapid STAT, Cube Reader
+Hersteller: Mavand Solutions GmbH
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40191490","since":"2017-03-09"} -->
