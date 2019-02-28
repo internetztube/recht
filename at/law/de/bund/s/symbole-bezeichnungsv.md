@@ -19,10 +19,11 @@ language_status: "official"
 § 1. Diese Verordnung bezeichnet im Anhang die Symbole, deren Verwendung gemäß § 2 Abs. 1 Symbole-Gesetz, BGBl. I. Nr. 103/2014, verboten ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40168852","since":"2015-02-12"} -->
+<!-- {"label":"§ 2","id":"NOR40213363","since":"2019-02-28","amended_by":"BGBl. II Nr. 58/2019"} -->
 
 **Inkrafttreten**
-§ 2. Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft.
+§ 2. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft.
+(2) Die Z 15 bis 23 des Anhangs in der Fassung der Verordnung BGBl. II Nr. 58/2019 treten mit 1. März 2019 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40168853","since":"2015-02-12"} -->
