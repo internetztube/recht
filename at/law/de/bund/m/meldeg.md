@@ -13,7 +13,7 @@ language_status: "official"
 # Meldegesetz 1991
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40147361","since":"2016-04-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40211709","since":"2019-03-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Begriffsbestimmungen**
 § 1. (1) Unterkünfte sind Räume, die zum Wohnen oder Schlafen benutzt werden.
@@ -46,7 +46,7 @@ language_status: "official"
 (4) Wer zum Schutz vor Gefährdung seiner körperlichen Unversehrtheit, Freiheit oder sexuellen Selbstbestimmung in einer Wohnung einer Betreuungseinrichtung, die mit einer Gebietskörperschaft eine dem Schutzzweck entsprechende Kooperationsvereinbarung abgeschlossen hat, Unterkunft nimmt, kann an Stelle der Adresse dieser Unterkunft, an der Adresse der Betreuungseinrichtung angemeldet werden, wenn die Betreuungseinrichtung der Meldebehörde das Bestehen einer Kooperationsvereinbarung glaubhaft macht und die Unterkunftnahme des betroffenen Menschen durch die Unterschrift als Unterkunftgeber auf dem Meldezettel bestätigt. Diese Adresse gilt als Abgabestelle im Sinne des Zustellgesetzes, BGBl. Nr. 200/1982; für den betroffenen Menschen ist von Amts wegen eine Auskunftssperre zu verfügen oder zu verlängern.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40211710","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40211889","since":"2019-03-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Unterkunft in Wohnungen; An- oder Ummeldung**
 § 3. (1) Wer in einer Wohnung Unterkunft nimmt, ist innerhalb von drei Tagen danach bei der Meldebehörde anzumelden.
@@ -64,7 +64,7 @@ language_status: "official"
 (2) Erfolgt der Nachweis der Identitätsdaten durch die Vorlage eines Reisedokuments, ist die Meldebehörde ermächtigt, die Daten des Reisedokuments automationsunterstützt zu erfassen und – soweit es sich um Meldedaten gemäß § 1 handelt – im Melderegister weiterzuverarbeiten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40202858","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40211741","since":"2019-03-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Unterkunft in Wohnungen; Abmeldung**
 § 4. (1) Wer seine Unterkunft in einer Wohnung aufgibt, ist innerhalb von drei Tagen davor oder danach bei der Meldebehörde abzumelden.
@@ -74,11 +74,11 @@ language_status: "official"
 (4) Die Meldebehörde hat die Abmeldung auf der schriftlichen Ausfertigung des Gesamtdatensatzes (§ 16) des Betroffenen oder auf dessen Verlangen auf einer Ausfertigung der zuletzt geänderten Meldedaten durch Anbringung des Meldevermerkes zu bestätigen, der dem Meldepflichtigen als Nachweis der Abmeldung zu übergeben ist. Erfolgt eine Abmeldung bei einer gemäß Abs. 2 oder § 3 Abs. 3 zuständigen Meldebehörde, so erfolgt die Berichtigung des Zentralen Melderegisters durch diese; der betroffenen Meldebehörde (Abs. 1) ist im Wege des Zentralen Melderegisters die Möglichkeit zu bieten, sich darüber in Kenntnis zu setzen. Im Falle einer Abmeldung gemäß Abs. 2a tritt an die Stelle des Meldevermerks die Amtssignatur des Bundesministers für Inneres.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40202859","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 4a","id":"NOR40189445","since":"2019-03-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Vornahme der An- und der Abmeldung**
-§ 4a. (1) Die An- und Abmeldung ist erfolgt, sobald der Meldebehörde der entsprechend vollständig ausgefüllte Meldezettel vorliegt. Im Falle einer Abmeldung gemäß § 4 Abs. 2a ist die Abmeldung erfolgt, wenn der Behörde die dem Meldezettel entsprechenden Daten übermittelt wurden.
-(2) Der An- und der Abmeldevermerk bestehen aus der Amtsstampiglie, dem Datum der Anbringung des Vermerks und der Unterschrift des Amtsorgans. Im Falle einer Abmeldung gemäß § 4 Abs. 2a tritt an die Stelle des Abmeldevermerks die Amtssignatur des Bundesministers für Inneres.
+§ 4a. (1) Die An- und Abmeldung ist erfolgt, sobald der Meldebehörde der entsprechend vollständig ausgefüllte Meldezettel vorliegt. Im Falle einer An- oder Ummeldung gemäß § 3 Abs. 1a oder einer Abmeldung gemäß § 4 Abs. 2a ist die An-, Um- oder Abmeldung erfolgt, sobald die Mitteilung über den an-, um- oder abzumeldenden Wohnsitz beim Auftragsverarbeiter eingegangen ist.
+(2) Der An- und der Abmeldevermerk bestehen aus der Amtsstampiglie, dem Datum der Anbringung des Vermerks und der Unterschrift des Amtsorgans. Im Falle einer An- oder Ummeldung gemäß § 3 Abs. 1a oder einer Abmeldung gemäß § 4 Abs. 2a tritt an die Stelle des Meldevermerks die Amtssignatur des Bundesministers für Inneres.
 (3) Die für den Meldepflichtigen bestimmte Ausfertigung der Meldedaten (§§ 3 Abs. 4 sowie 4 Abs. 4) sowie der vorgelegte Meldezettel sind diesem unverzüglich auszufolgen oder zu übermitteln; sie verbleiben bei der Behörde, solange die Identität des zu Meldenden nicht mit der jeweils gebotenen Verlässlichkeit festgestellt ist. Zu Dokumentationszwecken ist die Behörde ermächtigt, eine Ablichtung des Meldezettels aufzubewahren.
 (3a) Kann die Identität des Meldepflichtigen nicht mit der gebotenen Verlässlichkeit festgestellt werden, ist die Meldebehörde ermächtigt, diesen Umstand im Melderegister und im ZMR bei den Identitätsdaten zu verarbeiten. Der diesbezügliche Vermerk „Identität nicht gesichert festgestellt“ ist zu löschen, wenn die Identität festgestellt wurde. Stellen andere Behörden die Identität des Betroffenen fest, haben sie davon die Meldebehörde in Kenntnis zu setzen.
 (4) Ist auf Grund eines vollständig ausgefüllten Meldezettels die Unterkunft des Betroffenen in einem Haus mit mehreren Wohnungen nicht eindeutig einer bestimmten Wohnung zuordenbar, ist die Behörde ermächtigt, eine solche Zuordnung von sich aus durch Ergänzungen des Meldezettels hinsichtlich Stiege und Türnummer vorzunehmen; der Meldepflichtige hat die dazu erforderlichen Angaben zu machen.
@@ -138,7 +138,7 @@ language_status: "official"
 (3) Die Änderung sonstiger Meldedaten kann von der Meldebehörde formlos vorgenommen werden; dem Betroffenen ist eine Ausfertigung der geänderten Meldedaten zu übermitteln.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40169874","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
+<!-- {"label":"§ 12","id":"NOR40211742","since":"2019-03-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Identitätsnachweis und Auskunftspflicht**
 § 12. (1) Zur Überprüfung der Einhaltung der Vorschriften dieses Bundesgesetzes hat der Meldepflichtige auf Verlangen der Meldebehörde oder eines Organs des öffentlichen Sicherheitsdienstes unverzüglich öffentliche Urkunden vorzulegen, die zur Feststellung der Identität des Unterkunftnehmers geeignet sind.
@@ -190,7 +190,7 @@ In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeb
 (2) Die mit der Wohnsitzerklärung ermittelten Daten sind vier Monate nach Einlangen beim Bürgermeister zu löschen, es sei denn, dieser hatte die Einleitung eines Reklamationsverfahrens beantragt. Nach Beendigung eines Reklamationsverfahrens sind die Daten jedenfalls zu löschen. Eine weitere Wohnsitzerklärung darf von einem solchen Menschen in dieser Gemeinde erst nach Ablauf von drei Jahren verlangt werden, es sei denn, dass sich die tatsächlichen Verhältnisse, die für den Mittelpunkt der Lebensbeziehungen des Betroffenen maßgeblich sind, offensichtlich geändert haben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40202864","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40211743","since":"2019-03-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Zentrales Melderegister**
 § 16. (1) Die Meldebehörden sind als gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 Abs. 1 DSGVO ermächtigt, für die Zwecke der Führung des Zentralen Melderegisters ihre Meldedaten – mit Ausnahme der Angaben zum Religionsbekenntnis – samt allenfalls bestehende Auskunftssperren sowie zugehörige Abmeldungen gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Daten in der Datenverarbeitung Zugriff hat, die dieser von den anderen Verantwortlichen zur Verfügung gestellt wurden (Zentrales Melderegister). Die Meldebehörden haben dem Bundesminister für Inneres ihre Meldedaten im Sinne des ersten Satzes zu übermitteln. Der Hauptwohnsitz eines Menschen oder jener Wohnsitz, an dem dieser Mensch zuletzt mit Hauptwohnsitz gemeldet war, kann abgefragt werden, wenn der Anfragende den Menschen durch Vor- und Familiennamen sowie zumindest ein weiteres Merkmal, wie etwa das bPK für die Verwendung im privaten Bereich (§ 14 des EGovernment-Gesetzes – EGovG, BGBl. I Nr. 10/2004), Geburtsdatum, Geburtsort oder einen bisherigen Wohnsitz, im Hinblick auf alle im ZMR verarbeiteten Gesamtdatensätze eindeutig bestimmen kann. Wird dieses bPK zur Identifizierung des Betroffenen angegeben, so muss der Anfragende auch seine eigene Stammzahl zwecks Überprüfung der Richtigkeit des bPK zur Verfügung stellen.
@@ -204,7 +204,7 @@ In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeb
 (8) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 DSGVO sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40202865","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 16a","id":"NOR40211744","since":"2019-03-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Zulässigkeit der Verarbeitung der Daten des Zentralen Melderegisters**
 § 16a. (Anm.: Abs. 1 aufgehoben durch Art. 75 Z 20, BGBl. I Nr. 32/2018)
@@ -246,7 +246,7 @@ innerhalb von fünf Wochen nach dem Ende des Kalenderquartals zu übermitteln.
 (5) Soweit im Zentralen Melderegister gespeicherte personenbezogene Daten zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken übermittelt werden, kommt dem Betroffenen das Recht gemäß Art. 15 DSGVO nicht zu.
 
 ## § 16c
-<!-- {"label":"§ 16c","id":"NOR40202867","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 16c","id":"NOR40211750","since":"2019-03-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Änderungsdienst**
 § 16c. Soweit Organe einer Gebietskörperschaft, Gemeindeverbände, Gerichtskommissäre oder Sozialversicherungsträger zulässigerweise eine mit bPK ausgestattete, personenbezogene Datenverarbeitung führen, kann der Bundesminister für Inneres diese auf Verlangen von Änderungen der im ZMR gespeicherten Daten derart verständigen, dass das verschlüsselte bPK für den jeweiligen Bereich dieses Organs gegen Kostenersatz zur Verfügung gestellt wird. Der Bundesminister für Inneres ist ermächtigt, durch Verordnung insbesondere die nähere organisatorische und technische Ausgestaltung, die Höhe des Kostenersatzes sowie den Zeitpunkt, ab dem der Änderungsdienst zur Verfügung steht, festzulegen. Im Zuge der Aufnahme des Änderungsdienstes kann der Bundesminister für Inneres auf Verlangen zu allen Datensätzen des teilnehmenden Registers, für die ein bPK berechnet wurde, die aktuellen Namen (Familienname, Vornamen), die akademischen Grade, das Geburtsdatum, den Geburtsort, das Geschlecht, die Staatsangehörigkeit und die Wohnadresse aus dem ZMR übermitteln.
