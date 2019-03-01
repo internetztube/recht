@@ -1272,7 +1272,7 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (2) Der Bundesminister für Inneres bezeichnet durch Verordnung die im Sinne des Abs. 1 geschützten grafischen Darstellungen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40204852","since":"2018-08-15","amended_by":"BGBl. I Nr. 55/2018"} -->
+<!-- {"label":"§ 84","id":"NOR40204851","since":"2019-03-01","amended_by":"BGBl. I Nr. 55/2018"} -->
 
 **Sonstige Verwaltungsübertretungen**
 § 84. (1) Wer
@@ -1411,6 +1411,14 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 **Sicherheitsbericht**
 § 93. (1) Die Bundesregierung hat dem National- und dem Bundesrat jährlich den Bericht über die innere Sicherheit zu erstatten.
 (2) Der Sicherheitsbericht enthält einen Bericht über die Vollziehung dieses Bundesgesetzes im abgelaufenen Jahre, der über die Schwerpunkte der Tätigkeit der Sicherheitsbehörden, der Sicherheitsakademie und der Organe des öffentlichen Sicherheitsdienstes Aufschluß gibt. Darüber hinaus enthält der Sicherheitsbericht die Kriminal- und Verurteiltenstatistik dieses Jahres, Angaben über kriminalpolitisch wesentliche Entwicklungen aus der Sicht der Bundesminister für Inneres und für Justiz, das Ergebnis der stichprobenweise vorgenommenen Überprüfung der Gesetzmäßigkeit einzelner DNA-Untersuchungen (§ 67), statistische Angaben über die in diesem Jahr gemäß den §§ 88 bis 90 geführten Verfahren sowie über die gegen Organe des öffentlichen Sicherheitsdienstes erhobenen Vorwürfe aus disziplinar- und strafrechtlicher Sicht. Des Weiteren enthält der Sicherheitsbericht einen Bericht über die Tätigkeiten und Wahrnehmungen des Bundesamtes zur Korruptionsprävention und Korruptionsbekämpfung.
+
+## § 93a
+<!-- {"label":"§ 93a","id":"NOR40202154","since":"2019-03-01","amended_by":"BGBl. I Nr. 29/2018"} -->
+
+**Informationspflicht bei Bildaufnahmen an öffentlichen Orten**
+§ 93a. (1) Rechtsträger des öffentlichen oder privaten Bereichs, soweit letzteren ein öffentlicher Versorgungsauftrag zukommt, die zulässigerweise einen öffentlichen Ort überwachen, sind verpflichtet, die örtlich zuständige Sicherheitsbehörde über die Verwendung von Bildaufnahmegeräten an solchen Orten zu informieren.
+(2) Soweit dies auf Grundlage einer ortsbezogenen Risikoanalyse aus Gründen der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit oder der Strafverfolgung erforderlich ist, hat die Sicherheitsbehörde mit Bescheid eine vier Wochen nicht überschreitende Aufbewahrungsverpflichtung festzulegen.
+(3) Der Verpflichtete gemäß Abs. 2 hat die örtlich zuständige Sicherheitsbehörde zu informieren, sobald die Bildaufnahme an öffentlichen Orten dauerhaft beendet wird.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40206147","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
