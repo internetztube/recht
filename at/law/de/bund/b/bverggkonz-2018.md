@@ -487,7 +487,7 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 § 32. Sofern der Auftraggeber der Ansicht ist, dass die Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung im Oberschwellenbereich zulässig ist, kann der Auftraggeber dem Amt für Veröffentlichungen unter Verwendung des einschlägigen Standardformulars für Bekanntmachungen die Entscheidung bekannt geben, welchem Bieter der Zuschlag erteilt werden soll.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40206592","since":"2018-08-21"} -->
+<!-- {"label":"§ 33","id":"NOR40207107","since":"2019-03-01"} -->
 
 **Bekanntmachungen in Österreich**
 § 33. (1) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz und die Landesregierungen haben für den jeweiligen Vollziehungsbereich durch Verordnung jeweils ein elektronisches Publikationsmedium festzulegen, in welchem der Auftraggeber Bekanntmachungen im Oberschwellenbereich in Österreich zu veröffentlichen hat. In dieser Verordnung sind nähere Festlegungen hinsichtlich der Übermittlung der Bekanntmachungen an das Publikationsmedium sowie der im Zuge der Übermittlung und der Veröffentlichung der Bekanntmachungen zu beachtenden Modalitäten und zu erbringenden Leistungen zu treffen.
@@ -511,7 +511,7 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 (2) Abweichend zu Abs. 1 letzter Satz kann der Auftraggeber die Vergabe von besonderen Dienstleistungskonzessionen gleichzeitig spätestens 48 Tage nach Ende des jeweiligen Jahresquartals gemäß Abs. 1 bekannt geben.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40206595","since":"2018-08-21"} -->
+<!-- {"label":"§ 36","id":"NOR40207108","since":"2019-03-01"} -->
 
 **3. Unterabschnitt**
 **Besondere Bekanntmachungsbestimmungen für den Unterschwellenbereich**
@@ -1190,7 +1190,7 @@ Bis zur Stellung eines Antrages gemäß dem ersten Satz ruht das Verfahren. Ein 
 (2) Über einen Antrag auf Feststellung gemäß § 97 Abs. 1 und 2 ist unverzüglich, längstens jedoch binnen sechs Wochen nach Einlangen des Antrages zu entscheiden.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40206659","since":"2018-08-21"} -->
+<!-- {"label":"§ 100","id":"NOR40207123","since":"2019-03-01"} -->
 
 **Feststellung von Rechtsverstößen, Nichtigerklärung und Verhängung von Sanktionen**
 § 100. (1) Das Bundesverwaltungsgericht hat eine Feststellung gemäß § 78 Abs. 3 Z 1 und Abs. 4 Z 1 nur dann zu treffen, wenn die Rechtswidrigkeit für den Ausgang des Konzessionsvergabeverfahrens von wesentlichem Einfluss war.
@@ -2183,23 +2183,3 @@ Sektorentätigkeiten sind Tätigkeiten zur Nutzung eines geographisch abgegrenzt
 - 14. Bundesbeschaffung Ges. m. b. H.
 - 15. Bundesrechenzentrum Ges. m. b. H
 *) Sofern sich aufgrund einer Änderung des Bundesministeriengesetzes 1986 (BMG), BGBl Nr. 76/1986, Änderungen im Zusammenhang mit den nachfolgend aufgeführten Bundesministerien ergeben, so treten an Stelle der im Anhang genannten Bundesministerien deren Nachfolger. Sofern sich Änderungen im Zusammenhang mit anderen im Anhang genannten zentralen öffentlichen Auftraggebern ergeben, so treten an deren Stelle ihre Rechtsnachfolger.
-
-## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40206691","since":"2018-08-21"} -->
-
-**Anhang IX**
-**Muster für die Bekanntmachung von Konzessionsvergabeverfahren im Unterschwellenbereich**
-- A. Bei Durchführung eines Konzessionsvergabeverfahrens oder eines Verfahrens zur Vergabe von besonderen Dienstleistungskonzessionen hat die Bekanntmachung folgende Angaben zu enthalten:
-- 1. Bezeichnung des Auftraggebers (Name und Anschrift);
-- 2. Kategorie (Baukonzession, Dienstleistungskonzession) sowie Gegenstand der Konzession mit möglichst genauer Angabe von Art und Umfang der Konzession sowie Erfüllungsort und -frist; Umstände, die eine besondere Eignung erfordern.
-- 3. Hinweis auf das allfällige Erfordernis einer behördlichen Entscheidung für die Zulässigkeit der Ausübung einer Tätigkeit in Österreich sowie auf die Verpflichtung gemäß § 15 Abs. 1.
-- 4. Schlusstermin für den Eingang der Teilnahmeanträge bzw. Angebote;
-- 5. Angaben, welche Unterlagen dem Teilnahmeantrag bzw. Angebot beizuschließen sind (insbesondere Eignungsnachweise);
-- 6. Angabe, wo die Konzessionsunterlagen zur Verfügung gestellt werden bzw. wie diese bereitgestellt oder übermittelt werden;
-- 7. Begrenzung der Anzahl der auszuwählenden Bewerber;
-- 8. Angaben zur elektronischen Kommunikation.
-- B. Bei Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung hat die freiwillige Bekanntmachung folgende Angaben zu enthalten:
-- 1. Bezeichnung des Auftraggebers (Name und Anschrift);
-- 2. Kategorie (Baukonzession, Dienstleistungskonzession) sowie Gegenstand der Konzession mit möglichst genauer Angabe von Art und Umfang der Konzession sowie Erfüllungsort und -frist;
-- 3. Bezeichnung des Bieters, welchem der Zuschlag erteilt werden soll (Name und Anschrift);
-- 4. Angabe der maßgeblichen Gründe für die Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung.
