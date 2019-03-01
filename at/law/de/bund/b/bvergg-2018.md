@@ -703,19 +703,18 @@ Anm. 1: gemäß Schwellenwerteverordnung 2018, BGBl. II Nr. 211/2018 ab 21.8.201
 **Direktvergabe mit vorheriger Bekanntmachung**
 § 47. (1) Für die Vergabe von Aufträgen durch öffentliche Auftraggeber im Wege der Direktvergabe mit vorheriger Bekanntmachung gelten ausschließlich der 1. Teil mit Ausnahme des § 2 Z 22, die §§ 4 Abs. 1, 5 bis 10, 13 bis 16, 19 Abs. 1, 20 Abs. 1 bis 4 und 9, 30, 31 Abs. 12, 66, 100, 111, 146 Abs. 1, 150 Abs. 9, der 4. Teil, die §§ 358, 360 Abs. 1 und 5, 361, 362, 364, 365 Abs. 1, 366 Z 2, 369, 370, 372, 373 und der 6. Teil sowie die Vorschriften der Abs. 2 bis 8.
 (2) Eine Direktvergabe mit vorheriger Bekanntmachung ist ausschließlich zulässig, wenn der geschätzte Auftragswert
-- 1. bei Liefer- und Dienstleistungsaufträgen 130 000 Euro und
+- 1. bei Liefer- und Dienstleistungsaufträgen 130 000 Euro (Anm. 1) und
 - 2. bei Bauaufträgen 500 000 Euro
 nicht erreicht.
-(3) Der öffentliche Auftraggeber hat die beabsichtigte Vergabe eines Bau-, Liefer- oder Dienstleistungsauftrages mittels einer Direktvergabe mit vorheriger Bekanntmachung gemäß § 64 Abs. 1 bis 3 bekannt zu machen. Die Bekanntmachung hat zumindest folgende Angaben zu enthalten:
-- 1. Bezeichnung des öffentlichen Auftraggebers,
-- 2. Gegenstand der Leistung sowie Erfüllungsort und Leistungsfrist,
-- 3. Hinweis, wo die Ausschreibungsunterlagen verfügbar sind, und
-- 4. ausdrückliche Bezeichnung als Direktvergabe mit vorheriger Bekanntmachung.
+(3) Der öffentliche Auftraggeber hat die beabsichtigte Vergabe eines Bau-, Liefer- oder Dienstleistungsauftrages mittels einer Direktvergabe mit vorheriger Bekanntmachung gemäß § 64 Abs. 1 und 2 bekannt zu machen.
 (4) Der öffentliche Auftraggeber muss objektive, nicht diskriminierende und mit dem Auftragsgegenstand zusammenhängende Kriterien festlegen, anhand derer die allenfalls vorgesehene Auswahl des Unternehmers bzw. der Unternehmer erfolgt, von dem bzw. denen Angebote eingeholt werden, und anhand derer das erfolgreiche Angebot bestimmt wird.
 (5) Der öffentliche Auftraggeber hat den Unternehmern, die sich um eine Teilnahme am Verfahren zur Direktvergabe mit vorheriger Bekanntmachung beworben oder ein Angebot gelegt haben, unverzüglich nach Zuschlagserteilung mitzuteilen, welchem Unternehmer der Zuschlag erteilt wurde. In dieser Mitteilung ist der Gesamtpreis anzugeben.
 (6) Die Eignung des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen. An Unternehmer, über deren Vermögen ein Insolvenzverfahren eröffnet oder mangels kostendeckenden Vermögens kein Insolvenzverfahren eröffnet wurde oder die sich in Liquidation befinden oder ihre gewerbliche Tätigkeit einstellen, können jedoch Aufträge im Wege der Direktvergabe mit vorheriger Bekanntmachung vergeben werden, wenn ihre Leistungsfähigkeit dazu hinreicht.
 (7) Der öffentliche Auftraggeber hat die Widerrufserklärung den Unternehmern, die sich um eine Teilnahme am Verfahren zur Direktvergabe mit vorheriger Bekanntmachung beworben oder ein Angebot gelegt haben, unverzüglich bereitzustellen bzw. zu übermitteln.
 (8) Der öffentliche Auftraggeber hat alle wesentlichen Festlegungen und Vorgänge im Vergabeverfahren, den Gegenstand und Wert des vergebenen Auftrages, den Namen des Auftragnehmers sowie, sofern der Dokumentationsaufwand wirtschaftlich vertretbar ist, die Prüfung der Preisangemessenheit zu dokumentieren.
+(_________________________
+Anm. 1: gemäß Schwellenwerteverordnung 2025, BGBl. II Nr. 167/2025 ab 22.7.2025 bis 31.3.2026:
+143 000 Euro)
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40207187","since":"2018-10-18"} -->
@@ -807,7 +806,7 @@ Die Bekanntmachung oder die Aufforderung zur Interessensbestätigung muss die In
 
 **Veröffentlichung und Standardisierung von Meta- bzw. Kerndaten**
 § 54. (1) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz kann im Einvernehmen mit dem Bundesminister für Digitalisierung und Wirtschaftsstandort durch Verordnung nähere Festlegungen hinsichtlich der Standardisierung des Kerndatenformates insbesondere in Bezug auf Darstellung, Struktur und Form der Kerndaten gemäß Anhang VIII sowie hinsichtlich der Befüllung der Metadatenfelder erlassen.
-(Anm.: Abs. 2 tritt mit 1.3.2019 in Kraft)
+(2) Das Unternehmensserviceportal hat Informationen gemäß Anhang VIII in einer für natürliche Personen les- und suchbaren Weise anzubieten, wobei insbesondere die Suche nach einzelnen Kerndatenfeldern und nach einer Kombination derselben möglich sein muss. Dieser Dienst ist vom Unternehmensserviceportal im Internet kostenlos, direkt, uneingeschränkt und vollständig sowie grundsätzlich jederzeit zur Verfügung zu stellen. Das Unternehmensserviceportal hat die Informationen gemäß Anhang VIII mindestens einmal täglich aktualisiert anzubieten und die Zeitpunkte der Aktualisierungen auf der Internet-Adresse des Dienstes gemäß dem zweiten Satz bekannt zu machen.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40206756","since":"2018-08-21"} -->
@@ -852,12 +851,11 @@ Eine zusätzliche Veröffentlichung im Beschafferprofil ist zulässig.
 <!-- {"label":"§ 59","id":"NOR40207188","since":"2019-03-01"} -->
 
 **Bekanntmachungen in Österreich**
-§ 59. (1) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz und die Landesregierungen haben für den jeweiligen Vollziehungsbereich durch Verordnung jeweils ein elektronisches Publikationsmedium festzulegen, in welchem der öffentliche Auftraggeber Bekanntmachungen im Oberschwellenbereich in Österreich zu veröffentlichen hat. In dieser Verordnung sind nähere Festlegungen hinsichtlich der Übermittlung der Bekanntmachungen an das Publikationsmedium sowie der im Zuge der Übermittlung und der Veröffentlichung der Bekanntmachungen zu beachtenden Modalitäten und zu erbringenden Leistungen zu treffen.
-(2) Die Verfügbarkeit der Inhalte in den gemäß Abs. 1 festgelegten Publikationsmedien muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
-(3) Der öffentliche Auftraggeber kann Bekanntmachungen zusätzlich veröffentlichen, indem er die Metadaten der Kerndaten von Vergabeverfahren https://www.data.gv.at/ bereitstellt und darin auf die Informationen gemäß dem 1. Abschnitt des Anhanges VIII (Kerndaten für Bekanntmachungen) verweist. Der öffentliche Auftraggeber hat diese Kerndaten in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig zur Verfügung zu stellen.
-(4) Weitere Bekanntmachungen in sonstigen geeigneten Publikationsmedien stehen dem öffentlichen Auftraggeber frei.
-(5) Sofern der öffentliche Auftraggeber der Ansicht ist, dass die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung im Oberschwellenbereich zulässig ist, kann der öffentliche Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, bekanntmachen. Die Verfügbarkeit der Inhalte einer solchen Bekanntmachung muss zumindest für zehn Tage gewährleistet sein.
-(6) Eine Bekanntmachung gemäß Abs. 1, 3, 4 oder 5 darf nicht vor dem Tag der Veröffentlichung durch das Amt für Veröffentlichungen veröffentlicht werden. Die Veröffentlichung darf jedoch jedenfalls dann erfolgen, wenn der öffentliche Auftraggeber nicht binnen 48 Stunden nach Bestätigung des Einganges der Bekanntmachung beim Amt für Veröffentlichungen über die Veröffentlichung unterrichtet wurde. Die Bekanntmachung darf ausschließlich jene Informationen enthalten, die in der an das Amt für Veröffentlichungen abgesendeten Bekanntmachung enthalten sind oder die in einer Vorinformation in einem Beschafferprofil veröffentlicht wurden. Die Bekanntmachung hat das Datum der Absendung der Bekanntmachung an das Amt für Veröffentlichungen bzw. das Datum der Veröffentlichung im Beschafferprofil anzugeben.
+§ 59. (1) Der öffentliche Auftraggeber hat Bekanntmachungen im Oberschwellenbereich zu veröffentlichen, indem er die Metadaten der Kerndaten von Vergabeverfahren https://www.data.gv.at/ bereitstellt und darin auf die Informationen gemäß dem 1. Abschnitt des Anhanges VIII (Kerndaten für Bekanntmachungen) verweist. Der öffentliche Auftraggeber hat diese Kerndaten in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig zur Verfügung zu stellen.
+(2) Die Verfügbarkeit der Metadaten der Kerndaten von Vergabeverfahren und der Kerndaten für Bekanntmachungen muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
+(3) Weitere Bekanntmachungen in sonstigen geeigneten Publikationsmedien stehen dem öffentlichen Auftraggeber frei.
+(4) Sofern der öffentliche Auftraggeber der Ansicht ist, dass die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung im Oberschwellenbereich zulässig ist, kann der öffentliche Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, bekanntmachen. Die Verfügbarkeit der Metadaten der Kerndaten von Vergabeverfahren und der Kerndaten für Bekanntmachungen muss zumindest für zehn Tage gewährleistet sein.
+(5) Eine Bekanntmachung gemäß Abs. 1, 3 oder 4 darf nicht vor dem Tag der Veröffentlichung durch das Amt für Veröffentlichungen veröffentlicht werden. Die Veröffentlichung darf jedoch jedenfalls dann erfolgen, wenn der öffentliche Auftraggeber nicht binnen 48 Stunden nach Bestätigung des Einganges der Bekanntmachung beim Amt für Veröffentlichungen über die Veröffentlichung unterrichtet wurde. Die Bekanntmachung darf ausschließlich jene Informationen enthalten, die in der an das Amt für Veröffentlichungen abgesendeten Bekanntmachung enthalten sind oder die in einer Vorinformation in einem Beschafferprofil veröffentlicht wurden. Die Bekanntmachung hat das Datum der Absendung der Bekanntmachung an das Amt für Veröffentlichungen bzw. das Datum der Veröffentlichung im Beschafferprofil anzugeben.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40206761","since":"2018-08-21"} -->
@@ -912,13 +910,12 @@ gleichzeitig spätestens 30 Tage nach Ende des jeweiligen Jahresquartals gemäß
 <!-- {"label":"§ 64","id":"NOR40207189","since":"2019-03-01"} -->
 
 **Bekanntmachungen in Österreich**
-§ 64. (1) Bekanntmachungen im Unterschwellenbereich haben zumindest die in Anhang XXI angeführten Angaben zu enthalten, sofern diese Angaben nicht bereits in Ausschreibungsunterlagen gemäß § 89 zur Verfügung gestellt werden. Der öffentliche Auftraggeber hat Bekanntmachungen jedenfalls in dem gemäß § 59 Abs. 1 für den jeweiligen Vollziehungsbereich festgelegten Publikationsmedium zu veröffentlichen. Eine Bekanntmachung im Beschafferprofil darf nicht vor Absendung der entsprechenden Bekanntmachung an das für den jeweiligen Vollziehungsbereich festgelegte Publikationsmedium erfolgen. Im Beschafferprofil ist das Datum der Übermittlung an das Publikationsmedium anzugeben.
-(2) Die Verfügbarkeit der Inhalte von Bekanntmachungen gemäß Abs. 1 muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
-(3) Der öffentliche Auftraggeber kann Bekanntmachungen zusätzlich gemäß § 59 Abs. 3 bekannt machen.
-(4) Weitere Bekanntmachungen in sonstigen geeigneten Publikationsmedien stehen dem öffentlichen Auftraggeber frei.
-(5) Sofern dies aufgrund der unionsrechtlichen Grundsätze geboten ist, hat der öffentliche Auftraggeber die Vergabe eines besonderen Dienstleistungsauftrages bekanntzumachen. Von einer Bekanntmachung des Verfahrens kann insbesondere Abstand genommen werden, wenn eine der in den §§ 37 Abs. 1 bzw. 44 Abs. 2 Z 2 genannten Voraussetzungen vorliegt.
-(6) Sofern der öffentliche Auftraggeber der Ansicht ist, dass die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung im Unterschwellenbereich zulässig ist, kann der öffentliche Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, bekanntmachen. Die Verfügbarkeit der Inhalte einer solchen Bekanntmachung muss zumindest für zehn Tage gewährleistet sein.
-(7) Der öffentliche Auftraggeber hat überdies eine vom in der Ausschreibung festgelegten Endzeitpunkt abweichende Einstellung eines dynamischen Beschaffungssystems bekannt zu machen.
+§ 64. (1) Der öffentliche Auftraggeber hat Bekanntmachungen im Unterschwellenbereich zu veröffentlichen, indem er die Metadaten der Kerndaten von Vergabeverfahren https://www.data.gv.at/ bereitstellt und darin auf die Kerndaten für Bekanntmachungen verweist. Der öffentliche Auftraggeber hat diese Kerndaten in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig zur Verfügung zu stellen. Eine Bekanntmachung im Beschafferprofil darf nicht vor Verfügbarkeit der Metadaten der Kerndaten von Vergabeverfahren und der Kerndaten für Bekanntmachung erfolgen. Im Beschafferprofil ist das Datum der Zur-Verfügung-Stellung der Kerndaten anzugeben.
+(2) Die Verfügbarkeit der Metadaten der Kerndaten von Vergabeverfahren und der Kerndaten für Bekanntmachungen muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
+(3) Weitere Bekanntmachungen in sonstigen geeigneten Publikationsmedien stehen dem öffentlichen Auftraggeber frei.
+(4) Sofern dies aufgrund der unionsrechtlichen Grundsätze geboten ist, hat der öffentliche Auftraggeber die Vergabe eines besonderen Dienstleistungsauftrages bekanntzumachen. Von einer Bekanntmachung des Verfahrens kann insbesondere Abstand genommen werden, wenn eine der in den §§ 37 Abs. 1 bzw. 44 Abs. 2 Z 2 genannten Voraussetzungen vorliegt.
+(5) Sofern der öffentliche Auftraggeber der Ansicht ist, dass die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung im Unterschwellenbereich zulässig ist, kann der öffentliche Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, bekanntmachen. Die Verfügbarkeit der Metadaten der Kerndaten von Vergabeverfahren und der Kerndaten für Bekanntmachungen muss zumindest für zehn Tage gewährleistet sein.
+(6) Der öffentliche Auftraggeber hat überdies eine vom in der Ausschreibung festgelegten Endzeitpunkt abweichende Einstellung eines dynamischen Beschaffungssystems bekannt zu machen.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40206766","since":"2018-08-21"} -->
@@ -2436,7 +2433,7 @@ mitzuteilen.
 
 **Verpflichtungen für Sektorenauftraggeber im Bereich der Förderung von Erdöl oder Gas**
 § 183. (1) Dieses Bundesgesetz gilt nicht für Sektorenauftraggeber, die geographisch abgegrenzte Gebiete in Österreich zum Zweck der Förderung von Erdöl oder Gas im Sinne des § 174 nutzen. Bei der Vergabe von Aufträgen haben diese Sektorenauftraggeber ausschließlich die unionsrechtlichen Grundfreiheiten, das Diskriminierungsverbot und die Grundsätze des freien und lauteren Wettbewerbes und der Gleichbehandlung aller Bewerber und Bieter zu beachten. Insbesondere haben diese Sektorenauftraggeber den Unternehmern, die ein Interesse an solchen Aufträgen haben können, ausreichende und rechtzeitige Informationen über die zu vergebenden Aufträge zur Verfügung zu stellen. Der Zuschlag hat aufgrund objektiver, nicht diskriminierender Kriterien zu erfolgen.
-(2) Sektorenauftraggeber im Sinne des Abs. 1 haben dem Amt für Veröffentlichungen jeden vergebenen Auftrag und jede abgeschlossene Rahmenvereinbarung im Oberschwellenbereich bekannt zu geben. Die Bekanntgabe ist dem Amt für Veröffentlichungen unter Verwendung des einschlägigen Standardformulars spätestens 48 Tage nach Zuschlagserteilung oder nach Abschluss der Rahmenvereinbarung zu übermitteln.
+(2) Sektorenauftraggeber im Sinne des Abs. 1 haben dem Amt für Veröffentlichungen jeden vergebenen Auftrag und jede abgeschlossene Rahmenvereinbarung im Oberschwellenbereich bekannt zu geben. Die Bekanntgabe ist dem Amt für Veröffentlichungen unter Verwendung des einschlägigen Standardformulars spätestens 48 Tage nach Zuschlagserteilung oder nach Abschluss der Rahmenvereinbarung zu übermitteln. Der Sektorenauftraggeber hat nach Durchführung eines Vergabeverfahrens jeden vergebenen Auftrag und jede abgeschlossene Rahmenvereinbarung im Oberschwellenbereich bekannt zu geben, indem er die Metadaten der Kerndaten von Vergabeverfahren https://www.data.gv.at/ bereitstellt und darin auf die Informationen gemäß dem 2. Abschnitt des Anhanges VIII (Kerndaten für Bekanntgaben) verweist. Der Sektorenauftraggeber hat die Metadaten der Kerndaten von Vergabeverfahren für mindestens 5 Jahre bereitzustellen und die Kerndaten für Bekanntgaben in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig für mindestens 5 Jahre zur Verfügung zu stellen.
 
 ## § 184
 <!-- {"label":"§ 184","id":"NOR40206885","since":"2018-08-21"} -->
@@ -2763,11 +2760,7 @@ Anm. 1: gemäß Schwellenwerteverordnung 2018, BGBl. II Nr. 211/2018 ab 21.8.201
 - 1. bei Liefer- und Dienstleistungsaufträgen 200 000 Euro und
 - 2. bei Bauaufträgen 500 000 Euro
 nicht erreicht.
-(3) Der Sektorenauftraggeber hat die beabsichtigte Vergabe eines Bau-, Liefer- oder Dienstleistungsauftrages mittels einer Direktvergabe mit vorheriger Bekanntmachung gemäß § 234 Abs. 1 bis 3 bekannt zu machen. Die Bekanntmachung hat zumindest folgende Angaben zu enthalten:
-- 1. Bezeichnung des Sektorenauftraggebers,
-- 2. Gegenstand der Leistung sowie Erfüllungsort und Leistungsfrist,
-- 3. Hinweis, wo die Ausschreibungsunterlagen verfügbar sind, und
-- 4. ausdrückliche Bezeichnung als Direktvergabe mit vorheriger Bekanntmachung.
+(3) Der Sektorenauftraggeber hat die beabsichtigte Vergabe eines Bau-, Liefer- oder Dienstleistungsauftrages mittels einer Direktvergabe mit vorheriger Bekanntmachung gemäß § 234 Abs. 1 und 2 bekannt zu machen.
 (4) Der Sektorenauftraggeber muss objektive, nicht diskriminierende und mit dem Auftragsgegenstand zusammenhängende Kriterien festlegen, anhand derer die allenfalls vorgesehene Auswahl des Unternehmers bzw. der Unternehmer erfolgt, von dem bzw. denen Angebote eingeholt werden, und anhand derer das erfolgreiche Angebot bestimmt wird.
 (5) Der Sektorenauftraggeber hat den Unternehmern, die sich um eine Teilnahme am Verfahren zur Direktvergabe mit vorheriger Bekanntmachung beworben oder ein Angebot gelegt haben, unverzüglich nach Zuschlagserteilung mitzuteilen, welchem Unternehmer der Zuschlag erteilt wurde. In dieser Mitteilung ist der Gesamtpreis anzugeben.
 (6) Die Eignung des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen. An Unternehmer, über deren Vermögen ein Insolvenzverfahren eröffnet oder mangels kostendeckenden Vermögens kein Insolvenzverfahren eröffnet wurde oder die sich in Liquidation befinden oder ihre gewerbliche Tätigkeit einstellen, können jedoch Aufträge im Wege der Direktvergabe mit vorheriger Bekanntmachung vergeben werden, wenn ihre Leistungsfähigkeit dazu hinreicht.
@@ -2879,7 +2872,7 @@ Die Bekanntmachung oder die Aufforderung zur Interessensbestätigung muss die In
 
 **Veröffentlichung und Standardisierung von Meta- bzw. Kerndaten**
 § 223. (1) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz kann im Einvernehmen mit dem Bundesminister für Digitalisierung und Wirtschaftsstandort durch Verordnung nähere Festlegungen hinsichtlich der Standardisierung des Kerndatenformates insbesondere in Bezug auf Darstellung, Struktur und Form der Kerndaten gemäß Anhang VIII sowie hinsichtlich der Befüllung der Metadatenfelder erlassen.
-(Anm.: Abs. 2 tritt mit 1.3.2019 in Kraft)
+(2) Das Unternehmensserviceportal hat Informationen gemäß Anhang VIII in einer für natürliche Personen les- und suchbaren Weise anzubieten, wobei insbesondere die Suche nach einzelnen Kerndatenfeldern und nach einer Kombination derselben möglich sein muss. Dieser Dienst ist vom Unternehmensserviceportal im Internet kostenlos, direkt, uneingeschränkt und vollständig sowie grundsätzlich jederzeit zur Verfügung zu stellen. Das Unternehmensserviceportal hat die Informationen gemäß Anhang VIII mindestens einmal täglich aktualisiert anzubieten und die Zeitpunkte der Aktualisierungen auf der Internet-Adresse des Dienstes gemäß dem zweiten Satz bekannt zu machen.
 
 ## § 224
 <!-- {"label":"§ 224","id":"NOR40206925","since":"2018-08-21"} -->
@@ -2931,12 +2924,11 @@ Eine zusätzliche Veröffentlichung im Beschafferprofil ist zulässig.
 <!-- {"label":"§ 229","id":"NOR40207194","since":"2019-03-01"} -->
 
 **Bekanntmachungen in Österreich**
-§ 229. (1) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz und die Landesregierungen haben für den jeweiligen Vollziehungsbereich durch Verordnung jeweils ein elektronisches Publikationsmedium festzulegen, in welchem der Sektorenauftraggeber Bekanntmachungen im Oberschwellenbereich in Österreich zu veröffentlichen hat. In dieser Verordnung sind nähere Festlegungen hinsichtlich der Übermittlung der Bekanntmachungen an das Publikationsmedium sowie der im Zuge der Übermittlung und der Veröffentlichung der Bekanntmachungen zu beachtenden Modalitäten und zu erbringenden Leistungen zu treffen.
-(2) Die Verfügbarkeit der Inhalte in den gemäß Abs. 1 festgelegten Publikationsmedien muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
-(3) Der Sektorenauftraggeber kann Bekanntmachungen zusätzlich veröffentlichen, indem er die Metadaten der Kerndaten von Vergabeverfahren https://www.data.gv.at/ bereitstellt und darin auf die Informationen gemäß dem 1. Abschnitt des Anhanges VIII (Kerndaten für Bekanntmachungen) verweist. Der Sektorenauftraggeber hat diese Kerndaten in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig zur Verfügung zu stellen.
-(4) Weitere Bekanntmachungen in sonstigen geeigneten Publikationsmedien stehen dem Sektorenauftraggeber frei.
-(5) Sofern der Sektorenauftraggeber der Ansicht ist, dass die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung im Oberschwellenbereich zulässig ist, kann der Sektorenauftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, bekanntmachen. Die Verfügbarkeit der Inhalte einer solchen Bekanntmachung muss zumindest für zehn Tage gewährleistet sein.
-(6) Eine Bekanntmachung gemäß Abs. 1, 3, 4 oder 5 darf nicht vor dem Tag der Veröffentlichung durch das Amt für Veröffentlichungen veröffentlicht werden. Die Veröffentlichung darf jedoch jedenfalls dann erfolgen, wenn der Sektorenauftraggeber nicht binnen 48 Stunden nach Bestätigung des Einganges der Bekanntmachung beim Amt für Veröffentlichungen über die Veröffentlichung unterrichtet wurde. Die Bekanntmachung darf ausschließlich jene Informationen enthalten, die in der an das Amt für Veröffentlichungen abgesendeten Bekanntmachung enthalten sind oder die in einer regelmäßigen nichtverbindlichen Bekanntmachung in einem Beschafferprofil veröffentlicht wurden. Die Bekanntmachung hat das Datum der Absendung der Bekanntmachung an das Amt für Veröffentlichungen bzw. das Datum der Veröffentlichung im Beschafferprofil anzugeben.
+§ 229. (1) Der Sektorenauftraggeber hat Bekanntmachungen im Oberschwellenbereich zu veröffentlichen, indem er die Metadaten der Kerndaten von Vergabeverfahren https://www.data.gv.at/ bereitstellt und darin auf die Informationen gemäß dem 1. Abschnitt des Anhanges VIII (Kerndaten für Bekanntmachungen) verweist. Der Sektorenauftraggeber hat diese Kerndaten in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig zur Verfügung zu stellen.
+(2) Die Verfügbarkeit der Metadaten der Kerndaten von Vergabeverfahren und der Kerndaten für Bekanntmachungen muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
+(3) Weitere Bekanntmachungen in sonstigen geeigneten Publikationsmedien stehen dem Sektorenauftraggeber frei.
+(4) Sofern der Sektorenauftraggeber der Ansicht ist, dass die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung im Oberschwellenbereich zulässig ist, kann der Sektorenauftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, bekanntmachen. Die Verfügbarkeit der Metadaten der Kerndaten von Vergabeverfahren und der Kerndaten für Bekanntmachungen muss zumindest für zehn Tage gewährleistet sein.
+(5) Eine Bekanntmachung gemäß Abs. 1, 3 oder 4 darf nicht vor dem Tag der Veröffentlichung durch das Amt für Veröffentlichungen veröffentlicht werden. Die Veröffentlichung darf jedoch jedenfalls dann erfolgen, wenn der Sektorenauftraggeber nicht binnen 48 Stunden nach Bestätigung des Einganges der Bekanntmachung beim Amt für Veröffentlichungen über die Veröffentlichung unterrichtet wurde. Die Bekanntmachung darf ausschließlich jene Informationen enthalten, die in der an das Amt für Veröffentlichungen abgesendeten Bekanntmachung enthalten sind oder die in einer regelmäßigen nichtverbindlichen Bekanntmachung in einem Beschafferprofil veröffentlicht wurden. Die Bekanntmachung hat das Datum der Absendung der Bekanntmachung an das Amt für Veröffentlichungen bzw. das Datum der Veröffentlichung im Beschafferprofil anzugeben.
 
 ## § 230
 <!-- {"label":"§ 230","id":"NOR40206931","since":"2018-08-21"} -->
@@ -2997,13 +2989,12 @@ gleichzeitig spätestens 30 Tage nach Ende des jeweiligen Jahresquartals gemäß
 <!-- {"label":"§ 234","id":"NOR40207195","since":"2019-03-01"} -->
 
 **Bekanntmachungen in Österreich**
-§ 234. (1) Bekanntmachungen im Unterschwellenbereich haben zumindest die in Anhang XXI angeführten Angaben zu enthalten, sofern diese Angaben nicht bereits in Ausschreibungsunterlagen gemäß § 260 zur Verfügung gestellt werden. Der Sektorenauftraggeber hat Bekanntmachungen jedenfalls in dem gemäß § 229 Abs. 1 für den jeweiligen Vollziehungsbereich festgelegten Publikationsmedium zu veröffentlichen. Eine Bekanntmachung im Beschafferprofil darf nicht vor Absendung der entsprechenden Bekanntmachung an das für den jeweiligen Vollziehungsbereich festgelegte Publikationsmedium erfolgen. Im Beschafferprofil ist das Datum der Übermittlung an das Publikationsmedium anzugeben.
-(2) Die Verfügbarkeit der Inhalte von Bekanntmachungen gemäß Abs. 1 muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
-(3) Der Sektorenauftraggeber kann Bekanntmachungen zusätzlich gemäß § 229 Abs. 3 bekannt machen.
-(4) Weitere Bekanntmachungen in sonstigen geeigneten Publikationsmedien stehen dem Sektorenauftraggeber frei.
-(5) Sofern dies aufgrund der unionsrechtlichen Grundsätze geboten ist, hat der Sektorenauftraggeber die Vergabe eines besonderen Dienstleistungsauftrages bekanntzumachen. Von einer Bekanntmachung des Verfahrens kann insbesondere Abstand genommen werden, wenn eine der in § 206 für Dienstleistungsaufträge genannten Voraussetzungen für die Durchführung eines Verhandlungsverfahrens ohne vorherige Bekanntmachung vorliegt.
-(6) Sofern der Sektorenauftraggeber der Ansicht ist, dass die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung im Unterschwellenbereich zulässig ist, kann der Sektorenauftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, bekanntmachen. Die Verfügbarkeit der Inhalte einer solchen Bekanntmachung muss zumindest für zehn Tage gewährleistet sein.
-(7) Der Sektorenauftraggeber hat überdies eine vom in der Ausschreibung festgelegten Endzeitpunkt abweichende Einstellung eines dynamischen Beschaffungssystems bzw. eines Prüfsystems bekannt zu machen.
+§ 234. (1) Der Sektorenauftraggeber hat Bekanntmachungen im Unterschwellenbereich zu veröffentlichen, indem er die Metadaten der Kerndaten von Vergabeverfahren https://www.data.gv.at/ bereitstellt und darin auf die Kerndaten für Bekanntmachungen verweist. Der Sektorenauftraggeber hat diese Kerndaten in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig zur Verfügung zu stellen. Eine Bekanntmachung im Beschafferprofil darf nicht vor Verfügbarkeit der Metadaten der Kerndaten von Vergabeverfahren und der Kerndaten für Bekanntmachung erfolgen. Im Beschafferprofil ist das Datum der Zur-Verfügung-Stellung der Kerndaten anzugeben.
+(2) Die Verfügbarkeit der Metadaten der Kerndaten von Vergabeverfahren und der Kerndaten für Bekanntmachungen muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
+(3) Weitere Bekanntmachungen in sonstigen geeigneten Publikationsmedien stehen dem Sektorenauftraggeber frei.
+(4) Sofern dies aufgrund der unionsrechtlichen Grundsätze geboten ist, hat der Sektorenauftraggeber die Vergabe eines besonderen Dienstleistungsauftrages bekanntzumachen. Von einer Bekanntmachung des Verfahrens kann insbesondere Abstand genommen werden, wenn eine der in § 206 für Dienstleistungsaufträge genannten Voraussetzungen für die Durchführung eines Verhandlungsverfahrens ohne vorherige Bekanntmachung vorliegt.
+(5) Sofern der Sektorenauftraggeber der Ansicht ist, dass die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung im Unterschwellenbereich zulässig ist, kann der Sektorenauftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, bekanntmachen. Die Verfügbarkeit der Metadaten der Kerndaten von Vergabeverfahren und der Kerndaten für Bekanntmachungen muss zumindest für zehn Tage gewährleistet sein.
+(6) Der Sektorenauftraggeber hat überdies eine vom in der Ausschreibung festgelegten Endzeitpunkt abweichende Einstellung eines dynamischen Beschaffungssystems bzw. eines Prüfsystems bekannt zu machen.
 
 ## § 235
 <!-- {"label":"§ 235","id":"NOR40206936","since":"2018-08-21"} -->
@@ -4403,11 +4394,13 @@ Bis zur Stellung eines Antrages gemäß dem ersten Satz ruht das Verfahren. Ein 
 (6) Das Bundesverwaltungsgericht hat von einer Nichtigerklärung des Vertrages gemäß Abs. 3 oder einer Aufhebung des Vertrages gemäß den Abs. 4 im Unterschwellenbereich abzusehen, wenn der Auftraggeber dies beantragt hat und das Interesse des Auftraggebers an der Aufrechterhaltung des Vertragsverhältnisses das Interesse des Antragstellers an der Beendigung des Vertragsverhältnisses – auch unter der Berücksichtigung der allfällig betroffenen öffentlichen Interessen – überwiegt.
 (7) Die Abs. 2 bis 6 gelten nur, wenn der Antrag gemäß § 353 Abs. 1 Z 2 bis 4 binnen sechs Monaten ab dem auf die Zuschlagserteilung folgenden Tag eingebracht wurde. Abweichend vom ersten Satz gelten die Abs. 2 bis 6 nur, wenn
 - 1. ein Antrag gemäß § 353 Abs. 1 Z 2 bis 4 – sofern es sich beim Antragsteller um einen im Vergabeverfahren verbliebenen Bieter handelt – binnen 30 Tagen ab dem Tag der Übermittlung bzw. Bereitstellung der Mitteilung gemäß den § 144 Abs. 2 oder § 306 Abs. 2, bzw.
-- 2. ein Antrag gemäß § 353 Abs. 1 Z 2 – sofern es sich beim Antragsteller nicht um einen im Vergabeverfahren verbliebenen Bieter handelt – binnen 30 Tagen ab der erstmaligen Verfügbarkeit einer Bekanntgabe gemäß § 61 Abs. 1 oder 2 bzw. § 231 Abs. 1 oder 2
+- 2. ein Antrag gemäß § 353 Abs. 1 Z 2 – sofern es sich beim Antragsteller nicht um einen im Vergabeverfahren verbliebenen Bieter handelt – binnen 30 Tagen ab der erstmaligen Verfügbarkeit einer Bekanntgabe
+  - a) im Oberschwellenbereich gemäß § 61 Abs. 1 oder 2 und § 62 Abs. 1 oder 2 bzw. § 231 Abs. 1 oder 2 und § 232 Abs. 1 oder 2 bzw.
+  - b) im Unterschwellenbereich gemäß § 66 Abs. 1 oder 2 bzw. § 237 Abs. 1 oder 2
 eingebracht wurde.
 (8) Die Abs. 2 bis 7 gelten nicht im Fall eines Antrages gemäß § 353 Abs. 1 Z 2, sofern der Auftraggeber in zulässiger Weise die entsprechend begründete Entscheidung
-- 1. im Oberschwellenbereich gemäß § 58 und § 59 Abs. 5 bzw. § 227 und § 229 Abs. 5 bzw.
-- 2. im Unterschwellenbereich gemäß § 64 Abs. 6 bzw. § 234 Abs. 6
+- 1. im Oberschwellenbereich gemäß § 58 und § 59 Abs. 4 bzw. § 227 und § 229 Abs. 4 bzw.
+- 2. im Unterschwellenbereich gemäß § 64 Abs. 5 bzw. § 234 Abs. 5
 bekannt gemacht hat und der Zuschlag nach Ablauf einer Frist von zehn Tagen nach der erstmaligen Verfügbarkeit der Bekanntmachung erteilt worden ist.
 (9) Wenn das Bundesverwaltungsgericht von der Nichtigerklärung oder Aufhebung des Vertrages abgesehen hat, oder den Vertrag nur teilweise, mit dem Zeitpunkt seiner Entscheidung oder zu einem späteren Zeitpunkt aufgehoben hat, dann ist eine Geldbuße über den Auftraggeber zu verhängen, die wirksam, angemessen und abschreckend sein muss. Dasselbe gilt für jene Fälle, in denen der Antrag gemäß § 353 Abs. 1 Z 2 bis 4 nach den in Abs. 7 genannten Fristen eingebracht wurde und das Bundesverwaltungsgericht eine Rechtswidrigkeit feststellt. Hat eine zentrale Beschaffungsstelle ein Vergabeverfahren oder Teile eines Vergabeverfahrens als vergebende Stelle durchgeführt, ist die Geldbuße abweichend vom ersten Satz über die zentrale Beschaffungsstelle zu verhängen, wenn die von ihr gesetzten Handlungen für die Feststellung der Rechtsverstöße von wesentlichem Einfluss waren.
 (10) Die Höchstgrenze für eine Geldbuße beträgt 20%, im Unterschwellenbereich 10% der Auftragssumme. Wird ein Vertrag trotz festgestellter Rechtswidrigkeit nur teilweise, mit dem Zeitpunkt der Entscheidung des Bundesverwaltungsgerichtes oder zu einem späteren Zeitpunkt aufgehoben, ist die Höchstgrenze von jenem Teil der Auftragssumme des Vertrages zu berechnen, der dem Teil des Vertrages entspricht, der nicht aufgehoben wurde. Das Bundesverwaltungsgericht hat bei der Verhängung der Geldbuße die Schwere des Verstoßes, die Vorgangsweise des Auftraggebers sowie sinngemäß die Erschwerungs- und Milderungsgründe gemäß § 5 des Verbandsverantwortlichkeitsgesetzes – VbVG, BGBl. I Nr. 151/2005, heranzuziehen. Geldbußen fließen dem Fonds zur Förderung der wissenschaftlichen Forschung (§ 2 des Forschungs- und Technologieförderungsgesetzes – FTFG, BGBl. Nr. 434/1982) zu.
@@ -5208,7 +5201,60 @@ Format und Verfahren für die elektronische Übermittlung von Bekanntmachungen s
   - k) URL auf bzw. Informationen über den Zugang zu Ausschreibungsunterlagen
   - l) Tag der erstmaligen Verfügbarkeit der Bekanntmachung (TT/MM/JJJJ)
   - m) Angabe des Zeitpunktes der letzten Änderung der Ausschreibung (TT/MM/JJJJ, hh:mm)
-(Anm.: Abschnitt 2 tritt mit 1.3.2019 in Kraft)
+**2. Abschnitt**
+**Kerndaten für die Bekanntgabe**
+- 1. Kerndaten für die Bekanntgabe von vergebenen Aufträgen und abgeschlossenen Rahmenvereinbarungen
+  - a) Bei Aufträgen im Sektorenbereich: Angabe, ob mit dieser Bekanntgabe die Vergabe von Dienstleistungsaufträgen auf dem Gebiet der Forschung und Entwicklung bekannt gegeben wird und dabei die Angaben beschränkt werden
+  - b) Name des Auftraggebers, der die Leistung beschafft bzw. die Rahmenvereinbarung abgeschlossen hat (alle Auftraggeber, die die Leistung beschafft bzw. die Rahmenvereinbarung abgeschlossen haben, und deren Information gemäß lit. c und d sind in dem entsprechenden Kerndatenfeld anzugeben)
+  - c) Stammzahl des Auftraggebers gemäß § 6 EGovG sowie eine eindeutige, vom Auftraggeber vergebene Geschäftszahl des Vergabeverfahrens (Stammzahl-Geschäftszahl)
+  - d) Angabe des Vollziehungsbereiches, dem der Auftraggeber zuzurechnen ist (Bund, Bgld, Ktn, NÖ, OÖ, Sbg, Stmk, T, Vbg, W)
+  - e) Angabe, ob der geschätzte Auftragswert im Ober- oder im Unterschwellenbereich lag (OSB, USB)
+  - f) Name des Auftragnehmers oder der Partei der Rahmenvereinbarung
+  - g) Stammzahl des Auftragnehmers oder der Partei der Rahmenvereinbarung gemäß § 6 EGovG (wenn vorhanden; nicht anzugeben bei natürlichen Personen)
+  - h) CPV-Code Hauptteil bzw. Hauptteile
+  - i) CPV-Code Zusatzteil bzw. Zusatzteile (sofern vorhanden)
+  - j) Art des Auftrages (Bau-, Liefer- oder Dienstleistungsauftrag)
+  - k) Bezeichnung des Auftrages bzw. der Rahmenvereinbarung
+  - l) Kurze Beschreibung des Auftrages bzw. der Rahmenvereinbarung
+  - m) Auftragswert des Auftrages bzw. Wertumfang der Rahmenvereinbarung ohne Umsatzsteuer in Euro
+  - n) Tag des Vertragsabschlusses bzw. des Abschlusses der Rahmenvereinbarung (TT/MM/JJJJ)
+  - o) Bei Zielschuldverhältnissen: in Aussicht genommener Erfüllungszeitpunkt (TT/MM/JJJJ)
+  - p) Bei Dauerschuldverhältnissen oder Rahmenvereinbarungen: Laufzeit des Vertrages bzw. Laufzeit der Rahmenvereinbarung (in Monaten oder Tagen)
+  - q) Bezeichnung der Verfahrensart (offenes Verfahren, nicht offenes Verfahren mit vorheriger Bekanntmachung, nicht offenes Verfahren ohne vorherige Bekanntmachung, Verhandlungsverfahren mit vorheriger Bekanntmachung, Verhandlungsverfahren ohne vorherige Bekanntmachung, wettbewerblicher Dialog, Innovationspartnerschaft, besonderer Dienstleistungsauftrag mit vorheriger Bekanntmachung, besonderer Dienstleistungsauftrag ohne vorherige Bekanntmachung, dynamisches Beschaffungssystem, Direktvergabe mit vorheriger Bekanntmachung, Direktvergabe)
+  - r) Angabe, ob es sich bei der Bekanntgabe um die Bekanntgabe des Abschlusses einer Rahmenvereinbarung handelt
+  - s) Anzahl der eingegangenen Angebote
+  - t) Im Oberschwellenbereich: Anzahl der Klein- und Mittelunternehmen (KMU) gemäß der Empfehlung 2003/361/EG, die Angebote abgegeben haben (einschließlich KMU in Arbeits- oder Bietergemeinschaften)
+  - u) Angabe, ob der bzw. zumindest ein Auftragnehmer ein KMU ist
+- 2. Kerndaten für die Bekanntgabe von Wettbewerben
+  - a) Name des Auftraggebers, der den Wettbewerb durchgeführt hat (alle Auftraggeber, die den Wettbewerb durchgeführt haben, und deren Information gemäß lit. b und c sind in dem entsprechenden Kerndatenfeld anzugeben)
+  - b) Stammzahl des Auftraggebers gemäß § 6 EGovG sowie eine eindeutige, vom Auftraggeber vergebene Geschäftszahl des Vergabeverfahrens (Stammzahl-Geschäftszahl)
+  - c) Angabe des Vollziehungsbereiches, dem der Auftraggeber zuzurechnen ist (Bund, Bgld, Ktn, NÖ, OÖ, Sbg, Stmk, T, Vbg, W)
+  - d) Angabe, ob der geschätzte Auftragswert bzw. die Summe der Preisgelder und Zahlungen im Ober- oder im Unterschwellenbereich lag (OSB, USB)
+  - e) Name des Gewinners des Wettbewerbes
+  - f) Stammzahl des Gewinners gemäß § 6 EGovG (wenn vorhanden; nicht anzugeben bei natürlichen Personen)
+  - g) CPV-Code Hauptteil bzw. Hauptteile
+  - h) CPV-Code Zusatzteil bzw. Zusatzteile (sofern vorhanden)
+  - i) Bezeichnung des Wettbewerbes
+  - j) Kurze Beschreibung des Wettbewerbes
+  - k) Preisgeld bzw. Summe der Preisgelder ohne Umsatzsteuer in Euro
+  - l) Bezeichnung der Verfahrensart (offener Ideenwettbewerb, offener Realisierungswettbewerb, nicht offener Ideenwettbewerb, nicht offener Realisierungswettbewerb, geladener Ideenwettbewerb, geladener Realisierungswettbewerb)
+  - m) Anzahl der Teilnehmer am Wettbewerb
+  - n) Im Oberschwellenbereich: Anzahl der beteiligten KMU
+  - o) Angabe, ob der bzw. zumindest ein Gewinner ein KMU ist
+- 3. Kerndaten für die Bekanntgabe der Änderung von vergebenen Aufträgen und abgeschlossenen Rahmenvereinbarungen gemäß § 365 Abs. 4
+  - a) Name des Auftraggebers, der die Leistung beschafft bzw. die Rahmenvereinbarung abgeschlossen hat (alle Auftraggeber, die die Leistung beschafft bzw. die Rahmenvereinbarung abgeschlossen haben, und deren Information gemäß lit. b sind in dem entsprechenden Kerndatenfeld anzugeben)
+  - b) Stammzahl des Auftraggebers gemäß § 6 EGovG sowie eine eindeutige, vom Auftraggeber vergebene Geschäftszahl des Vergabeverfahrens (Stammzahl-Geschäftszahl)
+  - c) Name des Auftragnehmers oder der Partei der Rahmenvereinbarung der zusätzlichen bzw. der geänderten Leistung
+  - d) Stammzahl des Auftragnehmers oder der Partei der Rahmenvereinbarung gemäß § 6 EGovG (wenn vorhanden; nicht anzugeben bei natürlichen Personen)
+  - e) CPV-Code Hauptteil bzw. Hauptteile der zusätzlichen bzw. der geänderten Leistung
+  - f) CPV-Code Zusatzteil bzw. Zusatzteile der zusätzlichen bzw. der geänderten Leistung (sofern vorhanden)
+  - g) Art des zusätzlichen bzw. geänderten Auftrages (Bau-, Liefer- oder Dienstleistungsauftrag)
+  - h) Bezeichnung des Auftrages bzw. der Rahmenvereinbarung und der zusätzlichen bzw. geänderten Leistungen
+  - i) Kurze Beschreibung des Auftrages bzw. der Rahmenvereinbarung und der zusätzlichen bzw. geänderten Leistungen
+  - j) Beschreibung der Gründe für die Notwendigkeit zusätzlicher bzw. geänderter Leistungen
+  - k) Auftragswert des Auftrages bzw. Wertumfang der Rahmenvereinbarung ohne Umsatzsteuer in Euro, vor der Änderung
+  - l) Auftragswert der zusätzlichen bzw. der geänderten Leistung
+  - m) Angabe, ob der bzw. zumindest ein Auftragnehmer der zusätzlichen bzw. geänderten Leistung ein KMU ist
 
 ## Anl. 9
 <!-- {"label":"Anl. 9","id":"NOR40207092","since":"2018-08-21"} -->
