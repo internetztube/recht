@@ -320,7 +320,7 @@ des Antragstellers zum Zwecke der Einbringung dieser Daten in den Reisepass oder
 (6) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen sind drei Jahre lang aufzubewahren.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40202667","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 22b","id":"NOR40211756","since":"2019-03-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Verarbeitung personenbezogener Daten im Rahmen der zentralen Evidenz**
 § 22b. (1) Die Passbehörden sind als gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 Abs. 1 DSGVO ermächtigt, die für die Wahrnehmung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben erforderlichen personenbezogenen Daten nach § 22a Abs. 1 mit Ausnahme der lit. k sowie ab dem Zeitpunkt der Ausstellung
@@ -344,6 +344,8 @@ Zweck dieser Verarbeitung ist die Feststellung der Identität von Personen und d
 (4) Über Anfrage im Einzelfall dürfen gemäß Abs. 1 und 2 verarbeitete Daten bestimmter Personen an die Passbehörden für Zwecke von Verfahren nach diesem Bundesgesetz, an die Sicherheitsbehörden, ordentliche Gerichte und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege übermittelt werden. Im Falle der Einräumung einer Möglichkeit zum automatisierten Abruf der personenbezogenen Daten ist ein solcher nur anhand der in § 22a Abs. 3 genannten Suchkriterien zu gestatten. Sonst sind Übermittlungen nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
 (5) Die Protokollierungsregelungen des § 22a Abs. 6 finden auch auf die zentralen Evidenzen nach Abs. 1 und 2 dieser Bestimmung Anwendung.
 (6) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 DSGVO sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
+(7) Der Bundesminister für Inneres hat auf ein unter Verwendung der Funktion Bürgerkarte gestelltes Verlangen des Betroffenen einen Vermerk, dass der Betroffene rechtzeitig über den Ablauf der Gültigkeitsdauer seines Reisedokumentes informiert wird, in der zentralen Evidenz zu verarbeiten und den Betroffenen in angemessener Zeit vor Ablauf der Gültigkeitsdauer seines Reisedokumentes zu verständigen. Eine Verständigung hat zu unterbleiben und der diesbezügliche Vermerk ist zu löschen, sofern der Betroffene dies verlangt. Der Bundesminister für Inneres ist ermächtigt, einen späteren Zeitpunkt, ab dem Betroffene über den Ablauf der Gültigkeitsdauer ihrer Reisedokumente verständigt werden können, durch Verordnung festzulegen.
+(8) Die Staatsbürgerschaftsbehörde ist ermächtigt und auf Anfrage verpflichtet, der Behörde Daten, über die sie rechtmäßig verfügt und die für Verfahren oder für die Einleitung eines Verfahrens nach diesem Bundesgesetz benötigt werden, zu übermitteln. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
 
 ## § 22c
 <!-- {"label":"§ 22c","id":"NOR40202668","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
