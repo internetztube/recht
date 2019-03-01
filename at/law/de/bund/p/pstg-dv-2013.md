@@ -39,10 +39,10 @@ language_status: "official"
 (6) Sofern das Religionsbekenntnis nicht bereits bei der Anzeige der Geburt von den Betroffenen von sich aus bekanntgegeben wurde, hat die Personenstandsbehörde auf die Möglichkeit der freiwilligen Bekanntgabe des Religionsbekenntnisses hinzuweisen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40157684","since":"2013-11-01"} -->
+<!-- {"label":"§ 3","id":"NOR40213373","since":"2019-03-01","amended_by":"BGBl. II Nr. 59/2019"} -->
 
 **Belehrung**
-§ 3. (1) Die Eltern sind auf die Rechtsvorschriften über die Namensführung ihrer Kinder hinzuweisen. Kindesnamensrechtliche Erklärungen sind zu beurkunden und einzutragen.
+§ 3. (1) Die Eltern sind auf die Rechtsvorschriften über die Namensführung ihrer Kinder hinzuweisen. Diese Belehrung entfällt bei der Abgabe von kindesnamensrechtlichen Erklärungen unter Verwendung der Funktion Bürgerkarte (§§ 4 ff E-GovG) gemäß § 13 Abs. 4 und § 38 Abs. 5 PStG 2013. Kindesnamensrechtliche Erklärungen sind zu beurkunden und einzutragen.
 (2) Die Eintragung hat den Personenstand zum Zeitpunkt der Geburt darzustellen.
 
 ## § 4
@@ -313,35 +313,37 @@ language_status: "official"
 (4) Über die letzte Eheschließung oder die letzte eingetragene Partnerschaft hinaus ist nur auf Verlangen nachzuerfassen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40202391","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
+<!-- {"label":"§ 33","id":"NOR40213374","since":"2019-03-01","amended_by":"BGBl. II Nr. 59/2019"} -->
 
 **8. Abschnitt**
-**Abfrage des Sterbedatums**
+**Abfrage von Personenstandsdaten**
 **Abfrage**
-§ 33. (1) Soweit eine Person nach dem 1. November 2013 verstorben ist oder der Sterbefall gesichert nacherfasst wurde, und sie durch Namen oder ein zusätzliches Merkmal, wie etwa das Geburtsdatum, eindeutig bestimmt werden kann, ist über das Datum und den Ort des Todes Auskunft zu erteilen:
+§ 33. (1) Soweit der Tod einer Person nach dem 1. November 2014 beurkundet oder der Sterbefall gesichert nacherfasst wurde, und diese Person durch Namen und ein zusätzliches Merkmal, wie etwa das Geburtsdatum, eindeutig bestimmt werden kann, ist über das Datum und den Ort des Todes Auskunft zu erteilen:
 - 1. jeder Person durch die Personenstandsbehörde auf Verlangen gegen Nachweis der Identität;
 - 2. jeder Person nach Maßgabe der technischen Möglichkeiten im Datenfernverkehr unter Verwendung der Bürgerkarte (§§ 4 ff E-GovG);
 - 3. nach Maßgabe der technischen Möglichkeiten den gemäß § 16a Abs. 5 MeldeG zur Abfrage im ZMR Berechtigten;
 - 4. den nach Maßgabe der technischen Möglichkeiten sonstigen auf Antrag Abfrageberechtigten.
-(2) Personen nach Abs. 1 Z 4 haben einen Antrag im Wege des gemäß § 16 benannten Zuständigen an den Bundesminister für Inneres zu richten. Dieser Antrag hat den Hinweis zu enthalten, dass die beantragende Stelle in die notwendigen technischen und organisatorischen Vorgaben des Bundesministers für Inneres für die Einräumung einer Abfrageberechtigung einwilligt. Darüber hinaus ist nachzuweisen, dass der Antragsteller zur Verarbeitung dieser personenbezogenen Daten berechtigt ist.
-(3) Scheint bei einer Abfrage nach Abs. 1 der gesuchte Mensch im ZPR nicht als verstorben auf, so hat die Auskunft zu lauten: „Es liegen über den/die Gesuchte(n) keine Sterbedaten vor.“ Treffen die Angaben dessen, der die Abfrage durchgeführt hat, auf mehr als einen Datensatz im ZPR zu, hat die Auskunft der Personenstandsbehörde zu lauten: „Auf Grund der Angaben zur Identität ist der/die Gesuchte nicht eindeutig bestimmbar; es kann keine Auskunft erteilt werden.“
-(4) Bei einer Abfrage durch die in Abs. 1 Z 1 bis 4 genannten Abfrageberechtigten ist bis zum Abschluss der Nacherfassung zusätzlich zu den Namen das Geburtsdatum als Abfragekriterium zu verwenden. Bei Abfragen der in Abs. 1 Z 2 und 3 genannten Abfrageberechtigten kann eine Anfrage auch ohne Eingabe eines Geburtsdatums durchgeführt werden, wenn der Gesuchte zunächst durch eine Abfrage im ZMR eindeutig bestimmt werden kann.
+(1a) Für Personenstandsfälle, die ab dem 1. November 2014 im ZPR eingetragen oder gesichert nacherfasst wurden, können Abfragen von berechtigten Personen (§ 52 PStG 2013) im Datenfernverkehr unter Verwendung der Funktion Bürgerkarte (§§ 4 ff E-GovG) durchgeführt und Registerauszüge im Sinne des § 58 Abs. 1 Z 1 PStG 2013 ausgestellt werden.
+(2) Personen nach Abs. 1 oder 1a Z 4 und Abs. 1a haben einen Antrag im Wege des gemäß § 16 benannten Zuständigen an den Bundesminister für Inneres zu richten. Dieser Antrag hat den Hinweis zu enthalten, dass die beantragende Stelle in die notwendigen technischen und organisatorischen Vorgaben des Bundesministers für Inneres für die Einräumung einer Abfrageberechtigung einwilligt. Darüber hinaus ist nachzuweisen, dass der Antragsteller zur Verarbeitung dieser personenbezogenen Daten berechtigt ist.
+(3) Scheint bei einer Abfrage nach Abs. 1 oder 1a der gesuchte Mensch im ZPR nicht auf, so hat die Auskunft zu lauten: „Es liegen über den/die Gesuchte(n) keine (Sterbe-)Daten vor.“ Treffen die Angaben dessen, der die Abfrage durchgeführt hat, auf mehr als einen Datensatz im ZPR zu, hat die Auskunft der Personenstandsbehörde zu lauten: „Auf Grund der Angaben zur Identität ist der/die Gesuchte nicht eindeutig bestimmbar; es kann keine Auskunft erteilt werden.“
+(4) Bei einer Abfrage durch die in Abs. 1 Z 1 bis 4 und Abs. 1a genannten Abfrageberechtigten ist bis zum Abschluss der Nacherfassung zusätzlich zu den Namen das Geburtsdatum als Abfragekriterium zu verwenden. Bei Abfragen der in Abs. 1 Z 2 und 3 genannten Abfrageberechtigten kann eine Anfrage auch ohne Eingabe eines Geburtsdatums durchgeführt werden, wenn der Gesuchte zunächst durch eine Abfrage im ZMR eindeutig bestimmt werden kann.
 (5) Datensätze, bei denen die Nacherfassung noch nicht abgeschlossen ist, bleiben bei dieser Suche außer Betracht. Bis zum Abschluss der Nacherfassung hat die Auskunft folgenden Hinweis zu enthalten: „Diese Auskunft enthält nur vollständig nacherfasste Datensätze.“
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40202392","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
+<!-- {"label":"§ 34","id":"NOR40213375","since":"2019-03-01","amended_by":"BGBl. II Nr. 59/2019"} -->
 
 **Kosten**
 § 34. (1) Für Auskünfte der Sterbedaten aus dem ZPR gemäß § 33 Abs. 1 Z 1 bis 4 sind 1,10 Euro pro Abfrage zu entrichten.
+(1a) Für Registerauszüge im Sinne des § 58 Abs. 2 PStG 2013 sind pro Personenstandsfall und Abfrage 10 Euro an den Auftragsverarbeiter zu entrichten.
 (2) Abfrageberechtigte gemäß § 33 Abs. 1 Z 4 haben dem Bundesminister für Inneres für die Eröffnung der Abfrageberechtigung jährlich einen pauschalen Kostenersatz in der Höhe von 1 000 Euro zu leisten. Der pauschale Kostenersatz entfällt im Falle der Inanspruchnahme eines Auftragsverarbeiters, wenn dieser in der Lage ist, diese Auftragsverarbeitung für mindestens 100 Verantwortliche gleichzeitig zu erbringen. Dieser ist innerhalb der ersten drei Monate eines jeden Verrechnungsjahres zu entrichten; das erste Verrechnungsjahr beginnt mit Eröffnung der Abfrageberechtigung.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40157716","since":"2013-11-01"} -->
+<!-- {"label":"§ 35","id":"NOR40213376","since":"2019-03-01","amended_by":"BGBl. II Nr. 59/2019"} -->
 
 **9. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
 **Sprachliche Gleichbehandlung**
-§ 35. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+§ 35. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40157717","since":"2013-11-01"} -->
@@ -356,13 +358,14 @@ language_status: "official"
 § 37. Die Personenstandsbücher sind gemäß § 61 Abs. 4 PStG 2013 bis 1. November 2014 weiterzuführen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40206277","since":"2018-08-17","amended_by":"BGBl. II Nr. 209/2018"} -->
+<!-- {"label":"§ 38","id":"NOR40213377","since":"2019-03-01","amended_by":"BGBl. II Nr. 59/2019"} -->
 
 **Inkrafttreten**
 § 38. (1) Diese Verordnung tritt mit 1. November 2013 in Kraft. Für die Weiterführung der Personenstandsbücher nach § 37 gilt die Verordnung des Bundesministers für Inneres vom 14. November 1983 zur Durchführung des Personenstandsgesetzes (Personenstandsverordnung – PStV), BGBl. Nr. 629/1983, einschließlich der Anlagen. Dies gilt insbesondere auch für die damit im Zusammenhang stehenden Verständigungen und Übermittlungen, wie etwa an die Bundesanstalt Statistik Österreich.
 (2) § 5 Abs. 3, § 11 Abs. 2, § 13 Abs. 1 Z 2, § 14, § 28 Abs. 1 und 4 und § 33 Abs. 1 Z 2 sowie die Anlagen 1 bis 10a in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft.
 (3) § 2 Abs. 6, § 14, § 15 Abs. 2, § 16 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 17 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 18 Abs. 1, §§ 19 bis 21, § 22 Abs. 1 und 2, § 23 Abs. 3, § 24 Abs. 1 und 4, § 25 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 26 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 27, § 33 Abs. 1, 2 und 5 sowie § 34 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 104/2018 treten mit 25. Mai 2018 in Kraft.
 (4) § 6 Abs. 1 Z 4 in der Fassung der Verordnung BGBl. II Nr. 209/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(5) § 3 Abs. 1, die Überschrift zum 8. Abschnitt samt Eintrag im Inhaltsverzeichnis, § 33 Abs. 1 bis 4, § 34 Abs. 1a und § 35 in der Fassung der Verordnung BGBl. II Nr. 59/2019 treten mit 1. März 2019 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40191907","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
