@@ -490,10 +490,10 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 <!-- {"label":"§ 33","id":"NOR40207107","since":"2019-03-01"} -->
 
 **Bekanntmachungen in Österreich**
-§ 33. (1) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz und die Landesregierungen haben für den jeweiligen Vollziehungsbereich durch Verordnung jeweils ein elektronisches Publikationsmedium festzulegen, in welchem der Auftraggeber Bekanntmachungen im Oberschwellenbereich in Österreich zu veröffentlichen hat. In dieser Verordnung sind nähere Festlegungen hinsichtlich der Übermittlung der Bekanntmachungen an das Publikationsmedium sowie der im Zuge der Übermittlung und der Veröffentlichung der Bekanntmachungen zu beachtenden Modalitäten und zu erbringenden Leistungen zu treffen.
-(2) Die Verfügbarkeit der Inhalte in den gemäß Abs. 1 festgelegten Publikationsmedien muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
-(3) Der Auftraggeber kann Bekanntmachungen zusätzlich veröffentlichen, indem er die Metadaten der Kerndaten von Konzessionsvergabeverfahren https://www.data.gv.at/ bereitstellt und darin auf die Informationen gemäß dem 1. Abschnitt des Anhanges VII (Kerndaten für Bekanntmachungen) verweist. Der Auftraggeber hat diese Kerndaten in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig zur Verfügung zu stellen.
-(4) Sofern der Auftraggeber der Ansicht ist, dass die Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung im Oberschwellenbereich zulässig ist, kann der Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, bekanntmachen.
+§ 33. (1) Der Auftraggeber hat Bekanntmachungen im Oberschwellenbereich zu veröffentlichen, indem er die Metadaten der Kerndaten von Konzessionsvergabeverfahren https://www.data.gv.at/ zur Verfügung stellt bzw. übermittelt und darin auf die Informationen gemäß dem 1. Abschnitt des Anhanges VII (Kerndaten für Bekanntmachungen) verweist. Der Auftraggeber hat diese Kerndaten in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig zur Verfügung zu stellen.
+(2) Die Verfügbarkeit der Metadaten der Kerndaten von Konzessionsvergabeverfahren und der Kerndaten für Bekanntmachungen muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
+(3) Weitere Bekanntmachungen in sonstigen geeigneten Publikationsmedien stehen dem Auftraggeber frei.
+(4) Sofern der Auftraggeber der Ansicht ist, dass die Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung im Oberschwellenbereich zulässig ist, kann der Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, bekanntmachen. Die Verfügbarkeit der Metadaten der Kerndaten von Konzessionsvergabeverfahren und der Kerndaten für Bekanntmachungen muss zumindest für zehn Tage gewährleistet sein.
 (5) Eine Bekanntmachung gemäß Abs. 1, 3 oder 4 darf nicht vor dem Tag der Veröffentlichung durch das Amt für Veröffentlichungen veröffentlicht werden. Die Veröffentlichung darf jedoch jedenfalls dann erfolgen, wenn der Auftraggeber nicht binnen 48 Stunden nach Bestätigung des Einganges der Bekanntmachung beim Amt für Veröffentlichungen über die Veröffentlichung unterrichtet wurde. Die Bekanntmachung darf ausschließlich jene Informationen enthalten, die in der an das Amt für Veröffentlichungen abgesendeten Bekanntmachung enthalten sind. Die Bekanntmachung hat das Datum der Absendung der Bekanntmachung an das Amt für Veröffentlichungen anzugeben.
 
 ## § 34
@@ -516,10 +516,9 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 **3. Unterabschnitt**
 **Besondere Bekanntmachungsbestimmungen für den Unterschwellenbereich**
 **Bekanntmachungen in Österreich**
-§ 36. (1) Bekanntmachungen im Unterschwellenbereich haben zumindest die in Anhang IX angeführten Angaben zu enthalten, sofern diese Angaben nicht bereits in Konzessionsunterlagen gemäß § 53 zur Verfügung gestellt werden. Der Auftraggeber hat Bekanntmachungen jedenfalls in dem gemäß § 33 Abs. 1 für den jeweiligen Vollziehungsbereich festgelegten Publikationsmedium zu veröffentlichen.
-(2) Die Verfügbarkeit der Inhalte von Bekanntmachungen gemäß Abs. 1 muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
-(3) Der Auftraggeber kann Bekanntmachungen zusätzlich gemäß § 33 Abs. 3 bekannt machen.
-(4) Sofern der Auftraggeber der Ansicht ist, dass die Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung im Unterschwellenbereich zulässig ist, kann der Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, bekanntmachen.
+§ 36. (1) Der Auftraggeber hat Bekanntmachungen im Unterschwellenbereich zu veröffentlichen, indem er die Metadaten der Kerndaten von Konzessionsvergabeverfahren https://www.data.gv.at/ zur Verfügung stellt bzw. übermittelt und darin auf die Kerndaten für Bekanntmachungen verweist. Der Auftraggeber hat diese Kerndaten in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig zur Verfügung zu stellen. Eine Bekanntmachung im Beschafferprofil darf nicht vor Verfügbarkeit der Metadaten der Kerndaten von Konzessionsvergabeverfahren und der Kerndaten für Bekanntmachung erfolgen.
+(2) Die Verfügbarkeit der Metadaten der Kerndaten von Konzessionsvergabeverfahren und der Kerndaten für Bekanntmachungen muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
+(3) Sofern der Auftraggeber der Ansicht ist, dass die Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung im Unterschwellenbereich zulässig ist, kann der Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, bekanntmachen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40206596","since":"2018-10-18"} -->
@@ -1201,14 +1200,18 @@ Bis zur Stellung eines Antrages gemäß dem ersten Satz ruht das Verfahren. Ein 
 (6) Das Bundesverwaltungsgericht hat von einer Nichtigerklärung des Vertrages gemäß Abs. 3 oder einer Aufhebung des Vertrages gemäß den Abs. 4 im Unterschwellenbereich abzusehen, wenn der Auftraggeber dies beantragt hat und das Interesse des Auftraggebers an der Aufrechterhaltung des Vertragsverhältnisses das Interesse des Antragstellers an der Beendigung des Vertragsverhältnisses – auch unter der Berücksichtigung der allfällig betroffenen öffentlichen Interessen – überwiegt.
 (7) Die Abs. 2 bis 6 gelten nur, wenn der Antrag gemäß § 97 Abs. 1 Z 2 oder 3 binnen sechs Monaten ab dem auf die Zuschlagserteilung folgenden Tag eingebracht wurde. Abweichend vom ersten Satz gelten die Abs. 2 bis 6 nur, wenn
 - 1. ein Antrag gemäß § 97 Abs. 1 Z 2 oder 3 – sofern es sich beim Antragsteller um einen im Konzessionsvergabeverfahren verbliebenen Bieter handelt – binnen 30 Tagen ab dem Tag der Übermittlung bzw. Bereitstellung der Mitteilung gemäß § 73 Abs. 2 bzw.
-- 2. ein Antrag gemäß § 97 Abs. 1 Z 2 – sofern es sich beim Antragsteller nicht um einen im Konzessionsvergabeverfahren verbliebenen Bieter handelt – binnen 30 Tagen ab der erstmaligen Verfügbarkeit einer Bekanntgabe gemäß § 34 Abs. 1 oder 2
+- 2. ein Antrag gemäß § 97 Abs. 1 Z 2 – sofern es sich beim Antragsteller nicht um einen im Konzessionsvergabeverfahren verbliebenen Bieter handelt – binnen 30 Tagen ab der erstmaligen Verfügbarkeit einer Bekanntgabe
+  - a) im Oberschwellenbereich gemäß § 34 Abs. 1 oder 2 und § 35 Abs. 1 oder 2 bzw.
+  - b) im Unterschwellenbereich gemäß § 37 Abs. 1 oder 2 bzw.
 eingebracht wurde.
 (8) Die Abs. 2 bis 7 gelten nicht im Fall eines Antrags gemäß § 97 Abs. 1 Z 2, sofern der Auftraggeber in zulässiger Weise die entsprechend begründete Entscheidung
 - 1. im Oberschwellenbereich gemäß § 32 und § 33 Abs. 4 bzw.
-- 2. im Unterschwellenbereich gemäß § 36 Abs. 4
+- 2. im Unterschwellenbereich gemäß § 36 Abs. 3 (Anm. 1)
 bekannt gemacht hat und der Zuschlag nach Ablauf einer Frist von zehn Tagen nach der erstmaligen Verfügbarkeit der Bekanntmachung erteilt worden ist.
 (9) Wenn das Bundesverwaltungsgericht von der Nichtigerklärung oder Aufhebung des Vertrages abgesehen hat, oder den Vertrag nur teilweise, mit dem Zeitpunkt seiner Entscheidung oder zu einem späteren Zeitpunkt aufgehoben hat, dann ist eine Geldbuße über den Auftraggeber zu verhängen, die wirksam, angemessen und abschreckend sein muss. Dasselbe gilt für jene Fälle, in denen der Antrag gemäß § 97 Abs. 1 Z 2 bis 4 nach den in Abs. 7 genannten Fristen eingebracht wurde und das Bundesverwaltungsgericht eine Rechtswidrigkeit feststellt.
 (10) Die Höchstgrenze für eine Geldbuße beträgt 20%, im Unterschwellenbereich 10% des Wertes der Konzession. Wird ein Vertrag trotz festgestellter Rechtswidrigkeit nur teilweise, mit dem Zeitpunkt der Entscheidung des Bundesverwaltungsgerichtes oder zu einem späteren Zeitpunkt aufgehoben, ist die Höchstgrenze von jenem Teil der Auftragssumme des Vertrages zu berechnen, der dem Teil des Vertrages entspricht, der nicht aufgehoben wurde. Das Bundesverwaltungsgericht hat bei der Verhängung der Geldbuße die Schwere des Verstoßes, die Vorgangsweise des Auftraggebers sowie sinngemäß die Erschwerungs- und Milderungsgründe gemäß § 5 des Verbandsverantwortlichkeitsgesetzes – VbVG, BGBl. I Nr. 151/2005, heranzuziehen. Geldbußen fließen dem Fonds zur Förderung der wissenschaftlichen Forschung (§ 2 des Forschungs- und Technologieförderungsgesetzes – FTFG, BGBl. Nr. 434/1982) zu.
+(________________
+Anm. 1: Art. 5 Z 6 des BGBl. I Nr. 65/2018 lautet: „In § 100 Abs. 8 wird in der lit. b der Verweis „36 Abs. 4“durch den Verweis „36 Abs. 3“ ersetzt.“. Abs. 8 ist jedoch nicht in Litera gegliedert. Gemeint wird offensichtlich Z 2 sein.)
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR40206660","since":"2018-08-21"} -->
