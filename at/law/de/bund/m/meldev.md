@@ -57,10 +57,10 @@ language_status: "official"
 (2) Ein Antrag gemäß Abs. 1 hat überdies den Hinweis zu enthalten, dass die beantragende Stelle in die notwendigen technischen und organisatorischen Vorgaben des Bundesministers für Inneres für die Einräumung einer Abfrageberechtigung eingewilligt hat, die dieser allgemein zugänglich bereitstellt.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40202351","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
+<!-- {"label":"§ 6a","id":"NOR40213367","since":"2019-03-01","amended_by":"BGBl. II Nr. 59/2019"} -->
 
 **Abfrage durch sonstige Abfrageberechtigte**
-§ 6a. Bei einer Abfrage durch sonstige Abfrageberechtigte (§ 1 Z 3) haben diese zumindest einen Vornamen, den Familiennamen sowie mindestens ein weiteres Merkmal, wie etwa das wirtschaftsbereichsspezifische Personenkennzeichen (§ 14 EGovernment-Gesetz – E-GovG, BGBl. I Nr. 10/2004), Geburtsdatum, Geburtsort oder einen bisherigen Wohnsitz einzugeben. Eine Auskunft darf nur erteilt werden, wenn der gesuchte Mensch durch die eingegebenen Merkmale im Hinblick auf alle im ZMR gespeicherten Gesamtdatensätze eindeutig bestimmt werden kann.
+§ 6a. Bei einer Abfrage durch sonstige Abfrageberechtigte (§ 1 Z 3) haben diese zumindest einen Vornamen, den Familiennamen sowie mindestens ein weiteres Merkmal, wie etwa das bereichsspezifische Personenkennzeichen für die Verwendung im privaten Bereich (§ 14 EGovernment-Gesetz – E-GovG, BGBl. I Nr. 10/2004), Geburtsdatum, Geburtsort oder einen bisherigen Wohnsitz einzugeben. Eine Auskunft darf nur erteilt werden, wenn der gesuchte Mensch durch die eingegebenen Merkmale im Hinblick auf alle im ZMR gespeicherten Gesamtdatensätze eindeutig bestimmt werden kann.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40202352","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
@@ -164,6 +164,15 @@ language_status: "official"
 (3) Der Bundesminister für Inneres hat dem Meldepflichtigen eine Bestätigung über die erfolgte(n) Abmeldung(en) entweder in Form einer Ausfertigung des Gesamtdatensatzes, oder auf Verlangen des Meldepflichtigen in Form einer Ausfertigung der zuletzt geänderten Meldedaten, jeweils mit seiner Amtssignatur versehen, im Wege des Datenfernverkehrs zu übermitteln.
 (4) Der gemäß § 4 Abs. 2a MeldeG festzulegende Zeitpunkt, ab dem eine Abmeldung unter Verwendung der Funktion Bürgerkarte nach § 4 Abs. 2a MeldeG vorgenommen werden kann, ist der 1. April 2016.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40213369","since":"2019-03-01","amended_by":"BGBl. II Nr. 59/2019"} -->
+
+**Anmeldung unter Verwendung der Funktion Bürgerkarte**
+§ 18a. (1) Die Anmeldung eines Hauptwohnsitzes eines volljährigen Menschen in einer Unterkunft (§ 3 Abs. 1a MeldeG) kann unter Verwendung der Funktion Bürgerkarte (§§ 4 ff E-GovG) nach eindeutiger Identifikation des anzumeldenden Menschen erfolgen, sofern anlässlich der Anmeldung auch die Abmeldung seines Hauptwohnsitzes durchgeführt wird. Im Zuge einer Abfrage aus dem ZMR sind dem Meldepflichtigen seine Vor- und Familiennamen, sein Geburtsdatum, seinen Geburtsort, sein Geschlecht, seine Staatsangehörigkeit sowie seine aufrechten Wohnsitze anzuzeigen. Der Meldepflichtige hat die darüber hinausgehenden Daten gemäß § 3 Abs. 2 zweiter Satz MeldeG entsprechend zu ergänzen. Die Richtigkeit der im Zuge dieses Meldevorgangs angezeigten, ergänzten oder ausgewählten Daten ist vom Meldepflichtigen zu bestätigen. Nach erfolgter Übermittlung der Daten gemäß § 3 Abs. 2 zweiter Satz MeldeG im Wege des Datenfernverkehrs an den Bundesminister für Inneres hat dieser die Anmeldungen im ZMR für die jeweilige Meldebehörde vorzunehmen und diese davon zu verständigen.
+(2) Der Meldepflichtige kann im Zuge dieses Meldevorgangs auch seine minderjährigen Kinder unter Verwendung der Funktion Bürgerkarte anmelden, sofern er im Zentralen Personenstandsregister (ZPR) als Elternteil eingetragen ist und diese mit ihm gemeinsam Unterkunft nehmen (§ 3 Abs. 1b MeldeG). Im Zuge einer Abfrage aus dem ZMR und ZPR sind dem Meldepflichtigen für die Vornahme der Anmeldung Vor- und Familiennamen, Geburtsdatum, Geburtsort, Geschlecht und Staatsangehörigkeit der an seinem Hauptwohnsitz gemeldeten minderjährigen Kinder anzuzeigen. Abs. 1 dritter bis fünfter Satz gilt.
+(3) Dem Meldepflichtigen ist aus dem ZMR eine Bestätigung über die erfolgte(n) Anmeldung(en) in Form einer Ausfertigung der zuletzt geänderten Meldedaten, versehen mit der Amtssignatur des Bundesministers für Inneres, im Wege des Datenfernverkehrs zu übermitteln.
+(4) Der gemäß § 3 Abs. 1a festzulegende Zeitpunkt, ab dem ein Meldevorgang gemäß § 18a Abs. 1 und 2 vorgenommen werden kann, ist der 1. März 2019.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40202363","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
@@ -178,8 +187,20 @@ language_status: "official"
 (5) Wird ein Gästeverzeichnis als Gästeverzeichnisblattsammlung geführt, hat der Inhaber des Beherbergungsbetriebes Vorsorge zu treffen, dass den Meldepflichtigen kein anderes, für dritte Personen ausgefülltes Gästeverzeichnisblatt zugänglich gemacht wird. Gästeverzeichnisblattsammlungen sind sieben Jahre ab der letzten Eintragung aufzubewahren und dürfen darüber hinaus solange aufbewahrt werden, als dies zur Erfüllung gesetzlicher Verpflichtungen notwendig ist. Gästeverzeichnisblätter haben hinsichtlich des Inhalts und des Aufbaus dem Muster der Anlage A (Gästeverzeichnisblatt) zu entsprechen. Abweichungen im Aufbau sind zulässig, wenn Gästedaten in einem betrieblichen elektronischen System erfasst und aus diesem die Gästeverzeichnisblätter zwecks Führung einer Gästeverzeichnisblattsammlung ausgedruckt werden. Für Mitreisende im familiären Verbund kann auch eine dem Inhalt der Anlage A entsprechende Liste beigelegt werden.
 (6) Der gemäß § 23 Abs. 12 MeldeG festzulegende Zeitpunkt, ab dem Gästeverzeichnisse nach § 10 MeldeG zu führen sind, ist der 1. April 2016. Zu diesem Zeitpunkt im Beherbergungsbetrieb vorhandene Gästeblätter und elektronische Gästeblattsammlungen die der Anlage B des MeldeG in der Fassung des Bundesgesetzes BGBl I Nr. 50/2012 entsprechen, dürfen bis zum 31. Juli 2017 weiterverwendet werden.
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40213370","since":"2019-03-01","amended_by":"BGBl. II Nr. 59/2019"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 19a. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise.
+
+## § 19b
+<!-- {"label":"§ 19b","id":"NOR40213371","since":"2019-03-01","amended_by":"BGBl. II Nr. 59/2019"} -->
+
+**Verweise**
+§ 19b. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, ist die zum Zeitpunkt des Inkrafttretens der Verordnung geltende Fassung maßgeblich.
+
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40202364","since":"2018-05-19","amended_by":"BGBl. II Nr. 104/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40213368","since":"2019-03-01","amended_by":"BGBl. II Nr. 59/2019"} -->
 
 **In- und Außer-Kraft-Treten sowie Übergangsbestimmungen**
 § 20. (1) Diese Verordnung tritt mit 1. März 2002 in Kraft, gleichzeitig tritt die Meldedatensicherheitsmaßnahmen-Verordnung, BGBl. II Nr. 174/2001, außer Kraft.
@@ -189,6 +210,7 @@ language_status: "official"
 (5) Die §§ 14 Abs.1, 15, 18 sowie 19 samt Überschriften in der Fassung der Verordnung BGBl. II Nr. 50/2016 sowie die Anlage A in der Fassung der Verordnung BGBl. II Nr. 50/2016, treten mit 1. April 2016 in Kraft. § 17 in der Fassung der Verordnung BGBl. II Nr. 50/2016, tritt an dem der Kundmachung folgenden Tag in Kraft.
 (6) § 17 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 88/2017 tritt mit 1. April 2017 in Kraft. § 19 Abs. 4 und 5 in der Fassung der Verordnung BGBl. II Nr. 88/2017 sowie die Anlage A in der Fassung der Verordnung BGBl. II Nr. 88/2017 treten mit 1. Mai 2017 in Kraft.
 (7) § 1, § 2, § 3 samt Überschrift, §§ 4 bis 6a, § 7 Abs. 1 und 2, § 8 Abs. 3 und 4, § 9 Abs. 1 und 4, § 10 samt Überschrift, § 11 samt Überschrift, § 12 samt Überschrift, § 13, § 14 Abs. 1 und 2, § 15 Abs. 1 bis 3a, 5 und 6, § 17, § 18 Abs. 2 und 3 sowie § 19 Abs. 4 und 5 in der Fassung der Verordnung BGBl. II Nr. 104/2018 treten mit 25. Mai 2018 in Kraft; gleichzeitig tritt § 16 samt Überschrift außer Kraft.
+(8) Die §§ 6a, 18a, 19a und 19b in der Fassung der Verordnung BGBl. II Nr. 59/2019 treten mit 1. März 2019 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40191866","since":"2017-05-01","amended_by":"BGBl. II Nr. 88/2017"} -->
