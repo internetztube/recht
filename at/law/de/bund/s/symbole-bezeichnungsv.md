@@ -26,7 +26,7 @@ language_status: "official"
 (2) Die Z 15 bis 23 des Anhangs in der Fassung der Verordnung BGBl. II Nr. 58/2019 treten mit 1. März 2019 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40168853","since":"2015-02-12"} -->
+<!-- {"label":"Anl. 1","id":"NOR40213364","since":"2019-03-01","amended_by":"BGBl. II Nr. 58/2019"} -->
 
 **Anhang**
-(Anm.: Anhang ist als PDF dargestellt)
+(Anm.: Anhang und die Änderung, BGBl. II Nr. 58/2019 sind als PDF dokumentiert)
