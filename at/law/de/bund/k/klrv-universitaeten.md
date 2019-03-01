@@ -49,12 +49,12 @@ language_status: "official"
 (3) Aufwendungen gemäß § 3 Z 11 lit. b der Univ. RechnungsabschlussVO sind bei der Ermittlung der Kosten der Leistungen gemäß § 16 Abs. 2 ebenfalls zu berücksichtigen. Die Aufwendungen sind als Kosten gemäß § 6 Abs. 1 Z 2 auszuweisen, sofern nicht wesentliche und relevante Kosten sinngemäß einer der Kostenarten gemäß § 6 Abs. 1 Z 1 oder Z 3 bis 6 zugeordnet werden können.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40191598","since":"2017-03-01"} -->
+<!-- {"label":"§ 5","id":"NOR40214057","since":"2019-03-01","amended_by":"BGBl. II Nr. 104/2019"} -->
 
-§ 5. (1) Die im Rahmen der Gewinn- und Verlustrechnung der Universitäten erfassten Erträge (Umsatzerlöse und Erträge gemäß § 3 Z 1 bis 4 Univ. RechnungsabschlussVO) sowie die Einnahmen aus Vorhaben gemäß § 26 UG für Leistungen gemäß § 16 Abs. 2 Z 3 bis 10 sind als Erlöse in der Kosten- und Leistungsrechnung auszuweisen, wobei die Höhe der Erlöse jener der Erträge gemäß Univ. RechnungsabschlussVO sowie den Einnahmen aus Vorhaben gemäß § 26 UG entspricht. Davon ausgenommen sind neutrale Erträge und Erträge aus der Auflösung von Investitionszuschüssen gemäß § 3 Z 4c Univ. RechnungsabschlussVO, außer die Investitionszuschüsse wurden unmittelbar für Leistungen gemäß § 16 Abs. 2 Z 3 bis 10 gewährt.
+§ 5. (1) Die im Rahmen der Gewinn- und Verlustrechnung der Universitäten erfassten Erträge (Umsatzerlöse und Erträge gemäß § 3 Z 1 bis 4 Univ. RechnungsabschlussVO) sowie die Einnahmen aus Vorhaben gemäß § 26 UG für Leistungen gemäß § 16 Abs. 2 Z 3 bis 11 sind als Erlöse in der Kosten- und Leistungsrechnung auszuweisen, wobei die Höhe der Erlöse jener der Erträge gemäß Univ. RechnungsabschlussVO sowie den Einnahmen aus Vorhaben gemäß § 26 UG entspricht. Davon ausgenommen sind neutrale Erträge und Erträge aus der Auflösung von Investitionszuschüssen gemäß § 3 Z 4c Univ. RechnungsabschlussVO, außer die Investitionszuschüsse wurden unmittelbar für Leistungen gemäß § 16 Abs. 2 Z 3 bis 11 gewährt.
 (2) Erhöhungen des Bestands an noch nicht abrechenbaren Leistungen im Auftrag Dritter sind als Erlöse und Verminderungen des Bestands an noch nicht abrechenbaren Leistungen im Auftrag Dritter als Erlösminderungen auszuweisen.
-(3) Erlöse für die Erbringung von Leistungen gemäß § 16 Abs. 2 Z 3 bis 10 sind auf den Kostenträgern gesondert auszuweisen (Bruttoprinzip).
-(4) Geringfügige Erlöse, die die Universitäten zum Ausgleich von Kosten erzielen, welche den Leistungen der Universitäten gemäß § 16 Abs. 2 Z 3 bis 10 nur mit unverhältnismäßig hohem Aufwand verursachungsgerecht zugerechnet werden können, sowie Erträge gemäß § 3 Z 3 Univ. RechnungsabschlussVO sind als Kostenminderung zu verrechnen.
+(3) Erlöse für die Erbringung von Leistungen gemäß § 16 Abs. 2 Z 3 bis 11 sind auf den Kostenträgern gesondert auszuweisen (Bruttoprinzip).
+(4) Geringfügige Erlöse, die die Universitäten zum Ausgleich von Kosten erzielen, welche den Leistungen der Universitäten gemäß § 16 Abs. 2 Z 3 bis 11 nur mit unverhältnismäßig hohem Aufwand verursachungsgerecht zugerechnet werden können, sowie Erträge gemäß § 3 Z 3 Univ. RechnungsabschlussVO sind als Kostenminderung zu verrechnen.
 (5) Auf den Kostenträgern gemäß § 16 Abs. 2 Z 1 und 2 sind keine Erlöse auszuweisen.
 
 ## § 6
@@ -136,7 +136,7 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 § 15. Sämtliche den Hilfskostenstellen zugeordnete Kosten sind möglichst verursachungsgerecht, gegebenenfalls über andere Hilfskostenstellen, auf Hauptkostenstellen weiter zu verrechnen. Die Verrechnung der Kosten hat unter Heranziehung von Verrechnungsmethoden und Verrechnungsschlüsseln zu erfolgen, die eine verursachungsgerechte Kostenverteilung sicherstellen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40191609","since":"2017-03-01"} -->
+<!-- {"label":"§ 16","id":"NOR40214058","since":"2019-03-01","amended_by":"BGBl. II Nr. 104/2019"} -->
 
 **Kostenträgerrechnung/Leistungsrechnung**
 § 16. (1) Im Rahmen der Kostenträgerrechnung/Leistungsrechnung sind sämtliche Kosten gemäß § 4 sowie die Erlöse gemäß § 5 den erbrachten Leistungen zuzurechnen.
@@ -144,20 +144,21 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 - 1. Lehre (in Bachelor-, Master- und Diplomstudien) gemäß § 54 UG pro Kosten- und Leistungsrechnungs-Disziplinengruppe (KLR-Disziplinengruppe) gemäß Anlage 2,
 - 2. Forschung und Entwicklung/Entwicklung und Erschließung der Künste („EEK“), sofern nicht Z 3 oder 4 zuordenbar, pro KLR-Disziplinengruppe gemäß Anlage 2,
 - 3. Forschung und Entwicklung/EEK aus Fördermitteln pro KLR-Disziplinengruppe gemäß Anlage 2,
-- 4. Auftragsforschung und künstlerische Arbeiten im Auftrag Dritter pro KLR-Disziplinengruppe gemäß Anlage 2,
-- 5. Weiterbildung wirtschaftlich,
-- 6. Weiterbildung nichtwirtschaftlich,
-- 7. Sonstige wirtschaftliche Leistungen,
-- 8. Sonstige nichtwirtschaftliche Leistungen,
-- 9. Patientinnen- und Patientenversorgung inkl. Klinischer Mehraufwand und
-- 10. Behandlung und Pflege von Tieren.
+- 4. sonstige nichtwirtschaftliche Forschung/EEK aus Drittmitteln pro KLR-Disziplinengruppe gemäß Anlage 2,
+- 5. Auftragsforschung und künstlerische Arbeiten im Auftrag Dritter pro KLR-Disziplinengruppe gemäß Anlage 2,
+- 6. Weiterbildung wirtschaftlich,
+- 7. Weiterbildung nichtwirtschaftlich,
+- 8. Sonstige wirtschaftliche Leistungen,
+- 9. Sonstige nichtwirtschaftliche Leistungen,
+- 10. Patientinnen- und Patientenversorgung inkl. Klinischer Mehraufwand und
+- 11. Behandlung und Pflege von Tieren.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40191610","since":"2017-03-01"} -->
+<!-- {"label":"§ 17","id":"NOR40214059","since":"2019-03-01","amended_by":"BGBl. II Nr. 104/2019"} -->
 
 § 17. (1) Auf den Kostenträgern sind die Kostenarten zumindest getrennt nach den Kostenartengruppen gemäß § 6 Abs. 1 und 2 auszuweisen. Die Personalkosten sind darüber hinaus getrennt nach den Personalkategorien gemäß § 7 Abs. 1 darzustellen. Die Kosten des Klinischen Mehraufwands gemäß § 12 Abs. 1 Z 1 und 2 sind ebenfalls getrennt darzustellen.
-(2) Dem Kostenträger gemäß § 16 Abs. 2 Z 3 sind an Personalkosten nur die Einzelkosten zuzuordnen.
-(3) Die Kosten der Patientinnen- und Patientenversorgung und die Kosten gemäß § 12 sind dem Kostenträger gemäß § 16 Abs. 2 Z 9 zuzuordnen.
+(2) Den Kostenträgern gemäß § 16 Abs. 2 Z 3 und 4 sind an Personalkosten nur die Einzelkosten zuzuordnen.
+(3) Die Kosten der Patientinnen- und Patientenversorgung und die Kosten gemäß § 12 sind dem Kostenträger gemäß § 16 Abs. 2 Z 10 zuzuordnen.
 (4) Sofern einer Personalkategorie gemäß § 7 Abs. 1 einer KLR-Disziplinengruppe gemäß Anlage 2 die Personalkosten von weniger als drei Mitarbeiterinnen und Mitarbeitern (Köpfe) zuzurechnen sind, können die Personalkategorien schrittweise jeweils von a) ausgehend bis c), solange bis die Anzahl von drei Köpfen erreicht oder überschritten wird, wie folgt zusammengefasst werden:
 - 1. § 7 Abs. 1 Z 1 (Professoren/innen) und
   - a) § 7 Abs. 1 Z 2 (Assoziierte Professoren/innen und Universitätsdozenten/innen) und
@@ -190,21 +191,21 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 - 4. Auf den Kostenträgern gemäß § 16 Abs. 2 sind die Kosten gemäß § 6 Abs. 1 Z 3 auch als Normkosten gemäß Anlage 1 auf Ebene der Kostenträger auszuweisen. Die Umwertung zu Normkosten kann unmittelbar auf Ebene der Kostenträger erfolgen, sofern sichergestellt wird, dass dabei die gleichen Ergebnisse erzielt werden wie bei einer stufenweisen Verrechnung der Normkosten unter Anwendung der Raumkategorien und Gewichtungsfaktoren gemäß Anlage 1.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40191612","since":"2017-03-01"} -->
+<!-- {"label":"§ 19","id":"NOR40214060","since":"2019-03-01","amended_by":"BGBl. II Nr. 104/2019"} -->
 
-§ 19. Die auf dem Kostenträger gemäß § 16 Abs. 2 Z 10 ausgewiesenen Kosten sind gemäß den Regelungen der §§ 17 Abs. 1 und 2 sowie 18 auf die Kostenträger gemäß § 16 Abs. 2 Z 1 bis 8 zu verrechnen.
+§ 19. Die auf dem Kostenträger gemäß § 16 Abs. 2 Z 11 ausgewiesenen Kosten sind gemäß den Regelungen der §§ 17 Abs. 1 und 2 sowie 18 auf die Kostenträger gemäß § 16 Abs. 2 Z 1 bis 9 zu verrechnen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40191623","since":"2019-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40214061","since":"2019-03-01","amended_by":"BGBl. II Nr. 104/2019"} -->
 
 § 20. (1) Leistungszeitanteile zur Erbringung der Leistungen gemäß § 16 Abs. 2 sind grundsätzlich zu schätzen, sofern die Kosten der einzelnen Mitarbeiterinnen und Mitarbeiter nicht direkt einer Leistung gemäß § 16 Abs. 2 zugeordnet werden können.
 (2) Eine Schätzung der Leistungszeitanteile ist grundsätzlich für die Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 4 durchzuführen. Ausgenommen davon sind Mitarbeiterinnen und Mitarbeiter der Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 4, die überwiegend in der Verwaltung tätig sind. Eine Schätzung der Leistungszeitanteile für einzelne Mitarbeiterinnen und Mitarbeiter des allgemeinen Personals (§ 7 Abs. 1 Z 5) ist nur dann vorzunehmen, wenn diese überwiegend direkt für die Erbringung von Leistungen gemäß § 16 Abs. 2 eingesetzt werden.
 (3) Zur Schätzung der Leistungszeitanteile für die Leistungen gemäß § 16 Abs. 2 ist die prozentuelle Aufteilung der effektiv bezahlten Gesamtarbeitszeit pro Mitarbeiterin und Mitarbeiter zumindest auf die Leistungen Forschung und Entwicklung, Lehre und Ausbildung, Verwaltung und sonstige Tätigkeiten entsprechend Anlage 2 Punkt 3.6. der Verordnung über Statistiken betreffend Forschung und experimentelle Entwicklung (FE-Statistik-Verordnung), BGBl. II Nr. 396/2003, in der jeweils geltenden Fassung zu erheben. Die auf Tätigkeiten der Entwicklung und Erschließung der Künste entfallenden Leistungszeitanteile sind für die Zwecke der Erhebung dem Leistungszeitanteil für Forschung und Entwicklung hinzuzuzählen. Die Medizinischen Universitäten bzw. die Universitäten, an denen eine Medizinische Fakultät eingerichtet ist, haben zusätzlich die prozentuellen Leistungszeitanteile für Patientinnen- und Patientenversorgung zu erheben. Die Erhebung der Leistungszeitanteile hat durch die Mitarbeiterinnen und Mitarbeiter oder die Leiterinnen und Leiter der Organisationseinheiten gemäß § 20 Abs. 5 bzw. § 32 UG zu erfolgen. Die prozentuellen Leistungszeitanteile sind jedes zweite Kalenderjahr in Übereinstimmung mit § 3 FE-Statistik-Verordnung als Jahresmittelwert auf Basis des Kalenderjahres zu erheben.
 (4) Die gemäß Abs. 3 erhobenen Leistungszeitanteile für Verwaltung sind sachgemäß – zumindest aliquot – auf die übrigen gemäß Abs. 3 erhobenen Leistungszeitanteile aufzuteilen.
-(5) Die gemäß Abs. 3 erhobenen Leistungszeitanteile für sonstige Tätigkeiten sind grundsätzlich dem Leistungszeitanteil für Forschung und Entwicklung/EEK zuzurechnen. Umfassen die sonstigen Tätigkeiten auch Leistungen gemäß § 16 Abs. 2 Z 7 (sonstige wirtschaftliche Leistungen) und 8 (sonstige nichtwirtschaftliche Leistungen), sind die Leistungszeitanteile entsprechend aufzuteilen.
+(5) Die gemäß Abs. 3 erhobenen Leistungszeitanteile für sonstige Tätigkeiten sind grundsätzlich dem Leistungszeitanteil für Forschung und Entwicklung/EEK zuzurechnen. Umfassen die sonstigen Tätigkeiten auch Leistungen gemäß § 16 Abs. 2 Z 8 (sonstige wirtschaftliche Leistungen) und 9 (sonstige nichtwirtschaftliche Leistungen), sind die Leistungszeitanteile entsprechend aufzuteilen.
 (6) Die Qualität der erhobenen Leistungszeitanteile ist universitätsintern unter Heranziehung geeigneter Kriterien und im Bedarfsfall unter Einbeziehung der Leiterinnen und Leiter der Organisationseinheiten gemäß § 20 Abs. 5 bzw. § 32 UG abzusichern.
 (7) Die erhobenen Leistungszeitanteile sind unter Heranziehung geeigneter Kriterien auf die Leistungen gemäß § 16 Abs. 2 aufzuteilen. Die Ergebnisse der Aufteilung sind einem Qualitätssicherungsprozess, im Bedarfsfall unter Einbeziehung der Leiterinnen und Leiter der Organisationseinheiten gemäß § 20 Abs. 5 bzw. § 32 UG, zu unterziehen.
-(8) Bei der Überprüfung der Qualität der Leistungszeitanteile für Lehre und Ausbildung sowie deren Aufteilung auf die Leistungen gemäß § 16 Abs. 2 Z 1, 5 und 6 sind Vor- und Nachbereitungszeiten gewichtet nach Lehrkategorien zu berücksichtigen.
+(8) Bei der Überprüfung der Qualität der Leistungszeitanteile für Lehre und Ausbildung sowie deren Aufteilung auf die Leistungen gemäß § 16 Abs. 2 Z 1, 6 und 7 sind die Regeln zur Bewertung der Lehre gemäß Anlage 3 zu berücksichtigen. Die Überprüfung der Leistungszeitanteile sowie deren Aufteilung auf die Leistungen gemäß § 16 Abs. 2 Z 1, 6 und 7 hat anhand des durchschnittlichen Normzeitaufwandes pro Lehreinheit je KLR-Lehrveranstaltungskategorie gemäß Anlage 3 zu erfolgen.
 (9) Die Zuordnung von bewerteten Forschungsleistungen/Leistungen aus EEK zu einer KLR-Disziplinengruppe ist aus der Zuordnung der Organisationseinheiten, denen die Mitarbeiterinnen und Mitarbeiter zuzurechnen sind, abzuleiten. Die Zuordnung von bewerteten Lehrleistungen zu einer KLR-Disziplinengruppe folgt den Regelungen gemäß § 21.
 (10) Die Erhebung und Verteilung der Leistungszeitanteile ist in angemessener und nachvollziehbarer Form zu dokumentieren.
 
@@ -214,10 +215,10 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 § 21. Die Kosten der Lehre sind zumindest auf jene KLR-Disziplinengruppen gemäß Anlage 2 zu verrechnen, für die sie abgehalten wird. Die Aufteilung der Kosten von Lehrveranstaltungen, die für mehrere KLR-Disziplinengruppen angeboten werden, erfolgt anhand der positiv und negativ abgelegten Prüfungen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40191615","since":"2017-03-01"} -->
+<!-- {"label":"§ 22","id":"NOR40214062","since":"2019-03-01","amended_by":"BGBl. II Nr. 104/2019"} -->
 
 **Drittinformationspflicht – Berichtswesen**
-§ 22. (1) Die für die Kostenträger gemäß § 16 ermittelten Kosten und Erlöse des Rechnungsjahres sind von jeder Universität als Rohdaten jährlich bis zum 31. August des Folgejahres im Wege einer Schnittstelle an die Bundesministerin oder den Bundesminister für Wissenschaft, Forschung und Wirtschaft zu übermitteln. Dies betrifft auch die Kosten und Erlöse des Kostenträgers gemäß § 16 Abs. 2 Z 10 vor der Verrechnung der Kosten gemäß § 19 auf die Kostenträger gemäß § 16 Abs. 2 Z 1 bis 8. Die Darstellung und Übermittlung der Daten hat den Vorgaben des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft zu entsprechen (Datenstruktur). Die Kostenarten sind dabei pro Kostenträger gemäß § 17 zu gliedern und zu berichten. Eine Ausnahme stellen die Kosten der Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 2 dar; sie sind zu einer Kostenart zusammenzufassen.
+§ 22. (1) Die für die Kostenträger gemäß § 16 ermittelten Kosten und Erlöse des Rechnungsjahres sind von jeder Universität als Rohdaten jährlich bis zum 31. August des Folgejahres im Wege einer Schnittstelle an die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung zu übermitteln. Dies betrifft auch die Kosten und Erlöse des Kostenträgers gemäß § 16 Abs. 2 Z 11 vor der Verrechnung der Kosten gemäß § 19 auf die Kostenträger gemäß § 16 Abs. 2 Z 1 bis 9. Die Darstellung und Übermittlung der Daten hat den Vorgaben des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft zu entsprechen (Datenstruktur). Die Kostenarten sind dabei pro Kostenträger gemäß § 17 zu gliedern und zu berichten. Eine Ausnahme stellen die Kosten der Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 2 dar; sie sind zu einer Kostenart zusammenzufassen.
 (2) Die gemäß Abs. 1 übermittelten Rohdaten aller Universitäten werden vom Bundesministerium für Wissenschaft, Forschung und Wirtschaft den Universitäten über das hochschulstatistische Informationssystem unidata zur Verfügung gestellt.
 (3) Aus den Rohdaten gemäß Abs. 1 sind von der Universität folgende Kennzahlen zu generieren und als Datenbedarfskennzahlen „1.4 Kosten der Lehre in Euro“ und „1.5 Kosten der Forschung und Entwicklung/EEK in Euro“ gemäß § 14 Abs. 1 der Verordnung über die Wissensbilanz (Wissensbilanz-Verordnung 2016 – WBV 2016), BGBl. II Nr. 97/2016, in der jeweils geltenden Fassung im Wege der Schnittstelle gemäß § 9 WBV 2016 jährlich bis 31. August des Folgejahres zu übermitteln:
 | 1. | Kosten der Lehre in Euro [pro Universität, pro KLR-Disziplinengruppe] (nach Zählkategorie) |
@@ -287,7 +288,7 @@ Die Indexanpassung erfolgt unter Heranziehung der jährlich im September durch d
 Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß § 6 Abs. 1 Z 3 der Universität für Weiterbildung Krems und der Medizinischen Universitäten sowie der an Universitäten eingerichteten Medizinischen Fakultäten außer Ansatz.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40191621","since":"2017-03-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40214064","since":"2019-03-01","amended_by":"BGBl. II Nr. 104/2019"} -->
 
 **Anlage 2**
 **zu § 16 Abs. 2**
@@ -296,7 +297,7 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 0111 | Erziehungswissenschaft | 1 | Erziehungswissenschaften |
 | 0112 | Ausbildung von Lehrkräften für den vorschulischen Bereich | 1 | Erziehungswissenschaften |
 | 0113 | Ausbildung von Lehrkräften ohne Fachspezialisierung | 1 | Erziehungswissenschaften |
-| 0114 | Ausbildung von Lehrkräften mit Fachspezialisierung | Zuordnung nach Stammfächern**) |
+| 0114 | Ausbildung von Lehrkräften mit Fachspezialisierung | Zuordnung gemäß Fußnote**) |
 | 0119 | Pädagogik nicht andernorts definiert | 1 | Erziehungswissenschaften |
 | 0188 | Interdisziplinäre Programme mit Schwerpunkt Pädagogik | 1 | Erziehungswissenschaften |
 | 0200 | Geisteswissenschaften und Künste nicht näher definiert | 2 | Bildende Kunst, Design |
@@ -314,7 +315,7 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 0229 | Geisteswissenschaften (ohne Sprachen) nicht andernorts klassifiziert | 4 | Geisteswissenschaften |
 | 0230 | Sprachen nicht näher definiert | 5 | Sprachwissenschaften |
 | 0231 | Spracherwerb | 5 | Sprachwissenschaften |
-| 0232 | Literatur und Linguistik | 5 | Sprachwissenschaften |
+| 0232 | Literatur und Linguistik | 4 | Geisteswissenschaften |
 | 0239 | Sprachen nicht andernorts klassifiziert | 5 | Sprachwissenschaften |
 | 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 4 | Geisteswissenschaften |
 | 0299 | Geisteswissenschaften und Künste nicht andernorts klassifiziert | 4 | Geisteswissenschaften |
@@ -418,7 +419,7 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 0999 | Gesundheit und Sozialwesen nicht andernorts klassifiziert | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
 | 10*) | Dienstleistungen (inklusive aller Subkategorien) | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
 | 9999 | Feld unbekannt | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| *) inklusive der darunterliegenden Detailkategorien (3- und 4-Steller) **) Die Studien zur Ausbildung von Lehrkräften mit Fachstudium (ISCED 0114; „Lehramtsstudien“) werden anhand der Unterrichtsfächer und deren zugrunde liegenden Fachbezeichnungen nach Stammfächern den einzelnen Disziplinengruppen zugeordnet. Unterrichtsfächer ohne Stammstudienrichtung werden wie folgt zugeordnet: Das UF Darstellende Geometrie wird der Mathematik zugeordnet, Psychologie und Philosophie der Psychologie; Biologie und Umweltkunde findet sich bei Biologie. An den Universitäten der Künste werden die bildnerischen Unterrichtsfächer der Bildenden Kunst (ISCED 0213) und die UF Musikerziehung sowie Instrumentalmusikerziehung der Musik und darstellenden Kunst (ISCED 0215) zugeordnet. Die weiteren ISCED 0114 zugeordneten Fächer, die keine Lehramtsstudien sind, werden wie folgt zugerechnet: Katholische Religionspädagogik der Katholischen Fachtheologie; Islamische Religionspädagogik der Islamischen Fachtheologie und Informatikdidaktik der Informatik. Das ISCED-Ausbildungsfeld „Ausbildung von Lehrkräften mit Fachspezialisierung“ (0114) entfällt in der Zuordnung nach Fächergruppen gänzlich. |
+| *) inklusive der darunterliegenden Detailkategorien (3- und 4-Steller) **) Für die Zuordnung des ISCED-Studienfeldes „Ausbildung von Lehrkräften mit Fachspezialisierung“ (ISCED 0114) zu den Disziplinengruppen gilt Folgendes: 1. Die Studien werden im Falle von Lehramtsstudien anhand der Unterrichtsfächer und deren zugrunde liegenden Fachbezeichnungen nach Stammfächern den einzelnen Fächergruppen zugeordnet. 2. Unterrichtsfächer ohne Stammstudienrichtung werden anhand inhaltlicher Kriterien zugeordnet, insbesondere aber wie folgt: a) Berufsgrundbildung zu „Erziehungswissenschaft“ (ISCED 0111), b) Berufsorientierung zu „Erziehungswissenschaft“ (ISCED 0111), c) Burgenlandkroatisch/Kroatisch zu „Spracherwerb“ (ISCED 0231), d) Darstellende Geometrie zu „Mathematik“ (ISCED 0541), e) Mediengestaltung zu „Audiovisuelle Techniken und Medienproduktion“ (ISCED 0211), f) Psychologie und Philosophie zu „Psychologie“ (ISCED 0313), g) Biologie und Umweltkunde zu „Biologie“ (ISCED 0511) und h) Informatik zu „Informatik und Kommunikationstechnologie nicht näher definiert“ (ISCED 0610). Spezialisierungen anstelle eines Unterrichtfachs sind der „Erziehungswissenschaft“ (ISCED 0111) zuzuordnen. 3. Die bildnerischen Unterrichtsfächer werden der „Bildenden Kunst“ (ISCED 0213) und die Unterrichtsfächer Musikerziehung sowie Instrumentalmusikerziehung der „Musik und darstellenden Kunst“ (ISCED 0215) zugeordnet. 4. Die weiteren ISCED 0114 zugeordneten Studien, die keine Lehramtsstudien sind, werden wie folgt zugerechnet: a) Islamische Religionspädagogik, Katholische Religionspädagogik und Religionspädagogik zu „Religion und Theologie“ (ISCED 0221), b) Instrumental(Gesangs)pädagogik, Kompositions- und Musiktheoriepädagogik, Musik- und Bewegungserziehung zu „Musik und darstellende Kunst“ (ISCED 0215), c) Informatikdidaktik zu „Informatik und Kommunikationstechnologie nicht näher definiert“ (ISCED 0610) und d) Wirtschaftspädagogik zu „Wirtschaft und Verwaltung nicht näher definiert“ (ISCED 0410). Das ISCED-Ausbildungsfeld „Ausbildung von Lehrkräften mit Fachspezialisierung“ (0114) entfällt in der Zuordnung nach Disziplinengruppen gänzlich. |
 | ÖFOS 2012*) | KLR-Disziplinengruppe |
 | 101 | Mathematik | 12 | Mathematik, Statistik |
 | 102 | Informatik | 13 | Informations- und Kommunikationstechnologie |
@@ -499,3 +500,30 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 904 | Tanz | 3 | Darstellende Kunst, Musik |
 | 905 | Pädagogik/Vermittlung | 3 | Darstellende Kunst, Musik |
 | *) Alle angegebenen Überkategorien (3- und 4-Steller) verstehen sich inklusive der darunterliegenden Detailkategorien (6-Steller). Die Aufteilung der Kategorien 701 bis 905 ist eine Erweiterung von ÖFOS 2012. |
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40214065","since":"2019-03-01","amended_by":"BGBl. II Nr. 104/2019"} -->
+
+**Anlage 3**
+**zu § 20 Abs. 8**
+**Bewertung der Lehre**
+Sämtliche Lehrveranstaltungen sind nach ihrem gesamten, personenbezogenen Zeitaufwand pro Lehreinheit auf Basis einer Semesterstunde zu bewerten und einer der nachfolgenden fünf KLR-Lehrveranstaltungskategorien zuzuordnen. Die Dauer einer Lehreinheit beträgt 45 Minuten.
+Bei der Bewertung des zeitlichen Ressourcenaufwandes für die einzelne Lehrveranstaltung sind folgende Leistungen zu berücksichtigen:
+- – Vorbereitung auf die Lehrveranstaltung,
+- – Nachbereitung der Lehrveranstaltung,
+- – Betreuung der Studierenden während der Lehrveranstaltung,
+- – Abnahme von Prüfungen über die Lehrveranstaltung,
+- – Mitwirkung an Evaluierungsmaßnahmen sowie die mit der Durchführung der Lehraufgaben verbundene Verwaltungstätigkeit.
+Darüber hinaus können bei der Bewertung des zeitlichen Ressourcenaufwands für einzelne Lehrveranstaltungen folgende Kriterien zur Anwendung kommen:
+- – das Lehrformat,
+- – der Prüfungsmodus,
+- – Anzahl der Prüfungsereignisse,
+- – die Anzahl der Studierenden,
+- – Umfang der Evaluierungsmaßnahme,
+- – curriculare Vorgaben.
+| KLR-Lehrveranstaltungs-kategorie | Aufwand in Minuten pro Lehreinheit | Durchschnittlicher Normzeitaufwand in Minuten pro Lehreinheit | Beschreibung |
+| LV-Kat. 1 | 180 – 160 | 170 | höchster personenbezogener Zeitaufwand; es handelt sich beispielsweise um selbstständige forschungsgeleitete Lehre aus einem wissenschaftlichen oder künstlerischem Fach |
+| LV-Kat. 2 | 159 – 140 | 150 | mittlerer personenbezogener Zeitaufwand durch geringere Vor- und Nachbereitungszeiten für Lehrende; es handelt sich beispielsweise um Lehre aus einem wissenschaftlichen oder künstlerischem Fach mit nur z.T. etablierten Lehrkonzepten bzw. Lehrinhalten oder verschränkte Lehrformate mit einem niedrigen Anteil an übungs-/praxisorientiertem Unterricht |
+| LV-Kat. 3 | 139 – 120 | 130 | mittlerer personenbezogener Zeitaufwand durch geringere Vor- und Nachbereitungszeiten für Lehrende; es handelt sich beispielsweise um Lehre aus einem wissenschaftlichen oder künstlerischem Fach mit im Wesentlichen etablierten Lehrkonzepten bzw. Lehrinhalten oder verschränkte Lehrformate mit einem Anteil an übungs-/praxisorientiertem Unterricht |
+| LV-Kat. 4 | 119 – 100 | 110 | mittlerer personenbezogener Zeitaufwand durch geringere Vor- und Nachbereitungszeiten für Lehrende; es handelt sich beispielsweise um Lehre aus einem wissenschaftlichen oder künstlerischem Fach mit weitestgehend etablierten Lehrkonzepten bzw. Lehrinhalten oder verschränkte Lehrformate mit hohem Anteil an übungs-/praxisorientiertem Unterricht |
+| LV-Kat. 5 | 99 – 90 | 95 | geringer personenbezogener Zeitaufwand mit geringen Vor- und Nachbereitungszeiten für Lehrenden; es handelt sich beispielsweise um Lehre aus einem wissenschaftlichen oder künstlerischem oder praktischen Fach, in dem der Lehrende überwiegend anleitende und kontrollierende Tätigkeit ausübt |
