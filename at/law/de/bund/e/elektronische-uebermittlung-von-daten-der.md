@@ -13,29 +13,25 @@ language_status: "official"
 # Elektronische Übermittlung von Daten der Lohnzettel
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40133362","since":"2011-11-23","amended_by":"BGBl. II Nr. 375/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40213385","since":"2019-03-02","amended_by":"BGBl. II Nr. 60/2019"} -->
 
 § 1. (1) Die elektronische Übermittlung der Daten von
 - – Meldungen gemäß § 3 Abs. 2 EStG 1988,
-- – Lohnzetteln gemäß § 69 Abs. 2, 3, 4, 5 und 6 sowie § 84 Abs. 1 EStG 1988 und
+- – Lohnzetteln gemäß § 69 Abs. 2 bis 9 sowie § 84 Abs. 1 EStG 1988 und
 - – Mitteilungen gemäß § 109a EStG 1988
 - – Mitteilungen gemäß § 109b EStG 1988
-hat grundsätzlich über Übermittlungsstellen zu erfolgen.
+hat grundsätzlich über eine Übermittlungsstelle zu erfolgen.
 (2) Die elektronische Übermittlung von Daten gemäß Absatz 1 durch
-- – den Hauptverband der österreichischen Sozialversicherungsträger als Dienstleister für Arbeitgeber, Auftraggeber, bezugs- oder pensionsauszahlende Stellen oder Dienstleister im Sinne des Datenschutzgesetzes,
+- – den Hauptverband der österreichischen Sozialversicherungsträger als Auftragsverarbeiter für Arbeitgeber, Auftraggeber, bezugs- oder pensionsauszahlende Stellen oder Dienstleister im Sinne der Verordnung (EU) Nr. 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie Nr. 95/46/EG, ABl. Nr. L 119 vom 04.05.2016 S. 1 (DSGVO),
 - – die Bundesbesoldung sowie
 - – das Arbeitsmarktservice
-kann auch ohne Übermittlungsstellen erfolgen. Die §§ 4, 5 und 8 gelten sinngemäß.
-(3) Die elektronische Übermittlung von Daten gemäß Absatz 1 hat an das Finanzamt oder den Krankenversicherungsträger der wirtschaftlich bedeutendsten Betriebsstätte (§ 81 EStG 1988) zu erfolgen. Die Bundesrechenzentrum GmbH ist dabei als Dienstleister der Finanzämter und Krankenversicherungsträger tätig.
+kann auch ohne Übermittlungsstelle erfolgen. Die §§ 4, 5 und 8 gelten sinngemäß.
+(3) Die elektronische Übermittlung von Daten gemäß Absatz 1 hat an das Finanzamt oder den Krankenversicherungsträger der wirtschaftlich bedeutendsten Betriebsstätte (§ 81 EStG 1988) zu erfolgen. Die Bundesrechenzentrum GmbH ist dabei als Auftragsverarbeiter der Finanzämter und Krankenversicherungsträger tätig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40055065","since":"2004-09-02"} -->
+<!-- {"label":"§ 2","id":"NOR40213386","since":"2019-03-02","amended_by":"BGBl. II Nr. 60/2019"} -->
 
-§ 2. (1) Übermittlungsstellen sind:
-- 1. die Statistik Austria für jene Gebietskörperschaften und Sozialversicherungsträger, die mit der Statistik Austria über eine Datenleitung verbunden sind, sowie für Körperschaften des öffentlichen Rechts und andere Arbeitgeber, Auftraggeber, bezugs- oder pensionsauszahlende Stellen oder Dienstleister im Sinne des Datenschutzgesetzes, die über die Art der Übermittlung eine gesonderte Vereinbarung mit der Statistik Austria treffen,
-- 2. für Zeiträume ab 1. Jänner 2003 das Datensammelsystem ELDA (Elektronischer Datenaustausch mit den Österreichischen Sozialversicherungsträgern) für jene Leistungsträger, die nicht unter Z 1 fallen,
-- 3. für Zeiträume bis 31. Dezember 2002 die Telekom Austria AG für jene Leistungsträger, die nicht unter Z 1 fallen.
-(2) Die Übermittlungsstellen sind Dienstleister der Finanzämter im Sinne des § 4 Abs. 5 Datenschutzgesetz.
+§ 2. Übermittlungsstelle ist das Datensammelsystem ELDA (Elektronischer Datenaustausch mit den Österreichischen Sozialversicherungsträgern), das durch den Hauptverband der österreichischen Sozialversicherungsträger als Auftragsverarbeiter der Finanzämter im Sinne des Art 28 DSGVO eingesetzt wird.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40055066","since":"2004-09-02"} -->
@@ -83,3 +79,8 @@ kann auch ohne Übermittlungsstellen erfolgen. Die §§ 4, 5 und 8 gelten sinnge
 <!-- {"label":"§ 10","id":"NOR40055073","since":"2004-09-02"} -->
 
 § 10. Die Verordnung BGBl. II Nr. 9/1997 tritt außer Kraft.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40213387","since":"2019-03-02","amended_by":"BGBl. II Nr. 60/2019"} -->
+
+§ 11. § 1 und § 2 in der Fassung der Verordnung BGBl. II Nr. 60/2019, sind erstmalig bei elektronischen Übermittlungen von Daten gemäß § 1 Abs. 1 anzuwenden, die das Kalenderjahr 2019 betreffen.
