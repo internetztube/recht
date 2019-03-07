@@ -1,0 +1,18 @@
+---
+title: "Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens – Kundmachung von Änderungen"
+short: "Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens – Kundmachung von Änderungen"
+type: "verordnungen"
+first_published: "BGBl. III Nr. 17/2019"
+source_id: "20010597"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens – Kundmachung von Änderungen
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40213512","since":"2019-03-07"} -->
+
+Die Kundmachung des Beschlusses der Versammlung des Verbandes für die internationale Zusammenarbeit auf dem Gebiet des Patentwesens vom 2. Oktober 2018, mit dem die Ausführungsordnung zum Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (BGBl. Nr. 348/1979 idF BGBl. III Nr. 132/2002, zuletzt geändert durch BGBl. III Nr. 28/2018) mit Wirkung ab dem 1. Juli 2019 geändert wird, hat dadurch zu erfolgen, dass dieser Beschluss in der Bibliothek des Österreichischen Patentamtes zur öffentlichen Einsicht aufgelegt wird.
