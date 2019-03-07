@@ -294,7 +294,7 @@ Die derart sistierten Auflagen leben wieder auf:
 (2) Staatsangehörige und Unternehmen anderer Mitgliedstaaten der Europäischen Union oder einer sonstigen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum haben vor Aufnahme des Betriebes (Abs. 1) einen Sitz oder eine ständige geschäftliche Niederlassung im Inland nachzuweisen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40000916","since":"2000-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40213116","since":"2019-03-07","amended_by":"BGBl. I Nr. 17/2019"} -->
 
 **Inhalt des Konzessionsbescheides**
 § 19. (1) Der Konzessionsbescheid ist dem Antragsteller und den in § 5 Abs. 1 genannten Personen und Stellen zuzustellen. Er hat insbesondere zu enthalten:
@@ -304,6 +304,7 @@ Die derart sistierten Auflagen leben wieder auf:
 - 4. etwaige Auflagen (§ 16);
 - 5. eine Frist zur Aufnahme des Betriebes (§ 18).
 (2) Nach Eintritt der Rechtskraft des Konzessionsbescheides ist die Konzession zu beurkunden. Die Konzessionsurkunde muß dem Muster in Anlage 1 oder 2 entsprechen, stellt einen Auszug aus dem Konzessionsbescheid dar und hat die in Abs. 1 angeführten Angaben zu enthalten. Sie ist bei grenzüberschreitenden Kraftfahrlinienverkehren und im Fall der Durchführung von Auftragsfahrten (§ 22 Abs. 3) während der Fahrt im Original mitzuführen, dient zur Ausweisleistung bei Kontrollen und ist daher in so vielen Gleichschriften zu beantragen, wie dies zur Erfüllung des Betriebsprogrammes des jeweiligen Kraftfahrlinienverkehrs erforderlich ist.
+(2a) Eine Beurkundung gemäß Abs. 2 kann im innerstaatlichen Kraftfahrlinienverkehr entfallen.
 (3) Ist eine Konzession anders als durch Ablauf der Konzessionsdauer ungültig geworden, sind alle Gleichschriften der Konzessionsurkunde unverzüglich einzuziehen. Ist dies nicht möglich, sind sie auf Kosten des Unternehmens für ungültig zu erklären.
 
 ## § 20
@@ -453,10 +454,11 @@ zu betreiben (Betriebspflicht);
 (7) Die Bestimmungen des § 32a sowie § 32b Abs. 1, 3 und 6 gelten sinngemäß auch für Reisevermittler, Reiseveranstalter, Fahrscheinverkäufer und Busbahnhofbetreiber gemäß Artikel 3 lit. g, h, i und o der Verordnung (EU) Nr. 181/2011.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40147478","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 33","id":"NOR40213117","since":"2019-03-07","amended_by":"BGBl. I Nr. 17/2019"} -->
 
 **Haltestellengenehmigung**
 § 33. (1) Die Festsetzung sowie die Verlegung von Haltestellen wird über Antrag des Berechtigungsinhabers vom Landeshauptmann bzw. von der Landeshauptfrau auf Grund einer mit einem Lokalaugenschein verbundenen mündlichen Verhandlung bescheidmäßig genehmigt. Zu dieser Verhandlung sind insbesondere der Unternehmer, der Straßenbaulastträger, die Straßenaufsichtsbehörde, die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, auch die Landespolizeidirektion, und die Gemeinde zu laden. Die Auflassung einer Haltestelle kann sowohl über Antrag des Berechtigungsinhabers als auch erforderlichenfalls von Amts wegen vorgenommen werden. Die Durchführung einer mündlichen mit einem Lokalaugenschein verbundenen Verhandlung ist diesfalls nicht erforderlich.
+(1a) Der Landeshauptmann bzw. die Landeshauptfrau kann bei Festsetzung einer Haltestelle auf ein Ermittlungsverfahren samt Durchführung einer mündlichen mit einem Lokalaugenschein verbundenen Verhandlung verzichten, wenn die Haltestelle schon vorher für den Kraftfahrlinienbetrieb eines Personenkraftverkehrsunternehmers genehmigt war.
 (2) Über Antrag kann die Mitbenützung einer für eine bestehende Kraftfahrlinie bereits genehmigte Haltestelle durch weitere Kraftfahrlinien desselben oder eines anderen Berechtigungsinhabers genehmigt werden. Es darf diesfalls nur ein Haltestellenzeichen angebracht werden, dessen Erhaltungskosten zu gleichen Teilen zu tragen sind. Die Durchführung einer mündlichen mit einem Lokalaugenschein verbundenen Verhandlung hat nur zu erfolgen, wenn dies sachlich gerechtfertigt und erforderlich ist.
 (3) Befinden sich die Haltestellen mehrerer Linien oder Unternehmer in unmittelbarer Nähe voneinander, so sind sie, sofern nicht aus betrieblichen Gründen mehrere Haltestellenbereiche erforderlich sind, zu einer Haltestelle zusammenzufassen und mit nur einem Haltestellenzeichen kenntlich zu machen und jedenfalls einheitlich zu bezeichnen.
 (4) Aus besonders wichtigen Gründen kann der Landeshauptmann bzw. die Landeshauptfrau dem Unternehmer die Ausgestaltung von Haltestellen in wirtschaftlich zumutbaren Grenzen, nicht jedoch straßenbauliche Maßnahmen, die Schneeräumung oder die Reinigung der Haltestellen vorschreiben.
@@ -507,14 +509,14 @@ zu betreiben (Betriebspflicht);
 (3) Die Aufsichtsbehörden haben bei ihren Maßnahmen auch zur Erreichung der konkreten Ziele der Bundes- und Landesverkehrsplanung beizutragen, wobei die Interessen der Personenkraftverkehrsunternehmer in angemessener Weise zu berücksichtigen sind.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40147481","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 38","id":"NOR40213118","since":"2019-03-07","amended_by":"BGBl. I Nr. 17/2019"} -->
 
 **Rufbusse und Anrufsammeltaxis**
 § 38. (1) Der Kraftfahrlinienverkehr mit Rufbussen bedarf einer Konzession nach § 1 Abs. 3. Die Bestimmungen der §§ 17 Abs. 1 erster Satz und 36 Abs. 2 bis 4 finden jedoch keine Anwendung. Auf den Haltestellenzeichen ist ein Hinweis auf die Rufbusbedienung anzubringen.
 (1a) Sofern eine bestehende Kraftfahrlinie oder ein Teil derselben als Rufbusverkehr geführt werden soll, ist die gemäß § 1 Abs. 3 erteilte Konzession sinngemäß zu ändern (§ 6).
 (2) Dem Taxigewerbe ist das Anwerben von Fahrgästen bei Haltestellen des Kraftfahrlinienverkehrs nicht gestattet, doch dürfen Anrufsammeltaxis diese Haltestellen außerhalb der täglichen Betriebszeiten der Kraftfahrlinien oder mit Billigung des Berechtigungsinhabers auch während der Betriebszeiten als Abfahrtsstellen benützen.
 (3) Im Sinne der Abs. 1 und 2 gelten als
-- 1. Rufbusse Kraftfahrlinienverkehre, die
+- 1. Rufbusse innerstaatliche Kraftfahrlinienverkehre, die
   - a) entweder ohne Anmeldung nicht verkehren und nur bei Vorliegen von Anmeldungen über Telefon oder in anderer festgesetzter Art von den erforderlichen Haltestellen ausgehend, die gewünschten Verbindungen innerhalb eines konzessionierten Streckensystems herstellen, oder
   - b) ohne Anmeldung fahrplanmäßig nur auf einer bestimmten Grundstrecke des Streckensystems verkehren, bei Vorliegen von Anmeldungen aber von der Grundstrecke abweichen, die erforderliche Haltestelle (Bedarfshaltestelle) bedienen, und danach wieder auf die Grundstrecke zurückkehren und zur Endhaltestelle weiterfahren;
 - 2. Anrufsammeltaxis Taxiverkehre, die Fahrgäste nach telefonischer Vorbestellung mit eigens als Anrufsammeltaxi gekennzeichneten Taxis zu festen Abfahrtszeiten von besonders bezeichneten Abfahrtsstellen gegen einen fixen Fahrpreis zu einem gewünschten Fahrziel innerhalb eines vorgegebenen abgegrenzten Betriebsgebietes befördern.
