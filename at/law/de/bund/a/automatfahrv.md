@@ -122,3 +122,11 @@ In allen Fällen der Z 1 bis 3 muss ein Lenker in jedem Testfahrzeug anwesend se
 (6) Wenn es zu einer kritischen Situation kommt, muss der Lenker die übertragenen Fahraufgaben unverzüglich wieder übernehmen.
 (7) Es muss eine Notfallvorrichtung vorhanden sein, mit der das System deaktiviert werden kann. Wenn es zu einer kritischen Situation kommt, muss der Lenker die Notfallvorrichtung unverzüglich betätigen.
 (8) Das System darf auf allen Straßenarten getestet werden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40213520","since":"2019-03-08","amended_by":"BGBl. II Nr. 66/2019"} -->
+
+**4. Abschnitt**
+**Schlussbestimmungen**
+**Inkrafttreten**
+§ 12. § 1 Abs. 1, Abs. 7 und Abs. 8, § 6, die Überschrift des 2. Abschnitts, § 7 Abs. 2, § 9 Abs. 4 und der 3. Abschnitt samt Überschrift jeweils in der Fassung der Verordnung BGBl. II Nr. 66/2019 treten am 11. März 2019 in Kraft.
