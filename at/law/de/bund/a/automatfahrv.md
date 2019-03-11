@@ -13,13 +13,13 @@ language_status: "official"
 # Automatisiertes Fahren Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40188701","since":"2016-12-20"} -->
+<!-- {"label":"§ 1","id":"NOR40213514","since":"2019-03-11","amended_by":"BGBl. II Nr. 66/2019"} -->
 
 **1. Abschnitt**
 **Allgemeines**
 **Anwendungsbereich**
-§ 1. (1) Die Bestimmungen dieser Verordnung sind auf Fahrzeuge anzuwenden, die den im 2. Abschnitt angeführten Anwendungsfällen entsprechen, in denen Assistenzsysteme oder automatisierte oder vernetzte Fahrsysteme vorhanden sind. Das Verwenden solcher Systeme ist nur zulässig, sofern
-- 1. diese Systeme genehmigt und in Serie sind oder
+§ 1. (1) Die Bestimmungen dieser Verordnung sind auf Fahrzeuge anzuwenden, die den im 2. oder 3. Abschnitt angeführten Anwendungsfällen entsprechen, in denen Assistenzsysteme oder automatisierte oder vernetzte Fahrsysteme vorhanden sind. Das Verwenden solcher Systeme ist nur zulässig, sofern
+- 1. diese Systeme genehmigt, in Serie und den Anwendungsfällen des 3. Abschnitts zuordenbar sind oder
 - 2. diese Systeme für Testzwecke eingesetzt werden und den Anwendungsfällen des 2. Abschnittes zuordenbar sind.
 (2) Diese Systeme müssen so ausgeführt sein, dass die Einhaltung der Bestimmungen der Straßenverkehrsordnung 1960 (StVO 1960, BGBl. Nr. 159/1960), der Eisenbahnkreuzungsverordnung 2012 (EisbKrV, BGBl. II Nr. 2016/2012) und des Immissionsschutzgesetz-Luft (IG-L, BGBl. I Nr. 115/1997), bei der Verwendung dieser Systeme, jedenfalls gewährleistet ist.
 (3) Fahrzeuge, in denen Assistenzsysteme oder automatisierte Fahrsysteme vorhanden sind, dürfen auf Straßen mit öffentlichem Verkehr nur getestet werden, sofern
@@ -38,8 +38,8 @@ language_status: "official"
 (4) Systeme für Testzwecke dürfen auf Straßen mit öffentlichem Verkehr nur verwendet werden, wenn sie im Vorfeld ausreichend getestet worden sind. Wenn entsprechende Nachweise vorgelegt werden, stellt der Bundesminister für Verkehr, Innovation und Technologie für Testfahrten auf Straßen mit öffentlichem Verkehr eine Bescheinigung aus. Diese Bescheinigung ist bei jeder Testfahrt mitzuführen und den Organen des öffentlichen Sicherheitsdienstes oder der Straßenaufsicht auf Verlangen zur Überprüfung auszuhändigen.
 (5) Testfahrten dürfen in dem vom Antragsteller beantragten Zeitraum durchgeführt werden. Der jeweilige Testzeitraum ist in der Bescheinigung gemäß Abs. 4 anzuführen.
 (6) Nach Ende des Testzeitraumes ist dem Bundesminister für Verkehr, Innovation und Technologie ein Bericht über die gewonnenen Erkenntnisse zu übermitteln. Insbesondere ist der Bundesminister für Verkehr, Innovation und Technologie unverzüglich über kritische Situationen bzw. Unfälle und deren Ursachen zu informieren, die während der Testfahrten vorgefallen sind.
-(7) Werden Testfahrten auf Autobahnen oder Schnellstraßen durchgeführt, muss der Antragsteller vor den Testfahrten den für das hochrangige Straßennetz zuständigen Straßenerhalter informieren und in die Planung miteinbeziehen. Der örtlich zuständige Landeshauptmann ist lediglich zu informieren.
-(8) Werden Testfahrten auf dem niederrangigen Straßennetz durchgeführt, muss der Antragsteller vor den Testfahrten den örtlich zuständigen Landeshauptmann informieren. Der jeweils zuständige Landeshauptmann hat die Möglichkeit innerhalb angemessener Frist, längstens jedoch drei Monate ab Einlangen der Information, allfällige Bedenken zu äußern. Diesen Bedenken ist entsprechend Rechnung zu tragen.
+(7) Werden Testfahrten auf Autobahnen oder Schnellstraßen durchgeführt, muss der Antragsteller vor den Testfahrten den für das hochrangige Straßennetz zuständigen Straßenerhalter informieren und in die Planung miteinbeziehen. Der örtlich zuständige Landeshauptmann ist schriftlich darüber zu informieren, welche Anwendungsfälle für Testzwecke auf welchen Straßen, in welchen Zeiträumen und mit welchen Fahrzeugen getestet werden sollen.
+(8) Werden Testfahrten auf dem niederrangigen Straßennetz durchgeführt, muss der Antragsteller den örtlich zuständigen Landeshauptmann bis spätestens einen Monat vor Beginn der Testfahrt schriftlich darüber informieren, welche Anwendungsfälle für Testzwecke auf welchen Straßen, in welchen Zeiträumen und mit welchen Fahrzeugen getestet werden sollen. Der jeweils zuständige Landeshauptmann hat die Möglichkeit, binnen eines Monats ab Einlangen der Information, allfällige Bedenken zu äußern. Diesen Bedenken ist entsprechend Rechnung zu tragen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40188702","since":"2016-12-20"} -->
@@ -70,19 +70,19 @@ language_status: "official"
 (3) Diese Daten dürfen ausschließlich für Testzwecke und der Rekonstruktion von kritischen Situationen oder Unfällen verwendet werden. In Zusammenhang mit Unfällen sind die unfallbezogenen Daten für den Zeitraum von 30 Sekunden vor und nach dem Unfall auf Verlangen den Ermittlungsbehörden und dem Bundesminister für Verkehr, Innovation und Technologie zur Verfügung zu stellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40188706","since":"2016-12-20"} -->
+<!-- {"label":"§ 6","id":"NOR40213515","since":"2019-03-11","amended_by":"BGBl. II Nr. 66/2019"} -->
 
 **Testdaten**
-§ 6. Werden neben den in § 5 erfassten Daten auch Videodaten aufgezeichnet, so ist dafür eine Bewilligung der Datenschutzbehörde erforderlich. In diesen Fällen sind die Kennzeichen der erfassten Fahrzeuge und Personen unkenntlich zu machen, außer die Unkenntlichmachung würde dem Testzweck zuwiderlaufen. Aufzeichnungen dürfen nur intern von der Testorganisation verwendet werden. Eine Weitergabe der Daten ist nur im Rahmen des § 1 Abs. 6 und § 5 Abs. 3 zulässig.
+§ 6. Werden neben den in § 5 erfassten Daten auch Videodaten aufgezeichnet, so ist dafür eine Bewilligung der Datenschutzbehörde im Sinne des § 7 Abs. 3 DSG erforderlich. In diesen Fällen sind die Kennzeichen der erfassten Fahrzeuge und Personen unkenntlich zu machen, außer die Unkenntlichmachung würde dem Testzweck zuwiderlaufen. Aufzeichnungen dürfen nur intern von der Testorganisation verwendet werden. Eine Weitergabe der Daten ist nur im Rahmen des § 1 Abs. 6 und § 5 Abs. 3 zulässig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40188707","since":"2016-12-20"} -->
+<!-- {"label":"§ 7","id":"NOR40213516","since":"2019-03-11","amended_by":"BGBl. II Nr. 66/2019"} -->
 
 **2. Abschnitt**
-**Anwendungsfälle**
+**Anwendungsfälle für Testzwecke**
 **Autonomer Kleinbus**
 § 7. (1) Im Sinne dieser Verordnung gilt als autonomer Kleinbus, ein Fahrzeug der Klassen M1, M2 und M3, das mit einem System ausgerüstet ist, das in der Lage ist, bei einer Geschwindigkeit bis zu 20 km/h alle Fahraufgaben zu übernehmen.
-(2) Dieses System darf von Fahrzeugherstellern, Entwicklern von Systemen und Forschungseinrichtungen getestet werden.
+(2) Dieses System darf von Fahrzeugherstellern, Entwicklern von Systemen, Forschungseinrichtungen, Verkehrsunternehmen und Betreibern von Kraftfahrlinien getestet werden.
 (3) Das System darf auf Straßen mit öffentlichem Verkehr nur verwendet werden, wenn vorab mit dem System mindestens 1 000 Testkilometer zurückgelegt worden sind.
 (4) Der autonome Kleinbus darf auf einer vordefinierten Teststrecke getestet werden.
 (5) Sobald der Lenker das System aktiviert, werden sämtliche Fahraufgaben auf das System übertragen. Das System muss daher in der Lage sein, alle Fahrsituationen automatisch zu bewältigen.
@@ -107,7 +107,7 @@ language_status: "official"
 (9) Das System darf in Fahrzeugen der Klassen M1, M2, M3, N1, N2 und N3 getestet werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40188709","since":"2016-12-20"} -->
+<!-- {"label":"§ 9","id":"NOR40213517","since":"2019-03-11","amended_by":"BGBl. II Nr. 66/2019"} -->
 
 **Selbstfahrendes Heeresfahrzeug**
 § 9. (1) Im Sinne dieser Verordnung gilt als selbstfahrendes Heeresfahrzeug, ein Fahrzeug der Klassen N1, N2, N3, T1, T2, T3, T4 und T5, das mit einem System ausgerüstet ist, das in der Lage ist, alle Fahraufgaben selbst oder teleoperiert zu übernehmen.
@@ -117,11 +117,39 @@ language_status: "official"
 - 1. autonomes Fahren
 - 2. teleoperiertes Fahren
 - 3. Fahren im Folgemodus (autonomer Konvoi)
-In allen Fällen der Z 1 bis 3 muss ein Lenker in jedem Testfahrzeug anwesend sein und seine Lenkerpflichten gemäß § 3 wahrnehmen.
+- 4. Fremdkraftlenkanlagen im Sinne der ECE-Regelung Nr. 79 mit rein hydraulischen Übertragungseinrichtungen, rein elektrischen Übertragungseinrichtungen oder Hybrid-Übertragungseinrichtungen.
+In allen Fällen der Z 1 bis 4 muss ein Lenker in jedem Testfahrzeug anwesend sein und seine Lenkerpflichten gemäß § 3 wahrnehmen.
 (5) Sobald der Lenker das System aktiviert, werden sämtliche Fahraufgaben auf das System übertragen. Das System muss daher in der Lage sein, alle Fahrsituationen automatisch zu bewältigen.
 (6) Wenn es zu einer kritischen Situation kommt, muss der Lenker die übertragenen Fahraufgaben unverzüglich wieder übernehmen.
 (7) Es muss eine Notfallvorrichtung vorhanden sein, mit der das System deaktiviert werden kann. Wenn es zu einer kritischen Situation kommt, muss der Lenker die Notfallvorrichtung unverzüglich betätigen.
 (8) Das System darf auf allen Straßenarten getestet werden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40213518","since":"2019-03-11","amended_by":"BGBl. II Nr. 66/2019"} -->
+
+**3. Abschnitt**
+**Anwendungsfälle für genehmigte Systeme in Serie**
+**Einparkhilfe**
+§ 10. (1) Im Sinne dieser Verordnung gilt als Einparkhilfe ein System, das die Fahraufgaben beim Ein- und Ausparken des Fahrzeugs mittels automatischer Lenkfunktion im Sinne der ECE-Regelung Nr. 79 übernehmen kann.
+(2) Das System darf ausschließlich zum Ein- und Ausparken des Fahrzeugs verwendet werden.
+(3) Sobald der Lenker das System aktiviert, werden einzelne oder sämtliche Fahraufgaben beim Ein- und Ausparken auf das System übertragen. Das System muss daher in der Lage sein, alle übertragenen Fahraufgaben beim Ein- und Ausparken automatisch zu bewältigen.
+(4) Solange das System aktiviert ist, ist der Lenker von den Verpflichtungen den Lenkerplatz einzunehmen und die Lenkvorrichtung während des Fahrens mit mindestens einer Hand festzuhalten enthoben. Solange das System aktiviert ist, muss sich der Lenker in unmittelbarer Nähe zum Fahrzeug befinden und den Ein- oder Ausparkvorgang überwachen.
+(5) Es muss eine Notfallvorrichtung vorhanden sein, mit der das System unverzüglich deaktiviert oder übersteuert werden kann. Wenn es zu einer kritischen Situation kommt, muss der Lenker die Notfallvorrichtung unverzüglich betätigen.
+(6) Das System darf nur nach Herstellerangaben und nur bis zu einer maximalen Geschwindigkeit von 10 km/h verwendet werden.
+(7) Das System darf auf allen Straßenarten verwendet werden.
+(8) Das System darf in Fahrzeugen der Klassen M1 und N1 verwendet werden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40213519","since":"2019-03-11","amended_by":"BGBl. II Nr. 66/2019"} -->
+
+**Autobahn-Assistent mit automatischer Spurhaltung**
+§ 11. (1) Im Sinne dieser Verordnung gilt als Autobahn-Assistent mit automatischer Spurhaltung ein System, das die Längsführung des Fahrzeugs, wie beschleunigen, bremsen, anhalten, Abstandskontrolle, sowie die Querführung des Fahrzeugs zur Spurhaltung mittels automatischer Lenkfunktion im Sinne der ECE-Regelung Nr. 79 auf Autobahnen und Schnellstraßen übernehmen kann.
+(2) Sobald der Lenker auf die Autobahn oder Schnellstraße aufgefahren ist und sich in den fließenden Verkehr eingereiht hat, darf er das System aktivieren.
+(3) Solange das System aktiviert ist, ist der Lenker von der Verpflichtung die Lenkvorrichtung während des Fahrens mit mindestens einer Hand festzuhalten enthoben.
+(4) Rechtzeitig vor einem Spurwechsel, vor Baustellenbereichen und vor Erreichen der Ausfahrt sind die Fahraufgaben wieder vom Lenker zu übernehmen.
+(5) Es muss eine Notfallvorrichtung vorhanden sein, mit der das System unverzüglich deaktiviert oder übersteuert werden kann. Wenn es zu einer kritischen Situation kommt, muss der Lenker die Notfallvorrichtung unverzüglich betätigen und die übertragenen Fahraufgaben übernehmen.
+(6) Das System darf nur nach Herstellerangaben und ausschließlich auf Autobahnen und Schnellstraßen, jedoch nicht in Baustellenbereichen, verwendet werden.
+(7) Das System darf in Fahrzeugen der Klassen M1, M2, M3, N1, N2 und N3 verwendet werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40213520","since":"2019-03-08","amended_by":"BGBl. II Nr. 66/2019"} -->
