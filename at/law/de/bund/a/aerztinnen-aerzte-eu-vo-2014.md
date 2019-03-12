@@ -134,7 +134,7 @@ begonnen wurde,
 § 12. Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Bundesministerin für Gesundheit und Frauen betreffend die ärztlichen und zahnärztlichen Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise aus dem Europäischen Wirtschaftsraum und der Schweizerischen Eidgenossenschaft (EWR-Ärzte-ZahnärzteV 2004 – EWR-ÄZV 2004), BGBl. II Nr. 359/2004, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40184927","since":"2016-07-12","amended_by":"BGBl. II Nr. 183/2016"} -->
+<!-- {"label":"Anl. 1","id":"NOR40213559","since":"2019-03-12","amended_by":"BGBl. II Nr. 69/2019"} -->
 
 **Anlage 1**
 **Ausbildungsnachweise für die ärztliche Grundausbildung**
@@ -142,11 +142,11 @@ begonnen wurde,
 | België / Belgique / Belgien | Diplôme de „médecin“ / Master in de geneeskunde | – Les universités / De universiteiten – Le Jury compétent d'enseignement de la Communauté française / De bevoegde Examencommissie van de Vlaamse Gemeenschap | 20.12.1976 |
 | България | Диплома за висше образование на образователноквалификационна степен „магистър“ по „Медицина“ и професионална квалификация „Магистър-лекар“ | Университет | 1.1.2007 |
 | Česká republika | Diplom o ukončení studia ve studijním programu všeobecné lékařství (doktor medicíny, MUDr.) | Lékářská fakulta univerzity v České republice | 1.5.2004 |
-| Danmark | Bevis for kandidatuddannelsen i medicin (cand.med.) | Universitet | – Autorisation som læge, udstedt af Sundhedsstyrelsen og – Tilladelse til selvstændigt virke som læge (dokumentation for gennemført praktisk uddannelse), udstedt af Sundhedsstyrelsen | 20.12.1976 |
+| Danmark | Bevis for kandidatuddannelsen i medicin (cand.med.) Bevis for bestået lægevidenskabelig embedseksamen (cand. med.) | Universitet Styrelsen for Patientsikkerhed Medicinsk universitetsfakultet | – Autorisation som læge, udstedt af Sundhedsstyrelsen og – Tilladelse til selvstændigt virke som læge (dokumentation for gennemført praktisk uddannelse), udstedt af Sundhedsstyrelsen – Autorisation som læge og tilladelse til selvstændigt virke som læge | 20.12.1976 |
 | Deutschland | – Zeugnis über die Ärztliche Prüfung – Zeugnis über die Ärztliche Staatsprüfung und Zeugnis über die Vorbereitungszeit als Medizinalassistent, soweit diese nach den deutschen Rechtsvorschriften noch für den Abschluss der ärztlichen Ausbildung vorgesehen war | Zuständige Behörden | 20.12.1976 |
 | Eesti | Arstikraad Degree in Medicine (MD) Diplom arstiteaduse õppekava läbimise kohta | Tartu Ülikool | 1.5.2004 |
 | Ελλάς | Πτυχίo Iατρικής | – Iατρική Σχoλή Παvεπιστημίoυ, – Σχoλή Επιστημώv Υγείας, Τμήμα Iατρικής Παvεπιστημίoυ | 1.1.1981 |
-| España | Título de Licenciado en Medicina y Cirugía Título de Graduado/a en Medicina | – Ministerio de Educación y Cultura – El rector de una Universidad | 1.1.1986 |
+| España | Título de Licenciado en Medicina y Cirugía Título de Licenciado en Medicina Título de Graduado/a en Medicina | – Ministerio de Educación y Cultura – El rector de una Universidad | 1.1.1986 |
 | France | Diplôme de fin de deuxième cycle des études médicales | Universités | 20.12.1976 |
 | Hrvatska | Diploma „doktor medicine / doktorica medicine“ | Medicinski fakulteti sveučilišta u Republici Hrvatskoj | 1.7.2013 |
 | Ireland | Primary qualification | Competent examining body | Certificate of experience | 20.12.1976 |
@@ -159,10 +159,10 @@ begonnen wurde,
 | Malta | Lawrja ta' Tabib tal-Mediċina u l-Kirurġija | Universita’ ta' Malta | Ċertifikat ta' reġistrazzjoni maħruġ mill-Kunsill Mediku | 1.5.2004 |
 | Nederland | Getuigschrift van met goed gevolg afgelegd artsexamen | Faculteit Geneeskunde | 20.12.1976 |
 | Polska | Dyplom ukończenia studiów wyższych na kierunku lekarskim z tytułem „lekarza“ | szkoły wyższe | Świadectwo złożenia Lekarskiego Egzaminu Państwowego (1) (3)/ Świadectwo złożenia Lekarskiego Egzaminu Końcowego (2) (3) | 1.5.2004 |
-| Portugal | Carta de Curso de licenciatura em medicina | Universidades | Certificado emitido pela Ordem dos Médicos | 1.1.1986 |
-| România | Diplomă de licență de doctor medic | Universități | 1.1.2007 |
+| Portugal | Carta de Curso de licenciatura em medicina Certificado de mestrado integrado em medicina | Universidades | Certificado emitido pela Ordem dos Médicos | 1.1.1986 |
+| România | Diplomă de licență de doctor medic Diploma de licență și master (4) | Universități Ministerul Educației Naționale (4) | 1.1.2007 |
 | Slovenija | Diploma, s katero se podeljuje strokovni naslov „doktor medicine / doktorica medicine“ | Univerza | Potrdilo o Opravljenem Strokovnem Izpitu za Poklic Zdravnik/Zdravnica | 1.5.2004 |
-| Slovensko | DIPLOM všeobecné lekárstvo doktor všeobecného lekárstva („MUDr.“) | Univerzita | 1.5.2004 |
+| Slovensko | DIPLOM všeobecné lekárstvo doktor všeobecného lekárstva ("MUDr.") | Univerzita | 1.5.2004 |
 | Suomi/Finland | Lääketieteen lisensiaatin tutkinto / Medicine licentiatexamen | Yliopisto | 1.1.1994 |
 | Sverige | Läkarexamen | Universitet eller högskola | Bevis om legitimation som läkare, utfärdat av Socialstyrelsen | 1.1.1994 |
 | United Kingdom | Primary qualification | Competent examining body | Certificate of experience | 20.12.1976 |
@@ -173,9 +173,10 @@ begonnen wurde,
 (1) Bis 2012.
 (2) Seit 2013.
 (3) Bis zum 1. Oktober 2017 war dem Ausbildungsnachweis zusätzlich eine Bescheinigung über die Ableistung eines Postgraduierten-Praktikums („staż podyplomowy“) beizufügen.
+(4) Seit 2011.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40184928","since":"2016-07-12","amended_by":"BGBl. II Nr. 183/2016"} -->
+<!-- {"label":"Anl. 2","id":"NOR40213560","since":"2019-03-12","amended_by":"BGBl. II Nr. 69/2019"} -->
 
 **Anlage 2**
 **Ausbildungsnachweise für die Fachärztin/den Facharzt**
@@ -183,7 +184,7 @@ begonnen wurde,
 | België/ Belgique/ Belgien | Bijzondere beroepstitel van geneesheer-specialist / Titre professionnel particulier de médecin spécialiste | Minister bevoegd voor Volksgezondheid / Ministre de la Santé publique | 20.12.1976 |
 | България | Свидетелство за призната специалност | Университет | 1.1.2007 |
 | Česká republika | Diplom o specializaci | Ministerstvo zdravotnictví | 1.5.2004 |
-| Danmark | Bevis for tilladelse til at betegne sig som speciallæge | Sundhedsstyrelsen | 20.12.1976 |
+| Danmark | Bevis for tilladelse til at betegne sig som speciallæge | Sundhedsstyrelsen Styrelsen for Patientsikkerhed | 20.12.1976 |
 | Deutschland | Fachärztliche Anerkennung | Landesärztekammer | 20.12.1976 |
 | Eesti | Residentuuri lõpetamist tõendav tunnistus Residentuuri lõputunnistus eriarstiabi erialal | Tartu Ülikool | 1.5.2004 |
 | Ελλάς | Τίτλoς Iατρικής Ειδικότητας | 1. Περιφέρεια 2. Νoμαρχιακή Αυτoδιoίκηση 3. Νoμαρχία | 1.1.1981 |
@@ -206,11 +207,12 @@ begonnen wurde,
 | Slovensko | Diplom o špecializácii | 1. Slovenská zdravotnícka univerzita 2. Univerzita Komenského v Bratislave 3. Univerzita Pavla Jozefa Šafárika v Košiciach | 1.5.2004 |
 | Suomi/Finland | Erikoislääkärin tutkinto / Specialläkarexamen | Yliopisto | 1.1.1994 |
 | Sverige | Bevis om specialkompetens som läkare, utfärdat av Socialstyrelsen | Socialstyrelsen | 1.1.1994 |
-| United Kingdom | Certificate of Completion of training | Postgraduate Medical Education and Training Board General Medical Council | 20.12.1976 |
+| United Kingdom | Certificate of Completion of training | Postgraduate Medical Education and Training Board General Medical Council | 20.12.1976 1.4.2010 |
 | Ísland | Sérfræðileyfi | Heilbrigðis- og tryggingamálaráðuneyti | 1.1.1994 |
 | Liechtenstein | The diplomas, certificates and other titles awarded in another State to which this Directive applies and listed in the present Annex | Competent authorities | 1.5.1995 |
 | Norge | Spesialistgodkjenning | Helsedirektoratet | 1.1.1994 |
 | Schweiz | Diplom als Facharzt Diplôme de médecin spécialiste Diploma di medico specialista | Eidgenössisches Departement des Innern und Verbindung der Schweizer Ärztinnen und Ärzte Département fédéral de l’intérieur et Fédération des médecins suisses Dipartimento federale dell’interno e Federazione dei medici svizzeri | 1.1.2002 |
+(1) Seit Januar 2013.
 **Bezeichnungen der fachärztlichen Weiterbildungen**
 **Sonderfächer**
 | Sonderfach Allgemeinchirurgie und Gefäßchirurgie |
@@ -241,7 +243,7 @@ begonnen wurde,
 | Slovenija | Kardiovaskularna kirurgija |
 | Slovensko | Cievna chirurgia |
 | Suomi/Finland | Verisuonikirurgia / Kärlkirurgi |
-| Sverige |
+| Sverige | Kärlkirurgi |
 | United Kingdom | Vascular surgery |
 | Ísland | Æðaskurðlækningar |
 | Liechtenstein |
@@ -296,7 +298,7 @@ begonnen wurde,
 | France | Anesthésie-réanimation |
 | Hrvatska | Anesteziologija, reanimatologija i intenzivna medicina |
 | Ireland | Anaesthesia |
-| Italia | Anestesia, rianimazione e terapia intensiva |
+| Italia | Anestesia, rianimazione e terapia intensiva Anestesia, rianimazione, terapia intensiva e del dolore (1) |
 | Κύπρος | Αναισθησιολογία |
 | Latvija | Anestezioloģija un reanimatoloģija |
 | Lietuva | Anesteziologija reanimatologija |
@@ -316,6 +318,7 @@ begonnen wurde,
 | Liechtenstein | Anästhesiologie |
 | Norge | Anestesiologi |
 | Schweiz | Anästhesiologie Anesthésiologie Anestesiologia |
+(1) Seit Februar 2015.
 | Sonderfach Arbeitsmedizin und angewandte Physiologie |
 | Land | Fachärztliche Weiterbildung Arbeitsmedizin |
 | Bezeichnung |
@@ -344,12 +347,13 @@ begonnen wurde,
 | Slovenija | Medicina dela prometa in športa |
 | Slovensko | Pracovné lekárstvo |
 | Suomi/Finland | Työterveyshuolto / Företagshälsovård |
-| Sverige | Yrkes- och miljömedicin |
+| Sverige | Yrkes- och miljömedicin Arbets- och miljömedicin (1) |
 | United Kingdom | Occupational medicine |
 | Ísland | Atvinnulækningar |
 | Liechtenstein | Arbeitsmedizin |
 | Norge | Arbeidsmedisin |
 | Schweiz | Arbeitsmedizin Médecine du travail Medicina del lavoro |
+(1) Seit September 2008.
 | Sonderfach Augenheilkunde und Optometrie |
 | Land | Fachärztliche Weiterbildung Augenheilkunde |
 | Bezeichnung |
@@ -535,7 +539,7 @@ begonnen wurde,
 | France | Endocrinologie – diabète – maladies métaboliques |
 | Hrvatska | Endokrinologija i dijabetologija |
 | Ireland | Endocrinology and diabetes mellitus |
-| Italia | Endocrinologia e malattie del ricambio |
+| Italia | Endocrinologia e malattie del ricambio Endocrinologia e malattie del metabolismo (2) |
 | Κύπρος | Ενδοκρινολογία |
 | Latvija | Endokrinoloģija |
 | Lietuva | Endokrinologija |
@@ -549,13 +553,15 @@ begonnen wurde,
 | Slovenija |
 | Slovensko | Endokrinológia |
 | Suomi/Finland | Endokrinologia / Endokrinologi |
-| Sverige | Endokrina sjukdomar |
+| Sverige | Endokrina sjukdomar Endokrinologi och diabetologi (3) |
 | United Kingdom | Endocrinology and diabetes mellitus |
 | Ísland | Efnaskipta- og innkirtlalækningar |
 | Liechtenstein | Endokrinologie-Diabetologie |
 | Norge | Endokrinologi |
 | Schweiz | Endokrinologie-Diabetologie Endocrinologie-diabétologie Endocrinologia-diabetologia |
 (1) Seit Oktober 2009.
+(2) Seit Februar 2015.
+(3) Seit September 2008.
 | Sonderfach Innere Medizin und Gastroenterologie und Hepatologie |
 | Land | Fachärztliche Weiterbildung Gastroenterologie |
 | Bezeichnung |
@@ -570,7 +576,7 @@ begonnen wurde,
 | France | Gastro-entérologie et hépatologie |
 | Hrvatska | Gastroenterologija |
 | Ireland | Gastro-enterology |
-| Italia | Gastroenterologia |
+| Italia | Gastroenterologia Malattie dell’apparato digerente (3) |
 | Κύπρος | Γαστρεντερολογία |
 | Latvija | Gastroenteroloģija |
 | Lietuva | Gastroenterologija |
@@ -592,6 +598,7 @@ begonnen wurde,
 | Schweiz | Gastroenterologie Gastroentérologie Gastroenterologia |
 (1) Bis 14. September 2010.
 (2) Seit Oktober 2009.
+(3) Seit Juni 2015.
 | Sonderfach Innere Medizin und Hämatologie und internistische Onkologie |
 | Land | Fachärztliche Weiterbildung Allgemeine Hämatologie |
 | Bezeichnung |
@@ -641,8 +648,8 @@ begonnen wurde,
 | France |
 | Hrvatska | Infektologija |
 | Ireland | Infectious diseases |
-| Italia | Malattie infettive |
-| Κύπρος | Λοιμώδη Νοσήματα |
+| Italia | Malattie infettive Malattie infettive e tropicali (1) |
+| Κύπρος | Λοιμώδη Νοσήματα (2) |
 | Latvija | Infektoloģija |
 | Lietuva | Infektologija |
 | Luxembourg | Maladies contagieuses |
@@ -661,6 +668,8 @@ begonnen wurde,
 | Liechtenstein | Infektiologie |
 | Norge | Infeksjjonssykdommer |
 | Schweiz | Infektiologie Infectiologie Malattie infettive |
+(1) Seit Februar 2015.
+(2) Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3: 8. Dezember 2016.
 | Sonderfach Innere Medizin und Kardiologie |
 | Land | Fachärztliche Weiterbildung Kardiologie |
 | Bezeichnung |
@@ -668,7 +677,7 @@ begonnen wurde,
 | България | Кардиология |
 | Česká republika | Kardiologie |
 | Danmark | Intern medicin: kardiologi |
-| Deutschland | – Innere Medizin und Schwerpunkt Kardiologie – Innere Medizin und Kardiologie |
+| Deutschland | – Innere Medizin und Schwerpunkt Kardiologie – Innere Medizin und Kardiologie (1) |
 | Eesti | Kardioloogia |
 | Ελλάς | Καρδιoλoγία |
 | España | Cardiología |
@@ -695,6 +704,7 @@ begonnen wurde,
 | Liechtenstein | Kardiologie |
 | Norge | Hjertesykdommer |
 | Schweiz | Kardiologie Cardiologie Cardiologia |
+(1) Seit Oktober 2009.
 | Sonderfach Innere Medizin und Nephrologie |
 | Land | Fachärztliche Weiterbildung Nierenkrankheiten |
 | Bezeichnung |
@@ -702,7 +712,7 @@ begonnen wurde,
 | България | Нефрология |
 | Česká republika | Nefrologie |
 | Danmark | Intern medicin: nefrologi |
-| Deutschland | – Innere Medizin und Schwerpunkt Nephrologie – Innere Medizin und Nephrologie |
+| Deutschland | – Innere Medizin und Schwerpunkt Nephrologie – Innere Medizin und Nephrologie (1) |
 | Eesti | Nefroloogia |
 | Ελλάς | Νεφρoλoγία |
 | España | Nefrología |
@@ -723,12 +733,14 @@ begonnen wurde,
 | Slovenija | Nefrologija |
 | Slovensko | Nefrológia |
 | Suomi/Finland | Nefrologia / Nefrologi |
-| Sverige | Medicinska njursjukdomar (nefrologi) |
+| Sverige | Medicinska njursjukdomar (nefrologi) Njurmedicin (2) |
 | United Kingdom | Renal medicine |
 | Ísland | Nýrnalækningar |
 | Liechtenstein | Nephrologie |
 | Norge | Nyresykdommer |
 | Schweiz | Nephrologie Néphrologie Nefrologia |
+(1) Seit Oktober 2009.
+(2) Seit Mai 2015.
 | Sonderfach Innere Medizin und Pneumologie |
 | Land | Fachärztliche Weiterbildung Lungen- und Bronchialheilkunde |
 | Bezeichnung |
@@ -771,7 +783,7 @@ begonnen wurde,
 | България | Ревматология |
 | Česká republika | Revmatologie |
 | Danmark | Intern medicin: reumatologi |
-| Deutschland | – Innere Medizin und Schwerpunkt Rheumatologie – Innere Medizin und Rheumatologie |
+| Deutschland | – Innere Medizin und Schwerpunkt Rheumatologie – Innere Medizin und Rheumatologie (1) |
 | Eesti | Reumatoloogia |
 | Ελλάς | Ρευματoλoγία |
 | España | Reumatología |
@@ -798,6 +810,7 @@ begonnen wurde,
 | Liechtenstein | Rheumatologie |
 | Norge | Revmatologi |
 | Schweiz | Rheumatologie Rhumatologie Reumatologia |
+(1) Seit Oktober 2009.
 | Sonderfach Kinder- und Jugendchirurgie |
 | Land | Fachärztliche Weiterbildung Kinderchirurgie |
 | Bezeichnung |
@@ -929,12 +942,13 @@ begonnen wurde,
 | Slovenija |
 | Slovensko | Klinická imunológia a alergológia |
 | Suomi/Finland |
-| Sverige | Klinisk immunologi |
+| Sverige | Klinisk immunologi (1) |
 | United Kingdom | Immunology |
 | Ísland | Ónæmisfræði |
 | Liechtenstein | Allergologie und klinische Immunologie |
 | Norge | Immunologi og transfusjonsmedisin |
 | Schweiz | Allergologie und klinische Immunologie Allergologie et immunologie clinique Allergologia e immunologia clinica |
+(1) Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3: 14. Juni 2017.
 | Sonderfach Klinische Immunologie und Spezifische Prophylaxe und Tropenmedizin |
 | Land | Fachärztliche Weiterbildung Tropenmedizin |
 | Bezeichnung |
@@ -949,7 +963,7 @@ begonnen wurde,
 | France |
 | Hrvatska |
 | Ireland | Tropical medicine |
-| Italia | Medicina tropicale |
+| Italia | Medicina tropicale (1) |
 | Κύπρος |
 | Latvija |
 | Lietuva |
@@ -969,6 +983,7 @@ begonnen wurde,
 | Liechtenstein | Tropenmedizin |
 | Norge |
 | Schweiz | Tropen- und Reisemedizin Médecine tropicale et médecine des voyages Medicina tropicale e medicina di viaggio |
+(1) Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3: 3. Juni 2015.
 | Sonderfach Klinische Mikrobiologie und Hygiene Sonderfach Klinische Mikrobiologie und Virologie |
 | Land | Fachärztliche Weiterbildung Mikrobiologie und Infektionsepidemiologie |
 | Bezeichnung |
@@ -997,13 +1012,14 @@ begonnen wurde,
 | Slovenija | Klinična mikrobiologija |
 | Slovensko | Klinická mikrobiológia |
 | Suomi/Finland | Kliininen mikrobiologia / Klinisk mikrobiologi |
-| Sverige | Klinisk bakteriologi |
+| Sverige | Klinisk bakteriologi Klinisk mikrobiologi (2) |
 | United Kingdom | Medical microbiology and virology |
 | Ísland | Sýklafræði |
 | Liechtenstein |
 | Norge | Medisinsk mikrobiologi |
 | Schweiz |
-(3) Seit Mai 2006.
+(1) Seit Mai 2006.
+(2) Seit Mai 2015.
 | Sonderfach Klinische Pathologie und Molekularpathologie Sonderfach Klinische Pathologie und Neuropathologie |
 | Land | Fachärztliche Weiterbildung Pathologie |
 | Bezeichnung |
@@ -1016,7 +1032,7 @@ begonnen wurde,
 | Ελλάς | Παθoλoγική Αvατoμική |
 | España | Anatomía patológica |
 | France | Anatomie et cytologie pathologiques |
-| Hrvatska | Patologija |
+| Hrvatska | Patologija Patologija i citologija (1) |
 | Ireland | Histopathology |
 | Italia | Anatomia patologica |
 | Κύπρος | Παθολογοανατομία – Ιστολογία |
@@ -1038,6 +1054,7 @@ begonnen wurde,
 | Liechtenstein | Pathologie |
 | Norge | Patologi |
 | Schweiz | Pathologie Pathologie Patologia |
+(1) Seit 3. November 2015.
 | Sonderfach Medizinische Genetik |
 | Land | Fachärztliche Weiterbildung Humangenetik/Medizinische Genetik |
 | Bezeichnung |
@@ -1058,7 +1075,7 @@ begonnen wurde,
 | Lietuva | Genetika |
 | Luxembourg | Médecine génétique |
 | Magyarország | Klinikai genetika |
-| Malta |
+| Malta | Ġenetika Klinika / Medika |
 | Nederland | Klinische genetica |
 | Polska | Genetyka kliniczna |
 | Portugal | Genética médica |
@@ -1066,11 +1083,11 @@ begonnen wurde,
 | Slovenija | Klinična genetika |
 | Slovensko | Lekárska genetica |
 | Suomi/Finland | Perinnöllisyyslääketiede / Medicinsk genetik |
-| Sverige |
+| Sverige | Klinisk genetik |
 | United Kingdom | Clinical genetics |
-| Ísland |
+| Ísland | Erfðalæknisfræði |
 | Liechtenstein |
-| Norge |
+| Norge | Medisinsk genetikk |
 | Schweiz | Medizinische Genetik Génétique médicale Genetica medica |
 | Sonderfach Medizinische und Chemische Labordiagnostik |
 | Land | Fachärztliche Weiterbildung Medizinische und chemische Labordiagnostik |
@@ -1081,12 +1098,12 @@ begonnen wurde,
 | Danmark | Klinisk biokemi |
 | Deutschland | Laboratoriumsmedizin (1) |
 | Eesti |
-| Ελλάς |
+| Ελλάς | Ιατρική βιοπαθολογία (4) |
 | España | Bioquímica clínica |
 | France |
 | Hrvatska |
 | Ireland | Chemical pathology |
-| Italia | Biochimica clinica |
+| Italia | Biochimica clinica (3) |
 | Κύπρος |
 | Latvija |
 | Lietuva |
@@ -1108,6 +1125,8 @@ begonnen wurde,
 | Schweiz |
 (1) Bis 2012.
 (2) Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3: 4. April 2000.
+(3) Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3: 3. Juni 2015.
+(4) Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3: 30. Dezember 1994.
 | Sonderfach Mund-, Kiefer- und Gesichtschirurgie |
 | Land | Fachärztliche Weiterbildung Mund-Kiefer-Gesichtschirurgie (Grundausbildung des Arztes) |
 | Bezeichnung |
@@ -1139,11 +1158,10 @@ begonnen wurde,
 | Sverige |
 | United Kingdom |
 | Ísland |
-| Liechtenstein |
-| Norge |
-| Schweiz |
-Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
-(1) 30. September 2007.
+| Liechtenstein | Kiefer- und Gesichtschirurgie |
+| Norge | Kjevekirurgi og munnhulesykdommer |
+| Schweiz | Mund-, Kiefer- und Gesichtschirurgie Chirurgie orale et maxillo-faciale Chirurgia oro-maxillo-facciale |
+(1) Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3: 30. September 2007.
 | Sonderfach Mund-, Kiefer- und Gesichtschirurgie |
 | Land | Fachärztliche Weiterbildung Zahn-, Mund-, Kiefer- und Gesichtschirurgie (Grundausbildung des Arztes und des Zahnarztes) (1) |
 | Bezeichnung |
@@ -1168,7 +1186,7 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 | Nederland |
 | Polska |
 | Portugal |
-| România |
+| România | Chirurgie Orală şi Maxilo-facială (4) |
 | Slovenija |
 | Slovensko |
 | Suomi/Finland | Suu- ja leukakirurgia / Oral och maxillofacial kirurgi |
@@ -1181,6 +1199,7 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 (1) Die Weiterbildung zum Facharzt für Zahn-, Mund-, Kiefer- und Gesichtschirurgie, die zur Ausstellung eines entsprechenden Nachweises führt, setzt voraus, dass die ärztliche Grundausbildung (Artikel 24) sowie die zahnärztliche Grundausbildung (Artikel 34) abgeschlossen und als gültig anerkannt worden sind.
 (2) Seit 2006.
 (3) Seit 10.7.2014.
+(4) Seit 2009.
 | Sonderfach Neurochirurgie |
 | Land | Fachärztliche Weiterbildung Neurochirurgie |
 | Bezeichnung |
@@ -1317,12 +1336,13 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 | Slovenija | Nuklearna medicina |
 | Slovensko | Nukleárna medicína |
 | Suomi/Finland | Kliininen fysiologia ja isotooppilääketiede / Klinisk fysiologi och nukleärmedicin |
-| Sverige | Nukleärmedicin |
+| Sverige | Nukleärmedicin Nuklearmedicin (1) |
 | United Kingdom | Nuclear medicine |
 | Ísland | Ísótópagreining |
 | Liechtenstein | Nuklearmedizin |
 | Norge | Nukleærmedisin |
 | Schweiz | Nuklearmedizin Médecine nucléaire Medicina nucleare |
+(1) Seit September 2008.
 | Sonderfach Orthopädie und Traumatologie |
 | Land | Fachärztliche Weiterbildung Orthopädie |
 | Bezeichnung |
@@ -1371,8 +1391,8 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 | España | Farmacología clínica |
 | France |
 | Hrvatska | Klinička farmakologija s toksikologijom |
-| Ireland | Clinical pharmacology and therapeutics |
-| Italia | Farmacologia |
+| Ireland | Clinical pharmacology and therapeutics Pharmaceutical Medicine (2) |
+| Italia | Farmacologia Farmacologia e tossicologia clinica (1) |
 | Κύπρος |
 | Latvija |
 | Lietuva |
@@ -1392,6 +1412,8 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 | Liechtenstein | Klinische Pharmakologie und Toxikologie |
 | Norge | Klinisk farmakologi |
 | Schweiz | Klinische Pharmakologie und Toxikologie Pharmacologie et toxicologie cliniques Farmacologia e tossicologia cliniche |
+(1) Seit Februar 2015.
+(2) Seit Juli 2017.
 | Sonderfach Physikalische Medizin und Allgemeine Rehabilitation |
 | Land | Fachärztliche Weiterbildung Physiotherapie |
 | Bezeichnung |
@@ -1406,7 +1428,7 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 | France | Médecine physique et de réadaptation |
 | Hrvatska | Fizikalna medicina i rehabilitacija |
 | Ireland |
-| Italia | Medicina fisica e riabilitazione |
+| Italia | Medicina fisica e riabilitazione Medicina fisica e riabilitativa (1) |
 | Κύπρος | Φυσική Ιατρική και Αποκατάσταση |
 | Latvija | Rehabilitoloģija Fiziskā rehabilitācija Fizikālā medicīna |
 | Lietuva | Fizinė medicina ir reabilitacija |
@@ -1426,6 +1448,7 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 | Liechtenstein | Physikalische Medizin und Rehabilitation |
 | Norge | Fysikalsk medisin og rehabilitering |
 | Schweiz | Physikalische Medizin und Rehabilitation Médecine physique et réadaptation Medicina fisica e riabilitazione |
+(1) Seit Februar 2015.
 | Sonderfach Plastische, Rekonstruktive und Ästhetische Chirurgie |
 | Land | Fachärztliche Weiterbildung Plastische Chirurgie |
 | Bezeichnung |
@@ -1557,12 +1580,13 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 | Slovenija | Radiologija |
 | Slovensko | Rádiológia |
 | Suomi/Finland | Radiologia / Radiologi |
-| Sverige | Medicinsk radiologi |
+| Sverige | Medicinsk radiologi Radiologi (1) |
 | United Kingdom | Clinical radiology |
 | Ísland | Geislagreining |
 | Liechtenstein | Medizinische Radiologie / Radiodiagnostik |
 | Norge | Radiologi |
 | Schweiz | Radiologie Radiologie Radiologia |
+(1) Seit Mai 2015.
 | Sonderfach Radiologie |
 | Land | Fachärztliche Weiterbildung Radiologie |
 | Bezeichnung |
@@ -1626,17 +1650,18 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 | Malta | Onkoloġija u Radjoterapija |
 | Nederland | Radiotherapie |
 | Polska | Radioterapia onkologiczna |
-| Portugal | Radioterapia |
+| Portugal | Radioterapia Radioncologia |
 | România | Radioterapie |
 | Slovenija | Radioterapija in onkologija |
 | Slovensko | Radiačná onkológia |
 | Suomi/Finland | Syöpätaudit / Cancersjukdomar |
-| Sverige | Tumörsjukdomar (allmän onkologi) |
+| Sverige | Tumörsjukdomar (allmän onkologi) Onkologi (1) |
 | United Kingdom | Clinical oncology |
 | Ísland |
 | Liechtenstein | Medizinische Radiologie / Radio-Onkologie |
 | Norge |
 | Schweiz | Radio-Onkologie / Strahlentherapie Radio-oncologie / radiothérapie Radio-oncologia / radioterapia |
+(1) Seit September 2008.
 | Sonderfach Thoraxchirurgie |
 | Land | Fachärztliche Weiterbildung Thoraxchirurgie |
 | Bezeichnung |
@@ -1653,7 +1678,7 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 | Ireland | Cardiothoracic surgery |
 | Italia | – Chirurgia toracica – Cardiochirurgia |
 | Κύπρος | Χειρουργική Θώρακος |
-| Latvija | Torakālā ķirurģija |
+| Latvija | Torakālā ķirurģija Sirds ķirurgs |
 | Lietuva | Krūtinės chirurgija |
 | Luxembourg | Chirurgie thoracique |
 | Magyarország | Mellkassebészet |
@@ -1708,7 +1733,7 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 | Schweiz | Urologie Urologie Urologia |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40184929","since":"2016-07-12","amended_by":"BGBl. II Nr. 183/2016"} -->
+<!-- {"label":"Anl. 3","id":"NOR40213561","since":"2019-03-12","amended_by":"BGBl. II Nr. 69/2019"} -->
 
 **Anlage 3**
 **Ausbildungsnachweise für den Allgemeinmediziner**
