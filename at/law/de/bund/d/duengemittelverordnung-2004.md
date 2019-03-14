@@ -13,7 +13,7 @@ language_status: "official"
 # Düngemittelverordnung 2004
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40163843","since":"2014-07-18","amended_by":"BGBl. II Nr. 181/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40213564","since":"2019-03-14","amended_by":"BGBl. II Nr. 71/2019"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -46,10 +46,11 @@ verantwortlich ist;
 - 20. „Grenzwert“: zulässiger Höchstgehalt an Schadstoffen.
 - 21. „Charge“: Menge eines Produktes aus gleichem Produktionsprozess;
 - 22. „Partie“: die räumlich zuordenbare Einheit einer Charge, von der angenommen wird, dass sie die gleichen Merkmale besitzt;
-- 23. „Wirtschaftsdünger“: tierische Ausscheidungen, Stallmist, Gülle und Jauche sowie Stroh und ähnliche Reststoffe aus der pflanzlichen Produktion, denen keine Nährstoffe zugesetzt wurden und welche Pflanzennährstoffe enthalten und dazu bestimmt sind, unmittelbar oder mittelbar Pflanzen zugeführt zu werden, um deren Wachstum zu fördern, deren Qualität zu verbessern oder deren Ertrag zu erhöhen.
+- 23. „Wirtschaftsdünger“: tierische Ausscheidungen, Stallmist, Gülle und Jauche sowie Stroh und ähnliche Reststoffe aus der pflanzlichen Produktion, denen keine Nährstoffe zugesetzt wurden und welche Pflanzennährstoffe enthalten und dazu bestimmt sind, unmittelbar oder mittelbar Pflanzen zugeführt zu werden, um deren Wachstum zu fördern, deren Qualität zu verbessern oder deren Ertrag zu erhöhen;
+- 24. „Kennzeichnung“: Angaben, Abbildungen oder Zeichen, einschließlich Hersteller- oder Handelsmarken, die sich auf Produkte beziehen und auf Verpackungen, Behältnissen, Schriftstücken, Tafeln, Etiketten, Ringen oder Verschlüssen jeglicher Art angebracht sind und Produkte begleiten oder sich auf Produkte beziehen sowie sonstige Informationen, die Produkte betreffen und dem Abnehmer durch sonstiges Begleit- oder Werbematerial schriftlich oder in anderer Form, einschließlich über moderne technologische Mittel zur Verfügung gestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40118367","since":"2010-06-10","amended_by":"BGBl. II Nr. 162/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40213565","since":"2019-03-14","amended_by":"BGBl. II Nr. 71/2019"} -->
 
 **Allgemeine Anforderungen**
 § 2. (1) Produkte dürfen nur in Verkehr gebracht werden, wenn sie
@@ -60,7 +61,7 @@ verantwortlich ist;
 (4) Es ist verboten, Produkte in Verkehr zu bringen, die
 - 1. in der Anlage 2 festgelegte Grenzwerte überschreiten,
 - 2. in sonstiger Weise nicht den Anforderungen des Düngemittelgesetzes 1994 oder dieser Verordnung entsprechen.
-(5) Seuchenhygienische, phytosanitäre, veterinär- und gentechnikrechtliche Bestimmungen sowie die Vorschriften des ChemG 1996 und darauf beruhender Verordnungen für Produkte, die nach § 3 Abs. 1 Z 8 bis 11 ChemG 1996 einzustufen sind, bleiben unberührt.
+(5) Seuchenhygienische, phytosanitäre, veterinär- und gentechnikrechtliche Bestimmungen sowie chemikalienrechtliche Bestimmungen im Sinne des § 5 Abs. 1 des Chemikaliengesetzes 1996 – ChemG 1996, BGBl. I Nr. 53/1997, in der Fassung des Bundesgesetzes BGBl. I. Nr. 44/2018, bleiben unberührt.
 (6) Zum Zwecke der Rückverfolgbarkeit haben die Betriebsinhaber die für die Kontrolle maßgeblichen schriftlichen Aufzeichnungen und Unterlagen über Lieferanten und Abnehmer von Produkten, einschließlich die Art und Herkunft von organischen Ausgangsstoffen, für die Dauer von zwei Jahren aufzubewahren.
 
 ## § 3
@@ -73,12 +74,11 @@ verantwortlich ist;
 - 2. ein anderes oder besseres als das betreffende Produkt vortäuschen oder die Anlass zu Verwechslungen mit Arzneimitteln, Lebensmitteln, Futtermitteln, Pflanzenschutzmitteln oder ähnlichen Gegenständen geben können.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40050188","since":"2004-02-01"} -->
+<!-- {"label":"§ 4","id":"NOR40213566","since":"2019-03-14","amended_by":"BGBl. II Nr. 71/2019"} -->
 
 **Verpackung**
 § 4. (1) Soweit in dieser Verordnung oder in einem Bescheid nach § 9a DMG 1994 nicht abweichendes geregelt ist, können Produkte lose oder in Verpackungen in Verkehr gebracht werden.
-(2) Produkte, die als gefährlich im Sinne des § 3 Abs. 1 Z 8, 9, 10 und 11 ChemG 1996 und der darauf beruhenden Verordnungen einzustufen sind, dürfen nur in Verpackungen in Verkehr gebracht werden.
-(3) Verpackung und Verschluss müssen so beschaffen sein, dass sie
+(2) Verpackung und Verschluss müssen so beschaffen sein, dass sie
 - 1. vom Inhalt nicht angegriffen werden und keine gefährlichen Verbindungen entstehen,
 - 2. den Beanspruchungen, denen sie erfahrungsgemäß ausgesetzt sind, zuverlässig standhalten und
 - 3. diesen Anforderungen auch nach wiederholtem Gebrauch entsprechen.
@@ -176,7 +176,7 @@ verantwortlich ist;
 - 3. der Düngemittelgebührentarif, BGBl. II Nr. 35/1999.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40163847","since":"2014-07-18","amended_by":"BGBl. II Nr. 181/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40213567","since":"2019-03-14","amended_by":"BGBl. II Nr. 71/2019"} -->
 
 **Anlage 1**
 **Typen**
@@ -220,13 +220,13 @@ auch die Elementform angegeben werden. Dabei sind die Gehalte wie folgt umzurech
 **c) Sekundärnährstoffe und Spurennährstoffe:**
 Der Gehalt an Sekundärnährstoffen (Calcium als CaO, Schwefel als S, Magnesium als MgO, Natrium als Na2 O) ist bei Düngemitteln ab einem Gehalt von jeweils 5% anzugeben.
 Überschreitet einer der Spurennährstoffe in Düngemitteln und Kultursubstraten folgende Konzentrationen, so ist dessen Gehalt in Gewichtsprozent unter Angabe des Spurennährstoffes anzugeben:
-- - 0,01% B
-- - 0,002% Co
-- - 0,01% Cu
-- - 0,5% Fe
-- - 0,1% Mn
-- - 0,001% Mo
-- - 0,03% Zn
+- – 0,01% B
+- – 0,002% Co
+- – 0,01% Cu
+- – 0,5% Fe
+- – 0,1% Mn
+- – 0,001% Mo
+- – 0,03% Zn
 **2. Granulate**
 Das Granulieren und Beschichten der Granulate mit gesundheitlich und ökologisch unbedenklichen, im Boden abbaubaren Stoffen ist zulässig.
 **3. Ausgangsstoffe**
@@ -256,6 +256,7 @@ Calciumnitrat, Magnesiumnitrat, Natriumnitrat, Ammoniumnitrat, Ammoniumsulfat, A
 - – Gemisch aus Dicyandiamid und 3-Methylpyrazol im Verhältnis 15:1. Der Gehalt an 3- Methylpyrazol im Dünger darf 0,5 % nicht übersteigen.
 - – Gemisch aus Dicyandiamid und 1H-1,2,4-Triazol im Verhältnis 10:1;
 - – Gemisch aus 1H-1,2,4-Triazol und 3-Methylpyrazol.
+- – Bei mineralischen Stickstoffdüngern, denen ein Nitrifikations- oder Ureasehemmstoff zugesetzt wurde, werden der Typenbezeichnung die Wörter „mit Nitrifikationshemmstoff“ bzw. „mit Ureasehemmstoff“ unter Angabe der Bezeichnung des Nitrifikationshemmstoffs bzw. Ureasehemmstoffs hinzugefügt.
 **2. Mineralische Phosphatdünger**
 **1. Mindestgehalt: 10% P2 O5**
 **2. Typenbestimmende Bestandteile, Nährstoffformen und -löslichkeiten:**
@@ -357,9 +358,9 @@ Stickstoff bewertet als Gesamt-Stickstoff, Phosphat bewertet als Gesamt-P2O5, Ka
 **3. Ausgangsstoffe:**
 Organische Dünger bestehen aus einem oder mehreren Ausgangsstoffen (organische Mischdünger).
 **a) tierische Ausgangsstoffe:**
-Dicalciumphosphat und Tricalciumphosphat tierischen Ursprungs, Fischmehl, Guano, Hufmehl (-späne, -grieß), Hornmehl (-späne, -grieß), hydrolysierte Proteine aus tierischen Nebenprodukten, Wolle, Walkhaare, Haarmehl, Haare, Borsten, (pelletierter oder auf sonstige Weise aufbereiteter) Geflügel-, Pferde-, Schweine- und Rindermist, Wurmhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Biogasgülle und andere tierische Ausgangsstoffe, die aus Material der Kategorie 3 gemäß Art. 10 der Verordnung (EG) Nr. 1069/2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte, ABl. Nr. L 300 vom 14.11.2009 S. 1, gewonnen wurden.
+Dicalciumphosphat und Tricalciumphosphat tierischen Ursprungs, Fischmehl, Seevogelguano, Fledermausguano, Hufmehl (-späne, -grieß), Hornmehl (-späne, -grieß), hydrolysierte Proteine aus tierischen Nebenprodukten, Wolle, Walkhaare, Haarmehl, Haare, Borsten, (pelletierter oder auf sonstige Weise aufbereiteter) Geflügel-, Pferde-, Schweine- und Rindermist, Wurmhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Biogasgülle und andere tierische Ausgangsstoffe, die aus Material der Kategorie 3 gemäß Art. 10 der Verordnung (EG) Nr. 1069/2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte, ABl. Nr. L 300 vom 14.11.2009 S. 1, gewonnen wurden.
 **b) pflanzliche Ausgangsstoffe:**
-Press- und Extraktionsrückstände von Ölsaaten (Rizinus, Soja, Raps, Senf, Sonnenblume, Kürbis), Vinasse, Melasse, Trester aus der Obstverarbeitung, Treber aus der Biererzeugung, Bier- und Obstfiltrationsrückstände, Kartoffelrestfruchtwasser, Schlempe aus der Alkoholerzeugung, frische Holzfasern (physikalisch behandelt), Algen, Torf, Pflanzenreste aus der landwirtschaftlichen Erzeugung, Reisspelzen, Aspirationsabfälle aus der Getreideaufbereitung, Kokosnussabfälle, Kakaoschalen, Röstkaffeeabfälle, Rindenhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Biogasgülle. Rizinusschrot darf nur nach ausreichendem Erhitzen und in dauerhaft staubgebundener Form verwendet werden.
+Press- und Extraktionsrückstände von Ölsaaten (Rizinus, Soja, Raps, Senf, Sonnenblume, Kürbis), Vinasse, Melasse, Trester aus der Obstverarbeitung, Treber aus der Biererzeugung, Bier- und Obstfiltrationsrückstände, Kartoffelrestfruchtwasser, Schlempe aus der Alkoholerzeugung, frische Holzfasern (physikalisch behandelt), Algen, Torf, Pflanzenreste aus der landwirtschaftlichen Erzeugung, Reisspelzen, Aspirationsabfälle aus der Getreideaufbereitung, Kokosnussabfälle, Kakaoschalen, Röstkaffeeabfälle, Rindenhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Biogasgülle und Huminsäure. Rizinusschrot darf nur nach ausreichendem Erhitzen und in dauerhaft staubgebundener Form verwendet werden.
 **4. Besondere Bestimmungen:**
 - – Das Produkt darf nicht mehr als drei keimfähige Samen und austriebsfähige Pflanzenteile je Liter enthalten, sofern diese nicht produktspezifisch sind.
 - – Auf die für die Beständigkeit zweckmäßige Art der Lagerung und auf eventuelle Sicherheitsbestimmungen ist hinzuweisen.
@@ -368,28 +369,28 @@ Press- und Extraktionsrückstände von Ölsaaten (Rizinus, Soja, Raps, Senf, Son
 **9. Biogasgülle**
 **1. Mindestgehalt:**
 mindestens 50% organische Substanz i.d. TS und einer der nachgenannten Gehalte in der Frischmasse:
-- 0,2% N;
-- 0,1% P2O5;
-- 0,3% K2O
+– 0,2% N;
+– 0,1% P2O5;
+– 0,3% K2O
 **2. Typenbestimmende Bestandteile, Nährstoffformen und -löslichkeiten:**
 Organische Substanz, Gesamtstickstoff oder organisch gebundener Stickstoff, Gesamtphosphat, Gesamtkaliumoxid oder wasserlösliches Kaliumoxid.
 Stickstoff bewertet als Gesamt-Stickstoff, Phosphat bewertet als Gesamt-P2O5, Kali bewertet als Gesamt-K2O, Kali bewertet als wasserlösliches Kaliumoxid.
 **3. Ausgangsstoffe:**
 Biogasgülle ist das vergorene Substrat aus Wirtschaftsdüngern und folgenden Ausgangsstoffen:
-- - pflanzliche Erzeugnisse aus der landwirtschaftlichen Urproduktion, einschließlich Ernterückstände und Silagen;
-- - Futtermittel, einschließlich überlagerte Futtermittel und Futterreste;
-- - verdorbenes oder überlagertes ungebeiztes Saatgut;
-- - Kerne, Schalen und Fallobst sowie Gemüse(-reste);
-- - Nebenprodukte aus der Verarbeitung von Lebens- und Futtermitteln, insbesondere Erzeugnisse aus Molkereien, Brauereien (Trub) und Ölmühlen sowie Vinasse, Rübenschnitzel, Rübenschwänze, Rübenblatt und Melasse.
+- – pflanzliche Erzeugnisse aus der landwirtschaftlichen Urproduktion, einschließlich Ernterückstände und Silagen;
+- – Futtermittel, einschließlich überlagerte Futtermittel und Futterreste;
+- – verdorbenes oder überlagertes ungebeiztes Saatgut;
+- – Kerne, Schalen und Fallobst sowie Gemüse(-reste);
+- – Nebenprodukte aus der Verarbeitung von Lebens- und Futtermitteln, insbesondere Erzeugnisse aus Molkereien, Brauereien (Trub) und Ölmühlen sowie Vinasse, Rübenschnitzel, Rübenschwänze, Rübenblatt und Melasse.
 **4. Besondere Bestimmungen:**
-- - Das Produkt darf nicht mehr als drei keimfähige Samen und austriebsfähige Pflanzenteile je Liter enthalten.
-- - Die Art und regionale Herkunft der Ausgangsstoffe ist zu dokumentieren.
-- - Das Produkt muss frei von Wurmeiern sein.
-- - Das Produkt muss frei von Rückständen von Pflanzenschutzmitteln, von antibiotischen Wirkstoffen, Arzneimitteln und schwer abbaubaren Kunststoffen sein.
-- - Auf die für die Beständigkeit zweckmäßige Art der Lagerung und auf eventuelle Sicherheitsbestimmungen ist hinzuweisen.
-- - Auf die Wartefrist von 21 Tagen für die Ausbringung auf Weideland ist in der Kennzeichnung hinzuweisen.
-- - Auf die Einhaltung der Richtlinien der sachgerechten Düngung für die Ausbringung auf Ackerland ist in der Kennzeichnung hinzuweisen.
-- - Auf das Verbot der Kopfdüngung im Gemüse-, Heilkräuter- und Beerenobstbau ist in der Kennzeichnung hinzuweisen.
+- – Das Produkt darf nicht mehr als drei keimfähige Samen und austriebsfähige Pflanzenteile je Liter enthalten.
+- – Die Art und regionale Herkunft der Ausgangsstoffe ist zu dokumentieren.
+- – Das Produkt muss frei von Wurmeiern sein.
+- – Das Produkt muss frei von Rückständen von Pflanzenschutzmitteln, von antibiotischen Wirkstoffen, Arzneimitteln und schwer abbaubaren Kunststoffen sein.
+- – Auf die für die Beständigkeit zweckmäßige Art der Lagerung und auf eventuelle Sicherheitsbestimmungen ist hinzuweisen.
+- – Auf die Wartefrist von 21 Tagen für die Ausbringung auf Weideland ist in der Kennzeichnung hinzuweisen.
+- – Auf die Einhaltung der Richtlinien der sachgerechten Düngung für die Ausbringung auf Ackerland ist in der Kennzeichnung hinzuweisen.
+- – Auf das Verbot der Kopfdüngung im Gemüse-, Heilkräuter- und Beerenobstbau ist in der Kennzeichnung hinzuweisen.
 **10. Organisch-mineralische Dünger**
 **1. Mindestgehalt:**
 10% Organische Substanz i.d. TS und mindestens 1% N oder 1% P2 O5 oder 1% K2 O.
@@ -409,28 +410,23 @@ Sämtliche bei organischen und mineralischen Düngemitteln angeführte Ausgangss
 | Parameter | Anforderungen |
 | pH-Bereich (CaCl2) | 4 – 7 |
 | Salzgehalt (g/l FM) | 3 |
-| Pflanzenverträglichkeitstest mit Kresse | Pflanzenfrischmasse /Dokumente/Bundesnormen/NOR40163847/image001.png 80% der Kontrolle |
+| Pflanzenverträglichkeitstest mit Kresse | Pflanzenfrischmasse /Dokumente/Bundesnormen/NOR40213567/image001.png 80% der Kontrolle |
 | Keimrate in % | 100 |
 | Keimverzögerung in Tagen | 0 im Vergleich zur Kontrolle |
-| Keimfähige Samen und austriebsfähige Pflanzenteile | /Dokumente/Bundesnormen/NOR40163847/image002.png 3 je Liter |
-| Korngröße in mm | /Dokumente/Bundesnormen/NOR40163847/image002.png 50 |
+| Keimfähige Samen und austriebsfähige Pflanzenteile | /Dokumente/Bundesnormen/NOR40213567/image002.png 3 je Liter |
+| Korngröße in mm | /Dokumente/Bundesnormen/NOR40213567/image002.png 50 |
 pH-Wert (0,01 mol/l CaCl2), Salzgehalt (als KCl) in g/l Frischmasse oder Leitfähigkeit in mS/cm, Stickstoff bewertet als verfügbarer Stickstoff (Summe von Nitrat- und Ammonium-Stickstoff), Phosphor bewertet als verfügbares Phosphat (angegeben als P2O5 oder P), Kalium bewertet als verfügbares Kalium (angegeben als K2O oder K).
 **2. Ausgangsstoffe:**
-Torf, frische Holzfasern (physikalisch behandelt), Reisspelzen, Kokosfasern, Röstkaffeeabfälle, Ton und Tonminerale, Blähton und Blähschiefer, Perlite, Bims, Ziegelsplit, Schaumlava, Steinwolle, Lehm, Sand, Gesteinsmehl, Xylit, Rinde und Rindenhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Stroh, Jute-, Hanf- und Flachsfasern, Nadelstreu.
+Torf, frische Holzfasern (physikalisch behandelt), Reisspelzen, Kokosfasern, Röstkaffeeabfälle, Ton und Tonminerale, Blähton und Blähschiefer, Perlite, Bims, Ziegelsplit, Schaumlava, Steinwolle, Lehm, Sand, Gesteinsmehl, Xylit, Rinde und Rindenhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Stroh, Jute-, Hanf- und Flachsfasern, Nadelstreu und Huminsäure.
 Zur Einstellung des Nährstoffgehalts sind alle Düngemitteltypen zulässig.
 **3. Besondere Bestimmungen:**
-  - - Die Substratgruppe und der Einsatzbereich des Kultursubstrates sind anzugeben:
-| Substratgruppe | Einsatzbereich |
-| Kultursubstrate für Pflanzen mit geringem und mittlerem Nährstoffbedarf | Aussaat |
-| Jungpflanzen |
-| salzempfindliche Pflanzen |
-| Kultursubstrate für Pflanzen mit höherem Nährstoffbedarf | Spezialkulturen |
-| Kultursubstrate für Moorbeetpflanzen | säureliebende Pflanzen |
-| Kultursubstrate für Sonderkulturen | trockenheitsliebende Pflanzen |
-| Kakteen |
-| Epiphyten |
+- – Die Substratgruppe und der Einsatzbereich des Kultursubstrates sind anzugeben:
+| Substratgruppe | Einsatzbereiche (Beispiele) |
+| Kultursubstrate für Pflanzen mit geringem und mittlerem Nährstoffbedarf | Aussaat, Jungpflanzen, salzempfindliche Pflanzen |
+| Kultursubstrate für Pflanzen mit höherem Nährstoffbedarf | blüten- und fruchttragende Kulturen sowie Rasenanlagen, Hochbeet-, Container-, Topfpflanzen |
+| Kultursubstrate für Sonderkulturen | trockenheitsliebende Pflanzen, Sukkulenten, Kakteen, Epiphyten, Moorbeet- und, Wasserpflanzen |
 - – Die typenbestimmenden Bestandteile, Nährstoffformen und -löslichkeiten für Sonderkulturen sind kulturspezifisch anzugeben.
-- – Angabe der verfügbaren Nährstoffe in Bereichen (in mg/l) unter Hinzufügung des Extraktionsmittels (zB: P2 O5 verfügbar (CAL): 200-500 mg/l).
+- – Angabe der verfügbaren Nährstoffe in Bereichen (in mg/l) unter Hinzufügung des Extraktionsmittels, sofern CAT verwendet wird (zB: P2O5 verfügbar (CAT): 200-500 mg/l).
 - – Folgende Abkürzungen der Extraktionsmittel sind zu verwenden:
 CAL = Calciumlactat/Calciumacetat/Essigsäure-Extrakt zB für verfügbares P2 O5 und K2 O;
 CaCl2 = Calciumchloridextrakt für verfügbaren Stickstoff;
@@ -441,14 +437,13 @@ CAT = Calciumchlorid/DTPA-Extrakt zB für die verfügbaren Gehalte von Stickstof
 - – Bei lediglich haltbietenden Substraten ohne Nährstoffgehalt entfallen Nährstoffgehaltsangaben.
 - – Als Graberde deklarierte Kultursubstrate dürfen auch mit Ruß, Eisensulfat oder Eisenoxid eingefärbt werden.
 **12. Bodenhilfsstoffe**
-**1. Typenbestimmende Bestandteile:**
+**1. Ausgangsstoffe:**
+– Bodenkrümler: Silikatkolloide;
+– Nitrifikationshemmstoff: Dicyandiamid, Dimethylpyrazolphosphat;
+– alle Ausgangsstoffe, die für den Typ organischer Dünger (Z 8) zulässig sind;
+– mineralische Stoffe, wie Blähton und -schiefer, Perlite, Bims, Schaumlava, Ton und Tonminerale, Steinmehl.
+**2. Besondere Bestimmungen:**
 Jene Bestandteile oder Wirkstoffe, durch die der Boden biotisch, chemisch oder physikalisch beeinflusst wird, sind anzugeben.
-**2. Ausgangsstoffe:**
-- – Bodenkrümler: Silikatkolloide;
-- – Nitrifikationshemmstoff: Dicyandiamid, Dimethylpyrazolphosphat;
-- – pflanzliche Stoffe, soweit sie wegen ihres Nährstoffgehaltes nicht unter Düngemittel fallen (insbesondere frische Holzfasern, Torf, Rinden und Rindenprodukte);
-- – Mineralische Stoffe, wie Blähton und -schiefer, Perlite, Bims, Schaumlava, Ton und Tonminerale, Steinmehl.
-**3. Besondere Bestimmungen:**
 Das Produkt darf nicht mehr als drei keimfähige Samen und austriebsfähige Pflanzenteile je Liter enthalten.
 **13. Pflanzenhilfsmittel**
 **1. Typenbestimmende Bestandteile:**
@@ -462,7 +457,7 @@ mindestens 109 lebensfähige und kulturartspezifische Rhizobien pro Gramm Produk
 - – Bei der Verwendung von pflanzlichen Stoffen ist die Art der Pflanze anzugeben.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40163848","since":"2014-07-18","amended_by":"BGBl. II Nr. 181/2014"} -->
+<!-- {"label":"Anl. 2","id":"NOR40213568","since":"2019-03-14","amended_by":"BGBl. II Nr. 71/2019"} -->
 
 **Anlage 2**
 **Besondere Anforderungen**
@@ -473,14 +468,14 @@ TE = Toxizitätsäquivalente
 Bq = Becquerel
 **I. Schwermetall-Frachtenregelung**
 Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel dürfen nur dann in Verkehr gebracht werden, wenn folgende Schwermetallfrachten gemäß der in der Kennzeichnung angegebenen maximalen Aufwandmenge auf landwirtschaftlichen Nutzflächen nicht überschritten werden:
-| Schwermetall | g/ha in einem Zeitraum von zwei Jahren |
-| Blei | 600 |
-| Cadmium | 10 |
-| Chrom | 600 |
-| Kupfer * | 700 |
-| Nickel | 400 |
-| Quecksilber | 10 |
-| Zink * | 3000 |
+| Schwermetall | g/ha in einem Zeitraum von zwei Jahren | g/ha in einem Zeitraum von einem Jahr |
+| Blei | 400 | 200 |
+| Cadmium | 10 | 5 |
+| Chrom | 600 | 300 |
+| Kupfer * | 700 | 350 |
+| Nickel | 400 | 200 |
+| Quecksilber | 10 | 5 |
+| Zink * | 3000 | 1500 |
 * Ausgenommen mineralische Spurennährstoffdünger. Sofern die mit der empfohlenen Aufwandmenge an Düngemitteln, Bodenhilfsstoffen oder Pflanzenhilfsmitteln ausgebrachten Kupfer- und Zinkfrachten ausdrücklich in der Kennzeichnung angegeben sind, dürfen die Werte für diese Elemente maximal das Doppelte der angeführten Werte betragen.
 **II. Grenzwerte**
 **1. Schwermetalle**
@@ -496,7 +491,7 @@ Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel dürfen nur dann in Verke
 * ausgenommen mineralische Düngemittel mit mehr als 5 % P2O5
 **2. Organische Schadstoffe, Radioaktivität und Rückstände**
 | Parameter | Einheit | Grenzwert |
-| Polycyklische aromatische Kohlenwasserstoffe: Summe von Benzo(a)pyren Benzo(b)fluoranthen, Benzo(k)fluoranthen, Benzo(g,h,i)perylen, Fluoranthen, Indeno-(1,2,3-c,d)pyren | mg/kg TM | 6 |
+| 16 PAK: Naphthalen, Acenaphtylen, Acenaphten, Fluoren, Phenanthren, Anthracen, Fluoranthen, Pyren, Benzo[a]anthracen, Chrysen, Benzo[b]fluoranthen, Benzo[k]fluoranthen, Benzo[a]pyren, Indeno[1,2,3-cd]pyren, Dibenzo[a,h]anthracen und Benzo[ghi]perylen | mg/kg TM | 6 |
 | Organochlorpestizide: Summe von Aldrin, Dieldrin, Endrin, Heptachlor, Heptachlorepoxid, Summe Hexachlorhexan (alpha-, beta-, gamma-, delta-HCH), DDT, DDE, Chlordan und Hexachlorbenzol | mg/kg Produkt | 0,5 |
 | Polychlorierte Biphenyle: Summe der Kongenere 28, 52, 101, 138, 153 und 180 | mg/kg TM | 0,2 |
 | Polychlorierte Dibenzodioxine/Dibenzofurane Toxizitätsäquivalent des 2-,3-, 7-,8-TCDD | ng TE/kg TM | 20 |
@@ -508,6 +503,9 @@ Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel dürfen nur dann in Verke
 | Salmonella sp. | nicht nachweisbar in 50g Probe |
 | Campylobacter sp. | nicht nachweisbar in 50g Probe |
 | Listeria monocytogenes | nicht nachweisbar in 50g Probe |
+**4. Fremd- und Ballaststoffe**
+| Glas, Metalle und Kunststoffe 2 mm | 0,4 Mass.-% |
+| Kunststoffe 2 mm | 0,1 Mass.-% |
 **III. Besondere Kennzeichnungsbestimmungen für Chlorid, Bor und Molybdän**
 | Produkt | Gehalt | Kennzeichnung |
 | Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel | Chlorid zwischen 2% und 10% | „minderchloridhältig“ |
@@ -527,12 +525,10 @@ Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel dürfen nur dann in Verke
 - – Bei flüssigen Produkten ist ein Hinweis auf die Art der Lagerung und die Lagertemperatur zu geben.
 - – Produkte, die Rizinusschrot enthalten, dürfen nur in Verpackungen in Verkehr gebracht werden, die mit dem Hinweis „Vorsicht beim Ausstreuen, Reizwirkungen bei empfindlichen Personen sind möglich!“ gekennzeichnet sind.
 V. Verbote
-- – Nicht zugelassen sind Düngemittel, Bodenhilfsstoffe, Kultursubstrate und Pflanzenhilfsmittel, die als gefährlich im Sinne des § 3 Abs. 1 Z 1 bis 7 und 12 bis 15 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997, und der darauf beruhenden Verordnungen einzustufen sind.
-- – Folgende Stoffe dürfen in Produkten nicht enthalten sein:
-  - i) Stoffe, die als krebserzeugend, fortpflanzungsgefährdend oder erbgutverändernd im Sinne des § 3 Abs. 1 Z 12 bis 14 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997, und der darauf beruhenden Verordnungen einzustufen sind;
-  - ii) Material der Kategorie 1 gemäß Art. 8 der Verordnung (EG) Nr. 1069/2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte, ABl. Nr. L 300 vom 14.11.2009 S. 1;
-- – chemisch behandeltes Holz;
-- – Glas, Keramik oder Metall sowie schwer abbaubare Kunststoffe, ausgenommen Topf- und Containersubstrate.
+Folgende Stoffe dürfen in Produkten nicht enthalten sein:
+- 1. Stoffe, die der Gefahrenklasse Keimzell-Mutagenität, (Kategorie 1A, 1B oder 2), der Gefahrenklasse Karzinogenität (Kategorie 1A, 1B oder 2) oder der Gefahrenklasse Reproduktionstoxizität (Kategorie 1A, 1B oder 2) im Sinne der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 vom 31.12.2008 S. 1, zuzuordnen sind;
+- 2. Material der Kategorie 1 gemäß Art. 8 der Verordnung (EG) Nr. 1069/2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte, ABl. Nr. L 300 vom 14.11.2009 S. 1;
+- 3. chemisch behandeltes Holz.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40118374","since":"2010-06-10","amended_by":"BGBl. II Nr. 162/2010"} -->
