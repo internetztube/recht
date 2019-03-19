@@ -27,7 +27,7 @@ language_status: "official"
 § 1a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40178161","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40211909","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
 
 **Pflichtversicherung**
 § 2. (1) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen pflichtversichert:
@@ -37,7 +37,10 @@ language_status: "official"
 (2) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Unfall- und Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen pflichtversichert:
 - 1. die ordentlichen Kammerangehörigen einer Ärztekammer, wenn sie freiberuflich tätig und nicht als Wohnsitzärzte (§ 47 des Ärztegesetzes 1998, BGBl. I Nr. 169) in die Ärzteliste eingetragen sind;
 - 2. die Mitglieder der Österreichischen Zahnärztekammer, ausgenommen Angehörige des Dentistenberufs, wenn sie freiberuflich tätig und nicht als Wohnsitzzahnärzte/Wohnsitzzahnärztinnen (§ 29 des Zahnärztegesetzes, BGBl. I Nr. 126/2005) in die Zahnärzteliste eingetragen sind.
-Eine freiberufliche Tätigkeit ist auch eine Tätigkeit im Rahmen einer Gruppenpraxis nach § 52a Abs. 1 Z 1 ÄrzteG 1998 bzw. nach § 26 Abs. 1 Z 1 ZÄG oder als (geschäftsführender) Gesellschafter einer Gruppenpraxis nach § 52a Abs. 1 Z 2 ÄrzteG 1998 bzw. nach § 26 Abs. 1 Z 2 ZÄG. Als freiberufliche Tätigkeit gilt auch die Behandlung von Pfleglingen der Sonderklasse im Sinne des § 49 Abs. 3 Z 26 ASVG sowie die Tätigkeit als Notarzt/Notärztin im Sinne des § 49 Abs. 3 Z 26a ASVG.
+(2a) Eine freiberufliche Tätigkeit nach Abs. 2 ist auch
+- 1. eine Tätigkeit im Rahmen einer Gruppenpraxis nach § 52a Abs. 1 Z 1 ÄrzteG 1998 bzw. nach § 26 Abs. 1 Z 1 ZÄG oder als (geschäftsführende/r) Gesellschafter/in einer Gruppenpraxis nach § 52a Abs. 1 Z 2 ÄrzteG 1998 bzw. nach § 26 Abs. 1 Z 2 ZÄG;
+- 2. die Behandlung von Pfleglingen der Sonderklasse im Sinne des § 49 Abs. 3 Z 26 ASVG sowie die Tätigkeit als Notarzt/Notärztin im Sinne des § 49 Abs. 3 Z 26a ASVG;
+- 3. eine Tätigkeit nach § 47a Abs. 4 und 5 ÄrzteG 1998.
 (3) Die Pflichtversicherung in der Pensionsversicherung besteht nur, wenn sie das 15. Lebensjahr vollendet haben.
 
 ## § 3
@@ -358,6 +361,12 @@ Die §§ 119 und 119a Abs. 2 GSVG (§ 233 Abs. 2 ASVG, § 110a Abs. 2 BSVG) sind
 
 **Schlussbestimmung zu Art. 6 des Bundesgesetzes BGBl. I Nr. 100/2018**
 § 35. Die §§ 3 Abs. 1, 15, 17 Abs. 1, 20 Abs. 3 und 20g in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR40211910","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 20/2019**
+§ 36. § 2 Abs. 2 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2019 tritt mit Ablauf des Tages seiner Kundmachung in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161953","since":"1985-01-01","amended_by":"BGBl. Nr. 114/1986"} -->
