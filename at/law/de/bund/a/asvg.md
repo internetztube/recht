@@ -130,7 +130,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40196102","since":"2019-01-01","amended_by":"BGBl. I Nr. 125/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40213166","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -162,7 +162,8 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 - 16. Personen in einem Ausbildungsverhältnis nach § 4 Abs. 1 Z 5, wenn
   - a) sie nach § 8 Abs. 1 Z 2 lit. b in der Pensionsversicherung teilversichert sind,
   - b) ihre Ausbildung im Rahmen eines der Vollversicherung unterliegenden Dienstverhältnisses nach § 25 MABG durchgeführt wird oder
-  - c) sie ihre Ausbildung zu einem Pflegeassistenzberuf (§ 82 GuKG) an einer Schule im Sinne des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, oder an einer Privatschule im Sinne des Privatschulgesetzes, BGBl. Nr. 244/1962, absolvieren.
+- c) sie ihre Ausbildung zu einem Pflegeassistenzberuf (§ 82 GuKG) an einer Schule im Sinne des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, oder an einer Privatschule im Sinne des Privatschulgesetzes, BGBl. Nr. 244/1962, absolvieren;
+- 17. die nach § 2 Abs. 2a Z 3 FSVG pflichtversicherten Ärzte und Ärztinnen.
 (2) Ein Beschäftigungsverhältnis gilt als geringfügig, wenn daraus im Kalendermonat kein höheres Entgelt als 425,70 € (Anm. 1) gebührt. An die Stelle dieses Betrages tritt ab Beginn jedes Beitragsjahres (§ 242 Abs. 10) der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (3) Kein geringfügiges Beschäftigungsverhältnis liegt vor, wenn
 - 1. das im Kalendermonat gebührende Entgelt den in Abs. 2 genannten Betrag nur deshalb nicht übersteigt, weil infolge Arbeitsmangels im Betrieb die sonst übliche Zahl von Arbeitsstunden nicht erreicht wird (Kurzarbeit) oder die für mindestens einen Monat oder auf unbestimmte Zeit vereinbarte Beschäftigung im Lauf des betreffenden Kalendermonates begonnen oder geendet hat oder unterbrochen wurde;
@@ -6210,6 +6211,14 @@ Die gekündigte Primärversorgungseinheit kann innerhalb von zwei Wochen die Kü
 § 342d. (1) Zwischen dem Hauptverband für alle Krankenversicherungsträger und der Österreichischen Ärztekammer für sich und die Landesärztekammern ist eine für die Vertragsparteien verbindliche gesamtvertragliche Regelung über den Einsatz von Turnusärztinnen und ärzten bei Vertragsärztinnen und ärzten und in Vertragsgruppenpraxen abzuschließen.
 (2) Dieser Gesamtvertrag hat insbesondere Art, Umfang und Grundsätze der Verrechenbarkeit jener Leistungen zu regeln, welche von Turnusärztinnen und ärzten für Vertragsärztinnen und ärzte und Vertragsgruppenpraxen auf Kosten der Krankenversicherungsträger erbracht werden können. Bis zum 30. Juni 2016 ist ein Gesamtvertrag abzuschließen.
 
+## § 342e
+<!-- {"label":"§ 342e","id":"NOR40213161","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
+
+**Gesamtvertragliche Regelung betreffend angestellte Ärztinnen/Ärzte in Vertragsordinationen und Vertragsgruppenpraxen**
+§ 342e. (1) Zwischen dem Hauptverband für alle Krankenversicherungsträger und der Österreichischen Ärztekammer für sich und die Landesärztekammern ist eine für die Vertragsparteien verbindliche gesamtvertragliche Regelung über den Einsatz von angestellten Ärztinnen/Ärzten nach § 47a des Ärztegesetzes 1998 bei Vertragsärztinnen/Vertragsärzte sowie Vertragsgruppenpraxen abzuschließen.
+(2) Dieser Gesamtvertrag hat insbesondere Art, Umfang und Grundsätze der Verrechenbarkeit jener Leistungen zu regeln, die von angestellten Ärztinnen/Ärzten für Vertragsärztinnen/Vertragsärzte sowie Vertragsgruppenpraxen auf Kosten der Krankenversicherungsträger erbracht werden können.
+(3) Ist ein solcher Gesamtvertrag nicht anwendbar, so müssen Regelungen über die Verrechenbarkeit von Leistungen, die von angestellten Ärztinnen/Ärzten für Vertragsärztinnen/Vertragsärzte sowie Vertragsgruppenpraxen auf Kosten der Krankenversicherungsträger erbracht werden, im jeweiligen Einzelvertrag erfolgen.
+
 ## § 343
 <!-- {"label":"§ 343","id":"NOR40196116","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
 
@@ -11721,6 +11730,12 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 - 1. mit 1. Jänner 2019 die §§ 58 Abs. 1a und 302 Abs. 1 Z 1a;
 - 2. mit 1. Juli 2019 § 5 Abs. 1 Z 16 und 17.
 (2) § 5 Abs. 1 Z 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2019 ist auch auf Sachverhalte anzuwenden, die vor dem 1. Juli 2019 verwirklicht wurden, wenn über diese noch keine rechtskräftige Entscheidung im Verfahren in Verwaltungssachen vorliegt.
+
+## § 723
+<!-- {"label":"§ 723","id":"NOR40213162","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 20/2019**
+§ 723. Die §§ 5 Abs. 1 Z 16 und 17 sowie 342e samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2019 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
