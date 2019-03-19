@@ -25,7 +25,7 @@ language_status: "official"
 - 2. die Bezeichnung „Turnusarzt“ auf alle Turnusärzte in Ausbildung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12142640","since":"1998-11-11"} -->
+<!-- {"label":"§ 2","id":"NOR40211895","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
 
 **Der Beruf des Arztes**
 § 2. (1) Der Arzt ist zur Ausübung der Medizin berufen.
@@ -36,6 +36,7 @@ language_status: "official"
 - 4. die Vornahme operativer Eingriffe einschließlich der Entnahme oder Infusion von Blut;
 - 5. die Vorbeugung von Erkrankungen;
 - 6. die Geburtshilfe sowie die Anwendung von Maßnahmen der medizinischen Fortpflanzungshilfe;
+- 6a. die Schmerztherapie und Palliativmedizin;
 - 7. die Verordnung von Heilmitteln, Heilbehelfen und medizinisch diagnostischen Hilfsmitteln;
 - 8. die Vornahme von Leichenöffnungen.
 (3) Jeder zur selbständigen Ausübung des Berufes berechtigte Arzt ist befugt, ärztliche Zeugnisse auszustellen und ärztliche Gutachten zu erstatten.
@@ -346,13 +347,13 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen.
 (4) Ist das Verfahren gemäß Abs. 1 nicht bis zum Ablauf der Anerkennung oder der Bewilligung bescheidmäßig abgeschlossen, gilt die Anerkennung oder Bewilligung bis zum Ende des Verfahrens weiter.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40179649","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 13b","id":"NOR40211897","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
 
 **Verordnung über die Einhebung einer Bearbeitungsgebühr**
 § 13b. Die Österreichische Ärztekammer kann eine Verordnung über die Einhebung einer Bearbeitungsgebühr für die in den Angelegenheiten der
 - 1. § 5a,
 - 2. §§ 6a, 9 und 10 unter Berücksichtigung von § 128a Abs. 5 Z 3 sowie
-- 3. §§ 12, 12a, 13, 13a, 14, 15 Abs. 2, 3 und 5, 27 Abs. 11, 28, 30 Abs. 2, 35, 37, 39 Abs. 2 und 40 Abs. 7
+- 3. §§ 12, 12a, 13, 13a, 14, 15 Abs. 2, 3 und 5, 27 Abs. 11, 28, 30 Abs. 2, 35, 37, 39 Abs. 2 , 40 Abs. 2 Z 2 und Abs. 6 in Verbindung mit 15 Abs. 1 und 5, 40 Abs. 9 sowie 40a Abs. 1 und 2 in Verbindung mit 15 Abs. 1 und 5 und 40a Abs. 4 und 5
 durchzuführenden Verfahren erlassen. Die Höhe der Bearbeitungsgebühr hat sich nach dem mit der Durchführung der Verfahren durchschnittlich verbundenen Personal- und Sachaufwand zu richten.
 
 ## § 14
@@ -370,13 +371,15 @@ auf die jeweils für die Ausbildung zum Arzt für Allgemeinmedizin oder zum Fach
 (3) Die Österreichische Ärztekammer hat mit Bescheid innerhalb einer Frist von vier Monaten ab dem Zeitpunkt, zu dem der Antragsteller den Antrag einschließlich der vollständigen Unterlagen einreicht, zu entscheiden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40190737","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
+<!-- {"label":"§ 15","id":"NOR40211898","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
 
 **Diplome und Bescheinigungen**
-§ 15. (1) Die Österreichische Ärztekammer hat Personen, die die Ausbildungserfordernisse gemäß § 7 Abs. 1 oder § 8 Abs. 1 erfüllen, auf Antrag ein Diplom über die erfolgreiche Absolvierung einer
-- 1. Ausbildung zum Arzt für Allgemeinmedizin (Diplom über die besondere Ausbildung in der Allgemeinmedizin),
-- 2. Ausbildung zum Facharzt (Facharztdiplom) oder
-- 3. Ausbildung in einem Additivfach (Additivfachdiplom)
+§ 15. (1) Die Österreichische Ärztekammer hat Personen, die die Ausbildungserfordernisse gemäß § 7 Abs. 1 oder § 8 Abs. 1 oder die Qualifikationserfordernisse gemäß § 40 Abs. 6 oder § 40a Abs. 2 erfüllen, auf Antrag ein
+- 1. Diplom über die erfolgreiche Absolvierung einer Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin (Diplom über die besondere Ausbildung in der Allgemeinmedizin) oder
+- 2. Diplom über die erfolgreiche Absolvierung einer Ausbildung zur Fachärztin/zum Facharzt (Fachärtzindiplom/Facharztdiplom) oder
+- 3. Diplom über die erfolgreiche Ausbildung in einem Additivfach (Additivfachdiplom) oder
+- 4. Diplom über den erfolgreichen Erwerb der Qualifikation Notärztin/Notarzt oder
+- 5. Diplom über den erfolgreichen Erwerb der Qualifikation Leitende Notärztin/Leitender Notarzt
 auszustellen. Sofern hervorkommt, dass eine für die Ausstellung erforderliche Voraussetzung schon ursprünglich nicht bestanden hat oder die Ausstellung erschlichen wurde, hat die betreffende Person auf Verlangen der Österreichischen Ärztekammer das Diplom zur Einziehung unverzüglich zu übermitteln.
 (2) Die Österreichische Ärztekammer hat Personen, denen vor dem 1. Jänner 1994 ein Ausbildungsnachweis über die Absolvierung der Ausbildung zum praktischen Arzt oder zum Facharzt eines Sonderfaches, dessen Bezeichnung mit den im Anhang V Nummer 5.1.1., 5.1.2, 5.1.3. oder 5.1.4. der Richtlinie 2005/36/EG für Österreich angeführten Bezeichnungen nicht übereinstimmt, ausgestellt worden ist, auf Antrag eine Bescheinigung im Sinne des Artikels 23 Abs. 6 dieser Richtlinie auszustellen, sofern dieser Ausbildungsnachweis
 - 1. den Abschluss einer Ausbildung belegt, die dem Artikel 24, 25 oder 28 der Richtlinie 2005/36/EG entspricht und
@@ -390,7 +393,7 @@ auszustellen. Sofern hervorkommt, dass eine für die Ausstellung erforderliche V
 (5) Im Fall
 - 1. der Untersagung der Berufsausübung (§§ 61, 62 oder 138) für die Dauer der Untersagung, sowie
 - 2. des Erlöschens der Berufsberechtigung (§ 59),
-hat die betreffende Person auf Verlangen der Österreichischen Ärztekammer die Bescheinigung gemäß Abs. 4 zur Einziehung unverzüglich zu übermitteln.
+hat die betreffende Person auf Verlangen der Österreichischen Ärztekammer die Bescheinigung gemäß Abs. 4 zur Einziehung unverzüglich zu übermitteln. Gleiches gilt für die Diplome gemäß Abs. 1 Z 4 und 5, wobei sich die Übermittlungspflicht zusätzlich aus einer bescheidmäßigen Auflage, Bedingung oder Befristung gemäß § 59 Abs. 2 ergeben kann.
 (6) Liegen die entsprechenden Voraussetzungen des Abs. 1, 2, 3 oder 4 nicht vor, so hat der Präsident der Österreichischen Ärztekammer die Ausstellung des Diploms oder der Bescheinigung mit Bescheid zu versagen.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 144/2009)
 
@@ -527,7 +530,7 @@ ab Einlangen der vollständigen erforderlichen Dokumente beim einheitlichen Ansp
 (6) Der Bundesminister für Gesundheit oder die Österreichische Ärztekammer haben im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40190739","since":"2017-01-18","amended_by":"BGBl. I Nr. 25/2017"} -->
+<!-- {"label":"§ 31","id":"NOR40211899","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
 
 **Selbständige Berufsausübung**
 § 31. (1) Ärzte, die die Erfordernisse für die Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin oder als approbierter Arzt erfüllt haben, sind zur selbständigen Ausübung einer allgemeinärztlichen Berufstätigkeit als Arzt für Allgemeinmedizin oder als approbierter Arzt berechtigt, gleichgültig, ob diese Berufstätigkeit freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt wird.
@@ -535,7 +538,7 @@ ab Einlangen der vollständigen erforderlichen Dokumente beim einheitlichen Ansp
 (3) Fachärzte haben ihre fachärztliche Berufstätigkeit auf ihr Sonderfach zu beschränken. Dies gilt nicht für
 - 1. Tätigkeiten als Arbeitsmediziner im Sinne des ArbeitnehmerInnenschutzgesetzes,
 - 2. Fachärzte, die unter den Voraussetzungen des § 40 in organisierten Notarztdiensten (Notarztwagen bzw. Notarzthubschrauber) fächerüberschreitend tätig werden,
-- 3. Fachärzte für Anästhesiologie und Intensivmedizin, Chirurgie, Innere Medizin und Unfallchirurgie, sofern diese auf Grund krankenanstaltenrechtlicher Organisationsvorschriften im Rahmen sofortiger notfallmedizinischer Versorgung tätig werden und eine Fortbildung gemäß § 40 absolviert haben,
+- 3. Fachärztinnen/Fachärzte der chirurgischen und internistischen Sonderfächer sowie der Sonderfächer Anästhesiologie und Intensivmedizin, Orthopädie und Traumatologie sowie Unfallchirurgie, sofern diese auf Grund krankenanstaltenrechtlicher Organisationsvorschriften im Rahmen sofortiger notfallmedizinischer Versorgung tätig werden und die notärztliche Qualifikation gemäß § 40 erworben haben,
 - 4. Fachärzte in Ausbildung in einem Additivfach, sofern diese Ausbildung an einer für ein anderes Sonderfach anerkannten Ausbildungsstätte erfolgt, diese Ausbildungsstätte aber auch als Ausbildungsstätte für das angestrebte Additivfach anerkannt ist sowie für
 - 5. Fachärztinnen/Fachärzte klinischer Sonderfächer im Hinblick auf notwendige Impfungen im Kontext epidemiologischer Situationen, insbesondere bei einer Pandemie.
 (Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 156/2005)
@@ -662,6 +665,26 @@ aufgenommen werden.
 (8) Ärzte im Sinne des Abs. 1, die die Voraussetzungen für die Ausübung einer ärztlichen Tätigkeit im Rahmen organisierter Notarztdienste gemäß Abs. 2 und 3 erfüllen und eine solche Tätigkeit ausüben, dürfen zusätzlich die Bezeichnung „Notarzt“ führen. Ärzte im Sinne des Abs. 4, die die Voraussetzungen für die Ausübung einer leitenden notärztlichen Tätigkeit im Rahmen organisierter Rettungsdienste gemäß Abs. 4 bis 6 erfüllen und eine solche Tätigkeit ausüben, dürfen zusätzlich die Bezeichnung „Leitender Notarzt“ führen.
 (9) Der „Leitende Notarzt“ ist gegenüber den am Einsatz beteiligten Ärzten und Sanitätspersonen weisungsbefugt und hat zur Kennzeichnung Schutzkleidung mit der Aufschrift „Leitender Notarzt“ zu tragen.
 
+## § 40b
+<!-- {"label":"§ 40b","id":"NOR40211902","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
+
+**Notärztinnen/Notärzte-Verordnung der Österreichischen Ärztekammer**
+§ 40b. Die Österreichische Ärztekammer hat durch Verordnung im übertragenen Wirkungsbereich nähere Bestimmungen zu erlassen über
+- 1. die notärztliche Qualifikation gemäß § 40 Abs. 2, insbesondere über
+  - a) die klinischen notärztlichen Kompetenzen (§ 40 Abs. 2 Z 1), insbesondere
+    - aa) die zu erwerbenden einzelnen notärztlichen Fertigkeiten,
+    - bb) die formale und inhaltliche Ausgestaltung eines Rasterzeugnisses über die einzelnen Fertigkeiten,
+    - cc) erforderliche Begleitmaßnahmen zur Sicherung der Qualität des klinischen Kompetenzerwerbs, insbesondere die Festlegung einer nicht zu überschreitenden Verhältniszahl von in einer Ausbildungsstätte oder Organisationseinheit gemäß § 40 Abs. 4 im notärztlichen Qualifikationserwerb stehenden Turnusärztinnen/Turnusärzten zu den dortigen für den notärztlichen Qualifikationserwerb relevanten anleitenden Ärztinnen/Ärzten,
+  - b) die Anerkennung sowie die formale und inhaltliche Ausgestaltung von notärztlichen Lehrgängen (§ 40 Abs. 2 Z 2),
+  - c) die formalen und inhaltlichen Erfordernisse der zu supervidierenden und dokumentierenden notärztlichen Einsätze (§ 40 Abs. 2 Z 3),
+  - d) die formale und inhaltliche Ausgestaltung der theoretischen und praktischen notärztlichen Abschlussprüfung (§ 40 Abs. 2 Z 4),
+  - e) die Ausstellung des notärztlichen Diploms (§ 40 Abs. 6),
+- 2. die notärztlichen Fortbildungen (§ 40 Abs. 7 und § 40a Abs. 4), insbesondere die Anerkennung sowie die formale und inhaltliche Ausgestaltung unter Bedachtnahme auf die regionalen Bedürfnisse,
+- 3. die notärztliche Weiterbildung zur Leitenden Notärztin/zum Leitenden Notarzt (§ 40a), insbesondere
+  - a) die Anerkennung sowie die formale und inhaltliche Ausgestaltung von Weiterbildungslehrgängen (§ 40a Abs. 1) unter Bedachtnahme auf die für Großeinsatzfälle relevanten Gebiete,
+  - b) die formale und inhaltliche Ausgestaltung der theoretischen und praktischen Abschlussprüfung (§ 40a Abs. 1),
+  - c) die Ausstellung des Diploms für Leitende Notärztinnen/Notärzte (§ 40a Abs. 2).
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40190740","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
@@ -729,6 +752,19 @@ aufgenommen werden.
 (2) Werden die im Abs. 1 genannten Tätigkeiten jedoch von einem niedergelassenen oder angestellten Arzt ausgeübt, ist dieser als niedergelassener oder angestellter Arzt in die Ärzteliste einzutragen.
 (3) Vor der Eintragung in die Ärzteliste (§ 27) hat die Österreichische Ärztekammer zu prüfen, ob die Voraussetzungen der Abs. 1 oder 2 gegeben sind.
 
+## § 47a
+<!-- {"label":"§ 47a","id":"NOR40211903","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
+
+**Anstellung und Vertretung von Ärztinnen/Ärzten in Ordinationsstätten und Gruppenpraxen**
+§ 47a. (1) Zum Zweck der Erbringung ärztlicher Leistungen dürfen zur selbständigen Berufsausübung berechtigte Ärztinnen/Ärzte
+- 1. in Ordinationsstätten einschließlich Lehrpraxen (§ 11) höchstens im Umfang eines einzigen Vollzeitäquivalents oder
+- 2. in Gruppenpraxen einschließlich Lehrgruppenpraxen (§ 11a) im Umfang der Anzahl der Gesellschafter-Vollzeitäquivalente, höchstens aber von insgesamt zwei Vollzeitäquivalenten,
+angestellt werden. Einem Vollzeitäquivalent entsprechen 40 Wochenstunden. Ein Vollzeitäquivalent berechtigt zur Anstellung von höchstens zwei Ärztinnen/Ärzten.
+(2) In Ordinationsstätten und Gruppenpraxen, die eine Primärversorgungseinheit im Sinne des § 2 Primärversorgungsgesetz (PrimVG), BGBl. I Nr. 131/2017, sind, darf die zulässige Zahl der Vollzeitäquivalente und der angestellten Ärztinnen/Ärzte (Abs. 1) auch überschritten werden, sofern dadurch die Planungsvorgaben des jeweiligen Regionalen Strukturplans Gesundheit (RSG) gemäß § 21 Gesundheits-Zielsteuerungsgesetz (G-ZG), BGBl. I Nr. 26/2017, und des Primärversorgungsvertrages gemäß § 8 PrimVG eingehalten werden.
+(3) Die Anstellung darf nur im Fachgebiet der Ordinationsstätteninhaberin/des Ordinationsstätteninhabers oder der Gesellschafterinnen/Gesellschafter der Gruppenpraxis erfolgen. Diese sind trotz Anstellung maßgeblich zur persönlichen Berufsausübung verpflichtet. Für die Patientinnen/Patienten ist die freie Arztwahl zu gewährleisten, wobei die angestellten Ärztinnen/Ärzte die medizinische Letztverantwortung tragen.
+(4) Sowohl eine regelmäßige als auch eine fallweise Vertretung der Ordinationsstätteninhaberin/des Ordinationsstätteninhabers oder der Gesellschafterinnen/Gesellschafter der Gruppenpraxis ist eine freiberufliche ärztliche Tätigkeit, sofern die vertretende Ärztin/der vertretende Arzt und die vertretene Ärztin/der vertretene Arzt nicht überwiegend gleichzeitig in der Ordinationsstätte oder Gruppenpraxis ärztlich tätig sind.
+(5) Als freiberufliche Tätigkeit gelten auch ärztliche Tätigkeiten in ärztlichen Not- und Bereitschaftsdiensten gemäß § 84 Abs. 4 Z 7.
+
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12142686","since":"1998-11-11"} -->
 
@@ -753,6 +789,13 @@ aufgenommen werden.
 - 4. die Vornahme intramuskulärer und subkutaner Injektionen und
 - 5. einzelne weitere ärztliche Tätigkeiten, sofern deren Beherrschung zum erfolgreichen Abschluss des Studiums der Medizin zwingend erforderlich ist und die in Ausbildung stehenden Studenten der Medizin nachweislich bereits über die zur gewissenhaften Durchführung erforderlichen Kenntnisse und Erfahrungen im Hinblick auf den Schwierigkeitsgrad dieser Tätigkeiten verfügen.
 (6) Die Abs. 4 und 5 finden sinngemäß auch Anwendung auf Personen, zu deren Antrag auf Nostrifizierung eines im Ausland abgeschlossenen Studiums der Humanmedizin ein Nostrifizierungsverfahren an einer österreichischen Medizinischen Universität oder österreichischen Universität, an der eine Medizinische Fakultät eingerichtet ist, anhängig ist.
+
+## § 49a
+<!-- {"label":"§ 49a","id":"NOR40211904","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
+
+**Beistand für Sterbende**
+§ 49a. (1) Die Ärztin/Der Arzt hat Sterbenden, die von ihr/ihm in Behandlung übernommen wurden, unter Wahrung ihrer Würde beizustehen.
+(2) Im Sinne des Abs. 1 ist es bei Sterbenden insbesondere auch zulässig, im Rahmen palliativmedizinischer Indikationen Maßnahmen zu setzen, deren Nutzen zur Linderung schwerster Schmerzen und Qualen im Verhältnis zum Risiko einer Beschleunigung des Verlusts vitaler Lebensfunktionen überwiegt.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12142688","since":"1998-11-11"} -->
@@ -821,7 +864,7 @@ berechtigt.
 (3) Ordinations- und Apparategemeinschaften dürfen unbeschadet von Abs. 2 darüber hinaus auch zwischen den im Abs. 1 genannten Ärzten und einer Gruppenpraxis in der Rechtsform einer offenen Gesellschaft begründet werden.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40120373","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 52a","id":"NOR40211905","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
 
 **Zusammenarbeit im Rahmen von Gruppenpraxen**
 § 52a. (1) Die Zusammenarbeit von Ärzten, insbesondere zum Zweck der ambulanten öffentlichen Gesundheitsversorgung, kann weiters auch als selbstständig berufsbefugte Gruppenpraxis in der Rechtsform einer
@@ -839,9 +882,7 @@ erfolgen.
   - b) Verwaltung des Gesellschaftsvermögens
 beschränkt werden.
 - 6. Jeder Gesellschafter ist maßgeblich zur persönlichen Berufsausübung in der Gesellschaft verpflichtet.
-- 7. Unzulässig sind
-  - a) die Anstellung von Gesellschaftern und anderen Ärzten sowie
-  - b) das Eingehen sonstiger zivil- oder arbeitsrechtlicher Beziehungen der Gesellschaft oder der Gesellschafter zu anderen Ärzten oder Gesellschaften, insbesondere durch den Abschluss von freien Dienstverträgen, Werkverträgen und Leiharbeitsverhältnissen, zum Zweck der Erbringung ärztlicher Leistungen in der Gruppenpraxis, die über das Ausmaß einer vorübergehenden Vertretung, insbesondere aufgrund von Fortbildung, Krankheit und Urlaub, hinausgeht.
+- 7. Unzulässig ist die Anstellung von Gesellschafterinnen/Gesellschaftern.
 - 8. Eine Anstellung von Angehörigen anderer Gesundheitsberufe ist nur in einem Ausmaß zulässig, das keine Regelung in einer Anstaltsordnung erfordert. Wenn das Verhältnis zwischen den Gesellschaftern und den Vollzeitäquivalenten der angestellten Angehörigen anderer Gesundheitsberufe, ausgenommen Ordinationsgehilfen, die Verhältniszahl 1:5 übersteigt oder wenn die Zahl der angestellten Angehörigen anderer Gesundheitsberufe, ausgenommen Ordinationsgehilfen, die Zahl 30 übersteigt, wird das Vorliegen eines selbständigen Ambulatoriums vermutet. Bei Sonderfächern mit hohem Technisierungsgrad wie Medizinische und Chemische Labordiagnostik, Physikalische Medizin und Allgemeine Rehabilitation sowie Radiologie tritt auch bei Übersteigen der genannten Zahlen die Vermutung des Vorliegens eines selbständigen Ambulatoriums solange nicht ein, als die ärztliche Verantwortung für die ärztliche Leistung für einen bestimmten Behandlungsfall bei einem bestimmten Gesellschafter liegt.
 - 9. Die Berufsausübung der Gesellschafter darf nicht an eine Weisung oder Zustimmung der Gesellschafter (Gesellschafterversammlung) gebunden werden.
 - 10. Über Fragen der Berufsausübung entscheiden ausschließlich die entsprechend berufsberechtigten Gesellschafter. Gegen den Willen jener Gesellschafter, die über die den Gegenstand einer Entscheidung überwiegend betroffene Berufsberechtigung verfügen, darf keine Entscheidung getroffen werden.
@@ -1999,7 +2040,7 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 - 14. Rechnungsabschluss.
 
 ## § 117c
-<!-- {"label":"§ 117c","id":"NOR40170093","since":"2015-07-01","amended_by":"BGBl. I Nr. 56/2015"} -->
+<!-- {"label":"§ 117c","id":"NOR40211906","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
 
 **Übertragener Wirkungsbereich**
 § 117c. (1) Die Österreichische Ärztekammer hat im übertragenen Wirkungsbereich folgende Aufgaben wahrzunehmen:
@@ -2014,9 +2055,10 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 Bei der Aufgabenerfüllung kann sich die Österreichische Ärztekammer hilfsweise der ÖQMed bedienen;
 - 5. Durchführung von Verfahren gemäß § 4 Abs. 3 Z 3 ÄsthOpG,
 - 6. Durchführung von Verfahren zur Prüfung des Vorliegens oder Nichtvorliegens der Erfordernisse gemäß § 4 Abs. 2 oder § 59 Abs. 1 Z 1 und 2 für die damit verbundene Eintragung in die oder Austragung aus der Ärzteliste,
-- 7. Organisation und Durchführung der Deutschprüfung gemäß § 4 Abs. 3a.
+- 7. Organisation und Durchführung der Deutschprüfung gemäß § 4 Abs. 3a sowie
+- 8. die Anerkennung von notärztlichen Lehrgängen (§ 40 Abs. 2 Z 2) und Weiterbildungslehrgängen (§ 40a Abs. 1) sowie die Ausstellung und Einziehung von notärztlichen Diplomen (§ 40 Abs. 6 und § 40a Abs. 2 jeweils in Verbindung mit § 15 Abs. 1 und 5).
 (2) Im übertragenen Wirkungsbereich obliegt der Österreichischen Ärztekammer die Erlassung nachfolgender Verordnungen:
-- 1. Verordnung über die Einhebung einer Bearbeitungsgebühr (§ 13b) für die Angelegenheiten gemäß §§ 6a Abs. 3 Z 2, 9, 10, 13, 13a, 35 und 37 und darüber hinaus für die Angelegenheiten gemäß § 27 Abs. 11 und § 30 Abs. 2, jeweils hinsichtlich Personen mit Bewilligungen gemäß § 35(Anm 1),
+- 1. Verordnung über die Einhebung einer Bearbeitungsgebühr (§ 13b) für die Angelegenheiten gemäß §§ 6a Abs. 3 Z 2, 9, 10, 13, 13a, 35, 37, 40 und 40a und darüber hinaus für die Angelegenheiten gemäß § 27 Abs. 11 und § 30 Abs. 2, jeweils hinsichtlich Personen mit Bewilligungen gemäß § 35,
 - 2. Verordnung über die für Basisausbildung sowie für die Fachgebiete in der Ausbildung zum Arzt für Allgemeinmedizin, für die jeweilige Sonderfach-Grundausbildung und die jeweilige Sonderfach-Schwerpunktausbildung erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten (§ 24 Abs. 2),
 - 3. Verordnung über den Lehr- und Lernzielkatalog (§ 25),
 - 4. Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse und über die Ausgestaltung der Prüfungszertifikate (§ 26),
@@ -2026,10 +2068,9 @@ Bei der Aufgabenerfüllung kann sich die Österreichische Ärztekammer hilfsweis
 - 8. Verordnung über die ärztliche Qualitätssicherung (§ 118c); zur Erarbeitung von Empfehlungen für die Gestaltung und regelmäßige Anpassung der Verordnung kann sich die Österreichische Ärztekammer hilfsweise der ÖQMed bedienen,
 - 9. Verordnung über die Visitationen (§ 128a Abs. 5 Z 3),
 - 10. Verordnung über Qualifikationen und einen Operationspass für ästhetische Operationen (§ 4 Abs. 5 und § 9 ÄsthOpG),
-- 11. Verordnung über die Prüfung ausreichender Kenntnisse der deutschen Sprache (§ 4 Abs. 3a), sowie
-- 12. Verordnung über die Spezialisierung gemäß § 11a.
-(___________________
-Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 5. März 2020, G 157/2019-16, zu Recht erkannt, dass die Zeichenfolge „10,“ in Abs. 2 Z 1 idF BGBl. I Nr. 82/2014 verfassungswidrig war (vgl. BGBl. I Nr. 26/2020).)
+- 11. Verordnung über die Prüfung ausreichender Kenntnisse der deutschen Sprache (§ 4 Abs. 3a),
+- 12. Verordnung über die Spezialisierung gemäß § 11a sowie
+- 13. Notärztinnen/Notärzte-Verordnung (§ 40b).
 
 ## § 117d
 <!-- {"label":"§ 117d","id":"NOR40203542","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
@@ -2913,13 +2954,13 @@ und die Österreichische Ärztekammer im Rahmen der gesetzlichen Möglichkeiten 
 § 198. Die Ausführungsgesetze zu § 196 sind binnen sechs Monaten zu erlassen (Art. 15 Abs. 6 B-VG).
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR40165475","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 199","id":"NOR40211907","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
 
 **6. Hauptstück**
 **Strafbestimmungen**
 § 199. (1) Wer eine in den §§ 2 Abs. 2 und 3 umschriebene Tätigkeit ausübt, ohne hiezu nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften berechtigt zu sein, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 630 Euro zu bestrafen. Der Versuch ist strafbar.
 (2) Sofern aus der Tat (Abs. 1) eine schwer wiegende Gefahr für Leib, Leben oder Gesundheit einer Person entstanden ist oder der Täter bereits zweimal wegen unbefugter ärztlicher Tätigkeit bestraft worden ist, ist der Täter mit Geldstrafe bis zu 21 800 Euro zu bestrafen.
-(3) Wer den im § 7 Abs. 3, § 8 Abs. 2, § 12 Abs. 3, § 12a Abs. 4, § 15 Abs. 5, § 27 Abs. 2 oder Abs. 7 zweiter Satz, § 29 Abs. 1, § 31 Abs. 3, § 32 Abs. 3, § 35 Abs. 7, § 36, § 37 Abs. 1 oder 8, § 43 Abs. 2, 3, 4 oder 6, § 45 Abs. 3 oder 4, § 46, § 47 Abs. 1, § 48, § 49, § 50 Abs. 1 oder 3, § 50a, § 50b, § 51, § 52 Abs. 2, § 53 Abs. 1 bis 3, § 54 Abs. 1, § 55, § 56 Abs. 1, § 57 Abs. 1, § 63, § 89 oder § 194 erster Satz enthaltenen Anordnungen oder Verboten zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 180 Euro zu bestrafen. Der Versuch ist strafbar.
+(3) Wer den im § 7 Abs. 3, § 8 Abs. 2, § 12 Abs. 3, § 12a Abs. 4, § 15 Abs. 1 zweiter Satz, § 15 Abs. 5, § 27 Abs. 2, § 29 Abs. 1, § 31 Abs. 3, § 32 Abs. 3, § 35 Abs. 7, § 36, § 37 Abs. 1 oder 8, § 43 Abs. 2, 3, 4 oder 6, § 45 Abs. 3 oder 4, § 46, § 47 Abs. 1, § 48, § 49, § 49a Abs. 1, § 50 Abs. 1 oder 3, § 50a, § 50b, § 51, § 52 Abs. 2, § 53 Abs. 1 bis 3, § 54 Abs. 1, § 55, § 56 Abs. 1, § 57 Abs. 1, § 63, § 89 oder § 194 erster Satz enthaltenen Anordnungen oder Verboten zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 180 Euro zu bestrafen. Der Versuch ist strafbar.
 (4) Wer den Anordnungen zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 180 Euro zu bestrafen. Der Versuch ist strafbar.
 
 ## § 200
@@ -3227,6 +3268,15 @@ in Lehrpraxen oder Lehrgruppenpraxen niedergelassener Ärzte sowie in Lehrambula
 
 **Inkrafttreten des Bundesgesetzes BGBl. I Nr. 59/2018**
 § 240. § 4 Abs. 2 Z 1, § 52d Abs. 7, § 62 Abs. 1, 2, 3 und 4 sowie § 67 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 treten mit 1. Juli 2018 in Kraft.
+
+## § 241
+<!-- {"label":"§ 241","id":"NOR40211908","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
+
+**Schluss- und Inkrafttretensbestimmungen des Bundesgesetzes BGBl. I Nr. 20/2019**
+§ 241. (1) Personen, die bis zum Ablauf des 30. Juni 2022 bisherige Lehrgänge gemäß § 40 in der Fassung vor der Novelle BGBl. I Nr. 59/2018 begonnen oder absolviert haben, sind unter der Voraussetzung der regelmäßigen Absolvierung der erforderlichen Fortbildung weiterhin berechtigt, als Notärztinnen/Notärzte oder als Leitende Notärztinnen/Notärzte tätig zu sein.
+(2) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 20/2019 bestehende Berechtigungen zur notärztlichen Tätigkeit im Rahmen organisierter Rettungsdienste bleiben unberührt.
+(3) Abs. 2, § 2 Abs. 2, § 13b, § 15 Abs. 1 und 5, § 31 Abs. 3, § 40b samt Überschrift, § 47a samt Überschrift, § 49a samt Überschrift, § 52a Abs. 3, § 117c Abs. 1 und 2 sowie § 199 Abs. 3 treten mit dem auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 20/2019 folgenden Tag in Kraft.
+(4) § 3 Abs. 3, § 40 samt Überschrift und § 40a samt Überschrift treten mit 1. Juli 2019 in Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40094009","since":"2007-12-29"} -->
