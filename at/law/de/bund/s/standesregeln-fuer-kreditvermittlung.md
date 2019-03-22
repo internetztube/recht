@@ -38,7 +38,7 @@ language_status: "official"
 (6) Bei der Erbringung von Beratungsdienstleistungen haben Kreditvermittler dem Verbraucher eine Aufzeichnung der abgegebenen Empfehlung auf Papier oder auf einem anderen dauerhaften Datenträger (§ 137a Abs. 2 GewO 1994) zur Verfügung zu stellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40180601","since":"2016-04-22"} -->
+<!-- {"label":"§ 4","id":"NOR40180602","since":"2019-03-22"} -->
 
 **Informationspflichten von Kreditvermittlern, Standards für Beratungsdienstleistungen**
 § 4. (1) Ein Kreditvermittler hat rechtzeitig vor Ausübung jeder Kreditvermittlungstätigkeit dem Verbraucher gegenüber auf Papier oder einem anderen dauerhaften Datenträger folgende Informationen und Auskünfte zu geben:
@@ -50,7 +50,7 @@ language_status: "official"
 - 6. dass die Möglichkeit besteht, die Ombudsstelle des Fachverbands Finanzdienstleister bei Beschwerden in Anspruch zu nehmen, und darüber hinaus Möglichkeiten der alternativen Streitbeilegung durch das FIN-NET oder die Schlichtung für Verbrauchergeschäfte bestehen,
 - 7. das gegebenenfalls vom Verbraucher an den Kreditvermittler für dessen Dienste zu zahlende Entgelt ist dem Verbraucher bekannt zu geben und vor Abschluss des Kreditvertrages auf Papier oder einem anderen dauerhaften Datenträger zu vereinbaren,
 - 8. gegebenenfalls ob und, falls bekannt, in welcher Höhe der Kreditgeber oder ein Dritter dem Kreditvermittler für seine Dienstleistung im Zusammenhang mit dem Kreditvertrag Provisionen zu zahlen oder sonstige Anreize zu gewähren hat,
-(Anm.: Z 9 tritt mit 22. März 2019 in Kraft.)
+- 9. bei Kreditverträgen nach dem Hypothekar- und Immobilienkreditgesetz – HIKrG, BGBl. I Nr. 135/2015, muss der Kreditvermittler dem Verbraucher mitteilen, dass der tatsächliche Betrag gemäß Z 8 zu einem späteren Zeitpunkt im ESIS-Merkblatt (Europäisches Standardisiertes Merkblatt entsprechend Anhang II der Richtlinie 2014/17/EU über Wohnimmobilienkreditverträge) angegeben wird, wenn der Betrag gemäß Z 8 zum Zeitpunkt der Offenlegung nicht bekannt ist,
 - 10. ungebundene Kreditvermittler, die Provisionen von einem oder mehreren Kreditgebern erhalten, haben auf Verlangen des Verbrauchers Auskunft über die jeweilige Höhe der Provisionen zu erteilen, die ihnen von den verschiedenen Kreditgebern gezahlt werden, in deren Namen sie dem Verbraucher Kreditverträge anbieten; der Verbraucher ist darüber zu unterrichten, dass er entsprechende Auskünfte verlangen kann,
 - 11. verlangt der Kreditvermittler vom Verbraucher ein Entgelt und erhält er zusätzlich eine Provision vom Kreditgeber oder einem Dritten, so hat er dem Verbraucher zu erläutern, ob die Provision – ganz oder teilweise – auf das Entgelt angerechnet wird.
 (2) Der Kreditvermittler hat dem Kreditgeber das vom Verbraucher an den Kreditvermittler für dessen Dienste zu zahlende Entgelt zur Berechnung des effektiven Jahreszinses mitzuteilen.
