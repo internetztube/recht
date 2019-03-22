@@ -243,3 +243,9 @@ und örtlich für ganz Wien zuständig.
 <!-- {"label":"§ 19","id":"NOR40191710","since":"2017-03-24","amended_by":"BGBl. II Nr. 83/2017"} -->
 
 § 19. § 4 Abs. 2 Z 10 in der Fassung der Verordnung BGBl. II Nr. 83/2017 tritt mit 24. April 2017 in Kraft.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40213664","since":"2019-03-22","amended_by":"BGBl. II Nr. 76/2019"} -->
+
+§ 20. (1) § 4 Abs. 2 Z 1 bis 13 in der Fassung der Verordnung BGBl. II Nr. 76/2019 tritt mit 25. März 2019 in Kraft.
+(2) § 3 Z 6 in der Fassung der Verordnung BGBl. II Nr. 76/2019 tritt mit 1. Juli 2019 in Kraft.
