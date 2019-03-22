@@ -118,8 +118,9 @@ language_status: "official"
 § 11. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Familien und Jugend betraut.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40202056","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40213401","since":"2019-03-22","amended_by":"BGBl. I Nr. 24/2019"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt am 1. März 2017 in Kraft und ist auf Geburten nach dem 28. Februar 2017 anzuwenden.
 (2) § 4 Abs. 3, § 8 und § 9 samt Überschrift in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 12 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(3) § 2 Abs. 3a tritt mit 1. Jänner 2019 in Kraft und ist auf Geburten nach dem 31. Dezember 2018 anzuwenden.
