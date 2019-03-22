@@ -73,15 +73,17 @@ language_status: "official"
 § 4. Der Arbeitnehmer, der nach der für ihn geltenden Arbeitszeiteinteilung während der Zeit der Wochenendruhe beschäftigt wird, hat in jeder Kalenderwoche an Stelle der Wochenendruhe Anspruch auf eine ununterbrochene Ruhezeit von 36 Stunden (Wochenruhe). Die Wochenruhe hat einen ganzen Wochentag einzuschließen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40115230","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40213418","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
 
 **Abweichende Regelung der wöchentlichen Ruhezeit**
 § 5. (1) Zur Ermöglichung der Schichtarbeit kann im Schichtplan die wöchentliche Ruhezeit abweichend von den §§ 3 und 4 geregelt werden.
 (2) Das Ausmaß der wöchentlichen Ruhezeit kann in den Fällen des Abs. 1 bis auf 24 Stunden gekürzt werden. In einem Durchrechnungszeitraum von vier Wochen muß dem Arbeitnehmer jedoch eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert sein. Zur Berechnung dürfen nur mindestens 24stündige Ruhezeiten herangezogen werden.
-(3) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer abweichend von Abs. 2 Schichtpläne zulassen. Sie können die wöchentliche Ruhezeit von mindestens 24 Stunden unterschreiten oder den vierwöchigen Durchrechnungszeitraum überschreiten, wenn dies aus wichtigen Gründen erforderlich und mit den Interessen der Arbeitnehmer vereinbar ist. Solche Schichtpläne können befristet werden.
-(4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat Ausnahmen gemäß Abs. 3 von Amts wegen oder auf Antrag einer der gesetzlichen Interessenvertretungen der Arbeitgeber oder Arbeitnehmer, des Arbeitgebers oder von Organen der Arbeitnehmerschaft des Betriebes abzuändern oder zu widerrufen, wenn die Voraussetzungen des Abs. 3 nicht mehr vorliegen.
+(3) Der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz (Anm. 1) kann auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer abweichend von Abs. 2 Schichtpläne zulassen. Sie können die wöchentliche Ruhezeit von mindestens 24 Stunden unterschreiten oder den vierwöchigen Durchrechnungszeitraum überschreiten, wenn dies aus wichtigen Gründen erforderlich und mit den Interessen der Arbeitnehmer vereinbar ist. Solche Schichtpläne können befristet werden.
+(4) Der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz (Anm. 1) hat Ausnahmen gemäß Abs. 3 von Amts wegen oder auf Antrag einer der gesetzlichen Interessenvertretungen der Arbeitgeber oder Arbeitnehmer, des Arbeitgebers oder von Organen der Arbeitnehmerschaft des Betriebes abzuändern oder zu widerrufen, wenn die Voraussetzungen des Abs. 3 nicht mehr vorliegen.
 (5) Für Arbeitnehmer, die auf im öffentlichen Interesse betriebenen Großbaustellen oder auf Baustellen der Wildbach- und Lawinenverbauung in Gebirgsregionen beschäftigt sind, kann durch Kollektivvertrag die wöchentliche Ruhezeit abweichend von den §§ 3 und 4 geregelt werden. Die wöchentliche Ruhezeit kann für einzelne Wochen gekürzt werden oder zur Gänze entfallen, wenn in einem vierwöchigen Durchrechnungszeitraum eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert ist. Abs. 2 dritter Satz gilt sinngemäß.
 (6) Für Arbeitnehmer, die bei der Herstellung oder beim Vertrieb von Tageszeitungen und Montagfrühblättern beschäftigt sind, kann durch Kollektivvertrag die wöchentliche Ruhezeit abweichend von den §§ 3 und 4 geregelt werden. Die wöchentliche Ruhezeit kann bis auf 24 Stunden gekürzt werden, wenn in einem vierwöchigen Durchrechnungszeitraum eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert ist. Abs. 2 dritter Satz gilt sinngemäß.
+(__________
+Anm. 1: Art. 1 Z 1 der Novelle BGBl. I Nr. 22/2019 lautet: „In § 5 Abs. 3 und 4, § 13 Abs. 3, § 15 Abs. 1 und 2, § 33a Abs. 21 sowie § 34 Abs. 1 Z 3 und 4 wird der Ausdruck „der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“. Richtig wäre für § 5 Abs. 3 und 4: „... wird der Ausdruck „Der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „Der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“.)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12099993","since":"1984-07-01"} -->
@@ -100,17 +102,25 @@ language_status: "official"
 § 6a. Rufbereitschaft außerhalb der Arbeitszeit darf nur während zwei wöchentlicher Ruhezeiten pro Monat vereinbart werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40060439","since":"2005-01-01","amended_by":"BGBl. I Nr. 159/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40213419","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
 
 **Feiertagsruhe**
 § 7. (1) Der Arbeitnehmer hat an Feiertagen Anspruch auf eine ununterbrochene Ruhezeit von mindestens 24 Stunden, die frühestens um 0 Uhr und spätestens um 6 Uhr des Feiertages beginnen muß.
 (2) Feiertage im Sinne dieses Bundesgesetzes sind:
 1. Jänner (Neujahr), 6. Jänner (Heilige Drei Könige), Ostermontag, 1. Mai (Staatsfeiertag), Christi Himmelfahrt, Pfingstmontag, Fronleichnam, 15. August (Mariä Himmelfahrt), 26. Oktober (Nationalfeiertag), 1. November (Allerheiligen), 8. Dezember (Mariä Empfängnis), 25. Dezember (Weihnachten), 26. Dezember (Stephanstag).
-(3) Für Angehörige der evangelischen Kirchen AB und HB, der Altkatholischen Kirche und der Evangelisch-methodistischen Kirche ist auch der Karfreitag ein Feiertag.
+(Anm.: Abs. 3 aufgehoben durch Art. 1 Z 2, BGBl. I Nr. 22/2019)
 (4) Feiertage dürfen auf die wöchentliche Ruhezeit nur angerechnet werden, soweit sie in die Zeit der wöchentlichen Ruhezeit fallen.
 (5) In Betrieben mit einer werktags durchlaufenden mehrschichtigen Arbeitsweise hat die Feiertagsruhe spätestens mit Ende der Nachtschicht zum Feiertag zu beginnen und darf frühestens mit Beginn der Nachtschicht zum nächsten Werktag enden.
 (6) Ist für die Normalarbeitszeit (§ 3 Arbeitszeitgesetz) an Feiertagen Zeitausgleich vereinbart, so muß dieser mindestens einen Kalendertag oder 36 Stunden umfassen.
 (7) Fällt ein Feiertag auf einen Sonntag, so sind die §§ 3 bis 5 anzuwenden.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40213425","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
+
+**Einseitiger Urlaubsantritt („persönlicher Feiertag“)**
+§ 7a. (1) Der Arbeitnehmer kann den Zeitpunkt des Antritts eines Tages des ihm zustehenden Urlaubs einmal pro Urlaubsjahr einseitig bestimmen. Der Arbeitnehmer hat den Zeitpunkt spätestens drei Monate im Vorhinein schriftlich bekannt zu geben.
+(2) Es steht dem Arbeitnehmer frei, auf Ersuchen des Arbeitgebers den bekannt gegebenen Urlaubstag nicht anzutreten. In diesem Fall hat der Arbeitnehmer weiterhin Anspruch auf diesen Urlaubstag. Weiters hat er für den bekannt gegebenen Tag außer dem Urlaubsentgelt Anspruch auf das für die geleistete Arbeit gebührende Entgelt, insgesamt daher das doppelte Entgelt, womit das Recht gemäß Abs. 1 erster Satz konsumiert ist.
+(3) Abweichend von § 1 Abs. 2 Z 2 bis 9 gilt diese Bestimmung auch für diese Personen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12099996","since":"1984-07-01"} -->
@@ -219,17 +229,19 @@ Anm. 1: Art. 1 Z 1 der Novelle BGBl. I Nr. 22/2019 lautet: „In § 5 Abs. 3 und
 § 14. Durch Verordnung sind Ausnahmen von der Wochenend- oder Feiertagsruhe für die Arbeitnehmer bestimmter Betriebe zuzulassen, wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40115232","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40213421","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
 
 **Ausnahmen in Einzelfällen**
-§ 15. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer für bestimmte Arbeitnehmer eines Betriebes eine Ausnahme von der Wochenend- und Feiertagsruhe zuzulassen, wenn dies im Einzelfall infolge der Neuerrichtung oder Änderung einer Betriebsanlage oder der Einführung eines neuen Verfahrens aus den im § 12 Abs. 1 Z 4, 6 und 7 genannten Gründen erforderlich ist.
-(2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer für bestimmte Arbeitnehmer eines Bergbaubetriebes eine Ausnahme von den Bestimmungen der Wochenend- und Feiertagsruhe zuzulassen, wenn dies
+§ 15. (1) Der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz (Anm. 1) hat auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer für bestimmte Arbeitnehmer eines Betriebes eine Ausnahme von der Wochenend- und Feiertagsruhe zuzulassen, wenn dies im Einzelfall infolge der Neuerrichtung oder Änderung einer Betriebsanlage oder der Einführung eines neuen Verfahrens aus den im § 12 Abs. 1 Z 4, 6 und 7 genannten Gründen erforderlich ist.
+(2) Der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz (Anm. 1) hat auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer für bestimmte Arbeitnehmer eines Bergbaubetriebes eine Ausnahme von den Bestimmungen der Wochenend- und Feiertagsruhe zuzulassen, wenn dies
 - 1. infolge der Neuerrichtung oder Änderung einer Bergbauanlage oder der Einführung eines neuen Verfahrens aus technologischen Gründen,
 - 2. infolge von Betriebsunterbrechungen durch außergewöhnliche Ereignisse,
 - 3. durch besondere Witterungseinflüsse bis zum Ausgleich entstandener Folgen,
 - 4. zur Überbrückung von Versorgungsengpässen oder
 - 5. unverzüglich zur Sicherstellung der Versorgung mit mineralischen Rohstoffen
 erforderlich ist.
+(__________
+Anm. 1: Art. 1 Z 1 der Novelle BGBl. I Nr. 22/2019 lautet: „In § 5 Abs. 3 und 4, § 13 Abs. 3, § 15 Abs. 1 und 2, § 33a Abs. 21 sowie § 34 Abs. 1 Z 3 und 4 wird der Ausdruck „der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“. Richtig wäre für § 15 Abs. 1 und 2: „... wird der Ausdruck „Der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „Der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“.)
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40022361","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -409,11 +421,11 @@ es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schade
 (2) An Bord von Schiffen, die unter das Seeschifffahrtsgesetz fallen, sind die Unterlagen gemäß Abs. 1 überdies in den Arbeitssprachen und in Englisch anzubringen bzw. zu führen und haben den Standardmustern der Anhänge I und II der Richtlinie 1999/95/EG zu entsprechen. Eine schriftlich vom Arbeitgeber und vom Arbeitnehmer bestätigte Kopie der Arbeitszeitaufzeichnung ist dem Arbeitnehmer auszuhändigen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40196098","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
+<!-- {"label":"§ 26","id":"NOR40213422","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
 
 **Behördenzuständigkeit und Verfahrensvorschriften**
 § 26. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
-(2) Die den Arbeitsinspektoraten nach diesem Bundesgesetz zustehenden Aufgaben und Befugnisse, die sich über den Wirkungsbereich eines Arbeitsinspektorates hinaus erstrecken, sind vom Bundesminister für Arbeit, Soziales und Konsumentenschutz wahrzunehmen.
+(2) Die den Arbeitsinspektoraten nach diesem Bundesgesetz zustehenden Aufgaben und Befugnisse, die sich über den Wirkungsbereich eines Arbeitsinspektorates hinaus erstrecken, sind vom/von der Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz wahrzunehmen.
 (3) Anzeigen gemäß § 11 Abs. 2 und 4 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 27
@@ -521,7 +533,7 @@ zu bestrafen.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40206219","since":"2018-08-15","amended_by":"BGBl. I Nr. 53/2018"} -->
+<!-- {"label":"§ 33a","id":"NOR40213423","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
 
 **Inkrafttreten von Novellen**
 § 33a. (1) § 17 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 158/1991 tritt mit 31. März 1991 in Kraft.
@@ -544,21 +556,25 @@ zu bestrafen.
 (18) § 34 Abs. 1 Z 2 in der Fassung vor dem 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, tritt mit Ablauf des 30. Juni 2012 außer Kraft.
 (19) § 26 und § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
 (20) § 25 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2014 tritt mit 1. Jänner 2015 in Kraft.
-(21) § 22c Z 1 und 2 und § 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2014 treten am Tag des Inkrafttretens der Durchführungsrechtsakte der Kommission der Europäischen Union gemäß Art. 4 Abs. 8, 6 Abs. 5, 11 Abs. 1, 12 Abs. 7, 14, 21 Abs. 3, 22 Abs. 5, 31 Abs. 5 sowie 39 Abs. 3 der Verordnung (EU) Nr. 165/2014 in Kraft, frühestens jedoch mit 2. März 2016. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat den Zeitpunkt des Inkrafttretens der genannten Durchführungsrechtsakte im Bundesgesetzblatt I kundzumachen. (Anm.: vgl. K, BGBl. I Nr. 42/2016)
+(21) § 22c Z 1 und 2 und § 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2014 treten am Tag des Inkrafttretens der Durchführungsrechtsakte der Kommission der Europäischen Union gemäß Art. 4 Abs. 8, 6 Abs. 5, 11 Abs. 1, 12 Abs. 7, 14, 21 Abs. 3, 22 Abs. 5, 31 Abs. 5 sowie 39 Abs. 3 der Verordnung (EU) Nr. 165/2014 in Kraft, frühestens jedoch mit 2. März 2016. Der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz (Anm. 1) hat den Zeitpunkt des Inkrafttretens der genannten Durchführungsrechtsakte im Bundesgesetzblatt I kundzumachen. (Anm.: vgl. K, BGBl. I Nr. 42/2016)
 (22) § 19 Abs. 3a und 4 sowie § 27 Abs. 2a in der Fassung BGBl. I Nr. 152/2015 treten mit 18. Februar 2016 in Kraft.
 (23) § 19 Abs. 6 und § 32b Z 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2016 treten mit 1. Jänner 2017 in Kraft.
 (24) § 22d in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, tritt mit 1. Juli 2017 in Kraft. § 23 samt Überschrift tritt mit Ablauf des 30. Juni 2017 außer Kraft.
 (25) § 10, § 11 Abs. 2 und 4, § 25 Abs. 1 sowie § 26 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2017 treten mit 1. August 2017 in Kraft. Mit diesem Zeitpunkt treten § 12 Abs. 3 und § 17 Abs. 7 außer Kraft.
 (26) § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2017 tritt mit 1. Jänner 2018 in Kraft; gleichzeitig tritt § 21 Abs. 2 Z 3 außer Kraft.
 (27) § 1 Abs. 2 Z 3 und 5 sowie § 12b in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2018 treten mit 1. September 2018 in Kraft.
+(28) Bestimmungen in Normen der kollektiven Rechtsgestaltung, die nur für Arbeitnehmer, die den evangelischen Kirchen AB und HB, der Altkatholischen Kirche oder der Evangelisch-methodistischen Kirche angehören, Sonderregelungen für den Karfreitag vorsehen, sind unwirksam und künftig unzulässig. Dies gilt auch für Arbeitnehmer gemäß § 1 Abs. 2.
+(29) Binnen drei Monaten nach Inkrafttreten dieses Bundesgesetzes kann der Arbeitnehmer einen Zeitpunkt für den Urlaubsantritt wählen, ohne die Frist gemäß § 7a einzuhalten. In diesem Fall hat der Arbeitnehmer den Zeitpunkt des Urlaubsantrittes frühestmöglich, spätestens aber zwei Wochen vor diesem Zeitpunkt dem Arbeitgeber bekannt zu geben.
+(__________
+Anm. 1: Art. 1 Z 1 der Novelle BGBl. I Nr. 22/2019 lautet: „In § 5 Abs. 3 und 4, § 13 Abs. 3, § 15 Abs. 1 und 2, § 33a Abs. 21 sowie § 34 Abs. 1 Z 3 und 4 wird der Ausdruck „der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“. Richtig wäre für § 33 Abs. 21: „... wird der Ausdruck „Der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „Der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“.)
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40166253","since":"2016-06-15","amended_by":"BGBl. I Nr. 91/2014"} -->
+<!-- {"label":"§ 34","id":"NOR40213424","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
 
 **Vollziehung**
 § 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. der Bundeskanzler im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz hinsichtlich der Arbeitnehmer in Betrieben des Bundes; soweit finanzielle Angelegenheiten berührt sind, auch im Einvernehmen mit dem Bundesminister für Finanzen;
+- 1. der Bundeskanzler im Einvernehmen mit dem/der Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz hinsichtlich der Arbeitnehmer in Betrieben des Bundes; soweit finanzielle Angelegenheiten berührt sind, auch im Einvernehmen mit dem Bundesminister für Finanzen;
 - 2. der Bundesminister für Finanzen hinsichtlich des § 26 Abs. 3;
-- 3. im Übrigen der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundeskanzler hinsichtlich der Arbeitnehmer in Betrieben der Länder, Gemeinden und Gemeindeverbände, soweit finanzielle Angelegenheiten berührt sind auch im Einvernehmen mit dem Bundesminister für Finanzen;
-- 4. der Bundesminister für Arbeit, Soziales und Konsumentenschutz hinsichtlich aller anderen Arbeitnehmer.
+- 3. im Übrigen der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundeskanzler hinsichtlich der Arbeitnehmer in Betrieben der Länder, Gemeinden und Gemeindeverbände, soweit finanzielle Angelegenheiten berührt sind auch im Einvernehmen mit dem Bundesminister für Finanzen;
+- 4. der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz hinsichtlich aller anderen Arbeitnehmer.
 (2) Die in Abs. 1 Z 1 und 4 genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EWG) Nr. 165/2014 betraut.
