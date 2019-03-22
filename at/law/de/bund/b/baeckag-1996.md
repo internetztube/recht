@@ -162,16 +162,23 @@ während der Nacht mindestens drei Stunden arbeiten.
 § 13. Die Arbeit an Sonntagen ist mit einem Sonntagszuschlag zu entlohnen. Dieser Zuschlag beträgt für jede geleistete Arbeitsstunde 100 vH des auf die Normalarbeitsstunde an Werktagen entfallenden Lohnes.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12112082","since":"1996-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR40213433","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
 
 **Feiertagsruhe**
 § 14. (1) Arbeitnehmer/innen haben an Feiertagen Anspruch auf eine ununterbrochene Ruhezeit von mindestens 24 Stunden, die frühestens um 0 Uhr und spätestens um 6 Uhr des Feiertages beginnen muß. Während dieser Zeit dürfen Arbeitnehmer/innen nur beschäftigt werden, wenn dies auf Grund des § 17 zulässig ist.
 (2) Feiertage im Sinne dieses Bundesgesetzes sind: 1. Jänner (Neujahr), 6. Jänner (Heilige Drei Könige), Ostermontag, 1. Mai (Staatsfeiertag), Christi Himmelfahrt, Pfingstmontag, Fronleichnam, 15. August (Mariä Himmelfahrt), 26. Oktober (Nationalfeiertag), 1. November (Allerheiligen), 8. Dezember (Mariä Empfängnis), 25. Dezember (Weihnachten), 26. Dezember (Stephanstag).
-(3) Für Angehörige der evangelischen Kirchen AB und HB, der Altkatholischen Kirche und der Methodistenkirche ist auch der Karfreitag ein Feiertag.
+(Anm.: Abs. 3 aufgehoben durch Art. 2 Z 1, BGBl. I Nr. 22/2019)
 (4) Feiertage dürfen auf die wöchentliche Ruhezeit nur angerechnet werden, soweit sie in die Zeit der wöchentlichen Ruhezeit fallen.
 (5) Bei mehrschichtiger Arbeitsweise hat die Feiertagsruhe spätestens mit Ende der Nachtschicht zum Feiertag zu beginnen und darf frühestens mit Beginn der Nachtschicht zum nächsten Werktag enden. Die Feiertagsruhe darf am Feiertag frühestens um 12 Uhr enden, wenn dies durch Betriebsvereinbarung, in Betrieben, in denen kein Betriebsrat errichtet ist, durch schriftliche Vereinbarung geregelt wurde.
 (6) Ist für die Normalarbeitszeit (§ 2) an Feiertagen Zeitausgleich vereinbart, so muß dieser mindestens einen Kalendertag oder 36 Stunden umfassen.
 (7) Fällt ein Feiertag auf einen Sonntag, so sind die §§ 9 bis 13 anzuwenden.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40213434","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
+
+**Einseitiger Urlaubsantritt („persönlicher Feiertag“)**
+§ 14a. (1) Der Arbeitnehmer kann den Zeitpunkt des Antritts eines Tages des ihm zustehenden Urlaubs einmal pro Urlaubsjahr einseitig bestimmen. Der Arbeitnehmer hat den Zeitpunkt spätestens drei Monate im Vorhinein schriftlich bekannt zu geben.
+(2) Es steht dem Arbeitnehmer frei, auf Ersuchen des Arbeitgebers den bekannt gegebenen Urlaubstag nicht anzutreten. In diesem Fall hat der Arbeitnehmer weiterhin Anspruch auf diesen Urlaubstag. Weiters hat er für den bekannt gegebenen Tag außer dem Urlaubsentgelt Anspruch auf das für die geleistete Arbeit gebührende Entgelt, insgesamt daher das doppelte Entgelt, womit das Recht gemäß Abs. 1 erster Satz konsumiert ist.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12112083","since":"1996-07-01"} -->
@@ -254,6 +261,13 @@ während der Nacht mindestens drei Stunden arbeiten.
 
 **Übergangsbestimmungen**
 § 22a. Die Normen der kollektiven Rechtsgestaltung im Sinne des § 8a Abs. 4 sind längstens bis zum Ablauf des 31. Dezember 2002 zu erlassen oder anzupassen.
+
+## § 22b
+<!-- {"label":"§ 22b","id":"NOR40213435","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
+
+**Übergangsbestimmungen zum BGBl. I Nr. 22/2019**
+§ 22b. (1) Bestimmungen in Normen der kollektiven Rechtsgestaltung, die nur für Arbeitnehmer, die den evangelischen Kirchen AB und HB, der Altkatholischen Kirche oder der Evangelisch-methodistischen Kirche angehören, Sonderregelungen für den Karfreitag vorsehen, sind unwirksam und künftig unzulässig.
+(2) Binnen drei Monaten nach Inkrafttreten dieses Bundesgesetzes können Arbeitnehmer/innen einen Zeitpunkt für den Urlaubsantritt wählen, ohne die Frist gemäß § 14a einzuhalten. In diesem Fall haben Arbeitnehmer/innen den Zeitpunkt des Urlaubsantrittes frühestmöglich, spätestens aber zwei Wochen vor diesem Zeitpunkt dem Arbeitgeber bekannt zu geben.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40192220","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->

@@ -13,11 +13,12 @@ language_status: "official"
 # Feiertagsruhegesetz 1957
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12094414","since":"1967-07-26","amended_by":"BGBl. Nr. 264/1967"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40213432","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
 
 **Artikel I.**
-§ 1. (1) Als Feiertage im Sinne dieses Bundesgesetzes gelten folgende Tage: 1. Jänner (Neujahr), 6. Jänner (Heilige Drei Könige), Ostermontag, 1. Mai (Staatsfeiertag), Christi Himmelfahrt, Pfingstmontag, Fronleichnam, 15. August (Maria Himmelfahrt), 26. Oktober (Nationalfeiertag), 1. November (Allerheiligen), 8. Dezember (Maria Empfängnis), 25. Dezember (Weihnachten), 26. Dezember (Stephanstag).
-(2) Der Karfreitag gilt im Sinne dieses Bundesgesetzes als Feiertag für die Angehörigen der evangelischen Kirchen AB und HB, der Altkatholischen Kirche und der Methodistenkirche.
+§ 1. (1) Als Feiertage im Sinne dieses Bundesgesetzes gelten folgende Tage: 1. Jänner (Neujahr), 6. Jänner (Heilige Drei Könige), Ostermontag, 1. Mai (Staatsfeiertag), Christi Himmelfahrt, Pfingstmontag, Fronleichnam, 15. August (Mariä Himmelfahrt), 26. Oktober (Nationalfeiertag), 1. November (Allerheiligen), 8. Dezember (Mariä Empfängnis), 25. Dezember (Weihnachten) und 26. Dezember (Stephanstag).
+(2) Für öffentlich Bedienstete, deren Dienstverhältnis bundesgesetzlich geregelt ist, sind § 7a und § 33a Abs. 29 Arbeitsruhegesetz – ARG, BGBl. Nr. 144/1983 idF BGBl. I Nr. 22/2019, sinngemäß anzuwenden.
+(3) Auf Ausbildungsverhältnisse im Bundesdienst ist Abs. 2 sinngemäß anzuwenden.
 
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR12094415","since":"1984-07-01","amended_by":"BGBl. Nr. 144/1983"} -->
