@@ -556,10 +556,10 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 § 44. Dem Dienstnehmer sind während der Arbeitszeit für die Einnahme der Mahlzeiten angemessene Arbeitspausen im Gesamtausmaß von mindestens einer Stunde täglich zu gewähren. Die Arbeitspausen werden in die Arbeitszeit nicht eingerechnet.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40061717","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 45","id":"NOR40213429","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
 
 **Sonn- und Feiertagsruhe**
-§ 45. (1) Die Sonntage sowie folgende Feiertage sind gesetzliche Ruhetage: 1. Jänner (Neujahr), 6. Jänner (Heilige Drei Könige), Ostermontag, 1. Mai (Staatsfeiertag), Christi Himmelfahrt, Pfingstmontag, Fronleichnam, 15. August (Mariä Himmelfahrt), 26. Oktober (Nationalfeiertag), 1. November (Allerheiligen), 8. Dezember (Mariä Empfängnis), 25. Dezember (Weihnachten), 26. Dezember (Stephanstag) und für Dienstnehmer, die den evangelischen Kirchen AB und HB, der Altkatholischen Kirche und der Evangelisch-methodistischen Kirche angehören, auch der Karfreitag.
+§ 45. (1) Die Sonntage sowie folgende Feiertage sind gesetzliche Ruhetage: 1. Jänner (Neujahr), 6. Jänner (Heilige Drei Könige), Ostermontag, 1. Mai (Staatsfeiertag), Christi Himmelfahrt, Pfingstmontag, Fronleichnam, 15. August (Mariä Himmelfahrt), 26. Oktober (Nationalfeiertag), 1. November (Allerheiligen), 8. Dezember (Mariä Empfängnis), 25. Dezember (Weihnachten), 26. Dezember (Stephanstag).
 (2) Welche sonstigen Tage als Ruhetage anzusehen sind, ist kollektivvertraglich zu regeln. Im Kollektivvertrag kann anstelle der sonstigen Ruhetage ein Ersatz festgelegt werden.
 (3) Die Sonntagsruhe hat spätestens am Samstag um 18.00 Uhr zu beginnen und frühestens am Montag um 05.00 Uhr zu enden.
 (4) Viehpflege, Melken und unaufschiebbare Arbeiten im Haushalt sind von den hiezu bestimmten Dienstnehmern auch an Sonn- und Feiertagen nach Maßgabe der nachstehenden Bestimmungen zu leisten, wobei jedoch ein Sonn- oder gesetzlicher Feiertag im Monat arbeitsfrei zu sein hat:
@@ -617,10 +617,12 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 (4) Fallen anrechenbare Zeiten zusammen, so sind sie für die Bemessung der Urlaubsdauer nur einmal zu berücksichtigen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40125441","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 50","id":"NOR40213430","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
 
 **Verbrauch des Urlaubes**
 § 50. (1) Der Zeitpunkt des Urlaubsantrittes ist zwischen dem Dienstgeber und dem Dienstnehmer unter Rücksichtnahme auf die Erfordernisse des Betriebes und die Erholungsmöglichkeit des Dienstnehmers zu vereinbaren. Diese Vereinbarung hat so zu erfolgen, daß der Urlaub möglichst bis zum Ende des Urlaubsjahres, in dem der Anspruch entstanden ist, verbraucht werden kann.
+(1a) Abweichend von Abs. 1 kann der Dienstnehmer den Zeitpunkt des Antritts eines Tages des ihm zustehenden Urlaubs einmal pro Urlaubsjahr einseitig bestimmen. Der Dienstnehmer hat den Zeitpunkt spätestens drei Monate im Vorhinein schriftlich bekannt zu geben.
+(1b) Es steht dem Dienstnehmer frei, auf Ersuchen des Dienstgebers den bekannt gegebenen Urlaubstag nicht anzutreten. In diesem Fall hat der Dienstnehmer weiterhin Anspruch auf diesen Urlaubstag. Weiters hat er für den bekannt gegebenen Tag außer dem Entgelt nach § 52 Anspruch auf das für die geleistete Arbeit gebührende Entgelt, insgesamt daher das doppelte Entgelt, womit das Recht gemäß Abs. 1a erster Satz konsumiert ist.
 (2) Für Zeiträume, während deren ein Dienstnehmer wegen Krankheit, Unglücksfall, Arbeitsunfall oder Berufskrankheit an der Dienstleistung verhindert ist oder während deren er sonst Anspruch auf Entgeltfortzahlung bei Entfall der Dienstleistung hat, darf der Urlaubsantritt nicht vereinbart werden, wenn diese Umstände bereits bei Abschluß der Vereinbarung bekannt waren. Geschieht dies dennoch, gilt der Zeitraum der Dienstverhinderung nicht als Urlaub.
 (3) Der Urlaub kann in zwei Teilen verbraucht werden, doch muß ein Teil mindestens 40 Stunden betragen.
 (4) Hat der Dienstnehmer in Betrieben, in denen ein für ihn zuständiger Betriebsrat errichtet ist, den von ihm gewünschten Zeitpunkt für den Antritt seines Urlaubes oder eines Urlaubsteiles in der Dauer von mindestens 80 Stunden dem Dienstgeber mindestens drei Monate vorher bekanntgegeben und kommt eine Einigung zwischen dem Dienstgeber und dem Dienstnehmer nicht zustande, so sind die Verhandlungen unter Beiziehung des Betriebsrates fortzusetzen. Kommt auch dann keine Einigung zustande, so kann der Dienstnehmer den Urlaub zu dem von ihm vorgeschlagenen Zeitpunkt antreten, es sei denn, der Dienstgeber hat während eines Zeitraumes, der nicht mehr als acht und nicht weniger als sechs Wochen vor dem vom Dienstnehmer vorgeschlagenen Zeitpunkt des Urlaubsantrittes liegen darf, wegen des Zeitpunktes des Urlaubsantrittes die Klage beim zuständigen Arbeitsgericht eingebracht.
@@ -987,7 +989,7 @@ das Dienstverhältnis auflösen. Die Abfertigung nach der Z 2 kann für ein und 
 (6) Die Abs. 1 bis 5 sind nur auf Dienstnehmer anwendbar, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40205862","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 93","id":"NOR40213431","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
 
 **8. ABSCHNITT**
 **Inkrafttreten**
@@ -1012,6 +1014,8 @@ Dienstverhinderungen anzuwenden, die nach dem 31. Dezember 2004 eingetreten sind
 (15) § 48 Abs. 7 und § 50 Abs. 5 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (16) §§ 7b und 7c samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten mit 1. Jänner 2014 in Kraft.
 (17) § 18 Abs. 1, 3, 4 und 8 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten mit 1. Jänner 2019 in Kraft und sind auf Dienstverhinderungen anzuwenden, die in nach dem 31. Dezember 2018 begonnenen Dienstjahren eingetreten sind. Für zu diesem Zeitpunkt laufende Dienstverhinderungen gelten § 18 Abs. 1 und 4 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, ab Beginn dieses Dienstjahres. § 18 Abs. 2, § 28 Abs. 1 Z 1 und § 94 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten mit 8. Jänner 2018 in Kraft. § 21 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, tritt mit 1. Jänner 2019 in Kraft und ist auf einvernehmliche Beendigungen von Dienstverhältnissen während einer Dienstverhinderung gemäß § 18 Abs. 1, 4 und 5 oder im Hinblick auf eine Dienstverhinderung gemäß § 18 Abs. 1, 4 und 5 anzuwenden, die eine Auflösung des Dienstverhältnisses nach dem 31. Dezember 2018 bewirken. § 25 samt Überschrift in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, tritt mit 1. Jänner 2021 in Kraft und ist auf Beendigungen anzuwenden, die nach dem 31. Dezember 2020 ausgesprochen werden. § 26 samt Überschrift und § 27 samt Überschrift treten mit Ablauf des 31. Dezember 2020 außer Kraft.
+(18) Bestimmungen in Normen der kollektiven Rechtsgestaltung, die nur für Dienstnehmer, die den evangelischen Kirchen AB und HB, der Altkatholischen Kirche oder der Evangelisch-methodistischen Kirche angehören, Sonderregelungen für den Karfreitag vorsehen, sind unwirksam und künftig unzulässig.
+(19) Binnen drei Monaten nach Inkrafttreten dieses Bundesgesetzes können Dienstnehmer einen Zeitpunkt für den Urlaubsantritt wählen, ohne die Frist gemäß § 50 Abs. 1a einzuhalten. In diesem Fall haben Dienstnehmer den Zeitpunkt des Urlaubsantrittes frühestmöglich, spätestens aber zwei Wochen vor diesem Zeitpunkt dem Dienstgeber bekannt zu geben.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40205863","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
