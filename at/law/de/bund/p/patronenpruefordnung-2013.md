@@ -13,14 +13,14 @@ language_status: "official"
 # Patronenprüfordnung 2013
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40159018","since":"2013-12-17"} -->
+<!-- {"label":"§ 1","id":"NOR40213694","since":"2019-03-23","amended_by":"BGBl. II Nr. 77/2019"} -->
 
 **1. Hauptstück**
 **Allgemeine Bestimmungen**
 **Sachlicher Geltungsbereich**
 § 1. (1) Die Bestimmungen dieser Verordnung sind bei der Erprobung von Munition für Handfeuerwaffen sowie bei deren Kennzeichnung und Verpackung anzuwenden.
 (2) Diese Verordnung ist nicht anzuwenden auf:
-- 1. Munition für militärische Zwecke;
+- 1. Munition für Zwecke des Militärs, der Wachkörper und der Zollverwaltung;
 - 2. Versuchsmunition einer neuen Munitionstype, die in der Entwicklungs-, Untersuchungs- oder Überarbeitungsphase in kleinen Mengen für Versuche an Personen geliefert wird, die nicht zum Personal des Herstellers gehören;
 - 3. Munition, die in geringen Stückzahlen ausschließlich für den persönlichen Gebrauch geladen oder wiedergeladen wird.
 (3) Die Erprobung einer Type von Verbrauchsmunition, welche in einem anderen Mitgliedstaat des Übereinkommens über die gegenseitige Anerkennung von Beschusszeichen für Handfeuerwaffen, BGBl. Nr. 269/1971 in der Fassung des Artikels II des Bundesgesetzes BGBl. Nr. 233/1984, hergestellt wird, unterliegt grundsätzlich nicht den Bestimmungen dieser Verordnung; sie kann vom Beschussamt nur in jenem Fall vorgenommen werden, wenn das Beschussamt des anderen Mitgliedstaates darum ersucht und bestätigt, dass technische Gründe vorliegen, welche eine Erprobung dort nicht möglich machen.
