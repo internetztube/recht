@@ -133,22 +133,23 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - d) Arbeitsmarktservice Feldkirch in Feldkirch für den Verwaltungsbezirk Feldkirch
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40191709","since":"2017-04-24","amended_by":"BGBl. II Nr. 83/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40213663","since":"2019-03-25","amended_by":"BGBl. II Nr. 76/2019"} -->
 
 § 4. (1) Im Bereich der Landesgeschäftsstelle Wien sind die regionalen Organisationen auch nach fachlichen Gesichtspunkten eingerichtet (§ 19 Abs. 1 letzter Satz AMSG).
 (2) Nach Bezirken und Wirtschaftsklassen sind eingerichtet:
-- 1. Arbeitsmarktservice Wien Esteplatz, für die Bezirke 1/3/4 mit dem Fachzentrum Bank/Versicherung/EDV/Immobilien;
-- 2. Arbeitsmarktservice Wien Dresdner Straße, für die Bezirke 2/20 mit dem Fachzentrum Metall/Chemie/Energie/Wasser;
-- 3. Arbeitsmarktservice Wien Redergasse, für die Bezirke 5/6/7/8 mit dem Fachzentrum Einzelhandel;
-- 4. Arbeitsmarktservice Wien Währinger Gürtel, für die Bezirke 9/19 mit dem Fachzentrum Gesundheit/Sozialwesen;
-- 5. Arbeitsmarktservice Wien Laxenburger Straße, für den 10. Bezirk mit dem Fachzentrum Verkehr/Agrar/Nahrung/Textil/Sachgüter;
-- 5a. Arbeitsmarktservice Wien Hauffgasse, für den 11. Bezirk mit dem Fachzentrum Recht/Beratung/Kultur;
-- 6. Arbeitsmarktservice Wien Schönbrunner Straße, für die Bezirke 12/23 mit dem Fachzentrum Personalbereitstellung/Berufliche Rehabilitation;
-- 7. Arbeitsmarktservice Wien Hietzinger Kai, für die Bezirke 13/14 mit dem Fachzentrum Fremdenverkehr;
-- 7a. Arbeitsmarktservice Wien Johnstraße, für den 15. Bezirk mit dem Fachzentrum Erziehung/Unterricht/öffentliche Verwaltung;
-- 8. Arbeitsmarktservice Wien Huttengasse, für die Bezirke 16/17/18 mit dem Fachzentrum Bauwesen;
-- 9. Arbeitsmarktservice Wien Schlosshofer Straße, für den 21. Bezirk mit dem Fachzentrum Großhandel/Werbung/Druck/Foto;
-- 10. Arbeitsmarktservice Wien Wagramer Straße, für den 22. Bezirk mit dem Fachzentrum Persönliche Dienste.
+- 1. Arbeitsmarktservice Wien Esteplatz für die Bezirke 1/3/4 mit dem Fachzentrum Recht/Beratung/Bank/Versicherung/EDV/Immobilien
+- 2. Arbeitsmarktservice Wien Dresdner Straße für den 2. Bezirk
+- 3. Arbeitsmarktservice Wien Redergasse für die Bezirke 5/6/7/8 mit dem Fachzentrum Groß- und Einzelhandel/Reparatur von Datenverarbeitungsgeräten und Gebrauchsgütern
+- 4. Arbeitsmarktservice Wien Währinger Gürtel für die Bezirke 9/19 mit dem Fachzentrum Gesundheit/Sozialwesen/Erziehung/Unterricht/öffentliche Verwaltung/Kultur
+- 5. Arbeitsmarktservice Wien Laxenburger Straße für den 10. Bezirk
+- 6. Arbeitsmarktservice Wien Hauffgasse für den 11. Bezirk
+- 7. Arbeitsmarktservice Wien Schönbrunner Straße für die Bezirke 12/23 mit dem Fachzentrum Personalbereitstellung
+- 8. Arbeitsmarktservice Wien Hietzinger Kai für die Bezirke 13/14 mit dem Fachzentrum Beherbergung/Gastronomie/Primärsektor
+- 9. Arbeitsmarktservice Wien Johnstraße für den 15. Bezirk
+- 10. Arbeitsmarktservice Wien Huttengasse für die Bezirke 16/17/18
+- 11. Arbeitsmarktservice Wien Jägerstraße für den 20. Bezirk mit dem Fachzentrum Produktionssektor/Bauwesen (ohne Bauträger)/Handel mit Kfz/Instandhaltung und Reparatur von Kfz
+- 12. Arbeitsmarktservice Wien Schlosshofer Straße für den 21. Bezirk
+- 13. Arbeitsmarktservice Wien Wagramer Straße für den 22. Bezirk mit dem Fachzentrum Facility/Verkehr/Persönliche Dienste.
 (3) Die Zuständigkeit der regionalen Geschäftsstellen gemäß Abs. 2 richtet sich, soweit Abs. 4 und Abs. 5 nicht anderes bestimmen,
 - 1. für Personen nach deren Wohnbezirk und
 - 2. für Unternehmen nach deren Zugehörigkeit zur Wirtschaftsklasse des jeweiligen Fachzentrums.
