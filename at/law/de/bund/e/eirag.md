@@ -358,12 +358,13 @@ elektronisch zugänglich sind und in regelmäßigen Abständen aktualisiert werd
 § 43. Die in diesem Bundesgesetz verwendete Bezeichnung „international tätiger Rechtsanwalt“ darf als Berufsbezeichnung und in der Werbung nicht verwendet werden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40190326","since":"2017-01-14","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 44","id":"NOR40213502","since":"2019-03-26","amended_by":"BGBl. I Nr. 25/2019"} -->
 
 **6. Teil**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2016**
 § 44. (1) §§ 27, 37 und 37a in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2015 treten mit 1. Jänner 2016 in Kraft.
 (2) § 31 Abs. 3 in der Fassung des Berufsrechts-Änderungsgesetzes 2016, BGBl. I Nr. 10/2017, tritt mit 1. Jänner 2017 in Kraft.
+(3) §§ 1 Abs. 1a, 16 Abs. 5 und 26 Abs. 2 Z 3 sowie die Anpassung der Anlage zu § 1 in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt. Auf Personen, die die Voraussetzungen nach § 1 Abs. 1a in der Fassung des Brexit-Begleitgesetzes 2019 erfüllen, sind § 26 Abs. 2 Z 3 und die Anlage zu § 1 in der bis zu diesem Bundesgesetz geltenden Fassung weiterhin anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40052546","since":"2004-06-22"} -->
@@ -390,14 +391,12 @@ Mit Art. 5 und 6 dieses Bundesgesetzes wird die Richtlinie 2013/55/EU zur Änder
 § 12. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## Art. 16
-<!-- {"label":"Art. 16","id":"NOR40094961","since":"2007-12-29"} -->
+<!-- {"label":"Art. 16","id":"NOR40213498","since":"2019-03-26"} -->
 
-**Artikel XVI**
-**Umsetzung von Gemeinschaftsrecht**
-**(Anm.: aus BGBl. I Nr. 111/2007, zu den §§ 1, 16, 24, 26, 31, 32 und 37 – 43, BGBl. I Nr. 27/2000)**
-Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates vom 26. Oktober 2005 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung (ABl. Nr. L 309 vom 25.11.2005, S. 15) und die Richtlinie 2006/70/EG der Kommission vom 1. August 2006 mit Durchführungsbestimmungen für die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates hinsichtlich der Begriffsbestimmung von „politisch exponierten Personen“ und der Festlegung der technischen Kriterien für vereinfachte Sorgfaltspflichten sowie für die Befreiung in Fällen, in denen nur gelegentlich oder in sehr eingeschränktem Umfang Finanzgeschäfte getätigt werden (ABl. Nr. L 214 vom 4.8.2006, S. 29), in Art. I (§§ 8a bis 8f, 9, 9a und 12 RAO im Verein mit den geltenden §§ 21b Abs. 2 und 23 RAO sowie dem Bundesgesetz vom 28. Juni 1990, BGBl. Nr. 474, über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter – Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) und Art. II (§§ 36a bis 36f, 37, 37a, 49 und 154 NO im Verein mit dem geltenden § 117 sowie den Bestimmungen des X. Hauptstücks der NO) sowie Art. XX (§ 20 RAPG und § 20 NPG) umgesetzt,
-- 2. die Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. Nr. L 255 vom 30.9.2005, S. 22) in Art. III (ABAG) und Art. V (§§ 24, 31, 32 und 37 EIRAG im Verein mit den geltenden Bestimmungen des 3. und 4. Hauptstücks des EIRAG umgesetzt.
+**Artikel 16**
+**Austrittszeitpunkt**
+**(Anm.: aus BGBl. I Nr. 25/2019, zu § 44, BGBl. I Nr. 27/2000)**
+Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV, so hat der Bundeskanzler den Zeitpunkt des Wirksamwerdens des Austritts im Bundesgesetzblatt kundzumachen.
 
 ## Art. 17 § 6
 <!-- {"label":"Art. 17 § 6","id":"NOR40153072","since":"2013-09-03"} -->
