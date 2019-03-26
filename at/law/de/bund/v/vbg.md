@@ -4436,6 +4436,7 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 4. § 48v Abs. 7 und § 48w Abs. 4 treten mit Ablauf des 31. Dezember 2023 außer Kraft. Auf eine Vertragsbedienstete oder einen Vertragsbediensteten des Schulqualitätsmanagements, die oder der vor dem 1. Jänner 2024 einen Anspruch auf die Dienstzulage gemäß § 48v Abs. 7 begründet hat, sind der § 48v Abs. 7 und der § 48w Abs. 4 in der bis zum 31. Dezember 2023 geltenden Fassung weiterhin anzuwenden.
 - 5. § 4a Abs. 1 Z 1 und 3, § 29f Abs. 5 und 6, § 29j Abs. 1a, § 42a Abs. 6 Z 4 und 5, § 66 Abs. 6 Z 2, § 69 Abs. 7 Z 1, § 75 Abs. 8 Z 4 lit. c und Abs. 9 Z 2 sowie § 91c Abs. 2 Z 5 und 6 sowie der Entfall der § 68 Abs. 3 und 4, § 69 Abs. 4 sowie Abs. 7 der Anlage 2 zu § 38 mit dem der Kundmachung folgenden Tag.
 (86) § 73 Abs. 3b in der Fassung der Dienstrechts-Novelle 2017, BGBl. I Nr. 167/2017, treten mit 1. Jänner 2019 in Kraft.
+(87) Die den 6. Unterabschnitt betreffenden Einträge des Inhaltsverzeichnisses und der 6. Unterabschnitt in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
