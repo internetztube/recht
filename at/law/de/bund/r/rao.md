@@ -927,7 +927,7 @@ In der Umlagenordnung kann ferner vorgesehen werden, dass die Beiträge der Rech
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40203061","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 60","id":"NOR40213497","since":"2019-03-26","amended_by":"BGBl. I Nr. 25/2019"} -->
 
 **X. Abschnitt**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2016**
@@ -941,6 +941,7 @@ In der Umlagenordnung kann ferner vorgesehen werden, dass die Beiträge der Rech
 (8) §§ 10b und 28 Abs. 1 lit. o in der Fassung des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), treten mit 1. Jänner 2018, § 1 und § 23 Abs. 2a in der Fassung des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), treten mit 1. Juli 2018 in Kraft. Ein Rechtsanwalt kann sich nach dem 31. Dezember 2017 in die Liste nach § 28 Abs. 1 lit. o eintragen lassen. Die Rechtsanwaltskammer hat nach dem 30. Juni 2018 die Prüfung im Sinn des § 23 Abs. 2a in der Fassung des 2. ErwSchG vorzunehmen.
 (9) § 8b Abs. 6 dritter Satz, § 8f Abs. 2 Z 7 und § 53 Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2017 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (10) § 9 Abs. 3a, § 10a Abs. 8, § 23 Abs. 4a, § 36 Abs. 1 Z 5 bis 9, Abs. 1a und Abs. 6 sowie § 37 Abs. 1 Z 7 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(11) §§ 1 Abs. 3, 1a Abs. 7 und 34 Abs. 5 in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40196807","since":"2017-09-16"} -->
@@ -1104,14 +1105,12 @@ Mit Art. 1, 2 und 4 dieses Bundesgesetzes wird die Richtlinie (EU) 2015/849 zur 
 § 13. § 34 Abs. 2 Z 3 RAO (Art. II) ist auch in Ansehung von am 31. Dezember 2005 bereits anhängigen Gerichtsverfahren anwendbar.
 
 ## Art. 16
-<!-- {"label":"Art. 16","id":"NOR40094771","since":"2007-12-29"} -->
+<!-- {"label":"Art. 16","id":"NOR40213493","since":"2019-03-26"} -->
 
-**Artikel XVI**
-**Umsetzung von Gemeinschaftsrecht**
-**(Anm.: aus BGBl. I Nr. 111/2007, zu den §§ 1, 1a, 2, 3, 5, 5a, 7a – 10, 12, 15, 16, 21, 21c, 25, 27, 30, 34, 37, 45a, 47, 56a und 57, RGBl. Nr. 96/1868)**
-Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates vom 26. Oktober 2005 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung (ABl. Nr. L 309 vom 25.11.2005, S. 15) und die Richtlinie 2006/70/EG der Kommission vom 1. August 2006 mit Durchführungsbestimmungen für die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates hinsichtlich der Begriffsbestimmung von „politisch exponierten Personen“ und der Festlegung der technischen Kriterien für vereinfachte Sorgfaltspflichten sowie für die Befreiung in Fällen, in denen nur gelegentlich oder in sehr eingeschränktem Umfang Finanzgeschäfte getätigt werden (ABl. Nr. L 214 vom 4.8.2006, S. 29), in Art. I (§§ 8a bis 8f, 9, 9a und 12 RAO im Verein mit den geltenden §§ 21b Abs. 2 und 23 RAO sowie dem Bundesgesetz vom 28. Juni 1990, BGBl. Nr. 474, über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter – Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) und Art. II (§§ 36a bis 36f, 37, 37a, 49 und 154 NO im Verein mit dem geltenden § 117 sowie den Bestimmungen des X. Hauptstücks der NO) sowie Art. XX (§ 20 RAPG und § 20 NPG) umgesetzt,
-- 2. die Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. Nr. L 255 vom 30.9.2005, S. 22) in Art. III (ABAG) und Art. V (§§ 24, 31, 32 und 37 EIRAG im Verein mit den geltenden Bestimmungen des 3. und 4. Hauptstücks des EIRAG) umgesetzt.
+**Artikel 16**
+**Austrittszeitpunkt**
+**(Anm.: aus BGBl. I Nr. 25/2019, zu § 60, RGBl. Nr. 96/1868)**
+Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV, so hat der Bundeskanzler den Zeitpunkt des Wirksamwerdens des Austritts im Bundesgesetzblatt kundzumachen.
 
 ## Art. 17 § 3
 <!-- {"label":"Art. 17 § 3","id":"NOR40094776","since":"2007-12-29"} -->
