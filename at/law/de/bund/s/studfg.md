@@ -1037,7 +1037,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40202048","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 78","id":"NOR40213473","since":"2019-03-26","amended_by":"BGBl. I Nr. 25/2019"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -1078,6 +1078,15 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (36) § 4 Abs. 1a Z 1, § 26 Abs. 1 und Abs. 2, § 27 Abs. 1, § 30 Abs. 5a, § 31 Abs. 1, § 32, § 75 Abs. 38 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 77/2017 treten mit 1. September 2017 in Kraft.
 (37) § 75 Abs. 39 in der Fassung des Bundesgesetzesblattes BGBl. I Nr. 142/2017 tritt mit 1. September 2017 in Kraft.
 (38) Der Eintrag zu § 70 im Inhaltsverzeichnis in der Fassung der Z 2, § 40 Abs. 5, 5a und 9 bis 12, § 68a, § 70 samt Überschrift sowie § 76 Abs. 3 und 4 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
+(39) § 56d Abs. 1 und § 75 Abs. 40 in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019 treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
+
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40213474","since":"2019-03-26"} -->
+
+**Artikel 16**
+**Austrittszeitpunkt**
+**(Anm.: aus BGBl. I Nr. 25/2019, zu § 78, BGBl. Nr. 305/1992)**
+Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV, so hat der Bundeskanzler den Zeitpunkt des Wirksamwerdens des Austritts im Bundesgesetzblatt kundzumachen.
 
 ## Art. 25
 <!-- {"label":"Art. 25","id":"NOR40182074","since":"2016-07-09"} -->
