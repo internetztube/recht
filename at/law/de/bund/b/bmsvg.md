@@ -895,7 +895,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40210223","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 73","id":"NOR40213478","since":"2019-03-26","amended_by":"BGBl. I Nr. 25/2019"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -931,6 +931,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (31) § 7 Abs. 1 erster Satz, Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2017 tritt mit 1. März 2017 in Kraft. § 7 Abs. 5 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 36/2017 gilt weiter für Beiträge aufgrund von Kinderbetreuungsgeldbezug für Geburten vor dem 1. März 2017. § 7 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2017 gilt für Beiträge aufgrund von Kinderbetreuungsgeldbezug für Geburten nach dem 28. Februar 2017.
 (32) § 44 Abs. 1 und § 45 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 25 Abs. 2 Z 2 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 1. Jänner 2019 in Kraft und gilt für Beitragszeiträume nach 31. Dezember 2018. § 44 Abs. 2 und § 45 Abs. 3 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 (33) Die §§ 7 Abs. 1, 18 Abs. 3, 25 Abs. 3 und 5, 26 Abs. 6, 27 Abs. 4, 5, 6, 6a und 7, 27a Abs. 2, 3, 4 und 5, 50 Abs. 3, 52 Abs. 1a, 2 und 3, 53 Abs. 1, 60 Abs. 2, 3 und 5, 62 Abs. 1 Z 4, 64 Abs. 5 und 6, 69 Abs. 2, 3 und 5 sowie § 71a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
+(34) § 47a und § 72 Z 2 in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195793","since":"2017-07-27"} -->
@@ -953,6 +954,14 @@ Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der
 **Hinweis auf Umsetzung**
 **(Anm.: aus BGBl. I Nr. 161/2004, zu Anlage 1, BGBl. I Nr. 100/2002)**
 § 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), Abl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
+
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40213476","since":"2019-03-26"} -->
+
+**Artikel 16**
+**Austrittszeitpunkt**
+**(Anm.: aus BGBl. I Nr. 25/2019, zu § 73, BGBl. I Nr. 100/2002)**
+Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV, so hat der Bundeskanzler den Zeitpunkt des Wirksamwerdens des Austritts im Bundesgesetzblatt kundzumachen.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40114708","since":"2009-12-31"} -->

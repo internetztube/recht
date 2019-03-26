@@ -1215,7 +1215,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (47) Vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 56/2018, anhängige Verfahren zur Erteilung einer „Niederlassungsbewilligung – Forscher“ oder einer Aufenthaltsbewilligung „Studierender“ sind ehestmöglich, längstens jedoch binnen acht Wochen nach Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 56/2018, oder binnen sechs Monaten nach Antragstellung, je nachdem welcher Zeitpunkt früher Eintritt, zu Ende zu führen.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40211940","since":"2019-01-16","amended_by":"BGBl. I Nr. 14/2019"} -->
+<!-- {"label":"§ 82","id":"NOR40213489","since":"2019-03-26","amended_by":"BGBl. I Nr. 25/2019"} -->
 
 **In-Kraft-Treten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1247,6 +1247,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (26) § 2 Abs. 1 Z 20 und 21, die Überschrift des 7. Hauptstückes des 1. Teiles samt Eintrag im Inhaltsverzeichnis, § 34, die Überschrift zu § 35 samt Eintrag im Inhaltsverzeichnis, § 35 Abs. 1a und 2, § 36 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 37 Abs. 1, § 38 Abs. 1 bis 3 sowie § 39 samt Überschrift und Eintrag im Inhaltsverzeichnis in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 40 Abs. 3 in der Fassung vor Inkrafttreten des genannten Bundesgesetzes tritt mit Ablauf des 24. Mai 2018 außer Kraft.
 (27) Die §§ 2 Abs. 1 Z 21 und 22, Abs. 6, 10 Abs. 3 Z 1, 19 Abs. 7, 20 Abs. 1 und 1a, 21 Abs. 2 Z 6, 8 und 10, 21a Abs. 5a, 41a Abs. 9, 43c, 43d, 46 Abs. 1 Z 1, Abs. 4 Z 3 und Abs. 6, 51 Abs. 2 Z 3, 57a, 61, 64 und 67 samt Überschriften, 69 Abs. 1a, 2 und 3, 70 Abs. 1, 71 Abs. 3 und 81 Abs. 46 und 47 sowie die Einträge im Inhaltsverzeichnis zu §§ 57a, 61, 64 und 67 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit 1. September 2018 in Kraft. § 41a Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 tritt mit dem Ablauf des Tages der Kundmachung in Kraft.
 (28) (Verfassungsbestimmung) § 13 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2019 tritt mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft.
+(29) Die §§ 21 Abs. 2 und 6, 21a Abs. 4, 41a Abs. 12 und 13, 45 Abs. 2a und 56 Abs. 4 in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40193329","since":"2017-10-01","amended_by":"BGBl. I Nr. 68/2017"} -->
@@ -1257,6 +1258,14 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 - 2. der §§ 5 Abs. 2 und 7 ist der Bundesminister für Europa, Integration und Äußeres im Einvernehmen mit dem Bundesminister für Inneres und
 - 3. der übrigen Bestimmungen ist der Bundesminister für Inneres
 betraut.
+
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40213483","since":"2019-03-26"} -->
+
+**Artikel 16**
+**Austrittszeitpunkt**
+**(Anm.: aus BGBl. I Nr. 25/2019, zu § 82, BGBl. I Nr. 100/2005)**
+Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV, so hat der Bundeskanzler den Zeitpunkt des Wirksamwerdens des Austritts im Bundesgesetzblatt kundzumachen.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40113012","since":"2009-12-31"} -->
