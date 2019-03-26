@@ -4111,7 +4111,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40216150","since":"2018-12-23","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 100","id":"NOR40216149","since":"2019-03-26","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4532,6 +4532,14 @@ im Sinne des Abschnittes IV des Vertragsbedienstetengesetzes 1948.
 (1) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (3) Für die in der Anlage Artikel II Abschnitt 2 Z 3 Abs. 2 lit. b und Z 4 Abs. 2 lit. b des Landeslehrer-Dienstrechtsgesetzes 1984 und in der Anlage 1 Z 24.7 Abs. 2 lit. b und Z 24.8 Abs. 2 lit. b BDG 1979 vorgesehenen Ergänzungsstudien an einem Pädagogischen Institut, Religionspädagogischen Institut, an einer Pädagogischen Akademie oder Religionspädagogischen Akademie (einschließlich der Ablegung der Zusatzprüfungen aus diesen Ergänzungsstudien) hat der Lehrer bei der Anmeldung einen Beitrag von 400 S zu leisten. Für die Teilnahme an den genannten Studienveranstaltungen stehen dem Lehrer keine Reisegebühren zu.
+
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40213452","since":"2019-03-26"} -->
+
+**Artikel 16**
+**Austrittszeitpunkt**
+**(Anm.: aus BGBl. I Nr. 25/2019, zu § 100, BGBl. Nr. 86/1948)**
+Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV, so hat der Bundeskanzler den Zeitpunkt des Wirksamwerdens des Austritts im Bundesgesetzblatt kundzumachen.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161526","since":"1990-07-14"} -->
