@@ -519,7 +519,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 31. Auf Berufsschullehrpersonen, welche im Studienjahr 2017/18 die Ausbildung für das Bachelor-Studium „Lehramt an Berufsschulen“ im Rahmen des 180 ECTS-Lehramtsstudiums absolvieren, ist § 30 in der bis 31. August 2017 geltenden Fassung weiterhin anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40211728","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 32","id":"NOR40213458","since":"2019-03-26","amended_by":"BGBl. I Nr. 25/2019"} -->
 
 § 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
@@ -582,12 +582,21 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 2. § 9 Abs. 4b bis 4d, § 18 Abs. 1, § 19 Abs. 9, 10 und 10a, § 20 Abs. 2, § 21 Abs. 2 Z 1 und 2, § 21b, § 22 Abs 2 Z 1 und 2, § 23 Abs. 4 sowie § 24 Abs. 1 und 2 mit 1. Jänner 2019,
 - 3. der Langtitel, § 1, § 3 Abs. 11a, § 5 Abs. 10, § 19 Abs. 8 und 11 sowie § 26 Abs. 6 Z 2 mit 1. September 2019,
 - 4. § 12 Abs. 6 Z 4 und 5 mit dem der Kundmachung folgenden Tag.
+(27) § 25a samt Überschrift in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, tritt mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40205841","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 33. (1) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung betraut.
 (2) Verordnungen auf Grund dieses Bundesgesetzes sind von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zu erlassen. Sofern die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die auf Bundesvertragslehrpersonen anwendbar sind, das Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport herzustellen hat, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß § 26 auf Landesvertragslehrpersonen anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
+
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40213457","since":"2019-03-26"} -->
+
+**Artikel 16**
+**Austrittszeitpunkt**
+**(Anm.: aus BGBl. I Nr. 25/2019, zu § 32, BGBl. Nr. 172/1966)**
+Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV, so hat der Bundeskanzler den Zeitpunkt des Wirksamwerdens des Austritts im Bundesgesetzblatt kundzumachen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40197222","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
