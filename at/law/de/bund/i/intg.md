@@ -326,7 +326,7 @@ betraut.
 § 26. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40203318","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 27","id":"NOR40213491","since":"2019-03-26","amended_by":"BGBl. I Nr. 25/2019"} -->
 
 **Inkrafttreten**
 § 27. (1) Die §§ 1 bis 6 und 17 bis 28 dieses Bundesgesetzes treten mit Ablauf des Tages seiner Kundmachung in Kraft. Die §§ 7 bis 16 dieses Bundesgesetzes, mit Ausnahme von § 13 Abs. 2 treten mit 1. Oktober 2017 in Kraft. § 13 Abs. 2 tritt mit 1. Jänner 2018 in Kraft.
@@ -334,9 +334,18 @@ betraut.
 (3) Soweit die grundsatzgesetzliche Bestimmung in § 6 Abs. 2 in geltenden Landesgesetzen nicht umgesetzt ist, sind die Ausführungsgesetze der Bundesländer binnen sechs Monaten ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag zu erlassen.
 (4) § 9 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2017 tritt mit 1. Oktober 2017 in Kraft.
 (5) § 15 Abs. 1 sowie § 24 samt Überschrift und Eintrag im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 treten mit 25. Mai 2018 in Kraft.
+(6) § 28 in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, tritt mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40193535","since":"2017-06-09"} -->
 
 **Übergangsbestimmungen**
 § 28. Auf Personen, denen der Status des Asylberechtigten gemäß § 3 AsylG 2005 oder subsidiär Schutzberechtigten gemäß § 8 AsylG 2005 vor dem 1. Jänner 2015 zuerkannt wurde, sind die §§ 4, 5 und 6 dieses Bundesgesetzes nicht anzuwenden.
+
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40213490","since":"2019-03-26"} -->
+
+**Artikel 16**
+**Austrittszeitpunkt**
+**(Anm.: aus BGBl. I Nr. 25/2019, zu § 27, BGBl. I Nr. 68/2017)**
+Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV, so hat der Bundeskanzler den Zeitpunkt des Wirksamwerdens des Austritts im Bundesgesetzblatt kundzumachen.
