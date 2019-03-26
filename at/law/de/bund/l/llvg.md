@@ -436,7 +436,7 @@ sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienst
 § 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40211738","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40213466","since":"2019-03-26","amended_by":"BGBl. I Nr. 25/2019"} -->
 
 § 31. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -486,12 +486,21 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 1. § 19 Abs. 1, § 20 Abs. 5, Abs. 6 und Abs. 7 Z 1 bis 3, § 21 Abs. 2, § 22 Abs. 2 Z 1 und 2, § 23 Abs. 2 Z 1 und 2, § 24 Abs. 4 sowie § 25 Abs. 1 und 2 mit 1. Jänner 2019,
 - 2. § 20 Abs. 4 Z 1 bis 3 mit 1. September 2019,
 - 3. § 12 Abs. 6 Z 4 und 5 mit dem der Kundmachung folgenden Tag.
+(21) § 26a samt Überschrift in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, tritt mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40205853","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 32. (1) Mit der Wahrnehmung der dem Bund gemäß Art. 15 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist die Bundesministerin oder der Bundesminister für Nachhaltigkeit und Tourismus betraut.
 (2) Verordnungen auf Grund dieses Bundesgesetzes sind von der Bundesministerin oder dem Bundesminister für Nachhaltigkeit und Tourismus zu erlassen. Sofern die Bundesministerin oder der Bundesminister für Nachhaltigkeit und Tourismus für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die auf Bundesvertragslehrpersonen anwendbar sind, das Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport herzustellen hat, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß § 27 auf Landesvertragslehrpersonen anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
+
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40213465","since":"2019-03-26"} -->
+
+**Artikel 16**
+**Austrittszeitpunkt**
+**(Anm.: aus BGBl. I Nr. 25/2019, zu § 31, BGBl. Nr. 244/1969)**
+Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV, so hat der Bundeskanzler den Zeitpunkt des Wirksamwerdens des Austritts im Bundesgesetzblatt kundzumachen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40197232","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
