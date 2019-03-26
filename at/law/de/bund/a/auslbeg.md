@@ -715,7 +715,7 @@ beschäftigt.
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40210442","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 34","id":"NOR40213469","since":"2019-03-26","amended_by":"BGBl. I Nr. 25/2019"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -765,6 +765,8 @@ beschäftigt.
 (45) § 1 Abs. 2 lit. h, § 2 Abs. 14 bis 17, § 3 Abs. 5 sowie § 4 Abs. 3 Z 6 und Abs. 7 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit 1. September 2018 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. August 2018 ereignen.
 (46) § 12b Z 1, § 13 Abs. 1,3 und 4, § 20d Abs. 5, § 27a Abs. 3 Z 1 und die Anlagen A, B, C und D in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2018 treten mit 1. Jänner 2019 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2018 ereignen.
 (46) § 27 Abs. 1 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 tritt mit 1. Jänner 2020 in Kraft.
+(Anm.: Abs. 47 wurde nicht vergeben)
+(48) § 32b samt Überschrift in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, tritt mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 ________________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
@@ -792,6 +794,14 @@ ________________________________
 § 15 Abs. 4 gilt sinngemäß.
 (2) Nach Vollendung des 19. Lebensjahres des Ausländers ist Abs. 1 weiterhin anzuwenden, wenn der Ausländer bereits vorher die Voraussetzungen des Abs. 1 erfüllt hat und sich mit Ausnahme von jeweils höchstens drei Monaten im Kalenderjahr ununterbrochen rechtmäßig im Bundesgebiet aufhält. § 15 Abs. 5 gilt sinngemäß.
 (3) Anträge auf Ausstellung eines Befreiungsscheines, die in der Zeit zwischen der Verlautbarung im Bundesgesetzblatt und dem Inkrafttreten dieses Bundesgesetzes gestellt werden, gelten als im Zeitpunkt des Inkrafttretens eingebracht, es sei denn, es besteht nach der bis dahin geltenden Rechtslage ein Anspruch auf Ausstellung eines Befreiungsscheines.
+
+## Art. 16
+<!-- {"label":"Art. 16","id":"NOR40213468","since":"2019-03-26"} -->
+
+**Artikel 16**
+**Austrittszeitpunkt**
+**(Anm.: aus BGBl. I Nr. 25/2019, zu § 34, BGBl. Nr. 218/1975)**
+Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV, so hat der Bundeskanzler den Zeitpunkt des Wirksamwerdens des Austritts im Bundesgesetzblatt kundzumachen.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40112883","since":"2009-12-31"} -->
