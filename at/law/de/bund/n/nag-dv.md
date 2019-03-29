@@ -423,7 +423,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (6) Bestätigungen über die rechtzeitige Stellung eines Verlängerungsantrages gemäß § 10 können im Zeitraum vom 1. September 2018 bis zum Ablauf des 31. Dezember 2019 auch nach dem Muster der Anlage G in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 229/2018, ausgestellt werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40207204","since":"2018-08-31","amended_by":"BGBl. II Nr. 229/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40213754","since":"2019-03-29","amended_by":"BGBl. II Nr. 81/2019"} -->
 
 **Inkrafttreten**
 § 13. (1) Diese Verordnung tritt am 1. Jänner 2006 in Kraft.
@@ -436,6 +436,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (8) Die §§ 2 Abs. 1 Z 7 und 8 und Abs. 2 Z 10 sowie Abs. 5, §§ 7 Abs. 1 Z 7 und Abs. 4, 8 Z 4 und 9, die Überschrift des § 9, §§ 9 Abs. 1 bis 3 und 6, die Überschrift des 6. Abschnittes, § 12 samt Überschrift und die Überschrift des § 13 sowie die Anlagen A, G und K in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 481/2013, treten mit 1. Jänner 2014 in Kraft. Der § 2 Abs. 1 Z 9 und Abs. 2 Z 11 sowie § 8 Z 10 tritt mit Ablauf des 31. Dezember 2013 außer Kraft. Die Anlage K tritt mit Ablauf des 31. Dezember 2014 außer Kraft.
 (9) Die Promulgationsklausel, die §§ 2 Abs. 1 Z 9 bis 11, Abs. 2 und Abs. 4, 2a Abs. 2, 7 Abs. 2 und 3, 8, 9, 9a, 9b Abs. 2 und 3 sowie die Anlagen B, C und I in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 231/2017, treten mit 1. Oktober 2017 in Kraft. § 2 Abs. 5, Abschnitt 4c. und die Anlage J treten mit Ablauf des 30. September 2017 außer Kraft.
 (10) Die Promulgationsklausel, die §§ 2 Abs. 2, 5 und 6, 8 Z 5 bis 11, 9 Abs. 7, 9a Z 6, 12 Abs. 6 sowie die Anlage G in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 229/2018, treten mit 1. September 2018 in Kraft.
+(11) Die Promulgationsklausel, der 3b. Abschnitt sowie die Anlage L in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 81/2019, treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40115162","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
