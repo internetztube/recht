@@ -128,7 +128,7 @@ Das Anforderungsniveau der Prüfungsfächer ergibt sich aus den Lehrinhalten der
 (3) Der Titel, die Promulgationsklausel und die Anlage 1, jeweils in der Fassung der Verordnung BGBl. II Nr. 73/2019, treten mit 1. April 2019 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40189645","since":"2017-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40213591","since":"2019-04-01","amended_by":"BGBl. II Nr. 73/2019"} -->
 
 **Anlage 1**
 | Waffengattung oder Fachrichtung | Richtstundenanzahl | Richtstundenanzahl | Ausbildungsstätte |
@@ -155,7 +155,7 @@ Das Anforderungsniveau der Prüfungsfächer ergibt sich aus den Lehrinhalten der
 | Sanitätsdienst | 576 | 573 | Sanitätsschule |
 | Jagdkommandotruppe | Anrechnung nach § 6 Abs. 2 Z 3 | Jagdkommando |
 | Militärpilot | Anrechnung nach § 6 Abs. 2 Z 4 | Flieger- und Flieger-abwehrtruppenschule |
-| Ordnungstruppe | 750 | 276 | Kommando Militärstreife Militärpolizei |
+| Ordnungstruppe | 750 | 276 | Kommando Militärpolizei |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40189646","since":"2017-01-01"} -->
