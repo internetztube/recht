@@ -28,6 +28,7 @@ language_status: "official"
 - 1. Zigaretten;
 - 2. Zigarren und Zigarillos;
 - 3. Rauchtabak (Feinschnitt für selbstgedrehte Zigaretten und anderer Rauchtabak);
+- 4. Tabak zum Erhitzen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40211335","since":"2019-04-01","amended_by":"BGBl. I Nr. 6/2019"} -->
@@ -76,15 +77,18 @@ language_status: "official"
   - a) wenn die Tabaksteuerschuld nach dem 31. März 2017 und vor dem 1. April 2018 entsteht, 56% des Kleinverkaufspreises, mindestens aber 100 Euro je Kilogramm;
   - b) wenn die Tabaksteuerschuld nach dem 31. März 2018 entsteht, 56% des Kleinverkaufspreises, mindestens aber 110 Euro je Kilogramm;
 - 4. für anderen Rauchtabak 34% des Kleinverkaufspreises;
+- 5. für Tabak zum Erhitzen: 110 Euro je Kilogramm Tabak.
 (2) Für Zigaretten wird der stückbezogene Steueranteil für zwei Zigaretten erhoben, wenn der Tabakstrang, Filter und Mundstück nicht inbegriffen, eine Länge von mehr als 8 cm, jedoch höchstens 11 cm hat. Wenn der Tabakstrang, Filter und Mundstück nicht inbegriffen, eine Länge von mehr als 11 cm hat, wird darüber hinaus der stückbezogene Steueranteil je weitere begonnene 3 cm Länge erhoben.
 (3) Liegt die Tabaksteuerbelastung je 1 000 Stück Zigaretten einer Preisklasse unter 98% der gesamten Tabaksteuerbelastung der Zigaretten des gewichteten Durchschnittspreises (Abs. 4) oder unter 123 Euro je 1 000 Stück Zigaretten, so beträgt die Tabaksteuer für diese Preisklasse 98% der gesamten Tabaksteuerbelastung der Zigaretten des gewichteten Durchschnittspreises, mindestens jedoch 123 Euro je 1 000 Stück. Abs. 6 letzter Satz ist anzuwenden.
 (4) Der gewichtete durchschnittliche Kleinverkaufspreis von Zigaretten wird aus dem Gesamtwert aller in den steuerrechtlich freien Verkehr überführten Zigaretten auf der Grundlage der Kleinverkaufspreise einschließlich sämtlicher Steuern, geteilt durch die Gesamtmenge der in den steuerrechtlich freien Verkehr überführten Zigaretten, berechnet.
 (5) Der gewichtete durchschnittliche Kleinverkaufspreis von Feinschnitt wird aus dem Gesamtwert des in den steuerrechtlich freien Verkehr überführten Feinschnitttabaks auf der Grundlage der Kleinverkaufspreise einschließlich sämtlicher Steuern, geteilt durch die Gesamtmenge des in den steuerrechtlich freien Verkehr überführten Feinschnitttabaks, berechnet.
-(6) Der Bundesminister für Finanzen hat bis zum 1. März jedes Jahres
-- a) den anhand der Daten zu allen im vorangegangenen Kalenderjahr in den steuerrechtlich freien Verkehr überführten Zigaretten ermittelten gewichteten Durchschnittspreis nach Abs. 4,
-- b) den anhand der Daten zu allen im vorangegangenen Kalenderjahr in den steuerrechtlich freien Verkehr überführten Mengen an Feinschnitttabak für selbst gedrehte Zigaretten ermittelten gewichteten Durchschnittspreis nach Abs. 5,
+(6) Der gewichtete durchschnittliche Kleinverkaufspreis von Tabak zum Erhitzen wird aus dem Gesamtwert des in den steuerrechtlich freien Verkehr überführten Tabaks zum Erhitzen auf der Grundlage der Kleinverkaufspreise einschließlich sämtlicher Steuern, geteilt durch die Gesamtmenge des in den steuerrechtlich freien Verkehr überführten Tabaks zum Erhitzen in Kilogramm, berechnet.
+(7) Der Bundesminister für Finanzen hat bis zum 1. März jedes Jahres
+  - a) den anhand der Daten zu allen im vorangegangenen Kalenderjahr in den steuerrechtlich freien Verkehr überführten Zigaretten ermittelten gewichteten Durchschnittspreis nach Abs. 4,
+  - b) den anhand der Daten zu allen im vorangegangenen Kalenderjahr in den steuerrechtlich freien Verkehr überführten Mengen an Feinschnitttabak für selbst gedrehte Zigaretten ermittelten gewichteten Durchschnittspreis nach Abs. 5,
+  - c) den anhand der Daten zu allen im vorangegangenen Kalenderjahr in den steuerrechtlich freien Verkehr überführten Mengen an Tabak zum Erhitzen ermittelten gewichteten Durchschnittspreis nach Abs. 6,
 jeweils aufgerundet auf vier Nachkommastellen, im Amtsblatt zur Wiener Zeitung kundzumachen, sofern er sich gegenüber dem zuletzt kundgemachten geändert hat. Die neu ermittelten gewichteten Durchschnittspreise gelten jeweils ab dem 1. April des laufenden Kalenderjahres und sind den Berechnungen der Tabaksteuer für Zigaretten bzw. Feinschnitt zugrunde zu legen, für die bzw. den die Tabaksteuerschuld vor dem 1. April des Jahres entsteht, für das ein neu ermittelter gewichteter Durchschnittspreis kundgemacht wird.
-(7) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung das bei der Ermittlung und Kundmachung der gewichteten Durchschnittspreise nach Abs. 4 bis 6 einzuhaltende Verfahren näher zu regeln.
+(8) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung das bei der Ermittlung und Kundmachung der gewichteten Durchschnittspreise nach Abs. 4 bis 7 einzuhaltende Verfahren näher zu regeln.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40211337","since":"2019-04-01","amended_by":"BGBl. I Nr. 6/2019"} -->
