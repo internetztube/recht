@@ -95,10 +95,10 @@ Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändl
 (8) Der Kaufpreis ist spätestens anlässlich der nächstfolgenden Lieferung (Zustellung) zu entrichten, jedoch nicht später als zehn Tage nach der Lieferung (Zustellung).
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40166812","since":"2015-04-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 9","id":"NOR40211328","since":"2019-04-01","amended_by":"BGBl. I Nr. 5/2019"} -->
 
 **Kleinverkaufspreise**
-§ 9. (1) Die Preise, zu denen Tabakerzeugnisse von Tabaktrafikanten im Monopolgebiet verkauft werden dürfen, sind vom Großhändler, der diese Tabakerzeugnisse im Monopolgebiet in den Verkehr bringen will, zu bestimmen. Die Preise sind als Einzelhandelspreise in Euro für Zigarren und Zigarillos je Stück mit höchstens zwei Nachkommastellen und für Rauchtabak je Packung, wie sie üblicherweise an Verbraucher abgegeben wird, mit höchstens zwei Nachkommastellen zu bestimmen. Der Großhändler hat diese Preise dem Bundesministerium für Finanzen schriftlich bekanntzugeben. Sie sind von der Monopolverwaltung GmbH auf eigene Kosten im Amtsblatt zur Wiener Zeitung zu dem vom Großhändler mitgeteilten Termin zu veröffentlichen. Das Datum, ab welchem ein neuer Kleinverkaufspreis gelten soll, muss mindestens fünf Werktage nach der Veröffentlichung des Kleinverkaufspreises liegen. Vor Veröffentlichung des jeweiligen Preises ist ein Verkauf von Tabakerzeugnissen durch Großhändler an Tabaktrafikanten verboten.
+§ 9. (1) Die Preise, zu denen Tabakerzeugnisse von Tabaktrafikanten im Monopolgebiet verkauft werden dürfen, sind vom Großhändler, der diese Tabakerzeugnisse im Monopolgebiet in den Verkehr bringen will, zu bestimmen. Die Preise sind als Einzelhandelspreise in Euro für Zigarren und Zigarillos je Stück mit höchstens zwei Nachkommastellen und für Rauchtabak und Tabak zum Erhitzen je Packung, wie sie üblicherweise an Verbraucher abgegeben wird, mit höchstens zwei Nachkommastellen zu bestimmen. Der Großhändler hat diese Preise dem Bundesministerium für Finanzen schriftlich bekanntzugeben. Sie sind von der Monopolverwaltung GmbH auf eigene Kosten im Amtsblatt zur Wiener Zeitung zu dem vom Großhändler mitgeteilten Termin zu veröffentlichen. Das Datum, ab welchem ein neuer Kleinverkaufspreis gelten soll, muss mindestens fünf Werktage nach der Veröffentlichung des Kleinverkaufspreises liegen. Vor Veröffentlichung des jeweiligen Preises ist ein Verkauf von Tabakerzeugnissen durch Großhändler an Tabaktrafikanten verboten.
 (2) Bei Preisänderungen gilt Abs. 1 sinngemäß. Ein Verkauf von Tabakerzeugnissen durch den Tabaktrafikanten zu den neuen Preisen ist vor dem veröffentlichten Termin, ab welchem der neue Preis jeweils gelten soll, verboten.
 
 ## § 10
@@ -116,10 +116,10 @@ Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändl
 (3) Die festgelegten Geschäfts- und Lieferbedingungen sowie jede Änderung sind unverzüglich dem Bundesministerium für Finanzen und dem Bundesgremium der Tabaktrafikanten vorzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40166813","since":"2015-04-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 11","id":"NOR40211329","since":"2019-04-01","amended_by":"BGBl. I Nr. 5/2019"} -->
 
 **Meldepflichten**
-§ 11. (1) Jeder Großhändler hat dem Bundesministerium für Finanzen die monatlichen Umsätze an Tabakerzeugnissen mit Tabaktrafikanten (Menge und Wert zu Kleinverkaufspreisen), gegliedert nach Gattungen, bei Zigaretten und Feinschnitttabaken auch nach Preisklassen in Stück bzw. Gramm, und nach der Art der belieferten Tabaktrafiken zu melden.
+§ 11. (1) Jeder Großhändler hat dem Bundesministerium für Finanzen die monatlichen Umsätze an Tabakerzeugnissen mit Tabaktrafikanten (Menge und Wert zu Kleinverkaufspreisen), gegliedert nach Gattungen, bei Zigaretten auch nach Preisklassen in Stück, bei Feinschnitttabaken und Tabak zum Erhitzen auch nach Preisklassen in Gramm Tabak, und nach der Art der belieferten Tabaktrafiken zu melden.
 (2) Die Meldungen nach Abs. 1 sind jeweils bis längstens zum Ende des darauffolgenden Kalendermonats zu erstatten.
 (3) Jeder Großhändler hat der Monopolverwaltung GmbH über die verkauften Tabakerzeugnisse eines Kalendermonats die wertmäßigen Monatsumsätze (Wert zu Kleinverkaufspreisen) und die mengenmäßigen Monatsabsätze in Stück und in Gramm, gegliedert nach Sorten, je belieferten Tabaktrafikanten bis zum 15. des darauffolgenden Monats zu melden und auf Anfrage alle Umsätze an Tabakerzeugnissen, die mit bestimmten Tabaktrafikanten innerhalb bestimmter Perioden getätigt worden sind.
 (4) Jeder Großhändler hat der Monopolverwaltung GmbH die Beträge der Nettohandelsspannen für Tabakerzeugnisse eines Kalenderjahres, gegliedert nach den belieferten Tabaktrafikanten, bis zum 15. Jänner des darauffolgenden Jahres zu melden und auf Anfrage die Beträge aller Nettohandelsspannen für Tabakerzeugnisse aus Umsätzen, die mit bestimmten Tabaktrafikanten innerhalb bestimmter Perioden getätigt worden sind.
@@ -488,7 +488,7 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (5) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten Abweichungen von den Absätzen 1 bis 4 zulassen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40194200","since":"2017-08-01","amended_by":"BGBl. I Nr. 90/2017"} -->
+<!-- {"label":"§ 38","id":"NOR40211332","since":"2019-04-01","amended_by":"BGBl. I Nr. 5/2019"} -->
 
 **Handelsspanne**
 § 38. (1) Den Tabaktrafikanten steht eine Handelsspanne zu, deren Höhe sich nach Abs. 2 bis 5 bestimmt.
@@ -498,6 +498,7 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 - 2. Zigarren 45%,
 - 3. Feinschnitt 55%,
 - 4. Pfeifentabak 50%,
+- 4a. Tabak zum Erhitzen 30 %,
 - 5. andere Tabakerzeugnisse 37%
 des Nettopreises.
 (4) Die Handelsspanne für Inhaber von Tabakverkaufsstellen beträgt für
@@ -505,10 +506,11 @@ des Nettopreises.
 - 2. Zigarren 27%,
 - 3. Feinschnitt 33%,
 - 4. Pfeifentabak 30%,
+- 4a. Tabak zum Erhitzen 16 %,
 - 5. andere Tabakerzeugnisse 22%
 des Nettopreises.
-(5) Die Handelsspanne bei Zigaretten darf nicht niedriger sein als 95% jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 4 des Tabaksteuergesetzes 1995 ergibt. Die Handelsspanne bei Feinschnitt darf nicht niedriger sein als 95% jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 5 des Tabaksteuergesetzes 1995 ergibt.
-(6) Folgt aus der erstmaligen Ermittlung oder einer Änderung des gewichteten Durchschnittspreises nach § 4 Abs. 6 des Tabaksteuergesetzes 1995 eine Änderung der Mindesthandelsspanne, so gilt die neue Mindesthandelsspanne jeweils ab dem 1. April des laufenden Kalenderjahres.
+(5) Die Handelsspanne bei Zigaretten darf nicht niedriger sein als 95% jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 4 des Tabaksteuergesetzes 1995 ergibt. Die Handelsspanne bei Feinschnitt darf nicht niedriger sein als 95% jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 5 des Tabaksteuergesetzes 1995 ergibt. Die Handelsspanne bei Tabak zum Erhitzen darf nicht niedriger sein als 95 % jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 6 des Tabaksteuergesetzes 1995 ergibt.
+(6) Folgt aus der erstmaligen Ermittlung oder einer Änderung des gewichteten Durchschnittspreises nach § 4 Abs. 7 des Tabaksteuergesetzes 1995 eine Änderung der Mindesthandelsspanne, so gilt die neue Mindesthandelsspanne jeweils ab dem 1. April des laufenden Kalenderjahres.
 (7) Abweichend von Abs. 5 darf für Zigaretten die Handelsspanne je Stück ab dem 1. August 2017 nicht niedriger sein als 0,026 € für Inhaber von Tabakfachgeschäften und 0,014 € für Inhaber von Tabakverkaufsstellen. Für Feinschnitt darf die Handelsspanne je Gramm ab dem 1. August 2017 nicht niedriger sein als 0,01998 € für Inhaber von Tabakfachgeschäften und 0,012 € für Inhaber von Tabakverkaufsstellen.
 
 ## § 38a
