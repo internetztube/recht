@@ -692,137 +692,20 @@ und die Bestimmung des § 4 bezüglich der Bildung mehrerer Personalvertretungen
 - 9. die Kosten gemäß § 29 Abs. 1 und 2 das Land zu tragen hat.
 
 ## § 42a
-<!-- {"label":"§ 42a","id":"NOR40066890","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 42a","id":"NOR40216057","since":"2019-04-01","amended_by":"BGBl. I Nr. 58/2019"} -->
 
-**Abschnitt Va**
-**Übergangsbestimmungen zur Novelle BGBl. I Nr. 80/2005**
-**Weiterführung der Geschäfte**
-§ 42a. (1) Bis zur Neuwahl der beim Bundesministerium für Inneres in der Fassung dieses Bundesgesetzes eingerichteten Personalvertretungsorgane
-- 1. bleiben die gemäß § 13 Abs. 1 Z 1 lit. a bis c in der bis zum 30. Juni 2005 geltenden Fassung beim Bundesministerium für Inneres eingerichteten Zentralausschüsse für die Bediensteten der Bundesgendarmerie, der Sicherheitswache und des Kriminaldienstes in ihrem bisherigen Wirkungsbereich aufrecht,
-- 2. gilt der gemäß § 13 Abs. 1 Z 1 lit. d in der bis zum 30. Juni 2005 geltenden Fassung beim Bundesministerium für Inneres eingerichtete Zentralausschuss für die Bediensteten der Sicherheitsverwaltung als Zentralausschuss für die Bediensteten der Sicherheitsverwaltung,
-- 3. bleiben die gemäß § 11 Abs. 1 Z 2 und 3 lit. a und b in der bis zum 30. Juni 2005 geltenden Fassung bei den Landesgendarmeriekommanden und bei der Bundespolizeidirektion Wien eingerichteten Fachausschüsse in ihrem Wirkungsbereich beim jeweiligen Landespolizeikommando bzw. der Bundespolizeidirektion Wien aufrecht,
-- 4. gelten die gemäß § 11 Abs. 1 Z 1 und 3 lit. c in der bis zum 30. Juni 2005 geltenden Fassung eingerichteten Fachausschüsse für die Bediensteten des Bundesasylamtes und für die Bediensteten der Sicherheitsverwaltung bei der Bundespolizeidirektion Wien als Fachausschüsse für die Bediensteten des Bundesasylamtes und für die Bediensteten des Verwaltungsdienstes bei der Bundespolizeidirektion Wien gemäß § 11 Abs. 1 Z 2 lit. a und Z 3 in der ab 1. Juli 2005 geltenden Fassung.
-(2) Die im Bereich des Bundesministeriums für Inneres am 30. Juni 2005 eingerichteten Dienststellenausschüsse bleiben bis zu ihrer Neuwahl mit der Maßgabe aufrecht, dass
-- 1. die bei den Landesgendarmeriekommanden eingerichteten Dienststellenausschüsse ab 1. Juli 2005 die Funktion der Dienstellenausschüsse bei den Landespolizeikommanden wahrnehmen,
-- 2. die bei den Bezirksgendarmeriekommanden eingerichteten Dienststellenausschüsse ab 1. Juli 2005 die Funktion der Dienstellenausschüsse bei den Bezirkspolizeikommanden wahrnehmen,
-- 3. die bei den Bundespolizeidirektionen eingerichteten Dienststellenausschüsse für den Kriminaldienst und die Sicherheitswache ab 1. Juli 2005 die Funktion für den jeweiligen Wirkungsbereich beim Stadtpolizeikommando wahrnehmen,
-- 4. sich der Wirkungsbereich der beim Bundesministerium für Inneres eingerichteten Dienststellenausschüsse für die Bediensteten der Bundesgendarmerie, des Kriminaldienstes und der Sicherheitswache auch nach dem 30. Juni 2005 auf den jeweiligen Wirkungsbereich erstreckt und
-- 5. die eingerichteten Dienststellenausschüsse für die Bediensteten der Sicherheitsverwaltung auch nach dem 30. Juni 2005 aufrecht bleiben.
-(3) Für die Dienststellenausschüsse nach Abs. 2 Z 1 bis 4 bestimmt sich die Zuständigkeit der Zentralausschüsse nach Abs. 1 Z 1, für die Dienststellenausschüsse für die Bediensteten der Sicherheitsverwaltung nach Abs. 2 Z 5 bestimmt sich die Zuständigkeit des Zentralausschusses nach Abs. 1 Z 2.
-
-## § 42b
-<!-- {"label":"§ 42b","id":"NOR40066893","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
-
-**Durchführung von Neuwahlen**
-§ 42b. (1) Für alle beim Bundesministerium für Inneres bereits eingerichteten oder ab 1. Juli 2005 einzurichtenden Personalvertretungsorgane sind für den Rest der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane Neuwahlen durchzuführen. § 20 ist anzuwenden.
-(2) Die Personalvertretungen bei Polizeiinspektionen auf Bezirks- und Stadtebene gelten für die Durchführung der Neuwahl nach Abs. 1 mit der Personalvertretung bei dem betreffenden Bezirks- oder Stadtpolizeikommando als zusammengefasst im Sinne des § 4 Abs. 1. Darüber hinausgehende Verordnungen gemäß § 4 Abs. 3 sind längstens bis 31. August 2005 zu erlassen. Die Erlassung der Verordnungen sowie die Vorbereitung und die Durchführung der Wahlen für den Zentralausschuss für die Bediensteten des öffentlichen Sicherheitswesens erfolgt von den Zentralausschüssen gemäß § 42a Abs. 1 Z 1 im Einvernehmen.
-(3) Die §§ 24 und 24a sind mit der Maßgabe anzuwenden, dass sämtliche Wahlausschüsse vom jeweils zuständigen Zentralausschuss gemäß § 42a Abs. 1 Z 1 und 2 in sinngemäßer Anwendung der §§ 16ff zu bestellen sind. Bei der Zusammensetzung der Wahlausschüsse ist auf das Verhältnis der Mandatsstärken der in den jeweiligen bisherigen Personalvertretungsorganen vertretenen Wählergruppen Bedacht zu nehmen. § 34 Abs. 2 zweiter Satz gilt sinngemäß.
-
-## § 42d
-<!-- {"label":"§ 42d","id":"NOR40139309","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
-
-**Übergangsbestimmungen zur Novelle BGBl. I Nr. 50/2012**
-**Weiterführung der Geschäfte**
-§ 42d. (1) Für den Rest der gesetzlichen Tätigkeitsperiode der im Bereich des Bundesministeriums für Inneres eingerichteten Personalvertretungsorgane
-- 1. bleibt der gemäß § 13 Abs. 1 Z 1 lit. a in der am 31. August 2012 geltenden Fassung dieses Bundesgesetzes beim Bundesministerium für Inneres eingerichtete Zentralausschuss für die Bediensteten des öffentlichen Sicherheitswesens in seinem bisherigen Wirkungsbereich aufrecht,
-- 2. bleibt der gemäß § 13 Abs. 1 Z 1 lit. b in der am 31. August 2012 geltenden Fassung dieses Bundesgesetzes beim Bundesministerium für Inneres eingerichtete Zentralausschuss für die Bediensteten der Sicherheitsverwaltung in seinem bisherigen Wirkungsbereich aufrecht,
-- 3. bleiben die gemäß § 11 Abs. 1 Z 1 in der am 31. August 2012 geltenden Fassung dieses Bundesgesetzes bei den Landespolizeikommanden eingerichteten Fachausschüsse als Fachausschüsse für die Bediensteten des öffentlichen Sicherheitswesens bei den jeweiligen Landespolizeidirektionen in ihrem jeweils bisherigen Wirkungsbereich aufrecht,
-- 4. bleibt der gemäß § 11 Abs. 1 Z 2 in der am 31. August 2012 geltenden Fassung dieses Bundesgesetzes bei der Bundespolizeidirektion Wien eingerichtete Fachausschuss als Fachausschuss für die Bediensteten der Sicherheitsverwaltung bei der Landespolizeidirektion Wien in seinem bisherigen Wirkungsbereich aufrecht.
-(2) Die im Bereich der Landespolizeikommanden, der Sicherheitsdirektionen und Bundespolizeidirektionen am 31. August 2012 eingerichteten Dienststellenausschüsse nehmen für den Rest der gesetzlichen Tätigkeitsperiode der Personalvertretungsorgane die Aufgaben, die den Dienststellenausschüssen bei den Landespolizeidirektionen zukommen, für den Bereich der Landespolizeidirektionen weiter mit der Maßgabe wahr, dass
-- 1. die bei den Landespolizeikommanden eingerichteten Dienststellenausschüsse die Funktion für den jeweiligen Wirkungsbereich der Landespolizeidirektionen wahrnehmen, wobei zuständige Dienststellenleiterin oder zuständiger Dienststellenleiter die jeweilige Landespolizeidirektorin oder der jeweilige Landespolizeidirektor ist,
-- 2. die bei den Sicherheitsdirektionen eingerichteten Dienststellenausschüsse die Funktion für den jeweiligen Wirkungsbereich der Landespolizeidirektionen wahrnehmen, wobei zuständige Dienststellenleiterin oder zuständiger Dienststellenleiter die jeweilige Landespolizeidirektorin oder der jeweilige Landespolizeidirektor ist,
-- 3. die bei den Bundespolizeidirektionen eingerichteten Dienststellenausschüsse die Funktion für den jeweiligen Wirkungsbereich der Landespolizeidirektion wahrnehmen, wobei zuständige Dienststellenleiterin oder zuständiger Dienststellenleiter die jeweilige Landespolizeidirektorin oder der jeweilige Landespolizeidirektor ist,
-- 4. neu geschaffene Arbeitsplätze, die mit einer oder einem Bediensteten der Besoldungsgruppe Exekutivdienst oder Wachebeamten (dauernd) besetzt werden und nicht bereits mit einer oder einem nach Art. 89 Abs. 8 oder 9 des Bundesgesetzes BGBl. I Nr. 50/2012 der Landespolizeidirektion zugewiesenen Bediensteten besetzt werden, in den Zuständigkeitsbereich des Dienststellenausschusses fallen, der bisher für die Bediensteten der Personalabteilung beim jeweiligen Landespolizeikommando, in Wien für die Bediensteten der Abteilung für Personal und Stabsangelegenheiten zuständig war sowie
-- 5. neu geschaffene Arbeitsplätze, die mit einer oder einem Bediensteten, der nicht der Besoldungsgruppe Exekutivdienst oder Wachebeamten angehört, (dauernd) besetzt werden und nicht bereits mit einer oder einem nach Art. 89 Abs. 8 oder 9 des Bundesgesetzes BGBl. I Nr. 50/2012 der Landespolizeidirektion zugewiesenen Bediensteten besetzt werden, in den Zuständigkeitsbereich des Dienststellenausschusses fallen, der bisher
-  - a. außerhalb Wiens für die bei der jeweiligen Sicherheitsdirektion für die dem § 13 Abs. 1 Z 1 lit. b in der am 31. August 2012 geltenden Fassung dieses Bundesgesetzes unterliegenden Bediensteten zuständig war, und
-  - b. in Wien für die Bediensteten des Zentralen Personalbüros zuständig war.
-(3) Für die Dienststellenausschüsse nach Abs. 2 Z 1 sowie für die Dienststellenausschüsse für die Bediensteten des öffentlichen Sicherheitswesens nach Abs. 2 Z 2 bestimmt sich die Zuständigkeit der Zentralausschüsse nach Abs. 1 Z 1, für die Dienststellenausschüsse für die Bediensteten der Sicherheitsverwaltung nach Abs. 2 Z 2 und 3 bestimmt sich die Zuständigkeit des Zentralausschusses nach Abs. 1 Z 2.
-
-## § 42e
-<!-- {"label":"§ 42e","id":"NOR40146749","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
-
-**Übergangsbestimmungen zur Novelle BGBl. I Nr. 120/2012**
-**Weiterführung der Geschäfte anlässlich der Zusammenlegung politischer Bezirke**
-§ 42e. (1) Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die zum Zeitpunkt der Zusammenlegung der politischen Bezirke Judenburg und Knittelfeld, Bruck an der Mur und Mürzzuschlag, Feldbach und Bad Radkersburg sowie Fürstenfeld und Hartberg bei den betroffenen Bezirkspolizeikommanden eingerichteten Dienststellenausschüsse für die Bediensteten des öffentlichen Sicherheitswesens in ihrem bisherigen Wirkungsbereich aufrecht.
-(2) Die Dienststellenausschüsse nach Abs. 1 nehmen die Aufgaben in ihrem jeweiligen Wirkungsbereich für den Bereich des neuen Bezirkspolizeikommandos mit der Maßgabe weiter wahr, dass
-- 1. zuständige Dienststellenleiterin oder zuständiger Dienststellenleiter die jeweilige neue Bezirkspolizeikommandantin oder der jeweilige neue Bezirkspolizeikommandant ist,
-- 2. neu geschaffene Arbeitsplätze, die nicht mit einer oder einem Bediensteten aus dem Zuständigkeitsbereich der bisherigen Dienststellenausschüsse besetzt werden, als demjenigen Dienststellenteil angehörig gelten, für den der an diesem Dienstort bisher zuständige Dienststellenausschuss zuständig war.
-(3) Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die zum Zeitpunkt der Zusammenlegung der politischen Bezirke Judenburg und Knittelfeld, Bruck an der Mur und Mürzzuschlag, Feldbach und Bad Radkersburg sowie Fürstenfeld und Hartberg bei den betroffenen Bezirksverwaltungsbehörden eingerichteten Dienststellenausschüsse für die Landeslehrerinnen und Landeslehrer für allgemeinbildende Pflichtschulen in ihrem bisherigen Wirkungsbereich aufrecht.
-
-## § 42f
-<!-- {"label":"§ 42f","id":"NOR40146750","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
-
-**Weiterführung der Geschäfte anlässlich des Fremdenbehördenneustrukturierungsgesetzes**
-§ 42f. (1) Für den Rest der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane nehmen die im Bereich des Bundesasylamts am 31. Dezember 2013 eingerichteten Dienststellenausschüsse die Aufgaben weiter wahr, die den entsprechenden Dienststellenausschüssen beim Bundesamt für Fremdenwesen und Asyl zukommen.
-(2) Für den Rest der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane nimmt der im Bereich des Bundesasylamts am 31. Dezember 2013 eingerichtete Fachausschuss die Aufgaben weiter wahr, die dem Fachausschuss beim Bundesamt für Fremdenwesen und Asyl zukommen.
-
-## § 42g
-<!-- {"label":"§ 42g","id":"NOR40149960","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
-
-**Übergangsbestimmungen zur Novelle BGBl. I Nr. 82/2013**
-**Weiterführung der Geschäfte anlässlich der Einrichtung des Bundesverwaltungsgerichtes und des Bundesfinanzgerichtes**
-§ 42g. (1) Für den Rest der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane gilt ab 1. Jänner 2014, dass
-- 1.a) der beim Asylgerichtshof am 31. Dezember 2013 eingerichtete Dienststellenausschuss als beim Bundesverwaltungsgericht für die Beamtinnen und Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten,
-  - b) der beim Unabhängigen Finanzsenat am 31. Dezember 2013 eingerichtete Dienststellenausschuss als beim Bundesfinanzgericht für die Beamtinnen und Beamten des Allgemeinen Verwaltungsdienstes und der Vertragsbediensteten
-eingerichteter Dienststellenausschuss gilt und
-- 2. sich die Zuständigkeit des
-  - a) beim Bundeskanzleramt eingerichteten Zentralausschusses auch auf die Beamtinnen und Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten des Bundesverwaltungsgerichtes,
-  - b) beim Bundesministerium für Finanzen eingerichteten Zentralausschusses auch auf die Beamtinnen und Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten des Bundesfinanzgerichtes
-erstreckt.
-(2) Die Dienststellenausschüsse nach Abs. 1 Z 1 nehmen die Aufgaben in ihrem jeweiligen Wirkungsbereich mit der Maßgabe weiter wahr, dass zuständige Dienststellenleiterin oder zuständiger Dienststellenleiter
-- 1. im Falle des Abs. 1 Z 1 lit. a die Präsidentin oder der Präsident des Bundesverwaltungsgerichtes und
-- 2. im Falle des Abs. 1 Z 1 lit. b die Präsidentin oder der Präsident des Bundesfinanzgerichtes
-ist.
-
-## § 42i
-<!-- {"label":"§ 42i","id":"NOR40149962","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
-
-**Weiterführung der Geschäfte anlässlich der Einrichtung der Datenschutzbehörde**
-§ 42i. Für den Rest der gesetzlichen Tätigkeitsdauer erstreckt sich die Zuständigkeit des beim Bundeskanzleramt am 31. Dezember 2013 eingerichteten Dienststellenausschusses auch auf die Beamtinnen und Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Datenschutzbehörde.
-
-## § 42j
-<!-- {"label":"§ 42j","id":"NOR40160134","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
-
-**Weiterführung der Geschäfte anlässlich der Einrichtung der Sondereinheit Einsatzkommando Cobra/Direktion für Spezialeinheiten**
-§ 42j. Für den Rest der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane erstreckt sich der Wirkungsbereich der beim Bundeskriminalamt, beim Einsatzkommando Cobra und beim Bundesamt für Verfassungsschutz und Terrorismusbekämpfung am 31. Dezember 2013 eingerichteten Dienststellenausschüsse weiterhin auch auf die jeweils aus diesen Bereichen der Sondereinheit Einsatzkommando Cobra/Direktion für Spezialeinheiten auf Dauer zugewiesenen Bediensteten, mit der Maßgabe, dass zuständige Dienststellenleiterin oder zuständiger Dienststellenleiter die jeweilige Leiterin oder der jeweilige Leiter der Sondereinheit Einsatzkommando Cobra/Direktion für Spezialeinheiten ist.
-
-## § 42k
-<!-- {"label":"§ 42k","id":"NOR40160135","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
-
-**Anhängige Verfahren bei der Personalvertretungs-Aufsichtskommission**
-§ 42k. Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 210/2013 bei der Personalvertretungs-Aufsichtskommission anhängige Verfahren sind nach den Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 von der Aufsichtsbehörde fortzuführen. Erledigungen der Personalvertretungs-Aufsichtskommission gelten als entsprechende Erledigungen der Aufsichtsbehörde. Die Bestimmungen des Verwaltungsgerichtsbarkeits-Übergangsgesetzes, BGBl. I Nr. 33/2013, bleiben unberührt. Nach Beendigung des Verfahrens vor dem Verfassungsgerichtshof betreffend den Bescheid der Personalvertretungs-Aufsichtskommission ist das Verfahren von der Aufsichtsbehörde fortzusetzen.
-
-## § 42l
-<!-- {"label":"§ 42l","id":"NOR40160136","since":"2013-05-24","amended_by":"BGBl. I Nr. 210/2013"} -->
-
-**Organisatorische Maßnahmen anlässlich der Einrichtung der Personalvertretungsaufsichtsbehörde**
-§ 42l. Die Maßnahmen, die für eine unverzügliche Aufnahme der Tätigkeit der Aufsichtsbehörde erforderlich sind (wie insbesondere die für die Bestellung der Mitglieder der Aufsichtsbehörde notwendigen organisatorischen und personellen Maßnahmen), können bereits mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 82/2013 getroffen werden.
-
-## § 42m
-<!-- {"label":"§ 42m","id":"NOR40164093","since":"2014-08-02","amended_by":"BGBl. I Nr. 58/2014"} -->
-
-**Übergangsbestimmungen zur Novelle BGBl. I Nr. 58/2014**
-**Weiterführung der Geschäfte**
-§ 42m. Für den Rest der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane
-- 1. bleiben die gemäß § 11 Abs. 1 Z 8 in der bis zum 31. August 2014 geltenden Fassung beim Bundesministerium für Wirtschaft, Familie und Jugend eingerichteten Fachausschüsse in ihrem bisherigen Wirkungsbereich aufrecht,
-- 2. bleibt der gemäß § 13 Abs. 1 Z 3 lit. d in der bis zum 31. August 2014 geltenden Fassung bestehende Wirkungsbereich des beim Bundesministerium für Unterricht, Kunst und Kultur eingerichteten Zentralausschusses für Beamtinnen und Beamte an den Bundesmuseen und der Österreichischen Nationalbibliothek aufrecht,
-- 3. bleiben die gemäß § 13 Abs. 1 Z 4 in der bis zum 31. August 2014 geltenden Fassung beim Bundesministerium für Wissenschaft und Forschung eingerichteten Zentralausschüsse in ihrem bisherigen Wirkungsbereich aufrecht,
-- 4. nehmen die gemäß § 13 Abs. 1 Z 6 in der bis zum 31. August 2014 geltenden Fassung beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft eingerichteten Zentralausschüsse die ihnen zukommenden Aufgaben weiter wahr,
-- 5. bleibt der gemäß § 13 Abs. 1 Z 7 in der bis zum 31. August 2014 geltenden Fassung beim Bundesministerium für Wirtschaft, Familie und Jugend eingerichtete Zentralausschuss in seinem bisherigen Wirkungsbereich aufrecht.
-
-## § 42n
-<!-- {"label":"§ 42n","id":"NOR40185833","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
-
+**Abschnitt VI**
+**Übergangsbestimmungen**
 **Übergangsbestimmungen zur Novelle BGBl. I Nr. 64/2016**
 **Weiterführung der Geschäfte**
-§ 42n. Für den Rest der gesetzlichen Tätigkeitsdauer bleiben die zum Zeitpunkt der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2016 beim Bundesamt für Fremdenwesen und Asyl eingerichteten Dienststellenausschüsse und der für die Bediensteten des Bundesamts für Fremdenwesen und Asyl eingerichtete Fachausschuss in ihren bisherigen Wirkungsbereichen aufrecht.
+§ 42a. Für den Rest der gesetzlichen Tätigkeitsdauer bleiben die zum Zeitpunkt der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2016 beim Bundesamt für Fremdenwesen und Asyl eingerichteten Dienststellenausschüsse und der für die Bediensteten des Bundesamts für Fremdenwesen und Asyl eingerichtete Fachausschuss in ihren bisherigen Wirkungsbereichen aufrecht.
 
-## § 42o
-<!-- {"label":"§ 42o","id":"NOR40189298","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+## § 42b
+<!-- {"label":"§ 42b","id":"NOR40216058","since":"2019-04-01","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Übergangsbestimmung zur Novelle BGBl. I Nr. 119/2016**
 **Weiterführung der Geschäfte anlässlich der Auflösung des Bezirks Wien Umgebung**
-§ 42o. (1) Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleibt der zum Zeitpunkt der Auflösung des politischen Bezirks Wien Umgebung und der Übernahme von dessen Aufgabenbereich durch die Bezirke Tulln, Korneuburg, St. Pölten-Land und Bruck an der Leitha beim betroffenen Bezirkspolizeikommando Wien Umgebung eingerichtete Dienststellenausschuss für die Bediensteten des öffentlichen Sicherheitswesens in seinem bisherigen Wirkungsbereich aufrecht.
+§ 42b. (1) Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleibt der zum Zeitpunkt der Auflösung des politischen Bezirks Wien Umgebung und der Übernahme von dessen Aufgabenbereich durch die Bezirke Tulln, Korneuburg, St. Pölten-Land und Bruck an der Leitha beim betroffenen Bezirkspolizeikommando Wien Umgebung eingerichtete Dienststellenausschuss für die Bediensteten des öffentlichen Sicherheitswesens in seinem bisherigen Wirkungsbereich aufrecht.
 (2) Der Dienststellenausschuss nach Abs. 1 nimmt die Aufgaben in seinem Wirkungsbereich für den Bereich des jeweiligen neuen Bezirkspolizeikommandos mit der Maßgabe weiter wahr, dass
 - 1. zuständige Dienststellenleiterin oder zuständiger Dienststellenleiter die jeweilige Bezirkspolizeikommandantin oder der jeweilige Bezirkspolizeikommandant des übernehmenden Bezirks ist,
 - 2. neu geschaffene Arbeitsplätze, die nicht mit einer oder einem Bediensteten aus dem Zuständigkeitsbereich des Dienststellenausschusses des übernehmenden Bezirkspolizeikommandos oder des Dienststellenausschusses des ehemaligen Bezirkspolizeikommandos Wien Umgebung besetzt werden, als demjenigen Dienststellenteil zugehörig gelten, für den der am jeweiligen Dienstort bisher zuständige Dienststellenausschuss weiterhin zuständig ist.
@@ -831,57 +714,63 @@ ist.
 - 1. zuständige Dienststellenleiterin oder zuständiger Dienststellenleiter die jeweilige Bezirkshauptfrau oder der jeweilige Bezirkshauptmann des übernehmenden Bezirks ist,
 - 2. neu geschaffene Arbeitsplätze, die nicht mit einer oder einem Bediensteten aus dem Zuständigkeitsbereich des Dienststellenausschusses der übernehmenden Bezirksverwaltungsbehörde oder des Dienststellenausschusses der ehemaligen Bezirksverwaltungsbehörde Wien Umgebung besetzt werden, als demjenigen Dienststellenteil zugehörig gelten, für den der am jeweiligen Dienstort bisher zuständige Dienststellenausschuss weiterhin zuständig ist.
 
-## § 42p
-<!-- {"label":"§ 42p","id":"NOR40189299","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+## § 42c
+<!-- {"label":"§ 42c","id":"NOR40216059","since":"2019-04-01","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Weiterführung der Geschäfte anlässlich der Auflösung des Bezirkspolizeikommandos Eferding**
-§ 42p. Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleibt der zum Zeitpunkt der Auflösung des Bezirkspolizeikommandos Eferding und der Übernahme von dessen Aufgabenbereich durch das Bezirkspolizeikommando Grieskirchen beim betroffenen Bezirkspolizeikommando Eferding eingerichtete Dienststellenausschuss für die Bediensteten des öffentlichen Sicherheitswesens in seinem bisherigen Wirkungsbereich aufrecht.
+§ 42c. (1) Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleibt der zum Zeitpunkt der Auflösung des Bezirkspolizeikommandos Eferding und der Übernahme von dessen Aufgabenbereich durch das Bezirkspolizeikommando Grieskirchen beim betroffenen Bezirkspolizeikommando Eferding eingerichtete Dienststellenausschuss für die Bediensteten des öffentlichen Sicherheitswesens in seinem bisherigen Wirkungsbereich aufrecht.
 (2) Der Dienststellenausschuss nach Abs. 1 nimmt die Aufgaben in seinem Wirkungsbereich für den Bereich des Bezirkspolizeikommandos Grieskirchen mit der Maßgabe weiter wahr, dass
 - 1. zuständige Dienststellenleiterin oder zuständiger Dienststellenleiter die Bezirkspolizeikommandantin oder der Bezirkspolizeikommandant des Bezirkspolizeikommandos Grieskirchen ist,
 - 2. neu geschaffene Arbeitsplätze, die nicht mit einer oder einem Bediensteten aus dem Zuständigkeitsbereich des Dienststellenausschusses des Bezirkspolizeikommandos Grieskirchen oder des Dienststellenausschusses des ehemaligen Bezirkspolizeikommandos Eferding besetzt werden, als demjenigen Dienststellenteil zugehörig gelten, für den der am jeweiligen Dienstort bisher zuständige Dienststellenausschuss weiterhin zuständig ist.
 
-## § 42q
-<!-- {"label":"§ 42q","id":"NOR40189300","since":"2017-05-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+## § 42d
+<!-- {"label":"§ 42d","id":"NOR40216060","since":"2019-04-01","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Weiterführung der Geschäfte anlässlich der Änderung von Aufsichtsbezirken von Arbeitsinspektoraten**
-§ 42q. Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben folgende zum Zeitpunkt der Kundmachung des Bundesgesetzes BGBl. I Nr. 119/2016 beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz eingerichtete Personalvertretungsorgane in ihrem jeweiligen bisherigen Wirkungsbereich aufrecht:
+§ 42d. Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben folgende zum Zeitpunkt der Kundmachung des Bundesgesetzes BGBl. I Nr. 119/2016 beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz eingerichtete Personalvertretungsorgane in ihrem jeweiligen bisherigen Wirkungsbereich aufrecht:
 - 1. der beim Arbeitsinspektorat für den 1. Aufsichtsbezirk eingerichtete Dienststellenausschuss und die beim Arbeitsinspektorat für den 3. Aufsichtsbezirk gewählten Vertrauenspersonen,
 - 2. der beim Arbeitsinspektorat für den 9. Aufsichtsbezirk eingerichtete Dienststellenausschuss und die beim Arbeitsinspektorat für den 19. Aufsichtsbezirk gewählten Vertrauenspersonen und
 - 3. der beim Arbeitsinspektorat für den 11. Aufsichtsbezirk eingerichtete Dienststellenausschuss und die beim Arbeitsinspektorat für den 12. Aufsichtsbezirk gewählten Vertrauenspersonen.
 
-## § 42r
-<!-- {"label":"§ 42r","id":"NOR40189301","since":"2016-09-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+## § 42e
+<!-- {"label":"§ 42e","id":"NOR40216061","since":"2019-04-01","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Weiterführung der Geschäfte anlässlich der Errichtung der „Höheren Bundeslehr- und Forschungsanstalt für Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie in Tirol“**
-§ 42r. Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die bis zum Zeitpunkt des Inkrafttretens der mit der Novelle BGBl. I Nr. 52/2016 erfolgten Zusammenführung der Bundesanstalt für Milchwirtschaft in Rotholz mit der Höheren Bundeslehranstalt für Ernährung und Landwirtschaft in Kematen zur Höheren Bundeslehr- und Forschungsanstalt für Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie in Tirol an den beiden betreffenden Bundesdienststellen eingerichteten Dienststellenausschüsse in ihrem bisherigen Wirkungsbereich aufrecht.
+§ 42e. Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die bis zum Zeitpunkt des Inkrafttretens der mit der Novelle BGBl. I Nr. 52/2016 erfolgten Zusammenführung der Bundesanstalt für Milchwirtschaft in Rotholz mit der Höheren Bundeslehranstalt für Ernährung und Landwirtschaft in Kematen zur Höheren Bundeslehr- und Forschungsanstalt für Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie in Tirol an den beiden betreffenden Bundesdienststellen eingerichteten Dienststellenausschüsse in ihrem bisherigen Wirkungsbereich aufrecht.
 
-## § 42s
-<!-- {"label":"§ 42s","id":"NOR40197199","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+## § 42f
+<!-- {"label":"§ 42f","id":"NOR40216062","since":"2019-04-01","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Übergangsbestimmung zur Novelle BGBl. I Nr. 138/2017**
 **Weiterführung der Geschäfte anlässlich der Errichtung von Schulclustern**
-§ 42s. (1) Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die zum Zeitpunkt der Errichtung eines Schulclusters an den jeweiligen Schulen eingerichteten Dienststellenausschüsse in ihrem jeweiligen bisherigen Wirkungsbereich mit der Maßgabe aufrecht, dass zuständige Dienststellenleiterin oder zuständiger Dienststellenleiter die jeweilige Leiterin oder der jeweilige Leiter des Schulclusters ist.
+§ 42f. (1) Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die zum Zeitpunkt der Errichtung eines Schulclusters an den jeweiligen Schulen eingerichteten Dienststellenausschüsse in ihrem jeweiligen bisherigen Wirkungsbereich mit der Maßgabe aufrecht, dass zuständige Dienststellenleiterin oder zuständiger Dienststellenleiter die jeweilige Leiterin oder der jeweilige Leiter des Schulclusters ist.
 (2) Die Vorsitzenden der Dienststellenausschüsse der Schulen eines Schulclusters bilden ein Kollegium, wobei jene oder jener Dienststellenausschussvorsitzende die Funktion der Sprecherin oder des Sprechers wahrzunehmen hat, deren oder dessen Dienststellenausschuss die größte Anzahl an Mandaten aufweist. Bei gleicher Mandatsanzahl hat die oder der an Lebensjahren älteste Dienststellenausschussvorsitzende die Funktion der Sprecherin oder des Sprechers auszuüben.
 (3) Der Sprecherin oder dem Sprecher obliegt die Vertretung der von den einzelnen Dienststellenausschüssen gefassten Beschlüsse gegenüber der Leiterin oder dem Leiter des Schulclusters. Die der Dienststellenleiterin oder dem Dienststellenleiter nach diesem Bundesgesetz obliegende Verpflichtung zur Befassung des Dienststellenausschusses hat die Leiterin oder der Leiter des Schulclusters gegenüber der Sprecherin oder dem Sprecher des Kollegiums auszuüben. Diese oder dieser hat den betroffenen Dienststellenausschuss unverzüglich mit der an sie oder ihn herangetragenen Angelegenheit zu befassen. Das Kollegium hat sich um eine koordinierte Vorgehensweise der einzelnen Dienststellenausschüsse zu bemühen, wobei das Kollegium an die Beschlüsse der einzelnen Dienststellenausschüsse gebunden ist.
 
-## § 42t
-<!-- {"label":"§ 42t","id":"NOR40205961","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+## § 42g
+<!-- {"label":"§ 42g","id":"NOR40216063","since":"2019-04-01","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Übergangsbestimmung zur Novelle BGBl. I Nr. 60/2018**
 **Weiterbestand der Mitgliedschaft zu Personalvertretungsorganen hinsichtlich der mit der Bundesministeriengesetz-Novelle 2017 erfolgten Änderungen in der Verwaltung der Anteilsrechte des Bundes an der Bundesimmobilien Ges.m.b.H**
-§ 42t. Die Mitgliedschaft zu Personalvertretungsorganen bleibt von den durch die Bundesministeriengesetz-Novelle 2017, BGBl. I Nr. 164/2017, hinsichtlich der Verwaltung der Anteilsrechte des Bundes an der Bundesimmobilien Ges.m.b.H (nunmehriger Abschnitt G (neu) Z 6 des Teiles 2 der Anlage zu § 2 BMG) vorgenommenen Änderungen unberührt. Vor dem Ablauf des Tages der Kundmachung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, gefasste Beschlüsse von Personalvertretungsorganen bleiben unberührt.
+§ 42g. Die Mitgliedschaft zu Personalvertretungsorganen bleibt von den durch die Bundesministeriengesetz-Novelle 2017, BGBl. I Nr. 164/2017, hinsichtlich der Verwaltung der Anteilsrechte des Bundes an der Bundesimmobilien Ges.m.b.H (nunmehriger Abschnitt G (neu) Z 6 des Teiles 2 der Anlage zu § 2 BMG) vorgenommenen Änderungen unberührt. Vor dem Ablauf des Tages der Kundmachung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, gefasste Beschlüsse von Personalvertretungsorganen bleiben unberührt.
 
-## § 42u
-<!-- {"label":"§ 42u","id":"NOR40211842","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+## § 42h
+<!-- {"label":"§ 42h","id":"NOR40216064","since":"2019-04-01","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Übergangsbestimmung anlässlich der Änderung von Aufsichtsbezirken von Arbeitsinspektoraten**
-§ 42u. (1) Die Wahl des Personalvertretungsorgans, welches beim Arbeitsinspektorat für den 2. Aufsichtsbezirk (Wien West-Ost) in seiner ab 1. November 2019 bestehenden Struktur einzurichten ist, erfolgt im Zuge der Bundes-Personalvertretungswahl 2019. Für die Durchführung dieser Wahl gilt die Personalvertretung beim Arbeitsinspektorat für den 2. Aufsichtsbezirk mit der Personalvertretung beim Arbeitsinspektorat für den 4. Aufsichtsbezirk als zusammengefasst im Sinne des § 4 Abs. 1.
+§ 42h. (1) Die Wahl des Personalvertretungsorgans, welches beim Arbeitsinspektorat für den 2. Aufsichtsbezirk (Wien West-Ost) in seiner ab 1. November 2019 bestehenden Struktur einzurichten ist, erfolgt im Zuge der Bundes-Personalvertretungswahl 2019. Für die Durchführung dieser Wahl gilt die Personalvertretung beim Arbeitsinspektorat für den 2. Aufsichtsbezirk mit der Personalvertretung beim Arbeitsinspektorat für den 4. Aufsichtsbezirk als zusammengefasst im Sinne des § 4 Abs. 1.
 (2) § 24a ist mit der Maßgabe anzuwenden, dass der Dienststellenwahlausschuss vom zuständigen Fachausschuss in sinngemäßer Anwendung der §§ 16 ff zu bestellen ist.
 
-## § 43
-<!-- {"label":"§ 43","id":"NOR40164091","since":"2014-09-01","amended_by":"BGBl. I Nr. 58/2014"} -->
+## § 42i
+<!-- {"label":"§ 42i","id":"NOR40216065","since":"2019-04-01","amended_by":"BGBl. I Nr. 58/2019"} -->
 
-**ABSCHNITT VI**
+**Weiterführung der Geschäfte anlässlich der Trennung der Einsatz-Grenz- und Fremdenpolizeilichen Abteilungen (EGFA) bei den Landespolizeidirektionen**
+§ 42i. Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die zum 31. März 2019 für die Bediensteten der Einsatz-Grenz- und Fremdenpolizeilichen Abteilungen (EGFA) an den Bundesdienststellen der Landespolizeidirektionen eingerichteten Personalvertretungsorgane in ihrem jeweiligen bisherigen Wirkungsbereich aufrecht.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR40216074","since":"2019-04-01","amended_by":"BGBl. I Nr. 58/2019"} -->
+
+**ABSCHNITT VII**
 **Schlussbestimmungen**
 § 43. Auf Soldatinnen oder Soldaten, die den Bestimmungen dieses Bundesgesetzes unterliegen, ist § 44 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, nicht anzuwenden. Eine Mitwirkung im Disziplinarverfahren nach dem Heeresdisziplinargesetz 2014 – HDG 2014, BGBl. I Nr. 2/2014, obliegt dem Mitglied des für den Beschuldigten zuständigen Dienststellenausschusses, das von diesem Ausschuss dafür bestimmt wurde.
 
