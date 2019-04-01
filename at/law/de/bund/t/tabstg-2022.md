@@ -22,7 +22,7 @@ language_status: "official"
 (Anm.: Abs. 3 bis 5 aufgehoben durch BGBl. I Nr. 151/2009)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40211344","since":"2019-01-10","amended_by":"BGBl. I Nr. 6/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40211334","since":"2019-04-01","amended_by":"BGBl. I Nr. 6/2019"} -->
 
 § 2. Tabakwaren im Sinne dieses Bundesgesetzes sind:
 - 1. Zigaretten;
@@ -30,7 +30,7 @@ language_status: "official"
 - 3. Rauchtabak (Feinschnitt für selbstgedrehte Zigaretten und anderer Rauchtabak);
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40124362","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40211335","since":"2019-04-01","amended_by":"BGBl. I Nr. 6/2019"} -->
 
 § 3. (1) Falls sie sich als solche zum Rauchen eignen und aufgrund ihrer Eigenschaften und der normalen Verbrauchererwartungen ausschließlich dafür bestimmt sind, gelten als Zigarren oder Zigarillos:
 - 1. Tabakrollen, die ein äußeres Deckblatt aus natürlichem Tabak haben;
@@ -45,6 +45,8 @@ language_status: "official"
 (4) Rauchtabak ist Feinschnitt, wenn mehr als 25 Gewichtsprozent der Tabakteile eine Schnittbreite von weniger als 1,5 mm aufweisen. Anderer Rauchtabak gilt als Feinschnitt, wenn er für die Herstellung selbstgedrehter Zigaretten bestimmt oder aufgemacht ist.
 (5) Als Zigarren oder Zigarillos gelten auch Erzeugnisse, die teilweise aus anderen Stoffen als Tabak bestehen, aber die sonstigen Voraussetzungen des Abs. 1 erfüllen.
 (6) Als Zigaretten oder Rauchtabak gelten auch Erzeugnisse, die ganz oder teilweise aus anderen Stoffen als Tabak bestehen und die sonstigen Voraussetzungen des Abs. 2 oder 3 erfüllen. Erzeugnisse, die keinen Tabak enthalten, gelten nicht als Tabakwaren, wenn sie ausschließlich medizinischen Zwecken dienen.
+(7) Tabak zum Erhitzen sind Tabakprodukte, die sich nicht unmittelbar zum Rauchen eignen, nicht Zigaretten oder Rauchtabak nach Abs. 2 oder 3 sind und dafür vorgesehen sind, in Teilen oder vollständig durch Erhitzen ohne einen Abbrand des Tabaks konsumiert zu werden, und hierbei einen inhalierbaren Dampf freisetzen.
+(8) Als Tabak zum Erhitzen gelten auch Erzeugnisse, die teilweise aus anderen Stoffen als Tabak bestehen, aber die sonstigen Voraussetzungen des Abs. 7 erfüllen.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40178866","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
@@ -62,7 +64,7 @@ language_status: "official"
   - b) beim Eingang aus Drittgebieten der Ort, an dem die Tabakwaren in sinngemäßer Anwendung von Art. 139 des Zollkodex zu gestellen sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40211345","since":"2019-01-10","amended_by":"BGBl. I Nr. 6/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40211336","since":"2019-04-01","amended_by":"BGBl. I Nr. 6/2019"} -->
 
 **Steuersätze**
 § 4. (1) Die Tabaksteuer beträgt:
@@ -85,12 +87,12 @@ jeweils aufgerundet auf vier Nachkommastellen, im Amtsblatt zur Wiener Zeitung k
 (7) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung das bei der Ermittlung und Kundmachung der gewichteten Durchschnittspreise nach Abs. 4 bis 6 einzuhaltende Verfahren näher zu regeln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40124364","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40211337","since":"2019-04-01","amended_by":"BGBl. I Nr. 6/2019"} -->
 
 **Bemessungsgrundlage**
 § 5. (1) Kleinverkaufspreis ist der Preis, zu dem Tabakwaren von befugten Tabakwarenhändlern im gewöhnlichen Geschäftsverkehr an Verbraucher abzugeben sind; Preise, zu denen Tabakwaren nur an einen bestimmten Verbraucherkreis abgegeben werden, sind nicht zu berücksichtigen. Abgaben, denen die Tabakwaren unterliegen, gehören zum Kleinverkaufspreis.
 (2) Für Tabakwaren, für die ein Verkaufspreis im Sinne des Abs. 1 nicht besteht, gilt als Kleinverkaufspreis der Preis, der für diese Tabakwaren von befugten Tabakwarenhändlern im gewöhnlichen Geschäftsverkehr bei Abgabe an den Verbraucher erzielbar wäre. Sind solche Tabakwaren üblicherweise nicht zur Abgabe an Verbraucher bestimmt, so gilt als Kleinverkaufspreis ihr gemeiner Wert (§ 10 Abs. 2 des Bewertungsgesetzes 1955, BGBl. Nr. 148) im Zeitpunkt des Entstehens der Steuerschuld.
-(3) Der Kleinverkaufspreis ist vom Hersteller oder Einführer als Einzelhandelspreis für Zigaretten, Zigarren und Zigarillos je Stück und für Rauchtabak je Packung, wie sie üblicherweise an Verbraucher abgegeben wird, zu bestimmen. Für Tabakwaren derselben Sortenbezeichnung bzw. in mengengleichen Packungen ist derselbe Kleinverkaufspreis zu bestimmen.
+(3) Der Kleinverkaufspreis ist vom Hersteller oder Einführer als Einzelhandelspreis für Zigaretten, Zigarren und Zigarillos je Stück und für Rauchtabak und Tabak zum Erhitzen je Packung, wie sie üblicherweise an Verbraucher abgegeben wird, zu bestimmen. Für Tabakwaren derselben Sortenbezeichnung bzw. in mengengleichen Packungen ist derselbe Kleinverkaufspreis zu bestimmen.
 (4) Hersteller mit Sitz in einem Mitgliedstaat können sich bei der Bestimmung des Kleinverkaufspreises durch eine im Steuergebiet ansässige Person, die zum Bezug von Tabakwaren unter Steueraussetzung berechtigt ist, vertreten lassen.
 (5) Der Kleinverkaufspreis (Abs. 1) ist auf Antrag des Herstellers oder Einführers von der Monopolverwaltung GmbH im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen, es sei denn, es wurde bereits ein Kleinverkaufspreis gemäß § 9 des Tabakmonopolgesetzes 1996, BGBl. Nr. 830/1995, veröffentlicht. Der jeweils veröffentlichte Kleinverkaufspreis bildet so lange die Grundlage für die Bemessung der Tabaksteuer, als keine neuerliche Veröffentlichung erfolgt.
 (6) Befugte Tabakwarenhändler dürfen Tabakwaren nur zu den in der Wiener Zeitung veröffentlichten Preisen verkaufen. Die Gewährung eines Rabattes, eines Skontos, einer Provision oder einer sonstigen Begünstigung, insbesondere die Gewährung von Zugaben jeder Art, ist verboten.
@@ -171,20 +173,20 @@ verwendet werden, sofern diese Verwendung gemäß § 8 bewilligt wurde (Tabakwar
 (2) Schulden mehrere Personen die Steuer, so sind diese gesamtschuldnerisch zur Erfüllung dieser Schuld verpflichtet.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40124366","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40211338","since":"2019-04-01","amended_by":"BGBl. I Nr. 6/2019"} -->
 
 **Verpackungszwang**
 § 11. (1) Tabakwaren, die zur Abgabe an Verbraucher im Steuergebiet bestimmt sind, dürfen in den freien Verkehr nur in verkaufsfertigen Packungen aus einem Steuerlager weggebracht, zum Verbrauch im Lager entnommen oder in das Steuergebiet eingeführt oder verbracht werden. Die Packungen müssen im Zeitpunkt der Wegbringung, Entnahme, Einfuhr oder Verbringung vollständig geschlossen und gemäß Abs. 2 beschriftet und gekennzeichnet sein. In derselben Packung dürfen Tabakwaren verschiedener Gattungen nicht vereinigt werden.
-(2) Auf den in Abs. 1 angeführten Packungen sind die Gattung (§ 2), die Menge und die Sortenbezeichnung der darin enthaltenen Tabakwaren anzugeben und ist folgender Hinweis anzubringen: „Zum Verkauf in Österreich bestimmt“.
+(2) Auf den in Abs. 1 angeführten Packungen sind die Gattung (§ 2), die Menge und die Sortenbezeichnung der darin enthaltenen Tabakwaren anzugeben und ist folgender Hinweis anzubringen: „Zum Verkauf in Österreich bestimmt“. Für Tabak zum Erhitzen ist als Menge im Sinne des ersten Satzes neben dem Gesamtgewicht der Tabakwaren das Gewicht der darin enthaltenen Tabakmenge in Gramm anzugeben.
 (3) Für die im Steuergebiet hergestellten Tabakwaren ist auf der Packung der Name oder die Firma des Herstellers anzugeben. Die Angabe des Namens oder der Firma des Herstellers kann entfallen, wenn auf der Packung ein Zeichen angebracht ist, das auf den Hersteller hinweist.
 (4) Für in das Steuergebiet eingeführte oder aus anderen Mitgliedstaaten verbrachte Tabakwaren ist auf der Packung der Name oder die Firma des Steuerschuldners oder ein Zeichen, das auf den Steuerschuldner hinweist, anzugeben.
 (5) Die Beschriftungen und die Hinweise sind an Stellen anzubringen, von denen sie ohne vorherige Öffnung einer Umschließung abgelesen werden können.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40166788","since":"2015-04-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 12","id":"NOR40211339","since":"2019-04-01","amended_by":"BGBl. I Nr. 6/2019"} -->
 
 **Anmeldung, Selbstberechnung und Fälligkeit**
-§ 12. (1) Der Steuerschuldner hat bis zum 25. eines jeden Kalendermonats bei dem Zollamt, in dessen Bereich sich der Betrieb des Steuerschuldners befindet, die Tabakwarenmengen, die im vorangegangenen Monat aus dem Steuerlager weggebracht oder zum Verbrauch entnommen wurden, nach Gattungen und bei Zigaretten und Feinschnitttabaken auch nach Preisklassen in Stück bzw. Gramm getrennt und unter Angabe der Kleinverkaufspreise (§ 5) schriftlich anzumelden. Für die jeweils im Kalendermonat November entstandene Steuerschuld ist die Anmeldung jedoch bis zum nachfolgenden 20. Dezember vorzunehmen. Tabakwaren, die bis zum Tag der Aufzeichnung (§ 41) aus dem freien Verkehr zurückgenommen worden sind, müssen nicht angemeldet werden.
+§ 12. (1) Der Steuerschuldner hat bis zum 25. eines jeden Kalendermonats bei dem Zollamt, in dessen Bereich sich der Betrieb des Steuerschuldners befindet, die Tabakwarenmengen, die im vorangegangenen Monat aus dem Steuerlager weggebracht oder zum Verbrauch entnommen wurden, nach Gattungen und bei Zigaretten auch nach Preisklassen in Stück sowie bei Feinschnitttabaken und Tabak zum Erhitzen auch nach Preisklassen in Gramm Tabak getrennt und unter Angabe der Kleinverkaufspreise (§ 5) schriftlich anzumelden. Für die jeweils im Kalendermonat November entstandene Steuerschuld ist die Anmeldung jedoch bis zum nachfolgenden 20. Dezember vorzunehmen. Tabakwaren, die bis zum Tag der Aufzeichnung (§ 41) aus dem freien Verkehr zurückgenommen worden sind, müssen nicht angemeldet werden.
 (2) Der Steuerschuldner hat in der Anmeldung von den anzumeldenden Mengen jene darin enthaltenen Mengen abzuziehen, die auf Tabakwaren entfallen, die unter Steueraussetzung verbracht oder nach § 6 von der Tabaksteuer befreit sind. Die abgezogenen Mengen sind nach den Befreiungsgründen des § 6 aufzugliedern. Von den nach Vornahme dieser Abzüge verbleibenden Mengen hat der Steuerschuldner die Tabaksteuer zu berechnen (Selbstberechnung). Der Steuerschuldner kann bei der Selbstberechnung Tabaksteuerbeträge abziehen, die gemäß § 7 Abs. 1 oder § 31 Abs. 1 zu erstatten oder zu vergüten sind. Die Vornahme eines solchen Abzugs gilt als Antrag im Sinne des § 7 Abs. 1 oder § 31 Abs. 1. Erweist sich der Abzug als unrichtig oder unvollständig, ist die Höhe der zu erstattenden oder zu vergütenden Tabaksteuer bescheidmäßig festzustellen, wenn der Steuerschuldner vor Erlassung des Bescheides nicht von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 1 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
 (3) Der Steuerschuldner hat für jedes Steuerlager eine gesonderte Anmeldung einzureichen. Die Verpflichtung zur Anmeldung besteht auch dann, wenn für die anzumeldenden Mengen keine Tabaksteuer zu entrichten ist.
 (4) Entsteht die Steuerschuld nach § 9 Abs. 1 Z 1, ist die Tabaksteuer bis zum Ablauf der Anmeldefrist bei dem im Abs. 1 genannten Zollamt zu entrichten. Abweichend davon ist die Tabaksteuer, für die die Steuerschuld im Kalendermonat November entsteht, jeweils bis zum nachfolgenden 20. Dezember zu entrichten.
@@ -411,6 +413,11 @@ Steuerschuldner ist der Bezieher und jede Person, in deren Gewahrsame sich die T
 (2) In den Fällen des Abs. 1 hat der Lieferer vor der ersten derartigen Verbringung dies dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Zollamt Innsbruck schriftlich anzuzeigen.
 (3) Werden Tabakwaren des freien Verkehrs von einem Ort des Steuergebietes auf einem geeigneten Transportweg durch das Gebiet eines anderen Mitgliedstaates zu einem Bestimmungsort im Steuergebiet befördert, ist das Begleitdokument nach § 28 Abs. 1 zu verwenden. Weiters hat der Lieferer die beabsichtigte Beförderung dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Zollamt Innsbruck schriftlich anzuzeigen. Der Empfänger hat den Empfang der Tabakwaren auf dem Begleitdokument zu bestätigen und das Dokument zu seinen Aufzeichnungen zu nehmen.
 (4) Der Bundesminister für Finanzen wird ermächtigt, mit anderen Mitgliedstaaten bilaterale Vereinbarungen zu schließen, durch die für häufige und regelmäßige Verbringungen im Sinne des Abs. 3 Vereinfachungsmaßnahmen vorgesehen werden, wenn durch diese Vereinbarungen die Gegenseitigkeit gewährleistet und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist.
+
+## § 28b
+<!-- {"label":"§ 28b","id":"NOR40211340","since":"2019-04-01"} -->
+
+§ 28b. Der Bundesminister für Finanzen wird ermächtigt, für Tabak zum Erhitzen durch Verordnung nähere und falls erforderlich abweichende Regelungen insbesondere betreffend das Verfahren der Beförderung gemäß §§ 27 bis 28a zu treffen. Durch diese Regelungen sollen Rechtsunsicherheiten vermieden werden, die dadurch entstehen könnten, dass die Regelungen der Systemrichtlinie und der dazu ergangenen Durchführungsverordnungen auf Tabak zum Erhitzen nur in Folge der Aufnahme von Tabak zum Erhitzen in § 2 Anwendung finden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40115324","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
