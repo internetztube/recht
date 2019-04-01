@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Kinderbildungs- und -betreuungsgesetz 2009
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40018213","since":"2016-09-01","amended_by":"LGBl. Nr. 66/2016"} -->
+<!-- {"label":"§ 1","id":"LBG40020680","since":"2019-04-01","amended_by":"LGBl. Nr. 14/2019"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -21,11 +21,18 @@ language_status: "official"
 **Präambel und Ziele**
 (1) Das Land Burgenland bekennt sich zur qualitätsvollen Bildung, Erziehung, Betreuung und Pflege für alle Kinder, die im Burgenland leben. Jede Kinderbetreuung nach diesem Gesetz hat unter Beachtung anerkannter Erziehungsgrundsätze dem Wohl des Kindes zu dienen.
 (2) Ziele dieses Gesetzes sind daher:
-- 1. die Sicherstellung hoher pädagogischer Bildungsqualität unter Berücksichtigung aktueller wissenschaftlicher Erkenntnisse,
+- 1. die Sicherstellung hoher pädagogischer Bildungsqualität unter Berücksichtigung aktueller wissenschaftlicher Erkenntnisse und der pädagogischen Grundlagendokumente gemäß Abs. 4,
 - 2. die Verbesserung der Vereinbarkeit von Familie und Beruf, um die faktische Gleichbehandlung und Gleichstellung der Geschlechter zu ermöglichen,
 - 3. die Unterstützung und Ergänzung der Familien in ihren Erziehungs- und Pflegeaufgaben und
 - 4. die Weiterentwicklung des Kinderbetreuungsangebots im Sinne einer qualifizierten Bedarfsplanung.
 (3) Zur Erreichung der Ziele dieses Landesgesetzes dienen auch die Bestimmungen des Burgenländischen Kinder- und Jugendhilfegesetzes über die Betreuung von Minderjährigen unter 16 Jahren für einen Teil des Tages durch Tagesmütter oder Tagesväter (Tagesbetreuung).
+(4) Pädagogische Grundlagendokumente sind:
+- 1. der „Bundesländerübergreifende Bildungsrahmenplan“ für elementare Bildungseinrichtungen in Österreich: enthält Bildungsbereiche für die qualitätsvolle pädagogische Arbeit in elementaren Bildungseinrichtungen;
+- 2. der „Leitfaden zur sprachlichen Förderung am Übergang vom Kindergarten in die Volksschule“: ist Grundlage für die Begleitung und Dokumentation individueller sprachbezogener Bildungsprozesse;
+- 3. das „Modul für Fünfjährige“: zielt auf den Erwerb grundlegender Kompetenzen am Übergang zur Schule ab;
+- 4. der „Werte- und Orientierungsleitfaden“: ist ein bundesländerübergreifender verpflichtender Leitfaden, der auf die Vermittlung grundlegender Werte der österreichischen Gesellschaft in kindgerechter Form abzielt;
+- 5. Leitfaden für die häusliche Betreuung sowie die Betreuung durch Tageseltern;
+- 6. sonstige Dokumente, die im Laufe der Vereinbarungsperiode erarbeitet werden und vom Bund im Einvernehmen mit den Ländern zur Verfügung gestellt werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40014551","since":"2013-09-01","amended_by":"LGBl. Nr. 36/2013"} -->
@@ -70,6 +77,13 @@ language_status: "official"
 (6) Der Rechtsträger kann einen höchstens kostendeckenden Beitrag einheben, wobei der Betrieb einer Kinderbetreuungseinrichtung nicht der Erzielung eines Gewinns dienen darf.
 (7) Für besuchspflichtige Kinder ist ein Elternbeitrag für die halbtägige Inanspruchnahme im Ausmaß von 20 Stunden pro Woche festzusetzen, wobei dieser die im § 8d des Bgld. Familienförderungsgesetzes in der jeweils geltenden Fassung festgelegte Höhe nicht überschreiten darf. Diese Verpflichtung umfasst nicht die Verabreichung von Mahlzeiten oder die Teilnahme an Spezialangeboten (Sportausübung, Fremdsprachenunterricht, musikalische Förderung etc.).
 (8) Für Kinder im vorletzten Jahr vor Schulpflicht ist in den Kindergartenjahren 2016/2017 und 2017/2018 ein ermäßigter oder sozial gestaffelter Elternbeitrag für die halbtägige Inanspruchnahme im Ausmaß von 20 Stunden pro Woche festzusetzen, sofern der Elternbeitrag nicht generell niedrig gehalten ist (max. 65 Euro pro Monat). Abs. 7 zweiter Satz gilt sinngemäß.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"LBG40020686","since":"2019-04-01","amended_by":"LGBl. Nr. 14/2019"} -->
+
+**§ 3a**
+**Verbot des Tragens weltanschaulicher oder religiös geprägter Bekleidung, welche das gesamte Haupthaar oder große Teile dessen verhüllt**
+Um die bestmögliche Entwicklung und Entfaltung aller Kinder sicherzustellen, ist in Kinderbetreuungseinrichtungen Kindern das Tragen weltanschaulich oder religiös geprägter Bekleidung, welche das gesamte Haupthaar oder große Teile dessen verhüllt, verboten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40009014","since":"2009-01-01"} -->
@@ -168,13 +182,19 @@ Rotenturm an der Pinka (im Ortsverwaltungsteil Siget in der Wart), Oberwart und 
 Den gesetzlich anerkannten Kirchen und Religionsgesellschaften steht das Besuchsrecht bei den Kindern ihres Bekenntnisses in der Kinderbetreuungseinrichtung zu. Vor jedem Besuch ist das Einvernehmen mit der zuständigen Leitung herzustellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40009020","since":"2009-01-01"} -->
+<!-- {"label":"§ 10","id":"LBG40020681","since":"2019-04-01","amended_by":"LGBl. Nr. 14/2019"} -->
 
 **§ 10**
 **Sprachliche Frühförderung**
-(1) Bei der Vorbereitung der Kinder in Kindergartengruppen auf den Schuleintritt ist insbesondere auf den Bereich der sprachlichen Frühförderung Bedacht zu nehmen, um die bestmöglichen Voraussetzungen für den Schulbesuch zu schaffen.
-(2) Bei der Sprachstandsfeststellung ist ein geeignetes, wissenschaftlich erprobtes Instrumentarium anzuwenden, welches eine eindeutige Aussage über den allfälligen Bedarf sprachlicher Frühförderung ermöglicht.
-(3) Die Rechtsträger haben dafür Sorge zu tragen, dass in den Kindergärten zumindest eine pädagogische Fachkraft den Lehrgang für sprachliche Frühförderung besucht.
+(1) Zur Feststellung der Sprachkompetenz haben die Kinderbetreuungseinrichtungen Sprachstandsfeststellungen durchzuführen. Dafür haben sie ab dem Kindergartenjahr 2019/2020 ein bundesweit standardisiertes Instrument (Beobachtungsbogen) zu verwenden. Sprachstandsfeststellungen sind durch pädagogische Fachkräfte anhand eines bundesweiten Beobachtungsbogens zur Erfassung der Sprachkompetenz in Deutsch von Kindern mit Deutsch als Erstsprache (BESK kompakt) oder von Kindern mit Deutsch als Zweitsprache (BESK-DaZ kompakt) durchzuführen.
+(2) Für das Kindergartenjahr 2018/2019 gelten folgende Beobachtungszeiträume:
+Kinder im Alter von vier Jahren, die geeignete elementare Bildungseinrichtungen besuchen, sind bis spätestens 30. November 2018 einer Sprachstandsfeststellung zu unterziehen. Die Kinder, die in Erfüllung ihrer Besuchspflicht erstmals eine Kinderbetreuungseinrichtung besuchen, sind bis spätestens 31. Oktober 2018 einer Sprachstandsfeststellung zu unterziehen. Wird dabei ein Sprachförderbedarf festgestellt, so sind sie so zu fördern, dass sie mit Eintritt in die Schule die sprachlichen Kompetenzen in der Bildungssprache Deutsch möglichst beherrschen. Abs. 2a erster Satz findet erstmalig im Zeitraum zwischen Mai und Juni 2019 Anwendung. Für weitere Sprachstandsfeststellungen findet Abs. 2a vierter bis sechster Satz Anwendung.
+(2a) Ab dem Kindergartenjahr 2019/2020 gelten folgende Beobachtungszeiträume:
+Kinder, die im Alter von drei Jahren (vorvorletztes Kindergartenjahr) geeignete elementare Bildungseinrichtungen besuchen, sind im Zeitraum zwischen Mai und Juni einer Sprachstandsfeststellung zu unterziehen. Kinder im Alter von vier Jahren, die erstmals eine geeignete elementare Bildungseinrichtung besuchen, sind bis spätestens 31. Oktober des betreffenden Kindergartenjahres einer Sprachstandsfeststellung zu unterziehen. Wird dabei ein Sprachförderbedarf festgestellt, so sind sie sie so zu fördern, dass sie mit Eintritt in die Schule die sprachlichen Kompetenzen in der Bildungssprache Deutsch möglichst beherrschen. Die Kinder, die im Alter von vier Jahren eine Sprachförderung erhalten haben, sind zum Ende des vorletzten Kindergartenjahres, jedoch bis spätestens 31. Oktober wieder einer Sprachstandsfeststellung zu unterziehen. Dazu kommen auch jene Kinder im Alter von fünf Jahren, die in Erfüllung ihrer Besuchspflicht erstmals eine Kinderbetreuungseinrichtung besuchen. Ergibt die Feststellung einen Sprachförderbedarf, ist (abermals) eine Sprachförderung durchzuführen. Die letzte Sprachstandsfeststellung vor Schuleintritt erfolgt am Ende des letzten Kindergartenjahres.
+(3) Ein Sprachförderbedarf liegt dann vor, wenn der entsprechende Schwellenwert des Instruments als Ergebnis der Beobachtung unterschritten wird.
+(4) Besteht während des Kindergartenjahres die begründete Annahme, dass ein Kind keinen Sprachförderbedarf mehr aufweist, kann dies durch eine außerordentliche Sprachstandsfeststellung festgestellt werden.
+(5) Die Kinderbetreuungseinrichtungen haben auf Verlangen der jeweils zuständigen Volksschule, bei der das Kind zum Besuch angemeldet ist, auf deren Ersuchen Daten zur Sprachstandsfeststellung und zur erfolgten Sprachförderung zu übermitteln, wenn das Ergebnis der Sprachstandsfeststellung gemäß § 10 Abs. 2 einen Sprachförderbedarf ergeben hat und die Eltern oder andere zur Obsorge berechtigte Personen des Kindes ihrer Verpflichtung zur Vorlage der Unterlagen gemäß § 6 Abs. 1a Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, nicht nachkommen. Die Unterlagen bzw. personenbezogene Daten sind nach Beendigung des Betreuungsverhältnisses vom Rechtsträger ein Jahr aufzubewahren und nach Ablauf dieses Jahres zu vernichten bzw. zu löschen.
+(6) Die Rechtsträger haben dafür Sorge zu tragen, dass in den Kindergärten die pädagogischen Fachkräfte in ausreichender Anzahl den Lehrgang für sprachliche Frühförderung besuchen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG40009021","since":"2009-01-01"} -->
@@ -365,7 +385,7 @@ Wenn eine Kinderbetreuung wegen einer zu geringen Kinderzahl von bis zu vier Kin
 (4) Im Übrigen kann der Rechtsträger unter Bedachtnahme auf die Bestimmungen dieses Gesetzes über Kinderbetreuungseinrichtungen für den Betrieb der Kinderbetreuungseinrichtung nähere Bestimmungen in einer Kinderbetreuungseinrichtungsordnung treffen. Die Kinderbetreuungseinrichtungsordnung ist den Eltern bei der Anmeldung der Kinder für den Besuch der Kinderbetreuungseinrichtung zur Kenntnis zu bringen. Die Eltern sind verpflichtet sich gemäß der Kinderbetreuungseinrichtungsordnung zu verhalten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40018215","since":"2016-09-01","amended_by":"LGBl. Nr. 66/2016"} -->
+<!-- {"label":"§ 24","id":"LBG40020682","since":"2019-04-01","amended_by":"LGBl. Nr. 14/2019"} -->
 
 **§ 24**
 **Aufenthaltsdauer und Besuchspflicht**
@@ -380,7 +400,7 @@ Wenn eine Kinderbetreuung wegen einer zu geringen Kinderzahl von bis zu vier Kin
 - 3. denen auf Grund der Entfernung bzw. schwieriger Wegverhältnisse zwischen Wohnort und nächstgelegener Kinderbetreuungseinrichtung der Besuch nicht zugemutet werden kann,
 - 4. bei denen die Verpflichtung im Rahmen der häuslichen Erziehung bzw. durch eine Tagesmutter oder einen Tagesvater erfolgt, sofern die Bildungsaufgaben und Zielsetzungen gemäß Art. 2 der Vereinbarung gemäß Art. 15a B-VG über die Einführung der halbtägig kostenlosen und verpflichtenden frühen Förderung in Kinderbetreuungseinrichtungen erfüllt werden oder
 - 5. die Übungskindergärten und Übungshorte, die einer öffentlichen Schule oder einer Privatschule mit Öffentlichkeitsrecht zum Zweck lehrplanmäßig vorgesehener Übungen eingegliedert sind, besuchen.
-(7) Ein Antrag gemäß Abs. 6 muss bis Ende Februar vor Beginn des Arbeitsjahres gemäß § 16 bei der Bezirksverwaltungsbehörde schriftlich gestellt werden und ist näher zu begründen. In begründeten Fällen kann der Antrag gemäß Abs. 6 auch nach Ende Februar, spätestens jedoch vor Beginn des Arbeitsjahres gemäß § 16, gestellt werden. Die Bezirksverwaltungsbehörde hat in Abwägung des Rechts des Kindes auf Bildung, der berechtigten Interessen der Eltern sowie allenfalls für das Kind verursachte Belastungen zu entscheiden, ob eine Ausnahme vorliegt. Davon hat sie die Eltern ohne unnötigen Aufschub schriftlich zu informieren. Auf schriftliches Verlangen der Eltern hat die Bezirksverwaltungsbehörde über den Antrag mit Bescheid zu entscheiden.
+(7) Ein Antrag gemäß Abs. 6 setzt voraus, dass das Kind keiner Förderung in der Bildungssprache Deutsch bedarf und dass die Erfüllung der Bildungsaufgaben und der Werteerziehung gewährleistet ist und ist bis Ende Februar vor Beginn des Arbeitsjahres gemäß § 16 bei der Bezirksverwaltungsbehörde schriftlich zu stellen und näher zu begründen. In begründeten Fällen kann der Antrag gemäß Abs. 6 auch nach Ende Februar, spätestens jedoch vor Beginn des Arbeitsjahres gemäß § 16, gestellt werden. Die Bezirksverwaltungsbehörde hat in Abwägung des Rechts des Kindes auf Bildung, der berechtigten Interessen der Eltern sowie allenfalls für das Kind verursachte Belastungen zu entscheiden, ob eine Ausnahme vorliegt. Davon hat sie die Eltern ohne unnötigen Aufschub schriftlich zu informieren. Auf schriftliches Verlangen der Eltern hat die Bezirksverwaltungsbehörde über den Antrag mit Bescheid zu entscheiden.
 (8) Über eine Information sowie einen Bescheid der Bezirksverwaltungsbehörde gemäß Abs. 7 ist die Gemeinde, in der das Kind den Hauptwohnsitz hat, zu verständigen.
 (9) Der Rechtsträger hat den verpflichtenden Besuch der Kinderbetreuungseinrichtung an mindestens vier Tagen pro Woche für mindestens 16 bis 20 Stunden festzulegen.
 (10) Die Besuchspflicht gilt während des Arbeitsjahres gemäß § 16, ausgenommen sind die nach den jeweiligen landesgesetzlichen Vorschriften geregelten schulfreien Tage und Schulferien gemäß § 8 Abs. 3 und 4 Schulzeitgesetz 1985, BGBI. 71, idF BGBl. I Nr. 29/2008, eine allfällige Unbenützbarkeit des Gebäudes sowie die sonstigen im § 8 Abs. 8 leg. cit. angeführten Gründe.
@@ -505,24 +525,24 @@ Das Land fördert die Fortbildung der pädagogischen Fachkräfte, der Helferinne
 Die in diesem Landesgesetz festgelegten Aufgaben der Gemeinden sind im eigenen Wirkungsbereich wahrzunehmen.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"LBG40020057","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+<!-- {"label":"§ 33a","id":"LBG40020683","since":"2019-04-01","amended_by":"LGBl. Nr. 14/2019"} -->
 
 **§ 33a**
 **Verarbeitung personenbezogener Daten**
-(1) Die Landesregierung ist berechtigt personenbezogene Daten zum Zwecke
+(1) Die Landesregierung ist berechtigt alle personenbezogenen Daten, die von den aufgrund dieses Gesetzes Verantwortlichen an die Landesregierung übermittelt werden, zum Zwecke
 - 1. der Durchführung der Sprachförderung,
 - 2. der Bedarfserhebung,
 - 3. der Durchführung von integrativen Maßnahmen,
 - 4. der Gewährleistung der Besuchspflicht,
 - 5. der Kontrolle des Personaleinsatzes und der Anstellungserfordernisse,
 - 6. der Abwicklung der finanziellen Förderungen,
-- 7. der rechtlichen und pädagogischen Aufsicht über die Kinderbetreuungseinrichtungen,
+- 7. der rechtlichen und pädagogischen Aufsicht über die Kinderbetreuungseinrichtungen und
 - 8. der Statistik
-zu verarbeiten, sofern diese personenbezogenen Daten für die Erfüllung der nach diesem Gesetz obliegenden Aufgaben erforderlich sind.
-(2) Die für die Vollziehung dieses Gesetzes erforderlichen personenbezogenen Daten können gemeinsam verarbeitet werden. In diesem Fall obliegt die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, jedem Verantwortlichen hinsichtlich jener personenbezogenen Daten, die im Zusammenhang mit den von ihm wahrgenommenen Aufgaben verarbeitet werden. Nimmt eine betroffene Person ein Recht nach der Datenschutz-Grundverordnung gegenüber einem gemäß dem zweiten Satz unzuständigen Verantwortlichen wahr, ist sie an den zuständigen Verantwortlichen zu verweisen.
+unter Berücksichtigung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, sowie des Datenschutzgesetzes - DSG, BGBl. I Nr. 165/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2018, zu verarbeiten, sofern diese personenbezogenen Daten für die Erfüllung der nach diesem Gesetz obliegenden Aufgaben erforderlich sind.
+(2) Die für die Vollziehung dieses Gesetzes erforderlichen personenbezogenen Daten können durch die Landesregierung verarbeitet werden. In diesem Fall obliegt die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten unter Berücksichtigung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, sowie des Datenschutzgesetzes - DSG, BGBl. I Nr. 165/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2018, jedem Verantwortlichen hinsichtlich jener personenbezogenen Daten, die im Zusammenhang mit den von ihm wahrgenommenen Aufgaben verarbeitet werden. Nimmt eine betroffene Person ein Recht nach der Datenschutz-Grundverordnung gegenüber einem gemäß dem zweiten Satz unzuständigen Verantwortlichen wahr, ist sie an den zuständigen Verantwortlichen zu verweisen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40015624","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 34","id":"LBG40020684","since":"2019-04-01","amended_by":"LGBl. Nr. 14/2019"} -->
 
 **§ 34**
 **Strafbestimmungen**
@@ -532,7 +552,8 @@ zu verarbeiten, sofern diese personenbezogenen Daten für die Erfüllung der nac
 - 3. wer eine pädagogische Fachkraft, deren weitere Verwendung untersagt wurde, in der Eigenschaft als pädagogische Fachkraft weiter beschäftigt;
 - 4. wer den mit der pädagogischen Aufsicht betrauten Organen den Zutritt zu den Gebäuden, Räumen und sonstigen Liegenschaften der Kinderbetreuungseinrichtung verweigert, die erforderlichen Ermittlungen durch diese Organe behindert oder die Einsicht in Aufzeichnungen verweigert oder
 - 5. wer die nach den Bestimmungen dieses Gesetzes zu erstattenden Anzeigen unterlässt.
-(2) Wer als Elternteil gegen die Besuchspflicht seiner Kinder gemäß § 24 verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 100 Euro zu bestrafen.
+(2) Wer als Elternteil gegen die Besuchspflicht gemäß § 24 verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 110 Euro bis 440 Euro zu bestrafen.
+(3) Wer als Elternteil gegen das Verbot gemäß § 3a verstößt, ist von der Bezirksverwaltungsbehörde schriftlich zur Einhaltung des Verbots gemäß § 3a aufzufordern. Kommen die Eltern dieser Aufforderung nicht nach, so hat die Bezirksverwaltungsbehörde die Eltern zu einem Informationsgespräch über Sinn und Rahmenbedingungen des Verbots des Tragens weltanschaulicher oder religiös geprägter Bekleidung im Sinne des § 3a vorzuladen. Wer als Elternteil weiterhin gegen das Verbot gemäß § 3a verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 110 Euro zu bestrafen.
 
 ## § 34a
 <!-- {"label":"§ 34a","id":"LBG40017826","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
@@ -542,7 +563,7 @@ zu verarbeiten, sofern diese personenbezogenen Daten für die Erfüllung der nac
 Mit dem Gesetz LGBl. Nr. 23/2016 wird die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 268 vom 15.10.2015 S. 35, umgesetzt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40020058","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+<!-- {"label":"§ 35","id":"LBG40020685","since":"2019-04-01","amended_by":"LGBl. Nr. 14/2019"} -->
 
 **§ 35**
 **In- und Außerkrafttreten und Übergangsbestimmungen**
@@ -567,3 +588,4 @@ Mit dem Gesetz LGBl. Nr. 23/2016 wird die Richtlinie 2005/36/EG über die Anerke
 (17) Das Inhaltsverzeichnis, § 14 Abs. 2 und die §§ 14a und 34a in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit der der Kundmachung folgenden Tag in Kraft.
 (18) Das Inhaltsverzeichnis, § 1 Abs. 3, § 3 Abs. 8, § 24 Abs. 11, § 24a sowie § 31 Abs. 3 und 7 in der Fassung des Gesetzes LGBl. Nr. 66/2016 treten mit 1. September 2016 in Kraft.
 (19) Das Inhaltsverzeichnis und § 33a in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft.
+(20) Das Inhaltsverzeichnis, §§ 1 Abs. 2 und 4, §§ 3a, 10, 24 Abs. 7, §§ 33a, 34 Abs. 2 und 3 in der Fassung des Gesetzes LGBl. Nr. 14/2019 treten mit dem der Kundmachung folgenden Monatsersten und § 24 Abs. 9 tritt mit 1. September 2019 in Kraft.
