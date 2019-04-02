@@ -19,13 +19,14 @@ language_status: "official"
 § 1. Diese Verordnung regelt die Gestaltung der technischen Einrichtungen zur Gewährleistung der Überwachung eines Fernmeldeverkehrs nach den Bestimmungen der StPO.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40047916","since":"2003-12-11","amended_by":"BGBl. II Nr. 559/2003"} -->
+<!-- {"label":"§ 2","id":"NOR40211362","since":"2019-04-02","amended_by":"BGBl. II Nr. 4/2019"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung bedeutet
 - 1. „Betreiber“ derjenige, der einen öffentlichen Telefondienst gemäß § 3 Z 16 TKG 2003 erbringt und in dessen Netz physikalische Teilnehmeranschlüsse vorhanden sind;
 - 2. „Teilnehmeranschluss“ die technische Einrichtung, die Ursprung oder Ziel der Telekommunikation ist und durch eine Adresse eindeutig gekennzeichnet ist (physikalischer Anschluss), oder die Adresse, die der Teilnehmer einem physikalischen Anschluss fallweise zuordnen kann;
 - 3. „Adresse“ die Gesamtheit aller Adressierungselemente, die zur Festlegung des Zieles einer Kommunikationsverbindung dienen;
+- 3a. „Voice over LTE“ (VoLTE) eine nach dem Standard ETSI TR 122 973 V13.0.0 über einen öffentlichen Telefondienst gemäß § 3 Z 16 TKG 2003 aufgebaute Verbindung, die eine zwei- oder mehrseitige Echtzeit-Kommunikation ermöglicht;
 - 4. „Funkzelle“ der kleinste durch seine geografische Lage bestimmbare funktechnische Versorgungsbereich in einem Mobilfunknetz;
 - 5. „Übernahmeschnittstelle“ die Schnittstelle bei einem Betreiber, an die die zu überwachende Telekommunikation vom Betreiber an die überwachende Stelle übermittelt wird, wobei die Übernahmeschnittstelle als Wähl- oder als Festverbindung ausgestaltet sein kann;
 - 6. „Schnittstelle“ der Übergabepunkt bei einem Betreiber, an dem die zu überwachende Telekommunikation in einem festgelegten technischen Format vom Betreiber bereitgestellt wird.
@@ -59,14 +60,14 @@ language_status: "official"
 - 3. Fälle, in denen für den zu überwachenden Teilnehmeranschluss mehrere Telekommunikationsverbindungen gleichzeitig bestehen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40025341","since":"2005-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40211363","since":"2019-04-02","amended_by":"BGBl. II Nr. 4/2019"} -->
 
 **Technische Schnittstelle**
 § 4. (1) Betreiber haben in ihren Anlagen die Funktionen bereitzuhalten, die in der Lage sind, über aktive Mitwirkung des Betreibers im Einzelfall die Telekommunikation für die gesamte Dauer der gerichtlich angeordneten Überwachungsmaßnahme an einer festgelegten technischen Schnittstelle bereitzustellen. Die Schnittstelle, an der die zu überwachende Telekommunikation bereitgestellt wird, muss technisch so gestaltet sein, dass
 - 1. an ihr ausschließlich die Telekommunikation bereitgestellt wird, die von dem zu überwachenden Teilnehmeranschluss herrührt oder für diesen bestimmt ist,
 - 2. die Qualität der an ihr bereitgestellten Telekommunikation nicht schlechter ist als jene, die dem zu überwachenden Teilnehmer bei der jeweiligen Verbindung geboten wird,
 - 3. die Übermittlung der an ihr bereitgestellten Telekommunikation mittels genormter, allgemein verfügbarer Übertragungswege und -protokolle erfolgen kann und
-- 4. der vom European Telecommunications Standardisation Institute erarbeitete Europäische Standard ES 201 671 Version 2.1.1. eingehalten wird.
+- 4. die vom European Telecommunications Standardisation Institute erarbeiteten Standards ES 201 671 V2.1.1. und hinsichtlich VoLTE ETSI TS 102 232-1 V3.10.1 in Verbindung mit ETSI TS 102 232-5 V3.5.1 eingehalten werden.
 (2) Für die Übermittlung der an der Schnittstelle bereitgestellten zu überwachenden Telekommunikation sind grundsätzlich Festverbindungen oder ISDN-Wählverbindungen oder ähnlich schnell aufbaubare Wählverbindungen zu nutzen. Soll die Übertragung mittels Wählverbindungen erfolgen, muss die Schnittstelle auch die Fähigkeit zum automatischen Verbindungsaufbau zu einem zu benennenden Anschluss beinhalten, an den die Aufzeichnungseinrichtung angeschlossen ist. Wählverbindungen sind zu Beginn jeder für den zu überwachenden Anschluss bestimmten oder von diesem herrührenden Telekommunikation aufzubauen und nach deren Ende wieder auszulösen. Die erforderlichen Zugänge zum Wählnetz sind Bestandteil der Schnittstelle. Die zu überwachende Telekommunikation ist ab ihrer Bereitstellung an der Schnittstelle durch dem Stand der Technik entsprechende Maßnahmen gegen die unbefugte Kenntnisnahme durch Dritte zu schützen.
 (3) Der Betreiber hat unter Berücksichtigung der praxisorientierten Erfordernisse, insbesondere der Anforderungen nach § 3 Abs. 2, festzulegen, von welcher der in Abs. 2 Satz 1 genannten Möglichkeiten er in einer bestimmten Telekommunikationseinrichtung Gebrauch macht. Für den Fall, dass die zu überwachende Telekommunikation nicht an einer einzelnen Schnittstelle bereitgestellt werden kann, müssen die Schnittstellen so gestaltet sein, dass Wählverbindungen realisiert werden können.
 (4) Wenn der Betreiber die ihm zur Übermittlung anvertrauten Inhaltsdaten durch technische Maßnahmen gegen die unbefugte Kenntnisnahme durch Dritte schützt, muss die Schnittstelle in der Lage sein, die ungeschützten Inhaltsdaten bereitzustellen. Falls der Betreiber für den Teilnehmer die Inhaltsdaten verschlüsselt, muss die Schnittstelle in der Lage sein, nach den Abs. 1 bis 3 die entschlüsselten Inhaltsdaten bereitzustellen.
