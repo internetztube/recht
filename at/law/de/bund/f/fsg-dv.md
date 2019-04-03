@@ -607,7 +607,7 @@ Die Kursbesuchsbestätigung hat Ort und Datum der Absolvierung des Verkehrscoach
 In diesen Preisen sind alle Zuschläge enthalten („Inklusivpreise“). Im Fall von fremdsprachigen Kursteilnehmern kann von der organisierenden Institution ein Dolmetscher beigezogen werden. Die Kosten dafür sind von dem oder den Kursteilnehmern zu tragen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40210292","since":"2018-12-20","amended_by":"BGBl. II Nr. 349/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40213793","since":"2019-04-03","amended_by":"BGBl. II Nr. 88/2019"} -->
 
 **VIII. Abschnitt**
 **Inkrafttreten**
@@ -628,6 +628,8 @@ Führerscheine, die nicht dem § 1 und dem Muster der Anlage 1 in der Fassung BG
 (12) § 2 Abs. 3 und 5, § 3 Abs. 2 und 3, § 4, § 6a Abs. 1 bis 5, § 9 Abs. 1 und 2, § 13a Abs. 3a und Abs. 4 bis 4b und § 13f Abs. 1 jeweils in der Fassung BGBl. II Nr. 46/2017 treten am Tag nach der Kundmachung der genannten Verordnung in Kraft.
 (13) § 2 Abs. 4, § 7a und§ 9 Abs. 1 jeweils in der Fassung BGBl. II Nr. 282/2017 treten mit Ablauf des Tages der Kundmachung dieser Verordnung in Kraft. § 11 Abs. 1, 4, 5 und 6 jeweils in der Fassung BGBl. II Nr. 282/2017 treten am 1. November 2017 in Kraft. § 11 Abs. 2 in der Fassung BGBl. II Nr. 282/2017 tritt am 1. März 2019 in Kraft. § 7a samt Überschrift tritt am 1. März 2022 außer Kraft.
 (14) § 6 Abs. 1, 1a und 5 jeweils in der Fassung BGBl. II Nr. 58/2018 treten am 1. Oktober 2018 in Kraft. § 13a Abs. 4a und § 16 Abs. 13 jeweils in der Fassung BGBl. II Nr. 58/2018 treten mit Ablauf des Tages der Kundmachung dieser Verordnung in Kraft.
+(Anm.: Abs. 15 wurde nicht vergeben)
+(16) § 9 Abs. 1 in der Fassung BGBl. II Nr. 88/2019 tritt mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40156576","since":"2013-11-01","amended_by":"BGBl. II Nr. 290/2013"} -->
