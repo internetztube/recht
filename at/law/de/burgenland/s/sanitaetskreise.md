@@ -27,7 +27,7 @@ Zur gemeinsamen Anstellung von Kreisärzten und zur Besorgung der sich aus dem G
 Der Sitz der Gemeindeverbände und der Berufssitz der Kreisärzte richtet sich nach den Bestimmungen der Anlage.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40020047","since":"2018-07-26","amended_by":"LGBl. Nr. 41/2018"} -->
+<!-- {"label":"§ 3","id":"LBG40020695","since":"2019-04-03","amended_by":"LGBl. Nr. 17/2019"} -->
 
 **§ 3**
 **Inkrafttreten, Außerkrafttreten**
@@ -35,9 +35,10 @@ Der Sitz der Gemeindeverbände und der Berufssitz der Kreisärzte richtet sich n
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Burgenländischen Landesregierung vom 12. Juli 1973, mit der Gemeindeverbände (Sanitätskreise) zur gemeinsamen Anstellung von Kreisärzten gebildet werden, LGBl. Nr. 36, in der Fassung der Verordnungen LGBl. Nr. 43/1976, 17/1979, 66/1979, 16/1980, 8/1987, 14/1988, 31/1988, 13/1989, 18/1990, 76/1990, 39/1991, 27/1992, 43/1993 und 15/1995, außer Kraft.
 (3) Die Anlage in der Fassung der Verordnung LGBl. Nr. 62/2017 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (4) Die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 41/2018 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(5) Die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 17/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40019602","since":"2017-11-16","amended_by":"LGBl. Nr. 62/2017"} -->
+<!-- {"label":"Anl. 1","id":"LBG40020694","since":"2019-04-03","amended_by":"LGBl. Nr. 17/2019"} -->
 
 **Anlage**
 
