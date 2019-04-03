@@ -1,0 +1,83 @@
+---
+title: "Bgld. Umgebungslärmschutzverordnung"
+short: "BGLD-UMGEBUNGSLAERMSCHUTZVO"
+type: "landesrecht"
+first_published: "LGBl. Nr. 22/2019"
+source_id: "20001212"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Bgld. Umgebungslärmschutzverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"LBG40020710","since":"2019-04-03"} -->
+
+**§ 1**
+**Allgemeines**
+Diese Verordnung gilt für die Ausarbeitung von strategischen Lärmkarten gemäß § 37b und Aktionsplänen gemäß § 37c des Burgenländischen Straßengesetzes 2005 in der jeweils geltenden Fassung.
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG40020711","since":"2019-04-03"} -->
+
+**§ 2**
+**Begriffsbestimmungen**
+Für die Begriffsbestimmungen gilt Abschnitt 4 der ÖAL-Richtlinie Nr. 36 - Blatt 2, Ausgabe 1. Jänner 2010.
+
+## § 3
+<!-- {"label":"§ 3","id":"LBG40020712","since":"2019-04-03"} -->
+
+**§ 3**
+**Lärmindizes und Bewertungsmethoden**
+(1) Der Lden (Tag-Abend-Nacht-Lärmindex) in Dezibel (dB) ist mit folgender Gleichung definiert:
+/Dokumente/Landesnormen/LBG40020712/image001.jpg
+Hiebei gilt:
+- 1. Lday (Taglärmindex) ist der A-bewertete äquivalente Dauerschallpegel gemäß ISO 1996-2: 1987, wobei der Beurteilungszeitraum ein Jahr beträgt und die Bestimmungen an allen Kalendertagen am Tag erfolgen.
+- 2. Levening (Abendlärmindex) ist der A-bewertete äquivalente Dauerschallpegel gemäß ISO 1996-2: 1987, wobei der Beurteilungszeitraum ein Jahr beträgt und die Bestimmungen an allen Kalendertagen am Abend erfolgen.
+- 3. Lnight (Nachtlärmindex) ist der A-bewertete äquivalente Dauerschallpegel gemäß ISO 1996-2: 1987, wobei der Beurteilungszeitraum ein Jahr beträgt und die Bestimmungen an allen Kalendertagen in der Nacht erfolgen.
+- 4. Ein Jahr ist das für die Lärmemission ausschlaggebende und ein hinsichtlich der Witterungsbedingungen durchschnittliche Jahr.
+- 5. Für die Bewertung von Umgebungslärm durch Straßenverkehr nach den Berechnungsmethoden ist im Rahmen der strategischen Lärmkartierung für alle Zeiträume mit 100% günstigen Bedingungen in Richtung des Ausbreitungsweges zu rechnen.
+- 6. Die Bewertung hat grundsätzlich für die Höhe des Immissionsortes vier Meter über Boden zu erfolgen.
+(2) Für die Berechnung der Lärmindizes gemäß Abs. 1 gelten folgende Zeiträume:
+- 1. Tag: 06 Uhr bis 19 Uhr,
+- 2. Abend: 19 Uhr bis 22 Uhr und
+- 3. Nacht: 22 Uhr bis 6 Uhr.
+(3) Die Werte für Lden sowie Lnight werden mit den in Anhang II der Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18.07.2002 S. 12, in der Fassung des Anhangs der Richtlinie 2015/996/EU zur Festlegung gemeinsamer Lärmbewertungsmethoden gemäß der Richtlinie 2002/49/EG, ABl. Nr. L 168 vom 01.07.2015 S. 1, und der Berichtigung, ABl. Nr. L 5 vom 10.01.2018 S. 35, beschriebenen Methoden bestimmt. Dabei sind folgende Regelwerke heranzuziehen:
+- 1. Für die Berechnung der Schallemissionen durch Straßenverkehr die RVS 04.02.11, Berechnung von Schallemissionen und Lärmschutz, ausgegeben am 1. Februar 2019: Kapitel 2 (Begriffsbestimmungen), 3 (Allgemeines), 4 (Ermittlung des Schallleistungspegels), 5 (Schallpegelmessungen).
+- 2. Für die Berechnung der Schallausbreitung von Straßenverkehr und die Zuweisung von Lärmpegeln und Bewohnern und Bewohnerinnen zu Gebäuden die ÖAL-Richtlinie Nr. 28, Berechnung der Schallausbreitung im Freien und Zuweisung von Lärmpegeln und Bewohnern zu Gebäuden, ausgegeben am 1. Jänner 2019.
+
+## § 4
+<!-- {"label":"§ 4","id":"LBG40020713","since":"2019-04-03"} -->
+
+**§ 4**
+**Strategische Lärmkarten und Aktionspläne**
+(1) Als Mindestanforderungen für die Ausarbeitung von strategischen Lärmkarten, Konfliktzonenplänen und Aktionsplänen gelten die Bestimmungen der ÖAL-Richtlinie Nr. 36 - Blatt 2, Ausgabe 1. Jänner 2010.
+(2) Konfliktzonenpläne bilden einen Bestandteil der (strategischen) Lärmkarten. Sie weisen jene geografischen Bereiche aus, in denen die Schwellenwerte überschritten werden.
+(3) Grundsätzlich gilt für den durch Verkehr auf Hauptverkehrsstraßen verursachten Lärm ein Schwellenwert von Lden von 60 dB und ein Lnight von 50 dB.
+
+## § 5
+<!-- {"label":"§ 5","id":"LBG40020714","since":"2019-04-03"} -->
+
+**§ 5**
+**Umsetzungshinweise**
+Durch diese Verordnung werden die Anhänge I bis VI der Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18.07.2002 S. 12 in der Fassung der Richtlinie (EU) 2015/996 zur Festlegung gemeinsamer Lärmbewertungsmethoden gemäß der Richtlinie 2002/49/EG, ABl. Nr. L 168 vom 01.07.2015 S. 1, und der Berichtigung, ABl. Nr. L 5 vom 10.01.2018 S. 35, umgesetzt.
+
+## § 6
+<!-- {"label":"§ 6","id":"LBG40020715","since":"2019-04-03"} -->
+
+**§ 6**
+**Bezugshinweise**
+Die erwähnten Normen und Richtlinien können bei folgenden Stellen bezogen werden:
+- 1. RVS - Richtlinie: Österreichische Forschungsgemeinschaft Straße-Schiene-Verkehr, Karlsgasse 5, 1040 Wien, kostenfreier Download der nach § 3 rechtsverbindlichen Kapitel und Verkauf unter www.fsv.at,
+- 3. ÖAL - Richtlinie: Österreichischer Arbeitsring für Lärmbekämpfung, Spittelauer Lände 5, 1090 Wien. Kostenfreier Download unter www.oal.at,
+- 4. ISO - ÖNORM: Austrian Standards plus GmbH, Heinestraße 38, 1020 Wien.
+
+## § 7
+<!-- {"label":"§ 7","id":"LBG40020716","since":"2019-04-03"} -->
+
+**§ 7**
+**Inkrafttreten, Außerkrafttreten**
+(1) Diese Verordnung tritt an dem der Kundmachung im Landesgesetzblatt für Burgenland folgenden Tag in Kraft.
+(2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung über die Erstellung von strategischen Lärmkarten und Aktionsplänen betreffend den Umgebungslärm (Bgld. Umgebungslärmschutzverordnung), LGBl. Nr. 71/2007, außer Kraft.
