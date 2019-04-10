@@ -50,15 +50,15 @@ und
 (3) Dieses Gesetz gilt weder für Tätigkeiten, deren Hauptzweck die Landesverteidigung oder die internationale Sicherheit ist, noch für Tätigkeiten, deren alleiniger Zweck der Schutz vor Naturkatastrophen ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40009879","since":"2010-01-12"} -->
+<!-- {"label":"§ 4","id":"LBG40020778","since":"2019-04-10","amended_by":"LGBl. Nr. 28/2019"} -->
 
 **§ 4**
 **Begriffsbestimmungen**
 Für dieses Gesetz gelten folgende Begriffsbestimmungen:
 - 1. Als Umweltschaden gilt
   - a) jede Schädigung geschützter Arten und natürlicher Lebensräume, das ist jeder Schaden, der erhebliche nachteilige Auswirkungen in Bezug auf die Erreichung oder Beibehaltung des günstigen Erhaltungszustands dieser Arten oder Lebensräume hat, mit Ausnahme der nachteiligen Auswirkungen, die auf Grund von Tätigkeiten einer Betreiberin oder eines Betreibers entstehen,
-    - - die von den zuständigen Behörden gemäß den Bestimmungen des Bgld. Jagdgesetzes 2004, LGBl. Nr. 11/2005, in der jeweils geltenden Fassung, des Burgenländischen Natur- und Landschaftspflegegesetzes (NG 1990), LGBl. Nr. 27/1991, in der jeweils geltenden Fassung, oder des Gesetzes über den Nationalpark Neusiedler See - Seewinkel (NPG 1992), LGBl. Nr. 28/1993, in der jeweils geltenden Fassung, genehmigt wurden, oder
-    - - im Rahmen eines Verfahrens nach dem Umweltverträglichkeitsprüfungsgesetz 2000 (UVP-G 2000), BGBl. Nr. 697/1993, in der Fassung des Gesetzes BGBl. I Nr. 87/2009, oder dem Abfallwirtschaftsgesetz 2002 (AWG 2002), BGBl. I Nr. 102, in der Fassung des Gesetzes BGBl. I Nr. 54/2008, oder dem Burgenländischen IPPC-Anlagen-, SEVESO II-Betriebe- und Umweltinformationsgesetz (Bgld. ISUG), LGBl. Nr. 8/2007, unter Mitanwendung der im ersten Spiegelstrich genannten landesrechtlichen Bestimmungen genehmigt wurden,
+    - - die von den zuständigen Behörden gemäß den Bestimmungen des Bgld. Jagdgesetzes 2017, LGBl. Nr. 24/2017, in der jeweils geltenden Fassung, des Burgenländischen Natur- und Landschaftspflegegesetzes (NG 1990), LGBl. Nr. 27/1991, in der jeweils geltenden Fassung, oder des Gesetzes über den Nationalpark Neusiedler See - Seewinkel (NPG 1992), LGBl. Nr. 28/1993, in der jeweils geltenden Fassung, genehmigt wurden, oder
+    - - im Rahmen eines Verfahrens nach dem Umweltverträglichkeitsprüfungsgesetz 2000 (UVP-G 2000), BGBl. Nr. 697/1993, in der Fassung des Gesetzes BGBl. I Nr. 80/2018, oder dem Abfallwirtschaftsgesetz 2002 (AWG 2002), BGBl. I Nr. 102, in der Fassung des Gesetzes BGBl. I Nr. 73/2018, oder dem Burgenländischen IPPC-Anlagen-, SEVESO II-Betriebe- und Umweltinformationsgesetz (Bgld. ISUG), LGBl. Nr. 8/2007, in der jeweils geltenden Fassung, unter Mitanwendung der im ersten Spiegelstrich genannten landesrechtlichen Bestimmungen genehmigt wurden,
 wobei die Erheblichkeit der Auswirkungen mit Bezug auf den Ausgangszustand unter Berücksichtigung der Kriterien gemäß Anhang 2 zu ermitteln ist, und
   - b) jede Schädigung des Bodens, das ist jede Bodenverunreinigung, die ein erhebliches Risiko einer Beeinträchtigung der menschlichen Gesundheit auf Grund einer direkten oder indirekten Einbringung von Stoffen, Zubereitungen, Organismen oder Mikroorganismen in, auf oder unter den Grund verursacht.
 - 2. Als Schaden oder Schädigung gilt eine direkt oder indirekt eintretende, feststellbare, nachteilige Veränderung einer natürlichen Ressource oder Beeinträchtigung der Funktion einer natürlichen Ressource.
@@ -86,11 +86,11 @@ Der Erhaltungszustand eines natürlichen Lebensraums wird als günstig erachtet,
 - 14. Als Ausgangszustand gilt der im Zeitpunkt des Schadenseintritts bestehende Zustand der natürlichen Ressourcen und Funktionen, der bestanden hätte, wenn der Umweltschaden nicht eingetreten wäre, und der anhand der besten verfügbaren Informationen ermittelt wird.
 - 15. Als Wiederherstellung einschließlich natürlicher Wiederherstellung gilt im Falle von geschützter Arten und natürlicher Lebensräume die Rückführung von geschädigten natürlichen Ressourcen oder beeinträchtigten Funktionen in den Ausgangszustand und im Falle einer Schädigung des Bodens die Beseitigung jedes erheblichen Risikos einer Beeinträchtigung der menschlichen Gesundheit.
 - 16. Als Kosten im Sinne dieses Gesetzes gelten die durch die Notwendigkeit einer ordnungsgemäßen und wirksamen Durchführung dieses Gesetzes gerechtfertigten Kosten einschließlich der Kosten für die Prüfung eines Umweltschadens, einer unmittelbaren Gefahr eines solchen Schadens, von alternativen Maßnahmen sowie der Verwaltungs- und Verfahrenskosten und der Kosten für die Durchsetzung der Maßnahmen, der Kosten für die Datensammlung, sonstiger Gemeinkosten, Finanzierungskosten sowie der Kosten für Aufsicht und Überwachung.
-- 17. Als Vogelschutz-Richtlinie gilt die Richtlinie 79/409/EWG über die Erhaltung der wildlebenden Vogelarten, ABl. Nr. L 103 vom 25.04.1979 S 1, in der Fassung der Richtlinie 2008/102/EG, ABl. Nr. L 323 vom 03.12.2008 S 31.
-- 18. Als FFH-Richtlinie gilt die Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen, ABl. Nr. L 206 vom 22.07.1992 S 7, in der Fassung der Richtlinie 2006/105/EG, ABl. Nr. L 363 vom 20.12.2006 S 368.
+- 17. Als Vogelschutz-Richtlinie gilt die Richtlinie 2009/147/EG über die Erhaltung der wildlebenden Vogelarten, ABl. Nr. L 20 vom 26.01.2010 S. 7, in der Fassung der Richtlinie 2013/17/EU, ABl. Nr. L 158 vom 10.06.2013 S. 193.
+- 18. Als FFH-Richtlinie gilt die Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen, ABl. Nr. L 206 vom 22.07.1992 S. 7, in der Fassung der Richtlinie 2013/17/EU, ABl. Nr. L 158 vom 10.06.2013 S. 193.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40009880","since":"2010-01-12"} -->
+<!-- {"label":"§ 5","id":"LBG40020779","since":"2019-04-10","amended_by":"LGBl. Nr. 28/2019"} -->
 
 **§ 5**
 **Vermeidungstätigkeit**
@@ -98,12 +98,12 @@ Der Erhaltungszustand eines natürlichen Lebensraums wird als günstig erachtet,
 (2) Kann die unmittelbare Gefahr eines Umweltschadens trotz der Ergreifung der nach Abs. 1 gebotenen Vermeidungsmaßnahmen nicht abgewendet werden, hat die Betreiberin oder der Betreiber unverzüglich die Behörde über alle bedeutsamen Aspekte des Sachverhalts zu verständigen.
 (3) Bestehen für die Behörde Anhaltspunkte für die Annahme, dass die unmittelbare Gefahr eines Umweltschadens bestehen könnte, ist sie berechtigt, von jeder als Verursacherin in Betracht kommenden Betreiberin oder von jedem als Verursacher in Betracht kommenden Betreiber Auskünfte über alle bedeutsamen Aspekte des Sachverhalts zu verlangen und zu diesem Zweck auch Liegenschaften und Anlagen durch ihre Organe zu betreten, zu untersuchen und Proben zu entnehmen. Die Aufsichts-, Kontroll- und Untersuchungsbefugnisse nach anderen Verwaltungsvorschriften bleiben unberührt.
 (4) Wenn die zur Abwendung der unmittelbaren Gefahr eines Umweltschadens erforderlichen Maßnahmen nicht, nicht ausreichend oder nicht rechtzeitig getroffen werden, so hat die Behörde die entsprechenden Maßnahmen der Betreiberin oder dem Betreiber aufzutragen oder bei Gefahr in Verzug unmittelbar anzuordnen und gegen Ersatz der Kosten durch die Betreiberin oder den Betreiber nötigenfalls unverzüglich durchführen zu lassen.
-(5) Maßnahmen, die Gegenstand einer behördlichen Anordnung oder eines behördlichen Auftrags gemäß Abs. 4 sind, bedürfen keiner Bewilligung nach landesrechtlichen Vorschriften. § 72 Wasserrechtsgesetz 1959 (WRG 1959), BGBl. Nr. 215, zuletzt geändert durch das Gesetz BGBl. I Nr. 123/2006, findet sinngemäß Anwendung.
+(5) Maßnahmen, die Gegenstand einer behördlichen Anordnung oder eines behördlichen Auftrags gemäß Abs. 4 sind, bedürfen keiner Bewilligung nach landesrechtlichen Vorschriften. § 72 Wasserrechtsgesetz 1959 (WRG 1959), BGBl. Nr. 215, zuletzt geändert durch das Gesetz BGBl. I Nr. 73/2018, findet sinngemäß Anwendung.
 (6) Fällt die unmittelbare Gefahr eines Umweltschadens in den Anwendungsbereich dieses Gesetzes, gelten die vorerst nach anderen umweltrechtlichen Vorschriften ergriffenen behördlichen Maßnahmen zur Vermeidung der Gefahr als Maßnahmen im Sinne dieser Bestimmung.
 (7) Maßnahmen, die Gegenstand einer behördlichen Anordnung oder eines behördlichen Auftrags nach § 5 Abs. 4 B-UHG sind, bedürfen keiner Bewilligung nach landesrechtlichen Vorschriften.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40009881","since":"2010-01-12"} -->
+<!-- {"label":"§ 6","id":"LBG40020780","since":"2019-04-10","amended_by":"LGBl. Nr. 28/2019"} -->
 
 **§ 6**
 **Sanierungstätigkeit**
@@ -113,18 +113,18 @@ Der Erhaltungszustand eines natürlichen Lebensraums wird als günstig erachtet,
 - 3. die erforderlichen Sanierungsmaßnahmen gemäß § 7 zu ergreifen.
 (2) Bestehen für die Behörde Anhaltspunkte für die Annahme, dass ein Umweltschaden eingetreten sein könnte, kann sie von jeder als Verursacherin in Betracht kommenden Betreiberin oder von jedem als Verursacher in Betracht kommenden Betreiber alle zur Beurteilung der Situation erforderlichen Auskünfte verlangen und zu diesem Zweck auch Liegenschaften und Anlagen durch ihre Organe betreten, untersuchen und Proben entnehmen. Die Aufsichts-, Kontroll- und Untersuchungsbefugnisse nach anderen Verwaltungsvorschriften bleiben unberührt.
 (3) Ist ein Umweltschaden eingetreten und werden die erforderlichen Vorkehrungen gemäß Abs. 1 Z 2 oder die erforderlichen Sanierungsmaßnahmen gemäß Abs. 1 Z 3 nicht, nicht ausreichend oder nicht rechtzeitig getroffen, so hat die Behörde der Betreiberin oder dem Betreiber die entsprechenden Vorkehrungen oder Maßnahmen aufzutragen oder bei Gefahr in Verzug unmittelbar anzuordnen und gegen Ersatz der Kosten durch die Betreiberin oder den Betreiber nötigenfalls unverzüglich durchführen zu lassen.
-(4) Maßnahmen, die Gegenstand einer behördlichen Anordnung oder eines behördlichen Auftrags gemäß Abs. 3 sind, bedürfen keiner Bewilligung nach landesrechtlichen Vorschriften. § 72 Wasserrechtsgesetz 1959 (WRG 1959), BGBl. Nr. 215, zuletzt geändert durch das Gesetz BGBl. I Nr. 123/2006, findet sinngemäß Anwendung.
+(4) Maßnahmen, die Gegenstand einer behördlichen Anordnung oder eines behördlichen Auftrags gemäß Abs. 3 sind, bedürfen keiner Bewilligung nach landesrechtlichen Vorschriften. § 72 Wasserrechtsgesetz 1959 (WRG 1959), BGBl. Nr. 215, zuletzt geändert durch das Gesetz BGBl. I Nr. 73/2018, findet sinngemäß Anwendung.
 (5) Maßnahmen, die Gegenstand einer behördlichen Anordnung oder eines behördlichen Auftrags nach § 6 Abs. 3 B-UHG sind, bedürfen keiner Bewilligung nach landesrechtlichen Vorschriften.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40009882","since":"2010-01-12"} -->
+<!-- {"label":"§ 7","id":"LBG40020781","since":"2019-04-10","amended_by":"LGBl. Nr. 28/2019"} -->
 
 **§ 7**
 **Bestimmung von Sanierungstätigkeit**
 (1) Ist eine Schädigung geschützter Arten oder natürlicher Lebensräume eingetreten, hat die Betreiberin oder der Betreiber mögliche Sanierungsmaßnahmen gemäß Anhang 3, ist eine Schädigung des Bodens eingetreten, hat die Betreiberin oder der Betreiber mögliche Sanierungsmaßnahmen gemäß Anhang 4 zu ermitteln. Die Betreiberin oder der Betreiber hat der Behörde die vorgesehenen Sanierungsmaßnahmen anzuzeigen, es sei denn, die Behörde ist bereits gemäß § 6 Abs. 3 tätig geworden.
 (2) Sind die gemäß Abs. 1 zweiter Satz angezeigten Maßnahmen nach Auffassung der Behörde nicht ausreichend, um die betreffenden Schadstoffe oder ihre Schadfaktoren unverzüglich zu kontrollieren, einzudämmen, zu beseitigen oder auf sonstige Weise zu behandeln und um weitere Umweltschäden und sonstige nachteilige Auswirkungen auf die menschliche Gesundheit oder eine weitere Beeinträchtigung von Funktionen hintanzuhalten, so hat die Behörde der Betreiberin oder dem Betreiber bei Umweltschäden an geschützten Arten oder natürlichen Lebensräumen die gemäß Anhang 3, bei Umweltschäden am Boden die gemäß Anhang 4 erforderlichen Maßnahmen aufzutragen. Solche Maßnahmen können auch über die von der Behörde nach § 5 Abs. 4 oder nach § 6 Abs. 3 getroffenen Anordnungen hinausgehen, wenn dies zur Erreichung der in Anhang 3 oder Anhang 4 festgelegten Ziele erforderlich ist.
 (3) Die Behörde hat den wesentlichen Inhalt der angezeigten und der von ihr angeordneten Sanierungsmaßnahmen entsprechend zu veröffentlichen. Sie hat bekannte Beteiligte (Betroffene) tunlichst persönlich zu informieren und rechtzeitig eingelangte Stellungnahmen zu berücksichtigen.
-(4) Maßnahmen, die Gegenstand einer behördlichen Anordnung oder eines behördlichen Auftrags gemäß Abs. 2 sind, bedürfen keiner Bewilligung nach landesrechtlichen Vorschriften. § 72 Wasserrechtsgesetz 1959 (WRG 1959), BGBl. Nr. 215, zuletzt geändert durch das Gesetz BGBl. I Nr. 123/2006, findet sinngemäß Anwendung.
+(4) Maßnahmen, die Gegenstand einer behördlichen Anordnung oder eines behördlichen Auftrags gemäß Abs. 2 sind, bedürfen keiner Bewilligung nach landesrechtlichen Vorschriften. § 72 Wasserrechtsgesetz 1959 (WRG 1959), BGBl. Nr. 215, zuletzt geändert durch das Gesetz BGBl. I Nr. 73/2018, findet sinngemäß Anwendung.
 (5) Maßnahmen, die Gegenstand einer behördlichen Anordnung oder eines behördlichen Auftrags nach § 7 Abs. 2 B-UHG sind, bedürfen keiner Bewilligung nach landesrechtlichen Vorschriften.
 (6) Sind mehrere Schädigungen geschützter Arten und natürlicher Lebensräume oder des Bodens in der Weise eingetreten, dass die Behörde nicht gewährleisten kann, dass die erforderlichen Sanierungsmaßnahmen gleichzeitig ergriffen werden, so hat die Behörde zu entscheiden, welcher Schaden zuerst zu sanieren ist. Dabei hat sie insbesondere Art, Ausmaß und Schwere der einzelnen Schadensfälle und Risiken für die menschliche Gesundheit sowie die Möglichkeit einer Rückführung des Bestands geschützter Arten oder der natürlichen Lebensräume oder des Bodens in den jeweiligen Ausgangszustand durch den natürlichen Lauf der Dinge zu berücksichtigen.
 (7) Fällt ein Umweltschaden in den Anwendungsbereich dieses Gesetzes, gelten die vorerst nach anderen umweltrechtlichen Vorschriften des Landes ergriffenen behördlichen Maßnahmen zur Verringerung oder Sanierung der Gefahr als Maßnahmen im Sinne dieser Bestimmung.
@@ -166,14 +166,20 @@ Die Betreiberin oder der Betreiber hat unter denselben Voraussetzungen Anspruch 
 (4) Besondere staatsvertragliche Regelungen bleiben unberührt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40009886","since":"2010-01-12"} -->
+<!-- {"label":"§ 11","id":"LBG40020782","since":"2019-04-10","amended_by":"LGBl. Nr. 28/2019"} -->
 
 **§ 11**
 **Umweltbeschwerde**
-(1) Natürliche oder juristische Personen, die durch einen eingetretenen Umweltschaden in ihren Rechten in Bezug auf den Boden verletzt werden können, können die Bezirksverwaltungsbehörde, in deren örtlichem Wirkungsbereich die behauptete Schädigung eingetreten ist, in einer schriftlichen Beschwerde dazu auffordern im Sinne des § 6 und des § 7 Abs. 2 tätig zu werden. Das Recht zur Umweltbeschwerde in Bezug auf eine Schädigung geschützter Arten und natürlicher Lebensräume sowie in Bezug auf eine Schädigung des Bodens steht auch der Burgenländischen Landesumweltanwaltschaft und jenen Umweltschutzorganisationen zu, die gemäß § 19 Abs. 7 Umweltverträglichkeitsprüfungsgesetz 2000 (UVP-G 2000), BGBl. Nr. 697/1993, zuletzt geändert durch das Gesetz BGBl. I. Nr. 2/2008, anerkannt und im Burgenland zur Ausübung der Parteirechte befugt sind.
-(2) Als Rechte im Sinne von Abs. 1 erster Satz gelten der Schutz der Gesundheit von Menschen, das Eigentum oder sonstige dingliche Rechte an einer betroffenen Liegenschaft, nicht jedoch die Möglichkeit eine bloße Minderung des Verkehrswerts.
-(3) In der Beschwerde ist unter Beifügung der sachlichen Informationen und Daten das Vorliegen der Voraussetzungen gemäß Abs. 1 glaubhaft zu machen. Sofern sie nicht selbst zuständig ist, hat die angerufene Behörde die Beschwerde unverzüglich an die nach § 9 zuständige Behörde weiterzuleiten und die Beschwerdeführerin oder den Beschwerdeführer davon zu unterrichten.
-(4) Gelangt die Behörde zur Auffassung, dass keine Beschwerdeberechtigung im Sinne der Abs. 1 und 2 gegeben ist, kein Umweltschaden vorliegt oder alle erforderlichen Vorkehrungen oder Sanierungsmaßnahmen bereits getroffen wurden, so ist hierüber ein Bescheid zu erlassen.
+(1) Natürliche oder juristische Personen, die durch einen eingetretenen Umweltschaden
+- 1. in ihren Rechten im Sinne des Abs. 2 verletzt werden können,
+- 2. dadurch betroffen sind, dass sie in der Nutzung der natürlichen Ressourcen oder in der Nutzung der Funktionen der betroffenen natürlichen Ressourcen erheblich eingeschränkt werden können oder
+- 3. ein ausreichendes Interesse an einem Verfahren gemäß §§ 6 und 7 Abs. 2 haben,
+können die Bezirksverwaltungsbehörde, in deren örtlichem Wirkungsbereich der behauptete Umweltschaden eingetreten ist, in einer schriftlichen Umweltbeschwerde dazu auffordern, im Sinne des §§ 6 und des 7 Abs. 2 tätig zu werden. Ausreichendes Interesse im Sinne der Z 3 haben die Burgenländische Landesumweltanwaltschaft und jene Umweltschutzorganisationen, die gemäß § 19 Abs. 7 Umweltverträglichkeitsprüfungsgesetz 2000 - UVP-G 2000, BGBl. Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, anerkannt und im Burgenland zur Ausübung der Parteirechte befugt sind.
+(2) Als Rechte im Sinne des Abs. 1 erster Satz gelten
+- 1. der Schutz des Lebens und der Gesundheit von Menschen sowie
+- 2. in Bezug auf den Boden: das Eigentum oder sonstige dingliche Rechte an einer betroffenen Liegenschaft, nicht jedoch die Möglichkeit einer bloßen Minderung des Verkehrswerts.
+(3) In der Umweltbeschwerde ist unter Beifügung der sachlichen Informationen und Daten das Vorliegen der Voraussetzungen nach Abs. 1 glaubhaft zu machen. Sofern sie nicht selbst zuständig ist, hat die angerufene Behörde die Umweltbeschwerde unverzüglich an die nach § 9 zuständige Bezirksverwaltungsbehörde weiterzuleiten und die Beschwerdeführerin oder den Beschwerdeführer davon zu unterrichten.
+(4) Gelangt die Behörde zur Auffassung, dass keine Beschwerdeberechtigung im Sinne der Abs. 1 und 2 gegeben ist, kein Umweltschaden vorliegt oder alle erforderlichen Vorkehrungen oder Sanierungsmaßnahmen bereits getroffen wurden, so ist hierüber ein Bescheid zu erlassen. Gegen einen solchen Bescheid steht der Burgenländischen Landesumweltanwaltschaft sowie den Umweltschutzorganisationen gemäß Abs. 1 letzter Satz das Recht der Beschwerde an das Landesverwaltungsgericht zu.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40009887","since":"2010-01-12"} -->
@@ -217,16 +223,17 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 - 3. Richtlinie 2009/31/EG über die geologische Speicherung von Kohlendioxid und zur Änderung der Richtlinie 85/337/EWG des Rates sowie der Richtlinien 2000/60/EG, 2001/80/EG, 2004/35/EG, 2006/12/EG und 2008/1/EG des Europäischen Parlaments und des Rates sowie der Verordnung (EG) Nr. 1013/2006, ABl. Nr. L 140 vom 05.06.2009 S 114.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40015793","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 16","id":"LBG40020783","since":"2019-04-10","amended_by":"LGBl. Nr. 28/2019"} -->
 
 **§ 16**
 **Inkrafttreten und Übergangsbestimmungen**
-(1) Dieses Gesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft, soweit nicht Abs. 2 Abweichendes regelt.
+(1) Dieses Gesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft, soweit nicht die folgenden Absätze Abweichendes regeln.
 (2) Dieses Gesetz ist nicht anzuwenden
 - 1. auf Schäden, die durch Emissionen, Ereignisse oder Vorfälle verursacht wurden, die vor dem Inkrafttreten dieses Gesetzes stattgefunden haben,
 - 2. auf Schäden, die durch Emissionen, Ereignisse oder Vorfälle verursacht wurden, die nach dem Inkrafttreten dieses Gesetzes stattgefunden haben, sofern sie auf eine Tätigkeit zurückzuführen sind, die unzweifelhaft vor dem Inkrafttreten dieses Gesetzes beendet war, und
 - 3. auf Schäden, wenn seit den schadensverursachenden Emissionen, Ereignissen oder Vorfällen mehr als 30 Jahre vergangen sind.
 (3) § 2 Abs. 3, § 8 Abs. 1 und 7 sowie § 14 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 13.
+(4) § 4 Z 1, 17 und 18, § 5 Abs. 5, § 6 Abs. 4, § 7 Abs. 4, § 11 sowie § 16 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 28/2019 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40009892","since":"2010-01-12"} -->
