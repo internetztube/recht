@@ -53,13 +53,13 @@ language_status: "official"
 (3) Die Funktionsperiode beträgt fünf Jahre.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40018747","since":"2017-03-17","amended_by":"LGBl. Nr. 9/2017"} -->
+<!-- {"label":"§ 4","id":"LBG40020784","since":"2019-04-10","amended_by":"LGBl. Nr. 27/2019"} -->
 
 **§ 4**
 **Vorstand des Burgenländischen Ökoenergiefonds**
 (1) Dem Vorstand gehören als Mitglieder mit beschließender Stimme an:
-- 1. die Landeshauptfrau oder der Landeshauptmann als Vorsitzende oder Vorsitzender,
-- 2. das für das Energiewesen zuständige Mitglied der Landesregierung,
+- 1. das für das Energiewesen zuständige Mitglied der Landesregierung als Vorsitzende oder Vorsitzender,
+- 2. das für die Wohnbauförderung zuständige Mitglied der Landesregierung,
 - 3. eine Vertreterin oder ein Vertreter der Wirtschaftskammer Burgenland,
 - 4. eine Vertreterin oder ein Vertreter der Kammer für Arbeiter und Angestellte für das Burgenland und
 - 5. eine Expertin oder ein Experte auf dem Gebiet Energie- und Umweltmanagement der Fachhochschule Burgenland GmbH,
@@ -108,8 +108,9 @@ Zur Kuratorin oder zum Kurator des Burgenländischen Ökoenergiefonds wird die L
 Der Burgenländische Ökoenergiefonds ist aufzulösen, wenn einer der im § 20 Burgenländischen Stiftungs- und Fondsgesetz, LGBl. Nr. 37/1995, genannten Auflösungsgründe eintritt. Ein sonstiges, bei Auflösung des Burgenländischen Ökoenergiefonds noch vorhandenes, Fondsvermögen ist auf einen gemeinnützigen Rechtsträger zu übertragen, der ähnliche Zwecke wie dieser Fonds verfolgt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40018749","since":"2017-03-17","amended_by":"LGBl. Nr. 9/2017"} -->
+<!-- {"label":"§ 9","id":"LBG40020785","since":"2019-04-10","amended_by":"LGBl. Nr. 27/2019"} -->
 
 **§ 9**
 **Inkrafttreten**
-§ 2 Abs. 1 Z 1, § 4 Abs. 1 Z 2, 5 bis 7 und § 5 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 9/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(1) § 2 Abs. 1 Z 1, § 4 Abs. 1 Z 2, 5 bis 7 und § 5 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 9/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 4 Abs. 1 Z 1 und Z 2 treten in der Fassung des Gesetzes LGBl. Nr. 27/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
