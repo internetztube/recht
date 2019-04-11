@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Baugesetz 1997
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40014175","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
+<!-- {"label":"§ 1","id":"LBG40020725","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **I. Abschnitt**
 **Allgemeines**
@@ -27,10 +27,25 @@ language_status: "official"
 - 4. Bauwerke im Zusammenhang mit Ver- und Entsorgungsleitungen, ausgenommen Gebäude und Abwasserreinigungsanlagen,
 - 5. militärische Bauwerke, ausgenommen Gebäude,
 - 6. Bauwerke, ausgenommen Gebäude, für die Bewilligungen nach den wasserrechtlichen, forstrechtlichen oder schifffahrtsrechtlichen Vorschriften erforderlich sind,
-- 7. Sonnenkollektoren und Photovoltaikanlagen bis 5 kW Engpassleistung, die bei Gebäuden der Gebäudeklassen 1 und 2 parallel zu Dach- oder Wandflächen auf diesen aufliegen oder in diese eingefügt sind.
+- 7. Sonnenkollektoren und Photovoltaikanlagen bis 10 kW Engpassleistung, die bei Gebäuden der Gebäudeklasse 1, 2 und 3 parallel zu Dach- oder Wandflächen auf diesen aufliegen oder in diese eingefügt sind,
+- 8. Anlagen zur Erzeugung von elektrischer Energie sofern eine entsprechende Widmung vorliegt und diese Anlagen einer Genehmigungspflicht nach dem Burgenländischen Elektrizitätswesengesetz 2006, LGBl. Nr. 59/2006, in der jeweils geltenden Fassung, unterliegen, sowie Gas-, Erdöl-, Fernwärmeleitungen und elektrische Leitungsanlagen,
+- 9. Baustelleneinrichtungen samt Bautafeln für die Dauer der Bauphase,
+- 10. Gruften und Grabstellen, die dem Burgenländischen Leichen- und Bestattungswesengesetz 2019, LGBl. Nr. 76/2018, in der jeweils geltenden Fassung, unterliegen,
+- 11. Wartehäuschen, Haltestellenüberdachungen sowie Telefonzellen,
+- 12. Verkaufseinrichtungen auf öffentlichen Verkehrsflächen bis 25 m² Brutto-Grundfläche mit Ausnahme von Gebäuden,
+- 13. Marterl und ähnliche sakrale Einrichtungen sowie Brauchtumseinrichtungen (Maibaum, Weihnachtsbaum),
+- 14. Kinderspielplätze und Spielplatzeinrichtungen,
+- 15. der Gartengestaltung dienende Bauvorhaben wie Zierbrunnen, Gartenteiche, Steingärten, nicht überdachte Pergolen, Hochbeete, Grillkamine und dgl.,
+- 16. Fahnenstangen bis zu 8 m Höhe,
+- 17. Markisen und Außenjalousien,
+- 18. Bienenstände,
+- 19. Ladestationen für Elektrofahrzeuge,
+- 20. Jagdreviereinrichtungen (zB Hochstände, Hochsitze, Futterstellen und dgl.) mit Ausnahme von Gebäuden,
+- 21. Wohnwägen und Mobilheime, die dem Burgenländischen Camping- und Mobilheimplatzgesetz, LGBl. Nr. 44/1982, in der jeweils geltenden Fassung, unterliegen,
+- 22. Werbe- und Ankündigungseinrichtungen von Wählergruppen, die sich an der Wahlwerbung für die Wahl zu einem allgemeinen Vertretungskörper oder zu den satzungsgebenden Organen einer gesetzlichen beruflichen Vertretung, für die Wahl zum Europäischen Parlament, des Bundespräsidenten oder für Volksabstimmungen, Volksbegehren und Volksbefragungen auf Grund landes- oder bundesgesetzlicher Vorschriften beteiligen, innerhalb von sechs Wochen vor dem Wahltag oder dem Tag der Volksabstimmung, der Volksbefragung oder des Volksbegehrens bis spätestens zwei Wochen danach.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40014176","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
+<!-- {"label":"§ 2","id":"LBG40020726","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 2**
 **Begriffsbestimmungen**
@@ -39,12 +54,20 @@ language_status: "official"
 (3) (Anm: entfallen mit LGBl. Nr. 53/2008)
 (4) Bauvorhaben sind die Errichtung, die Änderung oder der Abbruch von Bauwerken und damit im Zusammenhang stehende Maßnahmen die baupolizeiliche Interessen berühren sowie Niveauänderungen im Bauland, wenn diese die Höhe von 1m und eine Fläche von 100 m² überschreiten.
 (5) Ein Baugrundstück besteht aus einem Grundstück oder mehreren Grundstücken, die für Bauvorhaben vorgesehen und geeignet sind.
-(6) Bauwerber im Sinne dieses Gesetzes ist derjenige, in dessen Auftrag und auf dessen Kosten Bauvorhaben ausgeführt werden. Ist der Bauwerber nicht der Grundeigentümer des Baugrundstückes dann ist für Anträge nach §§ 16 bis 18 die Zustimmung des Grundeigentümers erforderlich.
+(6) Bauwerber im Sinne dieses Gesetzes ist derjenige, in dessen Auftrag und auf dessen Kosten Bauvorhaben ausgeführt werden. Ist der Bauwerber nicht der Grundeigentümer des Baugrundstückes dann ist für Anträge nach §§ 16 und 17 die Zustimmung des Grundeigentümers erforderlich.
 (7) Der Stand der Technik im Sinne dieses Gesetzes ist der auf den einschlägigen wissenschaftlichen Erkenntnissen beruhender Entwicklungsstand fortschrittlicher bautechnischer Verfahren, Einrichtungen und Bauweisen, deren Funktionstüchtigkeit erprobt oder sonst erwiesen ist.
-(8) Unter Beeinträchtigungen der Nachbarn im Sinne des § 3 Z 5 sind Einwirkungen durch Lärm, Geruch, Rauch, Staub, Erschütterungen und dergleichen zu verstehen; dazu zählen nicht Geräuscheinwirkungen von Kinderspielplätzen, Kinderbetreuungseinrichtungen oder Schulen für Schulpflichtige.
+(8) Unter Beeinträchtigungen der Nachbarn im Sinne des § 3 Z 5 sind Einwirkungen durch Lärm, Geruch, Rauch, Staub, Erschütterungen und dergleichen zu verstehen; dazu zählen nicht Geräuscheinwirkungen von Kinderspielplätzen, Kinderbetreuungseinrichtungen oder Schulen für Schulpflichtige. Keinen Immissionsschutz haben Eigentümer von Grundstücken im Grünland, wenn für dieses Grundstück noch keine Baugenehmigung für ein Gebäude mit Aufenthaltsraum erteilt wurde.
+(9) Ein Nebengebäude ist ein nicht für Wohnzwecke bestimmtes Gebäude, das aufgrund seiner Art, Größe und seines Verwendungszweckes einem anderen auf demselben Baugrundstück befindlichen Gebäude untergeordnet ist (Geräteschuppen, Gartenhäuschen und dgl.). Bei einer baulichen Verbindung eines Nebengebäudes mit dem Hauptgebäude liegt ein Nebengebäude dann vor, wenn die bauliche, optische sowie die funktionale Selbstständigkeit gegeben ist.
+(10) Ein Vorgarten ist der Grundstückteil zwischen der Grenze der öffentlichen Verkehrsfläche (Straßenfluchtlinie) und der vorderen Baulinie.
+(11) Ermittlung der Gebäudehöhe (Anlage 1):
+- 1. Bei einer Dachneigung bis einschließlich 45° ist die Gebäudehöhe von der Schnittlinie der jewieligen Gebäudefront mit dem verglichenen, gewachsenen Gelände bis zur Schnittlinie der Dachhaut, die auf der Außenwand aufliegt, zu messen. Das Gelände darf nur bis zu einem Höhenunterschied von 3m verglichen werden. Der von außen sichtbare höchste Punkt der Außenwand ist als Bezugspunkt anzunehmen, wenn sich daraus eine größere Höhe ergibt. Die der Dachform entsprechenden Giebelflächen bleiben außer Betracht.
+- 2. Bei einer Dachneigung über 45° ist die Gebäudehöhe so zu ermitteln, dass die Differenz der sich aus dieser Dachneigung ergebenden Firsthöhe zu einer sich aus einer Dachneigung von 45° ergebenden Firsthöhe der Gebäudehöhe nach Z 1 hinzuzurechnen ist.
+- 3. Zurückgesetzte Geschoße sind nicht auf die Gebäudehöhe anzurechnen, wenn sich alle Bauteile innerhalb eines Neigungswinkels von 45°, gemessen von der Schnittlinie der Dachhaut die auf der Außenwand aufliegt bzw. von dem von außen sichtbaren höchsten Punkt der Außenwand, der gemäß Z 1 als Bezugspunkt angenommen wurde, befinden.
+(12) Als verbaute Fläche gilt die senkrechte Projektion des Bauwerkes einschließlich aller raumbildenden oder raumergänzenden Vorbauten, wobei als raumbildend oder raumergänzend jene Bauteile gelten, die wenigstens zwei Wände oder eine Überdachung aufweisen. Davon ausgenommen sind untergeordnete Bauteile (zB Balkone, Dachvorsprünge, Schutzdächer und dgl.).
+(13) Unter der Änderung des Verwendungszweckes versteht man eine Änderung der Nutzung in Bezug auf die bisher genehmigte Verwendungsart.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40008530","since":"2008-07-01","amended_by":"LGBl. Nr. 53/2008"} -->
+<!-- {"label":"§ 3","id":"LBG40020727","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 3**
 **Zulässigkeit von Bauvorhaben (Baupolizeiliche Interessen)**
@@ -59,7 +82,7 @@ Bauvorhaben sind nur auf für die Bebauung geeigneten Grundstücken zulässig, w
   - e) Schallschutz,
   - f) Energieeinsparung und Wärmeschutz
 entsprechen.
-- 4. das Orts- oder Landschaftsbild nicht wesentlich beeinträchtigen,
+- 4. das Orts- oder Landschaftsbild nicht wesentlich beeinträchtigen sowie eingetragene Welterbestätten berücksichtigen,
 - 5. durch ihre bestimmungsgemäße Benützung eine Gefährdung oder das ortsübliche Ausmaß übersteigende Beeinträchtigungen der Nachbarn nicht erwarten lassen sowie
 - 6. verkehrsmäßig erschlossen sind und ihre Ver- und Entsorgung gewährleistet ist.
 
@@ -77,7 +100,7 @@ Bei Änderung von unter Denkmalschutz stehenden Bauten sowie von Kellergebäuden
 zulassen, wenn die Sicherheit von Personen hiedurch nicht gefährdet wird und die Einhaltung der in Betracht kommenden Bestimmungen aus Denkmalschutzgründen technisch unmöglich ist oder einen unverhältnismäßig hohen Mehraufwand erfordern würde.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40014177","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
+<!-- {"label":"§ 4","id":"LBG40020728","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 4**
 **Bauverordnung**
@@ -111,19 +134,19 @@ zulassen, wenn die Sicherheit von Personen hiedurch nicht gefährdet wird und di
     - aa) mindestens ein behindertengerechter Stellplatz für Personenkraftwagen für jeweils zehn angefangene Wohneinheiten vorgesehen werden,
     - bb) die stufenlose Erreichbarkeit von mindestens einem Drittel der Wohneinheiten oder der Einbau eines rollstuhlgerechten Personenaufzuges vorgesehen werden, wobei der Personenaufzug auf allen Ebenen niveaugleich erreichbar sein muss und die Aufstellflächen vor den Lifttüren ebenfalls rollstuhlgerecht dimensioniert sein müssen, sowie
     - cc) das unter sub.lit. bb angeführte niveaugleich erreichbare Drittel der Wohneinheiten bzw. ein Drittel der Wohneinheiten in den Wohnhausanlagen, in denen ein rollstuhlgerechter Personenaufzug im Sinne der sub.lit. bb eingebaut ist, dahingehend behindertengerecht ausgestaltet sein, dass jedenfalls die notwendigen Mindestbreiten der Gänge und Türen eingehalten werden und die Schaffung eines Sanitärraumes mit ausreichenden Bewegungsflächen durch Herausnahme einer nicht tragenden Zwischenwand möglich ist.
-(4) Bei Umbau-, Zubau- und Sanierungsmaßnahmen ist von den Mindestanforderungen nach Abs. 2 und 3 abzusehen, wenn das Verhältnis der Kosten zur Herstellung der Barrierefreiheit im Vergleich zu den Gesamtkosten unangemessen erscheint oder wenn hiedurch unbillige Härtefälle entstehen. Von den Mindestanforderungen betreffend die Errichtung barrierefreier Stellplätze für Personenkraftwagen ist abzusehen, wenn deren Errichtung auf Eigengrund entweder auf Grund der Grundstücksgröße oder Bebauungsweise nicht möglich oder auf Grund der Lage des Bauvorhabens, zB in einer Fußgängerzone, nicht zweckmäßig ist.
+(4) Bei Umbau-, Zubau- und Sanierungsmaßnahmen ist von den Mindestanforderungen nach Abs. 2 und 3 abzusehen, wenn das Verhältnis der Kosten zur Herstellung der Barrierefreiheit im Vergleich zu den Gesamtkosten unangemessen erscheint oder wenn hiedurch unbillige Härtefälle entstehen. Jedenfalls ist jedoch eine Verbesserung für die barrierefreie Zugänglichkeit von Bauvorhaben anzustreben. Von den Mindestanforderungen betreffend die Errichtung barrierefreier Stellplätze für Personenkraftwagen ist abzusehen, wenn deren Errichtung auf Eigengrund entweder auf Grund der Grundstücksgröße oder Bebauungsweise nicht möglich oder auf Grund der Lage des Bauvorhabens, zB in einer Fußgängerzone, nicht zweckmäßig ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40014178","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
+<!-- {"label":"§ 5","id":"LBG40020729","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 5**
 **Bebauungsweisen und Abstände**
-(1) Sofern Bebauungspläne/Teilbebauungspläne oder Bebauungsrichtlinien nicht vorliegen, hat die Baubehörde unter Berücksichtigung des Baubestandes und des Ortsbildes für ein Baugrundstück eine der folgenden Bebauungsweisen zuzulassen:
+(1) Sofern Bebauungspläne/Teilbebauungspläne oder Bebauungsrichtlinien nicht vorliegen, hat die Baubehörde unter Berücksichtigung des Baubestandes und des Ortsbildes für ein Baugrundstück folgende Bebauungsweisen zuzulassen:
 - 1. geschlossene Bebauung, wenn die Hauptgebäude in geschlossener Straßenfront beidseitig an die seitlichen Grundstücksgrenzen anzubauen sind,
 - 2. halboffene Bebauung, wenn die Hauptgebäude an einer seitlichen Grundstücksgrenze anzubauen sind und gegen die andere seitliche Grundstücksgrenze ein Abstand von mindestens 3 m einzuhalten ist,
 - 3. offene Bebauung, wenn gegen beide seitlichen Grundstücksgrenzen ein Abstand von mindestens 3 m einzuhalten ist.
 Für die offene Bebauungsweise ist eine Grundstücksbreite von mindestens 15 m erforderlich.
-(2) Bei allen Bebauungsweisen ist vom Hauptgebäude gegen die hintere Grundstücksgrenze ein Mindestabstand von 3 m einzuhalten. In der seitlichen und hinteren Abstandsfläche sind Nebengebäude und andere untergeordnete Bauten bis zu einer Außenwandhöhe von 3 m, bezogen auf das verglichene Gelände, und mit einer Dachneigung von höchstens 45° zulässig, sofern die maßgeblichen baupolizeilichen Interessen nicht verletzt werden.
+(2) Bei allen Bebauungsweisen ist vom Hauptgebäude gegen die hintere Grundstücksgrenze ein Mindestabstand von 3 m einzuhalten sofern das Baugrundstück nicht an mehr als einer Seite von öffentlichen Verkehrsflächen begrenzt wird. In der seitlichen und hinteren Abstandsfläche sind Nebengebäude und andere untergeordnete Bauten bis zu einer Außenwandhöhe von 3 m, bezogen auf das verglichene Gelände des Baugrundstückes, und mit einer Dachneigung von höchstens 45° zulässig, sofern die maßgeblichen baupolizeilichen Interessen nicht verletzt werden.
 (3) Die Baubehörde kann in Ausnahmefällen unter besonderer Berücksichtigung des Anrainerschutzes, der Baugestaltung und der örtlichen Gegebenheiten abweichend von den Bestimmungen der Abs. 1 und 2 die Abstände von Bauten zu den Grundstücksgrenzen durch die Festlegung von vorderen, seitlichen und hinteren Baulinien bestimmen, die auch als zwingende Baulinien festgelegt werden können. Baulinien sind die Grenzlinien, innerhalb derer Bauten errichtet werden dürfen; zwingende Baulinien sind jene Grenzlinien, an die anzubauen ist.
 (4) Wenn das Ortsbild und die Sicherheit von Personen und Sachen nicht beeinträchtigt werden, kann die Baubehörde das Vorspringen untergeordneter Bauteile, wie zB Erker, Balkone, Dachvorsprünge, Schutzdächer, Freitreppen, Terrassen und dergleichen über die Baulinie genehmigen.
 Fallen Straßenfluchtlinie und Baulinie zusammen, dürfen
@@ -200,7 +223,7 @@ nicht übersteigen.
 (3) Bei einer Änderung der Berechnungslänge des Grundstückes besteht Anspruch auf eine entsprechende Neubemessung des Kostenbeitrages. Wenn der Kostenbeitrag bereits geleistet wurde, ist im Falle einer Überzahlung diese ohne Zinsen rückzuerstatten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40014181","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
+<!-- {"label":"§ 11","id":"LBG40020730","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **III. Abschnitt**
 **Sonstige Beschränkungen des Eigentumsrechtes**
@@ -210,7 +233,7 @@ nicht übersteigen.
 (2) Gebäude und Grundstücke dürfen nicht in Anspruch genommen werden, wenn dadurch die bestimmungsgemäße Benützung des Gebäudes oder Grundstückes wesentlich erschwert würde.
 (3) Der Eigentümer ist mindestens zwei Wochen vor der Inanspruchnahme seines Grundstückes oder Gebäudes schriftlich zu verständigen.
 (4) Ist die vorübergehende Entfernung von Tafeln oder der Straßenbeleuchtung notwendig, hat der Eigentümer dies der Baubehörde mindestens zwei Wochen vorher anzuzeigen. Handelt es sich dabei um öffentliche Einrichtungen, die nicht von der Baubehörde angebracht wurden, hat die Baubehörde jene Stelle, die die öffentlichen Einrichtungen angebracht hat, unverzüglich zu benachrichtigen.
-(5) Der Eigentümer eines Gebäudes ist verpflichtet, auf seine Kosten die ihm von der Baubehörde bekanntgegebenen Orientierungsnummern in der durch diese bestimmten Weise anzubringen; weiters ist er verpflichtet, die Stiegenhäuser und die Wohnungen im Sinne des § 3 des Bundesgesetzes über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung BGBl. Nr. 125/2009, zu numerieren und zu kennzeichnen.
+(5) Der Eigentümer eines Gebäudes ist verpflichtet, auf seine Kosten die ihm von der Baubehörde bekanntgegebenen Orientierungsnummern in der durch diese bestimmten Weise anzubringen; weiters ist er verpflichtet, die Stiegenhäuser und die Wohnungen im Sinne des § 3 des Bundesgesetzes über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung BGBl. I Nr. 125/2009, zu numerieren und zu kennzeichnen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12006738","since":"1998-02-01"} -->
@@ -223,14 +246,14 @@ nicht übersteigen.
 (4) Nach Beendigung der Inanspruchnahme ist der frühere Zustand herzustellen und der Schaden, der trotz der Wiederherstellung des früheren Zustandes nicht beseitigt werden konnte, von jenem zu ersetzen, zu dessen Gunsten die Inanspruchnahme erfolgte. Der Bürgermeister hat die Entschädigung mit Bescheid festzusetzen. Die Bestimmungen des § 27 Abs. 3 und 4 des Burgenländischen Raumplanungsgesetzes, LGBl. Nr. 18/1969 in der jeweils geltenden Fassung, finden sinngemäß Anwendung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12006739","since":"1998-02-01"} -->
+<!-- {"label":"§ 13","id":"LBG40020731","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 13**
 **Pflege von Grundstücken im Bauland**
-Grundstücke im Bauland sind vom Eigentümer oder Nutzungsberechtigten in einem gepflegten, das Ortsbild nicht beeinträchtigenden und Personen oder Sachen nicht gefährdenden Zustand zu halten. Kommt der Eigentümer bzw. Nutzungsberechtigte dieser Verpflichtung trotz Anordnung binnen angemessener Frist nicht nach, so hat die Baubehörde die entsprechenden Maßnahmen auf seine Kosten durchführen zu lassen.
+Grundstücke im Bauland sind vom Eigentümer oder Nutzungsberechtigten in einem gepflegten, das Ortsbild nicht beeinträchtigenden und Personen oder Sachen nicht gefährdenden Zustand zu halten. Kommt der Eigentümer bzw. Nutzungsberechtigte einer dieser Verpflichtungen trotz Anordnung binnen angemessener Frist nicht nach, so hat die Baubehörde die entsprechenden Maßnahmen auf seine Kosten durchführen zu lassen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12006740","since":"1998-02-01"} -->
+<!-- {"label":"§ 14","id":"LBG40020732","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **IV. Abschnitt**
 **Bauverfahren**
@@ -241,36 +264,52 @@ Grundstücke im Bauland sind vom Eigentümer oder Nutzungsberechtigten in einem 
 - 1. Flächenwidmung des Baugrundstückes,
 - 2. Inhalt des Bebauungsplanes/Teilbebauungsplanes bzw. der Bebauungsrichtlinien,
 - 3. Bebauungsweise, Abstände, Baulinien, Geschoßanzahl, etc.
-(3) Die Baubehörde hat über die ihr schriftlich bekanntgegebenen Grundstücksteilungen oder Grundstückszusammenlegungen im Bauland auf Verlangen für die Vorlage beim Grundbuchsgericht eine Bestätigung darüber auszustellen, daß die betroffenen Grundstücke zur Gänze im Bauland liegen.
+(3) Grundstücksteilungen von bereits bebauten Baugrundstücken im Bauland sind vor ihrer Durchführung im Grundbuch vom Bauwerber oder Grundeigentümer der Behörde anzuzeigen. Die Baubehörde hat sich davon zu überzeugen ob
+- 1. durch die Grundstücksteilung bei bebauten Baugrundstücken kein Widerspruch zu bautechnischen Ausführungsbestimmungen dieses Gesetzes oder Verordnung (zB über die Beschaffenheit von Wänden an Grundstücksgrenzen) neu entsteht,
+- 2. die Verbindung der neugeformten Grundstücke mit einer öffentlichen Verkehrsfläche unmittelbar oder durch die Möglichkeit eines Fahr- und Leitungsrechtes gewährleistet ist und
+- 3. durch die nachträgliche Teilung von bereits bebauten Baugrundstücken kein Widerspruch zur bestehenden Bebauungsweise, zu geltenden Bebauungsplänen oder Teilbebauungsplänen sowie Bebauungsrichtlinien begründet wird.
+Dieser Meldung an die Behörde ist die Zustimmung aller von der Änderung betroffenen Grundstückseigentümer sowie ein von einem Vermessungsbefugten im Sinne des § 1 des Liegenschaftsteilungsgesetzes BGBl. Nr. 3/1930, in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013, verfasster Teilungsplan anzuschließen. Bei nichtvorliegen dieser Voraussetzungen ist die Grundstücksteilung zu untersagen.
+(4) Die Baubehörde hat über die ihr schriftlich bekanntgegebenen Grundstücksteilungen oder Grundstückszusammenlegungen im Bauland auf Verlangen für die Vorlage beim Grundbuchsgericht eine Bestätigung darüber auszustellen, daß die betroffenen Grundstücke zur Gänze im Bauland liegen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG12006741","since":"1998-02-01"} -->
+<!-- {"label":"§ 15","id":"LBG40020733","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 15**
 **Arten von Bauvorhaben**
 Im Bauverfahren werden folgende Arten von Bauvorhaben unterschieden:
 - 1. geringfügige Bauvorhaben (§ 16),
-- 2. anzeigepflichtige Bauvorhaben (§ 17),
-- 3. bewilligungspflichtige Bauvorhaben (§ 18).
+- 2. bewilligungspflichtige Bauvorhaben (§ 17).
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40014182","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
+<!-- {"label":"§ 16","id":"LBG40020734","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 16**
 **Geringfügige Bauvorhaben**
-(1) Maßnahmen zur Erhaltung, Instandsetzung oder Verbesserung von Bauten und Bauteilen sowie sonstige Bauvorhaben, an denen keine baupolizeilichen Interessen (§ 3) bestehen, bedürfen keines Bauverfahrens, sind aber der Baubehörde vom Bauwerber spätestens 14 Tage vor Baubeginn schriftlich mitzuteilen.
-(2) Die Baubehörde hat in Zweifelsfällen schriftlich festzustellen, ob ein geringfügiges Bauvorhaben vorliegt oder ein Bauverfahren durchzuführen ist. Diese Feststellung hat auf Verlangen einer Partei (§ 21) in Bescheidform zu ergehen.
+(1) Maßnahmen zur Erhaltung, Instandsetzung oder Verbesserung von Bauten und Bauteilen sowie sonstige Bauvorhaben, bei welchen baupolizeiliche Interessen (§ 3) nicht wesentlich beeinträchtigt werden, bedürfen keines Bauverfahrens, sind aber der Baubehörde vom Bauwerber spätestens 14 Tage vor Baubeginn gemeinsam mit den zur Beurteilung notwendigen Unterlagen schriftlich mitzuteilen.
+(2) Die Baubehörde hat in Zweifelsfällen schriftlich festzustellen, ob ein geringfügiges Bauvorhaben vorliegt oder ein Bauverfahren durchzuführen ist. Diese Feststellung hat auf Verlangen einer Partei (§ 21) in Bescheidform zu ergehen. Dieses Verlangen ist spätestens vier Wochen nach Baubeginn bei der Baubehörde geltend zu machen. Das Verlangen auf Erlassung eines Feststellungsbescheides kann vom Nachbarn (§ 21 Abs. 1 Z 3) dann nicht mehr gestellt werden, wenn dieser nachweislich seine Zustimmungserklärung zum Bauvorhaben erteilt hat.
+(3) Als geringfügige Bauvorhaben gelten vorbehaltlich des Abs. 1 insbesondere
+- 1. das Anbringen und der Austausch von Antenneneinrichtungen an bereits bestehenden Fernmeldeanlagen,
+- 2. Schwimm- und Wasserbecken bis zu einer durchschnittlichen Tiefe von 1,8 m und einer Wasserfläche bis 50 m²,
+- 3. freistehende Bauten und Gebäude im Bauland sowie in der Widmungsart „Grünfläche-Hausgärten“ bis zu einer Brutto-Grundfläche bis 20 m²,
+- 4. Sockel bis 1 m sowie Einfriedungen bis 2 m Höhe,
+- 5. nachträgliche Wärmedämmungen, Fenstertausch, Kaminsanierung sowie Dachsanierungen,
+- 6. emissionsneutrale Umbauten und Verwendungszweckänderungen im Inneren von Gebäuden,
+- 7. freistehende bundeseigene Gebäude bis 50 m² Brutto-Grundfläche, die für das Sicherheitswesen erforderlich sind und nur befristet Verwendung finden,
+- 8. Balkon- und Loggienverglasungen,
+- 9. Folientunnel für Obst-, Pflanzen- und Gemüseanbau,
+- 10. Wärmepumpen im Freien und Klimaanlagen bis jeweils einem Betriebsgeräusch von maximal 35 dB,
+- 11. Werbeanlagen, Plakatwände und dgl.,
+- 12. Gebäude für Transformatoren und Gasdruckregelanlagen in standardisierter Fertigteilbauweise bis 50m² Brutto-Grundfläche,
+- 13. Parabolantennen bis zu einem Durchmesser von höchstens 80 cm sowie
+- 14. Vorhaben, die in Entsprechung eines behördlichen Auftrages ausgeführt werden und die Immissionen bei den Nachbarn nicht nachteilig beeinflussen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40015518","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 17","id":"LBG40020735","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 17**
-**Bauanzeige und Anzeigeverfahren**
-(1) Folgende Bauvorhaben sind, sofern sie nicht geringfügig sind (§ 16), der Baubehörde vor Baubeginn nach Maßgabe der nachstehenden Absätze anzuzeigen, wenn dafür nicht um Baubewilligung (§ 18) angesucht wird:
-- 1. die Errichtung und Änderung von Wohngebäuden bis zu einer Wohnnutzfläche von insgesamt 200 m² und der dazugehörenden Nebengebäude (z. B. Garagen, Gartenhäuschen) sowie von sonstigen Gebäuden bis zu einer Nutzfläche von insgesamt 200 m²,
-- 2. die Errichtung und Änderung von anderen Bauwerken als Gebäuden,
-- 3. die Änderung des Verwendungszweckes von Gebäuden.
-(2) Der Bauwerber hat bei der Baubehörde eine von ihm unterfertigte schriftliche Bauanzeige zu erstatten und gleichzeitig auf den Plänen die unterfertigten Zustimmungserklärungen (Angabe des Namens und Datums der Unterfertigung) der Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind (§ 21 Abs. 1 Z 3), und die für die baupolizeiliche Beurteilung des Bauvorhabens erforderlichen Unterlagen vorzulegen. Dazu gehören jedenfalls Baupläne (Lageplan 1 : 200 oder 1 : 500; Grundrisse, Ansichten und Querschnitte 1 : 100 oder 1 : 50) und Baubeschreibung in jeweils dreifacher Ausfertigung, ein letztgültiger Grundbuchsauszug (nicht älter als sechs Monate), ein Verzeichnis der Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind, und ein Energieausweis. Die Baubehörde kann erforderlichenfalls weitere Unterlagen abverlangen oder einfache Zeichnungen oder Beschreibungen für ausreichend befinden. Die Zustimmung der Miteigentümer ist dann nicht erforderlich, wenn es sich um Zu- oder Umbauten innerhalb eines Wohnungseigentumsobjekts im Sinne des § 2 Abs. 2 des Wohnungseigentumsgesetzes 2002, BGBl. I Nr. 70, in der Fassung des Gesetzes BGBl. I Nr. 124/2006, handelt.
+**Bewilligungsverfahren**
+(1) Für Bauvorhaben sowie Verwendungszweckänderungen, sofern sie nicht geringfügig sind (§ 16), ist vor Baubeginn bei der Baubehörde nach Maßgabe der folgenden Absätze um Baubewilligung anzusuchen.
+(2) Der Bauwerber hat bei der Baubehörde ein von ihm unterfertigtes schriftliches Ansuchen, um Baubewilligung einzubringen und gleichzeitig auf den Plänen die unterfertigten Zustimmungserklärungen (Angabe des Namens und Datums der Unterfertigung) der Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind (§ 21 Abs. 1 Z 3), und die für die baupolizeiliche Beurteilung des Bauvorhabens erforderlichen Unterlagen vorzulegen. Dazu gehören jedenfalls Baupläne (Lageplan 1 : 200 oder 1 : 500; Grundrisse, Ansichten und Querschnitte 1 : 100 oder 1 : 50) und Baubeschreibung, in der der vorgesehene Verwendungszweck anzugeben ist, in jeweils dreifacher Ausfertigung, ein letztgültiger Grundbuchsauszug (nicht älter als sechs Monate), ein Verzeichnis der Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind, ein ausgefülltes Datenblatt für das Gebäude- und Wohnungsregister im Sinne der Anlage zum Bundesgesetz über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 1/2013, und ein Energieausweis. Die Baubehörde kann erforderlichenfalls weitere Unterlagen abverlangen oder einfache Zeichnungen oder Beschreibungen für ausreichend befinden. Die Zustimmung der Miteigentümer ist dann nicht erforderlich, wenn es sich um Zu- oder Umbauten innerhalb eines Wohnungseigentumsobjekts im Sinne des § 2 Abs. 2 des Wohnungseigentumsgesetzes 2002, BGBl. I Nr. 70, in der Fassung des Gesetzes BGBl. I Nr. 124/2006, handelt.
 Ein Energieausweis ist in folgenden Fällen nicht erforderlich:
 - 1. bei Gebäuden, die nur frostfrei gehalten werden, dh. mit einer Raumtemperatur von nicht mehr als + 5°, sowie nichtkonditionierte Gebäude,
 - 2. bei provisorischen Gebäuden mit einer Nutzungsdauer bis einschließlich zwei Jahren,
@@ -281,43 +320,29 @@ Ein Energieausweis ist in folgenden Fällen nicht erforderlich:
 - 7. bei Umbauten im Inneren eines Gebäudes,
 - 8. Baudenkmäler und Gebäude, die als Teil eines ausgewiesenen Umfelds oder aufgrund ihres besonderen architektonischen oder historischen Werts offiziell geschützt sind, wenn die Einhaltung der Anforderungen eine unannehmbare Veränderung ihrer Eigenart oder ihrer äußeren Erscheinung bedeuten würde.
 Die Aussteller von Energieausweisen haben die Energieausweise gemäß den Bestimmungen des Bundesgesetzes über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung BGBl. I Nr. 125/2009, in der Energieausweisdatenbank zu registrieren.
+(2a) Diese Dokumente können, soweit technisch möglich, zusätzlich auch elektronisch eingebracht werden. Die Vorlage von Urkunden entfällt, wenn die zu beweisenden Tatsachen und Rechtsverhältnisse durch Einsicht in die der Baubehörde zur Verfügung stehenden Register festgestellt werden können.
 (3) Die Baupläne und Baubeschreibungen sind von einem befugten Planverfasser zu erstellen und vom Bauwerber und vom Planverfasser zu unterfertigen. Letzterer bestätigt mit seiner Unterschrift auch, daß durch das Bauvorhaben baupolizeiliche Interessen (§ 3) nicht verletzt werden.
-(4) Die Baubehörde hat innerhalb von sechs Wochen ab Einlangen der vollständigen Bauanzeige für das Bauvorhaben die Baufreigabe durch Anbringung des Freigabevermerkes (“Baufreigabe”, Bezeichnung der Behörde, Aktenzahl, Ort, Datum und Unterschrift) auf den maßgeblichen Einreichunterlagen auszusprechen, wenn
+(4) Ergibt die Prüfung des Bauvorhabens, dass
 - 1. die Baupläne und Baubeschreibungen von einem Ziviltechniker oder befugten Planverfasser erstellt und unterfertigt sind,
-- 2. die Zustimmungserklärungen der Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind vorliegen und
-- 3. die nach Art bzw. Verwendungszweck des Bauvorhabens gemäß § 3 maßgeblichen baupolizeilichen Interessen offensichtlich nicht verletzt werden.
-(5) Die Baubehörde hat dem Bauwerber zwei Ausfertigungen der mit dem Freigabevermerk versehenen Einreichunterlagen nachweislich zuzustellen und die Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind von der Baufreigabe zu verständigen. Nach der Zustellung darf mit dem Bauvorhaben begonnen werden. Die Baufreigabe gilt als Baubewilligung.
-(6) Die Baubehörde hat den Bauwerber binnen sechs Wochen unter Angabe des Grundes aufzufordern, um Baubewilligung (§ 18) anzusuchen, wenn
-- 1. die Baufreigabe nicht erteilt werden kann (Abs. 4) oder mit Auflagen, Bedingungen oder Befristungen zu verbinden wäre oder
-- 2. sonstige Gründe vorliegen, die die Durchführung eines Baubewilligungsverfahrens erfordern.
+- 2. die Zustimmungserklärungen der Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind, vorliegen,
+- 3. die nach Art bzw. Verwendungszweck des Bauvorhabens gemäß § 3 maßgeblichen baupolizeilichen Interessen nicht wesentlich verletzt werden und
+- 4. keine sonstigen Gründe vorliegen, die die Durchführung einer mündlichen Verhandlung erfordern,
+hat die Baubehörde die Baubewilligung - erforderlichenfalls unter Auflagen, Bedingungen oder Befristungen - innerhalb von acht Wochen ab Einlangen der vollständigen Einreichunterlagen mit Bescheid zu erteilen.
+(5) Der Baubewilligungsbescheid ist dem Bauwerber zuzustellen. Diesem sind gleichzeitig mit dem Bescheid zwei mit einem Bewilligungsvermerk („Baubewilligung“, Bezeichnung der Behörde, Aktenzahl, Ort, Datum und Unterschrift) versehene Ausfertigungen der Baupläne und Baubeschreibungen zurück-zustellen, wobei eine auf der Baustelle aufzulegen ist. Mit der Bauausführung darf erst begonnen werden, wenn die Baubewilligung in Rechtskraft erwachsen ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40014184","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
+<!-- {"label":"§ 18","id":"LBG40020736","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 18**
-**Baubewilligung und Bewilligungsverfahren**
-(1) Für Bauvorhaben, die nicht geringfügig sind (§ 16 Abs. 1), ist vor Baubeginn - sofern keine Bauanzeige gemäß § 17 erfolgt - bei der Baubehörde nach Maßgabe der folgenden Absätze um Baubewilligung anzusuchen. Der Baubewilligungspflicht unterliegen jedenfalls die Errichtung und Änderung von Wohngebäuden über 200 m² Wohnnutzfläche sowie aller anderen Gebäude über 200 m² Nutzfläche.
-(2) Der Bauwerber hat dem von ihm unterfertigten schriftlichen Ansuchen die für die baupolizeiliche Beurteilung des Bauvorhabens erforderlichen Unterlagen anzuschließen. Dazu gehören jedenfalls Baupläne (Lageplan 1 : 200 oder 1 : 500; Grundrisse, Ansichten und Querschnitte 1 : 100 oder 1 : 50) und Baubeschreibung in jeweils dreifacher Ausfertigung, ein letztgültiger Grundbuchsauszug (nicht älter als sechs Monate), ein Verzeichnis der Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind, und ein Energieausweis. Die Baupläne und Baubeschreibungen sind von einem befugten Planverfasser zu erstellen und vom Bauwerber und vom Planverfasser zu unterfertigen. Die Baubehörde kann erforderlichenfalls weitere Unterlagen abverlangen oder einfache Zeichnungen oder Beschreibungen für ausreichend befinden. Die Zustimmung der Miteigentümer ist dann nicht erforderlich, wenn es sich um Zu- oder Umbauten innerhalb eines Wohnungseigentumsobjekts im Sinne des § 2 Abs. 2 des Wohnungseigentumsgesetzes 2002, BGBl. I Nr. 70, in der Fassung des Gesetzes BGBl. I Nr. 124/2006, handelt.
-Ein Energieausweis ist in folgenden Fällen nicht erforderlich:
-- 1. bei Gebäuden, die nur frostfrei gehalten werden, dh. mit einer Raumtemperatur von nicht mehr als + 5°, sowie nichtkonditionierte Gebäude,
-- 2. bei provisorischen Gebäuden mit einer Nutzungsdauer bis einschließlich zwei Jahren,
-- 3. bei Wohngebäuden, die nach ihrer Art nur für die Benutzung während eines begrenzten Zeitraumes je Kalenderjahr bestimmt sind und deren voraussichtlicher Energiebedarf wegen dieser eingeschränkten Nutzungszeit unter einem Viertel des Energiebedarfs bei ganzjähriger Benutzung liegt,
-- 4. bei Gebäuden für Industrieanlagen und Werkstätten sowie landwirtschaftlichen Nutzgebäuden, bei denen jeweils der überwiegende Anteil der Energie für die Raumheizung und Raumkühlung jeweils durch Abwärme abgedeckt wird, die unmittelbar im Gebäude entsteht,
-- 5. bei Gebäuden, die für Gottesdienst und religiöse Zwecke genutzt werden,
-- 6. bei Gebäuden sowie Aus-, Auf- und Zubauten mit einer konditionierten Netto-Grundfläche von weniger als 50 m²,
-- 7. bei Umbauten im Inneren eines Gebäudes,
-- 8. Baudenkmäler und Gebäude, die als Teil eines ausgewiesenen Umfelds oder aufgrund ihres besonderen architektonischen oder historischen Werts offiziell geschützt sind, wenn die Einhaltung der Anforderungen eine unannehmbare Veränderung ihrer Eigenart oder ihrer äußeren Erscheinung bedeuten würde.
-Die Aussteller von Energieausweisen haben die Energieausweise gemäß den Bestimmungen des Bundesgesetzes über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung BGBl. I Nr. 125/2009, in der Energieausweisdatenbank zu registrieren.
-(3) Dem Ansuchen um Erteilung einer Baubewilligung für ein Einkaufszentrum (§ 14 d Burgenländisches Raumplanungsgesetz) ist zusätzlich zu den Unterlagen nach Abs. 2 der rechtskräftige Bewilligungsbescheid gemäß § 14 d Burgenländisches Raumplanungsgesetz, LGBl. Nr. 18/1969 in der jeweils geltenden Fassung, anzuschließen.
-(4) Das Ansuchen um Baubewilligung ist ohne Durchführung einer Bauverhandlung abzuweisen, wenn sich schon aus dem Ansuchen ergibt, daß das Vorhaben unzulässig ist und die Gründe der Unzulässigkeit sich nicht beheben lassen.
-(5) Ist das Ansuchen nicht nach Abs. 4 abzuweisen, hat die Baubehörde eine mündliche Bauverhandlung vorzunehmen. Zur Bauverhandlung sind die Parteien (§ 21) sowie die zur baupolizeilichen Beurteilung des Bauvorhabens erforderlichen Sachverständigen und Planverfasser zu laden.
-(6) Bedarf ein Bauvorhaben auch nach anderen Rechtsvorschriften einer Bewilligung, ist die Bauverhandlung möglichst gleichzeitig mit den anderen Verhandlungen vorzunehmen.
-(7) Die Bauverhandlung hat der durch die Baubehörde bestimmte Verhandlungsleiter zu führen. Im Verlaufe der Bauverhandlung ist das Bauvorhaben einer baupolizeilichen Prüfung zu unterziehen, die sich insbesondere auf die Übereinstimmung des Bauvorhabens mit den Vorschriften dieses Gesetzes und den darauf beruhenden Verordnungen sowie die Berücksichtigung der Rechte der Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind (§ 21 Abs. 1 Z 3), zu erstrecken hat.
-(8) Ergeben sich im Zuge des Verfahrens Abänderungen an dem Bauvorhaben, die für sich allein einer Baubewilligung bedürfen, ist dem Bauwerber die Vorlage von abgeänderten Unterlagen aufzutragen und eine Bauverhandlung durchzuführen.
-(9) Über ein Ansuchen um Baubewilligung ist binnen drei Monaten mit schriftlichem Bescheid zu entscheiden.
-(10) Ergibt die Prüfung des Bauvorhabens, daß die gemäß § 3 maßgeblichen baupolizeilichen Interessen nicht verletzt werden, hat die Baubehörde die Baubewilligung - erforderlichenfalls unter Auflagen, Bedingungen oder Befristungen - mit Bescheid zu erteilen.
-(11) Der Baubewilligungsbescheid ist allen Parteien zuzustellen. Dem Bauwerber sind gleichzeitig mit dem Bescheid zwei mit einem Bewilligungsvermerk (“Baubewilligung”, Bezeichnung der Behörde, Aktenzahl, Ort, Datum und Unterschrift) versehene Ausfertigungen der Baupläne und Baubeschreibungen zurückzustellen, wobei eine auf der Baustelle aufzulegen ist. Mit der Bauausführung darf erst begonnen werden, wenn die Baubewilligung in Rechtskraft erwachsen ist.
-(12) Auf Verlangen der Bauwerberin oder des Bauwerbers ist von der Baubehörde eine Bestätigung darüber auszustellen, ob das Bauvorhaben im Sinne der auf Grund des § 4 Abs. 2 erlassenen Verordnung barrierefrei gestaltet ist.
+**Mündliche Bauverhandlung**
+(1) Liegen dem Ansuchen um Baubewilligung nicht sämtliche Zustimmungserklärungen (Angabe des Namens und Datums der Unterfertigung) der Eigentümer jener Grundstücke vor, die von den Fronten des Baues weniger als 15 m entfernt sind (§ 21 Abs. 1 Z 3) oder liegen sonstige Gründe die baupolizeiliche Interessen berühren vor, die die Durchführung einer mündlichen Verhandlung erfordern, hat die Baubehörde eine mündliche Verhandlung vorzunehmen. Zur Bauverhandlung sind die Parteien (§ 21) sowie die zur baupolizeilichen Beurteilung des Bauvorhabens erforderlichen Sachverständigen und Planverfasser zu laden.
+(2) Das Ansuchen um Baubewilligung ist ohne Durchführung einer Bauverhandlung abzuweisen, wenn sich schon aus dem Ansuchen ergibt, dass das Vorhaben unzulässig ist und die Gründe der Unzulässigkeit sich nicht beheben lassen.
+(3) Bedarf ein Bauvorhaben auch nach anderen Rechtsvorschriften einer Bewilligung, ist die Bauverhandlung möglichst gleichzeitig mit den anderen Verhandlungen vorzunehmen.
+(4) Die Bauverhandlung hat der durch die Baubehörde bestimmte Verhandlungsleiter zu führen. Im Verlaufe der Bauverhandlung ist das Bauvorhaben einer baupolizeilichen Prüfung zu unterziehen, die sich insbesondere auf die Übereinstimmung des Bauvorhabens mit den Vorschriften dieses Gesetzes und den darauf beruhenden Verordnungen sowie die Berücksichtigung der Rechte der Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind (§ 21 Abs. 1 Z 3), zu erstrecken hat.
+(5) Ergeben sich im Zuge des Verfahrens Abänderungen an dem Bauvorhaben, die für sich allein einer Baubewilligung bedürfen, ist dem Bauwerber die Vorlage von abgeänderten Unterlagen aufzutragen und ein weiteres Bauverfahren durchzuführen.
+(6) Über ein Ansuchen um Baubewilligung, welche eine mündliche Verhandlung bedarf, ist binnen drei Monaten mit schriftlichem Bescheid zu entscheiden.
+(7) Ergibt die Prüfung des Bauvorhabens, dass die gemäß § 3 maßgeblichen baupolizeilichen Interessen nicht verletzt werden, hat die Baubehörde die Baubewilligung - erforderlichenfalls unter Auflagen, Bedingungen oder Befristungen - mit Bescheid zu erteilen.
+(8) Der Baubewilligungsbescheid ist allen Parteien zuzustellen. Dem Bauwerber sind gleichzeitig mit dem Bescheid zwei mit einem Bewilligungsvermerk (“Baubewilligung”, Bezeichnung der Behörde, Aktenzahl, Ort, Datum und Unterschrift) versehene Ausfertigungen der Baupläne und Baubeschreibungen zurückzustellen, wobei eine auf der Baustelle aufzulegen ist. Mit der Bauausführung darf erst begonnen werden, wenn die Baubewilligung in Rechtskraft erwachsen ist.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40008534","since":"2008-07-01","amended_by":"LGBl. Nr. 53/2008"} -->
@@ -330,14 +355,14 @@ Die Baubewilligung erlischt, wenn
 Eine Fristverlängerung kann in begründeten Fällen gewährt werden. Wird gegen die Baubewilligung Beschwerde an den Verwaltungsgerichtshof oder den Verfassungsgerichtshof erhoben, ist der Fristenlauf bis zur Entscheidung darüber unterbrochen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40004998","since":"2005-02-19","amended_by":"LGBl. Nr. 18/2005"} -->
+<!-- {"label":"§ 20","id":"LBG40020737","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 20**
 **Abbruch von Gebäuden**
-Der beabsichtigte Abbruch von Gebäuden ist, sofern dieser nicht im Zusammenhang mit der Errichtung oder Änderung von Bauten steht, der Baubehörde unter Anschluß der erforderlichen Unterlagen und der Zustimmungserklärungen der Eigentümer der unmittelbar angrenzenden Grundstücke schriftlich mitzuteilen. Wird der Abbruchwerber nicht binnen vier Wochen von der Baubehörde wegen baupolizeilicher Interessen aufgefordert, um Abbruchbewilligung anzusuchen, darf der Abbruch vorgenommen werden. Für das Abbruchbewilligungsverfahren ist § 18 sinngemäß anzuwenden.
+Der beabsichtigte Abbruch von Gebäuden ist, sofern dieser nicht im Zusammenhang mit der Errichtung oder Änderung von Bauten steht, der Baubehörde unter Anschluß der erforderlichen Unterlagen und der Zustimmungserklärungen der Eigentümer der unmittelbar angrenzenden Grundstücke schriftlich mitzuteilen. Wird der Abbruchwerber nicht binnen vier Wochen von der Baubehörde wegen baupolizeilicher Interessen aufgefordert, um Abbruchbewilligung anzusuchen, darf der Abbruch vorgenommen werden. Für das Abbruchbewilligungsverfahren sind §§ 17 und 18 sinngemäß anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40015519","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 21","id":"LBG40020738","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 21**
 **Parteien**
@@ -350,7 +375,7 @@ Der beabsichtigte Abbruch von Gebäuden ist, sofern dieser nicht im Zusammenhang
 (3) Ist das Recht, dessen Verletzung behauptet wird, im Privatrecht begründet (privatrechtliche Einwendung), so hat die Baubehörde einen gütlichen Ausgleich zu versuchen. Kommt eine Einigung zustande, ist sie in der Verhandlungsschrift festzuhalten und im Bescheid darauf hinzuweisen; kommt keine Einigung zustande, sind die streitenden Parteien hinsichtlich dieser Einwendung auf den ordentlichen Rechtsweg zu verweisen. Dies ist unter Anführung der Einwendung in der Verhandlungsschrift und im Bescheid ausdrücklich anzuführen.
 (4) Wird die Verletzung von Vorschriften dieses Gesetzes oder von sonstigen bau- und raumplanungsrechtlichen Vorschriften (zB Bauverordnung, Flächenwidmungsplan, Bebauungsplan, Bebauungsrichtlinien) behauptet, die nicht nur dem öffentlichen Interesse, sondern auch dem Interesse des Nachbarn dienen (öffentlichrechtliche Einwendung), hat die Baubehörde hierüber im Bescheid zu erkennen und gegebenenfalls die Baubewilligung zu versagen oder die Einwendung als unbegründet abzuweisen und die Baubewilligung zu erteilen.
 (5) Andere Einwendungen sind als unzulässig zurückzuweisen.
-(6) Im Bauverfahren übergangene Parteien können ihre Rechte bis spätestens zwei Wochen nach Baubeginn bei der Baubehörde geltend machen.
+(6) Im Bauverfahren übergangene Parteien können ihre Rechte bis spätestens vier Wochen nach Baubeginn bei der Baubehörde geltend machen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG12006748","since":"1998-02-01"} -->
@@ -369,25 +394,35 @@ Der beabsichtigte Abbruch von Gebäuden ist, sofern dieser nicht im Zusammenhang
 (2) Als öffentliche Interessen gelten insbesondere solche der Landesverteidigung, der öffentlichen Sicherheit, der Raumplanung, der Dorferneuerung, des Umweltschutzes, der Verkehrssicherheit oder der Gesundheit.
 (3) Militärische Sperrbunker gelten im Falle der Verwendungszweckänderung für nichtmilitärische Zwecke als nach diesem Gesetz genehmigt und nicht im Widerspruch zum Flächenwidmungsplan stehend. Letzteres gilt auch für deren Umbau, sofern dieser nicht zu Wohnzwecken erfolgt.
 
+## § 23a
+<!-- {"label":"§ 23a","id":"LBG40020723","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
+
+**§ 23a**
+**Rechtmäßiger Bestand**
+(1) Bestehende Bauwerke, für die eine Baubewilligung zum Zeitpunkt ihrer Errichtung erforderlich gewesen wäre und diese aber nicht nachgewiesen werden kann, gelten als rechtmäßig, wenn sie bereits vor dem 1. Jänner 1970 errichtet worden sind.
+(2) Abs. 1 ist auch dann anzuwenden, wenn an dem Bauwerk nach dem 1. Jänner 1970 bis 31. Jänner 1998 lediglich geringfügige Veränderungen (zB durch Zu- und Umbauten oder Nutzungsänderungen) vorgenommen wurden und diese zum Zeitpunkt ihrer Errichtung bewilligungsfähig gewesen wären.
+(3) Bei nicht nur geringfügigen Veränderungen vor dem 31. Jänner 1998 sowie allen Veränderungen nach dem 31. Jänner 1998 ist um nachträgliche Baubewilligung anzusuchen, wobei für die technischen Anforderungen die zum Zeitpunkt der Veränderung des Bauwerkes maßgebliche Rechtslage anzuwenden ist.
+(4) Das Vorliegen eines rechtmäßigen Bestandes im Sinne des Abs. 1 oder 2 ist auf Antrag des Bauwerbers mit Bescheid festzustellen. Der Nachweis in welchem Zeitraum die Veränderungen durchgeführt wurden ist vom Bauwerber durch Rechnungen, Fotos oder andere Belege glaubhaft zu machen.
+
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40014186","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
+<!-- {"label":"§ 24","id":"LBG40020739","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **V. Abschnitt**
 **Durchführung des Bauvorhabens und Bauaufsicht**
 **§ 24**
 **Verantwortlichkeit des Bauwerbers**
 (1) Der Bauwerber hat mit der Ausführung des bewilligten Bauvorhabens nach den gesetzlichen Vorschriften befugte Personen heranzuziehen.
-(2) Der Bauwerber hat den Zeitpunkt des Baubeginns der Behörde anzuzeigen und für die bewilligungsgemäße Ausführung zu sorgen. Die Behörde hat dem Bauwerber eine Bauplakette mit einem rotgelben Ring auf weißem Untergrund auszustellen, aus der die Zahl und das Datum der Baubewilligung oder der Baufreigabe, sowie der Beginn der Bauarbeiten und gegebenenfalls der Bauführer hervorgeht. Die Bauplakette ist gut sichtbar für die Zeit der Bauführung auf der Baustelle anzubringen.
+(2) Der Bauwerber hat den Zeitpunkt des Baubeginns der Behörde anzuzeigen und für die bewilligungsgemäße Ausführung zu sorgen. Die Behörde hat dem Bauwerber eine Bauplakette mit einem rotgelben Ring auf weißem Untergrund auszustellen, aus der die Zahl und das Datum der Baubewilligung, die Liegenschaftsadresse des Baugrundstücks, sowie der Beginn der Bauarbeiten und gegebenenfalls der Bauführer hervorgeht. Die Bauplakette ist gut sichtbar für die Zeit der Bauführung auf der Baustelle anzubringen.
 (3) Der Bauwerber hat anlässlich der Bauarbeiten mit Rücksicht auf die widmungsgemäße Verwendung der benachbarten Baugrundstücke für die Vermeidung von unnötigen und unzumutbaren Belästigungen, insbesondere durch Lärm- und Staubentwicklung, zu sorgen.
-(4) Die Baubehörde hat zur Vermeidung von Gefahren und unzumutbaren Belästigungen geeignete Schutzmaßnahmen (Aufstellung von Bauplanken, Anbringung von Schutzdächern und dgl.) anzuordnen. Bei Gefahr im Verzug sind die erforderlichen Sicherungsmaßnahmen auf Kosten des Bauträgers sofort zu treffen.
+(4) Die Baubehörde hat zur Vermeidung von Gefahren und unzumutbaren Belästigungen geeignete Schutzmaßnahmen (Aufstellung von Bauplanken, Anbringung von Schutzdächern und dgl.) anzuordnen. Bei Gefahr im Verzug sind die erforderlichen Sicherungsmaßnahmen auf Kosten des Bauwerbers sofort zu treffen.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"LBG40014193","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
+<!-- {"label":"§ 24a","id":"LBG40020740","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 24 a**
 **Verantwortlichkeit des Bauführers**
 (1) Der Bauwerber hat zur Durchführung von Neu-, Zu- oder Umbauten von Wohngebäuden mit mehr als 200 m² Wohnnutzfläche sowie von Neu-, Zu- oder Umbauten von sonstigen Gebäuden mit mehr als 200 m² Nutzfläche einen hiezu gesetzlich berechtigten Bauführer heranzuziehen.
-(2) Der Bauführer hat die Übernahme der Bauführung durch Unterfertigung der Pläne und Baubeschreibungen zu bestätigen. Die Baubehörde hat dem Bauführer eine Bauplakette mit einem rotgelben Ring auf weißem Untergrund auszustellen, aus der die Zahl und das Datum der Baubewilligung oder der Baufreigabe, sowie der Beginn der Bauarbeiten und der Bauführer hervor geht. Die Bauplakette ist gut sichtbar für die Zeit der Bauführung auf der Baustelle anzubringen.
+(2) Der Bauführer hat die Übernahme der Bauführung durch Unterfertigung der Pläne und Baubeschreibungen zu bestätigen. Die Baubehörde hat dem Bauführer eine Bauplakette mit einem rotgelben Ring auf weißem Untergrund auszustellen, aus der die Zahl und das Datum der Baubewilligung, die Liegenschaftsadresse des Baugrundstücks, sowie der Beginn der Bauarbeiten und der Bauführer hervor geht. Die Bauplakette ist gut sichtbar für die Zeit der Bauführung auf der Baustelle anzubringen.
 (3) Der Bauführer ist für die fachtechnische, bewilligungsgemäße und den Bauvorschriften entsprechende Ausführung der baulichen Anlage verantwortlich und hat anlässlich der Bauarbeiten mit Rücksicht auf die widmungsgemäße Verwendung der benachbarten Baugrundstücke für die Vermeidung von unnötigen und unzumutbaren Belästigungen, insbesondere durch Lärm- und Staubentwicklung, zu sorgen.
 (4) Der Bauführer hat dafür zu sorgen, dass alle erforderlichen Berechnungen und statischen Nachweise erstellt und zur allfälligen Überprüfung durch die Behörde aufbewahrt werden.
 (5) Tritt eine Änderung des Bauführers ein, so hat dies der Bauwerber unverzüglich der Behörde anzuzeigen. Bis zur Bestellung eines neuen Bauführers durch den Bauwerber ist die weitere Bauausführung einzustellen; allenfalls erforderliche Sicherungsvorkehrungen sind durch den bisherigen Bauführer zu treffen. Ein neuer Bauführer hat die Pläne und Baubeschreibung ebenfalls zu unterfertigen und es ist eine neue Bauplakette auszustellen.
@@ -401,25 +436,25 @@ Der beabsichtigte Abbruch von Gebäuden ist, sofern dieser nicht im Zusammenhang
 (2) Den Organen der Baubehörde ist zur Vornahme der Überprüfungen jederzeit der Zutritt zum Bau zu gewähren. Auch sind auf Verlangen alle Auskünfte über die Bauausführung zu erteilen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40014187","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
+<!-- {"label":"§ 26","id":"LBG40020741","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 26**
 **Mangelhafte und nichtgenehmigte Bauführung**
 (1) Werden bei einer Überprüfung Mängel festgestellt, hat die Baubehörde deren Behebung innerhalb angemessener Frist anzuordnen. Werden die Mängel innerhalb dieser Frist nicht behoben, hat die Baubehörde die Herstellung des vorschriftsmäßigen und konsensgemäßen Zustandes oder die teilweise oder gänzliche Beseitigung des Baues zu verfügen.
-(2) Wird ein bewilligungspflichtiges oder anzeigepflichtiges Bauvorhaben ohne Baubewilligung bzw. Baufreigabe ausgeführt oder im Zuge der Bauausführung vom Inhalt der Baubewilligung oder Baufreigabe wesentlich abgegangen, hat die Baubehörde die Einstellung der Arbeiten schriftlich zu verfügen und den Bauträger, sofern dieser über das Objekt nicht mehr verfügungsberechtigt ist, den Eigentümer aufzufordern, binnen vier Wochen um nachträgliche Baubewilligung anzusuchen bzw. die Bauanzeige zu erstatten. Kommt der Bescheidadressat dieser Aufforderung innerhalb der Frist nicht nach oder wird die Baubewilligung bzw. die Baufreigabe nicht erteilt, hat die Baubehörde die Herstellung des rechtmäßigen Zustandes zu verfügen.
-(3) Ein Bescheid betreffend die Herstellung des gesetzmäßigen Zustands wird trotz Anhängigkeit eines Ansuchens um Erteilung einer nachträglichen Baubewilligung vollstreckbar, wenn hinsichtlich des verfahrensgegenständlichen Objektes bereits zweimal nachträgliche Baubewilligungen beantragt und verweigert wurden.
+(2) Wird ein bewilligungspflichtiges Bauvorhaben ohne Baubewilligung ausgeführt oder im Zuge der Bauausführung vom Inhalt der Baubewilligung wesentlich abgegangen, hat die Baubehörde die Einstellung der Arbeiten schriftlich zu verfügen und den Bauwerber, sofern dieser über das Objekt nicht mehr verfügungsberechtigt ist, den Eigentümer aufzufordern, binnen vier Wochen um nachträgliche Baubewilligung anzusuchen. Kommt der Bescheidadressat dieser Aufforderung innerhalb der Frist nicht nach oder wird die Baubewilligung nicht erteilt, hat die Baubehörde die Herstellung des rechtmäßigen Zustandes zu verfügen.
+(3) Die Aufforderung um nachträgliche Baubewilligung anzusuchen hat nicht zu ergehen, wenn einer nachträglichen Bewilligung von vornherein rechtliche Hindernisse entgegenstehen. Dies betrifft insbesondere den Fall, dass das betroffene Bauvorhaben aufgrund der geltenden Flächenwidmung jedenfalls unzulässig ist. In diesen Fällen ist sofort die Herstellung des rechtmäßigen Zustandes zu verfügen. Ist die Behebung eines solchen rechtlichen Hindernisses absehbar, kann die Behörde auch einen bedingten Wiederherstellungsauftrag erlassen.
+(4) Ein Bescheid betreffend die Herstellung des gesetzmäßigen Zustands wird trotz Anhängigkeit eines Ansuchens um Erteilung einer nachträglichen Baubewilligung vollstreckbar, wenn hinsichtlich des verfahrensgegenständlichen Objektes bereits zweimal nachträgliche Baubewilligungen beantragt und verweigert wurden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40014188","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
+<!-- {"label":"§ 27","id":"LBG40020742","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 27**
-**Fertigstellungsanzeige, Schlussüberprüfung, Benützungsfreigabe**
+**Fertigstellungsanzeige, Schlussüberprüfung**
 (1) Der Bauwerber hat die Fertigstellung eines Bauwerkes oder eines Bauabschnittes mit zumindest einer Wohnung oder Nutzungseinheit anzuzeigen.
-(2) Bei Gebäuden ist der Fertigstellungsanzeige ein Schlussüberprüfungsprotokoll einer gewerberechtlich oder nach dem Ziviltechnikergesetz befugten Fachkraft, eines gerichtlich oder von der Gemeinde beeideten Bausachverständigen oder eines Amtssachverständigen, die an der Ausführung des Gebäudes nicht beteiligt gewesen sein darf, anzuschließen, in dem diese mit ihrer Unterschrift die bewilligungsgemäße Ausführung des gesamten Bauvorhabens oder des betreffenden Bauabschnittes bestätigt. Weiters sind erforderlichenfalls ein Rauchfangbefund sowie ein Überprüfungsbefund eines befugten Elektrotechnikers über die vorschriftsmäßige Ausführung der Elektroinstallationen anzuschließen.
-(3) Bei der Neuerrichtung eines Gebäudes oder bei Zubauten ist jeweils ab einer Größe von 20 m² der Fertigstellungsanzeige ein von einer hiezu berechtigten Person verfasster Plan über die genaue Lage des Gebäudes entsprechend der Vermessungsverordnung 2010, BGBl. II Nr. 115, in der Fassung BGBl. II Nr. 241/2010, vorzulegen, es sei denn, dass sich der Bauträger verpflichtet, die auf ihn entfallenden anteiligen Kosten einer von der Gemeinde durchgeführten oder veranlassten Vermessung aller in einem bestimmten Zeitraum neu errichteten Gebäude zu übernehmen. Die Vermessungsdaten sind von der Baubehörde dem zuständigen Vermessungsamt bekanntzugeben.
+(2) Bei Gebäuden ist der Fertigstellungsanzeige ein Schlussüberprüfungsprotokoll einer gewerberechtlich oder nach dem Ziviltechnikergesetz befugten Fachkraft, eines gerichtlich oder von der Gemeinde beeideten Bausachverständigen oder eines Amtssachverständigen, die an der Ausführung des Gebäudes nicht beteiligt gewesen sein darf, anzuschließen, in dem diese mit ihrer Unterschrift die bewilligungsgemäße Ausführung des gesamten Bauvorhabens oder des betreffenden Bauabschnittes bestätigt. Weiters sind erforderlichenfalls durch Auflagen oder Bedingungen vorgeschriebene Befunde anzuschließen.
+(3) Bei der Neuerrichtung eines Gebäudes oder bei Zubauten ist jeweils ab einer Größe von 20 m² der Fertigstellungsanzeige ein von einer hiezu berechtigten Person verfasster Plan über die genaue Lage des Gebäudes entsprechend der Vermessungsverordnung 2010, BGBl. II Nr. 115, in der Fassung BGBl. II Nr. 241/2010, vorzulegen, es sei denn, dass sich der Bauwerber verpflichtet, die auf ihn entfallenden anteiligen Kosten einer von der Gemeinde durchgeführten oder veranlassten Vermessung aller in einem bestimmten Zeitraum neu errichteten Gebäude zu übernehmen. Die Vermessungsdaten sind von der Baubehörde dem zuständigen Vermessungsamt bekanntzugeben.
 (4) Liegen Mängel oder wesentliche Abweichungen von der Baubewilligung oder Baufreigabe vor (§ 26), hat die die Schlussüberprüfung vornehmende Person die Baubehörde zu verständigen.
-(5) Wird ein solches Schlussüberprüfungsprotokoll nicht beigebracht, hat die Baubehörde die Schlussüberprüfung durch eine gewerberechtlich oder nach dem Ziviltechnikergesetz befugte Fachkraft, einen gerichtlich oder von der Gemeinde beeideten Bausachverständigen oder einen Amtssachverständigen binnen drei Wochen zu veranlassen.
-(6) Die Baubehörde hat binnen drei Wochen nach Erhalt eines positiven Schlussüberprüfungsprotokolles schriftlich die Benützungsfreigabe zu erteilen. Vor der Benützungsfreigabe darf das Gebäude nicht benützt werden.
+(5) Vor Erstattung eines positiven Schlussüberprüfungsprotokolls darf das Gebäude oder der betreffende Bauabschnitt nicht benützt werden. Für die Einhaltung dieser Verpflichtung ist der Bauwerber verwaltungsstrafrechtlich verantwortlich. Ist das Schlussüberprüfungsprotokoll nicht vollständig belegt, gilt es als nicht erstattet.
 
 ## § 28
 <!-- {"label":"§ 28","id":"LBG12006754","since":"1998-02-01"} -->
@@ -469,21 +504,23 @@ Die Gemeinden haben ihre in diesem Gesetz geregelten Aufgaben mit Ausnahme des �
 Die Organe der Bundespolizei haben der Baubehörde über ihr Ersuchen zur Sicherung der Ausübung der Überwachungsbefugnisse nach § 25 Abs. 2 und zur Durchsetzung von Sicherungsmaßnahmen nach § 28 Abs. 5 im Rahmen ihres gesetzlichen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40005003","since":"2005-02-19","amended_by":"LGBl. Nr. 18/2005"} -->
+<!-- {"label":"§ 33","id":"LBG40020743","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 33**
 **Nichtigerklärung von Bescheiden**
-Bescheide, die gegen § 17 Abs. 3, § 18 Abs. 3 oder 5 dieses Gesetzes oder gegen § 20 Abs. 1, § 25, § 25a oder § 26 Abs. 3 des Burgenländischen Raumplanungsgesetzes, LGBl. Nr. 18/1969, in der jeweils geltenden Fassung, verstoßen, leiden an einem mit Nichtigkeit bedrohten Fehler.
+Bescheide, die gegen § 17 Abs. 3, § 18 Abs. 3 oder 5 dieses Gesetzes oder gegen § 14b, § 20 Abs. 1, § 25, § 25a oder § 26 Abs. 3 des Burgenländischen Raumplanungsgesetzes, LGBl. Nr. 18/1969, in der jeweils geltenden Fassung, verstoßen, leiden an einem mit Nichtigkeit bedrohten Fehler.
 Eine Nichtigerklärung ist nur zulässig:
 - 1. im Falle des § 20 Abs. 1 des Burgenländischen Raumplanungsgesetzes, LGBl. Nr. 18/1969 in der jeweils geltenden Fassung, innerhalb von zwei Jahren nach Rechtskraft der Baubewilligung,
 - 2. in allen übrigen Fällen innerhalb von vier Wochen nach Baubeginn.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40015521","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 34","id":"LBG40020744","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 34**
 **Strafen**
-(1) Eine Verwaltungsübertretung begeht, wer als Bauwerber, Eigentümer bzw. Nutzungsberechtigter von Grundstücken oder Bauten oder als Planverfasser, Bausachverständiger, Bauführer oder Aussteller von Energieausweisen gegen dieses Gesetz verstößt, den auf Grund dieses Gesetzes erlassenen Verordnungen oder Entscheidungen zuwiderhandelt, von einer Baubewilligung abweicht oder diesen rechtswidrigen Zustand aufrecht erhält.
+(1) Eine Verwaltungsübertretung begeht, wer
+- 1. als Bauwerber, Eigentümer bzw. Nutzungsberechtigter von Grundstücken oder Bauten oder als Planverfasser, Bausachverständiger, Bauführer oder Aussteller von Energieausweisen gegen dieses Gesetz verstößt, den auf Grund dieses Gesetzes erlassenen Verordnungen oder Entscheidungen zuwiderhandelt oder diesen rechtswidrigen Zustand aufrecht erhält oder
+- 2. als Bauwerber, Eigentümer bzw. Nutzungsberechtigter von Grundstücken oder Bauten trotz Aufforderung der Baubehörde gemäß § 26 Abs. 2 ein bewilligungspflichtiges Bauvorhaben ohne Baubewilligung ausgeführt hat oder ausführt, von einer Baubewilligung wesentlich abgewichen ist oder abweicht, die Herstellung des rechtmäßigen Zustandes unterlässt oder diesen rechtswidrigen Zustand aufrecht erhält.
 (2) Diese Übertretungen werden mit Geldstrafe bis zu 22.000 Euro, im Falle der Uneinbringlichkeit mit Arrest bis zu sechs Wochen bestraft, sofern die Tat nicht mit strafgerichtlicher Strafe bedroht ist.
 (3) Hat der Täter vorsätzlich gehandelt oder ist er schon wiederholt wegen Übertretungen dieses Gesetzes bestraft worden, kann unter Berücksichtigung der Verhältnismäßigkeit mit der Strafe gleichzeitig der Verfall jener Baustoffe, Werkzeuge und Baueinrichtungen ausgesprochen werden, die Gegenstand oder Mittel der Übertretung waren.
 (4) Eine Verwaltungsübertretung nach den vorgehenden Bestimmungen liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet.
@@ -491,7 +528,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (6) Die Strafgelder fließen der Gemeinde zu, in der die Übertretung begangen wurde.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40015522","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 35","id":"LBG40020745","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 35**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -507,14 +544,16 @@ Eine Nichtigerklärung ist nur zulässig:
 (7) Auf die zum Zeitpunkt des In-Kraft-Tretens der Baugesetz-Novelle 2008, LGBl. Nr. 53/2008, in den übrigen Rechtsvorschriften verwendeten Begriffe „Bauten“, „Gebäude“ und „Bauwerke“ sowie deren grammatikalische Formen ist weiterhin § 2 dieses Gesetzes in der Fassung vor dem Inkrafttreten der Baugesetz-Novelle 2008, LGBl. Nr. 53/2008, anzuwenden.
 (8) Die Bestimmungen der Burgenländischen Baugesetz-Novelle 2012, LGBl. Nr. 11/2013, treten am 1. Jänner 2013 in Kraft und sind auf Verfahren, die im Zeitpunkt ihres Inkrafttretens bereits anhängig sind, nicht anzuwenden. Verordnungen auf Grund dieses Gesetzes können ab dem der Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit dem Tag des Inkrafttreten dieses Gesetzes in Kraft gesetzt werden.
 (9) § 21 Abs. 3, § 30 Abs. 3, § 34 Abs. 1, 2, 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 17 Abs. 5 dritter Satz und § 30 Abs. 2.
+(10) Das Inhaltsverzeichnis, § 1 Abs. 2 Z 7 bis 22, § 2 Abs. 6 und 8 bis 13, § 3 Z 4, § 4 Abs. 4, § 5 Abs. 1 und 2, § 11 Abs. 5, §§ 13, 14 Abs. 3, §§ 15, 16 Abs. 1, 2 und 3, die Überschrift zu § 17, § 17 Abs. 1, 2, 2a, 4 und 5, §§ 18, 20, 21 Abs. 6, §§ 23a, 24 Abs. 2 und 4, § 24a Abs. 2, § 26 Abs. 2 und 3, die Überschrift zu § 27, § 27 Abs. 2 und 5, §§ 33, 34 Abs. 1 und Anlage 1 in der Fassung des Gesetzes LGBl. Nr. 29/2019 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 17 Abs. 6, § 27 Abs. 6.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40014192","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
+<!-- {"label":"§ 36","id":"LBG40020746","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
 **§ 36**
 **Umsetzungs- und Informationsverfahrenshinweis**
 (1) Die Burgenländische Baugesetz-Novelle 2008, LGBl. Nr. 53/2008 dient der Umsetzung der Richtlinie 2002/91/EG über die Gesamtenergieeffizienz von Gebäuden, ABl. Nr. L 001 vom 16. 12. 2002 S. 65, und wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EWG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21. 07. 1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05. 08. 1998 S. 18, und der Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20. 12. 2006 S. 81, der Europäischen Kommission notifiziert (Notifikationsnummer 2007/0538/A).
 (2) Die Burgenländische Baugesetz-Novelle 2012, LGBl. Nr. 11/2013, dient der Umsetzung der Richtlinie 2010/31/EU des Europäischen Rates und des Rates vom 19. Mai 2010 über die Gesamtenergieeffizienz von Gebäuden (Neufassung), ABl. Nr. L 153 vom 18.06.2010 und wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EWG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, und der Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, der Europäischen Kommission notifiziert (Notifikationsnummer 2012/490/A).
+(3) Die Novelle zum Burgenländischen Baugesetz 1997, LGBl. Nr. 29/2019, wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2018/602/A).
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40014194","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
@@ -522,3 +561,8 @@ Eine Nichtigerklärung ist nur zulässig:
 **Artikel II**
 **(LGBl. Nr. 11/2013)**
 Diese Rechtsvorschrift wurde einem Informationsverfahren im Sinne der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21.07.1998, S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, unterzogen (Notifikationsnummer 2012/490/A).
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"LBG40020724","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
+
+**Anlage 1**
