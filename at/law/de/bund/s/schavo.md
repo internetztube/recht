@@ -24,7 +24,7 @@ language_status: "official"
 (4) Die Bestimmungen dieser Verordnung gelten nicht für Schifffahrtsanlagen, die bei einem Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a, b oder c des Wehrgesetzes 2001, BGBl. I Nr. 146/2001 in der geltenden Fassung, oder dessen Vorbereitung verwendet werden; sie gelten auch nicht für die in den §§ 66 und 67 des Schifffahrtsgesetzes angeführten sonstigen Anlagen und Arbeiten bei einem derartigen Einsatz des Bundesheeres oder dessen Vorbereitung. Die Sicherheit der Schifffahrt und von Personen darf jedoch nicht beeinträchtigt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40169279","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40213880","since":"2019-04-11","amended_by":"BGBl. II Nr. 93/2019"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung gelten als
@@ -44,6 +44,7 @@ language_status: "official"
 - 14. „Sporthafen“: Hafen, der Sport- und Vergnügungszwecken dient;
 ein Hafen, der auch gewerblichen Zwecken dient, gilt nicht als Sporthafen;
 - 15. „Wasserflugplatz“: sonstige Anlage, die eine Wasserfläche umfasst, die für das Starten, Landen und die für den Flugbetrieb notwendigen Bodenbewegungen von Wasserflugzeugen bestimmt ist.
+- 16. „Waterbike-Zone“: sonstige Anlage, die eine Wasserfläche umfasst, die für den Betrieb von Waterbikes (§ 2 Z 33 SchFG) bestimmt ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40101365","since":"2008-08-28"} -->
@@ -71,7 +72,7 @@ ein Hafen, der auch gewerblichen Zwecken dient, gilt nicht als Sporthafen;
 (11) Dies gilt sinngemäß für Arbeiten zu Regulierung, Instandhaltung und Ausbau der Wasserstraßen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40169281","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40213881","since":"2019-04-11","amended_by":"BGBl. II Nr. 93/2019"} -->
 
 **Betrieb und Benützung von Länden**
 § 5. (1) An öffentlichen Länden dürfen nur Güter im Zusammenhang mit einer Umschlagstätigkeit gelagert werden.
@@ -79,7 +80,7 @@ ein Hafen, der auch gewerblichen Zwecken dient, gilt nicht als Sporthafen;
 (3) Für Betrieb und Benützung von Sonderländen sind im Einzelfall von der Behörde entsprechend dem Verwendungszweck und unter Bedachtnahme auf die Erfordernisse des § 49 des Schifffahrtsgesetzes über die Bestimmungen dieser Verordnung hinausgehende Maßnahmen anzuordnen.
 (4) Im Bereich öffentlicher Länden ist das Fischen mit Netzen, Reusen oder Fischkästen oder von einem Fahrzeug oder Schwimmkörper aus verboten.
 (5) Öffentliche Umschlagsländen dürfen von Fahrzeugen, die nicht umschlagen, nur in dem Ausmaß benützt werden, als dadurch der Umschlag nicht gestört wird.
-(6) An Länden dürfen Fahrzeuge und Verbände, die die Kennzeichen gemäß den § 3.14 der Wasserstraßen-Verkehrsordnung, BGBl. II Nr. 289/2011 in der geltenden Fassung, führen, nur am stromabwärtigen Teil der Lände stillliegen, soweit dies nach den örtlichen Umständen oder im Hinblick auf die Belegung der Lände durch andere Fahrzeuge möglich ist.
+(6) An Länden dürfen Fahrzeuge und Verbände, die die Kennzeichen gemäß den § 3.14 der Wasserstraßen-Verkehrsordnung, BGBl. II Nr. 31/2019 in der geltenden Fassung, führen, nur am stromabwärtigen Teil der Lände stillliegen, soweit dies nach den örtlichen Umständen oder im Hinblick auf die Belegung der Lände durch andere Fahrzeuge möglich ist.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40169282","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
@@ -126,14 +127,14 @@ ein Hafen, der auch gewerblichen Zwecken dient, gilt nicht als Sporthafen;
 (9) Bei der Errichtung, Änderung oder Instandhaltung von Häfen gilt § 4 Abs. 10 und 11 sinngemäß.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40169285","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
+<!-- {"label":"§ 9","id":"NOR40213882","since":"2019-04-11","amended_by":"BGBl. II Nr. 93/2019"} -->
 
 **Einrichtungen für die Schifffahrttreibenden in Häfen**
 § 9. (1) In Häfen sind für den Bedarf der Schifffahrttreibenden Trinkwasserentnahmestellen in einer der Größe des Hafens entsprechenden Anzahl zu errichten und zu erhalten. Auf diese Entnahmestellen ist durch Anbringung eines Schifffahrtszeichens hinzuweisen. Die Trinkwasserentnahmestellen dürfen nur aus Brunnen oder Leitungsnetzen gespeist werden, deren Wasser für den menschlichen Genuss geeignet ist.
 (2) In Häfen muss für die Schifffahrttreibenden eine dem Umfang der Benützung des Hafens entsprechende Zahl von Abortanlagen gemäß Arbeitsstättenverordnung AStV, BGBl. II Nr. 368/1998 in der Fassung BGBl. II Nr. 256/2009, zur Verfügung stehen; diese Anlagen müssen auch für das Entleeren und Reinigen von Fäkalienbehältern geeignet sein. Auf die Einrichtungen ist durch deutlich sichtbare, allgemein verständliche Zeichen hinzuweisen.
 (3) In Häfen müssen für die Aufnahme von Abfällen (Küchenabfälle, nicht ölhältige Ladungsreste, unbrauchbare Teile der Schiffsausrüstung usw.), die auf den Fahrzeugen anfallen, ausreichende Einrichtungen errichtet und betrieben werden, die so ausgestaltet sein müssen, dass sie leicht zu handhaben sind, keine Verunreinigung der Gewässer hervorrufen sowie keine gesundheitsschädigenden Wirkungen auf die Umgebung und keine Belästigung der Umgebung (zB durch Geruch, Staub) verursachen. Diese angefallenen Abfälle sind ordnungsgemäß zu sammeln und zu behandeln. Auf die Einrichtungen ist durch deutlich sichtbare, allgemein verständliche Zeichen hinzuweisen.
 (4) In Häfen sind Aufnahmeeinrichtungen für Öle, Ölrückstände oder ölhältige Wässer mit einem solchen Fassungsvermögen zu errichten und zu betreiben, dass der an Bord der Fahrzeuge anfallende ölhältige Abfall jederzeit dorthin abgegeben werden kann. Die an die Aufnahmeeinrichtungen abgegebenen Öle, Ölrückstände und ölhältigen Wässer sind ordnungsgemäß zu sammeln und zu behandeln. Aufnahmeeinrichtungen sind entweder hochwasserfrei aufzustellen oder hochwassersicher zu verankern und zu verschließen oder so auszugestalten, dass sie bei Hochwasser an sichere Stellen gebracht werden können. Auf die Aufnahmeeinrichtungen ist durch deutlich sichtbare, allgemein verständliche Zeichen hinzuweisen; die Zeichen sind so anzubringen, dass sie bei Tag von vorbeifahrenden Fahrzeugen aus gelesen werden können.
-(5) Die Aufnahmeeinrichtungen müssen mit selbst ansaugenden Pumpen ausgestattet und so ausgestaltet sein, dass bei der Einbringung und Lagerung der in Abs. 4 genannten Stoffe diese weder in das Gewässer noch in den Boden eindringen können. Pumpen, Rohrleitungen und Schläuche müssen dicht, Rohrleitungen außerdem fest verlegt und geerdet sein; sie müssen jährlich einer Druckprobe unterzogen werden, wobei § 13 Abs. 4 sinngemäß anzuwenden ist. Das wasserseitige Ende der Übernahmeleitung muss eine dicht schließende Absperrvorrichtung und eine Flanschverbindung gemäß der Europäischen Norm ÖNORM EN 1305 „Fahrzeuge der Binnenschifffahrt – Anschlüsse für die Abgabe von Ölrückständen“ vom 1. März 1996 aufweisen. Die Übernahmestelle ist so auszugestalten, dass beim An- und Abschrauben von Schläuchen die Stoffe nicht in das Gewässer gelangen können; erforderlichenfalls sind Auffangtassen vorzusehen.
+(5) Die Aufnahmeeinrichtungen müssen mit selbst ansaugenden Pumpen ausgestattet und so ausgestaltet sein, dass bei der Einbringung und Lagerung der in Abs. 4 genannten Stoffe diese weder in das Gewässer noch in den Boden eindringen können. Pumpen, Rohrleitungen und Schläuche müssen dicht, Rohrleitungen außerdem fest verlegt und geerdet sein; sie müssen jährlich einer Druckprobe unterzogen werden, wobei § 13 Abs. 4 sinngemäß anzuwenden ist. Das wasserseitige Ende der Übernahmeleitung muss eine dicht schließende Absperrvorrichtung und eine Flanschverbindung gemäß der Europäischen Norm ÖNORM EN 1305:2018-08-15 „Fahrzeuge der Binnenschifffahrt – Anschlüsse für die Abgabe von Ölrückständen“ aufweisen. Die Übernahmestelle ist so auszugestalten, dass beim An- und Abschrauben von Schläuchen die Stoffe nicht in das Gewässer gelangen können; erforderlichenfalls sind Auffangtassen vorzusehen.
 (6) Aufnahmeeinrichtungen gemäß Abs. 4 müssen mit geeigneten Feuerlöscheinrichtungen (§ 8 Abs. 5) ausgerüstet sein.
 (7) Beim Entleeren der Aufnahmeeinrichtungen sowie bei deren Transport, bei der Verwertung oder Vernichtung der in Abs. 4 genannten Stoffe müssen alle Manipulationen derart durchgeführt werden, dass weder das Gewässer noch das Ufer verunreinigt werden. Werden beim Einbringen der Stoffe Fahrzeuge mit den Aufnahmeeinrichtungen durch Schläuche verbunden, so müssen die Fahrzeuge so festgemacht werden, dass die Schläuche nicht geknickt oder durch Zug beansprucht werden können.
 (8) Die Aufnahmeeinrichtungen sind so zu errichten und zu betreiben, dass die Sicherheit der Schifffahrt oder von Personen, die Ordnung der Schifffahrt und die Flüssigkeit des Schiffsverkehrs nicht beeinträchtigt werden.
@@ -141,7 +142,7 @@ ein Hafen, der auch gewerblichen Zwecken dient, gilt nicht als Sporthafen;
 (10) Unternehmen, die zur Ausübung ihres Betriebes eine gesonderte Wasserfläche im Hafen benötigen (zB Schiffswerften und reparaturbetriebe, Schiffsausrüstungsbetriebe, Bunkerstationen), ist in öffentlichen Häfen eine Wasserfläche im erforderlichen Umfang zuzuweisen, jedoch nur soweit, dass der Schiffsverkehr im Hafen nicht behindert wird. Die gemäß § 38 Abs. 2 des Schifffahrtsgesetzes zuständigen Organe können jedoch bei Platzmangel im Hafen auch Fahrzeugen, die das Unternehmen nicht in Anspruch nehmen, die Belegung dieser Wasserflächen gestatten, soweit dadurch die Erfordernisse des Arbeitnehmerschutzes gewahrt werden und der Betrieb des Unternehmens nicht wesentlich behindert wird.
 (11) Elektrischer Strom, der für Beheizung, Beleuchtung, Reparaturen oder für sonstige Zwecke der Fahrzeuge benötigt wird, darf nur aus den hiefür bestimmten Stromanschlussstellen entnommen werden; an diesen sind Stromart (Gleich- oder Wechselstrom), Spannung und Stromstärke anzugeben. Für die Leitung des Stromes von den Stromanschlussstellen zu den Fahrzeugen dürfen nur wasserdichte Kabel mit wasserdichten Kupplungen verwendet werden. Die Kabel sind außerhalb des Verkehrsbereiches zu führen, und zwar so, dass sie nicht über scharfe Kanten zu liegen kommen, nicht scheuern, nicht geknickt oder durch Zug beansprucht werden können und den durch den wechselnden Wasserstand hervorgerufenen Höhenschwankungen der Bordanschlussstelle folgen können.
 (12) Die Verpflichtung zur Errichtung und zum Betrieb von selbst ansaugenden Pumpen für die Übernahme von Ölen, Ölrückständen und ölhältigem Wasser gemäß Abs. 5 sowie die Verpflichtung zur Übernahme und Entsorgung von ölhaltigem Wasser entfallen, wenn sich die Hafenverwaltung nachweislich an einem übergreifenden System zur Erfassung dieser Abfälle auf österreichischen Wasserstraßen beteiligt. Die Verpflichtung zur Errichtung von Aufnahmeeinrichtungen für Öle und Ölrückstände gemäß Abs. 4 bleibt davon unberührt.
-(13) Andere Sonderabfälle gemäß § 10.01 Z 3 lit. e der Wasserstraßen-Verkehrsordnung sind bei Bedarf gegen Voranmeldung zu übernehmen und ordnungsgemäß zu sammeln und zu behandeln.
+(13) Andere Sonderabfälle gemäß § 10.01 Z 2 lit. d der Wasserstraßen-Verkehrsordnung sind bei Bedarf gegen Voranmeldung zu übernehmen und ordnungsgemäß zu sammeln und zu behandeln.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40101372","since":"2008-08-28"} -->
@@ -200,7 +201,7 @@ Die Verbote gemäß Z 6, 8 und 10 gelten nicht für Bedienstete der Hafenverwalt
 (8) Während des Ladens und Löschens von explosiven Stoffen und Gegenständen mit Explosivstoff der Klasse 1, Unterklassen 1.1, 1.2, 1.3, 1.5 oder 1.6 dürfen keine Radio- oder Radarsender verwendet werden. Dies gilt nicht für UKW-Sender des Schiffes, in Kränen oder in der Nähe des Schiffes, sofern die Leistung des UKW-Senders 25 W nicht übersteigt und sich kein Teil seiner Antenne innerhalb eines Abstandes von 2,00 m von den vorgenannten Stoffen befindet.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40169287","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40213883","since":"2019-04-11","amended_by":"BGBl. II Nr. 93/2019"} -->
 
 **Zusätzliche Bestimmungen für Umschlagsanlagen für flüssige gefährliche Stoffe als Massengut und Versorgungsanlagen**
 § 13. (1) Umschlagsanlagen für flüssige gefährliche Güter als Massengut, die nicht mit Wasser mischbar sind, dürfen außerhalb von Häfen nur dann neu errichtet oder wesentlich geändert werden und frühere derartige Anlagen dürfen nur dann wieder verwendet werden, wenn die Ausbreitung dieser Güter nach einem Austritt während des Umschlags durch technische Einrichtungen verhindert wird.
@@ -209,7 +210,7 @@ Die Verbote gemäß Z 6, 8 und 10 gelten nicht für Bedienstete der Hafenverwalt
 - 2. Versagen der automatischen Überfüllsicherung, wobei vom Betreiber der Umschlagsanlage die maximale Zeit bis zum manuellen Stopp der Pumpen darzustellen ist.
 Außerdem sind in dem Nachweis Wasserstände und Strömungsgeschwindigkeiten im Bereich zwischen Regulierungsniederwasser gemäß § 22 und dem höchsten Wasserstand, bei dem ein Umschlag stattfindet, und die jeweils ungünstigsten Bedingungen hinsichtlich der Wasser- und Lufttemperatur zu berücksichtigen.
 (3) Für die Leitung flüssiger gefährlicher Güter von Land zu Umschlagsanlagen und umgekehrt dürfen nur Rohrleitungen verwendet werden, die fest in Rohrkanälen oder auf Rohrbrücken verlegt und geerdet sind. Die Verwendung von Schläuchen für solche Zwecke ist nur nach Maßgabe des Abs. 5 zulässig. Das wasserseitige Endstück der Rohrleitungen muss mit einem Schnellverschluss versehen sein.
-(4) Die für das Laden und Löschen, die Abgabe von Schiffsbetriebsstoffen und die Abgabe von Ladungsresten benutzten Schläuche und Schlauchleitungen müssen der Europäischen Norm ÖNORM EN 12115, Gummi- und Kunststoffschläuche und schlauchleitungen für flüssige oder gasförmige Chemikalien – Anforderungen, vom 1. Oktober 2011 entsprechen. Sie müssen innerhalb eines Jahres entsprechend den Angaben des jeweiligen Herstellers durch ihn oder durch hierfür von der zuständigen Behörde zugelassene Personen nach Tabelle 6 der ÖNORM EN 12115 geprüft werden. Eine Bescheinigung über diese Prüfung muss sich auf der Anlage befinden.
+(4) Die für das Laden und Löschen und die Abgabe von Schiffsbetriebsstoffen und von Restladung benutzten Schlauchleitungen müssen der Norm EN 12115:2011-04 (Gummi- und Kunststoffschläuche und -schlauchleitungen für flüssige oder gasförmige Chemikalien – Spezifikation) oder EN 13765:2010-08 (Thermoplastische, mehrlagige (nicht vulkanisierte) Schläuche und Schlauchleitungen für die Förderung von Kohlenwasserstoffen, Lösungsmitteln und Chemikalien – Spezifikation) oder EN ISO 10380:2003-10 (Rohrleitungen – Gewellte Metallschläuche und Metallschlauchleitungen) entsprechen. Sie müssen mindestens einmal pro Jahr entsprechend den Angaben des jeweiligen Herstellers durch hiefür von der zuständigen Behörde zugelassene Personen nach Tabelle A.1 der Norm EN 12115:2011-04 oder Tabelle K.1 der Norm EN 13765:2010-08 oder Absatz 7 der Norm EN ISO 10380:2003-10 geprüft werden. Eine Bescheinigung über diese Prüfung muss sich auf der Anlage befinden.
 (5) Schläuche dürfen nur für die Verbindung der Umschlagsanlage mit dem Fahrzeug sowie für die Verbindung beweglicher Teile der Anlage untereinander oder mit der Rohrleitung an Land verwendet werden.
 (6) Die Leitungsverbindung zwischen dem Fahrzeug, der Umschlagsanlage und der Rohrleitung an Land muss dicht sein. Beim Auftreten von Undichtheiten ist der Umschlag sofort und so lange zu unterbrechen, bis die Leitung gedichtet ist. Das wasserseitige Endstück der Leitung muss so ausgebildet sein, dass beim An- oder Abschrauben der biegsamen Schlauchleitung an ein Fahrzeug flüssige gefährliche Stoffe nicht ins Wasser gelangen können.
 (7) Für Förderpumpen der Umschlagsanlagen gilt das Gefahrgutbeförderungsgesetz, BGBl. I Nr. 145/1998 in der geltenden Fassung, sinngemäß. Abweichend von dieser Verordnung ist jedoch auch die Verwendung dampfbetriebener Pumpen zulässig.
@@ -251,10 +252,10 @@ Dieses Verbot gilt auch, wenn noch nicht entgaste Ladetanks solcher Fahrzeuge ge
 § 15. Die Lagerung von brennbaren Flüssigkeiten gemäß Anhang I der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.7.2012, in schwimmenden Anlagen ist nur für Versorgungsanlagen und für Anlagen zur Übernahme von Schiffsbetriebsabfällen und Abfällen aus dem Ladungsbereich zulässig, deren Lagerungsvolumen die in Anhang I der Richtlinie 2012/18/EU festgelegten Schwellenwerte unterschreitet. Die Lagerung der übrigen in Anhang I der Richtlinie 2012/18/EU angeführten gefährlichen Stoffe in schwimmenden Anlagen ist verboten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40169289","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40213884","since":"2019-04-11","amended_by":"BGBl. II Nr. 93/2019"} -->
 
 **Schwimmende Anlagen zur Lagerung entzündbarer flüssiger gefährlicher Güter**
-§ 16. (1) Schwimmkörper schwimmender Versorgungsanlagen müssen zur Gänze aus Stahl gebaut und durch Schotte unterteilt ist.
+§ 16. (1) Schwimmkörper schwimmender Versorgungsanlagen müssen zur Gänze aus Stahl gebaut und durch Schotte unterteilt sein.
 (2) Entzündbare flüssige Stoffe gemäß ADN müssen in dichten Metalltanks gelagert werden, die in dem Schwimmkörper der Anlage unverschiebbar, jedoch lösbar eingebaut sind. Die Wände des den Tank umgebenden Schwimmkörpers dürfen nicht zugleich Wände des Tanks sein.
 (3) Der Teil des Schwimmkörpers, in dem die Tanks gemäß Abs. 2 eingebaut sind, muss eine öldichte Wanne bilden.
 (4) Das Deck des Schwimmkörpers über den Tanks muss wasserdicht, jedoch lösbar sein. Der Zwischenraum zwischen den Tanks und der Wanne des Schwimmkörpers ist entweder mit ölresistenten Füllstoffen dicht zu verfüllen oder zur Gänze ständig mit Wasser gefüllt zu halten, oder es sind in der Wanne Einrichtungen einzubauen, die Leckagen und das Entstehen explosiver Gemische verlässlich anzeigen. Im Falle einer solchen Anzeige muss der Zwischenraum so lange zur Gänze mit Wasser gefüllt gehalten werden, bis mit dem Ausbauen der Tanks begonnen wird. Die Wanne ist über Deck zu entlüften. Das Entlüftungsrohr ist mit einer Flammendurchschlagssicherung zu versehen.
@@ -273,7 +274,7 @@ Dieses Verbot gilt auch, wenn noch nicht entgaste Ladetanks solcher Fahrzeuge ge
 (17) Auf schwimmende Versorgungsanlagen, die für die Lagerung von entzündbaren flüssigen Stoffen mit einem Flammpunkt von 23°C bis 100°C bestimmt sind, dürfen hinsichtlich der Ausgestaltung die Bestimmungen des ADN für Tankfahrzeuge angewendet werden; für solche Anlagen gelten nur die Bestimmungen der Abs. 1, 8 bis 10, 13 und 14.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40169290","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40213885","since":"2019-04-11","amended_by":"BGBl. II Nr. 93/2019"} -->
 
 **Landungsanlagen für den Fahrgastverkehr**
 § 17. (1) Landungsanlagen müssen so fest gebaut sein, dass sie den auftretenden Belastungen standhalten können. Die Teile der Plattform bzw. des Decks schwimmender Landungsanlagen, die von Fahrgästen betreten werden, müssen für eine Flächenbelastung von mindestens 4000 N/m2 gebaut sein. Die Verbindungseinrichtungen schwimmender Anlagen mit dem Ufer (Landstege, Landebrücken) sind nach dem Stand der Technik wie Fußgängerbrücken zu bemessen. Dies gilt als erfüllt, wenn die Bemessung nach ÖNORM EN 1991-2 „Eurocode 1: Einwirkungen auf Tragwerke, Teil 2: Verkehrslasten auf Brücken“ vom 1. März 2012 in Verbindung mit ÖNORM B 1991-2 „Eurocode 1 – Einwirkungen auf Tragwerke, Teil 2: Verkehrslasten auf Brücken, Nationale Festlegungen zu ÖNORM EN 1991-2 und nationale Ergänzungen“ vom 15. April 2011 erfolgt.
@@ -283,7 +284,7 @@ Dieses Verbot gilt auch, wenn noch nicht entgaste Ladetanks solcher Fahrzeuge ge
 - 1. rutschsicher sein,
 - 2. barrierefrei benutzbar und erschütterungsarm befahrbar sein,
 - 3. eine Schwellenhöhe von höchstens 3 cm aufweisen,
-- 4. bei der Verwendung von Gitterrosten eine Lochgröße von höchstens 2 cm aufweisen,
+- 4. bei der Verwendung von Gitterrosten eine Lochgröße von höchstens 3 cm aufweisen,
 - 5. dort, wo ein Absturz möglich ist, mit
   - a) einem festen, mindestens 1 m hohen Geländer mit mindestens zwei Durchzügen oder entsprechenden vertikalen Elementen und
   - b) bei einem seitlichen Niveauunterschied von mehr als 10 cm mit Radabweisern
@@ -467,6 +468,14 @@ anzuwenden.
 (5) Anlagen, die für den Aufenthalt von mehr als 12 Personen zugelassen sind, müssen über zwei getrennte Zugangsmöglichkeiten von Land verfügen. Mindestens einer dieser Zugänge ist gemäß den Bestimmungen des § 17 Abs. 2 bis 6 auszuführen. Der zweite Zugang ist als Fluchtweg zu kennzeichnen.
 (6) Die Anlagen sind so auszuführen, dass sie gegen Wellenschlag vorbeifahrender Fahrzeuge gesichert sind und Fahrzeuge der gewerbsmäßigen Schifffahrt nicht gezwungen werden, ihren Kurs oder ihre Geschwindigkeit zu ändern.
 
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR40213890","since":"2019-04-11","amended_by":"BGBl. II Nr. 93/2019"} -->
+
+**Waterbike-Zonen auf Wasserstraßen**
+§ 30a. (1) Waterbike-Zonen dürfen nur außerhalb des für die Schifffahrt vorgesehenen Fahrwassers errichtet werden.
+(2) Von der Begrenzung von Waterbike-Zonen sind 15 m Sicherheitsabstand zu dem für die Schifffahrt vorgesehenen Fahrwasser einzuhalten.
+(3) Von der Begrenzung von Waterbike-Zonen sind 100 m Sicherheitsabstand zu Hafeneinfahrten, öffentlichen oder privaten Länden, Fahrgastanlagen und 200 m Sicherheitsabstand zu Anlagen für den Umschlag von gefährlichen Gütern einzuhalten.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40101403","since":"2008-08-28"} -->
 
@@ -583,7 +592,7 @@ heranzuziehen. Für die Verzinsung der Errichtungskosten sind bei Fremdfinanzier
 § 53. Die Hafenentgelte gemäß § 52 dürfen die jeweils höchsten auf dem betreffenden Gewässer für einen öffentlichen Hafen genehmigten Tarife nicht überschreiten.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40101416","since":"2008-08-28"} -->
+<!-- {"label":"§ 54","id":"NOR40213886","since":"2019-04-11","amended_by":"BGBl. II Nr. 93/2019"} -->
 
 **7. TEIL**
 **Verbots- und Beschränkungsbereiche auf Wasserstraßen**
@@ -592,6 +601,7 @@ heranzuziehen. Für die Verzinsung der Errichtungskosten sind bei Fremdfinanzier
 (2) Das Verbot des Abs. 1 gilt nicht für Teile der Wasserstraße Donau, die bei einem Wasserstand von 1 m unter dem höchsten Schifffahrtswasserstand (§ 22 Abs. 2) durch Leitwerke, Sporne, Landzungen, Halbinseln, Haufen oder Inseln vom Fahrwasser getrennt sind.
 (3) Das Verbot des Abs. 1 gilt nicht für sonstige Anlagen gemäß § 66 des Schifffahrtsgesetzes, die Zwecken des Sports dienen und durch die auf Grund ihrer geringen Abmessungen und ihrer Ausgestaltung Fahrzeuge der gewerbsmäßigen Schifffahrt nicht gezwungen werden, ihren Kurs oder ihre Geschwindigkeit zu ändern.
 (4) Der Bundesminister für Verkehr, Innovation und Technologie kann für Sportanlagen eine Ausnahme vom Verbot des Abs. 1 erteilen, wenn durch diese Anlagen auf Grund ihrer geringen Abmessungen und ihrer Ausgestaltung Fahrzeuge der gewerbsmäßigen Schifffahrt nicht gezwungen werden, ihren Kurs oder ihre Geschwindigkeit zu ändern.
+(5) Die Errichtung von Waterbike-Zonen ist nur auf den in Anlage 4 angeführten Teilen der Wasserstraße Donau (mögliche Bereiche für Waterbike-Zonen) gestattet.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40101417","since":"2008-08-28"} -->
@@ -618,12 +628,12 @@ heranzuziehen. Für die Verzinsung der Errichtungskosten sind bei Fremdfinanzier
 (5) Überprüfungen gemäß anderen Vorschriften, insbesondere nach der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000 zuletzt geändert durch BGBl. II Nr. 21/2010, und der Schifffahrt-ArbeitnehmerInnenschutzverordnung, BGBl. II Nr. 260/2009 zuletzt geändert durch BGBl. II Nr. 215/2012, bleiben unberührt.“
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40169298","since":"2015-02-21","amended_by":"BGBl. II Nr. 27/2015"} -->
+<!-- {"label":"§ 57","id":"NOR40213887","since":"2019-04-11","amended_by":"BGBl. II Nr. 93/2019"} -->
 
 **9. TEIL**
 **Schlussbestimmungen**
 **Übergangsbestimmungen**
-§ 57. (1) Die gemäß § 9 Abs. 5 vorgeschriebenen Flanschverbindungen nach ÖNORM EN 1305 „Fahrzeuge der Binnenschifffahrt – Anschlüsse für die Abgabe von Ölrückständen“ vom 1. März 1996 sind bei bestehenden Anlagen spätestens bis zur nächsten wiederkehrenden Überprüfung gemäß § 52 des Schifffahrtsgesetzes nachzurüsten.
+§ 57. (1) Die gemäß § 9 Abs. 5 vorgeschriebenen Flanschverbindungen nach ÖNORM EN 1305:2018-08-15 „Fahrzeuge der Binnenschifffahrt – Anschlüsse für die Abgabe von Ölrückständen“ sind bei bestehenden Anlagen spätestens bis zur nächsten wiederkehrenden Überprüfung gemäß § 52 des Schifffahrtsgesetzes nachzurüsten.
 (2) Die Bestimmungen des § 12 Abs. 4 für Fluchtwege und Evakuierungsmittel müssen bei am 1. Jänner 2015 bereits bewilligten Anlagen bis spätestens 30. Juni 2015 erfüllt werden.
 (3) Die gemäß § 13 Abs. 4 vorgeschriebenen Schläuche sind bei bestehenden Anlagen innerhalb von fünf Jahren ab Inkrafttreten dieser Verordnung nachzurüsten.
 (4) Bestehende Anlagen für den Umschlag gefährlicher Güter müssen allen anderen Bestimmungen des § 13 innerhalb von vier Jahren ab Inkrafttreten dieser Verordnung angepasst werden.
@@ -652,10 +662,10 @@ heranzuziehen. Für die Verzinsung der Errichtungskosten sind bei Fremdfinanzier
 (Anm.: Anlage 1 als PDF dokumentiert)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40101423","since":"2008-08-28"} -->
+<!-- {"label":"Anl. 2","id":"NOR40213888","since":"2019-04-11","amended_by":"BGBl. II Nr. 93/2019"} -->
 
 **Anlage 2**
-zu § 58 Abs. 1
+zu § 54 Abs. 1
 | VERBOTSBEREICHE AUF DER DONAU |
 | Pos. | Rechtes Ufer von Strom-km bis Strom-km | Pos. | Linkes Ufer von Strom-km bis Strom-km |
 | 1 | 2223,15 2201,60 | 1 | 2201,77 2194,51 |
@@ -667,7 +677,7 @@ zu § 58 Abs. 1
 | 7 | 2132,10 2075,00 | 7 | 2000,46 1921,25 |
 | 8 | 2074,70 2069,60 | 8 | 1921,05 1887,20 |
 | 9 | 2068,80 2068,10 | 9 | 1886,90 1880,26 |
-| 10 | 2067,10 1027,10 |
+| 10 | 2067,10 2027,10 |
 | 11 | 2016,40 1994,20 |
 | 12 | 1994,13 1945,70 |
 | 13 | 1945,40 1943,80 |
@@ -675,10 +685,10 @@ zu § 58 Abs. 1
 | 15 | 1923,25 1872,70 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40101424","since":"2008-08-28"} -->
+<!-- {"label":"Anl. 3","id":"NOR40213889","since":"2019-04-11","amended_by":"BGBl. II Nr. 93/2019"} -->
 
 **Anlage 3**
-zu § 59
+zu § 55
 | BESCHRÄNKUNGSBEREICHE AUF DER DONAU |
 | Pos. | Rechtes Ufer von Strom-km bis Strom-km bzw. Strom-km der Zufahrt | Pos. | Linkes Ufer von Strom-km bis Strom-km bzw. Strom-km der Zufahrt |
 | 1 | 2208,40 Kasten | 1 | 2197,60 Schattental |
@@ -706,3 +716,14 @@ zu § 59
 | 23 | 1934,90 Donaurast |
 | 24 | 1908,30 Fischamender Arm |
 | 25 | 1884,30 Johler Arm |
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40213891","since":"2019-04-11","amended_by":"BGBl. II Nr. 93/2019"} -->
+
+**Anlage 4**
+**zu § 54**
+**Mögliche Bereiche für Waterbike-Zonen**
+| Strom-km |
+| 2152,000 – 2149,900 | linkes Ufer |
+| 2108,500 – 2104,300 | rechtes Ufer |
+| 2085,500 – 2084,000 | zwischen Insel Hochau und dem rechten Ufer“ |
