@@ -32,7 +32,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40197832","since":"2017-09-22","amended_by":"BGBl. II Nr. 258/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40213905","since":"2019-04-16","amended_by":"BGBl. II Nr. 98/2019"} -->
 
 **Anlage**
 **Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)**
@@ -178,6 +178,10 @@ Stanzen und Ziehen des Aluminium-Bandmaterials, Reinigung und Behandlung der Bla
 - 21. Beschichtung von Preßwalzen für Papiermaschinen mit Granitersatz-Keramikbezügen Sandstrahlen, Korrosionsbeschichtung und Aufbringung der Granitersatz-Schicht.
 - 22. Bestücken von Printplatten
 Bestücken von Printplatten in Verbindung mit elektromechanischen Großkomponenten (Laufwerken) unter Verwendung der Spitzenfertigungstechnologien des Wellen- und Reflowlötens (Feinstleitertechnik) in Größtserienfertigung.
+- 23. Edelstahlröhrchen mit integrierter Glasfaser mit Längen von mindestens 50 km
+  - a) Hochfahren des Lasers auf Betriebstemperatur;
+  - b) Probeproduktion zur Einstellung der Laserparameter und Qualitätssicherung;
+  - c) Produktion der Edelstahlröhrchen (Formen, Einbringen der Glasfaser und des Gels, Verschweißen, Durchmesserkalibrieren, Reinigen und Bedrucken, Aufwickeln auf Spule).
 **IV. Holzverarbeitung**
 - 1. Spanplattenerzeugung
   - a) Betreiben der Anlagen zur Erzeugung der Vormaterialien, wie Leim bzw. Bindemittel, die auf Grund der vor- oder nachgeschalteten Anlagen eine Kontinuität im Stofffluß bedingen, einschließlich Trocknung, Aufarbeitung und Lagerung;
