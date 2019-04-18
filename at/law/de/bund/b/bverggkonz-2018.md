@@ -1334,6 +1334,12 @@ Sofern es sich um Konzessionsverträge handelt, die von einem Auftraggeber, der 
 - 2. unmittelbar nach Erteilung der Zustimmung des Auftraggebers zum Einsatz eines nicht im Angebot des Konzessionärs bekannt gegebenen Subunternehmers: Kennzahl des Auftrages, Name und Anschrift des bei der Ausführung der Bauleistung tatsächlich eingesetzten Subunternehmers sowie Kurzbeschreibung des Gegenstandes der Bauleistung;
 - 3. sonstige allfällige Berichtigungen oder Ergänzungen.
 
+## § 111
+<!-- {"label":"§ 111","id":"NOR40206670","since":"2019-04-18"} -->
+
+**Empfang und Verarbeitung elektronischer Rechnungen**
+§ 111. Der Auftraggeber hat bei Konzessionsvergabeverfahren im Oberschwellenbereich elektronische Rechnungen gemäß der Europäischen Norm EN 16931-1:2017 für die elektronische Rechnungsstellung, die entweder der Syntax „UN/CEFACT Cross Industry Invoice XML message gemäß XML Schemas 16B (SCRDM – CII)“ oder der Syntax „UBL für Rechnungen und Gutschriften gemäß ISO/IEC 19845:2015“ entsprechen, entgegenzunehmen und zu verarbeiten.
+
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40206671","since":"2018-08-21"} -->
 
