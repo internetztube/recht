@@ -4546,6 +4546,12 @@ Sofern es sich um Verträge und Rahmenvereinbarungen handelt, die nach Durchfüh
 - 2. unmittelbar nach Erteilung der Zustimmung des Auftraggebers zum Einsatz eines nicht im Angebot des Auftragnehmers bekannt gegebenen Subunternehmers: Kennzahl des Auftrages, Name und Anschrift des bei der Ausführung des Auftrages tatsächlich eingesetzten Subunternehmers sowie Kurzbeschreibung des Auftragsgegenstandes;
 - 3. sonstige allfällige Berichtigungen oder Ergänzungen.
 
+## § 368
+<!-- {"label":"§ 368","id":"NOR40207069","since":"2019-04-18"} -->
+
+**Empfang und Verarbeitung elektronischer Rechnungen**
+§ 368. Der Auftraggeber hat bei Vergabeverfahren im Oberschwellenbereich elektronische Rechnungen gemäß der Europäischen Norm EN 16931-1:2017 für die elektronische Rechnungsstellung, die entweder der Syntax „UN/CEFACT Cross Industry Invoice XML message gemäß XML Schemas 16B (SCRDM – CII)“ oder der Syntax „UBL für Rechnungen und Gutschriften gemäß ISO/IEC 19845:2015“ entsprechen, entgegenzunehmen und zu verarbeiten.
+
 ## § 369
 <!-- {"label":"§ 369","id":"NOR40207070","since":"2018-08-21"} -->
 
