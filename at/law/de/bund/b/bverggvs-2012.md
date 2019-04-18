@@ -1721,6 +1721,12 @@ Die in den Z 4 bis 6 vorgesehenen Angaben können abweichend davon auch in einer
 (4) In einer Begründung gemäß Abs. 3 Z 2 lit. b kann insbesondere geltend gemacht werden, dass die behauptete Rechtswidrigkeit bereits Gegenstand eines Nachprüfungsverfahrens ist. In diesem Fall hat der Auftraggeber den Bundesminister für Verfassung, Reformen, Deregulierung und Justiz unverzüglich vom Ausgang dieses Verfahrens zwecks Verständigung der Kommission zu unterrichten.
 (5) Nach einer Mitteilung gemäß Abs. 3 Z 2 lit. c hat der Auftraggeber dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz gegebenenfalls unverzüglich die Beendigung der Aussetzung oder die Eröffnung eines neuen Vergabeverfahrens, das sich ganz oder teilweise auf das frühere Vergabeverfahren bezieht, zwecks Verständigung der Kommission bekannt zu geben. In einer derartigen neuerlichen Mitteilung ist entweder zu bestätigen, dass die behauptete Rechtswidrigkeit beseitigt wurde oder eine ausführliche Begründung dafür zu geben, weshalb die Rechtswidrigkeit nicht beseitigt wurde.
 
+## § 138a
+<!-- {"label":"§ 138a","id":"NOR40207179","since":"2019-04-18","amended_by":"BGBl. I Nr. 65/2018"} -->
+
+**Empfang und Verarbeitung elektronischer Rechnungen**
+§ 138a. Der Auftraggeber hat bei Vergabeverfahren im Oberschwellenbereich elektronische Rechnungen gemäß der Europäischen Norm EN 16931-1:2017 für die elektronische Rechnungsstellung, die entweder der Syntax „UN/CEFACT Cross Industry Invoice XML message gemäß XML Schemas 16B (SCRDM – CII)“ oder der Syntax „UBL für Rechnungen und Gutschriften gemäß ISO/IEC 19845:2015“ entsprechen, entgegenzunehmen und zu verarbeiten.
+
 ## § 139
 <!-- {"label":"§ 139","id":"NOR40136491","since":"2012-04-01"} -->
 
