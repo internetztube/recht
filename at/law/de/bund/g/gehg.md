@@ -6215,6 +6215,9 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 3. § 65 Abs. 7 und § 66 Abs. 4 treten mit Ablauf des 31. Dezember 2023 außer Kraft. Auf eine Beamtin oder einen Beamten des Schulqualitätsmanagements, die oder der vor dem 1. Jänner 2024 einen Anspruch auf die Dienstzulage gemäß § 65 Abs. 7 begründet hat, sind § 65 Abs. 7 und § 66 Abs. 4 in der bis zum 31. Dezember 2023 geltenden Fassung weiterhin anzuwenden.
 - 4. § 23b Abs. 4 und § 34 Abs. 7 Z 1 lit. b mit dem der Kundmachung folgenden Tag.
 (96) § 12j samt Überschrift und § 13c Abs. 2a treten mit 1. Jänner 2019 in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft. Auf eine vor dem 1. Jänner 2021 wirksam gewordene Wiedereingliederungsteilzeit sind die genannten Bestimmungen in der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, nach dem 31. Dezember 2020 weiterhin anzuwenden.
+(97) In der Fassung der Dienstrechts-Novelle 2019, BGBl. I Nr. 32/2019, treten in Kraft:
+- 1. § 31 Abs. 2 Z 3 Schlusssatz mit 1. Jänner 2019,
+- 2. § 4 Abs. 1, § 17 Abs. 1 und 5 mit dem der Kundmachung folgenden Tag.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
