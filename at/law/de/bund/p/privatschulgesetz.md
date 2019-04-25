@@ -55,7 +55,7 @@ Dieses Bundesgesetz regelt die Errichtung und Führung von Privatschulen – mit
 (5) Der Schulerhalter hat sich der Einflußnahme auf die nach den schulrechtlichen Vorschriften dem Leiter der Schule – sofern er nicht selbst Leiter der Schule ist (§ 5 Abs. 2) – und den Lehrern zukommenden Aufgaben zu enthalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40204183","since":"2018-09-01","amended_by":"BGBl. I Nr. 43/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40213819","since":"2019-04-25","amended_by":"BGBl. I Nr. 35/2019"} -->
 
 **§ 5. Leiter und Lehrer.**
 (1) Für die pädagogische und schuladministrative Leitung der Privatschule ist ein Leiter zu bestellen,
@@ -64,7 +64,7 @@ Dieses Bundesgesetz regelt die Errichtung und Führung von Privatschulen – mit
 - c) der die Lehrbefähigung für die betreffende oder eine verwandte Schulart oder eine sonstige geeignete Befähigung nachweist,
 - d) der in der deutschen Sprache Sprachkenntnisse nach zumindest dem Referenzniveau C 1 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedsstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen – GER nachweisen kann und
 - e) in dessen Person keine Umstände vorliegen, die nachteilige Auswirkungen auf das österreichische Schulwesen erwarten lassen.
-Das Erfordernis gemäß lit. d wird auch durch einen Nachweis von zumindest gleichwertigen Sprachkenntnissen erfüllt. Lit. d gilt nicht für Personen gemäß § 1 Z 2 der Ausländerbeschäftigungsverordnung, BGBl. II Nr. 609/1990 in der Fassung der Verordnung BGBl. II Nr. 257/2017.
+Das Erfordernis gemäß lit. d wird auch durch einen Nachweis von zumindest gleichwertigen Sprachkenntnissen erfüllt. Lit. d gilt nicht für Personen gemäß § 1 Z 2 der Ausländerbeschäftigungsverordnung, BGBl. II Nr. 609/1990 in der Fassung der Verordnung BGBl. II Nr. 257/2017 sowie für Schulen, die keine gesetzlich geregelte Schulartbezeichnung führen oder durch deren Besuch gemäß § 12 des Schulpflichtgesetzes 1985, BGBl. Nr. 76/1985, die allgemeine Schulpflicht nicht erfüllt werden kann oder die nach dem vom zuständigen Bundesminister erlassenen oder genehmigten Organisationsstatut nicht auf die Erlangung eines Zeugnisses über den erfolgreichen Besuch einer Schulstufe oder einer Schulart (Form bzw. Fachrichtung einer Schulart) oder nicht auf den Erwerb der mit der erfolgreichen Ablegung einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung oder Abschlussprüfung verbundenen Berechtigungen abzielen.
 (2) Schulerhalter, welche die im Abs. 1 lit. a bis c genannten Bedingungen erfüllen, können die Leitung der Privatschule auch selbst ausüben.
 (3) Der Leiter ist für die unmittelbare Leitung und Überwachung des Unterrichtes an der Privatschule verantwortlich. Er ist an die in Ausübung der Aufsicht (§ 22) erteilten Weisungen der zuständigen Schulbehörden gebunden.
 (4) Die an der Schule verwendeten Lehrer haben ebenfalls die in Abs. 1 genannten Bedingungen zu erfüllen.
@@ -317,7 +317,7 @@ ist vom Fortbestand der Schule auszugehen. Für diese privaten Schulen bestehend
 - c) die §§ 187 bis 203 der Verordnung des Ministeriums für Kultus und Unterricht vom 29. September 1905, RGBl. Nr. 159 (Schul- und Unterrichtsordnung für allgemeine Volksschulen und für Bürgerschulen).
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40212212","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 29","id":"NOR40213820","since":"2019-04-25","amended_by":"BGBl. I Nr. 35/2019"} -->
 
 **§ 29.**
 (1) Dieses Bundesgesetz tritt am 1. November 1962 in Kraft.
@@ -341,6 +341,7 @@ ist vom Fortbestand der Schule auszugehen. Für diese privaten Schulen bestehend
 - 1. § 19 Abs. 1 lit. b und § 21 Abs. 2 treten mit 1. September 2019 in Kraft;
 - 2. § 27 Abs. 3 letzter Satz tritt mit 1. September 2020 in Kraft;
 - 3. sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
+(12) § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2019 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40204186","since":"2018-09-01","amended_by":"BGBl. I Nr. 43/2018"} -->
