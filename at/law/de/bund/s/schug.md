@@ -296,7 +296,7 @@ Im Fall der Feststellung der Nichteignung eines Unterrichtsmittels im abgekürzt
 (5) Innerhalb der Vorschulstufe und der ersten drei Schulstufen der Volksschule und der Sonderschule sind die Schüler berechtigt, während des Unterrichtsjahres in die nächsthöhere oder nächstniedrigere Schulstufe zu wechseln, wenn dadurch der Lernsituation des Schülers eher entsprochen wird und eine Unter- oder Überforderung in körperlicher oder geistiger Hinsicht nicht zu befürchten ist. Ein Wechsel von Schulstufen während des Unterrichtsjahres ist nur in dem Ausmaß zulässig, als für den erstmaligen Abschluss der 3. Klasse nicht weniger als zwei und nicht mehr als vier Schuljahre benötigt werden. Über den Wechsel von Schulstufen während des Unterrichtsjahres hat die Schulkonferenz auf Antrag der Erziehungsberechtigten oder des Klassenlehrers zu entscheiden. Diese Entscheidung ist den Erziehungsberechtigten unverzüglich unter Angabe der Gründe und einer Belehrung über die Widerspruchsmöglichkeit bekanntzugeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40203766","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40213812","since":"2019-04-25","amended_by":"BGBl. I Nr. 35/2019"} -->
 
 **Leistungsbeurteilung**
 § 18. (1) Die Beurteilung der Leistungen der Schüler in den einzelnen Unterrichtsgegenständen ab der 4. Schulstufe hat der Lehrer durch Feststellung der Mitarbeit der Schüler im Unterricht sowie durch besondere in die Unterrichtsarbeit eingeordnete mündliche, schriftliche und praktische oder nach anderen Arbeitsformen ausgerichtete Leistungsfeststellungen zu gewinnen. Maßstab für die Leistungsbeurteilung sind die Forderungen des Lehrplanes unter Bedachtnahme auf den jeweiligen Stand des Unterrichtes.
@@ -318,6 +318,7 @@ Im Fall der Feststellung der Nichteignung eines Unterrichtsmittels im abgekürzt
 - 2. als außerordentlicher Schüler mit Sprachförderung in Deutschförderkursen gemäß § 8h Abs. 3 des Schulorganisationsgesetzes oder
 - 3. als außerordentlicher Schüler mit Fortsetzung der Sprachförderung in Deutschförderklassen gemäß § 8h Abs. 2 des Schulorganisationsgesetzes
 geben.
+(15) Zur Feststellung des Erreichens der erforderlichen Sprachkompetenz ist bei Schülerinnen und Schülern von Deutschförderkursen gemäß § 8h Abs. 3 des Schulorganisationsgesetzes jedenfalls am Ende eines jeden Semesters ein standardisiertes Testverfahren nach Maßgabe des § 18 Abs. 14 durchzuführen.
 
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR40196945","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -1691,7 +1692,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40212120","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 82","id":"NOR40213813","since":"2019-04-25","amended_by":"BGBl. I Nr. 35/2019"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1821,6 +1822,7 @@ Anwendung.
 - 3. § 17 Abs. 1b, § 19 Abs. 5, § 22 Abs. 2 lit. d und f sublit. ab und bb sowie lit. g und h, § 23 Abs. 1 Z 1 bis 3, § 25 Abs. 5, § 26 Abs. 2, die Überschrift betreffend § 28, § 29 Abs. 1 (in der Fassung der Z 34) und Abs. 2 vorletzter und letzter Satz, Abs. 5b und 5c, § 31a samt Überschrift, § 31b samt Überschrift, § 31c (neu), § 54a Abs. 1 lit. a und Abs. 2 lit. a, § 58 Abs. 2 Z 1 lit. d, § 61 Abs. 2 Z 1 lit. d, § 63a Abs. 2 Z 1 lit. q und r, § 68 lit. x, § 71 Abs. 2 lit. c, d und e, § 77a Abs. 2 Z 11 treten mit 1. September 2020 in Kraft; gleichzeitig treten § 18 Abs. 2a, § 20 Abs. 6a, § 30a samt Überschrift, § 30b samt Überschrift sowie § 31c samt Überschrift außer Kraft,
 - 4. § 19 Abs. 1a und 2 tritt hinsichtlich der Volks- und Sonderschulen mit 1. September 2019, hinsichtlich aller anderen Schularten mit 1. September 2020 in Kraft; davon abweichend tritt § 19 Abs. 2 vierter Satz hinsichtlich der Berufsschulen sowie § 19 Abs. 2 letzter Satz hinsichtlich der Neuen Mittelschulen mit 1. September 2019 in Kraft,
 - 5. § 37 Abs. 2 Z 2 tritt mit 1. September 2019 in Kraft und findet abweichend von diesem Zeitpunkt auf Reife- und Diplomprüfungen, Diplomprüfungen und Abschlussprüfungen mit dem Haupttermin ab 2020 sowie auf Reifeprüfungen mit dem Haupttermin ab 2021 Anwendung.
+(13) § 18 Abs. 15, § 82j samt Überschrift und § 82k samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2019 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40185164","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
@@ -1884,6 +1886,22 @@ und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahr
 
 **Stufenweise Umsetzung Mittelschule**
 § 82i. An Neuen Mitteschulen können die die Mitteschule betreffenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 bereits im Schuljahr 2019/20 angewendet werden. Dabei sind § 78 erster Satz dieses Bundesgesetzes sowie § 7 Abs. 1 erster Satz, 2, 3 erster Satz, 5 und 6 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, anzuwenden. Darüber hinaus darf eine Durchführung an einer Schule nur erfolgen, wenn die Erziehungsberechtigten von mindestens der Hälfte der Schülerinnen und Schüler und mindestens die Hälfte der Lehrerinnen und Lehrer der betreffenden Schule zustimmen. Die zuständige Schulbehörde hat die Durchführung zu betreuen und zu beaufsichtigen.
+
+## § 82j
+<!-- {"label":"§ 82j","id":"NOR40213814","since":"2019-04-25"} -->
+
+**Übergangsrecht betreffend Deutschförderklassen im Schuljahr 2018/19**
+§ 82j. Für Schülerinnen und Schüler, die im Sommersemester des Schuljahres 2018/19 eine Deutschförderklasse gemäß § 8h Abs. 2 des Schulorganisationsgesetzes besucht haben, gilt § 25 Abs. 5c zweiter Satz auch im Falle des § 18 Abs. 14 Z 2 sinngemäß.
+
+## § 82k
+<!-- {"label":"§ 82k","id":"NOR40213815","since":"2019-04-25","amended_by":"BGBl. I Nr. 35/2019"} -->
+
+**Übergangsrecht betreffend die abschließende Prüfung an einer allgemeinbildenden höheren Schule**
+§ 82k. (1) Für Prüfungskandidatinnen und Prüfungskandidaten,
+- 1. deren erstmalige Zulassung zu einer abschließenden Prüfung an einer allgemeinbildenden höheren Schule vor dem Haupttermin 2019 erfolgte und
+- 2. die gemäß § 39 Abs. 2 Z 7 in Verbindung mit § 40 Abs. 1 zur Wiederholung des Prüfungsgebietes Mathematik zugelassen wurden,
+gilt ab dem Haupttermin 2019 oder einem nachfolgenden Termin bis einschließlich des Termins gemäß § 36 Abs. 2 Z 3 lit. b des Jahres 2022, längstens jedoch drei Jahre gerechnet vom Zeitpunkt des erstmaligen Antretens – abweichend von § 40 Abs. 3 – hinsichtlich des Inhalts und Umfangs der Klausurarbeit im Prüfungsgebiet Mathematik die am 1. Mai 2019 für abschließende Prüfungen an allgemeinbildenden höheren Schulen geltende Verordnung.
+(2) Abweichend von § 42 Abs. 12 letzter Satz gilt Abs. 1 für Prüfungskandidatinnen und Prüfungskandidaten, deren erstmaliger Antritt zur Klausurprüfung im Prüfungsgebiet Mathematik einer der Reifeprüfung einer allgemeinbildenden höheren Schule entsprechenden Externistenreifeprüfung vor dem Haupttermin 2019 erfolgte, sinngemäß.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40203780","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
