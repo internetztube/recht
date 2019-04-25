@@ -782,7 +782,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40212182","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 69","id":"NOR40213817","since":"2019-04-25","amended_by":"BGBl. I Nr. 35/2019"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
@@ -819,6 +819,7 @@ Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmu
 (13) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 treten wie folgt in Kraft:
 - 1. Das Inhaltsverzeichnis betreffend den § 60 und § 60 samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 37 Abs. 2 Z 2 tritt mit 1. September 2019 in Kraft und findet abweichend von diesem Zeitpunkt auf Reife- und Diplomprüfungen, Diplomprüfungen und Abschlussprüfungen mit dem Haupttermin ab 2020 sowie auf Reifeprüfungen mit dem Haupttermin ab 2021 Anwendung.
+(14) § 72 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2019 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40202561","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
