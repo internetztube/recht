@@ -283,7 +283,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 20 000 E
 (3) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40201317","since":"2018-05-16","amended_by":"BGBl. I Nr. 25/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40213795","since":"2019-04-25","amended_by":"BGBl. I Nr. 31/2019"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 16. (1) (Verfassungsbestimmung) Vorbehaltlich der in Abs. 3 getroffenen Anordnung treten § 1, § 3, § 6 Abs. 10, § 11 Abs. 1 und 6 sowie § 14 Abs. 1 mit 1. Juli 2012 in Kraft; gleichzeitig tritt das Parteiengesetz, BGBl. Nr. 404/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010, mit Ausnahme seines § 4 außer Kraft. Soweit dies zur Anpassung an § 3 erforderlich ist, ist die Abänderung landesgesetzlicher Regelungen bis spätestens bis zum Ablauf des 31. Dezember 2012 vorzunehmen.
@@ -292,3 +292,4 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 20 000 E
 (4) Die Bestimmungen der §§ 2 bis 12 sind nur auf jene politischen Parteien anwendbar, die seit dem 1. Jänner 2000 ihre Satzung hinterlegt haben oder seit dem 1. Jänner 2000 zu Wahlen zu einem allgemeinem Vertretungskörper oder zum Europäischen Parlament angetreten sind.
 (5) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013 tritt mit 1. Jänner 2014 in Kraft.
 (6) § 14 Abs. 3 in der Fassung des Bundesgesetzes 25/2018 (Anm.: BGBl. I Nr. 25/2018) tritt mit 1. Jänner 2018 in Kraft.
+(7) § 14 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2019 treten mit 1. Jänner 2019 in Kraft.
