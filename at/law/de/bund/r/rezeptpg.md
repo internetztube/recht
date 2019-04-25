@@ -44,7 +44,7 @@ language_status: "official"
 § 2a. Es ist verboten, Arzneimittel mit verbotenen Wirkstoffen gemäß § 1 Abs. 2 Z 1 Anti-Doping-Bundesgesetz 2007, BGBl. I Nr. 30, zu Zwecken des Dopings im Sport zu verschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40153252","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40213805","since":"2019-04-25","amended_by":"BGBl. I Nr. 30/2019"} -->
 
 § 3. (1) Ein Rezept im Sinne des Bundesgesetzes hat zu enthalten:
 - a) Den Namen und Berufssitz des gemäß § 1 zur Verschreibung Berechtigten;
@@ -54,12 +54,14 @@ language_status: "official"
 - e) die Gebrauchsanweisung – bei Arzneispezialitäten jedoch nur dann, wenn der Verschreibende eine von der beigedruckten oder beigelegten Gebrauchsanweisung abweichende anordnet;
 - f) bei Verschreibungen für ein Kind dessen Geburtsjahr;
 - g) das Ausstellungsdatum und
-- h) die Unterschrift oder qualifizierte elektronische Signatur des Verschreibenden.
+- h) die Unterschrift oder qualifizierte elektronische Signatur des/der Verschreibenden, oder
+- i) eine elektronische Signatur oder fortgeschrittene elektronische Signatur gemäß der Verordnung (EU) Nr. 910/2014 über die elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28. August 2014 S. 73 (eIDAS-VO) für elektronische Rezepte, wenn ausschließlich ein dem Stand der Technik entsprechendes abgesichertes Netzwerk gemäß § 6 Abs. 1 Z 1 des Gesundheitstelematikgesetzes 2012 (GTelG 2012) verwendet wird und für die Dauer der gesetzlichen Aufbewahrungsfristen die eindeutige Identität (§ 2 Z 2 E-GovG) des/der Verschreibenden festgestellt werden kann.
 (2) Fehlen die im Abs. 1 lit. d, e und g angeführten Angaben, so darf der Apotheker nach eingeholter Weisung des Arztes die fehlenden Angaben nachtragen.
 (3) Fehlt die im Abs. 1 lit. f angeführte Angabe, so hat der Apotheker dies nach Feststellung zu ergänzen.
+(4) Elektronische Signaturen im Sinne des Abs. 1 lit. i haben die Rechtswirkung einer eigenhändigen Unterschrift.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40153256","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
+<!-- {"label":"§ 3a","id":"NOR40213806","since":"2019-04-25","amended_by":"BGBl. I Nr. 30/2019"} -->
 
 § 3a. (1) Verlangt ein Patient ein Rezept, um es in einer anderen Vertragspartei des Abkommens über den europäischen Wirtschaftsraum zu verwenden, hat dieses mindestens zu enthalten:
 - a) den Namen sowie Angaben zur beruflichen Qualifikation und Berufssitz des gemäß § 1 zur Verschreibung Berechtigten, samt dessen E-Mailadresse und Telefon- oder Fax-Nummer mit internationaler Vorwahl,
@@ -68,10 +70,12 @@ language_status: "official"
 - d) die Darreichungsform, Menge und Stärke des verordneten Arzneimittels,
 - e) das Dosierungsschema,
 - f) das Ausstellungsdatum und
-- g) die Unterschrift oder qualifizierte elektronische Signatur des Verschreibenden.
+- g) die Unterschrift oder qualifizierte elektronische Signatur des/der Verschreibenden, oder
+- h) eine elektronische Signatur oder fortgeschrittene elektronische Signatur gemäß der eIDAS-VO für elektronische Rezepte, wenn ausschließlich ein dem Stand der Technik entsprechendes abgesichertes Netzwerk gemäß § 6 Abs. 1 Z 1 des Gesundheitstelematikgesetzes 2012 (GTelG 2012) verwendet wird und für die Dauer der gesetzlichen Aufbewahrungsfristen die eindeutige Identität (§ 2 Z 2 E-GovG) des/der Verschreibenden festgestellt werden kann.
 (2) Abweichend von Abs. 1 lit. c hat das Rezept jedoch den Namen des Arzneimittels gemäß § 1 Abs. 15 Arzneimittelgesetz zu enthalten, wenn
 - 1. es sich um ein biologisches Arzneimittel gemäß § 1 Abs. 11a Arzneimittelgesetz handelt oder
 - 2. der Verschreibende es aus medizinischen Gründen für erforderlich hält. In diesem Fall hat das Rezept auch eine kurze Begründung zu enthalten, warum der Name gemäß § 1 Abs. 15 Arzneimittelgesetz verwendet wird.
+(3) Elektronische Signaturen im Sinne des Abs. 1 lit. h haben die Rechtswirkung einer eigenhändigen Unterschrift.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40153253","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
@@ -146,7 +150,7 @@ mitzuwirken.
 - 5. Durchführungsrichtlinie 2012/52/EU der Kommission vom 20. Dezember 2012 mit Maßnahmen zur Erleichterung der Anerkennung von in einem anderen Mitgliedstaat ausgestellten ärztlichen Verschreibungen (ABl. L 356 vom 22.12.2012, S. 68).
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40139002","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 8","id":"NOR40213807","since":"2019-04-25","amended_by":"BGBl. I Nr. 30/2019"} -->
 
 § 8. (1) Die Bestimmungen der §§ 2 Abs. 2 und 3, 3, 4 und 6 dieses Bundesgesetzes treten am 1. Oktober 1973 in Kraft.
 (2) Mit Ausnahme der §§ 3, 4 und 6 tritt dieses Bundesgesetz hinsichtlich der Abgabe pharmazeutischer Spezialitäten, die bis 30. September 1973 gemäß den Bestimmungen der Spezialitätenordnung, BGBl. Nr. 99/1947, in der Fassung der Verordnungen BGBl. Nr. 112/1948 und BGBl. Nr. 126/1952 zugelassen wurden, erst am 1. Oktober 1974 in Kraft; bis zu diesem Zeitpunkt hat das Bundesministerium für Gesundheit und Umweltschutz die gemäß § 7 der Spezialitätenordnung erlassenen Bescheide hinsichtlich des Vermerkes, daß die pharmazeutische Spezialität nur über ärztliche oder tierärztliche Verschreibung abgegeben werden darf, entsprechend den Bestimmungen dieses Bundesgesetzes und der auf Grund dieses Bundesgesetzes erlassenen Verordnung abzuändern.
@@ -158,6 +162,7 @@ mitzuwirken.
 (8) § 3 Abs. 1 lit. h in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2008 tritt am 1. Jänner 2008 in Kraft.
 (9) § 2a in der Fassung BGBl. I Nr. 115/2008 tritt mit 1. August 2008 in Kraft; wird dieses Bundesgesetz nach dem 31. Juli 2008 kundgemacht, mit Ablauf des Tages der Kundmachung.
 (10) § 6b in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
+(11) § 3 Abs. 1 lit. h und i sowie Abs. 4 und § 3a Abs. 1 lit. g und h sowie Abs.3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40027761","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
