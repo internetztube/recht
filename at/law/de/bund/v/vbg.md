@@ -715,11 +715,13 @@ so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in 
 (4) Ergeben sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs. 1 bis 3 Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
 
 ## § 27e
-<!-- {"label":"§ 27e","id":"NOR12108368","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 27e","id":"NOR40213832","since":"2019-04-25","amended_by":"BGBl. I Nr. 32/2019"} -->
 
 **Verbrauch des Erholungsurlaubes**
 § 27e. (1) Über den Verbrauch des Erholungsurlaubes ist rechtzeitig vor jedem Urlaubsantritt unter Berücksichtigung der dienstlichen Interessen eine Vereinbarung zu treffen, wobei auf die persönlichen Verhältnisse des Vertragsbediensteten angemessen Rücksicht zu nehmen ist. Der Vertragsbedienstete hat Anspruch, soweit nicht zwingende dienstliche Gründe entgegenstehen, die Hälfte des Erholungsurlaubes ungeteilt zu verbrauchen.
 (2) In den ersten sechs Monaten des Dienstverhältnisses darf der Verbrauch des Erholungsurlaubes ein Zwölftel des jährlichen Ausmaßes für jeden begonnenen Monat des Dienstverhältnisses nicht übersteigen.
+(3) Abweichend von Abs. 1 kann die oder der Vertragsbedienstete an einem Tag pro Kalenderjahr Erholungsurlaub einseitig in Anspruch nehmen („persönlicher Feiertag“). Die oder der Vertragsbedienstete hat das Datum der Inanspruchnahme spätestens drei Monate im Vorhinein bekannt zu geben.
+(4) Die Personalstelle kann die Vertragsbedienstete oder den Vertragsbediensteten an dem von ihr oder ihm gemäß Abs. 3 bekannt gegebenen „persönlichen Feiertag“ in den Angelegenheiten der Dienstbereiche gemäß § 48f Abs. 2 Z 3 bis 7 und Abs. 4 Z 2 BDG 1979 sowie in Fällen, in denen ein besonderes öffentliches Interesse besteht, zum Dienst heranziehen, wenn dies zur Aufrechterhaltung des Dienstbetriebes zwingend geboten ist. Im Fall einer derartigen Heranziehung ändert sich das der Vertragsbediensteten oder dem Vertragsbediensteten zustehende Urlaubsausmaß nicht. Das Recht auf einseitige Festlegung gemäß Abs. 3 bleibt jedoch konsumiert.
 
 ## § 27f
 <!-- {"label":"§ 27f","id":"NOR12098101","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
@@ -1148,7 +1150,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 (4) Auf Sonderverträge, die anläßlich der Betrauung mit einer Leitungsfunktion befristet abgeschlossen werden, ist § 4 Abs. 4 nicht anzuwenden.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40185711","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 36a","id":"NOR40213833","since":"2019-04-25","amended_by":"BGBl. I Nr. 32/2019"} -->
 
 **Abschnitt Ia**
 **Verwaltungspraktikum**
@@ -1161,10 +1163,10 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 - 5. Lehrabschluss nach dem Berufsausbildungsgesetz oder
 - 6. beendete Schulpflicht.
 (2) Das Verwaltungspraktikum umfasst eine Einführung in die einschlägige Verwaltungstätigkeit, nach Möglichkeit eine ergänzende kursmäßige Ausbildung sowie die praktische Erprobung auf mindes-tens einem Arbeitsplatz. Übersteigt die Dauer eines Verwaltungspraktikums den Zeitraum von drei Mona-ten, hat die Erprobung nach Möglichkeit auf mindestens zwei Arbeitsplätzen stattzufinden. Das Verwaltungspraktikum endet spätestens nach einer Gesamtdauer von zwölf Monaten.
-(3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme von § 4 Abs. 4, §§ 6 bis 6b, § 7a, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50e BDG 1979 bezieht, §§ 20a bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27c, § 27e Abs. 2, § 27f, § 28b, §§ 29 bis 29k, § 29o, § 30, §§ 32 bis 33a und § 36 anzuwenden. § 18 ist mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt.
+(3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme von § 4 Abs. 4, §§ 6 bis 6b, § 7a, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50e BDG 1979 bezieht, §§ 20a bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27c, § 27e Abs. 2 und 4, § 27f, § 28b, §§ 29 bis 29k, § 29o, § 30, §§ 32 bis 33a und § 36 anzuwenden. § 18 ist mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR40206106","since":"2014-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 36b","id":"NOR40213834","since":"2019-04-25","amended_by":"BGBl. I Nr. 32/2019"} -->
 
 **Rechte des Verwaltungspraktikanten**
 § 36b. (1) Der Verwaltungspraktikantin oder dem Verwaltungspraktikanten gebührt für die Dauer der ordnungsgemäßen Teilnahme am Verwaltungspraktikum ein monatlicher Ausbildungsbeitrag. Dieser beträgt in den ersten drei Monaten als Verwaltungspraktikantin oder Verwaltungspraktikant 50% und in darüber hinausgehenden Zeiträumen 100% des Monatsentgelts einer Vertragsbediensteten oder eines Vertragsbediensteten während der Ausbildungsphase (§ 72 Abs. 1) der Entlohnungsgruppe v1, v2, v3 oder v4, jeweils Entlohnungsstufe 1. Die Zuordnung ist bei entsprechender Verwendung folgendermaßen vorzu-nehmen:
@@ -1177,7 +1179,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 (4) Hinsichtlich der Ansprüche bei Verhinderung an der Teilnahme durch Unfall oder Krankheit ist § 24 Abs. 1 mit der Maßgabe anzuwenden, dass ein Anspruch auf den Ausbildungsbeitrag nach Abs. 1 bis zur Dauer von höchstens 28 Kalendertagen besteht.
 (4a) Dem Verwaltungspraktikanten gebührt ein Fahrtkostenzuschuss nach Maßgabe des § 20b GehG. Der Anspruch auf Fahrtkostenzuschuss kann immer nur für Zeiträume bestehen, für die ein Ausbildungsbeitrag gebührt.
 (5) Für Verwaltungspraktikanten gilt die Reisegebührenvorschrift 1955 nach Maßgabe der für Vertragsbedienstete der Gebührenstufe 1 geltenden Bestimmungen.
-(6) Der Verwaltungspraktikant hat für ein Verwaltungspraktikum in der Dauer von zwölf Monaten Anspruch auf Freistellung im Ausmaß von 200 Stunden, wobei in den ersten sechs Monaten des Verwaltungspraktikums der Verbrauch des Freistellungsanspruches 16 Stunden für jeden begonnenen Kalendermonat nicht übersteigen darf. § 27e Abs. 1 und §§ 27g bis 28 sind mit der Maßgabe anzuwenden, dass an die Stelle des Erholungsurlaubes der Freistellungsanspruch tritt.
+(6) Der Verwaltungspraktikant hat für ein Verwaltungspraktikum in der Dauer von zwölf Monaten Anspruch auf Freistellung im Ausmaß von 200 Stunden, wobei in den ersten sechs Monaten des Verwaltungspraktikums der Verbrauch des Freistellungsanspruches 16 Stunden für jeden begonnenen Kalendermonat nicht übersteigen darf. § 27e Abs. 1 und 3 und §§ 27g bis 28 sind mit der Maßgabe anzuwenden, dass an die Stelle des Erholungsurlaubes der Freistellungsanspruch tritt.
 (7) Aus wichtigen persönlichen Gründen kann dem Verwaltungspraktikanten über das im Abs. 6 angeführte Ausmaß hinaus eine dem Anlass angemessene Freistellung bis zu drei Arbeitstagen gewährt werden.
 
 ## § 36c
@@ -4111,7 +4113,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40216149","since":"2019-03-26","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 100","id":"NOR40216148","since":"2019-04-25","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
