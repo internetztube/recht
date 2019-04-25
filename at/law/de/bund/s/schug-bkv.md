@@ -832,3 +832,12 @@ Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmu
 
 **Übergangsbestimmung betreffend Protokolle und Aufzeichnungen, die bis 31. August 2016 angefertigt wurden**
 § 71. § 65 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 56/2016 ist für Protokolle und Aufzeichnungen, die bis 31. August 2016 angefertigt wurden, weiter anzuwenden.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR40213818","since":"2019-04-25"} -->
+
+**Übergangsrecht betreffend die abschließende Prüfung einer Sonderform von allgemeinbildenden höheren Schulen**
+§ 72. Für Prüfungskandidatinnen und Prüfungskandidaten,
+- 1. deren erstmalige Zulassung zu einer abschließenden Prüfung einer Sonderform einer allgemeinbildenden höheren Schule gemäß § 36 in der Fassung des Bundesgesetz BGBl. I Nr. 97/2015 oder einer späteren Fassung vor dem Haupttermin 2019 erfolgte und
+- 2. die gemäß § 39 Abs. 2 Z 7 in Verbindung mit § 40 Abs. 1 zur Wiederholung des Prüfungsgebietes Mathematik zugelassen wurden,
+gilt ab dem Haupttermin 2019 oder einem nachfolgenden Termin bis einschließlich des Termins gemäß § 36 Abs. 2 Z 3 lit. b des Jahres 2022, längstens jedoch drei Jahre gerechnet vom Zeitpunkt des erstmaligen Antretens – abweichend von § 40 Abs. 3 – hinsichtlich des Inhalts und Umfangs der Klausurarbeit im Prüfungsgebiet Mathematik die am 1. Mai 2019 für abschließende Prüfungen in den als Sonderformen für Berufstätige geführten allgemein bildenden höheren Schulen geltende Verordnung.
