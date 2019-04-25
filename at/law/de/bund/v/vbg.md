@@ -4439,6 +4439,9 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 5. § 4a Abs. 1 Z 1 und 3, § 29f Abs. 5 und 6, § 29j Abs. 1a, § 42a Abs. 6 Z 4 und 5, § 66 Abs. 6 Z 2, § 69 Abs. 7 Z 1, § 75 Abs. 8 Z 4 lit. c und Abs. 9 Z 2 sowie § 91c Abs. 2 Z 5 und 6 sowie der Entfall der § 68 Abs. 3 und 4, § 69 Abs. 4 sowie Abs. 7 der Anlage 2 zu § 38 mit dem der Kundmachung folgenden Tag.
 (86) § 73 Abs. 3b in der Fassung der Dienstrechts-Novelle 2017, BGBl. I Nr. 167/2017, treten mit 1. Jänner 2019 in Kraft.
 (87) Die den 6. Unterabschnitt betreffenden Einträge des Inhaltsverzeichnisses und der 6. Unterabschnitt in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
+(88) In der Fassung der Dienstrechts-Novelle 2019, BGBl. I Nr. 32/2019, treten in Kraft:
+- 1. § 73 Abs. 3a, § 74 Abs. 2 Z 3 Schlusssatz und § 95 mit 1. Jänner 2019,
+- 2. § 27e Abs. 3 und 4, § 36a Abs. 3 und § 36b Abs. 6 mit dem der Kundmachung folgenden Tag und ab diesem Tag ist § 1 Abs. 2 und 3 Feiertagsruhegesetz 1957, BGBl. Nr. 153/1957, idF. des BGBl. I Nr. 22/2019, nicht anzuwenden. Ein Erholungsurlaubstag, der vor Inkrafttreten des § 27e Abs. 3 und 4 unter Anwendung des § 1 Abs. 2 Feiertagsruhegesetz 1957 in Verbindung mit § 33a Abs. 29 Arbeitsruhegesetz, BGBl. Nr. 144/1983, einseitig bestimmt wurde, gilt als einseitig bestimmter Erholungsurlaubstag gemäß § 27e Abs. 3.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
