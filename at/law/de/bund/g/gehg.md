@@ -64,15 +64,14 @@ gemäß BGBl. II Nr. 412/2024 für 2025 und BGBl. II Nr. 2/2026 bis 30.6.2026: 3
 gemäß BGBl. II Nr. 2/2026 ab 1.7.2026: 3 522,35 Euro)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40212219","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40213828","since":"2019-04-25","amended_by":"BGBl. I Nr. 32/2019"} -->
 
 **Kinderzuschuss**
 § 4. (1) Ein Kinderzuschuss von 15,6 € monatlich gebührt, soweit im Abs. 3 nicht anderes bestimmt ist, für jedes Kind für das Familienbeihilfe nach dem Familienlastenausgleichsgesetz, BGBl. Nr. 376/1967, bezogen wird oder für das nur deshalb keine Familienbeihilfe bezogen wird, weil für dieses Kind eine gleichartige ausländische Beihilfe bezogen wird. Als Kinder gelten:
-- 1. eheliche Kinder,
+- 1. eigene Kinder,
 - 2. legitimierte Kinder,
 - 3. Wahlkinder,
-- 4. uneheliche Kinder,
-- 5. sonstige Kinder, wenn sie dem Haushalt der Beamtin oder des Beamten angehören und diese oder dieser überwiegend für die Kosten des Unterhaltes aufkommt.
+- 4. sonstige Kinder, wenn sie dem Haushalt der Beamtin oder des Beamten angehören und diese oder dieser überwiegend für die Kosten des Unterhaltes aufkommt.
 (2) Für ein Kind, das seit dem Zeitpunkt, in dem der Anspruch auf den Kinderzuschuss nach Abs. 1 wegfällt, infolge Krankheit oder Behinderung erwerbsunfähig ist, gebührt der Kinderzuschuss, wenn weder das Kind noch dessen Ehegattin oder Ehegatte oder eingetragene Partnerin oder eingetragener Partner über eigene Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, verfügt, die den Betrag nach § 5 Abs. 2 erster Satz des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, monatlich übersteigen.
 (3) Für ein und dasselbe Kind gebührt der Kinderzuschuss nur einmal. Hätten mehrere Personen für ein und dasselbe Kind Anspruch auf diesen Zuschuss oder eine ähnliche Leistung aus einem Dienstverhältnis zu einer inländischen Gebietskörperschaft, gebührt der Kinderzuschuss nur der Person, deren Haushalt das Kind angehört. Hiebei geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht der Anspruch der älteren Person vor.
 (4) Dem Haushalt der Beamtin oder des Beamten gehört ein Kind an, wenn es bei einheitlicher Wirtschaftsführung unter der Leitung der Beamtin oder des Beamten die Wohnung teilt oder aus Gründen der Erziehung, der Ausbildung, einer Krankheit oder einer Behinderung woanders untergebracht ist. Durch die Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes wird die Haushaltszugehörigkeit nicht berührt.
@@ -493,15 +492,15 @@ der Grundvergütung.
 (5) Erfüllt ein Beamter im Bereich des Bundesministeriums für Landesverteidigung innerhalb desselben Monats die Voraussetzung für die Pauschalvergütung einer bestimmten Höhe nicht für den gesamten Kalendermonat, so entfällt auf jeden Kalendertag der verhältnismäßige Teil der entsprechenden Pauschalvergütung. In diesem Fall gilt § 15 Abs. 6 zweiter Satz nicht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40168427","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40213829","since":"2019-04-25","amended_by":"BGBl. I Nr. 32/2019"} -->
 
 **Sonn- und Feiertagsvergütung (Sonn- und Feiertagszulage)**
-§ 17. (1) Soweit im Abs. 4 nichts anderes bestimmt ist, gebührt dem Beamten für jede Stunde der Dienstleistung an einem Sonntag oder gesetzlichen Feiertag an Stelle der Überstundenvergütung nach § 16 eine Sonn- und Feiertagsvergütung.
+§ 17. (1) Soweit im Abs. 4 nichts anderes bestimmt ist, gebührt dem Beamten für jede Stunde der Dienstleistung an einem Sonntag oder gesetzlichen Feiertag an Stelle der Überstundenvergütung nach § 16 eine Sonn- und Feiertagsvergütung. Die Sonn- und Feiertagsvergütung gebührt auch, wenn die Beamtin oder der Beamte gemäß § 68 Abs. 4 BDG 1979 zum Dienst herangezogen wird.
 (2) Die Sonn- und Feiertagsvergütung besteht aus der Grundvergütung nach § 16 Abs. 3 und einem Zuschlag. Der Zuschlag beträgt für Dienstleistungen bis einschließlich der achten Stunde 100 vH und ab der neunten Stunde 200 vH der Grundvergütung.
 (2a) Für Zeiten einer zusätzlichen Dienstleistung nach § 23 Abs. 10 MSchG, nach § 10 Abs. 12 VKG und nach § 50c Abs. 3 BDG 1979 beträgt der Zuschlag abweichend von Abs. 2 für Dienstleistungen bis einschließlich der achten Stunde 25% und ab der neunten Stunde 50%.
 (3) Ist bei Schicht- oder Wechseldienst regelmäßig an Sonn- und Feiertagen Dienst zu leisten und wird der Beamte turnusweise zu solchen Sonn- und Feiertagsdiensten unter Gewährung einer entsprechenden Ersatzruhezeit eingeteilt, so gilt der Dienst an dem Sonn- und Feiertag als Werktagsdienst; wird der Beamte während der Ersatzruhezeit zur Dienstleistung herangezogen, so gilt dieser Dienst als Sonntagsdienst.
 (4) Dem unter Abs. 3 fallenden Beamten, der an einem Sonntag oder gesetzlichen Feiertag Dienst leistet, gebührt für jede Stunde einer solchen Dienstleistung eine Sonn- oder Feiertagszulage im Ausmaß von 1,5 vT des Referenzbetrages gemäß § 3 Abs. 4.
-(5) Abrechnungszeitraum für die Sonn- und Feiertagsvergütung ist der Kalendermonat. Die im Kalendermonat an Sonn- oder Feiertagen geleisteten Überstunden sind zusammenzuzählen. Für Bruchteile von Überstunden, die sich dabei ergeben, gebührt dem Beamten der verhältnismäßige Teil der Sonn- und Feiertagsvergütung.
+(5) Abrechnungszeitraum für die Sonn- und Feiertagsvergütung ist der Kalendermonat. Die im Kalendermonat an Sonn- oder Feiertagen geleisteten Überstunden und die gemäß § 68 Abs. 4 BDG 1979 geleisteten Stunden sind zusammenzuzählen. Für Bruchteile von Überstunden, die sich dabei ergeben, gebührt dem Beamten der verhältnismäßige Teil der Sonn- und Feiertagsvergütung.
 (6) § 16 Abs. 7 bis 9 ist anzuwenden.
 
 ## § 17a
@@ -5766,7 +5765,7 @@ mit 1. Jänner 2019 um 2,76 v.H. und werden sodann kaufmännisch auf ganze Cent 
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40215736","since":"2018-12-23","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 175","id":"NOR40215735","since":"2019-04-25","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
