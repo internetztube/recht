@@ -1,0 +1,34 @@
+---
+title: "RfG Schwellenwert-Verordnung"
+short: "RfG Schwellenwert-V"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 55/2019"
+source_id: "20010589"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# RfG Schwellenwert-Verordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40213327","since":"2019-04-27"} -->
+
+**Regelungsgegenstand**
+§ 1. In dieser Verordnung werden die Schwellenwerte für Stromerzeugungsanlagen des Typs B, C und D gemäß Art 5 der Verordnung (EU) 2016/631 festgelegt.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40213328","since":"2019-04-27"} -->
+
+**Schwellenwerte der Maximalkapazität von Stromerzeugungsanlagen**
+§ 2. Die Schwellenwerte für die Maximalkapazität von Stromerzeugungsanlagen des Typs B, C und D im Sinne des Art. 5 Abs. 2 der Verordnung (EU) 2016/631 werden wie folgt festgesetzt:
+| Schwellenwert der Maximalkapazität von Stromerzeugungsanlagen des Typs B | Schwellenwert der Maximalkapazität von Stromerzeugungsanlagen des Typs C | Schwellenwert der Maximalkapazität von Stromerzeugungsanlagen des Typs D |
+| 0,25 MW | 35 MW | 50 MW |
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40213329","since":"2019-04-27"} -->
+
+**Inkrafttreten**
+§ 3. (1) Diese Verordnung tritt mit 27. April 2019 in Kraft.
+(2) Diese Verordnung tritt mit dem Ablauf des 26. April 2024 außer Kraft.
