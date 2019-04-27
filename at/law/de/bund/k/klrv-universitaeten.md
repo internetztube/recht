@@ -136,7 +136,7 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 § 15. Sämtliche den Hilfskostenstellen zugeordnete Kosten sind möglichst verursachungsgerecht, gegebenenfalls über andere Hilfskostenstellen, auf Hauptkostenstellen weiter zu verrechnen. Die Verrechnung der Kosten hat unter Heranziehung von Verrechnungsmethoden und Verrechnungsschlüsseln zu erfolgen, die eine verursachungsgerechte Kostenverteilung sicherstellen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40214058","since":"2019-03-01","amended_by":"BGBl. II Nr. 104/2019"} -->
+<!-- {"label":"§ 16","id":"NOR40214067","since":"2019-04-27","amended_by":"BGBl. II Nr. 104/2019"} -->
 
 **Kostenträgerrechnung/Leistungsrechnung**
 § 16. (1) Im Rahmen der Kostenträgerrechnung/Leistungsrechnung sind sämtliche Kosten gemäß § 4 sowie die Erlöse gemäß § 5 den erbrachten Leistungen zuzurechnen.
@@ -253,11 +253,11 @@ Die Darstellung und Übermittlung der Kennzahlen hat den Vorgaben des Bundesmini
 - 4. Prüfungen gemäß dieser Bestimmung sind in einem Abstand von jeweils drei Jahren durchzuführen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40191617","since":"2017-03-01"} -->
+<!-- {"label":"§ 24","id":"NOR40214063","since":"2019-04-27","amended_by":"BGBl. II Nr. 104/2019"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 24. (1) Diese Verordnung tritt – mit Ausnahme des § 20 Abs. 8 – mit 1. März 2017 in Kraft.
-(2) § 20 Abs. 8 tritt mit 1. Jänner 2019 in Kraft. Die Festlegung der Lehrkategorien einschließlich der Gewichtungsfaktoren für die Vor- und Nachbereitung gemäß § 20 Abs. 8 erfolgt nach Anhörung der Universitäten durch Änderung dieser Verordnung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen.
+(2) Das Inhaltsverzeichnis, § 5 Abs. 1, 3 und 4, § 16 Abs. 2 Z 4 bis 11, § 17 Abs. 2 und 3, § 19, § 20 Abs. 5 und 8, § 22 Abs. 1, 2, 4, 5 und 6, § 23 Z 2 sowie die Anlagen 1, 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 104/2019, treten mit 1. März 2019 in Kraft.
 (3) Die Verordnung über die Grundsätze für eine Kostenrechnung an den Universitäten und den Universitäten der Künste (Kostenrechnungsverordnung), BGBl. II Nr. 255/1999, tritt mit Ablauf des 28. Februar 2017 außer Kraft.
 (4) Eine Kosten- und Leistungsrechnung gemäß den Anforderungen dieser Verordnung ist bis spätestens zum Ablauf des 31. Dezember 2019 an allen vom Geltungsbereich dieser Verordnung umfassten Universitäten zu implementieren.
 (5) Es ist in Zusammenarbeit zwischen den Universitäten und dem Bundesministerium für Wissenschaft, Forschung und Wirtschaft sowie dem Bundesministerium für Finanzen ein Prozess zur gemeinsamen Validierung der Daten der Kosten- und Leistungsrechnung zu erarbeiten, um die Qualität der Daten zu erhöhen und vergleichbare Kostendaten sicherzustellen.
