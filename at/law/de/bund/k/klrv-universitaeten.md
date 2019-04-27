@@ -142,7 +142,7 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 § 16. (1) Im Rahmen der Kostenträgerrechnung/Leistungsrechnung sind sämtliche Kosten gemäß § 4 sowie die Erlöse gemäß § 5 den erbrachten Leistungen zuzurechnen.
 (2) Die Leistungen sind dabei zumindest wie folgt zu untergliedern:
 - 1. Lehre (in Bachelor-, Master- und Diplomstudien) gemäß § 54 UG pro Kosten- und Leistungsrechnungs-Disziplinengruppe (KLR-Disziplinengruppe) gemäß Anlage 2,
-- 2. Forschung und Entwicklung/Entwicklung und Erschließung der Künste („EEK“), sofern nicht Z 3 oder 4 zuordenbar, pro KLR-Disziplinengruppe gemäß Anlage 2,
+- 2. Forschung und Entwicklung/Entwicklung und Erschließung der Künste („EEK“), sofern nicht Z 3, 4 oder 5 zuordenbar, pro KLR-Disziplinengruppe gemäß Anlage 2,
 - 3. Forschung und Entwicklung/EEK aus Fördermitteln pro KLR-Disziplinengruppe gemäß Anlage 2,
 - 4. sonstige nichtwirtschaftliche Forschung/EEK aus Drittmitteln pro KLR-Disziplinengruppe gemäß Anlage 2,
 - 5. Auftragsforschung und künstlerische Arbeiten im Auftrag Dritter pro KLR-Disziplinengruppe gemäß Anlage 2,
