@@ -158,11 +158,12 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 (3) Die Verwendung eines (elektronischen) Wörterbuches ist zulässig. Der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40171585","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40214187","since":"2019-04-30","amended_by":"BGBl. II Nr. 107/2019"} -->
 
 **Inhalt und Umfang der Klausurarbeit im Prüfungsgebiet „Lebende Fremdsprache“ an höheren Schulen**
 § 16. (1) Im Rahmen der Klausurarbeit im Prüfungsgebiet „Lebende Fremdsprache“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit drei voneinander unabhängigen Aufgabenbereichen in der betreffenden Sprache schriftlich vorzulegen, wobei Hörtexte zwei Mal abzuspielen sind. Die Aufgabenbereiche, die in voneinander unabhängige Aufgaben gegliedert sein können, haben die rezeptiven Kompetenzen „Lese- und Hörverstehen“ sowie die produktive Kompetenz „Schreiben“ zu betreffen. Der Aufgabenbereich „Schreiben“ ist in mindestens zwei voneinander unabhängige schriftlich zu bearbeitende Teilaufgaben zu unterteilen. Die Aufgabenbereiche sind in der genannten Reihenfolge in zeitlicher Abfolge voneinander getrennt vorzulegen und zu bearbeiten.
-(2) Die Aufgabenstellungen sind gemäß den lehrplanmäßigen Anforderungen zu erstellen. Die Arbeitszeit hat 300 Minuten zu betragen, wobei 60 Minuten auf den Aufgabenbereich „Leseverstehen“, 40 bis 45 Minuten auf den Aufgabenbereich „Hörverstehen“ und 195 bis 200 Minuten auf den Aufgabenbereich „Schreibkompetenz“ zu entfallen haben.
+(2) Gemäß den lehrplanmäßigen Anforderungen hat die Arbeitszeit im Prüfungsgebiet „Lebende Fremdsprache“ auf dem Kompetenzniveau B2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen – GER 300 Minuten zu betragen, wobei 60 Minuten auf den Aufgabenbereich „Leseverstehen“, maximal 45 Minuten auf den Aufgabenbereich „Hörverstehen“ und 195 Minuten auf den Aufgabenbereich „Schreibkompetenz“ zu entfallen haben. Sofern für den Aufgabenbereich „Hörverstehen“ weniger als 45 Minuten vorgesehen werden, wird die die Dauer von 45 Minuten unterschreitende Zeit von der Gesamtarbeitszeit von 300 Minuten in Abzug gebracht.
+(2a) Gemäß den lehrplanmäßigen Anforderungen hat die Arbeitszeit im Prüfungsgebiet „Lebende Fremdsprache“ auf dem Kompetenzniveau B1 des Gemeinsamen Europäischen Referenzrahmens für Sprachen 300 Minuten zu betragen, wobei 60 Minuten auf den Aufgabenbereich „Leseverstehen“, maximal 40 Minuten auf den Aufgabenbereich „Hörverstehen“ und 200 Minuten auf den Aufgabenbereich „Schreibkompetenz“ zu entfallen haben. Sofern für den Aufgabenbereich „Hörverstehen“ weniger als 40 Minuten vorgesehen werden, wird die die Dauer von 40 Minuten unterschreitende Zeit von der Gesamtarbeitszeit von 300 Minuten in Abzug gebracht.
 (3) In den Aufgabenbereichen „Leseverstehen“ und „Hörverstehen“ ist die Verwendung von Hilfsmitteln nicht zulässig. Im Aufgabenbereich „Schreibkompetenz“ (berufsspezifischer Teil) ist die Verwendung eines (elektronischen) Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 
 ## § 17
@@ -1542,7 +1543,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 § 94. Auf Abschlussprüfungen an der Handelsschule sind bis zum Wirksamwerden der Bestimmungen des 4. Abschnittes Unterabschnitt 16 (§§ 71 bis 73) gemäß § 95 Abs. 2 Z 5 auf abschließende Prüfungen ab dem Haupttermin 2017 die Übergangsbestimmungen gemäß Anlage 2 auf abschließende Prüfungen im Haupttermin 2016 (sowie auf Wiederholungen dieser Prüfungen auch nach diesem Zeitpunkt) anzuwenden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40207385","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+<!-- {"label":"§ 95","id":"NOR40214189","since":"2019-04-30","amended_by":"BGBl. II Nr. 107/2019"} -->
 
 **Inkrafttreten**
 § 95. (1) Diese Verordnung, die §§ 10, 25 Abs. 1 Z 1 und 2, § 28 Abs. 1, § 31 Abs. 1, § 35 Abs. 1, § 39 Abs. 1, § 42 Abs. 1, § 45 Abs. 1, § 48 Abs. 1 Z 1 und 2, § 51 Abs. 1, § 57 Abs. 1 sowie § 66 Abs. 1 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 265/2012, tritt mit 1. September 2012 in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2016 Anwendung.
@@ -1563,6 +1564,9 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 - 6. der 10. Unterabschnitt des 4. Abschnittes tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen des Aufbaulehrganges und des Aufbaulehrganges für Hörbeeinträchtige der Höheren Lehranstalt für wirtschaftliche Berufe mit Haupttermin ab 2019 und auf abschließende Prüfungen der Höheren Lehranstalt für wirtschaftliche Berufe (ausgenommen die Fachrichtungen „Kommunikations- und Mediendesign“, „Sozialmanagement“, „Kultur- und Kongressmanagement“ sowie „Umwelt und Wirtschaft“) mit Haupttermin ab 2021 Anwendung;
 - 7. § 89 samt Überschrift, § 90 Abs. 2 und § 91 samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen des Aufbaulehrganges der Höheren Land- und Forstwirtschaftlichen Lehranstalten mit Haupttermin ab 2020 und auf abschließende Prüfungen der Höheren Land- und Forstwirtschaftlichen Lehranstalten mit Haupttermin ab 2021 Anwendung;
 - 8. die Überschrift des 15. Unterabschnittes des 4. Abschnittes und der 15a. Unterabschnitt des 4. Abschnittes treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin 2023 Anwendung.
+(5) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 107/2019 treten wie folgt in Kraft:
+- 1. § 8 Abs. 2 und 3 sowie § 17 Abs. 3 treten mit 1. September 2019 in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit dem Haupttermin ab dem Schuljahr 2019/20 Anwendung;
+- 2. § 16 Abs. 2 und 2a tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40190868","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
