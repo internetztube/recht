@@ -116,14 +116,14 @@ eine eindeutig über die Erfüllung der allgemeinen Schulpflicht hinausgehende e
 Eine Befreiung ist nur in dem Maß zulässig, als zumindest eine Teilprüfung der Hauptprüfung vor der zuständigen Prüfungskommission (§ 5) abzulegen ist. Bei lit. c und d ist jeweils der Lehrplan der betreffenden Schulart (Form, Fachrichtung) ab der 9. Schulstufe zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40202919","since":"2018-06-05","amended_by":"BGBl. II Nr. 112/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40214191","since":"2019-04-30","amended_by":"BGBl. II Nr. 107/2019"} -->
 
 **Prüfungskommissionen**
 § 5. (1) Die Externistenprüfungen sind vor Prüfungskommissionen abzulegen.
 (2) Die Prüfungskommission für Externistenprüfungen gemäß § 1 Abs. 1 Z 1 bis 3 besteht aus dem Leiter der Schule oder einem von diesem zu bestimmenden Lehrer als Vorsitzendem und der erforderlichen Anzahl von Lehrern der in Betracht kommenden Prüfungsgegenstände, die der Schulleiter zu bestimmen hat, als Prüfer.
 (3) Die Prüfungskommission für Externistenprüfungen gemäß § 1 Abs. 1 Z 4 besteht
 - 1. für die einzelnen Prüfungsgebiete der Hauptprüfung gemäß § 9 Abs. 2
-  - a) aus dem oder der nach der Geschäftsverteilung des Amtes des Landesschulrates zuständigen Landesschulinspektor oder Landesschulinspektorin oder einem oder einer anderen von der zuständigen Schulbehörde zu bestellenden Experten oder Expertin des mittleren oder höheren Schulwesens oder externen Fachexperten oder Fachexpertin als Vorsitzendem oder Vorsitzender,
+  - a) aus der oder dem nach der Geschäftsordnung der Bildungsdirektion zuständigen Bediensteten des Schulqualitätsmanagements oder einem oder einer anderen von der zuständigen Schulbehörde zu bestellenden Experten oder Expertin des mittleren oder höheren Schulwesens oder externen Fachexperten oder Fachexpertin als Vorsitzendem oder Vorsitzender,
   - b) aus dem Schulleiter oder der Schulleiterin oder einem oder einer von ihm oder ihr zu bestellenden Abteilungsvorstand oder Abteilungsvorständin oder Lehrer oder Lehrerin und
   - c) aus einem oder einer vom Schulleiter oder von der Schulleiterin aus dem Kreis jener Lehrer und Lehrerinnen, die den das Prüfungsgebiet umfassenden Unterrichtsgegenstand unterrichten, zu bestellenden Prüfer oder Prüferin;
 - 2. für die einzelnen Prüfungsgebiete der Zulassungsprüfung gemäß § 9 Abs. 3
@@ -360,7 +360,7 @@ Zusatzprüfung(en): ................. Beurteilung: ...........”
 § 25. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40202926","since":"2018-06-05","amended_by":"BGBl. II Nr. 112/2018"} -->
+<!-- {"label":"§ 26","id":"NOR40214192","since":"2019-04-30","amended_by":"BGBl. II Nr. 107/2019"} -->
 
 § 26. (1) § 1 Abs. 2 Z 8, § 2 Abs. 1 Z 5, § 3 Abs. 1 bis 10, § 6 Abs. 3 lit. b und c, § 9 Abs. 2, 3 und 4, § 20 Abs. 1 Z 3 und Abs. 14 sowie § 24 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 643/1992 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (2) § 1 Abs. 2 und 5a, § 2 Abs. 1a und 2, § 2a, § 3 Abs. 6, 7, 9 und 9a, § 4 Abs. 1a, § 6 Abs. 1, 3, 4 und 6, § 7 Abs. 1, § 8 Abs. 1, § 9 Abs. 3, § 12 Abs. 1, § 16 Abs. 2, 5 und 6, § 20 Abs. 1, 3, 5, 9, 12, 18 und 19, § 23a sowie die Anlagen 1, 3, 4, 8, 11 und 12 dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 671/1993 treten mit 1. September 1993 in Kraft.
@@ -376,6 +376,9 @@ Zusatzprüfung(en): ................. Beurteilung: ...........”
 - 1. § 1 Abs. 2 Z 7 und Abs. 5a, § 2 Abs. 1 Z 4 lit. b., § 4 Abs. 1a, § 5 Abs. 3 Z 1 lit. b und lit. c sowie Abs. 5 und Abs. 6, § 6 Abs. 3 lit. b sowie Abs. 6, § 10 Abs. 2 Z 1, § 12 Abs. 1, § 20 Abs. 1 Z 3 und § 21 sowie die Anlagen 2, 3, 4, 5, 6, 7 und 8 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 19 Abs. 4 tritt mit 1. September 2018 in Kraft.
 § 5 Abs. 3 Z 1 (bisher) lit. c und lit. e tritt mit Ablauf des Tages der Kundmachung im Bundesgesetz außer Kraft.
+(7) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 107/2019 treten wie folgt in Kraft:
+- 1. § 2 Abs. 1 Z 4 lit. b sowie die Anlagen 2, 3 und 4 treten mit 1. September 2020 in Kraft;
+- 2. § 5 Abs. 3 Z 1 lit. a tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12120578","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
