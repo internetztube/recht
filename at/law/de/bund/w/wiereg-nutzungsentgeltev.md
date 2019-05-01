@@ -23,7 +23,7 @@ language_status: "official"
 (2) Das Nutzungsentgelt ist im Wege des elektronischen Zahlungsverkehrs im Voraus zu entrichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40201438","since":"2018-05-01"} -->
+<!-- {"label":"§ 2","id":"NOR40214143","since":"2019-05-01","amended_by":"BGBl. II Nr. 108/2019"} -->
 
 **Pauschales Nutzungsentgelt**
 § 2. (1) Auf Antrag eines Verpflichteten ist die Einsicht in das Register unter Verrechnung eines im Voraus zu entrichtenden, jährlichen pauschalen Nutzungsentgeltes zu gewähren. Das jährliche pauschale Nutzungsentgelt berechtigt zu einfachen Auszügen gemäß § 9 Abs. 4 WiEReG und erweiterten Auszügen gemäß § 9 Abs. 5 WiEReG sowie zur Vornahme von Meldungen als Parteienvertreter für Rechtsträger.
@@ -33,11 +33,12 @@ language_status: "official"
 - 3. 750 einfachen oder erweiterten Auszügen 1 650 Euro;
 - 4. 2 500 einfachen oder erweiterten Auszügen 5 250 Euro;
 - 5. 7 500 einfachen oder erweiterten Auszügen 15 000 Euro.
-(3) Nach dem Ende des jährlichen Nutzungszeitraums verfallen nicht ausgenützte Kontingente und das entrichtete jährliche pauschale Nutzungsentgelt wird nicht rückerstattet.
+(3) Nach dem Ende des jährlichen Nutzungszeitraums kann ein nicht ausgenütztes Kontingent nicht mehr verwendet werden. Bei Beantragung eines beliebigen neuen Kontingentes gemäß Abs. 2 wird ein nicht ausgenütztes Kontingent auf dieses übertragen und kann weiter verwendet werden. Ein bereits entrichtetes jährliches pauschales Nutzungsentgelt kann nicht rückerstattet werden.
 (4) Wenn vor dem Ablauf des aktuellen Nutzungszeitraums ein neues Kontingent beantragt wird, dann beginnt der neue Nutzungszeitraum zu dem Zeitpunkt, in dem der aktuelle Nutzungszeitraum durch Zeitablauf endet. Ist das aktuelle Kontingent zu einem früheren Zeitpunkt vollständig verbraucht, beginnt der neue Nutzungszeitraum zu diesem Zeitpunkt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40201439","since":"2018-05-01"} -->
+<!-- {"label":"§ 3","id":"NOR40214144","since":"2019-05-01","amended_by":"BGBl. II Nr. 108/2019"} -->
 
 **Inkrafttreten**
-§ 3. Diese Verordnung tritt mit 1. Mai 2018 in Kraft.
+§ 3. (1) Diese Verordnung tritt mit 1. Mai 2018 in Kraft.
+(2) § 2 Abs. 3 in der Fassung der Verordnung, BGBl. II Nr. 108/2019, tritt mit 1. Mai 2019 in Kraft und § 2 Abs. 5 und 6 in der Fassung der Verordnung, BGBl. II Nr. 108/2019, tritt mit 1. Oktober 2019 in Kraft.
