@@ -13,13 +13,13 @@ language_status: "official"
 # Verwaltungsgerichtshofgesetz 1985
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40095656","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40213798","since":"2019-05-01","amended_by":"BGBl. I Nr. 33/2019"} -->
 
 **I. ABSCHNITT**
 **Einrichtung des Verwaltungsgerichtshofes**
 **Mitglieder**
 § 1. (1) Der Verwaltungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten und der erforderlichen Zahl von sonstigen Mitgliedern (Senatspräsidenten und Räten).
-(2) Die zu besetzenden Planstellen des Präsidenten und des Vizepräsidenten sind vom Bundeskanzler auszuschreiben, die Planstellen der sonstigen Mitglieder vom Präsidenten. Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch einen Monat nach Freiwerden der Planstelle zu erfolgen. Soweit sie vom selben Organ auszuschreiben sind, können mehrere Planstellen gemeinsam ausgeschrieben werden und kann mit der Ausschreibung einer Planstelle die Ausschreibung der durch die Ernennung auf diese Planstelle allenfalls freiwerdenden Planstelle (Folgeposten) verbunden werden.
+(2) Die zu besetzenden Planstellen des Präsidenten und des Vizepräsidenten sind vom Bundeskanzler auszuschreiben, die Planstellen der sonstigen Mitglieder vom Präsidenten. Die Ausschreibung hat möglichst sechs Monate vor, spätestens jedoch drei Monate nach Freiwerden der Planstelle zu erfolgen. Soweit sie vom selben Organ auszuschreiben sind, können mehrere Planstellen gemeinsam ausgeschrieben werden und kann mit der Ausschreibung einer Planstelle die Ausschreibung der durch die Ernennung auf diese Planstelle allenfalls freiwerdenden Planstelle (Folgeposten) verbunden werden.
 (3) Die Planstelle ist im „Amtsblatt zur Wiener Zeitung“ und in den für amtliche Kundmachungen bestimmten Landeszeitungen auszuschreiben; die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden.
 (4) Für die Planstellen der Mitglieder des Verwaltungsgerichtshofes mit Ausnahme des Präsidenten und des Vizepräsidenten sind von der Vollversammlung Dreiervorschläge zu erstatten und vom Präsidenten dem Bundeskanzler vorzulegen.
 
