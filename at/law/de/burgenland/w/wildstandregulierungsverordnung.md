@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländische Wildstandregulierungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40019061","since":"2017-05-18"} -->
+<!-- {"label":"§ 1","id":"LBG40020884","since":"2019-05-14","amended_by":"LGBl. Nr. 32/2019"} -->
 
 **§ 1**
 **Schusszeiten und Klasseneinteilung**
@@ -27,7 +27,7 @@ language_status: "official"
 | Rehböcke der Klasse I | vom 1. Mai bis 31. Oktober |
 | Rehböcke der Klasse II | vom 16. April bis 31. Oktober |
 | Schmalgeißen | vom 16. April bis 31. Dezember |
-| Rehgeißen und Nachwuchsstücke | vom 1. September bis 31. Dezember |
+| Rehgeißen und Nachwuchsstücke | vom 16. August bis 31. Dezember |
 | c) | Damwild: | vom 1. September bis 31. Dezember |
 | Schmaltiere des Damwildes | vom 1. Juni bis 31. Dezember |
 | d) | Muffelwild | vom 1. Mai bis 31. Dezember |
@@ -54,9 +54,9 @@ language_status: "official"
 | g) | Wildgänse: |
 | Saatgans, Graugans und Kanadagans | vom 1. August bis 31. Jänner |
 | h) | Wildenten: |
-| Stockente, Krickente, Knäkente, Pfeifente, Schnatterente, Spießente, Löffelente, Tafelente, Reiherente und Schellente | vom 16. August bis 31. Dezember |
+| Stockente, Krickente, Knäkente, Pfeifente, Schnatterente, Spießente, Löffelente, Tafelente, Reiherente und Schellente | vom 1. September bis 15. Jänner |
 | i) | Rallen: |
-| Blässhuhn | vom 16. August bis 31. Dezember |
+| Blässhuhn | vom 1. September bis 15. Jänner |
 (2) Für männliches Haarwild (Abs. 1 Z 1) gilt folgende Klasseneinteilung:
 - 1. Rotwild
   - a) Altersklasse I: Hirsche ab dem vollendeten 10. Lebensjahr;
@@ -193,34 +193,34 @@ Keinesfalls dürfen in der Klasse II mehr Hirsche als in der Klasse I zum Abschu
 (10) Die Abschusszahlen für die Planung und Verfügung sind auf kaufmännische Art auf ganze Zahlen zu runden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40019068","since":"2017-05-18"} -->
+<!-- {"label":"§ 8","id":"LBG40020885","since":"2019-05-14","amended_by":"LGBl. Nr. 32/2019"} -->
 
 **§ 8**
 **Erfüllung des Abschussplanes**
 (1) Die genehmigten und verfügten Abschusspläne sind in Zahl und Gliederung zu erfüllen (§ 84 Abs. 1 Burgenländisches Jagdgesetz 2017, LGBl. Nr. 24/2017). Jede Unterschreitung des Abschussplanes bei den vorgegebenen Mindestabschüssen ist zu begründen und bei der Erstellung der darauffolgenden Abschusspläne zu berücksichtigen.
 (2) Die oder der Jagdausübungsberechtigte ist für die Erfüllung der Abschusspläne verantwortlich. Ihr oder ihm obliegt es auch, sowohl die Jagdschutzorgane als auch ihre oder seine Jagdgäste dementsprechend zu unterrichten und anzuweisen.
-(3) Im Rehwild-Abschussplanformular (Anlage 1) hat die oder der Jagdausübungsberechtigte eine Aufstellung über den bezahlten Wildschaden der letzten drei Jahre der Bezirksverwaltungsbehörde vorzulegen.
+(3) Im Rehwild-Abschussplanformular (Anlage 1) hat die oder der Jagdausübungsberechtigte Angaben über die Wildschadenssituation zu machen.
 (4) Beim Rotwild schließt die Erfüllung der Gesamtabschusszahl an Trophäenträger den Abschuss weiterer Trophäenträger des Rotwildes in den übrigen Jagdgebieten mit gemeinsam verfügtem Abschuss aus, wobei so lange möglich, eine etwaige Übererfüllung (zB Fehlabschüsse, Fallwild) einer Klasse in der nächstälteren Klasse anzurechnen ist.
 (5) Um eine vollständige Abschussplanung bei den Hirschen des Rotwildes in allen Altersklassen zu gewährleisten, hat die Bezirksverwaltungsbehörde in der Verfügung des Abschussplanes auszusprechen, in welcher Form und in welchem Zeitraum während des Jagdjahres die Bewertung der Trophäenträger der Klasse I und II des Rotwildes zu erfolgen hat.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40019069","since":"2017-05-18"} -->
+<!-- {"label":"§ 9","id":"LBG40020886","since":"2019-05-14","amended_by":"LGBl. Nr. 32/2019"} -->
 
 **§ 9**
 **Abschussliste; Abschussbuch**
-(1) Zur Führung der Abschussliste (§ 85 Burgenländisches Jagdgesetz 2017, LGBl. Nr. 24/2017) ist ausschließlich das in Anlage 2 angeführte Muster zu verwenden. Zugleich mit der Abschussliste hat der oder die Jagdausübungsberechtigte eine Aufstellung über den bezahlten Wildschaden des letzten Jagdjahres der Bezirksverwaltungsbehörde vorzulegen.
+(1) Zur Führung der Abschussliste (§ 85 des Burgenländischen Jagdgesetzes 2017) ist ausschließlich das von der Landesregierung gemäß § 158 Abs. 4 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, in der Fassung des Gesetzes LGBl. Nr. 63/2018, bereit gestellte Muster der Anlage 2 zu verwenden.
 (2) Das während des Jagdjahres erlegte, verendete oder gefallene Niederwild ist unverzüglich in einem Abschussbuch zu verzeichnen; in die Abschussliste sind die Jahressummen einzutragen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40019070","since":"2017-05-18"} -->
+<!-- {"label":"§ 10","id":"LBG40020887","since":"2019-05-14","amended_by":"LGBl. Nr. 32/2019"} -->
 
 **§ 10**
 **Hegeschau; Bewertungsrichtlinien für Trophäen**
-(1) Die Bezirksverwaltungsbehörde hat zur Besprechung der jagdwirtschaftlichen Situation und zur Überprüfung der getätigten Abschüsse der trophäentragenden Stücke von Amts wegen einmal pro Jahr oder auf Antrag des Burgenländischen Landesjagdverbandes durch Verordnung die Durchführung einer öffentlichen Hegeschau anzuordnen. Die Hegeschau ist vom Burgenländischen Landesjagdverband zu veranstalten und kann den ganzen Verwaltungsbezirk oder auch nur Teile davon umfassen. Zur Hegeschau sind die Jagdausübungsberechtigten in geeigneter Form einzuladen.
-(2) Die Erlegerinnen und Erleger trophäentragender Schalenwildstücke, mit Ausnahme von Schwarzwild haben die Trophäen und den linken Unterkieferast ausgekocht, unverfälscht und nicht montiert, vorzulegen, bei Rot- und Damwild ist die Trophäe mit dem Oberkiefer vorzulegen. Bei den Böcken des Rehwildes der Klasse II ist die Vorlage des linken Unterkieferastes nicht erforderlich. Zu diesem Zweck haben sie die Trophäen und den Unterkieferast während des laufenden und des ihm folgenden Jagdjahres aufzubewahren. Bei Stopfpräparaten hat die Bewertung vor Beginn der Präparation zu erfolgen.
-(3) Bei der Hegeschau ist der Gesamtabschuss nach Geschlechtergruppen und Altersklassen sowohl in den einzelnen Jagdgebieten als auch innerhalb des gesamten Bereiches nach biologischen und jagdwirtschaftlichen Gesichtspunkten zu beurteilen und ist insbesondere auch die Wildschadensituation zu besprechen. Die vorgelegten Trophäen sind dauerhaft zu kennzeichnen.
-(4) Grundlage für die Bewertung sind in erster Linie die Gebissmerkmale (Zahnausbildung und Zahnabnutzung), die Verknöcherungsmerkmale am Schädel und weitere Merkmale an Kopf und Gebiss, die auf das Alter schließen lassen.
-(5) Nach Abschluss der Bewertung sind Abschüsse, die nicht der Verfügung oder dem genehmigten Abschuss entsprechen (Fehlabschüsse), der Bezirksverwaltungsbehörde mit einem Gutachten zur Kenntnis zu bringen.
+(1) Die Erlegerinnen und Erleger trophäentragender Schalenwildstücke, mit Ausnahme von Schwarzwild, haben zur Bewertung die Trophäen und den linken Unterkieferast ausgekocht, unverfälscht und nicht montiert, vorzulegen, bei Rot- und Damwild ist die Trophäe mit dem Oberkiefer vorzulegen. Bei den Böcken des Rehwildes der Klasse II ist die Vorlage des linken Unterkieferastes nicht erforderlich. Zu diesem Zweck haben sie die Trophäen und den Unterkieferast während des laufenden und des ihm folgenden Jagdjahres aufzubewahren. Bei Stopfpräparaten hat die Bewertung vor Beginn der Präparation zu erfolgen. Die vorgelegten Trophäen sind dauerhaft zu kennzeichnen.
+(2) Grundlage für die Bewertung sind in erster Linie die Gebissmerkmale (Zahnausbildung und Zahnabnutzung), die Verknöcherungsmerkmale am Schädel und weitere Merkmale an Kopf und Gebiss, die auf das Alter schließen lassen.
+(3) Nach Abschluss der Bewertung sind Abschüsse, die nicht der Verfügung oder dem genehmigten Abschuss entsprechen (Fehlabschüsse), der Bezirksverwaltungsbehörde mit einem Gutachten zur Kenntnis zu bringen.
+(4) Die Bezirksverwaltungsbehörde hat zur Besprechung der jagdwirtschaftlichen Situation und zur Überprüfung der getätigten Abschüsse der trophäentragenden Stücke von Amts wegen einmal pro Jahr oder auf Antrag des Burgenländischen Landesjagdverbandes durch Verordnung die Durchführung einer öffentlichen Hegeschau anzuordnen. Die Hegeschau ist vom Burgenländischen Landesjagdverband zu veranstalten und kann den ganzen Verwaltungsbezirk oder auch nur Teile davon umfassen. Zur Hegeschau sind die Jagdausübungsberechtigten in geeigneter Form einzuladen.
+(5) Bei der Hegeschau ist der Gesamtabschuss nach Geschlechtergruppen und Altersklassen sowohl in den einzelnen Jagdgebieten als auch innerhalb des gesamten Bereiches nach biologischen und jagdwirtschaftlichen Gesichtspunkten zu beurteilen und ist insbesondere auch die Wildschadensituation zu besprechen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG40019071","since":"2017-05-18"} -->
@@ -230,12 +230,13 @@ Keinesfalls dürfen in der Klasse II mehr Hirsche als in der Klasse I zum Abschu
 Abschusspläne und Abschussverfügungen für das beim Inkrafttreten der Verordnung laufende Jagdjahr behalten ihre Gültigkeit.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40019072","since":"2017-05-18"} -->
+<!-- {"label":"§ 12","id":"LBG40020888","since":"2019-05-14","amended_by":"LGBl. Nr. 32/2019"} -->
 
 **§ 12**
 **Inkrafttreten; Außerkrafttreten**
 (1) Diese Verordnung sowie die Anlagen 1 und 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die §§ 76 bis 90 der Bgld. Jagdverordnung, LGBl. Nr. 23/2005, in der Fassung der Verordnung LGBl. Nr. 3/2016, treten mit dem der Kundmachung folgenden Tag außer Kraft.
+(3) § 1 Abs. 1, § 8 Abs. 3, § 9 Abs. 1, § 10 und Anlage 2 in der Fassung der Verordnung LGBl. Nr. 32/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40019074","since":"2017-05-18"} -->
@@ -243,6 +244,6 @@ Abschusspläne und Abschussverfügungen für das beim Inkrafttreten der Verordnu
 **Anlage 1**
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG40019075","since":"2017-05-18"} -->
+<!-- {"label":"Anl. 2","id":"LBG40020889","since":"2019-05-14","amended_by":"LGBl. Nr. 32/2019"} -->
 
 **Anlage 2**
