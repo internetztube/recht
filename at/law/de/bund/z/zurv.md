@@ -199,6 +199,16 @@ language_status: "official"
 **Änderungen in Bezug auf das Risiko der Verlagerung von Kohlenstoffdioxid-Emissionen**
 § 13. Innerhalb von drei Monaten nach der Annahme des Verzeichnisses gemäß Artikel 10a Absatz 13 der Richtlinie 2003/87/EG über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft und zur Änderung der Richtlinie 96/61/EG, Abl. Nr. L 275 vom 25.10.2003 S. 32, zuletzt geändert durch die Richtlinie 2009/29/EG, Abl. Nr. L 140 vom 05.06.2009 S. 63, für die Jahre 2015 bis 2020 oder der Annahme etwaiger Neueinträge in das gemäß dem Beschluss 2010/2/EU zur Festlegung eines Verzeichnisses der Sektoren und Teilsektoren, von denen angenommen wird, dass sie einem erheblichen Risiko einer Verlagerung von CO2-Emissionen ausgesetzt sind, gemäß der Richtlinie 2003/87/EG, Abl. Nr. L 1 vom 05.01.2010 S. 10, festgelegte Verzeichnis für die Jahre 2013 und 2014 ist das Verzeichnis gemäß § 12 zu überprüfen. Dabei sind allfällige Änderungen in Bezug auf die Annahme, dass Anlagen und Unteranlagen einem Risiko der Verlagerung von Kohlenstoffdioxid-Emissionen ausgesetzt sind, und gegebenenfalls die entsprechende vorläufige Jahresmenge der kostenlos zuzuteilenden Emissionszertifikate anzugeben. Das überprüfte Verzeichnis ist an die Kommission zu übermitteln.
 
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40214400","since":"2019-05-14","amended_by":"BGBl. II Nr. 119/2019"} -->
+
+**Erhebung von Daten für die Zuteilungsperioden 2021 bis 2025 und 2026 bis 2030**
+§ 13a. (1) Jede Inhaberin oder jeder Inhaber einer Anlage, für die zum Stichtag 30. Juni 2019 eine aufrechte Genehmigung zur Emission von Treibhausgasen gemäß § 4 EZG 2011 vorliegt und für die gemäß § 22 EZG 2011 Anspruch auf übergangsweise kostenlose Zuteilung von Emissionszertifikaten in der Zuteilungsperiode 2021 bis 2025 besteht, kann bei der Bundesministerin oder dem Bundesminister für Nachhaltigkeit und Tourismus einen Antrag auf übergangsweise kostenlose Zuteilung stellen. Anträge für die Zuteilungsperiode 2021 bis 2025 sind bis längstens 30. Juni 2019 zu stellen. Keinen Anspruch auf übergangsweise kostenlose Zuteilung haben Anlagen, für die bis zum 30. Juni 2019 kein Antrag gestellt wurde.
+(2) Jede Inhaberin oder jeder Inhaber einer Anlage, für die zum Stichtag 30. Juni 2024 eine aufrechte Genehmigung zur Emission von Treibhausgasen gemäß § 4 EZG 2011 vorliegt und für die gemäß § 22 EZG 2011 Anspruch auf übergangsweise kostenlose Zuteilung von Emissionszertifikaten in der Zuteilungsperiode 2026 bis 2030 besteht, kann bei der Bundesministerin oder dem Bundesminister für Nachhaltigkeit und Tourismus einen Antrag auf übergangsweise kostenlose Zuteilung stellen. Für Anlagen, deren Genehmigung gemäß § 4 EZG 2011 vor dem 30. Mai 2024 erteilt wurde, ist ein Antrag auf übergangsweise kostenlose Zuteilung von Emissionszertifikaten für die Zuteilungsperiode 2026 bis 2030 bis längstens 30. Mai 2024 zu stellen. Für Anlagen, deren Genehmigung gemäß § 4 EZG 2011 zwischen dem 30. Mai 2024 und dem 30. Juni 2024 erteilt wurde, ist ein Antrag bis längstens 30. Juni 2024 zu stellen. Keinen Anspruch auf übergangsweise kostenlose Zuteilung haben Anlagen, für die bis zum 30. Mai 2024 kein Antrag gestellt wurde.
+(3) Die Anträge gemäß Abs. 1 und 2 haben alle erforderlichen Daten und Informationen gemäß den Vorgaben der Verordnung (EU) Nr. 2019/331 zur Festlegung EU-weiter Übergangsvorschriften zur Harmonisierung der kostenlosen Zuteilung von Emissionszertifikaten, ABl. Nr. L 59 vom 27.02.2019 S. 8, insbesondere der Art. 4 Abs. 2, zu beinhalten.
+(4) Die Bundesministerin oder dem Bundesminister für Nachhaltigkeit und Tourismus kann die Anlageninhaberin oder den Anlageninhaber auffordern, weitere Daten zu übermitteln, sofern dies für die Erstellung des Verzeichnisses gemäß den Vorgaben der Verordnung (EU) Nr. 2019/331, insbesondere Art. 14 Abs. 2, erforderlich ist. Die Bundesministerin oder der Bundesminister für Nachhaltigkeit und Tourismus kann dabei eine Verlängerung der in Abs. 1 und 2 genannten Fristen vorsehen, unter Bedachtnahme auf die Fristen gemäß Art. 11 Abs. 1 der Richtlinie 2003/87/EG über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Union und zur Änderung der Richtlinie 96/61/EG des Rates, ABl. Nr. L 275 vom 25.10.2003 S. 32, zuletzt geändert durch die Richtlinie 2018/410/EU, ABl. Nr. L 76 vom 19.03.2018 S. 3.
+(5) Die Anlageninhaberin oder der Anlageninhaber hat zur Datenübermittlung die elektronischen Formate zu verwenden, die auf der Internetseite des Bundesministeriums für Nachhaltigkeit und Tourismus zur Verfügung gestellt werden. Die vollständige fristgerechte Übermittlung von Daten und Informationen in diesen Formaten gilt unter Berücksichtigung einer möglichen Fristerstreckung gemäß Abs.4 als Antrag auf kostenlose Zuteilung gemäß Abs. 1 und 2.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40134858","since":"2011-12-30"} -->
 
@@ -261,11 +271,12 @@ language_status: "official"
 (4) Erreicht die Unteranlage gemäß Abs. 1 eine Aktivitätsrate von über 25% der Anfangsaktivitätsrate, so erhält die Anlage ab dem Jahr, das auf das Kalenderjahr folgt, in dem die Aktivitätsrate der Unteranlage gemäß Abs. 1 den Schwellenwert von 25% überschritten hat, die Hälfte der für die betreffende Unteranlage anfänglich zugeteilten Emissionszertifikate.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40168829","since":"2015-02-12","amended_by":"BGBl. II Nr. 21/2015"} -->
+<!-- {"label":"§ 19","id":"NOR40214399","since":"2019-05-14","amended_by":"BGBl. II Nr. 119/2019"} -->
 
 **Inkrafttreten**
 § 19. (1) Die Anhänge 1 und 2 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 92/2014 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (2) Anhang 2 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 21/2015 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(3) § 13a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 119/2019 tritt mit Ablauf des Tages der Kundmachung in Kraft
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40162098","since":"2014-04-29","amended_by":"BGBl. II Nr. 92/2014"} -->
