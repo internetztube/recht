@@ -539,13 +539,13 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (5) Hat das Rekursgericht nach § 59 Abs. 1 Z 2 ausgesprochen, dass der ordentliche Revisionsrekurs nicht nach Abs. 1 zulässig ist, so kann dennoch ein Revisionsrekurs erhoben werden, wenn der Entscheidungsgegenstand insgesamt 30 000 Euro übersteigt oder soweit er nicht rein vermögensrechtlicher Natur ist (außerordentlicher Revisionsrekurs).
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40106034","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 63","id":"NOR40214094","since":"2019-05-23","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Zulassungsvorstellung**
 § 63. (1) Übersteigt der Entscheidungsgegenstand nicht insgesamt 30 000 Euro und hat das Rekursgericht nach § 59 Abs. 1 Z 2 ausgesprochen, dass der ordentliche Revisionsrekurs nach § 62 Abs. 1 nicht zulässig ist, so kann eine Partei einen Antrag an das Rekursgericht stellen, seinen Ausspruch dahin gehend abzuändern, dass der ordentliche Revisionsrekurs doch für zulässig erklärt werde (Zulassungsvorstellung); der Antrag muss hinreichend erkennen lassen, warum entgegen dem Ausspruch des Rekursgerichts nach § 62 Abs. 1 der ordentliche Revisionsrekurs für zulässig erachtet wird. Mit demselben Schriftsatz ist der ordentliche Revisionsrekurs auszuführen.
 (2) Die Zulassungsvorstellung, verbunden mit dem ordentlichen Revisionsrekurs, ist beim Gericht erster Instanz binnen vierzehn Tagen zu stellen; die Frist beginnt mit der Zustellung der Entscheidung des Rekursgerichts zu laufen. § 65 Abs. 1 zweiter Satz und Abs. 2 gilt sinngemäß.
 (3) Erachtet das Rekursgericht die Zulassungsvorstellung für stichhältig, so hat es seinen Ausspruch mit Beschluss abzuändern und auszusprechen, dass der ordentliche Revisionsrekurs doch nach § 62 Abs. 1 zulässig ist; dieser Beschluss ist kurz zu begründen (§ 59 Abs. 3 letzter Satz).
-(4) Erachtet das Rekursgericht die Zulassungsvorstellung für nicht stichhältig, so hat es diese samt dem ordentlichen Revisionsrekurs mit Beschluss zurückzuweisen; dabei kann sich das Rekursgericht mit einem Hinweis auf die Begründung seines aufrechterhaltenen Ausspruchs begnügen, wonach der ordentliche Revisionsrekurs nicht zulässig ist. Gegen diesen Beschluss ist kein Rechtsmittel zulässig.
+(4) Erachtet das Rekursgericht die Zulassungsvorstellung für nicht stichhältig, so hat es diese samt dem ordentlichen Revisionsrekurs mit Beschluss zurückzuweisen; diese Entscheidung bedarf keiner Begründung. Gegen diesen Beschluss ist kein Rechtsmittel zulässig.
 (5) Erklärt das Rekursgericht den Revisionsrekurs doch für zulässig, so hat es diesen Beschluss den Parteien zuzustellen und, soweit vorgesehen, dem Revisionsrekursgegner die Beantwortung des Revisionsrekurses freizustellen. Davon ist auch das Gericht erster Instanz zu verständigen.
 
 ## § 64
@@ -721,18 +721,18 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 80. Soweit nicht anderes angeordnet ist, sind Entscheidungen nach der Exekutionsordnung zu vollstrecken.
 
 ## § 80a
-<!-- {"label":"§ 80a","id":"NOR40166314","since":"2014-12-17","amended_by":"BGBl. I Nr. 92/2014"} -->
+<!-- {"label":"§ 80a","id":"NOR40214095","since":"2019-05-23","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **9. Abschnitt**
 **Parteiantrag auf Prüfung der Gesetzmäßigkeit von Verordnungen und Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), der Verfassungsmäßigkeit von Gesetzen und der Rechtmäßigkeit von Staatsverträgen**
 § 80a. (1) § 528b ZPO ist sinngemäß anzuwenden.
-(2) Das Gericht zweiter Instanz hat in dem bei ihm anhängigen Verfahren über pflegschaftsgerichtliche Entscheidungen nach § 283 ABGB sowie nach den §§ 28, 29 und 38 UbG und nach den §§ 16 und 17 HeimAufG auch im Fall der Einbringung des Parteiantrages zu entscheiden.
+(2) Das Gericht zweiter Instanz hat in dem bei ihm anhängigen Verfahren über pflegschaftsgerichtliche Entscheidungen nach § 254 ABGB sowie nach den §§ 28, 29 und 38 UbG und nach den §§ 16 und 17 HeimAufG auch im Fall der Einbringung des Parteiantrages zu entscheiden.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40046709","since":"2005-01-01"} -->
+<!-- {"label":"§ 81","id":"NOR40214096","since":"2019-05-23","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **II. Hauptstück**
-**Verfahren in Ehe-, Kindschafts- und Sachwalterschaftsangelegenheiten**
+**Verfahren in Ehe-, Kindschafts- und Erwachsenenschutzangelegenheiten**
 **1. Abschnitt**
 **Abstammung**
 **Anerkennung der Vaterschaft**
@@ -1585,13 +1585,13 @@ Das ersuchte Gericht und die ersuchende Stelle haben das Geheimhaltungsinteresse
 (2) Ist auf die Rechtsnachfolge von Todes wegen österreichisches Recht anzuwenden, so hat das Gericht auf Antrag denjenigen, deren Anspruch nach der Aktenlage bescheinigt ist, die Ermächtigung zu erteilen, das Verlassenschaftsvermögen ganz oder zu bestimmten Teilen zu übernehmen, dazu gehörende Rechte geltend zu machen oder aufzugeben, über erhaltene Leistungen rechtswirksam zu quittieren und Löschungserklärungen auszustellen.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40192643","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 154","id":"NOR40214097","since":"2019-05-23","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Überlassung an Zahlungs statt**
 § 154. (1) Ist auf die Rechtsnachfolge von Todes wegen österreichisches Recht anzuwenden, so hat das Gericht die Aktiven einer überschuldeten Verlassenschaft auf Antrag den Gläubigern zu überlassen, wenn nicht schon eine unbedingte Erbantrittserklärung oder ein Antrag auf Überlassung als erblos vorliegt und kein Verlassenschaftsinsolvenzverfahren eröffnet wurde.
 (2) Das Vermögen ist zu verteilen:
 - 1. zunächst in sinngemäßer Anwendung der §§ 46 und 47 IO;
-- 2. sodann an den gerichtlichen Erwachsenenvertreter des Verstorbenen, soweit ihm beschlussmäßig Beträge zuerkannt wurden;
+- 2. sodann an den gesetzlichen Vertreter des Verstorbenen, soweit ihm beschlussmäßig Beträge zuerkannt wurden;
 - 3. schließlich an alle übrigen Gläubiger, jeweils im Verhältnis der Höhe ihrer unbestrittenen oder durch unbedenkliche Urkunden bescheinigten Forderungen.
 
 ## § 155
