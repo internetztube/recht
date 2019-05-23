@@ -894,7 +894,7 @@ Das Insolvenzgericht hat zu veranlassen, daß die Eröffnung des Insolvenzverfah
 (3) Gleichzeitig ist zu veranlassen, daß die gemäß § 77 vollzogenen Anmerkungen der Eröffnung des Insolvenzverfahrens und die Eintragung in die Insolvenzdatei gelöscht und alle die freie Verfügung des Schuldners beschränkenden Maßnahmen aufgehoben werden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40117937","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 80","id":"NOR40214126","since":"2019-05-23","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Dritter Abschnitt.**
 **Organe des Insolvenzverfahrens.**
@@ -903,7 +903,7 @@ Das Insolvenzgericht hat zu veranlassen, daß die Eröffnung des Insolvenzverfah
 (2) Zum Insolvenzverwalter ist eine unbescholtene, verlässliche und geschäftskundige Person zu bestellen, die Kenntnisse im Insolvenzwesen hat.
 (3) Die in Aussicht genommene Person muss in Insolvenzverfahren, die Unternehmen betreffen, ausreichende Fachkenntnisse des Wirtschaftsrechts oder der Betriebswirtschaft haben oder eine erfahrene Persönlichkeit des Wirtschaftslebens sein. Wenn das Insolvenzverfahren ein Unternehmen betrifft, das im Hinblick auf seine Größe, seinen Standort, seine wirtschaftlichen Verflechtungen oder aus anderen gleich wichtigen Gründen von wirtschaftlicher Bedeutung ist, ist eine im Insolvenzwesen besonders erfahrene Person heranzuziehen. Erforderliche Anfragen des Gerichts über diese Eigenschaften sind von den Behörden und den zuständigen gesetzlichen Interessenvertretungen umgehend zu beantworten.
 (4) Der Insolvenzverwalter erhält eine Bestellungsurkunde.
-(5) Zum Insolvenzverwalter kann auch eine juristische Person bestellt werden. Sie hat dem Gericht bekanntzugeben, wer sie bei Ausübung der Insolvenzverwaltung vertritt.
+(5) Zum Insolvenzverwalter kann auch eine juristische Person oder eine eingetragene Personengesellschaft bestellt werden. Sie hat dem Gericht bekanntzugeben, wer sie bei Ausübung der Insolvenzverwaltung vertritt.
 
 ## § 80a
 <!-- {"label":"§ 80a","id":"NOR40118461","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -2371,12 +2371,12 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (3) Zu Gunsten eines Insolvenzgläubigers, der seine Forderung nicht angemeldet hat, kann die Exekution nur so weit stattfinden, als ein Beschluss nach Abs. 2 ergangen ist. Der Gläubiger hat dem Exekutionsantrag auch eine Ausfertigung des Beschlusses nach Abs. 2 samt Bestätigung der Vollstreckbarkeit anzuschließen oder darzulegen, dass er die Forderung angemeldet hat. Eine entgegen dem ersten Satz bewilligte Exekution ist von Amts wegen oder auf Antrag ohne Vernehmung der Parteien einzustellen.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40195866","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 198","id":"NOR40218030","since":"2019-05-23","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Änderung des Zahlungsplans**
 § 198. (1) Ändert sich die Einkommens- und Vermögenslage des Schuldners ohne dessen Verschulden, sodaß er fällige Verbindlichkeiten des Zahlungsplans nicht erfüllen kann und ist im Zahlungsplan nicht darauf Bedacht genommen worden, so kann der Schuldner binnen 14 Tagen nach Mahnung durch den Gläubiger neuerlich die Abstimmung über einen Zahlungsplan und die Einleitung eines Abschöpfungsverfahrens beantragen. Hiebei gilt:
 - 1. Die in § 194 Abs. 1 vorgesehene Frist zur Beurteilung der Angemessenheit der Quote des Zahlungsplans ist um die Hälfte der Frist des Zahlungsplans, die abgelaufen ist, zu verkürzen;
-(Anm.: Z 2 entfällt gemäß den Inkrafttretens- und Übergangsbestimmungen zur Novelle BGBl. I Nr. 122/2017, vgl. § 279 Abs. 1. Der Entfall wurde nicht explizit angeordnet.)
+- 2. auf die Dauer des Abschöpfungsverfahrens ist die bisherige Frist des Zahlungsplans zur Hälfte anzurechnen.
 (2) Die Forderungen leben erst bei Versagung der Bestätigung des Zahlungsplans und Abweisung des Antrags auf Einleitung des Abschöpfungsverfahrens auf.
 
 ## § 199
@@ -2499,11 +2499,11 @@ mindestens jedoch 10 Euro monatlich, jeweils zuzüglich Umsatzsteuer. Der Treuh�
 (2) Soweit der Schuldner eine selbständige Tätigkeit ausübt, obliegt es ihm, die Gläubiger jedenfalls so zu stellen, als würde er eine angemessene unselbständige Erwerbstätigkeit ausüben. Es darf ihm jedoch nicht mehr verbleiben, als wenn er Einkünfte aus einem Arbeitsverhältnis in der Höhe des Gewinns aus der selbständigen Tätigkeit hätte.
 
 ## § 210a
-<!-- {"label":"§ 210a","id":"NOR40030231","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 210a","id":"NOR40214127","since":"2019-05-23","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Auskunftserteilung über die Erfüllung der Obliegenheiten**
 § 210a. (1) Der Treuhänder hat den Schuldner bei wesentlicher Verminderung der auf Grund der Abtretung einlangenden Beträge aufzufordern, über seine Arbeitssituation zu berichten.
-(2) Hat der Schuldner nicht nach Abs. 1 oder nach § 210 Abs. 1 Z 3 und 5 dem Treuhänder auf sein Verlangen Auskunft erteilt, so hat das Gericht über Mitteilung des Treuhänders den Schuldner einzuvernehmen. Der Schuldner hat über die Erfüllung seiner Obliegenheiten Auskunft zu erteilen.
+(2) Hat der Schuldner nicht nach Abs. 1 oder nach § 210 Abs. 1 Z 3, 5 und 5a dem Treuhänder auf sein Verlangen Auskunft erteilt, so hat das Gericht über Mitteilung des Treuhänders den Schuldner einzuvernehmen. Der Schuldner hat über die Erfüllung seiner Obliegenheiten Auskunft zu erteilen.
 (3) Erscheint der ordnungsgemäß geladene Schuldner ohne genügende Entschuldigung nicht zu seiner Einvernahme oder lehnt er die Erteilung der Auskunft ab, so ist das Verfahren von Amts wegen unabhängig vom Vorliegen der Voraussetzungen nach § 211 Abs. 1 Z 2 vorzeitig einzustellen. Die Ladung hat einen Hinweis auf diese Rechtsfolge zu enthalten. Hat der Schuldner über die Erfüllung seiner Obliegenheiten Auskunft erteilt, so hat das Gericht dem Treuhänder eine Protokollsabschrift zu übermitteln.
 
 ## § 211
@@ -3113,7 +3113,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 (3) Wer ein Schuldenberatungszeichen führt, ohne dazu berechtigt zu sein (Abs. 2), begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3000 Euro zu bestrafen. Eine Verwaltungsübertretung liegt nicht vor, wenn die Tat den Tatbestand einer gerichtlich strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
 
 ## § 269
-<!-- {"label":"§ 269","id":"NOR40194072","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 269","id":"NOR40214128","since":"2019-05-23","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Insolvenzverwalterliste**
 § 269. (1) Die Insolvenzverwalterliste hat Textfelder für folgende Angaben zu enthalten:
@@ -3135,7 +3135,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 - 10. bei juristischen Personen
   - a) Vertretung bei Ausübung der Insolvenzverwaltung samt Angaben nach Z 1 bis 6,
   - b) Gesellschafter und wirtschaftlich Beteiligte.
-(2) Die Insolvenzverwalterliste ist als allgemein zugängliche Datenbank vom Oberlandesgericht Linz für ganz Österreich zu führen.
+(2) Die Insolvenzverwalterliste ist als allgemein zugängliche Datenbank vom Oberlandesgericht Linz für ganz Österreich zu führen. Eintragungen sind von Amts wegen zu löschen, wenn sie gegenstandslos sind oder wenn die Gebühr für die Veröffentlichung in der Insolvenzverwalterliste trotz Zahlungsauftrags samt Hinweis auf diese Rechtsfolge nicht innerhalb der im Zahlungsauftrag bestimmten Leistungsfrist entrichtet wurde.
 (3) Die an der Insolvenzverwaltung interessierten Personen haben sich selbst in die Insolvenzverwalterliste einzutragen. Sie können die Angaben auch jederzeit selbst ändern.
 (4) § 89e GOG ist anzuwenden.
 
@@ -3154,7 +3154,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 § 271. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR40194652","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 272","id":"NOR40214129","since":"2019-05-23","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Inkrafttreten**
 § 272. (1) Die §§ 72 Abs. 3, 75 Abs. 3 Z 6 und 7, 76 und 104 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
@@ -3169,6 +3169,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 (10) § 243 Abs. 1, § 244 Abs. 1 und § 246 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 treten mit 1. Jänner 2016 in Kraft.
 (11) §§ 226, 230, 232 bis 234 und 243 in der Fassung des Bundesgesetzes über die Sanierung und Abwicklung von Banken, BGBl. I Nr. 98/2014, treten mit 1. Jänner 2015 in Kraft.
 (12) § 20 Abs. 4 Z 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 3. Jänner 2018 in Kraft.
+(13) § 80 Abs. 5, § 210a Abs. 2, § 269 Abs. 2 und § 279 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 273
 <!-- {"label":"§ 273","id":"NOR40118062","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -3249,10 +3250,10 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 (9) §§ 242 und 251 sind anzuwenden, wenn das ausländische Insolvenzverfahren nach dem 25. Juni 2017 eröffnet wird.
 
 ## § 279
-<!-- {"label":"§ 279","id":"NOR40194076","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 279","id":"NOR40214130","since":"2019-05-23","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Weitere Inkrafttretens- und Übergangsbestimmungen**
-§ 279. (1) §§ 183, 184 Abs. 1, §§ 193, 194 Abs. 1, § 199 Abs. 2, § 201 Abs. 1, § 203 Abs. 1, §§ 213 und 257 Abs. 3 in der Fassung des Insolvenzrechtsänderungsgesetzes 2017, BGBl. I Nr. 122/2017, die Aufhebung des § 195a und der Entfall der Z 2 des § 198 Abs. 1 treten mit 1. November 2017 in Kraft. Die Bestimmungen sind, soweit die folgenden Absätze nichts anderes bestimmen, auf Insolvenzverfahren anzuwenden, die nach dem 31. Oktober 2017 eröffnet werden.
+§ 279. (1) §§ 183, 184 Abs. 1, §§ 193, 194 Abs. 1, § 199 Abs. 2, § 201 Abs. 1, § 203 Abs. 1, §§ 213 und 257 Abs. 3 in der Fassung des Insolvenzrechtsänderungsgesetzes 2017, BGBl. I Nr. 122/2017, und die Aufhebung des § 195a treten mit 1. November 2017 in Kraft. Die Bestimmungen sind, soweit die folgenden Absätze nichts anderes bestimmen, auf Insolvenzverfahren anzuwenden, die nach dem 31. Oktober 2017 eröffnet werden.
 (2) §§ 193 und 194 sowie die Aufhebung des § 195a sind anzuwenden, wenn der Antrag auf Abschluss eines Zahlungsplans nach dem 31. Oktober 2017 bei Gericht einlangt. § 194 Abs. 2 Z 4 ist nur anzuwenden, wenn dem Schuldner eine Restschuldbefreiung erteilt oder ein Abschöpfungsverfahren vorzeitig eingestellt wurde.
 (3) §§ 199, 201, 203 und 213 sind anzuwenden, wenn der Antrag auf Durchführung des Abschöpfungsverfahrens nach dem 31. Oktober 2017 bei Gericht einlangt. § 201 Abs. 1 Z 6 ist nur anzuwenden, wenn dem Schuldner eine Restschuldbefreiung erteilt oder ein Abschöpfungsverfahren vorzeitig eingestellt wurde.
 (4) § 183 ist anzuwenden, wenn der Antrag auf Eröffnung des Insolvenzverfahrens nach dem 31. Oktober 2017 bei Gericht einlangt.
