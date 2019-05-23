@@ -1025,7 +1025,7 @@ Jede durch pfandweise Beschreibung oder durch Anmerkung am Pfändungsprotokolle 
 (3) Erfüllt keine der in die Zwangsverwalterliste aufgenommenen Personen diese Anforderungen oder ist keine bereit, die Zwangsverwaltung zu übernehmen, oder ist eine besser geeignete, zur Übernahme bereite Person nicht in die Liste eingetragen, so kann das Exekutionsgericht eine nicht in die Zwangsverwalterliste eingetragene Person auswählen.
 
 ## § 107a
-<!-- {"label":"§ 107a","id":"NOR40096268","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"§ 107a","id":"NOR40214112","since":"2019-05-23"} -->
 
 **Zwangsverwalterliste**
 § 107a. (1) Die Zwangsverwalterliste hat Textfelder für folgende Angaben zu enthalten:
@@ -1047,7 +1047,7 @@ Jede durch pfandweise Beschreibung oder durch Anmerkung am Pfändungsprotokolle 
 - 10. bei juristischen Personen
   - a) Vertretung bei Ausübung der Zwangsverwaltung samt Angaben nach Z 1 bis 6,
   - b) Gesellschafter und wirtschaftlich Beteiligte.
-(2) Die Zwangsverwalterliste ist als allgemein zugängliche Datenbank vom Oberlandesgericht Linz für ganz Österreich zu führen.
+(2) Die Zwangsverwalterliste ist als allgemein zugängliche Datenbank vom Oberlandesgericht Linz für ganz Österreich zu führen. Eintragungen sind von Amts wegen zu löschen, wenn sie gegenstandslos sind oder wenn die Gebühr für die Veröffentlichung in der Zwangsverwalterliste trotz Zahlungsauftrags samt Hinweis auf diese Rechtsfolge nicht innerhalb der im Zahlungsauftrag bestimmten Leistungsfrist entrichtet wurde.
 (3) Die an der Verwaltung interessierten Personen haben sich selbst in die Zwangsverwalterliste einzutragen. Sie können die Angaben auch jederzeit selbst ändern.
 (4) § 89e GOG ist anzuwenden.
 
@@ -4747,6 +4747,12 @@ auf deren Ersuchen zur Wahrnehmung der ihnen gesetzlich zukommenden Aufgaben im 
 **Inkrafttreten und Übergangsbestimmungen zum IRÄG 2017**
 § 448. (1) § 40 Abs. 1 und § 45a Abs. 2 in der Fassung des Insolvenzrechtsänderungsgesetzes 2017, BGBl. I Nr. 122/2017, treten mit 1. August 2017 in Kraft. Sie sind auf behördliche Stundungsentscheidungen anzuwenden, die nach dem 31. Juli 2017 ergangen sind.
 (2) §§ 427 bis 431 in der Fassung des IRÄG 2017, BGBl. I Nr. 122/2017, treten mit 1. Jänner 2019 in Kraft; § 431 ist auf Abfragen anzuwenden, die nach dem 31. Dezember 2018 durchgeführt werden.
+
+## § 449
+<!-- {"label":"§ 449","id":"NOR40214118","since":"2019-05-23","amended_by":"BGBl. I Nr. 38/2019"} -->
+
+**Inkrafttreten des ZZRÄG 2019**
+§ 449. § 41a, § 427 Abs. 1, § 428 Abs. 3 und 4, § 429 Abs. 2 und § 430 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2019 treten mit 1. Juni 2019 in Kraft. § 107a Abs. 2 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
