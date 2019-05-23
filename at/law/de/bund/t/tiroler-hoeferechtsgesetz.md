@@ -208,7 +208,7 @@ Durch das gegenwärtige Gesetz werden die bestehenden gesetzlichen Bestimmungen 
 Auf Güter, die mit dem Fideicommiss- oder Lehenbande behaftet sind, findet dieses Gesetz keine Anwendung.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40204998","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"§ 28","id":"NOR40214156","since":"2019-05-23","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **§ 28.**
 Dieses Gesetz tritt in den Gemeinden in denen das Grundbuch bereits eröffnet ist, sofort mit seiner Kundmachung, in den anderen Gemeinden jeweilig mit dem Tage der Eröffnung des Grundbuches in Wirksamkeit.
@@ -216,6 +216,7 @@ Auf die Auseinandersetzung solcher Erbschaften, die vor der Wirksamkeit dieses G
 Mit der Wirksamkeit dieses Gesetzes treten alle bisherigen Vorschriften, die Gegenstände desselben betreffen, insbesondere das Patent vom 11. August 1770, das Patent vom 9. October 1795 und die Statthalterei Kundmachungen vom 1. Jänner 1852 und vom 11. März 1856 außer Kraft.
 (4) §§ 15, 16, 19, 20, 21, 23, 24, und 26 in der Fassung des Erbrechts-Änderungsgesetzes 2015, BGBl. I Nr. 87/2015, treten mit 1. Jänner 2017 in Kraft.
 (5) §§ 18 und 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
+(6) § 15 Abs. 4, § 18 Abs. 1 und § 23 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2019 treten mit 1. Juni 2019 in Kraft. § 15 ist anzuwenden, wenn der Eigentümer des geschlossenen Hofes nach dem 31. Mai 2019 verstorben ist.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12022785","since":"1947-05-29","amended_by":"BGBl. Nr. 85/1947"} -->
