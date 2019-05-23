@@ -22,7 +22,7 @@ language_status: "official"
 (3) Die Liste der Patentanwälte und die Liste der Patentanwalts-Gesellschaften sind von der Patentanwaltskammer zu führen.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40095986","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 1a","id":"NOR40214198","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
 § 1a. (1) Die Ausübung des Patentanwaltsberufs ist auch in der Rechtsform der Gesellschaft bürgerlichen Rechts, in der Rechtsform der offenen Gesellschaft oder der Kommanditgesellschaft (Patentanwalts-Partnerschaft) und der Gesellschaft mit beschränkter Haftung zulässig und darf nur im Einklang mit den berufsrechtlichen Vorschriften erfolgen. Sie bedarf der Eintragung in die Liste der Patentanwalts-Gesellschaften.
 (2) Die beabsichtigte Errichtung der Gesellschaft ist beim Vorstand der Patentanwaltskammer anzumelden. Die Anmeldung hat zu enthalten:
@@ -30,7 +30,7 @@ language_status: "official"
 - 2. Namen, Anschriften und Kanzleisitze der zur Vertretung und Geschäftsführung berechtigten Gesellschafter sowie Namen und Anschriften der übrigen Gesellschafter;
 - 3. den Kanzleisitz der Gesellschaft;
 - 4. alle weiteren Angaben, aus denen hervorgeht, dass die Erfordernisse der §§ 21a und 29a erfüllt sind;
-- 5. die Erklärung aller Patentanwalts-Gesellschafter, dass sie in Kenntnis ihrer disziplinären Verantwortung die Richtigkeit der Anmeldung bestätigen.
+- 5. die Erklärung aller Gesellschafter gemäß § 29a Z 1 lit. a, dass sie in Kenntnis ihrer disziplinären Verantwortung die Richtigkeit der Anmeldung bestätigen.
 (3) Jede Änderung der nach Abs. 2 in der Anmeldung anzuführenden Umstände ist unverzüglich mit einer entsprechenden Erklärung nach Abs. 2 Z 5 beim Vorstand der Patentanwaltskammer anzuzeigen.
 (4) Die Eintragung in die Liste ist vom Vorstand zu verweigern oder zu streichen, wenn sich herausstellt, dass die Erfordernisse der §§ 21a oder 29a nicht oder nicht mehr vorliegen.
 (5) Zur Eintragung einer Patentanwalts-Partnerschaft oder Patentanwalts-Gesellschaft in Form einer Gesellschaft mit beschränkter Haftung in das Firmenbuch bedarf es der Vorlage der Erklärung der Patentanwaltskammer, dass die Eintragung in die Liste der Patentanwalts-Gesellschaften nicht verweigert werden wird. Ein Patentanwalt darf sich nur dann in das Firmenbuch eintragen lassen, wenn er den patentanwaltlichen Beruf in Form einer Patentanwaltschafts-Gesellschaft ausübt. Die Eintragung in das Firmenbuch ist Voraussetzung für die Eintragung in die Liste der Patentanwalts-Gesellschaften. Sie ist dem Vorstand der Patentanwaltskammer nachzuweisen.
@@ -44,29 +44,36 @@ language_status: "official"
 (2) Die Bezeichnung des Patentanwaltsunternehmens, das in Form einer Patentanwalts-Partnerschaft oder einer Gesellschaft mit beschränkter Haftung fortgeführt wird, darf – jedoch nur mit einem die neue Rechtsform andeutenden Zusatz – weitergeführt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40095989","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40214199","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
 § 2. (1) Die Eintragung in die Liste der Patentanwälte ist an den Nachweis der Erfüllung nachstehender Erfordernisse gebunden:
 - a) österreichische Staatsbürgerschaft;
 - b) Eigenberechtigung;
 - c) ständiger Kanzleisitz in Österreich;
-- d) Vollendung insgesamt mindestens fünfjähriger Studien an einer inländischen Universität oder gleichwertige Studien an einer Universität im Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft, die ein Gebiet der Technik oder der Naturwissenschaften zum Gegenstand haben, oder Nostrifizierung entsprechender ausländischer akademischer Grade;
+- d) Vollendung von Studien mit dem Erwerb eines Diplom-, Master- oder Doktorgrades gemäß § 87 Abs. 1 des Universitätsgesetzes 2002, BGBl. I Nr. 120, oder gleichwertiger Studien an einer Universität im Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft, die ein Gebiet der Technik oder der Naturwissenschaften zum Gegenstand haben, oder Nostrifizierung entsprechender ausländischer akademischer Grade mit einem Studienumfang von zumindest 270 ECTS-Anrechnungspunkten (European Credit Transfer System-ECTS gem. Beschluss Nr. 253/2000/EG über die Durchführung der zweiten Phase des gemeinschaftlichen Aktionsprogramms im Bereich der allgemeinen Bildung Sokrates, ABl. Nr. L 28 vom 3.2.2000 S. 1), von denen zumindest 210 ECTS-Anrechnungspunkte technischen oder naturwissenschaftlichen Fächern zuzuordnen sind;
 - e) Zurücklegung einer Praxis (§ 3);
 - f) erfolgreiche Ablegung der Patentanwaltsprüfung (§§ 8 ff.) frühestens ein Jahr vor Vollendung der Praxis;
-- g) Haftpflichtversicherung gemäß § 21a.
+- g) Haftpflichtversicherung gemäß § 21a;
+- h) Studien des österreichischen Rechts (§ 2a).
 (2) Die Staatsangehörigkeit eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft ist der österreichischen Staatsbürgerschaft gleichzuhalten.
-(3) Bei Personen, die die im § 16a Abs. 1 angeführten Voraussetzungen hinsichtlich des patentanwaltlichen Berufs erfüllen, ersetzt die Eignungsprüfung (§§ 15a und 15b) die Erfordernisse gemäß Abs. 1 lit. d bis f.
+(3) Bei Personen, die die im § 16a Abs. 1 angeführten Voraussetzungen hinsichtlich des patentanwaltlichen Berufs erfüllen, ersetzt die Eignungsprüfung (§§ 15a und 15b) die Erfordernisse gemäß Abs. 1 lit. d bis f und h.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40214222","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
+
+§ 2a. (1) Die Studien des österreichischen Rechts (§ 2 Abs. 1 lit. h) sind durch das Absolvieren von Lehrveranstaltungen des österreichischen Rechts an einer Universität im Umfang von zumindest 60 ECTS-Anrechnungspunkten nachzuweisen.
+(2) Im Rahmen dieser Studien sind Kenntnisse des bürgerliches Recht, des Verfassungs- und Verwaltungsrechts, des österreichischen Zivilverfahrensrechts, des österreichischen Unternehmensrechts und des Europarechts nachzuweisen.
+(3) Umfang und Art der einzelnen Lehrveranstaltungen sind nach Anhörung der Patentanwaltskammer durch Verordnung der Präsidentin oder des Präsidenten des Patentamts zu regeln.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40095991","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40214200","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
 § 3. (1) Die Praxis wird durch folgende tatsächliche Verwendungen in Normalarbeitszeit erworben:
-- a) durch die Verwendung als Patentanwaltsanwärter bei einem in die Liste der Patentanwälte eingetragenen Patentanwalt oder bei einer in die Liste der Patentanwalts-Gesellschaften eingetragenen Patentanwalts-Gesellschaft im Ausmaß von fünf Jahren;
-- b) durch die Verwendung als Patentanwaltsanwärter bei einem in die Liste der Patentanwälte eingetragenen Patentanwalt oder bei einer in die Liste der Patentanwalts-Gesellschaften eingetragenen Patentanwalts-Gesellschaft im Ausmaß von zwei Jahren, wenn der Patentanwaltsanwärter ein staatlich befugter und beeideter Ziviltechniker ist;
-- c) durch eine dem Aufgabenkreis eines Patentanwalts entsprechende praktische Betätigung auf dem Gebiet des gewerblichen Rechtsschutzes im Ausmaß von siebeneinhalb Jahren;
-- d) durch die Verwendung als fachtechnisches Mitglied des Patentamts im Ausmaß von zehn Jahren.
+  - a) durch die Verwendung als Patentanwaltsanwärter bei einem in die Liste der Patentanwälte eingetragenen Patentanwalt oder bei einer in die Liste der Patentanwalts-Gesellschaften eingetragenen Patentanwalts-Gesellschaft im Ausmaß von vier Jahren;
+  - b) durch eine dem Aufgabenkreis eines Patentanwalts entsprechende praktische Betätigung auf dem Gebiet des gewerblichen Rechtsschutzes im Ausmaß von sechseinhalb Jahren;
+  - c) durch die Verwendung als fachtechnisches Mitglied des Patentamts im Ausmaß von neun Jahren.
 (2) Wird die Praxis durch mehrere Verwendungen gemäß Abs. 1 erworben, so ist die erforderliche Dauer verhältnismäßig zu berechnen.
-(3) Die zwanzigjährige Verwendung als fachtechnischer Bediensteter des Patentamts ersetzt, sofern auf sie eine mindestens fünfzehnjährige Verwendung als Mitglied des Patentamts entfällt, das Erfordernis der Praxis und der Prüfung (§ 2 Abs. 1 lit. e und f).
+(3) Die zwanzigjährige Verwendung als fachtechnischer Bediensteter des Patentamts ersetzt, sofern auf sie eine mindestens fünfzehnjährige Verwendung als Mitglied des Patentamts entfällt, das Erfordernis der Praxis, der Prüfung und der Studien des österreichischen Rechts (§ 2 Abs. 1 lit. e, f und h).
 (4) Praktische Verwendungen gemäß Abs.1 in Form einer Teilzeitbeschäftigung sind anrechenbar, wenn sie zumindest die Hälfte der Normalarbeitszeit umfassen; sie sind im Ausmaß der tatsächlich geleisteten Tätigkeit zu berücksichtigen.
 (5) Abs. 1 lit. d und Abs. 3 sind nicht anzuwenden, wenn der Bewerber auf Grund eines Disziplinarerkenntnisses in den dauernden Ruhestand versetzt oder aus dem Bundesdienst entlassen worden ist.
 (6) Die Praxiszeiten sind durch Vorlage geeigneter Unterlagen nachzuweisen. Der Erwerb der erforderlichen Praxis wird vom Präsidenten des Patentamts nach Anhörung der Patentanwaltskammer festgestellt.
@@ -85,14 +92,14 @@ language_status: "official"
 (2) Die Gelöbnisformel ist vom Bewerber zu unterschreiben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40152787","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40214201","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
-§ 6. (1) Nach der Eintragung eines Patentanwaltes in die Liste der Patentanwälte sind ihm von der Patentanwaltskammer eine Bestätigung über den Tag der Eintragung und ein Lichtbildausweis auszustellen.
-(2) Die Patentanwaltskammer hat die Eintragung in die Liste der Patentanwälte dem Patentamt anzuzeigen und auf Kosten des betreffenden Patentanwalts die Kundmachung der Eintragung im „Patentblatt“ zu veranlassen sowie im Internet auf der Homepage der Patentanwaltskammer (http://www.oepak.at) unverzüglich und allgemein zugänglich zu veröffentlichen.
+§ 6. (1) Nach der Eintragung eines Patentanwalts in die Liste der Patentanwälte sind ihm von der Patentanwaltskammer eine Bestätigung über den Tag der Eintragung und ein Lichtbildausweis auszustellen. Die Lichtbildausweise können auch in Form von zertifizierten Ausweiskarten ausgestellt werden. Für die Ausstellung und die Ausgabe solcher Ausweiskarten sowie die Überwachung ihrer Verwendung einschließlich der Höhe und der Art der notwendigen Gebühren kann die Hauptversammlung Richtlinien erlassen.
+(2) Die Patentanwaltskammer hat die Eintragung in die Liste der Patentanwälte dem Patentamt anzuzeigen und im Internet auf der Homepage der Patentanwaltskammer (http://www.oepak.at) unverzüglich und allgemein zugänglich zu veröffentlichen.
 (3) Der Verlust des gemäß Abs. 1 ausgestellten Ausweises ist vom Patentanwalt unverzüglich der Patentanwaltskammer und von dieser dem Patentamt anzuzeigen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40152788","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40214202","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
 § 7. (1) Die Berechtigung zur Ausübung des Patentanwaltsberufs erlischt
 - a) bei Verlust der gemäß § 2 Abs. 1 lit. a oder § 2 Abs. 2 erforderlichen Staatsbürgerschaft oder Staatsangehörigkeit;
@@ -103,7 +110,7 @@ language_status: "official"
 - f) bei Verzicht des Patentanwalts.
 (2) Der Patentanwalt ist in den Fällen des Abs. 1 sowie im Falle seines Todes aus der Liste der Patentanwälte zu streichen. Bei einer Disziplinarstrafe gemäß § 48 Abs. 1 lit. c hat die Streichung für die Dauer des Strafausmaßes zu erfolgen.
 (3) Ein gemäß Abs. 1 aus der Liste der Patentanwälte gestrichener Patentanwalt ist auf Antrag jederzeit neuerlich in die Liste der Patentanwälte einzutragen, wenn der Umstand, der die Streichung veranlaßt hat, weggefallen ist. In diesem Fall haben die Bestimmungen der §§ 4 bis 6 Anwendung zu finden.
-(4) Die Patentanwaltskammer hat die Streichung in der Liste der Patentanwälte dem Patentamt anzuzeigen und auf Kosten des betreffenden Patentanwalts die Kundmachung der Streichung im „Patentblatt“ zu veranlassen sowie im Internet auf der Homepage der Patentanwaltskammer (http://www.oepak.at) unverzüglich und allgemein zugänglich zu veröffentlichen.
+(4) Die Patentanwaltskammer hat die Streichung in der Liste der Patentanwälte dem Patentamt anzuzeigen und im Internet auf der Homepage der Patentanwaltskammer (http://www.oepak.at) unverzüglich und allgemein zugänglich zu veröffentlichen.
 (5) Bei Erlöschen der Berechtigung zur Ausübung des Patentanwaltsberufes ist der gemäß § 6 Abs. 1 ausgestellte Lichtbildausweis von der Patentanwaltskammer einzuziehen.
 
 ## § 7a
@@ -119,18 +126,21 @@ language_status: "official"
 (2) Das Ruhen ist in der Liste der Patentanwälte zu vermerken. § 7 Abs. 3 bis 5 ist sinngemäß anzuwenden
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40095998","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40214203","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
 **ABSCHNITT II**
 **Patentanwaltsprüfung und Eignungsprüfung**
 § 8. (1) Die Patentanwaltsprüfung (§ 2 Abs. 1 lit. f) ist beim Patentamt in deutscher Sprache abzulegen. Der Prüfungskandidat ist zur Prüfung zuzulassen, wenn die im § 2 Abs. 1 lit. a, b, d und e vorgesehenen Erfordernisse für die Eintragung in die Liste der Patentanwälte erfüllt sind. Über das Ansuchen um Zulassung zur Patentanwaltsprüfung hat der Präsident des Patentamts nach Anhörung der Patentanwaltskammer zu entscheiden.
 (2) Für das Ansuchen ist eine Gebühr von 500 € an das Patentamt zu zahlen.
+(3) Das Ansuchen um Zulassung gilt gleichzeitig als Anmeldung zur ersten Prüfung. Für jede Wiederholung der Prüfung ist beim Patentamt eine gesonderte schriftliche Anmeldung einzureichen, wobei diese Anmeldung spätestens drei Monate vor der Wiederholung der Prüfung beim Patentamt eingelangt sein muss.
+(4) Für die Anmeldung zur Wiederholung der Prüfung ist eine Gebühr von 300 Euro an das Patentamt zu zahlen. Die Entrichtung der Gebühr muss spätestens drei Monate vor der Wiederholung der Prüfung veranlasst sein.
+(5) Wenn seit der Anmeldung zur ersten Prüfung, seit der zuletzt wirksam erfolgten Anmeldung zur Wiederholung der Prüfung oder seit der letzten Erneuerung einer Anmeldung drei Jahre verstrichen sind, ist vor dem Antreten zu einer Prüfung die Anmeldung durch schriftliche Eingabe beim Patentamt zu erneuern. Für eine Erneuerung der Anmeldung sind keine Gebühren zu entrichten, jedoch kommt die Frist gemäß Abs. 3 zweiter Satz zur Anwendung.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40095999","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 9","id":"NOR40214204","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
 § 9. (1) Die Prüfung ist vor einer Prüfungskommission abzulegen, die aus einem rechtskundigen Mitglied des Patentamtes als Vorsitzenden sowie aus einem fachtechnischen Mitglied des Patentamtes und zwei Patentanwälten als Beisitzern besteht.
-(2) Die Mitglieder der Prüfungskommission werden, soweit es sich um Mitglieder des Patentamts handelt, nach Anhörung des Präsidenten des Patentamts und, soweit es sich um Patentanwälte handelt, auf Vorschlag der Patentanwaltskammer vom Bundesminister für Verkehr, Innovation und Technologie für die Dauer von drei Jahren bestellt. In gleicher Weise sind für das rechtskundige und für das fachtechnische Mitglied des Patentamts je ein Ersatzmitglied, für die der Kommission angehörenden Patentanwälte vier Ersatzmitglieder zu bestellen.
+(2) Die Mitglieder der Prüfungskommission werden, soweit es sich um Mitglieder des Patentamts handelt, nach Anhörung des Präsidenten des Patentamts und, soweit es sich um Patentanwälte handelt, auf Vorschlag der Patentanwaltskammer vom Bundesminister für Verkehr, Innovation und Technologie für die Dauer von sechs Jahren bestellt. In gleicher Weise sind für das rechtskundige und für das fachtechnische Mitglied des Patentamts je ein Ersatzmitglied, für die der Kommission angehörenden Patentanwälte vier Ersatzmitglieder zu bestellen.
 (3) Mitglieder der Prüfungskommission scheiden vor Ablauf der Funktionsdauer aus, wenn die Voraussetzungen für ihre Bestellung nicht mehr gegeben sind.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 15/2008)
 
@@ -140,10 +150,11 @@ language_status: "official"
 § 10. Im Fall der Verhinderung eines Mitgliedes tritt an seine Stelle das nächste Ersatzmitglied. Der Präsident des Patentamtes hat für eine bestimmte Prüfung an Stelle eines der Kommission angehörenden Mitgliedes ein Ersatzmitglied zum Kommissionsmitglied zu bestimmen, wenn nach den Umständen des Falles die Unbefangenheit des Mitgliedes in Zweifel steht oder wenn dieses selbst seine Befangenheit geltend macht.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40022649","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40214205","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
-§ 11. (1) Die Prüfungskommission hat sich zu überzeugen, ob der Prüfungskandidat über eingehende Kenntnisse der österreichischen Rechtsvorschriften auf dem Gebiet des Patent-, Gebrauchsmuster-, Schutzzertifikats-, Halbleiterschutz-, Marken-, Muster-, Sortenschutz- und Patentanwaltsrechts und des einschlägigen zwischenstaatlichen Vertragsrechts sowie auf dem Gebiet des Sachverständigenwesens und der Gutachtenerstellung verfügt, ob er mit den Vorschriften des österreichischen Wettbewerbsrechts und mit den wichtigsten ausländischen Rechtsvorschriften auf diesen Gebieten sowie mit den österreichischen Rechtsvorschriften auf dem Gebiet des Verfassungsrechts, Verwaltungsrechts, bürgerlichen Rechts, Handelsrechts und Zivilprozessrechts vertraut ist, soweit diese Vorschriften für die Tätigkeit eines Patentanwalts von Bedeutung sind, und ob er die erforderlichen fachlichen Kenntnisse, die zur praktischen Anwendung der Vorschriften erforderliche Auffassung, Urteilsgabe und Gewandtheit, sowie einen geordneten Vortrag besitzt. Der mündlichen Prüfung hat eine schriftliche Prüfung vorauszugehen.
+§ 11. (1) Die Prüfungskommission hat sich zu überzeugen, ob der Prüfungskandidat über eingehende Kenntnisse der österreichischen Rechtsvorschriften auf dem Gebiet des Patent-, Gebrauchsmuster-, Schutzzertifikats-, Halbleiterschutz-, Marken-, Muster-, Sortenschutz- und Patentanwaltsrechts sowie des zwischenstaatlichen Vertragsrechts und auf dem Gebiet des Sachverständigenwesens und der Gutachtenerstellung verfügt. Sie hat sich weiters zu überzeugen, ob er mit den Vorschriften des österreichischen Wettbewerbsrechts und mit den wichtigsten ausländischen Rechtsvorschriften auf diesen Gebieten sowie mit den österreichischen Rechtsvorschriften auf dem Gebiet des Verfassungsrechts, Verwaltungsrechts, bürgerlichen Rechts, Handelsrechts, Zivilprozessrechts und Europarechts vertraut ist, soweit diese Vorschriften für die Tätigkeit eines Patentanwalts von Bedeutung sind. Schließlich hat sich die Prüfungskommission zu überzeugen, ob er die erforderlichen fachlichen Kenntnisse, die zur praktischen Anwendung der Vorschriften erforderliche Auffassung, Urteilsgabe und Gewandtheit, sowie einen geordneten Vortrag besitzt. Der mündlichen Prüfung hat eine schriftliche Prüfung vorauszugehen.
 (2) Die Prüfung hat, wenn der Prüfungskandidat die europäische Eignungsprüfung (Art. 134 Abs. 2 lit. c des Europäischen Patentübereinkommens, BGBl. Nr. 350/1979) erfolgreich abgelegt hat, diesem Umstand Rechnung zu tragen.
+(3) Die Prüfung hat, wenn der Prüfungskandidat die Studien des österreichischen Rechts (§ 2 Abs. 1 lit. h) erfolgreich abgelegt hat, diesem Umstand Rechnung zu tragen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40096000","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
@@ -161,9 +172,9 @@ language_status: "official"
 (4) Jedem Patentanwaltsanwärter, der die Prüfung bestanden hat, ist von der Prüfungskommission ein Zeugnis auszustellen; es hat den Namen des Prüfungswerbers, Ort und Tag seiner Geburt, das Datum der mündlichen Prüfung und das Prüfungsergebnis zu enthalten. Das Zeugnis ist vom Vorsitzenden und von den Beisitzern zu unterfertigen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12027636","since":"1967-07-07"} -->
+<!-- {"label":"§ 15","id":"NOR40214206","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
-§ 15. Bei Nichtbestehen der Prüfung kann sie nach einer Frist, die die Kommission unter Berücksichtigung der bei der Prüfung zutage getretenen Wissenslücken festzusetzen hat und die nicht weniger als drei Monate, jedoch nicht mehr als ein Jahr betragen darf, wiederholt werden. Eine zweite Wiederholung der Prüfung ist frühestens nach einem Jahr seit der letzten Prüfung möglich. Eine weitere Wiederholung ist nicht zulässig.
+§ 15. Bei Nichtbestehen der Prüfung kann sie nach einer Frist, die die Kommission unter Berücksichtigung der bei der Prüfung zutage getretenen Wissenslücken festzusetzen hat und die nicht weniger als drei Monate, jedoch nicht mehr als ein Jahr betragen darf, wiederholt werden. Eine weitere Wiederholung der Prüfung ist frühestens nach einem Jahr seit der letzten Prüfung möglich. Die Prüfung kann dreimal wiederholt werden.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40113615","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
@@ -171,9 +182,9 @@ language_status: "official"
 § 15a. Auf die Eignungsprüfung gemäß § 2 Abs. 3 sind die §§ 8 bis 10 und 12 bis 15 mit der Maßgabe anzuwenden, dass die Zulassung zur Prüfung zu erfolgen hat, wenn die im § 16a Abs. 1 und § 2 Abs. 1 lit. a und b sowie § 2 Abs. 2 vorgesehenen Erfordernisse für die Eintragung in die Liste der Patentanwälte erfüllt sind.
 
 ## § 15b
-<!-- {"label":"§ 15b","id":"NOR40022651","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
+<!-- {"label":"§ 15b","id":"NOR40214207","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
-§ 15b. (1) Die Prüfungskommission hat sich zu überzeugen, ob der Prüfungskandidat über eingehende Kenntnisse der österreichischen Rechtsvorschriften auf dem Gebiet des Patent-, Gebrauchsmuster-, Schutzzertifikats-, Halbleiterschutz-, Marken-, Muster-, Sortenschutz- und Patentanwaltsrechts und des einschlägigen zwischenstaatlichen Vertragsrechts sowie auf dem Gebiet des Sachverständigenwesens und der Gutachtenerstellung verfügt, und ob er mit den österreichischen Rechtsvorschriften auf dem Gebiet des Verfassungsrechts, Verwaltungsrechts, bürgerlichen Rechts, Handelsrechts, Zivilprozessrechts und Wettbewerbsrechts vertraut ist, soweit diese Vorschriften für die Tätigkeit eines Patentanwalts von Bedeutung sind und ob er die erforderlichen fachlichen Kenntnisse besitzt. Der mündlichen Prüfung hat eine schriftliche Prüfung vorauszugehen.
+§ 15b. (1) Die Prüfungskommission hat sich zu überzeugen, ob der Prüfungskandidat über eingehende Kenntnisse der österreichischen Rechtsvorschriften auf dem Gebiet des Patent-, Gebrauchsmuster-, Schutzzertifikats-, Halbleiterschutz-, Marken-, Muster-, Sortenschutz- und Patentanwaltsrechts sowie des zwischenstaatlichen Vertragsrechts sowie auf dem Gebiet des Sachverständigenwesens und der Gutachtenerstellung verfügt. Sie hat sich weiters zu überzeugen, ob er mit den Vorschriften des österreichischen Wettbewerbsrechts und mit den wichtigsten ausländischen Rechtsvorschriften auf diesen Gebieten sowie mit den österreichischen Rechtsvorschriften auf dem Gebiet des Verfassungsrechts, Verwaltungsrechts, bürgerlichen Rechts, Handelsrechts, Zivilprozessrechts und Europarechts vertraut ist, soweit diese Vorschriften für die Tätigkeit eines Patentanwalts von Bedeutung sind. Schließlich hat sich die Prüfungskommission zu überzeugen, ob er die erforderlichen fachlichen Kenntnisse, die zur praktischen Anwendung der Vorschriften erforderliche Auffassung, Urteilsgabe und Gewandtheit, sowie einen geordneten Vortrag besitzt. Der mündlichen Prüfung hat eine schriftliche Prüfung vorauszugehen.
 (2) Die Eignungsprüfung hat, wenn der Prüfungskandidat die europäische Eignungsprüfung erfolgreich abgelegt hat, diesem Umstand Rechnung zu tragen. Ebenso ist zu berücksichtigen, dass der Prüfungswerber in einem anderen EWR-Staat bereits über die berufliche Qualifikation für die Ausübung eines patentanwaltlichen Berufs verfügt.
 
 ## § 16
@@ -187,39 +198,39 @@ language_status: "official"
 (4) Der Patentanwalt ist zur berufsmäßigen Erstellung von Gutachten und zur Tätigkeit als Sachverständiger auf den im Abs. 1 genannten Gebieten berechtigt.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40113616","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 16a","id":"NOR40214208","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
-§ 16a. (1) Staatsangehörige eines EWR-Staates oder der Schweizer Eidgenossenschaft, die in einem solchen Staat ansässig sind und die in der Richtlinie 2005/36/EG vom 7. September 2005 über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255/22, angeführten Voraussetzungen für die Ausübung der Dienstleistungsfreiheit hinsichtlich des patentanwaltlichen Berufs erfüllen, dürfen, soweit sie Dienstleistungen im Sinne des Art. 50 EGV und der Richtlinie 2006/123/EG vom 12. Dezember 2006 über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376/36, erbringen, in Österreich vorübergehend patentanwaltliche Tätigkeiten wie ein in die Liste der Patentanwälte eingetragener Patentanwalt erbringen (dienstleistender Patentanwalt). Hierbei haben sie die sich aus den §§ 16a bis 16c ergebenden Rechte und Pflichten.
-(2) Will ein dienstleistender Patentanwalt in Ausübung des freien Dienstleistungsverkehrs patentanwaltliche Dienstleistungen in Österreich erbringen, hat er vor der erstmaligen Erbringung seiner Dienstleistungen der Patentanwaltskammer schriftlich Meldung zu erstatten. Diese Meldung ist einmal jährlich formlos zu erneuern, wenn er beabsichtigt, während des betreffenden Jahres vorübergehend und gelegentlich Dienstleistungen zu erbringen.
-(3) Werden Dienstleistungen erstmals erbracht oder ergibt sich eine wesentliche Änderung gegenüber der in bereits vorgelegten Dokumenten bescheinigten Situation, hat der dienstleistende Patentanwalt der Meldung folgende Dokumente beizufügen:
+§ 16a. (1) Staatsangehörige einer Vertragspartei des EWR-Abkommens oder der Schweizer Eidgenossenschaft, die in einem solchen Staat ansässig sind und die in der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.9.2005 S. 22, zuletzt geändert durch Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 268 vom 15.10.2015 S. 35, angeführten Voraussetzungen für die Ausübung der Dienstleistungsfreiheit hinsichtlich des patentanwaltlichen Berufs erfüllen, dürfen, soweit sie Dienstleistungen im Sinne des Art. 57 AEUV und der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36, erbringen, in Österreich vorübergehend patentanwaltliche Tätigkeiten wie ein in die Liste der Patentanwälte eingetragener Patentanwalt erbringen (dienstleistender Vertreter). Personen, deren rechtmäßig ausgeübte eigenständige Berufstätigkeit im Herkunftsstaat im Sinne des Artikels 4f der Richtlinie 2005/36/EG nur einzelne Tätigkeiten umfasst, die sich objektiv von den anderen einem Patentanwalt zustehenden Tätigkeiten trennen lassen, dürfen unter sinngemäßer Anwendung der §§ 16b und 16c nur diese Tätigkeit ausüben.
+(2) Will ein dienstleistender Vertreter in Ausübung des freien Dienstleistungsverkehrs patentanwaltliche Dienstleistungen in Österreich erbringen, hat er vor der erstmaligen Erbringung seiner Dienstleistungen der Patentanwaltskammer schriftlich Meldung zu erstatten. Diese Meldung ist einmal jährlich formlos zu erneuern, wenn er beabsichtigt, während des betreffenden Jahres vorübergehend und gelegentlich Dienstleistungen zu erbringen. Dies gilt auch für Personen, die nur zu einzelnen der einem Patentanwalt zustehenden Tätigkeiten berechtigt sind.
+(3) Werden Dienstleistungen erstmals erbracht oder ergibt sich eine wesentliche Änderung gegenüber der in bereits vorgelegten Dokumenten bescheinigten Situation, hat der dienstleistende Vertreter der Meldung folgende Dokumente beizufügen:
 - 1. ein Nachweis über die Staatsangehörigkeit;
 - 2. ein Nachweis der Berufsqualifikation;
 - 3. eine Bescheinigung darüber, dass er in einem der in Abs. 1 genannten Staaten rechtmäßig zur Ausübung eines dem österreichischen Patentanwaltsberuf gleichartigen Berufs niedergelassen ist und ihm die Ausübung dieses Berufs zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist.
-Ferner muss er eine der Art und dem Umfang des Risikos angemessene Berufshaftpflichtversicherung abschließen oder eine aufgrund ihrer Zweckbestimmung im Wesentlichen vergleichbare Sicherheit oder gleichwertige Vorkehrung vorsehen und der erstmaligen Meldung eine Information über das Vorliegen einer solchen Versicherung und deren Deckungsumfang beilegen.
-(4) Sind die Erfordernisse gemäß Abs. 1 und 3 erfüllt, ist der dienstleistende Patentanwalt umgehend und kostenfrei in ein öffentliches, von der Patentanwaltskammer zu führendes elektronisches Meldeverzeichnis aufzunehmen. Unterbleibt die jährliche Erneuerung der Meldung, ist er aus dem Meldeverzeichnis zu streichen.
-(5) Schreitet ein dienstleistender Patentanwalt vor einem Gericht oder einer Verwaltungsbehörde ein, ohne eine ordnungsgemäße Meldung erstattet zu haben, sind die von ihm vorgenommenen Verfahrenshandlungen nur unter der Bedingung wirksam, dass er innerhalb der ihm von dem Gericht oder der Verwaltungsbehörde gesetzten angemessenen Frist eine ordnungsgemäße Meldung an die Patentanwaltskammer erstattet. Bei Erbringung seiner Dienstleistungen muss er weder über eine inländische Abgabestelle verfügen, noch einen Zustellungsbevollmächtigten namhaft machen.
-(6) In Ausübung des freien Dienstleistungsverkehrs nach Abs. 1 sind dienstleistende Patentanwälte weder in die Listen der Patentanwaltskammer (§ 1 Abs. 3) noch in die öffentlichen Register des Patentamts einzutragen.
+Ist die rechtmäßige Ausübung des Berufs im Herkunftsstaat nur auf einzelne der einem Patentanwalt zustehenden Tätigkeiten beschränkt, haben sich die Nachweise gemäß Z 2 und 3 auf diese Tätigkeiten zu beziehen. Ferner muss der dienstleistende Vertreter eine der Art und dem Umfang des Risikos angemessene Berufshaftpflichtversicherung abschließen oder eine aufgrund ihrer Zweckbestimmung im Wesentlichen vergleichbare Sicherheit oder gleichwertige Vorkehrung vorsehen und der erstmaligen Meldung eine Information über das Vorliegen einer solchen Versicherung und deren Deckungsumfang beilegen.
+(4) Sind die Erfordernisse gemäß Abs. 1 und 3 erfüllt, ist der dienstleistende Vertreter umgehend und kostenfrei in ein öffentliches, von der Patentanwaltskammer zu führendes elektronisches Meldeverzeichnis aufzunehmen. Bei einem dienstleistenden Vertreter, dessen rechtmäßig ausgeübte Berufstätigkeit im Herkunftsmitgliedstaat nur einzelne der Tätigkeiten gemäß § 16 Abs. 1 umfasst, ist anzumerken, zu welchen patentanwaltlichen Tätigkeiten er berechtigt ist. Unterbleibt die Erneuerung der Meldung, ist er aus dem Meldeverzeichnis zu streichen.
+(5) Schreitet ein dienstleistender Vertreter vor einem Gericht oder einer Verwaltungsbehörde ein, ohne eine ordnungsgemäße Meldung erstattet zu haben, sind die von ihm vorgenommenen Verfahrenshandlungen nur unter der Bedingung wirksam, dass er innerhalb der ihm von dem Gericht oder der Verwaltungsbehörde gesetzten angemessenen Frist eine ordnungsgemäße Meldung an die Patentanwaltskammer erstattet. Bei Erbringung seiner Dienstleistungen muss er weder über eine inländische Abgabestelle verfügen, noch einen Zustellungsbevollmächtigten namhaft machen.
+(6) In Ausübung des freien Dienstleistungsverkehrs nach Abs. 1 sind dienstleistende Vertreter weder in die Listen der Patentanwaltskammer (§ 1 Abs. 3) noch in die öffentlichen Register des Patentamts einzutragen.
 
 ## § 16b
-<!-- {"label":"§ 16b","id":"NOR40096002","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 16b","id":"NOR40214209","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
-§ 16b. (1) Bei Ausübung einer patentanwaltlichen Tätigkeit haben dienstleistende Patentanwälte die Stellung eines in die Liste der Patentanwälte der Patentanwaltskammer eingetragenen Patentanwalts, insbesondere dessen Rechte und Pflichten, soweit diese nicht die Zugehörigkeit zur Patentanwaltskammer oder den Kanzleisitz betreffen.
-(2) Hierbei haben sie die in Österreich geltenden Regeln für die Ausübung der Patentanwaltschaft soweit einzuhalten, als sie von ihnen als dienstleistende Patentanwälte beachtet werden können, und nur insoweit, als ihre Einhaltung objektiv gerechtfertigt ist, um eine ordnungsgemäße Ausübung der Tätigkeit des Patentanwalts sowie die Beachtung von Unvereinbarkeiten zu gewährleisten.
-(3) Dienstleistende Patentanwälte haben die Berufsbezeichnung, die sie im Staat ihrer Niederlassung (Herkunftsstaat) nach dem dort geltenden Recht zu führen berechtigt sind, zu verwenden und den Ort und den Staat des Kanzleisitzes sowie den Berufsverband oder eine ähnliche Einrichtung, der sie angehören, anzugeben. Die von ihnen vertretene Partei haben sie in Bezug auf das Vorliegen einer Berufshaftpflichtversicherung und deren Deckungsumfang zu informieren.
-(4) Eine inländische Kanzleieinrichtung dürfen dienstleistende Patentanwälte nur insoweit unterhalten, als dies zur Erbringung der vorübergehenden Dienstleistungen erforderlich ist. Von der Begründung der Kanzleieinrichtung haben sie die Patentanwaltskammer schriftlich zu verständigen.
+§ 16b. (1) Bei Ausübung einer patentanwaltlichen Tätigkeit haben dienstleistende Vertreter die Stellung eines in die Liste der Patentanwälte der Patentanwaltskammer eingetragenen Patentanwalts, insbesondere dessen Rechte und Pflichten, soweit diese nicht die Zugehörigkeit zur Patentanwaltskammer oder den Kanzleisitz betreffen.
+(2) Hierbei haben sie die in Österreich geltenden Regeln für die Ausübung der Patentanwaltschaft soweit einzuhalten, als sie von ihnen als dienstleistende Vertreter beachtet werden können, und nur insoweit, als ihre Einhaltung objektiv gerechtfertigt ist, um eine ordnungsgemäße Ausübung der Tätigkeit des Patentanwalts sowie die Beachtung von Unvereinbarkeiten zu gewährleisten.
+(3) Dienstleistende Vertreter haben die Berufsbezeichnung, die sie im Staat ihrer Niederlassung (Herkunftsstaat) nach dem dort geltenden Recht zu führen berechtigt sind, zu verwenden und den Ort und den Staat des Kanzleisitzes sowie den Berufsverband oder eine ähnliche Einrichtung, der sie angehören, anzugeben. Die von ihnen vertretene Partei haben sie in Bezug auf das Vorliegen einer Berufshaftpflichtversicherung und deren Deckungsumfang sowie gegebenenfalls über ihren eingeschränkten Tätigkeitsbereich zu informieren.
+(4) Eine inländische Kanzleieinrichtung dürfen dienstleistende Vertreter nur insoweit unterhalten, als dies zur Erbringung der vorübergehenden Dienstleistungen erforderlich ist. Von der Begründung der Kanzleieinrichtung haben sie die Patentanwaltskammer schriftlich zu verständigen.
 
 ## § 16c
-<!-- {"label":"§ 16c","id":"NOR40152791","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 16c","id":"NOR40214210","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
-§ 16c. (1) Bei Ausübung des freien Dienstleistungsverkehrs unterliegt der dienstleistende Patentanwalt der Aufsicht der Patentanwaltskammer.
-(2) Bestehen im Herkunftsstaat berufsständische Organisationen mit Disziplinargewalt über den dienstleistenden Patentanwalt, hat die Patentanwaltskammer ein Disziplinarvergehen bei diesen Organisationen zur Anzeige zu bringen.
-(3) Bestehen im Herkunftsstaat keine berufsständischen Organisationen mit Disziplinargewalt über den dienstleistenden Patentanwalt, unterliegt dieser der Disziplinarbehandlung durch den Disziplinarrat in sinngemäßer Anwendung des V. Abschnitts. Disziplinarstrafen und einstweilige Maßnahmen, die die Berufsausübung beschränken, dürfen nur mit Wirksamkeit für das Inland ausgesprochen werden. An die Stelle der Disziplinarstrafen gemäß § 48 Abs. 1 lit. c und d tritt das Verbot, die Dienstleistungen im Inland zu erbringen.
+§ 16c. (1) Bei Ausübung des freien Dienstleistungsverkehrs unterliegt der dienstleistende Vertreter der Aufsicht der Patentanwaltskammer.
+(2) Bestehen im Herkunftsstaat berufsständische Organisationen mit Disziplinargewalt über den dienstleistenden Vertreter, hat die Patentanwaltskammer ein Disziplinarvergehen bei diesen Organisationen zur Anzeige zu bringen.
+(3) Bestehen im Herkunftsstaat keine berufsständischen Organisationen mit Disziplinargewalt über den dienstleistenden Vertreter, unterliegt dieser der Disziplinarbehandlung durch den Disziplinarrat in sinngemäßer Anwendung des V. Abschnitts. Disziplinarstrafen und einstweilige Maßnahmen, die die Berufsausübung beschränken, dürfen nur mit Wirksamkeit für das Inland ausgesprochen werden. An die Stelle der Disziplinarstrafen gemäß § 48 Abs. 1 lit. c und d tritt das Verbot, die Dienstleistungen im Inland zu erbringen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40152792","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 17","id":"NOR40214211","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
 § 17. (1) Der Patentanwalt ist verpflichtet, die übernommenen Vertretungen mit Gewissenhaftigkeit zu führen und die Interessen seiner Partei mit Eifer und Treue zu wahren. Er ist befugt, alles, was er nach dem Gesetz zur Vertretung seiner Partei für dienlich erachtet, unumwunden vorzubringen und ihre Angriffs- und Verteidigungsmittel in jeder Weise zu gebrauchen, welche seiner Vollmacht, seinem Gewissen und den Gesetzen nicht widerstreiten.
-(2) Er ist insbesondere zur Verschwiegenheit über die ihm in seiner Eigenschaft als Patentanwalt anvertrauten Angelegenheiten verpflichtet und darf hinsichtlich dieser Angelegenheiten auch die Aussage als Zeuge vor den Gerichten und vor den Verwaltungsbehörden verweigern.
+(2) Er ist insbesondere zur Verschwiegenheit über die ihm in seiner Eigenschaft als Patentanwalt anvertrauten Angelegenheiten verpflichtet und darf hinsichtlich dieser Angelegenheiten auch die Aussage als Zeuge vor den Gerichten und vor den Verwaltungsbehörden verweigern. Gleiches gilt für die Gesellschafter sowie die Mitglieder der durch Gesetz oder Gesellschaftsvertrag vorgesehenen Aufsichtsorgane einer Patentanwalts-Gesellschaft.
 (3) Die Bestimmung des Abs. 2 hat sinngemäß auch auf Patentanwaltsanwärter und sonstige Angestellte des Patentanwaltes Anwendung zu finden.
 
 ## § 18
@@ -229,9 +240,9 @@ Ferner muss er eine der Art und dem Umfang des Risikos angemessene Berufshaftpfl
 (2) Der Patentanwalt hat in seinem Verhalten und insbesondere bei Ausübung seines Berufes auf die Ehre und Würde seines Standes Bedacht zu nehmen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12027640","since":"1967-07-07"} -->
+<!-- {"label":"§ 19","id":"NOR40214212","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
-§ 19. Soweit der Patentanwalt nicht gemäß § 23 zur Übernahme einer Vertretung verpflichtet ist, kann er die übernommene Vertretung jederzeit kündigen. Er bleibt jedoch in diesem Fall verpflichtet, durch zwei Monate von der Zustellung der Kündigung an für die gekündigte Partei Vertretungshandlungen so weit vorzunehmen, als diese nötig sind, um die Partei vor Rechtsnachteilen zu bewahren.
+§ 19. Soweit der Patentanwalt nicht gemäß § 23 zur Übernahme einer Vertretung verpflichtet ist, kann er die übernommene Vertretung jederzeit kündigen. Er bleibt jedoch in diesem Fall verpflichtet, durch 14 Tage von der Zustellung der Kündigung an für die gekündigte Partei Vertretungshandlungen so weit vorzunehmen, als diese nötig sind, um die Partei vor Rechtsnachteilen zu bewahren.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12027641","since":"1967-07-07"} -->
@@ -246,12 +257,12 @@ Ferner muss er eine der Art und dem Umfang des Risikos angemessene Berufshaftpfl
 § 21. Der Patentanwalt ist verpflichtet, über seine Tätigkeit jene Bücher und Aufzeichnungen zu führen, die nötig sind, um erforderlichenfalls die klaglose Fortführung oder Abwicklung seiner Tätigkeit durch einen Stellvertreter oder Nachfolger zu ermöglichen.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40022748","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
+<!-- {"label":"§ 21a","id":"NOR40214213","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
 § 21a. (1) Jeder Patentanwalt ist verpflichtet, vor seiner Eintragung in die Liste der Patentanwälte dem Vorstand der Patentanwaltskammer nachzuweisen, dass zur Deckung der aus seiner Berufstätigkeit gegen ihn entstehenden Schadenersatzansprüche eine Haftpflichtversicherung bei einem zum Geschäftsbetrieb in Österreich berechtigten Versicherer besteht. Er hat die Versicherung während der Dauer seiner Berufstätigkeit aufrechtzuerhalten und dies der Patentanwaltskammer auf Verlangen nachzuweisen.
 (2) Kommt der Patentanwalt seiner Verpflichtung zur Aufrechterhaltung der Haftpflichtversicherung trotz Aufforderung durch den Vorstand der Patentanwaltskammer nicht nach, so hat ihm der Vorstand bis zur Erbringung des Nachweises über die Erfüllung dieser Verpflichtung die Ausübung des Patentanwaltsberufs zu untersagen.
 (3) Die Mindestversicherungssumme hat insgesamt 400 000 Euro für jeden Versicherungsfall zu betragen. Bei einer Patentanwalts-Partnerschaft muss die Versicherung auch Schadenersatzansprüche decken, die gegen einen Patentanwalt auf Grund seiner Gesellschafterstellung bestehen.
-(4) Bei einer Patentanwalts-Gesellschaft in Form einer Gesellschaft mit beschränkter Haftung muss die Mindestversicherungssumme insgesamt 2 400 000 Euro für jeden Versicherungsfall betragen. Wird die Berufshaftplichtversicherung nicht oder nicht im vorgeschriebenen Umfang unterhalten, so haften neben der Gesellschaft auch die Patentanwalts-Gesellschafter unabhängig davon, ob ihnen ein Verschulden vorzuwerfen ist, persönlich in Höhe des fehlenden Versicherungsschutzes.
+(4) Bei einer Patentanwalts-Gesellschaft in Form einer Gesellschaft mit beschränkter Haftung oder einer Patentanwalts-Partnerschaft, deren einziger Komplementär eine Gesellschaft mit beschränkter Haftung ist, muss die Mindestversicherungssumme insgesamt 2 400 000 € für jeden Versicherungsfall betragen. Wird die Berufshaftplichtversicherung nicht oder nicht im vorgeschriebenen Umfang unterhalten, so haften neben der Gesellschaft auch die Gesellschafter gemäß § 29a Z 1 lit. a unabhängig davon, ob ihnen ein Verschulden vorzuwerfen ist, persönlich in Höhe des fehlenden Versicherungsschutzes.
 (5) Der Ausschluss oder eine zeitliche Begrenzung der Nachhaftung des Versicherers ist unzulässig.
 (6) Die Versicherer sind verpflichtet, der Patentanwaltskammer unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen der Patentanwaltskammer über solche Umstände Auskunft zu erteilen, und zwar bei sonstigem Fortbestand der Deckungspflicht des Versicherers bis zwei Wochen nach der Verständigung.
 
@@ -282,9 +293,11 @@ Ferner muss er eine der Art und dem Umfang des Risikos angemessene Berufshaftpfl
 (3) Die Patentanwaltskammer hat die vergüteten Beträge zur Unterstützung von erwerbsunfähigen oder unverschuldet in Not geratenen Patentanwälten, von überlebenden Ehegatten oder eingetragenen Partnern und von Waisen nach Patentanwälten oder für andere humanitäre Standeszwecke sowie für Aus- und Weiterbildungsmaßnahmen der Patentanwälte und Patentanwaltsanwärter zu verwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40152794","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 25","id":"NOR40214214","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
-§ 25. Die Wahl und Änderung des Kanzleisitzes steht dem Patentanwalt frei. Er hat jedoch die eingetretene Änderung des Sitzes binnen drei Tagen der Patentanwaltskammer anzuzeigen. Diese hat hiervon dem Patentamt unverzüglich Mitteilung zu machen und auf Kosten des betreffenden Patentanwalts die Kundmachung der Sitzverlegung im „Patentblatt“ zu veranlassen sowie im Internet auf der Homepage der Patentanwaltskammer (http://www.oepak.at) unverzüglich und allgemein zugänglich zu veröffentlichen.
+§ 25. Der Kanzleisitz (Niederlassung) des Patentanwalts oder der Patentanwalts-Gesellschaft ist das österreichische Büro oder die österreichische Geschäftsstelle, in dem alle personellen und organisatorischen Voraussetzungen zur Ausübung des Patentanwaltsberufs geschaffen sind und welches zumindest von einem Beschäftigten oder Ermächtigten dauerhaft betrieben wird, ohne dass dieser Beschäftigte oder Ermächtigte zur Ausübung patentanwaltlicher Dienstleistungen befugt ist, sofern er nicht selbst die Befugnis zur Ausübung des patentanwaltlichen Berufs besitzt. Die Erteilung einer bloßen Zustellbevollmächtigung allein begründet keinen Kanzleisitz.
+(2) Die Wahl und Änderung des Kanzleisitzes steht dem Patentanwalt oder der Patentanwalts-Gesellschaft frei. Die eingetretene Änderung dieses Sitzes ist jedoch binnen drei Tagen der Patentanwaltskammer anzuzeigen. Diese hat hiervon dem Patentamt unverzüglich Mitteilung zu erstatten und die Kundmachung der Sitzverlegung im Internet auf der Homepage der Patentanwaltskammer (http://www.oepak.at) unverzüglich und allgemein zugänglich zu veröffentlichen.
+(3) Die Möglichkeit der freien Wahl des Wohnsitzes des Patentanwalts oder des satzungsmäßigen Sitzes der Patentanwalts-Gesellschaft wird durch die Bestimmungen über den Kanzleisitz nicht beschränkt.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR40113618","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
@@ -329,30 +342,28 @@ Beantragen sie neuerlich die Eintragung in die Liste der Patentanwälte, so sind
 (3) Wurde einem Angestellten das Einschreiten als Vertreter seines Patentanwaltes gemäß Abs. 2 rechtskräftig untersagt, so hat die Patentanwaltskammer den Ausweis dieses Angestellten einzuziehen.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR40113619","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 29a","id":"NOR40214215","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
 § 29a. Bei Gesellschaften zur Ausübung des Patentanwaltsberufs müssen jederzeit folgende Erfordernisse erfüllt sein:
 - 1. Gesellschafter dürfen nur sein:
-  - a) Patentanwälte,
-  - b) Ehegatten oder eingetragene Partner und Kinder eines der Gesellschaft angehörenden Patentanwalts,
-  - c) ehemalige Patentanwälte, die auf die Ausübung des Patentanwaltsberufs verzichtet haben und die im Zeitpunkt des Verzichts Gesellschafter waren oder deren Kanzlei von der Gesellschaft fortgeführt wird,
-  - d) der überlebende Ehegatte oder eingetragene Partner und Kinder eines verstorbenen Patentanwalts, wenn dieser bei seinem Ableben Gesellschafter war oder wenn der überlebende Ehegatte oder eingetragene Partner oder die Kinder die Gesellschaft mit einem Patentanwalt zur Fortführung der Kanzlei eingehen,
-  - e) von einem oder mehreren Gesellschaftern errichtete österreichische Privatstiftungen, deren ausschließlicher Stiftungszweck die Unterstützung der in den lit. a bis d genannten Personen ist.
-- 2. Patentanwälte dürfen der Gesellschaft nur als persönlich haftende Gesellschafter oder bei Gesellschaften mit beschränkter Haftung als zur Vertretung und Geschäftsführung befugte Gesellschafter angehören. Die in der Z 1 lit. b bis e genannten Gesellschafter dürfen der Gesellschaft nur als Kommanditisten, als Gesellschafter ohne Vertretungs- und Geschäftsführungsbefugnis oder nach Art eines stillen Gesellschafters angehören. Andere Personen als Gesellschafter dürfen am Umsatz oder Gewinn der Gesellschaft nicht beteiligt sein.
-- 3. Die Einstellung der Ausübung des Patentanwaltsberufs (§ 48 Abs. 1 lit. c) hindert nicht die Zugehörigkeit zur Gesellschaft, wohl aber die Vertretung und Geschäftsführung.
-- 4. Ehegatten oder eingetragene Partner (Z 1 lit. b) können der Gesellschaft nur für die Dauer der Ehe oder der eingetragenen Partnerschaft, Kinder (Z 1 lit. b und d) nur bis zur Vollendung des 35. Lebensjahres sowie darüber hinaus, solange sie sich auf die Erlangung des Patentanwaltsberufs vorbereiten, angehören.
-- 5. Alle Gesellschafter müssen ihre Rechte im eigenen Namen und für eigene Rechnung innehaben; die treuhändige Übertragung und Ausübung von Gesellschaftsrechten ist unzulässig.
-- 6. Die Tätigkeit der Gesellschaft muss auf die Ausübung des Patentanwaltsberufs einschließlich der erforderlichen Hilfstätigkeiten und der Verwaltung des Gesellschaftsvermögens beschränkt sein.
-- 7. Am Sitz der Gesellschaft muss zumindest ein Patentanwalts-Gesellschafter seinen Kanzleisitz haben. Für die Errichtung von Zweigniederlassungen gilt § 25a sinngemäß.
-- 8. Patentanwälte dürfen nur einer Gesellschaft angehören; der Gesellschaftsvertrag kann jedoch vorsehen, dass ein der Gesellschaft angehörender Patentanwalt den Patentanwaltsberuf auch außerhalb der Gesellschaft ausüben darf. Die Beteiligung von Patentanwalts-Gesellschaften an anderen Zusammenschlüssen zur gemeinschaftlichen Berufsausübung ist unzulässig.
-- 9. Alle der Gesellschaft angehörenden Patentanwälte müssen allein zur Vertretung und zur Geschäftsführung befugt sein. Alle anderen Gesellschafter müssen von der Vertretung und Geschäftsführung ausgeschlossen sein.
-- 10. In einer Patentanwalts-Gesellschaft in Form einer Gesellschaft mit beschränkter Haftung dürfen andere Personen als Patentanwalts-Gesellschafter nicht zum Geschäftsführer bestellt werden. In einer Patentanwalts-Gesellschaft können Prokura und Handlungsvollmacht nicht wirksam erteilt werden.
-- 11. Bei der Willensbildung der Gesellschaft muss Patentanwälten ein bestimmender Einfluss zukommen. Die Ausübung des Mandats durch den der Gesellschaft angehörenden Patentanwalt darf nicht an eine Weisung oder eine Zustimmung der Gesellschafter (Gesellschafterversammlung) gebunden werden.
+  - a) Patentanwälte, die in Österreich niedergelassen sind,
+  - b) Rechtsnachfolger eines verstorbenen Gesellschafters gemäß lit. a, wenn dieser im Zeitpunkt seines Ablebens Gesellschafter war, und Gesellschafter gemäß lit. a, die auf die Ausübung ihres Berufes verzichtet haben und die im Zeitpunkt ihres Verzichts Gesellschafter waren oder deren Kanzlei von der Gesellschaft fortgeführt wird, für die Zeit von längstens 3 Jahren, innerhalb der sie ihre Beteiligung an zulässige Gesellschafter gemäß lit. a abzugeben haben,
+  - c) Ehepartner oder eingetragene Partner oder Kinder als Rechtsnachfolger von Todes wegen eines der Gesellschaft zum Zeitpunkt seines Ablebens angehörigen Gesellschafters bis zum 30. Lebensjahr oder bis 10 Jahre nach dem Zeitpunkt des Ablebens, je nachdem welches Ereignis später eintritt, sofern sich diese Rechtsnachfolger binnen eines Jahres ab der Rechtsnachfolge als Anwärter auf einen Beruf gemäß lit. a vorbereiten.
+  - d) Gesellschaften mit beschränkter Haftung, wenn sie einziger Komplementär einer Patentanwalts-Partnerschaft in Form einer Kommanditgesellschaft sind.
+- 2. Ausgenommen den Fall einer Patentanwalts-Partnerschaft, deren einziger Komplementär eine Gesellschaft mit beschränkter Haftung ist, dürfen Patentanwälte der Gesellschaft nur als persönlich haftende Gesellschafter oder bei Gesellschaften mit beschränkter Haftung als zur Vertretung und Geschäftsführung befugte Gesellschafter angehören. Die in der Z 1 lit. b und c genannten Gesellschafter dürfen der Gesellschaft nur als Kommanditisten, als Gesellschafter ohne Vertretungs- und Geschäftsführungsbefugnis oder nach Art eines stillen Gesellschafters angehören. Andere Personen als Gesellschafter und bei der Patentanwalts-Gesellschaft angestellte Angehörige des in Z 1 lit. a genannten Berufes dürfen am Umsatz oder Gewinn der Gesellschaft nicht beteiligt sein.
+- 3. Die vorübergehende Einstellung der Ausübung des Berufs eines Gesellschafters gemäß Z 1 lit. a hindert nicht die Zugehörigkeit zur Gesellschaft, wohl aber die Vertretung und Geschäftsführung.
+- 4. Alle Gesellschafter müssen ihre Rechte im eigenen Namen und für eigene Rechnung innehaben; die treuhändige Übertragung und Ausübung von Gesellschaftsrechten ist unzulässig.
+- 5. Am Kanzleisitz der Gesellschaft muss zumindest ein Patentanwalts-Gesellschafter seinen Kanzleisitz haben. Für die Errichtung von Zweigniederlassungen gilt § 25a sinngemäß.
+- 6. Die Gesellschafter gemäß Z 1 lit. a dürfen nur einer Patentanwalts-Gesellschaft in Österreich angehören; dem steht die Beteiligung sowohl als Kommanditist einer Patentanwalts-Partnerschaft, deren einziger Komplementär eine Gesellschaft mit beschränkter Haftung ist, als auch als Gesellschafter der betreffenden Komplementär-Gesellschaft mit beschränkter Haftung nicht entgegen. Der Gesellschaftsvertrag kann jedoch vorsehen, dass ein der Gesellschaft angehörender Gesellschafter seinen Beruf auch außerhalb der Gesellschaft ausüben darf. Die Beteiligung von Patentanwalts-Gesellschaften an anderen Zusammenschlüssen zur gemeinschaftlichen Berufsausübung ist unzulässig.
+- 7. Alle der Gesellschaft angehörenden Patentanwälte müssen allein zur Vertretung und zur Geschäftsführung befugt sein. Alle anderen Gesellschafter müssen von der Vertretung und Geschäftsführung ausgeschlossen sein.
+- 8. In einer Patentanwalts-Gesellschaft in Form einer Gesellschaft mit beschränkter Haftung dürfen andere Personen als Gesellschafter gemäß Z 1 lit. a nicht zum Geschäftsführer bestellt werden. In einer Patentanwalts-Gesellschaft können Prokura und Handlungsvollmacht nicht wirksam erteilt werden.
+- 9. Die Ausübung des Mandats durch einen Gesellschafter gemäß Z 1 lit. a darf nicht an eine Weisung oder eine Zustimmung anderer Gesellschafter (Gesellschafterversammlung) gebunden werden. Alle Gesellschafter dürfen nur im Rahmen ihrer eigenen Befugnis handeln.
+- 10. Ist eine Gesellschaft mit beschränkter Haftung einziger persönlich haftender Gesellschafter einer Patentanwalts-Partnerschaft (Komplementär-Gesellschaft mit beschränkter Haftung), so gelten für diese die Bestimmungen für die Patentanwalts-Gesellschaft in Form einer Gesellschaft mit beschränkter Haftung sinngemäß mit der Maßgabe, dass der Geschäftsgegenstand der Komplementär-Gesellschaft mit beschränkter Haftung auf die Wahrnehmung der Aufgaben als Gesellschafter der Kommanditgesellschaft und die Verwaltung des Gesellschaftsvermögens einschließlich der dazu erforderlichen Hilfstätigkeiten beschränkt sein muss und die Komplementär-Gesellschaft nicht zur selbständigen Ausübung des Patentanwaltsberufs befugt ist. Geschäftsführer der Komplementär-Gesellschaft mit beschränkter Haftung dürfen nur Gesellschafter gemäß Z 1 lit. a sein, die auch Kommanditisten der Kommanditgesellschaft sind.
 
 ## § 29b
-<!-- {"label":"§ 29b","id":"NOR40022756","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
+<!-- {"label":"§ 29b","id":"NOR40214216","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
-§ 29b. (1) Jeder der Gesellschaft angehörende Patentanwalt hat für die Einhaltung der Bestimmungen des § 29a und der Anmeldungspflicht nach § 1a Abs. 2 und 3 zu sorgen, insbesondere durch eine entsprechende Gestaltung des Gesellschaftsvertrags; er darf auch keine diesen Bestimmungen widersprechende tatsächliche Übung einhalten.
+§ 29b. (1) Jeder der Gesellschafter gemäß § 29a Z 1 lit. a hat für die Einhaltung der Bestimmungen des § 29a und der Anmeldungspflicht nach § 1a Abs. 2 und 3 zu sorgen, insbesondere durch eine entsprechende Gestaltung des Gesellschaftsvertrags; er darf auch keine diesen Bestimmungen widersprechende tatsächliche Übung einhalten.
 (2) Er ist für die Erfüllung seiner Berufs- und Standespflichten persönlich verantwortlich; diese Verantwortung kann weder durch den Gesellschaftsvertrag noch durch Beschlüsse der Gesellschafter oder Geschäftsführungsmaßnahmen eingeschränkt oder aufgehoben werden.
 
 ## § 29c
@@ -396,7 +407,7 @@ Beantragen sie neuerlich die Eintragung in die Liste der Patentanwälte, so sind
 - c) die Hauptversammlung.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40152796","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 34","id":"NOR40214217","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
 § 34. (1) Die Hauptversammlung ist die Versammlung der Kammermitglieder. Sie ist vom Präsidenten, so oft dieser es für nötig findet, jedoch mindestens einmal jährlich, mittels eingeschriebenen Briefes oder in sonst nachweisbarer Weise einzuberufen. Auf Verlangen von vier Vorstandsmitgliedern einschließlich der Ersatzmitglieder oder eines Fünftels der Kammermitglieder muss die Hauptversammlung einberufen werden. Sie ist innerhalb von vier Wochen nach Stellung dieses Verlangens abzuhalten.
 (2) Die Hauptversammlung ist zur Wahrung der der Patentanwaltskammer zustehenden Rechte berufen. Sie ist insbesondere zuständig für
@@ -410,20 +421,21 @@ Beantragen sie neuerlich die Eintragung in die Liste der Patentanwälte, so sind
 - h) die Errichtung und Führung eines Versorgungsfonds und eines Unterstützungsfonds für die Kammerangehörigen und deren Hinterbliebene. Diese Fonds besitzen keine Rechtspersönlichkeit;
 sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 - i) die Erlassung einer Dienstordnung für das Kammeramt (§ 38), die den öffentlichen Interessen vom Gesichtspunkt der durch die Patentanwaltskammer zu besorgenden Aufgaben nicht entgegenstehen darf,
-- j) die Schaffung von Einrichtungen zur Versorgung ihrer Mitglieder und deren Angehörigen für den Fall der Krankheit, die die Voraussetzungen des § 5 GSVG, BGBl. Nr. 560/1978, erfüllen. Diese Einrichtungen können auch in einer von der Patentanwaltskammer abgeschlossenen vertraglichen Gruppenversicherung bestehen.
+- j) die Schaffung von Einrichtungen zur Versorgung ihrer Mitglieder und deren Angehörigen für den Fall der Krankheit, die die Voraussetzungen des § 5 GSVG, BGBl. Nr. 560/1978, erfüllen. Diese Einrichtungen können auch in einer von der Patentanwaltskammer abgeschlossenen vertraglichen Gruppenversicherung bestehen;
+- k) die Erlassung einer Richtlinie für die Ausstellung und die Ausgabe von zertifizierten Ausweiskarten sowie die Überwachung ihrer Verwendung einschließlich der Höhe und der Art der notwendigen Gebühren.
 (3) Die gemäß Abs. 2 lit. e zu bestellenden Rechnungsprüfer werden für die Dauer von drei Jahren gewählt. Sie dürfen weder Mitglieder noch Ersatzmitglieder des Vorstandes sein.
 (4) Die Geschäftsordnungen der Kammer und des Vorstands sowie die Umlagenordnung, der Jahresvoranschlag und der Rechnungsabschluss bedürfen der Genehmigung des Präsidenten des Patentamts als Leiter der Zentralbehörde für den gewerblichen Rechtsschutz; die Genehmigung ist zu erteilen, wenn die zu genehmigenden Akte nicht gesetzwidrig sind. Die genehmigten Geschäftsordnungen und die Umlagenordnung sind auf Kosten der Patentanwaltskammer im Patentblatt kundzumachen.
 (5) Die Hauptversammlung ist nur bei Anwesenheit von wenigstens einem Drittel der Kammermitglieder beschlußfähig. Die Beschlüsse über die Erlassung oder Änderung der Geschäftsordnungen (Abs. 2 lit. a) sowie über den Verlust eines Mandates (Abs. 2 lit. g) bedürfen der Zweidrittelmehrheit, alle anderen Beschlüsse der absoluten Stimmenmehrheit der bei der Abstimmung anwesenden Kammermitglieder. Der Vorsitzende hat sich der Stimme zu enthalten. Bei Stimmengleichheit gilt der Antrag als abgelehnt.
 (6) Im Fall der Beschlussunfähigkeit der Hauptversammlung hat unter Hinweis darauf deren neuerliche Einberufung mit gleicher Tagesordnung für einen höchstens zwei Wochen später liegenden Termin zu erfolgen. Hiezu sind alle Kammermitglieder nachweislich (Abs. 1) zu laden. Sie kann aber auch mit einer mindestens halbstündigen Zuwartefrist am selben Tag durchgeführt werden. Diese Hauptversammlung ist ohne Rücksicht auf die Zahl der Anwesenden beschlussfähig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40096013","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 35","id":"NOR40214218","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
 § 35. (1) Der Vorstand besteht aus dem Präsidenten, dem Vizepräsidenten und drei weiteren Vorstandsmitgliedern. Die Einberufung des Vorstandes erfolgt durch den Präsidenten, bei seiner Verhinderung durch den Vizepräsidenten; die Beschlußfähigkeit des Vorstandes ist bei Anwesenheit von fünf Mitgliedern (Ersatzmitgliedern) gegeben.
 (2) In den Wirkungskreis des Vorstandes fallen alle Angelegenheiten, die nicht durch dieses Gesetz ausdrücklich einem anderen Organ zugewiesen sind, jedenfalls
-- a) die Führung der Liste der Patentanwälte, der Liste der Patentanwalts-Gesellschaften und des Meldeverzeichnisses der dienstleistenden Patentanwälte sowie die Entscheidung über die Eintragung in diese;
+- a) die Führung der Liste der Patentanwälte, der Liste der Patentanwalts-Gesellschaften und des Meldeverzeichnisses der dienstleistenden Vertreter sowie die Entscheidung über die Eintragung in diese;
 - b) die Führung der Liste der Patentanwaltsanwärter (§ 27 Abs. 2) und die Entscheidung über die Eintragung in diese (§ 27 Abs. 2 und 4);
-- c) die Aufsicht über die Erfüllung der den Kammermitgliedern obliegenden Pflichten (§ 31) und die Disziplinaraufsicht über dienstleistende Patentanwälte (§ 16c);
+- c) die Aufsicht über die Erfüllung der den Kammermitgliedern obliegenden Pflichten (§ 31) und die Disziplinaraufsicht über dienstleistende Vertreter (§ 16c);
 - d) die Erlassung von Richtlinien zur Ausübung des Patentanwaltsberufs, zur Überwachung der Pflichten des Patentanwalts und für die Ausbildung von Patentanwaltsanwärtern unter Bedachtnahme auf die Anrechenbarkeit ihrer praktischen Verwendung;
 - e) die Erstattung des Vorschlages für die Bestellung der dem Patentanwaltsstand angehörenden Mitglieder und Ersatzmitglieder der Prüfungskommission (§ 9 Abs. 2);
 - f) die Erstattung von Gutachten über die Angemessenheit eines Honorars;
@@ -520,7 +532,7 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 (2) Wer die Eintragung in die Liste der Patentanwälte oder der Patentanwaltsanwärter ungeachtet eines der Eintragung entgegenstehenden Hindernisses (§ 2 und § 4 Abs. 2) erschlichen hat, ist gleichfalls nach den Bestimmungen dieses Abschnittes zu behandeln. In diesem Fall finden die Bestimmungen über die Verjährung (§ 46) keine Anwendung.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40152798","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 48","id":"NOR40214219","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
 § 48. (1) Disziplinarstrafen sind:
 - a) der schriftliche Verweis;
@@ -529,7 +541,7 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 - d) Ausschluß von der Ausübung des Patentanwaltsberufes oder von der Praxis als Patentanwaltsanwärter.
 (2) Art und Ausmaß der Strafe sind nach der Größe des Verschuldens und der daraus entstandenen Nachteile zu bestimmen.
 (3) Die im Abs. 1 lit. b und c genannten Strafen können auch nebeneinander verhängt werden.
-(4) Jede in Rechtskraft erwachsene Disziplinarstrafe ist in der Liste der Patentanwälte, im Meldeverzeichnis der dienstleistenden Patentanwälte oder in der Liste der Patentanwaltsanwärter vorzumerken. Rechtskräftige Disziplinarstrafen nach Abs. 1 lit. c und d oder nach § 16c Abs. 3 sind dem Patentamt mitzuteilen. Werden derartige Disziplinarstrafen über einen Patentanwalt verhängt, so sind sie auf Kosten des betreffenden Patentanwalts in der im § 6 Abs. 2 angegebenen Weise zu veröffentlichen.
+(4) Jede in Rechtskraft erwachsene Disziplinarstrafe ist in der Liste der Patentanwälte, im Meldeverzeichnis der dienstleistenden Vertreter oder in der Liste der Patentanwaltsanwärter vorzumerken. Rechtskräftige Disziplinarstrafen nach Abs. 1 lit. c und d oder nach § 16c Abs. 3 sind dem Patentamt mitzuteilen. Werden derartige Disziplinarstrafen verhängt, so sind sie in der im § 6 Abs. 2 angegebenen Weise zu veröffentlichen.
 (5) Vormerkungen gemäß Abs. 1 lit. a und b sind nach fünf Jahren und jene gemäß Abs. 1 lit. c und § 16c Abs. 3 nach zehn Jahren zu löschen. Der betroffene Patentanwalt oder Patentanwaltsanwärter ist hiervon zu verständigen.
 
 ## § 49
@@ -706,12 +718,12 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 (6) Wird der Patentanwalt im wiederaufgenommenen Verfahren freigesprochen oder zu einer milderen Strafe verurteilt, so sind etwa bereits entrichtete Geldstrafen und Kostenersätze in entsprechendem Ausmaß dem Patentanwalt rückzuerstatten.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40096017","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 76","id":"NOR40214220","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
 **ABSCHNITT VI**
 **Schutz der Berufsbezeichnung „Patentanwalt“**
 § 76. (1) Wer sich vorbehaltlich des Abs. 2 der Berufsbezeichnung „Patentanwalt“ bedient, ohne in die Liste der Patentanwälte eingetragen zu sein, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 4 360 € zu bestrafen.
-(2) Dienstleistende Patentanwälte, die auf Grund ausländischer Vorschriften die Berufsbezeichnung „Patentanwalt“ zu führen berechtigt sind, dürfen in Österreich diese Berufsbezeichnung nur mit den in § 16b Abs. 3 erster Satz enthaltenen zusätzlichen Hinweisen führen.
+(2) Dienstleistende Vertreter, die auf Grund ausländischer Vorschriften die Berufsbezeichnung „Patentanwalt“ oder eine andere vergleichbare Bezeichnung zu führen berechtigt sind, dürfen in Österreich diese Berufsbezeichnung nur mit den in § 16b Abs. 3 erster Satz enthaltenen zusätzlichen Hinweisen führen.
 (3) Von der Einleitung eines Verfahrens gemäß Abs. 1 ist die Patentanwaltskammer zu verständigen. Ihr kommt Parteistellung im Sinn des § 8 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, zu. Gegen die Einstellung des Verfahrens steht ihr die Berufung zu. § 56 Abs. 3 des Verwaltungsstrafgesetzes 1991 findet hiebei Anwendung.
 
 ## § 77
@@ -728,6 +740,15 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 **Übergangs- und Schlussbestimmungen**
 § 77a. Die Zuständigkeit zur Weiterführung der mit Ablauf des 31. Dezember 2013 anhängigen Verfahren des Disziplinarsenates geht auf das Verwaltungsgericht des Landes über.
 
+## § 77b
+<!-- {"label":"§ 77b","id":"NOR40214223","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
+
+§ 77b. Personen, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 39/2019
+- 1. ihre Praxis gemäß § 3 begonnen haben, oder
+- 2. die Patentanwaltsprüfung abgelegt haben, oder
+- 3. in die Liste der Patentanwälte eingetragen waren,
+können auch ohne Vorliegen der Voraussetzungen des § 2 Abs. 1 lit. h in die Liste der Patentanwälte eingetragen werden. Für staatlich befugte und beeidete Ziviltechniker, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 39/2019 ihre Praxis gemäß § 3 begonnen haben, ist § 3 Abs. 1 lit. b in der vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 39/2019 geltenden Fassung anzuwenden.
+
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40152786","since":"2014-01-01","amended_by":"BGBl. I Nr. 107/2001"} -->
 
@@ -737,6 +758,11 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 <!-- {"label":"§ 79","id":"NOR40022784","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
 
 § 79. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## § 79a
+<!-- {"label":"§ 79a","id":"NOR40214224","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
+
+§ 79a. Personen, die bei Inkrafttreten des Bundesgesetzes BGBl. I Nr. 39/2019 Gesellschafter von Patentanwalts-Gesellschaften sind und die Erfordernisse gemäß § 29a Z 1 in der Fassung des genannten Bundesgesetzes nicht erfüllen, dürfen für einen Zeitraum von drei Jahren ab Inkrafttreten dieses Bundesgesetzes, in denen sie ihre Beteiligung an zulässige Gesellschafter gemäß § 29a Z 1 lit. a abzugeben haben, Gesellschafter der Patentanwalts-Gesellschaft sein.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40113622","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
@@ -750,10 +776,11 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 (7) §§ 52 und 55 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten mit 1. Jänner 2010 in Kraft.
 
 ## § 80a
-<!-- {"label":"§ 80a","id":"NOR40152814","since":"2013-07-12","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 80a","id":"NOR40214225","since":"2019-05-23","amended_by":"BGBl. I Nr. 39/2019"} -->
 
 § 80a. (1) § 24 Abs. 3 und § 29a in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 (2) § 6 Abs. 2 und 3, § 7 Abs. 4, § 16 Abs. 1 und 3, § 16c Abs. 3, § 17 Abs. 2, § 23 Abs. 1, §§ 25, 26 Abs. 1 und 2, § 34 Abs. 2 lit. c, § 37 Abs. 4, § 48 Abs. 1 lit. c und Abs. 4, §§ 49, 50, 51 Abs. 1 bis 3, §§ 52, 53, 54 Abs. 1 und 2, § 55 Abs. 1 und 2, §§ 56, 58 Abs. 3, § 60 Abs. 2, § 65 Abs. 3, §§ 69, 71, 72, 77, die Überschrift des VIII. Abschnitts, §§ 77a und 81 Z 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft. Zugleich treten § 7a Abs. 1 lit. c und § 81 Z 2 und 4 in der bisher geltenden Fassung außer Kraft.
+(3) § 1a Abs. 2 Z 5, § 2 Abs. 1 lit. d und h sowie Abs. 3, §§ 2a, 3 Abs. 1 bis 3, § 6 Abs. 1 und 2, § 7 Abs. 4, § 8 Abs. 3 bis 5, § 9 Abs. 2 erster Satz, § 11 Abs. 1 und 3, §§ 15 und 15b Abs. 1, §§ 16a bis 16c, 17 Abs. 2, §§ 19, 21a Abs. 4, §§ 25, 29a, 29b Abs. 1, § 34 Abs. 2 lit. k, § 35 Abs. 2 lit. a bis c, § 48 Abs. 4, § 76 Abs. 2, §§ 77b und 79a in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2019 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40152815","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
