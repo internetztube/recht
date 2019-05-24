@@ -91,7 +91,7 @@ sodaß ein spezifischer Gesamtabwasseranfall von nicht größer als 2,5 m3 pro T
 (2) Für einen Abwasserinhaltsstoff der Anlagen A bis C, dessen Emissionswert als produktionsspezifische Fracht festgelegt ist, ergibt sich die höchstzulässige Tagesfracht durch Multiplikation dieses Emissionswertes mit der bei der wasserrechtlichen Bewilligung festzulegenden maximalen Tagesproduktionskapazität eines Betriebes oder einer Anlage gemäß § 1 Abs. 4 bis 6 (ausgedrückt in Tonnen Stickstoff und/oder Phosphor pro Tag in den Fertigprodukten).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12140303","since":"1997-12-03"} -->
+<!-- {"label":"§ 4","id":"NOR40214714","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlagen A bis C ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -105,17 +105,18 @@ sodaß ein spezifischer Gesamtabwasseranfall von nicht größer als 2,5 m3 pro T
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 - 3. Der Emissionswert für den Parameter Nr. 3 der Anlagen B und C gilt als eingehalten, wenn bei fünf zeitlich aufeinanderfolgenden Messungen das arithmetische Mittel der Meßwerte nicht größer ist als der Emissionswert und kein Meßwert größer ist als das 2fache des Emissionswertes. Meßwerte, die – gerechnet vom Probenahmetag – älter sind als zwei Jahre, bleiben unberücksichtigt.
 (4) Erfolgt die Einleitung von Abwasser gemäß § 1 Abs. 1 bis 3 im Wege einer Mischkanalisation (§ 1 Abs. 3 AAEV), so ist ein Meßwert für einen Abwasserparameter der Anlagen A bis C nicht in die Bewertung gemäß Abs. 2 und 3 einzubeziehen, wenn im Probenahmezeitraum Niederschlagswasser in der Mischkanalisation abfließt.
-(5) Probenahme und Analyse für einen Abwasserparameter der Anlagen A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage D enthaltenen Methodenvorschriften durchzuführen.
+(5) Probenahme und Analyse für einen Abwasserparameter der Anlagen A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12140304","since":"1997-12-03"} -->
+<!-- {"label":"§ 5","id":"NOR40214715","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von zehn Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 und 3 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlagen B oder C (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (3) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
+(4) § 4 Abs. 5, Anlage A Pkt. 2, Anlage B Pkt. 2, Anlage B Fußnote i) und Anlage C Pkt. 2 in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage D außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12140305","since":"1997-12-03"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214716","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1 Abs. 1**
@@ -124,7 +125,7 @@ sodaß ein spezifischer Gesamtabwasseranfall von nicht größer als 2,5 m3 pro T
 | Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | A.1 Allgemeine Parameter |
 | 1. | Temperatur | 30 °C | 35 °C |
-| 2. | Fischtoxizität GF | 4 | keine Beeinträchtigungen der |
+| 2. | Fischeitoxizität GF,Ei | 4 | keine Beeinträchtigungen der |
 | a) | biologischen Abbauvorgänge |
 | 3. | Abfiltrierbare Stoffe | 30 mg/l | 150 mg/l |
 | b) |
@@ -151,7 +152,7 @@ sodaß ein spezifischer Gesamtabwasseranfall von nicht größer als 2,5 m3 pro T
 - e) Die Festlegung für den Parameter Chemischer Sauerstoffbedarf erübrigt eine Festlegung für die Parameter Ges. org. geb. Kohlenstoff und Biochemischer Sauerstoffbedarf.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12140306","since":"1997-12-03"} -->
+<!-- {"label":"Anl. 2","id":"NOR40214717","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage B**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2**
@@ -160,7 +161,7 @@ sodaß ein spezifischer Gesamtabwasseranfall von nicht größer als 2,5 m3 pro T
 | Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | B.1 Allgemeine Parameter |
 | 1. | Temperatur | 30 °C | 35 °C |
-| 2. | Fischtoxizität GF a) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| 2. | Fischeitoxizität GF,Ei a) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 | 3. | Abfiltrierbare Stoffe | 50 kg/t | 50 kg/t |
 | b) | c) | c) |
 | 4. | pH-Wert | 6,0–8,5 | 6,0–9,5 |
@@ -194,12 +195,12 @@ sodaß ein spezifischer Gesamtabwasseranfall von nicht größer als 2,5 m3 pro T
 - f) Der Emissionswert gilt für Abwasser aus der Herstellung von phosphorhaltigen Mehrnährstoffdüngern; er bezieht sich auf die Tonne installierte Produktionskapazität (bezogen auf die Tonne N im Fertigprodukt) einer Anlage gemäß § 1 Abs. 5 Z 4 bis 7.
 - g) Der Emissionswert gilt für Abwasser aus der Herstellung von Phosphorsäure; er bezieht sich auf die Tonne installierte Produktionskapazität (bezogen auf die Tonne P im Fertigprodukt) einer Anlage gemäß § 1 Abs. 5 Z 1 bis 3. Aus den bei der Aufkonzentrierung von Phosphorsäure (§ 1 Abs. 5 Z 2) entstehenden Brüden muss Fluor vor der direkten Brüdenkondensation mit einem Wirkungsgrad von größer als 80% entfernt werden.
 - h) Der Emissionswert gilt für Abwasser aus der Herstellung von Phosphorsäure; er bezieht sich auf die Tonne installierte Produktionskapazität (bezogen auf die Tonne P im Fertigprodukt) einer Anlage gemäß § 1 Abs. 5 Z 1 bis 3.
-- i) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich unter Berücksichtigung der Mischungsverhältnisse in der öffentlichen Kanalisation entsprechend ÖNORM B 2503, Sept. 1992, festzulegen.
+- i) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich unter Berücksichtigung der Mischungsverhältnisse in der öffentlichen Kanalisation entsprechend der technischen Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW festzulegen.
 - j) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 - k) Der Emissionswert gilt für Abwasser aus der Herstellung von Phosphorsäure; er bezieht sich auf die Tonne installierte Produktionskapazität (bezogen auf die Tonne P im Fertigprodukt) einer Anlage gemäß § 1 Abs. 5 Z 1 bis 3.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12140307","since":"1997-12-03"} -->
+<!-- {"label":"Anl. 3","id":"NOR40214718","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage C**
 **Emissionsbegrenzungen gemäß § 1 Abs. 3**
@@ -208,7 +209,7 @@ sodaß ein spezifischer Gesamtabwasseranfall von nicht größer als 2,5 m3 pro T
 | Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | C.1 Allgemeine Parameter |
 | 1. | Temperatur | 30 °C | 35 °C |
-| 2. | Fischtoxizität GF | 4 | keine Beeinträchtigungen der |
+| 2. | Fischeitoxizität GF,Ei | 4 | keine Beeinträchtigungen der |
 | a) | biologischen Abbauvorgänge |
 | 3. | Abfiltrierbare Stoffe | 5,0 kg/t | 5,0 kg/t |
 | b), c) |
@@ -250,12 +251,3 @@ sodaß ein spezifischer Gesamtabwasseranfall von nicht größer als 2,5 m3 pro T
 - e) Bei Herstellung von NP/NPK-Formulierungen mit gezielt erhöhter Zugabe von Spurenelementen entsprechend dem konkreten Bedarf der Landwirtschaft ist ein Emissionswert von 16 g/t einzuhalten. Bei zeitlich begrenzter Herstellung derartiger Spezialvolldünger gilt dieser Emissionswert nur im Zeitraum der Spezialvolldüngerherstellung.
 - f) Der Emissionswert bezieht sich auf die Tonne installierte Produktionskapazität (bezogen auf die Tonne N im Fertigprodukt) einer Anlage gemäß § 1 Abs. 6.
 - g) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
-
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12140308","since":"1997-12-03"} -->
-
-**Anlage D**
-**Methodenvorschriften gemäß § 4**
-1. Die Parameter Nr. 2, 5 bis 10 und 12 bis 14 der Anlagen A bis C sind an Hand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen.
-2. Die Parameter Nr. 1, 3, 4 und 11 der Anlagen A bis C sind an Hand einer Stichprobe zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-3. Die Emissionswerte der Parameter Nr. 3, 5 bis 7, 12 und 14 der Anlagen A bis C beziehen sich auf Gesamtgehalte.

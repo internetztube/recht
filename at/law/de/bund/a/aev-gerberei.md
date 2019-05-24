@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus Gerbereien, Lederfabriken und Pelzzurichtereien
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40166323","since":"2014-12-04","amended_by":"BGBl. II Nr. 329/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40214802","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen mit folgenden Tätigkeiten
 - 1. Konservieren von Häuten oder Fellen,
@@ -41,7 +41,7 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 - 3. soweit auf Grund des Marktangebotes und der verfügbaren Verarbeitungskapazität möglich, Einarbeitung von frischer, ungesalzener und sauberer Rohware zwecks Verminderung der Salzbelastung des Abwassers; weiters sind die Möglichkeiten einer mechanischen Entsalzung vor der Weiche soweit möglich auszunutzen; das Abwasser darf nachweislich keine Pestizide aus Häuten oder Fellen enthalten, die in der Richtlinie 2008/105/EG über Umweltqualitätsnormen im Bereich der Wasserpolitik oder in der Verordnung (EG) Nr. 850/2004 über persistente organische Schadstoffe aufgeführt sind oder gemäß der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen als karzinogen, mutagen oder reproduktionstoxisch eingestuft sind. Der Nachweis, dass solche Pestizide im Abwasser nicht enthalten sind, kann dadurch erbracht werden, dass von den Verkäufern Angaben vorliegen, nach denen die verwendeten Häute oder Felle keine solchen Pestizide enthalten.
 - 4. weitestgehender innerbetrieblicher Rückhalt von Feststoffen wie Haaren, Fell-, Fleisch- oder Fetteilen usw.; Verzicht auf die Ableitung vorzerkleinerter Feststoffe mit dem Abwasser; haarerhaltendes Enthaaren in Abhängigkeit von der zu erreichenden Lederqualität;
 - 5. Einsatz solcher Roh-, Arbeits- und Hilfsstoffe sowie Herstellungsverfahren, die eine weitestgehende Wieder- oder Mehrfachverwendung der im Abwasser enthaltenen Roh-, Arbeits- und Hilfsstoffe oder der Herstellungsrückstände erlauben (zB Salze, Säuren, Gerbstoffe, Farbstoffe); Einsatz von Roh-, Arbeits- oder Hilfsstoffen mit hohem Ausbeutegrad (hochauszehrende Stoffe); Maximierung der Auszehrung und Minimierung des Chemikalieneinsatzes durch Optimierung der Betriebsparameter (pH-Wert, Flotte, Temperatur, Zeit, Fassdrehzahl, usw.); bei Einsatz der Chromgerbung: Anwendung von Gerbeverfahren, die eine Kreislaufführung von Chrom ermöglichen;
-- 6. Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Roh-, Arbeits- und Hilfsstoffe; Auswahl und bevorzugter Einsatz solcher Stoffe, die selbst keine gefährlichen Eigenschaften gemäß § 33b Abs. 2 und 11 WRG 1959 aufweisen, bei denen möglichst keine gefährlichen Reaktionsprodukte aus den Herstellungsverfahren zu erwarten sind und welche bevorzugt durch biologische Abwasserreinigungsverfahren eliminiert werden können; weitestgehender Verzicht auf den Einsatz von halogenhaltigen oder halogenabspaltenden Arbeits- und Hilfsstoffen; weitestgehender Verzicht auf organische Arbeits- und Hilfsstoffe, insbesondere organische Komplexbildner, deren Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Medium nach einer Testdauer von 28 Tagen nicht größer als 80% ist (ÖNORM EN ISO 7827:2013 04 15); Auswahl und Einsatz solcher Biozide, die entsprechend der Bestimmungen der Verordnung (EG) Nr. 528/2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten zugelassen wurden; Einsatz chromfreier Gerbeverfahren, soweit dies auf Grund der eingesetzten Rohstoffe und der angestrebten Produktqualitäten möglich ist; bei Einsatz der Chromgerbung Anwendung chromarmer Gerbeverfahren;
+- 6. Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Roh-, Arbeits- und Hilfsstoffe; Auswahl und bevorzugter Einsatz solcher Stoffe, die selbst keine gefährlichen Eigenschaften gemäß § 33b Abs. 2 und 11 WRG 1959 aufweisen, bei denen möglichst keine gefährlichen Reaktionsprodukte aus den Herstellungsverfahren zu erwarten sind und welche bevorzugt durch biologische Abwasserreinigungsverfahren eliminiert werden können; weitestgehender Verzicht auf den Einsatz von halogenhaltigen oder halogenabspaltenden Arbeits- und Hilfsstoffen; weitestgehender Verzicht auf organische Arbeits- und Hilfsstoffe, insbesondere organische Komplexbildner, deren Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Medium nach einer Testdauer von 28 Tagen nicht größer als 80% ist (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung); Auswahl und Einsatz solcher Biozide, die entsprechend der Bestimmungen der Verordnung (EG) Nr. 528/2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten zugelassen wurden; Einsatz chromfreier Gerbeverfahren, soweit dies auf Grund der eingesetzten Rohstoffe und der angestrebten Produktqualitäten möglich ist; bei Einsatz der Chromgerbung Anwendung chromarmer Gerbeverfahren;
 - 7. gedrosselte oder zeitlich gestaffelte Entleerung von Großbehältern; Einsatz von Ausgleichsbecken zur Abminderung von hydraulischen und Schmutzfrachtspitzen;
 - 8. bei Indirekteinleitern Einsatz physikalischer, physikalisch-chemischer oder chemischer Abwasserreinigungsverfahren (zB Sedimentation, Siebung, Fällung, Flockung, Oxidation/Reduktion, Filtration, Adsorption, Flotation) an Abwasserteilströmen und am Gesamtabwasser;
 - 9. bei Direkteinleitern Einsatz von Verfahren gemäß Z 8 sowie von biologischen Abwasserreinigungsverfahren zur Entfernung von Kohlenstoffverbindungen und Nitrifikation sowie zur Entfernung von Stickstoff- und Phosphorverbindungen;
@@ -58,7 +58,7 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 und 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40166326","since":"2014-12-04","amended_by":"BGBl. II Nr. 329/2014"} -->
+<!-- {"label":"§ 4","id":"NOR40214803","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -81,10 +81,10 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
   - e. quantitative Erfassung des Monatsmittelwertes des auf die tatsächliche Produktion bezogenen spezifischen Wasserverbrauchs in Wasserwerkstatt bis zur Gerbung sowie in den der Gerbung nachfolgenden Nassprozessschritten und
   - f. quantitative Erfassung des auf die tatsächliche Produktion bezogenen spezifischen jährlichen Chemikalienverbrauchs in den Nassprozessschritten,
 - 2. im Rahmen der Fremdüberwachung: dreimonatliche Messung beim Parameter AOX.
-(5) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(5) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40166327","since":"2014-12-04","amended_by":"BGBl. II Nr. 329/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40214804","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten der Verordnung BGBl. II Nr. 261/2007 rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2, die nach dem 12. Jänner 2000 erstmals wasserrechtlich bewilligt wurde, hat innerhalb von vier Jahren den Emissionsbegrenzungen der Anlage A Abschnitt 2 zu entsprechen. Andere rechtmäßig bestehende Abwassereinleitungen gemäß § 1 Abs. 2, für die bereits eine generelle Anpassungspflicht ausgelöst wurde, haben nur dann innerhalb von vier Jahren den Emissionsbegrenzungen der Anlage A Abschnitt 2 zu entsprechen, wenn es sich um Anlagen gemäß § 33c Abs. 7 Z 1 und 3 WRG 1959 handelt.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft. BGBL. Nr. 184/1991 sowie Abschnitt VI des BGBL. Nr. 537/1993 treten mit Inkraftreten dieser Verordnung außer Kraft. Die Verordnung BGBl. II Nr. 261/2007 tritt mit 1. Oktober 2008 in Kraft.
@@ -92,6 +92,7 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 (4) Für bei Inkrafttreten der Verordnung BGBl. II Nr. 330/2014 rechtmäßig bestehende Einleitungen gemäß § 1 Abs. 1 und 2 gilt Folgendes:
 - 1. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich nicht um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat sie gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von fünf Jahren nach Inkrafttreten der Verordnung den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von vier Jahren nach der Veröffentlichung des Durchführungsbeschlusses der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der Richtlinie 2010/75/EU über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung) (im Folgenden: IE-Richtlinie), ABl. Nr. L 334 vom 17.12.2010 S 17, in der Fassung der Berichtigung ABl. Nr. L 158 vom 19.06.2012 S 25, in Bezug auf das Gerben von Häuten und Fellen (ABl. L 45 vom 16.2.2013, S. 13) den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 - 2. Wurde für die Einleitung bereits einmal eine generelle Anpassungspflicht gemäß § 33c Abs. 1 WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von vier Jahren nach der Veröffentlichung des Durchführungsbeschlusses der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der IE-Richtlinie in Bezug auf das Gerben von Häuten und Fellen den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
+(5) § 1 Abs. 5 Z 6, § 4 Abs. 5, Anlage A A.1, Anlage A Fußnote b), j) und m) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40166330","since":"2014-12-04","amended_by":"BGBl. II Nr. 329/2014"} -->
@@ -101,7 +102,7 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 - 2. Durchführungsbeschluss der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der IE-Richtlinie in Bezug auf das Gerben von Häuten und Fellen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40166328","since":"2014-12-04","amended_by":"BGBl. II Nr. 329/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214805","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Abschnitt 1 Emissionsbegrenzungen gemäß § 1 Abs. 1**
@@ -109,7 +110,7 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 | Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | A.1 Allgemeine Parameter |
 | Temperatur | 30 ºC a) | 30 ºC |
-| Fischtoxizität GF b) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| Fischeitoxizität GF,Ei b) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 | Absetzbare Stoffe c) | 0,3 ml/l | 10 ml/l d) |
 | pH-Wert | 6,5-8,5 | 6,0-9,5 |
 | A.2 Anorganische Parameter |
@@ -131,7 +132,7 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 | Schwerflüchtige lipophile Stoffe | 20 mg/l | 100 mg/l q) |
 | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 - a) Im Einzelfall ist bei der Verarbeitung von Rinderhäuten eine Emissionsbegrenzung bis 35°C zulässig, wenn die spezifische Wärmemenge im Abwasser nicht größer ist als 31.700 MJ/t Rohhaut.
-- b) Der Parameter GF ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung gemäß § 1 Abs. 1, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung gemäß § 1 Abs. 1, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - c) Die Festlegung für den Parameter Absetzbare Stoffe erübrigt eine Festlegung für den Parameter Abfiltrierbare Stoffe.
 - d) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass es zu keinen Ablagerungen infolge einer Einleitung gemäß § 1 Abs. 1 kommt, die den Betrieb der öffentlichen Kanalisations- oder Abwasserreinigungsanlage stören.
 - e) Der Abwasserteilstrom aus der Gerbung (einschließlich der Spülwässer und der Wässer aus der Abwelkung) sowie aus der Lederfaserstoffherstellung ist gesondert zu erfassen und zu reinigen; unbeschadet der Festlegung für das Gesamtabwasser ist im Ablauf aus dieser Teilstromreinigung eine Emissionsbegrenzung von 5,0 mg/l einzuhalten.
@@ -139,10 +140,10 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 - g) Für Abwasser aus Tätigkeiten gemäß § 1 Abs. 1 aus Betrieben und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, gilt zusätzlich eine Emissionsbegrenzung von 1 mg/l im Monatsmittel.
 - h) Die Emissionsbegrenzung ist nur bei Abwasser aus der Färbung von Pelzen (§ 1 Abs. 2 Z 3) vorzuschreiben; sie ist am Teilstrom aus der Beize (einschließlich Spülwasser) einzuhalten.
 - i) Die Emissionsbegrenzung gilt bei einer Abwassertemperatur von größer als 12 °C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Die Abwassertemperatur von 12 °C gilt als unterschritten, wenn bei fünf gleichmäßig über einen Tag verteilten Temperaturmessungen mehr als ein Messwert nicht größer ist als 12 °C.
-- j) Die Emissionsbegrenzung ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage festzulegen (ÖNORM B 2503, August 2012).
+- j) Die Emissionsbegrenzung ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - k) Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - l) Liegt der wasserrechtlichen Bewilligung der biologischen Stufe der Abwasserreinigungsanlage eine Tagesrohzulauffracht von mehr als 150 kg BSB5 zugrunde, so ist die der biologischen Stufe der Abwasserreinigungsanlage zufließende Fracht an TNb um mehr als 75% zu vermindern (Mindestwirkungsgrad). Der Mindestwirkungsgrad bezieht sich auf die der biologischen Stufe der Abwasserreinigungsanlage zufließende bzw. die aus der Abwasserreinigungsanlage abfließende Fracht an TNb eines Tages.
-- m) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (ÖNORM B 2503, August 2012).
+- m) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - n) Bei einer TOC-Zulaufkonzentration der Tagesmischproben von größer als 700 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindestabbauleistung von 90% zulässig. Die Mindestabbauleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
 - o) Bei den Parametern TOC und CSB reicht es aus, wenn entweder der Parameter TOC oder der Parameter CSB überwacht wird.
 - p) Bei einer CSB-Zulaufkonzentration der Tagesmischproben von größer als 2 000 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindestabbauleistung von 90% zulässig. Die Mindestabbauleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
@@ -150,7 +151,7 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 **Abschnitt 2 Zusätzliche oder abweichende Emissionsbegrenzungen gemäß § 1 Abs. 2**
 | Anforderungen an Einleitungen in ein Fließgewässer |
 | A 1 Allgemeine Parameter |
-| Oberflächenspannung | /Dokumente/Bundesnormen/NOR40166328/hauptdokument.img1is.png 60 mN/m r) |
+| Oberflächenspannung | /Dokumente/Bundesnormen/NOR40214805/hauptdokument.img1is.png 60 mN/m r) |
 | A 2 Organische Parameter |
 | TOC | 70 mg/l s) t) u) |
 | CSB | 200 mg/l v) w) u) |
@@ -160,17 +161,3 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 - u) Bei den Parametern TOC und CSB reicht es aus, wenn entweder der Parameter TOC oder der Parameter CSB überwacht wird.
 - v) Bei einer CSB-Zulaufkonzentration der Tagesmischproben von größer als 4 000 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindestabbauleistung von 95% zulässig. Die Mindestabbauleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf der biologischen Stufe der Abwasserreinigungsanlage bzw. im Ablauf der gesamten Reinigungsanlage.
 - w) Wenn es im Einzelfall aufgrund der Vorbelastung erforderlich ist, ist bei einer Abflusssituation, bei der die Wasserführung des Vorfluters auf unter 75 m3 pro m3 der Summe der Bemessungswerte der Abwassereinleitungen gemäß § 1 Abs. 2 absinkt, die sich gemäß t) ergebende Ablaufkonzentration mit maximal 275 mg/l CSB zu begrenzen. Als Bemessungswert ist die Summe der projektsgemäßen Einleitungen in ein Oberflächengewässer anzusetzen.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40166329","since":"2014-12-04"} -->
-
-**Anlage B**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Fischtoxizität GF, Aluminium, Arsen, Chrom-Gesamt, Eisen, Ammonium, Gesamter geb. Stickstoff TNb, Phosphor-Gesamt, Sulfat, TOC, CSB, BSB5, AOX, Schwerflüchtige lipophile Stoffe und Kohlenwasserstoff-Index sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen. Bei diskontinuierlicher Entleerung eines Stapelbehälters gilt die Stichprobe als mengenproportionale Probenahme für das entleerte Abwasservolumen.
-- 2. Die Parameter Temperatur, Absetzbare Stoffe, pH-Wert, Chrom-VI und Sulfid sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Parameter Fischtoxizität, Absetzbare Stoffe, Aluminium, Arsen, Chrom-Gesamt, Eisen, Gesamter geb. Stickstoff TNb, Phosphor-Gesamt, TOC, CSB, BSB5, AOX, Schwerflüchtige lipophile Stoffe und Kohlenwasserstoff-Index beziehen sich auf Gesamtgehalte.
-- 4. Der Emissionsbegrenzung des Parameters Gesamter geb. Stickstoff TNb liegt folgende oder gleichwertige Analysenmethode zugrunde. Für den Parameter Gesamter geb. Stickstoff TNb gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze nicht größer ist als 0,5 mg/l (ber. als N).
-| Parameter | Analysenmethode |
-| Gesamter gebundener Stickstoff TNb | DIN 38409-H27, Juli 1992 |
-| Kohlenwasserstoff-Index | ÖNORM EN ISO 9377-2:2001 06 01 |
-| Oberflächenspannung | Plattenmethode, ÖNORM EN 14370, 1. November 2004 in Verbindung mit dem ÖWAV-Arbeitsbehelf 38, Januar 2012 |
