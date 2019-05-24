@@ -13,12 +13,12 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus Abwasserreinigungsanlagen für Siedlungsgebiete
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12139571","since":"1996-05-08"} -->
+<!-- {"label":"§ 1","id":"NOR40214696","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser oder Mischwasser aus Abwasserreinigungsanlagen für Siedlungsgebiete in ein Fließgewässer sind die in Anlage A festgelegten Emissionsbegrenzungen vorzuschreiben. Diese Emissionsbegrenzungen gelten für Reinigungsanlagen von kommunalem Abwasser aus
 - a) Einzelobjekten mit einem täglichen Schmutzfrachtanfall des ungereinigten Abwassers von größer als 50 EW60, ausgenommen solchen in Extremlage,
 - b) Siedlungen, Gemeinden, Wassergenossenschaften oder Wasserverbänden mit einem täglichen Schmutzfrachtanfall des ungereinigten Abwassers von größer als 50 EW60 einschließlich der durch die Kanalisation miterfaßten gewerblich-industriellen und sonstigen Abwässer, sofern die Schädlichkeit dieser Abwässer mittels biologischer Verfahren mit dem gleichen Erfolg wie bei kommunalem Abwasser verringert werden kann und trotz dieser Einleitungen der vorwiegend kommunale Charakter des Gesamtabwassers gegeben ist.
-Der Ausdruck „EW60“ bezeichnet eine Schmutzfracht des ungereinigten Abwassers von 60 g BSB5 pro Einwohnerwert und Tag. Die Zuordnung einer Abwassereinleitung zum Geltungsbereich dieser Verordnung gemäß lit. a oder b, zu einer Größenklasse gemäß Abs. 4, §§ 3 und 5 sowie zu den Anlagen A und C bis E richtet sich nach dem der wasserrechtlichen Bewilligung zugrundeliegenden Bemessungswert für die Abwasserreinigungsanlage. Als Bemessungswert ist das arithmetische Mittel der Tageszulaufschmutzfrachten des ungereinigten Abwassers in der Woche mit der höchsten Anlagenbelastung eines Jahres anzusetzen.
+Der Ausdruck „EW60“ bezeichnet eine Schmutzfracht des ungereinigten Abwassers von 60 g BSB5 pro Einwohnerwert und Tag. Die Zuordnung einer Abwassereinleitung zum Geltungsbereich dieser Verordnung gemäß lit. a oder b, zu einer Größenklasse gemäß Abs. 4, §§ 3 und 5 sowie zu den Anlagen A, C und D richtet sich nach dem der wasserrechtlichen Bewilligung zugrundeliegenden Bemessungswert für die Abwasserreinigungsanlage. Als Bemessungswert ist das arithmetische Mittel der Tageszulaufschmutzfrachten des ungereinigten Abwassers in der Woche mit der höchsten Anlagenbelastung eines Jahres anzusetzen.
 (2) Abs. 1 gilt nicht für die Einleitung von
 - 1. Mischwasser aus Entlastungsanlagen oder Überlaufbecken in Mischkanalisationen (§ 4 Abs. 2 Z 13.1 AAEV);
 - 2. Niederschlagswasser aus Regenwasserkanälen von Trennkanalisationen (§ 4 Abs. 2 Z 13.2 AAEV).
@@ -47,7 +47,7 @@ Berücksichtigung von Belastungen der Abwasserreinigungsanlage durch interne Rü
 (3) Als maximale Tagesabwassermenge nach Abs. 1 oder maximale Stundenabwassermenge nach Abs. 2 gilt jene Wassermenge, die bei der wasserrechtlichen Bewilligung als Bemessungswassermenge für die Abwasserreinigungsanlage ausgewiesen wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12139574","since":"1996-05-08"} -->
+<!-- {"label":"§ 4","id":"NOR40214697","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Die Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -62,10 +62,10 @@ Z 2.2 gilt als eingehalten, wenn in Abhängigkeit von der Gesamtanzahl der gezog
 - 3. Für die Überwachung des Emissionswertes des Parameters Gesamt – Phosphor gilt Abs. 2 Z 3.
 (4) Für einen gemäß § 4 Abs. 3 AAEV zusätzlich vorgeschriebenen Abwasserparameter oder einen im Abwasser gemäß § 1 Abs. 1 auf Grund nichtkommunaler Einleitungen enthaltenen Inhaltsstoff (Abwassermischung entsprechend § 4 Abs. 5 AAEV) sind gleichfalls bei der Eigenüberwachung Abs. 2 Z 2 und bei der Fremdüberwachung Abs. 3 Z 2 anzuwenden.
 (5) Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 ist zur Überwachung der Einhaltung der Festlegungen der Anlage A die Mindestanzahl der Abwasserprobenahmen pro Untersuchungsjahr für die Eigenüberwachung gemäß Anlage C vorzuschreiben. Für die Fremdüberwachung ist eine Mindestanzahl der Abwasserprobenahmen pro Untersuchungsjahr gemäß Anlage D vorzuschreiben. Die Probenahmen sind in regelmäßigen Zeitintervallen verteilt über das gesamte Untersuchungsjahr vorzunehmen und müssen auch die Zeitpunkte mit hoher Belastung der Abwasserreinigungsanlage erfassen. Die Probenahme für die Fremdüberwachung ist jeweils zu einem Zeitpunkt vorzunehmen, an dem auch eine Probenahme für die Eigenüberwachung erfolgt. Die gemeinsame Probenahme und -konservierung für Eigenüberwachung und Fremdüberwachung ist zulässig.
-(6) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage E enthaltenen Methodenvorschriften durchzuführen.
+(6) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen. Insbesondere sind die abweichenden oder speziellen Bestimmungen zur Probenahme gemäß Abschnitt V der Anlage A der MVW einzuhalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40013228","since":"2000-12-15","amended_by":"BGBl. II Nr. 392/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40214698","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Abwassereinleitungen gemäß § 1 Abs. 1 mit einem Bemessungswert von größer als 2 000 EW60, die an dem in BGBl. Nr. 554/1992 festgelegten Zeitpunkt des Inkrafttretens der jeweils maßgeblichen Emissionsregelung, das sind die in Abs. 2 genannten Stichtage, rechtmäßig bestanden, haben beim Parameter Gesamt – Phosphor innerhalb von sechs Jahren, bei den sonstigen Parametern innerhalb von zehn Jahren – berechnet von dem in Abs. 2 genannten Zeitpunkt – den Emissionsbegrenzungen der Anlage A (bei einem gemäß § 4 Abs. 3 AAEV zusätzlich vorgeschriebenen Parameter der entsprechenden Emissionsbegrenzung der Anlage A Spalte I der AAEV) zu entsprechen.
 (2) Die Anpassungsfristen gemäß Abs. 1 beginnen an folgenden Stichtagen:
@@ -75,6 +75,7 @@ Z 2.2 gilt als eingehalten, wenn in Abhängigkeit von der Gesamtanzahl der gezog
 (3) Für Abwassereinleitungen gemäß § 1 Abs. 1 mit einem Bemessungswert von größer als 50 EW60, aber nicht größer als 2 000 EW60, tritt diese Verordnung am 1. Jänner 1997 in Kraft. Für derartige dann rechtmäßig bestehende Abwassereinleitungen gelten die Anpassungsfristen des Abs. 1 (Anpassung für den Parameter Gesamt – Phosphor bis längstens 31. Dezember 2002, für die sonstigen Parameter bis längstens 31. Dezember 2006).
 (3a) Unbeschadet der Abs. 1 bis 3 muss Abwasser gemäß § 1 Abs. 1 aus einer Abwasserreinigungsanlage mit einem Bemessungswert von größer als 15 000 EW60 vor der Einleitung in ein Gewässer einer Zweitbehandlung oder gleichwertigen Behandlung gemäß Artikel 4 Abs. 3 der Richtlinie 91/271/EWG über die Behandlung von kommunalem Abwasser, ABl. Nr. L 135 vom 30. Mai 1991, S. 40, in der Fassung der Richtlinie 98/15/EG, ABl. Nr. L 067 vom 7. März 1998, S. 29, bis 31. Dezember 2000 unterzogen werden.
 (4) Die Verordnung des Bundesministers für Land- und Forstwirtschaft über die Begrenzung von Abwasseremissionen aus Abwasserreinigungsanlagen für Siedlungsgebiete (1. AEV für kommunales Abwasser, BGBl. Nr. 180/1991) sowie BGBl. Nr. 554/1992 und Abschnitt II des BGBl. Nr. 537/1993 treten mit Inkrafttreten dieser Verordnung außer Kraft.
+(5) § 1 Abs. 1, § 4 Abs. 6, Anlage A Z 2.1 in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage E außer Kraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40013238","since":"2000-12-15","amended_by":"BGBl. II Nr. 392/2000"} -->
@@ -82,7 +83,7 @@ Z 2.2 gilt als eingehalten, wenn in Abhängigkeit von der Gesamtanzahl der gezog
 § 6. Durch diese Verordnung wird die Richtlinie 91/271/EWG über die Behandlung von kommunalem Abwasser, ABl. Nr. L 135 vom 30. Mai 1991, S. 40, in der Fassung der Richtlinie 98/15/EG, ABl. Nr. L 067 vom 7. März 1998, S. 29, umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12139576","since":"1996-05-08"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214699","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 - 1. Allgemeine Festlegungen
@@ -111,6 +112,9 @@ zu vermindern.
 Die einer Abwasserreinigungsanlage der Größenklasse III oder IV zufließende Fracht an Abwasserinhaltsstoffen ist bezogen auf
 | 5. Ges. geb. N | um mindestens 70% a) |
 zu vermindern.
+Der Mindestwirkungsgrad dieser Abwasserparameter bezieht sich auf die gesamte der Abwasserreinigungsanlage im Probenahmezeitraum zufließende sowie auf die gesamte im Probenahmezeitraum aus der Abwasserreinigungsanlage abfließende Fracht an Abwasserinhaltsstoffen. Interne Rückläufe (zB aus der Schlammbehandlung) dürfen bei der Bestimmung der Zulaufschmutzfracht des ungereinigten Abwassers nicht miterfasst werden.
+Die Abwasserprobe für die Bestimmung der Zulauffracht ist grundsätzlich nach der Rechen- oder Siebanlage zu entnehmen. Kann in einer Abwasserreinigungsanlage die Bestimmung der Zulauffracht nach der Rechen- oder Siebanlage nicht erfolgen, weil auf Grund der baulichen Anordnung interne Rückläufe miterfasst werden, so ist die Bestimmung der Zulauffracht an einer anderen geeigneten Stelle zulässig.
+Die Abwasserprobe für die Bestimmung der Ablauffracht ist vom Ablauf der letzten Reinigungsstufe der Abwasserreinigungsanlage vor der Einleitung in das Fließgewässer zu entnehmen.
 - 2.2 Maximale Ablaufkonzentrationen in mg/l in Abhängigkeit von den Größenklassen gemäß Z 1.2
 | I | II | III | IV |
 | 1. | BSB5 | b) | 25 | 20 | 20 | 15 |
@@ -190,16 +194,3 @@ a) Bei Abwasserreinigungsanlagen mit einem Bemessungswert von größer als 1 000
 - 1. Bei einer Abwasserreinigungsanlage der Größenklasse I der Anlage A hat die jährliche Probenahme durch die Fremdüberwachung selbst zu erfolgen.
 - 2. Bei einer Abwasserreinigungsanlage der Größenklassen II bis IV der Anlage A hat die Probenahme zumindest einmal pro Untersuchungsjahr durch die Fremdüberwachung selbst zu erfolgen. Dabei ist zu überprüfen, ob die Einrichtungen zur Abwasserprobenahme und -konservierung ordnungsgemäß installiert, gewartet und betrieben sind; bei einer Abwasserreinigungsanlage der Größenklasse II größer als 1 000 EW60, III oder IV der Anlage A ist auch die Einrichtung zur Abwassermengenmessung diesbezüglich zu überprüfen.
 - 3. Die jährlich einmalige Probenahme gemäß Z 1 und 2 im Rahmen der Fremdüberwachung hat zu einem Zeitpunkt zu erfolgen, an dem die Abwasserreinigungsanlage mit hohen Zulaufschmutzfrachten des ungereinigten Abwassers (§ 1 Abs. 4 Z 2) belastet ist.
-
-## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12139580","since":"1996-05-08"} -->
-
-**Anlage E**
-**Methodenvorschriften gem. § 4**
-- 1.1 Bei einer Abwasserreinigungsanlage der Größenklasse I oder der Größenklasse II nicht größer als 1 000 EW60 gemäß Anlage A sind die Abwasserparameter anhand einer nicht abgesetzten homogenisierten Zweistundenmischprobe oder qualifizierten Stichprobe zu bestimmen.
-- 1.2 Bei einer Abwasserreinigungsanlage der Größenklasse II größer als 1 000 EW60, III oder IV der Anlage A sind die Abwasserparameter der Anlage A anhand einer mengenproportionalen, nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen.
-- 1.3 Der Mindestwirkungsgrad eines Abwasserparameters der Anlage A Z 2.1 bezieht sich auf die gesamte der Abwasserreinigungsanlage im Probenahmezeitraum zufließende sowie auf die gesamte im Probenahmezeitraum aus der Abwasserreinigungsanlage abfließende Fracht an Abwasserinhaltsstoffen. Interne Rückläufe (zB aus der Schlammbehandlung) dürfen bei der Bestimmung der Zulaufschmutzfracht des ungereinigten Abwassers nicht miterfaßt werden.
-- 1.4 Die Abwasserprobe für die Bestimmung der Zulauffracht ist grundsätzlich nach der Rechen- oder Siebanlage zu entnehmen. Kann in einer Abwasserreinigungsanlage die Bestimmung der Zulauffracht nach der Rechen- oder Siebanlage nicht erfolgen, weil auf Grund der baulichen Anordnung interne Rückläufe miterfaßt werden, so ist die Bestimmung der Zulauffracht an einer anderen geeigneten Stelle (Z 1.3, zweiter Satz) zulässig.
-- 1.5 Die Abwasserprobe für die Bestimmung der Ablauffracht ist vom Ablauf der letzten Reinigungsstufe der Abwasserreinigungsanlage vor der Einleitung in das Fließgewässer zu entnehmen.
-- 2. Der Emissionsbegrenzung des Parameters Ges. geb. Stickstoff liegt folgende oder gleichwertige Analysenmethode zugrunde. Für den Parameter Ges. geb. Stickstoff gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze nicht größer ist als 5,0 mg/l (ber. als N).
-| Gesamter gebundener Stickstoff | DIN 38409-H27, Juli 1992 |

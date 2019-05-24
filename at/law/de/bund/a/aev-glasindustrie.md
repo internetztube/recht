@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Herstellung und Verarbeitung von Glas und künstlichen Mineralfasern
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40164432","since":"2017-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40214806","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen mit den Tätigkeiten
 - 1. Satzbereiten, Schmelzen und Formgeben von Glas, Glasfasern und künstlichen Mineralfasern oder
@@ -48,7 +48,7 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
   - e) Einsatz von Standardtechniken der guten Praxis für die Minderung von Emissionen aus der Lagerung flüssiger Rohstoffe und Zwischenprodukte, wie zB Sicherheitsbehälter, Inspektion/Prüfung von Tanks, Überfüllsicherungen.
 - 2. bei Betrieben bzw. Anlagen gemäß Abs. 2
   - a) Kreislaufführung von Kühlwasser oder Kühlemulsionen, erforderlichenfalls unter Einschaltung von Reinigungsmaßnahmen; bevorzugte Anwendung biologisch abbaubarer Kühlmittel in den Kühlemulsionen,
-  - b) Einsatz von Wasch- und Reinigungsmitteln, die den Anforderungen der Verordnung (EG) Nr. 648/2004 über Detergenzien, ABl. Nr. L 104 vom 8.4.2004 S1, entsprechen; Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Arbeitsstoffe; Verzicht auf organische Arbeits- und Hilfsstoffe, insbesondere organische Komplexbildner, deren Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Medium nach einer Testdauer von 28 Tagen nicht größer als 80% ist (ÖNORM EN ISO 7827:2013 04 15),
+  - b) Einsatz von Wasch- und Reinigungsmitteln, die den Anforderungen der Verordnung (EG) Nr. 648/2004 über Detergenzien, ABl. Nr. L 104 vom 8.4.2004 S1, entsprechen; Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Arbeitsstoffe; Verzicht auf organische Arbeits- und Hilfsstoffe, insbesondere organische Komplexbildner, deren Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Medium nach einer Testdauer von 28 Tagen nicht größer als 80% ist (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung),
   - c) weitestgehende Kreislaufführung des Abwassers aus der mechanischen Bearbeitung, erforderlichenfalls unter Einschaltung von Abwasserreinigungsanlagen in den Wasserkreislauf; Einsatz von Kohlenstoffdioxid zur Abwasserneutralisation; Wiederverwendung von Schleifmitteln,
   - d) Einsatz physikalisch-chemischer Abwasserreinigungsverfahren,
   - e) vom Abwasser gesonderte Entsorgung von verunreinigten organischen Lösemitteln, von Schleifschlämmen sowie von Rückständen aus der Abwasserreinigung als Abfall.
@@ -82,7 +82,7 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 (3) Bei einer Abwassereinleitung gemäß § 1 Abs. 4 ergibt sich die höchstzulässige Tagesfracht für einen Parameter, dessen Emissionsbegrenzung als spezifische Fracht festgelegt ist, durch Multiplikation der Emissionsbegrenzung mit der bei der wasserrechtlichen Bewilligung festzulegenden maximalen Tagesproduktionskapazität für Spiegelglas (berechnet in m2 Spiegelfläche pro Tag) oder der maximalen Tageseinsatzkapazität für Silber (berechnet als kg Ag pro Tag) bei der Versilberung von kleinstückigen Glaskörpern.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40164424","since":"2014-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
+<!-- {"label":"§ 4","id":"NOR40214807","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlagen A bis E ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -93,10 +93,10 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 (3) Für die Fremdüberwachung gilt:
 - 1. Sofern in der Z 2 keine anderen Regelungen getroffen werden, ist die Messung zu wiederholen, wenn bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Messwert eines Abwasserparameters der Anlagen A bis E ermittelt wird, der zwischen der Emissionsbegrenzung und deren 1,5fachem liegt. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, gilt die Emissionsbegrenzung als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A bis E sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage F enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A bis E sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40164425","since":"2014-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40214808","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 bis 5 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlagen A bis E (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Die Verordnung in der Fassung BGBl. Nr. 888/1995 tritt ein Jahr nach ihrer Kundmachung in Kraft.
@@ -112,6 +112,7 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 (4) Für bei Inkrafttreten der Verordnung BGBl. II Nr. 203/2014 gemäß Abs. 3 Z 1 rechtmäßig bestehende Einleitungen gemäß § 1 Abs. 1 bis 5 gilt Folgendes:
 - 1. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich nicht um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat sie gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von fünf Jahren nach Inkrafttreten der Verordnung den Emissionsbegrenzungen der Anlagen A bis H (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von vier Jahren nach der Veröffentlichung des Durchführungsbeschlusses der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der Richtlinie 2010/75/EU über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung) (im Folgenden: IE-Richtlinie), ABl. Nr. L 334 vom 17.12.2010 S 17, in der Fassung der Berichtigung ABl. Nr. L 158 vom 19.06.2012 S 25, in Bezug auf die Glasherstellung (ABl. L 70 vom 8.3.2012, S. 1) den Emissionsbegrenzungen der Anlagen A bis H (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 - 2. Wurde für die Einleitung bereits einmal eine generelle Anpassungspflicht gemäß § 33c Abs. 1 WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von vier Jahren nach der Veröffentlichung des Durchführungsbeschlusses der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der IE-Richtlinie in Bezug auf die Glasherstellung den Emissionsbegrenzungen der Anlagen A bis E (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
+(5) § 1 Abs. 8 Z 2 lit. b, § 4 Abs. 4, Anlage A Fußnote h), Anlage B Fußnote k), Anlage C Fußnote l), Anlage D Fußnote d) und Anlage E Fußnote c) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage F außer Kraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40164434","since":"2014-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
@@ -121,7 +122,7 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 - 2. Durchführungsbeschluss der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der IE-Richtlinie in Bezug auf die Glasherstellung.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40164436","since":"2014-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214809","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1 Abs. 1**
@@ -158,11 +159,11 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 - e) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Bor eine Emissionsbegrenzung von 3,0 mg/l festzulegen.
 - f) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Fluorid-Gesamt eine Emissionsbegrenzung von 6,0 mg/l festzulegen.
 - g) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Sulfat eine Emissionsbegrenzung von 1 000 mg/l festzulegen.
-- h) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (ÖNORM B 2503: 2012 08 01).
+- h) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - i) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für die Parameter Biochemischer Sauerstoffbedarf. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40164442","since":"2017-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
+<!-- {"label":"Anl. 2","id":"NOR40214810","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage B**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2**
@@ -199,11 +200,11 @@ Mechanisches Bearbeiten (Pressen, Trennen, Biegen, Wölben, Vorspannen, Schleife
 - h) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Bor eine Emissionsbegrenzung von 3,0 mg/l festzulegen. Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen und Borosilikatglas bearbeiten, ist für den Parameter Bor eine Emissionsbegrenzung von 6,0 mg/l festzulegen.
 - i) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Fluorid-Gesamt eine Emissionsbegrenzung von 6,0 mg/l festzulegen.
 - j) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Sulfat eine Emissionsbegrenzung von 1 000 mg/l festzulegen.
-- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (ÖNORM B 2503: 2012 08 01).
+- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - l) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für die Parameter Biochemischer Sauerstoffbedarf. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40164443","since":"2017-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
+<!-- {"label":"Anl. 3","id":"NOR40214811","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage C**
 **Emissionsbegrenzungen gemäß § 1 Abs. 3**
@@ -243,11 +244,11 @@ Mechanisches Bearbeiten (Pressen, Trennen, Biegen, Wölben, Vorspannen, Schleife
 - i) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Bor eine Emissionsbegrenzung von 3,0 mg/l festzulegen. Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen und Borosilikatglas bearbeiten, ist für den Parameter Bor eine Emissionsbegrenzung von 6,0 mg/l festzulegen.
 - j) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Fluorid-Gesamt eine Emissionsbegrenzung von 6,0 mg/l festzulegen.
 - k) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Sulfat eine Emissionsbegrenzung von 1 000 mg/l festzulegen.
-- l) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (ÖNORM B 2503: 2012 08 01).
+- l) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - m) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für die Parameter Biochemischer Sauerstoffbedarf. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40164439","since":"2014-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
+<!-- {"label":"Anl. 4","id":"NOR40214812","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage D**
 **Emissionsbegrenzungen gemäß § 1 Abs. 4**
@@ -271,11 +272,11 @@ Mechanisches Bearbeiten (Pressen, Trennen, Biegen, Wölben, Vorspannen, Schleife
 - a) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - b) Die Emissionsbegrenzung für die spezifische Fracht ist zusätzlich zur Emissionsbegrenzung für die Konzentration vorzuschreiben; sie bezieht sich auf den Quadratmeter installierte Produktionskapazität verspiegelte Glasfläche.
 - c) Die Emissionsbegrenzung für die spezifische Fracht ist zusätzlich zur Emissionsbegrenzung für die Konzentration vorzuschreiben; sie bezieht sich auf das Kilogramm installierte Einsatzkapazität für Silber bei der Versilberung von kleinstückigen Glaskörpern.
-- d) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (ÖNORM B 2503: 2012 08 01).
+- d) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - e) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für die Parameter Biochemischer Sauerstoffbedarf. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40164440","since":"2014-08-19","amended_by":"BGBl. II Nr. 203/2014"} -->
+<!-- {"label":"Anl. 5","id":"NOR40214813","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage E**
 **Emissionsbegrenzungen gemäß § 1 Abs. 5**
@@ -296,19 +297,5 @@ Mechanisches Bearbeiten (Pressen, Trennen, Biegen, Wölben, Vorspannen, Schleife
 | Phenolindex ber. als Phenol | 0,1 mg/l | 10 mg/l |
 - a) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - b) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn sichergestellt ist, dass es zu keinen Ablagerungen infolge einer Einleitung gemäß § 1 Abs. 5 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
-- c) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (ÖNORM B 2503: 2012 08 01).
+- c) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - d) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter Biochemischer Sauerstoffbedarf. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
-
-## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40164441","since":"2014-08-19"} -->
-
-**Anlage F**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Summe Antimon und Arsen, Barium, Blei, Cadmium, Chrom-Gesamt, Kupfer, Nickel, Silber, Zink, Zinn, Ammonium, Bor, Fluorid-Gesamt, Phosphor-Gesamt, Sulfat, TOC, CSB, AOX, Kohlenwasserstoff-Index und Phenolindex der Anlagen A bis E sind anhand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen. Bei der Entleerung von Stapelbehältern gilt die Stichprobe als mengenproportionale Probenahme für das entleerte Abwasservolumen.
-- 2. Die Parameter Temperatur, Abfiltrierbare Stoffe und pH-Wert der Anlagen A bis E sind anhand einer Stichprobe zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Parameter Abfiltrierbare Stoffe, Summe Antimon und Arsen, Barium, Blei, Cadmium, Chrom-Gesamt, Kupfer, Nickel, Silber, Zink, Zinn, Bor, Fluorid-Gesamt, Phosphor-Gesamt, TOC, CSB, AOX, Kohlenwasserstoff-Index und Phenolindex der Anlagen A bis E beziehen sich auf Gesamtgehalte.
-- 4. Den Emissionsbegrenzungen der Parameter Summe Antimon und Arsen und Fluorid-Gesamt der Anlagen A bis E liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für den Parameter Antimon (Summe Antimon und Arsen) oder Fluorid-Gesamt der Anlagen A bis E gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze unter der Emissionsbegrenzung liegt.
-| Parameter | Analysenmethode |
-| Antimon (Summe Antimon und Arsen) | ÖNORM EN ISO 11885:2009 11 01 ÖNORM EN ISO 17294-2:2005 02 01 |
-| Fluorid-Gesamt | DIN 38405-D4-2:1985 07 01 |
-| Kohlenwasserstoff-Index | ÖNORM EN ISO 9377-2:2001 06 01 |

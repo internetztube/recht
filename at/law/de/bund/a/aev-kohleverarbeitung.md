@@ -63,7 +63,7 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 (2) Bei einer Abwassereinleitung gemäß § 1 Abs. 2 ergibt sich die höchstzulässige Tagesfracht für einen Abwasserinhaltsstoff, dessen Emissionsbegrenzung als produktionsspezifische Fracht festgelegt ist, durch Multiplikation dieses Emissionsbegrenzung mit der bei der wasserrechtlichen Bewilligung festzulegenden Größe der maximalen Verkokungskapazität (ausgedrückt in Tonnen Steinkohle pro Tag) einer Anlage gemäß § 1 Abs. 2.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40186237","since":"2016-08-17","amended_by":"BGBl. II Nr. 226/2016"} -->
+<!-- {"label":"§ 4","id":"NOR40214975","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Ein Emissionsbegrenzung für einen Abwasserparameter der Anlagen A oder B ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -74,15 +74,16 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 (3) Für die Fremdüberwachung gilt:
 - 1. Sofern in der Z 2 keine anderen Regelungen getroffen werden, ist die Messung zu wiederholen, wenn bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Messwert eines Abwasserparameters der Anlagen A oder B ermittelt wird, der zwischen der Emissionsbegrenzung und deren 1,5fachem liegt. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, gilt die Emissionsbegrenzung als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A und B sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage C enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A und B sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40186238","since":"2016-08-17","amended_by":"BGBl. II Nr. 226/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40214976","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 oder 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlagen A oder B (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
 (3) Die §§ 1 und 2, § 3 Abs. 2, § 4 Abs. 1, Abs. 2 Z 1 und 2 sowie Abs. 3 Z 1, § 5 Abs. 4 sowie § 6 und die Anlagen A bis C in der Fassung der Verordnung BGBl. II Nr. 226/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (4) Bei Inkrafttreten der Verordnung BGBl. II Nr. 226/2016 rechtmäßig bestehende Einleitungen gemäß § 1 Abs. 1 und 2 haben, sofern weder unionsrechtliche Bestimmungen noch Gesetze, nach denen Wasserrecht mitangewendet wird, für die Anpassung von in § 33c Abs. 6 Z 1 WRG 1959 genannten Anlagen strengere Fristen vorsehen, innerhalb von fünf Jahren nach Inkrafttreten der Verordnung den Emissionsbegrenzungen der Anlagen A und B (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
+(5) § 4 Abs. 4, Anlage B B.1 und Anlage B Fußnote i) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage C außer Kraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40186239","since":"2016-08-17","amended_by":"BGBl. II Nr. 226/2016"} -->
@@ -109,7 +110,7 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 - c) Bei ausschließlichem oder überwiegendem Einsatz von Kohle mit einem Kohlenstoffgehalt von größer als 40% in der Trockenmasse gilt ein Emissionsbegrenzung von 100 mg/l.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40186241","since":"2016-08-17","amended_by":"BGBl. II Nr. 226/2016"} -->
+<!-- {"label":"Anl. 2","id":"NOR40214977","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage B**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2**
@@ -117,7 +118,7 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 | Anforderungen an Einleitungen in ein Fließgewässer | Anforderung an Einleitungen in eine öffentliche Kanalisation |
 | B.1 | Allgemeine Parameter |
 | Temperatur | 30 ºC | 35 ºC a) |
-| Fischtoxizität GF b) | 4 | keine Beeinträchtigungen der biolog. Abbauvorgänge |
+| Fischeitoxizität GF,Ei b) | 4 | keine Beeinträchtigungen der biolog. Abbauvorgänge |
 | Abfiltrierbare Stoffe | 50 mg/l | 200 mg/l c) |
 | pH-Wert | 6,5-8,5 | 6,5-9,5 |
 | B.2 | Anorganische Parameter |
@@ -147,27 +148,8 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
 - f) Summe aus organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrat-Stickstoff und Nitrit-Stickstoff.
 - g) Bei Indirekteinleitung erübrigt die Festlegung für den Parameter Nitrit-Stickstoff eine Festlegung für den Parameter TNb und den Parameter Summe von NH4-N, NO3-N und NO2-N.
 - h) Summe von Ammonium-Stickstoff, Nitrat-Stickstoff und Nitrit-Stickstoff
-- i) Bei Gefahr der Geruchsbelästigung oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage ist die Emissionsbegrenzung entsprechend ÖNORM B 2503:2012 08 01 festzulegen.
+- i) Bei Gefahr der Geruchsbelästigung oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage ist die Emissionsbegrenzung entsprechend technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW festzulegen.
 - j) Es ist bei der Bewilligung der Indirekteinleitung die Eignung der Kanalanlage zu prüfen.
 - k) Die Überwachung der Abwasserbeschaffenheit kann entweder mit dem Parameter TOC oder mit dem Parameter CSB erfolgen; die Überwachung mittels beider Parameter ist nicht erforderlich.
 - l) Liegt das Verhältnis von CSB zu TOC nachweislich unter 4, so ist die individuell anzuwendende Emissionsbegrenzung entsprechend des tatsächlichen Verhältnisses aus der Emissionsbegrenzung für CSB zu ermitteln.
 - m) Summe von Benzo(a)pyren, Fluoranthen, Benzo(b)fluoranthen, Benzo(k)fluoranthen, Benzo(ghi)perylen und Indeno(1,2,3-c,d)pyren, berechnet als Kohlenstoff.
-
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40186242","since":"2016-08-17"} -->
-
-**Anlage C**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Fischtoxizität, Fluorid, TNb, Gesamt-Phosphor, TOC, CSB, BSB5, Kohlenwasserstoff-Index, Phenolindex, PAK und die Summe von Ammonium-Stickstoff, Nitrat-Stickstoff und Nitrit-Stickstoff der Anlagen A und B sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen.
-- 2. Die Parameter Temperatur, Abfiltrierbare Stoffe, Absetzbare Stoffe, pH-Wert, Cyanid – leicht freisetzbar, Sulfide – leicht freisetzbar, Sulfit, Thiocyanat und BTXE der Anlagen A und B sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Emissionsbegrenzungen der Parameter Fischtoxizität, Abfiltrierbare Stoffe, Absetzbare Stoffe, TNb, Gesamt-Phosphor, TOC, CSB, BSB5, Kohlenwasserstoff-Index, Phenolindex, BTXE und PAK der Anlagen A und B beziehen sich auf Gesamtgehalte.
-- 4. Der Emissionsbegrenzung des Parameters Abfiltrierbare Stoffe der Anlage A sowie den Emissionsbegrenzungen der Parameter TNb, BTXE, Sulfide – leicht freisetzbar, Thiocyanat und PAK der Anlage B liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für den Parameter TNb der Anlage B gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,5 mg/l (ber. als N). Für den Parameter BTXE der Anlage B gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,005 mg/l einer der aromatischen Einzelsubstanzen. Für den Parameter PAK der Anlage B gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,00001 mg/l einer Einzelsubstanz gemäß Fußnote m) in Anlage B.
-| Parameter | Analysenmethode |
-| Abfiltrierbare Stoffe, Glasfaserfiltration | ÖNORM EN 872:2005 04 01 |
-| Fluorid | DIN 38405-D 4-1 (DEV D 4-1) |
-| Gesamter gebundener Stickstoff, TNb | ÖNORM EN 12260:2003 |
-| Sulfide – leicht freisetzbar | DIN 38405-27:1992 07 |
-| Sulfit | ÖNORM EN ISO 10304-3:1998-05-01 |
-| Thiocyanat | ÖNORM EN ISO 10304-3:1998-05-01 |
-| Summe der flüchtigen aromat. Kohlenwasserstoffe (BTXE) | DIN 38407-9:1991 05 |
-| Polycyclische aromat. Kohlenwasserstoffe (PAK) | DIN 38407-39:2011 09“ |

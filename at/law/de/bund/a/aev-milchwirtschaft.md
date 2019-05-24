@@ -62,7 +62,7 @@ Gesamt-Chlor (Nr. 4), Ammonium (Nr. 5) und AOX (Nr. 11).
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12143128","since":"2000-01-12"} -->
+<!-- {"label":"§ 4","id":"NOR40214943","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -74,16 +74,17 @@ Gesamt-Chlor (Nr. 4), Ammonium (Nr. 5) und AOX (Nr. 11).
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2, 4, 5 oder 7 bis 12 der Anlage A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5fachem (bei Ammonium deren 2fachem) liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur, pH-Wert und Gesamter geb. Stickstoff gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12143129","since":"2000-01-12"} -->
+<!-- {"label":"§ 5","id":"NOR40214944","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1, die nach dem 13. April 1991 erstmals wasserrechtlich bewilligt wurde, hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft. BGBl. Nr. 183/1991 sowie Abschnitt V des BGBl. Nr. 537/1993 treten mit Inkraftreten dieser Verordnung außer Kraft.
+(3) § 4 Abs. 4, Anlage A Fußnote f) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12143130","since":"2000-01-12"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214945","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1**
@@ -132,22 +133,7 @@ Gesamt-Chlor (Nr. 4), Ammonium (Nr. 5) und AOX (Nr. 11).
 - c) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn sichergestellt ist, daß es zu keinen Ablagerungen auf Grund einer Einleitung gemäß § 1 Abs. 2 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
 - d) Die Festlegung für den Parameter Gesamtchlor erübrigt eine Festlegung für den Parameter Freies Chlor.
 - e) Gilt nur bei einer Abwassertemperatur größer 12 ºC im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Die Abwassertemperatur von 12 ºC gilt als unterschritten, wenn bei fünf über den Untersuchungszeitraum gleichmäßig verteilten Temperaturmessungen mehr als ein Meßwert nicht größer ist als 12 ºC.
-- f) Die Emissionsbegrenzung ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (ÖNORM B 2503, September 1992).
+- f) Die Emissionsbegrenzung ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - g) Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - h) Liegt der wasserrechtlichen Bewilligung der biologischen Stufe der Abwasserreinigungsanlage eine Tagesrohzulauffracht von mehr als 150 kg BSB5 zugrunde, so ist die der biologischen Stufe der Abwasserreinigungsanlage zufließende Fracht an TNb um mehr als 75% zu vermindern (Mindestwirkungsgrad). Der Mindestwirkungsgrad bezieht sich auf die der biologischen Stufe der Abwasserreinigungsanlage zufließende bzw. die aus der biologischen Stufe der Abwasserreinigungsanlage abfließende Fracht an TNb eines Tages.
 - i) Die Festlegung für den Parameter Direkt abscheidbare lipophile Leichtstoffe erübrigt eine Festlegung für den Parameter Schwerflüchtige lipophile Stoffe.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12143131","since":"2000-01-12"} -->
-
-**Anlage B**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 5 bis 11 der Anlage A sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen.
-- 2. Die Parameter Nr. 1 bis 4 und 12 der Anlage A sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Emissionsbegrenzungen der Parameter Nr. 2 und 6 bis 12 der Anlage A beziehen sich auf Gesamtgehalte.
-- 4. Den Emissionsbegrenzungen der Parameter Nr. 6 und 12 der Anlage A liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für den Parameter Nr. 6 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,5 mg/l (ber. als N). Für den Parameter Nr. 12 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 5 mg/l.
-| Nr. | Parameter | Analysenmethode |
-| 6 | Gesamter geb. | DIN 38409-H27, Juli 1992 |
-| Stickstoff TNb |
-| 12 | Direkt abscheidbare | DIN 38409-H19, Februar 1986 |
-| lipophile Leichtstoffe |

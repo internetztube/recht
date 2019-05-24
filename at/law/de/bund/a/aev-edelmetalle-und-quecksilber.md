@@ -53,10 +53,10 @@ weitestgehender Verzicht auf den Einsatz von Chlor oder chlorabspaltenden Chemik
 - 10. vom Abwasser gesonderte Erfassung und Verwertung der bei der Produktion oder bei der Abwasserreinigung anfallenden Rückstände oder deren Entsorgung als Abfall (AWG, BGBl. Nr. 325/1990).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12140463","since":"1998-11-28"} -->
+<!-- {"label":"§ 2","id":"NOR40214820","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfaßt:
-Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9), Chrom-Gesamt (Nr. 10), Cobalt (Nr. 11), Gold (Nr. 13), Kupfer (Nr. 14), Nickel (Nr. 15), Palladium (Nr. 16), Platin (Nr. 17), Quecksilber (Nr. 18), Rhodium (Nr. 19), Selen (Nr. 20), Silber (Nr. 21), Zink (Nr. 22), Zinn (Nr. 23), Freies Chlor (Nr. 24), Ammonium (Nr. 25), Cyanid leicht freisetzbar (Nr. 27), Nitrit (Nr. 28), Sulfid (Nr. 31), AOX (Nr. 33) und Summe der Kohlenwasserstoffe (Nr. 34).
+Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9), Chrom-Gesamt (Nr. 10), Cobalt (Nr. 11), Gold (Nr. 13), Kupfer (Nr. 14), Nickel (Nr. 15), Palladium (Nr. 16), Platin (Nr. 17), Quecksilber (Nr. 18), Rhodium (Nr. 19), Selen (Nr. 20), Silber (Nr. 21), Zink (Nr. 22), Zinn (Nr. 23), Freies Chlor (Nr. 24), Ammonium (Nr. 25), Cyanid leicht freisetzbar (Nr. 27), Nitrit (Nr. 28), Sulfid (Nr. 31), AOX (Nr. 33) und Kohlenwasserstoff-Index (Nr. 34).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12140464","since":"1998-11-28"} -->
@@ -64,7 +64,7 @@ Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9), Chrom-Gesamt (Nr. 
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12140465","since":"1998-11-28"} -->
+<!-- {"label":"§ 4","id":"NOR40214821","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -75,23 +75,24 @@ Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9), Chrom-Gesamt (Nr. 
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 34 der Anlage A ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12140466","since":"1998-11-28"} -->
+<!-- {"label":"§ 5","id":"NOR40214822","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
+(3) § 2, § 4 Abs. 4, Anlage A Pkt. 2, Pkt. 34, Anlage A Fußnoten f) und g) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12140467","since":"1998-11-28"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214823","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1**
 | I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderung an Einleitungen in eine öffentliche Kanalisation |
 | A.1 Allgemeine Parameter |
 | 1. | Temperatur | 30 ºC | 35 ºC |
-| 2. | Fischtoxizität GF | 2 | keine Beein- |
+| 2. | Fischeitoxizität GF,Ei | 2 | keine Beein- |
 | a) | trächtigungen |
 | der biologischen |
 | Abbauvorgänge |
@@ -165,34 +166,13 @@ Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9), Chrom-Gesamt (Nr. 
 | Halogene (AOX) |
 | ber. als Cl |
 | i) |
-| 34. | Summe der | 10 mg/l | 10 mg/l |
-| Kohlenwasserstoffe |
+| 34. | Kohlenwasserstoff-Index | 10 mg/l | 10 mg/l |
 - a) Der Parameter ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - c) Enthält ein ungereinigter Abwasserteilstrom aus einer Tätigkeit gemäß § 1 Abs. 2 mehr als 1,0 mg/l Cadmium, so ist er derart vorzureinigen, daß der Emissionswert von 0,1 mg/l am Ablauf der Teilstromreinigungsanlage eingehalten wird.
 - d) Enthält ein ungereinigter Abwasserteilstrom aus einer Tätigkeit gemäß § 1 Abs. 2 mehr als 0,1 mg/l Quecksilber, so ist er derart vorzureinigen, daß der Emissionswert von 0,01 mg/l am Ablauf der Teilstromreinigungsanlage eingehalten wird. Wird in einem Betrieb oder einer Anlage gemäß § 1 Abs. 2 neben anderen Tätigkeiten auch eine solche gemäß § 1 Abs. 2 Z 5 und 6 ausgeübt, so ist der Emissionswert auch am Abwasserteilstrom aus dieser Tätigkeit einzuhalten.
 - e) Die Festlegung für den Parameter Freies Chlor erübrigt eine Festlegung für den Parameter Gesamtchlor.
-- f) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- oder Kläranlagenbereich (ÖNORM B 2503, September 1992) festzulegen.
-- g) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage festzulegen (ÖNORM B 2503, September 1992).
+- f) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- oder Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
+- g) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - h) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 - i) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12140468","since":"1998-11-28"} -->
-
-**Anlage B**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 2, 5 bis 23, 25, 26, 29, 30 und 32 bis 34 der Anlage A sind an Hand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen. Bei diskontinuierlicher Entleerung eines Stapelbehälters gilt die Stichprobe als mengenproportionale Probenahme für das entleerte Abwasservolumen.
-- 2. Die Parameter Nr. 1, 3, 4, 24, 27, 28 und 31 der Anlage A sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobennahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Emissionswerte der Parameter Nr. 2, 3, 5 bis 23, 29 und 32 bis 34 der Anlage A beziehen sich auf Gesamtgehalte.
-- 4. Den Emissionswerten der Parameter Nr. 13, 16, 17, 19 und 20 der Anlage A liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für einen Parameter Nr. 13, 16, 17, 19 oder 20 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als der Emissionswert.
-| Nr. | Parameter | Analysenmethode |
-| 13 | Gold | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Oktober 1991 |
-| 16 | Palladium | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Oktober 1991 |
-| 17 | Platin | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Oktober 1991 |
-| 19 | Rhodium | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Oktober 1991 |
-| 20 | Selen | DIN 38405-D23-2, Oktober 1994 |

@@ -58,9 +58,9 @@ entstanden ist.
 - 9. vom Abwasser getrennte Entsorgung nicht weiterverwertbarer Produktionsrückstände sowie der bei der Abwasserreinigung anfallenden Rückstände als Abfall (AWG, BGBl. Nr. 325/1990 idgF).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12140287","since":"1997-12-03"} -->
+<!-- {"label":"§ 2","id":"NOR40214988","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
-§ 2. Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 2 ist die Bewilligungsfrist für die Parameter Zinn (Nr. 6), Freies Chlor (Nr. 7), Ammonium (Nr. 8), Cyanid leicht freisetzbar (Nr. 10), AOX (Nr. 17), Summe der Kohlenwasserstoffe (Nr. 19), POX (Nr. 20), Phenolindex (Nr. 21) und BTXE (Nr. 22) der Anlage A mit fünf Jahren gesondert zu begrenzen.
+§ 2. Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 2 ist die Bewilligungsfrist für die Parameter Zinn (Nr. 6), Freies Chlor (Nr. 7), Ammonium (Nr. 8), Cyanid leicht freisetzbar (Nr. 10), AOX (Nr. 17), Kohlenwasserstoff-Index (Nr. 19), POX (Nr. 20), Phenolindex (Nr. 21) und BTXE (Nr. 22) der Anlage A mit fünf Jahren gesondert zu begrenzen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12140288","since":"1997-12-03"} -->
@@ -69,7 +69,7 @@ entstanden ist.
 (2) Bei einem Abwasserinhaltsstoff, dessen Emissionswert in Anlage A als produktionsspezifische Fracht festgelegt ist, ergibt sich die höchstzulässige Tagesfracht aus der Multiplikation dieses Emissionswertes mit der bei der wasserrechtlichen Bewilligung festzulegenden Größe der maximalen Tagesproduktionskapazität einer Anlage gemäß § 1 Abs. 3 (ausgedrückt in Tonnen Festharz pro Tag).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12140289","since":"1997-12-03"} -->
+<!-- {"label":"§ 4","id":"NOR40214989","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -80,16 +80,17 @@ entstanden ist.
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 22 der Anlage A ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem (bei Ammonium dessen 2fachem) liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12140290","since":"1997-12-03"} -->
+<!-- {"label":"§ 5","id":"NOR40214990","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
+(3) § 2, § 4 Abs. 4, Anlage A Pkt. 2.4, Pkt. 12, Pkt. 19, Anlage A Fußnote a) und h), Anlage A Fußnoten j) bis n) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12140291","since":"1997-12-03"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214991","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1**
@@ -102,7 +103,7 @@ entstanden ist.
 | 2.1 | Algentoxizität GA | 8 | b) |
 | 2.2 | Bakterientoxizität GL | 4 | b) |
 | 2.3 | Daphnientoxizität GD | 4 | b) |
-| 2.4 | Fischtoxizität GF | 2 | b) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | b) |
 | 3. | Abfiltrierbare Stoffe | 30 mg/l | 150 mg/l |
 | c) | d) |
 | 4. | pH-Wert | 6,5–8,5 | 6,5–9,5 |
@@ -115,7 +116,7 @@ entstanden ist.
 | 9. | Chlorid ber. als Cl | durch Par. Nr. 2 begrenzt | – |
 | 10. | Cyanid, leicht freisetzbar ber. als CN i) | 0,1 mg/l | 0,1 mg/l |
 | 11. | Gesamt-Phosphor ber. als P | 1,0 mg/l | – |
-| 12. | Sulfat ber. als SO4 | – | 200 mg/l, im Einzelfall nach Baustoffen und Mischungsverhältnissen in der öffentlichen Kanalisation höhere Werte zulässig (ÖNORM B 2503, Sept. 1992) |
+| 12. | Sulfat ber. als SO4 | – | 200 mg/l, j) |
 | 13. | Sulfit ber. als SO3 | 1,0 mg/l | 10 mg/l |
 | A.3 Organische Parameter |
 | 14. | Ges. org. geb. Kohlenstoff, TOC ber. als C | 30 mg/l | – |
@@ -124,39 +125,31 @@ entstanden ist.
 | 16. | Biochem. Sauerstoffbedarf, BSB5 l) ber. als O2 | 20 mg/l | – |
 | 17. | Adsorb. org. geb. Halogene, (AOX) ber. als Cl | 1,0 mg/l | 1,0 mg/l |
 | 18. | Schwerflüchtige lipophile Stoffe | 20 mg/l | 100 mg/l |
-| 19. | Summe der Kohlenwasserstoffe | 10 mg/l | 20 mg/l |
+| 19. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 | 20. | Ausblasb. org. geb. Halogene (POX), ber. als Cl | 0,1 mg/l | 0,1 mg/l |
 | 21. | Phenolindex ber. als Phenol | 0,1 mg/l | 10 mg/l |
 | 22. | Summe d. flücht. aromat. Kohlenwasserstoffe Benzol, Toluol, Xylole und Ethylbenzol (BTXE) | 0,1 mg/l | 0,5 mg/l |
 | m) |
-- a) Bei der Auswahl (§ 4 Abs. 1 1. Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, daß mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter Nr. 2.4 (Fischtoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen. Bei biologischer Reinigung des Abwassers gemäß § 1 Abs. 2 ist der Einsatz des Parameters Nr. 2 zur Abwasserüberwachung nicht erforderlich.
+- a) Bei der Auswahl (§ 4 Abs. 1 1. Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, daß mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter Nr. 2.4 (Fischeitoxizität GF,Ei) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen. Bei biologischer Reinigung des Abwassers gemäß § 1 Abs. 2 ist der Einsatz des Parameters Nr. 2 zur Abwasserüberwachung nicht erforderlich.
 - b) Eine Abwassereinleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - d) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn sichergestellt ist, daß es zu keinen Ablagerungen auf Grund einer Einleitung gemäß § 1 Abs. 2 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
 - e) Die Vorschreibung ist nur erforderlich, wenn Zinn bei der Kunstharzherstellung als Katalysator verwendet wird.
 - f) Die Festlegung für den Parameter Freies Chlor erübrigt eine Festlegung für den Parameter Gesamtchlor.
 - g) Bei biologischer Abwasserreinigung ist der Emissionswert nur bei einer Abwassertemperatur größer als 12 °C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage einzuhalten. Die Abwassertemperatur von 12 °C gilt als unterschritten, wenn bei fünf Temperaturmessungen im Laufe eines Tages mehr als ein Meßwert unter dem Wert von 12 °C liegt.
-- h) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage (ÖNORM B 2503, Sept. 1992) festzulegen.
+- h) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 - i) Vorschreibung nur erforderlich, wenn die bei der Kunstharzherstellung eingesetzten Roh-, Arbeits- oder Hilfsstoffe anorganische oder organische Cyanide enthalten.
-- j) Anstelle des Emissionswertes für die Konzentration gilt
+- j) Im Einzelfall sind je nach Baustoffen und Mischungsverhältnissen in der öffentlichen Kanalisation höhere Werte zulässig (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
+- k) Anstelle des Emissionswertes für die Konzentration gilt
   - 1. bei Abwasser gemäß § 1 Abs. 3 Z 1 lit. c ein Emissionswert von 0,2 kg/t,
   - 2. bei Abwasser gemäß § 1 Abs. 3 Z 1 lit. d ein Emissionswert von 0,3 kg/t.
 Die spezifischen Frachten beziehen sich auf die Tonne installierte Produktionskapazität für Festharz.
-- k) Anstelle des Emissionswertes für die Konzentration gilt
+- l) Anstelle des Emissionswertes für die Konzentration gilt
   - 1. bei Abwasser gemäß § 1 Abs. 3 Z 1 lit. c ein Emissionswert von 0,3 kg/t,
   - 2. bei Abwasser gemäß § 1 Abs. 3 Z 1 lit. d ein Emissionswert von 0,6 kg/t.
 Die spezifischen Frachten beziehen sich auf die Tonne installierte Produktionskapazität für Festharz.
-- l) Anstelle des Emissionswertes für die Konzentration gilt
+- m) Anstelle des Emissionswertes für die Konzentration gilt
   - 1. bei Abwasser gemäß § 1 Abs. 3 Z 1 lit. c ein Emissionswert von 0,2 kg/t,
   - 2. bei Abwasser gemäß § 1 Abs. 3 Z 1 lit. d ein Emissionswert von 0,3 kg/t.
 Die spezifischen Frachten beziehen sich auf die Tonne installierte Produktionskapazität für Festharz.
-- m) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn im Abwasser kein Benzol bestimmbar ist.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12140292","since":"1997-12-03"} -->
-
-**Anlage B**
-**Methodenvorschriften gemäß § 4**
-1. Die Parameter Nr. 2, 5, 6, 8, 9, 11, 12, 14 bis 19 und 21 der Anlage A sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen. Bei Entleerung eines Stapelbehälters gilt die Stichprobe als mengenproportionale Probenahme für das entleerte Abwasservolumen.
-2. Die Parameter Nr. 1, 3, 4, 7, 10, 13, 20 und 22 der Anlage A sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-3. Die Emissionswerte der Parameter Nr. 3, 5, 6, 11 sowie 14 bis 22 der Anlage A beziehen sich auf Gesamtgehalte.
+- n) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn im Abwasser kein Benzol bestimmbar ist.

@@ -85,10 +85,10 @@ Mehrfachnutzung von Wasser in hintereinandergeschalteten Arbeits- oder direkten 
   - d) vom Abwasser gesonderte Entsorgung von bei der Abwasserreinigung anfallenden Rückständen, die nicht in Produktionsprozessen wieder verwertet werden können.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12139105","since":"1996-12-29"} -->
+<!-- {"label":"§ 2","id":"NOR40214955","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. Bei der wasserrechtlichen Bewilligung einer Einleitung gemäß § 1 Abs. 1 bis 4 ist die Bewilligungsfrist für die Parameter
-Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9), Chrom-Gesamt (Nr. 10), Chrom-VI (Nr. 11), Cobalt (Nr. 12), Kupfer (Nr. 14), Molybdän (Nr. 16), Nickel (Nr. 17), Quecksilber (Nr. 18), Silber (Nr. 19), Thallium (Nr. 20), Vanadium (Nr. 21), Wolfram (Nr. 22), Zink (Nr. 23), Zinn (Nr. 24), Freies Chlor (Nr. 25), Ammonium (Nr. 26), Cyanid (Nr. 27), Nitrit (Nr. 29), Sulfid (Nr. 32), AOX (Nr. 35), Summe der Kohlenwasserstoffe (Nr. 36), Phenolindex (Nr. 37) und Hexachlorbenzol (Nr. 38) der Anlagen A bis D
+Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9), Chrom-Gesamt (Nr. 10), Chrom-VI (Nr. 11), Cobalt (Nr. 12), Kupfer (Nr. 14), Molybdän (Nr. 16), Nickel (Nr. 17), Quecksilber (Nr. 18), Silber (Nr. 19), Thallium (Nr. 20), Vanadium (Nr. 21), Wolfram (Nr. 22), Zink (Nr. 23), Zinn (Nr. 24), Freies Chlor (Nr. 25), Ammonium (Nr. 26), Cyanid (Nr. 27), Nitrit (Nr. 29), Sulfid (Nr. 32), AOX (Nr. 35), Kohlenwasserstoff-Index (Nr. 36), Phenolindex (Nr. 37) und Hexachlorbenzol (Nr. 38) der Anlagen A bis D
 gesondert zu begrenzen; die Frist hat fünf Jahre zu betragen.
 
 ## § 3
@@ -100,7 +100,7 @@ gesondert zu begrenzen; die Frist hat fünf Jahre zu betragen.
 (4) Bei einer Abwassereinleitung gemäß § 1 Abs. 4 ergibt sich die höchstzulässige Tagesfracht für einen Abwasserinhaltsstoff, dessen Emissionswert als spezifische Fracht festgelegt ist, durch Multiplikation des Emissionswertes mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden Größe der maximalen Tagesproduktionskapazität (bei Hexachlorbenzol der maximalen Tagesbehandlungskapazität mit Chlor oder chlorabspaltenden Substanzen) an Aluminium oder Aluminiumlegierung (ausgedrückt in Tonnen pro Tag) einer Anlage gemäß § 1 Abs. 8.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12139107","since":"1996-12-29"} -->
+<!-- {"label":"§ 4","id":"NOR40214956","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlagen A bis D ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -111,23 +111,24 @@ gesondert zu begrenzen; die Frist hat fünf Jahre zu betragen.
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 38 der Anlagen A bis D ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A bis D sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage E enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A bis D sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12139108","since":"1996-12-29"} -->
+<!-- {"label":"§ 5","id":"NOR40214957","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1 bis 4 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlagen A bis D (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
+(3) § 2, § 4 Abs. 4, Anlage A Pkt. 2 und Pkt. 36, Anlage A Fußnote d), Anlage B Pkt. 2 und Pkt. 36, Anlage B Fußnote g), Anlage C Pkt. 2 und Pkt. 36, Anlage C Fußnote e), Anlage D Pkt. 2 und Pkt. 36 und Anlage D Fußnote g) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage E außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12139109","since":"1996-12-29"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214958","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **ANLAGE A**
 | Emissionsbegrenzungen gemäß § 1 Abs. 1 (Blei-, Wolfram-, Zinkerzaufbereitung) |
 | Anforderungen an Einleitungen in ein Fließgewässer |
 | A.1 Allgemeine Parameter |
 | 1. | Temperatur | 30 ºC |
-| 2. | Fischtoxizität GF | 2 |
+| 2. | Fischeitoxizität GF,Ei | 2 |
 | a) |
 | 3. | Abfiltrierbare | 50 mg/l |
 | Stoffe | 0,2 kg/t d) |
@@ -180,29 +181,28 @@ gesondert zu begrenzen; die Frist hat fünf Jahre zu betragen.
 | stoffbedarf, CSB |
 | ber. als O2 |
 | g) |
-| 36. | Summe d. | 5,0 mg/l |
-| Kohlenwasserstoffe |
+| 36. | Kohlenwasserstoff-Index | 5,0 mg/l |
 | 37. | Phenolindex | 0,1 mg/l |
 | ber. als Phenol |
 | f) |
 - a) Im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - c) Beim Parameter Abfiltrierbare Stoffe sind sowohl der Emissionswert für die Konzentration als auch der Emissionswert für die spezifische Fracht vorzuschreiben.
-- d) Der Emissionswert bezieht sich auf die Tonne Erzrohgut, die durch eine nasse Aufbereitungs- und Veredelungsanlage gemäß § 1 Abs. 5 (oder den nassen Teil einer kombinierten naß-trockenen Anlage) durchgesetzt wird. Der Emissionswert gilt für eine nasse Aufbereitungs- und Veredelungsanlage, aus welcher ein Aufbereitungs- und Veredelungsprodukt mit einem Masseanteil der Kornfraktion kleiner als 0,01 mm von nicht weniger als 40 kg pro Tonne Trockensubstanz (entsprechend 4 Masse-% der Trockensubstanz) gewonnen wird. Beträgt der Masseanteil der Kornfraktion kleiner als 0,01 mm weniger als 40 kg pro Tonne Trockensubstanz des Aufbereitungs- und Veredelungsproduktes, so ist ein Emissionswert entsprechend 0,5 % des Masseanteiles der Kornfraktion kleiner als 0,01 mm in der Trockensubstanz des Aufbereitungs- und Veredelungsproduktes einzuhalten.
+- d) Der Emissionswert bezieht sich auf die Tonne Erzrohgut, die durch eine nasse Aufbereitungs- und Veredelungsanlage gemäß § 1 Abs. 5 (oder den nassen Teil einer kombinierten naß-trockenen Anlage) durchgesetzt wird. Der Emissionswert gilt für eine nasse Aufbereitungs- und Veredelungsanlage, aus welcher ein Aufbereitungs- und Veredelungsprodukt mit einem Masseanteil der Kornfraktion kleiner als 0,01 mm von nicht weniger als 40 kg pro Tonne Trockensubstanz (entsprechend 4 Masse-% der Trockensubstanz) gewonnen wird. Beträgt der Masseanteil der Kornfraktion kleiner als 0,01 mm weniger als 40 kg pro Tonne Trockensubstanz des Aufbereitungs- und Veredelungsproduktes, so ist ein Emissionswert entsprechend 0,5 % des Masseanteiles der Kornfraktion kleiner als 0,01 mm in der Trockensubstanz des Aufbereitungs- und Veredelungsproduktes einzuhalten. In die Bestimmung des Massenanteiles der Kornfraktion kleiner als 0,01 mm sind alle Aufbereitungs- und Veredelungsprodukte feststoffmengenproportional einzubeziehen, die im Probenahmezeitraum aus der Aufbereitungs- und Veredelungsanlage (bzw. deren nassem Anlagenteil) gewonnen werden. Die Bestimmung der Kornfraktion kleiner als 0,01 mm hat entsprechend Methode betreffend „Korngrößenverteilung“ gemäß Anlage A Abschnitt IV der MVW zu erfolgen.
 - e) Vorschreibung nur erforderlich bei Abwasser gemäß § 1 Abs. 1 aus der Aufbereitung und Veredelung von Wolframerzen.
 - f) Vorschreibung nur erforderlich bei Abwasser gemäß § 1 Abs. 1 aus der Aufbereitung und Veredelung von Blei- oder Zinkerzen.
 - g) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12139110","since":"1996-12-29"} -->
+<!-- {"label":"Anl. 2","id":"NOR40214961","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **ANLAGE B**
 | Emissionsbegrenzungen gemäß § 1 Abs. 2 (Blei-, Kupfer-, Zinkmetallherstellung und -verarbeitung) |
 | I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | B.1 Allgemeine Parameter |
 | 1. | Temperatur | 30 ºC | 35 ºC |
-| 2. | Fischtoxizität | 4 | keine Beeinträchtigungen der |
-| GF a) | biologischen Abbauvorgänge |
+| 2. | Fischeitoxizität | 4 | keine Beeinträchtigungen der |
+| GF,Ei a) | biologischen Abbauvorgänge |
 | 3. | Abfiltrierbare | 50 mg/l | 250 mg/l |
 | Stoffe |
 | b) |
@@ -276,29 +276,28 @@ gesondert zu begrenzen; die Frist hat fünf Jahre zu betragen.
 | Halogene, (AOX) |
 | ber. als Cl |
 | j) |
-| 36. | Summe d. | 10 mg/l | 10 mg/l |
-| Kohlenwasserstoffe |
+| 36. | Kohlenwasserstoff-Index | 10 mg/l | 10 mg/l |
 - a) Im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen;
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - c) Ist die der wasserrechtlichen Bewilligung einer Anlage gemäß § 1 Abs. 6 Z 1 bis 5 zugrundeliegende Jahresproduktionskapazität an Blei-, Kupfer- oder Zinkmetall einschließlich Nebenprodukten größer als 10 Tonnen, so ist zusätzlich zum Emissionswert für die Konzentration der Emissionswert für die spezifische Fracht einzuhalten; dieser bezieht sich auf die Tonne installierte Produktionskapazität für Blei-, Kupfer- oder Zinkmetall einschließlich Nebenprodukte. Der Emissionswert für die spezifische Fracht gilt nicht, wenn in einer Anlage gemäß § 1 Abs. 6 lediglich eine Tätigkeit der Z 1 bis 4 ausgeübt wird.
 - d) Enthält ein ungereinigter Abwasserteilstrom aus einer Tätigkeit gemäß § 1 Abs. 6 mehr als 1,0 mg/l Cadmium, so ist er derart vorzureinigen, daß der Emissionswert von 0,1 mg/l am Ablauf der Teilstromreinigungsanlage eingehalten wird.
 - e) Enthält ein ungereinigter Abwasserteilstrom aus einer Tätigkeit gemäß § 1 Abs. 6 mehr als 0,1 mg/l Quecksilber, so ist er derart vorzureinigen, daß der Emissionswert von 0,01 mg/l am Ablauf der Teilstromreinigungsanlage eingehalten wird.
 - f) Die Festlegung für den Parameter Freies Chlor erübrigt eine Festlegung für den Parameter Gesamtchlor. Die Vorschreibung ist nur erforderlich, wenn zur Cyanidoxidation Chlor oder chlorabspaltende Substanzen verwendet werden.
-- g) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen.
+- g) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 - h) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 - i) Der Emissionswert bezieht sich auf die Tonne installierte Produktionskapazität für Blei-, Kupfer- oder Zinkmetall einschließlich Nebenprodukte.
 - j) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12139111","since":"1996-12-29"} -->
+<!-- {"label":"Anl. 3","id":"NOR40214959","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **ANLAGE C**
 | Emissionsbegrenzungen gemäß § 1 Abs. 3 (Molybdän- und Wolframmetallherstellung und -verarbeitung) |
 | I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | C.1 Allgemeine Parameter |
 | 1. | Temperatur | 30ºC | 35 ºC |
-| 2. | Fischtoxizität | 4 | keine Beeinträchtigung |
-| GF a) | der biologischen |
+| 2. | Fischeitoxizität | 4 | keine Beeinträchtigung |
+| GF,Ei a) | der biologischen |
 | Abbauvorgänge |
 | 3. | Abfiltrierbare | 50mg/l | 250 mg/l |
 | Stoffe |
@@ -347,27 +346,26 @@ gesondert zu begrenzen; die Frist hat fünf Jahre zu betragen.
 | Halogene, (AOX) |
 | ber. als Cl |
 | h) |
-| 36. | Summe d. Kohlen- | 10mg/l | 10 mg/l |
-| wasserstoffe |
+| 36. | Kohlenwasserstoff-Index | 10mg/l | 10 mg/l |
 - a) Im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen;
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - c) Ist die der wasserrechtlichen Bewilligung einer Anlage gemäß § 1 Abs. 7 Z 1 bis 5 zugrundeliegende Jahresproduktionskapazität an Molybdänmetall einschließlich Nebenprodukten größer als 10 Tonnen, so ist zusätzlich zum Emissionswert für die Konzentration der Emissionswert für die spezifische Fracht einzuhalten. Der Emissionswert für die spezifische Fracht bezieht sich auf die Tonne installierte Produktionskapazität für Molybdänmetall einschließlich Nebenprodukte. Der Emissionswert für die spezifische Fracht gilt nicht, wenn in einer Anlage gemäß § 1 Abs. 7 für Molybdän lediglich eine Tätigkeit der Z 1 bis 4 ausgeübt wird.
 - d) Ist die der wasserrechtlichen Bewilligung einer Anlage gemäß § 1 Abs. 7 Z 1 bis 5 zugrundeliegende Jahresproduktionskapazität an Wolframmetall einschließlich Nebenprodukten größer als 10 Tonnen, so ist zusätzlich zum Emissionswert für die Konzentration der Emissionswert für die spezifische Fracht einzuhalten. Der Emissionswert für die spezifische Fracht bezieht sich auf die Tonne installierte Produktionskapazität für Wolframmetall einschließlich Nebenprodukte. Der Emissionswert für die spezifische Fracht gilt nicht, wenn in einer Anlage gemäß § 1 Abs. 7 für Wolfram lediglich eine Tätigkeit der Z 1 bis 4 ausgeübt wird.
-- e) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen.
+- e) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 - f) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 - g) Der Emissionswert bezieht sich auf die Tonne installierte Produktionskapazität für Molybdän- oder Wolframmetall einschließlich Nebenprodukte.
 - h) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12139112","since":"1996-12-29"} -->
+<!-- {"label":"Anl. 4","id":"NOR40214960","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **ANLAGE D**
 | Emissionsbegrenzungen gemäß § 1 Abs. 4 (Aluminiummetallherstellung und -verarbeitung) |
 | I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | D.1 Allgemeine Parameter |
 | 1. | Temperatur | 30 ºC | 35 ºC |
-| 2. | Fischtoxizität | 4 | keine Beeinträchtigungen |
-| GF a) | der biologischen |
+| 2. | Fischeitoxizität | 4 | keine Beeinträchtigungen |
+| GF,Ei a) | der biologischen |
 | Abbauvorgänge |
 | 3. | Abfiltrierbare | 50 mg/l | 250 mg/l |
 | Stoffe |
@@ -419,8 +417,7 @@ gesondert zu begrenzen; die Frist hat fünf Jahre zu betragen.
 | Halogene, (AOX) |
 | ber. als Cl |
 | i) |
-| 36. | Summe der | 0,05 kg/t | 0,05 kg/t |
-| Kohlenwasserstoffe |
+| 36. | Kohlenwasserstoff-Index | 0,05 kg/t | 0,05 kg/t |
 | c) |
 | 38. | Hexachlorbenzol | 0,003 mg/l | 0,003 mg/l |
 | (HCB) | 0,3 mg/t | 0,3 mg/t |
@@ -431,29 +428,7 @@ gesondert zu begrenzen; die Frist hat fünf Jahre zu betragen.
 - d) Die Festlegung für den Parameter Freies Chlor erübrigt eine Festlegung für den Parameter Gesamtchlor.
 - e) Die Anforderung ist im Abwasserteilstrom aus der Abluftreinigung der Chlorraffination eines Betriebes oder einer Anlage gemäß § 1 Abs. 8 Z 2 einzuhalten; im Gesamtabwasser eines Betriebes oder einer Anlage gemäß § 1 Abs. 8 Z 2 darf kein Freies Chlor bestimmbar sein.
 - f) Der Emissionswert ist im Abwasserteilstrom aus der Ofenausbruchlaugung einzuhalten.
-- g) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen.
+- g) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 - h) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 - i) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX. Die Anforderung ist im Abwasserteilstrom aus der Abluftreinigung der Chlorraffination eines Betriebes oder einer Anlage gemäß § 1 Abs. 8 Z 2 einzuhalten.
 - j) Die Anforderung für Hexachlorbenzol ist im Abwasserteilstrom aus der Abluftreinigung der Chlorraffination eines Betriebes oder einer Anlage gemäß § 1 Abs. 8 Z 2 einzuhalten. Der Emissionswert für die spezifische Fracht ist zusätzlich zum Emissionswert für die Konzentration vorzuschreiben; er bezieht sich auf die Tonne installierte Raffinationskapazität für Aluminiummetall oder -legierung mit Chlor oder chlorabspaltenden Substanzen.
-
-## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12139113","since":"1996-12-29"} -->
-
-**ANLAGE E**
-**Methodenvorschriften gemäß § 4**
-1. In die Bestimmung des Massenanteiles der Kornfraktion kleiner als 0,01 mm gemäß Anlage A Fußnote d) sind alle Aufbereitungs- und Veredelungsprodukte feststoffmengenproportional einzubeziehen, die im Probenahmezeitraum (Z 2 und 3) aus der Aufbereitungs- und Veredelungsanlage (bzw. deren nassem Anlagenteil) gewonnen werden. Die Bestimmung der Kornfraktion kleiner als 0,01 mm hat entsprechend ÖNORM B 4412 Juli 1974 zu erfolgen.
-2. Die Parameter Nr. 2, Nr. 5 bis 10, Nr. 12 bis 24, Nr. 26, 28, 30 und 31 sowie Nr. 34 bis 38 der Anlagen A bis D sind anhand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen.
-3. Die Parameter Nr. 1, 3, 4, 11, 25, 27, 29, 32 und 33 der Anlagen A bis D sind anhand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobennahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-4. Die Parameter Nr. 2 und 3, Nr. 5 bis 10, Nr. 12 bis 24, Nr. 30 sowie Nr. 34 bis 38 der Anlagen A bis D beziehen sich auf Gesamtgehalte.
-5. Den Emissionswerten der Parameter Nr. 15, 16, 20, 21, 22 oder 38 der Anlagen A bis D liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für einen Parameter Nr. 15, 16, 20, 21, 22 oder 38 der Anlagen A bis D gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze unter dem Emissionswert liegt.
-| Nr. | Parameter | Analysenmethode |
-| 15 | Mangan | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 16 | Molybdän | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 20 | Thallium | DIN 38406-E21, Sept. 1980 |
-| 21 | Vanadium | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 22 | Wolfram | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 38 | Hexachlorbenzol | DIN 38407-F2, Febr. 1993 |

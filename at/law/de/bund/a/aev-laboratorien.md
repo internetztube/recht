@@ -58,9 +58,9 @@ der Ableitung vorhergehende Desinfektion bzw. Inaktivierung des belasteten Teils
 - 11. Einsatz physikalischer, physikalisch-chemischer oder chemischer, bei Direkteinleitern in Abhängigkeit von der Abwasserbeschaffenheit auch biologischer Abwasserreinigungsverfahren.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12139087","since":"1996-12-29"} -->
+<!-- {"label":"§ 2","id":"NOR40215005","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
-§ 2. Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 ist die Bewilligungsfrist für die Parameter Antimon (Nr. 1), Molybdän (Nr. 3), Thallium (Nr. 4), Vanadium (Nr. 5), Wismut (Nr. 6), Wolfram (Nr. 7), Ammonium (Nr. 8) und Summe der Kohlenwasserstoffe (Nr. 11) der Anlage A sowie für einen sonstigen gemäß § 1 Abs. 1 vorgeschriebenen gefährlichen Abwasserinhaltsstoff gemäß Anlage B der AAEV gesondert zu begrenzen; die Frist hat sieben Jahre zu betragen.
+§ 2. Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 ist die Bewilligungsfrist für die Parameter Antimon (Nr. 1), Molybdän (Nr. 3), Thallium (Nr. 4), Vanadium (Nr. 5), Wismut (Nr. 6), Wolfram (Nr. 7), Ammonium (Nr. 8) und Kohlenwasserstoff-Index (Nr. 11) der Anlage A sowie für einen sonstigen gemäß § 1 Abs. 1 vorgeschriebenen gefährlichen Abwasserinhaltsstoff gemäß Anlage B der AAEV gesondert zu begrenzen; die Frist hat sieben Jahre zu betragen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12139088","since":"1996-12-29"} -->
@@ -68,7 +68,7 @@ der Ableitung vorhergehende Desinfektion bzw. Inaktivierung des belasteten Teils
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12139089","since":"1996-12-29"} -->
+<!-- {"label":"§ 4","id":"NOR40215006","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -83,17 +83,18 @@ der Ableitung vorhergehende Desinfektion bzw. Inaktivierung des belasteten Teils
 - 3. der sparsame Umgang mit sonstigem Wasser durch laufende und regelmäßige Aufzeichnungen des Wasserverbrauches in jährlichen Intervallen der Wasserrechtsbehörde nachgewiesen wird und
 - 4. die durch laufende und regelmäßige Aufzeichnungen dokumentierte ständige Beachtung der für das Laboratorium in Betracht kommenden Maßnahmen nach dem Stand der Technik gemäß § 1 Abs. 5 zur Vermeidung der Ableitung gefährlicher Abwasserinhaltsstoffe in jährlichen Intervallen der Wasserrechtsbehörde nachgewiesen wird.
 (5) Bei einer Abwassereinleitung aus einem Laboratoriumsverbund, in dem verschiedenartige Laboratorien unter den Bedingungen des § 1 Abs. 4 lit. b vereinigt sind, kann Abs. 4 sinngemäß angewandt werden mit der Maßgabe, daß als Grenze der Geringfügigkeit pro Laboratoriumsart gemäß § 1 Abs. 2 Z 1 bis 7 ein Verbrauch an vollentsalztem und destilliertem Wasser von 4 m3/d gilt und die Gesamtmenge des Verbrauches an vollentsalztem und destilliertem Wasser des Laboratoriumsverbundes nicht größer ist als 14 m3/d.
-(6) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(6) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12139090","since":"1996-12-29"} -->
+<!-- {"label":"§ 5","id":"NOR40215007","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von sechs Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Für eine Abwassereinleitung gemäß § 4 Abs. 4 oder 5 gilt der erstmalige Nachweis gemäß § 4 Abs. 4 als Anpassung im Sinne des § 33c Abs. 1 und 2 WRG.
 (3) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
+(4) § 2, § 4 Abs. 6, Anlage A Pkt. 11 und Anlage A Fußnote b) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12139091","since":"1996-12-29"} -->
+<!-- {"label":"Anl. 1","id":"NOR40215008","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **ANLAGE A**
 **Emissionsbegrenzungen gemäß § 1**
@@ -127,34 +128,8 @@ der Ableitung vorhergehende Desinfektion bzw. Inaktivierung des belasteten Teils
 | Phosphor |
 | ber. als P |
 | A.3 Organische Parameter |
-| 11. | Summe der Kohlen- | 5,0 mg/l | 30 mg/l |
-| wasserstoffe |
+| 11. | Kohlenwasserstoff-Index | 5,0 mg/l | 30 mg/l |
 - a) Bei biologischer Reinigung des Abwassers gilt die Anforderung nur bei einer Abwassertemperatur größer 12 °C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Die Abwassertemperatur von 12 ºC gilt als unterschritten, wenn bei fünf gleichmäßig über den Probenahmezeitraum verteilten Temperaturmessungen mehr als ein Meßwert unter dem Wert von 12 ºC liegt.
-- b) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für ementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen.
+- b) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für ementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 - c) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - d) Wird das Abwasser mittels biologischer Verfahren gereinigt und liegt der wasserrechtlichen Bewilligung der Abwasserreinigungsanlage eine Tagesrohzulauffracht von mehr als 300 kg BSB5 zugrunde, so ist die der Abwasserreinigungsanlage zufließende Fracht an Ges. geb. Stickstoff um mehr als 75% zu vermindern (Mindestwirkungsgrad). Der Mindestwirkungsgrad bezieht sich auf die der Abwasserreinigungsanlage zufließende bzw. die aus der Abwasserreinigungsanlage abfließende Fracht an Ges. geb. Stickstoff.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12139092","since":"1996-12-29"} -->
-
-**ANLAGE B**
-**Methodenvorschriften gemäß § 4**
-1. Ein Abwasserparameter Nr. 1 bis 11 der Anlage A ist anhand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen.
-2. Die Parameter Nr. 1 bis 7 sowie Nr. 9 bis 11 der Anlage A beziehen sich auf Gesamtgehalte.
-3. Den Emissionswerten der Parameter Nr. 1 bis 7 und Nr. 9 der Anlage A liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für einen Parameter Nr. 1 bis 7 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze unter dem Emissionswert liegt; für Parameter Nr. 9 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze nicht größer ist als 0,5 mg/l (ber. als N).
-| Nr. | Parameter | Analysenmethode |
-| 1 | Antimon | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 2 | Mangan | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 3 | Molybdän | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 4 | Thallium | DIN 38406-E21, Sept. 1980 |
-| 5 | Vanadium | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 6 | Wismut | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 7 | Wolfram | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 9 | Gesamter gebundener | DIN 38409-H27, Juli 1992 |
-| Stickstoff |

@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Wasseraufbereitung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12139128","since":"1996-12-29"} -->
+<!-- {"label":"§ 1","id":"NOR40215082","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser gemäß Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage A festgelegten Emissionswerte vorzuschreiben.
 (2) Abs. 1 gilt für Abwasser aus der
@@ -30,7 +30,7 @@ language_status: "official"
 - 1. Bevorzugter Einsatz jener Aufbereitungstechnologien, bei denen möglichst geringe Mengen an Aufbereitungsrückständen oder bei denen wieder- oder weiterverwertbare Aufbereitungsrückstände (zB in der Abluft- oder Abwasserreinigung oder in der Baustoffindustrie) anfallen.
 - 2. Vom Abwasser getrennte Entsorgung der Reste von Aufbereitungschemikalien und von Reinigungs- oder Desinfektionsmittelresten; vom Abwasser getrennte Behandlung und Entsorgung von festen Rückständen aus der Wasseraufbereitung und der Abwasserreinigung (AWG, BGBl. Nr. 325/1990).
 - 3. Einsatz ausschließlich solcher Wasch- oder Reinigungsmittel, die den Anforderungen des Waschmittelgesetzes (BGBl. Nr. 300/1984) und darauf aufbauender Verordnungen entsprechen.
-- 4. Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern aller eingesetzten Arbeitsstoffe; bevorzugter Einsatz solcher nicht toxischer Aufbereitungschemikalien, deren Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Medium größer ist als 80% nach einer Testdauer von 14 Tagen (ÖNORM ISO 7827 Dez. 1987); Verzicht auf den Einsatz von Ethylendiamintetraessigsäure, ihrer Homologen und deren Salze sowie von anderen Aminopolycarbonsäuren, ihren Homologen und deren Salzen; Verzicht auf den Einsatz von metallorganischen Verbindungen, von Chromaten und Nitriten; bei Einsatz organischer Polyelektrolyte auf der Basis von Acrylamid, Acrylnitril oder ähnlichen Monomeren mit wassergefährdenden Eigenschaften Anwendung von Produkten mit einem Monomeranteil von kleiner als 0,1 Masseprozent; Einsatz mineralölarmer oder mineralölfreier Flockungshilfsmittel; Einsatz von Aufbereitungs- oder Regenerationschemikalien mit möglichst geringem Gehalt an halogenorganischen Verbindungen.
+- 4. Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern aller eingesetzten Arbeitsstoffe; bevorzugter Einsatz solcher nicht toxischer Aufbereitungschemikalien, deren Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Medium größer ist als 80% nach einer Testdauer von 14 Tagen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung); Verzicht auf den Einsatz von Ethylendiamintetraessigsäure, ihrer Homologen und deren Salze sowie von anderen Aminopolycarbonsäuren, ihren Homologen und deren Salzen; Verzicht auf den Einsatz von metallorganischen Verbindungen, von Chromaten und Nitriten; bei Einsatz organischer Polyelektrolyte auf der Basis von Acrylamid, Acrylnitril oder ähnlichen Monomeren mit wassergefährdenden Eigenschaften Anwendung von Produkten mit einem Monomeranteil von kleiner als 0,1 Masseprozent; Einsatz mineralölarmer oder mineralölfreier Flockungshilfsmittel; Einsatz von Aufbereitungs- oder Regenerationschemikalien mit möglichst geringem Gehalt an halogenorganischen Verbindungen.
 - 5. Minimierung der abzuleitenden Salzfrachten durch bevorzugten Einsatz von Membranverfahren (Mikrofiltration, Umkehrosmose, Elektrodialyse usw.), soweit dies auf Grund der Belastung des Rohwassers und der aufzubereitenden Wassermengen sinnvoll ist; gesonderte Erfassung der Regenerate bzw. Konzentrate von Ionentausch- oder Umkehrosmoseanlagen; der Ableitung vorhergehende gesonderte Reinigung der Regenerate und Konzentrate.
 - 6. Rückführung von Abwasser aus der Kiesfilterrückspülung und der Schlammbehandlung in den Wasseraufbereitungsprozeß, ausgenommen bei Einsatz lediglich mechanischer Verfahren vor der Filtration oder bei der Trink- oder Badewasseraufbereitung.
 - 7. Einsatz von Misch- oder Pufferbecken zwecks Mengen- und Konzentrationsausgleich.
@@ -50,7 +50,7 @@ gesondert zu begrenzen; die Frist hat fünf Jahre zu betragen.
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 der AAEV anhand der eingeleiteten Stundenfrachten der Abwasserinhaltsstoffe zu beurteilen. Die höchstzulässige Stundenfracht eines Abwasserinhaltsstoffes ergibt sich aus der Multiplikation der im Bewilligungsbescheid festzulegenden Größe der maximalen Stundenabwassermenge mit dem Emissionswert.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12139131","since":"1996-12-29"} -->
+<!-- {"label":"§ 4","id":"NOR40215083","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Ein Emissionswert für einen Abwasserparameter gemäß Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -66,17 +66,18 @@ gesondert zu begrenzen; die Frist hat fünf Jahre zu betragen.
 - a) der wasserrechtlichen Bewilligung der Wasseraufbereitungsanlage ein Wasserdurchfluß von nicht größer als 5 m3/d zugrundeliegt und
 - b) in jährlichen Intervallen der Wasserrechtsbehörde durch laufende und regelmäßige Aufzeichnungen nachgewiesen wird, daß das arithmetische Mittel des täglichen Wasserdurchflusses jedes Kalendermonates des Berichtsjahres durch die Wasseraufbereitungsanlage nicht größer ist als 5 m3/d und
 - c) der Wasserrechtsbehörde die durch laufende und regelmäßige Aufzeichnungen dokumentierte ständige Beachtung der Maßnahmen nach dem Stand der Technik (§ 1 Abs. 5 Z 1 bis 7) in jährlichen Intervallen nachgewiesen wird.
-(5) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(5) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen. Insbesondere sind die abweichenden oder speziellen Bestimmungen zur Probenahme gemäß Abschnitt V der Anlage A der MVW einzuhalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12139132","since":"1996-12-29"} -->
+<!-- {"label":"§ 5","id":"NOR40215084","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Für eine Abwassereinleitung gemäß § 4 Abs. 4 gilt der erstmalige Nachweis gemäß § 4 Abs. 4 als Anpassung im Sinne des § 33c Abs. 1 und 2 WRG.
 (3) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
+(4) § 1 Abs. 5 Z 4, § 4 Abs. 5, Anlage A Pkt. 2 und Pkt. 18, Anlage A Fußnote c), i) und j) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12139133","since":"1996-12-29"} -->
+<!-- {"label":"Anl. 1","id":"NOR40215085","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **ANLAGE A**
 | Emissionsbegrenzungen gemäß § 1 |
@@ -84,7 +85,7 @@ gesondert zu begrenzen; die Frist hat fünf Jahre zu betragen.
 | Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | A.1 | Allgemeine Parameter |
 | 1. Temperatur | 30 ºC | 35 ºC |
-| 2. Fischtoxizität GF a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| 2. Fischeitoxizität GF,Ei a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 | 3. Abfiltrierbare | 30 mg/l | 150 mg/l |
 | Stoffe b) | c) | d) |
 | 4. pH-Wert | 6,5-8,5 | 6,5-9,5 |
@@ -126,7 +127,7 @@ gesondert zu begrenzen; die Frist hat fünf Jahre zu betragen.
 | 17. Gesamt- | 2,0 mg/l | – |
 | Phosphor |
 | ber. als P |
-| 18. Sulfat | – | 200 mg/l, im Einzelfall nach Baustoffen und Mischungsverhältnissen im Kanal höhere Werte zulässig (ÖNORM B 2503 Sept. 1992) |
+| 18. Sulfat | – | 200 mg/l, i) |
 | ber. als SO4 |
 | A.3 | Organische Parameter |
 | 19. Ges. org. geb. | 30 mg/l | – |
@@ -149,32 +150,15 @@ gesondert zu begrenzen; die Frist hat fünf Jahre zu betragen.
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - c) Die Anforderung gilt nicht bei der Rohwasserentnahme aus einem Fließgewässer
   - 1. für Siebband- oder Siebtrommelabspritzwasser,
-  - 2. wenn die der Wasseraufbereitung zufließende Rohwassermenge nicht größer ist als 5% des Durchflusses Q95% (ÖNORM B 2400 Februar 1986) an der Entnahmestelle und die Wasseraufbereitung nur mit mechanischen Verfahren (Siebung, Sedimentation, Filtration ohne Chemikalieneinsatz) erfolgt,
-  - 3. wenn die der Wasseraufbereitung zufließende Rohwassermenge größer ist als 5% des Durchflusses Q95% an der Entnahmestelle, lediglich mechanische Verfahren (Siebung, Sedimentation, Filtration ohne Chemikalieneinsatz) eingesetzt werden und zum Zeitpunkt der Entnahme an der Entnahmestelle ein Durchfluß herrscht, der größer ist als der größte Jahresmittelwasserdurchfluß (HJMQ gemäß ÖNORM B 2400 Februar 1986).
-Als Rohwasserentnahmemenge gemäß Z 2 oder 3 ist jene Wassermenge maßgebend, die der wasserrechtlichen Bewilligung der Wasseraufbereitungsanlage zugrundeliegt.
+  - 2. wenn die der Wasseraufbereitung zufließende Rohwassermenge nicht größer ist als 5% des Durchflusses Q95% an der Entnahmestelle und die Wasseraufbereitung nur mit mechanischen Verfahren (Siebung, Sedimentation, Filtration ohne Chemikalieneinsatz) erfolgt,
+  - 3. wenn die der Wasseraufbereitung zufließende Rohwassermenge größer ist als 5% des Durchflusses Q95% an der Entnahmestelle, lediglich mechanische Verfahren (Siebung, Sedimentation, Filtration ohne Chemikalieneinsatz) eingesetzt werden und zum Zeitpunkt der Entnahme an der Entnahmestelle ein Durchfluß herrscht, der größer ist als der größte Jahresmittelwasserdurchfluß (HJMQ siehe technische Norm betreffend „Hydrologie – Hydrographische Fachausdrücke und Zeichen“ gemäß Anlage A Abschnitt IV der MVW).
+Als Rohwasserentnahmemenge gemäß Z 2 oder 3 ist jene Wassermenge maßgebend, die der wasserrechtlichen Bewilligung der Wasseraufbereitungsanlage zugrundeliegt. Als Q95% gilt jener Durchfluss, der an einer bestimmten Stelle oder in einem bestimmten Abschnitt eines Fließgewässers in einer mittleren Jahresdauerlinie an 347 Tagen erreicht oder überschritten wird.
 - d) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn sichergestellt ist, daß durch die Abwassereinleitung gemäß § 1 Abs. 1 keine Ablagerungen entstehen, die den Betrieb der Kanalisations- oder Abwasserbehandlungsanlage stören.
 - e) Vorschreibung nur erforderlich, wenn das der Aufbereitung zugeführte Rohwasser mit diesem Inhaltsstoff belastet ist.
 - f) Die Festlegung für den Parameter Freies Chlor erübrigt eine Festlegung für den Parameter Gesamt-Chlor.
 - g) Summe aus Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - h) Die Emissionsbegrenzung ist einzuhalten, wenn der wasserrechtlichen Bewilligung der Abwasserreinigungsanlage eine Stundenzulauffracht des ungereinigten Abwassers von mehr als 1,5 kg Ges. geb. Stickstoff zugrundeliegt. Anstelle des Konzentrationswertes kann ein Mindestwirkungsgrad der Abwasserreinigungsanlage von größer als 75% vorgeschrieben werden. Der Mindestwirkungsgrad bezieht sich auf die der Abwasserreinigungsanlage zufließende bzw. die aus der Abwasserreinigungsanlage abfließende Fracht an Ges. geb. Stickstoff.
-- i) Ein Emissionswert von 1 mg/l gilt für Abwasser aus
+- i) Im Einzelfall sind je nach Baustoffen und Mischungsverhältnissen im Kanal höhere Werte zulässig (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
+- j) Ein Emissionswert von 1 mg/l gilt für Abwasser aus
   - – der Abschlämmung von Flockungs- oder kombinierten Flockungs- und Fällungsanlagen
   - – der Regeneration von Ionentauschern oder Aufbereitungsanlagen mit Membrantechnik (zB Ultrafiltration, Umkehrosmose).
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12139134","since":"1996-12-29"} -->
-
-**ANLAGE B**
-**Methodenvorschriften gemäß § 4**
-1. Die Parameter Nr. 2, Nr. 5 bis 13 und Nr. 15 bis 23 der Anlage A sind anhand einer nicht abgesetzten homogenisierten Zweistundenmischprobe oder qualifizierten Stichprobe zu bestimmen; bei biologischer Behandlung des Abwassers ist der Parameter Ges. geb. Stickstoff anhand einer mengenproportionalen nicht abgesetzten homogenisierten Mischprobe zu bestimmen, die über einen Zeitraum von bis zu 24 Stunden gezogen wird.
-2. Die Parameter Nr. 1, 3, 4 sowie Nr. 14 der Anlage A sind anhand einer Stichprobe zu bestimmen.
-3. Ein gemäß § 4 Abs. 3 AAEV zusätzlich vorgeschriebener Abwasserparameter ist anhand einer nicht abgesetzten homogenisierten Zweistundenmischprobe oder qualifizierten Stichprobe zu bestimmen.
-4. Die Parameter Nr. 3, Nr. 5 bis 13, Nr. 16 und 17 sowie Nr. 19 bis 22 der Anlage A beziehen sich auf Gesamtgehalte.
-5. Den Emissionswerten der Parameter Nr. 11, 16 und 17 der Anlage A liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für einen Parameter Nr. 11 oder 17 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze unter dem Emissionswert liegt; für Parameter Nr. 16 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze nicht größer ist als 0,5 mg/l (ber. als N).
-| Nr. | Parameter | Analysenmethode |
-| 11 | Mangan | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 16 | Gesamter gebundener | DIN 38409-H27, Juli 1992 |
-| Stickstoff |
-| 17 | Gesamt-Phosphor | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |

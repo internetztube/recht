@@ -82,7 +82,7 @@ erzielt wird;
 (2) Eine Abwassereinleitung gemäß § 1 Abs. 3 ist gemäß § 6 AAEV zu beurteilen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12138097","since":"1995-12-31"} -->
+<!-- {"label":"§ 4","id":"NOR40215091","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlagen A oder B ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -94,24 +94,25 @@ erzielt wird;
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2 oder 3, Nr. 5 oder 6 oder Nr. 8 bis 12 der Anlagen A oder B ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem (bei Ammonium dessen 4fachem) liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur, pH-Wert und Ges. geb. Stickstoff gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A oder B sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage C enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A oder B sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 (5) Für eine Abwassereinleitung gemäß § 1 Abs. 3 gilt bezüglich Eigen- und Fremdüberwachung § 7 AAEV.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12138098","since":"1995-12-31"} -->
+<!-- {"label":"§ 5","id":"NOR40215092","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 oder 2 hat innerhalb von 5 Jahren den Emissionsbegrenzungen der Anlagen A oder B (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
+(3) § 4 Abs. 4, Anlage A Pkt. 2 und Anlage B Pkt. 2 in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage C außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12138099","since":"1995-12-31"} -->
+<!-- {"label":"Anl. 1","id":"NOR40215093","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1 Abs. 1 *)**
 | Anforderungen an die Einleitung in ein Fließgewässer |
 | A.1 Allgemeine Parameter |
 | 1. | Temperatur | 30 ºC |
-| 2. | Toxizität GF | 2 |
+| 2. | Fischeitoxizität GF,Ei | 2 |
 | a) |
 | 3. | Absetzbare Stoffe | 0,3 ml/l |
 | b) |
@@ -149,14 +150,14 @@ _______________________
 *) Bei einem Kampagnebetrieb gemäß § 1 Abs. 4 können für die Dauer der Einfahrphase der biologischen Stufe der Abwasserbehandlungsanlage zu Kampagnebeginn abweichende Regelungen gemäß § 33b Abs. 10 WRG getroffen werden.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12138100","since":"1995-12-31"} -->
+<!-- {"label":"Anl. 2","id":"NOR40215094","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage B**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2 *)**
 | Anforderungen an die Einleitung in ein Fließgewässer |
 | B.1 Allgemeine Parameter |
 | 1. | Temperatur | 30 ºC |
-| 2. | Toxizität GF | 2 |
+| 2. | Fischeitoxizität GF,Ei | 2 |
 | a) |
 | 3. | Absetzbare Stoffe | 0,3 ml/l |
 | b) |
@@ -199,16 +200,3 @@ k) Bezogen auf die Tonne Kartoffelstärkederivat.
 l) Bezogen auf die Tonne Maisstärkederivat.
 ___________________
 *) Bei einem Kampagnebetrieb gemäß § 1 Abs. 5 zu Kampagnebeginn oder nach Betriebsstillständen, die länger als zwei Wochen angedauert haben, können für die Dauer der Einfahrphase der biologischen Stufe der Abwasserbehandlungsanlage abweichende Regelungen gemäß § 33b Abs. 10 WRG getroffen werden.
-
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12138101","since":"1995-12-31"} -->
-
-**Anlage C**
-**Methodenvorschriften gemäß § 4**
-- 1. Konzentrationen und Frachten von Abwasserinhaltsstoffen (Eigenschaften) der Anlagen A und B sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen.
-- 2. Ausgenommen von Z 1 sind die Parameter Nr. 1, 3 und 4 der Anlagen A und B; bei diesen Abwasserinhaltsstoffen (Eigenschaften) sind Stichproben zu ziehen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Parameter Nr. 3 sowie Nr. 7 bis 12 der Anlagen A und B beziehen sich auf Gesamtgehalte.
-- 4. Der Emissionsbegrenzung des Parameters Nr. 7 der Anlagen A und B liegt folgende oder gleichwertige Analysenmethode zugrunde. Für den Parameter Nr. 7 der Anlagen A und B gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze nicht größer ist als 0,5 mg/l (ber. als N).
-| Nr. | Parameter | Analysenmethode |
-| 7 | Gesamter gebundener | DIN 38409-H27, |
-| Stickstoff | Juli 1992 |

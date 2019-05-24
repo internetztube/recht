@@ -82,10 +82,10 @@ bei Einsatz nasser Verfahren zur Abluftreinigung Kreislaufführung des Waschwass
   - i) vom Abwasser gesonderte Erfassung und Verwertung der bei der Abwasserreinigung anfallenden Rückstände oder deren Entsorgung als Abfall (AWG, BGBl. Nr. 325/1990).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12140542","since":"1998-11-28"} -->
+<!-- {"label":"§ 2","id":"NOR40214947","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. (1) Durch nachstehend genannte Parameter der Anlagen A bis C werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfaßt:
-Blei (Nr. 6), Cadmium (Nr. 7), Chrom-Gesamt (Nr. 8), Chrom-VI (Nr. 9), Cobalt (Nr. 10), Kupfer (Nr. 12), Nickel (Nr. 13), Zink (Nr. 14), Ammonium (Nr. 15), AOX (Nr. 19), Summe der Kohlenwasserstoffe (Nr. 20) und Phenolindex (Nr. 21).
+Blei (Nr. 6), Cadmium (Nr. 7), Chrom-Gesamt (Nr. 8), Chrom-VI (Nr. 9), Cobalt (Nr. 10), Kupfer (Nr. 12), Nickel (Nr. 13), Zink (Nr. 14), Ammonium (Nr. 15), AOX (Nr. 19), Kohlenwasserstoff-Index (Nr. 20) und Phenolindex (Nr. 21).
 (2) Zusätzlich zu Abs. 1 erfaßt bei einer Einleitung gemäß § 1 Abs. 2, bei welcher für die Herstellung von Faserzementprodukten Asbestfasern (BGBl. Nr. 324/1990) eingesetzt werden, der Parameter Abfiltrierbare Stoffe (Nr. 3) der Anlage B gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959.
 
 ## § 3
@@ -95,7 +95,7 @@ Blei (Nr. 6), Cadmium (Nr. 7), Chrom-Gesamt (Nr. 8), Chrom-VI (Nr. 9), Cobalt (N
 (2) Bei einer Anlage gemäß § 1 Abs. 2 ergibt sich im Fall der Abwassereinleitung bei Reinigungs- oder Wartungsarbeiten die höchstzulässige Gesamtfracht für einen Abwasserinhaltsstoff, dessen Emissionswert in Anlage B als produktionsspezifische Fracht festgelegt ist, durch Multiplikation dieses Emissionswertes mit der zwischen zwei aufeinanderfolgenden Reinigungs- und Wartungsvorgängen hergestellten höchstzulässigen Faserzementproduktmenge (festgelegt durch Multiplikation der installierten Herstellungskapazität für Faserzementprodukte in Tonnen pro Stunde mit der Anzahl der Stunden zwischen zwei aufeinanderfolgenden Reinigungen und Wartungen).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12140544","since":"1998-11-28"} -->
+<!-- {"label":"§ 4","id":"NOR40214948","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlagen A bis C ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -106,19 +106,20 @@ Blei (Nr. 6), Cadmium (Nr. 7), Chrom-Gesamt (Nr. 8), Chrom-VI (Nr. 9), Cobalt (N
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 21 der Anlagen A bis C ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage D enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen. Insbesondere sind die abweichenden oder speziellen Bestimmungen zur Probenahme gemäß Abschnitt V der Anlage A der MVW einzuhalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12140545","since":"1998-11-28"} -->
+<!-- {"label":"§ 5","id":"NOR40214949","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1 bis 3 hat innerhalb von sechs Jahren den Emissionsbegrenzungen der Anlagen A bis C (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen. Innerhalb von zwei Jahren hat eine Abwassereinleitung gemäß
 - 1. § 1 Abs. 4 Z 5 oder 8 der Anforderung des § 1 Abs. 1 zweiter Satz,
 - 2. § 1 Abs. 6 aus der Herstellung von Ziegel, Klinker, Grobsteinzeug oder Feuerfestkeramik der Anforderung des § 1 Abs. 3 zweiter Satz
 zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
+(3) § 2 Abs. 1, § 4 Abs. 4, Anlage A Pkt. 20, Anlage A Fußnote b), Anlage B Pkt. 2 und Pkt. 20, Anlage B Fußnote e), Anlage C Pkt. 2 und Pkt. 20 und Anlage C Fußnote c) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage D außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12140546","since":"1998-11-28"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214950","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1 Abs. 1**
@@ -135,14 +136,14 @@ zu entsprechen.
 | 17. | Sulfat ber. als SO4 | – | 600 mg/l b) |
 | A.3 Organische Parameter |
 | 18. | Chem. Sauerstoffbedarf, CSB ber. als O2 c) | 75 mg/l d) | – |
-| 20. | Summe der Kohlenwasserstoffe | 5,0 mg/l | 5,0 mg/l |
+| 20. | Kohlenwasserstoff-Index | 5,0 mg/l | 5,0 mg/l |
 - a) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
-- b) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn sichergestellt ist, daß keine Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Kläranlage besteht (ÖNORM B 2503, September 1992).
+- b) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn sichergestellt ist, daß keine Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Kläranlage besteht (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - c) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 - d) Bei Abwasser aus der Herstellung von Kalksandstein (§ 1 Abs. 4 Z 7) 150 mg/l.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12140547","since":"1998-11-28"} -->
+<!-- {"label":"Anl. 2","id":"NOR40214951","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage B**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2**
@@ -150,7 +151,7 @@ zu entsprechen.
 | I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | B.1 AllgemeineParameter |
 | 1. | Temperatur | 30 °C | 35 °C |
-| 2. | Fischtoxizität GF a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| 2. | Fischeitoxizität GF,Ei a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 | 3. | Abfiltrierbare Stoffe b), c) | 30 mg/l 40 g/t | 30 mg/l d) 40 g/t d) |
 | 4. | pH-Wert | 6,5–8,5 | 6,5–9,5 |
 | B.2 Anorganische Parameter |
@@ -161,17 +162,17 @@ zu entsprechen.
 | B.3 Organische Parameter |
 | 18. | Chem. Sauerstoffbedarf, CSB ber. als O2 c), f) | 80 mg/l 160 g/t | – |
 | 19. | Adsorb. org. geb. Halogene (AOX) ber. als Cl c), g) | 0,1 mg/l 0,2 g/t | 0,1 mg/l 0,2 g/t |
-| 20. | Summe der Kohlenwasserstoffe | 10 mg/l | 20 mg/l |
+| 20. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 - a) Der Parameter ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen;
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - c) Der Emissionswert für die produktionsspezifische Fracht ist zusätzlich zum Emissionswert für die Konzentration vorzuschreiben; er bezieht sich auf die Tonne installierte Produktionskapazität für Faserzementprodukte.
 - d) Emissionswerte von 150 mg/l und 200 g/t sind zulässig, wenn bei der Herstellung von Faserzementprodukten keine Asbestfasern (BGBl. Nr. 324/1990) verwendet werden.
-- e) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Kläranlage festzulegen (ÖNORM B 2503, September 1992).
+- e) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Kläranlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - f) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 - g) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12140548","since":"1998-11-28"} -->
+<!-- {"label":"Anl. 3","id":"NOR40214952","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage C**
 **Emissionsbegrenzungen gemäß § 1 Abs. 3**
@@ -179,7 +180,7 @@ zu entsprechen.
 | I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | C.1 AllgemeineParameter |
 | 1. | Temperatur | 30 °C | 35 °C |
-| 2. | Fischtoxizität GF a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| 2. | Fischeitoxizität GF,Ei a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 | 3. | Abfiltrierbare Stoffe b) | 70 mg/l | 70 mg/l |
 | 4. | pH-Wert | 6,5–8,5 | 6,5–9,5 |
 | C.2 Anorganische Parameter |
@@ -197,25 +198,11 @@ zu entsprechen.
 | 17. | Sulfat ber. als SO4 | – | c) |
 | C.3 Organische Parameter |
 | 18. | Chem. Sauerstoffbedarf, CSB ber. als O2 d) | 80 mg/l e) | – |
-| 20. | Summe der Kohlenwasserstoffe | 10 mg/l | 20 mg/l |
+| 20. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 | 21. | Phenolindex ber. als Phenol f) | 0,5 mg/l | 10 mg/l |
 - a) Der Parameter ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
-- c) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Kläranlage festzulegen (ÖNORM B 2503, September 1992).
+- c) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Kläranlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - d) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 - e) Bei einer Kreislaufführungsrate des Abwassers von größer als 50% des stündlichen Gesamtwasserverbrauches einer Anlage gemäß § 1 Abs. 6 ist ein Emissionswert von 100 mg/l zulässig.
 - f) Vorschreibung nur bei Abwasser gemäß § 1 Abs. 3 aus der Schleifmittelherstellung erforderlich, wenn Phenol-Formaldehyd-Harze als Bindemittel eingesetzt werden.
-
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12140549","since":"1998-11-28"} -->
-
-**Anlage D**
-**Methodenvorschriften gemäß § 4**
-1. Die Parameter Nr. 2, 5 bis 8 und 10 bis 21 der Anlagen A bis C sind an Hand einer nicht abgesetzten homogenisierten Zweistundenmischprobe oder qualifizierten Stichprobe zu bestimmen. Bei diskontinuierlicher Entleerung eines Stapelbehälters gilt die Stichprobe als Zweistundenmischprobe oder qualifizierte Stichprobe für das entleerte Abwasservolumen.
-2. Die Parameter Nr. 1, 3, 4 und 9 der Anlagen A bis C sind an Hand einer Stichprobe zu bestimmen.
-3. Ein gemäß § 4 Abs. 3 AAEV zusätzlich vorgeschriebener Abwasserparameter ist an Hand einer nicht abgesetzten homogenisierten Zweistundenmischprobe oder qualifizierten Stichprobe zu bestimmen.
-4. Die Emissionswerte der Parameter Nr. 2, 3, 5 bis 8, 10 bis 14 und 18 bis 21 der Anlagen A bis C beziehen sich auf Gesamtgehalte.
-5. Dem Emissisonswert des Parameters Nr. 3 der Anlagen A bis C liegt folgende oder gleichwertige Analysenmethode zugrunde:
-| Nr. | Parameter | Analysenmethode |
-| 3 | Abfiltrierbare Stoffe | ÖNORM EN 872, Mai 1996 |
-| Glasfaserfiltration |

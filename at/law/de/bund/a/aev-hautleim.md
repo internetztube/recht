@@ -48,7 +48,7 @@ Herstellen von Hautleim, Gelatine oder Knochenleim aus tierischen Nebenprodukten
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV anhand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12139138","since":"1996-12-29"} -->
+<!-- {"label":"§ 4","id":"NOR40214925","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Ein Emissionswert für einen Abwasserparameter gemäß Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -60,14 +60,15 @@ Herstellen von Hautleim, Gelatine oder Knochenleim aus tierischen Nebenprodukten
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2 oder 3, Nr. 5 oder 6 oder Nr. 8 bis 12 der Anlage A ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem (bei Ammonium dessen 2fachem) liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur, pH-Wert und Ges. geb. Stickstoff gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40013213","since":"2000-12-15","amended_by":"BGBl. II Nr. 395/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40214926","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von fünf Jahren den Emissionsbegrenzungen gem. Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (1a) Eine am 29. Dezember 1996 rechtmäßig bestehende Abwassereinleitung in ein Gewässer gemäß § 1 Abs. 1 über 4 000 EW60 hat bis zum 31. Dezember 2000 den Emissionsbegrenzungen gemäß Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
+(3) § 4 Abs. 4, Anlage A Pkt. 2 und Anlage A Fußnote e) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40013221","since":"2000-12-15","amended_by":"BGBl. II Nr. 395/2000"} -->
@@ -75,15 +76,15 @@ Herstellen von Hautleim, Gelatine oder Knochenleim aus tierischen Nebenprodukten
 § 6. Durch diese Verordnung wird die Richtlinie 91/271/EWG über die Behandlung von kommunalem Abwasser, ABl. Nr. L 135 vom 30. Mai 1991, S. 40, in der Fassung der Richtlinie 98/15/EG, ABl. Nr. L 067 vom 7. März 1998, S. 29, umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12139140","since":"1996-12-29"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214927","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **ANLAGE A**
 **Emissionsbegrenzungen gemäß § 1**
 | I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | A.1 Allgemeine Parameter |
 | 1. | Temperatur | 30 ºC | 35 ºC |
-| 2. | Fischtoxizität | 2 | keine Beeinträchtigungen |
-| GF a) | der biologischen |
+| 2. | Fischeitoxizität GF,Ei | 2 | keine Beeinträchtigungen |
+| a) | der biologischen |
 | Abbauvorgänge |
 | 3. | Abfiltrierb. | 30 mg/l | 150 mg/l |
 | Stoffe | c) |
@@ -118,19 +119,6 @@ Herstellen von Hautleim, Gelatine oder Knochenleim aus tierischen Nebenprodukten
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - c) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn sichergestellt ist, daß es zu keinen Ablagerungen infolge einer Einleitung gemäß § 1 Abs. 2 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
 - d) Gilt nur bei einer Abwassertemperatur größer 12 ºC im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Die Abwassertemperatur von 12 ºC gilt als unterschritten, wenn bei fünf über den Untersuchungszeitraum gleichmäßig verteilten Temperaturmessungen mehr als ein Meßwert unter dem Wert von 12 ºC liegt.
-- e) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen.
+- e) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 - f) Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - g) Liegt der wasserrechtlichen Bewilligung der Abwasserreinigungsanlage eine Tagesrohzulauffracht von mehr als 150 kg BSB5 zugrunde, so ist die der Abwasserreinigungsanlage zufließende Fracht an Ges. geb. Stickstoff um mehr als 75% zu vermindern (Mindestwirkungsgrad). Der Mindestwirkungsgrad bezieht sich auf die der Abwasserreinigungsanlage zufließende bzw. die aus der Abwasserreinigungsanlage abfließende Fracht an Ges. geb. Stickstoff eines Tages.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12139141","since":"1996-12-29"} -->
-
-**ANLAGE B**
-Methodenvorschriften gemäß § 4
-- 1. Die Parameter Nr. 2 sowie Nr. 5 bis 12 der Anlage A sind anhand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen.
-- 2. Die Parameter Nr. 1, 3 und 4 der Anlage A sind anhand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Parameter Nr. 3 sowie Nr. 7 bis 12 der Anlage A beziehen sich auf Gesamtgehalte.
-- 4. Der Emissionsbegrenzung des Parameter Nr. 7 der Anlage A liegt folgende oder gleichwertige Analysenmethode zugrunde. Für den Parameter Nr. 7 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze nicht größer ist als 0,5 mg/l (ber. als N).
-| Nr. | Parameter | Analysenmethode |
-| 7 | Gesamter gebundener | DIN 38409-H27, Juli 1992 |
-| Stickstoff |

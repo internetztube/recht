@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Aufbereitung, Veredelung und Weiterverarbeitung von Eisenerzen sowie aus der Eisen- und Stahlherstellung und -verarbeitung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40164406","since":"2014-08-19","amended_by":"BGBl. II Nr. 202/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40214744","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser, Niederschlagswasser oder Mischwasser aus Betrieben bzw. Anlagen mit den Tätigkeiten
 - 1. Aufbereiten und Veredeln von Eisenerzen zu Erzkonzentraten oder
@@ -127,7 +127,7 @@ sodass bezogen auf den Zeitraum eines Jahres von allen Abwasseranfallstellen ein
   - c) Rückhalt von Badinhaltsstoffen mittels verschleppungsarmer Warentransportmethoden, Spritzschutz und ähnlichem,
   - d) Mehrfachnutzung von Spülwasser durch Einsatz geeigneter Verfahren wie Kreislaufspültechnik, Kaskadenspültechnik usw.,
   - e) Rückgewinnung oder Rückführung von dafür geeigneten Badinhaltsstoffen aus Spülbädern in die Prozessbäder,
-  - f) Verzicht auf den Einsatz organischer Komplexbildner, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen von nicht größer als 80% nach einer Testdauer von 28 Tagen aufweisen (ÖNORM EN ISO 7827:2013 04 15); Verzicht auf den Einsatz von Elementarchlor oder Hypochlorit bei der Cyanidoxidation; Verzicht auf den Einsatz von Löse- und Reinigungsmitteln, die organisch gebundene Halogene enthalten,
+  - f) Verzicht auf den Einsatz organischer Komplexbildner, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen von nicht größer als 80% nach einer Testdauer von 28 Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung); Verzicht auf den Einsatz von Elementarchlor oder Hypochlorit bei der Cyanidoxidation; Verzicht auf den Einsatz von Löse- und Reinigungsmitteln, die organisch gebundene Halogene enthalten,
   - g) vom sonstigen Abwasser getrennte Erfassung und Reinigung cyanid-, chromat-, nitrit- oder komplexbildnerhaltiger Teilströme,
   - h) Einsatz physikalischer, physikalisch-chemischer oder chemischer Abwasserreinigungsverfahren oder deren Kombinationen für die Behandlung von Abwasserteilströmen oder für das Gesamtabwasser (Sedimentation, Neutralisation, Oxidation/Reduktion, Fällung/Flockung, Filtration, Ionentausch, Flotation, Membrantechnik),
   - i) vom Abwasser gesonderte Erfassung und Verwertung der bei der Abwasserreinigung anfallenden Reststoffe und Entsorgung der nicht wiederverwertbaren Rückstände.
@@ -156,7 +156,7 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 (3) Bei einer Abwassereinleitung gemäß § 1 Abs. 2 ergibt sich die höchstzulässige Tagesfracht für einen Abwasserinhaltsstoff, dessen Emissionsbegrenzung in Anlage B als produktionsspezifische Fracht festgelegt ist, durch Multiplikation der Emissionsbegrenzung mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden Größe der maximalen Tagesproduktionskapazität für Agglomerationsfertigprodukt (ausgedrückt in Tonnen pro Tag) einer Anlage gemäß § 1 Abs. 2.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40164409","since":"2014-08-19","amended_by":"BGBl. II Nr. 202/2014"} -->
+<!-- {"label":"§ 4","id":"NOR40214745","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlagen A bis H ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -167,10 +167,10 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 (3) Für die Fremdüberwachung gilt:
 - 1. Sofern in der Z 2 keine anderen Regelungen getroffen werden, ist die Messung zu wiederholen, wenn bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Messwert eines Abwasserparameters der Anlagen A bis H ermittelt wird, der zwischen der Emissionsbegrenzung und deren 1,5fachem liegt. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, gilt die Emissionsbegrenzung als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A bis H sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage I enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A bis H sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40164410","since":"2014-08-19","amended_by":"BGBl. II Nr. 202/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40214746","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1 bis 8 hat innerhalb von sieben Jahren den Emissionsbegrenzungen der Anlagen A bis H (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
@@ -178,6 +178,7 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 (4) Für bei Inkrafttreten der Verordnung BGBl. II Nr. 202/2014 rechtmäßig bestehende Einleitungen gemäß § 1 Abs. 1 bis 8 gilt Folgendes:
 - 1. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich nicht um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat sie gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von fünf Jahren nach Inkrafttreten der Verordnung den Emissionsbegrenzungen der Anlagen A bis H (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von vier Jahren nach der Veröffentlichung des Durchführungsbeschlusses der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der Richtlinie 2010/75/EU über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung) (im Folgenden: IE-Richtlinie), ABl. Nr. L 334 vom 17.12.2010 S 17, in der Fassung der Berichtigung ABl. Nr. L 158 vom 19.06.2012 S 25, in Bezug auf die Eisen- und Stahlerzeugung (ABl. Nr. L 70 vom 8.3.2012, S 63-98) den Emissionsbegrenzungen der Anlagen A bis H (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 - 2. Wurde für die Einleitung bereits einmal eine generelle Anpassungspflicht gemäß § 33c Abs. 1 WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von vier Jahren nach der Veröffentlichung des Durchführungsbeschlusses der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der IE-Richtlinie in Bezug auf die Eisen- und Stahlerzeugung den Emissionsbegrenzungen der Anlagen A bis H (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
+(5) § 1 Abs. 11 Z 6 lit. f, § 4 Abs. 4, Anlage A A.1 und A.2, Anlage A Fußnoten d) und e), Anlage B B.1 und B.2, Anlage B Fußnoten c) und h), Anlage C C.1 und C.2, Anlage C Fußnote c), Anlage D D.1 und D.2, Anlage D Fußnote c), Anlage E E.1 und E.2, Anlage E Fußnote c), Anlage F F.1. und F.2, Anlage F Fußnote c), Anlage G G.1 und G.2, Anlage G Fußnote c), Anlage H H.1 und H.2 und Anlage H Fußnote c) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage I außer Kraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40164420","since":"2014-08-19","amended_by":"BGBl. II Nr. 202/2014"} -->
@@ -187,7 +188,7 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 - 2. Durchführungsbeschluss der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der IE-Richtlinie in Bezug auf die Eisen- und Stahlerzeugung.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40164411","since":"2014-08-19","amended_by":"BGBl. II Nr. 202/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214747","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1 Abs. 1**
@@ -196,11 +197,11 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 | Anforderungen an Einleitungen in ein Fließgewässer |
 | A.1 Allgemeine Parameter |
 | Temperatur | 30 ºC |
-| Fischtoxizität GF a) | 2 |
+| Fischeitoxizität GF,Ei a) | 2 |
 | Abfiltrierbare Stoffe b), c) | 50 mg/l d) 0,2 kg/t e) |
 | pH-Wert | 6,5-8,5 f) |
 | A.2 Anorganische Parameter |
-| Eisen ber. als Fe | 2,0 mg/l |
+| Eisen – gelöst ber. als Fe | 2,0 mg/l |
 | Nitrit ber. als N | 1,0 mg/l |
 | A.3 Organische Parameter |
 | Chem. Sauerstoffbedarf (CSB) ber. als O2 g) | 75 mg/l |
@@ -208,13 +209,13 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 - a) Der Parameter ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - c) Beim Parameter Abfiltrierbare Stoffe sind sowohl die Emissionsbegrenzung für die Konzentration als auch die Emissionsbegrenzung für die spezifische Fracht vorzuschreiben.
-- d) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 2 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert der Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen.
-- e) Die Emissionsbegrenzung bezieht sich auf die Tonne Erzrohgut, die durch eine nasse Aufbereitungs- und Veredelungsanlage gemäß § 1 Abs. 1 (oder den nassen Teil einer kombinierten nass-trockenen Anlage) durchgesetzt wird. Die Emissionsbegrenzung gilt für eine nasse Aufbereitungs- und Veredelungsanlage, aus welcher ein Aufbereitungs- und Veredelungsprodukt mit einem Masseanteil der Kornfraktion kleiner als 0,01 mm von nicht weniger als 40 kg pro Tonne Trockensubstanz (entsprechend 4 Masse-% der Trockensubstanz) gewonnen wird. Beträgt der Masseanteil der Kornfraktion kleiner als 0,01 mm weniger als 40 kg pro Tonne Trockensubstanz des Aufbereitungs- und Veredelungsproduktes, so ist eine Emissionsbegrenzung entsprechend 0,5% des Masseanteiles der Kornfraktion kleiner als 0,01 mm in der Trockensubstanz des Aufbereitungs- und Veredelungsproduktes einzuhalten. Der Begriff Aufbereitungs- und Veredelungsprodukt umfasst alle Massenströme, die den nassen Teil einer Aufbereitungs- und Veredelungsanlage verlassen.
+- d) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 2 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert der Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen. Der Gehalt an Abfiltrierbaren Stoffen im Wasser ist anhand von Stichproben zu bestimmen. Die Konzentration ist mengenproportional zu ermitteln. Für die mengenproportionale Ermittlung sind jene Oberflächenwassermengen maßgebend, die zu den Stichprobezeitpunkten entnommen werden. Bei Aufbereitung des aus dem Oberflächengewässer entnommenen Wassers hat die Probenahme am Ablauf der Wasseraufbereitungsanlage zu erfolgen.
+- e) Die Emissionsbegrenzung bezieht sich auf die Tonne Erzrohgut, die durch eine nasse Aufbereitungs- und Veredelungsanlage gemäß § 1 Abs. 1 (oder den nassen Teil einer kombinierten nass-trockenen Anlage) durchgesetzt wird. Die Emissionsbegrenzung gilt für eine nasse Aufbereitungs- und Veredelungsanlage, aus welcher ein Aufbereitungs- und Veredelungsprodukt mit einem Masseanteil der Kornfraktion kleiner als 0,01 mm von nicht weniger als 40 kg pro Tonne Trockensubstanz (entsprechend 4 Masse-% der Trockensubstanz) gewonnen wird. Beträgt der Masseanteil der Kornfraktion kleiner als 0,01 mm weniger als 40 kg pro Tonne Trockensubstanz des Aufbereitungs- und Veredelungsproduktes, so ist eine Emissionsbegrenzung entsprechend 0,5% des Masseanteiles der Kornfraktion kleiner als 0,01 mm in der Trockensubstanz des Aufbereitungs- und Veredelungsproduktes einzuhalten. Der Begriff Aufbereitungs- und Veredelungsprodukt umfasst alle Massenströme, die den nassen Teil einer Aufbereitungs- und Veredelungsanlage verlassen. In die Bestimmung des Massenanteiles der Kornfraktion kleiner als 0,01 mm sind alle Massenströme feststoffmengenproportional einzubeziehen, die im Probenahmezeitraum die Aufbereitungs- und Veredelungsanlage (bzw. deren nassen Anlagenteil) verlassen. Die Bestimmung der Kornfraktion kleiner als 0,01 mm hat entsprechend Methode betreffend „Korngrößenverteilung“ gemäß Anlage A Abschnitt IV der MVW zu erfolgen.
 - f) Liegt der gemäß § 4 Abs. 2 Z 4 ermittelte pH-Wert des Nutzwassers vor Verwendung im Prozess bei pH-Wert 8,3 oder höher, so gilt die Emissionsbegrenzung erst dann als überschritten, wenn der pH-Wert im Ablauf der Anlage mehr als 0,2 Einheiten über dem des verwendeten Nutzwassers liegt. Die Emissionsbegrenzung gilt bei Anwendung dieser Regel jedenfalls als überschritten, wenn der pH-Wert von 9,0 erreicht oder überschritten wird.
 - g) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40164412","since":"2014-08-19","amended_by":"BGBl. II Nr. 202/2014"} -->
+<!-- {"label":"Anl. 2","id":"NOR40214748","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage B**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2**
@@ -223,14 +224,14 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 | Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | B.1 Allgemeine Parameter |
 | Temperatur | 30 ºC | 35 ºC |
-| Fischtoxizität GF a) | 6 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| Fischeitoxizität GF,Ei a) | 6 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 | Abfiltrierbare Stoffe b) | 50 mg/l c), d) | 250 mg/l |
 | pH-Wert | 6,5-8,5 e) | 6,5-9,5 |
 | B.2 Anorganische Parameter |
 | Blei ber. als Pb f), g) | 0,5 mg/l 0,25 g/t | 0,5 mg/l 0,25 g/t |
 | Cadmium ber. als Cd f), g) | 0,1 mg/l 0,05 g/t | 0,1 mg/l 0,05 g/t |
 | Chrom-Gesamt ber. als Cr f), g) | 0,5 mg/l 0,25 g/t | 0,5 mg/l 0,25 g/t |
-| Eisen ber. als Fe f) | 2,0 mg/l 1,0 g/t | 2,0 mg/l 1,0 g/t |
+| Eisen – gelöst ber. als Fe f) | 2,0 mg/l 1,0 g/t | 2,0 mg/l 1,0 g/t |
 | Kupfer ber. als Cu f), g) | 0,5 mg/l 0,25 g/t | 0,5 mg/l 0,25 g/t |
 | Quecksilber ber. als Hg f), g) | 0,005 mg/l 0,0025 g/t | 0,005 mg/l 0,0025 g/t |
 | Zink ber. als Zn f), g) | 1,0 mg/l 0,5 g/t | 1,0 mg/l 0,5 g/t |
@@ -243,17 +244,17 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 | Chem. Sauerstoffbedarf (CSB) ber. als O2 f), i) | 150 mg/l 75 g/t j) | – |
 - a) Der Parameter ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
-- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 2 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert der Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen.
+- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 2 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert der Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen. Der Gehalt an Abfiltrierbaren Stoffen im Wasser ist anhand von Stichproben zu bestimmen. Die Konzentration ist mengenproportional zu ermitteln. Für die mengenproportionale Ermittlung sind jene Oberflächenwassermengen maßgebend, die zu den Stichprobezeitpunkten entnommen werden. Bei Aufbereitung des aus dem Oberflächengewässer entnommenen Wassers hat die Probenahme am Ablauf der Wasseraufbereitungsanlage zu erfolgen.
 - d) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, gilt für die Tätigkeit Sintern eine Emissionsbegrenzung von 30 mg/l und für die Tätigkeit Pelletieren eine Emissionsbegrenzung von 50 mg/l.
 - e) Liegt der gemäß § 4 Abs. 2 Z 4 ermittelte pH-Wert des Nutzwassers vor Verwendung im Prozess bei pH-Wert 8,3 oder höher, so gilt die Emissionsbegrenzung erst dann als überschritten, wenn der pH-Wert im Ablauf der Anlage mehr als 0,2 Einheiten über dem des verwendeten Nutzwassers liegt. Die Emissionsbegrenzung gilt bei Anwendung dieser Regel jedenfalls als überschritten, wenn der pH-Wert von 9,0 erreicht oder überschritten wird.
 - f) Die Emissionsbegrenzung für die produktionsspezifische Fracht ist zusätzlich zur Emissionsbegrenzung für die Konzentration vorzuschreiben; sie bezieht sich auf die Tonne installierte Produktionskapazität für Agglomerationsfertigprodukt einer Anlage gemäß § 1 Abs. 2.
 - g) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist zusätzlich die Summe aus Arsen (As), Cadmium (Cd), Chrom (Cr), Kupfer (Cu), Quecksilber (Hg), Nickel (Ni), Blei (Pb) und Zink (Zn) mit einer Emissionsbegrenzung von 0,1 mg/l für die Tätigkeit Sintern und 0,55 mg/l für die Tätigkeit Pelletieren einzuhalten.
-- h) Bei Gefahr der Geruchsbelästigung oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage ist die Emissionsbegrenzung entsprechend ÖNORM B 2503:2012 08 01 festzulegen.
+- h) Bei Gefahr der Geruchsbelästigung oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage ist die Emissionsbegrenzung entsprechend technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW festzulegen.
 - i) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 - j) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, gilt zusätzlich für die Tätigkeit Sintern eine Emissionsbegrenzung von 100 mg/l CSB.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40164413","since":"2014-08-19","amended_by":"BGBl. II Nr. 202/2014"} -->
+<!-- {"label":"Anl. 3","id":"NOR40214749","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage C**
 **Emissionsbegrenzungen gemäß § 1 Abs. 3**
@@ -262,12 +263,12 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 | Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | C.1 Allgemeine Parameter |
 | Temperatur | 35 ºC | 35 ºC |
-| Fischtoxizität GF a) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| Fischeitoxizität GF,Ei a) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 | Abfiltrierbare Stoffe b) | 50 mg/l c), d) | 200 mg/l e) |
 | pH-Wert | 6,5-8,5 f) | 6,5-9,5 |
 | C.2 Anorganische Parameter |
 | Blei ber. als Pb | 0,5 mg/l | 0,5 mg/l |
-| Eisen ber. als Fe | 2,0 mg/l | 2,0 mg/l |
+| Eisen – gelöst ber. als Fe | 2,0 mg/l | 2,0 mg/l |
 | Kupfer ber. als Cu | 0,5 mg/l | 0,5 mg/l |
 | Nickel ber. als Ni | 0,5 mg/l | 0,5 mg/l |
 | Quecksilber ber. als Hg | 0,005 mg/l | 0,005 mg/l |
@@ -281,7 +282,7 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 | Phenolindex ber. als Phenol | 0,1 mg/l | 10 mg/l |
 - a) Der Parameter ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - b) Die Festlegungen für den Parameter Abfiltrierbare Stoffe erübrigen Festlegungen für den Parameter Absetzbare Stoffe.
-- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 3 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert der Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen.
+- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 3 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert der Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen. Der Gehalt an Abfiltrierbaren Stoffen im Wasser ist anhand von Stichproben zu bestimmen. Die Konzentration ist mengenproportional zu ermitteln. Für die mengenproportionale Ermittlung sind jene Oberflächenwassermengen maßgebend, die zu den Stichprobezeitpunkten entnommen werden. Bei Aufbereitung des aus dem Oberflächengewässer entnommenen Wassers hat die Probenahme am Ablauf der Wasseraufbereitungsanlage zu erfolgen.
 - d) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, gilt eine Emissionsbegrenzung von 30 mg/l für Abwässer aus der Hochofengasaufbereitung.
 - e) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass es zu keinen Ablagerungen kommt, die den Betrieb der öffentlichen Kanalisation oder Abwasserreinigungsanlage stören.
 - f) Liegt der gemäß § 4 Abs. 2 Z 4 ermittelte pH-Wert des Nutzwassers vor Verwendung im Prozess bei pH-Wert 8,3 oder höher, so gilt die Emissionsbegrenzung erst dann als überschritten, wenn der pH-Wert im Ablauf der Anlage mehr als 0,2 Einheiten über dem des verwendeten Nutzwassers liegt. Die Emissionsbegrenzung gilt bei Anwendung dieser Regel jedenfalls als überschritten, wenn der pH-Wert von 9,0 erreicht oder überschritten wird.
@@ -289,7 +290,7 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 - h) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40164414","since":"2014-08-19","amended_by":"BGBl. II Nr. 202/2014"} -->
+<!-- {"label":"Anl. 4","id":"NOR40214750","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage D**
 **Emissionsbegrenzungen gemäß § 1 Abs. 4**
@@ -298,13 +299,13 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 | Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | D.1 Allgemeine Parameter |
 | Temperatur | 30 ºC | 35 ºC |
-| Fischtoxizität GF a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| Fischeitoxizität GF,Ei a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 | Abfiltrierbare Stoffe b) | 50 mg/l c), d) | 200 mg/l e) |
 | pH-Wert | 6,5-8,5 f) | 6,5-9,5 |
 | D.2 Anorganische Parameter |
 | Blei ber. als Pb | 0,5 mg/l | 0,5 mg/l |
 | Chrom-Gesamt ber. als Cr | 0,5 mg/l | 0,5 mg/l |
-| Eisen ber. als Fe | 2,0 mg/l | 2,0 mg/l |
+| Eisen – gelöst ber. als Fe | 2,0 mg/l | 2,0 mg/l |
 | Kupfer ber. als Cu g) | 0,5 mg/l | 0,5 mg/l |
 | Nickel ber. als Ni | 0,5 mg/l | 0,5 mg/l |
 | Quecksilber ber. als Hg | 0,005 mg/l | 0,005 mg/l |
@@ -316,7 +317,7 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 | Kohlenwasserstoff-Index | 5 mg/l | 5 mg/l |
 - a) Der Parameter ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
-- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 4 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert in Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen.
+- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 4 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert in Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen. Der Gehalt an Abfiltrierbaren Stoffen im Wasser ist anhand von Stichproben zu bestimmen. Die Konzentration ist mengenproportional zu ermitteln. Für die mengenproportionale Ermittlung sind jene Oberflächenwassermengen maßgebend, die zu den Stichprobezeitpunkten entnommen werden. Bei Aufbereitung des aus dem Oberflächengewässer entnommenen Wassers hat die Probenahme am Ablauf der Wasseraufbereitungsanlage zu erfolgen.
 - d) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, gilt eine Emissionsbegrenzung von 20 mg/l für die Tätigkeit Strangguss.
 - e) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass es zu keinen Ablagerungen kommt, die den Betrieb der öffentlichen Kanalisation oder Abwasserreinigungsanlage stören.
 - f) Liegt der gemäß § 4 Abs. 2 Z 4 ermittelte pH-Wert des Nutzwassers vor Verwendung im Prozess bei pH-Wert 8,3 oder höher, so gilt die Emissionsbegrenzung erst dann als überschritten, wenn der pH-Wert im Ablauf der Anlage mehr als 0,2 Einheiten über dem des verwendeten Nutzwassers liegt. Die Emissionsbegrenzung gilt bei Anwendung dieser Regel jedenfalls als überschritten, wenn der pH-Wert von 9,0 erreicht oder überschritten wird.
@@ -324,7 +325,7 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 - h) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40164415","since":"2014-08-19","amended_by":"BGBl. II Nr. 202/2014"} -->
+<!-- {"label":"Anl. 5","id":"NOR40214751","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage E**
 **Emissionsbegrenzungen gemäß § 1 Abs. 5**
@@ -333,12 +334,12 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 | Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | E.1 Allgemeine Parameter |
 | Temperatur | 30 ºC | 35 ºC |
-| Fischtoxizität GF a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| Fischeitoxizität GF,Ei a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 | Abfiltrierbare Stoffe b) | 50 mg/l c) | 200 mg/l d) |
 | pH-Wert | 6,5-8,5 e) | 6,5-9,5 |
 | E.2 Anorganische Parameter |
 | Chrom-Gesamt ber. als Cr | 0,5 mg/l f) | 0,5 mg/l f) |
-| Eisen ber. als Fe | 2,0 mg/l | 2,0 mg/l |
+| Eisen – gelöst ber. als Fe | 2,0 mg/l | 2,0 mg/l |
 | Nickel ber. als Ni | 0,5 mg/l f) | 0,5 mg/l f) |
 | Zink ber. als Zn | 1,0 mg/l | 1,0 mg/l |
 | Ammonium ber. als N | 5,0 mg/l | 5,0 mg/l |
@@ -348,7 +349,7 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 - a) Der Parameter ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - b) Die Festlegungen für den Parameter Abfiltrierbare Stoffe erübrigen Festlegungen für den Parameter Absetzbare Stoffe.
-- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 5 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert in Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen.
+- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 5 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert in Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen. Der Gehalt an Abfiltrierbaren Stoffen im Wasser ist anhand von Stichproben zu bestimmen. Die Konzentration ist mengenproportional zu ermitteln. Für die mengenproportionale Ermittlung sind jene Oberflächenwassermengen maßgebend, die zu den Stichprobezeitpunkten entnommen werden. Bei Aufbereitung des aus dem Oberflächengewässer entnommenen Wassers hat die Probenahme am Ablauf der Wasseraufbereitungsanlage zu erfolgen.
 - d) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass es zu keinen Ablagerungen kommt, die den Betrieb der öffentlichen Kanalisation oder Abwasserreinigungsanlage stören.
 - e) Liegt der gemäß § 4 Abs. 2 Z 4 ermittelte pH-Wert des Nutzwassers vor Verwendung im Prozess bei pH-Wert 8,3 oder höher, so gilt die Emissionsbegrenzung erst dann als überschritten, wenn der pH-Wert im Ablauf der Anlage mehr als 0,2 Einheiten über dem des verwendeten Nutzwassers liegt. Die Emissionsbegrenzung gilt bei Anwendung dieser Regel jedenfalls als überschritten, wenn der pH-Wert von 9,0 erreicht oder überschritten wird.
 - f) Für Abwasser aus Warmbreitbandanlagen gilt eine Emissionsbegrenzung von 0,2 mg/l.
@@ -356,7 +357,7 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 - h) Bei Abwasser aus der Herstellung von Rohren oder Profilen mit Einsatz von Verfahren der Direktschmierung 200 mg/l.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40164416","since":"2014-08-19","amended_by":"BGBl. II Nr. 202/2014"} -->
+<!-- {"label":"Anl. 6","id":"NOR40214752","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage F**
 **Emissionsbegrenzungen gemäß § 1 Abs. 6**
@@ -365,13 +366,13 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 | Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | F.1 Allgemeine Parameter |
 | Temperatur | 30 ºC | 35 ºC |
-| Fischtoxizität GF a) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| Fischeitoxizität GF,Ei a) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 | Abfiltrierbare Stoffe b) | 50 mg/l c) | 200 mg/l d) |
 | pH-Wert | 6,5-8,5 e) | 6,5-9,5 |
 | F.2 Anorganische Parameter |
 | Chrom-Gesamt ber. als Cr | 0,5 mg/l | 0,5 mg/l |
 | Chrom-VI ber. als Cr | 0,1 mg/l | 0,1 mg/l |
-| Eisen ber. als Fe | 2,0 mg/l | 2,0 mg/l |
+| Eisen – gelöst ber. als Fe | 2,0 mg/l | 2,0 mg/l |
 | Kupfer ber. als Cu | 0,5 mg/l | 0,5 mg/l |
 | Nickel ber. als Ni | 0,5 mg/l | 0,5 mg/l |
 | Zink ber. als Zn | 1,0 mg/l | 1,0 mg/l |
@@ -384,13 +385,13 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 - a) Der Parameter ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - b) Die Festlegungen für den Parameter Abfiltrierbare Stoffe erübrigen Festlegungen für den Parameter Absetzbare Stoffe.
-- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 6 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert in Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen.
+- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 6 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert in Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen. Der Gehalt an Abfiltrierbaren Stoffen im Wasser ist anhand von Stichproben zu bestimmen. Die Konzentration ist mengenproportional zu ermitteln. Für die mengenproportionale Ermittlung sind jene Oberflächenwassermengen maßgebend, die zu den Stichprobezeitpunkten entnommen werden. Bei Aufbereitung des aus dem Oberflächengewässer entnommenen Wassers hat die Probenahme am Ablauf der Wasseraufbereitungsanlage zu erfolgen.
 - d) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass es zu keinen Ablagerungen kommt, die den Betrieb der öffentlichen Kanalisation oder Abwasserreinigungsanlage stören.
 - e) Liegt der gemäß § 4 Abs. 2 Z 4 ermittelte pH-Wert des Nutzwassers vor Verwendung im Prozess bei pH-Wert 8,3 oder höher, so gilt die Emissionsbegrenzung erst dann als überschritten, wenn der pH-Wert im Ablauf der Anlage mehr als 0,2 Einheiten über dem des verwendeten Nutzwassers liegt. Die Emissionsbegrenzung gilt bei Anwendung dieser Regel jedenfalls als überschritten, wenn der pH-Wert von 9,0 erreicht oder überschritten wird.
 - f) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40164417","since":"2014-08-19","amended_by":"BGBl. II Nr. 202/2014"} -->
+<!-- {"label":"Anl. 7","id":"NOR40214753","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage G**
 **Emissionsbegrenzungen gemäß § 1 Abs. 7**
@@ -399,14 +400,14 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 | Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | G.1 Allgemeine Parameter |
 | Temperatur | 30 ºC | 35 ºC |
-| Fischtoxizität GF a) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| Fischeitoxizität GF,Ei a) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 | Abfiltrierbare Stoffe b) | 50 mg/l c) | 200 mg/l |
 | pH-Wert | 6,5-9,0 | 6,5-9,5 |
 | G.2 Anorganische Parameter |
 | Blei ber. als Pb | 0,5 mg/l | 0,5 mg/l |
 | Chrom-Gesamt ber. als Cr | 0,5 mg/l | 0,5 mg/l |
 | Chrom-VI ber. als Cr | 0,1 mg/l | 0,1 mg/l |
-| Eisen ber. als Fe | 2,0 mg/l | 2,0 mg/l |
+| Eisen – gelöst ber. als Fe | 2,0 mg/l | 2,0 mg/l |
 | Kupfer ber. als Cu | 0,5 mg/l | 0,5 mg/l |
 | Nickel ber. als Ni | 0,5 mg/l | 0,5 mg/l |
 | Zink ber. als Zn | 2,0 mg/l | 2,0 mg/l |
@@ -422,12 +423,12 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 | Kohlenwasserstoff-Index | 5 mg/l | 5 mg/l |
 - a) Der Parameter ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
-- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 2 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert in Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen.
+- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 2 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert in Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen. Der Gehalt an Abfiltrierbaren Stoffen im Wasser ist anhand von Stichproben zu bestimmen. Die Konzentration ist mengenproportional zu ermitteln. Für die mengenproportionale Ermittlung sind jene Oberflächenwassermengen maßgebend, die zu den Stichprobezeitpunkten entnommen werden. Bei Aufbereitung des aus dem Oberflächengewässer entnommenen Wassers hat die Probenahme am Ablauf der Wasseraufbereitungsanlage zu erfolgen.
 - d) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 - e) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40164418","since":"2014-08-19","amended_by":"BGBl. II Nr. 202/2014"} -->
+<!-- {"label":"Anl. 8","id":"NOR40214754","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage H**
 **Emissionsbegrenzungen gemäß § 1 Abs. 8**
@@ -436,7 +437,7 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 | Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | H.1 Allgemeine Parameter |
 | Temperatur | 35 ºC | 35 ºC |
-| Fischtoxizität GF a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| Fischeitoxizität GF,Ei a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 | Abfiltrierbare Stoffe b) | 50 mg/l c) | 250 mg/l |
 | pH-Wert | 6,5-8,5 d) | 6,5-9,5 |
 | H.2 Anorganische Parameter |
@@ -444,7 +445,7 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 | Blei ber. als Pb | 0,5 mg/l | 0,5 mg/l |
 | Cadmium ber. als Cd | 0,1 mg/l | 0,1 mg/l |
 | Chrom-Gesamt ber. als Cr | 0,5 mg/l | 0,5 mg/l |
-| Eisen ber. als Fe | 2,0 mg/l | 2,0 mg/l |
+| Eisen – gelöst ber. als Fe | 2,0 mg/l | 2,0 mg/l |
 | Kupfer ber. als Cu | 0,5 mg/l | 0,5 mg/l |
 | Nickel ber. als Ni | 0,5 mg/l | 0,5 mg/l |
 | Zink ber. als Zn | 2,0 mg/l | 2,0 mg/l |
@@ -457,23 +458,8 @@ sodass ein spezifischer Prozessabwasseranfall von 0,5 bis 5,0 m3 pro Tonne guter
 | Phenolindex ber. als Phenol | 2,5 mg/l | 25 mg/l e) |
 - a) Der Parameter ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
-- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 2 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert in Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen.
+- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 2 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert in Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen. Der Gehalt an Abfiltrierbaren Stoffen im Wasser ist anhand von Stichproben zu bestimmen. Die Konzentration ist mengenproportional zu ermitteln. Für die mengenproportionale Ermittlung sind jene Oberflächenwassermengen maßgebend, die zu den Stichprobezeitpunkten entnommen werden. Bei Aufbereitung des aus dem Oberflächengewässer entnommenen Wassers hat die Probenahme am Ablauf der Wasseraufbereitungsanlage zu erfolgen.
 - d) Liegt der gemäß § 4 Abs. 2 Z 4 ermittelte pH-Wert des Nutzwassers vor Verwendung im Prozess bei pH-Wert 8,3 oder höher, so gilt die Emissionsbegrenzung erst dann als überschritten, wenn der pH-Wert im Ablauf der Anlage mehr als 0,2 Einheiten über dem des verwendeten Nutzwassers liegt. Die Emissionsbegrenzung gilt bei Anwendung dieser Regel jedenfalls als überschritten, wenn der pH-Wert von 9,0 erreicht oder überschritten wird.
 - e) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern es zu keiner Beeinträchtigung des Betriebes der öffentlichen Kanalisation und der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage kommt.
 - f) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 - g) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
-
-## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40164419","since":"2014-08-19"} -->
-
-**Anlage I**
-**Methodenvorschriften gemäß § 4**
-- 1. In die Bestimmung des Massenanteiles der Kornfraktion kleiner als 0,01 mm gemäß Anlage A Fußnote e) sind alle Massenströme feststoffmengenproportional einzubeziehen, die im Probenahmezeitraum (Z 2 und 3) die Aufbereitungs- und Veredelungsanlage (bzw. deren nassen Anlagenteil) verlassen. Die Bestimmung der Kornfraktion kleiner als 0,01 mm hat entsprechend ÖNORM B 4412:1974 07 01 zu erfolgen.
-- 2. Die Parameter Fischtoxizität, Arsen, Blei, Cadmium, Chrom-Gesamt, Eisen, Kupfer, Nickel, Quecksilber, Zink, Zinn, Ammonium, Fluorid, Nitrat, Phosphor-Gesamt, CSB, AOX, Kohlenwasserstoff-Index und Phenolindex der Anlagen A bis H sind an Hand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen.
-- 3. Die Parameter Temperatur, Abfiltrierbare Stoffe, pH-Wert, Chrom-VI, Cyanid leicht freisetzbar, Nitrit und Sulfit der Anlagen A bis H sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobennahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 4. Bei der Bestimmung des Gehaltes an Abfiltrierbaren Stoffen im Wasser eines Oberflächengewässers gemäß Fußnote d) der Anlage A und gemäß Fußnote c) der Anlagen B bis H ist sinngemäß nach Z 3 vorzugehen. Für die mengenproportionale Ermittlung sind jene Oberflächenwassermengen maßgebend, die zu den Stichprobezeitpunkten entnommen werden. Bei Aufbereitung des aus dem Oberflächengewässer entnommenen Wassers hat die Probenahme am Ablauf der Wasseraufbereitungsanlage zu erfolgen.
-- 5. Die Emissionsbegrenzungen der Parameter Fischtoxizität, Abfiltrierbare Stoffe, Arsen, Blei, Cadmium, Chrom-Gesamt, Kupfer, Nickel, Quecksilber, Zink, Zinn, Phosphor-Gesamt, CSB, AOX, Kohlenwasserstoff-Index und Phenolindex der Anlagen A bis H beziehen sich auf Gesamtgehalte. Die Emissionsbegrenzungen des Parameters Eisen der Anlagen A bis H beziehen sich auf den Gehalt filtrierter Proben (Membranfiltration 0,45 µm).
-- 6. Den Emissionsbegrenzungen des Parameters Phosphor-Gesamt der Anlagen A bis H liegt folgende oder gleichwertige Analysenmethode zugrunde. Für den Parameter Phosphor-Gesamt der Anlagen A bis H gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als die Emissionsbegrenzung.
-| Parameter | Analysenmethode |
-| Phosphor-Gesamt | ÖNORM EN ISO 11885:2009 11 01 |
-| Kohlenwasserstoff-Index | ÖNORM EN ISO 9377-2:2001 06 01 |

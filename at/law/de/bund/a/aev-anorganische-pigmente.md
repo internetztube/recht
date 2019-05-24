@@ -60,7 +60,7 @@ Barium (Nr. 5), Blei (Nr. 6), Cadmium (Nr. 7), Chrom – Gesamt (Nr. 8), Chrom �
 (3) Bei einer Abwassereinleitung gemäß § 1 Abs. 2 Z 1 lit. c ergibt sich die höchstzulässige Tagesfracht für Cadmium durch Multiplikation der produktionsspezifischen Emissionsbegrenzung mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden Größe der maximalen Tageseinsatzkapazität für Cadmium (ausgedrückt in Tonnen Cadmium pro Tag).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12143328","since":"2000-01-12"} -->
+<!-- {"label":"§ 4","id":"NOR40214724","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -71,23 +71,24 @@ Barium (Nr. 5), Blei (Nr. 6), Cadmium (Nr. 7), Chrom – Gesamt (Nr. 8), Chrom �
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 27 der Anlage A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12143329","since":"2000-01-12"} -->
+<!-- {"label":"§ 5","id":"NOR40214725","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
+(3) § 4 Abs. 4, Anlage A Pkt. 2, Anlage A Fußnoten a), b) und k) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12143330","since":"2000-01-12"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214726","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1**
 | I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | A 1 Allgemeine Parameter |
 | 1. | Temperatur | 30 ºC | 35 ºC |
-| 2. | Fischtoxizität GF | 2 | c) |
+| 2. | Fischeitoxizität GF,Ei | 2 | c) |
 | a) | b) |
 | 3. | Absetzbare | 0,5 ml/l | 0,5 ml/l |
 | Stoffe | e) |
@@ -161,11 +162,9 @@ Barium (Nr. 5), Blei (Nr. 6), Cadmium (Nr. 7), Chrom – Gesamt (Nr. 8), Chrom �
 | Benzol,Toluol, Xylole und |
 | Ethylbenzol BTXE |
 | f), n) |
-- a) Der Parameter Fischtoxizität (GF) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
-- b) Enthält das Abwasser Chlorid und/oder Sulfat, so darf in Abhängigkeit vom Chlorid- und/oder Sulfatgehalt die Fischtoxizität GF nachstehende Werte nicht überschreiten:
-| Chlorid- und Sulfatgehalt | Fischtoxizität GF gemäß |
-| des Abwassers (in Gramm | ÖNORM M 6263 T 1 und 2 |
-| pro Liter) | November 1987 |
+- a) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Enthält das Abwasser Chlorid und/oder Sulfat, so darf in Abhängigkeit vom Chlorid- und/oder Sulfatgehalt die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
+| Chlorid- und Sulfatgehalt des Abwassers (in Gramm pro Liter) | Fischeitoxizität GF,Ei gemäß Methode in Anlage A Abschnitt II der MVW) |
 | größer als | nicht größer als |
 | 8 | 2 |
 | 8 | 16 | 3 |
@@ -182,22 +181,7 @@ Barium (Nr. 5), Blei (Nr. 6), Cadmium (Nr. 7), Chrom – Gesamt (Nr. 8), Chrom �
 - h) Bei Abwasser gemäß § 1 Abs. 2 Z 1 lit. c gilt eine Emissionsbegrenzung von 1,6 kg/t.
 - i) Die Emissionsbegrenzung ist nur bei Abwasser gemäß § 1 Abs. 2 Z 1 lit. i vorzuschreiben, wenn in der Herstellung das Chloridverfahren angewendet wird.
 - j) Bei Abwasser gemäß § 1 Abs. 2 Z 1 lit. e gilt eine Emissionsbegrenzung von 40 kg/t, wenn in der Herstellung das Anilinverfahren angewendet wird. Bei Abwasser gemäß § 1 Abs. 2 Z 1 lit. f und i gilt eine Emissionsbegrenzung von 500 kg/t.
-- k) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (ÖNORM B 2503, September 1992).
+- k) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - l) Bei Abwasser gemäß § 1 Abs. 2 Z 1 lit. c gilt eine Emissionsbegrenzung von 150 mg/l.
 - m) Die Festlegungen für den Parameter CSB erübrigen Festlegungen für die Parameter TOC und BSB5.
 - n) Vorschreibung nur erforderlich bei Abwasser gemäß § 1 Abs. 2 Z 1 lit. e, wenn bei der Herstellung das Anilinverfahren angewendet wird.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12143331","since":"2000-01-12"} -->
-
-**Anlage B**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 2, 5 bis 8, 10 bis 19, 21 bis 23 und 26 der Anlage A sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen. Bei diskontinuierlicher Entleerung eines Stapelbehälters gilt die Stichprobe als mengenproportionale Probenahme für das entleerte Abwasservolumen.
-- 2. Die Parameter Nr. 1, 3, 4, 9, 20, 24, 25 und 27 der Anlage A sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Emissionsbegrenzungen der Parameter Nr. 3, 5 bis 8, 10 bis 17, 21, 22, 26 und 27 der Anlage A beziehen sich auf Gesamtgehalte.
-- 4. Den Emissionsbegrenzungen der Parameter Nr. 13, 16 und 21 der Anlage A liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für einen Parameter Nr. 13, 16 oder 21 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,05 mg/l (berechnet jeweils als Mo, Se oder CN).
-| Nr. | Parameter | Analysenmethode |
-| 13 | Molybdän | ÖNORM EN ISO 11885, März 1998 |
-| 16 | Selen | DIN 38405-D23-2, Oktober 1994 |
-| 21 | Cyanid – Gesamt | DIN 38405 D13-1, Februar 1981 |
-| ÖNORM M 6285, Dezember 1988 |

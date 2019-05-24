@@ -47,9 +47,9 @@ language_status: "official"
 - 8. vom Abwasser gesonderte Entsorgung der den Ausgangsstoffen oder den technischen Gasen entzogenen festen Verunreinigungen sowie von Rückständen aus der Abwasserreinigung als Abfall (AWG, BGBl. Nr. 325/1990 idgF).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12140310","since":"1997-12-03"} -->
+<!-- {"label":"§ 2","id":"NOR40215034","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
-§ 2. Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 ist die Bewilligungsfrist für die Parameter Nickel (Nr. 6), Ammonium (Nr. 7), Cyanid leicht freisetzbar (Nr. 8), Nitrit (Nr. 9), Sulfid (Nr. 12), Summe der Kohlenwasserstoffe (Nr. 15) und Phenolindex (Nr. 16) der Anlage A mit fünf Jahren gesondert zu begrenzen.
+§ 2. Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 ist die Bewilligungsfrist für die Parameter Nickel (Nr. 6), Ammonium (Nr. 7), Cyanid leicht freisetzbar (Nr. 8), Nitrit (Nr. 9), Sulfid (Nr. 12), Kohlenwasserstoff-Index (Nr. 15) und Phenolindex (Nr. 16) der Anlage A mit fünf Jahren gesondert zu begrenzen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12140311","since":"1997-12-03"} -->
@@ -58,7 +58,7 @@ language_status: "official"
 (2) Bei einer Abwassereinleitung gemäß § 1 Abs. 2 Z 5 ergibt sich die höchstzulässige Tagesfracht für den Parameter Ammonium durch Multiplikation des als produktionsspezifische Fracht festgelegten Emissionswertes mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden Größe der maximalen Tagesproduktionskapazität für Ammoniak (ausgedrückt in Tonnen NH3 pro Tag) einer Anlage gemäß § 1 Abs. 2 Z 5.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12140312","since":"1997-12-03"} -->
+<!-- {"label":"§ 4","id":"NOR40215035","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -69,17 +69,18 @@ language_status: "official"
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 16 der Anlage A ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12140313","since":"1997-12-03"} -->
+<!-- {"label":"§ 5","id":"NOR40215036","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 Z 1 bis 4 und 6 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 Z 5 hat innerhalb von zehn Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (3) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
+(4) § 2, § 4 Abs. 4, Anlage A Pkt. 2.2, Pkt. 11 und Pkt. 15, und Anlage A Fußnote k), o) und p) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12140314","since":"1997-12-03"} -->
+<!-- {"label":"Anl. 1","id":"NOR40215037","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1**
@@ -93,7 +94,7 @@ language_status: "official"
 | 2. | Toxizität |
 | 2.1 | Bakterientoxi- | 4 | d) |
 | zität GL |
-| 2.2 | Fischtoxizität GF | 2 | d) |
+| 2.2 | Fischeitoxizität GF,Ei | 2 | d) |
 | c) |
 | 3. | Abfiltrierbare | 30 mg/l | keine Beeinträchtigungen des |
 | Stoffe | f) | Betriebes der öffentlichen Kanali- |
@@ -117,11 +118,8 @@ language_status: "official"
 | 10. | Gesamt-Phosphor | 1,0 mg/l | – |
 | ber. als P |
 | n) |
-| 11. | Sulfat | – | 200 mg/l, im Einzelfall nach |
-| ber. als SO4 | Baustoffen und Mischungsverhält- |
-| nissen in der öffentlichen Kanali- |
-| sation höhere Werte zulässig |
-| (ÖNORM B 2503, Sept. 1992) |
+| 11. | Sulfat | – | 200 mg/l, o) |
+| ber. als SO4 |
 | 12. | Sulfid | 0,1 mg/l | 1,0 mg/l |
 | ber. als S |
 | l) |
@@ -132,8 +130,7 @@ language_status: "official"
 | bedarf, CSB |
 | ber. als O2 |
 | o) |
-| 15. | Summe der Kohlen- | 10 mg/l | 20 mg/l |
-| wasserstoffe |
+| 15. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 | 16. | Phenolindex | 0,1 mg/l | 10 mg/l |
 | ber. als Phenol |
 | l) |
@@ -147,17 +144,9 @@ language_status: "official"
   - h) Bei Abwasser gemäß § 1 Abs. 2 Z 2 6,5–10.
   - i) Vorschreibung nur erforderlich bei Abwasser gemäß § 1 Abs. 2 Z 5, wenn schwerflüchtige Destillationsrückstände oder Kohle für die Wasserstoffherstellung eingesetzt werden.
   - j) Bei Abwasser gemäß § 1 Abs. 2 Z 5 ist anstelle des Emissionswertes von 10 mg/l ein produktionsspezifischer Emissionswert von 0,1 kg/t einzuhalten; dieser produktionsspezifische Emissionswert bezieht sich auf die Tonne installierte Produktionskapazität für Ammoniak (ber. als NH3).
-  - k) Bei Abwasser gemäß § 1 Abs. 2 Z 1 bis 4 und 6 ist der Emissionswert im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen. Bei Abwasser gemäß § 1 Abs. 2 Z 5 ist der produktionsspezifische Emissionswert gemäß lit. j vorzuschreiben.
+  - k) Bei Abwasser gemäß § 1 Abs. 2 Z 1 bis 4 und 6 ist der Emissionswert im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen. Bei Abwasser gemäß § 1 Abs. 2 Z 5 ist der produktionsspezifische Emissionswert gemäß lit. j vorzuschreiben.
   - l) Vorschreibung nur bei Abwasser gemäß § 1 Abs. 2 Z 2 oder gemäß Fußnote i) erforderlich.
   - m) Vorschreibung nur bei Abwasser gemäß § 1 Abs. 2 Z 6 erforderlich.
   - n) Vorschreibung nur bei Abwasser gemäß § 1 Abs. 2 Z 2 erforderlich.
-  - o) Die Festlegung für den Parameter Chemischer Sauerstoffbedarf erübrigt eine Festlegung für die Parameter Ges. org. geb. Kohlenstoff und Biochemischer Sauerstoffbedarf.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12140315","since":"1997-12-03"} -->
-
-**Anlage B**
-**Methodenvorschriften gemäß § 4**
-1. Die Parameter Nr. 2, 5 bis 7, 10, 11 und 14 bis 16 der Anlage A sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen.
-2. Die Parameter Nr. 1, 3, 4, 8, 9, 12 und 13 der Anlage A sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-3. Die Emissionswerte der Parameter Nr. 2, 3, 5, 6, 10 und 14 bis 16 der Anlage A beziehen sich auf Gesamtgehalte.
+  - o) Im Einzelfall sind je nach Baustoffen und Mischungsverhältnissen in der öffentlichen Kanalisation höhere Werte zulässig (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
+  - p) Die Festlegung für den Parameter Chemischer Sauerstoffbedarf erübrigt eine Festlegung für die Parameter Ges. org. geb. Kohlenstoff und Biochemischer Sauerstoffbedarf.

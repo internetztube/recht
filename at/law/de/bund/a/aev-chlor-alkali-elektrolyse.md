@@ -73,7 +73,7 @@ Abwasser aus Betrieben oder Anlagen mit Tätigkeiten gemäß Z 1 bis 3 darf nich
 (2) Für einen Abwasserinhaltsstoff, dessen Emissionsbegrenzung in Anlage A als produktionsspezifische Fracht festgelegt ist, ergibt sich die höchstzulässige Tagesfracht aus der Multiplikation dieser Emissionsbegrenzung mit der bei der wasserrechtlichen Bewilligung festzulegenden Größe der maximalen Tagesproduktionskapazität für Chlorgas einer Anlage gemäß § 1 Abs. 1 (ausgedrückt in Tonnen Cl2 pro Tag).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40191464","since":"2017-03-04","amended_by":"BGBl. II Nr. 59/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40214792","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -85,10 +85,10 @@ Abwasser aus Betrieben oder Anlagen mit Tätigkeiten gemäß Z 1 bis 3 darf nich
 - 1. Sofern Z 2 nichts anderes bestimmt, ist die Messung zu wiederholen, wenn bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Messwert eines Abwasserparameters der Anlage A ermittelt wird, der zwischen der Emissionsbegrenzung und deren 1,5fachem liegt. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, gilt die Emissionsbegrenzung als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 (4) Abweichend von § 7 Abs. 8 Z 1 AAEV wird folgende Mindesthäufigkeit für einen maßgeblichen Abwasserinhaltsstoff gemäß § 4 Abs. 1 erster und zweiter Satz AAEV festgelegt: Der Parameter Freies Chlor ist im Rahmen der Eigenüberwachung mindestens einmal pro Monat zu messen.
-(5) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(5) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwagemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40191465","since":"2017-03-04","amended_by":"BGBl. II Nr. 59/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40214793","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von zehn Jahren den Emissionsbegrenzungen des § 1 Abs. 1 hinsichtlich Quecksilber und Asbest sowie den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
@@ -96,6 +96,7 @@ Abwasser aus Betrieben oder Anlagen mit Tätigkeiten gemäß Z 1 bis 3 darf nich
 (4) Für bei Inkrafttreten der Verordnung BGBl. II Nr. 59/2017 rechtmäßig bestehende Einleitungen gemäß § 1 Abs. 1 gilt Folgendes:
 - 1. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich nicht um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat sie gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von fünf Jahren nach Inkrafttreten der Verordnung den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von vier Jahren nach der Veröffentlichung des Durchführungsbeschlusses der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der Richtlinie 2010/75/EU über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung) (im Folgenden: IE-Richtlinie), ABl. Nr. L 334 vom 17. Dezember 2010 S 17, in der Fassung der Berichtigung ABl. Nr. L 158 vom 19. Juni 2012 S 25, in Bezug auf die Chloralkaliindustrie (ABl. L 332 vom 11. Dezember 2013, S 34) den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 - 2. Wurde für die Einleitung bereits einmal eine generelle Anpassungspflicht gemäß § 33c Abs. 1 WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 bis spätestens 11. Dezember 2017 den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
+(5) § 4 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 128/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40191467","since":"2017-03-04","amended_by":"BGBl. II Nr. 59/2017"} -->
@@ -134,12 +135,3 @@ Abwasser aus Betrieben oder Anlagen mit Tätigkeiten gemäß Z 1 bis 3 darf nich
 - d) Die Vorschreibung ist nur bei Einsatz von Ammoniak als Extraktionsmittel für die Zellenlauge erforderlich.
 - e) Die Emissionsbegrenzung bezieht sich auf die Tonne installiertes Chlorgas – Produktionskapazität (ber. als Cl2).
 - f) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter Biochemischer Sauerstoffbedarf. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12140329","since":"1997-12-03"} -->
-
-**Anlage B**
-**Methodenvorschriften gemäß § 4**
-1. Die Parameter Nr. 2, 5, 6, 8, 9, 11 und 12 der Anlage A sind an Hand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen.
-2. Die Parameter Nr. 1, 3, 4, 7 und 10 der Anlage A sind an Hand einer Stichprobe zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-3. Die Emissionswerte der Parameter Nr. 3, 5, 6, 11 und 12 der Anlage A beziehen sich auf Gesamtgehalte.
