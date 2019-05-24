@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Herstellung von Chemiefasern
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40009264","since":"2001-07-18"} -->
+<!-- {"label":"§ 1","id":"NOR40214727","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 1. (1) Im Sinne dieser Verordnung ist:
 - 1. Chemiefaser: Auf physikalischem oder physikalisch-chemischem Weg aus makromolekularen Naturstoffen oder makromolekularen Kunststoffen erzeugte Faser, die sich insbesondere zur Herstellung von Textilien, Vliesen oder technischen Geweben eignet.
@@ -49,16 +49,16 @@ weitestgehender Verzicht auf den Einsatz von Mischkondensatoren;
 - 7. Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Roh-, Arbeits- und Hilfsstoffe; Auswahl und bevorzugter Einsatz solcher Stoffe, die selbst keine gefährlichen Eigenschaften gemäß § 33a WRG 1959 aufweisen, bei denen möglichst keine gefährlichen Reaktionsprodukte aus den Herstellungsprozessen zu erwarten sind und welche durch bevorzugt biologische Abwasserreinigungsverfahren eliminiert werden können; weitestgehender Verzicht auf den Einsatz von
   - a) halogenhaltigen oder halogenabspaltenden Bleichmitteln,
   - b) halogenorganischen Verbindungen als Flammschutzmittel,
-  - c) Tensiden, Komplexbildnern, Präparationen oder sonstigen Arbeits- oder Hilfsstoffen, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Medium von kleiner als 60% nach einer Testdauer von 28 Tagen aufweisen (ÖNORM EN ISO 7827 Februar 1996);
+  - c) Tensiden, Komplexbildnern, Präparationen oder sonstigen Arbeits- oder Hilfsstoffen, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Medium von kleiner als 60% nach einer Testdauer von 28 Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung);
 - 8. Einsatz von Misch- und Ausgleichsbecken zur Abpufferung von Abwassermengen- und Schmutzfrachtspitzen;
 - 9. Einsatz physikalischer, physikalisch-chemischer oder chemischer Abwasserreinigungsverfahren (Neutralisation, Sedimentation, Fällung/Flockung, Filtration, chemische Oxidation, Membrantechnik und Ähnliche) an Abwasserteilströmen und am Gesamtabwasser; Einsatz biologischer Abwasserreinigungsverfahren am Gesamtabwasser bei Indirekt- und Direkteinleitern;
 - 10. vom Abwasser gesonderte Erfassung und Verwertung der bei der Produktion sowie bei der Abwasserreinigung anfallenden Rückstände oder deren externe Entsorgung als Abfall (AWG, BGBl. Nr. 325/1990).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40009265","since":"2001-07-18"} -->
+<!-- {"label":"§ 2","id":"NOR40214728","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
-Toxizität (Nr. 2), Kupfer (Nr. 5), Zink (Nr. 6), Freies Chlor (Nr. 7), Ammonium (Nr. 8), Cyanid leicht freisetzbar (Nr. 10), Sulfid (Nr. 14), Kohlenstoffdisulfid (Nr. 15), AOX (Nr. 18), Summe der Kohlenwasserstoffe (Nr. 20), POX (Nr. 21) und BTXE (Nr. 23).
+Toxizität (Nr. 2), Kupfer (Nr. 5), Zink (Nr. 6), Freies Chlor (Nr. 7), Ammonium (Nr. 8), Cyanid leicht freisetzbar (Nr. 10), Sulfid (Nr. 14), Kohlenstoffdisulfid (Nr. 15), AOX (Nr. 18), Kohlenwasserstoff-Index (Nr. 20), POX (Nr. 21) und BTXE (Nr. 23).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40009266","since":"2001-07-18"} -->
@@ -67,7 +67,7 @@ Toxizität (Nr. 2), Kupfer (Nr. 5), Zink (Nr. 6), Freies Chlor (Nr. 7), Ammonium
 (2) Bei einer Abwassereinleitung gemäß § 1 Abs. 2 ergibt sich die höchstzulässige Tagesfracht für einen Abwasserinhaltsstoff, dessen Emissionsbegrenzung in Anlage A als produktionsspezifische Fracht festgelegt ist, durch Multiplikation dieser Emissionsbegrenzung mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden Größe der maximalen Tagesproduktionskapazität für Chemiefasern (ausgedrückt in Tonnen pro Tag) einer Anlage gemäß § 1 Abs. 3.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40009267","since":"2001-07-18"} -->
+<!-- {"label":"§ 4","id":"NOR40214729","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -78,16 +78,17 @@ Toxizität (Nr. 2), Kupfer (Nr. 5), Zink (Nr. 6), Freies Chlor (Nr. 7), Ammonium
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Messwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 23 der Anlage A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5-Fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40009268","since":"2001-07-18"} -->
+<!-- {"label":"§ 5","id":"NOR40214730","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
+(3) § 1 Abs. 6 Z 7 lit. c, § 2, § 4 Abs. 4, Anlage A Pkt. 2, Anlage A Pkt. 20, Anlage A Fußnoten a), i) und k) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40009269","since":"2001-07-18"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214731","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1**
@@ -97,8 +98,8 @@ Toxizität (Nr. 2), Kupfer (Nr. 5), Zink (Nr. 6), Freies Chlor (Nr. 7), Ammonium
 | Fließgewässer | öffentliche Kanalisation |
 | A 1 | Allgemeine Parameter |
 | 1. | Temperatur | 35 °C | 35 °C |
-| 2. | Fischtoxizität | 2 | b) |
-| GF a) |
+| 2. | Fischeitoxizität | 2 | b) |
+| GF,Ei |
 | 3. | Abfiltrierbare | 30 mg/l | 150 mg/l |
 | Stoffe | d) |
 | c) |
@@ -144,8 +145,7 @@ Toxizität (Nr. 2), Kupfer (Nr. 5), Zink (Nr. 6), Freies Chlor (Nr. 7), Ammonium
 | ber. als Cl |
 | 19. | Schwerflüchtige | 20 mg/l | 150 mg/l |
 | lipophile Stoffe |
-| 20. | Summe der Kohlen- | 5,0 mg/l | 20 mg/l |
-| wasserstoffe |
+| 20. | Kohlenwasserstoff-Index | 5,0 mg/l | 20 mg/l |
 | 21. | Ausblasbare org. | 0,1 mg/l | 0,2 mg/l |
 | geb. Halogene POX |
 | ber. als Cl |
@@ -156,7 +156,7 @@ Toxizität (Nr. 2), Kupfer (Nr. 5), Zink (Nr. 6), Freies Chlor (Nr. 7), Ammonium
 | aromat. Kohlenwasserstoffe |
 | Benzol, Toluol, Xylole und |
 | Ethylbenzol BTXE |
-- a) Der Parameter Fischtoxizität (GF) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- a) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - b) Eine Abwassereinleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - d) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn sichergestellt ist, dass es zu keinen Ablagerungen auf Grund einer Einleitung gemäß § 1 Abs. 2 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
@@ -167,9 +167,9 @@ einzuhalten. Diese produktionsspezifischen Emissionsbegrenzungen beziehen sich a
 - f) Die Festlegung für den Parameter Freies Chlor erübrigt eine Festlegung für den Parameter Gesamtchlor.
 - g) Im Abwasser darf kein Freies Chlor bestimmbar sein.
 - h) Bei biologischer Abwasserreinigung ist die Emissionsbegrenzung nur bei einer Abwassertemperatur größer 12 °C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage einzuhalten. Die Abwassertemperatur von 12 °C gilt als unterschritten, wenn bei fünf Temperaturmessungen im Laufe eines Tages mehr als ein Messwert unter dem Wert von 12 °C liegt.
-- i) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (ÖNORM B 2503 Februar 1999).
+- i) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - j) Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
-- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (ÖNORM B 2503 Februar 1999).
+- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - l) Die Festlegungen für den Parameter CSB erübrigen eine Festlegung für den Parameter TOC.
 - m) Bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 800 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindestabbauleistung von 85% zulässig. Die Mindestabbauleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
 Anstelle der Emissionsbegrenzung für die Konzentration ist bei Abwasser aus der Herstellung von Chemiefasern aus Cellulose eine produktionsspezifische Emissionsbegrenzung von
@@ -178,17 +178,3 @@ Anstelle der Emissionsbegrenzung für die Konzentration ist bei Abwasser aus der
   - 3. 2 kg/t bei Anwendung des Acetatverfahrens (§ 1 Abs. 3 Z 1 lit. c)
 einzuhalten; die produktionsspezifischen Emissionsbegrenzungen beziehen sich auf die Tonne installierte Produktionskapazität für Chemiefaser.
 - n) Eine Abwassereinleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen des Betriebes einer öffentlichen Abwasserreinigungsanlage durch Schaumbildung usw. hervorrufen.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40009270","since":"2001-07-18"} -->
-
-**Anlage B**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 2, 5, 6, 8, 9, 11 bis 13, 16 bis 20 und 22 der Anlage A sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen.
-- 2. Die Parameter Nr. 1, 3, 4, 7, 10, 14, 15, 21 und 23 der Anlage A sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Emissionsbegrenzungen der Parameter Nr. 2, 3, 5, 6, 11, 12, 15 bis 21 und 23 der Anlage A beziehen sich auf Gesamtgehalte.
-- 4. Den Emissionsbegrenzungen der Parameter Nr. 11 und 15 der Anlage A liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für den Parameter Nr. 11 oder 15 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als die Emissionsbegrenzung.
-| Nr. | Parameter | Analysenmethode |
-| 11 | Gesamter gebundener | DIN 38409-H27, Juli 1992 |
-| Stickstoff TNb |
-| 15 | Kohlenstoffdisulfid | DIN 38413-P4, September 1986 |

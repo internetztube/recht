@@ -54,7 +54,7 @@ sodass ein Anfall von Kondensaten aus der Reinsoleeindampfung von nicht größer
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen. Die höchstzulässige Tagesfracht eines Abwasserinhaltsstoffes, dessen Emissionsbegrenzung in Anhang A als produktionsspezifische Fracht festgelegt ist, ergibt sich durch Multiplikation dieser Emissionsbegrenzung mit der bei der wasserrechtlichen Bewilligung festzulegenden Größe der maximalen Tagesproduktionskapazität einer Anlage gemäß § 1 Abs. 2 (ausgedrückt in Tonnen Siedesalz pro Tag).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40028099","since":"2003-01-31"} -->
+<!-- {"label":"§ 4","id":"NOR40215032","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter des Anhanges A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -65,13 +65,14 @@ sodass ein Anfall von Kondensaten aus der Reinsoleeindampfung von nicht größer
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Messwert eines Abwasserparameters Nr. 2 oder 4 bis 7 des Anhanges A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter des Anhanges A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anhang B enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter des Anhanges A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40028100","since":"2003-01-31"} -->
+<!-- {"label":"§ 5","id":"NOR40215033","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1 hat innerhalb von fünf Jahren den Emissionsbegrenzungen des § 1 Abs. 1 sowie des Anhanges A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung des Anhanges A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
+(3) § 4 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 128/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang B außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40028101","since":"2003-01-31"} -->
@@ -99,15 +100,3 @@ C Mutterlauge
 - a) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - b) Derzeit kann keine Emissionsbegrenzung festgelegt werden.
 - c) Die Festlegung für den Parameter Chlorid erübrigt eine Festlegung für den Parameter Toxizität.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40028102","since":"2003-01-31"} -->
-
-**Anhang B**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 4 bis 7 des Anhanges A sind an Hand von mengenproportionalen nicht abgesetzten homogenisierten Tagesmischproben zu bestimmen.
-- 2. Die Parameter Nr. 1 bis 3 des Anhanges A sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobennahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Emissionsbegrenzung des Parameters Nr. 2 des Anhanges A bezieht sich auf Gesamtgehalte.
-- 4. Der Emissionsbegrenzung des Parameters Nr. 5 des Anhanges A liegt folgende oder gleichwertige Analysenmethode zugrunde. Für den Parameter Nr. 5 des Anhanges A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,05 mg/l (ber. als Br).
-| Nr. | Parameter | Analysenmethode |
-| 5 | Bromid | ÖNORM EN ISO 10304-2, November 1996 |

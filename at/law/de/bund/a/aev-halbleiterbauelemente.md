@@ -49,10 +49,10 @@ weitestgehender Verzicht auf den Einsatz von Chlor oder chlorabspaltenden Chemik
 - 9. vom Abwasser gesonderte Erfassung und Verwertung der Rückstände aus der Produktion und Verarbeitung sowie der bei der Abwasserreinigung anfallenden Rückstände oder deren Entsorgung als Abfall (AWG, BGBl. Nr. 325/1990).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40009147","since":"2001-07-18"} -->
+<!-- {"label":"§ 2","id":"NOR40214920","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
-Toxizität (Nr. 2), Antimon (Nr. 5), Arsen (Nr. 6), Blei (Nr. 7), Cadmium (Nr. 9), Chrom-Gesamt (Nr. 10), Kupfer (Nr. 11), Molybdän (Nr. 12), Nickel (Nr. 13), Selen (Nr. 14), Zink (Nr. 15), Zinn (Nr. 16), Ammonium (Nr. 17), AOX (Nr. 24), Summe der Kohlenwasserstoffe (Nr. 25), POX (Nr. 26) und BTXE (Nr. 28).
+Toxizität (Nr. 2), Antimon (Nr. 5), Arsen (Nr. 6), Blei (Nr. 7), Cadmium (Nr. 9), Chrom-Gesamt (Nr. 10), Kupfer (Nr. 11), Molybdän (Nr. 12), Nickel (Nr. 13), Selen (Nr. 14), Zink (Nr. 15), Zinn (Nr. 16), Ammonium (Nr. 17), AOX (Nr. 24), Kohlenwasserstoff-Index (Nr. 25), POX (Nr. 26) und BTXE (Nr. 28).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40009148","since":"2001-07-18"} -->
@@ -60,7 +60,7 @@ Toxizität (Nr. 2), Antimon (Nr. 5), Arsen (Nr. 6), Blei (Nr. 7), Cadmium (Nr. 9
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40009149","since":"2001-07-18"} -->
+<!-- {"label":"§ 4","id":"NOR40214921","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -71,16 +71,17 @@ Toxizität (Nr. 2), Antimon (Nr. 5), Arsen (Nr. 6), Blei (Nr. 7), Cadmium (Nr. 9
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Messwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 28 der Anlage A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5-Fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40009150","since":"2001-07-18"} -->
+<!-- {"label":"§ 5","id":"NOR40214922","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
+(3) § 2, § 4 Abs. 4, Anlage A Pkt. 2.2 und Pkt. 25, Anlage A Fußnote g) und k) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40009151","since":"2001-07-18"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214923","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1**
@@ -93,8 +94,8 @@ Toxizität (Nr. 2), Antimon (Nr. 5), Arsen (Nr. 6), Blei (Nr. 7), Cadmium (Nr. 9
 | 2. | Toxizität |
 | 2.1 | Bakterientoxizität | 4 | a) |
 | GL |
-| 2.2 | Fischtoxizität | 2 | a) |
-| GF b) |
+| 2.2 | Fischeitoxizität GF,Ei | 2 | a) |
+| b) |
 | 3. | Abfiltrierbare | 50 mg/l | 250 mg/l |
 | Stoffe c) |
 | 4. | pH-Wert | 6,5 – 8,5 | 6,5 – 9,5 |
@@ -144,8 +145,7 @@ Toxizität (Nr. 2), Antimon (Nr. 5), Arsen (Nr. 6), Blei (Nr. 7), Cadmium (Nr. 9
 | 24. | Adsorbierbare. org. | 0,5 mg/l | 0,5 mg/l |
 | geb.Halogene AOX |
 | ber. als Cl |
-| 25. | Summe der Kohlen- | 5,0 mg/l | 10 mg/l |
-| wasserstoffe |
+| 25. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 | 26. | Ausblasbare org. | 0,1 mg/l | 0,1 mg/l |
 | geb. Halogene POX |
 | ber. als Cl |
@@ -163,28 +163,10 @@ Toxizität (Nr. 2), Antimon (Nr. 5), Arsen (Nr. 6), Blei (Nr. 7), Cadmium (Nr. 9
 - d) Erfolgt in einem Betrieb oder in einer Anlage gemäß § 1 Abs. 2 Z 1 oder 2 neben der Herstellung sonstiger Halbleiterbauelemente auch die Herstellung von Galliumarsenid-Halbleiterbauelementen, so ist im Abwasserteilstrom aus der Galliumarsenid-Halbleiterbauelementherstellung zusätzlich eine Emissionsbegrenzung von 0,3 mg/l einzuhalten.
 - e) Enthält ein ungereinigter Abwasserteilstrom aus einer Tätigkeit gemäß § 1 Abs. 2 Z 1 oder 2 mehr als 1,0 mg/l Cadmium, so ist er derart vorzureinigen, dass eine Emissionsbegrenzung von 0,1 mg/l am Ablauf der Teilstromreinigungsanlage eingehalten wird. Erfolgt in einem Betrieb oder in einer Anlage gemäß § 1 Abs. 2 Z 1 oder 2 neben der Herstellung sonstiger Halbleiterbauelemente auch die Herstellung von Cadmiumselenid-Halbleiterbauelementen, so ist die Emissionsbegrenzung im Abwasserteilstrom aus der Cadmiumselenid-Halbleiterbauelementherstellung einzuhalten.
 - f) Enthält ein ungereinigter Abwasserteilstrom aus einer Tätigkeit gemäß § 1 Abs. 2 Z 1 oder 2 mehr als 5,0 mg/l Selen, so ist er derart vorzureinigen, dass eine Emissionsbegrenzung von 0,5 mg/l am Ablauf der Teilstromreinigungsanlage eingehalten wird. Erfolgt in einem Betrieb oder in einer Anlage gemäß § 1 Abs. 2 Z 1 oder 2 neben der Herstellung sonstiger Halbleiterbauelemente auch die Herstellung von Cadmiumselenid-Halbleiterbauelementen, so ist die Emissionsbegrenzung im Abwasserteilstrom aus der Cadmiumselenid-Halbleiterbauelementherstellung einzuhalten.
-- g) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (ÖNORM B 2503 Februar 1999).
+- g) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - h) Bei einer nachgewiesenen Rate der Kreislaufführung des Spülwassers aus Prozessen gemäß § 1 Abs. 2 Z 1 oder 2 von größer als 50% (bezogen auf die Spülwassermenge eines Tages) ist eine Emissionsbegrenzung von 50 mg/l zulässig.
 - i) Summe von org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff. Die Festlegung für TNb erübrigt eine jeweils gesonderte Festlegung für Nitrit-Stickstoff und Nitrat-Stickstoff.
 - j) Derzeit kann keine Emissionsbegrenzung festgelegt werden.
-- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage festzulegen (ÖNORM B 2503 Februar 1999).
+- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - l) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5
 - m) Die Einleitung von Tensiden darf zu keinen nachteiligen Einwirkungen auf den Betrieb der öffentlichen Kanalisations- und Abwasserreinigungsanlage führen (Schaumentwicklung, Schwimmschlammdecken, Rückgang des Sauerstoffeintrages bei Belüftungseinrichtungen und Ähnliche).
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40009152","since":"2001-07-18"} -->
-
-**Anlage B**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 2, 5 bis 25 und 27 der Anlage A sind an Hand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen. Bei diskontinuierlicher Entleerung eines Stapelbehälters gilt die Stichprobe als mengenproportionale Probenahme für das entleerte Abwasservolumen.
-- 2. Die Parameter Nr. 1, 3, 4, 26 und 28 der Anlage A sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobennahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Emissionsbegrenzungen der Parameter Nr. 2, 3, 5 bis 16, 19, 20, 22 bis 26 und 28 der Anlage A beziehen sich auf Gesamtgehalte.
-- 4. Den Emissionsbegrenzungen der Parameter Nr. 5, 8, 12, 14, 19 und 20 der Anlage A liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für einen Parameter Nr. 5, 8, 12, 14, 19 oder 20 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als die Emissionsbegrenzung.
-| Nr. | Parameter | Analysenmethode |
-| 5 | Antimon | ÖNORM EN ISO 11885, März 1998 |
-| 8 | Bor | ÖNORM EN ISO 11885, März 1998 |
-| 12 | Molybdän | ÖNORM EN ISO 11885, März 1998 |
-| 14 | Selen | DIN 38405-D23-2, Okt. 1994 |
-| 19 | Gesamter gebundener | DIN 38409-H27, Juli 1992 |
-| Stickstoff TNb |
-| 20 | Phosphor – Gesamt | ÖNORM EN ISO 11885, März 1998 |
