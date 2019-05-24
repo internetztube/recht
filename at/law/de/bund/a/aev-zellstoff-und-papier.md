@@ -55,7 +55,7 @@ language_status: "official"
 (3) Die höchstzulässige Jahresfracht eines als produktionsspezifische Fracht begrenzten Abwasserinhaltsstoffes ergibt sich durch Multiplikation der Emissionsbegrenzung aus der jeweiligen Tabelle 2 (Jahreswert) der Anlagen A bis D mit der tatsächlichen Netto-Jahresproduktion eines Zellstoff oder Papier herstellenden Betriebes oder einer solchen Anlage (ausgedrückt in Tonnen lufttrockenem Zellstoff bzw. Papier pro Jahr).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40200949","since":"2018-04-07"} -->
+<!-- {"label":"§ 4","id":"NOR40215086","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Tageswerte und Jahreswerte sind einzuhalten. Ein Nachweis über die Einhaltung der Tageswerte ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung zu erbringen. Ein Nachweis über die Einhaltung der Jahreswerte ist im Rahmen der Eigenüberwachung zu erbringen. Sofern für einen Abwasserparameter sowohl ein Tageswert als auch ein Jahreswert vorgesehen ist, sind beide einzuhalten.
 (2) In Bezug auf die Tageswerte gilt für die Eigenüberwachung:
@@ -74,15 +74,16 @@ language_status: "official"
 - 4. wöchentliche Messung der Parameter Biochemischer Sauerstoffbedarf, Gesamter geb. Stickstoff, Phosphor-Gesamt,
 - 5. monatliche Messung des Parameters AOX bei Herstellung von elementarchlorfrei (ECF) gebleichtem Sulfatzellstoff,
 - 6. alle zwei Monate eine Messung des Parameters AOX bei Herstellung von ECF-gebleichtem Sulfit- oder Magnefitzellstoff oder von Papier.
-(6) Probenahme und Analyse für einen Abwasserparameter der Anlagen A bis D sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage F enthaltenen Methodenvorschriften durchzuführen.
+(6) Probenahme und Analyse für einen Abwasserparameter der Anlagen A bis D sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40200950","since":"2018-04-07"} -->
+<!-- {"label":"§ 5","id":"NOR40215087","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig treten die Verordnung über die Begrenzung von Abwasseremissionen aus der Erzeugung von gebleichtem Zellstoff, BGBl. II Nr. 219/2000, und die Verordnung über die Begrenzung von Abwasseremissionen aus der Herstellung von Papier und Pappe, BGBl. II Nr. 220/2000, außer Kraft.
 (2) Für bei Inkrafttreten der Verordnung BGBl. II Nr. 62/2018 rechtmäßig bestehende Einleitungen gemäß § 1 Abs. 2 gilt Folgendes:
 - 1. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich nicht um eine Anlage gemäß § 33c Abs. 6 Z 1 oder Z 2 WRG 1959, so hat sie gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von fünf Jahren nach Inkrafttreten der Verordnung den Emissionsbegrenzungen der Anlagen A bis D (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 oder Z 2 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von vier Jahren nach der Veröffentlichung des Durchführungsbeschlusses der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der Richtlinie 2010/75/EU über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung) (im Folgenden: IE-Richtlinie), ABl. Nr. L 334 vom 17.12.2010 S. 17, in der Fassung der Berichtigung ABl. Nr. L 158 vom 19.06.2012 S. 25, in Bezug auf die Herstellung von Zellstoff, Papier und Karton (ABl. L 284 vom 30.9.2014, S 76) den Emissionsbegrenzungen der Anlagen A bis D (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 - 2. Wurde für die Einleitung bereits einmal eine generelle Anpassungspflicht gemäß § 33c Abs. 1 WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 oder Z 2 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von vier Jahren nach der Veröffentlichung des Durchführungsbeschlusses der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der IE-Richtlinie in Bezug auf die Herstellung von Zellstoff, Papier und Karton den Emissionsbegrenzungen der Anlagen A bis D (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
+(3) § 4 Abs. 6 und Anlage E Z 1 lit. f in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage F außer Kraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40200951","since":"2018-04-07"} -->
@@ -145,7 +146,7 @@ l Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn aufgrund de
 m Für rechtmäßig bestehende Einleitungen gemäß § 1 Abs. 3 Z 2 gilt eine um den Faktor 1,2 höhere Emissionsbegrenzung.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40200962","since":"2018-04-07"} -->
+<!-- {"label":"Anl. 2","id":"NOR40215088","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **ANLAGE B**
 Die Emissionsbegrenzungen der Spalten A bis E beziehen sich ausschließlich auf die Zellstoffherstellung gemäß § 1 Abs. 2 Z 1 bis 3 und Z 7 und umfassen nicht einen allfälligen Abwasserteilstrom aus der Papierherstellung gemäß § 1 Abs. 2 Z 4 bis 6 und Z 8.
@@ -176,7 +177,7 @@ c Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern sicherges
 d Bei der Herstellung von NSSC, ungebleicht, ist die Emissionsbegrenzung der Tabelle 1 mit dem Faktor 0,5 zu multiplizieren.
 e Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat- Stickstoff. Die Festlegung für TNb erübrigt eine gesonderte Festlegung jeweils für Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 f Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern der Nachweis erbracht wird, dass der Abwasserinhaltsstoff in der empfangenden Abwasserreinigungsanlage soweit abgebaut wird, dass bei Indirekteinleitung der gleiche Behandlungserfolg bezogen auf die emittierte Stofffracht wie bei Direkteinleitung (Anlage A) gegeben ist. Der Nachweis gilt jedenfalls als erbracht, wenn in der empfangenden Abwasserreinigungsanlage eine zusätzliche Stickstoffdosierung zum Aufbau neuer Zellsubstanz erfolgt, und wenn in ihrem Ablauf nach Maßgabe des § 4 Abs. 2 Z 1 sowohl die Emissionsbegrenzung der Anlage A Tabelle 1 für TNb als auch eine NH4-N-Konzentration von 5 mg/l nicht überschritten werden.
-g Im Einzelfall ist, abhängig von Baustoffen und Mischungsverhältnissen im Kanal, eine höhere Emissionsbegrenzung möglich (ÖNORM B 2503 vom 01.08.2012).
+g Im Einzelfall ist, abhängig von Baustoffen und Mischungsverhältnissen im Kanal, eine höhere Emissionsbegrenzung möglich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 h Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
 i Bei der Herstellung von NSSC auf Ammoniumbasis bzw. bei der Chemiezellstoffherstellung ist entgegen § 4 Abs. 1 ausschließlich der Tageswert einzuhalten.
 j Die Festlegung für den Parameter „Abbaubarkeit – Zahn-Wellens-Verfahren“ erübrigt eine Festlegung für die Parameter TOC oder CSB. Wenn das Abwasser gemäß § 1 Abs. 2 vor der Indirekteinleitung vorgereinigt wird, so kann die Emissionsbegrenzung auf die Abbauleistung über die gesamte Reinigungskette bezogen werden. Im Einzelfall ist daher die Vorschreibung einer entsprechend reduzierten Abbaubarkeit möglich.
@@ -236,7 +237,7 @@ n Wurden mindestens 70% des Holzstoffes mit Peroxid gebleicht, gilt eine um den 
 p Für die Herstellung von hochausgemahlenen Papieren (mindestens 50 % der Zellstofffasern weisen einen Schopper-Riegler-Wert nach ÖNORM EN ISO 5267-1 vom 1.10.2000 größer 40 für Langfaser- Sulfatzellstoffe bzw. 45 für Kurzfaser-Sulfatzellstoffe sowie für Sulfitzellstoffe auf, oder 100% der eingesetzten Fasern weisen im Mittel einen Schopper-Riegler-Wert größer 40 auf) sowie bei sehr häufigen Änderungen der Papiersorte (im Jahresmittel ≥ 1 Papiersortenwechsel pro Papiermaschine und Tag) gilt eine um den Faktor 1,25 höhere Emissionsbegrenzung.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40200964","since":"2018-04-07"} -->
+<!-- {"label":"Anl. 4","id":"NOR40215089","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **ANLAGE D**
 **Emissionsbegrenzungen für die Indirekteinleitung von Abwasser aus der Herstellung von Papier gemäß § 1 Abs. 2 Z 4 bis 6 und Z 8**
@@ -267,7 +268,7 @@ c Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern sicherges
 d Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat- Stickstoff. Die Festlegung für TNb erübrigt eine gesonderte Festlegung jeweils für Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 e Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern der Nachweis erbracht wird, dass der Abwasserinhaltsstoff in der empfangenden Abwasserreinigungsanlage soweit abgebaut wird, dass bei Indirekteinleitung der gleiche Behandlungserfolg bezogen auf die emittierte Stofffracht wie bei Direkteinleitung (Anlage C) gegeben ist. Der Nachweis gilt jedenfalls als erbracht, wenn in der empfangenden Abwasserreinigungsanlage eine zusätzliche Stickstoffdosierung zum Aufbau neuer Zellsubstanz erfolgt, und wenn in ihrem Ablauf nach Maßgabe des § 4 Abs. 2 Z 1 sowohl die Emissionsbegrenzung der Anlage C Tabelle 1 für TNb als auch eine NH4-N-Konzentration von 5 mg/l nicht überschritten werden.
 f Für die Herstellung von geleimten Papieren gilt eine Emissionsbegrenzung von 20 mg/l. Fußnote e bleibt unberührt.
-g Im Einzelfall ist, abhängig von Baustoffen und Mischungsverhältnissen im Kanal, eine höhere Emissionsbegrenzung möglich (ÖNORM B 2503 vom 01.08.2012).
+g Im Einzelfall ist, abhängig von Baustoffen und Mischungsverhältnissen im Kanal, eine höhere Emissionsbegrenzung möglich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 h Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
 i Bei nachweislich unvermeidbarem Einsatz von chlorhydrinhaltigen Nassfestmitteln für die Herstellung nassfester Papiere gilt eine Emissionsbegrenzung von
 - 1. 0,15 kg/t für nassfeste Papiere mit mindestens 25% relativem Nassbruchwiderstand.
@@ -278,7 +279,7 @@ k Bei der Herstellung von sehr leichten Spezialpapieren (im Jahresmittel ≤ 30 
 l Die Festlegung für den Parameter „Abbaubarkeit – Zahn-Wellens-Verfahren“ erübrigt eine Festlegung für die Parameter TOC oder CSB. Wenn das Abwasser gemäß § 1 Abs. 2 vor der Indirekteinleitung vorgereinigt wird, so kann die Emissionsbegrenzung auf die Abbauleistung über die gesamte Reinigungskette bezogen werden. Im Einzelfall ist daher die Vorschreibung einer entsprechend reduzierten Abbaubarkeit möglich.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40200960","since":"2018-04-07"} -->
+<!-- {"label":"Anl. 5","id":"NOR40215090","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage E**
 **Stand der Vermeidungs-, Rückhalte- und Reinigungstechnik gemäß § 1 Abs. 8**
@@ -288,7 +289,7 @@ l Die Festlegung für den Parameter „Abbaubarkeit – Zahn-Wellens-Verfahren�
 - c. Einsatz von Verfahren der Trockenentrindung anstelle der Nassentrindung;
 - d. Einsatz von betrieblichen Vorsorgemaßnahmen zur rechtzeitigen Erkennung und kurzfristigen Behebung von Betriebsstörungen; Sammlung und Rückhalt aller Havarie- und Leckagewässer und Rückführung in den Fasergewinnungsprozess soweit möglich;
 - e. Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Arbeits- und Hilfsstoffe; Berücksichtigung der Bioverfügbarkeit und des Nährstoffbedarfs in der Abwasserreinigung bei Einsatz von stickstoff- und/oder phosphorhältigen Arbeits- und Hilfsstoffen;
-- f. Verzicht auf den Einsatz von Polyaminocarbonsäuren und deren Salzen (insbesondere EDTA und DTPA), soweit dies auf Grund des eingesetzten Bleichverfahrens möglich ist, anderenfalls monatliche Überwachung der Abwasseremissionen und Reduktion des Einsatzes durch Optimierung der Betriebsparameter in der Bleiche und Einsatz von Rückgewinnungs- und Rückhaltemaßnahmen soweit möglich; bevorzugter Einsatz von organischen Komplexbildnern, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von nicht kleiner als 70% nach einer Testdauer von 28 Tagen aufweisen (ÖNORM EN ISO 7827 Februar 1996);
+- f. Verzicht auf den Einsatz von Polyaminocarbonsäuren und deren Salzen (insbesondere EDTA und DTPA), soweit dies auf Grund des eingesetzten Bleichverfahrens möglich ist, anderenfalls monatliche Überwachung der Abwasseremissionen und Reduktion des Einsatzes durch Optimierung der Betriebsparameter in der Bleiche und Einsatz von Rückgewinnungs- und Rückhaltemaßnahmen soweit möglich; bevorzugter Einsatz von organischen Komplexbildnern, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von nicht kleiner als 70% nach einer Testdauer von 28 Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der MVW);
 - g. bevorzugter Einsatz von oxidierenden Reagenzien wie z. B. der katalytischen Desinfektion mit Wasserstoffperoxid zur Vermeidung und Entfernung von Biofilmen;
 - h. Einsatz von technischen und organisatorischen Ausgleichsmaßnahmen zur Vergleichmäßigung von bzw. Anpassung an Abwassermengen- und Schmutzfrachtspitzen sowie zum Auffangen von Spritz- oder Leckageverlusten;
 - i. Einsatz von physikalischen, physikalisch-chemischen, chemischen oder biologischen Abwasserreinigungsverfahren (zB Neutralisation, Feststoffabscheidung, Fällung/Flockung, Adsorption, Strippung, Filtration, anaerobe Reinigung) an Abwasserteilströmen und/oder am Gesamtabwasser; Einsatz von biologischen Abwasserreinigungsverfahren am Gesamtabwasser zur Erreichung eines weitgehenden biologischen Abbaus und, soweit erforderlich, mit an den tatsächlichen Bedarf der aktiven Biomasse angepasster Nährstoffzufuhr;
@@ -314,22 +315,3 @@ l Die Festlegung für den Parameter „Abbaubarkeit – Zahn-Wellens-Verfahren�
 - d. bei der Herstellung von Holzstoff oder Altpapierstoff: weitestgehender Verzicht auf den Einsatz von Alkylphenolethoxylaten und von Phosphonaten;
 - e. weitestgehende Rückhaltung und Wiederverwertung von Faserstoffen und Papierhilfsmitteln;
 - f. weitestgehender Verzicht auf den Einsatz halogenhaltiger oder halogenabspaltender Papierhilfsmittel.
-
-## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40200961","since":"2018-04-07"} -->
-
-**Anlage F**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Toxizität, TNb, Phosphor- Gesamt, TOC, CSB, BSB5, AOX und Abbaubarkeit – Zahn-Wellens-Verfahren der Anlagen A bis D sind an Hand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen.
-- 2. Der Parameter Abfiltrierbare Stoffe der Anlagen A bis D ist an Hand einer Stichprobe zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobennahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Emissionsbegrenzungen der Parameter Toxizität, Abfiltrierbare Stoffe, TNb, Phosphor- Gesamt, TOC, CSB, BSB5, Sulfat, AOX und Abbaubarkeit – Zahn-Wellens-Verfahren der Anlagen A bis D beziehen sich auf Gesamtgehalte.
-- 4. Den Emissionsbegrenzungen der Parameter Fischeitoxizität und Abbaubarkeit – Zahn-Wellens-Test der Anlagen A bis D liegen folgende Analysemethoden, den Emissionsbegrenzungen der Parameter Abfiltrierbare Stoffe und TNb der Anlagen A bis D folgende oder gleichwertige Analysenmethoden zugrunde. Für den Parameter Abfiltrierbare Stoffe der Anlagen A bis D gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 1 mg/l; für den Parameter TNb der Anlagen A bis D gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,5 mg/l (ber. als N).
-| Parameter | Analysenmethode |
-| Fischeitoxizität GF, E 1 | ÖNORM EN ISO 15088, 2009-05-01 |
-| Abfiltrierbare Stoffe | ÖNORM EN 872: 2005-04-01 |
-| Gesamter gebundener Stickstoff TNb | ÖNORM EN 12260: 2003-12-012 |
-| Abbaubarkeit – Zahn-Wellens-Verfahren | ÖNORM EN ISO 9888: 1999-09-013 |
-____________________
-1 Bei der Auswahl des Toxizitätstests für die Überwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers geschädigt werden kann.
-2 Zur Erreichung einer vollständigen Mineralisation ist eine Verbrennungstemperatur von größer 700°C zu gewährleisten.
-3 Als Inoculum ist die Biomasse der von der Einleitung betroffenen öffentlichen Abwasserreinigungsanlage mit 1 g/l Trockenmasse im Testansatz zu verwenden. Die Anfangskonzentration für DOC oder CSB (filtriert) zu Testbeginn ist gemäß Kap. 4 einzustellen. Die Abbaubarkeit (ausgedrückt als Mindestabbauleistung) bezieht sich auf die Anfangs- bzw. Endkonzentration für DOC oder CSB (filtriert) zu Testbeginn bzw. Testende.
