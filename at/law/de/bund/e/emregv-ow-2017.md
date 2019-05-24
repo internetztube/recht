@@ -70,19 +70,19 @@ language_status: "official"
 (12) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat die aktualisierten Daten, für die nationale oder internationale Berichtspflichten bestehen, ab 1. Jänner des zweiten Jahres nach dem Berichtsjahr im Wasserinformationssystem Austria (WISA) in aggregierter Form zu veröffentlichen. Bezugspunkte für die Darstellung der Einwirkungen im WISA sind die gemäß § 59e WRG 1959 festgelegten und in Anlage E, Tabelle 1 angeführten Überblicksmessstellen an Oberflächengewässern. Punktquellen, die nicht im Einzugsgebiet einer der Überblicksmessstellen der Tabelle 1 liegen, werden gemäß Anlage E Tabelle 2 einer Überblicksmessstelle zugeordnet.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40196192","since":"2018-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40215095","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Ermittlung von Jahresfrachten emittierter (Ab)Wasserinhaltsstoffe**
 § 5. (1) Die registerpflichtige Person hat die Emissionsdaten nach Maßgabe der nachfolgenden Absätze als Jahresfrachten einzugeben. Emissionsdaten zu prioritären Stoffen können auch als Einzelmessergebnisse der Konzentrationen der Stoffe und Jahresabwassermenge eingegeben werden. Wenn Einzelmessergebnisse eingegeben werden, berechnet das EMREG-OW die Jahresfracht automatisch.
 (2) Die Jahresfrachten von Bescheidparametern sind, soweit verfügbar, aus Daten zu ermitteln, die durch Einzelmessungen, beispielsweise auf Grund von Abwasseremissionsverordnungen oder von Auflagen auf Grund der §§ 32 oder 32b WRG 1959 in Verbindung mit § 33b oder § 134 WRG 1959 gewonnen werden. Die Jahresfracht ist durch Einzelmessungen im Rahmen der Eigenüberwachung (§ 1 Abs. 3 Z 7 der Allgemeinen Abwasser-Emissionsverordnung (AAEV), BGBl. Nr. 186/1996) zu ermitteln. Ergebnisse der Fremdüberwachung (§ 1 Abs. 3 Z 8 AAEV) können zusätzlich einbezogen werden.
 (3) Die Jahresfracht eines prioritären Stoffes ist für eine gemäß § 2 Abs. 2 Z 1 oder 2 registerpflichtige Punktquelle durch Einzelmessungen im jeweils dritten Jahr des Berichtszyklus zu ermitteln (Messjahr). Für registerpflichtige Punktquellen gemäß § 2 Abs. 2 Z 2 gilt diese Verpflichtung nur, wenn die Anlage einen Bemessungswert größer als 10.000 EW60 hat. Die registerpflichtige Person hat diejenigen prioritären Stoffe zu messen, die den für ihre Punktquelle zutreffenden Abwasserherkunftsbereichen gemäß AAEV und Kategorien von Tätigkeiten gemäß Anhang I der Richtlinie 2010/75/EU (Industrieemissions-Richtlinie – IE-RL) in Anlage C zugeordnet sind. In Jahren ohne Messverpflichtung wird die Jahresfracht rechnerisch ermittelt, indem der Mittelwert der Messwerte aus dem Messjahr mit der im jeweiligen Berichtsjahr emittieren (Ab)Wassermenge multipliziert wird. Dieses errechnete Ergebnis kann auch im EMREG-OW automatisch vorgeschlagen werden, wobei der Registerpflichtige in eigener Verantwortung diesen Vorschlag annehmen oder verwerfen kann. Für während eines sechsjährigen Berichtszyklus im Emissionsregister neu erfasste Einleiter beginnt diese Messverpflichtung frühestens mit dem nächsten der Erfassung folgenden Messjahr.
 (4) Die Jahresfracht eines prioritären Stoffes muss nicht ermittelt werden, wenn aufgrund vollständiger Informationen über die Zusammensetzung aller eingesetzten (ab)wasserrelevanten Roh-, Arbeits- und Hilfsstoffe auf der Grundlage der Angaben in den Sicherheitsdatenblättern und aufgrund genauer Kenntnisse aller Vorgänge, die im Zug der angewandten (Ab)Wasser verursachenden Herstellungs-, Verarbeitungs-, Verwertungs- oder sonstigen Prozesse ablaufen, weder mit seiner Entstehung noch mit seinem Auftreten im (Ab)Wasser zu rechnen ist. Ein begründeter Hinweis auf das Vorliegen dieser Voraussetzung ist im EMREG-OW einzugeben, die Fracht ist mit „A“ für „abwesend“ anzugeben.
-(5) Wenn alle Messergebnisse des Berichtsjahres unter der Mindestbestimmungsgrenze der in Anlage F für diesen Parameter festgelegten Analysemethode liegen, ist die Fracht im EMREG-OW mit einem „N” (für „nicht bestimmbar“) anzugeben.
+(5) Wenn alle Messergebnisse des Berichtsjahres unter der Mindestbestimmungsgrenze der gemäß Anlage A Abschnitt VI der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, für diesen Parameter festgelegten Analysemethode liegen, ist die Fracht im EMREG-OW mit einem „N” (für „nicht bestimmbar“) anzugeben.
 (6) Bei einer bewilligungspflichtigen Indirekteinleitung (§ 32b Abs. 5 WRG 1959) ist – zusätzlich zu den Verpflichtungen des Abs. 3 – auch die Jahresfracht des (Ab)Wasserparameters Gesamter organisch gebundener Kohlenstoff (TOC) oder alternativ Chemischer Sauerstoffbedarf (CSB) zu ermitteln und in das EMREG-OW einzugeben.
 (7) Die Jahresfrachten von (Ab)Wasserinhaltsstoffen sind in Abhängigkeit von den in der Überwachung einer Punktquelle angewandten Überwachungsmethoden sowie der Art und Menge der dabei anfallenden Überwachungsdaten nach einer der in Anlage D beschriebenen Methoden aus den Ergebnissen von Einzelmessungen (Abs. 2 und 3) zu berechnen. Es ist entsprechend der Art der Datengewinnung die dafür besser geeignete Methode heranzuziehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40196193","since":"2018-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40215096","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Häufigkeiten der Messungen der Konzentrationen von (Ab)Wasserinhaltsstoffen und Erfordernisse an die Erfassung von (Ab)Wassermengen**
 § 6. (1) Ist für einen Bescheidparameter die Messhäufigkeit im Bewilligungsbescheid festgelegt, so gilt diese auch für die Ermittlung der Jahresfracht nach § 5. Ist in einer Abwasseremissionsverordnung gemäß § 4 Abs. 3 AAEV, BGBl. Nr. 186/1996, im Rahmen der Eigenüberwachung eine größere Mindestmesshäufigkeit als im Bewilligungsbescheid festgelegt, ist diese einzuhalten.
@@ -92,9 +92,9 @@ language_status: "official"
 - 3. bei mehr als 1000 Kubikmeter pro Tag zwölf Mal pro Jahr
 zu messen.
 (3) Ist für den (Ab)Wasserparameter TOC oder alternativ CSB die Häufigkeit der Messung im Bewilligungsbescheid für die Indirekteinleitung festgelegt, gilt diese Häufigkeit, andernfalls sind zur Ermittlung der Jahresfracht die Mindesthäufigkeiten für Messungen wie für prioritäre Stoffe (Abs. 2) einzuhalten.
-(4) Bei Einzelmessungen von Bescheidparametern sind die in Anhang C der AAEV, BGBl. Nr. 186/1996, in der jeweils geltenden Fassung festgelegten Methoden für die Entnahme, Konservierung, Behandlung und Analyse von (Ab)Wasserproben und gegebenenfalls Mindestbestimmungsgrenzen anzuwenden.
-(5) Bei Einzelmessungen von prioritären Stoffen sind die in Anlage F festgelegten Probenahme-, Aufbereitungs- und Analysemethoden unter Beachtung der Mindestbestimmungsgrenze anzuwenden.
-(6) Die (Ab)Wassermengen sind gemäß den in Anhang C der AAEV, BGBl. Nr. 186/1996, genannten Methoden zu ermitteln. Der (Ab)Wasservolumenstrom ist bei einer kontinuierlich betriebenen Einleitung mit einer zulässig einleitbaren maximalen Tages(ab)wassermenge von größer als 50 Kubikmeter pro Tag durch eine den Abwasservolumenstrom in der Zeit kontinuierlich elektronisch oder physisch aufzeichnende Mengenmessung zu erfassen, sofern nicht bereits von der Behörde im Bewilligungsbescheid für die Punktquelle die Art der (Ab)Wassermengenerfassung vorgeschrieben wurde. Bei einer kontinuierlich betriebenen Einleitung mit einer zulässig einleitbaren maximalen Tages(ab)wassermenge von nicht größer als 50 Kubikmeter pro Tag genügt die Registrierung des den (Ab)Wasseranfall verursachenden Wasserverbrauchs (Wasserzähler) oder die Messung mit einer Messwehr, einem Venturikanal oder einer vergleichbaren Einrichtung.
+(4) Bei Einzelmessungen von Bescheidparametern sind die gemäß § 4 und Anlage A Abschnitt I und II der MVW festgelegten Methoden für die Entnahme, Konservierung, Behandlung und Analyse von (Ab)Wasserproben und gegebenenfalls Mindestbestimmungsgrenzen anzuwenden.
+(5) Bei Einzelmessungen von prioritären Stoffen sind die gemäß § 4 und Anlage A Abschnitt I und VI der MVW festgelegten Probenahme-, Aufbereitungs- und Analysemethoden unter Beachtung der Mindestbestimmungsgrenze anzuwenden.
+(6) Die (Ab)Wassermengen sind gemäß den in Anlage A Abschnitt I der MVW genannten Methoden zu ermitteln. Der (Ab)Wasservolumenstrom ist bei einer kontinuierlich betriebenen Einleitung mit einer zulässig einleitbaren maximalen Tages(ab)wassermenge von größer als 50 Kubikmeter pro Tag durch eine den Abwasservolumenstrom in der Zeit kontinuierlich elektronisch oder physisch aufzeichnende Mengenmessung zu erfassen, sofern nicht bereits von der Behörde im Bewilligungsbescheid für die Punktquelle die Art der (Ab)Wassermengenerfassung vorgeschrieben wurde. Bei einer kontinuierlich betriebenen Einleitung mit einer zulässig einleitbaren maximalen Tages(ab)wassermenge von nicht größer als 50 Kubikmeter pro Tag genügt die Registrierung des den (Ab)Wasseranfall verursachenden Wasserverbrauchs (Wasserzähler) oder die Messung mit einer Messwehr, einem Venturikanal oder einer vergleichbaren Einrichtung.
 (7) Bei einer diskontinuierlich betriebenen Einleitung (zB Chargenbetrieb) sind die Anzahl der Einleitvorgänge und das jeweils bei den Einzelvorgängen abgeleitete (Ab)Wasservolumen zu erfassen.
 
 ## § 7
@@ -104,11 +104,12 @@ zu messen.
 § 7. Für registerpflichtige Personen, die in den Jahren 2015 oder 2016 Jahresfrachten prioritärer Stoffe nach der EmRegV-OW durch Einzelmessungen ermittelt und ins EMREG-OW gemeldet haben, sind bis zum Berichtsjahr 2022 die Frachten jener Stoffe zu berechnen und zu melden, die zuletzt als Stoffe der Kategorie B nach der EmRegV-OW zu messen waren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40200958","since":"2018-04-07","amended_by":"BGBl. II Nr. 63/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40215099","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 8. (1) Diese Verordnung tritt mit 1. Jänner 2018 in Kraft. Gleichzeitig tritt die EmRegV-OW, BGBl. II Nr. 29/2009, außer Kraft.
 (2) Anlage C in der Fassung der Verordnung BGBl. II Nr. 63/2018 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(3) § 5 Abs. 5, § 6 Abs. 4 bis 6, Anlage B in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage F außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40196196","since":"2018-01-01"} -->
@@ -148,11 +149,11 @@ Wasserwirtschaftliche Bewegungsdaten:
   - c) bei prioritären Stoffen zusätzlich die Ergebnisse der Einzelmessungen sowie im Falle der Angabe des Messergebnisses „kleiner als die Mindestbestimmungsgrenze“ die angewendete Bestimmungsgrenze und die verwendete Messmethode, im Falle der Kennzeichnung als „abwesend“ eine Begründung in Form eines hochgeladenen Dokuments mit technisch-naturwissenschaftlicher Begründung, warum mit Sicherheit davon ausgegangen wird, dass der betreffende Stoff nicht im (Ab)Wasser vorhanden sein kann.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40196197","since":"2018-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40215098","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage B**
 **Verzeichnis der (Ab)Wasserinhaltsstoffe (Parameter)**
-**Gesamtverzeichnis der (Ab)Wasserinhaltsstoffe (Parameter) gemäß § 2 Abs. 4 und § 4 Abs. 1**
+**Gesamtverzeichnis der (Ab)Wasserinhaltsstoffe (Parameter) gemäß und § 4 Abs. 1**
 | Bezeichnung des (Ab)Wasserinhaltsstoffes (Parameters) | Bezugsgröße | Kennzeichnung als prioritärer Stoff (PS) gemäß Anhang E Abschnitt II WRG 1959 |
 | Abfiltrierbare Stoffe |
 | Acenaphthen |
@@ -569,150 +570,3 @@ Aus allen vorhandenen Wertepaaren eines Jahres für die Tages(ab)wassermenge Qd 
 | Leitha, Raab, Rabnitz | Teileinzugsgebiete im südlichen Burgenland | Neumarkt | FW10000087 | Raab |
 | Mur | Teileinzugsgebiete im südöst- lichen Teil der Steiermark | Bad Radkersburg | FW61400147 | Mur |
 | Drau | Teileinzugsgebiet östlich von Lavamünd | Unterwasser KW Lavamünd | FW21500097 | Drau |
-
-## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40196201","since":"2018-01-01"} -->
-
-**Anlage F**
-**Analysenmethoden**
-Die Analyse der Parameter zur Messung von Emissionen prioritärer Stoffe aus Punktquellen ist entsprechend den Analysenmethoden der Spalte 2 der nachstehenden Tabelle oder gleichwertigen Analysenmethoden vorzunehmen. Eine Analysenmethode gilt als gleichwertig, wenn sie den Anforderungen der Normung DIN 38402-71 (DEV A 71), „Gleichwertigkeit von zwei Analysenverfahren auf Grund des Vergleichs von Analysenergebnissen und deren statistischer Auswertung; Vorgehensweise für quantitative Merkmale mit kontinuierlichem Wertespektrum”, November 2002, entspricht.
-Die Spalten 3 bis 5 der Tabelle enthalten folgende Angaben:
-Spalte 3 – Probe: Die Art der Probenahme von Abwasser wird für jeden Parameter in Spalte 3 der Tabelle festgelegt:
-- M: Die Konzentration und Fracht des Abwasserparameters ist an Hand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen. Als Tagesmischprobe gilt eine über die tatsächliche Abwasserablaufzeit innerhalb eines Zeitraumes von 24 Stunden mengenproportional gezogene Mischprobe. Bei der diskontinuierlichen Entleerung eines Stapelbehälters gilt die Stichprobe als mengenproportionale Probenahme für das entleerte Abwasservolumen.
-- S: Die Konzentration und Fracht des Abwasserparameters ist an Hand von Stichproben zu bestimmen. Als Stichprobe gilt eine Einzelentnahme aus einem Abwasser zu einem vorgegebenen Probenahmezeitpunkt an einem definierten Probenahmeort. Die tägliche Häufigkeit und die Intervalle der Stichprobenahme sind in Abhängigkeit vom Abflussverhalten des Abwasserparameters festzulegen. Konzentration und Fracht sind durchflussmengenproportional (in Ausnahmefällen zeitproportional) zu ermitteln.
-Spalte 4 – Messung: Die Art der Messung wird für jeden Parameter in Spalte 4 der Tabelle festgelegt:
-- D: Der Inhaltsstoff ist direkt aus der unfiltrierten Probe mit zu bestimmen. Schreibt eine bestimmte Methode aus gerätetechnischen Gründen die Filtration der Probe zur Entfernung störender Partikel vor, ist diesen Vorgaben zu entsprechen. In diesen Fällen darf die Filtration den Gehalt des Parameters nicht verändern.
-- G: Der Inhaltsstoff ist aus der unfiltrierten Probe nach Aufschluss (Gesamtgehalt) zu bestimmen.
-Spalte 5 – MBG: Die Mindestbestimmungsgrenze MBG ist jene Bestimmungsgrenze, die zur Erfüllung der Anforderungen an eine Messung im gegebenen Kontext jedenfalls mindestens erreicht werden muss.
-| 1 | 2 | 3 | 4 | 5 |
-| Parameter | Methodea) | Probe | Messung | MBG |
-| Aclonifen | - | M | D | 0,05 µg/l b) |
-| Alachlor | ÖNORM EN ISO 6468 c) | 1997-07-01 | M | D | 0,2 μg/l |
-| ÖNORM EN ISO 10695 c) | 2000-11-01 | M | D | 0,2 µg/l |
-| Atrazin | ÖNORM EN ISO 10695 c) | 2000-11-01 | M | D | 1 μg/l |
-| ÖNORM EN ISO 27108 | 2013-11-15 | M | D | 1 μg/l |
-| Benzol | ISO 11423-1 c) | 1997-06-15 | S | D | 1 µg/l |
-| Bifenox | - | M | D | 0,05 µg/l d) |
-| Blei e) | ÖNORM EN ISO 17294-2 | 2017-01-15 | M | G | 1 µg/l |
-| Bromierte Diphenylether | EPA 1614A | 2010-05-01 | M | D |
-| 2,4,4´-Tribromdiphenylether (PBDE-28) | 0,1 μg/l |
-| 2,2´,4,4´- Tetrabromdiphenylether (PBDE-47) | 0,1 μg/l |
-| 2,2´,4,4´,5- Pentabromdiphenylether (PBDE-99) | 0,1 μg/l |
-| 2,2´,4,4´,6- Pentabromdiphenylether (PBDE-100) | 0,1 μg/l |
-| 2,2´,4,4´,5,5´- Hexabromdiphenylether (PBDE-153) | 0,1 μg/l |
-| 2,2´,4,4´,5,6´- Hexabromdiphenylether (PBDE-154) | 0,1 μg/l |
-| Cadmium e) | ÖNORM EN ISO 17294-2 | 2017-01-15 | M | G | 1 µg/l |
-| C10-C13-Chloralkane f) | ÖNORM EN ISO 12010 | 2014-05-15 | M | D | 1 μg/l |
-| Chlorfenvinphos | ÖNORM EN 12918 | 1999-11-01 | M | D |
-| cis-Chlorfenvinphos | 0,5 μg/l |
-| trans-Chlorfenvinphos | 0,5 µg/l |
-| Chlorpyrifos | ÖNORM EN 12918 | 1999-11-01 | M | D | 0,25 μg/l |
-| Cybutryn | - | M | D | 0,02 µg/l b) |
-| Cypermethrin | - | M | D |
-| α-Cypermethrin | 0,05 µg/l d) |
-| β-Cypermethrin | 0,05 µg/l d) |
-| θ-Cypermethrin | 0,05 µg/l d) |
-| ζ-Cypermethrin | 0,05 µg/l d) |
-| Di(2-ethylhexyl)phthalat (DEHP) | ÖNORM EN ISO 18856 | 2005-11-01 | M | D | 0,5 µg/l |
-| 1,2-Dichlorethan (DCE) | ÖNORM EN ISO 10301 g) | 1998-02-01 | S | D | 2 μg/l |
-| Dichlormethan (DCM) | ÖNORM EN ISO 10301 g) | 1998-02-01 | S | D | 5 μg/l |
-| Dichlorvos | - | M | D | 0,05 µg/l b) |
-| Dicofol | - | M | D | 0,5 µg/l d) |
-| Dioxine und dioxinähnliche Verbindungen | ISO 18073 | 2004-04-15 | M | D |
-| EPA 1668B | 2008-11-01 | M | D |
-| Polychlorierte Dibenzo-p-dioxine |
-| 2,3,7,8-T4CDD | 4 pg/l |
-| 1,2,3,7,8-P5CDD | 4 pg/l |
-| 1,2,3,4,7,8- H6CDD | 10 pg/l |
-| 1,2,3,6,7,8-H6CDD | 10 pg/l |
-| 1,2,3,7,8,9-H6CDD | 10 pg/l |
-| 1,2,3,4,6,7,8-H7CDD | 20 pg/l |
-| 1,2,3,4,6,7,8,9-O8CDD | 20 pg/l |
-| Polychlorierte Dibenzofurane |
-| 2,3,7,8-T4CDF | 4 pg/l |
-| 1,2,3,7,8-P5CDF | 4 pg/l |
-| 2,3,4,7,8-P5CDF | 4 pg/l |
-| 1,2,3,4,7,8-H6CDF | 10 pg/l |
-| 1,2,3,6,7,8-H6CDF | 10 pg/l |
-| 1,2,3,7,8,9-H6CDF | 10 pg/l |
-| 2,3,4,6,7,8-H6CDF | 10 pg/l |
-| 1,2,3,4,6,7,8-H7CDF | 20 pg/l |
-| 1,2,3,4,7,8,9-H7CDF | 20 pg/l |
-| 1,2,3,4,6,7,8,9-O8CDF | 20 pg/l |
-| Polychlorierte Biphenyle |
-| 3,3‘,4,4’-T4CB (PCB 77) | 200 pg/l |
-| 3,3‘,4‘,5-T4CB (PCB 81) | 200 pg/l |
-| 2,3,3‘,4,4’-P5CB (PCB 105) | 300 pg/l |
-| 2,3,4,4‘,5-P5CB (PCB 114) | 300 pg/l |
-| 2,3‘,4,4‘,5-P5CB (PCB 118) | 500 pg/l |
-| 2,3‘,4,4’,5’-P5CB (PCB 123) | 300 pg/l |
-| 3,3‘,4,4‘,5-P5CB (PCB 126) | 100 pg/l |
-| 2,3,3‘,4,4‘,5-H6CB (PCB 156) | 300 pg/l |
-| 2,3,3‘,4,4’,5’-H6CB (PCB 157) | 300 pg/l |
-| 2,3‘,4,4‘,5,5’-H6CB (PCB 167 | 300 pg/l |
-| 3,3‘,4,4‘,5,5’-H6CB (PCB 169) | 200 pg/l |
-| 2,3,3‘,4,4‘,5,5’-H7CB (PCB 189) | 300 pg/l |
-| Diuron h) | ÖNORM EN ISO 11369 | 1998-05-01 | M | D | 0,3 μg/l |
-| Endosulfan | ÖNORM EN ISO 6468 c) | 1997-07-01 | M | D |
-| α-Endosulfan | 0,2 μg/l |
-| β-Endosulfan | 0,2 μg/l |
-| Heptachlor und Heptachlorepoxid | ÖNORM EN ISO 6468 c) | 1997-07-01 | M | D |
-| (+/-)-Heptachlor | 0,01 μg/l |
-| (+/-)-Heptachlorepoxid | 0,05 μg/l |
-| Hexabromcyclododecan (HBCD) (1,2,5,6,9,10- HBCD) | - | M | D |
-| (+/-)-α- HBCD | 0,05 μg/l i) |
-| (+/-)-β- HBCD | 0,05 μg/l i) |
-| (+/-)-γ- HBCD | 0,05 μg/l i) |
-| Hexachlorbenzol (HCB) | ÖNORM EN ISO 6468 c) | 1997-07-01 | M | D | 0,01 μg/l |
-| Hexachlorbutadien (HCBD) | ÖNORM EN ISO 10301 g) | 1998-02-01 | M | D | 0,02 μg/l |
-| Hexachlorcyclohexan (HCH) | ÖNORM EN ISO 6468 c) | 1997-07-01 | M | D |
-| α-HCH | 0,02 µg/l |
-| β-HCH | 0,02 µg/l |
-| γ-HCH (Lindan) | 0,02 µg/l |
-| δ-HCH | 0,02 µg/l |
-| Isoproturon | ÖNORM EN ISO 11369 | 1998-05-01 | M | D | 0,3 μg/l |
-| Nickel e) | ÖNORM EN ISO 17294-2 | 2017-01-15 | M | G | 5 µg/l |
-| 4-Nonylphenol technisch (Summe der quantifizierbaren Isomeren des 2- und 4-Nonylphenol) | ÖNORM EN ISO 18857-1 | 2006-11-01 | M | D | 0,1 μg/l |
-| Octylphenol (4-(1,1,3,3-Tetramethylbutyl)-phenol) | ÖNORM EN ISO 18857-1 | 2006-11-01 | M | D | 0,1 μg/l |
-| Polycyclische aromatische Kohlenwasserstoffe (PAK) | DIN 38407-39 (DEV F 39) | 2011-09-01 | M | D |
-| Anthracen | 0,03 µg/l |
-| Acenaphthen | 0,03 µg/l |
-| Acenaphthylen | 0,03 µg/l |
-| Benzo[a]anthracen | 0,05 µg/l |
-| Benzo[a]pyren | 0,03 µg/l |
-| Benzo[b]fluoranthen | 0,04 µg/l |
-| Benzo[ghi]perylen | 0,005 µg/l |
-| Benzo[k]fluoranthen | 0,04 µg/l |
-| Chrysen | 0,05 µg/l |
-| Dibenzo[a,h]anthracen | 0,03 µg/l |
-| Fluoranthen | 0,03 μg/l |
-| Fluoren | 0,04 µg/l |
-| Indeno[1,2,3-cd]pyren | 0,005 µg/l |
-| Naphthalin | 0,2 μg/l |
-| Phenanthren | 0,03 µg/l |
-| Pyren | 0,03 µg/l |
-| Pentachlorbenzol | ÖNORM EN ISO 6468 c) | 1997-07-01 | M | D | 0,02 μg/l |
-| Pentachlorphenol (PCP) | ÖNORM EN 12673 | 1999-04-01 | M | D | 0,2 μg/l |
-| Perfluoroctansulfonsäure | DIN 38407-42 (DEV F 42) | 2011-03-01 | M | D | 0,001 µg/l |
-| Quecksilber | ÖNORM EN ISO 12846 | 2012-07-01 | M | G | 0,05 µg/l |
-| ÖNORM EN ISO 17852 | 2008-03-01 | M | G | 0,05 µg/l |
-| Quinoxyfen | DIN 38407-36 (DEV F 36) | 2014-09-01 | M | D | 0,05 µg/l |
-| Simazin | ÖNORM EN ISO 10695 | 2000-11-01 | M | D | 1 μg/l |
-| ÖNORM EN ISO 27108 | 2013-11-15 | M | D | 1 μg/l |
-| Terbutryn | ÖNORM EN ISO 27108 | 2013-11-15 | M | D | 1 μg/l |
-| Tributylzinnverbindungen | ÖNORM EN ISO 17353 | 2005-10-01 | M | D | 0,01 μg/l |
-| Trichlorbenzole (TCB) | ÖNORM EN ISO 6468 c) | 1997-07-01 | M | D |
-| 1,2,3-Trichlorbenzol | 0,1 μg/l |
-| 1,2,4-Trichlorbenzol | 0,1 μg/l |
-| 1,3,5-Trichlorbenzol | 0,1 μg/l |
-| Trichlormethan (Chloroform) | ÖNORM EN ISO 10301 g) | 1998-02-01 | S | D | 0,3 μg/l |
-| Trifluralin | ÖNORM EN ISO 10695 c) | 2000-11-01 | M | D | 0,1 μg/l |
-- a) Sofern für einen Parameter keine genormte Methode angegeben ist, ist eine international anerkannte Methode zu anzuwenden. Die Methode ist zu dokumentieren.
-- b) Die angegebene Mindestbestimmungsgrenze kann zB mit Flüssigkeitschromatographie-Tandemmassenspektrometrie-Kopplung (LC-MS/MS) mit Direktinjektion erreicht werden.
-- c) Bestimmung mit massenspektrometrischem Detektor
-- d) Die angegebene Mindestbestimmungsgrenze kann zB mit Gaschromatographie-Tandem-massenspektrometrie-Kopplung (GC-MS/MS) nach Anreicherung durch Flüssig-Flüssig-Extraktion erreicht werden
-- e) Der Aufschluss ist gemäß ÖNORM EN ISO 15587-1:2002 07 01 durchzuführen (Königswasseraufschluss). Eine andere Aufschlussmethode ist zulässig, wenn gezeigt wird, dass für das untersuchte Abwasser kein Minderbefund im Vergleich zum Königswasseraufschluss auftritt.
-- f) Für die Stoffgruppe können keine Indikatorsubstanzen angegeben werden. Die erfassten Einzelstoffe werden durch die Analysenmethode definiert.
-- g) Dampfraumanalyse mit massenspektrometrischem Detektor
-- h) In Abweichung von der Norm ist zur Vermeidung falsch positiver Befunde von Diuron anstelle des Reversed-Phase-C18-Festphasenmaterials ein schwach polares Material (zB polar modifiziertes Polystyrol-Divinylbenzol-Copolymer) zu verwenden.
-- i) Die angegebene Mindestbestimmungsgrenze kann zB mit Gaschromatographie-Hochauflösungsmassenspektrometrie-Kopplung (GC-HRMS) nach Anreicherung durch Flüssig-Flüssig-Extraktion erreicht werden
