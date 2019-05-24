@@ -219,7 +219,7 @@ und im natürlichen Fischlebensraum die in Anlage G festgelegten Werte für die 
 (6) Die Uferdynamik ist nur stellenweise eingeschränkt, die Ufer sind nur über kurze Strecken, wie zB durch lokale Sicherungen, verbaut und die Sohldynamik ist nur stellenweise durch Maßnahmen zur Sohlstabilisierung, wie zB durch Sohlschwellen, auf kurzen Strecken eingeschränkt, wobei zwischen den Bauwerken offenes Substrat und Dynamik möglich sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40211002","since":"2018-12-28","amended_by":"BGBl. II Nr. 369/2018"} -->
+<!-- {"label":"§ 14","id":"NOR40215111","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **3. Abschnitt**
 **Qualitätsziele für die allgemeinen Bedingungen der physikalisch-chemischen Qualitätskomponenten**
@@ -235,7 +235,7 @@ und im natürlichen Fischlebensraum die in Anlage G festgelegten Werte für die 
 - 7. Chlorid in Anlage H 8
 festgelegt.
 (3) Die für den guten Zustand eines Oberflächenwasserkörpers festgelegten Werte für die allgemeinen Bedingungen der physikalisch-chemischen Qualitätskomponenten gelten auch bei Überschreitung als eingehalten, wenn die Überschreitung nicht über jenen Bereich hinausgeht, innerhalb dessen die vom jeweiligen Parameter abhängige Einhaltung der für den guten Zustand festgelegten Werte für die biologischen Qualitätskomponenten unter Berücksichtigung der Dynamik des typspezifischen aquatischen Ökosystems langfristig gewährleistet ist.
-(4) Die methodischen Vorgaben der Gewässerzustandsüberwachungsverordnung (GZÜV), BGBl. II Nr. 479/2006, sind einzuhalten.
+(4) Die methodischen Vorgaben der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, sind einzuhalten.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40211003","since":"2018-12-28","amended_by":"BGBl. II Nr. 369/2018"} -->
@@ -297,7 +297,7 @@ festgelegt.
 (2) Die hydromorphologischen Bedingungen können stärkere als die in Abs. 1 Z 1 bis 4 umschriebenen Veränderungen aufweisen, wenn die für die biologischen Qualitätskomponenten festgelegten Werte eingehalten sind.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40211006","since":"2018-12-28","amended_by":"BGBl. II Nr. 369/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40215112","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **3. Abschnitt**
 **Qualitätsziele für die allgemeinen Bedingungen der physikalisch-chemischen Qualitätskomponenten**
@@ -312,10 +312,10 @@ festgelegt.
 - 6. Sauerstoffsättigung im Hypolimnion in Anlage L 7
 für jeden Seentyp festgelegt.
 (3) Die für den guten Zustand eines Oberflächenwasserkörpers festgelegten Werte für die allgemeinen Bedingungen der physikalisch-chemischen Qualitätskomponenten gelten auch bei Überschreitung als eingehalten, wenn die Überschreitung nicht über jenen Bereich hinausgeht, innerhalb dessen die vom jeweiligen Parameter abhängige Einhaltung der für den guten Zustand festgelegten Werte für die biologischen Qualitätskomponenten unter Berücksichtigung der Dynamik des typspezifischen aquatischen Ökosystems langfristig gewährleistet ist.
-(4) Die methodischen Vorgaben der GZÜV sind einzuhalten.
+(4) Die methodischen Vorgaben der MVW sind einzuhalten.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40211007","since":"2018-12-28","amended_by":"BGBl. II Nr. 369/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40215113","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **4. Hauptstück**
 **Schlussbestimmungen**
@@ -323,6 +323,7 @@ für jeden Seentyp festgelegt.
 § 21. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) § 4 Abs. 4 Z 1 und 2, Abs. 6 Z 2, § 14 Abs. 1 und 2, § 21 Abs. 1, § 22 samt Überschrift, Anlage A 1, A 2.1, A 2.2, A 2.3, A 2.4, Anlage H und Anlage L in der Fassung der Verordnung, BGBl. II Nr. 461/2010 treten mit 1. Jänner 2011 in Kraft.
 (3) § 3 Z 25 bis 31, § 6 Abs. 1 und 2, § 12 Abs. 2 bis 4, § 13 Abs. 1 erster Satz, Abs. 2 Z 1, Abs. 3 und 4, § 14 Abs. 2 und 3, § 15 Abs. 1 erster und zweiter Satz, Abs. 2 erster und zweiter Satz, Abs. 3 erster Satz, § 17, § 19 Abs. 1 erster Satz, § 20 Abs. 1, 2 und 3 sowie die Anlagen A bis L in der Fassung der Verordnung BGBl. II Nr. 369/2018, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(4) § 14 Abs. 4 und § 20 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40125602","since":"2011-01-01","amended_by":"BGBl. II Nr. 461/2010"} -->

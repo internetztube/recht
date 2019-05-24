@@ -129,15 +129,15 @@ das sind jene, an denen das Einzugsgebiet jedenfalls größer als 1 000 km² ist
 (9) An fünf für den jeweiligen zu beobachtenden Stoff repräsentativen Messstellen der überblicksweisen Überwachungen sind die im Durchführungsbeschluss der Kommission zur Erstellung einer Beobachtungsliste von Stoffen für eine unionsweite Überwachung im Bereich der Wasserpolitik gemäß der Richtlinie 2008/105/EG, ABl. Nr. L 348 vom 24. Dezember 2008 S 84 genannten Stoffe der Beobachtungsliste für die Dauer von mindestens einem bis zu vier Jahren mindestens einmal pro Jahr zu untersuchen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40125718","since":"2010-12-24","amended_by":"BGBl. II Nr. 465/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40215100","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Methodik**
-§ 9. (1) Die Probenahme zur Überwachung der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter ist entsprechend den Vorgaben des Abschnittes I der Anlage 3 vorzunehmen.
-(2) Die Analyse der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter ist entsprechend den Vorgaben des Abschnittes II der Anlage 3 vorzunehmen.
-(3) Die Analyse der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter hat, sofern diese Aufgabe nicht von bei den Gebietskörperschaften eingerichteten Dienststellen wahrgenommen wird, durch einen gewerberechtlich oder nach dem Ziviltechnikergesetz 1993, BGBl. Nr. 156/1994, in der Fassung BGBl. I Nr. 164/2005, Befugten zu erfolgen. Das Qualitätssicherungssystem hat jedenfalls die in Abschnitt III der Anlage 3 angeführten Elemente zu enthalten und ist von der jeweils beauftragten Stelle durchzuführen.
+§ 9. (1) Die Probenahme zur Überwachung der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter ist entsprechend den Vorgaben der Anlage B Abschnitt I der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, vorzunehmen.
+(2) Die Analyse der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter ist entsprechend den Vorgaben der Anlage B Abschnitt II der MVW vorzunehmen.
+(3) Die Analyse der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter hat, sofern diese Aufgabe nicht von bei den Gebietskörperschaften eingerichteten Dienststellen wahrgenommen wird, durch einen gewerberechtlich oder nach dem Ziviltechnikergesetz 1993, BGBl. Nr. 156/1994, in der Fassung BGBl. I Nr. 164/2005, Befugten zu erfolgen. Das Qualitätssicherungssystem hat jedenfalls die in § 5 Abs. 8 der MVW angeführten Elemente zu enthalten und ist von der jeweils beauftragten Stelle durchzuführen.
 (4) Ergibt sich auf Grund nicht vorhersehbarer äußerer Umstände oder auf Grund aufgetretener systematischer Messfehler, dass bei der Überwachung der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter bis zu zwei Messwerte einer Messreihe für die Bewertung des Oberflächengewässers nicht herangezogen werden können, kann die Bewertung auch auf Grund der übrigen Messwerte erfolgen, falls diese Messwerte die erwartbaren Belastungen des Oberflächengewässers erfassen. Ist dies nicht der Fall, sind die vorliegenden Messwerte zu verwerfen und ist die Überwachung zu wiederholen.
 (5) Die Probenahme, die Wahl des Beprobungszeitraumes, die Auswertung der biologischen Qualitätselemente sowie die Überwachung der hydromorphologischen Qualitätskomponenten haben entsprechend jener Methode zu erfolgen, welche für das jeweilige Qualitätselement in Anlage 4 festgelegt ist.
-(6) Die Probenahme, die Wahl des Beprobungszeitraumes und die chemische Analyse zur langfristigen Trendermittlung bezüglich der Konzentrationen von prioritären Stoffen in Sedimenten und/oder Fischen haben nach allgemein anerkannten, konventionellen Methoden zu erfolgen.
+(6) Die Probenahme, die Wahl des Beprobungszeitraumes und die chemische Analyse zur langfristigen Trendermittlung bezüglich der Konzentrationen von prioritären Stoffen in Sedimenten und/oder Fischen haben nach den Vorgaben des § 5 Abs. 6 und Abs. 7 MVW zu erfolgen.
 (7) Die Prüfung, ob ein Messergebnis eines biologischen Qualitätselementes gültig ist, erfolgt gemäß Anlage 5. Hierbei werden natürliche Variabilitätsfaktoren und anthropogene Einflussquellen berücksichtigt. Liegt ein ungültiges Messergebnis vor, ist die jeweilige Messung zu wiederholen.
 (8) Die Probenahme und Analyse der biologischen Qualitätselemente haben, sofern diese Aufgabe nicht von bei den Gebietskörperschaften eingerichteten Dienststellen wahrgenommen wird, durch einen gewerberechtlich oder nach dem Ziviltechnikergesetz 1993 Befugten, der laufend ein Qualitätssicherungssystem betreibt, zu erfolgen.
 
@@ -224,13 +224,13 @@ das sind jene, an denen das Einzugsgebiet jedenfalls größer als 1 000 km² ist
 (8) Nach Beendigung eines Beobachtungszyklus ist mit der Erstbeobachtung ein neuer Beobachtungszyklus zu beginnen. Bei Parametern aus dem Parameterblock Synthetische Schadstoffe kann die Erstbeobachtung bereits zwei Jahre vor Beginn des Beobachtungszyklus stattfinden. Die Ergebnisse gelten als Teil dieses kommenden Beobachtungszyklus. Die Erstbeobachtung kann unter den in § 59e Abs. 2 Z 3 WRG 1959 genannten Voraussetzungen für einen Beobachtungszyklus entfallen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40085581","since":"2006-12-22"} -->
+<!-- {"label":"§ 15","id":"NOR40215101","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Methodik**
 § 15. (1) Die Festlegung der Mindestanzahl der zu beprobenden Tiefenstufen folgt den Vorgaben der Anlage 10.
-(2) Die Probenahme zur Überwachung der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter ist entsprechend den Vorgaben des Abschnittes I der Anlage 3 vorzunehmen.
-(3) Die Analyse der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter ist entsprechend den Vorgaben des Abschnittes II der Anlage 3 vorzunehmen. Für spezielle Fragestellungen können die angegebenen Mindestbestimmungsgrenzen weiter herabgesetzt werden.
-(4) Die Analyse der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter hat, sofern diese Aufgabe nicht von bei den Gebietskörperschaften eingerichteten Dienststellen wahrgenommen wird, durch einen gewerberechtlich oder nach dem Ziviltechnikergesetz 1993 Befugten zu erfolgen. Das Qualitätssicherungssystem hat jedenfalls die in Abschnitt III der Anlage 3 angeführten Elemente zu enthalten und ist von der jeweils beauftragten Stelle durchzuführen.
+(2) Die Probenahme zur Überwachung der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter ist entsprechend den Vorgaben der Anlage B Abschnitt I der MVW vorzunehmen.
+(3) Die Analyse der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter ist entsprechend den Vorgaben der Anlage B Abschnitt II der MVW vorzunehmen. Für spezielle Fragestellungen können die angegebenen Mindestbestimmungsgrenzen weiter herabgesetzt werden.
+(4) Die Analyse der physikalischen und chemischen Grundparameter einschließlich der Schadstoffparameter hat, sofern diese Aufgabe nicht von bei den Gebietskörperschaften eingerichteten Dienststellen wahrgenommen wird, durch einen gewerberechtlich oder nach dem Ziviltechnikergesetz 1993 Befugten zu erfolgen. Das Qualitätssicherungssystem hat jedenfalls die in § 5 Abs. 8 der MVW angeführten Elemente zu enthalten und ist von der jeweils beauftragten Stelle durchzuführen.
 (5) Die Probenahme, die Wahl des Beprobungszeitraumes, die Auswertung der biologischen Qualitätselemente sowie die Überwachung der hydromorphologischen Qualitätskomponenten haben entsprechend jener Methode zu erfolgen, welche für das jeweilige Qualitätselement in Anlage 4 festgelegt ist.
 (6) Die Prüfung, ob ein Messergebnis eines biologischen Qualitätselements gültig ist, erfolgt gemäß Anlage 5. Hierbei werden natürliche Variabilitätsfaktoren und anthropogene Einflussquellen berücksichtigt. Liegt ein ungültiges Messergebnis vor, ist die jeweilige Messung zu wiederholen.
 (7) Die Probenahme und Analyse der biologischen Qualitätselemente haben, sofern diese Aufgabe nicht von bei den Gebietskörperschaften eingerichteten Dienststellen wahrgenommen wird, durch einen gewerberechtlich oder nach dem Ziviltechnikergesetz 1993 Befugten, der laufend ein Qualitätssicherungssystem betreibt, zu erfolgen.
@@ -278,7 +278,7 @@ das sind jene, an denen das Einzugsgebiet jedenfalls größer als 1 000 km² ist
 § 18. Die für die überblicksweise Überwachung in § 15 festgelegten Anforderungen an die Methodik sind sinngemäß anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40085585","since":"2006-12-22"} -->
+<!-- {"label":"§ 19","id":"NOR40215102","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **3. Hauptstück**
 **Einrichtung weiterer Messprogramme zur Unterstützung der überblicksweisen oder der operativen Überwachung**
@@ -288,7 +288,7 @@ das sind jene, an denen das Einzugsgebiet jedenfalls größer als 1 000 km² ist
 - 3. für die Erhebung der Isotope Tritium, Deuterium und Sauerstoff-18 im Niederschlag und in Oberflächengewässern (Fließgewässer und Seen). Nach Maßgabe der Anlage 12 können insgesamt bis zu 87 Messstellen eingerichtet werden.
 (2) Die nach Sondermessprogrammen zu beobachtenden zusätzlichen Parameter sind nach Möglichkeit mit den bestehenden Messstellen gemäß den §§ 7, 10, 13 und 16 durchzuführen. Erforderlichenfalls können für oberflächenwasserbezogene Sondermessprogramme Messstellen eingerichtet werden.
 (3) Die Lage der Messstellen, der Zeitraum sowie die Frequenz der Überwachung werden vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unter Berücksichtigung der für Parameter maßgeblichen besonderen Verhältnisse und der jeweiligen Fragestellung festgelegt. Dabei ist eine möglichst weitgehende Übereinstimmung mit den Vorgaben der §§ 7 bis 18 anzustreben. Hiefür können Vorschläge des Landeshauptmannes eingeholt werden.
-(4) Im Rahmen von Sondermessprogrammen können Parameter der Anlage 2 nach aufwendigeren Analysemethoden als jenen, die in Abschnitt II der Anlage 3 festgelegt sind, erhoben werden. Zur Schärfung von Messergebnissen können die in Anlage 3 genannten Überwachungszeiträume um bis zu zwei Jahre verlängert werden.
+(4) Im Rahmen von Sondermessprogrammen können Parameter der Anlage 2 nach aufwendigeren Analysemethoden als jenen, die in der Anlage B Abschnitt II der MVW festgelegt sind, erhoben werden. Zur Schärfung von Messergebnissen können die in Anlage 2 genannten Überwachungszeiträume um bis zu zwei Jahre verlängert werden.
 (5) Die Ergebnisse aus Überwachungen auf Grund von Sondermessprogrammen sind in den nächsten Nationalen Gewässerbewirtschaftungsplan mit einzubeziehen.
 
 ## § 20
@@ -336,21 +336,22 @@ das sind jene, an denen das Einzugsgebiet jedenfalls größer als 1 000 km² ist
 (6) Die Eignung jeder Überblicksmessstelle hinsichtlich ihrer Aussagekraft zur Bewertung des Gesamtzustandes des Grundwasserkörpers bzw. der Gruppe von Grundwasserkörpern ist anhand der Kriterien des ersten Absatzes zumindest alle sechs Jahre, erstmals bis spätestens 22. Dezember 2012, zu überprüfen und erforderlichenfalls anzupassen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40125721","since":"2010-12-24","amended_by":"BGBl. II Nr. 465/2010"} -->
+<!-- {"label":"§ 23","id":"NOR40215103","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Parameterumfang, Zeitraum und Frequenz der Überwachung**
 § 23. (1) Die überblicksweise Überwachung erstreckt sich über einen Zeitraum von sechs Jahren; sie umfasst an allen Messstellen die Erstbeobachtung für den Zeitraum von einem Jahr und – sofern nicht die Voraussetzungen für die Durchführung einer operativen Überwachung gemäß § 25 Abs. 1 erfüllt sind – die Wiederholungsbeobachtung für den verbleibenden Zeitraum des Beobachtungszyklus.
-(2) Die Erstbeobachtung hat an allen Messstellen eines Grundwasserkörpers oder einer Gruppe von Grundwasserkörpern die im dritten Abschnitt der Anlage 15 angeführten Parameterblöcke 1 und 2 zu umfassen. Im Rahmen der Erstbeobachtung haben an den Messstellen zumindest drei Messungen unter Berücksichtigung der charakteristischen hydrologisch-hydrogeologischen Eigenschaften des jeweiligen Grundwasserkörpers in möglichst regelmäßigen Abständen zu erfolgen. Die Messfrequenz kann aufgrund spezifischer örtlicher Verhältnisse oder sich abzeichnender Beeinträchtigungen der Beschaffenheit des Grundwassers auf vier Messungen jährlich in Abständen von etwa drei Monaten erhöht werden.
-(3) Die Wiederholungsbeobachtung hat an allen Messstellen eines Grundwasserkörpers oder einer Gruppe von Grundwasserkörpern grundsätzlich die im dritten Abschnitt der Anlage 15 angeführten Parameterblöcke 1 und 2 zu umfassen. Im Rahmen der Wiederholungsbeobachtung hat an allen Messstellen zumindest einmal jährlich in Abständen von etwa zwölf Monaten eine Messung zu erfolgen. In Hinblick auf spezifische örtliche Verhältnisse oder wenn auf Grund der bisher durchgeführten Messungen an dieser Messstelle zumindest eine Überschreitung eines in Spalte 1 der Anlage 1 QZV Chemie GW, BGBl. II Nr. 98/2010, festgelegten Schwellenwertes vorliegt, kann die Messfrequenz an einer Messstelle bis auf vier Messungen jährlich in Abständen von etwa drei Monaten erhöht werden. Sofern sich in der Folge keine weitere Überschreitung ergibt, kann die Frequenz wieder verringert werden. Die Wiederholungsbeobachtung eines Parameters aus den Parameterblöcken 2.3.2 bis 2.3.9 kann – abweichend vom ersten Satz – an einer Messstelle zur Gänze entfallen, wenn der für diesen Parameter in Spalte 1 der Anlage 1 zur QZV Chemie GW, BGBl. II Nr. 98/2010, festgelegte Schwellenwert im Rahmen der Erstbeobachtung von keinem einzelnen Messwert überschritten worden ist und das arithmetische Mittel aus den für diese Messstelle aus der Erstbeobachtung zur Verfügung stehenden Messungen 75 % dieses Schwellenwerts nicht überschritten hat.
+(2) Die Erstbeobachtung hat an allen Messstellen eines Grundwasserkörpers oder einer Gruppe von Grundwasserkörpern die in der Anlage 15 angeführten Parameterblöcke 1 und 2 zu umfassen. Im Rahmen der Erstbeobachtung haben an den Messstellen zumindest drei Messungen unter Berücksichtigung der charakteristischen hydrologisch-hydrogeologischen Eigenschaften des jeweiligen Grundwasserkörpers in möglichst regelmäßigen Abständen zu erfolgen. Die Messfrequenz kann aufgrund spezifischer örtlicher Verhältnisse oder sich abzeichnender Beeinträchtigungen der Beschaffenheit des Grundwassers auf vier Messungen jährlich in Abständen von etwa drei Monaten erhöht werden.
+(3) Die Wiederholungsbeobachtung hat an allen Messstellen eines Grundwasserkörpers oder einer Gruppe von Grundwasserkörpern grundsätzlich die in der Anlage 15 angeführten Parameterblöcke 1 und 2 zu umfassen. Im Rahmen der Wiederholungsbeobachtung hat an allen Messstellen zumindest einmal jährlich in Abständen von etwa zwölf Monaten eine Messung zu erfolgen. In Hinblick auf spezifische örtliche Verhältnisse oder wenn auf Grund der bisher durchgeführten Messungen an dieser Messstelle zumindest eine Überschreitung eines in Spalte 1 der Anlage 1 QZV Chemie GW, BGBl. II Nr. 98/2010, festgelegten Schwellenwertes vorliegt, kann die Messfrequenz an einer Messstelle bis auf vier Messungen jährlich in Abständen von etwa drei Monaten erhöht werden. Sofern sich in der Folge keine weitere Überschreitung ergibt, kann die Frequenz wieder verringert werden. Die Wiederholungsbeobachtung eines Parameters aus den Parameterblöcken 2.3.2 bis 2.3.9 kann – abweichend vom ersten Satz – an einer Messstelle zur Gänze entfallen, wenn der für diesen Parameter in Spalte 1 der Anlage 1 zur QZV Chemie GW, BGBl. II Nr. 98/2010, festgelegte Schwellenwert im Rahmen der Erstbeobachtung von keinem einzelnen Messwert überschritten worden ist und das arithmetische Mittel aus den für diese Messstelle aus der Erstbeobachtung zur Verfügung stehenden Messungen 75 % dieses Schwellenwerts nicht überschritten hat.
 (4) Nach Beendigung eines Beobachtungszyklus (§ 21) ist ein neuer Beobachtungszyklus mit der Erstbeobachtung gemäß Abs. 1 zu beginnen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40085590","since":"2006-12-22"} -->
+<!-- {"label":"§ 24","id":"NOR40215104","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Methodik**
-§ 24. (1) Die Probenahme zur Überwachung der im dritten Abschnitt der Anlage 15 angeführten Parameter der Parameterblöcke 1 und 2 ist entsprechend den Vorgaben des ersten Abschnitts dieser Anlage vorzunehmen.
-(2) Die Analyse der im dritten Abschnitt der Anlage 15 angeführten Parameter der Parameterblöcke 1 und 2 ist entsprechend den Vorgaben des zweiten Abschnitts dieser Anlage vorzunehmen.
-(3) Die Probenahme und chemische Analytik haben, sofern diese Aufgabe nicht von bei den Gebietskörperschaften eingerichteten Dienststellen wahrgenommen wird, durch einen gewerberechtlich oder nach dem Ziviltechnikergesetz 1993 Befugten zu erfolgen. Das Qualitätssicherungssystem hat jedenfalls die im vierten Abschnitt der Anlage 15 angeführten Elemente zu enthalten und ist von der jeweils beauftragten Stelle durchzuführen.
+§ 24. (1) Die Probenahme zur Überwachung der in der Anlage 15 angeführten Parameter der Parameterblöcke 1 und 2 ist entsprechend den Vorgaben der Anlage C Abschnitt I der MVW vorzunehmen. Ist zur Entnahme einer repräsentativen Probe eine Bepumpung der Messstelle notwendig, so sind die für den Bepumpungsvorgang relevanten Parameter (Förderstrom, Fördermenge, Absenkung) sowie für die Beurteilung der Repräsentativität der Probe maßgeblichen Begleitparameter (Temperatur, Leitfähigkeit, pH, Sauerstoff) zu messen und EDV-mäßig zu erfassen. Ausdrucke dieser Aufzeichnungen sind wesentlicher Teil des Entnahmeprotokolls.
+(2) Die Analyse der in der Anlage 15 angeführten Parameter der Parameterblöcke 1 und 2 ist entsprechend den Vorgaben der Anlage C Abschnitt II der MVW vorzunehmen.
+(3) Die Probenahme und chemische Analytik haben, sofern diese Aufgabe nicht von bei den Gebietskörperschaften eingerichteten Dienststellen wahrgenommen wird, durch einen gewerberechtlich oder nach dem Ziviltechnikergesetz 1993 Befugten zu erfolgen. Das Qualitätssicherungssystem hat jedenfalls die in § 6 Abs. 6 der MVW angeführten Elemente zu enthalten und ist von der jeweils beauftragten Stelle durchzuführen.
+(4) Kann eine Messreihe aufgrund eines – wegen nicht vorhersehbarer äußerer Umstände – fehlenden Messwertes oder aufgrund eines fehlerhaften Messwertes nicht für die qualitative Beurteilung des Grundwasserkörpers herangezogen werden, ist grundsätzlich eine Nachbeprobung bzw. -messung erforderlich. Die Beurteilung erfolgt dann unter Hinzunahme des nachgelieferten Datensatzes. Stehen zusätzliche, außerhalb des gegenständlichen Monitoringprogrammes erhobene Daten zur Verfügung, können diese in eine Beurteilung miteinbezogen werden, sofern sie entsprechend den unter § 24 Abs. 1 bis 3 genannten oder mit diesen vergleichbaren Vorgaben gewonnen wurden und sie zur Beurteilung des Grundwassers zweckdienlich erscheinen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40085591","since":"2006-12-22"} -->
@@ -374,10 +375,10 @@ für den verbleibenden Zeitraum des Beobachtungszyklus statt der überblicksweis
 (5) Die Liste der Messstellen der operativen Überwachung wird vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in der jeweils aktuellen Fassung im WISA veröffentlicht.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40125722","since":"2010-12-24","amended_by":"BGBl. II Nr. 465/2010"} -->
+<!-- {"label":"§ 26","id":"NOR40215105","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Parameterumfang, Zeitraum und Frequenz der Überwachung**
-§ 26. (1) Die operative Überwachung hat an allen Messstellen gemäß § 25 die im dritten Abschnitt der Anlage 15 angeführten Parameter der Parameterblöcke 1 und 2 zu umfassen.
+§ 26. (1) Die operative Überwachung hat an allen Messstellen gemäß § 25 die inder Anlage 15 angeführten Parameter der Parameterblöcke 1 und 2 zu umfassen.
 (2) Die Messung der Parameter des Parameterblocks 1 und jener Parameter des Parameterblocks 2, aufgrund derer eine operative Überwachung gemäß § 25 Abs. 1 Z 1 und 2 durchzuführen ist, hat zumindest zweimal jährlich in möglichst regelmäßigen Abständen unter Berücksichtigung der charakteristischen hydrologisch-hydrogeologischen Eigenschaften des jeweiligen Grundwasserkörpers an allen Messstellen des Grundwasserkörpers zu erfolgen. In Hinblick auf spezifische Nutzungsstrukturen oder besondere Charakteristika (z. B. Grundwasseralter) des Grundwasserkörpers / Gruppen von Grundwasserkörpern kann die Messfrequenz auf vier Messungen jährlich in Abständen von etwa drei Monaten erhöht werden. Für die Messung der übrigen Parameter des Parameterblocks 2 gelten die Bestimmungen zur Wiederholungsbeobachtung betreffend Parameterumfang und Frequenz gemäß § 23 Abs. 3 sinngemäß.
 (3) Die operative Überwachung im Hinblick auf bilaterale Verpflichtungen hat jene Überwachungszeiträume, Überwachungsfrequenzen und Parameter zu umfassen, die im Rahmen der Grenzgewässerkommissionen festgelegt wurden.
 (4) Nach Beendigung eines Beobachtungszyklus (§ 21) ist ein neuer Beobachtungszyklus mit der überblicksweisen Überwachung gemäß Abschnitt 1 zu beginnen.
@@ -389,18 +390,18 @@ für den verbleibenden Zeitraum des Beobachtungszyklus statt der überblicksweis
 § 27. Die für die überblicksweise Überwachung in § 24 festgelegten Anforderungen an die Methodik sind sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40085594","since":"2006-12-22"} -->
+<!-- {"label":"§ 28","id":"NOR40215106","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **3. Abschnitt**
 **Einrichtung weiterer Messprogramme (Sondermessprogramme) zur Unterstützung der überblicksweisen bzw. operativen Überwachung des chemischen Zustands von Grundwasser**
 **Kriterien für die Einrichtung**
-§ 28. (1) Im Rahmen von Sondermessprogrammen (§ 2 Abs. 2) können weitere vom dritten Abschnitt der Anlage 15 nicht erfasste Parameter in die überblicksweise oder operative Überwachung aufgenommen werden,
+§ 28. (1) Im Rahmen von Sondermessprogrammen (§ 2 Abs. 2) können weitere von der Anlage 15 nicht erfasste Parameter in die überblicksweise oder operative Überwachung aufgenommen werden,
 - 1. wenn das Risiko besteht, dass der Grundwasserkörper oder die Gruppe von Grundwasserkörpern die gemäß §§ 30c und 30d WRG 1959 festgelegten Umweltziele nicht erreichen wird, oder
 - 2. für die Klärung genereller Fragestellungen (zB betreffend Vorkommen, Umweltverhalten und Wirkungszusammenhang von Stoffen und Stoffverbindungen im Grundwasser) oder
 - 3. zur Klärung von speziellen Fragestellungen für grenzüberschreitende Grundwasserkörper, sofern nicht ohnedies nach § 25 vorzugehen ist.
 (2) Die nach Sondermessprogrammen zu beobachtenden zusätzlichen Parameter sind tunlichst an den bestehenden Messstellen gemäß den §§ 22 und 25 zu erfassen. Erforderlichenfalls können für grundwasserbezogene Sondermessprogramme gemäß Abs. 1 Z 1 bis 3 in Summe bis zu 100 zusätzliche Messstellen eingerichtet werden.
 (3) Die Lage der Messstellen, der Zeitraum sowie die Frequenz der Überwachung werden vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unter Berücksichtigung der für die Parameter maßgeblichen besonderen Verhältnisse festgelegt. Dabei ist eine möglichst weitgehende Übereinstimmung mit den Vorgaben der §§ 22 bis 27 anzustreben. Hiefür können Vorschläge des Landeshauptmannes eingeholt werden.
-(4) Bei der Überwachung sind die in Anlage 15 genannten Untersuchungsmethoden anzuwenden, soweit sich auf Grund der besonderen Verhältnisse nicht anderes ergibt.
+(4) Bei der Überwachung sind die in Anlage C Abschnitt II der MVW genannten Untersuchungsmethoden anzuwenden, soweit sich auf Grund der besonderen Verhältnisse nicht anderes ergibt.
 (5) Die Ergebnisse aus Überwachungen auf Grund von Sondermessprogrammen sind in den nächsten Nationalen Gewässerbewirtschaftungsplan mit einzubeziehen.
 
 ## § 29
@@ -430,12 +431,13 @@ für den verbleibenden Zeitraum des Beobachtungszyklus statt der überblicksweis
 (3) Die Daten der Überwachung der Wassergüte in Oberflächengewässern und Grundwasser sowie deren Auswertungen sind im Wasserinformationssystem Austria (WISA) zu veröffentlichen. Den übermittelten Daten beigeschlossene Auswertungen können dabei berücksichtigt werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40188097","since":"2016-12-06","amended_by":"BGBl. II Nr. 363/2016"} -->
+<!-- {"label":"§ 32","id":"NOR40215107","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **In-Kraft-Treten**
 § 32. (1) Diese Verordnung tritt mit 22. Dezember 2006 in Kraft.
 (2) § 4 Z 4, § 8 Abs. 5 bis 8, § 9 Abs. 6 bis 8, § 11 samt Überschrift, § 22 Abs. 1 Z 8 bis 10, § 23 samt Überschrift, § 26 samt Überschrift, § 32 Abs. 1, § 34 Z 6 bis 9, die Anlage 1, Anlage 2 Tabelle 2.1.1. samt Überschrift, Anlage 2 Tabelle 2.1.3. samt Überschrift, Anlage 2 Tabelle 2.1.4. samt Überschrift, Anlage 2 Tabelle 2.1.5. samt Überschrift, Anlage 3, Anlage 4, Anlage 6, Anlage 8, Anlage 9 und Anlage 15 in der Fassung der Verordnung 465/2010 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft. Gleichzeitig tritt § 22 Abs. 1 Z 8 in der zu diesem Zeitpunkt geltenden Fassung außer Kraft.
 (3) § 6 Z 17, § 8 Abs. 5 und 9, § 11 Abs. 1 Z 2, § 34 Z 9 und 10 sowie die Anlagen 1 und 2 in der Fassung der Verordnung, BGBl. II Nr. 363/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(4) § 9 Abs. 1 bis 3, § 9 Abs. 6, § 15 Abs. 2 bis 4, § 19 Abs. 4, § 23 Abs. 2 und Abs. 3, § 24 Abs. 1 bis 3, § 26 Abs. 1, § 28 Abs. 1 und 4 und Anlage 15 in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage 3 außer Kraft.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40085599","since":"2006-12-22"} -->
@@ -712,15 +714,6 @@ umfasst die prioritären Stoffe, die dazu neigen sich in Sedimenten und/oder Bio
 | Hexabromcyclododecan 1) | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
 | Heptachlor und Heptachlorepoxid 1) | 1 Jahr | 2 Jahre nach Ende der Erstbeobachtung | 1x/Jahr |
 - 1) Stoff verhält sich wie ubiquitäre, persistente, bioakkumulierbare und toxische Stoffe.“)
-
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40125727","since":"2010-12-24"} -->
-
-**Anlage 3**
-**Anzuwendende Untersuchungsmethoden Chemie**
-**Oberflächengewässer**
-**Abschnitt I**
-(Anm.: Anlage und die Änderung, BGBl. II Nr. 465/2010, sind als PDF dokumentiert.)
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40125728","since":"2010-12-24","amended_by":"BGBl. II Nr. 465/2010"} -->
@@ -1020,10 +1013,167 @@ Das Isotopenmessnetz beinhaltet Niederschlagsmessstellen sowie Oberflächengewä
 | Summe Österreich | 2016 |
 
 ## Anl. 15
-<!-- {"label":"Anl. 15","id":"NOR40125732","since":"2010-12-24","amended_by":"BGBl. II Nr. 465/2010"} -->
+<!-- {"label":"Anl. 15","id":"NOR40215108","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage 15**
-**Anzuwendende Untersuchungsmethoden Chemie**
-**Grundwasser**
-**Abschnitt I**
-(Anm.: Anlage ist als PDF dokumentiert.)
+**Parameter**
+**1. Parameterblock 1**
+**1.1. Probenahme und Vor-Ort-Parameter**
+**Parameter**
+Abstich
+Förderstrom bei Probenahme
+Gesamtfördervolumen
+Quellschüttung
+organoleptische Feststellungen von:
+Färbung
+Trübung
+Geruch
+Messung von:
+Wassertemperatur
+pH-Wert
+elektr. Leitf. (bei 20°C)
+Sauerstoffgehalt
+**1.2. Chemisch-analytische Parameter**
+**Parameter**
+Gesamthärte
+Karbonathärte
+Hydrogencarbonat
+Calcium
+Magnesium
+Natrium
+Kalium
+Nitrat
+Nitrit
+Ammonium
+Chlorid
+Sulfat
+Orthophosphat
+Bor
+DOC (ber. als C)
+Eisen, gelöst
+Mangan, gelöst
+**2. Parameterblock 2**
+**2.1. Metalle gelöst**
+**Parameter**
+Aluminium
+Arsen
+Blei
+Cadmium
+Chrom
+Kupfer
+Nickel
+Quecksilber
+Zink
+**2.2. Leichtflüchtige halogenierte Kohlenwasserstoffe**
+**Parameter**
+Trichlorethen
+Tetrachlorethen
+1,1,1-Trichlorethan
+Chloroform(Trichlormethan)
+Tetrachlormethan
+1,1-Dichlorethen
+Tribrommethan
+Bromdichlormethan
+Dibromchlormethan
+Dichlormethan
+1,2-Dichlorethan
+cis-1,2-Dichlorethen
+trans-1,2-Dichlorethen
+**2.3. Pestizide**
+**2.3.1 Pestizide I (Triazine)**
+**Parameter**
+Atrazin
+Desethylatrazin
+Desisopropylatrazin
+Cyanazin
+Prometryn
+Propazin
+Simazin
+Sebutylazin
+Terbutylazin
+Desethylterbutylazin
+Metolachlor
+Alachlor
+Pendimethalin
+Terbutryn
+2,6-Dichlorbenzamid
+**2.3.2 Pestizide II (Organochlorinsektizide)**
+**Parameter**
+Summe Aldrin und Dieldrin (als Dieldrin)
+Chlordan (Summe der Isomere)
+Heptachlor und Heptachlorepoxid (als Heptachlor)
+Hexachlorbenzol
+Lindan
+DDE (und Isomere)
+DDT (und Isomere)
+**2.3.3 Pestizide III (Phenylharnstoffe)**
+**Parameter**
+Buturon
+Chlorbromuron
+Chlortoluron
+Diuron
+Hexazinon
+Isoproturon
+Linuron
+Metobromuron
+Metoxuron
+Monolinuron
+Monuron
+Neburon
+Bromoxynil und Bromoxynilester (als Bromoxynil)
+Ioxynil
+**2.3.4 Pestizide IV (Phenoxyalkancarbonsäuren)**
+**Parameter**
+2,4-Dichlorphenoxyessigsäure (2,4-D), Salze und Ester (als 2,4-D)
+Dichlorprop (2,4-DP), Salze und Ester (als 2,4-DP)
+4-Chlor-2-methylphenoxyessigsäure (MCPA), Salze und Ester (als MCPA)
+4-(4-Chlor-2-methylphenoxy)buttersäure (MCPB), Salze und Ester (als MCPB)
+Mecoprop (MCPP), Salze und Ester (als MCPP)
+2,4,5-Trichlorphenoxyessigsäure (2,4,5-T), Salze und Ester (als 2,4,5-T)
+Dicamba
+**2.3.5 Pestizide V (saure Herbizide)**
+**Parameter**
+Bentazon
+Dinoseb-acetat
+Metazachlor
+Methoxychlor
+Orbencarb
+Pyridat und 6-Chlor-4-hydroxy-3-phenylpyridazin (als Pyridat (CL9673))
+**2.3.6 Pestizide VI**
+**Parameter**
+Bromacil
+Dichlobenil
+Metalaxyl
+Pirimicarb
+Triadimefon
+Triadimenol
+**2.3.7 Pestizide VII (Sulfonylharnstoffe)**
+**Parameter**
+Amidosulfuron
+Metsulfuron-methyl
+Nicosulfuron
+Primisulfuron-methyl
+Rimsulfuron
+Thifensulfuron-methyl
+Triasulfuron
+Triflusulfuron
+**2.3.8 Pestizide VIII**
+**Parameter**
+Aclonifen
+Clomazon
+Deltametrin
+Dimethenamid
+Fluazifop-p-butyl
+Fluroxypyr-1-methylheptylester
+Metamitron
+Quizalofop-methyl
+Prosulfocarb
+**2.3.9 Pestizide IX**
+**Parameter**
+Carbetamid
+Fenoxyprop
+Flufenacet
+Fluroxypyr
+Isoxaflutol
+Metosulam
+Quizalofop
