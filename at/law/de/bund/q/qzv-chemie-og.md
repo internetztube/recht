@@ -53,7 +53,7 @@ language_status: "official"
 (4) In den Anlagen A und B werden Umweltqualitätsnormen als Grenzwerte festgelegt. Die in Anlage C festgelegten Hintergrundkonzentrationen sind Richtwerte, die anzuwenden sind, soweit nicht insbesondere im Rahmen eines behördlichen Verfahrens oder aufgrund eines staatlich durchgeführten Monitorings davon abweichende Hintergrundkonzentrationen ermittelt wurden. Solche abweichende Hintergrundkonzentrationen sind vom Landeshauptmann als wasserwirtschaftlichem Planungsorgan jenes Bundeslandes, auf dessen Gebiet sich dieses Oberflächengewässer befindet, zur öffentlichen Einsicht aufzulegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40188087","since":"2016-12-06","amended_by":"BGBl. II Nr. 363/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40215109","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Kriterien für die Beurteilung der Einhaltung von Umweltqualitätsnormen in Oberflächenwasserkörpern**
 § 5. (1) Ein Oberflächenwasserkörper befindet sich in einem nicht guten chemischen Zustand, wenn
@@ -63,7 +63,7 @@ language_status: "official"
 (2) Ein Oberflächenwasserkörper befindet sich in einem nicht guten ökologischen Zustand, wenn das arithmetische Mittel der während eines Kalenderjahres gemessenen Konzentrationen eines Parameters die in Anlage B festgelegte Jahresdurchschnitts-Umweltqualitätsnorm überschreitet.
 (3) Bei den nach Abs. 1 und 2 vorzunehmenden Beurteilungen sind die in Anlage D beschriebenen Methoden und Konventionen anzuwenden.
 (4) Bei Abwassereinleitungen sind die Umweltqualitätsnormen innerhalb des Einmischungsbereiches nach einer bestimmten Entfernung unterhalb der Abwassereinleitung einzuhalten. Diese Entfernung hat in der Regel das Zehnfache der Gewässerbreite an der Stelle der Abwassereinleitung, mindestens jedoch einen Kilometer zu betragen.
-(5) Hinsichtlich der Messhäufigkeit sowie der Anforderungen an die Probenahme, die Analyse der chemischen Schadstoffe und der physikalisch-chemischen Hilfsparameter und die Dienststellen bzw. Befugten, die Messungen an Oberflächenwasserkörpern durchführen, gelten die Vorgaben der Gewässerzustandsüberwachungsverordnung (GZÜV), BGBl. II Nr. 479/2006, in der jeweils geltenden Fassung.
+(5) Hinsichtlich der Messhäufigkeit und der Anforderungen an die Dienststellen bzw. Befugten, die Messungen an Oberflächenwasserkörpern durchführen, gelten die Vorgaben der Gewässerzustandsüberwachungsverordnung (GZÜV), BGBl. II Nr. 479/2006, in der jeweils geltenden Fassung. Hinsichtlich der Anforderungen an die Probenahme und die Analyse der chemischen Schadstoffe und der physikalisch-chemischen Hilfsparameter gelten die Vorgaben der Anlage B Abschnitt I und II der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019, in der jeweils geltenden Fassung.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40125568","since":"2011-01-01","amended_by":"BGBl. II Nr. 461/2010"} -->
@@ -77,11 +77,12 @@ language_status: "official"
 - 4. Der Anteil der Ackerflächen einschließlich der Sonderkulturen und Hackfrüchte beträgt weniger als 10% des Einzugsgebiets des Oberflächenwasserkörpers.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40188088","since":"2016-12-06","amended_by":"BGBl. II Nr. 363/2016"} -->
+<!-- {"label":"§ 7","id":"NOR40215110","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Inkrafttreten**
 § 7. (1) Diese Verordnung in der Fassung der Verordnung, BGBl. II Nr. 461/2010 tritt mit 1. Jänner 2011 in Kraft.
 (2) § 5 Abs. 1 Z 2 und 3, § 8 Z 5 und 6 sowie die Anlagen A, B, C und D in der Fassung der Verordnung BGBl. II Nr. 363/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) § 5 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 128/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40188089","since":"2016-12-06","amended_by":"BGBl. II Nr. 363/2016"} -->
