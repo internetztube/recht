@@ -54,10 +54,10 @@ language_status: "official"
 - 10. vom Abwasser gesonderte Erfassung und Verwertung von Rückständen aus der Produktion oder Verarbeitung sowie aus der Abwasserreinigung oder deren externe Entsorgung (Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102/2002).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40041360","since":"2004-05-27"} -->
+<!-- {"label":"§ 2","id":"NOR40214708","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. Durch nachstehend genannte Parameter der Anhänge A bis C werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
-Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9), Cadmium (Nr. 10), Chrom – Gesamt (Nr. 11), Chrom-VI (Nr. 12), Cobalt (Nr. 13), Kupfer (Nr. 15), Molybdän (Nr. 16), Nickel (Nr. 17), Quecksilber (Nr. 18), Strontium (Nr. 19), Vanadium (Nr. 20), Wolfram (Nr. 21), Zink (Nr. 22), Zinn (Nr. 23), Freies Chlor (Nr. 24), Ammonium (Nr. 25), Cyanid leicht freisetzbar (Nr. 28), Cyanid-Gesamt (Nr. 29), Nitrit (Nr. 31), Sulfid (Nr. 34), AOX (Nr. 38), Summe der Kohlenwasserstoffe (Nr. 39) und BTXE (Nr. 40).
+Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9), Cadmium (Nr. 10), Chrom – Gesamt (Nr. 11), Chrom-VI (Nr. 12), Cobalt (Nr. 13), Kupfer (Nr. 15), Molybdän (Nr. 16), Nickel (Nr. 17), Quecksilber (Nr. 18), Strontium (Nr. 19), Vanadium (Nr. 20), Wolfram (Nr. 21), Zink (Nr. 22), Zinn (Nr. 23), Freies Chlor (Nr. 24), Ammonium (Nr. 25), Cyanid leicht freisetzbar (Nr. 28), Cyanid-Gesamt (Nr. 29), Nitrit (Nr. 31), Sulfid (Nr. 34), AOX (Nr. 38), Kohlenwasserstoff-Index (Nr. 39) und BTXE (Nr. 40).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40041361","since":"2004-05-27"} -->
@@ -68,7 +68,7 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9)
 (4) Bei einer Einleitung gemäß § 1 Abs. 2 aus der Herstellung borhaltiger Persauerstoffverbindungen ergibt sich die höchstzulässige Tagesfracht für Bor durch Multiplikation der produktionsspezifischen Emissionsbegrenzung gemäß Anhang B mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden Größe der maximalen Tagesproduktionskapazität für borhaltige Persauerstoffverbindungen (ausgedrückt in Tonnen Natriumperborat-Tetrahydrat pro Tag).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40041362","since":"2004-05-27"} -->
+<!-- {"label":"§ 4","id":"NOR40214709","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter der Anhänge A bis C ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -79,16 +79,17 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9)
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Messwert eines Parameters Nr. 2, 3 oder 5 bis 40 der Anhänge A bis C ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Parameter der Anhänge A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anhang D enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Parameter der Anhänge A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40041363","since":"2004-05-27"} -->
+<!-- {"label":"§ 5","id":"NOR40214710","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1 bis 3 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anhänge A bis C (für einen sonstigen Parameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung des Anhangs A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
+(3) § 2, § 4 Abs. 4, Anhang A Pkt. 2.2, Pkt. 39, Anhang A Fußnoten b) und Fußnote b) Z 1 und Z 2, Fußnote h), Anhang B Pkt. 2.2, Pkt. 39, Anhang B Fußnoten b) und d), Anhang C Pkt. 2.2, Pkt. 39, Anhang C Fußnote b) und e) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang D außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40041364","since":"2004-05-27"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214711","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang A**
 **Emissionsbegrenzungen gemäß § 1 Abs. 1**
@@ -98,7 +99,7 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9)
 | 1. | Temperatur | 30 °C | 35 °C |
 | 2. | Toxizität |
 | 2.1 | Bakterientoxizität GL | 4 | a) |
-| 2.2 | Fischtoxizität GF | b) | a) |
+| 2.2 | Fischeitoxizität GF,Ei | b) | a) |
 | 3. | Abfiltrierbare Stoffe | 50 mg/l | 250 mg/l |
 | c) |
 | 4. | pH-Wert | 6,5-8,5 | 6,5-9,5 |
@@ -171,11 +172,11 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9)
 | 38. | Adsorbierbare org. | 0,5 mg/l | 0,5 mg/l |
 | geb. Halogene AOX |
 | ber. als Cl |
-| 39. | Summe der Kohlenwasserstoffe | 5,0 mg/l | 10 mg/l |
+| 39. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 - a) Eine Einleitung gemäß § 1 Abs. 1 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
-- b) Der Parameter Fischtoxizität (GF) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen. Es gelten folgende Emissionsbegrenzungen:
-  - 1. Enthält das Abwasser Chlorid oder Sulfat, so darf in Abhängigkeit vom Chlorid- oder Sulfatgehalt die Fischtoxizität GF nachstehende Werte nicht überschreiten:
-| Chlorid- oderSulfatgehalt des Abwassers (in Gramm proLiter) | Fischtoxizität GF gemäß ÖNORM EN ISO 7346 T 1 oder 2 März 1998 |
+- b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen. Es gelten folgende Emissionsbegrenzungen:
+  - 1. Enthält das Abwasser Chlorid oder Sulfat, so darf in Abhängigkeit vom Chlorid- oder Sulfatgehalt die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
+| Chlorid- oderSulfatgehalt des Abwassers (in Gramm proLiter) | Fischeitoxizität GF,Ei gemäß Methode in Anlage A Abschnitt II der MVW |
 | größer als | nicht größer als |
 | 8 | 2 |
 | 8 | 16 | 3 |
@@ -184,17 +185,17 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9)
 | 32 | 40 | 6 |
 | 40 | 48 | 7 |
 | usw. | usw. |
-  - 2. in allen anderen Fällen GF 2.
+  - 2. in allen anderen Fällen GF,Ei 2.
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - d) Bei Abwasser aus der Herstellung von anorganischen Cadmiumverbindungen ist zusätzlich zur Emissionsbegrenzung für die Konzentration eine produktionsspezifische Emissionsbegrenzung von 0,2 kg/t einzuhalten; diese bezieht sich auf die Tonne installierte Einsatzkapazität für Cadmium. Werden in einem Betrieb gemäß § 1 Abs. 4 neben anderen anorganischen Chemikalien auch anorganische Cadmiumverbindungen hergestellt, so sind die Emissionsbegrenzungen für Cadmium am Abwasserteilstrom vor Vermischung mit sonstigem (Ab)Wasser einzuhalten.
 - e) Bei Abwasser aus der Herstellung von anorganischen Chloraten durch Elektrolyse von wässrigen anorganischen Chloridlösungen gilt eine Emissionsbegrenzung von 1,0 mg/l.
 - f) Bei Abwasser aus der Herstellung von anorganischen Quecksilberverbindungen ist zusätzlich zur Emissionsbegrenzung für die Konzentration eine produktionsspezifische Emissionsbegrenzung von 0,01 kg/t einzuhalten; diese bezieht sich auf die Tonne installierte Einsatzkapazität für Quecksilber. Werden in einem Betrieb gemäß § 1 Abs. 4 neben anderen anorganischen Chemikalien auch anorganische Quecksilberverbindungen hergestellt, so sind die Emissionsbegrenzungen für Quecksilber am Abwasserteilstrom vor Vermischung mit sonstigem (Ab)Wasser einzuhalten.
 - g) Bei Abwasser aus der Herstellung anorganischer Vanadiumsalze gilt eine Emissionsbegrenzung von 1,0 mg/l.
-- h) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“ Februar 1999).
+- h) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - i) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40041365","since":"2004-05-27"} -->
+<!-- {"label":"Anl. 2","id":"NOR40214712","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang B**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2**
@@ -204,7 +205,7 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9)
 | 1. | Temperatur | 30 °C | 35 °C |
 | 2. | Toxizität |
 | 2.1 | Bakterientoxizität GL | 8 | a) |
-| 2.2 | Fischtoxizität GF | 4 | a) |
+| 2.2 | Fischeitoxizität GF,Ei | 4 | a) |
 | b) |
 | 3. | Abfiltrierbare Stoffe | 50 mg/l | 250 mg/l |
 | c) |
@@ -243,16 +244,16 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9)
 | CSB | h) |
 | ber. als O2 |
 | f) |
-| 39. | Summe der Kohlenwasserstoffe | 5,0 mg/l | 10 mg/l |
+| 39. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 | 40. | Summe der flüchtigen | 0,2 mg/l | 0,2 mg/l |
 | aromatischen Kohlenwasserstoffe |
 | Benzol, Toluol, Xylole und |
 | Ethylbenzol BTXE |
 | i) |
 - a) Eine Einleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
-- b) Der Parameter Fischtoxizität (GF) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
-- d) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“ Februar 1999).
+- d) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - e) Die Emissionsbegrenzung für den Parameter Bor ist nur bei Abwasser aus der Herstellung von anorganischen borhaltigen Persauerstoffverbindungen vorzuschreiben; sie bezieht sich auf die Tonne installierte Produktionskapazität für anorganische borhaltige Persauerstoffverbindungen (ber. als Natriumperborat-Tetrahydrat).
 - f) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5.
 - g) Bei biologischer Reinigung von Abwasser aus der Herstellung von Wasserstoffperoxid nach dem Antrachinonverfahren ist bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 100 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 70% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
@@ -260,7 +261,7 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9)
 - i) Vorschreibung nur erforderlich bei Herstellung von Wasserstoffperoxid nach dem Antrachinonverfahren.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40041366","since":"2004-05-27"} -->
+<!-- {"label":"Anl. 3","id":"NOR40214713","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang C**
 **Emissionsbegrenzungen gemäß § 1 Abs. 3**
@@ -270,7 +271,7 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9)
 | 1. | Temperatur | 30 °C | 35 °C |
 | 2. | Toxizität |
 | 2.1 | Bakterientoxizität GL | 4 | a) |
-| 2.2 | Fischtoxizität GF | 2 | a) |
+| 2.2 | Fischeitoxizität GF,Ei | 2 | a) |
 | b) |
 | 3. | Abfiltrierbare Stoffe | 50 mg/l | 250 mg/l |
 | c) |
@@ -324,30 +325,11 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Barium (Nr. 8), Blei (Nr. 9)
 | CSB |
 | ber. als O2 |
 | g) |
-| 39. | Summe der Kohlenwasserstoffe | 5,0 mg/l | 10 mg/l |
+| 39. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 - a) Eine Einleitung gemäß § 1 Abs. 3 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
-- b) Der Parameter Fischtoxizität (GF) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - d) Die Festlegung für den Parameter Freies Chlor erübrigt eine Festlegung für den Parameter Gesamtchlor.
-- e) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“ Februar 1999).
+- e) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - f) Die Festlegung für den Parameter Cyanid – Gesamt erübrigt eine Festlegung für den Parameter Cyanid leicht freisetzbar.
 - g) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB ief 5.
-
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40041367","since":"2004-05-27"} -->
-
-**Anhang D**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 2, 5 bis 11, 13 bis 23, 25 bis 27, 30, 32, 33 und 36 bis 39 der Anhänge A bis C sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen. Bei diskontinuierlicher Entleerung eines Stapelbehälters gilt die Stichprobe als mengenproportionale Probenahme für das entleerte Abwasservolumen.
-- 2. Die Parameter Nr. 1, 3, 4, 12, 24, 28, 29, 31, 34, 35 und 40 der Anhänge A bis C sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Emissionsbegrenzungen der Parameter Nr. 2, 3, 5 bis 11, 13 bis 23, 26, 29, 32 und 36 bis 40 der Anhänge A bis C beziehen sich auf Gesamtgehalte.
-- 4. Den Emissionsbegrenzungen der Parameter Nr. 6, 16, 19, 20, 21, 26 und 29 der Anhänge A bis C liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für einen Parameter Nr. 6, 16, 19, 20, 21, 26 und 29 der Anhänge A bis C gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als die Emissionsbegrenzung.
-| Nr. | Parameter | Analysenmethode |
-| 6 | Antimon | ÖNORM EN ISO 11885, März 1998 |
-| 16 | Molybdän | ÖNORM EN ISO 11885, März 1998 |
-| 19 | Strontium | ÖNORM EN ISO 11885, März 1998 |
-| 20 | Vanadium | ÖNORM EN ISO 11885, März 1998 |
-| 21 | Wolfram | ÖNORM EN ISO 11885, März 1998 |
-| 26 | Bor | ÖNORM EN ISO 11885, März 1998 |
-| 29 | Cyanid – Gesamt | ÖNORN EN ISO 14403, April 1998 |
-| ÖNORM M 6285, Dez. 1988 |

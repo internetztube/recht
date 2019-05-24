@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus Krankenanstalten, Pflegeanstalten, Kuranstalten und Heilbädern
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40041320","since":"2004-05-28"} -->
+<!-- {"label":"§ 1","id":"NOR40214939","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Einrichtungen gemäß Abs. 3 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anhang A festgelegten Emissionsbegrenzungen vorzuschreiben. Nachstehend genannte Stoffe dürfen nicht eingeleitet werden:
 - 1. nicht zur Anwendung gelangte
@@ -79,7 +79,7 @@ so gilt § 4 Abs. 7 AAEV für das Abwasser gemäß Abs. 1 oder 2 (Teilstrom aus 
   - f) gezielter, sparsamer und bestimmungsgemäßer Einsatz von bevorzugt biologisch abbaubaren Reinigungs- und Desinfektionsmitteln nach einem von einer verantwortlichen Fachperson für Hygiene ausgearbeiteten und überwachten Reinigungs- und Desinfektionsplan;
   - g) Einsatz solcher Stoffe im gesamten medizinischen Bereich, die
     - – den Anforderungen des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997, sowie der darauf aufbauenden Verordnungen entsprechen und
-    - – die – soweit auf Grund medizinischer Anforderungen möglich – keine ökotoxikologischen, insbesondere keine wassergefährdenden Eigenschaften aufweisen, teilweise oder zur Gänze wieder- oder weiterverwendbar sind und die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von größer als 80% nach einer Testdauer von 28 Tagen aufweisen (ÖNORM EN ISO 7827 „Bestimmung der vollständigen aeroben biologischen Abbaubarkeit organischer Stoffe in einem wässrigen Medium“, Februar 1996);
+    - – die – soweit auf Grund medizinischer Anforderungen möglich – keine ökotoxikologischen, insbesondere keine wassergefährdenden Eigenschaften aufweisen, teilweise oder zur Gänze wieder- oder weiterverwendbar sind und die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von größer als 80% nach einer Testdauer von 28 Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung);
   - h) Führung einer vollständigen und zeitlich durchgehenden Bilanz der verwendeten Arznei-, Desinfektions-, Röntgenkontrast-, Reinigungs- und sonstigen Mitteln; Führung einer zeitlich durchgehenden Dokumentation betreffend den den Abwasseranfall verursachenden Wasserverbrauch;
   - i) vom Abwasser gesonderte Entsorgung von Rückständen aus dem medizinischen Bereich entsprechend den Festlegungen des Abfallwirtschaftsgesetzes 2002, BGBl. I Nr. 102, sowie der darauf aufbauenden Verordnungen (ausgenommen in den Fällen der lit. c);
   - j) vom sonstigen Abwassersystem gesonderte Erfassung von Abwasser aus Isotopenstationen oder laboratorien und erforderlichenfalls gesonderte Behandlung nach den Anforderungen der Strahlenschutzverordnung, BGBl. Nr. 47/1972;
@@ -105,7 +105,7 @@ Toxizität (Nr. 2), Kupfer (Nr. 5), Quecksilber (Nr. 6), Silber (Nr. 7), Zink (N
 § 3. Eine Einleitung gemäß § 1 Abs. 1 oder 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40041323","since":"2004-05-28"} -->
+<!-- {"label":"§ 4","id":"NOR40214940","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter der Anhänge A oder B ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -135,16 +135,17 @@ Toxizität (Nr. 2), Kupfer (Nr. 5), Quecksilber (Nr. 6), Silber (Nr. 7), Zink (N
   - e) zwecks ordnungsgemäßer Entsorgung des Abscheidegutes entsprechend den Vorkehrungen des Herstellers entleert wird und bezüglich der Entsorgung Aufzeichnungen vollständig und zeitlich durchgehend geführt werden und
 - 5. Aufzeichnungen betreffend sonstige nicht in Z 4 lit. e genannte monatlich extern entsorgte Rückstände vollständig und zeitlich durchgehend geführt werden und
 - 6. die Aufzeichnungen gemäß Z 2 bis 5 zur jederzeitigen Einsichtnahme durch die Behörde bereitgehalten werden und diesbezüglich in zweijährlichen Intervallen der Behörde ein Bericht vorgelegt wird.
-(6) Probenahme und Analyse für einen Parameter der Anhänge A oder B sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anhang C enthaltenen Methodenvorschriften durchzuführen.
+(6) Probenahme und Analyse für einen Parameter der Anhänge A oder B sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40041324","since":"2004-05-28"} -->
+<!-- {"label":"§ 5","id":"NOR40214941","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1 oder 2, die nach dem 23. Dezember 1993 erstmalig wasserrechtlich bewilligt wurde, hat innerhalb von fünf Jahren den Emissionsbegrenzungen des § 1 Abs. 1 oder 2 sowie des Anhangs A zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach Ablauf des Tages der Kundmachung in Kraft. Die Verordnung über die Begrenzung von Abwasseremissionen aus Krankenanstalten, Pflegeanstalten, Kuranstalten und Heilbädern, BGBl. Nr. 870/1993, tritt mit In-Kraft-Treten dieser Verordnung außer Kraft.
+(3) § 1 Abs. 8 Z 1 lit. g, § 4 Abs. 6, Anhang A Pkt. 2.4, Anhang A Fußnote b) und i ) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang C außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40041325","since":"2004-05-28"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214942","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang A**
 **Emissionsbegrenzungen gemäß § 1 Abs. 1 (Medizinischer Bereich allgemein)**
@@ -161,7 +162,7 @@ Toxizität (Nr. 2), Kupfer (Nr. 5), Quecksilber (Nr. 6), Silber (Nr. 7), Zink (N
 | GL | 4 | a) |
 | 2.3 | Daphnientoxizität |
 | GD | 4 | a) |
-| 2.4 | Fischtoxizität GF | 2 | a) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | a) |
 | b) |
 | 3. | Absetzbare | 0,3 ml/l | 10 ml/l |
 | Stoffe | d) |
@@ -215,15 +216,14 @@ Toxizität (Nr. 2), Kupfer (Nr. 5), Quecksilber (Nr. 6), Silber (Nr. 7), Zink (N
 | Benzol, Toluol, Xylole |
 | und Ethylbenzol BTXE |
 - a) Eine Einleitung gemäß § 1 Abs. 1 darf keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage verursachen (sh. AAEV Anhang A).
-- b) Der Parameter GF ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - c) Die Festlegung für den Parameter Absetzbare Stoffe erübrigt eine Festlegung für den Parameter Abfiltrierbare Stoffe.
 - d) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn sichergestellt ist, dass es nicht zur Ausbildung von Ablagerungen in der öffentlichen Kanalisation oder in der öffentlichen Abwasserreinigungsanlage auf Grund einer Einleitung gemäß § 1 Abs. 1 kommt, die den Betrieb der Kanalisations- oder Abwasserreinigungsanlage stören.
 - e) Freies Chlor darf im Abwasser gemäß § 1 Abs. 1 nicht nachweisbar sein.
 - f) Im begründeten Einzelfall (zB bei seuchenhygienischem Erfordernis in einer Einrichtung gemäß § 1 Abs. 3) ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass es zu keinen Beeinträchtigungen des Betriebes der öffentlichen Kanalisations- oder Abwasserreinigungsanlage kommt.
 - g) Gesamtchlor darf im Abwasser gemäß § 1 Abs. 1 nicht nachweisbar sein.
 - h) Die Emissionsbegrenzung gilt bei einer Abwassertemperatur größer als 12 °C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Bei diskontinuierlicher Temperaturmessung gilt die Abwassertemperatur von 12 °C als unterschritten, wenn bei fünf gleichmäßig über einen Tag verteilten Temperaturmessungen mehr als ein Messwert nicht größer ist als 12 °C. Bei kontinuierlicher Temperaturmessung gilt die Abwassertemperatur von 12 °C als unterschritten, wenn der arithmetische Mittelwert der Abwassertemperatur eines Tages nicht größer ist als 12 °C.
-- i) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (ÖNORM
-B 2503 „Kanalanlagen Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“, Februar 1999).
+- i) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - j) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - k) Die Emissionsbegrenzung ist vorzuschreiben, wenn der wasserrechtlichen Bewilligung für die Abwasserreinigungsanlage eine maximale Tageszulauffracht des ungereinigten Abwassers von größer als 55 Kilogramm TNb zugrundeliegt; sie gilt bei einer Abwassertemperatur größer als 12 °C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage (wie Fußnote h).
 - l) Die Emissionsbegrenzung ist vorzuschreiben, wenn der wasserrechtlichen Bewilligung für die Abwasserreinigungsanlage eine maximale Tageszulauffracht des ungereinigten Abwassers von größer als 2,5 Kilogramm Phosphor-Gesamt zugrunde liegt; für eine maximale Tageszulauffracht des ungereinigten Abwassers von nicht größer als 2,5 kg Phosphor-Gesamt ist die Vorschreibung einer Emissionsbegrenzung nicht erforderlich.
@@ -255,12 +255,3 @@ B 2503 „Kanalanlagen Ergänzende Richtlinien für die Planung, Ausführung und
 | 18. | Adsorbierbare org. | 1,0 mg/l | 1,0 mg/l |
 | geb. Halogene AOX |
 | ber. als Cl |
-
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40041327","since":"2004-05-28"} -->
-
-**Anhang C**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 2, 5 bis 9 und 12 bis 21 der Anhänge A und B sind an Hand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen. Bei diskontinuierlicher Entleerung eines Stapelbehälters gilt die Stichprobe als mengenproportionale Probenahme für das entleerte Abwasservolumen.
-- 2. Die Parameter Nr. 1, 3, 4, 10, 11 und 22 der Anhänge A und B sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobennahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Emissionsbegrenzungen der Parameter Nr. 2, 3, 5 bis 9 und 13 bis 22 der Anhänge A und B beziehen sich auf Gesamtgehalte.

@@ -56,10 +56,10 @@ language_status: "official"
   - j) vom Abwasser gesonderte Erfassung und Verwertung der bei der Herstellung sowie bei der Abwasserreinigung anfallenden Rückstände oder deren externe Entsorgung (Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40041307","since":"2004-05-28"} -->
+<!-- {"label":"§ 2","id":"NOR40214934","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. Durch nachstehend genannte Parameter des Anhangs A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
-Toxizität (Nr. 2), Ammonium (Nr. 5), AOX (Nr. 11), Summe der Kohlenwasserstoffe (Nr. 12) und Phenolindex (Nr. 13).
+Toxizität (Nr. 2), Ammonium (Nr. 5), AOX (Nr. 11), Kohlenwasserstoff-Index (Nr. 12) und Phenolindex (Nr. 13).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40041308","since":"2004-05-28"} -->
@@ -68,7 +68,7 @@ Toxizität (Nr. 2), Ammonium (Nr. 5), AOX (Nr. 11), Summe der Kohlenwasserstoffe
 (2) Bei einer Einleitung gemäß § 1 Abs. 2 ergibt sich die höchstzulässige Tagesfracht für einen Abwasserinhaltsstoff, dessen Emissionsbegrenzung in Anhang A als produktionsspezifische Fracht festgelegt ist, durch Multiplikation dieser Emissionsbegrenzung mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden Größe der maximalen Tagesproduktionskapazität (ausgedrückt in Tonnen Holzwerkstoff absolut trocken [atro] pro Tag) einer Anlage gemäß § 1 Abs. 3.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40041309","since":"2004-05-28"} -->
+<!-- {"label":"§ 4","id":"NOR40214935","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter des Anhangs A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -79,17 +79,18 @@ Toxizität (Nr. 2), Ammonium (Nr. 5), AOX (Nr. 11), Summe der Kohlenwasserstoffe
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Messwert eines Parameters Nr. 2, 3 oder 5 bis 13 des Anhangs A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5fachem (bei Ammonium deren Zweifachem) liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Parameter des Anhangs A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anhang B enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Parameter des Anhangs A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40200957","since":"2018-04-07","amended_by":"BGBl. II Nr. 63/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40214936","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2, die nach dem 3. Dezember 1997 erstmalig wasserrechtlich bewilligt wurde, hat innerhalb von fünf Jahren den Emissionsbegrenzungen des § 1 sowie des Anhangs A zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach Ablauf des Tages der Kundmachung in Kraft. Die Verordnung über die Begrenzung von Abwasseremissionen aus der Herstellung von Holzfaserplatten (AEV Holzfaserplatten), BGBl. Nr. 671/1996, tritt mit In-Kraft-Treten dieser Verordnung außer Kraft.
 (3) § 1 Abs. 4 Z 1 in der Fassung der Verordnung BGBl. II Nr. 63/2018 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(4) § 2, § 4 Abs. 4, Anhang A Pkt. 2.2 und Pkt. 12, Anhang A Fußnote c) und k) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40041311","since":"2004-05-28"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214937","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang A**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2**
@@ -99,7 +100,7 @@ Toxizität (Nr. 2), Ammonium (Nr. 5), AOX (Nr. 11), Summe der Kohlenwasserstoffe
 | a) |
 | 2. | Toxizität |
 | 2.1 | Bakterientoxizität GL | 4 | b) |
-| 2.2 | Fischtoxizität GF | 2 | b) |
+| 2.2 | Fischeitoxizität GF,Ei | 2 | b) |
 | c) |
 | 3. | Abfiltrierbare | 30 mg/l | 150 mg/l |
 | Stoffe | e) |
@@ -131,13 +132,12 @@ Toxizität (Nr. 2), Ammonium (Nr. 5), AOX (Nr. 11), Summe der Kohlenwasserstoffe
 | geb. Halogene AOX | i) | i) |
 | ber. als Cl |
 | o) |
-| 12. | Summe der | 10 mg/l | 20 mg/l |
-| Kohlenwasserstoffe |
+| 12. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 | 13. | Phenolindex | 0,3 g/t | 60 g/t |
 | ber. als Phenol | i) | i) |
 - a) Bei Abwasser aus der Herstellung von Holzspanplatten oder von Holzfaserplatten nach dem Nassverfahren ist eine Emissionsbegrenzung von 40 °C zulässig, sofern eine Gefahr der Ausbildung von Vereisungen oder von Dämpfen mit daraus resultierenden gesundheitlichen Belastungen für das Betriebspersonal der öffentlichen Kanalisation nicht besteht.
 - b) Eine Einleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen (siehe AAEV Anhang A).
-- c) Der Parameter Fischtoxizität ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- c) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - d) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - e) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass es zu keinen Ablagerungen auf Grund einer Einleitung gemäß § 1 Abs. 2 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
 - f) Bei Abwasser aus der Herstellung von Holzspanplatten oder von Holzfaserplatten nach dem Nassverfahren ist im Einzelfall eine Erweiterung des Emissionsbereiches zu niedrigeren pH-Werten zulässig, sofern keine Gefahr der Werkstoffkorrosion für die Bauwerke im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage besteht und keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage erfolgt.
@@ -145,20 +145,8 @@ Toxizität (Nr. 2), Ammonium (Nr. 5), AOX (Nr. 11), Summe der Kohlenwasserstoffe
 - h) Summe von Organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff. Die Festlegungen für den Parameter TNb erübrigen gesonderte Festlegungen für Organisch gebundenen Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - i) Die Emissionsbegrenzung bezieht sich auf die Tonne installierte Produktionskapazität für Holzwerkstoffe (absolut trocken – atro).
 - j) Bei biologischer Abwasserreinigung ist für den Parameter TNb die Temperaturregelung gemäß Fußnote g) sinngemäß anzuwenden.
-- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“, Februar 1999).
+- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - l) Für harte Holzfaserplatten (Dichte nicht kleiner als 900 kg/m3), die im Nassverfahren hergestellt werden, gilt eine Emissionsbegrenzung von 700 g/t.
 - m) Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
 - n) Für harte Holzfaserplatten (Dichte nicht kleiner als 900 kg/m3), die im Nassverfahren hergestellt werden, gilt eine Emissionsbegrenzung von 2 000 g/t.
 - o) Die Emissionsbegrenzung für AOX ist nur vorzuschreiben, wenn halogenorganische Arbeits- oder Hilfsstoffe in der Herstellung von Holzfaserplatten eingesetzt werden; sie ist im Abwasserteilstrom aus der Anwendung derartiger Arbeits- und Hilfsstoffe vor Vermischung mit sonstigem (Ab)Wasser einzuhalten. Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40041312","since":"2004-05-28"} -->
-
-**Anhang B**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 2 und 5 bis 13 des Anhangs A sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen.
-- 2. Die Parameter Nr. 1, 3 und 4 des Anhangs A sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Emissionsbegrenzungen der Parameter Nr. 2, 3, 6 und 8 bis 13 des Anhangs A beziehen sich auf Gesamtgehalte.
-- 4. Der Emissionsbegrenzung des Parameters Nr. 12 des Anhangs A liegt folgende oder gleichwertige Analysenmethode zugrunde. Für den Parameter Nr. 12 des Anhangs A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als die Emissionsbegrenzung.
-| Nr. | Parameter | Analysenmethode |
-| 12 | Summe der Kohlenwasserstoffe | ÖNORM EN ISO 9377 – 2. Juni 2001 |

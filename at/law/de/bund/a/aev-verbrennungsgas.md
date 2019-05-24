@@ -83,7 +83,7 @@ Toxizität (Nr. 2), Abfiltrierbare Stoffe (Nr. 3) bei Abwasser aus der Wäsche v
 - 3. Werden in einer Verbrennungsanlage zeitlich aufeinander folgend verschiedenartige Brennstoffe gemäß § 1 Abs. 3 verbrannt, so sind die Emissionsbegrenzungen für einen Abwasserinhaltsstoff der Anhänge B bis F jeweils für den in Frage kommenden Zeitraum einzuhalten (temporärer Teilstrom).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40041331","since":"2002-12-28"} -->
+<!-- {"label":"§ 4","id":"NOR40215069","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter der Anhänge A bis F ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -97,12 +97,10 @@ Toxizität (Nr. 2), Abfiltrierbare Stoffe (Nr. 3) bei Abwasser aus der Wäsche v
 (4) Bei Abwasser aus der Wäsche von Gas aus der Verbrennung von Abfällen gilt abweichend von den Festlegungen des Abs. 2 für die Eigenüberwachung:
 - 1. Die Emissionsbegrenzung für den Parameter Nr. 3 des Anhangs A gilt als eingehalten, wenn bei 95% aller im Laufe eines Untersuchungsjahres durchgeführten Messungen die Messwerte nicht größer sind als die Emissionsbegrenzung und kein Messwert die Emissionsbegrenzung um mehr als 50% überschreitet.
 - 2. Die Emissionsbegrenzung für einen Parameter Nr. 6 bis 9, 11, 13 bis 15 oder 17 der Anhänge A, E und F gilt als eingehalten, wenn bei 95% aller im Laufe eines Untersuchungsjahres durchgeführten Messungen die Messwerte nicht größer sind als die Emissionsbegrenzung und kein Messwert die Emissionsbegrenzung um mehr als 50% überschreitet.
-- 3. Die Emissionsbegrenzung für den Parameter Nr. 32 der Anhänge A,
-E und F gilt als eingehalten, wenn bei keiner im Laufe eines Untersuchungsjahres durchgeführten Messung der Messwert größer ist als die Emissionsbegrenzung.
+- 3. Die Emissionsbegrenzung für den Parameter Nr. 32 der Anhänge A, E und F gilt als eingehalten, wenn bei keiner im Laufe eines Untersuchungsjahres durchgeführten Messung der Messwert größer ist als die Emissionsbegrenzung.
 (5) Bei Abwasser aus der Wäsche von Gas aus der Verbrennung von Abfällen gilt abweichend von den Festlegungen des Abs. 3 für die Fremdüberwachung:
 - 1. Die Emissionsbegrenzung für einen Parameter Nr. 3, 6 bis 9, 11, 13 bis 15 oder 17 der Anhänge A, E und F gilt als eingehalten, wenn bei nicht mehr als einer Messung im Laufe eines Untersuchungsjahres der Messwert größer ist als die Emissionsbegrenzung und kein Messwert die Emissionsbegrenzung um mehr als 50% überschreitet. Ist die Häufigkeit der Messungen pro Untersuchungsjahr größer als 20, so gilt Abs. 4 Z 2.
-- 2. Die Emissionsbegrenzung für den Parameter Nr. 32 der Anhänge A,
-E und F gilt als eingehalten, wenn bei keiner im Laufe eines Untersuchungsjahres durchführten Messung der Messwert größer ist als die Emissionsbegrenzung.
+- 2. Die Emissionsbegrenzung für den Parameter Nr. 32 der Anhänge A, E und F gilt als eingehalten, wenn bei keiner im Laufe eines Untersuchungsjahres durchführten Messung der Messwert größer ist als die Emissionsbegrenzung.
 (6) Bei Abwasser aus der Wäsche von Gas aus der Verbrennung von Abfällen gelten im Rahmen der Eigenüberwachung nachstehend genannte Mindesthäufigkeiten:
 - 1. kontinuierliche Messung der Abwassermenge;
 - 2. kontinuierliche Messung bei den Parametern Nr. 1 und 4 des Anhangs A;
@@ -111,13 +109,14 @@ E und F gilt als eingehalten, wenn bei keiner im Laufe eines Untersuchungsjahres
 (7) Bei Abwasser aus der Wäsche von Gas aus der Verbrennung von Abfällen gelten im Rahmen der Fremdüberwachung nachstehend genannte Mindesthäufigkeiten:
 - 1. dreimonatliche Messung bei den Parametern Nr. 1, 3, 4, 6 bis 9, 11, 13 bis 15 und 17 der Anhänge A, E und F (vier Messungen pro Untersuchungsjahr);
 - 2. halbjährliche Messung bei Parameter Nr. 32 der Anhänge A, E und F (zwei Messungen pro Untersuchungsjahr); bei Inbetriebnahme einer neuen Anlage gemäß § 1 Abs. 3 Z 4 oder 5 vierteljährliche Messung im ersten Betriebsjahr (vier Messungen im ersten Betriebsjahr).
-(8) Probenahme und Analyse für einen Parameter der Anhänge A bis F sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anhang G enthaltenen Methodenvorschriften durchzuführen. Eine Prüfung von Einbau und Funktion der Geräte zur Überwachung von Abwassermenge, Temperatur und pH-Wert sowie zur Probenahme hat in jährlichen Intervallen im Rahmen der Eigenüberwachung zu erfolgen; eine Kalibrierung der Geräte für die Überwachung von Temperatur und pH-Wert an Hand von Parallelmessungen unter Verwendung der Referenzmethoden gemäß Anhang C der AAEV ist in dreijährlichen Intervallen von der Fremdüberwachung durchzuführen.
+(8) Probenahme und Analyse für einen Parameter der Anhänge A bis F sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen. Eine Prüfung von Einbau und Funktion der Geräte zur Überwachung von Abwassermenge, Temperatur und pH-Wert sowie zur Probenahme hat in jährlichen Intervallen im Rahmen der Eigenüberwachung zu erfolgen; eine Kalibrierung der Geräte für die Überwachung von Temperatur und pH-Wert an Hand von Parallelmessungen unter Verwendung der Referenzmethoden der Anlage A der MVW ist in dreijährlichen Intervallen von der Fremdüberwachung durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40041332","since":"2002-12-28"} -->
+<!-- {"label":"§ 5","id":"NOR40215070","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2 bis 4 hat innerhalb von drei Jahren den Emissionsbegrenzungen der Anhänge A bis F zu entsprechen.
 (2) Diese Verordnung tritt am 28. Dezember 2002 in Kraft. Die Verordnung über die Begrenzung von Abwasseremissionen aus der Reinigung von Verbrennungsgas (AEV Verbrennungsgas), BGBl. Nr. 886/1995, tritt mit In-Kraft-Treten dieser Verordnung außer Kraft.
+(3) § 4 Abs. 8, Anhang A Pkt. 2, Anhang A Fußnote a), b) und k) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang G außer Kraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40041333","since":"2002-12-28"} -->
@@ -125,7 +124,7 @@ E und F gilt als eingehalten, wenn bei keiner im Laufe eines Untersuchungsjahres
 § 6. Durch diese Verordnung wird die Richtlinie 2000/76/EG des Europäischen Parlamentes und des Rates vom 4. Dezember 2000 über die Verbrennung von Abfällen, ABl. Nr. L 332, vom 28. Dezember 2000, S. 91, umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40041334","since":"2002-12-28"} -->
+<!-- {"label":"Anl. 1","id":"NOR40215071","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang A**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2, 3 und 4**
@@ -133,7 +132,7 @@ E und F gilt als eingehalten, wenn bei keiner im Laufe eines Untersuchungsjahres
 | Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | A 1 | Allgemeine Parameter |
 | 1. | Temperatur | 30 °C | 35 °C |
-| 2. | Fischtoxizität GF | b) | c) |
+| 2. | Fischeitoxizität GF,Ei | b) | c) |
 | a) |
 | 3. | Abfiltrierbare Stoffe | 30 mg/l | 30 mg/l |
 | d) |
@@ -212,9 +211,9 @@ E und F gilt als eingehalten, wenn bei keiner im Laufe eines Untersuchungsjahres
 | 32. | Dioxine und Furane | 0,3 ng/l | 0,3 ng/l |
 | ber. als Toxizitätsäquivalente TE |
 | p) |
-- a) Der Parameter GF ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
-- b) In Abhängigkeit vom Chlorid- und Sulfatgehalt des Abwassers aus der Gaswäsche darf die Fischtoxizität GF nachstehende Werte nicht überschreiten:
-| Chlorid- und Sulfatgehalt des Abwassers In Gramm pro Liter | Fischtoxizität GF gemäß ÖNORM EN ISO 7346, T 1 und 2, März 1998 |
+- a) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) In Abhängigkeit vom Chlorid- und Sulfatgehalt des Abwassers aus der Gaswäsche darf die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
+| Chlorid- und Sulfatgehalt des Abwassers In Gramm pro Liter | Fischeitoxizität GF,Ei gemäß Anlage A Abschnitt II der MVW |
 | größer als | nicht größer als |
 | – | 8 | 2 |
 | 8 | 16 | 3 |
@@ -232,7 +231,7 @@ E und F gilt als eingehalten, wenn bei keiner im Laufe eines Untersuchungsjahres
 - h) Derzeit kann keine Emissionsbegrenzung festgelegt werden.
 - i) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff. Eine Festlegung für den Parameter TNb erübrigt eine gesonderte Festlegung für die Parameter Nitrit-Stickstoff oder Nitrat-Stickstoff.
 - j) Die Emissionsbegrenzung gilt für eine Verbrennungsanlage mit einer Brennstoffwärmeleistung von größer als 600 MW.
-- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- oder Kläranlagenbereich festzulegen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“, Februar 1999).
+- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- oder Kläranlagenbereich festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - l) Die Festlegung für die Parameter TOC und CSB erübrigt eine Festlegung für den Parameter BSB5. Die Bestimmung des Parameters CSB kann durch den hohen Salzgehalt des Abwassers gestört werden. In einem solchen Fall ist ausschließlich der Parameter TOC für die Überwachung des Gehaltes an organischen Kohlenstoffverbindungen im Abwasser einzusetzen (§ 4 Abs. 1 AAEV).
 - m) Bei Einsatz von ungebranntem Kalkstein in der Gaswäsche 50 mg/l.
 - n) Bei Einsatz von ungebranntem Kalkstein in der Gaswäsche 150 mg/l.
@@ -405,26 +404,6 @@ E und F gilt als eingehalten, wenn bei keiner im Laufe eines Untersuchungsjahres
 - a) Die Emissionsbegrenzung bezieht sich auf die Tonne installierte Verbrennungskapazität für Abfall (ausgenommen gemischter Siedlungsabfall) mit einem mittleren Chloridgehalt des Abfalls von nicht größer als 0,75 Masseprozent. Der mittlere Chloridgehalt des Abfalls wird bestimmt als Quotient aus dem Gesamtchloridausstoß über Abwasser, Verbrennungsgas und feste Rückstände einer Anlage gemäß § 1 Abs. 3 Z 5 innerhalb jener sieben Tage, die dem Probenahmetag (Anhang G, Z 1 und 2) vorausgegangen sind, und der in diesem Zeitraum von sieben Tagen verbrannten Menge an Abfall.
 - b) Die Emissionsbegrenzung bezieht sich auf die mit dem Abwasser bei maximaler Verbrennungskapazität aus dem Gaswäscher abzuziehende Chloridmenge in Kilogramm. Sie gilt für die Verbrennung von Abfall (ausgenommen gemischter Siedlungsabfall) mit einem mittleren Chloridgehalt des Abfalls von größer als 0,75 Masseprozent.
 - c) Entsprechend Anhang A Fußnote o).
-
-## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40041340","since":"2002-12-28"} -->
-
-**Anhang G**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 2, 5 bis 20, 22 bis 25 und 28 bis 32 der Anhänge A bis F sind an Hand einer nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen.
-- 2. Die Parameter Nr. 1, 3, 4, 21, 26 oder 27 des Anhangs A sowie Nr. 26 der Anhänge B bis F sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Parameter Nr. 2 und 3, 5 bis 18, 23 und 24 sowie 28 bis 32 der Anhänge A bis F beziehen sich auf Gesamtgehalte.
-- 4. Den Emissionsbegrenzungen der Parameter Nr. 5, 12, 15, 16, 19, 24, 30 und 32 der Anhänge A bis F liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für einen Parameter Nr. 5, 12, 15, 16, 19, 24, 30 oder 32 der Anhänge A bis F gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als die Emissionsbegrenzung gemäß Anhang A. Bei der Anwendung der Analysenmethoden für die Parameter Nr. 5, 12, 16 und 24 der Anhänge A bis F sind die Maßnahmen zur Probenbehandlung gemäß AAEV Anhang C Z 6.5 durchzuführen.
-| Nr. | Parameter | Analysenmethode |
-| 5 | Antimon | ÖNORM EN ISO 11885, März 1998 |
-| 12 | Mangan | ÖNORM EN ISO 11885, März 1998 |
-| 15 | Thallium | DIN 38406 – E26, Juli 1997 |
-| 16 | Vanadium | ÖNORM EN ISO 11885, März 1998 |
-| 19 | Ammonium – Stickstoff | ÖNORM ISO 5664, Dezember 1986 |
-| 24 | Gesamt-Phosphor | ÖNORM EN ISO 11885, März 1998 |
-| 30 | Extrahierbare org. | DIN 38409 – H8, September 1984 |
-| gebundene Halogene | ÖNORM M 6614, Juni 2001 |
-| 32 | Dioxine und Furane | ISO/DIS 18073, Jänner 2003 |
 
 ## Anl. 8
 <!-- {"label":"Anl. 8","id":"NOR40041341","since":"2002-12-28"} -->
