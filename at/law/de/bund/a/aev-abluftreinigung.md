@@ -50,10 +50,10 @@ language_status: "official"
 - 11. Einsatz von wärme- und säurebeständigen Werkstoffen für Verbrennungsgas- und Kondensatableitungen sowie für Wärmetauscher bei Brennwertfeuerungsanlagen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40164401","since":"2014-08-19","amended_by":"BGBl. II Nr. 201/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40214737","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33b Abs. 2 und 11 WRG 1959 erfasst:
-Toxizität, Antimon, Arsen, Blei, Cadmium, Chrom – Gesamt, Cobalt, Kupfer, Nickel, Quecksilber, Zink, Zinn, Ammonium, Cyanid leicht freisetzbar, Nitrit, Sulfid, Adsorbierbare org. geb. Halogene (AOX), Summe der Kohlenwasserstoffe, Ausblasbare org. geb. Halogene (POX), Phenolindex und Summe der flüchtigen aromat. Kohlenwasserstoffe Benzol, Toluol, Xylole und Ethylbenzol (BTXE).
+Toxizität, Antimon, Arsen, Blei, Cadmium, Chrom – Gesamt, Cobalt, Kupfer, Nickel, Quecksilber, Zink, Zinn, Ammonium, Cyanid leicht freisetzbar, Nitrit, Sulfid, Adsorbierbare org. geb. Halogene (AOX), Kohlenwasserstoff-Index, Ausblasbare org. geb. Halogene (POX), Phenolindex und Summe der flüchtigen aromat. Kohlenwasserstoffe Benzol, Toluol, Xylole und Ethylbenzol (BTXE).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40009273","since":"2001-07-18"} -->
@@ -61,7 +61,7 @@ Toxizität, Antimon, Arsen, Blei, Cadmium, Chrom – Gesamt, Cobalt, Kupfer, Nic
 § 3. Eine Einleitung gemäß § 1 Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Inhaltsstoffe zu beurteilen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40164402","since":"2014-08-19","amended_by":"BGBl. II Nr. 201/2014"} -->
+<!-- {"label":"§ 4","id":"NOR40214738","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -90,31 +90,32 @@ befeuert wird,
 Probenahme frühestens zwei Stunden nach Beginn der Prüfung, Probenahmen als Stichproben, wobei verteilt über den Prüfzeitraum zumindest zwei Stichproben zu ziehen sind,
   - e) bei händisch beschickten Verbrennungsanlagen (Stückholz/Holzbriketts):
 Mengenproportionale Mischprobe mit Probenahme über die gesamte Prüfung oder Teilprobe des gesamten, homogenisierten Kondensates der Prüfung (die Prüfung umfasst zwei Abbrandperioden),
-  - f) Anwendung der Analysenmethoden nach § 7 Abs. 4 AAEV an der unfiltrierten Originalprobe (Bestimmung der Gesamtgehalte),
+  - f) Anwendung der Analysenmethoden gemäß der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, an der unfiltrierten Originalprobe (Bestimmung der Gesamtgehalte),
   - g) kein Messwert für einen der genannten Parameter ist größer als die zugehörige Emissionsbegrenzung nach Anlage A Spalte II,
 - 5. die Verbrennungsgaskanäle, der Wärmetauscher und die Kondensatableitung aus korrosionsbeständigem Werkstoff bestehen,
 - 6. Installierung, Betrieb und Wartung der Verbrennungsanlage nachweislich entsprechend den der Einzelprüfung oder Typenprüfung nach Z 3 zu Grunde liegenden Angaben des Herstellers erfolgen und die Anlage zumindest alle zwei Jahre entsprechend den landesgesetzlichen Rechtsvorschriften über die wiederkehrende Überprüfung von Verbrennungsanlagen geprüft wird und
 - 7. die Ergebnisse der gemäß Z 6 durchzuführenden Überprüfungen dokumentiert und zur jederzeitigen Einsichtnahme durch die Behörde bereitgehalten werden.
-(5) Bei einer Einleitung von wässrigem Kondensat aus der Verdichtung von Luft (§ 1 Abs. 2 Z 4) ist die Überwachung der Beschaffenheit des wässrigen Kondensates lediglich an Hand des Parameters Summe der Kohlenwasserstoffe zulässig. Bei einer derartigen Einleitung gilt die Emissionsbegrenzung für den Parameter Summe der Kohlenwasserstoffe im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung auch als eingehalten, wenn
+(5) Bei einer Einleitung von wässrigem Kondensat aus der Verdichtung von Luft (§ 1 Abs. 2 Z 4) ist die Überwachung der Beschaffenheit des wässrigen Kondensates lediglich an Hand des Parameters Kohlenwasserstoff-Index zulässig. Bei einer derartigen Einleitung gilt die Emissionsbegrenzung für den Parameter Kohlenwasserstoff-Index im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung auch als eingehalten, wenn
 - 1. bei der Luftverdichtung VDL-Verdichteröl (bei einem Kolbenverdichter) oder Turbinenöl (bei einem Schraubenverdichter) eingesetzt wird und
 - 2. in die Kondensatableitung vor der Vereinigung mit sonstigem (Ab)Wasser eine Kondensatreinigungsanlage bestehend aus einem Puffertank und einer Membrananlage eingebaut ist und
 - 3. die Membrananlage der Z 2 nach dem Prinzip der Mikrofiltration mit mikroporösen Membranen einer Trennschärfe von nicht größer als 0,2 mm arbeitet und
 - 4. die Kondensatreinigungsanlage
 nachweislich in zweijährlichen Prüfintervallen durch einen Fachbetrieb oder eine Fachperson auf Zustand und Funktion überprüft wird sowie von einem Sachverständigen oder einer geeigneten Anstalt die Nichtüberschreitung der Emissionsbegrenzung gemäß Anlage A bestätigt wird und
 - 5. bezüglich Betrieb und Wartung der Kondensatreinigungsanlage und der Beseitigung der anfallenden Rückstände schriftliche Aufzeichnungen geführt werden und der Behörde gleichzeitig mit den Ergebnissen der Prüfung nach Z 4 unverzüglich nach deren Vorliegen bekanntgegeben werden.
-(6) Probenahme und Analyse für einen Parameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(6) Probenahme und Analyse für einen Parameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40164403","since":"2014-08-19","amended_by":"BGBl. II Nr. 201/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40214739","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Parameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
 (3) Wenn eine am Tag des In-Kraft-Tretens der Verordnung BGBl. II Nr. 62/2005 rechtmäßig bestehende Einleitung von wässrigem Kondensat aus einer Verbrennungsanlage mit Rückgewinnung von Restwärme aus dem Verbrennungsgas in eine öffentliche Kanalisation den Anforderungen nach § 4 Abs. 4 AEV Abluftreinigung, BGBl. II Nr. 218/2000, entspricht, so gelten die Emissionsbegrenzungen für die Parameter der Anlage A Spalte II im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung als eingehalten (§ 4 Abs. 4).
 (4) § 1 Abs. 1 Z 6 und Z 7, § 1 Abs. 5 Z 4, § 2, § 4 Abs. 2 bis 4, Abs. 5 und die Anlagen A und B in der Fassung der Verordnung BGBl. II Nr. 201/2014 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Wenn eine am Tag des Inkrafttretens der Verordnung BGBl. II Nr. 201/2014 rechtmäßig bestehende Einleitung von wässrigem Kondensat aus einer Verbrennungsanlage mit Rückgewinnung von Restwärme aus dem Verbrennungsgas in eine öffentliche Kanalisation den Anforderungen nach § 4 Abs. 4 AEV Abluftreinigung, BGBl. II Nr. 218/2000, oder BGBl. II Nr. 62/2005, entspricht, so gelten die Emissionsbegrenzungen für die Parameter der Anlage A Spalte II im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung als eingehalten (§ 4 Abs. 4).
+(6) § 2, § 4 Abs. 4 Z 4 lit. f), § 4 Abs. 5 und 6, Anlage A A 1 und A 3 und Anlage A Fußnote g) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40164404","since":"2014-08-19","amended_by":"BGBl. II Nr. 201/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214740","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2**
@@ -123,7 +124,7 @@ nachweislich in zweijährlichen Prüfintervallen durch einen Fachbetrieb oder ei
 | Temperatur | 30 °C | 35 °C |
 | Toxizität |
 | Bakterientoxizität GL | 4 | a) |
-| Fischtoxizität GF | 2 | a) |
+| Fischeitoxizität GF,Ei | 2 | a) |
 | b) |
 | Abfiltrierbare Stoffe | 30 mg/l | 150 mg/l |
 | c) |
@@ -183,8 +184,7 @@ nachweislich in zweijährlichen Prüfintervallen durch einen Fachbetrieb oder ei
 | Adsorbierbare org. | 0,5 mg/l | 0,5 mg/l |
 | geb. Halogene (AOX) |
 | ber. als Cl |
-| Summe der Kohlen- | 5,0 mg/l | 10 mg/l |
-| wasserstoffe |
+| Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 | Ausblasbare org. | 0,1 mg/l | 0,1 mg/l |
 | geb. Halogene (POX) |
 | ber. als Cl |
@@ -201,17 +201,4 @@ nachweislich in zweijährlichen Prüfintervallen durch einen Fachbetrieb oder ei
 - d) Bei biologischer Abwasserreinigung ist die Emissionsbegrenzung nur bei einer Temperatur des Ablaufes der biologischen Stufe der Abwasserreinigungsanlage von größer als 12 °C einzuhalten. Die Abwassertemperatur ist nicht größer als 12 °C, wenn bei fünf gleichmäßig über einen Tag verteilten Messungen der Abwassertemperatur mehr als ein Messwert nicht größer ist als 12 °C.
 - e) Durch Parameter Toxizität begrenzt.
 - f) Bei wässrigem Kondensat aus einer Brennwertfeuerungsanlage, die ausschließlich mit chemisch nicht behandelter Biomasse befeuert wird, ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass dadurch keine Beeinträchtigungen der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage hervorgerufen werden.
-- g) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- oder Kläranlagenbereich festzulegen (ÖNORM B 2503: 2012 08 01).
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40164405","since":"2014-08-19"} -->
-
-**Anlage B**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Toxizität, Antimon, Arsen, Blei, Cadmium, Chrom-Gesamt, Cobalt, Kupfer, Nickel, Quecksilber, Zink, Zinn, Ammonium, Chlorid, Fluorid, Phosphor – Gesamt, Sulfat, Gesamter org. geb. Kohlenstoff (TOC), Chemischer Sauerstoffbedarf (CSB), Biochemischer Sauerstoffbedarf (BSB5), Adsorbierbare org. geb. Halogene (AOX), Summe der Kohlenwasserstoffe und Phenolindex der Anlage A sind an Hand einer nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen.
-- 2. Die Parameter Temperatur, Abfiltrierbare Stoffe, ph-Wert, Cyanid leicht freisetzbar, Nitrit, Sulfid, Sulfit, Ausblasbare org. geb. Halogene (POX) und Summe der flüchtigen aromat. Kohlenwasserstoffe Benzol, Toluol, Xylole und Ethylbenzol (BTXE) der Anlage A sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Emissionsbegrenzungen der Parameter Toxizität, Abfiltrierbare Stoffe, Antimon, Arsen, Blei, Cadmium, Chrom-Gesamt, Cobalt, Kupfer, Nickel, Quecksilber, Zink, Zinn, Phosphor – Gesamt, Gesamter org. geb. Kohlenstoff (TOC), Chemischer Sauerstoffbedarf (CSB), Biochemischer Sauerstoffbedarf (BSB5), Adsorbierbare org. geb. Halogene (AOX), Summe der Kohlenwasserstoffe, Ausblasbare org. geb. Halogene (POX), Phenolindex und Summe der flüchtigen aromat. Kohlenwasserstoffe Benzol, Toluol, Xylole und Ethylbenzol (BTXE) der Anlage A beziehen sich auf Gesamtgehalte.
-- 4. Den Emissionsbegrenzungen der Parameter Antimon und Phosphor – Gesamt der Anlage A liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für einen Parameter Antimon oder Phosphor – Gesamt der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze nicht größer ist als die Emissionsbegrenzung gemäß Anlage A.
-| Parameter | Analysenmethode |
-| Antimon | ÖNORM EN ISO 11885: 2009 11 01 |
-| Phosphor – Gesamt | ÖNORM EN ISO 11885: 2009 11 01 |
+- g) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- oder Kläranlagenbereich festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
