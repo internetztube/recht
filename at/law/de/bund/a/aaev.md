@@ -13,7 +13,7 @@ language_status: "official"
 # Allgemeine Abwasseremissionsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12139515","since":"1996-04-20"} -->
+<!-- {"label":"§ 1","id":"NOR40214691","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Geltungsbereich und Begriffsbestimmungen**
 § 1. (1) Diese Verordnung gilt für die Einleitung von
@@ -29,7 +29,7 @@ in Fließgewässer oder öffentliche Kanalisationen. Die Bestimmungen dieser Ver
   - – atmosphärische Schadstoffe enthält, die nicht durch menschliche Tätigkeiten im Einzugsgebiet jenes Gewässers entstanden sind, zu dem das Niederschlagswasser abfließt;
   - – Schadstoffe enthält, die nicht durch menschliche Tätigkeiten entstanden sind;
 - 2. Niederschlagswasser aus Gebieten mit obertägiger Bergbautätigkeit;
-- 3. untertägig oder obertägig bei Bergbautätigkeiten anfallendem Grundwasser (ÖNORM B 2400, Februar 1986);
+- 3. untertägig oder obertägig bei Bergbautätigkeiten anfallendem Grundwasser (siehe technische Norm betreffend „Hydrologie – Hydrographische Fachausdrücke und Zeichen“ gemäß Anlage A Abschnitt IV der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung);
 - 4. Tiefengrundwasser aus dem Bohrlochbergbau;
 - 5. natürlich anfallendem oder künstlich erschlossenem Thermalwasser;
 - 6. Wasser aus Heilquellen oder Heilmooren (§ 37 WRG 1959)
@@ -89,7 +89,7 @@ Maßzahl für die Beurteilung der Meßergebnisse eines zur Bewertung der Beschaf
 - 24. Kondensation:
 Übergang eines Stoffes aus dem gasförmigen in den flüssigen Aggregatzustand bei Überschreiten der Sättigungsdichte seines Dampfes infolge Abkühlung bis zur Kondensationstemperatur oder infolge Druckerhöhung.
 - 25. Wäßriges Kondensat:
-Bei der Kondensation von Wasserdampf entstehendes Wasser ausgenommen Niederschlagswasser im Sinne der ÖNORM B 2400, Februar 1986. Bei der Trocknung von Stoffen im Zuge eines Aufbereitungs-, Veredelungs-, (Weiter)Verarbeitungs-, Produktions- oder Verwertungsprozesses oder bei der thermischen Behandlung von Abwasser (zB Eindampfung) entstehendes wäßriges Kondensat wird jenem Abwasserherkunftsbereich zugeordnet, dem der Prozeß angehört oder in dem es anfällt.
+Bei der Kondensation von Wasserdampf entstehendes Wasser ausgenommen Niederschlagswasser im Sinne der technischen Norm betreffend „Hydrologie – Hydrographische Fachausdrücke und Zeichen“ gemäß Anlage A Abschnitt IV der MVW. Bei der Trocknung von Stoffen im Zuge eines Aufbereitungs-, Veredelungs-, (Weiter)Verarbeitungs-, Produktions- oder Verwertungsprozesses oder bei der thermischen Behandlung von Abwasser (zB Eindampfung) entstehendes wäßriges Kondensat wird jenem Abwasserherkunftsbereich zugeordnet, dem der Prozeß angehört oder in dem es anfällt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12139516","since":"1996-04-20"} -->
@@ -248,7 +248,7 @@ bezieht sich auf die Beschaffenheit des Abwassers im Ablauf der Teilstromreinigu
 (2) Sofern in einer Verordnung nach § 4 Abs. 3 nichts anderes bestimmt ist, gilt auch für die Anwendung der Emissionsbegrenzungen einer derartigen Verordnung bei der Festlegung des Maßes der Wasserbenutzung Abs. 1.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12139521","since":"1996-04-20"} -->
+<!-- {"label":"§ 7","id":"NOR40214692","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Überwachung der Begrenzungen für Abwasseremissionen**
 § 7. (1) Ein(e) Emissionswert(begrenzung) für einen gemäß § 4 Abs. 1 maßgeblichen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -262,7 +262,7 @@ bezieht sich auf die Beschaffenheit des Abwassers im Ablauf der Teilstromreinigu
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2.1 bis 2.4, 3, 4 oder Nr. 6 bis 42 der Anlage A ermittelt, der größer ist als der Emissionswert jedoch nicht größer als dessen 1,5faches, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter „Temperatur“ und „pH-Wert“ gilt Abs. 2 sinngemäß.
 - 3. Abs. 2 Z 5 gilt auch bei der Fremdüberwachung.
-(4) Probenahme, Probenbehandlung, Analyse und – soweit erforderlich – Abwassermengenmessung für einen gemäß § 4 Abs. 1 maßgeblichen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung nach den in Anlage C enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme, Probenbehandlung, Analyse und – soweit erforderlich – Abwassermengenmessung für einen gemäß § 4 Abs. 1 maßgeblichen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen.
 (5) Für Abwasser eines Herkunftsbereiches des § 4 Abs. 2 werden die Festlegungen für die Überwachung der maßgeblichen Abwasserparameter in der jeweiligen Verordnung nach § 4 Abs. 3 getroffen. Enthält eine derartige Verordnung keine diesbezüglichen Festlegungen, so gelten auch für sie die Festlegungen der Abs. 1 bis 4. Diese sind auch auf einen maßgeblichen Abwasserparameter anzuwenden, der in einer Verordnung nach § 4 Abs. 3, nicht aber in Anlage A genannt ist.
 (6) Im Falle der individuellen Beurteilung gemäß § 4 Abs. 4 sind die Abs. 1 bis 4 sinngemäß anzuwenden.
 (7) Überwachung von Abwassermischungen:
@@ -286,14 +286,15 @@ bezieht sich auf die Beschaffenheit des Abwassers im Ablauf der Teilstromreinigu
 (4) Für eine rechtmäßig bestehende Einleitung einer Abwassermischung, die gemäß § 4 Abs. 5 Z 1 (Zuordnung) beurteilt werden kann, gilt je nach Zuordnung entweder Anlage D oder die in der maßgeblichen Verordnung nach § 4 Abs. 3 vorgesehene Anpassungsregelung. Muß die Abwassermischung gemäß § 4 Abs. 5 Z 2 oder 3 (Mischungsrechnung oder individuelle Festlegung) beurteilt werden, so beginnt die Anpassung mit der kürzesten in den maßgeblichen Verordnungen nach § 4 Abs. 3 festgelegten Frist oder der in Anlage D festgelegten Frist, wenn alle für die Abwassermischung maßgeblichen Verordnungen nach § 4 Abs. 3 in Kraft getreten sind. Wird bei einem Teilstrom einer Abwassermischung die Emissionsbegrenzung für einen maßgeblichen gefährlichen Abwasserinhaltsstoff nach § 4 Abs. 7 Z 1 festgelegt, so ist auch die Anpassungsregelung der für den Teilstrom geltenden Verordnung nach § 4 Abs. 3 anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40200955","since":"2018-04-07","amended_by":"BGBl. II Nr. 63/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40214693","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Inkrafttreten**
 § 9. (1) Die Verordnung über die Allgemeine Begrenzung von Abwasseremissionen in Fließgewässer und öffentliche Kanalisationen, BGBl. Nr. 179/1991, sowie der Abschnitt I des BGBl. Nr. 537/1993 treten mit Inkrafttreten dieser Verordnung außer Kraft.
 (2) § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 63/2018 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(3) § 1 Abs. 2 Z 3, § 1 Abs. 3 Z 25, § 7 Abs. 4, Anlage A Pkt. 2.4, Pkt. 30 und Pkt. 38, Anlage A Fußnoten aa), c Z 1 und Z 2, d und Anlage B Pkt. 38 in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage C außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12139524","since":"1996-04-20"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214694","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **ANLAGE A**
 **Emissionsbegrenzungen gemäß § 4**
@@ -304,7 +305,7 @@ bezieht sich auf die Beschaffenheit des Abwassers im Ablauf der Teilstromreinigu
 | 2.1 | Algentoxizität GA | a) | – |
 | 2.2 | Bakterientoxizität GL | a) | – |
 | 2.3 | Daphnientoxizität GD | a) | – |
-| 2.4 | Fischtoxizität GF | 2 b) | – |
+| 2.4 | Fischeitoxizität GF,Ei | 2 b) | – |
 | 2.5 | Beeinträchtigung der biologischen Abbauvorgänge | – | c) |
 | 3. | Abfiltrierbare Stoffe | 30 mg/l 50 mg/l bei betrieblichen Abwässern mit vorwiegend ungelösten anorganischen Stoffen | keine Beeinträchtigungen des Betriebes von Kanalisations- und Abwasserreinigungsanlagen |
 | 4. | Absetzbare Stoffe | 0,3 ml/l | 10 ml/l oder keine den Kanalisationsbetrieb beeinträchtigende Ablagerungen |
@@ -334,7 +335,7 @@ bezieht sich auf die Beschaffenheit des Abwassers im Ablauf der Teilstromreinigu
 | 27. | Nitrat ber. als N | a) | – |
 | 28. | Nitrit ber. als N | 1,0 mg/l | 10 mg/l |
 | 29. | Gesamt-Phosphor ber. als P | 2 mg/l e) | – |
-| 30. | Sulfat ber. als SO4 | a) | 200 mg/l, im Einzelfall nach Baustoffen und Mischungsverhältnissen im Kanal höhere Werte zulässig (ÖNORM B 2503, Sept. 1992) |
+| 30. | Sulfat ber. als SO4 | a) | 200 mg/l, aa) |
 | 31. | Sulfid ber. als S | 0,1 mg/l | 1,0 mg/l |
 | 32. | Sulfit ber. als SO3 | 1,0 mg/l | 10 mg/l |
 | A.3Organische Parameter |
@@ -343,22 +344,23 @@ bezieht sich auf die Beschaffenheit des Abwassers im Ablauf der Teilstromreinigu
 | 35. | Biochem. Sauerstoffbedarf, BSB5 ber. als O2 | 20 mg/l | – |
 | 36. | Adsorb. org. geb. Halogene, (AOX) ber. als Cl | 0,5 mg/l | 0,5 mg/l |
 | 37. | Schwerflüchtige lipophile Stoffe | 20 mg/l | 100 mg/l |
-| 38. | Summe d. Kohlenwasserstoffe | 10 mg/l | 20 mg/l |
+| 38. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 | 39. | Ausblasbare org. geb. Halogene (POX), ber. als Cl | 0,1 mg/l | 0,1 mg/l |
 | 40. | Phenolindex ber. als Phenol | 0,1 mg/l | 10 mg/l |
 | 41. | Summe anion. und nichtion Tenside | 1,0 mg/l | keine nachteilige Beeinflussung des Kanal- und Klärbetriebes |
 | 42. | Summe d. flücht. aromat. Kohlenwasserstoffe Benzol, Toluol und Xylole (BTX) | 0,1 mg/l | 0,1 mg/l |
 - a) Im Bedarfsfall festlegen.
+- aa) Im Einzelfall sind je nach Baustoffen und Mischungsverhältnissen im Kanal höhere Werte zulässig (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - b) Im Rahmen der Fremdüberwachung gemäß § 7 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 7 Abs. 2 einzusetzen.
 - c) Eine Abwassereinleitung in eine öffentliche Kanalisation darf keine Beeinträchtigungen der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage hervorrufen. Eine Beeinträchtigung biologischer Abbauvorgänge ist gegeben, wenn
-  - 1. das Abwasser im Sauerstoffverbrauchshemmtest nach ÖNORM EN ISO 8192 Methode B eine Hemmung des Sauerstoffverbrauches von größer als 50% aufweist oder
-  - 2. das Abwasser im Nitrifikationshemmtest nach ÖNORM EN ISO 9509 eine Hemmung der Nitrifikationsvorgänge von größer als 50% aufweist.
+  - 1. das Abwasser im Sauerstoffverbrauchshemmtest nach der Methode betreffend „Toxizität – Hemmung des Sauerstoffverbrauchs“ gemäß Anlage A Abschnitt II der MVW eine Hemmung des Sauerstoffverbrauches von größer als 50% aufweist oder
+  - 2. das Abwasser im Nitrifikationshemmtest nach der Methode betreffend „Toxizität – Hemmung der Nitrifikation“ gemäß Anlage A Abschnitt II der MVW eine Hemmung der Nitrifikationsvorgänge von größer als 50% aufweist.
 Liegt bei einem Versuch gemäß Z 1 oder 2 das Versuchsergebnis unter dem jeweils genannten Kriterium, ohne daß der Verdacht der Beeinträchtigung der biologischen Abbauvorgänge in der Abwasserreinigungsanlage ausgeräumt werden kann, so ist mittels Bestätigungstest das Ergebnis des Versuches gemäß Z 1 oder 2 abzusichern. Die Einzelheiten dieses Bestätigungstestes sind von der Wasserrechtsbehörde unter Berücksichtigung der Gegebenheiten der Abwassereinleitung derart festzulegen, daß Aussagen über die langfristige Beeinträchtigung des Abbauvermögens und der Wachstumsverhältnisse der von der Einleitung betroffenen Biozönose der öffentlichen Abwasserreinigungsanlage gewonnen werden können.
-- d) Im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festlegen.
+- d) Im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festlegen.
 - e) Im Einzugsgebiet von nationalen oder internationalen Seen ist die Anforderung auf wenigstens 1 mg/l zu verschärfen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12139525","since":"1996-04-20"} -->
+<!-- {"label":"Anl. 2","id":"NOR40214695","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **ANLAGE B**
 Für folgende gefährliche Abwasserinhaltsstoffe ist die Frist gemäß § 33b Abs. 2 und 3 WRG 1959 mit fünf Jahren festzulegen:
@@ -383,134 +385,10 @@ Für folgende gefährliche Abwasserinhaltsstoffe ist die Frist gemäß § 33b Ab
 | 28 | Nitrit |
 | 31 | Sulfid |
 | 36 | Adsorb. org. geb. Halogene |
-| 38 | Summe der Kohlenwasserstoffe |
+| 38 | Kohlenwasserstoff-Index |
 | 39 | Ausblasb. org. geb. Halogene |
 | 40 | Phenolindex |
 | 42 | Summe der flücht. aromatischen Kohlenwasserstoffe Benzol, Toluol und Xylole (BTX) |
-
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12139526","since":"1996-04-20"} -->
-
-**ANLAGE C**
-**Methodenvorschriften gemäß § 7**
-1. Die Entnahme einer Abwasserprobe aus einem Abwasserstrom hat an einer Stelle zu erfolgen, an der die entnommene Probe repräsentativ ist für die Beschaffenheit des Gesamtabwassers oder an der durch äußere technische Maßnahmen die Repräsentativität der Probe für den Gesamtabwasserstrom sichergestellt werden kann. Für einen rasch veränderlichen Parameter, der nicht unmittelbar nach der Probenahme untersucht wird, sind Probenkonservierungsmaßnahmen vorzusehen. Die gemäß § 1 Abs. 3 Z 6 erforderliche Messung des zu beprobenden Abwasservolumenstromes sowie die Probenahme und Probenbehandlung (Konservierung, Homogenisierung) sind entsprechend den nachstehend genannten Methodenvorschriften durchzuführen:
-| Abwassermengenmessung | DIN 19559, Juli 1983 ÖNORM B 2402, Juli 1987 ÖNORM M 5880, Juli 1981 |
-| Probenahme von Abwasser | ÖNORM EN 25667 T.1/2, Jan.1994 ÖNORM M 6258, Jan.1992 |
-| Probenkonservierung | ÖNORM EN ISO 5667-3, Febr.1996 |
-| Homogenisierung von Wasserproben für jene Parameter, bei denen der Gesamtgehalt bestimmt wird. | DIN 38402 A30, Juli 1986 |
-2. Konzentrationen und Frachten von Abwasserinhaltsstoffen (Eigenschaften) der Anlage A sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen.
-3. Ausgenommen von Z 2 sind die Parameter Nr. 1, 3, 4, 5, 12, 21, 22, 25, 28, 31, 32, 39 und 42 der Anlage A; bei diesen Abwasserinhaltsstoffen (Eigenschaften) sind Stichproben zu ziehen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen. Konzentrationen und Frachten sind gleichfalls mengenproportional (in Ausnahmefällen zeitproportional) zu ermitteln.
-4. Die Parameter Nr. 3 und 4, Nr. 6 bis 11, Nr. 13 bis 20, Nr. 29 sowie Nr. 33 bis 40 und 42 der Anlage A beziehen sich auf den Gehalt in der unfiltrierten Originalprobe (Gesamtgehalt).
-5. Der BSB5 (Par. Nr. 35 der Anlage A) ist mit Nitrifikationshemmung zu bestimmen.
-6. Bei der Durchführung einer Prüfung auf Beeinträchtigung biologischer Abbauvorgänge durch eine Abwassereinleitung [Anlage A Fußnote c) Z 1 und 2] ist auf das Mischungsverhältnis in der öffentlichen Kanalisation bzw. der öffentlichen Abwasserreinigungsanlage sowie auf die Leistungsfähigkeit, das Adaptionsvermögen und das Abbauvermögen für Hemmstoffe der von der Abwassereinleitung betroffenen Biozönose der öffentlichen Abwasserreinigungsanlage Bedacht zu nehmen.
-7. Qualitätssicherung
-7.1 Zur Sicherung einer gleichbleibend guten Qualität der Eigenüberwachung hat der Wasserberechtigte oder sein Beauftragter (§ 1 Abs. 3 Z 7) sicherzustellen, daß die Messungen im Rahmen der Eigenüberwachung von einer verantwortlichen Person durchgeführt werden, die verwendeten Meßmethoden dokumentiert werden und in regelmäßig wiederkehrenden Intervallen von einer sachkundigen Anstalt oder Person, welche nachgewiesenermaßen über ein Qualitätssicherungssystem verfügt, überprüft werden.
-7.2 Institute, die Messungen der Abwasserbeschaffenheit im Rahmen der Fremdüberwachung durchführen, haben laufend ein Qualitätssicherungssystem zu betreiben. Das Qualitätssicherungssystem ist in einem Qualitätssicherungshandbuch festzuhalten. Die Erstellung und Weiterführung des Qualitätssicherungshandbuches hat unter Zugrundelegung der ÖNORM EN 45001, Juni 1990 zu erfolgen. Die laufende Einhaltung der im Qualitätssicherungshandbuch getroffenen Festlegungen, insbesondere das Arbeiten nach validierten Analysenmethoden, ist zu gewährleisten.
-8. Analysenmethoden
-8.1 Den Emissionsbegrenzungen des Parameters Nr. 2 der Anlage A liegen die folgenden Analysenmethoden zugrunde. Für die Bestimmung des Parameters Nr. 2.5 kann eine abweichende Methode verwendet werden, wenn dargelegt wird, daß diese Methode bezüglich des Nachweises der Beeinträchtigung biologischer Abbauvorgänge eine gleichwertige Aussagekraft besitzt wie die genormten Methoden.
-8.2 Den Emissionsbegrenzungen der Parameter Nr. 1 sowie Nr. 3 bis 42 der Anlage A liegen folgende oder gleichwertige Analysenmethoden zugrunde. Im Rahmen der Eigenüberwachung gilt für einen Parameter Nr. 1 sowie Nr. 3 bis 42 der Anlage A eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als der Emissionswert; im Rahmen der Fremdüberwachung gilt die Analysenmethode als gleichwertig, wenn sie den Anforderungen der DIN 38402-A71, März 1987 entspricht.
-| Nr. | Parameter | Analysenmethode |
-| 1 | Temperatur | DIN 38404-C4, Dez. 1976 |
-| ÖNORM M 6616, März 1994 |
-| 2 | Toxizität |
-| 2.1 | Algentoxizität GA | DIN 38412-L33, März 1991 |
-| 2.2 | Bakterientoxizität | DIN 38412-L34, März 1991 |
-| (Leuchtbakterien) | in Verbindung mit |
-| GL | DIN 38412-L341, Okt.1993 |
-| ÖNORM M 6609, Juni 1993 |
-| 2.3 | Daphnientoxizität GD | ÖNORM EN 26341 |
-| ÖNORM M 6264, Jan. 1984 |
-| 2.4 | Fischtoxizität GF | ÖNORM M 6263 Teil 1 oder 2, |
-| Nov. 1987 |
-| 2.5 | Beeinträchtigung biologischer Abbauvorgänge |
-| Hemmung des Sauerstoffverbrauches | ÖNORM EN ISO 8192-B, März 1995 |
-| Hemmung der Nitrifikation | ÖNORM EN ISO 9509, März 1995 |
-| 3 | Abfiltrierbare | DIN 38409-H2, März 1987 |
-| Stoffe | Membranfiltration 0,45 µm |
-| 4 | Absetzbare Stoffe | DIN 38409-H9, Juli 1980 |
-| ÖNORM M 6271, Mai 1985 |
-| 5 | pH-Wert | DIN 38404-C5, Jänner 1984 |
-| 6 | Aluminium | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt.1991 |
-| 7 | Arsen | DIN 38405-D18, Sept.1985 |
-| Aufschluß gemäß Punkt10.1 |
-| zweimalige H2O2-Zugabe |
-| ÖNORM EN 26595, Juni 1993 |
-| Aufschluß gemäß Anhang A.1 |
-| zweimalige H2O2-Zugabe |
-| 8 | Barium | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 9 | Blei | DIN 38406-E6, Mai 1981 |
-| ÖNORM ISO 8288, Jan. 1988 |
-| 10 | Cadmium | ÖNORM EN ISO 5961, Juli 1995 |
-| 11 | Chrom | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 12 | Chrom VI | DIN 38405-D24, Mai 1987 |
-| ÖNORM M 6288, Okt. 1991 |
-| 13 | Cobalt | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 14 | Eisen | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 15 | Kupfer | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 16 | Nickel | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 17 | Quecksilber | ÖNORM EN 1483 |
-| ÖNORM ISO 5666/1, Okt. 1984 |
-| 18 | Silber | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 19 | Zink | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 20 | Zinn | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Okt. 1991 |
-| 21 | Freies Chlor | DIN 38408-G4, Juni 1984 |
-| ÖNORM M 6256, Nov. 1985 |
-| 22 | Gesamtchlor | DIN 38408-G4, Juni 1984 |
-| ÖNORM M 6256, Nov. 1985 |
-| 23 | Ammonium-Stickstoff | DIN 38406-E5, Okt. 1983 |
-| ÖNORM M 6242, Sept. 1989 |
-| 24 | Chlorid | DIN 38405-D20, Sept. 1991 |
-| ÖNORM M 6289, Mai 1991 |
-| 25 | Cyanid, leicht freisetzbar | DIN 38405-D13, Febr. 1981 |
-| ÖNORM M 6285, Dez. 1988 |
-| 26 | Fluorid | DIN 38405-D4-1, Juli 1985 |
-| ÖNORM M 6607, Sept.1992 |
-| 27 | Nitrat-Stickstoff | DIN 38405-D20, Sept.1991 |
-| 28 | Nitrit-Stickstoff | DIN 38405-D20, Sept. 1991 |
-| ÖNORM EN 26777, Mai 1993 |
-| 29 | Gesamtphosphor | DIN 38405-D11, Okt. 1983 |
-| Aufschluß nach Punkt 8.5.1 |
-| ÖNORM M 6237, Nov. 1986 |
-| Aufschluß nach Punkt 6.4.1.1 |
-| 30 | Sulfat | DIN 38405-D20, Sept. 1991 |
-| 31 | Sulfid | DIN 38405-D26, April 1989 |
-| ÖNORM M 6615, März 1994 |
-| 32 | Sulfit | ÖNORM EN ISO 10304-3 |
-| 33 | Gesamter org. geb. Kohlenstoff | ÖNORM EN 1484 |
-| ÖNORM M 6284, Jänner 1988 |
-| 34 | Chemischer Sauerstoffbedarf | DIN 38409-H41, Dez. 1980 |
-| ÖNORM M 6265, März 1991 |
-| 35 | Biochemischer Sauerstoffbedarf in fünf Tagen | ÖNORM EN 1899-1, |
-| ÖNORM M 6277, Febr. 1991 |
-| mit Nitrifikationshemmung |
-| 36 | Adsorbierbare org. gebundene Halogene AOX | ÖNORM EN 1485 |
-| ÖNORM M 6275, Nov. 1987 |
-| 37 | Schwerflüchtige, lipophile Stoffe | DIN 38409-H17, Mai 1981 |
-| 38 | Summe der Kohlenwasserstoffe | DIN 38409-H18, Febr. 1981 |
-| 39 | Ausblasbare org. geb. Halogene (POX) | DIN 38409-H14, März 1985 |
-| Abschn. 8.2.1 |
-| ÖNORM M 6275, Nov. 1987 |
-| Abschn. 7.2.2 |
-| 40 | Phenolindex | DIN 38409-H16-2, Juni 1984 |
-| ÖNORM M 6286/B, Sept. 1988 |
-| 41 | Summe der anion. und nichtion. Tenside |
-| 41.1 | Anionische Tenside | ÖNORM EN 903, März 1994 |
-| 41.2 | Nichtionische Tenside | DIN 38409-H23, Mai 1980 |
-| ÖNORM M 6253 T.2, Sept. 1986 |
-| 42 | Summe der flücht. aromat. Kohlenwasserstoffe Benzol, Toluol und Xylole (BTX) | DIN 38407-F9, Mai 1991 |
-Die genormten Methodenvorschriften können bezogen werden bei:
-Österreichisches Normungsinstitut
-Heinestraße 38, A-1021 Wien 2
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR12139527","since":"1996-04-20"} -->
