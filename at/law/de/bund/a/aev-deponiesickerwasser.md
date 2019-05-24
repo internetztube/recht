@@ -52,10 +52,10 @@ gebildet wird.
 - 5. vom Sickerwasser gesonderte Erfassung und Verwertung der bei der Sickerwasserreinigung anfallenden Rückstände oder deren externe Entsorgung (Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40041283","since":"2004-05-28"} -->
+<!-- {"label":"§ 2","id":"NOR40214798","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. (1) Durch nachstehend genannte Parameter des Anhangs A werden gefährliche Sickerwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
-Toxizität (Nr. 1), Abfiltrierbare Stoffe (Nr. 2), Arsen (Nr. 4), Blei (Nr. 5), Cadmium (Nr. 6), Chrom-Gesamt (Nr. 7), Kupfer (Nr. 8), Nickel (Nr. 9), Quecksilber (Nr. 10), Zink (Nr. 11), Ammonium (Nr. 12), Ammoniak (Nr. 13), Nitrit (Nr. 16), Sulfid (Nr. 17), TOC (Nr. 18), CSB (Nr. 19), AOX (Nr. 21), Summe der Kohlenwasserstoffe (Nr. 22) und BTXE (Nr. 23).
+Toxizität (Nr. 1), Abfiltrierbare Stoffe (Nr. 2), Arsen (Nr. 4), Blei (Nr. 5), Cadmium (Nr. 6), Chrom-Gesamt (Nr. 7), Kupfer (Nr. 8), Nickel (Nr. 9), Quecksilber (Nr. 10), Zink (Nr. 11), Ammonium (Nr. 12), Ammoniak (Nr. 13), Nitrit (Nr. 16), Sulfid (Nr. 17), TOC (Nr. 18), CSB (Nr. 19), AOX (Nr. 21), Kohlenwasserstoff-Index (Nr. 22) und BTXE (Nr. 23).
 (2) Für eine Einleitung gemäß § 1 Abs. 3 gilt § 5 AAEV.
 
 ## § 3
@@ -64,7 +64,7 @@ Toxizität (Nr. 1), Abfiltrierbare Stoffe (Nr. 2), Arsen (Nr. 4), Blei (Nr. 5), 
 § 3. Eine Einleitung gemäß § 1 Abs. 2 oder 3 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Sickerwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40041285","since":"2004-05-28"} -->
+<!-- {"label":"§ 4","id":"NOR40214799","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter des Anhangs A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -73,17 +73,18 @@ Toxizität (Nr. 1), Abfiltrierbare Stoffe (Nr. 2), Arsen (Nr. 4), Blei (Nr. 5), 
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Messwert eines Parameters Nr. 1, 2 oder 4 bis 23 des Anhangs A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, gilt die Emissionsbegrenzung als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für den Parameter pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Parameter des Anhangs A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anhang B enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Parameter des Anhangs A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 (5) Für eine Einleitung gemäß § 1 Abs. 3 gilt bezüglich Eigen- und Fremdüberwachung § 7 AAEV.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40041286","since":"2004-05-28"} -->
+<!-- {"label":"§ 5","id":"NOR40214800","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2 oder 3 hat innerhalb von fünf Jahren den Emissionsbegrenzungen des Anhangs A zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach Ablauf des Tages der Kundmachung in Kraft. Die Verordnung über die Begrenzung von Sickerwasseremissionen aus Abfalldeponien, BGBl. Nr. 613/1992, sowie Abschnitt X der Verordnung BGBl. Nr. 537/1993 treten mit In-Kraft-Treten dieser Verordnung außer Kraft.
+(3) § 2 Abs. 1, § 4 Abs. 4, Anhang A Pkt. 1.4, Pkt. 22, Anhang A Fußnoten b), e) und i) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40041287","since":"2004-05-28"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214801","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang A**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2**
@@ -93,7 +94,7 @@ Toxizität (Nr. 1), Abfiltrierbare Stoffe (Nr. 2), Arsen (Nr. 4), Blei (Nr. 5), 
 | 1.1 | Algentoxizität GA | 8 | a) |
 | 1.2 | Bakterientoxizität GL | 4 | a) |
 | 1.3 | Daphnientoxizität GD | 4 | a) |
-| 1.4 | Fischtoxizität GF | 2 | a) |
+| 1.4 | Fischeitoxizität GF,Ei | 2 | a) |
 | b) |
 | 2. | Abfiltrierbare Stoffe | 20 mg/l | 100 mg/l |
 | c) | d) |
@@ -144,58 +145,19 @@ Toxizität (Nr. 1), Abfiltrierbare Stoffe (Nr. 2), Arsen (Nr. 4), Blei (Nr. 5), 
 | 21. | Adsorbierbare org. | 0,5 mg/l | 0,5 mg/l |
 | geb. Halogene AOX |
 | ber. als Cl |
-| 22. | Summe der | 5,0 mg/l | 15 mg/l |
-| Kohlenwasserstoffe |
+| 22. | Kohlenwasserstoff-Index | 5,0 mg/l | 15 mg/l |
 | 23. | Summe der flüchtigen | 0,1 mg/l | 0,5 mg/l |
 | aromatischen Kohlenwasserstoffe |
 | Benzol, Toluol, Xylole und |
 | Ethylbenzol BTXE |
 | j) |
 - a) Eine Einleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage verursachen (siehe AAEV Anhang A).
-- b) Der Parameter GF ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Sickerwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Sickerwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - d) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass es nicht zu Ablagerungen auf Grund der Einleitung gemäß § 1 Abs. 2 kommt, die den Betrieb der öffentlichen Kanalisations- oder Abwasserreinigungsanlage stören.
-- e) Bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Emissionsbegrenzung zu verschärfen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“, Februar 1999). Bei Einsatz von ungeschützten zementgebundenen Werkstoffen im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage gilt für NH4-N eine Emissionsbegrenzung von 50 mg/l und für NH3-N eine Emissionsbegrenzung von 5,0 mg/l.
+- e) Bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Emissionsbegrenzung zu verschärfen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW). Bei Einsatz von ungeschützten zementgebundenen Werkstoffen im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage gilt für NH4-N eine Emissionsbegrenzung von 50 mg/l und für NH3-N eine Emissionsbegrenzung von 5,0 mg/l.
 - f) Die Emissionsbegrenzung ist durch den Parameter Toxizität festgelegt.
 - g) Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - h) Für die Überwachung der Sickerwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
-- i) Die Einleitung von Sickerwasser gemäß § 1 Abs. 2 ist nur zulässig, wenn für die Gesamtheit der Inhaltsstoffe des Sickerwassers ein biologischer Abbaugrad von zumindest 75% (65% bei Sickerwasser aus Deponien gemäß § 1 Abs. 2 Z 2 oder 3) im Abbautest nachgewiesen wird. Die Anforderung für den biologischen Abbaugrad gilt nicht, wenn das Sickerwasser vor der Einleitung in die öffentliche Kanalisation einer Reinigung unterzogen wird, sodass es danach einen TOC-Gehalt von nicht größer als 120 mg/l und einen CSB-Gehalt von nicht größer als 300 mg/l aufweist.
+- i) Die Einleitung von Sickerwasser gemäß § 1 Abs. 2 ist nur zulässig, wenn für die Gesamtheit der Inhaltsstoffe des Sickerwassers ein biologischer Abbaugrad von zumindest 75% (65% bei Sickerwasser aus Deponien gemäß § 1 Abs. 2 Z 2 oder 3) im Abbautest nachgewiesen wird. Die Anforderung für den biologischen Abbaugrad gilt nicht, wenn das Sickerwasser vor der Einleitung in die öffentliche Kanalisation einer Reinigung unterzogen wird, sodass es danach einen TOC-Gehalt von nicht größer als 120 mg/l und einen CSB-Gehalt von nicht größer als 300 mg/l aufweist. Die Bestimmung der aeroben biologischen Abbaubarkeit hat mit der Methode betreffend „Abbaubarkeit – Zahn-Wellens-Verfahren“ gemäß Anlage A Abschnitt II der MVW zu erfolgen.
 - j) Die Vorschreibung der Emissionsbegrenzung ist bei Sickerwasser aus Deponien gemäß § 1 Abs. 2 Z 2 und 3 nicht erforderlich.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40041288","since":"2004-05-28"} -->
-
-**Anhang B**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 1, 4 bis 15 und 18 bis 23 des Anhangs A sind an Hand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen. Bei diskontinuierlicher Entleerung eines Stapel- oder Transportbehälters gilt die Stichprobe als mengenproportionale Probenahme für das entleerte Sickerwasservolumen.
-- 2. Die Parameter Nr. 2, 3, 16 und 17 des Anhangs A sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobennahmen sind in Abhängigkeit vom Abflussverhalten der Sickerwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Emissionsbegrenzungen der Parameter Nr. 1, 2, 4 bis 11, 15 und 18 bis 23 des Anhangs A beziehen sich auf Gesamtgehalte.
-- 4. Analysenmethoden
-- 4.1 Der Emissionsbegrenzung des Parameters Nr. 13 des Anhangs A liegt folgende oder gleichwertige Analysenmethode zugrunde. Für den Parameter Nr. 13 des Anhangs A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als die Emissionsbegrenzung.
-| Nr. | Parameter | Analysenmethode |
-| 13 | Ammoniak-Stickstoff | ÖNORM ISO 5664, Dezember 1986 |
-| oder aus dem |
-| Dissoziationsgleichgewicht |
-| berechnen |
-- 4.2 Die Bestimmung der aeroben biologischen Abbaubarkeit der durch die Parameter TOC und CSB der Spalte II des Anhangs A (Nr. 18 und 19) erfassten Sickerwasserinhaltsstoffe hat mit der folgenden Analysenmethode zu erfolgen:
-| Nr. Parameter | Analysenmethode |
-| Bestimmung der aeroben | ÖNORM EN ISO 9888, |
-| biologischen Abbaubarkeit | September 1999 |
-| modifizierter Zahn-Wellens-Test |
-| durchgeführt an der filtrierten |
-| mengenproportionalen |
-| Tagesmischprobe. Als Inoculum ist |
-| die Biomasse der von der Einleitung |
-| betroffenen öffentlichen |
-| Abwasserreinigungsanlage mit 1 g/l |
-| Trockenmasse im Testansatz zu |
-| verwenden. Die Anfangskonzentration |
-| für TOC und CSB (filtriert) zu |
-| Testbeginn ist gemäß Kap. 4 |
-| einzustellen. Die Abbaubarkeit |
-| (ausgedrückt als |
-| Mindestabbauleistung) bezieht sich |
-| auf die Anfangs- bzw. |
-| Endkonzentration für TOC oder CSB |
-| (filtriert) zu Testbeginn bzw. zu |
-| Testende. |

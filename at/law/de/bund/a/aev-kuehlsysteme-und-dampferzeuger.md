@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus Kühlsystemen und Dampferzeugern
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40041289","since":"2004-05-28"} -->
+<!-- {"label":"§ 1","id":"NOR40214981","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 1. (1) Im Sinne dieser Verordnung ist:
 - 1. Kühlung: Temperaturerniedrigung eines Stoffes (Kühlmedium) durch Wärmeübertragung auf einen anderen Stoff mit geringerer Temperatur (Kühlmittel).
@@ -34,7 +34,7 @@ Nachstehend genannte Stoffe dürfen nicht eingeleitet werden:
 - 3. metallorganische Verbindungen;
 - 4. Merkaptobenzthiazol und Isothiazole;
 - 5. Nitrite;
-- 6. organische Arbeits- und Hilfsstoffe, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von nicht größer als 80% nach einer Testdauer von 28 Tagen aufweisen (ÖNORM EN ISO 7827 „Bestimmung der vollständigen aeroben biologischen Abbaubarkeit organischer Stoffe in einem wässrigen Medium“, Februar 1996) ausgenommen Phosphonate und Polycarboxylate;
+- 6. organische Arbeits- und Hilfsstoffe, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von nicht größer als 80% nach einer Testdauer von 28 Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung) ausgenommen Phosphonate und Polycarboxylate;
 - 7. Biozide aus der kontinuierlichen Bekämpfung von Organismenwachstum ausgenommen Persauerstoffverbindungen (zB Wasserstoffperoxid, Ozon);
 - 8. Biozide aus der diskontinuierlichen Bekämpfung von Organismenwachstum (Stoßbehandlung) ausgenommen Chlor, Brom, chlor- oder bromhaltige oder -abspaltende Biozide, Glutardialdehyd oder Persauerstoffverbindungen.
 Das Einleitungsverbot für Stoffe der Z 1 bis 8 gilt als eingehalten, wenn nachgewiesen wird, dass die für ein Durchlaufkühlsystem verwendeten Arbeits- und Hilfsstoffe die Stoffe der Z 1 bis 8 nicht enthalten.
@@ -72,7 +72,7 @@ von Dampferzeugern in ein Fließgewässer oder eine öffentliche Kanalisation si
     - – Kühlwasserableitung während der Stoßbehandlung und
     - – kontinuierlichen Einsatz von Bioziden ausgenommen von Persauerstoffverbindungen,
 Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Biozide,
-  - h) bei Erfordernis des Einsatzes von organischen Arbeits- oder Hilfsstoffen, insbesondere von Dispergierungs- oder Härtestabilisierungsmitteln, Anwendung solcher nicht toxischer Substanzen, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von größer als 80% nach einer Testdauer von 28 Tagen aufweisen (ÖNORM EN ISO 7827 „Bestimmung der vollständigen aeroben biologischen Abbaubarkeit organischer Stoffe in einem wässrigen Medium“, Februar 1996); Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Stoffe,
+  - h) bei Erfordernis des Einsatzes von organischen Arbeits- oder Hilfsstoffen, insbesondere von Dispergierungs- oder Härtestabilisierungsmitteln, Anwendung solcher nicht toxischer Substanzen, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von größer als 80% nach einer Testdauer von 28 Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung); Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Stoffe,
   - i) bedarfsabhängige Dosierung aller für den Betrieb eines Kühlsystems erforderlichen Arbeits- und Hilfsstoffe mittels maschineller Dosiereinrichtungen sowie mit begleitender analytischer Überwachung der Einsatzkonzentrationen im Kühlwasser; Bilanzierung der Einsatzmengen über definierte Anwendungszeiträume unter Berücksichtigung der Eliminationsvorgänge in den Kühlsystemen,
   - j) in Abhängigkeit von Kühlsystemart und -größe Einsatz verfahrenstechnischer Maßnahmen (zB Mindestströmungsgeschwindigkeit, mechanische Systemreinigung, physikalisch-chemische Wasserkonditionierung) zur Erzielung eines optimierten Systembetriebes, Aufrechterhaltung der erforderlichen Kühlwasserbeschaffenheit und Minimierung der Austauschrate bei der Umlaufkühlung,
   - k) Betrieb des Kühlsystems mit Kühlmittelüberdruck gegenüber dem Kühlmedium bei Kühlung einer Anlage, die wassergefährdende Stoffe enthält,
@@ -84,10 +84,10 @@ Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der e
   - b) Einsatz physikalisch-chemischer Abwasserreinigungsverfahren (zB Neutralisation, Sedimentation, Filtration, Fällung/Flockung).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40041290","since":"2004-05-28"} -->
+<!-- {"label":"§ 2","id":"NOR40214982","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. Durch nachstehend genannte Parameter der Anhänge A bis C werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
-Toxizität (Nr. 2), Blei (Nr. 5), Cadmium (Nr. 6), Chrom – Gesamt (Nr. 7), Kupfer (Nr. 9), Molybdän (Nr. 10), Nickel (Nr. 11), Vanadium (Nr. 12), Zink (Nr. 13), Freies Chlor (Nr. 14), Ammonium (Nr. 15), Hydrazin (Nr. 16), AOX (Nr. 21) und Summe der Kohlenwasserstoffe (Nr. 22).
+Toxizität (Nr. 2), Blei (Nr. 5), Cadmium (Nr. 6), Chrom – Gesamt (Nr. 7), Kupfer (Nr. 9), Molybdän (Nr. 10), Nickel (Nr. 11), Vanadium (Nr. 12), Zink (Nr. 13), Freies Chlor (Nr. 14), Ammonium (Nr. 15), Hydrazin (Nr. 16), AOX (Nr. 21) und Kohlenwasserstoff-Index (Nr. 22).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40041291","since":"2004-05-28"} -->
@@ -95,7 +95,7 @@ Toxizität (Nr. 2), Blei (Nr. 5), Cadmium (Nr. 6), Chrom – Gesamt (Nr. 7), Kup
 § 3. Eine Einleitung gemäß § 1 Abs. 2 bis 5 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Stundenfrachten der Abwasserinhaltsstoffe sowie der Abwärme-Stundenfracht zu beurteilen. Die höchstzulässige Stundenfracht eines Abwasserinhaltsstoffes ergibt sich durch Multiplikation der Emissionsbegrenzung mit der bei der wasserrechtlichen Bewilligung festzulegenden Größe der maximalen Stundenabwassermenge.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40041292","since":"2004-05-28"} -->
+<!-- {"label":"§ 4","id":"NOR40214983","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter der Anhänge A bis C ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -113,17 +113,18 @@ Toxizität (Nr. 2), Blei (Nr. 5), Cadmium (Nr. 6), Chrom – Gesamt (Nr. 7), Kup
   - b) den Anlagenbetrieb, insbesondere die Arten und Mengen der eingesetzten Arbeits- und Hilfsstoffe, und
   - c) die extern entsorgten Abfälle
 geführt werden, diese Aufzeichnungen zur jederzeitigen Einsichtnahme durch die Wasserrechtsbehörde bereitgehalten werden und in zweijährlichen Intervallen auf der Grundlage dieser Aufzeichnungen ein Bericht betreffend die Einhaltung der Festlegungen der Z 1 und 2 der Wasserrechtsbehörde vorgelegt wird.
-(5) Probenahme und Analyse für einen Parameter der Anhänge A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anhang D enthaltenen Methodenvorschriften durchzuführen.
-(6) Bei einer Einleitung gemäß § 1 Abs. 5 gilt bezüglich Eigen- und Fremdüberwachung § 7 AAEV; die Probenahme ist gemäß Anhang D Z 4 durchzuführen.
+(5) Probenahme und Analyse für einen Parameter der Anhänge A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen. Insbesondere sind die abweichenden oder speziellen Bestimmungen zur Probenahme gemäß Abschnitt V der Anlage A der MVW einzuhalten.
+(6) Bei einer Einleitung gemäß § 1 Abs. 5 gilt bezüglich Eigen- und Fremdüberwachung § 7 AAEV; die Probenahme ist gemäß Anlage A Abschnitt V Abs. 3 Z 3 der MVW durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40041293","since":"2004-05-28"} -->
+<!-- {"label":"§ 5","id":"NOR40214984","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2 bis 5 hat innerhalb von zwei Jahren den Emissionsbegrenzungen des § 1 Abs. 2 bis 5 sowie der Anhänge A bis C zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach Ablauf des Tages der Kundmachung in Kraft. Die Verordnung über die Begrenzung von Abwasseremissionen aus Kühlsystemen und Dampferzeugern, BGBl. Nr. 1072/1994, tritt mit In-Kraft-Treten dieser Verordnung außer Kraft.
+(3) § 1 Abs. 2 Z 6, § 1 Abs. 8 Z 1 lit. h, § 2, § 4 Abs. 5 und 6, Anhang A Pkt. 22, Anhang A Fußnote c), Anhang B Pkt. 22, Anhang B Fußnote b), Anhang C Pkt. 22 und Anhang C Fußnote b) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang D außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40041294","since":"2004-05-28"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214985","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang A**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2 für Durchlaufkühlsysteme**
@@ -149,7 +150,7 @@ geführt werden, diese Aufzeichnungen zur jederzeitigen Einsichtnahme durch die 
 | 21. | Adsorbierbare org. | i) |
 | geb. Halogene AOX |
 | ber. als Cl |
-| 22. | Summe der Kohlenwasserstoffe | 0,5 mg/l |
+| 22. | Kohlenwasserstoff-Index | 0,5 mg/l |
 - a) Im Einzelfall ist eine Emissionsbegrenzung bis 35 °C zulässig, wenn
   - 1. die auf Grund der wasserrechtlichen Bewilligung in ein Fließgewässer zulässig einleitbare maximale stündliche Abwassermenge nicht größer ist als 5% des Durchflusses
 Q95% an der Einleitungsstelle und
@@ -159,7 +160,7 @@ Als Q95% gilt jener Durchfluss, der an einer bestimmten Stelle oder in einem bes
   - 1. die auf Grund der wasserrechtlichen Bewilligung in ein Fließgewässer zulässig einleitbare maximale stündliche Abwassermenge größer ist als 5% des Durchflusses Q95% an der Einleitungsstelle und
   - 2. keine sparsame Verwendung des Kühlwassers in Form der Gegenstromkühlung oder der Mehrfachverwendung in hintereinandergeschalteten Durchlaufkühlsystemen erfolgt.
 Als Q95% gilt jener Durchfluss, der an einer bestimmten Stelle oder in einem bestimmten Abschnitt eines Fließgewässers in einer mittleren Jahresdauerlinie an 347 Tagen erreicht oder überschritten wird.
-- c) Die Festlegung für den Parameter Bakterientoxizität erübrigt eine Festlegung für die Parameter Algen-, Daphnien- und Fischtoxizität.
+- c) Die Festlegung für den Parameter Bakterientoxizität erübrigt eine Festlegung für die Parameter Algen-, Daphnien- und Fischeitoxizität.
 - d) Der Gehalt des Abwassers an Abfiltrierbaren Stoffen darf nicht größer sein als jener des Zulaufwassers vor der Einspeisung in das Durchlaufkühlsystem.
 Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - e) Der Gehalt des Abwassers an Inhaltsstoffen darf mit Ausnahme jener bei den nachstehenden Parametern genannten nicht größer sein als der Gehalt des Zulaufwassers vor der Einspeisung in das Durchlaufkühlsystem.
@@ -170,7 +171,7 @@ Kann ein Durchlaufkühlsystem für einen gewerblich-industriellen Prozess oder e
 - i) Im Abwasser aus einem Durchlaufkühlsystem dürfen mit Ausnahme der durch den Gehalt des Zulaufwassers bedingten keine halogenorganischen Verbindungen enthalten sein. Im Fall der Stoßbehandlung mit halogenhaltigen oder -abspaltenden Bioziden gilt eine Emissionsbegrenzung von 0,15 mg/l.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40041295","since":"2004-05-28"} -->
+<!-- {"label":"Anl. 2","id":"NOR40214986","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang B**
 **Emissionsbegrenzungen gemäß § 1 Abs. 3 für offene Umlaufkühlsysteme**
@@ -216,10 +217,9 @@ Kann ein Durchlaufkühlsystem für einen gewerblich-industriellen Prozess oder e
 | 21. | Adsorbierbare org. | 0,15 mg/l | 0,15 mg/l |
 | geb. Halogene AOX | p) | p) |
 | ber. als Cl |
-| 22. | Summe der | 5,0 mg/l | 15 mg/l |
-| Kohlenwasserstoffe |
+| 22. | Kohlenwasserstoff-Index | 5,0 mg/l | 15 mg/l |
 - a) Eine Einleitung gemäß § 1 Abs. 3 darf keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage verursachen (siehe AAEV Anhang A).
-- b) Die Festlegung für den Parameter Bakterientoxizität erübrigt eine Festlegung für die Parameter Algen-, Daphnien- und Fischtoxizität.
+- b) Die Festlegung für den Parameter Bakterientoxizität erübrigt eine Festlegung für die Parameter Algen-, Daphnien- und Fischeitoxizität.
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - d) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass es nicht zu Ablagerungen auf Grund der Einleitung gemäß § 1 Abs. 3 kommt, die den Betrieb der öffentlichen Kanalisations- oder Abwasserreinigungsanlage stören.
 - e) Die Vorschreibung der Emissionsbegrenzung ist nur bei Einsatz kupferhaltiger Werkstoffe in offenen Umlaufkühlsystemen erforderlich.
@@ -243,7 +243,7 @@ Kann ein Durchlaufkühlsystem für einen gewerblich-industriellen Prozess oder e
 - p) Nach Durchführung einer Stoßbehandlung (siehe Fußnote i) in einem Umlaufkühlsystem, ausgenommen einem Hauptumlaufkühlsystem für ein thermisches Kraftwerk, gilt eine Emissionsbegrenzung von 0,5 mg/l.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40041296","since":"2004-05-28"} -->
+<!-- {"label":"Anl. 3","id":"NOR40214987","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang C**
 **Emissionsbegrenzungen gemäß § 1 Abs. 4 für Dampferzeuger (Kesselanlagen)**
@@ -308,10 +308,9 @@ Kann ein Durchlaufkühlsystem für einen gewerblich-industriellen Prozess oder e
 | 21. | Adsorbierbare org. | 0,5 mg/l | 0,5 mg/l |
 | geb. Halogene AOX |
 | ber. als Cl |
-| 22. | Summe der | 5,0 mg/l | 15 mg/l |
-| Kohlenwasserstoffe |
+| 22. | Kohlenwasserstoff-Index | 5,0 mg/l | 15 mg/l |
 - a) Eine Einleitung gemäß § 1 Abs. 4 darf keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage verursachen (siehe AAEV Anhang A).
-- b) Die Festlegung für den Paramater Bakterientoxizität erübrigt eine Festlegung für die Parameter Algen-, Daphnien- und Fischtoxizität.
+- b) Die Festlegung für den Paramater Bakterientoxizität erübrigt eine Festlegung für die Parameter Algen-, Daphnien- und Fischeitoxizität.
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - d) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass es nicht zu Ablagerungen auf Grund der Einleitung gemäß § 1 Abs. 4 kommt, die den Betrieb der öffentlichen Kanalisations- oder Abwasserreinigungsanlage stören.
 - e) Die Vorschreibung der Emissionsbegrenzung ist nur bei Abwasser gemäß § 1 Abs. 4 Z 2 bis 4 erforderlich.
@@ -323,25 +322,3 @@ Kann ein Durchlaufkühlsystem für einen gewerblich-industriellen Prozess oder e
 - k) Die Vorschreibung der Emissionsbegrenzung ist nur bei Abwasser gemäß § 1 Abs. 4 Z 1 und 2 erforderlich.
 - l) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5.
 - m) Die Vorschreibung der Emissionsbegrenzung ist nur bei Abwasser gemäß § 1 Abs. 4 Z 2 bis 4 erforderlich.
-
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40041297","since":"2004-05-28"} -->
-
-**Anhang D**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 2, 5 bis 13, 15, 17 und 19 bis 22 der Anhänge A bis C sind an Hand einer nicht abgesetzten homogenisierten qualifizierten Stichprobe zu bestimmen. Bei Entleerung eines Stapelbehälters oder einer Chargenbehandlungsanlage gilt die Stichprobe als qualifizierte Stichprobe.
-- 2. Die Parameter Nr. 1, 3, 4, 14, 16 und 18 der Anhänge A bis C sind an Hand von Stichproben zu bestimmen.
-- 3. Ein gemäß § 4 Abs. 3 AAEV bei Abwasser gemäß § 1 Abs. 3 oder 4 zusätzlich vorgeschriebener Parameter ist an Hand einer nicht abgesetzten homogenisierten qualifizierten Stichprobe zu bestimmen.
-- 4. Bei einer Einleitung gemäß § 1 Abs. 5 ist ein Parameter des Anhangs A der AAEV an Hand einer nicht abgesetzten homogenisierten qualifizierten Stichprobe zu bestimmen. Bei Entleerung eines Stapelbehälters oder einer Chargenbehandlungsanlage gilt die Stichprobe als qualifizierte Stichprobe.
-- 5. Die Emissionsbegrenzungen der Parameter Nr. 2, 3, 5 bis 13, 17 und 19 bis 22 der Anhänge A bis C beziehen sich auf Gesamtgehalte.
-- 6. Analysenmethoden
-- 6.1 Den Emissionsbegrenzungen der Parameter Nr. 10, 12, 16 und 17 der Anhänge A bis C liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für einen Parameter Nr. 10, 12, 16 oder 17 der Anhänge A bis C gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als die Emissionsbegrenzung. Bei der Anwendung der Analysenmethoden für die Parameter Nr. 10, 12 und 17 der Anhänge A bis C sind die Maßnahmen zur Probenbehandlung gemäß AAEV Anhang C Z 6.5 durchzuführen.
-| Nr. | Parameter | Analysenmethode |
-| 10 | Molybdän | ÖNORM EN ISO 11885, März 1998 |
-| 12 | Vanadium | ÖNORM EN ISO 11885, März 1998 |
-| 16 | Hydrazin | DIN 38413-P1, März 1982 |
-| 17 | Phosphor – Gesamt | ÖNORM EN ISO 11885, März 1998 |
-- 6.2 Der Bestimmung von Chlordioxid oder Brom an Stelle des Parameters Freies Chlor (Nr. 14 der Anhänge A bis C liegt folgende oder gleichwertige Analysenmethode zugrunde (Nr. 14.1). Für Chlordioxid oder Brom gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als die zugehörige Emissionsbegrenzung.
-| Nr. | Parameter | Analysenmethode |
-| 14.1 | Chlordioxid/Brom | DIN 38408 – G5, Juni 1990 |
-Die Störungsbehebung für andere oxidierende Stoffe ist nicht durchzuführen.

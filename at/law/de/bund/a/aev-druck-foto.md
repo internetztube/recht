@@ -13,15 +13,15 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus grafischen oder fotografischen Prozessen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40028126","since":"2003-01-31"} -->
+<!-- {"label":"§ 1","id":"NOR40214814","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 3 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anhang A festgelegten Emissionsbegrenzungen vorzuschreiben. Erfolgen in einem Betrieb oder in einer Anlage gemäß Abs. 3 Tätigkeiten des Abs. 3 Z 1 und 2, so sind die dabei anfallenden Abwässer als Teilströme im Sinne des § 4 Abs. 7 AAEV zu behandeln. Nachstehend genannte Stoffe dürfen im Abwasser gemäß Abs. 3 nicht enthalten sein:
-- 1. organische Komplexbildner, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Medium von kleiner als 80% nach einer Testdauer von 28 Tagen aufweisen (ÖNORM EN ISO 7827 „Bestimmung der vollständigen aeroben biologischen Abbaubarkeit organischer Stoffe in einem wässrigen Medium“ Februar 1996);
+- 1. organische Komplexbildner, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Medium von kleiner als 80% nach einer Testdauer von 28 Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung);
 - 2. Arsen oder Quecksilber und deren Verbindungen;
 - 3. Farbpigmente, welche die Schwermetalle Blei, Cadmium oder Chrom oder deren Verbindungen enthalten (ausgenommen Blei oder Cadmium oder deren Verbindungen bei keramischem Durchdruck);
 - 4. Roh-, Arbeits- oder Hilfsstoffe mit chlorhaltigen oder chlorabspaltenden Substanzen;
 - 5. Organische Lösungsmittel aus dem Einsatz als Reinigungsmittel für Feuchttextilwalzen aus dem Flachdruck.
-(2) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 4 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anhang B festgelegten Emissionsbegrenzungen vorzuschreiben. Fotografische Bäder einschließlich der Überläufe sind getrennt von den Spülwässern zu erfassen; fotografische Bäder einschließlich der Überläufe sind als Teilströme im Sinne des § 4 Abs. 7 Z 1 AAEV getrennt von den Spülwässern zu behandeln. Organische Komplexbildner, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Medium von kleiner als 80% nach einer Testdauer von 28 Tagen aufweisen (ÖNORM EN ISO 7827 Februar 1996), dürfen im Abwasser aus der Behandlung von Bleich- oder Bleichfixierbädern nicht enthalten sein.
+(2) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 4 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anhang B festgelegten Emissionsbegrenzungen vorzuschreiben. Fotografische Bäder einschließlich der Überläufe sind getrennt von den Spülwässern zu erfassen; fotografische Bäder einschließlich der Überläufe sind als Teilströme im Sinne des § 4 Abs. 7 Z 1 AAEV getrennt von den Spülwässern zu behandeln. Organische Komplexbildner, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Medium von kleiner als 80% nach einer Testdauer von 28 Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der MVW), dürfen im Abwasser aus der Behandlung von Bleich- oder Bleichfixierbädern nicht enthalten sein.
 (3) Abs. 1 gilt für Abwasser aus Betrieben oder Anlagen mit folgenden Tätigkeiten:
 - 1. Herstellen von Druckformen für Hochdruck, Tiefdruck, Durchdruck oder Flachdruck einschließlich der zugehörigen Vor-, Zwischen- und Nachbehandlungen;
 - 2. Bedrucken von Glas, Holz, Kunststoff, Leder, Metall, Pappe oder Papier mittels Hochdruck-, Tiefdruck-, Durchdruck- oder Flachdruckverfahren;
@@ -57,7 +57,7 @@ Verzicht auf den Einsatz von organischen Lösungsmitteln zur Reinigung von Feuch
   - g) weitestgehende Umstellung von Handbetrieb auf Bearbeitungsmaschinen;
   - h) weitestgehende Einschränkung des Einsatzes von Ammoniak;
 gesonderte Erfassung und Behandlung von schwermetallhaltigen und ammoniakalischen Bädern zwecks Verhinderung der Bildung von Schwermetall Aminkomplexen;
-  - i) soweit auf Grund der eingesetzten Produktionsverfahren möglich Verzicht auf den Einsatz von Roh-, Arbeits- oder Hilfsstoffen mit wassergefährdenden Eigenschaften; Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Stoffe; weitestgehender Verzicht auf den Einsatz von Druckfarben, die toxische Schwermetallverbindungen enthalten; Einsatz von organischen Komplexbildnern, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Medium von nicht kleiner als 80% nach einer Testdauer von 28 Tagen aufweisen (ÖNORM EN ISO 7827, Februar 1996);
+  - i) soweit auf Grund der eingesetzten Produktionsverfahren möglich Verzicht auf den Einsatz von Roh-, Arbeits- oder Hilfsstoffen mit wassergefährdenden Eigenschaften; Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Stoffe; weitestgehender Verzicht auf den Einsatz von Druckfarben, die toxische Schwermetallverbindungen enthalten; Einsatz von organischen Komplexbildnern, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Medium von nicht kleiner als 80% nach einer Testdauer von 28 Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der MVW);
   - j) bevorzugter Einsatz physikalischer oder physikalisch-chemischer Verfahren zur Zerstörung von Komplexbildnern oder zur Cyanid- und Nitritoxidation; bei Einsatz chemischer Verfahren bevorzugte Anwendung von Ozon, Wasserstoffperoxid oder anderer Persauerstoffverbindungen;
 Verzicht auf den Einsatz von halogenhaltigen oder halogenabspaltenden Chemikalien in der Abwasserreinigung;
   - k) gesonderte Erfassung und Reinigung saurer, basischer, chromat-, cyanid-, nitrit-, komplexbildner- und sulfathaltiger Abwasserteilströme;
@@ -72,16 +72,16 @@ Verzicht auf den Einsatz von halogenhaltigen oder halogenabspaltenden Chemikalie
   - e) Kreislaufführung von Entwicklungs-, Fixier-, Bleich- und Bleichfixierbädern nach vorhergehender Regeneration;
   - f) Einsatz von Rückgewinnungs- und Verwertungstechniken für die in den verbrauchten Fixier-, Entwickler-, Bleich- und Bleichfixierbädern enthaltenen Wertstoffe, insbesondere Rückgewinnung von Silber aus Fixier- oder Bleichfixierbädern;
   - g) Rückgewinnung von Silber aus dem Regenerat der Jonentauscher für die Spülwasserentsilberung;
-  - h) Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Arbeits- und Hilfsstoffe; Verzicht auf den Einsatz von halogenhaltigen oder halogenabspaltenden Chemikalien bei der Behandlung von verbrauchten Bädern; Einsatz von organischen Komplexbildnern, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Medium von nicht kleiner als 80% nach einer Testdauer von 28 Tagen aufweisen (ÖNORM EN ISO 7827, Februar 1996);
+  - h) Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Arbeits- und Hilfsstoffe; Verzicht auf den Einsatz von halogenhaltigen oder halogenabspaltenden Chemikalien bei der Behandlung von verbrauchten Bädern; Einsatz von organischen Komplexbildnern, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Medium von nicht kleiner als 80% nach einer Testdauer von 28 Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der MVW);
   - i) Einsatz von Pufferbecken zur Abminderung von Abwassermengen- und Schmutzfrachtspitzen;
   - j) Einsatz physikalischer, physikalisch-chemischer oder chemischer Abwasserreinigungsverfahren für einzelne Teilströme (zB Oxidation/Reduktion, Fällung, Flockung, Zementation, Membrantechnik, Elektrolyse) und für das Gesamtabwasser (zB Neutralisation, Sedimentation, Filtration, Fällung, Flockung, Jonentausch);
   - k) vom Abwasser gesonderte Erfassung und Verwertung der bei der Produktion oder bei der Abwasserreinigung anfallenden Rückstände oder deren externe Entsorgung als Abfall (Abfallwirtschaftsgesetz, BGBl. Nr. 325/1990).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40028127","since":"2003-01-31"} -->
+<!-- {"label":"§ 2","id":"NOR40214815","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. Durch nachstehend genannte Parameter der Anhänge A und B werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
-Toxizität (Nr. 2), Blei (Nr. 6), Cadmium (Nr. 7), Chrom – Gesamt (Nr. 8), Chrom VI (Nr. 9), Cobalt (Nr. 10), Kupfer (Nr. 11), Nickel (Nr. 12), Quecksilber (Nr. 13), Silber (Nr. 14), Zink (Nr. 15), Zinn (Nr. 16), Ammonium (Nr. 17), Ammoniak (Nr. 18), Cyanid leicht freisetzbar (Nr. 19), Cyanid – Gesamt (Nr. 20), Nitrit (Nr. 21), AOX (Nr. 26), Summe der Kohlenwasserstoffe (Nr. 27), POX (Nr. 28) und BTXE (Nr. 29).
+Toxizität (Nr. 2), Blei (Nr. 6), Cadmium (Nr. 7), Chrom – Gesamt (Nr. 8), Chrom VI (Nr. 9), Cobalt (Nr. 10), Kupfer (Nr. 11), Nickel (Nr. 12), Quecksilber (Nr. 13), Silber (Nr. 14), Zink (Nr. 15), Zinn (Nr. 16), Ammonium (Nr. 17), Ammoniak (Nr. 18), Cyanid leicht freisetzbar (Nr. 19), Cyanid – Gesamt (Nr. 20), Nitrit (Nr. 21), AOX (Nr. 26), Kohlenwasserstoff-Index (Nr. 27), POX (Nr. 28) und BTXE (Nr. 29).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40028128","since":"2003-01-31"} -->
@@ -90,7 +90,7 @@ Toxizität (Nr. 2), Blei (Nr. 6), Cadmium (Nr. 7), Chrom – Gesamt (Nr. 8), Chr
 (2) Bei einer Abwassereinleitung gemäß § 1 Abs. 4 Z 1 ergibt sich die höchstzulässige Tagesfracht für Silber durch Multiplikation der verarbeitungsspezifischen Emissionsbegrenzung nach Anhang B mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden Größe der maximalen Tagesverarbeitungsmenge für Film oder Fotopapier (in Quadratmeter pro Tag).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40028129","since":"2003-01-31"} -->
+<!-- {"label":"§ 4","id":"NOR40214816","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anhänge A oder B ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -124,16 +124,17 @@ zugrunde liegt und
   - c) die ordnungsgemäße Entsorgung der fotografischen Bäder und deren Überläufe entsprechend der Anforderung der Z 3
 geführt werden, diese Aufzeichnungen zur jederzeitigen Einsichtnahme durch die Wasserrechtsbehörde bereitgehalten werden und in zweijährlichen Intervallen auf der Grundlage dieser Aufzeichnungen ein Bericht betreffend die Einhaltung der Festlegungen der Z 1 bis 3 der Wasserrechtsbehörde vorgelegt wird.
 Bei Durchführung der Überwachung nach den Bestimmungen der Z 1 bis 4 ist eine Überwachung mittels Abwasserprobenahme und -analyse nicht erforderlich.
-(6) Probenahme und Analyse für einen Abwasserparameter der Anhänge A oder B sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anhang C enthaltenen Methodenvorschriften durchzuführen.
+(6) Probenahme und Analyse für einen Abwasserparameter der Anhänge A oder B sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40028130","since":"2003-01-31"} -->
+<!-- {"label":"§ 5","id":"NOR40214817","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1 oder 2, die nach dem 25. September 1992 erstmalig wasserrechtlich bewilligt wurde, hat innerhalb von fünf Jahren den Emissionsbegrenzungen des § 1 Abs. 1 oder 2 sowie der Anhänge A oder B zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft. Die Verordnung über die Begrenzung von Abwasseremissionen aus grafische oder fotografische Prozesse anwendenden Betrieben, BGBl. Nr. 611/1992, sowie Abschnitt VIII der Verordnung BGBl. Nr. 537/1993 treten mit In-Kraft-Treten dieser Verordnung außer Kraft.
+(3) § 1 Abs. 1 Z 1, § 1 Abs. 2, § 1 Abs. 8 Z 1 lit. i, § 1 Abs. 8 Z 2 lit. h, § 2, § 4 Abs. 6, Anhang A Pkt. 2.2, Pkt. 27, Anhang A Fußnoten b), f) und i), Anhang B Pkt. 2.2, Anhang B Fußnoten b) und f) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang C außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40028131","since":"2003-01-31"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214818","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang A**
 **Emissionsbegrenzungen gemäß § 1 Abs. 1**
@@ -144,8 +145,7 @@ Bei Durchführung der Überwachung nach den Bestimmungen der Z 1 bis 4 ist eine 
 | 2. | Toxizität |
 | 2.1 | Bakterientoxizität | 8 | a) |
 | GL |
-| 2. 2 | Fischtoxizität | 2 | a) |
-| GF b) |
+| 2. 2 | Fischeitoxizität GF,Ei b) | 2 | a) |
 | 3. | Abfiltrierbare | 30 mg/l | 150 mg/l |
 | Stoffe c) |
 | 4. | pH-Wert | 6,5-8,5 | 6,5-9,5 |
@@ -202,8 +202,7 @@ Bei Durchführung der Überwachung nach den Bestimmungen der Z 1 bis 4 ist eine 
 | 26. | Adsorbierbare org. | 1,0 mg/l | 1,0 mg/l |
 | geb. Halogene AOX |
 | ber. als Cl |
-| 27. | Summe der | 5,0 mg/l | 15 mg/l |
-| Kohlenwasserstoffe |
+| 27. | Kohlenwasserstoff-Index | 5,0 mg/l | 15 mg/l |
 | 28. | Ausblasbare org. | 0,1 mg/l | 0,1 mg/l |
 | geb. Halogene POX | i) | i) |
 | ber. als Cl |
@@ -213,17 +212,17 @@ Bei Durchführung der Überwachung nach den Bestimmungen der Z 1 bis 4 ist eine 
 | Benzol, Toluol, Xylole |
 | und Ethylbenzol (BTXE) |
 - a) Eine Abwassereinleitung gemäß § 1 Abs. 1 darf keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage verursachen.
-- b) Der Parameter GF ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - d) Die Vorschreibung ist nur bei Abwasser gemäß § 1 Abs. 3 aus dem Durchdruck erforderlich.
 - e) Die Vorschreibung ist nur bei Abwasser gemäß § 1 Abs. 3 aus dem Durchdruck und dem Flachdruck erforderlich.
-- f) Bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Anforderung zu verschärfen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“ Februar 1999). Bei Einsatz von ungeschützten zementgebundenen Werkstoffen in der öffentlichen Kanalisations- oder Abwasserreinigungsanlage gilt für NH4 – N eine Emissionsbegrenzung von 50 mg/l und für NH3 – N eine Emissionsbegrenzung von 5,0 mg/l.
+- f) Bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Anforderung zu verschärfen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW). Bei Einsatz von ungeschützten zementgebundenen Werkstoffen in der öffentlichen Kanalisations- oder Abwasserreinigungsanlage gilt für NH4 – N eine Emissionsbegrenzung von 50 mg/l und für NH3 – N eine Emissionsbegrenzung von 5,0 mg/l.
 - g) Die Vorschreibung ist nur bei Abwasser gemäß § 1 Abs. 3 aus dem Tiefdruck erforderlich.
 - h) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5.
-- i) Die Emissionsbegrenzung für POX ist nur bei Einsatz von leichtflüchtigen halogenierten Kohlenwasserstoffen (LHKW) vorzuschreiben; sie ist im Abwasserteilstrom aus der Anwendung dieser Stoffe einzuhalten. Anstelle des Parameters POX kann die Summe von Dichlormethan, 1-1-1-Trichlorethan, 1-2-Dichlorethan, Trichlorethen, Tetrachlorethen und eines sonst eingesetzten LHKW`s (ber. als Cl) bestimmt werden, sofern der Wasserrechtsbehörde bei der wasserrechtlichen Bewilligung der Abwassereinleitung bekannt gegeben wird, welche dieser LHKW eingesetzt werden.
+- i) Die Emissionsbegrenzung für POX ist nur bei Einsatz von leichtflüchtigen halogenierten Kohlenwasserstoffen (LHKW) vorzuschreiben; sie ist im Abwasserteilstrom aus der Anwendung dieser Stoffe einzuhalten. Anstelle des Parameters POX kann die Summe von Dichlormethan, 1-1-1-Trichlorethan, 1-2-Dichlorethan, Trichlorethen, Tetrachlorethen und eines sonst eingesetzten LHKW`s (ber. als Cl) bestimmt werden, sofern der Wasserrechtsbehörde bei der wasserrechtlichen Bewilligung der Abwassereinleitung bekannt gegeben wird, welche dieser LHKW eingesetzt werden. Die Bestimmung der LHKW Einzelsubstanzen erfolgt gemäß den Methodenvorschriften der Anlage A Abschnitt II der MVW.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40028132","since":"2003-01-31"} -->
+<!-- {"label":"Anl. 2","id":"NOR40214819","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang B**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2**
@@ -234,8 +233,7 @@ Bei Durchführung der Überwachung nach den Bestimmungen der Z 1 bis 4 ist eine 
 | 2. | Toxizität |
 | 2.1 | Bakterientoxizität | 8 | a) |
 | GL |
-| 2.2 | Fischtoxizität | 2 | a) |
-| GF b) |
+| 2.2 | Fischeitoxizität GF,Ei b) | 2 | a) |
 | 3. | Abfiltrierbare | 30 mg/l | 150 mg/l |
 | Stoffe c) |
 | 4. | pH-Wert | 6,5-8,5 | 6,5-9,5 |
@@ -284,7 +282,7 @@ Bei Durchführung der Überwachung nach den Bestimmungen der Z 1 bis 4 ist eine 
 | ber. als Cl |
 | h) |
 - a) Eine Abwassereinleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage verursachen.
-- b) Der Parameter GF ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - d) Die Vorschreibung ist nur bei Abwasser gemäß § 1 Abs. 4 aus der Herstellung von Röntgenausarbeitungen erforderlich.
 - e) Für Silber gelten folgende Emissionsbegrenzungen:
@@ -296,27 +294,6 @@ Bei Durchführung der Überwachung nach den Bestimmungen der Z 1 bis 4 ist eine 
 | nicht größer als 300 | 100 |
 Für die Zuordnung einer Anlage gemäß § 1 Abs. 4 Z 1 zu einer der obigen Größenordnungen ist die der wasserrechtlichen Bewilligung zugrunde liegende maximale Verarbeitungsmenge eines Monates für Film und Fotopapier maßgeblich.
   - 2. Für Abwasser aus der Behandlung von Bädern und deren Überläufen (§ 1 Abs. 4 Z 2) gilt eine Emissionsbegrenzung von 0,5 mg/l.
-- f) Bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Anforderung zu verschärfen (ÖNORM B 2503, Februar 1999). Bei Einsatz von ungeschützten zementgebundenen Werkstoffen in der öffentlichen Kanalisations- oder Abwasserreinigungsanlage gilt für NH4 – N eine Emissionsbegrenzung von 50 mg/l und für NH3 – N eine Emissionsbegrenzung von 5,0 mg/l.
+- f) Bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Anforderung zu verschärfen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW). Bei Einsatz von ungeschützten zementgebundenen Werkstoffen in der öffentlichen Kanalisations- oder Abwasserreinigungsanlage gilt für NH4 – N eine Emissionsbegrenzung von 50 mg/l und für NH3 – N eine Emissionsbegrenzung von 5,0 mg/l.
 - g) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5.
 - h) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
-
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40028133","since":"2003-01-31"} -->
-
-**Anhang C**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 2, 5 bis 8, 10 bis 18, 20, 22 und 24 bis 27 der Anhänge A und B sind an Hand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen. Bei diskontinuierlicher Entleerung eines Stapelbehälters gilt die Stichprobe als mengenproportionale Probenahme für das entleerte Abwasservolumen.
-- 2. Die Parameter Nr. 1, 3, 4, 9, 19, 21, 23, 28 und 29 der Anhänge A und B sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobennahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Emissionsbegrenzungen der Parameter Nr. 2, 3, 5 bis 8, 10 bis 16, 20, 22 und 24 bis 29 der Anhänge A und B beziehen sich auf Gesamtgehalte.
-- 4. Analysenmethoden
-- 4.1 Den Emissionsbegrenzungen der Parameter Nr. 18, 20 und 22 der Anhänge A und B liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für einen Parameter Nr. 18, 20 oder 22 der Anhänge A oder B gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als die Emissionsbegrenzung.
-| Nr. | Parameter | Analysenmethode |
-| 18 | Ammoniak – Stickstoff | ÖNORM ISO 5664, Dezember 1986 |
-| oder aus dem |
-| Dissoziationsgleichgewicht berechnen |
-| 20 | Cyanid – Gesamt | ÖNORM EN ISO 14403, April 1998 |
-| ÖNORM M 6285, Dezember 1988 |
-| 22 | Phosphor – Gesamt | ÖNORM EN ISO 11885, März 1998 |
-- 4.2 Der ersatzweisen Bestimmung der Summe einzelner LHKW anstelle des Parameters Nr. 28 des Anhanges A (POX) liegt folgende oder gleichwertige Analysenmethode zugrunde (Nr. 28.1). Für einen LHKW gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,001 mg/l (berechnet als Einzelsubstanz).
-| Nr. | Parameter | Analysenmethode |
-| 28.1 | Dichlormethan usw. | ÖNORM EN ISO 10301, Februar 1998 |
