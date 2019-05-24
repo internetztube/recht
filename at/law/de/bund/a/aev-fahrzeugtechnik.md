@@ -13,10 +13,10 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Betankung, Reparatur und Reinigung von Fahrzeugen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40041313","since":"2004-05-28"} -->
+<!-- {"label":"§ 1","id":"NOR40214763","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser, Niederschlagswasser oder Mischwasser aus Betrieben oder Anlagen gemäß Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anhang A festgelegten Emissionsbegrenzungen vorzuschreiben. Nachstehend genannte Stoffe aus dem Einsatz in Tätigkeiten des Abs. 2 dürfen nicht eingeleitet werden:
-- 1. Organische Roh-, Arbeits- und Hilfsstoffe, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von nicht größer als 80% nach einer Testdauer von 28 Tagen aufweisen (ÖNORM EN ISO 7827 „Bestimmung der vollständigen aeroben biologischen Abbaubarkeit organischer Stoffe in einem wässrigen Medium“, Februar 1996) ausgenommen Phosphonate;
+- 1. Organische Roh-, Arbeits- und Hilfsstoffe, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von nicht größer als 80% nach einer Testdauer von 28 Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung) ausgenommen Phosphonate;
 - 2. halogenorganische Verbindungen aus der Anwendung von Kaltreinigern.
 Das Einleitungsverbot für Stoffe der Z 1 und 2 gilt als eingehalten, wenn nachgewiesen werden kann, dass die Roh-, Arbeits- und Hilfsstoffe, die bei einer Tätigkeit des Abs. 2 eingesetzt werden, Stoffe der Z 1 und 2 nicht enthalten.
 (2) Abs. 1 gilt für Abwasser, Niederschlagswasser oder Mischwasser aus Betrieben oder Anlagen mit nachstehend genannten Tätigkeiten an Fahrzeugen oder deren Bestandteilen:
@@ -55,7 +55,7 @@ Als Fahrzeuge im Sinne dieser Verordnung gelten Kraftfahrzeuge, fahrbare Maschin
 - 6. Einsatz von halogenorganischen Lösungsmitteln in der Reinigung von Bestandteilen ausschließlich in geschlossenen Anlagen;
 sonstiger Einsatz von halogenierten Kohlenwasserstoffen nur in unerlässlich notwendigem Ausmaß unter weitestgehender Vermeidung des Kontaktes zwischen Wasser und halogenierten Kohlenwasserstoffen;
 - 7. Verzicht auf das Aufbringen von Kaltreinigern auf Motoren, Fahrgestelle, Getriebe usw. mittels Hochdruckheißwassergeräten;
-- 8. soweit auf Grund der durchzuführenden Arbeitsprozesse möglich Verzicht auf den Einsatz von Roh-, Arbeits- oder Hilfsstoffen mit wassergefährdenden Eigenschaften; Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Stoffe und Berücksichtigung dieser Angaben als Kriterium für die Stoffauswahl; Einsatz von organischen Roh-, Arbeits- und Hilfsstoffen, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von größer als 80% nach einer Testdauer von 28 Tagen aufweisen (ÖNORM EN ISO 7827, Februar 1996);
+- 8. soweit auf Grund der durchzuführenden Arbeitsprozesse möglich Verzicht auf den Einsatz von Roh-, Arbeits- oder Hilfsstoffen mit wassergefährdenden Eigenschaften; Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Stoffe und Berücksichtigung dieser Angaben als Kriterium für die Stoffauswahl; Einsatz von organischen Roh-, Arbeits- und Hilfsstoffen, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von größer als 80% nach einer Testdauer von 28 Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der MVW);
 - 9. Einsatz von Wasch- und Reinigungsmitteln, die den Anforderungen
   - a) der §§ 29 bis 34 Chemikaliengesetz 1996, BGBl. I Nr. 53/1997, sowie den Anforderungen der darauf aufbauenden Verordnungen und
   - b) der ÖNORM B 5105 „Abwasserverhalten von Reinigungsmitteln auf wässriger Tensidbasis für die Fahrzeug- und Motorenreinigung sowie zur gewerblichen und industriellen Anwendung in Kfz-Werkstätten, Garagen, Tankstellen und einschlägigen Nebenbetrieben – Anforderungen, Prüfung, Normkennzeichnung“, Oktober 1996,
@@ -80,10 +80,10 @@ bei Einleitung in ein Fließgewässer auch Anwendung biologischer Abwasserreinig
 - 12. vom Abwasser gesonderte Erfassung und Verwertung der bei den Tätigkeiten des Abs. 2 oder bei der Abwasserreinigung anfallenden Rückstände oder deren externe Entsorgung (Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40041314","since":"2004-05-28"} -->
+<!-- {"label":"§ 2","id":"NOR40214764","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. Durch nachstehend genannte Parameter des Anhangs A werden gefährliche Inhaltsstoffe gemäß § 33a WRG 1959 erfasst:
-Toxizität (Nr. 2), Blei (Nr. 5), Cadmium (Nr. 6), Chrom-Gesamt (Nr. 7), Chrom-VI (Nr. 8), Kupfer (Nr. 10), Nickel (Nr. 11), Quecksilber (Nr. 12), Zink (Nr. 13), Nitrit (Nr. 14), AOX (Nr. 20), Summe der Kohlenwasserstoffe (Nr. 22) und POX (Nr. 23).
+Toxizität (Nr. 2), Blei (Nr. 5), Cadmium (Nr. 6), Chrom-Gesamt (Nr. 7), Chrom-VI (Nr. 8), Kupfer (Nr. 10), Nickel (Nr. 11), Quecksilber (Nr. 12), Zink (Nr. 13), Nitrit (Nr. 14), AOX (Nr. 20), Kohlenwasserstoff-Index (Nr. 22) und POX (Nr. 23).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40041315","since":"2004-05-28"} -->
@@ -91,7 +91,7 @@ Toxizität (Nr. 2), Blei (Nr. 5), Cadmium (Nr. 6), Chrom-Gesamt (Nr. 7), Chrom-V
 § 3. Eine Einleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Stundenfrachten der Inhaltsstoffe zu beurteilen. Die höchstzulässige Stundenfracht eines Inhaltsstoffes ergibt sich aus der Multiplikation der im Bewilligungsbescheid festzulegenden Größe der maximalen Stunden(ab)wassermenge (in Kubikmeter pro Stunde) mit der Emissionsbegrenzung.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40041316","since":"2004-05-28"} -->
+<!-- {"label":"§ 4","id":"NOR40214765","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter des Anhangs A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -130,10 +130,10 @@ geführt werden, diese Aufzeichnungen zur jederzeitigen Einsichtnahme durch die 
 (6) Bei einer Einleitung aus einer Tätigkeit gemäß § 1 Abs. 2 Z 5, 7 oder 8 an Kraftfahrzeugen in eine öffentliche Kanalisation gilt im Hinblick auf die Geringfügigkeit der Emissionen die Emissionsbegrenzung nach Anhang A Spalte II für die Parameter Blei (Nr. 5), Chrom-Gesamt (Nr. 7), Eisen (Nr. 9), Kupfer (Nr. 10), Nickel (Nr. 11), Zink (Nr. 13) und Nitrit (Nr. 14) im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung auch als eingehalten, wenn
 - 1. die ständige Beachtung der in Betracht kommenden Maßnahmen nach dem Stand der Technik gemäß § 1 Abs. 5, insbesondere betreffend die geordnete Entsorgung der in den Kraftfahrzeugen enthaltenen flüssigen Rückstände, erfolgt und
 - 2. regelmäßige und zeitlich durchgehende Aufzeichnungen betreffend die Einhaltung der in Betracht kommenden Maßnahmen nach dem Stand der Technik nach § 1 Abs. 5, insbesondere hinsichtlich der ordnungsgemäßen Entsorgung der anfallenden flüssigen Abfälle (§ 1 Abs. 5 Z 5 und 12) geführt werden, diese Aufzeichnungen zur jederzeitigen Einsichtnahme durch die Behörde bereitgehalten werden und auf der Grundlage dieser Aufzeichnungen in zweijährlichen Intervallen ein Bericht betreffend die Einhaltung der Maßnahmen nach dem Stand der Technik der Behörde vorgelegt wird.
-(7) Probenahme und Analyse für einen Parameter des Anhangs A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anhang B enthaltenen Methodenvorschriften durchzuführen.
+(7) Probenahme und Analyse für einen Parameter des Anhangs A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen. Insbesondere sind die abweichenden oder speziellen Bestimmungen zur Probenahme gemäß Abschnitt V der Anlage A der MVW einzuhalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40041317","since":"2004-05-28"} -->
+<!-- {"label":"§ 5","id":"NOR40214766","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1, die
 - 1. bei Einleitung in ein Fließgewässer erstmalig nach dem 1. Jänner 1994,
@@ -141,9 +141,10 @@ geführt werden, diese Aufzeichnungen zur jederzeitigen Einsichtnahme durch die 
 wasserrechtlich bewilligt wurde, hat innerhalb von fünf Jahren den Emissionsbegrenzungen des § 1 Abs. 1 sowie des Anhangs A zu entsprechen.
 (2) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1, die den Überwachungsanforderungen des § 4 Abs. 4 Z 2 und 3 des BGBl. Nr. 872/1993 entspricht, erfüllt die Anforderungen nach § 4 Abs. 4 Z 2 bis 4.
 (3) Diese Verordnung tritt ein Jahr nach Ablauf des Tages der Kundmachung in Kraft. Die Verordnung über die Begrenzung von Abwasseremissionen aus Tankstellen und Fahrzeugreparatur- und -waschbetrieben, BGBl. Nr. 872/1993, tritt mit In-Kraft-Treten dieser Verordnung außer Kraft.
+(4) § 1 Abs. 1 Z 1, § 1 Abs. 5 Z 8, § 2, § 4 Abs. 7, Anhang A Pkt. 2.2, Anhang A Pkt. 22, Anhang A Fußnote b), h), l) und m) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40041318","since":"2004-05-28"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214767","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang A**
 **Emissionsbegrenzungen gemäß § 1**
@@ -157,7 +158,7 @@ wasserrechtlich bewilligt wurde, hat innerhalb von fünf Jahren den Emissionsbeg
 | 1. | Temperatur | 30 °C | 35 °C |
 | 2. | Toxizität |
 | 2.1 | Bakterientoxizität GL | 4 | a) |
-| 2.2 | Fischtoxizität GF | 2 | a) |
+| 2.2 | Fischeitoxizität GF,Ei | 2 | a) |
 | b) |
 | 3. | Absetzbare Stoffe | 0,5 ml/l | 10 ml/l |
 | c) | d) |
@@ -214,8 +215,7 @@ wasserrechtlich bewilligt wurde, hat innerhalb von fünf Jahren den Emissionsbeg
 | 21. | Schwerflüchtige lipo- | 20 mg/l | 50 mg/l |
 | phile Stoffe |
 | k) |
-| 22. | Summe der | 5,0 mg/l | 10 mg/l |
-| Kohlenwasserstoffe |
+| 22. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 | l) |
 | 23. | Ausblasbare org. | 0,1 mg/l | 0,1 mg/l |
 | geb. Halogene POX |
@@ -224,33 +224,16 @@ wasserrechtlich bewilligt wurde, hat innerhalb von fünf Jahren den Emissionsbeg
 | 24. | Summe der anion. | 1,0 mg/l | n) |
 | und nichtion. Tenside |
 - a) Eine Einleitung gemäß § 1 Abs. 1 darf keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage verursachen (siehe AAEV Anhang A)
-- b) Der Parameter GF ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Einleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Einleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - c) Die Festlegung für den Parameter Absetzbare Stoffe erübrigt eine Festlegung für den Parameter Abfiltrierbare Stoffe.
 - d) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass es nicht zu Ablagerungen auf Grund der Einleitung gemäß § 1 Abs. 1 kommt, die den Betrieb der öffentlichen Kanalisations- oder Abwasserreinigungsanlage stören.
 - e) Die Emissionsbegrenzung ist bei Abwasser aus einer Tätigkeit gemäß § 1 Abs. 2 Z 2, 3, 5, 7 und 8 vorzuschreiben.
 - f) Die Emissionsbegrenzung ist bei einer Einleitung aus einer Tätigkeit gemäß § 1 Abs. 2 Z 2, 3, 5, 7 und 8 an fahrbaren Maschinen und Geräten oder an Luftfahrzeugen vorzuschreiben.
 - g) Die Emissionsbegrenzung ist im Teilstrom aus der Anwendung oder dem Anfall des Stoffes vor Vermischung mit sonstigem (Ab)Wasser einzuhalten.
-- h) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“, Februar 1999).
+- h) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - i) Bei einer Einleitung aus einer Tätigkeit gemäß § 1 Abs. 2 Z 1, 4 oder 6 ist die Vorschreibung der Emissionsbegrenzung nicht erforderlich.
 - j) Deckt ein Betrieb oder eine Anlage gemäß § 1 Abs. 2 seinen Wasserbedarf aus einem Wasserversorgungssystem, in welchem aus Gründen der Entkeimung halogenhaltige oder halogenabspaltende Desinfektionsmittel eingesetzt werden, so kann der Emissionsbegrenzung ein der AOX-Belastung des bezogenen Frischwassers entsprechender AOX-Konzentrationswert hinzugezählt werden.
 - k) Die Vorschreibung ist bei einer Einleitung aus einer Tätigkeit gemäß § 1 Abs. 2 Z 4 erforderlich.
-- l) Die Festlegung für den Parameter Summe der Kohlenwasserstoffe erübrigt eine Festlegung für den Parameter BTX.
-- m) Die Emissionsbegrenzung ist bei einer Einleitung aus einer Tätigkeit gemäß § 1 Abs. 2 Z 5 vorzuschreiben, wenn leichtflüchtige halogenierte Kohlenwasserstoffe (LHKW) eingesetzt werden; sie ist am Teilstrom aus der Anwendung dieser Stoffe vor Vermischung mit sonstigem (Ab)Wasser einzuhalten. Anstelle des Parameters POX kann die Summe von Dichlormethan, 1-1-1-Trichlorethan, 1-2-Dichlorethan, Trichlorethen, Tetrachlorethen und eines sonst eingesetzten LHKW`s (ber. als Cl) bestimmt werden, sofern der Behörde bei der wasserrechtlichen Bewilligung der Einleitung bekannt gegeben wird, welche dieser LHKW eingesetzt werden.
+- l) Die Festlegung für den Parameter Kohlenwasserstoff-Index erübrigt eine Festlegung für den Parameter BTX.
+- m) Die Emissionsbegrenzung ist bei einer Einleitung aus einer Tätigkeit gemäß § 1 Abs. 2 Z 5 vorzuschreiben, wenn leichtflüchtige halogenierte Kohlenwasserstoffe (LHKW) eingesetzt werden; sie ist am Teilstrom aus der Anwendung dieser Stoffe vor Vermischung mit sonstigem (Ab)Wasser einzuhalten. Anstelle des Parameters POX kann die Summe von Dichlormethan, 1-1-1-Trichlorethan, 1-2-Dichlorethan, Trichlorethen, Tetrachlorethen und eines sonst eingesetzten LHKW`s (ber. als Cl) bestimmt werden, sofern der Behörde bei der wasserrechtlichen Bewilligung der Einleitung bekannt gegeben wird, welche dieser LHKW eingesetzt werden. Die Bestimmung der LHKW Einzelsubstanzen erfolgt gemäß den Methodenvorschriften der Anlage A Abschnitt II der MVW.
 - n) Eine Einleitung gemäß § 1 Abs. 1 darf keine Störungen des Betriebes der öffentlichen Abwasserreinigungsanlage (zB durch Bildung von Schaum- oder Schwimmschlammdecken, Beeinträchtigung der biologischen Abbauvorgänge) verursachen.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40041319","since":"2004-05-28"} -->
-
-**Anhang B**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 2, 5 bis 7, 9 bis 13, 15 bis 22 und 24 des Anhangs A sind an Hand einer nicht abgesetzten homogenisierten qualifizierten Stichprobe zu bestimmen.
-- 2. Die Parameter Nr. 1, 3, 4, 8, 14 und 23 des Anhangs A sind an Hand von Stichproben zu bestimmen.
-- 3. Ein auf Grund von § 4 Abs. 3 AAEV zusätzlich vorgeschriebener Parameter nach Anhang A der AAEV ist an Hand einer nicht abgesetzten homogenisierten qualifizierten Stichprobe zu bestimmen.
-- 4. Die Emissionsbegrenzungen der Parameter Nr. 2, 3, 5 bis 7, 9 bis 13, 15 und 17 bis 24 des Anhangs A beziehen sich auf Gesamtgehalte.
-- 5. Analysenmethoden
-- 5.1 Der Emissionsbegrenzung des Parameters Nr. 15 des Anhangs A liegt folgende oder gleichwertige Analysenmethode zugrunde. Für den Parameter Nr. 15 des Anhangs A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als die Emissionsbegrenzung. Bei der Anwendung der Analysenmethode für den Parameter Nr. 15 des Anhangs A sind die Maßnahmen zur Probenbehandlung gemäß AAEV Anhang C Z 6.5 durchzuführen.
-| Nr. | Parameter | Analysenmethode |
-| 15 | Phosphor-Gesamt | ÖNORM EN ISO 11885, März 1998 |
-- 5.2 Der ersatzweisen Bestimmung der Summe einzelner LHKW an Stelle des Parameters Nr. 23 des Anhangs A (POX) liegt folgende oder gleichwertige Analysenmethode zugrunde (Nr. 23.1). Für einen LHKW gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,001 mg/l (berechnet als Einzelsubstanz).
-| Nr. | Parameter | Analysenmethode |
-| 23.1 | Dichlormethan usw. | ÖNORM EN ISO | 10301, Februar 1998 |

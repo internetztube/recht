@@ -13,10 +13,10 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus Wasch- und Chemischreinigungsprozessen von Textilien
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40041298","since":"2004-05-27"} -->
+<!-- {"label":"§ 1","id":"NOR40215072","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 3 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anhang A festgelegten Emissionsbegrenzungen vorzuschreiben. Das Abwasser darf nachstehend genannte Stoffe nicht enthalten:
-- 1. Organische Komplexbildner (ausgenommen Phosphonate), die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von kleiner als 80% nach einer Testdauer von 28 Tagen aufweisen (ÖNORM EN ISO 7827 „Bestimmung der vollständigen aeroben biologischen Abbaubarkeit organischer Stoffe in einem wässrigen Medium“ Februar 1996);
+- 1. Organische Komplexbildner (ausgenommen Phosphonate), die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von kleiner als 80% nach einer Testdauer von 28 Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung);
 - 2. Biozide aus der Ausrüstung von Waschgut in Standbädern;
 - 3. organisch gebundene Halogene, die als Lösungsmittel in der Vorreinigung des Waschgutes eingesetzt werden;
 - 4. Elementarchlor sowie chlorhaltige oder chlorabspaltende Verbindungen aus dem Einsatz von Wasch- oder Waschhilfsmitteln, ausgenommen wenn derartige Stoffe im Klarspülprozess bei nachstehend genannten Waschgütern verwendet werden:
@@ -66,10 +66,10 @@ Das Einleitungsverbot für Stoffe der Z 1 bis 5 gilt als eingehalten, wenn nachg
   - g) vom Abwasser gesonderte Erfassung von Rückständen aus der Chemischreinigung und der Abwasserreinigung sowie deren Entsorgung (Abfallwirtschaftsgesetz, BGBl. Nr. 325/1990).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40041299","since":"2004-05-27"} -->
+<!-- {"label":"§ 2","id":"NOR40215073","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. Durch nachstehend genannte Parameter der Anhänge A und B werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
-Toxizität (Nr. 2), Arsen (Nr. 5), Blei (Nr. 6), Cadmium (Nr. 7), Chrom-Gesamt (Nr. 8), Kupfer (Nr. 9), Nickel (Nr. 10), Quecksilber (Nr. 11), Zink (Nr. 12), Freies Chlor (Nr. 13), Ammonium (Nr. 14), AOX (Nr. 20), Summe der Kohlenwasserstoffe (Nr. 21) und POX (Nr. 22).
+Toxizität (Nr. 2), Arsen (Nr. 5), Blei (Nr. 6), Cadmium (Nr. 7), Chrom-Gesamt (Nr. 8), Kupfer (Nr. 9), Nickel (Nr. 10), Quecksilber (Nr. 11), Zink (Nr. 12), Freies Chlor (Nr. 13), Ammonium (Nr. 14), AOX (Nr. 20), Kohlenwasserstoff-Index (Nr. 21) und POX (Nr. 22).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40041300","since":"2004-05-27"} -->
@@ -79,7 +79,7 @@ Toxizität (Nr. 2), Arsen (Nr. 5), Blei (Nr. 6), Cadmium (Nr. 7), Chrom-Gesamt (
 (3) Eine Einleitung gemäß § 1 Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Stundenfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV). Die höchstzulässige Stundenfracht eines Abwasserinhaltsstoffes ergibt sich durch Multiplikation der bei der wasserrechtlichen Bewilligung festzulegenden maximalen Stundenabwassermenge mit der Emissionsbegrenzung gemäß Anhang B; bei einer Anlage gemäß § 1 Abs. 4 mit einer bei der wasserrechtlichen Bewilligung festzulegenden maximalen stündlichen Füllmengenkapazität von größer als 50 Kilogramm ergibt sich die höchstzulässige Stundenfracht für den Parameter AOX durch Multiplikation dieser maximalen stündlichen Füllmengenkapazität (ausgedrückt in Kilogramm pro Stunde) mit der frachtspezifischen Emissionsbegrenzung nach Anhang B.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40041301","since":"2004-05-27"} -->
+<!-- {"label":"§ 4","id":"NOR40215074","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter der Anhänge A oder B ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -106,16 +106,17 @@ Toxizität (Nr. 2), Arsen (Nr. 5), Blei (Nr. 6), Cadmium (Nr. 7), Chrom-Gesamt (
 - 5. die Abwasserreinigungsanlage in jährlichen Intervallen durch eine Fachperson oder eine Fachanstalt auf Zustand und Funktion überprüft wird und von einem Befugten (§ 32b Abs. 3 WRG 1959) die Nichtüberschreitung der Emissionsbegrenzungen des Anhangs B Spalte II bestätigt wird und die Ergebnisse der durchgeführten Prüfungen aufgezeichnet werden und
 - 6. die Aufzeichnungen der Z 2 bis 5 zur jederzeitigen Einsichtnahme durch die Wasserrechtsbehörde bereitgehalten werden und diesbezüglich in zweijährlichen Intervallen der Wasserrechtsbehörde ein Bericht vorgelegt wird.
 Bei einem Betrieb mit mehreren Chemischreinigungsanlagen ist die Summe der maximalen Füllmengenkapazitäten der Einzelmaschinen maßgeblich für die Zuordnung zur Größenklasse nicht größer oder größer als 20 Kilogramm Behandlungsgut.
-(6) Probenahme und Analyse für einen Parameter der Anhänge A oder B sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anhang C enthaltenen Methodenvorschriften durchzuführen.
+(6) Probenahme und Analyse für einen Parameter der Anhänge A oder B sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen. Insbesondere sind die abweichenden oder speziellen Bestimmungen zur Probenahme gemäß Abschnitt V der Anlage A der MVW einzuhalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40041302","since":"2004-05-27"} -->
+<!-- {"label":"§ 5","id":"NOR40215077","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1, die nach dem 1. Juli 1994 erstmalig wasserrechtlich bewilligt wurde, hat innerhalb von fünf Jahren den Emissionsbegrenzungen des § 1 Abs. 1 sowie des Anhangs A zu entsprechen. Bei einer derartigen Einleitung gemäß § 4 Abs. 4 gilt der erstmalige Nachweis nach § 4 Abs. 4 als Anpassung im Sinne des § 33c Abs. 1 und 2 WRG 1959.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft. Die Verordnung über die Begrenzung von Abwasseremissionen aus Wasch- und Chemischreinigungsprozessen von Textilien, BGBl. Nr. 871/1993, tritt mit In-Kraft-Treten dieser Verordnung außer Kraft.
+(3) § 1 Abs. 1 Z 1, § 2, § 4 Abs. 6, Anhang A Pkt. 2.2 und Pkt 21, Anhang A Fußnote b), i ) und Anhang B Fußnote b) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang C außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40041303","since":"2004-05-27"} -->
+<!-- {"label":"Anl. 1","id":"NOR40215075","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang A**
 **Emissionsbegrenzungen gemäß § 1 Abs. 1**
@@ -126,7 +127,7 @@ Bei einem Betrieb mit mehreren Chemischreinigungsanlagen ist die Summe der maxim
 | 1. | Temperatur | 30 °C | 40 °C |
 | 2. | Toxizität b) |
 | 2.1 | Bakterientoxizität GL | 4 | c) |
-| 2.2 | Fischtoxizität GF | 2 | c) |
+| 2.2 | Fischeitoxizität GF,Ei | 2 | c) |
 | 3. | Abfiltrierbare Stoffe | 30 mg/l | 300 mg/l d) |
 | e) |
 | 4. | pH-Wert | 6,5-8,5 | 6,5-10,5 |
@@ -169,11 +170,11 @@ Bei einem Betrieb mit mehreren Chemischreinigungsanlagen ist die Summe der maxim
 | 20. | Adsorbierbare org. geb. | l) | l) |
 | Halogene AOX |
 | ber. als Cl |
-| 21. | Summe der Kohlenwasserstoffe | 10 mg/l | 20 mg/l |
+| 21. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 | f) | f) |
 | 22. | Summe der anion. und nichtion. Tenside | 3,0 mg/l | m) |
 - a) Bei Gefahr der Ausbildung von Vereisungen oder von Dämpfen mit daraus resultierenden gesundheitlichen Belastungen für das Betriebspersonal der öffentlichen Kanalisation ist die Anforderung zu verschärfen.
-- b) Der Parameter 2.2 (Fischtoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Der Parameter 2.2 (Fischeitoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - c) Eine Einleitung gemäß § 1 Abs. 1 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 - d) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn sichergestellt ist, dass es nicht zur Ausbildung von betriebsstörenden Verzopfungen an Rechen oder rotierenden Maschinenteilen in der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage auf Grund einer Einleitung gemäß § 1 Abs. 1 kommt.
 - e) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
@@ -185,7 +186,7 @@ Die Emissionsbegrenzungen sind am Teilstrom aus der Anwendung von Elementarchlor
 Werden in einem Betrieb gemäß § 1 Abs. 3 Elementarchlor sowie chlorhaltige oder chlorabspaltende Verbindungen zeitlich befristet eingesetzt, so gelten die Emissionsbegrenzungen nur für diesen Zeitraum (temporärer Teilstrom).
 Die Festlegungen für Freies Chlor gelten nicht für Abwasser aus der Wäsche von Waschgut des medizinischen Bereiches im Fall der Bekämpfung einer anzeigepflichtigen Krankheit nach § 1 Epidemiegesetz, BGBl. Nr. 186/1950, zuletzt geändert durch BGBl. Nr. 702/1974, wenn und solange aus seuchenhygienischen Gründen ein von Z 1 oder 2 abweichender höherer Restgehalt an Freiem Chlor im Abwasserteilstrom aus der Waschgutdesinfektion gefordert wird; für einen derartigen Fall kann keine Emissionsbegrenzung festgelegt werden.
 - h) Die Festlegung für den Parameter Freies Chlor erübrigt eine Festlegung für den Parameter Gesamt-Chlor.
-- i) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“ Februar 1999).
+- i) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - j) Die Emissionsbegrenzung gilt bei einer Abwassertemperatur größer als 12 °C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Bei diskontinuierlicher Temperaturmessung gilt die Abwassertemperatur von 12 °C als unterschritten, wenn bei fünf gleichmäßig über einen Tag verteilten Temperaturmessungen mehr als ein Messwert nicht größer ist als 12 °C. Bei kontinuierlicher Temperaturmessung gilt die Abwassertemperatur von 12 °C als unterschritten, wenn der arithmetische Mittelwert der Abwassertemperatur eines Tages nicht größer ist als 12 °C.
 - k) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - l) Für AOX gelten folgende Emissionsbegrenzungen:
@@ -199,7 +200,7 @@ Wird in einem Betrieb gemäß § 1 Abs. 3 neben anderem Waschgut auch solches au
 - m) Eine Einleitung gemäß § 1 Abs. 1 darf keine Störungen des Betriebes der öffentliche Abwasserreinigungsanlage (zB durch Bildung von Schaum- oder Schwimmschlammdecken, Beeinträchtigung der biologischen Abbauvorgänge) verursachen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40041304","since":"2004-05-27"} -->
+<!-- {"label":"Anl. 2","id":"NOR40215076","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang B**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2**
@@ -214,24 +215,4 @@ Wird in einem Betrieb gemäß § 1 Abs. 3 neben anderem Waschgut auch solches au
 | geb. Halogene POX | b) | b) |
 | ber. als Cl |
 - a) Bei einer Chemischreinigungsanlage mit einer Füllmengenkapazität von größer als 50 kg Behandlungsgut ist zusätzlich zur Emissionsbegrenzung für die Ablaufkonzentration eine frachtspezifische Emissionsbegrenzung von 0,25 mg AOX pro kg Füllmengenkapazität für Behandlungsgut einzuhalten. Die Zuordnung der Füllmengenkapazität einer Chemischreinigungsmaschine zur Größenklasse nicht größer oder größer als 50 kg richtet sich nach der bei der wasserrechtlichen Bewilligung festgelegten Füllmengenkapazität. Werden in einem Betrieb gemäß § 1 Abs. 4 mehrere Chemischreinigungsmaschinen eingesetzt, so ist jene Größenklasse maßgebend, die sich aus der Summe der Füllmengenkapazitäten der Einzelmaschinen ergibt.
-- b) Die Emissionsbegrenzung gilt auch als eingehalten, wenn der Gehalt des Abwassers an LHKW über die verwendeten Einzelsubstanzen bestimmt wird und die Summe dieser Einzelsubstanzen (ber. als Chlor) nicht größer ist als 0,1 mg/l.
-
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40041305","since":"2004-05-27"} -->
-
-**Anhang C**
-**Methodenvorschriften gemäß § 4**
-| C.1 | Für Abwasser gemäß § 1 Abs. 1 |
-| C.1.1 | Die Parameter Nr. 2, 5 bis 12, 14 bis 21 und 23 des Anhangs A sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen. |
-| C.1.2 | Die Parameter Nr. 1, 3, 4 und 13 des Anhangs A sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln. |
-| C.1.3 | Die Emissionsbegrenzungen der Parameter Nr. 2, 3, 5 bis 12 und 15 bis 21 des Anhangs A beziehen sich auf Gesamtgehalte. |
-| C.1.4 | Der Emissionsbegrenzung des Parameters Nr. 16 des Anhangs A liegt folgende oder gleichwertige Analysenmethode zugrunde. Für den Parameter Nr. 16 des Anhangs A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als die Emissionsbegrenzung. Die Probenvorbehandlung zur Bestimmung des Parameters Nr. 16 ist gemäß Z 6.5.1 des Anhangs C der AAEV 2000 durchzuführen. |
-| Nr. | Parameter | Analysenmethode |
-| 16 | Phosphor-Gesamt | ÖNORM EN ISO 11885, März 1998 |
-| C.2 | Für Abwasser gemäß § 1 Abs. 2 |
-| C.2.1 | Die Parameter Nr. 20 und 22 des Anhangs B sind an Hand von nicht abgesetzten homogenisierten qualifizierten Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen. |
-| C.2.2 | Ein gemäß § 4 Abs. 3 AAEV zusätzlich vorgeschriebener Parameter ist an Hand einer nicht abgesetzten homogenisierten qualifizierten Stichprobe zu bestimmen. |
-| C.2.3 | Die Emissionsbegrenzungen der Parameter Nr. 20 und 22 des Anhangs B beziehen sich auf Gesamtgehalte. |
-| C.2.4 | Der ersatzweisen Bestimmung der Summe einzelner LHKW an Stelle des Parameters POX (Nr. 22 des Anhangs B) liegt folgende oder gleichwertige Analysenmethode (Nr. 22.1) zu Grunde. Für einen LHKW gilt eine Analysenmethode als gleichwertig, wenn seine Bestimmungsgrenze kleiner ist als 0,001 mg/l (ber. als Einzelsubstanz). |
-| Nr. | Parameter | Analysenmethode |
-| 22.1 | Tetrachlorethen, Trichlorethen oder sonstige LHKW | ÖNORM EN ISO 10301, Febr. 1998 |
+- b) Die Emissionsbegrenzung gilt auch als eingehalten, wenn der Gehalt des Abwassers an leichtflüchtigen halogenierten Kohlenwasserstoffen (LHKW) über die verwendeten Einzelsubstanzen (Tetrachlorethen, Trichlorethen oder sonstige LHKW) bestimmt wird und die Summe dieser Einzelsubstanzen (ber. als Chlor) nicht größer ist als 0,1 mg/l. Die Bestimmung der LHKW Einzelsubstanzen erfolgt gemäß den Methodenvorschriften der Anlage A Abschnitt II der MVW.

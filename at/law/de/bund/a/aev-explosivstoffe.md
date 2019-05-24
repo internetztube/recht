@@ -54,10 +54,10 @@ language_status: "official"
 - 10. vom Abwasser gesonderte Erfassung und Verwertung von Rückständen aus der Produktion oder der Verarbeitung sowie aus der Abwasserreinigung oder deren Entsorgung l (Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102/2002).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40041374","since":"2004-05-27"} -->
+<!-- {"label":"§ 2","id":"NOR40214759","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. Durch nachstehend genannte Parameter des Anhangs A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
-Toxizität (Nr. 2), Blei (Nr. 6), Chrom VI (Nr. 7), Quecksilber (Nr. 8), Ammonium (Nr. 9), TNb (Nr. 10), Nitrit (Nr. 11), AOX (Nr. 18), Summe der Kohlenwasserstoffe (Nr. 19), Phenolindex (Nr. 20) und BTXE (Nr. 21).
+Toxizität (Nr. 2), Blei (Nr. 6), Chrom VI (Nr. 7), Quecksilber (Nr. 8), Ammonium (Nr. 9), TNb (Nr. 10), Nitrit (Nr. 11), AOX (Nr. 18), Kohlenwasserstoff-Index (Nr. 19), Phenolindex (Nr. 20) und BTXE (Nr. 21).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40041375","since":"2004-05-27"} -->
@@ -66,7 +66,7 @@ Toxizität (Nr. 2), Blei (Nr. 6), Chrom VI (Nr. 7), Quecksilber (Nr. 8), Ammoniu
 (2) Die höchstzulässige Tagesfracht eines Abwasserinhaltsstoffes, dessen Emissionsbegrenzung in Anhang A als produktionsspezifische Fracht festgelegt ist, ergibt sich durch Multiplikation dieser Emissionsbegrenzung mit der bei der wasserrechtlichen Bewilligung festzulegenden Größe der maximalen Tagesproduktionskapazität einer Anlage gemäß § 1 Abs. 3 Z 1 (ausgedrückt in Tonnen Explosivstoff pro Tag).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40041376","since":"2004-05-27"} -->
+<!-- {"label":"§ 4","id":"NOR40214760","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter des Anhangs A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -77,16 +77,17 @@ Toxizität (Nr. 2), Blei (Nr. 6), Chrom VI (Nr. 7), Quecksilber (Nr. 8), Ammoniu
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Messwert eines Parameters Nr. 2, 3 oder 5 bis 21 des Anhangs A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Parameter des Anhangs A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anhang B enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Parameter des Anhangs A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40041377","since":"2004-05-27"} -->
+<!-- {"label":"§ 5","id":"NOR40214761","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen des Anhangs A (für einen sonstigen Parameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung des Anhangs A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
+(3) § 2, § 4 Abs. 4, Anhang A Pkt. 2.4, Anhang A Pkt. 19, Anhang A Fußnote a) und Anhang A Fußnote e) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40041378","since":"2004-05-27"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214762","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang A**
 **Emissionsbegrenzungen gemäß § 1**
@@ -103,7 +104,7 @@ Toxizität (Nr. 2), Blei (Nr. 6), Chrom VI (Nr. 7), Quecksilber (Nr. 8), Ammoniu
 | GL |
 | 2.3 | Daphnientoxizität | 4 | b) |
 | GD |
-| 2.4 | Fischtoxizität GF | 2 | b) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | b) |
 | 3. | Abfiltrierbare Stoffe | 50 mg/l | 150 mg/l |
 | c) |
 | 4. | pH-Wert | 6,5-9,0 | 6,5-10,5 |
@@ -146,8 +147,7 @@ Toxizität (Nr. 2), Blei (Nr. 6), Chrom VI (Nr. 7), Quecksilber (Nr. 8), Ammoniu
 | 18. | Adsorbierbare org. | 0,5 mg/l | 0,5 mg/l |
 | geb. Halogene AOX |
 | ber. als Cl |
-| 19. | Summe der | 5,0 mg/l | 10 mg/l |
-| Kohlenwasserstoffe |
+| 19. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 | 20. | Phenolindex | 0,1 mg/l | 10 mg/l |
 | ber. als Phenol |
 | 21. | Summe der flüchtigen | 0,1 mg/l | 0,1 mg/l |
@@ -155,11 +155,11 @@ Toxizität (Nr. 2), Blei (Nr. 6), Chrom VI (Nr. 7), Quecksilber (Nr. 8), Ammoniu
 | Kohlenwasserstoffe |
 | Benzol, Toluol, Xylole |
 | und Ethylbenzol BTXE |
-- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter 2.4 (Fischtoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter 2.4 (Fischeitoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - b) Eine Einleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - d) Die Vorschreibung der Emissionsbegrenzung ist nur erforderlich bei Herstellung oder Verarbeitung eines quecksilberhaltigen Explosivstoffes. Wird in einem Betrieb gemäß § 1 Abs. 3 neben sonstigen Explosivstoffen auch ein quecksilberhaltiger Explosivstoff hergestellt oder verarbeitet, so ist die Emissionsbegrenzung am Abwasserteilstrom aus dem Quecksilbereinsatz vor Vermischung mit sonstigem (Ab)Wasser einzuhalten.
-- e) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“ Februar 1999).
+- e) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - f) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - g) Bei einer TNb – Zulaufkonzentration der Tagesmischprobe von größer als 400 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TNb-Mindesteliminationsleistung von 90% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TNb-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Bei der Herstellung von Salpetersäureester-Explosivstoffen (§ 1 Abs. 3 Z 1) ist an Stelle der Emissionsbegrenzung für die Konzentration die produktionsspezifische Emissionsbegrenzung vorzuschreiben; diese bezieht sich auf die Tonne installierte Produktionskapazität für Salpetersäureester-Explosivstoffe.
 - h) Bei einer NO2-N-Zulaufkonzentration der Tagesmischprobe von größer als 5 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer NO2-N-Mindesteliminationsleistung von 70% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der NO2-N-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Bei der Herstellung von Salpetersäureester-Explosivstoffen (§ 1 Abs. 3 Z 1) ist an Stelle der Emissionsbegrenzung für die Konzentration die produktionsspezifische Emissionsbegrenzung vorzuschreiben; diese bezieht sich auf die Tonne installierte Produktionskapazität für Salpetersäureester-Explosivstoffe.
@@ -167,12 +167,3 @@ Toxizität (Nr. 2), Blei (Nr. 6), Chrom VI (Nr. 7), Quecksilber (Nr. 8), Ammoniu
 - j) Bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 200 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 85% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Bei der Herstellung von Salpetersäureester-Explosivstoffen (§ 1 Abs. 3 Z 1) ist an Stelle der Emissionsbegrenzung für die Konzentration die produktionsspezifische Emissionsbegrenzung vorzuschreiben; diese bezieht sich auf die Tonne installierte Produktionskapazität für Salpetersäureester-Explosivstoffe.
 - k) Bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 600 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindesteliminationsleistung von 85% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Bei der Herstellung von Salpetersäureester-Explosivstoffen (§ 1 Abs. 3 Z 1) ist an Stelle der Emissionsbegrenzung für die Konzentration die produktionsspezifische Emissionsbegrenzung vorzuschreiben; diese bezieht sich auf die Tonne installierte Produktionskapazität für Salpetersäureester-Explosivstoffe.
 - l) Bei einer BSB5-Zulaufkonzentration der Tagesmischprobe von größer als 1 000 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer BSB5-Mindesteliminationsleistung von 97,5% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der BSB5-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Bei der Herstellung von Salpetersäureester-Explosivstoffen (§ 1 Abs. 3 Z 1) ist an Stelle der Emissionsbegrenzung für die Konzentration die produktionsspezifische Emissionsbegrenzung vorzuschreiben; diese bezieht sich auf die Tonne installierte Produktionskapazität für Salpetersäureester-Explosivstoffe.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40041379","since":"2004-05-27"} -->
-
-**Anhang B**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 2, 5, 6, 8 bis 10, 12, 13 und 15 bis 20 des Anhangs A sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen.
-- 2. Die Parameter Nr. 1, 3, 4, 7, 11, 14 und 21 des Anhangs A sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Emissionsbegrenzungen der Parameter Nr. 2, 3, 5, 6, 8, 10, 12 und 15 bis 21 des Anhangs A beziehen sich auf Gesamtgehalte.

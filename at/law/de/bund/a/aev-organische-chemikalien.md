@@ -58,10 +58,10 @@ language_status: "official"
 - 10. vom Abwasser gesonderte Erfassung und Verwertung von Rückständen aus der Produktion oder Verarbeitung sowie aus der Abwasserreinigung oder deren externe Entsorgung als Abfall (Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102/2002).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40041343","since":"2004-05-27"} -->
+<!-- {"label":"§ 2","id":"NOR40214999","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. Durch nachstehend genannte Parameter der Anhänge A bis C werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
-Toxizität (Nr. 2), Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9), Chrom – Gesamt (Nr. 10), Cobalt (Nr. 11), Kupfer (Nr. 13), Molybdän (Nr. 14), Nickel (Nr. 15), Quecksilber (Nr. 16), Silber (Nr. 17), Vanadium (Nr. 18), Zink (Nr. 19), Zinn (Nr. 20), Gesamt – Chlor (Nr. 21), Ammonium (Nr. 22), Cyanid leicht freisetzbar (Nr. 24), Cyanid – Gesamt (Nr. 25), Nitrit (Nr. 28), Sulfid (Nr. 31), AOX (Nr. 36), Summe der Kohlenwasserstoffe (Nr. 38), POX (Nr. 39), Phenolindex (Nr. 40) und BTXE (Nr. 42).
+Toxizität (Nr. 2), Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9), Chrom – Gesamt (Nr. 10), Cobalt (Nr. 11), Kupfer (Nr. 13), Molybdän (Nr. 14), Nickel (Nr. 15), Quecksilber (Nr. 16), Silber (Nr. 17), Vanadium (Nr. 18), Zink (Nr. 19), Zinn (Nr. 20), Gesamt – Chlor (Nr. 21), Ammonium (Nr. 22), Cyanid leicht freisetzbar (Nr. 24), Cyanid – Gesamt (Nr. 25), Nitrit (Nr. 28), Sulfid (Nr. 31), AOX (Nr. 36), Kohlenwasserstoff-Index (Nr. 38), POX (Nr. 39), Phenolindex (Nr. 40) und BTXE (Nr. 42).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40041344","since":"2004-05-27"} -->
@@ -73,7 +73,7 @@ Toxizität (Nr. 2), Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9)
 (5) Bei einer Einleitung gemäß § 1 Abs. 4 aus der Herstellung von Thioharnstoff-Oxidationsprodukten ergibt sich die höchstzulässige Tagesfracht für die durch einen Parameter TNb, TOC oder CSB erfassten Abwasserinhaltsstoffe durch Multiplikation der produktionsspezifischen Emissionsbegrenzung gemäß Anhang C mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden Größe der maximalen Tagesproduktionskapazität für Thioharnstoff-Oxidationsprodukte (ausgedrückt in Tonnen pro Tag).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40041345","since":"2004-05-27"} -->
+<!-- {"label":"§ 4","id":"NOR40215000","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter der Anhänge A bis C ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -84,16 +84,17 @@ Toxizität (Nr. 2), Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9)
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Messwert eines Parameters Nr. 2, 3 oder 5 bis 42 der Anhänge A bis C ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Parameter der Anhänge A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anhang D enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Parameter der Anhänge A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40041346","since":"2004-05-27"} -->
+<!-- {"label":"§ 5","id":"NOR40215001","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2 bis 4 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anhänge A bis C (für einen sonstigen Parameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung nach Anhang A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
+(3) § 2, § 4 Abs. 4, Anhang A Pkt. 2.4 und Pkt. 38, Anhang A Fußnote a) und f), Anhang B Pkt. 2.4 und Pkt. 38, Anhang B Fußnote a) und g), Anhang C Pkt. 2.4 und Pkt 38, Anhang C Fußnote b) und i) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang D außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40041347","since":"2004-05-27"} -->
+<!-- {"label":"Anl. 1","id":"NOR40215002","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang A**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2**
@@ -105,7 +106,7 @@ Toxizität (Nr. 2), Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9)
 | 2.1 | Algentoxizität GA | 8 | b) |
 | 2.2 | Bakterientoxizität GL | 4 | b) |
 | 2.3 | Daphnientoxizität GD | 4 | b) |
-| 2.4 | Fischtoxizität GF | 2 | b) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | b) |
 | 3. | Abfiltrierbare Stoffe | 30 mg/l | 150 mg/l |
 | c) |
 | 4. | pH-Wert | 6,5-8,5 | 6,5-9,5 |
@@ -160,25 +161,25 @@ Toxizität (Nr. 2), Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9)
 | 36. | Adsorbierbare org. | 0,5 mg/l | 0,5 mg/l |
 | geb. Halogene AOX |
 | ber. als Cl |
-| 38. | Summe der Kohlenwasserstoffe | 5,0 mg/l | 10 mg/l |
+| 38. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 | 42. | Summe der flüchtigen | 0,1 mg/l | 0,1 mg/l |
 | aromatischen |
 | Kohlenwasserstoffe |
 | Benzol, Toluol, Xylole |
 | und |
 | Ethylbenzol BTXE |
-- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter 2.4 (Fischtoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter 2.4 (Fischeitoxizität GF,Ei) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - b) Eine Einleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - d) Bei Abwasser aus der Herstellung von cadmiumorganischen Verbindungen ist zusätzlich zur Emissionsbegrenzung für die Konzentration eine produktionsspezifische Emissionsbegrenzung von 0,1 kg/t einzuhalten; diese bezieht sich auf die Tonne installierte Einsatzkapazität für Cadmium. Werden in einem Betrieb gemäß § 1 Abs. 5 neben anderen metallorganischen Verbindungen auch cadmiumorganische Verbindungen hergestellt, so sind die Emissionsbegrenzungen für Cadmium am Abwasserteilstrom vor Vermischung mit sonstigem (Ab)Wasser einzuhalten.
 - e) Bei Abwasser aus der Herstellung von quecksilberorganischen Verbindungen ist zusätzlich zur Emissionsbegrenzung für die Konzentration eine produktionsspezifische Emissionsbegrenzung von 0,01 kg/t einzuhalten; diese bezieht sich auf die Tonne installierte Einsatzkapazität für Quecksilber. Werden in einem Betrieb gemäß § 1 Abs. 5 neben anderen metallorganischen Verbindungen auch quecksilberorganische Verbindungen hergestellt, so sind die Emissionsbegrenzungen für Quecksilber am Abwasserteilstrom vor Vermischung mit sonstigem (Ab)Wasser einzuhalten.
-- f) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“ Februar 1999).
+- f) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (Methode betreffend Ausführung von Kanalanlagen gemäß Anlage A Abschnitt IV der MVW).
 - g) Summe aus organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - h) Bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 200 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 85% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
 - i) Bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 600 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindesteliminationsleistung von 85% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40041348","since":"2004-05-27"} -->
+<!-- {"label":"Anl. 2","id":"NOR40215003","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang B**
 **Emissionsbegrenzungen gemäß § 1 Abs. 3**
@@ -190,7 +191,7 @@ Toxizität (Nr. 2), Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9)
 | 2.1 | Algentoxizität GA | 8 | b) |
 | 2.2 | Bakterientoxizität GL | 4 | b) |
 | 2.3 | Daphnientoxizität GD | 4 | b) |
-| 2.4 | Fischtoxizität GF | 2 | b) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | b) |
 | 3. | Abfiltrierbare Stoffe | 30 mg/l | 150 mg/l |
 | c) | d) |
 | 4. | pH-Wert | 6,5-8,5 | 6,0-10,0 |
@@ -233,7 +234,7 @@ Toxizität (Nr. 2), Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9)
 | ber. als Cl |
 | 37. | Schwerflüchtige | 20 mg/l | 100 mg/l |
 | lipophile Stoffe |
-| 38. | Summe der Kohlenwasserstoffe | 5,0 mg/l | 10 mg/l |
+| 38. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 | 39. | Ausblasbare org. | m) | m) |
 | geb. Halogene POX |
 | ber. als Cl |
@@ -245,13 +246,13 @@ Toxizität (Nr. 2), Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9)
 | Kohlenwasserstoffe |
 | Benzol, Toluol, Xylole |
 | und Ethylbenzol BTXE |
-- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 3 geschädigt werden kann. Der Parameter 2.4 (Fischtoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 3 geschädigt werden kann. Der Parameter 2.4 (Fischeitoxizität GF,Ei) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - b) Eine Einleitung gemäß § 1 Abs. 3 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - d) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn sichergestellt ist, dass zu keinen Ablagerungen auf Grund einer Einleitung gemäß § 1 Abs. 3 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
 - e) Muss aus hygienischen Gründen die Sterilisierung von Teilen einer Anlage mit Tätigkeiten gemäß § 1 Abs. 6 oder ihres Abwassersystems erfolgen, so ist eine Emissionsbegrenzung für Gesamtchlor von 0,7 g/l für die Dauer von maximal sieben aufeinander folgenden Tagen zulässig.
 - f) Die Festlegung für den Parameter Gesamtchlor erübrigt eine Festlegung für den Parameter Freies Chlor.
-- g) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (ÖNORM B 2503, Februar 1999).
+- g) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - h) Summe aus organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - i) Bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 200 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 85% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Bei Abwasser aus der Herstellung von Tallölprodukten aus Schwarzlauge des chemischen Holzaufschlusses nach dem Sulfatverfahren ist an Stelle der Emissionsbegrenzung für die Konzentration eine produktionsspezifische Emissionsbegrenzung von 0,2 kg/t vorzuschreiben; diese produktionsspezifische Emissionsbegrenzung bezieht sich auf die Tonne installierte Produktionskapazität für Tallölprodukte einer Anlage gemäß § 1 Abs. 6.
 - j) Bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 600 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindesteliminationsleistung von 85% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Bei Abwasser aus der Herstellung von Tallölprodukten aus Schwarzlauge des chemischen Holzaufschlusses nach dem Sulfatverfahren ist an Stelle der Emissionsbegrenzung für die Konzentration eine produktionsspezifische Emissionsbegrenzung von 0,4 kg/t vorzuschreiben; diese produktionsspezifische Emissionsbegrenzung bezieht sich auf die Tonne installierte Produktionskapazität für Tallölprodukte einer Anlage gemäß § 1 Abs. 6.
@@ -264,7 +265,7 @@ Toxizität (Nr. 2), Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9)
 - n) Eine Einleitung gemäß § 1 Abs. 3 darf keine Störungen des Betriebes der öffentlichen Abwasserreinigungsanlage (zB durch Bildung von Schaum- oder Schwimmschlammdecken, Beeinträchtigungen der biologischen Abbauvorgänge) verursachen.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40041349","since":"2004-05-27"} -->
+<!-- {"label":"Anl. 3","id":"NOR40215004","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang C**
 **Emissionsbegrenzungen gemäß § 1 Abs. 4**
@@ -277,7 +278,7 @@ Toxizität (Nr. 2), Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9)
 | 2.1 | Algentoxizität GA | 16 | c) |
 | 2.2 | Bakterientoxizität GL | 8 | c) |
 | 2.3 | Daphnientoxizität GD | 8 | c) |
-| 2.4 | Fischtoxizität GF | 2 | c) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | c) |
 | 3. | Abfiltrierbare Stoffe | 30 mg/l | 150 mg/l |
 | d) | e) |
 | 4. | pH-Wert | 6,5-8,5 | 6,0-10 |
@@ -353,7 +354,7 @@ Toxizität (Nr. 2), Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9)
 | ber. als Cl |
 | 37. | Schwerflüchtige | 20 mg/l | 100 mg/l |
 | lipophile Stoffe |
-| 38. | Summe der Kohlenwasserstoffe | 5,0 mg/l | 10 mg/l |
+| 38. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 | 39. | Ausblasbare org. | p) | p) |
 | geb. Halogene POX |
 | ber. als Cl |
@@ -366,14 +367,14 @@ Toxizität (Nr. 2), Arsen (Nr. 6), Barium (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9)
 | Toluol, Xylole und |
 | Ethylbenzol BTXE |
 - a) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig sofern sichergestellt ist, dass es nicht zur Ausbildung von Dämpfen kommt, die Beeinträchtigungen der Umgebung, Vereisungen oder gesundheitliche Belastungen für das Betriebspersonal der öffentlichen Kanalisationsanlage hervorrufen.
-- b) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 4 geschädigt werden kann. Der Parameter 2.4 (Fischtoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 4 geschädigt werden kann. Der Parameter 2.4 (Fischeitoxizität GF,Ei) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - c) Eine Einleitung gemäß § 1 Abs. 4 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 - d) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - e) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn sichergestellt ist, dass es zu keinen Ablagerungen auf Grund einer Einleitung gemäß § 1 Abs. 4 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
 - f) Bei Abwasser aus der Herstellung eines (einer) cadmiumhaltigen organischen Zwischenproduktes (Feinchemikalie) ist zusätzlich zur Emissionsbegrenzung für die Konzentration eine produktionsspezifische Emissionsbegrenzung von 0,1 kg/t einzuhalten; diese bezieht sich auf die Tonne installierte Einsatzkapazität für Cadmium. Werden in einem Betrieb gemäß § 1 Abs. 7 neben anderen organischen Zwischenprodukten oder Feinchemikalien auch cadmiumhaltige organische Zwischenprodukte oder Feinchemikalien hergestellt, so sind die Emissionsbegrenzungen für Cadmium am Abwasserteilstrom vor Vermischung mit sonstigem (Ab)Wasser einzuhalten.
 - g) Bei Abwasser aus der Herstellung eines (einer) quecksilberhaltigen organischen Zwischenproduktes (Feinchemikalie) ist zusätzlich zur Emissionsbegrenzung für die Konzentration eine produktionsspezifische Emissionsbegrenzung von 0,01 kg/t einzuhalten; diese bezieht sich auf die Tonne installierte Einsatzkapazität für Quecksilber. Werden in einem Betrieb gemäß § 1 Abs. 7 neben anderen organischen Zwischenprodukten oder Feinchemikalien auch quecksilberhaltige organische Zwischenprodukte oder Feinchemikalien hergestellt, so sind die Emissionsbegrenzungen für Quecksilber am Abwasserteilstrom vor Vermischung mit sonstigem (Ab)Wasser einzuhalten.
 - h) Die Festlegung für den Parameter Gesamtchlor erübrigt eine Festlegung für den Parameter Freies Chlor.
-- i) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (ÖNORM B 2503, Februar 1999).
+- i) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - j) Summe aus organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - k) Bei Abwasser aus der Herstellung von Thioharnstoff-Oxidationsprodukten ist an Stelle der Emissionsbegrenzung für die Konzentration eine produktionsspezifische Emissionsbegrenzung von 12 kg/t vorzuschreiben; diese produktionsspezifische Emissionsbegrenzung bezieht sich auf die Tonne installierte Produktionskapazität für Thioharnstoff-Oxidationsprodukte einer Anlage gemäß § 1 Abs. 7.
 - l) Bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 200 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 85% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Bei Abwasser aus der Herstellung von Thioharnstoff-Oxidationsprodukten ist an Stelle der Emissionsbegrenzung für die Konzentration eine produktionsspezifische Emissionsbegrenzung von 5 kg/t vorzuschreiben; diese produktionsspezifische Emissionsbegrenzung bezieht sich auf die Tonne installierte Produktionskapazität für Thioharnstoff-Oxidationsprodukte einer Anlage gemäß § 1 Abs. 7.
@@ -394,19 +395,3 @@ Z 1 oder 2 nachgewiesen wird, dass das Abwasser gemäß § 1 Abs. 4 keine Beeint
   - 2. bei Einleitung in eine öffentliche Kanalisation 5 mg/l (davon für Benzol allein 0,5 mg/l [ber. als C6 H6]). Fußnote o) kann sinngemäß angewendet werden, wenn
     - – das im Abwasser enthaltene Aromatengemisch einen Benzolanteil von nicht größer als 10 Masseprozent aufweist und
     - – im Ablauf der öffentlichen Abwasserreinigungsanlage eine Emissionsbegrenzung für BTXE von 0,1 mg/l eingehalten wird.
-
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40041350","since":"2004-05-27"} -->
-
-**Anhang D**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 2, 5 bis 20, 22, 23, 26, 27, 29, 30, 33 bis 38, 40 und 41 der Anhänge A bis C sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen.
-- 2. Die Parameter Nr. 1, 3, 4, 21, 24, 25, 28, 31, 32, 39 und 42 der Anhänge A bis C sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Emissionsbegrenzungen der Parameter Nr. 2, 3, 5 bis 20, 23, 25, 27, 29, 33 bis 40 und 42 der Anhänge A bis C beziehen sich auf Gesamtgehalte.
-- 4. Den Emissionsbegrenzungen der Parameter Nr. 14, 18, 23 und 25 der Anhänge A bis C liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für einen Parameter Nr. 14, 18, 23 und 25 der Anhänge A bis C gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als die Emissionsbegrenzung.
-| Nr. | Parameter | Analysenmethode |
-| 14 | Molybdän | ÖNORM EN ISO 11885, März 1998 |
-| 18 | Vanadium | ÖNORM EN ISO 11885, März 1998 |
-| 23 | Bor | ÖNORM EN ISO 11885, März 1998 |
-| 25 | Cyanid – Gesamt | ÖNORM EN ISO 14403, April 1998 |
-| ÖNORM M 6285, Dez. 1988 |

@@ -13,10 +13,10 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Textilveredelung und Behandlung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40041351","since":"2004-05-27"} -->
+<!-- {"label":"§ 1","id":"NOR40215059","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anhang A festgelegten Emissionsbegrenzungen vorzuschreiben. Das Abwasser darf nachstehend genannte Stoffe aus dem Einsatz in Tätigkeiten des Abs. 2 nicht enthalten:
-- 1. Organische Komplexbildner, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von kleiner als 80% nach einer Testdauer von 28 Tagen aufweisen (ÖNORM EN ISO 7827 „Bestimmung der vollständigen aeroben biologischen Abbaubarkeit organischer Stoffe in einem wässrigen Medium“ Februar 1996); ausgenommen sind
+- 1. Organische Komplexbildner, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von kleiner als 80% nach einer Testdauer von 28 Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung); ausgenommen sind
   - a) Phosphonate,
   - b) Polyacrylate und Maleinsäure-Copolymerisate,
   - c) Polyvinylalkohole aus der Anwendung von Klebstoffen beim Bedrucken oder von Vliesen beim Nassätzen;
@@ -57,18 +57,18 @@ für die Herstellung von Druckschablonen und -zylindern;
 - 4. Auftrennung des Abwassers in hoch- und niedrigbelastete Teilströme zwecks getrennter Reinigung und nachfolgender Wiederverwendung oder Entsorgung (zB Laugen, Färbe- und Waschflotten, Appreturrestflotten); Mehrfachverwendung von Wasch- und Spülwässern, erforderlichenfalls nach getrennter Reinigung (zB Wasser aus der Wäsche von Schablonen, Druckdecken oder Druckmaschinen);
 - 5. Einsatz wasserfreier Färbeverfahren, sofern dies auf Grund der zu färbenden Textilien und der einzusetzenden Farbmittel mit wirtschaftlich vertretbarem Aufwand möglich ist;
 - 6. Abwasserfreies Vorreinigen von Fässern und Gebinden;
-- 7. Einsatz von synthetischen Schlichten, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von größer als 80% nach einer Testdauer von sieben Tagen aufweisen (ÖNORM EN ISO 7827 Februar 1996);
-- 8. soweit auf Grund der eingesetzten Veredelungs- und Behandlungsverfahren möglich Verzicht auf den Einsatz von Arbeits- oder Hilfsstoffen mit wassergefährdenden Eigenschaften; Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Stoffe; Einsatz von organischen Komplexbildnern, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von größer als 80% nach einer Testdauer von 28 Tagen aufweisen (ÖNORM EN ISO 7827 Februar 1996);
+- 7. Einsatz von synthetischen Schlichten, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von größer als 80% nach einer Testdauer von sieben Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der MVW);
+- 8. soweit auf Grund der eingesetzten Veredelungs- und Behandlungsverfahren möglich Verzicht auf den Einsatz von Arbeits- oder Hilfsstoffen mit wassergefährdenden Eigenschaften; Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Stoffe; Einsatz von organischen Komplexbildnern, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von größer als 80% nach einer Testdauer von 28 Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der MVW);
 - 9. in Abhängigkeit von den Veredelungs- und Behandlungsarten und -qualitäten Verzicht auf oder Änderung von Veredelungs- oder Behandlungsprozessen, in denen gefährliche Stoffe gemäß § 33a WRG 1959 eingesetzt werden (zB Pentachlorphenollaurat, Aktivchlor, Polyvinylalkohole, Carboxymethylcellulose, Polyacrylate, halogenorganische Lösungsmittel);
 - 10. Einsatz von Pufferbecken oder anderen gleichwertigen Maßnahmen zur Abminderung von Abwassermengen- und Schmutzfrachtspitzen;
 - 11. Einsatz physikalischer, physikalisch-chemischer oder chemischer Abwasserreinigungsverfahren für einzelne Teilströme (zB Oxidation/Reduktion, Fällung/Flockung, Emulsionsspaltung, Extraktion, Membrantechnik, Elektrolyse) und für das Gesamtabwasser (zB Neutralisation, Sedimentation, Filtration, Fällung/Flockung, Ionentausch) beim Direkt- und Indirekteinleiter; beim Direkteinleiter auch biologische Abwasserwasserreinigung mit Entfernung der Kohlenstoffverbindungen, Nitrifikation sowie Entfernung der Stickstoff- und Phosphorverbindungen;
 - 12. vom Abwasser gesonderte Erfassung und Verwertung der bei der Produktion oder bei der Abwasserreinigung anfallenden Rückstände oder deren externe Entsorgung (Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102/2002).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40041352","since":"2004-05-27"} -->
+<!-- {"label":"§ 2","id":"NOR40215060","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. Durch nachstehend genannte Parameter des Anhangs A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
-Toxizität (Nr. 2), Blei (Nr. 7), Chrom-Gesamt (Nr. 8), Chrom-VI (Nr. 9), Cobalt (Nr. 10), Kupfer (Nr. 12), Nickel (Nr. 13), Zink (Nr. 14), Zinn (Nr. 15), Gesamtchlor (Nr. 16), Ammonium (Nr. 17), Sulfid (Nr. 21), AOX (Nr. 26), Summe der Kohlenwasserstoffe (Nr. 27), Phenolindex (Nr. 28) und BTXE (Nr. 30).
+Toxizität (Nr. 2), Blei (Nr. 7), Chrom-Gesamt (Nr. 8), Chrom-VI (Nr. 9), Cobalt (Nr. 10), Kupfer (Nr. 12), Nickel (Nr. 13), Zink (Nr. 14), Zinn (Nr. 15), Gesamtchlor (Nr. 16), Ammonium (Nr. 17), Sulfid (Nr. 21), AOX (Nr. 26), Kohlenwasserstoff-Index (Nr. 27), Phenolindex (Nr. 28) und BTXE (Nr. 30).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40041353","since":"2004-05-27"} -->
@@ -76,7 +76,7 @@ Toxizität (Nr. 2), Blei (Nr. 7), Chrom-Gesamt (Nr. 8), Chrom-VI (Nr. 9), Cobalt
 § 3. Eine Einleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40041354","since":"2004-05-27"} -->
+<!-- {"label":"§ 4","id":"NOR40215061","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter des Anhangs A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -96,16 +96,17 @@ Toxizität (Nr. 2), Blei (Nr. 7), Chrom-Gesamt (Nr. 8), Chrom-VI (Nr. 9), Cobalt
   - c) die Einhaltung der in Betracht kommenden Maßnahmen nach dem Stand der Technik nach Z 2, insbesondere auch hinsichtlich der ordnungsgemäßen Entsorgung der anfallenden festen und flüssigen Abfälle
 geführt werden, diese Aufzeichnungen zur jederzeitigen Einsichtnahme durch die Wasserrechtsbehörde bereitgehalten werden und in zweijährlichen Intervallen auf der Grundlage dieser Aufzeichnungen ein Bericht betreffend die Einhaltung der Festlegungen der Z 1 und 2 der Wasserrechtsbehörde vorgelegt wird.
 Bei Durchführung der Überwachung nach den Bestimmungen der Z 1 bis 3 ist eine Überwachung mittels Abwasserprobenahme und -analyse nicht erforderlich.
-(5) Probenahme und Analyse für einen Parameter des Anhangs A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anhang C enthaltenen Methodenvorschriften durchzuführen.
+(5) Probenahme und Analyse für einen Parameter des Anhangs A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40041355","since":"2004-05-27"} -->
+<!-- {"label":"§ 5","id":"NOR40215062","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1, die nach dem 25. September 1992 erstmalig wasserrechtlich bewilligt wurde, hat innerhalb von fünf Jahren den Emissionsbegrenzungen des § 1 Abs. 1 sowie des Anhangs A zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft. Die Verordnung über die Begrenzung von Abwasseremissionen aus Textilveredelungs- und -behandlungsbetrieben, BGBl. Nr. 612/ 1992, sowie Abschnitt IX der Verordnung BGBl. Nr. 537/1993 treten mit In-Kraft-Treten dieser Verordnung außer Kraft.
+(3) § 1 Abs. 1 Z 1, § 1 Abs. 5 Z 7 und Z 8, § 2, § 4 Abs. 5, Anhang A Pkt. 2.2, Pkt. 27, Anhang A Fußnote c), m) und n) und Anhang B Pkt. 27 in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang C außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40041356","since":"2004-05-27"} -->
+<!-- {"label":"Anl. 1","id":"NOR40215063","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang A**
 **Emissionsbegrenzungen gemäß § 1**
@@ -114,7 +115,7 @@ Bei Durchführung der Überwachung nach den Bestimmungen der Z 1 bis 3 ist eine 
 | 1. | Temperatur | 30 °C | 40 °C |
 | 2. | Toxizität | a) |
 | 2.1 | Bakterientoxizität GL | 4 | b) |
-| 2.2 | Fischtoxizität GF | 2 | b) |
+| 2.2 | Fischeitoxizität GF,Ei | 2 | b) |
 | c) |
 | 3. | Abfiltrierbare Stoffe | 30 mg/l | 300 mg/l |
 | d) | e) |
@@ -175,14 +176,14 @@ Bei Durchführung der Überwachung nach den Bestimmungen der Z 1 bis 3 ist eine 
 | 26. | Adsorbierbare org. | q) | q) |
 | geb. Halogene AOX |
 | ber. als Cl |
-| 27. | Summe der Kohlenwasserstoffe | 5,0 mg/l | 20 mg/l |
+| 27. | Kohlenwasserstoff-Index | 5,0 mg/l | 20 mg/l |
 | 28. | Phenolindex | 0,1 mg/l | 10 mg/l |
 | ber. als Phenol |
 | 29. | Summe der anion. und nichtion. Tenside | 2,0 mg/l | r) |
 | 30. | Summe der flüchtigen aromatischen Kohlenwasserstoffe Benzol, Toluol, Xylole und Ethylbenzol BTXE | 0,1 mg/l | 0,1 mg/l |
 - a) Bei Gefahr der Ausbildung von Vereisungen oder von Dämpfen mit daraus resultierenden gesundheitlichen Belastungen für das Betriebspersonal der öffentlichen Kanalisation ist die Anforderung zu verschärfen.
 - b) Eine Einleitung gemäß § 1 Abs. 1 darf keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage verursachen.
-- c) Der Parameter GF ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- c) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - d) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - e) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn sichergestellt ist, dass es nicht zur Ausbildung von betriebsstörenden Verzopfungen an Rechen oder rotierenden Maschinenteilen in der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage auf Grund einer Einleitung gemäß § 1 Abs. 1 kommt.
 - f) Die Vorschreibung der Emissionsbegrenzung ist nur erforderlich, wenn auf Grund einer Einleitung gemäß § 1 Abs. 1 in eine öffentliche Kanalisation die Anforderung der Spalte I im Ablauf der öffentlichen Abwasserreinigungsanlage nicht eingehalten werden kann. Kann die Anforderung der Spalte I im Ablauf der öffentlichen Abwasserreinigungsanlage nicht eingehalten werden, obwohl die Emissionsbegrenzung im Abwasser gemäß § 1 Abs. 1 eingehalten wird, so ist die Anforderung zu verschärfen.
@@ -192,8 +193,8 @@ Bei Durchführung der Überwachung nach den Bestimmungen der Z 1 bis 3 ist eine 
 - j) Für Abwasser aus der Chlorierenden Behandlung (§ 1 Abs. 2 Z 6) gilt eine Emissionsbegrenzung von 0,6 mg/l. Freies Chlor darf im Abwasser gemäß § 1 Abs. 1 nicht nachweisbar sein.
 - k) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - l) Die Emissionsbegrenzung ist im Einzelfall festzulegen, wenn auf Grund einer Einleitung gemäß § 1 Abs. 1 in eine öffentliche Kanalisation die Emissionsbegrenzung der 1. AEV für kommunales Abwasser für Phosphor-Gesamt im Ablauf der öffentlichen Abwasserreinigungsanlage nicht eingehalten werden kann (BGBl. Nr. 210/1996).
-- m) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“ Februar 1999).
-- n) Eine Einleitung von Abwasser gemäß § 1 Abs. 1 ist nur zulässig, wenn für die Gesamtheit der Inhaltsstoffe des Abwassers ein biologischer Abbaugrad von zumindest 70% im Abbautest nachgewiesen wird. Ein biologischer Abbaugrad von zumindest 70% gilt auch als nachgewiesen, wenn für die Gesamtheit aller jeweils im Laufe eines Betriebsjahres eingesetzten Arbeits- und Hilfsstoffe an Hand der in deren Sicherheitsdatenblättern enthaltenen Angaben ein biologischer Gesamtabbaugrad von mehr als 70% hergeleitet werden kann. Die Anforderung für den biologischen Abbaugrad gilt nicht, wenn das Abwasser vor der Einleitung in die öffentliche Kanalisation einer Reinigung unterzogen wird, sodass es danach einen TOC-Gehalt von nicht größer als 200 mg/l und einen CSB-Gehalt von nicht größer als 600 mg/l aufweist.
+- m) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
+- n) Eine Einleitung von Abwasser gemäß § 1 Abs. 1 ist nur zulässig, wenn für die Gesamtheit der Inhaltsstoffe des Abwassers ein biologischer Abbaugrad von zumindest 70% im Abbautest nachgewiesen wird. Die Bestimmung der aeroben biologischen Abbaubarkeit hat mit der Methode betreffend „Abbaubarkeit – Zahn-Wellens-Verfahren“ gemäß Anlage A Abschnitt II der MVW zu erfolgen. Ein biologischer Abbaugrad von zumindest 70% gilt auch als nachgewiesen, wenn für die Gesamtheit aller jeweils im Laufe eines Betriebsjahres eingesetzten Arbeits- und Hilfsstoffe an Hand der in deren Sicherheitsdatenblättern enthaltenen Angaben ein biologischer Gesamtabbaugrad von mehr als 70% hergeleitet werden kann. Die Anforderung für den biologischen Abbaugrad gilt nicht, wenn das Abwasser vor der Einleitung in die öffentliche Kanalisation einer Reinigung unterzogen wird, sodass es danach einen TOC-Gehalt von nicht größer als 200 mg/l und einen CSB-Gehalt von nicht größer als 600 mg/l aufweist.
 - o) Bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 330 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 85% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf und im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
 - p) Bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 1 000 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindesteliminationsleistung von 85% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf und im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
 - q) Für den Parameter AOX gelten folgende Emissionsbegrenzungen:
@@ -203,7 +204,7 @@ Bei Durchführung der Überwachung nach den Bestimmungen der Z 1 bis 3 ist eine 
 - r) Eine Einleitung gemäß § 1 Abs. 1 darf keine Störungen des Betriebes der öffentliche Abwasserreinigungsanlage (zB durch Bildung von Schaum- oder Schwimmschlammdecken, Beeinträchtigung der biologischen Abbauvorgänge) verursachen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40041357","since":"2004-05-27"} -->
+<!-- {"label":"Anl. 2","id":"NOR40215064","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anhang B**
 **Schwellenwerte für Teilstrombehandlung gemäß § 1 Abs. 4**
@@ -228,27 +229,8 @@ Bei Durchführung der Überwachung nach den Bestimmungen der Z 1 bis 3 ist eine 
 | ber. als Cl2 |
 | 26. | AOX | 5,0 mg/l |
 | ber. als Cl |
-| 27. | Summe der Kohlenwasserstoffe | 50 mg/l b) |
+| 27. | Kohlenwasserstoff-Index | 50 mg/l b) |
 | 28. | Phenolindex | 40 mg/l |
 | 30. | BTXE | 1,0 mg/l |
 - a) Bei Abwasser aus dem Färben (§ 1 Abs. 2 Z 3) 5,0 mg/l.
 - b) Bei Abwasser aus dem Bedrucken (§ 1 Abs. 2 Z 4) oder dem Ausrüsten (§ 1 Abs. 2 Z 5) 80 mg/l.
-
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40041358","since":"2004-05-27"} -->
-
-**Anhang C**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 2, 6 bis 8, 10 bis 15, 17 bis 20 und 23 bis 29 des Anhangs A sind an Hand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen. Der Parameter Nr. 5 des Anhangs A ist an Hand einer mengenproportionalen filtrierten Tagesmischprobe zu bestimmen. Bei diskontinuierlicher Entleerung eines Stapelbehälters gilt die Stichprobe als mengenproportionale Probenahme für das entleerte Abwasservolumen.
-- 2. Die Parameter Nr. 1, 3, 4, 9, 16, 21, 22 und 30 des Anhangs A sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobennahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Emissionsbegrenzungen der Parameter Nr. 2, 3, 6 bis 8, 10 bis 15, 18, 19, 23 bis 28 und 30 des Anhangs A beziehen sich auf Gesamtgehalte.
-- 4. Die Parameter des Anhangs B sind an Hand einer qualifizierten Stichprobe zu bestimmen. Die Schwellenwerte der Parameter Nr. 7, 8, 10, 12 bis 15, 26 bis 28 und 30 des Anhangs B beziehen sich auf Gesamtgehalte.
-- 5. Analysenmethoden
-- 5.1 Den Emissionsbegrenzungen der Parameter Nr. 3, 5 und 19 des Anhangs A liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für einen Parameter Nr. 3, 5 oder 19 des Anhangs A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als die Emissionsbegrenzung. Die Probenvorbehandlung zur Bestimmung des Parameters Nr. 19 ist gemäß Z 6.5.1 des Anhangs C der AAEV 2000 durchzuführen.
-| Nr. | Parameter | Analysenmethode |
-| 3 | Abfiltrierbare Stoffe | ÖNORM EN 872, Mai 1996 |
-| Glasfaserfiltration |
-| 5 | Färbung | ÖNORM EN ISO 7887, Febr. 1995 |
-| 19 | Phosphor-Gesamt | ÖNORM EN ISO 11885, März 1998 |
-- 5.2 Die Bestimmung der aeroben biologischen Abbaubarkeit der durch die Parameter TOC und CSB der Spalte II des Anhangs A (Nr. 23 und 24) erfassten Abwasserinhaltsstoffe hat mit der folgenden Analysenmethode zu erfolgen:
-| Bestimmung der aeroben biologischen Abbaubarkeit | ÖNORM EN ISO 9888 September 1999 modifizierter Zahn-Wellens-Test durchgeführt an der filtrierten mengenproportionalen Tagesmischprobe. Als Inoculum ist die Biomasse der von der Einleitung betroffenen öffentlichen Abwasserreinigungsanlage mit 1 g/l Trockenmasse im Testansatz zu verwenden. Die Anfangskonzentration für TOC und CSB (filtriert) zu Testbeginn ist gemäß Kap. 4 einzustellen. Die Abbaubarkeit (ausgedrückt als Mindestabbauleistung) bezieht sich auf die Anfangs- bzw. Endkonzentration für TOC oder CSB (filtriert) zu Testbeginn bzw. zu Testende. |
