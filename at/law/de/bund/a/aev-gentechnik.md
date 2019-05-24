@@ -75,10 +75,10 @@ Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern aller
 - 10. vom Abwasser gesonderte Erfassung und Verwertung der anfallenden Reststoffe sowie der bei der Abwasserreinigung anfallenden Rückstände oder deren Entsorgung als Abfall (AWG, BGBl. Nr. 325/1990).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12140498","since":"1998-11-28"} -->
+<!-- {"label":"§ 2","id":"NOR40214794","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfaßt:
-Toxizität (Nr. 2), Chrom (Nr. 5), Cobalt (Nr. 6), Kupfer (Nr. 8), Nickel (Nr. 9), Zink (Nr. 10), Freies Chlor (Nr. 11), Gesamt-Chlor (Nr. 12), Ammonium (Nr. 13), Sulfid (Nr. 17), AOX (Nr. 21), Summe der Kohlenwasserstoffe (Nr. 22) und Phenolindex (Nr. 23).
+Toxizität (Nr. 2), Chrom (Nr. 5), Cobalt (Nr. 6), Kupfer (Nr. 8), Nickel (Nr. 9), Zink (Nr. 10), Freies Chlor (Nr. 11), Gesamt-Chlor (Nr. 12), Ammonium (Nr. 13), Sulfid (Nr. 17), AOX (Nr. 21), Kohlenwasserstoff-Index (Nr. 22) und Phenolindex (Nr. 23).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12140499","since":"1998-11-28"} -->
@@ -86,7 +86,7 @@ Toxizität (Nr. 2), Chrom (Nr. 5), Cobalt (Nr. 6), Kupfer (Nr. 8), Nickel (Nr. 9
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12140500","since":"1998-11-28"} -->
+<!-- {"label":"§ 4","id":"NOR40214795","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -104,16 +104,17 @@ Toxizität (Nr. 2), Chrom (Nr. 5), Cobalt (Nr. 6), Kupfer (Nr. 8), Nickel (Nr. 9
 - 3. der sparsame Umgang mit sonstigem Wasser durch laufende und regelmäßige Aufzeichnungen des Wasserverbrauches (bezogen auf jeden Kalendermonat) nachgewiesen werden kann und
 - 4. durch laufende und regelmäßige Aufzeichnungen nachgewiesen werden kann, daß die in Betracht kommenden Maßnahmen nach dem Stand der Technik gemäß § 1 Abs. 6 zur Vermeidung der Ableitung gefährlicher Abwasserinhaltsstoffe ständig beachtet werden und
 - 5. die Nachweise der Z 2 bis 4 zur jederzeitigen Einsichtnahme durch die Wasserrechtsbehörde bereitgehalten werden und in zweijährigen Intervallen der Wasserrechtsbehörde vorgelegt werden.
-(5) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(5) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12140501","since":"1998-11-28"} -->
+<!-- {"label":"§ 5","id":"NOR40214796","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
+(3) § 2, § 4 Abs. 5, Anlage A Pkt. 2.4 und Pkt. 22, Anlage A Fußnote h) und k) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12140502","since":"1998-11-28"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214797","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1**
@@ -127,7 +128,7 @@ Toxizität (Nr. 2), Chrom (Nr. 5), Cobalt (Nr. 6), Kupfer (Nr. 8), Nickel (Nr. 9
 | 2.1 | Algentoxizität GA | 8 | – |
 | 2.2 | Bakterientoxizität GL | 4 | – |
 | 2.3 | Daphnientoxizität GD | 4 | – |
-| 2.4 | Fischtoxizität GF | 2 | – |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | – |
 | a) |
 | 2.5 | Toxizität durch GVO | b) | b) |
 | 2.6 | Beeinträchtigung | - | c) |
@@ -178,8 +179,7 @@ Toxizität (Nr. 2), Chrom (Nr. 5), Cobalt (Nr. 6), Kupfer (Nr. 8), Nickel (Nr. 9
 | 21. | Adsorb. org. geb. | 1,0 mg/l | 1,0 mg/l |
 | Halogene, (AOX) |
 | ber. als Cl |
-| 22. | Summe der | 10 mg/l | 20 mg/l |
-| Kohlenwasserstoffe |
+| 22. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 | 23. | Phenolindex | 0,1 mg/l | 10 mg/l |
 | ber. als Phenol |
 - a) Der Parameter ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
@@ -193,21 +193,9 @@ Toxizität (Nr. 2), Chrom (Nr. 5), Cobalt (Nr. 6), Kupfer (Nr. 8), Nickel (Nr. 9
 - e) Im Einzelfall ist ein höherer Emissionswert zulässig, sofern sichergestellt ist, daß es zu keinen Ablagerungen infolge einer Einleitung gemäß § 1 Abs. 3 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage beeinträchtigen.
 - f) Muß im Fall einer unkontrollierten Freisetzung von GVO oder im Fall des begründeten Verdachtes einer derartigen Freisetzung die Sterilisierung von Teilen einer Anlage mit Tätigkeiten gemäß § 1 Abs. 3 oder ihres Abwassersystemes erfolgen, so ist ein Emissionswert für Freies Chlor von 0,5 mg/l und ein Emissionswert für Gesamtchlor von 0,7 mg/l für die Dauer von maximal sieben aufeinanderfolgenden Tagen zulässig.
 - g) Gilt bei einer Abwassertemperatur größer 12 ºC im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Die Abwassertemperatur von 12 ºC gilt als unterschritten, wenn bei fünf Temperaturmessungen im Laufe eines Tages mehr als ein Meßwert unter dem Wert von 12 ºC liegt.
-- h) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisation oder Abwasserreinigungsanlage (ÖNORM B 2503, September 1992) festzulegen.
+- h) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisation oder Abwasserreinigungsanlage (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 - i) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - j) liegt der wasserrechtlichen Bewilligung der biologischen Stufe der Abwasserreinigungsanlage eine Tageszulauffracht des ungereinigten Abwassers von größer als 150 kg BSB5 zugrunde, so ist die der biologischen Stufe der Abwasserreinigungsanlage zufließende Fracht an TNb um mehr als 75% zu vermindern (Mindestabbauleistung). Die Mindestabbauleistung bezieht sich auf das Verhältnis der Tagesfrachten an TNb im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
-- k) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisation oder Kläranlage unter Berücksichtigung der Mischungsverhältnisse im öffentlichen Kanal entsprechend ÖNORM B 2503 September 1992 festzulegen.
+- k) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisation oder Kläranlage unter Berücksichtigung der Mischungsverhältnisse im öffentlichen Kanal entsprechend technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW festzulegen.
 - l) Bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 200 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindestabbauleistung von 85% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Als TOC-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der biologischen Stufe der Abwasserreinigungsanlage maßgebend.
 - m) Bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 650 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindestabbauleistung von 85% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Als CSB-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der biologischen Stufe der Abwasserreinigungsanlage maßgebend.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12140503","since":"1998-11-28"} -->
-
-**Anlage B**
-**Methodenvorschriften gemäß § 4**
-1. Die Parameter Nr. 2, 5 bis 10, 13 bis 16 sowie 18 bis 23 der Anlage A sind an Hand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen.
-2. Die Parameter Nr. 1, 3, 4, 11, 12 und 17 der Anlage A sind an Hand einer Stichprobe zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-3. Die Emissionswerte der Parameter Nr. 2, 3, 5 bis 10, 14, 15 und 18 bis 23 der Anlage A beziehen sich auf Gesamtgehalte.
-4. Der Emissionsbegrenzung des Parameters Nr. 14 der Anlage A liegt folgende oder gleichwertige Analysenmethode zugrunde. Für den Parameter Nr. 14 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,5 mg/l (ber. als N).
-| Nr. | Parameter | Analysenmethode |
-| 14 | Gesamter gebundener Stickstoff, TNb | DIN 38409-H27, Juli 1992 |

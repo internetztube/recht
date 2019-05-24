@@ -47,7 +47,7 @@ language_status: "official"
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV). Die höchstzulässige Tagesfracht eines Abwasserinhaltsstoffes ergibt sich aus der Multiplikation des Emissionswertes mit der bei der wasserrechtlichen Bewilligung festzulegenden Größe der maximalen Tagesproduktionskapazität einer Anlage gemäß § 1 Abs. 2 (ausgedrückt in Tonnen Soda pro Tag).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12139345","since":"1997-03-01"} -->
+<!-- {"label":"§ 4","id":"NOR40215025","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -60,16 +60,17 @@ language_status: "official"
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung ein Meßwert eines Abwasserparameters Nr. 2 oder Nr. 5 bis 15 der Anlage A ermittelt, der größer ist als der Emissionswert aber nicht größer als dessen 1,5faches (bei Ammonium dessen 2faches), ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“ – Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 - 3. Beim Parameter Abfiltrierbare Stoffe gilt der Emissionswert als eingehalten, wenn bei 5 zeitlich aufeinanderfolgenden Messungen das arithmetische Mittel der Meßwerte nicht größer ist als der Emissionswert und kein Meßwert größer ist als das 1,5fache des Emissionswertes. Meßwerte, die – gerechnet vom Probenahmetag – älter sind als ein Jahr, bleiben unberücksichtigt.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen. Insbesondere sind die abweichenden oder speziellen Bestimmungen zur Probenahme gemäß Abschnitt V der Anlage A der MVW einzuhalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12139346","since":"1997-03-01"} -->
+<!-- {"label":"§ 5","id":"NOR40215026","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von 7 Jahren den Emissionsbegrenzungen gem. Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
+(3) § 4 Abs. 4 und Anlage A Pkt. 2 in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12139347","since":"1997-03-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40215027","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1**
@@ -77,7 +78,7 @@ language_status: "official"
 | Anforderungen an Einleitungen in ein Fließgewässer |
 | A.1 Allgemeine Parameter |
 | 1. | Temperatur | a) |
-| 2. | Fischtoxizität GF | 32 |
+| 2. | Fischeitoxizität GF,Ei | 32 |
 | b) |
 | 3. | Abfiltrierbare | 270 kg/t |
 | Stoffe |
@@ -113,18 +114,3 @@ language_status: "official"
 - b) Im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - d) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12139348","since":"1997-03-01"} -->
-
-**Anlage B**
-**Methodenvorschriften gemäß § 4**
-- 1. Die Parameter Nr. 2 sowie Nr. 5 bis 15 der Anlage A sind anhand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen; der Abwasserparameter Nr. 3 der Anlage A ist anhand einer mengenproportionalen nicht abgesetzten Tagesmischprobe zu bestimmen.
-- 2. Die Parameter Nr. 1 und 4 der Anlage A sind anhand einer Stichprobe zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-- 3. Die Parameter Nr. 3, Nr. 5 bis 7, Nr. 9 bis 11 sowie Nr. 14 und 15 der Anlage A beziehen sich auf Gesamtgehalte.
-- 4. Dem Emissionswert des Parameters Nr. 6 der Anlage A liegt folgende oder gleichwertige Analysenmethode zugrunde. Für den Parameter Nr. 6 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze nicht größer ist als 0,01 mg/l (ber. als Cd).
-| Nr. | Parameter | Analysenmethode |
-| 6 | Cadmium | DIN 38406-E22, März 1988 |
-| Durchführung nach Kap. 10.2 |
-| ÖNORM M 6279, Oktober 1991 |
-| Durchführung nach Kap. 8.2 |

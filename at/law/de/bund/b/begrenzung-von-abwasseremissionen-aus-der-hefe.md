@@ -54,7 +54,7 @@ Spiritus im Sinne dieser Verordnung ist ein Äthanol-Wassergemisch mit einem Ät
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV). Die höchstzulässige Tagesfracht für den Parameter CSB bei einer Anlage gemäß § 1 Abs. 2 Z 2 ergibt sich aus der Multiplikation der im wasserrechtlichen Bewilligungsbescheid festzulegenden maximalen Tagesverarbeitungskapazität für Zucker mit dem Emissionswert. Die auf Grund einer aktuellen Zucker-Verarbeitungssituation zulässige CSB-Tagesfracht aus einer Anlage gemäß § 1 Abs. 2 Z 2 ergibt sich aus der Multiplikation der aktuellen Zucker-Tagesverarbeitungsmenge eines Kalendermonates mit dem Emissionswert. Ms aktuelle Tagesverarbeitungsmenge eines Kalendermonates gilt der arithmetische Mittelwert der Zucker-Tagesverarbeitungsmengen aller Verarbeitungstage eines Kalendermonates.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12138148","since":"1995-12-31"} -->
+<!-- {"label":"§ 4","id":"NOR40214928","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Ein Emissionswert für einen Abwasserparameter gemäß Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -66,24 +66,25 @@ Spiritus im Sinne dieser Verordnung ist ein Äthanol-Wassergemisch mit einem Ät
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2 oder 3, Nr. 5 bis 11 oder Nr. 13 bis 20 der Anlage A ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem (bei Ammonium dessen 2fachem) liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur, pH-Wert und Ges. geb. Stickstoff gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12138149","since":"1995-12-31"} -->
+<!-- {"label":"§ 5","id":"NOR40214929","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von fünf Jahren den Emissionsbegrenzungen gemäß Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
+(3) § 4 Abs. 4, Anlage A Fußnote g), i) und k) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12138150","since":"1995-12-31"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214930","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1**
 | I. | II. |
 | Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 | A.1 Allgemeine Parameter |
-| 1. Temperatur GF | 30 ºC | 35 ºC |
-| 2. Toxizität a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| 1. Temperatur | 30 ºC | 35 ºC |
+| 2. Toxizität GF a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 | 3. Absetzbare Stoffe | 0,3 ml/l | 10 ml/l |
 | b) | c) |
 | 4. pH-Wert | 6,5 – 8,5 | 6,5 – 9,5 |
@@ -135,28 +136,11 @@ c) Im Einzelfall ist ein höherer Emissionswert zulässig, sofern sichergestellt
 d) Vorschreibung nur bei Abwasser gemäß § 1 Abs. 2 Z 2 erforderlich.
 e) Im Abwasser darf kein Freies Chlor bestimmbar sein.
 f) Gilt nur bei einer Temperatur über 12 ºC im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Die Temperatur von 12 ºC gilt als unterschritten, wenn bei fünf gleichmäßig über den Untersuchungszeitraum verteilten Temperaturmessungen mehr als ein Meßwert unter dem Wert von 12 ºC liegt.
-g) Im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, September 1992) festlegen.
+g) Im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festlegen.
 h) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
-i) Liegt der wasserrechtlichen Bewilligung der Abwasserbehandlungsanlage eine Tagesrohzulauffracht von mehr als 150 kg BSB5 zugrunde, so ist die der Abwasserbehandlungsanlage zufließende Fracht an Ges. geb. Stickstoff um mehr als 75% zu vermindern (Mindestwirkungsgrad).
+i) Liegt der wasserrechtlichen Bewilligung der Abwasserbehandlungsanlage eine Tagesrohzulauffracht von mehr als 150 kg BSB5 zugrunde, so ist die der Abwasserbehandlungsanlage zufließende Fracht an Ges. geb. Stickstoff um mehr als 75% zu vermindern (Mindestwirkungsgrad). Der Mindestwirkungsgrad für den Parameter Ges. geb. Stickstoff bezieht sich auf die der Abwasserbehandlungsanlage zufließende bzw. die aus der Abwasserbehandlungsanlage abfließende Fracht an Ges. geb. Stickstoff eines Tages.
 j) Bei Abwasser gemäß § 1 Abs. 2 Z 2 kann derzeit kein Emissionswert festgelegt werden.
-k) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- oder Kläranlagenbereich unter Berücksichtigung der Verdünnungsverhältnisse im Kanal entsprechend ÖNORM B 2503 September 1992 festzulegen.
+k) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- oder Kläranlagenbereich unter Berücksichtigung der Verdünnungsverhältnisse im Kanal entsprechend technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW festzulegen.
 l) Vorschreibung nur bei Abwasser gemäß § 1 Abs. 2 Z 1 aus der Herstellung von Spiritus aus Wein erforderlich.
 m) Die Festlegung für den Parameter Chemischer Sauerstoffbedarf erübrigt eine Festlegung für den Parameter Gesamter organisch gebundener Kohlenstoff.
 n) Für Abwasser gemäß § 1 Abs. 2 Z 2 34 kg/t. Der Emissionswert bezieht sich auf die in einer Anlage gemäß § 1 Abs. 2 Z 2 verarbeitete Menge an Zucker.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12138151","since":"1995-12-31"} -->
-
-**Anlage B**
-**Methodenvorschriften gemäß § 4**
-1. Konzentrationen und Frachten von Abwasserinhaltsstoffen (Eigenschaften) gemäß Anlage A sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen. Der Mindestwirkungsgrad für den Parameter Ges. geb. Stickstoff bezieht sich auf die der Abwasserbehandlungsanlage zufließende bzw. die aus der Abwasserbehandlungsanlage abfließende Fracht an Ges. geb. Stickstoff eines Tages.
-2. Ausgenommen von Z 1 sind die Parameter Nr. 1, 3, 4, 7, 8, 16 und 17 der Anlage A; bei diesen Abwasserinhaltsstoffen (Eigenschaften) sind Stichproben zu ziehen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-3. Die Parameter Nr. 3, Nr. 5 und 6, Nr. 11 und 12, Nr. 14 und Nr. 18 bis 20 der Anlage A beziehen sich auf Gesamtgehalte.
-4. Den Emissionsbegrenzungen der Parameter Nr. 11 und 12 der Anlage A liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für den Parameter Nr. 11 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze unter dem Emissionswert liegt; für den Parameter Nr. 12 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze nicht größer ist als 0,5 mg/l (ber. als N).
-| Nr. | Parameter | Analysenmethode |
-| 11 | Cyanid-Gesamt | DIN 38405-D13-1, |
-| Februar 1981 |
-| ÖNORM M 6285, |
-| Dezember 1988 |
-| 12 | Gesamter gebundener Stickstoff | DIN 38409-H27, |
-| Juli 1992 |

@@ -60,10 +60,10 @@ language_status: "official"
 - 9. vom Abwasser gesonderte Erfassung und Verwertung von Produktionsrückständen sowie von Rückständen aus der Abwasserreinigung oder deren Entsorgung als Abfall (AWG, BGBl. Nr. 325/1990).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12143319","since":"2000-01-12"} -->
+<!-- {"label":"§ 2","id":"NOR40214970","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfaßt:
-Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9), Chrom – Gesamt (Nr. 10), Chrom – VI (Nr. 11), Cobalt (Nr. 12), Kupfer (Nr. 13), Nickel (Nr. 14), Quecksilber (Nr. 15), Zink (Nr. 16), Zinn (Nr. 17), Ammonium (Nr. 18), Nitrit (Nr. 21), AOX (Nr. 27), Summe der Kohlenwasserstoffe (Nr. 29), POX (Nr. 30), Phenolindex (Nr. 31) und BTXE (Nr. 33).
+Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9), Chrom – Gesamt (Nr. 10), Chrom – VI (Nr. 11), Cobalt (Nr. 12), Kupfer (Nr. 13), Nickel (Nr. 14), Quecksilber (Nr. 15), Zink (Nr. 16), Zinn (Nr. 17), Ammonium (Nr. 18), Nitrit (Nr. 21), AOX (Nr. 27), Kohlenwasserstoff-Index (Nr. 29), POX (Nr. 30), Phenolindex (Nr. 31) und BTXE (Nr. 33).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12143320","since":"2000-01-12"} -->
@@ -71,7 +71,7 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12143321","since":"2000-01-12"} -->
+<!-- {"label":"§ 4","id":"NOR40214971","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -82,16 +82,17 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 33 der Anlage A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5fachem (bei Ammonium deren 2fachem) liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12143322","since":"2000-01-12"} -->
+<!-- {"label":"§ 5","id":"NOR40214972","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
+(3) § 2, § 4 Abs. 4, Anlage A Pkt. 2.4, Pkt. 29 und Pkt. 23, Anlage A Fußnote a), f) und g) bis j) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12143323","since":"2000-01-12"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214973","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1**
@@ -106,7 +107,7 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9
 | 2.1 | Algentoxizität GA | 8 | b) |
 | 2.2 | Bakterientoxizität GL | 4 | b) |
 | 2.3 | Daphnientoxizität GD | 4 | b) |
-| 2.4 | Fischtoxizität GF | 2 | b) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | b) |
 | 3. | Abfiltrierbare | 30 mg/l | 150 mg/l |
 | Stoffe | d) |
 | c) |
@@ -148,13 +149,8 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9
 | ber. als N |
 | 22. | Phosphor – Gesamt | 1,0 mg/l | – |
 | ber. als P |
-| 23. | Sulfat | – | 200 mg/l, im Einzelfall |
-| ber. als SO4 | nach Baustoffen und |
-| Mischungsverhältnissen |
-| in der öffentlichen Kanali- |
-| sation höhere Werte zu- |
-| lässig (ÖNORM B 2503, |
-| September 1992) |
+| 23. | Sulfat | – | 200 mg/l, g) |
+| ber. als SO4 |
 | A 3 Organische Parameter |
 | 24. | Gesamter org. geb. | 25 mg/l | – |
 | Kohlenstoff TOC |
@@ -170,8 +166,7 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9
 | ber. als Cl |
 | 28. | Schwerflüchtige | 20 mg/l | 100 mg/l |
 | lipophile Stoffe |
-| 29. | Summe der Kohlen- | 10 mg/l | 20 mg/l |
-| wasserstoffe |
+| 29. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 | 30. | Ausblasbare org. | 0,1 mg/l | 0,1 mg/l |
 | geb. Halogene POX | h) |
 | ber. als Cl |
@@ -186,24 +181,13 @@ Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9
 | stoffe Benzol, Toluol, |
 | Xylole und Ethylbenzol |
 | BTXE |
-- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter Nr. 2.4 (Fischtoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter Nr. 2.4 (Fischeitoxizität GF,Ei) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - b) Eine Abwassereinleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - d) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn sichergestellt ist, dass es zu keinen Ablagerungen auf Grund einer Einleitung gemäß § 1 Abs. 2 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
 - e) Bei biologischer Abwasserreinigung ist die Emissionsbegrenzung nur bei einer Abwassertemperatur größer 12 °C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage einzuhalten. Die Abwassertemperatur von 12 °C gilt als unterschritten, wenn bei fünf Temperaturmessungen im Laufe eines Tages mehr als ein Meßwert nicht größer ist als 12 °C.
-- f) Die Emissionsbegrenzung ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (ÖNORM B 2503, September 1992).
-- g) Im Abwasser aus der Herstellung von Druckfarben, Anstrichstoffen oder Holzschutzmitteln (§ 1 Abs. 3 Z 2 und 3) ist eine Emissionsbegrenzung von 2 mg/l zulässig.
-- h) Im Abwasser aus der Herstellung von Druckfarben, Anstrichstoffen oder Holzschutzmitteln (§ 1 Abs. 3 Z 2 und 3) ist eine Emissionsbegrenzung von 0,2 mg/l zulässig.
-- i) Im Abwasser aus der Herstellung von Druckfarben, Anstrichstoffen oder Holzschutzmitteln (§ 1 Abs. 3 Z 2 und 3) ist eine Emissionsbegrenzung von 2 mg/l zulässig, wenn kein Benzol bestimmbar ist. Diese Anforderung gilt als eingehalten, wenn Benzol als Roh-, Arbeits- oder Hilfsstoff bei der Herstellung von Druckfarben, Anstrichstoffen oder Holzschutzmitteln nicht eingesetzt wird.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12143324","since":"2000-01-12"} -->
-
-**Anlage B**
-**Methodenvorschriften gemäß § 4**
-1. Die Parameter Nr. 2, 5 bis 10, 12 bis 20, 22 bis 28, 31 und 32 der Anlage A sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen. Bei diskontinuierlicher Entleerung eines Stapelbehälters gilt die Stichprobe als mengenproportionale Probenahme für das entleerte Abwasservolumen.
-2. Die Parameter Nr. 1, 3, 4, 11, 21, 30 und 33 der Anlage A sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-3. Die Emissionsbegrenzungen der Parameter Nr. 2, 3, 5 bis 10, 12 bis 17, 22, 24 bis 31 sowie 33 der Anlage A beziehen sich auf Gesamtgehalte.
-4. Der Emissionsbegrenzung des Parameters Nr. 6 der Anlage A liegt folgende oder gleichwertige Analysenmethode zugrunde. Für den Parameter Nr. 6 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als die Emissionsbegrenzung.
-| Nr. | Parameter | Analysenmethode |
-| 6 | Antimon | ÖNORM EN ISO 11885, März 1998 |
+- f) Die Emissionsbegrenzung ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
+- g) Im Einzelfall sind je nach Baustoffen und Mischungsverhältnissen in der öffentlichen Kanalisation höhere Werte zulässig (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
+- h) Im Abwasser aus der Herstellung von Druckfarben, Anstrichstoffen oder Holzschutzmitteln (§ 1 Abs. 3 Z 2 und 3) ist eine Emissionsbegrenzung von 2 mg/l zulässig.
+- i) Im Abwasser aus der Herstellung von Druckfarben, Anstrichstoffen oder Holzschutzmitteln (§ 1 Abs. 3 Z 2 und 3) ist eine Emissionsbegrenzung von 0,2 mg/l zulässig.
+- j) Im Abwasser aus der Herstellung von Druckfarben, Anstrichstoffen oder Holzschutzmitteln (§ 1 Abs. 3 Z 2 und 3) ist eine Emissionsbegrenzung von 2 mg/l zulässig, wenn kein Benzol bestimmbar ist. Diese Anforderung gilt als eingehalten, wenn Benzol als Roh-, Arbeits- oder Hilfsstoff bei der Herstellung von Druckfarben, Anstrichstoffen oder Holzschutzmitteln nicht eingesetzt wird.

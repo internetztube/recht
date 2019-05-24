@@ -61,7 +61,7 @@ Toxizität (Nr. 2), Kupfer (Nr. 5), Zink (Nr. 7), Freies Chlor (Nr. 8), Ammonium
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12140493","since":"1998-11-28"} -->
+<!-- {"label":"§ 4","id":"NOR40214931","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -73,16 +73,17 @@ Toxizität (Nr. 2), Kupfer (Nr. 5), Zink (Nr. 7), Freies Chlor (Nr. 8), Ammonium
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2, 3, 5 bis 9, 11 oder 13 bis 17 der Anlage A ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem (bei Ammonium dessen 2fachem) liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur, pH-Wert, Ges. geb. Stickstoff und Gesamt-Phosphor gilt Abs. 2.
-(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12140494","since":"1998-11-28"} -->
+<!-- {"label":"§ 5","id":"NOR40214932","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
+(3) § 4 Abs. 4, Anlage A Pkt. 2.4 und Anlage A Fußnote h) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12140495","since":"1998-11-28"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214933","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage A**
 **Emissionsbegrenzungen gemäß § 1**
@@ -96,7 +97,7 @@ Toxizität (Nr. 2), Kupfer (Nr. 5), Zink (Nr. 7), Freies Chlor (Nr. 8), Ammonium
 | 2.1 | Algentoxizität GA | 2 | a) |
 | 2.2 | Bakterientoxizität GL | 2 | a) |
 | 2.3 | Daphnientoxizität GD | 2 | a) |
-| 2.4 | Fischtoxizität GF | 2 | a) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | a) |
 | b) |
 | 3. | Abfiltrierbare Stoffe | 30 mg/l | 150 mg/l |
 | c) |
@@ -146,23 +147,9 @@ Toxizität (Nr. 2), Kupfer (Nr. 5), Zink (Nr. 7), Freies Chlor (Nr. 8), Ammonium
 - e) Im Abwasser darf kein Freies Chlor bestimmbar sein.
 - f) Die Festlegung für den Parameter Freies Chlor erübrigt eine Festlegung für den Parameter Gesamtchlor.
 - g) Gilt nur bei einer Abwassertemperatur größer 12 °C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Die Abwassertemperatur von 12 °C gilt als unterschritten, wenn bei fünf über den Untersuchungszeitraum gleichmäßig verteilten Temperaturmessungen mehr als ein Meßwert unter dem Wert von 12 °C liegt.
-- h) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, September 1992) festzulegen.
+- h) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 - i) Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - j) Liegt der wasserrechtlichen Bewilligung der biologischen Stufe der Abwasserreinigungsanlage eine Tagesrohzulauffracht von mehr als 150 kg BSB5 zugrunde, so ist die der biologischen Stufe der Abwasserreinigungsanlage zufließende Fracht an TNb um mehr als 75% zu vermindern (Mindestwirkungsgrad). Der Mindestwirkungsgrad bezieht sich auf das Verhältnis der Tagesfrachten an TNb im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
 - k) Bei TOC-Zulaufkonzentrationen der Tagesmischproben von größer als 300 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindestabbauleistung von 90% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Als TOC-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der biologischen Stufe der Abwasserreinigungsanlage maßgebend.
 - l) Bei CSB-Zulaufkonzentrationen der Tagesmischproben von größer als 900 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindestabbauleistung von 90% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Als CSB-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der biologischen Stufe der Abwasserreinigungsanlage maßgebend.
 - m) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12140496","since":"1998-11-28"} -->
-
-**Anlage B**
-**Methodenvorschriften gemäß § 4**
-1. Die Parameter Nr. 2, 5 bis 7, 9, 10, 12 und 14 bis 17 der Anlage A sind an Hand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen.
-2. Die Parameter Nr. 1, 3, 4, 8, 11 und 13 der Anlage A sind an Hand einer Stichprobe zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
-3. Die Emissionswerte der Parameter Nr. 3, 5 bis 7, 10, 12 und 14 bis 17 der Anlage A beziehen sich auf Gesamtgehalte.
-4. Den Emissionswerten der Pararameter Nr. 6 und 10 der Anlage A liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für den Parameter Nr. 6 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als der Emissionswert; für den Parameter Nr. 10 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,5 mg/l (ber. als N).
-| Nr. | Parameter | Analysenmethode |
-| 6 | Mangan | DIN 38406-E22, März 1988 |
-| ÖNORM M 6279, Oktober 1991 |
-| 10 | Gesamter gebundener Stickstoff, TNb | DIN 38409-H27, Juli 1992 |
