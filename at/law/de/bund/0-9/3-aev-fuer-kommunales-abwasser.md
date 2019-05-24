@@ -70,7 +70,7 @@ Anpassung des Betriebs der Abwasserreinigungsanlage an Belastungsschwankungen, s
 (2) Bei einer Einleitung gemäß § 1 Abs. 1 ergibt sich die höchst zulässige Tagesfracht für einen Parameter Ammonium, TOC (alternativ CSB) und BSB5 durch Multiplikation der in Anlage A als einwohnerwertspezifische Fracht festgelegten Emissionsbegrenzung mit dem im wasserrechtlichen Bewilligungsbescheid festzulegenden Bemessungswert (ausgedrückt in Einwohnerwerten EW) einer Abwasserreinigungsanlage gemäß § 1 Abs. 1. Der Bemessungswert ist bei der wasserrechtlichen Bewilligung einer Einleitung gemäß § 1 Abs. 1 von der Behörde an Hand der Anlage B festzulegen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40079512","since":"2006-07-04"} -->
+<!-- {"label":"§ 4","id":"NOR40214700","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Im Rahmen der Eigenüberwachung gilt die Emissionsbegrenzung für einen Parameter der Anlage A als eingehalten, wenn
@@ -81,14 +81,15 @@ Anpassung des Betriebs der Abwasserreinigungsanlage an Belastungsschwankungen, s
 - 5. der Behörde in Intervallen von einem Jahr über die gemäß Z 1 durchzuführenden Betriebs- und Wartungsarbeiten, die gemäß Z 4 zu führenden Aufzeichnungen und das Ergebnis der gemäß Abs. 3 durchzuführenden Fremdüberwachung berichtet wird.
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei ein- bis viermal im jährlichen Überwachungszeitraum durchgeführter Überwachung für einen Parameter Nr. 2 oder 4 bis 6 der Anlage A ein Messwert ermittelt, der größer ist als die Emissionsbegrenzung aber nicht größer als deren Zweifaches, so ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im jährlichen Überwachungszeitraum gilt die Emissionsbegrenzung für einen Parameter Nr. 2 oder 4 bis 6 der Anlage A als eingehalten, wenn bei 80% der durchgeführten Überwachungen die Messwerte nicht größer sind als die Emissionsbegrenzung gemäß Anlage A und bei keiner Überwachung ein Messwert größer ist als das Zweifache der Emissionsbegrenzung.
-- 2. Wird bei Durchführung der Probenahme gemäß Anlage C Punkt C 2 lit. a ein Messwert des Parameters Absetzbare Stoffe (Nr. 1 der Anlage A) ermittelt, der größer ist als die Emissionsbegrenzung, aber nicht größer als deren Zweifaches, so ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei Durchführung der Probenahme gemäß Anlage C Punkt C 2 lit. b gilt die Emissionsbegrenzung für den Parameter Nr. 1 der Anlage A als eingehalten, wenn bei 80% der im Messzeitraum durchgeführten Messungen die Messwerte nicht größer sind als die Emissionsbegrenzung und kein Messwert die Emissionsbegrenzung um mehr als 100% überschreitet.
-(4) Probenahme und Analyse für einen Parameter der Anlage A sind gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage C enthaltenen Methodenvorschriften durchzuführen.
+- 2. Wird bei Durchführung der Probenahme gemäß Anlage A Abschnitt V Abs. 2 Z 1 lit. a Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, ein Messwert des Parameters Absetzbare Stoffe (Nr. 1 der Anlage A) ermittelt, der größer ist als die Emissionsbegrenzung, aber nicht größer als deren Zweifaches, so ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei Durchführung der Probenahme gemäß Anlage A Abschnitt V Abs. 2 Z 1 lit. b MVW gilt die Emissionsbegrenzung für den Parameter Nr. 1 der Anlage A als eingehalten, wenn bei 80% der im Messzeitraum durchgeführten Messungen die Messwerte nicht größer sind als die Emissionsbegrenzung und kein Messwert die Emissionsbegrenzung um mehr als 100% überschreitet.
+(4) Probenahme und Analyse für einen Parameter der Anlage A sind gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen. Insbesondere sind die abweichenden Bestimmungen zur Abwassermengenmessung und die abweichenden oder speziellen Bestimmungen zur Probenahme gemäß Abschnitt V der Anlage A der MVW einzuhalten.
 (5) Die Mindesthäufigkeiten und die sonstige Durchführung der Überwachung haben den Anforderungen der Anlage D zu entsprechen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40079513","since":"2006-07-04"} -->
+<!-- {"label":"§ 5","id":"NOR40214701","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
-§ 5. Die Verordnung über die Begrenzung von Abwasseremissionen aus Abwasserreinigungsanlagen für Einzelobjekte in Extremlage (3. Emissionsverordnung für kommunales Abwasser BGBl. Nr. 869/1993) tritt mit Inkrafttreten dieser Verordnung außer Kraft.
+§ 5. (1) Die Verordnung über die Begrenzung von Abwasseremissionen aus Abwasserreinigungsanlagen für Einzelobjekte in Extremlage (3. Emissionsverordnung für kommunales Abwasser BGBl. Nr. 869/1993) tritt mit Inkrafttreten dieser Verordnung außer Kraft.
+(2) § 4 Abs. 3 Z 2, § 4 Abs. 4 und Anlage D in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage C außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40079515","since":"2006-07-04"} -->
@@ -134,22 +135,8 @@ Bei Neuerrichtung eines Einzelobjekts in Extremlage ist der Bemessungswert für 
 **B 2 Spezifischer Wasserverbrauch (§ 1 Abs. 3 Z 4)**
 Die Ermittlung des spezifischen Wasserverbrauchs eines bestehenden Einzelobjekts hat im Zug der Ermittlung der Frequentierung gemäß Abschnitt B 1.1 zu erfolgen. Täglich zu messen und aufzuzeichnen ist der Gesamttageswasserverbrauch; aus dem Messwert ist unter Verwendung der gemäß Abschnitt B 1.1 Z 4 bis 6 ermittelten Tagesfrequentierung der tägliche spezifische Wasserverbrauch pro Einwohnerwert zu berechnen. Die Aufzeichnungen haben zumindest über den Zeitraum eines Wohn- oder Bewirtschaftungsjahres zu erfolgen. Das Kriterium gemäß § 1 Abs. 3 Z 4 gilt als eingehalten, wenn zu keinem Zeitpunkt des Ermittlungszeitraums das arithmetische Mittel des spezifischen Wasserverbrauchs der vorangegangenen 30 Tage größer ist als 75 Liter pro Einwohnerwert und Tag.
 
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40079517","since":"2006-07-04"} -->
-
-**Anlage C**
-**Methodenvorschriften gemäß § 4 Abs. 4**
-C 1 Der Parameter Nr. 1 der Anlage A ist an Hand einer Stichprobe zu bestimmen.
-C 2 Die Parameter Nr. 2 bis 6 der Anlage A sind
-- a) an Hand einer nicht abgesetzten homogenisierten Stichprobe zu bestimmen, sofern die Probenahme aus einer Speichereinrichtung erfolgen kann, in welcher das gesamte gereinigte Abwasser vor der Ableitung gespeichert wird und zu Folge des verfügbaren Speichervolumens ein Tagesausgleich der Konzentrationsschwankungen erzielt wird oder
-- b) an Hand einer nicht abgesetzten homogenisierten qualifizierten Stichprobe zu bestimmen, sofern eine Speichereinrichtung gemäß lit. a nicht vorhanden ist. Die qualifizierte Stichprobe ist als Mischung aus mindestens fünf gleichvolumigen Stichproben, die über einen Messzeitraum von mindestens zwei Stunden entnommen werden, herzustellen. Dabei haben die Entnahme der ersten Stichprobe am Beginn des Messzeitraums, die Entnahme der letzten Stichprobe am Ende des Messzeitraums und die Entnahmen der restlichen Stichproben zeitlich gleichmäßig verteilt über den Messzeitraum zu erfolgen. Der Messzeitraum ist derart festzulegen, dass durch die in ihm erfolgenden Stichprobennahmen eine Situation mit hoher Belastung der Abwasserreinigungsanlage erfasst wird.
-C 3 Die am Tag der Probenahme (C 1 und C 2) abfließende Abwassermenge kann durch
-- a) Ablesung eines im Zulauf zur Wasserversorgungsanlage des Einzelobjekts angeordneten Wasserzählers oder
-- b) eine andere gleichwertige Messmethode, sofern sie genau und nachvollziehbar beschrieben ist und entsprechend der Beschreibung ausgeführt wird,
-ermittelt werden.
-
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40079519","since":"2006-07-04"} -->
+<!-- {"label":"Anl. 4","id":"NOR40214702","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **Anlage D**
 **Mindesthäufigkeiten gemäß § 4 Abs. 5 und sonstige Festlegungen zur**
@@ -158,6 +145,5 @@ ermittelt werden.
 | nicht größer als 250 | 1 |
 | größer als 250 | 2 |
 D 2 Erfolgt die Abwassereinleitung gemäß § 1 Abs. 1 in einen Oberflächenwasserkörper, bei dem durch sie für einen Parameter der Anlage A das Risiko des Überschreitens des Grenzwerts nach § 30a Abs. 2 WRG 1959 besteht, so hat die Mindesthäufigkeit der Fremdüberwachung pro Kalenderjahr jedenfalls drei zu betragen.
-D 3 Die Mindesthäufigkeit der Probenahme für die Messung des Parameters Absetzbare Stoffe hat bei Durchführung der Probenahme gemäß Anlage C Punkt C 2 lit. b fünf im zumindest zweistündigen Messzeitraum mit zeitlicher Verteilung gemäß Anlage C Punkt C 2 lit. b zu betragen. Ist die Probenahme nach Anlage C Punkt C 2 lit. a zulässig (Stichprobe), so ist auch die Messung des Parameters „Absetzbare Stoffe“ an Hand dieser Stichprobe zulässig.
-D 4 Jede Fremdüberwachung einer Abwassereinleitung gemäß § 1 Abs. 1 ist an einem Zeitpunkt mit hoher Frequentierung des Einzelobjekts in Extremlage bzw. hohem Abwasseranfall durchzuführen. Die Einhaltung dieses Kriteriums ist jeweils an Hand von regelmäßig und im Bewirtschaftungszeitraum durchgehend geführten Aufzeichnungen über den Tageswasserverbrauch (§ 1 Abs. 8 Z 2) sowie über die tägliche Frequentierung des Einzelobjektes in Extremlage (§ 1 Abs. 8 Z 3 lit. a und b) nachvollziehbar zu belegen.
-D 5 Erfolgt die Fremdüberwachung öfter als einmal pro Jahr, so sind die Überwachungszeitpunkte unter Beachtung von Punkt D 4 gleichmäßig über den gesamten Zeitraum der Frequentierung des Einzelobjekts in Extremlage zu verteilen.
+D 3 Jede Fremdüberwachung einer Abwassereinleitung gemäß § 1 Abs. 1 ist an einem Zeitpunkt mit hoher Frequentierung des Einzelobjekts in Extremlage bzw. hohem Abwasseranfall durchzuführen. Die Einhaltung dieses Kriteriums ist jeweils an Hand von regelmäßig und im Bewirtschaftungszeitraum durchgehend geführten Aufzeichnungen über den Tageswasserverbrauch (§ 1 Abs. 8 Z 2) sowie über die tägliche Frequentierung des Einzelobjektes in Extremlage (§ 1 Abs. 8 Z 3 lit. a und b) nachvollziehbar zu belegen.
+D 4 Erfolgt die Fremdüberwachung öfter als einmal pro Jahr, so sind die Überwachungszeitpunkte unter Beachtung von Punkt D 3 gleichmäßig über den gesamten Zeitraum der Frequentierung des Einzelobjekts in Extremlage zu verteilen.

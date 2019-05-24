@@ -93,7 +93,7 @@ Einsatz von Futtermitteln mit bedarfsgerechtem Gehalt an Stickstoff und Phosphor
 (4) Eine Einleitung gemäß § 1 Abs. 3 Z 2 oder Abs. 5 ist gemäß § 6 AAEV zu beurteilen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40056889","since":"2005-10-21"} -->
+<!-- {"label":"§ 4","id":"NOR40214732","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter der Anhänge A bis C ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
 (2) Für die Eigenüberwachung gilt:
@@ -116,18 +116,19 @@ wenn
 - 3. beim Abfischvorgang die Maßnahmen des § 1 Abs. 11 Z 6 lit. b bis e und Z 8 nachweislich eingehalten werden und
 - 4. bezüglich Zeitpunkt, Vorgangsweise und Dauer der Wasserableitung bei jedem Abfischvorgang Aufzeichnungen geführt werden und
 - 5. der Wasserrechtsbehörde auf Anforderung ein Bericht betreffend die Einhaltung der Festlegungen der Z 1 bis 4 sowie ein Nachweis über die ordnungsgemäße Verwertung oder Beseitigung der Rückstände aus der Aquakultur und der Wasserreinigung vorgelegt wird.
-(6) Probenahme und Analyse für einen Parameter der Anhänge A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anhang D enthaltenen Methodenvorschriften durchzuführen.
+(6) Probenahme und Analyse für einen Parameter der Anhänge A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen. Insbesondere sind die abweichenden oder speziellen Bestimmungen zur Probenahme gemäß Abschnitt V der Anlage A der MVW einzuhalten.
 (7) Für eine Einleitung gemäß § 1 Abs. 3 Z 2 oder Abs. 5 gilt bezüglich Eigen- und Fremdüberwachung § 7 AAEV.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40056890","since":"2005-10-21"} -->
+<!-- {"label":"§ 5","id":"NOR40214733","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2 bis 4 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anhänge A bis C zu entsprechen. Bei einer Einleitung gemäß § 4 Abs. 4 gilt der erstmalige Nachweis gemäß § 4 Abs. 4 Z 6 als Anpassung im Sinne des § 33c Abs. 1 und 2 WRG 1959; dieser Nachweis ist spätestens fünf Jahre nach In-Kraft-Treten dieser Verordnung vorzulegen. Bei einer Einleitung gemäß § 4 Abs. 5 gilt der erstmalige Nachweis gemäß § 4 Abs. 5 Z 5 als Anpassung im Sinne des § 33c Abs. 1 und 2 WRG 1959; dieser Nachweis ist spätestens fünf Jahre nach In-Kraft-Treten dieser Verordnung vorzulegen.
 (2) Für eine Einleitung gemäß § 1 Abs. 3 Z 2 oder Abs. 5 gilt § 8 AAEV.
 (3) Diese Verordnung tritt ein Jahr nach Ablauf des Tages ihrer Kundmachung in Kraft.
+(4) § 4 Abs. 6, Anhang A Fußnoten a), Anhang B Fußnote a) und Anhang C Fußnote b) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang D außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40056891","since":"2005-10-21"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214734","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **ANHANG A**
 **Emissionsbegrenzungen gemäß § 1 Abs. 2 für Kreislaufanlagen**
@@ -146,14 +147,14 @@ wenn
 | ber. als O2 c), d) | 20 |
 | 7 | Ges. org. geb. Kohlenstoff TOC, |
 | ber. als C c), d), e) | 60g/(t*d) |
-- a) Der Parameter Toxizität ist nur im Falle der Bekämpfung von Seuchen oder Parasiten am Abwasserteilstrom aus der Tierbehandlung sowie aus der Reinigung und Desinfektion der hiezu verwendeten Behälter und Geräte einzusetzen. Anzuwenden ist der Test mit jenem Testorganismus, der auf die eingesetzten Stoffe am empfindlichsten reagiert. Der Einsatz des Parameters GA, GL oder GD erübrigt den Einsatz des Parameters Fischtoxizität GF.
+- a) Der Parameter Toxizität ist nur im Falle der Bekämpfung von Seuchen oder Parasiten am Abwasserteilstrom aus der Tierbehandlung sowie aus der Reinigung und Desinfektion der hiezu verwendeten Behälter und Geräte einzusetzen. Anzuwenden ist der Test mit jenem Testorganismus, der auf die eingesetzten Stoffe am empfindlichsten reagiert. Der Einsatz des Parameters GA, GL oder GD erübrigt den Einsatz des Parameters Fischeitoxizität GF,Ei.
 - b) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - c) Die Emissionsbegrenzung bezieht sich auf die Tonne installierte Jahresproduktionskapazität für Fische, Krebs- oder Weichtiere und Tag.
 - d) Die Festlegungen für die Parameter BSB5 und TOC erübrigen Festlegungen für die Parameter Absetzbare Stoffe und Abfiltrierbare Stoffe.
 - e) Die Festlegung für den Parameter TOC erübrigt eine Festlegung für den Parameter Chemischer Sauerstoffbedarf.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40056892","since":"2005-10-21"} -->
+<!-- {"label":"Anl. 2","id":"NOR40214735","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **ANHANG B**
 **Emissionsbegrenzungen gemäß § 1 Abs. 3 für Durchflussanlagen**
@@ -172,14 +173,14 @@ wenn
 | ber. als O2 c), d) | 4 000g/(t*d) |
 | 7 | Ges. org. geb. Kohlenstoff TOC, |
 | ber. als C c), d), e) | 5 000g/(t*d) |
-- a) Der Parameter Toxizität ist nur im Falle der Bekämpfung von Seuchen oder Parasiten am Abwasserteilstrom aus der Tierbehandlung sowie aus der Reinigung und Desinfektion der hiezu verwendeten Behälter und Geräte einzusetzen. Anzuwenden ist der Test mit jenem Testorganismus, der auf die eingesetzten Stoffe am empfindlichsten reagiert. Der Einsatz des Parameters GA, GL oder GD erübrigt den Einsatz des Parameters Fischtoxizität GF.
+- a) Der Parameter Toxizität ist nur im Falle der Bekämpfung von Seuchen oder Parasiten am Abwasserteilstrom aus der Tierbehandlung sowie aus der Reinigung und Desinfektion der hiezu verwendeten Behälter und Geräte einzusetzen. Anzuwenden ist der Test mit jenem Testorganismus, der auf die eingesetzten Stoffe am empfindlichsten reagiert. Der Einsatz des Parameters GA, GL oder GD erübrigt den Einsatz des Parameters Fischeitoxizität GF,Ei.
 - b) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - c) Die Emissionsbegrenzung bezieht sich auf die Tonne installierte Jahresproduktionskapazität für Fische, Krebs- oder Weichtiere und Tag.
 - d) Die Festlegungen für die Parameter BSB5 und TOC erübrigen Festlegungen für die Parameter Absetzbare Stoffe und Abfiltrierbare Stoffe.
 - e) Die Festlegung für den Parameter TOC erübrigt eine Festlegung für den Parameter Chemischer Sauerstoffbedarf.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40056893","since":"2005-10-21"} -->
+<!-- {"label":"Anl. 3","id":"NOR40214736","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
 
 **ANHANG C**
 | Nr. | Parameter | Emissionsbegrenzung |
@@ -199,29 +200,6 @@ wenn
 | ber. als C a), d) | Entfernung größer als |
 | 70 % |
 - a) Der Wirkungsgrad der Entfernung bezieht sich auf die der Abwasserreinigungsanlage zufließende Fracht an Abwasserinhaltsstoffen und auf die entsprechende nach der rechnerischen Aufenthaltszeit des Abwassers aus der Abwasserreinigungsanlage abfließende Fracht an Inhaltsstoffen.
-- b) Die Festlegung für den Parameter Absetzbare Stoffe erübrigt eine Festlegung für den Parameter Abfiltrierbare Stoffe. Weist der Schlamm am Boden der Teichanlage im unmittelbaren Bereich der Entleerungsvorrichtung am Beginn des Entleerungsvorganges einen Glühverlust von nicht größer als 25 Prozent des Trockenrückstandes auf, so ist die Überwachung der Abwasserbeschaffenheit lediglich an Hand des Parameters Absetzbare Stoffe zulässig.
+- b) Die Festlegung für den Parameter Absetzbare Stoffe erübrigt eine Festlegung für den Parameter Abfiltrierbare Stoffe. Weist der Schlamm am Boden der Teichanlage im unmittelbaren Bereich der Entleerungsvorrichtung am Beginn des Entleerungsvorganges einen Glühverlust von nicht größer als 25 Prozent des Trockenrückstandes auf, so ist die Überwachung der Abwasserbeschaffenheit lediglich an Hand des Parameters Absetzbare Stoffe zulässig. Probenahme sowie Bestimmung von Trockenrückstand und Glühverlust des Schlammes sind nach den Methoden in Anlage A Anhang IV der MVW durchzuführen.
 - c) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - d) Die Festlegung für den Parameter TOC erübrigt eine Festlegung für den Parameter Chemischer Sauerstoffbedarf.
-
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40056894","since":"2005-10-21"} -->
-
-**ANHANG D**
-**Methodenvorschriften gemäß § 4**
-- 1 Die Parameter Nr. 4 bis 7 der Anhänge A und B sind an Hand von mengenproportionalen nicht abgesetzten homogenisierten Tagesmischproben zu bestimmen. Die Parameter Nr. 1 und 3 der Anhänge A und B sind an Hand von Stichproben zu bestimmen; tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflussverhalten der Wasserinhaltsstoffe festzulegen.
-- 2 Der Parameter Nr. 2 des Anhangs C ist an Hand von Stichproben zu bestimmen. Die Parameter Nr. 4 bis 7 des Anhangs C sind an Hand von nicht abgesetzten homogenisierten Stichproben zu bestimmen.
-- 3 Die Emissionsbegrenzungen der Parameter Nr. 1, 2 sowie 4 bis 7 der Anhänge A bis C beziehen sich auf Gesamtgehalte.
-- 4 Die Probenahme zur Bestimmung des Glühverlusts der Trockenmasse im Schlamm des Teichbodens gemäß Anhang C Fußnote b) ist gemäß DIN 38414-S1, November 1986, durchzuführen.
-- 5 Analysenmethoden
-- 5.1 Den Emissionsbegrenzungen der Parameter Nr. 4 und 6 der Anhänge A bis C liegen folgende oder gleichwertige Analysenmethoden zu Grunde. Für den Parameter Nr. 4 der Anhänge A bis C gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,5 mg/l (ber. als N); für den Parameter Nr. 6 der Anhänge A bis C gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,2 mg/l (ber. als O2).
-| Nr. | Parameter | Analysenmethode |
-| 4 | Gesamter gebundener Stickstoff | ÖNORM EN 12260, Dezember |
-| TNb | 2003 |
-| 6 | Biochemischer Sauerstoffbedarf | ÖNORM EN 1899 – |
-| in 5 Tagen BSB5 | 2, August 1998 mit |
-| Nitrifikationshemmung |
-- 5.2 Die Bestimmung des Glühverlusts gemäß Anhang C Fußnote b) ist nach folgenden Analysenmethoden
-durchzuführen:
-| Nr. | Parameter | Analysenmethode |
-| – | Bestimmung des Trockenrückstands | ÖNORM EN 12880, Juli 1997 |
-| – | Bestimmung des Glühverlusts der Trockenmasse | ÖNORM EN 12879, Juli 1997 |
