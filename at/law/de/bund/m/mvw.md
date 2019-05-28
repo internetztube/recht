@@ -160,10 +160,11 @@ Institute, die über eine Akkreditierung gemäß Bundesgesetz über die Akkredit
 § 8. Für eine bei Inkrafttreten dieser Verordnung bestehende Abwassereinleitung gemäß §§ 32 und 32b WRG 1959 sind die in Anlagen A bis C beschriebenen Methoden und technischen Normen anzuwenden. Dabei ist für den Parameter „Fischtoxizität“ die Methode des Parameters „Fischeitoxizität“ und für den Parameter „Summe der Kohlenwasserstoffe“ die Methode des Parameters „Kohlenwasserstoff-Index“ heranzuziehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40214667","since":"2019-05-24"} -->
+<!-- {"label":"§ 9","id":"NOR40214703","since":"2019-05-28","amended_by":"BGBl. II Nr. 133/2019"} -->
 
 **Inkrafttreten**
-§ 9. Diese Verordnung tritt zum gleichen Zeitpunkt wie die Methodenanpassungsverordnung Wasser, BGBl. II Nr. 128/2019, in Kraft.
+§ 9. (1) Diese Verordnung tritt zum gleichen Zeitpunkt wie die Methodenanpassungsverordnung Wasser, BGBl. II Nr. 128/2019, in Kraft.
+(2) Die Anlagen A bis D in der Fassung der Verordnung BGBl. II Nr. 133/2019, treten am 24. Mai 2019 in Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40214668","since":"2019-05-24"} -->
