@@ -13,7 +13,7 @@ language_status: "official"
 # Alternative Investmentfonds Manager-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40204780","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40214244","since":"2019-05-29","amended_by":"BGBl. I Nr. 46/2019"} -->
 
 **1. Teil**
 **Geltungsbereich**
@@ -46,7 +46,7 @@ language_status: "official"
 Übersteigen die Vermögenswerte der Portfolios der verwalteten AIF eines gemäß dieses Abs. registrierten AIFM zu einem späteren Zeitpunkt eine der genannten Schwellen, hat der AIFM die gemäß diesem Bundesgesetz erforderliche Konzession gemäß § 4 binnen 30 Kalendertagen zu beantragen. Unbeschadet der Schwellenwerte kann ein AIFM beschließen, eine Konzession gemäß § 4 zu beantragen. Diesfalls findet mit Erteilung der Konzession dieses Bundesgesetz in seiner Gesamtheit Anwendung. Sind von einem AIFM verwaltete AIF für den Vertrieb an Privatkunden bestimmt, ist unter Vorbehalt der Erteilung der Konzession gemäß § 4 dieses Bundesgesetz jedenfalls in seiner Gesamtheit anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40204782","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40204783","since":"2019-05-29","amended_by":"BGBl. I Nr. 67/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
@@ -778,7 +778,7 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 (11) Die FMA kann bei Umbrella-Konstruktionen auch den Vertrieb von Anteilen eines AIF, die im Geltungsbereich dieses Bundesgesetzes vertrieben werden dürfen, unter Beachtung des Abs. 9 untersagen, wenn weitere Anteile von Teilfonds derselben Umbrella-Konstruktion im Geltungsbereich dieses Bundesgesetzes vertrieben werden, die das Anzeigeverfahren nach Abs. 3 nicht ordnungsgemäß durchlaufen haben.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40195153","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 48","id":"NOR40214243","since":"2019-05-29","amended_by":"BGBl. I Nr. 106/2017"} -->
 
 **8.Teil**
 **Vertrieb an Privatkunden**
@@ -801,7 +801,9 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 - 4. für den AIF eine Hebelfinanzierung eingesetzt wird, bei der das Engagement (Exposure), berechnet nach der Commitment-Methode, den Nettoinventarwert des AIF nicht um mehr als das Zweifache übersteigt;
 - 5. sämtliche Vertriebsunterlagen an drucktechnisch hervorgehobener Stelle einen Hinweis auf das besondere mit dieser Veranlagung verbundene Risiko (Risikohinweis) enthalten;
 - 6. ein Halbjahresbericht spätestens 2 Monate nach Ablauf des Halbjahres erstellt wird;
-- 7. ein Kundeninformationsdokument in deutscher Sprache, das die wesentlichen Anlegerinformationen enthält und dem KID gemäß § 134 InvFG 2011 sowie der dazu erlassenen Verordnung gleichwertig ist, vorliegt. Alternativ zu einem KID kann ein Vereinfachter Prospekt, der dem Vereinfachten Prospekt gemäß § 7 ImmoInvFG entspricht, in deutscher Sprache vorliegen.
+- 7. ein Kundeninformationsdokument in deutscher Sprache, das die wesentlichen Anlegerinformationen enthält und dem KID gemäß § 134 InvFG 2011 sowie der dazu erlassenen Verordnung gleichwertig ist, vorliegt. Alternativ zu einem KID kann ein Vereinfachter Prospekt, der dem Vereinfachten Prospekt gemäß § 7 ImmoInvFG entspricht, in deutscher Sprache vorliegen;
+- 8. sichergestellt ist, dass keine Vorzugsbehandlung einer Gruppe von Anlegern gemäß § 10 Abs. 1 Z 6 gegeben ist, welche die Interessen dieser Gruppe über die Interessen von Privatanlegern stellt;
+- 9. sichergestellt ist, dass sich die Verwahrstelle bei Verlust von Finanzinstrumenten, die von einem Dritten gemäß § 19 Abs. 11 verwahrt werden, gegenüber dem AIF nicht von der Haftung befreien kann.
 (6) Dem Antrag auf Bewilligung sind beizufügen:
 - 1. Im Falle, dass der AIF in Immobilien einen Prospekt gemäß KMG zu erstellen hat, der gemäß § 8 oder § 8a KMG geprüfte bzw. gebilligte Prospekt. Die gemäß § 21 Abs. 3 erforderlichen ergänzenden Angaben gemäß § 21 Abs. 1 und 2 sind gesondert vorzulegen, wobei im Prospekt die bereits enthaltenen Angaben gemäß § 21 deutlich gekennzeichnet sein müssen. Die gemäß § 8 oder § 8a KMG vorgesehene Prospektprüfung bzw. billigung erstreckt sich nicht auf diese ergänzenden Angaben;
 - 2. im Falle, dass der AIF in Immobilien keinen Prospekt gemäß KMG zu erstellen hat, die Informationen gemäß § 21;
@@ -829,21 +831,25 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 - 8. ein von Z 7 lit. a abweichendes Konfidenzintervall und eine von Z 7 lit. b abweichende Haltedauer vom Managed-Futures-Fonds nur herangezogen werden kann, wenn das Konfidenzintervall 95 vH nicht unterschreitet und die Haltedauer einen Monat (20 Geschäftstage) nicht überschreitet; bei Anwendung dieser Berechnungsparameter ist eine Umrechnung der 35 vH-Grenze zur jeweiligen Haltedauer und zum jeweiligen Konfidenzintervall vorzunehmen; diese Umrechnung darf jedoch nur unter der Annahme einer Normalverteilung mit einer identen und unabhängigen Verteilung der Risikofaktoren sowie der Bezugnahme auf die Quantile der Normalverteilung und der mathematischen Wurzel-Zeit-Formel („Square root of time“-Regel) angewendet werden;
 - 9. sämtliche Vertriebsunterlagen an drucktechnisch hervorgehobener Stelle einen Hinweis auf das besondere mit dieser Veranlagung verbundene Risiko (Risikohinweis) enthalten;
 - 10. ein Halbjahresbericht spätestens 2 Monate nach Ablauf des Halbjahres erstellt wird;
-- 11. ein Kundeninformationsdokument in deutscher Sprache, das die wesentlichen Anlegerinformationen enthält und dem KID gemäß § 134 InvFG 2011 sowie der dazu erlassenen Verordnung gleichwertig ist, vorliegt.
+- 11. ein Kundeninformationsdokument in deutscher Sprache, das die wesentlichen Anlegerinformationen enthält und dem KID gemäß § 134 InvFG 2011 sowie der dazu erlassenen Verordnung gleichwertig ist, vorliegt;
+- 12. sichergestellt ist, dass keine Vorzugsbehandlung einer Gruppe von Anlegern gemäß § 10 Abs. 1 Z 6 gegeben ist, welche die Interessen dieser Gruppe über die Interessen von Privatanlegern stellt;
+- 13. sichergestellt ist, dass sich die Verwahrstelle bei Verlust von Finanzinstrumenten, die von einem Dritten gemäß § 19 Abs. 11 verwahrt werden, gegenüber dem AIF nicht von der Haftung befreien kann.
 (8) Dem Antrag auf Bewilligung eines Managed-Futures-Fonds gemäß Abs. 7 sind beizufügen:
 - 1. Im Falle, dass der Managed-Futures-Fonds einen Prospekt gemäß KMG zu erstellen hat, der gemäß § 8 oder § 8a KMG geprüfte bzw. gebilligte Prospekt. Die gemäß § 21 Abs. 3 erforderlichen ergänzenden Angaben gemäß § 21 Abs. 1 und 2 sind gesondert vorzulegen, wobei im Prospekt die bereits enthaltenen Angaben gemäß § 21 deutlich gekennzeichnet sein müssen. Die gemäß § 8 oder § 8a KMG vorgesehene Prospektprüfung und billigung erstreckt sich nicht auf diese ergänzenden Angaben;
 - 2. im Falle, dass der Managed-Futures-Fonds keinen Prospekt gemäß KMG zu erstellen hat, die Informationen gemäß § 21;
 - 3. der letzte Jahresbericht gemäß § 20;
 - 4. eine Bestätigung des AIFM, dass die Bedingungen des Abs. 7 eingehalten werden.
 (8a) Die FMA hat einen AIF (Private-Equity-Dachfonds) zum Vertrieb an Privatkunden zu bewilligen, wenn
-- 1. gemäß der Anlagestrategie der Private-Equity-Dachfonds überwiegend in andere AIF investiert, welche wiederum gemäß ihrer Anlagestrategie in nicht börsennotierte Unternehmen investieren. Die Veranlagung in einen einzelnen AIF darf 10 vH des Fondsvermögens des Private-Equity-Dachfonds nicht überschreiten. Zusätzlich zu dieser überwiegenden Veranlagung darf der Private-Equity-Dachfonds nur Geldmarktinstrumente gemäß § 70 InvFG 2011 erwerben. Kann der AIF, in welchen investiert wird, gemäß seiner Satzung oder seiner Veranlagungsbestimmungen neben der überwiegenden Veranlagung in nicht börsennotierte Unternehmen und in Geldmarktinstrumente auch andere Veranlagungen tätigen, so ist eine Veranlagung des Private-Equity-Dachfonds in einen solchen AIF auf jeweils 5 vH seines Fondsvermögens begrenzt. Insgesamt dürfen maximal 20 vH des Fondsvermögens eines Private-Equity-Dachfonds in solche AIF investiert werden;
-- 2. der gemäß § 17 ermittelte Nettoinventarwert des Private-Equity-Dachfonds jedesmal dann veröffentlicht wird, wenn eine Ausgabe oder eine Rücknahme der Anteile des Private-Equity-Dachfonds stattfinde, mindestens aber einmal im Monat, es sei denn, der Private-Equity-Dachfonds ist zum Handel an einem geregelten Markt zugelassen;
+- 1. gemäß der Anlagestrategie der Private-Equity-Dachfonds überwiegend in andere AIF investiert, welche wiederum gemäß ihrer Anlagestrategie in Unternehmen investieren, die nicht an einem geregelten Markt gemäß § 1 Z 2 Börsegesetz 2018, BGBl. I Nr. 107/2017 (BörseG 2018) notieren. Die Veranlagung in einen einzelnen AIF darf 20 vH des Fondsvermögens des Private-Equity-Dachfonds nicht überschreiten. Zusätzlich zu dieser überwiegenden Veranlagung darf der Private-Equity-Dachfonds nur Geldmarktinstrumente gemäß § 70 InvFG 2011 erwerben. Kann der AIF, in welchen investiert wird, gemäß seiner Satzung oder seiner Veranlagungsbestimmungen neben der überwiegenden Veranlagung in Unternehmen, die nicht an einem geregelten Markt gemäß § 1 Z 2 BörseG 2018 notieren, und in Geldmarktinstrumente auch andere Veranlagungen tätigen, so ist eine Veranlagung des Private-Equity-Dachfonds in einen solchen AIF auf jeweils 5 vH seines Fondsvermögens begrenzt. Insgesamt dürfen maximal 20 vH des Fondsvermögens eines Private-Equity-Dachfonds in solche AIF investiert werden;
+- 2. der gemäß § 17 ermittelte Nettoinventarwert des Private-Equity-Dachfonds jedesmal dann veröffentlicht wird, wenn eine Ausgabe oder eine Rücknahme der Anteile des Private-Equity-Dachfonds stattfinde, mindestens aber einmal im Quartal, es sei denn, der Private-Equity-Dachfonds ist zum Handel an einem geregelten Markt zugelassen;
 - 3. für den Private-Equity-Dachfonds keine Hebelfinanzierung eingesetzt wird. Es darf ebenso in keine AIF investiert werden, welche Hebelfinanzierung einsetzen. Wenn die Satzung oder die Veranlagungsbestimmungen eines AIF, in welchen investiert wird, dies vorsehen, sind kurzfristige Kredite bis zur Höhe von 20 vH des Fondsvermögens des AIF auf dessen Rechnung zulässig;
 - 4. sämtliche Vertriebsunterlagen an drucktechnisch hervorgehobener Stelle einen Hinweis auf das besondere mit dieser Veranlagung verbundene Risiko (Risikohinweis) und die eingeschränkte Liquidität enthalten;
 - 5. ein Halbjahresbericht spätestens zwei Monate nach Ablauf des Halbjahres erstellt wird;
 - 6. ein Kundeninformationsdokument in deutscher Sprache, das die wesentlichen Anlegerinformationen enthält und dem KID gemäß § 134 InvFG 2011 sowie der dazu erlassenen Verordnung gleichwertig ist, vorliegt;
-- 7. die Investitionssumme je Privatkunde mindestens 100 000 Euro beträgt;
-- 8. der Privatkunde der AIF-Verwaltungsgesellschaft oder, sofern der Vertrieb nicht direkt erfolgt, der den Vertrieb durchführenden natürlichen oder juristischen Person nachweisen kann, dass er seit mehr als vier Jahren Veranlagungen in Finanzinstrumente gemäß § 1 Z 5 lit. a WAG 2018 vorgenommen hat.
+- 7. der Privatkunde korrekte Informationenvorlegt, dass er über unbelastete Bankguthaben und Finanzinstrumente gemäß § 1 Z 7 WAG 2018 im Wert von mehr als 100 000 Euro verfügt;
+- 8. der Privatkunde höchstens 10 vH der Summe aus seinen zur Verfügung stehenden Bankguthaben und Finanzinstrumenten gemäß § 1 Z 7 WAG 2018, mindestens aber 10 000 Euro in einen Private-Equity-Dachfonds veranlagt;
+- 9. sichergestellt ist, dass keine Vorzugsbehandlung einer Gruppe von Anlegern gemäß § 10 Abs. 1 Z 6 gegeben ist, welche die Interessen dieser Gruppe über die Interessen von Privatanlegern stellt;
+- 10. sichergestellt ist, dass sich die Verwahrstelle bei Verlust von Finanzinstrumenten, die von einem Dritten gemäß § 19 Abs. 11 verwahrt werden, gegenüber dem AIF nicht von der Haftung befreien kann.
 (8b) Dem Antrag auf Bewilligung eines Private-Equity-Dachfonds gemäß Abs. 8a sind beizufügen:
 - 1. Im Falle, dass der Private-Equity-Dachfonds einen Prospekt gemäß KMG zu erstellen hat, der gemäß § 8 oder 8a KMG geprüfte bzw. gebilligte Prospekt. Die gemäß § 21 Abs. 3 erforderlichen ergänzenden Angaben gemäß § 21 Abs. 1 und 2 sind gesondert vorzulegen, wobei im Prospekt die bereits enthaltenen Angaben gemäß § 21 deutlich gekennzeichnet sein müssen. Die gemäß § 8 oder § 8a KMG vorgesehene Prospektprüfung und billigung erstreckt sich nicht auf diese ergänzenden Angaben;
 - 2. im Falle, dass der Private-Equity-Dachfonds keinen Prospekt gemäß KMG zu erstellen hat, die Informationen gemäß § 21;
@@ -860,8 +866,10 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 - 8. sämtliche Vertriebsunterlagen an drucktechnisch hervorgehobener Stelle einen Hinweis auf das besondere mit dieser Veranlagung verbundene Risiko (Risikohinweis) und die eingeschränkte Liquidität enthalten;
 - 9. ein Halbjahresbericht spätestens zwei Monate nach Ablauf des Halbjahres erstellt wird;
 - 10. ein Kundeninformationsdokument in deutscher Sprache, das die wesentlichen Anlegerinformationen enthält und dem KID gemäß § 134 InvFG 2011 sowie der dazu erlassenen Verordnung gleichwertig ist, vorliegt;
-- 11. die Investitionssumme je Privatkunde mindestens 100 000 Euro beträgt;
-- 12. der Privatkunde der AIF-Verwaltungsgesellschaft oder, sofern der Vertrieb nicht direkt erfolgt, der den Vertrieb durchführenden natürlichen oder juristischen Person nachweisen kann, dass er seit mehr als vier Jahren Veranlagungen in Finanzinstrumente gemäß § 1 Z 5 lit. a WAG 2018 vorgenommen hat.
+- 11. der Privatkunde korrekte Informationen vorlegt, dass er über unbelastete Bankguthaben und Finanzinstrumente gemäß § 1 Z 7 WAG 2018 im Wert von mehr als 100 000 Euro verfügt;
+- 12. der Privatkunde höchstens 10 vH der Summe aus seinen zur Verfügung stehenden Bankguthaben und Finanzinstrumenten gemäß § 1 Z 7 WAG 2018, mindestens aber 10 000 Euro in einen AIF in Unternehmensbeteiligungen veranlagt;
+- 13. sichergestellt ist, dass keine Vorzugsbehandlung einer Gruppe von Anlegern gemäß § 10 Abs. 1 Z 6 gegeben ist, welche die Interessen dieser Gruppe über die Interessen von Privatanlegern stellt;
+- 14. sichergestellt ist, dass sich die Verwahrstelle bei Verlust von Finanzinstrumenten, die von einem Dritten gemäß § 19 Abs. 11 verwahrt werden, gegenüber dem AIF nicht von der Haftung befreien kann.
 (8d) Dem Antrag auf Bewilligung eines AIF in Unternehmensbeteiligungen gemäß Abs. 8c sind beizufügen:
 - 1. Im Falle, dass der AIF in Unternehmensbeteiligungen einen Prospekt gemäß KMG zu erstellen hat, der gemäß § 8 oder 8a KMG geprüfte bzw. gebilligte Prospekt. Die gemäß § 21 Abs. 3 erforderlichen ergänzenden Angaben gemäß § 21 Abs. 1 und 2 sind gesondert vorzulegen, wobei im Prospekt die bereits enthaltenen Angaben gemäß § 21 deutlich gekennzeichnet sein müssen. Die gemäß § 8 oder § 8a KMG vorgesehene Prospektprüfung und billigung erstreckt sich nicht auf diese ergänzenden Angaben;
 - 2. im Falle, dass der AIF in Unternehmensbeteiligungen keinen Prospekt gemäß KMG zu erstellen hat, die Informationen gemäß § 21;
@@ -870,7 +878,7 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 (9) Sind Angaben und Unterlagen gegenüber der gemäß § 29 erstatteten Bewilligung unverändert, kann unter Verweis auf jene eine erneute Übermittlung unterbleiben.
 (10) Beginn und Ende des Vertriebs sind der FMA unverzüglich anzuzeigen. Weiters hat der AIFM der FMA das vorübergehende Unterbleiben der Rücknahme der Anteilscheine, wobei außergewöhnliche Umstände vorliegen müssen, und die Wiederaufnahme der Rücknahme der Anteilscheine unverzüglich anzuzeigen sowie die Anleger durch öffentliche Bekanntmachung über das Unterbleiben der Rücknahme der Anteilscheine und die Wiederaufnahme von deren Rücknahme zu unterrichten.
 (11) Die FMA kann mittels Verordnung die Ausgestaltung der Risikohinweise gemäß Abs. 5 Z 5, Abs. 7 Z 9, Abs. 8a Z 4 und Abs. 8c Z 8 festlegen sowie weitere Hinweise vorschreiben.
-(12) Ein AIFM kann in Österreich Anteile von gemäß § 29 bewilligten AIF an qualifizierte Privatkunden vertreiben, sofern er über eine Konzession gemäß dem 2. Teil dieses Bundesgesetzes verfügt und wenn für den AIF
+(12) Ein AIFM kann in Österreich Anteile von AIF an qualifizierte Privatkunden vertreiben, wenn für den AIF
 - 1. keine Hebelfinanzierung oder
 - 2. eine Hebelfinanzierung, die den Nettoinventarwert des AIF nicht um mehr als 30 vH übersteigt,
 eingesetzt wird. § 52 findet keine Anwendung.
@@ -1134,7 +1142,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 § 66. Bei Uneinigkeit zwischen den zuständigen Behörden der Mitgliedstaaten über eine Bewertung, Maßnahme oder Unterlassung einer der zuständigen Behörden in einem Bereich, in dem die Richtlinie 2011/61/EU eine Zusammenarbeit oder Koordinierung der zuständigen Behörden aus mehr als einem Mitgliedstaat vorschreibt, kann die FMA als zuständige Behörde die Angelegenheit an ESMA verweisen, die im Rahmen der ihr durch Art. 19 der Verordnung (EU) Nr. 1095/2010 übertragenen Befugnisse tätig werden kann.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40163824","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 67","id":"NOR40214552","since":"2019-05-29","amended_by":"BGBl. I Nr. 46/2019"} -->
 
 **10. Teil**
 **Übergangs- und Schlussbestimmungen**
@@ -1215,7 +1223,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 § 73. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Finanzen betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40208809","since":"2018-11-23","amended_by":"BGBl. I Nr. 76/2018"} -->
+<!-- {"label":"§ 74","id":"NOR40214246","since":"2019-05-29","amended_by":"BGBl. I Nr. 46/2019"} -->
 
 **Inkrafttreten**
 § 74. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 35 bis 37, §§ 39 bis 46, § 56 Abs. 5 und 6 und § 60 mit 22. Juli 2013 in Kraft. § 60 tritt mit dem der Kundmachung folgenden Tag in Kraft. §§ 35 bis 37 und §§ 39 bis 46 gelten gemäß dem von der Europäischen Kommission nach Artikel 67 Abs. 6 der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte und erst ab dem darin bestimmten Zeitpunkt.
