@@ -968,6 +968,11 @@ language_status: "official"
 
 § 67c. § 52a Abs. 14 und § 52e Abs. 4 treten mit Ablauf des 24. Mai 2018 außer Kraft.
 
+## § 67d
+<!-- {"label":"§ 67d","id":"NOR40214240","since":"2019-05-29","amended_by":"BGBl. I Nr. 46/2019"} -->
+
+§ 67d. § 43 Abs. 2 Z 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 tritt mit 1. Juli 2019 in Kraft.
+
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40155985","since":"2014-01-01"} -->
 
