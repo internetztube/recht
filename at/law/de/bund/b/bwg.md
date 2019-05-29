@@ -3190,7 +3190,7 @@ Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Han
 (3) § 99b, § 99d Abs. 5 und § 103 Z 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40212698","since":"2018-12-29","amended_by":"BGBl. I Nr. 112/2018"} -->
+<!-- {"label":"§ 107","id":"NOR40214182","since":"2019-05-29","amended_by":"BGBl. I Nr. 46/2019"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3307,6 +3307,7 @@ Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Han
 (99) § 3 Abs. 4a Z 1 und Abs. 7 lit. c, § 39 Abs. 5 und 6 Z 1, § 42 Abs. 1, § 63a Abs. 4, § 73 Abs. 1 Z 11 und Abs. 1b, § 73a in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2018 treten mit 1. September 2018 in Kraft. § 28a Abs. 5a bis 5c, § 39 Abs. 6 Z 2 und 3, § 39d Abs. 5, § 98 Abs. 2 Z 7, § 103w sowie § 105 Abs. 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2018 treten mit 1. Jänner 2019 in Kraft.
 (100) § 69 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2018 tritt mit 1. Jänner 2019 in Kraft.
 (101) § 21 Abs. 4, 5 und 6, § 98 Abs. 5d, § 99c Abs. 6, § 99d Abs. 1, 2 und 3, § 99f und § 103v in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2018 treten ein Monat nach der Kundmachung im Bundesgesetzblatt in Kraft.
+(102) Das Inhaltsverzeichnis, die Überschrift vor § 35, § 35 Abs. 1 sowie § 98 Abs. 3 Z 10 und Abs. 5b Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 treten mit 1. Juli 2019 in Kraft. § 35 Abs. 3 tritt mit Ablauf des 30. Juni 2019 außer Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
