@@ -2753,7 +2753,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40208805","since":"2018-11-23","amended_by":"BGBl. I Nr. 76/2018"} -->
+<!-- {"label":"§ 200","id":"NOR40214235","since":"2019-05-29","amended_by":"BGBl. I Nr. 46/2019"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2785,6 +2785,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 (24) § 193 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 tritt mit 1. Juni 2018 in Kraft.
 (25) § 10 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2018 tritt mit 1. September 2018 in Kraft.
 (26) Das Inhaltsverzeichnis zu § 84a, § 84a samt Überschrift, § 166 Abs. 2 und § 196 Abs. 2 Z 21 und 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2018 treten mit 1. Jänner 2019 in Kraft.
+(27) § 53 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 tritt mit 1. Juli 2019 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40200808","since":"2018-04-25"} -->
