@@ -1035,7 +1035,7 @@ sie entfallen ab dem folgenden Geschäftsjahr, wenn er in zwei aufeinanderfolgen
 (4) Das Dritte Buch ist nicht anzuwenden auf Angehörige der freien Berufe, Land- und Forstwirte sowie Unternehmer, deren Einkünfte im Sinne des § 2 Abs. 4 Z 2 EStG 1988 im Überschuss der Einnahmen über die Werbungskosten liegen, auch wenn ihre Tätigkeit im Rahmen einer eingetragenen Personengesellschaft ausgeübt wird, es sei denn, dass es sich um eine Personengesellschaft im Sinn des Abs. 1 Z 2 handelt.
 
 ## § 189a
-<!-- {"label":"§ 189a","id":"NOR40167592","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 189a","id":"NOR40214159","since":"2019-05-29","amended_by":"BGBl. I Nr. 46/2019"} -->
 
 **Begriffsbestimmungen**
 § 189a. Für das Dritte Buch gelten folgende Begriffsbestimmungen:
@@ -1046,7 +1046,7 @@ sie entfallen ab dem folgenden Geschäftsjahr, wenn er in zwei aufeinanderfolgen
   - d. Unternehmen, die ungeachtet ihrer Rechtsform in einem Bundesgesetz unter Verweis auf diese Bestimmung als solche bezeichnet werden;
 - 2. Beteiligung: Anteile an einem anderen Unternehmen, die dazu bestimmt sind, dem eigenen Geschäftsbetrieb durch Herstellung einer dauernden Verbindung zu diesem Unternehmen zu dienen; dabei ist es gleichgültig, ob die Anteile in Wertpapieren verbrieft sind oder nicht; es wird eine Beteiligung an einem anderen Unternehmen vermutet, wenn der Anteil am Kapital 20% beträgt oder darüber liegt; § 244 Abs. 4 und 5 über die Berechnung der Anteile ist anzuwenden; die Beteiligung als unbeschränkt haftender Gesellschafter an einer Personengesellschaft gilt stets als Beteiligung;
 - 3. beizulegender Wert: der Betrag, den ein Erwerber des gesamten Unternehmens im Rahmen des Gesamtkaufpreises für den betreffenden Vermögensgegenstand oder die betreffende Schuld ansetzen würde; dabei ist davon auszugehen, dass der Erwerber das Unternehmen fortführt;
-- 4. beizulegender Zeitwert: der Börsenkurs oder Marktwert; im Fall von Finanzinstrumenten, deren Marktwert sich als Ganzes nicht ohne weiteres ermitteln lässt, der aus den Marktwerten der einzelnen Bestandteile des Finanzinstruments oder dem Marktwert für ein gleichartiges Finanzinstrument abgeleitete Wert; falls sich ein verlässlicher Markt nicht ohne weiteres ermitteln lässt, der mit Hilfe allgemein anerkannter Bewertungsmodelle und methoden bestimmte Wert, sofern diese Modelle und Methoden eine angemessene Annäherung an den Marktwert gewährleisten;
+- 4. beizulegender Zeitwert: der Börsenkurs oder Marktpreis; im Fall von Finanzinstrumenten, deren Marktpreis sich als Ganzes nicht ohne weiteres ermitteln lässt, der aus den Marktpreisen der einzelnen Bestandteile des Finanzinstruments oder dem Marktpreis für ein gleichartiges Finanzinstrument abgeleitete Wert; falls sich bei Finanzinstrumenten ein verlässlicher Markt nicht ohne weiteres ermitteln lässt, der mit Hilfe allgemein anerkannter Bewertungsmodelle und methoden bestimmte Wert, sofern diese Modelle und Methoden eine angemessene Annäherung an den Marktpreis gewährleisten;
 - 5. Umsatzerlöse: die Beträge, die sich aus dem Verkauf von Produkten und der Erbringung von Dienstleistungen nach Abzug von Erlösschmälerungen und der Umsatzsteuer sowie von sonstigen direkt mit dem Umsatz verbundenen Steuern ergeben;
 - 6. Mutterunternehmen: ein Unternehmen, das ein oder mehrere Tochterunternehmen im Sinn des § 244 beherrscht;
 - 7. Tochterunternehmen: ein Unternehmen, das von einem Mutterunternehmen im Sinn des § 244 unmittelbar oder mittelbar beherrscht wird;
@@ -1213,12 +1213,12 @@ Die ausgewiesenen Posten sind aufzulösen, soweit die Steuerbe- oder entlastung 
 (5) Als Geschäfts(Firmen)wert ist der Unterschiedsbetrag anzusetzen, um den die Gegenleistung für die Übernahme eines Betriebes die Werte der einzelnen Vermögensgegenstände abzüglich der Schulden im Zeitpunkt der Übernahme übersteigt. Die Abschreibung des Geschäfts(Firmen)werts ist planmäßig auf die Geschäftsjahre, in denen er voraussichtlich genutzt wird, zu verteilen. In Fällen, in denen die Nutzungsdauer des Geschäfts(Firmen)werts nicht verlässlich geschätzt werden kann, ist der Geschäfts(Firmen)wert über 10 Jahre gleichmäßig verteilt abzuschreiben. Im Anhang ist der Zeitraum zu erläutern, über den der Geschäfts(Firmen)wert abgeschrieben wird.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40167597","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 204","id":"NOR40214161","since":"2019-05-29","amended_by":"BGBl. I Nr. 46/2019"} -->
 
 **Abschreibungen im Anlagevermögen**
 § 204. (1) Die Anschaffungs- oder Herstellungskosten sind bei den Gegenständen des Anlagevermögens, deren Nutzung zeitlich begrenzt ist, um planmäßige Abschreibungen zu vermindern. Der Plan muß die Anschaffungs- oder Herstellungskosten auf die Geschäftsjahre verteilen, in denen der Vermögensgegenstand voraussichtlich wirtschaftlich genutzt werden kann.
 (1a) Anschaffungs- oder Herstellungskosten geringwertiger Vermögensgegenstände des abnutzbaren Anlagevermögens dürfen im Jahr ihrer Anschaffung oder Herstellung voll abgeschrieben werden.
-(2) Gegenstände des Anlagevermögens sind bei voraussichtlich dauernder Wertminderung ohne Rücksicht darauf, ob ihre Nutzung zeitlich begrenzt ist, außerplanmäßig auf den niedrigeren am Abschlussstichtag beizulegenden Wert abzuschreiben; bei Finanzanlagen, die keine Beteiligungen sind, erfolgt die Abschreibung auf den niedrigeren beizulegenden Zeitwert. Bei Finanzanlagen dürfen solche Abschreibungen auch vorgenommen werden, wenn die Wertminderung voraussichtlich nicht von Dauer ist.
+(2) Gegenstände des Anlagevermögens sind bei voraussichtlich dauernder Wertminderung ohne Rücksicht darauf, ob ihre Nutzung zeitlich begrenzt ist, außerplanmäßig auf den niedrigeren am Abschlussstichtag beizulegenden Wert abzuschreiben. Bei Finanzanlagen dürfen solche Abschreibungen auch vorgenommen werden, wenn die Wertminderung voraussichtlich nicht von Dauer ist.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 304/1996)
 
 ## § 206
@@ -1230,10 +1230,10 @@ Die ausgewiesenen Posten sind aufzulösen, soweit die Steuerbe- oder entlastung 
 (3) Führt in Ausnahmefällen das Verbot der Einbeziehung von Kosten der allgemeinen Verwaltung und des Vertriebs (§ 203 Abs. 3 letzter Satz) dazu, dass ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage auch mit zusätzlichen Anhangangaben (§ 222 Abs. 2) nicht vermittelt werden kann, so können bei Aufträgen, deren Ausführung sich über mehr als zwölf Monate erstreckt, angemessene Teile der Verwaltungs- und Vertriebskosten angesetzt werden, falls eine verlässliche Kostenrechnung vorliegt und soweit aus der weiteren Auftragsabwicklung keine Verluste drohen. Die Anwendung dieser Bestimmung ist im Anhang anzugeben und zu begründen und ihr Einfluss auf die Vermögens-, Finanz- und Ertragslage der Gesellschaft darzulegen; gleichzeitig ist der insgesamt über die Herstellungskosten hinaus angesetzte Betrag anzugeben.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40167599","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 207","id":"NOR40214162","since":"2019-05-29","amended_by":"BGBl. I Nr. 46/2019"} -->
 
 **Abschreibungen auf Gegenstände des Umlaufvermögens**
-§ 207. Bei Gegenständen des Umlaufvermögens sind Abschreibungen vorzunehmen, um sie mit dem niedrigeren Zeitwert anzusetzen, der ihnen am Abschlussstichtag beizulegen ist. Ist der beizulegende Zeitwert nicht festzustellen und übersteigen die Anschaffungs- oder Herstellungskosten den beizulegenden Wert, so ist der Vermögensgegenstand auf diesen Wert abzuschreiben.
+§ 207. Bei Gegenständen des Umlaufvermögens sind Abschreibungen vorzunehmen, um sie mit dem Wert anzusetzen, der sich aus dem niedrigeren Börsenkurs oder Marktpreis am Abschlussstichtag ergibt. Ist ein Börsenkurs oder Marktpreis nicht festzustellen und übersteigen die Anschaffungs- oder Herstellungskosten den beizulegenden Wert, so ist der Vermögensgegenstand auf diesen Wert abzuschreiben.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40167600","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
@@ -1826,10 +1826,10 @@ Verfolgt die Gesellschaft in Bezug auf einen oder mehrere der in Abs. 2 genannte
 (3) Die Befreiung nach Abs. 1 darf nicht in Anspruch genommen werden, wenn das befreite Unternehmen eine Gesellschaft im Sinn des § 189a Abs. 1 lit. a ist.
 
 ## § 245a
-<!-- {"label":"§ 245a","id":"NOR40167680","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 245a","id":"NOR40214164","since":"2019-05-29","amended_by":"BGBl. I Nr. 46/2019"} -->
 
 **Konzernabschlüsse nach international anerkannten Rechnungslegungsgrundsätzen**
-§ 245a. (1) Ein Mutterunternehmen, das nach Art. 4 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards dazu verpflichtet ist, den Konzernabschluss nach den internationalen Rechnungslegungsstandards aufzustellen, die nach Art. 3 der Verordnung übernommen wurden, hat dabei § 193 Abs. 4 zweiter Halbsatz und § 194 sowie von den Vorschriften des zweiten bis neunten Titels § 247 Abs. 3, § 265 Abs. 2 bis 4, § 267 und § 267a anzuwenden; der Konzernanhang ist außerdem um die Angaben nach § 237 Abs. 1 Z 6 in Verbindung mit § 266 Z 4, § 237 Abs. 1 Z 3 und § 239 Abs. 1 Z 4 in Verbindung mit § 266 Z 2 sowie § 238 Abs. 1 Z 10 und Z 18 zu ergänzen.
+§ 245a. (1) Ein Mutterunternehmen, das nach Art. 4 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards dazu verpflichtet ist, den Konzernabschluss nach den internationalen Rechnungslegungsstandards aufzustellen, die nach Art. 3 der Verordnung übernommen wurden, hat dabei § 193 Abs. 4 zweiter Halbsatz und § 194 sowie von den Vorschriften des zweiten bis neunten Titels § 247 Abs. 3, § 265 Abs. 2 bis 4, § 267, § 267a und § 267b anzuwenden; der Konzernanhang ist außerdem um die Angaben nach § 237 Abs. 1 Z 6 in Verbindung mit § 266 Z 4, § 237 Abs. 1 Z 3 und § 239 Abs. 1 Z 4 in Verbindung mit § 266 Z 2 sowie § 238 Abs. 1 Z 10 und Z 18 zu ergänzen.
 (2) Ein Mutterunternehmen, das nicht unter Abs. 1 fällt, kann den Konzernabschluss nach den Rechnungslegungsvorschriften in Abs. 1 aufstellen.
 (3) Ein Mutterunternehmen, das einen Konzernabschluss nach den in Abs. 1 bezeichneten Rechnungslegungsstandards aufstellt, hat bei der Offenlegung ausdrücklich darauf hinzuweisen, dass es sich um einen nach den in Abs. 1 bezeichneten Rechnungslegungsstandards aufgestellten Konzernabschluss und Konzernlagebericht handelt.
 
@@ -5702,7 +5702,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40205000","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"§ 906","id":"NOR40214166","since":"2019-05-29","amended_by":"BGBl. I Nr. 46/2019"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5753,6 +5753,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (46) § 243a Abs. 1, § 243c Abs. 1, § 267 Abs. 3a und § 267b in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
 (47) § 243c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 tritt mit 3. Jänner 2018 in Kraft.
 (48) § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, tritt mit 1. August 2018 in Kraft.
+(49) § 196a samt Überschrift, § 211 Abs. 1 und § 278 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 treten mit 1. Juli 2019 in Kraft. Sie sind erstmalig auf Unterlagen der Rechnungslegung für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2018 beginnen.
 
 ## § 907
 <!-- {"label":"§ 907","id":"NOR40098026","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
