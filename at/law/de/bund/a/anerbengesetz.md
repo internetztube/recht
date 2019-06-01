@@ -13,25 +13,25 @@ language_status: "official"
 # Anerbengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12034834","since":"1990-01-01","amended_by":"BGBl. Nr. 659/1989"} -->
+<!-- {"label":"§ 1","id":"NOR40214088","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **I. Abschnitt.**
 **Der Erbhof.**
 **Begriff.**
-§ 1. (1) Erbhöfe sind mit einer Hofstelle versehene land- und forstwirtschaftliche Betriebe, die im Eigentum einer natürlichen Person, von Ehegatten oder eines Elternteils und eines Kindes (§ 42 ABGB) stehen und mindestens einen zur angemessenen Erhaltung von zwei erwachsenen Personen ausreichenden, jedoch das Zwanzigfache dieses Ausmaßes nicht übersteigenden Durchschnittsertrag haben.
-(2) Zu land- und forstwirtschaftlichen Betrieben im Sinne des Abs. 1 zählen auch solche, die ausschließlich oder vorwiegend dem Wein-, Obst- oder Gemüsebau dienen. Ausschließlich forstwirtschaftlich genutzte Besitzungen sind keine land- und forstwirtschaftlichen Betriebe im Sinne des Abs. 1.
-(3) Ob die Erhaltung von zwei erwachsenen Personen im Sinn des Abs. 1 angemessen ist, ist nach den örtlichen Verhältnissen zu beurteilen.
+§ 1. (1) Erbhöfe sind mit einer Hofstelle versehene land- und forstwirtschaftliche Betriebe, die im Eigentum einer natürlichen Person, von Ehegatten oder eines Elternteils und eines Kindes (§ 42 ABGB) stehen und mindestens einen zur angemessenen Erhaltung einer erwachsenen Person ausreichenden, jedoch das Vierzigfache dieses Ausmaßes nicht übersteigenden Durchschnittsertrag haben.
+(2) Zu land- und forstwirtschaftlichen Betrieben im Sinne des Abs. 1 zählen auch solche, die ausschließlich oder vorwiegend dem Wein-, Obst- oder Gemüsebau dienen. Auch ausschließlich forst- oder landwirtschaftlich genutzte Besitzungen sind land- und forstwirtschaftliche Betriebe im Sinn des Abs. 1.
+(3) Ob die Erhaltung einer erwachsenen Person im Sinn des Abs. 1 angemessen ist, ist nach den örtlichen Verhältnissen zu beurteilen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12034835","since":"1990-01-01","amended_by":"BGBl. Nr. 659/1989"} -->
+<!-- {"label":"§ 2","id":"NOR40214089","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Umfang.**
 § 2. (1) Der Erbhof besteht aus den dem Eigentümer des Erbhofs gehörenden Grundstücken, die den Zwecken der Landwirtschaft (§ 1) dienen und eine wirtschaftliche Einheit bilden, samt den auf diesen Grundstücken befindlichen Wohn- und Wirtschaftsgebäuden.
 (2) Bewegliche körperliche Sachen gehören insoweit zum Erbhof, als sie dem Eigentümer des Erbhofs gehören und zur Führung eines ordentlichen Wirtschaftsbetriebs erforderlich sind.
-(3) Zum Erbhof gehören ferner die damit verbundenen Nutzungsrechte sowie Anteilsrechte an agrargemeinschaftlichen Grundstücken, die Rechte des Eigentümers des Erbhofs aus der Mitgliedschaft zu land- und forstwirtschaftlichen Betrieb Genossenschaften und die auf dem Erbhof betriebenen Unternehmen des Eigentümers, sofern diese nicht die Hauptsache bilden und vom land- und forstwirtschaftlichen Betrieb nicht getrennt werden können oder ihre Trennung unwirtschaftlich wäre.
+(3) Zum Erbhof gehören ferner die damit verbundenen Nutzungsrechte sowie Anteilsrechte an agrargemeinschaftlichen Grundstücken, die Rechte des Eigentümers des Erbhofs aus der Mitgliedschaft zu land- und forstwirtschaftlichen Genossenschaften und die auf dem Erbhof betriebenen Unternehmen des Eigentümers, sofern diese nicht die Hauptsache bilden und vom land- und forstwirtschaftlichen Betrieb nicht getrennt werden können oder ihre Trennung unwirtschaftlich wäre.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40173124","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40214090","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **II. Abschnitt**
 **Der Anerbe**
@@ -44,7 +44,7 @@ language_status: "official"
 - 5. Sind weder Abkömmlinge noch ein Ehegatte des Verstorbenen vorhanden und stammt der Erbhof ganz oder überwiegend von der Vaterseite oder der Mutterseite, so haben die Erben von dieser bestimmten Seite den Vorzug.
 (2) Bleiben bei der Auslese nach den vorstehenden Regeln immer noch mehrere Miterben übrig, die als Anerbe in Betracht kommen, so gilt für die Bestimmung des Anerben ferner folgendes:
 - 1. Im Grade näher Verwandte gehen den im Grad entfernter Verwandten vor.
-- 2. Unter gleich nahen Verwandten entscheidet je nach dem in der Gegend geltenden Brauch Ältesten- oder Jüngstenrecht; besteht kein Brauch, so gilt Ältestenrecht. Bei gleichem Alter mehrerer in Betracht kommender Miterben entscheidet das Verlassenschaftsgericht. Es hat denjenigen zum Anerben zu bestimmen, der als Landwirt am fähigsten ist oder zu werden verspricht; dabei sind die Wünsche des überlebenden Ehegatten nach Tunlichkeit zu berücksichtigen.
+- 2. Unter gleich nahen Verwandten entscheidet je nach dem in der Gegend geltenden Brauch Ältesten- oder Jüngstenrecht; besteht kein Brauch, so gilt Ältestenrecht. Bei gleichem Alter mehrerer in Betracht kommender Miterben entscheidet das Verlassenschaftsgericht. Es hat denjenigen zum Anerben zu bestimmen, der als Land- oder Forstwirt am fähigsten ist oder zu werden verspricht; dabei sind die Wünsche des überlebenden Ehegatten nach Tunlichkeit zu berücksichtigen.
 (3) Die Länder sind ermächtigt, durch Landesgesetze festzustellen, welcher Brauch im Sinn des Abs. 2 Z 2 in den einzelnen Gebieten des Landes besteht oder ob ein bestimmter Brauch fehlt.
 
 ## § 4
@@ -60,10 +60,10 @@ language_status: "official"
 (2) Starben der Elternteil und das Kind gleichzeitig, so ist das Kind als Anerbe des Erbhofs anzusehen. An die Stelle des Kindes treten dessen gesetzliche Erben, unter denen der Anerbe des ganzen Erbhofs nach § 3 zu bestimmen ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40204930","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40214091","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 § 5. (1) Der nach § 3 berufene Anerbe ist von der Übernahme des Erbhofs durch Beschluß des Verlassenschaftsgerichts auszuschließen, wenn er
-- 1. infolge einer psychischen Krankheit, einer vergleichbaren Beeinträchtigung seiner Entscheidungsfähigkeit oder eines körperlichen Gebrechens zur dauernden Bewirtschaftung des Erbhofs offenbar unfähig ist;
+- 1. infolge einer psychischen Krankheit, einer vergleichbaren Beeinträchtigung seiner Entscheidungsfähigkeit oder einer körperlichen Beeinträchtigung zur dauernden Bewirtschaftung des Erbhofs offenbar unfähig ist;
 - 2. infolge seiner auffallenden und anhaltenden Neigung zur Verschwendung, zur Trunksucht oder zum Mißbrauch von Suchtgiften befürchten läßt, daß er den Erbhof abwirtschaftet oder
 - 3. über zwei Jahre ohne Nachricht von seinem Aufenthalt unter solchen Umständen abwesend ist, die eine Rückkehr binnen angemessener Frist zweifelhaft machen. Eine Abwesenheit durch Krieg oder Kriegsgefangenschaft bleibt außer Betracht.
 (2) Das Verlassenschaftsgericht kann den Anerben nur ausschließen, wenn innerhalb derselben Linie (§ 731 ABGB.) mehrere Miterben vorhanden sind und wenigstens einer von ihnen nicht ausgeschlossen ist. Unter den nicht ausgeschlossenen Miterben wird jener Anerbe, der Anerbe geworden wäre, wenn der ausgeschlossene Anerbe nicht vorhanden gewesen wäre.
@@ -127,11 +127,11 @@ language_status: "official"
 (2) Wird eine Auszahlungsfrist von den Miterben vereinbart oder vom Verlassenschaftsgericht bestimmt (Abs. 1), so hat dieses in der Einantwortungsurkunde anzuordnen, daß mit dem Eigentumsrecht für den Anerben gleichzeitig das Pfandrecht zur Sicherstellung der Abfindungsansprüche der übrigen Miterben, und zwar im Range hinter allfälligen Versorgungsrechten (§ 15) grundbücherlich eingetragen werden muß. Diese Anordnung entfällt nur, wenn sich der anspruchsberechtigte Miterbe gegen die Sicherstellung seines Abfindungsanspruchs ausspricht. Die Möglichkeit einer früheren Fälligstellung der Ansprüche im Sinne des Abs. 1 letzter Satz ist in die Verbücherungsanordnung der Einantwortungsurkunde aufzunehmen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40204931","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40214092","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Versorgungsansprüche.**
 § 13. (1) Den minderjährigen Abkömmlingen des Verstorbenen, die auf dem Erbhof leben und ihren Unterhalt weder aus eigenem Vermögen, ohne Berücksichtigung des bereits ausgezahlten Abfindungsanspruchs, bestreiten können noch von anderer Seite zu erhalten haben, steht, wenn sie Miterben des Anerben sind, das Recht zu, bis zu ihrer Selbsterhaltungsfähigkeit, längstens bis zur Volljährigkeit in angemessener Weise auf dem Erbhof weitererhalten und weitererzogen zu werden. Solange sie dieses Recht in Anspruch nehmen, können sie die Auszahlung der Abfindungsansprüche nicht begehren. Sie sind bei sonstigem Verlust des Versorgungsanspruchs zu einer ihren Kräften angemessenen üblichen Mithilfe auf dem Erbhof verpflichtet.
-(2) Die Bestimmungen des Abs. 1 sind insoweit, als dies mit der Leistungsfähigkeit des Erbhofs vereinbar ist, auch auf volljährige Abkömmlinge des Verstorbenen anzuwenden, die sich wegen schwerer körperlicher oder geistiger Gebrechen nicht selbst erhalten können. Bei der Beurteilung, ob sie ihren Unterhalt selbst bestreiten können, sind jedoch auch die bereits ausgezahlten Abfindungsansprüche zu berücksichtigen.
+(2) Die Bestimmungen des Abs. 1 sind insoweit, als dies mit der Leistungsfähigkeit des Erbhofs vereinbar ist, auch auf volljährige Abkömmlinge des Verstorbenen anzuwenden, die sich wegen schwerer körperlicher oder geistiger Beeinträchtigungen nicht selbst erhalten können. Bei der Beurteilung, ob sie ihren Unterhalt selbst bestreiten können, sind jedoch auch die bereits ausgezahlten Abfindungsansprüche zu berücksichtigen.
 (3) Befinden sich minderjährige Abkömmlinge (Abs. 1) in auswärtiger Berufsausbildung oder werden sie nach dem Tode des Verstorbenen mit Genehmigung des Pflegschaftsgerichts einer solchen zugeführt und reichen ihr Vermögen und ihre Einkünfte zur Bestreitung der damit verbundenen Kosten nicht aus, so kann der Anerbe durch das Pflegschaftsgericht verhalten werden, von dem Abfindungsanspruch, der ihnen zusteht und gestundet wurde, das Fehlende in monatlichen Teilbeträgen zu leisten. Reicht auch der gestundete Abfindungsanspruch nicht aus, so kann das Pflegschaftsgericht den Anerben zur Bestreitung der erforderlichen Kosten insoweit verpflichten, als dies mit der Leistungsfähigkeit des Erbhofs vereinbar ist.
 
 ## § 14
