@@ -86,7 +86,7 @@ language_status: "official"
 (Anm.: Die §§ 1 bis 14 sehen Beschränkungen der Verfügungsfreiheit des Eigentümers eines „geschlossenen Hofes“ vor. Diese Bestimmungen sind in Gesetzgebung und Vollziehung gemäß Art. 15 Abs. 1 B-VG, BGBl. Nr. 1/1930, Landessache.)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40173249","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 15","id":"NOR40214153","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **4. Erbteilungsvorschriften**
 **Bestimmung des Anerben bei der gesetzlichen Erbfolge**
@@ -97,7 +97,7 @@ language_status: "official"
 - 4. Hat der Verstorbene weder Nachkommen noch einen Ehegatten hinterlassen und stammt der Hof ganz oder zum größten Teil von der Seite eines Elternteils, so gehen die Miterben von dieser Seite vor.
 (2) Miterben, die zur Land- oder Forstwirtschaft erzogen werden oder worden sind, gehen anderen nach Abs. 1 noch gleichberechtigten Miterben vor. Unter mehreren zur Land- oder Forstwirtschaft erzogenen Miterben werden diejenigen bevorzugt, die auf dem Hof aufwachsen oder aufgewachsen sind; unter mehreren solchen Miterben gehen diejenigen vor, die noch unversorgt sind.
 (3) Unter mehreren nach den Abs. 1 und 2 noch gleichberechtigten Miterben gehen die im Grad näher Verwandten vor. Unter gleich nahen Verwandten gibt das höhere Alter den Ausschlag.
-(4) Bleiben nach diesen Auswahlregeln noch immer mehrere Miterben übrig, so hat das Verlassenschaftsgericht denjenigen zum Anerben zu bestimmen, der als Landwirt am fähigsten ist oder zu werden verspricht. Dabei sind die Wünsche des überlebenden Ehegatten nach Tunlichkeit zu berücksichtigen.
+(4) Bleiben nach diesen Auswahlregeln noch immer mehrere Miterben übrig, so hat das Verlassenschaftsgericht denjenigen zum Anerben zu bestimmen, der als Land- oder Forstwirt am fähigsten ist oder zu werden verspricht. Dabei sind die Wünsche des überlebenden Ehegatten nach Tunlichkeit zu berücksichtigen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40173250","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
@@ -116,11 +116,11 @@ language_status: "official"
 (3) Miterben, die der Miteigentumsgemeinschaft nicht angehören können oder wollen, sind mit ihren Erbteilen nach den §§ 20 bis 22 abzufinden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40204996","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40214154","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Ausschließungsgründe**
 § 18. (1) Das Verlassenschaftsgericht hat einen nach § 15 berufenen Anerben von der Übernahme des Hofes auszuschließen, wenn er
-- 1. infolge einer psychischen Krankheit, einer vergleichbaren Beeinträchtigung seiner Entscheidungsfähigkeit oder eines körperlichen Gebrechens offenbar unfähig ist, den Hof dauernd zu bewirtschaften;
+- 1. infolge einer psychischen Krankheit, einer vergleichbaren Beeinträchtigung seiner Entscheidungsfähigkeit oder einer körperlichen Beeinträchtigung offenbar unfähig ist, den Hof dauernd zu bewirtschaften;
 - 2. infolge einer auffallenden und anhaltenden Neigung zur Verschwendung, zur Trunksucht oder zum Mißbrauch von Suchtgiften befürchten läßt, daß er den Hof abwirtschaftet;
 - 3. über zwei Jahre ohne Nachricht von seinem Aufenthalt unter solchen Umständen abwesend ist, die eine Rückkehr binnen angemessener Frist zweifelhaft machen, wobei eine Abwesenheit durch Krieg oder Kriegsgefangenschaft außer Betracht bleibt;
 - 4. durch seinen Beruf nicht nur vorübergehend verhindert ist, den Hof von der Hofstelle aus persönlich zu bewirtschaften.
@@ -161,11 +161,11 @@ language_status: "official"
 (3) Überträgt der Anerbe das Eigentum am Hof oder an dessen Teilen vor Ablauf der nach Abs. 1 vereinbarten oder bestimmten Frist durch ein Rechtsgeschäft unter Lebenden auf einen anderen, so werden die Abfindungsansprüche ohne Rücksicht auf die dem Anerben gewährte Frist sogleich fällig. Dies gilt nicht, wenn der Ehegatte, ein Elternteil oder ein Kind des Anerben das Eigentum am Hof oder an dessen Teilen erwirbt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40204997","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"§ 23","id":"NOR40214155","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Versorgungsansprüche**
 § 23. (1) Minderjährige Nachkommen des Verstorbenen, die auf dem Hof aufwachsen und mit dem Anerben als Miterben eintreten, sind bis zu ihrer Selbsterhaltungsfähigkeit, längstens aber bis zum Eintritt der Volljährigkeit, weiter angemessen auf dem Hof zu erhalten, soweit sie ihren Unterhalt ohne Berücksichtigung bereits ausgezahlter Abfindungen weder aus eigenem Einkommen oder Vermögen bestreiten noch von anderer Seite erhalten können. Solange die Nachkommen des Verstorbenen auf dem Hof erhalten werden, werden ihre Abfindungsansprüche nicht fällig. Sie sind bei sonstigem Verlust ihrer Versorgungsansprüche zu einer ihren Kräften entsprechenden üblichen Mithilfe auf dem Hof verpflichtet.
-(2) Abs. 1 ist auf volljährige Nachkommen des Verstorbenen, die sich infolge einer psychischen Krankheit, einer vergleichbaren Beeinträchtigung seiner Entscheidungsfähigkeit oder eines körperlichen Gebrechens auch unter Berücksichtigung bereits ausgezahlter Abfindungen nicht selbst erhalten können, insoweit anzuwenden, als dies mit der Leistungsfähigkeit des Hofes vereinbar ist.
+(2) Abs. 1 ist auf volljährige Nachkommen des Verstorbenen, die sich infolge einer psychischen Krankheit, einer vergleichbaren Beeinträchtigung seiner Entscheidungsfähigkeit oder einer körperlichen Beeinträchtigung auch unter Berücksichtigung bereits ausgezahlter Abfindungen nicht selbst erhalten können, insoweit anzuwenden, als dies mit der Leistungsfähigkeit des Hofes vereinbar ist.
 (3) Wenn minderjährige Nachkommen des Verstorbenen (Abs. 1) eine auswärtige Berufsausbildung erhalten oder erhalten sollen, deren Kosten durch ihr Einkommen und Vermögen nicht gedeckt werden, hat der Anerbe von den ihnen zustehenden und gestundeten Abfindungsansprüchen das Fehlende in monatlichen Raten zu leisten. Reichen die Abfindungsansprüche nicht aus, so hat der Anerbe die Kosten der Berufsausbildung insoweit zu bestreiten, als dies mit der Leistungsfähigkeit des Hofes vereinbar ist.
 (4) Das Verlassenschaftsgericht hat auf Antrag der Beteiligten in Streitigkeiten über die in den Abs. 1 bis 3 angeführten Versorgungsansprüche auch nach der Einantwortung im Verfahren außer Streitsachen zu entscheiden. In der Einantwortungsurkunde ist anzuordnen, daß diese Ansprüche als Reallasten mit dem Eigentum des Anerben einzuverleiben sind, wobei sie Abfindungsansprüchen (§ 22) im Rang vorgehen.
 
