@@ -23,16 +23,16 @@ language_status: "official"
 (3) Dieses Bundesgesetz ist nicht anzuwenden, wenn sich keiner der auf Grund des Gesetzes oder letztwillig Berufenen zur Übernahme des Erbhofs bereit erklärt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12034986","since":"1990-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40214146","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Erbhöfe**
-§ 2. (1) Erbhöfe im Sinn dieses Bundesgesetzes sind landwirtschaftliche, mit einer Hofstelle versehene Betriebe mittlerer Größe, deren Flächenausmaß wenigstens fünf Hektar beträgt und deren Durchschnittsertrag das Sechsfache des zur Erhaltung einer fünfköpfigen Familie Erforderlichen nicht übersteigt.
-(2) Landwirtschaftliche Betriebe im Sinn des Abs. 1 sind auch solche, die ausschließlich oder vorwiegend dem Obst- oder Gemüseanbau dienen. Ausschließlich forstwirtschaftlich genutzte Güter zählen jedoch nicht dazu.
+§ 2. (1) Erbhöfe im Sinn dieses Bundesgesetzes sind land- und forstwirtschaftliche, mit einer Hofstelle versehene Betriebe mittlerer Größe, deren Flächenausmaß wenigstens fünf Hektar beträgt und deren Durchschnittsertrag das Sechsfache des zur Erhaltung einer fünfköpfigen Familie Erforderlichen nicht übersteigt.
+(2) Landwirtschaftliche Betriebe im Sinn des Abs. 1 sind auch solche, die ausschließlich oder vorwiegend dem Obst- oder Gemüseanbau dienen. Auch ausschließlich land- oder forstwirtschaftlich genutzte Güter zählen dazu.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12034987","since":"1990-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40214147","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
-§ 3. (1) Hofbestandteile sind alle dem Hofeigentümer gehörenden und Zwecken der Landwirtschaft dienenden Liegenschaften, die regelmäßig von der Hofstelle aus bewirtschaftet werden und mit dem Hof eine wirtschaftliche Einheit bilden.
+§ 3. (1) Hofbestandteile sind alle dem Hofeigentümer gehörenden und Zwecken der Land- und Forstwirtschaft dienenden Liegenschaften, die regelmäßig von der Hofstelle aus bewirtschaftet werden und mit dem Hof eine wirtschaftliche Einheit bilden.
 (2) Als Hofbestandteile sind auch jene Liegenschaften anzusehen, die gemäß § 2 Abs. 1 Höfe mittlerer Größe sind, aber von einem anderen Hof aus bewirtschaftet werden und zu dessen Wirtschaftsbetrieb gehören (insbesondere Halthuben).
 (3) Hofbestandteile sind ferner die mit dem Eigentum am Hof oder an seinen Teilen verbundenen Nutzungsrechte, insbesondere Weide-, Holzungs- und Wasserrechte an fremden oder gemeinschaftlichen Grundstücken. Dazu gehören auch die auf dem Erbhof betriebenen Unternehmen des Hofeigentümers, sofern sie von wirtschaftlich untergeordneter Bedeutung sind oder vom Hof überhaupt nicht oder nicht ohne unverhältnismäßige Nachteile getrennt werden können.
 (4) Neben dem Zugehör (§§ 294 bis 297 ABGB) zählen zum Erbhof alle dem Hofeigentümer gehörenden beweglichen körperlichen Sachen, die zur ordentlichen Bewirtschaftung des Hofes erforderlich sind.
@@ -52,7 +52,7 @@ language_status: "official"
 § 5. Ein Erbhof oder Hofanteil kann nur einem von mehreren auf Grund der gesetzlichen Erbfolge nach dem Allein- oder Miteigentümer berufenen Miterben, dem Übernehmer (Anerben), zufallen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40173209","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40214148","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 § 6. (1) Können sich mehrere nach dem Alleineigentümer eines Erbhofs zugleich eintretende Miterben nicht einigen, wer von ihnen Anerbe werden soll, so hat diesen das Verlassenschaftsgericht nach folgenden Regeln zu bestimmen:
 - 1. Nachkommen des Verstorbenen, die auf dem Erbhof aufgewachsen sind oder aufwachsen, gehen dessen Ehegatten vor; dieser reiht vor den übrigen Verwandten. Wenn der Erbhof jedoch ganz oder zum größten Teil von der Seite des überlebenden Ehegatten stammt, steht diesem und den Nachkommen des Verstorbenen mit diesem der Vorrang vor anderen Miterben zu.
@@ -61,7 +61,7 @@ language_status: "official"
 - 4. Miterben, die zur Land- oder Forstwirtschaft erzogen worden sind oder werden, haben gegenüber anderen den Vorrang. Unter mehreren zur Land- oder Forstwirtschaft erzogenen Miterben werden diejenigen bevorzugt, die auf dem Erbhof aufgewachsen sind oder aufwachsen; unter mehreren solchen Miterben gehen diejenigen vor, die noch unversorgt sind.
 (2) Bleiben nach dieser Auswahl noch mehrere Miterben übrig, so gilt für die Bestimmung des Anerben folgendes:
 - 1. Im Grad näher Verwandte gehen den entfernteren vor.
-- 2. Unter gleich nahen Verwandten gibt das höhere Alter den Ausschlag. Bei gleichem Alter hat das Verlassenschaftsgericht denjenigen als Anerben zu bestimmen, der als Landwirt am fähigsten ist oder zu werden verspricht. Dabei sind die Wünsche des Ehegatten des Verstorbenen nach Tunlichkeit zu berücksichtigen.
+- 2. Unter gleich nahen Verwandten gibt das höhere Alter den Ausschlag. Bei gleichem Alter hat das Verlassenschaftsgericht denjenigen als Anerben zu bestimmen, der als Land- oder Forstwirt am fähigsten ist oder zu werden verspricht. Dabei sind die Wünsche des Ehegatten des Verstorbenen nach Tunlichkeit zu berücksichtigen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40173210","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
@@ -72,10 +72,10 @@ language_status: "official"
 (4) Sind der Elternteil und das Kind gleichzeitig verstorben, so wird das Kind als Übernehmer des Erbhofs angesehen. An die Stelle des Kindes treten dessen gesetzliche Erben, unter denen der Übernehmer des ganzen Erbhofs nach § 6 zu bestimmen ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40204972","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40214149","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 § 8. (1) Ein nach § 6 berufener Anerbe ist von der Übernahme des Erbhofs durch das Verlassenschaftsgericht auszuschließen, wenn er
-- 1. infolge einer psychischen Krankheit, einer vergleichbaren Beeinträchtigung seiner Entscheidungsfähigkeit oder eines körperlichen Gebrechens zur dauernden Bewirtschaftung des Erbhofs offenbar unfähig ist;
+- 1. infolge einer psychischen Krankheit, einer vergleichbaren Beeinträchtigung seiner Entscheidungsfähigkeit oder einer körperlichen Beeinträchtigung zur dauernden Bewirtschaftung des Erbhofs offenbar unfähig ist;
 - 2. infolge seiner auffallenden und anhaltenden Neigung zur Verschwendung, zur Trunksucht oder zum Mißbrauch von Suchtgiften befürchten läßt, daß er den Erbhof abwirtschaftet;
 - 3. über zwei Jahre ohne Nachricht von seinem Aufenthalt unter solchen Umständen abwesend ist, die eine Rückkehr binnen angemessener Frist zweifelhaft machen, wobei eine Abwesenheit durch Krieg oder Kriegsgefangenschaft außer Betracht bleibt;
 - 4. durch seinen Beruf nicht nur vorübergehend verhindert ist, den Hof von der Hofstelle aus zu bewirtschaften.
@@ -83,9 +83,9 @@ language_status: "official"
 (3) Kommen zur Übernahme des Erbhofs nur ausgeschlossene Miterben in Betracht, so ist derjenige von ihnen als Übernehmer zu bestimmen, der den Hof unter Berücksichtigung aller Umstände am ehesten erhalten kann. Kann dies nicht festgestellt werden, so hat das Verlassenschaftsgericht den Erbhof durch öffentliche Versteigerung zu veräußern, sofern dies nicht zur Unzeit oder zum Nachteil der Miterben erfolgt. Der Versteigerungserlös ist unter den Miterben nach der gesetzlichen Erbfolge aufzuteilen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40173211","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 9","id":"NOR40214150","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
-§ 9. (1) Ein nach § 6 berufener Anerbe, der zur Zeit des Erbanfalls bereits allein oder gemeinsam mit seinem Ehegatten, Elternteil oder Kind Eigentümer eines Erbhofs oder eines noch größeren landwirtschaftlichen Betriebes ist, hat in dem Recht, einen Erbhof zu übernehmen, hinter den anderen Miterben zurückzustehen. Der Erbhof fällt dem nach § 6 Nächstberufenen zu. Der Anerbe behält jedoch sein Übernahmerecht, wenn er seinen Hof (Betrieb), erforderlichenfalls mit Zustimmung seines Miteigentümers, dem Nächstberufenen um den nach § 12 zu ermittelnden Preis überläßt. Wenn keiner der Miterben diesen Hof (Betrieb) übernehmen will, erlischt ihr Recht, das Zurückstehen des Anerben zu verlangen.
+§ 9. (1) Ein nach § 6 berufener Anerbe, der zur Zeit des Erbanfalls bereits allein oder gemeinsam mit seinem Ehegatten, Elternteil oder Kind Eigentümer eines Erbhofs oder eines noch größeren land- und forstwirtschaftlichen Betriebes ist, hat in dem Recht, einen Erbhof zu übernehmen, hinter den anderen Miterben zurückzustehen. Der Erbhof fällt dem nach § 6 Nächstberufenen zu. Der Anerbe behält jedoch sein Übernahmerecht, wenn er seinen Hof (Betrieb), erforderlichenfalls mit Zustimmung seines Miteigentümers, dem Nächstberufenen um den nach § 12 zu ermittelnden Preis überläßt. Wenn keiner der Miterben diesen Hof (Betrieb) übernehmen will, erlischt ihr Recht, das Zurückstehen des Anerben zu verlangen.
 (2) Wenn zu einer Verlassenschaft mehrere Erbhöfe gehören, die nicht gemäß § 3 Abs. 2 Bestandteil eines Stammguts sind, und mehrere Personen als Miterben eintreten, sind diese nach der in § 6 festgelegten Reihenfolge zur Übernahme je eines Erbhofs nach ihrer Wahl berufen. Gleiches gilt, wenn mehr Höfe als Erben vorhanden sind. Die gesetzlichen Erben eines verstorbenen Erben treten an dessen Stelle. Unter ihnen hat derjenige die Wahl, dem nach der erwähnten Reihenfolge der Vorrang zukommt.
 
 ## § 10
@@ -136,12 +136,12 @@ language_status: "official"
 (2) Die §§ 11 Abs. 3, 12, 13 und 16 bis 20 gelten für Pflichtteilsberechtigte sinngemäß. Hiebei ist eine Aufschiebung der Fälligkeit ihrer Ansprüche nicht als Einschränkung oder Verkürzung des Pflichtteils anzusehen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40204973","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40214151","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Versorgungsansprüche**
 § 16. (1) Minderjährige Nachkommen des Verstorbenen, die auf dem Erbhof aufwachsen und mit dem Anerben als Miterben eintreten, sind bis zu ihrer Volljährigkeit, längstens aber bis zu ihrer Selbsterhaltungsfähigkeit weiter angemessen auf dem Erbhof zu erhalten, soweit sie ihren Unterhalt ohne Berücksichtigung bereits ausgezahlter Abfindungen weder aus eigenem Einkommen oder Vermögen bestreiten noch von anderer Seite erhalten können.
 (2) Solange die minderjährigen Nachkommen auf dem Erbhof versorgt werden, können sie die Auszahlung ihrer Abfindungsansprüche nicht begehren. Sie sind bei sonstigem Verlust ihres Versorgungsrechts zu einer ihren Kräften entsprechenden üblichen Mithilfe auf dem Hof verpflichtet.
-(3) Die Abs. 1 und 2 sind auf volljährige Nachkommen des Verstorbenen, die sich wegen einer psychischen Krankheit, einer vergleichbaren Beeinträchtigung ihrer Entscheidungsfähigkeit oder eines körperlichen Gebrechens auch unter Berücksichtigung bereits ausgezahlter Abfindungen nicht selbst erhalten können, insoweit anzuwenden, als dies mit der Leistungsfähigkeit des Erbhofs vereinbar ist.
+(3) Die Abs. 1 und 2 sind auf volljährige Nachkommen des Verstorbenen, die sich wegen einer psychischen Krankheit, einer vergleichbaren Beeinträchtigung ihrer Entscheidungsfähigkeit oder einer körperlichen Beeinträchtigung auch unter Berücksichtigung bereits ausgezahlter Abfindungen nicht selbst erhalten können, insoweit anzuwenden, als dies mit der Leistungsfähigkeit des Erbhofs vereinbar ist.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40173216","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
