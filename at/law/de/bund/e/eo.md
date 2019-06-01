@@ -417,6 +417,12 @@ so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Recurs gegen 
 (1) Treten die in den §§. 35 bis 37, 39 und 40 bezeichneten Einstellungsgründe nur hinsichtlich einzelner der in Execution gezogenen Gegenstände oder eines Theiles des vollstreckbaren Anspruches ein, so hat statt der Einstellung eine verhältnismäßige Einschränkung der Execution stattzufinden.
 (2) Außerdem ist die Execution einzuschränken, wenn sie in größerem Umfange vollzogen wurde, als zur Erzielung vollständiger Befriedigung des Gläubigers nothwendig ist. Der Entscheidung über einen darauf gerichteten Antrag hat eine Einvernehmung des betreibenden Gläubigers voranzugehen.
 
+## § 41a
+<!-- {"label":"§ 41a","id":"NOR40214113","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
+
+**Beendigung der Exekution**
+§ 41a. Das Gericht hat auf Antrag die Beendigung eines Exekutionsverfahrens wegen Geldforderungen mit Beschluss festzustellen, wenn sämtliche Forderungen samt Nebengebühren, zu deren Hereinbringung das Exekutionsverfahren geführt wurde, in diesem Verfahren getilgt worden sind. Ein Rechtsmittel gegen diese Entscheidung ist unzulässig; sie kann jedoch jederzeit auf Antrag abgeändert werden.
+
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40187887","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
 
@@ -4529,7 +4535,7 @@ Hat die geschützte Person ihren allgemeinen Gerichtsstand in Streitsachen nicht
 (4) Das Gericht hat über den Schuldner, der gegen den Beschluss nach Abs. 2 verstößt, eine Ordnungsstrafe bis zu 5 000 Euro zu verhängen.
 
 ## § 427
-<!-- {"label":"§ 427","id":"NOR40194090","since":"2019-01-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 427","id":"NOR40214114","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Vierter Teil**
 **Begleitregelungen**
@@ -4537,7 +4543,7 @@ Hat die geschützte Person ihren allgemeinen Gerichtsstand in Streitsachen nicht
 **Elektronische Abfrage von Daten**
 **Voraussetzungen**
 § 427. (1) Ein Gläubiger kann zur Beurteilung, ob er einen Rechtsstreit oder ein Exekutionsverfahren einleiten oder weiterführen soll, in folgende Daten über Exekutionsverfahren, die gegen seinen Schuldner wegen Geldforderungen geführt werden, elektronisch Einsicht nehmen, wenn er eine Forderung und berechtigte Zweifel an der Bonität des Schuldners bescheinigt:
-- 1. das Exekutionsgericht, die Aktenzahl und die Höhe der betriebenen Forderungen der Verfahren, die länger als ein Monat seit der Bewilligung anhängig und weder eingestellt noch beendet sind und bei denen auch nicht zwei Jahre seit dem letzten in die Daten aufgenommenen Exekutionsschritt abgelaufen sind, samt dem Hinweis auf eine Aufschiebung des Exekutionsverfahrens und die Art der Exekutionsmittel,
+- 1. das Exekutionsgericht, das Aktenzeichen und die Höhe der betriebenen Forderungen der Verfahren, die länger als ein Monat seit der Bewilligung anhängig und weder eingestellt noch unter vollständiger Befriedigung des Gläubigers beendet sind und bei denen auch nicht zwei Jahre seit dem letzten in die Daten aufgenommenen Exekutionsschritt abgelaufen sind, samt dem Hinweis auf eine Aufschiebung des Exekutionsverfahrens und die Art der Exekutionsmittel,
 - 2. bei solchen Exekutionsverfahren auf bewegliche körperliche Sachen die erfolgten Pfändungen und ergebnislosen Vollzugsversuche, und
 - 3. die Tatsache, dass innerhalb eines Jahres vor der Abfrage ein Vermögensverzeichnis abgegeben wurde.
 (2) Abfrageberechtigt sind Rechtsanwälte und Notare als Vertreter von Gläubigern sowie folgende inländische Körperschaften des öffentlichen Rechts als Gläubiger:
@@ -4545,29 +4551,29 @@ Hat die geschützte Person ihren allgemeinen Gerichtsstand in Streitsachen nicht
 - 2. Sozialversicherungsträger.
 
 ## § 428
-<!-- {"label":"§ 428","id":"NOR40194091","since":"2019-01-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 428","id":"NOR40214115","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Durchführung der Abfrage**
 § 428. (1) Die Abfrage erfolgt über die vom Bundesminister für Justiz beauftragten Verrechnungsstellen. Diese haben sicherzustellen, dass nur dem abfrageberechtigten Personenkreis Einsicht gewährt wird.
 (2) Rechtsanwälte und Notare sind unter Angabe ihres Anschriftcodes für die Teilnahme am elektronischen Rechtsverkehr abfrageberechtigt. Dienstleistenden europäischen Rechtsanwälten (§ 2 EIRAG) erteilt das Bundesministerium für Justiz nach Nachweis ihrer Berechtigung nach § 1 EIRAG eine auf ein Jahr befristete Abfrageberechtigung; als Ort der inländischen Dienstleistungserbringung gilt der Sitz der zuerst in Anspruch genommenen Verrechnungsstelle.
-(3) Als Suchbegriff sind der Name (Vor- und Familienname oder Firma) und die Postleitzahl der Adresse des Schuldners einzugeben. Statt der Postleitzahl oder zusätzlich können auch das Geburtsdatum und die Firmenbuch-, zentrale Gewerberegister- oder Vereinsregisternummer angeführt werden. Zu Dokumentationszwecken sind der Name des Gläubigers und seine Adresse sowie der Exekutionstitel oder die Tatsachen, auf die sich die Forderung gründet, und die Höhe der Forderung gegen den Schuldner sowie die Zweifel an der Bonität anzugeben. Es ist zu ergänzen, ob ein Rechtsstreit oder ein Exekutionsverfahren eingeleitet wird.
-(4) Mit dem Abfrageergebnis sind zur näheren Bestimmung des Schuldners dessen Adresse, sowie – soweit vorhanden – dessen Geburtsdatum, Firmenbuch-, zentrale Gewerberegister- oder Vereinsregisternummer anzugeben und auf einen Doppelgängerfall hinzuweisen.
+(3) Als Suchbegriff sind der Name (Vor- und Familienname oder Firma) und die Postleitzahl der Adresse des Schuldners einzugeben. Statt der Postleitzahl oder zusätzlich können auch das Geburtsdatum und die Firmenbuch- oder Vereinsregisternummer oder Gewerbeinformationssystem Austria-Zahl (GISA-Zahl) angeführt werden. Zu Dokumentationszwecken sind der Name des Gläubigers und seine Adresse sowie der Exekutionstitel oder die Tatsachen, auf die sich die Forderung gründet, und die Höhe der Forderung gegen den Schuldner sowie die Zweifel an der Bonität anzugeben. Es ist zu ergänzen, ob ein Rechtsstreit oder ein Exekutionsverfahren eingeleitet wird.
+(4) Mit dem Abfrageergebnis sind zur näheren Bestimmung des Schuldners dessen Adresse, sowie – soweit vorhanden – dessen Geburtsdatum, Firmenbuch- oder Vereinsregisternummer oder Gewerbeinformationssystem Austria-Zahl (GISA-Zahl) anzugeben und auf einen Doppelgängerfall hinzuweisen.
 
 ## § 429
-<!-- {"label":"§ 429","id":"NOR40194092","since":"2019-01-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 429","id":"NOR40214116","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Verhinderung von Missbrauch**
 § 429. (1) Das Abfrageergebnis und die ergänzenden Angaben dürfen nur zum Zweck des § 427 Abs. 1 verwendet, darüber hinaus aber nicht verarbeitet und übermittelt werden; sie sind gesondert und geschützt aufzubewahren sowie nach Wegfall des Zwecks, spätestens jedoch ein Jahr nach der Abfrage, zu vernichten.
-(2) Die Verrechnungsstellen und die Bundesrechenzentrum GmbH haben die Abfragen und deren Inhalt zu protokollieren sowie die abfragende Person oder Stelle und den Zeitpunkt der Abfrage festzuhalten. Die Protokolle und Abfrageergebnisse sind zehn Jahre aufzubewahren.
+(2) Die Bundesrechenzentrum GmbH hat die Abfragen, deren Inhalt, die Abfrageergebnisse, die abfragende Person oder Stelle und den Zeitpunkt der Abfrage zu protokollieren. Die Protokolle sind zehn Jahre aufzubewahren.
 (3) Ein Rechtsanwalt oder Notar darf pro Kalendertag nicht mehr als 25 Abfragen tätigen.
 
 ## § 430
-<!-- {"label":"§ 430","id":"NOR40194093","since":"2019-01-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 430","id":"NOR40214117","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Kontrolle**
 § 430. (1) Die Rechtsanwalts- und Notariatskammern sowie die sonstigen Körperschaften öffentlichen Rechts haben durch geeignete Maßnahmen, insbesondere durch regelmäßige Stichproben, sicherzustellen, dass die Abfrage nur unter den gesetzlich bestimmten Voraussetzungen durchgeführt wird. Massenaufträge an Rechtsanwälte und Notare müssen standardmäßig kontrolliert werden. Sie haben dem Bundesministerium für Justiz über die getroffenen Maßnahmen auf Anfrage umgehend – die Rechtsanwalts- und Notariatskammern darüber hinaus jährlich – zu berichten.
 (2) Die jeweilige Rechtsanwalts- oder Notariatskammer hat Rechtsanwälten bzw. Notaren, die gegen § 427 oder § 429 verstoßen, ungeachtet weiterer disziplinarrechtlicher Folgen die Befugnis zur Abfrage befristet oder unbefristet zu untersagen. Jede Untersagung ist unverzüglich sämtlichen Verrechnungsstellen und dem Bundesministerium für Justiz zur Kenntnis zu bringen.
-(3) Die Verrechnungsstellen und die Bundesrechenzentrum GmbH haben
+(3) Die Bundesrechenzentrum GmbH hat
 - 1. dem Bundesministerium für Justiz,
 - 2. den Gerichten und Bezirksverwaltungsbehörden sowie
 - 3. den Rechtsanwalts- und Notariatskammern und den Körperschaften des öffentlichen Rechts nach § 427 Abs. 2
