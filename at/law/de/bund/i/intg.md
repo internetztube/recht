@@ -131,23 +131,19 @@ Die Erfüllung des Moduls 2 (§ 10) beinhaltet das Modul 1.
 <!-- {"label":"§ 11","id":"NOR40214334","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
 
 **Integrationsprüfung zur Erfüllung des Moduls 1**
-§ 11. (1) Die Integrationsprüfung zur Erfüllung des Moduls 1 wird bundesweit nach einem einheitlichen Maßstab durchgeführt.
+§ 11. (1) Die Integrationsprüfung zur Erfüllung des Moduls 1 wird bundesweit nach einem einheitlichen Maßstab vom Österreichischen Integrationsfonds durchgeführt.
 (2) Die Prüfung umfasst Sprach- und Werteinhalte. Mit der Prüfung ist festzustellen, ob der Drittstaatsangehörige über vertiefte elementare Kenntnisse der deutschen Sprache zur Kommunikation und zum Lesen und Schreiben von Texten des Alltags auf dem Sprachniveau A2 gemäß dem Gemeinsamen Europäischen Referenzrahmen für Sprachen und über Kenntnisse der grundlegenden Werte der Rechts- und Gesellschaftsordnung der Republik Österreich verfügt. Der Prüfungserfolg ist mit „Bestanden“ oder „Nicht bestanden“ zu beurteilen. Zur erfolgreichen Absolvierung der Prüfung muss sowohl das Wissen über Sprach- sowie über Werteinhalte nachgewiesen werden. Wiederholungen von nicht bestandenen Prüfungen sind zulässig. Die Wiederholung von einzelnen Prüfungsinhalten ist nicht zulässig.
-(3) Die Integrationsprüfung zur Erfüllung des Moduls 1 ist vom Österreichischen Integrationsfonds oder von einer vom Österreichischen Integrationsfonds zur Abwicklung der Prüfungen im Rahmen der Integrationsvereinbarung zertifizierten und somit zur Ausfolgung eines gleichwertigen Nachweises gemäß Abs. 4 berechtigten Einrichtung durchzuführen.
-(4) Über die Gleichwertigkeit eines Nachweises gemäß § 9 Abs. 4 Z 2 entscheidet der Österreichische Integrationsfonds mit Bescheid auf schriftlichen Antrag einer Einrichtung, die beabsichtigt die Integrationsprüfung durchzuführen, nach Maßgabe der Verordnung des Bundesministers für Europa, Integration und Äußeres gemäß Abs. 5.
-(Anm.: Abs. 5 aufgehoben durch Art. III Z 21, BGBl. I Nr. 41/2019)
-(6) Der Österreichische Integrationsfonds kann die Zertifizierung während der Gültigkeit mit Bescheid entziehen, wenn die Integrationsprüfung nicht der Verordnung gemäß Abs. 5 entspricht. Nach einem Entzug der Zertifizierung ist eine neuerliche Antragstellung zur Zertifizierung frühestens nach Ablauf von sechs Monaten zulässig.
+(3) Der Prüfungsinhalt, die Modalitäten der Durchführung, die Qualifikationen der Prüfer sowie die Prüfungsordnung zur Erfüllung des Moduls 1 werden durch Verordnung der Bundesministerin für Europa, Integration und Äußeres festgelegt.
+(Anm.: Abs. 4 bis 6 aufgehoben durch Art. III Z 21, BGBl. I Nr. 41/2019)
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40214335","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
 
 **Integrationsprüfung zur Erfüllung des Moduls 2**
-§ 12. (1) Die Integrationsprüfung zur Erfüllung des Moduls 2 wird bundesweit nach einem einheitlichen Maßstab durchgeführt.
+§ 12. (1) Die Integrationsprüfung zur Erfüllung des Moduls 2 wird bundesweit nach einem einheitlichen Maßstab vom Österreichischen Integrationsfonds durchgeführt.
 (2) Die Prüfung umfasst Sprach- und Werteinhalte. Mit der Prüfung ist festzustellen, ob der Drittstaatsangehörige über vertiefte Kenntnisse der deutschen Sprache zur selbständigen Sprachverwendung auf dem Sprachniveau B1 gemäß dem Gemeinsamen Europäischen Referenzrahmen für Sprachen und über vertiefte Kenntnisse der grundlegenden Werte der Rechts- und Gesellschaftsordnung der Republik Österreich verfügt. Der Prüfungserfolg ist mit „Bestanden“ oder „Nicht bestanden“ zu beurteilen. Zur erfolgreichen Absolvierung der Prüfung muss sowohl das Wissen über Sprach- sowie über Werteinhalte nachgewiesen werden. Wiederholungen von nicht bestandenen Prüfungen sind zulässig. Die Wiederholung von einzelnen Prüfungsinhalten ist nicht zulässig.
-(3) Die Integrationsprüfung zur Erfüllung des Moduls 2 ist vom Österreichischen Integrationsfonds oder von einer vom Österreichischen Integrationsfonds zur Abwicklung der Prüfungen im Rahmen der Integrationsvereinbarung zertifizierten und somit zur Ausfolgung eines gleichwertigen Nachweises gemäß Abs. 4 berechtigten Einrichtung durchzuführen.
-(4) Über die Gleichwertigkeit eines Nachweises im Sinne des § 10 Abs. 2 Z 2 entscheidet der Österreichische Integrationsfonds mit Bescheid auf schriftlichen Antrag einer Einrichtung, die beabsichtigt die Integrationsprüfung durchzuführen, nach Maßgabe der Verordnung des Bundesministers für Europa, Integration und Äußeres gemäß Abs. 5.
-(Anm.: Abs. 5 aufgehoben durch Art. III Z 23, BGBl. I Nr. 41/2019)
-(6) Der Österreichische Integrationsfonds kann die Zertifizierung während der Gültigkeit mit Bescheid entziehen, wenn die Integrationsprüfung nicht der Verordnung gemäß Abs. 5 entspricht. Nach einem Entzug der Zertifizierung ist eine neuerliche Antragstellung zur Zertifizierung frühestens nach Ablauf von sechs Monaten zulässig.
+(3) Der Prüfungsinhalt, die Modalitäten der Durchführung, die Qualifikationen der Prüfer sowie die Prüfungsordnung zur Erfüllung des Moduls 2 werden durch Verordnung der Bundesministerin für Europa, Integration und Äußeres festgelegt.
+(Anm.: Abs. 4 bis 6 aufgehoben durch Art. III Z 23, BGBl. I Nr. 41/2019)
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40214336","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
@@ -362,8 +358,8 @@ betraut.
 
 **Inkrafttreten**
 § 27. (1) Die §§ 1 bis 6 und 17 bis 28 dieses Bundesgesetzes treten mit Ablauf des Tages seiner Kundmachung in Kraft. Die §§ 7 bis 16 dieses Bundesgesetzes, mit Ausnahme von § 13 Abs. 2 treten mit 1. Oktober 2017 in Kraft. § 13 Abs. 2 tritt mit 1. Jänner 2018 in Kraft.
-(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
-(3) Soweit die grundsatzgesetzliche Bestimmung in § 6 Abs. 2 in geltenden Landesgesetzen nicht umgesetzt ist, sind die Ausführungsgesetze der Bundesländer binnen sechs Monaten ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag zu erlassen.
+(2) Verordnungen auf Grund der entsprechenden Verordnungsermächtigung können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
+(Anm.: Abs. 3 aufgehoben durch Art. III Z 48, BGBl. I Nr. 41/2019)
 (4) § 9 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2017 tritt mit 1. Oktober 2017 in Kraft.
 (5) § 15 Abs. 1 sowie § 24 samt Überschrift und Eintrag im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 treten mit 25. Mai 2018 in Kraft.
 (6) § 28 in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, tritt mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
