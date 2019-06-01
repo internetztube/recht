@@ -146,15 +146,16 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 (2) Die Gebührenfreiheit auf Grund der Verfahrenshilfe gilt nur für das Verfahren, für das sie bewilligt wurde, einschließlich des Rechtsmittelverfahrens und des Exekutionsverfahrens, solange keine Änderung an der Gewährung der Verfahrenshilfe eintritt. Die Gebührenfreiheit im Exekutionsverfahren gilt auch für die sich im Laufe und aus Anlass des Exekutionsverfahrens ergebenden Streitigkeiten.
 
 ## Art. 1 § 10
-<!-- {"label":"Art. 1 § 10","id":"NOR40087522","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"Art. 1 § 10","id":"NOR40214120","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **Persönliche Gebührenfreiheit aus anderen Gründen**
 § 10. (1) Soweit Staatsverträge nicht entgegenstehen, sind in gesetzlichen Vorschriften vorgesehene persönliche Befreiungen von den Gerichts- und Justizverwaltungsgebühren unwirksam. Ausgenommen hievon sind die Befreiungen von den Gerichts- und Justizverwaltungsgebühren nach § 45 Bundesimmobiliengesetz, § 12 Abs. 2 Bundesforstegesetz 1996 und § 44 Abs. 4 ORF-Gesetz sowie die sich aus § 10 Bundesstatistikgesetz 2000 ergebende Gebührenbefreiung der Organe der Bundesstatistik für die Einsicht in die Register sowie die Abfrage und Datenübermittlung daraus.
 (2) Nach Abs. 1 weiterhin bestehende Gebührenbefreiungen treten nur ein, wenn sie in der Eingabe, bei Aufnahme des Protokolls oder Vornahme einer sonstigen Amtshandlung unter Hinweis auf die gesetzliche Grundlage in Anspruch genommen werden.
 (3) Von der Zahlung der Gerichts- und Justizverwaltungsgebühren sind befreit:
-- 1. der Staatsanwalt;
-- 2. die Gerichte und die Behörden der Justizverwaltung;
-- 3. die Sicherheitsbehörden und dienststellen im Rahmen der Erfüllung ihrer kriminal- und sicherheitspolizeilichen Aufgaben.
+- 1. der Bund, soweit die Zahlung einer haushaltsführenden Stelle obliegen würde, die dem Wirkungsbereich des Bundesministers für Verfassung, Reformen, Deregulierung und Justiz als haushaltsleitenden Organ zugeordnet ist;
+- 2. die Gerichtskommissäre, soweit sie Amtshandlungen nach § 1 Abs. 1 Gerichtskommissärsgesetz zu besorgen haben;
+- 3. die Sicherheitsbehörden und dienststellen im Rahmen der Erfüllung ihrer kriminal- und sicherheitspolizeilichen Aufgaben;
+- 4. die Justizbetreuungsagentur.
 
 ## Art. 1 § 11
 <!-- {"label":"Art. 1 § 11","id":"NOR12033547","since":"1985-01-01"} -->
@@ -404,7 +405,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40204960","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40214123","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -640,18 +641,24 @@ Zu b:
 6. Wird die Eintragungsgebühr nach der Tarifpost 9 lit. b Z 1 oder 3 durch Abbuchung und Einziehung entrichtet, so ermäßigt sich diese Gebühr um 22 Euro.
 7. Für die Einverleibung (Vormerkung) einer Simultanhypothek ist die Eintragungsgebühr nur einmal zu bezahlen, sofern die Eintragung entweder in einem einzigen Gesuch oder für alle Hypothekarobjekte gleichzeitig begehrt wird.
 8. Anmerkung 7 gilt entsprechend, wenn Pfandrechte für dieselbe Forderung
-- a) an mehreren nicht verbücherten Liegenschaften oder Bauwerken (Anmerkung 11) oder
-- b) einerseits an einer nicht verbücherten Liegenschaft oder einem Bauwerk (Anmerkung 11) und andererseits an einem Grundbuchskörper
-erworben werden.
+  - a) an mehreren nicht verbücherten Liegenschaften oder Bauwerken (Anmerkung 11) erworben oder
+  - b) einerseits an einer oder mehreren nicht verbücherten Liegenschaften oder einem oder mehreren Bauwerken (Anmerkung 11) und andererseits an einem oder mehreren Grundbuchskörpern erworben oder
+  - c) auf mehrere Miteigentumsanteile desselben Grundbuchskörpers eingetragen werden.
 9. Als Eintragung nach Tarifpost 9 lit. b Z 4 gelten auch die Vormerkung eines Pfandrechtes und die Übertragung einer Forderung oder eines Pfandrechtes.
-10. Wird einem durch ein Pfandrecht belasteten Grundbuchskörper ein Bestandteil zugeschrieben, so ist die Bemessungsgrundlage einer allenfalls dadurch entstehenden Gebühr nach der Tarifpost 9 lit. b Z 4 auf Antrag der Partei mit dem Wert des zugeschriebenen Bestandteils zu begrenzen.
+10. Folgende Eintragungen sind keine Eintragung zum Erwerb eines Pfandrechts:
+  - a) bei Abschreibung eines Bestandteils eines mit einem Pfandrecht belasteten Grundbuchskörpers die Eintragung dieses Pfandrechts als Simultanhypothek in einer neuen Einlage für das Trennstück oder
+  - b) wenn keine Änderung der Eintragung im Lastenblatt erfolgt oder
+  - c) wenn im Zusammenhang mit dem Eigentumserwerb oder bei der Änderung von Miteigentumsanteilen bei einem bereits eingetragenen Pfandrecht im Lastenblatt eine Richtigstellung der Beschränkung (Verweis auf das Eigentumsblatt) vorgenommen wird.
+Für solche Eintragungen fallen auch keine Gebühren nach lit. b Z 5 an.
+10a. Wird ein Pfandrecht, für das bereits die Anmerkung der Rangordnung der beabsichtigen Verpfändung in einer Einlage eingetragen und die Gebühr nach lit. b Z 5 entrichtet wurde, anlässlich der nachträglichen Eintragung im angemerkten Rang in weiteren Einlagen im laufenden Rang als Simultanhypothek eingetragen, so ist dennoch nur einmal die Gebühr nach lit. b Z 6 zu entrichten, soweit der Wert des eingetragenen Rechts den Wert nicht übersteigt, für den die Gebühr nach lit. b Z 5 entrichtet wurde.
 11. Wird an einer nicht verbücherten Liegenschaft oder an einem Bauwerk das Eigentumsrecht oder ein Pfandrecht durch gerichtliche Hinterlegung der Urkunde über das Erwerbsgeschäft (§§ 434 bis 437, 451 Abs. 2 ABGB) oder ein Pfandrecht durch pfandweise Beschreibung (§§ 90 bis 95 EO) erworben, so ist für die gerichtliche Hinterlegung der Urkunde oder die pfandweise Beschreibung dieselbe Gebühr zu entrichten wie für die bücherliche Eintragung des Rechtes. Das gleiche gilt für die Einreihung der Protokollabschrift über den Zuschlag (§ 183 EO). Hingegen ist die Einreihung von Urkunden, aus der die Löschung solcher Rechte hervorgeht, gebührenfrei.
 12. Von der Eintragungsgebühr sind befreit:
 - a) Eintragungen von anderen als in Tarifpost 9 lit. b angeführten Rechten;
 - b) Eintragungen der Anmerkung der Rangordnung der beabsichtigten Verpfändung nach § 53 Abs. 1 letzter Satz GBG 1955;
 - c) Abschreibungen oder Zuschreibungen von Grundstücken oder Anteilen ohne Änderung des Eigentumsrechtes;
-- d) die Ab- und Zuschreibung von geringfügigen Grundstücksteilen oder Anteilen, wenn sich dadurch der Wert der jeweils von der Ab- und Zuschreibung betroffenen Grundstücke oder Anteile nicht ändert.
-- e) die Eintragung einer Ersatzhypothek nach § 222 EO.
+- d) die Ab- und Zuschreibung von geringfügigen Grundstücksteilen oder Anteilen, wenn sich dadurch der Wert der jeweils von der Ab- und Zuschreibung betroffenen Grundstücke oder Anteile nicht ändert;
+- e) die Eintragung einer Ersatzhypothek nach § 222 EO;
+- f) die Eintragung von bisher auf einem Baurecht lastenden Pfandrechten auf dem Grundbuchskörper bei Erlöschen des Baurechts.
 **Zu d und e:**
 13. Die Übermittlungs- und Verrechnungsstellen können bei Abfragen nach Tarifpost 9 lit. e einen von der Bundesministerin für Justiz zu genehmigenden für die eigene Tätigkeit angemessenen Zuschlag in Rechnung stellen.
 14. Die Voraussetzungen zur Beauftragung als Übermittlungs- und Verrechnungsstelle für geeignete Rechtsträger legt die Bundesministerin für Justiz im Vertragsweg fest. Die Bundesrechenzentrum GmbH fungiert als Übermittlungs- und Verrechnungsstelle für die Körperschaften öffentlichen Rechts und hat die Gebühr nach Tarifpost 9 lit. e Z 17 auf Grund der Verrechnungsvorgabe der Bundesministerin für Justiz an den Bund zu entrichten.
