@@ -437,11 +437,11 @@ Die Förderung ist hinsichtlich der Z 1 mit 80 %, hinsichtlich der Z 2 und 3 mit
 (3) Aus den Mitteln des Fonds können nur nichtkommerzielle Hörfunkveranstalter nach dem PrR-G und nichtkommerzielle Fernsehveranstalter nach dem AMD-G, die audiovisuelle Rundfunkprogramme im Sinne des Artikels I Abs. 1 des Bundesverfassungsgesetzes über die Sicherung der Unabhängigkeit des Rundfunks veranstalten (Veranstalter), gefördert werden, ebenso nichtkommerzielle Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Rundfunkprogramm ausstrahlen. Nichtkommerzielle Veranstalter sind solche, die nicht auf Gewinn ausgerichtet sind und deren Programm keine Werbung beinhaltet und die einen offenen Zugang der Allgemeinheit zur Gestaltung von Sendungen ihres Programms gewährleisten. Von der Förderung ausgeschlossen sind nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 AMD-G oder § 8 Z 4 PrR-G ausgeschlossen wären. Im Rahmen der Ausbildungsförderung können auch Rechtsträger von Veranstaltern gefördert werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40172782","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
+<!-- {"label":"§ 30","id":"NOR40214448","since":"2019-06-01","amended_by":"BGBl. I Nr. 47/2019"} -->
 
 **Fonds zur Förderung des privaten Rundfunks**
-§ 30. (1) Zur Förderung der Vielfalt der privaten Rundfunkprogramme und ihrer Inhalte sind der RTR-GmbH jährlich 15 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu überweisen, wobei 50 vH der Mittel per 30. Jänner und jeweils 25 vH der Mittel per 30. Juni und per 30. Dezember zu überweisen sind. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Fonds zur Förderung des privaten Rundfunks“ („Privatrundfunkfonds“) nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe dieser Bestimmung und der hierzu erlassenen Richtlinien zu verwenden.
-(2) Die Mittel dienen der Förderung des österreichischen dualen Rundfunksystems, der Vielfalt des privaten, hierbei auch des lokalen und regionalen Programmangebots innerhalb der österreichischen Medienlandschaft sowie der Unterstützung der Erbringung eines vielfältigen und hochwertigen Programmangebots, welches insbesondere einen Beitrag zur Förderung der österreichischen Kultur, des österreichischen und europäischen Bewusstseins sowie der Information und Bildung der Bevölkerung leistet. § 29 Abs. 2 zweiter Satz ist anzuwenden.
+§ 30. (1) Zur Förderung der Vielfalt der privaten Rundfunkprogramme und ihrer Inhalte sind der RTR-GmbH jährlich 20 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu überweisen, wobei 50 vH der Mittel per 30. Jänner und jeweils 25 vH der Mittel per 30. Juni und per 30. Dezember zu überweisen sind. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Fonds zur Förderung des privaten Rundfunks“ („Privatrundfunkfonds“) nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe dieser Bestimmung und der hierzu erlassenen Richtlinien zu verwenden.
+(2) Die Mittel dienen der Förderung des österreichischen dualen Rundfunksystems, der Vielfalt des privaten, hierbei auch des lokalen und regionalen Programmangebots innerhalb der österreichischen Medienlandschaft sowie der Unterstützung der Erbringung eines vielfältigen und hochwertigen Programmangebots, welches insbesondere einen Beitrag zur Förderung der österreichischen Kultur, des österreichischen und europäischen Bewusstseins sowie der Information und Bildung und im Wege des Fernsehens auch zur Förderung der Medienkompetenz der Bevölkerung leistet. § 29 Abs. 2 zweiter Satz ist anzuwenden.
 (3) Aus den Mitteln des Privatrundfunkfonds können Hörfunkveranstalter nach dem PrR-G und Fernsehveranstalter nach dem AMD-G, die audiovisuelle Rundfunkprogramme im Sinne des Artikels I Abs. 1 des Bundesverfassungsgesetzes über die Sicherung der Unabhängigkeit des Rundfunks veranstalten (Veranstalter), gefördert werden, ebenso Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Rundfunkprogramm ausstrahlen. Von der Förderung ausgeschlossen sind Veranstalter im Sinne des § 29 Abs. 3 sowie nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 AMD-G oder § 8 Z 4 PrR-G ausgeschlossen wären. Im Rahmen der Ausbildungsförderung können auch Rechtsträger von Veranstaltern gefördert werden.
 (4) Die Förderung in Bezug auf Programme und Sendungen,
 - 1. die Teleshopping- und Eigenwerbeprogramme im Sinne des § 45 AMD-G darstellen, oder
@@ -451,7 +451,7 @@ Die Förderung ist hinsichtlich der Z 1 mit 80 %, hinsichtlich der Z 2 und 3 mit
 ist nicht zulässig.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40119396","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 31","id":"NOR40214449","since":"2019-06-01","amended_by":"BGBl. I Nr. 47/2019"} -->
 
 **Richtlinien und gemeinsame Bestimmungen**
 § 31. (1) Die RTR-GmbH hat als Grundlage für die Vergabe der Förderungen aus den Fonds nach § 29 und § 30 jeweils eigene Richtlinien zu erstellen, die in geeigneter Weise zu veröffentlichen sind.
@@ -462,7 +462,7 @@ ist nicht zulässig.
 - 4. Ausmaß und Art der Förderung;
 - 5. Verfahren;
   - a) Ansuchen (Art, Inhalt, Ausstattung der Unterlagen, Sicherstellungen);
-  - b) Auszahlungsmodus sowie die Möglichkeit, in berücksichtigungswürdigen Fällen eine Vorauszahlung auf eine zugesagte Inhalteförderung zu erhalten;
+  - b) Auszahlungsmodus sowie die Möglichkeit, in berücksichtigungswürdigen Fällen eine Vorauszahlung auf eine zugesagte Inhalte- oder Ausbildungsförderung zu erhalten;
   - c) Berichtslegung (Kontrollrechte), Abrechnung, Endüberprüfung;
   - d) Einstellung und Rückforderung der Förderung;
 - 6. Vertragsmodalitäten (Förderungsverträge, Werkverträge, Dienstverträge).
@@ -639,10 +639,11 @@ ist nicht zulässig.
 § 41. Wer der Verpflichtung zur Erteilung von Auskünften und zur Gewährung der Einschau in Aufzeichnungen und Bücher trotz Aufforderung nicht nachkommt, begeht eine Verwaltungsübertretung und ist, so weit es sich bei dem Unternehmen um einen Rundfunkveranstalter oder Mediendiensteanbieter handelt, von der KommAustria, so weit es sich bei dem Unternehmen um einen Anbieter von Telekommunikationsdiensten handelt, von der Telekom-Control-Kommission mit Geldstrafe bis zu 58 000 Euro zu bestrafen. Die Strafgelder fließen dem Bund zu.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40119408","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 42","id":"NOR40214540","since":"2019-06-01","amended_by":"BGBl. I Nr. 47/2019"} -->
 
 **Verweisungen**
-§ 42. Sofern in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird und nicht ausdrücklich auf eine bestimmte Fassung verwiesen wird, sind diese jeweils in ihrer geltenden Fassung anzuwenden.
+§ 42. (1) Sofern in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird und nicht ausdrücklich auf eine bestimmte Fassung verwiesen wird, sind diese jeweils in ihrer geltenden Fassung anzuwenden.
+(2) Mit § 30 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2019 wird Art. 33a der Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. Nr. L 95 vom 15.4.2010 S. 1, in der Fassung der Richtlinie (EU) 2018/1808, ABl. Nr. L 303 vom 28.11.2018 umgesetzt.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40119409","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -685,7 +686,7 @@ entfallen.
 (21) §§ 33a, 33b und 33c in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2018 treten mit 1. Dezember 2018 in Kraft.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40176225","since":"2015-11-27","amended_by":"BGBl. I Nr. 134/2015"} -->
+<!-- {"label":"§ 45","id":"NOR40214452","since":"2019-06-01","amended_by":"BGBl. I Nr. 47/2019"} -->
 
 **Übergangsbestimmung**
 § 45. (1) Für den Zeitraum vom 20. August 2003 bis zum 31. Dezember 2004 sind der durch die Erfüllung von in § 5a Abs. 1 Z 1 und 2 und in § 5a Abs. 6 in Verbindung mit § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 genannten Aufgaben entstandene Aufwand der RTR-GmbH für den Fachbereich Rundfunk sowie der in diesem Zeitraum durch die Erfüllung von in § 2 Abs. 1 Z 1, 2 und Z 4 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 genannten Aufgaben entstandene Aufwand der KommAustria (§ 10a Abs. 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005) einerseits durch Finanzierungsbeiträge von in Österreich niedergelassenen Rundfunkveranstaltern (Beitragspflichtige) und andererseits durch Mittel aus dem Bundeshaushalt im Verhältnis 75:25 mit der Maßgabe zu bestreiten, dass Unternehmen, deren Umsatz im Jahr 2004 den Betrag von 45000 Euro unterschritten hat, nicht zur Leistung des Finanzierungsbeitrages heranzuziehen und ihre Umsätze im Jahr 2004 nicht bei der Berechnung des branchenspezifischen Gesamtumsatzes zu berücksichtigen sind.
@@ -701,6 +702,7 @@ entfallen.
 (11) Abweichend von § 35 Abs. 1 ist der RTR-GmbH im Kalenderjahr 2012 per 30. Jänner ein zusätzlicher Betrag in der Höhe von 70 000 Euro aus Mitteln aus dem Bundeshaushalt zu überweisen.
 (12) § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2015 ist nur auf jene Verfahren anzuwenden, die nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 86/2015 bei der KommAustria anhängig werden.
 (13) Abweichend von § 34 Abs. 1 ist der RTR-GmbH im Kalenderjahr 2016 per 30. Jänner ein zusätzlicher Betrag in der Höhe von 1 288 780 Euro aus Mitteln aus dem Bundeshaushalt zu überweisen.
+(14) Für den Tätigkeitsbericht gemäß § 19 über das Jahr 2021 hat die RTR-GmbH in dem dem Fonds zur Förderung des privaten Rundfunks gewidmeten Kapitel das Ergebnis der von ihr veranlassten Evaluierung über die Maßnahmen zur Förderung der Medienkompetenz im Bereich des Fernsehens darzustellen und die Evaluierung der Öffentlichkeit zur Verfügung zu stellen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40119412","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
