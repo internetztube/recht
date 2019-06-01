@@ -13,7 +13,7 @@ language_status: "official"
 # Eisenbahn-ArbeitnehmerInnenschutzverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40140564","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40215601","since":"2019-06-01","amended_by":"BGBl. II Nr. 184/2019"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -24,8 +24,17 @@ language_status: "official"
 (4) Die Bestimmungen des Anhangs 3 (Handzeichen) der Kennzeichnungsverordnung, BGBl. II Nr. 101/1997, gelten soweit der 5. Abschnitt dieser Verordnung keine Abweichungen vorsieht.
 (5) Die Bestimmungen der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, gelten soweit diese Verordnung keine Abweichungen festlegt.
 (6) Der 7. Abschnitt dieser Verordnung ist nicht anzuwenden auf Arbeitsmittel, die nach den im Anhang A angeführten Vorschriften der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, in Verkehr gebracht wurden oder nach den im Anhang B angeführten Vorschriften der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, aufgestellt wurden oder betrieben werden.
+(6a) Die Bestimmungen des 4. Abschnitts der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, sowie die Bestimmungen des 7. Abschnitts dieser Verordnung gelten für Schienenfahrzeuge, soweit europäische eisenbahnrechtliche Vorschriften diesen Bestimmungen nicht entgegen stehen.
 (7) Die Bestimmungen der Fachkenntnisnachweis-Verordnung, BGBl. II Nr. 13/2007, gelten soweit diese Verordnung keine Abweichungen festlegt.
 (8) Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen (beispielsweise Arbeitgeber, Arbeitnehmer) gilt die gewählte Form für beide Geschlechter.
+(9) Arbeitgeber/innen sind verpflichtet, entsprechend den Vorschriften des Eisenbahngesetzes, BGBl. Nr. 60/1957, und den Durchführungsverordnungen zum Eisenbahngesetz sowie entsprechend den für sie geltenden behördlichen Vorschreibungen
+  - a. Arbeitsstätten, auswärtige Arbeitsstellen und Baustellen einzurichten und zu betreiben,
+  - b. geeignete Arbeitsmittel zur Verfügung zu stellen oder diese zweckentsprechend anzupassen,
+  - c. Arbeitsplätze einzurichten, zu gestalten und zu erhalten,
+  - d. Arbeitsverfahren, Arbeitsvorgänge und Bauarbeiten vorzubereiten, zu gestalten, durchzuführen und zu beaufsichtigen,
+  - e. Arbeitsaufgaben und die Art der Tätigkeiten, die Arbeitsumgebung, die Arbeitsabläufe sowie die Arbeitsorganisation entsprechend zu gestalten sowie
+  - f. für die erforderliche Ausbildung und Unterweisung der Arbeitnehmer/innen zu sorgen,
+soweit dadurch der Schutz der Arbeitnehmer/innen berührt wird. Dabei bleiben die Bestimmungen des ArbeitnehmerInnenschutzgesetzes und der Durchführungsverordnungen zum ArbeitnehmerInnenschutzgesetz unberührt, soweit diese Verordnung keine Abweichungen festlegt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40001329","since":"2000-01-01"} -->
@@ -43,12 +52,12 @@ language_status: "official"
 (2) Liegen Gleise in Verkehrswegen für Fußgänger, so müssen Stolperstellen vermieden sein. Die Wegoberfläche darf nur so weit unterbrochen sein, wie es der Betrieb der Schienenfahrzeuge erfordert.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40001331","since":"2000-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40215602","since":"2019-06-01","amended_by":"BGBl. II Nr. 184/2019"} -->
 
 **Verkehrswege für Schienenfahrzeuge**
 § 4. (1) Der Verkehrsweg für Schienenfahrzeuge besteht aus dem Gefahrenraum, dem Sicherheitsraum, dem seitlichen Sicherheitsabstand, dem Bedienungsraum sowie den Räumen für Einrichtungen zum Bewegen der Schienenfahrzeuge.
 (2) Verkehrswege für Schienenfahrzeuge müssen so beschaffen und bemessen sein, daß sie sicher befahren werden können. Insbesondere müssen sie eine sichere Spurführung gewährleisten und eine ausreichende Tragfähigkeit aufweisen.
-(3) Verkehrswege für Schienenfahrzeuge müssen, soweit dies die Betriebsverhältnisse zulassen, durch ihre Gestaltung, durch Begrenzungen oder durch Bodenmarkierungen gekennzeichnet sein. Dies gilt nicht auf Fahrbahnen von Straßen mit öffentlichem Verkehr.
+(3) Verkehrswege für Schienenfahrzeuge müssen, soweit dies die Betriebsverhältnisse zulassen, durch ihre Gestaltung, durch Begrenzungen oder durch gelbe oder gelb-orange Bodenmarkierungen gekennzeichnet sein. Dies gilt nicht auf Fahrbahnen von Straßen mit öffentlichem Verkehr.
 (4) Gleise müssen betretbar sein, wenn es die Tätigkeit der Arbeitnehmer erfordert.
 
 ## § 5
@@ -62,11 +71,11 @@ language_status: "official"
 (5) Abs. 1 gilt nicht auf Fahrbahnen von Straßen mit öffentlichem Verkehr.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40128653","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
+<!-- {"label":"§ 6","id":"NOR40215603","since":"2019-06-01","amended_by":"BGBl. II Nr. 184/2019"} -->
 
 **Seitlicher Sicherheitsabstand**
 § 6. (1) Zwischen bewegten Schienenfahrzeugen und Teilen der Umgebung muß ein seitlicher Sicherheitsabstand von mindestens 0,5 m bis zu einer Höhe von 2,0 m über der jeweiligen Standfläche von Arbeitnehmern vorhanden sein.
-(2) Einschränkungen des seitlichen Sicherheitsabstandes dürfen nur vorhanden sein, wenn und soweit dies technisch erforderlich ist.
+(2) Einschränkungen des seitlichen Sicherheitsabstandes dürfen nur vorhanden sein, wenn und soweit dies technisch erforderlich ist. Darüber hinaus sind bei der Nachrüstung von Eisenbahnanlagen geringfügige Einschränkungen des seitlichen Sicherheitsabstandes in Einzelfällen durch Signale zulässig, soweit dies erforderlich ist und soweit der Schutz der Arbeitnehmer/innen gewährleistet bleibt.
 (3) Bei Straßenbahnen muß außerhalb von Arbeitsstätten der seitliche Sicherheitsabstand gemäß Abs. 1 nicht vorhanden sein, wenn ein Aufenthalt von Arbeitnehmern zwischen bewegten Schienenfahrzeugen und Teilen der Umgebung außerhalb von Arbeitsstätten nicht vorgesehen ist.
 
 ## § 7
@@ -255,19 +264,20 @@ language_status: "official"
 (3) Durch die Benutzung der persönlichen Schutzausrüstung darf die Wahrnehmbarkeit der Warnsignale nicht beeinträchtigt werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40091413","since":"2007-10-16","amended_by":"BGBl. II Nr. 281/2007"} -->
+<!-- {"label":"§ 23","id":"NOR40215604","since":"2019-06-01","amended_by":"BGBl. II Nr. 184/2019"} -->
 
 **Ausrüstung mit Arbeitsmitteln**
 § 23. (1) Den Arbeitnehmern sind die zur sicheren Durchführung der Arbeitsvorgänge erforderlichen Arbeitsmittel zur Verfügung zu stellen.
 (2) Für Arbeitnehmer in Schienenfahrzeugen müssen Einrichtungen für die Ablage von Kleidung sowie für die sichere Verwahrung der mitzuführenden Ausrüstung vorhanden sein.
-(3) Im besetzten Führerstand von Triebfahrzeugen und Steuerwagen muß beim Befahren von Tunneln von Haupt- und Nebenbahnen mit einer Länge von über 1 000 m eine tragbare Einrichtung für die Versorgung von Atemluft vorhanden sein.
+(3) Im besetzten Führerstand von Triebfahrzeugen und Steuerwagen muß beim Befahren von Tunneln von Haupt- und Nebenbahnen mit einer Länge von über 1 000 m eine tragbare Einrichtung für die Versorgung mit Atemluft vorhanden sein.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40002140","since":"2000-01-01","amended_by":"BGBl. II Nr. 444/1999"} -->
+<!-- {"label":"§ 24","id":"NOR40215605","since":"2019-06-01","amended_by":"BGBl. II Nr. 184/2019"} -->
 
 **Einsatz von Arbeitnehmern**
 § 24. (1) Arbeitgeber dürfen im Gefahrenraum von Gleisen nur Arbeitnehmer einsetzen, die erwarten lassen, daß sie die ihnen übertragenen Aufgaben zuverlässig erfüllen.
 (2) Sobald erkennbar ist, daß ein Arbeitnehmer übermüdet ist oder sich durch Alkohol, Arzneimittel oder Suchtgift in einen Zustand versetzt hat, in dem er sich oder andere Personen gefährden könnte, darf dieser Arbeitnehmer nicht oder nicht weiter im Gefahrenraum von Gleisen eingesetzt werden.
+(2a) Arbeitnehmer/innen dürfen nach Zwischenfällen mit erhöhter arbeitsbedingter psychischer Fehlbeanspruchung erst wieder im Gefahrenraum der Gleise eingesetzt werden, sobald sie die ihnen übertragenen Aufgaben zuverlässig erfüllen können.
 (3) Arbeitgeber haben Arbeitnehmer in der für eine sichere Durchführung der Arbeitsvorgänge erforderlichen Anzahl einzusetzen.
 
 ## § 25
@@ -285,6 +295,12 @@ language_status: "official"
 - 6. Festlegung der Standorte der Sicherungsposten,
 - 7. Regelung der Anwesenheit der Sicherungsaufsicht auf der Baustelle und
 - 8. Koordination mit anderen Arbeitgebern bei der Durchführung und Überwachung der Sicherungsmaßnahmen.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40215613","since":"2019-06-01","amended_by":"BGBl. II Nr. 184/2019"} -->
+
+**Grundsatzbestimmungen für Bauarbeiten**
+§ 25a. Werden Bauarbeiten in der Nähe des Gefahrenraumes von Gleisen durchgeführt, so ist soweit dies möglich ist ein Eindringen in den Gefahrenraum der Gleise zu verhindern. Soweit dies möglich ist, ist das Eindringen in den Gefahrenraum durch technische Maßnahmen zu verhindern.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40060812","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
@@ -413,18 +429,18 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 § 35. Arbeitgeber haben dafür zu sorgen, daß Arbeiten an Weichen erst dann durchgeführt werden, nachdem diese gegen Bewegungen gesichert wurden. Davon ausgenommen sind Arbeiten, die nur durch Umstellen der bewegbaren Teile ausgeführt werden können.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40091416","since":"2007-10-16","amended_by":"BGBl. II Nr. 281/2007"} -->
+<!-- {"label":"§ 36","id":"NOR40215608","since":"2019-06-01","amended_by":"BGBl. II Nr. 184/2019"} -->
 
 **Arbeiten in der Nähe des Gefahrenraumes von Gleisen**
-§ 36. Werden Bauarbeiten in der Nähe des Gefahrenraumes von Gleisen durchgeführt, bei denen Arbeitnehmer und Arbeitsmittel in den Gefahrenraum der Gleise geraten können, so sind die erforderlichen Maßnahmen gemäß §§ 25, 26, 26a, 26b und 32 durchzuführen. Soweit dies möglich ist, ist ein Eindringen in den Gefahrenraum der Gleise durch technische Maßnahmen zu verhindern.
+§ 36. Werden Bauarbeiten in der Nähe des Gefahrenraumes von Gleisen durchgeführt, bei denen Arbeitnehmer und Arbeitsmittel in den Gefahrenraum der Gleise geraten können, so sind die erforderlichen Maßnahmen gemäß §§ 25, 26, 26a, 26b und 32 durchzuführen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40049802","since":"2004-02-13","amended_by":"BGBl. II Nr. 80/2004"} -->
+<!-- {"label":"§ 37","id":"NOR40215609","since":"2019-06-01","amended_by":"BGBl. II Nr. 184/2019"} -->
 
 **5. Abschnitt**
 **Kennzeichnung**
 **Signale**
-§ 37. (1) Zur Regelung des Eisenbahnbetriebes auf Haupt- und Nebenbahnen gemäß § 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sowie Anschlussbahnen gemäß § 7 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sind die Signale gemäß Anlage 1 der Eisenbahnverordnung 2003, BGBl. II Nr. 209/2003, zu verwenden.
+§ 37. (1) Zur Regelung des Eisenbahnbetriebes auf Haupt- und Nebenbahnen gemäß § 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sowie Anschlussbahnen gemäß § 7 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sind abweichend von der Kennzeichnungsverordnung die Signale gemäß Anlage 5 der Eisenbahnbau- und -betriebsverordnung 2008, BGBl. II Nr. 398/2008, zu verwenden.
 (2) Zur Regelung des Straßenbahnbetriebes auf Straßenbahnen gemäß § 5 Abs. 1 und Abs. 2 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sind die Signale Sh 3b, Sh 3c, Vb 1, Vb 2 und Vb 3 gemäß Anlage 2 der Straßenbahnverordnung 1999, BGBl. II Nr. 76/2000, zu verwenden.
 
 ## § 37a
@@ -493,10 +509,11 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (4) Die Verpflichtung zur Prüfung von Arbeitsmitteln nach anderen Rechtsvorschriften, insbesondere gemäß der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, wird durch Abs. 1 bis Abs. 3 nicht berührt.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40128664","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
+<!-- {"label":"§ 41a","id":"NOR40215610","since":"2019-06-01","amended_by":"BGBl. II Nr. 184/2019"} -->
 
-**Wartung von Arbeitsmitteln**
-§ 41a. Für die unter § 39 Abs. 1 Z 1 bis Z 6 und Z 8 angeführten Arbeitsmittel sind Wartungsbücher zu führen. In die Wartungsbücher sind die durchgeführten Wartungen unter Angabe der gewarteten Teile der Arbeitsmittel einzutragen.
+**Wartungsbücher, Prüfbefunde**
+§ 41a. (1) Für die unter § 39 Abs. 1 Z 1 bis Z 6 und Z 8 angeführten Arbeitsmittel sind Wartungsbücher zu führen. In die Wartungsbücher sind die durchgeführten Wartungen unter Angabe der gewarteten Teile der Arbeitsmittel einzutragen.
+(2) Für kraftbetriebene Türen in Schienenfahrzeugen gilt § 11 Abs. 3 zweiter Satz der Arbeitsmittelverordnung nicht, wenn an der kraftbetriebenen Türe eine Prüfplakette gemäß § 11 Abs. 3a der Arbeitsmittelverordnung angebracht ist.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40060819","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
@@ -529,7 +546,7 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (2) Für Hemmschuhe müssen geeignete und leicht erreichbare Ablagestellen vorhanden sein.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40128660","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
+<!-- {"label":"§ 46","id":"NOR40215611","since":"2019-06-01","amended_by":"BGBl. II Nr. 184/2019"} -->
 
 **Schienenfahrzeuge**
 § 46. (1) Schienenfahrzeuge müssen so beschaffen sein, dass sie ihrem Bestimmungszweck entsprechend sicher betrieben werden können.
@@ -545,6 +562,7 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (11) Triebfahrzeuge und Steuerwagen müssen über abblendbare Scheinwerfer verfügen.
 (12) Triebfahrzeuge müssen über Einrichtungen verfügen, mit denen sie angehalten werden können.
 (13) Triebfahrzeuge müssen eine Sicherung gegen Inbetriebnahme durch Unbefugte besitzen.
+(14) Wenn sich Stufen im Inneren eines Schienenfahrzeuges befinden, so sind mindestens die erste und die letzte Stufe durch ein gelbes oder gelb-oranges Band zu kennzeichnen, das sich über die gesamte Breite der Stufen erstrecken muss. Die Kennzeichnung ist an der Vorderseite und der Oberseite der Stufenkante anzubringen.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40060824","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
