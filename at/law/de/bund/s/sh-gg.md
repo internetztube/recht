@@ -1,0 +1,149 @@
+---
+title: "Sozialhilfe-Grundsatzgesetz"
+short: "SH-GG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 41/2019"
+source_id: "20010649"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Sozialhilfe-Grundsatzgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40214600","since":"2019-06-01"} -->
+
+**Ziele**
+§ 1. Leistungen der Sozialhilfe aus öffentlichen Mitteln sollen
+- 1. zur Unterstützung des allgemeinen Lebensunterhalts und zur Befriedigung des Wohnbedarfs der Bezugsberechtigten beitragen,
+- 2. integrationspolitische und fremdenpolizeiliche Ziele berücksichtigen und
+- 3. insbesondere die (Wieder-)Eingliederung von Bezugsberechtigten in das Erwerbsleben und die optimale Funktionsfähigkeit des Arbeitsmarktes weitest möglich fördern.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40214601","since":"2019-06-01"} -->
+
+**Bedarfsbereiche**
+§ 2. (1) Sozialhilfe im Sinne dieses Bundesgesetzes umfasst Geld- oder Sachleistungen, die zur Unterstützung des allgemeinen Lebensunterhalts und zur Befriedigung des Wohnbedarfs gewährt werden.
+(2) Der allgemeine Lebensunterhalt umfasst den regelmäßig wiederkehrenden Aufwand für Nahrung, Bekleidung, Körperpflege sowie sonstige persönliche Bedürfnisse wie die angemessene soziale und kulturelle Teilhabe.
+(3) Der Wohnbedarf umfasst den für die Gewährleistung einer angemessenen Wohnsituation erforderlichen regelmäßig wiederkehrenden Aufwand für Miete, Hausrat, Heizung und Strom, sonstige allgemeine Betriebskosten und Abgaben.
+(4) Dieses Bundesgesetz berührt nicht sonstige Leistungen der Sozialhilfe, die zum Schutz bei Alter, Schwangerschaft, Krankheit und Entbindung oder zur Deckung eines Sonderbedarfs bei Pflege oder Behinderung erbracht werden. Gleiches gilt für besondere landesgesetzliche Vorschriften, aufgrund derer Leistungen infolge eines Pflegebedarfs oder einer Behinderung gewährt werden.
+(5) Landesgesetzliche Vorschriften, die ausschließlich der Minderung eines Wohnaufwandes gewidmet sind und an eine soziale Bedürftigkeit anknüpfen, unterliegen nicht den Bestimmungen dieses Bundesgesetzes. Die Landesgesetzgebung hat sicherzustellen, dass ein gleichzeitiger Bezug dieser Leistungen (mit Ausnahme von Heizkostenzuschüssen) und monatlicher Leistungen gemäß § 5 ausgeschlossen ist.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40214602","since":"2019-06-01"} -->
+
+**Allgemeine Grundsätze**
+§ 3. (1) Die Landesgesetzgebung hat sicherzustellen, dass Leistungen der Sozialhilfe nur nach Maßgabe dieses Bundesgesetzes und aufgrund der entsprechenden Ausführungsgesetze gewährt werden.
+(2) Leistungen der Sozialhilfe sind nur Personen zu gewähren, die von einer sozialen Notlage betroffen und bereit sind, sich in angemessener und zumutbarer Weise um die Abwendung, Milderung oder Überwindung dieser Notlage zu bemühen.
+(3) Leistungen der Sozialhilfe sind subsidiär und nur insoweit zu gewähren, als der Bedarf nicht durch eigene Mittel des Bezugsberechtigten oder durch diesem zustehende und einbringliche Leistungen Dritter abgedeckt werden kann.
+(4) Leistungen der Sozialhilfe sind von der dauerhaften Bereitschaft zum Einsatz der eigenen Arbeitskraft und von aktiven, arbeitsmarktbezogenen Leistungen der Bezugsberechtigten abhängig zu machen, soweit dieses Bundesgesetz keine Ausnahmen vorsieht.
+(5) Leistungen der Sozialhilfe sind vorrangig als Sachleistungen vorzusehen, soweit dadurch eine höhere Effizienz der Erfüllung der Leistungsziele zu erwarten ist. Leistungen für den Wohnbedarf sind, sofern dies nicht unwirtschaftlich oder unzweckmäßig ist, in Form von Sachleistungen zu gewähren. Als Sachleistung gilt auch die unmittelbare Entgeltzahlung an eine Person, die eine Sachleistung zugunsten eines Bezugsberechtigten erbringt.
+(6) Bedarfszeitraum ist der tatsächliche und rechtmäßige Aufenthalt im Inland, frühestens jedoch ab dem Zeitpunkt der erstmaligen Antragstellung. Die Landesgesetzgebung hat Leistungen der Sozialhilfe mit längstens zwölf Monaten zu befristen. Ausnahmen können für dauerhaft erwerbsunfähige Bezugsberechtigte vorgesehen werden. Eine neuerliche Zuerkennung befristeter Leistungen der Sozialhilfe ist zulässig, wenn die Anspruchsvoraussetzungen weiterhin vorliegen.
+(7) Zuständig für die Gewährung von Sozialhilfe ist jenes Land, in dem die Person, die Leistungen der Sozialhilfe geltend macht, ihren Hauptwohnsitz (Art. 6 Abs. 3 B-VG) und ihren tatsächlichen dauernden Aufenthalt hat.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40214603","since":"2019-06-01"} -->
+
+**Ausschluss von der Bezugsberechtigung**
+§ 4. (1) Leistungen der Sozialhilfe sind unbeschadet zwingender völkerrechtlicher oder unionsrechtlicher Verpflichtungen ausschließlich österreichischen Staatsbürgern und Asylberechtigten, im Übrigen nur dauerhaft niedergelassenen Fremden zu gewähren, die sich seit mindestens fünf Jahren dauerhaft tatsächlich und rechtmäßig im Bundesgebiet aufhalten. Vor Ablauf dieser Frist sind aufenthaltsberechtigte EU-/EWR-Bürger, Schweizer Bürger und Drittstaatsangehörige österreichischen Staatsbürgern nur insoweit gleichzustellen, als eine Gewährung von Leistungen der Sozialhilfe aufgrund völkerrechtlicher oder unionsrechtlicher Vorschriften zwingend geboten ist und dies im Einzelfall nach Anhörung der zuständigen Fremdenbehörde (§ 3 NAG) festgestellt wurde. Subsidiär Schutzberechtigten sind ausschließlich Kernleistungen der Sozialhilfe zu gewähren, die das Niveau der Grundversorgung (BGBl. I Nr. 80/2004) nicht übersteigen.
+(2) Von Leistungen der Sozialhilfe auszuschließen sind
+- 1. Personen ohne tatsächlichen Aufenthalt im Bundesgebiet;
+- 2. Asylwerber;
+- 3. ausreisepflichtige Fremde;
+- 4. Personen, die wegen einer oder mehrerer mit Vorsatz begangener gerichtlich strafbarer Handlungen zu einer unbedingten Freiheitsstrafe von zumindest sechs Monaten verurteilt wurden, für den Zeitraum der Verbüßung ihrer Strafhaft in einer Anstalt (§ 8 StVG).
+(3) Die Landesgesetzgebung kann ergänzende Regelungen über einen temporären oder dauerhaften Ausschluss von der Bezugsberechtigung treffen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40214604","since":"2019-06-01"} -->
+
+**Monatliche Leistungen der Sozialhilfe**
+§ 5. (1) Die Landesgesetzgebung hat Leistungen der Sozialhilfe in Form von Sachleistungen oder monatlicher, zwölf Mal im Jahr gebührender pauschaler Geldleistungen zur Unterstützung des Lebensunterhalts sowie zur Befriedigung eines ausreichenden und zweckmäßigen, das Maß des Notwendigen aber nicht überschreitenden Wohnbedarfs vorzusehen.
+(2) Die Landesgesetzgebung hat Leistungen gemäß Abs. 1 im Rahmen von Haushaltsgemeinschaften degressiv abgestuft festzulegen. Eine Haushaltsgemeinschaft bilden mehrere in einer Wohneinheit oder Wohngemeinschaft lebende Personen, soweit eine gänzliche oder teilweise gemeinsame Wirtschaftsführung nicht aufgrund besonderer Umstände ausgeschlossen werden kann. Die Summe der Geld- und Sachleistungen gemäß Abs. 1 darf die in Abs. 2 Z 1 bis 4 festgelegten Höchstsätze pro Person und Monat auf Basis des Netto-Ausgleichszulagenrichtsatzes für Alleinstehende nicht übersteigen:
+- 1. für eine alleinstehende oder alleinerziehende Person 100%
+- 2. für in Haushaltsgemeinschaft lebende volljährige Personen
+  - a) pro leistungsberechtigter Person 70%
+  - b) ab der dritten leistungsberechtigten volljährigen Person 45%
+- 3. für in Haushaltsgemeinschaft lebende unterhaltsberechtigte minderjährige Personen, für die ein Anspruch auf Familienbeihilfe besteht
+  - a) für die erste minderjährige Person 25%
+  - b) für die zweite minderjährige Person 15%
+  - c) ab der dritten minderjährigen Person 5%
+- 4. Zuschläge, die alleinerziehenden Personen zur weiteren Unterstützung des Lebensunterhalts gewährt werden können:
+  - a) für die erste minderjährige Person 12%
+  - b) für die zweite minderjährige Person 9%
+  - c) für die dritte minderjährige Person 6%
+  - d) für jede weitere minderjährige Person 3%
+- 5. Zuschläge, die volljährigen und minderjährigen Personen mit Behinderung (§ 40 Abs. 1 und 2 BBG) zur weiteren Unterstützung des Lebensunterhalts zu gewähren sind, sofern nicht besondere landesgesetzliche Bestimmungen, die an eine Behinderung anknüpfen, höhere Leistungen vorsehen:
+  - pro Person 18%
+(3) Die Landesgesetzgebung hat sicherzustellen, dass die Summe aller Geldleistungen der Sozialhilfe, die unterhaltsberechtigten minderjährigen Personen einer bestimmten Haushaltsgemeinschaft aufgrund einer Berechnung gemäß § 5 zur Verfügung stehen soll, rechnerisch gleichmäßig – mit Ausnahme von Leistungen gemäß § 5 Abs. 2 Z 5 – auf alle unterhaltsberechtigten minderjährigen Personen aufgeteilt wird.
+(4) Die Landesgesetzgebung hat sicherzustellen, dass die Summe aller Geldleistungen der Sozialhilfe, die volljährigen Bezugsberechtigten innerhalb einer Haushaltsgemeinschaft aufgrund einer Berechnung gemäß § 5 zur Verfügung stehen soll, pro Haushaltsgemeinschaft mit 175% des Netto-Ausgleichszulagenrichtsatzes für Alleinstehende begrenzt wird. Bei Überschreitung der Grenze sind die Geldleistungen pro volljährigem Bezugsberechtigten in dem zur Vermeidung der Grenzüberschreitung erforderlichen Ausmaß anteilig zu kürzen. Geldleistungen zur Unterstützung des allgemeinen Lebensunterhalts im Ausmaß von bis zu 20% des Netto-Ausgleichszulagenrichtsatzes für Alleinstehende pro Person sowie Geldleistungen an Bezugsberechtigte gemäß Abs. 6 Z 1 bis 8 können von der anteiligen Kürzung ausgenommen werden.
+(5) Sachleistungen sind im Ausmaß ihrer angemessenen Bewertung auf Geldleistungen anzurechnen. Die Landesgesetzgebung kann vorsehen, dass auf Antrag des Bezugsberechtigten oder von Amts wegen Leistungen zur Befriedigung des gesamten Wohnbedarfs anstelle von Geldleistungen in Form von Sachleistungen erbracht werden. Diesfalls können bis zu 70% der Bemessungsgrundlage gemäß Abs. 2 und Abs. 6 ausschließlich in Form von Sachleistungen zur Befriedigung des Wohnbedarfs erbracht und pauschal mit 40% bewertet werden, sodass 60% der Bemessungsgrundlage in Form von Geld- oder Sachleistungen zur Unterstützung des allgemeinen Lebensunterhalts zur Verfügung verbleiben (Wohnkostenpauschale).
+(6) Die Landesgesetzgebung hat sicherzustellen, dass ein monatlicher Mindestanteil in Höhe von 35% der Leistung gemäß Abs. 2 Z 1 und 2 von der Voraussetzung der Vermittelbarkeit am österreichischen Arbeitsmarkt im Sinne der Abs. 7 bis 9 abhängig gemacht wird (Arbeitsqualifizierungsbonus). Von der Vermittelbarkeit am österreichischen Arbeitsmarkt und von der dauerhaften Bereitschaft zum Einsatz ihrer Arbeitskraft (§ 3 Abs. 4) ist für Personen abzusehen, die
+- 1. das Regelpensionsalter nach dem ASVG erreicht haben;
+- 2. Betreuungspflichten gegenüber Kindern haben, welche das dritte Lebensjahr noch nicht vollendet haben, und keiner Beschäftigung nachgehen können, weil keine geeigneten Betreuungsmöglichkeiten bestehen;
+- 3. pflegebedürftige Angehörige (§ 123 ASVG), welche ein Pflegegeld mindestens der Stufe 3, bei nachweislich demenziell erkrankten oder minderjährigen pflegebedürftigen Personen mindestens ein Pflegegeld der Stufe 1 (§ 5 BPGG) beziehen, überwiegend betreuen;
+- 4. Sterbebegleitung oder Begleitung von schwersterkrankten Kindern (§§ 14a, 14b AVRAG) leisten;
+- 5. in einer zielstrebig verfolgten Erwerbs- oder Schulausbildung stehen, die bereits vor Vollendung des 18. Lebensjahres begonnen wurde oder den erstmaligen Abschluss einer Lehre zum Ziel hat;
+- 6. Grundwehrdienst oder Zivildienst leisten;
+- 7. von Invalidität (§ 255 Abs. 3 ASVG) betroffen oder
+- 8. aus vergleichbar gewichtigen, besonders berücksichtigungswürdigen Gründen am Einsatz ihrer Arbeitskraft gehindert sind.
+(7) Eine Vermittelbarkeit am österreichischen Arbeitsmarkt im Sinne dieses Bundesgesetzes ist anzunehmen, wenn
+- 1. zumindest das Sprachniveau B1 (Deutsch) oder C1 (Englisch) gemäß dem Gemeinsamen Europäischen Referenzrahmen für Sprachen und
+- 2. die Erfüllung der integrationsrechtlichen Verpflichtungen (§ 16c Abs. 1 IntG) oder hilfsweise, sofern dies aufgrund einer österreichischen Staatsbürgerschaft oder Unionsbürgerschaft des Bezugsberechtigten nicht in Betracht kommt, der Abschluss einer geeigneten beruflichen Qualifizierungsmaßnahme
+nachgewiesen werden. Der Nachweis der ausreichenden Sprachkenntnisse ist durch einen österreichischen oder gleichwertigen Pflichtschulabschluss mit Deutsch als primärer Unterrichtssprache, ein aktuelles Zertifikat des Österreichischen Integrationsfonds (ÖIF) oder eine aktuelle Spracheinstufungsbestätigung des ÖIF oder, sofern ausreichende Sprachkenntnisse angesichts der Erstsprache des Bezugsberechtigten offenkundig sind, durch persönliche Vorsprache vor der Behörde zu erbringen.
+(8) Vom Erfordernis der Vermittelbarkeit am österreichischen Arbeitsmarkt sind solche Bezugsberechtigte auszunehmen,
+- 1. deren Behinderung einen erfolgreichen Spracherwerb gemäß Abs. 7 Z 1 ausschließt;
+- 2. die über einen Pflichtschulabschluss mit Deutsch als primärer Unterrichtssprache verfügen oder
+- 3. die ein monatliches Nettoeinkommen aus selbständiger oder unselbständiger Tätigkeit in Höhe von mindestens 100% des Netto-Ausgleichszulagenrichtsatzes für Alleinstehende erzielen.
+(9) Die Landesgesetzgebung hat sicherzustellen, dass Personen, deren Vermittelbarkeit am österreichischen Arbeitsmarkt aus nicht in Abs. 6 genannten, in der Person des Bezugsberechtigten gelegenen Gründen, insbesondere aufgrund tatsächlich mangelhafter Sprachkenntnisse oder aufgrund einer mangelhaften Schul- oder Ausbildung eingeschränkt ist, Leistungen der Sozialhilfe gemäß Abs. 2 nur abzüglich des Arbeitsqualifizierungsbonus gemäß Abs. 6 gewährt werden. Die Landesgesetzgebung hat als Ersatz für den Differenzbetrag sprachqualifizierende Sachleistungen bei vom ÖIF-zertifizierten Kursträgern oder sonst, sofern bereits ausreichende Sprachkenntnisse bestehen (Abs. 7 Z 1), geeignete berufsqualifizierende Sachleistungen vorzusehen, die jeweils eine Überwindung der eingeschränkten Vermittelbarkeit bezwecken. Der Wert der Ersatzleistung darf die Höhe des Differenzbetrages bzw. des Arbeitsqualifizierungsbonus gemäß Abs. 6 nicht unterschreiten.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40214605","since":"2019-06-01"} -->
+
+**Zusatzleistungen zur Vermeidung besonderer Härtefälle**
+§ 6. Sofern es im Einzelfall zur Vermeidung besonderer Härtefalle notwendig ist, können durch die Landesgesetzgebung zusätzliche Leistungen zur Unterstützung des allgemeinen Lebensunterhalts oder zur Abdeckung außerordentlicher Kosten des Wohnbedarfs in Form zusätzlicher Sachleistungen gewährt werden, soweit der tatsächliche Bedarf durch pauschalierte Leistungen nach § 5 nicht abgedeckt ist und dies im Einzelnen nachgewiesen wird. (Anm. 1)
+(_________________________
+Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 15. März 2023, G 270-275/202215, dem Bundeskanzler zugestellt am 28. März 2023, zu Recht erkannt:
+- „I. …
+- „II. Die Wortfolge „in Form zusätzlicher Sachleistungen“ des Bundesgesetzes betreffend Grundsätze für die Sozialhilfe – Sozialhilfe-Grundsatzgesetz, BGBl. I Nr. 41/2019, war verfassungswidrig.“
+vgl. BGBl. I Nr. 45/2023)
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40214606","since":"2019-06-01"} -->
+
+**Berücksichtigung von Leistungen Dritter und eigenen Mitteln**
+§ 7. (1) Die Landesgesetzgebung hat sicherzustellen, dass bei der Bemessung von Leistungen der Sozialhilfe alle zur Deckung der eigenen Bedarfe zur Verfügung stehenden Leistungen Dritter, sonstige Einkünfte und verwertbares Vermögen – auch im Ausland – angerechnet werden. Zu den Leistungen Dritter zählen auch sämtliche öffentlichen Mittel zur Unterstützung des allgemeinen Lebensunterhalts und des Wohnbedarfs sowie jener Teil des Einkommens des im gemeinsamen Haushalt lebenden unterhaltspflichtigen Angehörigen bzw. des Lebensgefährten, der eine für diese Person gemäß § 5 vorgesehene Bemessungsgrundlage übersteigt. Leistungen, die einer Person aufgrund der Bemessungsgrundlage gemäß § 5 zur Verfügung stehen sollen, sind in einem der Anrechnung entsprechenden Ausmaß zu reduzieren.
+(2) Leistungen der Sozialhilfe sind davon abhängig zu machen, dass die diese Leistungen geltend machende Person bedarfsdeckende Ansprüche gegen Dritte verfolgt, soweit dies nicht offenbar aussichtslos oder unzumutbar ist. Die Zulässigkeit einer unmittelbar erforderlichen Unterstützung bleibt unberührt. Die Ansprüche können auch zu deren Rechtsverfolgung an den zuständigen Träger übertragen werden.
+(3) Leistungen, die aufgrund des AlVG erbracht werden, sind auf Leistungen der Sozialhilfe anzurechnen. Ansprüche, die dem Bezugsberechtigten aufgrund des AlVG grundsätzlich zustehen, aber aufgrund eines zurechenbaren Fehlverhaltens des Bezugsberechtigten verloren gehen, dürfen nur bis zum Höchstausmaß von 50 % des Differenzbetrages durch Leistungen der Sozialhilfe ausgeglichen werden.
+(4) Die Familienbeihilfe (§ 8 FLAG), der Kinderabsetzbetrag (§ 33 Abs. 3 EStG) und die Absetzbeträge gemäß § 33 Abs. 4 EStG sind nicht anzurechnen. Keiner Anrechnung unterliegen auch freiwillige Geldleistungen der freien Wohlfahrtspflege oder Leistungen von Dritten, die ohne rechtliche Verpflichtung erbracht werden, es sei denn, diese Leistungen werden bereits für einen ununterbrochenen Zeitraum von vier Monaten gewährt oder erreichen ein Ausmaß, sodass keine Leistungen der Sozialhilfe mehr erforderlich wären. Darüber hinaus können Heizkostenzuschüsse, die aus öffentlichen Mitteln gewährt werden, von der Anrechnung ausgenommen werden.
+(5) Eine Anrechnung von öffentlichen Mitteln hat insoweit zu unterbleiben, als diese der Deckung eines Sonderbedarfs dienen, der nicht durch Leistungen der Sozialhilfe im Sinne dieses Bundesgesetzes berücksichtigt wird. Dies gilt insbesondere für Leistungen, die aufgrund von Behinderung oder eines Pflegebedarfs des Bezugsberechtigten gewährt werden. Die Landesgesetzgebung hat diese Leistungen im Einzelnen zu bezeichnen.
+(6) Personen, die während des Bezuges von Leistungen der Sozialhilfe eine Erwerbstätigkeit aufnehmen, ist ein anrechnungsfreier Freibetrag von bis zu 35 % des hieraus erzielten monatlichen Nettoeinkommens und für eine Dauer von höchstens zwölf Monaten einzuräumen.
+(7) Bezugsberechtigte sind zur Abgabe eines Einkommens- und Vermögensverzeichnisses, zur Vorlage geeigneter Urkunden zum Nachweis ihrer wirtschaftlichen Situation sowie zur unverzüglichen Bekanntgabe nachträglicher Änderungen, längstens binnen eines Monats zu verpflichten.
+(8) Die Landesgesetzgebung hat sicherzustellen, dass das Vermögen des Bezugsberechtigten keiner Anrechnung oder Verwertung unterliegt,
+- 1. wenn dadurch eine Notlage erst ausgelöst, verlängert oder deren Überwindung gefährdet werden könnte;
+- 2. wenn dieses der Deckung des unmittelbaren Wohnbedarfes der Person, die Leistungen der Sozialhilfe geltend macht oder ihrer unterhaltsberechtigten Angehörigen dient (Wohnvermögen); insoweit kann die Landesgesetzgebung hinsichtlich solcher Leistungen, die nach drei unmittelbar aufeinander folgenden Jahren eines Leistungsbezugs weiterhin zu gewähren sind, die grundbücherliche Sicherstellung einer entsprechenden Ersatzforderung gegenüber dem Bezugsberechtigten vorsehen;
+- 3. soweit das verwertbare Vermögen einen Wert von 600 % des Netto-Ausgleichszulagenrichtsatzes für Alleinstehende nicht übersteigt (Schonvermögen).
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40214607","since":"2019-06-01"} -->
+
+**Datenverarbeitung und Statistik**
+§ 8. (1) Die Landesgesetzgebung hat Ermächtigungen zur Erhebung und zur Verarbeitung sämtlicher Daten vorzusehen, die zu Zwecken der Aufrechterhaltung des österreichischen Sozialhilfewesens und zwar zur Feststellung der Voraussetzungen und der Höhe einer Leistung der Sozialhilfe, für Kostenerstattungs- und Rückersatzverfahren, zu Zwecken der Kontrolle eines rechtmäßigen Leistungsbezugs sowie zur Vollziehung des Bundesgesetzes betreffend die bundesweite Gesamtstatistik über Leistungen der Sozialhilfe (Sozialhilfe-Statistikgesetz) benötigt werden.
+(2) Die Landesgesetzgebung hat zu Zwecken der Einrichtung und Aufrechterhaltung eines wirksamen Kontrollsystems (§ 9 Abs. 1) einen wechselseitigen Austausch sowie einen zeitnahen periodischen Abruf bezugsrelevanter Daten gemäß Abs. 1 zwischen den Sozialbehörden, den Meldebehörden, dem Bundesministerium für Inneres, dem Arbeitsmarktservice sowie dem Österreichischen Integrationsfonds (ÖIF) sicherzustellen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40214608","since":"2019-06-01"} -->
+
+**Wirksames Kontrollsystem und Sanktionen**
+§ 9. (1) Die Landesgesetzgebung hat wirksame Kontrollsysteme einzurichten, um die gesamten tatsächlichen Einkommens- und Vermögensverhältnisse von Bezugsberechtigten periodisch zu überprüfen und die Rechtmäßigkeit des Bezugs von Leistungen der Sozialhilfe sowie deren widmungskonforme Verwendung nach Maßgabe dieses Bundesgesetzes und der Ausführungsgesetze sicherzustellen.
+(2) Die Landesgesetzgebung hat für Pflichtverletzungen im Zusammenhang mit der Bereitschaft zum Einsatz der Arbeitskraft oder der Überwindung einer eingeschränkten Vermittelbarkeit am österreichischen Arbeitsmarkt, für den unrechtmäßigen Bezug, insbesondere aufgrund des Verschweigens von Einkünften bzw. sonstiger anrechnungspflichtiger Leistungen oder aufgrund einer fehlerhaften oder unvollständigen Angabe der eigenen Einkommens- und Vermögensverhältnisse, sowie für eine zweckwidrige Verwendung von Leistungen der Sozialhilfe wirksame und abschreckende Sanktionen vorzusehen, insbesondere Reduktionen bis zur gänzlichen Einstellung sowie Rückforderungen von Leistungen.
+(3) Für eine schuldhafte Verletzung der Pflichten gemäß § 16c Abs. 1 IntG sind Leistungskürzungen im Ausmaß von zumindest 25 % über einen Zeitraum von mindestens drei Monaten vorzusehen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40214609","since":"2019-06-01"} -->
+
+**Schluss- und Übergangsbestimmungen**
+§ 10. (1) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 des Bundes-Verfassungsgesetzes ist die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundeskanzler betraut.
+(2) Dieses Bundesgesetz tritt mit 1. Juni 2019 in Kraft. Ausführungsgesetze sind innerhalb von sieben Monaten nach Inkrafttreten dieses Bundesgesetzes zu erlassen und in Kraft zu setzen.
+(3) Ausführungsgesetze haben angemessene Übergangsbestimmungen vorzusehen, um eine allgemeine Überführung sämtlicher Ansprüche von Personen, die Leistungen aus einer bedarfsorientierten Mindestsicherung oder sonstiger Leistungen der Sozialhilfe aufgrund früherer landesgesetzlicher Bestimmungen bezogen haben, in den neuen Rechtsrahmen innerhalb eines Übergangszeitraums, der spätestens mit 1. Juni 2021 endet, zu gewährleisten. Durch gesetzliche Übergangsbestimmungen ist sicherzustellen, dass bestehende behördliche Rechtsakte oder privatrechtliche Vereinbarungen über die Zuerkennung von Leistungen einer bedarfsorientierten Mindestsicherung oder sonstiger Leistungen der Sozialhilfe im Sinne dieses Bundesgesetzes, die aufgrund der früheren Rechtslage erlassen wurden, außer Kraft treten und die Anspruchsvoraussetzungen gegenüber bisherigen Leistungsempfängern nach Maßgabe der neuen Rechtslage geprüft werden, um sämtliche Leistungen bis zum Ablauf des Übergangszeitraums an den Rahmen dieses Bundesgesetzes und der Ausführungsgesetze anzupassen.
