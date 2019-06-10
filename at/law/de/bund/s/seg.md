@@ -387,6 +387,12 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 § 40. (1) Die Mitglieder des Verwaltungsrats sind gemeinschaftlich zur Geschäftsführung befugt, soweit diese nicht den geschäftsführenden Direktoren übertragen ist.
 (2) Die Satzung der Gesellschaft hat die Arten von Geschäften festzulegen, für die ein Beschluss des Verwaltungsrats erforderlich ist. Jedenfalls sind die in § 95 Abs. 5 Z 1 bis 15 AktG genannten Geschäfte in die Satzung aufzunehmen. § 95 Abs. 5 vorletzter und letzter Satz AktG gilt sinngemäß.
 
+## § 40a
+<!-- {"label":"§ 40a","id":"NOR40216772","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
+
+**Geschäfte mit nahestehenden Unternehmen und Personen**
+§ 40a. In einer börsenotierten Gesellschaft ist § 95a AktG mit der Maßgabe anzuwenden, dass Abs. 4 für den Verwaltungsrat und seine Mitglieder gilt. Die öffentliche Bekanntmachung gemäß Abs. 5 ist von den geschäftsführenden Direktoren vorzunehmen.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40108905","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
 
@@ -503,10 +509,10 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 (3) Der Verwaltungsrat muss mindestens sechsmal im Geschäftsjahr eine Sitzung abhalten. Die Sitzungen haben zweimonatlich stattzufinden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40053094","since":"2004-10-08"} -->
+<!-- {"label":"§ 54","id":"NOR40216770","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
 
 **Vergütung, Wettbewerbsverbot und Kreditgewährung**
-§ 54. Für die Vergütung der Mitglieder des Verwaltungsrats gilt § 98 AktG sinngemäß. Für Mitglieder des Verwaltungsrats, die geschäftsführende Direktoren sind, ist auch auf die Grundsätze des § 78 AktG Bedacht zu nehmen. Ebenso sinngemäß gelten §§ 79 und 80 AktG, soweit die Satzung nichts anderes vorsieht.
+§ 54. Für die Vergütung der Mitglieder des Verwaltungsrats gilt § 98 AktG, in einer börsenotierten Gesellschaft auch § 98a AktG, sinngemäß. Für Mitglieder des Verwaltungsrats, die geschäftsführende Direktoren sind, ist auch auf die Grundsätze des § 78 AktG Bedacht zu nehmen. Ebenso sinngemäß gelten §§ 79 und 80 AktG, soweit die Satzung nichts anderes vorsieht.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40053095","since":"2004-10-08"} -->
@@ -632,6 +638,14 @@ Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der
 - 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
 - 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
 - 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40216769","since":"2019-06-10"} -->
+
+**Artikel 5**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 63/2019 zu den §§ 40a und 54, BGBl. I Nr. 67/2004)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2017/828 zur Änderung der Richtlinie 2007/36/EG im Hinblick auf die Förderung der langfristigen Mitwirkung der Aktionäre, ABl. Nr. L 132 vom 20.5.2017 S. 1, umgesetzt.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40130200","since":"2011-07-28"} -->
