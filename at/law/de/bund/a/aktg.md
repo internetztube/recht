@@ -668,18 +668,64 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 § 76. (1) Soweit die zur Vertretung der Gesellschaft erforderlichen Vorstandsmitglieder fehlen, hat sie in dringenden Fällen das Gericht auf Antrag eines Beteiligten für die Zeit bis zur Behebung des Mangels zu bestellen.
 (2) Der Beschluss über die Bestellung des Vorstandsmitglieds ist mit dessen Zustimmung sowie, sofern im Beschluss nichts anderes angeordnet ist, mit Zustellung an das Vorstandsmitglied wirksam.
 
-## § 77
-<!-- {"label":"§ 77","id":"NOR40109211","since":"2009-08-01"} -->
-
-**Gewinnbeteiligung der Vorstandsmitglieder**
-§ 77. Den Vorstandsmitgliedern kann für ihre Tätigkeit eine Beteiligung am Gewinn gewährt werden, die in einem Anteil am Jahresüberschuß zu bestehen hat.
-
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40137565","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Grundsätze für die Bezüge der Vorstandsmitglieder**
 § 78. (1) Der Aufsichtsrat hat dafür zu sorgen, dass die Gesamtbezüge der Vorstandsmitglieder (Gehälter, Gewinnbeteiligungen, Aufwandsentschädigungen, Versicherungsentgelte, Provisionen, anreizorientierte Vergütungszusagen und Nebenleistungen jeder Art) in einem angemessenen Verhältnis zu den Aufgaben und Leistungen des einzelnen Vorstandsmitglieds, zur Lage der Gesellschaft und zu der üblichen Vergütung stehen und langfristige Verhaltensanreize zur nachhaltigen Unternehmensentwicklung setzen. Dies gilt sinngemäß für Ruhegehälter, Hinterbliebenenbezüge und Leistungen verwandter Art.
 (2) Wird über das Vermögen der Gesellschaft das Insolvenzverfahren eröffnet und der Anstellungsvertrag eines Vorstandsmitglieds gemäß § 25 IO aufgelöst, so kann dieses Ersatz für den ihm durch die Aufhebung des Dienstverhältnisses entstehenden Schaden nur für zwei Jahre seit dem Ablauf des Dienstverhältnisses verlangen.
+
+## § 78a
+<!-- {"label":"§ 78a","id":"NOR40216762","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
+
+**Grundsätze für die Bezüge der Vorstandsmitglieder in börsenotierten Gesellschaften**
+§ 78a. (1) In einer börsenotierten Gesellschaft hat der Aufsichtsrat Grundsätze für die Vergütung der Mitglieder des Vorstands aufzustellen (Vergütungspolitik).
+(2) Die Vergütungspolitik hat die Geschäftsstrategie und die langfristige Entwicklung der Gesellschaft zu fördern und zu erläutern, wie sie das tut. Sie muss klar und verständlich sein und die verschiedenen festen und variablen Vergütungsbestandteile, die Mitgliedern des Vorstands gewährt werden können, einschließlich sämtlicher Boni und anderer Vorteile in jeglicher Form, unter Angabe ihres jeweiligen relativen Anteils, beschreiben.
+(3) In der Vergütungspolitik ist zu erläutern, wie die Vergütungs- und Beschäftigungsbedingungen der Arbeitnehmer der Gesellschaft bei der Festlegung der Vergütungspolitik berücksichtigt worden sind.
+(4) Gewährt die Gesellschaft variable Vergütungsbestandteile, so sind in der Vergütungspolitik die dafür maßgeblichen Kriterien klar und umfassend festzulegen. Dabei sind die finanziellen und die nichtfinanziellen Leistungskriterien anzugeben, einschließlich etwaiger Kriterien im Zusammenhang mit der sozialen Verantwortung der Gesellschaft. Die Vergütungspolitik hat weiters zu erläutern, inwiefern diese Kriterien die Ziele gemäß Abs. 2 fördern und mit welchen Methoden die Erfüllung der Kriterien festgestellt werden soll. Sie hat Informationen zu etwaigen Wartefristen sowie zur Möglichkeit der Gesellschaft zu enthalten, variable Vergütungsbestandteile zurückzufordern.
+(5) Gewährt die Gesellschaft eine aktienbezogene Vergütung, so hat die Vergütungspolitik Warte- und Behaltefristen zu präzisieren und zu erläutern, inwiefern die aktienbezogene Vergütung die Ziele gemäß Abs. 2 fördert.
+(6) In der Vergütungspolitik sind die Laufzeit der Verträge der Mitglieder des Vorstands, die maßgeblichen Kündigungsfristen, die Hauptmerkmale von Zusatzpensionssystemen und Vorruhestandsprogrammen sowie die Bedingungen für die Beendigung und die dabei zu leistenden Zahlungen anzugeben.
+(7) In der Vergütungspolitik ist das Verfahren zu erläutern, wie diese Politik festgelegt, überprüft und umgesetzt wird, weiters wie sie Interessenkonflikte vermeidet oder mit ihnen umgeht. Gegebenenfalls ist die Rolle des Vergütungsausschusses oder anderer betroffener Ausschüsse zu beschreiben.
+(8) Unter außergewöhnlichen Umständen kann die Gesellschaft vorübergehend von ihrer Vergütungspolitik abweichen, sofern diese die Vorgehensweise für eine solche Abweichung beschreibt und diejenigen Teile festlegt, von denen abgewichen werden darf. Als außergewöhnliche Umstände gelten nur Situationen, in denen die Abweichung von der Vergütungspolitik für die langfristige Entwicklung der Gesellschaft oder die Sicherstellung ihrer Rentabilität notwendig ist.
+(9) In jeder überprüften Vergütungspolitik sind sämtliche wesentlichen Änderungen zu beschreiben und zu erläutern; dabei ist darauf einzugehen, wie die Abstimmungen und Ansichten der Aktionäre zur Vergütungspolitik und den Vergütungsberichten seit der letzten Abstimmung über die Vergütungspolitik in der Hauptversammlung berücksichtigt wurden.
+
+## § 78b
+<!-- {"label":"§ 78b","id":"NOR40216763","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
+
+**Abstimmung über die Vergütungspolitik und Veröffentlichung**
+§ 78b. (1) Die Vergütungspolitik ist der Hauptversammlung mindestens in jedem vierten Geschäftsjahr sowie bei jeder wesentlichen Änderung zur Abstimmung vorzulegen. Die Abstimmung hat empfehlenden Charakter. Der Beschluss ist nicht anfechtbar.
+(2) Die Gesellschaft darf die Mitglieder des Vorstands nur entsprechend einer Vergütungspolitik entlohnen, die der Hauptversammlung zur Abstimmung vorgelegt wurde. Lehnt die Hauptversammlung die vorgeschlagene Vergütungspolitik ab, so hat die Gesellschaft in der darauffolgenden Hauptversammlung eine überprüfte Vergütungspolitik vorzulegen.
+(3) Die Vergütungspolitik ist nach der Abstimmung in der Hauptversammlung zusammen mit dem Datum und dem Ergebnis der Abstimmung spätestens am zweiten Werktag nach der Hauptversammlung auf der im Firmenbuch eingetragenen Internetseite der Gesellschaft zu veröffentlichen und hat dort mindestens für die Dauer ihrer Gültigkeit kostenfrei zugänglich zu bleiben.
+
+## § 78c
+<!-- {"label":"§ 78c","id":"NOR40216764","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
+
+**Erstellung eines Vergütungsberichts für die Bezüge der Vorstandsmitglieder in börsenotierten Gesellschaften**
+§ 78c. (1) In einer börsenotierten Gesellschaft haben der Vorstand und der Aufsichtsrat einen klaren und verständlichen Vergütungsbericht zu erstellen. Dieser hat einen umfassenden Überblick über die im Lauf des letzten Geschäftsjahrs den aktuellen und ehemaligen Mitgliedern des Vorstands im Rahmen der Vergütungspolitik (§ 78a) gewährten oder geschuldeten Vergütung einschließlich sämtlicher Vorteile in jeglicher Form zu bieten.
+(2) Der Vergütungsbericht hat gegebenenfalls die folgenden Informationen über die Vergütung der einzelnen Mitglieder des Vorstands zu enthalten:
+- 1. Die Gesamtvergütung, aufgeschlüsselt nach Bestandteilen, den relativen Anteil von festen und variablen Vergütungsbestandteilen sowie eine Erläuterung, wie die Gesamtvergütung der Vergütungspolitik entspricht, einschließlich von Angaben dazu, wie die Gesamtvergütung die langfristige Leistung der Gesellschaft fördert und wie die Leistungskriterien angewendet wurden;
+- 2. die jährliche Veränderung der Gesamtvergütung, des wirtschaftlichen Erfolgs der Gesellschaft und der durchschnittlichen Entlohnung der sonstigen Beschäftigten der Gesellschaft auf Vollzeitäquivalenzbasis, zumindest für die letzten fünf Geschäftsjahre und in einer Weise, die einen Vergleich ermöglicht;
+- 3. jegliche Vergütung von verbundenen Unternehmen (§ 189a Z 8 UGB);
+- 4. die Anzahl der gewährten oder angebotenen Aktien und Aktienoptionen und die wichtigsten Bedingungen für die Ausübung der Rechte, einschließlich des Ausübungspreises, des Ausübungsdatums und etwaiger Änderungen dieser Bedingungen;
+- 5. Informationen dazu, ob und wie von der Möglichkeit Gebrauch gemacht wurde, variable Vergütungsbestandteile zurückzufordern;
+- 6. Informationen zu etwaigen Abweichungen von dem Verfahren zur Umsetzung der Vergütungspolitik nach § 78a Abs. 2 bis 7 und zu etwaigen Abweichungen, die gemäß § 78a Abs. 8 praktiziert wurden, einschließlich einer Erläuterung der Art der außergewöhnlichen Umstände, und die Angabe der konkreten Teile, von denen abgewichen wurde.
+(3) In den Vergütungsbericht dürfen keine besonderen Kategorien von personenbezogenen Daten einzelner Mitglieder des Vorstands im Sinn des Art. 9 Abs. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 27.4.2016 S. 1, oder personenbezogene Daten aufgenommen werden, die sich auf die Familiensituation einzelner Mitglieder des Vorstands beziehen.
+(4) Die Gesellschaft hat die personenbezogenen Daten von Mitgliedern des Vorstands, die in den Vergütungsbericht aufgenommen wurden, zu dem Zweck, die Transparenz in Bezug auf die Vergütung zu erhöhen, zu verarbeiten. Unbeschadet längerer, in einem sektorspezifischen Rechtsakt der Europäischen Union festgelegter Fristen darf die Gesellschaft die personenbezogenen Daten von Mitgliedern des Vorstands, die in den Vergütungsbericht aufgenommen wurden, nach zehn Jahren ab der Veröffentlichung des Vergütungsberichts nicht mehr öffentlich zugänglich machen.
+
+## § 78d
+<!-- {"label":"§ 78d","id":"NOR40216765","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
+
+**Recht auf Abstimmung über den Vergütungsbericht**
+§ 78d. (1) Der Vergütungsbericht für das letzte Geschäftsjahr ist der Hauptversammlung zur Abstimmung vorzulegen. Die Abstimmung hat empfehlenden Charakter. Der Beschluss ist nicht anfechtbar. Die Gesellschaft hat im darauffolgenden Vergütungsbericht darzulegen, wie dem Abstimmungsergebnis in der letzten Hauptversammlung Rechnung getragen wurde.
+(2) In kleinen und mittleren Unternehmen im Sinne des § 221 Abs. 1 und 2 UGB kann der Vergütungsbericht des letzten Geschäftsjahrs auch nur als eigener Tagesordnungspunkt zur Erörterung in der Hauptversammlung vorgelegt werden. Die Gesellschaft hat im darauffolgenden Vergütungsbericht darzulegen, wie der Erörterung in der letzten Hauptversammlung Rechnung getragen wurde.
+
+## § 78e
+<!-- {"label":"§ 78e","id":"NOR40216766","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
+
+**Veröffentlichung des Vergütungsberichts**
+§ 78e. (1) Der Vorstand hat den Vergütungsbericht nach der Hauptversammlung auf der im Firmenbuch eingetragenen Internetseite der Gesellschaft kostenfrei zehn Jahre lang öffentlich zugänglich zu machen. Der Vorstand kann entscheiden, dass der Bericht noch länger zugänglich bleibt, sofern er nicht mehr die personenbezogenen Daten von Mitgliedern des Vorstands und des Aufsichtsrats enthält.
+(2) Der Abschlussprüfer hat zu überprüfen, ob der Vorstand die geforderten Informationen zur Verfügung gestellt hat.
+(3) Der Vergütungsbericht ist nicht zum Firmenbuch einzureichen.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40167750","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
@@ -879,6 +925,28 @@ Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsicht
 (6) Sollen Optionen, die mit eigenen Aktien oder mit Aktien von dritten nicht unter § 66 fallenden Personen bedient werden, Arbeitnehmern oder leitenden Angestellten der Gesellschaft oder eines mit ihr verbundenen Unternehmens eingeräumt werden, so hat der Vorstand, sollen sie Vorstandsmitgliedern der Gesellschaft oder eines verbundenen Unternehmens eingeräumt werden, so hat der Aufsichtsrat spätestens zwei Wochen vor Zustandekommen des Aufsichtsratsbeschlusses einen Bericht gemäß § 159 Abs. 2 Z 3 zu veröffentlichen.
 (7) Die Aufsichtsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Die Satzung kann aber zulassen, daß ein Aufsichtsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlußfähigkeit einer Sitzung (§ 92 Abs. 5) nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
 
+## § 95a
+<!-- {"label":"§ 95a","id":"NOR40216767","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
+
+**Geschäfte mit nahestehenden Unternehmen und Personen**
+§ 95a. (1) In einer börsenotierten Gesellschaft bedarf ein wesentliches Geschäft mit nahestehenden Unternehmen oder Personen (nahestehenden Rechtsträgern) der Zustimmung des Aufsichtsrats (Abs. 4) sowie gegebenenfalls der öffentlichen Bekanntmachung (Abs. 5), sofern es sich nicht um einen der nach Abs. 6 oder 7 ausgenommenen Fälle handelt.
+(2) Der Begriff „nahestehende Unternehmen und Personen (nahestehende Rechtsträger)“ hat dieselbe Bedeutung wie nach den internationalen Rechnungslegungsstandards, die gemäß der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards, ABl. Nr. L 243 vom 11.9.2002 S. 1, übernommen wurden.
+(3) Ein Geschäft ist wesentlich, wenn sein Wert fünf Prozent der Bilanzsumme der Gesellschaft übersteigt. Dabei ist für das jeweilige Geschäftsjahr die Bilanzsumme aus jenem Jahresabschluss maßgeblich, welcher der ordentlichen Hauptversammlung des vorangegangenen Geschäftsjahres vorzulegen war (§ 104 Abs. 1). Bei einem Mutterunternehmen, das einen Konzernabschluss zu erstellen hat, tritt an die Stelle der Bilanzsumme die Summe der entsprechenden Vermögenswerte im Konzernabschluss. Werden innerhalb eines Geschäftsjahres mit demselben nahestehenden Rechtsträger mehrere Geschäfte geschlossen, die bei isolierter Betrachtung nicht wesentlich wären, so sind ihre Werte zusammenzurechnen.
+(4) An der Abstimmung über die Erteilung der Zustimmung des Aufsichtsrats dürfen jene Mitglieder, die in Bezug auf das Geschäft als nahestehende Personen anzusehen sind, nicht teilnehmen. Die Vorbereitung der Entscheidung des Aufsichtsrats und die Überwachung ihrer Ausführung können einem Ausschuss übertragen werden.
+(5) Übersteigt der Wert eines Geschäfts im Sinn des Abs. 1 zehn Prozent der Bilanzsumme gemäß Abs. 3, so hat es der Vorstand spätestens zum Zeitpunkt seines Abschlusses auf die in § 107 Abs. 3 vorgesehene Weise öffentlich bekannt zu machen. Die Bekanntmachung muss jedenfalls die Namen der nahestehenden Rechtsträger, das Datum des Geschäfts sowie den Hinweis enthalten, dass nähere Informationen über das Geschäft auf der im Firmenbuch eingetragenen Internetseite der Gesellschaft verfügbar sind. Diese Informationen umfassen zumindest die Art des Verhältnisses zu den nahestehenden Rechtsträgern, deren Namen, das Datum und den Wert des Geschäfts sowie alle weiteren für die Beurteilung notwendigen Angaben, ob das Geschäft aus Sicht der Gesellschaft und aller Aktionäre, die keine nahestehenden Rechtsträger sind, angemessen und vernünftig ist. Die Informationen müssen bis zum Ende des Geschäftsjahres, das nach dem Abschluss des betreffenden Geschäfts zu laufen beginnt, auf der Internetseite der Gesellschaft zugänglich sein.
+(6) Ein im gewöhnlichen Geschäftsbetrieb und zu marktüblichen Bedingungen geschlossenes Geschäft im Sinn des Abs. 1 bedarf weder der Zustimmung des Aufsichtsrats nach Abs. 4 noch der öffentlichen Bekanntmachung nach Abs. 5. Der Aufsichtsrat hat ein internes Verfahren festzulegen, in dem regelmäßig zu bewerten ist, ob diese Voraussetzungen erfüllt sind. An dieser Bewertung dürfen die nahestehenden Rechtsträger nicht teilnehmen.
+(7) Soweit die Satzung nichts Anderes bestimmt, bedürfen auch die folgenden Geschäfte im Sinn des Abs. 1 keiner Zustimmung des Aufsichtsrats nach Abs. 4 und keiner öffentlichen Bekanntmachung nach Abs. 5:
+- 1. Geschäfte zwischen der Gesellschaft
+  - a) und einem inländischen Tochterunternehmen;
+  - b) und einem ausländischen Tochterunternehmen, sofern es sich um ein hundertprozentiges Tochterunternehmen oder um ein Tochterunternehmen handelt, an dem kein anderer der Gesellschaft nahestehender Rechtsträger beteiligt ist;
+  - c) und einem ausländischen Tochterunternehmen, an dem ein anderer der Gesellschaft nahestehender Rechtsträger beteiligt ist, sofern im ausländischen Recht Vorschriften zum angemessenen Schutz der Interessen der Gesellschaft, des Tochterunternehmens und ihrer Aktionäre, die keine nahestehenden Rechtsträger sind, bei derartigen Geschäften vorgesehen sind;
+- 2. Geschäfte, die einer Zustimmung oder Ermächtigung der Hauptversammlung bedürfen, insbesondere nach diesem Bundesgesetz, nach dem EU-Verschmelzungsgesetz, nach dem Gesellschafterausschlussgesetz, nach dem SE-Gesetz, nach dem Spaltungsgesetz, nach dem Übernahmegesetz oder nach dem Umwandlungsgesetz;
+- 3. Geschäfte betreffend die Vergütung der Mitglieder des Vorstands oder des Aufsichtsrats, die entsprechend der Vergütungspolitik der Gesellschaft (§§ 78a, 78b und 98a) gewährt oder geschuldet werden;
+- 4. Geschäfte von CRR-Kreditinstituten gemäß § 1a Abs. 1 Z 1 BWG auf der Grundlage von Maßnahmen der zuständigen Aufsichts- oder Abwicklungsbehörde, welche dem Schutz der Stabilität des CRR-Kreditinstituts dienen;
+- 5. Geschäfte, die allen Aktionären unter den gleichen Bedingungen angeboten werden und bei denen die Gleichbehandlung aller Aktionäre und der Schutz der Interessen der Gesellschaft gewährleistet sind.
+(8) Die Gesellschaft muss auch wesentliche Geschäfte (Abs. 3) zwischen ihr nahestehenden Rechtsträgern und ihren Tochterunternehmen öffentlich bekannt machen (Abs. 5), sofern es sich nicht um einen der nach Abs. 6 oder 7 ausgenommenen Fälle handelt.
+(9) Sonstige gesetzliche Zustimmungspflichten des Aufsichtsrats bleiben unberührt.
+
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40189218","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
 
@@ -902,6 +970,12 @@ Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsicht
 § 98. (1) Den Aufsichtsratsmitgliedern kann für ihre Tätigkeit eine mit ihren Aufgaben und mit der Lage der Gesellschaft in Einklang stehende Vergütung gewährt werden. Ist die Vergütung in der Satzung festgesetzt, so kann eine Satzungsänderung, durch die die Vergütung herabgesetzt wird, von der Hauptversammlung mit einfacher Stimmenmehrheit beschlossen werden.
 (2) Den Mitgliedern des ersten Aufsichtsrats kann nur die Hauptversammlung eine Vergütung für ihre Tätigkeit bewilligen. Der Beschluß kann erst in der Hauptversammlung gefaßt werden, die über die Entlastung des ersten Aufsichtsrats beschließt.
 (3) Sollen mit eigenen Aktien oder mit Aktien von dritten nicht unter § 66 fallenden Personen zu bedienende Optionen Aufsichtsratsmitgliedern der Gesellschaft oder eines verbundenen Unternehmens eingeräumt werden, so hat der Vorstand der Hauptversammlung einen Bericht gemäß § 159 Abs. 2 Z 3 zu erstatten und offenzulegen.
+
+## § 98a
+<!-- {"label":"§ 98a","id":"NOR40216768","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
+
+**Grundsätze für die Bezüge der Aufsichtsratsmitglieder in börsenotierten Gesellschaften**
+§ 98a. In einer börsenotierten Gesellschaft sind die Vergütungspolitik und der Vergütungsbericht auch hinsichtlich der Vergütung der Mitglieder des Aufsichtsrats zu erstellen; dabei sind die §§ 78a bis 78e sinngemäß anzuwenden.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR40109236","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
@@ -954,7 +1028,7 @@ Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsicht
 (2) Über Fragen der Geschäftsführung kann die Hauptversammlung nur entscheiden, wenn dies der Vorstand oder, sofern es sich um ein gemäß § 95 Abs. 5 seiner Zustimmung vorbehaltenes Geschäft handelt, der Aufsichtsrat verlangt.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40189219","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
+<!-- {"label":"§ 104","id":"NOR40216750","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
 
 **Ordentliche Hauptversammlung**
 § 104. (1) Der Vorstand hat jährlich eine Hauptversammlung einzuberufen, die in den ersten acht Monaten des Geschäftsjahrs stattzufinden hat (ordentliche Hauptversammlung), und ihr den Jahresabschluss samt Lagebericht und allfälligem Corporate Governance-Bericht, den allfälligen Konzernabschluss samt Konzernlagebericht, gegebenenfalls den Vorschlag für die Gewinnverwendung und den vom Aufsichtsrat erstatteten Bericht (§ 96) vorzulegen.
@@ -963,6 +1037,9 @@ Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsicht
 - 2. die Beschlussfassung über die Verwendung des Bilanzgewinns, wenn im Jahresabschluss ein solcher ausgewiesen ist (Gewinnverwendung, Abs. 4);
 - 3. die Beschlussfassung über die Entlastung der Mitglieder des Vorstands und der Mitglieder des Aufsichtsrats.
 Die Verhandlung über diese Gegenstände ist unter einem durchzuführen. Der Abschlussprüfer ist den Verhandlungen zuzuziehen. Die Verhandlung ist zu vertagen, wenn dies die Hauptversammlung mit einfacher Stimmenmehrheit beschließt oder eine Minderheit verlangt, deren Anteile zusammen zehn vom Hundert des Grundkapitals erreichen. Das Verlangen der Minderheit ist nur beachtlich, wenn sie bestimmte Posten des Jahresabschlusses bemängelt. Wurde die Verhandlung bereits vertagt, so kann keine neuerliche Vertagung verlangt werden.
+(2a) Die Tagesordnung der ordentlichen Hauptversammlung einer börsenotierten Gesellschaft hat zusätzlich zu enthalten:
+- 1. die Beschlussfassung über die Vergütungspolitik, wenn eine solche der Hauptversammlung vorzulegen ist;
+- 2. die Beschlussfassung über den Vergütungsbericht.
 (3) Die Hauptversammlung stellt den Jahresabschluss fest, wenn der Aufsichtsrat den Jahresabschluss nicht gebilligt hat oder sich Vorstand und Aufsichtsrat für eine Feststellung durch die Hauptversammlung entschieden haben.
 (4) Bei der Beschlussfassung über die Verwendung des Bilanzgewinns ist die Hauptversammlung an den vom Vorstand mit Billigung des Aufsichtsrats festgestellten Jahresabschluss gebunden. Sie kann jedoch den Bilanzgewinn ganz oder teilweise von der Verteilung ausschließen, soweit sie auf Grund der Satzung hiezu ermächtigt ist. Die Änderungen des Jahresabschlusses, die hierdurch nötig werden, hat der Vorstand vorzunehmen.
 
@@ -1008,10 +1085,10 @@ Die Verhandlung über diese Gegenstände ist unter einem durchzuführen. Der Abs
 (4) Wenn die Einberufung nicht vom Vorstand oder vom Aufsichtsrat ausgeht, ist sie auch der Gesellschaft zur Kenntnis zu bringen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40194112","since":"2018-01-01","amended_by":"BGBl. I Nr. 104/2017"} -->
+<!-- {"label":"§ 108","id":"NOR40216751","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
 
 **Bereitstellung von Informationen**
-§ 108. (1) Der Vorstand und der Aufsichtsrat haben zu jedem Punkt der Tagesordnung, über den die Hauptversammlung beschließen soll, Vorschläge zur Beschlussfassung zu machen; zu Wahlen in den Aufsichtsrat sowie zur Bestellung von Abschluss- und Sonderprüfern hat nur der Aufsichtsrat Vorschläge zu machen. Dabei ist auf § 86 Abs. 7 und Abs. 9 sowie auf § 87 Abs. 2a Bedacht zu nehmen. Diese Verpflichtung entfällt, wenn die Hauptversammlung gemäß § 105 Abs. 3 oder Abs. 4 einberufen oder ein Punkt gemäß § 109 auf die Tagesordnung gesetzt wird.
+§ 108. (1) Der Vorstand und der Aufsichtsrat haben zu jedem Punkt der Tagesordnung, über den die Hauptversammlung beschließen soll, Vorschläge zur Beschlussfassung zu machen; zu Wahlen in den Aufsichtsrat, zur Beschlussfassung über die Vergütungspolitik sowie zur Bestellung von Abschluss- und Sonderprüfern hat nur der Aufsichtsrat Vorschläge zu machen. Dabei ist auf § 86 Abs. 7 und Abs. 9 sowie auf § 87 Abs. 2a Bedacht zu nehmen. Diese Verpflichtung entfällt, wenn die Hauptversammlung gemäß § 105 Abs. 3 oder Abs. 4 einberufen oder ein Punkt gemäß § 109 auf die Tagesordnung gesetzt wird.
 (2) In jedem Wahlvorschlag für den Aufsichtsrat ist auch anzugeben, aus wie vielen Mitgliedern sich der Aufsichtsrat bisher zusammengesetzt hat und wie viele Mitglieder nunmehr zu wählen wären, um diese Zahl wieder zu erreichen. In Gesellschaften, auf die § 86 Abs. 7 anzuwenden ist, ist zusätzlich anzugeben, wie viele der Sitze im Aufsichtsrat mindestens jeweils von Frauen und Männern besetzt sein müssen, um das Mindestanteilsgebot gemäß § 86 Abs. 7 zu erfüllen und ob ein Widerspruch gemäß § 86 Abs. 9 erhoben wurde. Jedem Vorschlag zur Wahl eines Aufsichtsratsmitglieds ist die Erklärung der vorgeschlagenen Person gemäß § 87 Abs. 2 anzuschließen.
 (3) Die Gesellschaft hat an ihrem Sitz ab dem 21. Tag vor der Hauptversammlung folgende Unterlagen zur Einsicht der Aktionäre aufzulegen oder auf ihrer im Firmenbuch eingetragenen Internetseite zugänglich zu machen:
 - 1. die Beschlussvorschläge gemäß Abs. 1, gegebenenfalls mit den Erklärungen gemäß § 87 Abs. 2, sowie jede sonstige für die Aktionäre bestimmte Erläuterung oder Begründung zu einem Punkt der Tagesordnung;
@@ -1021,7 +1098,8 @@ Die Verhandlung über diese Gegenstände ist unter einem durchzuführen. Der Abs
 (4) Eine börsenotierte Gesellschaft hat ab dem 21. Tag vor der Hauptversammlung folgende Informationen auf ihrer im Firmenbuch eingetragenen Internetseite zugänglich zu machen:
 - 1. die Einberufung gemäß § 106;
 - 2. die Unterlagen gemäß Abs. 3;
-- 3. die Formulare für die Erteilung und den Widerruf einer Vollmacht (§ 114) sowie gegebenenfalls für die Fernabstimmung (§ 126) und die Abstimmung per Brief (§ 127).
+- 3. die Formulare für die Erteilung und den Widerruf einer Vollmacht (§ 114) sowie gegebenenfalls für die Fernabstimmung (§ 126) und die Abstimmung per Brief (§ 127);
+- 4. die Vergütungspolitik sowie den Vergütungsbericht.
 Diese Informationen müssen bis zum Ablauf eines Monats nach der Hauptversammlung durchgehend auf der Internetseite zugänglich sein.
 (5) Eine nicht börsenotierte Gesellschaft hat jedem Aktionär auf Verlangen unverzüglich und kostenlos eine Abschrift der in Abs. 3 genannten Unterlagen zu erteilen; jeder Aktionär kann auch verlangen, dass ihm die Einberufung und eine Abschrift der Unterlagen gemäß Abs. 3 spätestens am 21. Tag vor der Hauptversammlung durch eingeschriebenen Brief oder im Weg der elektronischen Post an die der Gesellschaft bekannt gegebene Adresse übersendet werden. Diese Verpflichtungen entfallen, wenn die Gesellschaft diese Unterlagen auf ihrer im Firmenbuch eingetragenen Internetseite zugänglich macht. Für die Dauer des Zugänglichmachens gilt Abs. 4 sinngemäß.
 
@@ -1195,7 +1273,7 @@ Die Begründung muss nicht zugänglich gemacht werden, wenn sie insgesamt mehr a
 (4) Das Formular muss so gestaltet sein, dass die Aktionäre zu jedem angekündigten Beschlussvorschlag abstimmen können. Abgegebene Stimmen sind nichtig, wenn der Beschluss in der Hauptversammlung mit einem anderen Inhalt gefasst wird als im Formular vorgesehen.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40130163","since":"2014-01-01","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 128","id":"NOR40216752","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
 
 **Abstimmungsergebnis, Beschluss**
 § 128. (1) Nach jeder Abstimmung verkündet der Vorsitzende
@@ -1206,7 +1284,7 @@ Die Begründung muss nicht zugänglich gemacht werden, wenn sie insgesamt mehr a
 und stellt den Inhalt des gefassten Beschlusses fest.
 (2) Eine börsenotierte Gesellschaft muss die in der Hauptversammlung gefassten Beschlüsse und die Angaben gemäß Abs. 1 Z 1 bis 4 spätestens am zweiten Werktag nach der Versammlung auf ihrer im Firmenbuch eingetragenen Internetseite zugänglich machen. § 108 Abs. 4 letzter Satz gilt sinngemäß.
 (3) Bei einer nicht börsenotierten Gesellschaft kann jeder Aktionär verlangen, dass ihm die gefassten Beschlüsse und die Angaben gemäß Abs. 1 Z 1 bis 4 innerhalb von 15 Tagen nach der Hauptversammlung durch eingeschriebenen Brief oder im Weg der elektronischen Post an die der Gesellschaft bekannt gegebene Adresse übersendet werden. Diese Verpflichtung entfällt, wenn die Gesellschaft diese Angaben auf ihrer im Firmenbuch eingetragenen Internetseite zugänglich macht. Die Dauer des Zugänglichmachens richtet sich nach Abs. 2.
-(4) Die Satzung einer börsenotierten Gesellschaft kann vorsehen, dass das individuelle Stimmverhalten der Aktionäre veröffentlicht wird.
+(4) Die Satzung einer börsenotierten Gesellschaft kann vorsehen, dass das individuelle Stimmverhalten der Aktionäre veröffentlicht wird. Ist dies nicht der Fall, so kann jeder Aktionär innerhalb von 14 Tagen nach der Abstimmung von der Gesellschaft eine Bestätigung über die korrekte Erfassung und Zählung der von ihm abgegebenen Stimmen verlangen.
 (5) Wird den Aktionären ein in der Hauptversammlung zu fassender Beschluss in einer anderen als der deutschen Sprache vorgelegt, so ist jedenfalls auch eine deutsche Sprachfassung vorzulegen; für die Beurteilung von Inhalt und Gültigkeit des Beschlusses ist stets die deutsche Sprachfassung maßgeblich. Gleiches gilt für Bekanntmachungen, Berichte oder sonstige Unterlagen der Gesellschaft, soweit die Gültigkeit eines Beschlusses von deren Inhalt abhängt.
 
 ## § 129
@@ -2552,13 +2630,12 @@ Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der
 - 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12160374","since":"1999-08-20"} -->
+<!-- {"label":"Art. 5","id":"NOR40216749","since":"2019-06-10"} -->
 
-**Artikel V**
-**Übergangsbestimmung und Vollziehungsklausel**
-**(Anm.: aus BGBl. I Nr. 187/1999, zu § 65, BGBl. Nr. 98/1965)**
-(1) Die Gesellschaft darf eigene Aktien auch auf Grund eines Hauptversammlungsbeschlusses im Sinne des § 65 Abs. 1 Z 9 AktG erwerben, der vor Inkrafttreten dieses Bundesgesetzes gefaßt wurde, sofern der Beschluß veröffentlicht worden ist.
-(2) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich der Art. I und II der Bundesminister für Justiz, hinsichtlich des Art. III der Bundesminister für Finanzen und hinsichtlich des Art. V der Bundesminister für Justiz und der Bundesminister für Finanzen betraut.
+**Artikel 5**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 63/2019 zu den §§ 78a – 78 e, 95a, 98a, 104, 108, 128, 225f – 225i, 225k – 225m und 258, BGBl. Nr. 98/1965)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2017/828 zur Änderung der Richtlinie 2007/36/EG im Hinblick auf die Förderung der langfristigen Mitwirkung der Aktionäre, ABl. Nr. L 132 vom 20.5.2017 S. 1, umgesetzt.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR40195367","since":"2017-07-27"} -->

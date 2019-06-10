@@ -1682,7 +1682,7 @@ Dies gilt sinngemäß für einen Übergang des Gesellschaftsvermögens gemäß �
 - 6. das Bestehen einer wechselseitigen Beteiligung (§ 189a Z 2) unter Angabe des beteiligten Unternehmens.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR40188995","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
+<!-- {"label":"§ 242","id":"NOR40216777","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
 
 **Unterlassen von Angaben**
 § 242. (1) Kleinstkapitalgesellschaften brauchen keinen Anhang aufzustellen, wenn sie die nach § 237 Abs. 1 Z 2 und 3 geforderten Angaben unter der Bilanz machen. Bei Kleinstkapitalgesellschaften wird davon ausgegangen, dass der nach den Bestimmungen dieses Bundesgesetzes erstellte Jahresabschluss ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage gemäß § 222 Abs. 2 vermittelt, weshalb § 222 Abs. 2 zweiter Satz und § 222 Abs. 3 keine Anwendung finden.
@@ -1691,7 +1691,7 @@ Dies gilt sinngemäß für einen Übergang des Gesellschaftsvermögens gemäß �
 - 2. nach vernünftiger unternehmerischer Beurteilung geeignet sind, dem Unternehmen oder dem anderen Unternehmen einen erheblichen Nachteil zuzufügen, wobei in diesem Fall die Anwendung dieser Ausnahmeregelung im Anhang erwähnt werden muss.
 Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn das Unternehmen, über das gemäß § 238 Abs. 1 Z 4 zu berichten ist, seinen Jahresabschluss nicht offenzulegen hat und es von der berichtenden Gesellschaft nicht beherrscht wird.
 (3) Bei der Berichterstattung gemäß § 238 Abs. 1 Z 20 brauchen Einzelheiten nicht angegeben zu werden, soweit die Angaben nach vernünftiger unternehmerischer Beurteilung geeignet sind, dem Unternehmen oder einem verbundenen Unternehmen einen erheblichen Nachteil zuzufügen. Die Anwendung der Ausnahmeregelung ist im Anhang anzugeben.
-(4) Betreffen die Aufschlüsselungen gemäß § 239 Abs. 1 Z 3 und 4 weniger als drei Personen, so dürfen sie außer in den Fällen des § 243c Abs. 2 Z 3 unterbleiben.
+(4) Betreffen die Aufschlüsselungen gemäß § 239 Abs. 1 Z 3 und 4 weniger als drei Personen, so dürfen sie bei Gesellschaften, die nicht zur Aufstellung eines Coporate Governance-Berichts nach § 243c verpflichtet sind, unterbleiben.
 
 ## § 243
 <!-- {"label":"§ 243","id":"NOR40188996","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
@@ -1749,7 +1749,7 @@ Verfolgt die Gesellschaft in Bezug auf einen oder mehrere der in Abs. 2 genannte
 (7) Eine Gesellschaft ist auch dann von der Pflicht zur Erstellung einer nichtfinanziellen Erklärung befreit, wenn sie und ihre Tochterunternehmen in den Konzernlagebericht oder gesonderten konsolidierten nichtfinanziellen Bericht eines Mutterunternehmens mit Sitz in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum einbezogen sind, der nach den Anforderungen der Bilanz-Richtlinie erstellt und offengelegt wurde, und wenn sie im Anhang des Jahresabschlusses angibt, bei welchem Unternehmen sie in den Konzernlagebericht oder gesonderten konsolidierten nichtfinanziellen Bericht einbezogen ist und wo dieser erhältlich ist.
 
 ## § 243c
-<!-- {"label":"§ 243c","id":"NOR40200915","since":"2018-01-03","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 243c","id":"NOR40216778","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
 
 **Corporate Governance-Bericht**
 § 243c. (1) Eine Aktiengesellschaft, deren Aktien zum Handel auf einem geregelten Markt im Sinn des § 1 Z 2 BörseG 2018 zugelassen sind oder die ausschließlich andere Wertpapiere als Aktien auf einem solchen Markt emittiert und deren Aktien mit Wissen der Gesellschaft über ein multilaterales Handelssystem im Sinn des § 1 Z 24 WAG 2018 gehandelt werden, hat einen Corporate Governance-Bericht aufzustellen, der zumindest die folgenden Angaben enthält:
@@ -1760,8 +1760,7 @@ Verfolgt die Gesellschaft in Bezug auf einen oder mehrere der in Abs. 2 genannte
 (2) In diesem Bericht sind anzugeben:
 - 1. die Zusammensetzung und die Arbeitsweise des Vorstands und des Aufsichtsrats sowie seiner Ausschüsse;
 - 2. welche Maßnahmen zur Förderung von Frauen im Vorstand, im Aufsichtsrat und in leitenden Stellungen (§ 80 AktG) der Gesellschaft gesetzt wurden;
-- 2a. soweit es sich auch ohne Anwendung des § 221 Abs. 3 zweiter Satz um eine große Aktiengesellschaft handelt, eine Beschreibung des Diversitätskonzepts, das im Zusammenhang mit der Besetzung des Vorstands und des Aufsichtsrats der Gesellschaft in Bezug auf Aspekte wie Alter, Geschlecht, Bildungs- und Berufshintergrund verfolgt wird, der Ziele dieses Diversitätskonzepts sowie der Art und Weise der Umsetzung dieses Konzepts und der Ergebnisse im Berichtszeitraum; wird kein derartiges Konzept angewendet, so ist dies zu begründen;
-- 3. die Gesamtbezüge der einzelnen Vorstandsmitglieder (§ 239 Abs. 1 Z 4 lit. a) und die Grundsätze der Vergütungspolitik.
+- 3. soweit es sich auch ohne Anwendung des § 221 Abs. 3 zweiter Satz um eine große Aktiengesellschaft handelt, eine Beschreibung des Diversitätskonzepts, das im Zusammenhang mit der Besetzung des Vorstands und des Aufsichtsrats der Gesellschaft in Bezug auf Aspekte wie Alter, Geschlecht, Bildungs- und Berufshintergrund verfolgt wird, der Ziele dieses Diversitätskonzepts sowie der Art und Weise der Umsetzung dieses Konzepts und der Ergebnisse im Berichtszeitraum; wird kein derartiges Konzept angewendet, so ist dies zu begründen.
 
 ## § 243d
 <!-- {"label":"§ 243d","id":"NOR40188998","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
@@ -5816,6 +5815,14 @@ Durch dieses Bundesgesetz (Art. I Z 10 [§ 249 Abs. 2 UGB]) wird die Richtlinie 
 **Hinweis auf Umsetzung EG**
 **(Anm.: aus BGBl. I Nr. 118/2003, zu den §§ 237a, 242, 243, 266 und 267, dRGBl. S 219/1897)**
 § 1. Durch dieses Bundesgesetz werden Art. 1 und 2 der Richtlinie 2001/65/EG des Europäischen Parlaments und des Rates vom 27. September 2001 zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG und 86/635/EWG des Rates im Hinblick auf die im Jahresabschluss bzw. im konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen und von Banken und anderen Finanzinstituten zulässigen Wertansätze („Fair Value-Richtlinie“) umgesetzt.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40216776","since":"2019-06-10"} -->
+
+**Artikel 5**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 63/2019 zu den §§ 242 und 243c, dRGBl. S 219/1897)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2017/828 zur Änderung der Richtlinie 2007/36/EG im Hinblick auf die Förderung der langfristigen Mitwirkung der Aktionäre, ABl. Nr. L 132 vom 20.5.2017 S. 1, umgesetzt.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160376","since":"1999-03-27"} -->
