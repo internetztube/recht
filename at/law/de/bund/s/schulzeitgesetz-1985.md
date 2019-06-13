@@ -95,7 +95,7 @@ language_status: "official"
 § 7. Wenn sich Verordnungen nur auf einzelne Schulen beziehen, so sind sie abweichend von den sonst geltenden Bestimmungen über die Kundmachung solcher Verordnungen durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Die Erziehungsberechtigten der Schüler sind in geeigneter Weise auf diese Kundmachung hinzuweisen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40212197","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40214463","since":"2019-06-13","amended_by":"BGBl. I Nr. 49/2019"} -->
 
 **ABSCHNITT II**
 **(Grundsatzbestimmungen)**
@@ -105,13 +105,13 @@ Für die Ausführungsgesetzgebung der Länder über die Unterrichtszeit an den �
 § 8. (1) Das Schuljahr hat zwischen dem 16. August und dem 30. September zu beginnen und bis zum Beginn des nächsten Schuljahres zu dauern. Es besteht aus dem Unterrichtsjahr und den Hauptferien. Das Unterrichtsjahr beginnt mit dem Schuljahr und endet mit dem Beginn der Hauptferien. Es besteht aus zwei Semestern.
 (2) Die Hauptferien dauern mindestens sieben, und, sofern nicht Abs. 6 anzuwenden ist, höchstens neun zusammenhängende Wochen am Ende des Schuljahres. Wird die Dauer der Hauptferien mit weniger als neun Wochen bestimmt, so sind die auf neun Wochen fehlenden Tage in einem anderen Teil des Schuljahres zusammenhängend als schulfreie Zeit vorzusehen (Sonderferien).
 (3) Schulfrei sind außer den Hauptferien die Samstage, die Sonntage und die gesetzlichen Feiertage, der Allerseelentag, der 24. und 31. Dezember, die letzten drei Tage der Karwoche, in jedem Bundesland der Festtag des Landespatrons sowie der Landesfeiertag, wenn ein solcher in dem betreffenden Bundesland arbeitsfrei begangen wird.
-(4) Über die Abs. 2 und 3 hinaus können in der Zeit vom 23. Dezember bis einschließlich 7. Jänner, in der Zeit vom Samstag vor dem Palmsonntag bis einschließlich Dienstag nach Ostern und in der Zeit vom Samstag vor bis einschließlich Dienstag nach Pfingsten alle oder einzelne Tage sowie bis zu einer Woche aus Anlaß des Abschlusses des ersten Semesters schulfrei erklärt werden. Ferner kann der einem gemäß Abs. 3 schulfreien Freitag unmittelbar folgende Samstag schulfrei erklärt werden; dies gilt auch für Samstag, den 8. Jänner, wenn der vorangehende Freitag schulfrei erklärt ist.
-(5) Aus Anlässen des schulischen oder sonstigen öffentlichen Lebens kann das Schulforum bzw. der Schulgemeinschaftsausschuss bis zu vier Tage in jedem Unterrichtsjahr schulfrei erklären. Bei der Beschlussfassung in den genannten Gremien haben der Schulleiter oder die Schulleiterin Stimmrecht. Die Landesausführungsgesetzgebung kann vorsehen, dass in besonderen Fällen bis zu zwei weitere Tage schulfrei erklärt werden können.
+(4) Über die Abs. 2 und 3 hinaus können in der Zeit vom 23. Dezember bis einschließlich 7. Jänner, in der Zeit vom Samstag vor dem Palmsonntag bis einschließlich Dienstag nach Ostern und in der Zeit vom Samstag vor bis einschließlich Dienstag nach Pfingsten alle oder einzelne Tage sowie bis zu einer Woche aus Anlaß des Abschlusses des ersten Semesters schulfrei erklärt werden. Ferner kann der einem gemäß Abs. 3 schulfreien Freitag unmittelbar folgende Samstag schulfrei erklärt werden; dies gilt auch für Samstag, den 8. Jänner, wenn der vorangehende Freitag schulfrei erklärt ist. Des Weiteren können die Tage vom 27. Oktober bis einschließlich 31. Oktober schulfrei erklärt werden; diese sind durch den Dienstag nach Ostern und den Dienstag nach Pfingsten einzubringen.
+(5) Aus Anlässen des schulischen oder sonstigen öffentlichen Lebens kann das Schulforum bzw. der Schulgemeinschaftsausschuss bis zu vier Tage in jedem Unterrichtsjahr schulfrei erklären. Bei der Beschlussfassung in den genannten Gremien haben der Schulleiter oder die Schulleiterin Stimmrecht. Die Landesausführungsgesetzgebung kann vorsehen, dass in besonderen Fällen bis zu zwei weitere Tage schulfrei erklärt werden können, insbesondere zwei zwischen unterrichtsfreie Tage fallende Schultage.
 (6) Das Ausmaß einer Verringerung der schulfreien Tage unter das sich aus den Abs. 4 und 5 ergebende Höchstausmaß kann der Höchstdauer der Hauptferien oder der Dauer von Sonderferien (Abs. 2) zugeschlagen werden.
 (7) Für die Ausführung der Abs. 1 bis 6 gelten folgende allgemeine Grundsätze:
-- 1. Die Landesgesetzgebung hat, insbesondere hinsichtlich des Beginns und des Endes der Ferien sowie der gemäß § 2 Abs. 5 dritter Satz für Bundesschulen durch Verordnung der Schulbehörden schulfrei erklärten Tage, die Übereinstimmung mit Abschnitt I bzw. mit den Schulfreierklärungen gemäß § 2 Abs. 5 dritter Satz anzustreben, soweit zwingende örtliche Notwendigkeiten nicht entgegenstehen.
+- 1. Die Landesgesetzgebung hat, insbesondere hinsichtlich des Beginns und des Endes der Ferien sowie der gemäß § 2 Abs. 5 vierter Satz für Bundesschulen durch Verordnung der Schulbehörden schulfrei erklärten Tage, die Übereinstimmung mit Abschnitt I bzw. mit den Schulfreierklärungen gemäß § 2 Abs. 5 vierter Satz anzustreben, soweit zwingende örtliche Notwendigkeiten nicht entgegenstehen.
 - 2. Wenn örtliche Gegebenheiten es zwingend erfordern, kann die Landesgesetzgebung auch für einzelne Teile eines Bundeslandes unterschiedliche Regelungen treffen.
-(8) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann die unumgänglich notwendige Zeit schulfrei erklärt werden. Die Landesgesetzgebung hat vorzusehen, daß in diesen Fällen die Einbringung der hiedurch entfallenen Schultage angeordnet werden kann und ab welchem Ausmaß die Einbringung anzuordnen ist. Die Einbringung kann durch Verringerung der im Sinne der Abs. 2, 4, 5, 9 und 10 schulfrei erklärten Tage geschehen; die Hauptferien dürfen jedoch um nicht mehr als zwei Wochen verkürzt werden.
+(8) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann die unumgänglich notwendige Zeit schulfrei erklärt werden. Die Landesgesetzgebung hat vorzusehen, daß in diesen Fällen die Einbringung der hiedurch entfallenen Schultage angeordnet werden kann und ab welchem Ausmaß die Einbringung anzuordnen ist. Die Einbringung kann durch Verringerung der im Sinne der Abs. 2, 4und 5 schulfrei erklärten Tage geschehen; die Hauptferien dürfen jedoch um nicht mehr als zwei Wochen verkürzt werden.
 (9) Auf Grund besonderer regionaler Erfordernisse kann der Schulleiter oder die Schulleiterin im Einvernehmen mit dem Schulforum bzw. dem Schulgemeinschaftsausschuss den Samstag zum Schultag erklären.
 (Anm.: Abs. 10 aufgehoben durch Art. 12 Z 18, BGBl. I Nr. 138/2017)
 
@@ -194,7 +194,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 gelten bezüglich der öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) als Grundsatzbestimmungen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40212198","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 16a","id":"NOR40214464","since":"2019-06-13","amended_by":"BGBl. I Nr. 49/2019"} -->
 
 § 16a. (1) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 516/1993 treten wie folgt in Kraft:
 - 1. § 2 Abs. 5 und 7 bis 10, § 5 Abs. 1, 2 und 3, § 6, § 13 Abs. 3, § 15 Abs. 2 und § 17 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
@@ -236,6 +236,12 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 (13) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 101/2018, geänderten oder eingefügten Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
 - 1. § 2 Abs. 4 Z 1 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetz in Kraft.
 - 2. (Grundsatzbestimmung) Die Überschrift betreffend den Unterabschnitt A im Abschnitt II in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung in Kraft; sofern auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
+(14) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 49/2019 geänderten oder eingefügten Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 2 Abs. 2 Z 1 lit. c und § 4 Abs. 2 treten mit 1. September 2019 in Kraft;
+- 2. § 8 Abs. 5 erster Satz tritt mit 1. September 2019 in Kraft und findet für das Schuljahr 2019/20 mit der Maßgabe Anwendung, dass sich im Falle einer Festlegung gemäß § 8 Abs. 4 letzter Satz die vom Schulforum bzw. Schulgemeinschaftsausschuss schulfrei erklärbaren Tage auf zwei verringern;
+- 3. § 2 Abs. 4 bis 5a tritt mit 1. September 2020 in Kraft;
+- 4. (Grundsatzbestimmung) § 8 Abs. 4, 5 letzter Satz, 7 und 8 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze können mit 1. September 2019 in Kraft gesetzt werden;
+- 5. im Schuljahr 2019/20 kann die zuständige Schulbehörde für die Schulen gemäß § 1 Abs. 1 durch Verordnung die Tage vom 28. Oktober bis einschließlich 31. Oktober für schulfrei erklären (Herbstferien), wobei dies auch nur für einzelne Schulen oder Schularten erfolgen kann. Wird dies festgelegt, sind der Dienstag nach Ostern und der Dienstag nach Pfingsten Schultage und beträgt die Zahl der schulfrei erklärbaren Tage gemäß § 2 Abs. 5 Z 2 drei.
 
 ## § 16b
 <!-- {"label":"§ 16b","id":"NOR40197099","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
