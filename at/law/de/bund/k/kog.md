@@ -639,7 +639,7 @@ ist nicht zulässig.
 § 41. Wer der Verpflichtung zur Erteilung von Auskünften und zur Gewährung der Einschau in Aufzeichnungen und Bücher trotz Aufforderung nicht nachkommt, begeht eine Verwaltungsübertretung und ist, so weit es sich bei dem Unternehmen um einen Rundfunkveranstalter oder Mediendiensteanbieter handelt, von der KommAustria, so weit es sich bei dem Unternehmen um einen Anbieter von Telekommunikationsdiensten handelt, von der Telekom-Control-Kommission mit Geldstrafe bis zu 58 000 Euro zu bestrafen. Die Strafgelder fließen dem Bund zu.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40214540","since":"2019-06-01","amended_by":"BGBl. I Nr. 47/2019"} -->
+<!-- {"label":"§ 42","id":"NOR40214450","since":"2019-06-13","amended_by":"BGBl. I Nr. 47/2019"} -->
 
 **Verweisungen**
 § 42. (1) Sofern in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird und nicht ausdrücklich auf eine bestimmte Fassung verwiesen wird, sind diese jeweils in ihrer geltenden Fassung anzuwenden.
@@ -652,7 +652,7 @@ ist nicht zulässig.
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40208880","since":"2018-12-01","amended_by":"BGBl. I Nr. 78/2018"} -->
+<!-- {"label":"§ 44","id":"NOR40214451","since":"2019-06-13","amended_by":"BGBl. I Nr. 47/2019"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -684,6 +684,7 @@ entfallen.
 (19) § 2 Abs. 1, § 13 Abs. 3, 4 und 6, § 30 Abs. 4, § 39 Abs. 1 und § 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2015 treten mit 1. August 2015 in Kraft.
 (20) § 17 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
 (21) §§ 33a, 33b und 33c in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2018 treten mit 1. Dezember 2018 in Kraft.
+(22) § 30, § 31, § 42 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2019 treten mit 1. Juni 2019 in Kraft. Abweichend von § 30 Abs. 1 sind der RTR-GmbH für das Jahr 2019 zusätzlich zu der bereits per 30. Jänner 2019 erfolgten Überweisung weitere 9 Millionen Euro per 15. Juli sowie per 30. Dezember 3,5 Millionen Euro zu überweisen.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40214452","since":"2019-06-01","amended_by":"BGBl. I Nr. 47/2019"} -->
