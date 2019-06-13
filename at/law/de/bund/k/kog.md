@@ -641,7 +641,7 @@ ist nicht zulässig.
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40214450","since":"2019-06-13","amended_by":"BGBl. I Nr. 47/2019"} -->
 
-**Verweisungen**
+**Verweisung und Umsetzungshinweis**
 § 42. (1) Sofern in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird und nicht ausdrücklich auf eine bestimmte Fassung verwiesen wird, sind diese jeweils in ihrer geltenden Fassung anzuwenden.
 (2) Mit § 30 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2019 wird Art. 33a der Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. Nr. L 95 vom 15.4.2010 S. 1, in der Fassung der Richtlinie (EU) 2018/1808, ABl. Nr. L 303 vom 28.11.2018 umgesetzt.
 
