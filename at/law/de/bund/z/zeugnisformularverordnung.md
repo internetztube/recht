@@ -230,13 +230,15 @@ Weiters sind im Anschluss an die Stundentafel die vom Schüler an der betreffend
 § 6c. Über den Besuch eines Unterrichtsgegenstandes oder mehrerer Unterrichtsgegenstände in einem höheren Semester gemäß § 26b des Schulunterrichtsgesetzes ist ein gemäß der Anlage 14 zu gestaltendes Zeugnis auszustellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40201460","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40215302","since":"2019-06-14","amended_by":"BGBl. II Nr. 159/2019"} -->
 
 **Schulbesuchsbestätigung**
 § 7. (1) Hinsichtlich der aufzunehmenden Vermerke ist § 3 Abs. 1 für folgende Schulbesuchsbestätigungen anzuwenden:
 - 1. für die gemäß § 22 Abs. 10 und § 22a Abs. 7 des Schulunterrichtsgesetzes an Stelle des Jahreszeugnisses bzw. des Semesterzeugnisses auszustellenden Schulbesuchsbestätigungen sowie für die gemäß § 22 Abs. 11 und § 24 Abs. 2 des Schulunterrichtsgesetzes auszustellenden Schulbesuchsbestätigungen (Anlage 15) und
 - 2. für die gemäß § 24 Abs. 1 des Schulunterrichtsgesetzes auszustellenden Schulbesuchsbestätigungen (Anlage 16).
-(2) Im Falle des § 22 Abs. 11 zweiter Satz des Schulunterrichtsgesetzes ist in die Schulbesuchsbestätigung folgender Vermerk aufzunehmen:
+(1a) Im Falle des Besuches einer Deutschförderklasse gemäß § 8h Abs. 2 des Schulorganisationsgesetzes ist gemäß § 22 Abs. 11 erster Satz des Schulunterrichtsgesetzes in die Schulbesuchsbestätigung folgender Vermerk aufzunehmen:
+„Er/Sie hat im Wintersemester und Sommersemester/Wintersemester/Sommersemester dieses Schuljahres die Deutschförderklasse gemäß § 8h Abs. 2 des Schulorganisationsgesetzes besucht und wurde gemäß § 18 Abs. 14 des Schulunterrichtsgesetzes nicht beurteilt.“
+(2) Im Falle des § 22 Abs. 11 letzter Satz des Schulunterrichtsgesetzes – ausgenommen beim Besuch einer Deutschförderklasse gemäß § 8h Abs. 2 des Schulorganisationsgesetzes – ist in die Schulbesuchsbestätigung folgender Vermerk aufzunehmen:
 „Er/Sie wurde im Pflichtgegenstand/in den Pflichtgegenständen .............. gemäß § 22 Abs. 11 des Schulunterrichtsgesetzes nicht beurteilt.“.
 
 ## § 8
@@ -286,7 +288,7 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 § 11b. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40201462","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40215303","since":"2019-06-14","amended_by":"BGBl. II Nr. 159/2019"} -->
 
 **In- und Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -318,6 +320,7 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 - 1. Die Abschnittsüberschrift des 1. Abschnitts, die Überschrift des § 1, die Abschnittsüberschrift des 2. Abschnitts, § 3 Abs. 1 Z 2 lit. a, Z 10, 11a, 15a, 23 und 24, § 6a Z 2, § 11, der 3. Abschnitt sowie die Abschnittsüberschrift des 4. Abschnitts und die Paragraphenbezeichnungen der §§ 11b und 12 in der Fassung der Verordnung BGBl. II Nr. 424/2016 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 - 2. § 3 Abs. 1 Z 8c und 8g tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 (18) § 3 Abs. 1 Z 2a, 6b und 15b, § 3 Abs. 10, § 6 Abs. 4 Z 6, § 7 Abs. 1 Z 1 und 2, § 11a Abs. 4 sowie die Anlagen 2, 5 bis 15 und 17 in der Fassung der Verordnung BGBl. II Nr. 78/2018 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(19) § 7 Abs. 1a und 2 in der Fassung der Verordnung BGBl. II Nr. 159/2019 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
