@@ -1,0 +1,314 @@
+---
+title: "BBU-Errichtungsgesetz"
+short: "BBU-G"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 53/2019"
+source_id: "20010683"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# BBU-Errichtungsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40215342","since":"2019-06-20"} -->
+
+**1. Abschnitt**
+**Errichtung und Aufgaben**
+**Errichtung der Bundesagentur**
+§ 1. (1) Zur Wahrnehmung der in § 2 Abs. 1 festgelegten Aufgaben wird eine Gesellschaft unter der Firma „Bundesagentur für Betreuungs- und Unterstützungsleistungen Gesellschaft mit beschränkter Haftung“ (im Folgenden: „Bundesagentur“) errichtet. Die Firma kann mit „BBU GmbH“ abgekürzt werden.
+(2) Soweit dieses Bundesgesetz keine abweichenden Vorschriften enthält, ist das Gesetz über die Gesellschaften mit beschränkter Haftung (GmbH-Gesetz), RGBl. Nr. 58/1906, anzuwenden.
+(3) Die Bundesagentur ist nicht auf Gewinn ausgerichtet. Sie ist abgabenrechtlich als Körperschaft des öffentlichen Rechts zu behandeln und verfolgt ausschließlich und unmittelbar mildtätige und gemeinnützige Zwecke im Sinne der §§ 34 ff der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961. Bei Auflösung der Bundesagentur oder bei Wegfall der mildtätigen und gemeinnützigen Zwecke fällt das verbleibende Vermögen an den Bund, der es für die Wahrnehmung von Aufgaben nach § 2 Abs. 1 zu verwenden hat.
+(4) Die Bundesagentur entsteht mit Inkrafttreten dieses Bundesgesetzes. Sie ist von der Geschäftsführung unverzüglich zur Eintragung in das Firmenbuch zu bringen. § 3 des Firmenbuchgesetzes (FBG), BGBl. Nr. 10/1991, gilt mit der Maßgabe, dass auch der Stichtag des Inkrafttretens dieses Bundesgesetzes im Firmenbuch einzutragen ist.
+(5) Das Stammkapital der Bundesagentur beträgt Nominale eine Million Euro und ist zur Gänze in bar einzuzahlen. Die Geschäftsanteile an der Bundesagentur stehen zu 100% im Eigentum des Bundes. Die Veräußerung von Geschäftsanteilen des Bundes ist nicht zulässig. Die Ausübung der Gesellschafterrechte für den Bund obliegt dem Bundesminister für Inneres.
+(6) Der Sitz der Bundesagentur ist Wien. Das Geschäftsjahr ist das Kalenderjahr. Die Bundesagentur ist berechtigt, ihrer Firma das Bundeswappen beizusetzen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40215343","since":"2019-06-20"} -->
+
+**Aufgaben der Bundesagentur**
+§ 2. (1) Die Aufgaben der Bundesagentur sind
+- 1. die Durchführung der Versorgung gemäß Art. 6 und 7 der Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über gemeinsame Maßnahmen zur vorübergehenden Grundversorgung für hilfs- und schutzbedürftige Fremde (Asylwerber, Asylberechtigte, Vertriebene und andere aus rechtlichen oder faktischen Gründen nicht abschiebbare Menschen) in Österreich (Grundversorgungsvereinbarung – Art. 15a B-VG), BGBl. I Nr. 80/2004, soweit diese dem Bund obliegt,
+- 2. die Durchführung der Rechtsberatung
+  - a) vor dem Bundesamt gemäß § 49 BFA-Verfahrensgesetz (BFA-VG), BGBl. I Nr. 87/2012, sowie
+  - b) vor dem Bundesverwaltungsgericht gemäß § 52 BFA-VG,
+- 3. die Durchführung der Rückkehrberatung und Rückkehrhilfe gemäß § 52a BFA-VG,
+- 4. die Zurverfügungstellung von Menschenrechtsbeobachtern zum Zweck der systematischen Überwachung von Abschiebungen gemäß § 46 Abs. 6 Fremdenpolizeigesetz 2005 (FPG), BGBl. I Nr. 100/2005, sowie
+- 5. die Zurverfügungstellung von Dolmetschern und Übersetzern im Rahmen von Verfahren nach § 3 Abs. 2 Z 1 bis 4 und 7 BFA-VG vor den Behörden und dem Bundesverwaltungsgericht
+jeweils in Erfüllung eines mildtätigen und gemeinnützigen Zwecks.
+(2) Für die Aufgaben gemäß Abs. 1 besteht Betriebspflicht. Die Bundesagentur darf sich zur Erfüllung der Aufgabe gemäß Abs. 1 Z 1 Dritter bedienen, soweit sie diese Aufgabe aufgrund außergewöhnlicher Umstände nicht aus Eigenem im erforderlichen Umfang erfüllen kann. Durch die Bundesagentur beauftragte Dritte haben der Bundesagentur über Aufforderung oder bei sonstiger Notwendigkeit zu berichten und sind an deren Weisungen gebunden.
+(3) Die Bundesagentur hat die Aufgaben
+- 1. gemäß Abs. 1 Z 1 ab dem 1. Juli 2020 (Anm. 1);
+- 2. gemäß Abs. 1 Z 2 ab dem 1. Jänner 2021;
+- 3. gemäß Abs. 1 Z 3 ab dem 1. Jänner 2021;
+- 4. gemäß Abs. 1 Z 4 ab dem 1. Jänner 2021;
+- 5. gemäß Abs. 1 Z 5 ab dem 1. Jänner 2021
+wahrzunehmen.
+(_______________________
+Anm. 1 verschoben auf 1. Dezember 2020, vgl. BGBl. II Nr. 211/2020)
+(4) Der Bundesminister für Inneres ist ermächtigt, unter Berücksichtigung der jeweils zu schaffenden technischen, personellen und organisatorischen Voraussetzungen und des Fortgangs der gemäß § 28 zu setzenden vorbereitenden Maßnahmen, die in Abs. 3 festgelegten Zeitpunkte mit Verordnung jeweils um längstens zwölf Monate zu verschieben.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40215344","since":"2019-06-20"} -->
+
+**2. Abschnitt**
+**Finanzierung und Vermögen**
+**Finanzierung**
+§ 3. (1) Zur Deckung der Kosten der Bundesagentur und ihrer Aufgaben gemäß § 2 Abs. 1, einschließlich der notwendigen Personal- und Sachkosten sowie aller Aufwendungen, die zur Wahrnehmung der Aufgaben nach § 2 Abs. 1 nötig sind, leistet der Bundesminister für Inneres jährliche Zuwendungen an die Bundesagentur auf Basis des Vorhabensberichts gemäß § 12 Abs. 5 und nach Maßgabe des jährlichen Bundesfinanzgesetzes. Die jährlich anzupassenden finanziellen Zuwendungen haben im jeweiligen Kalenderjahr quartalsweise in vier Teilbeträgen vorschüssig bis zum ersten Werktag des jeweiligen Quartals zu erfolgen.
+(2) Überschreitet der Betrag der in einem Kalenderjahr für die Wahrnehmung der Aufgaben nach § 2 Abs. 1 geleisteten Zuwendungen (Abs. 1) die in diesem Kalenderjahr tatsächlich angefallenen Kosten, so ist der Differenzbetrag auf die für das darauffolgende Kalenderjahr vorgesehenen Zuwendungen anzurechnen. Bei der Beurteilung, ob zum Ende eines Kalenderjahres eine solche betragliche Überschreitung vorliegt, ist dem Gesamtbetrag der in diesem Kalenderjahr tatsächlich geleisteten Zuwendungen (Abs. 1) ein allenfalls angerechneter Differenzbetrag aus dem vorherigen Kalenderjahr hinzuzurechnen.
+(3) Sonstige Einnahmen zur Wahrnehmung der Aufgaben gemäß § 2 Abs. 1 können insbesondere sein:
+- 1. Zuwendungen des Bundesministers für Inneres aus Förderbeiträgen der Europäischen Union, die dem Aufgabenbereich der Bundesagentur zuzuordnen sind,
+- 2. Ersatz der Kosten für Leistungen der Bundesagentur gemäß § 7, insbesondere Einnahmen aus Tätigkeiten gemäß § 2 Abs. 1 Z 2 oder 5, sowie
+- 3. Pacht- oder Mieteinnahmen.
+(4) Weist die Bundesagentur nach, dass sie überplanmäßige Mittel benötigt, die aus den in den vorstehenden Absätzen genannten Mitteln nicht bedeckt werden können, so kann der Bund einen zusätzlichen Beitrag leisten, soweit die Bundesagentur die ihr zu Gebote stehenden Optimierungspotentiale nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit genützt hat.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40215345","since":"2019-06-20"} -->
+
+**Vermögensübertragung**
+§ 4. (1) Das bisher im Eigentum des Bundes stehende bewegliche Vermögen, das mit Beginn der Wahrnehmung der in § 2 Abs. 1 Z 1 festgelegten Aufgabe (§ 2 Abs. 3 Z 1 iVm Abs. 4) von dem gemäß der zu diesem Zeitpunkt geltenden Geschäftseinteilung bestehenden Referat „Versorgungsleistungen“ verwaltet wird, geht mit diesem Zeitpunkt einschließlich aller zugehörenden Rechte und Rechtsverhältnisse, Forderungen und Verbindlichkeiten im Wege der Gesamtrechtsnachfolge in das Eigentum der Bundesagentur über. Die Gesamtrechtsnachfolge ist im Firmenbuch einzutragen. Für bei Beginn der Wahrnehmung der in § 2 Abs. 1 Z 1 festgelegten Aufgabe (§ 2 Abs. 3 Z 1 iVm Abs. 4) bestehende Verbindlichkeiten haftet der Bund nach den bisherigen Konditionen weiter.
+(2) Das gemäß Abs. 1 zu übertragende Vermögen ist auf den dem Tag des Eintritts der Gesamtrechtsnachfolge gemäß Abs. 1 unmittelbar vorangehenden Tag anhand der haushaltsrechtlichen Bestimmungen des Bundes zu bewerten. Die Bundesagentur hat dieses Vermögen mit den sich aus dem ersten Satz ergebenden Werten zu übernehmen. In weiterer Folge richtet sich die Bewertung dieses Vermögens durch die Bundesagentur nach den §§ 201 ff des Unternehmensgesetzbuches – UGB; dRGBl. S. 219/1897.
+(3) Werden vor oder nach dem Tag des Eintritts der Gesamtrechtsnachfolge (Abs. 1) andere Vermögenswerte im Wege der Einzelrechtsnachfolge vom Bund auf die Bundesagentur übertragen, so gilt Abs. 2 mit der Maßgabe, dass diese Vermögenswerte auf den dem Tag des Eintritts der Einzelrechtsnachfolge unmittelbar vorangehenden Tag zu bewerten und von der Bundesagentur mit diesen Werten zu übernehmen sind.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40215346","since":"2019-06-20"} -->
+
+**Übertragung von Rechten und Pflichten aus Bestandverträgen an Liegenschaften**
+§ 5. (1) Der Bund kann der Bundesagentur seine Rechte und Pflichten aus Bestandverträgen an Liegenschaften durch schriftliche Vereinbarung zum Zweck der Wahrnehmung ihrer Aufgaben (§ 2 Abs. 1) übertragen (Übertragungsvereinbarung).
+(2) Der Abschluss der Übertragungsvereinbarung wirkt nur im Innenverhältnis und lässt die Rechte und Pflichten des Bundes gegenüber dem Bestandgeber auf Grund des Bestandvertrages unberührt. In der Übertragungsvereinbarung ist jedenfalls vorzusehen, dass die Bundesagentur wegen der von ihr schuldhaft verursachten Schäden dem Bund zum Rückersatz verpflichtet ist, wenn er vom Bestandgeber wegen eines solchen Schadens auf Grund des Bestandvertrages in Anspruch genommen wird und ihm diesen Schaden ersetzt hat.
+(3) Der Bund ist verpflichtet, den Bestandgeber unverzüglich vom Abschluss der Übertragungsvereinbarung zu verständigen.
+(4) Der Abschluss der Übertragungsvereinbarung berechtigt den Bestandgeber weder zur Aufkündigung des Bestandvertrages noch zur Anhebung des Bestandzinses.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40215347","since":"2019-06-20"} -->
+
+**Rechnungslegung**
+§ 6. Der Jahresabschluss und der Lagebericht der Bundesagentur sind unter Anwendung der §§ 189 bis 243 UGB zu erstellen und jährlich unter Anwendung der §§ 268 bis 276 UGB durch einen Abschlussprüfer zu prüfen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40215348","since":"2019-06-20"} -->
+
+**Kostenersatz der Leistungen**
+§ 7. (1) Die Bundesagentur erbringt ihre Leistungen an den Bund gegen Ersatz der Kosten, deren Höhe auf Grundlage einer transparenten internen Kostenrechnung unter Zugrundelegung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit nach dem Grundsatz der Kostendeckung festzulegen ist. Diese interne Kostenrechnung unterliegt der Überprüfung durch den Bundesminister für Inneres und, soweit es Leistungen gemäß § 2 Abs. 1 Z 2 lit. b und Z 5 an das Bundesverwaltungsgericht betrifft, den Bundesminister für Verfassung, Reformen, Deregulierung und Justiz.
+(2) Die Kostenersatzpflicht gemäß Abs. 1 besteht für den Bundesminister für Inneres nur für Leistungen gemäß § 2 Abs. 1 Z 2 lit. a und Z 5. Leistungen gegenüber dem Bundesminister für Inneres gemäß § 2 Abs. 1 Z 1, 3 und 4 werden durch die jährlichen Zuwendungen gemäß § 3 abgegolten.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40215349","since":"2019-06-20"} -->
+
+**Rahmenvertrag**
+§ 8. Der Bundesminister für Inneres hat mit der Bundesagentur insbesondere über die Auftragsbedingungen, die zu erbringenden Leistungen und den dafür zu leistenden Kostenersatz, die Modalitäten der Abrechnung, die Auswahl der Rechtsberater, Dolmetscher und Menschenrechtsbeobachter, die Vorgangsweise bei Pflichtverletzungen durch Rechtsberater, die gemäß § 13 Abs. 4 Z 2 sicherzustellende Gewährleistung von regelmäßigen Fortbildungen für Rechtsberater sowie die Fortbildung von Dolmetschern und Menschenrechtsbeobachtern einen Rahmenvertrag abzuschließen. Im Hinblick auf Leistungen gemäß § 2 Abs. 1 Z 2 lit. b und Z 5 an das Bundesverwaltungsgericht ist vor Abschluss des Rahmenvertrags das Einvernehmen mit dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz herzustellen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40215350","since":"2019-06-20"} -->
+
+**3. Abschnitt**
+**Organisation**
+**Vertretung der Bundesagentur**
+§ 9. (1) Die Bundesagentur hat einen oder mehrere Geschäftsführer. Die Bestellung von Prokuristen ist zulässig. Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat die Bereichsleitung Rechtsberatung, die von der Geschäftsführung mit Handlungsvollmacht (§ 54 UGB) in diesem Bereich auszustatten ist, zu bestellen. Auf die Bestellung der Geschäftsführung und der Bereichsleitung Rechtsberatung findet das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, Anwendung.
+(2) Die Geschäftsführung ist durch den Bundesminister für Inneres für die Dauer von bis zu fünf Jahren zu bestellen. Der Bundesminister für Inneres ist ermächtigt, für die Dauer von bis zu 24 Monaten nach Entstehung der Bundesagentur eine interimistische Geschäftsführung zu bestellen. Das Stellenbesetzungsgesetz ist auf diese interimistische Bestellung nicht anzuwenden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40215351","since":"2019-06-20"} -->
+
+**Aufsichtsrat**
+§ 10. (1) Der Aufsichtsrat der Bundesagentur besteht aus zwölf Mitgliedern und setzt sich wie folgt zusammen:
+- 1. sechs Mitglieder, einschließlich des Vorsitzenden und dessen Stellvertreter, die vom Bundesminister für Inneres bestellt werden,
+- 2. ein Mitglied, das vom Bundesminister für Finanzen bestellt wird,
+- 3. ein Mitglied, das vom Bundesminister für Verfassung, Reformen, Deregulierung und Justiz bestellt wird,
+- 4. vier von der innerbetrieblichen Interessenvertretung der Bundesagentur entsandte Mitglieder.
+(2) Die Mitglieder des Aufsichtsrates sind zur Eintragung im Firmenbuch anzumelden. Der Aufsichtsrat beschließt mit einfacher Mehrheit der bei der Sitzung abgegebenen Stimmen. Der Vorhabensbericht gemäß § 12 Abs. 5 bedarf jedenfalls der Zustimmung der vom Bundesminister für Inneres und vom Bundesminister für Finanzen und, soweit es Leistungen gemäß § 2 Abs. 1 Z 2 lit. a und b und Z 5 an das Bundesverwaltungsgericht betrifft, vom Bundesminister für Verfassung, Reformen, Deregulierung und Justiz bestellten Mitglieder. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden, bei dessen Verhinderung die Stimme des Stellvertreters den Ausschlag.
+(3) Der Gesellschafter hat der Geschäftsführung und dem Aufsichtsrat jeweils eine Geschäftsordnung zu geben.
+(4) Der Erwerb, die Veräußerung und die Stilllegung von Unternehmen und Betrieben darf nur auf Grund einer Weisung des Bundesministers für Inneres erfolgen und bedarf abweichend von § 30j Abs. 5 Z 1 GmbH-Gesetz nicht der Zustimmung des Aufsichtsrates. Die Führung der durch Gesellschafterbeschluss beschlossenen Rechtsstreitigkeiten gegen die Geschäftsführung obliegt abweichend von § 30l Abs. 1 GmbH-Gesetz dem Gesellschafter.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40215352","since":"2019-06-20"} -->
+
+**Errichtungserklärung**
+§ 11. Die Erklärung über die Errichtung der Bundesagentur ist vom Bundesminister für Inneres für den Bund abzugeben.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40215353","since":"2019-06-20"} -->
+
+**Grundsätze der Unternehmensführung**
+§ 12. (1) Die Bundesagentur ist nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu führen.
+(2) Der Bundesminister für Inneres als Gesellschaftervertreter hat mit Beschluss für die Geschäftsführung verbindliche allgemeine Grundsätze der Geschäftspolitik und der Unternehmensführung festzulegen. Diese haben jedenfalls Vorgaben hinsichtlich der von der Bundesagentur verfolgten Strategien und Unternehmensziele zu enthalten. Soweit bei Festlegung dieser Grundsätze Belange der Rechtsberatung vor dem Bundesverwaltungsgericht (§ 2 Abs. 1 Z 2 lit. b) betroffen sind, ist vor Beschlussfassung das Einvernehmen mit dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz herzustellen.
+(3) Die Geschäftsführung hat spätestens innerhalb von sechs Monaten ab dem Tag der Beschlussfassung gemäß Abs. 2 ein Unternehmenskonzept zu erstellen und dem Bundesminister für Inneres als Gesellschaftervertreter zur Genehmigung vorzulegen. Dieses Konzept hat den in Abs. 2 genannten Grundsätzen Rechnung zu tragen; insbesondere hat es die von der Bundesagentur angestrebten Unternehmensziele, die von ihr verfolgten Strategien, die der Bundesagentur zugrundeliegende Organisation sowie die Pläne für den Personal- und Sachmitteleinsatz und die Finanzierung zu enthalten.
+(4) Fasst der Bundesminister für Inneres als Gesellschaftervertreter einen Beschluss über die Änderung der in Abs. 2 genannten Grundsätze, so ist die Geschäftsführung verpflichtet, innerhalb von sechs Monaten ab dem Tag dieser Beschlussfassung das Unternehmenskonzept (Abs. 3) entsprechend anzupassen und diesem zur neuerlichen Genehmigung vorzulegen. Soweit durch Änderung der in Abs. 2 genannten Grundsätze Belange der Rechtsberatung vor dem Bundesverwaltungsgericht (§ 2 Abs. 1 Z 2 lit. b) betroffen sind, ist vor einer Beschlussfassung gemäß Satz 1 das Einvernehmen mit dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz herzustellen.
+(5) Die Geschäftsführung hat jährlich für das folgende Jahr und darüber hinaus für mindestens drei darauffolgende Kalenderjahre einen Vorhabensbericht inklusive eines Finanz-, Kosten- und Personalplans unter Beachtung der Grundsätze der Wirkungsorientierung zu erstellen. Der Vorhabensbericht ist nach Genehmigung des Aufsichtsrates dem Bundesminister für Inneres bis spätestens sechs Wochen vor Beginn des nächsten Kalenderjahres zur Genehmigung vorzulegen. Sofern der Bundesminister für Inneres die Genehmigung des Vorhabensberichts nicht innerhalb von sechs Wochen ab Vorlage verweigert, gilt dieser als genehmigt. Der Vorhabensbericht kann auch in zwei Teilberichten erstellt und zur Genehmigung vorgelegt werden, wobei sich diesfalls einer der Teilberichte ausschließlich auf Leistungen gemäß § 2 Abs. 1 Z 2 lit. a und b und Z 5 an das Bundesverwaltungsgericht zu beziehen hat.
+(6) Die Tätigkeiten der Bundesagentur unterliegen nicht den Bestimmungen der Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194/1994.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40215354","since":"2019-06-20"} -->
+
+**4. Abschnitt**
+**Besondere Bestimmungen zu den Aufgaben der Bundesagentur**
+**Rechtsberatung**
+§ 13. (1) Rechtsberater sind bei der Wahrnehmung der in § 2 Abs. 1 Z 2 festgelegten Aufgabe unabhängig und haben diese weisungsfrei wahrzunehmen. Sie haben die Beratungstätigkeit objektiv und nach bestem Wissen durchzuführen und sind in Wahrnehmung ihrer Aufgaben zur Verschwiegenheit verpflichtet.
+(2) Rechtsberater haben nachzuweisen:
+- 1. den erfolgreichen Abschluss eines rechtswissenschaftlichen Studiums,
+- 2. den erfolgreichen Abschluss eines Studiums mit vierjähriger Mindestdauer, einschließlich einer dreijährigen durchgehenden Tätigkeit im Bereich des Fremdenrechtes oder
+- 3. eine mindestens fünfjährige durchgehende Tätigkeit im Bereich des Fremdenrechtes.
+(3) Rechtsberater haben Gewähr für ihre Verlässlichkeit zu bieten und sich jeglichen Verhaltens zu enthalten, das geeignet ist
+- 1. die gewissenhafte Wahrnehmung ihrer Aufgaben hintanzuhalten,
+- 2. den Eindruck einer ihrer Aufgaben widersprechenden Wahrnehmung ihrer Pflichten zu erwecken oder
+- 3. die Verschwiegenheit zu gefährden.
+(4) Die Bundesagentur hat insbesondere sicherzustellen, dass sie
+- 1. über eine ausreichende Anzahl an Rechtsberatern zur flächendeckenden Rechtsberatung im Bundesgebiet verfügt,
+- 2. regelmäßige Fortbildungsmaßnahmen für die von ihr beschäftigten Rechtsberater gewährleistet,
+- 3. über die organisatorischen Möglichkeiten verfügt, die notwendig sind, ein Rechtsberatungssystem zu administrieren.
+(5) Einem Asylwerber oder Fremden darf nicht von demselben Beschäftigten der Bundesagentur Rechtsberatung (§§ 49 bis 52 BFA-VG) und Rückkehrberatung oder Rückkehrhilfe (§ 52a BFA-VG) gewährt werden.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40215355","since":"2019-06-20"} -->
+
+**Menschenrechtsbeobachtung**
+§ 14. Die bei der Bundesagentur beschäftigten Menschenrechtsbeobachter sind bei der Wahrnehmung ihrer Tätigkeit unabhängig und haben diese weisungsfrei wahrzunehmen. Die Tätigkeit als Rückkehrberater in der Bundesagentur schließt die Verwendung als Menschenrechtsbeobachter aus.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40215356","since":"2019-06-20"} -->
+
+**Dolmetsch- und Übersetzungsleistungen**
+§ 15. (1) Die bei der Bundesagentur beschäftigten Dolmetscher und Übersetzer sind bei der Wahrnehmung ihrer Tätigkeit unabhängig und haben diese weisungsfrei wahrzunehmen.
+(2) Sie stehen den Behörden und dem Bundesverwaltungsgericht im Rahmen von Verfahren nach § 3 Abs. 2 Z 1 bis 4 und 7 BFA-VG zur Verfügung.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40215357","since":"2019-06-20"} -->
+
+**5. Abschnitt**
+**Bestimmungen über die Beschäftigung in der Bundesagentur**
+**Beamte**
+§ 16. (1) Für Beamte gemäß Abs. 2 wird das „Amt der Bundesagentur“ in Wien eingerichtet. Dieses Amt ist als zuständige Dienstbehörde dem Bundesminister für Inneres nachgeordnet und wird von dem nach der in den Arbeitsstätten zu veröffentlichenden Geschäftsverteilung für Personalangelegenheiten zuständigen Geschäftsführer geleitet. Dieser Geschäftsführer ist in dieser Funktion an die Weisungen des Bundesministers für Inneres gebunden. In Dienstrechtsverfahren hat der Leiter des Amtes der Bundesagentur das Dienstrechtsverfahrensgesetz 1984 (DVG), BGBl. Nr. 29/1984 anzuwenden. Über Beschwerden gegen Bescheide des Amtes der Bundesagentur entscheidet das Bundesverwaltungsgericht.
+(2) Beamte des Bundesministeriums für Inneres, die am Tag vor dem Beginn der Wahrnehmung der in § 2 Abs. 1 Z 1 festgelegten Aufgabe dem Personalstand des Bundesministeriums für Inneres angehören und die gemäß der zu diesem Zeitpunkt geltenden Geschäftseinteilung dem Referat „Versorgungsleistungen“ zugewiesen sind, gehören ab dem nachfolgenden Tag für die Dauer ihres Dienststandes dem Amt gemäß Abs. 1 an und sind der Bundesagentur zur Dienstleistung zugewiesen. Die Bestimmungen der Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, sind auf diese Zuweisungen nicht anzuwenden. Die Verwendung der Beamten, die der Bundesagentur zur Dienstleistung zugewiesen sind, bei einer Gesellschaft, an der die Bundesagentur zumindest mehrheitlich beteiligt ist, ist zulässig.
+(3) Beamte gemäß Abs. 2 haben, wenn sie den Austritt aus dem Bundesdienstverhältnis erklären, mit Wirksamkeit von dem dem Austritt folgenden Monatsersten Anspruch auf Aufnahme in ein Arbeitsverhältnis zur Bundesagentur zu den zu diesem Zeitpunkt für neu eintretende Arbeitnehmer geltenden Bestimmungen. Das Ausmaß des Besoldungsdienstalters zum Zeitpunkt des Austrittes ist für alle zeitabhängigen Rechte im Dienstverhältnis zur Bundesagentur anzurechnen. Die Beisetzung einer Bedingung macht die Erklärung unwirksam.
+(4) Für Beamte gemäß Abs. 2 gelten, soweit dieses Bundesgesetz nicht anderes bestimmt, der II. Teil des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974, und das ArbeitnehmerInnenschutzgesetz (ASchG), BGBl. Nr. 450/1994.
+(5) Für die Beamten gemäß Abs. 2 hat die Bundesagentur dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen und einen Beitrag zur Deckung des Pensionsaufwandes zu leisten. Dieser Beitrag beträgt 31,8 vH des Aufwandes an Aktivbezügen. Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Die von den Beamten einbehaltenen Pensionsbeiträge sind mit Ausnahme der besonderen Pensionsbeiträge anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages der Bundesbeamten gemäß § 22 des Gehaltsgesetzes 1956 (GehG), BGBl. Nr. 54/1956, ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Ausmaß. Nach dem Inkrafttreten dieses Bundesgesetzes an die Bundesagentur geleistete besondere Pensionsbeiträge und Überweisungsbeiträge sind umgehend in voller Höhe an den Bund zu überweisen. Überweisungsbeträge gemäß § 311 Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, sind durch die Bundesagentur zu tragen. Die sonstigen Zahlungen der Bundesagentur an den Bund sind jeweils am Zehnten des betreffenden Monats fällig.
+(6) Auf die Beamten gemäß Abs. 2 findet § 15 Abs. 4 letzter Satz des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, Anwendung.
+(7) Den Beamten gemäß Abs. 2 bleiben im Rahmen der das Dienstrecht der Beamten regelnden Rechtsvorschriften alle zustehenden Rechte gewahrt. In Dienstrechtsangelegenheiten der gemäß Abs. 2 zugewiesenen Beamten gelten betriebliche Interessen (betriebliche Gründe) als dienstliche Interessen (dienstliche Gründe).
+(8) § 101 ArbVG ist nicht anzuwenden. Die beabsichtigte dauernde Einreihung eines Beamten auf einen anderen Arbeitsplatz ist jedoch dem Betriebsrat mitzuteilen. Eine dauernde Einreihung auf einen anderen Arbeitsplatz liegt nicht vor, wenn sie für einen Zeitraum von voraussichtlich weniger als dreizehn Wochen erfolgt.
+(9) Für die zur Dienstleistung zugewiesenen Beamten nimmt der Betriebsrat die Aufgaben des Dienststellenausschusses wahr, ab dem Inkrafttreten dieses Bundesgesetzes bis zu dessen Konstituierung der Dienststellenausschuss beim Bundesministerium für Inneres.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40215358","since":"2019-06-20"} -->
+
+**Vertragsbedienstete**
+§ 17. (1) Vertragsbedienstete, die am Tag vor Beginn der Wahrnehmung der in § 2 Abs. 1 Z 1 festgelegten Aufgabe dem Personalstand des Bundesministeriums für Inneres angehören und die gemäß der zu diesem Zeitpunkt geltenden Geschäftseinteilung dem Referat „Versorgungsleistungen“ zugewiesen sind, werden ab dem nachfolgenden Tag Arbeitnehmer der Bundesagentur. Die Bundesagentur setzt als Arbeitgeberin die Rechte und Pflichten des Bundes gegenüber den Vertragsbediensteten fort. Die Bestimmungen des Dienst- und Besoldungsrechts, insbesondere des Vertragsbedienstetengesetzes 1948 (VBG), BGBl. Nr. 86/1948, sind weiterhin anzuwenden. Der Abschluss sondervertraglicher Regelungen nach § 36 VBG ist nicht mehr zulässig. Die §§ 32 Abs. 2 Z 4, 66 Abs. 5, 67 VBG sind nicht anzuwenden.
+(2) Vertragsbedienstete gemäß Abs. 1 können nach dem Wirksamwerden des für neu eintretende Arbeitnehmer abgeschlossenen Kollektivvertrages den Übertritt in diesen Kollektivvertrag erklären. Dieser wird mit dem der Erklärung nächstfolgenden Monatsersten wirksam. Die Beisetzung einer Bedingung macht die Erklärung unwirksam. Aus Anlass des Ausscheidens aus dem Vertragsbedienstetendienstverhältnis gebührt keine Abfertigung gemäß § 35 VBG. Der Arbeitnehmer unterliegt ab dem Wirksamwerden des Übertritts dem Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz (BMSVG), BGBl. I Nr. 100/2002, sowie dem Angestelltengesetz (AngG), BGBl. Nr. 292/1921. Das Ausmaß des Besoldungsdienstalters aus dem Dienstverhältnis nach Abs. 1 zum Zeitpunkt des Ausscheidens aus diesem Dienstverhältnis ist für alle zeitabhängigen Rechte im Dienstverhältnis zur Bundesagentur anzurechnen.
+(3) Die Arbeitnehmer gemäß Abs. 1 sind hinsichtlich der Nutzung von Dienst- oder Naturalwohnungen so zu behandeln, als ob sie Bundesbedienstete wären. Dadurch wird kein Bestandverhältnis an der Wohnung begründet und die Bestimmungen des § 80 Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333/1979, und der §§ 24a bis 24c des GehG finden weiterhin sinngemäß Anwendung. Bei Rückstellung oder Entzug steht die Dienst- oder Naturalwohnung wieder jenem Ressort zur Verfügung, aus dessen Vollzugsbereich der Arbeitnehmer der Bundesagentur zugewiesen wurde. Die Rechte des Dienstgebers im Sinne des § 80 BDG 1979 nimmt der Bundesminister für Inneres wahr.
+(4) Wechseln die Arbeitnehmer gemäß Abs. 1 von dem Dienstverhältnis zur Bundesagentur unmittelbar in ein Dienstverhältnis zum Bund, so sind sie so zu behandeln, als ob dieses Dienstverhältnis zur Bundesagentur ein solches zum Bund gewesen wäre.
+(5) Für die Befriedigung der bezugsrechtlichen Ansprüche der Arbeitnehmer gemäß Abs. 1 hat der Bund wie ein Ausfallsbürge (§ 1356 des Allgemeinen Bürgerlichen Gesetzbuches – ABGB, JGS Nr. 946/1811) zu haften. Die Höhe der Haftung ist mit jenem Betrag begrenzt, der sich am Tag vor dem Eintritt der Bundesagentur in den Dienstvertrag aus der für die genannten Arbeitnehmer maßgeblich gewesenen besoldungsrechtlichen Stellung unter Berücksichtigung ihrer Verwendung zu diesem Zeitpunkt zuzüglich der nach diesem Zeitpunkt zurückgelegten Dienstzeit und der vorgesehenen regelmäßigen Vorrückungen und der allgemeinen Gehaltserhöhungen des Bundes ergibt. Anwartschaften auf Abfertigungen und Jubiläumszuwendungen von Arbeitnehmern gemäß Abs. 1 werden von der Bundesagentur übernommen.
+(6) Beamte gemäß § 16 Abs. 2 und Vertragsbedienstete gemäß Abs. 1 sind in die Arbeitsplatzvergabe gemäß § 20 Ausschreibungsgesetz 1989 (AusG), BGBl. Nr. 85/1989, einzubeziehen.
+(7) Bis zur Konstituierung des zu wählenden Betriebsrates fungiert der Dienststellenausschuss beim Bundesministerium für Inneres als Vertretung der Arbeitnehmer gemäß Abs. 1.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40215359","since":"2019-06-20"} -->
+
+**Forderungen des Bundes gegenüber den Bediensteten**
+§ 18. Forderungen des Bundes gegenüber den Bediensteten, die gemäß § 16 Abs. 3 und § 17 Abs. 1 Arbeitnehmer der Bundesagentur werden, gehen mit dem Entstehen dieser Arbeitnehmerschaft auf die Bundesagentur über und sind von dieser im Fall der Zahlung dem Bund unverzüglich zu refundieren.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40215360","since":"2019-06-20"} -->
+
+**Wahrnehmung der Dienstpflichten**
+§ 19. Beamte gemäß § 16 Abs. 2 haben ihre Dienstpflichten gemäß § 44 BDG 1979 auch gegenüber Vorgesetzten, die Arbeitnehmer der Bundesagentur sind, wahrzunehmen. Arbeitnehmer der Bundesagentur, die Vorgesetzte gemäß Satz 1 sind, haben die Dienstpflichten des Vorgesetzten gemäß § 45 BDG 1979 sinngemäß wahrzunehmen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40215361","since":"2019-06-20"} -->
+
+**Lehrlinge**
+§ 20. Für Lehrlinge, die mit Beginn der Wahrnehmung der in § 2 Abs. 1 Z 1 festgelegten Aufgabe dem Personalstand des Bundesministeriums für Inneres angehören und die gemäß der zu diesem Zeitpunkt geltenden Geschäftseinteilung dem Referat „Versorgungsleistungen“ zugewiesen sind, kommt § 17 Abs. 1 sinngemäß zur Anwendung.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40215362","since":"2019-06-20"} -->
+
+**Rechtsgrundlagen der Arbeitsverhältnisse**
+§ 21. (1) Auf alle Arbeitsverhältnisse zur Bundesagentur ist, soweit dieses Bundesgesetz nicht anderes bestimmt, das AngG anzuwenden.
+(2) Die Bundesagentur ist als Arbeitgeberin für ihre Arbeitnehmer im Sinne des § 4 ArbVG kollektivvertragsfähig.
+(3) Vor Abschluss des Kollektivvertrages ist die Zustimmung des Aufsichtsrates einzuholen.
+(4) Kollektivverträge und Betriebsvereinbarungen sind auf Beamte gemäß § 16 und Vertragsbedienstete gemäß § 17 Abs. 1 nicht anzuwenden.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40215363","since":"2019-06-20"} -->
+
+**Interessenvertretung von Beschäftigten der Bundesagentur**
+§ 22. (1) Der Dienststellenausschuss beim Bundesministerium für Inneres hat für die Ausschreibung der ersten Betriebsratswahlen so zeitgerecht Sorge zu tragen, dass der neu gewählte Betriebsrat spätestens zwei Jahre ab dem Inkrafttreten dieses Bundesgesetzes seine Tätigkeit aufnehmen kann. Eine Unterteilung in einen Arbeiter- und Angestelltenbetriebsrat sowie in eine Personalvertretung gemäß § 1 Abs. 2 Bundes-Personalvertretungsgesetz findet nicht statt. Bis zur Konstituierung des zu wählenden Betriebsrates fungiert der Dienststellenausschuss beim Bundesministerium für Inneres als Vertretung von Beschäftigten der Bundesagentur.
+(2) Sämtliche Arbeitsstätten der Bundesagentur bilden einen einheitlichen Betrieb im Sinne des § 34 ArbVG und eine einheitliche Dienststelle im Sinne des § 278 Abs. 1 BDG 1979.
+(3) Bei Veränderung der Bundesagentur im Sinne eines Betriebsüberganges gemäß Arbeitsvertragsrechts-Anpassungsgesetz 1993 (AVRAG), BGBl. Nr. 459/1993, von mehr als 100 Beschäftigten sind innerhalb von zwei Monaten nach Betriebsübergang Neuwahlen im Sinne des ArbVG abzuhalten. Diese Neuwahlen sind bei strukturellen und organisatorischen Veränderungen der Bundesagentur, die keinen Betriebsübergang gemäß AVRAG darstellen, nicht erforderlich.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40215364","since":"2019-06-20"} -->
+
+**Bundes-Gleichbehandlungsgesetz**
+§ 23. Auf die Arbeitnehmer der Bundesagentur ist das Bundes-Gleichbehandlungsgesetz (B-GlBG), BGBl. Nr. 100/1993, sinngemäß anzuwenden.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40215365","since":"2019-06-20"} -->
+
+**Verschwiegenheit**
+§ 24. (1) Die von der Bundesagentur zur Wahrnehmung ihrer Aufgaben gemäß § 2 Abs. 1 Beschäftigen sind über alle ihnen aus ihrer Tätigkeit für die Bundesagentur bekannt gewordenen Tatsachen, einschließlich personenbezogener Daten im Sinne der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1 (DSGVO), und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, gegenüber jedermann zur Verschwiegenheit verpflichtet, soweit nicht etwas anderes bestimmt ist oder sie, unbeschadet des § 13 Abs. 1, nicht durch den Bundesminister für Inneres von der Verschwiegenheit entbunden werden.
+(2) Die Pflicht zur Verschwiegenheit besteht auch nach Beendigung der Tätigkeit für die Bundesagentur.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40215366","since":"2019-06-20"} -->
+
+**6. Abschnitt**
+**Sonstige Regelungen**
+**Verarbeitung personenbezogener Daten**
+§ 25. (1) Die Bundesagentur ist ermächtigt, personenbezogene Daten von Fremden gemäß § 27 Abs. 1 Z 1 bis 11, 13 und 15 bis 20 sowie §§ 28 Abs. 1 BFA-VG und 8 Abs. 1 Grundversorgungsgesetz – Bund 2005 (GVG-B 2005), BGBl. I Nr. 100/2005, zu verarbeiten, soweit dies zur Wahrnehmung ihrer Aufgaben gemäß § 2 Abs. 1 erforderlich ist. Alphanumerische Daten, Lichtbilder und Unterschriften sind dabei getrennt zu verarbeiten.
+(2) Gemäß Abs. 1 verarbeitete Daten dürfen, soweit es sich dabei um besondere Kategorien personenbezogener Daten (Art. 9 Abs. 1 DSGVO) handelt, nur von geeigneten und besonders geschulten Personen abgefragt werden.
+(3) Gemäß Abs. 1 verarbeitete Daten sind unverzüglich zu löschen, sofern sie zur Wahrnehmung der in § 2 Abs. 1 festgelegten Aufgaben nicht mehr erforderlich sind.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40215367","since":"2019-06-20"} -->
+
+**Beratung und Vertretung durch die Finanzprokuratur**
+§ 26. Die Bundesagentur ist berechtigt, gegen Entgelt in allen Rechtsangelegenheiten die Beratung und Vertretung durch die Finanzprokuratur nach den Bestimmungen des Bundesgesetzes über die Finanzprokuratur (Finanzprokuraturgesetz – ProkG), BGBl. I Nr. 110/2008 in Anspruch zu nehmen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40215368","since":"2019-06-20"} -->
+
+**Befreiung von Gebühren**
+§ 27. Alle Vorgänge gemäß diesem Bundesgesetz im Zusammenhang mit der Gründung der Bundesagentur, der Vermögensübertragung und der Übertragung oder Einräumung von Rechten, Forderungen und Verbindlichkeiten vom Bund an die Bundesagentur sind von allen bundesgesetzlich geregelten Gebühren befreit.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40215369","since":"2019-06-20"} -->
+
+**7. Abschnitt**
+**Schlussbestimmungen**
+**Vorbereitende Maßnahmen und Übergangsbestimmungen**
+§ 28. (1) Von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an sind, soweit nicht bereits erfolgt, alle vorbereitenden Maßnahmen zu setzen, die für die Ermöglichung einer zeitgerechten Aufgabenwahrnehmung durch die Bundesagentur erforderlich sind. Weiters ist die Bestellung der Geschäftsführung sowie der Mitglieder des Aufsichtsrates so vorzunehmen, dass diese rechtzeitig ihre Tätigkeit aufnehmen können.
+(2) Mit Beginn der Wahrnehmung der Aufgabe gemäß § 2 Abs. 1 Z 2 hat jeder, der bis dahin mit der Rechtsberatung gemäß §§ 49 bis 52 BFAVG betraut war, der Bundesagentur jene Daten zur Verfügung zu stellen, die diese für die Wahrnehmung der Aufgabe benötigt.
+(3) Mit Beginn der Wahrnehmung der Aufgabe gemäß § 2 Abs. 1 Z 3 hat jeder, der bis dahin mit der Rückkehrberatung und Rückkehrhilfe gemäß § 52a BFAVG betraut war, der Bundesagentur jene Daten zur Verfügung zu stellen, die diese für die Wahrnehmung der Aufgabe benötigt.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40215370","since":"2019-06-20"} -->
+
+**Verweisungen**
+§ 29. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40215371","since":"2019-06-20"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 30. Soweit personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sich diese auf alle Geschlechter in gleicher Weise.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40215372","since":"2019-06-20"} -->
+
+**Inkrafttreten**
+§ 31. Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40215373","since":"2019-06-20"} -->
+
+**Vollziehung**
+§ 32. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
+- 1. hinsichtlich § 7 Abs.1 zweiter Satz der Bundesminister für Inneres und der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz;
+- 2. hinsichtlich § 8 zweiter Satz der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz;
+- 3. hinsichtlich § 9 Abs. 1 dritter Satz der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz;
+- 4. hinsichtlich § 10 Abs. 1 der Bundesminister für Inneres und der jeweils zuständige Bundesminister;
+- 5. hinsichtlich §§ 10 Abs. 2 dritter Satz und 12 Abs. 5 der Bundesminister für Inneres, der Bundesminister für Finanzen und der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz;
+- 6. hinsichtlich § 12 Abs. 2 dritter Satz und Abs. 4 zweiter Satz der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz;
+- 7. hinsichtlich § 27 der Bundesminister für Finanzen und, soweit Gerichts- und Justizverwaltungsgebühren betroffen sind, der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz;
+- 8. im Übrigen der Bundesminister für Inneres.
