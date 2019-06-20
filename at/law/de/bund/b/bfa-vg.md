@@ -413,7 +413,7 @@ notwendig und verhältnismäßig ist.
 (6) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40205476","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 29","id":"NOR40214915","since":"2019-06-20","amended_by":"BGBl. I Nr. 53/2019"} -->
 
 **Übermittlung personenbezogener Daten**
 § 29. (1) Die gemäß §§ 27 Abs. 1 sowie 28 verarbeiteten personenbezogenen Daten dürfen folgenden Empfängern übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen:
@@ -432,11 +432,13 @@ notwendig und verhältnismäßig ist.
 - 12. den mit der Vollziehung des Ausländerbeschäftigungsgesetzes betrauten Behörden,
 - 13. den Finanzstrafbehörden,
 - 14. den Kinder- und Jugendhilfeträgern,
-- 15. den Rechtsberatern (§§ 49 bis 52),
-- 16. den Rückkehrberatern,
+- 15. den Rechtsberatern, soweit die Durchführung der Rechtsberatung (§§ 49 bis 52) noch nicht gemäß § 2 Abs. 1 Z 2 BBU-Errichtungsgesetz von der Bundesagentur für Betreuungs- und Unterstützungsleistungen Gesellschaft mit beschränkter Haftung wahrgenommen wird,
+- 16. den Rückkehrberatern, soweit die Durchführung der Rückkehrberatung und Rückkehrhilfe (§ 52a) noch nicht gemäß § 2 Abs. 1 Z 3 BBU-Errichtungsgesetz von der Bundesagentur für Betreuungs- und Unterstützungsleistungen Gesellschaft mit beschränkter Haftung wahrgenommen wird,
 - 17. den Abgabenbehörden,
 - 18. den Dolmetschern für Zwecke der Erbringung einer Dolmetschleistung nach § 12a,
-- 19. dem Bundesminister für Inneres.
+- 19. dem Bundesminister für Inneres,
+- 20. den mit der systematischen Überwachung von Abschiebungen (§ 46 Abs. 6 FPG) betrauten Stellen,
+- 21. der Bundesagentur für Betreuungs- und Unterstützungsleistungen Gesellschaft mit beschränkter Haftung, soweit diese ihre Aufgaben gemäß § 2 Abs. 1 BBU-Errichtungsgesetz wahrnimmt.
 Im Übrigen sind Übermittlungen nur zulässig, wenn dafür eine ausdrückliche gesetzliche Ermächtigung besteht.
 (2) Die gemäß § 27 Abs. 1 Z 1 bis 11, 19 und 21 und gemäß § 28 verarbeiteten personenbezogenen Daten dürfen folgenden Empfängern übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen:
 - 1. Organen des Bundes und der Länder, die Aufgaben zur Erfüllung der Grundversorgungsvereinbarung vollziehen,
@@ -771,7 +773,7 @@ Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen
 § 55. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40205484","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 56","id":"NOR40214622","since":"2019-06-20","amended_by":"BGBl. I Nr. 53/2019"} -->
 
 **Inkrafttreten**
 § 56. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
@@ -786,6 +788,7 @@ Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen
 (10) Die §§ 4 Abs. 2, 11 Abs. 1, 3 und 6, 17 Abs. 1, 18 Abs. 5, 21 Abs. 2a, 2b und 6, 27 Abs. 1, 28 Abs. 1 und 3, 29 Abs. 2, 30 Abs. 5, 33 Abs. 3 und 4, 34 Abs. 3 Z 4, 36 Abs. 2 sowie 52a Abs. 2 und 3, 57 Z 3 und 58 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2017 treten mit Ablauf des Tages der Kundmachung, frühestens jedoch mit 1. November 2017 in Kraft. § 11 Abs. 4 tritt mit Ablauf des Tages der Kundmachung, frühestens jedoch mit Ablauf des 31. Oktober 2017 außer Kraft. § 21 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2017 tritt mit Ablauf des 31. Mai 2018 außer Kraft.
 (11) § 2 Abs. 2, § 13 Abs. 1, § 23 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 24 Abs. 1, 3a und 4, § 26 samt Überschrift und Eintrag im Inhaltsverzeichnis, die Überschrift zu § 27 samt Eintrag im Inhaltsverzeichnis, § 27 Abs. 1, 3, 4 und 5, § 28 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 29 Abs. 1 bis 3, § 30 Abs. 6, § 31 Abs. 3, die Überschrift zu § 32 samt Eintrag im Inhaltsverzeichnis sowie § 33 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (12) Die §§ 16 Abs. 1, 18 Abs. 1 Z 3, 24 Abs. 1 Z 3, 28 Abs. 1, die Überschrift des 1. Abschnitts des 1. Hauptstücks des 2. Teils, 35a samt Überschrift, 38 Abs. 1 und 2, die Überschrift zu § 39, §§ 39 Abs. 1 bis 1b und 3, 39a samt Überschrift, §§ 40 Abs. 5, 42 Abs. 2, 43 Abs. 1 Z 2 lit. a, 47 Abs. 2 sowie die Einträge im Inhaltsverzeichnis zur Überschrift des 1. Abschnitts des 1. Hauptstücks des 2. Teils und zu §§ 35a, 39 und 39a in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2108 treten mit 1. September 2018 in Kraft. Die §§ 10 Abs. 3, 4 und 5, 11 Abs. 5 sowie 29 Abs 1 Z 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit dem Ablauf des Tages der Kundmachung in Kraft. §§ 9 Abs. 4 und 16 Abs. 3 letzter Satz treten mit Ablauf des 31. August 2018 außer Kraft.
+(13) Die §§ 11 Abs. 2, 28 Abs. 4a, 49 samt Überschrift und Eintrag im Inhaltsverzeichnis, 52, 52a Abs. 4 sowie 58 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2019 treten mit 1. Jänner 2021 in Kraft. Die §§ 48, 50 und 51 samt Überschriften und Einträgen im Inhaltsverzeichnis treten mit Ablauf des 31. Dezember 2020 außer Kraft. Wird der in § 2 Abs. 3 Z 2 BBU-Errichtungsgesetz, BGBl. I Nr. 53/2019, festgelegte Zeitpunkt mit einer Verordnung gemäß § 2 Abs. 4 BBU-Errichtungsgesetz verschoben, gelten die §§ 11 Abs. 2, 48 bis 51 samt Überschriften und Einträgen im Inhaltsverzeichnis, 52 sowie 52a Abs. 4 bis zu dem in dieser Verordnung festgelegten Zeitpunkt in der Fassung vor dem Bundesgesetz BGBl. I Nr. 53/2019 weiter.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40198516","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
