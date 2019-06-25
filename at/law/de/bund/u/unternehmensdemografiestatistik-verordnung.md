@@ -149,26 +149,23 @@ zu enthalten.
 § 12. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40172386","since":"2015-07-07","amended_by":"BGBl. II Nr. 191/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40215390","since":"2019-06-25","amended_by":"BGBl. II Nr. 166/2019"} -->
 
 **Kostenersatz**
-§ 13. (1) Der Bundesanstalt gebührt für den mit den Erhebungen und der Erstellung der Statistiken nach dieser Verordnung verbundenen Aufwand gemäß § 32 Abs. 4 Z 1 des Bundesstatistikgesetzes 2000 ein vorläufiger zusätzlicher maximaler Kostenersatz in folgender Höhe:
-- 1. im Jahr 2014: 86 964 Euro;
-- 2. im Jahr 2015: 162 635 Euro;
-- 3. im Jahr 2016: 116 008 Euro;
-- 4. im Jahr 2017: 119 488 Euro;
-- 5. im Jahr 2018: 123 073 Euro.
-Der endgültige Kostenersatz ist jeweils auf Grundlage der Jahresabschlussrechnungen zu leisten.
-(2) Im Jahr 2018 sind die Kosten für die Durchführung der Statistiken nach dieser Verordnung einer Evaluierung unter Berücksichtigung der tatsächlich angefallenen Kosten zu unterziehen und für die Folgejahre neu festzulegen.
-(3) Der Anspruch auf Kostenersatz besteht gegenüber dem Bundesminister für Wissenschaft, Forschung und Wirtschaft.
+§ 13. (1) Der Bundesanstalt gebührt für den mit den Erhebungen und der Erstellung der Statistiken nach dieser Verordnung verbundenen Aufwand gemäß § 32 Abs. 4 Z 1 des Bundesstatistikgesetzes 2000 ein vorläufiger maximaler Kostenersatz in folgender Höhe:
+- 1. im Jahr 2019: 126.150 Euro
+- 2. im Jahr 2020: 129.304 Euro
+Der endgültige Kostenersatz ist jeweils auf Grundlage der Jahreabschlussrechnungen zu leisten.
+(2) Im Jahr 2020 sind die Kosten für die Durchführung der Statistiken nach dieser Verordnung einer Evaluierung zu unterziehen und für die Folgejahre neu festzulegen.
+(3) Der Anspruch auf Kostenersatz besteht gegenüber der Bundesministerin für Digitalisierung und Wirtschaftsstandort.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40172387","since":"2015-07-07","amended_by":"BGBl. II Nr. 191/2015"} -->
+<!-- {"label":"§ 14","id":"NOR40215391","since":"2019-06-25","amended_by":"BGBl. II Nr. 166/2019"} -->
 
 **Verweisungen**
 § 14. Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in folgender Fassung anzuwenden:
-- 1. Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2014;
-- 2. Umsatzsteuergesetz 1994, BGBl. Nr. 663/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2014;
+- 1. Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
+- 2. Umsatzsteuergesetz 1994, BGBl. Nr. 663/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018;
 - 3. Verordnung (EG) Nr. 295/2008 über die strukturelle Unternehmensstatistik, ABl. Nr. L 97 vom 09.04.2008 S. 13, zuletzt geändert durch der Verordnung (EU) Nr. 446/2014, ABl. Nr. L 132 vom 03.05.2014 S. 13;
 - 4. Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr. L 76 vom 30.03.1993 S. 1, zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1;
-- 5. Verordnung (EG) Nr. 1059/2003 über die Schaffung einer gemeinsamen Klassifikation der Gebietseinheiten für die Statistik (NUTS), ABl. Nr. L 154 vom 21.06.2003 S. 1, zuletzt geändert durch Verordnung (EU) ) Nr. 868/2014, ABl. Nr. L 241 vom 13.08.2014 S. 1.
+- 5. Verordnung (EG) Nr. 1059/2003 über die Schaffung einer gemeinsamen Klassifikation der Gebietseinheiten für die Statistik (NUTS), ABl. Nr. L 154 vom 21.06.2003 S. 1, zuletzt geändert durch Verordnung (EU) 2016/2066, ABl. Nr. L 322 vom 29.11.2016 S. 1.
