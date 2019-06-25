@@ -42,7 +42,7 @@ Vorträge, Vorlesungen, Deklamationen, Rezitationen, Vorführungen der Tanzkunst
 (2) Dient eine Veranstaltung nicht nur dem Vergnügen, sondern gleichzeitig auch noch erbauenden, belehrenden oder anderen nicht als Vergnügen anzusprechenden Zwecken, so unterliegt sie der Lustbarkeitsabgabe, wenn nicht ein Befreiungsgrund nach § 3 vorliegt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12001380","since":"1969-12-31"} -->
+<!-- {"label":"§ 3","id":"LBG40021002","since":"2019-06-25","amended_by":"LGBl. Nr. 44/2019"} -->
 
 **Befreiungen**
 **§ 3**
@@ -52,8 +52,10 @@ Der Lustbarkeitsabgabe unterliegen unbeschadet der Vorschriften des § 1 Abs. 2 
 wissenschaftlichen oder Bildungszwecken dienen;
 - 3. Veranstaltungen, die der Jugendpflege, der fachlichen oder beruflichen Fortbildung, der Pflege des Brauchtums (z. B. Volkstänze) dienen, Volkshochschulkurse und dergleichen, wenn damit keine Tanzbelustigung (Publikumstanz) verbunden ist;
 - 4. Veranstaltungen, die kirchlichen Zwecken dienen, soweit sie von Organen der gesetzlich anerkannten Kirchen und Religionsgesellschaften durchgeführt werden;
-- 5. Veranstaltungen von einzelnen Personen in privaten Wohnräumen, wenn weder ein Entgelt eingehoben noch Speisen oder Getränke gegen Bezahlung abgegeben werden. Vereinsräume gelten nicht als private Wohnräume.
-- 6. Die Vorführungen von Filmen, die gem. § 12 des Bgld. Lichtspielgesetzes 1960, LGBl. Nr. 1/1962, auf ihren kulturellen bzw. künstlerischen Wert geprüft und mit „besonders wertvoll“ oder „wertvoll“ oder „sehenswert“ bewertet wurden.
+- 5. Veranstaltungen von einzelnen Personen in privaten Wohnräumen, wenn weder ein Entgelt eingehoben noch Speisen oder Getränke gegen Bezahlung abgegeben werden. Vereinsräume gelten nicht als private Wohnräume;
+- 6. Die Vorführungen von Filmen, die gem. § 12 des Bgld. Lichtspielgesetzes 1960, LGBl. Nr. 1/1962, auf ihren kulturellen bzw. künstlerischen Wert geprüft und mit „besonders wertvoll“ oder „wertvoll“ oder „sehenswert“ bewertet wurden;
+- 7. Veranstaltungen von Theatern, die aus Mitteln des Bundes, eines Landes oder einer Gemeinde regelmäßige Zuschüsse erhalten;
+- 8. Ausspielungen gemäß § 2 des Glücksspielgesetzes - GSpG, BGBl. Nr. 620/1989, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017, durch Konzessionäre und Bewilligungsinhaber nach den §§ 5, 14 und 21 GSpG und deren Spielteilnehmer sowie Vertriebspartner.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG12001381","since":"1969-12-31"} -->
@@ -150,9 +152,10 @@ Wer
 (2) Die Verwaltungsübertretung wird im Falle des Abs. 1 lit. a mit Geld bis zum Fünffachen des hinterzogenen, verkürzten oder der Verkürzung ausgesetzten Abgabebetrages, im Falle der Uneinbringlichkeit mit Arrest bis zu einem Monat, in den übrigen Fällen mit Geld bis zu 360 Euro, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen geahndet.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12001391","since":"1969-12-31"} -->
+<!-- {"label":"§ 14","id":"LBG40021003","since":"2019-06-25","amended_by":"LGBl. Nr. 44/2019"} -->
 
 **V. Schlußbestimmungen**
 **§ 14**
 (1) Dieses Gesetz tritt mit Wirkung vom 31. Dezember 1969 in Kraft.
 (2) Mit dem Inkrafttreten dieses Gesetzes tritt das bisherige Lustbarkeitsabgabegesetz, LGBl. Nr. 9/1950, in der Fassung des § 243 Z 3 der Landesabgabenordnung, LGBl. Nr 2/1963, außer Kraft.
+(3) § 3 in der Fassung des Gesetzes LGBl. Nr. 44/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft.
