@@ -22,17 +22,17 @@ language_status: "official"
 (3) Anlage III enthält zur Veranschaulichung Beispiele chemischer Strukturformeln in Bezug auf die in der Anlage II erfassten Substanzen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40187179","since":"2016-10-21","amended_by":"BGBl. II Nr. 286/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40215404","since":"2019-06-27","amended_by":"BGBl. II Nr. 168/2019"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. Jänner 2012 in Kraft.
 (2) § 1 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 286/2016 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(3) Die Anlage I in der Fassung der Verordnung BGBl. II Nr. 168/2019 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40187180","since":"2016-10-21","amended_by":"BGBl. II Nr. 286/2016"} -->
+<!-- {"label":"Anl. 1","id":"NOR40215405","since":"2019-06-27","amended_by":"BGBl. II Nr. 168/2019"} -->
 
 **Anlage I**
 | Bezeichnung (Trivialnamen) | IUPAC (Chemische Namen) |
-| AH-7921 (Doxylam) | 3,4-Dichlor-N-[(1-(Dimethylamino)cyclohexylmethyl]Benzamid |
 | Butyro-1,4-lacton | Oxolan-2-on |
 | 1,4 Butandiol | Butan-1,4-diol |
 | Desmethyltramadol | 3-[2-[(Dimethylamino)methyl]-1-Hydroxycyclohexyl]Phenol |
@@ -40,7 +40,6 @@ language_status: "official"
 | Fluortropacocain (pFBT) | 3-(p-Fluorbenzoyloxy) Tropan |
 | Geranamin | 4-Methylhexan-2-Amin |
 | Salvinorin A | (2S,4aR,6aR,7R,9S,10aS,10bR)-Methyl-9-Acetoxy-2-(Furan-3-yl)-6a,10b-Dimethyl-4,10-Dioxo-Dodecahydro-1H-Benzo[f]-Isochromen-7-Carboxylat |
-| U-47700 | trans-3,4-Dichloro-N-[2-(Dimethylamino)cyclohexyl]-N-Methylbenzamid |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40187181","since":"2016-10-21","amended_by":"BGBl. II Nr. 286/2016"} -->
