@@ -27,7 +27,7 @@ language_status: "official"
 - 6. die elektronischen Datenformate für die Übermittlung der strategischen (Teil) Umgebungslärmkarten, Geodaten, (Teil)Aktionspläne und Berichte.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40076924","since":"2006-04-06"} -->
+<!-- {"label":"§ 2","id":"NOR40215406","since":"2019-06-27","amended_by":"BGBl. II Nr. 169/2019"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung bezeichnet
@@ -35,8 +35,10 @@ language_status: "official"
 - 2. „Modellgebiet“ jenen geografischen Bereich, in dem alle schallausbreitungsrelevanten Informationen für die Berechnung und Darstellung im Berechnungsgebiet abgebildet sind,
 - 3. „(Teil)Konfliktzonenplan“ die Darstellung und Beschreibung der Gebiete, in denen die Schwellenwerte überschritten werden,
 - 4. „ruhige Fassade“ eine Fassade, an der die Lärmbelastung in einer Betrachtungshöhe von 4 m den Schwellenwert um mindestens 5 dB und die Lärmbelastung an der exponiertesten Fassade des Gebäudes um mindestens 20 dB unterschreitet,
-- 5. „besondere Schalldämmung“ eine wirksame passive Schallschutzmaßnahme kombiniert mit einer Belüftungsanlage, Schalldämmlüftern oder der Möglichkeit des Lüftens über Fenster an einer ruhigen Fassade des Gebäudes und
-- 6. „Gebäude“ ein Gebäude mit Unterkünften im Sinne des § 1 Abs. 1 Meldegesetzes 1991 (MeldeG 1991), BGBl. Nr. 9/1992 in der Fassung des BGBl. I Nr. 151/2004.
+- 5. „besondere Schalldämmung“ eine wirksame passive Schallschutzmaßnahme kombiniert mit einer Belüftungsanlage, Schalldämmlüftern oder der Möglichkeit des Lüftens über Fenster an einer ruhigen Fassade des Gebäudes,
+- 6. „Gebäude“ ein Gebäude mit Unterkünften im Sinne des § 1 Abs. 1 des Meldegesetzes 1991 (MeldeG 1991), BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
+- 7. „Einwohner und Einwohnerinnen“ Personen, die in einem Gebiet gemäß § 1 Abs. 6 MeldeG 1991 ihren Hauptwohnsitz haben, und
+- 8. „Schwellenwertlinie“ die Darstellung des jeweiligen Schwellenwertes in Strategischen (Teil-) Umgebungslärmkarten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40076925","since":"2006-04-06"} -->
@@ -55,78 +57,81 @@ definiert, wobei gilt
 (3) Als ein Jahr ist das für die Umgebungslärmemission ausschlaggebende und die Schallausbreitung durchschnittliche Kalenderjahr anzusehen. Die zugrunde gelegten Daten sollen nicht älter als drei Jahre sein.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40076926","since":"2006-04-06"} -->
+<!-- {"label":"§ 4","id":"NOR40215407","since":"2019-06-27","amended_by":"BGBl. II Nr. 169/2019"} -->
 
 **2. Abschnitt**
 **Strategische (Teil-)Umgebungslärmkarten**
 **Bewertungsmethoden für Lärmindizes**
 § 4. (1) Die Lärmindizes für Lden und Lnight für die in den Geltungsbereich des § 2 Bundes-LärmG fallenden Lärmquellen sind getrennt zu ermitteln.
-(2) Die Werte für Lden sowie Lnight werden durch folgende Methoden bestimmt:
-- 1. Umgebungslärm durch Straßenverkehr: RVS 04.02.11, ausgegeben 2006.
-- 2. Umgebungslärm durch Eisenbahnverkehr: ON-Regel 305011 – Berechnung der Schallimmission durch Schienenverkehr – Zugverkehr, Verschub- und Umschlagbetrieb, ausgegeben am 1. September 2004.
-- 3. Umgebungslärm durch zivilen Flugverkehr: ÖAL-Richtlinie Nr. 24-1 – Lärmschutz in der Umgebung von Flughäfen, Planungs- und Berechnungsgrundlagen, in der Fassung von Jänner 2004, wobei die im § 3 angeführten Beurteilungszeiträume unberührt bleiben.
-- 4. Umgebungslärm durch Aktivitäten auf Geländen für industrielle Tätigkeiten: ISO 9613-2 – Akustik – Dämpfung des Schalls bei der Ausbreitung im Freien – Teil 2: Allgemeines Berechnungsverfahren, ausgegeben am 15. Dezember 1996, oder ein vergleichbares Berechnungsverfahren, wobei geeignete Geräuschemissionsdaten (Eingabedaten) mit einer der folgenden Messmethoden zu erfassen sind:
-  - – ISO 8297 – Akustik – Bestimmung der Schallleistungspegel von Mehr-Quellen-Industrieanlagen für Zwecke der Berechnung von Schalldruckpegeln in der Umgebung – Verfahren der Genauigkeitsklasse 2, ausgegeben am 15. Dezember 1994 oder einer nationalen Ausgabe dieser Norm,
-  - – ÖNORM EN ISO 3744 – Akustik – Bestimmung der Schallleistungspegel von Geräuschquellen aus Schalldruckmessungen – Verfahren der Genauigkeitsklasse 2 für ein im Wesentlichen freies Schallfeld über einer reflektierenden Ebene, ausgegeben am 1. Mai 1996 und
-  - – ÖNORM EN ISO 3746 – Akustik – Bestimmung der Schallleistungspegel von Geräuschquellen aus Schalldruckmessungen – Hüllflächenverfahren der Genauigkeitsklasse 3 über einer reflektierenden Ebene, ausgegeben am 1. Mai 1996.
-Die Erhebung des Umgebungslärms kann zum Nachweis, dass die Schwellenwerte außerhalb der Gelände für industriellen Tätigkeiten an den exponiertesten Fassaden der Gebäude in der Umgebung nicht überschritten werden, auch durch Messung des A-bewerteten, energieäquivalenten Dauerschallpegels erfolgen. Der Immissionspunkt ist in einer Höhe von 4 m über Boden zu wählen. Reflexionen an den betroffenen Gebäuden sind zu vermeiden oder zu korrigieren. Die Messung ist bei neutralen bis ausbreitungsgünstigen meteorologischen Bedingungen durchzuführen. Aus den Messergebnissen ist der Umgebungslärm für Tag, Abend und Nacht aus den jahresdurchschnittlichen Emissionen des Geländes für industrielle Tätigkeiten zu ermitteln und daraus der Lden gemäß § 3 Abs. 1 zu bilden.
-(3) Für die Bewertung von Umgebungslärm durch Straßenverkehr, Umgebungslärm durch Eisenbahnverkehr oder Umgebungslärm durch Aktivitäten auf Geländen für industrielle Tätigkeiten nach den Berechnungsmethoden gemäß Abs. 2 ist die Meteorologiekorrektur nach Abschnitt 8 der ISO 9613-2 – Akustik – Dämpfung des Schalls bei der Ausbreitung im Freien – Teil 2: Allgemeines Berechnungsverfahren, ausgegeben am 15. Dezember 1996, zu bestimmen, wobei für das gesamte Bundesgebiet der Faktor für den meteorologischen Dämpfungskoeffizient C0 mit 0 festgelegt wird.
+(2) Die Werte für Lden sowie Lnight werden mit den in Anhang II der Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18. 07. 2002 S. 12, zuletzt geändert durch die Richtlinie (EU) 2015/996, ABl. Nr. L 168 vom 01.07.2015 S. 1, in der Fassung der Berichtigung ABl. Nr. L 5 vom 10.01.2018 S.35, beschriebenen Methoden bestimmt. Dabei sind folgende Regelwerke heranzuziehen:
+- 1. Schallemissionen durch Straßenverkehr: RVS 04.02.11, Berechnung von Schallemissionen und Lärmschutz, ausgegeben am 1. Februar 2019: Kapitel 2 (Begriffsbestimmungen), 3 (Allgemeines), 4 (Ermittlung des Schallleistungspegels), 5 (Schallpegelmessungen);
+- 2. Schallemissionen durch Eisenbahnverkehr: RVE 04.01.02, Berechnung von Schienenverkehrslärmemissionen, ausgegeben am 1. Februar 2019: Kapitel 2 (Begriffsbestimmungen), 3 (Ersatzschallquellen), 4 (Schallleistungspegel), 5 (Fahrzeugklassen), 7 (Sonstige eisenbahnbezogene Schallquellen), 9.1 Anhang 1 (Datenbank für Eisenbahnquellen), 9.2 Anhang 2 (Zusätzliche mögliche Terminologie zur Beschreibung von Fahrzeugen, Gleisen und Oberbau gemäß Richtlinie (EU) 2015/996 zur Festlegung gemeinsamer Lärmbewertungsmethoden gemäß der Richtlinie 2002/49/EG, ABl. Nr. L 168 vom 01.07.2015 S. 1, in der Fassung der Berichtigung ABl. Nr. L 5 vom 10.01.2018 S. 35);
+- 3. Umgebungslärm durch zivilen Flugverkehr: Lärmbewertungsmethoden für den Bereich Fluglärm entsprechend Kapitel 2.6 bis 2.8 der Richtlinie (EU) 2015/996, ausgegeben vom Bundesministerium für Verkehr, Innovation und Technologie am 1. Februar 2019;
+- 4. Schallemissionen durch Aktivitäten auf Geländen für industrielle Tätigkeiten: Die Modellierung der Schallquellen hat entsprechend Kapitel 2.4 der Richtlinie (EU) 2015/996 zu erfolgen. Dabei sind die realen Schallquellen mittels adäquater Schallquellen zu modellieren, die durch eine oder mehrere Punktquellen dargestellt werden, so dass die Gesamtschallleistung der realen Quelle der Summe der den einzelnen Punktquellen zugeordneten Schallleistungen entspricht. Dies hat nach den allgemeinen Regeln der Technik zu erfolgen. Dabei sind für Berechnungen der Schallausbreitung für einzelne oder für Gruppen von Quellen auf Geländen für industrielle Tätigkeiten folgende Eingangsdaten zu berücksichtigen:
+  - a) das Spektrum der abgestrahlten Schallleistungspegel in Oktavbändern,
+  - b) die Betriebszeiten (Tag, Abend, Nacht, im Jahresdurchschnitt),
+  - c) der Ort (Koordinaten x, y) und die Höhe (z) der Schallquelle,
+  - d) die Art der Schallquelle (Punkt, Linie, Fläche),
+  - e) die Abmessungen und die Ausrichtung der Schallquelle,
+  - f) die Betriebsbedingungen der Schallquelle,
+  - g) Richtverhalten der Quelle. Die Richtwirkung ist in der Berechnung als ein Faktor ΔLW,dir,xyz (x, y, z) auszudrücken, der zur Schallleistung hinzuzurechnen ist. Die Summe der Richtwirkungen über den gesamten Raum ist dabei 0,
+  - h) Geeignete Schallemissionsdaten (Eingabedaten) sind mit einer der folgenden Messmethoden zu erfassen:
+    - ha) ÖNORM ISO 8297 – Akustik – Bestimmung der Schallleistungspegel von Mehr-Quellen-Industrieanlagen für die Abschätzung von Schalldruckpegeln in der Umgebung – Verfahren der Genauigkeitsklasse 2, ausgegeben am 1. Februar 2006,
+    - hb) ÖNORM EN ISO 3744 – Akustik – Bestimmung der Schallleistungspegel von Geräuschquellen aus Schalldruckmessungen – Hüllflächenverfahren der Genauigkeitsklasse 2 für ein im Wesentlichen freies Schallfeld über einer reflektierenden Ebene, ausgegeben am 1. März 2011 und
+    - hc) ÖNORM EN ISO 3746 – Akustik – Bestimmung der Schallleistungspegel von Geräuschquellen aus Schalldruckmessungen – Hüllflächenverfahren der Genauigkeitsklasse 3 über einer reflektierenden Ebene, ausgegeben am 1. März 2011.
+- 5. Berechnung der Schallausbreitung von Straßenverkehr, Eisenbahnverkehr und Schallemissionen durch Aktivitäten auf Geländen für industrielle Tätigkeiten und Zuweisung von Lärmpegeln und Bewohnern und Bewohnerinnen zu Gebäuden: ÖAL-Richtlinie Nr. 28, Berechnung der Schallausbreitung im Freien und Zuweisung von Lärmpegeln und Bewohnern zu Gebäuden, ausgegeben am 1. Jänner 2019.
+(3) Für die Bewertung von Umgebungslärm durch Straßenverkehr, Umgebungslärm durch Eisenbahnverkehr oder Umgebungslärm durch Aktivitäten auf Geländen für industrielle Tätigkeiten nach den Berechnungsmethoden gemäß Abs. 2 ist im Rahmen der strategischen Lärmkartierung für alle Zeiträume gemäß § 3 Abs. 2 mit 100% günstigen Bedingungen in Richtung des Ausbreitungsweges zu rechnen.
 (4) Die Bewertung der Lärmindizes für strategische (Teil-)Umgebungslärmkarten hat für eine Höhe von 4 m über dem Boden zu erfolgen.
 (5) In Abs. 2 erwähnte Normen und Richtlinien können bei folgenden Stellen bezogen werden:
-- 1. RVS: Österreichische Forschungsgemeinschaft Straße-Schiene-Verkehr, Karlsgasse 5, 1040 Wien,
-- 2. ON-Regel: Österreichisches Normungsinstitut, Heinestraße 38, 1020 Wien, sowie Österreichischer Arbeitsring für Lärmbekämpfung, Sonnenhang 7, 4292 Kefermarkt,
-- 3. ÖAL-Richtlinie: Österreichischer Arbeitsring für Lärmbekämpfung, Sonnenhang 7, 4292 Kefermarkt,
-- 4. ÖNORM EN_ISO sowie ISO und ÖNORM: Österreichisches Normungsinstitut, Heinestraße 38, 1020 Wien.
+- 1. RVS: Österreichische Forschungsgesellschaft Straße-Schiene-Verkehr, Karlsgasse 5, 1040 Wien, kostenfreier Download der nach Abs. 2 rechtsverbindlichen Kapitel und Verkauf unter www.recht.fsv.at,
+- 2. RVE: Österreichische Forschungsgesellschaft Straße-Schiene-Verkehr, Karlsgasse 5, 1040 Wien, kostenfreier Download der nach Abs. 2 rechtsverbindlichen Kapitel und Verkauf unter www.recht.fsv.at,
+- 3. ÖAL-Richtlinie: Österreichischer Arbeitsring für Lärmbekämpfung, Spittelauer Lände 5, 1090 Wien. Kostenfreier Download unter www.oal.at,
+- 4. ÖNORM EN ISO sowie ISO: Austrian Standards plus GmbH, Heinestraße 38, 1020 Wien,
+- 5. Umgebungslärm durch zivilen Flugverkehr: Lärmbewertungsmethoden für den Bereich Fluglärm entsprechend Kapitel 2.6 bis 2.8 der Richtlinie (EU) 2015/996 ausgegeben am 1. Februar 2019: Bundesministerium für Verkehr, Innovation und Technologie, Radetzkystraße 2, 1030 Wien. Kostenfreier Download unter www.bmvit.gv.at.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40076927","since":"2006-04-06"} -->
+<!-- {"label":"§ 5","id":"NOR40215408","since":"2019-06-27","amended_by":"BGBl. II Nr. 169/2019"} -->
 
 **Darstellung der strategischen (Teil-)Umgebungslärmkarten**
-§ 5. (1) Die Darstellung der strategischen (Teil-)Umgebungslärmkarten hat entweder in dem Koordinatensystem „Militär-Geographisches Institut (MGI)“ und der Gauß-Krüger-Projektion unter Berücksichtigung der Meridiane 28, 31 oder 34 Grad östlich von Ferro oder dem Koordinatensystem „WGS84“ und der UTM-Projektion unter Berücksichtigung der Zonen 32 und 33 (9 Grad und 15 Grad östlich von Greenwich) zu erfolgen.
-(2) Die Pegelbereiche sind in der strategischen (Teil-)Umgebungslärmkarte mittels Farbdarstellung gemäß den Festlegungen in Anlage 1 ersichtlich zu machen.
-(3) Sofern das gemäß § 4 Abs. 2 jeweils anzuwendende Berechnungsverfahren keine detaillierten Angaben enthält, ist folgendermaßen vorzugehen:
-- 1. Es ist in einem Raster von 5 m x 5 m zu rechnen. Sofern die Ausbreitungsbedingungen dies zulassen (freie Schallausbreitung), kann der Ermittlungsraster auf 10 m x 10 m erweitert werden. Unter denselben Voraussetzungen kann der Ermittlungsrechenraster außerhalb von Ballungsräumen bei Entfernungen von über einem Kilometer von der Lärmquelle auf 25 m x 25 m erweitert werden. Der Rasterursprung liegt im Nullpunkt des durch die jeweilige Projektion definierten Meridianstreifens (Gauß-Krüger: Meridian 28, 31 und 34; UTM: Zone 32, 33).
-- 2. Bauliche Anlagen sind als Hindernisse im Schallausbreitungsweg zu berücksichtigen. Abschirmende sowie reflektierende Eigenschaften sind in der Berechnung zu berücksichtigen, wobei zumindest die Reflexionen 1. Ordnung relevant sind. Bei Gebäuden ist mit einem Reflexionskoeffizienten von 0,8 zu rechnen. Als Gebäudehöhe ist, sofern nicht genauere Daten vorhanden sind, die jeweilige Traufenhöhe heranzuziehen. Eine vereinfachte Berechnung über die Dämpfungsterme für Bebauung ist nicht zulässig.
-- 3. Für die Ermittlung der Lärmindizes an der Fassade sind in einer Höhe von 4 m an der Abwicklung der Fassade des jeweiligen Gebäudes Rechenpunkte im Abstand von 3 m zueinander anzuordnen. An diesen Punkten ist die Reflexion an der Fassade selbst nicht zu berücksichtigen, wohl aber die Reflexion an anderen Fassaden oder reflektierenden Objekten.
-- 4. Die Dämpfungseigenschaft des Bodens kann, sofern für größere zusammenhängende Gebiete mit ähnlicher Oberflächenstruktur keine wirklichkeitsnäheren Daten vorliegen, durch einen mittleren Bodenfaktor G = 0,6 beschrieben werden. Fahrbahnbereiche sowie auf Grund ihrer Breite schalltechnisch relevante Gewässer sind mit der Bodeneigenschaft „akustisch hart“ (Bodenfaktor G = 0) abzubilden. Entsprechend der Anzahl der Fahrbahnen und dem Straßentyp kann dabei mit Regelquerschnitten modelliert werden. Bei der Berechnung der Schallausbreitung im selben Berechnungsgebiet sind für die in den Geltungsbereich des § 2 Bundes-LärmG fallenden Lärmquellen jeweils die gleichen Gelände- und Bodeneigenschaften einzusetzen; dabei ist auf etwaige diesbezügliche Festlegungen der Länder im Zusammenhang mit deren Erstellung strategischer Umgebungslärmkarten Bedacht zu nehmen.
-- 5. Aus den Rechenergebnissen in den Rasterpunkten wird für die planliche Darstellung durch Interpolation die Lage der Punkte des dargestellten Lärmindizes in 5 dB-Stufen auf den Rasterlinien ermittelt. Die Linien der Lärmindizes in 5 dB-Stufen werden durch Verbindung dieser Punkte unter Anwendung eines geeigneten mathematischen Glättungsverfahrens ermittelt und sind in der strategischen (Teil-)Umgebungslärmkarte von einschließlich 55 dB bis 75 dB für den Lden und von einschließlich 45 dB bis 70 dB für den Lnight darzustellen. Im Falle des Schienenverkehrslärms und des Umgebungslärms durch Aktivitäten auf Geländen für industrielle Tätigkeiten ist der Lnight zwischen einschließlich 50 dB und 70 dB darzustellen. Die Verbindung der Punkte hat nicht linear zu erfolgen, sondern interpolierend mit stetigem Tangentenverlauf. Zur Interpolation ist ein Polynom 3. Grades zu verwenden. Die Darstellung des Umgebungslärms durch Aktivitäten auf Geländen für industrielle Tätigkeiten ist nur außerhalb des Betriebsgeländes erforderlich.
-- 6. Verkehrsbedingte Schallquellen außerhalb des Berechnungsgebietes eines Ballungsraumes sind insoweit in das Modellgebiet einzubeziehen, als sie bei ungehinderter Schallausbreitung über Boden einen Immissionsbeitrag am Rand des Berechnungsgebietes von mehr als 35 dB erzeugen. Für eine in den Ballungsraum führende Hauptverkehrsstraße, Eisenbahnstrecke oder Straßenbahnstrecke ist diese Bedingung erfüllt, wenn die außerhalb der Ballungsraumgrenze zu berücksichtigende Länge dieser Strecke nach den in Anlage 2 festgelegten Kriterien bestimmt wird.
-(4) Die Zuordnung von Gebäuden, Wohnungen, Schulen, Kindergärten oder Krankenanstalten in die jeweilige Pegelklasse hat nach dem höchsten Wert des Lärmindex an der Fassade zu erfolgen.
-(5) Die Darstellung der strategischen (Teil-)Umgebungslärmkarten hat elektronisch zu erfolgen. Die Farbskala mit den Pegelbereichen gemäß Anlage 1 ist jedenfalls am Bildschirm abzubilden. Eine Darstellung eines Längenmaßstabes ist dazu am Bildschirm abzubilden. Die Angabe von Schallpegeln für einzelne Punkte innerhalb der Karte hat ausschließlich als unterer und oberer Wert der Pegelklasse zu erfolgen. Straßennamen sowie allenfalls Namen markanter Punkte sind in die Karten einzutragen. Sollte zusätzlich eine andere Darstellungsform erforderlich sein, so hat diese im Maßstab 1:25 000, 1:10 000, oder 1:5 000 zu erfolgen. Für strategische (Teil-) Umgebungslärmkarten für Umgebungslärm durch Aktivitäten auf Geländen für industrielle Tätigkeiten kann diese Darstellung auch im Maßstab 1:1 000 erfolgen.
-(6) Bei einem Ausdruck der strategischen (Teil-)Umgebungslärmkarte ist für die Darstellung der Farben das Farbsystem Pantone gemäß Anlage 1 zu verwenden.
-(7) Auf der strategischen (Teil-)Umgebungslärmkarte können auch frühere oder vorhersehbare Umgebungslärmsituationen dargestellt werden. Daneben ist in Ballungsräumen anzugeben, welchen Einfluss Hauptverkehrstraßen, Haupteisenbahnstrecken und Flughäfen auf den Lärmpegel haben.
+§ 5. (1) Die Pegelbereiche sind in der strategischen (Teil-)Umgebungslärmkarte mittels Farbdarstellung gemäß den Festlegungen in Anlage 1 ersichtlich zu machen.
+(2) Sofern das gemäß § 4 Abs. 2 jeweils anzuwendende Berechnungsverfahren keine detaillierten Angaben enthält, ist folgendermaßen vorzugehen:
+- 1. Es ist in einem Raster von 5 m x 5 m zu rechnen. Bei der Berechnung von Umgebungslärm durch Eisenbahnverkehr kann der Ermittlungsraster auf 10 m x 10 m erweitert werden. Bei der Berechnung von Umgebungslärm durch Flugverkehr ist ein Raster von 50 m x 50 m anzuwenden. Der Rasterursprung liegt im Nullpunkt des durch die jeweilige Projektion definierten Meridianstreifens (Gauß-Krüger: Meridian 28, 31 und 34).
+- 2. Die Ermittlung der Schallimmission hat in einer Höhe von 4 m zu erfolgen. An Fassadenpunkten ist die Reflexion an der Fassade selbst nicht zu berücksichtigen, wohl aber die Reflexion an anderen Fassaden oder reflektierenden Objekten.
+- 3. Bei der Berechnung der Schallausbreitung im selben Berechnungsgebiet sind für die in den Geltungsbereich des § 2 Bundes-LärmG fallenden Lärmquellen jeweils die gleichen Gelände- und Bodeneigenschaften einzusetzen; dabei ist auf etwaige diesbezügliche Festlegungen der Länder im Zusammenhang mit deren Erstellung strategischer Umgebungslärmkarten Bedacht zu nehmen.
+- 4. Aus den Rechenergebnissen in den Rasterpunkten wird für die planliche Darstellung durch Interpolation die Lage der Punkte des dargestellten Lärmindizes in 5-dB-Stufen auf den Rasterlinien ermittelt. Die Linien der Lärmindizes in 5-dB-Stufen werden durch Verbindung dieser Punkte ermittelt und sind in der strategischen (Teil-)Umgebungslärmkarte von einschließlich 55 dB bis 75 dB für den Lden und von einschließlich 45 dB bis 70 dB für den Lnight darzustellen. Im Falle des Schienenverkehrslärms und des Umgebungslärms durch Aktivitäten auf Geländen für industrielle Tätigkeiten ist der Lnight zwischen einschließlich 50 dB und 70 dB darzustellen. Die Darstellung des Umgebungslärms durch Aktivitäten auf Geländen für industrielle Tätigkeiten ist zumindest außerhalb des Betriebsgeländes erforderlich.
+- 5. Verkehrsbedingte Schallquellen außerhalb des Berechnungsgebietes eines Ballungsraumes sind insoweit in das Modellgebiet einzubeziehen, als sie bei ungehinderter Schallausbreitung über Boden einen Immissionsbeitrag am Rand des Berechnungsgebietes von mehr als 35 dB erzeugen. Für eine in den Ballungsraum führende Hauptverkehrsstraße, Eisenbahnstrecke oder Straßenbahnstrecke ist diese Bedingung erfüllt, wenn die außerhalb der Ballungsraumgrenze zu berücksichtigende Länge dieser Strecke nach den in Anlage 2 festgelegten Kriterien bestimmt wird.
+(3) Die Darstellung der strategischen (Teil-)Umgebungslärmkarten hat elektronisch zu erfolgen. Die Farbskala mit den Pegelbereichen gemäß Anlage 1 ist jedenfalls abzubilden. Eine Darstellung eines Längenmaßstabes ist dazu am Bildschirm abzubilden. Die Angabe von Schallpegeln für einzelne Punkte innerhalb der Karte hat ausschließlich als unterer und oberer Wert der Pegelklasse zu erfolgen. Straßennamen sowie allenfalls Namen markanter Punkte sind in die Karten einzutragen.
+(4) Bei einem Ausdruck der strategischen (Teil-)Umgebungslärmkarte ist für die Darstellung der Farben das Farbsystem Pantone gemäß Anlage 1 zu verwenden.
+(5) Auf der strategischen (Teil-)Umgebungslärmkarte können auch frühere oder vorhersehbare Umgebungslärmsituationen dargestellt werden. Daneben ist in Ballungsräumen anzugeben, welchen Einfluss Hauptverkehrstraßen, Haupteisenbahnstrecken und Flughäfen auf den Lärmpegel haben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40076928","since":"2006-04-06"} -->
+<!-- {"label":"§ 6","id":"NOR40215409","since":"2019-06-27","amended_by":"BGBl. II Nr. 169/2019"} -->
 
-**Angabe der betroffenen Einwohner**
-§ 6. (1) Für Gebiete der strategischen (Teil-)Umgebungslärmkarten ist die geschätzte Anzahl der Wohnungen, der Schulen, der Kindergärten, der Krankenanstalten und die geschätzte Anzahl der Einwohner anzugeben, die im dargestellten Gebiet gemäß § 1 Abs. 6 des MeldeG 1991 ihren Wohnsitz haben, bezüglich derer der auf ganze Zahlen gerundete
-Lden
-- – 55 – 59 dB,
-- – 60 – 64 dB,
-- – 65 – 69 dB,
-- – 70 – 74 dB sowie
-- – ≥ 75 dB
-an der am stärksten lärmbelasteten Fassade beträgt.
-(2) Für Gebiete der strategischen (Teil-)Umgebungslärmkarten ist die geschätzte Anzahl der Wohnungen, der Schulen, der Kindergärten, der Krankenanstalten und die geschätzte Anzahl der Einwohner anzugeben, die im dargestellten Gebiet gemäß § 1 Abs. 6 des MeldeG 1991 ihren Wohnsitz haben, bezüglich derer der auf ganze Zahlen gerundete
-Lnight
-- – 50 – 54 dB,
-- – 55 – 59 dB,
-- – 60 – 64 dB,
-- – 65 – 69 dB sowie
-- – ≥ 70 dB
-an der am stärksten lärmbelasteten Fassade beträgt.
-Sofern Auswertungen verfügbar sind, kann auch die geschätzte Zahl der Einwohner für den Bereich Lnight 45-49 dB angegeben werden.
-(3) Für Gebiete der strategischen (Teil-)Umgebungslärmkarten außerhalb von Ballungsräumen ist zusätzlich aufgeschlüsselt nach Gemeinden die auf die zweite Nachkommastelle gerundete Fläche in km2, bezüglich derer der auf ganze Zahlen gerundete Lden
-- – 55 – 64 dB,
-- – 65 – 74 dB,
-- – ≥ 75 dB
-beträgt, anzugeben. In diesem Zusammenhang ist auch die geschätzte Anzahl der in diesen Gebieten gelegenen Wohnungen anzugeben.
-(4) Die Angaben der Anzahl der Einwohner, der Wohnungen, der Schulen, der Kindergärten und der Krankenanstalten und der Fläche gemäß Abs. 1 bis 3 hat getrennt für Umgebungslärm durch Verkehr auf Hauptverkehrsstraßen, Eisenbahnstrecken, Flughäfen sowie für Umgebungslärm von Geländen für industrielle Tätigkeiten zu erfolgen. Die Angaben haben aufgeschlüsselt nach Gemeinden zu erfolgen.
+**Angabe der betroffenen Einwohner und Einwohnerinnen**
+§ 6. (1) Für Gebiete der strategischen (Teil-)Umgebungslärmkarten ist die geschätzte Anzahl der Wohnungen, der Schulen, der Krankenanstalten und die geschätzte Anzahl der Einwohner und Einwohnerinnen anzugeben, für die der Lden an der Fassade in folgenden Wertebereichen liegt:
+55 dB ≤ Lden 60 dB
+60 dB ≤ Lden 65 dB
+65 dB ≤ Lden 70 dB
+70 dB ≤ Lden 75 dB
+75 dB ≤ Lden
+(2) Für Gebiete der strategischen (Teil-)Umgebungslärmkarten ist die geschätzte Anzahl der Wohnungen, der Schulen, der Krankenanstalten und die geschätzte Anzahl der Einwohner und Einwohnerinnen anzugeben, für die der Lnight an der Fassade in folgenden Wertebereichen liegt:
+50 dB ≤ Lnight 55 dB
+55 dB ≤ Lnight 60 dB
+60 dB ≤ Lnight 65 dB
+65 dB ≤ Lnight 70 dB
+70 dB ≤ Lnight
+Sofern Auswertungen verfügbar sind, kann auch die geschätzte Zahl der Einwohner und Einwohnerinnen für den Bereich 45 dB ≤ Lnight 50 dB angegeben werden.
+(2a) Die Zuordnung von Wohnungen, Schulen oder Krankenanstalten in die jeweilige Pegelklasse für die Ermittlung der Anzahl nach Abs. 1 und 2 hat nach der am stärksten lärmbelasteten Fassade zu erfolgen. Für Schallemissionen durch Straßenverkehr, Eisenbahnverkehr und durch Aktivitäten auf Geländen für industrielle Tätigkeiten hat die Zuordnung der Einwohner und Einwohnerinnen entsprechend § 4 Abs. 2 Z 5 zu erfolgen. Für die Schallemissionen durch Flugverkehr hat die Zuordnung der Einwohner und Einwohnerinnen durch Verschneidung der Wohnobjekte mit den entsprechenden Lärmzonen zu erfolgen.
+(3) Für Gebiete der strategischen (Teil-)Umgebungslärmkarten ist zusätzlich aufgeschlüsselt nach Gemeinden die auf die zweite Nachkommastelle gerundete Fläche in km2 anzugeben, für die der Lden in folgenden Wertebereichen liegt:
+55 dB ≤ Lden 65 dB
+65 dB ≤ Lden 75 dB
+75 dB ≤ Lden
+Zusätzlich ist je Gemeinde die geschätzte Anzahl der in diesen Gebieten gelegenen Wohnungen anzugeben.
+(4) Die Angaben der Anzahl der Einwohner, der Wohnungen, der Schulen und der Krankenanstalten und der Fläche gemäß Abs. 1 bis 3 hat getrennt für Umgebungslärm durch Verkehr auf Hauptverkehrsstraßen, Eisenbahnstrecken, Flughäfen sowie für Umgebungslärm von Geländen für industrielle Tätigkeiten zu erfolgen. Die Angaben haben aufgeschlüsselt nach Gemeinden zu erfolgen.
 (5) Sofern Auswertungen verfügbar sind, kann zusätzlich angegeben werden, wie viele Personen innerhalb der oben angeführten Geräuschpegelkategorien in Gebäuden
 - 1. mit besonderer Schalldämmung sowie
 - 2. mit einer ruhigen Fassade
-wohnen. Bei der Zuordnung von Personen in Gebäuden mit einer ruhigen Fassade sind alle Bewohner des Gebäudes zu zählen.
+wohnen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40076929","since":"2006-04-06"} -->
@@ -135,10 +140,10 @@ wohnen. Bei der Zuordnung von Personen in Gebäuden mit einer ruhigen Fassade si
 § 7. Alle Datenquellen sind unter Angabe der für die Herausgabe der Daten verantwortlichen Stelle und des Bezugszeitpunktes (Bezugszeitraumes) der Daten aufzulisten. Das für die Berechnung verwendete EDV-Programm ist anzugeben.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40076930","since":"2006-04-06"} -->
+<!-- {"label":"§ 8","id":"NOR40215410","since":"2019-06-27","amended_by":"BGBl. II Nr. 169/2019"} -->
 
 **Schwellenwerte und (Teil-)Konfliktzonenpläne**
-§ 8. (1) (Teil-)Konfliktzonenpläne bilden einen Bestandteil der strategischen (Teil-) Umgebungslärmkarten. Sie weisen jene geografischen Bereiche aus, in denen die Schwellenwerte überschritten werden. Für die Darstellung der Differenz von Immissionspegel und Schwellenwert ist die Farbskala gemäß Anlage 3 zu verwenden.
+§ 8. (1) Schwellenwertlinien bilden einen Bestandteil der strategischen (Teil-)Umgebungslärmkarten. Sie stellen die jeweiligen Schwellenwerte in den Umgebungslärmkarten dar. Werden (Teil-) Konfliktzonenpläne verwendet, ist für die Darstellung der Differenz von Immissionspegel und Schwellenwert die Farbskala gemäß Anlage 3 zu verwenden.
 (2) Grundsätzlich gelten folgende Schwellenwerte:
 - 1. für durch Verkehr auf Hauptverkehrstraßen verursachten Lärm ein Lden von 60 dB und ein Lnight von 50 dB,
 - 2. für durch Verkehr auf Eisenbahnstrecken verursachten Lärm ein Lden von 70 dB und ein Lnight von 60 dB,
@@ -146,13 +151,13 @@ wohnen. Bei der Zuordnung von Personen in Gebäuden mit einer ruhigen Fassade si
 - 4. für durch Aktivitäten auf Geländen für industrielle Tätigkeiten verursachten Lärm ein Lden von 55 dB und ein Lnight von 50 dB.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40076931","since":"2006-04-06"} -->
+<!-- {"label":"§ 9","id":"NOR40215411","since":"2019-06-27","amended_by":"BGBl. II Nr. 169/2019"} -->
 
 **3. Abschnitt**
 **(Teil)Aktionspläne**
 **Maßnahmen in (Teil)Aktionsplänen**
 § 9. (1) Die (Teil)Aktionspläne sind auf Grundlage der strategischen (Teil) Umgebungslärmkarten auszuarbeiten. Bei der Ausarbeitung der Aktionspläne ist das gesamte gemäß der strategischen Umgebungslärmkarten lärmbelastete Gebiet zu betrachten.
-(2) Der Detaillierungsgrad der Bearbeitung ist so zu wählen, dass die Wirkung der Maßnahmen, die Kosten der Realisierung und die Anzahl der entlasteten Personen möglich ist.
+(2) Der Detaillierungsgrad der Bearbeitung ist so zu wählen, dass eine Abschätzung der Wirkung der Maßnahmen, der Kosten der Realisierung und der Anzahl der entlasteten Personen möglich ist.
 (3) Für den Fall einer Überschreitung der Schwellenwerte haben die (Teil) Aktionspläne Maßnahmen zur Regelung von Lärmproblemen und von Lärmauswirkungen, erforderlichenfalls einschließlich Maßnahmen zur Lärmminderung und zum Schutz ruhiger Gebiete zu enthalten. Nach entsprechenden Konsultation mit den jeweils betroffenen Ländern können auch in den Zuständigkeitsbereich der Länder bzw. Gemeinden fallende Maßnahmen aufgenommen werden. Als Maßnahmen kommen insbesondere
 - 1. Maßnahmen in der Verkehrs- und Infrastrukturplanung,
 - 2. Maßnahmen zu Verkehrsfluss und Infrastrukturbetrieb,
@@ -164,7 +169,7 @@ wohnen. Bei der Zuordnung von Personen in Gebäuden mit einer ruhigen Fassade si
 (4) Die Maßnahmen sind tunlichst so zu setzen, dass sie gegebenenfalls auch vor Lärm aus sonstigen Quellen schützen, um so ihre Wirksamkeit zu erhöhen und den Kosten-Nutzen-Effekt zu steigern.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40076932","since":"2006-04-06"} -->
+<!-- {"label":"§ 10","id":"NOR40215412","since":"2019-06-27","amended_by":"BGBl. II Nr. 169/2019"} -->
 
 **Anforderungen an (Teil)Aktionspläne**
 § 10. (Teil)Aktionspläne haben mindestens folgende Angaben und Unterlagen zu enthalten:
@@ -181,55 +186,54 @@ wohnen. Bei der Zuordnung von Personen in Gebäuden mit einer ruhigen Fassade si
 - 11. die langfristige Strategie zum Schutz vor Umgebungslärm,
 - 12. verfügbare Informationen zu den Finanzmitteln bzw. Ergebnisse von Kostenwirksamkeitsanalysen oder Kosten-Nutzen-Analysen,
 - 13. die geplanten Bestimmungen für die Bewertung der Durchführung und der Ergebnisse des (Teil) Aktionsplans,
-- 14. eine kurze Zusammenfassung des (Teil)Aktionsplans von nicht mehr als fünf Seiten und
-- 15. eine Schätzung der durch die jeweils konkret vorgesehenen Maßnahmen voraussichtlich erzielten Reduktion der Anzahl der von Umgebungslärm belasteten Personen.
+- 14. eine kurze Zusammenfassung der Angaben gemäß Z 1 bis 13 für die Berichterstattung an die Europäische Kommission und
+- 15. soweit verfügbar, eine Schätzung der durch die jeweils konkret vorgesehenen Maßnahmen voraussichtlich erzielten Reduktion der Anzahl der von Umgebungslärm belasteten Personen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40076933","since":"2006-04-06"} -->
+<!-- {"label":"§ 11","id":"NOR40215413","since":"2019-06-27","amended_by":"BGBl. II Nr. 169/2019"} -->
 
 **4. Abschnitt**
 **Ballungsräume**
-§ 11. (1) Als Ballungsraum mit mehr als 250 000 Einwohnern ist anzusehen:
-Ballungsraum Wien: Gemeindegebiete von Wien, Perchtoldsdorf, Brunn am Gebirge, Wiener Neudorf, Maria Enzersdorf und Mödling.
-(2) Als Ballungsraum ist anzusehen:
-- a. Ballungsraum Graz: Gemeindegebiet von Graz
-- b. Ballungsraum Linz: Gemeindegebiete von Linz und Traun
-- c. Ballungsraum Salzburg: Gemeindegebiet der Stadt Salzburg
-- d. Ballungsraum Innsbruck: Gemeindegebiete von Innsbruck und Völs bis zu einer Seehöhe von 800 m.
+§ 11. Als Ballungsräume sind anzusehen:
+- 1. Ballungsraum Wien: Gemeindegebiete von Wien, Perchtoldsdorf, Brunn am Gebirge, Wiener Neudorf, Maria Enzersdorf und Mödling,
+- 2. Ballungsraum Graz: Gemeindegebiet von Graz,
+- 3. Ballungsraum Linz: Gemeindegebiete von Linz, Traun und Leonding,
+- 4. Ballungsraum Salzburg: Gemeindegebiet der Stadt Salzburg und
+- 5. Ballungsraum Innsbruck: Gemeindegebiete von Innsbruck, Völs und Rum bis zu einer Seehöhe von 800 m.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40076934","since":"2006-04-06"} -->
+<!-- {"label":"§ 12","id":"NOR40215414","since":"2019-06-27","amended_by":"BGBl. II Nr. 169/2019"} -->
 
 **5. Abschnitt**
 **Elektronische Datenformate für die Übermittlung der strategischen (Teil-) Umgebungslärmkarten, Geodaten, (Teil-)Aktionspläne und Berichte**
-§ 12. (1) Die strategischen (Teil-)Umgebungslärmkarten und die Geodaten sind dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft entweder in Form einer ESRI Shape-Datei oder im MapInfo Exchange-Format zugänglich zu machen sowie als Bericht zu übermitteln. Die Linien gemäß § 5 Abs. 3 Z 5 sind dabei für jede Pegelklasse in getrennten Layern darzustellen. Für jeden Rasterpunkt der strategischen (Teil-)Umgebungslärmkarte sind dabei die Lärmindizes Lden sowie Lnight anzugeben.
-(2) (Teil-)Aktionspläne und Berichte über die mit der Ausarbeitung der strategischen (Teil-) Umgebungslärmkarten gemäß § 4 bis § 8 in Zusammenhang stehenden Mindestinformationen sind dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft elektronisch in einem bearbeitbaren Format zugänglich zu machen sowie zu übermitteln. Dabei sind, soweit vorhanden, vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft elektronisch zur Verfügung gestellte Formatvorlagen zu verwenden.
+§ 12. (1) Die strategischen (Teil-)Umgebungslärmkarten und die für die Darstellung der strategischen Lärmkarten erforderlichen Geodaten sind dem Bundesministerium für Nachhaltigkeit und Tourismus in Form einer Shape-Datei in der Gauß-Krüger Projektion Meridian 28, 31 und 34 zugänglich zu machen sowie als Bericht zu übermitteln. Die Linien gemäß § 5 Abs. 2 Z 4 sind dabei für jede Pegelklasse in getrennten Layern darzustellen. Für jeden Rasterpunkt der strategischen (Teil-) Umgebungslärmkarte sind dabei die Lärmindizes Lden sowie Lnight anzugeben.
+(2) (Teil-)Aktionspläne und Berichte über die mit der Ausarbeitung der strategischen (Teil-) Umgebungslärmkarten gemäß § 4 bis § 8 in Zusammenhang stehenden Mindestinformationen sind dem Bundesministerium für Nachhaltigkeit und Tourismus elektronisch in einem bearbeitbaren Format zugänglich zu machen sowie zu übermitteln. Dabei sind, soweit vorhanden, vom Bundesministerium für Nachhaltigkeit und Tourismus elektronisch zur Verfügung gestellte Strukturvorlagen zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40076935","since":"2006-04-06"} -->
+<!-- {"label":"§ 13","id":"NOR40215415","since":"2019-06-27","amended_by":"BGBl. II Nr. 169/2019"} -->
 
 **6. Abschnitt**
 **Schlussbestimmung**
-**Bezugnahme auf Rechtsakte der Europäischen Gemeinschaft**
-§ 13. Durch diese Verordnung werden die Anhänge I bis VI der Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18. 07. 2002 S. 12 umgesetzt.
+**Bezugnahme auf Rechtsakte der Europäischen Union**
+§ 13. Durch diese Verordnung werden die Anhänge I bis VI der Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18. 07. 2002 S. 12, zuletzt geändert durch die Richtlinie (EU) 2015/996, ABl. Nr. L 168 vom 01.07.2015 S. 1 in der Fassung der Berichtigung, ABl. Nr. L 5 vom 10.01.2018 S. 35, umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40076936","since":"2006-04-06"} -->
+<!-- {"label":"Anl. 1","id":"NOR40215416","since":"2019-06-27","amended_by":"BGBl. II Nr. 169/2019"} -->
 
 **Anlage 1**
 **Farbdarstellung einzelner Pegelbereiche**
 | Lärmzone [dB] | Farbe |
 | RGB (Rot-Grün-Blau-Farbwert) | Pantone |
 | 35 | Hellgrün | 85 – 190 – 71 | 360 C |
-| 35 bis 39 | Grün | 0 – 114 – 41 | 356 C |
-| 40 bis 44 | Dunkelgrün | 15 – 77 – 42 | 357 C |
-| 45 bis 49 | Gelb | 228 – 228 – 0 | 395 C |
-| 50 bis 54 | Ocker | 171 – 162 – 0 | 398 C |
-| 55 bis 59 | Orange | 255 – 95 – 0 | 165 C |
-| 60 bis 64 | Zinnober | 219 – 12 – 65 | 199 C |
-| 65 bis 69 | Karminrot | 174 – 0 – 95 | 227 C |
-| 70 bis 74 | Violett | 146 – 73 – 158 | 258 C |
-| 75 bis 79 | Blau | 79 – 31 – 145 | 267 C |
+| 35 bis 40 | Grün | 0 – 114 – 41 | 356 C |
+| 40 bis 45 | Dunkelgrün | 15 – 77 – 42 | 357 C |
+| 45 bis 50 | Gelb | 228 – 228 – 0 | 395 C |
+| 50 bis 55 | Ocker | 171 – 162 – 0 | 398 C |
+| 55 bis 60 | Orange | 255 – 95 – 0 | 165 C |
+| 60 bis 65 | Zinnober | 219 – 12 – 65 | 199 C |
+| 65 bis 70 | Karminrot | 174 – 0 – 95 | 227 C |
+| 70 bis 75 | Violett | 146 – 73 – 158 | 258 C |
+| 75 bis 80 | Blau | 79 – 31 – 145 | 267 C |
 | ≥ 80 | Dunkelblau | 33 – 18 – 101 | 274 C |
 
 ## Anl. 2
@@ -247,15 +251,15 @@ Der Abstand ist mit mindestens 500 m festzulegen, größere Abstände als 3 km s
 Abbildung 1: Bestimmung der zu berücksichtigenden Länge eines Hauptverkehrsträgers.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40076938","since":"2006-04-06"} -->
+<!-- {"label":"Anl. 3","id":"NOR40215417","since":"2019-06-27","amended_by":"BGBl. II Nr. 169/2019"} -->
 
 **Anlage 3**
 **Farbdarstellung des (Teil-)Konfliktzonenplans**
 | Farbe |
 | Pegeldifferenz [dB] | RGB (Rot-Grün-Blau-Farbwert) | Pantone |
 | -5 | Hellgrün | 85 – 190 – 71 | 360 C |
-| -5 bis -1 | Grün | 0 – 114 – 41 | 356 C |
-| 0 bis 4 | Ocker | 171 – 162 – 0 | 398 C |
-| 5 bis 9 | Orange | 255 – 95 – 0 | 165 C |
-| 10 bis 14 | Zinnober | 219 – 12 – 65 | 199 C |
+| -5 bis 0 | Grün | 0 – 114 – 41 | 356 C |
+| 0 bis 5 | Ocker | 171 – 162 – 0 | 398 C |
+| 5 bis 10 | Orange | 255 – 95 – 0 | 165 C |
+| 10 bis 15 | Zinnober | 219 – 12 – 65 | 199 C |
 | ≥ 15 | Violett | 146 – 73 – 158 | 258 C |
