@@ -599,7 +599,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (2) Erzeuger und Arzneimittelgroßhändler, denen für das Jahr 1997 eine Bewilligung gemäß § 2 der Suchtgiftverordnung, BGBl. Nr. 390/1979, erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis 31. Jänner 1998 in dreifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung oder Umwandlung von Suchtgift im Jahr 1997 gemäß § 6 der Verordnung BGBl. Nr. 390/1979 vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40198771","since":"2017-10-31","amended_by":"BGBl. II Nr. 292/2017"} -->
+<!-- {"label":"§ 35","id":"NOR40215400","since":"2019-06-27","amended_by":"BGBl. II Nr. 167/2019"} -->
 
 § 35. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 390/1979, zuletzt geändert durch die Verordnung BGBl. II Nr. 177/1997, außer Kraft.
@@ -613,9 +613,10 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (10) § 21 Abs. 1 zweiter Satz, § 22 Abs. 1 und § 35 Abs. 11 in der Fassung der Verordnung BGBl. II Nr. 242/2014 treten mit 1. Oktober 2014 in Kraft. Der Anhang IV.1. in der Fassung der Verordnung BGBl. II Nr. 242/2014 tritt mit 1. Jänner 2015 in Kraft.
 (11) Das vom Bundesministerium für Gesundheit gemäß § 22 in der Fassung der Verordnung BGBl. II Nr. 357/2012 aufgelegte Formblatt für die Substitutionsverschreibung behält auch nach Inkrafttreten dieser Verordnung bis zum Ablauf des 31. März 2015 seine Gültigkeit und kann bis zu diesem Zeitpunkt für Verschreibung gemäß § 21 verwendet werden.
 (12) Die Überschrift des § 23a, § 23a Abs. 1 und 3, § 23b, § 23c, § 23e Abs. 2 bis 4 und 6, § 23f Abs. 2, § 23g Abs. 1, 1a, 1b, 1c und 3 in der Fassung der Verordnung BGBl. II Nr. 292/2017 treten mit 01. Jänner 2018 in Kraft. § 23a Abs. 4 bis 6, § 23e Abs. 1 letzter Satz, § 23f Abs. 2 und 4, § 23g Abs. 3 sowie Anhang VI in der Fassung der Verordnung BGBl. II Nr. 257/2015 treten mit Ablauf des 31. Dezember 2017 außer Kraft. § 8 Abs. 2a, § 23, § 23h Abs. 1, 2 und 3 sowie die Anhänge I, II und IV treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 292/2017 in Kraft. § 23 Abs. 2 und § 23h Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 257/2015 treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 292/2017 außer Kraft.
+(13) Die Anhänge I.1.b., I.2., IV.1., V.1. und V.2. in der Fassung der Verordnung BGBl. II Nr. 167/2019 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40198772","since":"2017-10-31","amended_by":"BGBl. II Nr. 292/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40215401","since":"2019-06-27","amended_by":"BGBl. II Nr. 167/2019"} -->
 
 **Anhang I**
 **I.1. Stoffe und Zubereitungen gemäß § 2 Abs. 1 Suchtmittelgesetz:**
@@ -643,6 +644,7 @@ Acetyl-alpha-methylfentanyl
 Acetylfentanyl
 Acetylmethadol
 Acryloylfentanyl
+AH-7921
 Alfentanil
 Allylprodin
 Alphacetylmethadol
@@ -661,6 +663,7 @@ Betameprodin
 Betamethadol
 Betaprodin
 Bezitramid
+Butyrfentanyl
 Carfentanil
 Clonitazen
 Cocain
@@ -687,6 +690,7 @@ Etonitazen
 Etorphin
 Etoxeridin
 Fentanyl
+4-Fluoroisobutyrfentanyl, 4-FIBF, pFIBF
 Furanylfentanyl
 Furethidin
 Heroin, Diacetylmorphin
@@ -716,6 +720,7 @@ Morphin
 Morphinmethobromid und andere quartäre Salze des Morphins
 Morphin-N-oxid
 MPPP
+MT-45
 Myrophin
 Nicomorphin
 Noracymethadol
@@ -723,6 +728,7 @@ Norlevorphanol
 Normethadon
 Normorphin
 Norpipanon
+Ocfentanil
 Oripavin
 Oxycodon
 Oxymorphon
@@ -745,17 +751,21 @@ Racemethorphan
 Racemoramid
 Racemorphan
 Sufentanil
+Tetrahydrofuranylfentanyl, THF-F
 Thebacon
 Thebain
 Thiofentanyl
 Tilidin
 Trimeperidin
+U-47700
 **I.1.c. Weiters:**
 die Isomere der unter I.1.b. angeführten Suchtgifte die Ester, Äther und Molekülverbindungen der unter I.1.b. angeführten Suchtgifte
 die Salze der unter I.1.b. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Salze der Isomere
 sämtliche Zubereitungen der unter I.1.b. angeführten Suchtgifte, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren den Suchtgiftbestimmungen unterliegenden Stoffen jeweils den Prozentsatz von 0,001 nicht übersteigt
 **I.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach I.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§ 2 Abs. 3 Suchtmittelgesetz):**
+Cyclopropylfentanyl
 Levacetylmethadol
+Methoxyacetylfentanyl
 Monoacetylmorphin, 6-Acetyl-Morphin
 Remifentanil
 Tapentadol
@@ -807,25 +817,46 @@ Zubereitungen von Difenoxin, wenn diese je Einzeldosis nicht mehr als 0,5 mg Dif
 Zubereitungen von Diphenoxylat, wenn diese je Einzeldosis nicht mehr als 2,5 mg Diphenoxylat (berechnet als Base) und mindestens 1 Prozent dieser Menge Atropinsulfat enthalten
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40198774","since":"2017-10-31","amended_by":"BGBl. II Nr. 292/2017"} -->
+<!-- {"label":"Anl. 4","id":"NOR40215402","since":"2019-06-27","amended_by":"BGBl. II Nr. 167/2019"} -->
 
 **Anhang IV**
 **IV.1. Stoffe und Zubereitungen des Anhangs II des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):**
+AB-CHMINACA
+AB-PINACA
+AM-2201
 Amphetamin
 Dexamphetamin
 Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten
+Ethylon
+Ethylphenidat
+5F-APINACA, 5F-AKB-48
 Fenetyllin
+4-Fluoroamphetamin, 4-FA
+5F-MDMB-PINACA, 5F-ADB
+5F-PB-22
 Gamma-Hydroxybuttersäure (GHB), ausgenommen in Zubereitungen, wenn sie kein weiteres Suchtmittel enthalten und, ohne am menschlichen oder tierischen Körper angewendet zu werden, nicht mehr als 1 Prozent Gamma-Hydroxybuttersäure (GHB) enthalten
+JWH-018
 Levamfetamin
 Levomethamphetamin
+MDMB-CHMICA
 Mecloqualon
 Methamphetamin
 Methamphetamin-Razemat
 Methaqualon
+Methiopropamin, MPA
+Methoxetamin, MXE
+3,4-Methylendioxypyrovaleron, MDPV
+4-Methylethcathinon, 4-MEC
+Methylon, beta-keto-MDMA
 Methylphenidat
+Paramethyl-4-methylaminorex, 4,4‘-DMAR
+Pentedron
 Phencyclidin
 Phenmetrazin
+α-Pyrrolidinovalerophenon, α-PVP
 Secobarbital
+UR-144
+XLR-11
 Zipeprol
 die Isomere der unter IV.1. angeführten Suchtgifte
 die Ester*, Äther und Molekülverbindungen der unter IV.1. angeführten Suchtgifte
@@ -839,14 +870,16 @@ Tramadol
 abgesehen von den in Anhang III bezeichneten Zubereitungen
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40121306","since":"2010-08-21","amended_by":"BGBl. II Nr. 264/2010"} -->
+<!-- {"label":"Anl. 5","id":"NOR40215403","since":"2019-06-27","amended_by":"BGBl. II Nr. 167/2019"} -->
 
 **Anhang V**
 **V.1. Stoffe und Zubereitungen des Anhangs I des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):**
 N-Äthyl MDA
+25B-NBOMe, 2C-B-NBOMe
 Brolamfetamin, DOB
 Cathinon
 2C-B
+25C-NBOMe, 2C-C-NBOMe
 DET
 DMA
 DMHP
@@ -855,6 +888,7 @@ DOET
 Eticyclidin, PCE
 Etryptamin
 N-Hydroxy MDA
+25I-NBOMe, 2C-I-NBOMe
 Levamphetamin
 (+)-Lysergid, LSD, LSD-25
 MDMA
@@ -877,12 +911,16 @@ die Ester, Äther und Molekülverbindungen der unter V.1. angeführten Suchtgift
 die Salze der unter V.1. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Molekülverbindungen sowie Salze der Isomere
 sämtliche Zubereitungen der in diesem Anhang angeführten Suchtgifte, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren den Suchtgiftbestimmungen unterliegenden Stoffen jeweils den Prozentsatz von 0,001 nicht übersteigt
 **V.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach V.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§ 2 Abs. 3 Suchtmittelgesetz):**
+ADB-CHMINACA
+5-(2-Aminopropyl)indol
 2C-I
 2C-T-2
 2C-T-7
 Benzylpiperazin (BZP)
+CUMYL-4CN-BINACA
 MBDB
 MDE
+4-Methylamphetamin
 4-Methyl-Methcathinon
 4-MTA
 PMMA
