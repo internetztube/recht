@@ -162,8 +162,9 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 - 16. Personen in einem Ausbildungsverhältnis nach § 4 Abs. 1 Z 5, wenn
   - a) sie nach § 8 Abs. 1 Z 2 lit. b in der Pensionsversicherung teilversichert sind,
   - b) ihre Ausbildung im Rahmen eines der Vollversicherung unterliegenden Dienstverhältnisses nach § 25 MABG durchgeführt wird oder
-- c) sie ihre Ausbildung zu einem Pflegeassistenzberuf (§ 82 GuKG) an einer Schule im Sinne des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, oder an einer Privatschule im Sinne des Privatschulgesetzes, BGBl. Nr. 244/1962, absolvieren;
+  - c) sie ihre Ausbildung zu einem Pflegeassistenzberuf (§ 82 GuKG) an einer Schule im Sinne des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, oder an einer Privatschule im Sinne des Privatschulgesetzes, BGBl. Nr. 244/1962, absolvieren;
 - 17. die nach § 2 Abs. 2a Z 3 FSVG pflichtversicherten Ärzte und Ärztinnen.
+- 17. die Zusteller/innen von Zeitungen und sonstigen Druckwerken.
 (2) Ein Beschäftigungsverhältnis gilt als geringfügig, wenn daraus im Kalendermonat kein höheres Entgelt als 425,70 € (Anm. 1) gebührt. An die Stelle dieses Betrages tritt ab Beginn jedes Beitragsjahres (§ 242 Abs. 10) der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (3) Kein geringfügiges Beschäftigungsverhältnis liegt vor, wenn
 - 1. das im Kalendermonat gebührende Entgelt den in Abs. 2 genannten Betrag nur deshalb nicht übersteigt, weil infolge Arbeitsmangels im Betrieb die sonst übliche Zahl von Arbeitsstunden nicht erreicht wird (Kurzarbeit) oder die für mindestens einen Monat oder auf unbestimmte Zeit vereinbarte Beschäftigung im Lauf des betreffenden Kalendermonates begonnen oder geendet hat oder unterbrochen wurde;

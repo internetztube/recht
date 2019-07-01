@@ -900,7 +900,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (2) Entscheidungen der Gerichte, durch die privatrechtliche Vorfragen als Hauptfragen entschieden wurden, sind von der Abgabenbehörde im Sinn des Abs. 1 zu beurteilen. Eine Bindung besteht nur insoweit, als in dem gerichtlichen Verfahren, in dem die Entscheidung ergangen ist, bei der Ermittlung des Sachverhaltes von Amts wegen vorzugehen war.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40205334","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 118","id":"NOR40205335","since":"2019-07-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **B. Auskunftsbescheid, Forschungsbestätigung**
 **Auskunftsbescheid**
@@ -923,6 +923,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 - e) die Darlegung einer eingehend begründeten Rechtsansicht zu den formulierten Rechtsfragen;
 - f) die für die Höhe des Verwaltungskostenbeitrages (Abs. 10) maßgebenden Angaben.
 (5) Die Erlassung von Auskunftsbescheiden und die Erhebung des Verwaltungskostenbeitrages obliegt dem Finanzamt, das für die Erhebung der betreffenden Abgabe oder für die Erlassung des betreffenden Feststellungsbescheides (§§ 185 ff) zuständig ist oder mangels eines solchen Finanzamtes jenem Finanzamt, das bei Verwirklichung des dem Antrag zugrunde gelegten Sachverhaltes voraussichtlich zuständig wäre. Sind mehrere Finanzämter zuständig, so obliegt die Bescheiderlassung jenem dieser Finanzämter, das als erstes Kenntnis vom Antrag erlangt.
+(5a) Der Auskunftsbescheid ist tunlichst innerhalb von zwei Monaten nach der Antragstellung zu erlassen.
 (6) Der Auskunftsbescheid hat zu enthalten:
 - a) den der abgabenrechtlichen Beurteilung zugrunde gelegten Sachverhalt,
 - b) die abgabenrechtliche Beurteilung,
@@ -1889,17 +1890,18 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (6) Soweit eine Abgabe nur deswegen als nicht entrichtet anzusehen ist, weil vor dem Ablauf einer zur Entrichtung einer anderen Abgabenschuldigkeit zur Verfügung stehenden Zahlungsfrist eine Verrechnung gemäß § 214 auf diese andere Abgabenschuldigkeit erfolgte, steht dem Abgabepflichtigen für die Entrichtung der erstgenannten Abgabe eine Nachfrist bis zum Ablauf der später endenden Zahlungsfrist für eine der genannten Abgaben zu.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40205350","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 211","id":"NOR40205351","since":"2019-07-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 § 211. (1) Unbeschadet besonderer landes- oder gemeinderechtlicher Vorschriften gelten Abgaben in nachstehend angeführten Fällen als entrichtet:
 - 1. bei Überweisung auf das Konto der empfangsberechtigten Kasse am Tag der Gutschrift;
-(Anm.: Z 2 tritt mit 1.7.2019 in Kraft)
+- 2. bei Einziehung einer Abgabe durch die empfangsberechtigte Kasse am Tag der Einziehung;
 - 3. bei Einzahlungen mit Erlagschein an dem Tag, der sich aus dem Tagesstempel des kontoführenden Kreditinstituts der empfangsberechtigten Kasse ergibt;
 - 4. bei Umbuchung oder Überrechnung von Guthaben (§ 215) eines Abgabepflichtigen auf Abgabenschuldigkeiten desselben Abgabepflichtigen am Tag der Entstehung der Guthaben, auf Abgabenschuldigkeiten eines anderen Abgabepflichtigen am Tag der nachweislichen Antragstellung, frühestens jedoch am Tag der Entstehung der Guthaben;
 - 5. bei Barzahlungen am Tag der Zahlung, bei Abnahme von Bargeld durch den Vollstrecker am Tag der Abnahme.
 (2) Erfolgt in den Fällen des Abs. 1 Z 1 die Gutschrift auf dem Konto der empfangsberechtigten Kasse zwar verspätet, aber noch innerhalb von drei Tagen nach Ablauf der zur Entrichtung einer Abgabe zustehenden Frist, so bleibt die Verspätung ohne Rechtsfolgen; in den Lauf der dreitägigen Frist sind Samstage, Sonntage, gesetzliche Feiertage, der Karfreitag und der 24. Dezember nicht einzurechnen.
 (3) Erfolgt die Entrichtung im Wege der Überweisung gemäß Abs. 1 Z 1, so hat die Beauftragung mittels Electronic-Banking zu erfolgen, wenn dies dem Abgabepflichtigen zumutbar ist. Die nähere Regelung kann der Bundesminister für Finanzen durch Verordnung treffen. In der Verordnung kann auch festgelegt werden, dass bestimmte Formen einer Electronic-Banking-Überweisung zu verwenden sind.
-(Anm.: Abs. 4 und 5 treten mit 1.7.2019 in Kraft)
+(4) Der Bundesminister für Finanzen hat die näheren Regelungen für die Nutzung des SEPA-Lastschriftverfahrens für die Abgabenentrichtung durch Verordnung zu bestimmen; er kann die Zulässigkeit der Nutzung des SEPA-Lastschriftverfahrens auf bestimmte Abgaben oder auf Vorauszahlungen auf bestimmte Abgaben beschränken.
+(5) Im Falle der Einziehung mittels SEPA-Lastschriftmandat gilt die Abgabe nicht als im Sinne des Abs. 1 Z 2 entrichtet, wenn die Abgabenschuld aus Gründen, die vom Abgabepflichtigen als Mandatsgeber zu vertreten sind, nicht gemäß § 213 verrechnet wird oder die Verrechnung rückwirkend zu korrigieren ist.
 (6) Die Entrichtung von Abgaben auf andere als in Abs. 1 angeführte Arten, mit Ausnahme der Verwendung sonstiger Gutschriften und Guthaben sowie der Aufrechnung (§ 1438 ff ABGB), ist unzulässig.
 (7) Zahlt oder überweist ein anderer als der Abgabepflichtige oder erfolgt die Entrichtung durch Umbuchung oder Überrechnung von Guthaben eines anderen Abgabepflichtigen, ist die Einlösung der Forderung (§ 1358 ABGB und § 1422 ABGB) ausgeschlossen.
 
