@@ -267,13 +267,14 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (3) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 gilt hinsichtlich der nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 82/2008 anfallenden Verpflichtungen auf Grund von Vereinbarungen nach dem Jugendausbildungs-Sicherungsgesetz (JASG), BGBl. I Nr. 91/1998, weiter.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40202014","since":"2018-01-08","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40217466","since":"2019-07-01","amended_by":"BGBl. I Nr. 94/2019"} -->
 
 **Finanzielle Bedeckung bestimmter Beihilfen nach dem AMSG**
 § 13. (1) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sind bis zu einer Obergrenze von 20 Mio. € jährlich wie Ausgaben nach dem AlVG zu behandeln.
 (2) Die Obergrenze für die Bedeckung von Beihilfen und Maßnahmen aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand beträgt für Personen, die das 50. Lebensjahr vollendet haben und länger als 90 Tage beim Arbeitsmarktservice vorgemerkt sind oder zwar kürzer als 90 Tage vorgemerkt sind, aber deren Beschäftigungschancen wegen gesundheitlicher Einschränkungen oder langer Abwesenheit vom Arbeitsmarkt (WiedereinsteigerInnen, arbeitsmarktferne Personen) erschwert sind, jährlich bis zu 165 Mio. € und für Personen, die beim Arbeitsmarktservice vorgemerkt sind und deren Arbeitslosigkeit im Geschäftsfall 365 Tage überschreitet, jährlich bis zu 105 Mio. €. Von den Mitteln für diese Personengruppen sind im Bundesdurchschnitt 60 vH für arbeitsplatznahe Qualifizierungen (Programm AQUA, Implacementstiftungen), Eingliederungsbeihilfen und Kombilohn zu verwenden.
 (3) Ausgaben zur Eingliederung von arbeitsfähigen Asylberechtigten und subsidiär Schutzberechtigten sowie von Personen, die mit hoher Wahrscheinlichkeit den Status des/der Asylberechtigten oder subsidiär Schutzberechtigten erhalten werden, in den Arbeitsmarkt im Rahmen eines Integrationsjahres nach dem IJG (§ 1 Abs. 2 Z 17) sind im Jahr 2018 bis zu einer Obergrenze von 50 Mio. € wie Ausgaben nach dem AlVG zu behandeln.
 (4) Ausgaben für Beihilfen und Maßnahmen im Rahmen der Beschäftigungsaktion 20.000 zur Schaffung und Förderung von Arbeitsplätzen in Gemeinden, über gemeinnützige Trägervereine und Unternehmen für über 50-jährige Langzeitbeschäftigungslose sind ab Juli 2017 bis 30. Juni 2019 bis zu einer Obergrenze von 185 Mio. € wie Ausgaben nach dem AlVG zu behandeln.
+(5) Über die Bestimmungen der Abs. (1) bis (4) hinaus, sind zusätzliche Ausgaben für Beihilfen, Maßnahmen und Beschäftigungsprojekte zur Schaffung und Förderung von Arbeitsplätzen für über 50jährige Arbeitslose insbesondere Langzeitbeschäftigungslose (Zielgruppe der Aktion 20.000) in den Jahren 2019 und 2020 zusammen bis zu einer Obergrenze von 50 Mio. € wie Ausgaben nach dem ALVG zu behandeln.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40202015","since":"2018-01-08","amended_by":"BGBl. I Nr. 30/2018"} -->
