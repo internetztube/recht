@@ -46,7 +46,7 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 (3) Durch Verordnung des Bundesministers für Inneres können im Einvernehmen mit dem Hauptausschuß des Nationalrates weitere Dienstleistungsgebiete bestimmt werden, die dem Abs. 1 entsprechen und in ihrer Bedeutung den in Abs. 2 genannten Leistungen für die Allgemeinheit gleichkommen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40211677","since":"2019-01-01","amended_by":"BGBl. I Nr. 107/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40211693","since":"2019-07-01","amended_by":"BGBl. I Nr. 107/2018"} -->
 
 § 4. (1) Der Zivildienst ist in Einrichtungen zu leisten, die auf Antrag ihres Rechtsträgers vom Landeshauptmann als Träger des Zivildienstes anerkannt sind. Im Anerkennungsbescheid ist anzugeben,
 - 1. welche Dienstleistungen die Zivildienstpflichtigen bei der Einrichtung zu verrichten haben. Für den Fall des Vorliegens einer Berufsberechtigung in einem der Gebiete des § 3 Abs. 2 und des Einvernehmens zwischen dem Rechtsträger und dem Zivildienstpflichtigen ist auch ein qualifizierter Einsatz zulässig;
@@ -347,6 +347,17 @@ vorgelegt haben.
 (3) Der Zivildienstleistende hat sich vom Rechtsträger der Einrichtung oder von dessen Beauftragten schulen zu lassen, soweit dies nötig ist, um die Zivildienstleistung ordnungsgemäß erbringen zu können.
 (4) Er hat sich in die Gemeinschaft, in der er seine Dienstleistung erbringt, einzufügen und darf durch sein Verhalten das friedliche Zusammenleben mit anderen Beschäftigten nicht gefährden.
 (5) Er hat kurzfristig auch nicht zu seinen Aufgaben gehörende (§ 11 Abs. 1), im Rahmen des Aufgabenbereiches der Einrichtung liegende Dienstleistungen zu erbringen, soweit dies im Interesse des Dienstes erforderlich ist. Auch solche Tätigkeiten dürfen nicht in der Anwendung von Gewalt gegen andere Menschen bestehen (§ 3 Abs. 1 letzter Satz).
+
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40211690","since":"2019-07-01","amended_by":"BGBl. I Nr. 107/2018"} -->
+
+§ 22a. (1) Der Zivildienstleistende ist verpflichtet, das Ausbildungsmodul „Staat und Recht“ zu absolvieren.
+(2) Ausbildungsziel ist die inhaltliche Vermittlung von Basiswissen über die Geschichte Österreichs sowie von Grundlagen über Grundprinzipien der Verfassung, den Stufenbau der Rechtsordnung, die Staatsgewalten, den Weg der Bundesgesetzgebung, die Organisation der Verwaltung und Gerichtsbarkeit, den Rechtsschutz und die Kontrolle, die Grund- und Freiheitsrechte und das Recht der Europäischen Union.
+(3) Struktur, Inhalte und Lernziele des Ausbildungsmoduls sind von der Zivildienstserviceagentur in einem Ausbildungsplan festzulegen.
+(4) Das Modul ist von der Zivildienstserviceagentur als E-Learning-System zu gestalten.
+(5) Das Modul ist mit Prüfung zu absolvieren und nach den Kalkülen „mit Auszeichnung bestanden“, „bestanden“ und „nicht bestanden“ zu bewerten.
+(6) Bei Absolvierung des Ausbildungsmoduls ist automationsunterstützt eine Bestätigung auszustellen.
+(7) Die Absolvierung des Moduls ist während der Dienstzeit zu ermöglichen, wobei betreffend den Zeitpunkt und die Dauer auf die dienstlichen Interessen der Einrichtung angemessen Rücksicht zu nehmen ist.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40122087","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
@@ -651,7 +662,7 @@ zu wählen.
 (8) Der Bundesminister für Inneres hat durch Verordnung nähere Bestimmungen über die Durchführung der Wahl, insbesondere über die Mitwirkung des Rechtsträgers bei dieser (Abs. 7), sowie über die Vorgangsweise und die Abstimmung im Falle einer Abberufung der Vertrauensperson (Stellvertreters) zu erlassen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40211685","since":"2019-01-01","amended_by":"BGBl. I Nr. 107/2018"} -->
+<!-- {"label":"§ 38","id":"NOR40211694","since":"2019-07-01","amended_by":"BGBl. I Nr. 107/2018"} -->
 
 **Abschnitt VI**
 **Pflichten des Rechtsträgers der Einrichtung und seine finanziellen Beziehungen zum Bund sowie Pflichten des Vorgesetzten**
@@ -685,10 +696,10 @@ zu wählen.
 § 40. Der Rechtsträger der Einrichtung hat den Organen der zuständigen Überwachungsbehörden (§ 55) Einblick in die Durchführung des Zivildienstes zu gewähren und ihnen alle erforderlichen Auskünfte kostenlos zu erteilen, die es der Behörde ermöglichen, die Einhaltung der dem Zivildienstleistenden und dem Rechtsträger der Einrichtung obliegenden Pflichten (§§ 22, 23, 23a, 23b, 23c, 28, 38 und 39) zu überwachen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40154856","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 41","id":"NOR40211687","since":"2019-07-01","amended_by":"BGBl. I Nr. 107/2018"} -->
 
 **Bestätigung und Kompetenzbilanz**
-§ 41. (1) Zusätzlich zur Bestätigung der Zivildienstserviceagentur über Beginn und Ende der Ableistung des ordentlichen Zivildienstes hat der Rechtsträger der Einrichtung dem Zivildienstpflichtigen einen Nachweis über die im ordentlichen Zivildienst erworbenen Ausbildungen, Kenntnisse und Fähigkeiten auszustellen (Kompetenzbilanz). Diese Kompetenzbilanz hat die genaue Bezeichnung und das Stundenausmaß einer vom Rechtsträger durchgeführten Einschulung, Aus- und Fortbildung sowie eine Beschreibung der erfolgten praktischen Verwendung zu enthalten, die geeignet ist, eine Anrechnung im Rahmen von weiteren Ausbildungen in den Berufen der Gebiete des § 3 Abs. 2 zu ermöglichen.
+§ 41. (1) Zusätzlich zur Bestätigung der Zivildienstserviceagentur über Beginn und Ende der Ableistung des ordentlichen Zivildienstes hat der Rechtsträger der Einrichtung dem Zivildienstpflichtigen einen Nachweis über die im ordentlichen Zivildienst erworbenen Ausbildungen, Kenntnisse und Fähigkeiten sowie die positive Absolvierung des Moduls gemäß § 22a auszustellen (Kompetenzbilanz). Diese Kompetenzbilanz hat die genaue Bezeichnung und das Stundenausmaß einer vom Rechtsträger durchgeführten Einschulung, Aus- und Fortbildung sowie eine Beschreibung der erfolgten praktischen Verwendung zu enthalten, die geeignet ist, eine Anrechnung im Rahmen von weiteren Ausbildungen in den Berufen der Gebiete des § 3 Abs. 2 zu ermöglichen.
 (2) Die näheren Bestimmungen über die Ausgestaltung der Kompetenzbilanz hat der Bundesminister für Inneres durch Verordnung festzulegen.
 
 ## § 42
@@ -975,7 +986,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (2) Die in Abs. 1 genannten Wehrpflichtigen sind vom Bundesminister für Landesverteidigung über die neuerliche Möglichkeit der Abgabe einer Zivildiensterklärung rechtzeitig in Kenntnis zu setzen.
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR40211688","since":"2019-01-01","amended_by":"BGBl. I Nr. 107/2018"} -->
+<!-- {"label":"§ 76b","id":"NOR40211695","since":"2019-07-01","amended_by":"BGBl. I Nr. 107/2018"} -->
 
 § 76b. (1) Für Zivildienstleistende, die ihren Zivildienst vor dem 1. März 1997 antreten, dauert der ordentliche Zivildienst elf Monate. § 23a gilt in diesen Fällen mit der Maßgabe, daß das Ausmaß der Dienstfreistellung eine Woche beträgt.
 (2) § 2 Abs. 2 und 4 zweiter Satz sowie § 76a sind auch auf vor dem 1. Jänner 1997 eingebrachte Zivildiensterklärungen anzuwenden.
