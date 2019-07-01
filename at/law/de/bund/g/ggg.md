@@ -405,7 +405,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40214123","since":"2019-06-01","amended_by":"BGBl. I Nr. 38/2019"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40214125","since":"2019-07-01","amended_by":"BGBl. I Nr. 38/2019"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -923,7 +923,7 @@ Zu Z IV:
 | 13. für Eingaben zur Ersteintragung von Lobbying-Unternehmen in das Lobbying-und Interessenvertretungs-Register Abteilung A1 | 662 Euro |
 | 14. für Eingaben zur Ersteintragung von Unternehmen in das Lobbying- und Interessenvertretungs-Register Abteilung B | 221 Euro |
 | 15. für Eingaben zur Ersteintragung in das Lobbying- und Interessenvertretungs-Register Abteilung C und D | 110 Euro |
-| 16. für die elektronische Einsicht in die Geschäftsregister der Verfahrensautomation Justiz je abgefragtem Geschäftsfall | 22 Cent |
+| (Anm.: Z 16 aufgehoben durch Art. 4 Z 9, BGBl. I Nr. 38/2019) |
 | 17. für die elektronische Abfrage von Daten über Exekutionsverfahren (§§ 427 f EO) je Abfrage | 10 Euro |
 **Anmerkungen**
 1. Die in der Tarifpost 14 Z 2 und 11 angeführten Amtshandlungen werden erst vorgenommen, wenn die Gebühr hierfür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
@@ -933,8 +933,8 @@ Zu Z IV:
 4. Für Rechtsmittel gegen Entscheidungen in Justizverwaltungsangelegenheiten ist keine Gebühr zu entrichten.
 5. Neben den Gebühren nach Tarifpost 14 sind keine weiteren Justizverwaltungsgebühren zu entrichten.
 6. Die Gebühr nach Tarifpost 14 Z 12 ist für die erste Veröffentlichung eines Rechtsträgers im Kalenderjahr zu entrichten. Bei jeder weiteren Veröffentlichung hat der Rechtsträger darauf hinzuweisen, dass in diesem Kalenderjahr bereits eine Veröffentlichung vorgenommen und dafür die Gebühr entrichtet wurde, und dabei die für die Zuordnung dieser Zahlung maßgeblichen Angaben anzuführen.
-7. Die Einsicht in die Ediktsdatei sowie kurze Mitteilungen daraus (§ 89k Abs. 1, 3 und 4 GOG) sind gebührenfrei.
-8. Wird zur Abfrage nach Tarifpost 14 Z 16 und 17 eine Übermittlungs- oder Verrechnungsstelle in Anspruch genommen, so kann diese dem Abfragenden einen vom Bundesminister für Justiz zu genehmigenden für die eigene Tätigkeit angemessenen Zuschlag zu den von ihr zu entrichtenden Pauschalgebühren in Rechnung stellen.
+(Anm.: Z 7 aufgehoben durch Art. 4 Z 9, BGBl. I Nr. 38/2019)
+8. Wird zur Abfrage nach Tarifpost 14 Z 17 eine Übermittlungs- oder Verrechnungsstelle in Anspruch genommen, so kann diese dem Abfragenden einen vom Bundesminister für Justiz zu genehmigenden für die eigene Tätigkeit angemessenen Zuschlag zu den von ihr zu entrichtenden Pauschalgebühren in Rechnung stellen.
 **VII. Gemeinsame Bestimmungen zu I bis VI**
 | Tarifpost | Gegenstand | Maßstab für die Gebührenbemessung | Höhe der Gebühren |
 | 15 | Pauschalgebühren |
