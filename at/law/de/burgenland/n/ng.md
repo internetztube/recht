@@ -64,25 +64,66 @@ Diesem Gesetz unterliegen nicht
 (3) Unbeschadet der in diesem Gesetz festgelegten hoheitlichen Maßnahmen kann die Landesregierung zur Erreichung der in diesem Gesetz angestrebten Schutzziele Vereinbarungen abschließen und Förderungen gewähren.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40017782","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 5","id":"LBG40021012","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 5**
-**Bewilligungspflichtige Vorhaben zum Schutze der freien Natur und Landschaft**
-Folgende Vorhaben bedürfen auf Flächen, die im rechtswirksamen Flächenwidmungsplan der Gemeinde nicht als Wohn-, Dorf-, Geschäfts-, Industrie- und Betriebsgebiete, gemischte Baugebiete, Baugebiete für Erholungs- und Fremdenverkehrseinrichtungen außerhalb von geschützten Gebieten (ausgenommen solche im funktionellen Zusammenhang mit einem stehenden Oberflächengewässer), Sondergebiete, Baugebiete für förderbaren Wohnbau oder als Verkehrsflächen (§ 14 Abs. 3 lit. a bis i, § 15 des Burgenländischen Raumplanungsgesetzes, LGBl. Nr. 18/1969) ausgewiesen sind, einer Bewilligung:
-- a) die Errichtung und Erweiterung von
-  - 1. Gebäuden und anderen hochbaulichen Anlagen mit Ausnahme mobiler Folientunnel für Zwecke der pflanzlichen Produktion im Rahmen eines landwirtschaftlichen Betriebes, Baustelleneinrichtungen für eine bestimmte Zeit, Anlagen im Rahmen einer Veranstaltung für längstens 2 Wochen, Einrichtungen zur Wartung oder Kontrolle behördlich genehmigter Anlagen, Hochständen und Ansitzen, die üblicherweise zur rechtmäßigen Ausübung der Jagd erforderlich sind, künstlerisch wertvollen Skulpturen, historischen Denkmalen und Kapellen;
-  - 2. Einfriedungen und Abgrenzungen aller Art; ausgenommen jedoch Einfriedungen von Hausgärten sowie Einfriedungen, die dem Schutze land- und forstwirtschaftlicher Kulturen oder der Nutztierhaltung im Rahmen eines land- und forstwirtschaftlichen Betriebes dienen, soferne diese dem Charakter des betroffenen Landschaftsraumes (§ 6 Abs. 1 lit. c) angepasst sind und ein sachlicher oder funktioneller Zusammenhang zwischen der Einfriedung und der Nutzung der Fläche für die Dauer des Bestehens der Einfriedung gegeben ist.
-- b) die Errichtung und Erweiterung von Anlagen zur Entnahme mineralischer Rohstoffe wie etwa Steine, Lehm, Sand, Kies, Schotter und Torf sowie die Verfüllung solcher und bereits bestehender Anlagen einschließlich der Endgestaltung der Abbaustätten;
-- c) die Errichtung und Erweiterung von Teichen und künstlichen Wasseransammlungen sowie Grabungen und Anschüttungen in stehenden oder vorübergehend nicht wasserführenden Gewässern aller Art; ausgenommen sind Anlagen in Vor-, Haus- und Obstgärten, die in einem Zusammenhang mit Wohngebäuden stehen;
-- d) der Aufstau oder die Ausleitung eines Gewässers, die Verfüllung, die Verrohrung, die Auspflasterung oder Verlegung eines Bachbettes sowie die Umgestaltung eines Uferbereiches, einschließlich von Altarmen; ausgenommen sind die Instandhaltung und Pflege solcher Uferbereiche;
-- e) die Errichtung von Freileitungen mit einer elektrischen Nennspannung von mehr als 30 Kilovolt (KV);
-- f) die Errichtung von Anlagen für Zwecke des Motocross- und Autocrosssportes oder ähnlicher Sportarten;
-- g) die Anlage von Flug-, Modellflug-, Golf- und Minigolfplätzen;
-- h) das Verfüllen oder sonstige Verändern von natürlichen Gräben oder Hohlwegen, ausgenommen geringfügige flächenhafte Anschüttungen oder nicht ins Gewicht fallende andere Veränderungen;
-- i) die Errichtung, Erweiterung und Endgestaltung von Anlagen zur Ablagerung von Abfällen, sofern nicht lit. b zur Anwendung kommt.
+**Bewilligungspflichtige Vorhaben zum Schutz der freien Natur und Landschaft**
+(1) Die Vorhaben gemäß Abs. 2 bedürfen auf Flächen, die im rechtswirksamen Flächenwidmungsplan der Gemeinde
+- 1. als Grünfläche ausgewiesen oder gemäß § 13 Abs. 3 Burgenländisches Raumplanungsgesetz, LGBl. Nr. 18/1969, kenntlich gemacht sind oder
+- 2. als Baugebiet für Erholungs- und Fremdenverkehrseinrichtungen ausgewiesen sind und sich im Bereich des Neusiedlersees einschließlich des Schilfgürtels und des Seevorgeländes gemäß Anlage 2 befinden,
+einer Bewilligung.
+(2) Folgende Vorhaben, die auf den in Abs. 1 genannten Flächen verwirklicht werden sollen, bedürfen einer Bewilligung:
+- 1. die Errichtung, Erweiterung und wesentliche Änderung von
+  - a) Gebäuden und anderen hochbaulichen Anlagen;
+  - b) Einfriedungen und Abgrenzungen aller Art;
+  - c) Anlagen zur Entnahme mineralischer Rohstoffe wie etwa Steine, Lehm, Sand, Kies, Schotter und Torf sowie die Verfüllung solcher und bereits bestehender Anlagen einschließlich der Endgestaltung der Abbaustätten;
+  - d) Anlagen zur Ablagerung von Abfällen einschließlich der Endgestaltung, sofern nicht lit. c zur Anwendung kommt;
+  - e) Teichen und künstlichen Wasseransammlungen sowie Grabungen und Anschüttungen in stehenden oder vorübergehend nicht wasserführenden Gewässern aller Art;
+- 2. der Aufstau oder die Ausleitung eines Gewässers, die Verfüllung, die Verrohrung, die Auspflasterung oder Verlegung eines Gewässerbettes, sowie die Umgestaltung eines Uferbereiches, einschließlich von Altarmen;
+- 3. die Errichtung von Freileitungen mit einer elektrischen Nennspannung von mehr als 30 Kilovolt (KV);
+- 4. die Errichtung von Anlagen für Zwecke des Motocross- und Autocrosssports oder ähnlicher Sportarten;
+- 5. die Anlage von Flug-, Modellflug-, Golf- und Minigolfplätzen;
+- 6. das Verfüllen oder sonstige Verändern von natürlichen Gräben oder Hohlwegen, ausgenommen geringfügige flächenhafte Anschüttungen oder nicht ins Gewicht fallende andere Veränderungen.
+(3) Von der Bewilligungspflicht gemäß Abs. 1 und 2 und der Anzeigepflicht gemäß § 5a sind ausgenommen:
+- 1. mobile Folientunnel für Zwecke der pflanzlichen Produktion im Rahmen eines landwirtschaftlichen Betriebes, Baustelleneinrichtungen für die Dauer der Bauphase, Anlagen im Rahmen einer Veranstaltung für längstens zwei Wochen, Einrichtungen zur Wartung oder Kontrolle behördlich genehmigter Anlagen, Hochstände und Ansitze, die üblicherweise zur rechtmäßigen Ausübung der Jagd erforderlich sind, künstlerisch wertvolle Skulpturen, historische Denkmäler und Kapellen;
+- 2. einmalige Zubauten zu Gebäuden, für die eine naturschutzbehördliche Bewilligung besteht, bis zu einer Fläche von 50% des Bestandes, höchstens jedoch 50 m². Die Vergrößerung gilt auch dann als einmalig erfolgt, wenn sie in mehreren Abschnitten vorgenommen wird, jedoch insgesamt das genannte Höchstausmaß nicht überschreitet. Die jeweilige Vergrößerung ist vor Baubeginn unter Angabe des Umfangs der Naturschutzbehörde formlos zu melden und von dieser ohne weiteres Verfahren zu den Akten zu nehmen;
+- 3. Einfriedungen von Vor-, Haus- und Obstgärten, bei denen kein zusammenhängender Teil mehr als 50 m vom Wohngebäude entfernt ist, sowie Anlagen, Gebäude bis zu einer Brutto-Grundfläche bis 20 m² und sonstige geringfügige Bauvorhaben im Sinne des Burgenländischen Baugesetzes 1997, LGBl. Nr. 10/1998, in Vor-, Haus- und Obstgärten, die in einem Zusammenhang mit einem Wohngebäude stehen, und von diesem nicht mehr als 50 m entfernt sind, mit Ausnahme solcher auf Flächen, die im Flächenwidmungsplan der Gemeinde als Grünfläche-Kellerzone, Grünfläche-Sonderzone, Grünfläche-Weinproduktionszone oder als Grünfläche-Freihaltezone ausgewiesen sind;
+- 4. Einfriedungen, die dem Schutze land- und forstwirtschaftlicher Kulturen oder der Nutztierhaltung im Rahmen eines land- und forstwirtschaftlichen Betriebes dienen, soferne diese dem Charakter des betroffenen Landschaftsraumes (§ 6 Abs. 1 lit. c) angepasst sind und ein sachlicher oder funktioneller Zusammenhang zwischen der Einfriedung und der Nutzung der Fläche für die Dauer des Bestehens der Einfriedung gegeben ist;
+- 5. Vorhaben auf Plätzen für Leichtathletik und Ballsport, ausgenommen Golf; Spielplätze, Friedhöfe und künstliche Freibäder, letztere mit Ausnahme solcher im sachlichen, funktionellen oder örtlichen Zusammenhang mit Oberflächengewässern;
+- 6. geringfügige Änderungen, Erweiterungen und Umbauten einer bewilligten Anlage (zB Ein- und Umbau von Fenstern, Dachgauben, Bau und Umbau von ortsüblichen Terrassen, Änderungen von Antennen mit maximaler Höhenveränderung der Funkmasten von bis zu 2 m);
+- 7. der Betrieb, die Instandhaltung und Instandsetzung rechtmäßig bestehender Anlagen;
+- 8. die Errichtung, Änderung oder Erweiterung von ingenieurbiologischen Ufersicherungsmaßnahmen an fließenden oder stehenden Gewässern, sofern diese 150 m² nicht überschreiten und der Sicherung von Wegen, Straßen, Infrastruktureinrichtungen oder baulichen Anlagen dienen;
+- 9. Maßnahmen in Erfüllung von Verpflichtungen nach § 47 Abs. 1 des Wasserrechtsgesetzes 1959, BGBl. Nr. 215/1959, in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2018;
+- 10. Gewässerquerungen gemäß § 1 der Bewilligungsfreistellungsverordnung für Gewässerquerungen, BGBl. II Nr. 327/2005, wenn sie entsprechend der allgemeinen Sorgfaltspflicht (§ 2 der Bewilligungsfreistellungsverordnung für Gewässerquerungen) ausgeführt werden;
+- 11. Sonnenkollektoren und Photovoltaikanlagen, die bei Gebäuden der Gebäudeklassen 1 und 2 parallel zu Dach- oder Wandflächen auf diesen aufliegen oder in diese eingefügt sind, mit Ausnahme von Anlagen auf Flächen, die im Flächenwidmungsplan der Gemeinde als Grünfläche-Kellerzone, Grünfläche-Sonderzone, Grünfläche-Weinproduktionszone oder Grünfläche-Freihaltezone ausgewiesen sind.
+(4) Die Ausnahmen des Abs. 3 Z 1, 3, 4, 5 und 7 bis 11 gelten auch für Landschaftsschutzgebiete. Die Bewilligungspflicht für Fälle des § 22e bleibt von den Ausnahmen des Abs. 3 unberührt.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"LBG40021059","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
+
+**§ 5a**
+**Anzeigepflichtige Vorhaben und Verfahren**
+(1) Einer Bewilligung nach § 5 bedarf es unbeschadet des § 22e nicht, wenn
+- 1. die durch das Vorhaben bebaute oder überdeckte Grundfläche ein Ausmaß von 50 m² nicht übersteigt und
+- 2. das Vorhaben unter Anschluss der in Abs. 2 genannten Unterlagen der Behörde angezeigt wird und
+- 3. die Behörde der Vorhabenswerberin oder dem Vorhabenswerber nicht innerhalb von acht Wochen ab Einlangen der vollständig belegten Anzeige mitteilt, dass das Vorhaben aus Rücksicht auf das öffentliche Interesse hinsichtlich des Landschaftsbildes und des Gefüges des Naturhaushalts ohne Erteilung einer Bewilligung nicht durchgeführt werden darf.
+(2) Die Vorhabenswerberin oder der Vorhabenswerber hat bei der Behörde eine von ihr oder ihm unterfertigte schriftliche Anzeige zu erstatten und gleichzeitig vorzulegen:
+- 1. Baupläne (Lageplan 1 : 200 oder 1 : 500; Grundrisse, Ansichten und Querschnitte 1 : 100 oder 1 : 50) und eine Baubeschreibung in jeweils dreifacher Ausfertigung. Die Behörde kann erforderlichenfalls weitere Unterlagen abverlangen oder einfache Zeichnungen oder Beschreibungen für ausreichend befinden;
+- 2. auf den Plänen die unterfertigten Zustimmungserklärungen (Angabe des Namens und Datums der Unterfertigung) der Eigentümerinnen und Eigentümer der in Anspruch genommenen Grundstücke.
+(3) Die Behörde hat innerhalb von acht Wochen ab Einlangen der vollständigen Anzeige die Freigabe durch Anbringung des Freigabevermerkes (“Freigabe”, Bezeichnung der Behörde, Aktenzahl, Ort, Datum und Unterschrift) auf den maßgeblichen Einreichunterlagen auszusprechen, wenn
+- 1. die erforderlichen Zustimmungserklärungen der Eigentümerinnen und Eigentümer der in Anspruch genommenen Grundstücke vorliegen und
+- 2. nach sachverständiger Prüfung durch die Behörde feststeht, dass die Schutzinteressen gemäß § 6 Abs. 1 nicht verletzt werden.
+(4) Die Behörde hat der Vorhabenswerberin oder dem Vorhabenswerber eine Ausfertigung der mit dem Freigabevermerk versehenen Einreichunterlagen nachweislich zuzustellen und die Eigentümerinnen und Eigentümer der in Anspruch genommenen Grundstücke zu verständigen. Nach der Zustellung des Freigabevermerks darf mit dem Vorhaben begonnen werden. Die Freigabe gilt als naturschutzrechtliche Bewilligung.
+(5) Die Behörde hat der Vorhabenswerberin oder dem Vorhabenswerber binnen acht Wochen ab Einlangen der vollständigen Anzeige unter Angabe des Grundes aufzufordern, um Bewilligung (§ 5) anzusuchen, wenn
+- 1. die Freigabe nicht erteilt werden kann (Abs. 4 und 5) oder mit Auflagen, Bedingungen oder Befristungen zu verbinden wäre oder
+- 2. die Gemeinde oder die Burgenländische Landesumweltanwaltschaft zum Schutz der öffentlichen Interessen im Sinne des § 1 Einwendungen gegen eine Vorhabensfreigabe erheben oder
+- 3. sonstige Gründe vorliegen, die die Durchführung eines Bewilligungsverfahrens erfordern.
+(6) Die Behörde hat das angezeigte Vorhaben innerhalb von acht Wochen ab Einlangen der vollständigen Anzeige zu untersagen, wenn dem Vorhaben von vornherein rechtliche Hindernisse entgegenstehen. Dies ist insbesondere der Fall, wenn
+- 1. das Vorhaben den sonst für Bewilligungen geltenden raumordnungsrechtlichen Voraussetzungen nicht entspricht oder
+- 2. dem Vorhaben ein gesetzliches Verbot entgegensteht und die gesetzliche Möglichkeit, einen Ausnahmeantrag zu stellen, nicht besteht.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40017783","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 6","id":"LBG40021013","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 6**
 **Voraussetzung für Bewilligungen**
@@ -94,13 +135,14 @@ Folgende Vorhaben bedürfen auf Flächen, die im rechtswirksamen Flächenwidmung
 (2) Eine nachteilige Beeinträchtigung des Gefüges des Haushaltes der Natur liegt vor, wenn durch eine Maßnahme oder ein Vorhaben
 - a) ein wesentlicher Bestand seltener, gefährdeter oder geschützter Tier- oder Pflanzenarten vernichtet wird oder
 - b) der Lebensraum seltener, gefährdeter oder geschützter Tier- oder Pflanzenarten wesentlich beeinträchtigt oder vernichtet wird oder
-- c) sonst eine wesentliche Störung für das Beziehungs- und Wirkungsgefüge der heimischen Tier- und Pflanzenwelt untereinander und zu ihrer Umwelt in der Biosphäre oder in Teilen davon zu erwarten ist. Eine solche wesentliche Störung ist bei Vorhaben gemäß § 5 lit. b und i dann zu erwarten, wenn die Verfüllung solcher Anlagen einschließlich der Endgestaltung der Abbaustätten mit anderen Materialien als Bodenaushub (§ 2 Abs. 17 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989, in der Fassung des Gesetzes BGBl. I Nr. 103/2013) erfolgt.
+- c) sonst eine wesentliche Störung für das Beziehungs- und Wirkungsgefüge der heimischen Tier- und Pflanzenwelt untereinander und zu ihrer Umwelt in der Biosphäre oder in Teilen davon zu erwarten ist. Eine solche wesentliche Störung ist bei Vorhaben gemäß § 5 Abs. 2 Z 1 lit. c und d dann zu erwarten, wenn die Verfüllung solcher Anlagen einschließlich der Endgestaltung der Abbaustätten mit anderen Materialien als Bodenaushub (§ 2 Abs. 17 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989, in der Fassung des Gesetzes BGBl. I Nr. 103/2013) erfolgt.
 (3) Eine nachteilige Beeinträchtigung des Charakters des betroffenen Landschaftsraumes ist jedenfalls gegeben, wenn durch eine Maßnahme oder ein Vorhaben
-- a) eine Bebauung außerhalb der geschlossenen Ortschaft vorgenommen werden soll, für die keine Notwendigkeit nach den Voraussetzungen des § 20 Abs. 4 und 5 des Bgld. Raumplanungsgesetzes, LGBl. Nr. 18/1969, nachgewiesen werden kann (Zersiedelung) oder Einfriedungen und Abgrenzungen aller Art gemäß § 5 lit. a Z 2 errichtet werden sollen, für die keine sachlich oder funktionell begründete Notwendigkeit im Zusammenhang mit der widmungsgemäßen Nutzung der Fläche gegeben ist,
+- a) eine Bebauung außerhalb der geschlossenen Ortschaft vorgenommen werden soll, für die keine Notwendigkeit nach den Voraussetzungen des § 20 Abs. 4 und 5 des Bgld. Raumplanungsgesetzes, LGBl. Nr. 18/1969, nachgewiesen werden kann (Zersiedelung) oder Einfriedungen und Abgrenzungen aller Art gemäß § 5 Abs. 2 Z 1 lit. b errichtet werden sollen, für die keine sachlich oder funktionell begründete Notwendigkeit im Zusammenhang mit der widmungsgemäßen Nutzung der Fläche gegeben ist,
 - b) eine Verarmung eines durch eine Vielfalt an Elementen gekennzeichneten Landschaftsraumes eintreten wird,
 - c) der Eindruck der Naturbelassenheit eines Landschaftsraumes wesentlich gestört wird,
-- d) natürliche Oberflächenformen wie Flußterrassen, Flußablagerungen, naturnahe Fluß- oder Bachläufe, Hügel, Hohlwege und dgl. oder landschaftstypische oder historisch gewachsene bauliche Strukturen und Anlagen wesentlich gestört werden oder
-- e) freie Gewässer durch Einbauten, Anschüttungen und ähnliche Maßnahmen wesentlich beeinträchtigt werden oder die Ufervegetation von Gewässern wesentlich aufgesplittert wird.
+- d) natürliche Oberflächenformen wie Flußterrassen, Flußablagerungen, naturnahe Fluß- oder Bachläufe, Hügel, Hohlwege und dgl. oder landschaftstypische oder historisch gewachsene bauliche Strukturen und Anlagen wesentlich gestört werden,
+- e) freie Gewässer durch Einbauten, Anschüttungen und ähnliche Maßnahmen wesentlich beeinträchtigt werden oder die Ufervegetation von Gewässern wesentlich aufgesplittert wird oder
+- f) dem außergewöhnlichen und universellen Wert eines in die Welterbeliste nach dem UNESCO-Übereinkommen zum Schutz des Kultur- und Naturerbes der Welt aufgenommenen Gebietes widersprochen wird.
 (3a) Ein Eingriff in erheblichem Umfang in ein Gebiet, für das durch Verordnung der Landesregierung gemäß § 6a besondere Entwicklungsziele festgelegt sind, ist jedenfalls gegeben, wenn eine Maßnahme oder ein Vorhaben den in der Verordnung definierten Entwicklungszielen entgegensteht.
 (4) Die Bewilligung von Einbauten in Gewässer und an diese angrenzende Uferbereiche ist zu untersagen, wenn nicht durch eine entsprechende Flächenwidmung der Gemeinde gewährleistet ist, dass die Maßnahme mit den örtlichen Zielen der Raumplanung vereinbar ist.
 Ausgenommen sind wasserbau- und verkehrstechnisch notwendige Einbauten sowie Einbauten zur Gewinnung von Energie aus Wasserkraft.
@@ -117,7 +159,7 @@ Die Landesregierung kann durch Verordnung für genau zu bezeichnende Gebiete, in
 - 2. die Methoden für die Ermittlung und Berechnung von Ausgleichsmaßnahmen (§ 51a) festlegen, wobei vorzusehen ist, dass Eingriffe - nach Maßgabe der Verfügbarkeit und wirtschaftlichen Zumutbarkeit - in natura im Projektgebiet bzw. nach Möglichkeit in räumlicher Nähe (im betroffenen oder in einem benachbarten Naturraum) auf gleichartige, ähnliche oder andere Weise ausgeglichen werden sollen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40017784","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 7","id":"LBG40021014","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 7**
 **Schutz von Feuchtgebieten**
@@ -125,23 +167,23 @@ Die Landesregierung kann durch Verordnung für genau zu bezeichnende Gebiete, in
 (2) Unbeschadet der Sonderbestimmungen für den Neusiedler See (§ 13) ist auf Moor- und Sumpfflächen, auf Feuchtwiesenflächen, in Schilf- und Röhrichtbeständen sowie in Auwäldern die Vornahme von Anschüttungen, Entwässerungen, Grabungen und sonstigen Maßnahmen, die geeignet sind, einen Lebensraum für Tiere und Pflanzen in diesem Bereich nachhaltig zu gefährden, verboten. Dies gilt auch für die nähere Umgebung, soferne die geplanten Maßnahmen geeignet sind, den Schutz der Feuchtgebiete zu gefährden.
 (3) Unter das Verbot des Abs. 2 fallen nur jene Feuchtwiesenflächen, die von der Landesregierung mit Bescheid zu geschützten Feuchtgebieten erklärt worden sind. Für die Erklärung zum geschützten Feuchtgebiet finden die Bestimmungen der §§ 28, 29 und 34 lit. a sinngemäß Anwendung.
 (4) Ausgenommen von der Regelung des Abs. 2 sind Maßnahmen im Zusammenhang mit der notwendigen Instandhaltung und Wartung bestehender, behördlich genehmigter Anlagen, die notwendige Instandhaltung und Pflege von Uferbereichen sowie Maßnahmen zur Wahrung und Verbesserung des Schutzzweckes.
-(5) Der Landesregierung ist die geplante Maßnahme zeitgerecht anzuzeigen. Soferne nicht § 50 Abs. 4 Anwendung findet, hat diese innerhalb einer Frist von 6 Wochen bescheidmäßig festzustellen, ob die Maßnahme im Sinne des Abs. 2 verboten ist.
+(5) Der Behörde ist die geplante Maßnahme zeitgerecht anzuzeigen. Soferne nicht § 50 Abs. 4 Anwendung findet, hat diese innerhalb einer Frist von 6 Wochen bescheidmäßig festzustellen, ob die Maßnahme im Sinne des Abs. 2 verboten ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40001543","since":"2001-09-07","amended_by":"LGBl. Nr. 31/2001"} -->
+<!-- {"label":"§ 8","id":"LBG40021015","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 8**
 **Sonderbestimmungen in Feuchtgebieten**
-(1) Ausnahmen von den Verboten des § 7 Abs. 2 können von der Landesregierung im Einzelfall unter Anwendung des § 6 Abs. 5 und 6 sowie vom Verbot des § 13 Abs. 1 unter Anwendung des § 22 d Abs. 2 bis 6 oder für wissenschaftliche Zwecke oder Lehrzwecke bewilligt werden.
+(1) Ausnahmen von den Verboten des § 7 Abs. 2 können von der Behörde im Einzelfall unter Anwendung des § 6 Abs. 5 und 6 sowie vom Verbot des § 13 Abs. 1 unter Anwendung des § 22 d Abs. 2 bis 6 oder für wissenschaftliche Zwecke oder Lehrzwecke bewilligt werden.
 (2) Keiner Bewilligung bedarf der landwirtschaftliche oder gewerbliche Schilfschnitt in der Zeit vom 15. Juli bis 15. März.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12003950","since":"1991-03-01"} -->
+<!-- {"label":"§ 9","id":"LBG40021016","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 9**
 **Änderung des Verwendungszweckes, Instandsetzung**
 (1) Einer Bewilligung der Behörde bedarf auch jede Änderung des Verwendungszweckes von bewilligungspflichtigen Anlagen im Sinne dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen
-(2) Die Instandsetzung von Anlagen, die im Sinne dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen bewilligt worden sind, ist vor Beginn der Instandsetzungsarbeiten der Behörde anzuzeigen.
+(2) Die Instandsetzung von Anlagen, die im Sinne dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen bewilligt worden sind, ist vor Beginn der Instandsetzungsarbeiten der Behörde mitzuteilen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40004546","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
@@ -445,11 +487,11 @@ Die Bewertung der Störungen und Verschlechterungen der natürlichen Lebensräum
 (6) Die Landesregierung hat dafür Sorge zu tragen, dass die zur Wahrung des Schutzzwecks und der Erhaltungsziele des Europaschutzgebietes festgelegten wesentlichen Inhalte des Entwicklungs- und Pflegeplans entsprechend umgesetzt werden. Die damit verbundenen Maßnahmen sind grundsätzlich im Sinne einer Vereinbarung im Einvernehmen mit den Grundeigentümerinnen oder und Grundeigentümern oder sonstigen am Grundstück Berechtigten sowie den zur Ausübung der Jagd oder Fischerei Berechtigten durchzuführen. Wird einer Grundeigentümerin oder einem Grundeigentümer jedoch über Antrag eine Entschädigung im Sinne des § 48 zuerkannt, ist die Landesregierung nach Rechtskraft eines gemäß § 48 Abs. 3 oder 4 erlassenen Bescheides berechtigt, solche Maßnahmen zu veranlassen. Die Grundeigentümerinnen und die Grundeigentümer oder sonstige Berechtigte haben diese Maßnahmen zu dulden.
 
 ## § 22d
-<!-- {"label":"§ 22d","id":"LBG40017794","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 22d","id":"LBG40021017","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 22d**
 **Bewilligungen und Ausnahmen**
-(1) Die Landesregierung kann im Einzelfall - allenfalls unter Ausnahme von den gemäß §§ 22b und 22c erlassenen Verboten - Pläne und Projekte im Sinne des § 22e Abs. 1 bewilligen, wenn der Eingriff in ein Europaschutzgebiet das Gebiet in seinen für den Schutzzweck oder die Erhaltungsziele maßgeblichen Bestandteilen nicht erheblich beeinträchtigt.
+(1) Die Behörde kann im Einzelfall - allenfalls unter Ausnahme von den gemäß §§ 22b und 22c erlassenen Verboten - Pläne und Projekte im Sinne des § 22e Abs. 1 bewilligen, wenn der Eingriff in ein Europaschutzgebiet das Gebiet in seinen für den Schutzzweck oder die Erhaltungsziele maßgeblichen Bestandteilen nicht erheblich beeinträchtigt.
 (2) Entgegen der Bestimmung des Abs. 1 dürfen Bewilligungen - allenfalls unter Erteilung von Ausnahmen von den gemäß §§ 22b und 22c erlassenen Verboten - nur erteilt werden, wenn
 - a) keine Alternativlösung gefunden werden kann, die das betreffende Gebiet als solches im Sinne des Abs. 1 nicht beeinträchtigt,
 - b) zwingende Gründe des überwiegenden öffentlichen Interesses einschließlich solcher sozialer oder wirtschaftlicher Art geltend gemacht worden sind und
@@ -460,23 +502,23 @@ Die Bewertung der Störungen und Verschlechterungen der natürlichen Lebensräum
 - c) andere als in lit. b genannte zwingende Gründe des überwiegenden öffentlichen Interesses geltend gemacht werden und eine Stellungnahme der Kommission der Europäischen Gemeinschaften eingeholt worden ist und
 - d) notwendige Ausgleichsmaßnahmen sicherstellen, dass die globale Kohärenz von Natura 2000 geschützt ist.
 (4) Im Falle einer Bewilligung gemäß Abs. 2 oder 3 ist die Bewilligungswerberin oder der Bewilligungswerber verpflichtet, innerhalb einer im Bewilligungsbescheid zu bestimmenden Frist die Ausgleichsmaßnahmen im Sinne des Abs. 2 lit. c und Abs. 3 lit. d zu treffen. Die Kommission der Europäischen Gemeinschaften ist über die Maßnahmen zu unterrichten.
-(5) Eingriffe außerhalb eines Europaschutzgebietes, die geeignet sind, den Schutzzweck oder die Erhaltungsziele zu gefährden, sind der Landesregierung zeitgerecht zur Kenntnis zu bringen. Diese hat entweder innerhalb einer Frist von sechs Monaten denjenigen, der den Eingriff beabsichtigt, zu verständigen, daß das Ergebnis des Ermittlungsverfahrens keine erhebliche Beeinträchtigung des Schutzzweckes oder der Erhaltungsziele ergeben hat, oder eine Entscheidung gemäß Abs. 6 zu treffen.
-(6) Die Landesregierung kann den Eingriff gemäß Abs. 5 untersagen, wenn der Eingriff außerhalb eines Europaschutzgebietes das Gebiet in seinen für den Schutzzweck oder die Erhaltungsziele maßgeblichen Bestandteilen erheblich beeinträchtigt oder eine Bewilligung gemäß den Abs. 2 bis 4 erteilen.
+(5) Eingriffe außerhalb eines Europaschutzgebietes, die geeignet sind, den Schutzzweck oder die Erhaltungsziele zu gefährden, sind der Behörde zeitgerecht zur Kenntnis zu bringen. Diese hat entweder innerhalb einer Frist von sechs Monaten denjenigen, der den Eingriff beabsichtigt, zu verständigen, daß das Ergebnis des Ermittlungsverfahrens keine erhebliche Beeinträchtigung des Schutzzweckes oder der Erhaltungsziele ergeben hat, oder eine Entscheidung gemäß Abs. 6 zu treffen.
+(6) Die Behörde kann den Eingriff gemäß Abs. 5 untersagen, wenn der Eingriff außerhalb eines Europaschutzgebietes das Gebiet in seinen für den Schutzzweck oder die Erhaltungsziele maßgeblichen Bestandteilen erheblich beeinträchtigt oder eine Bewilligung gemäß den Abs. 2 bis 4 erteilen.
 (7) Auf Maßnahmen, die mit dem Schutz, der Pflege und der Entwicklung des Europaschutzgebietes im Sinne des Entwicklungs- und Pflegeplanes des § 22 c Abs. 3 unmittelbar in Verbindung stehen oder hierfür erforderlich sind, finden Einschränkungen der Verordnungen gemäß § 22 b keine Anwendung.
 
 ## § 22e
-<!-- {"label":"§ 22e","id":"LBG40008468","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
+<!-- {"label":"§ 22e","id":"LBG40021018","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 22e**
 **Naturverträglichkeitsprüfung (NVP)**
-(1) Für sämtliche Pläne oder Projekte innerhalb und außerhalb eines Europaschutzgebietes, die nicht unmittelbar mit der Verwaltung eines Europaschutzgebietes in Verbindung stehen oder hiefür nicht notwendig sind, und die ein solches Gebiet einzeln oder in Zusammenhang mit anderen Plänen oder Projekten im Sinne des § 22c Abs. 2 beeinträchtigen könnten (zB Pläne der Infrastruktur, Flächenwidmungspläne und dgl.), haben natürliche und juristische Personen, die solche Pläne oder Projekte erstellen, in Auftrag geben oder sonst verwirklichen wollen - unbeschadet des Abs. 5 - bei der Landesregierung einen Bewilligungsantrag einzubringen.
-(2) Die Landesregierung hat in einem Vorverfahren zu prüfen, ob es sich bei dem Plan oder Projekt um ein Vorhaben des Abs. 1 handelt. Die Betreiberin oder der Betreiber hat der Landesregierung sämtliche Unterlagen zur Verfügung zu stellen, die zur Beurteilung des Sachverhaltes und der Frage, ob es sich um ein Vorhaben gemäß Abs. 1 handelt, notwendig sind. Auf Antrag der Projektwerberin oder des Projektwerbers oder der Burgenländischen Landesumweltanwaltschaft hat die Landesregierung mit Bescheid festzustellen, ob es sich bei dem Plan oder dem Projekt um einen solchen bzw. ein solches gemäß Abs. 1 handelt.
-(3) Die Landesregierung kann im Verfahren nach Abs. 1 die Betreiberin oder den Betreiber eines Planes oder Projektes auffordern, eine Naturverträglichkeitserklärung vorzulegen. Das Verfahren ist entsprechend dem Leitfaden (Anlage), der einen wesentlichen Bestandteil dieses Gesetzes bildet, durchzuführen.
-(4) Die Landesregierung hat Pläne oder Projekte gemäß Abs. 1 unter Anwendung des § 22d Abs. 1 bis 4 zu prüfen und nach Maßgabe dieser Bestimmung eine Entscheidung zu treffen. In Verfahren gemäß § 3 lit. d zweiter Fall (verpflichtende Maßnahmen auf Grund des Vertrages zwischen der Republik Österreich und der Republik Ungarn über die Regelung der wasserwirtschaftlichen Fragen im Grenzgebiet) ist ohne unnötigen Aufschub zu entscheiden.
-(5) Sind Flächenwidmungspläne Prüfungsgegenstand, hat die Landesregierung die Prüfung und Entscheidung im Sinne der Abs. 3 bis 5 im Rahmen des Verfahrens gemäß § 18 Abs. 6 und 7 des Burgenländischen Raumplanungsgesetzes, LGBl. Nr. 18/1969 durchzuführen.
+(1) Für sämtliche Pläne oder Projekte innerhalb und außerhalb eines Europaschutzgebietes, die nicht unmittelbar mit der Verwaltung eines Europaschutzgebietes in Verbindung stehen oder hiefür nicht notwendig sind, und die ein solches Gebiet einzeln oder in Zusammenhang mit anderen Plänen oder Projekten im Sinne des § 22c Abs. 2 beeinträchtigen könnten (zB Pläne der Infrastruktur, Flächenwidmungspläne und dgl.), haben natürliche und juristische Personen, die solche Pläne oder Projekte erstellen, in Auftrag geben oder sonst verwirklichen wollen - unbeschadet des Abs. 5 - bei der Behörde einen Bewilligungsantrag einzubringen.
+(2) Die Behörde hat in einem Vorverfahren zu prüfen, ob es sich bei dem Plan oder Projekt um ein Vorhaben des Abs. 1 handelt. Die Betreiberin oder der Betreiber hat der Behörde sämtliche Unterlagen zur Verfügung zu stellen, die zur Beurteilung des Sachverhaltes und der Frage, ob es sich um ein Vorhaben gemäß Abs. 1 handelt, notwendig sind. Auf Antrag der Projektwerberin oder des Projektwerbers oder der Burgenländischen Landesumweltanwaltschaft hat die Behörde mit Bescheid festzustellen, ob es sich bei dem Plan oder dem Projekt um einen solchen bzw. ein solches gemäß Abs. 1 handelt.
+(3) Die Behörde kann im Verfahren nach Abs. 1 die Betreiberin oder den Betreiber eines Planes oder Projektes auffordern, eine Naturverträglichkeitserklärung vorzulegen. Das Verfahren ist entsprechend dem Leitfaden (Anlage), der einen wesentlichen Bestandteil dieses Gesetzes bildet, durchzuführen.
+(4) Die Behörde hat Pläne oder Projekte gemäß Abs. 1 unter Anwendung des § 22d Abs. 1 bis 4 zu prüfen und nach Maßgabe dieser Bestimmung eine Entscheidung zu treffen. In Verfahren gemäß § 3 lit. d zweiter Fall (verpflichtende Maßnahmen auf Grund des Vertrages zwischen der Republik Österreich und der Republik Ungarn über die Regelung der wasserwirtschaftlichen Fragen im Grenzgebiet) ist ohne unnötigen Aufschub zu entscheiden.
+(5) Sind Flächenwidmungspläne Prüfungsgegenstand, hat die Behörde die Prüfung und Entscheidung im Sinne der Abs. 3 bis 5 im Rahmen des Verfahrens gemäß § 18 Abs. 6 und 7 des Burgenländischen Raumplanungsgesetzes, LGBl. Nr. 18/1969 durchzuführen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40004556","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 23","id":"LBG40021019","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 23**
 **Landschaftsschutzgebiete**
@@ -485,10 +527,10 @@ Die Bewertung der Störungen und Verschlechterungen der natürlichen Lebensräum
 (3) Naturhaushalt ist das Beziehungs- und Wirkungsgefüge zwischen den unbelebten (Licht, Luft, Klima, Relief, Gestein, Boden, Wasser) und belebten (Pflanzen, Tiere, Menschen) Faktoren.
 (4) Landschaftsbild ist die mental verarbeitete Summe aller sinnlichen Empfindungen der realen Landschaftsgestalt von jedem möglichen Blickpunkt zu Land, zu Wasser und aus der Luft.
 (5) Der Landschaftscharakter ist durch wesentliche Struktur- und Gestaltungselemente der Landschaft im Hinblick auf ihre Bedeutung als Gestaltungsfaktoren der Raumbildung, des Landschaftsbildes, des Naturhaushaltes sowie der nachhaltigen Raumnutzung bestimmt.
-(6) Unbeschadet sonstiger Bestimmungen dieses Gesetzes sind in Landschaftsschutzgebieten solche Vorhaben als bewilligungspflichtige festzulegen, die geeignet sind, den jeweils in den Verordnungen bestimmten Schutzgegenstand sowie den Schutzzweck nachteilig zu beeinträchtigen.
-(7) Bewilligungen in Landschaftsschutzgebieten sind von der Bezirksverwaltungsbehörde zu erteilen, wenn
-- a) die in diesem Gesetz für Bewilligungen festgelegten Voraussetzungen gegeben sind und
-- b) der jeweils in der Verordnung festgelegte Schutzgegenstand oder Schutzzweck nicht nachteilig beeinträchtigt wird oder dies nicht zu erwarten ist.
+(6) Unbeschadet sonstiger Bestimmungen dieses Gesetzes sind in Landschaftsschutzgebieten solche Vorhaben als bewilligungspflichtige festzulegen, die geeignet sind, den jeweils in den Verordnungen bestimmten Schutzgegenstand sowie den Schutzzweck nachteilig zu beeinträchtigen. Das Anzeigeverfahren gemäß § 5a gilt auch für bewilligungspflichtige Maßnahmen nach den Landschaftsschutzgebietsverordnungen.
+(7) Die Behörde hat Vorhaben in Landschaftsschutzgebieten zu bewilligen bzw. für das Vorhaben die Freigabe auszusprechen, wenn
+- 1. die in diesem Gesetz für Bewilligungen oder Vorhabensanzeigen festgelegten Voraussetzungen gegeben sind und
+- 2. der jeweils in der Verordnung festgelegte Schutzgegenstand oder Schutzzweck nicht nachteilig beeinträchtigt wird oder dies nicht zu erwarten ist.
 § 6 Abs. 5 und 6 findet sinngemäß Anwendung.
 (8) Als Verbote im Sinne des Abs. 2 sind solche Vorhaben festzulegen, die den Schutzgegenstand, den Schutzzweck oder den Naturhaushalt nachteilig beeinträchtigen.
 (9) Für jedes Landschaftsschutzgebiet ist ein Entwicklungs-, Sanierungs- und Pflegekonzept mit einer Zonierung unterschiedlich wertvoller oder durch unterschiedliche Nutzungsansprüche gekennzeichneter Landschaftsteile anzustreben. Eine solche Zonierung soll insbesondere in Landschaftsschutzgebieten oder Teilen derselben, die zum Naturpark (§ 25) erklärt worden sind, durchgeführt werden.
@@ -526,13 +568,14 @@ Die Bewertung der Störungen und Verschlechterungen der natürlichen Lebensräum
 (5) Die Verwendung der Bezeichnung „Naturpark“ ist allen gestattet, soferne die zentrale organisatorische Verwaltung (Abs. 1 lit. c) zustimmt und diese Bezeichnung für Produkte oder Dienstleistungen einer bestimmten Naturparkgemeinde oder des gesamten Naturparks Verwendung findet. Die Verwendung ist von der Landesregierung zu untersagen, wenn Interessen des Naturparks gefährdet werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40004559","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 26","id":"LBG40021020","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 26**
 **Verfahren und Rechtswirkung**
 (1) Die Landesregierung hat vor Erlassung von Verordnungen gemäß § 14 Abs. 3, 21, 22a, 22b, 23, 24, 25, 38 und 42 Abs. 3 ein Anhörungsverfahren durchzuführen, in dem den betroffenen Gemeinden, der Burgenländischen Landwirtschaftskammer, der Wirtschaftskammer Burgenland, der Kammer für Arbeiter und Angestellte für das Burgenland, der Burgenländischen Landesumweltanwaltschaft und dem Naturschutzbeirat (§ 57) Gelegenheit zur Abgabe einer Stellungnahme zu geben ist. Bei Verordnungen gemäß §§ 21, 24 und 38 ist zudem auch den Grundeigentümerinnen und Grundeigentümern Gelegenheit zur Abgabe einer Stellungnahme zu geben.
 (2) Vor der Erlassung von Verordnungen und nach Durchführung des Verfahrens nach Abs. 1 ist der Entwurf solcher Verordnungen samt einem Übersichtsplan (EDV-Ausfertigung) in den berührten Gemeinden durch vier Wochen zur allgemeinen Einsicht aufzulegen. Die Auflage des Entwurfes ist in den berührten Gemeinden ortsüblich sowie im Landesamtsblatt für das Burgenland zu verlautbaren.
 (3) Vom Zeitpunkt der öffentlichen Kundmachung der Auflage der beabsichtigten Schutzmaßnahmen bis zur Erlassung der Verordnung haben sich die jeweiligen Eigentümer und Verfügungsberechtigten der betroffenen Liegenschaften sowie sonstige Berechtigte jeder Handlung, die die Schutzmaßnahmen beeinträchtigen könnte, zu enthalten. Das Verbot gilt bis zur Erlassung der jeweiligen Verordnung, längstens jedoch sechs Monate vom Zeitpunkt der Auflage der Schutzmaßnahmen.
+(4) Wenn es nach Einleitung eines Verfahrens nach Abs. 1 zur sofortigen Hintanhaltung einer drohenden Zerstörung oder von schädlichen Eingriffen in ein Naturschutzgebiet (§ 21), einen geschützten Landschaftsteil (§ 24) oder in eine Naturhöhle (§ 38) erforderlich ist, kann mittels Mandatsbescheides im Sinne des § 57 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG) die Unterlassung von schädigenden Eingriffen gegenüber der Grundeigentümerin oder dem Grundeigentümer oder sonst hierüber Verfügungsberechtigten von der Behörde verfügt werden. Dieser Bescheid tritt mit Wirksamkeit des Abs. 3, spätestens aber nach sechs Monaten, außer Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG12003957","since":"1991-03-01"} -->
@@ -570,14 +613,14 @@ Die Erklärung eines Naturgebildes oder Kleinbiotopes zum Naturdenkmal sowie der
 Die Behörde hat zur Verzeichnung der in ihrem Bezirk gelegenen Naturdenkmale ein Naturdenkmalbuch zu führen, welches zur allgemeinen Einsicht aufzulegen ist. In diesem Buch sind die Erklärungen zu Naturdenkmalen unter möglichst genauer Beschreibung derselben sowie Widerrufe und Änderungen von Naturdenkmalen einzutragen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40008469","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
+<!-- {"label":"§ 31","id":"LBG40021021","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 31**
 **Schutzbestimmungen**
 (1) Niemand darf am Naturdenkmal Eingriffe oder Veränderungen vornehmen, welche den Bestand oder das Erscheinungsbild, dessen Eigenart, dessen charakteristisches Gepräge oder dessen wissenschaftlichen oder kulturellen Wert beeinträchtigen können.
 (2) Das Verbot nach Abs. 1 bezieht sich auch auf Maßnahmen, die außerhalb des von der Unterschutzstellung betroffenen Bereiches gesetzt werden, soweit von diesen substantielle Veränderungen im Sinne des Abs. 1 am Naturdenkmal bewirkt werden.
 (3) Die Behörde kann den zur Verfügung über das Naturgebilde oder kleinräumige Gebiet Berechtigten sichernde Vorkehrungen zum Zwecke der unversehrten Erhaltung eines Naturgebildes oder kleinräumigen Gebietes, über dessen Erklärung zum Naturdenkmal das Verfahren eingeleitet ist, vorschreiben.
-(4) Die zur Verfügung über das Naturgebilde oder kleinräumige Gebiet Berechtigten haben für die Erhaltung des Naturdenkmales zu sorgen. Sind hiefür erhebliche Aufwendungen erforderlich, muß vor der Erklärung zum Naturdenkmal die Deckung der Kosten durch das Land sichergestellt sein. In der Erklärung zum Naturdenkmal muß in jedem Falle festgelegt werden, wer für die Kosten der Erhaltung des Naturdenkmales aufzukommen hat.
+(4) Die zur Verfügung über das Naturgebilde oder kleinräumige Gebiet Berechtigten haben für die Erhaltung des Naturdenkmals zu sorgen. Sind für die Pflege Aufwendungen notwendig, deren Kosten über den gewöhnlichen Pflegeaufwand hinausgehen, hat diese auf Ansuchen des Verfügungsberechtigten das Land zu tragen; ist das Naturdenkmal oder der geschützte Landschaftsteil Eigentum einer Gebietskörperschaft oder einer Einrichtung, die im Mehrheitseigentum einer Gebietskörperschaft steht, trägt das Land die Hälfte der über den gewöhnlichen Pflegeaufwand hinausgehenden Kosten. Eine anderslautende Vereinbarung im Sinne des § 4 Abs. 3 ist zulässig.
 
 ## § 32
 <!-- {"label":"§ 32","id":"LBG12003962","since":"1991-03-01"} -->
@@ -778,18 +821,18 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 (10) Als Vereinbarung im Sinne des Abs. 1 gelten neben Vereinbarungen gemäß § 4 Abs. 3 auch Vereinbarungen über Förderungen gemäß den Richtlinien des Landschaftspflegefonds (§ 75) oder sonstiger Natur- und Umweltschutzprogramme des Bundes, des Landes oder der Europäischen Union.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40017796","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 49","id":"LBG40021022","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 49**
 **Sicherheitsleistung**
 (1) In den Bescheiden, mit denen eine Bewilligung nach diesem Gesetz oder nach einer auf Grund dieses Gesetzes erlassenen Verordnung unter Auflagen oder befristet erteilt wird oder in denen zusätzliche Auflagen gemäß § 51 Abs. 4 vorgeschrieben werden, kann, soweit dies aus den besonderen Gründen des Einzelfalls erforderlich erscheint, eine Sicherheitsleistung bis zur Höhe der voraussichtlichen Kosten der Ausführung der Auflagen bzw. der Maßnahmen vorgeschrieben werden. Eine solche kann jedenfalls unterbleiben, wenn die Durchführung solcher Maßnahmen und Auflagen durch andere Rechtsvorschriften gewährleistet wird.
-(2) Bei Anlagen nach § 5 lit. b ist in Bescheiden nach Abs. 1 jedenfalls vorzuschreiben, dass vor Öffnung eines Abschnitts eine angemessene Sicherheitsleistung für die Ausführung der Maßnahmen bzw. der Auflagen zur Endgestaltung dieses Abschnitts in Höhe der voraussichtlichen Ausführungskosten zu leisten ist. Die Vorschreibung einer Sicherheitsleistung hat insoweit zu unterbleiben, als für denselben Sicherungszweck bereits aufgrund anderer Rechtsvorschriften eine Sicherheitsleistung zu erbringen ist.
+(2) Bei Anlagen nach § 5 Abs. 2 Z 1 lit. c ist in Bescheiden nach Abs. 1 jedenfalls vorzuschreiben, dass vor Öffnung eines Abschnitts eine angemessene Sicherheitsleistung für die Ausführung der Maßnahmen bzw. der Auflagen zur Endgestaltung dieses Abschnitts in Höhe der voraussichtlichen Ausführungskosten zu leisten ist. Die Vorschreibung einer Sicherheitsleistung hat insoweit zu unterbleiben, als für denselben Sicherungszweck bereits aufgrund anderer Rechtsvorschriften eine Sicherheitsleistung zu erbringen ist.
 (3) Als Leistung einer Sicherstellung gilt eine finanzielle Sicherstellung, zB eine Bankgarantie, eine entsprechende Versicherung, ein gesperrtes Bankkonto, oder etwas Gleichwertiges wie eine Haftungserklärung einer Gebietskörperschaft. Eine Sicherstellung muss der Behörde jedenfalls im Fall einer Insolvenz für die Durchführung der erforderlichen Maßnahmen zur Verfügung stehen, dh. vom Vermögen des Deponieinhabers abtrennbar sein. Eine Bürgschaft oder Haftungserklärung eines privatrechtlichen Unternehmens, ausgenommen eine Bankgarantie oder Versicherung im Sinne des ersten Satzes, ist nicht zulässig.
 (4) Die Sicherheitsleistungen sind zur Deckung der Kosten einer allfälligen Ersatzvornahme im Verwaltungsvollstreckungsverfahren zu verwenden. Fällt der Zweck der Sicherheitsleistung weg, ist die Sicherheitsleistung samt allenfalls aufgelaufener Zinserträge zurückzuerstatten.
 (5) Die Behörde hat die bescheidmäßig festgelegte Sicherstellung, insbesondere die Höhe, zu überprüfen und erforderlichenfalls bescheidmäßig anzupassen, wenn sich die rechtlichen Verpflichtungen, deren Erfüllung von der Sicherstellung umfasst ist, ändern. Eine Änderung der rechtlichen Verpflichtungen kann sich insbesondere durch eine Änderung des Bewilligungsbescheides ergeben.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40017797","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 50","id":"LBG40021023","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **XII. Abschnitt**
 **Verfahren**
@@ -797,42 +840,43 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 **Ansuchen**
 (1) Die Erteilung von Bewilligungen nach diesem Gesetz ist schriftlich zu beantragen.
 (2) In einem Antrag sind Art, Lage, Umfang und Verwendung des Vorhabens anzugeben. Das Eigentum am betroffenen Grundstück ist glaubhaft zu machen. Ist die Antragstellerin oder der Antragsteller nicht Grundeigentümerin oder Grundeigentümer, ist die Zustimmung der Grundeigentümerin oder des Grundeigentümers zur beantragten Maßnahme schriftlich nachzuweisen, es sei denn, dass auf Grund anderer gesetzlicher Regelungen für die beantragte Maßnahme eine Enteignung oder eine Einräumung von Zwangsrechten möglich ist.
-(3) Dem Antrag sind die zur Beurteilung des Vorhabens erforderlichen Unterlagen, insbesondere Pläne, Beschreibungen, Skizzen und dgl. in dreifacher Ausfertigung anzuschließen. Dem Antrag auf Bewilligung eines Vorhabens nach § 5 lit. b und i ist ein Abschlussbetriebsplan vorzulegen. Dieser hat insbesondere eine planliche Darstellung und schriftliche Beschreibung der Endgestaltung bei Schließung oder Stilllegung der Anlage oder eines ihrer Abschnitte sowie Angaben über die Umsetzungsfristen zu enthalten. Eine Anlage nach § 5 lit. b und i ist in Abschnitte zu teilen, die jeweils eine Fläche von 5 ha nicht übersteigen dürfen.
+(3) Dem Antrag sind die zur Beurteilung des Vorhabens erforderlichen Unterlagen, insbesondere Pläne, Beschreibungen, Skizzen und dgl. in dreifacher Ausfertigung anzuschließen. Dem Antrag auf Bewilligung eines Vorhabens nach § 5 Abs. 2 Z 1 lit. c und d ist ein Abschlussbetriebsplan vorzulegen. Dieser hat insbesondere eine planliche Darstellung und schriftliche Beschreibung der Endgestaltung bei Schließung oder Stilllegung der Anlage oder eines ihrer Abschnitte sowie Angaben über die Umsetzungsfristen zu enthalten. Eine Anlage nach § 5 Abs. 2 Z 1 lit. c und d ist in Abschnitte zu teilen, die jeweils eine Fläche von 5 ha nicht übersteigen dürfen.
 (4) Die Behörde kann die Vorlage von Unterlagen verlangen, die zur Beurteilung der voraussichtlichen Auswirkungen eines Vorhabens auf die Natur (§ 1) sowie zur Bewertung des öffentlichen Interesses an der beantragten Maßnahme (§§ 6 Abs. 5, 8 Abs. 1 lit. b, 18 Abs. 3 lit. c) erforderlich sind. Aufgabe der Beurteilung der Auswirkungen auf die Natur ist es insbesondere, auf fachlicher Grundlage die Auswirkungen auf Tiere und Pflanzen, auf Biotope und Ökosysteme sowie auf die Landschaft zu identifizieren, zu beschreiben und zu bewerten.
-(5) Werden Angaben oder Unterlagen im Sinne der Abs. 2 bis 4 nicht oder nicht vollständig beigebracht, ist nach § 13 Abs. 3 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG), vorzugehen.
+(5) Werden Angaben oder Unterlagen im Sinne der Abs. 2 bis 4 nicht oder nicht vollständig beigebracht, ist nach § 13 Abs. 3 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG), vorzugehen. Die Vorlage von Urkunden entfällt, wenn die zu beweisenden Tatsachen und Rechtsverhältnisse durch Einsicht in die der Behörde zur Verfügung stehenden Register, insbesondere durch Abfrage des Grundbuchs (§ 6 des Grundbuchsumstellungsgesetzes - GUG, BGBl. Nr. 550/1980), festgestellt werden können.
 (6) Wenn über einen Antrag eine mündliche Verhandlung durchgeführt wird, ist diese nach Möglichkeit mit nach anderen Gesetzen erforderlichen mündlichen Verhandlungen zu verbinden.
+(7) Die Abs. 1 bis 5 gelten sinngemäß auch für das Anzeigeverfahren gemäß § 5a, sofern hiefür in letzterer Bestimmung nicht gesonderte Regelungen getroffen sind.
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG40017798","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 51","id":"LBG40021024","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 51**
 **Auflagen, Befristungen, Bedingungen**
 (1) Eine Bewilligung nach diesem Gesetz ist zu befristen oder an Auflagen oder Bedingungen zu binden, wenn dies nach dem Zweck, der Art der Ausführung oder der Beschaffenheit des Vorhabens oder der Maßnahme erforderlich und möglich ist. Im Falle der Befristung sind der Antragstellerin oder dem Antragsteller durch Auflagen die Maßnahmen, die im Interesse des Schutzes und der Pflege der Natur und/oder der Landschaft nach Ablauf der Frist zu treffen sind, aufzutragen. Die sich aus der Bewilligung und den damit verbundenen Bedingungen und Auflagen ergebenden Rechte und Pflichten haften auf dem Grundstück und treffen die jeweils dinglich Berechtigten (Eigentümerinnen und Eigentümer, Servitutsberechtigte, Personen mit Fruchtgenussrecht), wobei diese Folge im Falle des § 50 Abs. 2 erst mit Erteilung der Zustimmung der Eigentümerin oder des Eigentümers des Grundstückes oder der rechtskräftigen Enteignung oder der rechtskräftigen Einräumung von Zwangsrechten eintritt. Soweit von einer naturschutzbehördlichen Bewilligung mehrere Grundstücke erfasst werden und die Schutzziele ein Zusammenwirken der Betroffenen erfordern, können die erforderlichen auf die Betroffenheit abgestellten organisatorischen und verfahrensrechtlichen Vorkehrungen (Bildung von Gemeinschaften und Regelung der Willensbildung) auch durch Auflagen getroffen werden.
-(2) Eine Versagung einer Bewilligung nach diesem Gesetz darf nicht erfolgen, wenn sich die Gründe dafür durch Auflagen beseitigen lassen. Hiedurch darf ein Vorhaben in seinem Wesen nicht verändert werden. Im Rahmen solcher Auflagen können auch Rekultivierungsmaßnahmen vorgeschrieben werden. Bei Anlagen nach § 5 lit. b, die in mehr als zwei Abschnitte geteilt sind, kann die Behörde festlegen, dass nach Öffnung von zwei Abschnitten ein weiterer jeweils nur nach abgeschlossener Rekultivierung des zweitletzten geöffneten Abschnitts geöffnet werden darf. Nähere Vorgaben über die erforderlichen Rekultivierungsmaßnahmen kann die Landesregierung mit Verordnung festlegen.
+(2) Eine Versagung einer Bewilligung nach diesem Gesetz darf nicht erfolgen, wenn sich die Gründe dafür durch Auflagen beseitigen lassen. Hiedurch darf ein Vorhaben in seinem Wesen nicht verändert werden. Im Rahmen solcher Auflagen können auch Rekultivierungsmaßnahmen vorgeschrieben werden. Bei Anlagen nach § 5 Abs. 2 Z 1 lit. c, die in mehr als zwei Abschnitte geteilt sind, kann die Behörde festlegen, dass nach Öffnung von zwei Abschnitten ein weiterer jeweils nur nach abgeschlossener Rekultivierung des zweitletzten geöffneten Abschnitts geöffnet werden darf. Nähere Vorgaben über die erforderlichen Rekultivierungsmaßnahmen kann die Landesregierung mit Verordnung festlegen.
 (3) Umfaßt ein bewilligungspflichtiges Vorhaben mehr als eine bauliche Anlage und besteht nur hinsichtlich der Gesamtheit der baulichen Anlagen kein Versagungsgrund, so hat die Behörde festzulegen, in welcher Reichenfolge die baulichen Anlagen ausgeführt werden müssen, falls nicht die gleichzeitige Ausführung erfolgt.
 (4) Ergibt sich nach Rechtskraft einer Bewilligung, dass die gemäß § 6 Abs. 1 wahrzunehmenden Schutzziele oder das öffentliche Interesse im Sinne des § 6 Abs. 5 trotz Einhaltung allfälliger im Bewilligungsbescheid vorgeschriebener Auflagen nicht hinreichend geschützt sind, kann die Behörde andere oder zusätzliche Auflagen unter Berücksichtigung der für die Bewilligung maßgebenden Interessen vorschreiben. Insbesondere kann die Behörde, soweit dies zum Schutz der in § 6 Abs. 1 genannten Interessen erforderlich ist, die Rekultivierung abgebauter Flächen vorschreiben; nähere Vorgaben über die erforderlichen Rekultivierungsmaßnahmen kann die Landesregierung mit Verordnung festlegen. Die Behörde hat solche Auflagen nur dann vorzuschreiben, wenn diese verhältnismäßig sind und der mit der Erfüllung der Auflage verbundene Aufwand in einem angemessenen Verhältnis zu dem damit angestrebten Erfolg steht.
 (5) Ergibt sich nach Rechtskraft eines Bescheides, dass die Voraussetzungen, die der Behörde als Grundlage für eine Ausnahmebewilligung gedient haben, nicht mehr gegeben sind, ist Abs. 4 sinngemäß anzuwenden.
 
 ## § 51a
-<!-- {"label":"§ 51a","id":"LBG40017817","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 51a","id":"LBG40021025","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 51a**
 **Ausgleichsmaßnahmen**
-(1) Greifen Vorhaben gemäß § 5 lit. b oder i in erheblichem Umfang in Gebiete ein, für die durch Verordnung gemäß § 6a besondere Entwicklungsziele festgesetzt wurden, so kann die Behörde an Stelle der Untersagung des Vorhabens die angestrebte Bewilligung unter Vorschreibung von Ausgleichsmaßnahmen erteilen.
+(1) Greifen Vorhaben gemäß § 5 Abs. 2 Z 1 lit. c oder d in erheblichem Umfang in Gebiete ein, für die durch Verordnung gemäß § 6a besondere Entwicklungsziele festgesetzt wurden, so kann die Behörde an Stelle der Untersagung des Vorhabens die angestrebte Bewilligung unter Vorschreibung von Ausgleichsmaßnahmen erteilen.
 (2) Die Erteilung einer Bewilligung unter Vorschreibung von Ausgleichsmaßnahmen gemäß Abs. 1 ist nur zulässig, wenn die Ausgleichsmaßnahmen alle folgenden Voraussetzungen erfüllen:
 - 1. Die Ausgleichsmaßnahmen werden eine wesentliche Verbesserung des Landschaftsbildes oder des Naturhaushaltes bewirken.
 - 2. Durch die Ausgleichsmaßnahmen werden die nachteiligen Auswirkungen jener Maßnahme, die bewilligt werden soll, zumindest ausgeglichen. Nach Maßgabe der Verfügbarkeit und wirtschaftlichen Zumutbarkeit ist vorzusehen, dass die Ausgleichsmaßnahmen in natura im Projektgebiet bzw. nach Möglichkeit in räumlicher Nähe (im betroffenen oder einem benachbarten Naturraum) vorgeschrieben werden.
 - 3. Die Maßnahmen sind selbst bewilligungsfähig nach den Bestimmungen dieses Gesetzes und den aufgrund dieses Gesetzes erlassenen Verordnungen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40017799","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 52","id":"LBG40021026","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 52**
 **Verfahrensstellung der Gemeinden**
-In Bewilligungsverfahren nach den § 5 lit. a bis i und § 22e kommt den Gemeinden, in deren Gebiet das Vorhaben vorgesehen ist, zum Schutz der öffentlichen Interessen im Sinne des § 1 die Stellung von Parteien zu (§ 8 AVG). In diesen Fällen kann die Gemeinde zum Schutz der angeführten öffentlichen Interessen gegen Bescheide Beschwerde an das Landesverwaltungsgericht und Revision an den Verwaltungsgerichtshof erheben. Dieselben Rechte gelten für die Gemeinde auch in Verfahren über bewilligungspflichtige Vorhaben nach den Landschaftsschutzgebietsverordnungen (§ 23).
+In Bewilligungsverfahren nach den § 5 Abs. 2 und § 22e kommt den Gemeinden, in deren Gebiet das Vorhaben vorgesehen ist, zum Schutz der öffentlichen Interessen im Sinne des § 1 die Stellung von Parteien zu (§ 8 AVG). In diesen Fällen kann die Gemeinde zum Schutz der angeführten öffentlichen Interessen gegen Bescheide Beschwerde an das Landesverwaltungsgericht und Revision an den Verwaltungsgerichtshof erheben. Dieselben Rechte gelten für die Gemeinde auch in Verfahren über bewilligungspflichtige Vorhaben nach den Landschaftsschutzgebietsverordnungen (§ 23).
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG40017800","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 53","id":"LBG40021027","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 53**
 **Erlöschen von Bewilligungen**
@@ -841,39 +885,48 @@ In Bewilligungsverfahren nach den § 5 lit. a bis i und § 22e kommt den Gemeind
 - b) Unterlassung der tatsächlichen Inangriffnahme des Vorhabens binnen zwei Jahren ab Rechtskraft der Bewilligung;
 - c) Unterlassung der dem Bescheid entsprechenden Fertigstellung des Vorhabens innerhalb der im Bewilligungsbescheid bestimmten Frist; ist eine derartige Frist nicht bestimmt, innerhalb von fünf Jahren ab Rechtskraft der Bewilligung. Im Falle des § 51 Abs. 3 erlischt die Bewilligung für jene baulichen Anlagen, für die die Voraussetzungen nach Abs. 1 lit. b nicht gegeben sind;
 - d) den Wegfall der Voraussetzungen (§ 6), die Grundlagen einer Bewilligung nach naturschutzrechtlichen Vorschriften gewesen sind, und seit diesem Zeitpunkt nicht mehr als fünf Jahre vergangen sind. Die Nachweise sind von der Bewilligungswerberin oder dem Bewilligungswerber zu erbringen.
-(2) Die Bewilligung für eine Anlage zur Entnahme mineralischer Rohstoffe gemäß § 5 lit. b erlischt unbeschadet des Abs. 1, wenn
+(2) Die Bewilligung für eine Anlage zur Entnahme mineralischer Rohstoffe gemäß § 5 Abs. 2 Z 1 lit. c erlischt unbeschadet des Abs. 1, wenn
 - 1. die Betreiberin oder der Betreiber dreimal wegen einer Verwaltungsübertretung nach § 78a Abs. 1 Z 1 bis 3 und Abs. 2 oder einer im Zusammenhang mit dieser Anlage stehenden Zuwiderhandlung gemäß § 78 Abs. 1 und 2 rechtskräftig bestraft wurde, wobei für diese Rechtsfolge lediglich Verwaltungsstrafen, die nach den verwaltungsstrafrechtlichen Bestimmungen noch nicht getilgt sind, maßgeblich sind, oder
 - 2. der Abbau eines Abschnitts nicht innerhalb der im Bewilligungsbescheid festgelegten Frist oder sonst nicht innerhalb von fünf Jahren nach seiner Öffnung abgeschlossen oder ein abgebauter Abschnitt nicht innerhalb der im Bewilligungsbescheid oder in der Verordnung gemäß § 51 Abs. 1 bestimmten Frist rekultiviert wird.
 (3) Die in Abs. 1 und Abs. 2 Z 2 genannten Fristen können aus triftigen Gründen verlängert werden, wenn darum vor Ablauf der Frist angesucht wird und dies mit den Interessen des Schutzes und der Pflege der Natur und Landschaft vereinbar ist.
 
 ## § 54
-<!-- {"label":"§ 54","id":"LBG40015730","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 54","id":"LBG40021028","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 54**
 **Arbeitseinstellung**
-(1) Werden Handlungen oder Maßnahmen, die nach diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung oder eines Bescheides verboten oder bewilligungspflichtig sind, entgegen dem Verbot, ohne Bewilligung oder abweichend von der Bewilligung ausgeführt, so hat die Behörde die Einstellung gegenüber den nach § 55 zur allfälligen Wiederherstellung Verpflichteten zu verfügen.
+(1) Werden Handlungen oder Maßnahmen, die nach diesem Gesetz oder einer aufgrund dieses Gesetzes erlassenen Verordnung oder eines Bescheides verboten, bewilligungs- oder anzeigepflichtig sind, entgegen dem Verbot, ohne Bewilligung oder Vorhabensfreigabe oder wesentlich abweichend von der Bewilligung oder der Vorhabensfreigabe ausgeführt, so hat die Behörde die Einstellung gegenüber den nach § 55 zur allfälligen Wiederherstellung Verpflichteten zu verfügen.
 (2) Stellen Naturschutzorgane (§ 61) an Ort und Stelle fest, daß die Voraussetzungen des Abs. 1 gegeben sind, haben sie nach unverzüglicher Verständigung und über Anordnung der Behörde ohne weiteres Verfahren die Weiterführung der Arbeiten zu untersagen (vorläufige Arbeitseinstellung). Diese Anordnung tritt außer Kraft, wenn die Behörde nicht binnen einer Woche die Einstellung nach Abs. 1 verfügt. Einer Beschwerde an das Landesverwaltungsgericht kommt keine aufschiebende Wirkung zu.
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG40017801","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 55","id":"LBG40021029","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 55**
-**Gefahr im Verzug und Wiederherstellung**
-(1) Wenn es nach Einleitung eines Verfahrens nach § 26 Abs. 1 zur sofortigen Hintanhaltung einer drohenden Zerstörung oder von schädlichen Eingriffen in ein Naturschutzgebiet (§ 21), einen geschützten Landschaftsteil (§ 24) oder in eine Naturhöhle (§ 38) erforderlich ist, kann mittels Mandatsbescheides im Sinne des § 57 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG), Unterlassung von schädigenden Eingriffen gegenüber der Grundeigentümerin oder dem Grundeigentümer oder sonst hierüber Verfügungsberechtigten von der Landesregierung verfügt werden. Dieser Bescheid tritt mit Wirksamkeit des § 26 Abs. 3, spätestens aber nach 6 Monaten, außer Kraft.
-(2) Wurden Maßnahmen, die nach diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung verboten oder bewilligungspflichtig sind, entgegen dem Verbot, ohne Bewilligung wesentlich abweichend von der Bewilligung oder entgegen einer Verfügung nach Abs. 1 ausgeführt oder ist eine Bewilligung nach § 53 Abs. 1 lit. c oder d oder § 53 Abs. 2 erloschen, ist die Wiederherstellung des rechtmäßigen Zustandes von der Behörde binnen angemessener festzusetzender Frist aufzutragen. Ist die Wiederherstellung des rechtmäßigen Zustandes nicht möglich oder zweckmäßig oder würde dies den Zielsetzungen dieses Gesetzes widersprechen, können entsprechende Maßnahmen zur Herbeiführung eines den Interessen des Schutzes und der Pflege der Natur und Landschaft möglichst weitgehend Rechnung tragenden Zustandes vorgeschrieben werden.
-(3) Die Wiederherstellung oder sonstige nach Abs. 2 zu setzende Maßnahmen obliegen in den Fällen, in denen Maßnahmen wesentlich abweichend von einer Bewilligung ausgeführt werden, der Person, die den Antrag gestellt hat sowie deren Rechtsnachfolgerin oder Rechtsnachfolger, im Übrigen jener Person, welche die Maßnahmen veranlasst oder gesetzt hat oder vor dem Erlöschen der Bewilligung deren Inhaberin oder Inhaber war. Kann diese nicht herangezogen werden, obliegt die Verpflichtung der Grundeigentümerin oder dem Grundeigentümer. Trifft letztere und sonstige Berechtigte nicht die Verpflichtung nach dem ersten Satz, so haben diese die Durchführung der Maßnahmen zu dulden.
+**Wiederherstellung**
+(1) Wird ein bewilligungspflichtiges oder anzeigepflichtiges Vorhaben ohne Bewilligung oder Vorhabensfreigabe ausgeführt oder im Zuge der Vorhabensausführung vom Inhalt der Bewilligung oder Vorhabensfreigabe wesentlich abgegangen, hat die Behörde die Verpflichtete oder den Verpflichteten gemäß Abs. 5 aufzufordern, binnen vier Wochen um nachträgliche Bewilligung anzusuchen oder die Vorhabensanzeige zu erstatten. Kommt die Bescheidadressatin oder der Bescheidadressat dieser Aufforderung innerhalb der Frist nicht nach oder wird die Bewilligung oder die Vorhabensfreigabe nicht erteilt, hat die Behörde die Wiederherstellung des rechtmäßigen Zustands zu verfügen.
+(2) Die Aufforderung um nachträgliche Bewilligung anzusuchen oder die Vorhabensanzeige zu erstatten hat nicht zu ergehen, wenn einer nachträglichen Bewilligung oder Vorhabensfreigabe von vornherein rechtliche Hindernisse entgegenstehen. Dies betrifft insbesondere den Fall, dass das betroffene Vorhaben aufgrund der geltenden Flächenwidmung unzulässig ist. In diesen Fällen ist sofort die Herstellung des rechtmäßigen Zustands zu verfügen. Ist die Beseitigung eines solchen rechtlichen Hindernisses absehbar, kann die Behörde auch einen bedingten Wiederherstellungsauftrag erlassen.
+(3) Wurden Maßnahmen, die nach diesem Gesetz oder einer aufgrund dieses Gesetzes erlassenen Verordnung verboten sind, entgegen dem Verbot oder entgegen einer Verfügung nach § 26 Abs. 4 ausgeführt oder ist eine Bewilligung nach § 53 Abs. 1 lit. c oder d oder § 53 Abs. 2 erloschen, ist die Wiederherstellung des rechtmäßigen Zustands von der Behörde binnen angemessener festzusetzender Frist aufzutragen.
+(4) Ist die Wiederherstellung des rechtmäßigen Zustands nach Abs. 1, 2 oder 3 nicht möglich oder zweckmäßig oder würde dies den Zielsetzungen dieses Gesetzes widersprechen, können entsprechende Maßnahmen zur Herbeiführung eines den Interessen des Schutzes und der Pflege der Natur und Landschaft möglichst weitgehend Rechnung tragenden Zustands vorgeschrieben werden.
+(5) Die Wiederherstellung oder sonstige nach Abs. 1 und 2 zu setzende Maßnahmen obliegen in den Fällen, in denen Maßnahmen wesentlich abweichend von einer Bewilligung oder Vorhabensfreigabe ausgeführt werden, der Person, die den Antrag gestellt oder das Vorhaben angezeigt hat sowie deren Rechtsnachfolgerin oder Rechtsnachfolger, im Übrigen jener Person, welche die Maßnahmen veranlasst oder gesetzt hat oder vor dem Erlöschen der Bewilligung deren Inhaberin oder Inhaber war. Kann diese nicht herangezogen werden, obliegt die Verpflichtung der Grundeigentümerin oder dem Grundeigentümer. Trifft letztere und sonstige Berechtigte nicht die Verpflichtung nach dem ersten Satz, so haben diese die Durchführung der Maßnahmen zu dulden.
+(6) Ein Bescheid betreffend die Herstellung des gesetzmäßigen Zustands wird trotz Anhängigkeit eines Ansuchens um Erteilung der nachträglichen Bewilligung oder einer nachträglichen Vorhabensanzeige vollstreckbar, wenn hinsichtlich des verfahrensgegenständlichen Objekts bereits zweimal nachträgliche Bewilligungen beantragt und verweigert wurden oder das Vorhaben zweimal angezeigt und untersagt wurde.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40017802","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 56","id":"LBG40021030","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **XIII. Abschnitt**
 **Organisation**
 **§ 56**
 **Behörden**
-(1) Soweit im vorliegenden Gesetz oder in den auf Grund dieses Gesetzes erlassenen Verordnungen nicht anderes bestimmt ist, ist die Bezirksverwaltungsbehörde in erster Instanz für die Besorgung der Angelegenheiten dieses Gesetzes zuständig. Soweit Maßnahmen, die in die Zuständigkeit der Bezirksverwaltungsbehörden fallen, sich auf Sprengel mehrerer Bezirksverwaltungsbehörden beziehen, geht die Zuständigkeit auf die Landesregierung über.
-(2) In Feuchtgebieten gemäß § 7 und in Gebieten, die im Sinne des § 81 Abs. 16 von der Landesregierung als Beitrag zum kohärenten europäischen ökologischen Netz („Natura 2000“) an die Europäische Kommission gemeldet oder die von der Landesregierung als Europaschutzgebiete (§ 22b) ausgewiesen worden sind, ist die Zuständigkeit der Landesregierung gegeben. Die Zuständigkeit der Landesregierung erstreckt sich auch auf die Restbereiche jener Schutzgebiete, die nur zum Teil zum europäischen ökologischen Netz „Natura 2000“ gehören.
-(3) Bedarf ein Projekt nach diesem Gesetz sowohl einer Bewilligung durch die Bezirksverwaltungsbehörde als auch der Landesregierung, ist die Landesregierung zur Entscheidung nach diesem Gesetz über das gesamte Projekt zuständig.
-(4) Soweit der Geltungsbereich dieses Gesetzes betroffen ist, ist zuständige Behörde für Maßnahmen nach der Verordnung (EU) Nr. 1143/2014 über die Prävention und das Management der Einbringung und Ausbreitung invasiver gebietsfremder Arten, ABl. Nr. L 317 vom 04.11.2014 S. 35, die Landesregierung. Die Landesregierung kann mit Verordnung einzelne Aufgaben an die Bezirksverwaltungsbehörden delegieren, wenn dies im Interesse der Zweckmäßigkeit, Einfachheit und Sparsamkeit gelegen ist.
+(1) Soweit in diesem Gesetz oder in den aufgrund dieses Gesetzes erlassenen Verordnungen nicht anderes bestimmt ist, ist die Bezirksverwaltungsbehörde für die Besorgung der Angelegenheiten dieses Gesetzes zuständig.
+(2) Die Zuständigkeit der Landesregierung besteht
+- 1. für Verfahren, die nach anderen Rechtsvorschriften eines weiteren Verfahrens durch den Landeshauptmann oder die Landesregierung bedürfen;
+- 2. für Maßnahmen in Feuchtgebieten und in Gebieten, die im Sinne des § 81 Abs. 16 von der Landesregierung als Beitrag zum kohärenten europäischen ökologischen Netz („Natura 2000“) an die Europäische Kommission gemeldet oder die von der Landesregierung als Europaschutzgebiete (§ 22b) ausgewiesen worden sind, ausgenommen für
+  - a) Maßnahmen, die nach anderen Rechtsvorschriften (zB dem Wasserrechtsgesetz 1959 oder dem Forstgesetz 1975, BGBl. Nr. 440/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016) eines weiteren Verfahrens durch die Bezirksverwaltungsbehörde oder eines Verfahrens nach dem Burgenländischen Baugesetz 1997 bedürfen, und
+  - b) Bewilligungen von Werbeeinrichtungen nach § 11a;
+- 3. für Maßnahmen im Bereich der Zone des Neusiedler Sees einschließlich des Schilfgürtels und des Seevorgeländes gemäß der Anlage 2;
+- 4. für Maßnahmen, die sich auf Sprengel mehrerer Bezirksverwaltungsbehörden beziehen oder die mit Anlagen in einem anderen Verwaltungssprengel in einem sachlichen, funktionellen oder örtlichen Zusammenhang stehen.
+(3) Die Landesregierung kann mit Verordnung einzelne in ihre Zuständigkeit fallende Angelegenheiten an die Bezirksverwaltungsbehörden delegieren, wenn dies im Interesse der Zweckmäßigkeit, Einfachheit und Sparsamkeit gelegen ist.
+(4) Sofern für ein Vorhaben sowohl eine Bewilligung nach diesem Gesetz als auch nach den Bestimmungen des Bgld. Starkstromwegegesetzes, LGBl. Nr. 10/1971, oder des Burgenländischen Elektizitätswesengesetzes 2006, LGBl. Nr. 59/2006, erforderlich ist, obliegt die Vollziehung dieses Gesetzes der zuständigen Elektrizitätsbehörde. Die näheren Bestimmungen enthalten die elektrizitätsrechtlichen Gesetze.
 
 ## § 57
 <!-- {"label":"§ 57","id":"LBG12003981","since":"1991-03-01"} -->
@@ -1069,16 +1122,16 @@ Die Verwendung der Bezeichnung Verbotszone am Neusiedler See, Naturschutzgebiet,
 (4) Die der Gemeinde zufallenden Mittel sind für Angelegenheiten des Natur- und Landschaftsschutzes sowie der Landschafts- und Ortsbildpflege, zur Verbesserung der ökologischen Infrastruktur, für naturnahe Erholungsformen in der Gemeinde, die Umweltbildung oder die Umwelterziehung zu verwenden.
 
 ## § 75b
-<!-- {"label":"§ 75b","id":"LBG40017806","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 75b","id":"LBG40021031","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 75b**
 **Abgabenschuldnerin/Abgabenschuldner, Ausmaß**
-(1) Zur Entrichtung der Landschaftsschutzabgabe ist nach Maßgabe des Abs. 2 die Inhaberin oder der Inhaber einer Bewilligung zum Betrieb einer Anlage zur Entnahme mineralischer Rohstoffe gemäß § 5 lit. b verpflichtet.
+(1) Zur Entrichtung der Landschaftsschutzabgabe ist nach Maßgabe des Abs. 2 die Inhaberin oder der Inhaber einer Bewilligung zum Betrieb einer Anlage zur Entnahme mineralischer Rohstoffe gemäß § 5 Abs. 2 Z 1 lit. c verpflichtet.
 (2) Die Landschaftsschutzabgabe beträgt 0,43 Euro pro m³ der im Bewilligungsbescheid zum Abbau freigegebenen Kubatur. Das oberflächige Bodenaushubmaterial (humoser Oberboden und Zwischenboden) der Anlage ist in die Bemessungsgrundlage nicht einzurechnen. Über dieses Volumen hat die oder der Abgabepflichtige der Abgabenbehörde eine entsprechende Bestätigung durch eine einschlägig ausgebildete und hiezu befugte Fachkraft beizubringen.
 (3) Die Landesregierung hat durch Verordnung den in Abs. 2 genannten Abgabensatz neu festzusetzen, wenn sich der von der Statistik Austria verlautbarte Verbraucherpreisindex 2010 seit der letzten Festsetzung bis Juli des Vorjahres um mindestens 10% geändert hat. Dabei sind die Kommastellen auf einen ganzen Centbetrag abzurunden. Grundlage für die erstmalige Neufestsetzung ist der für den Jänner 2016 von der Statistik Austria verlautbarte Verbraucherpreisindex 2010.
 
 ## § 75c
-<!-- {"label":"§ 75c","id":"LBG40019931","since":"2018-07-03","amended_by":"LGBl. Nr. 35/2018"} -->
+<!-- {"label":"§ 75c","id":"LBG40021032","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 75c**
 **Abgabenschuld, Fälligkeit, Neufestsetzung und Abrechnung der Abgabe**
@@ -1087,14 +1140,14 @@ Die Verwendung der Bezeichnung Verbotszone am Neusiedler See, Naturschutzgebiet,
 (3) Die Abgabe wird an dem der Rechtskraft des Festsetzungsbescheides folgenden 15. Februar, 15. Mai, 15. August und 15. November jeweils im Ausmaß des für das (allenfalls nicht volle) Kalendervierteljahr vorgesehenen Teilbetrags fällig. Sofern die Rechtskraft des Festsetzungsbescheides nach dem Fälligkeitstag dieses Kalendervierteljahres eintritt, ist der für dieses (allenfalls nicht volle) Kalendervierteljahr zu entrichtende Teilbetrag spätestens einen Monat nach Rechtskraft des Festsetzungsbescheides zu entrichten. Mit dem ersten Fälligkeitstag nach Rechtskraft des Festsetzungsbescheides sind auch Teilbeträge in einer solchen Anzahl fällig und zu entrichten, wie (allenfalls nicht volle) Kalendervierteljahre zwischen dem Tag der Rechtskraft des Bewilligungsbescheides und dem ersten Fälligkeitstag liegen.
 (4) Der oder die Abgabepflichtige hat den Teilbetrag der Abgabe spätestens am Fälligkeitstag an das Land zu entrichten.
 (5) Wird der Abgabensatz gemäß § 75b Abs. 2 aufgrund einer Verordnung gemäß § 75b Abs. 3 neu festgesetzt, ist die Abgabe für jene Teile der festgesetzten Landschaftsschutzabgabe, die bis zur Neufestsetzung des Abgabensatzes noch nicht fällig geworden sind, unter Heranziehung des neuen Abgabensatzes neu festzusetzen.
-(6) Erlischt die Bewilligung für die Anlage zur Entnahme mineralischer Rohstoffe gemäß § 5 lit. b vor dem Ende der im Bewilligungsbescheid festgelegten Abbaulaufzeit oder wurde das gemäß dem Bewilligungsbescheid zum Abbau freigegebene Volumen nicht vollständig ausgeschöpft, so hat die oder der Abgabepflichtige der Behörde jene Unterlagen vorzulegen, aus denen sich ergibt, in welchem Umfang ein Abbau bis zu diesem Zeitpunkt erfolgt ist. Die oder der Abgabepflichtige hat den Umfang des Abbaus durch eine einschlägig ausgebildete und hiezu befugte Fachkraft bestätigen zu lassen. Die Behörde stellt mit Bescheid fest, ob bzw. in welchem Umfang die entrichtete Abgabe von jenem Betrag abweicht, der sich aus der Multiplikation der tatsächlich abgebauten Kubatur mit dem geltenden Abgabesatz pro m³ ergäbe. Ein sich daraus ergebender Überschuss ist der oder dem Abgabepflichtigen über Antrag zu erstatten und ein Fehlbetrag von der oder dem Abgabepflichtigen innerhalb eines Monats nach Rechtskraft dieses Bescheides an die Abgabebehörde zu entrichten.
+(6) Erlischt die Bewilligung für die Anlage zur Entnahme mineralischer Rohstoffe gemäß § 5 Abs. 2 Z 1 lit. c vor dem Ende der im Bewilligungsbescheid festgelegten Abbaulaufzeit oder wurde das gemäß dem Bewilligungsbescheid zum Abbau freigegebene Volumen nicht vollständig ausgeschöpft, so hat die oder der Abgabepflichtige der Behörde jene Unterlagen vorzulegen, aus denen sich ergibt, in welchem Umfang ein Abbau bis zu diesem Zeitpunkt erfolgt ist. Die oder der Abgabepflichtige hat den Umfang des Abbaus durch eine einschlägig ausgebildete und hiezu befugte Fachkraft bestätigen zu lassen. Die Behörde stellt mit Bescheid fest, ob bzw. in welchem Umfang die entrichtete Abgabe von jenem Betrag abweicht, der sich aus der Multiplikation der tatsächlich abgebauten Kubatur mit dem geltenden Abgabesatz pro m³ ergäbe. Ein sich daraus ergebender Überschuss ist der oder dem Abgabepflichtigen über Antrag zu erstatten und ein Fehlbetrag von der oder dem Abgabepflichtigen innerhalb eines Monats nach Rechtskraft dieses Bescheides an die Abgabebehörde zu entrichten.
 
 ## § 75d
-<!-- {"label":"§ 75d","id":"LBG40017808","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 75d","id":"LBG40021033","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 75d**
 **Abgabebehörden**
-Die erstmalige Festsetzung der Abgabe obliegt jener Behörde, die gemäß § 52 für die Bewilligung der Errichtung und Erweiterung der Anlage gemäß § 5 lit. b zuständig ist oder zuständig wäre. Die Einhebung und zwangsweise Einbringung sowie die Neufestsetzung der Abgabe gemäß § 75c Abs. 4 und die übrigen Aufgaben der Abgabenbehörde obliegen der Landesregierung.
+Die erstmalige Festsetzung der Abgabe obliegt jener Behörde, die gemäß § 52 für die Bewilligung der Errichtung und Erweiterung der Anlage gemäß § 5 Abs. 2 Z 1 lit. c zuständig ist oder zuständig wäre. Die Einhebung und zwangsweise Einbringung sowie die Neufestsetzung der Abgabe gemäß § 75c Abs. 4 und die übrigen Aufgaben der Abgabenbehörde obliegen der Landesregierung.
 
 ## § 76
 <!-- {"label":"§ 76","id":"LBG12003994","since":"1991-03-01"} -->
@@ -1130,20 +1183,20 @@ Voraussetzungen erfüllt sind, bzw. zu kontrollieren, ob sie erfüllt sind, und 
 Die Aufgaben nach § 2 Abs. 2, die Ausübung der Parteistellung (§ 52) und die Bestellung zur Naturschutzbeauftragten oder zum Naturschutzbeauftragten (§ 60) sowie die Aufgaben nach den §§ 55 Abs. 4 und 81 Abs. 11 sind von den Gemeinden im eigenen Wirkungsbereich zu besorgen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG40017810","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 78","id":"LBG40021034","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 78**
 **Strafbestimmungen**
 (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 3 600 Euro, im Falle wiederholter und schwerwiegender Übertretungen mit einer Geldstrafe bis zu 7 300 Euro, zu bestrafen, wer
-- 1. den Bestimmungen oder den auf Grund dieser Bestimmungen erlassenen Bescheiden und Entscheidungen der §§ 5, 7 Abs. 2, §§ 9, 11, 11a, 12 Abs. 1, § 13 Abs. 1 und 2, § 14 Abs. 1 und 2, § 15a Abs. 1, 4 und 5, § 16 Abs. 1, 2, 5 und 6, § 17 Abs. 1 und 2, § 20 Abs. 1 und 5, § 22d Abs. 4, § 25 Abs. 5, § 26 Abs. 3, § 28 Abs. 1, § 31 Abs. 1, 2 und 4, § 32 Abs. 3, §§ 36, 40 Abs. 1 und 3, §§ 41, 42 Abs. 1, §§ 43, 46 Abs. 1, § 47 Abs. 3, 4 und 5, § 49 Abs. 1, 2 und 5, § 51 Abs. 4, § 54 Abs. 1, § 55 Abs. 1, § 71 Abs. 1 und 3, §§ 74 und 81 Abs. 19 oder
+- 1. den Bestimmungen oder den auf Grund dieser Bestimmungen erlassenen Bescheiden und Entscheidungen der §§ 5, 5a, 7 Abs. 2, §§ 9, 11, 11a, 12 Abs. 1, § 13 Abs. 1 und 2, § 14 Abs. 1 und 2, § 15a Abs. 1, 4 und 5, § 16 Abs. 1, 2, 5 und 6, § 17 Abs. 1 und 2, § 20 Abs. 1 und 5, § 22d Abs. 4, § 25 Abs. 5, § 26 Abs. 3 und 4, § 28 Abs. 1, § 31 Abs. 1, 2 und 4, § 32 Abs. 3, §§ 36, 40 Abs. 1 und 3, §§ 41, 42 Abs. 1, §§ 43, 46 Abs. 1, § 47 Abs. 3, 4 und 5, § 49 Abs. 1, 2 und 5, § 51 Abs. 4, § 54 Abs. 1, § 71 Abs. 1 und 3, §§ 74 und 81 Abs. 19 oder
 - 2. den auf Grund der § 14 Abs. 3, § 15a Abs. 2 und 3, § 16 Abs. 3 und 4, § 16a Abs. 3, §§ 21, 21a, 22a Abs. 4 lit. a, § 22b Abs. 1, § 22c Abs. 1, § 23 Abs. 1 und 2, § 24 Abs. 1, §§ 38, 39 und 42 Abs. 3 erlassenen Verordnungen oder den auf Grund dieser Verordnungen erlassenen Bescheiden und Entscheidungen oder
-- 3. den auf Grund der §§ 15a Abs. 4 und § 16 Abs. 7 erlassenen Bescheiden und Entscheidungen zuwiderhandelt oder
+- 3. den auf Grund der § 15a Abs. 4 und § 16 Abs. 7 erlassenen Bescheiden und Entscheidungen zuwiderhandelt oder
 - 4. trotz Erlöschen der Bewilligung gemäß § 53 Abs. 1 lit. c oder d oder § 53 Abs. 2 den rechtmäßigen Zustand nicht wiederherstellt oder
 - 5. den auf Grund der gemäß § 81 Abs. 2 als Landesgesetz weiter geltenden Verordnungen und den auf Grund dieser Verordnungen erlassenen Bescheiden und Entscheidungen zuwiderhandelt oder
 - 6. im Rahmen des Geltungsbereiches dieses Gesetzes den Bestimmungen der Verordnung (EU) Nr. 1143/2014 über die Prävention und das Management der Einbringung und Ausbreitung invasiver gebietsfremder Arten, ABl. Nr. L 317 vom 04.11.2014 S. 35, oder den auf Grund dieser Verordnung erlassenen Maßnahmen zuwiderhandelt.
 (2) Der Versuch ist strafbar.
-(3) Eine Übertretung des § 71 Abs. 3 liegt nicht vor, wenn sich eine zur Auskunft Verpflichtete oder ein zur Auskunft Verpflichteter der Auskunft entschlägt, um sich nicht selbst zu beschuldigen oder Angehörige im Sinne des § 72 des Strafgesetzbuches - StGB, BGBl. Nr. 60/1074, in der Fassung des Gesetzes BGBl. I Nr. 113/2015, der Gefahr einer Verfolgung auszusetzen.
-(4) Bildet die unzulässige Herstellung einer Anlage oder die unzulässige Durchführung bzw. Unterlassung einer sonstigen Maßnahme den Gegenstand einer Verwaltungsübertretung, so endet das strafbare Verhalten erst mit der Beseitigung der Anlage oder der Behebung bzw. der Durchführung der Maßnahme oder mit der Rechtskraft der nachträglich erteilten Bewilligung.
+(3) Eine Übertretung des § 71 Abs. 3 liegt nicht vor, wenn sich eine zur Auskunft Verpflichtete oder ein zur Auskunft Verpflichteter der Auskunft entschlägt, um sich nicht selbst zu beschuldigen oder Angehörige im Sinne des § 72 des Strafgesetzbuches - StGB, BGBl. Nr. 60/1974, in der Fassung des Gesetzes BGBl. I Nr. 113/2015, der Gefahr einer Verfolgung auszusetzen.
+(4) Bildet die unzulässige Herstellung einer Anlage oder die unzulässige Durchführung bzw. Unterlassung einer sonstigen Maßnahme den Gegenstand einer Verwaltungsübertretung, so endet das strafbare Verhalten erst mit der Beseitigung der Anlage oder der Behebung bzw. der Durchführung der Maßnahme oder mit der Rechtskraft der nachträglich erteilten Bewilligung oder Vorhabensfreigabe.
 (5) Mit einem Straferkenntnis kann auf den Verfall der zur Begehung der Übertretung bestimmten Werkzeuge, Geräte oder Waffen sowie der entgegen den Vorschriften dieses Gesetzes gewonnenen Gegenstände und Tiere erkannt werden. Als verfallen erklärte lebende Tiere sind sogleich in geeigneter Weise in Freiheit zu setzen oder, wenn sie hiedurch dem Zugrundegehen preisgegeben wären, Tiergärten, Tierschutzvereinen oder tierfreundlichen Personen zu übergeben. Ist dies unmöglich, sind sie schmerzlos zu töten.
 (6) In einem Straferkenntnis kann neben einer Geldstrafe auch der Entzug von Bewilligungen nach diesem Gesetz ausgesprochen werden, wenn diese die Begehung der Verwaltungsübertretung erleichtert haben oder künftiger Mißbrauch der Bewilligung zu erwarten ist.
 
@@ -1176,7 +1229,7 @@ Werden durch die Einleitung eines Verfahrens nach landesrechtlichen Vorschriften
 Soweit in diesem Gesetz auf landesgesetzliche Vorschriften, die Rote Liste, Richtlinien und Anhänge von Richtlinien verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"LBG40017811","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 80","id":"LBG40021035","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 80**
 **Inkrafttreten, Außerkrafttreten**
@@ -1189,17 +1242,22 @@ Soweit in diesem Gesetz auf landesgesetzliche Vorschriften, die Rote Liste, Rich
 (5) § 48 Abs. 7, §§ 52, 54 Abs. 2, § 78 Abs. 1, die Überschrift des § 80 und § 81 Abs. 17 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 48 Abs. 6.
 (6) § 58 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 38/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (7) § 1 Abs. 1 und 3, § 3 lit. b bis d, der Einleitungssatz des § 5, § 5 lit. b, h und i, § 6 Abs. 1, 2 und 3a, §§ 6a und 7 Abs. 1, §§ 11, 11a, 15a, 16 Abs. 1 und 2, die Überschrift des § 16a, § 16a Abs. 1 und 4, § 18 Abs. 3 bis 6, die Überschrift des § 22, § 22 Abs. 5, §§ 22a, 22b Abs. 1, § 22c Abs. 1, 3 und 6, die Überschrift des § 22d, § 22d Abs. 1 bis 3, 5 und 6, § 48 Abs. 1, §§ 49, 50 Abs. 3, § 51 Abs. 1, 2, 4 und 5, §§ 51a, 52, 53 Abs. 2 und 3, § 55 Abs. 2 und 3, § 56 Abs. 4, § 61 Abs. 2, § 66 Abs. 3, § 75a Abs. 1 und 2, §§ 75b bis 75d, 76a Abs. 1 bis 3, § 78 Abs. 1 und 3, §§ 78a, 81 Abs. 4, 6, 18 bis 20, § 81a sowie die Anlage des Gesetzes in der Fassung des Gesetzes LGBl. Nr. 20/2016 treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft; gleichzeitig entfallen § 55 Abs. 4 und 5 und § 82.
+(8) Das Inhaltsverzeichnis, die §§ 5, 5a, § 6 Abs. 2 lit. c, § 6 Abs. 3 lit. a, d, e und f, § 7 Abs. 5, § 8 Abs. 1, § 9 Abs. 2, § 22d Abs. 1, 5 und 6, § 22e Abs. 1 bis 5, § 23 Abs. 6 und 7, § 26 Abs. 4, § 31 Abs. 4, § 49 Abs. 2, § 50 Abs. 3, 5 und 7, § 51 Abs. 2, § 51a Abs. 1, §§ 52, 53 Abs. 2, § 54 Abs. 1, §§ 55, § 56, 75b Abs. 1, § 75c Abs. 6, §§ 75d, 78 Abs. 1 Z 1 und 3, § 78 Abs. 3 und 4, § 81 Abs. 2, 5, 5a, 19 und 21, die Anlagenbezeichnung „Anlage 1“ und die Anlage 2 in der Fassung des Gesetzes LGBl. Nr. 43/2019 treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
 
 ## § 81
-<!-- {"label":"§ 81","id":"LBG40017812","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"§ 81","id":"LBG40021036","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 81**
 **Übergangsbestimmungen**
 (1) Naturgebilde, welche zum Zeitpunkt des Inkrafttretens dieses Gesetzes auf Grund der Bestimmungen des Naturschutzgesetzes 1961 zu Naturdenkmalen erklärt sind, gelten als Naturdenkmale im Sinne des Gesetzes. Dies gilt auch für Naturhöhlen nach den Bestimmungen des Naturhöhlengesetzes, BGBl. Nr. 169/1928.
-(2) Verordnungen der Landesregierung auf Grund der §§ 9, 15, 19, 19a, 19b und 24 Abs. 3 des Naturschutzgesetzes 1961 gelten bis zur Erlassung von Verordnungen auf Grund dieses Gesetzes, mit den sich aus Abs. 3 bis 6 ergebenden Änderungen als landesgesetzliche Regelung weiter, soferne in diesem Gesetz nicht gesonderte Regelungen getroffen worden sind oder diese Verordnungen nicht den Bestimmungen dieses Gesetzes widersprechen.
+(2) Verordnungen der Landesregierung auf Grund der §§ 9, 15, 19, 19a, 19b und 24 Abs. 3 des Naturschutzgesetzes 1961 gelten bis zur Erlassung von Verordnungen auf Grund dieses Gesetzes, mit den sich aus Abs. 3 bis 6 ergebenden Änderungen als landesgesetzliche Regelung weiter, soferne in diesem Gesetz nicht gesonderte Regelungen getroffen worden sind oder diese Verordnungen nicht den Bestimmungen dieses Gesetzes widersprechen. Die Ausnahmen von der Bewilligungspflicht gemäß § 5 Abs. 3 Z 1, 3, 4, 5 und 7 bis 11 und das Anzeigeverfahren für sonst bewilligungspflichtige Maßnahmen gemäß § 5a gelten auch für Vorhaben nach diesen Landschaftsschutzgebietsverordnungen.
 (3) Die Bestimmungen des § 29a Abs. 1 und 2 Naturschutzgesetz 1961 treten außer Kraft und werden durch § 55 Abs. 2 und 3 dieses Gesetzes ersetzt. Regelungen gemäß § 29a Abs. 3 des Naturschutzgesetzes 1961 treten nach Maßgabe des Abs. 9 außer Kraft; bisherige Bestimmungen über Bewilligungen und Ausnahmebewilligungen werden durch solche dieses Gesetzes ersetzt.
 (4) Die Voll- oder Teilnaturschutzgebiete erhalten die Bezeichnung Naturschutzgebiete. In diesen sind Bewilligungen und Ausnahmebewilligungen nur nach Maßgabe des § 21a Abs. 3, in geschützten Landschaftsteilen nach Maßgabe des § 24 Abs. 2 zu erteilen. In geschützten Landschaftsteilen gelten bisherige Verbote als bewilligungspflichtige Maßnahmen (§ 24 Abs. 2).
-(5) In Landschaftsschutzgebieten (§ 23) sind auf Flächen, auf denen gemäß § 5 eine Bewilligung erforderlich ist, und auf Verkehrsflächen gemäß § 15 Burgenländisches Raumplanungsgesetz Bewilligungen grundsätzlich nach Maßgabe des § 23 Abs. 7 zu erteilen.
+(5) In Landschaftsschutzgebieten (§ 23 und § 81 Abs. 2) sind auf Flächen, auf denen gemäß § 5 eine Bewilligung oder gemäß § 5a eine Vorhabensfreigabe erforderlich ist, und auf Verkehrsflächen gemäß § 15 Burgenländisches Raumplanungsgesetz, die innerhalb der freien Landschaft (§ 11) liegen, Bewilligungen und Vorhabensfreigaben unbeschadet des § 22e grundsätzlich nach Maßgabe des § 23 Abs. 7 zu erteilen. Folgende tiefbauliche Änderungen einer bewilligten Verkehrsflächenanlage bedürfen in Landschaftsschutzgebieten keiner Bewilligung oder Vorhabensfreigabe:
+- 1. Errichtung von Fahrbahnteilern im Bereich der Ortseinfahrt, Busbuchten mit Auftrittsfläche und Kurvenaufweitungen der Straße für den maßgebenden Begegnungsfall mit einer beanspruchten Fläche von jeweils höchstens 250 m²;
+- 2. Umbau einer straßenbegleitenden Entwässerungsmulde mit einer Verbreiterung bis zu 1,5 m;
+- 3. Brückenverbreiterungen um bis zu 1,5 m;
+- 4. Verbreiterung einer Verkehrsflächenanlage von nicht mehr als 1 m auf eine Länge von maximal 500 m.
 (6) In Teilnatur- und Landschaftsschutzgebieten dürfen neben den Voraussetzungen für Bewilligungen in Landschaftsschutzgebieten (Abs. 5) Bewilligungen nur erteilt werden, wenn in dem von besonderen Naturschutzinteressen berührten Gebiet des Teilnatur- und Landschaftsschutzgebietes eine nachhaltige Beeinträchtigung des Schutzzweckes ausgeschlossen werden kann. § 6 Abs. 5 und 6 findet sinngemäß Anwendung. Die Verbotstatbestände des § 2 der Natur- und Landschaftsschutzverordnung Neusiedlersee, LGBl. Nr. 22/1980, gelten als bewilligungspflichtige Maßnahmen.
 (7) § 51 findet auch auf rechtskräftige Bescheide nach dem Naturschutzgesetz 1961, LGBl. Nr. 28/1961 und den auf Grund des Gesetzes erlassenen Verordnungen Anwendung.
 (8) Zuwiderhandlungen gegen Verordnungen, die in Abs. 2 als landesgesetzliche Regelung weiter gelten, sind nach § 78 zu bestrafen.
@@ -1214,15 +1272,16 @@ Voraussetzung dafür ist eine grundsätzliche Absichtserklärung der Gemeinde un
 (16) Die §§ 22 c Abs. 2, 22 d und 22 e finden bereits vor Erklärung zum Europaschutzgebiet (§ 22b) ab dem Zeitpunkt der Mitteilung des Vorschlages durch die Ständige Vertretung Österreichs bei der Europäischen Kommission an die Kommission auf sämtliche Gebiete Anwendung, die von der Landesregierung als Beitrag zum kohärenten europäischen ökologischen Netz („Natura 2000“) an die Europäische Kommission als SCI (Sites of Community Importance) oder als SPA (Special Protection Areas) vorgeschlagen worden sind (Art. 4 Abs. 1 der Richtlinie 92/43/EWG). Wird ein vorgeschlagenes Gebiet von der Europäischen Kommission in die Liste der Gebiete von gemeinschaftlicher Bedeutung (Art. 4 Abs. 2 der Richtlinie 92/43/EWG) nicht aufgenommen, finden die Bestimmungen dieses Absatzes ab dem Zeitpunkt der Veröffentlichung der Liste keine Anwendung.
 (17) Am 31. Dezember 2013 bei einem ordentlichen Gericht anhängige Entschädigungsverfahren nach § 48 sind nach den Vorschriften vor LGBl. Nr. 79/2013 zu beenden.
 (18) Für die zum Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 20/2016 bereits bestehende und nach anderen Rechtsvorschriften genehmigte Anlagen zur Entnahme mineralischer Rohstoffe einschließlich der Endgestaltung von Abbaustätten gilt die Bewilligung nach diesem Gesetz als erteilt. Zur Bestimmung des Umfangs der Bewilligung hat die oder der Berechtigte der Behörde bis zum Ablauf von sechs Monaten nach Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 jene Unterlagen vorzulegen, aus denen sich der Bewilligungsumfang entnehmen lässt.
-(19) Für die zum Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 20/2016 bereits bestehenden Anlagen zur Entnahme mineralischer Rohstoffe gemäß Abs. 18 und nach § 5 lit. b bewilligten Anlagen ist eine Sicherheitsleistung für die Ausführung der Maßnahmen bzw. Auflagen zur Endgestaltung der offenen, noch nicht endgestalteten Abschnitte in Höhe der voraussichtlichen Ausführungskosten vorzuschreiben. Die erste Sicherheitsleistung für diese Anlagen ist frühestens ein Jahr nach Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 zu erbringen. Die Vorschreibung einer Sicherheitsleistung hat insoweit zu unterbleiben, als für denselben Sicherungszweck bereits aufgrund anderer Rechtsvorschriften eine Sicherheitsleistung zu erbringen ist. § 49 Abs. 3 bis 5 gilt sinngemäß. Eine Neufestsetzung ist jedenfalls vorzunehmen, wenn sich die im letzten Sicherstellungsbescheid zugrunde gelegte offene Fläche um mehr als 5 ha vergrößert oder verkleinert hat.
+(19) Für die zum Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 20/2016 bereits bestehenden Anlagen zur Entnahme mineralischer Rohstoffe gemäß Abs. 18 und nach § 5 Abs. 2 Z 1 lit. c bewilligten Anlagen ist eine Sicherheitsleistung für die Ausführung der Maßnahmen bzw. Auflagen zur Endgestaltung der offenen, noch nicht endgestalteten Abschnitte in Höhe der voraussichtlichen Ausführungskosten vorzuschreiben. Die erste Sicherheitsleistung für diese Anlagen ist frühestens ein Jahr nach Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 zu erbringen. Die Vorschreibung einer Sicherheitsleistung hat insoweit zu unterbleiben, als für denselben Sicherungszweck bereits aufgrund anderer Rechtsvorschriften eine Sicherheitsleistung zu erbringen ist. § 49 Abs. 3 bis 5 gilt sinngemäß. Eine Neufestsetzung ist jedenfalls vorzunehmen, wenn sich die im letzten Sicherstellungsbescheid zugrunde gelegte offene Fläche um mehr als 5 ha vergrößert oder verkleinert hat.
 (20) Für den bis zum Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 20/2016 in einer Kies-, Sand-, Schotter-, Stein- oder Lehmabbauanlage erfolgten Abbau gelten die bis zu diesem Zeitpunkt geltenden abgabenrechtlichen Bestimmungen weiter.
+(21) Die zum Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 43/2019 anhängigen Verfahren sind von der bisher zuständigen Behörde weiterzuführen.
 
 ## § 81a
-<!-- {"label":"§ 81a","id":"LBG40019932","since":"2018-07-03","amended_by":"LGBl. Nr. 35/2018"} -->
+<!-- {"label":"§ 81a","id":"LBG40021037","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
 **§ 81a**
 **Festsetzung der Landschaftsschutzabgabe für bestehende Anlagen**
-Für bestehende Anlagen zur Entnahme mineralischer Rohstoffe gemäß § 81 Abs. 15 und auf bereits erteilte Bewilligungen nach § 5 lit. b finden die §§ 75b und 75c mit folgender Maßgabe Anwendung:
+Für bestehende Anlagen zur Entnahme mineralischer Rohstoffe gemäß § 81 Abs. 15 und auf bereits erteilte Bewilligungen nach § 5 Abs. 2 Z 1 lit. c finden die §§ 75b und 75c mit folgender Maßgabe Anwendung:
 - 1. Bis zum Ablauf von sechs Monaten nach Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 haben die Inhaber bestehender Anlagen bzw. aufrechter Bewilligungen der Behörde jene Unterlagen vorzulegen, denen sich der Bewilligungsumfang entnehmen lässt, sowie Unterlagen, aus denen sich ergibt, in welchem Umfang ein Abbau bis zum Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 bereits erfolgt ist. Anlässlich der Vorlage dieser Unterlagen kann die Bewilligungsinhaberin oder der Bewilligungsinhaber gegenüber der Behörde erklären, auf welche Teile ihrer oder seiner Bewilligung sie oder er verzichten möchte. Die Behörde stellt mit Bescheid den Umfang der bis zum Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 noch nicht konsumierten und nicht verzichteten Bewilligung fest. Mit der Rechtskraft dieses Bescheides erlischt die Bewilligung im verzichteten Ausmaß.
 - 2. Für Zwecke der Erhebung der Landschaftsschutzabgabe gilt der Bescheid über die Feststellung des ab Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 noch zu konsumierenden Bewilligungsausmaßes als Bewilligungsbescheid gemäß § 75c Abs. 1.
 - 3. Die Höhe der Gesamtabgabe geteilt durch 80 ergibt den Teilbetrag für ein Kalendervierteljahr bei Anlagen, deren Laufzeit der Bewilligung nicht befristet ist oder deren Laufzeit für einen Zeitraum von mindestens 20 Jahren, gerechnet ab Inkrafttreten des Gesetzes LGBl. Nr. 20/2016, erteilt wurde. Bei Anlagen, deren Laufzeit der Bewilligung vor Ablauf von 20 Jahren ab Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 endet, ergibt die Höhe der Gesamtabgabe geteilt durch die Anzahl der Kalendervierteljahre (einschließlich der nicht vollen Kalendervierteljahre), die innerhalb der Laufzeit der Bewilligung liegen, den Teilbetrag für ein Kalendervierteljahr. Die Abgabe wird an dem der Rechtskraft des Festsetzungsbescheides folgenden 15. Februar, 15. Mai, 15. August und 15. November im Ausmaß des für das jeweilige Kalendervierteljahr der Laufzeit vorgesehenen Teilbetrags fällig. Mit dem ersten Fälligkeitstag nach Rechtskraft des Festsetzungsbescheides sind auch jene Teilbeträge in einer solchen Anzahl fällig und zu entrichten, wie (allenfalls nicht volle) Kalendervierteljahre seit dem Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 vergangen sind. Sofern die Rechtskraft des Festsetzungsbescheides nach dem Fälligkeitstag dieses Kalendervierteljahres eintritt, ist der für dieses (allenfalls nicht volle) Kalendervierteljahr zu entrichtende Teilbetrag spätestens einen Monat nach Rechtskraft des Festsetzungsbescheides zu entrichten.
@@ -1241,9 +1300,9 @@ Für bestehende Anlagen zur Entnahme mineralischer Rohstoffe gemäß § 81 Abs. 
 Die gemäß § 81 Abs. 2 NG 1990 als Landesgesetz geltende Verordnung der Burgenländischen Landesregierung vom 6. Dezember 1961 zum Schutz der wildwachsenden Pflanzen und der freilebenden nicht jagdbaren Tiere (1. Naturschutzverordnung), LGBl. Nr. 26/1961, in der Fassung der Verordnung LGBl. Nr.24/1992, wird aufgehoben.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40017814","since":"2016-05-01","amended_by":"LGBl. Nr. 20/2016"} -->
+<!-- {"label":"Anl. 1","id":"LBG40021038","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
-**Anlage**
+**Anlage 1**
 **Leitfaden für die Naturverträglichkeitserklärung**
 Im Zuge der Antragstellung gemäß § 22e Abs. 1 Burgenländisches Naturschutz- und Landschaftspflegegesetz 1990 ist eine Naturverträglichkeitserklärung vorzulegen. Diese Unterlage dient der Beurteilung der Wirkung des Vorhabens (Plan oder Projekt) auf die Schutzziele des Natura 2000-Gebiets, die den Europaschutzgebietsverordnungen und den der Europäischen Kommission übermittelten Standarddatenbögen zu entnehmen sind. Sie hat folgende Angaben zu enthalten:
 **A. Naturverträglichkeitserklärung Projekte:**
