@@ -511,7 +511,7 @@ language_status: "official"
 § 42. Berufsberechtigte sind verpflichtet, der Behörde binnen einem Monat schriftlich sämtliche Änderungen, welche die Voraussetzungen für die öffentliche Bestellung oder die Anerkennung betreffen, zu melden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40194362","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
+<!-- {"label":"§ 43","id":"NOR40214239","since":"2019-07-01","amended_by":"BGBl. I Nr. 46/2019"} -->
 
 **2. Abschnitt**
 **Maßnahmen zur Verhinderung der Geldwäsche und der Terrorismusfinanzierung**
@@ -564,7 +564,7 @@ language_status: "official"
   - a) natürliche Personen, die bekanntermaßen gemeinsam mit einer politisch exponierten Person wirtschaftliche Eigentümer von juristischen Personen oder Rechtsvereinbarungen sind oder sonstige enge Geschäftsbeziehungen zu einer solchen politisch exponierten Person unterhalten und
   - b) natürliche Personen, die alleinige wirtschaftliche Eigentümer einer juristischen Person oder einer Rechtsvereinbarung sind, welche bekanntermaßen de facto zu Gunsten einer politisch exponierten Person errichtet wurde,
 - 17. „Gruppe“ eine Gruppe von Unternehmen, die aus einem Mutterunternehmen, seinen Tochterunternehmen und den Unternehmen, an denen das Mutterunternehmen oder seine Tochterunternehmen eine Beteiligung halten, besteht, sowie Unternehmen, die untereinander durch eine Beziehung im Sinne von Art. 22 der Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG des Rates, ABl. Nr. L 182 vom 29.06.2013 S. 19, zuletzt geändert durch die Richtlinie 2013/102/EU, ABl. Nr. L 334 vom 21.11.2014 S. 86, („Konzernaufstellungspflicht“) verbunden sind und
-- 18. „wirtschaftlicher Eigentümer“ ein wirtschaftlicher Eigentümer gemäß § 2 Wirtschaftliche Eigentümer Registergesetz (WiEReG), BGBl. I Nr. 136/2017, und natürliche Personen, in deren Auftrag eine Transaktion oder Tätigkeit ausgeführt wird.
+- 18. „wirtschaftlicher Eigentümer“ ein wirtschaftlicher Eigentümer gemäß § 2 des Wirtschaftliche Eigentümer Registergesetzes (WiEReG), BGBl. I Nr. 136/2017, und natürliche Personen, in deren Auftrag eine Transaktion oder Tätigkeit ausgeführt wird, wobei § 2 Z 1 WiEReG auf börsenotierte Gesellschaften nicht anzuwenden ist, deren Wertpapiere zum Handel auf einem geregelten Markt in einem oder mehreren Mitgliedstaaten zugelassen sind, oder börsenotierte Gesellschaften aus Drittländern, die Offenlegungsanforderungen unterliegen, die dem Unionsrecht entsprechen oder mit diesem vergleichbar sind.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40194363","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
