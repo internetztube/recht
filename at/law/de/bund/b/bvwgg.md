@@ -224,10 +224,11 @@ Die Geschäftsverteilungsübersicht ist durch Aushang an der Amtstafel zur öffe
 (7) Die Bestimmungen über die ordnungsgemäße Geschäftsführung für den Bereich der Außenstellen unter der Verantwortung des Leiters (§ 5) sind in der Geschäftsordnung zu treffen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40146354","since":"2014-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40214140","since":"2019-07-01","amended_by":"BGBl. I Nr. 44/2019"} -->
 
 **Geschäftsordnung**
-§ 19. Die näheren Regelungen über die Geschäftsführung und den Geschäftsgang des Bundesverwaltungsgerichtes sind in der Geschäftsordnung vorzusehen. In der Geschäftsordnung kann insbesondere festgelegt werden, wann (Amtsstunden) und wo (Dienststelle am Sitz, Außenstelle) Schriftsätze beim Bundesverwaltungsgericht eingebracht werden können. Die Geschäftsordnung ist von der Vollversammlung auf Vorschlag des Geschäftsverteilungsausschusses zu beschließen und vom Präsidenten zur allgemeinen Einsicht aufzulegen; diese kann auch auf andere Weise öffentlich zugänglich gemacht werden.
+§ 19. (1) Die näheren Regelungen über die Geschäftsführung und den Geschäftsgang des Bundesverwaltungsgerichtes sind in der Geschäftsordnung vorzusehen. Die Geschäftsordnung ist von der Vollversammlung auf Vorschlag des Geschäftsverteilungsausschusses zu beschließen und vom Präsidenten zur allgemeinen Einsicht aufzulegen; diese kann auch auf andere Weise öffentlich zugänglich gemacht werden.
+(2) In der Geschäftsordnung kann insbesondere festgelegt werden, wann (Amtsstunden) und wo (Dienststelle am Sitz, Außenstelle) Schriftsätze beim Bundesverwaltungsgericht eingebracht werden können. Schriftsätze, die im elektronischen Verkehr übermittelt oder im Wege des elektronischen Rechtsverkehrs eingebracht worden sind, gelten mit dem Tag ihrer Einbringung als eingebracht, und zwar auch dann, wenn sie nach dem Ende der Amtsstunden eingebracht wurden; allfällige Pflichten des Bundesverwaltungsgerichtes zur Vornahme bestimmter Handlungen werden diesfalls jedoch frühestens mit dem Wiederbeginn der Amtsstunden ausgelöst.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40146355","since":"2014-01-01"} -->
@@ -236,7 +237,7 @@ Die Geschäftsverteilungsübersicht ist durch Aushang an der Amtstafel zur öffe
 § 20. Erkenntnisse und Beschlüsse, die nicht bloß verfahrensleitend sind, sind in anonymisierter Form im Rechtsinformationssystem des Bundes (RIS) zu veröffentlichen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40189057","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 21","id":"NOR40214141","since":"2019-07-01","amended_by":"BGBl. I Nr. 44/2019"} -->
 
 **4. Abschnitt**
 **Elektronischer Rechtsverkehr**
@@ -248,7 +249,7 @@ Die Geschäftsverteilungsübersicht ist durch Aushang an der Amtstafel zur öffe
 - 2. kann auch ein anderes sicheres Verfahren, das die Authentizität und die Integrität des übermittelten elektronischen Dokuments sicherstellt, angewandt werden;
 - 3. sind Beilagen zu elektronisch eingebrachten Schriftsätzen in Form von elektronischen Urkunden (Urschriften oder elektronischen Abschriften von Papierurkunden) anzuschließen.
 (5) Die Ausfertigungen von Erledigungen des Bundesverwaltungsgerichtes, die im elektronischen Rechtsverkehr übermittelt werden sollen, sind mit der Amtssignatur des Bundesverwaltungsgerichtes (§§ 19 und 20 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004), zu versehen, soweit dies in der Verordnung nach Abs. 3 vorgesehen ist. Die Bestimmungen des Signatur- und Vertrauensdienstegesetzes – SVG, BGBl. I Nr. 50/2016, sind sinngemäß anzuwenden.
-(6) Nach Maßgabe der technischen Möglichkeiten sind Rechtsanwälte sowie Steuerberater und Wirtschaftsprüfer zur Teilnahme am elektronischen Rechtsverkehr verpflichtet. Ein Verstoß gegen diese Vorschrift wird wie ein Formmangel behandelt, der zu verbessern ist.
+(6) Rechtsanwälte, Steuerberater und Wirtschaftsprüfer sind nach Maßgabe des § 89c Abs. 5 GOG, Sachverständige und Dolmetscher nach Maßgabe des § 89c Abs. 5a GOG zur Teilnahme am elektronischen Rechtsverkehr verpflichtet. Ein Verstoß gegen diese Vorschriften wird wie ein Formmangel behandelt, der zu verbessern ist.
 (7) Schriftsätze, die im Wege des elektronischen Rechtsverkehrs eingebracht werden, gelten als bei einer Bundesbehörde oder beim Bundesverwaltungsgericht eingebracht, wenn ihre Daten zur Gänze bei der Bundesrechenzentrum GmbH eingelangt sind. Ist vorgesehen, dass die Schriftsätze über eine Übermittlungsstelle zu leiten sind (Abs. 3), und sind sie auf diesem Weg bei der Bundesrechenzentrum GmbH tatsächlich zur Gänze eingelangt, so gelten sie als bei der Bundesbehörde oder beim Bundesverwaltungsgericht mit demjenigen Zeitpunkt eingebracht, an dem die Übermittlungsstelle dem Einbringer rückgemeldet hat, dass sie die Daten des Schriftsatzes zur Weiterleitung an die Bundesrechenzentrum GmbH übernommen hat.
 (8) Als Zustellungszeitpunkt elektronisch übermittelter Ausfertigungen von Erledigungen des Bundesverwaltungsgerichtes und Eingaben (Abs. 1) gilt jeweils der auf das Einlangen in den elektronischen Verfügungsbereich des Empfängers folgende Werktag, wobei Samstage nicht als Werktage gelten.
 (9) Im Übrigen sind die §§ 89a bis 89g und 89o des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896, sinngemäß anzuwenden.
