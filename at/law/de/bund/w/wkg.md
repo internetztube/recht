@@ -213,11 +213,12 @@ Die nach diesem Bundesgesetz errichteten Körperschaften bilden in ihrer Gesamth
 - 5. die Tätigkeit der im Wirtschaftsparlament vertretenen Wählergruppen zu unterstützen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40135118","since":"2012-01-11","amended_by":"BGBl. I Nr. 3/2012"} -->
+<!-- {"label":"§ 20","id":"NOR40211794","since":"2019-07-01","amended_by":"BGBl. I Nr. 108/2018"} -->
 
 **Übertragener Wirkungsbereich**
 § 20. (1) Jeder Landeskammer obliegt im übertragenen Wirkungsbereich an der staatlichen Verwaltung in den durch besondere Rechtsvorschriften vorgesehenen Fällen mitzuwirken und im Auftrag internationaler Organisationen tätig zu werden.
 (2) Die Ausstellung von nicht präferentiellen Zeugnissen über den Ursprung einer Ware gehört jedenfalls zu den Aufgaben im übertragenen Wirkungsbereich. In Ansehung der Besorgung dieser Aufgabe unterliegen die Landeskammern den Weisungen des Bundesministers für Finanzen.
+(3) Die Landeskammern werden im übertragenen Wirkungsbereich als Standortanwalt gemäß dem Umweltverträglichkeitsprüfungsgesetz 2000 – UVP-G 2000, BGBl. Nr. 697/1993, tätig, wenn das Vorhaben Auswirkungen auf das jeweilige Land als Wirtschaftsstandort hat. Bei der Besorgung dieser Aufgabe unterliegen sie den Weisungen der Bundesministerin für Digitalisierung und Wirtschaftsstandort.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40025854","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
