@@ -856,10 +856,10 @@ Im Fall der Rücknahme der Bewilligung gemäß Z 1, 2 oder 3 hat die Depotbank g
 § 52. Nur die Verwaltungsgesellschaft ist berechtigt, über die Vermögenswerte eines von ihr verwalteten OGAW zu verfügen und die Rechte an den Vermögenswerten auszuüben; sie handelt dabei im eigenen Namen auf Rechnung der Anteilinhaber. Sie hat die Interessen der Anteilinhaber zu wahren, die Sorgfalt eines ordentlichen Geschäftsleiters im Sinne von § 84 Abs. 1 AktG anzuwenden und die Bestimmungen dieses Bundesgesetzes und der auf der Grundlage dieses Bundesgesetzes erlassenen Verordnungen sowie die Fondsbestimmungen einzuhalten.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40204818","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 53","id":"NOR40214234","since":"2019-07-01","amended_by":"BGBl. I Nr. 46/2019"} -->
 
 **Fondsbestimmungen**
-§ 53. (1) Die Fondsbestimmungen sind von der Verwaltungsgesellschaft aufzustellen und regeln das Rechtsverhältnis der Anteilinhaber zur Verwaltungsgesellschaft und zur Depotbank. Nach Zustimmung des Aufsichtsrates der Verwaltungsgesellschaft sind sie der Depotbank zur Zustimmung vorzulegen.
+§ 53. (1) Die Fondsbestimmungen sind von der Verwaltungsgesellschaft aufzustellen und regeln das Rechtsverhältnis der Anteilinhaber zur Verwaltungsgesellschaft und zur Depotbank. Die Fondsbestimmungen sind der Depotbank zur Zustimmung vorzulegen und dem Aufsichtsrat in der nächstfolgenden Sitzung zur Kenntnis zu bringen.
 (2) Die Fondsbestimmungen bedürfen der Bewilligung der FMA. Diese Bewilligung ist zu erteilen, wenn die Fondsbestimmungen diesem Bundesgesetz entsprechen.
 (3) Die Fondsbestimmungen haben außer den sonst in diesem Bundesgesetz vorgeschriebenen Angaben Bestimmungen darüber hinaus zu enthalten:
 - 1. Ob die Anteilscheine auf Inhaber oder auf Namen lauten;
@@ -876,7 +876,7 @@ Im Fall der Rücknahme der Bewilligung gemäß Z 1, 2 oder 3 hat die Depotbank g
 - 12. Firma und Sitz der Verwaltungsgesellschaft;
 - 13. Firma und Sitz der Depotbank;
 - 14. ob und bejahendenfalls, welche Gattungen von Anteilscheinen (§ 46 Abs. 4) ausgegeben werden.
-(4) Die Verwaltungsgesellschaft darf die Fondsbestimmungen mit Zustimmung ihres Aufsichtsrates und mit Zustimmung der Depotbank ändern; die Änderung bedarf der Bewilligung der FMA. Diese Bewilligung ist zu erteilen, wenn die Änderung der Fondsbestimmungen den berechtigten Interessen der Anteilinhaber nicht widerspricht. Die Änderung ist gemäß § 136 Abs. 4 zu veröffentlichen. Sie tritt mit dem in der Veröffentlichung angegebenen Tag, frühestens jedoch drei Monate nach der Veröffentlichung, in Kraft. Die Veröffentlichung kann unterbleiben, wenn die Änderung der Fondsbestimmungen sämtlichen Anteilinhabern gemäß § 133 mitgeteilt wird; in diesem Fall gelten die Interessen der Anteilinhaber als ausreichend gewahrt und tritt die Änderung mit dem in der Mitteilung angegebenen Tag, frühestens jedoch 30 Tage nach Mitteilung an die Anteilinhaber in Kraft. In der Satzung der Verwaltungsgesellschaft kann vorgesehen werden, dass bestimmte Änderungen der Fondsbestimmungen nicht der Zustimmung des Aufsichtsrats bedürfen; in solchen Fällen ist die Änderung dem Aufsichtsrat in der nächstfolgenden Sitzung zur Kenntnis zu bringen.
+(4) Die Verwaltungsgesellschaft darf die Fondsbestimmungen mit Zustimmung der Depotbank ändern; die Änderung bedarf der Bewilligung der FMA. Diese Bewilligung ist zu erteilen, wenn die Änderung der Fondsbestimmungen den berechtigten Interessen der Anteilinhaber nicht widerspricht. Die Änderung ist gemäß § 136 Abs. 4 zu veröffentlichen. Sie tritt mit dem in der Veröffentlichung angegebenen Tag, frühestens jedoch drei Monate nach der Veröffentlichung, in Kraft. Die Veröffentlichung kann unterbleiben, wenn die Änderung der Fondsbestimmungen sämtlichen Anteilinhabern gemäß § 133 mitgeteilt wird; in diesem Fall gelten die Interessen der Anteilinhaber als ausreichend gewahrt und tritt die Änderung mit dem in der Mitteilung angegebenen Tag, frühestens jedoch 30 Tage nach Mitteilung an die Anteilinhaber in Kraft. Die Änderung der Fondsbestimmungen ist dem Aufsichtsrat in der nächstfolgenden Sitzung zur Kenntnis zu bringen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40130803","since":"2011-07-01"} -->
