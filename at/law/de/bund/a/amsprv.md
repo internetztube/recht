@@ -35,7 +35,7 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 - 9. Arbeitsmarktservice Wien in Wien für das Bundesland Wien.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40188888","since":"2017-01-01","amended_by":"BGBl. II Nr. 412/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40213662","since":"2019-07-01","amended_by":"BGBl. II Nr. 76/2019"} -->
 
 § 3. Die regionalen Geschäftsstellen (RGS) des Arbeitsmarktservice sind für folgende Bereiche zuständig:
 - 1. im Bereich der LGS Burgenland
@@ -108,15 +108,14 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - e) Arbeitsmarktservice Graz-Ost für die Grazer Stadtbezirke 1 (Innere Stadt), 2 (St. Leonhard), 3 (Geidorf), 6 (Jakomini), 7 (Liebenau), 8 (St. Peter), 9 (Waltendorf), 10 (Ries), 11 (Mariatrost), 12 (Andritz)
   - f) Arbeitsmarktservice Graz-West und Umgebung für die Grazer Stadtbezirke 4 (Lend), 5 (Gries), 13 (Gösting), 14 (Eggenberg), 15 (Wetzelsdorf), 16 (Straßgang), 17 (Puntigam) sowie den politischen Bezirk Graz-Umgebung
   - g) Arbeitsmarktservice Hartberg in Hartberg für den politischen Bezirk Hartberg-Fürstenfeld
-  - h) Arbeitsmarktservice Judenburg in Judenburg für die Gemeinden Fohnsdorf, Hohentauern, Judenburg, Obdach, Pöls-Oberkurzheim, Pölstal, Pusterwald, Sankt Georgen ob Judenburg, Sankt Peter ob Judenburg, Unzmarkt-Frauenburg, Weißkirchen in Steiermark, Zeltweg
-  - i) Arbeitsmarktservice Knittelfeld in Knittelfeld für die Gemeinden Gaal, Großlobming, Knittelfeld, Kobenz, Sankt Marein-Feistritz, Sankt Margarethen bei Knittelfeld, Seckau, Spielberg
-  - j) Arbeitsmarktservice Leibnitz in Leibnitz für den politischen Bezirk Leibnitz
-  - k) Arbeitsmarktservice Leoben in Leoben für den politischen Bezirk Leoben
-  - l) Arbeitsmarktservice Liezen in Liezen für den politischen Bezirk Liezen
-  - m) Arbeitsmarktservice Mürzzuschlag in Mürzzuschlag für den Gerichtsbezirk Mürzzuschlag
-  - n) Arbeitsmarktservice Murau in Murau für den politischen Bezirk Murau
-  - o) Arbeitsmarktservice Voitsberg in Voitsberg für den politischen Bezirk Voitsberg
-- p) Arbeitsmarktservice Weiz in Weiz für die Gemeinden Anger, Birkfeld, Fischbach, Fladnitz an der Teichalm, Floing, Gasen, Gutenberg-Stenzengreith, Miesenbach bei Birkfeld, Mitterdorf an der Raab, Mortantsch, Naas, Passail, Puch bei Weiz, Ratten, Rettenegg, Sankt Kathrein am Hauenstein, Sankt Kathrein am Offenegg, Strallegg, Thannhausen, Weiz
+  - h) Arbeitsmarktservice Judenburg in Judenburg für den politischen Bezirk Murtal
+  - i) Arbeitsmarktservice Leibnitz in Leibnitz für den politischen Bezirk Leibnitz
+  - j) Arbeitsmarktservice Leoben in Leoben für den politischen Bezirk Leoben
+  - k) Arbeitsmarktservice Liezen in Liezen für den politischen Bezirk Liezen
+  - l) Arbeitsmarktservice Mürzzuschlag in Mürzzuschlag für den Gerichtsbezirk Mürzzuschlag
+  - m) Arbeitsmarktservice Murau in Murau für den politischen Bezirk Murau
+  - n) Arbeitsmarktservice Voitsberg in Voitsberg für den politischen Bezirk Voitsberg
+  - o) Arbeitsmarktservice Weiz in Weiz für die Gemeinden Anger, Birkfeld, Fischbach, Fladnitz an der Teichalm, Floing, Gasen, Gutenberg-Stenzengreith, Miesenbach bei Birkfeld, Mitterdorf an der Raab, Mortantsch, Naas, Passail, Puch bei Weiz, Ratten, Rettenegg, Sankt Kathrein am Hauenstein, Sankt Kathrein am Offenegg, Strallegg, Thannhausen, Weiz
 - 7. im Bereich der LGS Tirol:
   - a) Arbeitsmarktservice Imst in Imst für den politischen Bezirk Imst
   - b) Arbeitsmarktservice Innsbruck in Innsbruck für die Stadt Innsbruck und den politischen Bezirk Innsbruck-Land
