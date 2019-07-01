@@ -130,7 +130,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40213166","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40213165","since":"2019-07-01","amended_by":"BGBl. I Nr. 20/2019"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -178,7 +178,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 446,81 €)
 § 6. Die Gleichwertigkeit der Anwartschaft auf Ruhe- und Versorgungsgenüsse mit den Leistungen der Pensions- oder Unfallversicherung im Sinne des § 5 Abs. 1 Z. 3 ist als gegeben anzunehmen, wenn die Anwartschaft auf bundesgesetzlicher oder einer der bundesgesetzlichen Regelung gleichartigen landesgesetzlichen Regelung beruht. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind. Die Gleichwertigkeit ist jedenfalls nicht gegeben, wenn auf die vom Dienstgeber zugesicherten Ruhe- und Versorgungsgenüsse nach den hiefür maßgebenden dienstrechtlichen Bestimmungen Leistungen aus der Pensions- beziehungsweise Unfallversicherung anzurechnen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40193178","since":"2019-01-01","amended_by":"BGBl. I Nr. 66/2017"} -->
+<!-- {"label":"§ 7","id":"NOR40216113","since":"2019-07-01","amended_by":"BGBl. I Nr. 65/2019"} -->
 
 **Teilversicherung von im § 4 genannten Personen.**
 § 7. Nur in den nachstehend angeführten Versicherungen sind von den im § 4 genannten Personen auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -187,7 +187,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 446,81 €)
   - b) die angelobten Arbeiter der „Österreichischen Staatsdruckerei“, die der für diese Arbeiter geltenden Vorschrift über die Ruhe- und Versorgungsgenüsse in der jeweils geltenden Fassung unterstellt sind;
   - c) Personen, die bei der Post- und Telegraphenverwaltung in einem vertraglichen Dienstverhältnis stehen und Teilnehmer am ehemaligen Provisionsfonds für Postboten und ihre Hinterbliebenen, BGBl. Nr. 375/1926, waren, sofern sie in die Provisionsanwartschaft des Bundes rückübernommen wurden;
   - d) die provisionsberechtigten ständigen Forstarbeiter der Österreichischen Bundesforste;
-  - e) die RechtsanwaltsanwärterInnen und die angestellten Rechtsanwälte/Rechtsanwältinnen, ausgenommen GesellschafterInnen-GeschäftsführerInnen einer Rechtsanwaltsgesellschaft mit beschränkter Haftung;
+  - e) die RechtsanwaltsanwärterInnen und die angestellten Rechtsanwälte/Rechtsanwältinnen, ausgenommen GesellschafterInnen-GeschäftsführerInnen einer Rechtsanwaltsgesellschaft mit beschränkter Haftung sowie Rechtsanwälte/Rechtsanwältinnen, die einer Versorgungseinrichtung nach § 50 Abs. 4 der Rechtsanwaltsordnung angehören;
 (Anm.: lit. f aufgehoben durch Art. 2 Z 3, BGBl. I Nr. 66/2017)
   - g) die angestellten Geschäftsführer von Ziviltechnikergesellschaften im Sinne des Ziviltechnikerkammergesetzes 1993.
 - 2. in der Unfall- und Pensionsversicherung
