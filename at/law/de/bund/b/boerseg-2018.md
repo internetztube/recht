@@ -1693,9 +1693,9 @@ Ist der Emittent von Aktien nicht verpflichtet, einen konsolidierten Abschluss z
 - 3. festzulegen, welche Angaben die verkürzte Bilanz, die verkürzte Gewinn- und Verlustrechnung sowie der erläuternde Anhang dazu mindestens enthalten müssen, wenn sie nicht nach Maßgabe der gemäß der Verordnung (EG) Nr. 1606/2002 übernommenen IFRS aufgestellt werden.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40195648","since":"2018-01-03"} -->
+<!-- {"label":"§ 126","id":"NOR40214230","since":"2019-07-01"} -->
 
-§ 126. Sofern die Geschäftsbedingungen des Börseunternehmens, das einen geregelten Markt betreibt, vorsehen, dass dieser geregelte Markt in mehr als ein Marktsegment aufgegliedert ist, stehen § 125 Abs. 1 bis 5 einer Anforderung nicht entgegen, durch die das Börseunternehmen vom Emittenten des Marktsegments mit den höchsten Anforderungen die Veröffentlichung von Quartalsberichten verlangt. Die Inhalte, Fristen und sonstige Veröffentlichungsanforderungen sind in den Allgemeinen Geschäftsbedingungen des Börseunternehmens anzugeben. Sie dürfen jedoch nicht strenger sein als jene gemäß International Accounting Standard 34 (IAS 34).
+§ 126. Sofern die Geschäftsbedingungen des Börseunternehmens vorsehen, dass der geregelte Markt in mehr als ein Marktsegment aufgegliedert ist, stehen § 125 Abs. 1 bis 5 einer Anforderung nicht entgegen, durch die das Börseunternehmen vom Emittenten des Marktsegments mit den höchsten Anforderungen die Veröffentlichung von Quartalsberichten verlangt. Die Inhalte und Fristen sowie sonstige Veröffentlichungsanforderungen sind in den Allgemeinen Geschäftsbedingungen des Börseunternehmens anzugeben. Sie dürfen jedoch nicht strenger sein als jene gemäß International Accounting Standard 34 (IAS 34).
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40195649","since":"2018-01-03"} -->
