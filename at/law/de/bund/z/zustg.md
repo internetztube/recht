@@ -266,6 +266,15 @@ zu erlassen.
 (________________________
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 kundgemacht (vgl. BGBl. II Nr. 140/2019).
 
+## § 28b
+<!-- {"label":"§ 28b","id":"NOR40215242","since":"2019-07-01","amended_by":"BGBl. I Nr. 104/2018"} -->
+
+**Anmeldung zum und Abmeldung vom Teilnehmerverzeichnis**
+§ 28b. (Anm.: Abs. 1 bis 3 treten mit 1.12.2019 in Kraft)
+(4) Die Anmeldedaten und Änderungen von FinanzOnline-Teilnehmern, die nicht auf die elektronische Zustellung nach der BAO verzichtet haben und Unternehmer im Sinne des § 3 Z 20 des Bundesgesetzes über die Bundesstatistik – Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, sind, sind vom Bundesminister für Finanzen automationsunterstützt an das Teilnehmerverzeichnis zu übermitteln; die Daten anderer FinanzOnline-Teilnehmer nur mit deren Einwilligung. Die Unternehmer gelten unbeschadet der Bestimmung des § 1b Abs. 2 bis 4 EGovG als angemeldete Teilnehmer im Sinne des Abs. 1.
+(5) Die Anmeldedaten und Änderungen von im Zustellsystem gemäß § 28 Abs. 3 Z 3 erfassten Teilnehmern sind von diesem Zustellsystem automationsunterstützt bis auf Widerspruch des Teilnehmers an das Teilnehmerverzeichnis zu übermitteln. Diese Personen gelten unbeschadet der Bestimmung des § 1b Abs. 2 bis 4 EGovG als angemeldete Teilnehmer im Sinne des Abs. 1.
+(Anm.: Abs. 6 tritt mit 1.12.2019 in Kraft)
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40192240","since":"2018-12-01","amended_by":"BGBl. I Nr. 40/2017"} -->
 
