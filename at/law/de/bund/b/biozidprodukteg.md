@@ -176,12 +176,12 @@ tätig wird, so hat der Antragsteller oder derjenige, der diese behördlichen T�
 (9) Auf militärischen Liegenschaften dürfen die in diesem Abschnitt vorgesehenen Maßnahmen nur im Einvernehmen mit dem örtlich zuständigen Militärkommandanten vorgenommen werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40152287","since":"2013-09-01"} -->
+<!-- {"label":"§ 16","id":"NOR40217512","since":"2019-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Überwachungsbefugnisse**
 § 16. (1) Die Organe des Landeshauptmanns und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sowie die von diesen herangezogenen Sachverständigen sind befugt, überall, wo durch die Biozidprodukteverordnung oder dieses Bundesgesetz erfasste Biozidprodukte, Wirkstoffe oder behandelte Waren hergestellt, angeboten, auf dem Markt bereit gestellt oder verwendet werden, Nachschau zu halten sowie mündliche oder schriftliche Auskünfte zu verlangen.
 (2) Die Nachschau ist, außer bei Gefahr im Verzug, während der üblichen Geschäfts- oder Betriebsstunden und unter Beiziehung eines informierten Betriebsangehörigen vorzunehmen.
-(3) Betrifft die Nachschau Biozidprodukte, Wirkstoffe oder behandelte Waren, die unter zollamtlicher Überwachung stehen, so darf die Nachschau nur bei einem Zollamt oder anlässlich einer das Biozidprodukt, den Wirkstoff oder die behandelte Ware betreffenden Zollamtshandlung vorgenommen werden; in Zolllagern, Freizonen oder Freilagern ist, während sie für Zollamtshandlungen geöffnet sind, die Nachschau jederzeit statthaft.
+(3) Betrifft die Nachschau Biozidprodukte, Wirkstoffe oder behandelte Waren, die unter zollamtlicher Überwachung stehen, so darf die Nachschau nur bei einer Zollstelle oder anlässlich einer das Biozidprodukt, den Wirkstoff oder die behandelte Ware betreffenden Zollamtshandlung vorgenommen werden; in Zolllagern, Freizonen oder Freilagern ist, während sie für Zollamtshandlungen geöffnet sind, die Nachschau jederzeit statthaft.
 (4) Bei der Nachschau ist darauf Bedacht zu nehmen, dass jede nicht unbedingt erforderliche Störung oder Behinderung des Betriebes vermieden wird.
 (5) Die zur Überwachung befugten Organe und Sachverständigen dürfen Herstellungsverfahren und Arbeitseinrichtungen überprüfen sowie Proben von Biozidprodukten, Wirkstoffen, oder von behandelten Waren im erforderlichen Ausmaß entnehmen.
 (6) Die entnommene Probe ist, soweit dies ihrer Natur nach möglich ist und hierdurch nicht ihre einwandfreie Beurteilung vereitelt wird, in zwei gleiche Teile zu teilen, die amtlich zu verschließen sind. Der eine Teil ist zu untersuchen, der andere der Partei zu Beweiszwecken zurückzulassen.
