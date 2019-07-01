@@ -1137,10 +1137,10 @@ durch Verordnung festzulegen. Sie hat dabei die Anforderungen von Z 2 und 3 des 
 (3) Das Kreditinstitut hat mittels Kontoauszug dem Verbraucher zumindest einmal vierteljährlich den Kontostand bekanntzugeben.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40174435","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 35","id":"NOR40214180","since":"2019-07-01","amended_by":"BGBl. I Nr. 46/2019"} -->
 
-**Preisaushang**
-§ 35. (1) Kreditinstitute haben im Kassensaal auszuhängen:
+**Preisangaben**
+§ 35. (1) Kreditinstitute haben in den für Verbraucher zugänglichen Geschäftsräumen oder in elektronischer Form auf der Website zugänglich zu machen:
 - 1. Angaben über
   - a) die Verzinsung von Spareinlagen,
   - b) die Entgelte, die allenfalls für Dienstleistungen im Zusammenhang mit Spareinlagen und für sonstige Dienstleistungen im Privatkundenbereich verlangt werden,
@@ -1148,7 +1148,7 @@ durch Verordnung festzulegen. Sie hat dabei die Anforderungen von Z 2 und 3 des 
 - 2. die Allgemeinen Geschäftsbedingungen;
 - 3. die Angaben über die Einlagensicherung gemäß § 38 Abs. 2 ESAEG und die Anlegerentschädigung gemäß § 52 ESAEG.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 28/2010)
-(3) Kreditinstitute, die das Wechselstubengeschäft betreiben, haben die Preise für die diesbezüglichen typischen Leistungen so auszuzeichnen, dass sie sowohl innerhalb als auch von außerhalb der Betriebsstätte deutlich lesbar sind.
+(Anm.: Abs. 3 aufgehoben durch Art. 3 Z 4, BGBl. I Nr. 46/2019)
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40014743","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
@@ -2529,7 +2529,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40212694","since":"2019-01-28","amended_by":"BGBl. I Nr. 112/2018"} -->
+<!-- {"label":"§ 98","id":"NOR40214181","since":"2019-07-01","amended_by":"BGBl. I Nr. 46/2019"} -->
 
 § 98. (1) Wer Bankgeschäfte gemäß Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 ohne die erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (1a) Wer andere als die in Abs. 1 angeführten Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
@@ -2558,7 +2558,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60
 (Anm.: Z 5 bis 7 aufgehoben durch BGBl. I Nr. 28/2010)
 - 8. Verbrauchergirokontoverträge abschließt, die nicht die gemäß § 34 Abs. 2 erforderlichen Angaben enthalten;
 - 9. die vierteljährliche Bekanntgabe des Kontostandes gemäß § 34 Abs. 3 unterläßt;
-- 10. die in § 35 Abs. 1 und § 103 Z 32 geforderten Angaben im Kassensaal nicht aushängt oder die Information der Einleger unterläßt;
+- 10. die in § 35 Abs. 1 geforderten Angaben nicht in den für Verbraucher zugänglichen Geschäftsräumen oder in elektronischer Form auf der Website zugänglich macht;
 (Anm.: Z 11 aufgehoben durch BGBl. I Nr. 28/2010)
 - 11a. der Preisauszeichnungspflicht gemäß § 35 Abs. 3 nicht oder nicht vollständig entspricht;
 - 12. die Sorgfaltspflichten des § 36 verletzt,
@@ -2591,7 +2591,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 15
 - 4. Änderungen des Jahreszinssatzes nicht unter Angabe des Tages, von dem an sie gelten, gemäß § 32 Abs. 6 bei der nächsten Vorlage der Sparurkunde in dieser vermerkt;
 - 5. Verbrauchergirokontoverträge abschließt, die nicht die gemäß § 34 Abs. 2 erforderlichen Angaben enthalten;
 - 6. die vierteljährliche Bekanntgabe des Kontostandes gemäß § 34 Abs. 3 unterlässt;
-- 7. die in § 35 Abs. 1 und § 103 Z 32 geforderten Angaben im Kassensaal nicht aushängt oder die Information der Einleger unterlässt;
+- 7. die in § 35 Abs. 1 und § 103 Z 32 geforderten Angaben nicht in den für Verbraucher zugänglichen Geschäftsräumen oder in elektronischer Form auf der Website zugänglich macht, nicht im Kassensaal aushängt oder die Information der Einleger unterlässt;
 - 8. der Preisauszeichnungspflicht gemäß § 35 Abs. 3 nicht oder nicht vollständig entspricht;
 - 9. die Sorgfaltspflichten des § 36 verletzt;
 - 10. die Pflichten des § 39 verletzt;
