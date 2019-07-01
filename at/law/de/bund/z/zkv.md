@@ -25,11 +25,12 @@ language_status: "official"
 § 2. Jeder Rechtsträger einer Einrichtung, in der der Zivildienstleistende tätig war, hat diesem spätestens mit Ende des Dienstes in der jeweiligen Einrichtung eine Kompetenzbilanz auszufolgen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40156539","since":"2013-10-01"} -->
+<!-- {"label":"§ 3","id":"NOR40214438","since":"2019-07-01","amended_by":"BGBl. II Nr. 122/2019"} -->
 
 **Inhalt**
 § 3. (1) In der Kompetenzbilanz sind die Bezeichnung, die Adresse und gegebenenfalls das Logo des Rechtsträgers der Einrichtung, die Namen und das Geburtsdatum des Zivildienstleistenden, der Zeitraum, in dem er in der Einrichtung seinen Dienst geleistet hat, sowie die Bezeichnung der Einrichtung und des Rechtsträgers anzuführen.
-(2) Es sind die genauen Bezeichnungen einer vom Rechtsträger durchgeführten Einschulung, Aus- und Fortbildung sowie einer erfolgreich absolvierten Ausbildung oder erolgreich absolvierter Teile einer Ausbildung gemäß § 2 Zivildienst-Ausbildungs-Verordnung (ZiDAV) BGBl. I Nr. 285/2013 mit dem konkreten Ausmaß der Unterrichtseinheiten oder Stunden anzuführen.
+(1a) Die positive Absolvierung des Ausbildungsmoduls „Staat und Recht“ gemäß § 22a ZDG durch den Zivildienstleistenden ist samt Bewertung in die Kompetenzbilanz einzutragen.
+(2) Zudem ist die genaue Bezeichnung einer vom Rechtsträger durchgeführten Einschulung, Aus- und Fortbildung mit dem konkreten Ausmaß der Unterrichtseinheiten oder Stunden anzuführen.
 (3) Ebenso hat die Kompetenzbilanz eine möglichst genaue Beschreibung der erfolgten praktischen Verwendungen und darüber hinaus ausgeführter Tätigkeiten zu enthalten, wobei das Ausmaß der praktischen Verwendung und Tätigkeit im Verhältnis zur Gesamtarbeitszeit des Zivildienstes in Prozent anzugeben ist. Das Gesamtausmaß hat dabei 100% zu betragen.
 (4) Nach Maßgabe des tatsächlichen Einsatzes hat die Kompetenzbilanz auch eine Beschreibung der erworbenen Kenntnisse, Fähigkeiten und sozialen Kompetenzen des Zivildienstleistenden zu enthalten.
 
@@ -48,7 +49,7 @@ language_status: "official"
 (3) § 3 Abs. 1a und 2 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 122/2019 treten mit 1. Juli 2019 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40192065","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214440","since":"2019-07-01","amended_by":"BGBl. II Nr. 122/2019"} -->
 
 **Anlage**
 **Zivildienst Kompetenzbilanz**
