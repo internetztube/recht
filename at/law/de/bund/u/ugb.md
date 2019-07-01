@@ -1117,11 +1117,10 @@ sie entfallen ab dem folgenden Geschäftsjahr, wenn er in zwei aufeinanderfolgen
 (2) Posten der Aktivseite dürfen nicht mit Posten der Passivseite, Aufwendungen dürfen nicht mit Erträgen, Grundstücksrechte nicht mit Grundstückslasten verrechnet werden.
 
 ## § 196a
-<!-- {"label":"§ 196a","id":"NOR40167593","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 196a","id":"NOR40214160","since":"2019-07-01","amended_by":"BGBl. I Nr. 46/2019"} -->
 
-**Wirtschaftlicher Gehalt, Wesentlichkeit**
-§ 196a. (1) Die Posten des Jahresabschlusses sind unter Berücksichtigung des wirtschaftlichen Gehalts der betreffenden Geschäftsvorfälle oder der betreffenden Vereinbarungen zu bilanzieren und darzustellen.
-(2) Die Anforderungen an den Jahresabschluss in Bezug auf Darstellung und Offenlegung müssen nicht erfüllt werden, wenn die Wirkung ihrer Einhaltung unwesentlich ist.
+**Wirtschaftlicher Gehalt**
+§ 196a. Die Posten des Jahresabschlusses sind unter Berücksichtigung des wirtschaftlichen Gehalts der betreffenden Geschäftsvorfälle oder der betreffenden Vereinbarungen zu bilanzieren und darzustellen.
 
 ## § 197
 <!-- {"label":"§ 197","id":"NOR12021922","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -1251,10 +1250,10 @@ Die ausgewiesenen Posten sind aufzulösen, soweit die Steuerbe- oder entlastung 
 (2) Gleichartige Gegenstände des Finanzanlage- und des Vorratsvermögens, Wertpapiere (Wertrechte) sowie andere gleichartige oder annähernd gleichwertige bewegliche Vermögensgegenstände können jeweils zu einer Gruppe zusammengefaßt und mit dem gewogenen Durchschnittswert angesetzt werden. Soweit es den Grundsätzen ordnungsmäßiger Buchführung entspricht, kann für den Wertansatz gleichartiger Vermögensgegenstände des Vorratsvermögens unterstellt werden, daß die zuerst oder zuletzt angeschafften oder hergestellten Vermögensgegenstände zuerst oder in einer sonstigen bestimmten Folge verbraucht oder veräußert worden sind.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40167602","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 211","id":"NOR40214163","since":"2019-07-01","amended_by":"BGBl. I Nr. 46/2019"} -->
 
 **Wertansätze von Passivposten**
-§ 211. (1) Verbindlichkeiten sind zu ihrem Erfüllungsbetrag, Rentenverpflichtungen zum Barwert der zukünftigen Auszahlungen anzusetzen. Rückstellungen sind mit dem Erfüllungsbetrag anzusetzen, der bestmöglich zu schätzen ist. Rückstellungen für Abfertigungsverpflichtungen, Pensionen, Jubiläumsgeldzusagen oder vergleichbare langfristig fällige Verpflichtungen sind mit dem sich nach versicherungsmathematischen Grundsätzen ergebenden Betrag anzusetzen.
+§ 211. (1) Verbindlichkeiten sind zu ihrem Erfüllungsbetrag, Rentenverpflichtungen zum Barwert der zukünftigen Auszahlungen anzusetzen. Rückstellungen sind mit dem Erfüllungsbetrag anzusetzen, der bestmöglich zu schätzen ist. Rückstellungen für Pensionen oder vergleichbare langfristig fällige Verpflichtungen sind mit dem sich nach versicherungsmathematischen Grundsätzen ergebenden Betrag anzusetzen. Für Rückstellungen für Abfertigungsverpflichtungen, Jubiläumsgeldzusagen oder vergleichbare langfristig fällige Verpflichtungen kann der Betrag auch durch eine finanzmathematische Berechnung ermittelt werden, sofern dagegen im Einzelfall keine erheblichen Bedenken bestehen.
 (2) Rückstellungen mit einer Restlaufzeit von mehr als einem Jahr sind mit einem marktüblichen Zinssatz abzuzinsen. Bei Rückstellungen für Abfertigungsverpflichtungen, Pensionen, Jubiläumsgeldzusagen oder vergleichbare langfristig fällige Verpflichtungen kann ein durchschnittlicher Marktzinssatz angewendet werden, der sich bei einer angenommenen Restlaufzeit von 15 Jahren ergibt, sofern dagegen im Einzelfall keine erheblichen Bedenken bestehen.
 
 ## § 212
@@ -2276,10 +2275,10 @@ Verfolgt der Konzern in Bezug auf einen oder mehrere dieser Belange kein Konzept
 (8) Die Oesterreichische Nationalbank ist berechtigt, von der BundesrechenzentrumGmbH die elektronische Übermittlung elektronisch eingereichter Jahresabschlüsse gegen kostendeckendes Entgelt zu verlangen, soweit sie diese Daten zur Erfüllung der ihr gesetzlich oder gemeinschaftsrechtlich zugewiesenen Aufgaben benötigt. Sie ist weiters berechtigt, die Daten an die Bundesanstalt Statistik Österreich weiterzugeben, soweit diese die Daten zur Erfüllung der ihr gesetzlich oder gemeinschaftsrechtlich zugewiesenen Aufgaben benötigt.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR40167723","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 278","id":"NOR40214165","since":"2019-07-01","amended_by":"BGBl. I Nr. 46/2019"} -->
 
 **Offenlegung für kleine Gesellschaften mit beschränkter Haftung**
-§ 278. (1) Auf kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1) ist § 277 mit der Maßgabe anzuwenden, dass die gesetzlichen Vertreter nur die Bilanz und den Anhang, bei Kleinstkapitalgesellschaften nur die Bilanz, einzureichen haben. Die offenzulegende Bilanz braucht nur die in § 224 Abs. 2 und 3 mit Buchstaben und römischen Zahlen versehenen Posten zu enthalten, wobei beim Posten nach § 224 Abs. 2 B II alle zusammengefassten Forderungen mit einer Restlaufzeit von mehr als einem Jahr und beim Posten nach § 224 Abs. 3 C alle zusammengefassten Verbindlichkeiten mit einer Restlaufzeit von mehr als einem Jahr gesondert anzugeben sind; die Angaben nach § 229 Abs. 1 erster bis dritter Satz sind zu machen. Ist die Gesellschaft gemäß § 268 Abs. 1 prüfungspflichtig, so ist auch der Bestätigungsvermerk einzureichen.
+§ 278. (1) Auf kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1) ist § 277 mit der Maßgabe anzuwenden, dass die gesetzlichen Vertreter nur die Bilanz und den Anhang, bei Kleinstkapitalgesellschaften nur die Bilanz ohne die Angaben nach § 242 Abs. 1 erster Satz, einzureichen haben. Die offenzulegende Bilanz braucht nur die in § 224 Abs. 2 und 3 mit Buchstaben und römischen Zahlen versehenen Posten zu enthalten, wobei beim Posten nach § 224 Abs. 2 B II alle zusammengefassten Forderungen mit einer Restlaufzeit von mehr als einem Jahr und beim Posten nach § 224 Abs. 3 C alle zusammengefassten Verbindlichkeiten mit einer Restlaufzeit von mehr als einem Jahr gesondert anzugeben sind; die Angaben nach § 229 Abs. 1 erster bis dritter Satz sind zu machen. Ist die Gesellschaft gemäß § 268 Abs. 1 prüfungspflichtig, so ist auch der Bestätigungsvermerk einzureichen.
 (2) Der Bundesminister für Justiz hat durch Verordnung ein Formblatt festzulegen, dessen Verwendung zur Erfüllung der Verpflichtung gemäß Abs. 1 ausreichend ist.
 
 ## § 279
