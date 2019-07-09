@@ -101,7 +101,7 @@ Wer im Sinne dieses Bundesgesetzes als Leiterin oder Leiter der zusammengefasste
 (4) Bundesbedienstete (ausgenommen Lehrlinge des Bundes) gehören im Sinne dieses Bundesgesetzes jener Dienststelle an, der sie zur dauernden Dienstleistung zugewiesen sind. Vom Dienst befreite, enthobene, vorübergehend einer anderen Dienststelle zur Dienstleistung zugewiesene oder sonst abwesende Bundesbedienstete bleiben Angehörige dieser Dienststelle. Ein Lehrling gehört jener Dienststelle an, in der er überwiegend ausgebildet wird.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40211838","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40216066","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 § 9. (1) Der Dienststellenausschuss ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung gemäß § 10 rechtzeitig und eingehend mit dem Dienststellenausschuss zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuss insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -110,7 +110,7 @@ Wer im Sinne dieses Bundesgesetzes als Leiterin oder Leiter der zusammengefasste
 - d) bei der Auswahl der Bediensteten für eine Aus- oder Fortbildung;
 - e) bei Maßnahmen, die im Interesse der Gesundheit der Bediensteten gelegen sind;
 - f) bei der Gewährung von Vorschüssen und Aushilfen, bei anderen Maßnahmen der sozialen Betreuung der Bediensteten und bei der Erstellung von Grundsätzen über die Gewährung von Belohnungen und Leistungsprämien;
-- g) bei der Gewährung von Sonderurlauben in der Dauer von mehr als drei Tagen und Karenzurlauben ohne gesetzlichen Anspruch;
+- g) bei der Gewährung von Sabbaticals, von Sonderurlauben in der Dauer von mehr als drei Tagen sowie von Karenzurlauben und Herabsetzungen der regelmäßigen Wochendienstzeit, jeweils ohne gesetzlichen Anspruch;
 - h) bei der Anordnung von Überstunden
   - – für mehrere Bedienstete,
   - – für eine Bedienstete oder einen Bediensteten für mehr als drei aufeinanderfolgende Tage,
@@ -129,8 +129,8 @@ bei der Anordnung von mehr als zwölf Überstunden für eine Bedienstete oder ei
 - a) in allgemeinen Personalangelegenheiten, die nach ihrer Bedeutung nicht über den Wirkungsbereich des Dienststellenausschusses hinausgehen;
 - b) bei der Erstellung und Änderung des Dienstplanes einschließlich der zeitlichen Lagerung der Ruhepausen und der Diensteinteilung; soweit sich diese über einen längeren Zeitraum oder auf mehrere Bedienstete bezieht;
 - c) bei der Urlaubseinteilung oder deren Abänderung;
-- d) bei der Einführung neuer Arbeitsmethoden;
-- e) bei wesentlichen Änderungen bereits eingeführter Arbeitsmethoden;
+- d) bei der Einführung neuer Arbeitsmethoden und bei wesentlichen Änderungen bereits eingeführter Arbeitsmethoden;
+(Anm.: lit. e aufgehoben durch Art. 7 Z 4, BGBl. I Nr. 58/2019)
 - f) bei der Einführung von Systemen zur Verarbeitung oder Übermittlung von personenbezogenen Daten oder besonderen Kategorien personenbezogener Daten der Bediensteten, die über die Ermittlung von allgemeinen Angaben zur Person oder über die Ermittlung von fachlichen Voraussetzungen hinausgehen;
 - g) bei der ergonomischen Ausgestaltung von Bildschirmarbeitsplätzen hinsichtlich der in Abs. 5 angeführten Gegebenheiten;
 - h) bei der Anschaffung von technischen Geräten, die über die gewöhnliche Grundausstattung des Arbeitsplatzes hinausgeht, soweit diese Geräte Auswirkungen auf die Gesundheit der oder des einzelnen Bediensteten haben können;
@@ -157,7 +157,6 @@ bei der Anordnung von mehr als zwölf Überstunden für eine Bedienstete oder ei
 - m) die Absicht, einer oder einem Bediensteten Telearbeit anzuordnen;
 - n) welche Arten von personenbezogenen Daten oder besonderen Kategorien personenbezogener Daten der Bediensteten mit Hilfe automatisierter Verfahren aufgezeichnet und welche Verarbeitungen oder Übermittlungen vorgesehen werden;
 - o) der Zeitpunkt der Information im Sinne des § 79g Abs. 3 Z 2 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, die namentliche Auswertung der IKT-Nutzungen nach § 79g Abs. 6 BDG 1979 und die Datenverarbeitung nach § 79g Abs. 7 BDG 1979 im Rahmen der Kontrolle bei begründetem Verdacht einer gröblichen Dienstpflichtverletzung.
-Die Mitteilung einer beabsichtigten Aufnahme, Versetzung oder Betrauung mit einer Vorgesetztenfunktion hat spätestens zwei Wochen vor ihrer Durchführung zu erfolgen; in den übrigen Fällen der lit. a sowie in den Fällen der lit. b und e hat die Mitteilung spätestens zwei Wochen vor ihrer Durchführung, in Dringlichkeitsfällen jedoch spätestens am Tage ihres Wirksamkeitsbeginns zu erfolgen. Im Fall der lit. l hat die Mitteilung ehestmöglich, jedenfalls aber so rechtzeitig vor der Maßnahme zu erfolgen, dass eine Beratung über deren Gestaltung noch durchgeführt werden kann.
 (4) Weiters obliegt es dem Dienststellenausschuss:
 - a) Anregungen zu geben und Vorschläge zu erstatten, mit dem Ziele, zum allgemeinen Nutzen und im Interesse der Bediensteten den Dienstbetrieb zu fördern;
 - b) sofern dies von einer oder einem Bediensteten für ihre oder seine Person verlangt wird, diese oder diesen in Einzelpersonalangelegenheiten, und zwar auch in Fällen, in denen sich die oder der Bedienstete nicht auf ein ihr oder ihm aus dem Dienstverhältnis zustehendes Recht berufen kann, zu vertreten; die dienstrechtlichen Vorschriften über die Befugnis zur Disziplinarverteidigung bleiben unberührt;
@@ -176,11 +175,15 @@ Der Dienststellenausschuss ist unverzüglich über Grenzwertüberschreitungen so
 (7) Der Dienststellenausschuss kann seine Befugnisse nach Abs. 6 Z 1 bis 3 an die Sicherheitsvertrauenspersonen der Dienststelle übertragen. Der Beschluss ist den Sicherheitsvertrauenspersonen und der Leiterin oder dem Leiter der Dienststelle unverzüglich mitzuteilen und wird mit der Verständigung der Leiterin oder des Leiters der Dienststelle rechtswirksam.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40149941","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40216067","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 § 10. (1) Beabsichtigte Maßnahmen der Leiterin oder des Leiters der Dienststelle im Sinne des § 9 Abs. 1 sind dem Dienststellenausschuss spätestens zwei Wochen vor ihrer Durchführung nachweislich zur Kenntnis zu bringen.
 (2) Maßnahmen, hinsichtlich derer mit dem Dienststellenausschuss das Einvernehmen herzustellen ist (§ 9 Abs. 2), sind spätestens zwei Wochen vor ihrer beabsichtigten Durchführung dem Dienststellenausschuss nachweislich zur Kenntnis zu bringen. Die Verständigung nach § 9 Abs. 1 oder das Einvernehmen gilt als hergestellt, wenn der Dienststellenausschuss zur geplanten Maßnahme die ausdrückliche Zustimmung gibt oder sich innerhalb einer Frist von zwei Wochen nach Mitteilung der geplanten Maßnahme nicht äußert. Der Dienststellenausschuss kann innerhalb der zweiwöchigen Frist Einwendungen erheben und allenfalls Gegenvorschläge machen. Die Einwendungen oder Gegenvorschläge sind zu begründen.
 (3) Die im zweiten und dritten Satz des Abs. 2 genannte Frist kann auf begründeten Antrag des Dienststellenausschusses angemessen verlängert werden. Bei Maßnahmen, die keinen Aufschub erleiden dürfen, kann eine kürzere Äußerungsfrist bestimmt werden. Auf Maßnahmen, die sofort getroffen werden müssen, insbesondere bei drohender Gefahr und in Katastrophenfällen, sowie bei Alarm- und Einsatzübungen sind die Bestimmungen der Abs. 1 und 2 nicht anzuwenden; der Dienststellenausschuss ist jedoch unverzüglich von der getroffenen Maßnahme zu verständigen.
+(3a) Bei beabsichtigten Maßnahmen, die dem Dienststellenausschuss schriftlich mitzuteilen sind, gilt Folgendes:
+  - a) die Mitteilung einer beabsichtigten Aufnahme, Versetzung oder Betrauung mit einer Vorgesetztenfunktion gemäß § 9 Abs. 3 lit. a hat spätestens zwei Wochen vor ihrer Durchführung zu erfolgen;
+  - b) in den übrigen Fällen des § 9 Abs. 3 lit. a sowie in den Fällen des § 9 Abs. 3 lit. b und lit. e hat die Mitteilung spätestens zwei Wochen vor ihrer Durchführung, in Dringlichkeitsfällen jedoch spätestens am Tage ihres Wirksamkeitsbeginns zu erfolgen;
+  - c) im Fall des § 9 Abs. 3 lit. l hat die Mitteilung ehestmöglich, jedenfalls aber so rechtzeitig vor der Maßnahme zu erfolgen, dass eine Beratung über deren Gestaltung noch durchgeführt werden kann.
 (4) Die Leiterin oder der Leiter der Dienststelle hat sich auf Verlangen des Dienststellenausschusses mit diesem über Anträge, Anregungen und Vorschläge dieses Ausschusses zu beraten; einem solchen Verlangen ist binnen zwei Wochen Rechnung zu tragen. Das Beratungsergebnis ist von der Leiterin oder dem Leiter der Dienststelle in Form einer Niederschrift festzuhalten.
 (5) Kommt eine Verständigung im Sinne des § 9 Abs. 1 oder ein Einvernehmen im Sinne des § 9 Abs. 2 nicht zustande oder entspricht die Leiterin oder der Leiter der Dienststelle den schriftlichen Einwendungen des Dienststellenausschusses binnen zwei Wochen nicht im vollen Umfang, so hat sie oder er dies dem Dienststellenausschuss unter Angabe der Gründe ohne unnötigen Aufschub schriftlich bekanntzugeben. Dasselbe gilt, wenn die Leiterin oder der Leiter der Dienststelle glaubt, schriftlich eingebrachten Anträgen, Anregungen und Vorschlägen des Dienststellenausschusses (Abs. 4) nicht nachkommen zu können. Wenn es der Dienststellenausschuss in diesen Fällen innerhalb einer Frist von zwei Wochen verlangt, so ist die Angelegenheit im Dienstweg der sachlich zuständigen übergeordneten Dienststelle, bei der ein für die Angelegenheit zuständiger Fachausschuss errichtet ist, wenn eine solche Dienststelle nicht besteht, der Zentralstelle binnen zwei Wochen vorzulegen. Eine schriftliche Äußerung des Dienststellenausschusses ist in diesem Falle dem Vorlageakt anzuschließen. Maßnahmen
 - 1. gemäß § 9 Abs. 1, ausgenommen die in lit. h, i, k, l, n und o genannten, und
@@ -202,7 +205,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (3) Die Einsichtnahme in einen Personalakt und in mit Hilfe automatisierter Verfahren aufgezeichnete Daten der Bediensteten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung der oder des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40211839","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40216068","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Fachausschüsse**
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
@@ -218,21 +221,21 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
   - a) für die der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH zur dauernden Dienstleistung zugewiesenen Bundesbediensteten,
   - b) für die Bediensteten der Arbeitsinspektorate und
   - c) beim Bundesamt für Soziales und Behindertenwesen,
-- 7. beim Bundesministerium für Finanzen sechs, und zwar je einer für die Bediensteten
-  - a) der der Steuer- und Zollkoordination unterstehenden Dienststellen in der Region Wien,
-  - b) der der Steuer- und Zollkoordination unterstehenden Dienststellen in der Region Ost (Burgenland und Niederösterreich),
-  - c) der der Steuer- und Zollkoordination unterstehenden Dienststellen in der Region Süd (Kärnten und Steiermark),
-  - d) der der Steuer- und Zollkoordination unterstehenden Dienststellen in der Region Mitte (Salzburg und Oberösterreich),
-  - e) der der Steuer- und Zollkoordination unterstehenden Dienststellen in der Region West (Vorarlberg und Tirol) und
-  - f) des Amtes der Bundesimmobilien,
+- 7. beim Bundesministerium für Finanzen sechs, und zwar einer beim Amt der Bundesimmobilien und je einer für die Bediensteten, die ihren Arbeitsplatz in einer dem Bundesministerium für Finanzen nachgeordneten Dienststelle in den Bundesländern
+  - a) Wien,
+  - b) Burgenland und Niederösterreich,
+  - c) Kärnten und Steiermark,
+  - d) Salzburg und Oberösterreich,
+  - e) Vorarlberg und Tirol
+innehaben, mit Ausnahme der Bediensteten der Finanzprokuratur, der Bundesfinanzakademie und des Bundesfinanzgerichtes.
 - 8. beim Bundesministerium für Digitalisierung und Wirtschaftsstandort je einer
   - a) für die Bediensteten der Burghauptmannschaft Österreich und der Bundesmobilienverwaltung sowie
   - b) für die Bediensteten des Bundesamtes für Eich- und Vermessungswesen,
 (Anm.: Z 9 aufgehoben durch Art. 15 Z 3, BGBl. I Nr. 102/2018)
-- 10. beim Streitkräfteführungskommando je einer für dessen Bedienstete im örtlichen Wirkungsbereich eines jeden Militärkommandos, ausgenommen die Bediensteten des Kommandos Luftraumüberwachung und der diesem nachgeordneten Dienststellen und des Kommandos Luftunterstützung und der diesem nachgeordneten Dienststellen,
-- 11. beim Streitkräfteführungskommando einer und zwar für die Bediensteten des Kommandos Luftunterstützung und der diesem nachgeordneten Dienststellen, des Kommandos Luftraumüberwachung und der diesem nachgeordneten Dienststellen, des Materialstabes Luft und der Flieger- und Fliegerabwehrtruppenschule,
-- 12. beim Kommando Einsatzunterstützung,
-- 13. beim Militärischen Immobilien Management Zentrum,
+- 10. beim Kommando Streitkräfte je einer für dessen Bedienstete im örtlichen Wirkungsbereich eines jeden Militärkommandos, ausgenommen die Bediensteten des Kommandos Luftraumüberwachung und der diesem nachgeordneten Dienststellen, des Kommandos Luftunterstützung und der diesem nachgeordneten Dienststellen, des Materialstabes Luft, der Flieger- und Fliegerabwehrtruppenschule und der Militärischen Servicezentren,
+- 11. beim Kommando Streitkräfte einer und zwar für die Bediensteten des Kommandos Luftunterstützung und der diesem nachgeordneten Dienststellen, des Kommandos Luftraumüberwachung und der diesem nachgeordneten Dienststellen, des Materialstabes Luft und der Flieger- und Fliegerabwehrtruppenschule,
+- 12. beim Kommando Streitkräfte einer und zwar für die Bediensteten der Militärischen Servicezentren, dem Militärischen Immobilienmanagementzentrums und der diesem nachgeordneten Dienststellen und Dienststellenteile,
+- 13. beim Kommando Streitkräftebasis.
 (Anm.: Z 14 aufgehoben durch Art. 15 Z 3, BGBl. I Nr. 102/2018)
 (1a) Im Anwendungsbereich des Abs. 1 Z 5 ist jener Fachausschuss zuständig, in dessen Wirkungsbereich die jeweilige Angelegenheit fällt. Sind unterschiedliche Schularten betroffen, die in den Zuständigkeitsbereich verschiedener Fachausschüsse fallen, haben die betroffenen Fachausschüsse einvernehmlich vorzugehen.
 (2) Der Fachausschuss wird von der Gesamtheit der wahlberechtigten Dienstnehmerinnen oder Dienstnehmer der im Abs. 1 genannten Dienststelle sowie der dieser Dienststelle nachgeordneten Dienststellen jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt. Soweit der Fachausschuss für einzelne Dienstnehmerinnen- oder Dienstnehmergruppen errichtet ist, steht das Wahlrecht jenen wahlberechtigten Dienstnehmerinnen oder Dienstnehmern der im Abs. 1 genannten Dienststelle sowie der dieser Dienststelle nachgeordneten Dienststellen zu, die den Dienstnehmerinnen- oder Dienstnehmergruppen angehören, für die der Fachausschuss errichtet ist.
@@ -240,15 +243,14 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (4) Auf die Berufung der Mitglieder des Fachausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, dass eine Bedienstete oder ein Bediensteter, die oder der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Fachausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Fachausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40109091","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40216069","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 § 12. (1) Aufgabe des Fachausschusses ist es,
 - a) in Angelegenheiten im Sinne des § 9, die über den Wirkungsbereich eines Dienststellenausschusses, nicht jedoch über den Wirkungsbereich des Fachausschusses hinausgehen, mitzuwirken;
 - b) in den Fällen des § 10 Abs. 6a mit der Leiterin oder dem Leiter der Dienststelle zu beraten, bei der der Fachausschuss bestellt ist;
 - c) den Fachwahlausschuss zu bestellen (§ 17 Abs. 2);
-- d) in den Fällen der §§ 27 und 28 mitzuwirken;
-- e) bei der Herabsetzung der regelmäßigen Wochendienstzeit ohne gesetzlichen Anspruch mitzuwirken.
-(2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
+- d) in den Fällen der §§ 27 und 28 mitzuwirken.
+(Anm.: lit. e aufgehoben durch Art. 7 Z 8, BGBl. I Nr. 58/2019)(2) Im Falle des Abs. 1 lit. a ist § 10 anzuwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40211840","since":"2018-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
@@ -281,26 +283,26 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (5) Auf die Berufung der Mitglieder des Zentralausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, dass eine Bedienstete oder ein Bediensteter, die oder der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Zentralausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Zentralausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40202225","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 14","id":"NOR40216070","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 § 14. (1) Aufgabe des Zentralausschusses ist es,
 - a) in Angelegenheiten im Sinne des § 9, die die Bediensteten des Ressorts betreffen, für die der Zentralausschuss errichtet ist, und die über den Wirkungsbereich der nachgeordneten Dienststellen- und Fachausschüsse hinausgehen, mitzuwirken;
 - b) Vorsorge für ein einheitliches Vorgehen der Dienststellenausschüsse (Vertrauenspersonen) zu treffen;
 - c) in den in § 10 Abs. 7 genannten Fällen tätig zu werden;
-- d) den Zentralwahlausschuss zu bestellen (§ 18 Abs. 2);
+- d) den Zentralwahlausschuss zu bestellen (§ 18 Abs. 2).
 - e) die Leiterin oder den Leiter der Zentralstelle im Falle des § 27 Abs. 4 zu beraten und ihr oder ihm zwischen dem sechsten und vierten Monat vor Ablauf einer befristeten Bestellungsdauer (§ 9 des Bundesministeriengesetzes 1986 (BMG), BGBl. Nr. 76) eine Stellungnahme darüber abzugeben, ob eine Weiterbestellung erfolgen soll;
 - f) in den Fällen der §§ 27 und 28 mitzuwirken;
 - g) bei der Erstellung von Vorschlägen für die Zuordnung von Arbeitsplätzen zu den Grundlaufbahnen und Funktionsgruppen der einzelnen Verwendungsgruppen jener Bediensteten des Ressorts, für die der Zentralausschuss errichtet ist, im Sinne des § 9 Abs. 1 mitzuwirken;
-- h) in Angelegenheiten des § 12 Abs. 1 lit. e, wenn kein zuständiger Fachausschuss errichtet ist, mitzuwirken.
-(2) Im Falle des Abs. 1 lit. a, g und h ist § 10 anzuwenden.
+(Anm.: lit. h aufgehoben durch Art. 7 Z 9, BGBl. I Nr. 58/2019)
+(2) Im Falle des Abs. 1 lit. a und g ist § 10 anzuwenden.
 (3) Bei der Einführung von Kontrollmaßnahmen bezüglich des Umgangs von Bediensteten mit automatisierten Datenverarbeitungssystemen ist mit dem Zentralausschuss im Sinne des § 10 das Einvernehmen herzustellen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40164082","since":"2014-09-01","amended_by":"BGBl. I Nr. 58/2014"} -->
+<!-- {"label":"§ 15","id":"NOR40216071","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Berufung der Mitglieder der Dienststellenausschüsse**
 § 15. (1) Die Mitglieder der Dienststellenausschüsse werden durch unmittelbare geheime Wahl auf die Dauer von fünf Jahren vom Tage der Wahl an gerechnet berufen. Die Wahl ist nach den Grundsätzen des Verhältniswahlrechtes durchzuführen.
-(2) Wahlberechtigt sind, sofern nicht ein Ausschließungsgrund nach Abs. 3 vorliegt, die Bediensteten, die am Stichtag mindestens einen Monat dem Bundesdienst angehören oder Lehrlinge des Bundes sind. Stichtag ist der 42. Tag vor dem Wahltag.
+(2) Wahlberechtigt sind, sofern nicht ein Ausschließungsgrund nach Abs. 3 vorliegt, die Bediensteten, die am Stichtag mindestens drei Wochen dem Bundesdienst angehören oder Lehrlinge des Bundes sind. Stichtag ist der 49. Tag vor dem Wahltag.
 (3) Vom Wahlrecht sind Bedienstete ausgeschlossen, die vom Wahlrecht in den Nationalrat ausgeschlossen sind, wobei der Nichtbesitz der österreichischen Staatsbürgerschaft unerheblich ist.
 (4) Zur Wahl des Dienststellenausschusses sind jene Bediensteten berechtigt, die am Stichtag gemäß § 15 Abs. 2 der Dienststelle angehören, deren Dienststellenausschuss gewählt wird, sowie am Tage der Ausübung des Wahlrechtes in einem aufrechten Dienst- oder Lehrverhältnis zum Bund stehen und einer Dienststelle angehören, die in den Anwendungsbereich dieses Bundesgesetzes fällt. Besitzt eine Bedienstete oder ein Bediensteter das Wahlrecht mehrfach, so darf sie oder er dieses für dasselbe Personalvertretungsorgan nur einmal ausüben; für den Fach- bzw. Zentralausschuss ist das Wahlrecht bei der Dienststelle, bei der das größte Beschäftigungsausmaß gegeben ist (bei Lehrerinnen oder Lehrern an der Stammschule), auszuüben. Bedienstete, die nicht an einer Dienststelle des Bundes verwendet werden, sind nur für die Wahl des nach ihrem Dienstort zuständigen Fachausschusses soweit ein solcher für die Dienststellen, deren Personalstand diese Bediensteten angehören, besteht und des Zentralausschusses wahlberechtigt.
 (5) Wählbar sind alle wahlberechtigten Bediensteten, die am Stichtag gemäß § 15 Abs. 2
@@ -344,13 +346,13 @@ besitzen.
 § 19. § 21 ist auf den Dienststellen(Fach-, Zentral)wahlausschuss sinngemäß mit der Maßgabe anzuwenden, dass im Falle des Ruhens oder Erlöschens der Mitgliedschaft zum Wahlausschuss an die Stelle des ausscheidenden Mitgliedes das Ersatzmitglied und, wenn ein solches nicht vorhanden ist, die oder der von der Wählergruppe, die das ausscheidende Mitglied entsandt hat, namhaft zu machende Bedienstete tritt sowie dass das Ruhen oder Erlöschen der Mitgliedschaft zum Dienststellen(Fach-, Zentral)wahlausschuss vom Zentralwahlausschuss auch von Amts wegen festgestellt werden kann. § 26 Abs. 5 ist sinngemäß anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40164083","since":"2014-09-01","amended_by":"BGBl. I Nr. 58/2014"} -->
+<!-- {"label":"§ 20","id":"NOR40216072","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Durchführung der Wahl der Personalvertreterinnen oder Personalvertreter**
-§ 20. (1) Der Tag der Wahl für die vor Ablauf der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane durchzuführenden Wahlen zu den Dienststellen(Fach- und Zentral)ausschüssen ist von der Gewerkschaft Öffentlicher Dienst festzusetzen und spätestens acht Wochen vor dem in Aussicht genommenen Tag der Wahl im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Die Wahl der Dienststellen(Fach- und Zentral)ausschüsse ist vom Zentralwahlausschuss spätestens sechs Wochen vor dem Wahltermin im Falle von Neuwahlen gemäß den §§ 24 und 24a unter Bekanntgabe des vom Zentralwahlausschuss festzulegenden Tages der Wahl auszuschreiben. Die Ausschreibung ist öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststellen, deren Personalvertreterinnen oder Personalvertreter gewählt werden, kundzumachen.
-(2) Die Dienstellenleiterinnen oder Dienststellenleiter sind verpflichtet, den Dienststellenwahlausschüssen die zur Durchführung der Wahl erforderlichen Verzeichnisse über ihre Bediensteten rechtzeitig zur Verfügung zu stellen. Die Dienststellenwahlausschüsse haben die Wählerlisten zu verfassen und diese durch mindestens zehn Arbeitstage zur Einsichtnahme durch die Wahlberechtigten in den Dienststellen aufzulegen. Gegen die Wählerlisten können die Wahlberechtigten während der Auflagefrist Einwendungen erheben, über die die Dienststellenwahlausschüsse binnen dreier Arbeitstage zu entscheiden haben. Gegen die Entscheidungen der Dienststellenwahlausschüsse ist die binnen dreier Arbeitstage einzubringende Beschwerde beim zuständigen Verwaltungsgericht zulässig. Dieses hat binnen fünf Arbeitstagen nach Vorlage der Beschwerde zu entscheiden. Die Beschwerde hat keine aufschiebende Wirkung.
-(3) Die Vorschläge jener Bediensteten, die sich um die Wahl als Personalvertreterin oder Personalvertreter bewerben (Wahlvorschläge), müssen spätestens vier Wochen vor dem Wahltage schriftlich beim zuständigen Wahlausschuss eingebracht werden und von mindestens 1% in diesem Falle aber von mindestens zwei der Wahlberechtigten oder von mindestens 100 der Wahlberechtigten der Dienststelle, anlässlich der Wahl eines Fachausschusses der im § 11 Abs. 2 genannten Dienststellen und anlässlich der Wahl des Zentralausschusses des Ressortbereiches, für den der Zentralausschuss errichtet ist, unterschrieben sein. Die Wahlvorschläge dürfen nicht mehr Bewerberinnen oder Bewerber (Kandidatinnen oder Kandidaten) als die vierfache Anzahl der bei der Wahl zu vergebenden Mandate enthalten. Enthält der Wahlvorschlag mehr Kandidatinnen oder Kandidaten, so gelten jene, die die vierfache Zahl der zu vergebenden Mandate überschreiten, als nicht angeführt. Der Dienststellen(Fach-, Zentral)wahlausschuss hat über die Zulassung der Wahlvorschläge zur Wahl des Dienststellen(Fach-, Zentral)ausschusses binnen dreier Arbeitstage zu entscheiden. Bei der Erstellung der Wahlvorschläge soll auf eine angemessene Vertretung der Dienstnehmerinnen und Dienstnehmer Bedacht genommen werden.
-(4) Die Dienststellenwahlausschüsse haben die zugelassenen Wahlvorschläge spätestens ab dem siebenten Tage vor dem Wahltage öffentlich, jedenfalls aber durch Anschlag an der Amtstafel der Dienststelle, kundzumachen. Die Dienststellenwahlausschüsse haben ferner spätestens am siebenten Tage vor dem (ersten) Wahltage Zeit und Ort der Wahl zu bestimmen und kundzumachen sowie die Wahlhandlungen zu leiten.
+§ 20. (1) Der Tag der Wahl für die vor Ablauf der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane durchzuführenden Wahlen zu den Dienststellen(Fach- und Zentral)ausschüssen ist von der Gewerkschaft Öffentlicher Dienst festzusetzen und spätestens neun Wochen vor dem in Aussicht genommenen Tag der Wahl im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Die Wahl der Dienststellen(Fach- und Zentral)ausschüsse ist vom Zentralwahlausschuss spätestens sieben Wochen vor dem Wahltermin im Falle von Neuwahlen gemäß den §§ 24 und 24a unter Bekanntgabe des vom Zentralwahlausschuss festzulegenden Tages der Wahl auszuschreiben. Die Ausschreibung ist öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststellen, deren Personalvertreterinnen oder Personalvertreter gewählt werden, kundzumachen.
+(2) Die Dienstellenleiterinnen oder Dienststellenleiter sind verpflichtet, den Dienststellenwahlausschüssen die zur Durchführung der Wahl erforderlichen Verzeichnisse über ihre Bediensteten spätestens sechs Wochen vor dem (ersten) Wahltag zur Verfügung zu stellen. Die Dienststellenwahlausschüsse haben die Wählerlisten zu verfassen und diese durch mindestens zehn Arbeitstage zur Einsichtnahme durch die Wahlberechtigten in den Dienststellen aufzulegen. Gegen die Wählerlisten können die Wahlberechtigten während der Auflagefrist Einwendungen erheben, über die die Dienststellenwahlausschüsse binnen dreier Arbeitstage zu entscheiden haben. Gegen die Entscheidungen der Dienststellenwahlausschüsse ist die binnen dreier Arbeitstage einzubringende Beschwerde beim zuständigen Verwaltungsgericht zulässig. Dieses hat binnen fünf Arbeitstagen nach Vorlage der Beschwerde zu entscheiden. Die Beschwerde hat keine aufschiebende Wirkung.
+(3) Die Vorschläge jener Bediensteten, die sich um die Wahl als Personalvertreterin oder Personalvertreter bewerben (Wahlvorschläge), müssen spätestens fünf Wochen vor dem Wahltage schriftlich beim zuständigen Wahlausschuss eingebracht werden und von mindestens 1% in diesem Falle aber von mindestens zwei der Wahlberechtigten oder von mindestens 100 der Wahlberechtigten der Dienststelle, anlässlich der Wahl eines Fachausschusses der im § 11 Abs. 2 genannten Dienststellen und anlässlich der Wahl des Zentralausschusses des Ressortbereiches, für den der Zentralausschuss errichtet ist, unterschrieben sein. Die Wahlvorschläge dürfen nicht mehr Bewerberinnen oder Bewerber (Kandidatinnen oder Kandidaten) als die vierfache Anzahl der bei der Wahl zu vergebenden Mandate enthalten. Enthält der Wahlvorschlag mehr Kandidatinnen oder Kandidaten, so gelten jene, die die vierfache Zahl der zu vergebenden Mandate überschreiten, als nicht angeführt. Der Dienststellen(Fach-, Zentral)wahlausschuss hat über die Zulassung der Wahlvorschläge zur Wahl des Dienststellen(Fach-, Zentral)ausschusses binnen dreier Arbeitstage zu entscheiden. Bei der Erstellung der Wahlvorschläge soll auf eine angemessene Vertretung der Dienstnehmerinnen und Dienstnehmer Bedacht genommen werden.
+(4) Die Dienststellenwahlausschüsse haben die zugelassenen Wahlvorschläge spätestens ab dem 14. Tage vor dem Wahltage öffentlich, jedenfalls aber durch Anschlag an der Amtstafel der Dienststelle, kundzumachen. Die Dienststellenwahlausschüsse haben ferner spätestens am 14. Tage vor dem (ersten) Wahltage Zeit und Ort der Wahl zu bestimmen und kundzumachen sowie die Wahlhandlungen zu leiten.
 (5) Die Bediensteten, deren Wahlvorschlag zugelassen wurde, bilden eine Wählergruppe.
 (6) Jede oder jeder Wahlberechtigte hat je eine Stimme für die Wahl des Dienststellen- und des Zentralausschusses. Soweit Fachausschüsse zu wählen sind, hat jede oder jeder Wahlberechtigte überdies eine Stimme für den Fachausschuss. Die Wahl hat mittels amtlich aufzulegender Stimmzettel zu erfolgen, wobei für die Wahl des Dienststellen-, Fach- und Zentralausschusses eigene Stimmzettel vorzusehen sind.
 (7) Das Wahlrecht ist grundsätzlich persönlich auszuüben. Die Stimmabgabe auf dem Wege durch die Post ist jedoch zulässig, wenn die oder der Wahlberechtigte am Wahltage nicht an dem Ort, an dem sie ihr oder er sein Stimmrecht auszuüben hat, anwesend sein kann. In diesem Falle sind die in das Wahlkuvert zu legenden Stimmzettel unter Verwendung eines für diesen Zweck aufzulegenden Briefumschlages so zeitgerecht an den Dienststellenwahlausschuss einzusenden, dass sie vor der Stimmenzählung bei diesem Ausschusse einlangen; später einlangende Stimmzettel sind bei der Stimmenauszählung nicht mehr zu berücksichtigen. Die Zustellung der Wahlbehelfe an zur Briefwahl Wahlberechtigte und deren Stimmabgabe ist auch auf dem Wege der Dienstpost oder Kurierpost zulässig.
@@ -587,7 +589,7 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 (6) Scheiden Mitglieder der Aufsichtsbehörde während der Bestellungsdauer aus, so sind, soweit erforderlich, für den Rest der Bestellungsdauer andere Aufsichtsbehördenmitglieder zu bestellen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40205955","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 41","id":"NOR40216073","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 § 41. (1) Der Aufsichtsbehörde obliegt die Aufsicht über die Personalvertretungsorgane, welche insbesondere die Sorge um die Gesetzmäßigkeit der Geschäftsführung der Organe der Personalvertretung umfasst. Die Aufsicht erfolgt von Amts wegen oder auf Antrag einer Person oder eines Organs der Personalvertretung, die oder das die Verletzung ihrer oder seiner Rechte durch rechtswidrige Geschäftsführung behauptet. Bescheide und Verordnungen der Organe der Personalvertretung unterliegen nicht der Aufsicht.
 (2) Die Aufsichtsbehörde ist bei Handhabung ihres Aufsichtsrechts insbesondere berechtigt, erforderliche Auskünfte von den betroffenen Personalvertretungsorganen einzuholen, rechtswidrige Beschlüsse der Personalvertretungsorgane aufzuheben und ein Personalvertretungsorgan aufzulösen, wenn es seine Pflichten dauernd verletzt. Die Aufhebung von Beschlüssen und die Auflösung eines Personalvertretungsorgans erfolgt durch Bescheid.
@@ -603,7 +605,7 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 - 1. welche Maßnahmen ergriffen wurden, um künftig eine Verletzung von Vorschriften dieses Bundesgesetzes in dem im Ergebnis der Prüfung bezeichneten Bereich zu vermeiden,
 - 2. ob und welche dienstrechtlichen Maßnahmen gegenüber dem verantwortlichen Organ des Dienstgebers ergriffen wurden und
 - 3. – wenn keine Maßnahmen gemäß Z 1 oder 2 getroffen wurden – die Gründe dafür.
-(8) Die Stellungnahme hat innerhalb von sechs Wochen, nachdem sie der Zentralausschuss verlangt hat, zu erfolgen. Der Zentralausschuss ist berechtigt, bei begründetem Verdacht einer Pflichtverletzung durch die von der Prüfung betroffene Beamtin oder den von der Prüfung betroffenen Beamten binnen sechs Wochen nach Ablauf der der Leiterin oder dem Leiter der zuständigen Dienstbehörde zur Stellungnahme zur Verfügung stehenden Frist Disziplinaranzeige an die Dienstbehörde zu erstatten. Eine solche Disziplinaranzeige des Zentralausschusses ist nicht zulässig, wenn bei einer Durchschnittsbetrachtung eine Belehrung oder Ermahnung ausreicht und diese von der Dienstvorgesetzten oder vom Dienstvorgesetzten der Beamtin oder des Beamten bereits nachweislich erteilt worden ist. Die Dienstbehörde hat die Disziplinaranzeige des Zentralausschusses in jedem Fall – auch wenn sie sie für nicht zulässig hält – an die Vorsitzende oder den Vorsitzenden der Disziplinarkommission, die Disziplinaranwältin oder den Disziplinaranwalt und die Beschuldigte oder den Beschuldigten weiterzuleiten.
+(8) Die Stellungnahme hat innerhalb von sechs Wochen, nachdem sie der Zentralausschuss verlangt hat, zu erfolgen. Der Zentralausschuss ist berechtigt, bei begründetem Verdacht einer Pflichtverletzung durch die von der Prüfung betroffene Beamtin oder den von der Prüfung betroffenen Beamten binnen sechs Wochen nach Ablauf der der Leiterin oder dem Leiter der zuständigen Dienstbehörde zur Stellungnahme zur Verfügung stehenden Frist Disziplinaranzeige an die Dienstbehörde zu erstatten. Eine solche Disziplinaranzeige des Zentralausschusses ist nicht zulässig, wenn bei einer Durchschnittsbetrachtung eine Belehrung oder Ermahnung ausreicht und diese von der Dienstvorgesetzten oder vom Dienstvorgesetzten der Beamtin oder des Beamten bereits nachweislich erteilt worden ist. Die Dienstbehörde hat die Disziplinaranzeige des Zentralausschusses in jedem Fall – auch wenn sie sie für nicht zulässig hält – an die Leiterin oder den Leiter der Bundesdisziplinarbehörde oder die Vorsitzende oder den Vorsitzenden der Disziplinarkommission gemäß Art. 30b B-VG, die Disziplinaranwältin oder den Disziplinaranwalt und die Beschuldigte oder den Beschuldigten weiterzuleiten.
 
 ## § 41a
 <!-- {"label":"§ 41a","id":"NOR40205956","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -781,7 +783,7 @@ und die Bestimmung des § 4 bezüglich der Bildung mehrerer Personalvertretungen
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Nachhaltigkeit und Tourismus betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40211841","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 45","id":"NOR40216075","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -865,6 +867,10 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 - 1. § 11 Abs. 1 Z 6 bis 8 und § 13 Abs. 1 und 2 sowie der Entfall der § 11 Abs. 1 Z 9 und Z 14 mit 8. Jänner 2018,
 - 2. § 42u samt Überschrift mit 1. Jänner 2019,
 - 3. § 9 Abs. 3 lit. o mit dem der Kundmachung folgenden Tag.
+(46) In der Fassung der 2. Dienstrechts-Novelle 2019, BGBl. I Nr. 58/2019 treten in Kraft:
+- 1. Abschnitt VI samt Überschrift, die neuen §§ 42a bis 42h und § 42i samt Überschrift sowie Abschnitt VII mit 1. April 2019; mit Ablauf des 31. März 2019 treten die bisherigen § 42a, § 42b, §§ 42d bis 42g, § 42i und die §§ 42j bis 42m jeweils samt Überschriften außer Kraft,
+- 2. der Titel, § 9 Abs. 1 lit. g, § 9 Abs. 2 lit. d, § 10 Abs. 3a, § 11 Abs. 1 Z 7, § 12 Abs. 1 und 2, § 14 Abs. 1 und 2, § 15 Abs. 2, § 20 Abs. 1 bis 4 und § 41 Abs. 8 mit dem der Kundmachung folgenden Tag; mit Ablauf des Tages der Kundmachung treten § 9 Abs. 2 lit. e, § 9 Abs. 3, § 12 Abs. 1 lit. e und § 14 Abs. 1 lit. h außer Kraft.
+- 3. § 11 Abs. 1 Z 10 bis 13 tritt mit dem der Kundmachung folgenden Tag in Kraft. Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die zum Zeitpunkt bestehenden Organe der Personalvertretung für die Bediensteten der Landesverteidigung bestehen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
