@@ -604,14 +604,14 @@ behauptet,
 - 2. der Vertretung weiblicher Bediensteter in Personalvertretungsorganen oder in Gremien der Gewerkschaft.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40134212","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 27","id":"NOR40215568","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Aufgaben der Gleichbehandlungsbeauftragten**
 § 27. (1) Die Gleichbehandlungsbeauftragten haben sich mit allen die Gleichbehandlung von Frauen und Männern, die Frauenförderung und die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in ihrem Vertretungsbereich betreffenden Fragen im Sinne dieses Bundesgesetzes zu befassen.
 (2) Die Gleichbehandlungsbeauftragten haben Anfragen, Wünsche, Beschwerden, Anzeigen oder Anregungen einzelner Bediensteter ihres Vertretungsbereiches zu Fragen der Gleichbehandlung entgegenzunehmen, zu beantworten oder der Arbeitsgruppe für Gleichbehandlungfragen, der sie angehören, weiterzugeben. Über Wünsche Beschwerden, Anzeigen und Anregungen zur Gleichbehandlung haben sie dieser jedenfalls zu berichten, sofern dies von einer oder einem Bediensteten verlangt wird.
 (3) Die Gleichbehandlungsbeauftragten sind verpflichtet, mindestens einmal jährlich eine Besprechung mit den Kontaktfrauen (Frauenbeauftragten) ihres Vertretungsbereiches und – im Bereich der Pädagogischen Hochschulen mit jeweils einem Mitglied des Arbeitskreises für Gleichbehandlungsfragen gemäß § 21 des Hochschulgesetzes 2005 abzuhalten.
-(4) Die Gleichbehandlungsbeauftragten sind berechtigt, bei jedem begründeten Verdacht einer Diskriminierung nach den §§ 4, 5, 6 und 7 bis 8a, 13 Abs. 1 und 14 bis 16 durch eine Beamtin oder einen Beamten mit schriftlicher Zustimmung jener oder jenes Bediensteten, die oder der eine ihr oder ihm zugefügte Diskriminierung behauptet, unverzüglich und unmittelbar der Dienstbehörde Disziplinaranzeige zu erstatten. Wurde eine Disziplinaranzeige auf Grund eines begründeten Verdachts einer sexuellen Belästigung erstattet, hat die Dienstbehörde in jedem Fall die Disziplinaranzeige an die Vorsitzende oder den Vorsitzenden der Disziplinarkommission und an die Disziplinaranwältin oder den Disziplinaranwalt weiterzuleiten.
-(5) Gleichbehandlungsbeauftragte sind in Angelegenheiten, in denen sie selbst gemäß Abs. 4 Disziplinaranzeige erstattet haben, von der betroffenen Disziplinarkommission als Zeuginnen oder Zeugen zu vernehmen.
+(4) Die Gleichbehandlungsbeauftragten sind berechtigt, bei jedem begründeten Verdacht einer Diskriminierung nach den §§ 4, 5, 6 und 7 bis 8a, 13 Abs. 1 und 14 bis 16 durch eine Beamtin oder einen Beamten mit schriftlicher Zustimmung jener oder jenes Bediensteten, die oder der eine ihr oder ihm zugefügte Diskriminierung behauptet, unverzüglich und unmittelbar der Dienstbehörde Disziplinaranzeige zu erstatten. Wurde eine Disziplinaranzeige auf Grund eines begründeten Verdachts einer sexuellen Belästigung erstattet, hat die Dienstbehörde in jedem Fall die Disziplinaranzeige an die Leiterin oder den Leiter der Bundesdisziplinarbehörde oder die Vorsitzende oder den Vorsitzenden der Disziplinarkommission gemäß Art. 30b B-VG und an die Disziplinaranwältin oder den Disziplinaranwalt weiterzuleiten.
+(5) Gleichbehandlungsbeauftragte sind in Angelegenheiten, in denen sie selbst gemäß Abs. 4 Disziplinaranzeige erstattet haben, von der Bundesdisziplinarbehörde oder der Disziplinarkommission gemäß Art. 30b B-VG als Zeuginnen oder Zeugen zu vernehmen.
 (6) Gleichbehandlungsbeauftragte sind berechtigt, in Angelegenheiten, die ihren Vertretungsbereich betreffen, an den Sitzungen der Gleichbehandlungskommission mit beratender Stimme teilzunehmen.
 
 ## § 28
@@ -852,7 +852,7 @@ tritt.
 § 46. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40205701","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 47","id":"NOR40215569","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten**
 § 47. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, § 21 mit 1. März 1993 in Kraft.
@@ -897,6 +897,7 @@ tritt.
 - 2. § 32 Abs. 4 mit 9. Jänner 2018,
 - 3. § 40 Z 15 mit 1. Jänner 2019,
 - 4. § 1 Abs. 1 Z 6, § 2 Abs. 5, § 13 Abs. 1, § 20 Abs. 6 und § 24 Abs. 8 mit dem der Kundmachung folgenden Tag.
+(27) In der Fassung der 2. Dienstrechts-Novelle 2019, BGBl. I Nr. 58/2019, treten § 27 Abs. 4 und 5 mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40052880","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
