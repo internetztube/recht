@@ -34,22 +34,22 @@ language_status: "official"
 - 4. im Falle von vermuteten Verstößen politischer Parteien oder wahlwerbender Parteien, die keine politischen Parteien sind, oder nahestehender Organisationen oder Gliederungen einer Partei, die eigene Rechtspersönlichkeit besitzen, oder von vermuteten Verstößen eines Abgeordneten oder Wahlwerbers, der auf einem von einer politischen Partei eingebrachten Wahlvorschlag kandidiert hat, gegen Rechenschaftspflichten oder gegen Annahmeverbote von Spenden oder gegen Beschränkungen der Wahlwerbungskosten, die Unterlagen an die zuständige Behörde zu übermitteln.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40140600","since":"2012-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40215550","since":"2019-07-09","amended_by":"BGBl. I Nr. 55/2019"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne der folgenden Paragraphen bezeichnet:
-- 1. „politische Partei“: jede Partei im Sinne des § 1,
+- 1. „politische Partei“: jede Partei im Sinne des § 1, wobei dieser Begriff umfassend zu verstehen ist und alle territorialen (Landes-, Bezirks-, Gemeindeorganisationen) und nicht territorialen (nach thematischen Kriterien oder solchen der Interessenvertretung definierten Teilorganisationen) Teile erfasst,
 - 2. „wahlwerbende Partei“: eine Wählergruppe, die sich unter Führung einer unterscheidenden Parteibezeichnung und Aufstellung einer Parteiliste an der Wahlwerbung zu einem allgemeinen Vertretungskörper oder dem Europäischen Parlament beteiligt,
 - 3. „nahestehende Organisation“: eine von der politischen Partei (einschließlich ihrer Gliederungen im Sinne des § 5 Abs. 1) getrennte Organisation mit eigener Rechtspersönlichkeit, die diese politische Partei unterstützt oder an der Willensbildung dieser politischen Partei insbesondere durch Entsendungen in Organe mitwirkt oder an deren Willensbildung diese politische Partei insbesondere durch Entsendungen in Organe mitwirkt, sofern diese Art der Zusammenarbeit zwischen der politischen Partei und der Organisation entweder in deren Rechtsgrundlagen oder in den Satzungen der Partei festgelegt ist. Parlamentarische Klubs im Sinne des § 1 des Klubfinanzierungsgesetzes 1985, BGBl. Nr. 156, und Rechtsträger im Sinne des § 1 Abs. 2 des Publizistikförderungsgesetzes 1984, BGBl. Nr. 369, sowie Landtagsklubs und je Partei eine vom jeweiligen Bundesland geförderte Bildungseinrichtung dieser Partei, sind keine nahestehenden Organisationen im Sinne dieses Gesetzes,
+- 3a. „Personenkomitee“: eine von der politischen Partei (im Sinne der Z 1) getrennte Organisation natürlicher und juristischer Personen, mit dem Ziel, eine Partei für eine Wahl oder einen Wahlwerber materiell zu unterstützen. Personenkomitees haben sich unter Angabe ihrer Mitglieder beim unabhängigen Parteien-Transparenz-Senat zu registrieren,
 - 4. „Wahlwerbungsausgaben“: die Ausgaben, die eine politische Partei oder eine wahlwerbende Partei, die keine politische Partei ist, ab dem Stichtag der Wahl bis zum Wahltag zu einem allgemeinen Vertretungskörper oder zum Europäischen Parlament spezifisch für die Wahlauseinandersetzung aufwendet,
 - 5. „Spende“: jede Zahlung, Sachleistung oder lebende Subvention, die natürliche oder juristische Personen
   - a. einer politischen Partei oder
   - b. einer wahlwerbenden Partei, die keine politische Partei ist, oder
   - c. einer Gliederung der politischen Partei, die eigene Rechtspersönlichkeit besitzt oder
-  - d. einer nahestehenden Organisation, mit Ausnahme jener im Sinne des § 4a Abs. 2 Z 3 Einkommensteuergesetz 1988, BGBl. Nr. 400, sowie jener Einrichtungen, die der Förderung des Breitensports dienen, oder
+  - d. einer nahestehenden Organisation, mit Ausnahme jener im Sinne des § 4a Abs. 2 Z 4 Einkommensteuergesetz 1988, BGBl. Nr. 400, sowie jener Einrichtungen, die der Förderung des Breitensports dienen, oder
   - e. an Abgeordnete, die auf einem von einer politischen Partei eingebrachten Wahlvorschlag kandidiert haben, oder
-  - f. an Wahlwerber, die auf einem von einer politischen Partei eingebrachten Wahlvorschlag kandidiert haben,
-ohne entsprechende Gegenleistung gewähren. Nicht als Spende anzusehen sind Mitgliedsbeiträge, Beiträge der der jeweiligen Partei angehörenden Mandatare und Funktionäre, Zuwendungen von Berufs- und Wirtschaftsverbänden und anderen Interessenvertretungen mit freiwilliger Mitgliedschaft im Sinne des Artikels II Abs. 1 des Bundesgesetzes BGBl. Nr. 391/1975 an die in ihren Organen vertretenen Gruppierungen sowie Zuwendungen von gesetzlichen beruflichen Interessenvertretungen an die in ihren Organen vertretenen Gruppierungen,
+  - f. an Wahlwerber, die auf einem von einer politischen Partei eingebrachten Wahlvorschlag kandidiert haben, ohne entsprechende Gegenleistung gewähren. Nicht als Spende anzusehen sind Mitgliedsbeiträge, Beiträge der der jeweiligen Partei angehörenden Mandatare und Funktionäre, Zuwendungen von Berufs- und Wirtschaftsverbänden und anderen Interessenvertretungen mit freiwilliger Mitgliedschaft im Sinne des Artikels II Abs. 1 des Bundesgesetzes BGBl. Nr. 391/1975 an die in ihren Organen vertretenen Gruppierungen, Zuwendungen von gesetzlichen beruflichen Interessenvertretungen an die in ihren Organen vertretenen Gruppierungen sowie Zuwendungen im Rahmen lokalpolitisch üblicher Veranstaltungen im Wert von bis zu 100 Euro pro Person und Veranstaltung, soweit diese der Registrierkassenpflicht nicht unterliegen,
 - 6. „Sponsoring“: jede Zahlung, Sachleistung oder lebende Subvention einer natürlichen oder juristischen Person an
   - a. eine politische Partei,
   - b. eine wahlwerbende Partei, die keine politische Partei ist, oder
@@ -69,10 +69,10 @@ mit dem Ziel ihren Namen, ihr Erscheinungsbild, ihre Tätigkeiten oder ihre Leis
 § 3. (Verfassungsbestimmung) Bund, Länder und Gemeinden können politischen Parteien für ihre Tätigkeit bei der Mitwirkung an der politischen Willensbildung in Bund, Ländern und Gemeinden jährlich Fördermittel zuwenden. Dazu dürfen den politischen Parteien, die in einem allgemeinen Vertretungskörper vertreten sind, insgesamt je Wahlberechtigem zum jeweiligen allgemeinen Vertretungskörper mindestens 3,10 Euro, höchstens jedoch 11 Euro gewährt werden. Die Länder können ihre Förderungen innerhalb der doppelten Rahmenbeträge regeln, um auch die Mitwirkung an der politischen Willensbildung auf Bezirks- und Gemeindeebene sicherzustellen. Für die Ermittlung der Anzahl der Wahlberechtigten ist jeweils auf die bei der letzten Wahl zum allgemeinen Vertretungskörper Wahlberechtigten abzustellen. Eine darüberhinausgehende Zuwendung an politische Parteien und wahlwerbende Parteien zur Bestreitung von Wahlwerbungskosten bei Wahlen zu allgemeinen Vertretungskörpern ist unzulässig. Fördermittel des Bundes für politische Parteien sind durch ein besonderes Bundesgesetz zu regeln.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40140602","since":"2012-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40215551","since":"2019-07-09","amended_by":"BGBl. I Nr. 55/2019"} -->
 
 **Beschränkung der Wahlwerbungsausgaben**
-§ 4. (1) Jede politische Partei darf für die Wahlwerbung zwischen dem Stichtag der Wahl und dem Wahltag zu einem allgemeinen Vertretungskörper oder dem Europäischen Parlament maximal 7 Millionen Euro (Anm. 1) aufwenden. Wird derselbe Wahlvorschlag von zwei oder mehreren politischen Parteien unterstützt, so gilt die Höchstsumme für die zusammengerechneten Ausgaben dieser Parteien. In die Höchstsumme sind auch die Ausgaben einzelner Wahlwerber, die auf einem von der politischen Partei eingebrachten Wahlvorschlag kandidiert haben, einzurechnen, wobei Ausgaben eines Wahlwerbers für auf seine Person abgestimmte Wahlwerbung bis zu einem Betrag in der Höhe von 15 000 Euro (Anm. 1) außer Betracht zu bleiben haben.
+§ 4. (1) Jede politische Partei darf für die Wahlwerbung zwischen dem Stichtag der Wahl und dem Wahltag zu einem allgemeinen Vertretungskörper oder dem Europäischen Parlament maximal 7 Millionen Euro (Anm 1) aufwenden. Wird derselbe Wahlvorschlag von zwei oder mehreren politischen Parteien unterstützt, so gilt die Höchstsumme für die zusammengerechneten Ausgaben dieser Parteien. In die Höchstsumme sind auch die Ausgaben von Personenkomitees sowie einzelner Wahlwerber, die auf einem von der politischen Partei eingebrachten Wahlvorschlag kandidiert haben, einzurechnen, wobei Ausgaben eines Wahlwerbers für auf seine Person abgestimmte Wahlwerbung bis zu einem Betrag von 15 000 Euro (Anm 1) außer Betracht zu bleiben haben.
 (2) Ausgaben für die Wahlwerbung sind insbesondere:
 - 1. Außenwerbung, insbesondere Plakate,
 - 2. Postwurfsendungen und Direktwerbung,
@@ -90,17 +90,17 @@ mit dem Ziel ihren Namen, ihr Erscheinungsbild, ihre Tätigkeiten oder ihre Leis
 Anm. 1: siehe dazu § 14 Valorisierungsregel)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40140603","since":"2013-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40215552","since":"2019-07-09","amended_by":"BGBl. I Nr. 55/2019"} -->
 
 **3. Abschnitt**
 **Rechenschaftspflicht**
 **Rechenschaftsbericht**
-§ 5. (1) Jede politische Partei hat über die Art ihrer Einnahmen und Ausgaben jährlich mit einem Rechenschaftsbericht öffentlich Rechenschaft zu geben. Dieser Bericht hat auch jene Gliederungen der politischen Partei zu erfassen, die keine eigene Rechtspersönlichkeit besitzen. Der Rechenschaftsbericht unterteilt sich in zwei Berichtsteile, wobei im ersten Teil die Einnahmen und Ausgaben der Bundesorganisation und im zweiten Teil jene ihrer territorialen Gliederungen (Landes-, Bezirks-, Gemeindeorganisationen) auszuweisen sind, und zwar unabhängig davon, ob diese eigene Rechtspersönlichkeit besitzen oder selbst Parteien im Sinne des § 1 sind. Der Berichtsteil über die Bezirks- und Gemeindeorganisationen umfasst abweichend von Abs. 4 und 5 eine Gegenüberstellung der Gesamtsumme der Einnahmen und Ausgaben. Die Erstellung des jeweiligen Berichtsinhaltes obliegt der betreffenden Parteiorganisation. Soweit eine politische Partei nach § 1 als territoriale Gliederung bereits von einem Rechenschaftsbericht nach dem dritten Satz erfasst ist, gilt ihre Rechenschaftspflicht als erfüllt.
-(1a) Dem Rechenschaftsbericht ist eine Auflistung der Bezeichnungen jener territorialen Gliederungen (Landes-, Bezirks-, Gemeindeorganisationen) anzuschließen, welche im zweiten Teil des Berichts Berücksichtigung finden.
+§ 5. (1) Jede politische Partei hat über die Art ihrer Einnahmen und Ausgaben jährlich mit einem Rechenschaftsbericht öffentlich Rechenschaft zu geben. Dieser Bericht hat auch jene Gliederungen der politischen Partei zu erfassen, die keine eigene Rechtspersönlichkeit besitzen. Der Rechenschaftsbericht unterteilt sich in zwei Berichtsteile, wobei im ersten Teil die Einnahmen und Ausgaben der Bundesorganisation und im zweiten Teil jene ihrer territorialen (Landes-, Bezirks-, Gemeindeorganisationen) und nicht territorialen Teilorganisationen (nach thematischen Kriterien oder solchen der Interessenvertretung definierten Teilorganisationen) – gegliedert je nach einzelner Landesorganisation und je nach einzelner nicht territorialer Teilorganisation – auszuweisen sind, und zwar unabhängig davon, ob diese eigene Rechtspersönlichkeit besitzen oder selbst Parteien im Sinne des § 1 sind. Der Berichtsteil über die Bezirks- und Gemeindeorganisationen umfasst abweichend von Abs. 4 und 5 eine Gegenüberstellung der Gesamtsumme der Einnahmen und Ausgaben. Die Erstellung des jeweiligen Berichtsinhaltes obliegt der betreffenden Parteiorganisation. Soweit eine politische Partei nach § 1 als territoriale Gliederung bereits von einem Rechenschaftsbericht nach dem dritten Satz erfasst ist, gilt ihre Rechenschaftspflicht als erfüllt.
+(1a) Dem Rechenschaftsbericht ist eine Auflistung der Bezeichnungen jener territorialen Gliederungen (Landes-, Bezirks-, Gemeindeorganisationen) und nicht-territorialen Teilorganisationen (nach thematischen Kriterien oder solchen der Interessenvertretung definierten Teilorganisationen) anzuschließen, welche im zweiten Teil des Berichts Berücksichtigung finden.
 (2) Dieser Rechenschaftsbericht muss von zwei nicht durch Kanzleigemeinschaft verbundenen Wirtschaftsprüfern (§ 9) überprüft und unterzeichnet werden (§ 8). Die Wirtschaftsprüfer werden vom Rechnungshof für fünf Jahre aus einem Fünfervorschlag der jeweiligen politischen Partei bestellt. Eine unmittelbar darauffolgende Wiederbestellung ist unzulässig.
 (3) Der Nachweis hinsichtlich der Beschränkung der Wahlwerbungsausgaben (§ 4 Abs. 1) ist im das Wahljahr betreffenden Rechenschaftsbericht in einem eigenen Abschnitt auszuweisen. Weitergehende landesgesetzlich geregelte Rechenschaftspflichten bleiben unberührt.
 (4) Der Rechenschaftsbericht hat zumindest folgende Einnahmen- und Ertragsarten gesondert auszuweisen:
-- 1. Mitgliedsbeiträge,
+- 1. Mitgliedsbeiträge, wobei Mitgliedsbeiträge ab einem Betrag von € 7.500 pro Kalenderjahr unter Nennung des Namens des Mitgliedes und der Höhe des Betrages auszuweisen sind,
 - 2. Zahlungen von nahestehenden Organisationen,
 - 3. Fördermittel,
 - 4. Beiträge der der jeweiligen Partei angehörenden Mandatare und Funktionäre,
@@ -129,14 +129,15 @@ Anm. 1: siehe dazu § 14 Valorisierungsregel)
 - 12. Zahlungen an nahestehende Organisationen,
 - 13. Unterstützung eines Wahlwerbers für die Wahl des Bundespräsidenten,
 - 14. sonstige Aufwandsarten, wobei solche in der Höhe von mehr als 5 vH der jeweiligen Jahresausgaben gesondert auszuweisen sind.
-(6) Dem Rechenschaftsbericht ist eine Liste jener Unternehmen anzuschließen, an denen die Partei und/oder eine ihr nahestehende Organisation und/oder eine Gliederung der Partei, die eigene Rechtspersönlichkeit besitzt, mindestens 5 vH direkte Anteile oder 10 vH indirekte Anteile oder Stimmrechte hält. Nahestehende Organisationen und Gliederungen der Partei, die eigene Rechtpersönlichkeit besitzen, haben dazu der politischen Partei die erforderlichen vollständigen und korrekten Angaben zu übermitteln. Soweit diese Angaben bereits einer übergeordneten territorialen Gliederung einer politischen Partei übermittelt wurden, gilt die Übermittlungspflicht als erfüllt. Der Rechnungshof hat diese ihm bekannt gegebenen Unternehmen den seiner Kontrolle unterliegenden Rechtsträgern mitzuteilen und diese Rechtsträger aufzufordern, ihm binnen eines Monats den Gesamtbetrag der zwischen den Rechtsträgern und jedem einzelnen der angeführten Unternehmen im Berichtszeitraum des Rechenschaftsberichtes abgeschlossenen Rechtsgeschäfte bekannt zu geben.
-(7) Jede politische Partei hat bis zum 30. September des folgenden Jahres den Rechenschaftsbericht samt Spenden-, Sponsoring- und Inseratenlisten und Liste der Beteiligungsunternehmen gemäß Abs. 6 dem Rechnungshof zu übermitteln. Nahestehende Organisationen und Gliederungen der Partei, die eigene Rechtpersönlichkeit besitzen, sowie Abgeordnete und Wahlwerber, die auf einem von der politischen Partei eingebrachten Wahlvorschlag kandidiert haben, haben dazu der politischen Partei die für die Spenden-, Sponsoring- und Inseratenlisten erforderlichen vollständigen und korrekten Angaben zu übermitteln. Die im ersten Satz genannte Frist kann vom Rechnungshof im Falle eines begründeten Ersuchens der politischen Partei um bis 4 Wochen verlängert werden.
+(6) Dem Rechenschaftsbericht ist eine Liste jener Unternehmen anzuschließen, an denen die Partei und/oder eine ihr nahestehende Organisation und/oder eine Gliederung und/oder Teilorganisation der Partei, die eigene Rechtspersönlichkeit besitzt, mindestens 5 vH direkte Anteile oder 10 vH indirekte Anteile oder Stimmrechte hält. Nahestehende Organisationen und Gliederungen bzw. Teilorganisationen der Partei, die eigene Rechtpersönlichkeit besitzen, haben dazu der politischen Partei die erforderlichen vollständigen und korrekten Angaben zu übermitteln. Soweit diese Angaben bereits einer übergeordneten territorialen Gliederung einer politischen Partei übermittelt wurden, gilt die Übermittlungspflicht als erfüllt. Der Rechnungshof hat diese ihm bekannt gegebenen Unternehmen den seiner Kontrolle unterliegenden Rechtsträgern mitzuteilen und diese Rechtsträger aufzufordern, ihm binnen eines Monats den Gesamtbetrag der zwischen den Rechtsträgern und jedem einzelnen der angeführten Unternehmen im Berichtszeitraum des Rechenschaftsberichtes abgeschlossenen Rechtsgeschäfte bekannt zu geben.
+(7) Jede politische Partei hat bis zum 30. September des folgenden Jahres den Rechenschaftsbericht samt Spenden-, Sponsoring- und Inseratenlisten und Liste der Beteiligungsunternehmen gemäß Abs. 6 dem Rechnungshof zu übermitteln. Nahestehende Organisationen und Gliederungen sowie Teilorganisationen der Partei, die eigene Rechtspersönlichkeit besitzen, sowie Abgeordnete und Wahlwerber, die auf einem von der politischen Partei eingebrachten Wahlvorschlag kandidiert haben, haben dazu der politischen Partei die für die Spenden-, Sponsoring- und Inseratenlisten erforderlichen vollständigen und korrekten Angaben zu übermitteln. Die im ersten Satz genannte Frist kann vom Rechnungshof im Falle eines begründeten Ersuchens der politischen Partei um bis zu vier Wochen verlängert werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40140604","since":"2012-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40215553","since":"2019-07-09","amended_by":"BGBl. I Nr. 55/2019"} -->
 
 **Spenden**
 § 6. (1) Jede politische Partei kann nach Maßgabe der folgenden Bestimmungen Spenden (§ 2 Z 5) annehmen.
+(1a) Jede politische Partei im Sinne des § 2 Z 1 darf pro Kalenderjahr höchstens Spenden im Gesamtwert von € 750.000 annehmen. Darüber hinaus gehende Spenden sind unverzüglich dem Rechnungshof weiterzuleiten. Diese Bestimmung gilt auch für neue, bisher nicht unter den sachlichen Geltungsbereich dieses Gesetzes gefallen seiende wahlwerbende Parteien, welche Statuten vor ihrem ersten Antreten zur Wahl eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments hinterlegt haben, wobei jedoch für das erste Antreten bei einer Wahl im betreffenden Kalenderjahr das Doppelte dieses Betrages als Höchstgrenze gilt. Für bestehende politische Parteien im Sinne dieses Bundesgesetzes bzw. deren territoriale und nicht territoriale Teilorganisationen, die bei Wahlen zu einem Landtag antreten, in dem sie noch nicht vertreten sind, erhöht sich in diesem Kalenderjahr der Betrag gemäß erstem Satz um weitere € 200.000 je Landtagswahl, sofern die Spenden von Seiten des Spenders für Zwecke der Wahlwerbung im Rahmen des jeweiligen Landtags-Wahlkampfes zweckgewidmet und entsprechend verwendet werden.
 (2) In einer Anlage zum Rechenschaftsbericht (§ 5) hat jede politische Partei Spenden getrennt wie folgt auszuweisen:
 - 1. Spenden an die politische Partei und solche an ihre Gliederungen, die keine eigene Rechtspersönlichkeit besitzen,
 - 2. Spenden an nahestehende Organisationen, ausgenommen jene im Sinne des § 4a Abs. 2 Z 3 Einkommensteuergesetz 1988, BGBl. Nr. 400, sowie Einrichtungen, die der Förderung des Breitensports dienen, und an Gliederungen der Partei, die eigene Rechtspersönlichkeit besitzen,
@@ -147,23 +148,24 @@ Anm. 1: siehe dazu § 14 Valorisierungsregel)
 - 3. Gesamtsumme der Spenden von Vereinen, die nicht unter Z 4 fallen und
 - 4. Gesamtsumme der Spenden von auf freiwilliger Mitgliedschaft beruhenden Berufs- und Wirtschaftsverbänden, von Anstalten, Stiftungen oder Fonds.
 Dies gilt nicht für Spenden an Organisationen gem. Abs. 2 Z 1 und 2 auf Gemeindeebene sowie an Abgeordnete und Wahlwerber gem. Abs. 2 Z 3.
-(4) Spenden, deren Gesamtbetrag in einem Kalenderjahr (Rechenschaftsjahr) den Betrag von 3 500 Euro (Anm. 1) übersteigen, sind unter Angabe des Namens und der Anschrift des Spenders auszuweisen. Spenden an Bundes-, Landes- und Bezirksorganisationen sind dabei zusammenzurechnen.
-(5) Spenden, die im Einzelfall die Höhe von 50 000 Euro (Anm. 1) übersteigen, sind dem Rechnungshof unverzüglich zu melden. Dieser hat die Spenden unter Angabe des Namens und der Anschrift des Spenders unverzüglich auf der Website des Rechnungshofes zu veröffentlichen.
+(4) Spenden, deren Gesamtbetrag in einem Kalenderjahr (Rechenschaftsjahr) den Betrag von 2 500 Euro (Anm. 1) übersteigen, sind unter Angabe des Namens und der Anschrift des Spenders auszuweisen. Spenden an Bundes-, Landes- und Bezirksorganisationen sind dabei zusammenzurechnen.
+(5) Pro Spender, gleichgültig ob es sich dabei um eine juristische oder eine natürliche Person handelt, sind pro Kalenderjahr Spenden an eine politische Partei im Sinne des § 2 Z 1 nur in der Höhe von insgesamt € 7.500 zulässig. Für juristische Personen, die Tochtergesellschaften oder ähnliche Strukturen haben, gilt diese Höchstsumme pro Kalenderjahr insgesamt. Für neu antretende wahlwerbende Parteien iSd Abs. 1a dritter Satz gilt, dass die Höchstsumme das Fünffache beträgt. Für nicht im Landtag vertretene politische Parteien iSd Abs. 1a letzter Satz gilt, dass die Höchstsumme das Doppelte beträgt, sofern die Spenden vonseiten des Spenders für Zwecke der Wahlwerbung im Rahmen des jeweiligen Landtags-Wahlkampfes zweckgewidmet und entsprechend verwendet werden. Spenden über € 2.500 sind dem Rechnungshof unter Nennung von Spender und Höhe unverzüglich zu melden. Der Rechnungshof hat diese Spenden unter Nennung von Spender und Höhe unverzüglich zu veröffentlichen.
 (6) Politische Parteien dürfen keine Spenden annehmen von:
 - 1. parlamentarischen Klubs im Sinne des Klubfinanzierungsgesetzes 1985, BGBl. Nr. 156, und Landtagsklubs,
 - 2. Rechtsträgern im Sinne des § 1 Abs. 2 Publizistikförderungsgesetzes 1984, BGBl. Nr. 369, und von Ländern geförderten Bildungseinrichtungen der Parteien,
 - 3. öffentlich-rechtlichen Körperschaften,
 - 4. gemeinnützigen Einrichtungen im Sinne des § 4a Abs. 2 Z 1 bis 3 Einkommensteuergesetz 1988, BGBl. Nr. 400, sowie Einrichtungen, die der Förderung des Breitensports dienen,
 - 5. Unternehmungen und Einrichtungen, an denen die öffentliche Hand mit mindestens 25 vH beteiligt ist,
-- 6. ausländischen natürlichen oder juristischen Personen, sofern die Spende den Betrag von 2 500 Euro (Anm. 1) übersteigt,
-- 7. natürlichen oder juristischen Personen, sofern es sich um eine Spende in bar handelt, die den Betrag von 2 500 Euro (Anm. 1) übersteigt,
-- 8. anonymen Spendern, sofern die Spende im Einzelfall mehr als 1 000 Euro (Anm. 1) beträgt,
-- 9. natürlichen oder juristischen Personen, die erkennbar eine Spende eines nicht genannten Dritten weiterleiten wollen, sofern die Spende mehr als 1 000 Euro (Anm. 1) beträgt,
+- 6. ausländischen natürlichen oder juristischen Personen,
+- 7. natürlichen oder juristischen Personen, sofern es sich um eine Spende in bar handelt, die den Betrag von 500 Euro (Anm. 1) übersteigt,
+- 8. anonymen Spendern, sofern die Spende im Einzelfall mehr als 500 Euro (Anm. 1) beträgt,
+- 9. natürlichen oder juristischen Personen, die erkennbar eine Spende eines nicht genannten Dritten weiterleiten wollen, sofern die Spende mehr als 500 Euro (Anm. 1) beträgt,
 - 10. natürlichen oder juristischen Personen, die der Partei erkennbar in Erwartung oder als Gegenleistung eines bestimmten wirtschaftlichen oder rechtlichen Vorteils eine Spende gewähren wollen und
 - 11. Dritten, die Spenden gegen ein von der Partei zu zahlendes Entgelt für diese Partei einwerben wollen.
-(7) Nach Abs. 6 unzulässige Spenden sind von der Partei unverzüglich, spätestens mit Einreichung des Rechenschaftsberichts für das betreffende Jahr, an den Rechnungshof weiterzuleiten. Der Rechnungshof hat die eingehenden Beträge auf einem gesonderten Konto zu verwahren und überdies in seinem Tätigkeitsbericht (Art. 126d Abs. 1 B-VG) anzuführen.
+(7) Nach Abs. 1a, 5 und 6 unzulässige Spenden sind von der Partei unverzüglich, spätestens mit Einreichung des Rechenschaftsberichts für das betreffende Jahr, an den Rechnungshof weiterzuleiten. Der Rechnungshof hat die eingehenden Beträge auf einem gesonderten Konto zu verwahren und überdies in seinem Tätigkeitsbericht (Art. 126d Abs. 1 B-VG) anzuführen.
 (8) Der Rechnungshof leitet die innerhalb eines Kalenderjahres nach Abs. 7 eingegangenen Beträge zu Beginn des darauf folgenden Kalenderjahres an Einrichtungen weiter, die mildtätigen oder wissenschaftlichen Zwecken dienen.
-(9) Abs. 3 bis 8 sind sinngemäß auf alle Gliederungen einer Partei, auf Abgeordnete und Wahlwerber, die auf einem von der politischen Partei eingebrachten Wahlvorschlag kandidiert haben, und auf nahestehende Organisationen, ausgenommen jene im Sinne des § 4a Abs. 2 Z 3 Einkommensteuergesetz 1988, BGBl. Nr. 400, sowie Einrichtungen, die der Förderung des Breitensports dienen, anzuwenden.
+(9) Abs. 1a und 3 bis 8 sind sinngemäß auf alle Gliederungen einer Partei, auf Abgeordnete und Wahlwerber, die auf einem von der politischen Partei eingebrachten Wahlvorschlag kandidiert haben, Personenkomitees und auf nahestehende Organisationen, ausgenommen jene im Sinne des § 4a Abs. 2 Z 3 Einkommensteuergesetz 1988, BGBl. Nr. 400, sowie Einrichtungen, die der Förderung des Breitensports dienen, anzuwenden.
+(9a) Einnahmen und Ausgaben von Personenkomitees im Zeitraum von 1. Jänner 2017 bis 1. Juli 2019 sind gegenüber dem Rechnungshof bis spätestens 1. Jänner 2020 offenzulegen.
 (10) (Verfassungsbestimmung) Abweichend von Abs. 2 bis 7 können durch die Landesgesetzgebung strengere Vorschriften erlassen werden.
 (_________________
 Anm. 1: siehe dazu § 14 Valorisierungsregel)
@@ -203,7 +205,7 @@ Anm. 1: siehe dazu § 14 Valorisierungsregel)
 (5) Die Bestimmungen des Wirtschaftstreuhandberufsgesetzes, BGBl. I Nr. 58/1999, bleiben unberührt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40140609","since":"2013-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40215554","since":"2019-07-09","amended_by":"BGBl. I Nr. 55/2019"} -->
 
 **Prüfung durch den Rechnungshof und Sanktionen**
 § 10. (1) Der von einer politischen Partei zu erstellende Rechenschaftsbericht (§ 5) unterliegt auch der Kontrolle des Rechnungshofes.
@@ -212,11 +214,11 @@ Anm. 1: siehe dazu § 14 Valorisierungsregel)
 (4) Sofern dem Rechnungshof konkrete Anhaltspunkte dafür vorliegen, dass im Rechenschaftsbericht einer politischen Partei enthaltene Angaben unrichtig oder unvollständig sind, ist der betroffenen politischen Partei vom Rechnungshof die Möglichkeit zur Stellungnahme innerhalb angemessener Frist einzuräumen. Er kann von der politischen Partei die Bestätigung der Richtigkeit ihrer Stellungnahme durch ihren Wirtschaftsprüfer verlangen.
 (5) Räumt die nach Abs. 4 verlangte Stellungnahme die dem Rechnungshof vorliegenden konkreten Anhaltspunkte für Unrichtigkeiten und Unvollständigkeiten im Rechenschaftsbericht nicht aus, hat der Rechnungshof aus einer von der Kammer der Wirtschaftstreuhänder übermittelten Liste mit Wirtschaftsprüfern durch Los einen bislang nicht bestellten Wirtschaftsprüfer mit der Prüfung des Rechenschaftsberichts (§ 5) zu beauftragen. Für den so zu bestellenden Wirtschaftsprüfer findet § 9 mit der Maßgabe Anwendung, dass der bestellte Wirtschaftsprüfer auch kein Amt oder keine Funktion in einer anderen Partei oder für eine andere Partei ausüben oder in den letzten drei Jahren ausgeübt haben darf. Die politische Partei hat dem vom Rechnungshof bestellten Wirtschaftsprüfer Zugang und Einsicht in die zur Prüfung erforderlichen Unterlagen und Belege zu gewähren.
 (6) Wurden im Rechenschaftsbericht unrichtige oder unvollständige Angaben gemacht und konnten diese auch nicht durch die politische Partei oder den durch den Rechnungshof beauftragten Wirtschaftsprüfer beseitigt werden oder hat die betroffene Partei die Frist gemäß Abs. 4 ungenutzt verstreichen lassen, ist eine Geldbuße je nach Schwere des Vergehens zu verhängen und zwar im Falle eines Verstoßes gegen § 5 Abs. 4 oder Abs. 5 oder § 7 in der Höhe von bis zu 30 000 Euro, bei Verstößen gegen § 5 Abs. 6 in der Höhe von bis zu 100 000 Euro. Resultiert der Verstoß gegen § 5 Abs. 6 oder gegen § 7 aus einer unrichtigen oder unvollständigen Auskunft oder Angabe einer nahestehenden Organisation oder Gliederung der Partei, die eigene Rechtspersönlichkeit besitzt, so ist diese zur Stellungnahme im Sinne des Abs. 4 aufzufordern. Konnten die unrichtigen oder unvollständigen Angaben nicht durch die nahestehende Organisation oder Gliederung der Partei, die eigene Rechtspersönlichkeit besitzt, oder den durch den Rechnungshof beauftragten Wirtschaftsprüfer beseitigt werden, oder ist die gemäß Abs. 4 eingeräumte Frist ungenutzt abgelaufen, so ist über die nahestehende Organisation oder die Gliederung der Partei, die eigene Rechtspersönlichkeit besitzt, eine Geldbuße bis zu 30 000 bzw. 100 000 Euro zu verhängen.
-(7) Hat eine politische Partei Spenden unter Verstoß gegen § 6 Abs. 4 nicht ausgewiesen oder entgegen § 6 Abs. 5 nicht gemeldet oder unter Verstoß gegen § 6 Abs. 6 angenommen, ist über sie eine Geldbuße je nach Schwere des Vergehens bis zum Dreifachen des erlangten Betrages, mindestens jedoch in der Höhe des erlangten Betrages, zu verhängen. Resultiert der Verstoß aus einer unrichtigen oder unvollständigen Auskunft oder Angabe einer nahestehenden Organisation oder Gliederung der Partei, die eigene Rechtspersönlichkeit besitzt, so ist die Geldbuße über die nahestehende Organisation oder die Gliederung der Partei, die eigene Rechtspersönlichkeit besitzt, zu verhängen.
-(8) Für den Fall der Überschreitung des in § 4 geregelten Höchstbetrags um bis zu 25 vH ist eine Geldbuße in der Höhe von bis zu 10 vH des Überschreitungsbetrages zu verhängen. Geht die Überschreitung über die Grenze von 25 vH hinaus, so ist die Geldbuße um bis zu 20 vH dieses zweiten Überschreitungsbetrages zu erhöhen.
+(7) Hat eine politische Partei Spenden unter Verstoß gegen § 6 Abs. 1a, 4, 5 oder 6 angenommen, nicht ausgewiesen oder nicht gemeldet, ist über sie eine Geldbuße je nach Schwere des Vergehens bis zum Dreifachen des erlangten Betrages, mindestens jedoch in der Höhe des erlangten Betrages, zu verhängen. Resultiert der Verstoß aus einer unrichtigen oder unvollständigen Auskunft oder Angabe einer nahestehenden Organisation oder Gliederung der Partei, die eigene Rechtspersönlichkeit besitzt, so ist die Geldbuße über die nahestehende Organisation oder die Gliederung der Partei, die eigene Rechtspersönlichkeit besitzt, zu verhängen.
+(8) Für den Fall der Überschreitung des in § 4 geregelten Höchstbetrages um bis zu 10 vH ist eine Geldbuße in der Höhe von bis zu 15 vH des Überschreitungsbetrages zu verhängen. Geht die Überschreitung über die Grenze von 10 vH hinaus, so ist eine zusätzliche Geldbuße um bis zu 25 vH dieses zweiten Überschreitungsbetrages zu verhängen. Geht die Überschreitung über die Grenze von 25 vH hinaus, so ist eine weitere Geldbuße um bis zu 100 vH dieses dritten Überschreitungsbetrages zu verhängen. Geht die Überschreitung über die Grenze von 50 vH hinaus, so ist zusätzlich noch eine weitere Geldbuße um bis zu 150 vH dieses vierten Überschreitungsbetrages zu verhängen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40150422","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40215555","since":"2019-07-09","amended_by":"BGBl. I Nr. 55/2019"} -->
 
 **Unabhängiger Parteien-Transparenz-Senat**
 § 11. (1) (Verfassungsbestimmung) Zur Verhängung von Geldbußen und Geldstrafen nach diesem Bundesgesetz ist der unabhängige Parteien-Transparenz-Senat eingerichtet, der aufgrund der vom Rechnungshof übermittelten Unterlagen zu entscheiden hat. Die Mitglieder und Ersatzmitglieder des Senates sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden.
@@ -236,23 +238,34 @@ Anm. 1: siehe dazu § 14 Valorisierungsregel)
 - 2. des Präsidenten des Verwaltungsgerichtshofes sowie
 - 3. des Präsidenten des Obersten Gerichtshofes
 gebunden.
+(5a) Der Senat führt ein Verzeichnis über die registrierten Personenkomitees, wobei der Proponent und die Bezeichnung des Komitees zu veröffentlichen sind. Die Registrierung ist nur unter Vorlage einer Einverständniserklärung des zu Unterstützenden zulässig.
 (6) (Verfassungsbestimmung) Der Vorschlag der Bundesregierung bedarf des Einvernehmens mit dem Hauptausschuss des Nationalrates.
 (7) Nach Ablauf der Funktionsperiode führen die bisherigen Mitglieder die Geschäfte bis zur konstituierenden Sitzung der neubestellten Mitglieder fort.
 (8) Der Senat entscheidet bei Anwesenheit aller Mitglieder mit einfacher Mehrheit. Eine Stimmenthaltung ist unzulässig. Entscheidungen über Geldbußen sind auf der Website des Senates und zusammen mit dem Rechenschaftsbericht der betroffenen Partei auch auf deren Website zu veröffentlichen. Die Entscheidungen des Senates unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg. Bei Beschwerden gegen Entscheidungen des Unabhängigen Parteien-Transparenz-Senates entscheidet das Bundesverwaltungsgericht durch Senat.
 (9) Die Mitglieder haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie auf ein Sitzungsgeld, das von der Bundesregierung durch Verordnung unter Bedachtnahme auf die Bedeutung und den Umfang der zu besorgenden Aufgaben festzusetzen ist.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40215558","since":"2019-07-09","amended_by":"BGBl. I Nr. 55/2019"} -->
+
+**Transparenz**
+§ 11a. (1) Zur begleitenden Analyse der Aufwendungen für Wahlkämpfe und zur Kontrolle der Wahlwerbungsausgaben sowie der Wahlwerbungsberichte ist der unabhängige Parteien-Transparenz-Senat zuständig. Er soll dafür eine Woche vor dem Stichtag drei Sachverständige aus dem Bereich der Transparenz-und Kampagnenforschung, aus dem Gebiet des Medienwesens sowie aus dem Kreis von Wirtschaftsprüfern bestellen, die die Wahlkämpfe der wahlwerbenden Parteien analysieren und jeweils in einem Gutachten die Plausibilität der Einhaltung der Beschränkung der Wahlwerbungsausgaben beurteilen.
+(2) Dieses Gutachten ist der jeweiligen wahlwerbenden Partei möglichst fünf Monate nach dem Wahltag zu übermitteln. Die wahlwerbenden Parteien können innerhalb von einem Monat nach Übermittlung schriftliche Stellungnahmen zu dem Gutachten abgeben. Die Gutachten und die Stellungnahmen sind möglichst sechs Monate nach dem Wahltag auf der Homepage des unabhängigen Parteien-Transparenz-Senats zu veröffentlichen.
+(3) Die Kosten für diese Gutachten trägt das Bundeskanzleramt.
+
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40140611","since":"2012-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR40215556","since":"2019-07-09","amended_by":"BGBl. I Nr. 55/2019"} -->
 
 **Sanktionen**
 § 12. (1) Der unabhängige Parteien-Transparenz-Senat hat auf Grund einer vom Rechnungshof erstatteten Mitteilung über die politische Partei mit Bescheid die Geldbuße zu verhängen.
 (2) Wer vorsätzlich
 - 1. eine Spende entgegen § 6 Abs. 4 nicht ausweist oder
-- 2. eine Spende entgegen § 6 Abs. 5 annimmt und nicht meldet oder
+- 2. eine Spende entgegen § 6 Abs. 1a oder 5 annimmt und nicht weiterleitet oder
 - 3. eine Spende entgegen § 6 Abs. 7 annimmt und nicht weiterleitet oder
-- 4. eine erhaltene Spende zur Umgehung von § 6 Abs. 4, 5 oder 6 Z 9 in Teilbeträge zerlegt und verbucht oder verbuchen lässt,
-begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 20 000 Euro zu bestrafen.
-(3) Hat ein Abgeordneter oder ein Wahlwerber, der auf einem von der politischen Partei eingebrachten Wahlvorschlag kandidiert hat (§ 6 Abs. 9), eine Spende unter Verstoß gegen § 6 Abs. 4 nicht ausgewiesen oder entgegen § 6 Abs. 5 angenommen und nicht gemeldet oder unter Verstoß gegen § 6 Abs. 7 angenommen und nicht weitergeleitet, so ist zusätzlich auf Verfall eines der Höhe der jeweiligen Spende entsprechenden Geldbetrags zu erkennen.
+- 4. eine erhaltene Spende zur Umgehung von § 6 Abs. 1a, 4, 5 oder 6 Z 9 in Teilbeträge zerlegt und verbucht oder verbuchen lässt,
+begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 20 000 Euro zu bestrafen. Darüber hinaus ist auf den Verfall der den erlaubten Betrag übersteigenden Summe der Spende zu erkennen.
+(2a) Hat eine politische Partei den Rechenschaftsbericht entgegen § 5 Abs. 7 nicht übermittelt, wird deren Parteiförderung bis zur tatsächlichen Übermittlung einbehalten.
+(3) Hat ein Abgeordneter oder ein Wahlwerber, der auf einem von der politischen Partei eingebrachten Wahlvorschlag kandidiert hat (§ 6 Abs. 9), eine Spende unter Verstoß gegen § 6 Abs. 4 nicht ausgewiesen oder entgegen § 6 Abs. 1a, 5 oder 7 angenommen, nicht gemeldet oder nicht weitergeleitet, so ist zusätzlich auf Verfall eines der Höhe der jeweiligen Spende entsprechenden Geldbetrags zu erkennen.
+(3a) Hat ein Personenkomitee eine Partei, einen Abgeordneten oder einen Wahlwerber, der auf einem von der politischen Partei im Sinne des § 2 Z 1 eingebrachten Wahlvorschlag kandidiert, ohne vorangehende Registrierung beim unabhängigen Parteien-Transparenz-Senat, materiell unterstützt, so ist dieses mit einer Geldstrafe in der Höhe des Fünffachen der Unterstützungsleistung zu bestrafen.
 (4) Wer als für die Übereinstimmung abgegebener Erklärungen mit den Vorschriften über die Rechenschaftspflicht verantwortlicher Beauftragter vorsätzlich unrichtige Angaben für den Rechenschaftsbericht macht, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen.
 (5) § 19 VStG, wonach insbesondere auf das Ausmaß des Verschuldens Bedacht zu nehmen ist und die Einkommens- und Vermögensverhältnisse zu berücksichtigen sind, ist anzuwenden. Auf die Höhe der Spende ist ebenso Bedacht zu nehmen.
 
@@ -265,13 +278,13 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 20 000 E
 § 13. Die §§ 4 bis 12 gelten sinngemäß für wahlwerbende Parteien, die keine politischen Parteien sind. Spenden und Inserate an sowie Sponsoring für einzelne Wahlwerber sind im Rechenschaftsbericht der wahlwerbenden Partei auszuweisen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40213794","since":"2019-01-01","amended_by":"BGBl. I Nr. 31/2019"} -->
+<!-- {"label":"§ 14","id":"NOR40215557","since":"2019-07-09","amended_by":"BGBl. I Nr. 55/2019"} -->
 
 **6. Abschnitt**
 **Schlussbestimmungen**
 **Valorisierungsregel**
 § 14. (1) (Verfassungsbestimmung) Ab dem Jahr 2015 vermindern oder erhöhen sich die in § 3 angeführten Beträge in jenem Maß, in dem sich der von der Bundesanstalt „Statistik Österreich“ verlautbarte Verbraucherpreisindex 2010 oder der an seine Stelle tretende Index des Vorjahres verändert.
-(2) Ab dem Jahr 2019 vermindern oder erhöhen sich die in § 4 und § 6 Abs. 4 und 5 sowie Abs. 6 Z 6 bis 9 angeführten Beträge jeweils in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2015 oder des an seine Stelle tretenden Index des Vorjahres ergibt.
+(2) Die Beträge in § 2 Z 5, § 4, § 6 Abs. 1a und 4 bis 6 sowie § 7 Abs. 1 und 2 vermindern oder erhöhen sich jährlich in jenem Maß, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2015 oder der an seine Stelle tretende Index des Vorjahres verändert.
 (Anm.: Abs. 3 aufgehoben durch Art. 1 Z 2, BGBl. I Nr. 31/2019)
 
 ## § 15
@@ -281,6 +294,12 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 20 000 E
 § 15. (1) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 1, § 3, § 6 Abs. 10 und § 11 Abs. 1 und Abs. 6 und § 14 Abs. 1 die Bundesregierung, im Übrigen der Bundeskanzler betraut.
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (3) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
+
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR40215559","since":"2019-07-09","amended_by":"BGBl. I Nr. 55/2019"} -->
+
+**Übergangsbestimmungen**
+§ 15a. Die Grenze für Spendenannahmen im Gesamtwert von 750 000 Euro pro Kalenderjahr beträgt für den Zeitraum ab dem Inkrafttreten dieses Bundesgesetzes bis zum Ablauf des Kalenderjahres 2019 375 000 Euro. Spenden, die vor dem Inkrafttreten dieses Bundesgesetzes gewährt wurden, bleiben außer Betracht.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40213795","since":"2019-04-25","amended_by":"BGBl. I Nr. 31/2019"} -->
