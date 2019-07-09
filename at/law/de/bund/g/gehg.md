@@ -140,7 +140,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 (5) Die Hemmung nach Abs. 1 Z 5 tritt nicht ein, wenn die Freiheitsstrafe durch Anhaltung im elektronisch überwachten Hausarrest nach dem Fünften Abschnitt des Strafvollzugsgesetzes (STVG), BGBl. Nr. 144/1969, vollzogen wird.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40215730","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 12","id":"NOR40215744","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Besoldungsdienstalter**
 § 12. (1) Das Besoldungsdienstalter umfasst die Dauer der im Dienstverhältnis verbrachten für die Vorrückung wirksamen Zeiten zuzüglich der Dauer der anrechenbaren Vordienstzeiten, soweit die Dauer all dieser Zeiten das Ausmaß eines allfälligen Vorbildungsausgleichs übersteigt.
@@ -151,7 +151,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 - 4. der Leistung
   - a) des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 2001 – WG 2001, BGBl. I Nr. 146/2001, des Zivildienstes nach dem Zivildienstgesetz 1986 – ZDG, BGBl. Nr. 679/1986, eines Dienstes, aufgrund dessen der Beamte nach § 12c Abs. 2 ZDG nicht mehr zur Ableistung des Zivildienstes heranzuziehen ist, sowie die Zeit der Tätigkeit als Fachkraft der Entwicklungshilfe im Sinne des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, oder
   - b) eines den in lit. a angeführten Diensten vergleichbaren militärischen Dienstes oder zivilen Ersatzpflichtdienstes in einem Mitgliedstaat des Europäischen Wirtschaftsraums, in der Türkischen Republik oder in der Schweizerischen Eidgenossenschaft.
-(3) Über die in Abs. 2 angeführten Zeiten hinaus sind Zeiten der Ausübung einer einschlägigen Berufstätigkeit oder eines einschlägigen Verwaltungspraktikums bis zum Ausmaß von insgesamt höchstens zehn Jahren als Vordienstzeiten anrechenbar. Eine Berufstätigkeit oder ein Verwaltungspraktikum ist einschlägig, insoweit eine fachliche Erfahrung vermittelt wird, durch die
+(3) Über die in Abs. 2 angeführten Zeiten hinaus sind Zeiten der Ausübung einer einschlägigen Berufstätigkeit oder eines einschlägigen Verwaltungspraktikums als Vordienstzeiten anrechenbar. Eine Berufstätigkeit oder ein Verwaltungspraktikum ist einschlägig, insoweit eine fachliche Erfahrung vermittelt wird, durch die
 - 1. eine fachliche Einarbeitung auf dem neuen Arbeitsplatz überwiegend unterbleiben kann oder
 - 2. ein erheblich höherer Arbeitserfolg durch die vorhandene Routine zu erwarten ist.
 (4) Ausgeschlossen von einer Anrechnung sind die Zeiten
@@ -159,7 +159,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 - 2. in einem Dienstverhältnis nach Abs. 2 Z 1 und 2, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, für die Vorrückung in höhere Bezüge nicht wirksam gewesen sind, oder
 - 3. welche im Zustand der Ämterunfähigkeit zurückgelegt wurden.
 Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll für die Vorrückung in höhere Bezüge wirksam waren, weil sie in einem Beschäftigungsausmaß zurückgelegt wurden, das unter der Hälfte des für eine Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes lag. Waren solche Zeiten aus anderen Gründen für die Vorrückung nicht oder nicht voll wirksam (zB wegen eines Karenzurlaubes), ist die Z 2 hingegen anzuwenden.
-(5) Die Beamtin oder der Beamte ist bei Dienstantritt von der Dienstbehörde nachweislich über die Bestimmungen zur Anrechnung von Vordienstzeiten zu belehren. Sie oder er hat sodann alle vor Beginn des Dienstverhältnisses zurückgelegten Vordienstzeiten nach Abs. 2 oder 3 mitzuteilen. Die Dienstbehörde hat aufgrund dieser Mitteilung und bei Vorliegen entsprechender Nachweise die Dauer der anrechenbaren Vordienstzeiten festzustellen, um welche die für die Vorrückung wirksame Dienstzeit bei der Ermittlung der Einstufung zu verlängern ist.
+(5) Die Beamtin oder der Beamte ist bei Dienstantritt von der Dienstbehörde nachweislich über die Bestimmungen zur Anrechnung von Vordienstzeiten zu belehren. Sie oder er hat sodann alle vor Beginn des Dienstverhältnisses zurückgelegten Vordienstzeiten nach Abs. 2 oder 3 mitzuteilen. Die Dienstbehörde hat aufgrund dieser Mitteilung und bei Vorliegen entsprechender Nachweise die Dauer der anrechenbaren Vordienstzeiten festzustellen, um welche die für die Vorrückung wirksame Dienstzeit bei der Ermittlung der Einstufung zu verlängern ist. Die Feststellung bedarf der Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport, wenn das Ausmaß aller anrechenbaren Vordienstzeiten insgesamt die Dauer von zehn Jahren übersteigt.
 (6) Teilt die Beamtin oder der Beamte eine Vordienstzeit nicht innerhalb von drei Monaten nach der gemäß Abs. 5 erfolgten Belehrung mit, ist ein späterer Antrag auf Anrechnung dieser Vordienstzeit unzulässig. Der Nachweis über eine Vordienstzeit ist spätestens bis zum Ablauf eines Jahres nach dem Tag der Belehrung zu erbringen. Wird der Nachweis nicht fristgerecht erbracht, ist die Vordienstzeit nicht anrechenbar.
 (7) Vordienstzeiten sind jedenfalls anzurechnen, wenn sie bereits im unmittelbar vorangegangenen Bundesdienstverhältnis angerechnet worden sind. Wurde beim unmittelbar vorangegangenen Bundesdienstverhältnis das Besoldungsdienstalter infolge einer Überleitung nach den Bestimmungen des § 169c pauschal bemessen, so unterbleibt eine Ermittlung und die Einstufung hat auf Grundlage des bisherigen pauschal bemessenen Besoldungsdienstalters zu erfolgen.
 (8) Die mehrfache Anrechnung ein und desselben Zeitraumes ist nicht zulässig.
@@ -5765,7 +5765,7 @@ mit 1. Jänner 2019 um 2,76 v.H. und werden sodann kaufmännisch auf ganze Cent 
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40215735","since":"2019-04-25","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 175","id":"NOR40215748","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -6218,6 +6218,12 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 (97) In der Fassung der Dienstrechts-Novelle 2019, BGBl. I Nr. 32/2019, treten in Kraft:
 - 1. § 31 Abs. 2 Z 3 Schlusssatz mit 1. Jänner 2019,
 - 2. § 4 Abs. 1, § 17 Abs. 1 und 5 mit dem der Kundmachung folgenden Tag.
+(98) In der Fassung der 2. Dienstrechts-Novelle 2019, BGBl. I Nr. 58/2019, treten in Kraft:
+- 1. die §§ 169f bis 169h samt Überschriften mit 1. Jänner 2004;
+- 2. § 12 Abs. 2 Z 4 und der Entfall von § 169c Abs. 2a bis 2c mit 12. Februar 2015; bei Beamtinnen und Beamten, deren anrechenbare Vordienstzeiten nach § 12 Abs. 5 in einer ab dem 12. Februar 2015 geltenden Fassung festgestellt wurden, sind zusätzliche Zeiten nach § 12 Abs. 2 Z 4 auf Antrag anrechenbar, wobei auf allfällige Ansprüche auf Nachzahlungen § 13b Abs. 1 nicht anzuwenden ist;
+- 3. § 175 Abs. 79 und der Entfall der Abs. 79a und 79b mit dem Ablauf des Tages der Kundmachung des Besoldungsrechtsanpassungsgesetzes, BGBl. I Nr. 104/2016;
+- 4. § 63 Abs. 1 mit 1. September 2019;
+- 5. § 12 Abs. 3 und 5 mit dem der Kundmachung folgenden Tag.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
