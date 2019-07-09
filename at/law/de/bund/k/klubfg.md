@@ -36,19 +36,20 @@ language_status: "official"
 (2) Weiters gebührt jedem Klub für jedes ihm angehörende Mitglied des Bundesrates sowie des Europäischen Parlaments ein Betrag in der Höhe von 98,25 vH des Jahresbruttobezuges einschließlich der Sonderzahlungen eines Vertragsbediensteten des Bundes nach Entlohnungsschema I der Entlohnungsgruppe b, Entlohnungsstufe 5.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40102464","since":"2008-10-28","amended_by":"BGBl. I Nr. 139/2008"} -->
+<!-- {"label":"§ 5","id":"NOR40215565","since":"2019-07-09","amended_by":"BGBl. I Nr. 56/2019"} -->
 
-§ 5. (1) Die Beiträge und Zuwendungen nach den §§ 2 bis 4 sind den Klubs vierteljährlich jeweils im vorhinein anzuweisen.
-(2) Wird ein Klub zu Beginn einer Gesetzgebungsperiode neu gegründet, so sind die Beiträge und Zuwendungen nach den §§ 2 bis 4 mit Wirkung zum Stichtag gemäß Abs. 4 für das laufende Quartal aliquot anzuweisen.
-(3) Erhöht sich die Zahl der Mitglieder eines Klubs während eines Quartals, so ist eine Erhöhung der Beiträge und Zuwendungen nach den §§ 2 bis 4 mit Wirkung zum Stichtag gemäß Abs. 4 für das laufende Quartal aliquot anzuweisen.
+§ 5. (1) Die Beiträge und Zuwendungen nach den §§ 2 bis 4 unter Berücksichtigung von § 4a sind den Klubs vierteljährlich jeweils im vorhinein anzuweisen.
+(2) Wird ein Klub zu Beginn einer Gesetzgebungsperiode neu gegründet, so sind die Beiträge und Zuwendungen nach den §§ 2 bis 4 unter Berücksichtigung von § 4a mit Wirkung zum Stichtag gemäß Abs. 4 für das laufende Quartal aliquot anzuweisen.
+(3) Erhöht sich die Zahl der Mitglieder eines Klubs während eines Quartals, so ist eine Erhöhung der Beiträge und Zuwendungen nach den §§ 2 bis 4 unter Berücksichtigung von § 4a mit Wirkung zum Stichtag gemäß Abs. 4 für das laufende Quartal aliquot anzuweisen.
 (4) Der Stichtag gemäß Abs. 2 und 3 ist der Tag des Einlangens der Mitteilung des Klubs über die Konstituierung bzw. die Veränderung der Zahl der Mitglieder eines Klubs bei der Präsidentin oder dem Präsidenten des Nationalrates.
-(5) Sinkt die Zahl der Mitglieder eines Klubs während eines Quartals, so erfolgt die Anpassung der Höhe der Beiträge und Zuwendungen nach den §§ 2 bis 4 ab dem Quartal, das dem Tag des Ausscheidens des Mitglieds folgt. Bei einer nächstfolgenden vierteljährlichen Anweisung ist ein allfälliger Übergenuss einzubehalten.
+(5) Sinkt die Zahl der Mitglieder eines Klubs während eines Quartals, so erfolgt die Anpassung der Höhe der Beiträge und Zuwendungen nach den §§ 2 bis 4 unter Berücksichtigung von § 4a ab dem Quartal, das dem Tag des Ausscheidens des Mitglieds folgt. Bei einer nächstfolgenden vierteljährlichen Anweisung ist ein allfälliger Übergenuss einzubehalten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40172079","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40215566","since":"2019-07-09","amended_by":"BGBl. I Nr. 56/2019"} -->
 
 § 6. (1) Die §§ 1 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2008 treten mit 28. Oktober 2008 in Kraft. Die §§ 2a, 4a, 5a und 5b treten mit 28. Oktober 2008 außer Kraft.
 (2) § 2 Abs. 1, § 3 und § 4 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 65/2015 treten mit 12. Februar 2015 in Kraft.
+(3) § 4a in der Fassung des Bundesgesetzblattes BGBl. I Nr. 56/2019 tritt mit 1. November 2019 in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40102466","since":"2008-10-28","amended_by":"BGBl. I Nr. 139/2008"} -->
