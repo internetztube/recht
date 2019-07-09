@@ -297,7 +297,7 @@ an Dienstleistung entfallen.
 (3) Soweit für den Bereich der Berufsschulen eine Stellvertretung für die Leiterin oder den Leiter bestellt ist, übt diese oder dieser die teilweise Vertretung gemäß Abs. 1 aus. Sofern durch die Maßnahme die Stellvertreterin oder der Stellvertreter mehr als eine volle Freistellung aufweisen würde, ist für die aus Anlass der Vertretung anfallenden zusätzlichen Abzugsstunden eine Landesvertragslehrperson mit der zusätzlichen Unterstützung zu betrauen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40211718","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40220022","since":"2019-07-09","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Entgelt**
 § 18. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -312,7 +312,7 @@ an Dienstleistung entfallen.
 (2) Bei der Anwendung des § 15 VBG gelten
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
 - 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen.
-(3) § 26 Abs. 3 VBG ist mit der Maßgabe anzuwenden, dass mit Wirkung für die Dauer der Zugehörigkeit zur Entlohnungsgruppe pd nach dieser Bestimmung Zeiten bis zum Höchstausmaß von zwölf Jahren berücksichtigt werden können. Durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers können berufliche Tätigkeiten, die wegen ihrer Einschlägigkeit die inhaltlichen Erfordernisse des § 26 Abs. 3 erfüllen, festgelegt werden.
+(3) Durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers können berufliche Tätigkeiten, die wegen ihrer Einschlägigkeit die inhaltlichen Erfordernisse des § 26 Abs. 3 erfüllen, festgelegt werden.
 (4) Abweichend von den allgemeinen Bestimmungen über die Vorrückung betragen die für die Vorrückung in weitere Entlohnungsstufen erforderlichen Zeiträume in der Entlohnungsgruppe pd
 - 1. in die Entlohnungsstufe 2 drei Jahre und sechs Monate,
 - 2. in die Entlohnungsstufe 3 fünf Jahre,
