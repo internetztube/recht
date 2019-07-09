@@ -75,7 +75,7 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 24/2000)
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40205827","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 17","id":"NOR40215562","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Übernahme der Beamten und der Ruhe- und Versorgungsgenußempfänger**
 § 17. (1) Die bisher bei der Post- und Telegraphenverwaltung beschäftigten aktiven Beamten werden auf die Dauer ihres Dienststandes der Post und Telekom Austria Aktiengesellschaft oder ihrer Rechtsnachfolgerin oder einem der Unternehmen, die durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus der Post und Telekom Austria Aktiengesellschaft hervorgegangen sind und an denen sie oder die Post und Telekombeteiligungsverwaltungsgesellschaft direkt oder indirekt einen Anteil von mehr als 25% hält, zur Dienstleistung zugewiesen. Der Anwendungsbereich von Rechtsvorschriften des Bundes in ihrer jeweils geltenden Fassung, die auf Rechtsverhältnisse dieser Beamten abstellen, bleibt mit der Maßgabe unberührt, dass in § 15 des Gehaltsgesetzes 1956, BGBl. Nr. 54/1956, und in § 68 der Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, die Erfordernisse der Zustimmung und des Einvernehmens mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport entfallen, soweit damit nicht Belastungen des Bundeshaushalts verbunden sind.
@@ -117,14 +117,7 @@ Den Personalämtern laut Z 7 bis 12 kommen Zuständigkeiten in Dienstrechtsangel
 (8) Die Bemessung, Berechnung und die Zahlbarstellung der
 - 1. Bezüge für die in Abs. 1a genannten Beamtinnen und Beamten obliegt demjenigen Unternehmen, dem sie nach Abs. 1a zugewiesen sind;
 - 2. im Pensionsrecht vorgesehenen Geldleistungen für die in Abs. 7 genannten Ruhegenussempfänger und –empfängerinnen und deren Angehörige und Hinterbliebene obliegt der Versicherungsanstalt öffentlich Bediensteter (BVA) im übertragenen Wirkungsbereich. Die Kosten für die Wahrnehmung dieser Aufgabe trägt der Bund. Die § 1 Abs. 2, § 2 Abs. 1 und 2, § 3, § 4, § 5 und § 6 des Bundespensionsamtübertragungs-Gesetzes, BGBl. I Nr. 89/2006, sind anzuwenden. Die am 31. Dezember 2016 bei den in Abs. 1a angeführten Unternehmungen mit der Bemessung, Berechnung und Zahlbarstellung der Pensionen beschäftigten aktiven Beamtinnen und Beamten gehören ab 1. Jänner 2017 für die Dauer ihres Dienststandes der Dienststelle „Amt für Bundespensionen“ an und sind der BVA zur dauernden Dienstleistung zugewiesen.
-(9) Auf die Zuständigkeit und das Verfahren in den Beamte gemäß Abs. 1a betreffenden Disziplinarangelegenheiten und im Verfahren vor dem Bundesverwaltungsgericht sind die Bestimmungen des 8. Abschnittes und des 9. Abschnittes des Beamten-Dienstrechtsgesetzes 1979 mit der Maßgabe anzuwenden, daß
-- 1. zur Durchführung des Disziplinarverfahrens die beim Bundesministerium für Finanzen einzurichtende Disziplinarkommission zuständig ist,
-- 2. für die einem Unternehmen nach Abs. 1a Z 1 bis 3 zugewiesenen Beamten jeweils eigene Senate einzurichten sind, deren Mitglieder den Unternehmen nach Abs. 1a zugewiesene Beamte sein müssen,
-- 3. die Bestellung dieser Mitglieder der Disziplinarkommission durch den Bundesminister für Finanzen zu erfolgen hat,
-- 4. ein Mitglied des zuständigen Senates der Disziplinarkommission statt vom Zentralausschuß von der Gewerkschaft der Post- und Fernmeldebediensteten oder gemäß § 98 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 bestellt worden sein muß,
-- 5. ein Mitglied des zuständigen Senates des Bundesverwaltungsgerichts ein einem Unternehmen nach Abs. 1a zugewiesener Beamter sein muss,
-- 6. zu Mitgliedern der Senate nach Z 2 und 5 nach Möglichkeit rechtskundige Beamte der Verwendungsgruppen PT1 oder PT2 bestellt werden sollen, und
-- 7. vom jeweiligen Vorstand Disziplinaranwälte zu bestellen sind, die nach Möglichkeit rechtskundige Beamte der Verwendungsgruppen PT1 oder PT2 sein sollen.
+(Anm.: Abs. 9 aufgehoben durch Art. 5 Z 1, BGBl. I Nr. 58/2019)
 (Anm.: Abs. 10 aufgehoben durch BGBl. I Nr. 210/2013)
 
 ## § 17a
@@ -209,7 +202,7 @@ Den Personalämtern laut Z 7 bis 12 kommen Zuständigkeiten in Dienstrechtsangel
 § 23a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40205828","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40215563","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten**
 § 24. (1) Dieses Bundesgesetz tritt mit 1. Mai 1996 in Kraft. § 11 Abs. 3 und § 14 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 treten mit 1. Mai 1996 in Kraft.
@@ -228,3 +221,4 @@ Den Personalämtern laut Z 7 bis 12 kommen Zuständigkeiten in Dienstrechtsangel
 (10) Der Entfall von § 17 Abs. 7d tritt mit 1. Jänner 2016 in Kraft.
 (11) § 17 Abs. 2, 7 und 8 sowie der Entfall von § 17 Abs. 7a treten mit 1. Jänner 2017 in Kraft. Im Zeitpunkt des Inkrafttretens anhängige Verfahren sind von der BVA weiterzuführen.
 (12) § 17 Abs. 1 und Abs. 7b Z 2 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten mit 8. Jänner 2018 in Kraft.
+(13) In der Fassung der 2. Dienstrechts-Novelle 2019, BGBl. I Nr. 58/2019, tritt § 17 Abs. 9 mit Ablauf des Tages der Kundmachung außer Kraft.
