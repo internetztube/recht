@@ -73,11 +73,11 @@ language_status: "official"
 (4) Für die Durchführung bzw. die Mitwirkung an der Durchführung der Rettungsmaßnahmen außerhalb des Flugplatzrettungsbereiches und außerhalb der Betriebszeit eines Zivilflugplatzes sind die landesrechtlichen Vorschriften maßgeblich.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40092139","since":"2007-12-01"} -->
+<!-- {"label":"§ 6","id":"NOR40216077","since":"2019-07-12","amended_by":"BGBl. II Nr. 209/2019"} -->
 
 **Flugplatzrettungsbereich; Such- und Rettungsmaßnahmen der Zivilflugplatzhalter**
 § 6. (1) Die für die Erteilung der Zivilflugplatz-Bewilligung zuständige Behörde hat für jeden Zivilflugplatz einen Flugplatzrettungsbereich entsprechend den Erfordernissen der Sicherheit der Luftfahrt und des Flugplatzbetriebes unter Berücksichtigung der Geländebeschaffenheit innerhalb eines Umkreises von höchstens 8 km um den Flugplatzbezugspunkt mit Bescheid festzulegen. Vor Erlassung dieses Bescheides ist die Austro Control GmbH anzuhören.
-(2) Für die Leitung der Such- und Rettungsmaßnahmen innerhalb des Flugplatzrettungsbereiches ist vom Zivilflugplatzhalter eine verlässliche und fachlich qualifizierte Person als Einsatzleiter sowie eine entsprechende Anzahl von Stellvertretern zu bestellen. Diese Personen müssen vom Zivilflugplatzhalter bzw. dessen Beauftragten nachweislich über die besonderen Erfordernissen des Flugplatzbetriebes unterrichtet worden sein und mit diesen ausreichend vertraut sein. Bei Flugfeldern müssen diese Personen darüber hinaus im Umgang mit den gemäß § 7 Abs. 1 vorgeschriebenen Rettungs- und Feuerlöschgeräten sowie den sonstigen Hilfsmitteln vertraut sein. Der Einsatzleiter bzw. ein Stellvertreter müssen während der Betriebszeit des Zivilflugplatzes auf diesem jederzeit erreichbar sein.
+(2) Für die Leitung der Such- und Rettungsmaßnahmen innerhalb des Flugplatzrettungsbereiches ist vom Zivilflugplatzhalter eine verlässliche und fachlich qualifizierte Person als Einsatzleiter sowie eine entsprechende Anzahl von Stellvertretern zu bestellen. Diese Personen müssen vom Zivilflugplatzhalter bzw. dessen Beauftragten nachweislich über die besonderen Erfordernissen des Flugplatzbetriebes unterrichtet worden sein und mit diesen ausreichend vertraut sein. Bei Flugfeldern müssen diese Personen darüber hinaus im Umgang mit den gemäß § 7 Abs. 1 vorgeschriebenen Rettungs- und Feuerlöschgeräten sowie den sonstigen Hilfsmitteln vertraut sein. Der Einsatzleiter bzw. ein Stellvertreter müssen während der Betriebszeit des Zivilflugplatzes auf diesem jederzeit erreichbar sein. Ausnahmen von dieser Verpflichtung sind zulässig, insoweit bei Vorliegen einer Ausnahmebewilligung gemäß § 2a Zivilflugplatz-Betriebsordnung (ZFBO), BGBl. Nr. 72/1962 in der jeweils geltenden Fassung, Flüge ohne Anwesenheit des Flugplatzbetriebsleiters durchgeführt werden und sichergestellt ist, dass die diesbezüglichen Vorschriften und Auflagen eingehalten werden.
 (3) Die Zivilflugplatzhalter sind während der Betriebszeiten im Falle eines Flugnotfalles innerhalb des Flugplatzrettungsbereiches oder eines Notfalles zur raschen und wirksamen Durchführung von Such- und/oder Rettungsmaßnahmen verpflichtet. Bei Vorliegen einer Katastrophe liegt die Durchführung der Rettungsmaßnahmen bis zum Eintreffen der nach den jeweiligen landesrechtlichen Bestimmungen über den Katastrophenschutz bzw. über die Katastrophenhilfe zuständigen Behörden und Stellen zunächst beim Zivilflugplatzhalter. Danach obliegt die Durchführung der Rettungsmaßnahmen den nach den jeweiligen landesrechtlichen Bestimmungen über den Katastrophenschutz bzw. über die Katastrophenhilfe zuständigen Behörden und Stellen, wobei der Einsatzleiter (Abs. 2) von diesen bezüglich der flugplatzspezifischen Gegebenheiten beizuziehen ist.
 
 ## § 7
@@ -272,11 +272,12 @@ language_status: "official"
 (3) Die Zivilflugplatzhalter haben die Einsatzpläne bis längstens 31. März 2008 an die Anforderungen gemäß § 10 Abs. 2 anzupassen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40092158","since":"2007-12-01"} -->
+<!-- {"label":"§ 25","id":"NOR40216078","since":"2019-07-12","amended_by":"BGBl. II Nr. 209/2019"} -->
 
 **In- und Außerkrafttreten**
 § 25. (1) Diese Verordnung tritt mit 1. Dezember 2007 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Zivilluftfahrt-Such- und Rettungsdienstverordnung 1999 (ZSRV 1999), BGBl. II Nr. 376, mit Ausnahme des § 27 Abs. 2, außer Kraft.
+(3) § 6 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 209/2019 tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40092159","since":"2007-12-01"} -->
