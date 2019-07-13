@@ -1058,7 +1058,7 @@ Die Schulbehörde hat über Einsprüche in den Fällen des § 71a binnen drei Wo
 (5) Mit einer gemäß Abs. 4 ausgestellten Ersatzbestätigung sind die gleichen Berechtigungen wie mit dem verlorenen Zeugnis verbunden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"LBG40009622","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
+<!-- {"label":"§ 75","id":"LBG40021093","since":"2019-07-13","amended_by":"LGBl. Nr. 48/2019"} -->
 
 **IV. Hauptstück**
 **Schulerhaltung, Schulverwaltung, Schulaufsicht**
@@ -1068,12 +1068,13 @@ Die Schulbehörde hat über Einsprüche in den Fällen des § 71a binnen drei Wo
 **Errichtung und Auflassung von Schulen**
 (1) Öffentliche Berufsschulen sind unter Bedachtnahme auf eine voraussichtlich ständige Zahl von 36 Schülern in solcher Zahl zu errichten, daß alle berufsschulpflichtigen eine ihrer Fachrichtung entsprechende Schule besuchen können. Hiebei ist auch auf die Möglichkeiten der §§ 5 Abs. 2 und 9 Abs. 5 Bedacht zu nehmen. In der Errichtungsverordnung (§ 3 Abs. 1) kann die Angliederung eines Schülerheimes angeordnet werden, um Schulpflichtigen, denen der Schulweg nicht zumutbar ist, den Schulbesuch zu ermöglichen oder diesen zu erleichtern.
 (2) Öffentliche Fachschulen sind in solcher Zahl zu errichten, daß alle eine Fachausbildung anstrebenden, im Burgenland wohnhaften Personen, der Besuch einer Fachschule ermöglicht wird. In der Errichtungsverordnung ist die Angliederung eines Schülerheimes und erforderlichenfalls die Angliederung eines Lehr- oder Versuchsbetriebes anzuordnen. Die Landesregierung wird ermächtigt, Vereinbarungen mit anderen Ländern über den Besuch burgenländischer Fachschulen durch Schüler anderer Bundesländer sowie über den Besuch von Fachschulen anderer Bundesländer durch burgenländische Schüler zu treffen.
-(3) Die Schulbehörde hat durch Verordnung die Auflassung einer Schule zu verfügen, wenn die Voraussetzungen für die Errichtung der Schule nicht mehr gegeben sind. Die Auflassung erstreckt sich auch auf ein angegliedertes Schülerheim oder einen Lehr- oder Versuchsbetrieb.
+(3) Die Schulbehörde hat durch Verordnung die Auflassung einer Schule zu verfügen, wenn die Voraussetzungen für die Errichtung der Schule dauerhaft nicht mehr gegeben sind. Dies liegt dann vor, wenn die Mindestschüleranzahl im Sinne des Abs. 1 in drei aufeinanderfolgenden Schuljahren dauerhaft unterschritten wurde oder der zu erwartende Erfolg der ursprünglichen Schule in keinem vertretbaren Verhältnis zu den Aufwendungen des Schulerhalters steht. Die Auflassung erstreckt sich auch auf ein angegliedertes Schülerheim oder einen Lehr- oder Versuchsbetrieb.
 (4) Die Schulbehörde kann durch Verordnung eine Schule stillegen, wenn
 - a) die durchschnittliche Schülerzahl in den kommenden drei Schuljahren voraussichtlich unter 12 Schüler pro Klasse absinkt, jedoch die Voraussetzungen für eine Auflassung der Schule nicht gegeben sind;
 - b) die Unterbringung der in Betracht kommenden Schüler in anderen öffentlichen Berufs- oder Fachschulen bei einem zumutbaren Schulweg oder sonst durch Aufnahme in ein Schülerheim möglich ist.
 In der Verordnung ist auch auszusprechen, ob ein angegliedertes Schülerheim stillgelegt wird.
 (5) Im Falle einer Stillegung oder Auflassung einer Schule sind die Schüler von der Schulbehörde den in Betracht kommenden Schulen zuzuweisen.
+(6) Die Schulbehörde kann ab dem Schuljahr 2019/2020 die Auflassung einer Schule bei gleichzeitiger Errichtung von Expositurklassen für einzelne Fachrichtungen oder fachbereichsübergreifenden Unterricht verfügen. Die Erhaltung von Expositurklassen obliegt dem gesetzlichen Schulerhalter. Die Auflassung bei gleichzeitiger Errichtung von Expositurklassen erstreckt sich auch auf ein angegliedertes Schülerheim oder einen Lehr- oder Versuchsbetrieb.
 
 ## § 76
 <!-- {"label":"§ 76","id":"LBG12002884","since":"1985-07-30"} -->
@@ -1402,7 +1403,7 @@ Mit diesem Gesetz werden folgende Richtlinien umgesetzt:
 - 4. Richtlinie 2016/801/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zu Forschungs- oder Studienzwecken, zur Absolvierung eines Praktikums, zur Teilhabe an einem Freiwilligendienst, Schüleraustauschprogrammen oder Bildungsvorhaben und zur Ausübung einer Au-pair-Tätigkeit, ABl. Nr. L 132 vom 11.05.2016 S. 21.
 
 ## § 104
-<!-- {"label":"§ 104","id":"LBG40019956","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
+<!-- {"label":"§ 104","id":"LBG40021094","since":"2019-07-13","amended_by":"LGBl. Nr. 48/2019"} -->
 
 **§ 104**
 **Inkrafttreten**
@@ -1410,3 +1411,4 @@ Mit diesem Gesetz werden folgende Richtlinien umgesetzt:
 (2) Die Bestimmungen über die Berufsschulpflicht (§§ 4 bis 7 und 9) treten am 1. 9. 1986 in Kraft.
 (3) Das Inhaltsverzeichnis, § 39 Abs. 7, § 51 Abs. 4, § 68 Abs. 4, § 69 Abs. 1 und 3, § 70 Abs. 3, §§ 71, 71a, 72 Abs. 1 und § 73 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (4) § 6 Abs. 1, § 11 Abs. 4, § 13 Abs. 1 und 3, §§ 13a, 14 Abs. 2, § 19 Abs. 1, § 21 Abs. 4, § 27 Abs. 2, §§ 41a, 42a, 44 Abs. 2, § 45 Abs. 2, § 49 Abs. 6, §§ 52, 53 Abs. 3, § 61 Abs. 6, § 74 Abs. 2, § 79 Abs. 1 bis 3 und § 103a in der Fassung des Gesetzes LGBl. Nr. 37/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(5) Das Inhaltsverzeichnis, § 75 Abs. 3 und 6 in der Fassung des Gesetzes LGBl. Nr. 48/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
