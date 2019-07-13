@@ -27,7 +27,7 @@ Zur gemeinsamen Anstellung von Kreisärzten und zur Besorgung der sich aus dem G
 Der Sitz der Gemeindeverbände und der Berufssitz der Kreisärzte richtet sich nach den Bestimmungen der Anlage.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40020695","since":"2019-04-03","amended_by":"LGBl. Nr. 17/2019"} -->
+<!-- {"label":"§ 3","id":"LBG40021100","since":"2019-07-13","amended_by":"LGBl. Nr. 53/2019"} -->
 
 **§ 3**
 **Inkrafttreten, Außerkrafttreten**
@@ -36,9 +36,10 @@ Der Sitz der Gemeindeverbände und der Berufssitz der Kreisärzte richtet sich n
 (3) Die Anlage in der Fassung der Verordnung LGBl. Nr. 62/2017 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (4) Die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 41/2018 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 17/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(6) Die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 53/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40020694","since":"2019-04-03","amended_by":"LGBl. Nr. 17/2019"} -->
+<!-- {"label":"Anl. 1","id":"LBG40021101","since":"2019-07-13","amended_by":"LGBl. Nr. 53/2019"} -->
 
 **Anlage**
 
