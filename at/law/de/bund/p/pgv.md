@@ -23,13 +23,14 @@ language_status: "official"
 § 2. Sofern hinsichtlich der im Anhang angeführten psychotropen Stoffe das Bestehen von Salzen möglich ist, beziehen sich die Grenzmengen auf die Base des jeweiligen psychotropen Stoffes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40167428","since":"2014-12-23","amended_by":"BGBl. II Nr. 373/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40216282","since":"2019-07-16","amended_by":"BGBl. II Nr. 210/2019"} -->
 
 § 3. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 373/2014 tritt mit 1. Jänner 2015 in Kraft.
+(3) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 210/2019 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40167429","since":"2015-01-01","amended_by":"BGBl. II Nr. 373/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40216283","since":"2019-07-16","amended_by":"BGBl. II Nr. 210/2019"} -->
 
 **Anhang**
 1. Stoffe des Anhangs III des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
@@ -91,6 +92,7 @@ language_status: "official"
 | Oxazepam | 20,0 |
 | Oxazolam | 16,0 |
 | Pemolin | 16,0 |
+| Phenazepam | 3,0 |
 | Phendimetrazin | 28,0 |
 | Phenobarbital | 40,0 |
 | Phentermin | 6,0 |
