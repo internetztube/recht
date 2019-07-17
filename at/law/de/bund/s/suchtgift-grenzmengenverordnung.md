@@ -23,20 +23,23 @@ language_status: "official"
 § 2. Sofern hinsichtlich der im Anhang angeführten Suchtgifte das Bestehen von Salzen möglich ist, beziehen sich die Grenzmengen auf die Base des jeweiligen Suchtgiftes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40167420","since":"2014-12-23","amended_by":"BGBl. II Nr. 371/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40216284","since":"2019-07-17","amended_by":"BGBl. II Nr. 211/2019"} -->
 
 § 3. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 371/2014 tritt mit 1. Jänner 2015 in Kraft.
+Der Anhang in der Fassung der Verordnung BGBl. II Nr. 211/ 2019 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40167421","since":"2015-01-01","amended_by":"BGBl. II Nr. 371/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40216285","since":"2019-07-17","amended_by":"BGBl. II Nr. 211/2019"} -->
 
 **Anhang**
 | 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl. II Nr. 374/1997: |
 | Substanz: | Mengen in Gramm: |
 | Acetorphin | 20,0 |
 | Acetyl-alpha-methylfentanyl | 1,0 |
+| Acetylfentanyl | 0,5 |
 | Acetylmethadol | 20,0 |
+| Acryloylfentanyl | 0,01 |
 | Alfentanil | 1,0 |
 | Allylprodin | 24,0 |
 | Alphacetylmethadol | 20,0 |
@@ -55,6 +58,7 @@ language_status: "official"
 | Betamethadol | 20,0 |
 | Betaprodin | 24,0 |
 | Bezitramid | 3,0 |
+| Carfentanil | 0,005 |
 | Clonitazen | 3,0 |
 | Cocain | 15,0 |
 | Codein-N-oxid | 20,0 |
@@ -78,6 +82,7 @@ language_status: "official"
 | Etorphin | 20,0 |
 | Etoxeridin | 3,0 |
 | Fentanyl | 0,5 |
+| Furanylfentanyl | 0,05 |
 | Furethidin | 3,0 |
 | Heroin, Diacetylmorphin | 3,0 |
 | Hydrocodon | 20,0 |
