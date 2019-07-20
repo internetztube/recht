@@ -71,10 +71,10 @@ language_status: "official"
 (2) Die sekundären Kostenarten entstehen durch die Verrechnungen innerhalb der Kosten- und Leistungsrechnung. Es muss zumindest eine sekundäre Kostenart mit der Bezeichnung „Dienstleistungen, Universitätsmanagement und Bibliotheken“ verwendet werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40191600","since":"2017-03-01"} -->
+<!-- {"label":"§ 7","id":"NOR40216554","since":"2019-07-20","amended_by":"BGBl. II Nr. 216/2019"} -->
 
-§ 7. (1) Die Personalkosten gemäß § 6 Abs. 1 Z 1 sind nach den folgenden Personalkategorien zu untergliedern, wobei den einzelnen Personalkategorien folgende Verwendungen gemäß der Anlage 1 Z 2.6 der Bildungsdokumentationsverordnung Universitäten – BidokVUni, BGBl. II Nr. 30/2004, in der jeweils geltenden Fassung zuzuordnen sind:
-| Personalkategorie | Verwendung gemäß Anlage 1 Z 2.6 BidokVUni |
+§ 7. (1) Die Personalkosten gemäß § 6 Abs. 1 Z 1 sind nach den folgenden Personalkategorien zu untergliedern, wobei den einzelnen Personalkategorien folgende Verwendungen gemäß Z 3.6 der Anlage 9 der Universitäts- und Hochschulstatistik- und Bildungsdokumentationsverordnung – UHSBV, BGBl. II Nr. 216/2019, in der jeweils geltenden Fassung zuzuordnen sind:
+| Personalkategorie | Verwendung gemäß gemäß Z 3.6 der Anlage 9 UHSBV |
 | 1. Professoren/innen | – 11 [Universitätsprofessor/in (§ 98 UG)] – 12 [Universitätsprofessor/in, bis fünf Jahre befristet (§ 99 Abs. 1 UG)] – 81 [Universitätsprofessor/in (§ 99 Abs. 3 UG), bis sechs Jahre befristet und unbefristet] – 85 [Universitätsprofessor/in (§ 99 Abs. 4 UG via Universitätsdozent/in)] – 86 [Universitätsprofessor/in (§ 99 Abs. 4 UG via Assoziierte/r Professor/in (KV)] – 87 [Assoziierte/r Professor/in (§ 99 Abs. 6 UG/§ 27 KV) – Personengruppe der Universitätsprofessor/inn/en] |
 | 2. Assoziierte Professoren/innen und Universitätsdozenten/innen | – 82 [Assoziierte/r Professor/in (KV)] – 14 [habilitierte/r wissenschaftliche/r und künstlerische/r Mitarbeiter/in (Universitätsdozent/in)] |
 | 3. Wissenschaftliche /künstlerische Mitarbeiter/innen | – 16 [wissenschaftliche/r und künstlerische/r Mitarbeiter/in mit selbständiger Lehre und Forschung oder Entwicklung und Erschließung der Künste] – 17 [ nebenberuflich tätige/r Lektor/in (§ 100 Abs. 4 UG)] – 18 [Lektor/in (§ 107 Abs. 2 Z 1 UG), ausgenommen Verwendung 17] – 21 [wissenschaftliche/r und künstlerische/r Mitarbeiter/in ohne selbständige Lehre] – 24 [wissenschaftliche/r und künstlerische/r Projektmitarbeiter/in an Vorhaben gemäß § 26 Abs. 6 UG] – 25 [wissenschaftliche/r und künstlerische/r Projektmitarbeiter/in an Vorhaben gemäß § 27 Abs. 1 Z 3 UG] – 26 [Senior Scientist/Artist (KV), ausgenommen Verwendungen 24 und 25] – 27 [Universitätsassistent/in (KV)] – 28 [Universitätsassistent/in (KV) auf Laufbahnstelle gemäß § 13b Abs. 3 UG] – 30 [Studentische/r Mitarbeiter/in] – 83 [Assistenzprofessor/in (KV)] – 84 [Senior Lecturer (KV)] |
@@ -178,14 +178,14 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
   - c) § 7 Abs. 1 Z 1 (Professoren/innen).
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40191611","since":"2017-03-01"} -->
+<!-- {"label":"§ 18","id":"NOR40216555","since":"2019-07-20","amended_by":"BGBl. II Nr. 216/2019"} -->
 
 § 18. (1) Bei der Verrechnung von Kostenträgergemeinkosten sind die folgenden Mindeststandards einzuhalten:
 - 1. Die Personalkosten der Mitarbeiterinnen und Mitarbeiter, die eine Leistungszeitschätzung gemäß § 20 durchzuführen haben, sind anhand der mit Jahresvollzeitäquivalenten bewerteten Leistungszeitanteile auf die Kostenträger zu verteilen. Die Verteilung hat getrennt nach Personalkategorien gemäß § 7 Abs. 1 zu erfolgen.
 - 2. Die Kosten gemäß § 6 Abs. 1 Z 1, die nicht gemäß Z 1 zu verrechnen sind, die Kosten gemäß § 6 Abs. 1 Z 2 und 5 sowie die Kosten gemäß § 6 Abs. 2 sind anhand der Summe der mit Jahresvollzeitäquivalenten bewerteten Leistungszeitanteile der Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 5 umzulegen. Zur Ermittlung der Jahresvollzeitäquivalente sind sowohl die Ergebnisse der Leistungszeitschätzung gemäß § 20 als auch die direkt zuordenbaren Leistungszeitanteile zu berücksichtigen. Die Anwendung abweichender Methoden bzw. Umlageschlüssel bleibt den Universitäten unbenommen, sofern dadurch verursachungsgerechtere Ergebnisse erzielt werden können.
-- 3. Zur Ermittlung der Jahresvollzeitäquivalente gemäß Z 1 und 2 sind die Leistungszeitanteile mit dem Beschäftigungsausmaß pro Mitarbeiterin und Mitarbeiter in Prozent einer Vollzeitbeschäftigung gemäß Z 1.14 der Anlage 1 der BidokVUni zu gewichten. Die Jahresvollzeitäquivalente für die Leistungen gemäß § 16 Abs. 2 sind zumindest auf Ebene der Organisationseinheit gemäß § 20 Abs. 5 bzw. § 32 UG zu ermitteln. Ist eine Organisationseinheit mehreren KLR-Disziplinengruppen zuzuordnen, sind die Jahresvollzeitäquivalente je KLR-Disziplinengruppe zu ermitteln.
+- 3. Zur Ermittlung der Jahresvollzeitäquivalente gemäß Z 1 und 2 sind die Leistungszeitanteile mit dem Beschäftigungsausmaß pro Mitarbeiterin und Mitarbeiter in Prozent einer Vollzeitbeschäftigung gemäß Z 2.14 der Anlage 9 UHSBV zu gewichten. Die Jahresvollzeitäquivalente für die Leistungen gemäß § 16 Abs. 2 sind zumindest auf Ebene der Organisationseinheit gemäß § 20 Abs. 5 bzw. § 32 UG zu ermitteln. Ist eine Organisationseinheit mehreren KLR-Disziplinengruppen zuzuordnen, sind die Jahresvollzeitäquivalente je KLR-Disziplinengruppe zu ermitteln.
 (2) Bei der Verrechnung der Gebäudekosten gemäß § 6 Abs. 1 Z 3 und 4 sind die folgenden Standards einzuhalten:
-- 1. Die Kosten gemäß § 6 Abs. 1 Z 3 sind zumindest anhand der in Anlage 1 definierten Raumkategorien und Gewichtungsfaktoren unter Heranziehung der gemäß § 3 BidokVUni gemeldeten Raumdaten des Rechnungsjahres zu verrechnen. Es steht den Universitäten jedoch frei, die Raumkategorien weiter zu untergliedern und/oder abweichende Gewichtungsfaktoren festzulegen, sofern dadurch eine verursachungsgerechtere Verteilung der Kosten erzielt werden kann. Die verwendeten Raumkategorien und Gewichtungsfaktoren sind in angemessener und nachvollziehbarer Form zu dokumentieren.
+- 1. Die Kosten gemäß § 6 Abs. 1 Z 3 sind zumindest anhand der in Anlage 1 definierten Raumkategorien und Gewichtungsfaktoren unter Heranziehung der gemäß § 25 UHSBV gemeldeten Raumdaten des Rechnungsjahres zu verrechnen. Es steht den Universitäten jedoch frei, die Raumkategorien weiter zu untergliedern und/oder abweichende Gewichtungsfaktoren festzulegen, sofern dadurch eine verursachungsgerechtere Verteilung der Kosten erzielt werden kann. Die verwendeten Raumkategorien und Gewichtungsfaktoren sind in angemessener und nachvollziehbarer Form zu dokumentieren.
 - 2. Die auf den Hauptkostenstellen ausgewiesenen Kosten gemäß § 6 Abs. 1 Z 3 sind nach den Regelungen gemäß Abs. 1 Z 2 und 3 auf die Kostenträger zu verrechnen. Die Kosten gemäß § 6 Abs. 1 Z 4 sind im Verhältnis der verrechneten Kosten gemäß § 6 Abs. 1 Z 3 auf die Kostenstellen und Kostenträger zu verrechnen. Es steht den Universitäten jedoch frei, eine abweichende Verrechnung durchzuführen, sofern dadurch eine verursachungsgerechtere Verteilung der Kosten erzielt werden kann.
 - 3. Die Kostenarten gemäß § 6 Abs. 1 Z 3 und 4 müssen bei der Verrechnung über die einzelnen Verrechnungsstufen erhalten bleiben.
 - 4. Auf den Kostenträgern gemäß § 16 Abs. 2 sind die Kosten gemäß § 6 Abs. 1 Z 3 auch als Normkosten gemäß Anlage 1 auf Ebene der Kostenträger auszuweisen. Die Umwertung zu Normkosten kann unmittelbar auf Ebene der Kostenträger erfolgen, sofern sichergestellt wird, dass dabei die gleichen Ergebnisse erzielt werden wie bei einer stufenweisen Verrechnung der Normkosten unter Anwendung der Raumkategorien und Gewichtungsfaktoren gemäß Anlage 1.
@@ -215,7 +215,7 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 § 21. Die Kosten der Lehre sind zumindest auf jene KLR-Disziplinengruppen gemäß Anlage 2 zu verrechnen, für die sie abgehalten wird. Die Aufteilung der Kosten von Lehrveranstaltungen, die für mehrere KLR-Disziplinengruppen angeboten werden, erfolgt anhand der positiv und negativ abgelegten Prüfungen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40214062","since":"2019-03-01","amended_by":"BGBl. II Nr. 104/2019"} -->
+<!-- {"label":"§ 22","id":"NOR40216556","since":"2019-07-20","amended_by":"BGBl. II Nr. 216/2019"} -->
 
 **Drittinformationspflicht – Berichtswesen**
 § 22. (1) Die für die Kostenträger gemäß § 16 ermittelten Kosten und Erlöse des Rechnungsjahres sind von jeder Universität als Rohdaten jährlich bis zum 31. August des Folgejahres im Wege einer Schnittstelle an die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung zu übermitteln. Dies betrifft auch die Kosten und Erlöse des Kostenträgers gemäß § 16 Abs. 2 Z 11 vor der Verrechnung der Kosten gemäß § 19 auf die Kostenträger gemäß § 16 Abs. 2 Z 1 bis 9. Die Darstellung und Übermittlung der Daten hat den Vorgaben des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft zu entsprechen (Datenstruktur). Die Kostenarten sind dabei pro Kostenträger gemäß § 17 zu gliedern und zu berichten. Eine Ausnahme stellen die Kosten der Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 2 dar; sie sind zu einer Kostenart zusammenzufassen.
@@ -229,7 +229,7 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 | Kosten | Die Gesamtsumme der Kosten gemäß § 4 für Leistungen gemäß § 16 Abs. 2 Z 1. Für die Kosten gemäß § 6 Abs. 1 Z 3 sind Normkosten gemäß Anlage 1 anzusetzen. |
 | KLR-Disziplinengruppen | an der Universität vorhandene KLR-Disziplinengruppen gemäß Anlage 2 |
 | Prüfungsaktive Studien | Anzahl der prüfungsaktiven Studien auf Ebene der KLR-Disziplinengruppen gemäß Anlage 2 entsprechend Kennzahl 2.A.6 „Prüfungsaktive Bachelor-, Diplom- und Masterstudien“ der WBV 2016, gemäß deren Definition ein Bachelor-, Master- und Diplomstudium prüfungsaktiv ist, sofern die oder der Studierende im betreffenden Studium mindestens 16 ECTS-Punkte oder positiv beurteilte Studienleistungen im Umfang von 8 Semesterstunden erbracht hat. |
-| Studienabschlüsse | Anzahl der abgeschlossenen Studien auf Ebene der KLR-Disziplinengruppen gemäß Anlage 2. Zu zählen sind abgeschlossene Studien (Studienmenge SA gemäß Anlage 5 der Verordnung über die Evidenz der Studierenden (Universitäts-Studienevidenzverordnung 2004 – UniStEV 2004), BGBl. II Nr. 288/2004, in der jeweils geltenden Fassung), eingeschränkt auf ordentliche Studien der Studienarten Diplomstudium, Bachelorstudium und Masterstudium. |
+| Studienabschlüsse | Anzahl der abgeschlossenen Studien auf Ebene der KLR-Disziplinengruppen gemäß Anlage 2. Zu zählen sind abgeschlossene Studien (Studienmenge SA gemäß Anlage 11 UHSBV, in der jeweils geltenden Fassung), eingeschränkt auf ordentliche Studien der Studienarten Diplomstudium, Bachelorstudium und Masterstudium. |
 | Zuordnung der Studien zum Rechnungsjahr | Für die Berechnung der Kosten sind jene prüfungsaktiven Studien und Studienabschlüsse heranzuziehen, die im Studienjahr beginnend mit 1. Oktober des dem Rechnungsjahr vorangehenden Jahres bis 30. September des Rechnungsjahres erfasst wurden. |
 | Zählkategorie | – Kosten absolut – Kosten je prüfungsaktivem Studium – Kosten je Studienabschluss |
 | 2. Kosten der Forschung und Entwicklung/EEK in Euro [pro Universität, pro KLR-Disziplinengruppe] (nach Zählkategorie) |
@@ -266,13 +266,13 @@ Die Darstellung und Übermittlung der Kennzahlen hat den Vorgaben des Bundesmini
 (8) Die Normkosten pro Quadratmeter der Raumkategorien mit Gewichtungsfaktor 1 gemäß Anlage 1 werden für die Rechnungsjahre 2020 und 2021 auf Basis der gemäß § 15 Univ. RechnungsabschlussVO im Mitteilungsblatt kundgemachten Daten der Gewinn- und Verlustrechnung sowie der ergänzenden Angaben und Erläuterungen für die Rechnungsjahre 2018 und 2019 gemäß Anlage 1 berechnet.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40191619","since":"2017-03-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40216557","since":"2019-07-20","amended_by":"BGBl. II Nr. 216/2019"} -->
 
 **Anlage 1**
 **zu § 18 Abs. 2**
 **Raumkategorien und Gewichtungsfaktoren**
-**Die Raumkategorien entsprechen den Nutzungsarten gemäß Anlage 2 Punkt 2.2. Z 1 bis 7 BidokVUni und werden mit folgenden Gewichtungsfaktoren bewertet:**
-| Raumkategorien gemäß Anlage 2 Punkt 2.2. Z 1 bis 7 | Gewichtungsfaktoren |
+**Die Raumkategorien entsprechen den Nutzungsarten gemäß Z 2.3.1 bis Z 2.3.7 der Anlage 13 UHSBV und werden mit folgenden Gewichtungsfaktoren bewertet:**
+| Raumkategorien | Gewichtungsfaktoren |
 | 1 | Wohn- und Aufenthaltsräume | 1 |
 | 2 | Büros und Sitzungsräume | 1 |
 | 3 | Werkstätten und Labors | 3 |
