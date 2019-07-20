@@ -30,10 +30,10 @@ language_status: "official"
 - 3. Vertretungen von Studierenden: Vertretungen von Studierenden an Bildungseinrichtungen, an denen keine Hochschülerinnen- und Hochschülerschaft eingerichtet ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40194208","since":"2017-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40216553","since":"2019-07-20","amended_by":"BGBl. II Nr. 216/2019"} -->
 
 **Berechnung der Anzahl der Studierenden**
-§ 3. Den Berechnungen im Sinne dieser Verordnung ist die Zahl der Studierenden im vorhergehenden Wintersemester zu Grunde zu legen. Die Anzahl der Studierenden von gemeinsam eingerichteten Studien ist anhand der Verteilungsschlüssel gemäß § 9 Abs. 5 und 7 der Universitäts-Studienevidenzverordnung 2004 – UniStEV 2004, BGBl. II Nr. 288/2004, unter Anwendung der in § 3 Abs. 2 HSG 2014 normierten Grundsätze, zu berechnen.
+§ 3. Den Berechnungen im Sinne dieser Verordnung ist die Zahl der Studierenden im vorhergehenden Wintersemester zu Grunde zu legen. Die Anzahl der Studierenden von gemeinsam eingerichteten Studien ist anhand der Verteilungsschlüssel gemäß § 22 Abs. 5 und 7 der Universitäts- und Hochschulstatistik- und Bildungsdokumentationsverordnung – UHSBV, BGBl. II Nr. 216/2019, unter Anwendung der in § 3 Abs. 2 HSG 2014 normierten Grundsätze, zu berechnen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40194209","since":"2017-07-01"} -->
