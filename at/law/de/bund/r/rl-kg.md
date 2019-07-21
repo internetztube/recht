@@ -52,11 +52,11 @@ Die FMA kann sich bei der Durchführung ihrer Aufgaben geeigneter dritter Person
 (3) Die zur Auskunft und Vorlage von Unterlagen nach Abs. 1 Verpflichteten haben den Bediensteten der FMA oder den von ihr beauftragten Personen, soweit dies zur Wahrnehmung ihrer Aufgaben erforderlich ist, während der üblichen Arbeitszeit das Betreten ihrer Grundstücke und Geschäftsräume zu gestatten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40146527","since":"2013-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40216203","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Ergebnis der Prüfung**
 § 5. (1) Ergibt die Prüfung durch die FMA, dass die Rechnungslegung fehlerhaft ist, so hat die FMA den Fehler mit Bescheid festzustellen.
-(2) Die FMA kann nach Maßgabe des öffentlichen Interesses an der Richtigkeit der Finanzberichterstattung bescheidmäßig anordnen, dass das Unternehmen den von der FMA oder den von der Prüfstelle im Einvernehmen mit dem Unternehmen festgestellten Fehler samt den wesentlichen Teilen der Begründung der Feststellung gemäß § 10 Abs. 3 Z 3 bis 5 Kapitalmarktgesetz – KMG, BGBl. Nr. 625/1991 und Hinweisbekanntmachung gemäß § 10 Abs. 4 KMG, unverzüglich bekannt zu machen hat. Auf Antrag des Unternehmens kann die FMA von einer Anordnung nach dem ersten Satz absehen, wenn die Veröffentlichung geeignet ist, den berechtigten Interessen des Unternehmens zu schaden.
+(2) Die FMA kann nach Maßgabe des öffentlichen Interesses an der Richtigkeit der Finanzberichterstattung bescheidmäßig anordnen, dass das Unternehmen den von der FMA oder den von der Prüfstelle im Einvernehmen mit dem Unternehmen festgestellten Fehler samt den wesentlichen Teilen der Begründung der Feststellung gemäß § 8 Abs. 3 Z 3 oder 4 des Kapitalmarktgesetzes 2019 – KMG 2019 oder in elektronischer Form auf der Internetseite des geregelten Marktes unverzüglich bekannt zu machen hat. Auf Antrag des Unternehmens kann die FMA von einer Anordnung nach dem ersten Satz absehen, wenn die Veröffentlichung geeignet ist, den berechtigten Interessen des Unternehmens zu schaden.
 (3) Ergibt die Prüfung durch die FMA keine Beanstandungen, so teilt die FMA dies dem Unternehmen mit.
 
 ## § 6
