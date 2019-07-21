@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40208799","since":"2019-01-01","amended_by":"BGBl. I Nr. 76/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40216193","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
@@ -61,7 +61,7 @@ geregelt und der FMA zugewiesen sind.
 (3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Wertpapieraufsichtsgesetz 2018 – WAG 2018, BGBl. I Nr. 107/2017,
 - 2. im Börsegesetz 2018 – BörseG 2018, BGBl. I Nr. 107/2017,
-- 3. im Kapitalmarktgesetz, BGBl. Nr. 625/1991,
+- 3. im Kapitalmarktgesetz 2019, BGBl. I Nr. 62/2019,
 - 4. im Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz – BMSVG, BGBl. I Nr. 100/2002,
 - 5. im Immobilien-Investmentfondsgesetz – ImmoInvFG, BGBl. I Nr. 80/2003,
 - 6. im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004,
