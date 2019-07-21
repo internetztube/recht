@@ -557,7 +557,7 @@ Die Regelung der in Z 2 und 3 genannten Voraussetzungen kann unterbleiben oder e
 (10) Das Börseunternehmen hat einen Widerruf der Zulassung unverzüglich auf seiner Internetseite zu veröffentlichen und dabei unter Berücksichtigung der Interessen des Emittenten und der Anleger den Zeitpunkt festzulegen, zu dem der Widerruf wirksam wird. Der Zeitraum zwischen der Veröffentlichung und dem Wirksamwerden des Widerrufs darf nicht weniger als drei und nicht mehr als zwölf Monate betragen. Die Veröffentlichung des Widerrufs der Zulassung ist unverzüglich auch vom Emittenten auf seiner Internetseite vorzunehmen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40195561","since":"2018-01-03"} -->
+<!-- {"label":"§ 39","id":"NOR40216206","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Allgemeine Zulassungsvoraussetzungen zum geregelten Markt**
 § 39. (1) Der Handel mit Finanzinstrumenten an einem geregelten Markt bedarf der Zulassung durch das Börseunternehmen. Die Zulassung ist zu erteilen, wenn die Finanzinstrumente fair, ordnungsgemäß und effizient gehandelt werden können und – im Falle übertragbarer Wertpapiere – frei handelbar sind. Wird die Zulassung zum Amtlichen Handel beantragt, sind auch die Voraussetzungen gemäß §§ 40 und 41 zu erfüllen.
@@ -567,7 +567,7 @@ Die Regelung der in Z 2 und 3 genannten Voraussetzungen kann unterbleiben oder e
 (5) Übertragbare Wertpapiere können auch ohne Zustimmung des Emittenten vom Börseunternehmen zum Handel an einem geregelten Markt zugelassen werden, wenn diese Wertpapiere bereits an einem der folgenden geregelten Märkte zum Handel zugelassen sind:
 - 1. an einer Wertpapierbörse;
 - 2. an einem geregelten Markt in einem anderen Mitgliedstaat oder
-- 3. an einem gleichwertigen Markt in einem Drittstaat, sofern in diesem Markt die Anforderungen für die Zulassung von Wertpapieren mit den jeweiligen Anforderungen der Richtlinie 2014/65/EU und die in dem Drittstaat vorhandenen Rechtsvorschriften über die Erstellung eines Prospekts für ein öffentliches Angebot von Wertpapieren oder die Zulassung zum Handel mit denen der Richtlinie 2003/71/EG vergleichbar sind.
+- 3. an einem gleichwertigen Markt in einem Drittstaat, sofern in diesem Markt die Anforderungen für die Zulassung von Wertpapieren mit den jeweiligen Anforderungen der Richtlinie 2014/65/EU und die in dem Drittstaat vorhandenen Rechtsvorschriften über die Erstellung eines Prospekts für ein öffentliches Angebot von Wertpapieren oder die Zulassung zum Handel mit denen der Verordnung (EU) 2017/1129 vergleichbar sind.
 Das Börseunternehmen hat dabei den jeweiligen Emittenten und die FMA von der Zulassung der übertragbaren Wertpapiere zum Handel zu verständigen und die Zulassung auf der Internetseite bekannt zu machen.
 (6) Im Falle des Abs. 5 ist der Emittent nicht verpflichtet, die auf Grund dieses Bundesgesetzes zu veröffentlichenden Angaben an das Börseunternehmen, das die übertragbaren Wertpapiere ohne seine Zustimmung zum Handel zugelassen hat, zu übermitteln.
 (7) Das Börseunternehmen hat unbeschadet § 45 auf Dauer wirksame organisatorische Vorkehrungen zur Prüfung zu treffen, ob die Emittenten von übertragbaren Wertpapieren, die zum Handel an einem vom ihm betriebenen geregelten Markt zugelassen sind, den in diesem Bundesgesetz vorgesehenen Veröffentlichungspflichten nachkommen. Das Börseunternehmen hat Vorkehrungen zu treffen, die seinen Mitgliedern den Zugang zu diesen veröffentlichten Informationen erleichtern.
@@ -576,7 +576,7 @@ Das Börseunternehmen hat dabei den jeweiligen Emittenten und die FMA von der Zu
 (10) Erhält die FMA von einer zuständigen Behörde eines anderen Mitgliedstaates Informationen, die zum Widerruf der Zulassung eines Finanzinstruments vom Handel an einem inländischen geregelten Markt führen können, so hat die FMA das Börseunternehmen darüber unverzüglich zu informieren. Das Börseunternehmen hat die FMA im Hinblick auf die Einleitung des Verfahrens gemäß § 38 Abs. 4 zu verständigen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40195562","since":"2018-01-03"} -->
+<!-- {"label":"§ 40","id":"NOR40216207","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Zulassungsvoraussetzungen zum Amtlichen Handel**
 § 40. (1) Die Voraussetzungen für die Zulassung von Wertpapieren und Emissionsprogrammen zum Amtlichen Handel sind:
@@ -587,7 +587,7 @@ Das Börseunternehmen hat dabei den jeweiligen Emittenten und die FMA von der Zu
 - 5. Die Stückelung der Aktien und anderen Beteiligungspapieren muss den Bedürfnissen des Börsehandels und der Investoren Rechnung tragen.
 - 6. Der Antrag auf Zulassung muss sich auf alle bereits begebenen Aktien derselben Gattung oder auf alle Wertpapiere derselben Emission beziehen; es können jedoch Aktien, die für eine bestimmte Zeit auf Grund gesetzlicher Bestimmungen nicht gehandelt werden dürfen, von der Zulassung ausgenommen werden, wenn durch diese Ausnahme für die Inhaber der zuzulassenden Aktien keine Nachteile zu befürchten sind und im Prospekt oder in der Verlautbarung über die Zulassung auf diese Ausnahme hingewiesen wird.
 - 7. Aktien und andere Beteiligungspapiere müssen im Publikum entsprechend gestreut sein oder, wenn die Streuung über die Einführung an der Börse erreicht werden soll, dem Börsehandel in entsprechender Anzahl zur Verfügung gestellt werden. Eine ausreichende Streuung gilt bei Aktien als erreicht, wenn entweder 25 vH des Gesamtnennbetrages, bei nennwertlosen Aktien 25 vH der Stückzahl, der zuzulassenden Aktien vom Publikum erworben worden sind oder wenn wegen der großen Zahl von Aktien derselben Gattung und ihrer breiten Streuung im Publikum ein ordnungsgemäßer Handel gewährleistet erscheint. Ein ordnungsgemäßer Handel ist dann gewährleistet, wenn zumindest 10 vH des Gesamtnennbetrages der Aktien oder bei nennwertlosen Aktien 10 vH der Stückzahl der Aktien von zumindest 50 verschiedenen Aktionären gehalten werden. Diese Voraussetzung ist im Zeitpunkt der Zulassung durch den Emittenten entsprechend glaubhaft zu machen. Wird der genannte Mindestsatz zu einem späteren Zeitpunkt unterschritten, schadet dies der Zulassung solange nicht, als ein Mindestsatz von 2 vH nicht unterschritten wird.
-- 8. Bei Wertpapieren, die den Inhabern ein Umtausch- oder Bezugsrecht auf andere Wertpapiere einräumen und deren Mindeststückelung weniger als 50 000 Euro beträgt, müssen die Wertpapiere, auf die sich das Umtausch- oder Bezugsrecht bezieht, spätestens gleichzeitig zum Börsehandel zugelassen werden; von diesem Erfordernis kann abgesehen werden, wenn der Emittent den Nachweis erbringt, dass den Inhabern der Wertpapiere, die ein Umtausch- oder Bezugsrecht einräumen und deren Mindeststückelung weniger als 50 000 Euro beträgt, alle Informationen zur Verfügung stehen, die erforderlich sind, um sich ein Urteil über den Wert der Wertpapiere zu bilden, auf die sich das Umtausch- oder Bezugsrecht bezieht; dies ist insbesondere dann anzunehmen, wenn die Wertpapiere, auf die sich das Umtausch- oder Bezugsrecht bezieht, an einer international anerkannten Wertpapierbörse amtlich notieren und der Prospekt für die Zulassung der Wertpapiere mit Umtausch- oder Bezugsrecht die gemäß § 7 KMG erforderlichen Angaben enthält.
+- 8. Bei Wertpapieren, die den Inhabern ein Umtausch- oder Bezugsrecht auf andere Wertpapiere einräumen und deren Mindeststückelung weniger als 50 000 Euro beträgt, müssen die Wertpapiere, auf die sich das Umtausch- oder Bezugsrecht bezieht, spätestens gleichzeitig zum Börsehandel zugelassen werden; von diesem Erfordernis kann abgesehen werden, wenn der Emittent den Nachweis erbringt, dass den Inhabern der Wertpapiere, die ein Umtausch- oder Bezugsrecht einräumen und deren Mindeststückelung weniger als 50 000 Euro beträgt, alle Informationen zur Verfügung stehen, die erforderlich sind, um sich ein Urteil über den Wert der Wertpapiere zu bilden, auf die sich das Umtausch- oder Bezugsrecht bezieht; dies ist insbesondere dann anzunehmen, wenn die Wertpapiere, auf die sich das Umtausch- oder Bezugsrecht bezieht, an einer international anerkannten Wertpapierbörse amtlich notieren und der Prospekt für die Zulassung der Wertpapiere mit Umtausch- oder Bezugsrecht die gemäß Art. 6 der Verordnung (EU) 2017/1129 erforderlichen Angaben enthält.
 (2) Bei der Zulassung von Aktien, die bereits an einer oder mehreren ausländischen Börsen zum Amtlichen Handel zugelassen sind und bei denen eine ausreichende Streuung im Ausland gegeben ist, gilt die Voraussetzung nach Abs. 1 Z 7 nicht.
 (3) Bei der Ausdehnung der Notierungsbewilligung auf weitere Wertpapiere derselben Gattung gelten die Voraussetzungen nach Abs. 1 Z 2 und 7 nicht.
 
@@ -603,7 +603,7 @@ Das Börseunternehmen hat dabei den jeweiligen Emittenten und die FMA von der Zu
 (4) Nichtdividendenwerte, die im Rahmen eines zum Amtlichen Handel zugelassenen Emissionsprogramms innerhalb von zwölf Monaten ab Veröffentlichung des Prospekts ausgegeben werden, bedürfen keiner gesonderten Zulassung. Die amtliche Notierung erfolgt, sofern die Voraussetzungen des § 40 Abs. 1 Z 2 und 4 bis 8 gegeben sind und nachdem der Antragsteller dem Börseunternehmen die Emissionsbedingungen übermittelt hat.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40195564","since":"2018-01-03"} -->
+<!-- {"label":"§ 42","id":"NOR40216208","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Zulassungsantrag**
 § 42. (1) Der Antrag auf Zulassung eines Wertpapiers oder eines Emissionsprogramms zum Amtlichen Handel ist beim Börseunternehmen vom Emittenten schriftlich einzubringen und von einem Börsemitglied mitzufertigen, sofern nicht der Emittent selbst Mitglied der betreffenden Börse ist.
@@ -616,7 +616,7 @@ Das Börseunternehmen hat dabei den jeweiligen Emittenten und die FMA von der Zu
 - 5. der Nachweis über die Eintragung der Emission in ein Register, wenn dies zu ihrer Rechtsgültigkeit erforderlich ist;
   - 6. a) bei der erstmaligen Zulassung von Aktien zum Amtlichen Handel die Jahresabschlüsse mit Bestätigungsvermerk der Abschlussprüfer und Lageberichte für die letzten drei vollen Geschäftsjahre; falls der Emittent nicht volle drei Jahre in dieser Rechtsform bestanden hat, der Nachweis der Gesamtrechtsnachfolge und der Bilanzkontinuität insbesondere unter Vorlage der entsprechenden Umwandlungsberichte und Prüfungen;
   - b) in allen anderen Fällen der Jahresabschluss mit Bestätigung der Abschlussprüfer und der Lagebericht für das letzte volle Geschäftsjahr;
-- 7. der gemäß § 46 gebilligte Prospekt oder der sonst gemäß der Richtlinie 2003/71/EG gebilligte Prospekt samt Bestätigung der FMA über die gemäß § 8b KMG erfolgte Notifizierung;
+- 7. der gemäß § 46 gebilligte Prospekt oder der sonst gemäß der Richtlinie 2003/71/EG gebilligte Prospekt samt Bestätigung der FMA über die gemäß Art. 24 ff der Verordnung (EU) 2017/1129 erfolgte Notifizierung;
 - 8. im Fall der Verbriefung der zur Zulassung beantragten Wertpapiere oder Zertifikate in einer Sammelurkunde die Erklärung des Emittenten, bei welcher Wertpapiersammelbank gemäß § 1 Abs. 3 des Depotgesetzes die Sammelurkunde hinterlegt ist.
 (4) Das Börseunternehmen hat über Zulassungsanträge gemäß Abs. 1 innerhalb von zehn Wochen nach deren Einlangen zu entscheiden. In diese Frist sind jedoch jene Zeiträume nicht einzurechnen, die für die Einholung einer Auskunft vom Emittenten gemäß § 45 Abs. 1 oder deren Veröffentlichung gemäß § 45 Abs. 2 erforderlich sind oder durch eine Behebung von Formgebrechen gemäß § 13 Abs. 3 AVG 1991 verursacht werden.
 
@@ -647,32 +647,10 @@ Das Börseunternehmen hat dabei den jeweiligen Emittenten und die FMA von der Zu
 (2) Bei Anträgen auf Zulassung und den Widerruf der Zulassung gemäß § 38 Abs. 6 zur amtlichen Notierung kann das Börseunternehmen den Emittenten zur Veröffentlichung von Auskünften gemäß Abs. 1 unter angemessener Fristsetzung auffordern. Kommt der Emittent diesem Auftrag nicht nach und wird dadurch der Anlegerschutz verletzt, so darf keine Zulassungsbewilligung erteilt werden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40195568","since":"2018-01-03"} -->
+<!-- {"label":"§ 46","id":"NOR40216209","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Prospekt für die Börsezulassung**
-§ 46. Der Prospekt ist unbeschadet § 8b KMG gemäß den §§ 2 ff KMG zu erstellen und von der FMA gemäß § 8a KMG zu billigen. Ein gemäß § 7 Abs. 8a erster Satz KMG erstellter und von der FMA gebilligter Prospekt berechtigt nicht zur Börsezulassung.
-
-## § 47
-<!-- {"label":"§ 47","id":"NOR40198674","since":"2018-01-03"} -->
-
-**Ausnahmen von der Prospektpflicht**
-§ 47. (1) Die Prospektpflicht gemäß § 46 gilt nicht für
-(Anm.: Z 1 aufgehoben durch Art. 2 Z 1, BGBl. I Nr. 149/2017)
-- 2. Aktien, die im Austausch für bereits an demselben geregelten Markt zum Handel zugelassene Aktien derselben Gattung ausgegeben werden, sofern mit der Emission dieser Aktien keine Kapitalerhöhung des Emittenten verbunden ist;
-- 3. Wertpapiere, die anlässlich einer Übernahme im Wege eines Tauschangebots angeboten werden, sofern ein Dokument veröffentlicht wurde, dessen Angaben nach Ansicht der FMA denen des Prospekts gleichwertig sind;
-- 4. Wertpapiere, die anlässlich einer Verschmelzung oder Spaltung angeboten oder zugeteilt werden oder zugeteilt werden sollen, sofern ein Dokument veröffentlicht wurde, dessen Angaben nach Ansicht der FMA denen des Prospekts gleichwertig sind; hierbei sind die Anforderungen der Rechtsvorschriften der Europäischen Union zu beachten;
-- 5. Aktien, die den vorhandenen Aktieninhabern unentgeltlich angeboten oder zugeteilt werden bzw. zugeteilt werden sollen, sowie Dividenden in Form von Aktien derselben Gattung wie die Aktien, für die solche Dividenden ausgeschüttet werden, sofern es sich dabei um Aktien derselben Gattung handelt wie die Aktien, die bereits zum Handel an demselben geregelten Markt zugelassen sind, und sofern ein Dokument veröffentlicht wurde, das Informationen über die Anzahl und die Art der Aktien enthält und in dem die Gründe und Einzelheiten zu dem Angebot dargelegt werden;
-- 6. Wertpapiere, die derzeitigen oder ehemaligen Führungskräften oder Beschäftigten von ihrem Arbeitgeber oder von einem verbundenen Unternehmen angeboten oder zugeteilt werden bzw. zugeteilt werden sollen, sofern es sich dabei um Wertpapiere derselben Gattung handelt wie die Wertpapiere, die bereits zum Handel an demselben geregelten Markt zugelassen sind, und ein Dokument veröffentlicht wurde, das Informationen über die Anzahl und den Typ der Wertpapiere enthält und in dem die Gründe und Einzelheiten zu dem Angebot dargelegt werden;
-- 7. Aktien, die bei der Umwandlung oder beim Tausch von anderen Wertpapieren oder infolge der Ausübung von mit anderen Wertpapieren verbundenen Rechten ausgegeben werden, sofern es sich dabei um Aktien derselben Gattung handelt wie die Aktien, die bereits zum Handel an demselben geregelten Markt zugelassen sind;
-- 8. Wertpapiere, die bereits zum Handel an einem anderen geregelten Markt zugelassen sind, sofern sie folgende Bedingungen erfüllen:
-  - a) Diese Wertpapiere oder Wertpapiere derselben Gattung sind bereits länger als 18 Monate zum Handel an dem anderen geregelten Markt zugelassen;
-  - b) für Wertpapiere, die nach dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes erstmals zum Handel an einem geregelten Markt zugelassen wurden, ging die Zulassung zum Handel an dem anderen geregelten Markt mit der Billigung eines Prospekts einher, der dem Publikum gemäß den Bestimmungen des Art. 14 der Richtlinie 2001/34/EG zur Verfügung gestellt wurde;
-  - c) mit Ausnahme der unter lit. b geregelten Fälle: für Wertpapiere, die nach dem 30. Juni 1983 erstmalig zur Börsenotierung zugelassen wurden, wurden Prospekte entsprechend den Vorschriften der Richtlinie 80/390/EWG oder der Richtlinie 2001/34/EG gebilligt;
-  - d) die laufenden Pflichten betreffend den Handel an dem anderen geregelten Markt sind eingehalten worden;
-  - e) die Person, die die Zulassung eines Wertpapiers zum Handel an einem geregelten Markt nach dieser Ausnahmeregelung beantragt, hat ein zusammenfassendes Dokument erstellt, das in einer Sprache veröffentlicht wurde, die von der zuständigen Behörde des Mitgliedstaats anerkannt wird, in dem sich der geregelte Markt befindet, für den die Zulassung angestrebt wird;
-  - f) der Inhalt des zusammenfassenden Dokuments gemäß lit. e dem § 7 Abs. 2 KMG entspricht, dieses Dokument nach § 10 Abs. 3 KMG veröffentlicht und darin angegeben wird, wo der neueste Prospekt sowie Finanzinformationen, die vom Emittenten entsprechend den für ihn geltenden Publizitätsvorschriften offen gelegt werden, erhältlich sind.
-(2) Die Prospektpflicht gemäß § 46 gilt ferner nicht in den Fällen des § 3 Abs. 1 Z 1, 1a, 1b, 2 und 3 KMG.
-(3) Die FMA kann mittels Verordnung Mindestinhalte für die Dokumente gemäß Abs. 1 Z 3 bis 6 und 8 festlegen. Für Art der Veröffentlichung ist § 10 KMG anzuwenden.
+§ 46. Der Prospekt ist unbeschadet Art. 24 ff der Verordnung (EU) 2017/1129 gemäß den Bestimmungen der Verordnung (EU) 2017/1129 zu erstellen und von der FMA gemäß Art. 20 der Verordnung (EU) 2017/1129 zu billigen. Ein gemäß § 12 Abs. 3 erster Satz des Kapitalmarktgesetzes 2019 – KMG 2019, BGBl. I Nr. 62/2019, erstellter und von der FMA gebilligter Prospekt berechtigt nicht zur Börsenzulassung.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40195570","since":"2018-01-03"} -->
@@ -1016,7 +994,7 @@ zu erkennen;
 (8) Die Meldepflichten gemäß Abs. 3 bis 6 gelten auch für den Fall, dass die Entscheidung über die Aussetzung des Handels mit einem Finanzinstrument oder mit Derivaten gemäß § 1 Z 7 lit. d bis k WAG 2018, die mit dem betreffenden Finanzinstrument verbunden sind oder sich darauf beziehen, oder über deren Ausschluss oder Aussetzung vom Handel von der FMA gemäß § 93 Abs. 2 Z 7 und Z 12 getroffen wird.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40195604","since":"2018-01-03"} -->
+<!-- {"label":"§ 82","id":"NOR40216210","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **3. Unterabschnitt**
 **Besonderheiten MTF**
@@ -1025,7 +1003,7 @@ zu erkennen;
 (2) Die Registrierung eines MTF als KMU-Wachstumsmarkt hat von der FMA zu erfolgen, wenn das MTF wirksamen Regeln, Systemen und Verfahren unterliegt, durch die sichergestellt wird, dass die folgenden Anforderungen eingehalten werden:
 - 1. Bei mindestens 50 vH der Emittenten, deren Finanzinstrumente zum Handel auf dem MTF zugelassen sind, handelt es sich zum Zeitpunkt der Registrierung des MTF als KMU-Wachstumsmarkt und in jedem folgenden Kalenderjahr um kleine und mittlere Unternehmen.
 - 2. Für die ursprüngliche und laufende Zulassung der Finanzinstrumente von Emittenten zum Handel auf dem Markt wurden geeignete Kriterien festgelegt.
-- 3. Über die ursprüngliche Zulassung von Finanzinstrumenten zum Handel auf dem Markt wurden ausreichende Informationen veröffentlicht, so dass Anleger in der Lage sind, eine informierte Entscheidung darüber zu treffen, ob sie in das Finanzinstrument investieren wollen. Diese Informationen liegen entweder in Form eines Zulassungsdokuments oder eines Prospekts vor, falls die in der Richtlinie 2003/71/EG festgelegten Anforderungen im Hinblick auf ein öffentliches Angebot im Zusammenhang mit der ursprünglichen Zulassung des Finanzinstruments zum Handel auf dem MTF Anwendung finden.
+- 3. Über die ursprüngliche Zulassung von Finanzinstrumenten zum Handel auf dem Markt wurden ausreichende Informationen veröffentlicht, so dass Anleger in der Lage sind, eine informierte Entscheidung darüber zu treffen, ob sie in das Finanzinstrument investieren wollen. Diese Informationen liegen entweder in Form eines Zulassungsdokuments oder eines Prospekts vor, falls die in der Verordnung (EU) 2017/1129 festgelegten Anforderungen im Hinblick auf ein öffentliches Angebot im Zusammenhang mit der ursprünglichen Zulassung des Finanzinstruments zum Handel auf dem MTF Anwendung finden.
 - 4. Es findet eine geeignete laufende Finanzberichterstattung durch einen oder im Namen eines Emittenten am Markt statt, insbesondere geprüfte Jahresabschlüsse.
 - 5. Die in Art. 3 Abs. 1 Nummer 21 der Verordnung (EU) Nr. 596/2014 definierten Emittenten auf dem Markt und die in Art. 3 Abs. 1 Nummer 25 der Verordnung (EU) Nr. 596/2014 definierten Personen, die bei einem Emittenten Führungsaufgaben wahrnehmen, sowie die in Art. 3 Abs. 1 Nummer 26 der Verordnung (EU) Nr. 596/2014 definierten Personen, die in enger Beziehung zu diesen stehen, erfüllen die jeweiligen Anforderungen, die für sie gemäß der Verordnung (EU) Nr. 596/2014 gelten.
 - 6. Die gesetzlich vorgeschriebenen Informationen in Bezug auf die Emittenten gemäß § 1 Z 22 auf dem Markt werden gespeichert und öffentlich verbreitet.
@@ -2311,13 +2289,12 @@ ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 betraut.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40195697","since":"2018-01-03"} -->
+<!-- {"label":"§ 175","id":"NOR40216212","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **7. Abschnitt**
 **Übergangsbestimmungen**
 § 175. Nach Inkrafttreten dieses Bundesgesetzes gelten folgende Übergangsbestimmungen:
-- 1. (Zu §§ 48b und 48c des Börsegesetzes 1989)
-Die §§ 48b und 48c des Börsegesetzes 1989 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 76/2016, sind auf strafbare Handlungen, die vor dem 02.08.2016 begangen worden sind, weiter anzuwenden.
+(Anm.: Z 1 aufgehoben durch Art. 6 Z 6, BGBl. I Nr. 62/2019)
 - 2. (zu § 153 und §§ 159 bis 161)
 § 153 und §§ 159 bis 161 treten hinsichtlich der Pflichten für Zwecke der vorzunehmenden Datenverarbeitung mit 25. Mai 2018 außer Kraft. Die für Zwecke dieser Bestimmungen vorzunehmenden Datenverarbeitungen erfüllen die Voraussetzungen des Art. 35 Abs. 10 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, für einen Entfall der Datenschutz-Folgenabschätzung.
 § 153 und §§ 159 bis 161 sind hinsichtlich der Pflichten für Zwecke der vorzunehmenden Datenverarbeitung vor 25. Mai 2018 nicht anzuwenden, sofern die Anforderungen der Datenschutz-Grundverordnung eingehalten werden.
@@ -2453,7 +2430,7 @@ Die Informationen nach diesem Absatz haben auf den Websites der Stimmrechtsberat
 (4) Diese Bestimmung gilt auch für Stimmrechtsberater, die weder ihren Sitz noch ihre Hauptverwaltung im Inland haben und ihre Tätigkeiten über eine Niederlassung im Inland ausüben.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40216688","since":"2019-06-10","amended_by":"BGBl. I Nr. 64/2019"} -->
+<!-- {"label":"§ 190","id":"NOR40216689","since":"2019-07-21","amended_by":"BGBl. I Nr. 64/2019"} -->
 
 **6. Hauptstück**
 **Schlussbestimmungen**
