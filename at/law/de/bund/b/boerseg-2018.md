@@ -2475,6 +2475,7 @@ Die Informationen nach diesem Absatz haben auf den Websites der Stimmrechtsberat
 - 16. Delegierte Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90, in der Fassung der Berichtigung, ABl. Nr. L 251 vom 29.09.2017 S. 30;
 - 17. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1;
 - 18. Verordnung (EU) 2018/1212 zur Festlegung von Mindestanforderungen zur Umsetzung der Bestimmungen der Richtlinie 2007/36/EG in Bezug auf die Identifizierung der Aktionäre, die Informationsübermittlung und die Erleichterung der Ausübung der Aktionärsrechte, ABl. Nr. L 223 vom 04.09.2018 S. 1.
+- 18. die Verordnung (EU) 2017/1129 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG, ABl. Nr. L 168 vom 30.06.2017 S. 12.
 (6) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 191
