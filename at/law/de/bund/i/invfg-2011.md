@@ -32,10 +32,10 @@ language_status: "official"
 (3) Ein OGAW kann sich aus verschiedenen Teilfonds zusammensetzen; für die Zwecke des 2. Teiles 3. Hauptstück 3. Abschnitt gilt jeder Teilfonds eines OGAW als eigener OGAW. Für die Zwecke des 2. Teiles 3. Hauptstück 6. Abschnitt und 4. Hauptstück schließt ein OGAW die dazugehörigen Teilfonds ein. Für jeden Teilfonds ist ein eigenes KID zu erstellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40195260","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40216218","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Begriffsbestimmungen**
-§ 3. (1) Auf den Inhalt der in diesem Bundesgesetz verwendeten Begriffe sind, soweit in diesem Bundesgesetz nicht eigene Begriffsbestimmungen festgelegt sind, die Begriffsbestimmungen des Bankwesengesetzes – BWG (BGBl. Nr. 532/1993), des Kapitalmarktgesetzes – KMG (BGBl. Nr. 625/1991) sowie der Verordnung (EU) Nr. 583/2010, der Verordnung (EU) Nr. 584/2010 und der Verordnung (EU) Nr. 575/2013 anzuwenden.
+§ 3. (1) Auf den Inhalt der in diesem Bundesgesetz verwendeten Begriffe sind, soweit in diesem Bundesgesetz nicht eigene Begriffsbestimmungen festgelegt sind, die Begriffsbestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, des Kapitalmarktgesetzes 2019 – KMG 2019, BGBl. I Nr. 62/2019, sowie der Verordnung (EU) Nr. 583/2010, der Verordnung (EU) Nr. 584/2010 und der Verordnung (EU) Nr. 575/2013 anzuwenden.
 (2) Im Sinne dieses Bundesgesetzes sind:
 - 1. Verwaltungsgesellschaft (Kapitalanlagegesellschaft): jede Gesellschaft gemäß § 5 oder Art. 6 der Richtlinie 2009/65/EG, deren reguläre Geschäftstätigkeit in der Verwaltung von OGAW gemäß § 2 und gegebenenfalls von Alternativen Investmentfonds (AIF) gemäß dem 3. Teil dieses Bundesgesetzes besteht;
 - 2. reguläre Geschäftstätigkeit einer Verwaltungsgesellschaft: Aufgaben der kollektiven Portfolioverwaltung, die die Anlageverwaltung und gegebenenfalls auch administrative Tätigkeiten gemäß § 5 Abs. 2 Z 1 lit. b und den Vertrieb umfassen;
@@ -948,10 +948,10 @@ Dem Anteilinhaber dürfen durch diese Vorgangsweise keine Kosten und keine Nacht
 (3) Überträgt die Depotbank nicht binnen sechs Monaten nach Beendigung der Verwaltung durch die Verwaltungsgesellschaft die Verwaltung an eine andere Verwaltungsgesellschaft, so hat sie den OGAW abzuwickeln. § 63 Abs. 1 bis 3 ist sinngemäß anzuwenden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40204821","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 63","id":"NOR40216219","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Abwicklung eines OGAW**
-§ 63. (1) Endet gemäß § 60 Abs. 1 oder 2 das Recht der Verwaltungsgesellschaft, einen OGAW zu verwalten, so hat die Verwaltungsgesellschaft den OGAW abzuwickeln. Der Beginn der Abwicklung ist gemäß § 136 Abs. 4 zu veröffentlichen und der Meldestelle (§ 12 KMG) anzuzeigen. Vom Tage dieser Bekanntmachung an ist die Auszahlung von Anteilen unzulässig.
+§ 63. (1) Endet gemäß § 60 Abs. 1 oder 2 das Recht der Verwaltungsgesellschaft, einen OGAW zu verwalten, so hat die Verwaltungsgesellschaft den OGAW abzuwickeln. Der Beginn der Abwicklung ist gemäß § 136 Abs. 4 zu veröffentlichen und der Meldestelle (§ 23 KMG 2019) anzuzeigen. Vom Tage dieser Bekanntmachung an ist die Auszahlung von Anteilen unzulässig.
 (2) Wertpapiere sind so rasch, als dies bei Wahrung der Interessen der Anteilinhaber möglich ist, in Geld umzusetzen. Die Verteilung des Vermögens auf die Anteilinhaber ist erst nach Erfüllung der Verbindlichkeiten des OGAW sowie der nach den Fondsbestimmungen zulässigen Zahlungen an die Verwaltungsgesellschaft und die Depotbank vorzunehmen. Auf Verlangen eines Anteilinhabers ist die Auskehrung von illiquide gewordenen Vermögenswerten zulässig, wenn alle übrigen Anteilinhaber dieser anteiligen Auskehrung ausdrücklich zustimmen.
 (3) Unter Berücksichtigung von Abs. 2 können auch Vorauszahlungen auf die Ausschüttung der bereits in Geld umgesetzten Wertpapiere vorgenommen werden.
 (4) Abs. 1 ist nicht anzuwenden, wenn ein auf bestimmte Laufzeit errichteter OGAW (§ 53 Abs. 3 Z 11) ausläuft; sofern sich ein OGAW durch vollständige Rückgabe aller Anteile (ohne Kündigung) auflöst, ist dies von der Verwaltungsgesellschaft der FMA unverzüglich gemäß § 151 mitzuteilen.
@@ -963,10 +963,10 @@ Dem Anteilinhaber dürfen durch diese Vorgangsweise keine Kosten und keine Nacht
 § 64. Die Umwandlung eines OGAW, dessen Fondsbestimmungen gemäß § 50 bewilligt worden sind, in einen Spezialfonds (§ 163) ist unter gleichzeitiger Antragstellung gemäß § 29 AIFMG an die FMA nur zulässig, wenn alle Anteilinhaber nachweislich zustimmen, der OGAW nicht gemäß § 139 zum Vertrieb in einem anderen Mitgliedstaat notifiziert ist und die Voraussetzungen des § 163 hinsichtlich der Mindestinvestitionssumme vorliegen, der OGAW nicht in einem anderen Mitgliedstaat vertrieben wird und sämtliche Anteilinhaber vorher von der Verwaltungsgesellschaft über sämtliche Rechtsfolgen, die sich für die Anteilinhaber aus der Umwandlung ergeben, aufgeklärt wurden. Die Anteilinhaber sind gemäß § 133 zu informieren. Bei Vorliegen bereits angezeigter Übertragungen gemäß § 28 hat die Verwaltungsgesellschaft der FMA unverzüglich mitzuteilen, ob jene Übertragungen weiterhin aufrecht sind. Im Falle einer gleichzeitigen Übertragung der Verwaltung auf eine andere Verwaltungsgesellschaft hat diese jene Mitteilung vorzunehmen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40130814","since":"2011-07-01"} -->
+<!-- {"label":"§ 65","id":"NOR40216220","since":"2019-07-21"} -->
 
 **Abspaltung**
-§ 65. (1) Verwaltungsgesellschaften können unvorhersehbar illiquide gewordene Teile des Fondsvermögens eines von ihnen verwalteten OGAW mit Zustimmung des Aufsichtsrats, mit Zustimmung der Depotbank und nach Einholung der Bewilligung der FMA auf einen neu zu bildenden OGAW abspalten. Dieser OGAW ist von der Depotbank nach Maßgabe des § 63 abzuwickeln, wobei der Abspaltungsstichtag zu veröffentlichen ist und die Anteilinhaber im selben Verhältnis am abzuspaltenden OGAW beteiligt sind. In der Veröffentlichung sind der von der Abspaltung betroffene OGAW, der abgespaltene OGAW, die Verwaltungsgesellschaft, die Depotbank, der Bewilligungsbescheid der FMA und Angaben über die Beteiligung am neu zu bildenden OGAW anzuführen. Die Abspaltung ist von der Verwaltungsgesellschaft zu beantragen. Die FMA hat der Verwaltungsgesellschaft binnen vier Wochen nach Eingang des Antrages oder, wenn dieser unvollständig ist, binnen vier Wochen nach Übermittlung aller für die Bewilligung erforderlichen Angaben entweder die Abspaltung mittels schriftlichen Bescheides zu bewilligen oder die Ablehnung des Antrages mittels Bescheides mitzuteilen. Die Bewilligung kann mit Bedingungen, Befristungen und Auflagen versehen werden. Dem Anteilinhaber dürfen infolge der Abspaltung keine Kosten entstehen. Der FMA und der Meldestelle (§ 12 KMG) ist die erfolgte Abspaltung unverzüglich anzuzeigen. Der Meldestelle ist darüber hinaus das Verhältnis der Rückkaufswerte der Anteile am abspaltenden OGAW zum abgespaltenen OGAW bekanntzugeben.
+§ 65. (1) Verwaltungsgesellschaften können unvorhersehbar illiquide gewordene Teile des Fondsvermögens eines von ihnen verwalteten OGAW mit Zustimmung des Aufsichtsrats, mit Zustimmung der Depotbank und nach Einholung der Bewilligung der FMA auf einen neu zu bildenden OGAW abspalten. Dieser OGAW ist von der Depotbank nach Maßgabe des § 63 abzuwickeln, wobei der Abspaltungsstichtag zu veröffentlichen ist und die Anteilinhaber im selben Verhältnis am abzuspaltenden OGAW beteiligt sind. In der Veröffentlichung sind der von der Abspaltung betroffene OGAW, der abgespaltene OGAW, die Verwaltungsgesellschaft, die Depotbank, der Bewilligungsbescheid der FMA und Angaben über die Beteiligung am neu zu bildenden OGAW anzuführen. Die Abspaltung ist von der Verwaltungsgesellschaft zu beantragen. Die FMA hat der Verwaltungsgesellschaft binnen vier Wochen nach Eingang des Antrages oder, wenn dieser unvollständig ist, binnen vier Wochen nach Übermittlung aller für die Bewilligung erforderlichen Angaben entweder die Abspaltung mittels schriftlichen Bescheides zu bewilligen oder die Ablehnung des Antrages mittels Bescheides mitzuteilen. Die Bewilligung kann mit Bedingungen, Befristungen und Auflagen versehen werden. Dem Anteilinhaber dürfen infolge der Abspaltung keine Kosten entstehen. Der FMA und der Meldestelle (§ 23 KMG 2019) ist die erfolgte Abspaltung unverzüglich anzuzeigen. Der Meldestelle ist darüber hinaus das Verhältnis der Rückkaufswerte der Anteile am abspaltenden OGAW zum abgespaltenen OGAW bekanntzugeben.
 (2) Der Abspaltungsantrag hat jedenfalls nachstehende Angaben zu enthalten:
 - 1. Beschreibung und Umfang der von der Abspaltung betroffenen Vermögensgegenstände;
 - 2. Grund der Illiquidität jener Vermögensgegenstände;
@@ -1337,7 +1337,7 @@ erworben werden.
 - 2. nimmt ein Master-OGAW in einem anderen Mitgliedstaat als dem, in dem er niedergelassen ist, und in dem er lediglich über einen oder mehrere Feeder-OGAW verfügt, kein beim Publikum beschafftes Kapital auf, so kommen die Bestimmungen des 5. Abschnittes des 4. Hauptstückes und von § 143 Abs. 1 Z 2 nicht zur Anwendung.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40130844","since":"2011-07-01"} -->
+<!-- {"label":"§ 95","id":"NOR40216221","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Bewilligung der Master-Feeder-Struktur durch die FMA**
 § 95. (1) Anlagen eines in Österreich bewilligten Feeder-OGAW in einen bestimmten Master-OGAW, die die Grenze gemäß § 77 Abs. 1 für Anlagen in andere OGAW überschreiten, bedürfen der vorherigen Bewilligung durch die FMA und einer rechtswirksamen Vereinbarung im Sinne von § 96.
@@ -1349,7 +1349,7 @@ erworben werden.
 - 4. im Falle einer Umwandlung eines bestehenden OGAW, die in § 111 Abs. 1 genannten Informationen für die Anteilinhaber,
 - 5. wenn Master-OGAW und Feeder-OGAW verschiedene Verwahrstellen haben, die Vereinbarung gemäß § 107 Abs. 1 zwischen den Verwahrstellen, und
 - 6. wenn Master-OGAW und Feeder-OGAW verschiedene Abschlussprüfer haben, die Vereinbarung gemäß § 109 Abs. 1 zwischen den Abschlussprüfern.
-(4) Ist der Master-OGAW in einem anderen Mitgliedstaat bewilligt, so hat der Feeder-OGAW außerdem eine Bestätigung der zuständigen Behörden des Herkunftmitgliedstaates des Master-OGAW beizubringen, dass der Master-OGAW ein OGAW oder ein Teilfonds eines OGAW ist, der die Bestimmungen gemäß Artikel 58 Absatz 3 Buchstaben b und c der Richtlinie 2009/65/EG erfüllt. Der Feeder-OGAW hat die Unterlagen in deutscher oder englischer Sprache oder in einer von der FMA gemäß Verordnung (§ 7b Abs. 1 KMG) anerkannten anderen Sprache vorzulegen.
+(4) Ist der Master-OGAW in einem anderen Mitgliedstaat bewilligt, so hat der Feeder-OGAW außerdem eine Bestätigung der zuständigen Behörden des Herkunftsmitgliedstaates des Master-OGAW beizubringen, dass der Master-OGAW ein OGAW oder ein Teilfonds eines OGAW ist, der die Bestimmungen gemäß Art. 58 Abs. 3 Buchstaben b und c der Richtlinie 2009/65/EG erfüllt. Für den Feeder-OGAW sind die Unterlagen entsprechend dem Sprachenregime gemäß Art. 27 der Verordnung (EU) 2017/1129 vorzulegen.
 (5) Zur Vorlage bei den zuständigen Behörden des Herkunftmitgliedstaates eines Feeder-OGAW hat die FMA auf dessen Antrag bei beabsichtigter Veranlagung in einen von der FMA bewilligten OGAW als Master-OGAW und zum Nachweis der Voraussetzungen eine Bescheinigung auszustellen, dass es sich bei diesem um einen OGAW handelt, dieser selbst nicht ebenfalls ein Feeder-OGAW ist und keine Anteile an einem Feeder-OGAW hält. Zum Nachweis, dass keine Anteile an einem Feeder-OGAW gehalten werden, hat die Depotbank eine Bestätigung auszustellen, die bei Antragstellung nicht älter als zwei Wochen ist.
 
 ## § 96
@@ -1613,7 +1613,7 @@ Diese Informationen müssen spätestens 30 Tage vor dem in Z 3 genannten Datum z
 (3) Jede Verschmelzung eines in Österreich bewilligten OGAW bedarf der vorherigen Zustimmung des Aufsichtsrates der den OGAW verwaltenden Verwaltungsgesellschaft sowie der Zustimmung der Depotbank jedes OGAW.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR40130864","since":"2011-07-01"} -->
+<!-- {"label":"§ 115","id":"NOR40216222","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Bewilligung der Verschmelzung eines in Österreich bewilligten übertragenden OGAW**
 § 115. (1) Die Verschmelzung eines in Österreich gemäß § 50 bewilligten übertragenden OGAW bedarf zu ihrer Rechtswirksamkeit der vorherigen Bewilligung durch die FMA. Der übertragende OGAW hat dabei der FMA alle nachstehenden Angaben zu übermitteln:
@@ -1621,7 +1621,7 @@ Diese Informationen müssen spätestens 30 Tage vor dem in Z 3 genannten Datum z
 - 2. eine aktuelle Fassung des Prospekts und des in § 134 Abs. 1 genannten Kundeninformationsdokuments für den Anleger des übernehmenden OGAW, falls dieser in einem anderen Mitgliedstaat niedergelassen ist,
 - 3. eine von allen Verwahrstellen des übertragenden und des übernehmenden OGAW abgegebene Erklärung, mit der gemäß § 118 bestätigt wird, dass sie die Übereinstimmung der Angaben nach § 117 Abs. 1 Z 1, 6 und 7 mit den Anforderungen dieses Bundesgesetzes, der Richtlinie 2009/65/EG soweit es sich um eine grenzüberschreitende Verschmelzung handelt, und den Fondsbestimmungen oder der Satzung ihres jeweiligen OGAW überprüft haben, und
 - 4. die Informationen, die der übertragende und der übernehmende OGAW ihren jeweiligen Anteilinhabern zu der geplanten Verschmelzung zu übermitteln beabsichtigen.
-(2) Die Informationen gemäß Abs. 1 sind der FMA in deutscher oder im Falle einer grenzüberschreitenden Verschmelzung in deutscher Sprache und in der Amtssprache oder einer der Amtssprachen des Herkunftmitgliedstaates des übernehmenden OGAW oder in englischer oder in einer von der FMA gemäß Verordnung (§ 7b Abs. 1 KMG) anerkannten anderen Sprache zu übermitteln.
+(2) Die Informationen gemäß Abs. 1 sind der FMA in deutscher oder im Falle einer grenzüberschreitenden Verschmelzung in deutscher Sprache und in der Amtssprache oder einer der Amtssprachen des Herkunftsmitgliedstaates des übernehmenden OGAW oder in englischer Sprache oder sonst entsprechend dem Sprachenregime gemäß Art. 27 der Verordnung (EU) 2017/1129 zu übermitteln.
 (3) Ist die FMA der Auffassung, dass der Antrag gemäß Abs. 1 nicht vollständig ist, so hat sie spätestens 10 Arbeitstage nach Eingang der Informationen gemäß Abs. 2 zusätzliche Informationen anzufordern. § 13 Abs. 3 letzter Satz AVG findet dabei keine Anwendung. Nach Vorliegen des vollständigen Antrages hat die FMA im Falle einer grenzüberschreitenden Verschmelzung unverzüglich die Kopien der Informationen gemäß Abs. 1 den zuständigen Behörden des Herkunftmitgliedstaates des übernehmenden OGAW zur Prüfung zu übermitteln. Erhält die FMA von den zuständigen Behörden des Herkunftmitgliedstaates des übernehmenden OGAW innerhalb von 15 Arbeitstagen ab Übermittlung der Kopien der Informationen gemäß Abs. 1 einen Hinweis auf Bedenken bezüglich der Informationen für die Anleger des übernehmenden OGAW, so ist das Verfahren im Sinne des § 38 letzter Satz AVG auszusetzen.
 (4) Die FMA hat zur Prüfung der Angemessenheit der Informationen für die Anteilinhaber die potenziellen Auswirkungen der geplanten Verschmelzung auf die Anteilinhaber des übertragenden OGAW abzuwägen. Sie kann den übertragenden OGAW schriftlich auffordern, dass die Informationen für die Anteilinhaber des übertragenden OGAW klarer gestaltet werden. Diese Aufforderung hemmt den Fortlauf der Beurteilungsfrist gemäß Abs. 6 bis zum Eingang der geänderten Informationen für die Anleger bei der FMA.
 (5) Die Bewilligung der Verschmelzung ist zu erteilen, wenn folgende Voraussetzungen erfüllt sind:
@@ -1791,11 +1791,11 @@ sein. Insbesondere darf eine Werbung, die eine Aufforderung zum Erwerb von Antei
 (6) Ein OGAW im Sinne des § 76 hat weiters die Mitgliedstaaten, Gebietskörperschaften oder internationalen Einrichtungen öffentlich-rechtlichen Charakters, in deren Wertpapieren der OGAW mehr als 35 vH seines Sondervermögens anzulegen beabsichtigt oder angelegt hat, anzugeben.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40130878","since":"2011-07-01"} -->
+<!-- {"label":"§ 129","id":"NOR40216223","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Angebot von Anteilen**
 § 129. (1) Ein Angebot von Anteilen an OGAW darf – abgesehen von den Bestimmungen des 5. Abschnittes im Inland nur erfolgen, wenn der OGAW gemäß § 50 von der FMA bewilligt wurde, spätestens einen Arbeitstag vor dem Angebot das KID gemäß § 138 verfügbar ist und der Prospekt gemäß § 136 Abs. 4 veröffentlicht wurde.
-(2) Sowohl der von der Verwaltungsgesellschaft unterfertigte Prospekt samt Fondsbestimmungen sowie dessen Änderungen (§ 131 Abs. 6) als auch das KID in aktueller Fassung und etwaige Übersetzungen sind der Meldestelle so rechtzeitig zu übermitteln, dass sie ihr spätestens am Tag der Veröffentlichung des Prospektes vorliegen. Die FMA kann nach Anhörung der Meldestelle mittels Verordnung unter Bedachtnahme auf die europäischen Gepflogenheiten in diesem Bereich die näheren Erfordernisse einer elektronischen Hinterlegung dieser Unterlagen festlegen und mittels Verordnung auch die Übermittlung ausschließlich in elektronischer Form vorschreiben. § 12 Abs. 1, 2 und 3 Z 1 und 2 KMG gilt mit der Maßgabe, dass die Verwahrungsfrist für die Meldestelle vom Abwicklungszeitpunkt des OGAW zu berechnen ist und dass die Unterrichtungspflicht gemäß § 12 Abs. 3 Z 2 KMG nur bei besonderem Anlass auf Verlangen des Bundesministers für Finanzen, der FMA oder der Oesterreichischen Nationalbank besteht.
+(2) Sowohl der von der Verwaltungsgesellschaft unterfertigte Prospekt samt Fondsbestimmungen sowie dessen Änderungen (§ 131 Abs. 6) als auch das KID in aktueller Fassung und etwaige Übersetzungen sind der Meldestelle so rechtzeitig zu übermitteln, dass sie ihr spätestens am Tag der Veröffentlichung des Prospekts vorliegen. Die FMA kann nach Anhörung der Meldestelle mittels Verordnung unter Bedachtnahme auf die europäischen Gepflogenheiten in diesem Bereich die näheren Erfordernisse einer elektronischen Hinterlegung dieser Unterlagen festlegen und mittels Verordnung auch die Übermittlung ausschließlich in elektronischer Form vorschreiben. § 23 Abs. 1, 2 und 3 Z 1 und 2 KMG 2019 gilt mit der Maßgabe, dass die Verwahrungsfrist für die Meldestelle vom Abwicklungszeitpunkt des OGAW zu berechnen ist und dass die Unterrichtungspflicht gemäß § 23 Abs. 3 Z 2 KMG 2019 nur bei besonderem Anlass auf Verlangen des Bundesministers für Finanzen, der FMA oder der Oesterreichischen Nationalbank besteht.
 (3) Sofern in Vereinbarungen zum Nachteil des Verbrauchers im Sinne des § 1 Abs. 1 Z 2 und Abs. 3 KSchG von den Bestimmungen dieses Bundesgesetzes abgewichen wird, sind diese unwirksam.
 
 ## § 130
@@ -1806,7 +1806,7 @@ sein. Insbesondere darf eine Werbung, die eine Aufforderung zum Erwerb von Antei
 (2) Verwaltungsgesellschaften aus einem EWR-Mitgliedstaat dürfen für die Ausübung ihrer Tätigkeit im Rahmen des 2. Teiles 1. Hauptstück 3. Abschnitt dieselben allgemeinen Bezeichnungen führen, die sie in ihrem Sitzstaat führen. Sie müssen jedoch solchen Bezeichnungen geeignete klarstellende Zusätze beifügen, wenn die Gefahr der Irreführung besteht.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40204825","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 131","id":"NOR40216224","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **2. Abschnitt**
 **Prospekt und Informationen für die Anleger**
@@ -1831,7 +1831,7 @@ sein. Insbesondere darf eine Werbung, die eine Aufforderung zum Erwerb von Antei
   - b) eine Zusammenfassung der Vergütungspolitik und eine Erklärung darüber, dass die Einzelheiten der aktuellen Vergütungspolitik, darunter eine Beschreibung, wie die Vergütung und die sonstigen Zuwendungen berechnet werden, und die Identität der für die Zuteilung der Vergütung und sonstigen Zuwendungen zuständigen Personen, einschließlich der Zusammensetzung des Vergütungsausschusses, falls es einen solchen Ausschuss gibt, über eine Website zugänglich sind, einschließlich der Angabe dieser Website, und dass auf Anfrage kostenlos eine Papierversion zur Verfügung gestellt wird.
 (5) Die von der FMA bewilligten Fondsbestimmungen sind Bestandteil des Prospekts und diesem beizufügen. Die Beifügung kann unterbleiben, wenn der Anleger davon unterrichtet wird, dass er sie auf Verlangen erhalten oder auf Anfrage erfahren kann, an welcher Stelle er sie in jedem Mitgliedstaat, in dem die Anteile vertrieben werden, einsehen kann. Davon bleibt die Hinterlegung der Fondsbestimmungen gemäß § 129 Abs. 2 unberührt.
 (6) Änderungen von Angaben nach Abs. 1 bis 4, die geeignet sind, die Beurteilung der Anteile an OGAW zu beeinflussen, müssen klar ersichtlich als Nachtrag in den Prospekt aufgenommen werden und sind unverzüglich in konsolidierter Form zu veröffentlichen.
-(7) Im Falle eines Angebotes von Anteilscheinen ohne eine vorhergehende Veröffentlichung des Prospektes ist § 5 Abs. 1 und 3 bis 6 KMG sinngemäß anzuwenden.
+(7) Im Falle eines Angebotes von Anteilscheinen ohne eine vorhergehende Veröffentlichung des Prospektes ist § 21 Abs. 1 und 3 bis 6 KMG 2019 sinngemäß anzuwenden.
 (8) Der Prospekt des Feeder-OGAW hat zusätzlich zu den in Anlage I Schema A vorgesehenen Informationen und den Angaben gemäß Abs. 1 bis 4 Folgendes zu enthalten:
 - 1. eine Erklärung, der zufolge der Feeder-OGAW ein Feeder-Fonds eines bestimmten Master-OGAW ist und als solcher dauerhaft mindestens 85 vH seines Vermögens in Anteile dieses Master-OGAW anlegt,
 - 2. Angabe des Anlageziels und der Anlagestrategie, einschließlich des Risikoprofils, sowie ob die Wertentwicklung von Feeder-OGAW und Master-OGAW identisch sind oder in welchem Ausmaß und aus welchen Gründen sie sich unterscheiden, einschließlich einer Beschreibung zu den gemäß § 93 Abs. 2 getätigten Anlagen,
@@ -1911,15 +1911,15 @@ Die Rechenschaftsberichte und Halbjahresberichte müssen der Öffentlichkeit an 
 (5) Im Fall von Veröffentlichungen in elektronischer Form gemäß Abs. 4 Z 3 und 4 mit Ausnahme der nach Abs. 3 zu veröffentlichenden Angaben (Ausgabe- und Rücknahmepreis) muss dem Anleger von der Verwaltungsgesellschaft, vom Anbieter, von der die Zulassung zum Handel beantragenden Person oder von den Finanzintermediären, die die Anteile platzieren oder verkaufen, auf Verlangen eine Papierversion kostenlos zur Verfügung gestellt werden. Im Fall einer Veröffentlichung in Papierform gemäß Abs. 4 Z 2 hat die Verwaltungsgesellschaft auf Verlangen des Anlegers eine elektronische Version gemäß § 133 zu übermitteln.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40130886","since":"2011-07-01"} -->
+<!-- {"label":"§ 137","id":"NOR40216225","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Information an die FMA**
 § 137. (1) Ein in Österreich bewilligter OGAW hat der FMA
 - 1. das KID und alle Änderungen desselben,
 - 2. den Prospekt des OGAW und dessen Änderungen und
 - 3. die Rechenschaftsberichte und Halbjahresberichte sowie den Prüfbericht des OGAW
-zu übermitteln. Die in Z 1 und 2 genannten Unterlagen sind der FMA im Wege der Meldestelle (§ 12 KMG) gemäß § 129 Abs. 2 zu übermitteln. Auf Ersuchen der zuständigen Behörden des Herkunftmitgliedstaates der Verwaltungsgesellschaft hat der OGAW die Unterlagen gemäß Z 1 bis 3 auch diesen Behörden zu Verfügung zu stellen.
-(2) Zusätzlich zu den in Abs. 1 genannten Unterlagen hat der in Österreich bewilligte Feeder-OGAW der FMA den Prospekt, das in § 134 genannte KID einschließlich jeder einschlägigen Änderung sowie die Rechenschaftsberichte und Halbjahresberichte des Master-OGAW innerhalb der Fristen des Abs. 3 in deutscher oder englischer Sprache oder in einer von der FMA gemäß § 7b Abs. 1 KMG durch Verordnung anerkannten Sprache im Sinne von Abs. 1 zu übermitteln.
+zu übermitteln. Die in Z 1 und 2 genannten Unterlagen sind der FMA im Wege der Meldestelle (§ 23 KMG 2019) gemäß § 129 Abs. 2 zu übermitteln. Auf Ersuchen der zuständigen Behörden des Herkunftmitgliedstaates der Verwaltungsgesellschaft hat der OGAW die Unterlagen gemäß Z 1 bis 3 auch diesen Behörden zu Verfügung zu stellen.
+(2) Zusätzlich zu den in Abs. 1 genannten Unterlagen hat der in Österreich bewilligte Feeder-OGAW der FMA den Prospekt, das in § 134 genannte KID einschließlich jeder einschlägigen Änderung sowie die Rechenschaftsberichte und Halbjahresberichte des Master-OGAW innerhalb der Fristen des Abs. 3 in deutscher oder englischer Sprache oder sonst entsprechend dem Sprachenregime gemäß Art. 27 der Verordnung (EU) 2017/1129 zu übermitteln.
 (3) Der geprüfte Rechenschaftsbericht und der Prüfbericht über den Rechenschaftsbericht sind von der Verwaltungsgesellschaft längstens innerhalb von vier Monaten nach Abschluss des Rechnungsjahres des OGAW der FMA vorzulegen. Der Halbjahresbericht ist der FMA innerhalb von zwei Monaten nach Ende des Berichtszeitraumes vorzulegen.
 
 ## § 138
@@ -1985,13 +1985,13 @@ in der gemäß § 142 Abs. 1 Z 4 angefertigten Übersetzung in die Amtssprache o
 (4) Der in einem anderen Mitgliedstaat bewilligte OGAW hat die Absicht, den öffentlichen Vertrieb von Anteilen einzustellen, der FMA anzuzeigen und unter Hinweis auf die Rechtsfolgen zu veröffentlichen. Die Verpflichtungen aus dem öffentlichen Vertrieb, die sich aus diesem Bundesgesetz ergeben, enden frühestens drei Monate nach der erfolgten Vertriebseinstellung. Die FMA kann im Interesse der Anteilinhaber eine Verlängerung dieses Zeitraums sowie eine diesbezügliche Veröffentlichung anordnen. § 142 findet weiter Anwendung.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR40130891","since":"2011-07-01"} -->
+<!-- {"label":"§ 142","id":"NOR40216226","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Informationspflichten des in einem anderen Mitgliedstaat bewilligten OGAW**
 § 142. (1) Ein in einem anderen Mitgliedstaat bewilligter OGAW, der seine Anteile in Österreich vertreibt, hat den Anlegern in Österreich alle Informationen und Unterlagen sowie deren Änderungen zur Verfügung zu stellen, die er gemäß Kapitel IX der Richtlinie 2009/65/EG den Anlegern in seinem Herkunftmitgliedstaat zur Verfügung stellen muss, und zwar:
 - 1. Unbeschadet der Bestimmungen von Kapitel IX der Richtlinie 2009/65/EG sind diese Informationen und Unterlagen sowie deren Änderungen den Anlegern in Einklang mit den §§ 128, 132, 133, 136 und 138 zur Verfügung zu stellen;
 - 2. das in § 134 genannte Kundeninformationsdokument sowie dessen Änderungen sind in die deutsche Sprache zu übersetzen;
-- 3. andere Informationen oder Unterlagen als das in § 134 genannte Kundeninformationsdokument sowie dessen Änderungen sind nach Wahl des OGAW in die deutsche Sprache oder in die englische Sprache oder in eine gemäß § 7b Abs. 1 KMG in der Finanzwelt gebräuchliche Sprache zu übersetzen; und
+- 3. andere Informationen oder Unterlagen als das in § 134 genannte Kundeninformationsdokument sowie dessen Änderungen sind nach Wahl des OGAW in die deutsche Sprache oder in die englische Sprache oder in eine Sprache entsprechend dem Sprachenregime gemäß Art. 27 der Verordnung (EU) 2017/1129 zu übersetzen; und
 - 4. Übersetzungen von Informationen und Unterlagen gemäß Z 2 und 3 sind unter der Verantwortung des OGAW zu erstellen und müssen den Inhalt der ursprünglichen Informationen getreu wiedergeben.
 (2) Die Häufigkeit der Veröffentlichung der Ausgabe-, Verkaufs- oder Rücknahmepreise für die OGAW-Anteile richtet sich nach den Rechts- und Verwaltungsvorschriften des Herkunftmitgliedstaats des OGAW.
 
@@ -2024,7 +2024,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 Die Verwaltungsgesellschaften haben der FMA alle erforderlichen Auskünfte über die Grundlagen der Kostenbemessung zu erteilen.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40204827","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 145","id":"NOR40216228","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Datenschutz**
 § 145. (1) Die FMA und die Oesterreichische Nationalbank sind zur konventionellen und automatisierten Ermittlung und Verarbeitung von personenbezogenen Daten im Sinne der Verordnung (EU) 2016/679 ermächtigt, soweit dies in ihrem Aufgabenbereich nach diesem Bundesgesetz liegt; dieser umfasst:
@@ -2036,7 +2036,7 @@ Die Verwaltungsgesellschaften haben der FMA alle erforderlichen Auskünfte über
 - 6. Jahresabschluss und Rechnungslegung;
 - 7. aufsichtsbehördliche Maßnahmen gemäß §§ 147 bis 150 und Rechtsmittelverfahren gegen solche Maßnahmen;
 - 8. Verwaltungsstrafen gemäß §§ 190 bis 192;
-- 9. Ermittlungen gemäß den §§ 147 bis 149 und 157, 158, 161 und 162 dieses Bundesgesetzes, § 153 oder § 140 Abs. 1 BörseG 2018, § 70 BWG, § 90 WAG 2018, § 8a Abs. 2 KMG und § 22b FMABG;
+- 9. Ermittlungen gemäß den §§ 147 bis 149 und 157, 158, 161 und 162 dieses Bundesgesetzes, § 153 oder § 140 Abs. 1 BörseG 2018, § 70 BWG, § 90 WAG 2018, § 14 KMG 2019 und § 22b FMABG;
 - 10. Informationen, die von zuständigen Behörden im Rahmen des Informationsaustausches gemäß Abs. 2 dieser Bestimmung, den §§ 157, 158, 160 bis 162 dieses Bundesgesetzes oder gemäß §§ 101, 102 und § 140 Abs. 3 und 4 BörseG 2018 oder Art. 26 und 26 der Verordnung (EU) Nr. 596/2014 oder im Wege des § 21 FMABG erlangt wurden;
 - 11. die Zuordnung von Kosten für die Investmentfondsaufsicht;
 - 12. Bewilligung von OGAW und AIF und die für die Erteilung maßgeblichen Umstände;
@@ -2050,13 +2050,13 @@ Die Verwaltungsgesellschaften haben der FMA alle erforderlichen Auskünfte über
   - a) die Oesterreichische Nationalbank,
   - b) zuständige Behörden oder Zentralbanken von Mitgliedstaaten,
   - c) ESMA,
-  - d. den Europäischen Ausschuss für Systemrisiken – ESRB (Verordnung (EU) Nr. 1092/2010) sowie die Europäische Zentralbank, soweit dies für die Erfüllung von Aufgaben, die den Aufgaben der FMA und der Oesterreichischen Nationalbank nach diesem Bundesgesetz, dem BörseG 2018, dem BWG, dem WAG 2018, dem KMG, der Verordnung (EU) Nr. 583/2010 oder der Verordnung (EU) Nr. 584/2010 entsprechen oder dies für die Wahrnehmung von anderen gesetzlichen Aufgaben im Rahmen der Aufsicht über den Finanzmarkt einer ersuchenden zuständigen Behörde erforderlich ist,
+  - d. den Europäischen Ausschuss für Systemrisiken – ESRB (Verordnung (EU) Nr. 1092/2010) sowie die Europäische Zentralbank, soweit dies für die Erfüllung von Aufgaben, die den Aufgaben der FMA und der Oesterreichischen Nationalbank nach diesem Bundesgesetz, dem BörseG 2018, dem BWG, dem WAG 2018, dem KMG 2019, der Verordnung (EU) Nr. 583/2010 oder der Verordnung (EU) Nr. 584/2010 entsprechen oder dies für die Wahrnehmung von anderen gesetzlichen Aufgaben im Rahmen der Aufsicht über den Finanzmarkt einer ersuchenden zuständigen Behörde erforderlich ist,
 und
   - e) an Clearingstellen einschließlich der Oesterreichischen Kontrollbank AG, soweit dies für die Erfüllung ihrer Aufgaben zur Sicherung des Funktionierens dieser Stellen im Fall von möglichen Verstößen der Marktteilnehmer, erforderlich ist, oder für andere gesetzliche Aufgaben im Rahmen der Aufsicht über den Finanzmarkt der ersuchenden Behörde erforderlich ist, und soweit ein begründetes Ersuchen vorliegt
 und soweit die übermittelten Daten bei diesen Behörden oder Stellen dem Berufsgeheimnis gemäß Art. 102 der Richtlinie 2009/65/EG unterliegen.
 Die FMA kann bei der Übermittlung der Informationen darauf hinweisen und im Fall der Übermittlung an Clearingstellen einschließlich der Oesterreichischen Kontrollbank AG hat die FMA darauf hinzuweisen, dass diese nur mit ihrer ausdrücklichen Zustimmung veröffentlicht werden dürfen.
 (3) Die Übermittlung von Daten gemäß Abs. 1 durch die FMA ist innerhalb desselben Rahmens, zu denselben Zwecken und mit denselben Beschränkungen wie an zuständige Behörden von Mitgliedstaaten gemäß Abs. 2 auch an Behörden von Drittländern, die den Aufgaben der FMA oder der Oesterreichischen Nationalbank entsprechende Aufgaben wahrzunehmen haben, nur zulässig, soweit die übermittelten Daten bei diesen Behörden einem dem Berufsgeheimnis in Art. 102 der Richtlinie 2009/65/EG entsprechenden Berufsgeheimnis unterliegen und die Übermittlung im Einklang mit Kapitel V der Verordnung (EU) 2016/679 steht.
-(4) Die FMA kann für die Zwecke der Zusammenarbeit und des Informationsaustausches gemäß Abs. 2 und 3, soweit dies für die Erfüllung von Aufgaben, die den Aufgaben der FMA nach diesem Bundesgesetz, dem BörseG 2018, dem BWG, dem WAG 2018, dem KMG, der Verordnung (EU) Nr. 583/2010, der Verordnung (EU) Nr. 584/2010 oder der Verordnung (EU) Nr. 575/2013 entsprechen, erforderlich ist oder dies für die Wahrnehmung von anderen gesetzlichen Aufgaben im Rahmen der Aufsicht über den Finanzmarkt einer ersuchenden für Wertpapieraufsicht zuständigen Behörde erforderlich ist und die ersuchende Behörde einem gleichartigen Ersuchen auf Zusammenarbeit und Informationsaustausch ebenso entsprechen würde, von ihren Befugnissen auch ausschließlich für Zwecke einer solchen Zusammenarbeit Gebrauch machen, auch wenn die Verhaltensweise, die Gegenstand der Ermittlung ist, keinen Verstoß gegen eine in Österreich geltende Vorschrift darstellt. Von allen ihren Befugnissen nach Abs. 1 Z 9 kann die FMA für die Zwecke einer solchen Zusammenarbeit auch gegenüber natürlichen und juristischen Personen Gebrauch machen, die nicht oder in ihrem Herkunftsland zur Erbringung von Dienstleistungen der Vermögensverwaltung im Sinne der Richtlinie 2009/65/EG zugelassen sind.
+(4) Die FMA kann für die Zwecke der Zusammenarbeit und des Informationsaustausches gemäß Abs. 2 und 3, soweit dies für die Erfüllung von Aufgaben, die den Aufgaben der FMA nach diesem Bundesgesetz, dem BörseG 2018, dem BWG, dem WAG 2018, dem KMG 2019, der Verordnung (EU) Nr. 583/2010, der Verordnung (EU) Nr. 584/2010 oder der Verordnung (EU) Nr. 575/2013 entsprechen, erforderlich ist oder dies für die Wahrnehmung von anderen gesetzlichen Aufgaben im Rahmen der Aufsicht über den Finanzmarkt einer ersuchenden für Wertpapieraufsicht zuständigen Behörde erforderlich ist und die ersuchende Behörde einem gleichartigen Ersuchen auf Zusammenarbeit und Informationsaustausch ebenso entsprechen würde, von ihren Befugnissen auch ausschließlich für Zwecke einer solchen Zusammenarbeit Gebrauch machen, auch wenn die Verhaltensweise, die Gegenstand der Ermittlung ist, keinen Verstoß gegen eine in Österreich geltende Vorschrift darstellt. Von allen ihren Befugnissen nach Abs. 1 Z 9 kann die FMA für die Zwecke einer solchen Zusammenarbeit auch gegenüber natürlichen und juristischen Personen Gebrauch machen, die nicht oder in ihrem Herkunftsland zur Erbringung von Dienstleistungen der Vermögensverwaltung im Sinne der Richtlinie 2009/65/EG zugelassen sind.
 (5) Erhält die FMA im Rahmen des Informationsaustausches gemäß Abs. 2 oder 3 Informationen mit dem Hinweis, dass diese nur mit der ausdrücklichen Zustimmung der übermittelnden Behörde veröffentlicht werden dürfen, oder stammen die gemäß Abs. 3 erhaltenen Informationen aus einem anderem Mitgliedstaat, so darf die darin enthaltene Information nur für die Zwecke, für die die Zustimmung erteilt wurde, übermittelt werden; der Austausch der Information im Rahmen eines gerichtlichen Strafverfahrens, eines Insolvenzverfahrens oder Geschäftsaufsichtsverfahrens des OGAW oder der Verwaltungsgesellschaft oder der Depotbank bleibt jedoch zulässig.
 
 ## § 146
@@ -2436,7 +2436,7 @@ Die Informationen gemäß Z 2 sind auch dem ESRB im Einklang mit Art. 15 der Ver
 - 2. der Anteilinhaber das depotführende Kreditinstitut beauftragt, den Gegenwert der zum Zeitpunkt der Erfüllung der Voraussetzungen gemäß Z 1 vorhandenen Anteile, oder die Anteile selbst, an ein Versicherungsunternehmen seiner Wahl als Einmalprämie für eine vom Anteilinhaber nachweislich abgeschlossene Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988) zu überweisen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40204831","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 186","id":"NOR40216229","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **4. Teil**
 **Steuern**
@@ -2451,7 +2451,7 @@ sind beim Anteilinhaber steuerpflichtige Einnahmen. Ergibt sich aus den Einkünf
     - aa) bei Auszahlung der Kapitalertragsteuer (§ 58 Abs. 2) am Auszahlungstag;
     - bb) ansonsten zum Zeitpunkt der Veröffentlichung der für die ertragsteuerliche Behandlung relevanten Daten durch die Meldestelle auf Grund einer fristgerechten Meldung;
     - cc) in allen anderen Fällen zu dem in Z 3 genannten Zeitpunkt.
-  - 2. a) Die aufgegliederte Zusammensetzung der Ausschüttung im Sinne des Abs. 1 und der ausschüttungsgleichen Erträge im Sinne der Z 1 und die zur Ermittlung der Höhe der Kapitalertragsteuer sowie der Anpassungen der Anschaffungskosten gemäß Abs. 3 erforderlichen steuerrelevanten Daten sind an die Meldestelle gemäß § 12 KMG durch einen steuerlichen Vertreter zu übermitteln. Die Meldestelle hat anhand dieser Daten entsprechend den gesetzlichen Bestimmungen die steuerliche Behandlung zu ermitteln und die so ermittelten steuerlichen Werte in geeigneter Form zu veröffentlichen. § 12 Abs. 1 letzter Satz KMG ist auf diese Tätigkeit der Meldestelle analog anzuwenden.
+  - 2. a) Die aufgegliederte Zusammensetzung der Ausschüttung im Sinne des Abs. 1 und der ausschüttungsgleichen Erträge im Sinne der Z 1 und die zur Ermittlung der Höhe der Kapitalertragsteuer sowie der Anpassungen der Anschaffungskosten gemäß Abs. 3 erforderlichen steuerrelevanten Daten sind an die Meldestelle gemäß § 23 KMG 2019 durch einen steuerlichen Vertreter zu übermitteln. Die Meldestelle hat anhand dieser Daten entsprechend den gesetzlichen Bestimmungen die steuerliche Behandlung zu ermitteln und die so ermittelten steuerlichen Werte in geeigneter Form zu veröffentlichen. § 23 Abs. 1 letzter Satz KMG 2019 ist auf diese Tätigkeit der Meldestelle analog anzuwenden.
   - b) Als steuerlicher Vertreter kann nur ein inländischer Wirtschaftstreuhänder oder eine Person bestellt werden, die vergleichbare fachliche Qualifikationen nachweist. Lehnt die Meldestelle einen steuerlichen Vertreter wegen Zweifel an der Vergleichbarkeit der Qualifikation ab, entscheidet der Bundesminister für Finanzen.
   - c) Der Bundesminister für Finanzen wird ermächtigt,
     - aa) die Frist für die Übermittlung an die Meldestelle, unter Berücksichtigung der für Jahresberichte maßgeblichen Fristen,
