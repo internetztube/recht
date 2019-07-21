@@ -13,28 +13,28 @@ language_status: "official"
 # Alternativfinanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40204660","since":"2018-08-01","amended_by":"BGBl. I Nr. 48/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40216181","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Allgemeine Bestimmungen**
-§ 1. (1) Dieses Bundesgesetz regelt die Zulässigkeit der Finanzierung durch ein öffentliches Angebot über Wertpapiere oder Veranlagungen im Rahmen der Ausnahme zur Prospektpflicht gemäß § 3 Abs. 1 Z 10 des Kapitalmarktgesetzes – KMG, BGBl. Nr. 625/1991.
+§ 1. (1) Dieses Bundesgesetz regelt die Zulässigkeit der Finanzierung durch ein öffentliches Angebot über Wertpapiere oder Veranlagungen im Rahmen der Ausnahme zur Prospektpflicht gemäß § 3 Abs. 1 Z 3 und § 12 Abs. 2 des Kapitalmarktgesetzes 2019 – KMG 2019, BGBl. I Nr. 62/2019.
 (2) Bei Emissionen im Anwendungsbereich dieses Bundesgesetzes darf insbesondere nicht gegen § 1 Abs. 1 Z 1 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, oder gegen § 3 Abs. 5 Z 4 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, verstoßen werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40204661","since":"2018-08-01","amended_by":"BGBl. I Nr. 48/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40216182","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
-- 1. öffentliches Angebot: ein öffentliches Angebot gemäß § 1 Abs. 1 Z 1 KMG;
-- 1a. Emittent: ein Rechtsträger gemäß § 1 Abs. 1 Z 2 KMG;
-- 2. Veranlagungen: Vermögensrechte gemäß § 1 Abs. 1 Z 3 KMG;
-- 3. Wertpapiere: übertragbare Wertpapiere gemäß § 1 Abs. 1 Z 4 KMG;
+- 1. öffentliches Angebot: ein öffentliches Angebot gemäß § 1 Abs. 1 Z 1 KMG 2019 von Wertpapieren gemäß § 1 Abs. 1 Z 4 KMG 2019 oder von Veranlagungen gemäß § 1 Abs. 1 Z 3 KMG 2019;
+- 1a. Emittent: ein Rechtsträger, der Wertpapiere oder Veranlagungen begibt oder zu begeben beabsichtigt;
+- 2. Veranlagungen: Vermögensrechte gemäß § 1 Abs. 1 Z 3 KMG 2019;
+- 3. Wertpapiere: übertragbare Wertpapiere gemäß § 1 Abs. 1 Z 4 KMG 2019;
 - 4. Anleger: natürliche oder juristische Person, die Wertpapiere oder Veranlagungen erwirbt oder dies beabsichtigt;
 - 5. Internetplattform: Website, auf der Wertpapiere oder Veranlagungen zwischen Emittenten und Anlegern vermittelt werden;
 - 6. Betreiber einer Internetplattform: natürliche oder juristische Person, die eine Internetplattform gemäß Z 5 betreibt;
 - 7. dauerhafter Datenträger: jedes Medium, das es Anlegern gestattet, Informationen derart zu speichern, dass sie diese in der Folge für eine für die Zwecke der Informationen angemessene Dauer einsehen können und das die unveränderte Wiedergabe der gespeicherten Informationen ermöglicht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40204662","since":"2018-08-01","amended_by":"BGBl. I Nr. 48/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40216183","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Anwendungsbereich**
 § 3. (1) Emittenten sind unbeschadet anderer bundesgesetzlicher Regelungen berechtigt, Wertpapiere oder Veranlagungen nach den Bestimmungen dieses Bundesgesetzes auszugeben, sofern die geplante Emission nicht dazu führen kann, dass
@@ -42,11 +42,11 @@ language_status: "official"
 - 2. der aushaftende Betrag aller durch die Ausgabe von Veranlagungen nach diesem Bundesgesetz entgegengenommenen Gelder über einen Betrachtungszeitraum von sieben Jahren insgesamt den Betrag von fünf Millionen Euro übersteigt, oder
 - 3. der binnen zwölf Monaten durch die Ausgabe von Wertpapieren oder Veranlagungen emittierte Gesamtgegenwert in der Europäischen Union fünf Millionen Euro erreicht oder übersteigt. Dabei sind einzurechnen:
   - a) Angebote nach diesem Bundesgesetz;
-  - b) Angebote unter vereinfachtem Prospekt nach § 7 Abs. 8a KMG;
+  - b) Angebote unter vereinfachtem Prospekt nach § 5 Abs. 3 KMG 2019 sowie Angebote unter vereinfachtem Prospekt nach § 12 Abs. 3 KMG 2019;
   - c) Angebote von Wertpapieren, die in anderen Mitgliedstaaten der Europäischen Union gemäß Art. 3 Abs. 2 lit. b der Verordnung (EU) 2017/1129 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG, ABl. Nr. L 168 vom 30.06.2017 S. 12, prospektfrei begeben werden.
 Dies gilt unbeschadet der Anwendung der Z 1 für Wertpapiere.
-(2) Auf Emittenten, die freiwillig einen Prospekt gemäß § 7 Abs. 8 oder 8a KMG erstellen, ist nicht dieses Bundesgesetz, sondern das KMG anzuwenden.
-(3) Die in § 3 Abs. 1 Z 1 bis 9 sowie Z 11 bis 14 KMG genannten Ausnahmen von der Prospektpflicht gelten auch für den Anwendungsbereich dieses Bundesgesetzes.
+(2) Auf eine Emission, für die der Emittent freiwillig einen Prospekt gemäß KMG 2019 oder gemäß Verordnung (EU) 2017/1129 erstellt, ist nicht dieses Bundesgesetz, sondern das KMG 2019 und – im Falle eines Prospekts nach der Verordnung (EU) 2017/1129 – die Verordnung (EU) 2017/1129 anzuwenden.
+(3) Die in § 2 Abs. 3, § 3 Abs. 1 Z 1, 2, 4 und 5 KMG 2019 genannten Ausnahmen von der Prospektpflicht sowie die in Art. 1 Abs. 2 und 4 der Verordnung (EU) 2017/1129 genannten Ausnahmen gelten auch für den Anwendungsbereich dieses Bundesgesetzes.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40204668","since":"2018-08-01","amended_by":"BGBl. I Nr. 48/2018"} -->
@@ -66,7 +66,7 @@ Dies gilt unbeschadet der Anwendung der Z 1 für Wertpapiere.
 § 3b. Der Bundesminister für Digitalisierung und Wirtschaftsstandort hat im Einvernehmen mit dem Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz eine Verordnung über die von Emittenten zur Verfügung zu stellenden Informationen zu erlassen. Diese hat ein Informationsblatt zu enthalten, das Art und Reihenfolge der Informationen regelt, die vom Emittenten zur Verfügung zu stellen sind und insbesondere Angaben über den Emittenten, Angaben über die angebotenen Wertpapiere oder Veranlagungen sowie sonstige Angaben, die insbesondere dem Schutz der Anleger dienen, anführt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40204663","since":"2018-08-01","amended_by":"BGBl. I Nr. 48/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40216184","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Besondere Anforderungen an den Emittenten**
 § 4. (1) Emittenten haben für ein öffentliches Angebot, das dazu führen kann, dass der binnen zwölf Monaten durch die Ausgabe von Wertpapieren oder Veranlagungen nach diesem Bundesgesetz emittierte Gesamtgegenwert 250 000 Euro übersteigt, die in Z 1 bis 4 genannten Informationen gleichzeitig mit dem Angebot auf ihrer Website auf einem dauerhaften Datenträger zu veröffentlichen, es sei denn, das Angebot erfolgt ausschließlich über eine Internetplattform:
@@ -80,7 +80,7 @@ Der Emittent darf für den Zugang zu den Informationen nach Z 1 und 4 weder eine
 (4) Bis zum Endes des Angebotszeitraums hat der Emittent die in dem in Abs. 1 Z 1 genannten Informationsblatt enthaltenen Informationen regelmäßig zu überprüfen und Änderungen unverzüglich zur Verfügung zu stellen. Ebenso hat er Änderungen der in Abs. 1 Z 2 bis 4 genannten Dokumente unverzüglich zur Verfügung zu stellen.
 (5) Emittenten haben, ausgenommen im Fall der ausschließlichen Nutzung einer Internetplattform, die Bestimmungen über Maßnahmen zur Verhinderung der Geldwäsche und der Terrorismusfinanzierung gemäß den §§ 365m bis 365z der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, in Bezug auf Anleger einzuhalten, sofern die Finanzierung nicht durch Ausgabe von Wertpapieren erfolgt, die in Form einer Sammelurkunde verbrieft sind.
 (6) Emittenten haben, ausgenommen im Fall der ausschließlichen Nutzung einer Internetplattform, beim Abschluss eines Vertrages über ein Wertpapier oder eine Veranlagung die Identitäten der Anleger festzustellen.
-(7) Hat ein Anleger, der Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG ist, nicht vor Abgabe seiner Vertragserklärung die Informationen gemäß Abs. 1 Z 1 bis 4 erhalten, kann er von seinem Angebot oder vom Vertrag zurücktreten. Das Rücktrittsrecht erlischt mit Ablauf von zwei Wochen nach dem Tag, an dem der Anleger die fehlenden Informationen erhalten hat und er über sein Rücktrittsrecht belehrt worden ist. Im Übrigen gelten für das Rücktrittsrecht des Verbrauchers die Bestimmungen des § 5 Abs. 3, 5 und 6 KMG sinngemäß. Die Erfüllung der Pflichten dieses Bundesgesetzes entbindet nicht von der Einhaltung anderer bundesgesetzlicher Vorschriften zum Schutz der Verbraucher.
+(7) Hat ein Anleger, der Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG ist, nicht vor Abgabe seiner Vertragserklärung die Informationen gemäß Abs. 1 Z 1 bis 4 erhalten, kann er von seinem Angebot oder vom Vertrag zurücktreten. Das Rücktrittsrecht erlischt mit Ablauf von zwei Wochen nach dem Tag, an dem der Anleger die fehlenden Informationen erhalten hat und er über sein Rücktrittsrecht belehrt worden ist. Im Übrigen gelten für das Rücktrittsrecht des Verbrauchers die Bestimmungen des § 21 Abs. 3, 5 und 6 KMG 2019 sinngemäß. Die Erfüllung der Pflichten dieses Bundesgesetzes entbindet nicht von der Einhaltung anderer bundesgesetzlicher Vorschriften zum Schutz der Verbraucher.
 (8) Werbeanzeigen betreffend Wertpapiere oder Veranlagungen müssen als solche klar erkennbar sein. Die darin enthaltenen Angaben dürfen nicht unrichtig oder irreführend sein, darüber hinaus dürfen sie nicht im Widerspruch zu den Informationen gemäß Abs. 1 Z 1 bis 4 und Abs. 4 stehen.
 (9) Sofern keine Prüfung gemäß § 5 Abs. 4 zweiter Satz erfolgt, sind die vom Emittenten gemäß Abs. 1 Z 1 bereitgestellten Informationen von einem Wirtschaftstreuhänder, einem in die Liste einer Rechtsanwaltskammer eingetragenen Rechtsanwalt, einem Notar, einer Wirtschaftskammer, einem Unternehmensberater, einem gewerblichen Vermögensberater oder im Fall von Geschäftsanteilen an einer Genossenschaft vom zuständigen Revisionsverband hinsichtlich ihrer Vollständigkeit, Verständlichkeit und Kohärenz mit den Informationen nach Abs. 1 Z 2 bis 4 zu prüfen. Sofern diese Kriterien erfüllt sind, ist über die erfolgte Prüfung eine Bestätigung auszustellen. Der Prüfer darf keinem Interessenkonflikt unterliegen, insbesondere in Bezug auf Auftragsverhältnisse zum Emittenten.
 
