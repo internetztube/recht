@@ -135,7 +135,7 @@ Der Emittent darf für den Zugang zu den Informationen nach Z 1 und 4 weder eine
 (2) Im Übrigen ist mit der Vollziehung dieses Bundesgesetzes der Bundesminister für Digitalisierung und Wirtschaftsstandort betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40204667","since":"2018-08-01","amended_by":"BGBl. I Nr. 48/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40216185","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt mit dem ersten Tag des der Kundmachung folgenden Monats in Kraft.
@@ -143,6 +143,7 @@ Der Emittent darf für den Zugang zu den Informationen nach Z 1 und 4 weder eine
 (3) § 1 Abs. 2, § 5 Abs. 1 und § 5 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
 (4) § 1 Abs. 2 und § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 treten mit 1. Juni 2018 in Kraft.
 (5) § 1, § 2 Z 1 bis 5, §§ 3 bis 6, § 8a und § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2018, treten mit Ablauf des Tages der Kundmachung in Kraft.
+(6) § 1 Abs. 1, § 2 Z 1 bis 3, § 3 Abs. 1 Z 3 lit. b, Abs. 2 und 3 und § 4 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 treten mit 21. Juli 2019 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40200697","since":"2018-04-25"} -->
