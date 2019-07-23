@@ -2701,7 +2701,7 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 § 166. Mit der Vollziehung dieses Bundesgesetzes ist bezüglich der Befreiung von Gebühren nach dem GGG 1984 der Bundesminister für Justiz, hinsichtlich § 32 Abs. 4, § 59, § 60, § 117, § 118 Abs. 5 und § 119 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40203218","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 167","id":"NOR40216202","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Inkrafttreten**
 § 167. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2015 in Kraft.
@@ -2710,6 +2710,7 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 (4) Das Inhaltsverzeichnis hinsichtlich des § 4a sowie § 4a samt Überschrift und § 84 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft.
 (5) § 2 Z 3, § 2 Z 107, § 51 Abs. 1 Z 1, § 58 Abs. 1 Z 13, § 58 Abs. 3 Z 3, § 75 Abs. 7, § 80 Abs. 1, § 81 Abs. 1, § 84 Abs. 3, § 84 Abs. 1, 4, 9 und 10 bis 12, § 88 Abs. 2, § 89 Abs. 4, § 96 Abs. 2, § 97 Abs. 1, § 116 Abs. 6 Z 4, § 120 Abs. 1 Z 9, § 152 Abs. 2 Z 4 und § 153 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 153 Abs. 5, § 154 samt Überschrift und § 158b Abs. 3 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 (6) Das Inhaltsverzeichnis zu § 133 (Anm.: richtig: § 131), § 2 Z 49a, § 90 Abs. 1 Z 5 und § 131 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 treten mit 30. Juni 2018 in Kraft.
+(7) § 97 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 tritt mit 21. Juli 2019 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195726","since":"2017-07-27"} -->
