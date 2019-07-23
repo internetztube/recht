@@ -1996,7 +1996,7 @@ in der gemäß § 142 Abs. 1 Z 4 angefertigten Übersetzung in die Amtssprache o
 (2) Die Häufigkeit der Veröffentlichung der Ausgabe-, Verkaufs- oder Rücknahmepreise für die OGAW-Anteile richtet sich nach den Rechts- und Verwaltungsvorschriften des Herkunftmitgliedstaats des OGAW.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40185948","since":"2016-10-13","amended_by":"BGBl. I Nr. 73/2016"} -->
+<!-- {"label":"§ 143","id":"NOR40216227","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **5. Hauptstück**
 **Aufsicht und Europäische und Internationale Zusammenarbeit**
@@ -2009,7 +2009,7 @@ in der gemäß § 142 Abs. 1 Z 4 angefertigten Übersetzung in die Amtssprache o
 - 4. die Einhaltung der §§ 10 bis 35 durch Zweigstellen von Verwaltungsgesellschaften aus anderen Mitgliedstaaten gemäß § 36; und
 - 5. die Einhaltung der §§ 141 und 142 und der dort genannten Bestimmungen durch OGAW gemäß § 140 und durch deren Verwaltungsgesellschaften;
 zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktionsfähigen Finanzmarkt und die Finanzmarktstabilität Bedacht zu nehmen.
-(2) § 12 KMG betreffend die Aufgaben der Meldestelle gilt auch für den Anwendungsbereich dieses Bundesgesetzes.
+(2) § 23 KMG 2019 betreffend die Aufgaben der Meldestelle gilt auch für den Anwendungsbereich dieses Bundesgesetzes.
 (3) Die FMA und die Oesterreichische Nationalbank arbeiten zur wirksamen Erfüllung ihrer jeweiligen Aufgaben nach Maßgabe des BWG und dieses Bundesgesetzes zusammen.
 (4) Bei der Zusammenarbeit mit anderen Behörden ist § 72 BWG anzuwenden.
 
@@ -2753,7 +2753,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40214235","since":"2019-05-29","amended_by":"BGBl. I Nr. 46/2019"} -->
+<!-- {"label":"§ 200","id":"NOR40216230","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2786,6 +2786,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 (25) § 10 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2018 tritt mit 1. September 2018 in Kraft.
 (26) Das Inhaltsverzeichnis zu § 84a, § 84a samt Überschrift, § 166 Abs. 2 und § 196 Abs. 2 Z 21 und 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2018 treten mit 1. Jänner 2019 in Kraft.
 (27) § 53 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 tritt mit 1. Juli 2019 in Kraft.
+(28) § 3 Abs. 1, § 63 Abs. 1, § 65 Abs. 1, § 95 Abs. 4, § 115 Abs. 2, § 129 Abs. 2, § 131 Abs. 7, § 137 Abs. 1 und 2, § 142 Abs. 1 Z 3, § 145 Abs. 1 Z 9, Abs. 2 Z 3 lit. d und Abs. 4 und § 186 Abs. 2 Z 2 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 treten mit 21. Juli 2019 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40200808","since":"2018-04-25"} -->
