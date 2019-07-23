@@ -62,7 +62,7 @@ Ausspielungen nach diesem Absatz dürfen nur an ortsfesten Veranstaltungsorten u
 Eine Ausspielung mit Kartenspielen in Turnierform zum bloßen Zeitvertreib ist ab 1. Jänner 2011 vor ihrer Durchführung dem Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel in elektronischem Weg anzuzeigen. Der Bundesminister für Finanzen kann dabei im Verordnungsweg nähere Details der elektronischen Übermittlung regeln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40189734","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40216614","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Landesausspielungen mit Glücksspielautomaten**
 § 5. (1) Landesausspielungen mit Glücksspielautomaten sind Ausspielungen nach § 2 Abs. 3 an ortsfesten, öffentlich zugänglichen Betriebsstätten unter Einhaltung ordnungspolitischer Mindestanforderungen an Bewilligungswerber (Abs. 2) sowie besonderer Begleitmaßnahmen der Spielsuchtvorbeugung (Abs. 3 bis 5), der Geldwäschevorbeugung (Abs. 6) und der Aufsicht (Abs. 7)
@@ -114,7 +114,7 @@ Dabei darf ein höchstzulässiges Verhältnis von einem Glücksspielautomat pro 
   - 5. eine Einsatz- oder Gewinnsteigerung oder Vervielfachung über den Höchsteinsatz nach Z 1 oder Höchstgewinn nach Z 2 mit vor oder nach dem Spiel oder während des Spieles durchgeführter Begleitspiele nicht möglich ist;
   - 6. keine Jackpots ausgespielt werden und
   - 7. das Spielen auf Glücksspielautomaten in Einzelaufstellung nur höchstens für drei Stunden je Spielteilnehmer innerhalb von 24 Stunden möglich ist (höchstzulässige Tagesspieldauer).
-(6) Als Maßnahmen zur Vorbeugung gegen Geldwäscherei und Terrorismusfinanzierung sind in Fällen von Automatensalons und in Fällen der Einzelaufstellung zumindest die sinngemäße Einhaltung der Bestimmungen des § 31c Abs. 1, 2 und 4 sowie die Aufsicht nach einem risikobasierten Ansatz im Sinne der Bestimmungen des § 25 Abs. 2 FM-GwG vorzusehen.
+(6) Als Maßnahmen zur Vorbeugung gegen Geldwäscherei und Terrorismusfinanzierung sind in Fällen von Automatensalons und in Fällen der Einzelaufstellung zumindest die sinngemäße Einhaltung der Bestimmungen des § 31c Abs. 1, 2 und 4 sowie die Aufsicht nach einem risikobasierten Ansatz im Sinne der Bestimmungen des § 8 Abs. 5, § 9 Abs. 4, § 9a Abs. 2 bis 5, § 18, § 19 Abs. 3, § 24 Abs. 5, § 25 Abs. 2, 5 bis 10, § 26, § 31 Abs. 1, 2 und 3 Z 1, § 32, § 33, § 37, § 38, § 40 Abs. 2 bis 4 FM-GwG vorzusehen.
 (7) Als Aufsicht sichernde Maßnahmen sind zumindest vorzusehen
 - 1. eine über einen Zentralcomputer vernetzt durchgeführte Abrechnung von Glücksspielautomaten und die Sicherstellung der verpflichtenden elektronischen Anbindung an die Bundesrechenzentrum GmbH gemäß § 2 Abs. 3;
 - 2. dass in Automatensalons und an Standorten mit Einzelaufstellung keine anderen Glücksspiele als solche des Bewilligungsinhabers im Sinne dieser Bestimmung angeboten werden dürfen;
@@ -127,6 +127,7 @@ Dabei darf ein höchstzulässiges Verhältnis von einem Glücksspielautomat pro 
 - 9. die (sinngemäße) Einhaltung der Bestimmungen der §§ 31b, 51 sowie 56 Abs. 1 GSpG;
 - 10. eine Parteistellung des Bundesministers für Finanzen in allen Angelegenheiten des § 5.
 (8) Bei Verstoß eines Bewilligungsinhabers gegen die oben genannten Verpflichtungen sowie gegen die Verpflichtungen aus der elektronischen Datenübermittlung nach § 2 Abs. 3 kann der Bundesminister für Finanzen einen Antrag auf die Verhängung von Sanktionen im Sinne des § 23 durch die Landesbehörde stellen.
+(9) § 19 Abs. 1 FM-GwG gilt sinngemäß für Bewilligungsinhaber von Landesausspielungen mit Glücksspielautomaten und Wettunternehmer sowie deren Beschäftigte.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40119828","since":"2010-07-20","amended_by":"BGBl. I Nr. 54/2010"} -->
@@ -290,7 +291,7 @@ Die Errichtung einer inländischen Kapitalgesellschaft zur Ausübung der Konzess
 Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erforderliche Geschäftstüchtigkeit, die Verfügung über voll entsprechende Geschäftsräumlichkeiten sowie die günstige örtliche Lage Bedacht zu nehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40189738","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 17","id":"NOR40216615","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Konzessionsabgabe**
 § 17. (1) Der Konzessionär hat für die Überlassung des Rechts zur Durchführung der Glücksspiele eine Konzessionsabgabe zu entrichten.
@@ -305,7 +306,7 @@ Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erfo
 - 5. für Nummernlotterien .............. 17,5 vH;
 - 6. für Bingo und Keno ................. 27,5 vH;
 - 7. für Elektronische Lotterien, ausgenommen Elektronische Lotterien über Video Lotterie Terminals nach § 12a Abs. 2 ............ 40 vH.
-(4) Für die Erhebung der Konzessionsabgabe ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zuständig. Das Finanzamt ist unbeschadet der Befugnisse, die ihm nach der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, in der jeweils geltenden Fassung, zustehen, berechtigt, den Betrieb des Konzessionärs zu überwachen. Insbesondere dürfen Organe des Finanzamtes zu Überwachungszwecken die Räume des Konzessionärs betreten. Der Konzessionär ist verpflichtet, solche Überwachungsmaßnahmen zu dulden. Die mit der Vornahme der Überwachungsmaßnahmen beauftragten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person und darüber auszuweisen, dass sie zur Vornahme der Überwachungsmaßnahmen berechtigt sind. Die Kosten der Überwachung trägt der Konzessionär; das Finanzamt hat den monatlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß der WFA-Finanzielle-Auswirkungen-Verordnung (WFA-FinAV), BGBl. II Nr. 490/2012, in der Fassung der Kundmachung BGBl. II Nr. 81/2016, mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Kalendermonates zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
+(4) Für die Erhebung der Konzessionsabgabe ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zuständig. Das Finanzamt ist unbeschadet der Befugnisse, die ihm nach der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, in der jeweils geltenden Fassung, zustehen, berechtigt, den Betrieb des Konzessionärs zu überwachen. Insbesondere dürfen Organe des Finanzamtes zu Überwachungszwecken die Räume des Konzessionärs betreten. Der Konzessionär ist verpflichtet, solche Überwachungsmaßnahmen zu dulden. Die mit der Vornahme der Überwachungsmaßnahmen beauftragten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person und darüber auszuweisen, dass sie zur Vornahme der Überwachungsmaßnahmen berechtigt sind. Die Kosten der Überwachung trägt der Konzessionär; das Finanzamt hat den monatlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß der WFA-Finanzielle-Auswirkungen-Verordnung (WFA-FinAV), BGBl. II Nr. 490/2012, in der Fassung der Kundmachung BGBl. II Nr. 78/2019, mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Kalendermonates zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
 (5) Die Konzessionsabgabe ist jeweils am 20. des der Leistung der Einsätze folgenden Kalendermonats fällig; bei Sofortlotterien berechnet sich die Frist ab dem Zeitpunkt, in dem im Verhältnis zwischen Konzessionär und Vertriebsstelle die Abrechenbarkeit der geleisteten Einsätze eingetreten ist. Bis zum Zeitpunkt der Fälligkeit hat der Konzessionär über die abzuführenden Beträge an Konzessionsabgabe dem zuständigen Finanzamt eine Abrechnung vorzulegen. Dieser Abrechnung sind Unterlagen anzuschließen, die eine Überprüfung der Wetteinsätze oder Spieleinsätze der Glücksspiele während des Abrechnungszeitraumes gewährleisten. Die Abrechnung gilt als Abgabenerklärung. Der Konzessionär hat darüber hinaus bis zum 15. März des Folgejahres für das abgelaufene Kalenderjahr eine Steuererklärung abzugeben, die alle in diesem Kalenderjahr endenden Veranlagungszeiträume zu erfassen hat. Diese Erklärung gilt als Jahresabgabenerklärung.
 (6) Der Konzessionär trägt die Glücksspielabgabe nach § 57 für die durchgeführten Glücksspiele.
 (7) Der Konzessionär sorgt für die generelle mediale Unterstützung. Zur Erlangung dieser medialen Unterstützungsleistungen kann der Konzessionär privatrechtliche Vereinbarungen mit öffentlichen und privaten Medienpartnern sowie gemeinnützigen Organisationen abschließen.
@@ -322,16 +323,16 @@ Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erfo
 (6) Bei der Feststellung der Stimmrechte hinsichtlich Abs. 1 ist § 130 Abs. 2 bis 4 in Verbindung mit § 133 und § 134 Abs. 2 und 3 BörseG 2018, in der jeweils geltenden Fassung, anzuwenden. Stimmrechte oder Kapitalanteile, die Wertpapierfirmen oder Kreditinstitute infolge einer Übernahme der Emission von Finanzinstrumenten oder Platzierung von Finanzinstrumenten mit fester Übernahmeverpflichtung gemäß § 1 Z 3 lit. f des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, in der jeweils geltenden Fassung, halten, sind insoweit nicht zu berücksichtigen und unterliegen auch nicht der glücksspielrechtlichen Genehmigungspflicht, wenn diese Rechte nicht ausgeübt oder anderweitig benutzt werden, um in die Geschäftsführung des Emittenten einzugreifen, und innerhalb eines Jahres nach dem Zeitpunkt des Erwerbs veräußert werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40189743","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40216616","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Aufsicht**
-§ 19. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes oder des Konzessionsbescheides oder sonstiger Bescheide oder Verordnungen, die auf Grund dieses Bundesgesetzes erlassen worden sind, zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen in die Bücher und Schriften des Konzessionärs Einsicht nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich nachzukommen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; der Bundesminister für Finanzen hat den jährlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß der WFA-FinAV, BGBl. II Nr. 490/2012, in der Fassung der Kundmachung BGBl. II Nr. 81/2016, mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Quartals zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
+§ 19. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes oder des Konzessionsbescheides oder sonstiger Bescheide oder Verordnungen, die auf Grund dieses Bundesgesetzes erlassen worden sind, zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen in die Bücher und Schriften des Konzessionärs Einsicht nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich nachzukommen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; der Bundesminister für Finanzen hat den jährlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß der WFA-FinAV, BGBl. II Nr. 490/2012, in der Fassung der Kundmachung BGBl. II Nr. 78/2019, mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Quartals zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
 (2) Zur Ausübung seines Aufsichtsrechtes hat der Bundesminister für Finanzen unbeschadet des Abs. 1 beim Konzessionär einen Staatskommissär und dessen Stellvertreter zu bestellen. § 76 BWG in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 (3) Ein Mitglied des Aufsichtsrates der Gesellschaft des Konzessionärs ist über Vorschlag des Bundesministers für Finanzen zu bestellen. Ein weiteres Mitglied des Aufsichtsrates der Gesellschaft des Konzessionärs ist über Vorschlag der Österreichischen Bundes-Sportorganisation zu bestellen.
 (4) Der geprüfte Jahresabschluß, Lagebericht, Konzernabschluß und Konzernlagebericht sowie der Prüfungsbericht über den Jahresabschluß, Lagebericht, Konzernabschluß und Konzernlagebericht sind vom Konzessionär längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen vorzulegen.
 (5) Der Konzessionär hat den öffentlichen Notar nach § 16 Abs. 10 und 11 spätestens zwei Monate vor Ablauf eines Kalenderjahres nach vorheriger Anzeige der beabsichtigten Bestellung an den Bundesminister für Finanzen für das folgende Kalenderjahr zu bestellen. Der bestellte öffentliche Notar hat dem Bundesminister für Finanzen bis spätestens zwei Monate nach Ablauf des Kalenderjahres, für das er bestellt wurde, über die Ergebnisse seiner Überprüfungen zu berichten. Der Bundesminister für Finanzen kann die Bestellung nach dem ersten Satz untersagen, wenn eine ordnungsgemäße Aufsicht und Überwachung durch den zur Bestellung vorgesehenen öffentlichen Notar nicht gewährleistet erscheint.
 (6) Der Bundesminister für Finanzen kann im Rahmen seines Aufsichtsrechtes Bescheide erlassen.
-(7) Der Bundesminister für Finanzen hat bei der Aufsicht nach Abs. 1 zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung die Bestimmungen der §§ 18 und 25 Abs. 2, 5 und 6 sowie §§ 26 und 27 FM-GwG sinngemäß anzuwenden.
+(7) Der Bundesminister für Finanzen hat bei der Aufsicht nach Abs. 1 zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung die Bestimmungen der § 8 Abs. 5, § 9 Abs. 4, § 9a Abs. 2 bis 5, § 18, § 19 Abs. 3, § 24 Abs. 5, § 25 Abs. 2 und 5 bis 10, § 26, § 31 Abs. 1, 2 und 3 Z 1, § 32, § 33, § 37, § 38, § 40 Abs. 2 bis 4 FM-GwG sinngemäß anzuwenden.
 (8) Der Bundesminister für Finanzen hat bei der Ausübung seiner Aufgaben und Aufsichtsbefugnisse gemäß diesem Bundesgesetz nach einem risikobasierten Ansatz vorzugehen. Er hat
 - 1. die im Inland bestehenden Risiken der Geldwäscherei und Terrorismusfinanzierung zu analysieren und zu bewerten,
 - 2. sich hinsichtlich der Häufigkeit und Intensität von Prüfungen vor Ort und außerhalb der Räumlichkeiten des Konzessionärs an dessen Risikoprofil und den im Inland vorhandenen Risiken von Geldwäscherei und Terrorismusfinanzierung zu orientieren,
@@ -419,12 +420,12 @@ Dieser Absatz regelt abschließend alle Ansprüche des Spielteilnehmers gegen di
 (Anm.: Abs. 6 bis 8 aufgehoben durch BGBl. I Nr. 118/2016)
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12050489","since":"1990-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40216617","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Besuchs- und Spielordnung**
 § 26. (1) Der Konzessionär hat für jede von ihm betriebene Spielbank eine Besuchs- und Spielordnung festzusetzen und diese in geeigneter Weise durch Anschlag den Besuchern zur Kenntnis zu bringen. Die Besuchs- und Spielordnung hat insbesondere zu enthalten:
 - 1. die näheren Spielregeln für die im Bewilligungsbescheid zugelassenen Glücksspiele sowie die Mindest- und Höchsteinsätze;
-- 2. die Bedingungen für den Eintritt in die Spielbank (Identitätsnachweis und Kontrolle der Besucher gemäß § 25);
+- 2. die Bedingungen für den Eintritt in die Spielbank (Identitätsnachweis gemäß § 31c und Kontrolle der Besucher gemäß § 25);
 - 3. die Spielzeiten und den Preis der Eintrittskarten.
 (2) Die Besuchs- und Spielordnung bedarf der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu versagen, wenn die Besuchs- und Spielordnung die Vorschriften dieses Bundesgesetzes verletzt oder durch sie eine dem Konzessionsbescheid entsprechende ordnungsgemäße Führung der Spielbank nicht zu erwarten ist.
 
@@ -446,11 +447,11 @@ Dieser Absatz regelt abschließend alle Ansprüche des Spielteilnehmers gegen di
 (3) Die Spielbankabgabe beträgt 30 vH.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40189749","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 29","id":"NOR40216618","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 § 29. (1) Die Spielbankabgabe ist am 15. des der Spieleinnahme folgenden zweiten Kalendermonats fällig.
 (2) Bis zum in Abs. 1 genannten Zeitpunkt hat der Konzessionär über die abzuführenden Beträge an Spielbankabgabe dem Finanzamt für Gebühren und Verkehrsteuern, ab 1. Jänner 2011 dem Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel, eine nach Spielbanken und Spielarten gegliederte Abrechnung vorzulegen. Diese Abrechnung gilt als Abgabenerklärung. Der Konzessionär hat bis zum 15. März des Folgejahres für das abgelaufene Kalenderjahr eine Steuererklärung abzugeben, die alle in diesem Kalenderjahr endenden Veranlagungszeiträume zu erfassen hat. Diese Erklärung gilt als Jahresabgabenerklärung.
-(3) Das Finanzamt ist unbeschadet der Befugnisse, die ihm nach der Bundesabgabenordnung, BGBl. Nr. 194/1961, in der jeweils geltenden Fassung, zustehen, berechtigt, den Betrieb der Spielbank zu überwachen. Insbesondere dürfen Organe des Finanzamtes zu Überwachungszwecken während der Spielzeit in den Räumen, in denen die Spiele stattfinden, anwesend sein. Der Konzessionär ist verpflichtet, solche Überwachungsmaßnahmen zu dulden. Die mit der Vornahme der Überwachungsmaßnahmen beauftragten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person und darüber auszuweisen, daß sie zur Vornahme der Überwachungsmaßnahmen berechtigt sind. Die Kosten der Überwachung trägt der Konzessionär; das Finanzamt hat den monatlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß der WFA-FinAV, BGBl. II Nr. 490/2012, in der Fassung der Kundmachung BGBl. II Nr. 81/2016, mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Kalendermonates zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
+(3) Das Finanzamt ist unbeschadet der Befugnisse, die ihm nach der Bundesabgabenordnung, BGBl. Nr. 194/1961, in der jeweils geltenden Fassung, zustehen, berechtigt, den Betrieb der Spielbank zu überwachen. Insbesondere dürfen Organe des Finanzamtes zu Überwachungszwecken während der Spielzeit in den Räumen, in denen die Spiele stattfinden, anwesend sein. Der Konzessionär ist verpflichtet, solche Überwachungsmaßnahmen zu dulden. Die mit der Vornahme der Überwachungsmaßnahmen beauftragten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person und darüber auszuweisen, daß sie zur Vornahme der Überwachungsmaßnahmen berechtigt sind. Die Kosten der Überwachung trägt der Konzessionär; das Finanzamt hat den monatlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß der WFA-FinAV, BGBl. II Nr. 490/2012, in der Fassung der Kundmachung BGBl. II Nr. 78/2019, mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Kalendermonates zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 54/2010)
 
 ## § 30
@@ -465,14 +466,14 @@ Dieser Absatz regelt abschließend alle Ansprüche des Spielteilnehmers gegen di
 (6) Bei der Feststellung der Stimmrechte hinsichtlich Abs. 1 ist § 130 Abs. 2 bis 4 in Verbindung mit § 133 und § 134 Abs. 2 und 3 BörseG 2018, in der jeweils geltenden Fassung, anzuwenden. Stimmrechte oder Kapitalanteile, die Wertpapierfirmen oder Kreditinstitute infolge einer Übernahme der Emission von Finanzinstrumenten oder Platzierung von Finanzinstrumenten mit fester Übernahmeverpflichtung gemäß § 1 Z 3 lit. f WAG 2018, in der jeweils geltenden Fassung, halten, sind insoweit nicht zu berücksichtigen und unterliegen auch nicht der glücksspielrechtlichen Genehmigungspflicht, wenn diese Rechte nicht ausgeübt oder anderweitig benutzt werden, um in die Geschäftsführung des Emittenten einzugreifen, und innerhalb eines Jahres nach dem Zeitpunkt des Erwerbs veräußert werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40189752","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 31","id":"NOR40216619","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Aufsicht**
-§ 31. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes oder des Konzessionsbescheides oder sonstiger Bescheide oder Verordnungen, die auf Grund dieses Bundesgesetzes erlassen worden sind, zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen auch in die Bücher und Schriften des Konzessionärs Einschau nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich zu entsprechen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; der Bundesminister für Finanzen hat den jährlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß der WFA-FinAV), BGBl. II Nr. 490/2012, in der Fassung der Kundmachung BGBl. II Nr. 81/2016, mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Kalenderjahres zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
+§ 31. (1) Der Bundesminister für Finanzen hat den Konzessionär auf die Einhaltung der Bestimmungen dieses Bundesgesetzes oder des Konzessionsbescheides oder sonstiger Bescheide oder Verordnungen, die auf Grund dieses Bundesgesetzes erlassen worden sind, zu überwachen. Zu diesem Zweck kann der Bundesminister für Finanzen auch in die Bücher und Schriften des Konzessionärs Einschau nehmen; er kann Überprüfungen an Ort und Stelle vornehmen oder durch Abschlußprüfer oder sonstige sachverständige Personen vornehmen lassen und vom Konzessionär Auskünfte über Geschäftsvorfälle, die Vorlage von Zwischenabschlüssen und von Ausweisen in bestimmter Form und Gliederung verlangen; solchen Verlangen hat der Konzessionär unverzüglich zu entsprechen. Organe und Personen, deren sich der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bedient, dürfen die Geschäftsräume des Konzessionärs betreten und haben sich zu Beginn der Amtshandlung unaufgefordert durch Vorlage eines schriftlichen Prüfungsauftrages auszuweisen. Die Kosten der Überwachung trägt der Konzessionär; der Bundesminister für Finanzen hat den jährlichen Personal- und Sachaufwand für die Überwachung des Konzessionärs gemäß der WFA-FinAV, BGBl. II Nr. 490/2012, in der Fassung der Kundmachung BGBl. II Nr. 78/2019, mit Bescheid zu bemessen und dem Konzessionär innerhalb von drei Monaten nach Ablauf jedes Kalenderjahres zur Zahlung innerhalb von 14 Tagen vorzuschreiben.
 (2) Der Bundesminister für Finanzen hat zur Ausübung seines Aufsichtsrechtes unbeschadet des Abs. 1 bei der Spielbankunternehmung einen Staatskommissär und dessen Stellvertreter zu bestellen. § 76 BWG in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 (3) Der geprüfte Jahresabschluß, Lagebericht, Konzernabschluß und Konzernlagebericht sowie der Prüfungsbericht über den Jahresabschluß, Lagebericht, Konzernabschluß und Konzernlagebericht sind vom Konzessionär längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen vorzulegen.
 (4) Der Bundesminister für Finanzen kann im Rahmen seines Aufsichtsrechtes Bescheide erlassen.
-(5) Der Bundesminister für Finanzen hat bei der Aufsicht nach Abs. 1 zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung die Bestimmungen der §§ 18 und 25 Abs. 2, 5 und 6 sowie §§ 26 und 27 FM-GwG sinngemäß anzuwenden.
+(5) Der Bundesminister für Finanzen hat bei der Aufsicht nach Abs. 1 zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung die Bestimmungen der § 8 Abs. 5, § 9 Abs. 4, § 9a Abs. 2 bis 5, § 18, § 19 Abs. 3, § 24 Abs. 5, § 25 Abs. 2 und 5 bis 10, § 26, § 31 Abs. 1, 2 und 3 Z 1, § 32, § 33, § 37, § 38, § 40 Abs. 2 bis 4 FM-GwG sinngemäß anzuwenden.
 (6) Der Bundesminister für Finanzen hat bei der Ausübung seiner Aufgaben und Aufsichtsbefugnisse gemäß diesem Bundesgesetz nach einem risikobasierten Ansatz vorzugehen. Er hat
 - 1. die im Inland bestehenden Risiken der Geldwäscherei und Terrorismusfinanzierung zu analysieren und zu bewerten,
 - 2. sich hinsichtlich der Häufigkeit und Intensität von Prüfungen vor Ort und außerhalb der Räumlichkeiten der Konzessionäre an deren Risikoprofil und den im Inland vorhandenen Risiken von Geldwäscherei und Terrorismusfinanzierung zu orientieren,
@@ -512,21 +513,23 @@ Dieser Absatz regelt abschließend alle Ansprüche des Spielteilnehmers gegen di
 (9) Jede Änderung in der Person der Geschäftsleiter und Aufsichtsratsmitglieder ist dem Bundesminister für Finanzen unverzüglich schriftlich anzuzeigen. Zudem sind dem Bundesminister für Finanzen Änderungen in der Person der Geschäftsleiter oder der Person des Vorsitzenden des Aufsichtsrates sowie dessen Stellvertretung unter Bescheinigung der in Abs. 7 und 8 genannten Anforderungen schriftlich binnen zwei Wochen nachzureichen. Änderungen aller anderen genannten Personen sind auf Verlangen des Bundesministers für Finanzen unter Bescheinigung der in Abs. 7 und 8 genannten Anforderungen schriftlich binnen vier Wochen nach Einlangen des Verlangens der Behörde zu übermitteln. Treten Umstände auf, die darauf schließen lassen, dass die in Abs. 7 und 8 verlangte Zuverlässigkeit dieser Personen nicht gegeben ist, so kann der Bundesminister für Finanzen den Geschäftsleitern des Konzessionärs die Geschäftsführung oder aber die Ausübung des Stimmrechtes im Aufsichtsrat durch Bescheid ganz oder teilweise untersagen.
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40189757","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 31c","id":"NOR40216620","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
-§ 31c. (1) Die Konzessionäre nach den §§ 14 und 21 haben die potentiellen Risiken der Geldwäscherei und Terrorismusfinanzierung, denen ihr Unternehmen ausgesetzt ist, nach § 4 FM-GwG zu ermitteln, zu bewerten und aufzuzeichnen. Die Konzessionäre haben § 8 Abs. 1 bis 4 und § 9 Abs. 1 FM-GwG anzuwenden.
+**Verhinderung der Geldwäscherei und Terrorismusfinanzierung im Glücksspielmarkt**
+§ 31c. (1) Die Konzessionäre nach den §§ 14 und 21 haben die potentiellen Risiken der Geldwäscherei und Terrorismusfinanzierung, denen ihr Unternehmen ausgesetzt ist, nach § 4 FM-GwG zu ermitteln, zu bewerten und aufzuzeichnen. Die Konzessionäre haben § 8 Abs. 1 bis 4 und § 9 Abs. 1 und 2 sowie § 9a Abs. 1 FM-GwG anzuwenden.
 (2) Die Konzessionäre nach § 21 haben:
-- 1. stets die Sorgfaltspflichten nach § 6 Abs. 1 Z 1, Abs. 2 Z 1 und Abs. 3 FM-GwG (Identitätsfeststellung der Besucher) bei Besuch der Spielbank sowie die Bestimmungen der § 11 Abs. 1 Z 1, § 16 Abs. 1, 2 und 5, § 17, §§ 19 bis 23 und 40 FM-GwG anzuwenden;
+- 1. stets die Sorgfaltspflichten nach § 6 Abs. 1 Z 1, Abs. 2 Z 1 und Abs. 3 FM-GwG (Identitätsfeststellung der Besucher) bei Besuch der Spielbank sowie die Bestimmungen der § 2, § 5 Z 1 und 2 sowie 4 und 5, § 7 Abs. 5 bis 7, § 11 Abs. 1, 3 und 4, §§ 13 bis 15, § 16 Abs. 1, 2, 4 und 5, § 17, §§ 19 bis 21, § 23, § 24 Abs. 1 bis 4 und 6 sowie § 40 Abs. 1 FM-GwG anzuwenden und über Systeme zu verfügen, die es ihnen ermöglichen, auf eine Art und Weise, die die vertrauliche Behandlung der Anfragen sicherstellt, auf Anfragen der Geldwäschemeldestelle oder der Aufsichtsbehörde vollständig und rasch Auskunft darüber zu geben, ob sie mit bestimmten Personen eine Geschäftsbeziehung unterhalten oder während eines Zeitraums von fünf Jahren vor der Anfrage unterhalten haben, sowie über die Art dieser Geschäftsbeziehung (im Sinne des § 22 FM-GwG);
 - 2. wenn sich der Verdacht oder der berechtigte Grund zur Annahme ergibt, dass der Besucher der Spielbank nicht auf eigene Rechnung handelt, den Besucher aufzufordern, die Identität des Treugebers mit den gemäß § 6 Abs. 3 Schlussteil FM-GwG erforderlichen Mitteln nachzuweisen. Wird dieser Aufforderung nicht nachgekommen oder ist der Identitätsnachweis ungenügend, so ist der Besuch der Spielbank zu versagen und die Geldwäschemeldestelle (§ 2 Z 14 FM-GwG) in Kenntnis zu setzen;
 - 3. bei Spielbankbesuchern aus einem Drittland mit hohem Risiko gemäß Art. 9 Abs. 2 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S 73, (§ 2 Z 16 FM-GwG) die Bestimmungen des § 9 Abs. 1 FM-GwG anzuwenden;
-- 4. bei Wechslungen von Bargeld in Spielmarken oder umgekehrt sowie Einsätze in Höhe von EUR 2 000 oder mehr pro Spielbankbesucher und Spieltag oder ergibt sich dieser Betrag durch mehrere anscheinend zusammenhängende Vorgänge, die Bestimmungen des § 6 Abs. 1 Z 2 bis 5 FM-GwG anzuwenden;
-- 5. im Fall eines im Zuge der Risikoanalyse nach Abs. 1 festgestellten erhöhten Risikos die Bestimmungen des § 9 Abs. 3 FM-GwG (iVm Anlage III) anzuwenden;
+- 4. bei Wechslungen von Bargeld in Spielmarken oder umgekehrt sowie Einsätze in Höhe von EUR 2 000 oder mehr pro Spielbankbesucher und Spieltag oder ergibt sich dieser Betrag durch mehrere anscheinend zusammenhängende Vorgänge, die Bestimmungen des § 6 Abs. 1 Z 2 bis 7 FM-GwG anzuwenden;
+- 5. wenn die Risikoanalyse nach Abs. 1 für den Bereich der Spielbanken nach § 21 kein geringes Risiko ergibt, die Bestimmungen des § 9 Abs. 3 und § 9a Abs. 1 FM-GwG anzuwenden; die Anlagen I bis III des FM-GwG sind sinngemäß anzuwenden;
 - 6. im Fall von politisch exponierten Personen die Bestimmungen des § 11 FM-GwG anzuwenden.
 (3) Der Konzessionär nach § 14 hat:
-- 1. die Bestimmungen der § 11 Abs. 1 Z 1, § 16 Abs. 1, 2 und 5, § 17, der §§ 19 bis 23 und 40 FM-GwG anzuwenden;
-- 2. wenn die Risikoanalyse nach Abs. 1 für den Bereich der Elektronischen Lotterien nach § 12a Abs. 1 ein erhöhtes Risiko ergibt, die Bestimmungen des § 6 Abs. 1 Z 1, Abs. 2 Z 1 und Abs. 3 sowie des § 9 Abs. 3 FM-GwG (iVm Anlage III) anzuwenden;
+- 1. die Bestimmungen der § 2, § 7 Abs. 5 bis 7, § 11 Abs. 1, 3 und 4, §§ 13 bis 15, § 16 Abs. 1, 2, 4 und 5, § 17, §§ 19 bis 21, § 23, § 24 Abs. 1 bis 4 und 6 sowie § 40 Abs. 1 FM-GwG anzuwenden und über Systeme zu verfügen, die es ihnen ermöglichen, auf eine Art und Weise, die die vertrauliche Behandlung der Anfragen sicherstellt, auf Anfragen der Geldwäschemeldestelle oder der Aufsichtsbehörde vollständig und rasch Auskunft darüber zu geben, ob sie mit bestimmten Personen eine Geschäftsbeziehung unterhalten oder während eines Zeitraums von fünf Jahren vor der Anfrage unterhalten haben, sowie über die Art dieser Geschäftsbeziehung (im Sinne des § 22 FM-GwG);
+- 2. wenn die Risikoanalyse nach Abs. 1 für den Bereich der Bestimmten Lotterien nach §§ 6 bis 12 und § 12b sowie Elektronischen Lotterien nach § 12a Abs. 1 kein geringes Risiko ergibt, die Bestimmungen des § 5 Z 1 und 2 sowie 4 und 5, § 6 Abs. 1 Z 1, Abs. 2 Z 1 und Abs. 3 sowie des § 9 Abs. 3 und § 9a Abs. 1 FM-GwG anzuwenden; die Anlagen I bis III des FM-GwG sind sinngemäß anzuwenden;
 - 3. auf Elektronische Lotterien nach § 12a Abs. 2 die Bestimmungen des Abs. 2 anzuwenden.
 (4) Der Bundesminister für Finanzen hat den Konzessionären nach den §§ 14 und 21 Zugang zu aktuellen Informationen über Methoden der Geldwäscherei und der Terrorismusfinanzierung und über Anhaltspunkte zu verschaffen, an denen sich verdächtige Transaktionen erkennen lassen. Ebenso sorgt er dafür, dass eine zeitgerechte Rückmeldung in Bezug auf die Wirksamkeit von Verdachtsmeldungen bei Geldwäscherei oder Terrorismusfinanzierung und die daraufhin getroffenen Maßnahmen erfolgt, soweit dies praktikabel ist.
+(5) Der Bundesminister für Finanzen hat ein Hinweisgebersystem im Sinne des § 40 Abs. 1 bis 3 FM-GwG (Schutz von Hinweisgebern) zu errichten und kann dabei im Verordnungsweg nähere Details festlegen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40119841","since":"2010-07-20","amended_by":"BGBl. I Nr. 54/2010"} -->
@@ -636,10 +639,10 @@ Dieser Absatz regelt abschließend alle Ansprüche des Spielteilnehmers gegen di
 (2) Gewinnansprüche dürfen nur von den bei der Veranstaltung anwesenden Spielern angemeldet werden. Die Treffer sind in der Reihenfolge der Anmeldung der Gewinnansprüche gegen Einziehung der Tombolakarten zuzuerkennen. Sind in einer Zahlenkombination die Treffer verschiedenwertig oder werden mehr Gewinnansprüche angemeldet als Treffer für die Kombination vorgesehen sind, so ist durch eine Sonderverlosung zu entscheiden, wer von den anspruchsberechtigten Spielern die einzelnen Treffer erhält. Die nicht eingelösten Tombolakarten verbleiben den Spielern.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40189754","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 46","id":"NOR40216621","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 § 46. (1) Zum Zweck der Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes und des Bewilligungsbescheides durch den Veranstalter kann die Bewilligungsbehörde für Lotterien ohne Erwerbszweck eine Aufsicht im Bewilligungsbescheid bestellen. Das Aufsichtsorgan hat über das Ergebnis der Überwachung der Bewilligungsbehörde innerhalb eines Monats nach Durchführung der Lotterie zu berichten.
-(2) Die Überwachungskosten trägt der Veranstalter. Der Personal- und Sachaufwand der Überwachung ist gemäß der WFA-FinAV, BGBl. II Nr. 490/2012, in der Fassung der Kundmachung BGBl. II Nr. 81/2016, zu bemessen und dem Veranstalter innerhalb von drei Monaten nach Durchführung der Lotterie zur Zahlung innerhalb von 14 Tagen mit Bescheid vorzuschreiben.
+(2) Die Überwachungskosten trägt der Veranstalter. Der Personal- und Sachaufwand der Überwachung ist gemäß der WFA-FinAV, BGBl. II Nr. 490/2012, in der Fassung der Kundmachung BGBl. II Nr. 78/2019, zu bemessen und dem Veranstalter innerhalb von drei Monaten nach Durchführung der Lotterie zur Zahlung innerhalb von 14 Tagen mit Bescheid vorzuschreiben.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12050510","since":"1990-01-01"} -->
@@ -691,7 +694,7 @@ Dieser Absatz regelt abschließend alle Ansprüche des Spielteilnehmers gegen di
 - 7. in Ermittlungs- und Verwaltungsverfahren nach §§ 52 bis 54.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40189761","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 52","id":"NOR40216622","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Verwaltungsstrafbestimmungen**
 § 52. (1) Es begeht eine Verwaltungsübertretung und ist von der Behörde in den Fällen der Z 1 mit einer Geldstrafe von bis zu 60 000 Euro und in den Fällen der Z 2 bis 11 mit bis zu 22 000 Euro zu bestrafen,
@@ -702,7 +705,7 @@ Dieser Absatz regelt abschließend alle Ansprüche des Spielteilnehmers gegen di
 - 5. wer gegen eine Bestimmung der in § 2 Abs. 3, § 12a Abs. 4 und § 21 Abs. 10 vorgesehenen Verordnung, gegen die Auflageverpflichtung von Spielbeschreibungen, die Anzeigeverpflichtung gemäß § 4 Abs. 6 oder eine Duldungs- oder Mitwirkungspflicht nach § 50 Abs. 4 verstößt;
 - 6. wer die Teilnahme an verbotenen Ausspielungen im Sinne des § 2 Abs. 4 – insbesondere durch die Vermittlung der Spielteilnahme, das Bereithalten von anderen Eingriffsgegenständen als Glücksspielautomaten oder die unternehmerische Schaltung von Internet-Links – fördert oder ermöglicht;
 - 7. wer technische Hilfsmittel (z. B. eine entsprechend geeignete Fernbedienung) bereit hält, mit sich führt oder einsetzt, die geeignet sind, sich selbst oder anderen einen unlauteren Spielvorteil zu verschaffen oder den Spielablauf zu beeinflussen;
-- 8. wer die Pflichten der Geldwäschevorbeugung gemäß § 31c Abs. 1 bis 3 verletzt;
+(Anm.: Z 8 aufgehoben durch Art. 18 Z 7, BGBl. I Nr. 62/2019)
 - 9. wer verbotene Ausspielungen (§ 2 Abs. 4) im Inland bewirbt oder deren Bewerbung ermöglicht, es sei denn es liegt eine Bewilligung des Bundesministers für Finanzen gemäß § 56 Abs. 2 vor;
 - 10. wer als Kreditinstitut wissentlich die vermögenswerte Leistung eines Spielers an den Veranstalter oder Anbieter verbotener Ausspielungen weiterleitet, wenn dies im vorsätzlichen unmittelbaren Zusammenwirken mit dem Veranstalter oder Anbieter geschieht;
 - 11. wer bei der Durchführung von Ausspielungen Trinkgelder direkt annimmt.
@@ -716,6 +719,43 @@ Dieser Absatz regelt abschließend alle Ansprüche des Spielteilnehmers gegen di
 
 **Erhöhte Beugestrafe**
 § 52a. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG vorgesehenen Betrages der Betrag von 60 000 Euro.
+
+## § 52b
+<!-- {"label":"§ 52b","id":"NOR40216624","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+
+**Pflichtverletzungen**
+§ 52b. (1) Wer eine der Pflichten der Geldwäschevorbeugung gemäß § 31c Abs. 1 bis 3 verletzt, begeht eine Verwaltungsübertretung und ist vom Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel mit einer Geldstrafe bis zu 22 000 Euro zu bestrafen.
+(2) Wenn es sich bei der Verletzung einer der in § 31c Abs. 1 bis 3 sinngemäß für anwendbar erklärten Bestimmungen des § 5 Z 1 und 2 sowie 4 und 5, § 6 Abs. 1 Z 1 bis 5, Abs. 2 Z 1, Abs. 3, § 7 Abs. 5 bis 7, § 9 Abs. 3, § 9a Abs. 1, § 11 Abs. 1, 3 und 4, § 16 Abs. 1, 2, 4 und 5, § 17, § 21 Abs. 1 Z 3, § 23 Abs. 4, § 24 Abs. 1 bis 4 und 6 FM-GwG um schwerwiegende, wiederholte oder systematische Verstöße oder eine Kombination davon handelt, beträgt die Geldstrafe bis zu 1 000 000 Euro oder bis zu dem Zweifachen des aus der Pflichtverletzung gezogenen Nutzens, soweit sich dieser beziffern lässt.
+(3) Das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel hat unter sinngemäßer Anwendung des § 37 FM-GwG die Veröffentlichung der natürlichen oder juristischen Person und der Art des Verstoßes vorzunehmen.
+
+## § 52c
+<!-- {"label":"§ 52c","id":"NOR40216625","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+
+**Strafbarkeit von juristischen Personen**
+§ 52c. (1) Das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel kann Geldstrafen gegen juristische Personen verhängen, wenn eine Pflichtverletzung gemäß § 52b Abs. 1 oder 2 zu ihren Gunsten von einer Person begangen wurde, die allein oder als Teil eines Organs der juristischen Person gehandelt hat und die aufgrund einer der folgenden Befugnisse eine Führungsposition innerhalb der juristischen Person innehat:
+- 1. Befugnis zur Vertretung der juristischen Person,
+- 2. Befugnis, Entscheidungen im Namen der juristischen Person zu treffen oder
+- 3. Kontrollbefugnis innerhalb der juristischen Person.
+(2) Juristische Personen können wegen Pflichtverletzungen gemäß § 52b Abs. 1 oder 2 auch dann verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 1 genannte Person die Begehung einer in § 52b Abs. 1 oder 2 genannten Pflichtverletzung zugunsten der juristischen Person durch eine für sie tätige Person ermöglicht hat.
+(3) Die Geldstrafe gemäß Abs. 1 und 2 beträgt bei einer Pflichtverletzung gemäß § 52b Abs. 1 bis zu 60 000 Euro und bei einer Pflichtverletzung gemäß § 52b Abs. 2 bis zu 1 000 000 Euro oder 10 vH des jährlichen Gesamtumsatzes. Der jährliche Gesamtumsatz bestimmt sich nach den jährlichen Umsatzerlösen aus dem letzten festgestellten Jahresabschluss. Wenn es sich bei dem Verpflichteten um eine Muttergesellschaft oder die Tochtergesellschaft einer Muttergesellschaft handelt, die einen konsolidierten Abschluss nach Art. 22 der Richtlinie 2013/34/EU aufzustellen hat, so bestimmt sich der jährliche Gesamtumsatz nach den jährlichen Umsatzerlösen oder der entsprechenden Einkunftsart gemäß den einschlägigen Rechnungslegungsrichtlinien, die im letzten verfügbaren festgestellten konsolidierten Abschluss ausgewiesen sind. Soweit das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel die Grundlagen für den Gesamtumsatz nicht ermitteln oder berechnen kann, hat es diese zu schätzen. Dabei sind alle Umstände zu berücksichtigen, die für die Schätzung von Bedeutung sind.
+
+## § 52d
+<!-- {"label":"§ 52d","id":"NOR40216626","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+
+**Verlängerung der Verjährung**
+§ 52d. Bei Verwaltungsübertretungen gemäß §§ 52b oder 52c gilt anstelle der Frist für die Verfolgungsverjährung (§ 31 Abs. 1 VStG) eine Frist von drei Jahren. Die Frist für die Strafbarkeitsverjährung (§ 31 Abs. 2 VStG) beträgt in diesen Fällen fünf Jahre.
+
+## § 52e
+<!-- {"label":"§ 52e","id":"NOR40216627","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+
+**Wirksame Ahndung von Pflichtverletzungen**
+§ 52e. Bei der Festsetzung einer Aufsichtsmaßnahme gemäß § 19 Abs. 7 GSpG iVm § 31 Abs. 3 Z 1 FM-GwG oder § 31 Abs. 5 GSpG iVm § 31 Abs. 2 Z 1 FM-GwG oder der Verhängung einer Geldstrafe gemäß §§ 52b oder 52c hat das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel § 38 FM-GwG sinngemäß anzuwenden. Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
+
+## § 52f
+<!-- {"label":"§ 52f","id":"NOR40216628","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+
+**Verwendung von eingenommenen Geldstrafen**
+§ 52f. Die vom Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel gemäß §§ 52b oder 52c verhängten Geldstrafen fließen dem Bund zu.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40124347","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -837,7 +877,7 @@ Die Regelung von Zuschlägen der Länder (Gemeinden) zur Bundesautomaten- und VL
 (6) Für die Erhebung der Gebühren ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zuständig. Die Gebühren fließen dem Bund zu.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40195244","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 60","id":"NOR40216623","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 § 60. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
 (2) Die §§ 16, 17, 19, 22, 29, 31, 36, 38, 40, 42, 44, 46, 48 bis 50, 52, 57 und 58 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 sowie der Entfall des § 5 treten mit 1. April 1991 in Kraft.
@@ -885,6 +925,7 @@ Die Regelung von Zuschlägen der Länder (Gemeinden) zur Bundesautomaten- und VL
 (38) § 5 Abs. 4 lit. b Z 2, § 14 Abs. 2 Z 4 und 5, § 16, § 17 Abs. 4, § 18 Abs. 1 bis 6, § 19 Abs. 1 und 2, § 20, § 21 Abs. 2 Z 4 und 5, § 29 Abs. 3, § 30 Abs. 1 bis 6, § 31 Abs. 1 und 2, § 31b Abs. 6 bis 9, § 42 Abs. 3, § 46 Abs. 2, § 50 Abs. 7, § 52a und § 56a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. § 5 Abs. 4 lit. a Z 1 und Abs. 6, § 19 Abs. 7 und 8, § 25 Abs. 1, § 31 Abs. 5 und 6, § 31c Abs. 1 bis 4, § 51 Abs. 2 Z 5 und § 52 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft. § 57 Abs. 7 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft. § 12a Abs. 1 zweiter Satz, § 25 Abs. 6 bis 8 und § 25a treten mit Ablauf des 31. Dezember 2016 außer Kraft.
 (39) § 5 Abs. 4, § 27 Abs. 2, § 61 Z 1 sowie die Überschriften vor § 15 und § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (40) § 18 Abs. 5 und 6 sowie § 30 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
+(40) § 5 Abs. 6 und 9, § 17 Abs. 4, § 19 Abs. 1 und 7, § 26 Abs. 1 Z 2, § 29 Abs. 3, § 31 Abs. 1 und 5, § 31c Abs. 1, Abs. 2 Z 1, 4 und 5, Abs. 3 Z 1 und 2 sowie Abs. 5, § 46 Abs. 2 und §§ 52b bis 52f in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 treten mit Ablauf des Tages der Kundmachung in Kraft. § 52 Abs. 1 Z 8, in der Fassung vor dem Bundesgesetz BGBl. I Nr. 62/2019, tritt mit Ablauf des Tages der Kundmachung außer Kraft.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40189731","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
