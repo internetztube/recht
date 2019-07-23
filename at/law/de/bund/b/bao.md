@@ -2991,7 +2991,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40211775","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
+<!-- {"label":"§ 323","id":"NOR40216000","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -3064,6 +3064,7 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (61) Mit Beginn des siebenten auf den Tag der Kundmachung der Verfügbarkeit des Teilnehmerverzeichnisses gemäß § 28a Abs. 3 ZustG durch den Bundesminister für Digitalisierung und Wirtschaftsstandort folgenden Monats treten
 - 1. § 98 Abs. 1, § 100 und § 102, jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 104/2018, in Kraft;
 - 2. § 48b Abs. 3 Z 2 und § 99 außer Kraft (Anm. 1).
+(62) § 48, § 118 Abs. 9, § 205a Abs. 2a, § 212a Abs. 2a, 5a, 7 und 9, § 230 Abs. 6, § 271 Abs. 3, § 271a, § 295 Abs. 2a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019, treten mit 1. September 2019 in Kraft.
 (______________
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht.)
 
