@@ -1690,13 +1690,13 @@ Ist der Emittent von Aktien nicht verpflichtet, einen konsolidierten Abschluss z
 § 128. Emittenten, die einen jährlichen Bericht gemäß § 243d UGB erstellen oder die einem Konzern angehören, der einen jährlichen konsolidierten Bericht gemäß § 267c UGB erstellt, haben diese Berichte über Zahlungen, die die Emittenten oder die Konzernunternehmen, die in der mineralgewinnenden Industrie oder auf dem Gebiet des Holzeinschlags in Primärwäldern tätig sind, an staatliche Stellen geleistet haben, spätestens sechs Monate nach Ende jedes Geschäftsjahres zu veröffentlichen und sicherzustellen, dass diese Berichte mindestens zehn Jahre lang öffentlich zugänglich bleiben.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40195651","since":"2018-01-03"} -->
+<!-- {"label":"§ 129","id":"NOR40216211","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Ausnahmen von der Berichtspflicht**
 § 129. (1) Die §§ 124, 125 und 126 gelten nicht für die folgenden Emittenten:
 - 1. Zentralstaaten, regionale Gebietskörperschaften, internationale öffentlich-rechtliche Stellen, denen mindestens ein Mitgliedstaat angehört, die Europäische Zentralbank (EZB), die durch den EFSF-Rahmenvertrag eingerichtete Europäische Finanzstabilisierungsfazilität (EFSF) und jeden anderen Mechanismus, der geschaffen wurde, um die Finanzstabilität der Europäischen Währungsunion durch Bereitstellung vorübergehender finanzieller Unterstützung für Mitgliedstaaten, deren Währung der Euro ist, zu erhalten, und die nationalen Zentralbanken der Mitgliedstaaten unabhängig davon, ob sie Aktien oder andere Wertpapiere begeben und
 - 2. Emittenten, die ausschließlich zum Handel an einem geregelten Markt zugelassene Schuldtitel mit einer Mindeststückelung von 100 000 Euro oder – bei Schuldtiteln, die auf eine andere Währung als auf Euro lauten – mit einer Mindeststückelung, deren Wert am Ausgabetag mindestens 100 000 Euro entspricht, begeben.
-(2) § 125 Abs. 1 findet auf Kreditinstitute, deren Aktien nicht zum Handel an einem geregelten Markt zugelassen sind und die dauernd oder wiederholt ausschließlich Schuldtitel begeben haben, keine Anwendung, vorausgesetzt, dass der Gesamtnennbetrag der begebenen Schuldtitel 100 Millionen Euro nicht erreicht und kein Prospekt gemäß der Richtlinie 2003/71/EG veröffentlicht wurde.
+(2) § 125 Abs. 1 findet auf Kreditinstitute, deren Aktien nicht zum Handel an einem geregelten Markt zugelassen sind und die dauernd oder wiederholt ausschließlich Schuldtitel begeben haben, keine Anwendung, vorausgesetzt, dass der Gesamtnennbetrag der begebenen Schuldtitel 100 Millionen Euro nicht erreicht und kein Prospekt gemäß der Verordnung (EU) 2017/1129 veröffentlicht wurde.
 (3) § 125 Abs. 1 findet auf Emittenten, die am 31. Dezember 2003 bereits existierten und die an geregelten Märkten ausschließlich Schuldtitel begeben, die vom Herkunftsmitgliedstaat oder einer seiner Gebietskörperschaften unbedingt und unwiderruflich garantiert werden, keine Anwendung.
 (4) Abweichend von Abs. 1 Z 2 gelten §§ 124, 125 und 126 nicht für Emittenten, die ausschließlich Schuldtitel mit einer Mindeststückelung von 50 000 EUR oder – bei Schuldtiteln, die auf andere Währungen als Euro lauten – mit einer Mindeststückelung, die am Ausgabetag mindestens 50 000 Euro entspricht, begeben haben, die bereits vor dem 31. Dezember 2010 zum Handel an einem geregelten Markt in der Europäischen Union zugelassen wurden, solange derartige Schuldtitel aushaften.
 
@@ -2495,7 +2495,7 @@ Die Informationen nach diesem Absatz haben auf den Websites der Stimmrechtsberat
 § 193. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40216694","since":"2019-06-10","amended_by":"BGBl. I Nr. 64/2019"} -->
+<!-- {"label":"§ 194","id":"NOR40216695","since":"2019-07-23","amended_by":"BGBl. I Nr. 64/2019"} -->
 
 **Inkrafttreten**
 § 194. (1) Dieses Bundesgesetz tritt am 3. Jänner 2018 in Kraft. § 94 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2017 beginnen.
