@@ -1116,6 +1116,14 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 **Mehrheit von Bezirksgerichten an einem Orte.**
 § 122. Sind die zur nicht streitigen Gerichtsbarkeit gehörigen Rechtssachen bei dem Bezirksgericht an einem Ort anzubringen, für den mehrere Bezirksgerichte eingerichtet sind, so wird das zuständige Gericht durch den Wohnsitz, den gewöhnlichen Aufenthalt oder, wenn sie an diesem Ort keines von beiden hat, durch den Aufenthalt derjenigen Personen bestimmt, deren allgemeiner Gerichtsstand in Streitsachen für die Zuständigkeit entscheiden soll. Hat diese Person an diesem Ort weder Wohnsitz noch Aufenthalt, so kann die Rechtssache bei jedem der an diesem Ort befindlichen Bezirksgericht anhängig gemacht werden.
 
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40216585","since":"2019-07-23"} -->
+
+**Artikel 5**
+**Inkrafttretens- und Übergangsbestimmung zur Jurisdiktionsnorm**
+**(Anm.: aus BGBl. I Nr. 61/2019 zu § 115, RGBl. Nr. 111/1895)**
+§ 115 Jurisdiktionsnorm in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2019 tritt mit 1. Jänner 2019 in Kraft. Hat sich im Zeitraum vom 1. Jänner 2019 bis zum Tag der Kundmachung dieses Bundesgesetzes ein Bezirksgericht für ein Amortisierungsverfahren im Sinn des § 115 Abs. 2a oder 2b JN für zuständig erachtet, so bleibt dieses Gericht weiter zuständig.
+
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR40137600","since":"2012-04-25"} -->
 
