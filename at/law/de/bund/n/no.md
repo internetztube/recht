@@ -2089,7 +2089,7 @@ begeht eine Standespflichtverletzung.
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40208412","since":"2018-10-26","amended_by":"BGBl. I Nr. 71/2018"} -->
+<!-- {"label":"§ 189","id":"NOR40216579","since":"2019-07-23","amended_by":"BGBl. I Nr. 61/2019"} -->
 
 **XIII. Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 2015**
@@ -2103,6 +2103,7 @@ begeht eine Standespflichtverletzung.
 (8) § 37 Abs. 3a, § 55 Abs. 4, § 82 Abs. 1, § 113 lit. f und g, § 134 Abs. 4, § 140a Abs. 2 Z 11 und Abs. 3, § 140b Abs. 1 Z 5, 6 und 7 sowie Abs. 7, § 140i, § 140j, § 140k und § 168 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (9) §§ 19 Abs 1 lit. g und 140h Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
 (10) § 36a Abs. 3, § 36b Abs. 7, 8 und 9 sowie § 36c Abs. 5 in der Fassung des Elektronische Notariatsform-Gründungsgesetzes, BGBl. I Nr. 71/2018, treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft. § 69b, § 79 Abs. 1, 2, 2a, 5, 6 und 9 sowie § 140a Abs. 2 Z 8 in der Fassung dieses Bundesgesetzes treten mit 1. Jänner 2019 in Kraft.
+(11) § 36a Abs. 2, § 36b Abs. 12, § 36c Abs. 1a und 4 Z 2, § 37 Abs. 3a bis 9, § 140a Abs. 2 Z 12 und 13, § 154 Abs. 1 und 2 sowie § 161 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2019 treten mit 1. August 2019 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40196785","since":"2017-09-16"} -->
@@ -2151,12 +2152,12 @@ umgesetzt.
 - 6. Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40045876","since":"2003-10-29"} -->
+<!-- {"label":"Art. 6","id":"NOR40216580","since":"2019-07-23"} -->
 
-**Artikel VI**
-**Umsetzung von Gemeinschaftsrecht**
-**(Anm.: aus BGBl. I Nr. 93/2003, zu den §§ 36a, 36b, 36c, 37, 37a, 49 und 117, RGBl. Nr. 75/1871)**
-Durch Art. I (§§ 8a, 8b, 8c, 9 Abs. 4 und 5, 9a, 12 Abs. 3 und 4 sowie 21b Abs. 2 RAO) dieses Bundesgesetzes im Verein mit dem geltenden § 23 RAO und dem Bundesgesetz vom 28. Juni 1990, BGBl. Nr. 474, über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter (Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) sowie durch Art. V (§§ 36a, 36b, 36c, 37 Abs. 4 und 5, 37a, 49 Abs. 3 und 4 sowie 117 Abs. 1 NO) dieses Bundesgesetzes im Verein mit den geltenden Bestimmungen des X. Hauptstücks der NO wird die Richtlinie 91/308/EWG des Rates, ABl. Nr. L 166 vom 28. Juni 1991, in der Fassung der Richtlinie 2001/97/EG des Europäischen Parlaments und des Rates vom 4. Dezember 2001 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche, ABl. Nr. L 344 vom 28. Dezember 2001, für den Bereich der Notare und Rechtsanwälte umgesetzt.
+**Artikel 6**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 61/2019 zu den §§ 36a, 36b, 36c, 37, 140a, 154 und 161, BGBl. Nr. 75/1871)**
+Mit Art. 1 bis 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 5.6.2015 S. 73, umgesetzt.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40015646","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
