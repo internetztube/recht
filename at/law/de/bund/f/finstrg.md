@@ -38,12 +38,13 @@ umgesetzt.
 (3) Vorsätzliche Finanzvergehen, die mit einer zwingend zu verhängenden Freiheitsstrafe von mehr als drei Jahren bedroht sind, sind Verbrechen im Sinne des § 17 Abs. 1 StGB.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40123206","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40216011","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 § 2. (1) Abgaben im Sinne dieses Artikels sind:
 - a) die bundesrechtlich geregelten und die durch unmittelbar wirksame Rechtsvorschriften der Europäischen Union geregelten öffentlichen Abgaben sowie die bundesrechtlich geregelten Beiträge an öffentliche Fonds und an Körperschaften des öffentlichen Rechts, die nicht Gebietskörperschaften sind, soweit diese Abgaben und Beiträge bei Erhebung im Inland von Abgabenbehörden des Bundes zu erheben sind;
 - b) die Grundsteuer und die Lohnsummensteuer;
-- c) die in einem anderen Mitgliedstaat der Europäischen Union zu erhebende Einfuhrumsatzsteuer oder durch Rechtsvorschriften der Europäischen Union harmonisierte Verbrauchsteuern, sofern der Abgabenanspruch in Zusammenhang mit einem in diesem Staat begangenen Finanzvergehen, das im Inland verfolgt wird, entstanden ist.
+- c) die in einem anderen Mitgliedstaat der Europäischen Union zu erhebende Einfuhrumsatzsteuer oder durch Rechtsvorschriften der Europäischen Union harmonisierte Verbrauchsteuern, sofern der Abgabenanspruch in Zusammenhang mit einem in diesem Staat begangenen Finanzvergehen, das im Inland verfolgt wird, entstanden ist;
+- d) Umsatzsteuer, die in einem anderen Mitgliedstaat der Europäischen Union in Zusammenhang mit einem grenzüberschreitenden Umsatzsteuerbetrug (§ 40) entstanden ist, wenn die Tat im Inland verfolgt wird.
 (2) Die Stempel- und Rechtsgebühren und die Konsulargebühren sind – mit Ausnahme der Wettgebühren nach § 33 TP 17 Abs. 1 Z 1 GebG 1957 – keine Abgaben im Sinne des Abs. 1.
 (3) Monopol im Sinne dieses Artikels ist das Tabakmonopol.
 
@@ -213,11 +214,11 @@ Hiebei genügt es, wenn der Vorwurf zwar nicht den Eigentümer des Gegenstands, 
 (4) Hat jemand strafbare Handlungen nach §§ 163a oder 163b StGB ausschließlich im Zusammenhang mit einer Abgabenhinterziehung (§ 33) begangen, indem er eine wesentliche Information wirtschaftlich nachteilig falsch oder unvollständig darstellt, so ist nur das Finanzvergehen zu bestrafen.
 
 ## Art. 1 § 23
-<!-- {"label":"Art. 1 § 23","id":"NOR40123212","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 23","id":"NOR40216012","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Strafbemessung; Anrechnung der Vorhaft.**
 § 23. (1) Grundlage für die Bemessung der Strafe ist die Schuld des Täters.
-(2) Bei Bemessung der Strafe sind die Erschwerungs- und die Milderungsgründe, soweit sie nicht schon die Strafdrohung bestimmen, gegeneinander abzuwägen. Dabei ist darauf Bedacht zu nehmen, ob die Verkürzung oder der Abgabenausfall endgültig oder nur vorübergehend hätte eintreten sollen. Im Übrigen gelten die §§ 32 bis 35 StGB sinngemäß.
+(2) Bei der Bemessung der Strafe sind die Erschwerungs- und die Milderungsgründe, soweit sie nicht schon die Strafdrohung bestimmen, gegeneinander abzuwägen. Dabei ist darauf Bedacht zu nehmen, ob es dem Täter darauf angekommen ist, sich oder einem Verband, als dessen Entscheidungsträger er gehandelt hat, durch die wiederkehrende Begehung der Tat eine nicht nur geringfügige fortlaufende Einnahme zu verschaffen. Eine wiederkehrende Begehung liegt vor, wenn der Täter bereits zwei solche Taten begangen hat oder einmal wegen einer solchen Tat bestraft worden ist. Ebenso ist bei der Bemessung der Strafe darauf Bedacht zu nehmen, ob die Verkürzung oder der Abgabenausfall endgültig oder nur vorübergehend hätte eintreten sollen. Im Übrigen gelten die §§ 32 bis 35 StGB sinngemäß.
 (3) Bei Bemessung der Geldstrafe sind auch die persönlichen Verhältnisse und die wirtschaftliche Leistungsfähigkeit des Täters zu berücksichtigen.
 (4) Bei Finanzvergehen, deren Strafdrohung sich nach einem Wertbetrag richtet, hat die Bemessung der Geldstrafe mit mindestens einem Zehntel des Höchstmaßes der angedrohten Geldstrafe zu erfolgen. Die Bemessung einer diesen Betrag unterschreitenden Geldstrafe aus besonderen Gründen ist zulässig, wenn die Ahndung der Finanzvergehen nicht dem Gericht obliegt.
 (5) Die verwaltungsbehördliche und die gerichtliche Verwahrung sowie die verwaltungsbehördliche und die gerichtliche Untersuchungshaft sind auf die Strafe anzurechnen, wenn der Täter die Haft
@@ -348,7 +349,7 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (5) Die Bestimmungen der Abs. 1 und 3 gelten dem Sinne nach auch für den Haftungsbeteiligten (§ 76 lit. b).
 
 ## Art. 1 § 33
-<!-- {"label":"Art. 1 § 33","id":"NOR40205277","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"Art. 1 § 33","id":"NOR40216013","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **II. Hauptstück.**
 **Besonderer Teil.**
@@ -366,7 +367,7 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 - e) wenn eine Abgabe zu Unrecht erstattet oder vergütet oder eine außergewöhnliche Belastung zu Unrecht abgegolten wurde, oder
 - f) wenn auf einen Abgabenanspruch zu Unrecht ganz oder teilweise verzichtet oder eine Abgabenschuldigkeit zu Unrecht ganz oder teilweise nachgesehen wurde.
 (4) Der Abgabenhinterziehung macht sich ferner schuldig, wer vorsätzlich eine Abgabenverkürzung dadurch bewirkt, daß er Sachen, für die eine Abgabenbegünstigung gewährt wurde, zu einem anderen als jenem Zweck verwendet, der für die Abgabenbegünstigung zur Bedingung gemacht war, und es unterläßt, dies der Abgabenbehörde vor der anderweitigen Verwendung anzuzeigen.
-(5) Die Abgabenhinterziehung wird mit einer Geldstrafe bis zum Zweifachen des für den Strafrahmen maßgeblichen Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet. Dieser umfasst nur jene Abgabenbeträge (ungerechtfertigte Gutschriften), deren Verkürzung im Zusammenhang mit den Unrichtigkeiten bewirkt wurde, auf die sich der Vorsatz des Täters bezieht. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu zwei Jahren zu erkennen.
+(5) Die Abgabenhinterziehung wird mit einer Geldstrafe bis zum Zweifachen des für den Strafrahmen maßgeblichen Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet. Dieser umfasst nur jene Abgabenbeträge (ungerechtfertigte Gutschriften), deren Verkürzung im Zusammenhang mit den Unrichtigkeiten bewirkt wurde, auf die sich der Vorsatz des Täters bezieht. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu vier Jahren zu erkennen.
 (6) Betrifft die Abgabenhinterziehung eine Verbrauchsteuer, so ist auf Verfall nach Maßgabe des § 17 zu erkennen. Der Verfall umfaßt auch die Rohstoffe, Hilfsstoffe, Halbfabrikate, Geräte und Vorrichtungen.
 
 ## Art. 1 § 34
@@ -378,7 +379,7 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 (3) Die grob fahrlässige Abgabenverkürzung wird mit einer Geldstrafe bis zum Einfachen des maßgeblichen Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet. § 33 Abs. 5 zweiter Satz ist sinngemäß anzuwenden.
 
 ## Art. 1 § 35
-<!-- {"label":"Art. 1 § 35","id":"NOR40178604","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"Art. 1 § 35","id":"NOR40216014","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Schmuggel und Hinterziehung von Eingangs- oder Ausgangsabgaben.**
 § 35. (1) Des Schmuggels macht sich schuldig, wer
@@ -386,7 +387,7 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 - b) ausgangsabgabepflichtige Waren vorsätzlich vorschriftswidrig aus dem Zollgebiet der Union verbringt.
 (2) Der Hinterziehung von Eingangs- oder Ausgangsabgaben macht sich schuldig, wer, ohne den Tatbestand des Abs. 1 zu erfüllen, vorsätzlich unter Verletzung einer zollrechtlichen Anzeige-, Offenlegungs- oder Wahrheitspflicht eine Verkürzung von Eingangs- oder Ausgangsabgaben bewirkt. Die Abgabenverkürzung ist bewirkt, wenn eine entstandene Eingangs- oder Ausgangsabgabenschuld bei ihrer Entstehung nicht oder zu niedrig festgesetzt wird und in den Fällen des § 33 Abs. 3 lit. b bis f.
 (3) Der Hinterziehung von Eingangs- oder Ausgangsabgaben macht sich ferner schuldig, wer vorsätzlich eine Verkürzung einer solchen Abgabe dadurch bewirkt, daß er eingangs- oder ausgangsabgabepflichtige Waren vorschriftswidrig im Zollgebiet der Union befördert, veredelt, lagert, vorübergehend verwahrt, verwendet oder verwertet, und es unterläßt, dies dem Zollamt vorher anzuzeigen.
-(4) Der Schmuggel wird mit einer Geldstrafe bis zum Zweifachen des auf die Waren entfallenden Abgabenbetrages, die Hinterziehung von Eingangs- oder Ausgangsabgaben mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages geahndet. Der Geldstrafe ist an Stelle des Regelzollsatzes der Präferenzzollsatz zugrunde zu legen, wenn der Beschuldigte nachweist, daß die Voraussetzungen für dessen Inanspruchnahme gegeben waren. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu zwei Jahren zu erkennen. Auf Verfall ist nach Maßgabe des § 17 zu erkennen.
+(4) Der Schmuggel wird mit einer Geldstrafe bis zum Zweifachen des auf die Waren entfallenden Abgabenbetrages, die Hinterziehung von Eingangs- oder Ausgangsabgaben mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages geahndet. Der Geldstrafe ist an Stelle des Regelzollsatzes der Präferenzzollsatz zugrunde zu legen, wenn der Beschuldigte nachweist, daß die Voraussetzungen für dessen Inanspruchnahme gegeben waren. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu zwei Jahren, übersteigt der strafbestimmende Wertbetrag 100 000 Euro, auf Freiheitsstrafe bis zu vier Jahren zu erkennen. Auf Verfall ist nach Maßgabe des § 17 zu erkennen.
 (5) Umsatz- und Verbrauchsteuern sind mit jenen Beträgen dem strafbestimmenden Wertbetrag zugrunde zu legen, die bei Entstehung der Steuerschuld im Inland anzusetzen wären, es sei denn, der Beschuldigte weist deren Höhe durch einen rechtskräftigen Bescheid des zur Abgabenerhebung zuständigen anderen Mitgliedstaates der Europäischen Union nach.
 
 ## Art. 1 § 36
@@ -399,27 +400,16 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 681/1994)
 
 ## Art. 1 § 37
-<!-- {"label":"Art. 1 § 37","id":"NOR40123222","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 37","id":"NOR40216015","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Abgabenhehlerei.**
 § 37. (1) Der Abgabenhehlerei macht sich schuldig, wer vorsätzlich
 - a) eine Sache oder Erzeugnisse aus einer Sache, hinsichtlich welcher ein Schmuggel, eine Verzollungsumgehung, eine Verkürzung von Verbrauchsteuern oder von Eingangs- oder Ausgangsabgaben begangen wurde, kauft, zum Pfand nimmt oder sonst an sich bringt, verheimlicht oder verhandelt;
 - b) den Täter eines in lit. a bezeichneten Finanzvergehens nach der Tat dabei unterstützt, um eine Sache oder Erzeugnisse aus einer Sache, hinsichtlich welcher das Finanzvergehen begangen wurde, zu verheimlichen oder zu verhandeln.
-(2) Die Abgabenhehlerei wird mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages an Verbrauchsteuern oder an Eingangs- oder Ausgangsabgaben geahndet, die auf die verhehlten Sachen oder die Sachen, die in den verhehlten Erzeugnissen enthalten sind, entfallen. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu zwei Jahren zu erkennen. Auf Verfall ist nach Maßgabe des § 17 zu erkennen.
-(3) Wer eine der im Abs. 1 bezeichneten Taten fahrlässig begeht, ist nur mit Geldstrafe bis zum Einfachen des Verkürzungsbetrages (Abs. 2) zu bestrafen.
+(2) Die Abgabenhehlerei wird mit einer Geldstrafe bis zum Zweifachen des Verkürzungsbetrages an Verbrauchsteuern oder an Eingangs- oder Ausgangsabgaben geahndet, die auf die verhehlten Sachen oder die Sachen, die in den verhehlten Erzeugnissen enthalten sind, entfallen. Neben der Geldstrafe ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu zwei Jahren, übersteigt der strafbestimmende Wertbetrag 100 000 Euro, auf Freiheitsstrafe bis zu vier Jahren zu erkennen. Auf Verfall ist nach Maßgabe des § 17 zu erkennen.
+(3) Wer eine der im Abs. 1 bezeichneten Taten grob fahrlässig begeht, ist nur mit Geldstrafe bis zum Einfachen des Verkürzungsbetrages (Abs. 2) zu bestrafen.
 (4) § 35 Abs. 4 zweiter Satz und § 35 Abs. 5 sind anzuwenden.
 (5) Die Abgabenhehlerei ist auch dann strafbar, wenn die Person, die den Schmuggel, die Verzollungsumgehung oder die Verkürzung von Verbrauchsteuern oder von Eingangs- oder Ausgangsabgaben begangen hat, nicht bestraft werden kann.
-
-## Art. 1 § 38
-<!-- {"label":"Art. 1 § 38","id":"NOR40178605","since":"2016-01-01"} -->
-
-**Strafe bei gewerbsmäßiger Tatbegehung**
-§ 38. (1) Mit Geldstrafe bis zum Dreifachen des Betrages, nach dem sich sonst die Strafdrohung richtet, ist zu bestrafen, wer, ohne den Tatbestand des § 38a oder des § 39 zu erfüllen, die Abgabenhinterziehung, den Schmuggel, die Hinterziehung von Eingangs- oder Ausgangsabgaben oder die Abgabenhehlerei nach § 37 Abs. 1 gewerbsmäßig begeht. Daneben ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu drei Jahren, bei einem strafbestimmenden Wertbetrag von mehr als 500 000 Euro auf Freiheitsstrafe bis zu fünf Jahren zu erkennen. Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwenden; der Verfall umfasst auch die Beförderungsmittel im Sinne des § 17 Abs. 2 lit. c Z 3. Die Strafdrohung gilt nur für diejenigen Beteiligten, deren Vorsatz die gewerbsmäßige Begehung umfasst.
-(2) Gewerbsmäßig begeht eine in Abs. 1 genannte Tat, wer sie mit der Absicht ausführt, sich durch ihre wiederkehrende Begehung einen nicht bloß geringfügigen fortlaufenden abgabenrechtlichen Vorteil zu verschaffen, und
-- 1. unter Einsatz besonderer Fähigkeiten oder Mittel handelt, die eine wiederkehrende Begehung nahelegen, oder
-- 2. zwei weitere solche Taten schon im Einzelnen geplant hat oder
-- 3. bereits zwei solche Taten begangen hat oder einmal wegen einer solchen Tat bestraft worden ist.
-Ein nicht bloß geringfügiger abgabenrechtlicher Vorteil ist ein solcher, der nach einer jährlichen Durchschnittsbetrachtung monatlich den Betrag von 400 Euro übersteigt.
 
 ## Art. 1 § 38a
 <!-- {"label":"Art. 1 § 38a","id":"NOR40143682","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
@@ -436,7 +426,7 @@ Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwen
 (3) Die Strafdrohung gilt nur für diejenigen Beteiligten, deren Vorsatz die im Abs. 1 bezeichneten erschwerenden Umstände umfasst.
 
 ## Art. 1 § 39
-<!-- {"label":"Art. 1 § 39","id":"NOR40173952","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"Art. 1 § 39","id":"NOR40216016","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Abgabenbetrug**
 § 39. (1) Des Abgabenbetruges macht sich schuldig, wer ausschließlich durch das Gericht zu ahndende Finanzvergehen der Abgabenhinterziehung, des Schmuggels, der Hinterziehung von Eingangs- oder Ausgangsabgaben oder der Abgabenhehlerei nach § 37 Abs. 1
@@ -445,10 +435,22 @@ Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwen
 - c) unter Verwendung automatisationsunterstützt erstellter, aufgrund abgaben- oder monopolrechtlicher Vorschriften zu führender Bücher oder Aufzeichnungen, welche durch Gestaltung oder Einsatz eines Programms, mit dessen Hilfe Daten verändert, gelöscht oder unterdrückt werden können, beeinflusst wurden
 begeht.
 (2) Eines Abgabenbetruges macht sich auch schuldig, wer ohne den Tatbestand des Abs. 1 zu erfüllen, durch das Gericht zu ahndende Finanzvergehen der Abgabenhinterziehung dadurch begeht, dass er Vorsteuerbeträge geltend macht, denen keine Lieferungen oder sonstigen Leistungen zugrunde liegen, um dadurch eine Abgabenverkürzung zu bewirken.
-- (3) a) Wer einen Abgabenbetrug begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Neben der Freiheitsstrafe kann eine Geldstrafe bis zu einer Million Euro verhängt werden. Verbände sind mit einer Verbandsgeldbuße bis zu 2,5 Millionen Euro zu bestrafen.
-  - b) Wer einen Abgabenbetrug mit einem 250 000 Euro übersteigenden strafbestimmenden Wertbetrag begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Neben einer vier Jahre nicht übersteigenden Freiheitsstrafe kann eine Geldstrafe bis zu 1,5 Millionen Euro verhängt werden. Verbände sind mit einer Verbandsgeldbuße bis zu fünf Millionen Euro zu bestrafen.
-  - c) Wer einen Abgabenbetrug mit einem 500 000 Euro übersteigenden strafbestimmenden Wertbetrag begeht, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen. Neben einer acht Jahre nicht übersteigenden Freiheitsstrafe kann eine Geldstrafe bis zu 2,5 Millionen Euro verhängt werden. Verbände sind mit einer Verbandsgeldbuße bis zum Vierfachen des strafbestimmenden Wertbetrages zu bestrafen.
+(3)
+  - (a) Wer einen Abgabenbetrug begeht, ist mit Freiheitsstrafe bis zu fünf Jahren zu bestrafen. Neben einer vier Jahre nicht übersteigenden Freiheitsstrafe kann eine Geldstrafe bis zu 1,5 Millionen Euro verhängt werden. Verbände sind mit einer Verbandsgeldbuße bis zu fünf Millionen Euro zu bestrafen.
+  - (b) Wer einen Abgabenbetrug mit einem 500 000 Euro übersteigenden strafbestimmenden Wertbetrag begeht, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen. Neben einer acht Jahre nicht übersteigenden Freiheitsstrafe kann eine Geldstrafe bis zu 2,5 Millionen Euro verhängt werden. Verbände sind mit einer Verbandsgeldbuße bis zu acht Millionen Euro zu bestrafen.
 Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwenden; der Verfall umfasst auch die Beförderungsmittel im Sinne des § 17 Abs. 2 lit. c Z 3.
+
+## Art. 1 § 40
+<!-- {"label":"Art. 1 § 40","id":"NOR40216026","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+
+**Grenzüberschreitender Umsatzsteuerbetrug**
+§ 40. (1) Eines grenzüberschreitenden Umsatzsteuerbetrugs macht sich schuldig, wer vorsätzlich ein grenzüberschreitendes Betrugssystem, in welchem Lieferungen oder sonstige Leistungen ganz oder zum Teil ausgeführt oder vorgetäuscht werden, schafft oder sich daran beteiligt, indem er
+  - a) falsche, unrichtige oder unvollständige Umsatzsteuererklärungen oder Unterlagen verwendet oder vorlegt, oder
+  - b) umsatzsteuerrelevante Informationen unter Verletzung einer gesetzlichen Verpflichtung verschweigt, oder
+  - c) unter Einreichung von richtigen Umsatzsteuererklärungen betrügerisch einen Einnahmenausfall an Umsatzsteuer herbeiführt, wobei geschuldete Umsatzsteuer nicht spätestens am Fälligkeitstag entrichtet wird oder unrechtmäßig Umsatzsteuergutschriften geltend gemacht werden,
+und der Einnahmenausfall an Umsatzsteuer im Gemeinschaftsgebiet (§ 1 Abs. 3 Umsatzsteuergesetz 1994) insgesamt mindestens zehn Millionen Euro beträgt.
+(2) Der grenzüberschreitende Umsatzsteuerbetrug ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu ahnden. Neben einer acht Jahre nicht übersteigenden Freiheitsstrafe kann eine Geldstrafe bis zu 2,5 Millionen Euro verhängt werden. Verbände sind mit einer Verbandsgeldbuße bis zu acht Millionen Euro zu bestrafen.
+(3) Umsatzsteuern sind der Berechnung des Einnahmenausfalls mit jenen Beträgen zugrunde zu legen, die bei Entstehung der Steuerschuld im Inland anzusetzen wären, es sei denn, der Beschuldigte weist deren Höhe durch einen rechtskräftigen Bescheid des zur Abgabenerhebung zuständigen anderen Mitgliedstaates der Europäischen Union nach.
 
 ## Art. 1 § 41
 <!-- {"label":"Art. 1 § 41","id":"NOR12057368","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
@@ -476,21 +478,21 @@ Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwen
 (3) Auf Verfall ist nach Maßgabe des § 17 zu erkennen; er umfasst auch die Rohstoffe, Hilfsstoffe, Halbfabrikate, Geräte und Vorrichtungen.
 
 ## Art. 1 § 45
-<!-- {"label":"Art. 1 § 45","id":"NOR40123232","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 45","id":"NOR40216017","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
-**Fahrlässige Eingriffe in Monopolrechte**
-§ 45. (1) Des fahrlässigen Eingriffes in Monopolrechte macht sich schuldig, wer die im § 44 bezeichneten Handlungen und Unterlassungen fahrlässig begeht.
-(2) Der fahrlässige Eingriff in Monopolrechte wird mit einer Geldstrafe bis zur Hälfte der Bemessungsgrundlage nach § 44 Abs. 2 geahndet.
+**Grob fahrlässige Eingriffe in Monopolrechte**
+§ 45. (1) Des grob fahrlässigen Eingriffes in Monopolrechte macht sich schuldig, wer die im § 44 bezeichneten Handlungen und Unterlassungen grob fahrlässig begeht.
+(2) Der grob fahrlässige Eingriff in Monopolrechte wird mit einer Geldstrafe bis zur Hälfte der Bemessungsgrundlage nach § 44 Abs. 2 geahndet.
 
 ## Art. 1 § 46
-<!-- {"label":"Art. 1 § 46","id":"NOR40144877","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 46","id":"NOR40216018","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Monopolhehlerei.**
 § 46. (1) Der Monopolhehlerei macht sich schuldig wer vorsätzlich
 - a) Monopolgegenstände oder Erzeugnisse aus Monopolgegenständen, hinsichtlich welcher in Monopolrechte eingegriffen wurde, kauft, zum Pfand nimmt oder sonst an sich bringt, verheimlicht oder verhandelt,
 - b) den Täter eines in lit. a bezeichneten Finanzvergehens nach der Tat dabei unterstützt, eine Sache oder Erzeugnisse aus einer Sache, hinsichtlich welcher das Finanzvergehen begangen wurde, zu verheimlichen oder zu verhandeln.
 (2) Die Monopolhehlerei wird mit einer Geldstrafe bis zum Einfachen der Bemessungsgrundlage (§ 44 Abs. 2) geahndet. Auf Verfall ist nach Maßgabe des § 17 zu erkennen.
-(3) Wer eine der im Abs. 1 bezeichneten Taten fahrlässig begeht, ist mit einer Geldstrafe bis zur Hälfte der Bemessungsgrundlage (§ 44 Abs. 2) zu bestrafen.
+(3) Wer eine der im Abs. 1 bezeichneten Taten grob fahrlässig begeht, ist mit einer Geldstrafe bis zur Hälfte der Bemessungsgrundlage (§ 44 Abs. 2) zu bestrafen.
 (4) Die Monopolhehlerei ist ohne Rücksicht darauf strafbar, ob der Eingriff in Monopolrechte geahndet werden kann.
 
 ## Art. 1 § 47
@@ -589,7 +591,7 @@ und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 (2) Die selbstverschuldete Berauschung wird mit einer Geldstrafe bis zu 2 000 Euro geahndet; die Geldstrafe darf jedoch nicht höher bemessen werden, als sie das Gesetz für das im Rausch begangene Finanzvergehen androht. Daneben ist nach Maßgabe des § 17 auf Verfall zu erkennen; der Umfang des Verfalls richtet sich nach den Strafbestimmungen des Finanzvergehens, das dem Berauschten nicht zugerechnet werden kann.
 
 ## Art. 1 § 53
-<!-- {"label":"Art. 1 § 53","id":"NOR40123235","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 53","id":"NOR40216019","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **ZWEITER ABSCHNITT.**
 **Finanzstrafverfahren.**
@@ -597,6 +599,7 @@ und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 **Gemeinsame Bestimmungen.**
 **Abgrenzung der gerichtlichen von der finanzstrafbehördlichen Zuständigkeit.**
 § 53. (1) Das Gericht ist zur Ahndung von Finanzvergehen zuständig, wenn das Finanzvergehen vorsätzlich begangen wurde und der maßgebliche Wertbetrag, nach dem sich die Strafdrohung richtet (strafbestimmender Wertbetrag), 100 000 Euro übersteigt oder wenn die Summe der maßgeblichen strafbestimmenden Wertbeträge aus mehreren zusammentreffenden vorsätzlich begangenen Finanzvergehen 100 000 Euro übersteigt und alle diese Vergehen in die örtliche und sachliche Zuständigkeit derselben Finanzstrafbehörde fielen. Zusammentreffen können nur Finanzvergehen, über die noch nicht rechtskräftig entschieden wurde.
+(1a) Zur Ahndung des grenzüberschreitenden Umsatzsteuerbetrugs (§ 40) ist stets das Gericht zuständig.
 (2) Im Abs. 1 tritt an die Stelle des Wertbetrages von 100 000 Euro der Wertbetrag von 50 000 Euro in den Fällen
 - a) des Schmuggels und der Hinterziehung von Eingangs- oder Ausgangsabgaben (§ 35),
 - b) der Abgabenhehlerei nach § 37 Abs. 1 mit Sachen oder mit Erzeugnissen aus Sachen, hinsichtlich derer ein Schmuggel, eine Verzollungsumgehung oder eine Verkürzung von Eingangs- oder Ausgangsabgaben begangen wurde.
@@ -714,7 +717,7 @@ Diese Information ist auf der Homepage des Bundesministeriums für Finanzen zu v
 (2) Sofern gesetzlich nicht ausdrücklich anderes angeordnet ist, sind die Protokolldaten (§ 50 DSG) drei Jahre lang aufzubewahren. Davon darf in jenem Ausmaß abgewichen werden, als der von der Protokollierung betroffene Datenbestand zulässigerweise früher gelöscht oder länger aufbewahrt wird.“
 
 ## Art. 1 § 58
-<!-- {"label":"Art. 1 § 58","id":"NOR40205279","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"Art. 1 § 58","id":"NOR40216020","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **II. Hauptstück.**
 **Behörden des verwaltungsbehördlichen Finanzstrafverfahrens und organisatorische Bestimmungen zum Beschwerdeverfahren.**
@@ -728,7 +731,7 @@ Diese Information ist auf der Homepage des Bundesministeriums für Finanzen zu v
 - f) bei allen übrigen Finanzvergehen die zur Erhebung der beeinträchtigten Abgaben oder zur Handhabung der verletzten Vorschriften zuständigen Finanzämter; sonst das Finanzamt, das für die Erhebung der Abgaben vom Einkommen des durch die verletzten Vorschriften Verpflichteten zuständig wäre; eine Änderung der Zuständigkeit des Finanzamtes zur Erhebung der Abgaben bewirkt keine Änderung der Zuständigkeit zur Weiterführung des anhängigen Finanzstrafverfahrens;
 - g) das Finanzamt Wien 9/18/19 Klosterneuburg, wenn in den Fällen der lit. c, d oder f ein Finanzamt mit allgemeinem Aufgabenkreis mit Sitz in Wien zuständig wäre.
 (2) Die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegt, soweit nicht gerichtliche Zuständigkeit gemäß § 53 gegeben ist, einem Spruchsenat (§ 65) als Organ der Finanzstrafbehörde,
-- a) wenn der strafbestimmende Wertbetrag bei den im § 53 Abs. 2 bezeichneten Finanzvergehen 15 000 Euro, bei allen übrigen Finanzvergehen 33 000 Euro übersteigt,
+- a) wenn der strafbestimmende Wertbetrag bei den im § 53 Abs. 2 bezeichneten Finanzvergehen 10 000 Euro, bei allen übrigen Finanzvergehen 33 000 Euro übersteigt,
 - b) wenn der Beschuldigte oder ein Nebenbeteiligter die Fällung des Erkenntnisses durch einen Spruchsenat beantragt. Im Fall eines vorausgegangenen vereinfachten Verfahrens (§ 143) ist ein solcher Antrag im Einspruch gegen die Strafverfügung, in den übrigen Fällen bis zum Beginn der mündlichen Verhandlung oder, wenn eine solche gemäß § 125 Abs. 3 nicht stattfindet, bis zur Abgabe der Verzichtserklärung zu stellen.
 (3) Die Finanzstrafbehörden sind im Rahmen ihrer sachlichen Zuständigkeit auch zur Leistung von Amts- und Rechtshilfe zuständig, wenn die Amts- oder Rechtshilfehandlung in ihrem Amtsbereich vorzunehmen ist.
 
@@ -894,11 +897,12 @@ diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verk
 - b) Personen, die nach § 28 zur Haftung herangezogen werden können (Haftungsbeteiligte).
 
 ## Art. 1 § 77
-<!-- {"label":"Art. 1 § 77","id":"NOR40205281","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"Art. 1 § 77","id":"NOR40216021","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 § 77. (1) Beschuldigte haben das Recht, in jeder Lage des Verfahrens den Beistand eines Verteidigers in Anspruch zu nehmen oder über ausdrückliche Erklärung sich selbst zu verteidigen. Die Erklärung ist in der Niederschrift über die Vernehmung festzuhalten. Sie ist für das weitere Verfahren nicht bindend. Beschuldigte können sich durch Verteidiger auch vertreten lassen, soweit nicht ihr persönliches Erscheinen ausdrücklich gefordert wird. Als Verteidiger sind die in § 48 Abs. 1 Z 5 StPO genannten Personen sowie Steuerberater zugelassen. Bevollmächtigte Gesellschaften dürfen nur durch selbständig berufsbefugte natürliche Personen handeln. Nicht zugelassen sind Personen, gegen die ein Verfahren wegen Beteiligung an demselben Finanzvergehen oder wegen Begünstigung hinsichtlich dieses Finanzvergehens anhängig ist. Nebenbeteiligte können sich durch voll handlungsfähige Personen (Bevollmächtigte) vertreten lassen, soweit nicht ihr persönliches Erscheinen ausdrücklich gefordert wird. Widersprechen Erklärungen des Beschuldigten jenen des Verteidigers, so gelten die Erklärungen des Beschuldigten; Entsprechendes gilt für einander widersprechende Erklärungen des Nebenbeteiligten und des Bevollmächtigten.
 (2) Die Vorschriften der Bundesabgabenordnung über die Bevollmächtigung gelten mit Ausnahme von § 83 Abs. 4 sinngemäß.
 (3) Ist in Verfahren, in denen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses gemäß § 58 Abs. 2 einem Spruchsenat obliegt, der Beschuldigte außerstande, ohne Beeinträchtigung des für ihn und seine Familie, für deren Unterhalt er zu sorgen hat, zu einer einfachen Lebensführung notwendigen Unterhalts die Kosten der Verteidigung zu tragen, so hat die Finanzstrafbehörde auf Antrag des Beschuldigten, wenn und soweit dies im Interesse der Rechtspflege, vor allem im Interesse einer zweckentsprechenden Verteidigung, erforderlich ist, dem Beschuldigten für das gesamte Verfahren oder für einzelne Verfahrenshandlungen einen Verteidiger beizugeben, dessen Kosten er nicht zu tragen hat.
+(3a) Im Falle der Entscheidung über die Verwahrung nach § 85 oder einer Untersuchungshaft nach § 86 hat die Finanzstrafbehörde dem im Sinne des § 77 Abs. 3 bedürftigen Beschuldigten auf dessen Antrag einen Verteidiger beizugeben, dessen Kosten er nicht zu tragen hat.
 (4) Ist ein Verteidiger beizugeben, so hat die Finanzstrafbehörde dies der Kammer der Steuerberater und Wirtschaftsprüfer mitzuteilen, damit diese einen Steuerberater als Verteidiger bestelle. Von der Bestellung hat die Kammer die Finanzstrafbehörde zu verständigen. Die Kosten der Verteidigung trägt die Kammer.
 (5) Mehreren Beschuldigten eines Verfahrens kann ein gemeinsamer Verteidiger beigegeben werden, doch ist für eine abgesonderte Verteidigung der Beschuldigten zu sorgen, bei denen sich ein Widerstreit der Interessen zeigt.
 (6) Beantragt der Beschuldigte die Beigabe eines Verteidigers innerhalb einer für eine Verfahrenshandlung offenstehenden Frist, so beginnt diese Frist mit der Zustellung der Mitteilung, wen die Kammer als Verteidiger bestellt hat, oder des Bescheides, mit dem der Antrag abgewiesen wurde, von neuem zu laufen.
@@ -1790,28 +1794,26 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (3) Der Vollzug einer Ersatzfreiheitsstrafe hat zu unterbleiben, wenn der Bestrafte gemeinnützige Leistungen (§ 3a StVG) erbringt. Darüber ist er in der Aufforderung zum Strafantritt zu informieren, wobei ihm auch das Ausmaß der zu erbringenden gemeinnützigen Leistungen mitzuteilen ist. Eine Gleichschrift dieser Mitteilung darf auch einer in der Sozialarbeit erfahrenen Person (§ 29b des Bewährungshilfegesetzes, BGBl. Nr. 146/1969) übermittelt werden. § 3a Abs. 1 bis 4 StVG und § 29b Bewährungshilfegesetz sind mit der Maßgabe sinngemäß anzuwenden, dass an Stelle des Gerichtes die Finanzstrafbehörde tritt. Die Vermittlung gemeinnütziger Leistungen hat nur über Ersuchen des Bestraften zu erfolgen.
 
 ## Art. 1 § 180
-<!-- {"label":"Art. 1 § 180","id":"NOR40144953","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 180","id":"NOR40216022","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **X. Hauptstück.**
 **Sonderbestimmungen für das Verfahren gegen Jugendliche.**
-§ 180. (1) Die Finanzstrafbehörden sollen sich in Strafverfahren gegen Jugendliche (§ 1 Z 2 des Jugendgerichtsgesetzes 1988) nach Möglichkeit der Mithilfe der öffentlichen Unterrichts(Erziehungs)anstalten und der mit der Jugendfürsorge betrauten Behörden sowie solcher Personen und Körperschaften bedienen, die in der Jugendfürsorge tätig sind und sich den Behörden zur Verfügung stellen (Jugendgerichtshilfe). Die Mithilfe kann insbesondere in der Erhebung der persönlichen Verhältnisse des Jugendlichen, in der Fürsorge für seine Person und in dem Beistand bestehen, dessen er im Verfahren bedarf.
-(2) Einem jugendlichen Beschuldigten ist von Amts wegen ein Verteidiger zu bestellen, wenn sein gesetzlicher Vertreter an der strafbaren Tat beteiligt ist oder wenn es wegen der geringeren geistigen Entwicklung des Beschuldigten notwendig oder zweckmäßig ist und die Verteidigung durch den gesetzlichen Vertreter aus irgend einem Grund nicht Platz greifen kann. Dieser Verteidiger hat die Rechte des gesetzlichen Vertreters. Als Verteidiger kann ein Beamter der Finanzstrafbehörde oder eine andere geeignete Person bestellt werden.
+§ 180. (1) Die Finanzstrafbehörden sollen sich in Strafverfahren gegen Jugendliche (§ 1 Z 2 des Jugendgerichtsgesetzes 1988) nach Möglichkeit der Mithilfe der öffentlichen Unterrichts(Erziehungs)anstalten und der mit der Jugendfürsorge betrauten Behörden sowie solcher Personen und Körperschaften bedienen, die in der Jugendfürsorge tätig sind und sich den Behörden zur Verfügung stellen (Jugendgerichtshilfe). Die Mithilfe kann insbesondere in der Erhebung der persönlichen Verhältnisse des Jugendlichen, in der Fürsorge für seine Person und in dem Beistand bestehen, dessen er im Verfahren bedarf. Finanzstrafverfahren gegen Jugendliche sind ohne Verzug sowie unter besonderer Berücksichtigung von deren Alter und Reifegrad durchzuführen.
+(2) Soweit es zur Wahrung der Verteidigungsrechte des Jugendlichen unter Berücksichtigung der Schwere des Finanzvergehens erforderlich ist, ist einem jugendlichen Beschuldigten vor der Vernehmung von Amts wegen ein Verteidiger beizugeben, dessen Kosten er nicht zu tragen hat. Dies gilt insbesondere, wenn der gesetzliche Vertreter nicht bekannt, nicht erreichbar oder an der strafbaren Tat beteiligt ist oder der gesetzliche Vertreter außerstande ist (§ 77 Abs. 3), die Kosten der Verteidigung zu tragen.
 
 ## Art. 1 § 181
-<!-- {"label":"Art. 1 § 181","id":"NOR40047383","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"Art. 1 § 181","id":"NOR40216023","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
-§ 181. (1) Bei Jugendlichen ist die Untersuchungshaft nur zulässig, wenn ihr Zweck nicht durch andere Maßnahmen, insbesondere familienrechtlicher oder jugendwohlfahrtsrechtlicher Art, erreicht werden kann. Überdies darf die Untersuchungshaft nur dann verhängt werden, wenn die mit ihr verbundenen Nachteile für die Persönlichkeitsentwicklung und für das Fortkommen des Jugendlichen nicht außer Verhältnis zur Bedeutung der Tat und zu der zu erwartenden Strafe stehen.
-(2) Wird die Untersuchungshaft verhängt, so ist sie möglichst abgesondert von Häftlingen der polizeilichen und gerichtlichen Strafrechtspflege und von Erwachsenen zu vollziehen. Der Jugendliche ist während der Untersuchungshaft zu beschäftigen.
-(3) Der Befragung eines angehaltenen Jugendlichen zur Sache durch Organe der Finanz- oder Zollämter oder des öffentlichen Sicherheitsdienstes und seiner förmlichen Vernehmung durch die Finanzstrafbehörde ist auf Verlangen des Jugendlichen sein gesetzlicher Vertreter, ein Erziehungsberechtigter oder ein Vertreter des Jugendwohlfahrtsträgers, der Jugendgerichtshilfe oder der Bewährungshilfe beizuziehen, sofern damit keine unangemessene Verlängerung der Anhaltung verbunden wäre. Über das Recht auf Beiziehung ist der Jugendliche zu belehren, nachdem er festgenommen worden ist.
+§ 181. Jugendliche dürfen nicht in Verwahrung nach § 85 genommen oder über sie eine Untersuchungshaft nach § 86 verhängt werden.
 
 ## Art. 1 § 182
-<!-- {"label":"Art. 1 § 182","id":"NOR12043212","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 182","id":"NOR40216024","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
-§ 182. (1) Die Finanzstrafbehörde hat den gesetzlichen Vertreter eines jugendlichen Beschuldigten von der Einleitung des Strafverfahrens und vom Erkenntnis (von der Strafverfügung) zu verständigen, wenn die Person des gesetzlichen Vertreters und ihr Aufenthalt bekannt und dieser im Inland gelegen ist. Unter diesen Voraussetzungen ist der gesetzliche Vertreter auch von der Anordnung einer mündlichen Verhandlung mit dem Beifügen zu benachrichtigen, daß seine Teilnahme empfohlen werde.
-(2) In der mündlichen Verhandlung kann der Verhandlungsleiter unbeschadet der Bestimmungen des § 127 den jugendlichen Beschuldigten während einzelner Erörterungen, von denen ein nachteiliger Einfluß auf ihn zu befürchten ist, aus dem Verhandlungsraum entfernen. Haben sich während seiner Abwesenheit neue Verdachtsgründe wider ihn ergeben, so ist er darüber nach seinem Wiedererscheinen zu vernehmen. Die in seiner Abwesenheit gepflogenen Erörterungen sind ihm mitzuteilen, wenn es zur Wahrung seiner Interessen erforderlich ist.
-(3) Ist die mündliche Verhandlung nicht öffentlich oder ist die Öffentlichkeit ausgeschlossen, so können der Verhandlung auch der gesetzliche Vertreter, die Erziehungsberechtigten, Vertreter der Bezirksverwaltungsbehörde (Jugendamt) und der Jugendgerichtshilfe sowie ein allenfalls bestellter Bewährungshelfer beiwohnen.
+§ 182. (1) Die Finanzstrafbehörde hat den gesetzlichen Vertreter eines jugendlichen Beschuldigten von den diesem im Finanzstrafverfahren zukommenden Rechten, von der Einleitung des Strafverfahrens und vom Erkenntnis (von der Strafverfügung) zu verständigen. Sofern der gesetzliche Vertreter nicht bekannt oder nicht erreichbar ist, oder dessen Verständigung dem Wohl des Jugendlichen abträglich wäre oder das Strafverfahren erheblich gefährden könnte, kann der jugendliche Beschuldigte anstelle des gesetzlichen Vertreters eine andere geeignete Person benennen. Dieser Person kommen für die Zeit, während der die genannten Voraussetzungen vorliegen, die Rechte des gesetzlichen Vertreters zu. Wird keine andere geeignete Person benannt, hat die Finanzstrafbehörde unter Berücksichtigung des Wohles des jugendlichen Beschuldigten eine solche zu bestellen, es sei denn, es ist von Amts wegen ein Verteidiger beizugeben (§ 180 Abs. 2).
+(2) Der gesetzliche Vertreter oder die gemäß Abs. 1 namhaft gemachte oder bestellte Person ist in jeder Lage des Verfahrens berechtigt, den jugendlichen Beschuldigten zu begleiten. Die förmliche Vernehmung des jugendlichen Beschuldigten ist mittels Ton- und Bildaufnahme (§ 56a) zu dokumentieren.
+(3) Ist die mündliche Verhandlung nicht öffentlich oder ist die Öffentlichkeit ausgeschlossen, so können der Verhandlung auch der gesetzliche Vertreter, die Erziehungsberechtigten, Vertreter der Bezirksverwaltungsbehörde (Jugendamt) und der Jugendgerichtshilfe sowie ein allenfalls bestellter Bewährungshelfer oder eine gemäß Abs. 1 namhaft gemachte oder bestellte Person beiwohnen.
 (4) Der gesetzliche Vertreter eines jugendlichen Beschuldigten hat das Recht, auch gegen den Willen des Beschuldigten zu dessen Gunsten Beweisanträge zu stellen und innerhalb der dem Beschuldigten offenstehenden Frist Einspruch gegen eine Strafverfügung zu erheben, Rechtsmittel einzulegen und Anträge auf Wiedereinsetzung in den vorigen Stand oder auf Wiederaufnahme des Verfahrens zu stellen. Ein Rechtsmittelverzicht oder ein Einspruchsverzicht des jugendlichen Beschuldigten bedarf der Mitunterfertigung des gesetzlichen Vertreters oder des gemäß § 180 bestellten Verteidigers.
-(5) Ist der Finanzstrafbehörde bekannt, daß die Pflege und Erziehung des jugendlichen Beschuldigten vom Vormundschaftsgericht einer anderen Person als dem gesetzlichen Vertreter übertragen ist, so sind die in den Abs. 1, 3 und 4 angeführten Rechte auch dieser Person einzuräumen.
+(5) Ist der Finanzstrafbehörde bekannt, daß die Pflege und Erziehung des jugendlichen Beschuldigten vom Pflegschaftsgericht einer anderen Person als dem gesetzlichen Vertreter übertragen ist, so sind die in den Abs. 1 bis 4 angeführten Rechte auch dieser Person einzuräumen.
 
 ## Art. 1 § 183
 <!-- {"label":"Art. 1 § 183","id":"NOR12043213","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -2390,13 +2392,16 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 § 256. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 4 § 257
-<!-- {"label":"Art. 4 § 257","id":"NOR40202645","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"Art. 4 § 257","id":"NOR40216025","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Umsetzung von Unionsrecht**
 § 257. (1) Mit den §§ 57 Abs. 4 und 4a, 84 Abs. 5 und 127 Abs. 1 dieses Bundesgesetzes wird die Richtlinie 2010/64/EU über das Recht auf Dolmetschleistungen und Übersetzungen in Strafverfahren, ABl. Nr. L 280 vom 26.10.2010 S. 1, umgesetzt.
 (2) Mit den §§ 57 Abs. 3 und 85 Abs. 3a dieses Bundesgesetzes wird die Richtlinie 2012/13/EU über das Recht auf Belehrung und Unterrichtung in Strafverfahren, ABl. Nr. L 142 vom 01.06.2012 S. 1, umgesetzt.
 (3) Mit den §§ 77 Abs. 1, 78 Abs. 3, 84 Abs. 2, 85 Abs. 4 und 6 sowie 89 Abs. 4 dieses Bundesgesetzes wird die Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 6.11.2013 S. 1, umgesetzt.
 (4) Mit den §§ 57a bis 57d, § 80, § 120 Abs. 3 und 5, § 194c, § 194d Abs. 3, § 194e Abs. 2 und 195 Abs. 4 dieses Bundesgesetzes wird die Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, ABl. Nr. L 119 vom 4.5.2016 S. 89, für den Bereich des Finanzstrafrechtes umgesetzt.
+(5) Mit den §§ 2, 35 Abs. 4, 37 Abs. 2, 40 und 53 Abs. 1a dieses Bundesgesetzes wird die Richtlinie (EU) 2017/1371 über die strafrechtliche Bekämpfung von gegen die finanziellen Interessen der Union gerichtetem Betrug, ABl. Nr. L 198 vom 28.7.2017 S. 29, für den Bereich des Finanzstrafrechtes umgesetzt.
+(6) Mit § 77 Abs. 3a dieses Bundesgesetzes wird die Richtlinie (EU) 2016/1919 über Prozesskostenhilfe für Verdächtige und beschuldigte Personen in Strafverfahren sowie für gesuchte Personen in Verfahren zur Vollstreckung eines Europäischen Haftbefehls, ABl. Nr. L 297 vom 04.11.2016 S. 1, für den Bereich des Finanzstrafrechtes umgesetzt.
+(7) Mit den §§ 180, 181 und 182 dieses Bundesgesetzes wird die Richtlinie (EU) 2016/800 über Verfahrensgarantien in Strafverfahren für Kinder, die Verdächtige oder beschuldigte Personen in Strafverfahren sind, ABl. Nr. L 132 vom 21.05.2016 S. 1, für den Bereich des Finanzstrafrechtes umgesetzt.
 
 ## Art. 4 § 262
 <!-- {"label":"Art. 4 § 262","id":"NOR12043295","since":"1959-01-01"} -->
