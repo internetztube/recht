@@ -76,11 +76,11 @@ Keine der unter lit. a bis h genannten öffentlichen Funktionen umfasst Funktion
 - 20. Europäische Aufsichtsbehörden: die Europäische Bankenaufsichtsbehörde gemäß Verordnung (EU) Nr. 1093/2010, die Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung gemäß Verordnung (EU) Nr. 1094/2010 und die Europäische Wertpapier- und Marktaufsichtsbehörde gemäß Verordnung (EU) Nr. 1095/2010.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40189664","since":"2017-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40216648","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **2. Abschnitt**
 **Risikoanalyse**
-**Nationale Risikoanalyse**
+**Nationale Zusammenarbeit und Erstellung der Risikoanalyse**
 § 3. (1) Zur Ermittlung, zur Bewertung, zum Verständnis und zur Minderung der im Inland bestehenden Risiken der Geldwäscherei und Terrorismusfinanzierung sowie aller Datenschutzprobleme in diesem Zusammenhang ist beim Bundesminister für Finanzen ein Koordinierungsgremium zur Entwicklung von Maßnahmen und Strategien zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung einzurichten. Die Bundesminister für Justiz, für Inneres, für Wissenschaft, Forschung und Wirtschaft, für Europa, Integration und Äußeres sowie die FMA und die Oesterreichische Nationalbank haben zumindest ein Mitglied und einen Stellvertreter zu nominieren. Der Vorsitzende und sein Stellvertreter sind vom Bundesminister für Finanzen zu nominieren. Der Vorsitzende hat das Koordinierungsgremium zumindest zweimal im Kalenderjahr einzuberufen. Die Mitglieder des Koordinierungsgremiums können bei Vorliegen wichtiger Gründe eine Einberufung verlangen.
 (2) Das Koordinierungsgremium hat eine nationale Risikoanalyse zu erstellen und laufend zu aktualisieren. Die Grundlage der nationalen Risikoanalyse stellen die Beiträge der in Abs. 1 genannten Mitglieder dar, die diese im Rahmen ihrer jeweiligen Zuständigkeit zu erstellen haben. Bei der Erstellung der nationalen Risikoanalyse sind die Ergebnisse des Berichts der Europäischen Kommission über die Risiken der Geldwäscherei und Terrorismusfinanzierung im Binnenmarkt gemäß Art. 6 Abs. 1 der Richtlinie (EU) 2015/849 zu berücksichtigen. Der Vorsitzende des Koordinierungsgremiums hat die Erstellung zu koordinieren.
 (3) Die nationale Risikoanalyse dient folgenden Zwecken:
@@ -94,6 +94,8 @@ Die Bundesminister für Finanzen, für Justiz, für Inneres, für Wissenschaft, 
 (4) Die Oesterreichische Nationalbank und die FMA haben im Rahmen ihrer Zuständigkeit dem Bundesminister für Finanzen auf Anfrage unverzüglich alle für die Erstellung der nationalen Risikoanalyse erforderlichen, den Finanzmarkt betreffenden Daten, Informationen, Analysen und Bewertungen zu übermitteln. Die Oesterreichische Nationalbank hat der FMA jene Daten zu übermitteln, die sie gemäß § 8 Abs. 2 des SanktG ermittelt und verarbeitet hat, soweit diese für die Wahrnehmung der Aufgaben der FMA nach diesem Bundesgesetz erforderlich sind.
 (5) Der Bundesminister für Finanzen hat die Ergebnisse der nationalen Risikoanalyse der Europäischen Kommission zu übermitteln und auf der Homepage des Bundesministeriums für Finanzen zu veröffentlichen.
 (6) Das Koordinierungsgremium hat weiters Strategien und Maßnahmen zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung auf nationaler Ebene zu entwickeln, regelmäßig auf ihre Aktualität zu überprüfen und Umsetzungsempfehlungen auszusprechen.
+(Anm.: Abs. 7 bis 9 treten mit 1.8.2019 in Kraft)
+(10) Das Bundesministerium für Europa, Integration und Äußeres hat eine Liste, in der die genauen Funktionen angegeben sind, die gemäß § 2 Z 6 lit. h als wichtige öffentliche Ämter anzusehen sind, zu erstellen, aktuell zu halten und zumindest jährlich dem Koordinierungsgremium zu übermitteln. Nach Behandlung im Koordinierungsgremium ist diese Liste vom Bundesminister für Finanzen an die Europäische Kommission zu übermitteln.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40189665","since":"2017-01-01"} -->
@@ -378,7 +380,7 @@ Auszahlungen von solchen Spareinlagen dürfen erst nach Ablauf von sieben Kalend
 (6) Ein Informationsaustausch, einschließlich personenbezogener Daten von Kunden, innerhalb der Gruppe für die Zwecke der Bekämpfung von Geldwäscherei und Terrorismusfinanzierung ist zulässig; insbesondere können die Dokumente und Informationen, die für die Erfüllung der Sorgfaltspflichten gegenüber Kunden erforderlich sind und die mit einer Verdachtsmeldung übermittelten Informationen innerhalb der Gruppe weitergegeben werden, um die gruppenweit anzuwendenden Strategien und Verfahren gemäß Abs. 1 zu erfüllen. Eine Weitergabe ist nicht zulässig, wenn die Geldwäschemeldestelle oder die zentrale Meldestelle eines anderen Mitgliedstaates oder eines Drittlandes andere Anweisungen erteilt.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40203519","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 25","id":"NOR40216661","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **7. Abschnitt**
 **Aufsicht**
@@ -397,6 +399,9 @@ mit dem Ziel zu überwachen, die Nutzung des Finanzsystems zum Zwecke der Geldw�
 (4) Die FMA hat nach Maßgabe der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 mit den europäischen Aufsichtsbehörden und mit den anderen Teilnehmern des Europäischen Finanzaufsichtssystems – ESFS gemäß Art. 1 Abs. 3 der Verordnung (EU) Nr. 1092/2010 zusammenarbeiten und diesen unverzüglich alle zur Wahrnehmung ihrer Aufgaben nach den vorgenannten Verordnungen erforderlichen Informationen zur Verfügung stellen, die diese aufgrund der Richtlinie (EU) 2015/849 benötigen.
 (5) Die FMA kann mit Behörden in Mitgliedstaaten und Drittländern, die den Aufgaben der FMA entsprechende Aufgaben wahrzunehmen haben, wechselseitig zusammenarbeiten und alle Informationen übermitteln, soweit die Übermittlung der Informationen für die Zwecke der Aufsicht über den Finanzmarkt dienlich ist. Darunter fallen auch Informationen über die Aktionäre, die Mitglieder des Vorstands, des Aufsichtsrats, des Verwaltungsrats und die geschäftsführenden Direktoren der Verpflichteten sowie Informationen in Bezug auf die Kunden der Verpflichteten. Die FMA kann von ihren bundesgesetzlichen Befugnissen auch ausschließlich für die Zwecke einer Zusammenarbeit oder eines Informationsaustausches nach diesem Absatz Gebrauch machen, auch wenn die Verhaltensweise, die Gegenstand der Ermittlung ist, keinen Verstoß gegen eine im Inland geltende Vorschrift darstellt.
 (6) Die Übermittlung von Informationen an Behörden in Drittländern gemäß Abs. 5 ist nur zulässig, wenn diese einem dem Berufsgeheimnis gemäß der jeweiligen europäischen Rechtsakte, die die Tätigkeit von Verpflichteten regeln, gleichwertigen Berufsgeheimnis unterliegen oder sich zu einem solchen verpflichtet haben und die Übermittlung personenbezogener Daten im Einklang mit Kapitel V der Verordnung (EU) 2016/679 steht. Wenn Informationen betroffen sind, die der FMA von der zuständigen Behörde eines anderen Mitgliedstaats übermittelt wurden, dürfen diese nur mit der ausdrücklichen Zustimmung dieser Behörde und nur für Zwecke weitergegeben werden, denen diese Behörde zugestimmt hat. Zudem ist die Übermittlung nur auf Grund von einer Gegenseitigkeitserklärung oder tatsächlich geleisteter Gegenseitigkeit zulässig.
+(Anm.: Abs. 7 bis 8 treten mit 10.1.2020 in Kraft)
+(Anm.: Abs. 9 tritt mit 1.8.2019 in Kraft)
+(10) Die FMA hat sicherzustellen, dass ihr Personal, das für die FMA in Vollziehung dieses Bundesgesetzes tätig ist – auch in Fragen der Vertraulichkeit, des Datenschutzes und der Standards im Umgang mit Interessenkonflikten – in Bezug auf seine Integrität hohen Maßstäben genügt und entsprechend qualifiziert ist und mit hohem professionellen Standard arbeitet.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40203520","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
@@ -580,12 +585,13 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 (4) § 2 Abs. 1 lit. f, § 28 Abs. 2, § 31 Abs. 3 Z 2, § 35 Abs. 3 und § 44 Abs. 1 Z 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 treten mit 1. Juni 2018 in Kraft.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40196797","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
+<!-- {"label":"§ 43","id":"NOR40216667","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Inkrafttreten von Änderungen**
 § 43. (1) § 46 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 26. Juni 2017 in Kraft.
 (2) § 2 Z 2 lit. c, § 28 Abs. 4, § 31 Abs. 3 Z 2, § 35 Abs. 3 und § 44 Abs. 1 Z 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 33 samt Überschrift, § 34 Abs. 4 und § 35 Abs. 4 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 (3) § 2 Z 3, Z 6 lit. g, § 11 Abs. 1 Schlussteil, § 23 Abs. 3 und § 44 Abs. 1 Z 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(4) § 1, § 3 Abs. 1 bis 3 und 5 bis 9, § 16 Abs. 5, § 18, § 21 Abs. 6, § 24 Abs. 6, § 25 Abs. 9, § 31 Abs. 1 und § 38 treten mit 1. August 2019 in Kraft. § 2 Z 21, § 6 Abs. 1 Z 1 und 2, § 7 Abs. 1, 6 und 11, § 9 Abs. 1 und 3, § 9a samt Überschrift, § 10, § 12 Abs. 2, § 13 Abs. 2, § 16 Abs. 2, § 19 Abs. 2 und 3, § 20 Abs. 3 Z 2, § 21 Abs. 1, § 24 Abs. 5, § 25 Abs. 1 Z 2 bis 4, Abs. 7 und 8, § 28 Abs. 1 und 6, § 31 Abs. 3 Z 1 bis 3, § 32b, § 33 samt Überschrift, § 34 Abs. 1 Z 9 bis 11, § 34 Abs. 4, § 40 Abs. 4 und § 44 Abs. 1 Z 23 und 24, Abs. 2 Z 4 bis 7, Abs. 3 Z 5, 6 und 8 bis 10 sowie Z 3 in Anlage II und Z 1 lit. f und g, Z 2 lit. c, e und f in Anlage III sowie die Änderungen des Inhaltsverzeichnisses zu § 9a, § 32a und § 33 treten mit 10. Jänner 2020 in Kraft. § 46 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 sowie der Eintrag zu § 46 im Inhaltsverzeichnis treten mit Ablauf des 31. Dezember 2019 außer Kraft. § 21 Abs. 3 tritt mit Ablauf des 9. Jänner 2020 außer Kraft. § 2 Z 22 und § 32a samt Überschrift treten am 1. Oktober 2019 mit der Maßgabe in Kraft, dass die Verpflichtung zur Registrierung mit 10. Jänner 2020 eintritt.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40203523","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
