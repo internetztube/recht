@@ -469,7 +469,7 @@ Bei AIF in Immobilien im Sinne des AIFMG gilt das Vermögen stets als nach den G
 § 43a. Kapitalanlagegesellschaften für Immobilien, die vor dem 22. Juli 2013 Tätigkeiten nach diesem Bundesgesetz ausüben, haben alle erforderlichen Maßnahmen zu setzen, um den aufgrund des AIFM-Gesetzes erlassenen Vorschriften nachzukommen und haben binnen eines Jahres nach Ablauf dieses Datums einen Antrag auf Konzession als AIFM zu stellen. Ansonsten entfällt die Berechtigung zur Verwaltung der Immobilienfonds.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40214233","since":"2019-05-29","amended_by":"BGBl. I Nr. 46/2019"} -->
+<!-- {"label":"§ 44","id":"NOR40216191","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. September 2003 in Kraft.
@@ -492,6 +492,7 @@ Bei AIF in Immobilien im Sinne des AIFMG gilt das Vermögen stets als nach den G
 (17) § 40 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2018 gilt für Geschäftsjahre von den §§ 40 oder 42 ImmoInvFG unterliegenden Gebilden, die nach dem 31. Dezember 2018 beginnen. Sind in den Einkünften nach § 40 Abs. 6 Wertsteigerungen enthalten, sind diese nur insoweit zu erfassen, als sie in Geschäftsjahren entstanden sind, die nach dem 31. Dezember 2018 beginnen.
 (18) § 40 Abs. 1 und Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2018 gilt für Geschäftsjahre von den §§ 40 oder 42 ImmoInvFG unterliegenden Gebilden, die nach dem 31. Dezember 2018 beginnen.
 (19) § 34 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 tritt mit 1. Juli 2019 in Kraft.
+(20) § 7 Abs. 1 und Abs. 3, § 19 Abs. 1, § 36 Abs. 1 und § 40 Abs. 2 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 treten mit 21. Juli 2019 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195249","since":"2017-07-27"} -->
