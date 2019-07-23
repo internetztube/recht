@@ -927,7 +927,7 @@ In der Umlagenordnung kann ferner vorgesehen werden, dass die Beiträge der Rech
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40213497","since":"2019-03-26","amended_by":"BGBl. I Nr. 25/2019"} -->
+<!-- {"label":"§ 60","id":"NOR40216570","since":"2019-07-23","amended_by":"BGBl. I Nr. 61/2019"} -->
 
 **X. Abschnitt**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2016**
@@ -942,6 +942,7 @@ In der Umlagenordnung kann ferner vorgesehen werden, dass die Beiträge der Rech
 (9) § 8b Abs. 6 dritter Satz, § 8f Abs. 2 Z 7 und § 53 Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2017 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (10) § 9 Abs. 3a, § 10a Abs. 8, § 23 Abs. 4a, § 36 Abs. 1 Z 5 bis 9, Abs. 1a und Abs. 6 sowie § 37 Abs. 1 Z 7 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (11) §§ 1 Abs. 3, 1a Abs. 7 und 34 Abs. 5 in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
+(12) § 8a Abs. 2 und 5 bis 8, § 8b Abs. 12 und 13, § 8c Abs. 1a und 4 Z 2, § 9 Abs. 3a bis 9, § 23 Abs. 2, § 36 Abs. 1 Z 9 und 10 sowie § 45a in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2019 treten mit 1. August 2019 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40196807","since":"2017-09-16"} -->
@@ -1030,12 +1031,12 @@ Bis zur Constituirung der neuen Rechtsanwaltskammern und deren Ausschüsse haben
 Mit der Vollziehung dieses Gesetzes ist der Justizminister beauftragt.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40045815","since":"2003-10-29"} -->
+<!-- {"label":"Art. 6","id":"NOR40216571","since":"2019-07-23"} -->
 
-**Artikel VI**
-**Umsetzung von Gemeinschaftsrecht**
-**(Anm.: aus BGBl. I Nr. 93/2003, zu den §§ 8a, 8b, 8c, 9, 9a, 12 und 21b, RGBl. Nr. 96/1868)**
-Durch Art. I (§§ 8a, 8b, 8c, 9 Abs. 4 und 5, 9a, 12 Abs. 3 und 4 sowie 21b Abs. 2 RAO) dieses Bundesgesetzes im Verein mit dem geltenden § 23 RAO und dem Bundesgesetz vom 28. Juni 1990, BGBl. Nr. 474, über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter (Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) sowie durch Art. V (§§ 36a, 36b, 36c, 37 Abs. 4 und 5, 37a, 49 Abs. 3 und 4 sowie 117 Abs. 1 NO) dieses Bundesgesetzes im Verein mit den geltenden Bestimmungen des X. Hauptstücks der NO wird die Richtlinie 91/308/EWG des Rates, ABl. Nr. L 166 vom 28. Juni 1991, in der Fassung der Richtlinie 2001/97/EG des Europäischen Parlaments und des Rates vom 4. Dezember 2001 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche, ABl. Nr. L 344 vom 28. Dezember 2001, für den Bereich der Notare und Rechtsanwälte umgesetzt.
+**Artikel 6**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 61/2019 zu den §§ 8a, 8b, 8c, 9, 23, 36 und 45a, BGBl. Nr. 96/1868)**
+Mit Art. 1 bis 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 5.6.2015 S. 73, umgesetzt.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40177135","since":"2015-12-29"} -->
