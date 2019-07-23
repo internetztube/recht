@@ -145,13 +145,14 @@ Die FMA kann sich bei der Durchführung ihrer Aufgaben geeigneter dritter Person
 § 16. Die Bestimmungen dieses Gesetzes finden erstmals auf Abschlüsse und sonstige vorgeschriebene Informationen jenes Geschäftsjahres Anwendung, das nach dem 30. Dezember 2013 endet. Maßnahmen zur organisatorischen Einrichtung und Finanzierung der Prüfstelle können ab Kundmachung des Bundesgesetzes BGBl. I Nr. 21/2013 getroffen werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40195313","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 17","id":"NOR40216204","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **In-Kraft-Treten**
 § 17. (1) Dieses Bundesgesetz tritt mit 1. Juli 2013 in Kraft.
 (2) § 1 Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2015 tritt mit 26. November 2015 in Kraft.
 (3) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 tritt mit 1. Jänner 2017 in Kraft.
 (4) § 1 Abs. 1, § 2 Abs. 1 und § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
+(5) § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 tritt mit 21. Juli 2019 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40146540","since":"2013-01-01"} -->
