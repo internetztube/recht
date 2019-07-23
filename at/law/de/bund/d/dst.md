@@ -563,7 +563,7 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 79. Mit Ausnahme der im § 70 vorgesehenen Mitteilungen und Bekanntmachungen sind Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer nichtöffentlichen mündlichen Verhandlung und der Disziplinarentscheidungen untersagt. Die Bestimmungen über die Entscheidungsdokumentation Justiz (§ 15 OGH-Gesetz) bleiben unberührt. Der Rechtsanwalt, auf den sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als er damit nicht seine berufliche Verschwiegenheit verletzt.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40202601","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 80","id":"NOR40216582","since":"2019-07-23","amended_by":"BGBl. I Nr. 61/2019"} -->
 
 **Dreizehnter Abschnitt**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2017**
@@ -571,6 +571,7 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (2) §§ 5 Abs. 2 und 3 sowie § 7 Abs. 4 in der Fassung des Berufsrechts-Änderungsgesetzes 2016 sind anzuwenden, wenn die Wahlen des Disziplinarrats nach dem 31. Dezember 2016 durchgeführt werden; die Amtsdauer der vor dem 1. Jänner 2017 gewählten Organe des Disziplinarrats bleibt unberührt.
 (3) § 15 Abs. 1 bis 4 und 6 in der Fassung des Berufsrechts-Änderungsgesetzes 2016 sind auf Disziplinarsachen anzuwenden, bei denen der Kammeranwalt oder der Disziplinarrat vom Verdacht des Disziplinarvergehens nach dem 31. Dezember 2016 Kenntnis erlangt.
 (4) § 20 Abs. 4 und 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
+(5) § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2019 tritt mit 1. August 2019 in Kraft.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12160378","since":"1999-06-01"} -->
