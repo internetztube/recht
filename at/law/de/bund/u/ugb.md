@@ -5700,7 +5700,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40214166","since":"2019-05-29","amended_by":"BGBl. I Nr. 46/2019"} -->
+<!-- {"label":"§ 906","id":"NOR40216779","since":"2019-07-24","amended_by":"BGBl. I Nr. 63/2019"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5752,6 +5752,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (47) § 243c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 tritt mit 3. Jänner 2018 in Kraft.
 (48) § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, tritt mit 1. August 2018 in Kraft.
 (49) § 196a samt Überschrift, § 211 Abs. 1 und § 278 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 treten mit 1. Juli 2019 in Kraft. Sie sind erstmalig auf Unterlagen der Rechnungslegung für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2018 beginnen.
+(49) § 242 Abs. 4 und § 243c Abs. 2 in der Fassung des Aktienrechts-Änderungsgesetzes 2019, BGBl. I Nr. 63/2019, treten mit 10. Juni 2019 in Kraft. Die Angaben zu den Gesamtbezügen der einzelnen Vorstandsmitglieder und zu den Grundsätzen der Vergütungspolitik können erstmals im Corporate Governance-Bericht über jenes Geschäftsjahr unterbleiben, das nach dem 10. Juni 2019 beginnt.
 
 ## § 907
 <!-- {"label":"§ 907","id":"NOR40098026","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->

@@ -2517,10 +2517,10 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 (8) Die Abwicklung der Geschäfte der inländischen Zweigniederlassung hat unter sinngemäßer Anwendung der Bestimmungen über die Abwicklung von Aktiengesellschaften zu erfolgen.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR40167758","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 258","id":"NOR40216760","since":"2019-07-24","amended_by":"BGBl. I Nr. 63/2019"} -->
 
 **Zwangsstrafen**
-§ 258. (1) Die Vorstandsmitglieder oder die Abwickler, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 61 Abs. 1, 65a Abs. 3, 81, 89 Abs. 1, 95 Abs. 2 und 3, 96 Abs. 1 und 3, 104 Abs. 1, 2 und 4, 105 Abs. 2, 108 Abs. 3 bis 5, 110 Abs. 1, 118 Abs. 1, 128 Abs. 2, 133 Abs. 1 bis 3, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 dieses Bundesgesetzes vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 24 Abs. 2 bis 5 FBG ist anzuwenden.
+§ 258. (1) Die Vorstandsmitglieder oder die Abwickler, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 33 Abs. 3, 61 Abs. 1, 65a Abs. 3, 78e Abs. 1, 81, 89 Abs. 1, 95 Abs. 2 und 3, 95a Abs. 5, 96 Abs. 1 und 3, 104 Abs. 1, 2, 2a und 4, 105 Abs. 2, 108 Abs. 3 bis 5, 110 Abs. 1, 118 Abs. 1, 128 Abs. 2, 133 Abs. 1 bis 3, 174 Abs. 2, 197 Abs. 5, 207 Abs. 1, 211 Abs. 1 und 2, 214 Abs. 2, 225k Abs. 1 dieses Bundesgesetzes vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 24 Abs. 2 bis 5 FBG ist anzuwenden.
 (2) Die Anmeldungen zum Firmenbuch nach den §§ 28, 45, 46, 148 Abs. 1, §§ 151, 155, 162, 176, 192 Abs. 4, §§ 215, 225 Abs. 1 erster Satz, § 233 Abs. 5, §§ 240, 248 werden nicht erzwungen.
 
 ## § 259
@@ -2541,7 +2541,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 UGB sinngemäß, die §§ 268 bis 273 und 276 UGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40209521","since":"2019-01-01","amended_by":"BGBl. I Nr. 76/2018"} -->
+<!-- {"label":"§ 262","id":"NOR40216761","since":"2019-07-24","amended_by":"BGBl. I Nr. 63/2019"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2587,6 +2587,8 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 (38) § 66a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2017 tritt mit 1. Jänner 2018 in Kraft.
 (39) § 3, § 95 Abs. 5, § 107 Abs. 3, § 148 Abs. 2a, § 221a Abs. 4, § 225 Abs. 2a und § 240 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
 (40) § 10 und § 111 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2018 treten mit 1. Jänner 2019 in Kraft. § 262 Abs. 30 tritt mit Ablauf des 31. Dezember 2018 außer Kraft.
+(41) § 77 tritt mit Ablauf des 9. Juni 2019 außer Kraft. Die §§ 78a bis 78e, § 95a, § 98a, § 104 Abs. 2a, § 108 Abs. 1 und 4 sowie § 128 Abs. 4 in der Fassung des Aktienrechts-Änderungsgesetzes 2019, BGBl. I Nr. 63/2019, treten mit 10. Juni 2019 in Kraft. Die Vergütungspolitik gemäß §§ 78a und 78b ist erstmals der ordentlichen Hauptversammlung in dem Geschäftsjahr vorzulegen, das nach diesem Zeitpunkt zu laufen beginnt. Der Vergütungsbericht gemäß §§ 78c bis 78e ist erstmals der ordentlichen Hauptversammlung im darauf folgenden Geschäftsjahr vorzulegen. § 95a ist auf Geschäfte mit nahestehenden Rechtsträgern anzuwenden, die nach dem 31. Juli 2019 abgeschlossen werden. § 128 Abs. 4 in der Fassung dieses Bundesgesetzes ist auf Hauptversammlungen anzuwenden, deren Einberufung nach dem 9. Juni 2019 bekannt gemacht wurde. § 258 Abs. 1 in der Fassung des Aktienrechts-Änderungsgesetzes 2019, BGBl. I Nr. 63/2019, tritt mit dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
+(42) § 225f Abs. 5, § 225g Abs. 1, 4 und 6, § 225h Abs. 1, § 225i Abs. 1 und 3, § 225k, § 225l Abs. 1 und 2 und § 225m Abs. 2 Z 2 und Abs. 6 in der Fassung des Aktienrechts-Änderungsgesetzes 2019, BGBl. I Nr. 63/2019, treten mit 1. August 2019 in Kraft und sind auf Verfahren anzuwenden, in denen das Gericht den Beschluss gemäß § 225g Abs. 1 in der Fassung dieses Bundesgesetzes nach dem 31. Juli 2019 fasst. Auf Verfahren, in denen das Gremium zur Überprüfung des Umtauschverhältnisses vor dem 1. August 2019 mit der Erstattung eines Gutachtens beauftragt wurde, sind die bisher geltenden Bestimmungen weiter anzuwenden.
 
 ## § 266
 <!-- {"label":"§ 266","id":"NOR40109421","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
