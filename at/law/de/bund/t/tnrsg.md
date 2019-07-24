@@ -596,7 +596,7 @@ begeht, sofern die Tat nicht nach anderen Verwaltungsbestimmungen mit strengerer
 (13) § 7 Abs. 2, 4, 5, 6, 8 und 11 in der Fassung BGBl. I Nr. 37/2018 tritt mit 20. Mai 2019 in Kraft. § 10b Abs. 3 Z 1 und Abs. 5 in der Fassung BGBl. I Nr. 37/2018 tritt mit 25. Mai 2018 in Kraft.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40200912","since":"2018-04-25","amended_by":"BGBl. I Nr. 13/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40216552","since":"2019-07-24","amended_by":"BGBl. I Nr. 66/2019"} -->
 
 § 18. (1) Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, dürfen bis 30. September 2003 vermarktet werden.
 (2) In Abweichung zu Abs. 1 dürfen von Zigaretten verschiedene Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, bis 30. September 2004 vermarktet werden.
@@ -624,7 +624,7 @@ sind die §§ 13a, 13b, 13c sowie 14 Abs. 4 und 5 dieses Bundesgesetzes in der F
 - 2. pflanzlichen Raucherzeugnissen, die vor dem 20. Mai 2016 hergestellt oder in Verkehr gebracht wurden,
 ist bis zum 20. Mai 2017 zulässig.
 (14) Bei neuartigen Tabakerzeugnissen hat die Meldung zur Zulassung gemäß § 10a spätestens sechs Monate vor dem beabsichtigten Inverkehrbringen zu erfolgen.
-(15) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz kann durch Verordnung gemäß § 23 Abs. 2 des Kinder- und Jugendlichen-Beschäftigungsgesetz 1987, BGBl. Nr. 599/1987, die über die Bestimmungen des § 13a Abs. 4 Z 4 hinausgehenden erforderlichen Vorschriften für den besonderen Gesundheitsschutz von Personen, die das 18. Lebensjahr nicht vollendet haben und in Betrieben mit Raucherräumen gemäß § 13a arbeiten oder ausgebildet werden, erlassen. Diese Verordnung kann insbesondere weitere Beschäftigungsbeschränkungen oder Beschäftigungsverbote enthalten, auf kollektivvertragliche Regelungen Bedacht nehmen und Übergangsbestimmungen für bereits beschäftigte oder in Ausbildung befindliche Personen vorsehen.
+(15) § 12 Abs. 1 Z 4 tritt mit 1. November 2019 in Kraft. § 13 a und § 13 b Abs. 4 treten mit 31. Oktober 2019 außer Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40200913","since":"2018-04-25","amended_by":"BGBl. I Nr. 13/2018"} -->
