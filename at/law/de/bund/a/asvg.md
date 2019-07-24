@@ -11749,6 +11749,12 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 (2) § 460e in der Fassung der Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2019 tritt mit 1. Jänner 2020 in Kraft.
 (3) Abweichend von § 31a Abs. 8 können bis zum Vorliegen der technischen Verfügbarkeit der Registrierung des Elektronischen Identitätsnachweises (E-ID) nach § 4a ff. E-GovG, längstens bis 31. Dezember 2020, ecards ohne Lichtbilder, die eigens zu kennzeichnen sind und längstens drei Jahre gültig sind, ausgegeben werden. Dies gilt nur für jene Fälle, in denen kein Lichtbild in den in § 31a Abs. 8 Z 1 bis 4 und Abs. 10 genannten Beständen vorhanden ist und auch keine Ausnahme von der Verpflichtung zur Beibringung vorliegt.
 
+## § 725
+<!-- {"label":"§ 725","id":"NOR40216115","since":"2019-07-24","amended_by":"BGBl. I Nr. 65/2019"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 65/2019**
+§ 725. § 7 Z 1 lit. e in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2019 tritt mit 1. Juli 2019 in Kraft und ist auch auf Sachverhalte anzuwenden, die vor seinem Inkrafttreten verwirklicht wurden.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
