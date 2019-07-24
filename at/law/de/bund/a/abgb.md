@@ -7281,10 +7281,11 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 (3) Ist der mangelhafte Zustand durch Leute des Haftpflichtigen verschuldet worden, so haften auch sie nur bei Vorsatz oder grober Fahrlässigkeit.
 
 ## § 1320
-<!-- {"label":"§ 1320","id":"NOR12019064","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 1320","id":"NOR40216683","since":"2019-07-24","amended_by":"BGBl. I Nr. 69/2019"} -->
 
 **7. Durch ein Tier**
-§ 1320. Wird jemand durch ein Tier beschädigt, so ist derjenige dafür verantwortlich, der es dazu angetrieben, gereizt oder zu verwahren vernachlässigt hat. Derjenige, der das Tier hält, ist verantwortlich, wenn er nicht beweist, daß er für die erforderliche Verwahrung oder Beaufsichtigung gesorgt hatte.
+§ 1320. (1) Wird jemand durch ein Tier beschädigt, so ist derjenige dafür verantwortlich, der es dazu angetrieben, gereizt oder zu verwahren vernachlässigt hat. Derjenige, der das Tier hält, ist verantwortlich, wenn er nicht beweist, daß er für die erforderliche Verwahrung oder Beaufsichtigung gesorgt hatte.
+(2) In der Alm- und Weidewirtschaft kann der Halter bei Beurteilung der Frage, welche Verwahrung erforderlich ist, auf anerkannte Standards der Tierhaltung zurückgreifen. Andernfalls hat er die im Hinblick auf die ihm bekannte Gefährlichkeit der Tiere, die ihm zumutbaren Möglichkeiten zur Vermeidung solcher Gefahren und die erwartbare Eigenverantwortung anderer Personen gebotenen Maßnahmen zu ergreifen. Die erwartbare Eigenverantwortung der Besucher von Almen und Weiden richtet sich nach den durch die Alm- und Weidewirtschaft drohenden Gefahren, der Verkehrsübung und anwendbaren Verhaltensregeln.
 
 ## § 1321
 <!-- {"label":"§ 1321","id":"NOR12019065","since":"1812-01-01"} -->
@@ -8326,7 +8327,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40204920","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"§ 1503","id":"NOR40216684","since":"2019-07-24","amended_by":"BGBl. I Nr. 69/2019"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8385,6 +8386,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 - 20. Die §§ 1494 und 1495 in der Fassung des 2. ErwSchG sind anzuwenden, wenn eine Ersitzungs- und Verjährungszeit am 1. Juli 2018 noch nicht geendet hat oder nach dem 30. Juni 2018 zu laufen beginnt.
 (10) § 1164 Abs. 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, tritt mit 1. Juli 2018 in Kraft. Mit Ablauf des 30. Juni 2018 tritt § 1154b Abs. 6 außer Kraft. § 1159 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, tritt mit 1. Jänner 2021 in Kraft und ist auf Beendigungen anzuwenden, die nach dem 31. Dezember 2020 ausgesprochen werden. Mit diesem Zeitpunkt treten auch § 1158 Abs. 4 und § 1159a bis § 1159c dieses Bundesgesetzes sowie § 77 der Gewerbeordnung 1859, RGBl. Nr. 227/1859, außer Kraft. Sie sind jedoch weiterhin auf Beendigungen anzuwenden, die vor dem 1. Jänner 2021 ausgesprochen wurden.
 (11) §§ 165, 214, 249, 256 und 588 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
+(12) § 1320 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft. Die Bestimmung ist in dieser Fassung auf schädigende Ereignisse anzuwenden, die nach diesem Zeitpunkt eintreten. Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat dem Nationalrat drei Jahre nach dem Inkrafttreten dieser Regelung einen Bericht über deren Auswirkungen vorzulegen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->
