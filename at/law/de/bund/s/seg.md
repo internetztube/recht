@@ -603,7 +603,7 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 § 66. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40195373","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 67","id":"NOR40216771","since":"2019-07-24","amended_by":"BGBl. I Nr. 63/2019"} -->
 
 **In-Kraft-Treten**
 § 67. (1) Dieses Bundesgesetz tritt am 8. Oktober 2004 in Kraft.
@@ -617,7 +617,8 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 (9) § 64 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
 (10) § 51 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 tritt mit 17. Juni 2016 in Kraft; der zusätzliche Bericht (Z 2 erster Satz) ist erstmals über die Prüfung von Geschäftsjahren zu erstellen, die nach dem 16. Juni 2016 beginnen.
 (11) § 45 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2017 tritt mit 1. Jänner 2018 in Kraft und ist auf Wahlen und Entsendungen in den Verwaltungsrat anzuwenden, die nach dem 31. Dezember 2017 erfolgen. Bestehende Verwaltungsratsmandate bleiben davon unberührt; das Mindestanteilsgebot ist bei einem Nachrücken von vor dem 1. Jänner 2018 gewählten oder entsandten Ersatzmitgliedern zu beachten.
-(11) § 37 und § 40 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft, wobei die Anpassung der Satzung mit der ersten Satzungsänderung nach Inkrafttreten, längstens jedoch bis 3. Jänner 2021 zu erfolgen hat.
+(12) § 37 und § 40 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft, wobei die Anpassung der Satzung mit der ersten Satzungsänderung nach Inkrafttreten, längstens jedoch bis 3. Jänner 2021 zu erfolgen hat.
+(13) Die §§ 40a und 54 in der Fassung des Aktienrechts-Änderungsgesetzes 2019, BGBl. I Nr. 63/2019, treten mit 10. Juni 2019 in Kraft.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40053108","since":"2004-10-08"} -->
