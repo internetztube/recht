@@ -13,7 +13,7 @@ language_status: "official"
 # Erstellung von Indizes der Preisentwicklung in der Wirtschaft
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40174465","since":"2015-08-14","amended_by":"BGBl. II Nr. 222/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40216742","since":"2019-07-25","amended_by":"BGBl. II Nr. 223/2019"} -->
 
 **Anordnung zur Erstellung von Preisindizes**
 § 1. Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat zur Erfüllung der Verpflichtungen Österreichs auf Grund der Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken und der Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union Preiserhebungen durchzuführen und Indizes der
@@ -21,7 +21,7 @@ language_status: "official"
 - 2. Baupreise,
 - 3. Baukosten,
 - 4. Preise für Ausrüstungsgüter,
-- 5. Erzeugerpreise von Sachgütern und
+- 5. Erzeugerpreise für den Produzierenden Bereich und
 - 6. Erzeugerpreise von unternehmensnahen Dienstleistungen
 zu erstellen.
 
@@ -175,11 +175,10 @@ der Bundesanstalt an die in der Erhebungsunterlage angegebene Adresse zu übermi
 (2) Auf Verlangen der Bundesanstalt sind die Auskunftspflichtigen gemäß § 10 in Verbindung mit § 6 Abs. 4 Z 2 verpflichtet, die Bau-Ausschreibungsunterlagen innerhalb von zwei Monaten an die Bundesanstalt zu übermitteln.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40088380","since":"2007-06-28"} -->
+<!-- {"label":"§ 12","id":"NOR40216745","since":"2019-07-25","amended_by":"BGBl. II Nr. 223/2019"} -->
 
 **Erhebungsunterlagen**
-§ 12. (1) Die Bundesanstalt hat für eine kostenlose Zustellung der Erhebungsformulare an die Auskunftsgebenden zu sorgen. Auf Verlangen sind die Erhebungsformulare auf elektronischem Wege zur Verfügung zu stellen.
-(2) Die Bundesanstalt hat Vorsorge zu treffen, dass die Auskunftserteilung und die Übermittlung der Erhebungsformulare auf elektronischem Wege erfolgen können.
+§ 12. Soweit beim Auskunftspflichtigen offensichtlich die technischen Voraussetzungen für eine elektronische Meldung gegeben sind, sind diesem die Erhebungsunterlagen auf elektronischem Weg zur Verfügung zu stellen. Sind die technischen Voraussetzungen für eine elektronische Meldung beim Auskunftspflichtigen nicht vorhanden, so hat der Auskunftspflichtige dies innerhalb von zwei Wochen nach Erhalt der Zugangsberechtigung für die Erhebungsformulare der Bundesanstalt schriftlich mitzuteilen und die ihm aus diesem Grund übermittelten Erhebungsformulare in Papierform bis zu den in § 11 Abs.1 genannten Fristen für die jeweilige Erhebung der Bundesanstalt postalisch zu übermitteln.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40174475","since":"2015-08-14","amended_by":"BGBl. II Nr. 222/2015"} -->
@@ -191,18 +190,18 @@ der Bundesanstalt an die in der Erhebungsunterlage angegebene Adresse zu übermi
 unentgeltlich und, wenn in elektronisch lesbarer Form vorhanden, elektronisch zu übermitteln.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40174476","since":"2015-08-14","amended_by":"BGBl. II Nr. 222/2015"} -->
+<!-- {"label":"§ 14","id":"NOR40216743","since":"2019-07-25","amended_by":"BGBl. II Nr. 223/2019"} -->
 
 **Berechnung der Preisindizes**
 § 14. Die Bundesanstalt hat bei der Berechnung der Preisindizes folgende Preiserhebungen heranzuziehen:
 - 1. für die Indizes der Großhandelspreise die gemäß § 5 Abs. 1 Z 1, 6 und 7 erhobenen Daten;
 - 2. für die Indizes der Baupreise und Baukosten die gemäß § 5 Abs. 1 Z 1, 2, 4 und 6 bis 8 erhobenen Daten;
 - 3. für die Indizes der Preise für Ausrüstungsgüter die gemäß § 5 Abs. 1 Z 3, 6 und 7 erhobenen Daten;
-- 4. für die Indizes der Erzeugerpreise von Sachgütern die gemäß § 5 Abs. 1 Z 4, 6 und 7 erhobenen Daten sowie die Daten der Konjunkturstatistik im Produzierenden Bereich,
+- 4. für die Indizes der Erzeugerpreise für den Produzierenden Bereich die gemäß § 5 Abs. 1 Z 4, 6 und 7 erhobenen Daten sowie die Daten der Konjunkturstatistik im Produzierenden Bereich,
 - 5. für die Indizes der Erzeugerpreise von unternehmensnahen Dienstleistungen die gemäß § 5 Abs. 1 Z 5 bis 7 erhobenen Daten sowie die Daten der Konjunkturstatistik im Dienstleistungsbereich.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40174477","since":"2015-08-14","amended_by":"BGBl. II Nr. 222/2015"} -->
+<!-- {"label":"§ 15","id":"NOR40216744","since":"2019-07-25","amended_by":"BGBl. II Nr. 223/2019"} -->
 
 **Veröffentlichung der Ergebnisse**
 § 15. (1) Die Bundesanstalt hat die Indizes gemäß § 1 der Öffentlichkeit kostenlos im Internet zugänglich zu machen:
@@ -221,24 +220,24 @@ unentgeltlich und, wenn in elektronisch lesbarer Form vorhanden, elektronisch zu
 - 6. der Erzeugerpreisindex von Sachgütern in Teilindizes auf der Ebene der Abteilungen der ÖNACE 2008 und der Abteilungen der ÖCPA 2008,
 - 7. der Erzeugerpreisindex von unternehmensnahen Dienstleistungen in Teilindizes auf der Ebene der Abteilungen, Gruppen und Klassen der ÖNACE 2008.
 (3) Die Bundesanstalt hat die Berechnung der Indizes durch Metadaten entsprechend dem Special Data Dissemination Standard des Internationalen Währungsfonds zu dokumentieren. Insbesondere sind für alle Indizes die jeweils gültigen Gewichtungsschemata und die Verkettungsfaktoren (für alle existierenden alten Indexreihen) auf der Homepage der Bundesanstalt kostenlos zur Verfügung zu stellen.
-(4) In den von der Bundesanstalt veröffentlichten Index-Reihen ist der jeweils aktuelle Indexwert als vorläufig anzusehen. Ein als vorläufig veröffentlichter Index ist für den Baukostenindex in der drittfolgenden Periode, für die Erzeugerpreise von Sachgütern in der zweitfolgenden Periode und für alle anderen Indizes in der folgenden Periode in endgültiger Form vorzulegen.
+(4) In den von der Bundesanstalt veröffentlichten Index-Reihen ist der jeweils aktuelle Indexwert als vorläufig anzusehen. Ein als vorläufig veröffentlichter Index ist für den Baukostenindex in der drittfolgenden Periode, für die Erzeugerpreise für den Produzierenden Bereich in der zweitfolgenden Periode und für alle anderen Indizes in der folgenden Periode in endgültiger Form vorzulegen.
 (5) In den von der Bundesanstalt veröffentlichten Index-Reihen sind Revisionen deutlich zu kennzeichnen.
 (6) Die Veröffentlichungstermine für alle in § 1 genannten Indizes sind bis 31. Dezember des der Veröffentlichung des Indizes vorangehenden Jahres der Öffentlichkeit bekannt zu geben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40174478","since":"2015-08-14","amended_by":"BGBl. II Nr. 222/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40216746","since":"2019-07-25","amended_by":"BGBl. II Nr. 223/2019"} -->
 
 **Kostenersatz**
-§ 16. (1) Der Bundesanstalt gebührt ein zusätzlicher jährlicher Kostenersatz für das Jahr 2014 in der Höhe von 456 000 Euro. Der Anspruch auf Kostenersatz besteht gegenüber dem Bundesminister für Wissenschaft, Forschung und Wirtschaft in der Höhe von 297 268 Euro, gegenüber dem Bundesminister für Verkehr, Innovation und Technologie in der Höhe von 133 349 Euro, gegenüber dem Bundesminister für Justiz in der Höhe von 22 372 Euro und gegenüber dem Bundeskanzler in der Höhe von 3 011 Euro. Die Beträge für das Jahr 2014 sind für die Folgejahre jährlich mit 3% zu valorisieren und gegebenenfalls auf volle Euro zu runden.
+§ 16. (1) Der Bundesanstalt gebührt ein zusätzlicher jährlicher Kostenersatz für das Jahr 2019 in der Höhe von 526 574 Euro. Der Anspruch auf Kostenersatz besteht gegenüber der Bundesministerin für Digitalisierung und Wirtschaftsstandort in der Höhe von 346 754 Euro, gegenüber dem Bundesminister für Verkehr, Innovation und Technologie in der Höhe von 153 986 Euro, gegenüber dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz in der Höhe von 25 834 Euro. Die Beträge für das Jahr 2019 sind für die Folgejahre jährlich mit 2,6 % zu valorisieren und gegebenenfalls auf volle Euro zu runden.
 (2) Die Bundesanstalt ist verpflichtet, bei der Europäischen Union alle möglichen Zuwendungen für die Durchführung der Statistiken nach dieser Verordnung in Anspruch zu nehmen. Der Kostenersatz reduziert sich jeweils um den Betrag, den die Bundesanstalt von der Europäischen Union erhält.
-(3) Der Anspruch auf Kostenersatz besteht gegenüber dem Bundesminister für Wissenschaft, Forschung und Wirtschaft (BMWFW), dem Bundesminister für Verkehr, Innovation und Technologie (BMVIT), dem Bundesminister für Justiz (BMJ) sowie dem Bundeskanzler (BKA) für die Erhebungsjahre 2014 bis 2018 jeweils in folgender Höhe:
-| BMWFW | BMVIT | BMJ | BKA |
-| 2014 | 297 268 Euro | 133 349 Euro | 22 372 Euro | 3 011 Euro |
-| 2015 | 306 186 Euro | 137 349 Euro | 23 043 Euro | 3 101 Euro |
-| 2016 | 315 372 Euro | 141 469 Euro | 23 734 Euro | 3 194 Euro |
-| 2017 | 324 833 Euro | 145 713 Euro | 24 446 Euro | 3 290 Euro |
-| 2018 | 334 578 Euro | 150 084 Euro | 25 179 Euro | 3 389 Euro |
-(4) Im Jahr 2018 sind die Kosten für die Durchführung der Statistiken nach dieser Verordnung einer Evaluierung unter Nachweis der tatsächlichen jährlichen Kosten zu unterziehen und der Kostenersatz für die Jahre ab 2019 neu festzulegen, wobei der neu festzusetzende Kostenersatz durch die Werte gemäß Abs. 1 unter Berücksichtigung der Valorisierung betragsmäßig begrenzt ist.“
+(3) Der Anspruch auf Kostenersatz besteht gegenüber der Bundesministerin für Digitalisierung und Wirtschaftsstandort (BMDW), dem Bundesminister für Verkehr, Innovation und Technologie (BMVIT) sowie dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz (BMVRDJ) für die Erhebungsjahre 2019 bis 2023 jeweils in folgender Höhe:
+| BMDW | BMVIT | BMVRDJ |
+| 2019 | 346 754 Euro | 153 986 Euro | 25 834 Euro |
+| 2020 | 355 770 Euro | 157 990 Euro | 26 505 Euro |
+| 2021 | 365 019 Euro | 162 098 Euro | 27 194 Euro |
+| 2022 | 374 510 Euro | 166 312 Euro | 27 902 Euro |
+| 2023 | 384 247 Euro | 170 636 Euro | 28 627 Euro |
+(4) Im Jahr 2023 sind die Kosten für die Durchführung der Statistiken nach dieser Verordnung einer Evaluierung unter Nachweis der tatsächlichen jährlichen Kosten zu unterziehen und der Kostenersatz für die Jahre ab 2024 neu festzulegen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40088385","since":"2007-06-28"} -->
@@ -247,19 +246,19 @@ unentgeltlich und, wenn in elektronisch lesbarer Form vorhanden, elektronisch zu
 § 17. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40174479","since":"2015-08-14","amended_by":"BGBl. II Nr. 222/2015"} -->
+<!-- {"label":"§ 18","id":"NOR40216747","since":"2019-07-25","amended_by":"BGBl. II Nr. 223/2019"} -->
 
 **Verweisungen**
 § 18. Soweit in dieser Verordnung auf andere Rechtvorschriften verwiesen wird, sind diese in folgender Fassung anzuwenden:
 - 1. Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken, ABl. Nr. L 162 vom 05.06.1998 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 461/2012, ABl. Nr. L 142 vom 01.06.2012 S. 26;
-- 2. Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union, ABl. Nr. L 174 vom 26.06.2013 S. 1;
+- 2. Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union, ABl. Nr. L 174 vom 26.06.2013 S. 1, zuletzt geändert durch Delegierte Verordnung (EU) 2015/1342, ABl. Nr. L 207 vom 04.08.2015 S. 35;
 - 3. Verordnung (EG) Nr. 1503/2006 zur Durchführung und Änderung der Verordnung (EG) Nr. 1165/98 des Rates über Konjunkturstatistiken im Hinblick auf die Definition der Variablen, die Liste der Variablen und die Häufigkeit der Datenerstellung, ABl. Nr. L 281 vom 12.10.2006 S. 15, zuletzt geändert durch die Verordnung (EU) Nr. 461/2012, ABl. Nr. L 142 vom 01.06.2012 S. 26;
 - 4. Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr. L 76 vom 30.03.1993 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1;
-- 5. Körperschaftsteuergesetz 1988, BGBl. Nr. 401, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 34/2015;
-- 6. Verordnung über die Konjunkturstatistik im Produzierenden Bereich, BGBl. II Nr. 210/2003, zuletzt geändert durch die Verordnung BGBl. II Nr. 327/2013;
-- 7. Verordnung über die Konjunkturstatistik im Dienstleistungsbereich, BGBl. II Nr. 233/2003, zuletzt geändert durch die Verordnung BGBl. II Nr. 259/2013;
-- 8. Leistungs- und Strukturstatistik-Verordnung, BGBl. II Nr. 428/2003, zuletzt geändert durch die Verordnung BGBl. II Nr. 258/2014;
-- 9. Bundesgesetz über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, zuletzt geändert durch BGBl. I Nr. 1/2013.
+- 5. Körperschaftsteuergesetz 1988 – KStG 1988, BGBl. Nr. 401 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018;
+- 6. Verordnung über die Konjunkturstatistik im Produzierenden Bereich, BGBl. II Nr. 210/2003, in der Fassung der Verordnung BGBl. II Nr. 327/2013;
+- 7. Verordnung über die Konjunkturstatistik im Dienstleistungsbereich, BGBl. II Nr. 233/2003, in der Fassung der Verordnung BGBl. II Nr. 259/2013;
+- 8. Leistungs- und Strukturstatistik-Verordnung, BGBl. II Nr. 428/2003, in der Fassung der BGBl. II Nr. 74/2019;
+- 9. Bundesgesetz über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 1/2013.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40088387","since":"2007-06-28"} -->
