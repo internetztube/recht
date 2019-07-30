@@ -360,7 +360,7 @@ Die Auditoren haben sich in Zeiträumen von jeweils drei Jahren nach Absolvierun
 (3) Prüfungsfahrzeuge für die Klassen BE, C(C1), D, CE(C1E) und DE, die nicht den Anforderungen des § 7 Abs. 2 Z 2.1. bis 4.1. in der Fassung BGBl. II Nr. 115/2004 entsprechen, dürfen bis zum 1. Oktober 2013 verwendet werden, sofern sie der bisherigen Rechtslage entsprechen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40172206","since":"2015-07-04","amended_by":"BGBl. II Nr. 187/2015"} -->
+<!-- {"label":"§ 18","id":"NOR40216803","since":"2019-07-30","amended_by":"BGBl. II Nr. 229/2019"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 18. (1) Diese Verordnung tritt mit 1. November 1997 in Kraft.
@@ -380,6 +380,7 @@ Die Auditoren haben sich in Zeiträumen von jeweils drei Jahren nach Absolvierun
 (12) § 1 Abs. 2 bis 4, § 2 Abs. 2, § 3 Abs. 1, § 4, § 5 Abs. 1 bis 5 und § 15 Abs. 1, 1a und 2 in der Fassung BGBl. II Nr. 41/2013 treten am 19. Jänner 2013 in Kraft.
 (13) § 7 Abs. 2 Z 1.1., Z 1.2., Z 3 und Z 3.1. in der Fassung BGBl. II Nr. 289/2013 treten am 1. Jänner 2014 in Kraft. § 7 Abs. 2 Z 1.3. in der Fassung BGBl. II Nr. 289/2013 tritt am 1. Jänner 2019 in Kraft. Anlage 1 in der Fassung BGBl. II Nr. 289/2013 tritt am 1. November 2013 in Kraft.
 (14) § 5 Abs. 1 bis 4, Anlage 2 und Anlage 4 in der Fassung BGBl. II Nr. 187/2015 treten am Tag nach der Kundmachung in Kraft. § 1 Abs. 3 in der Fassung BGBl. II Nr. 187/2015 tritt am 1. Oktober 2015 in Kraft. § 6 Abs. 4 und § 7 Abs. 1 in der Fassung BGBl. II Nr. 187/2015 treten am 1. Jänner 2016 in Kraft.
+(15) § 1 Abs. 3, § 3 Abs. 2 und 3, § 7 Abs. 1 und 3, § 8 Abs. 2 bis 6 und 8, § 17 Abs. 3 sowie die Anlagen 1, 4 und 5 in der Fassung der Verordnung BGBl. II Nr. 229/2019 treten mit 1. Oktober 2019 in Kraft. Fahrprüfungsformulare, die der Rechtslage vor Inkrafttreten der Anlage 1 in der Fassung BGBl. II Nr. 229/2019 entsprechen, dürfen aufgebraucht werden. Für Fahrprüfer, die die Ausbildung zum Erwerb einer Fahrprüferberechtigung vor dem 1. Oktober 2019 begonnen haben, ist die bis dahin geltende Rechtslage anzuwenden. Prüfberechtigungen, die vor dem 1. Oktober 2019 bestanden haben, bleiben durch die Verordnung BGBl. II Nr. 229/2019 unberührt; auch eine Wiederbestellung nach Ablauf des Bestellungszeitraumes für die gleichen Klassen ist zulässig.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40156568","since":"2013-11-01","amended_by":"BGBl. II Nr. 289/2013"} -->
