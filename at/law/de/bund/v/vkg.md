@@ -243,6 +243,7 @@ stehen, gelten die Abweichungen der folgenden Absätze.
 (7) Statt § 7 Abs. 3 sind die §§ 20 bis 22 MSchG anzuwenden.
 (8) § 7b Abs. 2 ist auf Lehrer, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, und auf Beamte des Schulaufsichtsdienstes nicht anzuwenden.
 (9) Eine Beschäftigung im Sinne des § 7b Abs. 3 bedarf der Genehmigung durch die Dienstbehörde (Personalstelle). § 56 Abs. 4 BDG 1979 ist anzuwenden.
+(9a) § 7c ist mit den Änderungen anzuwenden, die sich aus § 23 Abs. 5 MSchG ergeben.
 (10) § 8 Abs. 1 ist auf Bundesbeamte, Landeslehrer (§ 1 Abs. 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrer (§ 1 Abs. 1 LLDG 1985) und Klassenlehrer mit der Maßgabe anzuwenden, dass diese Beamten einen Anspruch auf Teilzeitbeschäftigung längstens bis zum Ablauf des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes haben. Die Bestimmungen des § 8 Abs. 1 betreffend Ausmaß und Lage der Teilzeitbeschäftigung und § 8b Abs. 5 und 6 sind mit folgenden Abweichungen anzuwenden:
 - 1. Eine Teilzeitbeschäftigung ist im Ausmaß einer Herabsetzung
   - a) bis auf die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) oder
