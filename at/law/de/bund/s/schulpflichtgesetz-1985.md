@@ -52,11 +52,11 @@ language_status: "official"
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 20/2006)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40203792","since":"2019-01-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40216862","since":"2019-08-01","amended_by":"BGBl. I Nr. 86/2019"} -->
 
 **Aufnahme in die Volksschule zu Beginn der Schulpflicht**
 § 6. (1) Die schulpflichtig gewordenen Kinder sind von ihren Eltern oder sonstigen Erziehungsberechtigten zur Schülereinschreibung bei jener Volksschule anzumelden, die sie besuchen sollen. Hiebei sind die Kinder persönlich vorzustellen.
-(1a) Zum Zweck der frühzeitigen Organisation und Bereitstellung von treffsicheren Fördermaßnahmen im Rahmen des Unterrichts nach dem Lehrplan der 1. Schulstufe oder der Vorschulstufe sowie weiters zum Zweck der Klassenbildung und der Klassenzuweisung haben die Erziehungsberechtigten allfällige Unterlagen, Erhebungen und Förderergebnisse, die während der Zeit des Kindergartenbesuches zum Zweck der Dokumentation des Entwicklungsstandes, insbesondere des Sprachstandes erstellt, durchgeführt bzw. erhoben wurden, vorzulegen. Die Vorlage kann in Papierform oder in elektronischer Form erfolgen. Diese Informationen sind unter Beachtung der Zugriffsbeschränkungen und Datensicherheitsmaßnahmen gemäß § 77 Abs. 3 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, aufzubewahren spätestens mit Ablauf des betreffenden Unterrichtsjahres zu vernichten bzw. zu löschen.
+(1a) Zum Zweck der frühzeitigen Organisation und Bereitstellung von treffsicheren Fördermaßnahmen im Rahmen des Unterrichts nach dem Lehrplan der 1. Schulstufe oder der Vorschulstufe sowie weiters zum Zweck der Klassenbildung und der Klassenzuweisung haben die Erziehungsberechtigten allfällige Unterlagen, Erhebungen und Förderergebnisse, die während der Zeit des Kindergartenbesuches zum Zweck der Dokumentation des Entwicklungsstandes, insbesondere des Sprachstandes (Erfassung der Sprachkompetenz in Deutsch von Kindern mit Deutsch als Erstsprache oder von Kindern mit Deutsch als Zweitsprache) erstellt, durchgeführt bzw. erhoben wurden, vorzulegen. Die Vorlage kann in Papierform oder in elektronischer Form erfolgen. Kommen die Erziehungsberechtigten dieser Verpflichtung trotz Aufforderung der Schulleiterin oder des Schulleiters innerhalb angemessener Frist nicht nach, hat die Schulleiterin oder der Schulleiter die Leiterin oder den Leiter einer besuchten elementaren Bildungseinrichtung um die Übermittlung der Unterlagen, Erhebungen und Förderergebnisse zu ersuchen. Diese Informationen sind unter Beachtung der Zugriffsbeschränkungen und Datensicherheitsmaßnahmen gemäß § 77 Abs. 3 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, aufzubewahren spätestens mit Ablauf des betreffenden Unterrichtsjahres zu vernichten bzw. zu löschen.
 (2) Die Aufnahme der schulpflichtig gewordenen Kinder in die Volksschule hat in der Regel auf Grund der Schülereinschreibung für den Anfang des folgenden Schuljahres zu erfolgen.
 (2a) Die Aufnahme der schulpflichtig gewordenen Kinder, die schulreif sind, hat in die erste Schulstufe zu erfolgen.
 (2b) Schulreif ist ein Kind, wenn
@@ -296,7 +296,7 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40212191","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 30","id":"NOR40216863","since":"2019-08-01","amended_by":"BGBl. I Nr. 86/2019"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -369,6 +369,7 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 - 2. das Inhaltverzeichnis betreffend § 18, § 5 Abs. 2, § 8 Abs. 1 und 2, § 8a Abs. 1, 2 und 3, § 8b, die Überschrift betreffend § 18 sowie § 18 (in der Fassung der Z 8) und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 treten mit 1. September 2019 in Kraft,
 - 3. § 18 (in der Fassung der Z 9) tritt mit 1. September 2020 in Kraft,
 - 4. sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
+(25) § 6 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2019 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40203807","since":"2019-01-01","amended_by":"BGBl. I Nr. 35/2018"} -->
