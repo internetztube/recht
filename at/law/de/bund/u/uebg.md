@@ -516,7 +516,7 @@ In den Fällen der Z 4 bis 6 erlischt die Mitgliedschaft erst mit der Feststellu
 § 32. Der Vorsitzende der Übernahmekommission hat allgemeine Stellungnahmen (§ 28 Abs. 7 letzter Satz), die einer im Einzelfall ergangenen Stellungnahme zugrundeliegende Rechtsauffassung sowie Entscheidungen (§ 29 Abs. 1) in geeigneter Weise zu veröffentlichen, soweit diese über den Einzelfall hinausgehende Bedeutung haben; hiebei sind berechtigte Interessen des Bieters, der Zielgesellschaft und sonstiger Beteiligter an der Wahrung von Geschäftsgeheimnissen tunlichst zu berücksichtigen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40195752","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 33","id":"NOR40216774","since":"2019-08-01","amended_by":"BGBl. I Nr. 63/2019"} -->
 
 **Besondere Vorschriften über das Pflichtangebot, die Preisbildung und zivilrechtliche Sanktionen**
 § 33. (1) Die Übernahmekommission kann von Amts wegen oder auf Antrag einer Partei mit Wirkung für und gegen den Bieter, die gemeinsam mit ihm vorgehenden Rechtsträger (§ 1 Z 6), die Zielgesellschaft und die Inhaber von Beteiligungspapieren der Zielgesellschaft feststellen, ob
@@ -532,7 +532,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 (3) Die Übernahmekommission hat die Einleitung des Verfahrens unverzüglich zu veröffentlichen (§ 11 Abs. 1a). Sie hat in dieser Veröffentlichung den Bieter und mit ihm gemeinsam vorgehende Rechtsträger (§ 1 Z 6) mit Sitz, Wohnsitz oder gewöhnlichem Aufenthalt im Ausland aufzufordern, Zustellungsbevollmächtigte gemäß § 10 Abs. 2 zu bestellen. Weiters hat sie in der Veröffentlichung Inhaber von Beteiligungspapieren unter Setzung einer Frist von einem Monat darauf hinzuweisen, daß sie sich dem Verfahren unter den Voraussetzungen des Abs. 2 Z 4 anschließen können. Nach Ablauf dieser Frist sind Anträge weiterer Beteiligungspapierinhaber unzulässig; darauf ist in der Veröffentlichung hinzuweisen.
 (4) Die Übernahmekommission hat zur Wahrung der Rechte der Inhaber von Beteiligungspapieren der Zielgesellschaft die beantragte Entscheidung auch dann zu treffen, wenn alle Parteien gemäß Abs. 2 ihre allfälligen Anträge zurückziehen.
 (5) Die Kosten des Verfahrens, einschließlich der Gebühren der Sachverständigen, trägt der Bieter. Sie sind jedoch insoweit der Zielgesellschaft ganz oder zum Teil nach Billigkeit aufzuerlegen, als diese einen Antrag oder Gegenantrag gestellt hat und überhaupt oder ab einem bestimmten Zeitpunkt voraussehen konnte, daß ihr Antrag einen nicht zweckentsprechenden Verfahrensaufwand verursacht; unter den gleichen Voraussetzungen können den Beteiligungspapierinhabern Verfahrenskosten auferlegt werden. Die Kosten rechtsfreundlicher Vertretung der Zielgesellschaft und der Beteiligungspapierinhaber sind nach Billigkeit ganz oder zum Teil dem Bieter aufzuerlegen, insbesondere wenn ihren Anträgen stattgegeben wird.
-(6) Die Übernahmekommission kann zur Überprüfung der Angemessenheit des Preises des Pflichtangebots ein Gutachten des Gremiums gemäß § 225g AktG einholen. § 225g und § 225 h AktG gelten sinngemäß. Die Übernahmekommission darf jedoch einen Vergleich vor dem Gremium nur dann genehmigen, wenn damit die Rechte der Inhaber von Beteiligungspapieren der Zielgesellschaft angemessen berücksichtigt werden.
+(Anm.: Abs. 6 aufgehoben durch Art. 3 Z 1, BGBl. I Nr. 63/2019)
 (7) Hat ein Bieter (ein mit ihm gemeinsam vorgehender Rechtsträger gemäß § 1 Z 6) mit Sitz, Wohnsitz oder gewöhnlichem Aufenthalt im Ausland nach der Veröffentlichung gemäß Abs. 3 keinen Zustellungsbevollmächtigten namhaft gemacht, kann die Übernahmekommission auf Kosten des Bieters einen Zustellungsbevollmächtigten bestellen.
 
 ## § 34
@@ -648,6 +648,14 @@ Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der
 
 **Vollziehungsklausel**
 § 6. Mit der Vollziehung des Art. I § 9 Abs. 2 lit. a ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für wirtschaftliche Angelegenheiten, mit der Vollziehung des Art. I § 35 ist der Bundesminister für Finanzen, im übrigen ist mit der Vollziehung des Art. I der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut; mit der Vollziehung des Art. II ist der Bundesminister für Finanzen, mit der Vollziehung des Art. III ist der Bundeskanzler betraut.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40216773","since":"2019-08-01"} -->
+
+**Artikel 5**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 63/2019 zu § 33, BGBl. I Nr. 127/1998)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2017/828 zur Änderung der Richtlinie 2007/36/EG im Hinblick auf die Förderung der langfristigen Mitwirkung der Aktionäre, ABl. Nr. L 132 vom 20.5.2017 S. 1, umgesetzt.
 
 ## Art. 11 § 2
 <!-- {"label":"Art. 11 § 2","id":"NOR40109056","since":"2009-08-01"} -->
