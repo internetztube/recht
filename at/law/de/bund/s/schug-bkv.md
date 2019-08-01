@@ -403,7 +403,7 @@ Die zuständige Schulbehörde und der Schulleiter oder die Schulleiterin haben b
 (5) Im Falle der gerechtfertigten Verhinderung ist der Prüfungskandidat oder die Prüfungskandidatin berechtigt, die betreffende Prüfung oder die betreffenden Prüfungen nach Wegfall des Verhinderungsgrundes sowie nach Maßgabe der organisatorischen Möglichkeit im selben Prüfungstermin abzulegen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40173240","since":"2015-09-01","amended_by":"BGBl. I Nr. 97/2015"} -->
+<!-- {"label":"§ 36","id":"NOR40216857","since":"2019-08-01","amended_by":"BGBl. I Nr. 86/2019"} -->
 
 **Zulassung zur Prüfung**
 § 36. (1) Zur Ablegung der Hauptprüfung sind alle Prüfungskandidaten und Prüfungskandidatinnen berechtigt,
@@ -411,10 +411,10 @@ Die zuständige Schulbehörde und der Schulleiter oder die Schulleiterin haben b
 - 2. die an allen Verbindlichen Übungen entsprechenden Modulen teilgenommen haben und
 - 3. die alle im Lehrplan vorgesehenen Pflichtpraktika und Praktika zurückgelegt haben.
 Die Bestimmungen des § 35 Abs. 2 Z 1 und 2 sowie Abs. 3 bleiben unberührt.
-(2) Jede Zulassung zum Antreten zur abschließenden Prüfung (einschließlich der Wiederholung von Teilprüfungen) erfolgt auf Antrag des Prüfungskandidaten oder der Prüfungskandidatin. Bei negativer Beurteilung von schriftlichen Klausurarbeiten ist der Prüfungskandidat oder die Prüfungskandidatin auf Antrag im selben Prüfungstermin zu zusätzlichen mündlichen Kompensationsprüfungen zuzulassen. Ein nicht gerechtfertigtes Fernbleiben von einer Wiederholung einer Teilprüfung oder von einer mündlichen Kompensationsprüfung (ohne eine innerhalb der Anmeldefrist zulässige Zurücknahme des Antrages) führt zu einem Verlust der betreffenden Wiederholungsmöglichkeit (§ 40 Abs. 1) bzw. der mündlichen Kompensationsmöglichkeit.
+(2) Jede Zulassung zum Antreten zur abschließenden Prüfung (einschließlich der Wiederholung von Teilprüfungen) erfolgt auf Antrag des Prüfungskandidaten oder der Prüfungskandidatin. Bei negativer Beurteilung von schriftlichen Klausurarbeiten ist der Prüfungskandidat oder die Prüfungskandidatin auf Antrag im selben Prüfungstermin zu zusätzlichen mündlichen Kompensationsprüfungen zuzulassen. Ein nicht gerechtfertigtes Fernbleiben von einer Teilprüfung oder von einer Wiederholung einer Teilprüfung (ohne eine innerhalb der Anmeldefrist zulässige Zurücknahme des Antrages) führt zu einem Verlust einer Wiederholungsmöglichkeit (§ 40 Abs. 1) bzw. der mündlichen Kompensationsmöglichkeit.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40173241","since":"2015-09-01","amended_by":"BGBl. I Nr. 97/2015"} -->
+<!-- {"label":"§ 37","id":"NOR40216859","since":"2019-08-01","amended_by":"BGBl. I Nr. 86/2019"} -->
 
 **Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang**
 § 37. (1) Das zuständig Regierungsmitglied hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart (Schulform, Fachrichtung) unter Bedachtnahme auf die Gleichwertigkeit von abschließenden Prüfungen die näheren Bestimmungen über die Prüfungsgebiete, die Aufgabenstellungen und die Durchführung der Prüfungen festzulegen.
@@ -424,6 +424,7 @@ Die Bestimmungen des § 35 Abs. 2 Z 1 und 2 sowie Abs. 3 bleiben unberührt.
 - 3. für die Prüfungsgebiete Deutsch, (Lebende) Fremdsprache (Englisch, Französisch, Spanisch, Italienisch, Latein, Griechisch; in weiteren Sprachen nach Maßgabe einer Verordnung des zuständigen Bundesministers) und (angewandte) Mathematik (unter Berücksichtigung der jeweiligen lehrplanmäßigen Anforderungen) der Klausurprüfung (Klausurarbeiten und mündliche Kompensationsprüfungen) an höheren Schulen durch das zuständige Regierungsmitglied, für die übrigen Prüfungsgebiete der Klausurprüfung (Klausurarbeiten und mündliche Kompensationsprüfung) an mittleren und höheren Schulen auf Vorschlag des Prüfers oder der Prüferin durch die zuständige Schulbehörde und
 - 4. für die einzelnen Prüfungsgebiete der mündlichen Prüfung sind durch (Fach)lehrer- und (Fach)lehrerinnenkonferenzen Themenbereiche zu erstellen. Der Prüfungskandidat oder die Prüfungskandidatin hat zwei der Themenbereiche zu wählen, wobei zu gewährleisten ist, dass ihm oder ihr nicht bekannt ist, welche Themenbereiche er oder sie gewählt hat. Diese beiden Themenbereiche sind dem Prüfungskandidaten oder der Prüfungskandidatin sodann vorzulegen, der oder die in weiterer Folge sich für einen dieser Bereiche zu entscheiden hat, aus dem ihm oder ihr vom Prüfer, von der Prüferin oder von den Prüfern, dem Prüfer und der Prüferin oder den Prüferinnen eine Aufgabenstellung vorzulegen ist.
 (3) Die Prüfung ist so zu gestalten, dass der Prüfungskandidat oder die Prüfungskandidatin bei der Lösung der Aufgaben seine oder ihre Kenntnisse des Prüfungsgebietes, seine oder ihre Einsicht in die Zusammenhänge zwischen verschiedenen Sachgebieten sowie seine oder ihre Eigenständigkeit im Denken und in der Anwendung des Lehrstoffes nachweisen kann. Die Aufgabenstellung der abschließenden Arbeit gemäß § 33 Abs. 3 Z 1 ist darüber hinaus unter Beachtung des Bildungszieles der jeweiligen Schulart (Schulform, Fachrichtung) so zu gestalten, dass der Prüfungskandidat oder die Prüfungskandidatin umfangreiche Kenntnisse und die Beherrschung von dem jeweiligen Prüfungsgebiet oder der jeweiligen Fachdisziplin angemessenen Methoden sowie seine oder ihre Selbständigkeit bei der Aufgabenbewältigung und seine oder ihre Fähigkeit in der Kommunikation und Fachdiskussion im Rahmen der Präsentation und Diskussion unter Beweis stellen kann.
+(3a) Das zuständige Regierungsmitglied hat mit Verordnung festzulegen, ob und inwieweit Aufgabenstellungen bei standardisierten Klausurprüfungen gemäß Abs. 2 Z 3 für Prüfungskandidatinnen und Prüfungskandidaten mit einer Körper- oder Sinnesbehinderung, die geeignet ist, das Prüfungsergebnis zu beeinflussen, unter Bedachtnahme auf die Gleichwertigkeit von abschließenden Prüfungen, abzuändern sind.
 (4) Während der Erstellung der abschließenden Arbeit gemäß § 33 Abs. 3 Z 1 ist der Prüfungskandidat oder die Prüfungskandidatin über acht Monate hindurch kontinuierlich vom Prüfer oder von der Prüferin zu betreuen, wobei auf die Selbständigkeit der Leistungen des Prüfungskandidaten oder der Prüfungskandidatin zu achten ist.
 (5) Die mündliche Prüfung sowie die Präsentation und Diskussion im Rahmen der abschließenden Arbeit sind öffentlich vor der jeweiligen Prüfungskommission abzuhalten. Dem oder der Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter oder die Schulleiterin hat einen Schriftführer oder eine Schriftführerin mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
 
@@ -782,7 +783,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40213817","since":"2019-04-25","amended_by":"BGBl. I Nr. 35/2019"} -->
+<!-- {"label":"§ 69","id":"NOR40216860","since":"2019-08-01","amended_by":"BGBl. I Nr. 86/2019"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
@@ -820,6 +821,7 @@ Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmu
 - 1. Das Inhaltsverzeichnis betreffend den § 60 und § 60 samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 37 Abs. 2 Z 2 tritt mit 1. September 2019 in Kraft und findet abweichend von diesem Zeitpunkt auf Reife- und Diplomprüfungen, Diplomprüfungen und Abschlussprüfungen mit dem Haupttermin ab 2020 sowie auf Reifeprüfungen mit dem Haupttermin ab 2021 Anwendung.
 (14) § 72 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2019 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(14) § 36 Abs. 2 letzter Satz und § 37 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2019 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und sind abweichend von diesem Zeitpunkt ab dem Haupttermin des Schuljahres 2019/20 oder im Falle des § 69 Abs. 9 Z 2 lit. b ab diesem Zeitpunkt anzuwenden.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40202561","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
