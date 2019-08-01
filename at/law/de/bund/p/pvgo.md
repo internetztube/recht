@@ -13,18 +13,18 @@ language_status: "official"
 # Bundes-Personalvertretungs-Geschäftsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40162763","since":"2014-09-01","amended_by":"BGBl. II Nr. 143/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40216949","since":"2019-08-01","amended_by":"BGBl. II Nr. 230/2019"} -->
 
 **ABSCHNITT I**
 **Geschäftsführung der Personalvertretungsausschüsse**
 **Einberufung der Sitzungen**
-§ 1. (1) Die Personalvertretungsausschüsse (Dienststellen-Fach- und Zentralausschüsse) sind unter Angabe von Zeit und Ort sowie der Tagesordnung schriftlich und so rechtzeitig einzuberufen (§ 22 Abs. 2 des Bundes-Personalvertretungsgesetzes), daß die Mitglieder der Personalvertretungsausschüsse die Verständigung spätestens 48 Stunden vor der Sitzung erhalten. Die Einberufung auf elektronischem Weg ist einer schriftlichen Einberufung gleichzuhalten.
+§ 1. (1) Die Personalvertretungsausschüsse (Dienststellen-Fach- und Zentralausschüsse) sind unter Angabe von Zeit und Ort sowie der Tagesordnung schriftlich und so rechtzeitig einzuberufen (§ 22 Abs. 2 des Bundes-Personalvertretungsgesetzes), daß die Mitglieder der Personalvertretungsausschüsse die Verständigung spätestens 48 Stunden vor der Sitzung erhalten. Die Einberufung auf elektronischem Weg ist einer schriftlichen Einberufung gleichzuhalten. Jedem Mitglied des Personalvertretungsausschusses ist auf dessen Verlangen Einsicht in die vorhandenen Unterlagen zu den einzelnen Tagesordnungspunkten sowie in den Entwurf des Protokolls der letzten Sitzung zu gewähren.
 (2) Ohne Einhaltung der im Abs. 1 genannten Frist oder mündlich (telefonisch) einberufene Sitzungen des Personalvertretungsausschusses gelten als ordnungsgemäß einberufen, wenn der Einberufung sämtliche Ausschußmitglieder Folge leisten oder die Abwesenden die Zustimmung zur Abhaltung der Sitzung nachweisbar erklärt haben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12103067","since":"1987-09-11","amended_by":"BGBl. Nr. 441/1987"} -->
+<!-- {"label":"§ 2","id":"NOR40216950","since":"2019-08-01","amended_by":"BGBl. II Nr. 230/2019"} -->
 
-§ 2. Das Verlangen der Mitglieder eines Personalvertretungsausschusses, diesen Ausschuß einzuberufen (§ 22 Abs. 2 zweiter Satz des Bundes-Personalvertretungsgesetzes), ist schriftlich an den Vorsitzenden des Ausschusses zu richten.
+§ 2. Das Verlangen der Mitglieder eines Personalvertretungsausschusses, diesen Ausschuß einzuberufen (§ 22 Abs. 2 zweiter Satz des Bundes-Personalvertretungsgesetzes), ist schriftlich oder auf elektronischem Weg an den Vorsitzenden des Ausschusses zu richten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12095690","since":"1968-01-27"} -->
@@ -46,9 +46,9 @@ language_status: "official"
 (2) Die Tagesordnung ist vom Vorsitzenden nach Eröffnung der Sitzung und Feststellung der Beschlußfähigkeit des Ausschusses zu verlesen. Eine Ergänzung der Tagesordnung darf der Personalvertretungsausschuß nur vor dem Eingehen in die Tagesordnung beschließen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12095693","since":"1968-01-27"} -->
+<!-- {"label":"§ 6","id":"NOR40216951","since":"2019-08-01","amended_by":"BGBl. II Nr. 230/2019"} -->
 
-§ 6. Nach der Verlesung und eventuellen Ergänzung der Tagesordnung im Sinne des § 5 und nach der Genehmigung des Protokolles der letzten Sitzung (§ 16) sind dem Ausschuß die seit der letzten Sitzung eingelangten Schriftstücke und die vom Personalvertretungsausschuß abgefertigten Schriftstücke (Ein- und Auslauf) zur Kenntnis zu bringen.
+§ 6. Nach der Verlesung und eventuellen Ergänzung der Tagesordnung im Sinne des § 5 und nach der Genehmigung des Protokolles der letzten Sitzung (§ 16) sind dem Ausschuß die seit der letzten Sitzung eingelangten Schriftstücke und die vom Personalvertretungsausschuß abgefertigten Schriftstücke zur Kenntnis zu bringen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12095694","since":"1968-01-27"} -->
@@ -90,9 +90,10 @@ language_status: "official"
 (2) Eine Abstimmung über Angelegenheiten, die nicht Gegenstand der Tagesordnung sind, ist unzulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12103070","since":"1987-09-11","amended_by":"BGBl. Nr. 441/1987"} -->
+<!-- {"label":"§ 13","id":"NOR40216952","since":"2019-08-01","amended_by":"BGBl. II Nr. 230/2019"} -->
 
 § 13. (1) Jeder Antrag ist vor der Abstimmung vom Schriftführer zu verlesen.
+(1a) Abweichend von Abs. 1 kann die Verlesung durch die Schriftführerin oder den Schriftführer auf den Antragsgegenstand eingeschränkt werden, sofern nicht mindestens ein Mitglied die vollständige Verlesung bis zum Zeitpunkt der Abstimmung verlangt.
 (2) Bei Stimmengleichheit ist die Meinung angenommen, für die der Vorsitzende gestimmt hat, sofern er der stimmenstärksten Wählergruppe angehört; andernfalls ist ein Beschluß nicht zustande gekommen.
 (3) Die Feststellung des Abstimmungsergebnisses obliegt dem Vorsitzenden.
 
@@ -104,14 +105,14 @@ language_status: "official"
 (2) Die Führung des Protokolles obliegt dem Schriftführer. Werden mehrere Schriftführer gewählt, so ist bei der Wahl auch die Reihenfolge festzusetzen, in der sie bei Verhinderungen zur Führung des Protokolles herangezogen werden. Steht kein Schriftführer zur Verfügung, so hat der Ausschuß für die betreffende Sitzung einen Ersatzschriftführer zu wählen, dem die Protokollführung obliegt. Eine solche Wahl ist zu Beginn der Sitzung durchzuführen. Der Ersatzschriftführer hat auch über den vor seiner Wahl liegenden Teil der Sitzung Protokoll zu führen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12095702","since":"1968-01-27"} -->
+<!-- {"label":"§ 15","id":"NOR40216953","since":"2019-08-01","amended_by":"BGBl. II Nr. 230/2019"} -->
 
 § 15. (1) Das Protokoll hat zu enthalten:
 - a) den Tag und die Dauer der Sitzung;
 - b) die Namen der anwesenden Mitglieder des Personalvertretungsausschusses;
 - c) die Namen der entschuldigten Ausschußmitglieder unter Anführung des Entschuldigungsgrundes;
 - d) die ursprüngliche Tagesordnung und, wenn diese abgeändert wurde, die endgültige Tagesordnung (§§ 5 ff.);
-- e) sofern über diesen nicht gesonderte Aufzeichnungen geführt werden, den Ein- und Auslauf (§ 6);
+- e) sofern über diesen nicht gesonderte Aufzeichnungen geführt werden, die ein- und ausgehenden Schriftstücke (§ 6);
 - f) die Anträge in wörtlicher Fassung;
 - g) die Beschlüsse in wörtlicher Fassung;
 - h) das ziffernmäßige Ergebnis der Abstimmungen und Wahlen;
@@ -122,22 +123,27 @@ language_status: "official"
 (3) Die vom Personalvertretungsausschuß gefaßten Beschlüsse sind im Protokoll besonders hervorzuheben. Der Ausschuß kann beschließen, daß Beschlüsse auch noch gesondert zu sammeln sind (Beschlußprotokoll).
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12095703","since":"1968-01-27"} -->
+<!-- {"label":"§ 16","id":"NOR40216954","since":"2019-08-01","amended_by":"BGBl. II Nr. 230/2019"} -->
 
-§ 16. (1) Das Protokoll ist vom Schriftführer bei der nächsten Sitzung des Personalvertretungsausschusses vor dem Bericht über den Ein- und Auslauf (§ 6) zu verlesen.
-(2) Anträge auf Berichtigung oder Ergänzung des Protokolles sind unmittelbar nach Verlesung des Protokolles zu stellen. Über sie ist sogleich abzustimmen.
-(3) Das Protokoll bedarf der Genehmigung durch den Personalvertretungsausschuß. Es ist vom Schriftführer und vom Vorsitzenden der Sitzung, in der es genehmigt wurde, zu unterfertigen.
-(4) Den Mitgliedern des Personalvertretungsausschusses ist jederzeit Einsicht in das Protokoll zu gewähren.
-(5) Die Protokolle und sonstige Aufzeichnungen sind vom Schriftführer aufzubewahren und dem Nachfolger in der Funktion zu übergeben.
+§ 16. (1) Das Protokoll ist von der Schriftführerin oder vom Schriftführer bei der nächsten Sitzung des Personalvertretungsausschusses vor dem Bericht über die ein- und ausgehenden Schriftstücke (§ 6) zu verlesen.
+(2) Abweichend von Abs. 1 kann auf die Verlesung des Protokolls durch die Schriftführerin oder den Schriftführer durch Beschluss der Ausschussmitglieder verzichtet werden, sofern das Protokoll 48 Stunden vorher nachweislich in geeigneter elektronischer Form an alle Ausschussmitglieder übermittelt wurde und eine Verlesung in der gegenständlichen Sitzung nicht ausdrücklich von einem Mitglied verlangt wird.
+(3) Anträge auf Berichtigung oder Ergänzung des Protokolls sind unmittelbar nach Verlesung oder – im Falle des Abs. 2 – nach dem Beschluss über den Verzicht auf die Verlesung zu stellen. Über sie ist sogleich abzustimmen.
+(4) Das Protokoll bedarf der Genehmigung durch den Personalvertretungsausschuss. Es ist von der Schriftführerin oder vom Schriftführer und von der Vorsitzenden oder vom Vorsitzenden der Sitzung, in der es genehmigt wurde, zu unterfertigen.
+(5) Die Protokolle und sonstige Aufzeichnungen sind vom Schriftführer aufzubewahren und dem Nachfolger in der Funktion zu übergeben. Auf Verlangen ist jedem Mitglied Einsicht in alle Unterlagen zu gewähren und eine Ausfertigung des Protokolls schriftlich oder auf elektronischem Weg zur Verfügung zu stellen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12103071","since":"1987-09-11","amended_by":"BGBl. Nr. 441/1987"} -->
+<!-- {"label":"§ 17","id":"NOR40216955","since":"2019-08-01","amended_by":"BGBl. II Nr. 230/2019"} -->
 
 **Ausfertigungen**
-§ 17. (1) Schriftstücke, die namens des Personalvertretungsausschusses ausgefertigt werden, sind vom Vorsitzenden und im Falle seiner Verhinderung von seinem Stellvertreter zu unterzeichnen.
+§ 17. (1) Schriftstücke, die namens des Personalvertretungsausschusses ausgefertigt werden, sind von der Vorsitzenden oder vom Vorsitzenden und im Falle ihrer oder seiner Verhinderung von ihrer oder seiner Stellvertretung zu unterzeichnen. Die Urschrift ist jedenfalls eigenhändig zu unterschreiben.
 (2) Beschlüsse des Personalvertretungsausschusses können vor der Genehmigung (§ 16 Abs. 3) des den Beschluß enthaltenden Protokolles ausgefertigt werden, wenn es der Personalvertretungsausschuß ausdrücklich beschließt.
-(3) Bei schriftlichen Ausfertigungen, die an mehr als zehn Adressaten ergehen, kann die Unterschrift auch durch Stempelaufdruck oder im Vervielfältigungswege beigesetzt sein; in einem solchen Falle muß die Urschrift jedenfalls eigenhändig unterschrieben sein.
-(4) Besitzt der Dienststellenausschuß einen Flach- oder Rundstempel, so sind sämtliche Ausfertigungen mit diesem zu versehen.
+(Anm.: Abs. 3 und 4 aufgehoben durch Art. 1 Z 8, BGBl. II Nr. 230/2019)
+
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40216959","since":"2019-08-01","amended_by":"BGBl. II Nr. 230/2019"} -->
+
+**Ein- und ausgehende Schriftstücke**
+§ 17a. Eingehende Schriftstücke und eine Ausfertigung (Kopie) jedes der namens des Personalvertretungsausschusses abgefertigten Schriftstücks sind von der Vorsitzenden oder vom Vorsitzenden des Ausschusses aufzubewahren und der Nachfolgerin oder dem Nachfolger in der Funktion zu übergeben. Die Aufbewahrung dieser der Vorsitzenden oder dem Vorsitzenden übergebenen Schriftstücke kann der Schriftführerin oder dem Schriftführer vom Ausschuss übertragen werden. Die Übergabe und Aufbewahrung der Schriftstücke kann zusätzlich auch auf elektronischem Weg erfolgen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12095705","since":"1968-01-27"} -->
@@ -189,12 +195,12 @@ language_status: "official"
 (3) Die Bestimmungen des § 22 Abs. 2 und 3 finden auf jene Vertrauensperson sinngemäße Anwendung, die gemäß Abs. 1 die sonst dem Vorsitzenden des Dienststellenausschusses obliegenden Aufgaben wahrzunehmen hat.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12095711","since":"1968-01-27"} -->
+<!-- {"label":"§ 24","id":"NOR40216956","since":"2019-08-01","amended_by":"BGBl. II Nr. 230/2019"} -->
 
 **ABSCHNITT III**
 **Geschäftsführung der Dienststellenversammlung**
 **Einberufung**
-§ 24. (1) Die Einberufung der Dienststellenversammlung ist unter Angabe der Tagesordnung spätestens eine Woche vor ihrer Abhaltung schriftlich, jedenfalls durch Anschlag an der Amtstafel, in Ermangelung einer solchen an einer anderen Stelle der Dienststelle, so bekanntzumachen, daß sie alle Bediensteten der Dienststelle leicht zur Kenntnis nehmen können. Der Zeitpunkt der Versammlung ist dem Dienststellenleiter spätestens drei Arbeitstage vor ihrer Einberufung mitzuteilen.
+§ 24. (1) Die Einberufung der Dienststellenversammlung ist unter Angabe der Tagesordnung spätestens eine Woche vor ihrer Abhaltung schriftlich oder auf elektronischem Weg, jedenfalls durch Anschlag an der Amtstafel, in Ermangelung einer solchen an einer anderen Stelle der Dienststelle, so bekanntzumachen, daß sie alle Bediensteten der Dienststelle leicht zur Kenntnis nehmen können. Der Zeitpunkt der Versammlung ist dem Dienststellenleiter spätestens drei Arbeitstage vor ihrer Einberufung mitzuteilen.
 (2) Bei der Festlegung des Termines der Dienststellenversammlung ist darauf Bedacht zu nehmen, daß durch die Versammlung der Dienstbetrieb möglichst wenig beeinträchtigt wird.
 (3) Die Tagesordnung hat jedenfalls die Punkte zu enthalten, derentwegen gemäß § 6 Abs. 2 des Bundes-Personalvertretungsgesetzes die Einberufung der Dienststellenversammlung verlangt wurde.
 
@@ -224,7 +230,7 @@ language_status: "official"
 (2) Die einzelnen Punkte der Tagesordnung sind von dem vom Dienststellenausschuß (von den Vertrauenspersonen) bestimmten Personalvertreter zu erläutern. Im übrigen finden die Bestimmungen der §§ 7 bis 13 mit der Maßgabe sinngemäße Anwendung, daß über die Enthebung des Dienststellenausschusses (Vertrauenspersonen) im Sinne des § 5 Abs. 2 lit. b des Bundes-Personalvertretungsgesetzes jedenfalls geheim (§ 11) abzustimmen ist.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12095716","since":"1968-01-27"} -->
+<!-- {"label":"§ 29","id":"NOR40216957","since":"2019-08-01","amended_by":"BGBl. II Nr. 230/2019"} -->
 
 **Protokoll**
 § 29. (1) Über den Verlauf der Dienststellenversammlung ist ein Protokoll aufzunehmen. Die Verfassung des Protokolles obliegt dem Schriftführer des Dienststellenausschusses (§ 14 Abs. 2), in Dienststellen mit einer Vertrauensperson dieser und in Dienststellen mit zwei Vertrauenspersonen der nach § 23 Abs. 3 dazu berufenen.
@@ -237,8 +243,8 @@ language_status: "official"
 - f) das ziffernmäßige Resultat der Abstimmungen;
 - g) die Verfügungen des Vorsitzenden (Ordnungsrufe, Wortentzug usw.);
 - h) eine kurze Darstellung des Verlaufes der Versammlung.
-(3) Das Protokoll ist vom Schriftführer des Dienststellenausschusses (von der Vertrauensperson) sowie vom Vorsitzenden der Dienststellenversammlung zu unterfertigen.
-(4) Jedem Bediensteten der Dienststelle ist auf sein Verlangen Einsicht in das Protokoll zu gewähren.
+(3) Das Protokoll ist von der Schriftführerin oder vom Schriftführer des Dienststellenausschusses (von der Vertrauensperson) sowie von der Vorsitzenden oder dem Vorsitzenden der Dienststellenversammlung zu unterfertigen. Das Protokoll ist von der Schriftführerin oder vom Schriftführer des Dienststellenausschusses aufzubewahren und der Nachfolgerin oder dem Nachfolger in der Funktion zu übergeben. Die Übergabe der Protokolle kann zusätzlich auch auf elektronischem Weg erfolgen.
+(4) Jeder Bediensteten oder jedem Bediensteten der Dienststelle ist auf ihr oder sein Verlangen Einsicht in das Protokoll zu gewähren.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12097715","since":"1975-10-17","amended_by":"BGBl. Nr. 526/1975"} -->
@@ -270,3 +276,10 @@ language_status: "official"
 **ABSCHNITT VII**
 **Wahrung der Zuständigkeit**
 § 33. Fällt eine beim Dienststellenausschuß (Vertrauenspersonen) anhängig gemachte Angelegenheit nicht in den Wirkungsbereich der Dienststelle, bei der der Dienststellenausschuß (Vertrauenspersonen) errichtet ist, so hat der Dienststellenausschuß die Angelegenheit unter Übermittlung sämtlicher Unterlagen dem zuständigen Personalvertretungsausschuß mitzuteilen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40216960","since":"2019-08-01","amended_by":"BGBl. II Nr. 230/2019"} -->
+
+**ABSCHNITT VIII**
+**Inkrafttreten**
+§ 34. § 1 Abs. 1, § 2, § 6, § 13 Abs. 1a, § 15 Abs. 1 lit. e, § 16, § 17 Abs. 1, § 17a samt Überschrift, § 24 Abs. 1, § 29 Abs. 3 und 4 sowie Abschnitt VIII samt Überschrift in der Fassung der PVGO-PVWO-Novelle 2019, BGBl. II Nr. 230/2019, treten mit dem der Kundmachung folgenden Tag in Kraft. § 17 Abs. 3 und 4 in der Fassung der PVGO-PVWO-Novelle 2019, BGBl. II Nr. 230/2019, tritt mit dem Ablauf des Tages der Kundmachung außer Kraft.
