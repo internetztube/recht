@@ -137,7 +137,7 @@ Diese Berechtigung gilt nur für den Verkehr in Österreich. Die näheren Bestim
 - 2. den Nachweis darüber.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40188560","since":"2017-07-01","amended_by":"BGBl. I Nr. 15/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40216158","since":"2019-08-01","amended_by":"BGBl. I Nr. 76/2019"} -->
 
 **Lenkberechtigung für Anfänger (Probeführerschein)**
 § 4. (1) Lenkberechtigungen für alle Klassen mit Ausnahme der Klassen AM und F, die Personen erteilt werden, die vorher keine in- oder ausländische Lenkberechtigung für eine dieser Klassen besessen haben, unterliegen einer Probezeit von drei Jahren. Diese Probezeit ist in den Führerschein nicht einzutragen.
@@ -152,7 +152,7 @@ Diese Berechtigung gilt nur für den Verkehr in Österreich. Die näheren Bestim
   - c) § 16 Abs. 1 (Überholen unter gefährlichen Umständen),
   - d) § 16 Abs. 2 lit. a (Nichtbefolgen von gemäß § 52 lit. a Z 4a und Z 4c kundgemachten Überholverboten),
   - e) § 19 Abs. 7 (Vorrangverletzung),
-  - f) §§ 37 Abs. 3, 38 Abs. 2a, 38 Abs. 5 (Überfahren von „Halt“-Zeichen bei geregelten Kreuzungen),
+  - f) §§ 37 Abs. 3, 38 Abs. 2a, 38 Abs. 5 (Überfahren von „Halt“-Zeichen),
   - g) § 46 Abs. 4 lit. a und b (Fahren auf der falschen Richtungsfahrbahn auf Autobahnen);
 - 2. mit technischen Hilfsmitteln festgestellte Überschreitungen einer ziffernmäßig festgesetzten erlaubten Höchstgeschwindigkeit im Ausmaß von
   - a) mehr als 20 km/h im Ortsgebiet oder
@@ -228,14 +228,14 @@ Diese Bestimmungen gelten auch für den Fall, dass der Betreffende bei Erwerb de
 (3) Wurde die Lenkberechtigung auf mehr als 18 Monate entzogen, so ist die zweite Ausbildungsphase nach einer eventuellen Wiedererteilung der Lenkberechtigung zu durchlaufen, sofern sie nicht bereits im Rahmen der Ersterteilung der Lenkberechtigung absolviert wurde.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40184997","since":"2016-08-02","amended_by":"BGBl. I Nr. 68/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40216159","since":"2019-08-01","amended_by":"BGBl. I Nr. 76/2019"} -->
 
 **Verfahren bei der Erteilung einer Lenkberechtigung**
 § 5. (1) Ein Antrag auf Erteilung einer Lenkberechtigung darf unbeschadet des Abs. 1a nur gestellt werden, wenn der Antragsteller
-- 1. seinen Wohnsitz im Sinne des Art. 12 der Richtlinie über den Führerschein ABl. Nr. 403/2006 in Österreich hat (Abs. 2),
+- 1. seinen Wohnsitz im Sinne des Art. 12 der Richtlinie 2006/126/EG über den Führerschein, ABl. Nr. L 403 vom 30.12.2006, S.18 in Österreich hat (Abs. 2),
 - 2. das für die Absolvierung der Fahrausbildung erforderliche Mindestalter (§ 6 Abs. 2) erreicht hat und
 - 3. noch keine Lenkberechtigung für die angestrebte Klasse besitzt.
-Der Bewerber um eine Lenkberechtigung hat den Antrag auf Erteilung einer Lenkberechtigung und Ausdehnung einer Lenkberechtigung auf andere Klassen bei der von ihm besuchten Fahrschule seiner Wahl mit Sitz im Bundesgebiet einzubringen. Die Fahrschule hat den Antrag unverzüglich, spätestens am nächsten Arbeitstag im Führerscheinregister zu erfassen. Mit Erfassen des Antrages im Führerscheinregister durch die Fahrschule gilt der Antrag als eingelangt. Über diesen Antrag hat die Behörde zu entscheiden, in deren Sprengel die vom Antragsteller besuchte Fahrschule ihren Sitz hat. In den Fällen, in denen für die Erteilung einer Lenkberechtigung eine Ausbildung in der Fahrschule nicht zwingend vorgeschrieben ist oder bei Anträgen auf Eintragung des Zahlencodes 111 hat der Antragsteller den Antrag bei einer Führerscheinbehörde seiner Wahl einzubringen.
+Der Bewerber um eine Lenkberechtigung hat den Antrag auf Erteilung einer Lenkberechtigung und Ausdehnung einer Lenkberechtigung auf andere Klassen bei der von ihm besuchten Fahrschule seiner Wahl mit Sitz im Bundesgebiet einzubringen. Die Fahrschule hat den Antrag unverzüglich, spätestens am nächsten Arbeitstag im Führerscheinregister zu erfassen. Mit Erfassen des Antrages im Führerscheinregister durch die Fahrschule gilt der Antrag als eingelangt. Über diesen Antrag hat die Behörde zu entscheiden, in deren Sprengel die vom Antragsteller besuchte Fahrschule ihren Sitz hat. In den Fällen, in denen für die Erteilung einer Lenkberechtigung eine Ausbildung in der Fahrschule nicht zwingend vorgeschrieben ist oder bei Anträgen auf Eintragung eines Zahlencodes wegen des Erwerbs einer Zusatzberechtigung. hat der Antragsteller den Antrag bei einer Führerscheinbehörde seiner Wahl einzubringen.
 (1a) Ein Antrag auf Erteilung und Verlängerung einer Lenkberechtigung darf jedenfalls gestellt werden, wenn der Antragsteller nachweist, dass er für mindestens 185 Tage in Österreich eine Schule oder Universität besucht oder besucht hat.
 (2) Ein Wohnsitz in Österreich gemäß Abs. 1 Z 1 liegt vor, wenn sich die betreffende Person aufgrund ihrer persönlichen und – sofern vorhanden – beruflichen Bindungen innerhalb der letzten zwölf Monate nachweislich während mindestens 185 Tagen in Österreich aufgehalten hat oder glaubhaft macht, dass sie beabsichtigt, sich für mindestens 185 Tage in Österreich aufzuhalten. Als Wohnsitz eines Führerscheinwerbers oder besitzers, dessen berufliche Bindungen in einem anderen Staat als seine persönlichen Bindungen liegen, gilt unabhängig von der 185-tägigen Frist der Ort der persönlichen Bindungen, sofern er regelmäßig dorthin zurückkehrt. Auch wenn die Person nicht regelmäßig an den Ort der persönlichen Bindungen zurückkehrt, gilt der Ort der persönlichen Bindungen als Wohnsitz, wenn sich die Person in dem anderen Staat nur zur Ausführung eines Auftrages von bestimmter Dauer aufhält. Der Besuch einer Universität oder einer Schule hat keine Verlegung des Wohnsitzes zur Folge.
 (3) Die Behörde kann bei festgestellten Mängeln gegenüber der Fahrschule Anordnungen hinsichtlich der Entgegennahme der Anträge, Eintragungen der Daten im Führerscheinregister und anderer mit der Abwicklung des Erteilungsverfahrens in Zusammenhang stehender Angelegenheiten treffen. Die Fahrschule hat den Anordnungen der Behörde unverzüglich zu entsprechen.
@@ -389,6 +389,32 @@ Ist die Lenkberechtigung durch eine Entziehungsdauer von mehr als 18 Monaten erl
 - 5. die Form und den Inhalt des Kostenblattes,
 - 6. die Vorgangsweise bei der Ausstellung des Kostenblattes.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40216171","since":"2019-08-01","amended_by":"BGBl. I Nr. 76/2019"} -->
+
+**Fahrprüfungsverwaltung**
+§ 11a. (1) Die Organisation und Abwicklung der theoretischen Fahrprüfung, das Erstellen von Prüflisten und die automatisierte Zuweisung von Prüfungsfragen an die Kandidaten ist mittels automationsunterstützter Datenverarbeitung in Form einer zentralen Anwendung, für die der Verantwortliche gemäß § 16 Abs. 1 Z 1 zuständig ist, von einem von diesem bestellten Auftragsverarbeiter durchzuführen.
+(2) Die Daten der Kandidaten, die für die Abwicklung der theoretischen Fahrprüfung erforderlich sind, sind direkt von den Fahrschulen in ihrer Funktion gemäß § 16 Abs. 1 letzter Satz festzustellen. Die folgenden Daten sind von der Fahrschule zum Zweck der Prüfungsabwicklung aus dem Führerscheinregister zu erheben:
+- 1. § 16a Abs. 1 Z 1 lit. a bis i, und l,
+- 2. § 16a Abs. 1 Z 2 lit. c, d, h, j und k,
+- 3. § 16a Abs. 1 Z 3 lit. b und e,
+- 4. § 16b Abs. 3 Z 5 und 6.
+(3) Das Anlegen der Kandidaten hat in der zentralen Anwendung durch die Fahrschule und die Überprüfung des Vorliegens der Voraussetzungen bei den Kandidaten hat durch die in Abs. 1 genannte Behörde stattzufinden.
+(4) Die Zuweisung der Prüfungsfragen an den Kandidaten hat in der zentralen Anwendung mittels Zufallsprinzip aus der vorhandenen Datenbank der Prüfungsfragen zu erfolgen, die Auswertung der theoretischen Fahrprüfung hat automatisiert in der zentralen Anwendung durch die in Abs. 1 genannte Behörde zu erfolgen.
+(5) Die folgenden Daten sind im Zuge der Prüfungsabwicklung automatisiert oder durch die Aufsichtsperson der in Abs. 1 genannten Behörde zu erheben:
+- 1. Kennnummer der Aufsichtsperson,
+- 2. Datum der Prüfung,
+- 3. Sprache in der die Prüfung abgelegt wurde,
+- 4. Identifikationsnummer des Kandidaten,
+- 5. Identifikationsnummer der Klasse,
+- 6. Identifikationsnummer der Prüfungsfragen,
+- 7. Version der Prüfungsfragen,
+- 8. Prüfungsfragennummer und die dazugehörige(n) Antwort(en),
+- 9. erreichte Punkteanzahl,
+- 10. Dauer der Prüfung,
+- 11. für die Nachvollziehbarkeit des Prüfungsablaufs notwendigen Verbindungsdaten.
+(6) Zum Zweck der Übertragung der Prüfungsdaten ins Führerscheinregister haben die Fahrschulen die Daten gemäß Abs. 2 und 5 in ihrer Funktion als Auftragsverarbeiter bis zwei Wochen nach Ablegung der theoretischen Fahrprüfung aufzubewahren. Die Daten gemäß Abs. 2 und 5 sind drei Jahre nach Ablegung der theoretischen Fahrprüfung durch die in Abs. 1 genannte Behörde zu anonymisieren. Die anonymisierten Daten dürfen für statistische Auswertungen im Zusammenhang mit der theoretischen Fahrprüfung herangezogen werden.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40172240","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
 
@@ -429,7 +455,7 @@ Liegt die vom Führerscheinbesitzer angegebene Adresse nicht in Österreich, so 
 - 5. die Vorgangsweise bei der Ausstellung des Führerscheines und des vorläufigen Führerscheines.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40147657","since":"2013-02-26","amended_by":"BGBl. I Nr. 43/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40216936","since":"2019-08-01","amended_by":"BGBl. I Nr. 76/2019"} -->
 
 **Pflichten des Kraftfahrzeuglenkers**
 § 14. (1) Jeder Lenker eines Kraftfahrzeuges hat unbeschadet der Bestimmungen des § 102 Abs. 5 KFG 1967 auf Fahrten mitzuführen
@@ -444,7 +470,7 @@ und auf Verlangen die entsprechenden Dokumente den gemäß § 35 Abs. 2 zuständ
 (4) Wenn ein Führerschein ungültig geworden ist, hat dessen Besitzer ohne unnötigen Aufschub den Führerschein bei der Behörde abzuliefern und gegebenenfalls die Ausstellung eines neuen Führerscheines zu beantragen (§ 15). Ein Führerschein ist ungültig, wenn die behördlichen Eintragungen, Unterschriften oder Stempel unkenntlich geworden sind, das Lichtbild fehlt oder den Besitzer nicht mehr einwandfrei erkennen läßt, oder Beschädigungen oder Merkmale seine Vollständigkeit, Einheit oder Echtheit in Frage stellen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 31/2008)
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 134/1999)
-(7) Eine Person, die im Besitz mehrerer in einem EWR-Staat ausgestellter Führerscheine ist, hat alle bis auf den zuletzt ausgestellten Führerschein bei der Behörde abzuliefern. Die abgelieferten Führerscheine sind der jeweiligen Ausstellungsbehörde zurückzustellen.
+(7) Eine Person, die im Besitz mehrerer in einem EWR-Staat ausgestellter Führerscheine ist, hat alle bis auf den zuletzt ausgestellten Führerschein bei der Behörde unverzüglich abzuliefern. Die abgelieferten Führerscheine sind der jeweiligen Ausstellungsbehörde zurückzustellen.
 (8) Ein Kraftfahrzeug darf nur in Betrieb genommen oder gelenkt werden, wenn beim Lenker der Alkoholgehalt des Blutes weniger als 0,5 g/l (0,5 Promille) oder der Alkoholgehalt der Atemluft weniger als 0,25 mg/l beträgt. Bestimmungen, die für den betreffenden Lenker geringere Alkoholgrenzwerte festsetzen, bleiben unberührt.
 
 ## § 15
@@ -592,7 +618,7 @@ Die in § 16b Abs. 1, 1a und 4 genannten sonstigen Stellen ermitteln und verarbe
 (2) Daten über Mopedausweise sind bis zur Mitteilung über das Ableben des Besitzers des Mopedausweises längstens aber 100 Jahre nach der erstmaligen Ausstellung des Mopedausweises aufzubewahren.
 
 ## § 16b
-<!-- {"label":"§ 16b","id":"NOR40203985","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 16b","id":"NOR40216163","since":"2019-08-01","amended_by":"BGBl. I Nr. 76/2019"} -->
 
 **Verarbeitung der Daten des Führerscheinregisters**
 § 16b. (1) Die Fahrschule darf in die in § 16a Abs. 1 Z 1 lit. a bis i, l, m und Z 2 lit. a, b, c (soweit es das Ergebnis der Verkehrszuverlässigkeitsprüfung betrifft), d, e (soweit es das Ergebnis der Untersuchung betrifft), f (jedoch nicht den Grund für die Befristung, Beschränkung oder Auflage), g bis k und Z 3 lit. a bis e und l bis n genannten Daten Einsicht nehmen. Sofern die Lenkberechtigung aufgrund des ärztlichen Gutachtens durch Zahlencodes einzuschränken ist, dürfen diese Zahlencodes ausschließlich für die Erstellung des vorläufigen Führerscheines in nicht verbalisierter Form abgerufen werden. Die Fahrschule hat folgende Daten elektronisch zu erfassen und im Wege der Datenfernübertragung dem Führerscheinregister zu übermitteln:
@@ -631,10 +657,10 @@ Der Verein hat eine Anfrage an das Zentrale Melderegister durchzuführen. Diese 
 (4a) Das Bundesministerium für Verkehr, Innovation und Technologie ist zwecks Qualitätssicherung der Fahrprüfung berechtigt, in die in § 16a Abs. 1 Z 1 und 11 genannten Daten Einsicht zu nehmen und darf insbesondere diese Daten verarbeiten und in pseudonymisierter Form für Statistiken verwenden. Weiters darf es zur Qualitätssicherung der Fahrprüfung die in § 16a Abs. 1 Z 11 genannten Daten mit den in § 16a Abs. 1 Z 1 sowie in § 16b Abs. 3 Z 5 bis 7 genannten Daten (in pseudonymisierter Form) wie insbesondere Geschlecht und Alter des Bewerbers um eine Lenkberechtigung, die geprüfte Klasse und das Ergebnis der Prüfung sowie den Namen der Fahrschule, in der der Bewerber um eine Lenkberechtigung ausgebildet wurde, auswerten.
 (4b) Der Landeshauptmann ist zur Qualitätssicherung der Fahrprüfung berechtigt, in die in § 16a Abs. 1 Z 1 und 11 genannten Daten der im jeweiligen Bundesland bestellten Fahrprüfer Einsicht zu nehmen und darf insbesondere diese Daten verarbeiten und in pseudonymisierter Form für Statistiken verwenden. Weiters darf er zur Qualitätssicherung der Fahrprüfung die in § 16a Abs. 1 Z 11 genannten Daten mit den in § 16a Abs. 1 Z 1 sowie in § 16b Abs. 3 Z 5 bis 7 genannten Daten (jeweils das Bundesland betreffend und in pseudonymisierter Form) wie insbesondere Geschlecht und Alter des Bewerbers um eine Lenkberechtigung, die geprüfte Klasse und das Ergebnis der Prüfung sowie den Namen der Fahrschule, in der der Bewerber um eine Lenkberechtigung ausgebildet wurde, auswerten.
 (5) Die in § 16a Abs. 1 Z 10 und Z 12 bis 14 genannten Daten sind jeweils von der Behörde einzutragen, in deren Sprengel die jeweilige Stelle ihren Sitz hat.
-(6) Für die Richtigkeit der Eintragung der in § 16a genannten Daten ist die jeweils zur Eintragung gemäß Abs. 1 bis 5 verpflichtete Stelle verantwortlich. Die Berechtigung zur Einsichtnahme in das Führerscheinregister und die Berechtigung zur Vornahme von Eintragungen hat seitens der Bundesrechenzentrum GmbH so zu erfolgen, dass eine Nachvollziehbarkeit der Zugriffe auf die Daten des Führerscheinregisters gewährleistet ist. Eine Suche von Daten einzelner Antragsteller durch die in Abs. 1 und 4 genannten beteiligten Stellen darf nur mit engen Suchkriterien erfolgen und nur entweder
+(6) Für die Richtigkeit der Eintragung der in § 16a genannten Daten ist die jeweils zur Eintragung gemäß Abs. 1 bis 5 verpflichtete Stelle verantwortlich. Die Berechtigung zur Einsichtnahme in das Führerscheinregister und die Berechtigung zur Vornahme von Eintragungen hat seitens der Bundesrechenzentrum GmbH so zu erfolgen, dass eine Nachvollziehbarkeit der Zugriffe auf die Daten des Führerscheinregisters gewährleistet ist. Eine Suche von Daten einzelner Antragsteller durch die in Abs. 1, 1a und 4 genannten beteiligten Stellen darf nur mit engen Suchkriterien erfolgen und nur entweder
 - 1. zumindest über die Eingabe des Vor- und Zunamens sowie des Geburtsdatums oder
 - 2. die Antragsnummer
-möglich sein. Die in Abs. 1 und 4 genannten beteiligten Stellen dürfen die ihnen zugänglichen oder von ihnen verarbeiteten personenbezogenen Daten der Führerscheinbesitzer nur für die Erfüllung der ihnen im Rahmen dieses Bundesgesetzes übertragenen Aufgaben verarbeiten.
+möglich sein. Die in Abs. 1, 1a und 4 genannten beteiligten Stellen dürfen die ihnen zugänglichen oder von ihnen verarbeiteten personenbezogenen Daten der Führerscheinbesitzer nur für die Erfüllung der ihnen im Rahmen dieses Bundesgesetzes übertragenen Aufgaben verarbeiten.
 (7) Das Führerscheinregister hat eine vollständige Protokollierung aller erfolgter und versuchter Datenabfragen vorzunehmen aus der erkennbar ist, welcher Person welche Daten aus dem Führerscheinregister übermittelt wurde. Diese Protokolldaten sind zu speichern und drei Jahre nach der Entstehung dieser Daten zu löschen.
 (8) Die gemäß § 16a in das Führerscheinregister aufgenommenen pseudonymisierten Antragsdaten und Daten über ausgestellte Führerscheine aller Führerscheinbehörden sind im Wege der Datenfernübertragung zwecks Erstellung einer bundeseinheitlichen Statistik der Führerscheinangelegenheiten kostenlos der Bundesanstalt Statistik Österreich zu übermitteln.
 
@@ -686,7 +712,7 @@ Im Rahmen der in Z 2, 4 und 5 genannten Ausbildung ist auch der Abschnitt „Ris
 (6) Der Bundesminister für Verkehr, Innovation und Technologie hat nach den Erfordernissen der Verkehrssicherheit, dem jeweiligen Stand der Wissenschaft und Technik entsprechend, durch Verordnung die näheren Bestimmungen festzusetzen über den Inhalt, den Umfang, die Art und den Ablauf der Ausbildung und Prüfung gemäß Abs. 1 Z 2 bis 6.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40188557","since":"2017-07-01","amended_by":"BGBl. I Nr. 15/2017"} -->
+<!-- {"label":"§ 18a","id":"NOR40216164","since":"2019-08-01","amended_by":"BGBl. I Nr. 76/2019"} -->
 
 **Lenkberechtigung für die Klassen A1, A2 und A**
 § 18a. (1) Eine Lenkberechtigung für die Klasse A2 darf neben der in § 3 Abs. 1 genannten Vorgangsweise auch einer Person erteilt werden, die seit mindestens zwei Jahren im Besitz der Lenkberechtigung für die Klasse A1 ist, die zweite Ausbildungsphase gemäß § 4b Abs. 3 absolviert hat und entweder
@@ -699,7 +725,7 @@ Wird die praktische Ausbildung gemäß Z 2 absolviert, so ist der vorläufige F�
 Wird die praktische Ausbildung gemäß Z 2 absolviert, so ist der vorläufige Führerschein von der Behörde auszustellen. Abweichend von § 13 Abs. 1 erster Satz gilt mit der Ausstellung dieses vorläufigen Führerscheines die Lenkberechtigung für die Klasse A als erteilt. Für den Erwerb einer Lenkberechtigung für die Klasse A nach den Bestimmungen dieses Absatzes ist ein ärztliches Gutachten unbeschadet der Bestimmungen des § 24 Abs. 4 nur dann erforderlich, wenn der Antrag nach Vollendung des 30. Lebensjahres gestellt wird und das letzte ärztliche Gutachten im Zeitpunkt der Entscheidung älter als 18 Monate ist.
 (3) Eine Lenkberechtigung für die Klasse A darf auch ohne vorangegangenem Besitz einer Lenkberechtigung für die Klasse A2 erteilt werden, wenn der Führerscheinwerber das 24. Lebensjahr vollendet hat. Weiters darf eine Lenkberechtigung für die Klasse A einem Führerscheinwerber, der das 24. Lebensjahr vollendet hat, erteilt werden, wenn er seit mindestens vier Jahren im Besitz der Klasse A1 ist, die zweite Ausbildungsphase gemäß § 4b Abs. 3 absolviert hat und eine praktische Fahrprüfung auf einem Motorrad der Klasse A erfolgreich abgelegt hat. Ein ärztliches Gutachten ist in diesem Fall unbeschadet der Bestimmungen des § 24 Abs. 4 nur dann erforderlich, wenn der Antrag nach Vollendung des 30. Lebensjahres gestellt wird und das letzte ärztliche Gutachten im Zeitpunkt der Entscheidung älter als 18 Monate ist.
 (4) Ein Bewerber um eine vorgezogene Lenkberechtigung für die Klasse B darf die theoretische und praktische Ausbildung für die Klasse A2 in einer Fahrschule mit dem vollendeten 16. Lebensjahr beginnen. Die praktische Fahrprüfung für die Klasse A2 darf erst mit Vollendung des 18. Lebensjahres abgelegt werden.
-(5) Beim Erwerb der Klasse A1 gelten die Bestimmungen über den Probeführerschein (§ 4) jedenfalls bis zum 21. Lebensjahr. Die Probezeit gilt im Rahmen des Stufenzuganges nur beim jeweils ersten Erwerb einer der Klassen A1 oder A2.
+(5) Beim Erwerb der Klasse A1 gelten die Bestimmungen über den Probeführerschein (§ 4) jedenfalls bis zum vollendeten 21. Lebensjahr. Die Probezeit gilt im Rahmen des Stufenzuganges nur beim jeweils ersten Erwerb einer der Klassen A1 oder A2.
 (6) Einem Bewerber um eine Lenkberechtigung der Klasse A1, der seit mindestens zwei Jahren ununterbrochen im Besitz der Berechtigung gemäß § 2 Abs. 1 Z 5 lit. c ist, ist die im Rahmen des Erwerbs der Berechtigung gemäß § 2 Abs. 1 Z 5 lit. c absolvierte praktische Ausbildung anzurechnen.
 (7) Die in Abs. 1 Z 2 und in Abs. 2 Z 2 genannte praktische Ausbildung darf außer von Fahrschulen auch von Vereinen von Kraftfahrzeugbesitzern sofern sie im Kraftfahrbeirat vertreten sind, abgehalten werden. Diese Ausbildungen dürfen von Fahrlehrern für die Klasse A oder von Instruktoren, die zur Durchführung des Fahrsicherheitstrainings befugt sind, durchgeführt werden. Über diese Ausbildungen sind von der durchführenden Stelle entsprechende Aufzeichnungen zu führen und auf Verlangen der Behörde vorzulegen.
 
@@ -971,10 +997,10 @@ in Betracht. Die zu absolvierende Maßnahme ist von der Behörde festzusetzen, w
 (3) Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung die näheren Bestimmungen über Inhalt und Umfang der internen theoretischen und praktischen Ausbildung und Prüfung gemäß § 1 Abs. 3 Z 2 festzusetzen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40172256","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
+<!-- {"label":"§ 33","id":"NOR40216167","since":"2019-08-01","amended_by":"BGBl. I Nr. 76/2019"} -->
 
 **Internationale Führerscheine**
-§ 33. (1) Dem Besitzer eines nationalen Führerscheines ist auf Antrag von der gemäß § 5 Abs. 2 zuständigen Behörde ein internationaler Führerschein gemäß Art. 41 Abs. 1 lit. c des Wiener Übereinkommens, Art. 24 des Genfer Abkommens oder Art. 7 des Pariser Übereinkommens über den Verkehr von Kraftfahrzeugen BGBl. Nr. 304/1930, mit dem entsprechenden Berechtigungsumfang auszustellen. Über seine Ausstellung sind entsprechende Aufzeichnungen zu führen. Die Gültigkeit des internationalen Führerscheines erlischt ein Jahr nach dem Tag der Ausstellung.
+§ 33. (1) Dem Besitzer eines nationalen Führerscheines ist auf Antrag von der gemäß § 5 Abs. 2 zuständigen Behörde ein internationaler Führerschein gemäß Art. 41 Abs. 2 lit. a sublit. ii) des Wiener Übereinkommens, Art. 24 des Genfer Abkommens oder Art. 7 des Pariser Übereinkommens über den Verkehr von Kraftfahrzeugen BGBl. Nr. 304/1930, mit dem entsprechenden Berechtigungsumfang auszustellen. Über seine Ausstellung sind entsprechende Aufzeichnungen zu führen. Die Gültigkeit des internationalen Führerscheines erlischt ein Jahr nach dem Tag der Ausstellung.
 (2) Wurden Vereine gemäß § 36 Abs. 2 Z 3 zur Ausstellung der internationalen Führerscheine ermächtigt, so dürfen Anträge auf Ausstellung dieser Dokumente nur bei solchen Vereinen eingebracht werden; stellt jedoch der ermächtigte Verein die Dokumente nicht binnen einer Woche nach Einlangen des Antrages aus, so kann der Antrag auch bei der im Abs. 1 angeführten Behörde eingebracht werden.
 (3) Einer Person ohne Wohnsitz (§ 5 Abs. 1 Z 1) im Bundesgebiet, die keinen nationalen Führerschein (§ 23 Abs. 6) vorweisen kann und für das Abhandenkommen des Dokumentes einen zureichenden Grund, wie etwa Verlust oder Diebstahl, glaubhaft macht, ist auf Antrag, wenn keine Bedenken bestehen, ein internationaler Führerschein gemäß Abs. 1 auszustellen. Dieser berechtigt zum Lenken eines Kraftfahrzeuges in Österreich in Verbindung mit der Bestätigung der Anzeige gemäß § 14 Abs. 3 auf die Dauer von sechs Wochen.
 
@@ -1016,7 +1042,7 @@ Im Bestellungsdekret ist insbesondere festzuhalten, für welche Klassen der Fahr
 - 10. die Voraussetzungen um als Fahrprüferprüfer und/oder als Auditor herangezogen zu werden.
 
 ## § 34b
-<!-- {"label":"§ 34b","id":"NOR40172288","since":"2016-01-01","amended_by":"BGBl. I Nr. 74/2015"} -->
+<!-- {"label":"§ 34b","id":"NOR40216168","since":"2019-08-01","amended_by":"BGBl. I Nr. 76/2019"} -->
 
 **Persönliche Voraussetzungen der Fahrprüfer**
 § 34b. (1) Zum Fahrprüfer für die Klasse B darf nur bestellt werden, wer
@@ -1032,7 +1058,7 @@ Im Bestellungsdekret ist insbesondere festzuhalten, für welche Klassen der Fahr
   - a) mindestens drei Jahre lang als Fahrprüfer für die Klasse B tätig war oder
   - b) eine mindestens fünfjährige Fahrpraxis mit Fahrzeugen der entsprechenden Klasse nachweisen kann, oder
   - c) über einen Nachweis einer Fahrpraxis von höherem Niveau, als für den Erwerb einer Lenkberechtigung dieser Klasse erforderlich ist, verfügt,
-- 2. die Lenkberechtigung für die betreffende Klasse besitzt; für den Erwerb der Prüfberechtigung für die Klasse F ist auch eine Lenkberechtigung für die Klassen B und BE ausreichend,
+- 2. die Lenkberechtigung für die betreffende Klasse besitzt;
 - 3. die entsprechende Prüferausbildung absolviert und eine Befähigungsprüfung als Fahrprüfer für die entsprechende Klasse erfolgreich abgelegt hat und
 - 4. innerhalb der letzten drei Jahre vor der Bestellung keinen Entzug der Lenkberechtigung wegen eines der in § 7 Abs. 3 genannten Delikte hatte.
 (3) Ein Fahrprüfer darf Fahrprüfungen für die Klassen A1, A2 und A abnehmen, wenn er die Prüfberechtigung für die Klasse A erworben hat. Ein Fahrprüfer darf Fahrprüfungen für die Klassen C(C1), und C1E abnehmen, wenn er die Prüfberechtigung für die Klasse CE erworben hat. Die Prüfberechtigung für die Klassen B oder CE umfasst auch jene für die Klasse F. Ein Fahrprüfer darf Fahrprüfungen für die Klassen D(D1) und D1E abnehmen, wenn er die Prüfberechtigung für die Klasse DE erworben hat.
@@ -1213,7 +1239,7 @@ zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin au
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40203987","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 43","id":"NOR40216170","since":"2019-08-01","amended_by":"BGBl. I Nr. 76/2019"} -->
 
 **Inkrafttreten und Aufhebung**
 § 43. (1) Dieses Bundesgesetz tritt mit 1. November 1997 in Kraft, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
@@ -1245,6 +1271,7 @@ zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin au
 (24) § 4a Abs. 3, § 5 Abs. 1 und 1a, § 23 Abs. 1 und 5, § 29 Abs. 1 und § 36 Abs. 2a und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2016 treten am Tag nach der Kundmachung in Kraft. § 4a Abs. 5, § 18a Abs. 7 und § 41a Abs. 15 treten am 1. Oktober 2016 in Kraft, zugleich tritt § 2 Abs. 1 Z 9 lit. c außer Kraft.
 (25) § 2 Abs. 1a, § 6 Abs. 2 und § 18 Abs. 1, 4 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2017 treten am 1. März 2017 in Kraft. § 4 Abs. 1 bis 3 und 6, § 18a Abs. 5, § 19 Abs. 2 und § 41 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2017 treten am 1. Juli 2017 in Kraft. § 26 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2017 tritt am 1. September 2017 in Kraft. § 2 Abs. 1a tritt am 1. März 2022 außer Kraft. Verordnungen auf Grund des § 26 Abs. 6 in der Fassung BGBl. I Nr. 15/2017 können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft treten.
 (26) § 16 Abs. 1 und 4, die Überschrift zu § 16b, § 16b Abs. 4a, 4b, 6 und 8 sowie § 36 Abs. 2 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(27) § 4 Abs. 6, § 5 Abs. 1, § 11a samt Überschrift, § 14 Abs. 7, § 16b Abs. 6, § 18a Abs. 5, § 33 Abs. 1 und § 34b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2019 treten am Tag nach der Kundmachung in Kraft. § 7 Abs. 7 und 8, § 11 Abs. 6, § 14 Abs. 1a, § 30 Abs. 2, § 30a Abs. 2 und § 38 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2019 treten am 1. September 2019 in Kraft.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40172263","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
