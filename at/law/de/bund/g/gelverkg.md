@@ -422,7 +422,7 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 § 18f. Jeder selbstständige Kraftfahrer hat Aufzeichnungen über die von ihm geleistete Arbeitszeit zu führen und diese mindestens 2 Jahre lang aufzubewahren. Diese Aufzeichnungen sind der Behörde nach Aufforderung lückenlos und geordnet nach Datum zur Verfügung zu stellen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40147517","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40216009","since":"2019-08-01","amended_by":"BGBl. I Nr. 83/2019"} -->
 
 **ABSCHNITT VI**
 **Übergangsbestimmungen**
@@ -433,6 +433,7 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (4) Dieses Bundesgesetz in der Fassung BGBl. I Nr. 24/2006 gilt als Neuregelung im Sinne des § 375 Abs. 4 der GewO 1994.
 (5) § 10 Abs. 6 ist sechs Monate nach In-Kraft-Treten dieses Bundesgesetzes in der Fassung BGBl. I Nr. 24/2006 anzuwenden.
 (6) Natürliche Personen, denen vor dem 4. Dezember 2011 eine Konzession gemäß § 5 erteilt wurde, gelten als Verkehrsleiter im Sinne des Artikels 4 Verordnung (EG) Nr. 1071/09. Ist in einem Unternehmen die Bestellung eines gewerberechtlichen Geschäftsführers gemäß § 39 GewO 1994 zum Zeitpunkt des Inkrafttretens dieses Gesetzes, in der Fassung BGBl. I Nr. …/2013, von der Behörde bescheidmäßig genehmigt worden, so gilt jedenfalls dieser als Verkehrsleiter. Unternehmen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes keinen Verkehrsleiter benannt haben, müssen innerhalb eines Monats einen Verkehrsleiter benennen.
+(7) Ab dem Inkrafttreten dieses Bundesgesetzes in der Fassung BGBl. I Nr. 83/2019 dürfen Konzessionen für das mit Personenkraftwagen betriebene Mietwagen-Gewerbe nicht mehr erteilt werden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12087576","since":"1996-03-08"} -->
@@ -442,7 +443,7 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (2) Am Tag des Inkrafttretens dieses Bundesgesetzes, in der Fassung BGBl. Nr. 129/1993, anhängige Verfahren sind nach der bis zum Inkrafttreten des Bundesgesetzes BGBl. Nr. 129/1993 geltenden Rechtslage zu Ende zu führen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40204097","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40216010","since":"2019-08-01","amended_by":"BGBl. I Nr. 83/2019"} -->
 
 **Wirksamkeitsbeginn und Vollziehung**
 § 21. (1) Mit der Vollziehung, ausgenommen § 1 Abs. 3, ist der Bundesminister für Verkehr, Innovation und Technologie betraut.
@@ -452,6 +453,7 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (5) Der Entfall des § 16 Abs. 6 und §16 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 treten mit 1. Jänner 2014 in Kraft.
 (6) § 3 Abs. 1 Z 3 und § 15 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2014 treten mit 1. September 2014 in Kraft.
 (7) § 18a Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
+(8) Die §§ 3 Abs. 1 Z 2 und 3, 5 Abs. 2b, 2c, 4, 5a, 7 und 8 Z 1, 5 und 7, 6 Abs. 1 und 2, 10 Abs. 4 und 6, 13 Abs. 3 und 4, 14 Abs. 4, 16 Abs. 2 und 19 Abs. 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2019 treten mit 1. September 2020 in Kraft. §§ 14 Abs. 1a und 1b treten mit 1. Jänner 2020 in Kraft. 19 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2019 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40147518","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
