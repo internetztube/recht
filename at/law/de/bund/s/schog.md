@@ -68,7 +68,7 @@ Die jungen Menschen sollen zu gesunden und gesundheitsbewussten, arbeitstüchtig
 - 2. die berufsbildenden Pflichtschulen (Berufsschulen).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40150837","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40216780","since":"2019-08-01","amended_by":"BGBl. I Nr. 86/2019"} -->
 
 **§ 4. Allgemeine Zugänglichkeit der Schulen**
 (1) Die öffentlichen Schulen sind allgemein ohne Unterschied der Geburt, des Geschlechtes, der Rasse, des Standes, der Klasse, der Sprache und des Bekenntnisses zugänglich. Aus organisatorischen oder lehrplanmäßigen Gründen können jedoch Schulen und Klassen eingerichtet werden, die nur für Knaben oder nur für Mädchen bestimmt sind, sofern dadurch keine Minderung der Organisation eintritt.
@@ -77,7 +77,7 @@ Die jungen Menschen sollen zu gesunden und gesundheitsbewussten, arbeitstüchtig
 - b) wenn der Schüler dem für die Schule vorgesehenen Schulsprengel nicht angehört;
 - c) wenn für die Schule kein Schulsprengel vorgesehen ist, wegen Überfüllung der Schule.
 (3) Für Privatschulen gelten die Bestimmungen des Abs. 1 mit der Maßgabe, daß an Schulen, deren Schulerhalter eine gesetzlich anerkannte Kirche oder Religionsgesellschaft, eine nach deren Recht bestehende Einrichtung oder ein anderer Rechtsträger ist, sofern er nicht öffentlich-rechtlichen Charakter hat, die Auswahl der Schüler nach dem Bekenntnis und nach der Sprache sowie die Geschlechtertrennung zulässig sind.
-(4) (Grundsatzbestimmung) Die Bestimmungen des Abs. 1 und 2 gelten für öffentliche Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, als Grundsatzbestimmungen. Die nach dem Ausführungsgesetz zuständige Behörde hat vor der Festlegung der Geschlechtertrennung den Schulerhalter und die zuständige Schulbehörde (Kollegium) zu hören.
+(4) (Grundsatzbestimmung) Die Bestimmungen des Abs. 1 und 2 gelten für öffentliche Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, als Grundsatzbestimmungen. Die nach dem Ausführungsgesetz zuständige Behörde hat vor der Festlegung der Geschlechtertrennung den Schulerhalter und die zuständige Schulbehörde zu hören.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40163181","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
@@ -578,12 +578,12 @@ die im Hinblick auf die Berufsgrundbildung sowie zur Erweiterung und Vertiefung 
 (2) Für Schüler mit sonderpädagogischem Förderbedarf findet der Lehrplan der Polytechnischen Schule insoweit Anwendung, als erwartet werden kann, dass ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im Übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung. Für körperbehinderte und sinnesbehinderte Schüler hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der Polytechnischen Schule (§ 28) Abweichungen vom Lehrplan festzulegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40212166","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 30","id":"NOR40216783","since":"2019-08-01","amended_by":"BGBl. I Nr. 86/2019"} -->
 
 **§ 30. (Grundsatzbestimmung) Aufbau der Polytechnischen Schule.**
 (1) Die Polytechnische Schule umfaßt ein Schuljahr (9. Schulstufe).
 (2) Die Schüler der Polytechnischen Schule sind unter Bedachtnahme auf eine für die Unterrichtsführung erforderliche Mindestschülerzahl in Klassen zusammenzufassen.
-(3) Sofern in den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache eine Differenzierung nach zwei Leistungsniveaus erfolgt, sind die Schüler mehrerer Klassen entsprechend ihrem Leistungsniveau unter Anwendung des § 8a nach Möglichkeit in Schülergruppen zusammenzufassen. Die Zusammenfassung in Schülergruppen kann bei einem gemeinsamen Unterricht von Schülern mit sonderpädagogischem Förderbedarf und Schülern ohne sonderpädagogischen Förderbedarf entfallen.
+(3) Sofern in den Pflichtgegenständen Deutsch und Kommunikation, Angewandte Mathematik und Lebende Fremdsprache eine Differenzierung nach zwei Leistungsniveaus erfolgt, sind die Schülerinnen und Schüler mehrerer Klassen entsprechend ihrem Leistungsniveau unter Anwendung des § 8a nach Möglichkeit in Schülergruppen zusammenzufassen. Die Zusammenfassung in Schülergruppen kann bei einem gemeinsamen Unterricht von Schülern mit sonderpädagogischem Förderbedarf und Schülern ohne sonderpädagogischen Förderbedarf entfallen.
 (3a) Zur Ermöglichung eines zeitweisen gemeinsamen Unterrichtes von Schülern ohne sonderpädagogischen Förderbedarf und Schülern mit sonderpädagogischem Förderbedarf können zeitweise Klassen der Polytechnischen Schule und Sonderschulklassen gemeinsam geführt werden.
 (4) Polytechnische Schulen können als ganztägige Polytechnische Schulen geführt werden.
 
@@ -1248,7 +1248,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (2) Für Aufnahmsbewerberinnen und Aufnahmsbewerber an allgemeinbildenden höheren und berufsbildenden mittleren und höheren Schulen, die die Hauptschule bis Ablauf des Schuljahres 2018/19 oder die Neue Mittelschule bis Ablauf des Schuljahres 2019/20 oder die Pflichtschulabschluss-Prüfung nach dem Pflichtschulabschluss-Prüfungs-Gesetz, BGBl. I Nr. 72/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 oder einer früheren Fassung, bis Ablauf des Schuljahres 2022/23 abgeschlossen haben, gelten die §§ 40, 55 und 68 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40213809","since":"2019-04-25","amended_by":"BGBl. I Nr. 35/2019"} -->
+<!-- {"label":"§ 131","id":"NOR40216784","since":"2019-08-01","amended_by":"BGBl. I Nr. 86/2019"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1414,15 +1414,21 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 - 1. Der Schlussteil des § 31, § 128a Abs. 1 sowie § 130c samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 3 Abs. 4 Z 2 (in der Fassung der Z 1) und Abs. 6 Z 1 (in der Fassung der Z 3), § 8 lit. g sublit. cc sowie lit. p, § 10 Abs. 3, § 22, § 23 Abs. 1 und 2, § 33a Abs. 1, § 39 Abs. 2 sowie § 130d samt Überschrift treten mit 1. September 2019 in Kraft; gleichzeitig treten § 3 Abs. 4 Z 2 und der 2. Unterabschnitt im II. Hauptstück Teil A Abschnitt I außer Kraft,
 - 3. (Grundsatzbestimmung) § 12 Abs. 2a Z 2, § 24 Abs. 3, § 25 Abs. 1 lit. b sowie Abs. 3, 4 und 6, § 26 sowie § 31 Z 2 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind innerhalb eines Jahres zu erlassen und mit 1. September 2020 in Kraft zu setzen; abweichend davon sind die Regelungen zum Entfall der Hauptschule spätestens mit 1. September 2019 in Kraft zu setzen,
-- 4. die Überschrift des Unterabschnittes 2a im II. Hauptstück Teil A Abschnitt I, § 3 Abs. 4 Z 2 (in der Fassung der Z 2) und Abs. 6 Z 1 (in der Fassung der Z 2), § 8 lit. o, § 8a Abs. 1 Z 5, § 21a samt Überschrift, die Überschrift betreffend § 21b, § 21b Abs. 1, 2, 3 und 4, die Überschrift betreffend § 21d, § 21d Abs. 1, 2, 2a, 3 und 4, § 21e samt Überschrift, § 21f samt Überschrift, § 21g Abs. 1 und 2, § 21h, § 23 Abs. 1 und 2, § 40 Abs. 2 und 3, § 46 Abs. 2, § 47 Abs. 3, § 55 Abs. 1 und 1a, § 68 Abs. 1 sowie § 131a Abs. 1 treten mit 1. September 2020 in Kraft; gleichzeitig tritt § 40 Abs. 3a außer Kraft,
-- 5. (Grundsatzbestimmung) § 28 Abs. 2 und § 30 Abs. 3 erster Satz treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen eines Jahres zu erlassen und mit 1. September 2020 in Kraft zu setzen.
+- 4. die Überschrift des Unterabschnittes 2a im II. Hauptstück Teil A Abschnitt I, § 3 Abs. 4 Z 2 (in der Fassung der Z 2) und Abs. 6 Z 1 (in der Fassung der Z 2), § 8 lit. o, § 8a Abs. 1 Z 5, § 21a samt Überschrift, die Überschrift betreffend § 21b, § 21b Abs. 1, 2, 3 und 4, die Überschrift betreffend § 21d, § 21e samt Überschrift, § 21f samt Überschrift, § 21g Abs. 1 und 2, § 21h, § 23 Abs. 1 und 2, § 28 Abs. 2, § 40 Abs. 2 und 3, § 46 Abs. 2, § 47 Abs. 3, § 55 Abs. 1 und 1a, § 68 Abs. 1 sowie § 131a Abs. 1 treten mit 1. September 2020 in Kraft; gleichzeitig tritt § 40 Abs. 3a außer Kraft,
+- 5. (Grundsatzbestimmung) § 21d Abs. 1, 2, 2a, 3 und 4 und § 30 Abs. 3 erster Satz treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen eines Jahres zu erlassen und mit 1. September 2020 in Kraft zu setzen.
 (39) § 8h Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2019 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(40) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2019 treten wie folgt in Kraft:
+- 1. § 132 Abs. 1 und 2 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 28 Abs. 2 und § 29 Abs. 1 treten mit 1. September 2020 in Kraft,
+- 3. (Grundsatzbestimmung) § 4 Abs. 4 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 4. (Grundsatzbestimmung) § 30 Abs. 3 erster Satz tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen eines Jahres zu erlassen und bis 1. September 2020 in Kraft zu setzen.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40136134","since":"2013-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 132","id":"NOR40216785","since":"2019-08-01"} -->
 
 **Schulversuche zur neuen Oberstufe**
-§ 132. An zumindest dreijährigen mittleren und höheren Schulen können die Bestimmungen zur neuen Oberstufe (§§ 8a, 43, 57, 71, 100, 108) dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 in den Schuljahren 2013/14 bis 2016/17 im Wege von Schulversuchen probeweise angewendet werden. Auf solche Schulversuche findet § 7 mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
+§ 132. (1) An zumindest dreijährigen mittleren und höheren Schulen können die Bestimmungen zur neuen Oberstufe (§§ 8a, 43, 57, 71, 100, 108) dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 in den Schuljahren 2013/14 bis 2016/17 im Wege von Schulversuchen probeweise angewendet werden. Auf solche Schulversuche findet § 7 mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
+(2) An Schulen, an denen gemäß Abs. 1 Schulversuche zur neuen Oberstufe durchgeführt wurden, gelangt § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2018, abweichend von § 131 Abs. 37 Z 4, für die 12. bzw. 13. Schulstufe mit 1. September 2018 zur Anwendung; gleiches gilt für die auf Grundlage des § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 oder einer späteren Fassung erlassenen kompetenzorientierten Lehrpläne.
 
 ## § 132b
 <!-- {"label":"§ 132b","id":"NOR40197679","since":"2017-09-16"} -->
