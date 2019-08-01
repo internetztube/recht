@@ -127,10 +127,11 @@ language_status: "official"
 (2) Die Form einer Eheschließung im Ausland ist nach dem Personalstatut jedes der Verlobten zu beurteilen; es genügt jedoch die Einhaltung der Formvorschriften des Ortes der Eheschließung.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12031303","since":"1979-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40215948","since":"2019-08-01","amended_by":"BGBl. I Nr. 72/2019"} -->
 
 **Voraussetzungen der Eheschließung**
 § 17. (1) Die Voraussetzungen der Eheschließung sowie die der Ehenichtigkeit und der Aufhebung sind für jeden der Verlobten nach seinem Personalstatut zu beurteilen.
+(1a) Sieht das nach dem Personalstatut berufene Recht eines oder beider Verlobten die Eheschließung wegen des Geschlechts eines oder beider Verlobten nicht vor, so sind die Voraussetzungen des Abs. 1 nach dem Recht des Staates zu beurteilen, in dem die Ehe begründet wird.
 (2) Ist durch eine für den österreichischen Rechtsbereich wirksame Entscheidung eine Ehe für nichtig erklärt, aufgehoben, geschieden oder als nicht bestehend festgestellt worden, so darf nicht allein deshalb eine neue Eheschließung untersagt oder eine neue Ehe für nichtig erklärt werden, weil die Entscheidung nach dem Personalstatut eines oder beider Verlobten bzw. Ehegatten nicht anerkannt wird. Dies gilt sinngemäß im Fall der Todeserklärung oder der Beweisführung des Todes.
 
 ## § 18
