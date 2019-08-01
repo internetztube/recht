@@ -26,7 +26,7 @@ language_status: "official"
 § 2. Die Mittel des Fonds werden durch Anteile am Aufkommen an Einkommensteuer und Körperschaftsteuer gemäß dem jeweils geltenden Finanzausgleichsgesetz aufgebracht. Sie sind dem Fonds jeweils monatlich zu überweisen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40211805","since":"2019-01-16","amended_by":"BGBl. I Nr. 11/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40216917","since":"2019-08-01","amended_by":"BGBl. I Nr. 74/2019"} -->
 
 **Verwendung der Fondsmittel**
 § 3. Die Mittel des Fonds gemäß § 2, jedoch ab dem Jahr 2008 mit Ausnahme von 10 Millionen Euro jährlich und von allfälligen Aufstockungsbeträgen, sind wie folgt zu verwenden:
@@ -56,6 +56,7 @@ weiters
 in der Höhe von bis zu 50 Millionen Euro als Hälfteanteil der Gesamtentschädigung. Dabei ist ein gleich hoher Betrag der betroffenen Länder vorzusehen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit der Bundesministerin für Finanzen die Höhe der Vergütung sowie die Abwicklung festzulegen.
   - n) zur Deckung außerordentlicher Erfordernisse, die dem Bund durch finanzielle Hilfe zur Abfederung von außerordentlichen Schäden bei landwirtschaftlichen Kulturen auf Grund von Frost im Jahr 2016 entstehen, in der Höhe von bis zu 50 Millionen Euro als Hälfteanteil der Gesamtentschädigung. Dabei ist ein gleich hoher Betrag der betroffenen Länder vorzusehen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundeskanzler in einer Richtlinie die Höhe der Vergütung sowie die Abwicklung festzulegen.
   - o) zur Finanzierung von bis zu 3,2 Millionen Euro der Gemeindemittel der Gemeinde Gasen sowie von bis zu 2 Millionen Euro der Landesmittel des Landes Steiermark gemäß dem Wasserbautenförderungsgesetz 1985 für Hochwasserschutzmaßnahmen am Gasenbach und dessen Zubringern.
+  - o. zur Deckung außerordentlicher Erfordernisse, die dem Bund entstehen durch finanzielle Hilfe für Entschädigungen zur Abfederung außerordentlicher Schäden gemäß Z 1 im Vermögen physischer und juristischer Personen mit Ausnahme der Gebietskörperschaften, auf Grund unwetterartiger Witterungsverhältnisse des Jahres 2018 in der Höhe von bis zu 10 Millionen Euro. Der Bundesminister für Finanzen hat im Einvernehmen mit den Ländern die Höhe der Vergütung sowie die Abwicklung festzulegen.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40097797","since":"2008-05-08","amended_by":"BGBl. I Nr. 66/2008"} -->
@@ -105,7 +106,7 @@ Der Sockelbetrag bezieht sich auf die Ausgaben eines Landes für die Beseitigung
 § 6. Der Bundesminister für Finanzen ist ermächtigt, zu Ende des Jahres 1995 bestehende Rücklagen von Katastrophenfondsmitteln aufzulösen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40154616","since":"2013-08-03","amended_by":"BGBl. I Nr. 165/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40216920","since":"2019-08-01","amended_by":"BGBl. I Nr. 74/2019"} -->
 
 § 7. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1996 in Kraft.
 (2) Zum Zeitpunkt der Kundmachung dieses Bundesgesetzes beim Bundesministerium für Finanzen nach dem Katastrophenfondsgesetz 1986 anhängige Anträge sind nach dem Katastrophenfondsgesetz 1996 abzuwickeln. Im Jahr 1996 bereits erfolgte Zahlungen sind auf die Mittel nach diesem Bundesgesetz anzurechnen.
@@ -117,6 +118,7 @@ Der Sockelbetrag bezieht sich auf die Ausgaben eines Landes für die Beseitigung
 (2f) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2002 tritt mit 1. Jänner 2002 in Kraft.
 (2g) Der Einleitungssatz des § 3, § 3 Z 1 letzter Satz und § 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2007 treten mit 1. Jänner 2008 in Kraft.
 (2h) § 2 und § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2013 treten mit 1. August 2013 in Kraft.
+(2i) § 3 Z 3 lit. b, § 3a, § 5 Abs. 2 und § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2019 treten mit 1. September 2019 in Kraft und sind erstmals auf Schadensereignisse ab diesem Zeitpunkt anzuwenden. § 5 Abs. 3 tritt mit Ablauf des 31. August 2019 außer Kraft. Die Anwendung des § 3 Z 3 lit. b in der Fassung dieses Bundesgesetzes und die zugrundeliegende Praxis bei Großschadensereignissen und Bergrettungseinsätzen ist innerhalb von drei Jahren nach Inkrafttreten zu evaluieren.
 (3) Dem Nationalrat ist vom Bundesminister für Finanzen bis 31. März 1997 über die Gebarung des Fonds und die Verwendung der Mittel nach dem Katastrophenfondsgesetz 1986 im Jahr 1995 zu berichten.
 (4) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (5) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Katastrophenfondsgesetz 1986, BGBl. Nr. 396, mit Ausnahme des § 4 Z 8 außer Kraft.
