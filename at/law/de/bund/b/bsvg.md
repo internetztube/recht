@@ -5961,6 +5961,14 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 7/2019**
 § 367. § 152 Abs. 1 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2019 tritt mit 1. Jänner 2019 in Kraft.
 
+## § 368
+<!-- {"label":"§ 368","id":"NOR40216146","since":"2019-08-01","amended_by":"BGBl. I Nr. 84/2019"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 84/2019**
+§ 368. (1) Die §§ 26 Abs. 1, 46 Abs. 2 und 3, 64 Abs. 1 lit. b, 69 Abs. 3, 140 Abs. 4 lit. r und s, 141 Abs. 1 lit. a sublit. bb und 147a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2019 treten mit 1. Jänner 2020 in Kraft.
+(2) § 141 Abs. 1 lit. a sublit. cc tritt mit Ablauf des 31. Dezember 2019 außer Kraft.
+(3) Pensionsbeziehern, die Anspruch auf eine Leistung nach § 141 Abs. 1 lit. a sublit. cc bis zum 31. Dezember 2019 gehabt haben oder hätten, gebührt der Bonus nach § 147a in der Höhe, die sich aus § 141 Abs. 1 lit. a sublit. cc ergibt, wenn dies günstiger ist und spätestens im Jahr 2020 beantragt wird.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
