@@ -29,9 +29,9 @@ language_status: "official"
 (2) Umfassender Umweltschutz ist die Bewahrung der natürlichen Umwelt als Lebensgrundlage des Menschen vor schädlichen Einwirkungen. Der umfassende Umweltschutz besteht insbesondere in Maßnahmen zur Reinhaltung der Luft, des Wassers und des Bodens sowie zur Vermeidung von Störungen durch Lärm.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40153082","since":"2013-07-12"} -->
+<!-- {"label":"§ 4","id":"NOR40215949","since":"2019-08-01","amended_by":"BGBl. I Nr. 82/2019"} -->
 
-§ 4. Die Republik Österreich (Bund, Länder und Gemeinden) bekennt sich zur Wasserversorgung als Teil der Daseinsvorsorge und zu ihrer Verantwortung für die Sicherung deren Erbringung und Qualität.
+§ 4. Die Republik Österreich (Bund, Länder und Gemeinden) bekennt sich zur Wasserversorgung als Teil der Daseinsvorsorge und zu ihrer Verantwortung für die Sicherung deren Erbringung und Qualität, insbesondere dazu, das öffentliche Eigentum an der Trinkwasserversorgung und die Verfügungsgewalt darüber im Interesse von Wohl und Gesundheit der Bevölkerung in öffentlicher Hand zu erhalten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40153083","since":"2013-07-12"} -->
