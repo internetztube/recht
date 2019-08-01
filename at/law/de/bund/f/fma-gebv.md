@@ -64,7 +64,7 @@ language_status: "official"
 (16) 2. Teil 2. Abschnitt TP I.B.1., I.J.1., II.A.1., III.A.1., III.B.1., III.C.1. bis III.C.13., III.C.16., III.C.17., III.C.19., III.C.20., III.D.1. bis III.D.3., III.D.5., III.E.1. bis III.E.3., III.E.5. bis III.E.7., III.E.10., III.F.1., III.F.2., III.G.9., III.H.1. bis III.H.12. samt Überschrift, III.L.1. samt Überschrift und IV.A.1. treten mit 1. August 2019 in Kraft. Auf die Billigung von Nachträgen zu Prospekten, die gemäß Art. 46 Abs. 3 der Verordnung (EU) 2017/1129 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist, und zur Aufhebung der Richtlinie 2003/71/EG, ABl. Nr. L 168 vom 30.06.2017 S. 12, weiterhin dem Recht zum Zeitpunkt ihrer Billigung unterliegen, ist die TP III.H.1. in der Fassung der Verordnung BGBl. I Nr. 206/2017 anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40206697","since":"2018-09-01","amended_by":"BGBl. II Nr. 220/2018"} -->
+<!-- {"label":"Anl. 1","id":"NOR40216633","since":"2019-08-01","amended_by":"BGBl. II Nr. 221/2019"} -->
 
 | 2. Teil Gebühren 1. Abschnitt Allgemeine Gebühren |
 | Euro |
@@ -79,7 +79,7 @@ language_status: "official"
 | 2. Abschnitt Besondere Gebühren |
 | Rechnungskreis 1 (Bankenaufsicht) | Euro |
 | Bankwesengesetz und CRR (Capital Requirements Regulation – Verordnung (EU) Nr. 575/2013) | Euro |
-| I.B.1. | Erteilung der Konzession zum Betrieb von Bankgeschäften gemäß § 4 Abs. 1 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 | 10 000 |
+| I.B.1. | Erteilung der Konzession zum Betrieb von Bankgeschäften gemäß § 4 Abs. 1 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 | 10 000 |
 | I.B.2 | Erweiterung der Konzession zum Betrieb von Bankgeschäften (§ 4 Abs. 1 und 2 BWG) | 2 000 |
 | I.B.3. | Bewilligung für die Überschreitung der Mandatsobergrenze für Geschäftsleiter gemäß § 5 Abs. 1 Z 9a BWG | 1 000 |
 | I.B.4. | Ausstellung eines Bescheides über die Nichtuntersagung des Erwerbs einer qualifizierten Beteiligung pro interessiertem Erwerber (§ 20a Abs. 2 BWG) | 1 000 |
@@ -196,12 +196,12 @@ language_status: "official"
 | I.H.1. | Erteilung einer Konzession zur Erbringung bankartiger Nebendienstleistungen an einen Zentralverwahrer oder an ein benanntes Kreditinstitut gemäß § 12 Abs. 1 des Zentralverwahrer-Vollzugsgesetzes – ZvVG, BGBl. I Nr. 69/2015, in der Fassung des Bundesgesetzes 107/2017, in Verbindung mit § 4 BWG | 10 000 |
 | I.H.2. | Erweiterung einer Konzession zur Erbringung bankartiger Nebendienstleistungen gemäß § 12 Abs. 8 ZvVG | 2 000 |
 | Einlagensicherungs- und Anlegerentschädigungsgesetz | Euro |
-| I.J.1. | Anerkennung eines institutsbezogenen Sicherungssystems (§ 3 Abs. 1 des Einlagensicherungs- und Anlegerentschädigungsgesetzes – ESAEG, BGBl. I Nr. 117/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016) | 10 000 |
+| I.J.1. | Anerkennung eines institutsbezogenen Sicherungssystems (§ 3 Abs. 1 des Einlagensicherungs- und Anlegerentschädigungsgesetzes – ESAEG, BGBl. I Nr. 117/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019) | 10 000 |
 | I.J.2. | Feststellung über die Einstufung, dass bestimmte Titel als ähnlich sicher und liquide gelten wie Titel, die unter die erste oder zweite der in Tabelle 1 des Art. 336 der Verordnung (EU) Nr. 575/2013 genannten Kategorien fallen (§ 19 Abs. 4 ESAEG) | 2 000 |
 | I.J.3. | Bewilligung der Methode zur Ermittlung von Beiträgen und Sonderbeiträgen sowie Bewilligungen zu Änderungen der Methode (§ 23 Abs. 2 ESAEG) | 2 000 |
 | Rechnungskreis 2 (Versicherungsaufsicht) |
 | Versicherungsaufsichtsgesetz 2016 | Euro |
-| II.A.1. | Erteilung der Erstkonzession zum Betrieb der Vertragsversicherung gemäß § 6 Abs. 1, § 13 Abs. 1, § 35 und § 83 Abs. 1 des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2018 |
+| II.A.1. | Erteilung der Erstkonzession zum Betrieb der Vertragsversicherung gemäß § 6 Abs. 1, § 13 Abs. 1, § 35 und § 83 Abs. 1 des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 |
 | a) | an einen kleinen Versicherungsverein gemäß § 5 Z 4 VAG 2016 | 250 |
 | b) | an ein Versicherungsunternehmen gemäß § 5 Z 1 oder an ein Rückversicherungsunternehmen gemäß § 5 Z 2 oder an ein kleines Versicherungsunternehmen gemäß § 5 Z 3 VAG 2016 | 10 000 |
 | c) | an eine Zweigniederlassung im Inland von einem Drittland-Versicherungs- oder Drittland-Rückversicherungsunternehmen gemäß § 5 Z 18 VAG 2016 | 7 500 |
@@ -278,7 +278,7 @@ language_status: "official"
 | II.A.56. | Genehmigung der Anwendung eines auf einen Teil einer Gruppe anwendbaren internen Gruppenmodells (§ 335 Abs. 15 VAG 2016) | 18 000 |
 | Rechnungskreis 3 (Wertpapieraufsicht) |
 | Börsegesetz 2018 und MiFIR (Markets in Financial Instruments Regulation) – Verordnung (EU) Nr. 600/2014 | Euro |
-| III.A.1. | Erteilung einer Konzession zur Leitung und Verwaltung eines geregelten Marktes oder einer sonstigen Wertpapierbörse (§ 3 Abs. 2 des Börsegesetzes 2018 – BörseG 2018, BGBl. I Nr. 107/2017, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018) | 10 000 |
+| III.A.1. | Erteilung einer Konzession zur Leitung und Verwaltung eines geregelten Marktes oder einer sonstigen Wertpapierbörse (§ 3 Abs. 2 des Börsegesetzes 2018 – BörseG 2018, BGBl. I Nr. 107/2017, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019) | 10 000 |
 | III.A.2. | Bewilligung zum Betrieb eines Multilateralen Handelssystems oder eines Organisierten Handelssystems (§ 3 Abs. 3 BörseG 2018) | 2 000 |
 | III.A.3. | Bewilligung der Allgemeinen Geschäftsbedingungen eines Börseunternehmens (§ 23 Abs. 1 BörseG 2018) | 3 500 |
 | III.A.4. | Bewilligung einer Änderung der Allgemeinen Geschäftsbedingungen eines Börseunternehmens (§ 23 Abs. 1 BörseG 2018) | 800 |
@@ -306,46 +306,46 @@ language_status: "official"
 | e) | die Verschmelzung oder Vereinigung mit nicht nach dem WAG 2018 konzessionierten Unternehmen gemäß § 7 Abs. 1 WAG 2018 in Verbindung mit § 21 Abs. 1 Z 7 BWG | 1 000 |
 | III.B.6. | Ausstellung eines Bescheides über die Nichtuntersagung des Erwerbs einer qualifizierten Beteiligung je interessiertem Erwerber (§ 15 Abs. 2 WAG 2018) | 500 |
 | Investmentfondsgesetz 2011 | Euro |
-| III.C.1. | Erteilung einer Konzession zur Erbringung von Tätigkeiten einer Verwaltungsgesellschaft gemäß § 6 Abs. 2 in Verbindung mit § 5 Abs. 1 und 2 des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011, in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2018 | 10 000 |
-| III.C.2. | Erweiterung der Konzession zur Erbringung von Tätigkeiten einer Verwaltungsgesellschaft (§ 5 Abs. 2 Z 2 bis 4 InvFG 2011) | 1 500 |
-| III.C.3. | Bewilligung der Bestellung der Depotbank (§ 41 Abs. 1 und § 50 Abs. 2 Z 3 InvFG 2011) | 220 |
-| III.C.4. | Bewilligung des Wechsels der Depotbank (§ 61 Abs. 2 InvFG 2011) | 220 |
-| III.C.5. | Bewilligung der Fondsbestimmungen (§ 50 Abs. 2 Z 1 und § 53 Abs. 2 InvFG 2011) | 220 |
-| III.C.6. | Bewilligung der Änderung der Fondsbestimmungen (§ 53 Abs. 4 InvFG 2011) | 220 |
-| III.C.7. | Bewilligung der Verwaltung des OGAW durch die antragstellende Verwaltungsgesellschaft (§ 50 Abs. 2 Z 2 InvFG 2011) | 220 |
-| III.C.8. | Bewilligung der Kündigung der Verwaltung eines OGAW (§ 60 Abs. 1 InvFG 2011) | 220 |
-| III.C.9. | Bewilligung der Übertragung der Verwaltung eines OGAW auf eine andere Verwaltungsgesellschaft (§ 61 Abs. 1 InvFG 2011) | 220 |
-| III.C.10. | Bewilligung der Übertragung der Verwaltung eines OGAW von der Depotbank auf eine andere Verwaltungsgesellschaft (§ 62 Abs. 2 InvFG 2011) | 220 |
-| III.C.11. | Bewilligung der Abspaltung (§ 65 Abs. 1 InvFG 2011) | 220 |
-| III.C.12. | Bewilligung der Verschmelzung eines in Österreich bewilligten übertragenden OGAW (§ 115 Abs. 1 InvFG 2011) | 1 250 |
-| III.C.13. | Bewilligung der Beendigung der Verwaltung eines OGAW durch Übertragung oder Zusammenlegung von zum Fondsvermögen gehörenden Vermögenswerte (§ 127 Abs. 3 InvFG 2011) | 220 |
+| III.C.1. | Erteilung einer Konzession zur Erbringung von Tätigkeiten einer Verwaltungsgesellschaft gemäß § 6 Abs. 2 in Verbindung mit § 5 Abs. 1 und 2 des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 | 10 000 |
+| III.C.2. | Erweiterung der Konzession zur Erbringung von Tätigkeiten einer Verwaltungsgesellschaft (§ 5 Abs. 2 Z 2 bis 4 InvFG 2011) | 2 000 |
+| III.C.3. | Bewilligung der Bestellung der Depotbank (§ 41 Abs. 1 und § 50 Abs. 2 Z 3 InvFG 2011) | 250 |
+| III.C.4. | Bewilligung des Wechsels der Depotbank (§ 61 Abs. 2 InvFG 2011) | 250 |
+| III.C.5. | Bewilligung der Fondsbestimmungen (§ 50 Abs. 2 Z 1 und § 53 Abs. 2 InvFG 2011) | 250 |
+| III.C.6. | Bewilligung der Änderung der Fondsbestimmungen (§ 53 Abs. 4 InvFG 2011) | 250 |
+| III.C.7. | Bewilligung der Verwaltung des OGAW durch die antragstellende Verwaltungsgesellschaft (§ 50 Abs. 2 Z 2 InvFG 2011) | 250 |
+| III.C.8. | Bewilligung der Kündigung der Verwaltung eines OGAW (§ 60 Abs. 1 InvFG 2011) | 250 |
+| III.C.9. | Bewilligung der Übertragung der Verwaltung eines OGAW auf eine andere Verwaltungsgesellschaft (§ 61 Abs. 1 InvFG 2011) | 250 |
+| III.C.10. | Bewilligung der Übertragung der Verwaltung eines OGAW von der Depotbank auf eine andere Verwaltungsgesellschaft (§ 62 Abs. 2 InvFG 2011) | 250 |
+| III.C.11. | Bewilligung der Abspaltung (§ 65 Abs. 1 InvFG 2011) | 250 |
+| III.C.12. | Bewilligung der Verschmelzung eines in Österreich bewilligten übertragenden OGAW (§ 115 Abs. 1 InvFG 2011) | 1 500 |
+| III.C.13. | Bewilligung der Beendigung der Verwaltung eines OGAW durch Übertragung oder Zusammenlegung von zum Fondsvermögen gehörenden Vermögenswerte (§ 127 Abs. 3 InvFG 2011) | 250 |
 | III.C.14. | Bewilligung der Master-Feeder-Struktur (§ 95 Abs. 1 InvFG 2011) | 1 250 |
 | III.C.15. | Bewilligung der Anlage des Vermögens eines Feeder-OGAW in Anteile eines anderen Master-OGAW im Falle einer Abwicklung des Master-OGAW (§ 101 Abs. 1 Z 1 InvFG 2011) | 1 250 |
-| III.C.16. | Bewilligung der Umwandlung eines Feeder-OGAW in einen OGAW, der kein Feeder-OGAW ist, im Falle einer Abwicklung des Master-OGAW (§ 101 Abs. 1 Z 2 InvFG 2011) | 220 |
-| III.C.17. | Bewilligung des Verbleibs eines Feeder-OGAW im Master-OGAW im Falle einer Verschmelzung oder Spaltung des Master-OGAW oder des Verbleibs des Feeder-OGAW in einem anderen OGAW, der aus der Verschmelzung oder Spaltung des Master-OGAW hervorgeht (§ 104 Abs. 1 Z 1 InvFG 2011) | 220 |
+| III.C.16. | Bewilligung der Umwandlung eines Feeder-OGAW in einen OGAW, der kein Feeder-OGAW ist, im Falle einer Abwicklung des Master-OGAW (§ 101 Abs. 1 Z 2 InvFG 2011) | 250 |
+| III.C.17. | Bewilligung des Verbleibs eines Feeder-OGAW im Master-OGAW im Falle einer Verschmelzung oder Spaltung des Master-OGAW oder des Verbleibs des Feeder-OGAW in einem anderen OGAW, der aus der Verschmelzung oder Spaltung des Master-OGAW hervorgeht (§ 104 Abs. 1 Z 1 InvFG 2011) | 250 |
 | III.C.18. | Bewilligung des Wechsels eines Feeder-OGAW in einen anderen Master-OGAW im Falle einer Verschmelzung oder Spaltung des Master OGAW (§ 104 Abs. 1 Z 2 InvFG 2011) | 1 250 |
-| III.C.19. | Bewilligung der Umwandlung eines Feeder-OGAW in einen OGAW, der kein Feeder-OGAW ist, im Falle einer Verschmelzung oder Umwandlung des Master-OGAW (§ 104 Abs. 1 Z 3 InvFG 2011) | 220 |
-| III.C.20. | Benachrichtigung der Übermittlung der Unterlagen an zuständige Behörden von Mitgliedstaaten gemäß § 139 Abs. 2 InvFG 2011 | 200 |
+| III.C.19. | Bewilligung der Umwandlung eines Feeder-OGAW in einen OGAW, der kein Feeder-OGAW ist, im Falle einer Verschmelzung oder Umwandlung des Master-OGAW (§ 104 Abs. 1 Z 3 InvFG 2011) | 250 |
+| III.C.20. | Benachrichtigung der Übermittlung der Unterlagen an zuständige Behörden von Mitgliedstaaten gemäß § 139 Abs. 2 InvFG 2011 | 250 |
 | III.C.21. | Ausstellung einer Bescheinigung nach § 95 Abs. 5 InvFG 2011 | 200 |
 | III.C.22. | Zulassung eines OGAW als Geldmarktfonds gemäß Art. 4 Abs. 2 erster oder zweiter Unterabs. der Verordnung (EU) 2017/1131 über Geldmarktfonds, ABl. Nr. L 169 vom 30.06.2017 S. 8, in der Fassung der Delegierten Verordnung (EU) 2018/990, ABl. Nr. L 177 vom 13.07.2018 S. 1, unbeschadet TP III.C.3., TP III.C.5. und TP III.C.7. | 300 |
 | Immobilien-Investmentfondsgesetz | Euro |
-| III.D.1. | Bewilligung der Zusammenlegung von Fondsvermögen von Immobilienfonds (§ 3 Abs. 2 des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) | 220 |
-| III.D.2. | Bewilligung der Beendigung der Verwaltung (§ 15 ImmoInvFG) | 220 |
-| III.D.3. | Bewilligung der Übertragung der Verwaltung eines Immobilienfonds auf eine andere Kapitalanlagegesellschaft (§ 16 Abs. 2 ImmoInvFG) | 220 |
+| III.D.1. | Bewilligung der Zusammenlegung von Fondsvermögen von Immobilienfonds (§ 3 Abs. 2 des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019) | 250 |
+| III.D.2. | Bewilligung der Beendigung der Verwaltung (§ 15 ImmoInvFG) | 250 |
+| III.D.3. | Bewilligung der Übertragung der Verwaltung eines Immobilienfonds auf eine andere Kapitalanlagegesellschaft (§ 16 Abs. 2 ImmoInvFG) | 250 |
 | III.D.4. | Bewilligung der Fondsbestimmungen (§ 34 Abs. 1 ImmoInvFG) | 330 |
-| III.D.5. | Bewilligung der Änderung der Fondsbestimmungen (§ 34 Abs. 3 ImmoInvFG) | 220 |
+| III.D.5. | Bewilligung der Änderung der Fondsbestimmungen (§ 34 Abs. 3 ImmoInvFG) | 250 |
 | III.D.6. | Bewilligung der Bestellung und des Wechsels der Depotbank (§ 35 Abs. 1 ImmoInvFG) | 330 |
 | Alternative Investmentfonds Manager-Gesetz | Euro |
-| III.E.1. | Bearbeitung der Registrierung eines Alternative Investmentfonds Managers (AIFM) gemäß § 1 Abs. 5 Z 1 des Alternative Investmentfonds Manager-Gesetzes – AIFMG, BGBl. I Nr. 135/2013, in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2018 | 2 500 |
-| III.E.2. | Bearbeitung der Registrierung ab dem zweiten Alternativen Investmentfonds (AIF) für jeden AIF (§ 1 Abs. 5 Z 2 AIFMG) | 200 |
-| III.E.3. | Bearbeitung der Anzeige einer (nachträglichen) Auflage eines AIF im Sinne des § 1 Abs. 5 Z 5 AIFMG | 200 |
+| III.E.1. | Bearbeitung der Registrierung eines Alternative Investmentfonds Managers (AIFM) gemäß § 1 Abs. 5 Z 1 des Alternative Investmentfonds Manager-Gesetzes – AIFMG, BGBl. I Nr. 135/2013, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 | 3 000 |
+| III.E.2. | Bearbeitung der Registrierung ab dem zweiten Alternativen Investmentfonds (AIF) für jeden AIF (§ 1 Abs. 5 Z 2 AIFMG) | 400 |
+| III.E.3. | Bearbeitung der Anzeige einer (nachträglichen) Auflage eines AIF im Sinne des § 1 Abs. 5 Z 5 AIFMG | 500 |
 | III.E.4. | Erteilung einer Konzession als AIFM (§ 6 Abs. 1 in Verbindung mit § 4 Abs. 1 AIFMG | 10 000 |
-| III.E.5. | Erweiterung der Konzession zur Erbringung von Dienstleistungen (§ 4 Abs. 4 AIFMG) | 1 500 |
-| III.E.6. | Ausstellung eines Bescheides über die Beschränkung oder Änderungen der Konzession (§ 8 Abs. 2 AIFMG) | 1 500 |
-| III.E.7. | Bewilligung der Übertragung der Verwaltung von AIF gemäß § 9 Abs. 3 AIFMG | 220 |
+| III.E.5. | Erweiterung der Konzession zur Erbringung von Dienstleistungen (§ 4 Abs. 4 AIFMG) | 2 000 |
+| III.E.6. | Ausstellung eines Bescheides über die Beschränkung oder Änderungen der Konzession (§ 8 Abs. 2 AIFMG) | 2 000 |
+| III.E.7. | Bewilligung der Übertragung der Verwaltung von AIF gemäß § 9 Abs. 3 AIFMG | 250 |
 | III.E.8. | Bewilligung der Übertragung von Funktionen gemäß § 18 Abs. 1 Z 4 AIFMG | 300 |
 | III.E.9. | Bewilligung des Vertriebes von Anteilen von EU-AIF gemäß § 2 Abs. 1 Z 11 AIFMG in Österreich als Herkunftsmitgliedstaat gemäß § 29 Abs. 3 AIFMG | 300 |
-| III.E.10. | Unterrichtung über den Versand von Anzeigeunterlagen an zuständige Behörden von Mitgliedstaaten gemäß § 30 Abs. 3, § 32 Abs. 4, § 36 Abs. 4 oder § 44 Abs. 4 AIFMG | 200 |
+| III.E.10. | Unterrichtung über den Versand von Anzeigeunterlagen an zuständige Behörden von Mitgliedstaaten gemäß § 30 Abs. 3, § 32 Abs. 4, § 36 Abs. 4 oder § 44 Abs. 4 AIFMG | 250 |
 | III.E.11. | Bearbeitung der Anzeige gemäß § 35 Abs. 2 AIFMG | 400 |
 | III.E.12. | Bewilligung des Vertriebes eines AIF in Immobilien, eines Managed-Futures-Fonds, eines Private-Equity-Dachfonds oder eines AIF in Unternehmensbeteiligungen an Privatkunden gemäß § 48 Abs. 5, 7, 8a oder 8c AIFMG | 300 |
 | III.E.14. | Bewilligung zur Unterschreitung der Eigenmittel gemäß Art. 14 Abs. 4 der delegierten Verordnung (EU) Nr. 231/2013 zur Ergänzung der Richtlinie 2011/61/EU im Hinblick auf Ausnahmen, die Bedingungen für die Ausübung der Tätigkeit, Verwahrstellen, Hebelfinanzierung, Transparenz und Beaufsichtigung, ABl. Nr. L 83 vom 22.03.2013, S. 1 | 300 |
@@ -360,8 +360,8 @@ language_status: "official"
 | III.E.23. | Genehmigung eines gemäß der Richtlinie 2011/61/EU konzessionierten (internen) AIFM zur Verwaltung eines europäischen langfristigen Investmentfonds (ELTIF), der Vertragsbedingungen oder Satzung des Fonds und der Wahl der Verwahrstelle gemeinsam mit der Zulassung des ELTIF (Art. 6 Abs. 1 Buchstabe b in Verbindung mit Art. 5 Abs. 1 oder 5 der Verordnung (EU) 2015/760 über europäische langfristige Investmentfonds, ABl. Nr. L 123 vom 19.05.2015 S. 98) | 960 |
 | III.E.24. | Zulassung eines AIF als Geldmarktfonds und Genehmigung eines AIFM, der bereits im Einklang mit der Richtlinie 2011/61/EU zugelassen wurde, auf Verwaltung dieses AIF-Geldmarktfonds, der Vertragsbedingungen dieses Fonds und der Wahl der Verwahrstelle gemäß Art. 5 Abs. 1 der Verordnung (EU) 2017/1131 | 960 |
 | Betriebliches Mitarbeiter- und Selbständigenvorsorgegesetz | Euro |
-| III.F.1. | Bewilligung der Veranlagungsbestimmungen (§ 29 Abs. 1 des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes – BMSVG, BGBl. I Nr. 100/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) | 330 |
-| III.F.2. | Bewilligung der Änderung der Veranlagungsbestimmungen (§ 29 Abs. 1 BMSVG) | 220 |
+| III.F.1. | Bewilligung der Veranlagungsbestimmungen (§ 29 Abs. 1 des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes – BMSVG, BGBl. I Nr. 100/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2019) | 350 |
+| III.F.2. | Bewilligung der Änderung der Veranlagungsbestimmungen (§ 29 Abs. 1 BMSVG) | 350 |
 | III.F.3. | Bewilligung der Verfügung über ein als Daueranlage gewidmetes Wertpapier (§ 31 Abs. 1 Z 3a BMSVG) | 300 |
 | III.F.4. | Bewilligung der Bestellung und des Wechsels der Depotbank (§ 32 Abs. 1 BMSVG) | 330 |
 | III.F.5. | Bewilligung der Übertragung des einer Veranlagungsgemeinschaft zugeordneten Vermögens auf eine andere BV-Kasse (§ 41 Abs. 1 BMSVG) | 300 |
@@ -374,11 +374,22 @@ language_status: "official"
 | III.G.6. | Validierung von wesentlichen Änderungen der Modelle und Parametern gemäß Art. 49 Abs. 1 der Verordnung (EU) Nr. 648/2012 | 3 000 |
 | III.G.7. | Genehmigung einer Interoperabilitätsvereinbarung gemäß Art. 54 Abs. 1 der Verordnung (EU) Nr. 648/2012 | 4 000 |
 | III.G.8. | Prüfung der Befreiung von der Clearingverpflichtung für gruppeninterne Geschäfte gemäß Art. 4 Abs. 2 lit. a und b der Verordnung (EU) Nr. 648/2012 | 2 000 |
-| Billigung von Prospekten gemäß Kapitalmarktgesetz und Börsegesetz 2018 | Euro |
-| III.H.1. | Billigung eines Nachtrages zum Prospekt (§ 6 Abs. 1 des Kapitalmarktgesetzes – KMG, BGBl. 625/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017, § 46 BörseG 2018) | 500 |
-| III.H.2. | Bewilligung der Nichtaufnahme bestimmter Angaben in einem Prospekt (§ 7 Abs. 6 KMG, § 46 BörseG 2018) | 100 |
-| III.H.3. | Billigungsverfahren (§ 8a Abs. 1 KMG, § 46 BörseG 2018) | 3 700 |
-| III.H.4. | Billigungsverfahren im Falle eines Basisprospekts (§ 8a in Verbindung mit § 7 Abs. 4 KMG, § 46 BörseG 2018 in Verbindung mit § 7 Abs. 4 KMG) | 4 200 |
+| III.G.9. | Prüfung der Befreiung von der Meldepflicht für gruppeninterne Geschäfte gemäß Art. 9 Abs. 1 Unterabs. 3 und 4 der Verordnung (EU) Nr. 648/2012 | 2 000 |
+| Billigung von Prospekten gemäß Prospekt-Verordnung (EU) 2017/1129 und Kapitalmarktgesetz 2019 | Euro |
+| III.H.1. | Billigung eines Prospektes, der als einziges Dokument im Sinne von Art. 6 Abs. 3 erste Alternative der Verordnung (EU) 2017/1129 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist, und zur Aufhebung der Richtlinie 2003/71/EG, ABl. Nr. L 168 vom 30.06.2017 S. 12, erstellt wurde, oder eines Basisprospektes, der als einziges Dokument im Sinne von Art. 8 Abs. 6 erste Alternative erstellt wurde, gemäß Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129, und zwar |
+| a) | bei Aufnahme eines Emittenten | 7 000 |
+| b) | je Aufnahme eines weiteren Emittenten, eines Garantie- oder Treugebers | 1 500 |
+| III.H.2. | Billigung eines einheitlichen Registrierungsformulars gemäß Art. 20 Abs. 2 und 4 in Verbindung mit Art. 9 Abs. 2 der Verordnung (EU) 2017/1129 | 3 500 |
+| III.H.3. | Billigung eines Registrierungsformulars als Einzeldokument gemäß Art. 20 Abs. 1, 2 und 4 in Verbindung mit Art. 10 der Verordnung (EU) 2017/1129 | 3 500 |
+| III.H.4. | Billigung einer Wertpapierbeschreibung gemäß Art. 20 Abs. 1, 2 und 4 in Verbindung mit Art. 10 der Verordnung (EU) 2017/1129 | 3 500 |
+| III.H.5. | Billigung eines vereinfachten Prospektes im Sinne von Art. 14 der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 4 500 |
+| III.H.6. | Billigung eines EU-Wachstumsprospektes im Sinne von Art. 15 der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 4 500 |
+| III.H.7. | Billigung eines vereinfachten Prospektes im Sinne von § 12 Abs. 3 des Kapitalmarktgesetzes 2019 – KMG 2019, BGBl. I Nr. 62/2019, gemäß § 12 Abs. 4 KMG 2019 in Verbindung mit Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 4 000 |
+| III.H.8. | Billigung eines Nachtrages zum Registrierungsformular gemäß Art. 20 Abs. 2 und 4 in Verbindung mit Art. 10 Abs. 1 Unterabs. 2 der Verordnung (EU) 2017/1129, eines Nachtrages zum einheitlichen Registrierungsformular gemäß Art. 20 Abs. 2 und 4 in Verbindung mit Art. 9 Abs. 10 der Verordnung (EU) 2017/1129 oder eines Nachtrages zum Prospekt gemäß Art. 20 Abs. 2 und 4 in Verbindung mit Art. 23 Abs. 1 Unterabs. 2 der Verordnung (EU) 2017/1129 | 750 |
+| III.H.9. | Billigung eines Prospektes, der von einem Emittenten nach den für ihn geltenden Rechtsvorschriften eines Staates, der nicht Staat des Europäischen Wirtschaftsraumes ist, erstellt worden ist, gemäß Art. 29 Abs. 1 in Verbindung mit Art. 28 Unterabs. 2 der Verordnung (EU) 2017/1129 | 8 750 |
+| III.H.10. | Bewilligung der Nichtaufnahme bestimmter Angaben in einen Prospekt gemäß Art. 18 Abs. 1 der Verordnung (EU) 2017/1129 sowie in Verbindung mit § 12 Abs. 4 KMG 2019 in einen vereinfachten Prospekt im Sinne von § 12 Abs. 3 KMG 2019 je Ausnahme | 150 |
+| III.H.11. | Hinterlegung eines einheitlichen Registrierungsformulars gemäß Art. 9 Abs. 2 Unterabs. 2 der Verordnung (EU) 2017/1129 | 100 |
+| III.H.12. | Hinterlegung der Änderung eines einheitlichen Registrierungsformulars gemäß Art. 9 Abs. 7 der Verordnung (EU) 2017/1129 | 100 |
 | CSDR (Central Securities Depositories Regulation – Verordnung (EU) Nr. 909/2014) | Euro |
 | III.J.1. | Erteilung einer Zulassung für einen Zentralverwahrer gemäß Art. 17 der Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1 | 10 000 |
 | III.J.2. | Erweiterung einer Zulassung für einen Zentralverwahrer um weitere Kerndienstleistungen gemäß Art. 19 Abs. 1 lit. a der Verordnung (EU) Nr. 909/2014 | 4 000 |
@@ -415,9 +426,11 @@ language_status: "official"
 | a) | je Referenzwert im Sinne des Art. 20 der Verordnung (EU) 2016/1011 | 500 |
 | b) | je Referenzwert im Sinne des Art. 24 der Verordnung (EU) 2016/1011 | 300 |
 | c) | je Referenzwert im Sinne des Art. 26 der Verordnung (EU) 2016/1011 | 200 |
+| STS-Verbriefungsverordnung (EU) 2017/2402 |
+| III.L.1. | Zulassung zur Erbringung von Überprüfungen der Erfüllung der STS-Kriterien als Dritter gemäß Art. 28 Abs. 1 der Verordnung (EU) 2017/2402 zur Festlegung eines allgemeinen Rahmens für einfache, transparente und standardisierte Verbriefung und zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 648/2012, ABl. Nr. L 347 vom 28.12.2017 S. 35 | 3 000 |
 | Rechnungskreis 4 (Pensionskassenaufsicht) |
 | Pensionskassengesetz | Euro |
-| IV.A.1. | Erteilung der Konzession zum Betrieb einer Pensionskasse (§ 8 Abs. 1 des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015) | 10 000 |
+| IV.A.1. | Erteilung der Konzession zum Betrieb einer Pensionskasse (§ 8 Abs. 1 des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018) | 10 000 |
 | IV.A.2. | Bewilligung des Geschäftsplanes und der Änderung des Geschäftsplanes einer Pensionskasse (§ 20 Abs. 4 PKG) | 500 |
 | IV.A.3. | Bewilligung der Verfügung über ein als Daueranlage gewidmetes Wertpapier (§ 23 Abs. 1 Z 3a PKG) | 300 |
 | IV.A.4. | Bewilligung zur Auflösung, Verschmelzung oder Umwandlung einer Pensionskasse (§ 40 PKG) | 1 250 |
