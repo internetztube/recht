@@ -312,10 +312,10 @@ und die mit dem Kind im selben Haushalt lebt, hat Anspruch auf Karenz.
 (3) Mit Zustimmung des Dienstgebers kann eine Beschäftigung im Sinne des Abs. 2 auch mit einem anderen Dienstgeber vereinbart werden.
 
 ## § 15f
-<!-- {"label":"§ 15f","id":"NOR40022210","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 15f","id":"NOR40215892","since":"2019-08-01","amended_by":"BGBl. I Nr. 68/2019"} -->
 
 **Sonstige gemeinsame Vorschriften zur Karenz**
-§ 15f. (1) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988 in den Kalenderjahren, in die Zeiten einer Karenz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartigen Zeiten fallen. Für die Dienstnehmerin günstigere Regelungen werden dadurch nicht berührt. Soweit nicht anderes vereinbart ist, bleibt die Zeit der Karenz bei Rechtsansprüchen der Dienstnehmerin, die sich nach der Dauer der Dienstzeit richten, außer Betracht. Die erste Karenz im Dienstverhältnis wird für die Bemessung der Kündigungsfrist, die Dauer der Entgeltfortzahlung im Krankheitsfall (Unglücksfall) und das Urlaubsausmaß jedoch bis zum Höchstausmaß von insgesamt zehn Monaten angerechnet.
+§ 15f. (1) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommenssteuergesetzes 1988 in den Kalenderjahren, in die Zeiten einer Karenz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartigen Zeiten fallen. Für die Dienstnehmerin günstigere Regelungen werden dadurch nicht berührt. Zeiten der Karenz werden bei Rechtsansprüchen, die sich nach der Dauer der Dienstzeit richten, für jedes Kind in vollem in Anspruch genommenen Umfang bis zur maximalen Dauer gemäß den §§ 15 Abs. 1 und 15c Abs. 2 Z 3 und Abs. 3 angerechnet.
 (2) Fallen in das jeweilige Dienstjahr Zeiten einer Karenz, so gebührt ein Urlaub, soweit dieser noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer der Karenz verkürzten Dienstjahr entspricht. Ergeben sich bei der Berechnung des Urlaubsausmaßes Teile von Werktagen, so sind diese auf ganze Werktage aufzurunden.
 (3) Der Dienstgeber hat der Dienstnehmerin auf Verlangen eine von der Dienstnehmerin mit zu unterfertigende Bestätigung auszustellen,
 - 1. dass sie keine Karenz in Anspruch nimmt, oder
@@ -494,7 +494,7 @@ Anm. 1: Art. 20 Z 1 der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, lautet:
 § 22a. Beamtinnen und Vertragsbedienstete, die gemäß § 3 Abs. 3 nicht beschäftigt werden dürfen, haben keinen Anspruch nach § 14 Abs. 2 für Zeiten, während derer ein Anspruch nach § 13d Gehaltsgesetz 1956 (GehG), BGBl Nr. 54 oder § 24b VBG besteht.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40178144","since":"2016-01-01","amended_by":"BGBl. I Nr. 149/2015"} -->
+<!-- {"label":"§ 23","id":"NOR40229843","since":"2019-08-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 23. (1) § 15 Abs. 3 letzter Satz und § 15a Abs. 3 letzter Satz sind mit der Maßgabe anzuwenden, dass Karenz gewährt werden kann, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) § 15b ist mit der Maßgabe anzuwenden, dass die Beamtin aufgeschobene Karenz zu dem von ihr gewünschten Zeitpunkt in Anspruch nehmen kann.
