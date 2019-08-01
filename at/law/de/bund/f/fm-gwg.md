@@ -13,12 +13,13 @@ language_status: "official"
 # Finanzmarkt-Geldwäschegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40189662","since":"2017-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40216646","since":"2019-08-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **1. Abschnitt**
 **Anwendungsbereich und Begriffsbestimmungen**
 **Anwendungsbereich**
-§ 1. Dieses Bundesgesetz ist auf Kredit- und Finanzinstitute (Verpflichtete) anzuwenden. Davon ausgenommen sind die in anderen Mitgliedstaaten gelegenen Zweigstellen bzw. Zweigniederlassungen von Kredit- und Finanzinstituten mit Sitz im Inland.
+§ 1. (1) Dieses Bundesgesetz ist auf Kredit- und Finanzinstitute sowie auf Dienstleister in Bezug auf virtuelle Währungen (Verpflichtete) anzuwenden. Davon ausgenommen sind die in anderen Mitgliedstaaten gelegenen Zweigstellen bzw. Zweigniederlassungen von Kredit- und Finanzinstituten mit Sitz im Inland.
+(2) Dieses Bundesgesetz dient ferner der Regelung des Koordinierungsgremiums zur Entwicklung von Maßnahmen und Strategien zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung, der von diesem Gremium zu erstellenden nationalen Risikoanalyse und der Besorgung der damit im Zusammenhang erforderlichen Statistik- und Analyseaufgaben.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40203514","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
@@ -76,7 +77,7 @@ Keine der unter lit. a bis h genannten öffentlichen Funktionen umfasst Funktion
 - 20. Europäische Aufsichtsbehörden: die Europäische Bankenaufsichtsbehörde gemäß Verordnung (EU) Nr. 1093/2010, die Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung gemäß Verordnung (EU) Nr. 1094/2010 und die Europäische Wertpapier- und Marktaufsichtsbehörde gemäß Verordnung (EU) Nr. 1095/2010.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40216648","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40216674","since":"2019-08-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **2. Abschnitt**
 **Risikoanalyse**
@@ -272,7 +273,7 @@ Auf Dritte, die in Drittländern mit hohem Risiko niedergelassen sind, dürfen V
 § 15. Dieser Abschnitt gilt nicht für Auslagerungs- oder Vertretungsverhältnisse, bei denen auf der Grundlage eines Vertrages der Auslagerungsdienstleister oder Vertreter als Teil des Verpflichteten anzusehen ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40203515","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40216655","since":"2019-08-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **5. Abschnitt**
 **Meldepflichten**
@@ -289,7 +290,7 @@ Die Verdachtsmeldung ist in einem geläufigen elektronischen Format unter Verwen
 - 2. die Auszahlung von einer Spareinlage erfolgen soll, deren Guthabensstand mindestens 15 000 Euro oder Euro-Gegenwert beträgt.
 Auszahlungen von solchen Spareinlagen dürfen erst nach Ablauf von sieben Kalendertagen ab dem Auszahlungsantrag erfolgen, es sei denn, dass die Geldwäschemeldestelle gemäß § 17 Abs. 4 eine längere Frist anordnet.
 (4) Die Geldwäschemeldestelle hat den Verpflichteten Zugang zu aktuellen Informationen über Methoden der Geldwäscherei und der Terrorismusfinanzierung und über Anhaltspunkte zu verschaffen, an denen sich verdächtige Transaktionen erkennen lassen. Ebenso hat sie dafür zu sorgen, dass eine zeitgerechte Rückmeldung in Bezug auf die Wirksamkeit von Verdachtsmeldungen bei Geldwäscherei oder Terrorismusfinanzierung und die daraufhin getroffenen Maßnahmen erfolgt.
-(5) Zur Verhinderung oder zur Verfolgung von Geldwäscherei oder von Terrorismusfinanzierung ist die Geldwäschemeldestelle ermächtigt, die erforderlichen Daten von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit zu ermitteln und gemeinsam mit Daten, die sie in Vollziehung von Bundes- oder Landesgesetzen verarbeitet hat oder verarbeiten darf, zu verarbeiten. Die Daten sind zu löschen, sobald sie für die Erfüllung der Aufgaben nicht mehr benötigt werden, längstens jedoch nach fünf Jahren. Übermittlungen sind nach Maßgabe des § 4 Abs. 2 Z 1 und 2 BKA-G zulässig.
+(5) Zur Verhinderung oder zur Verfolgung von Geldwäscherei oder von Terrorismusfinanzierung ist die Geldwäschemeldestelle ermächtigt, die erforderlichen Daten von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit zu ermitteln und gemeinsam mit Daten, die sie in Vollziehung von Bundes- oder Landesgesetzen verarbeitet hat oder verarbeiten darf mittels operativer oder strategischer Analyse, zu verarbeiten. Die Daten sind zu löschen, sobald sie für die Erfüllung der Aufgaben nicht mehr benötigt werden, längstens jedoch nach fünf Jahren. Übermittlungen sind nach Maßgabe des § 4 Abs. 2 Z 1 und 2 BKA-G zulässig.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40189678","since":"2017-01-01"} -->
@@ -304,10 +305,11 @@ Auszahlungen von solchen Spareinlagen dürfen erst nach Ablauf von sieben Kalend
 - 2. sobald das Gericht über einen Antrag auf Beschlagnahme gemäß § 109 Z 2 und § 115 Abs. 1 Z 3 StPO rechtskräftig entschieden hat.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40189679","since":"2017-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40216656","since":"2019-08-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Verdachtsmeldung der Behörden an die Geldwäschemeldestelle**
-§ 18. Ergibt sich der FMA oder der Oesterreichischen Nationalbank bei Ausübung ihrer Aufsichtstätigkeit der Verdacht, dass eine Transaktion der Geldwäscherei oder der Terrorismusfinanzierung dient, so haben sie die Geldwäschemeldestelle hiervon unverzüglich in Kenntnis zu setzen. Dies gilt sinngemäß auch für die Abgabenbehörden des Bundes bei Wahrnehmung ihrer Aufgaben.
+§ 18. (1) Ergibt sich der FMA oder der Oesterreichischen Nationalbank bei Ausübung ihrer Aufsichtstätigkeit der Verdacht, dass eine Transaktion der Geldwäscherei oder der Terrorismusfinanzierung dient, so haben sie die Geldwäschemeldestelle hiervon unverzüglich in Kenntnis zu setzen. Dies gilt sinngemäß auch für den Bundesminister für Finanzen als Registerbehörde gemäß § 14 Abs. 1 WiEReG und die Abgabenbehörden des Bundes bei Wahrnehmung ihrer Aufgaben.
+(2) Die FMA hat, wenn sie Informationen von der Geldwäschemeldestelle im Wege der Amtshilfe oder des Informationsaustausches erhält, der Geldwäschemeldestelle eine Rückmeldung über die Verwendung dieser Informationen und die Ergebnisse der auf Grundlage der bereitgestellten Informationen durchgeführten Ermittlungen oder Prüfungen zu geben.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40189680","since":"2017-01-01"} -->
@@ -328,7 +330,7 @@ Auszahlungen von solchen Spareinlagen dürfen erst nach Ablauf von sieben Kalend
 - 3. steht in Fällen, die sich auf denselben Kunden und dieselbe Transaktion beziehen, an der zwei oder mehr Verpflichtete beteiligt sind, einer Informationsweitergabe zwischen diesen nicht entgegen; dies gilt auch bei Kredit- und Finanzinstituten gemäß Art. 3 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat, sofern sie nicht ausschließlich über eine Berechtigung für die Durchführung des Wechselstubengeschäfts verfügen und diesen entsprechenden Verpflichteten mit Sitz in einem Drittland, in dem der Richtlinie (EU) 2015/849 gleichwertige Anforderungen gelten, und sie gleichwertigen Verpflichtungen in Bezug auf das Berufsgeheimnis und den Schutz personenbezogener Daten unterliegen. Die ausgetauschten Informationen dürfen ausschließlich für die Zwecke der Verhinderung der Geldwäscherei und der Terrorismusfinanzierung verwendet werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40203517","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40216659","since":"2019-08-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **6. Abschnitt**
 **Aufbewahrung von Aufzeichnungen, Datenschutz, statistische Daten und Anforderungen an die interne Organisation**
@@ -340,7 +342,7 @@ Auszahlungen von solchen Spareinlagen dürfen erst nach Ablauf von sieben Kalend
 (3) Die FMA kann längere Aufbewahrungsfristen mit Verordnung nach einer eingehenden Prüfung ihrer Erforderlichkeit und Verhältnismäßigkeit anordnen, wenn dies für die Verhinderung, Aufdeckung oder Ermittlung von Geldwäscherei oder Terrorismusfinanzierung erforderlich ist oder dies aufgrund der besonderen Umstände bei bestimmten Arten von Verpflichteten erforderlich ist. Die Aufbewahrungsfristen dürfen zehn Jahre nicht überschreiten.
 (4) Personenbezogene Daten, die von den Verpflichteten ausschließlich auf der Grundlage dieses Bundesgesetzes für die Zwecke der Verhinderung von Geldwäscherei und Terrorismusfinanzierung verarbeitet werden, dürfen nicht in einer Weise weiterverarbeitet werden, die mit diesen Zwecken unvereinbar ist. Diese personenbezogenen Daten dürfen nicht für andere Zwecke, wie beispielsweise für kommerzielle Zwecke, verarbeitet werden.
 (5) Die Verpflichteten haben neuen Kunden die nach Art. 13 und 14 der Verordnung (EU) 2016/679 vorgeschriebenen Informationen zur Verfügung zu stellen, bevor sie eine Geschäftsbeziehung begründen oder gelegentliche Transaktionen ausführen. Diese Informationen haben insbesondere einen allgemeinen Hinweis zu den rechtlichen Pflichten der Verpflichteten gemäß diesem Bundesgesetz bei der Verarbeitung personenbezogener Daten zu Zwecken der Verhinderung von Geldwäscherei und Terrorismusfinanzierung zu enthalten.
-(6) Die Sicherstellung öffentlicher Interessen gemäß Art. 23 Abs. 1 der Verordnung (EU) 2016/679 kann dann vorliegen, wenn die Verweigerung einer Auskunft (§ 20 Abs. 1) zur Geheimhaltung von Vorgängen, die der Wahrnehmung des § 16 und des § 17 dienen, erforderlich ist, um
+(6) Die Verarbeitung personenbezogener Daten auf Grundlage dieses Bundesgesetzes, zu Zwecken der Verhinderung von Geldwäscherei und Terrorismusfinanzierung ist als Angelegenheit von öffentlichem Interesse gemäß der Verordnung (EU) 2016/679 anzusehen. Die Sicherstellung öffentlicher Interessen gemäß Art. 23 Abs. 1 der Verordnung (EU) 2016/679 kann dann vorliegen, wenn die Verweigerung einer Auskunft (§ 20 Abs. 1) zur Geheimhaltung von Vorgängen, die der Wahrnehmung des § 16 und des § 17 dienen, erforderlich ist, um
 - 1. dem Verpflichteten oder der FMA die ordnungsgemäße Wahrnehmung seiner oder ihrer Aufgaben für die Zwecke dieses Bundesgesetzes zu ermöglichen oder
 - 2. behördliche oder gerichtliche Ermittlungen, Analysen, Untersuchungen oder Verfahren für die Zwecke dieses Bundesgesetzes nicht zu behindern und zu gewährleisten, dass die Verhinderung, Ermittlung und Aufdeckung von Geldwäscherei und Terrorismusfinanzierung nicht gefährdet wird.
 
@@ -369,7 +371,7 @@ Auszahlungen von solchen Spareinlagen dürfen erst nach Ablauf von sieben Kalend
 (7) E-Geld-Emittenten im Sinne des Art. 2 Z 3 der Richtlinie 2009/110/EG und Zahlungsdienstleister im Sinne des Art. 4 Z 11 der Richtlinie (EU) 2015/2366, die ihren Sitz in einem anderen Mitgliedstaat haben und im Inland in anderer Form als einer Zweigstelle niedergelassen sind, haben im Inland eine zentrale Kontaktstelle zu benennen, wenn sie die in dem Delegierten Rechtsakt gemäß Art. 45 Abs. 10 der Richtlinie (EU) 2015/849 genannten Kriterien erfüllen, die dafür zuständig ist, im Auftrag des benennenden Instituts die Einhaltung der Vorschriften zur Bekämpfung von Geldwäsche und Terrorismusfinanzierung zu gewährleisten und die Aufsicht durch die FMA zu erleichtern, indem sie unter anderem der FMA auf Ersuchen Dokumente und Informationen zur Verfügung stellt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40203518","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40216660","since":"2019-08-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Strategien und Verfahren bei Gruppen**
 § 24. (1) Verpflichtete, die Teil einer Gruppe sind, haben gruppenweit anzuwendende Strategien und Verfahren für die Zwecke der Bekämpfung von Geldwäscherei und Terrorismusfinanzierung, darunter Datenschutzstrategien sowie Strategien und Verfahren für den Informationsaustausch innerhalb der Gruppe, einzurichten, in schriftlicher Form festzulegen und laufend anzuwenden. Diese Strategien und Verfahren sind auf Ebene der Zweigstellen bzw. Zweigniederlassungen und Tochterunternehmen in Mitgliedstaaten und Drittländern wirksam umzusetzen.
@@ -377,10 +379,10 @@ Auszahlungen von solchen Spareinlagen dürfen erst nach Ablauf von sieben Kalend
 (3) Verpflichtete haben sicherzustellen, dass ihre Zweigstellen bzw. Zweigniederlassungen und ihre Tochterunternehmen in Drittländern, deren Mindestanforderungen an die Bekämpfung der Geldwäscherei und Terrorismusfinanzierung weniger streng als jene gemäß diesem Bundesgesetz sind, die Anforderungen dieses Bundesgesetzes anwenden, soweit das Recht des Drittlandes dies zulässt.
 (4) Die Verpflichteten haben in Fällen, in denen die Umsetzung der gemäß Abs. 1 erforderlichen gruppenweit anzuwendenden Strategien und Verfahren nach dem Recht eines Drittlandes nicht zulässig ist, die FMA zu informieren. Zudem haben die Verpflichteten sicherzustellen, dass ihre Zweigstellen bzw. Zweigniederlassungen und ihre Tochterunternehmen in diesem Drittland zusätzliche Maßnahmen anwenden, um dem Risiko der Geldwäscherei oder Terrorismusfinanzierung wirksam zu begegnen. Reichen die zusätzlichen Maßnahmen nicht aus, so hat die FMA zusätzliche Aufsichtsmaßnahmen zu treffen. Die FMA kann unter anderem vorschreiben, dass die Gruppe in dem Drittland keine Geschäftsbeziehungen eingehen darf oder diese zu beenden hat und keine Transaktionen in dem Drittland vornehmen darf oder dass die Gruppe ihre Geschäfte in dem Drittland erforderlichenfalls einzustellen hat.
 (5) Die FMA hat die europäischen Aufsichtsbehörden über Fälle zu unterrichten, in denen die Umsetzung der gemäß Abs. 1 erforderlichen Strategien und Verfahren nach dem Recht eines Drittlandes nicht zulässig ist. In solchen Fällen kann im Rahmen eines abgestimmten Vorgehens eine Lösung angestrebt werden.
-(6) Ein Informationsaustausch, einschließlich personenbezogener Daten von Kunden, innerhalb der Gruppe für die Zwecke der Bekämpfung von Geldwäscherei und Terrorismusfinanzierung ist zulässig; insbesondere können die Dokumente und Informationen, die für die Erfüllung der Sorgfaltspflichten gegenüber Kunden erforderlich sind und die mit einer Verdachtsmeldung übermittelten Informationen innerhalb der Gruppe weitergegeben werden, um die gruppenweit anzuwendenden Strategien und Verfahren gemäß Abs. 1 zu erfüllen. Eine Weitergabe ist nicht zulässig, wenn die Geldwäschemeldestelle oder die zentrale Meldestelle eines anderen Mitgliedstaates oder eines Drittlandes andere Anweisungen erteilt.
+(6) Ein Informationsaustausch, einschließlich personenbezogener Daten von Kunden, innerhalb der Gruppe für die Zwecke der Bekämpfung von Geldwäscherei und Terrorismusfinanzierung ist zulässig; insbesondere können die Dokumente und Informationen, die für die Erfüllung der Sorgfaltspflichten gegenüber Kunden erforderlich sind innerhalb der Gruppe weitergegeben werden, um die gruppenweit anzuwendenden Strategien und Verfahren gemäß Abs. 1 zu erfüllen. Die mit einer Verdachtsmeldung übermittelten Informationen sind innerhalb der Gruppe weiterzugeben, es sei denn die Geldwäschemeldestelle oder die zentrale Meldestelle eines anderen Mitgliedstaates oder eines Drittlandes erteilt andere Anweisungen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40216661","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 25","id":"NOR40216678","since":"2019-08-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **7. Abschnitt**
 **Aufsicht**
@@ -451,10 +453,10 @@ mit dem Ziel zu überwachen, die Nutzung des Finanzsystems zum Zwecke der Geldw�
 (11) Inländische Zweigstellen bzw. Zweigniederlassungen und Tochterunternehmen von Kredit- und Finanzinstituten gemäß Art. 3 Z 1 und 2 lit. a bis d der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat oder diesen vergleichbare Unternehmen aus Drittländern können von den zuständigen Behörden des Herkunftsstaates oder von ihnen beauftragten Personen auf die wirksame Umsetzung der Strategien und Verfahren im Sinne des Art. 45 Abs. 1 Richtlinie (EU) 2015/849 mit Zustimmung der FMA geprüft werden. Die FMA kann sich an einer solchen Prüfung selbst oder durch von ihr gemäß Abs. 3 bestellte Prüfungsorgane beteiligen. Abs. 4 bis 8 sind sinngemäß anzuwenden. Die FMA kann auf Ersuchen der Behörden des Herkunftsstaates die Prüfung vornehmen, wenn dies das Verfahren vereinfacht oder beschleunigt oder wenn dies im Interesse der Zweckmäßigkeit, Einfachheit, Raschheit oder Kostenersparnis gelegen ist.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40200749","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40216663","since":"2019-08-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Aufsichtsmaßnahmen der FMA**
-§ 31. (1) Die FMA hat alle Anordnungen zu treffen, die erforderlich und geeignet sind, um den Geschäftsbetrieb von Verpflichteten mit diesem Bundesgesetz und der Verordnung (EU) 2015/847 in Einklang zu halten.
+§ 31. (1) Die FMA hat alle Anordnungen zu treffen, die erforderlich und geeignet sind, um den Geschäftsbetrieb von Verpflichteten mit diesem Bundesgesetz und der Verordnung (EU) 2015/847 in Einklang zu halten. Insbesondere hat die FMA anzuordnen, dass der Verpflichtete oder die betreffende natürliche Person ihre Verhaltensweise einzustellen und von einer Wiederholung abzusehen hat.
 (2) Anordnungen nach Abs. 1 können, wenn ihr Zweck es verlangt, außer an den Verpflichteten selbst, auch an
 - 1. die Mitglieder des Leitungsorgans des Verpflichteten, sowie an die den Verpflichteten kontrollierenden Personen oder
 - 2. Dienstleister, auf die Funktionen oder Geschäftstätigkeiten ausgelagert wurden, und zwar unabhängig davon, ob die Auslagerung der Genehmigung bedarf,
@@ -535,18 +537,19 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis
 (6) Ist eine Veröffentlichung nicht aufgrund einer Entscheidung gemäß Abs. 4 und 5 zu widerrufen oder aus den Internetauftritt zu entfernen, so ist sie für fünf Jahre aufrecht zu erhalten. Dabei ist die Veröffentlichung personenbezogener Daten jedoch nur so lange aufrecht zu erhalten, so lange nicht die Kriterien für eine anonymisierte Veröffentlichung vorliegen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40189699","since":"2017-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR40216665","since":"2019-08-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Wirksame Ahndung von Pflichtverletzungen**
-§ 38. Bei der Festsetzung einer Aufsichtsmaßnahme gemäß § 31 Abs. 3 oder der Verhängung einer Geldstrafe gemäß § 34 oder § 35 hat die FMA alle maßgeblichen Umstände zu berücksichtigen, darunter gegebenenfalls
+§ 38. (1) Bei der Festsetzung einer Aufsichtsmaßnahme gemäß § 31 Abs. 3 oder der Verhängung einer Geldstrafe gemäß § 34 oder § 35 hat die FMA alle maßgeblichen Umstände zu berücksichtigen, darunter gegebenenfalls
 - 1. die Schwere und Dauer der Pflichtverletzung,
 - 2. den Verschuldensgrad der verantwortlich gemachten natürlichen oder juristischen Person,
 - 3. die Finanzkraft der verantwortlich gemachten natürlichen oder juristischen Person, wie sie sich beispielsweise aus dem Gesamtumsatz der verantwortlich gemachten juristischen Person oder den Jahreseinkünften der verantwortlich gemachten natürlichen Person ableiten lässt,
 - 4. die von der verantwortlich gemachten natürlichen oder juristischen Person durch die Pflichtverletzung erzielten Gewinne, sofern sich diese beziffern lassen,
 - 5. die Verluste, die Dritten durch die Pflichtverletzung entstanden sind, sofern sich diese beziffern lassen,
 - 6. der Bereitwilligkeit der verantwortlich gemachten natürlichen oder juristischen Person, mit der zuständigen Behörde zusammenzuarbeiten und
-- 7. frühere Pflichtverletzungen der verantwortlich gemachten natürlichen oder juristischen Person.
+- 7. frühere Pflichtverletzungen der verantwortlich gemachten natürlichen oder juristischen Person und Verurteilungen wegen § 165 StGB (Geldwäscherei), § 278a StGB (kriminelle Organisation), § 278b StGB (terroristischen Vereinigung), § 278c StGB (terroristischen Straftat) oder der § 278d StGB (Terrorismusfinanzierung) bei natürlichen Personen oder Verurteilungen wegen vergleichbarer Straftaten in anderen Mitgliedstaaten oder Drittstaaten.
 Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
+(2) Die FMA hat vor Verhängung einer Geldstrafe gemäß § 34 oder § 35 eine Strafregisterauskunft von der beschuldigten natürlichen Person oder von der oder den natürlichen Personen, die gemäß § 35 allein oder als Teil eines Organs der juristischen Person gehandelt haben, einzuholen. Bestehen Anhaltspunkte, die einen Eintrag in einem Strafregister eines anderen Mitgliedstaates nahelegen, dann hat die FMA die Landespolizeidirektion Wien um die Einholung von Strafregisterauskünften aus dem oder den betreffenden Mitgliedstaaten zu ersuchen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40189700","since":"2017-01-01"} -->
