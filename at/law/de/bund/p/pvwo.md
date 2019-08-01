@@ -74,7 +74,7 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 
 **Wählerliste**
 § 7. (1) Der Dienststellenwahlausschuß hat an Hand der Verzeichnisse (§ 6) die Wahlberechtigten festzustellen, indem er jene Bediensteten ausscheidet, die
-- a) am Stichtag noch nicht einen Monat dem Bundesdienst angehören oder noch nicht ein Monat Lehrlinge des Bundes sind;
+- a) am Stichtag noch nicht drei Wochen dem Bundesdienst angehören oder noch nicht drei Wochen Lehrlinge des Bundes sind;
 - b) gemäß § 15 Abs. 3 des Bundes-Personalvertretungsgesetzes vom Wahlrecht ausgeschlossen sind.
 (2) Auf Grund der Feststellungen nach Abs. 1 und allfällig notwendiger Ergänzungen hat der Dienststellenwahlausschuß die Wählerliste zu verfassen.
 
