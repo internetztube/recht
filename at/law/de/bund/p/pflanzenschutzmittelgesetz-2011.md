@@ -236,7 +236,7 @@ Sie haben den Verfügungsberechtigten auf die Rechtswidrigkeit seines Verhaltens
 (3) Die verfallenen Gegenstände sind bestmöglich zu verwerten oder, sofern dies nicht möglich ist, schadlos auf Kosten des früheren Eigentümers zu beseitigen. Ein sich aus der Verwertung ergebender Erlös ist nach Abzug der Transport-, Lager- und Verwertungskosten dem früheren Eigentümer der Gegenstände auszufolgen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40178705","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40216053","since":"2019-08-01","amended_by":"BGBl. I Nr. 79/2019"} -->
 
 **Inkrafttreten und Aufhebung von Rechtsvorschriften**
 § 17. (1) Dieses Bundesgesetz, ausgenommen § 13 und § 14, tritt am 14. Juni 2011 in Kraft. Mit Inkrafttreten dieses Bundesgesetzes tritt das Pflanzenschutzmittelgesetz 1997 – PMG 1997, BGBl. I Nr. 60/1997, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 86/2009, außer Kraft.
@@ -248,9 +248,14 @@ Sie haben den Verfügungsberechtigten auf die Rechtswidrigkeit seines Verhaltens
 - 4. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über das Verbot von Pflanzenschutzmitteln, die bestimmte Wirkstoffe enthalten, BGBl. II Nr. 308/2002, geändert durch die Verordnung BGBl. II Nr. 128/2004,
 - 5. Pflanzenschutzmittelgebührentarif 2003 – PGT 2003, BGBl. II Nr. 332/2003.
 (4) § 12 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 tritt mit 1. Mai 2016 in Kraft.
+(5) § 18 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2019 tritt nur unter der Bedingung in Kraft, dass
+- 1. diese Bestimmung gemäß der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert wurde,
+- 2. die gemäß Art. 6 Abs. 1 dieser Richtlinie einzuhaltende dreimonatige Stillhaltefrist abgelaufen ist und
+- 3. eine ausführliche Stellungnahme gemäß Art. 6 Abs. 2 dieser Richtlinie nicht abgegeben wurde und innerhalb der dreimonatigen Stillhaltefrist eine Bekanntgabe durch die Europäische Kommission gemäß Art. 6 Abs. 3 oder 4 dieser Richtlinie nicht erfolgt ist.
+Der Bundeskanzler hat den Eintritt der genannten Bedingung im Bundesgesetzblatt kundzumachen. § 18 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2019 tritt nach Eintritt der Bedingung mit 1. Jänner 2020 in Kraft.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40151925","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40216054","since":"2019-08-01","amended_by":"BGBl. I Nr. 79/2019"} -->
 
 **Übergangs- und sonstige Bestimmungen**
 § 18. (1) Die mit Inkrafttreten dieses Bundesgesetzes im Pflanzenschutzmittelregister gemäß § 22 PMG 1997 eingetragenen Pflanzenschutzmittel sind zugelassene oder genehmigte Pflanzenschutzmittel im Sinne dieses Bundesgesetzes.
@@ -263,7 +268,7 @@ Sie haben den Verfügungsberechtigten auf die Rechtswidrigkeit seines Verhaltens
 (8) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung bestimmter natürlicher Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 (9) Personenbezogene Daten im Sinne des Datenschutzgesetzes 2000, die in Vollziehung dieses Bundesgesetzes oder bei der Besorgung von Geschäften der Privatwirtschaftsverwaltung aufgrund dieses Bundesgesetzes ermittelt worden sind, sind an Organe des Bundes und der Länder in personenbezogener Form zu übermitteln, soweit diese Daten für den Empfänger eine wesentliche Voraussetzung zur Wahrnehmung ihm gesetzlich übertragener Aufgaben bilden.
 (10) Das Inverkehrbringen von Pflanzenschutzmitteln mit dem Wirkstoff Glyphosate ist hinsichtlich der Indikation „Sikkation“ verboten, sofern das Erntegut für Lebens- oder Futtermittelzwecke bestimmt ist.
-(10) § 15 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
+(10a) § 15 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
 (11) Das Inverkehrbringen von Pflanzenschutzmitteln, die mindestens einen der Wirkstoffe Clothianidin, Thiamethoxam und Imidacloprid enthalten, ist hinsichtlich der Indikation Winterweizen, Winterdinkel, Wintertriticale und Winterroggen (Aussaat zwischen Juli und Dezember), sofern das Erntegut für Lebens- oder Futtermittelzwecke bestimmt ist, verboten.
 (12) Das Pflanzenschutzmittelregister gemäß § 4 Abs. 2 ist vom Bundesamt für Ernährungssicherheit hinsichtlich der Anforderungen der Abs. 10 und 11 von Amts wegen zu berichtigen.
 (13) Die Aufbrauchfrist gemäß Art. 4 der Verordnung (EU) Nr. 485/2013 zur Änderung der Durchführungsverordnung (EU) Nr. 540/2011 hinsichtlich der Bedingungen für die Genehmigung der Wirkstoffe Clothianidin, Thiamethoxam und Imidacloprid sowie des Verbotes der Anwendung und des Verkaufs von Saatgut, das mit diese Wirkstoffe enthaltenden Pflanzenschutzmitteln behandelt wurde (ABl. Nr. L 139 vom 25.5.2013 S 12), wird mit 1. Oktober 2013 festgelegt.
