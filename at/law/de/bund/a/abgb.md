@@ -8327,7 +8327,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40216684","since":"2019-07-24","amended_by":"BGBl. I Nr. 69/2019"} -->
+<!-- {"label":"§ 1503","id":"NOR40216916","since":"2019-08-01","amended_by":"BGBl. I Nr. 74/2019"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8387,6 +8387,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 (10) § 1164 Abs. 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, tritt mit 1. Juli 2018 in Kraft. Mit Ablauf des 30. Juni 2018 tritt § 1154b Abs. 6 außer Kraft. § 1159 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, tritt mit 1. Jänner 2021 in Kraft und ist auf Beendigungen anzuwenden, die nach dem 31. Dezember 2020 ausgesprochen werden. Mit diesem Zeitpunkt treten auch § 1158 Abs. 4 und § 1159a bis § 1159c dieses Bundesgesetzes sowie § 77 der Gewerbeordnung 1859, RGBl. Nr. 227/1859, außer Kraft. Sie sind jedoch weiterhin auf Beendigungen anzuwenden, die vor dem 1. Jänner 2021 ausgesprochen wurden.
 (11) §§ 165, 214, 249, 256 und 588 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
 (12) § 1320 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft. Die Bestimmung ist in dieser Fassung auf schädigende Ereignisse anzuwenden, die nach diesem Zeitpunkt eintreten. Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat dem Nationalrat drei Jahre nach dem Inkrafttreten dieser Regelung einen Bericht über deren Auswirkungen vorzulegen.
+(12) Die §§ 1154b Abs. 6 und 1164 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2019 treten mit 1. September 2019 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->
