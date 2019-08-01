@@ -212,10 +212,10 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (3) Stoßen der Disziplinarrat, der Kammeranwalt oder der Untersuchungskommissär im Rahmen ihrer Tätigkeiten auf Tatsachen, die mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen, so gilt insoweit § 8c Abs. 1 RAO sinngemäß.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40094895","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 24","id":"NOR40216581","since":"2019-08-01","amended_by":"BGBl. I Nr. 61/2019"} -->
 
 § 24. (1) Die Staatsanwaltschaften und die Strafgerichte sind verpflichtet, den Kammeranwalt von der Einleitung eines Ermittlungsverfahrens nach der StPO und von der Verhängung der Haft gegen einen Rechtsanwalt oder Rechtsanwaltsanwärter zu verständigen, und ihm nach Beendigung des Strafverfahrens eine Ausfertigung der das Verfahren abschließenden Entscheidung zu übersenden.
-(2) Der Disziplinarrat und die Gerichte sowie die Verwaltungsbehörden sind zur wechselseitigen Hilfeleistung im Rahmen ihres gesetzmäßigen Wirkungsbereichs verpflichtet.
+(2) Der Disziplinarrat und die Gerichte sowie die Verwaltungsbehörden sind zur wechselseitigen Hilfeleistung im Rahmen ihres gesetzmäßigen Wirkungsbereichs verpflichtet. § 23 Abs. 2 siebenter bis neunter Satz RAO ist sinngemäß anzuwenden. Zur Gewährleistung der Effektivität der in den Fällen eines Verstoßes gegen die Bestimmungen zu Verhinderung oder der Bekämpfung der Geldwäscherei oder der Terrorismusfinanzierung gesetzten Maßnahmen und verhängten Disziplinarstrafen hat der Disziplinarrat mit anderen für diese Belange zuständigen inländischen Behörden bei der Wahrnehmung ihrer Befugnisse eng zusammenzuarbeiten, sofern dies mit den Besonderheiten des Berufs des Rechtsanwalts und dessen Unabhängigkeit sowie der Verpflichtung zur Amtsverschwiegenheit (Art. 20 Abs. 3 B-VG) vereinbar ist; unter denselben Voraussetzungen hat auch in grenzüberschreitenden Fällen tunlichst eine Koordinierung der Maßnahmen mit den im Ausland zuständigen Behörden zu erfolgen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40152990","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
@@ -584,15 +584,12 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 - 11. Art. IV (Disziplinarstatut) ist auf Disziplinarvergehen anzuwenden, die nach dem 31. Mai 1999 begangen werden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12035325","since":"1991-01-01"} -->
+<!-- {"label":"Art. 6","id":"NOR40216583","since":"2019-08-01"} -->
 
-**Artikel VI**
-**Vollziehung**
-Mit der Vollziehung dieses Bundesgesetzes sind betraut
-1. hinsichtlich der Art. I bis V der Bundesminister für Justiz,
-2. hinsichtlich des Art. II Z 3 und 4 der Bundesminister für Justiz im Einvernehmen mit den beteiligten Bundesministern,
-3. hinsichtlich des Art. II Z 5, 16 bis 19 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Justiz,
-4. hinsichtlich des Art. II Z 5, 17 bis 19 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Justiz und mit dem Bundesminister für Finanzen.
+**Artikel 6**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 61/2019 zu § 24, BGBl. Nr. 474/1990)**
+Mit Art. 1 bis 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 5.6.2015 S. 73, umgesetzt.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR40190471","since":"2017-01-14"} -->
