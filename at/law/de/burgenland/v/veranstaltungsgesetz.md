@@ -343,21 +343,112 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 (5) Die Bewilligungsinhaberin hat sicherzustellen, dass jeder Spieler jederzeit in eine deutsche Fassung der Spielbeschreibungen aller Spiele der Glücksspielautomaten Einsicht nehmen kann.
 
 ## § 8m
-<!-- {"label":"§ 8m","id":"LBG40013064","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 8m","id":"LBG40021194","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
 
 **§ 8m**
 **Maßnahmen zur Geldwäschevorbeugung**
-(1) Die Bewilligungsinhaberin, die Geschäftsleiterinnen und Geschäftsleiter und die Vertragspartnerinnen und Vertragspartner haben jeder Tätigkeit und jeder Transaktion besondere Aufmerksamkeit zu widmen und schriftlich festzuhalten, deren Art ihres Erachtens besonders nahe liegt, dass sie mit Geldwäscherei oder Terrorismusfinanzierung zusammenhängen könnte. Ergibt sich der Verdacht oder der berechtigte Grund zur Annahme,
-- 1. dass eine Transaktion einer Besucherin oder eines Besuchers in einem Automatensalon oder den Betriebsräumlichkeiten der Vertragspartnerin oder des Vertragspartners der Geldwäscherei dient, oder
-- 2. dass die Besucherin oder der Besucher des Automatensalons oder der Betriebsräumlichkeiten mit Einzelaufstellung einer terroristischen Vereinigung gemäß § 278b Strafgesetzbuch angehört oder eine Transaktion der Besucherin oder des Besuchers im Automatensalon oder den Betriebsräumlichkeiten der Terrorismusfinanzierung gemäß § 278d Strafgesetzbuch dient, so hat die Bewilligungsinhaberin oder seine Vertragspartnerin oder sein Vertragspartner unverzüglich die Geldwäschemeldestelle (§ 4 Bundeskriminalamtgesetz) in Kenntnis zu setzen. In diesen Fällen dürfen laufende Transaktionen bis zur Entscheidung der Behörde nicht abgewickelt werden. § 41 Abs. 1 vorletzter Satz und Abs. 3, 4 und 7 Bankwesengesetz sind auf die Bewilligungsinhaberin nach Maßgabe der gemäß Richtlinie 2005/60/EG für Kasinos geltenden Pflichten anzuwenden.
-(2) Ergibt sich der Verdacht oder der berechtigte Grund zur Annahme, dass die Besucherin oder der Besucher eines Automatensalons oder einer Betriebsräumlichkeit mit Einzelaufstellung nicht auf eigene Rechnung handelt, so hat die Geschäftsleiterin oder der Geschäftsleiter oder die Vertragspartnerin oder der Vertragspartner die Besucherin oder den Besucher aufzufordern, die Identität des Treugebers mit dem gemäß § 40 Abs. 2 Bankwesengesetz erforderlichen Mitteln nachzuweisen. Wird dieser Aufforderung nicht nachgekommen oder ist der Identitätsnachweis ungenügend, so ist der Besuch des Automatensalons bzw. das Spiel an den Glücksspielautomaten in den Betriebsräumlichkeiten zu untersagen und die Geldwäschemeldestelle in Kenntnis zu setzen.
-(3) Ergibt sich bei der für die Überprüfung zuständigen Behörde der Verdacht oder der berechtigte Grund zur Annahme, dass eine Transaktion der Geldwäscherei oder der Terrorismusfinanzierung dient, so hat sie die Geldwäschemeldestelle hievon unverzüglich in Kenntnis zu setzen.
-(4) Die Bewilligungsinhaberin hat zur Vorbeugung und Verhinderung von Transaktionen, die mit Geldwäscherei oder Terrorismusfinanzierung zusammenhängen, § 41 Abs. 4 Bankwesengesetz nach Maßgabe der gemäß Richtlinie 2005/60/EG für Kasinos geltenden Pflichten anzuwenden. Die Geldwäschemeldestelle hat der Bewilligungsinhaberin Zugang zu aktuellen Informationen über Methoden der Geldwäscherei und der Terrorismusfinanzierung und über Anhaltspunkte zu verschaffen, an denen sich verdächtige Transaktionen erkennen lassen.
+(1) Die Bewilligungsinhaberin hat Vorgänge, die einen Zusammenhang mit Geldwäsche oder Terrorismusfinanzierung besonders nahe legen, insbesondere solche mit Personen aus oder in Staaten, in denen laut glaubwürdiger Quelle ein erhöhtes Risiko der Geldwäsche und der Terrorismusfinanzierung anzunehmen ist, besondere Aufmerksamkeit zu widmen. Dies gilt insbesondere für komplexe oder unüblich große Transaktionen oder Transaktionen von unüblichem Muster. In solchen Fällen hat die Bewilligungsinhaberin soweit möglich den Hintergrund und Zweck solcher Vorgänge zu prüfen und die Ergebnisse zu dokumentieren.
+(2) Die verwendeten Begriffe, die den Begriffen nach Art. 1 bis 3 der Richtlinie (EU) 2015/849 in der Fassung der Änderungsrichtlinie (EU) 2018/843 entsprechen, insbesondere die Begriffe Geldwäsche, Terrorismusfinanzierung, politisch exponierte Person, Familienmitglieder, Personen, die politisch exponierten Personen bekanntermaßen nahestehen, Führungsebene, Geschäftsbeziehung und Gruppe, sind im Sinne der genannten Richtlinien zu verstehen.
 
 ## § 8n
-<!-- {"label":"§ 8n","id":"LBG40013065","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 8n","id":"LBG40021198","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
 
 **§ 8n**
+**Risikoanalyse und Risikominderung**
+(1) Die Bewilligungsinhaberin hat angemessene Schritte zu unternehmen, um die für sie bestehenden Risiken der Geldwäsche und Terrorismusfinanzierung zu ermitteln und zu bewerten. Diese Strategien, Kontrollen und Verfahren umfassen insbesondere die Ausarbeitung interner Grundsätze, Kontrollen und Verfahren, unter anderem in Bezug auf eine vorbildliche Risikomanagementpraxis, Sorgfaltspflichten gegenüber Kunden, Verdachtsmeldungen, Aufbewahrung von Unterlagen, interne Kontrolle, Einhaltung der einschlägigen Vorschriften und Mitarbeiterüberprüfung sowie, sofern dies angesichts des Umfangs und der Art der Geschäftstätigkeit angemessen ist, die Benennung eines für die Einhaltung der einschlägigen Vorschriften zuständigen Beauftragten auf Leitungsebene und eine unabhängige Prüfung der Strategien, Kontrollen und Verfahren.
+(2) Die Bewilligungsinhaberin hat die Strategien, Kontrollen und Verfahren bei Bedarf zu überwachen und zu verbessern.
+
+## § 8o
+<!-- {"label":"§ 8o","id":"LBG40021199","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
+
+**§ 8o**
+**Sorgfaltspflichten gegenüber Kunden**
+(1) Die Bewilligungsinhaberin hat in folgenden Fällen Sorgfaltspflichten gegenüber Kunden anzuwenden:
+- 1. bei Begründung einer Geschäftsbeziehung;
+- 2. bei Wechselungen von Bargeld in Automatensalons oder in Standorten mit Einzelaufstellung in Spielguthaben oder umgekehrt sowie bei Einsätzen oder Auszahlungen in Höhe von 2 000 Euro oder mehr pro Besucher und Spieltag oder wenn sich ergibt, dass dieser Betrag durch mehrere miteinander in Verbindung stehende Vorgänge überschritten wird;
+- 3. bei Verdacht der Geldwäsche oder Terrorismusfinanzierung;
+- 4. bei Zweifeln an der Echtheit oder der Angemessenheit zuvor erhaltener Kundenidentifikationsdaten.
+(2) Die Sorgfaltspflichten gegenüber Kunden umfassen:
+- 1. die Feststellung der Identität des Kunden und Überprüfung der Identität auf der Grundlage von Dokumenten, Daten oder Informationen, die von einer glaubwürdigen und unabhängigen Quelle stammen;
+- 2. Feststellung der Identität des wirtschaftlichen Eigentümers und Ergreifung angemessener Maßnahmen zur Überprüfung seiner Identität, so dass die Bewilligungsinhaberin davon überzeugt ist zu wissen, wer der wirtschaftliche Eigentümer ist; im Falle von juristischen Personen, Trusts, Gesellschaften, Stiftungen und ähnlichen Rechtsvereinbarungen schließt dies ein, dass angemessene Maßnahmen ergriffen werden, um die Eigentums- und Kontrollstruktur des Kunden zu verstehen; wenn der ermittelte wirtschaftliche Eigentümer ein Angehöriger der Führungsebene ist, ergreift die Bewilligungsinhaberin die erforderlichen angemessenen Maßnahmen, um seine Identität zu überprüfen, und führt Aufzeichnungen über die ergriffenen Maßnahmen sowie über etwaige während des Überprüfungsvorgangs aufgetretene Schwierigkeiten;
+- 3. Bewertung und Einholung von Informationen über den Zweck und die angestrebte Art der Geschäftsbeziehung;
+- 4. kontinuierliche Überwachung der Geschäftsbeziehung, einschließlich einer Überprüfung der im Verlauf der Geschäftsbeziehung ausgeführten Transaktionen, um sicherzustellen, dass diese mit den Kenntnissen der Bewilligungsinhaberin über den Kunden, seine Geschäftstätigkeit und sein Risikoprofil, einschließlich erforderlichenfalls der Herkunft der Mittel, übereinstimmen.
+Die Feststellung und Überprüfung der Identität des Kunden und des wirtschaftlichen Eigentümers hat vor der Begründung der Geschäftsbeziehung oder vor der Transaktion zu erfolgen. Die Identität jeder Person, die angibt im Namen des Kunden handeln zu wollen (vertretungsbefugte natürliche Person), ist festzustellen und zu überprüfen. Die Vertretungsbefugnis ist auf geeignete Art und Weise zu überprüfen. Der Kunde hat Änderungen der Vertretungsbefugnis während aufrechter Geschäftsbeziehung von sich aus unverzüglich bekannt zu geben.
+(3) Die Bewilligungsinhaberin kann den Umfang der in Abs. 2 genannten Sorgfaltspflichten auf risikoorientierter Grundlage bestimmen. Bei der Bewertung der Risiken von Geldwäsche und Terrorismusfinanzierung sind zumindest die im Anhang I der Richtlinie (EU) 2015/849 angeführten Variablen zu berücksichtigen. Die Bewilligungsinhaberin muss der Landesregierung gegenüber nachweisen können, dass die von ihr getroffenen Maßnahmen angesichts der ermittelten Risiken von Geldwäsche und Terrorismusfinanzierung angemessen sind.
+(4) Zu Beginn einer neuen Geschäftsbeziehung mit einer Gesellschaft oder einer anderen juristischen Person oder einem Trust oder einer ähnlichen Rechtsvereinbarung, über deren wirtschaftlichen Eigentümer Angaben registriert werden müssen, holt die Bewilligungsinhaberin gegebenenfalls den Nachweis der Registrierung oder einen Auszug aus dem Register der wirtschaftlichen Eigentümer nach § 7 des Wirtschaftliche Eigentümer Registergesetzes ein. Wenn die Begünstigten von Trusts oder von ähnlichen Rechtsvereinbarungen nach besonderen Merkmalen oder nach der Gattung bestimmt werden, hat die Bewilligungsinhaberin ausreichende Informationen über die Begünstigten einzuholen, um sicherzugehen, dass sie zum Zeitpunkt der Auszahlung oder zu dem Zeitpunkt, zu dem ein Begünstigter seine erworbenen Rechte wahrnimmt, in der Lage sein wird, die Identität des Begünstigten festzustellen.
+(5) Wenn die Bewilligungsinhaberin ihren Sorgfaltspflichten gegenüber einem Kunden nicht nachkommt oder nachkommen kann, darf sie keine Transaktion über ein Bankkonto vornehmen, keine Geschäftsbeziehung begründen und keine Transaktionen durchführen. Zudem muss sie eine bereits bestehende Geschäftsbeziehung beenden und in Erwägung ziehen, in Bezug auf den Kunden eine Verdachtsmeldung an die Geldwäschemeldestelle des Bundes zu erstatten.
+(6) Die Bewilligungsinhaberin hat die Sorgfaltspflichten gegenüber Kunden nicht nur auf alle neuen Kunden, sondern zu geeigneter Zeit auch auf die bestehende Kundschaft auf risikobasierter Grundlage anzuwenden. Dies ist insbesondere dann der Fall, wenn sich bei einem Kunden maßgebliche Umstände ändern.
+
+## § 8p
+<!-- {"label":"§ 8p","id":"LBG40021200","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
+
+**§ 8p**
+**Vereinfachte Sorgfaltspflichten gegenüber Kunden**
+(1) Wenn eine Bewilligungsinhaberin aufgrund ihrer Risikoanalyse feststellt, dass in bestimmten Bereichen nur ein geringes Risiko der Geldwäsche oder Terrorismusfinanzierung besteht, so kann sie vereinfachte Sorgfaltspflichten gegenüber Kunden anwenden. Hierbei sind die Risiken von Geldwäsche und Terrorismusfinanzierung für bestimmte Arten von Kunden, geografische Gebiete und für bestimmte Produkte, Dienstleistungen, Transaktionen oder Vertriebskanäle zu bewerten und zumindest die in Anhang II der Richtlinie (EU) 2015/849 angeführten Faktoren für ein potenziell geringes Risiko zu berücksichtigen.
+(2) Bevor die Bewilligungsinhaberin vereinfachte Sorgfaltspflichten gegenüber einem Kunden anwendet, hat sie sich zu vergewissern, dass die konkrete Geschäftsbeziehung oder Transaktion tatsächlich mit einem geringen Risiko verbunden ist.
+(3) Auch in jenen Bereichen, in denen die Bewilligungsinhaberin vereinfachte Sorgfaltspflichten anwendet, hat sie die Transaktionen und die Geschäftsbeziehungen in ausreichendem Umfang zu überwachen, um die Aufdeckung ungewöhnlicher oder verdächtiger Transaktionen zu ermöglichen.
+(4) Die Bewilligungsinhaberin hat ausreichende Informationen aufzubewahren, um nachweisen zu können, dass die Voraussetzungen für die Anwendung der vereinfachten Sorgfaltspflichten vorliegen.
+
+## § 8q
+<!-- {"label":"§ 8q","id":"LBG40021201","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
+
+**§ 8q**
+**Verstärkte Sorgfaltspflichten gegenüber Kunden**
+(1) In den in den Abs. 3 und 4 genannten Fällen, bei natürlichen oder juristischen Personen, die in Drittländern mit hohem Risiko im Sinne des Art. 9 der Richtlinie (EU) 2015/849 in der Fassung der Änderungsrichtlinie (EU) 2018/843 niedergelassen sind und wenn eine Bewilligungsinhaberin aufgrund ihrer Risikoanalyse oder auf andere Weise feststellt, dass ein erhöhtes Risiko der Geldwäsche oder Terrorismusfinanzierung besteht, hat sie verstärkte Sorgfaltspflichten gegenüber Kunden anzuwenden, um diese Risiken angemessen zu beherrschen und zu mindern. Hierbei sind die Risiken von Geldwäsche und Terrorismusfinanzierung für bestimmte Arten von Kunden, geografische Gebiete und für bestimmte Produkte, Dienstleistungen, Transaktionen oder Vertriebskanäle zu bewerten und zumindest die in Anhang III der Richtlinie (EU) 2015/849 angeführten Faktoren für ein potenziell erhöhtes Risiko zu berücksichtigen. Der § 9 Abs. 2 des Finanzmarkt-Geldwäschegesetzes gilt sinngemäß.
+(2) Die Bewilligungsinhaberin hat Hintergrund und Zweck aller komplexen oder ungewöhnlich großen Transaktionen, aller Transaktionen, die einem ungewöhnlichen Muster folgen sowie aller Transaktionen ohne offensichtlichen wirtschaftlichen oder rechtmäßigen Zweck zu untersuchen, soweit dies im angemessenen Rahmen möglich ist. Um zu bestimmen, ob diese Transaktionen oder Tätigkeiten verdächtig sind, hat die Bewilligungsinhaberin insbesondere den Umfang und die Art der Überwachung der Geschäftsbeziehung zu verbessern.
+(3) In Bezug auf Geschäftsbeziehungen und Transaktionen, an denen Drittländer mit hohem Risiko beteiligt sind, hat die Bewilligungsinhaberin
+- 1. zusätzliche Informationen über den Kunden, den wirtschaftlichen Eigentümer und die angestrebte Art der Geschäftsbeziehung einzuholen,
+- 2. Informationen über die Herkunft der Gelder und die Herkunft des Vermögens des Kunden und des wirtschaftlichen Eigentümers sowie über die Gründe für die geplanten oder durchgeführten Transaktionen einzuholen,
+- 3. die Zustimmung der Führungsebene des Unternehmens zur Schaffung oder Weiterführung der Geschäftsbeziehung einzuholen, und
+- 4. die Geschäftsbeziehung einer verstärkten Überwachung durch häufigere und zeitlich besser geplante Kontrollen sowie durch die Auswahl von Transaktionsmustern, die einer weiteren Prüfung bedürfen, zu unterziehen.
+Die Bewilligungsinhaberin hat die Landesregierung über solche Transaktionen und die daran beteiligten Personen unverzüglich in Kenntnis zu setzen.
+(4) In Bezug auf Geschäftsbeziehungen und Transaktionen mit politisch exponierten Personen hat die Bewilligungsinhaberin
+- 1. über angemessene Risikomanagementsysteme, einschließlich risikobasierter Verfahren, zu verfügen, mit denen bestimmt werden kann, ob es sich bei einem Kunden, dem wirtschaftlichen Eigentümer des Kunden oder dem Treugeber des Kunden um eine politisch exponierte Person handelt und diese Verfahren vor Begründung der Geschäftsbeziehung sowie in angemessenen regelmäßigen Abständen während aufrechter Geschäftsbeziehung anzuwenden,
+- 2. die Zustimmung der Führungsebene des Unternehmens einzuholen, bevor sie Geschäftsbeziehungen zu diesen Personen aufnimmt oder fortführt,
+- 3. angemessene Maßnahmen zu ergreifen, mit denen die Herkunft des Vermögens und die Herkunft der Gelder bestimmt werden kann, die im Rahmen von Geschäftsbeziehungen oder Transaktionen mit diesen Personen eingesetzt werden, und
+- 4. die Geschäftsbeziehung einer verstärkten fortlaufenden Überwachung zu unterziehen.
+Wenn eine politisch exponierte Person nicht mehr mit einem wichtigen öffentlichen Amt betraut ist, so hat die Bewilligungsinhaberin für mindestens zwölf Monate das von dieser Person weiterhin ausgehende Risiko zu berücksichtigen und so lange angemessene und risikoorientierte Maßnahmen zu treffen, bis davon auszugehen ist, dass diese Person kein Risiko mehr darstellt, das spezifisch für politisch exponierte Personen ist. Die in diesem Absatz genannten Maßnahmen gelten auch für Familienmitglieder oder Personen, die politisch exponierten Personen bekanntermaßen nahestehen.
+
+## § 8r
+<!-- {"label":"§ 8r","id":"LBG40021202","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
+
+**§ 8r**
+**Besondere Pflichten der Bewilligungsinhaberin**
+(1) Wenn die Bewilligungsinhaberin Kenntnis davon erhält oder den Verdacht oder berechtigten Grund zur Annahme hat, dass eine versuchte, bevorstehende, laufende oder bereits erfolgte Transaktion der Geldwäsche oder Terrorismusfinanzierung dient, hat sie die Geldwäschemeldestelle des Bundes unverzüglich in Kenntnis zu setzen, bis zur Klärung des Sachverhaltes jede weitere Abwicklung der diesbezüglichen Transaktion zu unterlassen und allen weiteren besonderen Anweisungen der Geldwäschemeldestelle des Bundes Folge zu leisten. Falls eine Unterlassung der Abwicklung der Transaktion nicht möglich ist oder die Unterlassung oder Verzögerung die Verfolgung der Nutznießer einer verdächtigen Transaktion behindern könnte, hat die Bewilligungsinhaberin die Verdachtsmeldung umgehend im Anschluss daran abzugeben. Im Zweifel dürfen Geldeingänge durchgeführt werden und sind Geldausgänge zu unterlassen. Die Bewilligungsinhaberin ist berechtigt, von der Geldwäschemeldestelle des Bundes die Äußerung zu verlangen, ob gegen die unverzügliche Abwicklung einer Transaktion Bedenken bestehen. Äußert sich die Geldwäschemeldestelle des Bundes bis zum Ende des folgenden Arbeitstages nicht, so darf die Transaktion fortgesetzt werden. Der § 16 Abs. 4 des Finanzmarkt-Geldwäschegesetzes gilt sinngemäß.
+(2) Die Bewilligungsinhaberin und gegebenenfalls deren Beschäftigte haben mit der Geldwäschemeldestelle des Bundes in vollem Umfang zusammenzuarbeiten, indem sie der Geldwäschemeldestelle des Bundes unabhängig von einer Verdachtsmeldung gemäß Abs. 1 auf Verlangen unmittelbar alle Auskünfte erteilen, die dieser zur Verhinderung oder zur Verfolgung von Geldwäsche oder von Terrorismusfinanzierung erforderlich scheinen. Ebenso ist auf Anfragen der Landesregierung vollständig und rasch Auskunft zu geben. Der § 22 des Finanzmarkt-Geldwäschegesetzes gilt sinngemäß.
+(3) Die Geldwäschemeldestelle des Bundes ist ermächtigt anzuordnen, dass eine laufende oder bevorstehende Transaktion, die gemäß Abs. 1 meldepflichtig ist, unterbleibt oder vorläufig aufgeschoben wird und dass Aufträge des Kunden über Geldausgänge nur mit ihrer Zustimmung durchgeführt werden dürfen. Der § 17 Abs. 4 und 5 des Finanzmarkt-Geldwäschegesetzes gilt sinngemäß.
+(4) Die Bewilligungsinhaberin hat sicherzustellen, dass Einzelpersonen, einschließlich ihrer Beschäftigten und Vertreter, die intern oder der Geldwäschemeldestelle des Bundes einen Verdacht auf Geldwäsche oder Terrorismusfinanzierung melden, vor Bedrohungen oder Anfeindungen und insbesondere vor nachteiligen oder diskriminierenden Maßnahmen im Beschäftigungsverhältnis geschützt werden.
+(5) Die Bewilligungsinhaberin und deren Beschäftigte haben alle Vorgänge, die der Wahrnehmung ihrer Pflichten nach Abs. 1 und 2 dienen, gegenüber Kunden und Dritten geheim zu halten. Dies gilt nicht für die Weitergabe von Informationen an die zuständigen Behörden, einschließlich der Weitergabe von Informationen zu Strafverfolgungszwecken.
+(6) Die Bewilligungsinhaberin hat unter sinngemäßer Anwendung von § 21 des Finanzmarkt-Geldwäschegesetzes aufzubewahren:
+- 1. Kopien der erhaltenen Dokumente und Informationen, die für die Erfüllung der Sorgfaltspflichten gegenüber Kunden erforderlich sind, für die Dauer von fünf Jahren nach Beendigung der Geschäftsbeziehung mit dem Kunden oder nach dem Zeitpunkt einer gelegentlichen Transaktion;
+- 2. die Transaktionsbelege und -aufzeichnungen, die für die Ermittlung von Transaktionen erforderlich sind, für die Dauer von fünf Jahren nach Beendigung der Geschäftsbeziehung mit dem Kunden oder nach einer gelegentlichen Transaktion.
+(7) Eine Bewilligungsinhaberin, die Teil einer Gruppe ist, hat gruppenweit anzuwendende Strategien und Verfahren für die Zwecke der Bekämpfung von Geldwäsche und Terrorismusfinanzierung, darunter Datenschutzstrategien sowie Strategien und Verfahren für den Informationsaustausch innerhalb der Gruppe, einzurichten, in schriftlicher Form festzulegen und laufend anzuwenden. Diese Strategien und Verfahren sind auf Ebene der Zweigstellen bzw. Zweigniederlassungen und Tochterunternehmen in Mitgliedstaaten und Drittländern wirksam umzusetzen. Der § 24 des Finanzmarkt-Geldwäschegesetzes gilt sinngemäß.
+(8) Die Bewilligungsinhaberin hat durch Maßnahmen, die in angemessenem Verhältnis zu ihren Risiken, ihrer Art und ihrer Größe stehen, sicherzustellen, dass ihre Beschäftigten die Bestimmungen, die der Verhinderung oder der Bekämpfung der Geldwäsche oder der Terrorismusfinanzierung dienen, in dem Ausmaß kennen, das für die Erfüllung ihrer Aufgaben erforderlich ist. Diese Maßnahmen haben unter anderem die Teilnahme der zuständigen Beschäftigten an besonderen fortlaufenden Fortbildungsprogrammen einzuschließen, bei denen sie lernen, möglicherweise mit Geldwäscherei oder Terrorismusfinanzierung zusammenhängende Transaktionen zu erkennen und sich in solchen Fällen richtig zu verhalten.
+(9) Die Bewilligungsinhaberin hat ein Mitglied des Leitungsorgans zu bestimmen, das für die Einhaltung der Bestimmungen, die der Verhinderung oder der Bekämpfung der Geldwäsche oder der Terrorismusfinanzierung dienen, zuständig ist, sofern dies angesichts des Umfangs und der Art der Geschäftstätigkeit angemessen ist.
+(10) Die Bewilligungsinhaberin hat über angemessene Verfahren zu verfügen, die es ihren Beschäftigten unter Wahrung der Vertraulichkeit ihrer Identität ermöglichen, betriebsinterne Verstöße gegen diesen Abschnitt an eine geeignete Stelle zu melden. Der § 40 Abs. 1 des Finanzmarkt-Geldwäschegesetzes gilt sinngemäß.
+
+## § 8s
+<!-- {"label":"§ 8s","id":"LBG40021203","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
+
+**§ 8s**
+**Aufgaben der Landesregierung**
+(1) Die Landesregierung hat bei der Ausübung ihrer Aufgaben und Aufsichtsbefugnisse nach einem risikobasierten Ansatz vorzugehen. Sie hat
+- 1. ein klares Verständnis der in Österreich vorhandenen Risiken von Geldwäsche und Terrorismusfinanzierung zu entwickeln,
+- 2. sich hinsichtlich der Häufigkeit und Intensität von Prüfungen vor Ort und außerhalb der Räumlichkeiten der Bewilligungsinhaberin an deren Risikoprofil und den im Inland vorhandenen Risiken von Geldwäsche und Terrorismusfinanzierung zu orientieren,
+- 3. das Risikoprofil der Bewilligungsinhaberin im Hinblick auf Geldwäsche und Terrorismusfinanzierung, einschließlich der Risiken der Nichteinhaltung einschlägiger Vorschriften, in regelmäßigen Abständen und bei Eintritt wichtiger Ereignisse oder Entwicklungen in der Geschäftsleitung und Geschäftstätigkeit der Bewilligungsinhaberin neu zu bewerten, und
+- 4. den Ermessensspielräumen, die der Bewilligungsinhaberin zustehen, Rechnung zu tragen und die Risikobewertungen, die diesem Ermessensspielraum zugrunde liegen, sowie die Eignung und Umsetzung der internen Strategien, Kontrollen und Verfahren der Bewilligungsinhaberin in angemessener Weise zu überprüfen.
+Die Landesregierung kann, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit, Kostenersparnis oder einer effizienten Rechtsdurchsetzung gelegen ist, im Einzelfall die nach dem Ort des Einschreitens örtlich zuständige Bezirksverwaltungsbehörde mit der Aufsicht betrauen und ermächtigen, allfällig erforderliche Maßnahmen an ihrer Stelle anzuordnen oder durchführen zu lassen.
+(2) Die Landesregierung hat der Geldwäschemeldestelle des Bundes Rückmeldung über die Verwendung der von dieser bereitgestellten Informationen und der Ergebnisse der auf Grundlage derselben durchgeführten Ermittlungen und Prüfungen zu erstatten.
+(3) Hat die Landesregierung den Verdacht, dass eine Transaktion der Geldwäsche oder der Terrorismusfinanzierung dient, so hat sie die Geldwäschemeldestelle des Bundes hiervon unverzüglich in Kenntnis zu setzen.
+(4) Die Landesregierung hat sicherzustellen, dass sie die Wirksamkeit ihrer Systeme zur Bekämpfung von Geldwäsche oder Terrorismusfinanzierung überprüfen kann, indem sie umfassende Statistiken über Faktoren, die für die Wirksamkeit der Systeme relevant sind, führt. Diese Statistiken haben insbesondere die in Art. 44 Abs. 2 der Richtlinie (EU) 2015/849 in der Fassung der Änderungsrichtlinie (EU) 2018/843 genannten Informationen zu umfassen. Eine konsolidierte Zusammenfassung der Statistiken ist jährlich zu veröffentlichen.
+(5) Die Landesregierung kann mit Behörden in Mitgliedstaaten der Europäischen Union oder des Europäischen Wirtschaftsraumes und Drittländern, die den Aufgaben der Landesregierung entsprechende Aufgaben wahrnehmen, wechselseitig zusammenarbeiten, um eine wirksame Aufsicht in Bezug auf die Verpflichtungen nach diesem Abschnitt zu gewährleisten und um zu gewährleisten, dass die verwaltungsrechtlichen Sanktionen und Maßnahmen die gewünschten Ergebnisse erzielen.
+(6) Die Landesregierung hat mit den anderen inländischen, an der Bekämpfung von Geldwäsche und Terrorismusfinanzierung beteiligten Behörden zusammenzuarbeiten, um eine wirksame Entwicklung und Umsetzung von Strategien und Maßnahmen zur Bekämpfung der Geldwäsche und Terrorismusfinanzierung zu ermöglichen und um zu gewährleisten, dass die verwaltungsrechtlichen Sanktionen und Maßnahmen die gewünschten Ergebnisse erzielen.
+(7) Die Landesregierung hat über wirksame Mechanismen zu verfügen, die dazu ermutigen, Verstöße oder den Verdacht eines Verstoßes gegen die Bestimmungen dieses Abschnitts anzuzeigen. Zu diesem Zweck wird insbesondere ein sicherer Kommunikationskanal zur Verfügung gestellt, durch den sichergestellt ist, dass die Identität der Person, die Informationen zur Verfügung stellt, nur der Landesregierung bekannt ist. Der § 40 Abs. 3 des Finanzmarkt-Geldwäschegesetzes gilt sinngemäß.
+
+## § 8t
+<!-- {"label":"§ 8t","id":"LBG40021204","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
+
+**§ 8t**
 **Pflichten der Bewilligungsinhaberin**
 (1) Sämtliche Glückspielautomaten sind von der Bewilligungsinhaberin verpflichtend gemäß § 2 Abs. 3 GSpG an das Datenrechenzentrum der Bundesrechenzentrum GmbH elektronisch anzubinden. Die Abrechnung ist von der Bewilligungsinhaberin über einen Zentralcomputer vernetzt durchzuführen.
 (2) Die Bewilligungsinhaberin hat sicherzustellen, dass
@@ -367,10 +458,10 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 (5) Die Bewilligungsinhaberin hat Rahmenspielbedingungen aufzulegen und im Internet zu veröffentlichen. Auf Nachfrage hat sie diese an den Standorten den Spielerinnen und Spielern kostenfrei auszuhändigen.
 (6) Die Bewilligungsinhaberin hat der Bundesministerin oder dem Bundesminister für Finanzen über Spenden an einzelne Spendenempfänger von mehr als 10 000 Euro im Kalenderjahr bis zum 15. März des Folgejahres jährlich zu berichten.
 
-## § 8o
-<!-- {"label":"§ 8o","id":"LBG40013066","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+## § 8u
+<!-- {"label":"§ 8u","id":"LBG40021205","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
 
-**§ 8o**
+**§ 8u**
 **Spielgeheimnis**
 (1) Die Bewilligungsinhaberin, Geschäftsleiterinnen, Geschäftsleiter, Beschäftigte sowie Vertragspartnerinnen und Vertragspartner haben über die Spielerinnen und Spieler und deren Teilnahme am Spiel (Gewinn oder Verlust) Verschwiegenheit zu bewahren (Spielgeheimnis). Werden Organen von Behörden bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Spielgeheimnis unterliegen, so haben sie das Spielgeheimnis als Amtsgeheimnis zu wahren, von dem sie nur in den Fällen des Abs. 2 entbunden werden dürfen.
 (2) Die Verpflichtung zur Wahrung des Spielgeheimnisses besteht nicht
@@ -379,13 +470,13 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 - 3. gegenüber Abgaben- und Finanzstrafbehörden für Zwecke von Abgabenverfahren und verwaltungsbehördlichen Finanzstrafverfahren;
 - 4. wenn die Spielerin oder der Spieler der Offenbarung des Geheimnisses ausdrücklich zustimmt;
 - 5. in den Fällen des § 8m;
-- 6. in Fällen des § 8s;
+- 6. in Fällen des § 8y;
 - 7. in Ermittlungs- und Verwaltungsverfahren nach diesem Landesgesetz.
 
-## § 8p
-<!-- {"label":"§ 8p","id":"LBG40013067","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+## § 8v
+<!-- {"label":"§ 8v","id":"LBG40021206","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
 
-**§ 8p**
+**§ 8v**
 **Besuchs- und Spielordnung**
 (1) Die Bewilligungsinhaberin hat für jeden von ihr betriebenen Automatensalon eine Besuchs- und Spielordnung festzusetzen und diese in geeigneter Weise durch Anschlag den Besuchern zur Kenntnis zu bringen. Die Besuchs- und Spielordnung hat insbesondere zu enthalten:
 - 1. die näheren Spielregeln und Spielbedingungen für die im Bewilligungsbescheid zugelassenen Glücksspiele sowie die Mindest- und Höchsteinsätze;
@@ -395,10 +486,10 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 (2) Die Bewilligungsinhaberin hat für Glücksspielautomaten, die in Betriebsräumlichkeiten einer Vertragspartnerin oder eines Vertragspartners aufgestellt sind, eine Spielordnung zu erlassen, für die die Bestimmungen des Abs. 1 Z 1 sinngemäß gelten.
 (3) Die Besuchs- und Spielordnung ist vor Anschlag im Automatensalon sowie der Betriebsräumlichkeit der Vertragspartnerin oder des Vertragspartners der Landesregierung bekanntzugeben und darf die Vorschriften dieses Landesgesetzes nicht verletzen.
 
-## § 8q
-<!-- {"label":"§ 8q","id":"LBG40015493","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+## § 8w
+<!-- {"label":"§ 8w","id":"LBG40021207","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
 
-**§ 8q**
+**§ 8w**
 **Behörden**
 (1) Behörden im Sinne des III. Abschnitts sind
 - 1. die Landesregierung für die Verfahren nach §§ 8b, 8c, 8f, 8h, 8i
@@ -406,20 +497,20 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 (2) (Anm.: entfallen mit LGBl. Nr. 79/2013)
 (3) Der Bundesministerin oder dem Bundesminister für Finanzen kommt in allen Verfahren nach diesem Abschnitt Parteistellung zu. Alle Behörden haben mit der Bundesministerin oder dem Bundesminister für Finanzen in Aufsichtsangelegenheiten verpflichtend zusammenzuarbeiten.
 
-## § 8r
-<!-- {"label":"§ 8r","id":"LBG40013069","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+## § 8x
+<!-- {"label":"§ 8x","id":"LBG40021208","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
 
-**§ 8r**
+**§ 8x**
 **Mitwirkung von Organen des öffentlichen Sicherheitsdienstes bei der Vollziehung**
-(1) Die Organe des öffentlichen Sicherheitsdienstes haben unbeschadet der Bestimmungen des § 22 an der Vollziehung der § 8c Abs. 3, §§ 8s und 25 mitzuwirken durch
+(1) Die Organe des öffentlichen Sicherheitsdienstes haben unbeschadet der Bestimmungen des § 22 an der Vollziehung der § 8c Abs. 3, §§ 8y und 25 mitzuwirken durch
 - 1. Vorbeugungsmaßnahmen gegen drohende Verwaltungsübertretungen und
 - 2. Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind.
 (2) Die Organe des öffentlichen Sicherheitsdienstes haben den nach diesem Abschnitt zuständigen Behörden und Organen über deren Ersuchen zur Sicherung der Vollziehung dieses Abschnitts im Rahmen ihres gesetzmäßigen Wirkungsbereichs Hilfe zu leisten.
 
-## § 8s
-<!-- {"label":"§ 8s","id":"LBG40013070","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+## § 8y
+<!-- {"label":"§ 8y","id":"LBG40021209","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
 
-**§ 8s**
+**§ 8y**
 **Überprüfung**
 (1) Die Organe der Behörde, die von ihr beigezogenen Sachverständigen und die Organe des öffentlichen Sicherheitsdienstes sind berechtigt, jederzeit und unangekündigt die Einhaltung der Bestimmungen des III. Abschnitts zu überprüfen und so zu diesem Zweck Automatensalons, Betriebsräumlichkeiten mit Einzelaufstellung oder jene Räumlichkeiten, in denen ein begründeter Verdacht für die Ausübung einer Tätigkeit, die diesem Abschnitt unterliegt, zu betreten.
 (2) Den Organen der Behörde und den von ihr beigezogenen Sachverständigen sind die erforderlichen Auskünfte zu erteilen und auf Verlangen die Bewilligungsbescheide und sonstigen Aufzeichnungen vorzulegen.
@@ -637,7 +728,7 @@ Die Organe der Bundespolizei haben - ausgenommen Fälle des § 25 Abs. 1 Z 30 un
 Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 2; 9 Abs. 3; 10 Abs. 3 bis 6, 11; 14 Abs. 3.; 17 Abs. 1; 19; 20) fallen in deren eigenen Wirkungsbereich.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40019892","since":"2018-06-08","amended_by":"LGBl. Nr. 27/2018"} -->
+<!-- {"label":"§ 25","id":"LBG40021195","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
 
 **X. Abschnitt**
 **§ 25**
@@ -651,7 +742,7 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 2; 9 Abs. 3; 
 - 6. als Veranstalterin oder Veranstalter oder verantwortliche Beauftragte oder verantwortlicher Beauftragter bei der Veranstaltung nicht anwesend ist oder nicht dafür Sorge trägt, dass eine verlässliche und für die Veranstaltung verantwortliche Person während der ganzen Dauer der Veranstaltung anwesend ist,
 - 7. den Bewilligungsbescheid oder die Anmeldebestätigung nicht während der Dauer der Veranstaltung in Urschrift zur jederzeitigen Einsicht durch die Überwachungsorgane bereithält,
 - 8. den Bewilligungsbescheid für Veranstaltungen im Umherziehen nicht vor Beginn der Veranstaltung der Gemeinde des Veranstaltungsortes und der zuständigen Bezirksverwaltungsbehörde, im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust der Landespolizeidirektion, zur Einsichtnahme vorlegt,
-- 9. am Ort der Aufstellung von Glücksspielautomaten den Bewilligungsbescheid oder dessen Kopie den überprüfenden Organen auf Verlangen nicht vorweist oder gegen die Mitwirkungs- und Duldungspflichten des § 8s verstößt,
+- 9. am Ort der Aufstellung von Glücksspielautomaten den Bewilligungsbescheid oder dessen Kopie den überprüfenden Organen auf Verlangen nicht vorweist oder gegen die Mitwirkungs- und Duldungspflichten des § 8y verstößt,
 - 10. nach § 15 Z 1 und 2 und § 16 verbotene Veranstaltungen durchführt,
 - 11. Geschicklichkeitsautomaten innerhalb des im § 15 Z 3 festgelegten Bereichs von 150 m aufstellt sowie betreibt oder wer mehr als drei Geschicklichkeitsautomaten je Veranstaltungsstätte aufstellt sowie betreibt (§ 15 Z 4),
 - 12. einen verbotenen Spielautomaten (§ 15 Z 5) aufstellt sowie betreibt oder als Verfügungsberechtigte oder Verfügungsberechtigter über den Aufstellungsort die Aufstellung sowie den Betrieb verbotener Spielautomaten duldet oder einer Person einen verbotenen Spielautomaten zur Aufstellung sowie zum Betrieb im Land Burgenland überlässt, auch wenn der Ort der Übergabe außerhalb des Landes Burgenland gelegen ist,
@@ -666,7 +757,7 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 2; 9 Abs. 3; 
 - 21. als Vertragspartnerin oder Vertragspartner der Bewilligungsinhaberin die Pflichten nach diesem Landesgesetz verletzt,
 - 22. minderjährigen Personen den Zugang zu einem Automatensalon oder zu Betriebsräumlichkeiten mit Einzelaufstellung oder die Spielteilnahme an Glücksspielautomaten ermöglicht,
 - 23. den behördlichen Organen die Überprüfungen im Sinne des § 20 nicht ermöglicht,
-- 24. die Pflichten der Geldwäschevorbeugung verletzt,
+- 24. die Pflichten der Geldwäschevorbeugung verletzt oder entgegen §§ 8m bis 8r handelt,
 - 25. den mit der Überwachung betrauten Organen sowie den zugezogenen Sachverständigen den Zutritt zu den Veranstaltungsstätten, Automatensalons oder Betriebsräumlichkeiten mit Einzelaufstellung verweigert,
 - 26. als Veranstalterin oder Veranstalter den mit der Überwachung betrauten Organen nicht die erforderliche Zahl geeigneter Sitzplätze zur Verfügung stellt (§ 17 Abs. 6),
 - 27. entgegen der behördlichen Anordnung gemäß § 19 keinen ärztlichen Präsenzdienst bzw. Feuerwehr-Bereitschaftsdienst für die Dauer der Veranstaltung einrichtet,
@@ -699,7 +790,7 @@ zu bestrafen.
 - 3. Veranstaltungen mit historischem oder traditionellem Charakter.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40019893","since":"2018-06-08","amended_by":"LGBl. Nr. 27/2018"} -->
+<!-- {"label":"§ 26","id":"LBG40021196","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
 
 **XI. Abschnitt**
 **§ 26**
@@ -725,13 +816,17 @@ zu bestrafen.
 (9) § 8d Abs. 3 zweiter Satz gilt rückwirkend auch für jene Fälle, in denen der Bescheid vor dem Inkrafttreten des Gesetzes LGBl. Nr. 38/2017 aufgehoben wurde.
 (10) § 8b Abs. 5, § 8d Abs. 3 erster und dritter Satz, § 8e Abs. 3, § 8g Abs. 1 und 2, § 8h Abs. 2 Z 7, § 12 Abs. 2 Z 4 und 6 und § 17 Abs. 1 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (11) § 12 Abs. 1 zweiter, dritter und vierter Satz, § 25 Abs. 1 Z 30 und 31 und § 25 Abs. 2 Z 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(12) §§ 8m bis 8y, § 25 Abs. 1 Z 9 und 24, § 27 und § 29 in der Fassung des Gesetzes LGBl. Nr. 56/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40012698","since":"2011-11-10","amended_by":"LGBl. Nr. 59/2011"} -->
+<!-- {"label":"§ 27","id":"LBG40021197","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
 
 **§ 27**
 **Umsetzungshinweis**
-Mit dem Gesetz LGBl. Nr. 59/2011 wird die Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 12.12.2006 S. 36, umgesetzt.
+Mit diesem Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. Richtlinie (EG) 2006/123 über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36;
+- 2. Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73;
+- 3. Richtlinie (EU) 2018/843 zur Änderung der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung und zur Änderung der Richtlinien 2009/138/EG und 2013/36/EU, ABl. Nr. L 156 vom 19.06.2018 S. 43.
 
 ## § 28
 <!-- {"label":"§ 28","id":"LBG40019894","since":"2018-06-08","amended_by":"LGBl. Nr. 27/2018"} -->
@@ -739,3 +834,16 @@ Mit dem Gesetz LGBl. Nr. 59/2011 wird die Richtlinie 2006/123/EG über Dienstlei
 **§ 28**
 **Informationsverfahren**
 Das Gesetz LGBl. Nr. 27/2018 wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2018/0061/A).
+
+## § 29
+<!-- {"label":"§ 29","id":"LBG40021210","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
+
+**§ 29**
+**Verweisungen**
+(1) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nachstehend angeführten Fassung anzuwenden:
+- 1. Bundesgesetz über die Einrichtung eines Registers der wirtschaftlichen Eigentümer von Gesellschaften, anderen juristischen Personen und Trusts (Wirtschaftliche Eigentümer Registergesetz - WiEReG), BGBl. I Nr. 136/2017, in der Fassung des Bundesgesetzes, BGBl. I Nr. 62/2018;
+- 2. Bundesgesetz zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung im Finanzmarkt (Finanzmarkt-Geldwäschegesetz - FM-GwG), BGBl. I Nr. 118/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018.
+(2) Soweit in diesem Gesetz auf Rechtsakte der Europäischen Union verwiesen wird, sind diese in der nachstehend angeführten Fassung anzuwenden:
+- 1. Richtlinie (EG) 2006/123 über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36;
+- 2. Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73;
+- 3. Richtlinie (EU) 2018/843 zur Änderung der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung und zur Änderung der Richtlinien 2009/138/EG und 2013/36/EU, ABl. Nr. L 156 vom 19.06.2018 S. 43.
