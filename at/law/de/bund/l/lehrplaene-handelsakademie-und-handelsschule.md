@@ -38,7 +38,7 @@ language_status: "official"
 § 3. Soweit an einer Schule die erforderlichen schulautonomen Lehrplanbestimmungen nicht getroffen werden, sind diese von der Schulbehörde erster Instanz zu erlassen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40202463","since":"2018-05-24","amended_by":"BGBl. II Nr. 105/2018"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40216995","since":"2019-08-10","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 § 4. (1) Diese Verordnung tritt wie folgt in Kraft:
 - 1. Artikel I § 2 Z 1 sowie die Anlage B 1 treten mit 1. September 1994 in Kraft,
@@ -76,6 +76,9 @@ in Kraft.
 - 2. Die Änderungen der Anlagen A1, A2 und A3 sowie B1 treten mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft.
 (9) Anlage A1B in der Fassung der Verordnung BGBl. II Nr. 205/2015 tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) hinsichtlich der 1. Semester mit 1. September 2015, hinsichtlich der 2. Semester mit 1. Februar 2016 und hinsichtlich der weiteren Semester jeweils mit 1. September bzw. 1. Februar der Folgejahre semesterweise aufsteigend in Kraft.
 (10) Art. I § 1 sowie die Anlage A1DB (mit Ausnahme der Lehrpläne für den Religionsunterricht) in der Fassung der Verordnung BGBl. II Nr. 105/2018 treten hinsichtlich des 1. Jahrganges mit 1. September 2018 und hinsichtlich der weiteren Jahrgänge jeweils mit 1. September der Folgejahre jahrgangsweise aufsteigend in Kraft.
+(11) Die nachstehend genannten Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 235/2019 treten wie folgt in Kraft:
+- 1. Die Abschnitte IV und VII der Anlage A1, die Abschnitte IV und VII der Anlage A3 und die Abschnitte IV und VII der Anlage B1 treten mit 1. September 2019 in Kraft;
+- 2. die Abschnitte IV und VII der Anlage A1DB treten hinsichtlich des I. und II. Jahrganges mit 1. September 2019 und hinsichtlich des III. Jahrganges mit 1. September 2020 und hinsichtlich der weiteren Jahrgänge jeweils mit 1. September der Folgejahre jahrgangsweise aufsteigend in Kraft.
 
 ## Art. 1 § 5
 <!-- {"label":"Art. 1 § 5","id":"NOR40012100","since":"2000-10-04","amended_by":"BGBl. II Nr. 325/2000"} -->
