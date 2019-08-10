@@ -28,10 +28,11 @@ language_status: "official"
 § 2. Die Unterrichtsgegenstände des in der Anlage enthaltenen Lehrplanes, soweit sie nicht schon in den Anlagen 1 bis 6 des Bundeslehrer-Lehrverpflichtungsgesetzes (BLVG), BGBl. Nr. 244/1965, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 211/2013, erfasst sind, werden in die in der Rubrik „Lehrverpflichtungsgruppe“ der Stundentafel des Lehrplanes angeführten Lehrverpflichtungsgruppen eingereiht. Hinsichtlich jener Unterrichtsgegenstände, die bereits in den Anlagen 1 bis 6 BLVG erfasst sind, wird in der Stundentafel die Lehrverpflichtungsgruppe in Klammern gesetzt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40186245","since":"2016-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40216990","since":"2019-08-10","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Inkrafttreten**
-§ 3. Diese Verordnung und die Anlagen zu dieser Verordnung treten hinsichtlich der I. Jahrgänge mit 1. September 2016 und hinsichtlich der weiteren Jahrgänge jeweils mit 1. September der Folgejahre jahrgangsweise aufsteigend in Kraft.
+§ 3. (1) Diese Verordnung und die Anlagen zu dieser Verordnung treten hinsichtlich der I. Jahrgänge mit 1. September 2016 und hinsichtlich der weiteren Jahrgänge jeweils mit 1. September der Folgejahre jahrgangsweise aufsteigend in Kraft.
+(2) Die Anlage 1 Abschnitt I sowie Abschnitt VII Unterabschnitt F und die Anlage 2 Abschnitt I sowie Abschnitt VII Unterabschnitt D in der Fassung der Verordnung BGBl. II Nr. 235/2019 treten hinsichtlich des I., II., III. und IV. Jahrganges jeweils mit 1. September 2019 und hinsichtlich des V. Jahrganges mit 1. September 2020 in Kraft.
 
 ## Art. 2 § 1
 <!-- {"label":"Art. 2 § 1","id":"NOR40186246","since":"2016-09-01"} -->
