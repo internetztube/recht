@@ -324,7 +324,7 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 - 7. soweit auf Bestimmungen der Verordnung (EU) 2016/1011, in der Verordnung BMR genannt, verwiesen wird, so ist die Verordnung (EU) 2016/1011 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EG sowie der Verordnung (EU) Nr. 596/2014, ABl. Nr. L 171 vom 29.06.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 306 vom 15.11.2016 S. 43 anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40207215","since":"2018-08-30","amended_by":"BGBl. II Nr. 218/2018"} -->
+<!-- {"label":"§ 23","id":"NOR40217125","since":"2019-08-17","amended_by":"BGBl. II Nr. 241/2019"} -->
 
 **Inkrafttreten, Außerkrafttreten und Übergangsbestimmungen**
 § 23. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
@@ -334,3 +334,4 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 (5) § 6 Abs. 1 Z 3 lit. d, § 7 Abs. 4 Z 8 und 11 und § 14 Abs. 3 Z 4 und 8 in der Fassung der Verordnung BGBl. Nr. II Nr. 419/2015 treten mit Ablauf des 31. Dezember 2019 außer Kraft und sind auf Geschäftsjahre, die nach dem 31. Dezember 2017 beginnen, nicht mehr anzuwenden.
 (6) (zu § 3 Abs. 1 Z 1 lit. c): Bis zur Einrichtung einer einheitlichen Sicherungseinrichtung ist § 3 Abs. 1 Z 1 lit. c mit der Maßgabe anzuwenden, dass die bei den Fachverbänden gemäß § 59 Z 3 ESAEG eingerichteten Sicherungseinrichtungen kostenpflichtig sind. Die Vorschreibungen der Ist-Kosten für das Geschäftsjahr 2017 sowie der Vorauszahlungen für das Geschäftsjahr 2019 haben bis zum 31. März 2019 zu erfolgen.
 (7) § 3 Abs. 1 Z 1 lit. a sublit. cc und Abs. 1 Z 3 lit. c, § 6 Abs. 1 Z 1 lit. b, § 7 Abs. 4 Z 2 und 3, § 17 Abs. 4 und § 22 in der Fassung der Verordnung BGBl. II Nr. 218/2018 treten mit 1. September 2018 in Kraft.
+(8) § 3 Abs. 1 Z 3 lit. a, § 6 Abs. 1 Z 1 lit. c, § 17 Abs. 1 und § 22 in der Fassung der Verordnung BGBl. II Nr. 241/2019 treten mit 1. September 2019 in Kraft.
