@@ -28,7 +28,7 @@ language_status: "official"
 § 2. Diese Verordnung tritt mit 1. Oktober 1973 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40200322","since":"2018-01-27","amended_by":"BGBl. II Nr. 20/2018"} -->
+<!-- {"label":"Anl. 1","id":"NOR40217158","since":"2019-08-22","amended_by":"BGBl. II Nr. 246/2019"} -->
 
 **Anlage**
 Die folgenden Listen für Humanarzneimittel und Veterinärarzneimittel enthalten unter Angabe des Rezeptpflichtstatus
@@ -121,8 +121,8 @@ Zeichenerklärung:
 | ACENOCOUMAROL | RP |
 | ACETAZOLAMID | RP |
 | ACETYLCYSTEIN | RP, R 65 |
-| /Dokumente/Bundesnormen/NOR40200322/image001.png -Acetyldigoxin | RP |
-| /Dokumente/Bundesnormen/NOR40200322/image002.png -Acetyldigoxin | RP |
+| /Dokumente/Bundesnormen/NOR40217158/image001.png -Acetyldigoxin | RP |
+| /Dokumente/Bundesnormen/NOR40217158/image002.png -Acetyldigoxin | RP |
 | Acetylsalicylsäure | RP, R 56, W 10 |
 | ACICLOVIR | NR, R 67 |
 | ACIPIMOX | RP |
@@ -231,6 +231,7 @@ Zeichenerklärung:
 | ATALUREN | NR |
 | ATAZANAVIR | NR |
 | ATENOLOL | RP |
+| ATEZOLIZUMAB | NR |
 | 3-Äthyl-5,5-dimethyl-oxazolidin-2,4-dion | RP |
 | ATOMOXETIN | NR |
 | ATORVASTATIN | RP |
@@ -239,7 +240,9 @@ Zeichenerklärung:
 | ATRACURIUM BESILAT | RP |
 | Atropin | RP |
 | AURANOFIN | NR |
+| Autologe Zellen zur Implantation | NR |
 | AVANAFIL | RP |
+| AVELUMAB | NR |
 | AVIBACTAM | NR |
 | AXITINIB | NR |
 | AZACITIDIN | NR |
@@ -278,6 +281,7 @@ Zeichenerklärung:
 | BENDAMUSTIN | NR |
 | BENDAZAC | RP, R 64 |
 | BENDROFLUMETHIAZID | RP |
+| BENRALIZUMAB | NR |
 | BENSERAZID | RP |
 | BENZATHIN BENZYLPENICILLIN | NR |
 | BENZATROPIN | RP |
@@ -302,6 +306,7 @@ Zeichenerklärung:
 | BIBENZONIUM BROMID | RP |
 | BICALUTAMID | NR |
 | BICISAT | NR |
+| BICTEGRAVIR | NR |
 | BIFONAZOL | RP, R 29 |
 | BILASTIN | RP |
 | BIMATOPROST | RP |
@@ -340,6 +345,7 @@ Zeichenerklärung:
 | BUPIVACAIN | RP |
 | BUPRANOLOL | RP |
 | BUPROPION | NR |
+| BUROSUMAB | NR |
 | BUSERELIN | NR |
 | BUSPIRON | RP |
 | BUSULFAN | NR |
@@ -375,12 +381,14 @@ Zeichenerklärung:
 | CARBAMAZEPIN | RP |
 | CARBASALAT CALCIUM | RP, R 56,W 10 |
 | CARBENOXOLON | RP, R 69 |
+| CARBETOCIN | NR |
 | CARBIDOPA | RP |
 | CARBIMAZOL | RP |
 | CARBINOXAMIN | RP |
 | CARBOPLATIN | NR |
 | CARFILZOMIB | NR |
 | CARGLUMSÄURE | NR |
+| CARIPRAZIN | NR |
 | CARMUSTIN | NR |
 | CAROVERIN | RP |
 | CARTEOLOL | RP |
@@ -525,6 +533,7 @@ Zeichenerklärung:
 | CYPROHEPTADIN | RP |
 | CYPROTERON | RP |
 | CYTARABIN | NR |
+| CYTISIN | NR |
 | DABIGATRAN | RP |
 | DABRAFENIB | NR |
 | DACARBAZIN | NR |
@@ -542,6 +551,7 @@ Zeichenerklärung:
 | DAPOXETIN | NR |
 | DAPSON | RP |
 | DAPTOMYCIN | NR |
+| DARATUMUMAB | NR |
 | DARBEPOETIN ALFA | NR |
 | DARIFENACIN | RP |
 | DARUNAVIR | NR |
@@ -642,10 +652,12 @@ Zeichenerklärung:
 | DOXYCYCLIN | NR |
 | DOXYLAMIN | RP |
 | DROFENIN | RP |
+| DRONEDARON | NR |
 | DROPERIDOL | NR |
 | DROSPIRENON | RP |
 | DROTRECOGIN ALFA (AKTIVIERT) | NR |
 | DULOXETIN | NR |
+| DUPILUMAB | NR |
 | DUTASTERID | RP |
 | DYDROGESTERON | RP |
 | EBASTIN | RP |
@@ -671,6 +683,7 @@ Zeichenerklärung:
 | ELVITEGRAVIR | NR |
 | EMEDASTIN | RP |
 | Emetin | RP |
+| EMICIZUMAB | NR |
 | EMPAGLIFLOZIN | NR |
 | EMTRICITABIN | NR |
 | ENALAPRIL | RP |
@@ -695,11 +708,13 @@ Zeichenerklärung:
 | EPTIFIBATID | NR |
 | EPTOTERMIN ALFA | NR |
 | ERDOSTEIN | RP |
+| ERENUMAB | NR |
 | ERGOCALCIFEROL | RP, R 27, R 29, W 16 |
 | ERGOMETRIN | RP |
 | ERGOTAMIN | RP |
 | ERLOTINIB | NR |
 | ERTAPENEM | NR |
+| ERTUGLIFLOZIN | NR |
 | ERYTHROMYCIN | NR |
 | ESCITALOPRAM | NR |
 | ESKETAMIN | NR |
@@ -837,6 +852,7 @@ Zeichenerklärung:
 | GEFITINIB | NR |
 | GEMCITABIN | NR |
 | GEMFIBROZIL | RP |
+| GEMTUZUMAB OZOGAMICIN | NR |
 | GENTAMICIN | NR |
 | GESTODEN | RP |
 | Glatiramer | NR |
@@ -862,6 +878,7 @@ Zeichenerklärung:
 | GRISEOFULVIN | NR |
 | Guajacol | RP |
 | GUANFACIN | NR |
+| GUSELKUMAB | NR |
 | Häm | NR |
 | Hämatoporphyrin | RP, R 48 |
 | HALCINONID | NR |
@@ -888,7 +905,7 @@ Zeichenerklärung:
 | Hydrastinin | RP |
 | Hydrochinon | RP |
 | HYDROCHLOROTHIAZID | RP |
-| HYDROCORTISON | NR |
+| HYDROCORTISON und seine Ester | NR, R 101 |
 | HYDROTALCIT | RPF, W 9 |
 | HYDROXOCOBALAMIN | RP, R 5 |
 | 4-Hydroxybuttersäure | NR |
@@ -929,6 +946,7 @@ Zeichenerklärung:
 | INFLIXIMAB | NR |
 | INGENOLMEBUTAT | NR |
 | INOSIN | RP |
+| INOTERSEN | NR |
 | INOTUZUMAB OZOGAMICIN | NR |
 | INSULIN | RP |
 | Insulin degludec | RP |
@@ -975,6 +993,7 @@ Zeichenerklärung:
 | ITRACONAZOL | RP |
 | IVABRADIN | NR |
 | IVACAFTOR | NR |
+| IVERMECTIN | NR |
 | IXAZOMIB | NR |
 | IXEKIZUMAB | NR |
 | Jod | RP |
@@ -1014,6 +1033,7 @@ Zeichenerklärung:
 | LEPIRUDIN | NR |
 | LERCANIDIPIN | RP |
 | LESINURAD | RP |
+| LETERMOVIR | NR |
 | LETROZOL | NR |
 | LEUPRORELIN | NR |
 | LEVETIRACETAM | NR |
@@ -1115,6 +1135,7 @@ Zeichenerklärung:
 | METHENAMIN | RP |
 | METHOHEXITAL | NR |
 | METHOTREXAT | NR |
+| METHOXYFLURAN | NR |
 | 5-Methoxypsoralen | RP |
 | 8-Methoxypsoralen | RP |
 | Methyl 5-aminolevulinat | NR |
@@ -1136,9 +1157,11 @@ Zeichenerklärung:
 | MEXILETIN | RP |
 | MEZLOCILLIN | NR |
 | MIANSERIN | RP |
+| MICAFUGIN | NR |
 | MICONAZOL | RP, R 29, R89 |
 | MIDAZOLAM | NR |
 | MIDODRIN | RP |
+| MIDOSTAURIN | NR |
 | MIFAMURTID | NR |
 | MIFEPRISTON | NR |
 | MIGLITOL | RP |
@@ -1196,6 +1219,7 @@ Zeichenerklärung:
 | Natriummolybdat[*99*Mo]zur Gewinnung von Natrium pertechnetat[*99m*Tc] | NR |
 | Natrium 17-oxo-1,3,5(10),7-östratetraen-3-yl sulfat | RP |
 | Natriumphenylbutyrat | NR |
+| NATRIUMZIRCONIUMCYCLOSILICAT | RP |
 | NEBIVOLOL | RP |
 | NECITUMUMAB | NR |
 | NEDOCROMIL | RP |
@@ -1228,6 +1252,7 @@ Zeichenerklärung:
 | NIMODIPIN | RP |
 | NIMORAZOL | RP |
 | NINTEDANIB | NR |
+| NIRAPARIB | NR |
 | NISOLDIPIN | RP |
 | NITISINON | NR |
 | NITOXOLIN | NR |
@@ -1254,6 +1279,7 @@ Zeichenerklärung:
 | OBETICHOLSÄURE | NR |
 | OBIDOXIM CHLORID | RP |
 | OBINUTUZUMAB | NR |
+| OCRELIZUMAB | NR |
 | OCRIPLASMIN | NR |
 | OCTOCOG ALFA | NR |
 | OCTODRIN | RP |
@@ -1300,6 +1326,7 @@ Zeichenerklärung:
 | OXYTETRACYCLIN | NR |
 | OXYTOCIN | RP |
 | PACLITAXEL | NR |
+| PADELIPORFIN | NR |
 | PALBOCICLIB | NR |
 | PALIFERMIN | NR |
 | PALIPERIDON | RP |
@@ -1338,6 +1365,7 @@ Zeichenerklärung:
 | PENTETREOTID | NR |
 | PENTOSAN POLYSULFAT NATRIUM | RP, R 29 |
 | PENTOXIFYLLIN | RP |
+| PERAMIVIR | NR |
 | PERAMPANEL | NR |
 | Perchlorsäure | RP |
 | PERFLENAPENT | NR |
@@ -1487,6 +1515,7 @@ Zeichenerklärung:
 | RETINOL | RP, R 29, R 63, W 11 |
 | REVIPARIN | RP |
 | RIBAVIRIN | NR |
+| RIBOCICLIB | NR |
 | RIFABUTIN | NR |
 | RIFAMPICIN | NR |
 | RIFAMYCIN | NR |
@@ -1515,8 +1544,10 @@ Zeichenerklärung:
 | ROSUVASTATIN | RP |
 | ROTIGOTIN | RP |
 | ROXITHROMYCIN | NR |
+| RUCAPARIB | NR |
 | RUFINAMID | RP |
 | RUPATADIN | RP |
+| RURIOCTOCOG | NR |
 | RUXOLITINIB | NR |
 | SACUBITRIL | NR |
 | SAFINAMID | NR |
@@ -1538,6 +1569,7 @@ Zeichenerklärung:
 | SECUKINUMAB | NR |
 | SELEGILIN | NR |
 | Selensulfid | RP, R 37 |
+| SEMAGLUTID | NR |
 | SERMORELIN | NR |
 | SERTACONAZOL | RP, R 29 |
 | SERTINDOL | NR |
@@ -1629,6 +1661,7 @@ Zeichenerklärung:
 | TELEVANCIN | NR |
 | TELITHROMYCIN | NR |
 | TELMISARTAN | RP |
+| TELOTRISTATETHYL | NR |
 | TEMAZEPAM | NR |
 | TEMOPORFIN | NR |
 | TEMOZOLOMID | NR |
@@ -1685,6 +1718,7 @@ Zeichenerklärung:
 | TIPRANAVIR | NR |
 | TIROFIBAN | NR |
 | TISOPURIN | RP |
+| TIVOZANIB | NR |
 | TIZANIDIN | RP |
 | TOBRAMYCIN | NR |
 | TOCILIZUMAB | NR |
@@ -1709,12 +1743,14 @@ Zeichenerklärung:
 | TRASTUZUMAB | NR |
 | TRAVOPROST | RP |
 | TRAZODON | RP |
+| TREOSULFAN | NR |
 | TREPROSTINIL | NR |
 | TRETINOIN | NR, RP für äußerliche Anwendung |
 | TRIAMCINOLON | NR |
 | TRIAMTEREN | RP |
 | TRIAZOLAM | NR |
 | Trichloressigsäure | RP |
+| TRIENTIN | NR |
 | TRIFLUOPERAZIN | RP |
 | TRIFLUPROMAZIN | RP |
 | TRIHEXYPHENIDYL | RP |
@@ -1754,6 +1790,7 @@ Zeichenerklärung:
 | VARENICLINTARTRAT | NR |
 | VECURONIUM BROMID | NR |
 | VEDOLIZUMAB | NR |
+| VELMANASE | NR |
 | VELPATASVIR | NR |
 | VEMURAFENIB | NR |
 | VENETOCLAX | NR |
@@ -1892,7 +1929,7 @@ Zeichenerklärung:
 | R 33 | ausgenommen für äußerliche Anwendung bis 0,5%, bezogen auf Capsaicin |
 | R 34 | ausgenommen für äußerliche Anwendung bis 1,5% |
 | R 35 | ausgenommen für äußerliche Anwendung bis 2% |
-| R 36 | ausgenommen für äußerliche Anwendung bis 3% und ausgenommen in Hyperkeratosemitteln (Hühneraugenmitteln) |
+| R 36 | ausgenommen für äußerliche Anwendung bis 3% und ausgenommen in Hyperkeratosemitteln (Hühneraugenmitteln) und in Mitteln zur äußerlichen Behandlung von gewöhnlichen Hautwarzen |
 | R 37 | ausgenommen zur Behandlung des Haarbodens bis 3% |
 | R 38 | ausgenommen für äußerliche Anwendung bis 5% |
 | R 39 | ausgenommen in Arzneiformen für kleinflächige Anwendung (z. B. Lippen-, Anal- und Abszesssalben) bis 5% |
@@ -1949,6 +1986,11 @@ Zeichenerklärung:
 | R 98 | ausgenommen zur Notfallkontrazeption |
 | R 99 | ausgenommen zur Behandlung der Nasenschleimhaut sofern mit W 10 versehen; ausgenommen bis 0,05 g pro Dosis in peroraler Anwendung sofern mit W 10 versehen; ausgenommen für die äußerliche Anwendung bis 2% |
 | R 100 | ausgenommen für feste orale Formen bis 100 mg pro Dosis und bis 300 mg pro Tag zur kurzzeitigen Behandlung akuter Diarrhöe bei Erwachsenen. Maximale Behandlungsdauer 3 Tage |
+| R 101 | ausgenommen in Zubereitungen zum äußeren Gebrauch |
+| a) in einer Konzentration bis zu 0,25% Hydrocortison oder Hydrocortisonacetat, berechnet als Base und in Packungsgrößen bis zu 50 g, oder |
+| b) in einer Konzentration von über 0,25 bis zu 0,5% Hydrocortison oder Hydrocortisonacetat, berechnet als Base und in Packungsgrößen bis zu 30 g |
+| c) jeweils zur äußerlichen Anwendung zur Behandlung von mäßig ausgeprägten entzündlichen, allergischen oder juckenden Hauterkrankungen, sofern die Dauer der Behandlung 14 Tagen nicht übersteigt, |
+| d) sofern mit W1 versehen und auf Behältnissen und äußeren Umhüllungen eine Beschränkung der Anwendung auf Erwachsene und Kinder ab dem vollendeten 6. Lebensjahr angegeben ist, sowie ebenfalls die Beschränkung der Dauer der Behandlung auf 14 Tagen angegeben ist |
 **Anhang II**
 **Warnhinweise**
 | W 1 | Darf Kindern unter sechs Jahren nur über ärztliche Anordnung gegeben werden. |
@@ -1974,6 +2016,8 @@ Zeichenerklärung:
 | Benzodiazepine | NR |
 | Diagnostika, für innerliche Anwendung | NR |
 | Digitalis-Glykoside und deren künstliche Umwandlungsprodukte | RP |
+| Ephedrin | RP |
+| GRAPIPRANT | RP |
 | Hormone und Stoffe mit Hormonwirkung | RP |
 | Aldosteron-Antagonisten | NR |
 | Glukokortikosteroide | NR |
@@ -1987,6 +2031,7 @@ Zeichenerklärung:
 | Interferone | NR |
 | Interleukine | NR |
 | Medizinische Gase | RP |
+| MEPIVACAIN | RP |
 | Monoklonale Antikörper | NR |
 | Organe von Tieren und daraus hergestellte Arzneimittel | RP |
 | Verdauungsfermente zur Substitutionstherapie | RPF |
@@ -1994,6 +2039,7 @@ Zeichenerklärung:
 | Zubereitungen aus | NR |
 | Quellfähige Stifte zur Erweiterung des Stichkanals | RP |
 | Röntgenkontrastmittel | NR |
+| ROPINIROL | RP |
 | Scilla-Glykoside und deren künstliche Umwandlungsprodukte | RP |
 | Secale-Alkaloide | RP |
 | und ihre 5,10-Dihydro-Produkte | RP |
