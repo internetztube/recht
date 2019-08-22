@@ -32,7 +32,7 @@ language_status: "official"
 §2. Diese Verordnung gilt für Grundwasser (§3 Z1).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40117077","since":"2010-03-30"} -->
+<!-- {"label":"§ 3","id":"NOR40217151","since":"2019-08-22","amended_by":"BGBl. II Nr. 248/2019"} -->
 
 **Begriffsbestimmungen**
 § 3. Für diese Verordnung gelten folgende Begriffsbestimmungen:
@@ -43,19 +43,21 @@ language_status: "official"
 - 5. Nachweisgrenze ist das Messsignal oder der Konzentrationswert, ab dem man bei einem festgelegten Vertrauensniveau aussagen kann, dass sich eine Probe von einer Leerprobe, die den zu bestimmenden Analyten nicht enthält, unterscheidet;
 - 6. Bestimmungsgrenze bezeichnet ein festgelegtes Vielfaches der Nachweisgrenze bei einer Konzentration des Analyten, die mit einem akzeptablen Maß an Richtigkeit und Genauigkeit bestimmt werden kann. Die Bestimmungsgrenze kann mithilfe eines geeigneten Standards oder einer Probe berechnet und anhand des untersten Kalibrierpunkts auf der Kalibrierkurve ohne Leerprobe bestimmt werden;
 - 7. signifikanter und anhaltender steigender Trend ist jener Trend für einen Grundwasserkörper hinsichtlich der Konzentrationen für einen Schadstoff gemäß Anlage 1, der vorliegt, wenn der Anstieg statistisch signifikant ist und die Trendlinie den gemäß Anlage 1 Spalte 2 festgelegten Ausgangspunkt für die Trendumkehr überschreitet;
-- 8. Einbringung von Schadstoffen in das Grundwasser ist ein durch menschliche Tätigkeiten bewirkter direkter oder indirekter Eintrag von Schadstoffen in das Grundwasser.
-- 9. Natura 2000-Gebiete sind Gebiete, die aufgrund von landesgesetzlichen Bestimmungen in Umsetzung der Richtlinie 92/43/EWG des Rates zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (Fauna-Flora-Habitat Richtlinie) und der Richtlinie 79/409/EWG des Rates über die Erhaltung der wildlebenden Vogelarten (Vogelschutzrichtlinie) ausgewiesen wurden, sofern die Erhaltung oder Verbesserung des Wasserzustandes einen wichtigen Faktor für diesen Schutz darstellt.
+- 8. Einbringung von Schadstoffen in das Grundwasser ist ein durch menschliche Tätigkeiten bewirkter direkter oder indirekter Eintrag von Schadstoffen in das Grundwasser;
+- 9. Direkte Einbringung von Schadstoffen in das Grundwasser ist die dauernde oder zeitweilige Einbringung von Schadstoffen ohne Bodenpassage. Bodenpassage ist ein belebter Boden oder Material, das einen dem belebten Boden gleichzuhaltenden Rückhalt bzw. Abbau von im Sickerwasser enthaltenen Schadstoffen aufweist;
+- 10. Natura 2000-Gebiete sind Gebiete, die aufgrund von landesgesetzlichen Bestimmungen in Umsetzung der Richtlinie 92/43/EWG des Rates zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (Fauna-Flora-Habitat Richtlinie) und der Richtlinie 79/409/EWG des Rates über die Erhaltung der wildlebenden Vogelarten (Vogelschutzrichtlinie) ausgewiesen wurden, sofern die Erhaltung oder Verbesserung des Wasserzustandes einen wichtigen Faktor für diesen Schutz darstellt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40117078","since":"2010-03-30"} -->
+<!-- {"label":"§ 4","id":"NOR40217152","since":"2019-08-22","amended_by":"BGBl. II Nr. 248/2019"} -->
 
 **2. Hauptstück**
 **Festlegung des guten chemischen Zustands**
 **Bezeichnung des guten chemischen Zustands**
-§ 4. Der gute chemische Zustand im Grundwasser wird für Schadstoffe durch in Anlage 1 Spalte 1 festgesetzte Schwellenwerte festgelegt.
+§ 4. (1) Der gute chemische Zustand im Grundwasser wird für Schadstoffe durch in Anlage 1 Spalte 1 festgesetzte Schwellenwerte festgelegt. Anlage 1 Spalte 1 ist im Rahmen der Bestandsaufnahme (§ 55d WRG 1959) auf das Vorliegen der Voraussetzungen des § 30c Abs. 2 Z 1 WRG 1959 zu überprüfen.
+(2) Alle in Anlage 1 festgelegten Schwellenwerte sind im nächstfolgenden Nationalen Gewässerbewirtschaftungsplan mit Angaben zur Methode ihrer Festlegung zu veröffentlichen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40125596","since":"2011-01-01","amended_by":"BGBl. II Nr. 461/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40217153","since":"2019-08-22","amended_by":"BGBl. II Nr. 248/2019"} -->
 
 **Kriterien für die Beurteilung der Einhaltung von Schwellenwerten in Grundwasserkörpern**
 § 5. (1) Ein Grundwasserkörper befindet sich in einem guten chemischen Zustand, wenn
@@ -65,24 +67,23 @@ language_status: "official"
   - b) die Mengen und Konzentrationen der Schadstoffe, die vom Grundwasserkörper in die damit verbundenen Oberflächengewässer gelangen und durch die eine Zielverfehlung in diesen Gewässern gegeben ist, 50% der Schadstofffracht im Oberflächengewässer nicht übersteigt,
   - c) die Mengen und Konzentrationen der Schadstoffe, die vom Grundwasserkörper in unmittelbar abhängige Landökosysteme übertragen werden oder übertragen werden können, nicht maßgeblich zur Zielverfehlung in diesen Systemen beitragen und
   - d) keine Anzeichen für etwaige Salz- oder andere Intrusionen in den Grundwasserkörper gegeben sind.
-(2) Die Beschaffenheit des Grundwassers an einer gemäß den §§ 20 bis 27 GZÜV beobachteten Messstelle gilt hinsichtlich eines Schadstoffes gemäß Anlage 1 als gefährdet, wenn das arithmetische Mittel der Jahresmittelwerte aus allen für den Beurteilungszeitraum vorliegenden – zumindest drei Beobachtungen umfassenden – Messungsergebnissen den zugehörigen Schwellenwert überschreitet. Der Beurteilungszeitraum umfasst hinsichtlich der Parameterblöcke 2.3.2 bis 2.3.9 der Anlage 15 zur GZÜV das letzte dem Betrachtungszeitpunkt vorangegangene Kalenderjahr der Erstbeobachtung gemäß § 23 GZÜV, für das Messergebnisse zur Verfügung stehen; hinsichtlich aller anderen Parameter die letzten drei dem Betrachtungszeitpunkt vorangegangenen Kalenderjahre, für die Messergebnisse zur Verfügung stehen. Wird eine Messstelle während des Beurteilungszeitraums ersetzt, ist jene Messstelle in die Beurteilung einzubeziehen, für die zumindest drei Messergebnisse für den Beurteilungszeitraum vorliegen. Trifft dies sowohl für die ersetzte als auch die neue Messstelle zu, ist in die Beurteilung ausschließlich die neue Messstelle einzubeziehen. In die Beurteilung gemäß Abs. 1 Z 2 lit. c können auch grundwasserbezogene Ergebnisse von Messstellen einbezogen werden, die von den Bundesländern zur Überwachung von Natura 2000-Gebieten eingerichtet worden sind.
-(3) Gilt die Beschaffenheit des Grundwassers (an einer gemäß den §§ 20 bis 27 GZÜV beobachteten Messstelle) als gefährdet im Sinne des Abs. 2, ist gegen diese Einwirkungen – ungeachtet des Zustands, in dem sich der Grundwasserkörper befindet – nach den dafür in Betracht kommenden Bestimmungen des WRG 1959 einzuschreiten. Erforderlichenfalls ist die von Schadstoffen im Grundwasserkörper ausgehende Gefahr für die Qualität des aus dem Grundwasserkörper entnommenen oder zu entnehmenden Wassers, das für den menschlichen Verbrauch bestimmt ist, zu beurteilen und sind Maßnahmen zum Schutz dieses Wassers zu setzen, um eine Verschlechterung von dessen Qualität zu verhindern und so den für die Gewinnung von Trinkwasser erforderlichen Umfang der Aufbereitung zu verringern. Für die Beurteilung nach dem voran gegangenen Satz können auch Messstellen gemäß der Trinkwasserverordnung, BGBl. II Nr. 304/2001, in der geltenden Fassung, einbezogen werden.
+(2) Die Beschaffenheit des Grundwassers an einer gemäß den §§ 20 bis 27 GZÜV beobachteten Messstelle gilt hinsichtlich eines Schadstoffes gemäß Anlage 1 als gefährdet, wenn das arithmetische Mittel der Jahresmittelwerte aus allen für den Beurteilungszeitraum vorliegenden – zumindest drei Beobachtungen umfassenden – Messergebnissen den zugehörigen Schwellenwert überschreitet. Der Beurteilungszeitraum umfasst die letzten drei vorangegangenen Kalenderjahre. Sofern hinsichtlich der Parameter Pestizide, Aldrin, Dieldrin, Heptachlor, Heptachlorepoxid oder deren relevanten Metaboliten, Abbau- und Reaktionsprodukten keine nach dem ersten Satz ausreichende Anzahl an Messergebnissen für den Zeitraum der letzten drei Kalenderjahre vorliegt, umfasst der Beurteilungszeitraum für diese Parameter den Zeitraum der letzten vorangegangenen Erstbeobachtung gemäß § 23 GZÜV. Ist für den jeweiligen Beurteilungszeitraum eine nach dem ersten Satz ausreichende Anzahl an Messergebnissen nicht gegeben, so liegt noch keine ausreichend gesicherte Beurteilung der Beschaffenheit des Grundwassers an der beobachteten Messstelle hinsichtlich des betreffenden Parameters vor. Wird eine Messstelle während des Beurteilungszeitraums ersetzt, ist jene Messstelle in die Beurteilung einzubeziehen, für die zumindest drei Messergebnisse für den Beurteilungszeitraum vorliegen. Trifft dies sowohl für die ersetzte als auch die neue Messstelle zu, ist in die Beurteilung ausschließlich die neue Messstelle einzubeziehen. In die Beurteilung gemäß Abs. 1 Z 2 lit. c können auch grundwasserbezogene Ergebnisse von Messstellen einbezogen werden, die von den Bundesländern zur Überwachung von Natura 2000-Gebieten eingerichtet worden sind.
+(3) Gilt die Beschaffenheit des Grundwassers (an einer gemäß den §§ 20 bis 27 GZÜV beobachteten Messstelle) als gefährdet im Sinne des Abs. 2, ist gegen diese Einwirkungen – ungeachtet des Grundwasserkörperzustands – nach den dafür in Betracht kommenden Bestimmungen des WRG 1959 einzuschreiten. An einer Messstelle, die für die Beurteilung einer Kontamination einer Altablagerung oder eines Altstandorts oder des von einer Altablagerung oder einem Altstandort ausgehenden Risikos für Mensch oder Umwelt herangezogen wird, ist nach den dafür in Betracht kommenden Bestimmungen des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989, einzuschreiten. Für den erforderlichen Schutz der gemäß § 59b Abs. 1 Z 1 WRG 1959 ermittelten Grundwasserkörper sind Maßnahmen zu setzen, um eine Verschlechterung deren Qualität zu verhindern und so den für die Gewinnung von Trinkwasser erforderlichen Umfang der Aufbereitung zu verringern. Für die Beurteilung nach dem voran gegangenen Satz können auch Messstellen gemäß der Trinkwasserverordnung, BGBl. II Nr. 304/2001, in der geltenden Fassung, einbezogen werden.
 (4) Bei der Berechnung des arithmetischen Mittelwertes für eine Messgröße sind die folgenden Vorgaben anzuwenden:
 - 1. Messwerte, die unter der Bestimmungsgrenze liegen, sind auf die Hälfte des Werts der betreffenden Bestimmungsgrenze zu setzen. Dies gilt nicht für Messgrößen, die Summen von Einzelstoffen, Isomeren oder Kongeneren sind; in diesen Fällen sind Messwerte der einzelnen Stoffe, die unter der Bestimmungsgrenze liegen, auf den Wert Null zu setzen.
 - 2. Liegt ein arithmetischer Mittelwert unter der betreffenden Bestimmungsgrenze, so wird dieser Wert als „unter der Bestimmungsgrenze“ liegend bezeichnet.
-(5) Die Beschaffenheit des Grundwassers an einer Messstelle gilt nicht als gefährdet, wenn die Überschreitung durch einen geogenen oder sonstigen natürlichen Hintergrundwert für diesen Schadstoff begründet ist.
+(5) Die Beschaffenheit des Grundwassers an einer Messstelle gilt nicht als gefährdet, wenn die Überschreitung durch einen geogenen oder sonstigen natürlichen Hintergrundwert für diesen Schadstoff begründet ist. Die Festlegung von Hintergrundwerten basiert auf der Beschreibung von Grundwasserkörpern gemäß § 55d WRG 1959 und den Ergebnissen der Grundwasserüberwachung gemäß den §§ 20 bis 28 GZÜV.
 (6) Die Grundwasserkörper sind in Anlage 13 zur GZÜV ausgewiesen. Sofern Grundwasserkörper in Anlage 13 zur GZÜV zu Gruppen von Grundwasserkörpern zusammengefasst sind, hat für diese eine gesamtheitliche Beurteilung gemäß den vorstehenden Absätzen zu erfolgen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40117080","since":"2010-03-30"} -->
+<!-- {"label":"§ 6","id":"NOR40217154","since":"2019-08-22","amended_by":"BGBl. II Nr. 248/2019"} -->
 
 **3. Hauptstück**
 **Maßnahmen zum Schutz des Grundwassers**
 **1. Abschnitt**
 **Verbote und Bewilligungsbeschränkungen**
 **Verbot der Einbringung von Schadstoffen**
-§ 6. (1) Die direkte Einbringung von in Anlage 2 angeführten Schadstoffen in das Grundwasser ist, sofern nicht eine Ausnahme gemäß § 32a Abs. 1 lit. a oder b WRG 1959 vorliegt, verboten.
-(2) Unter direkter Einbringung ist jede dauernde oder zeitweilige Einbringung von Schadstoffen in das Grundwasser ohne Bodenpassage zu verstehen.
+§ 6. Die direkte Einbringung von in Anlage 2 angeführten Schadstoffen in das Grundwasser ist, sofern nicht eine Ausnahme gemäß § 32a Abs. 1 lit. a oder b WRG 1959 vorliegt, verboten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40117081","since":"2010-03-30"} -->
@@ -126,7 +127,7 @@ hat der Landeshauptmann gemäß §33f WRG1959 für den Grundwasserkörper hinsic
 (4) Die Grundwasserkörper sind in Anlage 13 zur GZÜV ausgewiesen. Sofern Grundwasserkörper in Anlage 13 zur GZÜV zu Gruppen von Grundwasserkörpern zusammengefasst sind, hat für diese eine gesamtheitliche Beurteilung gemäß den vorstehenden Absätzen zu erfolgen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40117085","since":"2010-03-30"} -->
+<!-- {"label":"§ 11","id":"NOR40217155","since":"2019-08-22","amended_by":"BGBl. II Nr. 248/2019"} -->
 
 **Ermittlung signifikanter und anhaltender steigender Trends sowie Festlegung von Ausgangspunkten für die Trendumkehr**
 § 11. (1) Ein signifikanter und anhaltender steigender Trend ist für einen Grundwasserkörper gegeben, wenn
@@ -138,39 +139,42 @@ hat der Landeshauptmann gemäß §33f WRG1959 für den Grundwasserkörper hinsic
 (5) Zur Vermeidung von Verzerrungen bei der Trendermittlung werden sämtliche Messungen unterhalb der Bestimmungsgrenze auf die Hälfte der höchsten in der Zeitreihe nachgewiesenen Bestimmungsgrenze festgesetzt. Für den Parameter Pestizideinsgesamt gilt § 5 Abs. 4 sinngemäß.
 (6) Für die Ermittlung von Trends ist erforderlich, dass von mindestens zwei Drittel aller beobachteten Messstellen im Grundwasserkörper, jedenfalls aber von mindestens drei Messstellen, Messergebnisse vorliegen. Dabei dürfen nur jene Messstellen herangezogen werden, bei denen unter Berücksichtigung der maßgeblichen Überwachungsfrequenz gemäß Abs. 3 nicht mehr als ein Wert in der Zeitreihe fehlt.
 (7) Der Nachweis der Trendumkehr ist gegeben, wenn die Konzentrationen eines Schadstoffes im Grundwasserkörper nach dem Anstieg wieder abnehmen und diese Veränderung mit anerkannten statistischen Methoden nachweisbar ist. Die Länge der Zeitreihe für die Ermittlung der Trendumkehr hat einen Beurteilungszeitraum von 14 Kalenderjahren zu umfassen, wenn für die Trendermittlung gemäß Abs. 3 nur eine Messung pro Jahr erfolgt. Bei einer höheren Überwachungsfrequenz hat die Länge der Zeitreihe für die Ermittlung der Trendumkehr einen Beurteilungszeitraum von zehn Kalenderjahren zu umfassen. Der Beurteilungszeitraum umfasst jeweils die erforderliche Anzahl der letzten dem Betrachtungszeitpunkt vorangegangenen Kalenderjahre, für die Messergebnisse zur Verfügung stehen.
+(8) Im Nationalen Gewässerbewirtschaftungsplan ist darzustellen,
+- 1. wie die Trendermittlung an den einzelnen Überwachungsstellen zur Erkennung eines signifikanten und anhaltenden steigenden Trends einer Schadstoffkonzentration in diesem Grundwasserkörper oder der Umkehrung eines solchen Trends beigetragen hat,
+- 2. aus welchen Gründen die Ausgangspunkte für die Trendumkehr gemäß Anlage 1 Spalte 2 gewählt worden sind und
+- 3. das Ergebnis der Trendermittlung für festgestellte Schadstofffahnen, die insbesondere aus Altablagerungen und Altstandorten (§ 2 Altlastensanierungsgesetz) stammen. Für die zugrundeliegenden Beurteilungen sind auch nach dem Altlastensanierungsgesetz durchgeführte Beurteilungen, Risikoabschätzungen, Bewertungen und weitere Untersuchungen heranzuziehen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40117086","since":"2010-03-30"} -->
+<!-- {"label":"§ 12","id":"NOR40217156","since":"2019-08-22","amended_by":"BGBl. II Nr. 248/2019"} -->
 
 **Rahmen für Maßnahmen gemäß § 33f WRG 1959**
 § 12. (1) Bei der Erlassung von konkreten Programmen für ein voraussichtliches Maßnahmengebiet gemäß § 33f Abs. 4 WRG 1959 hat der Landeshauptmann aus den nachstehenden Nutzungsbeschränkungen oder Reinhaltemaßnahmen die geeigneten Maßnahmen für die Bewirtschaftung auszuwählen:
-- 1. Einhaltung der betreffenden Werte der Düngetabellen in Düngungsrichtlinien des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft oder in vergleichbaren Beratungsunterlagen kompetenter Stellen wie insbesondere der Landwirtschaftskammern;
-- 2. betriebliche Nährstoffbilanzierung;
-- 3. Verzicht auf Ausbringung von stickstoffhaltigen Düngemitteln auf Ackerland im Herbst und im Winter:
-  - a) Verzicht auf Ausbringung von stickstoffhaltigen Düngemitteln auf Ackerland vom 15. Oktober bis 28. Februar; auf Durum-, Erdbeer-, Gemüse-, Gerste- und Rapsflächen vom 15. Oktober bis 15. Februar.
-  - b) Erweiterung der Maßnahme gemäß lit. a: Verzicht auf Ausbringung von stickstoffhaltigen Düngemitteln auf Ackerland im Frühherbst ab 1. September;
-- 4. flächendeckende Begrünung von zumindest 25% der Ackerflächen im Herbst und über den Winter. Als Begrünung gelten abfrostende Gründecken wie zB Senf, winterharte Gründecken, Grünschnittroggensorten und aktiv angelegte Untersaaten. Bei Umbruch im gleichen Jahr der Anlage muss der Zeitraum zwischen Ansaat und Umbruch zumindest 75 Tage betragen; bei Umbruch im Folgejahr der Anlage zumindest 130 Tage, wobei die Anlage spätestens am 15. Oktober zu erfolgen hat;
-- 5. Das Fassungsvermögen von Düngelagerstätten hat einen Lagerungszeitraum von mehr als sechs bis längstens zwölf Monaten unter Berücksichtigung der Fruchtfolge abzudecken. Sofern der Wirtschaftsdünger über Betriebskooperationen, Biogasanlagen etc. umweltgerecht verwertet wird, verkürzt sich in diesem Ausmaß das Fassungsvermögen;
-- 6. Der Bewirtschafter oder eine dauerhaft maßgebend in die Bewirtschaftung eingebundenen und auf dem Betrieb tätige Person muss entsprechende Kenntnisse über die gewässerschonende Wirtschaftsweise durch Vorlage einer Besuchsbestätigung einer einschlägigen Lehrveranstaltung nachweisen. Die Mindestdauer der Lehrveranstaltung beträgt acht Stunden;
-- 7. flächige Untersaat mit Gräsern oder Mischungen aus Gräsern und Leguminosen; die Anlegung der Untersaat hat spätestens acht Wochen nach der Aussaat zu erfolgen; Verzicht auf Umbruch der Untersaat im Jahr der Anlegung;
-- 8. Auf Schlägen mit stark austragsgefährdeten Böden kann ab einer Düngeeinzelgabe von mehr als 50 kg leichtverfügbarem Stickstoff/ha eine Teilung der Düngeeinzelgabe vorgeschrieben werden. Als stark austragsgefährdet gelten die Bodenarten Sand, anlehmiger Sand, stark sandiger Lehm und lehmiger Sand gemäß der Schätzungskarten der Finanzbodenschätzung;
-- 9. schlagbezogene Aufzeichnungen für Stickstoff und Pflanzenschutzmittel: Führung von Schlagblättern mit folgender Dokumentation für Stickstoff und Pflanzenschutzmittel, sofern diese für die Ausweisung als voraussichtliches Maßnahmengebiet maßgebend waren:
-  - a) Standardangaben: Name, Betriebsnummer, Jahr, Feldstücksnummer, Feldstücksbezeichnung, Schlaggröße und Kulturart gemäß MFA,
-  - b) Stickstoffdüngung: Ausbringungsdatum, Düngerbezeichnung, Nährstoffgehalt, Aufwandmenge/ha,
-  - c) Anbautermin und Erntetermin/Erntezeitraum,
-  - d) Pflanzenschutz und Nützlingseinsatz: Anwendedatum, Pflanzenschutzmittel-Registernummer, Pflanzenschutzmittel oder Nützling, Aufwandmenge/ha oder Konzentration,
-  - e) mechanische Pflegemaßnahmen zur Unkrautregulierung: Art und Datum;
-- 10. schlagbezogene Düngeplanung, Dokumentation und Nährstoffbilanzierung;
-- 11. Bodenproben und Analysen (Ermittlung des Nmin-Wertes): Ziehung von Bodenproben und Analyse zur Ermittlung des pflanzenverfügbaren Stickstoffs;
-- 12. Beschränkung für einzelne Kulturen: Keine Kultur darf mehr als 66% Anteil an der Ackerfläche haben. Als Kultur gilt die botanische Art einer Pflanze. Mischkulturen werden jener Kultur zugerechnet, die dem Hauptanteil in der Mischung entspricht;
-- 13. Wenn die Ackerfläche des Betriebes mehr als 5 ha beträgt, sind auf einer Fläche von zumindest 25% der Ackerfläche andere Kulturen als Getreide und Mais anzulegen;
-- 14. Bewirtschaftung von besonders auswaschungsgefährdeten Ackerflächen (= Stilllegung): Verzicht auf Ausbringung von Dünge- und Pflanzenschutzmitteln auf Böden mit einer Ackerzahl (gemäß Österreichischer Finanzbodenschätzung) bzw. Bodenklimazahl ≤ 30 sowie einer Ausweisung als „Geringwertiges Ackerland“ gemäß Österreichischer Bodenkartierung;
-- 15. Erosionsmaßnahmen für Spezialkulturen: Flächendeckende Begrünung oder Ausbringung von Grasmulch, Stroh oder Rindenmulch in allen Fahrgassen der Flächen:
-  - a) für Weinkulturen zumindest von 1. November bis 30. April oder Bewirtschaftung von Terrassen;
-  - b) für Obst und Hopfen zumindest von 15. Oktober bis 15. April;
-- 16. bodennahe Ausbringung von Wirtschaftsdüngern: Ausbringung von mindestens 50% des am Betrieb ausgebrachten flüssigen Wirtschaftsdüngers einschließlich Biogasgülle auf Acker- oder Grünlandflächen des Betriebes nur mit Geräten, die den Dünger unmittelbar auf oder unmittelbar in den Boden ablegen (zB Schleppschlauchverteiler, Schleppschuhverteiler, Gülleinjektor);
-- 17. Verzicht auf die Ausbringung von Pflanzenschutzmitteln mit Ausnahme jener des Anhangs II der Verordnung (EWG) Nr. 2092/91 über den ökologischen Landbau und die entsprechende Kennzeichnung der landwirtschaftlichen Erzeugnisse und Lebensmittel, ABl. Nr. L 198 vom 22. Juli 1991;
-- 18. Maschinen und Geräte zur Ausbringung von Pflanzenschutzmitteln gemäß Pflanzenschutzmittelgesetz sind durch eine autorisierte Stelle auf ihre Funktionsfähigkeit zu prüfen.
+- 1. Beschränkung für einzelne Kulturen: Bei Betrieben, deren Ackerfläche mehr als 5 ha beträgt, darf keine Kultur (ausgenommen Ackerfutter) einen Anteil von 66 % an der Ackerfläche überschreiten. Als Kultur gilt die botanische Art einer Pflanze. Mischkulturen werden jener Kultur zugerechnet, die dem Hauptanteil in der Mischung entspricht.
+- 2. Wenn die Ackerfläche des Betriebes mehr als 5 ha beträgt, sind auf einer Fläche von zumindest 25% der Ackerfläche andere Kulturen als Getreide und Mais anzulegen.
+- 3. Verzicht auf die Ausbringung von stickstoffhältigen Düngemitteln auf allen Flächen. Zulässig sind jene stickstoffhaltigen Düngemittel, die im biologischen Landbau zulässig sind
+- 4. Verzicht auf die Ausbringung von Pflanzenschutzmitteln, Pflanzenschutzmittelgruppen bzw. Reduktion der Aufwandmenge bei Pflanzenschutzmitteln
+- 5. Wirkstoffwechsel bei Pflanzenschutzmitteln: Reduktion der Anwendungshäufigkeit durch alternierenden Einsatz von Wirkstoffen.
+- 6. Flächendeckende Begrünung von mindestens 85 % der Ackerflächen zu jedem Zeitpunkt des gesamten Jahres. Als Begrünungskulturen gelten Haupt- und Zwischenfrüchte. Eine Fläche gilt als begrünt, wenn der maximale Zeitraum zwischen
+  - a) Ernte der Hauptfrucht – Anlage der Zwischenfrucht: 30 Tage,
+  - b) Umbruch der Zwischenfrucht – Anbau der Hauptfrucht: 30 Tage,
+  - c) Ernte der Hauptfrucht – Anbau der Hauptfrucht: 50 Tage,
+beträgt.
+- 7. Zwischenfruchtbegrünung: jährliche, flächendeckende Begrünung von zumindest 10 % der Ackerfläche. Als Begrünungskulturen gelten aktiv angelegte Kulturen (inkl. Untersaaten) nach Hauptfrüchten, die spätestens im darauffolgenden Frühjahr umgebrochen werden und auf die eine aktiv angelegte Hauptfrucht folgt. Unter einer aktiven Anlage wird eine Ansaat bzw. Untersaat der jeweiligen Begrünungskulturen verstanden.
+- 8. Bodennahe Ausbringung von Wirtschaftsdüngern: Ausbringung von mindestens 50% des am Betrieb ausgebrachten flüssigen Wirtschaftsdüngers einschließlich Biogasgülle auf Acker- oder Grünlandflächen des Betriebes nur mit Geräten, die den Dünger unmittelbar auf oder in den Boden ablegen (zB Schleppschlauchverteiler, Schleppschuhverteiler, Gülleinjektor).
+- 9. Erosionsmaßnahmen für Spezialkulturen:
+  - a) für Weinkulturen flächendeckende Begrünung in allen Fahrgassen der Weinflächen von zumindest 1. November bis 30. April oder Bewirtschaftung von Terrassen,
+  - b) für Obst ganzjährige, flächendeckende Begrünung in allen Fahrgassen der Obstflächen,
+  - c) für Hopfen flächendeckende Begrünung in allen Fahrgassen der Hopfenflächen zumindest von 15. Oktober bis 15. April.
+- 10. Verzicht auf Ausbringung von stickstoffhaltigen Düngemitteln, Klärschlamm und Klärschlammkompost auf Ackerland:
+  - a) vom 20. September bis 15. Februar auf frühanzubauenden Kulturen (Sommerweizen, Durumweizen, Sommergerste sowie Feldgemüse unter Vlies oder Folie),
+  - b) vom 15. Oktober bis 15. Februar bei Wintergerste, Kümmel, Raps, Ackerfutterkulturen,
+  - c) vom 20. September bis 21. März bei Mais,
+  - d) vom 20. September bis 01. März auf allen anderen Ackerflächen.
+- 11. Schlagbezogene Stickstoffdüngeplanung und -bilanzierung.
+- 12. Der Bewirtschafter oder eine dauerhaft maßgebend in die Bewirtschaftung eingebundene und auf dem Betrieb tätige Person muss entsprechende Kenntnisse über die gewässerschonende Wirtschaftsweise durch Vorlage einer Besuchsbestätigung einer einschlägigen Lehrveranstaltung nachweisen. Die Mindestdauer der Lehrveranstaltung beträgt zwölf Stunden.
+- 13. Bodenproben und Analysen (Ermittlung des Nmin-Wertes, Elektro-Ultrafiltration EUF oder Bebrütungsmethode): Ziehung von mindestens einer Bodenprobe je 5 ha Ackerfläche und Analyse zur Ermittlung des pflanzenverfügbaren Stickstoffs.
+- 14. Verzicht auf Ausbringung von Dünge- und Pflanzenschutzmitteln auf besonders auswaschungsgefährdeten Ackerflächen auf Böden mit einer durchschnittlichen Ackerzahl 40.
+- 15. Reduktion der maximal zulässigen Düngung bei bestimmten Kulturen auf Schlägen mit stark austragsgefährdeten Böden.
 (2) Folgende Kriterien sind vom Landeshauptmann bei der Auswahl der Maßnahmen für ein Programm gemäß § 33f Abs. 4 WRG 1959 heranzuziehen:
 - 1. Lage in oder Nähe zu einem der nachstehend genannten Gebiete:
   - a) Schutz- oder Schongebiet (§ 34 WRG 1959),
@@ -220,7 +224,7 @@ hat der Landeshauptmann gemäß §33f WRG1959 für den Grundwasserkörper hinsic
 - 3. die Richtlinie 2009/90/EG der Kommission vom 31.Juli 2009 zur Festlegung technischer Spezifikationen für die chemische Analyse und die Überwachung des Gewässerzustands gemäß der Richtlinie 2000/60/EG des Europäischen Parlaments und des Rates, ABl.Nr.L201 vom 1.August 2009, S36.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40117092","since":"2010-03-30"} -->
+<!-- {"label":"Anl. 1","id":"NOR40217157","since":"2019-08-22","amended_by":"BGBl. II Nr. 248/2019"} -->
 
 **Anlage 1**
 **Schwellenwerte bzw. Ausgangspunkt für Trendumkehr**
@@ -255,11 +259,11 @@ hat der Landeshauptmann gemäß §33f WRG1959 für den Grundwasserkörper hinsic
 Anmerkung 1:
 „Trihalomethane insgesamt“ bezeichnet die Summe von Chloroform (Trichlormethan), Tribrommethan (Bromoform), Bromdichlormethan und Dibromchlormethan.
 Anmerkung 2:
-„Pestizide“ bezeichnet die in den Parameterblöcken 2.3.1 bis 2.3.9 der Anlage 15 zur GZÜV angeführten Parameter für organische Insektizide, organische Herbizide, organische Fungizide, organische Nematizide, organische Akarizide, organische Algizide, organische Rodentizide, organische Schleimbekämpfungsmittel, verwandte Produkte (ua. Wachstumsregulatoren) und die relevanten Metaboliten, Abbau- und Reaktionsprodukte. Ausgenommen sind die Parameter Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid.
+„Pestizide“ sind Pflanzenschutzmittel gemäß der Verordnung (EG) Nr. 1107/2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates, ABl. Nr. L 309 vom 24.11.2009 S. 1 sowie Biozidprodukte im Sinne der Richtlinie 98/8/EG über das Inverkehrbringen von Biozid-Produkten, ABl. Nr. L 123 vom 24.04.1998 S 1 sowie die relevanten Metaboliten, Abbau- und Reaktionsprodukte. Ausgenommen sind die Parameter Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid sowie deren relevante Metaboliten, Abbau- und Reaktionsprodukte.
 Anmerkung 3:
 Die Parameter Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid umfassen auch die relevanten Metaboliten, Abbau- und Reaktionsprodukte.
 Anmerkung 4:
-„Pestizideinsgesamt“ bezeichnet die Summe aller einzelnen Pestizide sowie der Parameter Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid, die bestimmt wurden.
+„Pestizideinsgesamt“ ist die Summe aller einzelnen, bei dem Überwachungsverfahren nachgewiesenen und mengenmäßig bestimmten Pestizide sowie der Parameter Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid, einschließlich ihrer relevanten Metaboliten, Abbau- und Reaktionsprodukte.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40117093","since":"2010-03-30"} -->
