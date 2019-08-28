@@ -43,20 +43,21 @@ language_status: "official"
 § 6. Anlage E enthält die Distinktionen des Wachkörpers Bundespolizei und des rechtskundigen Dienstes der Sicherheitsbehörden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40186027","since":"2016-08-01"} -->
+<!-- {"label":"§ 7","id":"NOR40217188","since":"2019-08-28","amended_by":"BGBl. II Nr. 254/2019"} -->
 
 § 7. (1) Diese Verordnung tritt mit 1. August 2016 in Kraft. Gleichzeitig tritt die Verordnung der Bundesministerin für Inneres zum Schutz der Uniformen und Uniformteile der Organe des öffentlichen Sicherheitsdienstes (Uniformschutzverordnung – USV), BGBl. II Nr. 529/2004, außer Kraft.
 (2) § 6 und Anlage E treten mit Ablauf des 31. Dezember 2020 außer Kraft.
+(3) Die Anlagen A und B in der Fassung der Verordnung BGBl. II Nr. 254/2019 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40186028","since":"2016-08-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40217189","since":"2019-08-28","amended_by":"BGBl. II Nr. 254/2019"} -->
 
 **Anlage A**
 **Oberbekleidungssorten der Organe des öffentlichen Sicherheitsdienstes des Bundesministeriums für Inneres und der Landespolizeidirektionen**
 (Anm.: Anlage A als PDF dokumentiert)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40186029","since":"2016-08-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40217190","since":"2019-08-28","amended_by":"BGBl. II Nr. 254/2019"} -->
 
 **Anlage B**
 **Distinktionen der Organe des öffentlichen Sicherheitsdienstes des Bundesministeriums für Inneres und der Landespolizeidirektionen**
