@@ -157,7 +157,7 @@ Die Anzahl der Schülerinnen und Schüler bemisst sich für das jeweilige Schulj
 § 10a. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40192134","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40217211","since":"2019-08-28","amended_by":"BGBl. II Nr. 256/2019"} -->
 
 § 11. (1) Diese Verordnung tritt mit 1. Dezember 2004 in Kraft.
 (2) Die Verordnung des Bundesministers für Unterricht und Kunst vom 29. Juni 1973 über die Einrechnung von Nebenleistungen in die Lehrverpflichtung der Bundeslehrer, BGBl. Nr. 346/1973 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, und die Verordnung des Bundesministers für Unterricht, Kunst und Sport über das Ausmaß der Lehrverpflichtung der Bundeslehrer an Pädagogischen Akademien, Berufspädagogischen Akademien und Pädagogischen Instituten, BGBl. Nr. 688/1990 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, treten mit Ablauf des 30. November 2004 außer Kraft.
@@ -169,3 +169,4 @@ Die Anzahl der Schülerinnen und Schüler bemisst sich für das jeweilige Schulj
 (6) § 14 Abs. 4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 251/2013 tritt mit dem der Kundmachung folgenden Tag in Kraft; §§ 11, 12 und 13 dieser Verordnung treten mit Ablauf des 30. September 2013 außer Kraft.
 (7) Der Titel, §§ 6, 6a, 7 und 10 in der Fassung der Verordnung BGBl. II Nr. 212/2014 treten mit 1. September 2014 in Kraft. § 6a in der Fassung der Verordnung BGBl. II Nr. 212/2014 tritt mit Ablauf des 31. August 2015 außer Kraft.
 (8) § 4 Abs. 2, § 6 Abs. 1, § 7, § 10 und § 10a in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(9) Der Titel und § 5 in der Fassung der Verordnung BGBl. II Nr. 256/2019 treten mit 1. September 2019 in Kraft.
