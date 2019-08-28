@@ -162,11 +162,12 @@ language_status: "official"
 § 4. Für die Lehrgangszeugnisse sind die Bestimmungen über die Jahres- und Semesterzeugnisse sinngemäß anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40170026","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40217226","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
 
 **Abschlußzeugnis**
 § 5. (1) Das Abschlußzeugnis ist jeweils mit dem Jahreszeugnis über die letzte Schulstufe zu verbinden.
 (2) In das Abschlusszeugnis an Neuen Mittelschulen ist zutreffendenfalls der Vermerk über die Berechtigung zum Übertritt in eine mittlere und/oder höhere Schule nach der 8. Schulstufe aufzunehmen.
+(2a) In das Abschlusszeugnis der Forstfachschule ist zutreffendenfalls ein Vermerk über die durch den Schulbesuch erworbenen Berechtigungen auf Grund des § 105 des Forstgesetzes 1975, BGBl. Nr. 440/1975, aufzunehmen.
 (3) In das Abschlußzeugnis an Berufsschulen sind mit der erforderlichen Ergänzung folgende Vermerke aufzunehmen:
 - 1. wenn ein Lehrling die letzte Schulstufe der Berufsschule vor Beendigung des Lehrverhältnisses erfolgreich abgeschlossen hat:
 „Er/Sie hat das Bildungsziel der Berufsschule für den Lehrberuf ……………………… erreicht und damit die Berufsschulpflicht in diesem Lehrberuf erfüllt.“;
@@ -288,7 +289,7 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 § 11b. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40215303","since":"2019-06-14","amended_by":"BGBl. II Nr. 159/2019"} -->
+<!-- {"label":"§ 12","id":"NOR40217228","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
 
 **In- und Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -321,6 +322,9 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 - 2. § 3 Abs. 1 Z 8c und 8g tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 (18) § 3 Abs. 1 Z 2a, 6b und 15b, § 3 Abs. 10, § 6 Abs. 4 Z 6, § 7 Abs. 1 Z 1 und 2, § 11a Abs. 4 sowie die Anlagen 2, 5 bis 15 und 17 in der Fassung der Verordnung BGBl. II Nr. 78/2018 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (19) § 7 Abs. 1a und 2 in der Fassung der Verordnung BGBl. II Nr. 159/2019 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(20) Für das Inkrafttreten der durch die Verordnung BGBl. II Nr. 260/2019 geänderten oder eingefügten Bestimmungen gilt Folgendes:
+- 1. § 5 Abs. 2a sowie die Anlagen 2, 3, 4, 5, 7, 9, 10, 11, 12, 13, 14, 15, 16 und 17 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 2 Abs. 5a und § 11a Abs. 1 und 3 treten mit 1. September 2019 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
@@ -329,31 +333,35 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 (Anm.: Anlage 1 ist als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40201463","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
+<!-- {"label":"Anl. 2","id":"NOR40217229","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
 
 **Anlage 2**
 (Anm.: Jahreszeugnis als PDF dokumentiert
-Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
+Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.
+Z 6 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7 und 17 wird die das Unterschriftsfeld betreffende Wendung „Schulleiter/Schulleiterin“ jeweils durch die Wendung „Schul(cluster)leiter/Schul(cluster)leiterin“ ersetzt.“.)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40084818","since":"2006-11-22","amended_by":"BGBl. II Nr. 439/2006"} -->
+<!-- {"label":"Anl. 3","id":"NOR40217230","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
 
 **Anlage 3**
-(Anm.: Jahreszeugnis und die Änderungen, BGBl. II Nr. 320/1999 und BGBl. II Nr. 439/2006, als PDF dokumentiert)
+(Anm.: Jahreszeugnis und die Änderungen, BGBl. II Nr. 320/1999 und BGBl. II Nr. 439/2006, als PDF dokumentiert
+Z 7 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 3, 4 und 16 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ ersetzt.“.)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40174801","since":"2015-09-17","amended_by":"BGBl. II Nr. 261/2015"} -->
+<!-- {"label":"Anl. 4","id":"NOR40217231","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
 
 **Anlage 4**
-(Anm.: Jahreszeugnis und die Änderung, BGBl. Nr. 272/1993, als PDF dokumentiert.
-Z 4 der Novelle BGBl. II Nr. 261/2015 konnte nicht eingearbeitet werden und lautet: „In Anlage 4 wird in der Überschrift die Wendung „der Sonderschule für mehrfach behinderte/schwerstbehinderte Kinder“durch die Wendung „der Sonderschule für mehrfach behinderte Kinder/Kinder mit erhöhtem Förderbedarf“ ersetzt.“)
+(Anm.: Jahreszeugnis und die Änderung, BGBl. Nr. 272/1993, als PDF dokumentiert
+Z 4 der Novelle BGBl. II Nr. 261/2015 konnte nicht eingearbeitet werden und lautet: „In Anlage 4 wird in der Überschrift die Wendung „der Sonderschule für mehrfach behinderte/schwerstbehinderte Kinder“durch die Wendung „der Sonderschule für mehrfach behinderte Kinder/Kinder mit erhöhtem Förderbedarf“ ersetzt.“.
+Z 7 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 3, 4 und 16 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ ersetzt.“.)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40201464","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
+<!-- {"label":"Anl. 5","id":"NOR40217232","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
 
 **Anlage 5**
 (Anm.: Semesterzeugnis über das Wintersemester/Sommersemester als PDF dokumentiert
-Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
+Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.
+Z 6 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7 und 17 wird die das Unterschriftsfeld betreffende Wendung „Schulleiter/Schulleiterin“ jeweils durch die Wendung „Schul(cluster)leiter/Schul(cluster)leiterin“ ersetzt.“.)
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR40201465","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
@@ -362,11 +370,12 @@ Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und laute
 (Anm.: Das Beiblatt zum Semesterzeugnis ist als PDF dokumentiert.)
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40201466","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
+<!-- {"label":"Anl. 7","id":"NOR40217233","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
 
 **Anlage 7**
 (Anm.: Beiblatt zum Semesterzeugnis als PDF dokumentiert
-Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
+Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.
+Z 6 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7 und 17 wird die das Unterschriftsfeld betreffende Wendung „Schulleiter/Schulleiterin“ jeweils durch die Wendung „Schul(cluster)leiter/Schul(cluster)leiterin“ ersetzt.“.)
 
 ## Anl. 8
 <!-- {"label":"Anl. 8","id":"NOR40201467","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
@@ -378,66 +387,73 @@ Z 9 und 10 der Novelle BGBl. II Nr. 78/2018 konnten nicht eingearbeitet werden u
 10. In Anlage 8 wird die Wendung „Prüfer/Prüferin“ durch die Wendung „Prüfer/Prüferin/Prüferinnen“ ersetzt.“.)
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40201468","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
+<!-- {"label":"Anl. 9","id":"NOR40217234","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
 
 **Anlage 9**
 (Anm.: Zeugnis über die Ablegung einer vorgezogenen Teilprüfung der Hauptprüfung der Reifeprüfung/Reife- und Diplomprüfung/Diplomprüfung/Abschlussprüfung als PDF dokumentiert
-Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
+Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.
+Z 8 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 9, 10, 11, 12, 13 und 14 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ und das das Unterschriftsfeld betreffende Wort „Schulleiterin“ jeweils durch das Wort „Schul(cluster)leiterin“ ersetzt.“.)
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40201469","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
+<!-- {"label":"Anl. 10","id":"NOR40217235","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
 
 **Anlage 10**
 (Anm.: Zeugnis über die Ablegung der abschließenden Arbeit als PDF dokumentiert
-Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
+Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.
+Z 8 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 9, 10, 11, 12, 13 und 14 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ und das das Unterschriftsfeld betreffende Wort „Schulleiterin“ jeweils durch das Wort „Schul(cluster)leiterin“ ersetzt.“.)
 
 ## Anl. 11
-<!-- {"label":"Anl. 11","id":"NOR40201470","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
+<!-- {"label":"Anl. 11","id":"NOR40217236","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
 
 **Anlage 11**
 (Anm.: Reifeprüfungszeugnis/Reife- und Diplomprüfungszeugnis/Diplomprüfungszeugnis/Abschlussprüfungszeugnis als PDF dokumentiert
-Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
+Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.
+Z 8 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 9, 10, 11, 12, 13 und 14 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ und das das Unterschriftsfeld betreffende Wort „Schulleiterin“ jeweils durch das Wort „Schul(cluster)leiterin“ ersetzt.“.)
 
 ## Anl. 12
-<!-- {"label":"Anl. 12","id":"NOR40201471","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
+<!-- {"label":"Anl. 12","id":"NOR40217237","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
 
 **Anlage 12**
 (Anm.: Zeugnis über die Ablegung einer Zusatzprüfung zur Reifeprüfung als PDF dokumentiert
-Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
+Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.
+Z 8 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 9, 10, 11, 12, 13 und 14 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ und das das Unterschriftsfeld betreffende Wort „Schulleiterin“ jeweils durch das Wort „Schul(cluster)leiterin“ ersetzt.“.)
 
 ## Anl. 13
-<!-- {"label":"Anl. 13","id":"NOR40201472","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
+<!-- {"label":"Anl. 13","id":"NOR40217238","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
 
 **Anlage 13**
 (Anm.: Zeugnis über die Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände als PDF dokumentiert
-Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
+Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.
+Z 8 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 9, 10, 11, 12, 13 und 14 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ und das das Unterschriftsfeld betreffende Wort „Schulleiterin“ jeweils durch das Wort „Schul(cluster)leiterin“ ersetzt.“.)
 
 ## Anl. 14
-<!-- {"label":"Anl. 14","id":"NOR40201473","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
+<!-- {"label":"Anl. 14","id":"NOR40217239","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
 
 **Anlage 14**
 (Anm.: Zeugnis über den Besuch eines Unterrichtsgegenstandes oder mehrerer Unterrichtsgegenstände in einem höheren Semeser als PDF dokumentiert
-Z 9 und 11 der Novelle BGBl. II Nr. 78/2018 konnten nicht eingearbeitet werden und lauten:
+Z 9 und Z 11 der Novelle BGBl. II Nr. 78/2018 konnten nicht eingearbeitet werden und lauten:
 „9. In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.
-11. In Anlage 14 wird die das Unterschriftsfeld betreffende Wendung „Lehrer/Lehrerin“ durch die Wendung „Lehrer/Lehrerin/Lehrerinnen“ ersetzt.“.)
+11. In Anlage 14 wird die das Unterschriftsfeld betreffende Wendung „Lehrer/Lehrerin“ durch die Wendung „Lehrer/Lehrerin/Lehrerinnen“ ersetzt.“.
+Z 8 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 9, 10, 11, 12, 13 und 14 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ und das das Unterschriftsfeld betreffende Wort „Schulleiterin“ jeweils durch das Wort „Schul(cluster)leiterin“ ersetzt.“.)
 
 ## Anl. 15
-<!-- {"label":"Anl. 15","id":"NOR40201474","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
+<!-- {"label":"Anl. 15","id":"NOR40217240","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
 
 **Anlage 15**
-(Anm.: Schulbesuchsbestätigung und die Änderung, BGBl. Nr. 272/1993, als PDF dokumentiert
-Z 9 und 12 der Novelle BGBl. II Nr. 78/2018 konnten nicht eingearbeitet werden und lauten:
-„9. In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.
-12. In Anlage 15 werden die Wendungen „Pflichtgegenstände/Beurteilung“ und „Freigegenstände/ Beurteilung“ durch die Wendungen „Pflichtgegenstände/Beurteilung/Leistungsinformation“ und „Freigegenstände/Beurteilung/Leistungsinformation“ ersetzt.“.)
-
-## Anl. 16
-<!-- {"label":"Anl. 16","id":"NOR40170042","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
-
-**Anlage 16**
 (Anm.: Schulbesuchsbestätigung als PDF dokumentiert)
 
+## Anl. 16
+<!-- {"label":"Anl. 16","id":"NOR40217241","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
+
+**Anlage 16**
+(Anm.: Schulbesuchsbestätigung als PDF dokumentiert
+Z 7 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 3, 4 und 16 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ ersetzt.“.)
+
 ## Anl. 17
-<!-- {"label":"Anl. 17","id":"NOR40201475","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
+<!-- {"label":"Anl. 17","id":"NOR40217242","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
 
 **Anlage 17**
-(Anm.: Semesterinformation/Jahresinformation als PDF dokumentiert)
+(Anm.: Semesterinformation/Jahresinformation als PDF dokumentiert
+Z 6 und Z 10 der Novelle BGBl. II Nr. 260/2019 konnten nicht eingearbeitet werden und lauten:
+„6. In den Anlagen 2, 5, 7 und 17 wird die das Unterschriftsfeld betreffende Wendung „Schulleiter/Schulleiterin“ jeweils durch die Wendung „Schul(cluster)leiter/Schul(cluster)leiterin“ ersetzt.
+10. In der Anlage 17 wird das Wort „ordentliche(r)“ durch die Wendung „ordentliche(r)/außerordentliche(r)“ ersetzt.“.)
