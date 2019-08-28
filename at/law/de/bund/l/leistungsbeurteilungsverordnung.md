@@ -456,7 +456,7 @@ liegen darf.
 (4) § 11 Abs. 2 bis 3a und 4 bis 10, § 12 Abs. 1, § 15 Abs. 1, 3 und 4 sowie § 20 sind sinngemäß anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40189096","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
+<!-- {"label":"§ 24","id":"NOR40217224","since":"2019-08-28","amended_by":"BGBl. II Nr. 259/2019"} -->
 
 **6. ABSCHNITT**
 **SCHLUSSBESTIMMUNGEN**
@@ -473,3 +473,4 @@ liegen darf.
 - 1. § 7 Abs. 7 und 8a, § 12 Abs. 1 Z 3 lit. j und § 22 Abs. 5 lit. a und b, Abs. 7 sowie Abs. 10 und die Überschrift des 7. Abschnitts treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 12 Abs. 1 Z 3 lit. i außer Kraft;
 - 2. § 5 Abs. 7, § 11 Abs. 4, § 18 Abs. 1, die Überschrift des 5. Abschnitts, § 20 samt Überschrift, § 21 Abs. 12 sowie § 23 samt Überschrift treten hinsichtlich der 10. Schulstufen von zumindest dreijährigen mittleren und höheren Schulen mit 1. September 2017 und hinsichtlich der weiteren Schulstufen dieser Schularten mit 1. September des jeweiligen Folgejahres in Kraft.
 (7) § 5 Abs. 11 lit. f, § 7 Abs. 7 lit. d, Abs. 8a und Abs. 9, § 8 Abs. 5 lit. d, § 11 Abs. 11, § 12 Abs. 1 Z 4, § 13 lit. i,§ 15 Abs. 1, § 17 samt Überschrift, § 18 Abs. 1 lit. b und § 22 Abs. 5 lit. b sowie der 5a. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 424/2016 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(8) Die Überschrift des § 23a und § 23a Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 259/2019 treten mit 1. September 2019 in Kraft.
