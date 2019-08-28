@@ -165,7 +165,8 @@ Die Anzahl der Schülerinnen und Schüler bemisst sich für das jeweilige Schulj
 § 11. Soweit die Betreuung von Aufgaben durch andere Bedienstete als Vertragsbedienstete im Pädagogischen Dienst oder Lehrpersonen, die nicht dem Abschnitt II des VBG unterliegen, erfolgt, ist eine Gleichhaltung solcher Aufgaben mit der Unterrichtserteilung ausgeschlossen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40192153","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40217213","since":"2019-08-28","amended_by":"BGBl. II Nr. 256/2019"} -->
 
 § 12. (1) Diese Verordnung tritt mit 1. September 2015 in Kraft. § 3 in der Fassung der Verordnung BGBl. II Nr. 448/2015 tritt mit Ablauf des 31. August 2019 außer Kraft.
 (2) § 4 Abs. 1, § 9 Abs. 4 und § 12 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 9 Abs. 2 außer Kraft.
+(3) Der Titel und § 3 in der Fassung der Verordnung BGBl. II Nr. 256/2019 treten mit 1. September 2019 in Kraft.
