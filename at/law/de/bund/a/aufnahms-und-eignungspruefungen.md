@@ -27,15 +27,15 @@ language_status: "official"
 § 2. Die Aufnahms- und Eignungsprüfung dient der Feststellung, ob der Aufnahmsbewerber die Eignung für die betreffende Schule (§ 1) aufweist. Die geistige Eignung ist nach den §§ 4 bis 13, 15 bis 19, 21 bis 28, 30 bis 38 und 40 bis 44, die körperliche Eignung nach den §§ 14a und 46 bis 50 und die Eignung in künstlerischer Hinsicht nach § 20 festzustellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40192735","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40217215","since":"2019-08-28","amended_by":"BGBl. II Nr. 257/2019"} -->
 
 **2. ABSCHNITT**
-**Eignungsprüfung an den Bildungsanstalten für Elementarpädagogik und an den Bildungsanstalten für Sozialpädagogik (einschließlich der Kollegs)**
+**Eignungsprüfung an den Bildungsanstalten für Elementarpädagogik, an den Bildungsanstalten für Sozialpädagogik (einschließlich der Kollegs) und an den Fachschulen für pädagogische Assistenzberufe**
 **Umfang der Eignungsprüfung**
-§ 4. Die Eignungsprüfung an den Bildungsanstalten für Elementarpädagogik, den Bildungsanstalten für Sozialpädagogik, den Kollegs für Elementarpädagogik und den Kollegs für Sozialpädagogik hat eine praktische Prüfung zu umfassen.
+§ 4. Die Eignungsprüfung an den Bildungsanstalten für Elementarpädagogik, den Bildungsanstalten für Sozialpädagogik, den Kollegs für Elementarpädagogik, den Kollegs für Sozialpädagogik sowie den Fachschulen für pädagogische Assistenzberufe hat eine praktische Prüfung zu umfassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40192736","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40217216","since":"2019-08-28","amended_by":"BGBl. II Nr. 257/2019"} -->
 
 **Prüfungsgebiete der Eignungsprüfungen**
 § 5. (1) Als Eignungsprüfung ist eine praktische Prüfung abzulegen. Die praktische Prüfung ist an jener Schule abzulegen, an welcher die Aufnahme angestrebt wird, und dient der Feststellung, ob die Aufnahmswerberin oder der Aufnahmsbewerber für die Anforderungen der zu vermittelnden berufsspezifischen Ausbildungsinhalte hinsichtlich
@@ -45,6 +45,7 @@ language_status: "official"
 - 4. der Kontakt- und Kommunikationsfähigkeit
 geeignet ist. Die Arbeitszeit darf insgesamt vier Stunden nicht überschreiten.
 (2) Die Termine für die praktische Prüfung werden nach den organisatorischen Erfordernissen des Aufnahmsverfahrens durch die zuständige Schulbehörde gemäß § 9 der Aufnahmsverfahrensverordnung, BGBl. II Nr. 317/2006, festgelegt.
+(3) Die in Abs. 1 Z 1 bis 4 genannten Anforderungen gelten entsprechend für die Eignungsprüfung an Fachschulen für pädagogische Assistenzberufe unter Berücksichtigung der für diese Schulform notwendigen Eignung.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12119896","since":"1975-06-05"} -->
@@ -451,7 +452,7 @@ Thorax (Cor und Pulmo)
 (2) Soweit in dieser Verordnung auf Bestimmungen anderer Verordnungen verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40192755","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
+<!-- {"label":"§ 55","id":"NOR40217217","since":"2019-08-28","amended_by":"BGBl. II Nr. 257/2019"} -->
 
 **Inkrafttreten**
 § 55. (1) Diese Verordnung tritt mit dem dem Tag ihrer Kundmachung folgenden Tag in Kraft.
@@ -461,6 +462,7 @@ Thorax (Cor und Pulmo)
 (5) §§ 4 und 5 jeweils samt Überschrift, § 6 und § 12 Abs. 1 der Verordnung in der Fassung der Verordnung BGBl. II Nr. 440/2006 treten jeweils mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft; zugleich treten § 10 Abs. 1 und § 20 Abs. 2, in der zum genannten Zeitpunkt geltenden Fassung, außer Kraft.
 (6) § 1, § 5 Abs. 3, § 15, die Überschriften des 7. und des 8. Abschnitts sowie § 53 Abs. 2 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 185/2012 treten mit 1. September 2012 in Kraft.
 (7) § 1, die Überschrift des 2. Abschnitts, § 2, §§ 4 und 5 jeweils samt Überschrift, die Überschrift des § 10, § 10 Abs. 2 und 6, § 12 Abs. 1, § 13 Abs. 2 und 3, § 14a Abs. 1, § 17 samt Überschrift, § 17a, § 18a, § 19 Abs. 2, § 20, § 24, § 27 Abs. 1, § 28 samt Überschrift, die Überschrift des 6. Abschnitts, § 30, § 33 samt Überschrift, § 37 Abs. 1, § 38 samt Überschrift, § 40, § 43 Abs. 4, § 44 Abs. 1, § 49 Abs. 1, § 54a und die Anlagen 1 und 3 in der Fassung der Verordnung BGBl. II Nr. 114/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Gleichzeitig treten die §§ 6 und 9 jeweils samt Überschrift, § 10 Abs. 3, § 11, § 12 Abs. 3, § 13 Abs. 1, § 14b samt Überschrift und der 9. Abschnitt außer Kraft.
+(8) Die Überschrift des 2. Abschnitts, § 4 sowie § 5 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 257/2019 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40192756","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
