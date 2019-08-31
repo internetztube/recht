@@ -31,23 +31,23 @@ language_status: "official"
 - 4. Kapitalmarktsituation.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40179140","since":"2016-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40217283","since":"2019-08-31","amended_by":"BGBl. II Nr. 262/2019"} -->
 
 **Rechnungszins**
-§ 3. (1) Der höchstzulässige Prozentsatz für den Rechnungszins beträgt 2,50%.
+§ 3. (1) Der höchstzulässige Prozentsatz für den Rechnungszins beträgt 2,00%.
 (2) Der höchstzulässige Prozentsatz für den Rechnungszins der Sicherheits-VRG gemäß § 12a PKG beträgt 1,25%.
 (3) Werden bei der Ermittlung der Deckungsrückstellung Berechnungsmethoden verwendet, bei denen der Rechnungszins und Bezugs- und Pensionssteigerungen getrennt angesetzt werden, so darf die kombinierte Anwendung der beiden Prozentsätze den jeweils höchstzulässigen Rechnungszins gemäß Abs. 1 oder 2 nicht überschreiten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40179141","since":"2016-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40217284","since":"2019-08-31","amended_by":"BGBl. II Nr. 262/2019"} -->
 
 **Rechnungsmäßiger Überschuss**
-§ 4. (1) Der höchstzulässige Prozentsatz für den rechnungsmäßigen Überschuss beträgt 4,50%.
+§ 4. (1) Der höchstzulässige Prozentsatz für den rechnungsmäßigen Überschuss beträgt 4,00%.
 (2) Der höchstzulässige Prozentsatz für den rechnungsmäßigen Überschuss der Sicherheits-VRG gemäß § 12a PKG beträgt 2,25%.
 (3) Der rechnungsmäßige Überschuss muss den Rechnungszins um mindestens einen Prozentpunkt überschreiten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40179142","since":"2016-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40217285","since":"2019-08-31","amended_by":"BGBl. II Nr. 262/2019"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 5. (1) Diese Verordnung tritt mit 1. Juli 2016 in Kraft.
@@ -55,3 +55,4 @@ language_status: "official"
 - 1. abweichend von § 3 Abs. 2 der höchstzulässige Prozentsatz für den Rechnungszins der Sicherheits-VRG 1,75%;
 - 2. abweichend von § 4 Abs. 2 der höchstzulässige Prozentsatz für den rechnungsmäßigen Überschuss der Sicherheits-VRG 2,75%.
 (3) Mit Ablauf des 30. Juni 2016 tritt die Rechnungsparameterverordnung 2012 – RPV 2012, BGBl. II Nr. 454/2012, außer Kraft.
+(4) § 3 Abs. 1 und § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 262/2019 sind auf nach dem 31. Dezember 2019 neu hinzukommende Anwartschaftsberechtigte in bestehenden Pensionskassenverträgen sowie auf Pensionskassenverträge, die nach dem 31. Dezember 2019 abgeschlossen werden, anzuwenden.
