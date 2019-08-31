@@ -266,7 +266,7 @@ festzulegen. Darüber hinaus können zur Erlangung der festgelegten Ausbildungsz
 § 5a. Die Verordnungen der Bildungsdirektion auf Grund dieser Verordnung in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung der durchzuführenden Verordnung folgt; sie dürfen jedoch nicht vor der betreffenden durchzuführenden Bestimmung in Kraft gesetzt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40207919","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40217333","since":"2019-08-31","amended_by":"BGBl. II Nr. 266/2019"} -->
 
 **Inkrafttreten; Außerkraftreten**
 § 6. (1) Die Bildungsdirektion wird gemäß § 6 Abs. 1 des Schulorganisationsgesetzes ermächtigt, die in den nachstehenden Absätzen vorgesehenen Inkrafttretenstermine um bis zu einem Jahr zu verschieben, soweit dies aus organisatorischen Gründen (zB aus Gründen der Lehrerinnen- und Lehrerversorgung oder aus räumlichen Gründen) erforderlich ist. Gleichzeitig ist ein in diesem Zusammenhang allenfalls erforderliches Verschieben des Außerkrafttretens von Anlagen gemäß den nachstehenden Absätzen vorzunehmen.
@@ -280,6 +280,11 @@ festzulegen. Darüber hinaus können zur Erlangung der festgelegten Ausbildungsz
 - 2. § 1 und die Anlagen 24, 163 sowie 197 bis 204 (mit Ausnahme der Lehrpläne für den Religionsunterricht) treten hinsichtlich der 1. Klasse mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, hinsichtlich der 2. Klasse mit 1. September 2019, hinsichtlich der 3. Klasse mit 1. September 2020 und hinsichtlich der 4. Klasse mit 1. September 2021 klassenweise aufsteigend in Kraft.
 - 3. Die §§ 2, 3 Abs. 1 bis 9 und 10 in der Fassung der Z 11, 4 Abs. 1 und 3, 5a sowie 6 Abs. 1 und der II. Teil der Anlagen 1 bis 5, 7 bis 31, 34 bis 46, 48 bis 55, 57 bis 63, 65 bis 72, 74 bis 77, 79 bis 87, 89 bis 95, 97 bis 161 sowie 163 bis 196, der III. Teil der Anlagen 6, 32, 33, 47, 64, 73, 78, 88, 96 sowie 162 sowie der IV. Teil der Anlage 56 treten mit 1. Jänner 2019 in Kraft.
 (5) Die Anlagen 89 bis 91 in der Fassung der Verordnung BGBl. II Nr. 242/2018 treten hinsichtlich der 1. Klasse mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, hinsichtlich der 2. Klasse mit Ablauf des 31. August 2019, hinsichtlich der 3. Klasse mit Ablauf des 31. August 2020 und hinsichtlich der 4. Klasse mit Ablauf des 31. August 2021 klassenweise auslaufend außer Kraft.
+(6) Für das Inkrafttreten der durch die Verordnung BGBl. II Nr. 266/2019 geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch die genannte Verordnung entfallenen Bestimmungen gilt Folgendes:
+- 1. § 1 in der Fassung der Z 1 und 3 sowie die Anlagen 205 und 206 treten hinsichtlich der 1. und 2. Klasse mit 1. September 2019, hinsichtlich der 3. Klasse mit 1. September 2020 und hinsichtlich der 4. Klasse mit 1. September 2021 klassenweise aufsteigend in Kraft.
+- 2. § 1 in der Fassung der Z 2 sowie die Anlage 177 treten hinsichtlich der 1. Klasse mit 1. September 2019, hinsichtlich der 2. Klasse mit 1. September 2020 und hinsichtlich der 3. Klasse mit 1. September 2021 klassenweise aufsteigend in Kraft.
+- 3. § 1 in der Fassung der Z 5 sowie die Anlage 207 treten mit 1. September 2019 in Kraft.
+- 4. § 1 in der Fassung der Z 4 sowie die Anlagen 62, 63, 83, 118 und 124 treten hinsichtlich der 1. Klasse mit Ablauf des 31. August 2019, hinsichtlich der 2. Klasse mit Ablauf des 31. August 2020, hinsichtlich der 3. Klasse mit Ablauf des 31. August 2021 und hinsichtlich der 4. Klasse mit Ablauf des 31. August 2022 klassenweise auslaufend außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40186266","since":"2016-09-01"} -->
