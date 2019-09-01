@@ -1918,7 +1918,7 @@ endet, gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendu
 (13) Wird eine Leiterin oder ein Leiter mit der zusätzlichen Leitung einer weiteren Schule oder mehrerer weiterer Schulen betraut, so gebührt eine Dienstzulage. Diese Dienstzulage ist in der Weise zu bemessen, wie die Dienstzulage einer Schulleitung zu bemessen wäre, wenn die geleiteten Schulen eine einzelne Schule wären.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40212294","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 58","id":"NOR40212295","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 § 58. (1) Eine Dienstzulage gebührt
 - 1. den Direktorstellvertretern an Höheren Internatsschulen des Bundes,
@@ -1955,7 +1955,7 @@ Die Zulagenstufe 2 gebührt in der Verwendungsgruppe L 2b 1 ab der Gehaltsstufe 
 (9) Der Koordinatorin oder dem Koordinator im Fachbereich Inklusiv- und Sonderpädagogik an einer Bildungsdirektion gebührt eine Dienstzulage in der Höhe von 929,9 €.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40212296","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 59","id":"NOR40212299","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung eines Schulclusters oder einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
 (2) Lehrern, die mit der Leitung einer Praxisschule, die einer Pädagogischen Hochschule eingegliedert ist, betraut sind, gebührt eine Dienstzulage in der Höhe von 625,8 €.
@@ -2020,7 +2020,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (Anm.: Abs. 13 aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40212297","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 59a","id":"NOR40212300","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 § 59a. (1) Klassenlehrern an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Klassenlehrer
 - 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 93,8 €,
@@ -2065,7 +2065,7 @@ Bei der Verwendung mehrerer Lehrer in derselben Klasse gebührt die Dienstzulage
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59b
-<!-- {"label":"§ 59b","id":"NOR40212298","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 59b","id":"NOR40212301","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 § 59b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Schulen gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache
@@ -2174,7 +2174,7 @@ der Dienstzulage, die dem Lehrer gemäß § 57 gebühren würde, wenn er Leiter 
 - 2. vier Jahre in allen anderen Fällen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40212302","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 60","id":"NOR40212303","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 § 60. (1) Lehrern
 - 1. der Verwendungsgruppe L 2a 1, die, ohne die Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2a 2 zu erfüllen, auf einem für
@@ -2359,7 +2359,7 @@ Maßgebend für die Bestimmung ist die aus der Nebenleistung erwachsende zusätz
 (6) Bei Schularten mit einem gemäß Schulzeitgesetz abweichendem Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 oder auf Grund einer Verordnung gemäß Abs. 3 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 61c
-<!-- {"label":"§ 61c","id":"NOR40212308","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 61c","id":"NOR40212312","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Vergütung für die Klassenführung bei den Landeslehrern**
 § 61c. (1) Einem Lehrer
@@ -2443,13 +2443,14 @@ pro Stunde. Auf die für die Höhe dieser Vergütung maßgebende Zahl der Studie
 (6) Mit den Vergütungen gemäß Abs. 2 sind sämtliche im Zusammenhang mit der Betreuung von Studierenden in der schulpraktischen Ausbildung stehenden Tätigkeiten abgegolten.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40172405","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 63","id":"NOR40215732","since":"2019-09-01","amended_by":"BGBl. I Nr. 58/2019"} -->
 
-**Vergütung für Unterrichtspraktika**
-§ 63. (1) Der Lehrperson der Verwendungsgruppe L 1 oder allenfalls einer niedrigeren Verwendungsgruppe, die mit der Betreuung einer Unterrichtspraktikantin oder eines Unterrichtspraktikanten betraut ist, gebührt für diese Tätigkeit eine Vergütung im Ausmaß von 15,9 vH des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufe 9 der Verwendungsgruppe L 1 und dem Gehalt der Gehaltsstufe 9 der Verwendungsgruppe L PH.
-(2) Die Vergütung nach Abs. 1 gebührt für die Betreuung eines Unterrichtsgegenstandes, in dem bis zu drei Wochenstunden zu unterrichten sind. Für die Betreuung eines Unterrichtsgegenstandes, in dem vier Wochenstunden zu unterrichten sind, erhöht sich der Vergütungsbetrag auf 21,2 vH, für die Betreuung eines Unterrichtsgegenstandes, in dem fünf Wochenstunden zu unterrichten sind, auf 26,5 vH des im Abs. 1 genannten Unterschiedsbetrages.
-(3) Die Vergütung gebührt von dem Monat an, in dem der Unterrichtspraktikant seine Tätigkeit an der Schule antritt, bis zu dem Monat, in dem das Unterrichtspraktikum endet oder vorzeitig beendet wird oder der Unterrichtspraktikant einem anderen Betreuungslehrer zugewiesen wird. Für Monate während des Unterrichtsjahres, in denen dem Unterrichtspraktikanten wegen Verhinderung oder vorzeitiger Beendigung des Unterrichtspraktikums kein bzw. nur ein gekürzter Ausbildungsbeitrag zusteht, gebührt keine bzw. nur eine entsprechend gekürzte Vergütung. Wird während eines Monates ein anderer Lehrer mit der Betreuung des Unterrichtspraktikanten im betreffenden Unterrichtsgegenstand betraut, ist die Vergütung für diesen Monat unter den Lehrern entsprechend der Dauer der Betrauung aufzuteilen.
-(4) Die Vergütungen für Unterrichtspraktika sind semesterweise im nachhinein abzurechnen.
+**Vergütung für Mentorinnen und Mentoren**
+§ 63. (1) Der Lehrperson, die mit der Wahrnehmung der Funktion Mentorin oder Mentor (§ 39a VBG bzw. § 6 des Landesvertragslehrpersonengesetzes 1966 – LVG, BGBl. Nr. 172/1966) betraut ist, gebührt eine monatliche Vergütung.
+(2) Die Vergütung beträgt für die Betreuung
+- 1. von einer Vertragslehrperson in der Induktionsphase 117,6 €,
+- 2. von zwei Vertragslehrpersonen in der Induktionsphase 157,5 € und
+- 3. von drei Vertragslehrpersonen in der Induktionsphase 196,5 €.
 
 ## § 63a
 <!-- {"label":"§ 63a","id":"NOR40172406","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
