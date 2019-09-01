@@ -1248,7 +1248,7 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, dass zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens mit einer Vertragslehrperson besetzt werden. Solche Vertragslehrpersonen dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur aufgrund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40206108","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 38","id":"NOR40220541","since":"2019-09-01","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Zuordnung**
 § 38. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Vertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
@@ -1285,6 +1285,28 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 § 38a. (1) Das Dienstverhältnis gilt auch dann auf bestimmte Zeit eingegangen (§ 4 Abs. 3), wenn es von vornherein auf Unterrichtsperioden (zB Schuljahr, Semester) abgestellt ist.
 (2) Das Dienstverhältnis ist jedenfalls auf die Zeit der Absolvierung der Induktionsphase (§ 39) und im Fall des § 38 Abs. 11 auf die Zeit der Ausbildungsphase (§ 40) befristet.
 (3) § 4 Abs. 4 ist nicht anzuwenden. Übersteigt die Dauer eines oder mehrerer mit einer Vertragslehrperson eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis, soweit nicht § 39 Abs. 7 letzter Satz entgegensteht.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40189313","since":"2019-09-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+
+**Induktionsphase**
+§ 39. (1) Die Induktionsphase dient der berufsbegleitenden Einführung in das Lehramt. Die Vertragslehrperson in der Induktionsphase ist durch eine Mentorin oder einen Mentor zu begleiten.
+(2) Die Zuweisung der Vertragslehrperson in der Induktionsphase zu einer Mentorin oder einem Mentor hat durch die Personalstelle zu erfolgen. Ist die Mentorin oder der Mentor mehr als einen Monat vom Dienst abwesend, kann die Personalstelle die Vertragslehrperson in der Induktionsphase (vorübergehend) einer anderen Mentorin oder einem anderen Mentor zuweisen.
+(3) Die Vertragslehrperson in der Induktionsphase hat mit der Mentorin oder dem Mentor zusammenzuarbeiten und ihre Tätigkeit den Vorgaben entsprechend auszurichten. Sie hat den Unterricht anderer Lehrkräfte nach Möglichkeit zu beobachten und im Rahmen ihrer Fortbildung spezielle Induktionslehrveranstaltungen an der Pädagogischen Hochschule oder an der Universität zu besuchen.
+(4) Die Induktionsphase beginnt mit dem Dienstantritt und endet nach zwölf Monaten. Hat das Dienstverhältnis der Vertragslehrperson wegen einer bloß befristeten Verwendung vor Ablauf dieses Zeitraumes geendet, wird die Induktionsphase bei neuerlicher Begründung eines Dienstverhältnisses als Vertragslehrperson fortgesetzt.
+(5) Die Schulleiterin oder der Schulleiter hat aufgrund des Gutachtens der Mentorin oder des Mentors sowie aufgrund eigener Wahrnehmungen über den Verwendungserfolg der Vertragslehrperson in der Induktionsphase der Personalstelle bis spätestens zwei Monate vor Ablauf der Induktionsphase schriftlich zu berichten. Der Vertragslehrperson in der Induktionsphase ist Gelegenheit zu geben, zu diesem Bericht Stellung zu nehmen.
+(6) Endet das Dienstverhältnis der Vertragslehrperson wegen einer bloß befristeten Verwendung vor Ablauf der Induktionsphase, sind das Gutachten der Mentorin oder des Mentors und der Bericht der Schulleiterin oder des Schulleiters anlässlich des Endens des Dienstverhältnisses an die Personalstelle zu erstatten. Der Vertragslehrperson ist Gelegenheit zur Stellungnahme zu geben.
+(7) Die Personalstelle hat der Vertragslehrperson mitzuteilen, ob sie den in der Induktionsphase zu erwartenden Verwendungserfolg
+- 1. durch besondere Leistungen erheblich überschritten,
+- 2. aufgewiesen oder
+- 3. nicht aufgewiesen
+hat. Die Verlängerung des Dienstverhältnisses über die Dauer der Induktionsphase hinaus ist nur bei Vorliegen einer Mitteilung im Sinne der Z 1 oder 2 wirksam.
+(8) Die Zurücklegung der Induktionsphase und der Verwendungserfolg sind in einem Zeugnis zu bestätigen.
+(9) Auf Vertragslehrpersonen, für die eine Ausbildungsphase (§ 40) vorgesehen ist, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
+(10) Auf Vertragslehrpersonen an Pädagogischen Hochschulen eingegliederter Praxisschulen sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
+(11) Auf Vertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 38 Abs. 2 in Verbindung mit den §§ 204 bis 206 BDG 1979 erfüllen und eine mindestens einjährige Lehrpraxis zurückgelegt haben, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
+(12) Auf Vertragslehrpersonen, die eine universitäre Lehramtsausbildung aufweisen und bis zum Ablauf des 31. August 2019 eine gemäß § 27a Unterrichtspraktikumsgesetz dem Unterrichtspraktikum gleichzuhaltende Verwendung zurückgelegt haben, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
+(13) Auf Vertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 38 Abs. 7 in Verbindung mit Anlage 1 Z 23.1 Abs. 1 und Abs. 7 BDG 1979 erfüllen, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40206110","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -1539,7 +1561,7 @@ an Dienstleistung entfallen.
 (6) Während der Dauer einer Ausbildungsphase gemäß § 40 Abs. 2 Z 2 lit. d gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40212501","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 46a","id":"NOR40212500","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 46a. (1) Einer Vertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
@@ -3462,7 +3484,7 @@ getrennt festzulegen.
 (3) Bei Vertragslehrpersonen mit einer Gesamtverwendung als Lehrperson an einer inländischen öffentlichen Schule, Universität oder Hochschule, an der Akademie der bildenden Künste, an einer mit Öffentlichkeitsrecht ausgestatteten inländischen privaten Schule, Universität oder Hochschule oder an einer Pädagogischen Hochschule oder der Hochschule für Agrar- und Umweltpädagogik Wien im Ausmaß von weniger als fünf Jahren können die Stunden der nicht gesicherten Verwendung vom Dienstgeber ohne Zustimmung der Dienstnehmerin oder des Dienstnehmers in Wegfall gebracht werden, wobei sich das Monatsentgelt entsprechend ändert.
 
 ## § 90d
-<!-- {"label":"§ 90d","id":"NOR40206421","since":"2016-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 90d","id":"NOR40206422","since":"2019-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Entlohnungsgruppen des Entlohnungsschemas I L**
 § 90d. (1) Das Entlohnungsschema I L umfasst die Entlohnungsgruppen l ph, l 1, l 2a 2, l 2a 1, l 2b 1 und l 3.
@@ -3496,7 +3518,7 @@ aufweisen.
 - 5. Berufspraxis gemäß Anlage 1 Z 24.1 Abs. 3 BDG 1979.
 
 ## § 90e
-<!-- {"label":"§ 90e","id":"NOR40212531","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 90e","id":"NOR40212530","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für Schul- und Unterrichtspraktika im Entlohnungsschema I L**
 § 90e. (1) Das Monatsentgelt der Vertragslehrer des Entlohnungsschemas I L beträgt:
@@ -3598,7 +3620,7 @@ bei der Anwendung des § 15 als Vertragsbedienstete, die eine Hochschulbildung g
 § 90g. § 64a des Gehaltsgesetzes ist auf Lehrer an Volksschulen und Religionslehrer an Volksschulen des Entlohnungsschemas I L der Entlohnungsgruppe l 2a 2 mit der Maßgabe anzuwenden, daß an die Stelle der angeführten Verwendungsgruppen die gemäß § 90d Abs. 2 entsprechenden Entlohnungsgruppen treten.
 
 ## § 90h
-<!-- {"label":"§ 90h","id":"NOR40160557","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 90h","id":"NOR40212532","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Einreihung in das Entlohnungsschema II L**
 § 90h. (1) Eine Einreihung in das Entlohnungsschema II L ist für Vertragslehrer vorgesehen, die ausschließlich in nicht gesicherter Verwendung stehen. Ebenso sind Vertragslehrer an Volksschulen, Neuen Mittelschulen, Haupt- und Sonderschulen, an Polytechnischen Schulen und an Berufsschulen, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
@@ -3686,7 +3708,7 @@ bei der Anwendung des § 15 als Vertragsbedienstete, die eine Hochschulbildung g
 | l 3 | 964,8 |
 
 ## § 90p
-<!-- {"label":"§ 90p","id":"NOR40212534","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 90p","id":"NOR40212551","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 § 90p. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
@@ -3717,7 +3739,7 @@ jährlich.
 (9) Vertragslehrern des Entlohnungsschemas II L an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung für jede Jahreswochenstunde eine Dienstzulage von 86,3 € jährlich.
 
 ## § 90q
-<!-- {"label":"§ 90q","id":"NOR40212535","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 90q","id":"NOR40212552","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 § 90q. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Schulen gebührt Vertragslehrern des Entlohnungsschemas II L, die in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache leistungsdifferenzierten Unterricht erteilen, für die Dauer dieser Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
 - 1. 799,6 €, wenn sie in einer Schülergruppe oder Klasse,
