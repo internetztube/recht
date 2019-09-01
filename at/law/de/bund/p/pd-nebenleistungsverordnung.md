@@ -33,20 +33,24 @@ gleichzuhalten.
 (2) Sind an einer Schule mehrere Vertragslehrpersonen mit der Wahrnehmung der in Z 1 und 2 genannten Tätigkeiten betraut, so ist die in diesen Ziffern bestimmte Gesamtanzahl an Wochenstunden auf diese Vertragslehrpersonen in aliquotem Ausmaß aufzuteilen. Die in Abs. 1 Z 2 vorgesehene Gleichhaltung gebührt für Abschlussklassen bis zum Beginn der Hauptferien.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40177678","since":"2015-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40217214","since":"2019-09-01","amended_by":"BGBl. II Nr. 256/2019"} -->
 
-§ 3. (1) Ist eine Vertragslehrperson mit der Werkstättenleitung (Bauhofleitung) an technischen Lehranstalten sowie am Werkschulheim Felbertal in Ebenau betraut, ist diese Tätigkeit in folgendem Ausmaß der Unterrichtserteilung gleichzuhalten:
-- 1. 0,608 Wochenstunden je Werkstätte, sofern sich diese innerhalb der Schulliegenschaft(en) befindet,
-- 2. 0,912 Wochenstunden je Werkstätte, sofern sich diese außerhalb der Schulliegenschaft(en) befindet, für die Dauer des Einsatzes,
-- 3. 0,608 Wochenstunden je Jahrgang (Klasse), für den der Unterricht im Pflichtgegenstand „Werkstätte“ bzw. „Werkstätte und Produktionstechnik“ durchgeführt wird,
-- 4. an Stelle der in Z 3 vorgesehenen Einrechnung 0,972 Wochenstunden je Jahrgang (Klasse), für den (die) im Bauhof (Werkstätten der Bautechnik) der Pflichtgegenstand „Bautechnisches Praktikum“ bzw. „Bautechnisches Praktikum und Produktionstechnik“ bzw. „Praktische Bauarbeiten“ sowie im Bereich der Holzverarbeitung der Pflichtgegenstand „Werkstätte“ bzw. „Werkstätte und Produktionstechnik“ durchgeführt wird,
-- 5. 0,608 Wochenstunden je Jahrgang (Klasse) für den Unterricht im Pflichtgegenstand „Werkstättenlaboratorium“, sofern für den betreffenden Jahrgang (die betreffende Klasse) eine Berücksichtigung auf Grund der Z 3 oder 4 nicht erfolgt und
-- 6. 1,216 Wochenstunden je Fachrichtung bis einschließlich drei Fachrichtungen, 1,823 Wochenstunden für jede die Zahl drei übersteigende Fachrichtung, sofern in den betreffenden Fachrichtungen ein Unterricht im Sinne der Z 3 bis 5 durchgeführt wird.
-(2) Ist eine Vertragslehrperson mit der Werkstättenleitung an gewerblichen Lehranstalten betraut, ist diese Tätigkeit in folgendem Ausmaß der Unterrichtserteilung gleichzuhalten:
-- 1. für die Werkstätte für industrielle Fertigung 0,608 Wochenstunden sowie eine Einrechnung gemäß Abs. 1 Z 3 und 6, wobei als Fachrichtung jeder Ausbildungsgang mit eigenem Lehrplan gilt und
-- 2. für die übrigen Werkstätten bis einschließlich zwei Werkstätten 0,481 Wochenstunden, bis einschließlich vier Werkstätten 0,963 Wochenstunde und ab fünf Werkstätten 1,925 Wochenstunden.
-(3) Sind an einer Schule mehrere Vertragslehrpersonen mit der Werkstättenleitung betraut, so ist die in Abs. 1 und 2 bestimmte Gesamtanzahl an Wochenstunden auf diese Vertragslehrpersonen nach Maßgabe der Belastung aufzuteilen.
-(4) Jede Fachrichtung einer Höheren technischen oder gewerblichen Lehranstalt eingegliederten technischen oder gewerblichen Fachschule ist als eine Fachrichtung im Sinne des Abs. 1 Z 6 zu werten.
+§ 3. (1) Ist eine Lehrperson mit der Werkstättenleitung, der Werkstättenlaborleitung oder der Bauhofleitung an technischen Lehranstalten oder am Werkschulheim Felbertal in Ebenau betraut, ist die Tätigkeit je Schule in folgendem Ausmaß in die Lehrverpflichtung einzurechnen:
+| Klassen, in denen Werkstätten- oder Werkstättenlabor- oder Bauhofunterricht gemäß Lehrplan erteilt wird | Wochenstunden |
+| bis zur 25. Klasse | je Klasse 1,459 |
+| ab der 26. Klasse bis zur 50. Klasse | je Klasse 1,216 |
+| ab der 51. Klasse | je Klasse 0,851 |
+(2) Abweichend von Abs. 1 sind bei Klassen mit Computerpraktikum je Klasse 0,608 Wochenstunden in die Lehrverpflichtung einzurechnen.
+(3) Ist eine Lehrperson mit der Werkstättenleitung oder Werkstättenlaborleitung an gewerblichen (einschließlich kunstgewerblichen) Lehranstalten betraut, ist die Tätigkeit je Schule in folgendem Ausmaß in die Lehrverpflichtung einzurechnen:
+| Klassen, in denen Werkstätten- oder Werkstättenlaborunterricht gemäß Lehrplan erteilt wird | Wochenstunden |
+| bis zur 25. Klasse | je Klasse 1,337 |
+| ab der 26. Klasse bis zur 50. Klasse | je Klasse 1,216 |
+| ab der 51. Klasse | je Klasse 0,851 |
+(4) Werden in einer Klasse mehrere Ausbildungsschwerpunkte durchgeführt, zählt diese Klasse entsprechend der Anzahl der Ausbildungsschwerpunkte.
+(5) Die Bildungsdirektion hat nach Maßgabe der wahrzunehmenden Aufgaben nach Befassung der oder des zuständigen Bediensteten des Schulqualitätsmanagements die sich für technische Lehranstalten ergebenden Einrechnungen in die Lehrverpflichtung um bis zu 10% einer Schule zu erhöhen, wenn eine Fachrichtung einzügig begonnen wurde und einzügig geführt wird. Wird eine Fachrichtung sowohl in der Fachschule als auch in der Höheren Lehranstalt oder als Sonderform geführt, darf keine Erhöhung genehmigt werden. Die Erhöhung ist jeweils für ein Schuljahr zu befristen.
+(6) Für die der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung unterstellten Schulen sind Abs. 1, 2 und 4 anzuwenden. Abs. 5 ist mit der Maßgabe anzuwenden, dass an die Stelle der Bildungsdirektion das Bundesministerium für Bildung, Wissenschaft und Forschung tritt.
+(7) Sind an einer Schule mehrere Lehrpersonen mit der Werkstättenleitung, der Werkstättenlaborleitung oder der Bauhofleitung betraut, so ist die nach Abs. 1 bis 5 zu bestimmende Gesamteinrechnung auf diese Lehrpersonen unter Bedachtnahme auf die Anzahl der von diesen zu leitenden Werkstätten, Werkstättenlabore oder Bauhöfe und auf die Anzahl der Klassen, für die die betreffenden Werkstätten, Werkstättenlabore und Bauhöfe in Betracht kommen, aufzuteilen.
+(8) Jahrgänge gelten als Klassen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40192151","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
