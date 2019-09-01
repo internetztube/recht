@@ -206,10 +206,10 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 (5) Besitzern einer Lenkberechtigung der Klasse B ist auf Antrag ein neuer Führerschein, der den Zahlencode 111 beinhaltet, auszustellen, wenn die Voraussetzungen des § 2 Abs. 1 Z 5 lit. c FSG und des § 7 erfüllt sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40191225","since":"2017-02-07","amended_by":"BGBl. II Nr. 46/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40216787","since":"2019-09-01","amended_by":"BGBl. II Nr. 227/2019"} -->
 
 **Kostenbeitrag**
-§ 4. Im Fall der Verlängerung der Lenkberechtigung für die Klassen C(C1), CE(C1E), D(D1) und DE (D1E) gemäß § 17a Abs. 2 FSG hat der Führerscheinbesitzer einen Kostenbeitrag in der Höhe von 12,50 Euro an die Behörde zu leisten.
+§ 4. Im Fall der Verlängerung der Lenkberechtigung für die Klassen C(C1), CE(C1E), D(D1) und DE (D1E) gemäß § 17a Abs. 2 FSG hat der Führerscheinbesitzer einen Kostenbeitrag in der Höhe von 13,40 Euro an die Behörde zu leisten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40146655","since":"2012-12-22","amended_by":"BGBl. II Nr. 472/2012"} -->
@@ -220,16 +220,16 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 § 5. Der Antrag auf Erteilung oder Ausdehnung einer Lenkberechtigung ist mit einem Formblatt, das die in der Anlage 2 dargestellten Textblöcke enthält, einzubringen, der Antrag auf Umschreibung oder Verlängerung einer Lenkberechtigung, der Antrag auf Ausstellung eines neuen Führerscheines gemäß § 15 FSG oder der Antrag auf Eintragung des Zahlencodes 111 ist mit einem Formblatt, das die in der Anlage 3 dargestellten Textblöcke enthält, einzubringen. Der Antragsteller hat die von ihm auszufüllenden Rubriken dieses Formblattes vollständig und wahrheitsgetreu auszufüllen. Bei der Erteilung oder Ausdehnung einer Lenkberechtigung ist eine Anfrage an den Zentralnachweis für Lenkberechtigungen (§ 78 Abs. 2 KFG 1967) gemäß § 41 Abs. 4 letzter Satz FSG nicht mehr zu stellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40200876","since":"2018-10-01","amended_by":"BGBl. II Nr. 58/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40216788","since":"2019-09-01","amended_by":"BGBl. II Nr. 227/2019"} -->
 
 **Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen**
 § 6. (1) Die Unterweisung in lebensrettenden Sofortmaßnahmen hat den Bewerbern um eine Lenkberechtigung für alle Klassen mit Ausnahme der Klasse AM und D(DE) durch theoretische Unterweisung von mindestens einer Stunde und praktischen Übungen von mindestens vier Stunden die Grundzüge der Erstversorgung von Unfallverletzten im Straßenverkehr zu vermitteln; die Gesamtdauer der Unterweisung in lebensrettenden Sofortmaßnahmen darf jedoch sechs Stunden nicht unterschreiten. Sie hat folgende Sachgebiete zu umfassen:
-- 1. Bergung aus akuter Gefahr,
-- 2. Lagerung,
-- 3. Maßnahmen bei Atemstillstand,
-- 4. Maßnahmen bei Herzstillstand,
-- 5. Maßnahmen bei Blutungen,
-- 6. Schockbekämpfung.
+- 1. Sicherheit und Selbstschutz,
+- 2. Rettung aus akuter Gefahr,
+- 3. Notruf,
+- 4. Wiederbelebung (inklusive Defibrillation),
+- 5. Blutstillung,
+- 6. Betreuung bis zum Eintreffen des Rettungsdienstes.
 (1a) Die theoretische Unterweisung im Ausmaß von höchstens zwei Stunden kann durch Absolvieren eines computerunterstützten E-learning-Programmes ersetzt werden, mit dem alle wesentlichen Inhalte der theoretischen Unterweisung behandelt werden. Dieses E-learning Programm hat sicherzustellen, dass folgende Kriterien eingehalten werden:
 - 1. eine Identitätskontrolle durch eine entsprechend dem Stand der Technik anerkannte elektronische Authentifizierung oder Identifikation (2-Faktor-Authentifizierung, Bürgerkarte oä), mit der sichergestellt wird, dass der Bewerber persönlich das Programm durchgearbeitet hat,
 - 2. eine nachvollziehbare Dokumentation, dass das Programm vollständig durchgearbeitet wurde und
@@ -241,7 +241,7 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 - 4. einer Ärztekammer,
 - 5. des Rettungs- oder Krankenbeförderungsdienstes einer Gebietskörperschaft,
 - 6. der Johanniter-Unfall-Hilfe in Österreich,
-- 7. des Grünen Kreuzes – österreichweiter eigenständiger Rettungs-, Krankentransport und Sanitätshilfsdienst,
+(Anm.: Z 7 aufgehoben durch Z 3, BGBl. II Nr. 227/2019)
 - 8. sonstiger Einrichtungen, denen gemäß § 45 des Bundesgesetzes über die Ausbildung, Tätigkeiten und Beruf der Sanitäter – SanG, BGBl. I Nr. 30/2002, das Modul zur Ausbildung zum Rettungssanitäter bewilligt wurde.
 (3) Die Bescheinigung gemäß Abs. 2 hat zu enthalten:
 - 1. Vor- und Zuname sowie Geburtsdatum des Unterwiesenen,
@@ -269,10 +269,10 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 - 15. eine Bescheinigung über die Absolvierung der „Erste Hilfe Ausbildung“ gemäß den „Erste Hilfe Ausbildungsrichtlinien“ der Österreichischen Wasserrettung.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40191226","since":"2017-02-07","amended_by":"BGBl. II Nr. 46/2017"} -->
+<!-- {"label":"§ 6a","id":"NOR40216789","since":"2019-09-01","amended_by":"BGBl. II Nr. 227/2019"} -->
 
 **Praktische Ausbildung zum Erwerb der Lenkberechtigungsklasse A2 und A im stufenweisen Zugang (§ 18a Abs. 1 und 2)**
-§ 6a. (1) Die praktische Ausbildung gemäß § 18a Abs. 1 Z 2 und § 18a Abs. 2 Z 2 FSG hat aus allen im Prüfungsprotokoll für die praktische Fahrprüfung für die Klassen A1, A2 und A angeführten Themenbereichen und Übungen zu bestehen und umfasst sieben Unterrichtseinheiten zu je 50 Minuten. Drei Unterrichtseinheiten entfallen auf Übungen im verkehrsfreien Raum und vier Unterrichtseinheiten auf Fahrten im Verkehr, wobei die Verschiebung von einer Unterrichtseinheit in die eine oder andere Richtung zulässig ist. Die Übungen im verkehrsfreien Raum haben in Gruppen von maximal zehn Personen, die Fahrten im Verkehr in Gruppen von maximal zwei Personen stattzufinden. Jeder Teilnehmer muss während der gesamten Dauer der praktischen Ausbildung über ein Motorrad der Lenkberechtigungsklasse verfügen, die er erwerben möchte und zu dessen Lenken die Lenkberechtigung der jeweils niedrigeren Klasse nicht berechtigt. Bei den Fahrten im Verkehr hat der Fahrlehrer oder Instruktor die Kandidaten auf einem einspurigen Kraftfahrzeug zu begleiten.
+§ 6a. (1) Die praktische Ausbildung gemäß § 18a Abs. 1 Z 2 und § 18a Abs. 2 Z 2 FSG hat aus allen im Prüfungsprotokoll für die praktische Fahrprüfung für die Klassen A1, A2 und A angeführten Themenbereichen und Übungen zu bestehen und umfasst sieben Unterrichtseinheiten zu je 50 Minuten. Drei Unterrichtseinheiten entfallen auf Übungen im verkehrsfreien Raum und vier Unterrichtseinheiten auf Fahrten im Verkehr, wobei die Verschiebung von einer Unterrichtseinheit in die eine oder andere Richtung zulässig ist. Die Übungen im verkehrsfreien Raum haben in Gruppen von maximal zehn Personen, die Fahrten im Verkehr in Gruppen von maximal zwei Personen stattzufinden. Jeder Teilnehmer muss während der gesamten Dauer der praktischen Ausbildung über ein Motorrad der Lenkberechtigungsklasse verfügen, die er erwerben möchte und zu dessen Lenken die Lenkberechtigung der jeweils niedrigeren Klasse nicht berechtigt. Bei den Fahrten im Verkehr hat der Fahrlehrer oder Instruktor die Kandidaten auf einem einspurigen Kraftfahrzeug zu begleiten. Die gesamte Ausbildung in der Dauer von sieben Unterrichtseinheiten darf an einem Tag durchgeführt werden.
 (2) Die in Abs. 1 genannte praktische Ausbildung hat in Fahrschulen oder in Vereinen von Kraftfahrzeugbesitzern, die Mitglieder des Kraftfahrbeirates sind, stattzufinden und ist von einem Fahrlehrer für die Klasse A oder einem besonders geeigneten Instruktor für die Klasse A gemäß § 4a Abs. 6 FSG durchzuführen. Nach Absolvierung der praktischen Ausbildung ist von der durchführenden Stelle eine Bestätigung auszustellen.
 (3) Die Instruktoren haben während der praktischen Ausbildung eine Bestätigung der Feststellung ihrer Eignung gemäß § 4a Abs. 6 FSG der durchführenden Stelle mitzuführen. Diese hat zu enthalten:
 - 1. die Bezeichnung der durchführenden Stelle,
@@ -282,10 +282,10 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 (5) Über die praktische Ausbildung sind Aufzeichnungen unter sinngemäßer Anwendung des § 64b Abs. 8 bis 8b KDV 1967 zu führen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40146661","since":"2012-12-22","amended_by":"BGBl. II Nr. 472/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40216790","since":"2019-09-01","amended_by":"BGBl. II Nr. 227/2019"} -->
 
 **Berechtigung zum Lenken von Krafträdern mit einer Lenkberechtigung für die Klasse B**
-§ 7. (1) Einem Antrag auf Eintragung des Zahlencodes 111 gemäß § 3 Abs. 5 sind Bestätigungen beizulegen, dass der Antragsteller in einem Ausmaß von insgesamt sechs Unterrichtseinheiten praktische Fahrübungen gemäß Abs. 2 auf Krafträdern mit einem Hubraum von nicht mehr als 125 ccm und einer Motorleistung von nicht mehr als 11 kW durchgeführt hat. Diese Fahrübungen können in Fahrschulen und bei Vereinen von Kraftfahrzeugbesitzern, die Mitglieder des Kraftfahrbeirates sind, durchgeführt werden. Fahrübungen auf Straßen mit öffentlichem Verkehr dürfen jedoch nur unter Anleitung eines Fahrlehrers durchgeführt werden.
+§ 7. (1) Einem Antrag auf Eintragung des Zahlencodes 111 gemäß § 3 Abs. 5 sind Bestätigungen beizulegen, dass der Antragsteller in einem Ausmaß von insgesamt sechs Unterrichtseinheiten praktische Fahrübungen gemäß Abs. 2 auf Krafträdern mit einem Hubraum von nicht mehr als 125 ccm und einer Motorleistung von nicht mehr als 11 kW durchgeführt hat. Dabei können einige dieser Unterrichtseinheiten auch auf Krafträdern mit höheren technischen Werten absolviert werden, zumindest eine Unterrichtseinheit hat jedoch auf einem Kraftrad mit einem Hubraum von nicht mehr als 125 ccm und einer Motorleistung von nicht mehr als 11 kW zu erfolgen. Einem Bewerber um eine Berechtigung gemäß § 2 Abs. 1 Z 5 lit. c FSG der im Rahmen einer Ausbildung zum Erwerb der Lenkberechtigung für die Klassen A2 oder A praktische Unterrichtseinheiten absolviert hat, sind diese Ausbildungsteile anzurechnen, wenn die letzte absolvierte Unterrichtseinheit nicht länger als 18 Monate zurückliegt. Diese Fahrübungen können in Fahrschulen und bei Vereinen von Kraftfahrzeugbesitzern, die Mitglieder des Kraftfahrbeirates sind, durchgeführt werden. Fahrübungen auf Straßen mit öffentlichem Verkehr dürfen jedoch nur unter Anleitung eines Fahrlehrers durchgeführt werden. Die gesamte Ausbildung in der Dauer von sechs Unterrichtseinheiten darf an einem Tag durchgeführt werden.
 (2) Die praktischen Fahrübungen müssen insbesondere folgende Übungen beinhalten:
 - 1. aus dem Stand mit dem Motorrad eine enge Rechtskurve fahren;
 - 2. einen etwa acht Schritte durchmessenden Kreis fahren, wobei richtige Blickführung und gleichmäßiges Gasgeben Voraussetzung sind;
@@ -329,16 +329,16 @@ Die in Z 1 und 2 genannten Voraussetzungen sind von der in Abs. 2 genannten jewe
 (4) Wurde einer Person mit Wohnsitz (§ 5 Abs. 1 Z 1 FSG) in Österreich vor In-Kraft-Treten des FSG auf Grund einer im EWR erteilten Lenkberechtigung ein österreichischer Führerschein ausgestellt, der jedoch nicht alle Klassen der ausländischen Lenkberechtigung umfasst, so kann diese Person beantragen, dass ihr ein neuer Führerschein ausgestellt wird, der auch diese im alten österreichischen Führerschein nicht eingetragenen Klassen des ausländischen Führerscheines umfasst, sofern die Gültigkeit dieser ausländischen Lenkberechtigung nicht bereits abgelaufen ist. Die Fristberechnung gemäß § 15 Abs. 3 zweiter Satz FSG ist zu beachten. Lenkberechtigungen der Klassen C(C1), CE(C1E), D(D1) und DE(D1E) sind jedoch auf fünf Jahre, ab dem vollendeten 60. Lebensjahr nur mehr auf zwei Jahre, gerechnet ab dem Datum der Erteilung, zu befristen. Für diese Neuausstellung eines Führerscheines sind sowohl der bisherige österreichische Führerschein als auch der nationale Führerschein, sofern er dem Antragsteller überlassen wurde, der Behörde abzuliefern.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40198619","since":"2017-10-25","amended_by":"BGBl. II Nr. 282/2017"} -->
+<!-- {"label":"§ 9","id":"NOR40216791","since":"2019-09-01","amended_by":"BGBl. II Nr. 227/2019"} -->
 
 **Gleichwertigkeit von Nicht-EWR-Führerscheinen**
 § 9. (1) Die Lenkberechtigung folgender Nicht-EWR-Staaten gilt gemäß § 23 Abs. 3 Z 5 FSG als unter den gleichen Voraussetzungen erteilt wie in Österreich:
-- 1. für alle Klassen: Andorra, Guernsey, Insel Man, Japan, Jersey, Monaco, San Marino, Schweiz, Serbien;
+- 1. für alle Klassen: Andorra, Guernsey, Insel Man, Japan, Jersey, Monaco, Montenegro, San Marino, Schweiz, Serbien;
 - 2. für die Klasse B: Australien, Bosnien-Herzegowina, Hong Kong, Israel, Kanada, Makedonien, Neuseeland, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Vereinigte Arabische Emirate, Vereinigte Staaten von Amerika.
 (2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. In besonders berücksichtigungswürdigen Fällen kann von der Übermittlung der Führerscheine abgesehen werden. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk „gilt nicht in Österreich“ anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Wohnsitzes (§ 5 Abs. 1 Z 1 FSG) diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40198623","since":"2019-03-01","amended_by":"BGBl. II Nr. 282/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40216792","since":"2019-09-01","amended_by":"BGBl. II Nr. 227/2019"} -->
 
 **4. Abschnitt**
 **Lenkberechtigung für die Klasse AM**
@@ -350,15 +350,16 @@ Die in Z 1 und 2 genannten Voraussetzungen sind von der in Abs. 2 genannten jewe
 - 1.3. ausgewählte verkehrsrechtliche Vorschriften, wie insbesondere Vertrauensgrundsatz, Verkehrsunfälle, Fahrregeln, bevorzugte Straßenbenützer, Arm- und Lichtzeichen, Verkehrsleiteinrichtungen, allgemeine Vorschriften über den Fahrzeugverkehr, besondere Vorschriften über den Verkehr mit Motorfahrrädern, Fußgängerverkehr (Fußgängerzone, Wohnstraße), Eisenbahnkreuzungen, Berechtigung zum Lenken von Kraftfahrzeugen, Sondervorschriften für Krafträder, Pflichten des Lenkers, Verwendungspflicht für Sturzhelm, Fahrdynamik einspuriger Kraftfahrzeuge;
 - 2. Grundkenntnisse über Verhalten in konkreten Situationen, Erkennen und Vermeiden von Gefahren, Partnerkunde, Risikokompetenz gemäß Anlage 10a Z 2 Abschnitt 1.15 der KDV 1967 sowie
 - 3. spezifische Problemkreise der Altersgruppe der 15- und 16jährigen, wie Alkohol, Drogen, Freizeitverhalten mit Fahrzeugen (Gruppenverhalten), technische Manipulation am Fahrzeug und rechtliche Folgen, Unfallrisiko und Unfallverhalten von Jugendlichen, Umweltverhalten.
-(2) Die Kenntnisse sind im Rahmen einer Prüfung nachzuweisen. Die Prüfung hat an Hand der vom Bundesministerium für Verkehr, Innovation und Technologie genehmigten Prüfungsunterlagen in IT-unterstützer Form zu erfolgen. Die in Abs. 4 genannte Person hat sich im Prüfungssystem mittels elektronischer Signatur anzumelden. Die Prüfung ist unter Aufsicht der Fahrschule, des ausbildenden Vereines der Kraftfahrzeuglenker oder der Schule von einer der in Abs. 4 genannten Personen abzuhalten. Die Kenntnisse gelten als ausreichend, wenn zumindest 80 vH der Fragen richtig beantwortet werden. Eine Wiederholung der Prüfung darf frühestens in zwei Wochen erfolgen. Bei nachgewiesenen Manipulationen und/oder unzulässigen Unterstützungen des Kandidaten durch die die Aufsicht führende Person hat die Behörde dieser Person für mindestens zwei Jahre die Durchführung der Aufsichtstätigkeit zu untersagen.
+(2) Die Kenntnisse sind im Rahmen einer Prüfung nachzuweisen. Die Prüfung hat an Hand der vom Bundesministerium für Verkehr, Innovation und Technologie genehmigten Prüfungsunterlagen in IT-unterstützer Form zu erfolgen. Die in Abs. 4 zweiter Satz genannte Person hat sich im Prüfungssystem mittels elektronischer Signatur anzumelden. Die Prüfung ist unter Aufsicht der Fahrschule, des ausbildenden Vereines der Kraftfahrzeuglenker oder der Schule von einer der in Abs. 4 zweiter Satz genannten Personen abzuhalten. Die Kenntnisse gelten als ausreichend, wenn zumindest 80 vH der Fragen richtig beantwortet werden. Eine Wiederholung der Prüfung darf frühestens in zwei Wochen erfolgen. Bei nachgewiesenen Manipulationen und/oder unzulässigen Unterstützungen des Kandidaten durch die die Aufsicht führende Person hat die Behörde dieser Person für mindestens zwei Jahre die Durchführung der Aufsichtstätigkeit zu untersagen.
 (3) Die Prüfung ist in Räumlichkeiten abzunehmen, die einen ordnungsgemäßen und störungsfreien Prüfungsablauf gewährleisten.
-(4) Die theoretische Ausbildung gemäß § 18 Abs. 1 Z 2 FSG und die Aufsicht im Rahmen der Prüfung darf nur von folgenden Personen vorgenommen werden:
+(4) Die theoretische Ausbildung gemäß § 18 Abs. 1 Z 2 FSG darf nur von folgenden Personen vorgenommen werden:
 - 1. Sachverständige gemäß § 34a FSG,
 - 2. Besitzer einer Fahrschullehrerberechtigung,
 - 2a. Instruktoren gemäß § 4a Abs. 6 FSG,
 - 3. Lehrer, die das einwöchige Seminar für die unverbindliche Übung bzw. für den Schulversuch „Vorbereitung auf die motorisierte Teilnahme am Straßenverkehr in der 9. Schulstufe“ erfolgreich absolviert haben und den entsprechenden Unterricht erteilen,
 - 4. Personen mit mindestens dreijähriger Erfahrung in der Verkehrssicherheitsarbeit oder Jugendarbeit, die in den Bereichen Rechtskunde, Sicherheits- und Gefahrenlehre und psychologische Situationen des Jugendlichen besonders unterwiesen worden sind, wenn sie bei einer zur Abnahme der Prüfung befugten Stelle tätig sind oder
 - 5. Organe der Straßenaufsicht, insbesondere der Bundessicherheitswache und der Bundesgendarmerie, mit besonderen Erfahrungen bei der Vollziehung verkehrsrechtlicher Vorschriften sowie in der Verkehrssicherheitsarbeit oder Jugendarbeit.
+Die Aufsicht im Rahmen der Prüfung darf nur von geeignetem Personal der jeweiligen Stelle, die die Prüfung abnimmt, durchgeführt werden.
 (5) Die ausbildende Stelle hat Aufzeichnungen über die praktische Ausbildung gemäß § 18 Abs. 1 Z 4 und 5 FSG mittels der in Anlage 10h und 10i KDV 1967 enthaltenen Formulare zu führen. Die ausbildende Stelle hat die Aufzeichnungen über die Ausbildung und Prüfung von Bewerbern um eine Lenkberechtigung für die Klasse AM drei Jahre lang aufzubewahren und auf Verlangen der Behörde zur Einsichtnahme vorzulegen.
 (6) Die in § 18 Abs. 1 Z 2 bis 4 FSG genannten Ausbildungsschritte sind vor der in Z 5 genannten Schulung zu absolvieren. Nach der in § 18 Abs. 1 Z 4 FSG genannten Ausbildung ist der in § 18 Abs. 1 Z 6 FSG genannte Nachweis der Fahrzeugbeherrschung dem Kandidaten schriftlich zu bestätigen, erst danach darf die in § 18 Abs. 1 Z 5 FSG genannte Ausbildung durchgeführt werden. Kann diese Bestätigung für den Kandidaten nicht ausgestellt werden, ist die in § 18 Abs.1 Z 4 FSG genannte Ausbildung erneut zu absolvieren. Jeder Kandidat muss während der gesamten Dauer der praktischen Ausbildung gemäß § 18 Abs. 1 Z 4 und 5 FSG über ein Fahrzeug der Fahrzeugkategorie verfügen, für das er die Berechtigung erwerben möchte.
 
@@ -561,7 +562,7 @@ Der praktische Teil hat zwei Unterrichtseinheiten zu umfassen und hat die richti
 Diese Stellen haben über geeignete Vortragende, geeignete Kursräume und entsprechendes Lehrmaterial zu verfügen.
 
 ## § 13f
-<!-- {"label":"§ 13f","id":"NOR40191229","since":"2017-02-07","amended_by":"BGBl. II Nr. 46/2017"} -->
+<!-- {"label":"§ 13f","id":"NOR40216793","since":"2019-09-01","amended_by":"BGBl. II Nr. 227/2019"} -->
 
 **Anordnung besonderer Maßnahmen**
 § 13f. (1) Für die in § 30a Abs. 2 FSG genannten Delikte sind von der Behörde besondere Maßnahmen wie folgt anzuordnen:
@@ -569,7 +570,7 @@ Diese Stellen haben über geeignete Vortragende, geeignete Kursräume und entspr
 - 1a. bei Delikten gemäß § 30a Abs. 2 Z 13 FSG einen Kurs über geeignete Maßnahmen zur Kindersicherung;
 - 2. bei Delikten gemäß § 30a Abs. 2 Z 4, 6, 7 und 11 FSG eine Perfektionsfahrt gemäß § 13a, bei Delikten gemäß § 30a Abs. 2 Z 4, 6 und 7 FSG kann anstelle der Perfektionsfahrt ein Fahrsicherheitstraining angeordnet werden, wenn die Deliktsbegehung auf mangelnde Fahrzeugbeherrschung zurückzuführen ist;
 - 3. bei Delikten gemäß § 30a Abs. 2 Z 9, 10 und 12 FSG, bei letzterem sofern ein Kraftfahrzeug mit nicht entsprechend gesicherter Beladung gelenkt wurde, einen Vortrag oder ein Seminar über geeignete Ladungssicherung gemäß § 13e Abs. 2, bei Delikten gemäß § 30a Abs. 2 Z 12 FSG, sofern ein Kraftfahrzeug gelenkt wurde, dessen technischer Zustand eine Gefährdung der Verkehrssicherheit darstellt, ein Fahrsicherheitstraining gemäß § 13b oder, wenn vor Fahrtantritt keine Fahrzeugkontrolle durchgeführt worden ist, eine Perfektionsfahrt gemäß § 13a;
-- 4. bei Delikten gemäß § 30a Abs. 2 Z 8 FSG eine Nachschulung gemäß § 4a FSG-NV.
+- 4. bei Delikten gemäß § 30a Abs. 2 Z 8 und 8a FSG eine Nachschulung gemäß § 4a FSG-NV.
 (2) Liegen der Anordnung der besonderen Maßnahme verschiedene Delikte zugrunde, die in unterschiedlichen Ziffern gemäß Abs. 1 enthalten sind, so hat die Behörde die besondere Maßnahme nach dem Delikt anzuordnen, welches in Abs. 1 unter der niedrigeren Ziffer genannt ist. Liegen der Anordnung der besonderen Maßnahme verschiedene Delikte zugrunde, die in derselben Ziffer gemäß Abs. 1 enthalten sind und jeweils unterschiedliche Maßnahmen nach sich ziehen würden, so richtet sich die Maßnahme nach dem später begangenen Delikt.
 
 ## § 14
