@@ -97,7 +97,7 @@ language_status: "official"
 (4) An Kollegs für wirtschaftliche Berufe, ausgenommen die Fachrichtung „Kommunikations- und Mediendesign“, beginnen die Hauptferien für Studierende des 2. Semesters am 1. Juni.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40194204","since":"2018-09-01","amended_by":"BGBl. II Nr. 178/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40194205","since":"2019-09-01","amended_by":"BGBl. II Nr. 178/2017"} -->
 
 **Sonderbestimmungen für die höheren land- und forstwirtschaftlichen Lehranstalten**
 § 10. (1) Für die höheren land- und forstwirtschaftlichen Lehranstalten gelten hinsichtlich des Schuljahres folgende Sonderbestimmungen:
@@ -108,8 +108,9 @@ language_status: "official"
   - b) „Landwirtschaft und Ernährung“ fünf Wochen sowie
   - c) „Garten- und Landschaftsgestaltung“, „Gartenbau“ und „Forstwirtschaft“ sechs Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 - 4. Für die Schüler der IV. Jahrgänge beginnt das Unterrichtsjahr in den Fachrichtungen
-  - a) „Landwirtschaft“ und „Landtechnik“ sechs Wochen sowie
-  - b) „Wein- und Obstbau“ und „Land- und Ernährungswirtschaft“ fünf Wochen
+  - a) „Landwirtschaft“, „Landtechnik“ und „Umwelt- und Ressourcenmanagement“ sechs Wochen,
+  - b) „Wein- und Obstbau“ acht Wochen sowie
+  - c) „Landwirtschaft und Ernährung“ fünf Wochen
 nach dem im Schulzeitgesetz 1985 geregelten Beginn des Schuljahres.
 - 5. Für die Schüler der IV. Jahrgänge endet das Unterrichtsjahr in den Fachrichtungen
   - a) „Garten- und Landschaftsgestaltung“ und „Gartenbau“ zwei Wochen sowie
