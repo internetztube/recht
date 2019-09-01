@@ -362,7 +362,7 @@ an Dienstleistung entfallen.
 
 **Dienstzulagen für bestimmte Funktionen**
 § 19. (1) Einer Landesvertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
-(Anm.: Z 1 tritt mit 1.9.2019 in Kraft)
+- 1. Mentoring (§ 6),
 - 2. Schülerberatung (Abs. 2),
 - 3. Berufsorientierungskoordination (Abs. 3),
 - 4. Lerndesign Neue Mittelschule (Abs. 4),
@@ -374,11 +374,14 @@ an Dienstleistung entfallen.
 (5) Eine Betrauung mit der Funktion Sonder- und Heilpädagogik liegt vor, wenn die Vertragslehrperson zu Unterrichtstätigkeiten in Bezug auf Schülerinnen und Schüler mit sonderpädagogischem Förderbedarf oder von körper- und sinnesbehinderten Schülerinnen und Schülern herangezogen wird.
 (6) Eine Betrauung mit der Funktion Praxisschulunterricht liegt vor, wenn die Vertragslehrperson an einer Praxisschule (außerhalb von Blockpraktika) zur Erteilung praxisschulmäßigen Unterrichts im Umfang von mindestens zwei Halbtagen je Woche herangezogen wird. Sollten zu wenige Vertragslehrpersonen zur Verfügung stehen, kann diese Dienstzulage auch für einen Halbtag je Woche gewährt werden, wobei der zustehende Betrag gemäß Abs. 9 in diesen Fällen zu halbieren ist.
 (7) Die Anzahl der Vertragslehrpersonen, die an der Schule mit der Funktion Schülerberatung (Abs. 2), Berufsorientierungskoordination (Abs. 3) und Lerndesign Neue Mittelschule (Abs. 4) betraut werden dürfen, ist unter Bedachtnahme auf die Zahl der zu betreuenden Schülerinnen und Schüler und auf mit entsprechenden Aufgaben betraute Lehrkräfte, die den Bestimmungen dieses Abschnittes nicht unterliegen, durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
-(Anm.: Abs. 8 tritt mit 1.9.2019 in Kraft)
+(8) Die Dienstzulage gemäß Abs. 1 Z 1 beträgt für die Betreuung
+- 1. einer Landesvertragslehrperson in der Induktionsphase 101,3 €,
+- 2. von zwei Landesvertragslehrpersonen in der Induktionsphase 134,8 € und
+- 3. von drei Landesvertragslehrpersonen in der Induktionsphase 168,3 €.
 (9) Die Dienstzulage gemäß Abs. 1 Z 2 bis 6 beträgt jeweils 168,3 €.
 (10) Landesvertragslehrpersonen, auf die § 8 Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 336,7 €, ab einer Funktionsdauer von fünf Jahren in Höhe von 505,1 €.
 (10a) Einer Vertragslehrperson, die nach § 9 Abs. 4c oder 4d mit der Funktion Fachinspektion betraut ist, gebührt nach Maßgabe der eingerichteten Planstelle eine Dienstzulage und eine Vergütung. Für die Bemessung der Höhe der Dienstzulage und der Vergütung findet § 168 GehG Anwendung.
-(11) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 bis 4 und gemäß Abs. 10 ist § 21 Abs. 1 VBG nicht anzuwenden.
+(11) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 bis 5 und gemäß Abs. 10 ist § 21 Abs. 1 VBG nicht anzuwenden. Wird die Landesvertragslehrperson nur mit einem Teil ihrer Unterrichtsverpflichtung in der Spezialfunktion „Sonder- und Heilpädagogik“ verwendet, so gebührt die Dienstzulage gemäß Abs. 1 Z 5 entsprechend dem Anteil der Verwendung im Bereich Sonder- und Heilpädagogik an der Unterrichtsverpflichtung.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40211721","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
