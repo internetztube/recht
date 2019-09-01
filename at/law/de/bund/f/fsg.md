@@ -274,7 +274,7 @@ Der Bewerber um eine Lenkberechtigung hat den Antrag auf Erteilung einer Lenkber
 - 3. die theoretische Fahrprüfung darf frühestens mit Vollendung des 17. Lebensjahres, die praktische Fahrprüfung frühestens vier Monate vor Vollendung des 18. Lebensjahres abgelegt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40172237","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
+<!-- {"label":"§ 7","id":"NOR40216160","since":"2019-09-01","amended_by":"BGBl. I Nr. 76/2019"} -->
 
 **Verkehrszuverlässigkeit**
 § 7. (1) Als verkehrszuverlässig gilt eine Person, wenn nicht auf Grund erwiesener bestimmter Tatsachen (Abs. 3) und ihrer Wertung (Abs. 4) angenommen werden muss, dass sie wegen ihrer Sinnesart beim Lenken von Kraftfahrzeugen
@@ -302,8 +302,8 @@ Der Bewerber um eine Lenkberechtigung hat den Antrag auf Erteilung einer Lenkber
 (4) Für die Wertung der in Abs. 1 genannten und in Abs. 3 beispielsweise angeführten Tatsachen sind deren Verwerflichkeit, die Gefährlichkeit der Verhältnisse, unter denen sie begangen wurden, die seither verstrichene Zeit und das Verhalten während dieser Zeit maßgebend, wobei bei den in Abs. 3 Z 14 und 15 genannten bestimmten Tatsachen die seither verstrichene Zeit und das Verhalten während dieser Zeit nicht zu berücksichtigen ist.
 (5) Strafbare Handlungen gelten jedoch dann nicht als bestimmte Tatsachen im Sinne des Abs. 1, wenn die strafbare Handlung vor mehr als fünf Jahren begangen wurde. Für die Frage der Wertung bestimmter Tatsachen gemäß Abs. 3 sind jedoch strafbare Handlungen auch dann heranzuziehen, wenn sie vor mehr als fünf Jahren begangen wurden.
 (6) Für die Beurteilung, ob eine strafbare Handlung gemäß Abs. 3 Z 6 lit. b, 7, 9 letzter Fall oder 13 wiederholt begangen wurde, sind vorher begangene Handlungen der gleichen Art selbst dann heranzuziehen, wenn sie bereits einmal zur Begründung des Mangels der Verkehrszuverlässigkeit herangezogen worden sind, es sei denn, die zuletzt begangene Tat liegt länger als zehn Jahre zurück. Die Auflage der ärztlichen Kontrolluntersuchungen gemäß Abs. 3 Z 12 gilt als nicht eingehalten, wenn der Befund oder das ärztliche Gutachten nicht innerhalb einer Woche nach Ablauf der festgesetzten Frist der Behörde vorgelegt wird.
-(7) Wurde ein Verstoß gegen Auflagen gemäß Abs. 3 Z 12 begangen, so hat die Behörde, in deren Sprengel die Übertretung begangen wurde, die Wohnsitzbehörde unverzüglich von diesem Umstand zu verständigen.
-(8) Die Verkehrszuverlässigkeit ist von der das Verfahren führenden Behörde zu beurteilen. Zu diesem Zweck hat – außer bei der Lenkberechtigungsklasse AM – diese Behörde in den Fällen der Erteilung oder Ausdehnung der Lenkberechtigung bei der Wohnsitzbehörde anzufragen, ob und gegebenenfalls welche Delikte für diesen Antragsteller vorliegen.
+(7) Im Fall des Vorliegens einer oder mehrerer der in Abs. 3 Z 1 bis 13 genannten Übertretungen oder Verstöße hat die Behörde, in deren Sprengel die Übertretung oder der Verstoß begangen wurde, die Wohnsitzbehörde unverzüglich von diesem Umstand zu verständigen. Die Wohnsitzbehörde hat eine Eintragung im Führerscheinregister vorzunehmen. Wenn sich ergibt, dass eine solche Eintragung zu Unrecht erfolgte, so ist diese Eintragung unverzüglich zu löschen. Bei den in Abs. 3 Z 6 lit. b, 7, 9 (im Hinblick auf § 83 StGB) und 13 genannten bestimmten Tatsachen hat die Verständigung für jede einzelne angezeigte Tat zu erfolgen.
+(8) Die Verkehrszuverlässigkeit ist von der das Verfahren führenden Behörde zu beurteilen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40172238","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
@@ -357,7 +357,7 @@ Ein gesonderter physischer Nachweis über die Absolvierung der theoretischen Aus
 Ist die Lenkberechtigung durch eine Entziehungsdauer von mehr als 18 Monaten erloschen oder sind seit dem Erlöschen der Lenkberechtigung durch Fristablauf oder Verzicht mehr als 18 Monate vergangen und wird die Wiedererteilung der Lenkberechtigung für die gleiche Klasse beantragt, so hat die Behörde von einer theoretischen Prüfung abzusehen, wenn nicht auf Grund konkreter Bedenken anzunehmen ist, dass der Antragsteller nicht mehr ausreichende theoretische Kenntnisse besitzt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40129851","since":"2013-01-19","amended_by":"BGBl. I Nr. 61/2011"} -->
+<!-- {"label":"§ 11","id":"NOR40216161","since":"2019-09-01","amended_by":"BGBl. I Nr. 76/2019"} -->
 
 **Fahrprüfung**
 § 11. (1) Die Fahrprüfung hat aus einer automationsunterstützten theoretischen und einer praktischen Prüfung zu bestehen.
@@ -378,7 +378,11 @@ Ist die Lenkberechtigung durch eine Entziehungsdauer von mehr als 18 Monaten erl
 - 3. eine Prüfungsfahrt auch auf Straßen mit starkem Verkehr von mindestens 25 Minuten für die Klassen A1, A2, A, B und BE und von mindestens 45 Minuten für die Klassen C(C1), CE(C1E), D(D1), DE(D1E).
 (4a) Kandidaten für die Fahrprüfung für die Klasse C(C1) und/oder D(D1), die die Grundqualifikation gemäß § 19a Abs. 1 Güterbeförderungsgesetz 1995 – GütbefG, BGBl. Nr. 593/1995 idF BGBl. I Nr. 153/2006, § 14b Abs. 1 Gelegenheitsverkehrs-Gesetz 1996 – GelverkG, BGBl. Nr. 112/1996 idF BGBl. I Nr. 153/2006 oder § 44b Abs. 1 Kraftfahrliniengesetz – KflG, BGBl. I Nr. 203/1999 idF BGBl. I Nr. 153/2006 erwerben wollen, können beantragen, dass die in Abs. 4 Z 3 genannte Prüfungsfahrt um 45 Minuten auf insgesamt mindestens 90 Minuten ausgedehnt wird. Bei dieser Prüfungsfahrt ist das rationelle Fahrverhalten und die Einhaltung der Verkehrssicherheit zu bewerten und hat das Fahren auf Straßen sowohl innerhalb als auch außerhalb des Ortsgebietes zu umfassen und soll nach Möglichkeit in Situationen mit unterschiedlicher Verkehrsdichte erfolgen. Dabei gelten die ersten 45 Minuten dieser Prüfungsfahrt als die in Abs. 4 Z 3 genannte Prüfungsfahrt für die Erteilung der Lenkberechtigung der jeweiligen Klasse und ist auch gesondert zu beurteilen. Über das Bestehen der gesamten 90 minütigen Fahrprüfung hat der Fahrprüfer dem Kandidaten eine Bestätigung auszustellen sowie die Eintragung im Führerscheinregister vorzunehmen.
 (5) Nach der Prüfung ist dem Kandidaten bekanntzugeben, ob er die Prüfung bestanden hat. Wenn er die Prüfung nicht bestanden hat, ist ihm die Begründung hiefür bekanntzugeben und, bei Nichtbestehen der praktischen Prüfung, der Durchschlag des Prüfungsprotokolls zu übergeben.
-(6) Wurde einer der beiden Prüfungsteile nicht bestanden, so darf dieser nicht vor Ablauf von zwei Wochen wiederholt werden. Die theoretische Prüfung ist jedenfalls neuerlich abzulegen, wenn die praktische Prüfung nicht innerhalb von 18 Monaten nach Bestehen der theoretischen Prüfung bestanden wurde.
+(6) Wurde einer der beiden Prüfungsteile nicht bestanden, so darf dieser nicht vor Ablauf von zwei Wochen wiederholt werden. Die theoretische Prüfung ist jedenfalls neuerlich abzulegen, wenn die praktische Prüfung nicht innerhalb von 18 Monaten nach Bestehen der theoretischen Prüfung bestanden wurde. Kandidaten, die im Rahmen der theoretischen Fahrprüfung
+- 1. unerlaubte technische Hilfsmittel verwenden oder verwendet haben und
+- 2. sich dabei der Unterstützung durch andere nicht im Prüfungsraum befindlicher Personen bedienen und
+- 3. deren theoretische Fahrprüfung aus diesem Grund abgebrochen und/oder negativ bewertet wurde,
+dürfen diese Prüfung nicht vor Ablauf von neun Monaten wiederholen.
 (6a) Der Kandidat hat für die Abnahme der Fahrprüfung eine Prüfungsgebühr zu entrichten. Diese Gebühr fließt der Gebietskörperschaft zu, die den Aufwand der Behörde oder der vom Landeshauptmann bestellten Stelle, der die Prüfungseinteilung obliegt, zu tragen hat. Für Amtshandlungen außerhalb des Amtes im Zuge der Abnahme der Fahrprüfung sind keine Kommissionsgebühren zu entrichten.
 (6b) Die im Zuge des Verfahrens über die Erteilung oder Ausdehnung der Lenkberechtigung angefallenen Kosten inklusive der Prüfungsgebühr für alle beantragten Klassen sind für den Kandidaten auf dem Kostenblatt in übersichtlicher Form darzustellen. Ausgenommen davon sind die Kosten der amtsärztlichen Untersuchung, die direkt anlässlich dieser Untersuchung zu begleichen sind.
 (7) Der Bundesminister für Verkehr, Innovation und Technologie hat nach den Erfordernissen der Verkehrs- und Betriebssicherheit, dem jeweiligen Stand der Technik entsprechend, durch Verordnung die näheren Bestimmungen festzusetzen über:
@@ -455,7 +459,7 @@ Liegt die vom Führerscheinbesitzer angegebene Adresse nicht in Österreich, so 
 - 5. die Vorgangsweise bei der Ausstellung des Führerscheines und des vorläufigen Führerscheines.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40216936","since":"2019-08-01","amended_by":"BGBl. I Nr. 76/2019"} -->
+<!-- {"label":"§ 14","id":"NOR40216937","since":"2019-09-01","amended_by":"BGBl. I Nr. 76/2019"} -->
 
 **Pflichten des Kraftfahrzeuglenkers**
 § 14. (1) Jeder Lenker eines Kraftfahrzeuges hat unbeschadet der Bestimmungen des § 102 Abs. 5 KFG 1967 auf Fahrten mitzuführen
@@ -908,14 +912,14 @@ Der Zeitraum der Erprobung darf fünf Jahre ab dem Inkrafttreten der Verordnung 
 (4) Wurde der Führerschein gemäß § 39 vorläufig abgenommen und nicht wieder ausgefolgt, so ist die Entziehungsdauer ab dem Tag der vorläufigen Abnahme zu berechnen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40172252","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
+<!-- {"label":"§ 30","id":"NOR40216165","since":"2019-09-01","amended_by":"BGBl. I Nr. 76/2019"} -->
 
 **Folgen des Entziehungsverfahrens für Besitzer von ausländischen Lenkberechtigungen und Führerscheinen**
 § 30. (1) Dem Besitzer einer ausländischen EWR- oder Nicht-EWR-Lenkberechtigung, der keinen Wohnsitz (§ 5 Abs. 1 Z 1) in Österreich hat, ist das Recht, von seiner Lenkberechtigung Gebrauch zu machen, abzuerkennen, wenn Gründe für die Entziehung der Lenkberechtigung vorliegen. Die Aberkennung des Rechts, von der Lenkberechtigung Gebrauch zu machen, ist durch ein Lenkverbot unter Anwendung der §§ 24 Abs. 1, 25, 26 und 29 auszusprechen. Für die Aberkennung ist die Behörde zuständig, in deren örtlichem Wirkungsbereich der Führerscheinbesitzer seinen Aufenthalt hat; sie hat den Führerschein abzunehmen und bis zum Ablauf der festgesetzten Frist oder bis zur Ausreise des Besitzers zurückzubehalten. Sofern dies möglich ist, hat die Behörde der Ausstellungsbehörde des Führerscheines die Tatsache der Aberkennung des genannten Rechtes mitzuteilen.
-(2) Einem Besitzer einer ausländischen EWR- oder Nicht-EWR-Lenkberechtigung, der einen Wohnsitz (§ 5 Abs. 1 Z 1) in Österreich hat, hat die Behörde die Lenkberechtigung unter Anwendung der §§ 24 bis 29 zu entziehen. Der eingezogene Führerschein ist der Ausstellungsbehörde zusammen mit einer Sachverhaltsdarstellung zu übermitteln. Nach Ablauf der Entziehungsdauer hat der Betroffene gegebenenfalls im Fall einer EWR-Lenkberechtigung einen Antrag auf Erteilung einer österreichischen Lenkberechtigung zu stellen. Im Fall einer Nicht-EWR-Lenkberechtigung ist auf Antrag eine österreichische Lenkberechtigung gemäß § 23 zu erteilen; wenn die Entziehungsdauer länger als 18 Monate war, ist in beiden Fällen eine österreichische Lenkberechtigung nach Ablegung einer praktischen Fahrprüfung zu erteilen. Die Behörde hat auch die Entziehung der Lenkberechtigung eines anderen EWR- oder eines Nicht-EWR-Staates anzuordnen, wenn eine Person mit Wohnsitz in Österreich eine solche Lenkberechtigung zu einem Zeitpunkt erlangt hat, zu dem in Österreich bereits die Lenkberechtigung wegen mangelnder Verkehrszuverlässigkeit entzogen war. In diesem Fall ist die Lenkberechtigung bis zu jenem Zeitpunkt zu entziehen, zu dem die bereits angeordnete Entziehungsdauer endet. Eine Entziehung der Lenkberechtigung eines anderen EWR-Staates oder eines Nicht-EWR-Staates ist auszusprechen, wenn eine Person eine Lenkberechtigung in diesem Staat zu einem Zeitpunkt erworben hat, zu dem die Person ihren Wohnsitz (§ 5 Abs. 1 Z 1) in Österreich und nicht im Ausstellungsstaat des Führerscheines hatte.
+(2) Einem Besitzer einer ausländischen EWR- oder Nicht-EWR-Lenkberechtigung, der einen Wohnsitz (§ 5 Abs. 1 Z 1) in Österreich hat, hat die Behörde die Lenkberechtigung unter Anwendung der §§ 24 bis 29 zu entziehen. Der Ausstellungsbehörde ist eine Sachverhaltsdarstellung zu übermitteln. Nach Ablauf der Entziehungsdauer hat der Betroffene gegebenenfalls im Fall einer EWR-Lenkberechtigung einen Antrag auf Erteilung einer österreichischen Lenkberechtigung zu stellen. Im Fall einer Nicht-EWR-Lenkberechtigung ist auf Antrag eine österreichische Lenkberechtigung gemäß § 23 zu erteilen; wenn die Entziehungsdauer länger als 18 Monate war, ist in beiden Fällen eine österreichische Lenkberechtigung nach Ablegung einer praktischen Fahrprüfung zu erteilen. Nach Ausstellung des österreichischen Führerscheines ist der ausländische EWR- oder Nicht-EWR-Führerschein an die Ausstellungsbehörde zu übermitteln. Die Behörde hat auch die Entziehung der Lenkberechtigung eines anderen EWR- oder eines Nicht-EWR-Staates anzuordnen, wenn eine Person mit Wohnsitz in Österreich eine solche Lenkberechtigung zu einem Zeitpunkt erlangt hat, zu dem in Österreich bereits die Lenkberechtigung wegen mangelnder Verkehrszuverlässigkeit entzogen war. In diesem Fall ist die Lenkberechtigung bis zu jenem Zeitpunkt zu entziehen, zu dem die bereits angeordnete Entziehungsdauer endet. Eine Entziehung der Lenkberechtigung eines anderen EWR-Staates oder eines Nicht-EWR-Staates ist auszusprechen, wenn eine Person eine Lenkberechtigung in diesem Staat zu einem Zeitpunkt erworben hat, zu dem die Person ihren Wohnsitz (§ 5 Abs. 1 Z 1) in Österreich und nicht im Ausstellungsstaat des Führerscheines hatte.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40172253","since":"2015-07-10","amended_by":"BGBl. I Nr. 74/2015"} -->
+<!-- {"label":"§ 30a","id":"NOR40216166","since":"2019-09-01","amended_by":"BGBl. I Nr. 76/2019"} -->
 
 **6. Abschnitt**
 **Vormerksystem – Maßnahmen gegen Risikolenker**
@@ -930,6 +934,7 @@ Der Zeitraum der Erprobung darf fünf Jahre ab dem Inkrafttreten der Verordnung 
 - 6. Übertretungen des § 19 Abs. 7 i.V.m. Abs. 4 StVO, wenn der Vorrangverletzung die Nichtbeachtung eines Vorschriftszeichens gem. § 52 lit. c Z 24 StVO zu Grunde liegt und dadurch die Lenker anderer Fahrzeuge zu unvermitteltem Bremsen oder zum Ablenken ihrer Fahrzeuge genötigt werden;
 - 7. Übertretungen des § 38 Abs. 5 StVO, wenn dadurch Lenker von Fahrzeugen, für die gem. § 38 Abs. 4 StVO auf Grund grünen Lichts „freie Fahrt“ gilt, zu unvermitteltem Bremsen oder zum Ablenken ihrer Fahrzeuge genötigt werden;
 - 8. Übertretungen des § 46 Abs. 4 lit. d StVO unter Verwendung mehrspuriger Kraftfahrzeuge, wenn damit eine Behinderung von Einsatzfahrzeugen, Fahrzeugen des Straßendienstes, der Straßenaufsicht oder des Pannendienstes verbunden ist;
+- 8a. Übertretungen des § 46 Abs. 6 letzter Halbsatz StVO 1960 unter Verwendung von mehrspurigen Kraftfahrzeugen; wenn jedoch damit eine Behinderung von Einsatzfahrzeugen, Fahrzeugen des Straßendienstes, der Straßenaufsicht oder des Pannendienstes verbunden ist, dann auch unter Verwendung von einspurigen Kraftfahrzeugen;
 - 9. Übertretungen des § 52 lit. a Z 7e StVO in Tunnelanlagen;
 - 10. Übertretungen der Verordnung der Bundesministerin für Verkehr, Innovation und Technologie über Beschränkungen für Beförderungseinheiten mit gefährlichen Gütern beim Befahren von Autobahntunneln, BGBl. II Nr. 395/2001;
 - 11. Übertretungen des § 96 Abs. 1 Z 5 und 6 und des § 99 Abs. 1 Z 1 bis 5 der Eisenbahnkreuzungsverordnung 2012, BGBl. II Nr. 216/2012;
@@ -1137,7 +1142,7 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 § 37a. Wer entgegen der Bestimmung des § 14 Abs. 8 ein Kraftfahrzeug in Betrieb nimmt oder lenkt, begeht eine Verwaltungsübertretung und ist, sofern nicht auch ein Verstoß gegen § 99 Abs. 1 bis 1b StVO 1960 vorliegt, mit einer Geldstrafe von 300 Euro bis 3700 Euro, im Falle ihrer Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen. Bei der Strafbemessung sind auch der Grad der Alkoholisierung und die Häufigkeit der Verstöße zu berücksichtigen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40129874","since":"2013-01-19","amended_by":"BGBl. I Nr. 61/2011"} -->
+<!-- {"label":"§ 38","id":"NOR40216169","since":"2019-09-01","amended_by":"BGBl. I Nr. 76/2019"} -->
 
 **Zwangsmaßnahmen**
 § 38. (1) Die Organe des öffentlichen Sicherheitsdienstes und der Straßenaufsicht sind berechtigt, Personen am Lenken oder an der Inbetriebnahme eines Fahrzeuges zu hindern, wenn diese hiedurch eine Übertretung begehen oder begehen würden:
@@ -1146,7 +1151,8 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (Anm.: Z 2a aufgehoben durch BGBl. I Nr. 61/2011)
 - 3. des § 1 Abs. 5 (Lenken eines dort genannten Kraftfahrzeuges vor Vollendung des dort genannten Mindestalters),
 - 4. des § 14 Abs. 1 Z 1, wenn der Besitz der vorgeschriebenen Lenkberechtigung nicht glaubhaft gemacht werden kann oder wenn die Lenkberechtigung gemäß §§ 24 bis 26 entzogen oder der Führerschein gemäß § 39 vorläufig abgenommen wurde,
-- 5. des § 30 Abs. 1 (Lenken von Kraftfahrzeugen durch einen Besitzer einer ausländischen Lenkberechtigung trotz verhängtem Lenkverbot).
+- 5. des § 30 Abs. 1 (Lenken von Kraftfahrzeugen durch einen Besitzer einer ausländischen Lenkberechtigung trotz verhängtem Lenkverbot),
+- 6. des § 14 Abs. 1a (Nichtbeachtung von Auflagen beim Lenken von Kraftfahrzeugen), wenn durch die Nichtbeachtung von Auflagen die Verkehrssicherheit gefährdet wird.
 (2) Zu diesem Zweck sind erforderlichenfalls, je nach Lage des Falles und Art des Fahrzeuges oder der Beladung, Zwangsmaßnahmen, wie etwa Abnahme der Fahrzeugschlüssel, Absperren oder Einstellen des Fahrzeuges, Anbringen von technischen Sperren und dergleichen anzuwenden. Solche Zwangsmaßnahmen sind unverzüglich aufzuheben, wenn der Grund für ihre Anwendung weggefallen ist oder wenn eine andere Person, bei der keine Hinderungsgründe gegeben sind, beabsichtigt, das Fahrzeug in Betrieb zu nehmen und zu lenken.
 
 ## § 39
