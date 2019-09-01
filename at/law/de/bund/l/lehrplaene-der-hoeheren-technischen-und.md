@@ -66,7 +66,7 @@ language_status: "official"
 Die in den Anlagen unter Abschnitt V enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 36/2012 (Anm.: richtig: BGBl. I Nr. 36/2012), bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40191447","since":"2017-03-03","amended_by":"BGBl. II Nr. 55/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40217035","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1**
 **ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN, DIDAKTISCHE GRUNDSÄTZE, BILDUNGS- UND LEHRAUFGABE SOWIE LEHRSTOFF DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND GEWERBLICHEN (EINSCHLIESSLICH KUNSTGEWERBLICHEN) LEHRANSTALTEN**
@@ -1501,9 +1501,180 @@ Siehe BGBl. Nr. 37/1989 idgF.
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen aufweisen, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie im jeweiligen Jahrgang des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Bildungs- und Lehraufgabe und jenen Lehrstoff, bei denen Wiederholungen und Übungen erforderlich sind.
+**Deutsch in der Deutschförderklasse**
+**Bildungs- und Lehraufgabe:**
+In Deutschförderklassen soll sichergestellt werden, dass jene Schülerinnen und Schüler, die aufgrund mangelnder Kenntnisse der Unterrichtssprache gemäß § 16 des Schulunterrichtsgesetzes (SchUG), BGBl. Nr. 472/1986, dem Unterricht nicht folgen können und gemäß § 4 Abs. 2 lit. a SchUG bei Einschulung den außerordentlichen Status erhalten haben, diese frühzeitig erlernen und möglichst bald gemeinsam im Klassenverband dem Lehrplan der jeweiligen Schulstufe als außerordentliche Schülerinnen und Schüler mit Deutschförderkurs oder ordentliche Schülerinnen und Schüler folgen können.
+Um einen schnellen Übergang in den Regelunterricht zu gewährleisten, sind Deutschförderklassen grundsätzlich auf ein Semester ausgerichtet. Wenn das Lehrziel laut gesetzlich vorgeschriebenem Testverfahren von der jeweiligen Schülerin oder dem jeweiligen Schüler nicht erreicht wurde, kann die Deutschförderklasse ein weiteres Semester, maximal jedoch vier Semester lang besucht werden.
+Der Lehrplan beschreibt Zielkompetenzen, die für den Wechsel in die Regelklasse notwendig sind. Darüber hinaus gibt der Lehrplan einen Rahmen vor, der den Pädagoginnen und Pädagogen jenen Gestaltungsspielraum bietet, der erforderlich ist, um jeden Jugendlichen nach den jeweils eigenen Fähigkeiten und Begabungen zu fördern. Im Sinne eines schnellen Übergangs ist es daher sinnvoll, Bildungssprache (zB Fachwortschatz) anhand bestimmter Gegenstände etwa Mathematik, Geschichte und Sozialkunde/Politische Bildung oder Geographie und Wirtschaftskunde zu erarbeiten und die Förderung der Jugendlichen je nach individuellen Lernvoraussetzungen und organisatorischer Umsetzbarkeit auch in diesen Gegenständen zu gewährleisten.
+Für die Unterrichtsgestaltung sind folgende Aspekte zu berücksichtigen:
+- – Aufbau von Sprachkompetenzen in der Alltags- und Bildungssprache, wenn möglich in Bezugnahme auf den Fachwortschatz einzelner Unterrichtsgegenstände der jeweiligen Schulstufe;
+- – Sicherstellung der kontinuierlichen Förderung und der Beachtung einer angemessenen Progression sowohl innerhalb eines Semesters als auch beim Besuch der Deutschförderklasse über mehrere Semester;
+- – Einsatz von Diagnoseinstrumenten, die den kontinuierlichen Sprachaufbau in Deutsch sicherstellen.
+**Didaktische Grundsätze:**
+Ausgangssituation
+Deutsch wird in der Deutschförderklasse gesteuert und zudem in vielen außerschulischen (Lern)Situationen in der zielsprachlichen Umgebung ungesteuert erlernt. Der Unterricht hat an diese besondere sprachliche Ausgangssituation der Schülerinnen und Schüler anzuknüpfen: Es werden Sprechanlässe geboten, die geeignet sind, Kommunikationsmöglichkeiten außerhalb des Unterrichts zu eröffnen. Die soziale Verschränkung mit der Regelklasse von Anfang an ist für den Lernerfolg der Schülerinnen und Schüler von besonderer Bedeutung; jede Möglichkeit die Zweitsprache Deutsch zu sprechen, zu üben und zu festigen sollte ergriffen werden; und Lernorte außerhalb des Klassenzimmers bieten dem Spracherwerb besonders wirkungsvolle Impulse.
+Positive Lernatmosphäre/Geschützter Raum
+Der Unterricht geht vom Sprachhandlungsbedarf der Schülerinnen und Schüler aus und greift ihre aktuellen Erfahrungen mit dem Deutschen als Zweitsprache auf. Dabei wird die Deutschförderklasse zu einem geschützten Lernraum, der eine wertschätzende und respektvolle Lernatmosphäre bietet und in dem die Schülerinnen und Schüler das Gelernte erproben können. Es ist zu beachten, dass sich die Lernenden in ihrer Zweitsprache Deutsch auf einer niedrigeren Stufe bewegen als es ihrem Alter angemessen wäre und so ein Missverhältnis zwischen ihren intellektuellen Fähigkeiten und der sprachlichen Ausdrucksfähigkeit besteht. Wo es sich anbietet, wird der Bezug zu der/den jeweiligen Erst- bzw. Familiensprache/n hergestellt und es können unterschiedliche Erfahrungen und Einstellungen reflektiert werden. Dazu sind Kontakte, Kooperationen und Absprachen wichtig und hilfreich, sowohl mit den Fachlehrpersonen und weiteren Betreuungspersonen als auch nach Möglichkeit mit den Erziehungsberechtigten der Lernenden. Auch für die Entwicklung der Sprachlernkompetenz, der Selbstkompetenz, der sozialen Kompetenz und der interkulturellen Handlungsfähigkeit ist Kooperation von großer Bedeutung.
+Mehrsprachigkeit
+Die Lehrperson der Deutschförderklasse hat spezifische Aufgaben als Wissensvermittlerin, Sprachlernberaterin und Brückenbauerin zwischen den Sprach-, Bildungs- und Lebenserfahrungen der Schülerinnen und Schüler. Die Schülerinnen und Schüler werden in ihrer Entwicklung der individuellen lebensweltlichen Mehrsprachigkeit und in der Ausbildung von Sprach(en)bewusstsein (language awareness) unterstützt. Ihr gesamtes sprachliches Repertoire wird für den Erwerb der (neuen) Sprache Deutsch genutzt: Sprachenvergleiche, die Nutzung von vorhandenen Fremdsprachenkenntnissen und Reflexionen des Spracherwerbs erweitern die Prozesse der Sprachentwicklung. Sprachliche und kulturelle Gemeinsamkeiten und Unterschiede sind positiv besetzt und werden als Lernanlass gesehen. Sie werden als Möglichkeit zum Austausch genutzt. Die Lehrperson führt die Schülerinnen und Schüler in den Besuch der Schulbibliotheken und – wenn möglich – von öffentlichen Bibliotheken und Mediatheken ein, wo diese die Angebote auch in ihrer Erstsprache nutzen können.
+Alltagssprache vs. Bildungssprache
+Neben der Entwicklung der sprachlichen Handlungsfähigkeit für den (außer-)schulischen Kommunikationsbedarf werden im Rahmen der Sprachförderung in Deutschförderklassen auch die bildungs- und fachsprachlichen Kompetenzen der Lernenden (ua. mündliche und schriftliche Textkompetenz) altersgerecht ausgebildet. Der Weg von der Alltagssprache bis zur Bildungs- und Fachsprache bedarf einer kontinuierlichen Begleitung. Insbesondere in der Sekundarstufe sind Kenntnisse in der Bildungs- und Fachsprache Voraussetzung für eine erfolgreiche Teilnahme am Regelunterricht. Die Deutschförderklasse kann nur einen ersten Grundstein legen für eine sprachliche Entwicklung, die in weiterer Folge sowohl durch weitere Sprachförderung als auch in hohem Maß durch sprachsensiblen Unterricht in allen Fächern unterstützt wird. Dabei orientieren sich die Aussprache und Intonation aller Lehrpersonen an der Standardsprache. Die Schülerinnen und Schüler erhalten (in der Deutschförderklasse) auch die Möglichkeit, ein Bewusstsein für die sprachliche Variation des Deutschen in Österreich zu entwickeln.
+Sprachförderung als Teamarbeit
+Die Sprachentwicklung der Schülerinnen und Schüler, insbesondere die der Bildungssprache, liegt in der Verantwortung aller Lehrpersonen. Sprachsensibler Unterricht und Sprachförderung werden als integrative Bestandteile jeden Unterrichts gesehen, da die Unterrichtssprache Deutsch als zentrales Werkzeug des Lernens und Kommunikationsmittel in allen Fächern von großer Bedeutung ist. Jeder Unterricht ist auch als eine Sprachlernsituation aufzufassen und alle beteiligten Lehrpersonen fungieren als Sprachvorbilder. Die Kooperation aller beteiligten Lehrpersonen mit Unterstützung der Schulleitung ist dabei von großer Bedeutung.
+Methodische Erläuterungen
+Insbesondere die Lehrpersonen, die die Schülerinnen und Schüler in ihrer Sprachentwicklung unterstützen, setzen ihre Sprache gezielt und systematisch ein (auch durch die Versprachlichung von Tätigkeiten), um Wortschatz sowie sprachliche Muster und Strukturen anzubieten. Sie verstehen den Spracherwerb als Prozess, in dessen Verlauf die Schülerin/der Schüler befähigt wird, sprachliche Mittel selbstständig einzusetzen. Das Wissen um die (grammatische) Progression ist dabei grundlegend. Die Lehrperson der Deutschförderklasse setzt Methoden zur Bewusstmachung grammatischer Strukturen ein, dabei wird auch sprachvergleichend gearbeitet. Sie weiß um die Bedeutung von Fehlern als Ausdruck einer individuellen Lernersprache, zB durch Übergeneralisierungen und Übertragungen von Strukturen der Erstsprache auf das Deutsche (Interferenzen). Korrektives Feedback und ein Anleiten zur Selbstkorrektur sind Möglichkeiten darauf zu reagieren. Besonderes Augenmerk ist auf die unterschiedlichen Strukturen und Laute der Erstsprache und der deutschen Sprache zu legen., Gezielte Ausspracheübungen unterstützen die Schülerinnen und Schüler in der Aneignung dieser Laute. In Phasen des freien Sprechens sind Fehler, auch in der Aussprache, zu vernachlässigen, solange die Aussage verständlich ist und das kommunikative Ziel erreicht wird.
+Die Lehrperson ermutigt zum Gebrauch des Deutschen und stellt sprachliche Mittel zur Verfügung, um die Schwierigkeit eines Sprechanlasses, einer (Schreib)Aufgabe oder eines Textes zu reduzieren. Die Wortschatzarbeit ist in engem Zusammenhang mit dem Aufbau von Konzepten zu sehen. Sie steht nicht isoliert, sondern wird immer in eine kommunikative Situation eingebettet. Auf methodische Vielfalt, von strukturiertgelenkten bis sehr offenenspielerischen Übungsformen, ist ebenso zu achten wie auf ganzheitliche Aufgabenstellungen, die unterschiedliche Lerntypen ansprechen. Die Arbeit mit altersgemäßen literarischen Texten unterstützt die Schülerinnen und Schüler in ihrer Sprachentwicklung, indem sie neue Wörter im Textzusammenhang erschließen, schriftsprachliche Ausdrucksweisen hören/lesen und bei vorgelesenen Texten die korrekte Aussprache erfahren. Über literarisches Lernen wird bedeutungsvolles und vertiefendes Lernen zugänglich gemacht. Auch kreative Lese- und Schreibaufgaben, Musik und theaterpädagogische Elemente ermöglichen einen abwechslungsreichen Zugang zur deutschen Sprache und fördern neben dem Ausdruck die Aufmerksamkeit, die Wahrnehmung, die Kooperation und den Selbstwert. Die Lehrperson sorgt dabei für eine klare Trennung von Lern- und Prüfungssituationen. Sprachlernstrategien werden bewusst gemacht und die Selbstkompetenz im Hinblick auf eigenständiges Lernen gestärkt (selbstverantwortliche Lernorganisation).
+Alphabetisierung und Zweitschrifterwerb
+Der Erwerb von Schrift und Rechtschreibung (Orthografie) geht den schriftlichen Fertigkeiten Lesen und Schreiben voraus und verlangt eine intensive Begleitung seitens der Lehrperson von Anfang an. Von großem Vorteil wäre hierbei die Möglichkeit einer zweisprachigen Alphabetisierung. Mit der Alphabetisierung bzw. dem Zweitschrifterwerb (Schreib und Druckschrift) geht der Aufbau phonologischer Bewusstheit (auch in den Erstsprachen) einher, ehe das Schreiben selbst, insbesondere das orthografisch korrekte Schreiben, in den Mittelpunkt rückt. Die Rechtschreibung hat im Verhältnis zu den anderen Kompetenzbereichen einen geringen Stellenwert.
+Umgang mit Heterogenität
+Unterschiedliche Altersgruppen, Vorkenntnisse/-erfahrungen, Lernbiografien, mitgebrachte Sprachen und Schrift sowie unterschiedlicher Sprachstand führen u. U. zu einer sehr heterogenen Lernergruppe, der die Lehrperson mit Binnendifferenzierung begegnet. Dabei müssen auch Unterschiede im Lernalter, im Lerntempo und im Unterstützungsbedarf berücksichtigt werden. Inhaltlich und methodisch differenzierte Lernangebote unterstützen alle Lernenden in ihrer Kompetenzentwicklung: Arbeitsaufträge werden unterschiedlich formuliert und streben verschiedene Lernziele an, zB beim Lernen an Stationen oder durch das Variieren von Fragestellungen im Gespräch. Kooperative Lernformen ermöglichen sprachliche Interaktion und Hilfestellung. Verfügbare Unterrichtsmaterialien können dabei nicht immer passgenau sein, sondern werden als Baukasten genutzt, aus denen Bilder, (Hör)Texte, Übungen und Aufgaben ausgewählt werden. Die Nutzung digitaler Medien ist zu begrüßen, da sie die Individualisierung von Lernangeboten und ein Mehr an Sprachlernanlässen (zB wiederholbare Hörtexte) ermöglichen.
+Einsatz von Diagnoseinstrumenten
+Um möglichst zielgerichtet fördern zu können, sind Sprachstandsbeobachtungen unerlässlich, sobald der Sprachstand Beobachtungen zulässt. Daran schließt die Erstellung individueller Förderpläne an.
+**Lehrstoff:**
+Die in der Deutschförderklasse zu erwerbenden Kompetenzen werden in vier Lernbereiche gegliedert, deren Nummerierung keine Hierarchie ausdrückt:
+Lernbereich 1:
+Mündliche/schriftliche Sprachhandlungskompetenz zur Bewältigung kommunikativer Situationen (=Pragmatik) und mündliche/schriftliche Textkompetenz zur Bewältigung bildungssprachlicher Anforderungen, realisiert mit Hilfe der vier Fertigkeiten
+- – Hörverstehen und Hör/Sehverstehen
+- – Sprechen/Mündliches Sprachhandeln
+- – Lesen und Leseverstehen
+- – Schreiben/Schriftliches Sprachhandeln
+Lernbereich 2:
+Linguistische Kompetenzen
+- – Wortschatz
+- – Strukturen: Wortformen (Morphologie), Satzbau (Syntax)
+- – Aussprache
+- – Schrift: Alphabetisierung bzw. Zweitschrifterwerb
+- – Rechtschreibung (Orthografie)
+Lernbereich 3:
+Sprachlernkompetenz (Sprachlernstrategien)
+Lernbereich 4:
+Selbstkompetenz, soziale Kompetenz, interkulturelle Handlungsfähigkeit
+Für die Realisierung der kommunikativen Kompetenzen des Lernbereichs 1 mit Hilfe der vier Fertigkeiten sind die sprachlichen Mittel des Lernbereichs 2 die Grundlage und sie haben somit dienende Funktion.
+Sich eine Sprache anzueignen, bedeutet zuallererst, den eigenen Handlungsraum zu erweitern. Im Mittelpunkt der Sprachförderung in der Deutschförderklasse steht deshalb zunächst die Ausbildung der mündlichen und erst in weiterer Folge der schriftlichen kommunikativen Handlungsfähigkeit. Dabei werden die rezeptiven Fertigkeiten („Hörverstehen und Hör/Sehverstehen“ und „Lesen und Leseverstehen“) vor den produktiven Fertigkeiten („Sprechen/Mündliches Sprachhandeln“ und „Schreiben/Schriftliches Sprachhandeln“) entwickelt.
+Für das Lesen und Schreiben sind schriftsprachliche Kenntnisse grundlegend. Die Vermittlung der Schreib und Lesefähigkeit ob als Alphabetisierung für Schülerinnen und Schüler, die bislang nicht lesen und schreiben gelernt haben, oder als Zweitschrifterwerb für Schülerinnen und Schüler, die bereits in ihrer Erstsprache alphabetisiert sind geht diesen Prozessen voraus.
+Schulische Lernangebote wecken die Motivation, das erworbene Wissen und Können in vielfältigen Kontexten anzuwenden. Um eine systematische Kompetenzentwicklung jeder Schülerin und jedes Schülers zu ermöglichen, werden je nach Alter und Entwicklungsstand der Jugendlichen unterschiedliche inhaltliche und methodische Schwerpunkte gesetzt. Die Themen und Lernsituationen beziehen sich sowohl auf Lebens- bzw. Handlungsbereiche der Schülerinnen und Schüler, wie Familie, Freizeit oder Öffentlichkeit, als auch auf die Lehrpläne der Unterrichtsgegenstände der jeweiligen Schulstufe. So ist kompetenzorientiertes Lernen einerseits an der Lebenswelt der Schülerinnen und Schüler ausgerichtet und eröffnet andererseits allen Schülerinnen und Schülern Zugänge zum fachlichen Lernen. Letzteres kann durch die konkrete Erarbeitung der sprachlichen Grundlagen der Unterrichtsgegenstände (wie Fachwortschatz und fachsprachliche Strukturen) auf die Teilnahme vorbereiten, wodurch eine sinnvolle Verknüpfung von Sprach- und Fachlernen sichergestellt wird. Dafür ist eine intensive Kooperation zwischen der Lehrperson der Deutschförderklasse und den Fachlehrpersonen notwendig. Die Vermittlung sprachlicher Kompetenzen soll deshalb auch über die Vermittlung der fachlichen Grundlagen in den Grundkompetenzen (zB Mathematik oder Englisch) erfolgen.
+Die im Folgenden tabellarisch aufgeführten Anforderungen benennen Kompetenzen, die die Schülerin bzw. der Schüler erwirbt und in altersgemäßen Kommunikationssituationen nachweisen muss. Im Unterricht werden die Kompetenzbereiche nicht isoliert behandelt, sondern sind Bestandteile eines Gesamtzusammenhangs.
+Kommunikative Kompetenzen
+Lernbereich 1:
+Mündliche/schriftliche Sprachhandlungskompetenz zur Bewältigung kommunikativer Situationen (=Pragmatik) und mündliche/schriftliche Textkompetenz zur Bewältigung bildungssprachlicher Anforderungen
+Kompetenzbereich Hörverstehen und Hör-/Sehverstehen
+Die Schülerin/der Schüler versteht wesentliche Informationen in Gesprächen und sehr einfachen gesprochenen Texten zu vertrauten und konkreten Themen in Alltagssituationen sowie unterrichts- und sachbezogene mündliche Sprachhandlungen in der Standardsprache, vorausgesetzt es wird deutlich und langsam gesprochen. Sie/Er kann darauf sach- und situationsgerecht reagieren und bei Bedarf nachfragen.
+Die Schülerin/der Schüler
+- – versteht unterrichtstypische Sprachhandlungen (Fragen, Arbeitsanweisungen, Aufforderungen, Ankündigungen, Erklärungen).
+- – versteht das Thema von kurzen Gesprächen, an denen sie/er nur als Zuhörer/in beteiligt ist.
+- – erschließt die Hauptaussage einfacher sprachlicher Äußerungen und Gespräche im Unterrichtsalltag bzw. einfacher Sachdarstellungen aus dem Sprechkontext und entnimmt ihnen gezielt wesentliche Informationen
+- – versteht die Hauptaussage einfacher und kurzer (auch literarischer), gesprochener Texte sowie klar strukturierter Situationen (zB Rollenspiele).
+- – folgt kurzen und sprachlich einfachen Medienausschnitten zu bekannten Alltags- sowie Sachthemen (Hörtexte bzw. Hör-/Sehtexte wie Radio, Fernsehen, Film) und versteht deren Hauptaussage.
+Kompetenzbereich Sprechen/Mündliches Sprachhandeln
+Die Schülerin/der Schüler kann über vertraute Themen ihrer/seiner Lebenswelt und Sachverhalte mit einem begrenzten Repertoire an Wörtern und Strukturen zusammenhängend kommunizieren (mündliche Textkompetenz). Sie/Er bewältigt zunehmend komplexer werdende Sprachhandlungen in der mündlichen schulischen Interaktion. Dabei kann sie/er noch elementare und das Verständnis störende Fehler machen.
+Die Schülerin/der Schüler
+- – reagiert auf einfache Sprachhandlungen anderer und stellt selbst sprachliche Kontakte in vertrauten Situationen her, kann diese weiterführen und beenden.
+- – wendet in kurzen, zielorientierten Alltagsgesprächen erlernte Wendungen und Ausdrücke an, kann sie an unterschiedliche Sprechsituationen anpassen und neu kombinieren, sofern es sich um einen vertrauten Kontext handelt.
+- – bewältigt in einfacher Form Gespräche mit berichtendem, beschreibendem und erzählendem Charakter zu vertrauten Themen (Erfahrungen, Erlebnisse, Beobachtungen, Sachverhalte).
+- – holt in kurzen und einfachen Dialogen Informationen ein und gibt Informationen weiter.
+- – benennt und beschreibt Gegenstände, Personen, Lebewesen, Tätigkeiten, einfache Sachverhalte und Ereignisse (zB persönliche Daten, Familie, Schule, Essen, Wohnen, Freizeit, Natur und Umwelt).
+- – drückt in kurzen, einfachen Sätzen konkrete Bedürfnisse, Beobachtungen, Meinungen, Gefühle und Stimmungen in vertrauten Situationen aus (zustimmen, ablehnen, Vorlieben äußern, fragen, nachfragen, auffordern, bitten, wünschen, danken, ua.).
+- – begründet in einfacher Form Handlungen, Meinungen, Wünsche, Ziele, Absichten.
+- – erzählt eine einfache zusammenhängende Geschichte anhand von Bildern, Stichwörtern oder anderen Impulsen bzw. gibt in einfachen zusammenhängenden Sätzen die Handlung von Geschichten, Büchern, Filmen wieder.
+- – fasst in einfachen zusammenhängenden Sätzen die Hauptaussage von Sachtexten zu vertrauten Themen zusammen.
+- – trägt eine vorbereitete Präsentation zu einem vertrauten Thema (Familie, Freizeit, Ausbildung) bzw. Arbeitsergebnisse zu einem vertrauten Sachthema vor und beantwortet einfache Informationsfragen.
+- – bewältigt einfache und kurze mündliche Sprachhandlungen in formellen Situationen.
+- – kennt und versteht basale Gesprächsregeln (zB anderen aufmerksam zuhören, andere aussprechen lassen, Blickkontakt aufnehmen bzw. erwidern, Redebedarf anzeigen, je nach Situation leise oder laut sprechen), versucht diese einzuhalten und besitzt das Wissen um Konventionen.
+- – wendet stimmliche (Lautstärke, Betonung, Pause, Sprechtempo) und körpersprachliche (Mimik, Gestik) Mittel der Kommunikation an.
+- – wendet im Fall von Nichtverstehen Strategien wie zB Nachfragen, Bitten um sprachliche Hilfe oder Klärung an und kann auch ihre/seine Erstsprache oder weitere Sprachen als Brücken-sprache(n) nutzen.
+Kompetenzbereich Lesen und Leseverstehen
+Die Schülerin/der Schüler liest und versteht kurze, einfache Texte (unterschiedliche Textsorten) zu vertrauten und konkreten Themen. Sie/Er erschließt sich deren Hauptaussage/n und entnimmt ihnen gezielt wesentliche Detailinformationen. Sie/Er nutzt dabei Hilfestellungen zur Texterschließung (zB Wortschatzliste, Bilder, Fragen).
+Die Schülerin/der Schüler
+- – verfügt über grundlegendes Leseverständnis auf der Wort- und Satzebene.
+- – versteht wesentliche Informationen kurzer, konkreter schriftlicher Äußerungen und Arbeitsanweisungen.
+- – liest einfache (auch literarische) Texte zu vertrauten Themen mit vorwiegend bekanntem Wortschatz, versteht sie global und entnimmt ihnen gezielt die wesentlichen Informationen.
+- – versteht kurze und einfache authentische Texte zu vertrauten Themen global und entnimmt ihnen gezielt Detailinformationen (zB Texte aus Jugendzeitschriften, Zeitungsartikel, Fernseh-/Veranstaltungsprogramme, Gebrauchsanweisungen, Formulare, Prospekte, Broschüren, Fahrpläne u. Ä.).
+- – liest einen kurzen einfachen Text möglichst ausspracherichtig vor.
+- – erschließt sich den Wortschatz und den Inhalt von kurzen, einfachen Texten mit Hilfe geeigneter Techniken, zB mittels (elektronischer) Nachschlagewerke.
+- – nutzt Textsignale (Überschrift, Zwischenüberschrift, Hervorhebungen, Absätze, Einrückungen, Gliederungszeichen, begleitende Bildelemente) zum Textverständnis.
+- – erschließt sich, mit Unterstützung, das Internet als Lesequelle.
+Kompetenzbereich Schreiben/Schriftliches Sprachhandeln
+Die Schülerin/der Schüler verfasst kurze, einfache Texte (unterschiedliche, aber bekannte Textsorten) zu vertrauten Themen ihrer/seiner Lebenswelt mit einem begrenzten Repertoire an Wörtern und Strukturen. Sie/Er nutzt dabei sprachliche Vorgaben als Hilfestellung. Sie/Er kann dabei noch elementare Fehler machen, dennoch wird klar, was sie/er ausdrücken möchte.
+Die Schülerin/der Schüler
+- – verfügt über grundlegende Kenntnisse der Schreibweise von Wörtern und Sätzen.
+- – benennt und beschreibt Gegenstände, Personen, Lebewesen, Tätigkeiten, einfache Sachverhalte und Ereignisse mit einem begrenzten Wortschatz und einfachen Strukturen (zB persönliche Daten, Familie, Schule, Essen, Wohnen, Freizeit, Natur und Umwelt).
+- – verfasst einfache persönliche Mitteilungen (Notizen, Einladungen, E-Mails, SMS, Nachrichten in Social Media ua.).
+- – verfasst kurze und einfache Geschichten anhand von Bildern, Stichwörtern oder anderen Impulsen und stellt dabei einfache Satzverbindungen her (und, aber, weil, zuerst, dann, und dann).
+- – bewältigt in einfacher Form schriftliche Sprachhandlungen mit berichtendem, beschreibendem und erzählendem Charakter zu vertrauten Themen (Erfahrungen, Erlebnisse, Beobachtungen, Sachverhalte).
+- – verfasst einfache, kurze zusammenhängende Texte zu vertrauten Themen (Notizen, Beschreibungen, Zusammenfassungen).
+- – hält gehörte, gelesene und medial vermittelte einfache und kurze Informationen stichwortartig fest.
+- – verfasst einfache Präsentationen zu bekannten Themen und fasst Arbeitsergebnisse in einfacher Form schriftlich zusammen (Mind-Maps, Cluster u. Ä.).
+- – gestaltet einfache kreative Aufgaben zu Textvorlagen, wie Reime, Gedichte, Lieder, Sachtexte, Leserbriefe.
+- – verwendet die wichtigsten Satzzeichen sinnbezogen (Punkt, Frage-, Ruf- und Redezeichen).
+- – nutzt unter Anleitung einfache Überarbeitungsstrategien, um eigene Texte weiterzuentwickeln (sprachlich, inhaltlich, orthografisch).
+Lernbereich 2:
+Linguistische Kompetenzen
+Kompetenzbereich Wortschatz
+Die Schülerin/der Schüler verfügt über einen gesicherten altersgemäßen Grundwortschatz (rezeptiv und produktiv) zur Ausführung der im Lernbereich 1 genannten Sprachhandlungen sowie über Ausschnitte aus dem Aufbauwortschatz und Fachwortschatz, die für ein Folgen des Unterrichts in der Regelklasse gebraucht werden.
+Die Schülerin/der Schüler
+- – verfügt in aktiver Sprachverwendung über grundlegende idiomatische Wendungen und einen standardsprachlich korrekten Grundwortschatz, der sich auf sein/ihr unmittelbares Lebensumfeld bezieht, muss aber noch nach Worten suchen.
+- – erweitert in Ansätzen ihren/seinen passiven Aufbauwortschatz und Fachwortschatz über den Grundwortschatz hinaus, um verschiedene sach und fachbezogene Unterrichtsaufgaben erledigen zu können.
+- – verfügt in Alltagssituationen und im Unterricht über einige wichtige memorierte Wendungen (chunks).
+- – erweitert ihren/seinen Wortschatz in vernetzter Form auf verschiedenen Ebenen kontinuierlich (ua. Wortbedeutung, Wortfeld, Wortfamilie, Oberbegriffe, Stilebenen).
+- – fragt aktiv nach Bezeichnungen, Bedeutungen, Zusammenhängen und erschließt sich Bedeutungen aus dem Kontext sowie mit Hilfe von Wortbildungsregeln.
+- – nutzt Hilfsmittel effektiv (zB ein- und zweisprachiges Wörterbuch, Bildwörterbuch, Bild-Wort-Kartei, digitale Wörterbücher und Lern-Apps etc.).
+Kompetenzbereich Strukturen
+Die Schülerin/der Schüler verfügt über ein Repertoire häufig verwendeter Strukturen zur Ausführung der im Lernbereich 1 genannten Sprachhandlungen. Sie/Er kann reguläre grammatische Formen erkennen und anwenden. Sie/Er kann noch elementare Fehler machen, zum Beispiel Subjekt-Verb-Kongruenz, Verbstellung oder Verwendung von Zeitformen.
+Die Schülerin/der Schüler
+- – verwendet einfache Satzmuster und Wendungen, um über sich selbst, andere Personen, Situationen oder Orte zu informieren.
+- – beschreibt ihr/ihm vertraute Handlungen, Ereignisse und Sachverhalte als gegenwärtig, vergangen oder zukünftig.
+- – drückt Bitten, Wünsche, Erlaubnisse, Verbote, Möglichkeiten, Fähigkeiten, Erwartungen, Verneinungen und Verpflichtungen aus.
+- – drückt Modalitäten aus, zB mit Modalverben.
+- – verbindet Wortgruppen und einfache Sätze mit Konnektoren (zB und, und dann, dann, wenn, aber, weil).
+- – formuliert Fragen und Antworten.
+- – stellt in spielerischer Form einfache Sprachvergleiche (auf Wort- und Satzebene) Formen und Strukturen (auch zwischen Sprachen, zB Verbstellung, Verbformen, Verneinung, Wochentage in mehreren Sprachen) an.
+Kompetenzbereich Aussprache
+Die Schülerin/der Schüler verwendet Artikulation und Intonation, die sich an der Standardsprache orientieren, weitgehend richtig, es kommt jedoch noch zu Interferenzen mit dem Lautsystem der Erstsprache.
+Die Schülerin/der Schüler
+- – bildet die meisten Laute und Lautgruppen korrekt.
+- – bildet und unterscheidet ähnlich klingende Laute.
+- – bildet kurze und lange, offene und geschlossene Vokale (zB in hoffen/Hof).
+- – bildet Konsonantenhäufungen (zB in Herbst, springst, ängstlich).
+- – macht unterschiedliche Sprechabsichten wie Aussage, Frage oder Aufforderung durch den richtigen Einsatz der Prosodie deutlich.
+- – wendet Artikulation und Intonation in Lautgedichten, Wortspielen, Zungenbrechern u. Ä. an.
+Kompetenzbereich Schrift
+Die Schülerin/der Schüler kennt die grundlegenden Laut-Buchstaben-Verbindungen der Standardsprache und kann alle Buchstaben der Schreib- und Druckschrift richtig schreiben.
+Die Schülerin/der Schüler
+- – entwickelt Fähigkeiten im Bereich der phonologischen Bewusstheit, beispielsweise werden Reime, Silben, Anlaute, Endlaute, Wortlängen und Lautsynthesen unabhängig von ihrer Schreibweise richtig erkannt.
+- – erkennt Laute und Buchstaben als kleinste bedeutungsunterscheidende Elemente (Haus/Maus, Hase/Hose).
+- – kennt den Unterschied zwischen Buchstabe und Laut.
+- – wandelt Buchstaben in Laute um.
+- – stellt Verbindungen zwischen den Lauten her (Lautverschmelzung).
+- – ordnet einem bestimmten Laut den korrekten Buchstaben zu und schreibt ihn auf.
+- – ordnet einem bestimmten Laut die korrekten Buchstabengruppe zu und schreibt sie richtig (ei, ie, eu, äu, au, sch, st, sp, qu, ck, ch, usw.).
+- – schreibt Wörter des erlernten Wortschatzes, einfache Sätze und kurze, einfache Texte in gut lesbarer Schrift.
+- – verwendet beim Schreiben eine ökonomische Stifthaltung und erreicht ein möglichst zügiges Schreibtempo.
+- – kennt und nutzt die Vorteile einer ordentlichen Heftführung, beispielsweise Hinzufügen des Datums, Beachten von Rändern, Einsatz typographischer Mittel, Schreibrichtung, Orientierung im Heft.
+Kompetenzbereich Rechtschreibung
+Die Schülerin/der Schüler verfügt über Einsicht in erste orthografische Prinzipien innerhalb ihres/seines produktiven Wortschatzes.
+Die Schülerin/der Schüler
+- – kennt und verwendet orthografische und grammatische Regel- und Merkelemente, wobei es zum Teil noch zu Übergeneralisierungen kommt.
+- – kennt die elementaren Regeln der Groß- und Kleinschreibung und die wichtigsten Interpunktionszeichen.
+- – fragt aktiv nach einer bestimmten Schreibung und verfügt über Nachschlagetechniken (analog und digital).
+Überfachliche Kompetenzen
+Lernbereich 3:
+Sprachlernkompetenz (Sprachlernstrategien)
+Kompetenzbereich Sprachlernkompetenz
+Die Schülerin/der Schüler wendet Sprachlernstrategien mit Unterstützung und/oder selbstständig an, um Wortschatz und Sprachhandlungsfähigkeit zu erweitern.
+Konkrete Sprachlernstrategien finden sich als Kompetenzbeschreibungen der Fertigkeiten und der sprachlichen Mittel (Lernbereiche 1 und 2).
+Lernbereich 4:
+Selbstkompetenz, Soziale Kompetenz, Interkulturelle Handlungsfähigkeit
+Kompetenzbereich Selbstkompetenz
+Die Schülerin/der Schüler kann ihre/seine Stärken und Fähigkeiten realistisch einschätzen und entsprechend einbringen, übernimmt Eigenverantwortung, zeigt Eigeninitiative und Engagement, hat Zutrauen zu sich selbst und in ihre/seine Sprach(lern)fähigkeiten und ist motiviert, Neues zu lernen oder zu schaffen.
+Siehe auch Soziale und personale Kompetenzen. Lehrplanbezüge
+Kompetenzbereich Soziale Kompetenz
+Die Schülerin/der Schüler lernt mit und von anderen, hilft anderen und bittet selbst um Unterstützung, hält vereinbarte Regeln ein, übernimmt Verantwortung und ist konfliktfähig.
+Siehe auch Soziale und personale Kompetenzen. Lehrplanbezüge
+Kompetenzbereich Interkulturelle Handlungsfähigkeit
+Die Schülerin/der Schüler ist zum Umgang mit gesellschaftlicher Vielfalt befähigt.
 
 ## Anl. 1.1
-<!-- {"label":"Anl. 1.1","id":"NOR40174963","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1.1","id":"NOR40217036","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.1**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR ART AND DESIGN**
@@ -1618,6 +1789,19 @@ ______________________
 9 Mit Übungen in elektronischer Datenverarbeitung im I. und II. Jahrgang jeweils vier Wochenstunden, im III. und V. Jahrgang jeweils drei Wochenstunden und im IV. Jahrgang zwei Wochenstunden. Mit Übungen im Laboratorium im III. bis V. Jahrgang jeweils drei Wochenstunden.
 10 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 11 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand des alternativen Ausbildungsschwerpunktes, Verbindliche Übung |
+| 4. Pflichtgegenstände der alternativen Ausbildungsschwerpunkte1 |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte gemäß der Stundentafel der Höheren Lehranstalt für Art und Design; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände der alternativen Ausbildungsschwerpunkte erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände, der verbindlichen Übung sowie der Pflichtgegenstände der alternativen Ausbildungsschwerpunkte ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Art und Design.
+4 Wie Stundentafel der Höheren Lehranstalt für Art und Design.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1 mit folgenden Ergänzungen:
 Gemeinsames Ziel der Ausbildungsschwerpunkte der Höheren Lehranstalt für Art and Design ist die Vermittlung umfassender Kenntnisse in Berufen mit hohem gestalterischen, kommunikativen und technologisch-innovativen Anspruch.
@@ -4650,9 +4834,21 @@ Siehe Anlage 1.
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**4. Pflichtgegenstände der alternativen Ausbildungsschwerpunkte**
+Für die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt B.1 bis B.8 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1.2
-<!-- {"label":"Anl. 1.2","id":"NOR40174970","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1.2","id":"NOR40217037","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.2**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR BAUTECHNIK**
@@ -4759,6 +4955,19 @@ __________________
 10 Mit Übungen im V. Jahrgang im Ausmaß der in Klammern beigefügten Wochenstunden, davon Übungen im Laboratorium im Ausmaß von einer Wochenstunde.
 11 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 12 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand des alternativen Ausbildungsschwerpunktes, Verbindliche Übung |
+| 4. Pflichtgegenstände der alternativen Ausbildungsschwerpunkte1 |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte gemäß der Stundentafel der Höheren Lehranstalt für Bautechnik; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände der alternativen Ausbildungsschwerpunkte erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände, der verbindlichen Übung sowie der Pflichtgegenstände der alternativen Ausbildungsschwerpunkte ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Bautechnik.
+4 Wie Stundentafel der Höheren Lehranstalt für Bautechnik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -7026,9 +7235,21 @@ Siehe Anlage 1.
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**4. Pflichtgegenstände der alternativen Ausbildungsschwerpunkte**
+Für die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt B.1 bis B.5 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1.3
-<!-- {"label":"Anl. 1.3","id":"NOR40174983","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1.3","id":"NOR40217038","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.3**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR BIOMEDIZIN- UND GESUNDHEITSTECHNIK**
@@ -7098,6 +7319,19 @@ ______________________________
 9 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß von vier Wochenstunden im II. Jahrgang.
 10 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 11 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand des alternativen Ausbildungsschwerpunktes, Verbindliche Übung |
+| 4. Pflichtgegenstände des alternativen Ausbildungsschwerpunktes1 |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+_______________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände des alternativen Ausbildungsschwerpunktes gemäß der Stundentafel der Höheren Lehranstalt für Biomedizin- und Gesundheitstechnik; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände des alternativen Ausbildungsschwerpunktes erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände des alternativen Ausbildungsschwerpunktes entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände, der verbindlichen Übung sowie der Pflichtgegenstände des alternativen Ausbildungsschwerpunktes ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Biomedizin- und Gesundheitstechnik.
+4 Wie Stundentafel der Höheren Lehranstalt für Biomedizin- und Gesundheitstechnik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -9092,9 +9326,21 @@ Siehe Anlage 1.
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**4. Pflichtgegenstände des alternativen Ausbildungsschwerpunktes**
+Für die Pflichtgegenstände des alternativen Ausbildungsschwerpunktes sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt B.1 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1.4
-<!-- {"label":"Anl. 1.4","id":"NOR40174984","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1.4","id":"NOR40217039","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.4**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR CHEMIEINGENIEURE**
@@ -9219,6 +9465,19 @@ ___________________________________
 9 Mit Übungen im Laboratorium der in Klammern angeführten Wochenstunden.
 10 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 11 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand des alternativen Ausbildungsschwerpunktes, Verbindliche Übung |
+| 4. Pflichtgegenstände der alternativen Ausbildungsschwerpunkte1 |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte gemäß der Stundentafel der Höheren Lehranstalt für Chemieingenieure; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände der alternativen Ausbildungsschwerpunkte erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände, der verbindlichen Übung sowie der Pflichtgegenstände der alternativen Ausbildungsschwerpunkte ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Chemieingenieure.
+4 Wie Stundentafel der Höheren Lehranstalt für Chemieingenieure.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -10738,9 +10997,21 @@ Siehe Anlage 1.
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**4. Pflichtgegenstände der alternativen Ausbildungsschwerpunkte**
+Für die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt B.1 bis B.5 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1.5
-<!-- {"label":"Anl. 1.5","id":"NOR40174985","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1.5","id":"NOR40217040","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.5**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR ELEKTRONIK UND TECHNISCHE INFORMATIK**
@@ -10795,6 +11066,18 @@ __________________________
 7 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Elektronik und Technische Informatik; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände, der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Elektronik und Technische Informatik.
+4 Wie Stundentafel der Höheren Lehranstalt für Elektronik und Technische Informatik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -11811,9 +12094,19 @@ Siehe Anlage 1.
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1.6
-<!-- {"label":"Anl. 1.6","id":"NOR40174986","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1.6","id":"NOR40217041","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.6**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR ELEKTROTECHNIK**
@@ -11878,6 +12171,19 @@ __________________________
 7 Im Rahmen der schulautonomen Vertiefung sind zwei Pflichtgegenstände aus B.1 zu wählen.
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand der schulautonomen Vertiefung, Verbindliche Übung |
+| 4. Pflichtgegenstände der schulautonomen Vertiefung1 |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände der schulautonomen Vertiefung gemäß der Stundentafel der Höheren Lehranstalt für Elektrotechnik; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände der schulautonomen Vertiefung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände der schulautonomen Vertiefung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände, der verbindlichen Übung sowie der Pflichtgegenstände der schulautonomen Vertiefung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Elektrotechnik.
+4 Wie Stundentafel der Höheren Lehranstalt für Elektrotechnik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -12979,9 +13285,21 @@ Siehe Anlage 1.
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**4. Pflichtgegenstände der schulautonomen Vertiefung**
+Für die Pflichtgegenstände der schulautonomen Vertiefung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt B.1 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.“
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1.7
-<!-- {"label":"Anl. 1.7","id":"NOR40174988","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1.7","id":"NOR40217042","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.7**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR FLUGTECHNIK**
@@ -13044,6 +13362,18 @@ _________________________
 6 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der im Abschnitt A. und B. angeführten Pflichtgegenständen.
 7 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 8 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Flugtechnik; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Flugtechnik.
+4 Wie Stundentafel der Höheren Lehranstalt für Flugtechnik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -14124,14 +14454,24 @@ Bereich Maintenance, Maintenance-Mistakes, Maintainability:
 Slips, Mistake, Violations; Wartung und Wartungsfehler; Wartungsfreundlichkeit; Einsatz von Arbeitsunterlagen.
 Bereich Stress, Burnout:
 Eustress und Distress; Stressprävention, Burnout; fliegerische Entscheidungsprozesse.
-**_F. Unverbindliche Übung**
+**F. Unverbindliche Übung**
 **BEWEGUNG UND SPORT**
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1.8
-<!-- {"label":"Anl. 1.8","id":"NOR40174998","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1.8","id":"NOR40217043","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.8**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR GEBÄUDETECHNIK**
@@ -14190,6 +14530,18 @@ ________________________
 7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Gebäudetechnik; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Gebäudetechnik.
+4 Wie Stundentafel der Höheren Lehranstalt für Gebäudetechnik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -15345,9 +15697,19 @@ Siehe Anlage 1.
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1.9
-<!-- {"label":"Anl. 1.9","id":"NOR40175001","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1.9","id":"NOR40217044","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.9**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR GRAFIK- UND KOMMUNIKATIONSDESIGN**
@@ -15403,6 +15765,18 @@ _________________________
 9 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 10 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 11 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Grafik- und Kommunikationsdesign; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Grafik- und Kommunikationsdesign.
+4 Wie Stundentafel der Höheren Lehranstalt für Grafik- und Kommunikationsdesign.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -16120,9 +16494,19 @@ Siehe Anlage 1.
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/10
-<!-- {"label":"Anl. 1/10","id":"NOR40175003","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/10","id":"NOR40217045","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.10**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR INFORMATIK**
@@ -16176,6 +16560,18 @@ _______________________________
 8 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 9 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 10 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Informatik; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Informatik.
+4 Wie Stundentafel der Höheren Lehranstalt für Informatik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -16835,9 +17231,19 @@ Siehe Anlage 1.
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/11
-<!-- {"label":"Anl. 1/11","id":"NOR40191448","since":"2017-03-03","amended_by":"BGBl. II Nr. 55/2017"} -->
+<!-- {"label":"Anl. 1/11","id":"NOR40217046","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.11**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR INFORMATIONSTECHNOLOGIE**
@@ -16912,6 +17318,19 @@ ________________________
 8 Mit Übungen im Laboratorium im Ausmaß von je drei Wochenstunden im IV. und V. Jahrgang; die darüber hinausgehenden in Klammern angeführten Wochenstunden mit Übungen in elektronischer Datenverarbeitung.
 9 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 10 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand der alternativen Ausbildungsschwerpunkte, Verbindliche Übung |
+| 4. Pflichtgegenstände der alternativen Ausbildungsschwerpunkte1 |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte gemäß der Stundentafel der Höheren Lehranstalt für Informationstechnologie; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände der alternativen Ausbildungsschwerpunkte erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte entfallen, erfolgt durch die Schulleitung.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Informationstechnologie.
+4 Wie Stundentafel der Höheren Lehranstalt für Informationstechnologie.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -18167,9 +18586,21 @@ Siehe Anlage 1.
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**4. Pflichtgegenstände der alternativen Ausbildungsschwerpunkte**
+Für die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt B.1 und B.2 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/12
-<!-- {"label":"Anl. 1/12","id":"NOR40175008","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/12","id":"NOR40217047","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.12**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR INNENARCHITEKTUR UND HOLZTECHNOLOGIEN**
@@ -18246,6 +18677,19 @@ _________________________
 8 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A., B. bzw. B.1 bis B.2 angeführten Pflichtgegenständen.
 9 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 10 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand der alternativen Ausbildungsschwerpunkte, Verbindliche Übung |
+| 4. Pflichtgegenstände der alternativen Ausbildungsschwerpunkte1 |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte gemäß der Stundentafel der Höheren Lehranstalt für Innenarchitektur und Holztechnologien; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände der alternativen Ausbildungsschwerpunkte erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände, der verbindlichen Übung sowie der Pflichtgegenstände der alternativen Ausbildungsschwerpunkte ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Innenarchitektur und Holztechnologien.
+4 Wie Stundentafel der Höheren Lehranstalt für Innenarchitektur und Holztechnologien.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -19796,9 +20240,21 @@ Siehe Anlage 1.
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**4. Pflichtgegenstände der alternativen Ausbildungsschwerpunkte**
+Für die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt B.1 und B.2 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/13
-<!-- {"label":"Anl. 1/13","id":"NOR40175009","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/13","id":"NOR40217048","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.13**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR KUNSTSTOFFTECHNIK**
@@ -19858,6 +20314,18 @@ ________________________
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der Wochenstundenzahlen.
 10 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Kunststofftechnik; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Lehrganges gemäß der Stundentafel der Höheren Lehranstalt für Kunststofftechnik.
+4 Wie Stundentafel der Höheren Lehranstalt für Kunststofftechnik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -20856,9 +21324,19 @@ Ausgewählte Experimente und Fallstudien zu den Bereichen eines vertiefenden Fac
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/14
-<!-- {"label":"Anl. 1/14","id":"NOR40175010","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/14","id":"NOR40217049","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.14**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR LEBENSMITTELTECHNOLOGIE – GETREIDE- UND BIOTECHNOLOGIE**
@@ -20917,6 +21395,18 @@ ____________________________
 6 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 7 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 8 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Lebensmitteltechnologie – Getreide- und Biotechnologie; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Lebensmitteltechnologie – Getreide- und Biotechnologie.
+4 Wie Stundentafel der Höheren Lehranstalt für Lebensmitteltechnologie – Getreide- und Biotechnologie.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -21973,9 +22463,19 @@ Eigenfinanzierung – junge Aktien, Venture Capital, Fremdfinanzierung – Bankk
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/15
-<!-- {"label":"Anl. 1/15","id":"NOR40175011","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/15","id":"NOR40217050","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.15**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR LEBENSMITTELTECHNOLOGIE – LEBENSMITTELSICHERHEIT**
@@ -22033,6 +22533,18 @@ __________________________
 6 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 7 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 8 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Lebensmitteltechnologie – Lebensmittelsicherheit; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Lebensmitteltechnologie – Lebensmittelsicherheit.
+4 Wie Stundentafel der Höheren Lehranstalt für Lebensmitteltechnologie – Lebensmittelsicherheit.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -22968,7 +23480,7 @@ Mikroskopie:
 Bedienung eines Lichtmikroskops, Verfahren zur Herstellung mikroskopischer Präparate, Interpretation mikroskopischer Bilder.
 Sensorische Prüfverfahren:
 Unterschiedsprüfungen und Rangordnungsprüfungen; Planung, Durchführung und Auswertung diverser sensorischer Versuche.
-**C. Unverbindliche Übung**
+**C. Verbindliche Übung**
 **SOZIALE UND PERSONALE KOMPETENZ**
 Siehe Anlage 1.
 **D. Pflichtpraktikum**
@@ -22998,9 +23510,19 @@ Eigenfinanzierung – junge Aktien, Venture Capital, Fremdfinanzierung – Bankk
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/16
-<!-- {"label":"Anl. 1/16","id":"NOR40175012","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/16","id":"NOR40217051","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.16**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR MASCHINENBAU**
@@ -23133,6 +23655,19 @@ ________________________
 10 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 11 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der angeführten Wochenstunden.
 12 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand der alternativen Ausbildungsschwerpunkte, Verbindliche Übung |
+| 4. Pflichtgegenstände der alternativen Ausbildungsschwerpunkte1 |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte gemäß der Stundentafel der Höheren Lehranstalt für Maschinenbau; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände der alternativen Ausbildungsschwerpunkte erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände, der verbindlichen Übung sowie der Pflichtgegenstände der alternativen Ausbildungsschwerpunkte ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Maschinenbau.
+4 Wie Stundentafel der Höheren Lehranstalt für Maschinenbau.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -25723,9 +26258,21 @@ Fertigungs – Simulation, Digital Mock-Up, Finite Elemente.
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**4. Pflichtgegenstände der alternativen Ausbildungsschwerpunkte**
+Für die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt B.1 bis B.7 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/17
-<!-- {"label":"Anl. 1/17","id":"NOR40175013","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/17","id":"NOR40217052","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.17**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR MECHATRONIK**
@@ -25795,6 +26342,19 @@ ________________________________
 8 Im Rahmen der schulautonomen Vertiefung sind bis zu zwei Pflichtgegenstände auszuwählen, wobei das Höchstausmaß von vier Stunden nicht überschritten werden darf. Mit Übungen im Ausmaß der in Klammern angeführten Wochenstunden.
 9 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 10 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand der schulautonomen Vertiefung, Verbindliche Übung |
+| 4. Pflichtgegenstände der schulautonomen Vertiefung1 |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände der schulautonomen Vertiefung gemäß der Stundentafel der Höheren Lehranstalt für Mechatronik; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände der schulautonomen Vertiefung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände der schulautonomen Vertiefung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände, der verbindlichen Übung sowie der Pflichtgegenstände der schulautonomen Vertiefung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Mechatronik.
+4 Wie Stundentafel der Höheren Lehranstalt für Mechatronik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -27040,9 +27600,21 @@ Raumtransformationen, Boolesche Operationen, Modellierung technischer Objekte mi
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**4. Pflichtgegenstände der schulautonomen Vertiefung**
+Für die Pflichtgegenstände der schulautonomen Vertiefung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt B.1 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E bis F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/18
-<!-- {"label":"Anl. 1/18","id":"NOR40175014","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/18","id":"NOR40217053","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.18**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR MEDIEN**
@@ -27135,6 +27707,19 @@ _____________________________
 7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A., B. bzw. B.1 bis B.5 angeführten Pflichtgegenständen.
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel für Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand der alternativen Ausbildungsschwerpunkte, Verbindliche Übung |
+| 4. Pflichtgegenstände der alternativen Ausbildungsschwerpunkte1 |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte gemäß der Stundentafel der Höheren Lehranstalt für Medien; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände der alternativen Ausbildungsschwerpunkte erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände, der verbindlichen Übung sowie der Pflichtgegenstände der alternativen Ausbildungsschwerpunkte ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Medien.
+4 Wie Stundentafel der Höheren Lehranstalt für Medien.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -28867,9 +29452,21 @@ Datendarstellung; Interpretation und Schlussfolgerungen; Umsetzung in einem Text
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**4. Pflichtgegenstände der alternativen Ausbildungsschwerpunkte**
+Für die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt B.1 bis B.5 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/19
-<!-- {"label":"Anl. 1/19","id":"NOR40175017","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/19","id":"NOR40217054","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.19**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR MEDIENINGENIEURE UND PRINTMANAGEMENT**
@@ -28926,6 +29523,18 @@ __________________________
 9 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 10 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 11 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel für Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Medieningenieure und Printmanagement; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Medieningenieure und Printmanagement.
+4 Wie Stundentafel der Höheren Lehranstalt für Medieningenieure und Printmanagement.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -30218,9 +30827,19 @@ Siehe Anlage 1.
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/20
-<!-- {"label":"Anl. 1/20","id":"NOR40175018","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/20","id":"NOR40217055","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.20**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR METALLISCHE WERKSTOFFTECHNIK**
@@ -30278,6 +30897,18 @@ ___________________________
 5 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 6 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 7 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel für Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Metallische Werkstofftechnik; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Metallische Werkstofftechnik.
+4 Wie Stundentafel der Höheren Lehranstalt für Metallische Werkstofftechnik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -31214,9 +31845,19 @@ Aufbau einer wissenschaftlichen Arbeit, formale Richtlinien, Quellennachweise un
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/21
-<!-- {"label":"Anl. 1/21","id":"NOR40175019","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/21","id":"NOR40217056","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.21**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR METALLURGIE UND UMWELTTECHNIK**
@@ -31273,6 +31914,18 @@ __________________________
 5 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 6 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 7 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel für Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Metallurgie und Umwelttechnik; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Metallurgie und Umwelttechnik.
+4 Wie Stundentafel der Höheren Lehranstalt für Metallurgie und Umwelttechnik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -32187,9 +32840,19 @@ Datendarstellung; Interpretation und Schlussfolgerungen; Umsetzung in einem Text
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/23
-<!-- {"label":"Anl. 1/23","id":"NOR40175020","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/23","id":"NOR40217057","since":"2019-09-01"} -->
 
 **Anlage 1.23**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR WIRTSCHAFTSINGENIEURE – BEKLEIDUNGSTECHNIK**
@@ -32246,6 +32909,18 @@ ________________________
 7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Bekleidungstechnik; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Bekleidungstechnik.
+4 Wie Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Bekleidungstechnik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -33240,9 +33915,19 @@ Datendarstellung, Interpretation und Schlussfolgerungen, Umsetzung in einem Text
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/24
-<!-- {"label":"Anl. 1/24","id":"NOR40175051","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/24","id":"NOR40217058","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.24**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR WIRTSCHAFTSINGENIEURE – BETRIEBSINFORMATIK**
@@ -33300,6 +33985,18 @@ _________________________________
 7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel für Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Religion | 2 | (III) |
+| 2. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Betriebsinformatik; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Betriebsinformatik.
+4 Wie Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Betriebsinformatik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -34323,9 +35020,19 @@ Datendarstellung; Interpretation und Schlussfolgerungen; Umsetzung in einem Text
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/25
-<!-- {"label":"Anl. 1/25","id":"NOR40175059","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/25","id":"NOR40217059","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.25**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR WIRTSCHAFTSINGENIEURE – HOLZTECHNIK**
@@ -34382,6 +35089,18 @@ __________________________
 6 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. und B. angeführten Pflichtgegenständen.
 7 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 8 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Holztechnik; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Holztechnik.
+4 Wie Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Holztechnik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -35507,9 +36226,19 @@ Datendarstellung, Interpretation und Schlussfolgerungen, Umsetzung in einem Text
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/26
-<!-- {"label":"Anl. 1/26","id":"NOR40175076","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/26","id":"NOR40217060","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.26**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR WIRTSCHAFTSINGENIEURE – LOGISTIK**
@@ -35567,6 +36296,18 @@ _________________________
 7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Logistik; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Logistik.
+4 Wie Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Logistik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -36600,9 +37341,19 @@ Datendarstellung; Interpretation und Schlussfolgerungen; Umsetzung in einem Text
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/27
-<!-- {"label":"Anl. 1/27","id":"NOR40175079","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/27","id":"NOR40217061","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.27**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR WIRTSCHAFTSINGENIEURE – MASCHINENBAU**
@@ -36659,6 +37410,18 @@ _________________________
 7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel für Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Maschinenbau; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Maschinenbau.
+4 Wie Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Maschinenbau.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -37637,9 +38400,19 @@ Datendarstellung, Interpretation und Schlussfolgerungen, Umsetzung in einem Text
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/28
-<!-- {"label":"Anl. 1/28","id":"NOR40175095","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/28","id":"NOR40217062","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage 1.28**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR WIRTSCHAFTSINGENIEURE TECHNISCHES MANAGEMENT**
@@ -37697,6 +38470,18 @@ ___________________________
 7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der im Abschnitt A. und B. angeführten Pflichtgegenständen.
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Technisches Management; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Technisches Management.
+4 Wie Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Technisches Management.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Betreffend die allgemeinbildenden Pflichtgegenstände im Abschnitt A, siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -38790,9 +39575,19 @@ Datendarstellung, Interpretation und Schlussfolgerungen, Umsetzung in einem Text
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/29
-<!-- {"label":"Anl. 1/29","id":"NOR40175096","since":"2015-09-18"} -->
+<!-- {"label":"Anl. 1/29","id":"NOR40217063","since":"2019-09-01"} -->
 
 **Anlage 1.29**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR WIRTSCHAFTSINGENIEURE – TEXTILTECHNIK**
@@ -38849,6 +39644,18 @@ ___________________________
 7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B. angeführten Pflichtgegenständen.
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+Stundentafel der Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übung4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Textiltechnik; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Textiltechnik.
+4 Wie Stundentafel der Höheren Lehranstalt für Wirtschaftsingenieure – Textiltechnik.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
@@ -39872,3 +40679,13 @@ Datendarstellung, Interpretation und Schlussfolgerungen, Umsetzung in einem Text
 Siehe BGBl. Nr. 37/1989 idgF.
 **G. Förderunterricht**
 Siehe Anlage 1.
+**H. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Siehe Anlage 1.
+**2. Religion**
+Siehe Anlage 1.
+**3. Weitere Pflichtgegenstände und Verbindliche Übung**
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übung**
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
