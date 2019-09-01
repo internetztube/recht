@@ -37,7 +37,7 @@ Die jungen Menschen sollen zu gesunden und gesundheitsbewussten, arbeitstüchtig
 § 2a. Personenbezogene Bezeichnungen in diesem Bundesgesetz sowie in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen, wie zB „Schüler“, „Lehrer“, umfassen Knaben und Mädchen bzw. Männer und Frauen gleichermaßen, außer es ist ausdrücklich anderes angeordnet.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40182157","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40212147","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **§ 3. Gliederung der österreichischen Schulen.**
 (1) Das österreichische Schulwesen stellt in seinem Aufbau eine Einheit dar. Seine Gliederung wird durch die Alters- und Reifestufen, die verschiedenen Begabungen und durch die Lebensaufgaben und Berufsziele bestimmt. Der Erwerb höherer Bildung und der Übertritt von einer Schulart in eine andere ist allen hiefür geeigneten Schülern zu ermöglichen. Schüler und Eltern sind über die Aufgaben und Voraussetzungen der verschiedenen Schularten zu informieren und insbesondere in der 4. und 8. Schulstufe sowie vor dem Abschluß einer Schulart über den nach den Interessen und Leistungen des Schülers empfehlenswerten weiteren Bildungsweg zu beraten.
@@ -55,8 +55,7 @@ Die jungen Menschen sollen zu gesunden und gesundheitsbewussten, arbeitstüchtig
 - 2. die entsprechenden Stufen der Sonderschule.
 (4) Sekundarschulen sind
 - 1. die Oberstufe der Volksschule,
-- 2. die Hauptschule (mit Ende des Schuljahres 2018/19 als Neue Mittelschule geführt),
-- 2a. die Neue Mittelschule,
+- 2. die Neue Mittelschule,
 - 3. die Polytechnische Schule,
 - 4. die entsprechenden Stufen der Sonderschule,
 - 5. die Berufsschulen,
@@ -64,7 +63,7 @@ Die jungen Menschen sollen zu gesunden und gesundheitsbewussten, arbeitstüchtig
 - 7. die höheren Schulen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 113/2006)
 (6) Pflichtschulen sind
-- 1. die allgemeinbildenden Pflichtschulen (Volksschulen, Hauptschulen, Neue Mittelschulen, Sonderschulen, Polytechnische Schulen),
+- 1. die allgemeinbildenden Pflichtschulen (Volksschulen, Mittelschulen, Sonderschulen, Polytechnische Schulen),
 - 2. die berufsbildenden Pflichtschulen (Berufsschulen).
 
 ## § 4
@@ -91,7 +90,7 @@ Sonstige Schulgebühren dürfen nicht eingehoben werden.
 (3) Die Beiträge für Schülerheime und den Betreuungsteil ganztägiger Schulformen gemäß Abs. 2 Z 2 sind durch Verordnung festzulegen, wobei diese höchstens kostendeckend sein dürfen, auf die finanzielle Leistungsfähigkeit der Schüler und der Unterhaltspflichtigen Bedacht zu nehmen ist und eine Durchschnittsberechnung für alle in Betracht kommenden Schularten zulässig ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40203716","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40203725","since":"2019-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Lehrpläne**
 § 6. (1) Der zuständige Bundesminister oder die zuständige Bundesministerin hat für die in diesem Bundesgesetz geregelten Schulen Lehrpläne (einschließlich der Betreuungspläne für ganztägige Schulformen) durch Verordnung festzusetzen. Die Bildungsdirektionen sind vor Erlassung solcher Verordnungen zu hören. In den Lehrplänen kann bei Bedarf vorgesehen werden, dass die Bildungsdirektionen zusätzliche Lehrplanbestimmungen zu erlassen haben; für Berufsschulen kann diese Ermächtigung generell, für die anderen Schularten nur in bestimmten Angelegenheiten sowie für den Fall der Aufhebung schulautonomer Lehrplanbestimmungen erfolgen.
@@ -136,7 +135,7 @@ An zumindest dreijährigen mittleren und höheren Schulen haben die Lehrpläne d
 (6) Die Anzahl der Klassen an Unterstufen von allgemein bildenden höheren Schulen, an denen Modellversuche durchgeführt werden, darf 10 vH der Anzahl der Klassen an Unterstufen von allgemein bildenden höheren Schulen im Bundesgebiet nicht übersteigen. Dieser Absatz gilt sinngemäß für private allgemein bildende höhere Schulen mit Öffentlichkeitsrecht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40197607","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40212148","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **§ 8. Begriffsbestimmungen**
 Im Sinne dieses Bundesgesetzes sind zu verstehen:
@@ -149,7 +148,7 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - g) unter Förderunterricht nicht zu beurteilende Unterrichtsveranstaltungen
   - aa) für Schüler, die in Pflichtgegenständen eines zusätzlichen Lernangebotes bedürfen, weil sie die Anforderungen in wesentlichen Bereichen nur mangelhaft erfüllen oder wegen eines Schulwechsels Umstellungsschwierigkeiten haben,
   - bb) in Sonderschulen auch für Schüler, die auf den Übertritt in eine Schule, die keine Sonderschule ist, vorbereitet werden sollen,
-  - cc) in Pflichtgegenständen, die leistungsdifferenziert geführt werden, nach Maßgabe der Bestimmungen des § 12 Abs. 6 und 6a des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986;
+  - cc) in Pflichtgegenständen, die leistungsdifferenziert geführt werden, nach Maßgabe der Bestimmungen des § 12 Abs. 6 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986;
 - h) unter Freigegenständen jene Unterrichtsgegenstände, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist, die beurteilt werden und deren Beurteilung keinen Einfluß auf den erfolgreichen Abschluß einer Schulstufe hat;
 - i) unter unverbindlichen Übungen jene Unterrichtsveranstaltungen, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist und die nicht beurteilt werden;
 - j) unter ganztägigen Schulformen Schulen mit Tagesbetreuung, an denen neben dem Unterricht eine Tagesbetreuung angeboten wird, wobei zum Besuch der Tagesbetreuung eine Anmeldung erforderlich ist und die Tagesbetreuung aus folgenden Bereichen besteht:
@@ -161,7 +160,7 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - m) unter Erziehern für die Lernhilfe Personen, die über die allgemeine Universitätsreife verfügen und den Hochschullehrgang zur Qualifikation für die Erteilung von Lernhilfe an ganztägigen Schulformen im Ausmaß von zumindest 60 ECTS-Anrechnungspunkten erfolgreich abgelegt haben;
 - n) unter Freizeitpädagogen (Erziehern für die Freizeit an ganztägigen Schulformen) Personen mit erfolgreichem Abschluss des Hochschullehrganges für Freizeitpädagogik gemäß dem Hochschulgesetz 2005, BGBl. I Nr. 30/2006;
 - o) unter differenzierten Pflichtgegenständen die Unterrichtsgegenstände Deutsch, Mathematik und Lebende Fremdsprache, in denen an der Neuen Mittelschule ab der 7. Schulstufe eine Unterscheidung nach grundlegender und vertiefter Allgemeinbildung erfolgt, wobei die Inhalte der vertieften Allgemeinbildung eine Auseinandersetzung mit den grundlegenden Bildungsinhalten in einer über die Grundanforderungen hinausgehenden Art auf einem höheren Komplexitätsgrad vorzusehen haben;
-- p) unter ergänzender differenzierender Leistungsbeschreibung eine verbale Beschreibung der Leistungsstärken des Schülers, die ihm gemeinsam mit der Schulnachricht und dem Zeugnis auszustellen ist;
+- p) unter ergänzender differenzierender Leistungsbeschreibung eine verbale Beschreibung der Leistungsstärken sowie Lernfortschritte des Schülers, die ihm gemeinsam mit der Schulnachricht und dem Zeugnis auszustellen ist;
 - q) unter Schulleiter der Leiter des Schulclusters, wenn mehrere Schulen im organisatorischen Verbund mit anderen Schulen geführt werden. Dieser kann bestimmte Angelegenheiten im Einzelfall allenfalls bestellten Bereichsleitern der am Schulcluster beteiligten Schulen übertragen.
 
 ## § 8a
@@ -295,7 +294,7 @@ Diese Schulcluster sind als „Schulcluster“ mit einem auf die Region, auf die
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 116/2008)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40138312","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40212150","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Lehrplan der Volksschule**
 § 10. (1) Im Lehrplan (§ 6) der Grundstufe I sind für Kinder, die die Vorschulstufe besuchen, als verbindliche Übungen vorzusehen: Religion, Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben, mathematische Früherziehung, Sachbegegnung, Verkehrserziehung, Bildnerisches Gestalten, Singen und Musizieren, Rhythmisch-musikalische Erziehung, Spiel, Werkerziehung, Bewegung und Sport.
@@ -305,7 +304,7 @@ Diese Schulcluster sind als „Schulcluster“ mit einem auf die Region, auf die
 (3) Im Lehrplan (§ 6) der Oberstufe sind vorzusehen:
 - 1. als Pflichtgegenstände: Religion, Deutsch, Lebende Fremdsprache, Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Geometrisches Zeichnen, Biologie und Umweltkunde, Physik und Chemie, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Ernährung und Haushalt, Bewegung und Sport;
 - 2. als verbindliche Übung: Berufsorientierung in der 7. und 8. Schulstufe.
-Die Bildungs- und Lehraufgaben sowie der Lehrstoff haben sich je nach den örtlichen Gegebenheiten am Lehrplan der Hauptschule (§ 16) oder der Neuen Mittelschule (§ 21b) zu orientieren.
+Die Bildungs- und Lehraufgaben sowie der Lehrstoff haben sich je nach den örtlichen Gegebenheiten am Lehrplan der Mittelschule (§ 21b) zu orientieren.
 (4) Für Kinder mit sonderpädagogischem Förderbedarf findet der Lehrplan der Volksschule insoweit Anwendung, als erwartet werden kann, daß ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 116/2008)
 
@@ -357,74 +356,6 @@ zu führen.
 
 **Klassenschülerzahl**
 § 14. Die Zahl der Schülerinnen und Schüler in einer Volksschulklasse ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
-
-## § 15
-<!-- {"label":"§ 15","id":"NOR40197618","since":"2017-09-16"} -->
-
-**2. Hauptschulen.**
-**Aufgabe der Hauptschule**
-§ 15. (1) Die Hauptschule schließt an die 4. Stufe der Volksschule an und hat die Aufgabe, in einem vierjährigen Bildungsgang eine grundlegende Allgemeinbildung zu vermitteln sowie den Schüler je nach Interesse, Neigung, Begabung und Fähigkeit für das Berufsleben und zum Übertritt in mittlere Schulen oder in höhere Schulen zu befähigen.
-(2) Die Schüler sind in den Pflichtgegenständen Deutsch, Lebende Fremdsprache und Mathematik durch die Einrichtung von Leistungsgruppen zu fördern. In der Regel sind drei, mindestens jedoch zwei Leistungsgruppen zu führen.
-(3) Unter Beachtung des Prinzips der sozialen Integration ist Schülern mit sonderpädagogischem Förderbedarf eine der Aufgabe der Sonderschule (§ 22) entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen des Schülers die Unterrichtsziele der Hauptschule anzustreben sind.
-
-## § 16
-<!-- {"label":"§ 16","id":"NOR40197620","since":"2018-09-01"} -->
-
-**§ 16. Lehrplan der Hauptschule**
-(1) Im Lehrplan (§ 6) der Hauptschule sind vorzusehen:
-- 1. als Pflichtgegenstände: Religion, Deutsch, Lebende Fremdsprache, Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Geometrisches Zeichnen, Biologie und Umweltkunde, Physik und Chemie, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Ernährung und Haushalt, Bewegung und Sport;
-- 2. als verbindliche Übungen: Digitale Grundbildung sowie in der 3. und 4. Klasse Berufsorientierung.
-(2) Für den Unterricht in Deutsch, Mathematik und Lebender Fremdsprache sind drei Leistungsgruppen vorzusehen. Die Anforderungen der höchsten Leistungsgruppe haben jenen der Unterstufe der allgemeinbildenden höheren Schule zu entsprechen.
-(3) Im Lehrplan ist als unverbindliche Übung Einführung in die Informatik vorzusehen.
-(4) Im Lehrplan für Sonderformen der Hauptschule (§ 19) ist auf den Schwerpunkt der Ausbildung Bedacht zu nehmen.
-(5) Für Schüler mit sonderpädagogischem Förderbedarf findet der Lehrplan der Hauptschule insoweit Anwendung, als erwartet werden kann, daß ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung. Für körperbehinderte und sinnesbehinderte Schüler, die nach erfolgreichem Abschluß der 4. Schulstufe einer Volksschule oder einer nach dem Lehrplan der Volksschule geführten Sonderschule in die Hauptschule aufgenommen werden, hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Aufgabe der Hauptschule (§ 15 Abs. 1 und 2) Abweichungen vom Lehrplan festzulegen.
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR12126490","since":"1997-09-01"} -->
-
-**Aufnahmsvoraussetzungen**
-§ 17. (1) Die Aufnahme in die Hauptschule setzt den erfolgreichen Abschluß der 4. Stufe der Volksschule voraus. Die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf setzt den Besuch der 4. Stufe der Volksschule oder der entsprechenden Stufe der Sonderschule voraus.
-(2) Die Aufnahme in eine Hauptschule unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung setzt die im Hinblick auf die besondere Aufgabe der Sonderform erforderliche Eignung voraus, die durch eine Eignungsprüfung festzustellen ist.
-
-## § 18
-<!-- {"label":"§ 18","id":"NOR40197621","since":"2017-09-16"} -->
-
-**Aufbau der Hauptschule**
-§ 18. (Grundsatzbestimmung) (1) Die Hauptschule umfaßt vier Schulstufen (5. bis 8. Schulstufe).
-(2) Die Schüler der Hauptschule sind ohne Berücksichtigung ihrer Leistungsfähigkeit in Klassen zusammenzufassen. Jeder Schulstufe hat eine Klasse zu entsprechen.
-(3) Die Schüler jeder Schulstufe sind in den Pflichtgegenständen Deutsch, Lebende Fremdsprache und Mathematik entsprechend der Einstufung in Leistungsgruppen nach Möglichkeit in Schülergruppen zusammenzufassen. Die Zusammenfassung in Schülergruppen kann bei einem gemeinsamen Unterricht von Schülern mit und Schülern ohne sonderpädagogischem Förderbedarf entfallen.
-(3a) Zur Ermöglichung eines zeitweisen gemeinsamen Unterrichtes von nicht behinderten Schülern und Schülern mit sonderpädagogischem Förderbedarf können zeitweise Hauptschulklassen und Sonderschulklassen gemeinsam geführt werden.
-(4) Hauptschulen können als ganztägige Hauptschulen geführt werden.
-
-## § 18a
-<!-- {"label":"§ 18a","id":"NOR40197665","since":"2019-01-01"} -->
-
-**Organisationsformen der Hauptschule**
-§ 18a. (Grundsatzbestimmung) Hauptschulen sind je nach den örtlichen Erfordernissen zu führen
-- 1. als selbständige Hauptschulen oder
-- 2. als Hauptschulklassen, die einer Volksschule, einer Sonderschule oder einer Polytechnischen Schule angeschlossen sind, oder
-- 3. als Expositurklassen einer selbständigen Hauptschule.
-Hierüber hat die Bildungsdirektion nach Anhörung des Schulforums und des Schulerhalters zu entscheiden.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR40197623","since":"2017-09-16"} -->
-
-**Sonderformen der Hauptschule**
-§ 19. (Grundsatzbestimmung) Als Sonderformen können Hauptschulen oder einzelne ihrer Klassen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung geführt werden.
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR40197624","since":"2017-09-16"} -->
-
-**§ 20. Lehrer.**
-(Grundsatzbestimmung) (1) Der Unterricht in den Hauptschulklassen ist durch Fachlehrer zu erteilen. Für den Unterricht von Schülern mit sonderpädagogischem Förderbedarf sind entsprechend ausgebildete Lehrer zusätzlich einzusetzen; für einzelne Unterrichtsgegenstände dürfen mit ihrer Zustimmung auch Lehrer eingesetzt werden, die keine besondere Ausbildung zur sonderpädagogischen Förderung besitzen.
-(2) Für jede Hauptschule sind ein Leiter und die erforderlichen weiteren Lehrer zu bestellen.
-(3) § 13 Abs. 2a und 3 ist anzuwenden.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR40197666","since":"2018-09-01"} -->
-
-**Klassenschülerzahl**
-§ 21. Die Zahl der Schülerinnen und Schüler in einer Hauptschulklasse ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 21a
 <!-- {"label":"§ 21a","id":"NOR40197626","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -498,18 +429,18 @@ Hierüber hat die Bildungsdirektion nach Anhörung des Schulforums und des Schul
 § 21h. Die Zahl der Schülerinnen und Schüler in einer Klasse einer Neuen Mittelschule ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40197633","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 22","id":"NOR40212160","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **3. Sonderschulen.**
 **Aufgabe der Sonderschule**
-§ 22. Die Sonderschule in ihren verschiedenen Arten hat physisch oder psychisch behinderte Kinder in einer ihrer Behinderungsart entsprechenden Weise zu fördern, ihnen nach Möglichkeit eine den Volksschulen oder Hauptschulen oder Neuen Mittelschulen oder Polytechnischen Schulen entsprechende Bildung zu vermitteln und ihre Eingliederung in das Arbeits- und Berufsleben vorzubereiten. Sonderschulen, die unter Bedachtnahme auf den Lehrplan der Hauptschule oder der Neuen Mittelschule geführt werden, haben den Schüler je nach Interesse, Neigung, Begabung und Fähigkeit auch zum Übertritt in mittlere oder in höhere Schulen zu befähigen.
+§ 22. Die Sonderschule in ihren verschiedenen Arten hat physisch oder psychisch behinderte Kinder in einer ihrer Behinderungsart entsprechenden Weise zu fördern, ihnen nach Möglichkeit eine den Volksschulen oder Mittelschulen oder Polytechnischen Schulen entsprechende Bildung zu vermitteln und ihre Eingliederung in das Arbeits- und Berufsleben vorzubereiten. Sonderschulen, die unter Bedachtnahme auf den Lehrplan der Mittelschule geführt werden, haben den Schüler je nach Interesse, Neigung, Begabung und Fähigkeit auch zum Übertritt in mittlere oder in höhere Schulen zu befähigen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40138333","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 23","id":"NOR40212691","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Lehrplan der Sonderschule**
-§ 23. (1) Die Lehrpläne (§ 6) der einzelnen Arten der Sonderschule sind unter Bedachtnahme auf die Bildungsfähigkeit der Schüler und unter Anwendung der Vorschriften über den Lehrplan der Volksschule oder der Hauptschule oder der Neuen Mittelschule oder der Polytechnischen Schule zu erlassen. An Sonderschulen für körperbehinderte Kinder ist der Unterricht in Bewegung und Sport als verbindliche oder unverbindliche Übung vorzusehen. Zusätzlich sind der Behinderung der Schüler entsprechende Unterrichtsgegenstände sowie therapeutische und funktionelle Übungen vorzusehen.
-(2) Soweit für einzelne Arten der Sonderschule eigene Lehrpläne erlassen werden, ist in diesen vorzusehen, daß Schüler in jenen Unterrichtsgegenständen nach dem Lehrplan der Volksschule, der Hauptschule, der Neuen Mittelschule oder der Polytechnischen Schule unterrichtet werden können, in denen ohne Überforderung die Erreichung des Lehrzieles erwartet werden kann.
+§ 23. (1) Die Lehrpläne (§ 6) der einzelnen Arten der Sonderschule sind unter Bedachtnahme auf die Bildungsfähigkeit der Schüler und unter Anwendung der Vorschriften über den Lehrplan der Volksschule oder der Neuen Mittelschule oder der Polytechnischen Schule zu erlassen. An Sonderschulen für körperbehinderte Kinder ist der Unterricht in Bewegung und Sport als verbindliche oder unverbindliche Übung vorzusehen. Zusätzlich sind der Behinderung der Schüler entsprechende Unterrichtsgegenstände sowie therapeutische und funktionelle Übungen vorzusehen.
+(2) Soweit für einzelne Arten der Sonderschule eigene Lehrpläne erlassen werden, ist in diesen vorzusehen, daß Schüler in jenen Unterrichtsgegenständen nach dem Lehrplan der Volksschule, der Neuen Mittelschule oder der Polytechnischen Schule unterrichtet werden können, in denen ohne Überforderung die Erreichung des Lehrzieles erwartet werden kann.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40212162","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
@@ -612,11 +543,11 @@ Hierüber hat die Bildungsdirektion nach Anhörung des Schulgemeinschaftsausschu
 § 33. Die Zahl der Schülerinnen und Schüler in einer Klasse einer Polytechnischen Schule ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40197644","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 33a","id":"NOR40212168","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **5. Praxisschulen**
 **Organisation der Praxisschulen**
-§ 33a. (1) In öffentliche Pädagogische Hochschulen als Praxisschulen eingegliederte Volksschulen, Hauptschulen oder Neue Mittelschulen sind Bundesschulen.
+§ 33a. (1) In öffentliche Pädagogische Hochschulen als Praxisschulen eingegliederte Volksschulen oder Mittelschulen sind Bundesschulen.
 (2) Neben den in Abs. 1 genannten Praxisschulen können mit Zustimmung des Schulerhalters auch andere öffentliche Schulen oder Schulen mit Öffentlichkeitsrecht als Praxisschulen herangezogen werden.
 (3) Für Praxisschulen gemäß Abs. 1 finden die für die betreffende Schulart geltenden Bestimmungen dieses Teiles mit der Maßgabe Anwendung, dass die näheren Festlegungen über den Aufbau, die Organisationsform und die Lehrer unter Bedachtnahme auf die landesgesetzlichen Bestimmungen desjenigen Bundeslandes, in dem die Pädagogische Hochschule ihren Sitz hat, sowie weiters unter Bedachtnahme auf die zusätzlichen Aufgaben der Praxisschulen gemäß § 23 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, durch den Rektor der Pädagogischen Hochschule zu treffen sind. Diese Festlegungen haben im Ziel- und Leistungsplan sowie im Ressourcenplan (§§ 30 und 31 des Hochschulgesetzes 2005) ihre Deckung zu finden und sind durch Anschlag in der Praxisschule kund zu machen.
 
@@ -667,14 +598,14 @@ Hierüber hat die Bildungsdirektion nach Anhörung des Schulgemeinschaftsausschu
 (6) Das Werkschulheim umfasst eine fünfjährige Oberstufe, in der neben der höheren Allgemeinbildung eine Handwerksausbildung zu vermitteln ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40197646","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 39","id":"NOR40212169","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **§ 39. Lehrplan der allgemeinbildenden höheren Schulen**
 (1) In den Lehrplänen (§ 6) der im § 36 genannten Formen der allgemein bildenden höheren Schulen sind als Pflichtgegenstände vorzusehen:
 Religion, Deutsch, eine lebende Fremdsprache, Latein (im Gymnasium, in den anderen Formen alternativ zur weiteren lebenden Fremdsprache), eine weitere Fremdsprache, Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Biologie und Umweltkunde, Physik, Chemie, Psychologie und Philosophie, Informations- und Kommunikationstechnologie, Musikerziehung, Bildnerische Erziehung, Werken (alternativ Technisches Werken oder Textiles Werken) – ausgenommen am Oberstufenrealgymnasium, Bewegung und Sport, ferner die für die einzelnen Formen der allgemein bildenden höheren Schulen im Hinblick auf deren spezifische Bildungsinhalte (§ 36) erforderlichen Pflichtgegenstände. In den Lehrplänen aller Formen der Oberstufe sind weiters in der 6. bis 8. Klasse Wahlpflichtgegenstände als alternative Pflichtgegenstände in einem solchen Stundenausmaß vorzusehen, dass unter Einbeziehung der sonstigen Pflichtgegenstände das Gesamtstundenausmaß der Pflichtgegenstände in der Oberstufe für alle Schüler gleich ist. Die Wahlpflichtgegenstände dienen der Ergänzung, Erweiterung oder Vertiefung der im ersten Satz angeführten Pflichtgegenstände und der spezifischen Bildungsinhalte der einzelnen Formen der allgemein bildenden höheren Schulen (§ 36).
 (1a) Im Lehrplan (§ 6) der in § 36 Z 1 genannten Formen der allgemein bildenden höheren Schule sind überdies als verbindliche Übungen vorzusehen:
 Digitale Grundbildung sowie in der 3. und 4. Klasse Berufsorientierung.
-(2) Eine unterschiedliche Gestaltung der Lehrpläne der Unterstufe der allgemein bildenden höheren Schule und der Hauptschule oder der Neuen Mittelschule darf den Übertritt von Schülern der Hauptschule oder der Neuen Mittelschule in die allgemein bildende höhere Schule (§ 40 Abs. 2 bis 3a) nicht erschweren. § 16 Abs. 2 zweiter Satz und § 21b Abs. 2 zweiter Satz sind anzuwenden.
+(2) Eine unterschiedliche Gestaltung der Lehrpläne der Unterstufe der allgemeinbildenden höheren Schule und der Mittelschule darf den Übertritt von Schülerinnen und Schülern der Mittelschule in die allgemeinbildende höhere Schule (§ 40 Abs. 2 bis 3) nicht erschweren. § 21b Abs. 2 zweiter Satz ist anzuwenden.
 (3) In der Unterstufe findet für Schüler mit sonderpädagogischem Förderbedarf der Lehrplan der allgemeinbildenden höheren Schule insoweit Anwendung, als erwartet werden kann, daß ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung. In der Unter- und Oberstufe hat die Schulbehörde erster Instanz für körperbehinderte und sinnesbehinderte Schüler, die nach Erfüllung der Aufnahmsvoraussetzungen im Sinne des § 40 in die allgemeinbildende höhere Schule aufgenommen werden, unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der allgemeinbildenden höheren Schule (§ 34 Abs. 1) Abweichungen vom Lehrplan festzulegen.
 (4) Die Lehrpläne der Sonderformen (§ 37) haben sich unter Bedachtnahme auf die besonderen Aufgaben dieser Schulen im wesentlichen nach den Lehrplänen der entsprechenden im § 36 genannten Formen zu richten, wobei das Angebot von Wahlpflichtgegenständen entfallen kann; bei Entfall von Wahlpflichtgegenständen können entsprechende Freigegenstände geführt werden.
 (5) Der Lehrplan des Werkschulheims hat sich nach dem Lehrplan einer der in den § 36 genannten Formen zu richten, wobei zur Erfüllung der Aufgaben des Werkschulheims im Sinne des § 37 Abs. 6 in einem ergänzenden Lehrplan die schulmäßige Ausbildung in einem Handwerk vorzusehen ist; dabei sind die Vorschriften über den Lehrplan der entsprechenden berufsbildenden mittleren Schulen (Teil B Abschnitt II) sinngemäß anzuwenden.
@@ -1455,7 +1386,7 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 Am Öffentlichen Gymnasium der Stiftung Theresianische Akademie in Wien darf in der 6. bis 8. Klasse eine dritte lebende Fremdsprache als Pflichtgegenstand geführt werden.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40212014","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"Art. 5","id":"NOR40212015","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Artikel V**
 **(Anm.: aus BGBl. Nr. 323/1975, zu BGBl. Nr. 242/1962)**
