@@ -11334,7 +11334,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (5) Der Hauptverband hat die Aufwendungen, die durch die Änderungen der Bestimmungen über die Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes (§§ 18a Abs. 1 bis 3, 76b Abs. 5a und 77 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2015) bis zum 31. Dezember 2016 entstanden sind, bis zum 31. März 2017 zu evaluieren. Die dafür erforderlichen Daten sind dem Hauptverband von den zuständigen Behörden zu übermitteln. Der Evaluierungsbericht ist dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz vorzulegen.
 
 ## § 689
-<!-- {"label":"§ 689","id":"NOR40201631","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 689","id":"NOR40218690","since":"2019-09-01","amended_by":"BGBl. I Nr. 98/2019"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 79/2015 (85. Novelle)**
 § 689. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 in Kraft:
@@ -11351,7 +11351,7 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 (6) Der Hauptverband und die in Betracht kommenden Versicherungsträger haben die technischen Voraussetzungen für die Meldung der monatlichen Beitragsgrundlagen nach den in Abs. 1 Z 2 genannten Bestimmungen bis zum Ablauf des 31. Dezember 2017 zu schaffen.
 (7) Im Kalenderjahr 2018 ist zur Einführung der monatlichen Beitragsgrundlagenmeldung nach den in Abs. 1 Z 2 genannten Bestimmungen vom Hauptverband und den in Betracht kommenden Versicherungsträgern ein Testbetrieb mit Lohnsoftwarehersteller/inne/n sowie ein organisierter Produktionstestbetrieb mit Dienstgebern durchzuführen.
 (8) Auf Meldepflichten, die Beitragszeiträume vor dem 1. Jänner 2019 betreffen, sind die §§ 33, 34, 41, 56, 58 und 113 in der am 31. Dezember 2018 geltenden Fassung weiterhin anzuwenden.
-(9) Für Meldeverstöße gem. § 114 Abs. 1 Z. 2 – 6 im Zeitraum 1. Jänner 2019 – 31. August 2019 werden keine Säumniszuschläge vorgeschrieben.
+(9) Für Meldeverstöße nach § 114 Abs. 1 Z 2 bis 6 im Zeitraum vom 1. Jänner 2019 bis zum Ablauf des 31. März 2020 sind keine Säumniszuschläge vorzuschreiben.
 
 ## § 690
 <!-- {"label":"§ 690","id":"NOR40178812","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
