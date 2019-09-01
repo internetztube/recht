@@ -71,21 +71,21 @@ language_status: "official"
 (2) Für die gemäß § 6 Abs. 2 eingerichteten Volksschulen sind Pflichtsprengel festzusetzen. Für Schüler, die nicht im Pflichtsprengel wohnen und die zum zweisprachigen Unterricht angemeldet werden, kann ein über den Pflichtsprengel hinausgehender Berechtigungssprengel festgelegt werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40138431","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 8","id":"NOR40212126","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **3. Abschnitt**
-**Hauptschulen, Neue Mittelschulen und Polytechnische Schulen**
-§ 8. (1) Neben den allgemeinen Formen der Hauptschule, der Neuen Mittelschule und der Polytechnischen Schule mit deutscher Unterrichtssprache sind im Burgenland insbesondere für die kroatische Volksgruppe und die ungarische Volksgruppe folgende Formen von Hauptschulen, Neuen Mittelschulen und Polytechnischen Schulen oder Klassen an Hauptschulen, Neuen Mittelschulen und Polytechnischen Schulen zu führen:
-- 1. Hauptschulen, Neue Mittelschulen und Polytechnische Schulen mit kroatischer oder ungarischer Unterrichtssprache,
-- 2. Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache, die in Hauptschulen, Neuen Mittelschulen und Polytechnischen Schulen mit deutscher Unterrichtssprache eingerichtet sind.
-Ferner sind die im Schuljahr 1993/94 im Rahmen von Schulversuchen zweisprachig geführten Hauptschulen oder Hauptschulklassen in dieser Form als Hauptschulen oder Neue Mittelschulen weiterhin zu führen, sofern die Voraussetzungen des § 10 Abs. 4 gegeben sind“
-(2) An den Hauptschulen, Neuen Mittelschulen und Polytechnischen Schulen mit kroatischer oder ungarischer Unterrichtssprache ist der Unterricht auf allen Schulstufen in kroatischer bzw. ungarischer Unterrichtssprache zu erteilen, doch ist die deutsche Sprache als Pflichtgegenstand mit sechs Wochenstunden zu führen. An Hauptschulen und Polytechnischen Schulen sind sowohl in Kroatisch bzw. in Ungarisch als auch in Deutsch Leistungsgruppen zu bilden.
-(3) An den in Hauptschulen und Polytechnischen Schulen mit deutscher Unterrichtssprache eingerichteten Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache ist die kroatische Sprache bzw. die ungarische Sprache auf allen Schulstufen mit vier Wochenstunden als leistungsdifferenzierter Pflichtgegenstand zu führen.
+**Mittelschulen und Polytechnische Schulen**
+§ 8. (1) Neben den allgemeinen Formen der Mittelschule und der Polytechnischen Schule mit deutscher Unterrichtssprache sind im Burgenland insbesondere für die kroatische Volksgruppe und die ungarische Volksgruppe folgende Formen von Mittelschulen und Polytechnischen Schulen oder Klassen an Mittelschulen und Polytechnischen Schulen zu führen:
+- 1. Mittelschulen und Polytechnische Schulen mit kroatischer oder ungarischer Unterrichtssprache,
+- 2. Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache, die in Mittelschulen und Polytechnischen Schulen mit deutscher Unterrichtssprache eingerichtet sind.
+Ferner sind die im Schuljahr 1993/94 im Rahmen von Schulversuchen zweisprachig geführten Hauptschulen oder Hauptschulklassen in dieser Form als Mittelschulen weiterhin zu führen, sofern die Voraussetzungen des § 10 Abs. 4 gegeben sind.
+(2) An den Mittelschulen und Polytechnischen Schulen mit kroatischer oder ungarischer Unterrichtssprache ist der Unterricht auf allen Schulstufen in kroatischer bzw. ungarischer Unterrichtssprache zu erteilen, doch ist die deutsche Sprache als Pflichtgegenstand mit sechs Wochenstunden zu führen. An Mittelschulen und Polytechnischen Schulen sind sowohl Kroatisch bzw. Ungarisch als auch Deutsch als leistungsdifferenzierte Pflichtgegenstände zu führen.
+(3) An den in Mittelschulen und Polytechnischen Schulen mit deutscher Unterrichtssprache eingerichteten Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache ist die kroatische Sprache bzw. die ungarische Sprache auf allen Schulstufen mit vier Wochenstunden als leistungsdifferenzierter Pflichtgegenstand zu führen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40138433","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 9","id":"NOR40212127","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
-§ 9. (1) Der Besuch des Unterrichts an Hauptschulen, Neuen Mittelschulen und Polytechnischen Schulen mit kroatischer oder ungarischer Unterrichtssprache oder der Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache bedarf einer Anmeldung. Die Anmeldung hat anläßlich der Aufnahme in die Schule zu erfolgen und ist auch zu Beginn der folgenden Schuljahre zulässig.
+§ 9. (1) Der Besuch des Unterrichts an Mittelschulen und Polytechnischen Schulen mit kroatischer oder ungarischer Unterrichtssprache oder der Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache bedarf einer Anmeldung. Die Anmeldung hat anläßlich der Aufnahme in die Schule zu erfolgen und ist auch zu Beginn der folgenden Schuljahre zulässig.
 (2) Die Anmeldung gemäß Abs. 1 wirkt bis zum Austritt aus der Schule und kann vorher nur zum Ende eines Schuljahres widerrufen werden. Sie ist beim Schulleiter einzubringen.
 (3) § 5 ist anzuwenden.
 
@@ -116,41 +116,41 @@ Ferner sind die im Schuljahr 1993/94 im Rahmen von Schulversuchen zweisprachig g
 (5) § 5 ist anzuwenden und gilt auch für Reifeprüfungszeugnisse.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40196874","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40212130","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **5. Abschnitt**
-**Anstalten der Lehrer- und Erzieherbildung**
+**Bildungsanstalten für Elementarpädagogik und Pädagogische Hochschulen**
 § 13. (1) Zur Heranbildung von Kindergärtnern und Kindergärtnerinnen für zweisprachige Kindergärten ist an zumindest einer öffentlichen Bildungsanstalt für Elementarpädagogik ein ergänzender Unterricht in kroatischer und ungarischer Sprache und ein entsprechendes zusätzliches Angebot im Bereich der Kindergartenpraxis in einem Ausmaß anzubieten, daß den Anforderungen einer Kindergartenarbeit in einem zweisprachigen Kindergarten Rechnung getragen werden kann.
-(2) Zur Heranbildung von Lehrern und Lehrerinnen für Volksschulen gemäß § 3 und für Hauptschulen sowie für Neue Mittelschulen gemäß § 8 sind an der Pädagogischen Akademie in Eisenstadt ein ergänzendes Studium in kroatischer und ungarischer Sprache und ein entsprechendes zusätzliches Angebot im Bereich der Unterrichtspraxis in einem Ausmaß anzubieten, daß den Anforderungen für die Erteilung des Unterrichtes in kroatischer bzw. ungarischer oder in deutscher und kroatischer bzw. deutscher und ungarischer Unterrichtssprache sowie für die Erteilung des Sprachunterrichtes in Kroatisch oder Ungarisch an allgemeinbildenden Pflichtschulen Rechnung getragen werden kann.
+(2) Zur Heranbildung von Lehrerinnen und Lehrern für Volksschulen gemäß § 3 und für Mittelschulen gemäß § 8 sind an einer Pädagogischen Hochschule im Burgenland je ein zusätzliches Studienangebot in kroatischer und ungarischer Sprache und ein entsprechendes zusätzliches Angebot im Bereich der pädagogisch-praktischen Studien einzurichten, dass den Anforderungen für die Erteilung des Unterrichtes in kroatischer bzw. ungarischer oder in deutscher und kroatischer bzw. deutscher und ungarischer Unterrichtssprache sowie für die Erteilung des Sprachunterrichtes in Kroatisch oder Ungarisch an allgemeinbildenden Pflichtschulen Rechnung getragen werden kann.
 (3) Die Teilnahme am zusätzlichen Angebot gemäß Abs. 1 und 2 bedarf einer Anmeldung. Hiebei sind angemessene Kenntnisse in Kroatisch bzw. Ungarisch nachzuweisen.
-(4) Personen, die die Reife- und Befähigungsprüfung an einer Bildungsanstalt für Elementarpädagogik oder die Befähigungsprüfung für Kindergärtnerinnen abgelegt haben, und Personen, die die Lehramtsprüfung an einer Pädagogischen Akademie abgelegt haben, können das zusätzliche Angebot gemäß Abs. 1 bzw. 2 als außerordentliche Schüler besuchen und ergänzende Prüfungen ablegen.
+(4) Personen, die die Reife- und Befähigungsprüfung an einer Bildungsanstalt für Elementarpädagogik oder die Befähigungsprüfung für Kindergärtnerinnen abgelegt haben, und Personen, die die Lehramtsprüfung an einer Pädagogischen Akademie oder an einer Pädagogischen Hochschule abgelegt haben, können das zusätzliche Angebot gemäß Abs. 1 als außerordentliche Schülerin oder außerordentlicher Schüler bzw. gemäß Abs. 2 als Studierende oder Studierender gemäß dem Hochschulgesetz 2005, BGBl. I Nr. 30/2006, besuchen und ergänzende Prüfungen ablegen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12127957","since":"1998-08-19","amended_by":"BGBl. I Nr. 136/1998"} -->
+<!-- {"label":"§ 14","id":"NOR40212131","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **6. Abschnitt**
 **Besondere sprachbildende Angebote**
 § 14. (1) Im Burgenland ist auch an den nicht durch in den Abschnitten 2 bis 4 genannten Schularten insbesondere für österreichische Staatsbürger der kroatischen oder ungarischen Volksgruppe nach Maßgabe des Bedarfs eine zusätzliche Ausbildung in Kroatisch und Ungarisch zu ermöglichen. In gleicher Weise ist eine zusätzliche Ausbildung im Romanes für die burgenländischen Roma zu ermöglichen.
 (2) Im Sinne des Abs. 1 ist an Schularten (Formen, Fachrichtungen), an denen eine lebende Fremdsprache Pflichtgegenstand ist und nicht eine bestimmte Fremdsprache im Hinblick auf das Ausbildungsziel verlangt wird, Kroatisch und Ungarisch wahlweise zu den anderen Fremdsprachen anzubieten. Dies gilt sinngemäß für die verbindliche Übung „Lebende Fremdsprache“ in der Grundschule.
-(3) Im Sinne des Abs. 1 sind an Hauptschulen, an Sonderschulen, an Polytechnischen Schulen, an mittleren und höheren Schulen sowie an den Akademien Kroatisch, Ungarisch und Romanes als Freigegenstände anzubieten.
+(3) Im Sinne des Abs. 1 sind an Mittelschulen, an Sonderschulen, an Polytechnischen Schulen, an mittleren und höheren Schulen sowie an den Akademien Kroatisch, Ungarisch und Romanes als Freigegenstände anzubieten.
 (4) Die Verpflichtungen gemäß Abs. 1 bis 3 gelten für die öffentlichen Schulen sowie für jene privaten Schulen, für die der Bund den Lehrer-Personalaufwand trägt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40196875","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 15","id":"NOR40212132","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **7. Abschnitt**
 **Schulaufsicht**
 § 15. Bei der Bildungsdirektion für das Burgenland ist eine Abteilung für die Angelegenheiten
-- 1. der Volks- und Hauptschulen sowie der Polytechnischen Schulen mit kroatischer oder ungarischer Unterrichtssprache,
-- 2. des Unterrichtes in kroatischer oder ungarischer Unterrichtssprache an zweisprachigen Volksschulen (Volksschulklassen) und an den Hauptschulabteilungen sowie Abteilungen der Polytechnischen Schulen für den Unterricht in kroatischer oder ungarischer Sprache,
+- 1. der Volks- und Mittelschulen sowie der Polytechnischen Schulen mit kroatischer oder ungarischer Unterrichtssprache,
+- 2. des Unterrichtes in kroatischer oder ungarischer Unterrichtssprache an zweisprachigen Volksschulen (Volksschulklassen) und an den Abteilungen der Mittelschulen sowie der Polytechnischen Schulen für den Unterricht in kroatischer oder ungarischer Sprache,
 - 3. der zweisprachigen allgemeinbildenden höheren Schule sowie
 - 4. des Unterrichtes in Kroatisch, Ungarisch und Romanes an anderen Schulen
 einzurichten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40163018","since":"2014-08-01","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 16","id":"NOR40212133","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
-§ 16. (1) Für die Inspektion der im § 15 Z 1 genannten Schulen und des im § 15 Z 2 genannten Unterrichts sind ein Fachinspektor, der die Lehrbefähigung für den Unterricht in deutscher und kroatischer Unterrichtssprache an Volks- oder Hauptschulen besitzt, und ein Fachinspektor, der die Lehrbefähigung für den Unterricht in deutscher und ungarischer Unterrichtssprache an Volks- oder Hauptschulen besitzt, zu bestellen, denen auch die Inspektion des sonstigen Unterrichts in Kroatisch bzw. Ungarisch an sonstigen Pflichtschulen im Burgenland obliegt.
+§ 16. (1) Für die Inspektion der im § 15 Z 1 genannten Schulen und des im § 15 Z 2 genannten Unterrichts sind ein Fachinspektor, der die Lehrbefähigung für den Unterricht in deutscher und kroatischer Unterrichtssprache an Volks- oder Mittelschulen besitzt, und ein Fachinspektor, der die Lehrbefähigung für den Unterricht in deutscher und ungarischer Unterrichtssprache an Volks- oder Mittelschulen besitzt, zu bestellen, denen auch die Inspektion des sonstigen Unterrichts in Kroatisch bzw. Ungarisch an sonstigen Pflichtschulen im Burgenland obliegt.
 (2) Für die Inspektion der im § 15 Z 3 genannten Schule sind ein Fachinspektor, der die Befähigung für den Unterricht in Kroatisch an höheren Schulen besitzt, und ein Fachinspektor, der die Befähigung für den Unterricht in Ungarisch an höheren Schulen besitzt, zu bestellen, denen auch die Inspektion des Unterrichtes in Kroatisch bzw. Ungarisch an sonstigen mittleren und höheren Schulen des Burgenlands obliegt.
 (3) An Stelle der in Abs. 1 und 2 genannten Fachinspektoren können Organe der Schulaufsicht, die die entsprechende Sprachkompetenz besitzen, mit den im Abs. 1 bzw. 2 umschriebenen Aufgaben betraut werden.
 
