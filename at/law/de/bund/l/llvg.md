@@ -95,6 +95,15 @@ hat. Die Verlängerung des Dienstverhältnisses über die Dauer der Induktionsph
 (10) Auf Landesvertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 3 Z 2 in Verbindung mit Art. I Abs. 5 bis 9 LLDG 1985 erfüllen und eine mindestens einjährige Lehrpraxis zurückgelegt haben, sind die Bestimmungen über die Induktionsphase nicht anzuwenden
 (11) Auf Landesvertragslehrpersonen für allgemein bildende Unterrichtsgegenstände, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 7 in Verbindung mit Artikel II Z 1.3 der Anlage zum LLDG 1985 erfüllen, und das Unterrichtspraktikum nach den Bestimmungen des Unterrichtspraktikumsgesetzes, BGBl. Nr. 145/1988, erfolgreich absolviert haben, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR40220131","since":"2019-09-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+
+**Mentorinnen und Mentoren**
+§ 6. (1) Voraussetzung für die Bestellung zur Mentorin oder zum Mentor ist eine mindestens fünfjährige Berufserfahrung als Lehrperson an einer Schule, deren Schulart im Schulorganisationsgesetz, BGBl. Nr. 242/1962, im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl Nr. 175/1966, im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Berufsschulen, BGBl. Nr. 319/1975, und im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen, BGBl. Nr. 320/1975, geregelt ist, und die Absolvierung des Hochschullehrganges „Mentoring, Berufseinstieg professionell begleiten“ im Umfang von mindestens 60 ECTS.
+(2) Die zu Mentorinnen oder Mentoren Bestellten haben im Bedarfsfall Landesvertragslehrpersonen in der Induktionsphase zu betreuen. Einer Mentorin oder einem Mentor dürfen gleichzeitig bis zu drei Landesvertragslehrpersonen in der Induktionsphase zugewiesen werden.
+(3) Die Mentorin oder der Mentor hat die Landesvertragslehrperson in der Induktionsphase bei der Planung und Gestaltung des Unterrichtes zu beraten, mit ihr deren Tätigkeit in Unterricht und Erziehung zu analysieren und zu reflektieren, sie im erforderlichen Ausmaß anzuleiten und sie in ihrer beruflichen Entwicklung zu unterstützen. Die Mentorin oder der Mentor hat den Unterricht der Landesvertragslehrperson in der Induktionsphase im erforderlichen Ausmaß zu beobachten. Die Mentorin oder der Mentor hat ein Entwicklungsprofil der Landesvertragslehrperson in der Induktionsphase zu erstellen und bis spätestens drei Monate vor Ablauf der Induktionsphase ein Gutachten zu deren Verwendungserfolg zu erstatten.
+(4) Bis zum Schuljahr 2029/2030 dürfen auch Lehrpersonen als Mentorinnen oder als Mentoren eingesetzt werden, die einen einschlägigen Lehrgang im Umfang von mindestens 30 ECTS absolviert haben oder die für diese Tätigkeit auf Grund ihrer bisherigen Verwendung insbesondere in den Bereichen Team- und Personalentwicklung sowie auf Grund ihrer Kommunikationsfähigkeit besonders geeignet sind.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40185811","since":"2016-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
