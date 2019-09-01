@@ -27,7 +27,7 @@ language_status: "official"
 § 1a. Wenn Schulen im organisatorischen Verbund mit anderen Schulen als Schulcluster geführt werden, dann ist unter Schulleiter oder Schulleiterin der Leiter oder die Leiterin des Schulclusters zu verstehen, der oder die bestimmte Angelegenheiten im Einzelfall allenfalls bestellten Bereichsleitern oder Bereichsleiterinnen der am Schulcluster beteiligten Schulen übertragen kann.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40212196","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40214461","since":"2019-09-01","amended_by":"BGBl. I Nr. 49/2019"} -->
 
 **Schuljahr**
 § 2. (1) Das Schuljahr beginnt in den Bundesländern Burgenland, Niederösterreich und Wien am ersten Montag, in den Bundesländern Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol und Vorarlberg am zweiten Montag im September und dauert bis zum Beginn des nächsten Schuljahres.
@@ -35,7 +35,7 @@ language_status: "official"
 - 1. Das Unterrichtsjahr umfaßt
   - a) das erste Semester, welches mit dem Schuljahr beginnt und mit dem Anfang der Semesterferien endet;
   - b) die Semesterferien in der Dauer einer Woche, welche in den Bundesländern Niederösterreich und Wien am ersten Montag im Februar, in den Bundesländern Burgenland, Kärnten, Salzburg, Tirol und Vorarlberg am zweiten Montag im Februar und in den Bundesländern Oberösterreich und Steiermark am dritten Montag im Februar beginnen;
-  - c) das zweite Semester, welches an dem den Semesterferien folgenden Montag beginnt und mit dem Beginn der Hauptferien endet; für die letzte Stufe von Schulen, in welchen Reife-, Diplom-, Befähigungs- oder Abschlußprüfungen vorgesehen sind, endet das zweite Semester mit dem Tag vor dem Beginn der Klausurprüfung.
+  - c) das zweite Semester, welches an dem den Semesterferien folgenden Montag beginnt und mit dem Beginn der Hauptferien endet; für die letzte Stufe von Schulen, in welchen Reife-, Diplom-, Befähigungs- oder Abschlußprüfungen vorgesehen sind, endet das zweite Semester mit dem Sonntag vor dem Beginn der Klausurprüfung.
 - 2. Die Hauptferien beginnen in den Bundesländern Burgenland, Niederösterreich und Wien an dem Samstag, der frühestens auf den 28. Juni und spätestens auf den 4. Juli fällt, in den Bundesländern Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol und Vorarlberg an dem Samstag, der frühestens auf den 5. Juli und spätestens auf den 11. Juli fällt; sie enden mit dem Beginn des nächsten Schuljahres.
 (2a) Abweichend von Abs. 2 Z 1 lit. b kann der zuständige Bundesminister, wenn die Bildungsdirektion und das Land aus fremdenverkehrspolitischen Gründen gleichlautende Anträge stellen, durch Verordnung den Beginn der Semesterferien um eine Woche verlegen, sofern verkehrspolitische Gründe oder überregionale Interessen nicht entgegenstehen. Eine solche Verordnung ist vor Beginn des Kalenderjahres zu erlassen, das den Semesterferien vorangeht.
 (3) Alle Tage des Unterrichtsjahres, die nicht nach den folgenden Bestimmungen schulfrei sind, sind Schultage.
@@ -63,11 +63,11 @@ language_status: "official"
 (4) Der Schulleiter oder die Schulleiterin kann nach den beruflichen Erfordernissen der Erziehungsberechtigten und nach infrastrukturellen Gegebenheiten vorsehen, dass vor Beginn des Unterrichts und nach dem Ende des Unterrichts sowie an den gemäß § 2 Abs. 5 schulfrei erklärten Tagen eine Beaufsichtigung von Schülerinnen und Schülern in der Schule durch geeignete Personen gemäß § 44a des Schulunterrichtsgesetzes erfolgt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40196928","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40214462","since":"2019-09-01","amended_by":"BGBl. I Nr. 49/2019"} -->
 
 **Unterrichtstunden und Pausen**
 § 4. (1) Eine Unterrichtsstunde hat 50 Minuten zu dauern. Aus Gründen der pädagogischen Zweckmäßigkeit oder aus organisatorischen Gründen kann die Unterrichtsstunde in der Dauer von 50 Minuten durch den Schulleiter für einzelne oder alle Unterrichtsgegenstände an einzelnen oder allen Unterrichtstagen unter Beachtung der lehrplanmäßig vorgesehenen Wochenstundenzahl in den einzelnen Unterrichtsgegenständen auch als Unterrichtseinheit mit weniger oder mit mehr als 50 Minuten festgelegt werden.
-(2) Zwischen den einzelnen Unterrichtseinheiten sind ausreichende Pausen in der Dauer von mindestens fünf Minuten vorzusehen. In der Mittagszeit ist eine ausreichende Pause zur Einnahme eines Mittagessens und zur Vermeidung von Überanstrengung der Schüler festzusetzen.
+(2) Zwischen den einzelnen Unterrichtseinheiten sind nach Bedarf ausreichende Pausen vorzusehen. In der Mittagszeit ist eine ausreichende Pause zur Einnahme eines Mittagessens und zur Vermeidung von Überanstrengung der Schüler festzusetzen.
 (Anm.: Abs. 3 und 4 aufgehoben durch Art. 12 Z 10, BGBl. I Nr. 138/2017)
 
 ## § 5
@@ -95,7 +95,7 @@ language_status: "official"
 § 7. Wenn sich Verordnungen nur auf einzelne Schulen beziehen, so sind sie abweichend von den sonst geltenden Bestimmungen über die Kundmachung solcher Verordnungen durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Die Erziehungsberechtigten der Schüler sind in geeigneter Weise auf diese Kundmachung hinzuweisen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40214463","since":"2019-06-13","amended_by":"BGBl. I Nr. 49/2019"} -->
+<!-- {"label":"§ 8","id":"NOR40214466","since":"2019-09-01","amended_by":"BGBl. I Nr. 49/2019"} -->
 
 **ABSCHNITT II**
 **(Grundsatzbestimmungen)**
