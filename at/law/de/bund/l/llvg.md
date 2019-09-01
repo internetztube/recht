@@ -65,6 +65,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (8) Zuordnungsvoraussetzung für Landesvertragslehrpersonen für Religion ist ergänzend zu Abs. 2 oder 3 die kirchlich oder religionsgesellschaftlich erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen oder religionsgesellschaftlichen Vorschriften.
 (9) Landesvertragslehrpersonen an zweisprachigen Schulen oder Klassen sowie an Schulen oder Klassen mit einer anderen als der deutschen Sprache als Unterrichtssprache haben die der Schulart entsprechende Befähigung zur Erteilung des Unterrichtes auch in der betreffenden Unterrichtssprache nachzuweisen, sofern sie in dieser Unterrichtssprache tatsächlich Unterricht zu erteilen haben.
 (10) Die in Anlage Art. I Abs. 5 bis 13 LLDG 1985 enthaltenen Bestimmungen gelten als Bestimmungen über die Voraussetzungen für die Zuordnung.
+(10a) Die Erfüllung der Voraussetzungen gemäß Artikel II Z 1.3 der Anlage zum LLDG 1985 gilt als Nachweis der Lehrbefähigung im Sinne des Abs. 2 Z 1 und 2.
 (11) Solange geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, trotz Ausschreibung der Planstelle nicht gefunden werden, dürfen auch Personen aufgenommen werden, die den Nachweis der Zuordnungsvoraussetzungen nicht zur Gänze erbringen, wenn zu erwarten ist, dass sie die Zuordnungsvoraussetzungen erfüllen werden.
 
 ## § 4
@@ -317,12 +318,15 @@ an Dienstleistung entfallen.
 
 **Dienstzulagen für bestimmte Funktionen**
 § 20. (1) Einer Landesvertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
-(Anm.: Z 1 tritt mit 1.9.2019 in Kraft)
+- 1. Mentoring (§ 6),
 - 2. Bildungsberatung (Abs. 2),
 - 3. Sonder- und Heilpädagogik (Abs. 3).
 (2) Die mit der Funktion Bildungsberatung beauftragte Landesvertragslehrperson hat über Bildungswege und Weiterbildungsmöglichkeiten zu informieren und bei Lern- und Verhaltensschwierigkeiten zu beraten und Hilfe zu vermitteln.
 (3) Eine Betrauung mit der Funktion Sonder- und Heilpädagogik liegt vor, wenn die Landesvertragslehrperson zu Unterrichtstätigkeiten in Bezug auf Schülerinnen und Schüler mit sonderpädagogischem Förderbedarf oder von körper- und sinnesbehinderten Schülerinnen und Schülern herangezogen wird.
-(Anm.: Abs. 4 tritt mit 1.9.2019 in Kraft)
+(4) Die Dienstzulage gemäß Abs. 1 Z 1 beträgt für die Betreuung
+- 1. einer Landesvertragslehrperson in der Induktionsphase 101,3 €,
+- 2. von zwei Landesvertragslehrpersonen in der Induktionsphase 134,8 € und
+- 3. von drei Landesvertragslehrpersonen in der Induktionsphase 168,3 €.
 (5) Die Dienstzulage gemäß Abs. 1 Z 2 und 3 beträgt jeweils 168,3 €.
 (6) Landesvertragslehrpersonen, auf die § 8 Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 336,7 €, ab einer Funktionsdauer von fünf Jahren 505,1 €.
 (7) Landesvertragslehrpersonen, die mit der verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung betraut sind, gebührt eine Dienstzulage in der Höhe von
