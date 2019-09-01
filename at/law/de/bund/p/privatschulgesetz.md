@@ -195,12 +195,12 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 (6) Die Feststellung der den einzelnen konfessionellen Schulen zukommenden Lehrerdienstposten wird mit Beginn des auf die Einbringung des Antrages gemäß Abs. 2 und die Änderung der maßgeblichen Voraussetzungen folgenden Monatsersten wirksam, sofern der Antrag jedoch für ein bevorstehendes Schuljahr oder einen bevorstehenden Teil eines Schuljahres vorgelegt wird, frühestens mit Beginn des Schuljahres beziehungsweise des Teiles des Schuljahres.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40138442","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 19","id":"NOR40212209","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **§ 19. Art der Subventionierung.**
 (1) Die Subventionen zum Personalaufwand sind nach Maßgabe der Bestimmungen dieses Abschnittes zu gewähren:
 - a) durch Zuweisung von Bundeslehrern oder Bundesvertragslehrern durch den Bund als lebende Subventionen an die Schule, soweit es sich nicht um eine in lit. b genannte Schule handelt, oder
-- b) durch Zuweisung von Landeslehrern oder Landesvertragslehrern durch das Land als lebende Subventionen an Volks- und Hauptschulen, Neuen Mittelschulen, Sonderschulen, Polytechnische Schulen und Berufsschulen.
+- b) durch Zuweisung von Landeslehrern oder Landesvertragslehrern durch das Land als lebende Subventionen an Volksschulen, Mittelschulen, Sonderschulen, Polytechnische Schulen und Berufsschulen.
 (2) Die Kosten der Subventionen zum Personalaufwand sind auch in den Fällen des Abs. 1 lit. b vom Bund zu tragen.
 (3) Ist die Zuweisung eines Lehrers nach Abs. 1 nicht möglich, so hat der Bund für den unterrichtenden Lehrer eine Vergütung in der Höhe der Entlohnung zu leisten, die diesem Lehrer zustehen würde, wenn er entsprechend der Art der betreffenden Schule entweder Bundes- oder Landesvertragslehrer wäre. Erfüllt dieser Lehrer die Anstellungserfordernisse nicht, ist die Vergütung in der Höhe der Entlohnung festzusetzen, die in gleichartigen Fällen in der Regel Bundes(Landes)vertragslehrern gegeben wird. Der Bund hat auch die für einen solchen Lehrer für den Dienstgeber auf Grund gesetzlicher Vorschriften anfallenden Leistungen bis zu der der Vergütung entsprechenden Höhe zu ersetzen. Durch die Zahlung der Vergütung wird ein Dienstverhältnis zum Bund nicht begründet.
 (4) Die Vergütung gemäß Abs. 3 ist an den unterrichtenden Lehrer auszuzahlen. Sofern der Lehrer jedoch Angehöriger eines Ordens oder einer Kongregation der katholischen Kirche ist und die Schule, an der er unterrichtet, von diesem Orden oder dieser Kongregation erhalten wird, ist die Vergütung an den Schulerhalter zu zahlen.
@@ -214,7 +214,7 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 (2) Die Zuweisung ist aufzuheben, wenn der Lehrer dies beantragt oder wenn die zuständige kirchliche (religionsgesellschaftliche) Oberbehörde die weitere Verwendung des Lehrers an der betreffenden Schule aus religiösen Gründen für untragbar erklärt und aus diesem Grunde die Aufhebung der Zuweisung bei der zuständigen Dienstbehörde beantragt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40138443","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 21","id":"NOR40212210","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **B. Subventionierung sonstiger Privatschulen.**
 **§ 21. Voraussetzungen.**
@@ -223,7 +223,7 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 - b) mit der Führung der Schule nicht die Erzielung eines Gewinnes bezweckt wird,
 - c) für die Aufnahme der Schüler nur die für öffentliche Schulen geltenden Aufnahmsbedingungen maßgebend sind und
 - d) die Schülerzahl in den einzelnen Klassen nicht unter den an öffentlichen Schulen gleicher Art und gleicher örtlicher Lage üblichen Klassenschülerzahlen liegt.
-(2) Ein Bedarf im Sinne des Abs. 1 lit. a ist bei privaten Volksschulen, Hauptschulen oder Neuen Mittelschulen jedenfalls nicht gegeben, wenn dadurch die Organisationshöhe einer öffentlichen Volksschule, Hauptschule oder Neuen Mittelschule, in deren Sprengel die Privatschule liegt, gemindert wird.
+(2) Ein Bedarf im Sinne des Abs. 1 lit. a ist bei privaten Volksschulen oder Mittelschulen jedenfalls nicht gegeben, wenn dadurch die Organisationshöhe einer öffentlichen Volksschule oder Mittelschule, in deren Sprengel die Privatschule liegt, gemindert wird.
 (3) Die Art der Subventionierung für die im Abs. 1 genannten Schulen richtet sich nach § 19 Abs. 1. Vor Zuweisung eines Lehrers als lebende Subvention ist der Schulerhalter zu hören.
 
 ## § 22
