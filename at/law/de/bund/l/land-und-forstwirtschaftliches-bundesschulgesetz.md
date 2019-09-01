@@ -410,3 +410,9 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 
 **Übergangsbestimmung betreffend Schulversuche**
 § 40. Schulversuche auf der Grundlage des § 6 in der Fassung vor dem Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, enden zu dem in der Bewilligung des Schulversuches vorgesehenen Zeitpunkt, spätestens jedoch mit Ablauf des 31. August 2025. § 6 Abs. 4 ist anzuwenden.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40212013","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+
+**Übergangsbestimmung betreffend die Einführung der Mittelschule**
+§ 41. Für Aufnahmsbewerberinnen und Aufnahmsbewerber an land- und forstwirtschaftlichen Lehranstalten, die die Hauptschule bis Ablauf des Schuljahres 2018/19 oder die Neue Mittelschule bis Ablauf des Schuljahres 2020/21 oder die Pflichtschulabschluss-Prüfung nach dem Pflichtschulabschluss-Prüfungs-Gesetz, BGBl. I Nr. 72/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 oder einer früheren Fassung, bis Ablauf des Schuljahres 2022/23 abgeschlossen haben, gilt der § 12 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018.
