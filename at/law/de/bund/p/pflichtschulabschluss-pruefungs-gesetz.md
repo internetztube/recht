@@ -13,7 +13,7 @@ language_status: "official"
 # Pflichtschulabschluss-Prüfungs-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40141533","since":"2012-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40212137","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Regelungsinhalt und Regelungszweck**
 § 1. (1) Dieses Bundesgesetz regelt den Erwerb der mit dem erfolgreichen Abschluss der 8. Schulstufe bzw. der erfolgreichen Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht verbundenen Berechtigungen durch Jugendliche und Erwachsene, welche den Pflichtschulabschluss nicht im Rahmen des Schulbesuches oder sonst durch Externistenprüfungen erlangt haben und die Voraussetzungen für die Zulassung zur Prüfung (§ 2) erfüllen.
@@ -21,7 +21,7 @@ language_status: "official"
 (3) Der Erwerb der mit dem Pflichtschulabschluss gemäß Abs. 1 verbundenen Berechtigungen durch Jugendliche und Erwachsene verfolgt den Zweck, einen altersgerechten Zugang zu weiterer Bildung zu eröffnen und für Absolventen und Absolventinnen verbesserte Bedingungen für den Einstieg in das Berufsleben oder für das berufliche Fortkommen zu schaffen.
 (4) Mit der erfolgreichen Ablegung der Externistenprüfungen gemäß Abs. 1 und 2 (Pflichtschulabschluss-Prüfung) werden die mit
 - 1. dem erfolgreichen Abschluss der 8. Schulstufe bzw. der erfolgreichen Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht und
-- 2. dem erfolgreichen Abschluss der 4. Klasse der Hauptschule oder der 8. Klasse der Volksschuloberstufe oder der 4. Klasse der Neuen Mittelschule oder der Polytechnischen Schule auf der 8. Schulstufe
+- 2. dem erfolgreichen Abschluss der 8. Klasse der Volksschuloberstufe oder der 4. Klasse der Mittelschule oder der Polytechnischen Schule auf der 8. Schulstufe
 verbundenen Berechtigungen erlangt, wobei nach den Erfordernissen der verschiedenen Schularten mittlerer und höherer Schulen durch Verordnung des zuständigen Regierungsmitglieds zu bestimmen ist, welche Prüfungsgebiete gemäß § 3 Abs. 1 Z 4 für die Aufnahme in bestimmte mittlere und höhere Schulen erfolgreich absolviert sein müssen.
 (5) Nach erfolgreicher Absolvierung der Pflichtschulabschluss-Prüfung können zusätzliche Teilprüfungen über jene Prüfungsgebiete gemäß § 3 Abs. 1 Z 4 abgelegt werden, deren erfolgreiche Absolvierung gemäß der auf Grund des Abs. 4 ergangenen Verordnung im Hinblick auf den beabsichtigten weiterführenden Schulbesuch erforderlich ist. Auf zusätzliche Teilprüfungen zur Pflichtschulabschluss-Prüfung finden die nachstehenden Bestimmungen über die Pflichtschulabschluss-Prüfung bzw. über Teilprüfungen derselben sinngemäß Anwendung.
 
@@ -106,13 +106,13 @@ Andernfalls hat die Gesamtbeurteilung auf „Nicht bestanden“ zu lauten.
 (3) Die Teilprüfungszeugnisse gemäß Abs. 1 sowie das Zeugnis über die Pflichtschulabschluss-Prüfung gemäß Abs. 2 sind entsprechend den Anlagen 1 und 2 zu diesem Bundesgesetz auf dem für öffentliche Schulen vorgesehenen Unterdruckpapier zu gestalten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40197030","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40212141","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Lehrgänge zur Vorbereitung auf die Pflichtschulabschluss-Prüfung**
 § 8. (1) Auf Antrag einer Einrichtung der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt ist, oder einer öffentlichen Schule im Rahmen der Teilrechtsfähigkeit (Rechtsträger) kann das zuständige Regierungsmitglied einen Lehrgang als zur Vorbereitung auf die Pflichtschulabschluss-Prüfung geeignet anerkennen.
 (2) Die Anerkennung hat zu erfolgen, wenn
 - 1. der vorzulegende Lehr- oder Studienplan von seinen Anforderungen her den Prüfungsanforderungen gemäß § 3 zumindest gleichwertig ist und
-- 2. die Vortragenden sowie die Prüfer und Prüferinnen über den erfolgreichen Abschluss eines facheinschlägigen, zum Unterricht an Hauptschulen, Neuen Mittelschulen, Polytechnischen Schulen oder mittleren und höheren Schulen befähigenden Studiums an einer anerkannten postsekundären Bildungseinrichtung verfügen.
+- 2. die Vortragenden sowie die Prüfer und Prüferinnen über den erfolgreichen Abschluss eines facheinschlägigen, zum Unterricht an Mittelschulen, Polytechnischen Schulen oder mittleren und höheren Schulen befähigenden Studiums an einer anerkannten postsekundären Bildungseinrichtung verfügen.
 Als Vortragende in Lehrgängen zur Vorbereitung auf die Pflichtschulabschluss-Prüfung kommen auch Personen in Betracht, welche ein facheinschlägiges Studium an einer anerkannten postsekundären Bildungseinrichtung erfolgreich abgeschlossen haben und über eine zumindest zwölfmonatige Berufserfahrung als Vortragende in der Aus-, Fort- oder Weiterbildung verfügen.
 (3) Die Anerkennung eines Lehrgangs nach Abs. 1 und 2 erfolgt im Hinblick auf den eingereichten Lehr- oder Studienplan für die Dauer von höchstens fünf Jahren und ist bei Änderung oder Neuerlassung desselben neu zu beantragen.
 (4) Die Anerkennung erfolgt durch Bescheid. Vor der Anerkennung ist die örtlich zuständige Bildungsdirektion zu hören. Die Anerkennung ist gemeinsam mit dem Lehr- oder Studienplan, der dem anerkannten Lehrgang zu Grunde liegt, durch den Rechtsträger gemäß Abs. 1 auf geeignete Weise kund zu machen.
