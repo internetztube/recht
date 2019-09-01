@@ -114,7 +114,7 @@ Der Eintritt dieses Ausgleichs und die Dauer des Vorliegens dieser Eignung ist d
 (2) Personen, bei denen Defekte an den Gliedmaßen im Sinne des Abs. 1 Z 3 oder 5 festgestellt wurden, die durch Verwendung von Körperersatzstücken oder Behelfen oder von Fahrzeugen mit bestimmten Merkmalen oder von Invalidenkraftfahrzeugen oder Ausgleichkraftfahrzeugen ausgeglichen werden können, gelten unter den in § 8 Abs. 3 Z 2 oder 3 FSG angeführten Voraussetzungen als zum Lenken von Kraftfahrzeugen bedingt oder beschränkt geeignet.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40131377","since":"2011-10-01","amended_by":"BGBl. II Nr. 280/2011"} -->
+<!-- {"label":"§ 7","id":"NOR40216795","since":"2019-09-01","amended_by":"BGBl. II Nr. 228/2019"} -->
 
 **Sehvermögen**
 § 7. (1) Alle Bewerber um eine Lenkberechtigung müssen sich einer Untersuchung unterziehen, um festzustellen, dass sie einen für das sichere Lenken von Kraftfahrzeugen ausreichenden Visus (Abs. 2 Z 1) haben. Diese Untersuchung hat auch eine grobe Überprüfung des Gesichtsfeldes (Abs. 2 Z 2) zu umfassen. In Zweifelsfällen ist der Bewerber von einem Facharzt für Augenheilkunde und Optometrie zu untersuchen. Die in Abs. 2 Z 3 und 4 genannten Kriterien sowie andere Störungen der Sehfunktion, die ein sicheres Fahren in Frage stellen können sowie das Vorliegen fortschreitender Augenkrankheiten sind bei dieser Untersuchung nicht einzeln zu untersuchen. In Zweifelsfällen oder beim Verdacht auf Vorliegen fortschreitender Augenerkrankungen ist der Bewerber von einem Facharzt für Augenheilkunde und Optometrie zu untersuchen.
@@ -123,8 +123,8 @@ Der Eintritt dieses Ausgleichs und die Dauer des Vorliegens dieser Eignung ist d
   - a) für das Lenken von Kraftfahrzeugen der Gruppe 1 beim beidäugigen Sehen von mindestens 0,5
   - b) für das Lenken von Kraftfahrzeugen der Gruppe 2 von mindestens 0,8 auf einem Auge und von mindestens 0,1 auf dem anderen;
 - 2. ein beidäugiges Gesichtsfeld
-  - a) für das Lenken von Kraftfahrzeugen der Gruppe 1 mit Außengrenzen von horizontal mindestens 120 Grad, davon rechts und links mindestens 50 Grad und nach oben und unten mindestens 20 Grad und ohne Ausfall im zentralen Bereich von 20 Grad Durchmesser;
-  - b) für das Lenken von Kraftfahrzeugen der Gruppe 2 mit Außengrenzen von horizontal mindestens 160 Grad, davon rechts und links mindestens 70 Grad und nach oben und unten mindestens 30 Grad und ohne Ausfall im zentralen Bereich von 30 Grad Durchmesser;
+  - a) für das Lenken von Kraftfahrzeugen der Gruppe 1 mit Außengrenzen von horizontal mindestens 120 Grad, davon rechts und links mindestens 50 Grad und nach oben und unten mindestens 20 Grad und ohne Ausfall im zentralen Bereich von 20 Grad Radius;
+  - b) für das Lenken von Kraftfahrzeugen der Gruppe 2 mit Außengrenzen von horizontal mindestens 160 Grad, davon rechts und links mindestens 70 Grad und nach oben und unten mindestens 30 Grad und ohne Ausfall im zentralen Bereich von 30 Grad Radius;
 - 3. die Freiheit von Doppeltsehen, gegebenenfalls durch Abdeckung eines Auges oder durch optische Hilfsmittel;
 - 4. ein ausreichendes Dämmerungssehen, ungestörte Blend- und Kontrastempfindlichkeit.
 
@@ -359,7 +359,7 @@ Vor Abgabe dieser Stellungnahme ist seitens des Verbandes ein Experte aus dem un
 (7) Die Höhe des Kostenersatzes für die Überprüfung der Standorte der ermächtigten Stellen gemäß § 36 Abs. 2 FSG beträgt 60 Euro.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40200972","since":"2018-03-01","amended_by":"BGBl. II Nr. 64/2018"} -->
+<!-- {"label":"§ 22","id":"NOR40216796","since":"2019-09-01","amended_by":"BGBl. II Nr. 228/2019"} -->
 
 **Sachverständige Ärzte für Allgemeinmedizin**
 § 22. (1) Ärzte für Allgemeinmedizin, die
@@ -369,7 +369,7 @@ Vor Abgabe dieser Stellungnahme ist seitens des Verbandes ein Experte aus dem un
 sind auf Antrag als sachverständige Ärzte gemäß § 34 FSG zu bestellen.
 (2) Ärzte für Allgemeinmedizin, die nicht den Voraussetzungen des Abs. 1 Z 2 entsprechen, sind auf Antrag als sachverständige Ärzte gemäß § 34 FSG zu bestellen, wenn sie eine verkehrsmedizinische Schulung im Ausmaß von mindestens zwölf Stunden besucht haben, deren Inhalt von der Österreichischen Ärztekammer und dem Bundesminister für Wissenschaft und Verkehr genehmigt wurde.
 (3) Jeder sachverständige Arzt hat sich vor Beginn der Untersuchung von der Identität des zu Untersuchenden zu überzeugen. Ein sachverständiger Arzt darf keine Person untersuchen, die er, ausgenommen im Vertretungsfall, in den letzten fünf Jahren vor der Untersuchung regelmäßig betreut hat. Ein sachverständiger Arzt ist verpflichtet, im Zeitraum des dritten bis fünften Jahres nach seiner Bestellung oder Wiederbestellung an verkehrsmedizinischen Fortbildungskursen im Ausmaß von mindestens vier Stunden teilzunehmen.
-(4) Ergibt die ärztliche Untersuchung, daß fachärztliche Stellungnahmen, eine Beobachtungsfahrt oder eine verkehrspsychologische Stellungnahme notwendig sind, so ist die zu untersuchende Person dem zuständigen Amtsarzt zuzuweisen und das Gutachten von diesem zu erstellen. Ausgenommen hievon sind positive Screenings gemäß § 18 Abs. 4. Der sachverständige Arzt hat jede Zuweisung zum Amtsarzt unverzüglich der zuständigen Behörde zu melden und die von ihm bisher erstellten Untersuchungsergebnisse dem Amtsarzt zu übermitteln.
+(4) Ergibt die ärztliche Untersuchung, daß fachärztliche Stellungnahmen, eine Beobachtungsfahrt oder eine verkehrspsychologische Stellungnahme notwendig sind, so ist die zu untersuchende Person dem zuständigen Amtsarzt zuzuweisen und das Gutachten von diesem zu erstellen. Ausgenommen hievon sind Stellungnahmen von Fachärzten für Augenheilkunde und Optometrie, wenn es sich nicht um ein fortschreitendes Augenleiden handelt, sowie positive Screenings gemäß § 18 Abs. 4. Der sachverständige Arzt hat jede Zuweisung zum Amtsarzt unverzüglich der zuständigen Behörde zu melden und die von ihm bisher erstellten Untersuchungsergebnisse dem Amtsarzt zu übermitteln.
 (5) Bei nachgewiesenen Mißständen in der Gutachtenerstellung eines sachverständigen Arztes gemäß Abs. 1 oder 2 hat die Behörde die Bestellung zu widerrufen.
 (6) Der Arzt hat in seinem Antrag den oder die Berufssitze zu benennen, an denen er gemäß § 45 Ärztegesetz 1998, BGBl. I Nr. 169/1998, in der Fassung BGBl. I Nr. 26/2017, als sachverständiger Arzt tätig werden will.
 (7) Die Behörde hat eine Liste der sachverständigen Ärzte für Allgemeinmedizin in ihrem örtlichen Wirkungsbereich zur Einsicht aufzulegen. Personen, die auf Grund der voranstehenden Bestimmungen jedenfalls eine fachärztliche oder verkehrspsychologische Stellungnahme beizubringen haben, können von der Behörde unmittelbar eine Zuweisung zum Amtsarzt verlangen.
