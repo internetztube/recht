@@ -4171,6 +4171,11 @@ nicht anzuwenden.
 **Übergangsbestimmung zur Novelle BGBl. I Nr. 138/2017**
 § 116e. Ein Antrag auf Verbrauch von gutgeschriebenen Wochen-Werteinheiten für das Schuljahr 2017/2018 gemäß § 61 Abs. 16 in Verbindung mit Abs. 16a kann abweichend von § 61 Abs. 16 Z 3 bis 31. August 2017 gestellt werden.
 
+## § 116f
+<!-- {"label":"§ 116f","id":"NOR40220245","since":"2019-09-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+
+§ 116f. Die in dienst- und besoldungsrechtlichen Bundesgesetzen für Neue Mittelschulen vorgesehenen Bestimmungen gelten für Lehrpersonen an Mittelschulen.
+
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12111228","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
