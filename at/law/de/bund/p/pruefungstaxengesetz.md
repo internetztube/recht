@@ -107,7 +107,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 § 7. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung und Frauen, hinsichtlich der land- und forstwirtschaftlichen Schulen jedoch die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40192085","since":"2017-04-25","amended_by":"BGBl. I Nr. 47/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40225226","since":"2019-09-01","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **Anlage I**
 **Prüfungen für die Pflichtschulen sowie für die mittleren und höheren Schulen ab Einführung der neuen Reifeprüfung, der neuen Reife- und Diplomprüfung, der neuen Diplomprüfung und der neuen Abschlussprüfung (BGBl. I Nr. 52/2010 und BGBl. I Nr. 38/2015)**
@@ -117,7 +117,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | Vorsitzende/r (je Teilprüfung) | 0,3 |
 | Prüfer/in (je Teilprüfung) | 1,4 |
 | Schriftführer/in (je Teilprüfung) | 0,3 |
-| 2. Externistenprüfungen für die Neue Mittelschule, die Hauptschule und die Polytechnische Schule (§ 42 SchUG): |
+| 2. Externistenprüfungen für die Neue Mittelschule und die Polytechnische Schule (§ 42 SchUG): |
 | Vorsitzende/r (je Teilprüfung) | 0,3 |
 | Prüfer/in: |
 | für den mündlichen oder praktischen Teil | 2,1 |
@@ -222,7 +222,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | für den mündlichen Teil | 1,4 |
 | für den schriftlichen, grafischen oder praktischen Teil | 2,1 |
 | fachkundige/r Beisitzer/in als Schriftführer/in | 1,1 |
-| III. | Berufsbildende mittlere und höhere Schulen einschließlich der höheren land- und forstwirtschaftlichen Lehranstalten (sowie die entsprechenden Schulen für Berufstätige): |
+| III. | Berufsbildende mittlere und höhere Schulen einschließlich der höheren land- und forstwirtschaftlichen Lehranstalten und der land- und forstwirtschaftlichen Fachschulen (sowie die entsprechenden Schulen für Berufstätige): |
 | 1. Hauptprüfung der Reife- und Diplomprüfung (§§ 34 ff SchUG bzw. §§ 33 ff SchUG-BKV): |
 | Vorsitzende/r (je Teilprüfung) | 0,6 |
 | Schulleiter/in oder ein/e von der Schulleitung zu bestellende Abteilungsvorständin oder Abteilungsvorstand oder Lehrperson (je Teilprüfung) | 0,5 |
@@ -325,6 +325,17 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | Prüfer/in: |
 | für den mündlichen Teil | 2,1 |
 | für den schriftlichen, grafischen oder praktischen Teil | 2,8 |
+| 5a. Abschlussprüfungen für land- und forstwirtschaftliche Fachschulen |
+| Vorsitzende/r (je Teilprüfung) | 0,6 |
+| Schulleiter/in oder ein/e von der Schulleitung zu bestellende/r Abteilungsvorständin oder Abteilungsvorstand oder Lehrperson (je Teilprüfung) | 0,5 |
+| Schriftführerin oder Schriftführer (Klassenvorständin oder Klassenvorstand oder eine von der Schulleitung zu bestellende Lehrperson) (je Teilprüfung) | 0,6 |
+| Prüfer/in: |
+| für den schriftlichen oder praktischen Teil | 6,3 |
+| für den mündlichen Teil | 3,5 |
+| für den mündlichen Teil bei Bestellung einer zweiten Prüferin oder eines zweiten Prüfers anstelle einer Beisitzerin oder eines Beisitzers (je Prüfer/in) | 2,7 |
+| für die mündliche Kompensationsprüfung | 3,5 |
+| Beisitzer/in (je Teilprüfung) | 1,8 |
+| Korrektur der abschließenden Arbeit einschließlich Präsentation und Diskussion | 9,7 |
 | 6. Eignungsprüfungen und Einstufungsprüfungen an Bildungsanstalten für Elementarpädagogik und an Bildungsanstalten für Sozialpädagogik sowie die entsprechenden Schulen für Berufstätige (§ 3 Abs. 6, §§ 6 ff, § 26 Abs. 3 SchUG bzw. § 5 Abs. 3, §§ 9 ff und § 13 Abs. 2 SchUG-BKV): |
 | Vorsitzende/r | 0,7 |
 | Prüfer/in: |
