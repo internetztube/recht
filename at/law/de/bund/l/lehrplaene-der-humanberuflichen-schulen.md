@@ -77,7 +77,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 Die in den Anlagen A1 bis A11, B1 bis B5, C1 bis C6, D1 und D2, E1 sowie F1 jeweils unter Abschnitt V enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht.
 
 ## Anl. 1/1
-<!-- {"label":"Anl. 1/1","id":"NOR40186573","since":"2016-09-01","amended_by":"BGBl. II Nr. 239/2016"} -->
+<!-- {"label":"Anl. 1/1","id":"NOR40217001","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage A1**
 **EINJÄHRIGE FACHSCHULE FÜR WIRTSCHAFTLICHE BERUFE**
@@ -108,6 +108,18 @@ __________________
 3 Inklusive wirtschaftliches Rechnen.
 4 Mit Computerunterstützung.
 5 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+D. Deutschförderklasse
+| Pflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände1 | x2 | Einstufung wie entsprechender Pflichtgegenstand |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) gemäß der Stundentafel der einjährigen Fachschule für wirtschaftliche Berufe; die Festlegung der weiteren Pflichtgegenstände erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener der Stundentafel der einjährigen Fachschule für wirtschaftliche Berufe.
+4 Gemäß Stundentafel der einjährigen Fachschule für wirtschaftliche Berufe.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die einjährige Fachschule für wirtschaftliche Berufe hat im Sinne der §§ 52 und 62 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) die Aufgabe, Kenntnisse und Fertigkeiten zu vermitteln, die die Schülerinnen und Schüler auf den Eintritt in Lehre und Berufsschule in den Bereichen Wirtschaft (insbesondere im Bereich des Dienstleistungssektors), Verwaltung, Gastronomie und Ernährung vorbereiten sowie zum Übertritt in weiterführende Schulen befähigen.
 Die ganzheitlich ausgerichtete Ausbildung orientiert sich an den Zielen von Active Citizenship (aktive Teilnahme an der Gesellschaft), Employability (Beschäftigungsfähigkeit) und Entrepreneurship (unternehmerisches Denken und Handeln) sowie der Befähigung zur Höherqualifizierung und zu lebenslangem Lernen.
@@ -615,9 +627,188 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+**D. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+**Bildungs- und Lehraufgabe:**
+In Deutschförderklassen soll sichergestellt werden, dass jene Schülerinnen und Schüler, die aufgrund mangelnder Kenntnisse der Unterrichtssprache gemäß § 16 des Schulunterrichtsgesetzes (SchUG), BGBl. Nr. 472/1986, dem Unterricht nicht folgen können und gemäß § 4 Abs. 2 lit. a SchUG bei Einschulung den außerordentlichen Status erhalten haben, diese frühzeitig erlernen und möglichst bald gemeinsam im Klassenverband dem Lehrplan der jeweiligen Schulstufe als außerordentliche Schülerinnen und Schüler mit Deutschförderkurs oder ordentliche Schülerinnen und Schüler folgen können.
+Um einen schnellen Übergang in den Regelunterricht zu gewährleisten, sind Deutschförderklassen grundsätzlich auf ein Semester ausgerichtet. Wenn das Lehrziel laut gesetzlich vorgeschriebenem Testverfahren von der jeweiligen Schülerin oder dem jeweiligen Schüler nicht erreicht wurde, kann die Deutschförderklasse ein weiteres Semester, maximal jedoch vier Semester lang besucht werden.
+Der Lehrplan beschreibt Zielkompetenzen, die für den Wechsel in die Regelklasse notwendig sind. Darüber hinaus gibt der Lehrplan einen Rahmen vor, der den Pädagoginnen und Pädagogen jenen Gestaltungsspielraum bietet, der erforderlich ist, um jeden Jugendlichen nach den jeweils eigenen Fähigkeiten und Begabungen zu fördern. Im Sinne eines schnellen Übergangs ist es daher sinnvoll, Bildungssprache (zB Fachwortschatz) anhand bestimmter Gegenstände etwa Mathematik, Geschichte und Sozialkunde/Politische Bildung oder Geographie und Wirtschaftskunde zu erarbeiten und die Förderung der Jugendlichen je nach individuellen Lernvoraussetzungen und organisatorischer Umsetzbarkeit auch in diesen Gegenständen zu gewährleisten.
+Für die Unterrichtsgestaltung sind folgende Aspekte zu berücksichtigen:
+- – Aufbau von Sprachkompetenzen in der Alltags- und Bildungssprache, wenn möglich in Bezugnahme auf den Fachwortschatz einzelner Unterrichtsgegenstände der jeweiligen Schulstufe;
+- – Sicherstellung der kontinuierlichen Förderung und der Beachtung einer angemessenen Progression sowohl innerhalb eines Semesters als auch beim Besuch der Deutschförderklasse über mehrere Semester;
+- – Einsatz von Diagnoseinstrumenten, die den kontinuierlichen Sprachaufbau in Deutsch sicherstellen.
+**Didaktische Grundsätze:**
+Ausgangssituation
+Deutsch wird in der Deutschförderklasse gesteuert und zudem in vielen außerschulischen (Lern)Situationen in der zielsprachlichen Umgebung ungesteuert erlernt. Der Unterricht hat an diese besondere sprachliche Ausgangssituation der Schülerinnen und Schüler anzuknüpfen: Es werden Sprechanlässe geboten, die geeignet sind, Kommunikationsmöglichkeiten außerhalb des Unterrichts zu eröffnen. Die soziale Verschränkung mit der Regelklasse von Anfang an ist für den Lernerfolg der Schülerinnen und Schüler von besonderer Bedeutung; jede Möglichkeit die Zweitsprache Deutsch zu sprechen, zu üben und zu festigen sollte ergriffen werden; und Lernorte außerhalb des Klassenzimmers bieten dem Spracherwerb besonders wirkungsvolle Impulse.
+Positive Lernatmosphäre/Geschützter Raum
+Der Unterricht geht vom Sprachhandlungsbedarf der Schülerinnen und Schüler aus und greift ihre aktuellen Erfahrungen mit dem Deutschen als Zweitsprache auf. Dabei wird die Deutschförderklasse zu einem geschützten Lernraum, der eine wertschätzende und respektvolle Lernatmosphäre bietet und in dem die Schülerinnen und Schüler das Gelernte erproben können. Es ist zu beachten, dass sich die Lernenden in ihrer Zweitsprache Deutsch auf einer niedrigeren Stufe bewegen als es ihrem Alter angemessen wäre und so ein Missverhältnis zwischen ihren intellektuellen Fähigkeiten und der sprachlichen Ausdrucksfähigkeit besteht. Wo es sich anbietet, wird der Bezug zu der/den jeweiligen Erst- bzw. Familiensprache/n hergestellt und es können unterschiedliche Erfahrungen und Einstellungen reflektiert werden. Dazu sind Kontakte, Kooperationen und Absprachen wichtig und hilfreich, sowohl mit den Fachlehrpersonen und weiteren Betreuungspersonen als auch nach Möglichkeit mit den Erziehungsberechtigten der Lernenden. Auch für die Entwicklung der Sprachlernkompetenz, der Selbstkompetenz, der sozialen Kompetenz und der interkulturellen Handlungsfähigkeit ist Kooperation von großer Bedeutung.
+Mehrsprachigkeit
+Die Lehrperson der Deutschförderklasse hat spezifische Aufgaben als Wissensvermittlerin, Sprachlernberaterin und Brückenbauerin zwischen den Sprach-, Bildungs- und Lebenserfahrungen der Schülerinnen und Schüler. Die Schülerinnen und Schüler werden in ihrer Entwicklung der individuellen lebensweltlichen Mehrsprachigkeit und in der Ausbildung von Sprach(en)bewusstsein (language awareness) unterstützt. Ihr gesamtes sprachliches Repertoire wird für den Erwerb der (neuen) Sprache Deutsch genutzt: Sprachenvergleiche, die Nutzung von vorhandenen Fremdsprachenkenntnissen und Reflexionen des Spracherwerbs erweitern die Prozesse der Sprachentwicklung. Sprachliche und kulturelle Gemeinsamkeiten und Unterschiede sind positiv besetzt und werden als Lernanlass gesehen. Sie werden als Möglichkeit zum Austausch genutzt. Die Lehrperson führt die Schülerinnen und Schüler in den Besuch der Schulbibliotheken und – wenn möglich – von öffentlichen Bibliotheken und Mediatheken ein, wo diese die Angebote auch in ihrer Erstsprache nutzen können.
+Alltagssprache vs. Bildungssprache
+Neben der Entwicklung der sprachlichen Handlungsfähigkeit für den (außer-)schulischen Kommunikationsbedarf werden im Rahmen der Sprachförderung in Deutschförderklassen auch die bildungs- und fachsprachlichen Kompetenzen der Lernenden (ua. mündliche und schriftliche Textkompetenz) altersgerecht ausgebildet. Der Weg von der Alltagssprache bis zur Bildungs- und Fachsprache bedarf einer kontinuierlichen Begleitung. Insbesondere in der Sekundarstufe sind Kenntnisse in der Bildungs- und Fachsprache Voraussetzung für eine erfolgreiche Teilnahme am Regelunterricht. Die Deutschförderklasse kann nur einen ersten Grundstein legen für eine sprachliche Entwicklung, die in weiterer Folge sowohl durch weitere Sprachförderung als auch in hohem Maß durch sprachsensiblen Unterricht in allen Fächern unterstützt wird. Dabei orientieren sich die Aussprache und Intonation aller Lehrpersonen an der Standardsprache. Die Schülerinnen und Schüler erhalten (in der Deutschförderklasse) auch die Möglichkeit, ein Bewusstsein für die sprachliche Variation des Deutschen in Österreich zu entwickeln.
+Sprachförderung als Teamarbeit
+Die Sprachentwicklung der Schülerinnen und Schüler, insbesondere die der Bildungssprache, liegt in der Verantwortung aller Lehrpersonen. Sprachsensibler Unterricht und Sprachförderung werden als integrative Bestandteile jeden Unterrichts gesehen, da die Unterrichtssprache Deutsch als zentrales Werkzeug des Lernens und Kommunikationsmittel in allen Fächern von großer Bedeutung ist. Jeder Unterricht ist auch als eine Sprachlernsituation aufzufassen und alle beteiligten Lehrpersonen fungieren als Sprachvorbilder. Die Kooperation aller beteiligten Lehrpersonen mit Unterstützung der Schulleitung ist dabei von großer Bedeutung.
+Methodische Erläuterungen
+Insbesondere die Lehrpersonen, die die Schülerinnen und Schüler in ihrer Sprachentwicklung unterstützen, setzen ihre Sprache gezielt und systematisch ein (auch durch die Versprachlichung von Tätigkeiten), um Wortschatz sowie sprachliche Muster und Strukturen anzubieten. Sie verstehen den Spracherwerb als Prozess, in dessen Verlauf die Schülerin/der Schüler befähigt wird, sprachliche Mittel selbstständig einzusetzen. Das Wissen um die (grammatische) Progression ist dabei grundlegend. Die Lehrperson der Deutschförderklasse setzt Methoden zur Bewusstmachung grammatischer Strukturen ein, dabei wird auch sprachvergleichend gearbeitet. Sie weiß um die Bedeutung von Fehlern als Ausdruck einer individuellen Lernersprache, zB durch Übergeneralisierungen und Übertragungen von Strukturen der Erstsprache auf das Deutsche (Interferenzen). Korrektives Feedback und ein Anleiten zur Selbstkorrektur sind Möglichkeiten darauf zu reagieren. Besonderes Augenmerk ist auf die unterschiedlichen Strukturen und Laute der Erstsprache und der deutschen Sprache zu legen. Gezielte Ausspracheübungen unterstützen die Schülerinnen und Schüler in der Aneignung dieser Laute. In Phasen des freien Sprechens sind Fehler, auch in der Aussprache, zu vernachlässigen, solange die Aussage verständlich ist und das kommunikative Ziel erreicht wird.
+Die Lehrperson ermutigt zum Gebrauch des Deutschen und stellt sprachliche Mittel zur Verfügung, um die Schwierigkeit eines Sprechanlasses, einer (Schreib)Aufgabe oder eines Textes zu reduzieren. Die Wortschatzarbeit ist in engem Zusammenhang mit dem Aufbau von Konzepten zu sehen. Sie steht nicht isoliert, sondern wird immer in eine kommunikative Situation eingebettet. Auf methodische Vielfalt, von strukturiertgelenkten bis sehr offenenspielerischen Übungsformen, ist ebenso zu achten wie auf ganzheitliche Aufgabenstellungen, die unterschiedliche Lerntypen ansprechen. Die Arbeit mit altersgemäßen literarischen Texten unterstützt die Schülerinnen und Schüler in ihrer Sprachentwicklung, indem sie neue Wörter im Textzusammenhang erschließen, schriftsprachliche Ausdrucksweisen hören/lesen und bei vorgelesenen Texten die korrekte Aussprache erfahren. Über literarisches Lernen wird bedeutungsvolles und vertiefendes Lernen zugänglich gemacht. Auch kreative Lese- und Schreibaufgaben, Musik und theaterpädagogische Elemente ermöglichen einen abwechslungsreichen Zugang zur deutschen Sprache und fördern neben dem Ausdruck die Aufmerksamkeit, die Wahrnehmung, die Kooperation und den Selbstwert. Die Lehrperson sorgt dabei für eine klare Trennung von Lern- und Prüfungssituationen. Sprachlernstrategien werden bewusst gemacht und die Selbstkompetenz im Hinblick auf eigenständiges Lernen gestärkt (selbstverantwortliche Lernorganisation).
+Alphabetisierung und Zweitschrifterwerb
+Der Erwerb von Schrift und Rechtschreibung (Orthografie) geht den schriftlichen Fertigkeiten Lesen und Schreiben voraus und verlangt eine intensive Begleitung seitens der Lehrperson von Anfang an. Von großem Vorteil wäre hierbei die Möglichkeit einer zweisprachigen Alphabetisierung. Mit der Alphabetisierung bzw. dem Zweitschrifterwerb (Schreib und Druckschrift) geht der Aufbau phonologischer Bewusstheit (auch in den Erstsprachen) einher, ehe das Schreiben selbst, insbesondere das orthografisch korrekte Schreiben, in den Mittelpunkt rückt. Die Rechtschreibung hat im Verhältnis zu den anderen Kompetenzbereichen einen geringen Stellenwert.
+Umgang mit Heterogenität
+Unterschiedliche Altersgruppen, Vorkenntnisse/-erfahrungen, Lernbiografien, mitgebrachte Sprachen und Schrift sowie unterschiedlicher Sprachstand führen u. U. zu einer sehr heterogenen Lernergruppe, der die Lehrperson mit Binnendifferenzierung begegnet. Dabei müssen auch Unterschiede im Lernalter, im Lerntempo und im Unterstützungsbedarf berücksichtigt werden. Inhaltlich und methodisch differenzierte Lernangebote unterstützen alle Lernenden in ihrer Kompetenzentwicklung: Arbeitsaufträge werden unterschiedlich formuliert und streben verschiedene Lernziele an, zB beim Lernen an Stationen oder durch das Variieren von Fragestellungen im Gespräch. Kooperative Lernformen ermöglichen sprachliche Interaktion und Hilfestellung. Verfügbare Unterrichtsmaterialien können dabei nicht immer passgenau sein, sondern werden als Baukasten genutzt, aus denen Bilder, (Hör)Texte, Übungen und Aufgaben ausgewählt werden. Die Nutzung digitaler Medien ist zu begrüßen, da sie die Individualisierung von Lernangeboten und ein Mehr an Sprachlernanlässen (zB wiederholbare Hörtexte) ermöglichen.
+Einsatz von Diagnoseinstrumenten
+Um möglichst zielgerichtet fördern zu können, sind Sprachstandsbeobachtungen unerlässlich, sobald der Sprachstand Beobachtungen zulässt. Daran schließt die Erstellung individueller Förderpläne an.
+**Lehrstoff:**
+Die in der Deutschförderklasse zu erwerbenden Kompetenzen werden in vier Lernbereiche gegliedert, deren Nummerierung keine Hierarchie ausdrückt:
+Lernbereich 1:
+Mündliche/schriftliche Sprachhandlungskompetenz zur Bewältigung kommunikativer Situationen (=Pragmatik) und mündliche/schriftliche Textkompetenz zur Bewältigung bildungssprachlicher Anforderungen, realisiert mit Hilfe der vier Fertigkeiten
+- – Hörverstehen und Hör/Sehverstehen
+- – Sprechen/Mündliches Sprachhandeln
+- – Lesen und Leseverstehen
+- – Schreiben/Schriftliches Sprachhandeln
+Lernbereich 2:
+Linguistische Kompetenzen
+- – Wortschatz
+- – Strukturen: Wortformen (Morphologie), Satzbau (Syntax)
+- – Aussprache
+- – Schrift: Alphabetisierung bzw. Zweitschrifterwerb
+- – Rechtschreibung (Orthografie)
+Lernbereich 3:
+Sprachlernkompetenz (Sprachlernstrategien)
+Lernbereich 4:
+Selbstkompetenz, soziale Kompetenz, interkulturelle Handlungsfähigkeit
+Für die Realisierung der kommunikativen Kompetenzen des Lernbereichs 1 mit Hilfe der vier Fertigkeiten sind die sprachlichen Mittel des Lernbereichs 2 die Grundlage und sie haben somit dienende Funktion.
+Sich eine Sprache anzueignen, bedeutet zuallererst, den eigenen Handlungsraum zu erweitern. Im Mittelpunkt der Sprachförderung in der Deutschförderklasse steht deshalb zunächst die Ausbildung der mündlichen und erst in weiterer Folge der schriftlichen kommunikativen Handlungsfähigkeit. Dabei werden die rezeptiven Fertigkeiten („Hörverstehen und Hör/Sehverstehen“ und „Lesen und Leseverstehen“) vor den produktiven Fertigkeiten („Sprechen/Mündliches Sprachhandeln“ und „Schreiben/Schriftliches Sprachhandeln“) entwickelt.
+Für das Lesen und Schreiben sind schriftsprachliche Kenntnisse grundlegend. Die Vermittlung der Schreib und Lesefähigkeit ob als Alphabetisierung für Schülerinnen und Schüler, die bislang nicht lesen und schreiben gelernt haben, oder als Zweitschrifterwerb für Schülerinnen und Schüler, die bereits in ihrer Erstsprache alphabetisiert sind geht diesen Prozessen voraus.
+Schulische Lernangebote wecken die Motivation, das erworbene Wissen und Können in vielfältigen Kontexten anzuwenden. Um eine systematische Kompetenzentwicklung jeder Schülerin und jedes Schülers zu ermöglichen, werden je nach Alter und Entwicklungsstand der Jugendlichen unterschiedliche inhaltliche und methodische Schwerpunkte gesetzt. Die Themen und Lernsituationen beziehen sich sowohl auf Lebens- bzw. Handlungsbereiche der Schülerinnen und Schüler, wie Familie, Freizeit oder Öffentlichkeit, als auch auf die Lehrpläne der Unterrichtsgegenstände der jeweiligen Schulstufe. So ist kompetenzorientiertes Lernen einerseits an der Lebenswelt der Schülerinnen und Schüler ausgerichtet und eröffnet andererseits allen Schülerinnen und Schülern Zugänge zum fachlichen Lernen. Letzteres kann durch die konkrete Erarbeitung der sprachlichen Grundlagen der Unterrichtsgegenstände (wie Fachwortschatz und fachsprachliche Strukturen) auf die Teilnahme vorbereiten, wodurch eine sinnvolle Verknüpfung von Sprach- und Fachlernen sichergestellt wird. Dafür ist eine intensive Kooperation zwischen der Lehrperson der Deutschförderklasse und den Fachlehrpersonen notwendig. Die Vermittlung sprachlicher Kompetenzen soll deshalb auch über die Vermittlung der fachlichen Grundlagen in den Grundkompetenzen (zB Mathematik oder Englisch) erfolgen.
+Die im Folgenden tabellarisch aufgeführten Anforderungen benennen Kompetenzen, die die Schülerin bzw. der Schüler erwirbt und in altersgemäßen Kommunikationssituationen nachweisen muss. Im Unterricht werden die Kompetenzbereiche nicht isoliert behandelt, sondern sind Bestandteile eines Gesamtzusammenhangs.
+Kommunikative Kompetenzen
+Lernbereich 1:
+Mündliche/schriftliche Sprachhandlungskompetenz zur Bewältigung kommunikativer Situationen (=Pragmatik) und mündliche/schriftliche Textkompetenz zur Bewältigung bildungssprachlicher Anforderungen
+Kompetenzbereich Hörverstehen und Hör-/Sehverstehen
+Die Schülerin/der Schüler versteht wesentliche Informationen in Gesprächen und sehr einfachen gesprochenen Texten zu vertrauten und konkreten Themen in Alltagssituationen sowie unterrichts- und sachbezogene mündliche Sprachhandlungen in der Standardsprache, vorausgesetzt es wird deutlich und langsam gesprochen. Sie/Er kann darauf sach- und situationsgerecht reagieren und bei Bedarf nachfragen.
+Die Schülerin/der Schüler
+- – versteht unterrichtstypische Sprachhandlungen (Fragen, Arbeitsanweisungen, Aufforderungen, Ankündigungen, Erklärungen).
+- – versteht das Thema von kurzen Gesprächen, an denen sie/er nur als Zuhörer/in beteiligt ist.
+- – erschließt die Hauptaussage einfacher sprachlicher Äußerungen und Gespräche im Unterrichtsalltag bzw. einfacher Sachdarstellungen aus dem Sprechkontext und entnimmt ihnen gezielt wesentliche Informationen
+- – versteht die Hauptaussage einfacher und kurzer (auch literarischer), gesprochener Texte sowie klar strukturierter Situationen (zB Rollenspiele).
+- – folgt kurzen und sprachlich einfachen Medienausschnitten zu bekannten Alltags- sowie Sachthemen (Hörtexte bzw. Hör-/Sehtexte wie Radio, Fernsehen, Film) und versteht deren Hauptaussage.
+Kompetenzbereich Sprechen/Mündliches Sprachhandeln
+Die Schülerin/der Schüler kann über vertraute Themen ihrer/seiner Lebenswelt und Sachverhalte mit einem begrenzten Repertoire an Wörtern und Strukturen zusammenhängend kommunizieren (mündliche Textkompetenz). Sie/Er bewältigt zunehmend komplexer werdende Sprachhandlungen in der mündlichen schulischen Interaktion. Dabei kann sie/er noch elementare und das Verständnis störende Fehler machen.
+Die Schülerin/der Schüler
+- – reagiert auf einfache Sprachhandlungen anderer und stellt selbst sprachliche Kontakte in vertrauten Situationen her, kann diese weiterführen und beenden.
+- – wendet in kurzen, zielorientierten Alltagsgesprächen erlernte Wendungen und Ausdrücke an, kann sie an unterschiedliche Sprechsituationen anpassen und neu kombinieren, sofern es sich um einen vertrauten Kontext handelt.
+- – bewältigt in einfacher Form Gespräche mit berichtendem, beschreibendem und erzählendem Charakter zu vertrauten Themen (Erfahrungen, Erlebnisse, Beobachtungen, Sachverhalte).
+- – holt in kurzen und einfachen Dialogen Informationen ein und gibt Informationen weiter.
+- – benennt und beschreibt Gegenstände, Personen, Lebewesen, Tätigkeiten, einfache Sachverhalte und Ereignisse (zB persönliche Daten, Familie, Schule, Essen, Wohnen, Freizeit, Natur und Umwelt).
+- – drückt in kurzen, einfachen Sätzen konkrete Bedürfnisse, Beobachtungen, Meinungen, Gefühle und Stimmungen in vertrauten Situationen aus (zustimmen, ablehnen, Vorlieben äußern, fragen, nachfragen, auffordern, bitten, wünschen, danken, ua.).
+- – begründet in einfacher Form Handlungen, Meinungen, Wünsche, Ziele, Absichten.
+- – erzählt eine einfache zusammenhängende Geschichte anhand von Bildern, Stichwörtern oder anderen Impulsen bzw. gibt in einfachen zusammenhängenden Sätzen die Handlung von Geschichten, Büchern, Filmen wieder.
+- – fasst in einfachen zusammenhängenden Sätzen die Hauptaussage von Sachtexten zu vertrauten Themen zusammen.
+- – trägt eine vorbereitete Präsentation zu einem vertrauten Thema (Familie, Freizeit, Ausbildung) bzw. Arbeitsergebnisse zu einem vertrauten Sachthema vor und beantwortet einfache Informationsfragen.
+- – bewältigt einfache und kurze mündliche Sprachhandlungen in formellen Situationen.
+- – kennt und versteht basale Gesprächsregeln (zB anderen aufmerksam zuhören, andere aussprechen lassen, Blickkontakt aufnehmen bzw. erwidern, Redebedarf anzeigen, je nach Situation leise oder laut sprechen), versucht diese einzuhalten und besitzt das Wissen um Konventionen.
+- – wendet stimmliche (Lautstärke, Betonung, Pause, Sprechtempo) und körpersprachliche (Mimik, Gestik) Mittel der Kommunikation an.
+- – wendet im Fall von Nichtverstehen Strategien wie zB Nachfragen, Bitten um sprachliche Hilfe oder Klärung an und kann auch ihre/seine Erstsprache oder weitere Sprachen als Brücken-sprache(n) nutzen.
+Kompetenzbereich Lesen und Leseverstehen
+Die Schülerin/der Schüler liest und versteht kurze, einfache Texte (unterschiedliche Textsorten) zu vertrauten und konkreten Themen. Sie/Er erschließt sich deren Hauptaussage/n und entnimmt ihnen gezielt wesentliche Detailinformationen. Sie/Er nutzt dabei Hilfestellungen zur Texterschließung (zB Wortschatzliste, Bilder, Fragen).
+Die Schülerin/der Schüler
+- – verfügt über grundlegendes Leseverständnis auf der Wort- und Satzebene.
+- – versteht wesentliche Informationen kurzer, konkreter schriftlicher Äußerungen und Arbeitsanweisungen.
+- – liest einfache (auch literarische) Texte zu vertrauten Themen mit vorwiegend bekanntem Wortschatz, versteht sie global und entnimmt ihnen gezielt die wesentlichen Informationen.
+- – versteht kurze und einfache authentische Texte zu vertrauten Themen global und entnimmt ihnen gezielt Detailinformationen (zB Texte aus Jugendzeitschriften, Zeitungsartikel, Fernseh-/Veranstaltungsprogramme, Gebrauchsanweisungen, Formulare, Prospekte, Broschüren, Fahrpläne u. Ä.).
+- – liest einen kurzen einfachen Text möglichst ausspracherichtig vor.
+- – erschließt sich den Wortschatz und den Inhalt von kurzen, einfachen Texten mit Hilfe geeigneter Techniken, zB mittels (elektronischer) Nachschlagewerke.
+- – nutzt Textsignale (Überschrift, Zwischenüberschrift, Hervorhebungen, Absätze, Einrückungen, Gliederungszeichen, begleitende Bildelemente) zum Textverständnis.
+- – erschließt sich, mit Unterstützung, das Internet als Lesequelle.
+Kompetenzbereich Schreiben/Schriftliches Sprachhandeln
+Die Schülerin/der Schüler verfasst kurze, einfache Texte (unterschiedliche, aber bekannte Textsorten) zu vertrauten Themen ihrer/seiner Lebenswelt mit einem begrenzten Repertoire an Wörtern und Strukturen. Sie/Er nutzt dabei sprachliche Vorgaben als Hilfestellung. Sie/Er kann dabei noch elementare Fehler machen, dennoch wird klar, was sie/er ausdrücken möchte.
+Die Schülerin/der Schüler
+- – verfügt über grundlegende Kenntnisse der Schreibweise von Wörtern und Sätzen.
+- – benennt und beschreibt Gegenstände, Personen, Lebewesen, Tätigkeiten, einfache Sachverhalte und Ereignisse mit einem begrenzten Wortschatz und einfachen Strukturen (zB persönliche Daten, Familie, Schule, Essen, Wohnen, Freizeit, Natur und Umwelt).
+- – verfasst einfache persönliche Mitteilungen (Notizen, Einladungen, E-Mails, SMS, Nachrichten in Social Media ua.).
+- – verfasst kurze und einfache Geschichten anhand von Bildern, Stichwörtern oder anderen Impulsen und stellt dabei einfache Satzverbindungen her (und, aber, weil, zuerst, dann, und dann).
+- – bewältigt in einfacher Form schriftliche Sprachhandlungen mit berichtendem, beschreibendem und erzählendem Charakter zu vertrauten Themen (Erfahrungen, Erlebnisse, Beobachtungen, Sachverhalte).
+- – verfasst einfache, kurze zusammenhängende Texte zu vertrauten Themen (Notizen, Beschreibungen, Zusammenfassungen).
+- – hält gehörte, gelesene und medial vermittelte einfache und kurze Informationen stichwortartig fest.
+- – verfasst einfache Präsentationen zu bekannten Themen und fasst Arbeitsergebnisse in einfacher Form schriftlich zusammen (Mind-Maps, Cluster u. Ä.).
+- – gestaltet einfache kreative Aufgaben zu Textvorlagen, wie Reime, Gedichte, Lieder, Sachtexte, Leserbriefe.
+- – verwendet die wichtigsten Satzzeichen sinnbezogen (Punkt, Frage-, Ruf- und Redezeichen).
+- – nutzt unter Anleitung einfache Überarbeitungsstrategien, um eigene Texte weiterzuentwickeln (sprachlich, inhaltlich, orthografisch).
+Lernbereich 2:
+Linguistische Kompetenzen
+Kompetenzbereich Wortschatz
+Die Schülerin/der Schüler verfügt über einen gesicherten altersgemäßen Grundwortschatz (rezeptiv und produktiv) zur Ausführung der im Lernbereich 1 genannten Sprachhandlungen sowie über Ausschnitte aus dem Aufbauwortschatz und Fachwortschatz, die für ein Folgen des Unterrichts in der Regelklasse gebraucht werden.
+Die Schülerin/der Schüler
+- – verfügt in aktiver Sprachverwendung über grundlegende idiomatische Wendungen und einen standardsprachlich korrekten Grundwortschatz, der sich auf sein/ihr unmittelbares Lebensumfeld bezieht, muss aber noch nach Worten suchen.
+- – erweitert in Ansätzen ihren/seinen passiven Aufbauwortschatz und Fachwortschatz über den Grundwortschatz hinaus, um verschiedene sach und fachbezogene Unterrichtsaufgaben erledigen zu können.
+- – verfügt in Alltagssituationen und im Unterricht über einige wichtige memorierte Wendungen (chunks).
+- – erweitert ihren/seinen Wortschatz in vernetzter Form auf verschiedenen Ebenen kontinuierlich (ua. Wortbedeutung, Wortfeld, Wortfamilie, Oberbegriffe, Stilebenen).
+- – fragt aktiv nach Bezeichnungen, Bedeutungen, Zusammenhängen und erschließt sich Bedeutungen aus dem Kontext sowie mit Hilfe von Wortbildungsregeln.
+- – nutzt Hilfsmittel effektiv (zB ein- und zweisprachiges Wörterbuch, Bildwörterbuch, Bild-Wort-Kartei, digitale Wörterbücher und Lern-Apps etc.).
+Kompetenzbereich Strukturen
+Die Schülerin/der Schüler verfügt über ein Repertoire häufig verwendeter Strukturen zur Ausführung der im Lernbereich 1 genannten Sprachhandlungen. Sie/Er kann reguläre grammatische Formen erkennen und anwenden. Sie/Er kann noch elementare Fehler machen, zum Beispiel Subjekt-Verb-Kongruenz, Verbstellung oder Verwendung von Zeitformen.
+Die Schülerin/der Schüler
+- – verwendet einfache Satzmuster und Wendungen, um über sich selbst, andere Personen, Situationen oder Orte zu informieren.
+- – beschreibt ihr/ihm vertraute Handlungen, Ereignisse und Sachverhalte als gegenwärtig, vergangen oder zukünftig.
+- – drückt Bitten, Wünsche, Erlaubnisse, Verbote, Möglichkeiten, Fähigkeiten, Erwartungen, Verneinungen und Verpflichtungen aus.
+- – drückt Modalitäten aus, zB mit Modalverben.
+- – verbindet Wortgruppen und einfache Sätze mit Konnektoren (zB und, und dann, dann, wenn, aber, weil).
+- – formuliert Fragen und Antworten.
+- – stellt in spielerischer Form einfache Sprachvergleiche (auf Wort- und Satzebene) Formen und Strukturen (auch zwischen Sprachen, zB Verbstellung, Verbformen, Verneinung, Wochentage in mehreren Sprachen) an.
+Kompetenzbereich Aussprache
+Die Schülerin/der Schüler verwendet Artikulation und Intonation, die sich an der Standardsprache orientieren, weitgehend richtig, es kommt jedoch noch zu Interferenzen mit dem Lautsystem der Erstsprache.
+Die Schülerin/der Schüler
+- – bildet die meisten Laute und Lautgruppen korrekt.
+- – bildet und unterscheidet ähnlich klingende Laute.
+- – bildet kurze und lange, offene und geschlossene Vokale (zB in hoffen/Hof).
+- – bildet Konsonantenhäufungen (zB in Herbst, springst, ängstlich).
+- – macht unterschiedliche Sprechabsichten wie Aussage, Frage oder Aufforderung durch den richtigen Einsatz der Prosodie deutlich.
+- – wendet Artikulation und Intonation in Lautgedichten, Wortspielen, Zungenbrechern u. Ä. an.
+Kompetenzbereich Schrift
+Die Schülerin/der Schüler kennt die grundlegenden Laut-Buchstaben-Verbindungen der Standardsprache und kann alle Buchstaben der Schreib- und Druckschrift richtig schreiben.
+Die Schülerin/der Schüler
+- – entwickelt Fähigkeiten im Bereich der phonologischen Bewusstheit, beispielsweise werden Reime, Silben, Anlaute, Endlaute, Wortlängen und Lautsynthesen unabhängig von ihrer Schreibweise richtig erkannt.
+- – erkennt Laute und Buchstaben als kleinste bedeutungsunterscheidende Elemente (Haus/Maus, Hase/Hose).
+- – kennt den Unterschied zwischen Buchstabe und Laut.
+- – wandelt Buchstaben in Laute um.
+- – stellt Verbindungen zwischen den Lauten her (Lautverschmelzung).
+- – ordnet einem bestimmten Laut den korrekten Buchstaben zu und schreibt ihn auf.
+- – ordnet einem bestimmten Laut die korrekten Buchstabengruppe zu und schreibt sie richtig (ei, ie, eu, äu, au, sch, st, sp, qu, ck, ch, usw.).
+- – schreibt Wörter des erlernten Wortschatzes, einfache Sätze und kurze, einfache Texte in gut lesbarer Schrift.
+- – verwendet beim Schreiben eine ökonomische Stifthaltung und erreicht ein möglichst zügiges Schreibtempo.
+- – kennt und nutzt die Vorteile einer ordentlichen Heftführung, beispielsweise Hinzufügen des Datums, Beachten von Rändern, Einsatz typographischer Mittel, Schreibrichtung, Orientierung im Heft.
+Kompetenzbereich Rechtschreibung
+Die Schülerin/der Schüler verfügt über Einsicht in erste orthografische Prinzipien innerhalb ihres/seines produktiven Wortschatzes.
+Die Schülerin/der Schüler
+- – kennt und verwendet orthografische und grammatische Regel- und Merkelemente, wobei es zum Teil noch zu Übergeneralisierungen kommt.
+- – kennt die elementaren Regeln der Groß- und Kleinschreibung und die wichtigsten Interpunktionszeichen.
+- – fragt aktiv nach einer bestimmten Schreibung und verfügt über Nachschlagetechniken (analog und digital).
+Überfachliche Kompetenzen
+Lernbereich 3:
+Sprachlernkompetenz (Sprachlernstrategien)
+Kompetenzbereich Sprachlernkompetenz
+Die Schülerin/der Schüler wendet Sprachlernstrategien mit Unterstützung und/oder selbstständig an, um Wortschatz und Sprachhandlungsfähigkeit zu erweitern.
+Konkrete Sprachlernstrategien finden sich als Kompetenzbeschreibungen der Fertigkeiten und der sprachlichen Mittel (Lernbereiche 1 und 2).
+Lernbereich 4:
+Selbstkompetenz, Soziale Kompetenz, Interkulturelle Handlungsfähigkeit
+Kompetenzbereich Selbstkompetenz
+Die Schülerin/der Schüler kann ihre/seine Stärken und Fähigkeiten realistisch einschätzen und entsprechend einbringen, übernimmt Eigenverantwortung, zeigt Eigeninitiative und Engagement, hat Zutrauen zu sich selbst und in ihre/seine Sprach(lern)fähigkeiten und ist motiviert, Neues zu lernen oder zu schaffen.
+Siehe auch Soziale und personale Kompetenzen. Lehrplanbezüge
+Kompetenzbereich Soziale Kompetenz
+Die Schülerin/der Schüler lernt mit und von anderen, hilft anderen und bittet selbst um Unterstützung, hält vereinbarte Regeln ein, übernimmt Verantwortung und ist konfliktfähig.
+Siehe auch Soziale und personale Kompetenzen. Lehrplanbezüge
+Kompetenzbereich Interkulturelle Handlungsfähigkeit
+Die Schülerin/der Schüler ist zum Umgang mit gesellschaftlicher Vielfalt befähigt.
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände**
+Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/10
-<!-- {"label":"Anl. 1/10","id":"NOR40176799","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 1/10","id":"NOR40217010","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage A10**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE FACHRICHTUNG „UMWELT UND WIRTSCHAFT“**
@@ -653,10 +844,10 @@ Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte
 | 7. | Angewandte Betriebsführung | 0 | 0 | 0 | 2 | 0 | 2 | I |
 | 8. | Bewegung und Sport | 2 | 2 | 2 | 2 | 1 | 9 | IVa |
 | B. Verbindliche Übung Persönlichkeitsentwicklung und Kommunikation | 2 | 0 | 0 | 0 | 0 | 2 | III |
-| Wochenstundenzahl | 35 | 35 | 35 | 36 | 34 | 175 |
+| Gesamtwochenstundenzahl | 35 | 35 | 35 | 36 | 34 | 175 |
 | C. Pflichtpraktikum Mindestens 12 Wochen zwischen dem III. und V. Jahrgang |
 | D. Freigegenstände und Unverbindliche Übungen7 |
-| F. Förderunterricht7 |
+| E. Förderunterricht7 |
 _________________________
 1 Die Stundentafel kann nach den Bestimmungen des Abschnittes III schulautonom abgeändert werden.
 2 In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
@@ -665,6 +856,18 @@ _________________________
 5 Mit Technologieunterstützung.
 6 Das Ausmaß der Gesamtwochenstunden kann nach der Bestimmungen des Abschnitts III schulautonom mit 12–13 Wochenstunden festgelegt werden.
 7 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+F. Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Umwelt und Wirtschaft“; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Umwelt und Wirtschaft“.
+4 Gemäß Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Umwelt und Wirtschaft“.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die Höhere Lehranstalt für wirtschaftliche Berufe – Ausbildungszweig Umwelt und Wirtschaft – dient im Sinne §§ 65 und 76 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) der Vermittlung höherer allgemeiner und fachlicher Bildung, die zur Ausübung gehobener Berufe in den Bereichen Wirtschaft, Sozialwirtschaft und Verwaltung, speziell im betriebswirtschaftlichen, umweltwirtschaftlichen, qualitätswirtschaftlichen, sicherheitstechnischen und Gift- und Gefahrgutbereich befähigt. Die Ausbildung an der Höheren Lehranstalt für wirtschaftliche Berufe führt zur Universitätsreife.
 Die ganzheitlich ausgerichtete Ausbildung orientiert sich an den Zielen von Active Citizenship (aktive Teilnahme an der Gesellschaft), Employability (Beschäftigungsfähigkeit) und Entrepreneurship (unternehmerisches Denken und Handeln) sowie der Befähigung zur Höherqualifizierung sowohl im Hinblick auf die Studierfähigkeit als auch hinsichtlich der Bereitschaft zu lebenslangem Lernen.
@@ -4327,9 +4530,19 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+**F. Deutschförderklasse**
+**Pflichtgegenstände, Verbindliche Übung**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände, Verbindliche Übung**
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/11
-<!-- {"label":"Anl. 1/11","id":"NOR40176800","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 1/11","id":"NOR40217011","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage A11**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE – FACHRICHTUNG „KULTUR- UND KONGRESSMANAGEMENT“**
@@ -4384,6 +4597,18 @@ _____________________________
 12 Biologie und Ökologie, Chemie, Physik.
 13 Das Ausmaß der Gesamtwochenstunden kann nach den Bestimmungen des Abschnittes III schulautonom mit 5-9 Wochenstunden festgelegt werden.
 14 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+F. Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Kultur- und Kongressmanagement“; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Kultur- und Kongressmanagement“.
+4 Gemäß Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Kultur- und Kongressmanagement“.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die Höhere Lehranstalt für wirtschaftliche Berufe – Fachrichtung Kultur- und Kongressmanagement dient im Sinne der §§ 65 und 76 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) der Vermittlung höherer allgemeiner und fachlicher Bildung, die zur Ausübung gehobener Berufe in den Bereichen Wirtschaft (insbesondere im Bereich des gehobenen Dienstleistungssektors und des Service-Designs), Verwaltung, Kultur, Tagungs- und Kongresswesen, Tourismus sowie im Event- und Veranstaltungsbereich befähigt. Die Ausbildung an der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung Kultur- und Kongressmanagement führt zur Universitätsreife.
 Die ganzheitlich ausgerichtete Ausbildung orientiert sich an den Zielen von Active Citizenship (aktive Teilnahme an der Gesellschaft), Employability (Beschäftigungsfähigkeit) und Entrepreneurship (unternehmerisches Denken und Handeln) sowie der Befähigung zur Höherqualifizierung sowohl im Hinblick auf die Studierfähigkeit als auch hinsichtlich der Bereitschaft zu lebenslangem Lernen.
@@ -7218,7 +7443,7 @@ Die Schülerinnen und Schüler können
 - – mit Variablen und mit Termen (Klammerterme, Binome, Brüche und Potenzen mit ganzzahligen Exponenten) ohne Technologieeinsatz operieren;
 - – die Regeln zum Auflösen von Klammern beschreiben;
 - – folgende binomische Formeln (a
-/Dokumente/Bundesnormen/NOR40176800/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40217011/hauptdokument.img1is.png
   b)² und a² – b² anwenden und damit Terme auflösen bzw. Terme faktorisieren;
 - – die Rechengesetze für das Rechnen mit Potenzen mit ganzzahligen Hochzahlen nennen;
 - – diese Rechengesetze argumentieren, sie in geeigneten Aufgaben anwenden und die Ergebnisse interpretieren und kommunizieren;
@@ -7945,6 +8170,16 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+**F. Deutschförderklasse**
+**Pflichtgegenstände, Verbindliche Übung**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände, Verbindliche Übung**
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/12
 <!-- {"label":"Anl. 1/12","id":"NOR40186592","since":"2016-09-01","amended_by":"BGBl. II Nr. 239/2016"} -->
@@ -11151,7 +11386,7 @@ Die von einem Leistungsabfall betroffenen Studierenden sollen jene Kompetenzen e
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 1/2
-<!-- {"label":"Anl. 1/2","id":"NOR40186574","since":"2016-09-01","amended_by":"BGBl. II Nr. 239/2016"} -->
+<!-- {"label":"Anl. 1/2","id":"NOR40217002","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage A2**
 **ZWEIJÄHRIGE FACHSCHULE FÜR WIRTSCHAFTLICHE BERUFE**
@@ -11188,6 +11423,18 @@ ______________________
 5 Mit Computerunterstützung.
 6 Das Ausmaß der Gesamtwochenstunden kann nach den Bestimmungen des Abschnittes III schulautonom auf 2-3 Wochenstunden festgelegt werden.
 7 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+D. Deutschförderklasse
+| Pflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände1 | x2 | Einstufung wie entsprechender Pflichtgegenstand |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) gemäß der Stundentafel der zweijährigen Fachschule für wirtschaftliche Berufe; die Festlegung der weiteren Pflichtgegenstände erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Klasse gemäß der Stundentafel der zweijährigen Fachschule für wirtschaftliche Berufe.
+4 Gemäß Stundentafel der zweijährigen Fachschule für wirtschaftliche Berufe.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die einjährige Fachschule für wirtschaftliche Berufe hat im Sinne der §§ 52 und 62 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) die Aufgabe, Kenntnisse und Fertigkeiten zu vermitteln, die die Schülerinnen und Schüler auf den Eintritt in Lehre und Berufsschule in den Bereichen Wirtschaft (insbesondere im Bereich des Dienstleistungssektors), Verwaltung, Gastronomie und Ernährung vorbereiten sowie zum Übertritt in weiterführende Schulen befähigen.
 Der erfolgreiche Abschluss der 1. Klasse entspricht dem erfolgreichen Abschluss der einjährigen Fachschule für wirtschaftliche Berufe.
@@ -12016,9 +12263,19 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie in der jeweiligen Klasse/im jeweiligen Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+**D. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände**
+Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/3
-<!-- {"label":"Anl. 1/3","id":"NOR40176320","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 1/3","id":"NOR40217003","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage A3**
 **DREIJÄHRIGE FACHSCHULE FÜR WIRTSCHAFTLICHE BERUFE**
@@ -12060,6 +12317,18 @@ ________________________
 3 Mit Computerunterstützung.
 4 Das Ausmaß der Gesamtwochenstunden kann nach den Bestimmungen des Abschnittes III schulautonom mit 3-9 Wochenstunden festgelegt werden.
 5 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+G. Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der dreijährigen Fachschule für wirtschaftliche Berufe; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Klasse gemäß der Stundentafel der dreijährigen Fachschule für wirtschaftliche Berufe.
+4 Gemäß Stundentafel der dreijährigen Fachschule für wirtschaftliche Berufe.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die dreijährige Fachschule für wirtschaftliche Berufe dient im Sinne der §§ 52 und 62 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) der Erweiterung und Vertiefung der bereits erworbenen Allgemeinbildung und vermittelt in einem ganzheitlich ausgerichteten Curriculum jene Kenntnisse und Fertigkeiten, die zur Ausübung eines Berufes in den Bereichen der Wirtschaft (insbesondere im Dienstleistungssektor), Verwaltung (auch im Sozial- und Gesundheitsbereich), Ernährung, Tourismus (insbesondere Hotellerie und Gastronomie) und Kultur befähigen.
 Die ganzheitlich ausgerichtete Ausbildung orientiert sich an den Zielen von Active Citizenship (aktive Teilnahme an der Gesellschaft), Employability (Beschäftigungsfähigkeit) und Entrepreneurship (unternehmerisches Denken und Handeln) sowie der Befähigung zur Höherqualifizierung und zu lebenslangem Lernen.
@@ -13884,9 +14153,19 @@ Wie in der jeweiligen Klasse/im jeweiligen Semester des entsprechenden Pflichtge
 Wie beim Pflichtpraktikum, jedoch mit folgenden Abweichungen:
 Das fakultative Praktikum ist zwischen der 1. und 2. Klasse und/oder in den Semesterferien oder in anderen Ferienzeiten in der Dauer von insgesamt 4 Wochen in einem Betrieb der Wirtschaft, der Verwaltung, des Tourismus oder der Ernährung abzuleisten.
 Bei ausreichender Relevanz, die von der Schule zu beurteilen ist, ist ein Vermerk über die Ablegung des fakultativen Praktikums in das Abschlussprüfungszeugnis aufzunehmen.
+**G. Deutschförderklasse**
+**Pflichtgegenstände, Verbindliche Übung**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände, Verbindliche Übung**
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/4
-<!-- {"label":"Anl. 1/4","id":"NOR40176743","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 1/4","id":"NOR40217004","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage A4**
 **DREIJÄHRIGE FACHSCHULE FÜR WIRTSCHAFTLICHE BERUFE FÜR HÖRBEEINTRÄCHTIGTE**
@@ -13919,15 +14198,28 @@ Bei ausreichender Relevanz, die von der Schule zu beurteilen ist, ist ein Vermer
 | Wochenstundenzahl | 34 | 34 | 35 | 103 |
 | B. Verbindliche Übung Persönlichkeitsentwicklung und Kommunikation | 2 | 0 | 0 | 2 | III |
 | Gesamtwochenstundenzahl | 36 | 34 | 35 | 105 |
-| C. Pflichtpraktikum Mindestens 8 Wochen zwischen der 2. und 3. Klasse. |
+| C. Pflichtpraktikum 2 Monate zwischen der 2. und 3. Klasse. |
 | D. Freigegenstände und Unverbindliche Übungen5 |
 | E. Förderunterricht5 |
+| F. Fakultatives Praktikum 1 Monat |
 ___________________________
 1 Die Stundentafel kann gemäß den Bestimmungen des Abschnittes III schulautonom abgeändert werden.
 2 Biologie und Ökologie, Chemie, Physik.
 3 Mit Computerunterstützung.
 4 Das Ausmaß der Gesamtwochenstunden kann gem. den Bestimmungen des Abschnittes III schulautonom auf 3-9 Wochenstunden festgelegt werden.
 5 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+G. Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der dreijährigen Fachschule für wirtschaftliche Berufe für Hörbeeinträchtigte; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Klasse gemäß der Stundentafel der dreijährigen Fachschule für wirtschaftliche Berufe für Hörbeeinträchtigte.
+4 Gemäß Stundentafel der dreijährigen Fachschule für wirtschaftliche Berufe für Hörbeeinträchtigte.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die dreijährige Fachschule für wirtschaftliche Berufe dient im Sinne der §§ 52 und 62 unter Bedachtnahme auf § 2 Schulorganisationsgesetz dem Erwerb einer erweiterten Allgemeinbildung und vermittelt in einem ganzheitlich ausgerichteten Curriculum Kenntnisse und Fertigkeiten, die zur Ausübung von Berufen in den Bereichen Wirtschaft (insbesondere im Dienstleistungssektor), Verwaltung – auch im Sozial- und Gesundheitsbereich – Hotellerie und Gastronomie und Ernährung befähigen.
 Die ganzheitlich ausgerichtete Ausbildung orientiert sich an den Zielen von Active Citizenship (aktive Teilnahme an der Gesellschaft), Employability (Beschäftigungsfähigkeit) und Entrepreneurship (unternehmerisches Denken und Handeln) sowie der Befähigung zur Höherqualifizierung und zu lebenslangem Lernen.
@@ -15626,9 +15918,19 @@ Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder 
 Wie beim Pflichtpraktikum, jedoch mit folgenden Abweichungen:
 Das fakultative Praktikum ist zwischen der 1. und 2. Klasse und/oder in den Semesterferien oder in anderen Ferien während der Semester in der Dauer von insgesamt einem Monat in einem Betrieb der Wirtschaft, der Verwaltung, des Tourismus oder der Ernährung abzuleisten.
 Bei ausreichender Relevanz, die von der Schule zu beurteilen ist, ist ein Vermerk über die Ablegung des fakultativen Praktikums in das Abschlussprüfungszeugnis aufzunehmen.
+**G. Deutschförderklasse**
+**Pflichtgegenstände, Verbindliche Übung**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände, Verbindliche Übung**
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/5
-<!-- {"label":"Anl. 1/5","id":"NOR40176744","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 1/5","id":"NOR40217005","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage A5**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE**
@@ -15678,6 +15980,18 @@ __________________
 8 Inklusive Service-Design.
 9 Das Ausmaß der Gesamtwochenstunden kann nach den Bestimmungen des Abschnittes III schulautonom mit 2-12 Wochenstunden festgelegt werden.
 10 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+F. Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe.
+4 Gemäß Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die Höhere Lehranstalt für wirtschaftliche Berufe dient im Sinne der §§ 65 und 76 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) der Vermittlung höherer allgemeiner und fachlicher Bildung, die zur Ausübung gehobener Berufe in den Bereichen Wirtschaft (insbesondere im Bereich des gehobenen Dienstleistungssektors und des Service-Designs), Verwaltung (auch im Sozial-und Gesundheitsbereich), Ernährung, Tourismus (insbesondere Hotellerie und Gastronomie) und Kultur befähigt. Die Ausbildung an der Höheren Lehranstalt für wirtschaftliche Berufe führt zur Universitätsreife.
 Die ganzheitlich ausgerichtete Ausbildung orientiert sich an den Zielen von Active Citizenship (aktive Teilnahme an der Gesellschaft), Employability (Beschäftigungsfähigkeit) und Entrepreneurship (unternehmerisches Denken und Handeln) sowie der Befähigung zur Höherqualifizierung sowohl im Hinblick auf die Studierfähigkeit als auch hinsichtlich der Bereitschaft zu lebenslangem Lernen.
@@ -19414,7 +19728,7 @@ Die Schülerinnen und Schüler können
 - – sich Vorgesetzten sowie Mitarbeiterinnen und Mitarbeitern gegenüber freundlich, korrekt und selbstsicher präsentieren;
 - – aus der Zusammenschau der Unterrichts- und Praxiserfahrung eine positive Grundhaltung zum Arbeitsleben insgesamt und zum konkreten beruflichen Umfeld im Besonderen erwerben.
 **Zeitlicher und sachlicher Rahmen:**
-Zwischen dem III. und IV. Jahrgang im Ausmaß von mindestens 12 Wochen (Vollzeit) in Betrieben der Wirtschaft, der Verwaltung, des Tourismus oder der Ernährung.
+Zwischen dem III. und IV. Jahrgang im Ausmaß von 3 Monaten (Vollzeit) in Betrieben der Wirtschaft, der Verwaltung, des Tourismus oder der Ernährung.
 In begründeten Fällen sind auch Praktika in den Semesterferien oder in anderen Ferienzeiten zulässig, wobei diese in die Gesamtpraktikumsdauer einzurechnen sind.
 **D. Freigegenstände und Unverbindliche Übungen**
 **Bildungs- und Lehraufgabe, didaktische Grundsätze:**
@@ -19425,9 +19739,19 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+**F. Deutschförderklasse**
+**Pflichtgegenstände, Verbindliche Übung**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände, Verbindliche Übung**
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/6
-<!-- {"label":"Anl. 1/6","id":"NOR40186585","since":"2016-09-01","amended_by":"BGBl. II Nr. 239/2016"} -->
+<!-- {"label":"Anl. 1/6","id":"NOR40217006","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE – AUFBAULEHRGANG**
 **I. STUNDENTAFEL1**
@@ -19480,6 +19804,18 @@ ________________________
 9 Inklusive Service-Design.
 10 Das Ausmaß der Gesamtwochenstunden kann nach den Bestimmungen des Abschnittes III schulautonom mit 4-8 Wochenstunden festgelegt werden.
 11 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+E. Deutschförderklasse
+| Pflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände1 | x2 | Einstufung wie entsprechender Pflichtgegenstand |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Aufbaulehrgang; die Festlegung der weiteren Pflichtgegenstände erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Aufbaulehrgang.
+4 Gemäß Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Aufbaulehrgang.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Der Aufbaulehrgang für wirtschaftliche Berufe hat im Sinne der §§ 65 und 77 Abs. 1 lit. b unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) die Aufgabe, in einem dreijährigen Bildungsgang Personen, die eine dreijährige Fachschule gemäß SchOG (Fachschule für wirtschaftliche Berufe, Hotelfachschule, Tourismusfachschule, Fachschule für Mode, technische und kunstgewerbliche Fachschule, Handelsschule, Fachschule für Sozialberufe) oder die Gastgewerbefachschule erfolgreich abgeschlossen haben, zum Bildungsziel der Höheren Lehranstalt für wirtschaftliche Berufe zu führen. Dies gilt auch für Absolventinnen und Absolventen einer Lehre in den Berufen Köchin bzw. Koch, Restaurantfachfrau bzw. Restaurantfachmann, Gastronomiefachfrau bzw. Gastronomiefachmann, Hotel- und Gastgewerbeassistentin bzw. Hotel- und Gastgewerbeassistent oder Reisebüroassistentin bzw. Reisebüroassistent mit erfolgreich abgelegter Lehrabschlussprüfung, soweit sie einen Vorbereitungslehrgang erfolgreich abgeschlossen haben.
 Absolventinnen und Absolventen der Tourismusfachschulen, der Fachschulen für Mode, der technischen und kunstgewerblichen Fachschulen, der Handelsschulen und der Fachschulen für Sozialberufe sowie Absolventinnen und Absolventen der Lehrberufe Köchin und Koch, Restaurantfachfrau und Restaurantfachmann, Hotel- und Gastgewerbeassistentin und. Hotel- und Gastgewerbeassistent sowie Reisebüroassistentin und Reisebüroassistent müssen verpflichtend den Pflichtgegenstandsbereich „Gastronomie und Hotellerie“ besuchen. Restaurantfachfrauen und Restaurantfachmänner sind vom Unterricht und von der Vorprüfung im Teilbereich „Restaurant“ befreit, Köchinnen und Köche sind vom Unterricht und der Vorprüfung im Teilbereich „Küche“ befreit.
@@ -22294,9 +22630,19 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+**E. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände**
+Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/7
-<!-- {"label":"Anl. 1/7","id":"NOR40176746","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 1/7","id":"NOR40217007","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage A7**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE – AUFBAULEHRGANG FÜR HÖRBEEINTRÄCHTIGTE**
@@ -22350,6 +22696,18 @@ _______________________
 9 Inklusive Service-Design.
 10 Das Ausmaß der Gesamtwochenstunden kann nach den Bestimmungen des Abschnittes III schulautonom mit 4-8 Wochenstunden festgelegt werden.
 11 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+E. Deutschförderklasse
+| Pflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände1 | x2 | Einstufung wie entsprechender Pflichtgegenstand |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Aufbaulehrgang für Hörbeeinträchtigte; die Festlegung der weiteren Pflichtgegenstände erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Aufbaulehrgang für Hörbeeinträchtigte.
+4 Gemäß Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Aufbaulehrgang für Hörbeeinträchtigte.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Der Aufbaulehrgang für wirtschaftliche Berufe hat im Sinne der §§ 65 und 77 Abs. 1 lit. b unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) die Aufgabe, in einem dreijährigen Bildungsgang Personen, die eine dreijährige Fachschule gemäß SchOG (Fachschule für wirtschaftliche Berufe, Hotelfachschule, Tourismusfachschule, Fachschule für Mode, technische und kunstgewerbliche Fachschule, Handelsschule, Fachschule für Sozialberufe) oder die Gastgewerbefachschule erfolgreich abgeschlossen haben, zum Bildungsziel der Höheren Lehranstalt für wirtschaftliche Berufe zu führen. Dies gilt auch für Absolventinnen und Absolventen einer Lehre in den Berufen Köchin bzw. Koch, Restaurantfachfrau bzw. Restaurantfachmann, Gastronomiefachfrau bzw. Gastronomiefachmann, Hotel- und Gastgewerbeassistentin bzw. Hotel- und Gastgewerbeassistent oder Reisebüroassistentin bzw. Reisebüroassistent mit erfolgreich abgelegter Lehrabschlussprüfung, soweit sie einen Vorbereitungslehrgang erfolgreich abgeschlossen haben.
 Absolventinnen und Absolventen der Tourismusfachschulen, der Fachschulen für Mode, der technischen und kunstgewerblichen Fachschulen, der Handelsschulen und der Fachschulen für Sozialberufe sowie Absolventinnen und Absolventen der Lehrberufe Köchin bzw. Koch, Restaurantfachfrau bzw. Restaurantfachmann, Hotel- und Gastgewerbeassistentin bzw. Hotel- und Gastgewerbeassistent oder Reisebüroassistentin bzw. Reisebüroassistent müssen verpflichtend den Pflichtgegenstandsbereich „Gastronomie und Hotellerie“ besuchen. Restaurantfachfrauen und Restaurantfachmänner sind vom Unterricht und von der Vorprüfung im Teilbereich „Restaurant“ befreit, Köchinnen und Köche sind vom Unterricht und der Vorprüfung im Teilbereich „Küche“ befreit.
@@ -24861,9 +25219,19 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+**E. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände**
+Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/8
-<!-- {"label":"Anl. 1/8","id":"NOR40176747","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 1/8","id":"NOR40217008","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage A8**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE – FACHRICHTUNG „KOMMUNIKATIONS- UND MEDIENDESIGN“**
@@ -24911,6 +25279,18 @@ ______________________
 7 Der Pflichtgegenstand besteht aus 12 Wochenstunden gemeinsamen Grundlagen und 6 Wochenstunden Vertiefungsbereich (je 2 Wochenstunden im III., IV. und V. Jahrgang).
 8 Das Ausmaß der Gesamtwochenstunden kann nach den Bestimmungen des Abschnitts III schulautonom mit 5-15 Wochenstunden festgelegt werden.
 9 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+F. Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Kommunikations- und Mediendesign“; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Kommunikations- und Mediendesign“.
+4 Gemäß Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Kommunikations- und Mediendesign“.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die Höhere Lehranstalt für wirtschaftliche Berufe – Fachrichtung Kommunikations- und Mediendesign dient im Sinne der §§ 65 und 76 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) der Vermittlung höherer allgemeiner und fachlicher Bildung, die zur Ausübung gehobener Berufe in den Bereichen Kommunikations- und Medienwirtschaft, Öffentlichkeitsarbeit und Marketing, Informationstechnologie, gehobener Dienstleistungssektor und Verwaltung sowie im Kreativ- und Kulturbereich befähigt. Die Ausbildung an der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung Kommunikations- und Mediendesign führt zur Universitätsreife.
 Die ganzheitlich ausgerichtete Ausbildung orientiert sich an den Zielen von Active Citizenship (aktive Teilnahme an der Gesellschaft), Employability (Beschäftigungsfähigkeit) und Entrepreneurship (unternehmerisches Denken und Handeln) sowie der Befähigung zur Höherqualifizierung sowohl im Hinblick auf die Studierfähigkeit als auch hinsichtlich der Bereitschaft zu lebenslangem Lernen.
@@ -27407,9 +27787,19 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+**F. Deutschförderklasse**
+**Pflichtgegenstände, Verbindliche Übung**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände, Verbindliche Übung**
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/9
-<!-- {"label":"Anl. 1/9","id":"NOR40176768","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 1/9","id":"NOR40217009","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage A9**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE - FACHRICHTUNG „SOZIALMANAGEMENT“**
@@ -27463,6 +27853,18 @@ _______________
 8 Das Ausmaß der Gesamtwochenstunden kann nach den Bestimmungen des Abschnittes III schulautonom mit 12-13 Wochenstunden festgelegt werden.
 9 Disloziert in Einrichtungen des sozialen Berufsfeldes.
 10 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+G. Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenanzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Sozialmanagement“; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenanzahl.
+3 Die Gesamtwochenstundenanzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Sozialmanagement“.
+4 Gemäß Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Sozialmanagement“.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die Höhere Lehranstalt für wirtschaftliche Berufe Fachrichtung Sozialmanagement dient Sinne der §§ 65 und 76 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) der Vermittlung höherer allgemeiner und fachlicher Bildung, die zur Ausübung gehobener Berufe in den Bereichen Wirtschaft und Verwaltung – insbesondere in Organisationen im Sozial- und Gesundheitsbereich befähigt. Die Ausbildung an der Höheren Lehranstalt für wirtschaftliche Berufe Fachrichtung Sozialmanagement führt zur Universitätsreife.
 Die ganzheitlich ausgerichtete Ausbildung orientiert sich an den Zielen von Active Citizenship (aktive Teilnahme an der Gesellschaft), Employability (Beschäftigungsfähigkeit) und Entrepreneurship (unternehmerisches Denken und Handeln) sowie der Befähigung zur Höherqualifizierung sowohl im Hinblick auf die Studierfähigkeit als auch hinsichtlich der Bereitschaft zu lebenslangem Lernen.
@@ -29512,7 +29914,7 @@ Die Schülerinnen und Schüler können
 - – mit Variablen und mit Termen (Klammerterme, Binome, Brüche und Potenzen mit ganzzahligen Exponenten) ohne Technologieeinsatz operieren;
 - – die Regeln zum Auflösen von Klammern beschreiben;
 - – folgende binomische Formeln (a
-/Dokumente/Bundesnormen/NOR40176768/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40217009/hauptdokument.img1is.png
   b)² und a² – b² anwenden und damit Terme auflösen bzw. Terme faktorisieren;
 - – die Rechengesetze für das Rechnen mit Potenzen mit ganzzahligen Hochzahlen nennen;
 - – diese Rechengesetze argumentieren, sie in geeigneten Aufgaben anwenden und die Ergebnisse interpretieren und kommunizieren;
@@ -30790,9 +31192,19 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+**G. Deutschförderklasse**
+**Pflichtgegenstände, Verbindliche Übung**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände, Verbindliche Übung**
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt E anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/1
-<!-- {"label":"Anl. 2/1","id":"NOR40176801","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 2/1","id":"NOR40217012","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage B1**
 **HOTELFACHSCHULE**
@@ -30841,6 +31253,18 @@ ___________________________
 9 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 10 Das Gesamtwochenstundenausmaß des Gegenstandes kann nach den Bestimmungen des Abschnitts III schulautonom mit 8-9 Wochenstunden festgelegt werden.
 11 Das Ausmaß der Gesamtwochenstunden kann nach den Bestimmungen des Abschnitts III schulautonom mit 1-2 Wochenstunden festgelegt werden.
+G. Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Hotelfachschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Klasse gemäß der Stundentafel der Hotelfachschule.
+4 Gemäß Stundentafel der Hotelfachschule.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die dreijährige Hotelfachschule dient im Sinne der §§ 52 und 58 Schulorganisationsgesetz (SchOG) unter Bedachtnahme auf § 2 SchOG des dem Erwerb einer grundlegenden Allgemeinbildung und vermittelt erweiterte Kenntnisse und Fertigkeiten, die zur selbstständigen und unselbstständigen Ausübung von Berufen in allen Bereichen der Wirtschaft, insbesondere in der Tourismus- und Freizeitwirtschaft, mit Schwerpunkt Gastronomie und Hotellerie, befähigen.
 Die ganzheitlich ausgerichtete Ausbildung orientiert sich an den Zielen von Active Citizenship (aktive Teilnahme an der Gesellschaft), Employability (Beschäftigungsfähigkeit) und Entrepreneurship (unternehmerisches Denken und Handeln), sowie der Befähigung zur Höherqualifizierung auch hinsichtlich der Bereitschaft zu lebenslangem Lernen.
@@ -32388,9 +32812,19 @@ Wie in der jeweiligen Klasse des entsprechenden Pflichtgegenstandes unter Beschr
 **Bildungs- und Lehraufgabe, zeitlicher und sachlicher Rahmen, didaktische Grundsätze:**
 Wie beim Pflichtpraktikum, jedoch mit folgenden Abweichungen:
 Bei ausreichender Relevanz, die von der Schule zu beurteilen ist, ist ein Vermerk über die Ablegung des fakultativen Praktikums in das Abschlusszeugnis aufzunehmen.
+**G. Deutschförderklasse**
+**Pflichtgegenstände, Verbindliche Übung**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände, Verbindliche Übung**
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/2
-<!-- {"label":"Anl. 2/2","id":"NOR40176806","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 2/2","id":"NOR40217013","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage B2**
 **TOURISMUSFACHSCHULE**
@@ -32435,6 +32869,18 @@ _____________________________
 7 Das Ausmaß der Gesamtwochenstunden kann nach der Bestimmungen des Abschnitts III schulautonom mit 8-10 Wochenstunden festgelegt werden.
 8 Das Ausmaß der Gesamtwochenstunden der Verbindlichen Übung kann nach der Bestimmungen des Abschnitts III schulautonom mit 1-2 Wochenstunden festgelegt werden.
 9 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+F. Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Tourismusfachschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Klasse gemäß der Stundentafel der Tourismusfachschule.
+4 Gemäß Stundentafel der Tourismusfachschule.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die dreijährige Tourismusfachschule dient im Sinne der §§ 52 und 58 Schulorganisationsgesetz (SchOG) unter Bedachtnahme auf § 2 SchOG der Erweiterung und Vertiefung der bereits erworbenen Allgemeinbildung und vermittelt jene Kenntnisse und Fertigkeiten, die zur selbständigen und unselbständigen Ausübung eines Berufes auf gewerblichem Gebiet, insbesondere der Tourismus- und Freizeitwirtschaft befähigen.
 Die ganzheitlich ausgerichtete Ausbildung orientiert sich an den Zielen von Active Citizenship (aktive Teilnahme an der Gesellschaft), Employability (Beschäftigungsfähigkeit) und Entrepreneurship (unternehmerisches Denken und Handeln), sowie der Befähigung zur Höherqualifizierung auch hinsichtlich der Bereitschaft zu lebenslangem Lernen.
@@ -34004,9 +34450,19 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie in der jeweiligen Klasse des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+**F. Deutschförderklasse**
+**Pflichtgegenstände, Verbindliche Übung**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände, Verbindliche Übung**
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/3
-<!-- {"label":"Anl. 2/3","id":"NOR40176807","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 2/3","id":"NOR40217014","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage B3**
 **HÖHERE LEHRANSTALT FÜR TOURISMUS**
@@ -34061,6 +34517,18 @@ ______________________________
 13 Das Ausmaß der Gesamtwochenstunden kann nach der Bestimmungen des Abschnitts III schulautonom mit 11-15 Wochenstunden festgelegt werden.
 14 Das Ausmaß der Gesamtwochenstunden kann nach den Bestimmungen des Abschnitts III schulautonom mit 1-4 Wochenstunden festgelegt werden.
 15 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+G. Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Tourismus; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Tourismus.
+4 Gemäß Stundentafel der Höheren Lehranstalt für Tourismus.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die Höhere Lehranstalt für Tourismus dient im Rahmen der Aufgabe der österreichischen Schule (§ 2 Schulorganisationsgesetz) dem Erwerb höherer allgemeiner und fachlicher Bildung (§ 65 und § 72 SchOG), die zur Ausübung gehobener Berufe in allen Bereichen der Wirtschaft, insbesondere der Tourismus- und Freizeitwirtschaft, befähigt und sie zugleich zur Universitätsreife führen.
 Die ganzheitlich ausgerichtete Ausbildung orientiert sich an den Zielen von Active Citizenship (aktive Teilnahme an der Gesellschaft), Employability (Beschäftigungsfähigkeit) und Entrepreneurship (unternehmerisches Denken und Handeln) sowie der Befähigung zur Höherqualifizierung sowohl im Hinblick auf die Studierfähigkeit als auch hinsichtlich der Bereitschaft zu lebenslangem Lernen.
@@ -35757,9 +36225,9 @@ Die Schülerinnen und Schüler können
 - – mit Variablen und mit Termen (Klammerterme, Binome, Brüche und Potenzen mit ganzzahligen Exponenten) ohne Technologieeinsatz operieren;
 - – nach den Regeln Klammern auflösen;
 - – folgende binomische Formeln
-/Dokumente/Bundesnormen/NOR40176807/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img1is.png
   und
-/Dokumente/Bundesnormen/NOR40176807/hauptdokument.img2is.png
+/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img2is.png
   anwenden und damit Terme auflösen bzw. faktorisieren Terme;
 - – die Rechengesetze für das Rechnen mit Potenzen mit ganzzahligen Hochzahlen und diese anwenden;
 - – diese Rechengesetze argumentieren und in geeigneten Aufgaben anwenden sowie die Ergebnisse interpretieren und kommunizieren;
@@ -35854,14 +36322,14 @@ Die Schülerinnen und Schüler
 - – können einen Produktionsprozess ausgehend von Rohstoffen bis zu den Endprodukten grafisch darstellen sowie zugehörige Berechnungen mit Matrizen beschreiben und durchführen;
 - – können die Begriffe natürlicher und dekadischer Logarithmus als Urheberfunktion der Exponentialfunktion erklären;
 - – können die Rechengesetze für Logarithmen (
-/Dokumente/Bundesnormen/NOR40176807/hauptdokument.img3is.png
+/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img3is.png
   ,
-/Dokumente/Bundesnormen/NOR40176807/hauptdokument.img4is.png
+/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img4is.png
   ,
-/Dokumente/Bundesnormen/NOR40176807/hauptdokument.img5is.png
+/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img5is.png
   ) beschreiben und diese in Grundaufgaben anwenden;
 - – können Gleichungen vom Typ
-/Dokumente/Bundesnormen/NOR40176807/hauptdokument.img6is.png
+/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img6is.png
   mit Hilfe des Logarithmus lösen.
 Funktionale Zusammenhänge:
 Die Schülerinnen und Schüler
@@ -35876,7 +36344,7 @@ Matrizenrechnung.
 Anwendung der Matrizen auf einen Produktionsprozess.
 Rechengesetze für Logarithmen.
 Exponentialgleichungen vom Typ
-/Dokumente/Bundesnormen/NOR40176807/hauptdokument.img7is.png
+/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img7is.png
 (a und b sind positive reelle Zahlen).
 Funktionale Zusammenhänge:
 Eigenschaften der Exponentialfunktionen.
@@ -37200,9 +37668,19 @@ Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder 
 **Bildungs- und Lehraufgabe, zeitlicher und sachlicher Rahmen, didaktische Grundsätze:**
 Wie beim Pflichtpraktikum, jedoch mit folgenden Abweichungen:
 Bei ausreichender Relevanz, die von der Schule zu beurteilen ist, ist ein Vermerk über die Ablegung des fakultativen Praktikums in das Reife- und Diplomprüfungszeugnis aufzunehmen.
+**G. Deutschförderklasse**
+**Pflichtgegenstände, Verbindliche Übung**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände, Verbindliche Übung**
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/4
-<!-- {"label":"Anl. 2/4","id":"NOR40176808","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 2/4","id":"NOR40217015","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage B4**
 **HÖHERE LEHRANSTALT FÜR TOURISMUS – AUFBAULEHRGANG**
@@ -37255,6 +37733,18 @@ _________________________
 9 Das Ausmaß der Gesamtwochenstunden kann nach der Bestimmungen des Abschnitts III schulautonom mit 2-3 Wochenstunden festgelegt werden.
 10 Das Ausmaß der Gesamtwochenstunden kann nach der Bestimmungen des Abschnitts III schulautonom mit 4-9 Wochenstunden festgelegt werden.
 11 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+F. Deutschförderklasse
+| Pflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände1 | x2 | Einstufung wie entsprechender Pflichtgegenstand |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) gemäß der Stundentafel der Höheren Lehranstalt für Tourismus – Aufbaulehrgang; die Festlegung der weiteren Pflichtgegenstände erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Tourismus – Aufbaulehrgang.
+4 Gemäß Stundentafel der Höheren Lehranstalt für Tourismus – Aufbaulehrgang.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Der Aufbaulehrgang für Tourismus hat im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes (SchOG) die Aufgabe, in einem dreijährigen Bildungsgang Personen, die eine dreijährige Fachschule gem. SchOG (Fachschule für wirtschaftliche Berufe, Hotelfachschule, Tourismusfachschule, Fachschule für Mode, technische und kunstgewerbliche Fachschule, Handelsschule, Fachschule für Sozialberufe) oder die Gastgewerbefachschule erfolgreich abgeschlossen haben, zum Bildungsziel der fünfjährigen Höheren Lehranstalt für Tourismus zu führen. Dies gilt auch für Absolventinnen und Absolventen einer Lehre in den Berufen Köchin bzw. Koch, Restaurantfachfrau bzw. Restaurantfachmann, Gastronomiefachmann bzw. Gastronomiefachfrau, Hotel- und Gastgewerbeassistentin bzw. Hotel- und Gastgewerbeassistent oder Reisebüroassistentin bzw. Reisebüroassistent mit erfolgreich abgelegter Lehrabschlussprüfung, soweit sie einen Vorbereitungslehrgang gemäß § 59 Abs. 1 Z 2 lit. a SchOG erfolgreich absolviert haben.
 Absolventinnen und Absolventen der Tourismusfachschulen, der Fachschulen für Mode, der technischen und kunstgewerblichen Fachschulen, der Handelsschulen und Fachschulen für Sozialberufe sowie Absolventinnen und Absolventen der Lehrberufe Köchin und Koch, Restaurantfachfrau und Restaurantfachmann, Hotel- und Gastgewerbeassistentin bzw. Hotel- und Gastgewerbeassistent oder Reisebüroassistentin und Reisebüroassistent müssen verpflichtend den Pflichtgegenstandsbereich „Gastronomie und Hotellerie“ besuchen.
@@ -39559,6 +40049,16 @@ Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter
 **Bildungs- und Lehraufgabe, zeitlicher und sachlicher Rahmen, didaktische Grundsätze:**
 Wie beim Pflichtpraktikum, jedoch mit folgenden Abweichungen:
 Bei ausreichender Relevanz, die von der Schule zu beurteilen ist, ist ein Vermerk über die Ablegung des fakultativen Praktikums in das Reife- und Diplomprüfungszeugnis aufzunehmen.
+**F. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände**
+Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/5
 <!-- {"label":"Anl. 2/5","id":"NOR40186586","since":"2016-09-01","amended_by":"BGBl. II Nr. 239/2016"} -->
@@ -41350,7 +41850,7 @@ Die von einem Leistungsabfall betroffenen Studierenden sollen jene Kompetenzen e
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 3/1
-<!-- {"label":"Anl. 3/1","id":"NOR40176811","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 3/1","id":"NOR40217016","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage C1**
 **FACHSCHULE FÜR MODE**
@@ -41396,6 +41896,18 @@ __________________________
 3 Das Ausmaß der Gesamtwochenstunden kann nach den Bestimmungen des Abschnittes III schulautonom mit 28-30 Wochenstunden festgelegt werden.
 4 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 5 Das Ausmaß der Gesamtwochenstunden kann nach den Bestimmungen des Abschnittes III schulautonom mit 10-12 Wochenstunden festgelegt werden.
+F. Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Fachschule für Mode; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Klasse gemäß der Stundentafel der Fachschule für Mode.
+4 Gemäß Stundentafel der Fachschule für Mode.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die Fachschule für Mode dient im Sinne der §§ 52 und 58 Schulorganisationsgesetz (SchOG) unter Bedachtnahme auf § 2 Schulorganisationsgesetz der Erweiterung und Vertiefung der bereits erworbenen Allgemeinbildung und vermittelt jene Kenntnisse und Fertigkeiten, die zur unselbstständigen und selbstständigen Ausübung eines Berufes auf gewerblichen Gebiet, insbesondere in der Mode und Textilwirtschaft, befähigen.
 Die ganzheitlich ausgerichtete Ausbildung orientiert sich an den Zielen von Active Citizenship (aktive Teilnahme an der Gesellschaft), Employability (Beschäftigungsfähigkeit) und Entrepreneurship (unternehmerisches Denken und Handeln) und schafft die Basis zur Höherqualifizierung und zu lebenslangem Lernen.
@@ -43088,9 +43600,19 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie in der jeweiligen Klasse/im jeweiligen Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+**F. Deutschförderklasse**
+**Pflichtgegenstände, Verbindliche Übung**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände, Verbindliche Übung**
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3/2
-<!-- {"label":"Anl. 3/2","id":"NOR40176812","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 3/2","id":"NOR40217017","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage C2**
 **HÖHERE LEHRANSTALT FÜR MODE**
@@ -43147,6 +43669,18 @@ _________________________
 6 Mit Computerunterstützung.
 7 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 8 Das Ausmaß der Gesamtwochenstunden kann nach den Bestimmungen des Abschnittes III schulautonom mit 10-12 Wochenstunden festgelegt werden.
+F. Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Mode; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Mode.
+4 Gemäß Stundentafel der Höheren Lehranstalt für Mode.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die Höhere Lehranstalt für Mode dient im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) der Vermittlung höherer allgemeiner und fachlicher Bildung, die zur Ausübung eines gehobenen Berufes auf gewerblichem Gebiet, insbesondere in der Mode und Textilwirtschaft, befähigt. Die Ausbildung an der Höheren Lehranstalt für Mode führt zur Universitätsreife.
 Die ganzheitlich ausgerichtete Ausbildung orientiert sich an den Zielen von Active Citizenship (aktive Teilnahme an der Gesellschaft), Employability (Beschäftigungsfähigkeit) und Entrepreneurship (unternehmerisches Denken und Handeln) sowie der Befähigung zur Höherqualifizierung sowohl im Hinblick auf die Studierfähigkeit als auch hinsichtlich der Bereitschaft zu lebenslangem Lernen.
@@ -44571,7 +45105,7 @@ Die Schülerinnen und Schüler können
 - – mit Variablen und mit Termen (Klammerterme, Binome, Brüche und Potenzen mit ganzzahligen Exponenten) ohne Technologieeinsatz operieren;
 - – die Regeln zum Auflösen von Klammern beschreiben;
 - – folgende binomische Formeln (a
-/Dokumente/Bundesnormen/NOR40176812/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40217017/hauptdokument.img1is.png
   b)² und a² – b² anwenden und damit Terme auflösen bzw. Terme faktorisieren;
 - – die Rechengesetze für das Rechnen mit Potenzen mit ganzzahligen Hochzahlen nennen;
 - – diese Rechengesetze argumentieren, sie in geeigneten Aufgaben anwenden und die Ergebnisse interpretieren und kommunizieren;
@@ -46572,9 +47106,19 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+**F. Deutschförderklasse**
+**Pflichtgegenstände, Verbindliche Übung**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände, Verbindliche Übung**
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3/3
-<!-- {"label":"Anl. 3/3","id":"NOR40176813","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 3/3","id":"NOR40217018","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage C3**
 **HÖHERE LEHRANSTALT FÜR MODE – AUFBAULEHRGANG**
@@ -46623,6 +47167,18 @@ __________________________
 4 Mit Technologieunterstützung.
 5 Mit Computerunterstützung.
 6 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+E. Deutschförderklasse
+| Pflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände1 | x2 | Einstufung wie entsprechender Pflichtgegenstand |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) gemäß der Stundentafel der Höheren Lehranstalt für Mode – Aufbaulehrgang; die Festlegung der weiteren Pflichtgegenstände erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Mode – Aufbaulehrgang.
+4 Gemäß Stundentafel der Höheren Lehranstalt für Mode – Aufbaulehrgang.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Der Aufbaulehrgang für Mode hat im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) die Aufgabe, in einem dreijährigen Bildungsgang Personen, die die dreijährige Fachschule für Mode (bzw. Mode und Bekleidungstechnik) erfolgreich abgeschlossen haben, zum Bildungsziel der Höheren Lehranstalt für Mode zu führen.
 **LERNERGEBNISSE DES CLUSTERS SPRACHE UND KOMMUNIKATION**
@@ -49066,11 +49622,11 @@ Kooperation mit dem Projektteam.
 Projektmarketing.
 Projektdokumentation.
 Präsentation.
-**D. Freigegenstände und Unverbindliche Übungen**
+**B. Freigegenstände und Unverbindliche Übungen**
 **Bildungs- und Lehraufgabe, didaktische Grundsätze:**
 Freigegenstände und Unverbindliche Übungen können bestehende Pflichtgegenstände ergänzen oder Inhalte anderer Fachgebiete vermitteln. Um das Unterrichtsprogramm auch für die Lernenden und Erziehungsberechtigten deutlich erkennbar zu machen, ist gegebenenfalls eine eindeutige Bezeichnung festzulegen.
 Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
-**E. Förderunterricht**
+**C. Förderunterricht**
 **Bildungs- und Lehraufgabe:**
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
@@ -49086,9 +49642,19 @@ Die Schülerinnen und Schüler können
 - – aus der Zusammenschau der Unterrichts- und Praxiserfahrung eine positive Grundhaltung zum Arbeitsleben insgesamt und zum konkreten beruflichen Umfeld im Besonderen erwerben.
 **Zeitlicher und sachlicher Rahmen:**
 Vor Eintritt in den III. Jahrgang im Ausmaß von 4 Wochen (Vollzeit) in Betrieben der Mode und Textilwirtschaft.
+**E. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände**
+Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3/4
-<!-- {"label":"Anl. 3/4","id":"NOR40186594","since":"2016-09-01","amended_by":"BGBl. II Nr. 239/2016"} -->
+<!-- {"label":"Anl. 3/4","id":"NOR40217019","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage C4**
 **HÖHERE LEHRANSTALT FÜR MODEDESIGN UND PRODUKTGESTALTUNG**
@@ -49159,6 +49725,18 @@ ___________________________
 4 Mit Technologieunterstützung.
 5 Mit Computerunterstützung.
 6 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+E. Deutschförderklasse
+| Pflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände1 | x2 | Einstufung wie entsprechender Pflichtgegenstand |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) gemäß der Stundentafel der Höheren Lehranstalt für Modedesign und Produktgestaltung; die Festlegung der weiteren Pflichtgegenstände erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Modedesign und Produktgestaltung.
+4 Gemäß Stundentafel der Höheren Lehranstalt für Modedesign und Produktgestaltung.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die Höhere Lehranstalt für Modedesign und Produktgestaltung dient im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) der Vermittlung höherer allgemeiner und fachlicher Bildung, die zur Ausübung eines gehobenen Berufes mit besonderer Ausrichtung auf Mode und Textilwirtschaft sowie gestalterisch und künstlerisch geprägter Berufsfelder befähigt Die Ausbildung an der Höheren Lehranstalt für Modedesign und Produktgestaltung führt zur Universitätsreife.
 Die ganzheitlich ausgerichtete Ausbildung orientiert sich an den Zielen von active citizenship (aktive Teilnahme an der Gesellschaft), employability (Beschäftigungsfähigkeit) und Entrepreneurship (unternehmerisches Denken und Handeln) sowie der Befähigung zur Höherqualifizierung sowohl im Hinblick auf die Studierfähigkeit als auch hinsichtlich der Bereitschaft zu lebenslangem Lernen.
@@ -50526,7 +51104,7 @@ Die Schülerinnen und Schüler können
 - – mit Variablen und mit Termen (Klammerterme, Binome, Brüche und Potenzen mit ganzzahligen Exponenten) ohne Technologieeinsatz operieren;
 - – die Regeln zum Auflösen von Klammern beschreiben;
 - – folgende binomische Formeln (a
-/Dokumente/Bundesnormen/NOR40186594/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40217019/hauptdokument.img1is.png
   b)² und a² – b² anwenden und damit Terme auflösen bzw. Terme faktorisieren;
 - – die Rechengesetze für das Rechnen mit Potenzen mit ganzzahligen Hochzahlen nennen;
 - – diese Rechengesetze argumentieren, sie in geeigneten Aufgaben anwenden und die Ergebnisse interpretieren und kommunizieren;
@@ -53624,6 +54202,16 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+**E. Deutschförderklasse**
+**Pflichtgegenstände**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände**
+Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3/5
 <!-- {"label":"Anl. 3/5","id":"NOR40186587","since":"2016-09-01","amended_by":"BGBl. II Nr. 239/2016"} -->
@@ -56532,7 +57120,7 @@ Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 4/1
-<!-- {"label":"Anl. 4/1","id":"NOR40176854","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 4/1","id":"NOR40217020","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage D1**
 **HÖHERE LEHRANSTALT FÜR KUNST UND GESTALTUNG**
@@ -56585,6 +57173,18 @@ ____________________
 6 Mit Computerunterstützung.
 7 Im Verlauf der gesamten Ausbildung ist ein schulautonomer Schwerpunkt im Gesamtausmaß von mind. 37 Wochenstunden zu führen.
 8 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+G. Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Kunst und Gestaltung; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Kunst und Gestaltung.
+4 Gemäß Stundentafel der Höheren Lehranstalt für Kunst und Gestaltung.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die Höhere Lehranstalt für Kunst und Gestaltung dient im Rahmen der Aufgaben der österreichischen Schule § 2 des Schulorganisationsgesetzes (SchOG) dem Erwerb höherer allgemeiner und fachlicher Bildung (§§ 65 und 72 SchOG), die zur Ausübung gehobener Berufe in allen Bereichen der Wirtschaft befähigt, sowie zur Universitätsreife (Fachhochschulen, Hochschulen und Universitäten) führt. In einem ganzheitlich ausgerichteten Curriculum werden Kenntnisse, Fertigkeiten und Fähigkeiten vermittelt, die zur Ausübung von – auch selbstständigen – Tätigkeiten in der Wirtschaft, insbesondere in gestalterisch und künstlerisch geprägten Berufsfeldern, sowie im gesamten Kulturbereich befähigen.
 Die ganzheitlich ausgerichtete Ausbildung orientiert sich an den Zielen von Active Citizenship (aktive Teilnahme an der Gesellschaft), Employability (Beschäftigungsfähigkeit) und Entrepreneurship (unternehmerisches Denken und Handeln) sowie der Befähigung zur Höherqualifizierung sowohl im Hinblick auf die Studierfähigkeit als auch hinsichtlich der Bereitschaft zu lebenslangem Lernen.
@@ -59821,6 +60421,16 @@ Wie im jeweiligen Jahrgang des entsprechenden Pflichtgegenstandes unter Beschrä
 **Bildungs- und Lehraufgabe, zeitlicher und sachlicher Rahmen, didaktische Grundsätze**
 Wie beim Pflichtpraktikum, jedoch mit folgenden Abweichungen:
 Bei ausreichender Relevanz, die von der Schule zu beurteilen ist, ist ein Vermerk über die Ablegung des fakultativen Praktikums in das Reife- und Diplomprüfungszeugnis aufzunehmen.
+**G. Deutschförderklasse**
+**Pflichtgegenstände, Verbindliche Übung**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände, Verbindliche Übung**
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 4/2
 <!-- {"label":"Anl. 4/2","id":"NOR40186590","since":"2016-09-01","amended_by":"BGBl. II Nr. 239/2016"} -->
@@ -60966,7 +61576,7 @@ Die von einem Leistungsabfall betroffenen Studierenden sollen jene Kompetenzen e
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 5/1
-<!-- {"label":"Anl. 5/1","id":"NOR40176856","since":"2016-09-01"} -->
+<!-- {"label":"Anl. 5/1","id":"NOR40217021","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage E1**
 **FACHSCHULE FÜR SOZIALBERUFE**
@@ -61014,6 +61624,18 @@ ___________________
 5 Das Ausmaß der Gesamtwochenstunden kann nach der Bestimmungen des Abschnittes III schulautonom auf 2–8 Wochenstunden festgelegt werden.
 6 Disloziert in Einrichtungen des sozialen Berufsfeldes.
 7 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+E. Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Fachschule für Sozialberufe; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Klasse gemäß der Stundentafel der Fachschule für Sozialberufe.
+4 Gemäß Stundentafel der Fachschule für Sozialberufe.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die dreijährige Fachschule für Sozialberufe dient im Sinne der §§ 52 und 63 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes dem Erwerb der Erweiterung und Vertiefung der bereits erworbenen Allgemeinbildung und vermittelt in einem ganzheitlich ausgerichteten Curriculum Kenntnisse und Fertigkeiten, die zur Ausübung eines Berufes auf sozialem und wirtschaftlichem Gebiet befähigen. Sie vermittelt insbesondere jene Kompetenzen, die die Absolventinnen und Absolventen auf Tätigkeiten und Ausbildungen im Sozial- und Gesundheitsbereich vorbereiten.
 Die ganzheitlich ausgerichtete Ausbildung orientiert sich an den Zielen von Active Citizenship (aktive Teilnahme an der Gesellschaft), Employability (Beschäftigungsfähigkeit), Entrepreneurship (unternehmerisches Denken und Handeln) sowie der Befähigung zur Höherqualifizierung und zu lebenslangem Lernen.
@@ -62782,9 +63404,19 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie in der jeweiligen Klasse/im jeweiligen Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+**E. Deutschförderklasse**
+**Pflichtgegenstände, Verbindliche Übung**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände, Verbindliche Übung**
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 6/1
-<!-- {"label":"Anl. 6/1","id":"NOR40186591","since":"2016-09-01","amended_by":"BGBl. II Nr. 239/2016"} -->
+<!-- {"label":"Anl. 6/1","id":"NOR40217022","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
 
 **Anlage F1**
 **HÖHERE LEHRANSTALT FÜR PRODUKTMANAGEMENT UND PRÄSENTATION**
@@ -62835,6 +63467,18 @@ _________________________
 8 Das Ausmaß der Gesamtwochenstunden kann nach den Bestimmungen des Abschnittes III schulautonom mit 2-5 Wochenstunden festgelegt werden.
 8a Das Ausmaß der Gesamtwochenstunden kann nach den Bestimmungen des Abschnittes III schulautonom mit 1 bis 4 Wochenstunden festgelegt werden.
 9 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+F. Deutschförderklasse
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 2. Religion | 2 | (III) |
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x3 |
+| Freigegenstände und Unverbindliche Übungen4 |
+______________________________
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Produktmanagement und Präsentation; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Produktmanagement und Präsentation.
+4 Gemäß Stundentafel der Höheren Lehranstalt für Produktmanagement und Präsentation.
 **II. ALLGEMEINES BILDUNGSZIEL**
 Die Höhere Lehranstalt für Produktmanagement und Präsentation dient im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) der Vermittlung höherer allgemeiner und fachlicher Bildung, die zur Ausübung eines gehobenen Berufes auf gewerblichem Gebiet, mit besonderer Ausrichtung auf Produktmanagement und Präsentation, befähigt. Die Ausbildung an der Höheren Lehranstalt für Produktmanagement und Präsentation führt zur Universitätsreife.
 Die ganzheitlich ausgerichtete Ausbildung orientiert sich an den Zielen von Active Citizenship (aktive Teilnahme an der Gesellschaft), Employability (Beschäftigungsfähigkeit) und Entrepreneurship (unternehmerisches Denken und Handeln) sowie der Befähigung zur Höherqualifizierung sowohl im Hinblick auf die Studierfähigkeit als auch hinsichtlich der Bereitschaft zu lebenslangem Lernen.
@@ -66238,3 +66882,13 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+**F. Deutschförderklasse**
+**Pflichtgegenstände, Verbindliche Übung**
+**1. Deutsch in der Deutschförderklasse**
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+**2. Religion**
+Wie Abschnitt V
+**3. Weitere Pflichtgegenstände, Verbindliche Übung**
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**Freigegenstände und Unverbindliche Übungen**
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
