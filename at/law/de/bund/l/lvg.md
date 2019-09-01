@@ -65,11 +65,12 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (4) Die Nichterfüllung der Voraussetzungen gemäß Abs. 3 Z 3 und Abs. 3a Z 3 steht einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Landesvertragslehrperson sich verpflichtet, die pädagogisch-didaktische Ausbildung innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
 (5) Bei einer Verwendung an Berufsschulen kann die erforderliche Berufspraxis gemäß Abs. 3 Z 2 auch vor dem Studium zurückgelegt werden und das Erfordernis gemäß Abs. 3 Z 1 lit. a berufsbegleitend absolviert werden.
 (6) Die zuständige Bundesministerin oder der zuständige Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport Art und Ausmaß der im Hinblick auf die Anforderungen des Lehrplans erforderlichen Lehr- oder Berufspraxis gemäß Abs. 3 Z 2 und Abs. 3a Z 2 in einem Rahmen von einem Jahr bis zu vier Jahren durch Verordnung festzulegen sowie jene Verwendungen zu bezeichnen, bei denen die pädagogisch-didaktische Ausbildung gemäß Abs. 3 Z 3 entfallen kann.
-(7) Landesvertragslehrpersonen, die nach den am 31. August 2015 in Geltung stehenden Bestimmungen die für ihre Verwendung vorgesehenen Einreihungsvoraussetzungen in die Entlohnungsgruppe l 1 oder in die Entlohnungsgruppe l 2a 2 (Anlage Art. II zum LDG 1984) erfüllen, erfüllen auch die Zuordnungserfordernisse zur Entlohnungsgruppe pd.
+(7) Landesvertragslehrpersonen, die die für ihre Verwendung vorgesehenen Einreihungsvoraussetzungen in die Entlohnungsgruppe l 1 oder in die Entlohnungsgruppe l 2a 2 (Anlage Art. I und II zum LDG 1984) erfüllen, erfüllen auch die Zuordnungserfordernisse zur Entlohnungsgruppe pd.
 (8) Zuordnungsvoraussetzung für Landesvertragslehrpersonen für Religion ist ergänzend zu Abs. 2, 3 oder 3a die kirchlich oder religionsgesellschaftlich erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen oder religionsgesellschaftlichen Vorschriften.
 (9) Landesvertragslehrpersonen an zweisprachigen Schulen oder Klassen sowie an Schulen oder Klassen mit einer anderen als der deutschen Sprache als Unterrichtssprache haben die der Schulart entsprechende Befähigung zur Erteilung des Unterrichtes auch in der betreffenden Unterrichtssprache nachzuweisen, sofern sie in dieser Unterrichtssprache tatsächlich Unterricht zu erteilen haben. Dies gilt auch für von der Unterrichtsverpflichtung befreite Landesvertragslehrpersonen in der Funktion Schulleitung.
 (10) Die in Anlage Art. I Abs. 6 bis 11c LDG 1984 enthaltenen Bestimmungen gelten als Bestimmungen über die Voraussetzungen für die Zuordnung.
 (11) Solange geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, trotz Ausschreibung der Planstelle nicht gefunden werden, dürfen auch Personen aufgenommen werden, die den Nachweis der Zuordnungsvoraussetzungen nicht zur Gänze erbringen, wenn zu erwarten ist, dass sie die Zuordnungsvoraussetzungen erfüllen werden.
+(11a) Solange trotz Ausschreibung der Planstelle geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen oder gemäß Abs. 11 aufgenommen werden dürfen, nicht gefunden werden, dürfen Personen mittels Sondervertrag gemäß § 36 aufgenommen werden, wobei das sondervertraglich festgelegte Monatsentgelt das bei einer Einstufung in die Entlohnungsgruppe pd vorgesehene Entgelt um bis zu 30% unterschreiten kann.
 (12) Das zur Aufnahme in die Entlohnungsgruppe pd erforderliche Lehramtsstudium hat die in Anlage 2 zum VBG festgelegten Wissensgebiete zu enthalten.
 
 ## § 3a
@@ -106,6 +107,28 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 § 4. (1) Das Dienstverhältnis gilt auch dann auf bestimmte Zeit eingegangen (§ 4 Abs. 3 VBG), wenn es von vornherein auf Unterrichtsperioden (zB Schuljahr, Semester) abgestellt ist.
 (2) Das Dienstverhältnis ist jedenfalls auf die Zeit der Absolvierung der Induktionsphase (§ 5) und im Fall des § 3 Abs. 11 auf die Zeit der Ausbildungsphase (§ 7) befristet.
 (3) § 4 Abs. 4 VBG ist nicht anzuwenden. Übersteigt die Dauer eines oder mehrerer mit einer Landesvertragslehrperson eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis, soweit nicht § 5 Abs. 7 letzter Satz entgegensteht.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40214444","since":"2019-09-01","amended_by":"BGBl. I Nr. 51/2019"} -->
+
+**Induktionsphase**
+§ 5. (1) Die Induktionsphase dient der berufsbegleitenden Einführung in das Lehramt. Die Landesvertragslehrperson in der Induktionsphase ist durch eine Mentorin oder einen Mentor zu begleiten.
+(2) Die Zuweisung der Landesvertragslehrperson in der Induktionsphase zu einer Mentorin oder einem Mentor hat durch die landesgesetzlich vorgesehene Stelle (Personalstelle) zu erfolgen. Ist die Mentorin oder der Mentor mehr als einen Monat vom Dienst abwesend, kann die Personalstelle die Landesvertragslehrperson in der Induktionsphase (vorübergehend) einer anderen Mentorin oder einem anderen Mentor zuweisen.
+(3) Die Landesvertragslehrperson in der Induktionsphase hat mit der Mentorin oder dem Mentor zusammenzuarbeiten und ihre Tätigkeit den Vorgaben entsprechend auszurichten. Sie hat den Unterricht anderer Lehrkräfte nach Möglichkeit zu beobachten und im Rahmen ihrer Fortbildung spezielle Induktionslehrveranstaltungen an der Pädagogischen Hochschule oder an der Universität zu besuchen.
+(4) Die Induktionsphase beginnt mit dem Dienstantritt und endet nach zwölf Monaten. Hat das Dienstverhältnis der Landesvertragslehrperson wegen einer bloß befristeten Verwendung vor Ablauf dieses Zeitraumes geendet, wird die Induktionsphase bei neuerlicher Begründung eines Dienstverhältnisses als Landesvertragslehrperson fortgesetzt.
+(5) Die Schulleiterin oder der Schulleiter hat aufgrund des Gutachtens der Mentorin oder des Mentors sowie aufgrund eigener Wahrnehmungen über den Verwendungserfolg der Landesvertragslehrperson in der Induktionsphase der Personalstelle bis spätestens zwei Monate vor Ablauf der Induktionsphase schriftlich zu berichten. Der Landesvertragslehrperson in der Induktionsphase ist Gelegenheit zu geben, zu diesem Bericht Stellung zu nehmen.
+(6) Endet das Dienstverhältnis der Landesvertragslehrperson wegen einer bloß befristeten Verwendung vor Ablauf der Induktionsphase, sind das Gutachten der Mentorin oder des Mentors und der Bericht der Schulleiterin oder des Schulleiters anlässlich des Endens des Dienstverhältnisses an die Personalstelle zu erstatten. Der Landesvertragslehrperson ist Gelegenheit zur Stellungnahme zu geben.
+(7) Die Personalstelle hat der Landesvertragslehrperson mitzuteilen, ob sie den in der Induktionsphase zu erwartenden Verwendungserfolg
+- 1. durch besondere Leistungen erheblich überschritten,
+- 2. aufgewiesen oder
+- 3. nicht aufgewiesen
+hat. Die Verlängerung des Dienstverhältnisses über die Dauer der Induktionsphase hinaus ist nur bei Vorliegen einer Mitteilung im Sinne der Z 1 oder 2 wirksam.
+(8) Die Zurücklegung der Induktionsphase und der Verwendungserfolg sind in einem Zeugnis zu bestätigen.
+(9) Auf Landesvertragslehrpersonen, für die eine Ausbildungsphase (§ 7) vorgesehen ist, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
+(10) Auf Landesvertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 2 in Verbindung mit Anlage Art. I Abs. 6 bis 11c LDG 1984 erfüllen und eine mindestens einjährige Lehrpraxis zurückgelegt haben, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
+(11) Auf Vertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 7 in Verbindung mit Artikel I Abs. 14a der Anlage zum LDG 1984 erfüllen, sind die Bestimmungen über die Induktionsphase nicht anzuwenden, sofern sie
+- 1. erfolgreich ein Unterrichtspraktikum nach den Bestimmungen des Unterrichtspraktikumsgesetzes, BGBl. Nr. 145/1988, absolviert haben oder
+- 2. bis zum Ablauf des 31. August 2019 eine gemäß § 27a des Unterrichtspraktikumsgesetzes dem Unterrichtspraktikum gleichzuhaltende Verwendung zurückgelegt haben.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40197212","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
