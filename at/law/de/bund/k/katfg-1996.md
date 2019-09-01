@@ -26,7 +26,7 @@ language_status: "official"
 § 2. Die Mittel des Fonds werden durch Anteile am Aufkommen an Einkommensteuer und Körperschaftsteuer gemäß dem jeweils geltenden Finanzausgleichsgesetz aufgebracht. Sie sind dem Fonds jeweils monatlich zu überweisen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40216917","since":"2019-08-01","amended_by":"BGBl. I Nr. 74/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40216922","since":"2019-09-01","amended_by":"BGBl. I Nr. 74/2019"} -->
 
 **Verwendung der Fondsmittel**
 § 3. Die Mittel des Fonds gemäß § 2, jedoch ab dem Jahr 2008 mit Ausnahme von 10 Millionen Euro jährlich und von allfälligen Aufstockungsbeträgen, sind wie folgt zu verwenden:
@@ -59,9 +59,9 @@ in der Höhe von bis zu 50 Millionen Euro als Hälfteanteil der Gesamtentschädi
   - o. zur Deckung außerordentlicher Erfordernisse, die dem Bund entstehen durch finanzielle Hilfe für Entschädigungen zur Abfederung außerordentlicher Schäden gemäß Z 1 im Vermögen physischer und juristischer Personen mit Ausnahme der Gebietskörperschaften, auf Grund unwetterartiger Witterungsverhältnisse des Jahres 2018 in der Höhe von bis zu 10 Millionen Euro. Der Bundesminister für Finanzen hat im Einvernehmen mit den Ländern die Höhe der Vergütung sowie die Abwicklung festzulegen.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40097797","since":"2008-05-08","amended_by":"BGBl. I Nr. 66/2008"} -->
+<!-- {"label":"§ 3a","id":"NOR40216918","since":"2019-09-01","amended_by":"BGBl. I Nr. 74/2019"} -->
 
-§ 3a. Mittel des Fonds aus Aufstockungsbeträgen sind ausschließlich für Maßnahmen gemäß § 3 Z 1 und Z 3 lit. a zu verwenden.
+§ 3a. Mittel des Fonds aus Aufstockungsbeträgen sind ausschließlich für Maßnahmen gemäß § 3 Z 1 und Z 3 zu verwenden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12055015","since":"1996-01-01"} -->
@@ -69,14 +69,14 @@ in der Höhe von bis zu 50 Millionen Euro als Hälfteanteil der Gesamtentschädi
 § 4. Bei Bedarf können auf die nach diesem Bundesgesetz zu erwartenden Mittel Vorschüsse geleistet werden. Dem Bund ist es vorbehalten, die widmungsgemäße Verwendung sämtlicher Mittel zu überprüfen und diese bei widmungswidriger Verwendung zurückzufordern.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40154617","since":"2013-08-03","amended_by":"BGBl. I Nr. 165/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40216919","since":"2019-09-01","amended_by":"BGBl. I Nr. 74/2019"} -->
 
 **Bereitstellung und Verwendung von Reserven des Fonds**
 § 5. (1) Nicht durch Zahlungen in Anspruch genommene Mittel des Katastrophenfonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven. Die Höhe der Rücklage ist mit insgesamt 30 Millionen Euro begrenzt. Darüber hinaus vorhandene Mittel sind gemäß § 48 Abs. 1 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, zu verwenden.
-(2) Die Rücklage ist zur Finanzierung der Abgeltung von Schäden auf Grund von Naturkatastrophen gemäß § 3 und zur Förderung der Frost- und Hagelversicherungsprämien zu verwenden. Es sind die hiefür unbedingt notwendigen Reservemittel unter Bedachtnahme auf eingegangene Vorbelastungen bereitzustellen.
+(2) Die Rücklage ist zur Finanzierung der Abgeltung von Schäden auf Grund von Naturkatastrophen gemäß § 3, für Zuschüsse für Abgeltungen an Dienstgeber für Entgeltfortzahlungen (§ 3 Z 3 lit. b) und zur Förderung der Versicherungsprämien gemäß § 1 des Hagelversicherungs-Förderungsgesetzes (§ 3 Z 4 lit. d) zu verwenden. Es sind die hiefür unbedingt notwendigen Reservemittel unter Bedachtnahme auf eingegangene Vorbelastungen bereitzustellen.
 (2a) Insoweit die in § 3 Z 4 lit. h vorgesehenen 3 Millionen Euro am Ende des Haushaltsjahres 2003 noch nicht in Anspruch genommen wurden, erhöht sich die in Abs. 1 normierte Obergrenze für die Rücklage und ist im Jahr 2004 der Erhöhungsbetrag der Rücklage für die Zwecke gemäß § 3 Z 4 lit. h zu verwenden.
 (2b) Ab dem Jahr 2013 werden die Mittel zur Beschaffung von Einsatzgeräten der Feuerwehren gemäß § 3 Z 2 aus der Rücklage erforderlichenfalls um den Betrag erhöht, um den die Summe aus den Überweisungen des Bundes an die Länder aus der Feuerschutzsteuer in diesen Jahren auf Basis des Aufkommens in den Monaten Oktober des Vorjahres bis September des laufenden Jahres (§ 18 Abs. 3 des Finanzausgleichsgesetzes 2008, BGBl. I Nr. 103/2007) und aus den Anteilen gemäß § 3 Z 2 auf Basis der Aufkommen an Einkommensteuer und Körperschaftsteuer in den Monaten November des Vorjahres bis Oktober des laufenden Jahres den Betrag von 95 Millionen Euro unterschreitet.
-(3) In den Jahren 2001 bis 2003 ist die Rücklage weiters für die Finanzierung des Zuschusses auf Grund der BSE-Krise gemäß § 3 Z 3 lit. b zu verwenden.
+(Anm.: Abs. 3 aufgehoben durch Art. 5 Z 5, BGBl. I Nr. 74/2019)
 (4) Wenn die Rücklage erschöpft ist, können für die Finanzierung der Leistungen gemäß den Abs. 2 bis 3 die Mittel aus dem Anteil gemäß § 3 Z 4 lit. a und b mit Ausnahme der Mittel zur Beseitigung und zur Vorbeugung von Hochwasser- und Lawinenschäden verwendet werden.
 
 ## § 5a
@@ -124,6 +124,6 @@ Der Sockelbetrag bezieht sich auf die Ausgaben eines Landes für die Beseitigung
 (5) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Katastrophenfondsgesetz 1986, BGBl. Nr. 396, mit Ausnahme des § 4 Z 8 außer Kraft.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40159081","since":"2013-12-28","amended_by":"BGBl. I Nr. 208/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40216921","since":"2019-09-01","amended_by":"BGBl. I Nr. 74/2019"} -->
 
-§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich § 3 Z 3 lit. b letzter Satz der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für soziale Sicherheit und Generationen betraut. Mit der Vollziehung des § 3 Z 4 lit. e, f, h, i, j, k und m ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
+§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich § 3 Z 3 lit. b letzter Satz der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für soziale Sicherheit und Generationen betraut. Mit der Vollziehung des § 3 Z 4 lit. e, f, h, i, j, k und m ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut. Mit der Vollziehung des § 3 Z 3 lit. b ist der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
