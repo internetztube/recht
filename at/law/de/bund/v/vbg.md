@@ -3623,7 +3623,7 @@ bei der Anwendung des § 15 als Vertragsbedienstete, die eine Hochschulbildung g
 <!-- {"label":"§ 90h","id":"NOR40212532","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Einreihung in das Entlohnungsschema II L**
-§ 90h. (1) Eine Einreihung in das Entlohnungsschema II L ist für Vertragslehrer vorgesehen, die ausschließlich in nicht gesicherter Verwendung stehen. Ebenso sind Vertragslehrer an Volksschulen, Neuen Mittelschulen, Haupt- und Sonderschulen, an Polytechnischen Schulen und an Berufsschulen, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
+§ 90h. (1) Eine Einreihung in das Entlohnungsschema II L ist für Vertragslehrer vorgesehen, die ausschließlich in nicht gesicherter Verwendung stehen. Ebenso sind Vertragslehrer an Volksschulen, Neuen Mittelschulen, Sonderschulen, an Polytechnischen Schulen und an Berufsschulen, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
 (2) Als nicht gesicherte Verwendung gelten
 - 1. Verwendung zur Vertretung einer konkret bestellten Person (konkret bestellter Personen),
 - 2. Verwendung im Rahmen eines Schulversuches, wenn dessen Änderung oder Wegfall zu einem Entfall von Werteinheiten oder zum Entfall von Stunden eines bestimmten Unterrichtsgegenstandes führen kann,
