@@ -13,16 +13,16 @@ language_status: "official"
 # Mineralölsteuergesetz 2022
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40115197","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40219009","since":"2019-09-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **1. Allgemeines**
 **Steuergebiet, Steuergegenstand, sonstige Begriffsbestimmungen**
-§ 1. (1) Mineralöl, das im Steuergebiet hergestellt oder in das Steuergebiet eingebracht wird, sowie Kraftstoffe und Heizstoffe, die im Steuergebiet verwendet werden, unterliegen einer Verbrauchsteuer (Mineralölsteuer).
+§ 1. (1) Mineralöl, Kraftstoffe und Heizstoffe, die im Steuergebiet hergestellt oder in das Steuergebiet eingebracht werden, unterliegen einer Verbrauchsteuer (Mineralölsteuer)..
 (2) Steuergebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
 (Anm.: Abs. 3 bis 5 aufgehoben durch BGBl. I Nr. 151/2009)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40178584","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40219023","since":"2019-09-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 2. (1) Mineralöl im Sinne dieses Bundesgesetzes sind die Waren
 - 1. der Positionen 2705 bis 2712 und 2715 der Kombinierten Nomenklatur, ausgenommen Erdgas der Unterposition 2711 21 00 der Kombinierten Nomenklatur;
@@ -36,22 +36,23 @@ language_status: "official"
 (2) Kraftstoffe im Sinne dieses Bundesgesetzes sind alle im Abs. 1 nicht angeführten Waren, die als Treibstoff oder als Zusatz oder Verlängerungsmittel von Treibstoffen dienen mit Ausnahme von Waren, die dem Erdgasabgabegesetz, BGBl. Nr. 201/1996, oder dem Kohleabgabegesetz, BGBl. I Nr. 71/2003, unterliegen.
 (3) Heizstoffe im Sinne dieses Bundesgesetzes sind alle im Abs. 1 nicht angeführten sonstigen Kohlenwasserstoffe, die zum Verheizen dienen, mit Ausnahme von Torf und Waren, die dem Erdgasabgabegesetz oder dem Kohleabgabegesetz unterliegen.
 (4) Biogene Stoffe im Sinne dieses Bundesgesetzes sind
-- 1. „Bioethanol“, das ist ein aus Biomasse und/oder biologisch abbaubaren Teilen von Abfällen hergestellter unvergällter Ethanol der Position 2207 10 00 der Kombinierten Nomenklatur mit einem Alkoholanteil von mindestens 99 Volumsprozent;
-- 2. „Fettsäuremethylester“ (FAME, Biodiesel), das ist ein aus Biomasse (pflanzlichen oder tierischen Ölen oder Fetten) hergestellter Methylester;
-- 3. „Biogas“, das ist ein aus Biomasse und/oder aus biologisch abbaubaren Teilen von Abfällen mittels Pyrolyse oder Gärung hergestelltes und mit dem Ziel, Erdgasqualität zu erreichen, gereinigtes Gas;
-- 4. „Biomethanol“, das ist ein aus Biomasse und/oder biologisch abbaubaren Teilen von Abfällen hergestellter Methanol;
+- 1. „Bioethanol“, das ist ein aus Biomasse hergestellter unvergällter Ethanol mit einem Alkoholanteil von mindestens 99% vol.;
+- 2. „Fettsäuremethylester“ (FAME, Biodiesel), das ist ein aus pflanzlichen oder tierischen Ölen oder Fetten hergestellter Methylester;
+- 3. „Biogas“, das sind gasförmige Mineralöle, Kraft- und Heizstoffe, die aus Biomasse hergestellt werden;
+- 4. „Biomethanol“, das ist ein aus Biomasse hergestellter Methanol;
 - 5. „Biodimethylether“, das ist ein aus Biomasse hergestellter Dimethylether;
-- 6. „Bio-ETBE (Ethyl-Tertiär-Butylether)“, das ist ein auf der Grundlage von Bioethanol hergestellter ETBE mit einem anrechenbaren Biokraftstoffvolumenprozentanteil von 47%;
-- 7. „Bio-MTBE (Methyl-Tertiär-Butylether)“, das ist ein auf der Grundlage von Biomethanol hergestellter MTBE mit einem anrechenbaren Biokraftstoffvolumenprozentanteil von 36%;
-- 8. „Synthetische Biokraftstoffe“, das sind aus Biomasse gewonnene synthetische Kohlenwasserstoffe oder synthetische Kohlenwasserstoffgemische;
-- 9. „Biowasserstoff“, das ist ein aus Biomasse und/oder biologisch abbaubaren Teilen von Abfällen hergestellter Wasserstoff;
-- 10. „Reines Pflanzenöl“, das ist ein aus Biomasse (Ölsaaten) durch Auspressen, Extraktion oder vergleichbare Verfahren aus Ölsaaten gewonnenes, chemisch unverändertes Öl in roher oder raffinierter Form.
-(4a) „Biomasse“ sind biologisch abbaubare Teile von entsprechend den Anhängen III und IV der Verordnung Nr. 1782/2003 mit gemeinsamen Regeln für Direktzahlungen im Rahmen der Gemeinsamen Agrarpolitik und mit bestimmten Stützungsregelungen für Inhaber landwirtschaftlicher Betriebe und zur Änderung der Verordnungen (EWG) Nr. 2019/93, (EG) Nr. 1452/2001, (EG) Nr. 1453/2001, (EG) Nr. 1454/2001, (EG) Nr. 1868/94, (EG) Nr. 1251/1999, (EG) Nr. 1254/1999, (EG) Nr. 1673/2000, (EWG) Nr. 2358/71 und (EG) Nr. 2529/2001, ABl. Nr. L 270 vom 21.10.2003 S. 1, produzierten Erzeugnissen, Abfällen oder Rückständen der Land- und Forstwirtschaft (einschließlich pflanzlicher und tierischer Stoffe) und damit verbundener Industriezweige sowie den biologisch abbaubaren Teil von Abfällen aus Industrie und Haushalten.
-(4b) Zur Förderung der Verwendung von biogenen Stoffen als Beitrag zur Strategie zur Reduktion von Treibhausgasemissionen und zur Steigerung der Energieselbstversorgung wird der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, durch Verordnung den Kreis der biogenen Stoffe auf Gemische von biogenen Stoffen der im Abs. 4 bezeichneten Art mit anderen Mineralölen zu erweitern sowie weiters durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft das Verfahren zur Begünstigung von biogenen Stoffen und Gemischen von biogenen Stoffen mit anderen Mineralölen näher zu regeln.
+- 6. „Bio-ETBE“ (Ethyl-Tertiär-Butylether), das ist ein auf der Grundlage von Bioethanol hergestellter ETBE mit einem auf den Energiegehalt bezogenen anrechenbaren Anteil aus erneuerbarer Energie von 37%;
+- 7. „Bio-MTBE“ (Methyl-Tertiär-Butylether), das ist ein auf der Grundlage von Biomethanol hergestellter MTBE mit einem auf den Energiegehalt bezogenen anrechenbaren Anteil aus erneuerbarer Energie von 22%;
+- 8. „Synthetische Biokraftstoffe“, das sind aus Biomasse in industriellen Verfahren gewonnene Kohlenwasserstoffe oder Kohlenwasserstoffgemische;
+- 9. “Erneuerbarer Wasserstoff“, das ist ein ausschließlich aus erneuerbaren Energieträgern hergestellter Wasserstoff;
+- 10. „Reines Pflanzenöl“, das ist ein durch Auspressen, Extraktion oder vergleichbare Verfahren aus Ölsaaten gewonnenes, chemisch unverändertes Öl in roher oder raffinierter Form;
+- 11. „Hydrierte pflanzliche oder tierische Öle“ (Hydrotreated Vegetable Oil – HVO), das sind in Hydrieranlagen bzw. in CO-Hydrieranlagen aus pflanzlichen oder tierischen Ölen oder Fetten hergestellte Kohlenwasserstoffe.
+(4a) „Biomasse“ ist der biologisch abbaubare Teil von Erzeugnissen, Abfällen und Reststoffen der Landwirtschaft mit biologischem Ursprung (einschließlich pflanzlicher und tierischer Stoffe), der Forstwirtschaft und damit verbundener Wirtschaftszweige einschließlich der Fischerei und der Aquakultur sowie der biologisch abbaubare Teil von Abfällen aus Industrie und Haushalten;
+(4b) Zur Förderung der Verwendung von biogenen Stoffen als Beitrag zur Strategie zur Reduktion von Treibhausgasemissionen und zur Steigerung der Energieselbstversorgung wird der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Nachhaltigkeit und Tourismus ermächtigt, durch Verordnung den Kreis der biogenen Stoffe auf Gemische von biogenen Stoffen der im Abs. 4 bezeichneten Art mit anderen Mineralölen zu erweitern sowie weiters durch Verordnung im Einvernehmen mit dem Bundesminister für Nachhaltigkeit und Tourismus das Verfahren zur Begünstigung von biogenen Stoffen und Gemischen von biogenen Stoffen mit anderen Mineralölen näher zu regeln.
 (5) Flüssiggase im Sinne dieses Bundesgesetzes sind Waren der Unterpositionen 2711 12 bis 2711 19 00 und verflüssigte gasförmige Kohlenwasserstoffe der Unterposition 2901 10 der Kombinierten Nomenklatur.
 (6) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87, ABl. Nr. L 256 vom 7.9.1987 S. 1, in der Fassung des Anhangs der Verordnung (EG) Nr. 2031/2001, ABl. Nr. L 279 vom 23.10.2001 S. 1, und die zu ihrer Durchführung erlassenen Rechtsvorschriften.
 (7) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne dass dies Auswirkungen auf den Steuergegenstand hat, beispielsweise durch Einführung zusätzlicher Untergliederungen, oder im Falle einer Entscheidung über Aktualisierungen von Positionen der Kombinierten Nomenklatur nach Artikel 2 Abs. 5 der Richtlinie 2003/96/EG zur Restrukturierung der gemeinschaftlichen Rahmenvorschriften zur Besteuerung von Energieerzeugnissen und elektrischem Strom (ABl. Nr. L 283 vom 31.10.2003 S. 51), so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif § 51 Abs. 1 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
-(8) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, finden die Mineralöl betreffenden Bestimmungen dieses Bundesgesetzes nur auf die unter Z 1 bis 6 angeführten und diesen nach Abs. 9 gleichgestellten Waren Anwendung. Auf anderes Mineralöl sind die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden. Mineralöl im Sinne des ersten Satzes sind die Waren:
+(8) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, finden die Mineralöl betreffenden Bestimmungen dieses Bundesgesetzes nur auf die unter Z 1 bis 6 angeführten und diesen nach Abs. 9 gleichgestellten Waren Anwendung. Auf anderes Mineralöl sind die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden, wobei § 1 Abs. 1 und § 21 Abs. 3 auch für anderes Mineralöl gelten. Mineralöl im Sinne des ersten Satzes sind die Waren:
 - 1. der Unterpositionen 2707 10, 2707 20, 2707 30 und 2707 50 der Kombinierten Nomenklatur;
 - 2. der Unterpositionen 2710 11 11 bis 2710 19 69, ausgenommen Waren der Unterpositionen 2710 11 21, 2710 11 25 und 2710 19 29 der Kombinierten Nomenklatur, wenn diese in Gebinden abgefüllt sind;
 - 3. der Position 2711 der Kombinierten Nomenklatur, ausgenommen Waren der Unterpositionen 2711 11 00, 2711 21 00 und 2711 29 00 der Kombinierten Nomenklatur;
@@ -86,7 +87,7 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
   - b) beim Eingang aus Drittgebieten der Ort, an dem das Mineralöl in sinngemäßer Anwendung von Art. 139 des Zollkodex zu gestellen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40178586","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40219024","since":"2019-09-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Steuersätze**
 § 3. (1) Die Mineralölsteuer beträgt:
@@ -110,7 +111,7 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
     - aa) mit einem Gehalt an biogenen Stoffen von mindestens 66 l und einem Schwefelgehalt von höchstens 10 mg/kg, sofern jeweils gleichmäßig verteilt, 397 Euro;
 - bb) ansonsten 425 Euro; 8. für 1 000 kg Flüssiggase, wenn sie als Treibstoff verwendet werden, 261 €, ansonsten 43 €;
 - 9. andere als die in Z 1 bis 8 angeführten Mineralöle, einschließlich der Mineralöle, auf die gemäß § 2 Abs. 8 die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden sind, unterliegen demselben Steuersatz wie jene Mineralöle, denen sie nach ihrer Beschaffenheit und ihrem Verwendungszweck am nächsten stehen.
-(1a) Zur Erreichung des Gehaltes an biogenen Stoffen im Sinne von Abs. 1 können Bioethanol, Fettsäuremethylester, Biogas, Biomethanol, Biodimethylether, Bio-ETBE, Bio-MTBE, synthetische Biokraftstoffe, Biowasserstoff und reines Pflanzenöl eingesetzt werden, wobei die Anrechnung auf den Anteil mit biogenem Ursprung beschränkt ist, insbesondere im Falle von Bio-ETBE auf einen Anteil in Höhe von 47% des beigemischten Bio-ETBE und im Falle von Bio-MTBE auf einen Anteil von 36% des beigemischten Bio-MTBE.
+(1a) Zur Erreichung des Gehaltes an biogenen Stoffen im Sinne von Abs. 1 können Bioethanol, Fettsäuremethylester, Biogas, Biomethanol, Biodimethylether, Bio-ETBE, Bio-MTBE, synthetische Biokraftstoffe, erneuerbarer Wasserstoff und reines Pflanzenöl eingesetzt werden, wobei die Anrechnung auf den Anteil mit biogenem Ursprung beschränkt ist, insbesondere im Falle von Bio-ETBE auf einen Anteil in Höhe von 37% des beigemischten Bio-ETBE und im Falle von Bio-MTBE auf einen Anteil von 22% des beigemischten Bio-MTBE.
 (2) Die Mineralölsteuer für Kraftstoffe beträgt 515 Euro für 1 000 l, wenn sie anstelle von Benzin als Treibstoff verwendet werden sollen, ansonsten 425 Euro.
 (3) Die Mineralölsteuer für Heizstoffe beträgt für 1 000 l
   - a) mit einem Schwefelgehalt von höchstens 10 mg/kg, sofern gleichmäßig verteilt, 98 Euro;
@@ -118,7 +119,7 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
 (4) Liter (l) im Sinne dieses Bundesgesetzes ist das Liter bei +15 °C. Das Gewicht der Umschließungen gehört nicht zum Gewicht des Mineralöls.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40190040","since":"2017-10-01","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 4","id":"NOR40219025","since":"2019-09-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Steuerbefreiungen**
 § 4. (1) Von der Mineralölsteuer sind befreit:
@@ -130,7 +131,7 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
   - a) die zu Heizzwecken für Missionsräume oder zum Betrieb von Dienstfahrzeugen an im Steuergebiet befindliche diplomatische oder konsularische Vertretungen fremder Staaten gegenüber der Republik Österreich oder
   - b) die an ausländische Diplomaten oder Berufskonsuln, die den in lit. a angeführten Vertretungen angehören, zum Betrieb ihrer Kraftfahrzeuge abgegeben werden, soweit Gegenseitigkeit gewährleistet ist;
 (Anm.: lit. 6 aufgehoben durch BGBl. I Nr. 22/2012)
-- 7. Mineralöl ausschließlich aus biogenen Stoffen, auch wenn diesen Kleinstmengen anderer Stoffe zum Verbessern oder Denaturieren beigemischt wurden, wobei im Falle von Bio-ETBE die Befreiung auf einen Anteil in Höhe von 47% und im Falle von Bio-MTBE auf einen Anteil von 36% beschränkt ist;
+- 7. Mineralöl ausschließlich aus biogenen Stoffen, auch wenn diesen Kleinstmengen anderer Stoffe zum Verbessern oder Denaturieren beigemischt wurden, wobei im Falle von Bio-ETBE die Befreiung auf einen Anteil in Höhe von 37% und im Falle von Bio-MTBE auf einen Anteil von 22% beschränkt ist;
 - 8. Mineralöl, das vom Inhaber eines Herstellungsbetriebes, der über eine Bewilligung nach § 27 Abs. 1 verfügt und in dem überwiegend Mineralöl im Sinne von § 2 Abs. 1 hergestellt wird, zur Aufrechterhaltung dieses Betriebes, jedoch nicht als Treibstoff in Beförderungsmitteln verwendet wird;
 - 9. Mineralöl
   - a) der im § 2 Abs. 8 Z 1 bis 4 bezeichneten Art, das zu anderen Zwecken als zur Verwendung als Treibstoff oder zur Herstellung von Treibstoffen oder zum Verheizen oder zur Herstellung eines Mineralöls zum Verheizen verwendet werden soll, oder
@@ -149,16 +150,17 @@ wenn es auf Grund eines Freischeines (§ 12 Abs. 1) eingeführt, abgegeben oder 
 (3) Gewerbsmäßigkeit im Sinne des Abs. 1 Z 1 und 2 liegt vor, wenn die mit Luft- oder Wasserfahrzeugen gegen Entgelt ausgeübte Tätigkeit mit Gewinnerzielungsabsicht betrieben wird und der Unternehmer auf eigenes Risiko und eigene Verantwortung handelt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40190041","since":"2017-10-01","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40219010","since":"2019-09-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Steuererstattung oder Steuervergütung im Steuergebiet**
 § 5. (1) Die entrichtete Steuer wird auf Antrag erstattet oder vergütet
 - 1. für nachweislich im Steuergebiet versteuertes, nicht gebrauchtes Mineralöl, das in ein Steuerlager aufgenommen worden ist,
 - 2. für nachweislich im Steuergebiet versteuerte Mineralöle der im § 2 Abs. 8 Z 5 lit. a bis c und Z 6 bezeichneten Art, Kraftstoffe oder Heizstoffe, die nachweislich auf andere Art als zum Antrieb von Motoren, zur Herstellung von Treibstoffen oder zum Verheizen im Steuergebiet verwendet worden sind;
-- 3. für nachweislich im Steuergebiet versteuerte Kraftstoffe, Heizstoffe, Heizöle oder Flüssiggase, die im Steuergebiet zu einem Zweck verwendet worden sind, für den ein niedrigerer als der der Besteuerung zugrunde gelegte Steuersatz vorgesehen ist. In diesen Fällen ist nur die Steuerdifferenz zu erstatten oder zu vergüten.
-(Anm.: Z 4 und 5 aufgehoben durch BGBl. Nr. 297/1995)
+- 3. für nachweislich im Steuergebiet versteuerte Kraftstoffe, Heizstoffe, Heizöle oder Flüssiggase, die im Steuergebiet zu einem Zweck verwendet worden sind, für den ein niedrigerer als der der Besteuerung zugrunde gelegte Steuersatz vorgesehen ist. In diesen Fällen ist nur die Steuerdifferenz zu erstatten oder zu vergüten;
+- 4. für nachweislich im Steuergebiet versteuerte, versehentlich entstandene Gemische von Mineralölen, die unterschiedlichen Steuersätzen unterliegen, oder Gemische von Mineralöl mit Kraftstoffen oder Heizstoffen, wenn die versehentliche Vermischung unverzüglich dem zuständigen Zollamt angezeigt wurde und das Gemisch in ein Steuerlager aufgenommen wurde. In diesen Fällen ist die Steuer anteilig je nach Gemischbestandteil zu erstatten oder zu vergüten.
+(Anm.: Z 5 aufgehoben durch BGBl. Nr. 297/1995)
 (2) Erstattungs- oder vergütungsberechtigt ist
-- 1. in den Fällen des Abs. 1 Z 1 der Inhaber des Steuerlagers,
+- 1. in den Fällen des Abs. 1 Z 1 und Z 4 der Inhaber des Steuerlagers,
 - 2. im übrigen derjenige, für dessen Rechnung die Mineralöle, Kraftstoffe oder Heizstoffe verwendet wurden.
 (3) Wurde für Mineralöle, Kraftstoffe oder Heizstoffe, die nach § 4 Abs. 1 Z 2 bis 8 steuerfrei sind, die Mineralölsteuer entrichtet, so ist sie, außer in den Fällen des § 4 Abs. 1 Z 5 und 7, auf Antrag des Steuerschuldners zu erstatten.
 (3a) Wurde für Mineralöle, die nach § 4 Abs. 1 Z 1 steuerfrei sind, die Mineralölsteuer entrichtet, so ist sie auf Antrag des Verwenders zu vergüten.
@@ -232,12 +234,12 @@ ist verboten.
 (3) Ist Gasöl mit nach § 9 Abs. 1 oder Abs. 10 gekennzeichnetem Gasöl versehentlich vermischt worden, kann das Zollamt, in dessen Bereich die Vermischung stattgefunden hat, über Antrag mit Bescheid zulassen, daß das Gemisch als gekennzeichnetes Gasöl verwendet wird, wenn die Verbringung des Gemisches in ein Steuerlager wirtschaftlich nicht zumutbar ist und Steuervorteile dadurch ausgeschlossen sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40178589","since":"2016-01-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40219026","since":"2019-09-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Strafbestimmungen**
 § 11. (1) Wer gekennzeichnetes Gasöl verbotswidrig verwendet (§ 9 Abs. 6) oder behandelt (§ 9 Abs. 9) oder wer Mineralöl der im § 3 Abs. 1 Z 3 und Z 4 bezeichneten Art verbotswidrig verwendet (§ 9 Abs. 10), macht sich, wenn er vorsätzlich handelt, einer Mineralölsteuerhinterziehung und, wenn er fahrlässig handelt, einer fahrlässigen Mineralölsteuerverkürzung schuldig. Der Verkürzungsbetrag ist der Unterschiedsbetrag zwischen der nicht ermäßigten und der nach § 3 Abs. 1 Z 5 ermäßigten Mineralölsteuer für die verbotswidrig verwendeten oder behandelten Mineralölmengen, im Falle einer verbotswidrigen Verwendung nach § 9 Abs. 10 jedoch der gesamte Nachversteuerungsbetrag.
 (2) Wer vorsätzlich den Bestimmungen des § 9 Abs. 5 oder Abs. 11 zuwiderhandelt, macht sich einer Finanzordnungswidrigkeit schuldig.
-(3) Mineralölsteuerhinterziehungen, fahrlässige Mineralölsteuerverkürzungen und Finanzordnungswidrigkeiten der in den Abs. 1 und 2 bezeichneten Art sind Finanzvergehen im Sinne des Finanzstrafgesetzes, BGBl. Nr. 129/1958, und nach diesem zu ahnden. Mineralölsteuerhinterziehungen sind nach § 33 Abs. 5 u 6 Finanzstrafgesetz, fahrlässige Mineralölsteuerverkürzungen mit Geldstrafe bis zum Einfachen des Verkürzungsbetrages zu bestrafen. Eine Geldstrafe hat jedoch im Falle einer Mineralölsteuerhinterziehung mindestens 2 000 Euro und im Falle einer fahrlässigen Mineralölsteuerverkürzung mindestens 500 Euro zu betragen; § 25 des Finanzstrafgesetzes ist auf Mineralölsteuerhinterziehungen nicht anzuwenden. Wurde gekennzeichnetes Gasöl in einen Behälter eingefüllt, der mit der Antriebsmaschine eines Fahrzeuges, mit einer Maschine oder mit einem Motor in Verbindung steht, so unterliegt auch dieses Fahrzeug, diese Maschine oder dieser Motor dem Verfall, wenn der Täter schon einmal wegen einer Mineralölsteuerhinterziehung oder fahrlässigen Mineralölsteuerverkürzung bestraft wurde und die Bestrafung nicht getilgt ist; für solche Fahrzeuge, Maschinen und Motoren gilt § 17 des Finanzstrafgesetzes sinngemäß. Die §§ 38, 38a, 39 und 41 des Finanzstrafgesetzes gelten auch für Mineralölsteuerhinterziehungen. Finanzordnungswidrigkeiten der im Abs. 2 bezeichneten Art sind nach § 51 Abs. 2 Finanzstrafgesetz zu bestrafen.
+(3) Mineralölsteuerhinterziehungen, fahrlässige Mineralölsteuerverkürzungen und Finanzordnungswidrigkeiten der in den Abs. 1 und 2 bezeichneten Art sind Finanzvergehen im Sinne des Finanzstrafgesetzes, BGBl. Nr. 129/1958, und nach diesem zu ahnden. Mineralölsteuerhinterziehungen sind nach § 33 Abs. 5 u 6 Finanzstrafgesetz, fahrlässige Mineralölsteuerverkürzungen mit Geldstrafe bis zum Einfachen des Verkürzungsbetrages zu bestrafen. Eine Geldstrafe hat jedoch im Falle einer Mineralölsteuerhinterziehung mindestens 2 000 Euro und im Falle einer fahrlässigen Mineralölsteuerverkürzung mindestens 500 Euro zu betragen; § 25 des Finanzstrafgesetzes ist auf Mineralölsteuerhinterziehungen nicht anzuwenden. Wurde gekennzeichnetes Gasöl in einen Behälter eingefüllt, der mit der Antriebsmaschine eines Fahrzeuges, mit einer Maschine oder mit einem Motor in Verbindung steht, so unterliegt auch dieses Fahrzeug, diese Maschine oder dieser Motor dem Verfall, wenn der Täter schon einmal wegen einer Mineralölsteuerhinterziehung oder fahrlässigen Mineralölsteuerverkürzung bestraft wurde und die Bestrafung nicht getilgt ist; für solche Fahrzeuge, Maschinen und Motoren gilt § 17 des Finanzstrafgesetzes sinngemäß. Die §§ 38a, 39 und 41 des Finanzstrafgesetzes gelten auch für Mineralölsteuerhinterziehungen. Finanzordnungswidrigkeiten der im Abs. 2 bezeichneten Art sind nach § 51 Abs. 2 Finanzstrafgesetz zu bestrafen.
 (4) Wird bei einer Nachschau gekennzeichnetes Gasöl oder Mineralöl der im § 9 Abs. 5 angeführten Art in einem Behälter vorgefunden, der mit der Antriebsmaschine eines Fahrzeuges in Verbindung steht, und ist das Entfernen des Mineralöls aus dem Behälter an Ort und Stelle nicht möglich oder nicht zumutbar, so darf davon jener Teil, der notwendig ist, um die nächste Gelegenheit für das Entfernen zu erreichen, innerhalb der nächsten 24 Stunden zu diesem Zweck verwendet werden. Dies gilt auch für im § 9 Abs. 10 bezeichnetes Mineralöl.
 
 ## § 12
