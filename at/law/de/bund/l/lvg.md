@@ -13,11 +13,11 @@ language_status: "official"
 # Landesvertragslehrpersonengesetz 1966
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40159330","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40211712","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **1. Abschnitt**
 **Anwendungsbereich**
-§ 1. Dieses Bundesgesetz ist auf Landesvertragslehrpersonen an öffentlichen Volksschulen, Neuen Mittelschulen, Hauptschulen, Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, anzuwenden.
+§ 1. Dieses Bundesgesetz ist auf Landesvertragslehrpersonen an öffentlichen Volksschulen, Neuen Mittelschulen, Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40205835","since":"2018-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -46,7 +46,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (14) § 20c VBG ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 8 Abs. 8 steht hinsichtlich der Heranziehung einer Landesvertragslehrperson zur anteiligen Supplierverpflichtung (gemäß § 23 Abs. 4) § 20c Abs. 3 VBG nicht entgegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40205842","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40214443","since":"2019-09-01","amended_by":"BGBl. I Nr. 51/2019"} -->
 
 **Zuordnung**
 § 3. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Vertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
@@ -323,7 +323,7 @@ an Dienstleistung entfallen.
 (5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 2 lit. d gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40211720","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40211719","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 19. (1) Einer Landesvertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
@@ -439,7 +439,7 @@ betraut sind, gebührt eine Dienstzulage. In den Fällen des § 14a Abs. 1 gebü
 Auf die Fünfjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40199692","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 26","id":"NOR40211727","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **3. Abschnitt**
 **Übergangsbestimmungen**
@@ -482,7 +482,7 @@ des Landeslehrer-Dienstrechtsgesetzes anzuwenden sind,
 (5) Hinsichtlich der Weisungsfreiheit der Sicherheitsvertrauenspersonen bei der Ausübung ihrer Aufgaben ist § 113d Abs. 5 und hinsichtlich der Weisungsfreiheit der Sicherheitsfachkräfte bei der Anwendung ihrer Fachkunde ist § 113e Abs. 6 des Landeslehrer-Dienstrechtsgesetzes 1984 anzuwenden.
 (6) Landesvertragslehrpersonen führen:
 - 1. in der Entlohnungsgruppe l 1 die Verwendungsbezeichnung „Professorin d. (unter Hinzufügung der Bezeichnung der Schule)“ oder „Professor d. (unter Hinzufügung der Bezeichnung der Schule)“,
-- 2. in den Entlohnungsgruppen l 2 bei Erfüllung der für die Verwendung als Lehrer an einer Volksschule, Neuen Mittelschule, Hauptschule, Sonderschule, Polytechnischen Schule oder Berufsschule erforderlichen Ernennungserfordernisse die der absolvierten Lehramtsausbildung entsprechende Verwendungsbezeichnung „Volksschullehrerin“ oder „Volksschullehrer“, „Lehrerin an der Neuen Mittelschule“ oder „Lehrer an der Neuen Mittelschule“, „Hauptschullehrerin“ oder „Hauptschullehrer“, „Sonderschullehrerin“ oder „Sonderschullehrer“, „Lehrerin der Polytechnischen Schule“ oder „Lehrer der Polytechnischen Schule“ oder „Berufsschullehrerin“ oder „Berufsschullehrer“ sowie
+- 2. in den Entlohnungsgruppen l 2 bei Erfüllung der für die Verwendung als Lehrer an einer Volksschule, Neuen Mittelschule, Sonderschule, Polytechnischen Schule oder Berufsschule erforderlichen Ernennungserfordernisse die der absolvierten Lehramtsausbildung entsprechende Verwendungsbezeichnung „Volksschullehrerin“ oder „Volksschullehrer“, „Lehrerin an der Neuen Mittelschule“ oder „Lehrer an der Neuen Mittelschule“, „Sonderschullehrerin“ oder „Sonderschullehrer“, „Lehrerin der Polytechnischen Schule“ oder „Lehrer der Polytechnischen Schule“ oder „Berufsschullehrerin“ oder „Berufsschullehrer“ sowie
 - 3. als Lehrperson für einzelne Gegenstände die Verwendungsbezeichnung mit einem den betreffenden Unterrichtsgegenstand bezeichnenden Zusatz: zB „Religionslehrerin“ oder „Religionslehrer“, „Sprachlehrerin“ oder „Sprachlehrer“, „Lehrerin für Leibesübungen“ oder „Lehrer für Leibesübungen“, „Lehrerin für Musikerziehung“ oder „Lehrer für Musikerziehung“ sowie „Lehrerin für Werkerziehung“ oder „Lehrer für Werkerziehung“.
 (7) Abweichend von Abs. 6 führt die Leiterin oder der Leiter einer Schule die Verwendungsbezeichnung „Direktorin“ oder „Direktor“ sowie die an einer Berufsschule gemäß § 52 Abs. 11 zur Stellvertreterin oder zum Stellvertreter der Leiterin oder des Leiters bestellte Landeslehrperson die Verwendungsbezeichnung „Berufsschuldirektorin-Stellvertreterin“ oder „Berufsschuldirektorin-Stellvertreter“ oder „Berufsschuldirektor-Stellvertreterin“ oder „Berufsschuldirektor-Stellvertreter“.
 (8) Eine Landesvertragslehrperson, die zur Bildungsdirektorin oder zum Bildungsdirektor gemäß § 7 des Bundesgesetzes über die Einrichtung von Bildungsdirektionen in den Ländern (Bildungsdirektionen-Einrichtungsgesetz – BD-EG), BGBl. I Nr. 138/2017, bestellt wird, ist für die Dauer der Funktion gegen Entfall des Monatsentgelts beurlaubt; diese Beurlaubung gilt als Beurlaubung im Sinne des § 29b Abs. 2 VBG.
