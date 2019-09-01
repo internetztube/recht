@@ -54,7 +54,7 @@ Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr.
 (2) Soweit der Lehrstoff der im § 1 genannten Lehrpläne nicht auf bestimmte einzelne Klassen oder Kursjahre bezogen ist, sondern für die gesamte Dauer der Führung des betreffenden Unterrichtsgegenstandes gilt, treten die in diesen Lehrplänen enthaltenen Bestimmungen des betreffenden Unterrichtsgegenstandes für alle Klassen bzw. Kursjahre, für die dieser Unterrichtsgegenstand vorgesehen ist, mit 1. September 1985 in Kraft.
 
 ## Art. 3 § 1a
-<!-- {"label":"Art. 3 § 1a","id":"NOR40200440","since":"2018-02-27","amended_by":"BGBl. II Nr. 30/2018"} -->
+<!-- {"label":"Art. 3 § 1a","id":"NOR40214196","since":"2019-09-01","amended_by":"BGBl. II Nr. 107/2019"} -->
 
 § 1a. Bis zum Inkrafttreten des Dritten Teils der Anlage A gemäß Art. III § 2 Abs. 20 oder nach Maßgabe einer Verordnung der Schulleiterin oder des Schulleiters gemäß § 132a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, (SchOG) zu den in § 132a Abs. 2 Z 1 oder 2 SchOG genannten Zeitpunkten lautet Anlage A Dritter Teil Z 4 (Leistungsfeststellung):
 **„4. Leistungsfeststellung**
@@ -67,9 +67,10 @@ In jenen Unterrichtsgegenständen, für welche im Sechsten Teil Schularbeiten vo
 **Oberstufe**
 **In Deutsch und in allen Fremdsprachen**
 | Klasse | Gesamtdauer pro Unterrichtsjahr in Minuten | Anzahl der Schularbeiten pro Unterrichtsjahr | Dauer pro Schularbeit in Minuten |
-| 5. und 6. | 150 bis 300 | 2 bis 4 mindestens eine pro Semester | 50 bis 100 |
-| 7.1 | 250 bis 400 | 2 bis 4 mindestens eine pro Semester | 50 bis 150 eine mindestens 100-minütig |
-| 8.2 | 250 bis 400 | 2 bis 3 mindestens eine im 1. Semester | mindestens 50 eine mindestens 150-minütig |
+| 5. | 150 bis 300 | 2 bis 4 mindestens eine pro Semester | 50 bis 100 |
+| 6. | 200 bis 400 | 2 bis 4 mindestens eine pro Semester | 50 bis 150 |
+| 7. | 200 bis 400 | 2 bis 4 mindestens eine pro Semester | 50 bis 150 eine mindestens 100-minütig |
+| 8. | 250 bis 400 | 2 bis 3 mindestens eine im 1. Semester | mindestens 50 eine mindestens 150-minütig |
 **In Mathematik**
 | Klasse | Gesamtdauer pro Unterrichtsjahr in Minuten | Anzahl der Schularbeiten pro Unterrichtsjahr | Dauer pro Schularbeit in Minuten |
 | 5. bis 7.3 | 200 bis 400 | 3 bis 5 mindestens eine pro Semester | 50 bis 100 mindestens eine 100-minütig |
@@ -177,7 +178,7 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 Die in den Anlagen jeweils im fünften Teil wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40207245","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
+<!-- {"label":"Anl. 1","id":"NOR40214226","since":"2019-09-01","amended_by":"BGBl. II Nr. 107/2019"} -->
 
 **Anlage A**
 **LEHRPLAN DER ALLGEMEINBILDENDEN HÖHEREN SCHULE**
@@ -397,8 +398,9 @@ In jenen Unterrichtsgegenständen, für welche im Sechsten Teil Schularbeiten vo
 **Oberstufe**
 **In Deutsch und in allen Fremdsprachen**
 | Klasse | Gesamtdauer pro Unterrichtsjahr in Minuten | Anzahl der Schularbeiten pro Unterrichtsjahr | Dauer pro Schularbeit in Minuten |
-| 5. und 6. | 150 bis 300 | 2 bis 4 mindestens eine pro Semester | 50 bis 100 |
-| 7. | 250 bis 400 | 2 bis 4 mindestens eine pro Semester | 50 bis 150 eine mindestens 100-minütig |
+| 5. | 150 bis 300 | 2 bis 4 mindestens eine pro Semester | 50 bis 100 |
+| 6. | 200 bis 400 | 2 bis 4 mindestens eine pro Semester | 50 bis 150 |
+| 7. | 200 bis 400 | 2 bis 4 mindestens eine pro Semester | 50 bis 150 eine mindestens 100-minütig |
 | 8. | 250 bis 400 | 2 bis 3 mindestens eine im 1. Semester | mindestens 50 eine mindestens 150-minütig |
 **In Mathematik**
 | Klasse | Gesamtdauer pro Unterrichtsjahr in Minuten | Anzahl der Schularbeiten pro Unterrichtsjahr | Dauer pro Schularbeit in Minuten |
@@ -517,7 +519,7 @@ Teil der Freizeit ist das Mittagessen mit einem altersgerechten Speisenangebot u
 | Physik | 5-9 | (III) |
 | Musikerziehung | 6-11 | (IVa) |
 | Bildnerische Erziehung | 7-12 | (IVa) |
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40207245/image001.png | – | – | 3-6 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40214226/image001.png | – | – | 3-6 | IV |
 | Textiles Werken 4) |
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
@@ -554,7 +556,7 @@ __________________________
 | Physik | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 | 2 | – | – | 4 | IV |
+| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 | 2 | – | – | 4 | IV |
 | Textiles Werken 2) |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
@@ -661,7 +663,7 @@ ________________________
 | Physik | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
 | Digitale Grundbildung | - | x | x | - | x6) | III4) |
@@ -724,7 +726,7 @@ _________________________
 | Physik | 5-9 | (III) |
 | Musikerziehung | 7-12 | (IVa) |
 | Bildnerische Erziehung | 7-12 | (IVa) |
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40207245/image001.png | 7-14 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40214226/image001.png | 7-14 | IV |
 | Textiles Werken 4) |
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen |
@@ -761,7 +763,7 @@ _____________________
 | Physik | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
 | Digitale Grundbildung | - | x | x | - | x6) | III4) |
@@ -898,11 +900,11 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 | Physik | - | 3 | 2 | 2 | 7 | (III) |
 | Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40207245/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40214226/image001.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
-| /Dokumente/Bundesnormen/NOR40207245/image002.png |
+| /Dokumente/Bundesnormen/NOR40214226/image002.png |
 | bb) Wahlpflichtgegenstände 2) | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) 130 |
 _______________
@@ -960,11 +962,11 @@ ___________________
 | Darstellende Geometrie *) | - | - | 2/- | 2/- | 4/- | II |
 | Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40207245/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40214226/image001.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 28 | 31 | 32 | 122 | III 4) |
-| /Dokumente/Bundesnormen/NOR40207245/image003.png |
+| /Dokumente/Bundesnormen/NOR40214226/image003.png |
 | bb) Wahlpflichtgegenstände 2) | 8 | 8 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 _________________________
@@ -1021,11 +1023,11 @@ _________________________
 | Haushaltsökonomie und Ernährung (Theorie) *) | 2 | 2 | - | - | 4 | III |
 | Psychologie und Philosophie (einschließlich Praktikum) *) | - | 1 | 2 | 2 | 5 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40207245/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40214226/image001.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 30 | 30 | 29 | 31 | 120 |
-| /Dokumente/Bundesnormen/NOR40207245/image003.png |
+| /Dokumente/Bundesnormen/NOR40214226/image003.png |
 | bb) Wahlpflichtgegenstände 2) | 10 | 10 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 _________________
@@ -3348,7 +3350,7 @@ Vielfältige Themenbereiche
 Zur Erlangung eines möglichst umfassenden lexikalischen Repertoires (Handlungsfähigkeit/ Kommunikationsfähigkeit) sind verschiedenste Themenbereiche zu bearbeiten, wobei sowohl das Thema als auch der Komplexitätsgrad, mit dem es behandelt wird, dem sprachlichen Niveau der Schülerinnen und Schüler entsprechen soll (mögliche Themenbereiche sind zB Ich und mein Umfeld; Arbeit und Freizeit; Erziehung; Rolle der Medien; Lebensplanung; Einstellungen und Werte; Zusammenleben; aktuelle soziale, wirtschaftliche, technische und politische Entwicklungen; kulturelle und interkulturelle Aspekte; Umwelt; Kunst in ihren Ausdrucksformen Literatur, Musik, bildende Künste). Spezielle thematische Schwerpunkte sind jeweils im Einklang mit individuellen Interessenslagen und Bedürfnissen der Schülerinnen und Schüler sowie mit aktuellen Ereignissen zu setzen.
 Die verschiedenen Themenbereiche sind durch möglichst vielfältige Quellen zu erschließen, wobei bei der thematischen Auswahl fremdsprachiger Texte auch literarischen Werken ein angemessener Stellenwert einzuräumen ist.
 Leistungsfeststellung
-Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des Dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten bis zur vorletzten Schulstufe die Vorlage und Bearbeitung der Aufgabenbereiche (rezeptive Kompetenzen „Lese- und Hörverstehen“ sowie produktive Kompetenzen „Sprachverwendung im Kontext und Schreiben“) in der genannten Reihenfolge und in zeitlicher Abfolge voneinander getrennt erfolgen können, in der vorletzten und letzten Schulstufe zu erfolgen haben. In den Fremdsprachen mit standardisierter Reifeprüfung ist die Verwendung von Hilfsmitteln nicht zulässig. In Fremdsprachen ohne standardisierter Reifeprüfung ist die Verwendung eines Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
+Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des Dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten voneinander unabhängige Aufgabenbereiche in zeitlicher Abfolge voneinander getrennt vorgelegt und behandelt werden können. In den Fremdsprachen mit standardisierter Reifeprüfung ist die Verwendung von Hilfsmitteln nicht zulässig. In Fremdsprachen ohne standardisierter Reifeprüfung ist die Verwendung eines Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 **Bildungs- und Lehraufgabe, Lehrstoff:**
 **Kompetenzniveaus A1 – B2 des Europäischen Referenzrahmens (GER)**
 Die kommunikativen Teilkompetenzen, die die Schülerinnen und Schüler im Laufe der Oberstufe erwerben sollen, folgen den international standardisierten Kompetenzniveaus A1 – B2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr.R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen – GER und orientieren sich an den Kann-Beschreibungen der zu den einzelnen Fertigkeitsbereichen Hören, Lesen, an Gesprächen teilnehmen, zusammenhängendes Sprechen und Schreiben gehörigen Skalen sowie den Kann-Beschreibungen zu den linguistischen, pragmatischen und soziolinguistischen Kompetenzen.
@@ -4342,8 +4344,8 @@ Lernen unter vielfältigen Aspekten: Einzelne Inhalte und Probleme sind aus vers
 Lernen mit instruktionaler Unterstützung: Lernen ohne instruktionale Unterstützung ist in der Regel – insbesondere in Mathematik – wenig effektiv und führt leicht zur Überforderung. Lehrerinnen und Lehrer müssen Schülerinnen und Schüler anleiten und insbesondere bei Problemen gezielt unterstützen. Die minimale Realisierung besteht in der Bereitstellung von schüleradäquaten Lernumgebungen und Lernangeboten, die maximale Realisierung in Differenzierungsmaßnahmen, durch die individuelle Begabungen, Fähigkeiten, Neigungen, Bedürfnisse und Interessen gefördert werden.
 Lernen mit medialer Unterstützung: Die Beschaffung, Verarbeitung und Bewertung von Informationen hat auch mit Büchern (zB dem Schulbuch), Zeitschriften und mit Hilfe elektronischer Medien zu erfolgen. Nutzen und Problematik mathematischer Inhalte und Lernhilfen im Internet sind hier zu thematisieren. Die minimale Realisierung besteht in der gelegentlichen Einbeziehung derartiger Medien, die maximale Realisierung im gezielten Erwerb von Kompetenzen, die von der Informationsbeschaffung bis zur eigenständigen Abfassung und Präsentation mathematischer Texte reichen.
 Lernen mit technologischer Unterstützung: Technologische Hilfsmittel sollen in allen Kompetenzbereichen sinnvoll zum Einsatz kommen. Sie müssen zumindest über grundlegende Funktionen zur Darstellung von Funktionen, Kurven und anderen geometrischen Objekten, zum symbolischen Umformen von Termen und Lösen von Gleichungen und Gleichungssystemen, zur Ermittlung von Ableitungs- und Stammfunktionen, zur Integration sowie zur Unterstützung bei Methoden und Verfahren in der Stochastik verfügen. Sachgerechtes und sinnvolles Nutzen technologischer Hilfsmittel durch geplantes Vorgehen ist sicherzustellen. Die minimale Realisierung besteht im Einsatz entsprechender Hilfsmittel beim Lösen von Aufgaben und dem gelegentlichen Einsatz als didaktisches Werkzeug beim Erarbeiten neuer Inhalte. Die maximale Realisierung ist der sinnvolle Einsatz derartiger Technologien als Werkzeug beim Modellieren, Visualisieren und Experimentieren.
-Sicherung des Unterrichtsertrages/(schriftliche) Leitungsfeststellungen
-Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbeiten, Projektarbeiten und regelmäßige Hausübungen an. Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten bis zur vorletzten Schulstufe zwei voneinander unabhängige Aufgabenbereiche bezüglich „Grundkompetenzen“ und „Vernetzung von Grundkompetenzen“ in zeitlicher Abfolge voneinander getrennt vorgelegt und behandelt werden können, in der vorletzten und letzten Schulstufe vorzulegen und zu bearbeiten sind. Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von approbierten Formelsammlungen und elektronischen Hilfsmitteln zulässig.
+Sicherung des Unterrichtsertrages/(schriftliche) Leistungsfeststellungen
+Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbeiten, Projektarbeiten und regelmäßige Hausübungen an. Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten zwei voneinander unabhängige Aufgabenbereiche in zeitlicher Abfolge voneinander getrennt vorgelegt und behandelt werden können. Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von Formelsammlungen, die vom zuständigen Regierungsmitglied für die Klausurarbeit freigegeben werden, oder von anderen geeigneten Formelsammlungen und elektronischen Hilfsmitteln zulässig.
 **Bildungs- und Lehraufgabe, Lehrstoff:**
 Der Lehrplan geht von drei Wochenstunden in jedem Jahrgang aus. Bei höherer Dotierung ist vor allem eine vertiefte und aspektreichere Behandlung der Lerninhalte anzustreben. Die kursiv gesetzten Inhalte sind nur für Schulformen mit mehr als drei Wochenstunden obligatorisch.
 **Mathematische Kompetenzen**
@@ -4378,42 +4380,42 @@ Funktionen
 - – Abhängigkeiten, die durch reelle Funktionen in einer Variablen erfassbar sind, mittels Termen, Tabellen und Graphen beschreiben und über den Modellcharakter von Funktionen reflektieren können
 - – Lineare Funktionen beschreiben und untersuchen können
 - – Quadratische Funktionen der Form
-/Dokumente/Bundesnormen/NOR40207245/image004.png
+/Dokumente/Bundesnormen/NOR40214226/image004.png
   beschreiben und untersuchen können
 - – Einige weitere nichtlineare Funktionen beschreiben und untersuchen können, zB f(x) =
-/Dokumente/Bundesnormen/NOR40207245/image005.png
+/Dokumente/Bundesnormen/NOR40214226/image005.png
   , f(x) =
-/Dokumente/Bundesnormen/NOR40207245/image006.png
+/Dokumente/Bundesnormen/NOR40214226/image006.png
   , abschnittweise definierte Funktionen
 - – Formeln in Hinblick auf funktionale Aspekte untersuchen können; direkte und indirekte Proportionalitäten mit Hilfe von Funktionen beschreiben können
 - – Mit Funktionen in anwendungsorientierten Bereichen arbeiten können; Funktionen als mathematische Modelle auffassen können
 Trigonometrie
 - – sin(
-/Dokumente/Bundesnormen/NOR40207245/image007.png
+/Dokumente/Bundesnormen/NOR40214226/image007.png
   ), cos(
-/Dokumente/Bundesnormen/NOR40207245/image007.png
+/Dokumente/Bundesnormen/NOR40214226/image007.png
   ) und tan(
-/Dokumente/Bundesnormen/NOR40207245/image007.png
+/Dokumente/Bundesnormen/NOR40214226/image007.png
   ) definieren und am Einheitskreis darstellen können
 - – Gleichungen der Form sin(
-/Dokumente/Bundesnormen/NOR40207245/image007.png
+/Dokumente/Bundesnormen/NOR40214226/image007.png
   ) = c und cos(
-/Dokumente/Bundesnormen/NOR40207245/image007.png
+/Dokumente/Bundesnormen/NOR40214226/image007.png
   ) = c nach
-/Dokumente/Bundesnormen/NOR40207245/image007.png
+/Dokumente/Bundesnormen/NOR40214226/image007.png
   lösen können
 - – Berechnungen an rechtwinkeligen und allgemeinen Dreiecken, an Figuren und Körpern (auch mittels Sinus- und Cosinussatz) durchführen können
 - – Polarkoordinaten verwenden können
 Vektoren und analytische Geometrie in
-/Dokumente/Bundesnormen/NOR40207245/image008.png
+/Dokumente/Bundesnormen/NOR40214226/image008.png
 ²
 - – Vektoren addieren, subtrahieren, mit reellen Zahlen multiplizieren und diese Rechenoperationen geometrisch veranschaulichen können
 - – Einheitsvektoren und Normalvektoren ermitteln können
 - – Mit dem Skalarprodukt arbeiten können; den Winkel zwischen zwei Vektoren ermitteln können
 - – Geraden durch Parameterdarstellungen in
-/Dokumente/Bundesnormen/NOR40207245/image009.png
+/Dokumente/Bundesnormen/NOR40214226/image009.png
   ² und durch Gleichungen (Normalvektordarstellungen) in
-/Dokumente/Bundesnormen/NOR40207245/image009.png
+/Dokumente/Bundesnormen/NOR40214226/image009.png
   beschreiben, Geraden schneiden und die gegenseitige Lage von Geraden ermitteln können
 - – Abstände ermitteln können (Punkt-Punkt, Punkt-Gerade)
 **6. Klasse**
@@ -4428,39 +4430,39 @@ Potenzen, Wurzeln und Logarithmen; Ungleichungen
 Reelle Funktionen
 - – Funktionen folgender Arten definieren und darstellen können; typische Formen ihrer Graphen skizzieren können; charakteristische Eigenschaften angeben und im Kontext deuten können
     - – Potenzfunktionen:
-/Dokumente/Bundesnormen/NOR40207245/image010.png
+/Dokumente/Bundesnormen/NOR40214226/image010.png
     - – Polynomfunktionen:
-/Dokumente/Bundesnormen/NOR40207245/image011.png
-/Dokumente/Bundesnormen/NOR40207245/image012.png
+/Dokumente/Bundesnormen/NOR40214226/image011.png
+/Dokumente/Bundesnormen/NOR40214226/image012.png
     - – Exponentialfunktionen:
-/Dokumente/Bundesnormen/NOR40207245/image013.png
+/Dokumente/Bundesnormen/NOR40214226/image013.png
 ;
-/Dokumente/Bundesnormen/NOR40207245/image014.png
+/Dokumente/Bundesnormen/NOR40214226/image014.png
     - – Logarithmusfunktionen:
-/Dokumente/Bundesnormen/NOR40207245/image015.png
+/Dokumente/Bundesnormen/NOR40214226/image015.png
 ;
-/Dokumente/Bundesnormen/NOR40207245/image016.png
+/Dokumente/Bundesnormen/NOR40214226/image016.png
     - – Winkelfunktionen:
-/Dokumente/Bundesnormen/NOR40207245/image017.png
+/Dokumente/Bundesnormen/NOR40214226/image017.png
 ;
-/Dokumente/Bundesnormen/NOR40207245/image018.png
+/Dokumente/Bundesnormen/NOR40214226/image018.png
 ;
-/Dokumente/Bundesnormen/NOR40207245/image019.png
+/Dokumente/Bundesnormen/NOR40214226/image019.png
 ;
-/Dokumente/Bundesnormen/NOR40207245/image020.png
+/Dokumente/Bundesnormen/NOR40214226/image020.png
 - – Reelle Funktionen untersuchen können (Monotonie, lokale und globale Extremstellen, Symmetrie, Periodizität)
 - – Verkettungen von Funktionen kennen; Umkehrfunktionen kennen
 - – Die Veränderung des Graphen einer Funktion f beschreiben können, wenn man von f(x) zu c ∙ f(x), f(x) + c, f(x + c), bzw. f(c ∙ x) übergeht
 - – Änderungen von Größen durch Änderungsmaße beschreiben können (absolute und relative Änderung, mittlere Änderungsrate, Änderungsfaktor)
 - – Die oben genannten Typen reeller Funktionen, insbesondere Exponentialfunktionen, in außermathematischen Situationen anwenden können; Funktionen als Modelle auffassen, Modelle vergleichen und Grenzen von Modellbildungen reflektieren können
 - – Reelle Funktionen in mehreren Variablen kennen; Funktionen in Formeln erkennen können; den allgemeinen Funktionsbegriff kennen (
-/Dokumente/Bundesnormen/NOR40207245/image021.png
+/Dokumente/Bundesnormen/NOR40214226/image021.png
   , wobei A und B beliebige Mengen sind)
 Folgen
 - – Zahlenfolgen als auf
-/Dokumente/Bundesnormen/NOR40207245/image022.png
+/Dokumente/Bundesnormen/NOR40214226/image022.png
   bzw.
-/Dokumente/Bundesnormen/NOR40207245/image022.png
+/Dokumente/Bundesnormen/NOR40214226/image022.png
   * definierte reelle Funktionen kennen (insbesondere arithmetische Folgen als lineare Funktionen und geometrische Folgen als Exponentialfunktionen); sie durch explizite und rekursive Bildungsgesetze darstellen und in außermathematischen Bereichen anwenden können
 - – Eigenschaften von Folgen kennen und untersuchen können (Monotonie, Beschränktheit, Grenzwert)
 **4. Semester – Kompetenzmodul 4**
@@ -4472,15 +4474,15 @@ Reihen
 - – Summen endlicher arithmetischer und geometrischer Reihen berechnen können
 - – Summen unendlicher Reihen definieren und für konvergente geometrische Reihen berechnen können
 Vektoren und analytische Geometrie in
-/Dokumente/Bundesnormen/NOR40207245/image008.png
+/Dokumente/Bundesnormen/NOR40214226/image008.png
 ³; Vektoren in
-/Dokumente/Bundesnormen/NOR40207245/image008.png
+/Dokumente/Bundesnormen/NOR40214226/image008.png
 n
 - – Die aus der zweidimensionalen analytischen Geometrie bekannten Begriffe und Methoden auf den dreidimensionalen Fall übertragen können (insbesondere Geraden durch Parameterdarstellungen beschreiben können)
 - – Normalvektoren ermitteln können; Ebenen durch Parameterdarstellungen bzw. Gleichungen (Normalvektordarstellungen) beschreiben können
 - – Lineare Gleichungssysteme in drei Variablen lösen können
 - – Vektoren in
-/Dokumente/Bundesnormen/NOR40207245/image009.png
+/Dokumente/Bundesnormen/NOR40214226/image009.png
   n und deren Rechenoperationen kennen, in Anwendungskontexten interpretieren und verständig einsetzen können
 Beschreibende Statistik; Wahrscheinlichkeit
 - – Darstellungen und Kennzahlen der beschreibenden Statistik kennen und damit arbeiten können
@@ -4538,7 +4540,7 @@ Sicherung der Nachhaltigkeit
 - – Grundkompetenzen nachhaltig sichern
 Grundlagen der Integralrechnung
 - – Das bestimmte Integral kennen und als Zahl „zwischen“ allen Ober- und Untersummen auffassen können sowie näherungsweise als Summe von Produkten auffassen und berechnen können:
-/Dokumente/Bundesnormen/NOR40207245/image023.png
+/Dokumente/Bundesnormen/NOR40214226/image023.png
 - – Größen durch Integrale ausdrücken können, insbesondere als Verallgemeinerungen von Formeln mit Produkten (zB für Flächeninhalte oder zurückgelegte Wege)
 - – Den Begriff Stammfunktion kennen und anwenden können
 - – Bestimmte Integrale mit Hilfe von Stammfunktionen unter Verwendung elementarer Integrationsregeln berechnen können
@@ -5203,7 +5205,7 @@ Die Einbeziehung außerschulischer Expertinnen und Experten sowie die Durchführ
 Vielfältiger Medieneinsatz hat die Kommunikationsfähigkeit, den Aktualitätsbezug und die interaktive Auseinandersetzung zu fördern. Durch die Beschäftigung mit ernährungs-und haushaltswissenschaftlichen Quellen ist strukturiertes, logisches und vernetztes Denken und Arbeiten zu stärken.
 Die Ausrichtung des Unterrichts am aktuellen Stand der Wissenschaft verlangt, dass die Lehrenden ihre fachlichen sowie methodisch-didaktischen Kenntnisse und Fähigkeiten stets weiter entwickeln.
 **Kompetenzmodell für Haushaltsökonomie und Ernährung**
-Das Kompetenzmodell für Haushaltökonomie und Ernährung sieht fünf übergeordnete semesterübergreifende Kompetenzbereiche vor, die die Bildungsziele des Faches Haushaltsökonomie und Ernährung abbilden, diese sind nicht kompensierbar. In den einzelnen Semestern werden diese Kompetenzbereiche durch Teilkompetenzen genau beschrieben, die eine Verknüpfung von Handlung und Inhalt darstellen.
+Das Kompetenzmodell für Haushaltökonomie und Ernährung sieht fünf übergeordnete semesterübergreifende Kompetenzbereiche vor, die die Bildungsziele des Faches Haushaltsökonomie und Ernährung abbilden. In den einzelnen Semestern werden diese Kompetenzbereiche durch Teilkompetenzen genau beschrieben, die eine Verknüpfung von Handlung und Inhalt darstellen.
 **Übergeordnete semesterübergreifende Kompetenzbereiche**
 - – Bewusstsein über das eigene Konsumverhalten entwickeln, konsumspezifische Informationen beschaffen und nach Qualitätskriterien bewerten
 - – Ressourcen verantwortungsbewusst managen
@@ -7647,7 +7649,7 @@ Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweil
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/lF
-<!-- {"label":"Anl. 1/lF","id":"NOR40207246","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
+<!-- {"label":"Anl. 1/lF","id":"NOR40214228","since":"2019-09-01","amended_by":"BGBl. II Nr. 107/2019"} -->
 
 **Anlage A/lF**
 **LEHRPLAN DES GYMNASIUMS MIT DRITTER LEBENDER FREMDSPRACHE AM ÖFFENTLICHEN GYMNASIUM DER STIFTUNG THERESIANISCHE AKADEMIE IN WIEN**
@@ -7682,11 +7684,11 @@ Wie Lehrplan des Gymnasiums.
 | Physik | - | 2 | 2 | 2 | 6 | (III) |
 | Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40207246/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40207246/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40214228/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40214228/image001.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 31 | 32 | 36 | 130 |
-| /Dokumente/Bundesnormen/NOR40207246/image002.png |
+| /Dokumente/Bundesnormen/NOR40214228/image002.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 136 |
 _________________
@@ -7717,14 +7719,14 @@ ____________________
 Wie Anlage A.
 **SECHSTER TEIL**
 **LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE**
-A. Pflichtgegenstände:
+**A. Pflichtgegenstände:**
 Wie Lehrplan des Gymnasiums, Anlage A, mit folgender Ergänzung bzw. Änderung:
 **LEBENDE FREMDSPRACHE (Dritte)**
 **(Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)**
 **Bildungs- und Lehraufgabe, didaktische Grundsätze (5. bis 8. Klasse):**
 Wie Lehrplan des Pflichtgegenstandes Lebende Fremdsprache (Erste, Zweite).
 Die im Umgang mit der ersten, gegebenenfalls auch mit einer zweiten lebenden Fremdsprache gewonnenen Erfahrungen und erworbenen Lernstrategien sind für die dritte Fremdsprache zu nutzen (Tertiärspracheneffekt).
-Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des dritten Teiles der Anlage A mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten bis zur vorletzten Schulstufe die Vorlage und Bearbeitung der Aufgabenbereiche (rezeptive Kompetenzen „Lese- und Hörverstehen“ sowie produktive Kompetenzen „Sprachverwendung im Kontext und Schreiben“) in der genannten Reihenfolge und in zeitlicher Abfolge voneinander getrennt erfolgen können, in der vorletzten und letzten Schulstufe zu erfolgen haben. In den Fremdsprachen mit standardisierter Reifeprüfung ist die Verwendung von Hilfsmitteln nicht zulässig. In Fremdsprachen ohne standardisierter Reifeprüfung ist die Verwendung eines Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
+Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des dritten Teiles der Anlage A mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten voneinander unabhängige Aufgabenbereiche in zeitlicher Abfolge voneinander getrennt vorgelegt und behandelt werden können. In den Fremdsprachen mit standardisierter Reifeprüfung ist die Verwendung von Hilfsmitteln nicht zulässig. In Fremdsprachen ohne standardisierter Reifeprüfung ist die Verwendung eines Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 **Bildungs- und Lehraufgabe, Lehrstoff:**
 Wie Lehrplan des Pflichtgegenstandes Lebende Fremdsprache.
 Teilkompetenzen und Lernsemester
@@ -13842,7 +13844,7 @@ Schreiben
 - – über Erfahrungen, Gefühle und Ereignisse berichten können*
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40207235","since":"2018-09-01","amended_by":"BGBl. II Nr. 216/2018"} -->
+<!-- {"label":"Anl. 4","id":"NOR40214229","since":"2019-09-01","amended_by":"BGBl. II Nr. 107/2019"} -->
 
 **Anlage D**
 **LEHRPLÄNE DES GYMNASIUMS, DES REALGYMNASIUMS UND DES WIRTSCHAFTSKUNDLICHEN REALGYMNASIUMS FÜR BERUFSTÄTIGE**
@@ -14124,7 +14126,7 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 | Physik | mindestens 8 | (III) |
 | Psychologie und Philosophie | mindestens 5 | III |
 | Informatik | mindestens 2 | II |
-| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40207235/image001.png | mindestens 2 | (IVa) |
+| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40214229/image001.png | mindestens 2 | (IVa) |
 | Bildnerische Erziehung5 | (IVa) |
 | Summe der Pflichtgegenstände | 157 |
 | schulautonomer Bereich | 15 |
@@ -14145,7 +14147,7 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 | Physik | - | - | - | - | 5 | 4 | - | - | 9 | (III) |
 | Psychologie und Philosophie | 2 | - | - | - | - | 2 | 2 | - | 6 | III |
 | Informatik | 2 | - | - | - | - | - | - | - | 2 | II |
-| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40207235/image001.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
+| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40214229/image001.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
 | Bildnerische Erziehung5 | (IVa) |
 | Summe der Pflichtgegenstände | 20 | 22 | 22 | 22 | 22 | 22 | 22 | 20 | 172 |
 **3. Wirtschaftskundliches Realgymnasium für Berufstätige 1**
@@ -14163,7 +14165,7 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 | Physik | mindestens 8 | (III) |
 | Psychologie und Philosophie | mindestens 5 | III |
 | Informatik4 | mindestens 8 | II |
-| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40207235/image001.png | mindestens 2 | (IVa) |
+| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40214229/image001.png | mindestens 2 | (IVa) |
 | Bildnerische Erziehung5 | (IVa) |
 | Ökonomie4 | mindestens 5 | III |
 | Summe der Pflichtgegenstände | 157 |
@@ -14184,7 +14186,7 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 | Physik | - | - | - | - | 5 | 4 | - | - | 9 | (III) |
 | Psychologie und Philosophie | 2 | - | - | - | - | 2 | 2 | - | 6 | III |
 | Informatik4 | 2 | - | - | - | - | - | 3 | 3 | 8 | II |
-| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40207235/image001.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
+| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40214229/image001.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
 | Bildnerische Erziehung5 | (IVa) |
 | Ökonomie4 | - | - | - | - | - | - | 4 | 2 | 6 | III |
 | Summe der Pflichtgegenstände | 20 | 22 | 22 | 22 | 22 | 22 | 22 | 20 | 172 |
@@ -14510,7 +14512,7 @@ Vielfältige Themenbereiche
 Zur Erlangung eines möglichst umfassenden lexikalischen Repertoires (Handlungsfähigkeit/ Kommunikationsfähigkeit) sind verschiedenste Themenbereiche zu bearbeiten, wobei sowohl das Thema als auch der Komplexitätsgrad, mit dem es behandelt wird, dem sprachlichen Niveau der Studierenden entsprechen soll (mögliche Themenbereiche sind zB Ich und mein Umfeld; Arbeit und Freizeit; Erziehung; Rolle der Medien; Lebensplanung; Einstellungen und Werte; Zusammenleben; aktuelle soziale, wirtschaftliche, technische und politische Entwicklungen; kulturelle und interkulturelle Aspekte; Umwelt; Kunst in ihren Ausdrucksformen Literatur, Musik, bildende Künste). Spezielle thematische Schwerpunkte sind jeweils im Einklang mit individuellen Interessenslagen und Bedürfnissen der Studierenden sowie mit aktuellen Ereignissen zu setzen.
 Die verschiedenen Themenbereiche sind durch möglichst vielfältige Quellen zu erschließen, wobei bei der thematischen Auswahl fremdsprachiger Texte auch literarischen Werken ein angemessener Stellenwert einzuräumen ist.
 Leistungsfeststellung
-Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des Dritten Teiles Anwendung. Dabei können bei mehrstündigen Schularbeiten bis zum 5. Modul die Vorlage und Bearbeitung der Aufgabenbereiche rezeptive Kompetenzen „Lese- und Hörverstehen“ sowie produktive Kompetenzen „Sprachverwendung im Kontext und Schreiben“ in der genannten Reihenfolge und in zeitlicher Abfolge voneinander getrennt erfolgen, in Modul 6 bis 8 haben sie getrennt voneinander zu erfolgen. In den Fremdsprachen mit standardisierter Reifeprüfung ist die Verwendung von Hilfsmitteln nicht zulässig. In Fremdsprachen ohne standardisierter Reifeprüfung ist die Verwendung eines Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
+Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des Dritten Teiles Anwendung. Dabei können bei mehrstündigen Schularbeiten die Vorlage und Bearbeitung der einzelnen Aufgabenbereiche in zeitlicher Abfolge voneinander getrennt erfolgen. In den Fremdsprachen mit standardisierter Reifeprüfung ist die Verwendung von Hilfsmitteln nicht zulässig. In Fremdsprachen ohne standardisierte Reifeprüfung ist die Verwendung eines Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 Bei der Ersten lebenden Fremdsprache ist zu berücksichtigen, dass bei Studierenden an allgemein bildenden höheren Schulen für Berufstätige der Abschluss der 8. Schulstufe mitunter viele Jahre zurückliegt und das Kompetenzniveau A2 nicht in vollem Umfang vorausgesetzt werden kann. Aus diesem Grund dient das 1. Semester der Festigung und Vertiefung des Kompetenzniveaus A2.
 Bildungs- und Lehraufgabe, Lehrstoff:
 **Kompetenzniveaus A1 – B2 des Europäischen Referenzrahmens (GER)**
@@ -15176,7 +15178,7 @@ Lernen mit instruktionaler Unterstützung: Lernen ohne instruktionale Unterstüt
 Lernen mit medialer Unterstützung: Die Beschaffung, Verarbeitung und Bewertung von Informationen hat auch mit Büchern (zB dem Schulbuch), Zeitschriften und mit Hilfe elektronischer Medien zu erfolgen. Nutzen und Problematik mathematischer Inhalte und Lernhilfen im Internet sind hier zu thematisieren. Die minimale Realisierung besteht in der gelegentlichen Einbeziehung derartiger Medien, die maximale Realisierung im gezielten Erwerb von Kompetenzen, die von der Informationsbeschaffung bis zur eigenständigen Abfassung und Präsentation mathematischer Texte reichen.
 Lernen mit technologischer Unterstützung: Technologische Hilfsmittel sollen in allen Kompetenzbereichen sinnvoll zum Einsatz kommen. Sie müssen zumindest über grundlegende Funktionen zur Darstellung von Funktionen, Kurven und anderen geometrischen Objekten, zum symbolischen Umformen von Termen und Lösen von Gleichungen und Gleichungssystemen, zur Ermittlung von Ableitungs- und Stammfunktionen, zur Integration sowie zur Unterstützung bei Methoden und Verfahren in der Stochastik verfügen. Sachgerechtes und sinnvolles Nutzen technologischer Hilfsmittel durch geplantes Vorgehen ist sicherzustellen. Die minimale Realisierung besteht im Einsatz entsprechender Hilfsmittel beim Lösen von Aufgaben und dem gelegentlichen Einsatz als didaktisches Werkzeug beim Erarbeiten neuer Inhalte. Die maximale Realisierung ist die ständige Verfügbarkeit und der sinnvolle Einsatz derartiger Technologien als Werkzeug beim Modellieren, Visualisieren und Experimentieren.
 Sicherung des Unterrichtsertrages/(schriftliche) Leitungsfeststellungen
-Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbeiten, Projektarbeiten und regelmäßige (nicht verpflichtende) Hausübungen an. Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten bis zum 5. Kompetenzmodul zwei voneinander unabhängige Aufgabenbereiche bezüglich „Grundkompetenzen“ und „Vernetzung von Grundkompetenzen“ vorgelegt und bearbeitet werden können, im 6., 7. und 8. Kompetenzmodul vorzulegen und zu bearbeiten sind. Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von approbierten Formelsammlungen und elektronischen Hilfsmitteln zulässig.
+Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbeiten, Projektarbeiten und regelmäßige (nicht verpflichtende) Hausübungen an. Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten zwei voneinander unabhängige Aufgabenbereiche bezüglich „Grundkompetenzen“ und „Vernetzung von Grundkompetenzen“ vorgelegt und bearbeitet werden können. Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von Formelsammlungen, die vom zuständigen Regierungsmitglied für die Klausurarbeit freigegeben werden, oder von anderen geeigneten Formelsammlungen und elektronische Hilfsmittel zulässig.
 Anzahl und Dauer von Schularbeiten:
 Der Zeitrahmen für Schularbeiten ist dem Abschnitt „Leistungsfeststellung“ des Dritten Teiles zu entnehmen.
 Bildungs- und Lehraufgabe, Lehrstoff:
@@ -15272,11 +15274,11 @@ Sicherung der Nachhaltigkeit
 Funktionsbegriff, Darstellungsformen, Eigenschaften
 - - Einen Überblick über die wichtigsten Typen mathematischer Funktionen geben, ihre Eigenschaften vergleichen
 Exponentialfunktion [
-/Dokumente/Bundesnormen/NOR40207235/image002.png
+/Dokumente/Bundesnormen/NOR40214229/image002.png
 bzw.
-/Dokumente/Bundesnormen/NOR40207235/image003.png
+/Dokumente/Bundesnormen/NOR40214229/image003.png
 mit
-/Dokumente/Bundesnormen/NOR40207235/image004.png
+/Dokumente/Bundesnormen/NOR40214229/image004.png
 ]
 - - Verbal, tabellarisch, grafisch oder durch eine Gleichung (Formel) gegebene exponentielle Zusammenhänge als Exponentialfunktion erkennen bzw. betrachten; zwischen diesen Darstellungsformen wechseln; die Angemessenheit einer Beschreibung mittels Exponentialfunktion bewerten
 - - Aus Tabellen, Graphen und Gleichungen von Exponentialfunktionen Werte(paare) sowie die Parameter a und b (bzw. eλ) ermitteln und im Kontext interpretieren, Logarithmen definieren
@@ -15286,9 +15288,9 @@ mit
 - - Geometrische Folgen als exponentielle Funktionen mit ℕ als Definitionsbereich auffassen und anwenden
 Sinusfunktion, Cosinusfunktion
 - - Grafisch oder durch eine Gleichung (Formel) gegebene Zusammenhänge der Art f(x)=a
-/Dokumente/Bundesnormen/NOR40207235/image005.png
+/Dokumente/Bundesnormen/NOR40214229/image005.png
   sin(b
-/Dokumente/Bundesnormen/NOR40207235/image005.png
+/Dokumente/Bundesnormen/NOR40214229/image005.png
   x) als allgemeine Sinusfunktion erkennen bzw. betrachten; zwischen diesen Darstellungsformen wechseln
 - - Aus Graphen und Gleichungen von allgemeinen Sinusfunktionen Werte(paare) sowie die Parameter a und b ermitteln und im Kontext interpretieren
 - - Die Wirkung der Parameter a und b kennen und im Kontext interpretieren
@@ -15353,8 +15355,8 @@ Integralrechnung
 - - Den Begriff des bestimmten Integrals als Grenzwert einer Summe von Produkten interpretieren und beschreiben
 - - Das bestimmte Integral in verschiedenen Kontexten interpretieren und entsprechende Sachverhalte durch Integrale beschreiben (insbesondere Flächeninhalte, Volumina, Weglängen, Geschwindigkeiten, Arbeit und Energie; allenfalls weitere physikalische Deutungen)
 - - Einfache Regeln des Integrierens kennen und anwenden : Potenzregel, Summenregel
-/Dokumente/Bundesnormen/NOR40207235/image006.png
-/Dokumente/Bundesnormen/NOR40207235/image007.png
+/Dokumente/Bundesnormen/NOR40214229/image006.png
+/Dokumente/Bundesnormen/NOR40214229/image007.png
   ; bestimmte Integrale von Polynomfunktionen ermitteln
 7. Semester – Kompetenzmodul 7 („Stochastik“)
 Sicherung der Nachhaltigkeit
