@@ -350,7 +350,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 15.07.2016 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40212675","since":"2019-02-15","amended_by":"BGBl. II Nr. 25/2019"} -->
+<!-- {"label":"Anl. 3","id":"NOR40217339","since":"2019-09-01","amended_by":"BGBl. II Nr. 272/2019"} -->
 
 **Anhang 3**
 | Niederösterreich |
@@ -1039,9 +1039,18 @@ language_status: "official"
 | Datum der Altlastausweisung: | 15.02.2019 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 15.02.2019 |
+| ALTLAST N86: Teerablagerungen Kromag |
+| Bezirk: | Baden |
+| Gemeinde: | Enzesfeld – Lindabrunn |
+| Katastralgemeinde: | Enzesfeld (04307) |
+| Grundstücksnummern: | 698/1 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 01.09.2019 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40212676","since":"2019-02-15","amended_by":"BGBl. II Nr. 25/2019"} -->
+<!-- {"label":"Anl. 4","id":"NOR40217340","since":"2019-09-01","amended_by":"BGBl. II Nr. 272/2019"} -->
 
 **Anhang 4**
 | Oberösterreich |
@@ -1538,11 +1547,11 @@ language_status: "official"
 | Bezirk: | Linz |
 | Gemeinde: | Linz |
 | Katastralgemeinde: | Lustenau (45204) |
-| Grundstücksnummern: | 1599/1, 1599/2, 1599/3, 1599/4, 1599/5, 1600/1, 1600/2, 1600/3, 1600/4, 1600/5, 1600/6, 1600/7 |
+| Grundstücksnummern: | 1598/1, 1599/1, 1599/3, 1599/4, 1599/5, 1600/1, 1600/2, 1600/3, 1600/4, 1601/2, 1601/4 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 23.6.2003 |
-| Prioritätenklasse: | 3 |
-| Datum der Prioritätenklassifizierung: | 5.9.2003 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |
 | ALTLAST O60: Putzerei Exclusiv Schwab |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz Linz Urfahr (45212) 552 |
 | Art der Altlast: | Altstandort |
@@ -1568,11 +1577,11 @@ language_status: "official"
 | Bezirk: | Linz |
 | Gemeinde: | Linz |
 | Katastralgemeinde: | Lustenau (45204) |
-| Grundstücksnummern: | 268/18 |
+| Grundstücksnummern: | 245/24, 245/46, 253/5, 254, 256/1, 257/3, 258/2, 268/18, 1310/1, 1389 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 22.12.2003 |
-| Prioritätenklasse: | 3 |
-| Datum der Prioritätenklassifizierung: | 1.3.2006 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |
 | ALTLAST O64: Kitzmantel |
 | Bezirk: | Gmunden |
 | Gemeinde: | Vorchdorf |
@@ -1713,9 +1722,27 @@ language_status: "official"
 | Datum der Altlastausweisung: | 1.7.2018 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 1.7.2018 |
+| ALTLAST O82: Gaswerk Steyr |
+| Bezirk: | Steyr (Stadt) |
+| Gemeinde: | Steyr |
+| Katastralgemeinde: | Steyr (49233) |
+| Grundstücksnummern: | 491/2, 500/1, 500/2, 1398/4 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 01.09.2019 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |
+| ALTLAST O83: Frachtenbahnhof Linz – Teilbereich Nord |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Lustenau (45204) |
+| Grundstücksnummern: | 1308/1, 1308/52, 1308/61, 1308/62, 1308/68, 1308/70 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 01.09.2019 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40204205","since":"2018-07-01","amended_by":"BGBl. II Nr. 132/2018"} -->
+<!-- {"label":"Anl. 5","id":"NOR40217341","since":"2019-09-01","amended_by":"BGBl. II Nr. 272/2019"} -->
 
 **Anhang 5**
 | Salzburg |
@@ -1811,11 +1838,14 @@ language_status: "official"
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 12.2.2004 |
 | ALTLAST S15: Schießplatz Glanegg |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Salzburg-Umgebung Grödig Glanegg (56512) 457/1, 459/1, 462/1, 463/2, 470/3, 492/1, 492/2 Grödig (56515) 436/2 |
+| Bezirk: | Salzburg-Umgebung |
+| Gemeinde: | Grödig |
+| Katastralgemeinde: | Glanegg (56512) |
+| Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | 457/1, 459/1, 462/1, 463/2, 470/3, 492/1, 492/2 Grödig (56515) 436/2 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 15.07.2016 |
-| Prioritätenklasse: | 2 |
-| Datum der Prioritätenklassifizierung: | 15.07.2016 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |
 | ALTLAST S16: Metallwarenfabrik Wallpach |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Hallein Golling Obergäu (56216) 64/12, 66/2 |
 | Art der Altlast: | Altstandort |
@@ -1828,9 +1858,18 @@ language_status: "official"
 | Datum der Altlastausweisung: | 1.7.2018 |
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 1.7.2018 |
+| ALTLAST S18: Mineralölkontamination Köchlgrube |
+| Bezirk: | Salzburg-Umgebung |
+| Gemeinde: | Wals-Siezenheim |
+| Katastralgemeinde: | Siezenheim I (56542) |
+| Grundstücksnummern: | 987/1, 987/3, 987/4 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 01.09.2019 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40212677","since":"2019-02-15","amended_by":"BGBl. II Nr. 25/2019"} -->
+<!-- {"label":"Anl. 6","id":"NOR40217342","since":"2019-09-01","amended_by":"BGBl. II Nr. 272/2019"} -->
 
 **Anhang 6**
 | Steiermark |
@@ -2059,6 +2098,15 @@ language_status: "official"
 | Datum der Altlastausweisung: | 15.2.2015 |
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 15.2.2015 |
+| ALTLAST ST32: Halde Schrems |
+| Bezirk: | Graz-Umgebung |
+| Gemeinde: | Frohnleiten |
+| Katastralgemeinde: | Schrems (63026) |
+| Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | 39/2, 39/4, 42/2, 42/3, 42/4, 42/5, 42/6, 42/7, 42/10, 43/2, 43/3, 43/4, 45/2, 61/1, 61/2, 66, 68, 70/1, 70/2, 70/3, 72, 73/1, 73/2, 74/1, 74/2, 77/2, 83/2, 83/3, 89/1, 89/2, 89/3, 89/4, 89/5, 89/6, 89/7, 89/8, 89/9, 89/10, 90, 93, 99/2, 99/4, 102, 103, 104/2, 107/1, 107/2, 108, 109/1, 109/3, 110/1, 110/2, 110/4, 110/11, 111, 112/2, 113/2, 113/4, 117/2, 117/3, 117/4, 495/1, 495/2, 496/1, 497/1, 497/2, 498, 499/1, 499/2, 500/1, 500/3, 500/4, 504/2, 505, 510/1, 513/2, 513/4, .11, .12/1, .13, .21, .23, .25, .26, .27/1, .33, .40, .44, .73/1, .73/2, .73/3, .74/2, .125, .126, .128, .135, .136 Gschwendt (63008) 88/5, 88/9, 100/1, 100/2, .18/1, .18/2 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 01.09.2019 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40194505","since":"2017-07-01","amended_by":"BGBl. II Nr. 186/2017"} -->
@@ -2225,7 +2273,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.7.2018 |
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40204208","since":"2018-07-01","amended_by":"BGBl. II Nr. 132/2018"} -->
+<!-- {"label":"Anl. 9","id":"NOR40217343","since":"2019-09-01","amended_by":"BGBl. II Nr. 272/2019"} -->
 
 **Anhang 9**
 | Wien |
@@ -2409,11 +2457,12 @@ language_status: "official"
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 1.2.2016 |
 | ALTLAST W29: Gaswerk Erdberg |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer: | Landstraße Wien, Landstraße Landstraße (01006) 2224/3 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer*): | Landstraße Wien, Landstraße Landstraße (01006) 2224/3, 2224/4, 2224/5, 2224/6, 2224/7, 2224/8, 2224/9, 2224/10, 2224/11, 2224/19, 2224/20, 2224/24, 2224/30 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 1.7.2017 |
 | Prioritätenklasse: | – |
 | Datum der Prioritätenklassifizierung: | – |
+| *) Mit der Verordnung BGBl. II Nr. 272/2019 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 2224/4, 2224/5, 2224/6, 2224/7, 2224/8, 2224/9, 2224/10, 2224/11, 2224/19, 2224/20, 2224/24 und 2224/30 wurden ergänzt. |
 | ALTLAST W30: Frachtenbahnhof Praterstern – Bereich Ölgasanstalt |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leopoldstadt Wien, Leopoldstadt Leopoldstadt (01657) 1502/54, 1530/2 |
 | Art der Altlast: | Altstandort |
@@ -2426,3 +2475,12 @@ language_status: "official"
 | Datum der Altlastausweisung: | 1.7.2018 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 1.7.2018 |
+| ALTLAST W32: Teerproduktefabrik Posnansky |
+| Bezirk: | Wien 21., Floridsdorf |
+| Gemeinde: | Wien |
+| Katastralgemeinde: | Strebersdorf (01617) |
+| Grundstücksnummern: | .159/4, .266, 762/5, 762/6, 784, 1034 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 01.09.2019 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |
