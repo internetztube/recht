@@ -13,7 +13,7 @@ language_status: "official"
 # Bundesfinanzgerichtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40205412","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40216035","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **1. Teil**
 **Organisation des Bundesfinanzgerichtes**
@@ -28,7 +28,9 @@ language_status: "official"
 (3) Zu den sonstigen Angelegenheiten (Abs. 1) gehören
 - 1. Angelegenheiten der Beiträge an öffentliche Fonds oder an Körperschaften des öffentlichen Rechts, die nicht Gebietskörperschaften sind, soweit diese Beiträge durch Abgabenbehörden des Bundes (Abs. 2) zu erheben sind,
 - 2. Entscheidungen über Beschwerden gemäß Art. 130 Abs. 1 Z 2 B-VG gegen Abgabenbehörden des Bundes, soweit nicht Angelegenheiten der öffentlichen Abgaben (Abs. 1) oder der Beiträge (Z 1) betroffen sind,
-- 3. Entscheidungen über Beschwerden gemäß Art. 130 Abs. 2a B-VG von Personen, die durch das Bundesfinanzgericht in Ausübung seiner gerichtlichen Zuständigkeiten in ihren Rechten gemäß der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1 (im Folgenden: DSGVO), verletzt zu sein behaupten.
+- 3. Entscheidungen über Beschwerden gemäß Art. 130 Abs. 2a B-VG von Personen, die durch das Bundesfinanzgericht in Ausübung seiner gerichtlichen Zuständigkeiten in ihren Rechten gemäß der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1 (im Folgenden: DSGVO), verletzt zu sein behaupten,
+- 4. Entscheidungen über Beschwerden gemäß Art. 130 Abs. 2 Z 1 B-VG wegen Rechtswidrigkeit eines Verhaltens des Bundesministers für Finanzen oder dessen bevollmächtigten Vertreters in Vollziehung des EU-Besteuerungsstreitbeilegungsgesetzes – EU-BStbG, BGBl. I Nr. 62/2019,
+- 5. Benennungen einer unabhängigen Person und deren Stellvertreterin bzw. Stellvertreter gemäß § 42 EU-BStbG.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40146298","since":"2013-01-12"} -->
@@ -296,12 +298,12 @@ language_status: "official"
 (6) Die Bundesministerin oder der Bundesminister für Finanzen ist ermächtigt, durch Verordnung nähere Bestimmungen im Hinblick auf technische Standards der Entscheidungsdokumentation festzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40205413","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40216037","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **2. Teil**
 **Verfahren und Vollstreckung**
 **Verfahren**
-§ 24. (1) Das Verfahren vor dem Bundesfinanzgericht ist in der BAO, im Zollrechts-Durchführungsgesetz (ZollR-DG), BGBl. Nr. 659/1994, und im Finanzstrafgesetz (FinStrG), BGBl. Nr. 129/1958, geregelt. Für gemäß Art. 131 Abs. 5 B-VG dem Bundesfinanzgericht übertragene Rechtsmittel betreffend Verwaltungsübertretungen ist das Verfahren im Verwaltungsgerichtsverfahrensgesetz (VwGVG), BGBl. I Nr. 33/2013, geregelt. Die Vollstreckung diesbezüglicher Erkenntnisse und Beschlüsse hat nach den Bestimmungen des Verwaltungsvollstreckungsgesetzes 1991 zu erfolgen. Für Beschwerden nach § 1 Abs. 3 Z 2 ist das Verfahren im VwGVG geregelt. Für Datenverarbeitungen im Anwendungsbereich der DSGVO in Ausübung der gerichtlichen Zuständigkeiten gelten unabhängig vom anzuwendenden Verfahrensrecht die Bestimmungen der §§ 48d bis 48i BAO sinngemäß.
+§ 24. (1) Das Verfahren vor dem Bundesfinanzgericht ist in der BAO, im Zollrechts-Durchführungsgesetz (ZollR-DG), BGBl. Nr. 659/1994, , im Finanzstrafgesetz (FinStrG), BGBl. Nr. 129/1958, sowie in § 42 EU-BStbG geregelt. Für gemäß Art. 131 Abs. 5 B-VG dem Bundesfinanzgericht übertragene Rechtsmittel betreffend Verwaltungsübertretungen ist das Verfahren im Verwaltungsgerichtsverfahrensgesetz (VwGVG), BGBl. I Nr. 33/2013, geregelt. Die Vollstreckung diesbezüglicher Erkenntnisse und Beschlüsse hat nach den Bestimmungen des Verwaltungsvollstreckungsgesetzes 1991 zu erfolgen. Für Beschwerden nach § 1 Abs. 3 Z 2 ist das Verfahren im VwGVG geregelt. Für Datenverarbeitungen im Anwendungsbereich der DSGVO in Ausübung der gerichtlichen Zuständigkeiten gelten unabhängig vom anzuwendenden Verfahrensrecht die Bestimmungen der §§ 48d bis 48i BAO sinngemäß.
 (2) Die von den Richterinnen und Richtern im Verfahren zu verwendenden elektronischen Formulare sind in der Geschäftsordnung zu regeln.
 (3) Wer im Senatsverfahren die Ausfertigung der Entscheidung auszuarbeiten hat, ist in der Geschäftsordnung zu regeln.
 (4) Die Erkenntnisse sind im Namen der Republik zu verkünden und auszufertigen.
