@@ -404,10 +404,34 @@ Für Bescheide gemäß § 44 Abs. 2 sind die Abgabenbehörden zuständig, denen 
 § 47. Die Betätigung einer Körperschaft für Zwecke der Verwaltung ihres Vermögens (§ 32) steht der Gewährung von Begünstigungen auf abgabenrechtlichem Gebiet (§ 34) nicht entgegen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40104630","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 48","id":"NOR40215992","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **D. Verhältnis zum Ausland.**
-§ 48. Das Bundesministerium für Finanzen kann bei Abgabepflichtigen, die der Abgabenhoheit mehrerer Staaten unterliegen, soweit dies zur Ausgleichung der in- und ausländischen Besteuerung oder zur Erzielung einer den Grundsätzen der Gegenseitigkeit entsprechenden Behandlung erforderlich ist, anordnen, bestimmte Gegenstände der Abgabenerhebung ganz oder teilweise aus der Abgabepflicht auszuscheiden oder ausländische, auf solche Gegenstände entfallende Abgaben ganz oder teilweise auf die inländischen Abgaben anzurechnen. Dies gilt nur für bundesrechtlich geregelte Abgaben, die von Abgabenbehörden des Bundes einzuheben sind.
+§ 48. (1) Der Bundesminister für Finanzen oder dessen bevollmächtigter Vertreter hat auf Antrag des Abgabepflichtigen für Zwecke der Festsetzung von Beschwerdezinsen (§ 205a) oder der Aussetzung der Einhebung (§ 212a)
+- 1. nach der Einbringung einer Streitbeilegungsbeschwerde gemäß § 8 des EU-Besteuerungsstreitbeilegungsgesetzes – EU-BStbG, BGBl. I Nr. 62/2019 oder
+- 2. nach der Einleitung eines Verständigungsverfahrens aufgrund einer anderen Rechtsgrundlage als dem EU-BStbG, sofern sich dieses im Zeitpunkt der Antragstellung auf einen bereits verwirklichten Sachverhalt bezieht,
+mit Bescheid die Art und die Höhe der Abgabe, die Gegenstand der Streitbeilegungsbeschwerde bzw. des Verständigungsverfahrens ist, den Zeitraum, für den die Abgabe erhoben werden soll bzw. entrichtet worden ist sowie den Zeitpunkt der Einbringung der Streitbeilegungsbeschwerde oder der Einleitung des Verständigungsverfahrens festzustellen.
+(2) Der Bundesminister für Finanzen oder dessen bevollmächtigter Vertreter hat, sofern ein Verwaltungsgericht noch nicht mit Erkenntnis über die Streitfrage oder über eine Maßnahme, die Gegenstand des relevanten Verständigungsverfahrens war, entschieden hat, von Amts wegen mit Bescheid festzustellen:
+- 1. Die Einigung
+  - a) in einem Verständigungsverfahren gemäß § 26 EU-BStbG oder
+  - b) in einem Verständigungsverfahren nach einer anderen Rechtsgrundlage als dem EU-BStbG, sofern sich dieses auf einen im Zeitpunkt der Antragstellung bereits verwirklichten Sachverhalt bezieht;
+- 2. Die abschließende Entscheidung gemäß § 58 EU-BStbG oder
+- 3. das Ergebnis eines Schiedsverfahrens zur Verhinderung einer Doppelbesteuerung nach einer anderen Rechtsgrundlage als dem EU-BStbG.
+(3) Der Bundesminister für Finanzen oder dessen bevollmächtigter Vertreter hat von Amts wegen mit Bescheid das Datum festzustellen, an dem
+- 1. ein Verständigungsverfahren
+  - a) nach dem EU-BStbG oder
+  - b) nach einer anderen Rechtsgrundlage als dem EU-BStbG, sofern sich auf einen dieses im Zeitpunkt der Antragstellung bereits verwirklichten Sachverhalt bezieht;
+- 2. ein schiedsgerichtliches Verfahren nach dem EU-BStbG oder
+- 3. ein Schiedsverfahren zur Verhinderung einer Doppelbesteuerung nach einer anderen Rechtsgrundlage als dem EU-BStbG
+geendet hat, wenn ein Bescheid gemäß Abs. 1 zu diesem Zeitpunkt noch im Rechtsbestand und kein Bescheid gemäß Abs. 2 zu erlassen ist. Im Fall der Z 1 darf der Bescheid frühestens nach Ablauf von 50 Tagen ab dem Tag erlassen werden, der dem Tag folgt, an dem der betroffenen Person bzw. der Person, die ihren Fall unterbreitet hat, mitgeteilt worden ist, dass das Verständigungsverfahren ergebnislos geendet hat. Wurde innerhalb dieser Frist ein Antrag auf Einsetzung eines Schiedsgerichtes gestellt, darf der Bescheid frühestens zu jenem Zeitpunkt erlassen werden, in dem sicher ist, dass kein Schiedsgericht eingesetzt wird.
+(4) Der Bundesminister für Finanzen oder dessen bevollmächtigter Vertreter hat den Bescheid gemäß Abs. 2 von Amts wegen aufzuheben, wenn
+- 1. ihm nach einem schiedsgerichtlichen Verfahren aufgrund des EU-BStbG von der zuständigen Behörde des anderen Mitgliedstaates mitgeteilt worden ist, dass ein zuständiges Gericht dieses Mitgliedstaates die mangelnde Unabhängigkeit einer am schiedsgerichtlichen Verfahren beteiligten unabhängigen Person oder der bzw. des Vorsitzenden erkannt hat (§ 61 Abs. 2 EU-BStbG) oder
+- 2. er innerhalb von sieben Jahren ab der Bekanntgabe (§ 97) des Bescheides davon Kenntnis erlangt, dass ein Staat,
+  - a) mit dem ein Verständigungsverfahren geführt worden ist,
+  - b) der Partei eines schiedsgerichtlichen Verfahrens nach dem EU-BStbG gewesen ist oder
+  - c) der Partei eines Schiedsverfahrens zur Verhinderung einer Doppelbesteuerung nach einer anderen Rechtsgrundlage als dem EU-BStbG gewesen ist,
+sein Besteuerungsrecht nicht endgültig in jenem Umfang ausgeübt hat, von dem der Bundesminister für Finanzen oder dessen bevollmächtigter Vertreter anlässlich der Erlassung des Bescheides gemäß Abs. 2 ausgegangen ist.
+(5) Ist Abs. 1 nicht anwendbar, kann der Bundesminister für Finanzen oder dessen bevollmächtigter Vertreter bei Abgabepflichtigen, die der Abgabenhoheit mehrerer Staaten unterliegen, soweit dies zur Ausgleichung der in- und ausländischen Besteuerung oder zur Erzielung einer den Grundsätzen der Gegenseitigkeit entsprechenden Behandlung erforderlich ist, anordnen, bestimmte Gegenstände der Abgabenerhebung ganz oder teilweise aus der Abgabepflicht auszuscheiden oder ausländische, auf solche Gegenstände entfallende Abgaben ganz oder teilweise auf die inländischen Abgaben anzurechnen. Dies gilt nur für bundesrechtlich geregelte Abgaben, die von Abgabenbehörden des Bundes zu erheben sind.
 
 ## § 48a
 <!-- {"label":"§ 48a","id":"NOR40192197","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
@@ -900,7 +924,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (2) Entscheidungen der Gerichte, durch die privatrechtliche Vorfragen als Hauptfragen entschieden wurden, sind von der Abgabenbehörde im Sinn des Abs. 1 zu beurteilen. Eine Bindung besteht nur insoweit, als in dem gerichtlichen Verfahren, in dem die Entscheidung ergangen ist, bei der Ermittlung des Sachverhaltes von Amts wegen vorzugehen war.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40205335","since":"2019-07-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 118","id":"NOR40215994","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **B. Auskunftsbescheid, Forschungsbestätigung**
 **Auskunftsbescheid**
@@ -937,8 +961,9 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (8) Der Rechtsanspruch (Abs. 7) erlischt insoweit, als sich in Folge der Aufhebung oder Änderung der dem Auskunftsbescheid zugrunde gelegten Abgabenvorschriften die abgabenrechtliche Beurteilung ändert. Die abgabenrechtliche Beurteilung (Abs. 6 lit. b) ist nicht bindend, soweit sie sich zum Nachteil der Partei als nicht richtig erweist.
 (9) Der Auskunftsbescheid kann von Amts wegen oder auf Antrag der Partei aufgehoben oder abgeändert werden, wenn sich der Spruch des Bescheides als nicht richtig erweist. Solche Aufhebungen und Abänderungen dürfen jedoch, außer mit Beschwerdevorentscheidung (§ 262), mit Beschluss (§ 278), mit Erkenntnis (§ 279) oder auf Antrag der Partei, nur dann mit rückwirkender Kraft erfolgen,
 - a) wenn die Voraussetzungen für eine Berichtigung gemäß § 293 vorliegen,
-- b) wenn die Unrichtigkeit des Auskunftsbescheides offensichtlich ist oder
-- c) wenn der Auskunftsbescheid durch eine strafbare Tat herbeigeführt worden ist.
+- b) wenn die Unrichtigkeit des Auskunftsbescheides offensichtlich ist,
+- c) wenn er von einem nachträglich erlassenen Bescheid gemäß § 48 Abs. 2 abgeleitet ist oder
+- d) wenn der Auskunftsbescheid durch eine strafbare Tat herbeigeführt worden ist.
 (10) Antragsteller haben für die Bearbeitung des Antrages (Abs. 1) einen Verwaltungskostenbeitrag zu entrichten. Der Abgabenanspruch (§ 4) entsteht mit Einlangen des Antrages. Der Beitrag beträgt
 - a) 1 500 Euro, hievon abweichend jedoch
 - b) 3 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag von 400 000 Euro überschreiten,
@@ -1808,7 +1833,7 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 - b) als ein Guthaben (§ 215 Abs. 4) auf dem Abgabenkonto bestanden hat.
 
 ## § 205a
-<!-- {"label":"§ 205a","id":"NOR40145070","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 205a","id":"NOR40215995","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Beschwerdezinsen**
 § 205a. (1) Soweit eine bereits entrichtete Abgabenschuldigkeit, deren Höhe unmittelbar oder mittelbar von der Erledigung einer Bescheidbeschwerde abhängt, herabgesetzt wird, sind auf Antrag des Abgabepflichtigen Zinsen für den Zeitraum ab Entrichtung bis zur Bekanntgabe des die Abgabe herabsetzenden Bescheides bzw. Erkenntnisses festzusetzen (Beschwerdezinsen).
@@ -1816,6 +1841,7 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 - a) die Bezeichnung der Bescheidbeschwerde, von deren Erledigung die Abgabenhöhe unmittelbar oder mittelbar abhängt;
 - b) die Bezeichnung des Bescheides bzw. Erkenntnisses, mit dem die entrichtete Abgabenschuldigkeit herabgesetzt wurde;
 - c) die für die Höhe der Bemessungsgrundlage der Zinsen maßgebenden Angaben.
+(2a) Soweit eine bereits entrichtete Abgabenschuldigkeit aufgrund von § 295 Abs. 2a herabgesetzt wird, sind auf Antrag des Abgabepflichtigen Zinsen für den Zeitraum ab Entrichtung bis zur Bekanntgabe des die Abgabe herabsetzenden Bescheides, festzusetzen.
 (3) Zinsen sind nur insoweit festzusetzen, als ein Bescheid in Punkten angefochten wird, in denen er von dem ihm zugrunde liegenden Anbringen abweicht oder ein Bescheid angefochten wird, dem kein Anbringen zugrunde liegt.
 (4) Die Zinsen betragen pro Jahr 2% über dem Basiszinssatz. Zinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen.
 
@@ -1917,13 +1943,14 @@ Stundungszinsen in Höhe von viereinhalb Prozent über dem jeweils geltenden Bas
 (4) Die für Ansuchen um Zahlungserleichterungen geltenden Vorschriften sind auf Bescheidbeschwerden gegen die Abweisung derartiger Ansuchen und auf solche Beschwerden betreffende Vorlageanträge (§ 264) sinngemäß anzuwenden.
 
 ## § 212a
-<!-- {"label":"§ 212a","id":"NOR40145074","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 212a","id":"NOR40215996","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 § 212a. (1) Die Einhebung einer Abgabe, deren Höhe unmittelbar oder mittelbar von der Erledigung einer Bescheidbeschwerde abhängt, ist auf Antrag des Abgabepflichtigen von der Abgabenbehörde insoweit auszusetzen, als eine Nachforderung unmittelbar oder mittelbar auf einen Bescheid, der von einem Anbringen abweicht, oder auf einen Bescheid, dem kein Anbringen zugrunde liegt, zurückzuführen ist, höchstens jedoch im Ausmaß der sich bei einer dem Begehren des Abgabepflichtigen Rechnung tragenden Beschwerdeerledigung ergebenden Herabsetzung der Abgabenschuld. Dies gilt sinngemäß, wenn mit einer Bescheidbeschwerde die Inanspruchnahme für eine Abgabe angefochten wird.
 (2) Die Aussetzung der Einhebung ist nicht zu bewilligen,
 - a) soweit die Beschwerde nach Lage des Falles wenig erfolgversprechend erscheint, oder
 - b) soweit mit der Bescheidbeschwerde ein Bescheid in Punkten angefochten wird, in denen er nicht von einem Anbringen des Abgabepflichtigen abweicht, oder
 - c) wenn das Verhalten des Abgabepflichtigen auf eine Gefährdung der Einbringlichkeit der Abgabe gerichtet ist.
+(2a) Ungeachtet einer nicht erfolgten oder nicht zu bewilligenden Aussetzung der Einhebung gemäß Abs. 1 in Verbindung mit Abs. 2 ist auf Antrag des Abgabepflichtigen die Einhebung der Abgabe in der sich aus dem Bescheid gemäß § 48 Abs. 1 ergebenden Höhe auszusetzen. Dem Antrag ist der Bescheid gemäß § 48 Abs. 1 beizulegen.
 (3) Anträge auf Aussetzung der Einhebung können bis zur Entscheidung über die Bescheidbeschwerde (Abs. 1) gestellt werden. Sie haben die Darstellung der Ermittlung des gemäß Abs. 1 für die Aussetzung in Betracht kommenden Abgabenbetrages zu enthalten. Weicht der vom Abgabepflichtigen ermittelte Abgabenbetrag von dem sich aus Abs. 1 ergebenden nicht wesentlich ab, so steht dies der Bewilligung der Aussetzung im beantragten Ausmaß nicht entgegen.
 (4) Die für Anträge auf Aussetzung der Einhebung geltenden Vorschriften sind auf Bescheidbeschwerden gegen die Abweisung derartiger Anträge und auf solche Beschwerden betreffende Vorlageanträge (§ 264) sinngemäß anzuwenden.
 (5) Die Wirkung einer Aussetzung der Einhebung besteht in einem Zahlungsaufschub. Dieser endet mit Ablauf der Aussetzung oder ihrem Widerruf (§ 294). Der Ablauf der Aussetzung ist anlässlich einer (eines) über die Beschwerde (Abs. 1) ergehenden
@@ -1932,6 +1959,7 @@ Stundungszinsen in Höhe von viereinhalb Prozent über dem jeweils geltenden Bas
 - c) anderen das Beschwerdeverfahren abschließenden Erledigung
 zu verfügen. Die Verfügung des Ablaufes anlässlich des Ergehens einer Beschwerdevorentscheidung schließt eine neuerliche Antragstellung im Fall der Einbringung eines Vorlageantrages nicht aus.
 Wurden dem Abgabepflichtigen für einen Abgabenbetrag sowohl Zahlungserleichterungen (§ 212) als auch eine Aussetzung der Einhebung bewilligt, so tritt bis zum Ablauf der Aussetzung oder ihrem Widerruf der Zahlungsaufschub auf Grund der Aussetzung ein.
+(5a) Der Ablauf der nach Abs. 2a bewilligten Aussetzung der Einhebung ist anlässlich des Bescheides gemäß § 48 Abs. 2 oder 3 zu verfügen.
 (6) Wurde eine Abgabenschuldigkeit durch die Verwendung von sonstigen Gutschriften (§ 213 Abs. 1) oder Guthaben (§ 215 Abs. 4) gänzlich oder teilweise getilgt, so sind, falls dies beantragt wurde, die getilgten Beträge in die Bewilligung der Aussetzung der Einhebung einzubeziehen, wenn die Tilgung
 - a) vor Fälligkeit der Abgabenschuldigkeit oder
 - b) vor Ablauf einer sonst für ihre Entrichtung gemäß § 210 Abs. 2 zustehenden Frist oder
@@ -1939,12 +1967,12 @@ Wurden dem Abgabepflichtigen für einen Abgabenbetrag sowohl Zahlungserleichteru
 - d) nach Einbringen des Antrages auf Aussetzung oder
 - e) innerhalb eines Monats vor Ablauf der Frist des Abs. 7
 erfolgte.
-(7) Für die Entrichtung einer Abgabe, deren Einhebung ausgesetzt wurde, steht dem Abgabepflichtigen eine Frist bis zum Ablauf eines Monats ab Bekanntgabe des Bescheides über den Ablauf der Aussetzung (Abs. 5) oder eines die Aussetzung betreffenden Bescheides gemäß § 294 zu. Soweit einem vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des § 212 Abs. 2 zweiter Satz eingebrachten Antrag auf Aussetzung der Einhebung nicht stattgegeben wird, steht dem Abgabepflichtigen für die Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe des den Antrag erledigenden Bescheides zu.
+(7) Für die Entrichtung einer Abgabe, deren Einhebung ausgesetzt wurde, steht dem Abgabepflichtigen eine Frist bis zum Ablauf eines Monats ab Bekanntgabe des Bescheides über den Ablauf der Aussetzung (Abs. 5 oder 5a) oder eines die Aussetzung betreffenden Bescheides gemäß § 294 zu. Soweit einem vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des § 212 Abs. 2 zweiter Satz eingebrachten Antrag auf Aussetzung der Einhebung nicht stattgegeben wird, steht dem Abgabepflichtigen für die Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe des den Antrag erledigenden Bescheides zu.
 (8) Zur Entrichtung oder Tilgung von Abgabenschuldigkeiten, deren Einhebung ausgesetzt ist, dürfen Zahlungen, sonstige Gutschriften (§ 213 Abs. 1) sowie Guthaben (§ 215 Abs. 4) nur auf Verlangen des Abgabepflichtigen verwendet werden. Hiebei ist § 214 Abs. 4 sinngemäß anzuwenden, wenn bei Bekanntgabe des Verwendungszweckes auf den Umstand der Aussetzung der Einhebung der zu entrichtenden oder zu tilgenden Abgabenschuldigkeit ausdrücklich hingewiesen wurde.
 (9) Für Abgabenschuldigkeiten sind
 - a) solange auf Grund eines Antrages auf Aussetzung der Einhebung, über den noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden (§ 230 Abs. 6) oder
 - b) soweit infolge einer Aussetzung der Einhebung ein Zahlungsaufschub eintritt,
-Aussetzungszinsen in Höhe von zwei Prozent über dem jeweils geltenden Basiszinssatz pro Jahr zu entrichten. Aussetzungszinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Aussetzungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen. Wird einem Antrag auf Aussetzung der Einhebung nicht stattgegeben, so sind Aussetzungszinsen vor der Erlassung des diesen Antrag erledigenden Bescheides nicht festzusetzen. Im Fall der Bewilligung der Aussetzung der Einhebung sind Aussetzungszinsen vor der Verfügung des Ablaufes (Abs. 5) oder des Widerrufes der Aussetzung nicht festzusetzen.
+Aussetzungszinsen in Höhe von zwei Prozent über dem jeweils geltenden Basiszinssatz pro Jahr zu entrichten. Aussetzungszinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Aussetzungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen. Wird einem Antrag auf Aussetzung der Einhebung nicht stattgegeben, so sind Aussetzungszinsen vor der Erlassung des diesen Antrag erledigenden Bescheides nicht festzusetzen. Im Fall der Bewilligung der Aussetzung der Einhebung sind Aussetzungszinsen vor der Verfügung des Ablaufes (Abs. 5 oder 5a) oder des Widerrufes der Aussetzung nicht festzusetzen.
 
 ## § 212b
 <!-- {"label":"§ 212b","id":"NOR40161287","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
@@ -2115,7 +2143,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 (3) Die Ausstellung der Bescheinigung obliegt dem Finanzamt, das für die Erhebung der Einkommensteuer oder Körperschaftsteuer des Abgabepflichtigen oder, wenn dieser eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit ist, das für die Feststellung der Einkünfte (§ 188) zuständig ist.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR40032008","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 230","id":"NOR40215997","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **2. Hemmung der Einbringung.**
 § 230. (1) Wenn eine vollstreckbar gewordene Abgabenschuldigkeit gemäß § 227 eingemahnt werden muß, dürfen Einbringungsmaßnahmen erst nach ungenütztem Ablauf der Mahnfrist, bei Einziehung durch Postauftrag erst zwei Wochen nach Absendung des Postauftrages oder bei früherem Rücklangen des nicht eingelösten Postauftrages eingeleitet werden. Ferner dürfen, wenn die Abgabenbehörde eine Abgabenschuldigkeit einmahnt, ohne daß dies erforderlich gewesen wäre, innerhalb der Mahnfrist Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden.
@@ -2123,7 +2151,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 (3) Wurde ein Ansuchen um Zahlungserleichterungen (§ 212 Abs. 1) vor dem Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des § 212 Abs. 2 zweiter Satz eingebracht, so dürfen Einbringungsmaßnahmen bis zur Erledigung des Ansuchens nicht eingeleitet werden; dies gilt nicht, wenn es sich bei der Zahlungsfrist um eine Nachfrist gemäß § 212 Abs. 3 erster oder zweiter Satz handelt.
 (4) Wurde ein Ansuchen um Zahlungserleichterungen nach dem im Abs. 3 bezeichneten Zeitpunkt eingebracht, so kann die Abgabenbehörde dem Ansuchen aufschiebende Wirkung hinsichtlich der Maßnahmen zur Einbringung zuerkennen; das gleiche gilt für einen Antrag gemäß § 214 Abs. 5.
 (5) Wurden Zahlungserleichterungen bewilligt, so dürfen Einbringungsmaßnahmen während der Dauer des Zahlungsaufschubes weder eingeleitet noch fortgesetzt werden. Erlischt eine bewilligte Zahlungserleichterung infolge Nichteinhaltung eines Zahlungstermines oder infolge Nichterfüllung einer in den Bewilligungsbescheid aufgenommenen Bedingung (Terminverlust), so sind Einbringungsmaßnahmen hinsichtlich der gesamten vom Terminverlust betroffenen Abgabenschuld zulässig. Ist ein Terminverlust auf andere Gründe als die Nichteinhaltung eines in der Bewilligung von Zahlungserleichterungen vorgesehenen Zahlungstermines zurückzuführen, so darf ein Rückstandsausweis frühestens zwei Wochen nach Verständigung des Abgabepflichtigen vom Eintritt des Terminverlustes ausgestellt werden.
-(6) Wurde ein Antrag auf Aussetzung der Einhebung gestellt, so dürfen Einbringungsmaßnahmen hinsichtlich der davon nach Maßgabe des § 212 a Abs. 1, 2 lit. b und 3 letzter Satz betroffenen Abgaben bis zu seiner Erledigung weder eingeleitet noch fortgesetzt werden.
+(6) Wurde ein Antrag auf Aussetzung der Einhebung gestellt, so dürfen Einbringungsmaßnahmen hinsichtlich der davon nach Maßgabe des § 212 a Abs. 1, 2 lit. b, 2a und 3 letzter Satz betroffenen Abgaben bis zu seiner Erledigung weder eingeleitet noch fortgesetzt werden.
 (7) Kommen während der Zeit, in der gemäß Abs. 1 bis 6 Einbringungsmaßnahmen nicht eingeleitet oder fortgesetzt werden dürfen Umstände hervor die die Einbringung einer Abgabe gefährden oder zu erschweren drohen, so dürfen Einbringungsmaßnahmen durchgeführt werden, wenn spätestens bei Vornahme der Vollstreckungshandlung ein Bescheid zugestellt wird, der die Gründe der Gefährdung oder Erschwerung der Einbringung anzugeben hat (Vollstreckungsbescheid). Mit der Zustellung dieses Bescheides treten bewilligte Zahlungserleichterungen außer Kraft.
 
 ## § 231
@@ -2465,12 +2493,18 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 § 270. Auf neue Tatsachen, Beweise und Anträge, die der Abgabenbehörde im Laufe des Beschwerdeverfahrens zur Kenntnis gelangen, ist von der Abgabenbehörde Bedacht zu nehmen, auch wenn dadurch das Beschwerdebegehren geändert oder ergänzt wird. Dies gilt sinngemäß für dem Verwaltungsgericht durch eine Partei oder sonst zur Kenntnis gelangte Umstände.
 
 ## § 271
-<!-- {"label":"§ 271","id":"NOR40145105","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 271","id":"NOR40215998","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **16. Aussetzung der Entscheidung**
 § 271. (1) Ist wegen einer gleichen oder ähnlichen Rechtsfrage eine Beschwerde anhängig oder schwebt sonst vor einem Gericht oder einer Verwaltungsbehörde ein Verfahren, dessen Ausgang von wesentlicher Bedeutung für die Entscheidung über die Beschwerde ist, so kann die Entscheidung über diese unter Mitteilung der hiefür maßgebenden Gründe ausgesetzt werden, sofern nicht überwiegende Interessen der Partei (§ 78) entgegenstehen. Dies hat vor Vorlage der Beschwerde durch Bescheid der Abgabenbehörde, nach Vorlage der Beschwerde durch Beschluss des Verwaltungsgerichtes zu erfolgen.
 (2) Nach rechtskräftiger Beendigung des Verfahrens, das Anlass zur Aussetzung gemäß Abs. 1 gegeben hat, ist das ausgesetzte Beschwerdeverfahren von Amts wegen fortzusetzen.
-(3) Von der Abgabenbehörde erlassene Aussetzungsbescheide verlieren ihre Wirksamkeit, sobald die Partei (§ 78) die Fortsetzung des Beschwerdeverfahrens beantragt.
+(3) Von der Abgabenbehörde erlassene Aussetzungsbescheide gemäß Abs. 1 verlieren ihre Wirksamkeit, sobald die Partei (§ 78) die Fortsetzung des Beschwerdeverfahrens beantragt.
+
+## § 271a
+<!-- {"label":"§ 271a","id":"NOR40216001","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
+
+§ 271a. (1) Wurde wegen einer Rechtsfrage, die einer Streitfrage im Sinne des § 3 Abs. 1 Z 6 EU-BStbG gleicht oder dieser ähnlich ist, eine Streitbeilegungsbeschwerde im Sinne des § 8 EU-BStbG eingebracht, ist auf Antrag des Abgabepflichtigen das Bescheidbeschwerdeverfahren, in dem über diese Rechtsfrage zu entscheiden ist, auszusetzen. Dies hat vor Vorlage der Bescheidbeschwerde durch Bescheid der Abgabenbehörde, nach Vorlage der Bescheidbeschwerde durch Beschluss des Verwaltungsgerichtes zu erfolgen.
+(2) Mit Rechtskraft des Bescheides gemäß § 48 Abs. 2 oder 3 ist das ausgesetzte Bescheidbeschwerdeverfahren von Amts wegen fortzusetzen.
 
 ## § 272
 <!-- {"label":"§ 272","id":"NOR40189979","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
@@ -2765,14 +2799,15 @@ zugestellt wurde, von neuem zu laufen.
 (4) Die Entscheidung über Änderungen und Zurücknahmen nach Abs. 1 und 2 steht der Abgabenbehörde zu, die für die Erlassung des zu ändernden bzw. zurückzunehmenden Bescheides zuständig war oder vor Übergang der Zuständigkeit als Folge einer Bescheidbeschwerde oder einer Säumnisbeschwerde (§ 284 Abs. 3) zuständig gewesen wäre. Ist die diesbezügliche Zuständigkeit auf eine andere Abgabenbehörde übergegangen, so steht die Entscheidung der zuletzt zuständig gewordenen Abgabenbehörde zu.
 
 ## § 295
-<!-- {"label":"§ 295","id":"NOR40149208","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 295","id":"NOR40215999","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 § 295. (1) Ist ein Bescheid von einem Feststellungsbescheid abzuleiten, so ist er ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, im Fall der nachträglichen Abänderung, Aufhebung oder Erlassung des Feststellungsbescheides von Amts wegen durch einen neuen Bescheid zu ersetzen oder, wenn die Voraussetzungen für die Erlassung des abgeleiteten Bescheides nicht mehr vorliegen, aufzuheben. Mit der Änderung oder Aufhebung des abgeleiteten Bescheides kann gewartet werden, bis die Abänderung oder Aufhebung des Feststellungsbescheides oder der nachträglich erlassene Feststellungsbescheid rechtskräftig geworden ist.
 (2) Ist ein Bescheid von einem Abgaben-, Meß-, Zerlegungs- oder Zuteilungsbescheid abzuleiten, so gilt Abs. 1 sinngemäß.
+(2a) Ist ein Bescheid von einem Bescheid gemäß § 48 Abs. 2 oder 4 abzuleiten, ist er ungeachtet des Eintritts der Rechtskraft oder der Verjährung im Fall der nachträglichen Erlassung oder Aufhebung des Bescheides von Amts wegen aufzuheben oder insoweit abzuändern, als der Bescheid sich auf den Spruch des abgeleiteten Bescheides auswirkt.
 (3) Ein Bescheid ist ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, auch ansonsten zu ändern oder aufzuheben, wenn der Spruch dieses Bescheides anders hätte lauten müssen oder dieser Bescheid nicht hätte ergehen dürfen, wäre bei seiner Erlassung ein anderer Bescheid bereits abgeändert, aufgehoben oder erlassen gewesen. Mit der Änderung oder Aufhebung des Bescheides kann gewartet werden, bis die Abänderung oder Aufhebung des anderen Bescheides oder der nachträglich erlassene andere Bescheid rechtskräftig geworden ist.
 (4) Wird eine Bescheidbeschwerde, die gegen ein Dokument, das Form und Inhalt eines
-- - Feststellungsbescheides (§ 188) oder eines
-- - Bescheides, wonach eine solche Feststellung zu unterbleiben hat,
+- – Feststellungsbescheides (§ 188) oder eines
+- – Bescheides, wonach eine solche Feststellung zu unterbleiben hat,
 gerichtet ist, als nicht zulässig zurückgewiesen, weil das Dokument kein Bescheid ist, so sind auf das Dokument gestützte Änderungsbescheide (Abs. 1) auf Antrag der Partei (§ 78) aufzuheben. Der Antrag ist vor Ablauf der für Wiederaufnahmsanträge nach § 304 maßgeblichen Frist zu stellen.
 (5) Die Entscheidung über Aufhebungen und Änderungen nach den Abs. 1 bis 3 steht der Abgabenbehörde zu, die für die Erlassung des aufzuhebenden bzw. zu ändernden Bescheides zuständig war oder vor Übergang der Zuständigkeit als Folge einer Bescheidbeschwerde oder einer Säumnisbeschwerde (§ 284 Abs. 3) zuständig gewesen wäre. Ist die diesbezügliche Zuständigkeit auf eine andere Abgabenbehörde übergegangen, so steht die Entscheidung der zuletzt zuständig gewordenen Abgabenbehörde zu.
 
