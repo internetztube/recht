@@ -43,7 +43,7 @@ language_status: "official"
 § 4. Unter den in den §§ 5 bis 10 genannten Schulen sind öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Schulen zu verstehen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40138393","since":"2012-09-02","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40212186","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Schulbesuch in den einzelnen Schuljahren**
 § 5. (1) Die allgemeine Schulpflicht ist durch den Besuch von allgemein bildenden Pflichtschulen sowie von mittleren oder höheren Schulen (einschließlich der land- und forstwirtschaftlichen Fachschulen und der höheren land- und forstwirtschaftlichen Lehranstalten) zu erfüllen.
@@ -52,7 +52,7 @@ language_status: "official"
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 20/2006)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40216862","since":"2019-08-01","amended_by":"BGBl. I Nr. 86/2019"} -->
+<!-- {"label":"§ 6","id":"NOR40216861","since":"2019-09-01","amended_by":"BGBl. I Nr. 86/2019"} -->
 
 **Aufnahme in die Volksschule zu Beginn der Schulpflicht**
 § 6. (1) Die schulpflichtig gewordenen Kinder sind von ihren Eltern oder sonstigen Erziehungsberechtigten zur Schülereinschreibung bei jener Volksschule anzumelden, die sie besuchen sollen. Hiebei sind die Kinder persönlich vorzustellen.
@@ -86,7 +86,7 @@ zu erfolgen. Die Aufnahme schulpflichtiger, jedoch auch gemäß Abs. 2b Z 2 nich
 (11) Im Falle des Widerrufes der vorzeitigen Aufnahme bzw. im Falle des Abmeldens vom Besuch der 1. Schulstufe (Abs. 8) können die Eltern oder sonstigen Erziehungsberechtigten das Kind zum Besuch der Vorschulstufe anmelden. Die Anmeldung ist beim Leiter der Volksschule, an der das Kind die Vorschulstufe besuchen soll, vorzunehmen. Die Dauer des Besuches der Vorschulstufe ist in die Dauer der allgemeinen Schulpflicht nur einzurechnen, wenn während der allgemeinen Schulpflicht die 9. Schulstufe erfolgreich abgeschlossen wird.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40212187","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40212194","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Schulbesuch bei sonderpädagogischem Förderbedarf**
 § 8. (1) Auf Antrag oder von Amts wegen hat die Bildungsdirektion mit Bescheid den sonderpädagogischen Förderbedarf für ein Kind festzustellen, sofern dieses infolge einer Behinderung dem Unterricht in der Volksschule, Hauptschule, Neuen Mittelschule oder Polytechnischen Schule ohne sonderpädagogische Förderung nicht zu folgen vermag. Unter Behinderung ist die Auswirkung einer nicht nur vorübergehenden körperlichen, geistigen oder psychischen Funktionsbeeinträchtigung oder Beeinträchtigung der Sinnesfunktionen zu verstehen, die geeignet ist, die Teilhabe am Unterricht zu erschweren. Als nicht nur vorübergehend gilt ein Zeitraum von mehr als voraussichtlich sechs Monaten. Im Zuge der Feststellung des sonderpädagogischen Förderbedarfs ist auszusprechen, welche Sonderschule für den Besuch durch das Kind in Betracht kommt oder, wenn die Eltern oder sonstigen Erziehungsberechtigten es verlangen, welche allgemeine Schule in Betracht kommt. Unter Bedachtnahme auf diese Feststellung hat die Bildungsdirektion festzulegen, ob und in welchem Ausmaß der Schüler oder die Schülerin nach dem Lehrplan der Sonderschule oder einer anderen Schulart zu unterrichten ist. Bei dieser Feststellung ist anzustreben, dass der Schüler oder die Schülerin die für ihn oder sie bestmögliche Förderung erhält.
@@ -96,14 +96,14 @@ zu erfolgen. Die Aufnahme schulpflichtiger, jedoch auch gemäß Abs. 2b Z 2 nich
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 75/2013)
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40203795","since":"2019-01-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 8a","id":"NOR40212188","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 § 8a. (1) Schulpflichtige Kinder mit sonderpädagogischem Förderbedarf (§ 8 Abs. 1) sind berechtigt, die allgemeine Schulpflicht entweder in einer für sie geeigneten Sonderschule oder Sonderschulklasse oder in einer den sonderpädagogischen Förderbedarf erfüllenden Volksschule, Hauptschule, Neuen Mittelschule, Polytechnischen Schule, Unterstufe einer allgemein bildenden höheren Schule oder einjährigen Fachschule für wirtschaftliche Berufe zu erfüllen, soweit solche Schulen (Klassen) vorhanden sind und der Schulweg den Kindern zumutbar oder der Schulbesuch auf Grund der mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten des Kindes erfolgten Unterbringung in einem der Schule angegliederten oder sonst geeigneten Schülerheim möglich ist.
 (2) Die Bildungsdirektion hat anläßlich der Feststellung des sonderpädagogischen Förderbedarfs sowie bei einem Übertritt in eine Sekundarschule die Eltern oder sonstigen Erziehungsberechtigten über die hinsichtlich der Behinderung bestehenden Fördermöglichkeiten in Sonderschulen und allgemeinen Schulen und den jeweils zweckmäßigsten Schulbesuch zu beraten. Wünschen die Eltern oder sonstigen Erziehungsberechtigten die Aufnahme in eine Volksschule, Hauptschule, Neue Mittelschule, Polytechnische Schule, Unterstufe einer allgemein bildenden höheren Schule oder einjährige Fachschule für wirtschaftliche Berufe, so hat die Bildungsdirektion zu informieren, an welcher nächstgelegenen allgemeinen Schule dem sonderpädagogischen Förderbedarf entsprochen werden kann.
 (3) Wünschen die Eltern oder sonstigen Erziehungsberechtigten die Aufnahme des Kindes in eine Volksschule, Hauptschule, Neue Mittelschule, Polytechnische Schule, Unterstufe einer allgemein bildenden höheren Schule oder einjährige Fachschule für wirtschaftliche Berufe und bestehen keine entsprechenden Fördermöglichkeiten an einer derartigen Schule, welche das Kind bei einem ihm zumutbaren Schulweg erreichen kann, so hat die Bildungsdirektion unter Bedachtnahme auf die Gegebenheiten im Rahmen ihrer Zuständigkeiten Maßnahmen zur Ermöglichung des Besuches der gewünschten Schulart zu ergreifen oder, falls es sich um Zentrallehranstalten (§ 1 Abs. 3 des Bildungsdirektionen-Einrichtungsgesetzes) handelt, beim Bundesminister für Bildung, Wissenschaft und Forschung die Durchführung der entsprechenden Maßnahmen zu beantragen.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40182240","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 8b","id":"NOR40212189","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 § 8b. Schulpflichtige Kinder mit sonderpädagogischem Förderbedarf, die keine Volksschule, Hauptschule, Neue Mittelschule, Polytechnische Schule, Unterstufe einer allgemein bildenden höheren Schule oder einjährige Fachschule für wirtschaftliche Berufe gemäß § 8a besuchen, haben ihre allgemeine Schulpflicht in einer der Behinderung entsprechenden Sonderschule oder Sonderschulklasse zu erfüllen. Abschnitt C bleibt davon unberührt.
 
@@ -162,15 +162,31 @@ zu erfolgen. Die Aufnahme schulpflichtiger, jedoch auch gemäß Abs. 2b Z 2 nich
 (3) Befreiungen gemäß Abs. 1 sind von der Bildungsdirektion mit Bescheid auszusprechen. Gemäß § 15 in der Fassung vor der Novelle BGBl. I Nr. 20/2006 erfolgte Befreiungen von der allgemeinen Schulpflicht wegen Schulunfähigkeit gelten für die festgestellte Dauer der Befreiung von der allgemeinen Schulpflicht als Befreiungen im Sinne des Abs. 1.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40163133","since":"2014-08-01","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 16","id":"NOR40203800","since":"2019-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
-**E. Feststellung der Schulpflichtigen**
-**Schulpflichtmatrik**
-§ 16. (1) Zur Ermittlung der der allgemeinen Schulpflicht unterliegenden Kinder ist von den Ortsgemeinden ein Verzeichnis der in ihrem Gebiet wohnenden schulpflichtigen Kinder (Schulpflichtmatrik) zu führen.
-(2) Die Schulleitungen haben den Schuleintritt und den Schulaustritt jedes schulpflichtigen Kindes der Ortsgemeinde, in deren Schulpflichtmatrik das Kind geführt wird, anzuzeigen.
-(3) Die Führung der Schulpflichtmatrik unterliegt der Aufsicht des Landesschulrates, der im besonderen darüber zu wachen hat, daß alle schulpflichtigen und alle gemäß § 15 vom Schulbesuch befreiten Kinder erfaßt werden und die schulpflichtigen Kinder ihre Schulpflicht erfüllen.
-(4) Die näheren Vorschriften über die Einrichtung, die Art der Führung und den Umfang der Schulpflichtmatrik hat der Landesschulrat nach den örtlichen Erfordernissen durch Verordnung nach Anhören der Landesregierung festzusetzen. Hiebei kann die Führung der Schulpflichtmatrik mit Hilfe der automationsunterstützten Datenverarbeitung nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit vorgesehen werden. Im Wege der automationsunterstützten Datenverarbeitung dürfen alle zur Erfassung der schulpflichtigen Kinder und Überwachung der Einhaltung der allgemeinen Schulpflicht erforderlichen Daten ermittelt und verarbeitet werden.
-(5) Sofern in einem Bundesland die Gewähr für die Erfassung der schulpflichtigen Kinder auf eine andere Art gegeben ist, kann der Landesschulrat nach Anhören der Landesregierung durch Verordnung von der Verpflichtung der Ortsgemeinden zur Führung der Schulpflichtmatrik absehen.
+**E. Erfüllung der allgemeinen Schulpflicht**
+**Feststellung der Erfüllung der allgemeinen Schulpflicht**
+§ 16. (1) Zur Überprüfung der Erfüllung der allgemeinen Schulpflicht haben die Leiterinnen und Leiter von Bildungseinrichtungen gemäß § 2 Abs. 1 Z 1 lit. a, b, c, e, f, g und h des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, zu den mit Verordnung gemäß § 6 Abs. 2 des Bildungsdokumentationsgesetzes festgelegten Stichtagen der Bundesrechenzentrum GmbH (BRZ) als Auftragsverarbeiter der Bildungsdirektionen im Sinne des Art. 4 Z 8 der Datenschutz-Grundverordnung nachstehend genannte personenbezogene Daten jener Schülerinnen und Schüler, die bis einschließlich der 10. Schulstufe eine zur Erfüllung der allgemeinen Schulpflicht geeignete Schule besuchen, automationsunterstützt zu übermitteln:
+- 1. Die Namen (Vor- und Familiennamen),
+- 2. das Geburtsdatum,
+- 3. das Geschlecht,
+- 4. die Anschrift am Heimatort und, sofern zusätzlich vorhanden, des der Bildungseinrichtung nächst gelegenen Wohnsitzes (Zustelladresse) entsprechend den Angaben der Erziehungsberechtigten bzw. des Schülers,
+- 5. das erste Jahr der allgemeinen Schulpflicht,
+- 6. das Beginndatum der jeweiligen Ausbildung,
+- 7. die Schulkennzahl und
+- 8. sofern vorhanden, das bereichsspezifische Personenkennzeichen „BF“ – Bildung und Forschung.
+Die Eltern oder sonstigen Erziehungsberechtigten haben den Besuch einer Schule gemäß § 12 Abs. 1 Z 1 der örtlich zuständigen Bildungsdirektion bis spätestens 30. September jedes Jahres unter Angabe der Daten gemäß Z 1 bis 4 bekannt zu geben.
+(2) Die Bildungsdirektion hat ergänzend die Daten gemäß Abs. 1 Z 1 bis 4 hinsichtlich jener Schulpflichtigen, die ihre Schulpflicht gemäß § 11, § 12 Abs. 1 Z 1 oder § 13 erfüllen oder die gemäß § 15 für die voraussichtliche Dauer von mehr als einem Semester vom Schulbesuch befreit wurden, automationsunterstützt der BRZ zu übermitteln.
+(3) Zusätzlich hat die Bildungsdirektion die Daten gemäß Abs. 1 Z 1 bis 5 hinsichtlich jener Personen, die sich zum Stichtag des 1. September im siebenten bis 16. Lebensjahr befinden und deren allgemeine Schulpflicht gemäß § 2 Abs. 2 letzter Satz ein Jahr später beginnt, automationsunterstützt der BRZ zu übermitteln.
+(4) Die BRZ ist ermächtigt, bei der Stammzahlenregisterbehörde die Ausstattung dieser Datenbestände gemäß Abs. 1 bis 3 mit dem bereichsspezifischen Personenkennzeichen „BF“ – Bildung und Forschung – durchzuführen. Kann in Bezug auf einen Datensatz kein bPK berechnet werden, ist die BRZ ermächtigt, diesen Datensatz an jene Bildungsdirektion zu übermitteln, die ihr den Datensatz übermittelt hat bzw. in deren Zuständigkeitsbereich die Übermittlung gemäß Abs. 1 erfolgt ist. Diese Bildungsdirektion hat den Datensatz zu überprüfen und, sofern eine Berichtigung möglich ist, den berichtigten Datensatz an die BRZ zu übermitteln. Die BRZ ist ermächtigt, jene Datensätze, zu denen das bPK „BF“ berechnet wurde, an die jeweilige Bildungsdirektion zu übermitteln.
+(5) Der Bundesminister oder die Bundesministerin für Inneres hat gemäß § 16a Abs. 3 des Meldegesetzes 1991, BGBl. Nr. 9/1992, (MeldeG) aus dem Datenbestand des Zentralen Melderegisters (ZMR) der BRZ als Auftragsverarbeiter jährlich bis 10. Oktober einen Datenauszug zu übermitteln, der für alle in Österreich angemeldeten Personen, die sich zum Stichtag des 1. September im siebenten bis 15. Lebensjahr befinden, folgende Informationen enthält: Familienname, Vornamen, Geburtsdatum, Geschlecht, verschlüsseltes bereichsspezifisches Personenkennzeichen „BF“ Bildung und Forschung, verschlüsseltes bereichsspezifisches Personenkennzeichen „ZP“ sowie Adressdaten des Hauptwohnsitzes und allfälliger weiterer Wohnsitze.
+(6) Durch automationsunterstützten Abgleich der Daten gemäß Abs. 1 und 2 einerseits sowie gemäß Abs. 5 andererseits werden zum Stichtag 1. Oktober des betreffenden Jahres jene Personen festgestellt, die zwar vom Datensatz gemäß Abs. 5, nicht jedoch von den gemäß Abs. 1 und 2 übermittelten Datensätzen erfasst sind. Ergänzend werden die Personen gemäß Abs. 3 in diesen Datenabgleich einbezogen, und zwar im Fall der Personen im siebenten Lebensjahr auf Seiten der Datenmeldungen gemäß Abs. 1 und 2 und im Fall der Personen im 16. Lebensjahr auf Seiten der Datenmeldungen gemäß Abs. 5. Alle anderen personenbezogenen Datensätze, nämlich sowohl
+- 1. von in den Datenmeldungen gemäß Abs. 1 und 2 sowie in den gemäß Abs. 5 übermittelten Daten erfassten Personen,
+- 2. von in den Datenmeldungen gemäß Abs. 1 und 2 sowie in den gemäß Abs. 3 übermittelten Daten erfassten Personen und
+- 3. von ausschließlich in den Datenmeldungen gemäß Abs. 1 und 2 erfassten Personen
+sind unverzüglich nach erfolgtem Datenabgleich und beendeter Datenauswertung zu löschen.
+(7) Hinsichtlich der verbleibenden, nur von den gemäß Abs. 5 übermittelten Datensätzen erfassten Personen haben die Bildungsdirektionen in ihrem örtlichen Wirkungsbereich Vorkehrungen zu treffen, die nach Möglichkeit zur Erfüllung der Schulpflicht durch die betroffenen Personen führen. Ist dies binnen angemessener, höchstens zweiwöchiger Frist nicht möglich, so ist gemäß § 24 Abs. 4 bei der Bezirksverwaltungsbehörde Strafanzeige zu erstatten. Unverzüglich nach Feststellung der Erfüllung der Schulpflicht oder nach Erstattung der Strafanzeige, spätestens mit Ende des Kalenderjahres, sind auch diese Datensätze zu löschen.
+(8) Die Spezifizierung der in Abs. 1 genannten Informationen einschließlich der Festlegung der Übermittlungsformate hat durch Verordnung des zuständigen Bundesministers oder der zuständigen Bundesministerin zu erfolgen. § 8 Abs. 2 des Bildungsdokumentationsgesetzes findet hinsichtlich der Datensicherheitsbestimmungen Anwendung.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12121415","since":"1985-02-22"} -->
@@ -180,7 +196,7 @@ zu erfolgen. Die Aufnahme schulpflichtiger, jedoch auch gemäß Abs. 2b Z 2 nich
 § 17. Kinder, die sich in Österreich nur vorübergehend aufhalten, sind unter den gleichen sonstigen Voraussetzungen, wie sie für Schulpflichtige vorgesehen sind, zum Schulbesuch berechtigt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40212273","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40212190","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Weiterbesuch der allgemein bildenden Pflichtschule im 9. und in einem freiwilligen 10. Schuljahr**
 § 18. (1) Schüler der Volksschuloberstufe, der Hauptschule und der Neuen Mittelschule, die im 8. Jahr der allgemeinen Schulpflicht eine oder mehrere Stufen der besuchten Schule nicht erfolgreich abgeschlossen haben, sind berechtigt, im 9. und in einem freiwilligen 10. Schuljahr die besuchte Schule weiter zu besuchen oder die Polytechnische Schule zu besuchen. Gleiches gilt für Kinder mit sonderpädagogischem Förderbedarf, die gemäß § 8a Abs. 1 eine allgemeine Pflichtschule besuchen.
@@ -372,7 +388,7 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 (25) § 6 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2019 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40203807","since":"2019-01-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40203806","since":"2019-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 § 31. (1) Soweit Verordnungen auf Grund dieses Bundesgesetzes vom Bundesminister für Bildung, Wissenschaft und Forschung erlassen werden, hat er vorher die Bildungsdirektionen anzuhören. Bei der Erlassung von Verordnungen betreffend die Berufsschulpflicht und den Besuch der Berufsschule hat er im Einvernehmen mit dem Bundesminister für Digitalisierung und Wirtschaftsstandort vorzugehen.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist, soweit nachstehend nicht anderes angeordnet wird, der Bundesminister für Bildung, Wissenschaft und Forschung, hinsichtlich des Abs. 1 zweiter Satz jedoch im Einvernehmen mit dem Bundesminister für Digitalisierung und Wirtschaftsstandort betraut. Mit der Vollziehung des § 24 Abs. 4 ist der Bundesminister für Finanzen betraut.
