@@ -46,7 +46,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (14) § 20c VBG ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 8 Abs. 8 steht hinsichtlich der Heranziehung einer Landesvertragslehrperson zur anteiligen Supplierverpflichtung (gemäß § 24 Abs. 4) § 20c Abs. 3 VBG nicht entgegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40205847","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40205856","since":"2019-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Zuordnung**
 § 3. (1) Für Landesvertragslehrpersonen im Pädagogischen Dienst ist die Entlohnungsgruppe pd vorgesehen.
@@ -74,6 +74,26 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 § 4. (1) Das Dienstverhältnis gilt auch dann auf bestimmte Zeit eingegangen (§ 4 Abs. 3 VBG), wenn es von vornherein auf Unterrichtsperioden (zB Schuljahr, Semester) abgestellt ist.
 (2) Das Dienstverhältnis ist jedenfalls auf die Zeit der Absolvierung der Induktionsphase (§ 5) und im Fall des § 3 Abs. 11 auf die Zeit der Ausbildungsphase (§ 7) befristet.
 (3) § 4 Abs. 4 VBG ist nicht anzuwenden. Übersteigt die Dauer eines oder mehrerer mit einer Landesvertragslehrperson eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis, soweit nicht § 5 Abs. 7 letzter Satz entgegensteht.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40205848","since":"2019-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Induktionsphase**
+§ 5. (1) Die Induktionsphase dient der berufsbegleitenden Einführung in das Lehramt. Die Landesvertragslehrperson in der Induktionsphase ist durch eine Mentorin oder einen Mentor zu begleiten.
+(2) Die Zuweisung der Landesvertragslehrperson in der Induktionsphase zu einer Mentorin oder einem Mentor hat durch die landesgesetzlich vorgesehene Stelle (Personalstelle) zu erfolgen. Ist die Mentorin oder der Mentor mehr als einen Monat vom Dienst abwesend, kann die Personalstelle die Landesvertragslehrperson in der Induktionsphase (vorübergehend) einer anderen Mentorin oder einem anderen Mentor zuweisen.
+(3) Die Landesvertragslehrperson in der Induktionsphase hat mit der Mentorin oder dem Mentor zusammenzuarbeiten und ihre Tätigkeit den Vorgaben entsprechend auszurichten. Sie hat den Unterricht anderer Lehrkräfte nach Möglichkeit zu beobachten und im Rahmen ihrer Fortbildung spezielle Induktionslehrveranstaltungen an der Pädagogischen Hochschule oder an der Universität zu besuchen.
+(4) Die Induktionsphase beginnt mit dem Dienstantritt und endet nach zwölf Monaten. Hat das Dienstverhältnis der Landesvertragslehrperson wegen einer bloß befristeten Verwendung vor Ablauf dieses Zeitraumes geendet, wird die Induktionsphase bei neuerlicher Begründung eines Dienstverhältnisses als Landesvertragslehrperson fortgesetzt.
+(5) Die Schulleiterin oder der Schulleiter hat aufgrund des Gutachtens der Mentorin oder des Mentors sowie aufgrund eigener Wahrnehmungen über den Verwendungserfolg der Landesvertragslehrperson in der Induktionsphase der Personalstelle bis spätestens zwei Monate vor Ablauf der Induktionsphase schriftlich zu berichten. Der Landesvertragslehrperson in der Induktionsphase ist Gelegenheit zu geben, zu diesem Bericht Stellung zu nehmen.
+(6) Endet das Dienstverhältnis der Landesvertragslehrperson wegen einer bloß befristeten Verwendung vor Ablauf der Induktionsphase, sind das Gutachten der Mentorin oder des Mentors und der Bericht der Schulleiterin oder des Schulleiters anlässlich des Endens des Dienstverhältnisses an die Personalstelle zu erstatten. Der Landesvertragslehrperson ist Gelegenheit zur Stellungnahme zu geben.
+(7) Die Personalstelle hat der Landesvertragslehrperson mitzuteilen, ob sie den in der Induktionsphase zu erwartenden Verwendungserfolg
+- 1. durch besondere Leistungen erheblich überschritten,
+- 2. aufgewiesen oder
+- 3. nicht aufgewiesen
+hat. Die Verlängerung des Dienstverhältnisses über die Dauer der Induktionsphase hinaus ist nur bei Vorliegen einer Mitteilung im Sinne der Z 1 oder 2 wirksam.
+(8) Die Zurücklegung der Induktionsphase und der Verwendungserfolg sind in einem Zeugnis zu bestätigen.
+(9) Auf Landesvertragslehrpersonen, für die eine Ausbildungsphase (§ 7) vorgesehen ist, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
+(10) Auf Landesvertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 3 Z 2 in Verbindung mit Art. I Abs. 5 bis 9 LLDG 1985 erfüllen und eine mindestens einjährige Lehrpraxis zurückgelegt haben, sind die Bestimmungen über die Induktionsphase nicht anzuwenden
+(11) Auf Landesvertragslehrpersonen für allgemein bildende Unterrichtsgegenstände, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 7 in Verbindung mit Artikel II Z 1.3 der Anlage zum LLDG 1985 erfüllen, und das Unterrichtspraktikum nach den Bestimmungen des Unterrichtspraktikumsgesetzes, BGBl. Nr. 145/1988, erfolgreich absolviert haben, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40185811","since":"2016-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
@@ -284,7 +304,7 @@ an Dienstleistung entfallen.
 (5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 2 lit. c gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40211732","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40211731","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 20. (1) Einer Landesvertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
