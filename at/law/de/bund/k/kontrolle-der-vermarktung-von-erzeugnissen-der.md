@@ -126,7 +126,7 @@ language_status: "official"
 - 2. Verordnung über die Kontrolle von Vermarktungsnormen für Fischereierzeugnisse und zulässige Mindestgrößen für Fische, BGBl. II Nr. 263/2008.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40201315","since":"2018-04-24","amended_by":"BGBl. II Nr. 75/2018"} -->
+<!-- {"label":"Anl. 1","id":"NOR40217389","since":"2019-09-14","amended_by":"BGBl. II Nr. 277/2019"} -->
 
 **Anlage zu § 4**
 Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
@@ -614,7 +614,7 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 | Maifisch | Alosa alosa |
 | Mairenke | Alburnus chalcoides, Chalcalburnus chalcoides |
 | Makohai | Isurus paucus |
-| Makrele | Scomber japonicus, Scomber scombrus |
+| Makrele | Scomber japonicus, Scomber scombrus, Scomber colias |
 | Makrelenhai | Isurus oxyrinchus |
 | Makrelenhecht | Scomberesox spp. |
 | Maräne 1) | Coregonus spp. |
@@ -978,6 +978,7 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 | Tellmuschel | Tellina spp. |
 | Teppichmuschel 1) | Paphia spp., Venerupis spp. |
 | Thunfisch | Katsuwonus pelamis, Thunnus alalunga, Thunnus albacares, Thunnus atlanticus, Thunnus maccoyii, Thunnus obesus, Thunnus thynnus, Thunnus tonggol |
+| Thunmakrele | Scomber colias |
 | Tiefsee Sankt Petersfisch | Cyttus traversi |
 | Tiefseedorsch | Mora moro |
 | Tiefseekrebs | Metanephrops spp., Nephrops norvegicus |
