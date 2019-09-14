@@ -911,6 +911,61 @@ Entgelte gemäß Z 1 bis 3 sind nur zulässig, wenn sie zwischen dem Zahlungsdie
 (2) Die Zustimmung zur Ausführung eines Zahlungsvorgangs oder mehrerer Zahlungsvorgänge ist in der zwischen dem Zahler und seinem Zahlungsdienstleister vereinbarten Form und im vereinbarten Verfahren (§ 48 Abs. 1 Z 2 lit. c) zu erteilen. Die Zustimmung zur Ausführung eines Zahlungsvorgangs kann auch über den Zahlungsempfänger oder einen Zahlungsauslösedienst erteilt werden. Fehlt die Zustimmung zur Ausführung eines Zahlungsvorgangs, gilt er nicht als autorisiert.
 (3) Die Zustimmung kann bis zum Eintritt der Unwiderruflichkeit gemäß § 74 jederzeit vom Zahler widerrufen werden. Wird die Zustimmung zur Ausführung mehrerer Zahlungsvorgänge widerrufen, so gilt jeder nachfolgende Zahlungsvorgang als nicht autorisiert.
 
+## § 59
+<!-- {"label":"§ 59","id":"NOR40201202","since":"2019-09-14"} -->
+
+**Bestätigung der Verfügbarkeit eines Geldbetrages**
+§ 59. (1) Ein kontoführender Zahlungsdienstleister hat auf Ersuchen eines Zahlungsdienstleisters, der kartengebundene Zahlungsinstrumente ausgibt, unverzüglich zu bestätigen, ob ein für die Ausführung eines kartengebundenen Zahlungsvorgangs erforderlicher Betrag auf dem Zahlungskonto des Zahlers verfügbar ist, sofern alle nachfolgenden Voraussetzungen erfüllt sind:
+- 1. das Zahlungskonto des Zahlers ist zum Zeitpunkt des Ersuchens online zugänglich,
+- 2. der Zahler hat dem kontoführenden Zahlungsdienstleister seine ausdrückliche Zustimmung erteilt, den Ersuchen eines bestimmten Zahlungsdienstleisters um Bestätigung der Verfügbarkeit des Betrags, der einem bestimmten kartengebundenen Zahlungsvorgang entspricht, auf dem Zahlungskonto des Zahlers nachzukommen und
+- 3. die Zustimmung gemäß Z 2 ist erteilt worden, bevor das erste Ersuchen um Bestätigung ergeht.
+(2) Der Zahlungsdienstleister kann um die Bestätigung gemäß Abs. 1 ersuchen, wenn alle nachfolgenden Voraussetzungen erfüllt sind:
+- 1. der Zahler hat dem Zahlungsdienstleister seine ausdrückliche Zustimmung erteilt, um die Bestätigung gemäß Abs. 1 zu ersuchen,
+- 2. der Zahler hat den kartengebundenen Zahlungsvorgang für den betreffenden Betrag unter Verwendung eines vom Zahlungsdienstleister ausgegebenen kartengebundenen Zahlungsinstruments ausgelöst und
+- 3. der Zahlungsdienstleister authentifiziert sich gegenüber dem kontoführenden Zahlungsdienstleister vor jedem einzelnen Ersuchen um Bestätigung und kommuniziert mit dem kontoführenden Zahlungsdienstleister auf sichere Weise (§ 4 Z 47).
+(3) Die Bestätigung gemäß Abs. 1 hat ausschließlich aus „Ja“ oder „Nein“ zu bestehen, nicht jedoch in der Mitteilung des Kontostands. Die Antwort darf nicht gespeichert oder für andere Zwecke als für die Ausführung des kartengebundenen Zahlungsvorgangs verwendet werden.
+(4) Es ist dem kontoführenden Zahlungsdienstleister nicht gestattet, einen Geldbetrag auf dem Zahlungskonto des Zahlers zu blockieren, weil eine Bestätigung gemäß Abs. 1 erteilt wurde.
+(5) Der kontoführende Zahlungsdienstleister hat dem Zahler auf Anfrage die Identifizierungsdaten des Zahlungsdienstleisters und die erteilte Antwort mitzuteilen.
+(6) Diese Bestimmung gilt nicht für Zahlungsvorgänge, die durch kartengebundene Zahlungsinstrumente ausgelöst wurden, auf denen E-Geld gemäß § 1 Abs. 1 des E-Geldgesetzes 2010 gespeichert ist.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR40201203","since":"2019-09-14"} -->
+
+**Zahlungsauslösedienste**
+§ 60. (1) Ein Zahler hat das Recht, Zahlungsauslösedienste über einen Zahlungsauslösedienstleister zu nutzen. Das Recht, einen Zahlungsauslösedienstleister zu nutzen, besteht nicht, wenn das Zahlungskonto nicht online zugänglich ist.
+(2) Erteilt der Zahler seine ausdrückliche Zustimmung zur Ausführung einer Zahlung gemäß § 58, hat der kontoführende Zahlungsdienstleister die Handlungen gemäß Abs. 4 vorzunehmen, um das Recht des Zahlers, den Zahlungsauslösedienst zu nutzen, zu gewährleisten.
+(3) Es gelten folgende Anforderungen für Zahlungsauslösedienstleister:
+- 1. Er darf zu keiner Zeit Geldbeträge des Zahlers im Zusammenhang mit der Bereitstellung des Zahlungsauslösedienstes halten.
+- 2. Er muss sicherstellen, dass die personalisierten Sicherheitsmerkmale des Zahlungsdienstnutzers keiner anderen Partei als dem Nutzer und dem Emittenten der personalisierten Sicherheitsmerkmale zugänglich sind und dass sie vom Zahlungsauslösedienstleister über sichere und effiziente Kanäle übermittelt werden.
+- 3. Er muss sicherstellen, dass alle anderen Informationen über den Zahlungsdienstnutzer, die er bei der Bereitstellung von Zahlungsauslösediensten erlangt hat, nur dem Zahlungsempfänger und nur mit ausdrücklicher Zustimmung des Zahlungsdienstnutzers mitgeteilt werden.
+- 4. Er muss sich gegenüber dem kontoführenden Zahlungsdienstleister des Zahlers jedes Mal, wenn eine Zahlung ausgelöst wird, identifizieren und mit dem kontoführenden Zahlungsdienstleister, dem Zahler und dem Zahlungsempfänger auf sichere Weise kommunizieren (§ 4 Z 47).
+- 5. Er darf keine sensiblen Zahlungsdaten des Zahlungsdienstnutzers speichern.
+- 6. Er darf vom Zahlungsdienstnutzer keine anderen als die für das Erbringen des Zahlungsauslösedienstes erforderlichen Daten verlangen.
+- 7. Er darf erhobene Daten nicht für andere Zwecke als für das Erbringen des vom Zahler ausdrücklich geforderten Zahlungsauslösedienstes verwenden, darauf zugreifen oder speichern.
+- 8. Er darf den Betrag, den Zahlungsempfänger oder ein anderes Merkmal des Zahlungsvorgangs nicht ändern.
+(4) Der kontoführende Zahlungsdienstleister hat
+- 1. mit Zahlungsauslösedienstleistern auf sichere Weise zu kommunizieren (§ 4 Z 47),
+- 2. unmittelbar nach Eingang des Zahlungsauftrags von einem Zahlungsauslösedienstleister diesem alle Informationen über die Auslösung des Zahlungsvorgangs und alle ihm selbst zugänglichen Informationen hinsichtlich der Ausführung des Zahlungsvorgangs mitzuteilen oder zugänglich zu machen und
+- 3. Zahlungsaufträge, die über die Dienste eines Zahlungsauslösedienstleisters übermittelt werden, insbesondere in Bezug auf zeitliche Abwicklung, Prioritäten oder Entgelte in derselben Weise zu behandeln wie Zahlungsaufträge, die der Zahler direkt übermittelt hat, es sei denn, es liegen objektive Gründe für eine andere Behandlung vor.
+(5) Das Erbringen von Zahlungsauslösediensten darf nicht vom Bestehen einer vertraglichen Beziehung zu diesem Zweck zwischen den Zahlungsauslösedienstleistern und den kontoführenden Zahlungsdienstleistern abhängig gemacht werden.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR40201204","since":"2019-09-14"} -->
+
+**Kontoinformationsdienste**
+§ 61. (1) Ein Zahlungsdienstnutzer hat das Recht, Dienste zu nutzen, die den Zugang zu Zahlungskontoinformationen (§ 1 Abs. 2 Z 8) ermöglichen. Dieses Recht besteht nicht, wenn das Zahlungskonto nicht online zugänglich ist.
+(2) Es gelten folgende Anforderungen für Kontoinformationsdienstleister:
+- 1. Er darf seine Dienstleistungen nur mit der ausdrücklichen Zustimmung des Zahlungsdienstnutzers erbringen.
+- 2. Er hat sicherzustellen, dass die personalisierten Sicherheitsmerkmale des Zahlungsdienstnutzers keiner anderen Partei als dem Nutzer und dem Emittenten der personalisierten Sicherheitsmerkmale zugänglich sind, und dass die Übermittlung durch den Kontoinformationsdienstleister über sichere und effiziente Kanäle erfolgt.
+- 3. Er muss sich gegenüber dem kontoführenden Zahlungsdienstleister des Zahlungsdienstnutzers bei jedem Kommunikationsvorgang identifizieren und hat mit dem kontoführenden Zahlungsdienstleister und dem Zahlungsdienstnutzer auf sichere Weise kommunizieren (§ 4 Z 47).
+- 4. Er darf nur auf Informationen von bezeichneten Zahlungskonten und damit in Zusammenhang stehenden Zahlungsvorgängen zugreifen.
+- 5. Er darf keine sensiblen Zahlungsdaten anfordern, die mit den Zahlungskonten in Zusammenhang stehen.
+- 6. Er darf im Einklang mit den Datenschutzvorschriften Daten nicht für andere Zwecke als für den vom Zahlungsdienstnutzer ausdrücklich geforderten Kontoinformationsdienst verwenden, darauf zugreifen oder speichern.
+(3) Der kontoführende Zahlungsdienstleister muss in Bezug auf Zahlungskonten
+- 1. mit dem Kontoinformationsdienstleister auf sichere Weise kommunizieren (§ 4 Z 47) und
+- 2. Datenanfragen, die über die Dienste eines Kontoinformationsdienstleisters übermittelt werden, ohne Diskriminierung behandeln, es sei denn, es liegen objektive Gründe für eine andere Behandlung vor.
+(4) Das Erbringen von Kontoinformationsdiensten darf nicht vom Bestehen einer vertraglichen Beziehung zu diesem Zweck zwischen dem Kontoinformationsdienstleister und dem kontoführenden Zahlungsdienstleister abhängig gemacht werden.
+
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40201205","since":"2018-06-01"} -->
 
@@ -1168,6 +1223,19 @@ Diese Verpflichtung gilt auch für Zahlungen innerhalb eines Zahlungsdienstleist
 § 86. (1) Im Falle eines schwerwiegenden Betriebs- oder Sicherheitsvorfalls hat ein Zahlungsdienstleister dies der FMA unverzüglich mitzuteilen. Wenn sich der Vorfall auf die finanziellen Interessen seiner Zahlungsdienstnutzer auswirkt oder auswirken könnte, hat der Zahlungsdienstleister unverzüglich seine Zahlungsdienstnutzer über den Vorfall zu benachrichtigen. Die Benachrichtigung hat über alle Maßnahmen aufzuklären, die Zahlungsdienstnutzer ergreifen können, um die negativen Auswirkungen des Vorfalls zu begrenzen.
 (2) Die FMA hat nach Eingang einer Meldung gemäß Abs. 1 unverzüglich die EBA und die EZB über die maßgeblichen Einzelheiten des Vorfalls zu unterrichten. In Zusammenarbeit mit diesen Behörden hat die FMA die Relevanz des Vorfalls für andere maßgebliche Behörden der Union zu prüfen und diese entsprechend zu informieren. Nachdem die FMA die Relevanz des Vorfalls für die maßgeblichen Behörden geprüft hat, unterrichtet sie auch diese entsprechend. Erforderlichenfalls hat die FMA alle für die unmittelbare Sicherheit des Finanzsystems notwendigen Schutzvorkehrungen zu treffen.
 (3) Zahlungsdienstleister haben der FMA einmal jährlich statistische Daten zu Betrugsfällen in Verbindung mit den unterschiedlichen Zahlungsmitteln vorzulegen. Die FMA hat diese Daten der EBA und der EZB in aggregierter Form zur Verfügung zu stellen.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR40201230","since":"2019-09-14"} -->
+
+**Authentifizierung**
+§ 87. (1) Ein Zahlungsdienstleister hat eine starke Kundenauthentifizierung zu verlangen, wenn der Zahler
+- 1. online auf sein Zahlungskonto zugreift,
+- 2. einen elektronischen Zahlungsvorgang auslöst oder
+- 3. über einen Fernzugang eine Handlung vornimmt, die das Risiko eines Betrugs im Zahlungsverkehr oder anderen Missbrauchs birgt.
+(2) Im Fall der Einleitung elektronischer Zahlungsvorgänge gemäß Abs. 1 Z 2 hat der Zahlungsdienstleister für elektronische Fernzahlungsvorgänge eine starke Kundenauthentifizierung zu verlangen, die Elemente umfasst, die den Zahlungsvorgang dynamisch mit einem bestimmten Betrag und einem bestimmten Zahlungsempfänger verknüpfen.
+(3) Im Fall des Abs. 1 hat der Zahlungsdienstleister über angemessene Sicherheitsvorkehrungen zu verfügen, um die Vertraulichkeit und die Integrität der personalisierten Sicherheitsmerkmale der Zahlungsdienstnutzer zu schützen.
+(4) Die Abs. 2 und 3 gelten auch, wenn Zahlungen über einen Zahlungsauslösedienstleister ausgelöst werden. Die Abs. 1 und 3 gelten auch, wenn die Informationen über einen Kontoinformationsdienstleister angefordert werden.
+(5) Der kontoführende Zahlungsdienstleister hat einem Zahlungsauslösedienstleister und einem Kontoinformationsdienstleister zu gestatten, sich auf die Authentifizierungsverfahren zu stützen, die er dem Zahlungsdienstnutzer gemäß den Abs. 1 und 3 bereitstellt – in Fällen, in denen ein Zahlungsauslösedienstleister beteiligt ist auch jene Authentifizierungsverfahren gemäß Abs. 2.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40203344","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
