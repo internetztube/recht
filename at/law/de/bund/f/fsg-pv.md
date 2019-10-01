@@ -13,7 +13,7 @@ language_status: "official"
 # Fahrprüfungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40172202","since":"2015-10-01","amended_by":"BGBl. II Nr. 187/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40216798","since":"2019-10-01","amended_by":"BGBl. II Nr. 229/2019"} -->
 
 **1. Abschnitt**
 **Fahrprüfung**
@@ -22,7 +22,7 @@ language_status: "official"
 - 1. die für das Lenken eines Kraftfahrzeuges maßgeblichen kraftfahrrechtlichen Bestimmungen und Verkehrsvorschriften und
 - 2. das für das sichere Lenken von Kraftfahrzeugen maßgebende Verhalten unter Berücksichtigung der technischen Umstände und Gefahren, insbesondere im Hinblick auf Bremswege, Fahrbahnbeschaffenheit, Reaktionsvermögen, Sicherheitsabstand, Sichtverhältnisse und Fahrzeugeigenschaften einschließlich Ladung.
 (2) Die theoretische Fahrprüfung ist computerunterstützt im multiple-choice-Verfahren abzunehmen, wobei die Fragen auf die Eigenart der angestrebten Fahrzeugklasse abzustimmen sind. Die Fragen sind anhand des vom Bundesministerium für Verkehr, Innovation und Technologie erstellten Fragenkataloges für jeden Kandidaten nach dem Zufallsprinzip zusammenzustellen.
-(3) Der Fragenkatalog besteht aus folgenden Modulen: GW (Grundwissen; allgemeine Fragen), A, B, C, C1, D, D1, BE, E und F. Der Erstbewerber um eine oder mehrere Lenkberechtigungsklassen (ausgenommen die Klasse AM) hat das Modul GW und das oder die klassenspezifische(n) Modul(e) zu absolvieren. Jedes dieser Module (inklusive das Modul GW) ist als eigenständige Prüfung zu behandeln und zu beurteilen. Werden einzelne Module bestanden und andere nicht bestanden, so sind bei der Wiederholung nur mehr die nicht bestandenen Module zu absolvieren. Für die Ablegung eines klassenspezifischen Moduls ist die Absolvierung des Moduls GW nicht Voraussetzung. Die Absolvierung eines klassenspezifischen Moduls für eine Lenkberechtigungsklasse, für die der Besitz einer anderen Lenkberechtigungsklasse Voraussetzung ist, ist auch dann zulässig, wenn die Theorieprüfung für die letztgenannte Lenkberechtigungsklasse noch nicht positiv absolviert wurde. Im Fall einer Ausdehnung der Lenkberechtigung auf eine oder mehrere weitere Klasse(n) ist (sind) – ausgenommen bei der Ausdehnung der Klasse AM auf andere Klassen – nur das (die) klassenspezifisch(en) Modul(e) der jeweils beantragte(n) Klasse(n) zu absolvieren. Als Theorieprüfung für die Klassen A1, A2 und A ist immer das Modul A zu verwenden. Das Modul E ist keine eigene Lenkberechtigungsklasse, sondern nur in Verbindung mit dem Erwerb einer der Klassen CE(C1E) oder DE(D1E) zu absolvieren. Wird die Klasse BE beantragt, so ist stets das klassenspezifische Modul BE zu absolvieren. Werden mehrere der Klassen CE, C1E, DE oder D1E beantragt, so ist das Modul E nur ein Mal zu absolvieren. Wird eine (oder mehrere) der Klassen CE, C1E, DE oder D1E beantragt und ist der Antragsteller bereits im Besitz einer oder mehrerer dieser Klassen, so muss das Modul E nicht erneut absolviert werden.
+(3) Der Fragenkatalog besteht aus folgenden Modulen: GW (Grundwissen; allgemeine Fragen), A, B, C, D, BE, E und F. Der Erstbewerber um eine oder mehrere Lenkberechtigungsklassen (ausgenommen die Klasse AM) hat das Modul GW und das oder die klassenspezifische(n) Modul(e) zu absolvieren. Jedes dieser Module (inklusive das Modul GW) ist als eigenständige Prüfung zu behandeln und zu beurteilen. Werden einzelne Module bestanden und andere nicht bestanden, so sind bei der Wiederholung nur mehr die nicht bestandenen Module zu absolvieren. Für die Ablegung eines klassenspezifischen Moduls ist die Absolvierung des Moduls GW nicht Voraussetzung. Die Absolvierung eines klassenspezifischen Moduls für eine Lenkberechtigungsklasse, für die der Besitz einer anderen Lenkberechtigungsklasse Voraussetzung ist, ist auch dann zulässig, wenn die Theorieprüfung für die letztgenannte Lenkberechtigungsklasse noch nicht positiv absolviert wurde. Im Fall einer Ausdehnung der Lenkberechtigung auf eine oder mehrere weitere Klasse(n) ist (sind) – ausgenommen bei der Ausdehnung der Klasse AM auf andere Klassen – nur das (die) klassenspezifisch(en) Modul(e) der jeweils beantragte(n) Klasse(n) zu absolvieren. Als Theorieprüfung für die Klassen A1, A2 und A ist immer das Modul A zu verwenden. Als Theorieprüfung für die Klasse C1 ist immer das Modul C und für die Klasse D1 ist immer das Modul D zu verwenden. Im Fall der Ausdehnung der Klasse C1 auf C oder D1 auf D ist das Modul der Klasse C bzw. D nicht neuerlich zu absolvieren. Das Modul E ist keine eigene Lenkberechtigungsklasse, sondern nur in Verbindung mit dem Erwerb einer der Klassen CE(C1E) oder DE(D1E) zu absolvieren. Wird die Klasse BE beantragt, so ist stets das klassenspezifische Modul BE zu absolvieren. Werden mehrere der Klassen CE, C1E, DE oder D1E beantragt, so ist das Modul E nur ein Mal zu absolvieren. Wird eine (oder mehrere) der Klassen CE, C1E, DE oder D1E beantragt und ist der Antragsteller bereits im Besitz einer oder mehrerer dieser Klassen, so muss das Modul E nicht erneut absolviert werden.
 (4) Die Prüfung eines Prüfungsmoduls hat aus mindestens 20 Hauptfragen zu bestehen, bei denen auch jeweils eine oder mehrere Zusatzfrage(n) gestellt werden können. Die Prüfungszeit pro Modul beträgt 30 Minuten, wobei § 3 Abs. 6 und 8 unberührt bleiben.
 
 ## § 2
@@ -33,17 +33,17 @@ language_status: "official"
 (2) Ein Prüfungsmodul ist positiv absolviert, wenn mindestens 80 Prozent der höchstmöglichen Punkteanzahl erreicht worden ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40147283","since":"2013-01-19","amended_by":"BGBl. II Nr. 41/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40216799","since":"2019-10-01","amended_by":"BGBl. II Nr. 229/2019"} -->
 
 **Abhaltung der theoretischen Fahrprüfung**
 § 3. (1) Die computerunterstützte theoretische Prüfung ist in gemäß § 36 Abs. 1 Z 1 lit. a des Bundesgesetzes über den Führerschein (Führerscheingesetz – FSG), BGBl. I Nr. 120/1997, ermächtigten Prüfungsstellen abzuhalten. Der Bundesminister für Verkehr, Innovation und Technologie hat einen zentralen Prüfungsserver zu betreiben, auf dem die Prüfungsfragen und Prüfmodule gespeichert sind und der über das Internet erreichbar ist.
 (2) Als Prüfungsstellen sind Fahrschulen zu ermächtigen, bei denen folgende Voraussetzungen vorhanden sind:
 - 1. mindestens ein Prüfungsverwaltungscomputer mit gesichertem Internetzugang,
-- 2. mindestens sechs Computerplätze, die mit zumindest 15-Zoll-Bildschirmen mit einer Mindestauflösung von 1024x768 pixel ausgestattet sind,
+- 2. mindestens sechs Plätze mit geeigneten Geräten, um die automationsunterstützte theoretische Fahrprüfung mit der vom Bundesministerium für Verkehr, Innovation und Technologie zu Verfügung gestellten Prüfungssoftware ordnungsgemäß durchzuführen,
 - 3. mindestens ein USB-Stick pro vorhandenem Prüfplatz mit einer Speicherkapazität von zumindest 32MB und
 - 4. mindestens ein Drucker, um die Prüfungsergebnisse auszudrucken.
 Die in Z 3 genannten USB-Sticks sind so zu verwahren, dass ein Zugriff durch nicht befugte Personen verhindert wird. Die Datenübertragung zwischen Fahrschulverwaltungscomputer und den einzelnen Prüfcomputern sollte nach Möglichkeit mittels eines fahrschulinternen Netzwerkes erfolgen. Die Räumlichkeiten in denen die theoretische Fahrprüfung abgehalten wird, müssen einen ordnungsgemäßen und störungsfreien Prüfungsablauf gewährleisten.
-(3) Im Bereich des Bundeslandes Wien kann ohne Ermächtigung zusätzlich eine Prüfungsstelle mit höchstens 15 Computerplätzen von der Bundespolizeidirektion Wien eingerichtet werden.
+(3) Im Bereich des Bundeslandes Wien kann ohne Ermächtigung zusätzlich eine Prüfungsstelle mit höchstens 15 Computerplätzen von der Landespolizeidirektion Wien eingerichtet werden.
 (4) Eine gemäß § 36 Abs. 1 Z 1 lit. a FSG ermächtigte Prüfungsstelle ist verpflichtet, jeden von der Behörde zugewiesenen Prüfungskandidaten anzunehmen, unabhängig davon, in welcher Fahrschule dieser die Ausbildung absolviert hat. Diesem Kandidaten ist überdies rechtzeitig Gelegenheit zu geben, auf den Übungsgeräten der Fahrschule den Prüfungsablauf zu üben.
 (5) Für die theoretische Fahrprüfung hat der Landeshauptmann eine geeignete Aufsichtsperson aus dem Personalstand einer Gebietskörperschaft oder der Liste der bestellten Fahrprüfer zu bestellen oder durch die Behörde bestellen zu lassen. Die Fahrschule hat bei der Behörde die Beistellung einer Aufsichtsperson anzufordern, wenn zumindest sechs Kandidaten für die theoretische Fahrprüfung vorhanden sind. Die Aufsichtsperson hat bei jedem Kandidaten die Identität festzustellen und die Namen mit den in der Kandidatenliste genannten Namen zu vergleichen. Das Starten der theoretischen Fahrprüfung durch die Aufsichtsperson hat mittels einer Karte mit Bürgerkartenfunktion zu erfolgen. Nach Beendigung der Prüfung hat die Aufsichtsperson die Prüfungsergebnisse der Kandidaten einzusammeln, die Prüfsummen darauf zu überprüfen, den Ergebnisausdruck zu unterschreiben und den Kandidaten das Ergebnis bekanntzugeben. Die Prüfungsergebnisse sind unverzüglich nach Beendigung der täglichen Aufsichtstätigkeit, spätestens aber am nächsten Arbeitstag in das Führerscheinregister einzutragen. Die Aufsichtsperson hat den Antrag und die dazugehörigen Beilagen von der Fahrschule zu übernehmen und an die das Verfahren führende Behörde zu übermitteln. Ist die Prüfsumme auf einem Ergebnisausdruck eines Kandidaten falsch, so ist diesem die Prüfung nicht anzurechnen. Die Prüfungsergebnisse und der dazugehörige Datenträger sind der Behörde zu übermitteln, die die Ergebnisse im Akt festzuhalten hat.
 (6) Die Behörde hat einer Person mit Verständnis- oder Leseschwierigkeiten auf deren Antrag die mündliche Ablegung der Prüfung zu bewilligen, wenn der Antragsteller durch ein psychologisches Gutachten nachweist, daß er nicht lesen oder gelesene Texte nicht verstehen kann. Der Landeshauptmann hat hierbei einen Fahrprüfer beizustellen, der mit dem Kandidaten die für die Prüfung vorgegebenen Fragen am Bildschirm mündlich durchgeht und erforderlichenfalls die Eingaben für den Kandidaten vornimmt. Die Prüfungszeit ist für diese Form der Prüfung entsprechend zu verlängern. Der Kandidat hat die zusätzlichen Kosten dieses Fahrprüfers gemäß § 15 Abs. 1 Z 3 zu ersetzen. Durch dieses Prüfungsgespräch dürfen andere Kandidaten nicht bei ihrer Prüfung gestört werden.
@@ -167,10 +167,10 @@ Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzula
 (14) Der Fahrprüfer hat dem Kandidaten im Fall der bestandenen Fahrprüfung ein Kostenblatt gemäß Anlage 3 auszuhändigen, wobei der Zahlschein auch im oberen Drittel des Kostenblattes enthalten sein kann. Der Kandidat ist darüber in Kenntnis zu setzen, dass die auf dem Kostenblatt ausgewiesenen Gebühren unter Angabe der Antragsnummer zu entrichten sind. Mit der Inanspruchnahme der jeweiligen behördlichen Leistung wird die Gebühr fällig, sie ist jedoch erst nach erfolgreichem Absolvieren der praktischen Fahrprüfung für diese oder eine andere Klasse zu entrichten. Wurden mehrere Lenkberechtigungsklassen beantragt, aber nicht alle bestanden (Abs. 11 dritter Satz), so werden die Gebühren bis zum Erwerb aller beantragter Lenkberechtigungsklassen, höchstens aber 18 Monate gestundet, wenn der Kandidat keine sofortige Ausstellung eines Führerscheines wünscht. Spätestens 18 Monate nach der letzten Fahrprüfung sind alle noch nicht beglichenen Gebühren mit Bescheid vorzuschreiben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40172205","since":"2019-01-01","amended_by":"BGBl. II Nr. 187/2015"} -->
+<!-- {"label":"§ 7","id":"NOR40216800","since":"2019-10-01","amended_by":"BGBl. II Nr. 229/2019"} -->
 
 **Prüfungsfahrzeuge**
-§ 7. (1) Legt der Bewerber um eine Lenkberechtigung die praktische Fahrprüfung auf einem Kraftfahrzeug mit automatischer Kraftübertragung ab, so ist die Lenkberechtigung auf das Lenken solcher Fahrzeuge einzuschränken. Dies gilt nicht für Bewerber um eine Lenkberechtigung für die Klassen C(CE) und D(DE), sofern von dieser Person die praktische Fahrprüfung für zumindest eine der Klassen B, BE, C, CE, C1, C1E, D, DE, D1 oder D1E auf einem Kraftfahrzeug mit einem mechanisch schaltbarem Getriebe abgelegt wurde. Unter einem Kraftfahrzeug mit automatischer Kraftübertragung ist ein Kraftfahrzeug zu verstehen, das kein Kupplungspedal (bzw. keinen Schalthebel bei Fahrzeugen der Klasse A(A1, A2)) besitzt. Für den Wegfall dieser Einschränkung ist die Ablegung einer praktischen Fahrprüfung auf einem Kraftfahrzeug mit mechanisch schaltbarem Getriebe erforderlich. Im Fall der Ausdehnung der Klasse A1 oder A2 auf eine höherwertige Klasse gemäß § 18a Abs. 1 oder 2 FSG entfällt die Einschränkung auf Kraftfahrzeuge mit automatischer Kraftübertragung auch dann, wenn die in § 18a Abs. 1 und 2 FSG genannte praktische Ausbildung auf einem Motorrad mit mechanisch schaltbarem Getriebe absolviert wurde. Die Absolvierung dieser Ausbildung auf einem Motorrad mit mechanisch schaltbarem Getriebe ist von der Fahrschule zu bestätigen.
+§ 7. (1) Legt der Bewerber um eine Lenkberechtigung die praktische Fahrprüfung auf einem Kraftfahrzeug mit automatischer Kraftübertragung ab, so ist die Lenkberechtigung auf das Lenken solcher Fahrzeuge einzuschränken. Dies gilt nicht für Bewerber um eine Lenkberechtigung für die Klassen C(CE) und D(DE), sofern von dieser Person die praktische Fahrprüfung für zumindest eine der Klassen B, BE, C, CE, C1, C1E, D, DE, D1 oder D1E auf einem Kraftfahrzeug mit einem mechanisch schaltbarem Getriebe abgelegt wurde. Unter einem Kraftfahrzeug mit automatischer Kraftübertragung ist ein Kraftfahrzeug zu verstehen, das kein Kupplungspedal (bzw. keinen Schalthebel bei Fahrzeugen der Klasse A(A1, A2)) besitzt. Für den Wegfall dieser Einschränkung ist die Ablegung einer praktischen Fahrprüfung auf einem Kraftfahrzeug mit mechanisch schaltbarem Getriebe erforderlich. Im Fall der Ausdehnung der Klasse A1 oder A2 auf eine höherwertige Klasse gemäß § 18a Abs. 1 oder 2 FSG entfällt die Einschränkung auf Kraftfahrzeuge mit automatischer Kraftübertragung auch dann, wenn die in § 18a Abs. 1 und 2 FSG genannte praktische Ausbildung auf einem Motorrad mit mechanisch schaltbarem Getriebe absolviert wurde. Die Absolvierung dieser Ausbildung auf einem Motorrad mit mechanisch schaltbarem Getriebe ist von der Fahrschule oder von dem zur Ausbildung befugten Verein zu bestätigen.
 (2) Fahrzeuge, auf denen die Fahrprüfung abgelegt wird, müssen den nachstehenden Mindesterfordernissen genügen:
 - 1. Klasse A:
 - 1.1. Klasse A1: Einspurige Krafträder der Klasse A1 ohne Beiwagen, mit einem Hubraum von mindestens 115 ccm und einer Bauartgeschwindigkeit von mindestens 90 km/h; im Fall von Fahrzeugen mit Elektromotor muss das Verhältnis von Leistung/Eigengewicht mindestens 0,08 kW/kg betragen;
@@ -230,40 +230,51 @@ Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzula
 - 4.3. Klasse D1E: Kombinationen aus einem Prüfungsfahrzeug der Klasse D1 gemäß Z 4.2. und einem Anhänger mit einer höchsten zulässigen Gesamtmasse von mindestens 1250 kg, einer Gesamtmasse von mindestens 800 kg und
   - a) einer Bauartgeschwindigkeit von mindestens 80 km/h und
   - b) einem Frachtraum des Anhängers, der aus einem geschlossenen Körper mit einer Breite und Höhe von mindestens 2 m besteht.
-(3) Praktische Fahrprüfungen für die Klasse F sind sowohl auf Zugmaschinen allein als auch mit einem zum Verkehr zugelassenem Anhänger abzunehmen, dessen Gesamtmasse mindestens 1000 kg beträgt und der eine Bremsanlage gemäß § 6 Abs. 10 erster Satz KFG 1967 aufweist. Die Zugmaschinen müssen nicht mit Rückfahrscheinwerfern ausgerüstet sein. Falls der Fahrprüfer nicht am Prüfungsfahrzeug mitfährt, ist eine Funkverbindung zwischen Kandidat und Fahrprüfer zu verwenden.
+(3) Praktische Fahrprüfungen für die Klasse F sind sowohl auf Zugmaschinen mit einer Bauartgeschwindigkeit von mindestens 30 km/h allein als auch mit einem zum Verkehr zugelassenem Anhänger abzunehmen, dessen Gesamtmasse mindestens 1000 kg beträgt und der eine Bremsanlage gemäß § 6 Abs. 10 erster Satz KFG 1967 aufweist. Die Zugmaschinen müssen nicht mit Rückfahrscheinwerfern ausgerüstet sein. Falls der Fahrprüfer nicht am Prüfungsfahrzeug mitfährt, ist eine Funkverbindung zwischen Kandidat und Fahrprüfer zu verwenden.
 (4) Bei Fahrprüfungen für die Klasse A gemäß Abs. 2 Z 1 muss eine Funkverbindung verwendet werden, mit der der Fahrprüfer während der Prüfungsfahrt dem Kandidaten die jeweils zu fahrende Strecke mitteilt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40140896","since":"2013-01-19","amended_by":"BGBl. II Nr. 244/2012"} -->
+<!-- {"label":"§ 8","id":"NOR40216801","since":"2019-10-01","amended_by":"BGBl. II Nr. 229/2019"} -->
 
 **2. Abschnitt**
 **Fahrprüfer**
 **Ausbildung und Befähigungsprüfung zum Fahrprüfer**
 § 8. (1) Die Ausbildung zum Fahrprüfer ist nach dem Lehrplan gemäß Anlage 4 durchzuführen. Eine Unterrichtseinheit (UE) beträgt 50 Minuten.
-(2) Die theoretische Ausbildung zum Fahrprüfer für die Klassen B und BE umfasst insgesamt 32 Unterrichtseinheiten, wobei insbesondere folgende Inhalte zu vermitteln sind:
+(2) Die theoretische Ausbildung zum Fahrprüfer für die Klasse B umfasst insgesamt 28 Unterrichtseinheiten, wobei insbesondere folgende Inhalte zu vermitteln sind:
 - 1. Aufbau und Inhalt des Lehrplans für die theoretische und praktische Ausbildung für die Klasse B gemäß den Anlagen 10a und 10c zur Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 77/1968 (KDV 1967),
 - 2. Fahrzeugtechnische und physikalische Kenntnisse,
 - 3. Kenntnisse, um den Prüfungsablauf genau zu beobachten, zu kontrollieren und zu bewerten,
 - 4. Aufbau und Inhalte des Prüferhandbuchs – Erörterung von Praxissituationen,
 - 5. Kenntnisse in Verkehrssinnbildung und Prüfungspsychologie,
 - 6. Kenntnisse in Gesprächsführung.
-(3) Die praktische Ausbildung zum Fahrprüfer für die Klassen B und BE umfasst insgesamt 48 Unterrichtseinheiten, wobei insbesondere folgende Inhalte zu vermitteln sind:
+(3) Die praktische Ausbildung zum Fahrprüfer für die Klasse B umfasst insgesamt 44 Unterrichtseinheiten, wobei insbesondere folgende Inhalte zu vermitteln sind:
 - 1. Praktische Übungen gemäß dem Lehrplan für die theoretische und praktische Ausbildung für die Klasse B gemäß der Anlage 10c zur KDV 1967,
 - 2. Fahrzeugtechnische und physikalische Kenntnisse,
 - 3. Aufbau und Inhalte des Prüferhandbuchs – Fehlerbewertung,
 - 4. Ablauf der praktischen Fahrprüfung durch Hospitieren bei Fahrprüfungen.
-(4) Die theoretische Ausbildung zum Fahrprüfer weiterer Klassen umfasst für die
-- 1. Klasse A …………………………………………………………………..4 Unterrichtseinheiten,
-- 2. Klasse CE …………………………………………8 Unterrichtseinheiten (davon 6 C und 2 CE).
-(5) Die praktische Ausbildung zum Fahrprüfer für die Klasse A umfasst 8 klassenspezifische Unterrichtseinheiten, die zum Fahrprüfer für die Klasse CE 12 klassenspezifische Unterrichtseinheiten.
-(6) Die Befähigungsprüfung zum Fahrprüfer ist von der Fahrprüferkommission gemäß § 9 abzunehmen. Vor Prüfungsantritt ist bei jedem Kandidaten die Identität festzustellen. Die Prüfung zur Erlangung der Prüfberechtigung für die Klassen B und BE hat mindestens zu umfassen:
+(4) Die theoretische Ausbildung zum Fahrprüfer für weitere Klassen umfasst für
+- 1. Klasse A 4 Unterrichtseinheiten,
+- 2. Klasse BE 2 Unterrichtseinheiten,
+- 3. Klasse C 6 Unterrichtseinheiten,
+- 4. Klasse CE 2 Unterrichtseinheiten,
+- 5. Klasse D 4 Unterrichtseinheiten,
+- 6. Klasse DE 2 Unterrichtseinheiten,
+- 7. Klasse F 2 Unterrichtseinheiten.
+(5) Die praktische Ausbildung zum Fahrprüfer für weitere Klassen umfasst für
+- 1. Klasse A 8 Unterrichtseinheiten,
+- 2. Klasse BE 2 Unterrichtseinheiten,
+- 3. Klasse C 8 Unterrichtseinheiten,
+- 4. Klasse CE 4 Unterrichtseinheiten,
+- 5. Klasse D 4 Unterrichtseinheiten,
+- 6. Klasse DE .2 Unterrichtseinheiten.
+(6) Die Befähigungsprüfung zum Fahrprüfer ist von der Fahrprüferkommission gemäß § 9 abzunehmen. Vor Prüfungsantritt ist bei jedem Kandidaten die Identität festzustellen. Die Prüfung zur Erlangung der Prüfberechtigung für die Klasse B hat mindestens zu umfassen:
 - 1. einen theoretischen Teil von mindestens 45 Minuten, beinhaltend ein klassenspezifisches Fachgespräch im Umfang von mindestens 30 Minuten sowie ein Fachgespräch im Umfang von ca. 15 Minuten zur Überprüfung der Kenntnisse in Verkehrssinnbildung und Prüfungspsychologie (u.a. Didaktik, Fragetechnik);
 - 2. einen praktischen Teil von mindestens 45 Minuten, wobei der Kandidat selbst einige Inhalte einer klassenspezifischen Fahrprüfung abzulegen hat; weiters ist die Abnahme einer Fahrprüfung der beantragten Klasse unter Supervision der Fahrprüferprüfer zu simulieren, wobei bei dieser simulierten Prüfung die Teilnahme von nur einem Mitglied der Fahrprüferkommission ausreicht.
-Bei der Prüfung zum Erwerb der Prüfberechtigung für weitere Klassen entfällt bei der theoretischen Prüfung die Überprüfung der Kenntnisse in Verkehrssinnbildung und Prüfungspsychologie. Der praktische Teil kann in diesem Fall auf mindestens 30 Minuten verkürzt werden. Das Prüfungsfahrzeug ist vom Kandidaten zur Verfügung zu stellen und hat den Anforderungen des § 7 zu entsprechen. Ist das Prüfungsfahrzeug ein Kraftwagen, so muss ein eigener Sitzplatz für den (die) Fahrprüferprüfer vorhanden sein. Die Bestimmungen des § 6 Abs. 6 und 7 gelten sinngemäß.
+Bei der theoretischen und praktischen Prüfung ist die Teilnahme eines Vertreters des Bundesministeriums für Verkehr, Innovation und Technologie zulässig. Eine Prüfung für den Erwerb der Prüfberechtigung für weitere Klassen ist nur für die Klassen A, C oder CE erforderlich. Wird die Prüfberechtigung für die Klassen C und CE angestrebt, so ist nur eine Prüfung für die Klasse CE erforderlich. Wird die Ausdehnung der Prüfberechtigung der Klasse C auf die Klasse CE angestrebt, beschränkt sich die theoretische und praktische Prüfung nur auf klassenspezifische Inhalte. Wird die Prüfberechtigung für die Klassen BE, D oder DE angestrebt, ist lediglich die erfolgreiche Absolvierung der theoretischen und praktischen Ausbildung gemäß Abs. 4 und 5 für die jeweilige Klasse erforderlich. Ein Fahrprüfer für die Klasse B darf nur zur Fahrprüfungen der Klasse F eingeteilt werden, wenn er die in Abs. 4 genannte Ausbildung absolviert hat. Bei jeder Form der Prüfung für weitere Klassen entfällt beim theoretischen Teil die Überprüfung der Kenntnisse in Verkehrssinnbildung und Prüfungspsychologie. Der praktische Teil kann in diesem Fall auf mindestens 30 Minuten verkürzt werden. Das Prüfungsfahrzeug ist vom Kandidaten zur Verfügung zu stellen und hat den Anforderungen des § 7 zu entsprechen. Ist das Prüfungsfahrzeug ein Kraftwagen, so muss ein eigener Sitzplatz für den (die) Fahrprüferprüfer vorhanden sein. Die Bestimmungen des § 6 Abs. 6 und 7 gelten sinngemäß.
 (7) Wurde einer der beiden Prüfungsteile nicht bestanden, so darf dieser frühestens nach Ablauf von einem Monat wiederholt werden. Die theoretische Prüfung ist jedenfalls neuerlich abzulegen, wenn die praktische Prüfung nicht innerhalb von 18 Monaten nach Bestehen der theoretischen Prüfung bestanden wird.
 (8) Die Gesamtgebühr pro Antritt beträgt
-- 1. für die Befähigungsprüfung zum Fahrprüfer für die Klasse B und BE…..……………400 Euro
-- 2. für die Befähigungsprüfung zum Fahrprüfer für die Klassen A oder CE jeweils….….200 Euro.
+- 1. für die Befähigungsprüfung zum Fahrprüfer für die Klasse B 400 Euro
+- 2. für die Befähigungsprüfung zum Fahrprüfer für die Klassen A, C oder CE jeweils 200 Euro.
 (9) Aus den in Abs. 8 genannten Prüfungsgebühren hat der Landeshauptmann einem Fahrprüferprüfer, der dem Personalstand einer Gebietskörperschaft angehört, nicht im Ruhestand ist und die Fahrprüferprüfungen während seiner regelmäßigen Wochendienstzeit abnimmt, 25 vH der in Abs. 8 genannten Beträge zu vergüten. Der Rest gebührt dem Landeshauptmann.
 
 ## § 9
@@ -353,11 +364,11 @@ Die Auditoren haben sich in Zeiträumen von jeweils drei Jahren nach Absolvierun
 (5) Die Prüfungsgebühr ist gemeinsam mit den sonstigen anhand des Lenkberechtigungserteilungsverfahrens anfallenden Gebühren am Kostenblatt auszuweisen. Die Herstellung des Führerscheines darf erst veranlasst werden, wenn alle bislang angefallenen Gebühren, einschließlich jener fälliger Gebührenteile, die für jene Klassen oder Unterklassen angefallen sind, die vorerst nicht erteilt werden, entrichtet wurden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40140904","since":"2013-01-19","amended_by":"BGBl. II Nr. 244/2012"} -->
+<!-- {"label":"§ 17","id":"NOR40216802","since":"2019-10-01","amended_by":"BGBl. II Nr. 229/2019"} -->
 
 **Prüfungsfahrzeuge – Übergangsbestimmungen**
 § 17. (Anm.: Abs. 1 und 2 aufgehoben durch BGBl. II Nr. 65/2006)
-(3) Prüfungsfahrzeuge für die Klassen BE, C(C1), D, CE(C1E) und DE, die nicht den Anforderungen des § 7 Abs. 2 Z 2.1. bis 4.1. in der Fassung BGBl. II Nr. 115/2004 entsprechen, dürfen bis zum 1. Oktober 2013 verwendet werden, sofern sie der bisherigen Rechtslage entsprechen.
+(Anm.: Abs. 3 aufgehoben durch Z 14, BGBl. II Nr. 229/2019)
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40216803","since":"2019-07-30","amended_by":"BGBl. II Nr. 229/2019"} -->
@@ -383,7 +394,7 @@ Die Auditoren haben sich in Zeiträumen von jeweils drei Jahren nach Absolvierun
 (15) § 1 Abs. 3, § 3 Abs. 2 und 3, § 7 Abs. 1 und 3, § 8 Abs. 2 bis 6 und 8, § 17 Abs. 3 sowie die Anlagen 1, 4 und 5 in der Fassung der Verordnung BGBl. II Nr. 229/2019 treten mit 1. Oktober 2019 in Kraft. Fahrprüfungsformulare, die der Rechtslage vor Inkrafttreten der Anlage 1 in der Fassung BGBl. II Nr. 229/2019 entsprechen, dürfen aufgebraucht werden. Für Fahrprüfer, die die Ausbildung zum Erwerb einer Fahrprüferberechtigung vor dem 1. Oktober 2019 begonnen haben, ist die bis dahin geltende Rechtslage anzuwenden. Prüfberechtigungen, die vor dem 1. Oktober 2019 bestanden haben, bleiben durch die Verordnung BGBl. II Nr. 229/2019 unberührt; auch eine Wiederbestellung nach Ablauf des Bestellungszeitraumes für die gleichen Klassen ist zulässig.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40156568","since":"2013-11-01","amended_by":"BGBl. II Nr. 289/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40216804","since":"2019-10-01","amended_by":"BGBl. II Nr. 229/2019"} -->
 
 **(Anm.: Anlage 1)**
 | PRÜFUNGSPROTOKOLL | Gemäß FSG § 11 Abs. 7 |
@@ -421,14 +432,134 @@ Ihre Verwaltungsbehörde
 /Dokumente/Bundesnormen/NOR40075611/image001.png
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40172208","since":"2015-07-04","amended_by":"BGBl. II Nr. 187/2015"} -->
+<!-- {"label":"Anl. 4","id":"NOR40216805","since":"2019-10-01","amended_by":"BGBl. II Nr. 229/2019"} -->
 
-| Anlage 4 Lehrplan für die Ausbildung zum Fahrprüfer I. Ausbildung zum Fahrprüfer für die Klassen B, BE und F I.1. Theoretische Ausbildung (32 UE) I.1.1 Allgemeine Kenntnisse (6 UE) – Theorie des Fahrverhaltens – Gefahrenerkennung und Unfallvermeidung – Anforderungen an die Fahrprüfung – einschlägige Straßenverkehrsvorschriften einschließlich der einschlägigen unionsrechtlichen und nationalen Rechtsvorschriften und Auslegungsleitlinien I.1.2 Bewertungsfähigkeit (16 UE) – Theorie und Praxis der Bewertung (Fehlererkennung, Tauglichkeitsniveau) – Besprechung der Inhalte des Prüferhandbuchs – Einheitlichkeit und Kohärenz der Bewertung – Fähigkeit, die Leistung des Bewerbers insgesamt genau zu beobachten, zu kontrollieren und zu bewerten, und zwar insbesondere – das richtige und umfassende Erkennen gefährlicher Situationen – die genaue Bestimmung von Ursache und voraussichtlicher Auswirkung derartiger Situationen (defensives Fahren) – die Fähigkeit zur kraftstoffsparenden und umweltfreundlichen Fahrweise – rasche Aneignung von Informationen und Herausfiltern von Kernpunkten – vorausschauendes Handeln, Erkennung potenzieller Probleme und Entwicklung von entsprechenden Abhilfestrategien I.1.3 Kenntnisse betreffend Qualität der Fahrprüfung und Verkehrssinnbildung (8 UE) – nicht diskriminierende und respektvolle Behandlung der Kandidaten – festlegen und vermitteln, worauf sich der Kandidat in der Prüfung einzustellen hat (Prüfungspsychologie) – klar kommunizieren, wobei Inhalt, Stil und Wortwahl der Zielgruppe entsprechen müssen und auf Fragen der Kandidaten einzugehen ist – klare Rückmeldung in Bezug auf das Prüfungsergebnis – Kenntnisse in Verkehrssinnbildung – Wahrnehmungstraining – Gefahrenerkennung – Gefahrenvermeidung und Defensivtraining – GDE-Matrix (Goals for Driver Education) – Methoden der hierarchischen Beurteilung des Fahrerverhaltens (Können – Wissen – Fahrmotive) – Prinzipien des Coachings (didaktische Methoden zur Vermittlung der Eigenverantwortung) I.1.4 Fahrzeugtechnische und physikalische Kenntnisse (2 UE) – fahrzeugtechnische Kenntnisse (insbesondere Lenkung, Reifen, Bremsen, Beleuchtung) – Kenntnisse der Ladungssicherung – Kenntnisse über Fahrzeugphysik wie Geschwindigkeit, Reibung, Dynamik, Energie – Kenntnisse in kraftstoffsparender und umweltschonender Fahrweise I.2. Praktische Ausbildung (48 UE) I.2.1 persönliche hohe Fahrfertigkeiten (8 UE) – praktische Übungen des Lehrplanes B – Fahren mit einem Anhänger inkl. Rangierübungen auf einem Übungsgelände – defensives Fahren – Feedbackfahrt mit kommentierten Fahren in allen 4 Verkehrsräumen I.2.2 Kraftstoffsparende und umweltfreundliche Fahrweise (4 UE) – Spritspartraining I.2.3 Fahrsicherheitstraining (8 UE) – Teilnahme an einem Fahrsicherheitstraining entsprechend der Mehrphasenausbildung für die Klasse B oder Höherwertiges I.2.4 Hospitieren (28 UE) – Teilnahme an Fahrprüfungen der Klassen B und BE (möglichst auch Klasse F) mit selbstständigem Ausfüllen eines Prüfprotokolls – simulierte Prüfungsfahrt II. Ausbildung zum Fahrprüfer für die Klasse A II.1. Theoretische Ausbildung (4 UE) – klassenspezifische rechtliche Kenntnisse – klassenspezifische fahrzeugtechnische und physikalische Kenntnisse – klassenspezifische Theorie der Bewertung (defensives und partnerbewusstes Fahren) unter Beachtung: – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeugs – Straßen- und Witterungsverhältnisse – anderer Verkehrsteilnehmer – Besprechung klassenspezifischer Inhalte des Prüferhandbuches II.2. Praktische Ausbildung (8 UE) II.2.1 persönliche hohe Fahrfertigkeiten (4 UE) – praktische Übungen des Lehrplanes A – Fahren im Verkehr unter Beachtung: – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeugs – defensives Fahren II.2.2 Hospitieren (4 UE) – Teilnahme an Fahrprüfungen der Klasse A mit selbstständigem Ausfüllen eines Prüfprotokolls – simulierte Prüfungsfahrt III. Ausbildung zum Fahrprüfer für die Klasse CE III.1. Theoretische Ausbildung für die Klasse CE (8 UE) – klassenspezifische rechtliche Kenntnisse – klassenspezifische fahrzeugtechnische und physikalische Kenntnisse – klassenspezifische Theorie der Bewertung (defensives und partnerbewusstes Fahren) unter Beachtung: – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeugs – Straßen- und Witterungsverhältnisse – anderer Verkehrsteilnehmer – Ladungssicherung – Besprechung klassenspezifischer Inhalte des Prüferhandbuches III.2. Praktische Ausbildung für die Klasse CE (12 UE) III.2.1 persönliche hohe Fahrfertigkeiten (6 UE) – praktische Übungen des Lehrplanes C – Fahren im Verkehr unter Beachtung: – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeugs – defensives Fahren III.2.2 Hospitieren (6 UE) – Teilnahme an Fahrprüfungen der entsprechenden Klassen mit selbstständigem Ausfüllen eines Prüfprotokolls – simulierte Prüfungsfahrt |
+**Anlage 4**
+**Lehrplan für die Ausbildung zum Fahrprüfer**
+**I. Ausbildung zum Fahrprüfer für die Klasse B**
+I.1. Theoretische Ausbildung (28 UE)
+I.1.1. Allgemeine Kenntnisse (6 UE)
+- – Theorie des Fahrverhaltens
+- – Gefahrenerkennung und Unfallvermeidung
+- – Anforderungen an die Fahrprüfung
+- – einschlägige Straßenverkehrsvorschriften einschließlich der einschlägigen unionsrechtlichen und nationalen Rechtsvorschriften und Auslegungsleitlinien
+I.1.2. Bewertungsfähigkeit (12 UE)
+- – Theorie und Praxis der Bewertung (Fehlererkennung, Tauglichkeitsniveau)
+- – Besprechung der Inhalte des Prüferhandbuchs
+- – Einheitlichkeit und Kohärenz der Bewertung
+- – Fähigkeit, die Leistung des Bewerbers insgesamt genau zu beobachten, zu kontrollieren und zu bewerten, und zwar insbesondere
+  - – das richtige und umfassende Erkennen gefährlicher Situationen
+  - – die genaue Bestimmung von Ursache und voraussichtlicher Auswirkung derartiger Situationen (defensives Fahren)
+  - – die Fähigkeit zur kraftstoffsparenden und umweltfreundlichen Fahrweise
+  - – rasche Aneignung von Informationen und Herausfiltern von Kernpunkten
+  - – vorausschauendes Handeln, Erkennung potenzieller Probleme und Entwicklung von entsprechenden Abhilfestrategien
+I.1.3. Kenntnisse betreffend Qualität der Fahrprüfung und Verkehrssinnbildung (8 UE)
+- – nicht diskriminierende und respektvolle Behandlung der Kandidaten
+- – festlegen und vermitteln, worauf sich der Kandidat in der Prüfung einzustellen hat (Prüfungs-psychologie)
+- – klar kommunizieren, wobei Inhalt, Stil- und Wortwahl der Zielgruppe entsprechen müssen und auf Fragen der Kandidaten einzugehen ist
+- – klare Rückmeldung in Bezug auf das Prüfungsergebnis
+- – Kenntnisse in Verkehrssinnbildung
+- – Wahrnehmungstraining
+- – Gefahrenerkennung
+- – Gefahrenvermeidung und Defensivtraining
+- – GDE-Matrix (Goals for Driver Education)
+- – Methoden der hierarchischen Beurteilung des Fahrerverhaltens (Können – Wissen – Fahrmotive)
+- – Prinzipien des Coachings (didaktische Methoden zur Vermittlung der Eigenverantwortung)
+I.1.4. Fahrzeugtechnische und physikalische Kenntnisse (2 UE)
+- – fahrzeugtechnische Kenntnisse (insbesondere Lenkung, Reifen, Bremsen, Beleuchtung)
+- – Kenntnisse der Ladungssicherung
+- – Kenntnisse über Fahrzeugphysik wie Geschwindigkeit, Reibung, Dynamik, Energie
+- – Kenntnisse in kraftstoffsparender und umweltschonender Fahrweise
+I.2. Praktische Ausbildung (44 UE)
+I.2.1. Persönliche hohe Fahrfertigkeiten (8 UE)
+- – praktische Übungen des Lehrplanes B, das sind die im § 11 Abs. 4 Z 2 FSG angeführten Übungen (Anlage 10c der KDV 1967)
+- – Fahren mit einem Anhänger inkl. Rangierübungen auf einem Übungsgelände (möglichst auch Klasse F)
+- – defensives Fahren
+- – Feedbackfahrt mit kommentierten Fahren in allen 4 Verkehrsräumen
+I.2.2. Kraftstoffsparende und umweltfreundliche Fahrweise (4 UE)
+- – Spritspartraining
+I.2.3. Fahrsicherheitstraining (8 UE)
+- – Teilnahme an einem Fahrsicherheitstraining entsprechend der Mehrphasenausbildung für die Klasse B oder Höherwertiges
+I.2.4. Hospitieren (24 UE)
+- – Teilnahme an Fahrprüfungen der Klassen B (möglichst auch Klasse F) mit selbstständigem Ausfüllen eines Prüfungsprotokolls
+- – simulierte Prüfungsfahrt
+**II. Ausbildung zum Fahrprüfer für die Klasse A**
+II.1. Theoretische Ausbildung (4 UE)
+- – klassenspezifische rechtliche Kenntnisse
+- – klassenspezifische fahrzeugtechnische und physikalische Kenntnisse
+- – klassenspezifische Theorie der Bewertung (defensives und partnerbewusstes Fahren) unter Be-achtung:
+  - – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeuges
+  - – Straßen- und Witterungsverhältnisse
+  - – anderer Verkehrsteilnehmer
+  - – Besprechung klassenspezifischer Inhalte des Prüferhandbuches
+II.2. Praktische Ausbildung (8 UE)
+II.2.1. Persönliche hohe Fahrfertigkeiten (4 UE)
+- – praktische Übungen des Lehrplanes A, u.zw. Spurgasse, Achterfahren usw. (Anlage 10b der KDV 1967)
+- – Fahren im Verkehr unter Beachtung:
+- – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeugs
+- – defensives Fahren
+II.2.2. Hospitieren (4 UE)
+- – Teilnahme an Fahrprüfungen der Klasse A mit selbständigem Ausfüllen eines Prüfungsprotokolls
+- – simulierte Prüfungsfahrt
+**III. Ausbildung zum Fahrprüfer für die Klasse BE**
+III.1. Theoretische Ausbildung (2 UE)
+Klassenspezifische fahrzeugtechnische und physikalische Kenntnisse
+- – klassenspezifische Theorie der Bewertung (defensives und partnerbewusstes Fahren) unter Be-achtung:
+  - – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeuges
+  - – Straßen- und Witterungsverhältnisse
+  - – anderer Verkehrsteilnehmer
+  - – Besprechung klassenspezifischer Inhalte des Prüfungshandbuches
+III.2. Praktische Ausbildung (2 UE)
+- – Hospitieren
+- – Teilnahme an Fahrprüfungen der Klassen BE oder CE mit selbstständigem Ausfüllen eines Prüf-ungsprotokolls
+- – simulierte Prüfungsfahrt
+**IV. Ausbildung zum Fahrprüfer für die Klassen C und CE**
+IV.1. Theoretische Ausbildung (6 UE für C + weitere 2 UE für CE)
+- – klassenspezifische rechtliche Kenntnisse
+- – klassenspezifische fahrzeugtechnische und physikalische Kenntnisse
+- – klassenspezifische Theorie der Bewertung (defensives und partnerbewusstes Fahren) unter Be-achtung:
+- – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeugs
+- – Straßen- und Witterungsverhältnisse
+- – anderer Verkehrsteilnehmer
+- – Ladungssicherung
+- – Besprechung klassenspezifischer Inhalte des Prüferhandbuches
+IV.2. Praktische Ausbildung (8 UE für C + weitere 4 UE für CE)
+IV.2.1. persönliche hohe Fahrfertigkeiten (2 UE für C + weitere 2 UE für CE)
+- – praktische Übungen des Lehrplanes C bzw. CE, u.zw. Rangierübungen und dgl. (Anlage 10g der KDV 1967)
+- – Fahren im Verkehr unter Beachtung:
+- – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeugs
+- – defensives Fahren
+IV.2.2. Hospitieren (6 UE für C+ weitere 2 UE für CE)
+- – Teilnahme an Fahrprüfungen der entsprechenden Klassen mit selbstständigem Ausfüllen eines Prüfungsprotokolls
+- – simulierte Prüfungsfahrt
+**V. Ausbildung zum Fahrprüfer für die Klassen D und DE**
+V.1. Theoretische Ausbildung (4 UE für D und weitere 2 UE für DE)
+- – klassenspezifische rechtliche Kenntnisse
+- – klassenspezifische fahrzeugtechnische und physikalische Kenntnisse
+- – klassenspezifische Theorie der Bewertung (defensives und partnerbewusstes Fahren) unter Be-achtung:
+  - – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeugs
+  - – Straßen- und Witterungsverhältnisse
+  - – anderer Verkehrsteilnehmer
+  - – Personensicherheit / Erste Hilfe
+  - – Ladungssicherung
+  - – Besprechung klassenspezifischer Inhalte des Prüferhandbuches
+V.2. Praktische Ausbildung (4 UE für D + weitere 2 UE für DE)
+V.2.1. persönliche hohe Fahrfertigkeiten (2 UE für D + weitere 1 UE für DE)
+- – Übungen im verkehrsfreien Raum laut Prüfprotokoll Klasse D1/D bzw. _E
+- – Fahren im Verkehr unter Beachtung:
+- – Blicktechnik, Geschwindigkeit, Sicherheitsabstand, sichere Handhabung des Fahrzeugs
+- – defensives Fahren
+V.2.2. Hospitieren (2 UE für D + weitere 1 UE für DE)
+- – Teilnahme an Fahrprüfungen der entsprechenden Klassen C, CE (möglichst auch Klassen D, DE) mit selbstständigem Ausfüllen eines Prüfprotokolls
+- – simulierte Prüfungsfahrt
+**VI. Theoretische Ausbildung zum Fahrprüfer für die Klasse F (2 UE)**
+- – klassenspezifische rechtliche Kenntnisse
+- – klassenspezifische fahrzeugtechnische und physikalische Kenntnisse
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40156569","since":"2013-10-03","amended_by":"BGBl. II Nr. 289/2013"} -->
+<!-- {"label":"Anl. 5","id":"NOR40216806","since":"2019-10-01","amended_by":"BGBl. II Nr. 229/2019"} -->
 
-| Anlage 5 Lehrplan für die Weiterbildung der Fahrprüfer I. Theoretische Weiterbildung I.1. Interaktiver Erfahrungsaustausch (8 UE) I.1.1 Moderierte Diskussion der Teilnehmer zu aktuellen Fragestellungen im Bereich der Fahrprüfungsabläufe (insbesondere in Anwendung der geltenden Rechtsvorschriften sowie des Prüferhandbuches unter Hauptaugenmerk auf Bewertungskriterien und deren konsistente Umsetzung, sowie auf Umsetzung in Extrem- und Grenzfällen) (4 UE) I.1.2 Fachvorträge und deren Nachbesprechung/Diskussion zu relevanten aktuellen Straßenverkehrssicherheitsthemen zur Erhaltung und Weiterentwicklung der Prüffähigkeit der Teilnehmer (insbesondere mit der Zielsetzung, dass der Prüfer die Prüfungen nach wie vor nach fairen und einheitlichen Anforderungen durchführt) (4 UE) I.2. Modulare Weiterbildungskurse I.2.1 Modul rechtliche Grundlagen (KFG, StVO, FSG, sowie Verordnungen – auch auf Grund umweltbezogener Maßnahmen, etc.) (4 UE) I.2.2 Modul technisch-physikalische Grundlagen (Wirkungsweisen von elektronischer Fahrerunterstützung wie z. B. EBS, ESP, ASR, TRSP etc.) (4 UE) I.2.3 Modul Verkehrssinnbildung (GDE-Matrix, Gefahrenfrüherkennung, Verhaltenstraining etc.) (4 UE) I.2.4 Modul Verkehrssinnbildung – Vertiefung (4 UE) I.2.5 Modul Ladungssicherung (Feststell- und Verzurrtechniken, Haltevorrichtungen, Plane, Arten von Verpackungen, Lastträger, Achslasten, bei der Fahrt wirkende Kräfte etc.) (4 UE) I.2.6 Modul Klasse A (Blicktechnik, Wahl der Fahrlinie, Fahrphysik-Kreiselkräfte, Partnerkunde, Gepäck, Fahren mit Beifahrer, etc.) (4 UE) I.2.7 Modul Klassen C und D (kinematische Kette für optimierte Nutzung, technische Merkmale und Funktionsweise der Sicherheitsausstattung, Ladungssicherheit durch Beladen und richtige Fahrzeugnutzung – Gewährleistung von Sicherheit und Komfort der Fahrgäste, etc.) (4 UE) I.2.8 Modul Theorie der ökonomischen Fahrweise (vorausschauendes risikoprognostizierendes Fahrverhalten und Kenntnis von Drehmomentkurven, spezifischen Verbrauchskurven und optimaler Nutzung des Drehzahlmessers) (4 UE) II. Praktische Weiterbildung II.1. Modul Übungen im verkehrsfreien Raum (Rangierübungen, Umkehren, Rückwärtsfahren, Anfahren auf Steigungen, Einfahren in Parklücken, Halt, Verzögerung etc.) (4 UE) II.2. Modul Fahrsicherheitstraining (insbesondere Bremsübungen, Gefahrenbremsung, Notbremsung, Bremsausweichübung, Bremsen auf einseitig glatter Fahrbahn, richtiges Kurvenfahren und korrigieren eines unter- bzw. übersteuernden Fahrzeuges) (4 UE) II.3. Modul Fahrsicherheitstraining – Vertiefung (4 UE) II.4. Modul Ökonomisches Fahren (Fahrt in einer Dauer von mindestens 30 Minuten mit gleichzeitiger Messung des Kraftstoffverbrauches und der Fahrtdauer, Besprechung der Eckpunkte der umweltbewussten Fahrweise, Wiederholung der Fahrt, Gegenüberstellung beider Fahrten insbesondere des Treibstoffverbrauches, Analyse der Ergebnisse des Vergleiches der beiden Fahrten insb. in Hinblick auf Verbrauch und Verkehrssicherheit) (4 UE) II.5. Modul Klasse A (Gruppenfahrt, Fahrt in einer Dauer von mindestens 90 Minuten, Nachbesprechung und Analyse der erlebten Verkehrssituationen und aller sicherheitsrelevanten Aspekte – aktives und passives Erleben der Verkehrsdynamik, Blickfiltertraining, Partnerkunde) (4 UE) II.6. Modul Fahrsicherheitstraining Klasse A (Slalom, Bremsübungen, Bremsausweichübung, Kurventechnik, Handlingtraining, Blicktechnik, Sicherheitstipps etc.) (4 UE) II.7. Modul Fahrsicherheitstraining Klasse A – Vertiefung (4 UE) II.8. Modul Übungen im Langsamfahrbereich im verkehrsfreien Raum für die Klassen C und D (Rangierübungen, Umkehren, Rückwärtsfahren, Anfahren auf Steigungen, Einfahren in Parklücken, seitlich an Rampe, rückwärts an Rampe, Zielbremsung etc.) (4 UE) II.9 Modul Ökonomisches Fahren für die Klassen C und D (Inhalte wie in II.4. abgestimmt auf Kraftfahrzeuge mit größeren Längsabmessungen und/oder höheren Gewichten) (4 UE) II.10. Modul praktische Ladungssicherung (Niederzurren von Stückgut, Überprüfen der Vorspannkraft, Direktzurren einer Ladung, praktische Handhabe von Ladungssicherungshilfsmitteln wie z. B. Antirutschmaterialien, Nachmessung der richtigen Ladungssicherung mittels ausgewählter Berechnungsmethoden etc.) (4 UE) II.11. Modul Abnahme praktischer Fahrprüfungen (Ausfahrt, Simulierung der Abnahme einer Fahrprüfung, Nachbesprechung und Analyse der erlebten Situationen) (4 UE) II.12. Hospitieren, Teilnahme an Fahrprüfungen mit selbständigem Ausfüllen eines Prüfprotokolls sowie eventuell Teilnahme an Audits (4 UE) |
+| Anlage 5 Lehrplan für die Weiterbildung der Fahrprüfer I. Theoretische Weiterbildung I.1. Interaktiver Erfahrungsaustausch (8 UE) I.1.1 Moderierte Diskussion der Teilnehmer zu aktuellen Fragestellungen im Bereich der Fahrprüfungsabläufe (insbesondere in Anwendung der geltenden Rechtsvorschriften sowie des Prüferhandbuches unter Hauptaugenmerk auf Bewertungskriterien und deren konsistente Umsetzung, sowie auf Umsetzung in Extrem- und Grenzfällen) (4 UE) I.1.2 Fachvorträge und deren Nachbesprechung/Diskussion zu relevanten aktuellen Straßenverkehrssicherheitsthemen zur Erhaltung und Weiterentwicklung der Prüffähigkeit der Teilnehmer (insbesondere mit der Zielsetzung, dass der Prüfer die Prüfungen nach wie vor nach fairen und einheitlichen Anforderungen durchführt) (4 UE) I.2. Modulare Weiterbildungskurse I.2.1 Modul rechtliche Grundlagen (KFG, StVO, FSG, sowie Verordnungen – auch auf Grund umweltbezogener Maßnahmen, etc.) (4 UE) I.2.2 Modul technisch-physikalische Grundlagen (Wirkungsweisen von elektronischer Fahrerunterstützung wie z. B. EBS, ESP, ASR, TRSP etc.) (4 UE) I.2.3 Modul Verkehrssinnbildung (GDE-Matrix, Gefahrenfrüherkennung, Verhaltenstraining etc.) (4 UE) I.2.4 Modul Verkehrssinnbildung – Vertiefung (4 UE) I.2.5 Modul Ladungssicherung (Feststell- und Verzurrtechniken, Haltevorrichtungen, Plane, Arten von Verpackungen, Lastträger, Achslasten, bei der Fahrt wirkende Kräfte etc.) (4 UE) I.2.6 Modul Klasse A (Blicktechnik, Wahl der Fahrlinie, Fahrphysik-Kreiselkräfte, Partnerkunde, Gepäck, Fahren mit Beifahrer, etc.) (4 UE) I.2.7 Modul Klassen C und D (kinematische Kette für optimierte Nutzung, technische Merkmale und Funktionsweise der Sicherheitsausstattung, Ladungssicherheit durch Beladen und richtige Fahrzeugnutzung – Gewährleistung von Sicherheit und Komfort der Fahrgäste, etc.) (4 UE) I.2.8 Modul Theorie der ökonomischen Fahrweise (vorausschauendes risikoprognostizierendes Fahrverhalten und Kenntnis von Drehmomentkurven, spezifischen Verbrauchskurven und optimaler Nutzung des Drehzahlmessers) (4 UE) I.2.9. Modul Prüfungspsychologie, Kommunikation und Pädagogik (Theoretische Behandlung der Prüfungssituation, Gesprächsführung und -techniken, Aggressions- und Stressmanagement, Umgang mit eingeschränkter Fahrtüchtigkeit) I.2.10. Modul Auditoren-Weiterbildung (für die als Auditoren tätigen Fahrprüfer relevante Inhalte nach Stand der Technik und aktuellen Forschungsergebnissen) II. Praktische Weiterbildung II.1. Modul Übungen im verkehrsfreien Raum (Rangierübungen, Umkehren, Rückwärtsfahren, Anfahren auf Steigungen, Einfahren in Parklücken, Halt, Verzögerung etc.) (4 UE) II.2. Modul Fahrsicherheitstraining (insbesondere Bremsübungen, Gefahrenbremsung, Notbremsung, Bremsausweichübung, Bremsen auf einseitig glatter Fahrbahn, richtiges Kurvenfahren und korrigieren eines unter- bzw. übersteuernden Fahrzeuges) (4 UE) II.3. Modul Fahrsicherheitstraining – Vertiefung (4 UE) II.4. Modul Ökonomisches Fahren (Fahrt in einer Dauer von mindestens 30 Minuten mit gleichzeitiger Messung des Kraftstoffverbrauches und der Fahrtdauer, Besprechung der Eckpunkte der umweltbewussten Fahrweise, Wiederholung der Fahrt, Gegenüberstellung beider Fahrten insbesondere des Treibstoffverbrauches, Analyse der Ergebnisse des Vergleiches der beiden Fahrten insb. in Hinblick auf Verbrauch und Verkehrssicherheit) (4 UE) II.5. Modul Klasse A (Gruppenfahrt, Fahrt in einer Dauer von mindestens 90 Minuten, Nachbesprechung und Analyse der erlebten Verkehrssituationen und aller sicherheitsrelevanten Aspekte – aktives und passives Erleben der Verkehrsdynamik, Blickfiltertraining, Partnerkunde) (4 UE) II.6. Modul Fahrsicherheitstraining Klasse A (Slalom, Bremsübungen, Bremsausweichübung, Kurventechnik, Handlingtraining, Blicktechnik, Sicherheitstipps etc.) (4 UE) II.7. Modul Fahrsicherheitstraining Klasse A – Vertiefung (4 UE) II.8. Modul Übungen im Langsamfahrbereich im verkehrsfreien Raum für die Klassen C und D (Rangierübungen, Umkehren, Rückwärtsfahren, Anfahren auf Steigungen, Einfahren in Parklücken, seitlich an Rampe, rückwärts an Rampe, Zielbremsung etc.) (4 UE) II.9 Modul Ökonomisches Fahren für die Klassen C und D (Inhalte wie in II.4. abgestimmt auf Kraftfahrzeuge mit größeren Längsabmessungen und/oder höheren Gewichten) (4 UE) II.10. Modul praktische Ladungssicherung (Niederzurren von Stückgut, Überprüfen der Vorspannkraft, Direktzurren einer Ladung, praktische Handhabe von Ladungssicherungshilfsmitteln wie z. B. Antirutschmaterialien, Nachmessung der richtigen Ladungssicherung mittels ausgewählter Berechnungsmethoden etc.) (4 UE) II.11. Modul Abnahme praktischer Fahrprüfungen (Ausfahrt, Simulierung der Abnahme einer Fahrprüfung, Nachbesprechung und Analyse der erlebten Situationen) (4 UE) II.12. Hospitieren, Teilnahme an Fahrprüfungen mit selbständigem Ausfüllen eines Prüfprotokolls sowie eventuell Teilnahme an Audits (4 UE) II.13. Modul praktische Übungen zu Prüfungspsychologie, Kommunikation und Pädagogik (Gecoachtes (Kamera-)Training, simulierte Prüfungen mit Schwerpunkt Didaktik, Aggressions- und Stressbewältigung, Umgang mit eingeschränkter Fahrtüchtigkeit) II.14. Modul klassenspezifische Übungen zu speziellen Themen (praktische Erfahrungen in der spezi-fischen Fahrzeugklasse und zur Partnerkunde, Übungen im verkehrsfreien Raum und Fahren im Verkehr mit der entsprechenden Fahrzeugklasse unter Auswahl einer geeigneten Prüfstrecke/geeigneter Prüfstrecken, praktische Übungen im Bereich Notfalltraining (bei Fahrzeugen) bezogen auf den/die gewählten Schwerpunkt/e.) |
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR40140911","since":"2012-07-05","amended_by":"BGBl. II Nr. 244/2012"} -->
