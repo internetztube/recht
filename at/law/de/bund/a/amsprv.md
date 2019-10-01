@@ -249,3 +249,8 @@ und örtlich für ganz Wien zuständig.
 
 § 20. (1) § 4 Abs. 2 Z 1 bis 13 in der Fassung der Verordnung BGBl. II Nr. 76/2019 tritt mit 25. März 2019 in Kraft.
 (2) § 3 Z 6 in der Fassung der Verordnung BGBl. II Nr. 76/2019 tritt mit 1. Juli 2019 in Kraft.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40217677","since":"2019-10-01","amended_by":"BGBl. II Nr. 283/2019"} -->
+
+§ 21. § 4 Abs. 2 Z 2 in der Fassung der Verordnung BGBl. II Nr. 283/2019 tritt mit 28. Oktober 2019 in Kraft.
