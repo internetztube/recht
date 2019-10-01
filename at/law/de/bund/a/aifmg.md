@@ -778,7 +778,7 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 (11) Die FMA kann bei Umbrella-Konstruktionen auch den Vertrieb von Anteilen eines AIF, die im Geltungsbereich dieses Bundesgesetzes vertrieben werden dürfen, unter Beachtung des Abs. 9 untersagen, wenn weitere Anteile von Teilfonds derselben Umbrella-Konstruktion im Geltungsbereich dieses Bundesgesetzes vertrieben werden, die das Anzeigeverfahren nach Abs. 3 nicht ordnungsgemäß durchlaufen haben.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40216278","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 48","id":"NOR40216279","since":"2019-10-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **8.Teil**
 **Vertrieb an Privatkunden**
@@ -789,8 +789,9 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 - 3. sofern er über eine Konzession gemäß dem 2. Teil dieses Bundesgesetzes verfügt, AIF in Immobilien, die die Bedingungen der Abs. 5 und 6 erfüllen,
 - 4. sofern er über eine Konzession gemäß dem 2. Teil dieses Bundesgesetzes verfügt, AIF, die die Bedingungen der Abs. 7 und 8 erfüllen (Managed Futures Funds),
 - 5. sofern er über eine Konzession gemäß dem 2. Teil dieses Bundesgesetzes verfügt, AIF, die die Bedingungen der Abs. 8a und 8b erfüllen (Private-Equity-Dachfonds),
-- 6. sofern er über eine Konzession gemäß dem 2. Teil dieses Bundesgesetzes verfügt, AIF, die die Bedingungen der Abs. 8c und 8d erfüllen (AIF in Unternehmensbeteiligungen).
-(1a) Der Anleger bestätigt im Falle einer Investition gemäß Abs. 1 Z 4, 5 oder 6 schriftlich, in einem vom Vertrag über die Investitionsverpflichtung getrennten Dokument, dass er sich der Risiken im Zusammenhang mit der beabsichtigten Investition bewusst ist und die AIF-Verwaltungsgesellschaft oder sofern der Vertrieb nicht direkt erfolgt, die den Vertrieb durchführende natürliche oder juristische Person seinen Sachverstand, Erfahrungen und Kenntnisse bewertet hat. Die AIF-Verwaltungsgesellschaft oder sofern der Vertrieb nicht direkt erfolgt, die den Vertrieb durchführende natürliche oder juristische Person muss hinreichend davon überzeugt sein, dass der Anleger in der Lage ist, seine Anlageentscheidungen selbst zu treffen und die mit der Investition einhergehenden Risiken zu verstehen und dass eine solche Verpflichtung für den Anleger angemessen ist.
+- 6. sofern er über eine Konzession gemäß dem 2. Teil dieses Bundesgesetzes verfügt, AIF, die die Bedingungen der Abs. 8c und 8d erfüllen (AIF in Unternehmensbeteiligungen);
+- 7. sofern er über eine Konzession gemäß dem 2. Teil dieses Bundesgesetzes verfügt, AIF, die die Bedingungen der Abs. 8e und 8f erfüllen (Mittelstandsfinanzierungsgesellschaft).
+(1a) Der Anleger bestätigt im Falle einer Investition gemäß Abs. 1 Z 4, 5, 6 oder 7 schriftlich, in einem vom Vertrag über die Investitionsverpflichtung getrennten Dokument, dass er sich der Risiken im Zusammenhang mit der beabsichtigten Investition bewusst ist und die AIF-Verwaltungsgesellschaft oder sofern der Vertrieb nicht direkt erfolgt, die den Vertrieb durchführende natürliche oder juristische Person seinen Sachverstand, Erfahrungen und Kenntnisse bewertet hat. Die AIF-Verwaltungsgesellschaft oder sofern der Vertrieb nicht direkt erfolgt, die den Vertrieb durchführende natürliche oder juristische Person muss hinreichend davon überzeugt sein, dass der Anleger in der Lage ist, seine Anlageentscheidungen selbst zu treffen und die mit der Investition einhergehenden Risiken zu verstehen und dass eine solche Verpflichtung für den Anleger angemessen ist.
 (2) Soweit die Anforderungen des ImmoInvFG für die Verwaltung und den Vertrieb von Immobilienfonds gemäß ImmoInvFG über dieses Bundesgesetz hinausgehen, sind jene Vorschriften maßgeblich.
 (3) Soweit die Anforderungen des InvFG 2011 für die Verwaltung und den Vertrieb von AIF über dieses Bundesgesetz hinausgehen, sind für die Verwaltung und den Vertrieb von AIF gemäß dem 3. Teil erstes Hauptstück des InvFG 2011 jene Vorschriften maßgeblich.
 (4) Soweit dieses Bundesgesetz über die Anforderungen des ImmoInvFG oder des InvFG 2011 für die Verwaltung und den Vertrieb von AIF an Privatkunden hinausgeht, sind für die Verwaltung und den Vertrieb von AIF oder Immobilienfonds die Vorschriften dieses Bundesgesetzes maßgeblich.
@@ -875,6 +876,22 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 - 2. im Falle, dass der AIF in Unternehmensbeteiligungen keinen Prospekt gemäß KMG 2019 zu erstellen hat, die Informationen gemäß § 21;
 - 3. der letzte Jahresbericht gemäß § 20;
 - 4. eine Bestätigung des AIFM, dass die Bedingungen des Abs. 8c eingehalten werden.
+(8e) Die FMA hat einen AIF im Sinne des § 6b des Körperschaftsteuergesetzes 1988 KStG 1988, BGBl. Nr. 401/1988 (Mittelstandsfinanzierungsgesellschaft) zum Vertrieb an Privatkunden zu bewilligen, wenn
+- 1. die Voraussetzungen des § 6b Abs. 1 KStG 1988 erfüllt sind und die Bestimmungen des § 6b Abs. 2 KStG 1988 eingehalten werden,
+- 2. der gemäß § 17 ermittelte Nettoinventarwert des AIF im Sinne des § 6b KStG 1988 jedes Mal dann veröffentlicht wird, wenn eine Ausgabe oder eine Rücknahme der Anteile des AIF im Sinne des § 6b KStG 1988 stattfindet, mindestens aber einmal im Quartal;
+- 3. sämtliche Vertriebsunterlagen an drucktechnisch hervorgehobener Stelle einen Hinweis auf das besondere mit dieser Veranlagung verbundene Risiko (Risikohinweis) und die eingeschränkte Liquidität enthalten;
+- 4. ein Halbjahresbericht spätestens zwei Monate nach Ablauf des Halbjahres erstellt wird;
+- 5. ein Kundeninformationsdokument in deutscher Sprache, das die wesentlichen Anlegerinformationen enthält und dem KID gemäß § 134 InvFG 2011 sowie der dazu erlassenen Verordnung gleichwertig ist, vorliegt;
+- 6. der Privatkunde korrekte Informationen vorlegt, dass er über unbelastete Bankguthaben und Finanzinstrumente gemäß § 1 Z 7 WAG 2018 im Wert von mehr als 100 000 Euro verfügt;
+- 7. der Privatkunde höchstens 10 vH der Summe aus seinen zur Verfügung stehenden Bankguthaben und Finanzinstrumenten gemäß § 1 Z 7 WAG 2018, mindestens aber 10 000 Euro in einen AIF im Sinne des § 6b KStG 1988 veranlagt;
+- 8. sichergestellt ist, dass keine Vorzugsbehandlung einer Gruppe von Anlegern gemäß § 10 Abs. 1 Z 6 gegeben ist, welche die Interessen dieser Gruppe über die Interessen von Privatanlegern stellt;
+- 9. sichergestellt ist, dass sich die Verwahrstelle bei Verlust von Finanzinstrumenten, die von einem Dritten gemäß § 19 Abs. 11 verwahrt werden, gegenüber dem AIF nicht von der Haftung befreien kann.
+(8f) Dem Antrag auf Bewilligung eines AIF im Sinne des § 6b KStG 1988 gemäß Abs. 8e sind beizufügen:
+- 1. Im Falle, dass der AIF im Sinne des § 6b KStG 1988 einen Prospekt gemäß KMG 2019 zu erstellen hat, der gemäß § 7 KMG 2019 oder gemäß Art. 20 der Verordnung (EU) 2017/1129 geprüfte bzw. gebilligte Prospekt. Die gemäß § 21 Abs. 3 erforderlichen ergänzenden Angaben gemäß § 21 Abs. 1 und 2 sind gesondert vorzulegen, wobei im Prospekt die bereits enthaltenen Angaben gemäß § 21 deutlich gekennzeichnet sein müssen. Die gemäß § 7 KMG 2019 oder gemäß Art. 20 der Verordnung (EU) 2017/1129 vorgesehene Prospektprüfung und -billigung erstreckt sich nicht auf diese ergänzenden Angaben;
+- 2. im Falle, dass der AIF im Sinne des § 6b KStG 1988 keinen Prospekt gemäß KMG 2019 zu erstellen hat, die Informationen gemäß § 21;
+- 3. der letzte Jahresbericht gemäß § 20;
+- 4. die zuletzt ausgestellte Bescheinigung des Finanzamts Wien 1/23 gemäß § 6b Abs. 5 KStG 1988;
+- 5. eine Bestätigung des AIFM, dass die Bedingungen des Abs. 8e eingehalten werden.
 (9) Sind Angaben und Unterlagen gegenüber der gemäß § 29 erstatteten Bewilligung unverändert, kann unter Verweis auf jene eine erneute Übermittlung unterbleiben.
 (10) Beginn und Ende des Vertriebs sind der FMA unverzüglich anzuzeigen. Weiters hat der AIFM der FMA das vorübergehende Unterbleiben der Rücknahme der Anteilscheine, wobei außergewöhnliche Umstände vorliegen müssen, und die Wiederaufnahme der Rücknahme der Anteilscheine unverzüglich anzuzeigen sowie die Anleger durch öffentliche Bekanntmachung über das Unterbleiben der Rücknahme der Anteilscheine und die Wiederaufnahme von deren Rücknahme zu unterrichten.
 (11) Die FMA kann mittels Verordnung die Ausgestaltung der Risikohinweise gemäß Abs. 5 Z 5, Abs. 7 Z 9, Abs. 8a Z 4 und Abs. 8c Z 8 festlegen sowie weitere Hinweise vorschreiben.
@@ -884,7 +901,7 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 eingesetzt wird. § 52 findet keine Anwendung.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40216281","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 49","id":"NOR40216280","since":"2019-10-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Vertrieb von EU-AIF aus anderen Mitgliedstaaten und Nicht-EU-AIF durch österreichische AIFM oder von AIF durch EU-AIFM mit Sitz in einem anderen Mitgliedstaat oder durch Nicht-EU-AIFM an Privatkunden und qualifizierte Privatkunden**
 § 49. (1) Inländische AIFM können EU-AIF aus anderen Mitgliedstaaten sowie gemäß der Richtlinie 2011/61/EU verwaltete Nicht-EU-AIF, EU-AIFM mit Sitz in einem anderen Mitgliedstaat sowie Nicht-EU-AIFM können von ihnen gemäß der Richtlinie 2011/61/EU verwaltete EU-AIF und Nicht-EU-AIF in Österreich an Privatkunden vertreiben, wenn:
@@ -894,7 +911,7 @@ eingesetzt wird. § 52 findet keine Anwendung.
   - a) Anteilen an Immobilienfonds gemäß Immobilien-Investmentfondsgesetz,
   - b) AIF gemäß dem 3. Teil erstes Hauptstück InvFG 2011,
   - c) AIF in Immobilien gemäß § 48 Abs. 1 Z 3,
-  - d) AIF gemäß § 48 Abs. 7, 8a und 8c oder
+  - d) AIF gemäß § 48 Abs. 7, 8a, 8c und 8e oder
   - e) der AIF ein AIF ist, der materiell einem OGAW der Richtlinie 2009/65/EU gleichwertig ist, jedoch von einem Nicht-EU-AIFM verwaltet wird.
 (2) Beabsichtigt ein AIFM, Anteile solcher AIF in Österreich an Privatkunden zu vertreiben, so hat er der FMA für jeden AIF, den er zu vertreiben beabsichtigt, ein Anzeigeschreiben zu übermitteln. Sind Angaben und Unterlagen gegenüber der gemäß §§ 31, 38 oder 47 erstatteten Anzeige unverändert, kann unter Verweis auf jene Anzeige eine erneute Übermittlung unterbleiben.
 (3) Der Anzeige sind beizufügen:
@@ -1023,10 +1040,10 @@ Die AIFM haben der FMA alle erforderlichen Auskünfte über die Grundlagen der K
 (2) Falls die Anforderungen dieses Bundesgesetzes weiterhin nicht eingehalten werden, hat die FMA anzuordnen, dass der AIFM die Bestellung für die Verwaltung des betroffenen AIF zurücklegt, sofern es sich um einen EU-AIFM oder einen EU-AIF handelt. In diesem Fall darf der AIF nicht mehr in der Union vertrieben werden. Im Falle eins Nicht-EU-AIFM, der einen Nicht-EU-AIF verwaltet, darf der AIF nicht weiter in der Union vertrieben werden. Die FMA hat unverzüglich die zuständigen Behörden der Aufnahmemitgliedstaaten des AIFM von der Anordnung in Kenntnis zu setzen. § 9 Abs. 3 ist sinngemäß anzuwenden.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40204787","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 58","id":"NOR40204788","since":"2019-10-01","amended_by":"BGBl. I Nr. 67/2018"} -->
 
 **Form der Kommunikation mit der FMA – elektronische Übermittlung**
-§ 58. Die FMA kann durch Verordnung vorschreiben, dass die Anzeigen und Übermittlungen gemäß § 1 Abs. 5 Z 4, 5 und 5a, § 8 Abs. 1, § 18 Abs. 1 Z 1, § 20 Abs. 1, § 22 Abs. 1 bis 5 und 7, § 25 Abs. 1, § 29 Abs. 2, § 30 Abs. 2 und 6, § 32 Abs. 2, 3 und 6, § 35 Abs. 2 und 6, § 36 Abs. 2 und 7, § 38 Abs. 2, 6 und 7, § 39 Abs. 1 und 9, § 40 Abs. 2, 4 und 9, § 42 Abs. 3, 5 und 10, § 44 Abs. 2, 3 und 5, § 47 Abs. 3, 7 und 8, § 48 Abs. 6, 8, 8b und 8d, § 49 Abs. 2, 3, 9 und 11 ausschließlich in elektronischer Form zu erfolgen haben sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
+§ 58. Die FMA kann durch Verordnung vorschreiben, dass die Anzeigen und Übermittlungen gemäß „§ 1 Abs. 5 Z 4, 5 und 5a, § 8 Abs. 1, § 18 Abs. 1 Z 1, § 20 Abs. 1, § 22 Abs. 1 bis 5 und 7, § 25 Abs. 1, § 29 Abs. 2, § 30 Abs. 2 und 6, § 32 Abs. 2, 3 und 6, § 35 Abs. 2 und 6, § 36 Abs. 2 und 7, § 38 Abs. 2, 6 und 7, § 39 Abs. 1 und 9, § 40 Abs. 2, 4 und 9, § 42 Abs. 3, 5 und 10, § 44 Abs. 2, 3 und 5, § 47 Abs. 3, 7 und 8, § 48 Abs. 6, 8, 8b, 8d und 8f, § 49 Abs. 2, 3, 9 und 11 ausschließlich in elektronischer Form zu erfolgen haben sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40153904","since":"2013-07-22"} -->
