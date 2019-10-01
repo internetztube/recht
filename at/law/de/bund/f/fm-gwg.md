@@ -22,7 +22,7 @@ language_status: "official"
 (2) Dieses Bundesgesetz dient ferner der Regelung des Koordinierungsgremiums zur Entwicklung von Maßnahmen und Strategien zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung, der von diesem Gremium zu erstellenden nationalen Risikoanalyse und der Besorgung der damit im Zusammenhang erforderlichen Statistik- und Analyseaufgaben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40203514","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40216647","since":"2019-10-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Begriffsbestimmungen**
 § 2. Für die Zwecke dieses Bundesgesetzes bezeichnet der Ausdruck:
@@ -75,6 +75,13 @@ Keine der unter lit. a bis h genannten öffentlichen Funktionen umfasst Funktion
 - 18. Drittland: jeden Staat, der kein Mitgliedstaat gemäß Z 17 ist.
 - 19. Lebensversicherungsverträge: Lebensversicherungsverträge (Zweige 19 bis 22 gemäß Anlage A zum VAG 2016) und Lebensversicherungsverträge und andere Versicherungen mit Anlagezweck, sofern diese im Wege der Niederlassungsfreiheit im Inland vertrieben werden.
 - 20. Europäische Aufsichtsbehörden: die Europäische Bankenaufsichtsbehörde gemäß Verordnung (EU) Nr. 1093/2010, die Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung gemäß Verordnung (EU) Nr. 1094/2010 und die Europäische Wertpapier- und Marktaufsichtsbehörde gemäß Verordnung (EU) Nr. 1095/2010.
+(Anm.: Z 21 tritt mit 10.1.2020 in Kraft)
+- 22. Dienstleister in Bezug auf virtuelle Währungen: alle Dienstleister, die eine oder mehrere der folgenden Dienstleistungen anbieten
+  - a) Dienste zur Sicherung privater kryptografischer Schlüssel, um virtuelle Währungen im Namen eines Kunden zu halten, zu speichern und zu übertragen (Anbieter von elektronischen Geldbörsen);
+  - b) den Tausch von virtuellen Währungen in Fiatgeld und umgekehrt;
+  - c) den Tausch einer oder mehrerer virtueller Währungen untereinander;
+  - d) die Übertragung von virtuellen Währungen;
+  - e) die Zurverfügungstellung von Finanzdienstleistungen für die Ausgabe und den Verkauf von virtuellen Währungen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40216674","since":"2019-08-01","amended_by":"BGBl. I Nr. 62/2019"} -->
@@ -483,6 +490,20 @@ gerichtet werden.
 (2) Kommt das Kredit- oder Finanzinstitut gemäß Art. 3 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat der Aufforderung gemäß Abs. 1 nicht nach, so hat die FMA dies der zuständigen Behörde des Herkunftsmitgliedstaats mitzuteilen und diese zu ersuchen, die geeigneten Maßnahmen zur Behebung der Mängel zu ergreifen.
 (3) Ergreift die zuständige Behörde des Herkunftsmitgliedstaats keine Maßnahmen oder erweisen sich ihre Maßnahmen als unzureichend oder unwirksam, so hat die FMA unter Anwendung des § 31 die erforderlichen und geeigneten Anordnungen gegen das Kredit- oder Finanzinstitut gemäß Art. 3 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat zu treffen. Vor Anordnung einer Maßnahme nach diesem Absatz ist die zuständige Behörde des Herkunftsmitgliedstaats zu verständigen.
 (4) Ist eine Maßnahme zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäscherei und Terrorismusfinanzierung dringend erforderlich, so hat die FMA ohne Verfahren gemäß Abs. 1 bis 3 unter Anwendung des § 31 die erforderlichen und geeigneten Anordnungen gegen das Kredit- oder Finanzinstitut gemäß Art. 3 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat zu treffen. Nach Anordnung einer Maßnahme nach diesem Absatz ist die zuständige Behörde des Herkunftsmitgliedstaats zu verständigen.
+
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR40216670","since":"2019-10-01"} -->
+
+**Registrierung von Dienstleistern von virtuellen Währungen**
+§ 32a. (1) Beabsichtigt ein Dienstleister gemäß § 2 Z 22 im Inland seine Tätigkeit zu erbringen oder vom Inland aus seine Tätigkeiten anzubieten, so hat er zuvor bei der FMA eine Registrierung zu beantragen. Dem Antrag sind folgende Angaben und Unterlagen anzuschließen:
+- 1. Der Name oder die Firma des Dienstleisters und sofern vorhanden der oder die Geschäftsleiter;
+- 2. der Sitz des Unternehmens und die für Zustellungen maßgebliche Geschäftsanschrift;
+- 3. eine Beschreibung des Geschäftsmodells, aus dem insbesondere die Art der beabsichtigten Dienstleistungen hervorgeht;
+- 4. eine Beschreibung des internen Kontrollsystems, das der Antragsteller einzuführen beabsichtigt, sowie eine Beschreibung der geplanten Strategien und Verfahren, um die Anforderungen dieses Bundesgesetzes und der Verordnung (EU) 2015/847 zu erfüllen und
+- 5. bei juristischen Personen zusätzlich die Identität und die Höhe des Beteiligungsbetrages der Eigentümer, die direkt oder indirekt eine qualifizierte Beteiligung gemäß Art. 4 Abs. 1 Nr. 36 der Verordnung (EU) Nr. 575/2013 am Antragsteller halten.
+(2) Verfügt die FMA aufgrund der Angaben und Unterlagen gemäß Abs. 1 über konkrete Anhaltspunkte, dass die Anforderungen dieses Bundesgesetzes nicht erfüllt werden können oder hat die FMA Zweifel an der persönlichen Zuverlässigkeit des oder der Geschäftsleiter, der natürlichen Person, die eine qualifizierte Beteiligung hält (Abs. 1 Z 5) oder der natürlichen Person, die beabsichtigt als Dienstleister gemäß § 2 Z 22 tätig zu werden, hat die FMA die Registrierung nicht vorzunehmen.
+(3) Änderungen der in Abs. 1 genannten Angaben hat der Dienstleister der FMA unverzüglich anzuzeigen.
+(4) Die Angaben gemäß Abs. 1 Z 1, 2 und 3 hat die FMA auf ihrer offiziellen Website zu veröffentlichen und laufend aktuell zu halten
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40195216","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
