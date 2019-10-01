@@ -1421,12 +1421,6 @@ Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 129/2017 können bereits a
 **Übergangsrecht zur Abschnittsgliederung für den Studienbeginn vor dem Studienjahr 2013/14**
 § 82b. Bachelorstudien, die vor dem 1. Oktober 2013 begonnen wurden, sind bis zu deren Auslaufen weiterhin mit einer Studienabschnittsgliederung zu führen.
 
-## § 82c
-<!-- {"label":"§ 82c","id":"NOR40196620","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
-
-**Übergangsrecht für Absolventinnen und Absolventen sechssemestriger Bachelorstudien**
-§ 82c. Abweichend von § 38d ist die Zulassung zu einem Masterstudium für das Lehramt Primarstufe und für das Lehramt Sekundarstufe (Berufsbildung) nach Absolvierung eines einschlägigen sechssemestrigen Bachelorstudiums für ein Lehramt auch nach Erbringung weiterer 60 ECTS-Anrechnungspunkte durch die Absolvierung einschlägiger Studien im Rahmen der Aus-, Fort- und Weiterbildung an einer Pädagogischen Hochschulen oder einer Universität möglich.
-
 ## § 82d
 <!-- {"label":"§ 82d","id":"NOR40153481","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
