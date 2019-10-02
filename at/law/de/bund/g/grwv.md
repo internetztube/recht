@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Wird der Grundstückswert als Summe des hochgerechneten (anteiligen) dreifachen Bodenwertes gemäß § 53 Abs. 2 erster und zweiter Satz des Bewertungsgesetzes 1955 – BewG. 1955, BGBl. Nr. 148/1955, in der Fassung des Bundesgesetzes, BGBl. I Nr. 34/2015 (Grundwert) und des (anteiligen) Wertes des Gebäudes (Gebäudewert) ermittelt, ist nach § 2 vorzugehen. Wird der Grundstückswert in Höhe eines von einem geeigneten Immobilienpreisspiegel abgeleiteten Wertes ermittelt, ist nach § 3 vorzugehen. Für jede wirtschaftliche Einheit gemäß § 2 BewG. 1955 kann die Ermittlungsmethode frei gewählt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40177559","since":"2016-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40217973","since":"2019-10-02","amended_by":"BGBl. II Nr. 291/2019"} -->
 
 **Pauschalwertmodell**
 § 2. (1) Je nach Beschaffenheit der wirtschaftlichen Einheit, für die der Grundstückswert zu ermitteln ist, ist entweder nur der Grundwert (Abs. 2), nur der Gebäudewert (Abs. 3) oder beides zu berechnen.
@@ -60,20 +60,30 @@ Die Grundrissfläche eines Kellergeschoßes ist bei der Ermittlung der Bruttogru
   - d) Erstmaliger Einbau oder Austausch von Badezimmern
   - e) Austausch von mindestens 75% der Fenster
 Wird nur ein Teil eines Gebäudes saniert und können die Sanierungsmaßnahmen diesem Gebäudeteil zugeordnet werden (z. B. Anbau, Dachbodenausbau oder Sanierung einer Eigentumswohnung), ist Z 4 nach der Beschaffenheit des jeweiligen Gebäudeteiles anzuwenden. Kann keine Zuordnung vorgenommen werden, liegt eine Teilsanierung vor, wenn mindestens zwei Maßnahmen bei mehr als der Hälfte des Gebäudes umgesetzt wurden.
+(4) Ermittlung des Grundstückswertes eines Baurechtes und des mit einem Baurecht belasteten Grundstückes:
+- 1. Grundwert
+  - a) Beträgt die Dauer des Baurechtes im Zeitpunkt des Entstehens der Steuerschuld noch 50 Jahre oder mehr, ist der Grundwert des Baurechtes in Höhe des Grundwertes des unbebauten Grundstückes (Abs. 2) und der Grundwert des belasteten Grundstückes mit Null anzusetzen.
+  - b) Beträgt die Dauer des Baurechtes im Zeitpunkt des Entstehens der Steuerschuld weniger als 50 Jahre, ist der Grundwert des Baurechtes mit 2% des Grundwertes des unbebauten Grundstückes (Abs. 2) für jedes volle Jahr der restlichen Dauer des Baurechtes anzusetzen. Der Grundwert des belasteten Grundstückes ist die Differenz zwischen dem Grundwert des unbelasteten Grundstückes und dem Grundwert für das Baurecht.
+- 2. Gebäudewert
+Wird das Baurecht an einem bebauten Grundstück eingeräumt, ist der Gebäudewert nach Abs. 3 zu berechnen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40177560","since":"2016-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40217974","since":"2019-10-02","amended_by":"BGBl. II Nr. 291/2019"} -->
 
 **Ermittlung anhand eines geeigneten Immobilienpreisspiegels**
 § 3. (1) Für Erwerbsvorgänge, für die die Steuerschuld vor dem 1. Jänner 2017 entsteht, ist ausschließlich der im Zeitpunkt des Entstehens der Steuerschuld zuletzt veröffentlichte Immobilienpreisspiegel der Wirtschaftskammer Österreich, Fachverband der Immobilien- und Vermögenstreuhänder, heranzuziehen. Dieser Immobilienpreisspiegel darf nur angewendet werden, wenn das Grundstück die dem Immobilienpreisspiegel für die Bewertung eines gleichartigen Grundstückes zugrunde liegenden Annahmen erfüllt. Der Grundstückswert beträgt 71,25% des ermittelten Wertes.
-(2) Für Erwerbsvorgänge, für die die Steuerschuld nach dem 31. Dezember 2016 entsteht, sind ausschließlich die im Zeitpunkt des Entstehens der Steuerschuld zuletzt veröffentlichten Immobiliendurchschnittspreise der Bundesanstalt Statistik Österreich heranzuziehen. Diese Immobiliendurchschnittspreise dürfen nur angewendet werden, wenn das Grundstück mit den für die Bewertung eines gleichartigen Grundstückes zugrunde liegenden Kategorien der Tabellen der Immobiliendurchschnittspreise übereinstimmt. Der Grundstückswert beträgt 71,25% des ermittelten Wertes. Der Bundesanstalt Statistik Österreich ist für die Erstellung der jährlich zu veröffentlichenden Tabellen der Immobiliendurchschnittspreise vom Bundesminister für Finanzen ein Kostenersatz gemäß § 32 Abs. 4 Z 1 des Bundesstatistikgesetzes 2000 zu leisten.
+(2) Für Erwerbsvorgänge, für die die Steuerschuld nach dem 31. Dezember 2016 entsteht, sind ausschließlich die im Zeitpunkt des Entstehens der Steuerschuld zuletzt veröffentlichten Immobiliendurchschnittspreise der Bundesanstalt Statistik Österreich heranzuziehen. Diese Immobiliendurchschnittspreise dürfen nur angewendet werden, wenn das Grundstück mit den für die Bewertung eines gleichartigen Grundstückes zugrunde liegenden Kategorien der Tabellen der Immobiliendurchschnittspreise übereinstimmt. Der Grundstückswert beträgt 71,25% des ermittelten Wertes. Für die Ermittlung des Grundstückswertes eines Baurechtes und des mit einem Baurecht belasteten Grundstückes dürfen die Immobiliendurchschnittspreise nur dann herangezogen werden, wenn das Baurecht an einem unbebauten Grundstück besteht. Dabei ist § 2 Abs. 4 Z 1 lit. a und b sinngemäß anzuwenden. Der Bundesanstalt Statistik Österreich ist für die Erstellung der jährlich zu veröffentlichenden Tabellen der Immobiliendurchschnittspreise vom Bundesminister für Finanzen ein Kostenersatz gemäß § 32 Abs. 4 Z 1 des Bundesstatistikgesetzes 2000 zu leisten.
 (3) Der Bundesminister für Finanzen hat die Sachgerechtigkeit der Ermittlung des Grundstückswertes gemäß Abs. 2 bis 30. September 2019 zu evaluieren.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40177561","since":"2016-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40217975","since":"2019-10-02","amended_by":"BGBl. II Nr. 291/2019"} -->
 
 **Inkrafttreten**
-§ 4. Die Verordnung tritt mit 1. Jänner 2016 in Kraft.
+§ 4. (1) Die Verordnung tritt mit 1. Jänner 2016 in Kraft.
+(2) § 2 Abs. 4 und § 3 Abs. 2, jeweils in der Fassung der Verordnung BGBl. II Nr. 291/2019, treten mit dem auf ihre Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft und sind auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld nach diesem Tag entsteht. § 2 Abs. 4 und § 3 Abs. 2, jeweils in der Fassung der Verordnung BGBl. II Nr. 291/2019, können auf Erwerbsvorgänge angewendet werden, für die die Steuerschuld am Tag des Inkrafttretens bereits entstanden ist, wenn
+- – eine Abgabenerklärung nach diesem Tag vorgelegt wird (§ 10) oder
+- – eine Selbstberechnung nach diesem Tag erfolgt (§ 11) oder
+- – der Steuerschuldner dies bis zur Rechtskraft des Bescheides gegenüber dem Finanzamt schriftlich erklärt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40177562","since":"2016-01-01"} -->
