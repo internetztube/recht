@@ -95,11 +95,11 @@ language_status: "official"
 § 9. Mitgliedern der Datenschutzbehörde und des Datenschutzrates, den Organen der Waffenbehörden sowie Mitarbeitern des Bundesministers für Inneres ist nach erfolgter Ausweisleistung der Zutritt zu Räumen mit einer Zugriffsmöglichkeit auf das ZWR zu gewähren, sofern diese im dienstlichen Auftrag tätig werden. Auf Verlangen sind für deren Aufgabenerfüllung erforderliche Auskünfte zu erteilen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40202341","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40218608","since":"2019-10-08","amended_by":"BGBl. II Nr. 294/2019"} -->
 
 **Technische Vorkehrungen**
 § 10. (1) Für den Verbindungsaufbau zum ZWR ist von den Gewerbetreibenden das Unternehmensserviceportal nach dem Unternehmensserviceportalgesetz – USPG, BGBl. I Nr. 52/2009, in Anspruch zu nehmen. Es dürfen nur Geräte zum Einsatz kommen, die über ein nach Maßgabe des jeweiligen Standes der Technik anerkanntes Protokoll kommunizieren.
-(2) Für die Authentifizierung der Benutzer ist in der Spezifikation zur Durchlaufstelle das Unternehmensserviceportal vorzusehen, das der Sicherheitsklasse 3, Version 2.1.0 vom 8. Februar 2008, abrufbar unter „http://reference.e-government.gv.at/uploads/media/SecClass_2-1-0_2007-12-14.pdf“ sowie der Portalverbundvereinbarung, Version 1.0 vom 21. November 2002, abrufbar unter „http://reference.e-government.gv.at/uploads/media/pvv1.0-21112002.pdf“, entspricht.
+(2) Für die Authentifizierung der Benutzer ist in der Spezifikation zur Durchlaufstelle das Unternehmensserviceportal vorzusehen, das der Sicherheitsklasse 3 sowie der Portalverbundvereinbarung entspricht. Die jeweils geltenden Fassungen sind im Internet zu veröffentlichen.
 (3) Der Zugriff auf das ZWR ist nur nach geeigneter Identifikation des Benutzers durch die Funktion Bürgerkarte (Chipkarte oder Handysignatur) möglich. Sämtliche Zugangsdaten (z. B. TID, BENID, PIN, TAN) sind geheim zu halten. Es ist sicherzustellen, dass unbefugte dritte Personen keinen Zugriff auf die Zugangsdaten und etwaige erforderliche Hilfsmittel wie Chipkarte oder Handy-SIM-Karte haben.
 (4) Es ist sicherzustellen, dass nach den Vorgaben des Bundesministers für Inneres geeignete, dem jeweiligen Stand der Technik entsprechende Vorkehrungen getroffen werden, um eine Vernichtung oder Veränderung der Daten sowie eine Abfrage aus dem ZWR durch Zugriffe unberechtigter Menschen oder Systeme zu verhindern.
 
@@ -145,7 +145,7 @@ language_status: "official"
 (7) Eine Bescheinigung gemäß §§ 39 und 40 WaffG hat inhaltlich dem Muster der Anlage 10 zu entsprechen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40202343","since":"2018-05-19","amended_by":"BGBl. II Nr. 104/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40218609","since":"2019-10-08","amended_by":"BGBl. II Nr. 294/2019"} -->
 
 **Inkrafttreten**
 § 16. (1) § 1 tritt für Bundespolizeidirektionen mit 1. Jänner 1999 in Kraft.
@@ -155,6 +155,7 @@ language_status: "official"
 (5) § 14 sowie die Anlage 3 in der Fassung der Verordnung BGBl. II Nr. 166/2014 treten am 1. Juli 2014 in Kraft.
 (6) § 12 Abs. 1 sowie Anlage 6 in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft.
 (7) § 8 Abs. 2, 4, 6 bis 9, § 9, § 10 Abs. 3 und 4 sowie § 11 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 104/2018 treten mit 25. Mai 2018 in Kraft.
+(7) § 10 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 294/2019 tritt mit Ablauf des Tages der Kundmachung in Kraft. Die Anlagen 1 bis 3 in der Fassung der Verordnung BGBl. II Nr. 294/2019 treten mit dem in § 62 Abs. 21 WaffG festgelegten Zeitpunkt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40142347","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
