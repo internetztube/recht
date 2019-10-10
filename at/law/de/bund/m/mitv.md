@@ -63,9 +63,10 @@ language_status: "official"
 „Sie können bis zum [Nennung des In-Kraft-Tretensdatums] kündigen und Ihr Guthaben kostenlos auszahlen lassen. Die Kündigung muss bis zum oben genannten Datum bei uns zugegangen sein und wird mit Einlangen bei uns unverzüglich wirksam. Abweichend können Sie ein Wunschdatum (spätestens der [Nennung des In-Kraft-Tretensdatums]) in Ihrer Kündigung angeben. Bitte beachten Sie die Fristen für eine allfällige Rufnummernmitnahme.“.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40182471","since":"2016-07-05","amended_by":"BGBl. II Nr. 173/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40218374","since":"2019-10-10","amended_by":"BGBl. II Nr. 296/2019"} -->
 
 **In-Kraft-Treten**
 § 6. (1) Diese Verordnung tritt am 1. August 2012 in Kraft.
 (2) § 5 Abs. 1a und Abs. 1c und Abs. 3 in der Fassung BGBl. II Nr. 173/2016 treten mit Ablauf des Tages der Kundmachung im BGBl. in Kraft und gelten für alle Mitteilungen, die ab diesem Zeitpunkt beim Teilnehmer zugehen.
 (3) § 4 Abs. 3 und Abs. 5 sowie § 5 Abs. 1b in der Fassung BGBl. II Nr. 173/2016 treten mit 1. September 2016 in Kraft und gelten für alle Mitteilungen, die ab diesem Zeitpunkt beim Teilnehmer zugehen.
+(4) § 3 Abs. 2 Z 3 bis Z 5, § 4 Abs. 4 bis 6 sowie § 5 Abs. 1c, 3 und 4 in der Fassung BGBl. II Nr. 296/2019 treten mit 1.12.2019 in Kraft und gelten für Mitteilungen, die ab diesem Zeitpunkt dem Teilnehmer zugehen.
