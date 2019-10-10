@@ -394,11 +394,12 @@ Die Auditoren haben sich in Zeiträumen von jeweils drei Jahren nach Absolvierun
 (15) § 1 Abs. 3, § 3 Abs. 2 und 3, § 7 Abs. 1 und 3, § 8 Abs. 2 bis 6 und 8, § 17 Abs. 3 sowie die Anlagen 1, 4 und 5 in der Fassung der Verordnung BGBl. II Nr. 229/2019 treten mit 1. Oktober 2019 in Kraft. Fahrprüfungsformulare, die der Rechtslage vor Inkrafttreten der Anlage 1 in der Fassung BGBl. II Nr. 229/2019 entsprechen, dürfen aufgebraucht werden. Für Fahrprüfer, die die Ausbildung zum Erwerb einer Fahrprüferberechtigung vor dem 1. Oktober 2019 begonnen haben, ist die bis dahin geltende Rechtslage anzuwenden. Prüfberechtigungen, die vor dem 1. Oktober 2019 bestanden haben, bleiben durch die Verordnung BGBl. II Nr. 229/2019 unberührt; auch eine Wiederbestellung nach Ablauf des Bestellungszeitraumes für die gleichen Klassen ist zulässig.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40216804","since":"2019-10-01","amended_by":"BGBl. II Nr. 229/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40218387","since":"2019-10-10","amended_by":"BGBl. II Nr. 299/2019"} -->
 
 **(Anm.: Anlage 1)**
 | PRÜFUNGSPROTOKOLL | Gemäß FSG § 11 Abs. 7 |
-(Anm.: Prüfungsprotokolle als PDF dokumentiert)
+(Anm.: Prüfungsprotokolle als PDF dokumentiert
+Die Novellierungsanweisung der Novelle BGBl. II Nr. 299/2019 konnte nicht eingearbeitet werden und lautet: „In Anlage 1 Prüfungsprotokoll für die Klasse B wird der Wert „8m“ bei der Tiefe der Garage ersetzt durch „min. 6m“.“)
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40172207","since":"2015-07-04","amended_by":"BGBl. II Nr. 187/2015"} -->
