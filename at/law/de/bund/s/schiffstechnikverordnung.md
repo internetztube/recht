@@ -23,14 +23,14 @@ language_status: "official"
 (3) Die Gewässer gemäß Abs. 1 und 2 sind Zonen (Anlage 1) zugeordnet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40208327","since":"2018-10-07"} -->
+<!-- {"label":"§ 2","id":"NOR40218431","since":"2019-10-12","amended_by":"BGBl. II Nr. 301/2019"} -->
 
 **Sachlicher Geltungsbereich**
 § 2. (1) Die Bestimmungen dieser Verordnung gelten für Fahrzeuge, für die nach dem Inkrafttreten dieser Verordnung erstmalig eine Zulassung beantragt wird.
-(2) Für Fahrzeuge, die vor dem Inkrafttreten dieser Verordnung bereits zugelassen waren, gelten hinsichtlich der technischen Anforderungen die Übergangsbestimmungen des § 34 sowie der Anlagen 2, 3 und 4.
+(2) Für Fahrzeuge, die vor dem Inkrafttreten dieser Verordnung bereits zugelassen waren, gelten hinsichtlich der technischen Anforderungen die Übergangsbestimmungen des § 34 sowie der Anlagen 2 und 3.
 (3) Die Bestimmungen der §§ 15 und 23 gelten auch für Schwimmkörper; für Flöße, die der gewerbsmäßigen Schifffahrt, der Vermietung oder Schulungszwecken dienen, gelten die §§ 4 bis 31.
 (4) Für Fahrzeuge, die für die Fahrt auf dem Bodensee, dem Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau und dem Neuen Rhein von der Mündung in den Bodensee bis zur Straßenbrücke Hard-Fussach zugelassen werden sollen, gelten nur § 16 Abs. 9 sowie die Anlagen 2 und 3, soweit die Verordnung des Bundesministers für Verkehr über die Schiffahrt auf dem Bodensee (Bodensee-Schifffahrts-Ordnung – BSO), BGBl. Nr. 93/1976 in der geltenden Fassung, keine davon abweichenden konkreten Bestimmungen enthält.
-(5) Für Fahrzeuge, die vor dem Inkrafttreten dieser Verordnung bereits für die Fahrt auf dem Bodensee, dem Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau und dem Neuen Rhein von der Mündung in den Bodensee bis zur Straßenbrücke Hard-Fussach zugelassen waren, gelten die Bestimmungen dieser Verordnung nicht, es sei denn, sie werden umgebaut oder Teile der Fahrzeuge, Einrichtungen oder Anlagen an Bord werden ersetzt. In diesem Fall sind Abs. 4 sowie die Übergangsbestimmungen der Anlagen 2 und 3 anzuwenden.
+(5) Für Fahrzeuge, die vor dem Inkrafttreten dieser Verordnung bereits für die Fahrt auf dem Bodensee, dem Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau und dem Neuen Rhein von der Mündung in den Bodensee bis zur Straßenbrücke Hard-Fussach zugelassen waren, gelten die Bestimmungen dieser Verordnung nicht, es sei denn, sie werden umgebaut oder Teile der Fahrzeuge, Einrichtungen oder Anlagen an Bord werden ersetzt. In diesem Fall sind Abs. 4 sowie die Übergangsbestimmungen der Anlagen 2 und 3 anzuwenden. Die Übergangsbestimmungen des Kapitels 33 der Anlage 2 gelten auch für Fahrzeuge auf dem Bodensee.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40208328","since":"2018-10-07"} -->
@@ -255,7 +255,7 @@ genügen.
 (7) Abweichend von Abs. 3 gelten für Traditionsflöße nur die Erfordernisse des Abs. 1. Sofern das Sicherheitsniveau gemäß Abs. 3 nicht erfüllt wird, ist die Beförderung von Fahrgästen nur in der Talfahrt („Naufahrt“) zuzulassen. Wenn keine Absturzsicherungen vorhanden sind, ist in der Zulassung die Auflage festzulegen, dass alle Personen an Bord, die sich näher als 1,5 m an absturzgefährdenden Stellen aufhalten können, Rettungswesten tragen müssen. In der Zulassung sind darüber hinaus die Auflagen aufzunehmen, dass Fahrgäste nachweislich zu informieren sind, dass es sich um ein Traditionsfloß handelt, das keine einem Fahrgastschiff vergleichbare Sicherheit gewährleistet, und dass Fahrgäste über das gebotene Verhalten, sowohl im Regelbetrieb als auch bei außergewöhnlichen Ereignissen vorab und nachweislich zu unterrichten sind. Sofern die Abmessungen, die Bauform und die sicherheitsrelevanten Einrichtungen in einer Beilage zur Zulassung ausreichend genau festgelegt werden, behält die Zulassung ihre Gültigkeit, wenn das Traditionsfloß zerlegt und aus neuen Baumstämmen wieder zusammengebaut wird.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40208341","since":"2018-10-07"} -->
+<!-- {"label":"§ 16","id":"NOR40218432","since":"2019-10-12","amended_by":"BGBl. II Nr. 301/2019"} -->
 
 **Nachsicht – Gleichwertigkeit und Abweichungen**
 § 16. (1) Der Bundesminister für Verkehr, Innovation und Technologie kann bei Fahrzeugen, für die gemäß § 4 Abs. 3 die Zulassungsurkunde nicht als Unionszeugnis auszustellen ist, von einzelnen Bestimmungen der Anlagen 2, 3 und 4 Nachsicht erteilen, wenn durch geeignete Maßnahmen eine angemessene Sicherheit gewährleistet ist und die Erfordernisse des § 15 Abs. 1 erfüllt sind. Die Bedingungen und Auflagen für die Erteilung der Nachsicht sind in der Zulassungsurkunde einzutragen.
@@ -269,7 +269,7 @@ genügen.
 die vor dem 1. Januar 1950 auf Kiel gelegt worden sind und die ausschließlich innerhalb österreichischen Hoheitsgebiets verkehren von einzelnen Bestimmungen der Anlage 2 Nachsicht erteilen, wenn durch geeignete Maßnahmen eine angemessene Sicherheit gewährleistet ist und die Erfordernisse des § 15 Abs. 1 erfüllt sind. Die geographisch abgegrenzten Gebiete oder Hafengebiete, für die eine Nachsicht erteilt wird, müssen sich zur Gänze auf österreichischem Hoheitsgebiet befinden. Die Bedingungen und Auflagen für die Erteilung der Nachsicht sowie die geographischen Beschränkungen sind in der Zulassungsurkunde einzutragen.
 (7) Der Bundesminister für Verkehr, Innovation und Technologie kann für Fahrten in einem geographisch abgegrenzten Gebiet oder in einem Hafengebiet von einzelnen Bestimmungen der Anlagen 2, 3 und 4 Nachsicht erteilen, wenn durch geeignete Maßnahmen eine angemessene Sicherheit gewährleistet ist und die Erfordernisse des § 15 Abs. 1 erfüllt sind. Die geographisch abgegrenzten Gebiete oder Hafengebiete, für die eine Nachsicht erteilt wird, müssen sich zur Gänze auf österreichischem Hoheitsgebiet befinden. Die Bedingungen und Auflagen für die Erteilung der Nachsicht sowie die geographischen Beschränkungen sind in der Zulassungsurkunde einzutragen.
 (8) Wenn für ein Fahrzeug nach dem Ende der Geltungsdauer von Übergangsvorschriften die zu Grunde liegenden Vorschriften technisch schwierig anzuwenden sind oder ihre Anwendung unverhältnismäßige Kosten verursachen würde, kann der Verfügungsberechtigte einen Antrag an den Bundesminister für Verkehr, Innovation und Technologie richten, der die angestrebten Abweichungen von den Bestimmungen der Anlage 2 beschreibt und die technische Schwierigkeit oder die Unverhältnismäßigkeit der Kosten begründet. Die Behörde kann erforderlichenfalls die Vorlage eines Gutachtens eines Ziviltechnikers für Schiffstechnik bzw. für Maschinenbau (Schiffstechnik), einer anerkannten Klassifikationsgesellschaft oder eines anderen, für die angestrebte Abweichung fachlich geeigneten Sachverständigen oder im Hinblick auf die Unverhältnismäßigkeit der Kosten eines Sachverständigen für Betriebswirtschaft verlangen. Der Antrag ist nach Vorliegen aller erforderlichen Unterlagen von der Behörde unverzüglich der Europäischen Kommission vorzulegen. Abweichungen wegen technischer Schwierigkeit oder unverhältnismäßiger Kosten können nur auf der Grundlage eines von der Europäischen Kommission gemäß Artikel 26 der Richtlinie (EU) 2016/1629 erlassenen Durchführungsrechtsakts zugelassen werden und sind im Unionszeugnis einzutragen.
-(9) Bei Fahrzeugen, für die eine Zulassung gemäß § 14.01 der Bodensee-Schifffahrtsordnung beantragt wurde, kann die Behörde von einzelnen Bestimmungen der Anlagen 2 und 3 Nachsicht erteilen, wenn durch geeignete Maßnahmen eine gleichwertige Sicherheit gewährleistet ist und die Erfordernisse des § 13.01 der Bodensee-Schifffahrtsordnung erfüllt sind. Vor Erteilung einer Nachsicht ist dem Landeshauptmann von Vorarlberg Gelegenheit zur Stellungnahme zu geben.
+(9) Bei Fahrzeugen, für die eine Zulassung gemäß § 14.01 der Bodensee-Schifffahrtsordnung beantragt wurde, kann die Behörde von einzelnen Bestimmungen der Anlagen 2 und 3 Nachsicht erteilen, wenn durch geeignete Maßnahmen eine angemessene Sicherheit gewährleistet ist und die Erfordernisse des § 13.01 der Bodensee-Schifffahrtsordnung erfüllt sind. Vor Erteilung einer Nachsicht ist dem Landeshauptmann von Vorarlberg Gelegenheit zur Stellungnahme zu geben.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40208342","since":"2018-10-07"} -->
@@ -425,23 +425,24 @@ verlangen. Dies gilt auch während der Bauphase.
 § 32. Bei der Untersuchung der Fahrtauglichkeit eines Fahrzeuges zur Erlangung eines Unionszeugnisses sind die Anweisungen des technischen Standards gemäß ES-TRIN-Standard (Anlage 2) anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40208358","since":"2018-10-07"} -->
+<!-- {"label":"§ 33","id":"NOR40218436","since":"2019-10-12","amended_by":"BGBl. II Nr. 301/2019"} -->
 
 **5. Teil**
 **Schlussbestimmungen**
 **Inkrafttreten**
 § 33. (1) Diese Verordnung tritt mit 7. Oktober 2018 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Bundesministerin für Verkehr, Innovation und Technologie betreffend technische Vorschriften für Fahrzeuge auf Binnengewässern (Schiffstechnikverordnung), BGBl. II Nr. 162/2009, zuletzt geändert durch BGBl. II Nr. 58/2016, außer Kraft.
+(3) § 34 Abs. 1, 4 und 5, sowie Anlage 4 Artikel 2.04 lit. b und g sowie Artikel 3.06 Abs. 9 lit. f in der Fassung der Verordnung BGBl. II Nr. 301/2019 treten mit Ablauf des Tages der Kundmachung in Kraft. Anlage 2, Kapitel 11 und Artikel 17.01 der Anlage 3 und Artikel 2.02 lit. dd der Anlage 4 in der Fassung der Verordnung BGBl. II Nr. 301/2019 treten mit 01.01.2020 in Kraft.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40208359","since":"2018-10-07"} -->
+<!-- {"label":"§ 34","id":"NOR40218433","since":"2019-10-12","amended_by":"BGBl. II Nr. 301/2019"} -->
 
 **Übergangsbestimmungen**
-§ 34. (1) Für Fahrzeuge, die vor dem Inkrafttreten dieser Verordnung bereits zugelassen waren, gelten die Übergangsbestimmungen der Anlagen 2, 3 und 4.
+§ 34. (1) Für Fahrzeuge, die vor dem Inkrafttreten dieser Verordnung bereits zugelassen waren, gelten die Übergangsbestimmungen der Anlagen 2 und 3, wobei die Übergangsbestimmungen des Kapitels 33 der Anlage 2 auch für Fahrzeuge auf sonstigen Gewässern gelten.
 (2) Bei Fahrgastschiffen, schwimmenden Geräten und Sportfahrzeugen der Kategorie 1 ist bei der wiederkehrenden Untersuchung, die zur erstmaligen Ausstellung eines Unionszeugnisses oder einer Zulassungsurkunde gemäß § 4 Abs. 3 Z 7 (Muster gemäß Anlage 5 Teil 7) führt, zu überprüfen, ob sie den Bestimmungen der Anlage 2 entsprechen. Bei Abweichungen von den Bestimmungen der Anlage 2, die keine offenkundige Gefahr darstellen, darf das Fahrzeug seinen Betrieb so lange fortsetzen, bis die Bauteile oder Bereiche des Fahrzeugs, die von den Bestimmungen der Anlage 2 abweichen, ersetzt oder geändert werden. Der Ersatz bestehender Bauteile durch identische Teile oder Teile von gleichwertiger Technologie und Bauart während routinemäßig durchgeführter Instandsetzungs- und Wartungsarbeiten gilt nicht als Ersatz im Sinne dieses Absatzes.
 (3) Abweichungen gemäß Abs. 2 sind in der Zulassungsurkunde einzutragen.
-(4) Fahrzeuge, Bauteile, Einrichtungen oder Bereiche von Fahrzeugen, die den Bestimmungen der Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr über Bau, Einrichtung und Ausrüstung von Fahrzeugen, ausgenommen Sportfahrzeuge, auf Binnengewässern (Schiffstechnikverordnung), BGBl.Nr. 450/1993, in der Fassung der Verordnung BGBl. II Nr. 204/2006 in vollem Umfang entsprechen, stellen keine offenkundige Gefahr dar. Dies gilt auch für Abweichungen, die gemäß Anlage 2, einschließlich der Übergangsbestimmungen der Kapitel 24 und 24a, zulässig sind.
-(5) Einzelrettungsmittel gemäß Artikel 10.05 und Artikel 15.09 der Anlage 2 müssen spätestens bei der Erteilung eines Unionszeugnisses oder der ersten Verlängerung der Zulassung nach Inkrafttreten dieser Verordnung den Anforderungen der Anlage 2 entsprechen.
+(4) Fahrzeuge, Bauteile, Einrichtungen oder Bereiche von Fahrzeugen, die den Bestimmungen der Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr über Bau, Einrichtung und Ausrüstung von Fahrzeugen, ausgenommen Sportfahrzeuge, auf Binnengewässern (Schiffstechnikverordnung), BGBl.Nr. 450/1993, in der Fassung der Verordnung BGBl. II Nr. 204/2006 in vollem Umfang entsprechen, stellen keine offenkundige Gefahr dar. Dies gilt auch für Abweichungen, die gemäß Anlage 2, einschließlich der Übergangsbestimmungen der Kapitel 32 und 33, zulässig sind.
+(5) Einzelrettungsmittel gemäß Artikel 13.08 und Artikel 19.09 der Anlage 2 müssen spätestens bei der Erteilung eines Unionszeugnisses oder der ersten Verlängerung der Zulassung nach Inkrafttreten dieser Verordnung den Anforderungen der Anlage 2 entsprechen.
 (6) Gemeinschaftszeugnisse und vorläufige Gemeinschaftszeugnisse, die vor dem 6. Oktober 2018 von einer zuständigen Behörde eines Mitgliedstaates der Europäischen Union nach den Bestimmungen der Richtlinie 2006/87/EG ausgestellt wurden, sind bis zu dem eingetragenen Ablaufdatum Unionszeugnissen gleichzuhalten.
 
 ## § 35
@@ -551,7 +552,7 @@ Diejenigen Wasserstraßen, für die gemäß Artikel 22 der Revidierten Rheinschi
 (Anm.: Anlage 2 als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40208363","since":"2018-10-07"} -->
+<!-- {"label":"Anl. 3","id":"NOR40218434","since":"2019-10-12","amended_by":"BGBl. II Nr. 301/2019"} -->
 
 **Anlage 3 zu § 2 Abs. 2**
 **Technische Vorschriften für Fahrzeuge der Kategorie 2 (§ 3 Abs. 2 Z 2) auf Gewässern der Zonen 1, 2, 3 und 4**
@@ -715,14 +716,14 @@ Artikel 13.08, wobei abweichend von Abs. 1 mindestens ein Rettungsring vorhanden
 **Ankerausrüstung**
 (1) Fahrzeuge müssen mit für das Fahrzeug und die Gewässer, für die das Fahrzeug zugelassen wird, geigneten Ankern ausgerüstet sein. Die Gesamtmasse P muss mindestens betragen:
 P = k
-/Dokumente/Bundesnormen/NOR40208363/image001.png
+/Dokumente/Bundesnormen/NOR40218434/image001.png
 B
-/Dokumente/Bundesnormen/NOR40208363/image001.png
+/Dokumente/Bundesnormen/NOR40218434/image001.png
 T [kg]
 In dieser Formel bezeichnet
 - k den Koeffizienten, der das Verhältnis von L und B sowie die Art des Fahrzeugs berücksichtigt:
-/Dokumente/Bundesnormen/NOR40208363/image002.png
-c die Erfahrungszahl nach folgender Tabelle:
+/Dokumente/Bundesnormen/NOR40218434/image002.png
+- c die Erfahrungszahl nach folgender Tabelle:
 | Erfahrungszahl c |
 | Fahrzeuge, die für den Einsatz auf Wasserstraßen bestimmt sind | 30 |
 | Fahrzeuge auf anderen Gewässern als Wasserstraßen | 20 |
@@ -742,9 +743,9 @@ eine oder zwei Ankerketten mit einer Länge [m] von mindestens 4 m und einer Bru
 oder
 eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 40 m und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg;
 (7) Die Mindestbruchkraft R einer Ankerkette ist nach folgender Formel zu berechnen:
-/Dokumente/Bundesnormen/NOR40208363/image003.png
+/Dokumente/Bundesnormen/NOR40218434/image003.png
 In dieser Formel bezeichnet
-- P' die theoretische, nach den Abs. 1 bis 3 ermittelte Masse des einzelnen Ankers.
+P' die theoretische, nach den Abs. 1 bis 3 ermittelte Masse des einzelnen Ankers.
 Die Bruchkraft der Ankerketten ist den in einem Mitgliedstaat geltenden Normen zu entnehmen.
 Werden schwerere Anker gewählt als sich aus den Abs. 1 bis 3 ergibt, ist die Mindestbruchkraft der Ankerkette nach der vorhandenen größeren Masse zu ermitteln.
 (8) Verbindungsteile (Wirbel) zwischen Anker und Kette müssen einer Zugkraft standhalten, die 20 % höher als die Bruchkraft der entsprechenden Kette ist.
@@ -759,7 +760,7 @@ Werden schwerere Anker gewählt als sich aus den Abs. 1 bis 3 ergibt, ist die Mi
 - a) zwei Festmacherleinen mit einer Länge [m] von 1,5 LOA und einer Bruchlast [kN] von 0,5 LOA;
 - b) eine Wurfleine;
 - c) ein Bootshaken;
-- d) ein geeigneter Verbandskasten mit einem Inhalt entsprechend ÖNORM Z 1020:2006. Der Verbandskasten muss in der Wohnung oder im Steuerhaus aufbewahrt und so untergebracht sein, dass er im Bedarfsfall leicht und sicher erreicht werden kann. Sind Verbandkästen verdeckt aufgestellt, muss die Abdeckung durch ein Symbol für Verbandskasten gemäß Bild 8 der Anlage 4 des ES-TRIN-Standards mit einer Kantenlänge von mindestens 10 cm gekennzeichnet sein;
+- d) ein geeigneter Verbandskasten mit einem Inhalt entsprechend ÖNORM Z 1020:2006 (siehe Anhang 1). Der Verbandskasten muss in der Wohnung oder im Steuerhaus aufbewahrt und so untergebracht sein, dass er im Bedarfsfall leicht und sicher erreicht werden kann. Sind Verbandkästen verdeckt aufgestellt, muss die Abdeckung durch ein Symbol für Verbandskasten gemäß Bild 8 der Anlage 4 des ES-TRIN-Standards mit einer Kantenlänge von mindestens 10 cm gekennzeichnet sein;
 - e) ein Doppelglas, 7 × 50 oder größerer Linsendurchmesser;
 - f) ein Plakat mit Hinweisen zur Rettung und Wiederbelebung Ertrinkender.
 (3) eine Einstiegshilfe, wenn das Fahrzeug nicht mit einer fest eingebauten Einstiegshilfe versehen ist.
@@ -860,9 +861,12 @@ Kapitel 23 vollständig
 **Anwendung der Vorschriften des ES-TRIN-Standards**
 (1) Für alle Bestimmungen, die auf den ES-TRIN-Standard verweisen, gelten die diesbezüglichen Übergangsbestimmungen des Kapitels 33 des ES-TRIN-Standards.
 (2) Fahrzeuge, die vor dem Inkrafttreten dieser Verordnung bereits zugelassen waren, müssen den übrigen Bestimmungen dieser Anlage spätestens ein Jahr nach dem Inkrafttreten dieser Verordnung entsprechen.
+**Anhang 1 zu Anlage 3 Artikel 13.03 Abs. 2 lit. d**
+**ÖNORM Z 1020**
+(Anm.: Anhang 1 ÖNORM Z 1020 als PDF dokumentiert)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40208364","since":"2018-10-07"} -->
+<!-- {"label":"Anl. 4","id":"NOR40218454","since":"2019-10-12","amended_by":"BGBl. II Nr. 301/2019"} -->
 
 **Anlage 4 zu § 2 Abs. 2**
 **Technische Vorschriften für Sportfahrzeuge auf Gewässern der Zonen 1, 2, 3 und 4**
@@ -906,7 +910,7 @@ Bei Sportfahrzeugen, die nicht über eine CE-Kennzeichnung verfügen, ist bei de
 Folgende Ausrüstungsgegenstände müssen an Bord von Sportfahrzeugen mindestens vorhanden sein:
 - a) ein oder zwei Anker, die für das Sportfahrzeug und die Gewässer, für die das Sportfahrzeug zugelassen wird, geeignet sind. Folgende Ankermassen dürfen auf keinen Fall unterschritten werden: eine Gesamtmasse MA [kg] von mindestens 1,5 LOA; auf Fahrzeugen, die mit zwei Ankern ausgerüstet sind, darf die Masse jedes Ankers nicht weniger als 45 vH der Gesamtankermasse betragen. Diese Ankermasse darf unter sinngemäßer Anwendung von Artikel 13.02 Abs. 2 der Anlage 3 vermindert werden;
 - b) bei Sportfahrzeugen bis zu 8 m LOA entweder
-eine oder zwei Ankerketten mit einer Länge [m] von mindestens 0,5 LOA und einer Bruchlast [kN] von mindestens 0,5 LOA und eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 4 LOA und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg
+eine oder zwei Ankerketten mit einer Länge [m] von mindestens 0,5 LOA und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg und eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 4 LOA und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg
 oder
 eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 5 LOA und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg;
 - c) bei Sportfahrzeugen mit einer LOA über 8 m entweder eine oder zwei Ankerketten mit einer Länge [m] von mindestens 4 m und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg und eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 32 m und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg
@@ -918,7 +922,7 @@ eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 40 m und einer Br
 bei Innenbordmotoren muss die Einbringung des Löschmittels ohne Öffnen des Motorraums möglich sein, der Ersatz eines Feuerlöschers durch eine Löschanlage für den Motorraum ist zulässig;
 - e) ein Rettungsring gemäß Artikel 13.08 Abs. 1 des ES-TRIN-Standards oder ein gleichwertiges Einzelrettungsmittel; Kissen, Bälle, Fender oder ähnliches gelten nicht als gleichwertig;
 - f) eine Rettungsweste gemäß Artikel 19.09 Abs. 4 des ES-TRIN-Standards für jede Person an Bord;
-- g) eine Erste-Hilfe-Ausrüstung gemäß ÖNORM V 5101:2006;
+- g) eine Erste-Hilfe-Ausrüstung gemäß ÖNORM V 5101: 2011 04 01 (siehe Anhang 1);
 - h) zwei Festmacherleinen mit einer Länge [m] von 1,5 LOA und einer Bruchlast [kN] von 0,5 LOA;
 - i) ein Bootshaken;
 - j) eine Einstiegshilfe, wenn das Boot nicht mit einer fest eingebauten Einstiegshilfe versehen ist.
@@ -963,7 +967,7 @@ Schraubventile und Abdeckkappen sind gegen Verlust zu sichern.
 (3) Das Verhältnis Länge zu Breite muss zwischen 1,5 und 3,0 liegen. Bei Rafts für nicht mehr als drei Personen ist auch ein höherer Wert für das Verhältnis Länge zu Breite zulässig.
 (4) Rafts müssen den notwendigen Auftrieb für die zugelassene Anzahl von Personen und Gepäck aufweisen. Der Auftrieb ergibt sich aus dem Volumen aller miteinander fest verbundenen und wasserbenetzten Auftriebskörper bzw. Luftkammern.
 (5) Die höchstzulässige Nutzlast eines Rafts ist nach folgender Formel zu berechnen:
-/Dokumente/Bundesnormen/NOR40208364/image001.png
+/Dokumente/Bundesnormen/NOR40218454/image001.png
 In dieser Formel bezeichnet
 - N = die höchstzulässige Nutzlast in kg (gesamte Lademasse einschließlich Personen und Ausrüstung);
 - V = das Volumen der aufgeblasenen Auftriebskörper in m3
@@ -990,11 +994,14 @@ In dieser Formel bezeichnet
 - c) ein Reservepaddel;
 - d) eine geeignete Festmacherleine;
 - e) eine Luftpumpe oder ein Blasebalg;
-- f) ein wasserdichter Verbandskasten (Inhalt gemäß ÖNORM V 5101:2006);
+- f) ein wasserdichter Verbandskasten (Inhalt gemäß ÖNORM V 5101: 2011 04 01 (siehe Anhang 1));
 - g) eine Flippleine oder ein Flippband (Länge ca. 3 m, Durchmesser mindestens 8 mm oder Bansbreite mindestens 20 mm);
 - h) drei Karabiner;
 - i) eine Signalpfeife und
 - j) ein Messer mit fester oder feststellbarer Klinge.
+**Anhang 1 zu Anlage 4 Artikel 2.04 lit. g und 3.06 Abs. 9 lit. f**
+**ÖNORM V 5101**
+(Anm.: Anhang 1 ÖNORM V 5101 als PDF dokumentiert)
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40208365","since":"2018-10-07"} -->
