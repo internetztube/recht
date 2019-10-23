@@ -656,12 +656,15 @@ gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Da
 (5) Anzeigen und Bescheide gemäß Abs. 1 und im Verfahren beizubringende Dokumente, insbesondere Zeugnisse, Personenstandsurkunden und Übersetzungen, sind gebührenfrei.
 
 ## § 58c
-<!-- {"label":"§ 58c","id":"NOR40093604","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 58c","id":"NOR40217458","since":"2019-10-23","amended_by":"BGBl. I Nr. 96/2019"} -->
 
-§ 58c. (1) Ein Fremder erwirbt unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 6 und 8 und Abs. 2 Z 1 und 3 bis 7 die Staatsbürgerschaft, wenn er der Behörde (§ 39) unter Bezugnahme auf dieses Bundesgesetz schriftlich anzeigt, sich als Staatsbürger vor dem 9. Mai 1945 in das Ausland begeben zu haben, weil er Verfolgungen durch Organe der NSDAP oder der Behörden des Dritten Reiches mit Grund zu befürchten hatte oder erlitten hat oder weil er wegen seines Eintretens für die demokratische Republik Österreich Verfolgungen ausgesetzt war oder solche zu befürchten hatte.
+§ 58c. (1) Ein Fremder erwirbt unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 6 und 8 und Abs. 2 Z 1 und 3 bis 7 die Staatsbürgerschaft, wenn er der Behörde (§ 39) unter Bezugnahme auf dieses Bundesgesetz schriftlich anzeigt, sich als Staatsbürger oder Staatsangehöriger eines der Nachfolgestaaten der ehemaligen österreichisch-ungarischen Monarchie oder Staatenloser jeweils mit Hauptwohnsitz im Bundesgebiet vor dem 15. Mai 1955 in das Ausland begeben zu haben, weil er Verfolgungen durch Organe der NSDAP oder der Behörden des Dritten Reiches mit Grund zu befürchten hatte oder erlitten hat oder weil er wegen seines Eintretens für die demokratische Republik Österreich Verfolgungen ausgesetzt war oder solche zu befürchten hatte.
+(Anm.: Abs. 1a tritt mit 1.9.2020 in Kraft)
+(1b) Als Nachkommen gemäß Abs. 1a gelten auch Wahlkinder, die als Minderjährige an Kindesstatt angenommen wurden.
 (2) Liegen die Voraussetzungen des Abs. 1 vor, so hat die Behörde mit schriftlichem Bescheid festzustellen, daß der Einschreiter die Staatsbürgerschaft mit dem Tag des Einlangens der Anzeige bei der Behörde (§ 39) wiedererworben hat.
 (3) Die Anzeige (Abs. 1) kann auch bei der gemäß § 41 Abs. 2 zuständigen Vertretungsbehörde eingebracht werden, die sie an die Behörde weiterzuleiten hat.
 (4) Die Anzeige (Abs. 1), der Bescheid (Abs. 2) und im Verfahren beizubringende Unterlagen wie insbesondere Zeugnisse, Personenstandsurkunden und Übersetzungen sind von den Stempelgebühren befreit.
+(5) Die Behörde kann im Verfahren nach Abs. 1 bzw Abs. 1a den Nationalfonds der Republik Österreich zur Beurteilung der Nachvollziehbarkeit des Vorliegens der Voraussetzungen gemäß Abs. 1 und Abs. 1a als Sachverständigen beiziehen. Zu diesem Zweck ist der Nationalfonds ermächtigt, personenbezogene Daten einschließlich sensibler Daten dem Antragssteller und der Behörde zu übermitteln.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40154212","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
@@ -725,7 +728,7 @@ gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Da
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40206182","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 64a","id":"NOR40217459","since":"2019-10-23","amended_by":"BGBl. I Nr. 96/2019"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -761,6 +764,7 @@ Die Anzeige ist binnen neun Monaten ab Inkrafttreten dieser Bestimmung schriftli
 (27) § 39a, § 56a Abs. 1, 1a und 2, § 56b Abs. 4, 6 und 8 sowie § 66 Abs. 1 lit. c in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (28) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 56/2018 anhängige Verfahren sind nach den Bestimmungen in der Fassung vor dem Bundesgesetz BGBl. I Nr. 56/2018 zu Ende zu führen.
 (29) Die §§ 11a Abs. 7, 15 Abs. 1 Z 4 und 64a Abs. 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit 1. September 2018 in Kraft. Die §§ 7a Abs. 3, 12 Abs. 1 Z 2, 21 Abs. 2, 27 Abs. 2, 28 Abs. 4 und 30 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit dem Ablauf des Tages der Kundmachung in Kraft. § 11a Abs. 4 Z 1 tritt mit Ablauf des 31. August 2018 außer Kraft.
+(30) Der § 58c Abs. 1a und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2019 tritt mit 1. September 2020 in Kraft.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40202999","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
