@@ -2620,13 +2620,13 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 1,073)
 (6) Bei der Anwendung des Abs. 5 und der §§ 207 Abs. 1, 210 Abs. 2, 213 Abs. 2 und 220 sowie in Fällen des § 183, die mit einer Änderung der Bemessungsgrundlage gemäß § 181 Abs. 2 in Verbindung stehen, tritt an die Stelle der Bemessungsgrundlage der mit dem Anpassungsfaktor vervielfachte Betrag der Bemessungsgrundlage. Diese Vervielfachung ist ab 1. Jänner eines jeden Jahres in der Weise vorzunehmen, daß der Vervielfachung der für das vorangegangene Jahr ermittelte Betrag zugrunde zu legen ist.
 
 ## § 108h
-<!-- {"label":"§ 108h","id":"NOR40209618","since":"2018-12-23","amended_by":"BGBl. I Nr. 99/2018"} -->
+<!-- {"label":"§ 108h","id":"NOR40219102","since":"2019-10-23","amended_by":"BGBl. I Nr. 98/2019"} -->
 
 **Anpassung der Pensionen aus der Pensionsversicherung**
 § 108h. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind
 - a) alle Pensionen aus der Pensionsversicherung, für die der Stichtag (§ 223 Abs. 2) vor dem 1. Jänner dieses Jahres liegt,
 - b) alle Hinterbliebenenpensionen, für die der Stichtag (§ 223 Abs. 2) am 1. Jänner dieses Jahres liegt, wenn diese Pensionen von der Pension bemessen wurden, auf die der Verstorbene am Todestag Anspruch hatte,
-mit dem Anpassungsfaktor zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1. Jänner dieses Jahres liegt. Handelt es sich um eine erstmalige Anpassung, so ist diese erst mit Wirksamkeit ab 1. Jänner des dem Stichtag (§ 223 Abs. 2) zweitfolgenden Kalenderjahres vorzunehmen; abweichend davon ist für die erstmalige Anpassung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, der Stichtag dieser Leistung maßgebend.
+mit dem Anpassungsfaktor zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1. Jänner dieses Jahres liegt.
 (2) Der Anpassung nach Abs. 1 ist die Pension zugrunde zu legen, auf die nach den am 31. Dezember des vorangegangenen Jahres in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse und der Ausgleichszulage und vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 86 Abs. 3 Z 2 dritter und vierter Satz. Sie erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
 (2a) Abweichend von Abs. 2 ist bei Hinterbliebenenpensionen, für die sich am 31. Dezember des vorangegangenen Jahres durch die Anwendung des § 264 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, die mit dem Hundertsatz von 60 bemessene Pension der Anpassung nach Abs. 1 zugrunde zu legen.
 (3) Zu der nach Abs. 1 und 2 gebührenden Pension treten die Kinderzuschüsse und die Ausgleichszulage nach den hiefür geltenden Vorschriften.
@@ -5058,13 +5058,14 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 260. Anspruch auf Waisenrente haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 252 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenrente nur auf besonderen Antrag gewährt.
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR40124996","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 261","id":"NOR40218687","since":"2019-10-23","amended_by":"BGBl. I Nr. 98/2019"} -->
 
 **Alters(Invaliditäts)pension, Ausmaß**
 § 261. (1) Die Leistungen aus den Versicherungsfällen des Alters und die Invaliditätspension bestehen aus dem Steigerungsbetrag, bei Vorliegen einer Höherversicherung auch aus dem besonderen Steigerungsbetrag gemäß § 248 Abs. 1. Der Steigerungsbetrag ist ein Prozentsatz der Gesamtbemessungsgrundlage (§ 240).
 (2) Die Höhe des Prozentsatzes gemäß Abs. 1 ist die Summe der erworbenen Steigerungspunkte. Für je zwölf Versicherungsmonate gebühren 1,78 Steigerungspunkte. Bleibt ein Rest von weniger als zwölf Versicherungsmonaten, so gebührt für jeden Restmonat ein Zwölftel von 1,78 Steigerungspunkten. Die Summe der Steigerungspunkte ist auf drei Dezimalstellen zu runden.
 (3) Bei Inanspruchnahme der Invaliditätspension ist jeder Monat ab dem Stichtag bis zum Monatsersten nach Vollendung des 60. Lebensjahres bei der Berechnung der Steigerungspunkte gemäß Abs. 2 einem Versicherungsmonat gleichzuhalten. Fällt der Zeitpunkt der Vollendung des 60. Lebensjahres selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
 (4) Bei Inanspruchnahme einer Leistung vor dem Monatsersten nach der Erreichung des Regelpensionsalters (§ 253 Abs. 1) ist die Leistung, ausgenommen ein besonderer Steigerungsbetrag (§ 248), zu vermindern. Das Ausmaß der Verminderung beträgt für je zwölf Monate der früheren Inanspruchnahme 4,2% der Leistung. Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Verminderung für jeden Restmonat 0,35% dieser Leistung. Das Höchstausmaß der Verminderung beträgt 15% der genannten Leistung. Handelt es sich jedoch um eine Invaliditätspension, so beträgt das Höchstausmaß der Verminderung 13,8% der Leistung. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
+(4a) Auf die Berechnung des Sonderruhegeldes gemäß Artikel 10 Nachtschwerarbeitsgesetz in der jeweils geltenden Fassung, ist eine Verminderung der Leistung nicht anzuwenden. Dies gilt auch für die Berechnung des Sonderruhegeldes nach § 6 APG.
 (5) Wenn bei der Berechnung der Höhe der Invaliditätspension nach Abs. 3 zusätzliche Versicherungsmonate angerechnet werden, darf die Leistung, mit Ausnahme eines besonderen Steigerungsbetrages (§ 248), – nach der Verminderung nach Abs. 4 – höchstens 60% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) betragen. Dies gilt nicht, wenn die Leistung ohne Berücksichtigung der Monate nach Abs. 3 und nach der Verminderung nach Abs. 4 höher ist; in diesem Fall gebührt die Leistung ohne Berücksichtigung der Monate nach Abs. 3.
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 71/2003)
 (7) Besteht bei Eintritt eines Versicherungsfalles der geminderten Arbeitsfähigkeit oder des Alters ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus eigener Pensionsversicherung, so gilt die Verminderung nach Abs. 4 für diese Pension auch für die hinzutretende Leistung.
@@ -11763,6 +11764,32 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 (2) § 293 Abs. 1 lit. a sublit. cc tritt mit Ablauf des 31. Dezember 2019 außer Kraft.
 (3) Pensionsbeziehern, die Anspruch auf eine Leistung nach § 293 Abs. 1 lit. a sublit. cc bis zum 31. Dezember 2019 gehabt haben oder hätten, gebührt der Bonus nach § 299a in der Höhe, die sich aus § 293 Abs. 1 lit. a sublit. cc ergibt, wenn dies günstiger ist und spätestens im Jahr 2020 beantragt wird.
 (4) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat in Ergänzung der in § 700 Abs. 6 dieses Bundesgesetzes, in § 365 Abs. 3 GSVG und in § 357 Abs. 3 BSVG vorgesehenen Evaluierung auch die sozialen Auswirkungen und die finanziellen Auswirkungen, die sich durch die Einführung des Ausgleichszulagenbonus nach § 299a dieses Bundesgesetzes, nach § 156a GSVG und nach § 147a BSVG ergeben, bis 31. Dezember 2021 zu evaluieren.
+
+## § 727
+<!-- {"label":"§ 727","id":"NOR40218691","since":"2019-10-23","amended_by":"BGBl. I Nr. 98/2019"} -->
+
+**Schlussbestimmung zum Bundesgesetzes BGBl. I Nr. 98/2019**
+§ 727. Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2019 in Kraft:
+- 1. mit 1. Jänner 2020 die §§ 236 Abs. 4b, 292 Abs. 4 lit. s und t sowie 293 Abs. 1 lit. a sublit. aa;
+- 2. rückwirkend mit 1. September 2019 § 689 Abs. 9.
+
+## § 728
+<!-- {"label":"§ 728","id":"NOR40218692","since":"2019-10-23","amended_by":"BGBl. I Nr. 98/2019"} -->
+
+**Pensionsanpassung 2020**
+§ 728. (1) Abweichend von § 108h Abs. 1 erster Satz sowie Abs. 2 und 2a ist die Pensionserhöhung für das Kalenderjahr 2020 nicht mit dem Anpassungsfaktor, sondern wie folgt vorzunehmen: Das Gesamtpensionseinkommen (Abs. 2) ist zu erhöhen
+- 1. wenn es nicht mehr als 1 111 € monatlich beträgt, um 3,6%;
+- 2. wenn es über 1 111 € bis zu 2 500 € monatlich beträgt, um jenen Prozentsatz, der zwischen den genannten Werten von 3,6% auf 1,8% linear absinkt;
+- 3. wenn es über 2 500 € bis zu 5 220 € monatlich beträgt, um 1,8%;
+- 4. wenn es über 5 220 € monatlich beträgt, um 94 €.
+(2) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den am 31. Dezember 2019 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 86 Abs. 3 Z 2 dritter und vierter Satz. Ausgenommen sind Kinderzuschüsse, die Ausgleichszulage, Pensionen, die nach § 108h Abs. 1 letzter Satz für das Kalenderjahr 2020 nicht anzupassen sind, befristete Pensionen, deren Anspruchsdauer mit Ablauf des 31. Dezember 2019 endet, sowie Hinterbliebenenpensionen, für die sich am 31. Dezember 2019 durch die Anwendung des § 264 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt. Als Teil des Gesamtpensionseinkommens gelten auch alle Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, wenn die pensionsbeziehende Person am 31. Dezember 2019 darauf Anspruch hat. Zum Gesamtpensionseinkommen sind heranzuziehen:
+- 1. eine Hinterbliebenenpension in der Höhe, in der sie im Dezember 2019 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer Erhöhung nach § 264 Abs. 6 oder einer Verminderung nach § 264 Abs. 6a gebührt hat;
+- 2. eine Invaliditäts(Berufsunfähigkeits)pension in der Höhe, in der sie im Dezember 2019 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 254 Abs. 6 und 7 ergebenden Teilpension gebührt hat.
+(3) Bezieht eine Person zwei oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, die zum Gesamtpensionseinkommen nach Abs. 2 zählen, so ist der Erhöhungsbetrag nach Abs. 1 auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen.
+(4) Bei Hinterbliebenenpensionen, für die sich am 31. Dezember 2019 durch die Anwendung des § 264 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, ist abweichend von den Abs. 1 und 2 die mit dem Hundertsatz von 60 bemessene Pension mit dem Anpassungsfaktor für das Kalenderjahr 2020 zu vervielfachen.
+(5) Abweichend von § 293 Abs. 2 sind die Ausgleichszulagenrichtsätze einschließlich der Richtsatzerhöhung für Kinder für das Kalenderjahr 2020 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,036 zu vervielfachen.
+(6) Rechtsträger, die Leistungen nach Abs. 2 dritter Satz auszahlen, haben die Höhe dieser Leistungen dem zuständigen Pensionsversicherungsträger mitzuteilen. Der Pensionsversicherungsträger hat sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
+(7) (Verfassungsbestimmung) Die Anpassung für das Kalenderjahr 2020 von Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, darf die Erhöhung nach Abs. 1 unter Heranziehung des Gesamtpensionseinkommens (Abs. 2) nicht überschreiten.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
