@@ -358,7 +358,7 @@ begründet ist.
 § 18a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40204767","since":"2018-08-15","amended_by":"BGBl. I Nr. 54/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40218356","since":"2019-10-23","amended_by":"BGBl. I Nr. 93/2019"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
@@ -404,6 +404,7 @@ begründet ist.
 - 39. § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016 tritt mit 1. Jänner 2017 in Kraft.
 - 40. Die § 13a samt Überschrift, § 14b sowie § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2017 treten mit 1. Juli 2017 in Kraft.
 - 41. § 13a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2018 tritt mit 1. Juli 2018 in Kraft.
+- 42. § 14c Abs. 4a und § 14d Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2019, treten mit 1. Jänner 2020 in Kraft und gelten für nach dem Inkrafttreten angetretene Pflegekarenzen und Zeiten einer Pflegeteilzeit.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6 sowie des § 7f der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
