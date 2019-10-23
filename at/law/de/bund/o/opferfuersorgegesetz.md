@@ -576,6 +576,11 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 
 § 17m. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen und Beträgen für das Jahr 2019 mit dem Faktor 1,026 vorzunehmen.
 
+## § 17n
+<!-- {"label":"§ 17n","id":"NOR40218032","since":"2019-10-23","amended_by":"BGBl. I Nr. 98/2019"} -->
+
+§ 17n. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen und Beträgen für das Jahr 2020 mit dem Faktor 1,036 vorzunehmen.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40136932","since":"2012-04-01"} -->
 
