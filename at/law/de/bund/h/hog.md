@@ -198,6 +198,12 @@ soweit es sich um Fälle gemäß § 1 Abs. 2 handelt
 **Anpassung 2019**
 § 19c. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung der Rentenleistung für das Jahr 2019 mit dem Faktor 1,026 vorzunehmen.
 
+## § 19d
+<!-- {"label":"§ 19d","id":"NOR40218034","since":"2019-10-23","amended_by":"BGBl. I Nr. 98/2019"} -->
+
+**Anpassung 2020**
+§ 19d. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung der Rentenleistung für das Jahr 2020 mit dem Faktor 1,036 vorzunehmen.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40206250","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
