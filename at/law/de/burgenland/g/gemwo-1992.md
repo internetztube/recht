@@ -176,14 +176,14 @@ Die Zusammensetzung der Landeswahlbehörde und Bezirkswahlbehörden ist vom Land
 Wenn ungeachtet der ordnungsgemäßen Einberufung eine Wahlbehörde, insbesondere am Wahltag, nicht in beschlußfähiger Anzahl zusammentritt oder während einer Amtshandlung beschlußunfähig wird und deren Dringlichkeit einen Aufschub nicht zuläßt, hat der Wahlleiter die Amtshandlung selbständig durchzuführen. In diesem Falle hat er nach Möglichkeit und unter Berücksichtigung der Stärkeverhältnisse der Parteien Vertrauenspersonen heranzuziehen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40008238","since":"2008-01-01","amended_by":"LGBl. Nr. 14/2008"} -->
+<!-- {"label":"§ 16","id":"LBG40021403","since":"2019-10-23","amended_by":"LGBl. Nr. 68/2019"} -->
 
 **3. Abschnitt**
 **Wahlrecht und Wählbarkeit**
 **§ 16**
 **Wahlberechtigung**
 (1) Zur Wahl des Gemeinderates und des Bürgermeisters sind alle Frauen und Männer wahlberechtigt, die die österreichische Staatsbürgerschaft besitzen oder Angehörige eines anderen Mitgliedsstaates der Europäischen Union sind, die am Wahltag das 16. Lebensjahr vollendet haben, vom Wahlrecht nicht ausgeschlossen sind und in der Gemeinde ihren Wohnsitz (§ 17) haben. Für Angehörige eines Mitgliedsstaates der Europäischen Union gilt die Wahlberechtigung nur, sofern sie nach den Bestimmungen des Burgenländischen Wählerevidenz-Gesetzes, LGBl. Nr. 5/1996, in der jeweils geltenden Fassung, in die Gemeinde-Wählerevidenz eingetragen sind.
-(2) Ob die Voraussetzungen der österreichischen Staatsbürgerschaft, der Eintragung von Angehörigen eines anderen Mitgliedsstaates der Europäischen Union in die Gemeinde-Wählerevidenz, des Nichtausschlusses vom Wahlrecht und des Wohnsitzes vorliegen, ist nach dem Stichtag (§ 3) zu beurteilen. Für die Eintragung von Angehörigen eines anderen Mitgliedsstaates der Europäischen Union in die Gemeinde-Wählerevidenz ist die im vorangegangenen Satz genannte Voraussetzung für den Stichtag dann erfüllt, wenn sie spätestens am Stichtag einen Antrag gemäß § 3 Abs. 1 zweiter Satz des Burgenländischen Wählerevidenz-Gesetzes eingebracht haben.
+(2) Ob die Voraussetzungen der österreichischen Staatsbürgerschaft, der Eintragung von Angehörigen eines anderen Mitgliedsstaates der Europäischen Union in die Gemeinde-Wählerevidenz, des Nichtausschlusses vom Wahlrecht und des Wohnsitzes vorliegen, ist nach dem Stichtag (§ 3) zu beurteilen. Für die Eintragung von Angehörigen eines anderen Mitgliedsstaates der Europäischen Union in die Gemeinde-Wählerevidenz, die einen Wohnsitz gemäß § 17 Abs. 2 begründet haben, ist die im vorangegangenen Satz genannte Voraussetzung für den Stichtag dann erfüllt, wenn sie spätestens am Stichtag einen Antrag gemäß § 3 Abs. 1 zweiter Satz des Burgenländischen Wählerevidenz-Gesetzes eingebracht haben.
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG40002783","since":"2002-06-24","amended_by":"LGBl. Nr. 64/2002"} -->
@@ -214,12 +214,12 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Der Ausschluss beginnt mit Rechtskraft des Urteils und endet, sobald die Strafe vollstreckt und die mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen vollzogen oder weggefallen sind; ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden, so endet der Ausschluss mit der Rechtskraft des Urteils. Fällt das Ende des Ausschlusses vom Wahlrecht in die Zeit nach dem Stichtag, so kann bis zum Ende des Einsichtszeitraumes (§ 21 Abs. 1) die Aufnahme in das Wählerverzeichnis begehrt werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40013008","since":"2012-01-01","amended_by":"LGBl. Nr. 1/2012"} -->
+<!-- {"label":"§ 19","id":"LBG40021404","since":"2019-10-23","amended_by":"LGBl. Nr. 68/2019"} -->
 
 **§ 19**
 **Wählbarkeit**
 (1) Zum Gemeinderat wählbar sind alle Frauen und Männer, die die österreichische Staatsbürgerschaft besitzen oder Angehörige eines anderen Mitgliedstaates der Europäischen Union sind, die am Wahltag das 18. Lebensjahr vollendet haben, vom Wahlrecht oder von der Wählbarkeit nicht ausgeschlossen sind (§§ 18 und 19a) und in der Gemeinde ihren Wohnsitz (§ 17) haben. Für Angehörige eines Mitgliedstaates der Europäischen Union gilt die Wahlberechtigung nur, sofern sie nach den Bestimmungen des Burgenländischen Wählerevidenz-Gesetzes, LGBl. Nr. 5/1996, in der jeweils geltenden Fassung, in die Gemeinde-Wählerevidenz eingetragen sind.
-(2) Ob die Voraussetzungen der österreichischen Staatsbürgerschaft, der Eintragung von Angehörigen eines anderen Mitgliedstaates der Europäischen Union in die Gemeinde-Wählerevidenz, des Nichtausschlusses vom Wahlrecht und des Wohnsitzes vorliegen, ist nach dem Stichtag (§ 3) zu beurteilen. Für die Eintragung von Angehörigen eines anderen Mitgliedstaates der Europäischen Union in die Gemeinde-Wählerevidenz ist die im vorangegangenen Satz genannte Voraussetzung für den Stichtag dann erfüllt, wenn sie spätestens am Stichtag einen Antrag gemäß § 3 Abs. 1 zweiter Satz des Burgenländischen Wählerevidenz-Gesetzes eingebracht haben.
+(2) Ob die Voraussetzungen der österreichischen Staatsbürgerschaft, der Eintragung von Angehörigen eines anderen Mitgliedstaates der Europäischen Union in die Gemeinde-Wählerevidenz, des Nichtausschlusses vom Wahlrecht und des Wohnsitzes vorliegen, ist nach dem Stichtag (§ 3) zu beurteilen. Für die Eintragung von Angehörigen eines anderen Mitgliedstaates der Europäischen Union in die Gemeinde-Wählerevidenz, die einen Wohnsitz gemäß § 17 Abs. 2 begründet haben, ist die im vorangegangenen Satz genannte Voraussetzung für den Stichtag dann erfüllt, wenn sie spätestens am Stichtag einen Antrag gemäß § 3 Abs. 1 zweiter Satz des Burgenländischen Wählerevidenz-Gesetzes eingebracht haben.
 (3) Bewerber für die Wahl zum Gemeinderat, die die österreichische Staatsbürgerschaft nicht besitzen und Angehörige eines anderen Mitgliedstaates der Europäischen Union sind, haben im Zuge der Einbringung der Wahlvorschläge (§ 31) zudem schriftlich zu erklären, dass sie in ihrem Herkunftsmitgliedstaat ihre Wählbarkeit bei Kommunalwahlen nicht verloren haben. Hegt die Gemeindewahlbehörde Zweifel am Inhalt einer solchen Erklärung, so kann sie den betreffenden Bewerber auffordern, eine Bescheinigung der zuständigen Verwaltungsbehörde seines Herkunftsmitgliedstaates vorzulegen, in der bestätigt wird, dass er in diesem Mitgliedstaat seine Wählbarkeit bei Kommunalwahlen nicht verloren hat oder dass dieser Behörde ein solcher Verlust nicht bekannt ist.
 (4) Zum Bürgermeister wählbar sind alle nach Abs. 1 wählbaren Männer und Frauen, die die österreichische Staatsbürgerschaft besitzen.
 
@@ -1304,7 +1304,7 @@ Die in diesem Gesetz geregelten Angelegenheiten sind, unbeschadet der Zuständig
 Durch dieses Gesetz wird die Richtlinie 2013/19/EU zur Anpassung der Richtlinie 94/80/EG über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechts bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedstaat, dessen Staatsangehörigkeit sie nicht besitzen, aufgrund des Beitritts der Republik Kroatien, ABl. Nr. L 158 vom 10.06.2013 S. 231, umgesetzt.
 
 ## § 110
-<!-- {"label":"§ 110","id":"LBG40021072","since":"2019-07-13","amended_by":"LGBl. Nr. 47/2019"} -->
+<!-- {"label":"§ 110","id":"LBG40021405","since":"2019-10-23","amended_by":"LGBl. Nr. 68/2019"} -->
 
 **§ 110**
 **Inkrafttreten, Außerkrafttreten**
@@ -1318,6 +1318,7 @@ Durch dieses Gesetz wird die Richtlinie 2013/19/EU zur Anpassung der Richtlinie 
 (8) § 4 Abs. 4 und § 55a Abs. 3 Z 1 in der Fassung des Gesetzes LGBl. Nr. 40/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (9) § 20 Abs. 5 und § 22 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft.
 (10) § 18 Abs. 1, § 19a Abs. 1 und 2, § 31 Abs. 4 und 5, § 33 Abs. 3, § 38 Abs. 3, § 41 Abs. 1, § 52 Abs. 4 bis 6, § 57 Abs. 3 und 5, § 73 Abs. 1 und 3, § 81 Abs. 1, die Überschrift zu § 110 und die Anlagen 1, 2, 5 und 7 in der Fassung des Gesetzes LGBl. Nr. 47/2019 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 90 Abs. 2.
+(11) § 16 Abs. 2 und § 19 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 68/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40007964","since":"2002-06-25","amended_by":"LGBl. Nr. 64/2002"} -->
