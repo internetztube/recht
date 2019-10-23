@@ -303,12 +303,13 @@ Die ersuchende Behörde übermittelt, soweit bekannt, Name und Anschrift jeder P
 § 21. Dieses Bundesgesetz steht der Anwendung bi- oder multilateraler Abkommen oder Verwaltungsübereinkommen mit anderen Mitgliedstaaten, die eine über den Rahmen der Amtshilferichtlinie hinausgehende umfassende Zusammenarbeit vorsehen, nicht entgegen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40205410","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 22","id":"NOR40218394","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Inkrafttreten**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2013 in Kraft. Zugleich tritt das EG-Amtshilfegesetz – EG-AHG, BGBl. Nr. 657/1994, außer Kraft. § 7 ist erstmals ab dem 1. Jänner 2015 anzuwenden.
 (2) Dieses Bundesgesetz ist auch auf Ersuchen anzuwenden, die vor dem 1. Jänner 2013 gestellt werden, sofern diese zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht erledigt sind.
 (3) § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 tritt mit 25. Mai 2018 in Kraft.
+(4) § 1 Abs. 1 und § 7 Abs. 6 treten mit 1. Juli 2020 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40144742","since":"2013-01-01"} -->
