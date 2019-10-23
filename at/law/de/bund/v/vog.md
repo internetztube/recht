@@ -363,6 +363,11 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 
 § 15m. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen und Beträgen für das Jahr 2019 mit dem Faktor 1,026 vorzunehmen.
 
+## § 15n
+<!-- {"label":"§ 15n","id":"NOR40218025","since":"2019-10-23","amended_by":"BGBl. I Nr. 98/2019"} -->
+
+§ 15n. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen und Beträgen für das Jahr 2020 mit dem Faktor 1,036 vorzunehmen.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40210627","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
