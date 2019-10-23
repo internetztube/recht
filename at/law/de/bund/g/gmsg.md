@@ -28,10 +28,10 @@ language_status: "official"
 § 2. Die Bestimmungen dieses Bundesgesetzes betreffend die Identifikation von meldepflichtigen Konten und die Meldung der entsprechenden Finanzinformationen sind ungeachtet anderer gesetzlicher Bestimmungen anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40205316","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40218549","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Allgemeine Meldepflichten**
-§ 3. (1) Vorbehaltlich des § 6 meldet jedes meldende Finanzinstitut für jedes meldepflichtige Konto dieses meldenden Finanzinstitutes dem Finanzamt, das für die Erhebung der Körperschaftsteuer des meldenden Finanzinstituts zuständig ist, die folgenden Informationen:
+§ 3. (1) Vorbehaltlich des § 6 meldet jedes meldende Finanzinstitut für jedes meldepflichtige Konto dieses meldenden Finanzinstitutes dem zuständigen Finanzamt die folgenden Informationen:
 - 1. von jeder meldepflichtigen Person, die Kontoinhaber ist
   - a) Name,
   - b) Adresse,
@@ -57,7 +57,7 @@ language_status: "official"
 - 1. der Gesamtbruttobetrag der Zinsen, der Gesamtbruttobetrag der Dividenden und der Gesamtbruttobetrag anderer Einkünfte, die mittels der auf dem Konto vorhandenen Vermögenswerte erzielt und jeweils auf das Konto (oder in Bezug auf das Konto) im Laufe des Kalenderjahrs eingezahlt oder dem Konto gutgeschrieben wurden, sowie
 - 2. die Gesamtbruttoerlöse aus der Veräußerung oder dem Rückkauf von Finanzvermögen, die während des Kalenderjahrs auf das Konto eingezahlt oder dem Konto gutgeschrieben wurden und für die das meldende Finanzinstitut als Verwahrstelle, Makler, Bevollmächtigter oder anderweitig als Vertreter für den Kontoinhaber tätig war.
 (4) Zusätzlich zu den in den Abs. 1 und 2 angeführten Informationen ist bei Einlagenkonten der Gesamtbruttobetrag der Zinsen, die während des Kalenderjahrs auf das Konto eingezahlt oder dem Konto gutgeschrieben wurden, zu melden.
-(5) Zusätzlich zu den in den Abs. 1 und 2 angeführten Informationen ist bei allen anderen Konten, die nicht unter Abs. 3 oder 4 fallen, der Gesamtbruttobetrag, der in Bezug auf das Konto während des Kalenderjahrs an den Kontoinhaber gezahlt oder ihm gutgeschrieben wurde und für den das meldende Finanzinstitut Schuldner ist, einschließlich der Gesamthöhe aller Einlösungsbeträge, die während des Kalenderjahrs an den Kontoinhaber geleistet wurden, zu melden.
+(5) Zusätzlich zu den in den Abs. 1 und 2 angeführten Informationen ist bei allen anderen Konten, die nicht unter Abs. 3 oder 4 fallen, der Gesamtbruttobetrag, der in Bezug auf das Konto während des Kalenderjahrs an den Kontoinhaber gezahlt oder ihm gutgeschrieben wurde und für den das meldende Finanzinstitut Schuldner oder Verpflichteter ist, einschließlich der Gesamthöhe aller Einlösungsbeträge, die während des Kalenderjahrs an den Kontoinhaber geleistet wurden, zu melden.
 (6) In den gemeldeten Informationen muss die Währung genannt werden, auf die die Beträge lauten.
 
 ## § 4
@@ -79,10 +79,10 @@ language_status: "official"
 (3) Jedes meldepflichtige Finanzinstitut hat die gemäß diesem Bundesgesetz übermittelten Informationen 5 Jahre nach Ablauf des Meldezeitraumes, auf den sich diese Informationen beziehen, zu löschen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40174153","since":"2016-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40218471","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Entfall von Meldepflichten**
-§ 6. (1) Ungeachtet des § 3 Abs. 1 müssen die Steueridentifikationsnummer(n) und das Geburtsdatum in Bezug auf meldepflichtige Konten, die bestehende Konten sind, nicht gemeldet werden, wenn diese Steueridentifikationsnummer(n) beziehungsweise dieses Geburtsdatum nicht in den Unterlagen des meldenden Finanzinstituts enthalten sind und nicht nach innerstaatlichem Recht oder anderen Rechtsinstrumenten der Union von diesem meldenden Finanzinstitut zu erfassen sind. Ein meldendes Finanzinstitut ist jedoch verpflichtet, angemessene Anstrengungen zu unternehmen, um bei bestehenden Konten die Steueridentifikationsnummer(n) und das Geburtsdatum bis zum Ende des zweiten Kalenderjahrs, das dem Jahr folgt, in dem bestehende Konten als meldepflichtige Konten identifiziert wurden, zu beschaffen.
+§ 6. (1) Ungeachtet des § 3 Abs. 1 müssen die Steueridentifikationsnummer(n) oder das Geburtsdatum in Bezug auf meldepflichtige Konten, die bestehende Konten sind, nicht gemeldet werden, wenn diese Steueridentifikationsnummer(n) beziehungsweise dieses Geburtsdatum nicht in den Unterlagen des meldenden Finanzinstituts enthalten sind und nicht nach innerstaatlichem Recht oder anderen Rechtsinstrumenten der Union von diesem meldenden Finanzinstitut zu erfassen sind. Ein meldendes Finanzinstitut ist jedoch verpflichtet, angemessene Anstrengungen zu unternehmen, um bei bestehenden Konten die Steueridentifikationsnummer(n) und das Geburtsdatum bis zum Ende des zweiten Kalenderjahrs, das dem Jahr folgt, in dem bestehende Konten als meldepflichtige Konten identifiziert wurden, zu beschaffen.
 (2) Ungeachtet des § 3 Abs. 1 ist die Steueridentifikationsnummer nicht zu melden, wenn vom betreffenden Ansässigkeitsstaat keine Steueridentifikationsnummer ausgegeben wird.
 (3) Ungeachtet des § 3 Abs. 1 ist der Geburtsort nicht zu melden, es sei denn,
 - 1. das meldende Finanzinstitut hat oder hatte ihn nach innerstaatlichem Recht zu beschaffen und zu melden oder das meldende Finanzinstitut hat oder hatte ihn nach einem geltenden oder am 5. Jänner 2015 geltenden Rechtsinstrument der Union zu beschaffen und zu melden und
@@ -122,10 +122,10 @@ language_status: "official"
 § 10. Die in den §§ 11 bis 16 geregelten Verfahren gelten für Konten von geringem Wert.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40174158","since":"2016-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40218472","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Wohnsitzadresse**
-§ 11. (1) Liegt dem meldenden Finanzinstitut anhand der erfassten Belege eine aktuelle Wohnsitzadresse der natürlichen Person vor, die Kontoinhaber ist, kann das meldende Finanzinstitut die natürliche Person, die Kontoinhaber ist, zur Feststellung, ob diese Person, die Kontoinhaber ist, eine meldepflichtige Person ist, als in Österreich oder einem anderen Staat steuerlich ansässig behandeln, in dem die Adresse liegt.
+§ 11. (1) Liegt dem meldenden Finanzinstitut anhand der erfassten Belege eine aktuelle Wohnsitzadresse der natürlichen Person vor, die Kontoinhaber ist, kann das meldende Finanzinstitut die natürliche Person, die Kontoinhaber ist, zur Feststellung, ob diese Person, die Kontoinhaber ist, eine meldepflichtige Person ist, als in dem Staat steuerlich ansässig behandeln, in dem die Adresse liegt.
 (2) Jedenfalls kann das meldende Finanzinstitut eine meldepflichtige Person als in einem Staat steuerlich ansässig behandeln, wenn die in den Kontoeröffnungsunterlagen erfasste Wohnsitzadresse in jenem Staat gelegen ist, der den in Abs. 1 genannten erfassten Beleg ausgestellt hat.
 (3) Das meldende Finanzinstitut kann von einer in Österreich gelegenen aktuellen Wohnsitzadresse ausgehen, wenn im Rahmen der Kundenidentifizierung aufgrund von Verfahren zur Bekämpfung der Geldwäsche (AML/KYC) ein von einer österreichischen Behörde ausgestellter Lichtbildausweis vorgelegt wurde und keine auf einen anderen Staat hinweisende aktuelle Wohnsitzadresse vorliegt.
 
@@ -356,10 +356,10 @@ language_status: "official"
 § 41. Die Überprüfung bestehender Konten von Rechtsträgern, deren Gesamtkontosaldo oder wert zum 30. September 2016 einen Betrag im Gegenwert von 250 000 US-Dollar nicht übersteigt, zum 31. Dezember eines Folgejahres jedoch diesen Betrag übersteigt, muss innerhalb des Kalenderjahrs nach dem Jahr, in dem der Gesamtkontosaldo oder wert diesen Betrag übersteigt, abgeschlossen sein.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40205320","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 42","id":"NOR40218475","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Änderung der Gegebenheiten**
-§ 42. Tritt bei bestehenden Konten von Rechtsträgern eine Änderung der Gegebenheiten ein, aufgrund derer dem meldenden Finanzinstitut bekannt ist oder bekannt sein müsste, dass die Selbstauskunft oder andere kontobezogene Unterlagen nicht zutreffend oder unglaubwürdig sind, so muss es den Status des Kontos nach den in den §§ 37 bis 39 festgelegten Verfahren neu bestimmen. Diese Bestimmung findet auf Neukonten von Rechtsträgern sinngemäß Anwendung.
+§ 42. Tritt bei bestehenden Konten von Rechtsträgern eine Änderung der Gegebenheiten ein, aufgrund derer dem meldenden Finanzinstitut bekannt ist oder bekannt sein müsste, dass die Selbstauskunft oder andere kontobezogene Unterlagen nicht zutreffend oder unglaubwürdig sind, so muss es den Status des Kontos nach den in den §§ 37 bis 39 festgelegten Verfahren neu bestimmen. Dazu muss das meldende Finanzinstitut bis zum letzten Tag eines Kalenderjahres oder 90 Kalendertage nach Mitteilung oder Feststellung einer solchen Änderung der Gegebenheiten – je nachdem, welches Datum später ist – entweder eine neue Selbstauskunft oder eine schlüssige Erklärung sowie gegebenenfalls Unterlagen, die die Plausibilität der bisherigen Selbstauskunft oder der bisherigen Unterlagen unterstützen, beschaffen. Diese Bestimmung findet auf Neukonten von Rechtsträgern sinngemäß Anwendung.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40174190","since":"2016-01-01"} -->
@@ -497,7 +497,7 @@ je nachdem, welcher Zeitraum kürzer ist.
 § 58. Der Ausdruck „Einlageninstitut“ bedeutet einen Rechtsträger, der im Rahmen gewöhnlicher Bankgeschäfte oder einer ähnlichen Geschäftstätigkeit Einlagen entgegennimmt.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40174206","since":"2016-01-01"} -->
+<!-- {"label":"§ 59","id":"NOR40218476","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Investmentunternehmen**
 § 59. (1) Der Ausdruck „Investmentunternehmen“ bedeutet einen Rechtsträger,
@@ -506,7 +506,7 @@ je nachdem, welcher Zeitraum kürzer ist.
   - b) individuelle und kollektive Vermögensverwaltung oder
   - c) sonstige Arten der Anlage oder Verwaltung von Finanzvermögen oder Kapital im Auftrag Dritter
 oder
-- 2. dessen Bruttoeinkünfte vorwiegend der Anlage oder Wiederanlage von Finanzvermögen oder dem Handel damit zuzurechnen sind, wenn der Rechtsträger von einem anderen Rechtsträger verwaltet wird, bei dem es sich um ein Einlageninstitut, ein Verwahrinstitut, eine spezifizierte Versicherungsgesellschaft oder ein Investmentunternehmen im Sinne der Z 1 handelt.
+- 2. dessen Bruttoeinkünfte vorwiegend der Anlage oder Wiederanlage von Finanzvermögen oder dem Handel damit zuzurechnen sind, wenn der Rechtsträger von einem anderen Rechtsträger verwaltet wird, bei dem es sich um ein Einlageninstitut, ein Verwahrinstitut, eine spezifizierte Versicherungsgesellschaft oder ein Investmentunternehmen im Sinne der Z 1 handelt. Ein Rechtsträger wird von einem anderen Rechtsträger verwaltet, wenn letzterer selbst oder über einen Dienstleister für den verwalteten Rechtsträger die in Abs. 1 lit a bis c angeführten Tätigkeiten durchführt und dabei über das vollständige Ermessen verfügt, das Finanzvermögen des anderen Rechtsträgers zu verwalten.
 (2) Ein Rechtsträger übt gewerblich vorwiegend eine oder mehrere Tätigkeiten im Sinne des Abs. 1 Z 1 aus beziehungsweise die Bruttoeinkünfte eines Rechtsträgers sind vorwiegend der Anlage oder Wiederanlage von Finanzvermögen oder dem Handel damit im Sinne von Abs. 1 Z 2 zuzurechnen, wenn die den entsprechenden Tätigkeiten zuzurechnenden Bruttoeinkünfte des Rechtsträgers mindestens 50 % der Bruttoeinkünfte des Rechtsträgers entsprechen, und zwar entweder
 - 1. während des dreijährigen Zeitraums, der am 31. Dezember des Jahres vor dem Bestimmungsjahr endet, oder
 - 2. während des Zeitraums des Bestehens des Rechtsträgers,
@@ -532,7 +532,7 @@ je nachdem, welcher Zeitraum kürzer ist.
 § 61. Der Ausdruck „spezifizierte Versicherungsgesellschaft“ bedeutet einen Rechtsträger, bei dem es sich um eine Versicherungsgesellschaft (oder die Holdinggesellschaft einer Versicherungsgesellschaft) handelt, die einen rückkaufsfähigen Versicherungsvertrag oder einen Rentenversicherungsvertrag abschließt oder zur Leistung von Zahlungen in Bezug auf einen solchen Vertrag verpflichtet ist.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40174209","since":"2016-01-01"} -->
+<!-- {"label":"§ 62","id":"NOR40218477","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **2. Abschnitt**
 **Der Begriff „nicht meldendes Finanzinstitut“**
@@ -540,7 +540,7 @@ je nachdem, welcher Zeitraum kürzer ist.
 § 62. Der Ausdruck „nicht meldendes Finanzinstitut“ bedeutet ein Finanzinstitut, bei dem es sich um Folgendes handelt:
 - 1. einen staatlichen Rechtsträger, eine internationale Organisation oder eine Zentralbank, außer bei Zahlungen, die aus einer Verpflichtung in Zusammenhang mit gewerblichen Finanzaktivitäten stammen, die denen einer spezifizierten Versicherungsgesellschaft, eines Verwahr- oder eines Einlageninstituts entsprechen,
 - 2. einen Altersvorsorgefonds mit breiter Beteiligung, einen Altersvorsorgefonds mit geringer Beteiligung, einen Pensionsfonds eines staatlichen Rechtsträgers, einer internationalen Organisation oder einer Zentralbank oder einen qualifizierten Kreditkartenanbieter,
-- 3. einen sonstigen Rechtsträger, bei dem ein geringes Risiko besteht, dass er zur Steuerhinterziehung missbraucht wird und der im Wesentlichen ähnliche Eigenschaften wie die in Z 1 und Z 2 genannten Rechtsträger aufweist. Der Bundesminister für Finanzen ist ermächtigt mit Verordnung festzulegen, welche Rechtsträger diese Voraussetzungen erfüllen.
+- 3. einen sonstigen Rechtsträger, bei dem ein geringes Risiko besteht, dass er zur Steuerhinterziehung missbraucht wird und der im Wesentlichen ähnliche Eigenschaften wie die in Z 1 und Z 2 genannten Rechtsträger aufweist, sofern sein Status als nicht meldendes Finanzinstitut dem Zweck dieses Gesetzes nicht entgegensteht. Der Bundesminister für Finanzen ist ermächtigt mit Verordnung festzulegen, welche Rechtsträger diese Voraussetzungen erfüllen.
 - 4. einen ausgenommenen Organismus für gemeinsame Anlagen oder
 - 5. einen Trust, soweit der Treuhänder des Trusts ein meldendes Finanzinstitut ist und sämtliche nach dem 1. Hauptstück zu meldenden Informationen zu sämtlichen meldepflichtigen Konten des Trusts meldet.
 
@@ -739,7 +739,7 @@ je nachdem, welcher Zeitraum kürzer ist.
 § 86. Der Ausdruck „Neukonto von Rechtsträgern“ bedeutet ein Neukonto, dessen Inhaber ein Rechtsträger ist oder mehrere Rechtsträger sind.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40189926","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 87","id":"NOR40218478","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Ausgenommenes Konto**
 § 87. Der Ausdruck „ausgenommenes Konto“ bedeutet eines der folgenden Konten:
@@ -778,14 +778,13 @@ Ein Finanzkonto, das die in lit. d genannte Voraussetzung grundsätzlich erfüll
 - 6. ein Einlagenkonto, das folgende Voraussetzungen erfüllt:
   - a) Das Konto besteht ausschließlich, weil ein Kunde eine Zahlung leistet, die einen in Bezug auf eine Kreditkarte oder eine sonstige revolvierende Kreditfazilität fälligen Saldo übersteigt, und die Überzahlung nicht unverzüglich an den Kunden zurücküberwiesen wird.
   - b) Spätestens ab dem 1. Oktober 2016 setzt das Finanzinstitut Maßnahmen und Verfahren um, die entweder verhindern, dass ein Kunde eine Überzahlung in Höhe eines auf die Landeswährung jedes teilnehmenden Staats lautenden Betrags im Gegenwert von mehr als 50 000 US-Dollar leistet, oder sicherstellen, dass jede Überzahlung eines Kunden, die über diesem Betrag liegt, dem Kunden innerhalb von 60 Tagen zurückerstattet wird. In beiden Fällen ist § 106 anzuwenden. Überzahlungen von Kunden in diesem Sinne umfassen nicht Guthaben im Zusammenhang mit strittigen Abbuchungen, schließen jedoch Guthaben infolge der Rückgabe von Waren ein.
-- 7. ein ruhendes Konto. Ein ruhendes Konto ist
-  - a) ein Konto mit einem den Gegenwert von 1 000 US-Dollar nicht überschreitenden Wert, das folgende Voraussetzungen erfüllt:
+- 7. ein ruhendes Konto. Ein ruhendes Konto ist ein Konto, ausgenommen ein Rentenversicherungsvertrag, mit einem den Gegenwert von 1 000 US-Dollar nicht überschreitenden Wert, das folgende Voraussetzungen erfüllt: (Anm. 1)
     - – Der Kontoinhaber hat innerhalb der letzten drei Jahre keine Transaktion hinsichtlich dieses Kontos oder eines anderen, mit diesem Konto gemäß § 51 zusammengefassten Konto, beim meldenden Finanzinstitut veranlasst;
     - – der Kontoinhaber ist innerhalb der letzten sechs Jahre mit dem meldenden Finanzinstitut betreffend das ruhende Konto oder ein anderes, mit diesem Konto gemäß § 51 zusammengefassten Konto, nicht in Kontakt getreten; und,
     - – im Fall eines rückkaufsfähigen Versicherungsvertrags, ist das meldende Finanzinstitut nicht mit dem Kontoinhaber hinsichtlich dieses Kontos oder eines anderen, mit diesem Konto gemäß § 51 zusammengefassten Kontos innerhalb der letzten sechs Jahre in Kontakt getreten.
-  - b) ein Konto mit einem den Gegenwert von 10 000 US-Dollar nicht überschreitenden Wert, für das § 7 Abs. 8 und 10 Finanzmarkt-Geldwäschegesetz – FM-GwG, BGBl. I Nr. 118/2016 gilt.
-Jedes meldende Finanzinstitut kann auf ruhende Konten auch die Bestimmungen für meldepflichtige Konten anwenden; und
-- 8. ein sonstiges Konto, bei dem ein geringes Risiko besteht, dass es zur Steuerhinterziehung missbraucht wird, das im Wesentlichen ähnliche Eigenschaften wie die in Z 1 bis 6 beschriebenen Konten aufweist. Der Bundesminister für Finanzen wird ermächtigt mit Verordnung festzulegen, welche Konten diese Voraussetzungen erfüllen.
+- 8. ein sonstiges Konto, bei dem ein geringes Risiko besteht, dass es zur Steuerhinterziehung missbraucht wird, das im Wesentlichen ähnliche Eigenschaften wie die in Z 1 bis 6 beschriebenen Konten aufweist, sofern sein Status als ausgenommenes Konto dem Zweck dieses Gesetzes nicht entgegensteht. Der Bundesminister für Finanzen wird ermächtigt mit Verordnung festzulegen, welche Konten diese Voraussetzungen erfüllen. Jedes meldende Finanzinstitut kann auf ausgenommene Konten auch die Bestimmungen für meldepflichtige Konten anwenden.
+(________________
+Anm. 1: Art. 8 Z 11 lit. a der Novelle BGBl. I Nr. 91/2019 lautet: „Z 7 zweiter Satz lautet: „Ein … erfüllt:“. Offensichtlich soll nur der erste Teil des 2. Satzes bis zum Doppelpunkt geändert werden und die darauffolgende Aufzählung unverändert bleiben (vgl. auch Textgegenüberstellung der Materialen S. 81).)
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40174235","since":"2016-01-01"} -->
@@ -867,12 +866,12 @@ Jedes meldende Finanzinstitut kann auf ruhende Konten auch die Bestimmungen für
   - e) Nach dem geltenden Recht des Ansässigkeitsstaats oder den Gründungsunterlagen des NFE müssen bei seiner Abwicklung oder Auflösung alle seine Vermögenswerte an einen staatlichen Rechtsträger oder eine andere gemeinnützige Organisation verteilt werden oder fallen der Regierung des Ansässigkeitsstaats des NFE oder einer seiner Gebietskörperschaften anheim.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40189927","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 96","id":"NOR40218479","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **5. Abschnitt**
 **Sonstige Begriffsbestimmungen**
 **Kontoinhaber**
-§ 96. Der Ausdruck „Kontoinhaber“ bedeutet die Person, die vom kontoführenden Finanzinstitut als Inhaber eines Finanzkontos geführt oder identifiziert wird. Eine Person, die kein Finanzinstitut ist und als Treuhänder, Vertreter, Verwahrer, Bevollmächtigter, Unterzeichner, Anlageberater oder Intermediär zugunsten oder für Rechnung einer anderen Person ein Finanzkonto unterhält, gilt nicht als Kontoinhaber im Sinne dieses Gesetzes, stattdessen gilt die andere Person als Kontoinhaber. Im Fall eines rückkaufsfähigen Versicherungsvertrags oder eines Rentenversicherungsvertrags ist der Kontoinhaber jede Person, die berechtigt ist, auf den Barwert zuzugreifen oder den Begünstigten des Vertrags zu ändern. Kann niemand auf den Barwert zugreifen oder den Begünstigten des Vertrags ändern, so ist der Kontoinhaber jede Person, die im Vertrag als Eigentümer genannt ist, und jede Person, die nach den Vertragsbedingungen einen unverfallbaren Zahlungsanspruch hat. Bei Fälligkeit eines rückkaufsfähigen Versicherungsvertrags oder eines Rentenversicherungsvertrags gilt jede Person, die vertragsgemäß einen Anspruch auf Erhalt einer Zahlung hat, als Kontoinhaber. Für Zwecke dieses Bundesgesetzes gilt bei Spareinlagen gemäß § 31 Abs. 3 BWG der gemäß den Bestimmungen des FM-GwG identifizierte Kunde als Kontoinhaber.
+§ 96. Der Ausdruck „Kontoinhaber“ bedeutet die Person, die vom kontoführenden Finanzinstitut als Inhaber eines Finanzkontos geführt oder identifiziert wird. Eine Person, die kein Finanzinstitut ist und als Treuhänder, Vertreter, Verwahrer, Bevollmächtigter, Unterzeichner, Anlageberater oder Intermediär zugunsten oder für Rechnung einer anderen Person ein Finanzkonto unterhält, gilt nicht als Kontoinhaber im Sinne dieses Gesetzes, stattdessen gilt die andere Person als Kontoinhaber. Im Fall eines rückkaufsfähigen Versicherungsvertrags oder eines Rentenversicherungsvertrags ist der Kontoinhaber jede Person, die berechtigt ist, auf den Barwert zuzugreifen oder den Begünstigten des Vertrags zu ändern. Kann niemand auf den Barwert zugreifen oder den Begünstigten des Vertrags ändern, so ist der Kontoinhaber jede Person, die im Vertrag als Eigentümer genannt ist, und jede Person, die nach den Vertragsbedingungen einen unverfallbaren Zahlungsanspruch hat. Bei Fälligkeit eines rückkaufsfähigen Versicherungsvertrags oder eines Rentenversicherungsvertrags gilt jede Person, die vertragsgemäß einen Anspruch auf Erhalt einer Zahlung hat, als Kontoinhaber.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR40174244","since":"2016-01-01"} -->
@@ -971,11 +970,26 @@ macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 
 § 108. (1) Wer, ohne den Tatbestand des § 107 zu verwirklichen, vorsätzlich die Sorgfaltsverpflichtungen nach den Hauptstücken 3 bis 7 verletzt, macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 20 000 Euro zu bestrafen.
 (2) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
 
+## § 108a
+<!-- {"label":"§ 108a","id":"NOR40218480","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+
+**Missbrauch**
+§ 108a. (1) Durch Missbrauch von Gestaltungsmöglichkeiten des privaten Rechts kann die Meldepflicht nicht umgangen werden.
+(2) Missbrauch liegt vor, wenn eine rechtliche Gestaltung, die einen oder mehrere Schritte umfassen kann, oder eine Abfolge rechtlicher Gestaltungen im Hinblick auf die wirtschaftliche Zielsetzung unangemessen ist. Unangemessen sind solche Gestaltungen, die unter Außerachtlassung der damit verbundenen Umgehung einer Meldung gemäß § 3 nicht mehr sinnvoll erscheinen, weil der wesentliche Zweck in der Vermeidung der Meldung gemäß § 3 besteht.
+(3) Wird ein meldendes Finanzinstitut von einem behördlich festgestellten „Missbrauch“ informiert, so ist die Meldung gemäß § 3 so zu erstellen, wie sie bei einer den wirtschaftlichen Vorgängen, Tatsachen und Verhältnissen angemessenen rechtlichen Gestaltung zu erstellen wäre.
+
 ## § 109
 <!-- {"label":"§ 109","id":"NOR40174256","since":"2016-01-01"} -->
 
 **Ausschluss der gerichtlichen Verfolgung**
 § 109. Die Finanzvergehen nach den §§ 107 und 108 hat das Gericht niemals zu ahnden.
+
+## § 110
+<!-- {"label":"§ 110","id":"NOR40218481","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+
+**Kontrollmaßnahmen der meldenden Finanzinstitute**
+§ 110. (1) Meldende Finanzinstitute haben geeignete Kontrollmaßnahmen zu ergreifen, um die Einhaltung der Meldeverpflichtung gemäß § 3 und der Sorgfaltspflichten nach den Hauptstücken 3 bis 7 dieses Gesetzes sicherzustellen.
+(2) Die meldenden Finanzinstitute berichten der zuständigen Abgabenbehörde aus Anlass von Maßnahmen gemäß § 144, § 147 und § 153a BAO über die Kontrollmaßnahmen gemäß Abs. 1.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR40174258","since":"2016-01-01"} -->
@@ -1029,12 +1043,13 @@ macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 
 § 116. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40205323","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 117","id":"NOR40218550","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2016 in Kraft.
 (2) § 87 Z 7 lit. b und § 96 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft.
 (3) § 5 Abs. 1 in der Fassung des BGBl. I Nr. 62/2018 tritt mit 1. Jänner 2019 in Kraft.
+(4) § 4 Abs. 3, § 5 Abs. 2, § 11 Abs. 2, § 11 Abs. 3, § 15, § 22 Abs. 3 und § 111, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2019, treten mit 1. Jänner 2020 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40189929","since":"2016-12-31"} -->
