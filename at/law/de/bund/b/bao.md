@@ -22,14 +22,15 @@ language_status: "official"
 (2) Die Bestimmungen dieses Bundesgesetzes gelten überdies in Angelegenheiten der Beiträge an öffentliche Fonds oder an Körperschaften des öffentlichen Rechts, die nicht Gebietskörperschaften sind, soweit diese Beiträge durch Abgabenbehörden des Bundes zu erheben sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40104622","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40218702","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 § 2. Die Bestimmungen dieses Bundesgesetzes gelten, soweit sie hierauf nicht unmittelbar anwendbar sind und nicht anderes bestimmt ist, sinngemäß in Angelegenheiten
 - a) der von den Abgabenbehörden des Bundes zuzuerkennenden oder rückzufordernden bundesrechtlich geregelten
   - 1. Beihilfen aller Art und
   - 2. Erstattungen, Vergütungen und Abgeltungen von Abgaben und Beiträgen;
 - b) des Tabak-, Salz- und Alkoholmonopols, soweit die Abgabenbehörden des Bundes nach den diese Monopole regelnden Vorschriften behördliche Aufgaben zu besorgen haben;
-- c) der von den Abgabenbehörden der Länder und Gemeinden zuzuerkennenden oder rückzufordernden landesrechtlich geregelten Erstattungen von Abgaben.
+- c) der von den Abgabenbehörden der Länder und Gemeinden zuzuerkennenden oder rückzufordernden landesrechtlich geregelten Erstattungen von Abgaben;
+- d) der Rückforderungen (§ 241a).
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40149203","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
@@ -455,10 +456,15 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 - d) soweit sie nach § 48b Abs. 3 befugt ist.
 
 ## § 48b
-<!-- {"label":"§ 48b","id":"NOR40211772","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
+<!-- {"label":"§ 48b","id":"NOR40218704","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 § 48b. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter § 4 Abs. 4 oder 5 ASVG fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens den örtlich zuständigen Gebietskrankenkassen mitzuteilen.
 (2) Die Abgabenbehörden sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu einem begründeten Verdacht gelangen, dass eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher oder berufsrechtlicher Vorschriften oder eine Übertretung der vorgeschriebenen Auflagen für die Zulassung oder Bewilligung einer Probe- oder Überstellungsfahrt oder eine widerrechtliche Verwendung von Kraftfahrzeugen und Anhängern mit ausländischem Kennzeichen vorliegt.
+(2a) Die Abgabenbehörden, an die aufgrund von § 18 Abs. 11 und 12 UStG 1994 Aufzeichnungen übermittelt worden sind, dürfen diese den Abgabenbehörden der Länder und Gemeinden, die mit der Erhebung von Abgaben auf die Nächtigung betraut sind, in jenem Umfang übermitteln, der für den Vollzug der jeweiligen Abgabe erforderlich ist. Voraussetzung ist, dass die jeweilige Abgabenbehörde
+- 1. eine entsprechende Anfrage gestellt hat,
+- 2. bestätigt hat, dass die zu übermittelnden Daten für Zwecke der Abgabenerhebung erforderlich sind und
+- 3. sich verpflichtet hat, die Kosten für die Datenaufbereitung und –übermittlung anteilig zu tragen.
+Der Bundesminister für Finanzen hat mit Verordnung den Ablauf sowie den ersten Einsatzzeitpunkt der Anfragestellung und der Datenübermittlung, sowie die Berechnung und Entrichtung der zu tragenden Kosten zu bestimmen.
   - (3) 1. Der Bundesminister für Finanzen ist zur Übermittlung des bei der Stammzahlenregisterbehörde gemäß § 10 Abs. 2 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016, angeforderten verschlüsselten bereichsspezifischen Personenkennzeichens Zustellungen (vbPK-ZU) an
     - a) einen Verantwortlichen des öffentlichen Bereichs (§ 26 Abs. 1 des Datenschutzgesetzes, BGBl. I Nr. 165/1999 – DSG),
     - b) einen zugelassenen Zustelldienst (§ 30 des Zustellgesetzes – ZustG),
@@ -1456,7 +1462,7 @@ geendet hat.
 § 157. In Abgabenvorschriften enthaltene Bestimmungen über besondere Überwachungsmaßnahmen bleiben unberührt.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40205345","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 158","id":"NOR40218705","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **E. Beistandspflicht.**
 § 158. (1) Die Abgabenbehörden sind für Zwecke der Abgabenerhebung berechtigt, mit allen Dienststellen der Körperschaften des öffentlichen Rechtes (soweit sie nicht als gesetzliche Berufsvertretungen tätig sind) und mit der Oesterreichischen Nationalbank (in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung) unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartigen Ersuchschreiben ist mit möglichster Beschleunigung zu entsprechen oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
@@ -1480,6 +1486,17 @@ Personenbezogene Daten, die nicht mehr die aktuelle Wohnsitzsituation eines Mens
 (4c) Der Verband der Versicherungsunternehmen Österreichs ist verpflichtet, in geeigneter elektronischer Form die in der Genehmigungsdatenbank und der Zulassungsevidenzdatenbank nach Kraftfahrgesetz 1967 geführten Daten über die Zulassung von Kraftfahrzeugen im Bundesgebiet dem Bundesministerium für Finanzen zum Zwecke der Erhebung von Abgaben vierteljährlich zu übermitteln.
 (4d) Zum Zweck der Durchführung von Abgaben- oder Monopolverfahren sind die Kriminalpolizei, die Staatsanwaltschaften und die Gerichte ermächtigt, nach der Strafprozeßordnung 1975 – StPO ermittelte personenbezogene Daten, die für solche Verfahren bedeutsam sind, an die Abgabenbehörde zu übermitteln, wenn Grund zur Annahme besteht, dass Abgabenvorschriften oder Monopolvorschriften verletzt worden sind oder sein können.
 (4e) Der Bundesminister für Finanzen ist zur Eintragung, Abfrage und Speicherung von personenbezogenen Daten gemäß § 3 ERegV 2009 im Ergänzungsregister für natürliche Personen berechtigt.
+(4f) Wird für die Erbringung einer Leistung als Dolmetscher, Übersetzer oder Sachverständiger gegenüber einer Körperschaft öffentlichen Rechts ein Entgelt bezahlt, ist die Buchhaltungsagentur des Bundes, soweit sie für die Zahlungsabwicklung zuständig ist, verpflichtet, dem Bundesminister für Finanzen für Zwecke der Abgabenerhebung folgende Informationen laufend auf elektronischem Weg zu übermitteln:
+- 1. Vor- und Familienname, Firma oder sonstige Bezeichnung des Zahlungsempfängers,
+- 2. bei einer natürlichen Person das Geburtsdatum des Zahlungsempfängers,
+- 3. Wohnsitz oder Sitz des Zahlungsempfängers,
+- 4. die Umsatzsteuer-Identifikationsnummer des Zahlungsempfängers, sofern sie der Buchhaltungsagentur des Bundes bekannt ist,
+- 5. die Abgabenkontonummer des Zahlungsempfängers, sofern sie der Buchhaltungsagentur des Bundes bekannt ist,
+- 6. der ausbezahlte Betrag,
+- 7. die Umsatzsteuer, sofern sie auf der Rechnung ausgewiesen ist,
+- 8. das Datum der Zahlungsanweisung und
+- 9. das Datum der der Zahlung zugrunde liegenden Verrechnungsunterlage.
+Die Buchhaltungsagentur des Bundes hat dem Bundesminister für Finanzen auf dessen Anforderung für Zwecke der Abgabenerhebung auch die den Auszahlungen zu Grunde liegenden Verrechnungsunterlagen auf elektronischem Weg zur Verfügung zu stellen.
 (5) Die Vorschriften zum Schutz des Brief-, Post- und Fernmeldegeheimnisses bleiben unberührt.
 
 ## § 159
@@ -1998,7 +2015,7 @@ Aussetzungszinsen in Höhe von zwei Prozent über dem jeweils geltenden Basiszin
 § 213a. Für Landes- und Gemeindeabgaben gilt § 213 nicht.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR40205352","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 214","id":"NOR40218706","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 § 214. (1) In den Fällen einer zusammengefaßten Verbuchung der Gebarung sind Zahlungen und sonstige Gutschriften, soweit im folgenden nicht anderes bestimmt ist, auf die dem Fälligkeitstag nach ältesten verbuchten Abgabenschuldigkeiten zu verrechnen; an die Stelle des Fälligkeitstages hat der davon abweichende zuletzt maßgebliche gesetzlich zustehende oder durch Bescheid zuerkannte Zahlungstermin zu treten. Haben mehrere Abgabenschuldigkeiten denselben Fälligkeitstag oder denselben davon abweichenden Zahlungstermin und reicht ein zu verrechnender Betrag zur Tilgung aller gleichzeitig zu entrichtenden Abgabenschuldigkeiten nicht aus, so hat die Verrechnung bei demselben Zahlungstermin auf die dem Fälligkeitstag nach ältesten verbuchten Abgabenschuldigkeiten und bei demselben Fälligkeitstag auf die früher verbuchten Abgabenschuldigkeiten zu erfolgen. Abgabenschuldigkeiten, für welche ein Pfandrecht besteht, gelten als dem Fälligkeitstag nach jüngste verbuchte Abgabenschuldigkeiten, es sei denn, das Pfandrecht wurde vertraglich eingeräumt. Die Verbuchung von Abgabenschuldigkeiten ist ohne unnötigen Aufschub und in einer von sachlichen Gesichtspunkten bestimmten Reihenfolge vorzunehmen.
 (2) In den Fällen einer gemäß § 201 Abs. 4 zusammengefaßten Festsetzung von Abgaben gilt Abs. 1 mit der Maßgabe, daß als Fälligkeitstag der gesamten Abgabennachforderung der Fälligkeitstag der jüngsten zusammengefaßt festgesetzten Abgabenschuldigkeit anzusehen ist.
@@ -2014,6 +2031,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 (6) Zahlungen und sonstige Gutschriften, die unter Bezugnahme auf eine Mahnung, im Zuge eines Vollstreckungsverfahrens oder auf Grund eines SEPA-Lastschriftmandats erfolgen, sind in erster Linie mit Abgabenschuldigkeiten zu verrechnen, die Gegenstand der Mahnung, des Vollstreckungsverfahrens oder des SEPA-Lastschriftmandats sind.
 (7) In den Fällen einer zusammengefaßten Verbuchung der Gebarung gemäß § 213 Abs. 4 sind Zahlungen für Rechnung eines Gesamtschuldners, der nicht alle zusammengefaßt verbuchten Abgaben schuldet, ausschließlich auf die ihn betreffenden verbuchten Abgabenschuldigkeiten zu verrechnen, wenn auf dem Zahlungsbeleg ausdrücklich eine diesbezügliche Widmung verfügt wurde. Soweit sich durch nachträgliche Abänderung oder Aufhebung eines maßgeblichen Abgaben- oder Haftungsbescheides erweist, daß die für Rechnung eines Gesamtschuldners zu verrechnen gewesenen Beträge die Abgaben übersteigen, für die er in Anspruch zu nehmen war, ist der übersteigende Betrag durch Umbuchung aus der zusammengefaßten Verbuchung der Gebarung herauszulösen. Wurde eine Widmung irrtümlich nicht verfügt, so gilt Abs. 5 sinngemäß mit der Maßgabe, dass der Antrag binnen drei Monaten ab nachträglicher Abänderung oder Aufhebung des maßgeblichen Abgaben- oder Haftungsbescheides zulässig ist.
 (8) Eine sich aus einem Abgabenbescheid ergebende sonstige Gutschrift ist auf die den Gegenstand des Bescheides betreffenden verbuchten Abgabenschuldigkeiten zu verrechnen; ein sodann noch verbleibender Teil der sonstigen Gutschrift ist für den Fall, daß der Abgabenbescheid die Festsetzung von Vorauszahlungen für einen kürzeren Zeitraum als ein Kalenderjahr zum Gegenstand hat, auf gleichartige, dasselbe Kalenderjahr betreffende ältere verbuchte Vorauszahlungsschuldigkeiten zu verrechnen. Wird ein Abgabenbescheid ohne gleichzeitige Neufestsetzung der Abgabe aufgehoben oder wird durch Bescheid ausgesprochen, daß die Voraussetzungen für eine Abgabenfestsetzung nicht vorliegen, so ist eine sich daraus ergebende sonstige Gutschrift in gleicher Weise zu verrechnen.
+(9) Unbeschadet der Vorschriften in den Abs. 1 bis 8 kann eine Aufrechnung (§ 1438 ff ABGB) von Forderungen der Abgabenbehörden mit Gegenforderungen des Schuldners mit Bescheid verfügt werden.
 
 ## § 215
 <!-- {"label":"§ 215","id":"NOR40115719","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
@@ -2256,6 +2274,12 @@ Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der
 § 241. (1) Wurde eine Abgabe zu Unrecht zwangsweise eingebracht, so ist der zu Unrecht entrichtete Betrag über Antrag zurückzuzahlen.
 (2) Wurden Wertzeichen (Stempelmarken) in der Absicht verwendet, eine Abgabe zu entrichten, so ist der entrichtete Betrag, soweit eine Abgabenschuld nicht besteht, von der zur Erhebung der Abgabe zuständigen Abgabenbehörde auf Antrag zurückzuzahlen.
 (3) Anträge nach Abs. 1 und 2 können bis zum Ablauf des dritten Kalenderjahres gestellt werden, das auf das Jahr folgt, in dem der Betrag zu Unrecht entrichtet wurde.
+
+## § 241a
+<!-- {"label":"§ 241a","id":"NOR40218708","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+
+**Rückforderungen**
+§ 241a. Wer Rückzahlungen oder Erstattungen aufgrund abgabenrechtlicher Vorschriften ohne Rechtsgrund erlangt hat, hat die entsprechenden Beträge zurückzuzahlen.
 
 ## § 242
 <!-- {"label":"§ 242","id":"NOR40178363","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
@@ -3026,7 +3050,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40216000","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 323","id":"NOR40218707","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -3100,6 +3124,8 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 - 1. § 98 Abs. 1, § 100 und § 102, jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 104/2018, in Kraft;
 - 2. § 48b Abs. 3 Z 2 und § 99 außer Kraft (Anm. 1).
 (62) § 48, § 118 Abs. 9, § 205a Abs. 2a, § 212a Abs. 2a, 5a, 7 und 9, § 230 Abs. 6, § 271 Abs. 3, § 271a, § 295 Abs. 2a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019, treten mit 1. September 2019 in Kraft.
+(Anm.: Abs. 63 bis 65 wurden nicht vergeben)
+(66) § 158 Abs. 4f ist auf Auszahlungen anzuwenden, die nach dem 31. Dezember 2019 erfolgen. Die in § 158 Abs. 4f Z 1 bis 9 angeführten Daten, die Auszahlungen betreffen, die nach dem 31. Dezember 2018 und vor dem 31. Dezember 2019 erfolgen, sind bis spätestens 30. Juni 2020 zu übermitteln. Angeforderte Verrechnungsunterlagen, die Auszahlungen betreffen, die nach dem 31. Dezember 2018 und vor dem 31. Dezember 2019 erfolgen, sind bis spätestens 30. Juni 2020 zur Verfügung zu stellen.
 (______________
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht.)
 
