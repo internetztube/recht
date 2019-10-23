@@ -40,13 +40,13 @@ language_status: "official"
 (4) Abgabenschuldnern, die ihre Umsätze gemäß § 17 UStG 1994 nach vereinnahmten Entgelten versteuern, hat das Finanzamt auf Antrag zu gestatten, dass die Abgabe nach vereinnahmten Entgelten berechnet und abgeführt wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40013801","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 4","id":"NOR40218376","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Erhebung der Abgabe**
-§ 4. (1) Der Abgabenschuldner hat die Abgabe selbst zu berechnen und bis zum 15. des zweitfolgenden Monats nach Entstehen des Abgabenanspruches zu entrichten. Beträge unter 50 Euro sind nicht zu entrichten.
+§ 4. (1) Der Abgabenschuldner hat die Abgabe selbst zu berechnen und bis zum 15. des zweitfolgenden Monats nach Entstehen des Abgabenanspruches zu entrichten, sobald die Summe der abgabepflichtigen Entgelte im Veranlagungszeitraum 10 000 Euro erreicht.
 (2) Eine gemäß § 201 der Bundesabgabenordnung festgesetzte Abgabe hat die im Abs. 1 genannte Fälligkeit.
-(3) Der Abgabenschuldner wird nach Ablauf des Kalenderjahres (Wirtschaftsjahres) zur Werbeabgabe veranlagt. Bis zum 31. März eines jeden Jahres hat der Abgabenschuldner dem Finanzamt eine Jahresabgabenerklärung für das vorangegangene Jahr zu übermitteln. In diese sind die Arten der Werbeleistungen und die darauf fallenden Entgelte aufzunehmen.
-(4) Die Verpflichtung zur Einreichung einer Jahresabgabenerklärung entfällt, wenn die Summe der abgabepflichtigen Entgelte im Veranlagungszeitraum 10 000 Euro nicht erreicht. Ist die auf den gesamten Veranlagungszeitraum entfallende Abgabe geringer als 500 Euro, so ist sie bei der Veranlagung nicht festzusetzen.
+(3) Der Abgabenschuldner wird nach Ablauf des Kalenderjahres (Wirtschaftsjahres) zur Werbeabgabe veranlagt. Drei Monate nach Ablauf des Wirtschaftsjahres hat der Abgabenschuldner auf elektronischem Wege eine Jahresabgabenerklärung für das vorangegangene Jahr zu übermitteln. In diese sind die Arten der Werbeleistungen und die darauf entfallenden Entgelte aufzunehmen.
+(4) Solange in einem Veranlagungszeitraum die Summe der abgabepflichtigen Entgelte für Werbeleistungen 10 000 Euro nicht erreicht, sind diese Werbeleistungen von der Werbeabgabe befreit. Wenn die Summe der abgabepflichtigen Entgelte in einem Veranlagungszeitraum 10 000 Euro nicht erreicht, entfällt die Verpflichtung zur Einreichung einer Jahresabgabenerklärung.
 (5) Die Erhebung der Abgabe obliegt dem für die Erhebung der Umsatzsteuer des Abgabenschuldners zuständigen Finanzamt.
 
 ## § 5
@@ -56,11 +56,12 @@ language_status: "official"
 § 5. Der Abgabenschuldner ist verpflichtet, Aufzeichnungen über die übernommenen Werbeleistungen, die Auftraggeber und die Grundlagen zur Berechnung der Werbeabgabe zu führen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40013802","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40218377","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Inkrafttreten**
 § 6. (1) Dieses Bundesgesetz ist auf Werbeleistungen anzuwenden, die nach dem 31. Mai 2000 erbracht werden.
 (2) § 1 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 ist auf Werbeleistungen anzuwenden, die nach dem 31. Dezember 2000 erbracht werden.
+(3) § 4 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2019 ist erstmals auf den Veranlagungszeitraum 2020 anzuwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40007905","since":"2000-06-01"} -->
