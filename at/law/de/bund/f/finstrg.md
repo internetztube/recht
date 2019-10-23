@@ -319,11 +319,11 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (9) Ungeachtet der Straffreiheit ist auf Verfall von Monopolgegenständen zu erkennen. Dies gilt auch für Behältnisse und Beförderungsmittel der im § 17 Abs. 2 lit. b bezeichneten Art, es sei denn, dass die besonderen Vorrichtungen entfernt werden können; die Kosten hat der Abgabepflichtige zu ersetzen. Ein Wertersatz ist nicht aufzuerlegen.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR40205276","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR40218693","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Verjährung der Strafbarkeit.**
 § 31. (1) Die Strafbarkeit eines Finanzvergehens erlischt durch Verjährung. Die Verjährungsfrist beginnt, sobald die mit Strafe bedrohte Tätigkeit abgeschlossen ist oder das mit Strafe bedrohte Verhalten aufhört. Gehört zum Tatbestand ein Erfolg, so beginnt die Verjährungsfrist erst mit dessen Eintritt zu laufen. Sie beginnt aber nie früher zu laufen als die Verjährungsfrist für die Festsetzung der Abgabe, gegen die sich die Straftat richtet.
-(2) Die Verjährungsfrist beträgt für Finanzordnungswidrigkeiten nach §§ 49 bis 49b drei Jahre, für andere Finanzordnungswidrigkeiten ein Jahr und für die übrigen Finanzvergehen fünf Jahre.
+(2) Die Verjährungsfrist beträgt für Finanzordnungswidrigkeiten nach §§ 49 bis 49d drei Jahre, für andere Finanzordnungswidrigkeiten ein Jahr und für die übrigen Finanzvergehen fünf Jahre.
 (3) Begeht der Täter während der Verjährungsfrist ein vorsätzliches Finanzvergehen, auf das § 25 oder § 191 StPO nicht anzuwenden ist, so tritt die Verjährung nicht ein, bevor auch für diese Tat die Verjährungsfrist abgelaufen ist.
 (4) In die Verjährungsfrist werden nicht eingerechnet:
 - a) die Zeit, während der nach einer gesetzlichen Vorschrift die Verfolgung nicht eingeleitet oder fortgesetzt werden kann;
@@ -715,6 +715,13 @@ Diese Information ist auf der Homepage des Bundesministeriums für Finanzen zu v
 **Fristen für die Aufbewahrung und Löschung personenbezogener Daten**
 § 57d. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist zehn Jahre nach Absehen von der Einleitung, rechtskräftiger Einstellung des Strafverfahrens oder nach Eintritt der Tilgung zu prüfen, ob die Aufbewahrung personenbezogener Daten weiterhin erforderlich ist. Ergibt diese Prüfung, dass die Aufbewahrung der personenbezogenen Daten weiterhin erforderlich ist, so sind sie nach Wegfall des Aufbewahrungsgrundes, längstens jedoch nach Ablauf von sechzig Jahren ab Erfassung zu löschen. Ist die weitere Aufbewahrung der personenbezogenen Daten nicht erforderlich, sind sie zu löschen. Ist die Löschung nicht möglich oder mit den Dokumentationszwecken unvereinbar, so ist an geeigneter Stelle ein ergänzender Vermerk aufzunehmen.
 (2) Sofern gesetzlich nicht ausdrücklich anderes angeordnet ist, sind die Protokolldaten (§ 50 DSG) drei Jahre lang aufzubewahren. Davon darf in jenem Ausmaß abgewichen werden, als der von der Protokollierung betroffene Datenbestand zulässigerweise früher gelöscht oder länger aufbewahrt wird.“
+
+## Art. 1 § 57e
+<!-- {"label":"Art. 1 § 57e","id":"NOR40218701","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+
+**Datenschutzbeschwerde**
+§ 57e. (1) Wer behauptet, durch ein Mitglied des Spruchsenates in Ausübung dessen richterlicher Tätigkeit in seinem Recht auf Datenschutz verletzt zu sein, kann die Feststellung dieser Verletzung durch das Bundesfinanzgericht begehren (Datenschutzbeschwerde).
+(2) Auf den erforderlichen Inhalt der Beschwerde und das Verfahren sind § 24a Abs. 2 bis 4 Bundesfinanzgerichtsgesetz (BFGG) sowie die §§ 62 Abs. 2 zweiter und dritter Satz, 150 Abs. 3, 155, 156 Abs. 1 bis 4, 157, 158 erster Satz, 160, 161 Abs. 1 erster Satz, 162 und 163 sinngemäß anzuwenden.
 
 ## Art. 1 § 58
 <!-- {"label":"Art. 1 § 58","id":"NOR40216020","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
@@ -1315,12 +1322,12 @@ Die ersuchte Stelle ist verpflichtet, die Auskunft unverzüglich und kostenlos z
 (2) Obliegt die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses einem Spruchsenat (§ 58 Abs. 2), so hat der Vorstand der Finanzstrafbehörde einen Amtsbeauftragten zu bestellen. Als Amtsbeauftragter kann auch ein Organ der Finanzstrafbehörde tätig werden, das vom Vorstand der Finanzstrafbehörde ständig mit der Funktion eines Amtsbeauftragten betraut wurde. Der Amtsbeauftragte hat die Akten dem Spruchsenat mit seiner schriftlichen Stellungnahme zu den Ergebnissen des Untersuchungsverfahrens zuzuleiten. Die Stellungnahme hat insbesondere die deutliche Beschreibung der dem Beschuldigten zur Last gelegten Tat unter Angabe der anzuwendenden Strafvorschrift und des strafbestimmenden Wertbetrages zu enthalten und die Beweismittel zu bezeichnen. Ausfertigungen der Stellungnahme sind dem Beschuldigten und den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten zuzustellen.
 
 ## Art. 1 § 125
-<!-- {"label":"Art. 1 § 125","id":"NOR40144915","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 125","id":"NOR40218694","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **B. Mündliche Verhandlung; Beschlußfassung der Spruchsenate.**
 § 125. (1) Stellt der Vorsitzende des Spruchsenates, dem gemäß § 124 Abs. 2 die Akten zugeleitet wurden, fest, dass Ergänzungen des Untersuchungsverfahrens erforderlich sind, so kann er diese anordnen. Stellt er hingegen, allenfalls auch erst nach Ergänzung des Untersuchungsverfahrens, fest, dass die Voraussetzungen für das Tätigwerden des Spruchsenates nicht gegeben sind, so hat er dies mit Bescheid auszusprechen; dieser Bescheid ist dem Beschuldigten, dem gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten und dem Amtsbeauftragten zuzustellen und kann von diesen mit Beschwerde angefochten werden. Andernfalls hat der Vorsitzende des Spruchsenates die mündliche Verhandlung so anzuberaumen, dass in der Regel zwischen der Zustellung der Vorladungen und dem Tag der mündlichen Verhandlung ein Zeitraum von wenigstens zwei Wochen liegt. Zur mündlichen Verhandlung sind unter Bekanntgabe der Namen der Senatsmitglieder, des Schriftführers und des Amtsbeauftragten der Beschuldigte und die gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten vorzuladen. Ist der Beschuldigte durch einen Verteidiger vertreten, so ist diesem die Anberaumung der mündlichen Verhandlung bekannt zu geben. Dem Amtsbeauftragten ist im Verfahren vor dem Spruchsenat Akteneinsicht und Parteiengehör zu gewähren.
 (2) Obliegt die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses nicht einem Spruchsenat, so hat die Finanzstrafbehörde die mündliche Verhandlung nach Maßgabe des Abs. 1 anzuberaumen. Das gleiche gilt, wenn der Spruchsenat festgestellt hat, daß die Voraussetzungen für sein Tätigwerden nicht gegeben sind; in diesem Fall darf der Bestrafung bei den im § 53 Abs. 2 bezeichneten Finanzvergehen kein 15 000 Euro, bei allen übrigen Finanzvergehen kein 33 000 Euro übersteigender strafbestimmender Wertbetrag (§ 58 Abs. 2 lit. a) zugrunde gelegt werden.
-(3) Die mündliche Verhandlung unterbleibt, wenn der Beschuldigte und die gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten auf die Durchführung einer solchen verzichtet haben. Von der Durchführung einer mündlichen Verhandlung kann abgesehen werden, wenn das Verfahren einzustellen ist.
+(3) Die mündliche Verhandlung unterbleibt, wenn der Beschuldigte und die gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten sowie der Amtsbeauftragte auf die Durchführung einer solchen verzichtet haben. Von der Durchführung einer mündlichen Verhandlung kann abgesehen werden, wenn das Verfahren einzustellen ist.
 
 ## Art. 1 § 126
 <!-- {"label":"Art. 1 § 126","id":"NOR12057322","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
@@ -1656,9 +1663,9 @@ und keine Partei die Durchführung einer mündlichen Verhandlung in der Beschwer
 - c) auf die für eine solche Beschwerde bzw. Revision zu entrichtenden Eingabengebühren.
 
 ## Art. 1 § 163
-<!-- {"label":"Art. 1 § 163","id":"NOR40166772","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"Art. 1 § 163","id":"NOR40218695","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
-§ 163. (1) Das Erkenntnis des Bundesfinanzgerichtes ist schriftlich auszufertigen. Ausfertigungen sind dem Amtsbeauftragten des Beschwerdeverfahrens, ferner im Wege der Finanzstrafbehörde dem Beschuldigten und den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten zuzustellen. Ist das Bundesministerium für Finanzen belangte Behörde, so sind Ausfertigungen des Erkenntnisses diesem sowie dem Beschwerdeführer zuzustellen.
+§ 163. (1) Das Erkenntnis des Bundesfinanzgerichtes ist schriftlich auszufertigen. Ausfertigungen sind dem Amtsbeauftragten des Beschwerdeverfahrens, der Finanzstrafbehörde als der belangten Behörde des Beschwerdeverfahrens, dem Beschuldigten und den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten zuzustellen. Ist das Bundesministerium für Finanzen belangte Behörde, so sind Ausfertigungen des Erkenntnisses diesem sowie dem Beschwerdeführer zuzustellen.
 (2) § 141 Abs. 2 gilt entsprechend.
 
 ## Art. 1 § 165
@@ -2022,11 +2029,11 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 § 201. Ein Antrag auf Einstellung gemäß § 108 Abs. 1 Z 2 StPO darf frühestens sechs Monate ab dem ersten an die Staatsanwaltschaft erstatteten Bericht (§ 100 Abs. 2 StPO) gestellt werden.
 
 ## Art. 1 § 202
-<!-- {"label":"Art. 1 § 202","id":"NOR40123264","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 202","id":"NOR40218696","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Zum 10. Hauptstück**
-§ 202. (1) Die Staatsanwaltschaft hat das Ermittlungsverfahren insoweit einzustellen, als eine Zuständigkeit der Gerichte im Hauptverfahren nicht gegeben wäre (§ 53).
-(2) Stellt die Staatsanwaltschaft das Ermittlungsverfahren gemäß Abs. 1 oder sonst gemäß § 190 StPO ein, so hat sie die Finanzstrafbehörde davon zu verständigen (§ 194 StPO).
+§ 202. (1) Die Staatsanwaltschaft hat das Ermittlungsverfahren gemäß § 190 StPO insoweit einzustellen, als eine Zuständigkeit der Gerichte im Hauptverfahren nicht gegeben wäre (§ 53). Eine Einstellung wegen Unzuständigkeit der Gerichte zur Ahndung des Finanzvergehens hat ohne Rücksicht darauf zu erfolgen, ob auch aus anderen Gründen von der Verfolgung abzusehen wäre.
+(2) Die Finanzstrafbehörde ist hiervon zu verständigen (§ 194 StPO).
 
 ## Art. 1 § 202a
 <!-- {"label":"Art. 1 § 202a","id":"NOR40088735","since":"2008-01-01","amended_by":"BGBl. I Nr. 44/2007"} -->
@@ -2392,16 +2399,17 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 § 256. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 4 § 257
-<!-- {"label":"Art. 4 § 257","id":"NOR40216025","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"Art. 4 § 257","id":"NOR40218697","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Umsetzung von Unionsrecht**
 § 257. (1) Mit den §§ 57 Abs. 4 und 4a, 84 Abs. 5 und 127 Abs. 1 dieses Bundesgesetzes wird die Richtlinie 2010/64/EU über das Recht auf Dolmetschleistungen und Übersetzungen in Strafverfahren, ABl. Nr. L 280 vom 26.10.2010 S. 1, umgesetzt.
 (2) Mit den §§ 57 Abs. 3 und 85 Abs. 3a dieses Bundesgesetzes wird die Richtlinie 2012/13/EU über das Recht auf Belehrung und Unterrichtung in Strafverfahren, ABl. Nr. L 142 vom 01.06.2012 S. 1, umgesetzt.
 (3) Mit den §§ 77 Abs. 1, 78 Abs. 3, 84 Abs. 2, 85 Abs. 4 und 6 sowie 89 Abs. 4 dieses Bundesgesetzes wird die Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 6.11.2013 S. 1, umgesetzt.
-(4) Mit den §§ 57a bis 57d, § 80, § 120 Abs. 3 und 5, § 194c, § 194d Abs. 3, § 194e Abs. 2 und 195 Abs. 4 dieses Bundesgesetzes wird die Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, ABl. Nr. L 119 vom 4.5.2016 S. 89, für den Bereich des Finanzstrafrechtes umgesetzt.
+(4) Mit den §§ 57a bis 57e, § 80, § 120 Abs. 3 und 5, § 194c, § 194d Abs. 3, § 194e Abs. 2 und 195 Abs. 4 dieses Bundesgesetzes wird die Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, ABl. Nr. L 119 vom 4.5.2016 S. 89, für den Bereich des Finanzstrafrechtes umgesetzt.
 (5) Mit den §§ 2, 35 Abs. 4, 37 Abs. 2, 40 und 53 Abs. 1a dieses Bundesgesetzes wird die Richtlinie (EU) 2017/1371 über die strafrechtliche Bekämpfung von gegen die finanziellen Interessen der Union gerichtetem Betrug, ABl. Nr. L 198 vom 28.7.2017 S. 29, für den Bereich des Finanzstrafrechtes umgesetzt.
 (6) Mit § 77 Abs. 3a dieses Bundesgesetzes wird die Richtlinie (EU) 2016/1919 über Prozesskostenhilfe für Verdächtige und beschuldigte Personen in Strafverfahren sowie für gesuchte Personen in Verfahren zur Vollstreckung eines Europäischen Haftbefehls, ABl. Nr. L 297 vom 04.11.2016 S. 1, für den Bereich des Finanzstrafrechtes umgesetzt.
 (7) Mit den §§ 180, 181 und 182 dieses Bundesgesetzes wird die Richtlinie (EU) 2016/800 über Verfahrensgarantien in Strafverfahren für Kinder, die Verdächtige oder beschuldigte Personen in Strafverfahren sind, ABl. Nr. L 132 vom 21.05.2016 S. 1, für den Bereich des Finanzstrafrechtes umgesetzt.
+(8) Mit § 49c dieses Bundesgesetzes wird die Richtlinie (EU) 2018/822 des Rates vom 25. Mai 2018 zur Änderung der Richtlinie 2011/16/EU bezüglich des verpflichtenden automatischen Informationsaustauschs im Bereich der Besteuerung über meldepflichtige grenzüberschreitende Gestaltungen, ABl. Nr. L 139 vom 5.6.2018 S. 1-13 für den Bereich des Finanzstrafrechtes umgesetzt.
 
 ## Art. 4 § 262
 <!-- {"label":"Art. 4 § 262","id":"NOR12043295","since":"1959-01-01"} -->
@@ -2432,7 +2440,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40205297","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40218698","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2464,6 +2472,8 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (1x) Die §§ 8 Abs. 3, 9, 34, 36, 39 Abs. 1 lit. b und c, 51 Abs. 1 lit. c, f und g, 51a, 58, 74a, 74b, 83 Abs. 2, 99 Abs. 3a bis 6 und 120 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 treten mit 1. Jänner 2016 in Kraft. § 98 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (1y) Die §§ 22 Abs. 4, 38 und 203, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015, treten mit 1. Jänner 2016 in Kraft. Der § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 tritt am 1. Mai 2016 in Kraft. Die §§ 47 Abs. 1, 146 Abs. 2 lit. b, 157 und 160 Abs. 1 treten am Tag nach der Kundmachung in Kraft.
 (1z) Die Überschrift vor § 56, §§ 57a bis 57d samt Überschriften und Unterhauptstücksüberschrift, § 80, § 120 Abs. 3 und 5, § 194c, § 194d Abs. 3, § 194e Abs. 2, § 195 Abs. 4 sowie § 257 Abs. 4, jeweils in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(Anm.: Abs. 2 wurde nicht vergeben)
+(3) § 49c in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2019 tritt mit 1. Juli 2020 in Kraft. § 49d in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2019 tritt mit 1. Jänner 2020 in Kraft.
 
 ## Art. 4 § 266
 <!-- {"label":"Art. 4 § 266","id":"NOR40205301","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
