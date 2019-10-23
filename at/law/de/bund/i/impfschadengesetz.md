@@ -163,6 +163,11 @@ Anm. 1: gemäß BGBl. II Nr. 419/2022 Anpassungsfaktor für 2023: 1,058)
 
 § 8k. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen und Beträgen für das Jahr 2019 mit dem Faktor 1,026 vorzunehmen.
 
+## § 8l
+<!-- {"label":"§ 8l","id":"NOR40218033","since":"2019-10-23","amended_by":"BGBl. I Nr. 98/2019"} -->
+
+§ 8l. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen und Beträgen für das Jahr 2020 mit dem Faktor 1,036 vorzunehmen.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40202402","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
