@@ -1931,11 +1931,9 @@ Konkretisierende Bestimmungen über die Durchführung der Wahlen können durch V
 (5) Die Mitglieder der Jagdbeiräte und deren Ersatzmitglieder sind verpflichtet, bei Erfüllung ihrer Aufgaben mit Gewissenhaftigkeit und Unparteilichkeit vorzugehen und über die in Ausübung ihrer Funktion zu ihrer Kenntnis gelangenden Tatsachen Stillschweigen zu bewahren.
 
 ## § 157
-<!-- {"label":"§ 157","id":"LBG40019045","since":"2017-05-01"} -->
+<!-- {"label":"§ 157","id":"LBG40021610","since":"2019-10-24","amended_by":"LGBl. Nr. 74/2019"} -->
 
-**§ 157**
-**Behörde**
-Soweit der Geltungsbereich dieses Gesetzes betroffen ist, ist zuständige Behörde für Maßnahmen nach der Verordnung (EU) Nr. 1143/2014 über die Prävention und das Management der Einbringung und Ausbreitung invasiver gebietsfremder Arten, ABl. Nr. L 317 vom 04.11.2014 S. 35, die Landesregierung. Die Landesregierung kann mit Verordnung einzelne Aufgaben an die Bezirksverwaltungsbehörden delegieren, wenn dies im Interesse der Zweckmäßigkeit, Einfachheit und Sparsamkeit gelegen ist.
+(Anm.: § 157 entfallen mit LGBL. Nr. 74/2019)
 
 ## § 158
 <!-- {"label":"§ 158","id":"LBG40020350","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
@@ -1990,7 +1988,7 @@ Die Ausübung des Eigenjagdrechtes und die Pachtung von Jagdeinschlüssen (§ 34
 (2) Die Organe des öffentlichen Sicherheitsdienstes haben den Jagdschutzorganen über deren Ersuchen zur Sicherung der Ausübung der Befugnisse gemäß den §§ 70 ff im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40019050","since":"2017-05-01"} -->
+<!-- {"label":"§ 162","id":"LBG40021611","since":"2019-10-24","amended_by":"LGBl. Nr. 74/2019"} -->
 
 **§ 162**
 **Strafbestimmungen**
@@ -2026,8 +2024,7 @@ Die Ausübung des Eigenjagdrechtes und die Pachtung von Jagdeinschlüssen (§ 34
 - 15. gegen die Bestimmungen über die Wildfütterung als Jagdausübungsberechtigte oder Jagdausübungsberechtigter verstößt (§ 88);
 - 16. in anderer Weise als gemäß Abs. 1 Z 9 gegen die Bestimmungen über die Wildfolge (§ 91) verstößt;
 - 17. das Auftreten einer Wildkrankheit nicht meldet (§ 94);
-- 18. gegen ein Verbot sachlicher Art gemäß § 95 Abs. 1 Z 2 bis 5, 8 und 9, 11 bis 13, 15 und 16 verstößt oder die örtlichen Beschränkungen bei der Ausübung der Jagd (§ 97) nicht beachtet;
-- 19. im Rahmen des Geltungsbereiches dieses Gesetzes den Bestimmungen der Verordnung (EU) Nr. 1143/2014 über die Prävention und das Management der Einbringung und Ausbreitung invasiver gebietsfremder Arten, ABl. Nr. L 317 vom 04.11.2014 S. 35, oder den auf Grund dieser Verordnung erlassener Maßnahmen zuwiderhandelt.
+- 18. gegen ein Verbot sachlicher Art gemäß § 95 Abs. 1 Z 2 bis 5, 8 und 9, 11 bis 13, 15 und 16 verstößt oder die örtlichen Beschränkungen bei der Ausübung der Jagd (§ 97) nicht beachtet.
 (3) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis 1 100 Euro, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen, wer
 - 1. einer in diesem Gesetz verfügten Anzeige- oder Meldepflicht nicht oder nicht fristgerecht nachkommt;
 - 2. verpflichtet ist, Listen oder sonstige Unterlagen zu führen oder der Behörde vorzulegen, diese Unterlagen nicht oder nicht ordnungsgemäß führt oder der Behörde nicht oder nicht ordnungsgemäß oder nicht fristgerecht vorlegt;
@@ -2116,7 +2113,7 @@ zu verwenden.
 (4) Die bis zum Ende der Jagdperiode nicht verbrauchten Mittel sind dem Land abzuführen.
 
 ## § 170
-<!-- {"label":"§ 170","id":"LBG40020351","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
+<!-- {"label":"§ 170","id":"LBG40021612","since":"2019-10-24","amended_by":"LGBl. Nr. 74/2019"} -->
 
 **XVI. Hauptstück**
 **Schlussbestimmungen**
@@ -2130,6 +2127,7 @@ zu verwenden.
 (6) § 50 Abs. 2 tritt mit 1. Jänner 2018 in Kraft.
 (7) Gesellschaftsverträge, die vor Inkrafttreten dieses Gesetzes abgeschlossen wurden, behalten auch ohne bestellte Stellvertretung der Jagdleitung gemäß § 35 Abs. 2 ihre Gültigkeit.
 (8) Die Änderung des Inhaltsverzeichnisses, § 85 Abs. 3 und 4, § 158 sowie § 171 Abs. 4 und 9 in der Fassung des Gesetzes LGBl. Nr. 63/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(9) Das Inhaltsverzeichnis und § 162 Abs. 2 Z 18 in der Fassung des Gesetzes LGBl. Nr. 74/2019 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten §§ 157 und 162 Abs. 2 Z 19 außer Kraft.
 
 ## § 171
 <!-- {"label":"§ 171","id":"LBG40020352","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->

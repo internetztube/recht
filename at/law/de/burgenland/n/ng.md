@@ -911,7 +911,7 @@ In Bewilligungsverfahren nach den § 5 Abs. 2 und § 22e kommt den Gemeinden, in
 (6) Ein Bescheid betreffend die Herstellung des gesetzmäßigen Zustands wird trotz Anhängigkeit eines Ansuchens um Erteilung der nachträglichen Bewilligung oder einer nachträglichen Vorhabensanzeige vollstreckbar, wenn hinsichtlich des verfahrensgegenständlichen Objekts bereits zweimal nachträgliche Bewilligungen beantragt und verweigert wurden oder das Vorhaben zweimal angezeigt und untersagt wurde.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40021030","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
+<!-- {"label":"§ 56","id":"LBG40021613","since":"2019-10-24","amended_by":"LGBl. Nr. 74/2019"} -->
 
 **XIII. Abschnitt**
 **Organisation**
@@ -926,7 +926,6 @@ In Bewilligungsverfahren nach den § 5 Abs. 2 und § 22e kommt den Gemeinden, in
 - 3. für Maßnahmen im Bereich der Zone des Neusiedler Sees einschließlich des Schilfgürtels und des Seevorgeländes gemäß der Anlage 2;
 - 4. für Maßnahmen, die sich auf Sprengel mehrerer Bezirksverwaltungsbehörden beziehen oder die mit Anlagen in einem anderen Verwaltungssprengel in einem sachlichen, funktionellen oder örtlichen Zusammenhang stehen.
 (3) Die Landesregierung kann mit Verordnung einzelne in ihre Zuständigkeit fallende Angelegenheiten an die Bezirksverwaltungsbehörden delegieren, wenn dies im Interesse der Zweckmäßigkeit, Einfachheit und Sparsamkeit gelegen ist.
-(4) Sofern für ein Vorhaben sowohl eine Bewilligung nach diesem Gesetz als auch nach den Bestimmungen des Bgld. Starkstromwegegesetzes, LGBl. Nr. 10/1971, oder des Burgenländischen Elektizitätswesengesetzes 2006, LGBl. Nr. 59/2006, erforderlich ist, obliegt die Vollziehung dieses Gesetzes der zuständigen Elektrizitätsbehörde. Die näheren Bestimmungen enthalten die elektrizitätsrechtlichen Gesetze.
 
 ## § 57
 <!-- {"label":"§ 57","id":"LBG12003981","since":"1991-03-01"} -->
@@ -1183,7 +1182,7 @@ Voraussetzungen erfüllt sind, bzw. zu kontrollieren, ob sie erfüllt sind, und 
 Die Aufgaben nach § 2 Abs. 2, die Ausübung der Parteistellung (§ 52) und die Bestellung zur Naturschutzbeauftragten oder zum Naturschutzbeauftragten (§ 60) sowie die Aufgaben nach den §§ 55 Abs. 4 und 81 Abs. 11 sind von den Gemeinden im eigenen Wirkungsbereich zu besorgen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG40021034","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
+<!-- {"label":"§ 78","id":"LBG40021614","since":"2019-10-24","amended_by":"LGBl. Nr. 74/2019"} -->
 
 **§ 78**
 **Strafbestimmungen**
@@ -1192,8 +1191,7 @@ Die Aufgaben nach § 2 Abs. 2, die Ausübung der Parteistellung (§ 52) und die 
 - 2. den auf Grund der § 14 Abs. 3, § 15a Abs. 2 und 3, § 16 Abs. 3 und 4, § 16a Abs. 3, §§ 21, 21a, 22a Abs. 4 lit. a, § 22b Abs. 1, § 22c Abs. 1, § 23 Abs. 1 und 2, § 24 Abs. 1, §§ 38, 39 und 42 Abs. 3 erlassenen Verordnungen oder den auf Grund dieser Verordnungen erlassenen Bescheiden und Entscheidungen oder
 - 3. den auf Grund der § 15a Abs. 4 und § 16 Abs. 7 erlassenen Bescheiden und Entscheidungen zuwiderhandelt oder
 - 4. trotz Erlöschen der Bewilligung gemäß § 53 Abs. 1 lit. c oder d oder § 53 Abs. 2 den rechtmäßigen Zustand nicht wiederherstellt oder
-- 5. den auf Grund der gemäß § 81 Abs. 2 als Landesgesetz weiter geltenden Verordnungen und den auf Grund dieser Verordnungen erlassenen Bescheiden und Entscheidungen zuwiderhandelt oder
-- 6. im Rahmen des Geltungsbereiches dieses Gesetzes den Bestimmungen der Verordnung (EU) Nr. 1143/2014 über die Prävention und das Management der Einbringung und Ausbreitung invasiver gebietsfremder Arten, ABl. Nr. L 317 vom 04.11.2014 S. 35, oder den auf Grund dieser Verordnung erlassenen Maßnahmen zuwiderhandelt.
+- 5. den auf Grund der gemäß § 81 Abs. 2 als Landesgesetz weiter geltenden Verordnungen und den auf Grund dieser Verordnungen erlassenen Bescheiden und Entscheidungen zuwiderhandelt.
 (2) Der Versuch ist strafbar.
 (3) Eine Übertretung des § 71 Abs. 3 liegt nicht vor, wenn sich eine zur Auskunft Verpflichtete oder ein zur Auskunft Verpflichteter der Auskunft entschlägt, um sich nicht selbst zu beschuldigen oder Angehörige im Sinne des § 72 des Strafgesetzbuches - StGB, BGBl. Nr. 60/1974, in der Fassung des Gesetzes BGBl. I Nr. 113/2015, der Gefahr einer Verfolgung auszusetzen.
 (4) Bildet die unzulässige Herstellung einer Anlage oder die unzulässige Durchführung bzw. Unterlassung einer sonstigen Maßnahme den Gegenstand einer Verwaltungsübertretung, so endet das strafbare Verhalten erst mit der Beseitigung der Anlage oder der Behebung bzw. der Durchführung der Maßnahme oder mit der Rechtskraft der nachträglich erteilten Bewilligung oder Vorhabensfreigabe.
@@ -1229,7 +1227,7 @@ Werden durch die Einleitung eines Verfahrens nach landesrechtlichen Vorschriften
 Soweit in diesem Gesetz auf landesgesetzliche Vorschriften, die Rote Liste, Richtlinien und Anhänge von Richtlinien verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"LBG40021035","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
+<!-- {"label":"§ 80","id":"LBG40021615","since":"2019-10-24","amended_by":"LGBl. Nr. 74/2019"} -->
 
 **§ 80**
 **Inkrafttreten, Außerkrafttreten**
@@ -1243,6 +1241,7 @@ Soweit in diesem Gesetz auf landesgesetzliche Vorschriften, die Rote Liste, Rich
 (6) § 58 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 38/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (7) § 1 Abs. 1 und 3, § 3 lit. b bis d, der Einleitungssatz des § 5, § 5 lit. b, h und i, § 6 Abs. 1, 2 und 3a, §§ 6a und 7 Abs. 1, §§ 11, 11a, 15a, 16 Abs. 1 und 2, die Überschrift des § 16a, § 16a Abs. 1 und 4, § 18 Abs. 3 bis 6, die Überschrift des § 22, § 22 Abs. 5, §§ 22a, 22b Abs. 1, § 22c Abs. 1, 3 und 6, die Überschrift des § 22d, § 22d Abs. 1 bis 3, 5 und 6, § 48 Abs. 1, §§ 49, 50 Abs. 3, § 51 Abs. 1, 2, 4 und 5, §§ 51a, 52, 53 Abs. 2 und 3, § 55 Abs. 2 und 3, § 56 Abs. 4, § 61 Abs. 2, § 66 Abs. 3, § 75a Abs. 1 und 2, §§ 75b bis 75d, 76a Abs. 1 bis 3, § 78 Abs. 1 und 3, §§ 78a, 81 Abs. 4, 6, 18 bis 20, § 81a sowie die Anlage des Gesetzes in der Fassung des Gesetzes LGBl. Nr. 20/2016 treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft; gleichzeitig entfallen § 55 Abs. 4 und 5 und § 82.
 (8) Das Inhaltsverzeichnis, die §§ 5, 5a, § 6 Abs. 2 lit. c, § 6 Abs. 3 lit. a, d, e und f, § 7 Abs. 5, § 8 Abs. 1, § 9 Abs. 2, § 22d Abs. 1, 5 und 6, § 22e Abs. 1 bis 5, § 23 Abs. 6 und 7, § 26 Abs. 4, § 31 Abs. 4, § 49 Abs. 2, § 50 Abs. 3, 5 und 7, § 51 Abs. 2, § 51a Abs. 1, §§ 52, 53 Abs. 2, § 54 Abs. 1, §§ 55, § 56, 75b Abs. 1, § 75c Abs. 6, §§ 75d, 78 Abs. 1 Z 1 und 3, § 78 Abs. 3 und 4, § 81 Abs. 2, 5, 5a, 19 und 21, die Anlagenbezeichnung „Anlage 1“ und die Anlage 2 in der Fassung des Gesetzes LGBl. Nr. 43/2019 treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
+(9) § 78 Abs. 1 Z 5 in der Fassung des Gesetzes LGBl. Nr. 74/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten § 56 Abs. 4 und § 78 Abs. 1 Z 6 außer Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"LBG40021036","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
