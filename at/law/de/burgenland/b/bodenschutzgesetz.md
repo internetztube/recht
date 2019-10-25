@@ -69,12 +69,14 @@ Versorgungszustand untersuchen zu lassen;
 Die Landesregierung hat örtliche, zeitliche und mengenmäßige Beschränkungen der Dünger- und insbesondere der Gülleaufbringung anzuordnen, wenn dies zur Verhinderung einer Überdüngung erforderlich ist. Hiebei ist festzulegen, welche Art und Menge an Dünger unter Berücksichtigung der Bodeneigenschaften und der Kulturart auf den Boden aufgebracht werden darf.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12003785","since":"1990-12-21"} -->
+<!-- {"label":"§ 5","id":"LBG40021512","since":"2019-10-25","amended_by":"LGBl. Nr. 76/2019"} -->
 
 **§ 5**
 **Bodenabtrag, Bodenverdichtung**
 (1) Die Bewirtschafter landwirtschaftlicher Böden haben in Lagen, die durch Bodenabtrag und Bodenverdichtung gefährdet sind, diese Gefährdung durch pflanzenbauliche, kulturtechnische und ackerbauliche Maßnahmen hintanzuhalten.
-(2) Die Landesregierung kann mit Verordnung für einzelne durch Bodenabtrag und Bodenverdichtung besonders gefährdete Lagen zeitlich beschränkte Bewirtschaftungsregeln anordnen. Hiebei können insbesondere der Anbau von Pflanzenarten und die Anwendung von Bearbeitungsmethoden, die den Bodenabtrag oder die Bodenverdichtung begünstigen, verboten, oder pflanzen- und ackerbauliche Maßnahmen, die den Abtrag oder die Verdichtung behindern, angeordnet werden.
+(2) Die Landesregierung kann mit Verordnung Bewirtschaftungsweisen und Maßnahmen zur Verminderung von Erosion in den Kulturen Wein, Obst, Rüben, Kartoffel, Sonnenblumen, Sojabohnen, Ölkürbis, Feldgemüse oder Mais festlegen.
+(3) Die Bezirksverwaltungsbehörde hat von Amts wegen oder auf Grund einer ausreichend bestimmten Mitteilung der Gemeinde unverzüglich für durch Bodenabtrag besonders gefährdete Lagen der Bewirtschafterin oder dem Bewirtschafter, wenn diese oder dieser nicht mehr verfügungsberechtigt ist, der Eigentümerin oder dem Eigentümer Bewirtschaftungsweisen und Maßnahmen gemäß der Verordnung nach Abs. 2 mit Bescheid zeitlich auf maximal drei Jahre befristet vorzuschreiben.
+(4) Eine Mitteilung im Sinne des Abs. 3 ist dann ausreichend begründet, wenn zumindest Grundstücksnummer, Bewirtschafterin oder Bewirtschafter und Grund für die Gefährdung dargelegt werden. Eine besonders gefährdete Lage liegt dann vor, wenn sie auf Grund ihrer Neigung, Ausrichtung und Bodenbeschaffenheit bei Extremwetterereignissen zu Bodenerosion neigt.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40001077","since":"2000-12-16","amended_by":"LGBl. Nr. 75/2000"} -->
@@ -200,15 +202,14 @@ Die Aufzeichnungen sind 10 Jahre hindurch, gerechnet nach der letzten Eintragung
 (3) Auf Grund dieses Gesetzes erhobene personenbezogene Daten im Zusammenhang mit Bodenuntersuchungsergebnissen gemäß § 12 (insbesondere Name und Kontaktdaten der betroffenen Grundstückseigentümerinnen und Grundstückseigentümer sowie anlassbezogene Grundstücks- und Bewirtschaftungsdaten) dürfen an die Burgenländische Landwirtschaftskammer zur Erfüllung der Aufgaben nach diesem Gesetz übermittelt werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40002033","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 15","id":"LBG40021513","since":"2019-10-25","amended_by":"LGBl. Nr. 76/2019"} -->
 
 **§ 15**
 (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von 145 Euro bis 7.300 Euro, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe von vier Tagen bis sechs Wochen zu bestrafen, wer
 - a) als Betreiber einer Anlage Klärschlamm oder Müllkompost zur Aufbringung auf landwirtschaftlichen Böden abgibt, ohne Zeugnisse gemäß § 6 Abs. 3 oder ein Gutachten gemäß § 6 Abs. 4 eingeholt zu haben;
 - b) gegen eine Verpflichtung gemäß § 6 Abs. 9 verstößt;
 - c) gegen ein Verbot gemäß § 7 verstößt;
-- d) Klärschlamm oder Müllkompost entgegen § 8 Abs. 1 abgibt oder
-annimmt;
+- d) Klärschlamm oder Müllkompost entgegen § 8 Abs. 1 abgibt oder annimmt;
 - e) kein Abnehmerverzeichnis führt, es nicht zehn Jahre hindurch aufbewahrt oder unvollständige oder unrichtige Eintragungen vornimmt (§ 9 Abs. 1 lit. e);
 - f) den gemäß § 9 Abs. 2 und 3 auferlegten Verpflichtungen zuwiderhandelt;
 - g) den in Verordnungen oder Bescheiden, welche auf Grund des dritten Abschnittes dieses Gesetzes erlassen wurden, enthaltenen Geboten oder Verboten zuwiderhandelt.
@@ -217,15 +218,15 @@ annimmt;
 - b) Dünge- oder Bewirtschaftungspläne nicht einhält (§ 3 Abs. 5);
 - c) in Düngeverordnungen gemäß § 4 enthaltenen Beschränkungen
 zuwiderhandelt;
-- d) in Verordnungen gemäß § 5 Abs. 2 enthaltenen Bewirtschaftungsregeln zuwiderhandelt;
+- d) gegen die von der Bezirksverwaltungsbehörde vorgeschriebenen Bewirtschaftungsweisen und Maßnahmen zuwiderhandelt;
 - e) als Betreiber einer Anlage ein Zeugnis gemäß § 6 Abs. 3 nicht zur Einsichtnahme auflegt;
 - f) es unterläßt, Zeugnisse und Gutachten gemäß § 6 Abs. 7 vorzulegen;
 - g) keine Lieferscheine ausfertigt oder die Zweitausfertigung dem Abnehmer nicht übergibt (§ 8 Abs. 2);
 - h) keine Einsichtnahme in das Zeugnis gemäß § 8 Abs. 4 gewährt.
-(3) der Versuch ist strafbar.
+(3) Der Versuch ist strafbar.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40020346","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
+<!-- {"label":"§ 16","id":"LBG40021514","since":"2019-10-25","amended_by":"LGBl. Nr. 76/2019"} -->
 
 **6. Abschnitt**
 **Inkrafttreten**
@@ -234,3 +235,4 @@ zuwiderhandelt;
 (2) Die §§ 6, 8 und 9 treten am 1. 1. 1991 in Kraft.
 (3) Die Verordnungen gemäß § 10 können bereits vor dem in Abs. 2 genannten Zeitpunkt erlassen werden, sie dürfen jedoch erst am 1. 1. 1991 in Kraft treten.
 (4) § 14 in der Fassung des Gesetzes LGBl. Nr. 63/2018 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(5) Die Änderungen in §§ 5 und 15 treten mit dem der Kundmachung folgenden Tag in Kraft.
