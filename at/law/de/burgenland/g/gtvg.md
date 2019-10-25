@@ -18,11 +18,11 @@ language_status: "official"
 **§ 1**
 **Ziel und Anwendungsbereich**
 (1) Dieses Gesetz dient der Vorsorge und regelt Maßnahmen, um
-- 1. das unbeabsichtigte Vorhandensein von gentechnisch veränderten Organismen in anderen Produkten zu verhindern (Art. 26a der Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 2001 über die absichtliche Freisetzung gentechnisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates, ABl. Nr. L106 vom 17. April 2001, S. 1, in der Fassung der Verordnung (EG) Nr. 1829/2003 des Europäischen Parlaments und des Rates vom 22. September 2003 über genetisch veränderte Lebensmitteln und Futtermittel, ABl. Nr. L268 vom 18. Oktober 2001, S. 1),
-- 2. die Möglichkeit sicherzustellen, landwirtschaftliche Kulturflächen, auf denen gentechnisch veränderte Organismen nicht ausgebracht werden, gemäß den Verfahren der biologischen Landwirtschaft nach Art. 6 und 6a der Verordnung (EWG) Nr. 2092/91 des Rates vom 24. Juni 1991 über den ökologischen Landbau und die entsprechende Kennzeichnung der landwirtschaftlichen Erzeugnisse und Lebensmittel, ABl. Nr. L198 vom 22. Juli 1991, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1452/2003 der Kommission, ABl. Nr. 206 vom 15. August 2003, S. 17, bewirtschaften zu können, und
-- 3. wild wachsende Pflanzen und frei lebende Tiere und deren natürliche Lebensräume in naturschutzrechtlich besonders geschützten Bereichen in ihrem ursprünglichen Bestand zu erhalten.
-(2) Dieses Gesetz betrifft nicht die im Bgld. Pflanzenschutzgesetz 2003, LGBl. Nr. 47/2004, vorgesehenen behördlichen Bekämpfungsmaßnahmen.
-(3) Dieses Gesetz gilt nicht für Arbeiten mit gentechnisch veränderten Organismen in einem geschlossenen System im Sinn des § 4 Z 7 des Gentechnikgesetzes - GTG, BGBl. Nr. 510/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 94/2002.
+- 1. das unbeabsichtigte Vorhandensein von gentechnisch veränderten Organismen in anderen Produkten zu verhindern (Art. 26a der Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 2001 über die absichtliche Freisetzung gentechnisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates, ABl. Nr. L106 vom 17. April 2001, S. 1, in der Fassung der Verordnung (EG) Nr. 1829/2003 des Europäischen Parlaments und des Rates vom 22. September 2003 über genetisch veränderte Lebensmitteln und Futtermittel, ABl. Nr. L268 vom 18.10.2003, S. 1),
+- 2. die Möglichkeit sicherzustellen, landwirtschaftliche Kulturflächen, auf denen gentechnisch veränderte Organismen nicht ausgebracht werden, gemäß den Verfahren der biologischen Landwirtschaft nach Art. 12 der Verordnung (EG) Nr. 834/2007 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen und zur Aufhebung der Verordnung (EWG) Nr. 2092/91, ABl. Nr. L 189 vom 20.07.2007 S. 1, bewirtschaften zu können, und
+- 3. wild wachsende Pflanzen und frei lebende Tiere und deren natürliche Lebensräume in naturschutzrechtlich besonders geschützten Bereichen in ihrem ursprünglichen Bestand zu erhalten und jede Beeinträchtigung durch genetisch veränderte Organismen zu verhindern.
+(2) Dieses Gesetz betrifft nicht die im Bgld. Pflanzenschutzgesetz 2003, LGBl. Nr. 47/2004, in der geltenden Fassung, vorgesehenen behördlichen Bekämpfungsmaßnahmen.
+(3) Dieses Gesetz gilt nicht für Arbeiten mit gentechnisch veränderten Organismen in einem geschlossenen System im Sinn des § 4 Z 7 des Gentechnikgesetzes - GTG, BGBl. Nr. 510/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018.
 (4) Soweit Bestimmungen dieses Gesetzes den Zuständigkeitsbereich des Bundes, insbesondere auf dem Gebiet des Gesundheitswesens berühren, kommt ihnen keine über die Zuständigkeit des Landes hinausgehende Bedeutung zu.
 
 ## § 2
@@ -31,33 +31,44 @@ language_status: "official"
 **§ 2**
 **Begriffsbestimmungen**
 Im Sinn dieses Gesetzes bedeuten
-- 1. „GVO“: gentechnisch veränderte Organismen im Sinn des § 4 Z 3 in Verbindung mit Z 1 GTG oder eine Kombination von gentechnisch veränderten Organismen mit anderen Organismen oder Erzeugnisse, die aus gentechnisch veränderten Organismen bestehen oder solche enthalten;
-- 2. „Ausbringen“: jede Tätigkeit, die darauf abzielt, GVO außerhalb eines geschlossenen Systems (§ 4 Z 7 GTG) auf einer bestimmten Grundfläche zu verwenden (insbesondere durch Aussäen, Aussetzen, Anpflanzen oder Veredeln), zu vermehren, zu zerstören oder zu entsorgen sowie als Saatgut oder Futtermittel unverpackt zu lagern;
-- 3. „gentechnikrechtliche Zulassung“: die schriftliche Zustimmung der zuständigen Behörde im Sinn des Art. 6, 7, 15, 17 oder 18 der Richtlinie 2001/18/EG;
-- 4. „ökologischer Landbau“: ein Landbau gemäß den Verfahren der biologischen Landwirtschaft nach Art. 6 und 6a der Verordnung (EWG) Nr. 2092/91;
+- 1. „GVO“: gentechnisch veränderte Organismen im Sinn des § 4 Z 3 in Verbindung mit Z 1 GTG, BGBl. Nr. 510/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 oder eine Kombination von gentechnisch veränderten Organismen mit anderen Organismen oder Erzeugnisse, die aus gentechnisch veränderten Organismen bestehen oder solche enthalten;
+- 2. „Ausbringen“: jede Tätigkeit, die darauf abzielt, GVO außerhalb eines geschlossenen Systems (§ 4 Z 7 GTG, BGBl. Nr. 510/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018) auf einer bestimmten Grundfläche zu verwenden (insbesondere durch Aussäen, Aussetzen, Anpflanzen oder Veredeln), zu vermehren, zu zerstören oder zu entsorgen sowie als Saatgut oder Futtermittel unverpackt zu lagern;
+- 3. „gentechnikrechtliche Zulassung“: die schriftliche Zustimmung der zuständigen Behörde im Sinn des Art. 6, 7, 15, 17 oder 18 der Richtlinie 2001/18/EG oder der Verordnung (EG) Nr. 1829/2003;
+- 4. „ökologische/biologische pflanzliche Erzeugung“: Bewirtschaftung nach den Vorschriften des Art. 12 der Verordnung (EG) Nr. 834/2007;
 - 5. „Vorsichtsmaßnahmen“ Maßnahmen, die aus Anlass einer gentechnikrechtlichen Zulassung vorgesehen und sonst nach dem Stand von Wissenschaft und Technik jeweils geboten und die im Zusammenhang mit dem Ausbringen von GVO zu setzen sind, um eine Verunreinigung durch GVO zu vermeiden;
-- 6. „Verunreinigung durch GVO“: Ausbreitung von GVO außerhalb einer Grundfläche, die von der Grundeigentümerin oder dem Grundeigentümer oder sonst Nutzungsberechtigten zum Ausbringen dieser GVO und zur Durchführung von Vorsichtsmaßnahmen genutzt wird.
+- 6. „Verunreinigung durch GVO“: Ausbreitung von GVO außerhalb einer Grundfläche, die von der Grundeigentümerin oder dem Grundeigentümer oder sonst Nutzungsberechtigten zum Ausbringen dieser GVO und zur Durchführung von Vorsichtsmaßnahmen genutzt wird;
+- 7. „öffentliche Interessen“: zwingende Gründe, die eine Beschränkung oder ein Ausbringungsverbot von GVO erfordern. Diese können insbesondere betreffen:
+  - a) Vermeidung des unbeabsichtigten Vorhandenseins von GVO auf landwirtschaftlich nutzbaren Flächen und in Erzeugnissen
+  - b) Sicherstellung einer Pflanzenproduktion nach ökologischer/biologischer Erzeugung (Z 4) auf landwirtschaftlichen Kulturflächen, auf denen GVO nicht ausgebracht werden
+  - c) umweltpolitische Ziele
+  - d) Raumordnung
+  - e) Bodennutzung
+  - f) agrarpolitische Ziele
+  - g) öffentliche Ordnung
+  - h) sozioökonomische Auswirkungen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40021497","since":"2019-10-25","amended_by":"LGBl. Nr. 75/2019"} -->
 
 **§ 3**
-**Allgemeine Vorschriften über das Ausbringen**
-(1) GVO dürfen auf einer Grundfläche nur bei Einhaltung solcher Vorsichtsmaßnahmen ausgebracht werden, die nach dem Stand von Wissenschaft und Technik erforderlich und geeignet sind, um eine Verunreinigung anderer Grundflächen, die tatsächlich oder potenziell Träger von natürlichem oder anthropogenem Pflanzenbewuchs sind, durch GVO zu vermeiden. Steht dem Größe, Lage oder Beschaffenheit der zu nutzenden Grundflächen entgegen, ist darauf das Ausbringen nicht zulässig.
-(2) Über die Anforderungen des Abs. 1 hinaus dürfen GVO auf einer Grundfläche nur soweit ausgebracht werden, als dadurch
+**Ausbringungsbeschränkungen**
+(1) GVO dürfen nur unter Einhaltung jener Vorsichtsmaßnahmen ausgebracht werden, die eine Beeinträchtigung öffentlicher Interessen (§ 2 Z 7) nicht erwarten lassen. Die Vorsichtsmaßnahmen müssen dem Stand von Wissenschaft und Technik entsprechen, im Einklang mit dem Unionsrecht stehen, begründet, verhältnismäßig sein und dürfen nicht diskriminierend sein.
+(2) Die Landesregierung kann durch Verordnung für einzelne Arten von GVO die gemäß Abs. 1 einzuhaltenden Maßnahmen festlegen. Dabei ist auf arten- bzw. sortenspezifisches Verhalten der GVO, unterschiedliche Produktionsziele (zB Konsum- oder Saatguterzeugung), regionale Aspekte (zB Form und Größe der Felder in einer Region, klimatische Bedingungen, Landschaftsmerkmale, Umgebungsstrukturen) und allfällige genetische Schutzmaßnahmen (zB geschlossene Anbaugebiete, unterschiedliche Anbauzeiten gegen Auskreuzung zur Verringerung des Genflusses) Bedacht zu nehmen.
+(3) Als Maßnahmen gemäß Abs. 1 und 2 kommen insbesondere in Betracht:
+- 1. die Einhaltung von Sicherheitsabständen oder Pufferzonen zwischen Flächen mit GVO und solchen mit nicht gentechnisch veränderten Pflanzen, bei denen es zur Einkreuzung von GVO kommen kann,
+- 2. die Anlage von Pollenfallen oder -barrieren,
+- 3. die Einhaltung geeigneter Fruchtfolgen und die Planung des Erzeugungszyklus (Bepflanzungsvorkehrungen für unterschiedliche Blüte- und Erntezeiten),
+- 4. die Steuerung der Population an Feldrändern durch geeignete Anbauverfahren,
+- 5. die Wahl spezifischer Aussaatzeiten und geeigneter Anbauverfahren,
+- 6. die sorgfältige Handhabung des Saatgutes,
+- 7. die Verwendung von GVO-Sorten mit reduzierter Pollenbildung oder sterilen männlichen Sorten,
+- 8. Maßnahmen zur Verhinderung des unbeabsichtigten Vorhandenseins von GVO durch Verschleppung mit landwirtschaftlichen Maschinen und Geräten (zB exakte Reinigung, getrennte Logistik),
+- 9. die geeignete Feldbearbeitung während und nach der Ernte,
+- 10. Verfahren der Entsorgung oder der Zerstörung der ausgebrachten GVO (Notfallplan).
+(4) Über die Anforderungen der Abs. 1 bis 3 hinaus dürfen GVO auf einer Grundfläche nur insoweit ausgebracht werden, als dadurch
 - 1. innerhalb der Grenzen eines naturschutzrechtlich besonders geschützten Gebietes (Naturschutzgebiet, Europaschutzgebiet, Nationalpark),
-- 2. innerhalb des von der Unterschutzstellung betroffenen Bereichs eines Naturdenkmals (§ 27 Bgld. Naturschutz- und Landschaftspflegegesetz - NG 1990, LGBl. Nr. 27/1991, in der Fassung des Gesetzes LGBl. Nr. 32/2001)
-wild wachsende Pflanzen und frei lebende Tiere und deren natürliche Lebensräume, im Fall von Europaschutzgebieten jedoch nur durch die durch Verordnung jeweils festgelegten Schutzzwecke, nicht beeinträchtigt werden.
-(3) Abs. 1 gilt nicht für den Fall, dass auf einer an die genutzte Grundfläche angrenzende Grundfläche
-- 1. ebenfalls GVO ausgebracht werden oder
-- 2. mangels Kompatibilität des dortigen Bewuchses mit den auf der genutzten Grundfläche ausgebrachten GVO die Gefahr der Auskreuzung ausgeschlossen und eine unerwünschte Ausbreitung von GVO auf sonstigen Grundflächen nicht zu befürchten ist.
-(4) Die Landesregierung kann nach Anhörung der Burgenländischen Landwirtschaftskammer und der Burgenländischen Landesumweltanwaltschaft durch Verordnung für typische Arten von GVO die gemäß Abs. 1 einzuhaltenden Maßnahmen festlegen. Hiebei ist auf den Stand der Wissenschaft und Technik im Hinblick auf arten- bzw. sortenspezifisches Verhalten der GVO, unterschiedliche Produktionsziele (zB Pflanzen- oder Saatguterzeugung), regionale Aspekte (zB Form und Größe der Felder in einer Region, klimatische Bedingungen, landschaftliche Merkmale, Umgebungsstrukturen) und allfällige genetische Schutzmaßnahmen gegen Auskreuzung im Sinn von biologischen Verfahren zur Verringerung des Genflusses Bedacht zu nehmen. Als Maßnahmen kommen insbesondere in Betracht:
-- 1. die Einhaltung von Sicherheitsabständen oder die Einrichtung von Pufferzonen zwischen Feldern mit GVO und solchen mit nicht veränderten Pflanzen derselben Art oder Gattung;
-- 2. die Anlage von Pollenfallen oder Pollenbarrieren (zB Hecken);
-- 3. die Einhaltung geeigneter Fruchtfolgen und die Planung des Erzeugungszyklus (Bepflanzungsvorkehrungen für unterschiedliche Blüte- und Erntezeiten);
-- 4. die Verwendung von Sorten mit reduzierter Pollenbildung oder steriler männlicher Sorten;
-- 5. die sorgfältige Handhabung des Saat- und Erntegutes;
-- 6. Maßnahmen zur Vermeidung des Verschüttens von Saat- und Erntegut.
+- 2. innerhalb des von der Unterschutzstellung betroffenen Bereichs eines Naturdenkmals (§ 27 Burgenländisches Naturschutz- und Landschaftspflegegesetz - NG 1990, LGBl. Nr. 27/1991, in der geltenden Fassung,
+wild wachsende Pflanzen und frei lebende Tiere und deren natürliche Lebensräume, im Fall von Europaschutzgebieten jedoch nur durch die Verordnung jeweils festgelegten Schutzzwecke, nicht beeinträchtigt werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40021498","since":"2019-10-25","amended_by":"LGBl. Nr. 75/2019"} -->
@@ -75,7 +86,7 @@ wild wachsende Pflanzen und frei lebende Tiere und deren natürliche Lebensräum
 - 6. ein Beleg über die gentechnikrechtliche Zulassung einschließlich der allenfalls vorgesehenen Bedingungen und Auflagen;
 - 7. eine Darstellung der Bedingungen des Ausbringens (Zielsetzungen, Zeitplan für das Ausbringen, Methoden des Ausbringens, Anzahl der GVO sowie, wenn im Rahmen der gentechnikrechtlichen Zulassung insofern Sicherheitsbedenken geäußert wurden, Verfahren der Entsorgung oder Zerstörung der GVO) und Angaben über allfällige Empfängerpflanzen;
 - 8. Angaben über die beabsichtigten Vorsichtsmaßnahmen.
-(4) Sind dem Antrag die in Abs. 3 geforderten Unterlagen nicht oder nicht vollständig angeschlossen, ist nach § 13 Abs. 3 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 10/2004, vorzugehen.
+(4) Sind dem Antrag die in Abs. 3 geforderten Unterlagen nicht oder nicht vollständig angeschlossen, ist nach § 13 Abs. 3 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, vorzugehen.
 (5) Neben dem/der Antragsteller/in hat die Burgenländische Landesumweltanwaltschaft Parteistellung. Dieser sind die Unterlagen nach § 4 Abs. 3 zuzustellen. Sie ist berechtigt zum Schutz der Umwelt die Einhaltung der allgemeinen Vorschriften über das Ausbringen (§ 3 Abs. 1 und 2) als subjektives Recht im Verfahren geltend zu machen, Beschwerde an das Landesverwaltungsgericht und Revision an den Verwaltungsgerichtshof zu erheben.
 
 ## § 5
@@ -83,8 +94,8 @@ wild wachsende Pflanzen und frei lebende Tiere und deren natürliche Lebensräum
 
 **§ 5**
 **Bewilligung**
-(1) Auf Grundlage des Bewilligungsantrages und der ihm angeschlossenen Unterlagen hat die Landesregierung zu prüfen, ob die Grundflächen nach den Bestimmungen des § 3 Abs. 1 und 2 und nach den aus Anlass der gentechnikrechtlichen Zulassung vorgesehenen Bedingungen und Auflagen für die beabsichtigte Nutzung geeignet sind.
-(2) Die Landesregierung hat die Bewilligung zum Ausbringen von GVO allenfalls unter Befristungen, Bedingungen oder Auflagen zu erteilen, wenn nach Lage, Größe und Beschaffenheit der betroffenen Grundflächen anzunehmen ist, dass bei Einhaltung der Vorsichtsmaßnahmen gemäß § 3 Verunreinigungen durch GVO auf anderen Grundflächen vermieden werden können. Darüber hinaus darf bei Grundflächen, die in Schutzgebieten gemäß § 3 Abs. 2 gelegen sind, die Bewilligung nur erteilt werden, wenn durch das Ausbringen die wildlebenden Tier- und Pflanzenarten im Schutzgebiet und deren natürliche Lebensräume nicht beeinträchtigt werden (Verträglichkeitsprüfung).
+(1) Auf Grundlage des Bewilligungsantrages und der ihm angeschlossenen Unterlagen hat die Landesregierung zu prüfen, ob die Grundflächen nach den Bestimmungen des § 3 Abs. 1, 2 und 4 und nach den aus Anlass der gentechnikrechtlichen Zulassung vorgesehenen Bedingungen und Auflagen für die beabsichtigte Nutzung geeignet sind. Die Bewilligung darf nur erteilt werden, wenn nach der Lage, Größe und Beschaffenheit der Ausbringungsgrundstücke zu erwarten ist, dass bei Einhaltung der durch Auflagen, Bedingungen oder Befristungen anzuordnenden Vorsichtsmaßnahmen gemäß § 3 öffentliche Interessen (§ 2 Z 7) nicht beeinträchtigt werden. Werden durch die Ausbringung öffentliche Interessen berührt, die in Rechtsvorschriften anderer Bundesländer oder des Bundes geregelt sind, sind diese zu berücksichtigen. Ist der Anbau eines GVO in einem anderen Bundesland oder EU-Mitgliedstaat untersagt, sind Vorsichtsmaßnahmen gemäß § 3 anzuordnen, um grenzüberschreitende Verunreinigungen zu vermeiden, es sei denn, solche Maßnahmen sind aufgrund besonderer geografischer Gegebenheiten nicht notwendig. Die Europäische Kommission ist über diese Maßnahmen zu informieren. Die Bewilligung ist zu versagen, wenn sie den Vorsichtsmaßnahmen einer bereits rechtskräftig erteilten Ausbringungsbewilligung entgegenstehen würde.
+(2) Die Landesregierung hat die Bewilligung zum Ausbringen von GVO allenfalls unter Befristungen, Bedingungen oder Auflagen zu erteilen, wenn nach Lage, Größe und Beschaffenheit der betroffenen Grundflächen anzunehmen ist, dass bei Einhaltung der Vorsichtsmaßnahmen gemäß § 3 Verunreinigungen durch GVO auf anderen Grundflächen vermieden werden können. Darüber hinaus darf bei Grundflächen, die in Schutzgebieten gemäß § 3 Abs. 4 gelegen sind, die Bewilligung nur erteilt werden, wenn durch das Ausbringen die wildlebenden Tier- und Pflanzenarten im Schutzgebiet und deren natürliche Lebensräume nicht beeinträchtigt werden (Verträglichkeitsprüfung).
 (3) Ist eine endgültige Beurteilung einzelner Auswirkungen des Ausbringens zum Zeitpunkt der behördlichen Entscheidung nicht möglich, das Vorhaben jedoch grundsätzlich bewilligungsfähig, kann die Landesregierung die Bewilligung auch unter dem Vorbehalt späterer Anordnungen erteilen. Die Bewilligung kann auch unter der Bedingung erteilt werden, dass die erteilte Berechtigung nicht vor dem Abschluss einer Haftpflichtversicherung mit einer die Zahl und dem Schädigungsrisiko der möglichen Betroffenen angemessenen Versicherungssumme ausgeübt werden darf. Der Abschluss einer Haftpflichtversicherung darf nur für den Fall vorgesehen werden, dass eine geeignete Versicherung auf dem Markt verfügbar ist. Ist der Abschluss einer solchen Versicherung nicht möglich oder nicht zumutbar, kann die Behörde eine gleichwertige Sicherheitsleistung vorschreiben.
 (4) Rechtskräftige Bewilligungen haben dingliche Wirkung. Die damit verbundenen Rechte und Pflichten gehen auf die Rechtsnachfolgerin oder den Rechtsnachfolger der Betreiberin oder des Betreibers über. Jeder Wechsel in der Person der oder des Berechtigten ist der Landesregierung von der Rechtsnachfolgerin oder vom Rechtsnachfolger unverzüglich schriftlich zu melden.
 
@@ -134,7 +145,7 @@ Die Eigentümerin oder der Eigentümer oder die sonst Nutzungsberechtigten eines
 
 **§ 9**
 **Behördliche Wiederherstellungsaufträge**
-(1) Wurden GVO ohne Bewilligung ausgebracht oder wurden in Bewilligungen gemäß § 5 angeordnete Auflagen nicht eingehalten, hat die Landesregierung unabhängig von einer Bestrafung derjenigen oder demjenigen, die oder der das Vorhaben rechtswidrig ausgeführt hat oder ausführen hat lassen (Verursacherin oder Verursacher), oder deren bzw. dessen Rechtsnachfolger unter Bedachtnahme auf den Grundsatz der Verhältnismäßigkeit aufzutragen:
+(1) Wurden GVO ohne Bewilligung oder trotz eines Verbotes ausgebracht oder wurden in Bewilligungen gemäß § 5 angeordnete Auflagen nicht eingehalten, hat die Landesregierung unabhängig von einer Bestrafung derjenigen oder demjenigen, die oder der das Vorhaben rechtswidrig ausgeführt hat oder ausführen hat lassen (Verursacherin oder Verursacher), oder deren bzw. dessen Rechtsnachfolger unter Bedachtnahme auf den Grundsatz der Verhältnismäßigkeit aufzutragen:
 - 1. die Wiederherstellung des vorherigen Zustands;
 - 2. die Herstellung des bewilligungskonformen Zustands oder
 - 3. die Herstellung eines den Zielsetzungen des § 1 bestmöglich entsprechenden Zustands, wenn weder Z 1 noch Z 2 möglich ist.
@@ -187,8 +198,8 @@ Entschädigungspflichtig sind jene Personen, denen ein Auftrag gemäß § 9 Abs.
 **Burgenländisches Gentechnik-Buch**
 (1) Die Landesregierung hat Aufzeichnungen über Berechtigungen nach § 5 Abs. 2 und über Aufträge nach § 9 sowie Übersichtskarten zu führen, aus denen die durch die Nutzung betroffenen Grundstücke zu ersehen sind.
 (2) Die Aufzeichnungen und die Eintragungen in die Übersichtskarten haben keine rechtsgestaltende Wirkung.
-(3) Die Landesregierung darf Aufzeichnungen und Übersichtskarten automationsunterstützt führen, Auszüge daraus automationsunterstützt herstellen und die in Abs. 4 angeführten Daten für das Internet in geeigneter Form aufbereiten.
-(4) Folgende Daten dürfen automationsunterstützt verarbeitet werden:
+(3) Die Landesregierung darf Aufzeichnungen und Übersichtskarten automationsunterstützt führen, Auszüge daraus automationsunterstützt herstellen und die in Abs. 4 angeführten personenbezogene Daten für das Internet in geeigneter Form aufbereiten.
+(4) Folgende personenbezogene Daten dürfen automationsunterstützt verarbeitet werden:
 - 1. Angaben über die Eigentümer der genutzten Grundstücke und die sonst Nutzungsberechtigten (§ 5 Abs. 2 und 4): bei natürlichen Personen Name und Zustelladresse, bei juristischen Personen und Personengesellschaften des Handelsrechts Name, Rechtsform, Firmenbuchnummer und Sitz;
 - 2. die in § 4 Abs. 3 Z 1, 4, 5, 7 und 8 angeführten Angaben;
 - 3. Angaben über die gentechnikrechtliche Zulassung der ausgebrachten GVO einschließlich der hiebei allenfalls vorgesehenen Vorsichtsmaßnahmen;
@@ -196,20 +207,21 @@ Entschädigungspflichtig sind jene Personen, denen ein Auftrag gemäß § 9 Abs.
 - 5. Angaben über die gemäß § 9 Abs. 1 bis 3 Verpflichteten: bei natürlichen Personen Name und Zustelladresse, bei juristischen Personen und Personengesellschaften des Handelsrechts Name, Rechtsform, Firmenbuchnummer und Sitz;
 - 6. Gegenstand eines behördlichen Auftrags oder einer behördlichen Anordnung gemäß § 9 Abs. 1 bis 3;
 - 7. die Übersichtskarten.
-(5) Über Antrag der Grundeigentümer oder sonst Nutzungsberechtigten können Grundstücke, die zweifelsfrei der Erzeugung gemäß den Verfahren der biologischen Landwirtschaft nach Art. 6 und 6a der Verordnung (EWG) Nr. 2092/91 dienen, in der Übersichtskarte ersichtlich gemacht werden; auf eine solche Eintragung besteht kein Rechtsanspruch.
-(6) Die Einsichtnahme in das Burgenländische Gentechnik-Buch und in die in Abs. 4 und 5 angeführten Daten ist jedermann gestattet. Werden Auszüge verlangt, können diese nach Maßgabe der technischen Möglichkeiten schriftlich oder automationsunterstützt zur Verfügung gestellt werden.
-(7) Die Landesregierung hat der Burgenländischen Landwirtschaftskammer die in Abs. 4 genannten Daten zu übermitteln, soweit dies eine wesentliche Voraussetzung zur Wahrung der der Kammer gesetzlich übertragenen Aufgaben bildet.
+(5) Über Antrag der Grundeigentümer oder sonst Nutzungsberechtigten können Grundstücke, die zweifelsfrei der Erzeugung gemäß den Verfahren der biologischen Landwirtschaft nach Art. 12 der Verordnung (EG) Nr. 834/2007 dienen, in der Übersichtskarte ersichtlich gemacht werden; auf eine solche Eintragung besteht kein Rechtsanspruch.
+(6) Die Einsichtnahme in das Burgenländische Gentechnik-Buch und in die in Abs. 4 angeführten personenbezogenen Daten ist jedermann gestattet. Werden Auszüge verlangt, können diese nach Maßgabe der technischen Möglichkeiten schriftlich oder automationsunterstützt zur Verfügung gestellt werden.
+(7) Die Landesregierung hat der Burgenländischen Landwirtschaftskammer die in Abs. 4 und 5 genannten personenbezogenen Daten zu übermitteln, soweit dies eine wesentliche Voraussetzung zur Wahrung der der Kammer gesetzlich übertragenen Aufgaben bildet.
 
 ## § 14
 <!-- {"label":"§ 14","id":"LBG40021502","since":"2019-10-25","amended_by":"LGBl. Nr. 75/2019"} -->
 
 **§ 14**
 **Strafbestimmungen**
-(1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 5.000,-- Euro, bei Vorliegen erschwerender Umstände und im Wiederholungsfall bis zu 10.000,-- Euro zu bestrafen, wer
+(1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 20 000 Euro, bei Vorliegen erschwerender Umstände und im Wiederholungsfall bis zu 40 000 Euro zu bestrafen, wer
 - 1. GVO ohne Bewilligung gemäß § 5 ausbringt oder
 - 2. den in Bewilligungen gemäß § 5 enthaltenen Geboten oder Verboten zuwiderhandelt oder
 - 3. den Aufträgen gemäß § 9 Abs. 1 und 2 nicht nachkommt oder einer Anordnung gemäß § 9 Abs. 5 nicht Folge leistet oder
-- 4. einer Verpflichtung nach § 5 Abs. 4 zweiter Satz, § 9 Abs. 4 oder § 10 Abs. 3 nicht nachkommt.
+- 4. einer Verpflichtung nach § 5 Abs. 4 zweiter Satz, § 9 Abs. 4 oder § 10 Abs. 3 nicht nachkommt oder
+- 5. GVO trotz eines Verbotes gemäß § 6a ausbringt.
 (2) Mit Ausnahme der Tatbestände des Abs. 1 Z 4 ist der Versuch strafbar.
 (3) Ein Verstoß gegen die Verpflichtung zur Auskunftserteilung nach § 10 Abs. 3 liegt nicht vor, wenn sich ein zur Auskunft Verpflichteter der Auskunft entschlägt, um nicht sich selbst zu beschuldigen oder nahe Angehörige der Gefahr einer Verfolgung auszusetzen.
 (4) Bildet das nach Abs. 1 Z 1 unzulässige Ausbringen den Gegenstand einer Verwaltungsübertretung, so endet das strafbare Verhalten erst, wenn die Beseitigung (Zerstörung oder Entsorgung) der GVO vollendet ist.
@@ -221,6 +233,10 @@ Entschädigungspflichtig sind jene Personen, denen ein Auftrag gemäß § 9 Abs.
 **Schlussbestimmungen**
 (1) Dieses Gesetz tritt mit 1. März 2005 in Kraft.
 (2) Sind zum Zeitpunkt des Inkrafttretens dieses Gesetzes GVO ausgebracht, finden auf das weitere Ausbringen die Bestimmungen dieses Gesetzes Anwendung. § 4 ist mit der Maßgabe anzuwenden, dass die Bewilligung für das weitere Ausbringen binnen einem Monat nach dem Inkrafttreten dieses Gesetzes zu beantragen ist.
-(3) Durch § 4 Abs. 1 und die §§ 5, 9, 10 und 13 werden die Bestimmungen der Richtlinie 2001/18/EG umgesetzt.
+(3) Durch dieses Gesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
+- 1. Richtlinie 2001/18/EG über die absichtliche Freisetzung gentechnisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates, ABl. Nr. L 106 vom 17.04.2011 S. 1, in der Fassung der Richtlinie 2018/350/EU zur Änderung der Richtlinie 2001/18/EG in Bezug auf die Umweltverträglichkeitsprüfung von genetisch veränderten Organismen, ABl. Nr. L 67 vom 09.03.2018 S. 30;
+- 2. Richtlinie (EU) 2015/412 zur Änderung der Richtlinie 2001/18/EG zu der den Mitgliedstaaten eingeräumten Möglichkeit, den Anbau von gentechnisch veränderten Organismen (GVO) in ihrem Hoheitsgebiet zu beschränken oder zu untersagen, ABl. Nr. L 68 vom 13.03.2015 S. 1.
 (4) Dieses Landesgesetz wurde einem Informationsverfahren gemäß der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L204 vom 21. Juli 1998, S 37, zuletzt geändert durch die Richtlinie 98/48/EG, ABl. Nr. L217 vom 5. August 1998, S 18, unterzogen.
 (5) § 4 Abs. 5, § 9 Abs. 1, § 11 Abs. 4 und § 14 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(6) Das Gesetz LGBl. Nr. 75/2019 wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und den Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2019/70/A).
+(7) § 1 Abs. 1, 2 und 3, §§ 2, 3 und 4 Abs. 4, § 5 Abs. 1 und 2, §§ 6a, 6b, 9 Abs. 1, § 13 Abs. 3, 4, 5, 6 und 7, § 14 Abs. 1 und § 15 Abs. 3 und 6 in der Fassung des Gesetzes LGBl. Nr. 75/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
