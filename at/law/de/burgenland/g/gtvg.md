@@ -13,7 +13,7 @@ language_status: "official"
 # Bgld. Gentechnik-Vorsorgegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40005611","since":"2005-03-01"} -->
+<!-- {"label":"§ 1","id":"LBG40021495","since":"2019-10-25","amended_by":"LGBl. Nr. 75/2019"} -->
 
 **§ 1**
 **Ziel und Anwendungsbereich**
@@ -26,7 +26,7 @@ language_status: "official"
 (4) Soweit Bestimmungen dieses Gesetzes den Zuständigkeitsbereich des Bundes, insbesondere auf dem Gebiet des Gesundheitswesens berühren, kommt ihnen keine über die Zuständigkeit des Landes hinausgehende Bedeutung zu.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40005612","since":"2005-03-01"} -->
+<!-- {"label":"§ 2","id":"LBG40021496","since":"2019-10-25","amended_by":"LGBl. Nr. 75/2019"} -->
 
 **§ 2**
 **Begriffsbestimmungen**
@@ -39,7 +39,7 @@ Im Sinn dieses Gesetzes bedeuten
 - 6. „Verunreinigung durch GVO“: Ausbreitung von GVO außerhalb einer Grundfläche, die von der Grundeigentümerin oder dem Grundeigentümer oder sonst Nutzungsberechtigten zum Ausbringen dieser GVO und zur Durchführung von Vorsichtsmaßnahmen genutzt wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40005613","since":"2005-03-01"} -->
+<!-- {"label":"§ 3","id":"LBG40021497","since":"2019-10-25","amended_by":"LGBl. Nr. 75/2019"} -->
 
 **§ 3**
 **Allgemeine Vorschriften über das Ausbringen**
@@ -60,7 +60,7 @@ wild wachsende Pflanzen und frei lebende Tiere und deren natürliche Lebensräum
 - 6. Maßnahmen zur Vermeidung des Verschüttens von Saat- und Erntegut.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40015434","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 4","id":"LBG40021498","since":"2019-10-25","amended_by":"LGBl. Nr. 75/2019"} -->
 
 **§ 4**
 **Bewilligungspflicht**
@@ -79,7 +79,7 @@ wild wachsende Pflanzen und frei lebende Tiere und deren natürliche Lebensräum
 (5) Neben dem/der Antragsteller/in hat die Burgenländische Landesumweltanwaltschaft Parteistellung. Dieser sind die Unterlagen nach § 4 Abs. 3 zuzustellen. Sie ist berechtigt zum Schutz der Umwelt die Einhaltung der allgemeinen Vorschriften über das Ausbringen (§ 3 Abs. 1 und 2) als subjektives Recht im Verfahren geltend zu machen, Beschwerde an das Landesverwaltungsgericht und Revision an den Verwaltungsgerichtshof zu erheben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40005615","since":"2005-03-01"} -->
+<!-- {"label":"§ 5","id":"LBG40021499","since":"2019-10-25","amended_by":"LGBl. Nr. 75/2019"} -->
 
 **§ 5**
 **Bewilligung**
@@ -96,6 +96,22 @@ wild wachsende Pflanzen und frei lebende Tiere und deren natürliche Lebensräum
 Im Fall der Bewilligung gemäß § 5 Abs. 2 hat
 - 1. die oder der jeweils Nutzungsberechtigte die Eigentümer der angrenzenden Grundstücke, ausgenommen Verkehrsflächen, und die Eigentümer jener Grundstücke, die vom zu nutzenden Grundstück nur durch eine Verkehrsfläche getrennt sind, über die beabsichtigte Nutzung gemäß § 4 Abs. 1 unter Angabe der Art des auszubringenden GVO nachweislich zu verständigen und diese Informationen überdies im Mitteilungsblatt der Landwirtschafskammer oder in einer im Bundesland weit verbreiteten Tageszeitung bekannt zu geben;
 - 2. die Landesregierung die beabsichtigte Nutzung unter Anführung des wesentlichen Inhalts der Bewilligung auf der Internetseite der Behörde bekannt zu geben.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"LBG40021504","since":"2019-10-25"} -->
+
+**§ 6a**
+**Ausbringungsverbote**
+(1) Die Landesregierung kann aus öffentlichen Interessen (§ 2 Z 7) mit Verordnung das Ausbringen von GVO für das gesamte Landesgebiet oder Teile davon verbieten. Das Verbot muss im Einklang mit dem Unionsrecht stehen, begründet sowie verhältnismäßig sein und darf nicht diskriminierend sein.
+(2) Vor Erlassung einer Verordnung nach Abs. 1 sind die Burgenländische Wirtschaftskammer, die Burgenländische Landwirtschaftskammer und die Kammer für Arbeiter und Angestellte für das Burgenland anzuhören. Der Entwurf ist im Internet öffentlich zugänglich zu machen.
+
+## § 6b
+<!-- {"label":"§ 6b","id":"LBG40021505","since":"2019-10-25"} -->
+
+**§ 6b**
+**Allgemeine Bestimmungen für Beschränkungen und Verbote**
+(1) Die Gründe für Beschränkungen und Verbote gemäß §§ 3, 4 und 6a dürfen einer Risikobewertung nach der Richtlinie 2001/18/EG oder der Verordnung (EG) Nr. 1829/2003 (§ 2 Z 3) nicht entgegenstehen. Die Maßnahmen sind der Europäischen Kommission zu übermitteln und dürfen erst nach Ablauf einer Frist von 75 Tagen nach dieser Übermittlung erlassen werden.
+(2) Nach Inkrafttreten der Regelung sind diese an die Europäische Kommission zu notifizieren und öffentlich im Internet zugänglich zu machen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG40005617","since":"2005-03-01"} -->
@@ -114,7 +130,7 @@ Die Eigentümerin oder der Eigentümer oder die sonst Nutzungsberechtigten eines
 (3) Die Landesregierung hat mit Verordnung nähere Vorschriften über die Kontrolle, insbesondere über die von den Kontrollen erfassten Grundflächen sowie über die Anzahl der Kontrollen, zu erlassen, um die Einhaltung der Bestimmungen dieses Gesetzes und der darauf gegründeten Verwaltungsakte zu gewährleisten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40015435","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 9","id":"LBG40021500","since":"2019-10-25","amended_by":"LGBl. Nr. 75/2019"} -->
 
 **§ 9**
 **Behördliche Wiederherstellungsaufträge**
@@ -165,7 +181,7 @@ Entschädigungspflichtig sind jene Personen, denen ein Auftrag gemäß § 9 Abs.
 (3) Über den Entschädigungsantrag entscheidet die Landesregierung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40005623","since":"2005-03-01"} -->
+<!-- {"label":"§ 13","id":"LBG40021501","since":"2019-10-25","amended_by":"LGBl. Nr. 75/2019"} -->
 
 **§ 13**
 **Burgenländisches Gentechnik-Buch**
@@ -185,7 +201,7 @@ Entschädigungspflichtig sind jene Personen, denen ein Auftrag gemäß § 9 Abs.
 (7) Die Landesregierung hat der Burgenländischen Landwirtschaftskammer die in Abs. 4 genannten Daten zu übermitteln, soweit dies eine wesentliche Voraussetzung zur Wahrung der der Kammer gesetzlich übertragenen Aufgaben bildet.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40015437","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 14","id":"LBG40021502","since":"2019-10-25","amended_by":"LGBl. Nr. 75/2019"} -->
 
 **§ 14**
 **Strafbestimmungen**
@@ -199,7 +215,7 @@ Entschädigungspflichtig sind jene Personen, denen ein Auftrag gemäß § 9 Abs.
 (4) Bildet das nach Abs. 1 Z 1 unzulässige Ausbringen den Gegenstand einer Verwaltungsübertretung, so endet das strafbare Verhalten erst, wenn die Beseitigung (Zerstörung oder Entsorgung) der GVO vollendet ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40015438","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 15","id":"LBG40021503","since":"2019-10-25","amended_by":"LGBl. Nr. 75/2019"} -->
 
 **§ 15**
 **Schlussbestimmungen**
