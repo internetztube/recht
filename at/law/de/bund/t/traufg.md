@@ -97,12 +97,13 @@ language_status: "official"
 § 6. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40203129","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40218254","since":"2019-10-26","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **In-Kraft-Treten**
 § 7. (1) Dieses Bundesgesetz tritt mit 1. Juli 2001 in Kraft.
 (2) § 2 Abs. 1 und 6, § 4 sowie § 8, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2009, treten mit 1. September 2009 in Kraft.
 (3) § 5a samt Überschrift in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
+(4) § 2 Abs. 1 und 6, § 4 und § 8, jeweils in der Fassung BGBl. I Nr. 102/2019, treten mit 1. Dezember 2019 in Kraft.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40109938","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
