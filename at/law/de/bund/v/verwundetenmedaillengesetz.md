@@ -76,13 +76,14 @@ zu erlassen.
 § 6. Wer den Bestimmungen des § 4 Abs. 3, 5 oder 6 oder einer nach § 4 Abs. 4 erlassenen Verordnung zuwiderhandelt oder die Verwundetenmedaille in einer ihre Bedeutung herabwürdigenden Weise verwendet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe bis zu 220 €, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen, zu bestrafen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40203128","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 6a","id":"NOR40218251","since":"2019-10-26","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 § 6a. (1) § 2 Abs. 1 in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 38/1997 ist mit 22. April 1997 in Kraft getreten.
 (2) § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2000 tritt mit 1. Jänner 2002 in Kraft.
 (3) § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (4) Die §§ 1 Abs. 1, 2 Abs. 1, 3a, 4 Abs. 4 und § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2013 treten mit 1. September 2013 in Kraft.
 (5) § 4 Abs. 2a in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
+(6) Die §§ 2 Abs. 1 und 3a, jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 102/2019, treten mit 1. Dezember 2019 in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12059971","since":"1975-07-09"} -->
