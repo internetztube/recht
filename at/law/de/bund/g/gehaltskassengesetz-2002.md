@@ -528,7 +528,7 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (9) Die auf jede Liste entfallende Anzahl von Mandaten wird entsprechend der Reihung der Kandidaten auf diese vergeben. Dabei ist es zulässig, dass ein Kandidat zugunsten des nächstgereihten Kandidaten auf das Mandat verzichtet. Dadurch wird der verzichtende Kandidat auf der Liste soweit zurückgereiht, dass auf ihn kein Mandat mehr entfällt.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40153669","since":"2013-08-07","amended_by":"BGBl. I Nr. 172/2013"} -->
+<!-- {"label":"§ 51","id":"NOR40218168","since":"2019-10-26","amended_by":"BGBl. I Nr. 99/2019"} -->
 
 **Aufgaben des Vorstandes**
 § 51. (1) Dem Vorstand obliegt:
@@ -548,7 +548,7 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 - 14. die Festlegung des Verwaltungskostenschlüssels gemäß § 66 Abs. 7,
 - 15. die Genehmigung von Überschreitungen der beschlossenen Verwaltungs- und Investitionskostenvorschau um ein in der Geschäftsordnung festzulegendes betragliches oder prozentuelles Ausmaß, und
 - 16. die Entscheidung über Beteiligungen nach § 1 Abs. 3.
-(2) Der Vorstand ist berechtigt, Entscheidungen über die im Abs. 1 Z 5 genannten Angelegenheiten den Obleuten zu übertragen.
+(2) Der Vorstand ist berechtigt, Entscheidungen über die im Abs. 1 Z 5 und 9 genannten Angelegenheiten den Obleuten zu übertragen.
 (3) In der Dienstordnung (Abs. 1 Z 3) sind die dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Angestellten und sonstigen Hilfskräfte der Gehaltskasse unter Bedachtnahme auf die gesetzlichen Bestimmungen des Arbeits- und Sozialversicherungsrechts zu regeln und Vorsorgen für die fachliche Ausbildung der Bediensteten zu treffen. Die Dienstordnung darf den öffentlichen Interessen vom Gesichtspunkte der durch die Gehaltskasse zu besorgenden Aufgaben nicht entgegenstehen und muss der wirtschaftlichen Leistungsfähigkeit der Gehaltskasse Rechnung tragen.
 
 ## § 52
@@ -665,11 +665,11 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (2) Das Geschäftsjahr ist das Kalenderjahr.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40026077","since":"2002-01-01"} -->
+<!-- {"label":"§ 63","id":"NOR40218169","since":"2019-10-26","amended_by":"BGBl. I Nr. 99/2019"} -->
 
 **Reservefonds**
 § 63. (1) Die Gehaltskasse hat die Durchführung der ihr durch dieses Bundesgesetz übertragenen Besoldung der pharmazeutischen Dienstnehmer durch die Anlegung eines Reservefonds jederzeit sicherzustellen.
-(2) Die Höhe des Reservefonds hat zu jeder Zeit mindestens zwei und höchstens vier Monatsbeträge auszumachen. Als Monatsbetrag gilt dabei der zwölfte Teil der Summe aller von der Gehaltskasse jeweils im Vorjahr ausbezahlten Bezüge (ohne allfällige Sonderzahlungen).
+(2) Die Höhe des Reservefonds hat zu jeder Zeit mindestens einen Monatsbetrag und höchstens eineinhalb Monatsbeträge auszumachen. Als Monatsbetrag gilt dabei der zwölfte Teil der Summe aller von der Gehaltskasse jeweils im Vorjahr ausbezahlten Bezüge (ohne allfällige Sonderzahlungen).
 (3) Unterschreitet der Reservefonds die Mindestgrenze gemäß Abs. 2, so ist ihm pro Jahr ein Betrag von höchstens 1% der jährlich eingehenden Gehaltskassenumlagen zuzuführen, bis der Reservefonds die Mindestgrenze gemäß Abs. 2 erreicht.
 (4) Überschreitet der Reservefonds die Höchstgrenze gemäß Abs. 2, so sind die Überschüsse an die Umlagenkasse abzuführen.
 
