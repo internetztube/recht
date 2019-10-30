@@ -719,6 +719,12 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 § 44q. (1) § 2 Z 4, § 3 Abs. 7 und 8, § 4 Abs. 1 Z 5, § 4 Abs. 6 bis 8, § 5 Abs. 3, § 11 Abs. 2, § 12 Abs. 1 erster Satz und § 28b, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2019, treten mit 1. April 2019 in Kraft.
 (2) § 4 Abs. 6 und Abs. 7 lit. c, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2019, sind erstmals zum 1. März 2021 für jene Tabakwaren nach § 2 Z 4 anzuwenden, die nach dem 31. Dezember 2019 in den steuerrechtlich freien Verkehr überführt wurden.
 
+## § 44r
+<!-- {"label":"§ 44r","id":"NOR40218606","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+
+§ 44r. (1) § 7 Abs. 3, § 20 Abs. 4, § 24 Abs. 6 letzter Satz, § 31 Abs. 5, § 32 Abs. 3 und § 42 Abs. 2 treten mit Ablauf des 30. Juni 2020 außer Kraft.
+(2) § 1 Abs. 3, § 9 Abs. 4 letzter Satz, § 12 Abs. 1 und Abs. 4 bis 6, § 14 Abs. 3, 4 und 6, § 15 Abs. 2 Z 1b und Z 3, § 16 Abs. 3 und 4, § 17 Abs. 4, § 18 Abs. 1, § 19 Abs. 4, § 20 Abs. 3, § 24 Abs. 5, § 27 Abs. 3 und 5, § 28 Abs. 2, § 28a Abs. 2 und 3, § 29a Abs. 2, § 30 Abs. 4, § 30a Abs. 3, § 31 Abs. 2 und 2a, § 32 Abs. 2, § 34 und § 36 Abs. 1 und 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
+
 ## § 44s
 <!-- {"label":"§ 44s","id":"NOR40218607","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
