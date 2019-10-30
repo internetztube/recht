@@ -92,9 +92,10 @@ Anm. 1: „Gebietskrankenkasse“ ab 1.1.2020 ersetzt durch „Österreichische 
 (2) Soweit in anderen bundesgesetzlichen Vorschriften auf Bestimmungen des Bundesgesetzes über die Einhebung eines Wohnbauförderungsbeitrages, BGBl. Nr. 13/1952, verwiesen wird, treten an ihre Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40198329","since":"2017-10-19"} -->
+<!-- {"label":"§ 10","id":"NOR40218262","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Inkrafttreten und Vollziehung**
 § 10. (1) Die Abgabe nach diesem Bundesgesetz ist erstmalig für den Bemessungszeitraum Jänner 2018 zu leisten.
 (2) Wenn ein Landesgesetzgeber für das Jahr 2018 keine Regelung über die Höhe des Tarifs gemäß § 2 Abs. 2 trifft, dann beträgt der Tarif für dieses Land und für dieses Jahr 0,5 %.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht gemäß § 7 den Ländern obliegt, der Bundesminister für Finanzen betraut.
+(4) § 2 Abs. 4, 5 und 6 sowie § 5 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 treten mit 1. Jänner 2020 in Kraft.
