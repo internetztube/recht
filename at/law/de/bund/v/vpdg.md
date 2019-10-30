@@ -143,10 +143,11 @@ Jede in Österreich ansässige Geschäftseinheit einer multinationalen Unternehm
 § 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40186016","since":"2016-08-02"} -->
+<!-- {"label":"§ 15","id":"NOR40218011","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Zeitlicher Anwendungsbereich**
-§ 15. Die zu erstellende Dokumentation bezieht sich auf Wirtschaftsjahre ab dem 1. Jänner 2016. Im Falle des Eintritts in die Pflicht zur Übermittlung des länderbezogenen Berichts im Sinne des § 5 Abs. 2 können sich die zu übermittelnden Informationen auf Wirtschaftsjahre ab dem 1. Jänner 2017 beziehen.
+§ 15. (1) Die zu erstellende Dokumentation bezieht sich auf Wirtschaftsjahre ab dem 1. Jänner 2016. Im Falle des Eintritts in die Pflicht zur Übermittlung des länderbezogenen Berichts im Sinne des § 5 Abs. 2 können sich die zu übermittelnden Informationen auf Wirtschaftsjahre ab dem 1. Jänner 2017 beziehen.
+(2) § 2 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40186018","since":"2016-08-02"} -->
