@@ -131,9 +131,10 @@ Die Behinderung ist durch die Eintragung der Unzumutbarkeit der Benützung öffe
 <!-- {"label":"§ 11","id":"NOR40218516","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Abgabenerhebung**
-§ 11. (1) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 1, in den Fällen des innergemeinschaftlichen Erwerbs (§ 7 Abs. 1 Z 1a) durch Unternehmer und der Änderung der Bemessungsgrundlage nach § 8 dem Finanzamt, das für die Erhebung der Umsatzsteuer des Abgabenschuldners zuständig ist. Der Abgabenschuldner hat spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Steuerschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Monats eine Anmeldung bei dem für die Einhebung der Umsatzsteuer zuständigen Finanzamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
-(2) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 1a und Z 2 dem Finanzamt, in dessen Amtsbereich der Steuerpflichtige seinen Sitz, seinen (Haupt)Wohnsitz oder seinen gewöhnlichen Aufenthalt hat. Der Abgabenschuldner hat spätestens einen Monat nach der Zulassung eine Anmeldung (Fälligkeitstag) beim Finanzamt einzureichen, in der er den zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
-(3) Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den in den Abs. 1 oder 2 genannten Fälligkeitstag.
+§ 11. (1) Die Erhebung der Normverbrauchsabgabe obliegt dem Finanzamt Österreich.
+(2) In den Fällen des § 7 Abs. 1 Z 1, in den Fällen des innergemeinschaftlichen Erwerbs (§ 7 Abs. 1 Z 1a) durch Unternehmer und der Änderung der Bemessungsgrundlage nach § 8 hat der Abgabenschuldner spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Steuerschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Monats eine Anmeldung einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Betrag selbst zu berechnen hat.
+(3) In den Fällen des § 7 Abs. 1 Z 1a (soweit nicht in Abs. 2 erfasst) und Z 2 hat der Abgabenschuldner spätestens einen Monat nach der Zulassung (Fälligkeitstag) eine Anmeldung einzureichen, in der er den zu entrichtenden Betrag selbst zu berechnen hat.
+(4) Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten. Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den in den Abs. 2 oder 3 genannten Fälligkeitstag.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40218517","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -143,8 +144,8 @@ Die Behinderung ist durch die Eintragung der Unzumutbarkeit der Benützung öffe
 - 1. feststeht, daß eine Zulassung zum Verkehr im Inland aus rechtlichen oder tatsächlichen Gründen nicht oder nicht mehr in Betracht kommt oder
 - 2. innerhalb von fünf Jahren ab der Lieferung tatsächlich keine Zulassung erfolgt ist oder
 - 3. eine Steuerbefreiung gemäß § 3 Z 3 vorliegt.
-(2) Zuständig für die Vergütung ist in den Fällen der Z 1 und 2 das Finanzamt, in dessen Amtsbereich der Antragsteller seinen Sitz, seinen (Haupt-)-Wohnsitz oder seinen gewöhnlichen Aufenthalt hat in den Fällen der Z 3 das für die Erhebung der Umsatzsteuer des Leistungsempfängers zuständige Finanzamt. Ansonsten ist jenes Finanzamt örtlich zuständig, das auf Antrag mit der Sache befaßt wird. Voraussetzung für die Befreiung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a KFG 1967.
-(3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes gestellt werden.
+(2) Voraussetzung für die Befreiung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a KFG 1967.
+(3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes beim Finanzamt Österreich gestellt werden.
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR40218518","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -154,17 +155,17 @@ Die Behinderung ist durch die Eintragung der Unzumutbarkeit der Benützung öffe
 - – durch einen befugten Fahrzeughändler nachweislich ins Ausland verbracht oder geliefert
 - – nach Beendigung der gewerblichen Vermietung im Inland durch den Vermieter nachweislich ins Ausland verbracht oder geliefert,
 dann wird auf Antrag die Abgabe vom nachweisbaren gemeinen Wert zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland vergütet, wenn die Fahrgestellnummer (die Fahrzeugidentifizierungsnummer) bekanntgegeben wird und wenn das Fahrzeug im Zeitpunkt des Antrages in der Genehmigungsdatenbank gemäß § 30a KFG 1967 gesperrt und nicht im Inland zum Verkehr zugelassen ist. Die Höhe der Vergütung ist mit dem Betrag der tatsächlich für das Fahrzeug entrichteten Normverbrauchsabgabe begrenzt.
-(2) Zuständig für die Vergütung ist jenes Finanzamt, das für die Erhebung der Umsatzsteuer des Antragstellers zuständig ist oder wäre.
-(3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes gestellt werden.
+(2) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes beim Finanzamt Österreich gestellt werden.
+(Anm.: Abs. 3 aufgehoben durch Art. 62 Z 3, BGBl. I Nr. 104/2019)
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40218519","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Mitwirkung anderer Behörden**
-§ 13. (1) Bei der Zulassung zum Verkehr im Inland hat die Zulassungsstelle zu überprüfen, ob gegen die Zulassung steuerliche Bedenken bestehen. Liegen derartige steuerliche Bedenken vor, so hat der Zulassungswerber gegenüber dem Finanzamt nachzuweisen, dass die Normverbrauchsabgabe entrichtet worden ist und keine Vergütung gemäß § 12 oder § 12a stattgefunden hat.
-(2) Kann der Zulassungswerber die steuerlichen Bedenken nicht ausräumen, so hat er den Betrag in Höhe der voraussichtlichen Normverbrauchsabgabe zu entrichten. Wird das Fahrzeug nicht im Inland zum Verkehr zugelassen, so ist die entrichtete Normverbrauchsabgabe vom Finanzamt zu erstatten.
+§ 13. (1) Bei der Zulassung zum Verkehr im Inland hat die Zulassungsstelle zu überprüfen, ob gegen die Zulassung steuerliche Bedenken bestehen. Liegen derartige steuerliche Bedenken vor, so hat der Zulassungswerber nachzuweisen, dass die Normverbrauchsabgabe entrichtet worden ist und keine Vergütung gemäß § 12 oder § 12a stattgefunden hat.
+(2) Kann der Zulassungswerber die steuerlichen Bedenken nicht ausräumen, so hat er den Betrag in Höhe der voraussichtlichen Normverbrauchsabgabe zu entrichten. Wird das Fahrzeug nicht im Inland zum Verkehr zugelassen, so ist die entrichtete Normverbrauchsabgabe zu erstatten.
 Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vorgenommen werden, wenn eine Bescheinigung des Bundesministeriums für europäische und internationale Angelegenheiten vorliegt, dass das Kraftfahrzeug von der Normverbrauchsabgabe befreit ist.
-(3) Die Abgabenbehörden sind berechtigt zu überprüfen, ob für im Inland nicht zugelassene Fahrzeuge die Steuerpflicht gemäß § 1 Z 3 entstanden ist. Soweit Organe der Zollbehörden Maßnahmen im Sinne dieses Absatzes setzen, ist ihr Handeln dem zuständigen Finanzamt zuzurechnen.
+(3) Das Finanzamt Österreich ist berechtigt zu überprüfen, ob für im Inland nicht zugelassene Kraftfahrzeuge die Steuerpflicht gemäß § 1 Z 3 entstanden ist. Soweit Organe des Zollamts Österreich oder des Amts für Betrugsbekämpfung Maßnahmen im Sinne dieses Absatzes setzen, ist ihr Handeln dem Finanzamt Österreich zuzurechnen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12051122","since":"1991-12-31"} -->
@@ -193,6 +194,11 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 (15) § 6 und § 8 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 sind auf Vorgänge nach dem 28. Februar 2014 anzuwenden. § 6a und § 8 Abs. 4 treten mit Ablauf des 28. Februar 2014 außer Kraft. Bei Fahrzeugen, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 16. Februar 2014 abgeschlossen wurde und deren Lieferung gemäß § 1 Z 1 oder 2 vor dem 1. Oktober 2014 erfolgt, kann die bis zum 28. Februar 2014 geltende Rechtslage angewendet werden.
 (16) § 12a Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015, ist auf Vorgänge nach dem 31. Dezember 2015 anzuwenden.
 (17) § 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2017, tritt im Zeitpunkt des Inkrafttretens der betreffenden Vorschriften der Europäischen Union über die Einreihung der dort beschriebenen Fahrzeuge in die Kombinierte Nomenklatur in Kraft (Anm.: mit 28.7.2017 in Kraft getreten, vgl. Durchführungsverordnung (EU) 2017/1233, ABl. L 177 vom 8.7.2017, S. 26 ).
+(18) § 11, § 12 Abs. 2 und Abs. 3, § 12a Abs. 2 samt Entfall des Abs. 3 und § 13 Abs. 1 bis Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, sind auf Vorgänge nach dem 30. Juni 2020 anzuwenden.
+(19) § 6 Abs. 1 bis 5 und § 16 erster Satz, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019, sind auf Vorgänge nach dem 31. Dezember 2019 anzuwenden.
+(20) § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2017 ist auch nach dem 31. Dezember 2019 weiterhin auf Kraftfahrzeuge anzuwenden, die im übrigen Unionsgebiet vor dem 1. Jänner 2020 zugelassen waren. Dies gilt weiters für Vorgänge gemäß § 1 Z 4 betreffend Kraftfahrzeuge, die bereits vor dem 1. Jänner 2020 im Inland zugelassen waren, aber nicht der Normverbrauchsabgabe unterlagen oder befreit waren.
+(21) Auf Kraftfahrzeuge, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 1. Dezember 2019 abgeschlossen wurde und deren Lieferung gemäß § 1 Z 1 oder deren innergemeinschaftlicher Erwerb gemäß § 1 Z 2 vor dem 1. Juni 2020 erfolgt, kann die bis zum 31. Dezember 2019 geltende Rechtslage angewendet werden.
+(22) Auf Kraftfahrzeuge, deren CO2-Emissionen auch nach dem 31. Dezember 2019 ausschließlich nach dem Neuen Europäischen Fahrzyklus („NEFZ“) gemäß der Verordnung (EG) Nr. 692/2008 zur Durchführung und Änderung der Verordnung (EG) Nr. 715/2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge, ABl. Nr. L 199 vom 28.07.2008, S. 1 ermittelt wurden und für die eine Ausnahmegenehmigung für Fahrzeuge einer auslaufenden Serie im Sinne des Art. 27 der Richtlinie 2007/46/EG erteilt wurde, findet § 6 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2017 weiterhin Anwendung.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40218525","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
