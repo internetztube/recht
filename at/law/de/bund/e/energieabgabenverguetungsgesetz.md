@@ -13,7 +13,7 @@ language_status: "official"
 # Energieabgabenvergütungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40054351","since":"2004-07-31","amended_by":"BGBl. I Nr. 92/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40218256","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 1. (1) Die entrichteten Energieabgaben auf die in Abs. 3 genannten Energieträger sind für ein Kalenderjahr (Wirtschaftsjahr) auf Antrag insoweit zu vergüten, als sie (insgesamt) 0,5 % des Unterschiedsbetrages zwischen
 - 1. Umsätzen im Sinne des § 1 Abs. 1 Z 1 und 2 des Umsatzsteuergesetzes 1994 und
@@ -22,25 +22,27 @@ language_status: "official"
 (2) 1. Als Umsätze im Sinne von Abs. 1 Z 2 gelten auch Umsätze, die, wären sie im Inland erbracht worden, Umsätze im Sinne des § 1 Abs. 1 Z 1 und 2 des Umsatzsteuergesetzes 1994 wären und im Zusammenhang mit steuerbaren Umsätzen stehen.
 2. Nicht als Umsätze im Sinne von Abs. 1 Z 2 gelten Umsätze aus der Gestellung von Arbeitskräften.
 (3) In die Energieabgabenvergütung sind folgende Energieträger einzubeziehen:
-- – elektrische Energie im Sinne des Elektrizitätsabgabegesetzes (Position 2716 der Kombinierten Nomenklatur)
-- – Erdgas im Sinne des Erdgasabgabegesetzes (Unterposition 2711 21 00 der Kombinierten Nomenklatur)
-- – Kohle im Sinne des Kohleabgabegesetzes (Positionen 2701, 2702, 2704, 2713 und 2714 der Kombinierten Nomenklatur)
-- – Mineralöle im Sinne des Mineralölsteuergesetzes:
-Heizöl Extraleicht (gekennzeichnetes Gasöl Unterpositionen 2710 19 41, 2710 19 45, 2710 19 49 der Kombinierten Nomenklatur) Heizöl leicht, mittel, schwer (Unterpositionen 2710 19 61, 2710 19 63, 2710 19 65, 2710 19 69 der Kombinierten Nomenklatur) Flüssiggas (Unterpositionen 2711 12, 2711 13, 2711 14, 2711 19 der Kombinierten Nomenklatur)
+- 1. elektrische Energie im Sinne des Elektrizitätsabgabegesetzes (Position 2716 der Kombinierten Nomenklatur);
+- 2. Erdgas nach § 2 Abs. 1 Z 1 des Erdgasabgabegesetzes (Unterposition 2711 21 00 der Kombinierten Nomenklatur);
+- 3. Kohle im Sinne des Kohleabgabegesetzes (Positionen 2701, 2702, 2704, 2713 und 2714 der Kombinierten Nomenklatur);
+- 4. Mineralöle im Sinne des Mineralölsteuergesetzes 1995
+  - a) Heizöl Extraleicht (gekennzeichnetes Gasöl Unterpositionen 2710 19 43 bis 2710 19 48 und 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur)
+  - b) Heizöl leicht, mittel, schwer (Unterpositionen 2710 19 62 bis 2710 19 68 und 2710 20 31 bis 2710 20 39 der Kombinierten Nomenklatur)
+  - c) Flüssiggas (Unterpositionen 2711 12, 2711 13, 2711 14, 2711 19 der Kombinierten Nomenklatur).
 (4) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 (ABl. EG Nr. L 256 S. 1) in der jeweils geltenden Fassung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40124267","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40218257","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 2. (1) Ein Anspruch auf Vergütung besteht nur für Betriebe, deren Schwerpunkt nachweislich in der Herstellung körperlicher Wirtschaftsgüter besteht und soweit sie nicht die in § 1 Abs. 3 genannten Energieträger oder Wärme (Dampf oder Warmwasser), die aus den in § 1 Abs. 3 genannten Energieträgern erzeugt wurde, liefern.
 (2) 1. Über Antrag des Vergütungsberechtigten wird je Kalenderjahr (Wirtschftsjahr (Anm.: richtig: Wirtschaftsjahr)) der Betrag vergütet, der den in § 1 genannten Anteil am Nettoproduktionswert übersteigt. Der Antrag hat die im Betrieb verbrauchte Menge an den in § 1 Abs. 3 genannten Energieträgern und die in § 1 genannten Beträge zu enthalten. Er ist spätestens bis zum Ablauf von fünf Jahren ab Vorliegen der Voraussetzungen für die Vergütung zu stellen. Der Antrag gilt als Steuererklärung. Der Antrag ist mit Bescheid zu erledigen und hat den Vergütungsbetrag in einer Summe auszuweisen.
 - 2. Bei der Berechnung des Vergütungsbetrages gilt entweder die Grenze von 0,5 % des Nettoproduktionswertes oder die folgenden Selbstbehalte, wobei der niedrigere Betrag gutgeschrieben wird:
-  - – für elektrische Energie 0,0005 €/kWh
-  - – für Erdgas der Unterposition 2711 21 00 der Kombinierten Nomenklatur 0,00598 €/Normkubikmeter
-  - – für Kohle der Positionen 2701, 2702, 2704, 2713 und 2714 der Kombinierten Nomenklatur 0,15 €/Gigajoule
-  - – für Heizöl Extraleicht (gekennzeichnetes Gasöl Unterpositionen 2710 19 41, 2710 19 45, 2710 19 49 der Kombinierten Nomenklatur) 21 €/1000 Liter
-  - – für Heizöl leicht, mittel, schwer (Unterpositionen 2710 19 61, 2710 19 63, 2710 19 65, 2710 19 69 der Kombinierten Nomenklatur) 15 €/1000 kg
-  - – für Flüssiggas (Unterpositionen 2711 12, 2711 13, 2711 14, 2711 19 der Kombinierten Nomenklatur) 7,5 €/1000 kg.
+  - a) für elektrische Energie nach § 1 Abs. 3 Z 1 0,0005 €/kWh;
+  - b) für Erdgas nach § 1 Abs. 3 Z 2 0,00598 €/Normkubikmeter;
+  - c) für Kohle nach § 1 Abs. 3 Z 3 0,15 €/Gigajoule;
+  - d) für Heizöl Extraleicht nach § 1 Abs. 3 Z 4 lit. a ( 21 €/1000 Liter;
+  - e) für Heizöl leicht, mittel, schwer nach § 1 Abs. 3 Z 4 lit. b 15 €/1000 kg;
+  - f) für Flüssiggas nach § 1 Abs. 3 Z 4 lit. c 7,5 €/1000 kg.
 Der Vergütungsbetrag wird abzüglich eines allgemeinen Selbstbehaltes von 400 € gutgeschrieben.
 - 3. Betriebe, die im vorangegangenen Kalenderjahr (Wirtschaftsjahr) einen Anspruch auf Energieabgabenvergütung geltend gemacht haben, können nach Ablauf von sechs Monaten nach Beginn des folgenden Kalenderjahres (Wirtschaftsjahres) einen Antrag auf Vergütung von 5 % der Vergütungssumme des vorangegangenen Kalenderjahres (Wirtschaftsjahres) stellen. Der entsprechende Betrag wird bei der Vergütung für das gesamte Kalenderjahr (Wirtschaftsjahr) abgezogen.
 (3) Ein Anspruch auf Vergütung besteht auch insoweit, als für einen Produktionsprozess Wärme (bzw. Dampf oder Warmwasser) bezogen wird und die Erzeugung dieser Wärme (bzw. des Dampfes oder des Warmwassers) aus den in § 1 Abs. 3 genannten Energieträgern erfolgt und die verwendete Menge an den in § 1 Abs. 3 genannten Energieträgern vom Lieferer der Wärme (bzw. des Dampfes oder des Warmwassers) dem Empfänger mitgeteilt wird.
@@ -54,7 +56,7 @@ Der Vergütungsbetrag wird abzüglich eines allgemeinen Selbstbehaltes von 400 �
 - 2. insoweit Anspruch auf Vergütung der Erdgasabgabe gemäß § 3 Abs. 2 des Erdgasabgabegesetzes, auf Vergütung der Kohleabgabe gemäß § 3 Abs. 2 des Kohleabgabegesetzes oder auf Vergütung der Mineralölsteuer nach dem Mineralölsteuergesetz 1995 besteht oder der Energieträger als Treibstoff verwendet wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40124269","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40218258","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 4. (1) Dieses Bundesgesetz tritt mit dem Inkrafttreten des Erdgasabgabegesetzes und des Elektrizitätsabgabegesetzes in Kraft.
 § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001 tritt mit 1. Jänner 2002 in Kraft. § 2 Abs. 1 und § 3 Z 1 in der Fassung des BGBl. I Nr. 158/2002 ist auf Sachverhalte anzuwenden, die nach dem 31. Dezember 2001 und vor dem 1. Jänner 2003 stattfinden.
@@ -66,6 +68,9 @@ Neben dem Selbstbehalt gemäß § 2 Abs. 2 wird ein Anteil von 0,00872 €/m3 ve
 (6) Für Betriebe, deren Schwerpunkt in der Herstellung körperlicher Wirtschaftsgüter besteht, gilt für die Jahre 2002 und 2003 folgende Regelung:
 Neben dem Selbstbehalt gemäß § 2 Abs. 2 wird ein Anteil von 0,00717 €/m3 verbrauchtes Erdgas bzw. von 0,0006 €/kWh verbrauchte elektrische Energie nicht vergütet.
 (7) Die §§ 2 und 3, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, sind vorbehaltlich der Genehmigung durch die Europäische Kommission auf Vergütungsanträge anzuwenden, die sich auf einen Zeitraum nach dem 31. Dezember 2010 beziehen.
+(8) § 1 Abs. 3 Z 2 und § 2 Abs. 2 Z 2 lit. b, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019, finden ab dem Zeitpunkt Anwendung, zu dem § 2 Abs. 1 Z 1 Erdgasabgabegesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 anwendbar ist. (Anm. 1) Der Bundesminister für Finanzen hat eine Verschiebung dieses Zeitpunktes im Bundesgesetzblatt kund zu machen. In diesem Fall sind die genannten Bestimmungen am ersten Tag des zweitfolgenden Monats nach der Erfüllung EU-rechtlicher Verpflichtungen anzuwenden und auch dieser Zeitpunkt durch den Bundesminister für Finanzen im Bundesgesetzblatt kund zu machen.
+(______________________
+Anm. 1: Der Zeitpunkt der Anwendung von § 1 Abs. 3 Z 2 und § 2 Abs. 2 Z 2 lit. b in der Fassung des Steuerreformgesetzes 2020, BGBl. I Nr. 103/2019, wird infolge der Verschiebung der Anwendbarkeit von § 2 Abs. 1 Z 1 Erdgasabgabegesetz verschoben. Die Erdgas betreffenden Regelungen in § 1 Abs. 3 und § 2 Abs. 2 Z 2 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2017, bleiben vorerst anwendbar, (vgl. BGBl. II Nr. 440/2019).)
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40196818","since":"2017-09-16"} -->
