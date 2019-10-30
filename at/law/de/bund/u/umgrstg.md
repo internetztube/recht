@@ -94,15 +94,14 @@ in der Zeit zwischen dem Verschmelzungsstichtag und dem Tag des Abschlusses des 
 - 2. Geht durch eine Verschmelzung im Sinne des § 1 Abs. 1 die Eigenschaft einer Beteiligung als internationale Schachtelbeteiligung unter, gilt, soweit für sie keine Option zugunsten der Steuerwirksamkeit erklärt worden ist, der höhere Teilwert zum Verschmelzungsstichtag, abzüglich auf Grund einer Umgründung nach diesem Bundesgesetz von § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 ausgenommener Beträge, als Buchwert.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40173857","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40218440","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Sonstige Rechtsfolgen der Verschmelzung**
 § 6. (1) Die übertragende Körperschaft bleibt bis zu ihrem Erlöschen Arbeitgeber im Sinne des § 47 des Einkommensteuergesetzes 1988. Dies gilt auch für die Beurteilung von Tätigkeitsvergütungen als solche im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
 (2) Entsprechen die Beteiligungsverhältnisse nach der Verschmelzung nicht den Wertverhältnissen, gilt der Unterschiedsbetrag, wenn der Wertausgleich nicht auf andere Weise erfolgt, als unentgeltlich zugewendet. Die Wertverhältnisse sind im Zweifel durch das Gutachten eines Sachverständigen nachzuweisen.
 (3) Die Annahme eines Abfindungsangebotes gilt als Anteilsveräußerung. Beim Erwerber gilt der Beginn des dem Verschmelzungsstichtag folgenden Tages als Anschaffungstag der Anteile.
 (4) Verschmelzungen nach § 1 gelten nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1994; die übernehmende Körperschaft tritt für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung der übertragenden Körperschaft ein.
-(5) Verschmelzungen nach § 1 sind von den Kapitalverkehrsteuern befreit wenn die übertragende Körperschaft am Tag der Anmeldung des Verschmelzungsbeschlusses zur Eintragung in das Firmenbuch länger als zwei Jahre besteht.
-(6) Werden auf Grund einer Verschmelzung nach § 1 Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer gemäß § 4 in Verbindung mit § 7 des Grunderwerbsteuergesetzes 1987 zu berechnen.
+(5) Werden auf Grund einer Verschmelzung nach § 1 Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer gemäß § 4 in Verbindung mit § 7 des Grunderwerbsteuergesetzes 1987 zu berechnen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40205143","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
@@ -178,14 +177,13 @@ erworben worden sind, sofern die Verluste nicht erst in Wirtschaftsjahren entsta
 - 3. § 4 Z 2 ist auf Verluste der übertragenden und der übernehmenden Körperschaft anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40173859","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40218441","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Sonstige Rechtsfolgen der Umwandlung**
 § 11. (1) Die übertragende Körperschaft bleibt bis zu ihrem Erlöschen Arbeitgeber im Sinne des § 47 des Einkommensteuergesetzes 1988. Dies gilt auch für die Beurteilung von Tätigkeitsvergütungen als solche im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
 (2) Die Anteile abfindungsberechtigter Anteilsinhaber gelten am Tag der Eintragung des Umwandlungsbeschlusses in das Firmenbuch als veräußert.
 (3) Umwandlungen nach § 7 gelten nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1994; die Rechtsnachfolger treten für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung der übertragenden Körperschaft ein.
-(4) Umwandlungen nach § 7 sind von den Kapitalverkehrsteuern befreit, wenn die übertragende Körperschaft am Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch länger als zwei Jahre besteht.
-(5) Werden auf Grund einer Umwandlung nach § 7 Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer gemäß § 4 in Verbindung mit § 7 des Grunderwerbsteuergesetzes 1987 zu berechnen.
+(4) Werden auf Grund einer Umwandlung nach § 7 Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer gemäß § 4 in Verbindung mit § 7 des Grunderwerbsteuergesetzes 1987 zu berechnen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40143786","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
@@ -230,16 +228,17 @@ vorzunehmen. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist,
 § 15. Bei der Einbringung von Betrieben, Teilbetrieben, Mitunternehmeranteilen und zu einem Betriebsvermögen gehörenden Kapitalanteilen ist zum Einbringungsstichtag eine Einbringungsbilanz aufzustellen, in der das einzubringende Vermögen nach Maßgabe des § 16 und das sich daraus ergebende Einbringungskapital darzustellen ist. Die Einbringungsbilanz ist dem für die übernehmende Körperschaft zuständigen Finanzamt vorzulegen. Die Einbringungsbilanz kann entfallen, wenn die steuerlich maßgebenden Werte und das Einbringungskapital im Einbringungsvertrag beschrieben werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40205139","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40218442","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Bewertung von Betriebsvermögen**
-§ 16. (1) Der Einbringende hat das in § 15 genannte Vermögen in der Einbringungsbilanz (oder im Einbringungsvertrag) und einzubringende Kapitalanteile im Einbringungsvertrag mit den in § 14 Abs. 1 genannten Werten anzusetzen (Buchwerteinbringung). Soweit im Rahmen der Einbringung in eine inländische oder ausländische Körperschaft das Besteuerungsrecht der Republik Österreich eingeschränkt wird, sind die nach § 6 Z 6 lit. a des Einkommensteuergesetzes 1988 maßgebenden Werte anzusetzen, wobei § 6 Z 6 lit. c bis e des Einkommensteuergesetzes 1988 sinngemäß anzuwenden sind. Dabei sind offene Raten auch dann fällig zu stellen, wenn in weiterer Folge die Gegenleistung durch den Einbringenden veräußert wird oder auf sonstige Art ausscheidet. Bei teilweiser Einschränkung des Besteuerungsrechtes der Republik Österreich ist auf den nach dem zweiten Satz ermittelten Gewinn der besondere Steuersatz gemäß § 27a Abs. 1 Z 2 des Einkommensteuergesetzes 1988 anzuwenden. Dabei sind offene Raten nur dann fällig zu stellen, wenn in weiterer Folge die Gegenleistung durch den Einbringenden veräußert wird oder auf sonstige Art ausscheidet.
-(1a) Abweichend von Abs. 1 gilt bei Einbringung von Kapitalanteilen im Sinne des § 12 Abs. 2 Z 3 durch eine unbeschränkt steuerpflichtige Kapitalgesellschaft oder Erwerbs- und Wirtschaftsgenossenschaft in eine in der Anlage genannte Gesellschaft eines Mitgliedstaates der Europäischen Union, wenn dem Einbringenden eine Gegenleistung gewährt wird, Folgendes:
+§ 16. (1) Der Einbringende hat das in § 15 genannte Vermögen in der Einbringungsbilanz (oder im Einbringungsvertrag) und einzubringende Kapitalanteile im Einbringungsvertrag mit den in § 14 Abs. 1 genannten Werten anzusetzen (Buchwerteinbringung). Soweit im Rahmen der Einbringung in eine inländische oder ausländische Körperschaft das Besteuerungsrecht der Republik Österreich ganz oder teilweise eingeschränkt wird, sind die nach § 6 Z 6 lit. a des Einkommensteuergesetzes 1988 maßgebenden Werte anzusetzen, wobei § 6 Z 6 lit. c bis e des Einkommensteuergesetzes 1988 sinngemäß anzuwenden sind. Dabei sind offene Raten auch dann fällig zu stellen, wenn in weiterer Folge die Gegenleistung durch den Einbringenden veräußert wird oder auf sonstige Art ausscheidet. Bei teilweiser Einschränkung des Besteuerungsrechtes der Republik Österreich ist auf den nach dem zweiten Satz ermittelten Gewinn der besondere Steuersatz gemäß § 27a Abs. 1 Z 2 des Einkommensteuergesetzes 1988 anzuwenden. Dabei sind offene Raten nur dann fällig zu stellen, wenn in weiterer Folge die Gegenleistung durch den Einbringenden veräußert wird oder auf sonstige Art ausscheidet.
+(1a) Abweichend von Abs. 1 gilt bei Einbringung von Kapitalanteilen im Sinne des § 12 Abs. 2 Z 3 in eine in einem EU/EWR-Staat ansässige Gesellschaft, wenn dem Einbringenden eine Gegenleistung gewährt wird (Anteilstausch), Folgendes: (Anm. 1)
 - – Abs. 1 erster Satz ist anzuwenden.
 - – Entsteht durch die Einbringung eine internationale Schachtelbeteiligung im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 oder wird ihr Ausmaß durch neue Anteile oder durch Zurechnung zur bestehenden Beteiligung verändert, entsteht eine Steuerschuld hinsichtlich des Unterschiedsbetrages zwischen dem Buchwert und dem nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Wert zum Einbringungsstichtag, wenn die Kapitalanteile von der übernehmenden Gesellschaft in weiterer Folge veräußert werden oder sonst aus dem Betriebsvermögen ausscheiden. Dies gilt nicht, soweit die Anteile an der übernehmenden Körperschaft vor dem Entstehen der Abgabenschuld entgeltlich übertragen werden.
-- – Zwischen dem Einbringungsstichtag und der Veräußerung (Ausscheiden) eingetretene Wertminderungen sind höchstens im Ausmaß des Unterschiedsbetrages zu berücksichtigen.
+- – Zwischen dem Einbringungsstichtag und der Veräußerung (Ausscheiden) eingetretene Wertminderungen sind höchstens im Ausmaß des Unterschiedsbetrages zu berücksichtigen, soweit diese nicht in einem anderen Staat berücksichtigt werden.
+- – Bei einer natürlichen Person als Einbringendem sind § 17 Abs. 1 und Abs. 1a sinngemäß anzuwenden.
 (2) Ist beim Einbringenden das Besteuerungsrecht der Republik Österreich hinsichtlich der Gegenleistung (§ 19) eingeschränkt, gilt Folgendes:
-- 1. Wird das Besteuerungsrecht im Verhältnis zu anderen Mitgliedstaaten der Europäischen Union oder zu anderen Mitgliedstaaten des Europäischen Wirtschaftsraumes eingeschränkt, sind die Abs. 1, 1a und 3 anzuwenden.
+- 1. Wird das Besteuerungsrecht im Verhältnis zu anderen Mitgliedstaaten der Europäischen Union oder zu anderen Mitgliedstaaten des Europäischen Wirtschaftsraumes eingeschränkt, sind die Abs. 1, 1a und 3 anzuwenden. Dies gilt auch bei der Einbringung von inländischem Vermögen gemäß § 12 Abs. 2 Z 1 und 2 (Betriebe, Teilbetriebe und Mitunternehmeranteile) durch natürliche Personen, wenn lediglich das Besteuerungsrecht an der Gegenleistung und nicht am Vermögen eingeschränkt wird (teilweise Einschränkung).
 - 2. Wird das Besteuerungsrecht im Verhältnis zu anderen als in Z 1 angeführten Staaten eingeschränkt, sind für das inländische und das ausländische Vermögen die nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Werte anzusetzen.
 (3) Abweichend von Abs. 1 gilt bei der Einbringung von inländischem und ausländischem Vermögen folgendes:
 - 1. Alle unter Abs. 2 Z 1 fallende Personen können vorbehaltlich des Abs. 4 das inländische und das ausländische Vermögen mit dem nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Wert ansetzen, wenn die Einbringung im Ausland zur Gewinnverwirklichung führt und mit dem in Betracht kommenden ausländischen Staat ein Doppelbesteuerungsabkommen besteht, das dafür die Anrechnungsmethode vorsieht oder eine vergleichbare innerstaatliche Maßnahme zur Vermeidung der Doppelbesteuerung getroffen wurde.
@@ -260,12 +259,15 @@ Der sich ergebende Betrag gilt mit Ablauf des Einbringungsstichtages als entnomm
 - 5. Gewinnausschüttungen einbringender Körperschaften, Einlagen im Sinne des § 8 Abs. 1 des Körperschaftsteuergesetzes 1988 und die Einlagenrückzahlung im Sinne des § 4 Abs. 12 des Einkommensteuergesetzes 1988 in dem in Z 1 genannten Zeitraum können auf das einzubringende Vermögen bezogen werden.
 Bei einem bebauten Grundstück kann der Grund und Boden gemäß Z 3 oder 4 zurückbehalten werden, indem nur das Gebäude im Wege eines Baurechtes im Sinne des Baurechtsgesetzes auf die übernehmende Körperschaft übertragen wird. Dabei gilt die Übertragung des Gebäudes als im Zuge der Einbringung verwirklicht, wenn Baurechtsvertrag und Einbringungsvertrag aufeinander Bezug nehmen und das Gesuch auf Einverleibung des Baurechts im Rückwirkungszeitraum gestellt wird; das Baurecht muss in weiterer Folge tatsächlich eingetragen werden.
 (6) Abweichend von § 14 Abs. 1 kann bei der Einbringung von Vermögen im Sinne des § 12 Abs. 2 Z 1 und 2 der zum Betriebsvermögen gehörende Grund und Boden mit den nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Werten angesetzt werden, wenn im Falle einer Veräußerung am Einbringungsstichtag § 30 Abs. 4 des Einkommensteuergesetzes 1988 auf den Grund und Boden ganz oder eingeschränkt anwendbar wäre. Dies ist im Einbringungsvertrag festzuhalten.
+(_______________
+Anm. 1: Art. 3 Z 3 lit. a der Novelle BGBl. I Nr. 103/2019 lautet: „In Abs. 1a lautet der erste Satz: „Abweichend …, Folgendes:““. Offensichtlich soll nur der erste Teilsatz bis zum Doppelpunkt geändert werden und die darauffolgende Aufzählung unverändert bleiben (vgl. auch Textgegenüberstellung der Materialen S. 56).)
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40143788","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 17","id":"NOR40218443","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Bewertung der nicht zu einem inländischen Betriebsvermögen gehörenden Kapitalanteile**
 § 17. (1) Der Einbringende hat Kapitalanteile, die nicht zu einem Betriebsvermögen gehören, mit den nach § 27a Abs. 3 Z 2 des Einkommensteuergesetzes 1988 maßgebenden Anschaffungskosten anzusetzen. Die Bewertungsregeln des § 16 Abs. 1 zweiter Satz, Abs. 2 und 3 sind anzuwenden.
+(1a) Eine sich im Zuge eines Anteilstausches aus der Anwendung der Bewertungsregelungen des Abs. 1 oder in Verbindung mit § 16 Abs. 1 zweiter Satz ergebende Steuerschuld ist auf Antrag in der Einkommen- oder Körperschaftsteuererklärung des Einbringenden nicht festzusetzen, wobei § 27 Abs. 6 Z 1 lit. a bis c und § 27a Abs. 3 Z 1 lit. b letzter Satz des Einkommensteuergesetzes 1988 sinngemäß anzuwenden sind. Zu einer Festsetzung kommt es im Fall der tatsächlichen Veräußerung, des sonstigen Ausscheidens oder des steuerneutralen Untergangs der Gegenleistung (§ 19).
 (2) Abweichend von Abs. 1 gilt Folgendes:
 - 1. Kapitalanteile, bei denen am Einbringungsstichtag ein Besteuerungsrecht der Republik Österreich im Verhältnis zu anderen Staaten nicht besteht, sind mit dem gemeinen Wert anzusetzen, es sei denn, dass im Einbringungsvertrag der Ansatz der niedrigeren Anschaffungskosten bzw. Buchwerte festgelegt wird.
 - 2. Kapitalanteile, bei denen am Einbringungsstichtag ein Besteuerungsrecht der Republik Österreich auf Grund einer Ausnahme von der unbeschränkten Körperschaftsteuerpflicht nicht besteht, sind mit dem höheren gemeinen Wert anzusetzen.
@@ -317,7 +319,7 @@ abzuführen. Die Ausschüttungsfiktion nach dem ersten Satz entfällt, soweit An
 (3) Die in Abs. 1 und 2 genannten Anteile und Zuzahlungen müssen dem Einbringenden gewährt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40178806","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 20","id":"NOR40218444","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Die Anteile an der übernehmenden Körperschaft**
 § 20. (1) Neue Anteile gelten mit dem Beginn des dem Einbringungsstichtag folgenden Tages als angeschafft. Soweit eine Kapitalerhöhung nach § 19 nicht erfolgt, gilt die Gegenleistung mit Beginn des dem Einbringungsstichtag folgenden Tages als bewirkt.
@@ -326,10 +328,10 @@ abzuführen. Die Ausschüttungsfiktion nach dem ersten Satz entfällt, soweit An
 - 2. Kommt die Abfindung im Sinne des § 19 Abs. 2 Z 1 ausländischen Einbringenden zu, ist § 6 Z 6 des Einkommensteuergesetzes 1988 sinngemäß anzuwenden.
 - 3. Zuzahlungen im Sinne des § 19 Abs. 2 Z 3 kürzen beim Empfänger die Anschaffungskosten oder Buchwerte.
 - 4. Ausschüttungen im Sinne des § 18 Abs. 2 Z 1 erhöhen ab Eintritt der Fälligkeit die Anschaffungskosten oder Buchwerte.
-- 5. Kommt es in Fällen des § 16 Abs. 1 oder Abs. 2 Z 1 in der Fassung des Bundesgesetzes vor BGBl. I Nr. 163/2015 zur Festsetzung der Steuerschuld, erhöhen sich rückwirkend mit Beginn des dem Einbringungsstichtag folgenden Tages die Anschaffungskosten oder Buchwerte entsprechend.
+- 5. Kommt es in Fällen des § 16 Abs. 1 oder Abs. 2 Z 1 in der Fassung des Bundesgesetzes vor BGBl. I Nr. 163/2015 oder des § 17 Abs. 1a zur Festsetzung der Steuerschuld, erhöhen sich rückwirkend mit Beginn des dem Einbringungsstichtag folgenden Tages die Anschaffungskosten oder Buchwerte entsprechend.
 (3) Im Falle des § 19 Abs. 2 Z 2 sind bei den abtretenden Gesellschaftern die Anschaffungskosten oder der Buchwert der bisherigen Anteile weiterhin maßgebend. Bei von den Beteiligungsverhältnissen abweichenden Wertverhältnissen ist § 6 Abs. 2 anzuwenden.
 (4) Bei Vorliegen der Voraussetzung des § 19 Abs. 2 Z 5 gilt folgendes:
-- 1. Der nach den §§ 16 und 17 maßgebende Wert der Sacheinlage ist dem steuerlich maßgebenden Wert der bisherigen Anteile des Einbringenden an der übernehmenden Körperschaft zuzuschreiben oder von ihm abzuschreiben. Gehören die Anteile an der übernehmenden Körperschaft nicht zum Betriebsvermögen des Einbringenden, bleibt ein Buchgewinn oder Buchverlust bei der Gewinnermittlung außer Ansatz. Abs. 2 dritter und vierter Satz ist anzuwenden.
+- 1. Der nach den §§ 16 und 17 maßgebende Wert der Sacheinlage ist dem steuerlich maßgebenden Wert der bisherigen Anteile des Einbringenden an der übernehmenden Körperschaft zuzuschreiben oder von ihm abzuschreiben. Gehören die Anteile an der übernehmenden Körperschaft nicht zum Betriebsvermögen des Einbringenden, bleibt ein Buchgewinn oder Buchverlust bei der Gewinnermittlung außer Ansatz. Abs. 2 Z 4 und Z 5 ist anzuwenden.
 - 2. Besitzt die übernehmende Körperschaft alle Anteile an der einbringenden Körperschaft, ist § 3 Abs. 2 mit der Maßgabe anzuwenden, daß bei der Ermittlung des Buchgewinnes oder Buchverlustes der steuerlich maßgebende Buchwert der Anteile an der übertragenden Körperschaft in dem Verhältnis zu vermindern ist, in dem sich der Wert der übertragenden Körperschaft durch die Einbringung vermindert hat. § 3 Abs. 3 ist anzuwenden. Der bei der einbringenden Körperschaft entstehende Buchverlust oder Buchgewinn bleibt bei der Gewinnermittlung außer Ansatz.
 - 3. Unterbleibt die Gewährung von Anteilen, weil die Anteile an der einbringenden und der übernehmenden Körperschaft in einer Hand vereinigt sind, sind die steuerlich maßgebenden Anschaffungskosten oder Buchwerte der Anteile an der übertragenden Körperschaft in dem Ausmaß zu vermindern und im gleichen Ausmaß bei den Anteilen an der übernehmenden Körperschaft zuzuschreiben, in dem sich die Werte der Anteile durch die Einbringung verschieben. Der bei der einbringenden Körperschaft entstehende Buchgewinn oder Buchverlust bleibt bei der Gewinnermittlung außer Ansatz.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 112/2012)
@@ -350,13 +352,13 @@ abzuführen. Die Ausschüttungsfiktion nach dem ersten Satz entfällt, soweit An
 Dies gilt auch für Verluste gemäß § 23a des Einkommensteuergesetzes 1988, wobei die übernehmende Körperschaft für diese § 23a des Einkommensteuergesetzes 1988 sinngemäß weiter anzuwenden hat.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40173861","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 22","id":"NOR40218445","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Sonstige Rechtsfolgen der Einbringung**
 § 22. (1) Weichen die Beteiligungsverhältnisse nach der Einbringung von den Wertverhältnissen ab, ist § 6 Abs. 2 mit der Maßgabe anzuwenden, dass der Unterschiedsbetrag mit Beginn des dem Einbringungsstichtag folgenden Tages als unentgeltlich zugewendet gilt.
 (2) Entsteht auf Grund der Einbringung von Vermögen im Sinne des § 12 Abs. 2 durch einen Arbeitnehmer einer Körperschaft in diese als Gegenleistung eine wesentliche Beteiligung im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988, bleiben die Bezüge und Vorteile aus dem Dienstverhältnis abweichend von § 14 Abs. 2 bis zur Eintragung der Einbringung in das Firmenbuch, andernfalls bis zum Tag der Meldung im Sinne des § 13 Einkünfte aus nichtselbständiger Arbeit, soweit sie sich auf diese Zeit beziehen.
 (3) Einbringungen nach § 12 gelten nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1994; die übernehmende Körperschaft tritt für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung des Einbringenden ein.
-(4) Einbringungen nach § 12 und dafür gewährte Gegenleistungen nach § 19 sind von den Kapitalverkehrsteuern und von den Gebühren nach § 33 TP 21 des Gebührengesetzes 1957 befreit, wenn das zu übertragende Vermögen am Tag des Abschlusses des Einbringungsvertrages länger als zwei Jahre als Vermögen des Einbringenden besteht.
+(4) Einbringungen nach § 12 und dafür gewährte Gegenleistungen nach § 19 sind von den Gebühren nach § 33 TP 21 des Gebührengesetzes 1957 befreit, wenn das zu übertragende Vermögen am Tag des Abschlusses des Einbringungsvertrages länger als zwei Jahre als Vermögen des Einbringenden besteht.
 (5) Werden auf Grund einer Einbringung nach § 12 Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer gemäß § 4 in Verbindung mit § 7 des Grunderwerbsteuergesetzes 1987 zu berechnen.
 
 ## § 23
@@ -405,14 +407,14 @@ Dies gilt auch für Verluste gemäß § 23a des Einkommensteuergesetzes 1988, wo
 Dies gilt sinngemäß für nicht zum Betriebsvermögen gehörende Grundstücke, soweit auf diese § 6 Z 5 des Einkommensteuergesetzes 1988 angewendet wird.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40173863","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 26","id":"NOR40218446","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Sonstige Rechtsfolgen des Zusammenschlusses**
 § 26. (1) Es sind anzuwenden:
 - 1. § 6 Abs. 2 hinsichtlich einer im Zuge der Übertragung auftretenden Verschiebung der Beteiligungsverhältnisse mit der Maßgabe, dass der Unterschiedsbetrag mit Beginn des dem Zusammenschlussstichtag folgenden Tages als unentgeltlich zugewendet gilt.
 - 2. § 22 Abs. 3 hinsichtlich der Umsatzsteuer.
 (2) Nimmt ein Arbeitnehmer des zu übertragenden Betriebes am Zusammenschluß teil, bleiben die Bezüge und Vorteile aus diesem Dienstverhältnis abweichend von § 14 Abs. 2 bis zur Eintragung des Zusammenschlusses in das Firmenbuch, andernfalls bis zum Tag der Meldung im Sinne des § 24 Abs. 1 Einkünfte aus nichtselbständiger Arbeit, soweit sie sich auf diese Zeit beziehen.
-(3) Zusammenschlüsse nach § 23 sind hinsichtlich des übertragenen Vermögens (§ 23 Abs. 2) von den Kapitalverkehrsteuern und von den Gebühren nach § 33 TP 21 des Gebührengesetzes 1957 befreit, wenn das zu übertragene Vermögen am Tag des Abschlusses des Zusammenschlußvertrages länger als zwei Jahre als Vermögen des Übertragenden besteht.
+(3) Zusammenschlüsse nach § 23 sind hinsichtlich des übertragenen Vermögens (§ 23 Abs. 2) von den Gebühren nach § 33 TP 21 des Gebührengesetzes 1957 befreit, wenn das zu übertragene Vermögen am Tag des Abschlusses des Zusammenschlußvertrages länger als zwei Jahre als Vermögen des Übertragenden besteht.
 (4) Werden auf Grund eines Zusammenschlusses nach § 23 Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer gemäß § 4 in Verbindung mit § 7 des Grunderwerbsteuergesetzes 1987 zu berechnen.
 
 ## § 27
@@ -466,13 +468,13 @@ Dies gilt sinngemäß für nicht zum Betriebsvermögen gehörende Grundstücke, 
 - – Für Wertveränderungen nach dem Teilungsstichtag kann § 30 Abs. 4 des Einkommensteuergesetzes 1988 bei dem das Grundstück übernehmenden Nachfolgeunternehmer insoweit weiter angewendet werden, als ihm das Grundstück schon vor dem Teilungsstichtag zuzurechnen war; bei der Übertragung einer Mehrzahl von Grundstücken ist dabei eine verkehrswertmäßige Betrachtung anzuwenden. Darüber hinaus ist § 30 Abs. 4 des Einkommensteuergesetzes 1988 nicht anwendbar.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40173866","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 31","id":"NOR40218447","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Sonstige Rechtsfolgen der Realteilung**
 § 31. (1) Es sind anzuwenden:
 - 1. § 6 Abs. 2 hinsichtlich einer im Zuge der Teilung auftretenden Verschiebung im Verhältnis der zuzurechnenden Werte mit der Maßgabe, dass der Unterschiedsbetrag mit Beginn des dem Teilungsstichtag folgenden Tages als unentgeltlich zugewendet gilt.
 - 2. § 22 Abs. 3 hinsichtlich der Umsatzsteuer.
-(2) Realteilungen nach § 27 sind von den Kapitalverkehrsteuern und von den Gebühren nach § 33 TP 21 des Gebührengesetzes 1957 befreit, wenn das zu teilende Vermögen am Tag des Abschlusses des Teilungsvertrages länger als zwei Jahre als Vermögen der zu teilenden Personengesellschaft besteht.
+(2) Realteilungen nach § 27 sind von den Gebühren nach § 33 TP 21 des Gebührengesetzes 1957 befreit, wenn das zu teilende Vermögen am Tag des Abschlusses des Teilungsvertrages länger als zwei Jahre als Vermögen der zu teilenden Personengesellschaft besteht.
 (3) Werden auf Grund einer Realteilung nach § 27 Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer gemäß § 4 in Verbindung mit § 7 des Grunderwerbsteuergesetzes 1987 zu berechnen, sofern diese Grundstücke nicht innerhalb der letzten drei Jahre Gegenstand eines nach diesem Bundesgesetz begünstigten Erwerbsvorganges waren.
 
 ## § 32
@@ -554,17 +556,14 @@ Bei Nominalwertspaltungen im Sinne des § 2 Abs. 2 GenSpaltG ist für die Versch
 (4) Zuzahlungen von Anteilsinhabern sind nicht wesentlich, wenn sie ein Drittel des gemeinen Wertes der in Anteilen empfangenen Gegenleistung des Zahlungsempfängers nicht übersteigen. Abweichend von Abs. 2 gilt in diesem Fall die Zahlung beim Empfänger als Veräußerungsentgelt und beim Leistenden als Anschaffung.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40208441","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
+<!-- {"label":"§ 38","id":"NOR40218448","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Sonstige Rechtsfolgen der Spaltung**
 § 38. (1) Die spaltende Körperschaft bleibt bis zur Eintragung der Spaltung in das Firmenbuch Arbeitgeber im Sinne des § 47 des Einkommensteuergesetzes 1988. Dies gilt auch für die Beurteilung von Tätigkeitsvergütungen als solche im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
 (2) Die Annahme eines Barabfindungsangebotes (§ 9 SpaltG) sowie die Auseinandersetzung anlässlich der Kündigung (§ 9 Abs. 1 Z 1 iVm § 10 Abs. 2 GenSpaltG) gelten als Anteilsveräußerung. Beim Erwerber gilt der Spaltungsstichtag als Anschaffungstag der Anteile.
 (3) Spaltungen gelten nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1994; neue oder übernehmende Körperschaften treten für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung der übertragenden Körperschaft ein.
 (4) Erfolgen die spaltungsplanmäßigen Anteilstauschvorgänge außerhalb des § 37 Abs. 2 nicht wertgleich, ist § 6 Abs. 2 anzuwenden.
-(5) Spaltungen nach § 32 sind von den Kapitalverkehrsteuern befreit, wenn
-- – bei Aufspaltungen die spaltende Körperschaft am Tag der Anmeldung der Spaltung zur Eintragung in das Firmenbuch länger als zwei Jahre besteht und
-- – bei Abspaltungen das zu übertragende Vermögen am Tag der Anmeldung der Spaltung zur Eintragung in das Firmenbuch länger als zwei Jahre als Vermögen der spaltenden Körperschaft besteht.
-(6) Werden auf Grund einer Spaltung im Sinne des § 32 Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer gemäß § 4 in Verbindung mit § 7 des Grunderwerbsteuergesetzes 1987 zu berechnen.
+(5) Werden auf Grund einer Spaltung im Sinne des § 32 Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer gemäß § 4 in Verbindung mit § 7 des Grunderwerbsteuergesetzes 1987 zu berechnen.
 
 ## § 38a
 <!-- {"label":"§ 38a","id":"NOR40143794","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
@@ -615,12 +614,12 @@ Die spaltende Körperschaft bringt Vermögen (§ 12 Abs. 2) in zwei oder mehrere
 (4) Die Durchführung der im Spaltungsvertrag festgelegten Tauschvorgänge ist dem für die Erhebung der Körperschaftsteuer der spaltenden Körperschaft zuständigen Finanzamt innerhalb eines Monats anzuzeigen.
 
 ## § 38f
-<!-- {"label":"§ 38f","id":"NOR12055779","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 38f","id":"NOR40218449","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Sonstige Rechtsfolgen der Spaltung**
 § 38f. (1) Erfolgen die spaltungsvertragsmäßigen Anteilstauschvorgänge außerhalb des § 38e Abs. 1 nicht wertgleich, ist § 6 Abs. 2 anzuwenden.
 (2) Spaltungen gelten nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1994; übernehmende Körperschaften treten für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung der übertragenden Körperschaft ein.
-(3) Ist der Anteilsinhaber am Tage des Abschlusses des Spaltungsvertrages an der spaltenden Körperschaft länger als zwei Jahre beteiligt, so ist eine Vermögensübertragung im Rahmen der Liquidation der spaltenden Körperschaft oder der Abspaltung oder ein Anteilstausch von den Kapitalverkehrsteuern und von den Gebühren nach § 33 TP 21 des Gebührengesetzes befreit.
+(3) Ist der Anteilsinhaber am Tage des Abschlusses des Spaltungsvertrages an der spaltenden Körperschaft länger als zwei Jahre beteiligt, so ist eine Vermögensübertragung im Rahmen der Liquidation der spaltenden Körperschaft oder der Abspaltung oder ein Anteilstausch von den Gebühren nach § 33 TP 21 des Gebührengesetzes befreit.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12055780","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
@@ -643,10 +642,10 @@ Die spaltende Körperschaft bringt Vermögen (§ 12 Abs. 2) in zwei oder mehrere
 § 41. Übernehmende Körperschaften, Personengesellschaften und Nachfolgeunternehmer treten hinsichtlich der lohnsteuerlichen Verhältnisse in die Rechtsstellung des bisherigen Arbeitgebers ein, soweit bei den übernommenen Arbeitnehmern auch arbeitsrechtlich die entsprechenden Folgerungen gezogen werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12052887","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 42","id":"NOR40218450","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Vertragsübernahme**
-§ 42. Rechtsgeschäfte, mit denen anläßlich eines gebühren- oder kapitalverkehrsteuerbegünstigten Vorganges nach Artikel III bis VI des ersten Hauptstückes eine Vertragsstellung übertragen wird (Vertragsübernahme), sind von den Stempel- und Rechtsgebühren befreit. Wird ein Darlehens- oder Kreditvertrag übertragen, bleibt der für den übertragenden Rechtsträger gebührenrechtlich maßgebende Zeitpunkt für Prolongationen durch den neuen Rechtsträger maßgeblich.
+§ 42. Rechtsgeschäfte, mit denen anläßlich eines gebührenbegünstigten Vorganges nach Artikel III bis VI des ersten Hauptstückes eine Vertragsstellung übertragen wird (Vertragsübernahme), sind von den Stempel- und Rechtsgebühren befreit.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12055781","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
@@ -709,7 +708,7 @@ Das Umgründungssteuergesetz, BGBl. Nr. 699/1991, zuletzt geändert durch das Bu
 - 3. Der 3. Teil Z 4 lit. a tritt mit 31. Dezember 2000 außer Kraft. Der nach Abzug der auf die Jahre bis einschließlich 2000 entfallenden Fünfzehntel verbleibende Restbetrag eines Firmenwertes auf Grund einer Umgründung auf einen Stichtag vor dem 1. Jänner 1996 kann vom anspruchsberechtigten Steuerpflichtigen in den nach dem 31. Dezember 2000 endenden Wirtschaftsjahren mit je einem Dreißigstel des Firmenwertes geltend gemacht werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40208442","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
+<!-- {"label":"Anl. 1","id":"NOR40219008","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **3. TEIL**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
