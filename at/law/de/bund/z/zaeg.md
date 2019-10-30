@@ -357,7 +357,7 @@ alle Auskünfte über die von ihnen gesetzten zahnärztlichen Maßnahmen zu erte
 (2) Sie haben anderen Angehörigen der Gesundheitsberufe, die die betroffenen Patienten/Patientinnen behandeln oder pflegen, die für die Behandlung und Pflege erforderlichen Auskünfte über Maßnahmen gemäß Abs. 1 zu erteilen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40203393","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40218022","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Verschwiegenheitspflicht**
 § 21. (1) Angehörige des zahnärztlichen Berufs, ihre Hilfspersonen sowie Studierende der Zahnmedizin sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufs bzw. im Rahmen ihrer praktischen Ausbildung anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
@@ -372,6 +372,24 @@ alle Auskünfte über die von ihnen gesetzten zahnärztlichen Maßnahmen zu erte
 - 1. Sozialversicherungsträger und Krankenfürsorgeanstalten in dem Umfang, als diese für den/die Empfänger/Empfängerin zur Wahrnehmung der ihm/ihr übertragenen Aufgaben eine wesentliche Voraussetzung bildet, sowie
 - 2. andere Angehörige von Gesundheitsberufen oder medizinische Einrichtungen, in deren Behandlung oder Pflege der/die Patient/Patientin steht, mit dessen/deren Einwilligung
 berechtigt.
+(6) Weiters besteht die Verschwiegenheitspflicht gemäß Abs. 1 nicht, soweit der/die Berufsangehörige
+- 1. der Anzeigepflicht gemäß § 21a oder
+- 2. der Mitteilungspflicht gemäß § 37 Bundes-Kinder- und Jugendhilfegesetz 2013 (B-KJHG 2013), BGBl. I Nr. 69/2013,
+nachkommt.
+
+## § 21a
+<!-- {"label":"§ 21a","id":"NOR40218024","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+
+**Anzeigepflicht**
+§ 21a. (1) Angehörige des zahnärztlichen Berufs sind zur Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft verpflichtet, wenn sich in Ausübung der beruflichen Tätigkeit der begründete Verdacht ergibt, dass durch eine gerichtlich strafbare Handlung
+- 1. der Tod, eine schwere Körperverletzung oder eine Vergewaltigung herbeigeführt wurde oder
+- 2. Kinder oder Jugendliche misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind oder
+- 3. nicht handlungs- oder entscheidungsfähige oder wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlose Volljährige misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind.
+(2) Eine Pflicht zur Anzeige nach Abs. 1 besteht nicht, wenn
+- 1. die Anzeige dem ausdrücklichen Willen des/der volljährigen handlungs- oder entscheidungsfähigen Patienten/Patientin widersprechen würde, sofern keine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 2. die Anzeige im konkreten Fall die berufliche Tätigkeit beeinträchtigen würde, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf, sofern nicht eine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 3. der/die Berufsangehörige, der/die seine/ihre berufliche Tätigkeit im Dienstverhältnis ausübt, eine entsprechende Meldung an den Dienstgeber erstattet hat und durch diesen eine Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft erfolgt ist.
+(3) Weiters kann in Fällen des Abs. 1 Z 2 die Anzeige unterbleiben, wenn sich der Verdacht gegen einen/eine Angehörigen/Angehörige (§ 72 Strafgesetzbuch – StGB, BGBl. Nr. 60/1974) richtet, sofern dies das Wohl des Kindes oder Jugendlichen erfordert und eine Mitteilung an die Kinder- und Jugendhilfeträger und gegebenenfalls eine Einbeziehung einer Kinderschutzeinrichtung an einer Krankenanstalt erfolgt.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40097417","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -1004,11 +1022,20 @@ erfolgen.
 (2) Eine freiberufliche Ausübung der Zahnärztlichen Assistenz ist nicht zulässig.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40135617","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 75","id":"NOR40218023","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Berufspflichten**
 § 75. (1) Angehörige der Zahnärztlichen Assistenz haben ihren Beruf ohne Unterschied der Person gewissenhaft auszuüben. Sie haben das Wohl und die Gesundheit der Patienten/Patientinnen unter Einhaltung der hiefür geltenden Vorschriften und nach Maßgabe der fachlichen und wissenschaftlichen Erkenntnisse und Erfahrungen zu wahren und sich berufsspezifisch regelmäßig fortzubilden. Jede eigenmächtige Heilbehandlung ist zu unterlassen.
-(2) Angehörige der Zahnärztlichen Assistenz sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet. § 21 Abs. 2 ist anzuwenden.
+(2) Angehörige der Zahnärztlichen Assistenz sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet. § 21 Abs. 2 ist anzuwenden. Weiters besteht die Verschwiegenheitspflicht nicht, soweit der/die Berufsangehörige der Anzeigepflicht gemäß Abs. 3 oder der Mitteilungspflicht gemäß § 37 Bundes-Kinder- und Jugendhilfegesetz 2013 (B-KJHG 2013), BGBl. I Nr. 69/2013, nachkommt.
+(3) Angehörige der Zahnärztlichen Assistenz sind zur Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft verpflichtet, wenn sich in Ausübung der beruflichen Tätigkeit der begründete Verdacht ergibt, dass durch eine gerichtlich strafbare Handlung
+- 1. der Tod, eine schwere Körperverletzung oder eine Vergewaltigung herbeigeführt wurde oder
+- 2. Kinder oder Jugendliche misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind oder
+- 3. nicht handlungs- oder entscheidungsfähige oder wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlose Volljährige misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind.
+(4) Eine Pflicht zur Anzeige nach Abs. 3 besteht nicht, wenn
+- 1. die Anzeige dem ausdrücklichen Willen des/der volljährigen handlungs- oder entscheidungsfähigen Patienten/Patientin widersprechen würde, sofern keine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 2. die Anzeige im konkreten Fall die berufliche Tätigkeit beeinträchtigen würde, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf, sofern nicht eine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 3. der/die Berufsangehörige eine entsprechende Meldung an den Dienstgeber erstattet hat und durch diesen eine Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft erfolgt ist.
+(5) Weiters kann in Fällen des Abs. 3 Z 2 die Anzeige unterbleiben, wenn sich der Verdacht gegen einen/eine Angehörigen/Angehörige (§ 72 Strafgesetzbuch – StGB, BGBl. Nr. 60/1974) richtet, sofern dies das Wohl des Kindes oder Jugendlichen erfordert und eine Mitteilung an die Kinder- und Jugendhilfeträger und gegebenenfalls eine Einbeziehung einer Kinderschutzeinrichtung an einer Krankenanstalt erfolgt.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40204917","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
