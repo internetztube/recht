@@ -86,8 +86,22 @@ unter Einhaltung der DSGVO und des DSG zu übermitteln.
 (2) Den betroffenen Patienten oder betreuten Personen sowie deren gesetzlichen Vertretern sind auf Verlangen Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz Kopien auszufolgen.
 (3) Die Aufzeichnungen gemäß Abs. 1 sind durch die Einrichtungen gemäß § 23 Abs. 1 mindestens zehn Jahre aufzubewahren.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40218018","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+
+**Anzeigepflicht**
+§ 5a. (1) Sanitäter sind zur Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft verpflichtet, wenn sich in Ausübung der beruflichen Tätigkeit der begründete Verdacht ergibt, dass durch eine gerichtlich strafbare Handlung
+- 1. der Tod, eine schwere Körperverletzung oder eine Vergewaltigung herbeigeführt wurde oder
+- 2. Kinder oder Jugendliche misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind oder
+- 3. nicht handlungs- oder entscheidungsfähige oder wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlose Volljährige misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind.
+(2) Eine Pflicht zur Anzeige nach Abs. 1 besteht nicht, wenn
+- 1. die Anzeige dem ausdrücklichen Willen des volljährigen handlungs- oder entscheidungsfähigen Patienten widersprechen würde, sofern keine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 2. die Anzeige im konkreten Fall die berufliche Tätigkeit beeinträchtigen würde, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf, sofern nicht eine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 3. der Sanitäter eine entsprechende Meldung an die Einrichtung gemäß § 23, in der er tätig ist, erstattet hat und durch diese eine Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft erfolgt ist.
+(3) Weiters kann in Fällen des Abs. 1 Z 2 die Anzeige unterbleiben, wenn sich der Verdacht gegen einen Angehörigen (§ 72 Strafgesetzbuch – StGB, BGBl. Nr. 60/1974) richtet, sofern dies das Wohl des Kindes oder Jugendlichen erfordert und eine Mitteilung an die Kinder- und Jugendhilfeträger und gegebenenfalls eine Einbeziehung einer Kinderschutzeinrichtung an einer Krankenanstalt erfolgt.
+
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40027447","since":"2002-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40218017","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Verschwiegenheitspflicht**
 § 6. (1) Sanitäter sind zur Verschwiegenheit über alle ihnen in Ausübung ihrer Tätigkeit anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
@@ -96,6 +110,10 @@ unter Einhaltung der DSGVO und des DSG zu übermitteln.
 - 2. Mitteilungen oder Befunde an die Sozialversicherungsträger und Krankenfürsorgeanstalten oder sonstige Kostenträger zur Wahrnehmung der diesen übertragenen Aufgaben erforderlich sind,
 - 3. der durch die Offenbarung des Geheimnisses Betroffene den Sanitäter von der Geheimhaltung entbunden hat oder
 - 4. die Offenbarung des Geheimnisses nach Art und Inhalt zum Schutz höherwertiger Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege unbedingt erforderlich ist.
+(3) Weiters besteht die Verschwiegenheitspflicht nicht, soweit der Sanitäter
+- 1. der Anzeigepflicht gemäß § 5a oder
+- 2. der Mitteilungspflicht gemäß § 37 Bundes-Kinder- und Jugendhilfegesetz 2013 (B-KJHG 2013), BGBl. I Nr. 69/2013,
+nachkommt.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40027448","since":"2002-07-01"} -->
