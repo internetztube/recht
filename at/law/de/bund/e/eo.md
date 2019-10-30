@@ -4760,6 +4760,12 @@ auf deren Ersuchen zur Wahrnehmung der ihnen gesetzlich zukommenden Aufgaben im 
 **Inkrafttreten des ZZRÄG 2019**
 § 449. § 41a, § 427 Abs. 1, § 428 Abs. 3 und 4, § 429 Abs. 2 und § 430 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2019 treten mit 1. Juni 2019 in Kraft. § 107a Abs. 2 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
+## § 450
+<!-- {"label":"§ 450","id":"NOR40217866","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+
+**Inkrafttreten und Übergangsbestimmungen zum Gewaltschutzgesetz 2019**
+§ 450. § 382b Abs. 2, § 382c Abs. 1, 3 und 4, § 382d Abs. 2, 4 und 5, § 382e Abs. 1 bis 3, § 382g Abs. 1 bis 3, § 391 Abs. 2, § 395 Abs. 3, §§ 399 und 399c in der Fassung des Gewaltschutzgesetzes 2019, BGBl. I Nr. 105/2019, treten mit 01.01.2020 in Kraft und sind anzuwenden, wenn der Antrag auf Erlassung oder – im Fall des § 399c – auf Anpassung der einstweiligen Verfügung nach dem 01.01.2020 bei Gericht einlangt.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
 

@@ -1422,7 +1422,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (3) Der Verpflichtete gemäß Abs. 2 hat die örtlich zuständige Sicherheitsbehörde zu informieren, sobald die Bildaufnahme an öffentlichen Orten dauerhaft beendet wird.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40206147","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 94","id":"NOR40217794","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1473,6 +1473,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (44) Die §§ 84 Abs. 1 und 93a samt Überschrift sowie der Eintrag im Inhaltsverzeichnis zu § 93a in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2018 treten mit 1. März 2019 in Kraft.
 (45) § 24 Abs. 1 Z 3 sowie § 57 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (46) Die §§ 36b samt Überschrift, 38 Abs. 1a, 54 Abs. 7a, 81 Abs. 1a, 84 Abs. 1, 91 Abs. 2 (Anm.: richtig: 91c Abs. 2) und 94 Abs. 44 sowie der Eintrag im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2018 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(47) Die §§ 22 Abs. 2, 35 Abs. 1 Z 8, 38a Abs. 1 bis 7 sowie Abs. 9 bis 12 samt Überschrift, 56 Abs. 1 Z 3 hinsichtlich der Interventionsstellen (§ 25 Abs. 3), Z 8 und 9, 58c Abs. 3, 84 Abs. 1, Abs. 1a, Abs. 1b Z 1 und 2 sowie Abs. 2 und 98 Abs. 2 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019 treten mit 1. Jänner 2020 in Kraft. Die §§ 25 Abs. 4, 38a Abs 8, 56 Abs. 1 Z 3 hinsichtlich der Gewaltpräventionszentren (§ 25 Abs. 4) und 84 Abs. 1b Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019 treten mit 1. Jänner 2021 in Kraft. § 97 Abs. 4 tritt mit Ablauf des 31. Dezember 2019 außer Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->

@@ -881,10 +881,10 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (3) Der Kinder- und Jugendhilfeträger hat Personen, die ein Kind pflegen und erziehen oder gesetzlich vertreten, über seine Vertretungstätigkeit bezüglich dieses Kindes Auskünfte zu erteilen, soweit das Wohl des Kindes hiedurch nicht gefährdet wird.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40193005","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 211","id":"NOR40217805","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 § 211. (1) Der Kinder- und Jugendhilfeträger hat die zur Wahrung des Wohles eines Minderjährigen erforderlichen gerichtlichen Verfügungen im Bereich der Obsorge zu beantragen. Bei Gefahr im Verzug kann er die erforderlichen Maßnahmen der Pflege und Erziehung vorläufig mit Wirksamkeit bis zur gerichtlichen Entscheidung selbst treffen; er hat diese Entscheidung unverzüglich, jedenfalls innerhalb von acht Tagen, zu beantragen. Im Umfang der getroffenen Maßnahmen ist der Kinder- und Jugendhilfeträger vorläufig mit der Obsorge betraut.
-(2) Eine einstweilige Verfügung nach den §§ 382b und 382e EO sowie deren Vollzug kann der Kinder- und Jugendhilfeträger als Vertreter des Minderjährigen beantragen, wenn der sonstige gesetzliche Vertreter einen erforderlichen Antrag nicht unverzüglich gestellt hat; § 208 Abs. 4 gilt hiefür entsprechend.
+(2) Eine einstweilige Verfügung nach den §§ 382b, 382e und 382g EO sowie deren Vollzug kann der Kinder- und Jugendhilfeträger als Vertreter des Minderjährigen beantragen, wenn der sonstige gesetzliche Vertreter einen erforderlichen Antrag nicht unverzüglich gestellt hat; § 208 Abs. 4 gilt hiefür entsprechend.
 
 ## § 212
 <!-- {"label":"§ 212","id":"NOR40193006","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -8327,7 +8327,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40216916","since":"2019-08-01","amended_by":"BGBl. I Nr. 74/2019"} -->
+<!-- {"label":"§ 1503","id":"NOR40217804","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8388,6 +8388,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 (11) §§ 165, 214, 249, 256 und 588 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
 (12) § 1320 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft. Die Bestimmung ist in dieser Fassung auf schädigende Ereignisse anzuwenden, die nach diesem Zeitpunkt eintreten. Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat dem Nationalrat drei Jahre nach dem Inkrafttreten dieser Regelung einen Bericht über deren Auswirkungen vorzulegen.
 (12) Die §§ 1154b Abs. 6 und 1164 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2019 treten mit 1. September 2019 in Kraft.
+(13) § 211 Abs. 2 in der Fassung des Gewaltschutzgesetzes 2019, BGBl. I Nr. 105/2019, tritt mit dem der Kundmachung folgenden Tag in Kraft. § 1494 Abs. 2 in der Fassung dieses Bundesgesetzes tritt mit 01.01.2020 in Kraft und ist auf alle Schadenersatzansprüche anzuwenden, die zu diesem Zeitpunkt noch nicht verjährt sind.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->
