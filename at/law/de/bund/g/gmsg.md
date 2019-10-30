@@ -1043,13 +1043,14 @@ macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 
 § 116. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40218550","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 117","id":"NOR40218769","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2016 in Kraft.
 (2) § 87 Z 7 lit. b und § 96 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft.
 (3) § 5 Abs. 1 in der Fassung des BGBl. I Nr. 62/2018 tritt mit 1. Jänner 2019 in Kraft.
 (4) § 4 Abs. 3, § 5 Abs. 2, § 11 Abs. 2, § 11 Abs. 3, § 15, § 22 Abs. 3 und § 111, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2019, treten mit 1. Jänner 2020 in Kraft.
+(5) § 3 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40189929","since":"2016-12-31"} -->

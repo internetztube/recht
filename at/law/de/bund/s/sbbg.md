@@ -165,9 +165,10 @@ Die Abgabenbehörden des Bundes haben die Ermittlungen hinsichtlich des Verdacht
 - 6. des § 9 der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40210101","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40217937","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2016 in Kraft.
 (2) Die Überschrift zu § 5, § 5 Abs. 3, 4, 6 und 7 sowie § 8 Abs. 10 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 12 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (3) Die §§ 3 Abs. 2 und 4 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
+(4) § 3 Abs. 2 Z 1, § 4 Abs. 3, § 5 Abs. 2 Z 5, § 6 Abs. 1 samt Überschrift, § 7, § 8 Abs. 2, Abs. 3 Z 2 und 3, Abs. 4, Abs. 7 bis 9, Abs. 11 und Abs. 12 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft. § 5 Abs. 2 Z 3 tritt mit Ablauf des 30. Juni 2020 außer Kraft.
