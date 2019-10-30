@@ -491,7 +491,7 @@ language_status: "official"
 (3) Tritt das jeweilige Ausführungsgesetz nach dem 31.12.2013 in Kraft, gebühren nur Zweckzuschüsse für das Jahr 2014.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40203026","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 47","id":"NOR40218042","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **3. Teil (Schlussbestimmungen)**
 **Inkrafttreten**
@@ -499,3 +499,4 @@ language_status: "official"
 (2) Das Jugendwohlfahrtsgesetz, BGBl. Nr. 161/1989, zuletzt geändert durch Bundesgesetz BGBl. I Nr. 47/2007 tritt mit Ablauf des 30. April 2013 außer Kraft.
 (3) Die Ausführungsgesetze der Länder sind innerhalb eines Jahres, gerechnet vom Tag des Inkrafttretens dieses Bundesgesetzes zu erlassen.
 (4) Das Inhaltsverzeichnis, § 8 samt Überschrift, § 9 Abs. 4 sowie § 40 samt Überschrift in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(5) § 37 Abs. 1a und 2 in der Fassung des BGBl. I Nr. 105/2019 treten mit 1. Jänner 2020 in Kraft.

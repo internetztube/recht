@@ -13,9 +13,9 @@ language_status: "official"
 # Erklärung von Verstößen gegen bestimmte einstweilige Verfügungen zum Schutz vor Gewalt und zum Schutz vor Eingriffen in die Privatsphäre zu Verwaltungsübertretungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40154263","since":"2013-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40217867","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
-**Strafbestimmung**
+**Strafbestimmung bei Zuwiderhandeln gegen einstweilige Verfügungen zum Schutz vor Gewalt und Eingriffen in die Privatsphäre sowie gegen Schutzmaßnahmen**
 § 1. (1) Wer einer in einer einstweiligen Verfügung nach §§ 382b, 382e Abs. 1 Z 1 und Z 2 erster Fall und § 382g Abs. 1 Z 1 und 3 des Gesetzes vom 27. Mai 1896 über das Exekutions- und Sicherungsverfahren (Exekutionsordnung – EO), RGBl. Nr. 79/1896, getroffenen Anordnung zuwiderhandelt, begeht, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 500 Euro, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen, zu bestrafen.
 (2) Von der Verhängung einer Strafe ist abzusehen, wenn auf Grund des Verstoßes gegen eine Anordnung im Sinne des Abs. 1 vom Exekutionsgericht anlässlich der Bewilligung einer Exekution gemäß § 355 EO bereits eine Strafe verhängt wurde.
 
@@ -27,7 +27,8 @@ language_status: "official"
 (2) Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Maßnahmen zur Verhinderung von Verwaltungsübertretungen oder zur Einleitung von Verwaltungsstrafverfahren zu setzen; sie schreiten hierbei als Organe der zuständigen Bezirksverwaltungsbehörde oder Landespolizeidirektion, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz ist, ein.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40154265","since":"2013-08-01"} -->
+<!-- {"label":"§ 3","id":"NOR40217868","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Inkrafttreten**
-§ 3. Die §§ 1 und 2 treten mit 1. September 2013 in Kraft.
+§ 3. (1) Die §§ 1 und 2 treten mit 1. September 2013 in Kraft.
+(2) § 1 Abs. 1 in der Fassung des Gewaltschutzgesetzes 2019, BGBl. I Nr. 105/2019, tritt mit 01.01.2020 in Kraft. Die Bestimmung ist in dieser Fassung auf strafbare Handlungen anzuwenden, die nach diesem Zeitpunkt begangen werden.
