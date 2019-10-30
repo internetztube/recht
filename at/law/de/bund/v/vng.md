@@ -348,7 +348,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) Das LMSVG und das Tierseuchengesetz (TSG), RGBl. Nr. 177/1909, werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40178853","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 26","id":"NOR40218009","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **In-Kraft-Treten und Vorbereitung der Vollziehung**
 § 26. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt in Kraft.
@@ -356,6 +356,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (2) Verordnungen auf Grund dieses Bundesgesetzes dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie treten jedoch frühestens mit den durchzuführenden Gesetzesbestimmungen in Kraft.
 (3) § 1 Abs. 2, § 2 Z 1, 2 und 5, § 3 samt Überschrift, § 4 Abs. 1, § 6 Abs. 4, § 8 Abs. 1 und 2, § 11 Abs. 2, § 11 Abs. 4, 5 und 6, § 15 Abs. 2 und 4, § 17a samt Überschrift, § 20 Abs. 9, § 21 Abs. 1 Z 1, § 22 samt Überschrift, § 28 Abs. 2, § 32 Z 4, die Einleitung zur Anlage sowie Teil I der Anlage in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (4) § 8 Abs. 2, § 9 Abs. 2 Z 1, § 13 Abs. 8, § 18 Abs. 2 und 3 (Anm.: richtig: § 18 Abs. 3 und 4) sowie § 20 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 treten mit 1. Mai 2016 in Kraft.
+(5) § 20 Abs. 3 Z 1 und Abs. 4 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40091154","since":"2007-10-02"} -->
