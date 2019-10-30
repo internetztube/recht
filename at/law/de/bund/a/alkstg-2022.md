@@ -1307,6 +1307,11 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 
 § 116i. § 1 Abs. 3 Z 2 bis Z 8 sowie Abs. 9, § 4 Abs. 4 Z 4 und Z 8, § 38 Abs. 3, § 39 Abs. 3, § 45 Abs. 1 und Abs. 3, § 46 Abs. 6, § 47 Abs. 1 und Abs. 2, § 48 einschließlich der Überschrift sowie § 86 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 treten mit 1. Mai 2016 in Kraft.
 
+## § 116j
+<!-- {"label":"§ 116j","id":"NOR40218964","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+
+§ 116j. § 1 Abs. 4, § 5 Abs. 1, § 6 Abs. 1, § 7 Abs. 1, Abs. 2 und Abs. 3, § 8 Abs. 3, § 10 Abs. 1, Abs. 2, Abs. 3, Abs. 3a und Abs. 5, § 11 Abs. 3 und Abs. 4, § 15 Abs. 1 und Abs. 3, § 16 Abs. 4, § 17 Abs. 2, Abs. 3, Abs. 6, Abs. 8 und Abs. 9, § 20 Abs. 3, § 21 Abs. 1, Abs. 3 und Abs. 4, § 22, § 23 Abs. 1, Abs. 2 und Abs. 3, § 24 Abs. 1, § 25 Abs. 2, § 26, § 28 Abs. 6, § 29 Abs. 3, § 30 Abs. 2, § 31 Abs. 5 und Abs. 6, § 32 Abs. 1, § 33 Abs. 1, Abs. 2 und Abs. 4, § 34, § 35 Abs. 1, § 36 Abs. 1, § 38 Abs. 4, § 39 Abs. 1, § 40 Abs. 4, § 41 Abs. 3, § 46 Abs. 5 und Abs. 6, § 49 Abs. 3 und Abs. 5, § 50 Abs. 2, § 52 Abs. 3, Abs. 4, Abs. 6, Abs. 7 und Abs. 9, § 53 Abs. 2 und Abs. 3, § 53a Abs. 3, § 54 Abs. 3 und Abs. 3a, § 60 Abs. 1, § 61 Abs. 1 und Abs. 5, § 62 Abs. 1, § 63, § 64, § 68 Abs. 2, § 69 Abs. 3, § 73 Abs. 1, § 74 Abs. 3, § 78 Abs. 3 und Abs. 5, § 80 Abs. 1, Abs. 2 und Abs. 3, § 81 Abs. 3, § 82 Abs. 1 und Abs. 2, § 83, § 84, § 85 Abs. 1, § 86 Abs. 2, § 88 Abs. 2 und § 90 Abs. 1 und Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft. § 41 Abs. 4, § 54 Abs. 6, § 86 Abs. 3 und § 115 Abs. 2 treten mit Ablauf des 30. Juni 2020 außer Kraft.
+
 ## § 116k
 <!-- {"label":"§ 116k","id":"NOR40218895","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
