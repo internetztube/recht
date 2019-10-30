@@ -2207,12 +2207,12 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 § 226. Werden neue Tatsachen und Beweismittel, die gegen die gerichtliche Zuständigkeit sprechen, während eines Rechtsmittelverfahrens beigebracht, so entscheidet das Rechtsmittelgericht endgültig, ob die gerichtliche Zuständigkeit zur Ahndung des Finanzvergehens gegeben sei.
 
 ## Art. 1 § 227
-<!-- {"label":"Art. 1 § 227","id":"NOR40144964","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 227","id":"NOR40218790","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Zu § 381.**
 § 227. (1) Zu den Kosten des Strafverfahrens gehören auch die Auslagen, die der Finanzstrafbehörde als Privatbeteiligtem oder Ankläger an Stelle der Staatsanwaltschaft erwachsen; sie fallen nicht unter die Pauschalkosten.
 (2) Die Kosten, die den Finanzstrafbehörden, den Zollämtern und ihren Organen im Dienste der Strafjustiz erwachsen, sind bei der Bestimmung des Pauschalkostenbeitrages zu berücksichtigen, soweit sie nicht nach § 381 Abs. 1, Z 3, 4 oder 5 StPO. besonders zu ersetzen sind.
-(3) Der Finanzverwaltung werden nur Barauslagen und außerdem die Kosten erstattet, die der Finanzprokuratur nach § 5 des Prokuraturgesetzes, StGBl. Nr. 172/1945, gebühren.
+(3) Der Finanzverwaltung werden nur Barauslagen und außerdem die Kosten erstattet, die der Finanzprokuratur nach § 8 des Prokuraturgesetzes, StGBl. Nr. 172/1945, gebühren.
 
 ## Art. 1 § 228
 <!-- {"label":"Art. 1 § 228","id":"NOR40144965","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -2440,7 +2440,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40218698","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40218791","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2472,7 +2472,15 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (1x) Die §§ 8 Abs. 3, 9, 34, 36, 39 Abs. 1 lit. b und c, 51 Abs. 1 lit. c, f und g, 51a, 58, 74a, 74b, 83 Abs. 2, 99 Abs. 3a bis 6 und 120 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 treten mit 1. Jänner 2016 in Kraft. § 98 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (1y) Die §§ 22 Abs. 4, 38 und 203, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015, treten mit 1. Jänner 2016 in Kraft. Der § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 tritt am 1. Mai 2016 in Kraft. Die §§ 47 Abs. 1, 146 Abs. 2 lit. b, 157 und 160 Abs. 1 treten am Tag nach der Kundmachung in Kraft.
 (1z) Die Überschrift vor § 56, §§ 57a bis 57d samt Überschriften und Unterhauptstücksüberschrift, § 80, § 120 Abs. 3 und 5, § 194c, § 194d Abs. 3, § 194e Abs. 2, § 195 Abs. 4 sowie § 257 Abs. 4, jeweils in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
-(Anm.: Abs. 2 wurde nicht vergeben)
+(2) § 60 tritt mit Ablauf des 30. Juni 2020 außer Kraft. Die §§ 29 Abs. 1, 53 Abs. 1 und 3, 56 Abs. 5 Z 3, 58 Abs. 1, 59, 64 Abs. 1, 65, 67 Abs. 1, 69, 70 Abs. 1 und 2, 85 Abs. 2, 90 Abs. 2, 95, 97, 99 Abs. 2 und 5, 146 Abs. 1, 174 Abs. 2, 194a, 196 Abs. 3 und 4, die Überschrift vor § 196a, 197, und 227 Abs. 2 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 treten mit 1. Juli 2020 in Kraft. Dabei gilt:
+  - a) Das Amt für Betrugsbekämpfung als Finanzstrafbehörde tritt mit 1. Juli 2020 an die Stelle des zum 30. Juni 2020 jeweils zuständigen Finanzamtes als Finanzstrafbehörde. Das Zollamt Österreich als Finanzstrafbehörde tritt an die Stelle des zum 30. Juni 2020 jeweils zuständigen Zollamtes als Finanzstrafbehörde. Die zum 30. Juni 2020 bei den Finanzstrafbehörden anhängigen Verfahren sind von den gemäß § 58 Abs. 1 in der Fassung BGBl. I Nr. 104/2019 zuständigen Finanzstrafbehörden fortzuführen.
+  - b) Ausfertigungen der vor dem 1. Juli 2020 verkündeten, jedoch noch nicht zugestellten Erkenntnisse einer Finanzstrafbehörde haben im Namen der im Zeitpunkt der Verkündigung zuständigen Finanzstrafbehörde zu erfolgen. Nach dem 30. Juni 2020 wirksam werdende Erledigungen der zum 30. Juni 2020 zuständigen Finanzstrafbehörden gelten als Erledigungen der Finanzstrafbehörden gemäß § 58 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019.
+  - c) Die gemäß § 58 Abs. 1 zu erlassende Geschäftsverteilung ab 1. Juli 2020 kann bereits vor dem 1. Juli 2020 durch den Vorstand der gemäß § 58 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 zuständigen Finanzstrafbehörde erlassen werden.
+  - d) Die zum 30. Juni 2020 gemäß § 67 bestellten Mitglieder der Spruchsenate gelten jeweils bis zum Ende ihrer jeweiligen Funktionsperiode als für die Spruchsenate nach § 65 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 bestellt.
+  - e) Die zum 30. Juni 2020 bereits einem Spruchsenat zugeleiteten Akten fallen in die Zuständigkeit eines in der Stadt bestehenden Spruchsenates, in der sich die Geschäftsstelle des bisher zuständigen Spruchsenates befunden hat. Die nach § 68 vor Ablauf des Jahres 2019 für das Jahr 2020 zu erlassende Geschäftsverteilung gilt bis 30. Juni 2020. Für die ab 1. Juli 2020 nach § 65 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 bestehenden Spruchsenate ist für das Jahr 2020 eine Geschäftsverteilung für den Zeitraum 1. Juli bis 31. Dezember 2020 zu erlassen. Diese kann bereits vor dem 1. Juli 2020 durch den Vorstand der gemäß § 58 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 zuständigen Finanzstrafbehörde erlassen werden und hat vorzusehen, dass die zum 30. Juni 2020 bereits einem Spruchsenat zugeleiteten Akten tunlichst denselben Personen als Vorsitzenden der Spruchsenate, bei Senatszuständigkeit Senaten mit denselben Vorsitzenden zugewiesen werden.
+  - f) Die zum 30. Juni 2020 gemäß § 124 oder § 159 durch den Vorstand der Finanzstrafbehörde bestellten Amtsbeauftragten gelten jeweils als vom Vorstand der Finanzstrafbehörde in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 bestellt.
+  - g) Hinsichtlich der Zuständigkeit der Staatsanwaltschaft oder des Gerichts für zum 30. Juni 2020 bei diesen anhängige Finanzstrafverfahren tritt durch das Inkrafttreten des Bundesgesetzes BGBl. I Nr. 104/2019 keine Änderung ein.
+  - h) § 53 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 findet auf zum 30. Juni 2020 anhängige Finanzstrafverfahren keine Anwendung.
 (3) § 49c in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2019 tritt mit 1. Juli 2020 in Kraft. § 49d in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2019 tritt mit 1. Jänner 2020 in Kraft.
 
 ## Art. 4 § 266
