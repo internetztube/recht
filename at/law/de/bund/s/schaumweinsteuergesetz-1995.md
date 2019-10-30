@@ -648,6 +648,11 @@ jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009, die nach Ablauf 
 
 § 48h. § 2 Abs. 3, § 2a Z 2 bis 8, § 4 Abs. 2 Z 1 und 5, § 12 Abs. 4, § 13 Abs. 3, § 19 Abs. 1 und 3, § 20 Abs. 6, § 21 Abs. 1 und Abs. 2, § 22 einschließlich der Überschrift sowie § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 treten mit 1. Mai 2016 in Kraft.
 
+## § 48i
+<!-- {"label":"§ 48i","id":"NOR40217753","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+
+§ 48i. § 1 Abs. 3, § 6 Abs. 4, § 7 Abs. 1, Abs. 4, Abs. 5 und Abs. 5a, § 9 Abs. 3, Abs. 4 und Abs. 6, § 10 Abs. 2, § 11 Abs. 3, § 12 Abs. 5, § 13 Abs. 1, § 14 Abs. 4, § 15 Abs. 3, § 20 Abs. 5 und Abs. 6, § 23 Abs. 3 und Abs. 5, § 24 Abs. 2, § 26 Abs. 3, Abs. 4, Abs. 6, Abs. 7 und Abs. 9, § 27 Abs. 2 und Abs. 3, § 27a Abs. 3, § 28 Abs. 2, Abs. 2a und Abs. 5, § 29 Abs. 2, § 31, § 32, § 40 Abs. 3, § 42 Abs. 2, § 43 Abs. 2, § 44 Abs. 3, Abs. 4 und Abs. 8, § 45 Abs. 1 und § 46 Abs. 1, jeweils in der geltenden Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft. § 5 Abs. 3, § 15 Abs. 4, § 29 Abs. 3 und § 46 Abs. 2 treten mit Ablauf des 30. Juni 2020 außer Kraft.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12053328","since":"1995-01-01"} -->
 
