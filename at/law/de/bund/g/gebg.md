@@ -678,7 +678,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (7) Rechtsgeschäfte, die die Grundlage für die Erzielung von Einkünften in Zusammenhang mit dem einem Infrastrukturbetreiber eingeräumten Recht, Grund und Boden zur Errichtung und zum Betrieb von ober- oder unterirdischen Leitungen im öffentlichen Interesse zu nutzen, darstellen (§ 107 des Einkommensteuergesetzes 1988 bzw. § 24 Abs. 7 des Körperschaftsteuergesetzes 1988), sind von den Gebühren gemäß § 33 TP 5 und 9 befreit.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40205268","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 37","id":"NOR40218860","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -728,6 +728,10 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (36) § 33 Tarifpost 20 Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2015 tritt mit 9. Jänner 2016 in Kraft.
 (37) § 11 Abs. 3 tritt mit 1. Jänner 2016 in Kraft.
 (38) § 14 Tarifpost 4 Abs. 5 und Tarifpost 6 Abs. 5 Z 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 treten mit 2. Mai 2018 in Kraft. § 14 Tarifpost 6 Abs. 3 lit. a und § 14 Tarifpost 8, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 treten mit 1. August 2018 in Kraft und sind auf alle Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung nach dem 31. Juli 2018 eingebracht wird. § 33 Tarifpost 7 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 tritt mit 11. November 2017 in Kraft. § 35 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 tritt mit 1. Jänner 2019 in Kraft und ist auf alle nach dem 31. Dezember 2018 verwirklichten Sachverhalte anzuwenden.
+(39) § 3 Abs. 2 Z 2, Abs. 4, Abs. 4a, Abs. 4c und Abs. 5, § 9 Abs. 2, § 14 Tarifpost 14 Abs. 2 Z 23, Tarifpost 15 Abs. 3, § 31 Abs. 1, § 32, § 33 Tarifpost 5 Abs. 5 Z 1, Z 3 und Z 4, Tarifpost 17 Abs. 3, Tarifpost 22 Abs. 6 lit. b, § 34 Abs. 1 und Abs. 2 und § 35 Abs. 5 Z 3 lit. b, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/ 2019, treten mit 1. Juli 2020 in Kraft.
+(40) In der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 treten in Kraft,
+- 1. § 3 Abs. 2 Z 2 erster Satz, § 11 Abs. 1 Z 1 sowie § 14 Tarifpost 6 Abs. 5 Z 24 mit 1. August 2018,
+- 2. § 14 Tarifpost 5 Abs. 3 Z 3 und Tarifpost 6 Abs. 3 lit. a mit 1. Jänner 2020 und sind auf Ansuchen und Beilagen anzuwenden, die nach dem 31. Dezember 2019 eingebracht werden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
