@@ -928,13 +928,13 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 8 085,00 €)
 § 49. Die Höchstbeitragsgrundlage ist kundzumachen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40209624","since":"2018-12-23","amended_by":"BGBl. I Nr. 99/2018"} -->
+<!-- {"label":"§ 50","id":"NOR40218734","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Anpassung der Pensionen aus der Pensionsversicherung**
 § 50. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind
 - a) alle Pensionen aus der Pensionsversicherung, für die der Stichtag (§ 113 Abs. 2) vor dem 1. Jänner dieses Jahres liegt,
 - b) alle Hinterbliebenenpensionen, für die der Stichtag (§ 113 Abs. 2) am 1. Jänner dieses Jahres liegt, wenn diese Pensionen von der Pension bemessen wurden, auf die der Verstorbene am Todestag Anspruch hatte,
-mit dem Anpassungsfaktor (§ 47) zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1. Jänner dieses Jahres liegt. Handelt es sich um eine erstmalige Anpassung, so ist diese erst mit Wirksamkeit ab 1. Jänner des dem Stichtag (§ 113 Abs. 2) zweitfolgenden Kalenderjahres vorzunehmen; abweichend davon ist für die erstmalige Anpassung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, der Stichtag dieser Leistung maßgebend.
+mit dem Anpassungsfaktor (§ 47) zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1. Jänner dieses Jahres liegt.
 (2) Der Anpassung nach Abs. 1 ist die Pension zugrunde zu legen, auf die nach den am 31. Dezember des vorangegangenen Jahres in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse und der Ausgleichszulage und vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 55 Abs. 2 Z 2 dritter und vierter Satz. Sie erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
 (2a) Abweichend von Abs. 2 ist bei Hinterbliebenenpensionen, für die sich am 31. Dezember des vorangegangenen Jahres durch die Anwendung des § 145 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, die mit dem Hundertsatz von 60 bemessene Pension der Anpassung nach Abs. 1 zugrunde zu legen.
 (3) Zu der nach Abs. 1 und 2 gebührenden Pension treten die Kinderzuschüsse und die Ausgleichszulage nach den hiefür geltenden Vorschriften.
@@ -5525,6 +5525,32 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 § 375. (1) Die §§ 29 Abs. 1, 50 Abs. 2 und 3, 68 Abs. 1 lit. b, 73 Abs. 3, 149 Abs. 4 lit. r und s, 150 Abs. 1 lit. a sublit. bb und 156a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2019 treten mit 1. Jänner 2020 in Kraft.
 (2) § 150 Abs. 1 lit. a sublit. cc tritt mit Ablauf des 31. Dezember 2019 außer Kraft.
 (3) Pensionsbeziehern, die Anspruch auf eine Leistung nach § 150 Abs. 1 lit. a sublit. cc bis zum 31. Dezember 2019 gehabt haben oder hätten, gebührt der Bonus nach § 156a in der Höhe, die sich aus § 150 Abs. 1 lit. a sublit. cc ergibt, wenn dies günstiger ist und spätestens im Jahr 2020 beantragt wird.
+
+## § 376
+<!-- {"label":"§ 376","id":"NOR40218741","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+
+**Schlussbestimmung zu Art. 22 des Bundesgesetzes BGBl. I Nr. 103/2019**
+§ 376. Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 in Kraft:
+- 1. mit 1. Jänner 2020 die §§ 14f Abs. 1 und Abs. 2 in der Fassung der Z 1 und Z 3, 27 Abs. 1a in der Fassung der Z 5, 120 Abs. 7, 149 Abs. 4 lit. s und t sowie 150 Abs. 1 lit. a sublit. aa;
+- 2. mit dem nach § 675 Abs. 3 ASVG durch Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz festgestellten Zeitpunkt, jedoch jedenfalls nicht vor 1. Jänner 2016 die §§ 14f Abs. 1 und Abs. 2 in der Fassung der Z 2 und Z 4 sowie 27 Abs. 1a in der Fassung der Z 6.
+- 3. Der Richtsatz nach § 150 Abs. 1 lit. a sublit. aa in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 ist abweichend von § 150 Abs. 2 in Verbindung mit § 51 für das Kalenderjahr 2020 nicht zu vervielfachen.
+
+## § 377
+<!-- {"label":"§ 377","id":"NOR40218742","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+
+**Pensionsanpassung 2020**
+§ 377. (1) Abweichend von § 50 Abs. 1 erster Satz sowie Abs. 2 und 2a ist die Pensionserhöhung für das Kalenderjahr 2020 nicht mit dem Anpassungsfaktor, sondern wie folgt vorzunehmen: Das Gesamtpensionseinkommen (Abs. 2) ist zu erhöhen
+- 1. wenn es nicht mehr als 1 111 € monatlich beträgt, um 3,6%;
+- 2. wenn es über 1 111 € bis zu 2 500 € monatlich beträgt, um jenen Prozentsatz, der zwischen den genannten Werten von 3,6% auf 1,8% linear absinkt;
+- 3. wenn es über 2 500 € bis zu 5 220 € monatlich beträgt, um 1,8%;
+- 4. wenn es über 5 220 € monatlich beträgt, um 94 €.
+(2) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den am 31. Dezember 2019 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 55 Abs. 2 Z 2 dritter und vierter Satz. Ausgenommen sind Kinderzuschüsse, die Ausgleichszulage, Pensionen, die nach § 50 Abs. 1 letzter Satz für das Kalenderjahr 2020 nicht anzupassen sind, befristete Pensionen, deren Anspruchsdauer mit Ablauf des 31. Dezember 2019 endet, sowie Hinterbliebenenpensionen, für die sich am 31. Dezember 2019 durch die Anwendung des § 145 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt. Als Teil des Gesamtpensionseinkommens gelten auch alle Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, wenn die pensionsbeziehende Person am 31. Dezember 2019 darauf Anspruch hat. Zum Gesamtpensionseinkommen sind heranzuziehen:
+- 1. eine Hinterbliebenenpension in der Höhe, in der sie im Dezember 2019 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer Erhöhung nach § 145 Abs. 6 oder einer Verminderung nach § 145 Abs. 6a gebührt hat;
+- 2. eine Erwerbsunfähigkeitspension in der Höhe, in der sie im Dezember 2019 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 132 Abs. 5 und 6 ergebenden Teilpension gebührt hat.
+(3) Bezieht eine Person zwei oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, die zum Gesamtpensionseinkommen nach Abs. 2 zählen, so ist der Erhöhungsbetrag nach Abs. 1 auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen.
+(4) Bei Hinterbliebenenpensionen, für die sich am 31. Dezember 2019 durch die Anwendung des § 145 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, ist abweichend von den Abs. 1 und 2 die mit dem Hundertsatz von 60 bemessene Pension mit dem Anpassungsfaktor für das Kalenderjahr 2020 zu vervielfachen.
+(5) Abweichend von § 150 Abs. 2 sind die Ausgleichszulagenrichtsätze einschließlich der Richtsatzerhöhung für Kinder für das Kalenderjahr 2020 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,036 zu vervielfachen.
+(6) Rechtsträger, die Leistungen nach Abs. 2 dritter Satz auszahlen, haben die Höhe dieser Leistungen dem Versicherungsträger mitzuteilen, wenn dieser für die gesetzliche Pension leistungszuständig ist. Der Versicherungsträger hat sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
