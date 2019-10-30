@@ -170,13 +170,13 @@ Die Haftung des Auftraggebers wird zum Zeitpunkt des Zugangs der schriftlichen I
 (2) Die Abgabenbehörden haben die Ergebnisse der Erhebungen in Bezug auf die Lohnkontrolle dem Kompetenzzentrum LSDB zu übermitteln und auf Ersuchen des Kompetenzzentrums LSDB konkret zu bezeichnende weitere Erhebungen zu übermittelten Erhebungsergebnissen oder Erhebungen auf Grund von begründeten Mitteilungen durch Dritte durchzuführen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40193121","since":"2017-06-01","amended_by":"BGBl. I Nr. 64/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40217708","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Kompetenzzentrum LSDB**
 § 13. (1) Für die Kontrolle des dem nicht dem ASVG unterliegenden Arbeitnehmer mit gewöhnlichem Arbeitsort außerhalb Österreichs nach Gesetz, Verordnung oder Kollektivvertrag in Österreich unter Beachtung der jeweiligen Einstufungskriterien zustehenden Entgelts im Sinne des § 29 Abs. 1 wird das Kompetenzzentrum LSDB eingerichtet.
 (2) Das Kompetenzzentrum LSDB hat im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz die folgenden Aufgaben wahrzunehmen:
-- 1. Entgegennahme der Erhebungsergebnisse der Abgabenbehörden,
-- 2. Ersuchen an die Abgabenbehörden, konkret zu bezeichnende weitere Erhebungen zu übermittelten Erhebungsergebnissen oder Erhebungen auf Grund von begründeten Mitteilungen durch Dritte durchzuführen,
+- 1. Entgegennahme der Erhebungsergebnisse des Amtes für Betrugsbekämpfung,
+- 2. Ersuchen an das Amt für Betrugsbekämpfung, konkret zu bezeichnende weitere Erhebungen zu übermittelten Erhebungsergebnissen oder Erhebungen auf Grund von begründeten Mitteilungen durch Dritte durchzuführen,
 - 3. Erstattung der Strafanzeige nach Abs. 4,
 - 4. Führung der Verwaltungs(straf)evidenz und Auskunftserteilung nach § 35,
 - 5. Wahrnehmung der Parteistellung und der damit verbundenen Berechtigungen nach § 32 Abs. 1,
@@ -800,7 +800,7 @@ Das gemäß § 40 Abs. 4 örtlich zuständige Amt der Landesregierung hat nach �
 - 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40210091","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 72","id":"NOR40217721","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Inkrafttreten**
 § 72. (1) Dieses Bundesgesetzes tritt mit 1. Jänner 2017 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2016 ereignen.
@@ -809,3 +809,4 @@ Das gemäß § 40 Abs. 4 örtlich zuständige Amt der Landesregierung hat nach �
 (4) § 13 Abs. 2 Z 6, § 19 Abs. 7, § 20 Abs. 1 und 2, § 21 Abs. 1 Z 2 und 3, § 22 Abs. 1 und 1a, § 23 letzter Satz und § 28 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2017 treten mit 1. Juni 2017 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Mai 2017 ereignen. Meldungen gemäß § 19 für mobile Arbeitnehmer im Transportbereich in der Fassung vor dem Bundesgesetz BGBl. I Nr. 64/2017, die vor dem 1. Juni 2017 erstattet wurden, gelten weiter. § 22 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 64/2017 gilt für Entsendungen von mobilen Arbeitnehmern im Transportbereich, die vor dem 1. Juni 2017 gemeldet wurden.
 (5) § 11 Abs. 2 bis 4 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 (6) Die §§ 11 Abs. 1, 13 Abs. 7, 14 samt Überschrift, 20 Abs. 1, 32 Abs. 1 und 35 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft. Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Prüfverfahren nach § 14 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 100/2018 sind vom Prüfdienst für lohnabhängige Abgaben und Beiträge fortzuführen.
+(7) § 11 Abs. 1 Z 1 und 6, Abs. 2 und 4, § 12 Abs. 1 und 2 samt Überschrift, § 13 Abs. 1 Z 1 und 2 (Anm.: Abs. 1 von der Novelle BGBl. I Nr. 104/2019 nicht betroffen), Abs. 4, die Überschrift vor § 14, § 16 Abs. 1, § 17 Abs. 1 Z 4, § 22 Abs. 1a, § 32 Abs. 1 Z 1 und Abs. 2, § 33, § 34 Abs. 1 bis 3, § 35 Abs. 4, § 41 Abs. 2 und § 69, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.

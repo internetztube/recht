@@ -176,7 +176,7 @@ mitzuwirken.
 (2) Mit 1. Juli 2001 treten die Verordnungen über die Untersagung der Ausfuhr von Kriegsmaterial sowie von zivilen Waffen und ziviler Munition in die Republik Irak, BGBl. Nr. 545a/1990 in der Fassung BGBl. Nr. 850/1995, in die Demokratische Republik Somalia, BGBl. Nr. 102/1992 in der Fassung BGBl. Nr. 74/1993, in die Republik Armenien sowie in die Republik Aserbeidschan, BGBl. Nr. 233/1992, in die Sozialistische Libysch-Arabische Volks-Dschamahirija, BGBl. Nr. 234/1992, in die Republik Liberia, BGBl. Nr. 73/1993, in die Republik Ruanda, BGBl. Nr. 453/1994, sowie die Verordnung über die Untersagung der Ausfuhr von Kriegsmaterial nach Bosnien und Herzegowina, in die Bundesrepublik Jugoslawien und in die Republik Kroatien, BGBl. Nr. 234/1996, außer Kraft.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40178618","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40217687","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1978 in Kraft.
@@ -187,6 +187,7 @@ mitzuwirken.
 (2d) § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (2e) § 3 Abs. 1, § 7 Abs. 1 und 2a und § 8a samt Überschrift sowie der Eintrag im Inhaltsverzeichnis zu § 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft.
 (2f) § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 tritt mit 1. Mai 2016 in Kraft.
+(2g) § 7 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 (3) Verordnungen aufgrund der Vorschriften dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem in diesem Paragraphen bezeichneten Zeitpunkt in Kraft gesetzt werden.
 
 ## § 11
