@@ -349,7 +349,7 @@ Der Jahresbetrag der Steuer ist mit Steuerbescheid festzusetzen. Diese Festsetzu
 (3) Wird der Hebesatz (§ 27) in jenem Kalenderjahr, in dem die im Anschluß an die Hauptfeststellung der Einheitswerte festzusetzenden Grundsteuermeßbeträge gemäß § 20 Abs. 3 wirksam werden, um mehr als 10 vH des zuletzt festgesetzten Hebesatzes geändert, so kann der Vorauszahlungsbetrag unter Zugrundelegung des zuletzt gültigen Grundsteuermeßbetrages und des geänderten Hebesatzes festgesetzt werden. Der festgesetzte Vorauszahlungsbetrag gilt auch für die folgenden Kalenderjahre bis zur Bekanntgabe des neuen Steuerbescheides.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40118954","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"§ 31","id":"NOR40217838","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **ABSCHNITT IV.**
 **Übergangs- und Schlußbestimmungen.**
@@ -363,6 +363,7 @@ Der Jahresbetrag der Steuer ist mit Steuerbescheid festzusetzen. Diese Festsetzu
 (7) § 29 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001 sind erstmals auf Zeiträume nach dem 31. Dezember 2001 anzuwenden.
 (8) § 28c in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2009 tritt mit 1. Jänner 2010 in Kraft.
 (9) § 4 Abs. 5, § 14 Abs. 2 und § 25 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2010 sind für Stichtage ab dem 1. Jänner 2011 anzuwenden.
+(10) § 30a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12042567","since":"1963-01-01","amended_by":"BGBl. Nr. 146/1963"} -->

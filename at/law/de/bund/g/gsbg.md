@@ -118,7 +118,7 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 § 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, soweit die Sozialversicherungsträger und ihr Verband betroffen sind, im Einvernehmen mit dem Bundesminister für Arbeit und Soziales betraut.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40210520","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40217837","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 16. (1) § 2 Abs. 1 und § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/1998 treten mit 1. Jänner 1998 in Kraft und sind auf Sachverhalte anzuwenden, die nach dem 31. Dezember 1997 verwirklicht wurden.
 (2) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2004 ist auf Zeiträume anzuwenden, die nach dem 31. Dezember 2003 liegen.
@@ -126,3 +126,4 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (4) § 1a und § 7, jeweils in der Fassung des 1. Stabilitätsgesetzes 2012, BGBl. I Nr. 22/2012, treten mit 1. März 2014 in Kraft. Für die Zeit bis einschließlich 28. Februar 2014 werden weiterhin Akontozahlungen gemäß § 7 in der Fassung vor dem 1. Stabilitätsgesetz 2012, BGBl. I Nr. 22/2012, durchgeführt. Eine Jahresabrechnung gemäß § 7 in der Fassung vor dem 1. Stabilitätsgesetz 2012, BGBl. I Nr. 22/2012, ist vom Hauptverband bis 31. Dezember 2014 abzugeben. Der sich aus den Jahresabrechnungen ergebende Unterschiedsbetrag zu den Akontozahlungen wird mit der nächsten Beihilfenzahlung ausgeglichen. Zum 1. März 2014 wird eine einmalige Akontozahlung in sinngemäßer Anwendung des § 7 in der Fassung vor dem 1. Stabilitätsgesetz 2012, BGBl. I Nr. 22/2012, mit dem Pauschalsatz von 4,3% durchgeführt, die mit den folgenden Beihilfenzahlungen bis Jahresende 2014 gleichmäßig gegenzurechnen ist.
 (5) § 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2017 tritt mit 1. Jänner 2017 in Kraft.
 (6) § 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 tritt mit 1. Jänner 2020 in Kraft.
+(7) § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
