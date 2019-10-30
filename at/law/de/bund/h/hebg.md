@@ -109,7 +109,7 @@ nicht berührt.
 (7) Die Gebarung mit rezeptpflichtigen Arzneimitteln ist in der Dokumentation gemäß § 9 festzuhalten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12137379","since":"1994-04-29"} -->
+<!-- {"label":"§ 6","id":"NOR40217994","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **2. Abschnitt**
 **Pflichtenkreis der Hebamme**
@@ -117,11 +117,26 @@ nicht berührt.
 (2) Hebammen dürfen im Notfall ihre fachkundige Hilfe nicht verweigern.
 (3) Bei allen regelwidrigen und gefahrdrohenden Zuständen (§ 4) ist die Hebamme verpflichtet, unverzüglich für die Inanspruchnahme ärztlicher Hilfe zu sorgen.
 (4) Bei einer Zusammenarbeit mit einer Ärztin/einem Arzt gemäß § 4 hat die Hebamme dieser/diesem über ihre Beobachtungen an der Schwangeren, Gebärenden, Wöchnerin sowie am Neugeborenen und Säugling Auskunft zu geben und die ärztlichen Anordnungen einzuhalten.
-(5) Hebammen sind verpflichtet, unverzüglich der Sicherheitsbehörde Anzeige zu erstatten, wenn sich ihnen begründeter Verdacht einer Unterschiebung eines Kindes (§ 200 Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der jeweils geltenden Fassung) oder einer Aussetzung (§ 82 StGB) ergibt.
+(Anm.: Abs. 5 aufgehoben durch Art. 13 Z 2, BGBl. I Nr. 105/2019)
 (6) Die Nottaufe eines Neugeborenen ist nur mit Einwilligung der Eltern erlaubt.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40217996","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+
+**Anzeigepflicht**
+§ 6a. (1) Hebammen sind zur Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft verpflichtet, wenn sich in Ausübung der beruflichen Tätigkeit der begründete Verdacht ergibt, dass durch eine gerichtlich strafbare Handlung
+- 1. der Tod, eine schwere Körperverletzung oder eine Vergewaltigung herbeigeführt wurde oder
+- 2. Kinder oder Jugendliche misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind oder
+- 3. nicht handlungs- oder entscheidungsfähige oder wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlose Volljährige misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind.
+(2) Hebammen sind verpflichtet, unverzüglich der Sicherheitsbehörde Anzeige zu erstatten, wenn sich ihnen begründeter Verdacht einer Unterschiebung eines Kindes (§ 200 Strafgesetzbuch – StGB, BGBl. Nr. 60/1974) oder einer Aussetzung (§ 82 StGB) ergibt.
+(3) Eine Pflicht zur Anzeige nach Abs. 1 besteht nicht, wenn
+- 1. die Anzeige dem ausdrücklichen Willen der volljährigen handlungs- oder entscheidungsfähigen Schwangeren, Gebärenden oder Wöchnerin widersprechen würde, sofern keine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 2. die Anzeige im konkreten Fall die berufliche Tätigkeit beeinträchtigen würde, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf, sofern nicht eine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 3. die Hebamme, die ihre berufliche Tätigkeit im Dienstverhältnis ausübt, eine entsprechende Meldung an den Dienstgeber erstattet hat und durch diesen eine Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft erfolgt ist.
+(4) Weiters kann in Fällen des Abs. 1 Z 2 die Anzeige unterbleiben, wenn sich der Verdacht gegen eine/einen Angehörige/Angehörigen (§ 72 StGB) richtet, sofern dies das Wohl des Kindes oder Jugendlichen erfordert und eine Mitteilung an die Kinder- und Jugendhilfeträger und gegebenenfalls eine Einbeziehung einer Kinderschutzeinrichtung an einer Krankenanstalt erfolgt.
+
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40066121","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
+<!-- {"label":"§ 7","id":"NOR40217995","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Verschwiegenheitspflicht**
 § 7. (1) Hebammen sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekanntgewordenen Tatsachen und Geheimnisse verpflichtet.
@@ -129,6 +144,10 @@ nicht berührt.
 - 1. die durch die Offenbarung des Geheimnisses bedrohte Person die Hebamme von der Geheimhaltung entbunden hat oder
 - 2. die Offenbarung des Geheimnisses nach Art und Inhalt durch ein öffentliches Interesse, insbesondere durch Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege, gerechtfertigt ist oder
 - 3. Mitteilungen der Hebamme über die Versicherte an Träger der Sozialversicherung und Krankenfürsorgeanstalten zum Zweck der Honorar- bzw. Arzneimittelabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
+(2a) Weiters besteht die Verschwiegenheitspflicht nicht, soweit die Hebamme
+- 1. der Anzeigepflicht gemäß § 6a oder
+- 2. der Mitteilungspflicht gemäß § 37 Bundes-Kinder- und Jugendhilfegesetz 2013 (B-KJHG 2013), BGBl. I Nr. 69/2013,
+nachkommt.
 (3) Außer im Falle einer behördlichen Anfrage nach Abs. 2 Z 2 kann die Hebamme eine Erklärung darüber, ob ein Interesse der öffentlichen Gesundheitspflege an der Offenbarung des Geheimnisses vorliegt, von der Bezirksverwaltungsbehörde verlangen.
 
 ## § 8
