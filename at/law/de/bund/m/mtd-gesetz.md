@@ -353,7 +353,7 @@ Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz die Herstellun
 (2) Sie haben anderen Angehörigen der Gesundheitsberufe, die die betroffenen Patienten oder Klienten behandeln oder pflegen, die für die Behandlung oder Pflege erforderlichen Auskünfte über Maßnahmen gemäß Abs. 1 zu erteilen.
 
 ## § 11c
-<!-- {"label":"§ 11c","id":"NOR40066117","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
+<!-- {"label":"§ 11c","id":"NOR40218002","since":"2019-10-30"} -->
 
 **Verschwiegenheitspflicht**
 § 11c. (1) Angehörige der gehobenen medizinisch-technischen Dienste sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
@@ -361,6 +361,10 @@ Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz die Herstellun
 - 1. die durch die Offenbarung des Geheimnisses betroffene Person den (die) Angehörige(n) eines gehobenen medizinisch-technischen Dienstes von der Geheimhaltung entbunden hat, oder
 - 2. die Offenbarung des Geheimnisses für die nationale Sicherheit, die öffentliche Ruhe und Ordnung, das wirtschaftliche Wohl des Landes, die Verteidigung der Ordnung und zur Verhinderung von strafbaren Handlungen, zum Schutz der Gesundheit und der Moral oder zum Schutz der Rechte und Freiheiten anderer notwendig ist, oder
 - 3. Mitteilungen des (der) Angehörigen eines gehobenen medizinisch-technischen Dienstes über den (die) Versicherte(n) an Träger der Sozialversicherung und Krankenfürsorgeanstalten zum Zweck der Honorarabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
+(3) Weiters besteht die Verschwiegenheitspflicht nicht, soweit der (die) Berufsangehörige
+- 1. der Anzeigepflicht gemäß § 11e oder
+- 2. der Mitteilungspflicht gemäß § 37 Bundes-Kinder- und Jugendhilfegesetz 2013 (B-KJHG 2013), BGBl. I Nr. 69/2013,
+nachkommt.
 
 ## § 11d
 <!-- {"label":"§ 11d","id":"NOR40185273","since":"2016-09-28"} -->
@@ -372,6 +376,20 @@ Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz die Herstellun
 innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 60 Stunden zu besuchen.
 (2) Über den Besuch einer Fortbildung ist eine Bestätigung über die Dauer und den Inhalt der Fortbildung auszustellen.
 (3) Der (Die) Bundesminister(in) für Gesundheit und Frauen kann durch Verordnung Richtlinien über die Anerkennung von Fortbildungen unter Bedachtnahme auf die vom MTD-Beirat erarbeiteten Standards erlassen.
+
+## § 11e
+<!-- {"label":"§ 11e","id":"NOR40218003","since":"2019-10-30"} -->
+
+**Anzeigepflicht**
+§ 11e. (1) Angehörige der gehobenen medizinisch-technischen Dienste sind zur Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft verpflichtet, wenn sich in Ausübung der beruflichen Tätigkeit der begründete Verdacht ergibt, dass durch eine gerichtlich strafbare Handlung
+- 1. der Tod, eine schwere Körperverletzung oder eine Vergewaltigung herbeigeführt wurde oder
+- 2. Kinder oder Jugendliche misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind oder
+- 3. nicht handlungs- oder entscheidungsfähige oder wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlose Volljährige misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind.
+(2) Eine Pflicht zur Anzeige nach Abs. 1 besteht nicht, wenn
+- 1. die Anzeige dem ausdrücklichen Willen des (der) volljährigen handlungs- oder entscheidungsfähigen Patienten (Patientin) widersprechen würde, sofern keine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 2. die Anzeige im konkreten Fall die berufliche Tätigkeit beeinträchtigen würde, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf, sofern nicht eine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 3. der (die) Berufsangehörige, der (die) seine (ihre) berufliche Tätigkeit im Dienstverhältnis ausübt, eine entsprechende Meldung an den Dienstgeber erstattet hat und durch diesen eine Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft erfolgt ist.
+(3) Weiters kann in Fällen des Abs. 1 Z 2 die Anzeige unterbleiben, wenn sich der Verdacht gegen eine (einen) Angehörige(n) (§ 72 Strafgesetzbuch – StGB, BGBl. Nr. 60/1974) richtet, sofern dies das Wohl des Kindes oder Jugendlichen erfordert und eine Mitteilung an die Kinder- und Jugendhilfeträger und gegebenenfalls eine Einbeziehung einer Kinderschutzeinrichtung an einer Krankenanstalt erfolgt.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40204901","since":"2018-07-01"} -->

@@ -25,12 +25,12 @@ language_status: "official"
 <!-- {"label":"§ 2","id":"NOR40219029","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 2. (1) Mineralöl im Sinne dieses Bundesgesetzes sind die Waren
-- 1. der Positionen 2705 bis 2712 und 2715 der Kombinierten Nomenklatur, ausgenommen Erdgas der Unterposition 2711 21 00 der Kombinierten Nomenklatur;
+- 1. der Positionen 2705 bis 2712 und 2715 der Kombinierten Nomenklatur, ausgenommen Erdgas (§ 2 Abs. 1 Erdgasabgabegesetz);
 - 2. der Positionen 2901 und 2902 der Kombinierten Nomenklatur;
 - 3. der Positionen 3403, 3811 und 3817 der Kombinierten Nomenklatur;
 - 4. der folgenden Positionen und Unterpositionen der Kombinierten Nomenklatur, die als Treibstoffe, als Zusatz oder Verlängerungsmittel von Treibstoffen oder zum Verheizen dienen
   - a) Positionen 1507 bis 1518,
-  - b) Unterposition 3824 90 99,
+  - b) Unterposition 3824 99 86, 3824 99 92 (ausgenommen zubereitete Rostschutzmittel, Amine als wirksame Bestandteile enthaltend, sowie zusammengesetzte anorganische Löse- und Verdünnungsmittel für Lacke und ähnliche Erzeugnisse), 3824 99 93, 3824 99 96 (ausgenommen zubereitete Rostschutzmittel, Amine als wirksame Bestandteile enthaltend, sowie zusammengesetzte anorganische Löse- und Verdünnungsmittel für Lacke und ähnliche Erzeugnisse), 3826 00 10 und 3826 00 90,
   - c) Unterposition 2905 11 00, ausgenommen solche von synthetischer Herkunft;
 - 5. der Position 2207 der Kombinierten Nomenklatur, die durch alkoholische Gärung hergestellt werden und als Treibstoffe, als Zusatz oder Verlängerungsmittel von Treibstoffen dienen.
 (2) Kraftstoffe im Sinne dieses Bundesgesetzes sind alle im Abs. 1 nicht angeführten Waren, die als Treibstoff oder als Zusatz oder Verlängerungsmittel von Treibstoffen dienen mit Ausnahme von Waren, die dem Erdgasabgabegesetz, BGBl. Nr. 201/1996, oder dem Kohleabgabegesetz, BGBl. I Nr. 71/2003, unterliegen.
@@ -50,16 +50,16 @@ language_status: "official"
 (4a) „Biomasse“ ist der biologisch abbaubare Teil von Erzeugnissen, Abfällen und Reststoffen der Landwirtschaft mit biologischem Ursprung (einschließlich pflanzlicher und tierischer Stoffe), der Forstwirtschaft und damit verbundener Wirtschaftszweige einschließlich der Fischerei und der Aquakultur sowie der biologisch abbaubare Teil von Abfällen aus Industrie und Haushalten;
 (4b) Zur Förderung der Verwendung von biogenen Stoffen als Beitrag zur Strategie zur Reduktion von Treibhausgasemissionen und zur Steigerung der Energieselbstversorgung wird der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Nachhaltigkeit und Tourismus ermächtigt, durch Verordnung den Kreis der biogenen Stoffe auf Gemische von biogenen Stoffen der im Abs. 4 bezeichneten Art mit anderen Mineralölen zu erweitern sowie weiters durch Verordnung im Einvernehmen mit dem Bundesminister für Nachhaltigkeit und Tourismus das Verfahren zur Begünstigung von biogenen Stoffen und Gemischen von biogenen Stoffen mit anderen Mineralölen näher zu regeln.
 (5) Flüssiggase im Sinne dieses Bundesgesetzes sind Waren der Unterpositionen 2711 12 bis 2711 19 00 und verflüssigte gasförmige Kohlenwasserstoffe der Unterposition 2901 10 der Kombinierten Nomenklatur.
-(6) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87, ABl. Nr. L 256 vom 7.9.1987 S. 1, in der Fassung des Anhangs der Verordnung (EG) Nr. 2031/2001, ABl. Nr. L 279 vom 23.10.2001 S. 1, und die zu ihrer Durchführung erlassenen Rechtsvorschriften.
+(6) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87, ABl. Nr. L 256 vom 7.9.1987 S. 1, in der Fassung des Anhangs der Verordnung (EG) Nr. 2031/2001, ABl. Nr. L 279 vom 23.10.2001 S. 1, und die zu ihrer Durchführung erlassenen Rechtsvorschriften in der Fassung des Durchführungsbeschlusses (EU) 2018/552 zur Aktualisierung der in der Richtlinie 2003/96/EG des Rates angeführten Bezugnahmen auf die Codes der Kombinierten Nomenklatur für bestimmte Erzeugnisse, ABl. Nr. L 91 vom 9.4.2018 S. 27.
 (7) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne dass dies Auswirkungen auf den Steuergegenstand hat, beispielsweise durch Einführung zusätzlicher Untergliederungen, oder im Falle einer Entscheidung über Aktualisierungen von Positionen der Kombinierten Nomenklatur nach Artikel 2 Abs. 5 der Richtlinie 2003/96/EG zur Restrukturierung der gemeinschaftlichen Rahmenvorschriften zur Besteuerung von Energieerzeugnissen und elektrischem Strom (ABl. Nr. L 283 vom 31.10.2003 S. 51), so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif § 51 Abs. 1 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
 (8) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, finden die Mineralöl betreffenden Bestimmungen dieses Bundesgesetzes nur auf die unter Z 1 bis 6 angeführten und diesen nach Abs. 9 gleichgestellten Waren Anwendung. Auf anderes Mineralöl sind die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden, wobei § 1 Abs. 1 und § 21 Abs. 3 auch für anderes Mineralöl gelten. Mineralöl im Sinne des ersten Satzes sind die Waren:
 - 1. der Unterpositionen 2707 10, 2707 20, 2707 30 und 2707 50 der Kombinierten Nomenklatur;
-- 2. der Unterpositionen 2710 11 11 bis 2710 19 69, ausgenommen Waren der Unterpositionen 2710 11 21, 2710 11 25 und 2710 19 29 der Kombinierten Nomenklatur, wenn diese in Gebinden abgefüllt sind;
+- 2. der Unterpositionen 2710 12 bis 2710 19 68 und 2710 20 bis 2710 20 39 und 2710 20 90 (nur bei Erzeugnissen, bei deren Destillation nach ISO 3405 (entspricht ASTM-D86-Methode) bei 210 °C weniger als 90 RHT (einschließlich Verlusten) und bei 250 °C mindestens 65 RHT (einschließlich Verlusten) übergehen), ausgenommen Waren der Unterpositionen 2710 12 21, 2710 12 25 und 2710 19 29 und 2710 20 90 (nur bei Erzeugnissen, bei deren Destillation nach ISO 3405 (entspricht ASTM-D86-Methode) bei 210 °C weniger als 90 RHT (einschließlich Verlusten) und bei 250 °C mindestens 65 RHT (einschließlich Verlusten) übergehen) der Kombinierten Nomenklatur, wenn diese in Gebinden abgefüllt sind;
 - 3. der Position 2711 der Kombinierten Nomenklatur, ausgenommen Waren der Unterpositionen 2711 11 00, 2711 21 00 und 2711 29 00 der Kombinierten Nomenklatur;
 - 4. der Unterpositionen 2901 10, 2902 20 00, 2902 30 00, 2902 41 00, 2902 42 00, 2902 43 00 und 2902 44 00 der Kombinierten Nomenklatur;
 - 5. der folgenden Positionen und Unterpositionen der Kombinierten Nomenklatur, die als Treibstoffe, als Zusatz oder Verlängerungsmittel von Treibstoffen oder zum Verheizen dienen
   - a) Positionen 1507 bis 1518,
-  - b) Unterposition 3824 90 99,
+  - b) Unterposition 3824 99 86, 3824 99 92 (ausgenommen zubereitete Rostschutzmittel, Amine als wirksame Bestandteile enthaltend, sowie zusammengesetzte anorganische Löse- und Verdünnungsmittel für Lacke und ähnliche Erzeugnisse), 3824 99 93, 3824 99 96 (ausgenommen zubereitete Rostschutzmittel, Amine als wirksame Bestandteile enthaltend, sowie zusammengesetzte anorganische Löse- und Verdünnungsmittel für Lacke und ähnliche Erzeugnisse), 3826 00 10 und 3826 00 90,
   - c) Unterposition 2905 11 00, ausgenommen solche von synthetischer Herkunft,
 sowie Gemische dieser Waren mit anderen Mineralölen;
 - 6. der Position 2207 der Kombinierten Nomenklatur, die durch alkoholische Gärung hergestellt werden und als Treibstoffe, als Zusatz oder Verlängerungsmittel von Treibstoffen dienen, sowie Gemische dieser Waren mit anderen Mineralölen.
@@ -91,26 +91,28 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
 
 **Steuersätze**
 § 3. (1) Die Mineralölsteuer beträgt:
-- 1. für 1 000 l Benzin der Unterpositionen 2710 11 31 (soweit der Bleigehalt 0,013 g je Liter nicht übersteigt), 2710 11 41, 2710 11 45 und 2710 11 49 der Kombinierten Nomenklatur
+- 1. für 1 000 l Benzin der Unterpositionen 2710 12 31 (soweit der Bleigehalt 0,013 g je Liter nicht übersteigt), 2710 12 41, 2710 12 45 und 2710 12 49 der Kombinierten Nomenklatur
   - a) mit einem Gehalt an biogenen Stoffen von mindestens 46 l und einem Schwefelgehalt von höchstens 10 mg/kg, sofern jeweils gleichmäßig verteilt, 482 Euro;
   - b) ansonsten 515 Euro;
-- 2. für 1 000 l Benzin der Unterpositionen 2710 11 31, 2710 11 51 und 2710 11 59 der Kombinierten Nomenklatur
+- 2. für 1 000 l Benzin der Unterpositionen 2710 12 31, 2710 12 51 und 2710 12 59 der Kombinierten Nomenklatur
   - a) mit einem Gehalt an biogenen Stoffen von mindestens 46 l und einem Schwefelgehalt von höchstens 10 mg/kg, sofern jeweils gleichmäßig verteilt, 554 Euro;
   - b) ansonsten 587 Euro;
 - 3. für 1 000 l mittelschwere Öle der Unterpositionen 2710 19 21 und 2710 19 25 der Kombinierten Nomenklatur, 397 Euro;
-- 4. für 1 000 l Gasöle der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, ausgenommen gekennzeichnetes Gasöl,
+- 4. für 1 000 l Gasöle der Unterpositionen 2710 19 43 bis 2710 19 48 und 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur, ausgenommen gekennzeichnetes Gasöl,
   - a) mit einem Gehalt an biogenen Stoffen von mindestens 66 l und einem Schwefelgehalt von höchstens 10 mg/kg, sofern jeweils gleichmäßig verteilt, 397 Euro;
   - b) ansonsten 425 Euro;
 - 5. für 1 000 l gekennzeichnetes Gasöl (§ 9)
   - a) mit einem Schwefelgehalt von höchstens 10 mg/kg, sofern gleichmäßig verteilt, 98 Euro;
   - b) ansonsten 128 Euro;
-- 6. für 1 000 kg gasförmige Kohlenwasserstoffe, die als Treibstoff verwendet werden, ausgenommen Erdgas, 261 Euro;
-- 7. für Heizöle der Unterpositionen 2710 19 61 bis 2710 19 69 der Kombinierten Nomenklatur,
+  - 6. a) für 1000 kg verflüssigte Kohlenwasserstoffe, einschließlich Erdgas (Unterposition 2711 11 00 der Kombinierten Nomenklatur) und Biogas (Unterposition 2711 19 00 der Kombinierten Nomenklatur) 88 Euro;
+  - b) für 1 000 kg gasförmige Kohlenwasserstoffe, die als Treibstoff verwendet werden, ausgenommen Erdgas im Sinne des Erdgasabgabegesetzes, 261 Euro, ansonsten 43 €;
+- 7. für Heizöle der Unterpositionen 2710 19 62 bis 2710 19 68 und 2710 20 31 bis 2710 20 39 der Kombinierten Nomenklatur,
   - a) wenn sie zum Verheizen verwendet werden, für 1 000 kg 60 Euro;
   - b) ansonsten für 1 000 l
     - aa) mit einem Gehalt an biogenen Stoffen von mindestens 66 l und einem Schwefelgehalt von höchstens 10 mg/kg, sofern jeweils gleichmäßig verteilt, 397 Euro;
-- bb) ansonsten 425 Euro; 8. für 1 000 kg Flüssiggase, wenn sie als Treibstoff verwendet werden, 261 €, ansonsten 43 €;
-- 9. andere als die in Z 1 bis 8 angeführten Mineralöle, einschließlich der Mineralöle, auf die gemäß § 2 Abs. 8 die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden sind, unterliegen demselben Steuersatz wie jene Mineralöle, denen sie nach ihrer Beschaffenheit und ihrem Verwendungszweck am nächsten stehen.
+    - bb) ansonsten 425 Euro;
+- 8. für 1 000 kg Flüssiggase (ausgenommen Biogas der Unterposition 2711 19 00 der Kombinierten Nomenklatur), wenn sie als Treibstoff verwendet werden, 261 €, ansonsten 43 €;
+- 9. andere als die in Z 1 bis 8 angeführten Mineralöle, einschließlich der Mineralöle, auf die gemäß § 2 Abs. 8 die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden sind, unterliegen demselben Steuersatz wie jene Mineralöle, denen sie nach ihrem Verwendungszweck und ihrer Beschaffenheit am nächsten stehen.
 (1a) Zur Erreichung des Gehaltes an biogenen Stoffen im Sinne von Abs. 1 können Bioethanol, Fettsäuremethylester, Biogas, Biomethanol, Biodimethylether, Bio-ETBE, Bio-MTBE, synthetische Biokraftstoffe, erneuerbarer Wasserstoff und reines Pflanzenöl eingesetzt werden, wobei die Anrechnung auf den Anteil mit biogenem Ursprung beschränkt ist, insbesondere im Falle von Bio-ETBE auf einen Anteil in Höhe von 37% des beigemischten Bio-ETBE und im Falle von Bio-MTBE auf einen Anteil von 22% des beigemischten Bio-MTBE.
 (2) Die Mineralölsteuer für Kraftstoffe beträgt 515 Euro für 1 000 l, wenn sie anstelle von Benzin als Treibstoff verwendet werden sollen, ansonsten 425 Euro.
 (3) Die Mineralölsteuer für Heizstoffe beträgt für 1 000 l
@@ -138,7 +140,7 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
   - b) das im Rahmen von chemischen Reduktionsverfahren in Hochöfen eingeblasen und als Zusatz zu dem als Hauptbrennstoff verwendeten Koks eingesetzt werden soll,
   - c) der im § 2 Abs. 5 und im § 3 Abs. 1 Z 7 bezeichneten Art, das zur Erzeugung elektrischer Energie verwendet werden soll,
 wenn es auf Grund eines Freischeines (§ 12 Abs. 1) eingeführt, abgegeben oder in einem Steuerlager zu einem solchen Zweck oder in einem Verwendungsbetrieb (§ 12 Abs. 2) zu dem bewilligten Zweck verwendet wird;
-(Anm.: Z 10 aufgehoben durch BGBl. Nr. 427/1996)
+- 10. verflüssigtes Erdgas (Unterposition 2711 11 00 der Kombinierten Nomenklatur), das die Nachhaltigkeitskriterien der Kraftstoffverordnung 2012 oder sonstiger Normen zur Umsetzung der Richtlinie (EU) 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018, S. 82, erfüllt;
 - 11. gasförmige Kohlenwasserstoffe, die bei der Verwertung von Abfällen aus der Verarbeitung landwirtschaftlicher Rohstoffe oder bei der Tierhaltung, bei der Lagerung von Abfällen oder bei der Abwasserreinigung anfallen und als Treibstoffe oder zum Verheizen verwendet werden;
 - 12. gebrauchte Mineralöle im Sinne von § 2 Abs. 1 (Altöle), die entweder unmittelbar nach der Rückgewinnung oder nach einer Aufbereitung für mineralogische Verfahren oder zu einem nach Z 9 lit. a begünstigten Zweck verwendet werden.
 (2) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung
