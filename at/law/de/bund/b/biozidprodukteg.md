@@ -296,7 +296,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der ordent
 § 24. Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40173870","since":"2015-08-14","amended_by":"BGBl. I Nr. 109/2015"} -->
+<!-- {"label":"§ 25","id":"NOR40217513","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Inkrafttreten, Aufhebung von Rechtsvorschriften und Übergangsbestimmungen**
 § 25. (1) Mit Ausnahme des § 1 Abs. 5 Z 1 lit. b und Z 2 lit. h tritt dieses Bundesgesetz mit dem 1. September 2013 in Kraft. Gleichzeitig treten das Biozid-Produkte-Gesetz, BGBl. I Nr. 105/2000, und die gemäß § 46 Abs. 6 des Biozid-Produkte-Gesetzes als Bundesgesetz geltende Verordnung über das Verbot der Verwendung von Stoffen bei Vorratsschutz- und Schädlingsbekämpfungsmitteln, BGBl. Nr. 652/1993, außer Kraft. § 1 Abs. 5 Z 1 lit. b und Z 2 lit. h tritt mit dem 1. Juni 2015 in Kraft.
@@ -308,6 +308,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der ordent
 (7) Packungen von Biozidprodukten, die hinsichtlich der Kennzeichnungsangaben, die in Art. 69 Abs. 1 der Biozidprodukteverordnung angesprochen sind (Gefahrenkennzeichnung), nicht gemäß der CLP-Verordnung gekennzeichnet sein müssen, sondern unter Berücksichtigung der gefährlichen Eigenschaften gemäß § 3 ChemG 1996 gekennzeichnet sind, dürfen, wenn dies nicht dem jeweiligen Zulassungs- oder Registrierungsbescheid widerspricht, noch bis zum 1. Juni 2015 im Bundesgebiet auf dem Markt bereit gestellt werden. Zum 1. Juni 2015 im Bundesgebiet auf dem Markt befindliche Packungen von Biozidprodukten mit einer derartigen Gefahrenkennzeichnung dürfen noch bis zum 1. Juni 2017 abverkauft werden.
 (8) § 25 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten § 1 Abs. 3 bis 5 außer Kraft.
 (9) Giftbezugsbewilligungen und Bestätigungen im Sinne des § 1 Abs. 4 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 105/2013, die vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung BGBl. I Nr. 109/2015 ausgestellt wurden, behalten ihre Gültigkeit bis zum jeweiligen Ablauf ihrer Geltungsdauer. Sie gelten ab dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in der Fassung BGBl. I Nr. 109/2015 als Giftbezugsbewilligungen im Sinne des § 42 des Chemikaliengesetzes 1996 – ChemG 1996, BGBl. I Nr. 53/1997 in der Fassung BGBl. I Nr. 14/2015 bzw. als Bestätigungen im Sinne des § 41 Abs. 3 Z 2 des ChemG 1996. Bescheinigungen für den Bezug von Giften für Betriebe im Sinne des § 1 Abs. 4 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 105/2013, die vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung BGBl. I Nr. 109/2015 ausgestellt wurden, gelten ab dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes als Bescheinigungen im Sinne des § 41 Abs. 3 Z 6 des Chemikaliengesetzes 1996 in der Fassung BGBl. I Nr. 109/2015.
+(10) § 16 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, tritt mit 1. Juli 2020 in Kraft.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40152297","since":"2013-09-01"} -->
