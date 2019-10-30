@@ -588,6 +588,12 @@ Anm. 1: vgl. BGBl. II Nr. 216/2009)
 **Inkrafttreten der Novelle BGBl. I Nr. 100/2018**
 § 38. § 3d Abs. 1 Z 2 und § 14 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR40217628","since":"2019-10-30"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 104/2019**
+§ 39. § 14 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168777","since":"2015-02-21"} -->
 
