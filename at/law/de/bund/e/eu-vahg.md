@@ -245,10 +245,11 @@ Die örtliche Zuständigkeit richtet sich sinngemäß nach dem 2. und 3. Hauptst
 (2) Werden derartige weitergehende Amtshilfeleistungen im Rahmen bilateraler oder multilateraler Übereinkünfte oder Vereinbarungen getätigt, dürfen zu diesem Zweck das elektronische Kommunikationsnetz und die Standardformblätter im Sinne des § 18 genutzt werden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40133630","since":"2012-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40217597","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Inkrafttreten**
-§ 22. Dieses Bundesgesetz tritt mit 1. Jänner 2012 in Kraft. Zugleich tritt das EG-Vollstreckungsamtshilfegesetz (EG-VAHG), BGBl. Nr. 658/1994, außer Kraft. Für Amtshilfeersuchen, die vor dem 1. Jänner 2012 gestellt wurden, sind die Bestimmungen des EG-Vollstreckungsamtshilfegesetzes (EG-VAHG) jedoch weiter anzuwenden.
+§ 22. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2012 in Kraft. Zugleich tritt das EG-Vollstreckungsamtshilfegesetz (EG-VAHG), BGBl. Nr. 658/1994, außer Kraft. Für Amtshilfeersuchen, die vor dem 1. Jänner 2012 gestellt wurden, sind die Bestimmungen des EG-Vollstreckungsamtshilfegesetzes (EG-VAHG) jedoch weiter anzuwenden.
+(2) § 1 Abs. 2 und § 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40133631","since":"2012-01-01"} -->

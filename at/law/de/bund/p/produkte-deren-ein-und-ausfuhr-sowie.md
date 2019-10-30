@@ -96,7 +96,8 @@ begeht ein Finanzvergehen und ist von der Finanzstrafbehörde mit Geldstrafe bis
 (2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40116591","since":"2010-03-27"} -->
+<!-- {"label":"§ 10","id":"NOR40217658","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
-§ 10. Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+§ 10. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(2) § 6 Abs. 1 und § 7 Abs. 2 und 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
