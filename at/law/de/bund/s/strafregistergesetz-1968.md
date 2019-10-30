@@ -241,7 +241,7 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 § 13c. Über Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Landesverwaltungsgericht.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40203073","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 14","id":"NOR40217832","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Schlußbestimmungen**
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1968 in Kraft.
@@ -263,6 +263,7 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 (12) Die §§ 10 Abs. 1a und 1b, sowie 11 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 treten mit 1. Jänner 2014 in Kraft.
 (13) Die §§ 10a, 10b Abs. 1 und 2, 11 Abs. 5 und 14b in der Fassung des Bundesgesetzes, BGBl. I Nr. 107/2014, treten mit 1. April 2015 in Kraft.
 (14) § 1 Abs. 2 und 3, § 8 Abs. 1, 2 und 5, § 9 Abs. 1 Z 2a und 2b, § 9a Abs. 1 Z 5 und 6, § 10 Abs. 1a und 4, § 10a Abs. 1 und 3, § 10b Abs. 1 und 2, § 11 Abs. 6, § 12 samt Überschrift, § 13a samt Überschrift sowie § 14a Abs. 1 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(15) § 4 Abs. 5, § 9 Abs. 1 Z 3 und Z 4, die Überschrift zu § 9a, § 9a Abs. 1 Z 1 und Abs. 2, § 10b Abs. 2 erster und dritter Satz und § 12 Abs. 1 zweiter Satz in der Fassung des Dritten Gewaltschutzgesetzes, BGBl. I Nr. 105/2019, treten mit 1. Jänner 2020, § 10 Abs. 1c und Abs. 1d und § 11 Abs. 4a treten mit 1. Juli 2020 in Kraft.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40203074","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
