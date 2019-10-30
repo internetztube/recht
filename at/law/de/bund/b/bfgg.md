@@ -136,25 +136,25 @@ language_status: "official"
 (10) In Wahrnehmung ihrer sich nach §§ 8 bis 10 ergebenden Aufgaben sind die Richterinnen und Richter an keine Weisungen gebunden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40146305","since":"2013-01-12"} -->
+<!-- {"label":"§ 9","id":"NOR40218514","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Geschäftsverteilungsausschuss**
 § 9. (1) Dem Geschäftsverteilungsausschuss obliegt die Beschlussfassung der Geschäftsverteilung, die Vorbereitung der Beschlussfassung der Geschäftsordnung und des Tätigkeitsberichts in der Vollversammlung sowie die Vorbereitung anderer Tagesordnungspunkte, insbesondere die Vorbereitung von Wahlen durch die Vollversammlung (§ 8 Abs. 2 Z 3 bis 5). Dem Geschäftsverteilungsausschuss obliegt auch die Beratung über die Ergebnisse des Controllings der Controllingstelle, die ihm zeitnahe vor der Beschlussfassung der Geschäftsverteilung gesammelt von der Präsidentin oder vom Präsidenten vorzulegen sind.
 (2) Der Geschäftsverteilungsausschuss ist von der Präsidentin oder vom Präsidenten in jenen Angelegenheiten der Justizverwaltung anzuhören, die in Ausführung der Geschäftsverteilung (§ 13) und der Geschäftsordnung (§ 6 Abs. 3) ergehen.
-(3) Der Geschäftsverteilungsausschuss besteht aus der Präsidentin oder dem Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten sowie weiteren 13 von der Vollversammlung aus ihrer Mitte gewählten Mitgliedern (Wahlmitglieder).
-(4) Die Mitglieder und Ersatzmitglieder des Geschäftsverteilungsausschusses sind für die Dauer von sechs Jahren unter sinngemäßer Anwendung von § 39 bis § 46 RStDG zu wählen. Wiederbestellungen sind zulässig.
-(5) Für die Mitglieder des Geschäftsverteilungsausschusses ist in der Geschäftsordnung die erforderliche Anzahl von Ersatzmitgliedern vorzusehen.
+(3) Der Geschäftsverteilungsausschuss besteht aus der Präsidentin oder dem Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten sowie weiteren fünf von der Vollversammlung aus ihrer Mitte gewählten Mitgliedern (Wahlmitglieder).
+(4) Die Mitglieder und Ersatzmitglieder des Geschäftsverteilungsausschusses sind für die Dauer von vier Jahren unter sinngemäßer Anwendung von § 39 bis § 46 RStDG zu wählen. Wiederbestellungen sind zulässig.
+(5) Für die Wahlmitglieder sind von der Vollversammlung aus ihrer Mitte 15 Ersatzmitglieder zu wählen.
 (6) Die gewählten Mitglieder und Ersatzmitglieder des Ausschusses bleiben bis zur Bestellung der neuen Mitglieder im Amt. Ihre Mitgliedschaft kann nur aus wichtigen dienstlichen Gründen durch Beschluss der Vollversammlung, der einer Mehrheit von zwei Dritteln der abgegebenen Stimmen bedarf, vorzeitig beendet werden. Im Fall einer vorzeitigen Beendigung der Mitgliedschaft ist eine Nachwahl vorzunehmen; bis zu diesem Zeitpunkt tritt das erstgereihte Ersatzmitglied an die Stelle des ausgeschiedenen Mitglieds.
 (7) Die Sitzungen sind von der Präsidentin oder vom Präsidenten, im Falle ihrer oder seiner Verhinderung von ihrem oder seinem Vertreter (§ 5 Abs. 3) unter Anschluss einer Tagesordnung einzuberufen und zu leiten. Für das Verfahren im Ausschuss gelten die Bestimmungen des § 8 Abs. 3 bis 8 sinngemäß. Das Protokoll über die Sitzungen ist allen Richterinnen und Richtern (§ 3 Abs. 1) zugänglich zu machen.
 (8) Jede Richterin und jeder Richter (§ 3 Abs. 1) ist berechtigt, an den Geschäftsverteilungsausschuss Anträge zu stellen. Den anderen Richterinnen und Richtern steht es frei, zu diesen Anträgen Gegenanträge oder Abänderungsanträge zu stellen. Alle Anträge sind zu begründen. Der Geschäftsverteilungsausschuss kann beschließen, dass zu Sitzungen weitere Richterinnen und Richter beratend beigezogen werden.
 (9) Der Geschäftsverteilungsausschuss kann einer Einzelrichterin oder einem Einzelrichter oder Senat eine ihr oder ihm zufallende Rechtssache durch Verfügung abnehmen, wenn die Einzelrichterin oder der Einzelrichter oder Senat verhindert oder wegen des Umfangs ihrer oder seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40146306","since":"2013-01-12"} -->
+<!-- {"label":"§ 10","id":"NOR40218515","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Personalsenat**
 § 10. (1) Dem Personalsenat obliegen die in diesem Gesetz und die im RStDG genannten Aufgaben, soweit das BFGG nicht anderes bestimmt.
-(2) Der Personalsenat besteht aus der Präsidentin oder dem Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten sowie weiteren fünf von der Vollversammlung aus ihrer Mitte auf die Dauer von sechs Jahren gewählten Mitgliedern (Wahlmitglieder). Wiederbestellungen sind zulässig. Für die Wahlmitglieder sind von der Vollversammlung aus ihrer Mitte 15 Ersatzmitglieder zu wählen. Im Übrigen gelten hinsichtlich der Zusammensetzung der Wahl und der Geschäftsführung des Personalsenates die Bestimmungen des Richter- und Staatsanwaltsdienstrechtsgesetzes – RStDG, BGBl. Nr. 305/1961, über den Personalsenat.
+(2) Der Personalsenat besteht aus der Präsidentin oder dem Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten sowie weiteren fünf von der Vollversammlung aus ihrer Mitte auf die Dauer von vier Jahren gewählten Mitgliedern (Wahlmitglieder). Wiederbestellungen sind zulässig. Für die Wahlmitglieder sind von der Vollversammlung aus ihrer Mitte 15 Ersatzmitglieder zu wählen. Im Übrigen gelten hinsichtlich der Zusammensetzung der Wahl und der Geschäftsführung des Personalsenates die Bestimmungen des Richter- und Staatsanwaltsdienstrechtsgesetzes – RStDG, BGBl. Nr. 305/1961, über den Personalsenat.
 (3) Dem Personalsenat obliegt die Wahl der Senatsvorsitzenden auf sechs Jahre über Vorschlag der Präsidentin oder des Präsidenten sowie deren Abberufung aus wichtigen dienstlichen Gründen. Die Wahl bedarf der Zustimmung der betroffenen Richterin oder des betroffenen Richters.
 (4) Der Personalsenat kann beschließen, dass zu Sitzungen weitere Richterinnen und Richter beratend beigezogen werden.
 
@@ -341,7 +341,7 @@ language_status: "official"
 § 26. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40216038","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 27","id":"NOR40219085","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Inkrafttreten**
 § 27. (1) § 1 tritt mit 1. Jänner 2014 in Kraft. Gleichzeitig tritt das Bundesgesetz über den unabhängigen Finanzsenat (UFS-Gesetz – UFSG), BGBl. I Nr. 97/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 51/2012, außer Kraft.
