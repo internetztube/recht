@@ -644,3 +644,9 @@ Dieser Zuschlag ist jeweils dem Solidaritäts- und Strukturfonds für Tabaktrafi
 <!-- {"label":"§ 47j","id":"NOR40211333","since":"2019-01-10","amended_by":"BGBl. I Nr. 5/2019"} -->
 
 § 47j. § 9 Abs. 1 zweiter Satz, § 11 Abs. 1, § 38 Abs. 3 Z 4a und Abs. 4 Z 4a und § 38 Abs. 5 letzter Satz und Abs. 6, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2019, treten mit 1. April 2019 in Kraft.
+
+## § 47l
+<!-- {"label":"§ 47l","id":"NOR40218572","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+
+§ 47l. (1) § 14a Abs. 2, § 16 Abs. 5, § 30, § 35 Abs. 6 und 9, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019, treten mit 1. Jänner 2020 in Kraft.
+(2) § 38 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 tritt mit 1. April 2020 in Kraft.

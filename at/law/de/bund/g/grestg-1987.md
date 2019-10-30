@@ -204,11 +204,11 @@ die am Erwerbsvorgang beteiligten Personen.
 - 3. ein anderer als der Erwerber des Grundstückes dem Veräußerer nachträglich eine Leistung als Gegenleistung dafür gewährt, daß der Veräußerer dem Erwerber das Grundstück überläßt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40173908","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40218865","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Befugnis zur Selbstberechnung**
 § 11. (1) Rechtsanwälte und Notare (Parteienvertreter) sind nach Maßgabe der §§ 12, 13 und 15 befugt, die Steuer für Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, als Bevollmächtigte eines Steuerschuldners selbst zu berechnen, wenn die Selbstberechnung innerhalb der Frist für die Vorlage der Abgabenerklärung (§ 10) erfolgt. Die Anwendung des § 17 ist von der Selbstberechnung ausgenommen.
-(2) Das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel kann die Befugnisse gemäß Abs. 1 mit Bescheid aberkennen, wenn der Parteienverteter vorsätzlich oder wiederholt grob fahrlässig die Bestimmungen der §§ 13 und 15 verletzt. Die Aberkennung kann für mindestens drei Jahre oder unbefristet erfolgen. Von der Aberkennung sowie von deren Aufhebung sind die vier Präsidenten der Oberlandesgerichte zu verständigen. Bei unbefristeter Aberkennung kann frühestens fünf Jahre nach Aberkennung auf Antrag des Parteienvertreters der Aberkennungsbescheid aufgehoben werden, wenn glaubhaft ist, daß der Parteienvertreter in Hinkunft seinen abgabenrechtlichen Pflichten nachkommen wird.
+(2) Das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel kann die Befugnisse gemäß Abs. 1 mit Bescheid aberkennen, wenn der Parteienverteter vorsätzlich oder wiederholt grob fahrlässig die Bestimmungen der §§ 13 und 15 verletzt. Die Aberkennung kann für mindestens drei Jahre oder unbefristet erfolgen. Von der Aberkennung sowie von deren Aufhebung sind die vier Präsidenten der Oberlandesgerichte sowie die jeweils zuständige Rechtsanwaltskammer oder Notariatskammer zu verständigen. Bei unbefristeter Aberkennung kann frühestens fünf Jahre nach Aberkennung auf Antrag des Parteienvertreters der Aberkennungsbescheid aufgehoben werden, wenn glaubhaft ist, daß der Parteienvertreter in Hinkunft seinen abgabenrechtlichen Pflichten nachkommen wird.
 (3) Der Steuerschuldner hat dem selbstberechnenden Parteienvertreter die Grundlagen für die Selbstberechnung anzugeben und deren Richtigkeit und Vollständigkeit schriftlich zu bestätigen. Entsprechen die der Selbstberechnung zugrundeliegenden Angaben nicht den tatsächlichen Gegebenheiten, haben die in § 9 genannten Personen die Verpflichtungen des § 10 zu erfüllen; § 10 Abs. 1 letzter Satz ist nicht anzuwenden.
 
 ## § 12
@@ -256,7 +256,7 @@ die am Erwerbsvorgang beteiligten Personen.
 (5) Anträge nach Abs. 1 bis 4 sind bis zum Ablauf des fünften Kalenderjahres zu stellen, das auf das Jahr folgt, in dem das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründende Ereignis eingetreten ist. Die Frist endet keinesfalls jedoch vor Ablauf eines Jahres nach Wirksamwerden der Festsetzung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40218866","since":"2018-08-15","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 18","id":"NOR40218874","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Übergangsbestimmungen und Aufhebung bisheriger Rechtsvorschriften**
 § 18. (1) Die Bestimmungen dieses Bundesgesetzes sind auf alle Erwerbsvorgänge anzuwenden, die nach dem 30. Juni 1987 verwirklicht werden. Andere Rechtsvorschriften, die eine Grunderwerbsteuerbefreiung vorsehen, sind für Erwerbsvorgänge, die nach dem 30. Juni 1987 verwirklicht werden, nicht mehr anzuwenden. Die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten grunderwerbsteuerlichen Begünstigungen bleiben unberührt. Die in den §§ 2 und 10 des Strukturverbesserungsgesetzes, BGBl. Nr. 69/1969, in der jeweils geltenden Fassung, enthaltenen Grunderwerbsteuerbefreiungen finden auf Erwerbsvorgänge Anwendung, bei welchen die der Verschmelzung oder Einbringung zugrunde zu legende Bilanz der übertragenden Gesellschaft oder des Einbringenden auf einen Zeitpunkt aufgestellt ist, der vor dem 1. Juli 1987 liegt.
