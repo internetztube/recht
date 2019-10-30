@@ -79,8 +79,22 @@ unter Einhaltung der DSGVO und des DSG zu übermitteln.
 (Anm.: Abs. 4 aufgehoben durch Art. 29 Z 3, BGBl. I Nr. 37/2018)
 (5) Medizinische Masseure und Heilmasseure haben anderen Angehörigen der Gesundheitsberufe, die die betroffenen Patienten behandeln oder pflegen, die für die Behandlung und Pflege erforderlichen Auskünfte zu erteilen.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40218015","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+
+**Anzeigepflicht**
+§ 3a. (1) Medizinische Masseure und Heilmasseure sind zur Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft verpflichtet, wenn sich in Ausübung der beruflichen Tätigkeit der begründete Verdacht ergibt, dass durch eine gerichtlich strafbare Handlung
+- 1. der Tod, eine schwere Körperverletzung oder eine Vergewaltigung herbeigeführt wurde oder
+- 2. Kinder oder Jugendliche misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind oder
+- 3. nicht handlungs- oder entscheidungsfähige oder wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlose Volljährige misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind.
+(2) Eine Pflicht zur Anzeige nach Abs. 1 besteht nicht, wenn
+- 1. die Anzeige dem ausdrücklichen Willen des volljährigen handlungs- oder entscheidungsfähigen Patienten widersprechen würde, sofern keine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 2. die Anzeige im konkreten Fall die berufliche Tätigkeit beeinträchtigen würde, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf, sofern nicht eine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 3. der Berufsangehörige, der seine berufliche Tätigkeit im Dienstverhältnis ausübt, eine entsprechende Meldung an den Dienstgeber erstattet hat und durch diesen eine Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft erfolgt ist.
+(3) Weiters kann in Fällen des Abs. 1 Z 2 die Anzeige unterbleiben, wenn sich der Verdacht gegen einen Angehörigen (§ 72 Strafgesetzbuch – StGB, BGBl. Nr. 60/1974) richtet, sofern dies das Wohl des Kindes oder Jugendlichen erfordert und eine Mitteilung an die Kinder- und Jugendhilfeträger und gegebenenfalls eine Einbeziehung einer Kinderschutzeinrichtung an einer Krankenanstalt erfolgt.
+
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40037414","since":"2003-04-01"} -->
+<!-- {"label":"§ 4","id":"NOR40218013","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Verschwiegenheitspflicht**
 § 4. (1) Medizinische Masseure und Heilmasseure sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufs anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
@@ -89,6 +103,10 @@ unter Einhaltung der DSGVO und des DSG zu übermitteln.
 - 2. Mitteilungen an die Sozialversicherungsträger, Krankenfürsorgeanstalten oder sonstige Kostenträger in dem Umfang, als er für den Empfänger zur Wahrnehmung der ihm übertragenen Aufgaben eine wesentliche Voraussetzung bildet, erforderlich sind,
 - 3. die durch die Offenbarung des Geheimnisses bedrohte Person den medizinischen Masseur oder den Heilmasseur von der Geheimhaltung entbunden hat,
 - 4. die Offenbarung des Geheimnisses nach Art und Inhalt zum Schutz höherwertiger Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege unbedingt erforderlich ist.
+(3) Weiters besteht die Verschwiegenheitspflicht nicht, soweit der Berufsangehörige
+- 1. der Anzeigepflicht gemäß § 3a oder
+- 2. der Mitteilungspflicht gemäß § 37 Bundes-Kinder- und Jugendhilfegesetz 2013 (B-KJHG 2013), BGBl. I Nr. 69/2013,
+nachkommt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40037415","since":"2003-04-01"} -->
@@ -139,16 +157,6 @@ zu Heilzwecken nach ärztlicher Anordnung unter Anleitung und Aufsicht eines Arz
 - 2. anderer verwechselbarer Berufs- und Ausbildungsbezeichnungen durch hiezu nicht berechtigte Personen oder
 - 3. anderer als der gesetzlich zugelassenen Berufsbezeichnungen
 ist verboten.
-
-## § 7
-<!-- {"label":"§ 7","id":"NOR40037417","since":"2003-04-01"} -->
-
-**Meldepflicht**
-§ 7. Ergibt sich für den medizinischen Masseur in Ausübung seines Berufs der Verdacht, dass
-- 1. durch eine gerichtlich strafbare Handlung der Tod oder eine schwere Körperverletzung herbeigeführt wurde,
-- 2. eine volljährige Person, die ihre Interessen nicht selbst wahrzunehmen vermag, misshandelt, gequält, vernachlässigt oder exuell missbraucht worden ist,
-- 3. ein Minderjähriger misshandelt, gequält, vernachlässigt oder sexuell missbraucht worden ist,
-so hat der medizinische Masseur unverzüglich Meldung an den Dienstgeber zu erstatten.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40204907","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
@@ -514,14 +522,10 @@ zu informieren. Dabei ist sicherzustellen, dass in jedem Fall die der behandelte
 (2) Im Falle des Ablebens eines freiberuflich tätigen Heilmasseurs ist sein Erbe oder sonstiger Rechtsnachfolger unter Wahrung des Datenschutzes verpflichtet, die Dokumentation für die der Aufbewahrungspflicht entsprechende Dauer gegen Ersatz der Aufbewahrungskosten dem Amt der zuständigen Landesregierung oder einem von diesem Amt benannten Dritten zu übermitteln.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40037445","since":"2003-04-01"} -->
+<!-- {"label":"§ 35","id":"NOR40218014","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Besondere Verschwiegenheitspflicht, Anzeige- und Meldepflicht**
-§ 35. (1) Die Verschwiegenheitspflicht eines freiberuflich tätigen Heilmasseurs gemäß § 4 Abs. 1 besteht auch insoweit nicht, als die für die Honorarabrechnung gegenüber den Krankenversicherungsträgern, Krankenanstalten, sonstigen Kostenträgern oder Patienten erforderlichen Unterlagen zum Zweck der Abrechnung, auch im automationsunterstützten Verfahren, Dienstleistungsunternehmen überlassen werden. Eine allfällige Speicherung darf nur so erfolgen, dass Betroffene weder bestimmt werden können noch mit hoher Wahrscheinlichkeit bestimmbar sind.
-(2) Ergibt sich für den freiberuflich tätigen Heilmasseur in Ausübung seines Berufs der Verdacht, dass durch eine gerichtlich strafbare Handlung der Tod oder die schwere Körperverletzung herbeigeführt wurde, so hat der Heilmasseur, sofern Abs. 3 nicht anders bestimmt, der Sicherheitsbehörde unverzüglich Anzeige zu erstatten. Gleiches gilt im Fall des Verdachts, dass eine volljährige Person, die ihre Interessen nicht selbst wahrzunehmen vermag, misshandelt, gequält, vernachlässigt oder sexuell missbraucht worden ist.
-(3) Ergibt sich für den freiberuflich tätigen Heilmasseur in Ausübung seines Berufs der Verdacht, dass ein Minderjähriger misshandelt, gequält, vernachlässigt oder sexuell missbraucht worden ist, so hat der Heilmasseur Anzeige an die Sicherheitsbehörde zu erstatten. Richtet sich der Verdacht gegen einen nahen Angehörigen (§ 166 StGB), so kann die Anzeige so lange unterbleiben, als dies das Wohl des Minderjährigen erfordert und eine Zusammenarbeit mit dem Jugendwohlfahrtsträger und gegebenenfalls eine Einbeziehung einer Kinderschutzeinrichtung an einer Krankenanstalt erfolgt.
-(4) In den Fällen einer vorsätzlich begangenen schweren Körperverletzung hat der freiberuflich tätige Heilmasseur auf bestehende Opferschutzeinrichtungen hinzuweisen. In den Fällen des Abs. 3 hat er überdies unverzüglich und nachweislich Meldung an den zuständigen Jugendwohlfahrtsträger zu erstatten.
-(5) In den Fällen eines Verdachts im Sinne des Abs. 2 sind Aufzeichnungen über die den Verdacht begründenden Wahrnehmungen zu führen. Den gemäß Abs. 3 oder 4 verständigten Behörden oder öffentlichen Dienststellen ist hierüber Auskunft zu erteilen.
+§ 35. Die Verschwiegenheitspflicht eines freiberuflich tätigen Heilmasseurs gemäß § 4 Abs. 1 besteht auch insoweit nicht, als die für die Honorarabrechnung gegenüber den Krankenversicherungsträgern, Krankenanstalten, sonstigen Kostenträgern oder Patienten erforderlichen Unterlagen zum Zweck der Abrechnung, auch im automationsunterstützten Verfahren, Dienstleistungsunternehmen überlassen werden. Eine allfällige Speicherung darf nur so erfolgen, dass Betroffene weder bestimmt werden können noch mit hoher Wahrscheinlichkeit bestimmbar sind.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40204909","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
