@@ -22,7 +22,7 @@ language_status: "official"
 (Anm.: Abs. 3 bis 5 aufgehoben durch BGBl. I Nr. 151/2009)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40219023","since":"2019-09-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40219029","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 2. (1) Mineralöl im Sinne dieses Bundesgesetzes sind die Waren
 - 1. der Positionen 2705 bis 2712 und 2715 der Kombinierten Nomenklatur, ausgenommen Erdgas der Unterposition 2711 21 00 der Kombinierten Nomenklatur;
@@ -87,7 +87,7 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
   - b) beim Eingang aus Drittgebieten der Ort, an dem das Mineralöl in sinngemäßer Anwendung von Art. 139 des Zollkodex zu gestellen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40219024","since":"2019-09-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40219030","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Steuersätze**
 § 3. (1) Die Mineralölsteuer beträgt:
@@ -119,7 +119,7 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
 (4) Liter (l) im Sinne dieses Bundesgesetzes ist das Liter bei +15 °C. Das Gewicht der Umschließungen gehört nicht zum Gewicht des Mineralöls.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40219025","since":"2019-09-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40219031","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Steuerbefreiungen**
 § 4. (1) Von der Mineralölsteuer sind befreit:
@@ -187,10 +187,10 @@ wenn es auf Grund eines Freischeines (§ 12 Abs. 1) eingeführt, abgegeben oder 
 (7) Nähere Bestimmungen betreffend Antragstellung, Antragsfristen, Verfahren, Nachweis der gemäß § 3 Abs. 1 Z 4 entrichteten Mineralölsteuer, Nachweis des tatsächlichen Verbrauchs, Obergrenzen gemäß Abs. 3 Z 1 sowie Festlegung pauschaler Verbrauchssätze sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung festzulegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40124374","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40219011","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Begünstigte Anlagen zur Erzeugung von Wärme und elektrischer Energie**
-§ 8. (1) Für Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet wurde und das zum Antrieb von Motoren begünstigter Anlagen verwendet wurde, ist von der darauf entfallenden Mineralölsteuer auf Antrag ein Betrag von 0,299 Euro je Liter zu vergüten.
+§ 8. (1) Für Gasöl der Unterpositionen 2710 19 43 bis 2710 19 48 und 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet wurde und das zum Antrieb von Motoren begünstigter Anlagen verwendet wurde, ist von der darauf entfallenden Mineralölsteuer auf Antrag ein Betrag von 0,299 Euro je Liter zu vergüten.
 (2) Begünstigte Anlagen sind
 - 1. stationäre Anlagen zur gemeinsamen Erzeugung von elektrischer Energie und Wärme (Gesamtenergieanlagen),
 - 2. stationäre Anlagen, die ausschließlich zur Erzeugung elektrischer Energie dienen,
@@ -200,11 +200,11 @@ wenn die Antriebsenergie des mit Gasöl betriebenen Motors ausschließlich für 
 (4) Der Antrag auf Mineralölsteuervergütung ist bei dem Zollamt, in dessen Bereich sich die begünstigte Anlage befindet, schriftlich einzubringen. Der Antrag ist nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verwendung des Gasöls folgenden Kalenderjahres zu stellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40178588","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 9","id":"NOR40219012","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **3. Gekennzeichnetes Gasöl**
 **Begriff, Verwendung**
-§ 9. (1) Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, das zu dem im § 3 Abs. 1 Z 5 angeführten Steuersatz abgegeben werden soll, ist besonders zu kennzeichnen (gekennzeichnetes Gasöl). Im Steuergebiet darf die Kennzeichnung nur in einem Steuerlager erfolgen, das über eine Bewilligung nach Abs. 3 verfügt, andernfalls gilt das Gasöl nicht als gekennzeichnet.
+§ 9. (1) Gasöl der Unterpositionen 2710 19 43 bis 2710 19 48 und 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur, das zu dem im § 3 Abs. 1 Z 5 angeführten Steuersatz abgegeben werden soll, ist besonders zu kennzeichnen (gekennzeichnetes Gasöl). Im Steuergebiet darf die Kennzeichnung nur in einem Steuerlager erfolgen, das über eine Bewilligung nach Abs. 3 verfügt, andernfalls gilt das Gasöl nicht als gekennzeichnet.
 (2) Zur besonderen Kennzeichnung ist das Gasöl zu färben und mit einem Zusatz zu versehen, der auch in starken Verdünnungen nachweisbar ist. Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung die Art der Kennzeichnungsstoffe und die Mengen, welche in dem zum Verheizen bestimmten Gasöl enthalten sein müssen, zu bestimmen. Sind EU-rechtlich Kennzeichnungen vorgesehen, ist dabei auf diese Bedacht zu nehmen.
 (3) Dem Inhaber eines Steuerlagers ist auf Antrag die Bewilligung zur Kennzeichnung von Gasöl zu erteilen, wenn in seinem Betrieb geeignete Dosiereinrichtungen, Rührwerke oder vergleichbare Einrichtungen vorhanden sind, mit deren Hilfe eine ordnungsgemäße Kennzeichnung gewährleistet ist. Der Antrag ist bei dem für die Erteilung der Bewilligung für das Steuerlager zuständigen Zollamt schriftlich einzubringen. Der Antrag muß alle Angaben über die für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten; beizufügen sind die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben. Die Bewilligung ist zu widerrufen, wenn Gasöl nicht ordnungsgemäß gekennzeichnet wird oder die Einrichtungen, die zur Kennzeichnung verwendet werden, eine ordnungsgemäße Kennzeichnung nicht mehr gewährleisten.
 (4) In das Steuergebiet eingebrachtes Gasöl gilt vorbehaltlich gegenteiliger Feststellung als gekennzeichnet, wenn eine Bescheinigung der für den Lieferer zuständigen Verbrauchsteuerverwaltung, des Herstellers oder des ausländischen Kennzeichners darüber vorgelegt wird, daß das Gasöl außerhalb des Steuergebiets gekennzeichnet worden ist und nach Art und Menge die in der nach Abs. 2 erlassenen Verordnung genannten Kennzeichnungsstoffe enthält.
@@ -751,13 +751,14 @@ Der zweite Satz gilt auch, wenn die Mineralöle auf Rechnung der natürlichen Pe
 (3) Werden im Herstellungsbetrieb Mineralöle bearbeitet, auf die gemäß § 2 Abs. 8 die Bestimmungen über Kraftstoffe und Heizstoffe anzuwenden sind, besteht eine Aufzeichnungspflicht nur, wenn das Zollamt aus steuerlichen Gründen eine Aufzeichnung angeordnet hat.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12055302","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 53","id":"NOR40219027","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 53. (1) Der Inhaber eines Mineralöllagers hat Aufzeichnungen zu führen, aus denen hervorgehen muß, wieviel Mineralöl
 - 1. in das Mineralöllager aufgenommen wurde;
 - 2. im Mineralöllager verbraucht wurde;
 - 3. aus dem Mineralöllager weggebracht wurde.
 (2) Die Aufzeichnungen müssen den Bestimmungen des § 52 Abs. 2 Z 2 bis 5 entsprechen. § 52 Abs. 3 gilt sinngemäß.
+(3) Der Inhaber eines Mineralöllagers kann in den Fällen des § 52 Abs. 2 Z 4 lit. d seine Aufzeichnungspflichten auf Dritte übertragen, denen die für die Erfüllung der Aufzeichnungspflichten erforderlichen Informationen und Nachweise vorliegen. Dies setzt voraus, dass diese Dritten sich nachweislich bereit erklären, gegenüber dem Zollamt alle von diesem angeforderten Auskünfte zu erteilen und Nachweise beizubringen. Kommt es zur Entstehung einer Steuerschuld nach § 21 Abs. 1 Z 2 lit. b oder Z 3, ist der Dritte gemeinsam mit dem Lieferer Steuerschuldner nach § 22 Abs. 1 Z 2.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40190046","since":"2017-10-01","amended_by":"BGBl. I Nr. 117/2016"} -->
@@ -980,6 +981,14 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 <!-- {"label":"§ 64r","id":"NOR40190048","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 § 64r. § 4 Abs. 1 Z 1, Abs. 2 Z 4 und Z 5 und Abs. 3, § 5 Abs. 3, Abs. 3a, Abs. 5 Z 1a, Z 1b und Z 3, § 12 Abs. 1, 2 und 4, § 15 Abs. 3 und 4, § 52 Abs. 2 Z 4 lit. c und d und § 54 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016, treten mit 1. Oktober 2017 in Kraft und sind auf jene Mineralöle anzuwenden, die nach dem 30. September 2017 als Luftfahrtbetriebsstoffe nach § 4 Abs. 1 Z 1 abgegeben werden.
+
+## § 64t
+<!-- {"label":"§ 64t","id":"NOR40219028","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+
+§ 64t. (1) § 1 Abs. 1, § 2 Abs. 4, Abs. 4a, Abs. 4b und Abs. 8 zweiter Satz, § 3 Abs. 1a, § 4 Abs. 1 Z 7, § 5 Abs. 1 Z 3 und Z 4 sowie Abs. 2 Z 1, § 11 Abs. 3 fünfter Satz, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019, treten mit 1. September 2019 in Kraft. Mit Inkrafttreten der Änderungen des Mineralölsteuergesetzes durch das Finanz-Organisationsreformgesetz BGBl. I Nr. 104/2019 wird in § 5 Abs. 1 Z 4 und § 53 Abs. 3 nach dem Wort „Zollamt“ das Wort „Österreich“ eingefügt.
+(2) § 2 Abs. 1 Z 1, § 3 Abs. 1 Z 6 und Z 8 sowie § 4 Abs. 1 Z 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 finden ab dem Zeitpunkt Anwendung, zu dem § 2 Abs. 1 Erdgasabgabegesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 anwendbar ist. Der Bundesminister für Finanzen hat eine Verschiebung dieses Zeitpunktes im Bundesgesetzblatt kund zu machen (Anm. 1). In diesem Fall sind die genannten Bestimmungen am ersten Tag des zweitfolgenden Monats nach der Erfüllung EU-rechtlicher Verpflichtungen anzuwenden und auch dieser Zeitpunkt durch den Bundesminister für Finanzen im Bundesgesetzblatt kund zu machen.
+(_______________________
+Anm. 1: Der Zeitpunkt der Anwendung von § 2 Abs. 1 Z 1 und § 4 Abs. 1 Z 10 in der Fassung des Finanz-Organisationsreformgesetzes, BGBl. I Nr. 104/2019, wird infolge der Verschiebung der Anwendbarkeit von § 2 Abs. 1 Z 1 Erdgasabgabegesetz verschoben (vgl. BGBl. II Nr. 440/2019)).
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12053747","since":"1995-01-01"} -->
