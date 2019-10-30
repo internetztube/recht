@@ -581,7 +581,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (2) Der Erlassung einer Verordnung auf Grund des zweiten Abschnittes dieses Gesetzes hat die Anhörung der Körperschaften voranzugehen, denen gesetzlich die Vertretung der in Betracht kommenden Interessen obliegt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40212405","since":"2018-12-29","amended_by":"BGBl. I Nr. 109/2018"} -->
+<!-- {"label":"§ 44","id":"NOR40218113","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Inkrafttreten**
 § 44. (1) Die §§ 2 Abs. 1 bis 6, 28a, 29 Abs. 2 und 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. April 2000 in Kraft.
@@ -595,6 +595,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (9) § 30 samt Überschrift tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, frühestens jedoch mit Ablauf des 30. Mai 2015 außer Kraft.
 (10) § 1a Abs. 4 und Z 32 des Anhanges in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2016 treten mit dem Ablauf eines Monats nach der Kundmachung in Kraft und sind auch auf Verträge anzuwenden, die vor diesem Zeitpunkt abgeschlossen wurden.
 (11) Die §§ 13, 25 Abs. 3 und 26a bis 26j in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2018 treten mit Ablauf eines Monats nach der Kundmachung in Kraft.
+(12) Die Überschrift des 6. Unterabschnitts, § 35, § 36 Abs. 1 und § 37 Abs. 1 und 3 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40212406","since":"2018-12-29","amended_by":"BGBl. I Nr. 109/2018"} -->
