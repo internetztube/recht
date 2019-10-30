@@ -348,6 +348,8 @@ language_status: "official"
 (2) § 24 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016 tritt mit 1. Jänner 2017 in Kraft.
 (3) § 24 in der Fassung des Bundesgesetzes, BGBl. I Nr. 104/2018, tritt mit Beginn des siebenten auf den Tag der Kundmachung der Verfügbarkeit des Teilnehmerverzeichnisses gemäß § 28a Abs. 3 ZustG durch den Bundesminister für Digitalisierung und Wirtschaftsstandort folgenden Monats in Kraft (Anm. 1).
 (4) § 1 Abs. 3 Z 4 und Z 5 und § 24 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 treten mit 1. September 2019 in Kraft.
+(5) § 1 Abs. 2 und 3 und § 24 Abs. 7, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 treten mit 1. Juli 2020 in Kraft.
+(6) § 9 Abs. 3 und 4 sowie § 10 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 ist erstmals auf jene Periode des Geschäftsverteilungsausschusses anzuwenden, die im Jahr 2020 beginnt.
 (________________
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht.)
 
