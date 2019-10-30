@@ -23,14 +23,15 @@ language_status: "official"
 (3) Steuergebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40163387","since":"2014-08-12","amended_by":"BGBl. I Nr. 64/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40218269","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Steuerbefreiungen**
 § 2. Von der Abgabe sind befreit:
   - 1. a) Elektrizitätserzeuger, wenn die selbst erzeugte Menge elektrischer Energie, die nicht in das Netz eingespeist, sondern selbst verbraucht wird, nicht größer als 5 000 kWh pro Jahr ist;
   - b) Elektrizitätserzeuger, soweit die aus erneuerbaren Primärenergieträgern selbst erzeugte elektrische Energie nicht in das Netz eingespeist, sondern selbst verbraucht wird, für die jährlich nachweisbar selbst verbrauchte elektrische Energie bis zu einer Menge von 25 000 kWh pro Jahr;
 - 2. elektrische Energie, soweit sie für die Erzeugung und Fortleitung von elektrischer Energie, von Erdgas oder von Mineralöl verwendet wird;
-- 3. elektrische Energie, soweit sie für nichtenergetische Zwecke verwendet wird. Die Befreiung erfolgt im Wege einer Vergütung an denjenigen, der die elektrische Energie verwendet. Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsgesetzes anzuwenden, wobei die Vergütung auch monatlich erfolgen kann.
+- 3. elektrische Energie, soweit sie für nichtenergetische Zwecke verwendet wird. Die Befreiung erfolgt im Wege einer Vergütung an denjenigen, der die elektrische Energie verwendet. Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsgesetzes anzuwenden, wobei die Vergütung auch monatlich erfolgen kann;
+- 4. elektrische Energie, soweit sie mittels Photovoltaik von Elektrizitätserzeugern, auch von Erzeugergemeinschaften, selbst erzeugt und nicht in das Netz eingespeist, sondern selbst verbraucht wird, für die jährlich bilanziell nachweisbar selbst verbrauchte elektrische Energie. Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung im Einvernehmen mit der Bundesministerin für Nachhaltigkeit und Tourismus das Verfahren für die Inanspruchnahme der Steuerbefreiung näher zu regeln und erforderlichenfalls einen Gleichklang mit Normen zur Umsetzung der Richtlinie (EU) 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018, S. 82 herzustellen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40163388","since":"2014-08-12","amended_by":"BGBl. I Nr. 64/2014"} -->
@@ -72,7 +73,7 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40163390","since":"2014-08-12","amended_by":"BGBl. I Nr. 64/2014"} -->
+<!-- {"label":"§ 7","id":"NOR40218270","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Inkrafttreten**
 § 7. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Mai 1996 anzuwenden.
@@ -82,6 +83,8 @@ language_status: "official"
 (5) § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit Ablauf des 31. Dezember 2003 in Kraft.
 (6) § 2 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2014 ist auf Vorgänge nach dem 30. Juni 2014 anzuwenden. § 2 Z 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2014 ist erstmalig bei der Veranlagung für das Kalenderjahr 2014 anzuwenden.
 (7) § 5 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2014 ist auf Vorgänge nach dem 30. Juni 2014 anzuwenden. § 5 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2014 ist erstmalig bei der Veranlagung für das Kalenderjahr 2014 anzuwenden.
+(8) § 2 Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 ist vorbehaltlich der zeitgerechten Erfüllung allfälliger EU-rechtlicher, insbesondere beihilfenrechtlicher Verpflichtungen auf Vorgänge nach dem 31. Dezember 2019 anzuwenden.
+Der Bundesminister für Finanzen hat eine Verschiebung dieses Zeitpunktes im Bundesgesetzblatt kund zu machen. In diesem Fall ist die genannte Bestimmung am ersten Tag des zweitfolgenden Monats nach der Erfüllung EU-rechtlicher Verpflichtungen anzuwenden und auch dieser Zeitpunkt durch den Bundesminister für Finanzen im Bundesgesetzblatt kund zu machen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12054997","since":"1996-06-01"} -->
