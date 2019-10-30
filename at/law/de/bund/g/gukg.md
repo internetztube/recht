@@ -179,7 +179,7 @@ Einsicht in die Pflegedokumentation zu gewähren und gegen Kostenersatz die Hers
 (4) Bei freiberuflicher Berufsausübung (§ 36) sind die Aufzeichnungen sowie die sonstigen der Dokumentation dienlichen Unterlagen mindestens zehn Jahre aufzubewahren.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40066072","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40217991","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Verschwiegenheitspflicht**
 § 6. (1) Angehörige der Gesundheits- und Krankenpflegeberufe sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
@@ -187,26 +187,24 @@ Einsicht in die Pflegedokumentation zu gewähren und gegen Kostenersatz die Hers
 - 1. die durch die Offenbarung des Geheimnisses betroffene Person den Angehörigen eines Gesundheits- und Krankenpflegeberufes von der Geheimhaltung entbunden hat oder
 - 2. die Offenbarung des Geheimnisses für die nationale Sicherheit, die öffentliche Ruhe und Ordnung, das wirtschaftliche Wohl des Landes, die Verteidigung der Ordnung und zur Verhinderung von strafbaren Handlungen, zum Schutz der Gesundheit und der Moral oder zum Schutz der Rechte und Freiheiten anderer notwendig ist oder
 - 3. Mitteilungen des Angehörigen eines Gesundheits- und Krankenpflegeberufes über den Versicherten an Träger der Sozialversicherung und Krankenfürsorgeanstalten zum Zweck der Honorarabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
+(3) Weiters besteht die Verschwiegenheitspflicht nicht, soweit der Berufsangehörige
+- 1. der Anzeigepflicht gemäß § 7 oder
+- 2. der Mitteilungspflicht gemäß § 37 Bundes-Kinder- und Jugendhilfegesetz 2013 (B-KJHG 2013), BGBl. I Nr. 69/2013,
+nachkommt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12143565","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
+<!-- {"label":"§ 7","id":"NOR40217992","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Anzeigepflicht**
-§ 7. (1) Angehörige der Gesundheits- und Krankenpflegeberufe sind verpflichtet, der Sicherheitsbehörde unverzüglich Anzeige zu erstatten, wenn sich in Ausübung ihres Berufes der Verdacht ergibt, daß durch eine gerichtlich strafbare Handlung der Tod oder die schwere Körperverletzung eines Menschen herbeigeführt wurde.
-(2) Die Anzeigepflicht besteht nicht, wenn die Anzeige in den Fällen schwerer Körperverletzung eine Tätigkeit der Gesundheits- und Krankenpflege beeinträchtigte, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf. In diesem Fall hat der Angehörige des Gesundheits- und Krankenpflegeberufes die betroffene Person über bestehende anerkannte Opferschutzeinrichtungen zu informieren.
-
-## § 8
-<!-- {"label":"§ 8","id":"NOR40192702","since":"2017-04-25"} -->
-
-**Meldepflicht**
-§ 8. (1) Angehörige der Gesundheits- und Krankenpflegeberufe sind ermächtigt, persönlich betroffenen Personen, Behörden oder öffentlichen Dienststellen Mitteilung zu machen, wenn sich in Ausübung ihres Berufes der Verdacht ergibt, daß
-- 1. durch eine gerichtlich strafbare Handlung der Tod oder die Körperverletzung eines Menschen herbeigeführt wurde oder
-- 2. ein Minderjähriger oder eine sonstige Person, die ihre Interessen nicht selbst wahrzunehmen vermag, mißhandelt, gequält, vernachlässigt oder sexuell mißbraucht wurde,
-sofern das Interesse an der Mitteilung das Geheimhaltungsinteresse überwiegt.
-(2) Im Falle des Abs. 1 Z 2 sind Angehörige der Gesundheits- und Krankenpflegeberufe verpflichtet,
-- 1. an den zuständigen Kinder- und Jugendhilfeträger bei Minderjährigen oder
-- 2. an das Pflegschaftsgericht bei sonstigen Personen, die ihre Interessen nicht selbst wahrzunehmen vermögen,
-Meldung zu erstatten, sofern dies zur Verhinderung einer weiteren erheblichen Gefährdung des Wohls der betroffenen Person erforderlich ist.
+§ 7. (1) Angehörige der Gesundheits- und Krankenpflegeberufe sind zur Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft verpflichtet, wenn sich in Ausübung der beruflichen Tätigkeit der begründete Verdacht ergibt, dass durch eine gerichtlich strafbare Handlung
+- 1. der Tod, eine schwere Körperverletzung oder eine Vergewaltigung herbeigeführt wurde oder
+- 2. Kinder oder Jugendliche misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind oder
+- 3. nicht handlungs- oder entscheidungsfähige oder wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlose Volljährige misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind.
+(2) Eine Pflicht zur Anzeige nach Abs. 1 besteht nicht, wenn
+- 1. die Anzeige dem ausdrücklichen Willen des volljährigen handlungs- oder entscheidungsfähigen Patienten, Klienten oder pflegebedürftigen Menschen widersprechen würde, sofern keine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 2. die Anzeige im konkreten Fall die berufliche Tätigkeit beeinträchtigen würde, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf, sofern nicht eine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 3. der Berufsangehörige, der seine berufliche Tätigkeit im Dienstverhältnis ausübt, eine entsprechende Meldung an den Dienstgeber erstattet hat und durch diesen eine Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft erfolgt ist.
+(3) Weiters kann in Fällen des Abs. 1 Z 2 die Anzeige unterbleiben, wenn sich der Verdacht gegen einen Angehörigen (§ 72 Strafgesetzbuch – StGB, BGBl. Nr. 60/1974) richtet, sofern dies das Wohl des Kindes oder Jugendlichen erfordert und eine Mitteilung an die Kinder- und Jugendhilfeträger und gegebenenfalls eine Einbeziehung einer Kinderschutzeinrichtung an einer Krankenanstalt erfolgt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12140580","since":"1997-09-01"} -->
