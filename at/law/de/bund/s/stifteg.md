@@ -58,7 +58,7 @@ im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sit
 § 4. Für die Erhebung der Steuer ist das Finanzamt mit erweitertem Aufgabenkreis (§ 8 AVOG) zuständig, in dessen Bereich der Erwerber seinen Sitz – oder bei Fehlen eines Sitzes im Inland – seinen Ort der Geschäftsleitung hat. Hat der Erwerber weder den Sitz noch den Ort der Geschäftsleitung im Inland, obliegt die Erhebung der Steuer dem Finanzamt Wien 1/23.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40217457","since":"2019-10-26","amended_by":"BGBl. I Nr. 100/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40218986","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 5. Dieses Bundesgesetz ist anzuwenden:
 - 1. bei Zuwendungen von Todes wegen, wenn der Todestag nach dem 31. Juli 2008 liegt und
@@ -69,6 +69,7 @@ im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sit
 - 6. § 1 Abs. 6 Z 1 in der Fassung des Gemeinnützigkeitsgesetzes 2015, BGBl. I Nr. 160/2015 tritt mit 1. Jänner 2016 in Kraft und ist auf Zuwendungen anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2015 entsteht oder entstehen würde.
 - 7. § 1 Abs. 6 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2017 tritt mit 1. Jänner 2018 in Kraft und ist ab diesem Zeitpunkt auf Zuwendungen anzuwenden, wenn die Steuerschuld nach dem 31. Dezember 2017 entsteht oder entstehen würde.
 - 8. Zuwendungen von Vermögen der in § 718 Abs. 8 ASVG genannten Betriebskrankenkassen an eine gemäß § 718 Abs. 9 ASVG errichtete Privatstiftung unterliegen nicht der Stiftungseingangssteuer, wenn die Steuerschuld vor dem 1. Jänner 2021 entstehen würde.
+- 8. § 2 Abs. 1 lit. b und § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40099508","since":"2008-06-27"} -->
