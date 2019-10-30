@@ -401,13 +401,15 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 2. die Verordnung des Bundesministers für Finanzen über den Feingehalt der Edelmetallgegenstände (Durchführungsverordnung zum Punzierungsgesetz), BGBl. Nr. 385/1967.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40149189","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 33","id":"NOR40218998","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 33. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
 (2) § 20 Abs. 4, 5 und 9 sowie § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2004 treten mit 1. Mai 2004 in Kraft.
 (3) § 17 Abs. 1 und 4, § 19 Abs. 3 und 4, § 21, § 25 Abs. 1 Z 13 und 17, § 28a und § 30a, in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2011 treten mit 1. November 2011 in Kraft. Zugleich tritt § 22 samt Überschrift außer Kraft.
 (4) § 27 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (5) § 21 Abs. 1 und § 27 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 treten mit 1. Jänner 2014 in Kraft.
+(6) § 14 Abs. 1, § 17 Abs. 1 und Abs. 4, § 19 Abs. 3 und Abs. 4, § 20 Abs. 4, Abs. 5 und Abs. 9, § 21 Abs. 1 und Abs. 2, § 25 Abs. 1 Z 13 und Z 17, § 28a und § 28b, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
+(7) § 8 Abs. 2 Z 1 und Abs. 3, der Entfall des § 13 Abs. 2, § 13 Abs. 4 und 5, der Entfall der Überschrift vor § 20 und der Entfall des § 20 bzw. § 28b, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019, treten mit 1. Jänner 2020 in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40017043","since":"2001-04-01"} -->
