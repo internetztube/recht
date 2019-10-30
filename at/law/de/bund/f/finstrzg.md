@@ -417,6 +417,12 @@ Der Begriff „Geldstrafen oder Geldbuße“ umfasst weder Anordnungen über die
 **Aufhebung des EU-FinStrVG**
 § 24. Mit Inkrafttreten dieses Bundesgesetzes wird das EU-Finanzstrafvollstreckungsgesetz (EU-FinStrVG), BGBl. I Nr. 19/2009, aufgehoben.
 
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR40217835","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+
+**Inkrafttreten**
+§ 24a. (1) § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40202808","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
