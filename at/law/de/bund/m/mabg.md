@@ -233,7 +233,7 @@ jenes Berufs, in dem sie überwiegend tätig sind, unter Anfügung der Bezeichnu
 ist verboten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40142486","since":"2013-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40218004","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **2. Abschnitt**
 **Berufsrecht der medizinischen Assistenzberufe**
@@ -245,7 +245,17 @@ ist verboten.
 (5) Sie haben anderen Angehörigen der Gesundheitsberufe, die die betroffenen Patienten/-innen behandeln oder pflegen, die für die Behandlung und Pflege erforderlichen Auskünfte zu erteilen.
 (6) Sie sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufs anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet. Die Verschwiegenheitspflicht besteht nicht, wenn
 - 1. die durch die Offenbarung des Geheimnisses betroffene Person den/die Angehörige/n des medizinischen Assistenzberufs von der Geheimhaltung entbunden hat oder
-- 2. die Offenbarung des Geheimnisses nach Art und Inhalt zum Schutz höherwertiger Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege unbedingt erforderlich ist.
+- 2. die Offenbarung des Geheimnisses nach Art und Inhalt zum Schutz höherwertiger Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege unbedingt erforderlich ist oder
+- 3. der/die Berufsangehörige der Anzeigepflicht gemäß Abs. 7 oder der Mitteilungspflicht gemäß § 37 Bundes-Kinder- und Jugendhilfegesetz 2013 (B-KJHG 2013), BGBl. I Nr. 69/2013, nachkommt.
+(7) Angehörige der medizinischen Assistenzberufe sind zur Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft verpflichtet, wenn sich in Ausübung der beruflichen Tätigkeit der begründete Verdacht ergibt, dass durch eine gerichtlich strafbare Handlung
+- 1. der Tod, eine schwere Körperverletzung oder eine Vergewaltigung herbeigeführt wurde oder
+- 2. Kinder oder Jugendliche misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind oder
+- 3. nicht handlungs- oder entscheidungsfähige oder wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlose Volljährige misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind.
+(8) Eine Pflicht zur Anzeige nach Abs. 7 besteht nicht, wenn
+- 1. die Anzeige dem ausdrücklichen Willen des/der volljährigen handlungs- oder entscheidungsfähigen Patienten/-in widersprechen würde, sofern keine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 2. die Anzeige im konkreten Fall die berufliche Tätigkeit beeinträchtigen würde, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf, sofern nicht eine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 3. der/die Berufsangehörige eine entsprechende Meldung an den Dienstgeber erstattet hat und durch diesen eine Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft erfolgt ist.
+(9) Weiters kann in Fällen des Abs. 7 Z 2 die Anzeige unterbleiben, wenn sich der Verdacht gegen eine/n Angehörige/n (§ 72 Strafgesetzbuch – StGB, BGBl. Nr. 60/1974) richtet, sofern dies das Wohl des Kindes oder Jugendlichen erfordert und eine Mitteilung an die Kinder- und Jugendhilfeträger und gegebenenfalls eine Einbeziehung einer Kinderschutzeinrichtung an einer Krankenanstalt erfolgt.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40204903","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
