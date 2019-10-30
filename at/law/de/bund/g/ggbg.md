@@ -727,7 +727,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (7) In den Fällen des Abs. 2 Z 8 gilt als Tatort der Ort der Kontrolle, an dem die den Tatvorwurf begründenden Mängel festgestellt worden sind.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40151045","since":"2013-06-18","amended_by":"BGBl. I Nr. 91/2013"} -->
+<!-- {"label":"§ 38","id":"NOR40217592","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **In- und Außerkrafttreten**
 § 38. (1) Mit dem Inkrafttreten dieses Bundesgesetzes treten außer Kraft:
@@ -747,6 +747,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 die Verordnung des Bundesministers für Verkehr, Innovation und Technologie über die Beförderung gefährlicher Güter auf Wasserstraßen (ADN-Verordnung), BGBl. II Nr. 13/2005, zuletzt geändert durch BGBl. II Nr. 292/2009.
 (3) § 8 Abs. 6 und § 35 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (4) § 11 Abs. 6 und § 14 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2013 treten mit 1. Jänner 2014 in Kraft.
+(5) § 15 Abs. 9 und § 27 Abs. 9, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40204181","since":"2018-07-13","amended_by":"BGBl. I Nr. 47/2018"} -->

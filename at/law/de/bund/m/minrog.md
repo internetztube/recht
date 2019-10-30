@@ -2311,7 +2311,7 @@ festzusetzen und den gemäß den zur Verfügung gestellten Notfallplänen (§ 18
 (5) Ein Unternehmen hat dem Bundesminister für Wissenschaft, Forschung und Wirtschaft unverzüglich zu melden, dass es selbst oder über Tochterunternehmen Tätigkeiten ausübt, für die eine Berichtspflicht nach Abs. 2 in Betracht kommt, sowie den Ort der Ausübung und die Angabe, ob das Unternehmen selbst oder über Tochterunternehmen als Lizenzinhaber oder Betreiber Offshore-Erdöl- und –Erdgasaktivitäten außerhalb der Europäischen Union durchführt. Änderungen der für die Berichtspflicht maßgeblichen Verhältnisse sind dem Bundesminister für Wissenschaft, Forschung und Wirtschaft ebenso zu melden.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR40187091","since":"2016-11-16","amended_by":"BGBl. I Nr. 95/2016"} -->
+<!-- {"label":"§ 223","id":"NOR40217694","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Inkrafttreten**
 § 223. (1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, mit 1. Jänner 1999 in Kraft.
@@ -2361,6 +2361,7 @@ sind die §§ 114 Abs. 2, 117a, 119a und 119b nicht anzuwenden, wenn diese Abfal
 (35) § 182 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2015 ist auf im Zeitpunkt des Inkrafttretens des § 182 in der Fassung Bundesgesetzes BGBl. I Nr. 80/2015 noch nicht rechtskräftig abgeschlossene Verfahren nach § 119 nicht anzuwenden.
 (36) Eine bei Inkrafttreten des § 182 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2015 bestehende unterirdische Gasspeicheranlage in natürlichen Erdformationen, Aquiferen, Salzkavernen oder stillgelegten Minen gilt als „sonstiger Betrieb“ im Sinne des § 182 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2015 in Verbindung mit § 84b Z 7 der Gewerbeordnung 1994.
 (37) Durch das Bundesgesetz BGBl. I Nr. 95/2016 werden für den Anwendungsbereich dieses Bundesgesetzes Art. 3 Z 13 und Art. 12 Abs. 1 der Richtlinie 2009/31/EG über die geologische Speicherung von Kohlendioxid und zur Änderung der Richtlinie 85/337/EWG sowie der Richtlinien 2000/60/EG, 2001/80/EG, 2004/35/EG, 2006/12/EG und 2008/1/EG sowie der Verordnung (EG) Nr. 1013/2006, ABl. Nr. L 140 vom 05.06.2009 S. 114, zuletzt geändert durch die Richtlinie 2011/92/EU, ABl. Nr. L 26 vom 28.01.2012 S. 1, umgesetzt.
+(38) § 191 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 
 ## § 224
 <!-- {"label":"§ 224","id":"NOR40172333","since":"2015-07-10","amended_by":"BGBl. I Nr. 80/2015"} -->

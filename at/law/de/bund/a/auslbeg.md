@@ -715,7 +715,7 @@ beschäftigt.
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40213469","since":"2019-03-26","amended_by":"BGBl. I Nr. 25/2019"} -->
+<!-- {"label":"§ 34","id":"NOR40217650","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -767,6 +767,7 @@ beschäftigt.
 (46) § 27 Abs. 1 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 tritt mit 1. Jänner 2020 in Kraft.
 (Anm.: Abs. 47 wurde nicht vergeben)
 (48) § 32b samt Überschrift in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, tritt mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
+(49) § 3 Abs. 5, § 18 Abs. 12, § 26, § 27 Abs. 1 und 5, § 27a Abs. 1 und 2, § 28a, § 28b, § 30 Abs. 1, § 30a, § 32a Abs. 8 und § 35 Z 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 ________________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 

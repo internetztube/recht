@@ -359,14 +359,15 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 § 26. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40191901","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
+<!-- {"label":"Art. 7","id":"NOR40217612","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Artikel VII**
 **Inkrafttreten**
 (1) Dieses Bundesgesetz tritt, sofern Abs. 2 nicht anderes bestimmt, mit 1. Juli 1989 in Kraft.
 (2) Der II. Abschnitt und der § 20 des Art. I treten mit 1. Jänner 1990 in Kraft.
 (3) § 12 in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit 1. April 1993 in Kraft.
-- (4) 1. Die §§ 2 Abs. 4 bis 10 und 12, 3 bis 5, 7 Abs. 1, 8, 9 Abs. 1 und 2, 9a, 10, 20 Abs. 1 und 2, 23 und 23a Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(4)
+- 1. Die §§ 2 Abs. 4 bis 10 und 12, 3 bis 5, 7 Abs. 1, 8, 9 Abs. 1 und 2, 9a, 10, 20 Abs. 1 und 2, 23 und 23a Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit Ablauf des Tages der Kundmachung in Kraft.
 - 2. § 6 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Jänner 1997 in Kraft.
 - 3. § 12 Abs. 1, 2 und 4 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Jänner 1996 in Kraft.
 (5) Die §§ 2 Abs. 5 Z 1, 2 Abs. 7 und 2 Abs. 8b in der Fassung BGBl. I Nr. 96/1997 treten mit 1. Juli 1997 in Kraft.
@@ -392,6 +393,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 (22) § 10 Abs. 3, § 18 Abs. 2 und 3, § 19 Abs. 3, §§ 25a und 25b samt Überschriften, Artikel VII Abs. 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2013 treten mit 1. Jänner 2014 in Kraft.
 (23) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2013 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (24) § 2 Abs. 18, § 3 Abs. 1 Z 2, Abs. 1a Z 4, 5a, 5b, 6, 6a, 8, 10 und 11 lit. a, Abs. 3a, 3c und 5, § 4, § 6 Abs. 1 Z 1 lit. a, b und c und Abs. 4 sowie § 9a Abs. 2 in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, treten mit 1. Juli 2017 in Kraft. Zugleich treten § 2 Abs. 16 und 17 sowie § 3 Abs. 1a Z 5 und der Schlussteil, in der zu diesem Zeitpunkt geltenden Fassung, außer Kraft.
+(25) § 9 Abs. 1, 1a und 2 sowie § 9a Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 
 ## Art. 19
 <!-- {"label":"Art. 19","id":"NOR12161712","since":"1993-12-01"} -->

@@ -554,7 +554,7 @@ S 72, in der Fassung der Richtlinie 90/398/EWG, ABl. Nr. L 202 vom 31. Juli 1990
 - 3. Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40204099","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 28","id":"NOR40217616","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Inkrafttreten**
 § 28. (1) § 3 Abs. 3 und § 6 Abs. 1 (Anm.: richtig: idF BGBl. I Nr. 17/1998) treten mit 1. September 1995 in Kraft.
@@ -562,3 +562,4 @@ S 72, in der Fassung der Richtlinie 90/398/EWG, ABl. Nr. L 202 vom 31. Juli 1990
 (3) § 8 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (4) Der Entfall des § 20 Abs. 7, § 20 Abs. 8 und § 21a samt Überschrift jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 treten mit 1. Jänner 2014 in Kraft.
 (5) § 24a Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
+(6) § 21 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
