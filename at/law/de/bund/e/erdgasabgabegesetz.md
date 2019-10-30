@@ -23,14 +23,17 @@ language_status: "official"
 (3) Steuergebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12054999","since":"1996-06-01"} -->
+<!-- {"label":"§ 2","id":"NOR40218271","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Steuergegenstand**
-§ 2. (1) Erdgas im Sinne dieses Bundesgesetzes sind Waren der Unterposition 2711 21 00 der Kombinierten Nomenklatur.
+§ 2. (1) Erdgas im Sinne dieses Bundesgesetzes sind
+- 1. Waren der Unterposition 2711 21 00 der Kombinierten Nomenklatur,
+- 2. Biogas (ausgenommen Waren der Unterposition 2711 19 00 der Kombinierten Nomenklatur),
+- 3. Wasserstoff.
 (2) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 (ABl. EG Nr. L 256 S 1) in der jeweils geltenden Fassung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12055724","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 3","id":"NOR40218272","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Steuerbefreiungen**
 § 3. (1) Von der Erdgasabgabe ist befreit
@@ -38,8 +41,14 @@ language_status: "official"
 - 2. Erdgas, das für den Transport und für die Verarbeitung von Mineralöl verbraucht wird.
 (2) Die Steuerbefreiung erfolgt im Wege einer Vergütung an denjenigen, der das Erdgas verwendet für
 - 1. Erdgas, das nicht als Treibstoff oder zur Herstellung von Treibstoffen und nicht zum Verheizen oder zur Herstellung einer Ware zum Verheizen verwendet wird,
-- 2. Erdgas, soweit es zur Erzeugung von elektrischer Energie verwendet wird.
-Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsgesetzes sinngemäß anzuwenden, wobei die Vergütung auch monatlich erfolgen kann.
+- 2. Erdgas, soweit es zur Erzeugung von elektrischer Energie verwendet wird,
+- 3. nachweislich die Nachhaltigkeitskriterien der Kraftstoffverordnung 2012, BGBl. II Nr. 398/2012 oder sonstiger Normen zur Umsetzung der Richtlinie (EU) 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018, S. 82
+  - a) erfüllendes Biogas nach § 2 Abs. 1 Z 2,
+  - b) erfüllender, ausschließlich aus erneuerbaren Energieträgern hergestellter Wasserstoff,
+  - c) erfüllendes synthetisches Gas, das aus erneuerbarem Wasserstoff hergestellt wurde,
+unvermischt oder soweit diese Erdgas beigemischt werden,
+- 4. Wasserstoff, der weder als Treibstoff noch zur Herstellung von Treibstoffen verwendet wird.
+Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsgesetzes sinngemäß anzuwenden, wobei die Vergütung auch monatlich erfolgen kann. Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung im Einvernehmen mit der Bundesministerin für Nachhaltigkeit und Tourismus das Verfahren zum Nachweis der Erfüllung der Nachhaltigkeitskriterien nach Abs. 2 Z 3 näher zu regeln und erforderlichenfalls einen Gleichklang mit Umweltvorschriften, insbesondere Normen zur Umsetzung der Richtlinie (EU) 2018/2001, herzustellen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40043842","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -51,14 +60,19 @@ Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsg
 (2) Wird bei der Lieferung von Erdgas im Steuergebiet (§ 1 Abs. 1 Z 1) oder der Verbringung von Erdgas in das Steuergebiet (§ 1 Abs. 1 Z 2) das Leitungsnetz eines oder mehrerer Netzbetreiber im Sinne des § 6 Z 33 des Gaswirtschaftsgesetzes (GWG) gegen Entgelt verwendet, so hat jener Netzbetreiber, aus dessen Leitungsnetz das Erdgas vom Empfänger der Lieferung oder vom Verbraucher entnommen wird, die auf diese Lieferung bzw. den Verbrauch entfallende Erdgasabgabe als Haftender für Rechnung des Abgabenschuldners zu entrichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40043843","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40218273","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Bemessungsgrundlage und Höhe der Abgabe**
 § 5. (1) Bemessungsgrundlage der Erdgasabgabe ist
 - 1. im Falle des § 1 Abs. 1 Z 1 die gelieferte Menge Erdgas in m3,
 - 2. im Falle des § 1 Abs. 1 Z 2 die verbrauchte Menge Erdgas in m3.
-(2) Die Abgabe beträgt 0,066 Euro je m3.
+(2) Die Abgabe beträgt 0,066 Euro je m3(Anm. 1).
 (3) Kubikmeter (m3) im Sinne dieses Bundesgesetzes ist der Kubikmeter (m3) bei einer Temperatur von 0 ºC und einem Druck von 1,01325 bar.
+(4) Für Wasserstoff beträgt die Abgabe 0,021 Euro je m3(Anm. 2).
+(_____________________
+gemäß § 8 Abs. 6 für Vorgänge nach dem 30. April 2022 und vor dem 1. Jänner 2025:
+Anm. 1: 0,01196 Euro je m3
+Anm. 2: 0,0038 Euro je m3)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40018118","since":"2001-05-09","amended_by":"BGBl. I Nr. 47/2001"} -->
@@ -80,7 +94,7 @@ Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsg
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40043845","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 8","id":"NOR40218274","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Inkrafttreten**
 § 8. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Mai 1996 anzuwenden.
@@ -88,6 +102,9 @@ Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsg
 (3) § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001 ist auf Vorgänge nach dem 31. Dezember 2001 anzuwenden.
 (4) § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist auf Vorgänge nach dem 31. Dezember 2003 anzuwenden.
 § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit Ablauf des 31. Dezember 2003 in Kraft.
+(5) § 2 Abs. 1, § 3 Abs. 2 Z 2 bis 4 und letzter Satz sowie § 5 Abs. 4 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 sind vorbehaltlich der zeitgerechten Erfüllung allfälliger beihilferechtlicher Verpflichtungen auf Vorgänge nach dem 31. Dezember 2019 anzuwenden. (Anm. 1) Der Bundesminister für Finanzen hat eine Verschiebung dieses Zeitpunktes im Bundesgesetzblatt kund zu machen. In diesem Fall sind die genannten Bestimmungen am ersten Tag des zweitfolgenden Monats nach der Erfüllung EU-rechtlicher Verpflichtungen anzuwenden und auch dieser Zeitpunkt durch den Bundesminister für Finanzen im Bundesgesetzblatt kund zu machen.
+(_____________________
+Anm. 1: Der Zeitpunkt der Anwendung von § 2 Abs. 1 und § 3 Abs. 2 Z 3 in der Fassung des Steuerreformgesetzes 2020, BGBl. I Nr. 103/2019, wird bis zur Erfüllung EU-rechtlicher, insbesondere beihilfenrechtlicher Verpflichtungen, verschoben (vgl. BGBl. II Nr. 440/2020)).
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12055006","since":"1996-06-01"} -->
