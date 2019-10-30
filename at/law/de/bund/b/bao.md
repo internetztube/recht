@@ -22,13 +22,13 @@ language_status: "official"
 (2) Die Bestimmungen dieses Bundesgesetzes gelten überdies in Angelegenheiten der Beiträge an öffentliche Fonds oder an Körperschaften des öffentlichen Rechts, die nicht Gebietskörperschaften sind, soweit diese Beiträge durch Abgabenbehörden des Bundes zu erheben sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40218702","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40218794","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 2. Die Bestimmungen dieses Bundesgesetzes gelten, soweit sie hierauf nicht unmittelbar anwendbar sind und nicht anderes bestimmt ist, sinngemäß in Angelegenheiten
 - a) der von den Abgabenbehörden des Bundes zuzuerkennenden oder rückzufordernden bundesrechtlich geregelten
   - 1. Beihilfen aller Art und
   - 2. Erstattungen, Vergütungen und Abgeltungen von Abgaben und Beiträgen;
-- b) des Tabak-, Salz- und Alkoholmonopols, soweit die Abgabenbehörden des Bundes nach den diese Monopole regelnden Vorschriften behördliche Aufgaben zu besorgen haben;
+- b) des Tabakmonopols, soweit Abgabenbehörden des Bundes aufgrund des Tabakmonopolgesetzes 1996, BGBl. Nr. 830/1995, behördliche Aufgaben zu besorgen haben;
 - c) der von den Abgabenbehörden der Länder und Gemeinden zuzuerkennenden oder rückzufordernden landesrechtlich geregelten Erstattungen von Abgaben;
 - d) der Rückforderungen (§ 241a).
 
@@ -38,7 +38,7 @@ language_status: "official"
 § 2a. Die Bestimmungen dieses Bundesgesetzes gelten sinngemäß im Verfahren vor den Verwaltungsgerichten, soweit sie im Verfahren der belangten Abgabenbehörde gelten. In solchen Verfahren ist das Verwaltungsgerichtsverfahrensgesetz (VwGVG) nicht anzuwenden. § 54 VwGVG gilt jedoch sinngemäß für das Verfahren der Verwaltungsgerichte der Länder.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40145046","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40218795","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 3. (1) Abgaben im Sinn dieses Bundesgesetzes sind, wenn nicht anderes bestimmt ist, neben den im § 1 bezeichneten öffentlichen Abgaben und Beiträgen auch die im § 2 lit. a und c angeführten Ansprüche sowie die in Angelegenheiten, auf die dieses Bundesgesetz anzuwenden ist, anfallenden sonstigen Ansprüche auf Geldleistungen einschließlich der Nebenansprüche aller Art.
 (2) Zu den Nebenansprüchen gehören insbesondere
@@ -46,7 +46,7 @@ language_status: "official"
 - b) der Verspätungszuschlag, die Beschwerdezinsen und die Anspruchszinsen,
 - c) die im Abgabenverfahren auflaufenden Kosten und die in diesem Verfahren festgesetzten Zwangs-, Ordnungs- und Mutwillensstrafen, Verwaltungskostenbeiträge sowie die Kosten der Ersatzvornahme,
 - d) die Nebengebühren der Abgaben, wie die Stundungszinsen, die Aussetzungszinsen, die Säumniszuschläge und die Kosten (Gebühren und Auslagenersätze) des Vollstreckungs- und Sicherungsverfahrens.
-(3) Abgabenvorschriften im Sinn dieses Bundesgesetzes sind die Bundesabgabenordnung sowie alle Abgaben im Sinn des Abs. 1 und Monopole (§ 2 lit. b) regelnden oder sichernden
+(3) Abgabenvorschriften im Sinn dieses Bundesgesetzes sind die Bundesabgabenordnung sowie alle Abgaben im Sinn des Abs. 1 und das Tabakmonopol (§ 2 lit. b) regelnden oder sichernden
 - a) unmittelbar wirksamen Rechtsvorschriften der Europäischen Union,
 - b) Bundesgesetze,
 - c) Landesgesetze und
@@ -63,7 +63,7 @@ language_status: "official"
 - 2. Nebenansprüche (§ 3 Abs. 1 und 2) sind Einnahmen der sie erhebenden Körperschaften öffentlichen Rechts.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40145047","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40218796","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **A. Entstehung des Abgabenanspruches.**
 § 4. (1) Der Abgabenanspruch entsteht, sobald der Tatbestand verwirklicht ist, an den das Gesetz die Abgabepflicht knüpft.
@@ -72,8 +72,8 @@ language_status: "official"
   - 1. für die Vorauszahlungen mit Beginn des Kalendervierteljahres, für das die Vorauszahlungen zu entrichten sind, oder, wenn die Abgabepflicht erst im Lauf des Kalendervierteljahres begründet wird, mit der Begründung der Abgabepflicht;
   - 2. für die zu veranlagende Abgabe mit Ablauf des Kalenderjahres, für das die Veranlagung vorgenommen wird, soweit nicht der Abgabenanspruch nach Z 1 schon früher entstanden ist, oder wenn die Abgabepflicht im Lauf eines Veranlagungszeitraumes erlischt, mit dem Zeitpunkt des Erlöschens der Abgabepflicht;
   - 3. für Steuerabzugsbeträge im Zeitpunkt des Zufließens der steuerabzugspflichtigen Einkünfte;
-(Anm.: lit. b) aufgehoben durch BGBl. I Nr. 14/2013)
-- c) bei der Vermögensteuer und bei sonstigen jährlich wiederkehrend zu entrichtenden Abgaben und Beiträgen mit dem Beginn des Kalenderjahres, für das die Abgabe (der Beitrag) erhoben wird.
+(Anm.: lit. b aufgehoben durch BGBl. I Nr. 14/2013)
+- c) bei sonstigen jährlich wiederkehrend zu entrichtenden Abgaben und Beiträgen mit dem Beginn des Kalenderjahres, für das die Abgabe (der Beitrag) erhoben wird.
 (3) In Abgabenvorschriften enthaltene Bestimmungen über den Zeitpunkt der Entstehung des Abgabenanspruches (der Steuerschuld) bleiben unberührt.
 (4) Der Zeitpunkt der Festsetzung und der Fälligkeit einer Abgabe ist ohne Einfluß auf die Entstehung des Abgabenanspruches.
 
@@ -456,9 +456,9 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 - d) soweit sie nach § 48b Abs. 3 befugt ist.
 
 ## § 48b
-<!-- {"label":"§ 48b","id":"NOR40218704","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 48b","id":"NOR40218798","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
-§ 48b. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter § 4 Abs. 4 oder 5 ASVG fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens den örtlich zuständigen Gebietskrankenkassen mitzuteilen.
+§ 48b. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter § 4 Abs. 4 ASVG fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens den örtlich zuständigen Gebietskrankenkassen mitzuteilen.
 (2) Die Abgabenbehörden sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu einem begründeten Verdacht gelangen, dass eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher oder berufsrechtlicher Vorschriften oder eine Übertretung der vorgeschriebenen Auflagen für die Zulassung oder Bewilligung einer Probe- oder Überstellungsfahrt oder eine widerrechtliche Verwendung von Kraftfahrzeugen und Anhängern mit ausländischem Kennzeichen vorliegt.
 (2a) Die Abgabenbehörden, an die aufgrund von § 18 Abs. 11 und 12 UStG 1994 Aufzeichnungen übermittelt worden sind, dürfen diese den Abgabenbehörden der Länder und Gemeinden, die mit der Erhebung von Abgaben auf die Nächtigung betraut sind, in jenem Umfang übermitteln, der für den Vollzug der jeweiligen Abgabe erforderlich ist. Voraussetzung ist, dass die jeweilige Abgabenbehörde
 - 1. eine entsprechende Anfrage gestellt hat,
@@ -784,25 +784,26 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 § 95. Sonstige Erledigungen einer Abgabenbehörde können mündlich ergehen, soweit nicht die Partei eine schriftliche Erledigung verlangt. Der Inhalt mündlicher Erledigungen mit Ausnahme solcher der Zollämter im Reiseverkehr und kleinen Grenzverkehr ist in Aktenvermerken festzuhalten.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12043700","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
+<!-- {"label":"§ 96","id":"NOR40218802","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
-§ 96. Alle schriftlichen Ausfertigungen der Abgabenbehörden müssen die Bezeichnung der Behörde enthalten sowie mit Datum und mit der Unterschrift dessen versehen sein, der die Erledigung genehmigt hat. An die Stelle der Unterschrift des Genehmigenden kann, soweit nicht in Abgabenvorschriften die eigenhändige Unterfertigung angeordnet ist, die Beglaubigung treten, daß die Ausfertigung mit der genehmigten Erledigung des betreffenden Geschäftsstückes übereinstimmt und das Geschäftsstück die eigenhändig beigesetzte Genehmigung aufweist. Ausfertigungen, die mittels automationsunterstützter Datenverarbeitung erstellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung und gelten, wenn sie weder eine Unterschrift noch eine Beglaubigung aufweisen, als durch den Leiter der auf der Ausfertigung bezeichneten Abgabenbehörde genehmigt.
+§ 96. (1) Alle schriftlichen Ausfertigungen der Abgabenbehörden müssen die Bezeichnung der Behörde enthalten sowie mit Datum und mit der Unterschrift dessen versehen sein, der die Erledigung genehmigt hat. An die Stelle der Unterschrift des Genehmigenden kann, soweit nicht in Abgabenvorschriften die eigenhändige Unterfertigung angeordnet ist, die Beglaubigung treten, dass die Ausfertigung mit der genehmigten Erledigung des betreffenden Geschäftsstückes übereinstimmt und das Geschäftsstück die eigenhändig beigesetzte Genehmigung aufweist.
+(2) Ausfertigungen, die mittels automationsunterstützter Datenverarbeitung erstellt werden, wozu jedenfalls auch Ausfertigungen in Form von mit einer Amtssignatur gemäß § 19 EGovernmentGesetz versehenen elektronischen Dokumenten zählen, bedürfen weder einer Unterschrift noch einer Beglaubigung und gelten, wenn sie weder eine Unterschrift noch eine Beglaubigung aufweisen, als durch den Leiter der auf der Ausfertigung bezeichneten Abgabenbehörde genehmigt. Ausfertigungen in Form von Ausdrucken von mit einer Amtssignatur versehenen elektronischen Dokumenten oder von Kopien solcher Ausdrucke brauchen keine weiteren Voraussetzungen erfüllen.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40202624","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 97","id":"NOR40218803","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 97. (1) Erledigungen werden dadurch wirksam, daß sie demjenigen bekanntgegeben werden, für den sie ihrem Inhalt nach bestimmt sind. Die Bekanntgabe erfolgt
 - a) bei schriftlichen Erledigungen, wenn nicht in besonderen Vorschriften die öffentliche Bekanntmachung oder die Auflegung von Listen vorgesehen ist, durch Zustellung;
 - b) bei mündlichen Erledigungen durch deren Verkündung.
 (2) Ist in einem Fall, in dem § 191 Abs. 4 oder § 194 Abs. 5 Anwendung findet, die Rechtsnachfolge (Nachfolge im Besitz) nach Zustellung des Bescheides an den Rechtsvorgänger (Vorgänger) eingetreten, gilt mit der Zustellung an den Rechtsvorgänger (Vorgänger) auch die Bekanntgabe des Bescheides an den Rechtsnachfolger (Nachfolger) als vollzogen.
-(3) An Stelle der Zustellung der schriftlichen Ausfertigung einer behördlichen Erledigung kann deren Inhalt auch telegraphisch oder fernschriftlich mitgeteilt werden. Darüber hinaus kann durch Verordnung des Bundesministers für Finanzen die Mitteilung des Inhalts von Erledigungen auch im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise vorgesehen werden, wobei zugelassen werden kann, daß sich die Behörde einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. In der Verordnung sind technische oder organisatorische Maßnahmen festzulegen, die gewährleisten, daß die Mitteilung in einer dem Stand der Technik entsprechenden sicheren und nachprüfbaren Weise erfolgt und den Erfordernissen des Datenschutzes genügt. Der Empfänger trägt die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung. § 96 letzter Satz gilt sinngemäß.
+(3) An Stelle der Zustellung der schriftlichen Ausfertigung einer behördlichen Erledigung kann deren Inhalt auch telegraphisch oder fernschriftlich mitgeteilt werden. Darüber hinaus kann durch Verordnung des Bundesministers für Finanzen die Mitteilung des Inhalts von Erledigungen auch im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise vorgesehen werden, wobei zugelassen werden kann, daß sich die Behörde einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. In der Verordnung sind technische oder organisatorische Maßnahmen festzulegen, die gewährleisten, daß die Mitteilung in einer dem Stand der Technik entsprechenden sicheren und nachprüfbaren Weise erfolgt und den Erfordernissen des Datenschutzes genügt. Der Empfänger trägt die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung. § 96 Abs. 2 gilt sinngemäß.
 
 ## § 97a
-<!-- {"label":"§ 97a","id":"NOR40202625","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 97a","id":"NOR40218804","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 97a. Für Landes- und Gemeindeabgaben gilt abweichend von § 97 Abs. 3 Folgendes:
-- 1. Schriftliche Erledigungen können im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise dann übermittelt werden, wenn die Partei (§ 78) dieser Übermittlungsart ausdrücklich zugestimmt hat. Mit der Zustimmung übernimmt der Empfänger auch die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung. § 96 letzter Satz gilt sinngemäß.
-- 2. Eine Übermittlung im Weg automationsunterstützter Datenübertragung oder in jeder anderen technischen Form ist weiters zulässig, wenn die Partei ein Anbringen in derselben Art eingebracht und dieser Übermittlungsart nicht gegenüber der Behörde ausdrücklich widersprochen hat, sofern die Übermittlung spätestens zwei Werktage nach Einlangen des Anbringens erfolgt. § 96 letzter Satz gilt sinngemäß.
+- 1. Schriftliche Erledigungen können im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise dann übermittelt werden, wenn die Partei (§ 78) dieser Übermittlungsart ausdrücklich zugestimmt hat. Mit der Zustimmung übernimmt der Empfänger auch die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung. § 96 Abs. 2 gilt sinngemäß.
+- 2. Eine Übermittlung im Weg automationsunterstützter Datenübertragung oder in jeder anderen technischen Form ist weiters zulässig, wenn die Partei ein Anbringen in derselben Art eingebracht und dieser Übermittlungsart nicht gegenüber der Behörde ausdrücklich widersprochen hat, sofern die Übermittlung spätestens zwei Werktage nach Einlangen des Anbringens erfolgt. § 96 Abs. 2 gilt sinngemäß.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR40093314","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
@@ -1335,7 +1336,7 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 § 153a. Anstelle einer Außenprüfung gemäß § 147 Abs. 1 ist auf Antrag eine begleitende Kontrolle durchzuführen. Die begleitende Kontrolle kann einen einzelnen Unternehmer oder einen Kontrollverbund umfassen. Während der begleitenden Kontrolle besteht eine erhöhte Offenlegungspflicht nach Maßgabe des § 153f Abs. 1 und ein laufender Kontakt zwischen den Unternehmern und den Organen des Finanzamtes nach Maßgabe des § 153f Abs. 4. Das für die begleitende Kontrolle zuständige Finanzamt hat dem einzelnen Unternehmer oder den Unternehmern des Kontrollverbunds Auskünfte über bereits verwirklichte oder noch nicht verwirklichte Sachverhalte zu erteilen.
 
 ## § 153b
-<!-- {"label":"§ 153b","id":"NOR40205339","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 153b","id":"NOR40218896","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Antrag auf begleitende Kontrolle**
 § 153b. (1) Einen Antrag auf begleitende Kontrolle kann stellen
@@ -1348,10 +1349,10 @@ Voraussetzung ist, dass die Geschäftsleitung, der Sitz oder der Wohnsitz im Inl
 - 1. Jeder im Antrag angeführte Unternehmer ist nach dem UGB oder anderen gesetzlichen Vorschriften zur Führung von Büchern verpflichtet oder führt freiwillig Bücher und hat im Inland seine Geschäftsleitung, seinen Sitz, seinen Wohnsitz oder eine Betriebsstätte.
 - 2. Über keinen im Antrag angeführten Unternehmer ist in den fünf Jahren vor der Antragstellung wegen eines in den letzten sieben Jahren vor der Antragstellung vorsätzlich oder grob fahrlässig begangenen Finanzvergehens rechtskräftig eine Strafe oder Verbandsgeldbuße verhängt worden.
 - 3. Mindestens einer der im Antrag angeführten Unternehmer
-  - - hatte in den beiden Wirtschaftsjahren vor der Antragstellung Umsatzerlöse gemäß § 189a Z 5 UGB von mehr als 40 Millionen Euro,
-  - - ist ein Kreditinstitut im Sinne des § 1 Abs. 1 BWG oder eine Zweigstelle eines CRR-Kreditinstitutes aus einem Mitgliedstaat gemäß § 9 BWG oder
-  - - ist ein Versicherungsunternehmen im Sinne des § 5 Z 1 oder ein Rückversicherungsunternehmen im Sinne des § 5 Z 2 des Versicherungsaufsichtsgesetzes 2016, BGBl. I Nr. 34/2015.
-- 4. Es liegt ein Gutachten eines Wirtschaftsprüfers oder Steuerberaters vor, dass jeder im Antrag angeführte Unternehmer ein Steuerkontrollsystem gemäß Abs. 6 eingerichtet hat oder für den Kontrollverbund insgesamt ein Steuerkontrollsystem gemäß Abs. 6 eingerichtet ist.
+  - – hatte in den beiden Wirtschaftsjahren vor der Antragstellung Umsatzerlöse gemäß § 189a Z 5 UGB von mehr als 40 Millionen Euro,
+  - – ist ein Kreditinstitut im Sinne des § 1 Abs. 1 BWG oder eine Zweigstelle eines CRR-Kreditinstitutes aus einem Mitgliedstaat gemäß § 9 BWG oder
+  - – ist ein Versicherungsunternehmen im Sinne des § 5 Z 1 oder ein Rückversicherungsunternehmen im Sinne des § 5 Z 2 des Versicherungsaufsichtsgesetzes 2016, BGBl. I Nr. 34/2015.
+- 4. Es liegt ein Gutachten eines Wirtschaftsprüfers oder Steuerberaters vor, dass jeder im Antrag angeführte Unternehmer bzw. die antragstellende Privatstiftung von einem Steuerkontrollsystem gemäß Abs. 6 erfasst ist.
 (5) Ein verbundener Unternehmer im Sinne des Abs. 2 liegt vor, wenn an diesem entweder eine direkte oder eine indirekte Beteiligung von mehr als 50 % des Kapitals und der Stimmrechte besteht oder wenn eine finanzielle Verbindung im Sinne des § 9 Abs. 4 KStG 1988 mit Bescheid festgestellt worden ist.
 (6) Das Steuerkontrollsystem umfasst die Summe aller Maßnahmen (Prozesse und Prozessschritte), die gewährleisten, dass die Besteuerungsgrundlagen für die jeweilige Abgabenart in der richtigen Höhe ausgewiesen und die darauf entfallenden Steuern termingerecht und in der richtigen Höhe abgeführt werden. Es leitet sich aus der Analyse aller steuerrelevanten Risiken ab und wird an geänderte Rahmenbedingungen laufend angepasst. Die Risikoanalyse, die daraus folgenden Prozesse und Prozessschritte sowie die erforderlichen Kontrollmaßnahmen sind überprüfbar dokumentiert. Die Dokumentation wird laufend aktualisiert.
 (7) Der Bundesminister für Finanzen wird ermächtigt, die Systematik, nach der bei der Erstellung des Gutachtens des Wirtschaftsprüfers oder Steuerberaters über das Steuerkontrollsystem vorzugehen ist und den Aufbau und die erforderlichen Mindestinhalte des Gutachtens des Wirtschaftsprüfers oder Steuerberaters (Abs. 4 Z 4) mit Verordnung festzulegen. Das Gutachten des Wirtschaftsprüfers oder Steuerberaters ist spätestens nach einem Zeitraum von drei Jahren zu erneuern, hat mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel des Wirtschaftsprüfers oder Steuerberaters versehen zu sein und ist im Verfahren FinanzOnline zu übermitteln. Die erstmalige Übermittlung hat gleichzeitig mit der Antragstellung zu erfolgen.
@@ -2282,10 +2283,10 @@ Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der
 § 241a. Wer Rückzahlungen oder Erstattungen aufgrund abgabenrechtlicher Vorschriften ohne Rechtsgrund erlangt hat, hat die entsprechenden Beträge zurückzuzahlen.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR40178363","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 242","id":"NOR40218805","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **H. Behandlung von Kleinbeträgen.**
-§ 242. (1) Abgabenbeträge unter 20 Euro sind nicht zu vollstrecken. Dies gilt nicht für Abgaben, die in Wertzeichen (Stempelmarken) zu entrichten sind, und für die zu diesen zu erhebenden Nebenansprüche.
+§ 242. (1) Abgabenbeträge unter 20 Euro sind nicht zu vollstrecken. Dies gilt nicht für Abgaben, die in Wertzeichen zu entrichten sind, und für die zu diesen zu erhebenden Nebenansprüche.
 (2) Guthaben unter fünf Euro sind nicht von Amts wegen zurückzuzahlen.
 
 ## § 242a
@@ -3050,7 +3051,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40218707","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 323","id":"NOR40219017","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
