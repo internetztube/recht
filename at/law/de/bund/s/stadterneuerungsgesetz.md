@@ -427,13 +427,14 @@ Das Wohnbauförderungsgesetz 1968 in der Fassung der Bundesgesetze vom 10. Juli 
 - 3. übrige Bewerber.
 
 ## Art. 3 § 1
-<!-- {"label":"Art. 3 § 1","id":"NOR40023580","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"Art. 3 § 1","id":"NOR40217981","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Artikel III**
 **Aufhebung geltender bundesgesetzlicher Vorschriften,**
 **In-Kraft-Treten**
 § 1. (1) Mit dem Inkrafttreten dieses Bundesgesetzes verlieren alle bisherigen den Enteignungszwecken des § 10 dienenden Rechtsvorschriften ihre Geltung; insbesondere treten die §§ 1 bis 8 des Bundesgesetzes vom 14. Juni 1929, BGBl. Nr. 202, betreffend die Enteignung zu Wohn- und Assanierungszwecken, soweit sie noch in Kraft stehen, außer Wirksamkeit.
 (2) § 6 Abs. 6 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
+(3) § 32 Abs. 6 und § 38 Abs. 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12148250","since":"1987-07-25","amended_by":"BGBl. Nr. 340/1987"} -->
