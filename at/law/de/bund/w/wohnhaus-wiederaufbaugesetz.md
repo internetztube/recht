@@ -228,14 +228,13 @@ Das Bundesministerium für Handel und Wiederaufbau hinsichtlich der §§ 1 bis 6
 (2) Mit der Wahrnehmung der dem Bunde gemäß Art. 15 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist hinsichtlich des § 21 das Bundesministerium für Finanzen betraut.
 
 ## § 34a
-<!-- {"label":"§ 34a","id":"NOR40154774","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 34a","id":"NOR40218115","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 34a. (1) § 31 Abs. 1, 2 und 4 tritt mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) außer Kraft.
 (2) § 24 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 (3) § 8a in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt am 1. Jänner 2011 in Kraft.
-(4) Die §§ 25 und 26 sowie Art. XII in der bis zum Bundesgesetz BGBl. I Nr. 175/2013 geltenden Fassung treten mit Ablauf des 1. August 2013 außer Kraft. § 34 Abs. 1 in der Fassung BGBl. I Nr. 175/2013 tritt mit 1. August 2013 in Kraft
-_________________________
-*) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+(4) Die §§ 25 und 26 sowie Art. XII in der bis zum Bundesgesetz BGBl. I Nr. 175/2013 geltenden Fassung treten mit Ablauf des 1. August 2013 außer Kraft. § 34 Abs. 1 in der Fassung BGBl. I Nr. 175/2013 tritt mit 1. August 2013 in Kraft.
+(5) § 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12161727","since":"1973-01-01"} -->
