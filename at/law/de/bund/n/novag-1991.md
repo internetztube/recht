@@ -33,11 +33,11 @@ Inland ist das Bundesgebiet, ausgenommen das Gebiet der Gemeinden Mittelberg und
 - 2. Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702), einschließlich Kombinationskraftwagen und Rennwagen (Position 8703 der Kombinierten Nomenklatur).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40194180","since":"2017-07-28","amended_by":"BGBl. I Nr. 89/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40218522","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Steuerbefreiungen**
 § 3. Von der Normverbrauchsabgabe sind befreit:
-- 1. Ausfuhrlieferungen. § 6 Abs. 1 Z 1 und § 7 UStG 1994 sind mit der Maßgabe anzuwenden, daß als Ausfuhrlieferungen auch Lieferungen in das übrige Gemeinschaftsgebiet (§ 1 Abs. 1 UStG 1994) gelten. Voraussetzung für die Befreiung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a KFG 1967.
+- 1. Ausfuhrlieferungen. § 6 Abs. 1 Z 1 und § 7 UStG 1994 sind mit der Maßgabe anzuwenden, daß als Ausfuhrlieferungen auch Lieferungen in das übrige Unionsgebiet (§ 1 Abs. 1 UStG 1994) gelten. Voraussetzung für die Befreiung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a KFG 1967.
   - 2. a) Vorgänge in Bezug auf mehrspurige Kleinkrafträder der Klasse L 2 und in Bezug auf Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702) einschließlich Kombinationskraftwagen und Rennwagen, wenn sie nur elektrisch oder elektrohydraulisch angetrieben werden (aus Unterposition 8703 10 90 und 8703 90 der Kombinierten Nomenklatur).
   - b) Kastenwagen (sog. Vans), die infolge des Erlasses einer Durchführungsverordnung der Kommission zur Einreihung bestimmter Waren in die Kombinierte Nomenklatur der Position 8703 der Kombinierten Nomenklatur unterliegen, soweit sie zwei Sitzreihen haben und sich hinter der zweiten Sitzreihe eine klimadichte Trennwand befindet, in dem dahinter befindlichen Laderaum ein Würfel mit einer Seitenlänge von mindestens einem Meter Platz findet und die Seitenfenster im Laderaum verblecht sind.
 - 3. Vorgänge in Bezug auf
@@ -54,6 +54,8 @@ Die Befreiung erfolgt im Wege der Vergütung (§ 12 Abs. 1 Z 3). Voraussetzung i
   - b) Vorgänge in den Fällen des § 1 Z 3 nach Maßgabe der folgenden Voraussetzungen: Die Entlastung steht im Bereich völkerrechtlicher Privilegien Personen und Einrichtungen zu, soweit und solange eine Steuerbefreiung von der Einfuhrumsatzsteuer besteht.
   - c) Unterliegt die Lieferung eines Kraftfahrzeuges nach § 6 Abs. 1 Z 6 lit. d UStG 1994 oder nach anderen vergleichbaren gesetzlichen Vorschriften nicht der Umsatzsteuer, so unterliegt die Lieferung (§ 1 Z 1) auch nicht der Normverbrauchsabgabe. § 6 Abs. 1 Z 6 lit. d UStG 1994 ist sinngemäß anzuwenden. Voraussetzung für die Befreiung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a KFG 1967. Eine Nacherhebung der Normverbrauchsabgabe hat in sinngemäßer Anwendung des § 5 IStVG zu erfolgen.
 (Anm.: lit. d aufgehoben durch BGBl. I Nr. 24/2007)
+- 5. Vorgänge in Bezug auf Kraftfahrzeuge, die von Menschen mit Behinderungen zur persönlichen Fortbewegung verwendet werden, sofern der Mensch mit Behinderung eine eigene Lenkerberechtigung hat oder glaubhaft macht, dass das Kraftfahrzeug überwiegend für seine persönliche Beförderung benützt wird.
+Die Behinderung ist durch die Eintragung der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel oder der Blindheit im Behindertenpass gemäß §§ 40 ff Bundesbehindertengesetz, BGBl. Nr. 283/1990, in der geltenden Fassung, bzw. einen Ausweis gemäß § 29b Straßenverkehrsordnung 1960, BGBl. Nr. 159/1960, in der geltenden Fassung, nachzuweisen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40119029","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
@@ -66,27 +68,27 @@ Die Befreiung erfolgt im Wege der Vergütung (§ 12 Abs. 1 Z 3). Voraussetzung i
 - 3. im Falle der Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre (§ 1 Z 3), der Zulassungsbesitzer und derjenige, der das Fahrzeug verwendet, als Gesamtschuldner (§ 6 Abs. 1 BAO).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40119030","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40218523","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Bemessungsgrundlage**
 § 5. (1) Die Abgabe ist in den Fällen der Lieferung (§ 1 Z 1 und 4) und in den Fällen des innergemeinschaftlichen Erwerbes (§ 1 Z 2) nach dem Entgelt im Sinne des § 4 UStG 1994 zu bemessen.
-(2) Die Abgabe ist in allen anderen Fällen (§ 1 Z 3 und Z 4) nach dem ohne Umsatzsteuerkomponente ermittelten gemeinen Wert des Kraftfahrzeuges zu bemessen. Wird das Fahrzeug im übrigen Gemeinschaftsgebiet bei einem befugten Fahrzeughändler erworben, dann gilt der Anschaffungspreis als gemeiner Wert.
+(2) Die Abgabe ist in allen anderen Fällen (§ 1 Z 3 und Z 4) nach dem ohne Umsatzsteuerkomponente ermittelten gemeinen Wert des Kraftfahrzeuges zu bemessen. Wird das Fahrzeug im übrigen Unionsgebiet bei einem befugten Fahrzeughändler erworben, dann gilt der Anschaffungspreis als gemeiner Wert.
 (3) Die Normverbrauchsabgabe gehört nicht zur Bemessungsgrundlage.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40161297","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 6","id":"NOR40218524","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Tarif**
-§ 6. (1) Der Steuersatz bestimmt sich für Motorräder in Prozent nach der folgenden Formel: Der um 100 Kubikzentimeter verminderte Hubraum in Kubikzentimeter multipliziert mit 0,02. Bei einem Hubraum von nicht mehr als 125 Kubikzentimeter beträgt der Steuersatz 0%. Der Höchststeuersatz beträgt 20%.
-(2) Für andere Kraftfahrzeuge bestimmt sich der Steuersatz in Prozent nach der folgenden Formel: (CO2-Emissionswert in Gramm je Kilometer minus 90 Gramm) dividiert durch fünf. Der Höchststeuersatz beträgt 32%. Hat ein Fahrzeug einen höheren CO2-Ausstoß als 250 g/km, erhöht sich die Steuer für den die Grenze von 250 g/km übersteigenden CO2-Ausstoß um 20 Euro je Gramm CO2 pro Kilometer.
-Der maßgebliche CO2-Emissionswert ergibt sich aus dem CO2-Emissionswert des kombinierten Verbrauches laut Typen- bzw. Einzelgenehmigung gemäß Kraftfahrgesetz 1967 oder der EG-Typengenehmigung.
-(3) Die errechneten Steuersätze sind auf volle Prozentsätze auf- bzw. abzurunden. Die gemäß Abs. 2 errechnete Steuer ist um einen Abzugsposten zu vermindern, wenn kein Bonus gemäß Abs. 5 anzuwenden ist. Im Zeitraum von 1. März 2014 bis zum 31. Dezember 2014 beträgt der Abzugsposten für Fahrzeuge mit Dieselmotor 350 Euro, für Fahrzeuge mit anderen Kraftstoffarten 450 Euro. Im Kalenderjahr 2015 beträgt der Abzugsposten für alle Fahrzeuge 400 Euro und ab dem 1. Jänner 2016 300 Euro. Die Berechnung kann zu keiner Steuergutschrift führen.
-(4) Bei Fahrzeugen im Sinne des § 2 Z 2, für die kein CO2-Emissionswert vorliegt, gilt Folgendes:
-- 1. Liegt nur ein Kraftstoffverbrauch, aber kein CO2-Emissionswert vor, dann gilt bei Fahrzeugen mit Benzinmotoren oder mit Motoren für andere Kraftstoffarten der Kraftstoffverbrauch in Liter pro 100 Kilometer vervielfacht mit 25, bei Fahrzeugen mit Dieselmotoren vervielfacht mit 28 als CO2-Emissionswert.
-- 2. Liegt weder ein CO2-Emissionswert noch ein Kraftstoffverbrauchswert vor, wird der CO2-Emissionswert mit dem Zweifachen der Nennleistung des Verbrennungsmotors in Kilowatt angenommen.
-Wird vom Antragsteller der entsprechende CO2-Emissionswert oder Kraftstoffverbrauch nachgewiesen, ist dieser heranzuziehen.
-(5) Für Fahrzeuge mit umweltfreundlichem Antriebsmotor (Hybridantrieb, Verwendung von Kraftstoff der Spezifikation E 85, von Methan in Form von Erdgas/Biogas, Flüssiggas oder Wasserstoff) vermindert sich die Steuerschuld bis zum Ablauf des 31. Dezember 2015 um höchstens 600 Euro, wobei die Berechnung zu keiner Steuergutschrift führen kann.
-(6) Bei Gebrauchtfahrzeugen, die unmittelbar aus dem übrigen Gemeinschaftsgebiet in das Inland gebracht werden, ist bei Vorliegen der Voraussetzungen die vor dem 1. März 2014 geltende Rechtslage anzuwenden. Die Steuer ist in der Höhe zu bemessen, die im Zeitpunkt der erstmaligen Zulassung des Fahrzeuges in der Europäischen Union im Inland anzuwenden gewesen wäre, wobei für die Bonus-Malus-Berechnung die Wertentwicklung des Fahrzeuges zu berücksichtigen ist.
+§ 6. (1) Für Krafträder bestimmt sich der Steuersatz in Prozent nach der folgenden Formel: (CO2-Emissionswert in g/km minus 55 g) dividiert durch vier. Die errechneten Steuersätze sind auf volle Prozentsätze auf- bzw. abzurunden. Der Höchststeuersatz beträgt 20%. Hat ein Fahrzeug einen höheren CO2-Ausstoß als 150 g/km, erhöht sich die Steuer für den die Grenze von 150 g/km übersteigenden CO2-Ausstoß um 20 Euro je g/km. Bei einem Hubraum von nicht mehr als 125 Kubikzentimeter beträgt der Steuersatz 0%.
+(2) Für andere Kraftfahrzeuge bestimmt sich der Steuersatz in Prozent nach der folgenden Formel: (CO2-Emissionswert in g/km minus 115 g) dividiert durch fünf. Die errechneten Steuersätze sind auf volle Prozentsätze auf- bzw. abzurunden. Der Höchststeuersatz beträgt 32%. Hat ein Fahrzeug einen höheren CO2-Ausstoß als 275 g/km, erhöht sich die Steuer für den die Grenze von 275 g/km übersteigenden CO2-Ausstoß um 40 Euro je g/km. Die so errechnete Steuer ist um einen Abzugsposten in Höhe von 350 Euro zu vermindern. Die Berechnung kann zu keiner Steuergutschrift führen.
+(3) Der maßgebliche CO2-Emissionswert ist der kombinierte WLTP-Wert der CO2-Emissionen in g/km, bei extern aufladbaren Elektro-Hybridfahrzeugen jedoch der gewichtet kombinierte WLTP-Wert der CO2-Emissionen in g/km, jeweils ermittelt nach dem weltweit harmonisierten Prüfverfahren für leichte Nutzfahrzeuge (WLTP) gemäß der Verordnung (EU) 2017/1151 zur Ergänzung der Verordnung (EG) Nr. 715/2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Richtlinie 2007/46/EG, der Verordnung (EG) Nr. 692/2008 sowie der Verordnung (EU) Nr. 1230/2012 und zur Aufhebung der Verordnung (EG) Nr. 692/2008, ABl. Nr. L 175 vom 07.07.2017 S. 1, laut Typenschein bzw. Einzelgenehmigungsbescheid gemäß Kraftfahrgesetz 1967 oder der EG- bzw. EU-Übereinstimmungsbescheinigung. Für Krafträder im Sinne des § 2 Z 1 ist abweichend davon der WMTC-Wert der CO2-Emissionen in g/km, ermittelt nach dem weltweit harmonisierten Emissions-Laborprüfzyklus (WMTC) gemäß Art. 3 Z 46 der Verordnung (EU) Nr. 168/2013 über die Genehmigung und Marktüberwachung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen, ABl. Nr. L 60 vom 02.03.2013 S. 52, der maßgebliche CO2-Emissionswert.
+(4)
+- 1. Liegt für Krafträder im Sinne des § 2 Z 1 kein CO2-Emissionswert vor, berechnet sich der Steuersatz in Prozent aus dem um 100 Kubikzentimeter verminderten Hubraum in Kubikzentimeter multipliziert mit 0,02. Die errechneten Steuersätze sind auf volle Prozentsätze auf- bzw. abzurunden. Bei einem Hubraum von nicht mehr als 125 Kubikzentimeter beträgt der Steuersatz 0%. Der Höchststeuersatz beträgt 20%.
+- 2. Liegt für Kraftfahrzeuge im Sinne des § 2 Z 2 kein CO2-Emissionswert vor, wird der CO2-Emissionswert mit dem Zweifachen der Nennleistung des Verbrennungsmotors in Kilowatt angenommen.
+- 3. Wird vom Antragsteller der entsprechende CO2-Emissionswert nachgewiesen, ist dieser heranzuziehen.
+- 4. Für Wohnmobile der Aufbauart „SA“ laut EG-bzw. EU-Übereinstimmungsbescheinigung oder Einzelgenehmigungsbescheid (Anhang II Teil A Nummer 5.1 der Richtlinie 2007/46/EG zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, ABl. Nr. L 263 vom 9.10.2007 S. 1), deren Aufbau in nicht selbst tragender Bauweise ausgeführt ist, kann der CO2-Emissionswert, der der Berechnung des Steuersatzes nach Abs. 2 erster Satz zugrunde liegt, wahlweise mit dem Zweifachen der Nennleistung des Verbrennungsmotors in Kilowatt angenommen werden. Der Mindeststeuersatz beträgt in diesem Fall 16%.
+(5) Beginnend ab 1. Jänner 2024 wird der Wert 55g in Abs. 1 alle zwei Jahre jeweils um den Wert zwei und beginnend ab 1. Jänner 2021 wird der Wert 115g in Abs. 2 jährlich jeweils um den Wert drei abgesenkt. Der Bundesminister für Finanzen hat durch Verordnung die Werte für diese Absenkungen wie auch weitere Werte in Abs. 1, Abs. 2 und Abs. 4 Z 4 anzupassen, soweit die Änderung der durchschnittlichen CO2-Emissionen auf Grund der technischen Entwicklung und regulatorischer Vorgaben dies erfordert. Dabei können im Interesse ökologischer und sozialer Zielsetzungen für unterschiedliche Kategorien von Kraftfahrzeugen abweichende Anpassungen vorgenommen werden.
+(6) Bei Gebrauchtfahrzeugen, die unmittelbar aus dem übrigen Unionsgebiet in das Inland gebracht werden, ist bei Vorliegen der Voraussetzungen die vor dem 1. März 2014 geltende Rechtslage anzuwenden. Die Steuer ist in der Höhe zu bemessen, die im Zeitpunkt der erstmaligen Zulassung des Fahrzeuges in der Europäischen Union im Inland anzuwenden gewesen wäre, wobei für die Bonus-Malus-Berechnung die Wertentwicklung des Fahrzeuges zu berücksichtigen ist.
 (7) Wird für ein Fahrzeug nach der Lieferung durch den Fahrzeughändler oder der erstmaligen Zulassung beim unmittelbar folgenden umsatzsteuerpflichtigen Rechtsgeschäft über das Kraftfahrzeug die Normverbrauchsabgabe für die Berechnung des Entgelts einbezogen, dann ist dem Erwerber des Fahrzeuges ein Betrag von 16,67% der Normverbrauchsabgabe zu vergüten.
 
 ## § 7
@@ -126,7 +128,7 @@ Wird vom Antragsteller der entsprechende CO2-Emissionswert oder Kraftstoffverbra
 § 10. Der Unternehmer hat bei der Lieferung eines Kraftfahrzeuges eine Bescheinigung über die ordnungsgemäße Berechnung und Abfuhr der Normverbrauchsabgabe auszustellen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40119033","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40218516","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Abgabenerhebung**
 § 11. (1) Die Erhebung der Abgabe obliegt in den Fällen des § 7 Abs. 1 Z 1, in den Fällen des innergemeinschaftlichen Erwerbs (§ 7 Abs. 1 Z 1a) durch Unternehmer und der Änderung der Bemessungsgrundlage nach § 8 dem Finanzamt, das für die Erhebung der Umsatzsteuer des Abgabenschuldners zuständig ist. Der Abgabenschuldner hat spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Steuerschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Monats eine Anmeldung bei dem für die Einhebung der Umsatzsteuer zuständigen Finanzamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten.
@@ -134,7 +136,7 @@ Wird vom Antragsteller der entsprechende CO2-Emissionswert oder Kraftstoffverbra
 (3) Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den in den Abs. 1 oder 2 genannten Fälligkeitstag.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40105901","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40218517","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Vergütung**
 § 12. (1) Eine von einem Unternehmer zu entrichtende Abgabe ist dem Empfänger der Leistung auf Antrag zu vergüten, wenn
@@ -145,7 +147,7 @@ Wird vom Antragsteller der entsprechende CO2-Emissionswert oder Kraftstoffverbra
 (3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes gestellt werden.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40173913","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 12a","id":"NOR40218518","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 12a. (1) Wird ein Fahrzeug
 - – durch den Zulassungsbesitzer selbst nachweislich ins Ausland verbracht oder geliefert
@@ -156,7 +158,7 @@ dann wird auf Antrag die Abgabe vom nachweisbaren gemeinen Wert zum Zeitpunkt de
 (3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes gestellt werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40087545","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 13","id":"NOR40218519","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Mitwirkung anderer Behörden**
 § 13. (1) Bei der Zulassung zum Verkehr im Inland hat die Zulassungsstelle zu überprüfen, ob gegen die Zulassung steuerliche Bedenken bestehen. Liegen derartige steuerliche Bedenken vor, so hat der Zulassungswerber gegenüber dem Finanzamt nachzuweisen, dass die Normverbrauchsabgabe entrichtet worden ist und keine Vergütung gemäß § 12 oder § 12a stattgefunden hat.
@@ -171,7 +173,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40194181","since":"2017-07-18","amended_by":"BGBl. I Nr. 89/2017"} -->
+<!-- {"label":"§ 15","id":"NOR40219115","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -193,10 +195,10 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 (17) § 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2017, tritt im Zeitpunkt des Inkrafttretens der betreffenden Vorschriften der Europäischen Union über die Einreihung der dort beschriebenen Fahrzeuge in die Kombinierte Nomenklatur in Kraft (Anm.: mit 28.7.2017 in Kraft getreten, vgl. Durchführungsverordnung (EU) 2017/1233, ABl. L 177 vom 8.7.2017, S. 26 ).
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40043818","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 16","id":"NOR40218525","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Vollziehung**
-§ 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 6 Abs. 5 erster und zweiter Satz sowie des ersten Halbsatzes des vierten Satzes der Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich des § 13 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie, und hinsichtlich des § 3 Z 4 lit. c der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten betraut.
+§ 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen hinsichtlich des § 13 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie, und hinsichtlich des § 3 Z 4 lit. c der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten betraut.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12160684","since":"1993-12-01"} -->
