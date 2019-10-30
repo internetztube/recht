@@ -13,7 +13,7 @@ language_status: "official"
 # Alkoholsteuergesetz 2022
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40178489","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40218890","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Teil I**
 **Alkoholsteuer**
@@ -22,7 +22,7 @@ language_status: "official"
 (2) Steuergebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
 (3) Im Sinne dieses Bundesgesetzes ist oder sind
 - 1. Systemrichtlinie: Richtlinie 2008/118/EG über das allgemeine Verbrauchsteuersystem und zur Aufhebung der Richtlinie 92/12/EWG (ABl. EG Nr. L 9 vom 14.1.2009, S. 12), in der jeweils geltenden Fassung;
-- 2. Zollkodex: die Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union (ABl. Nr. L 269 vom 10.10.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 287 vom 29.10.2013 S. 90);
+- 2. Zollkodex: die Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union (ABl. Nr. L 269 vom 10.10.2013 S. 1), in der jeweils geltenden Fassung;
 - 3. Gebiet der Europäischen Union: das Gebiet, auf das die Systemrichtlinie Anwendung findet (EU-Verbrauchsteuergebiet);
 - 4. anderer Mitgliedstaat oder andere Mitgliedstaaten: das EU-Verbrauchsteuergebiet ohne das Steuergebiet;
 - 5. Drittgebiete: die in Art. 5 Abs. 2 der Systemrichtlinie genannten Gebiete, die außerhalb des EU-Verbrauchsteuergebiets liegen, aber zum Zollgebiet der Europäischen Union gehören, und die in Art. 5 Abs. 3 der Systemrichtlinie genannten Gebiete;
@@ -298,7 +298,7 @@ soweit für diese dem Steuerlagerinhaber eine Bewilligung gemäß § 20 Abs. 3 o
 (4) Als Inhaber der Verschlußbrennerei gilt die Person oder Personenvereinigung, auf deren Namen oder Firma die Betriebsbewilligung lautet.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40101001","since":"2009-06-01","amended_by":"BGBl. I Nr. 122/2008"} -->
+<!-- {"label":"§ 21","id":"NOR40218891","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Errichten und Betreiben von Verschlußbrennereien**
 § 21. (1) Der Antrag auf Erteilung einer Betriebsbewilligung ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich sich der Betrieb befindet. Der Antrag hat zu enthalten:
@@ -313,7 +313,7 @@ soweit für diese dem Steuerlagerinhaber eine Bewilligung gemäß § 20 Abs. 3 o
 - 2. ein Grund- und Aufriß und eine Beschreibung jeder Herstellungsanlage,
 - 3. eine Beschreibung des Herstellungsverfahrens und der Lagerbehandlung,
 - 4. die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben.
-(3) Das Zollamt hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Antragsteller aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. Das Zollamt hat auf Kosten des Antragstellers die Verschlüsse für die Raum- und Anlagensicherung anzulegen, wenn die hiefür erforderlichen Voraussetzungen erfüllt sind und die Herstellungsanlage den Erfordernissen des § 28 Abs. 2 entspricht. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind. Im Bewilligungsbescheid ist die örtliche Begrenzung des Betriebesanzugeben. In der Betriebsbewilligung sind anzugeben:
+(3) Das Zollamt hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Antragsteller aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. Das Zollamt hat auf Kosten des Antragstellers die Verschlüsse für die Raum- und Anlagensicherung anzulegen, wenn die hiefür erforderlichen Voraussetzungen erfüllt sind und die Herstellungsanlage den Erfordernissen des § 28 Abs. 2 entspricht. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind. Im Bewilligungsbescheid ist die örtliche Begrenzung des Betriebes anzugeben. In der Betriebsbewilligung sind anzugeben:
 - 1. der Standort und die örtliche Begrenzung der Verschlußbrennerei,
 - 2. Art und Beschaffenheit jeder Vorrichtung zum Gewinnen und Reinigen von Alkohol,
 - 3. die zulässige Alkoholherstellung auf jeder Vorrichtung,
@@ -336,9 +336,9 @@ Das Zollamt hat einen die Betriebsbewilligung ändernden Bescheid zu erlassen.
 (2) Der Inhaber der Verschlußbrennerei ist verpflichtet, dem Zollamt andere als im Abs. 1 bezeichnete Änderungen der in den eingereichten Grund- und Aufrissen, Beschreibungen oder der im Befundprotokoll angegebenen Verhältnisse unverzüglich anzuzeigen. Das Befundprotokoll ist, soweit erforderlich, zu ändern.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40030652","since":"2002-07-01","amended_by":"BGBl. I Nr. 84/2002"} -->
+<!-- {"label":"§ 23","id":"NOR40218892","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
-§ 23. (1) Der Inhaber einer Verschlußbrennerei ist verpflichtet, dem Zollamt den Zeitpunkt der ersten Aufnahme der Herstellung von Alkohol beziehungsweise Reinigens von Alkohol, jede länger als einen Monat dauernde Einstellung und den Zeitpunkt der Wiederaufnahme der Herstellung von Alkohol anzuzeigen. Die Anzeigen über die Aufnahme der Herstellung von Alkohol sind mindestens eine Woche im voraus, die anderen innerhalb einer Woche, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich zu erstatten.
+§ 23. (1) Der Inhaber einer Verschlußbrennerei ist verpflichtet, dem Zollamt den Zeitpunkt der ersten Aufnahme der Herstellung von Alkohol beziehungsweise Reinigens von Alkohol, jede länger als einen Monat dauernde Einstellung und den Zeitpunkt der Wiederaufnahme der Herstellung von Alkohol anzuzeigen. Die Anzeigen über die Aufnahme der Herstellung von Alkohol sind mindestens eine Woche im Voraus, die anderen innerhalb einer Woche, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich zu erstatten.
 (2) Der Inhaber der Verschlußbrennerei, dem in der Betriebsbewilligung die Herstellung von Alkohol aus einem Gemisch von Alkohol und vergorenen Stoffen bewilligt wurde, hat mindestens eine Woche vor der Aufnahme der Herstellung von Alkohol diese dem Zollamt schriftlich anzuzeigen. In der Anzeige ist der Zeitpunkt der Aufnahme der Herstellung von Alkohol, die Alkoholmenge und die Menge an vergorenen Stoffen anzugeben. Das Zollamt kann besondere Überwachungsmaßnahmen anordnen.
 (3) Der Inhaber der Verschlußbrennerei, dem in der Betriebsbewilligung das wiederholte Reinigen von Alkohol oder das Reinigen von in die Verschlußbrennerei aufgenommenen Alkohol bewilligt wurde, hat mindestens eine Woche vor der Aufnahme des Reinigens den Zeitpunkt der Aufnahme des Reinigens und die Alkoholmenge, die gereinigt werden soll, dem Zollamt schriftlich anzuzeigen. Das Zollamt kann besondere Überwachungsmaßnahmen anordnen.
 (4) Wird Alkohol durch Destillation hergestellt, so gilt als Aufnahme der Herstellung von Alkohol der Beginn des ersten Abtriebes. Wird Alkohol auf andere Weise als durch Destillation hergestellt, so hat der Bundesminister für Finanzen unter Berücksichtigung der zum Gewinnen von Alkohol verwendeten Waren und der hiebei angewandten Verfahren, durch Verordnung den Zeitpunkt zu bestimmen, der als Aufnahme der Herstellung von Alkohol anzusehen ist.
@@ -1306,6 +1306,11 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 <!-- {"label":"§ 116i","id":"NOR40178498","since":"2015-12-29"} -->
 
 § 116i. § 1 Abs. 3 Z 2 bis Z 8 sowie Abs. 9, § 4 Abs. 4 Z 4 und Z 8, § 38 Abs. 3, § 39 Abs. 3, § 45 Abs. 1 und Abs. 3, § 46 Abs. 6, § 47 Abs. 1 und Abs. 2, § 48 einschließlich der Überschrift sowie § 86 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 treten mit 1. Mai 2016 in Kraft.
+
+## § 116k
+<!-- {"label":"§ 116k","id":"NOR40218895","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+
+§ 116k. § 70 Abs. 3 Z 3 und § 84, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019, treten mit 1. Jänner 2020 in Kraft. § 84 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 ist auch auf § 84 in der Fassung des Finanz-Organisationsreformgesetzes BGBl. I Nr. 104/2019 anwendbar.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12053445","since":"1995-01-01"} -->
