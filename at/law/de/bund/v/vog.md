@@ -369,7 +369,7 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 § 15n. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen und Beträgen für das Jahr 2020 mit dem Faktor 1,036 vorzunehmen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40210627","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40218029","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Inkrafttreten**
 § 16. Dieses Bundesgesetz tritt am 1. September 1972 in Kraft.
@@ -395,6 +395,7 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (19) § 15k in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2017 tritt mit 1. Juli 2017 in Kraft.
 (20) § 9 Abs. 5 und § 9c Abs. 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (21) Die §§ 4 Abs. 2 Z 2 und Abs. 3, 4a und 7a Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
+(22) Die §§ 1 Abs. 9, 8 Abs. 3, 10 Abs. 1 erster Satz und 10 Abs. 1a in der Fassung des Gewaltschutzgesetzes 2019 BGBl. I Nr. 105/2019 treten mit 1. Jänner 2020 in Kraft. Die §§ 1 Abs. 9 und 10 Abs. 1 erster Satz in der Fassung des Gewaltschutzgesetzes 2019 BGBl. I Nr. 105/2019 sind auf Handlungen im Sinne des § 1 Abs. 1 anzuwenden, die ab dem Inkrafttreten dieses Bundesgesetzes begangen wurden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40149762","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
