@@ -1319,7 +1319,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 25 000 E
 § 92. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40178505","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 93","id":"NOR40217505","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 93. (1) Das 4. Hauptstück und die §§ 55 und 80 dieses Bundesgesetzes treten mit 30. Juni 2012, die übrigen Bestimmungen treten mit 1. Oktober 2011 in Kraft.
@@ -1334,6 +1334,8 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 25 000 E
 (10) § 87 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (11) § 1 Abs. 1 Z 9 und 10, § 3 Abs. 1, § 25a, § 53 Abs. 2, § 57 Abs. 1, § 65 Abs. 1, § 70 Abs. 1, § 79 Abs. 1 Z 25 und 26, § 84 und § 91 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2013 treten mit Ablauf des Tages der Freigabe zur Abfrage im Bundesgesetzblatt in Kraft.
 (12) § 1 Abs. 1 Z 6 und Z 11 sowie § 84 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 treten mit 1. Mai 2016 in Kraft.
+(Anm.: Abs. 13 wurde nicht vergeben)
+(14) § 83 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40128053","since":"2011-10-01"} -->
