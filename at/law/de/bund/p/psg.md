@@ -409,7 +409,7 @@ language_status: "official"
 Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR40173825","since":"2015-08-14","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"Art. 11","id":"NOR40217655","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Artikel XI**
 **Inkrafttreten, Vollziehungsklausel**
@@ -417,6 +417,7 @@ Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen w
 (1a) § 1 Abs. 2 Z 3 und § 15 Abs. 3 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft.
 (1b) § 5 und § 42 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. April 2011 in Kraft. Die Namen aller zum 31. März 2011 bestehenden oder nach § 5 festgestellten Begünstigten sind dem für die Erhebung der Körperschaftsteuer der Privatstiftung zuständigen Finanzamt bis zum 30. Juni 2011 elektronisch mitzuteilen.
 (1c) § 41 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
+(1d) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 (2) Mit der Vollziehung der Art. V bis VIII dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des Art. IX der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des Art. IV der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des Art. I § 38 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des Art. I § 22 Abs. 4 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des Art. X die jeweils betroffenen Bundesminister und im übrigen der Bundesminister für Justiz betraut.
 
 ## Art. 18 § 1
