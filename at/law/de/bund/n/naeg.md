@@ -122,7 +122,7 @@ language_status: "official"
 (3) Zwischenstaatliche Übereinkommen auf dem Gebiet des Namensrechts werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40192585","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40217801","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 § 11. (1) Dieses Bundesgesetz tritt am 1. Juli 1988 in Kraft.
 (2) Ferner treten in Kraft:der § 1 Abs. 1, die §§ 2, 3 Abs. 1 Z 3 bis 8 und Abs. 2, die §§ 4 bis 6, 8, 9, 10 Abs. 2a, die §§ 11 und 12 in der Fassung des Bundesgesetzes BGBl. Nr. 25/1995 mit 1. Mai 1995.
@@ -133,6 +133,7 @@ language_status: "official"
 (7) § 3 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 tritt mit Ablauf des Tages der Kundmachung, frühestens jedoch mit 1. April 2013 in Kraft (wobei die Z 5 des Artikel 8 des Kindschafts- und Namensrechts-Änderungsgesetz 2013 gleichzeitig entfällt). § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 tritt mit 1. Jänner 2014 in Kraft.
 (8) § 1 Abs. 1 und § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2016 treten mit 1. April 2017 in Kraft, gleichzeitig treten § 2 Abs. 1 Z 7a und § 9a außer Kraft.
 (8) §§ 1, 3 und 4 samt Überschrift in der Fassung des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017, treten mit 1. Juli 2018 in Kraft und sind anzuwenden, wenn der Antrag nach dem 30. Juni 2018 eingebracht wurde.
+(10) § 2 Abs. 1 Z 10a und Abs. 2, § 3 Abs. 1 Z 8 und § 11 Abs. 9 in der Fassung BGBl. I Nr. 105/2019 treten mit 1. März 2020 in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12065063","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
