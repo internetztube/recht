@@ -96,7 +96,7 @@ language_status: "official"
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 59/2001)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40206266","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40218878","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Steuersatz**
 § 6. (1) Die Steuer beträgt:
@@ -127,12 +127,12 @@ Als Prämienfreistellung gilt für die Frage der Versicherungssteuerpflicht gem�
 Prämienherabsetzungen sind wie Prämienfreistellungen zu beurteilen, wenn sie mehr als 50% des vereinbarten laufenden Versicherungsentgeltes umfassen.
 Im Übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehenden Versicherungsvertrages, der dem Steuersatz des Abs. 1 Z 1 lit. b unterliegt, auf insgesamt mehr als das Zweifache der ursprünglichen Versicherungssumme gegen eine nicht laufende, im Wesentlichen gleichbleibende Prämienzahlung für die Frage der Versicherungssteuerpflicht gemäß Abs. 1 Z 1 lit. a als selbständiger Abschluss eines neuen Versicherungsvertrages. Wird das Zweifache der Versicherungssumme erst nach mehrmaligen Aufstockungen überschritten, so unterliegt das gezahlte Versicherungsentgelt für die vorangegangenen Aufstockungen nachträglich einer weiteren Versicherungssteuer von 7 v. H.
 (2) Bei Pflanzenversicherungen gegen Elementarschäden (Hagel, Frost und andere ungünstige Witterungsverhältnisse) in der Land- und Forstwirtschaft, einschließlich der Einrichtungen, die dem Schutz dieser Kulturen dienen, und bei Versicherungen von landwirtschaftlichen Nutztieren gegen Krankheiten, Seuchen und Unfälle beträgt die Steuer für jedes Versicherungsjahr 0,2 ‰ der Versicherungssumme.
-(3) 1. Bei der Kraftfahrzeug-Haftpflichtversicherung für im Inland zum Verkehr zugelassene Kraftfahrzeuge erhöht sich die nach § 5 Abs. 1 Z 1 ergebende Steuer für jeden Monat des Bestehens eines Versicherungsvertrages über die Kraftfahrzeug-Haftpflichtversicherung gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung (motorbezogene Versicherungssteuer), wenn das Versicherungsentgelt jährlich zu entrichten ist, bei
-- a) Krafträdern um 0,025 Euro je Kubikzentimeter Hubraum;
-- b) anderen Kraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen bei Zugmaschinen und Motorkarren, je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors
-  - – für die ersten 66 Kilowatt um 0,62 Euro,
-  - – für die weiteren 20 Kilowatt um 0,66 Euro
-  - – und für die darüber hinausgehenden Kilowatt um 0,75 Euro,
+- (3) 1. Bei der Kraftfahrzeug-Haftpflichtversicherung für im Inland zum Verkehr zugelassene Kraftfahrzeuge erhöht sich die nach § 5 Abs. 1 Z 1 ergebende Steuer für jeden Monat des Bestehens eines Versicherungsvertrages über die Kraftfahrzeug-Haftpflichtversicherung gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung (motorbezogene Versicherungssteuer), wenn das Versicherungsentgelt jährlich zu entrichten ist, bei
+  - a) Krafträdern um 0,025 Euro je Kubikzentimeter Hubraum;
+  - b) anderen Kraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen bei Zugmaschinen und Motorkarren, je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors
+    - – für die ersten 66 Kilowatt um 0,62 Euro,
+    - – für die weiteren 20 Kilowatt um 0,66 Euro
+    - – und für die darüber hinausgehenden Kilowatt um 0,75 Euro,
 mindestens um 6,20 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen und Kombinationskraftwagen höchstens aber um 72 Euro. Für mit einem Fremdzündungsmotor ausgestattete Personenkraftwagen und Kombinationskraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich die motorbezogene Versicherungssteuer um 20%, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399/1967, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält.
 - 2. Die motorbezogene Versicherungssteuer gemäß Z 1 erhöht sich, wenn das Versicherungsentgelt
   - – halbjährlich zu entrichten ist, um 6%;
@@ -140,7 +140,7 @@ mindestens um 6,20 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen und 
   - – monatlich zu entrichten ist, um 10%.
 (Anm.: Z 2a aufgehoben durch BGBl. I Nr. 59/2001)
 - 3. Für Zeiträume, die kürzer sind als ein Monat, ist die motorbezogene Versicherungssteuer für den von einem vollen Monat abweichenden Zeitraum anteilig zu entrichten. Hiebei ist der Monat mit 30 Tagen anzusetzen.
-- 4. Wird für zwei oder drei Kraftfahrzeuge nur eine Zulassungsbescheinigung ausgefertigt (Wechselkennzeichen), so ist die Steuer gemäß Z 1 bis 3 nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt; dabei bleiben Kraftfahrzeuge, die gemäß § 4 Abs. 3 steuerbefreit sind oder gemäß Z 1 der motorbezogenen Versicherungssteuer nicht unterliegen, unberücksichtigt.
+- 4. Wird zwei oder drei Kraftfahrzeugen ein Wechselkennzeichen gemäß § 48 Abs. 2 des Kraftfahrgesetzes 1967 zugewiesen, so ist die Steuer gemäß Z 1 bis 3 nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt; dabei bleiben Kraftfahrzeuge, die gemäß § 4 Abs. 3 steuerbefreit sind oder gemäß Z 1 der motorbezogenen Versicherungssteuer nicht unterliegen, unberücksichtigt.
 - 5. Im Versicherungsschein sind die Bemessungsgrundlage und die Steuer gesondert auszuweisen.
 - 6. Der Versicherungsnehmer hat dem Versicherer alle für den Bestand und Umfang der Abgabepflicht bedeutsamen Umstände vollständig und wahrheitsgemäß darzulegen.
 - 7. Der Versicherer hat unrichtige Berechnungen der motorbezogenen Versicherungssteuer zu berichtigen. Berichtigungen können nur für das laufende und die zwei vorangegangenen Kalenderjahre erfolgen. Nachforderungen auf Grund von Berichtigungen sind vom Versicherungsnehmer ab Aufforderung zu entrichten. Die §§ 38 und 39 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung, gelten entsprechend. Lehnt der Versicherer eine vom Versicherungsnehmer verlangte Berichtigung ab, hat er dem Versicherungsnehmer eine Bescheinigung über die von ihm entrichtete motorbezogene Versicherungssteuer auszustellen. Der Versicherungsnehmer kann vom Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel die Rückzahlung einer zu Unrecht entrichteten motorbezogenen Versicherungssteuer beantragen. Anträge können bis zum Ablauf des zweiten Jahres gestellt werden, in welchem das Verlangen auf Richtigstellung schriftlich gestellt wurde.
@@ -189,7 +189,7 @@ mindestens um 6,20 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen und 
 (2) Der Steueraufsicht unterliegen auch diejenigen Personen und Personenvereinigungen, die Versicherungsverträge im Sinne des § 2 Abs. 1 geschlossen haben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40205271","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40218889","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Vollziehung und Aufhebung bisher geltender Rechtsvorschriften**
 § 12. (1) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 4 Abs. 3 Z 9 lit. b, f, g und h in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 und des § 12 Abs. 3 Z 27 der Bundesminister für Finanzen, der Bundesminister für Verkehr, Innovation und Technologie sowie die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut; hinsichtlich der übrigen Bestimmungen ist der Bundesminister für Finanzen betraut.
