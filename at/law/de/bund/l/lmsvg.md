@@ -1099,7 +1099,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 94. Gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte der Länder, die in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erlassen worden sind, steht dem Landeshauptmann zu, Revision beim Verwaltungsgerichtshof zu erheben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40203682","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 95","id":"NOR40217692","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **5. Hauptstück**
 **Schlussbestimmungen**
@@ -1163,6 +1163,7 @@ Das Kontrollsystem für Erzeugnisse aus biologischer Landwirtschaft gemäß Z 1 
 - 2. Verordnung über Gebrauchsgegenstände aus Kunststoff, die für die Verwendung bei Lebensmitteln bestimmt sind (Kunststoffverordnung 2003), BGBl. II Nr. 476/2003;
 - 3. Verordnung über Stoffe, die diätetischen Lebensmitteln zu besonderen Ernährungszwecken zugefügt werden dürfen und über allgemeine Kennzeichnungsvorschriften für diätetische Lebensmittel (Diät-Rahmenverordnung), BGBl. II Nr. 162/2006.
 (27) Der § 10 Abs. 4a und 4b in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
+(28) § 46 Abs. 2 und § 48 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40074193","since":"2006-01-21"} -->
