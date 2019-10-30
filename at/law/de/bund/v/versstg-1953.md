@@ -192,7 +192,7 @@ mindestens um 6,20 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen und 
 <!-- {"label":"§ 12","id":"NOR40218889","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Vollziehung und Aufhebung bisher geltender Rechtsvorschriften**
-§ 12. (1) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 4 Abs. 3 Z 9 lit. b, f, g und h in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 und des § 12 Abs. 3 Z 27 der Bundesminister für Finanzen, der Bundesminister für Verkehr, Innovation und Technologie sowie die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut; hinsichtlich der übrigen Bestimmungen ist der Bundesminister für Finanzen betraut.
+§ 12. (1) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 4 Abs. 3 Z 9 lit. a, b, f, g und h in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 und des § 12 Abs. 3 Z 27 der Bundesminister für Finanzen, der Bundesminister für Verkehr, Innovation und Technologie sowie die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut; hinsichtlich der übrigen Bestimmungen ist der Bundesminister für Finanzen betraut.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Versicherungsteuergesetz vom 9. Juli 1937, Deutsches RGBl. I S. 793, in der Fassung der Verordnung zur Änderung des Versicherungsteuergesetzes vom 31. August 1944, Deutsches RGBl. I S. 208, der Verkehrsteuernovelle 1948, BGBl. Nr. 57/1948, und der Versicherungsteuernovelle 1952, BGBl. Nr. 109/1952, außer Kraft.
 - (3) 1. Der § 8 in der Fassung des Bundesgesetzes BGBl. Nr. 449/1992 ist ab dem 1. Jänner 1993 anzuwenden.
 - 2. Die §§ 4 Abs. 3; 5 Abs. 1, 5 und 6; 6 Abs. 3 bis 5; 7 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 449/1992, unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderung (§ 6 Abs. 3 Z 1 lit. b), sowie § 6 Abs. 3 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 254/1993, sind hinsichtlich der motorbezogenen Versicherungssteuer auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 30. April 1993 fällig werden.
@@ -229,7 +229,7 @@ Der Versicherungsnehmer hat die motorbezogene Versicherungssteuer, die auf
 - 24. § 6 Abs. 3 Z 1 lit. a und b in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 ist auf die Zahlung von Versicherungsentgelten anzuwenden, die
   - a) nach dem 28. Februar 2014 fällig werden und Versicherungszeiträume betreffen, die nach dem 28. Februar 2014 liegen;
   - b) vor dem 1. März 2014 fällig geworden sind, dann und unter Anrechnung der motorbezogenen Versicherungssteuer in der Fassung vor diesem Bundesgesetz insoweit, als die Zahlung des Versicherungsentgeltes Versicherungszeiträume betrifft, die nach dem 28. Februar 2014 liegen.
-c) Der Versicherungsnehmer hat die motorbezogene Versicherungssteuer, die auf
+  - c) Der Versicherungsnehmer hat die motorbezogene Versicherungssteuer, die auf
     - – Versicherungsentgelte gemäß lit. a entfällt, die vor dem 1. Juli 2014 fällig werden und auf die § 6 Abs. 3 Z 1 lit. a und b in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 nicht angewendet wurde, im Ausmaß des Unterschiedsbetrages zwischen der Steuer in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 und der Steuer in der Fassung vor diesem Bundesgesetz,
     - – Versicherungsentgelte gemäß lit. b entfällt,
 bei Aufforderung an den Versicherer zu entrichten.
@@ -249,6 +249,10 @@ Der Bundesminister für Finanzen hat gemeinsam mit dem Bundesminister für Verke
 - 28. § 4 Abs. 3 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 tritt mit 1. Dezember 2019 in Kraft. Der Bundesminister für Finanzen wird ermächtigt, im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie und der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz durch Verordnung das Inkrafttreten des § 4 Abs. 3 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 bis zum 1. Dezember 2020 zu verschieben, wenn die notwendigen organisatorischen und technischen Voraussetzungen für die Vollziehung dieser Bestimmungen noch nicht gegeben sind.
 - 29. § 6 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 ist auf Nachversteuerungstatbestände anzuwenden, die nach dem 11. September 2017 verwirklicht werden.
 - 30. § 5 Abs. 1 Z 2 und Abs. 3 sowie § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 treten mit 1. Jänner 2019 in Kraft und sind anzuwenden, wenn der Versicherer die Prämie oder einen Prämienteilbetrag nach dem 31. Dezember 2018 empfängt.
+- 31. § 4 Abs. 3 Z 9 lit. f, § 6 Abs. 3 Z 7, § 7 Abs. 1a, § 8 Abs. 2, Abs. 3 und Abs. 6, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
+- 32. In der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 treten in Kraft,
+- 1. § 4 Abs. 3 Z 9 lit. a und f mit 1. Dezember 2019,
+- 2. § 4 Abs. 3 Z 4 und 7, § 5 Abs. 1 Z 3 und Abs. 5 sowie § 6 Abs. 3 Z 1, 2, 8 und 9 mit 1. Oktober 2020.
 (4) Die §§ 1, 6 Abs. 4 und 5, 7 Abs. 1 bis 3, 8 Abs. 6 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten unter Berücksichtigung der im § 6 Abs. 4 durch das Bundesgesetz BGBl. Nr. 818/1993 getroffenen Änderung gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum 1) in Kraft.
 ______________________________________
 1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
