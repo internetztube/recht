@@ -924,7 +924,7 @@ zu übermitteln.
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40210307","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 40","id":"NOR40217511","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Wirksamkeitsbeginn**
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -979,6 +979,7 @@ zu übermitteln.
 (35) § 31a Abs. 2, 4 und 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft. § 33g Abs. 1 und 2 letzter Satz in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (36) § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 tritt mit 1. Juli 2018 in Kraft.
 (37) Die §§ 8 Abs. 8, 31 Abs. 1, 2 und 4 sowie § 31a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
+(38) § 8 Abs. 8, § 9 Abs. 6, § 13l Abs. 8, § 31 Abs. 4 sowie § 31a Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
