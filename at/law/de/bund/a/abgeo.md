@@ -827,7 +827,7 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 (2) Die Durchführungsvorschriften können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie treten frühestens in dem gemäß Abs. (1) durch Verordnung zu bestimmenden Zeitpunkt in Kraft.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40202636","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 90a","id":"NOR40218107","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 90a. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Es treten in Kraft oder werden aufgehoben die §§ 53, 54, 59, 60, 64, 68, 70 und 72 sowie die §§ 55, 56, 57, 58, 61, 62 und 63 in der Fassung dieses Bundesgesetzes, BGBl. Nr. 457/1992, mit 1. März 1992.
@@ -843,6 +843,7 @@ Vor dem 1. Jänner 2010 eingeleitete Verkaufsverfahren sind nach den vor Inkraft
 (11) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2013, tritt mit 1. Jänner 2014 in Kraft.
 (12) Die §§ 23 samt Überschrift, 23a samt Überschrift und 42 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016 treten mit 1. Juni 2017 in Kraft.
 (13) § 25 Abs. 3 und § 44 Abs. 6, jeweils in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(14) § 2 Abs. 2 lit. c, § 3, § 5 Abs. 1 und 2, § 7 Abs. 1, § 8 Abs. 1 und 6, § 10, § 12 Abs. 1 und 2, § 13, § 14 Abs. 2 und 5, § 15 Abs. 2, § 16, § 19 Abs. 1 und 3, § 20, § 23 Abs. 2, § 25 Abs. 1, § 28, § 30 Abs. 1, § 31 Abs. 4 und 5, § 34 Abs. 1, § 36, § 40 Abs. 1, § 42 Abs. 1, § 43 Abs. 2 und 5, § 43a, § 43c Abs. 2, 44 Abs. 5 Z 2 und 3, § 45 Abs. 1, § 46c, § 48 Abs. 3 und 4, 50 Abs. 1, 2 und 5, § 51 Abs. 1, § 51a, § 54, § 59, § 60, § 64 Abs. 3, § 65 Abs. 1 und 4, § 67 Abs. 1, 3, 4 und 5, § 69 Abs. 4, § 70 Abs. 1 bis 3, § 71 Abs. 3, § 78 Abs. 2, § 79 Abs. 1 bis 4, § 80 Abs. 1, 5 und 6, § 81, § 82, § 84, § 85, § 86 Abs. 1 und 3, § 89 und 91, der Kurztitel, die Überschriften sämtlicher Hauptstücke, Teile und Abschnitte sowie die Überschriften der §§ 4, 5, 12, 13, 14, 15, 16, 21, 24, 25, 26, 27, 28, 31, 33, 34, 36, 37, 53, 59, 60, 64, 65, 71, 75, 76, 77, 78, 79, 80, 84, 85, 86, 86a und 88, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12042327","since":"1949-05-29"} -->
