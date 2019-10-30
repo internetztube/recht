@@ -208,7 +208,7 @@ mit Verordnung festzulegen. In der Verordnung kann vorgesehen werden, dass sich 
 § 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut. Der Bundesminister für Finanzen hat gemeinsam mit dem Bundesminister für Verkehr, Innovation und Technologie die Auswirkungen der Einführung des Flugabgabegesetzes auf den Luftverkehrssektor und die Entwicklung der Einnahmen aus der Flugabgabe bis 30. September 2012 zu evaluieren. Eine weitere Evaluierung hat bis 30. September 2014 zu erfolgen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40191828","since":"2017-04-25","amended_by":"BGBl. I Nr. 44/2017"} -->
+<!-- {"label":"§ 16","id":"NOR40217608","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Inkrafttreten**
 § 16. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
@@ -216,6 +216,7 @@ mit Verordnung festzulegen. In der Verordnung kann vorgesehen werden, dass sich 
 (3) § 3 Z 7, § 8 Abs. 1 und Abs. 4, § 9 Abs. 1, § 10, § 11 und § 12, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011, treten mit 1. Jänner 2011 in Kraft.
 (4) § 5 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012 tritt mit 1. Jänner 2013 in Kraft.
 (5) § 5 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2017 tritt mit 1. Jänner 2018 in Kraft.
+(6) § 7 Abs. 2 und Abs. 4, § 8 Abs. 4, § 9 Abs. 1, Abs. 3, Abs. 4 und Abs. 5, § 10 Abs. 3, § 11 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40143664","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
