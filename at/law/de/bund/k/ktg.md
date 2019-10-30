@@ -124,14 +124,32 @@ ist verboten.
 - 3. sonstige in Zusammenhang mit der Durchführung der extrakorporalen Zirkulation stehende Daten
 zu dokumentieren.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40218000","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+
+**Anzeigepflicht**
+§ 7a. (1) Angehörige des kardiotechnischen Dienstes sind zur Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft verpflichtet, wenn sich in Ausübung der beruflichen Tätigkeit der begründete Verdacht ergibt, dass durch eine gerichtlich strafbare Handlung
+- 1. der Tod, eine schwere Körperverletzung oder eine Vergewaltigung herbeigeführt wurde oder
+- 2. Kinder oder Jugendliche misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind oder
+- 3. nicht handlungs- oder entscheidungsfähige oder wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlose Volljährige misshandelt, gequält, vernachlässigt oder sexuell missbraucht werden oder worden sind.
+(2) Eine Pflicht zur Anzeige nach Abs. 1 besteht nicht, wenn
+- 1. die Anzeige dem ausdrücklichen Willen des volljährigen handlungs- oder entscheidungsfähigen Patienten widersprechen würde, sofern keine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 2. die Anzeige im konkreten Fall die berufliche Tätigkeit beeinträchtigen würde, deren Wirksamkeit eines persönlichen Vertrauensverhältnisses bedarf, sofern nicht eine unmittelbare Gefahr für diese oder eine andere Person besteht, oder
+- 3. der Berufsangehörige eine entsprechende Meldung an den Dienstgeber erstattet hat und durch diesen eine Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft erfolgt ist.
+(3) Weiters kann in Fällen des Abs. 1 Z 2 die Anzeige unterbleiben, wenn sich der Verdacht gegen einen Angehörigen (§ 72 Strafgesetzbuch – StGB, BGBl. Nr. 60/1974) richtet, sofern dies das Wohl des Kindes oder Jugendlichen erfordert und eine Mitteilung an die Kinder- und Jugendhilfeträger und gegebenenfalls eine Einbeziehung einer Kinderschutzeinrichtung an einer Krankenanstalt erfolgt.
+
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12142416","since":"1999-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40217999","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Verschwiegenheitspflicht**
 § 8. (1) Angehörige des kardiotechnischen Dienstes sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
 (2) Die Verschwiegenheitspflicht besteht nicht, wenn
 - 1. die durch die Offenlegung des Geheimnisses betroffene Person den Angehörigen des kardiotechnischen Dienstes von der Geheimhaltung entbunden hat oder
 - 2. die Offenbarung des Geheimnisses für die nationale Sicherheit, die öffentliche Ruhe und Ordnung, das wirtschaftliche Wohl des Landes, die Verteidigung der Ordnung und zur Verhinderung von strafbaren Handlungen, zum Schutz der Gesundheit und der Moral oder zum Schutz der Rechte und Freiheiten anderer notwendig ist.
+(3) Weiters besteht die Verschwiegenheitspflicht nicht, soweit der Berufsangehörige
+- 1. der Anzeigepflicht gemäß § 7a oder
+- 2. der Mitteilungspflicht gemäß § 37 Bundes-Kinder- und Jugendhilfegesetz 2013 (B-KJHG 2013), BGBl. I Nr. 69/2013,
+nachkommt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40204897","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
