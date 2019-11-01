@@ -68,16 +68,19 @@ und
   - - die Beleuchtung mit 10%.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40176621","since":"2015-12-02","amended_by":"BGBl. II Nr. 395/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40219020","since":"2019-11-01","amended_by":"BGBl. II Nr. 314/2019"} -->
 
 **Privatnutzung des arbeitgebereigenen Kraftfahrzeuges**
-§ 4. (1) Besteht für den Arbeitnehmer die Möglichkeit, ein arbeitgebereigenes Kraftfahrzeug für nicht beruflich veranlasste Fahrten einschließlich Fahrten zwischen Wohnung und Arbeitsstätte zu benützen, gilt Folgendes:
+§ 4. (1) Besteht für den Arbeitnehmer die Möglichkeit, ein arbeitgebereigenes Kraftfahrzeug gemäß § 2 Abs. 1 Z 1 Kraftfahrgesetz 1967 für nicht beruflich veranlasste Fahrten einschließlich Fahrten zwischen Wohnung und Arbeitsstätte zu benützen, gilt Folgendes:
 - 1. Es ist ein Sachbezug von 2% der tatsächlichen Anschaffungskosten des Kraftfahrzeuges (einschließlich Umsatzsteuer und Normverbrauchsabgabe), maximal 960 Euro monatlich, anzusetzen.
-- 2. Abweichend von Z 1 ist für Kraftfahrzeuge mit einem CO2-Emissionswert von nicht mehr als 130 Gramm pro Kilometer ein Sachbezug von 1,5% der tatsächlichen Anschaffungskosten des Kraftfahrzeuges (einschließlich Umsatzsteuer und Normverbrauchsabgabe), maximal 720 Euro monatlich, anzusetzen. Dabei gilt:
-  - a) Für Kalenderjahre bis 2016 ist als CO2-Emissionswert 130 Gramm pro Kilometer maßgeblich. Dieser Wert verringert sich beginnend ab dem Kalenderjahr 2017 bis zum Kalenderjahr 2020 um jährlich 3 Gramm. Ab dem Jahr 2021 ist der CO2-Emissionswert des Jahres 2020 von 118 Gramm maßgeblich. Für die Ermittlung des Sachbezugs ist die CO2-Emissionswert-Grenze im Kalenderjahr der Anschaffung des Kraftfahrzeuges oder seiner Erstzulassung (Abs. 4) maßgeblich.
+- 2. Abweichend von Z 1 ist für Kraftfahrzeuge mit einem CO2-Emissionswert von nicht mehr als 141 Gramm pro Kilometer ein Sachbezug von 1,5% der tatsächlichen Anschaffungskosten des Kraftfahrzeuges (einschließlich Umsatzsteuer und Normverbrauchsabgabe), maximal 720 Euro monatlich, anzusetzen. Dabei gilt:
+  - a) Der CO2-Emissionswert von 141 Gramm pro Kilometer gilt im Kalenderjahr 2020 für erstmalig nach dem 31. März 2020 zugelassene Kraftfahrzeuge und verringert sich beginnend ab dem Kalenderjahr 2021 bis zum Kalenderjahr 2025 um jährlich 3 Gramm. Für die Ermittlung des Sachbezugs ist die CO2-Emissionswert-Grenze im Kalenderjahr der erstmaligen Zulassung maßgeblich.
   - b) Sofern für ein Kraftfahrzeug kein CO2-Emissionswert vorliegt, ist Z 1 anzuwenden.
 - 3. Abweichend von Z 1 und Z 2 ist für Kraftfahrzeuge mit einem CO2-Emissionswert von 0 Gramm pro Kilometer ab dem Kalenderjahr 2016 ein Sachbezugswert von Null anzusetzen.
-- 4. Der maßgebliche CO2-Emissionswert ergibt sich aus dem CO2-Emissionswert des kombinierten Verbrauches laut Typen- bzw. Einzelgenehmigung gemäß Kraftfahrgesetz 1967 oder aus der EG-Typengenehmigung.
+- 4. Als maßgeblicher CO2-Emissionswert ist entsprechend § 6 Abs. 3 des Normverbrauchsabgabegesetzes (NoVAG 1991) folgender Wert laut Typenschein bzw. Einzelgenehmigungsbescheid gemäß Kraftfahrgesetz 1967 heranzuziehen:
+  - a) der kombinierte WLTP-Wert der CO2-Emissionen in Gramm pro Kilometer, ermittelt nach dem weltweit harmonisierten Prüfverfahren für leichte Nutzfahrzeuge (WLTP),
+  - b) bei extern aufladbaren Elektro-Hybridfahrzeugen der gewichtet kombinierte WLTP-Wert der CO2-Emissionen in Gramm pro Kilometer, ermittelt nach dem weltweit harmonisierten Prüfverfahren für leichte Nutzfahrzeuge (WLTP),
+  - c) für Krafträder der WMTC-Wert der CO2-Emissionen in Gramm pro Kilometer, ermittelt nach dem weltweit harmonisierten Emissions-Laborprüfzyklus (WMTC).
 Die Anschaffungskosten umfassen auch Kosten für Sonderausstattungen. Sonderausstattungen, die selbständige Wirtschaftsgüter darstellen, gehören nicht zu den Anschaffungskosten.
 (2) Beträgt die monatliche Fahrtstrecke für Fahrten im Sinne des Abs. 1 im Jahr nachweislich nicht mehr als 500 km, ist ein Sachbezug im Ausmaß des halben Sachbezugswertes gemäß Abs. 1 anzusetzen. Unterschiedliche Fahrtstrecken in den einzelnen Lohnzahlungszeiträumen sind dabei unbeachtlich.
 (3) Ergibt sich für ein Fahrzeug mit einem Sachbezug
@@ -86,9 +89,9 @@ Die Anschaffungskosten umfassen auch Kosten für Sonderausstattungen. Sonderauss
 pro Kilometer Fahrtstrecke im Sinne des Abs. 1 ein um mehr als 50% geringerer Sachbezugswert als nach Abs. 2, ist der geringere Sachbezugswert anzusetzen. Voraussetzung ist, dass sämtliche Fahrten lückenlos in einem Fahrtenbuch aufgezeichnet werden.
 (4) Bei Gebrauchtfahrzeugen ist für die Sachbezugsbewertung der Listenpreis und die CO2-Emmissionswert-Grenze im Zeitpunkt der erstmaligen Zulassung des Fahrzeuges maßgebend. Sonderausstattungen bleiben dabei unberücksichtigt. Anstelle dieses Betrages können die nachgewiesenen tatsächlichen Anschaffungskosten (einschließlich allfälliger Sonderausstattungen und Rabatte) im Sinne des Abs. 1 des ersten Erwerbes des Kraftfahrzeuges zu Grunde gelegt werden.
 (5) Bei geleasten Kraftfahrzeugen ist der Sachbezugswert von jenen Anschaffungskosten im Sinne des Abs. 1 zu berechnen, die der Berechnung der Leasingrate zu Grunde gelegt wurden.
-(6) Bei Vorführkraftfahrzeugen sind die um 20% erhöhten tatsächlichen Anschaffungskosten im Sinne des Abs. 1 anzusetzen.
+(6) Bei Vorführkraftfahrzeugen sind die um 15% erhöhten tatsächlichen Anschaffungskosten (einschließlich Sonderausstattungen) zuzüglich Umsatzsteuer und Normverbrauchsabgabe anzusetzen.
 (6a) Besteht für Arbeitnehmer die Möglichkeit abwechselnd verschiedene arbeitgebereigene Fahrzeuge zu benützen, ist der Durchschnittswert der Anschaffungskosten aller Fahrzeuge und der Durchschnittswert des auf die Fahrzeuge anzuwendenden Prozentsatzes maßgebend. Ist unter diesen Fahrzeugen ein Fahrzeug mit einem Sachbezug von 2% (Abs. 1 Z 1), ist ein Sachbezug von maximal 960 Euro anzusetzen. In allen anderen Fällen ist ein Sachbezug von maximal 720 Euro anzusetzen.
-(7) Kostenbeiträge des Arbeitnehmers an den Arbeitgeber mindern den Sachbezugswert. Bei einem einmaligen Kostenbeitrag ist der Sachbezugswert von den um den Kostenbeitrag geminderten Anschaffungskosten zu berechnen. Trägt der Arbeitnehmer Treibstoffkosten selbst, so ist der Sachbezugswert nicht zu kürzen.
+(7) Kostenbeiträge des Arbeitnehmers an den Arbeitgeber mindern den Sachbezugswert. Bei einem einmaligen Kostenbeitrag ist dieser zuerst von den tatsächlichen Anschaffungskosten (Abs. 1) abzuziehen, davon der Sachbezugswert zu berechnen und dann erst der Maximalbetrag gemäß Abs. 1 Z 1 oder 2 zu berücksichtigen. Bei einem laufenden Kostenbeitrag ist zuerst der Sachbezugswert von den tatsächlichen Anschaffungskosten (Abs. 1) zu berechnen, davon ist der Kostenbeitrag abzuziehen und dann erst der Maximalbetrag gemäß Abs. 1 Z 1 oder 2 zu berücksichtigen. Trägt der Arbeitnehmer Treibstoffkosten selbst, so ist der Sachbezugswert nicht zu kürzen.
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR40025090","since":"2001-12-01"} -->
@@ -97,6 +100,12 @@ pro Kilometer Fahrtstrecke im Sinne des Abs. 1 ein um mehr als 50% geringerer Sa
 § 4a. (1) Besteht für den Arbeitnehmer die Möglichkeit, das von ihm für Fahrten Wohnung Arbeitsstätte genutzte Kraftfahrzeug während der Arbeitszeit in Bereichen, die einer Parkraumbewirtschaftung unterliegen, auf einem Abstell- oder Garagenplatz des Arbeitgebers zu parken, ist ein Sachbezug von 14,53 Euro monatlich anzusetzen.
 (2) Abs. 1 ist sowohl bei arbeitnehmereigenen Kraftfahrzeugen als auch bei arbeitgebereigenen Kraftfahrzeugen, für die ein Sachbezug gemäß § 4 der Verordnung anzusetzen ist, anzuwenden.
 (3) Parkraumbewirtschaftung im Sinne des Abs. 1 liegt vor, wenn das Abstellen von Kraftfahrzeugen auf öffentlichen Verkehrsflächen für einen bestimmten Zeitraum gebührenpflichtig ist.
+
+## § 4b
+<!-- {"label":"§ 4b","id":"NOR40219022","since":"2019-11-01","amended_by":"BGBl. II Nr. 314/2019"} -->
+
+**Privatnutzung eines arbeitgebereigenen Fahrrads oder Kraftrads**
+§ 4b. Besteht für den Arbeitnehmer die Möglichkeit, ein arbeitgebereigenes Fahrrad oder Kraftrad mit einem CO2-Emissionswert von 0 Gramm pro Kilometer für nicht beruflich veranlasste Fahrten einschließlich Fahrten zwischen Wohnung und Arbeitsstätte zu benützen, ist ein Sachbezugswert von Null anzusetzen. Für andere Krafträder ist § 4 anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40174611","since":"2015-09-02","amended_by":"BGBl. II Nr. 243/2015"} -->
@@ -154,7 +163,7 @@ Unentgeltlich oder verbilligt bereitgestellte landwirtschaftliche Maschinen und 
 § 7. Der Wert von an Mitarbeiter kostenlos oder verbilligt abgegebenen Optionen, die Wirtschaftsgüter darstellen, zum Erwerb von Beteiligungen (zB Aktien) ist mit dem gemeinen Wert der Option anzusetzen. Bei Optionen, die an einer Börse notieren, entspricht der gemeine Wert dem Börsenkurs am Tag des Überganges der Verfügungsmacht (der Einräumung der Option). Notiert die Option nicht an der Börse, ist der Wert der Option unter Berücksichtigung des inneren Wertes und des Zeitwertes zu ermitteln. Der innere Wert der Option ergibt sich aus der Differenz des gemeinen Wertes der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option und des (niedrigeren) Ausübungspreises. Bei einem über dem Tageskurs liegenden Ausübungspreis ergibt sich ein negativer innerer Wert. Der Zeitwert der Option ist in Höhe eines Prozentsatzes pro Kalendermonat der Laufzeit der Option vom gemeinen Wert der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option anzusetzen. Dieser Prozentsatz berücksichtigt den nicht erforderlichen Kapitaleinsatz für das Halten der Beteiligung sowie den Ausschluss eines Kursrisikos unter Abzug einer allfälligen Dividendenzahlung während der Laufzeit der Option. Für die ersten zwölf Monate der Laufzeit beträgt der Prozentsatz 1,4% pro Kalendermonat, für die restliche Laufzeit 1% pro Kalendermonat. Der gemeine Wert ergibt sich aus der Summe des inneren Wertes und des Zeitwertes, wobei durch einen negativen inneren Wert der Zeitwert maximal auf ein Drittel reduziert werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40207403","since":"2018-09-07","amended_by":"BGBl. II Nr. 237/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40219021","since":"2019-11-01","amended_by":"BGBl. II Nr. 314/2019"} -->
 
 § 8. (1) Die Verordnung ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2001 enden. § 5 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 582/2003 ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2003 enden. § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 467/2004 sowie § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 467/2004 ist anzuwenden, wenn
 - – die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Kalenderjahr 2005,
@@ -178,3 +187,8 @@ Unentgeltlich oder verbilligt bereitgestellte landwirtschaftliche Maschinen und 
 (7) § 2 Abs. 7a in der Fassung der Verordnung BGBl. II Nr. 237/2018 ist anzuwenden, wenn
 - – die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Jahr 2018,
 - – die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben wird, erstmals für Lohnzahlungszeiträume, die nach dem 31. Dezember 2017 enden.
+  - (8) 1. § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 314/2019 gilt für Kraftfahrzeuge, die nach dem 31. März 2020 erstmalig zugelassen werden und für die im Typenschein bzw. Einzelgenehmigungsbescheid gemäß Kraftfahrgesetz 1967 der WLTP-Wert bzw. WMTC-Wert der CO2-Emissionen ausgewiesen ist, und ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. März 2020 enden.
+  - 2. Für folgende Kraftfahrzeuge kommt für Lohnzahlungszeiträume, die nach dem 31. März 2020 enden, weiterhin § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 395/2015 zur Anwendung:
+    - a) für Kraftfahrzeuge die vor dem 1. April 2020 erstmalig zugelassen werden und
+    - b) für Kraftfahrzeuge, für die nach dem 31. März 2020 im Typenschein bzw. Einzelgenehmigungsbescheid gemäß Kraftfahrgesetz 1967 kein WLTP-Wert bzw. WMTC-Wert der CO2-Emissionen ausgewiesen ist (wie insbesondere bei Kraftfahrzeugen gemäß § 15 Abs. 22 NoVAG 1991).
+  - 3. § 4 Abs. 6 in der Fassung der Verordnung BGBl. II Nr. 314/2019 gilt für Vorführkraftfahrzeuge, die nach dem 31. Dezember 2019 erstmalig zugelassen werden und ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2019 enden. Für Vorführkraftfahrzeuge, die vor dem 1. Jänner 2020 erstmalig zugelassen werden, kommt für Lohnzahlungszeiträume, die nach dem 31. Dezember 2019 enden, weiterhin § 4 Abs. 6 in der Fassung der Verordnung BGBl. II Nr. 395/2015 zur Anwendung.
