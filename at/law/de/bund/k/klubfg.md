@@ -35,6 +35,12 @@ language_status: "official"
 § 4. (1) Jedem Klub gebührt weiters für jedes ihm angehörende Mitglied des Nationalrates ein Betrag in der Höhe von 98,25 vH des Jahresbruttobezuges einschließlich der Sonderzahlungen von zwei Vertragsbediensteten des Bundes nach Entlohnungsschema I der Entlohnungsgruppe b, Entlohnungsstufe 2.
 (2) Weiters gebührt jedem Klub für jedes ihm angehörende Mitglied des Bundesrates sowie des Europäischen Parlaments ein Betrag in der Höhe von 98,25 vH des Jahresbruttobezuges einschließlich der Sonderzahlungen eines Vertragsbediensteten des Bundes nach Entlohnungsschema I der Entlohnungsgruppe b, Entlohnungsstufe 5.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40215567","since":"2019-11-01","amended_by":"BGBl. I Nr. 56/2019"} -->
+
+§ 4a. (1) Die Summe der Fördermittel eines Klubs gem. § 2 und § 4 Abs. 1 ist um drei Prozent zu erhöhen, wenn der Anteil der Frauen an den Mitgliedern des Nationalrates, die dem selben Klub angehören, über 40 Prozent liegt.
+(2) Die Summe der Fördermittel eines Klubs gem. § 3 und § 4 Abs. 2, soweit Mitglieder des Bundesrates anspruchsbegründend sind, ist um drei Prozent zu erhöhen, wenn der Anteil der Frauen an den Mitgliedern des Bundesrates, die der selben Bundesratsfraktion angehören, über 40 Prozent liegt.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40215565","since":"2019-07-09","amended_by":"BGBl. I Nr. 56/2019"} -->
 
