@@ -113,6 +113,132 @@ language_status: "official"
 | 8.2 | – | Mitwirken beim Informieren, Beraten, Betreuen und gegebenenfalls Einschulen der Kunden und Kundinnen bzw. Anwender und Anwenderinnen sowie beim Anbieten von betrieblichen Serviceleistungen | Informieren, Beraten, Betreuen und gegebenenfalls Einschulen der Kunden und Kundinnen bzw. Anwender/Anwenderinnen sowie Anbieten von betrieblichen Serviceleistungen |
 (2) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, und der Verordnung über Beschäftigungsverbote und –beschränkungen für Jugendliche (KJBG-VO), BGBl. II Nr. 436/1998, zu entsprechen.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40207128","since":"2019-11-01"} -->
+
+**Lehrabschlussprüfung**
+**Gliederung**
+§ 4. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und praktische Prüfung.
+(2) Die theoretische Prüfung umfasst die Gegenstände Datentechnik und Systemmanagement, Angewandte Mathematik und Applikationsentwicklung.
+(3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat/die Prüfungskandidatin die letzte Klasse der fachlichen Berufsschule positiv absolviert oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
+(4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40207129","since":"2019-11-01"} -->
+
+**Theoretische Prüfung**
+**Allgemeine Bestimmungen**
+§ 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
+(2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
+(3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/den Prüfungskandidatinnen anlässlich der Aufgabenstellung getrennt zu erläutern.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40207130","since":"2019-11-01"} -->
+
+**Datentechnik und Systemmanagement**
+§ 6. (1) Die Prüfung hat die stichwortartige Beantwortung von Fragen aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Unterschiede Cloud- und On-Premise-Lösungen,
+- 2. Client- und Serverbetriebssysteme,
+- 3. Kenntnis der Möglichkeiten des Datenaustausches,
+- 4. Urheberrecht und Datenschutz.
+(2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40207131","since":"2019-11-01"} -->
+
+**Angewandte Mathematik**
+§ 7. (1) Die Prüfung hat Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Dateigrößen und Datenkapazitäten,
+- 2. Datendurchsatz,
+- 3. Gleichungen,
+- 4. Zahlensysteme.
+(2) Das Verwenden von Rechenhilfen, Formeln und Tabellen ist zulässig.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40207132","since":"2019-11-01"} -->
+
+**Applikationsentwicklung**
+§ 8. (1) Die Prüfung hat die stichwortartige Beantwortung von Fragen aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Sortieralgorithmen,
+- 2. Suchalgorithmen,
+- 3. objektorientierte Programmierung,
+- 4. relationales Datenbankdesign,
+- 5. Grundlagen des Internets.
+(2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40207133","since":"2019-11-01"} -->
+
+**Praktische Prüfung**
+**Prüfarbeit**
+§ 9. Nach Wahl des Prüfungskandidaten/der Prüfungskandidatin kann die Prüfarbeit in Form einer praktischen Aufgabe oder mit Zustimmung des Lehrbetriebes in Form eines betrieblichen Projektes abgelegt werden. Die Bekanntgabe der Wahl der Form der Prüfarbeit hat mit der Anmeldung zur Lehrabschlussprüfung zu erfolgen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40207134","since":"2019-11-01"} -->
+
+§ 10. (1) Die praktische Aufgabe umfasst einen Arbeitsauftrag, welcher die Erstellung eines Programms nach fachinhaltlichen Anforderungen beinhaltet und weiters nach Wahl der Prüfungskommission eine der folgenden Aufgabenstellungen
+- 1. Erstellen bzw. Ändern einer Applikation oder
+- 2. Erstellen bzw. Ändern einer Bedieneroberfläche oder
+- 3. Erstellen bzw. Ändern einer Datenbank oder
+- 4. Erstellen bzw. Ändern eines Cloudservices
+umfasst.
+(2) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung und die Anforderungen der Berufspraxis jedem Prüfungskandidaten/jeder Prüfungskandidatin eine Aufgabe zu stellen, die in der Regel in sieben Stunden ausgeführt werden kann.
+(3) Die Prüfung ist nach acht Stunden zu beenden.
+(4) Für die Bewertung der praktischen Aufgabe sind folgende Kriterien maßgebend:
+- 1. Fachgerechte Arbeitsweise,
+- 2. richtige und zweckentsprechende Funktion,
+- 3. anwenderfreundliche Konfiguration,
+- 4. fachgerechtes Verwenden der Hilfsmittel.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40207135","since":"2019-11-01"} -->
+
+§ 11. (1) Das betriebliche Projekt umfasst die Durchführung eines betrieblichen Auftrages, welcher das Erstellen eines Programmes nach fachinhaltlichen Anforderungen und dessen Dokumentation mit praxisbezogenen Projektunterlagen sowie die Präsentation des Projektes vor der Prüfungskommission beinhaltet.
+(2) Der Lehrlingsstelle ist vor der Durchführung des betrieblichen Projektes die Aufgabenstellung einschließlich des geplanten Bearbeitungszeitraumes vorzulegen. Die Lehrlingsstelle hat die Aufgabenstellung des betrieblichen Projektes mit Experten/Expertinnen aus den Prüfungskommissionen zu erörtern und die Prüfungskandidaten/die Prüfungskandidatinnen hinsichtlich der Gestaltung der Aufgabenstellung zu beraten. Falls klar ersichtlich ist, dass eine Aufgabenstellung nicht für die Zwecke der praktischen Prüfung ausreicht, kann die Lehrlingsstelle die Aufgabenstellung ablehnen.
+(3) Die Präsentation des Projektes vor der Prüfungskommission hat sich aus den praxisbezogenen Projektunterlagen des Prüfungskandidaten/der Prüfungskandidatin heraus zu entwickeln. Hierbei sind unter Verwendung von Fachausdrücken die prozessrelevanten Qualifikationen des Prüfungskandidaten/der Prüfungskandidatin in Bezug auf die Projektdurchführung festzustellen. Die Projektpräsentation soll für jeden Prüfungskandidaten/jede Prüfungskandidatin 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
+(4) Für die Bewertung des betrieblichen Projektes sind folgende Kriterien maßgebend:
+- 1. Fachgerechte Arbeitsweise,
+- 2. richtige und zweckentsprechende Funktion,
+- 3. anwenderfreundliche Konfiguration,
+- 4. fachgerechtes Verwenden der Hilfsmittel,
+- 5. praxisbezogene Dokumentation.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40207136","since":"2019-11-01"} -->
+
+**Fachgespräch**
+§ 12. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+(2) Das Fachgespräch hat sich aus der praktischen Tätigkeit des Prüfungskandidaten/der Prüfungskandidatin heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen und die Fähigkeit des Prüfungskandidaten/der Prüfungskandidatin zur fachgerechten Beratung von Kunden und Kundinnen (Kundengespräch) festzustellen.
+(3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei sind technische Unterlagen wie Diagramme, Ablaufpläne u.ä. heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutz- und Entsorgungsmaßnahmen sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen und Problemen zu führen.
+(4) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40207137","since":"2019-11-01"} -->
+
+**Wiederholungsprüfung**
+§ 13. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40207138","since":"2019-11-01"} -->
+
+**Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung**
+§ 14. (1) Gemäß § 4 Abs. 3 des Bundesgesetzes über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, in der geltenden Fassung, in Verbindung mit § 22a Abs. 1 des Berufsausbildungsgesetzes kann anlässlich der erfolgreichen Ablegung der Lehrabschlussprüfung für einen Lehrberuf mit vierjähriger Ausbildungszeit zur Teilprüfung über den Fachbereich der Berufsreifeprüfung angetreten werden.
+(2) Die Teilprüfung über den Fachbereich der Berufsreifeprüfung besteht gemäß § 3 Abs. 1 Z 4 des Bundesgesetzes über die Berufsreifeprüfung aus einer schriftlichen Klausurarbeit und einer mündlichen Prüfung. Sie ist mit einer Note zu beurteilen.
+(3) Die Klausurarbeit ist fünfstündig. Das Thema muss aus dem Berufsfeld, einschließlich des fachlichen Umfelds, des Prüfungskandidaten/der Prüfungskandidatin stammen.
+(4) Die mündliche Prüfung ist in Form einer Auseinandersetzung mit der Klausurarbeit unter Einschluss des fachlichen Umfelds auf höherem Niveau durchzuführen. Sie hat vor der gesamten Prüfungskommission stattzufinden.
+(5) Die Prüfungskommission für die Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung eines Lehrberufes mit vierjähriger Ausbildungszeit besteht aus einem/einer fachkundigen Experten/in gemäß § 8a des Bundesgesetzes über die Berufsreifeprüfung als Vorsitzenden/er sowie den zwei Beisitzer/innen der Lehrabschlussprüfungskommission (§ 22a BAG).
+(6) Die Lehrlingsstelle hat spätestens drei Monate vor dem voraussichtlichen Prüfungstermin dem Landesschulrat gegenüber die für die Vorsitzführung in Aussicht genommene Person vorzuschlagen und den in Aussicht genommenen Prüfungstermin bekannt zu geben. Die Lehrlingsstelle hat gemeinsam mit dem/der Vorsitzenden unverzüglich, längstens jedoch binnen vier Wochen nach dessen Bestellung die konkreten Prüfungstermine festzulegen.
+(7) Gleichzeitig mit dem Vorschlag des/der für die Vorsitzführung in Aussicht genommenen fachkundigen Experten/Expertin sind dem Landesschulrat die Aufgabenstellungen der schriftlichen Klausurarbeiten zu übermitteln. Die Aufgabenstellungen der mündlichen Prüfung sind dem/der Vorsitzenden spätestens am Prüfungstag vor Beginn der Prüfung zur Genehmigung vorzulegen.
+(8) Die Beurteilung der Prüfung gemäß Abs. 2 erfolgt durch die Prüfer/innen im Einvernehmen mit dem/der Vorsitzenden. Im Zweifel gibt die Stimme des/der Vorsitzenden den Ausschlag.
+(9) Die Prüfung gemäß Abs. 2 kann anlässlich der Lehrabschlussprüfung nicht wiederholt werden. Bei Nichtbestehen erfolgt die Zulassung zur Berufsreifeprüfung nach den Bestimmungen des Bundesgesetzes über die Berufsreifeprüfung.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40207139","since":"2018-08-31"} -->
 
