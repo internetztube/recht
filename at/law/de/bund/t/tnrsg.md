@@ -476,14 +476,14 @@ zu erlassen.
 (8) Ausgenommen vom Verbot des Abs. 7 ist die stückweise Gratisabgabe von Tabakerzeugnissen an Raucherinnen bzw. Raucher, die das 18. Lebensjahr vollendet haben, in Tabaktrafiken anlässlich der Neueinführung einer Marke innerhalb eines Zeitraums von sechs Monaten nach erstmaligem Inverkehrbringen dieser Marke.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40200908","since":"2018-05-01","amended_by":"BGBl. I Nr. 13/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40216550","since":"2019-11-01","amended_by":"BGBl. I Nr. 66/2019"} -->
 
 **Umfassender Nichtraucherinnen- und Nichtraucherschutz**
 § 12. (1) Rauchverbot gilt in Räumen für
 - 1. Unterrichts- und Fortbildungszwecke,
 - 2. Verhandlungszwecke,
 - 3. schulsportliche Betätigung, schulische oder solche Einrichtungen, in denen Kinder oder Jugendliche beaufsichtigt, aufgenommen oder beherbergt werden, einschließlich der dazugehörigen Freiflächen, und
-- 4. die Herstellung, Verarbeitung, Verabreichung oder Einnahme von Speisen oder Getränken sowie die in Gastronomiebetrieben für alle den Gästen zur Verfügung stehenden Bereiche, ausgenommen Freiflächen und ausgenommen in jenen Fällen, in denen das Rauchen gemäß § 13a zulässig ist.
+- 4. die Herstellung, Verarbeitung, Verabreichung oder Einnahme von Speisen oder Getränken sowie die in Gastronomiebetrieben für alle den Gästen zur Verfügung stehenden Bereiche, ausgenommen Freiflächen.
 (2) Rauchverbot gilt auch in Mehrzweckhallen bzw. Mehrzweckräumen. Miterfasst sind auch nicht ortsfeste Einrichtungen, insbesondere Festzelte.
 (3) Rauchverbot gilt auch in Räumen, in denen Vereinstätigkeiten im Beisein von Kindern und Jugendlichen ausgeübt werden, sowie in Räumen, in denen Vereine Veranstaltungen, auch ohne Gewinnerzielungsabsicht, abhalten. Es ist dabei unbeachtlich, ob der Zutritt nur auf einen im Vorhinein bestimmten Personenkreis beschränkt ist. Darüber hinaus gilt Rauchverbot für Vereine dann, wenn durch die Vereinsaktivitäten eine Umgehung der Bestimmungen gemäß Abs. 1 oder 2 erfolgt.
 (4) Rauchverbot gilt auch für geschlossene öffentliche und private Verkehrsmittel zur entgeltlichen oder gewerblichen Personenbeförderung. Dies gilt auch in nicht der entgeltlichen oder gewerblichen Personenbeförderung dienenden Verkehrsmitteln, wenn sich im Fahrzeug eine Person befindet, die das 18. Lebensjahr noch nicht vollendet hat.
@@ -499,33 +499,14 @@ zu erlassen.
 (3) Das Rauchverbot gilt nicht in Tabaktrafiken, sofern gewährleistet ist, dass Tabakrauch nicht in den mit Rauchverbot belegten Bereich dringt. Ausgenommen von der Möglichkeit, Rauchen zu erlauben, sind jene Tabaktrafiken, die Postpartner sind.
 (4) Die Regelungen des Rauchverbotes im Sinne dieser Bestimmung erstrecken sich auch auf die Verwendung von verwandten Erzeugnissen und von Wasserpfeifen.
 
-## § 13a
-<!-- {"label":"§ 13a","id":"NOR40100930","since":"2009-01-01"} -->
-
-**Nichtraucherschutz in Räumen der Gastronomie**
-§ 13a. (1) Unbeschadet arbeitsrechtlicher Bestimmungen und der §§ 12 und 13 gilt Rauchverbot in den der Verabreichung von Speisen oder Getränken an Gäste dienenden Räumen
-- 1. der Betriebe des Gastgewerbes gemäß § 111 Abs. 1 Z 2 der Gewerbeordnung 1994 (GewO), BGBl. Nr. 194/1994, in der geltenden Fassung,
-- 2. der Betriebe des Gastgewerbes mit einer Berechtigung zur Beherbergung von Gästen gemäß § 111 Abs. 1 Z 1 oder Abs. 2 Z 2 oder 4 der GewO,
-- 3. der Betriebe gemäß § 2 Abs. 9 oder § 111 Abs. 2 Z 3 oder 5 der GewO.
-(2) Als Ausnahme vom Verbot des Abs. 1 können in Betrieben, die über mehr als eine für die Verabreichung von Speisen oder Getränken an Gäste geeignete Räumlichkeit verfügen, Räume bezeichnet werden, in denen das Rauchen gestattet ist, wenn gewährleistet ist, dass der Tabakrauch nicht in die mit Rauchverbot belegten Räumlichkeiten dringt und das Rauchverbot dadurch nicht umgangen wird. Es muss jedoch der für die Verabreichung von Speisen oder Getränken vorgesehene Hauptraum vom Rauchverbot umfasst sein, und es darf nicht mehr als die Hälfte der für die Verabreichung von Speisen oder Getränken vorgesehenen Verabreichungsplätze in Räumen gelegen sein, in denen das Rauchen gestattet wird.
-(3) Das Rauchverbot gemäß Abs. 1 gilt ferner nicht, wenn nur ein für die Verabreichung von Speisen oder Getränken an Gäste geeigneter Raum zur Verfügung steht, und
-- 1. der Raum eine Grundfläche von weniger als 50 m2 aufweist, oder,
-- 2. sofern der Raum eine Grundfläche zwischen 50 m2 und 80 m2 aufweist, die für eine Teilung des Raumes zur Schaffung eines gesonderten Raumes für den im Abs. 2 genannten Zweck erforderlichen baulichen Maßnahmen aufgrund einer rechtskräftigen Entscheidung der nach den bau-, feuer- oder denkmalschutzrechtlichen Vorschriften zuständigen Behörde nicht zulässig sind.
-(4) Das Rauchen darf jedoch auch in Räumen, in denen das Rauchverbot gemäß Abs. 1 nicht gilt, nur gestattet werden, wenn für den Betrieb ein Kollektivvertrag gilt, wonach
-- 1. ein nicht dem Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz (BMSVG), BGBl. I Nr. 100/2002, in der jeweils geltenden Fassung, unterliegender Arbeitnehmer Anspruch auf Abfertigung im gesetzlichen Ausmaß hat, wenn er sein Arbeitsverhältnis wegen der Belastung durch die Einwirkung des Passivrauchens kündigt, und
-- 2. die notwendige Zeit zum Besuch von diagnostischen Maßnahmen sowie Untersuchungen im Zusammenhang mit Passivrauchen am Arbeitsplatz zu gewähren ist, und
-- 3. gesundheitsfördernde Maßnahmen im Zusammenhang mit Passivrauchen am Arbeitsplatz im Einvernehmen zwischen Arbeitnehmer und Arbeitgeber festzulegen sind, und,
-- 4. im Falle, dass der Betrieb über Räume verfügt, in denen Rauchverbot gilt oder das Rauchen vom Inhaber nicht gestattet wird, die Ausbildung oder Beschäftigung Jugendlicher überwiegend in jenen Räumen zu erfolgen hat, in denen nicht geraucht werden darf.
-(5) Werdende Mütter dürfen in Räumen, in denen sie der Einwirkung von Tabakrauch ausgesetzt sind, nicht arbeiten.
-
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40100931","since":"2009-01-01","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 13b","id":"NOR40216551","since":"2019-11-01","amended_by":"BGBl. I Nr. 66/2019"} -->
 
 **Kennzeichnungspflicht**
 § 13b. (1) Rauchverbote gemäß den §§ 12 und 13 sind in den unter das Rauchverbot fallenden Räumen und Einrichtungen durch den Rauchverbotshinweis „Rauchen verboten“ kenntlich zu machen.
 (2) Anstatt des Rauchverbotshinweises gemäß Abs. 1 können die Rauchverbote auch durch Rauchverbotssymbole, aus denen eindeutig das Rauchverbot hervorgeht, kenntlich gemacht werden.
 (3) Die Rauchverbotshinweise gemäß Abs. 1 oder die Rauchverbotssymbole gemäß Abs. 2 sind in ausreichender Zahl und Größe so anzubringen, dass sie überall im Raum oder der Einrichtung gut sichtbar sind.
-(4) In Betrieben gemäß § 13a Abs. 1 ist kenntlich zu machen, ob in den der Verabreichung von Speisen oder Getränken an Gäste dienenden Räumen Rauchverbot gilt oder nicht, oder, sofern Rauchverbot nicht gilt, das Rauchen vom Inhaber gestattet wird oder nicht. In Räumen, in denen geraucht werden darf, hat die Kennzeichnung überdies den Warnhinweis „Rauchen gefährdet Ihre Gesundheit und die Gesundheit Ihrer Mitmenschen“ zu enthalten und ist die Kennzeichnung in ausreichender Größe und Zahl so anzubringen, dass sie überall im Raum gut sichtbar und der Warnhinweis gut lesbar ist.
+(Anm.: Abs. 4 aufgehoben durch Z 2, BGBl. I Nr. 66/2019)
 (5) Die Bundesministerin für Gesundheit, Familie und Jugend wird ermächtigt, Näheres über Inhalt, Art und Form der Kennzeichnung durch Verordnung festzulegen.
 
 ## § 13c
