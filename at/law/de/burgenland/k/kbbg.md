@@ -35,26 +35,33 @@ language_status: "official"
 - 6. sonstige Dokumente, die im Laufe der Vereinbarungsperiode erarbeitet werden und vom Bund im Einvernehmen mit den Ländern zur Verfügung gestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40014551","since":"2013-09-01","amended_by":"LGBl. Nr. 36/2013"} -->
+<!-- {"label":"§ 2","id":"LBG40021460","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 2**
 **Anwendungsbereich und Begriffsbestimmungen**
-(1) Im Sinne dieses Landesgesetzes gelten als:
-- 1. Kinderbetreuungseinrichtung: Eine Einrichtung zur regelmäßigen vor- und außerschulischen Bildung, Erziehung, Betreuung und Pflege von Kindern und Jugendlichen bis zur Vollendung des Pflichtschulalters in Gruppen für einen Teil des Tages in dafür geeigneten Räumlichkeiten und durch das dafür fachlich geeignete Personal;
-- 2. Kinderkrippengruppe: Eine Gruppe einer Kinderbetreuungseinrichtung, welche sich aus Kindern unter drei Lebensjahren zusammensetzt;
-- 3. Kindergartengruppe: Eine Gruppe einer Kinderbetreuungseinrichtung, welche sich überwiegend aus Kindern ab zweieinhalb Lebensjahren, bei Bestehen eines Kinderkrippenplatzes in den jeweiligen Gemeinden aus Kindern ab drei Lebensjahren, bis zur Einschulung zusammensetzt;
-- 4. Alterserweiterte Kindergartengruppe: Eine Gruppe einer Kinderbetreuungseinrichtung, deren Angebot sich an Kinder ab eineinhalb Lebensjahren bis zur Beendigung der Volksschulpflicht richtet;
-- 5. Hortgruppe: Eine Gruppe einer Kinderbetreuungseinrichtung, welche sich aus Kindern im schulpflichtigen Alter zusammensetzt;
-- 6. Integrationsgruppe: Kinderkrippen-, Kindergarten- oder Hortgruppe, welche sich aus Kindern mit erhöhtem und Kindern ohne erhöhten Förderbedarf zusammensetzt;
-- 7. heilpädagogische Gruppe: Kindergarten- oder Hortgruppe, welche sich aus Kindern mit erhöhtem Förderbedarf zusammensetzt;
-- 8. Eltern: Vater, Mutter oder sonstige Erziehungsberechtigte eines Kindes;
-- 9. Rechtsträger: Eine natürliche oder juristische Person, welche die finanzielle, personelle und räumliche Vorsorge einschließlich der entsprechenden Ausstattung und der erforderlichen Bildungsmittel für den laufenden Betrieb einer Kinderbetreuungseinrichtung trifft. Dazu zählen sowohl öffentliche als auch private Rechtsträger;
-- 10. Öffentlicher Rechtsträger: Gemeinde oder Gemeindeverband, deren oder dessen Aufgaben im Sinne dieses Landesgesetzes im eigenen Wirkungsbereich zu besorgen sind;
-- 11. Privater Rechtsträger: Alle Rechtsträger außer öffentliche Rechtsträger;
-- 12. Pädagogische Fachkraft: Eine Person, welche die jeweiligen fachlichen Anstellungserfordernisse gemäß §§ 1 und 2 Gesetz über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen) erfüllt;
-- 13. Errichtung: Die Gründung einer Kinderbetreuungseinrichtung in einer bestimmten Organisationsform einschließlich der Festlegung ihrer örtlichen Lage (Sitz);
-- 14. Stilllegung: Die vorläufige Einstellung des Betriebs einer Kinderbetreuungseinrichtung und
-- 15. Auflassung: Die endgültige Einstellung des Betriebs einer Kinderbetreuungseinrichtung.
+(1) Im Sinne dieses Landesgesetzes gilt als:
+- 1. Kinderbildungs- und -betreuungseinrichtung: Eine Einrichtung zur regelmäßigen vor- und außerschulischen Bildung, Erziehung, Betreuung und Pflege von Kindern und Jugendlichen bis zur Vollendung des Pflichtschulalters in Gruppen für einen Teil des Tages in dafür geeigneten Räumlichkeiten und durch das dafür fachlich geeignete Personal;
+- 2. Kinderkrippengruppe: Eine Gruppe einer Kinderbildungs- und -betreuungseinrichtung, für welche eine Bewilligung der Burgenländischen Landesregierung vorliegt und die sich aus Kindern unter drei Lebensjahren zusammensetzt;
+- 3. Kindergartengruppe: Eine Gruppe einer Kinderbildungs- und -betreuungseinrichtung, für welche eine Bewilligung der Burgenländischen Landesregierung vorliegt und die sich aus Kindern ab zweieinhalb Lebensjahren, bei Bestehen eines Kinderkrippenplatzes in den jeweiligen Gemeinden aus Kindern ab drei Lebensjahren, bis zum Schuleintritt zusammensetzt;
+- 4. Alterserweiterte Kindergartengruppe: Eine Gruppe einer Kinderbildungs- und -betreuungseinrichtung, für welche eine Bewilligung der Burgenländischen Landesregierung vorliegt und die sich aus Kindern ab eineinhalb Lebensjahren bis zur Beendigung der Volksschulpflicht außerhalb des Schulunterrichts zusammensetzt;
+- 5. Hortgruppe: Eine Gruppe einer Kinderbildungs- und -betreuungseinrichtung, für welche eine Bewilligung der Burgenländischen Landesregierung vorliegt und welche sich aus Kindern im schulpflichtigen Alter außerhalb des Schulunterrichts zusammensetzt;
+- 6. Inklusion: In Kinderkrippen-, Kindergarten-, alterserweiterten Kindergarten- oder Hortgruppen erfolgt die Bildung, Erziehung, Betreuung und Pflege von Kindern mit erhöhtem Förderbedarf gemeinsam mit Kindern ohne erhöhtem Förderbedarf;
+- 7. Kinder mit erhöhtem Förderbedarf: Kinder, für die auf Grund einer Stellungnahme der Fachberatung gemäß § 6 ein erhöhter Förderbedarf zur sozialen Integration besteht und in entsprechendem Ausmaß Stützstunden zugeteilt werden;
+- 8. Eltern: Vater, Mutter oder sonstige mit der Obsorge betraute Personen eines Kindes;
+- 9. Rechtsträger einer Kinderbildungs- und -betreuungseinrichtung: Gebietskörperschaften, natürliche oder juristische Personen, die für die Bereitstellung der räumlichen, sachlichen und personellen Erfordernisse zum Betrieb einer Kinderbildungs- und -betreuungseinrichtung verantwortlich sind. Dazu zählen sowohl öffentliche als auch private Rechtsträger;
+  - a) Öffentlicher Rechtsträger: Gemeinde oder Gemeindeverband, deren oder dessen Aufgaben im Sinne dieses Landesgesetzes im eigenen Wirkungsbereich zu besorgen sind sowie jene Rechtsträger, die diese Aufgaben für Gemeinden oder einen Gemeindeverband im Sinne des § 5 Abs. 2 Z 2 ausüben;
+  - b) Privater Rechtsträger: Alle Rechtsträger außer öffentliche Rechtsträger;
+- 10. Pädagogische Fach- und Hilfskräfte, sonstiges qualifiziertes Personal in einer Kinderbildungs- und -betreuungseinrichtung:
+  - a) pädagogische Fachkräfte: Personen, welche die jeweiligen fachlichen Anstellungserfordernisse gemäß §§ 1 und 2 des Gesetzes über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen), LGBl. Nr. 1/1998, in der jeweils geltenden Fassung, erfüllen und zumindest Sprachkenntnisse auf dem Referenzniveau C1 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen - (GER) aufweisen. Unter pädagogischen Fachkräften sind beispielsweise (Sonder-)Kindergartenpädagoginnen und -pädagogen sowie Erzieherinnen und Erzieher an Horten zu verstehen;
+  - b) pädagogische Hilfskräfte: Personen, welche gemäß § 14a eine Ausbildung gemäß Burgenländischer Helferinnen- und Helferausbildungs-Verordnung, LGBl. Nr. 20/2018, in der jeweils geltenden Fassung, erfüllen;
+  - c) sonstiges qualifiziertes Personal: in Kinderbildungs- und -betreuungseinrichtungen für spezielle Tätigkeiten eingesetztes Personal, wie insbesondere pädagogische Fachkräfte als Stützkräfte gemäß Z 11 und sonstiges qualifiziertes Personal, das im Bereich der frühen sprachlichen Förderung eingesetzt wird;
+- 11. Stützkraft: pädagogische Fachkraft, die in Gruppen gemäß § 14 Abs. 6 zusätzlich zur gruppenführenden pädagogischen Fachkraft unterstützend in Kindergruppen mit Kindern mit erhöhtem Förderbedarf im Sinne des § 6 für die Bildungsarbeit der Kinder eingesetzt wird;
+- 12. Errichtung: Die Gründung einer Kinderbildungs- und -betreuungseinrichtung in einer bestimmten Organisationsform einschließlich der Festlegung ihrer örtlichen Lage (Sitz);
+- 13. Stilllegung: Die vorläufige Einstellung des Betriebes einer Kinderbildungs- und -betreuungseinrichtung für einen Zeitraum von maximal fünf Jahren. Bei Überschreitung des Zeitraumes gilt die Einrichtung als aufgelassen;
+- 14. Auflassung: Die endgültige Einstellung des Betriebes einer Kinderbildungs- und -betreuungseinrichtung;
+- 15. Öffnungszeiten in Kinderbildungs- und -betreuungseinrichtungen entsprechend der VIF-Kriterien (Vereinbarkeitsindikator von Familie und Beruf): Öffnungszeiten, die mit einer Vollbeschäftigung der Erziehungsberechtigten vereinbar sind, im Umfang von mindestens 47 Wochen im Kindergartenjahr, mindestens 45 Stunden wöchentlich, jedenfalls werktags von Montag bis Freitag an vier Tagen pro Woche zu mindestens 9,5 Stunden pro Tag und einem Angebot an Mittagessen;
+- 16. Kernzeit und Randzeiten: Wenn eine Kinderbildungs- und -betreuungseinrichtung täglich geöffnet hat, ist die Kernzeit von 8 Uhr bis 12 Uhr, bei einer Tagesöffnungszeit über 15 Uhr hinausgehend ist die Kernzeit von 8 Uhr bis 15 Uhr. Randzeiten sind jene Zeiten, in denen die Kinderbildungs- und -betreuungseinrichtung außerhalb der Kernzeiten betrieben wird;
+- 17. Vollbeschäftigungsäquivalent (VBÄ): das Beschäftigungsausmaß oder die Summe der monatlichen Beschäftigungsausmaße, bei der unter Zugrundelegung der jeweiligen Verwendungs- oder Entlohnungsgruppe und Berücksichtigung der dienst- und besoldungsrechtlichen Stellung die Grundlage der Berechnung der Besoldung 100% der auf die jeweilige Person anzuwendenden Gehalts- oder Entlohnungsstufe in der anzuwendenden Verwendungs- oder Entlohnungsgruppe beträgt.
 (2) Dieses Landesgesetz gilt nicht für die Bildung, Erziehung, Betreuung und Pflege von Kindern
 - 1. in Übungskindergärten und Übungshorten, die einer öffentlichen Schule oder einer Privatschule mit Öffentlichkeitsrecht zum Zweck lehrplanmäßig vorgesehener Übungen eingegliedert sind;
 - 2. im Rahmen des Schulbetriebs einschließlich des Betreuungsteils ganztägiger Schulformen;
@@ -65,67 +72,71 @@ language_status: "official"
 (3) Im Zusammenhang mit der Kinderbetreuung ist die Führung der Bezeichnungen „Kinderkrippe“, „Kindergarten“ oder „Hort“ alleine oder in Verbindung mit anderen Begriffen nur für Kinderbetreuungseinrichtungen der jeweiligen Organisationsform im Sinne dieses Landesgesetzes zulässig.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40018214","since":"2016-09-01","amended_by":"LGBl. Nr. 66/2016"} -->
+<!-- {"label":"§ 3","id":"LBG40021461","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 3**
 **Grundsätze**
-(1) Die Bildung, Erziehung, Betreuung und Pflege von Kindern in Kinderbetreuungseinrichtungen erfolgt familienergänzend und familienunterstützend in Zusammenarbeit zwischen Eltern, Personal und Rechtsträger unter besonderer Berücksichtigung des Kindeswohls.
-(2) In Kinderbetreuungseinrichtungen erfolgt die Bildung, Erziehung, Betreuung und Pflege von Kindern mit erhöhtem Förderbedarf gemeinsam mit Kindern ohne erhöhten Förderbedarf (Integration).
-(3) Mit Ausnahme der Fälle der Besuchspflicht ist die Inanspruchnahme einer Kinderbetreuungseinrichtung freiwillig.
-(4) Kinderbetreuungseinrichtungen sind grundsätzlich ohne Unterschied der Geburt, des Geschlechts, der Rasse, des Standes, der Sprache, des Bekenntnisses der Kinder allgemein zugänglich. Bei Kinderbetreuungseinrichtungen privater Rechtsträger kann die Zugänglichkeit auf Kinder der Angehörigen eines bestimmten Betriebs beschränkt und von der Leistung eines Beitrags abhängig gemacht werden.
-(5) Die Rechtsbeziehungen zwischen Eltern und Kindern zum Rechtsträger sind privatrechtlicher Natur.
-(6) Der Rechtsträger kann einen höchstens kostendeckenden Beitrag einheben, wobei der Betrieb einer Kinderbetreuungseinrichtung nicht der Erzielung eines Gewinns dienen darf.
-(7) Für besuchspflichtige Kinder ist ein Elternbeitrag für die halbtägige Inanspruchnahme im Ausmaß von 20 Stunden pro Woche festzusetzen, wobei dieser die im § 8d des Bgld. Familienförderungsgesetzes in der jeweils geltenden Fassung festgelegte Höhe nicht überschreiten darf. Diese Verpflichtung umfasst nicht die Verabreichung von Mahlzeiten oder die Teilnahme an Spezialangeboten (Sportausübung, Fremdsprachenunterricht, musikalische Förderung etc.).
-(8) Für Kinder im vorletzten Jahr vor Schulpflicht ist in den Kindergartenjahren 2016/2017 und 2017/2018 ein ermäßigter oder sozial gestaffelter Elternbeitrag für die halbtägige Inanspruchnahme im Ausmaß von 20 Stunden pro Woche festzusetzen, sofern der Elternbeitrag nicht generell niedrig gehalten ist (max. 65 Euro pro Monat). Abs. 7 zweiter Satz gilt sinngemäß.
+(1) Die Bildung, Erziehung, Betreuung und Pflege von Kindern in Kinderbildungs- und -betreuungseinrichtungen erfolgt familienergänzend und familienunterstützend in Zusammenarbeit zwischen Eltern, Personal und Rechtsträger unter besonderer Berücksichtigung des Kindeswohls.
+(2) In Kinderbildungs- und -betreuungseinrichtungen erfolgt die Bildung, Erziehung, Betreuung und Pflege von Kindern mit erhöhtem Förderbedarf gemeinsam mit Kindern ohne erhöhten Förderbedarf.
+(3) Mit Ausnahme der Fälle der Besuchspflicht gemäß § 24 Abs. 4 ist die Inanspruchnahme einer Kinderbildungs- und -betreuungseinrichtung freiwillig.
+(4) Kinderbildungs- und -betreuungseinrichtungen sind grundsätzlich ohne Unterschied der Geburt, des Geschlechts, der ethnischen Herkunft, des Standes, der Sprache, des Bekenntnisses der Kinder allgemein zugänglich.
+(5) Bei Kinderbildungs- und -betreuungseinrichtungen privater Rechtsträger kann die Zugänglichkeit auf Kinder der Angehörigen eines bestimmten Betriebs beschränkt und von der Leistung eines Beitrags abhängig gemacht werden.
+(6) Die Rechtsbeziehungen zwischen Eltern und Kindern zum Rechtsträger sind privatrechtlicher Natur.
+(7) Die Bildung, Erziehung, Betreuung und Pflege von Kindern bis zum Schuleintritt, die gemeinsam mit zumindest einem Elternteil ihren Hauptwohnsitz im Burgenland haben, ist in einer Kindergartengruppe, in einer alterserweiterten Kindergartengruppe, in einer Gruppe mit Kindern mit erhöhtem Förderbedarf im Sinne des § 6 sowie einer Kinderkrippengruppe für die Eltern beitragsfrei. Diese Verpflichtung umfasst nicht die Verabreichung von Mahlzeiten, die Teilnahme an externen Spezialangeboten (Sportausübung, Fremdsprachenunterricht, musikalische Förderung, etc.) oder sonstigen mit dem Bildungsauftrag der Kinderbildungs-und -betreuungseinrichtung zusammenhängenden Materialaufwand, der nicht im Eigentum des Rechtsträgers verbleibt (Bastelgeld, etc).
+(8) Für die Bildung, Erziehung, Betreuung und Pflege schulpflichtiger Kinder kann der Rechtsträger einen je nach Inanspruchnahme angemessenen, jedoch höchstens kostendeckenden Beitrag einheben, wobei überdies auf die finanzielle Leistungsfähigkeit der Eltern Bedacht zu nehmen ist und der Betrieb eines Horts oder einer alterserweiterten Kindergartengruppe mit schulpflichtigen Kindern nicht der Erzielung eines Gewinns dienen darf. Diese Verpflichtung umfasst nicht die Verabreichung von Mahlzeiten, die Teilnahme an externen Spezialangeboten (Sportausübung, Fremdsprachenunterricht, musikalische Förderung, etc.) oder sonstigen mit der Betreuungstätigkeit zusammenhängenden Materialaufwand, der nicht im Eigentum des Rechtsträgers verbleibt.
+(9) Für die Betreuung und Pflege schulpflichtiger Kinder in den Ferienzeiten gemäß § 2 Abs. 4 und 5 Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2019, kann der Rechtsträger einen höchstens kostendeckenden Beitrag einheben, maximal jedoch 30 Euro pro Woche. Diese Verpflichtung umfasst nicht die Verabreichung von Mahlzeiten, die Teilnahme an externen Spezialangeboten (Sportausübung, Fremdsprachenunterricht, musikalische Förderung etc.) oder sonstigen mit der Betreuungstätigkeit zusammenhängenden Materialaufwand, der nicht im Eigentum des Rechtsträgers verbleibt.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"LBG40020686","since":"2019-04-01","amended_by":"LGBl. Nr. 14/2019"} -->
+<!-- {"label":"§ 3a","id":"LBG40021493","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 3a**
 **Verbot des Tragens weltanschaulicher oder religiös geprägter Bekleidung, welche das gesamte Haupthaar oder große Teile dessen verhüllt**
-Um die bestmögliche Entwicklung und Entfaltung aller Kinder sicherzustellen, ist in Kinderbetreuungseinrichtungen Kindern das Tragen weltanschaulich oder religiös geprägter Bekleidung, welche das gesamte Haupthaar oder große Teile dessen verhüllt, verboten.
+Um die bestmögliche Entwicklung und Entfaltung aller Kinder sicherzustellen, ist in Kinderbildungs- und -betreuungseinrichtungen Kindern das Tragen weltanschaulich oder religiös geprägter Bekleidung, welche das gesamte Haupthaar oder große Teile dessen verhüllt, verboten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40009014","since":"2009-01-01"} -->
+<!-- {"label":"§ 4","id":"LBG40021462","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 4**
 **Versorgungsauftrag**
-(1) Die Gemeinden haben mit Unterstützung des Landes bedarfsgerecht dafür Sorge zu tragen, dass flächendeckend für jedes Kind innerhalb ihres Gemeindegebiets oder außerhalb desselben (gemeindeübergreifend) ein Kinderbetreuungsplatz in einer Kinderbetreuungseinrichtung gemäß § 2 Abs. 1 Z 1 zur Verfügung steht. Dies gilt auch für Kinder mit erhöhtem Förderbedarf. Dabei ist insbesondere auf die Berufstätigkeit der Eltern Bedacht zu nehmen.
-(2) Als Teil des bedarfsgerechten Platzangebots haben die Rechtsträger von Kinderbetreuungseinrichtungen, die länger als bis 13 Uhr offen gehalten werden, ein Mittagessen für die Kinder anzubieten.
+(1) Die Gemeinden haben bedarfsgerecht dafür Sorge zu tragen, dass flächendeckend für jedes Kind, welches in ihrem Gemeindegebiet seinen Hauptwohnsitz hat, innerhalb ihres Gemeindegebietes oder außerhalb desselben (gemeindeübergreifend) ein Kinderbildungs- und -betreuungsplatz in einer Kinderbildungs- und -betreuungseinrichtung gemäß § 2 Abs. 1 Z 1 oder bei Tagesmüttern oder Tagesvätern zur Verfügung steht. Dies gilt auch für Kinder mit erhöhtem Förderbedarf. Die Schaffung zusätzlicher Betreuungsplätze durch Aus- oder Zubau der Kinderbildungs- und -betreuungseinrichtung hat nach Maßgabe der finanziellen Möglichkeiten der jeweiligen Gemeinde im Sinne des § 5 Abs. 3 zu erfolgen. Aus dem Versorgungsauftrag ist ausgenommen in den Fällen des § 24 Abs. 4 kein Rechtsanspruch ableitbar.
+(2) Die Gemeinden haben bei Bedarf der Eltern dafür Sorge zu tragen, dass für jedes schulpflichtige Kind, welches in ihrem Gemeindegebiet seinen Hauptwohnsitz hat, in den Ferienzeiten gemäß § 2 Abs. 4 und 5 Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2019, innerhalb ihres Gemeindegebietes oder außerhalb desselben (gemeindeübergreifend) eine Betreuung nach Maßgabe der § 3 Abs. 9 und § 13 Abs. 2 bis 3a in einem dafür geeigneten Gebäude oder an einem sonstigen geeigneten Veranstaltungsort zur Verfügung steht.
+(3) Als Teil des bedarfsgerechten Platzangebotes haben die Rechtsträger von Kinderbildungs- und -betreuungseinrichtungen, die länger als bis 13 Uhr offengehalten werden, ein Mittagessen für die Kinder anzubieten. Von den Eltern ist für das Mittagessen ein höchstens kostendeckender Beitrag einzuheben. Die Rechtsträger haben dafür Sorge zu tragen, dass die in der jeweiligen Kinderbildungs- und -betreuungseinrichtung angebotenen Lebensmittel aus biologisch hergestellten Lebensmitteln im Sinne der Verordnung (EG) Nr. 834/2007 und der Verordnung (EG) Nr. 889/2008 stammen. Die Bio-Quote der angebotenen Lebensmittel hat bis 2021 zumindest 50% und bis Ende 2024 100% zu betragen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40009460","since":"2009-09-01","amended_by":"LGBl. Nr. 67/2009"} -->
+<!-- {"label":"§ 5","id":"LBG40021463","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 5**
 **Bedarfserhebung und Entwicklungskonzept**
-(1) Die Gemeinden haben jährlich bis spätestens 31. Jänner des laufenden Arbeitsjahres gemäß § 16, ausgehend vom Bestand an Kinderbetreuungsplätzen, die für Kinder mit Hauptwohnsitz in der Gemeinde zur Verfügung stehen, den zukünftigen Bedarf an Kinderbetreuungsplätzen für den Zeitraum der jeweils folgenden drei Jahre zu erheben. Auf Basis des zukünftigen Bedarfs ist jährlich bis zum 15. Februar des laufenden Arbeitsjahres gemäß § 16 ein Entwicklungskonzept festzulegen. Die Bedarfserhebung und das Entwicklungskonzept sind dem Land zur Kenntnis zu bringen. Dabei sind jedenfalls
+(1) Die Bürgermeisterin oder der Bürgermeister hat jährlich bis spätestens 31. Jänner des laufenden Kindergartenjahres gemäß § 16, ausgehend vom Bestand an Kinderbildungs- und -betreuungsplätzen, die für Kinder mit Hauptwohnsitz in der Gemeinde zur Verfügung stehen, den zukünftigen Bedarf an Kinderbildungs- und -betreuungsplätzen für den Zeitraum der jeweils folgenden drei Jahre zu erheben. Auf Basis des zukünftigen Bedarfs ist jährlich bis zum 15. Februar des laufenden Kindergartenjahres ein Entwicklungskonzept festzulegen. Die Gemeinden sind für die Vollständigkeit und die Richtigkeit der Angaben verantwortlich. Die Bedarfserhebung und das Entwicklungskonzept sind dem Land und dem Gemeinderat zur Kenntnis zu bringen. Dabei sind jedenfalls
 - 1. die Art und die jeweilige Anzahl der Kinderbetreuungsplätze sowie die angebotenen Öffnungszeiten und allfällige sonstige Betreuungsangebote zu berücksichtigen;
-- 2. die Rechtsträger, die in der Gemeinde eine Kinderbetreuungseinrichtung betreiben, in geeigneter Form einzubinden, wobei diese auch mitzuwirken haben, und
-- 3. die örtlichen Gegebenheiten, insbesondere die Bevölkerungs-, die Wanderungs- und Geburtenbilanz sowie die Entwicklung des Siedlungsraums und der Beschäftigungszahlen zu berücksichtigen.
+- 2. die Rechtsträger, die in der Gemeinde eine Kinderbildungs- und -betreuungseinrichtung betreiben, in geeigneter Form einzubinden, wobei diese auch mitzuwirken haben;
+- 3. die örtlichen Gegebenheiten, insbesondere die Bevölkerungs-, die Wanderungs- und Geburtenbilanz sowie die Entwicklung des Siedlungsraums und der Beschäftigungszahlen zu erheben und detailliert anzugeben und
+- 4. die Anzahl und das Beschäftigungsausmaß des eingesetzten Personals in Vollbeschäftigungsäquivalenten (VBÄ) gemäß § 2 Abs. 1 Z 17 anzugeben.
 (2) Für das Entwicklungskonzept gelten folgende Grundsätze:
-- 1. Die Möglichkeiten gemeindeübergreifender Zusammenarbeit sind zu berücksichtigen.
-- 2. Die Gemeinden können von eigenen Vorkehrungen absehen, soweit die erforderlichen Kinderbetreuungsplätze von privaten Rechtsträgern zumindest in gleich geeigneter Weise wie von Gemeinden geschaffen werden können.
+- 1. Die Möglichkeiten gemeindeübergreifender Zusammenarbeit sind im Sinne des § 4 und im Hinblick auf jene Kinder, die gemäß § 23 Abs. 1 nicht aufgenommen werden können, bevorzugt anzuwenden.
+- 2. Die Gemeinden können von eigenen Vorkehrungen absehen, soweit die erforderlichen Kinderbetreuungsplätze von privaten Rechtsträgern oder durch Tagesmütter oder Tagesväter zumindest in gleich geeigneter Weise wie von Gemeinden geschaffen werden können.
+(3) Zur Gewährleistung der nach Abs. 1 gebotenen Bedarfsdeckung hat die Gemeinde, ab Kenntnis, dass sie aufgrund des erhobenen Bedarfs dem Versorgungsauftrag nicht nachkommen kann, zeitgerecht, jedoch jedenfalls zumindest drei Monate vor einer beabsichtigten Umsetzung von einschlägigen Bau- und Entwicklungsvorhaben das Einvernehmen mit der Landesregierung herzustellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40009016","since":"2009-01-01"} -->
+<!-- {"label":"§ 6","id":"LBG40021464","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 6**
-**Fachberatung für Integration**
-(1) Das Land hat in Abstimmung mit dem jeweiligen Rechtsträger die für die Integration in Kinderbetreuungseinrichtungen erforderliche Fachberatung sicherzustellen.
+**Fachberatung für Kinder mit erhöhtem Förderbedarf**
+(1) Das Land hat in Abstimmung mit dem jeweiligen Rechtsträger die für Kinder mit erhöhtem Förderbedarf in Kinderbildungs- und -betreuungseinrichtungen erforderliche Fachberatung sicherzustellen.
 (2) Der Fachberatung obliegen folgende Aufgaben:
-- 1. Feststellung des Integrationsbedarfs und Zuteilung der verfügbaren Integrationsstunden;
-- 2. Beratung und Unterstützung der Rechtsträger, pädagogischen Fachkräfte und Eltern in Integrationsangelegenheiten.
-(3) Zur Erfüllung der Aufgaben nach Abs. 2 kann sich das Land geeigneter Dritter, wie mobile heilpädagogische Beratungs- und Betreuungsdienste, welche die emotionale, geistige und sprachliche Entwicklung von Kindern mit erhöhtem Förderbedarf sowie deren Motorik und Wahrnehmung unterstützen, bedienen. Hinsichtlich der Erfüllung der Aufgaben ist zwischen dem Land und dem geeigneten Dritten eine entsprechende vertragliche Vereinbarung zu treffen.
-(4) Geeignete Dritte gemäß Abs. 3 haben die Aufgabe, zur Ergänzung und Vertiefung der Arbeit Kinder, die eine Kinderbetreuungseinrichtung, insbesondere Integrationsgruppen, besuchen, zu betreuen und individuell zu fördern oder für die geeignete Förderung, jedenfalls durch heilpädagogische Betreuung, Unterstützung der pädagogischen Fachkräfte bei der Betreuung durch Mitarbeit in der Gruppe und Beratung, Einflussnahme auf das soziale Klima unter den Kindern in der Gruppe zur gegenseitigen Akzeptanz sowie Beratung der Eltern in der Betreuung und Förderung der Kinder zu sorgen. Darüber hinaus können Kinder mit erhöhtem Förderbedarf einbezogen werden, die - aus welchen Gründen immer - keine Aufnahme in einer Kinderbetreuungseinrichtung gefunden haben.
-(5) Geeignete Dritte gemäß Abs. 3 unterliegen der Kontrolle der Landesregierung. Die Kontrolle ist dahingehend auszuüben, dass die Leistungen gesetzeskonform, fachgerecht, wirtschaftlich und zweckmäßig erbracht werden. Hinsichtlich der Erbringung von Leistungen nach Abs. 4 umfasst die Kontrolle auch die Einhaltung der vertraglichen Vereinbarungen.
-(6) Der Rechtsträger kann je nach den örtlichen Gegebenheiten pädiatrische und psychologische Untersuchungen oder Beratungen und nötigenfalls Therapien für die in der Kinderbetreuungseinrichtung aufgenommenen Kinder ermöglichen. Die Vornahme derartiger Maßnahmen darf nur nach vorherigem Einvernehmen mit einem von der Landesregierung zur Ausübung der pädagogischen Aufsicht betrauten Organ und nicht gegen den Willen der Eltern erfolgen.
+- 1. Feststellung des Stützkräftebedarfs und Zuteilung der verfügbaren Stützkräftestunden für entsprechend geeignetes Personal gemäß § 2 Abs. 1 Z 11;
+- 2. Beratung und Unterstützung der Rechtsträger, pädagogischen Fachkräfte und Eltern in Angelegenheiten der Bildung und Betreuung von Kindern mit erhöhtem Förderbedarf.
+(3) Zur Erfüllung der Aufgaben nach Abs. 2 kann sich das Land geeigneter Dritter, wie beispielsweise mobiler heilpädagogischer Betreuungsdienste, welche die Kompetenzen der Kinder stärken und ihre Entwicklung unterstützen, bedienen. Hinsichtlich der Erfüllung der Aufgaben ist zwischen dem Land und dem geeigneten Dritten eine entsprechende vertragliche Vereinbarung zu treffen.
+(4) Geeignete Dritte gemäß Abs. 3 haben die Aufgabe Kinder, insbesondere jene mit erhöhtem Förderbedarf, die eine Kinderbildungs- und -betreuungseinrichtung besuchen, ergänzend und vertiefend zu betreuen und individuell zu fördern. Darunter ist jedenfalls die Unterstützung der pädagogischen Fachkräfte bei der Betreuung durch Mitarbeit in der Gruppe und Beratung, Einflussnahme auf das soziale Klima unter den Kindern in der Gruppe zur gegenseitigen Akzeptanz sowie Beratung der Eltern in der Betreuung und Förderung der Kinder zu verstehen.
+(5) Geeignete Dritte gemäß Abs. 3 unterliegen der pädagogischen Aufsicht gemäß § 30. Die Aufsicht ist dahingehend auszuüben, dass die Leistungen gesetzeskonform, fachgerecht, wirtschaftlich und zweckmäßig erbracht werden. Hinsichtlich der Erbringung von Leistungen nach Abs. 4 umfasst die Aufsicht auch die Einhaltung der vertraglichen Vereinbarungen.
+(6) Der Rechtsträger kann je nach den örtlichen Gegebenheiten Untersuchungen eines Facharztes/einer Fachärztin für Kinder- und Jugendheilkunde und psychologische Untersuchungen oder Beratungen und nötigenfalls Psychotherapie oder klinisch-psychologische Behandlungen für die in der Kinderbildungs- und -betreuungseinrichtung aufgenommenen Kinder ermöglichen. Die Vornahme derartiger Maßnahmen darf nur nach vorherigem Einvernehmen mit einem von der Landesregierung zur Ausübung der pädagogischen Aufsicht betrauten Organ und nicht gegen den Willen der Eltern erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40014552","since":"2013-09-01","amended_by":"LGBl. Nr. 36/2013"} -->
+<!-- {"label":"§ 7","id":"LBG40021465","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 7**
-**Gemischtsprachige Kinderbetreuungseinrichtungen**
-(1) In nachstehenden Gemeinden des Burgenlandes und deren Ortsverwaltungsteilen mit kroatischer, ungarischer oder gemischter Bevölkerung, in denen eine Kinderbetreuungseinrichtung errichtet ist, ist die jeweilige Volksgruppensprache (Kroatisch oder Ungarisch) zusätzlich zur deutschen Sprache in der Kinderbetreuungseinrichtung, und zwar
+**Gemischtsprachige Kinderbildungs- und -betreuungseinrichtungen**
+(1) In nachstehenden Gemeinden des Burgenlandes und deren Ortsverwaltungsteilen mit kroatischer, ungarischer oder gemischter Bevölkerung, in denen eine Kinderbetreuungseinrichtung errichtet ist, ist die jeweilige Volksgruppensprache (Kroatisch oder Ungarisch) zusätzlich zur Bildungssprache Deutsch in der Kinderbildungs- und -betreuungseinrichtung anzubieten, und zwar
 - 1. die kroatische Sprache:
   - a) im politischen Bezirk Eisenstadt-Umgebung:
 Hornstein, Klingenbach, Oslip, Siegendorf, Steinbrunn, Trausdorf an der Wulka, Wulkaprodersdorf, Zagersdorf und Zillingtal;
@@ -144,20 +155,20 @@ Markt Neuhodis (im Ortsverwaltungsteil Althodis), Rotenturm an der Pinka (im Ort
 Oberpullendorf
   - b) im politischen Bezirk Oberwart:
 Rotenturm an der Pinka (im Ortsverwaltungsteil Siget in der Wart), Oberwart und Unterwart.
-(2) Die Verwendung der in Betracht kommenden Volksgruppensprache hat im erforderlichen Ausmaß, mindestens jedoch zwölf Stunden in der Woche zu erfolgen. Soweit nicht zwingende organisatorische Gründe entgegenstehen, ist für die Betreuung in der Volksgruppensprache tunlichst an jedem Tag, an dem die Kinderbetreuungseinrichtung geöffnet ist, mindestens eine Stunde zu verwenden. Die Landesregierung kann durch Verordnung nähere Vorschriften über Art und Ausmaß der Verwendung der in Betracht kommenden Volksgruppensprache erlassen.
-(3) Ein Kind kann jedoch nur mit Willen seiner Eltern verhalten werden, die betreffende Volksgruppensprache in der Kinderbetreuungseinrichtung zu gebrauchen.
-(4) Die Rechtsträger von Kinderbetreuungseinrichtungen gemäß Abs. 1 haben zur pädagogischen Betreuung der Kinder in der Volksgruppensprache die erforderliche Anzahl an pädagogischen Fachkräften zu bestellen, die nachweislich über die Kenntnisse der betreffenden Volksgruppensprache verfügen.
-(5) Ist es dem Rechtsträger einer Kinderbetreuungseinrichtung gemäß Abs. 1 nicht möglich zumindest eine pädagogische Fachkraft zu beschäftigen, die auch über die erforderlichen Kenntnisse der betreffenden Volksgruppensprache verfügt, hat das Land Burgenland - sofern dies nicht von dritter Seite erfolgt - für die Beistellung einer pädagogischen Fachkraft Sorge zu tragen, die neben den Erfordernissen gemäß § 14 Abs. 2 nachweislich auch über Kenntnisse der betreffenden Volksgruppensprache verfügt. Der Rechtsträger der Kinderbetreuungseinrichtung gemäß Abs. 1 ist dem Land Burgenland zur Rückerstattung der Kosten für die Beistellung der pädagogischen Fachkraft verpflichtet.
-(6) Die kroatische und ungarische Volksgruppensprache kann zusätzlich zum Deutschen auch in Kinderbetreuungseinrichtungen von Gemeinden (Ortsverwaltungsteilen) des Burgenlandes verwendet werden, die nicht unter Abs. 1 fallen, wenn dies mindestens 25% der Eltern bei der Anmeldung ihrer Kinder in der Kinderbetreuungseinrichtung in einer solchen Gemeinde (einem solchen Ortsverwaltungsteil) verlangen. Die Bestimmungen der Abs. 2 bis 4 gelten hiebei sinngemäß.
+(2) Die Verwendung der in Betracht kommenden Volksgruppensprache hat im erforderlichen Ausmaß, mindestens jedoch zwölf Stunden in der Woche zu erfolgen. Soweit nicht zwingende organisatorische Gründe entgegenstehen, ist für die Betreuung in der Volksgruppensprache tunlichst an jedem Tag, an dem die Kinderbildungs- und -betreuungseinrichtung geöffnet ist, mindestens eine Stunde zu verwenden. Die Landesregierung kann durch Verordnung nähere Vorschriften über Art und Ausmaß der Verwendung der in Betracht kommenden Volksgruppensprache erlassen.
+(3) Ein Kind kann jedoch nur mit Willen seiner Eltern verhalten werden, die betreffende Volksgruppensprache in der Kinderbildungs- und -betreuungseinrichtung zu gebrauchen.
+(4) Die Rechtsträger von Kinderbildungs- und -betreuungseinrichtungen gemäß Abs. 1 haben zur pädagogischen Betreuung der Kinder in der Volksgruppensprache die erforderliche Anzahl an pädagogischen Fachkräften zu bestellen, die nachweislich über die Kenntnisse der betreffenden Volksgruppensprache verfügen.
+(5) Ist es dem Rechtsträger einer Kinderbildungs- und -betreuungseinrichtung gemäß Abs. 1 nicht möglich zumindest eine pädagogische Fachkraft zu beschäftigen, die auch über die erforderlichen Kenntnisse der betreffenden Volksgruppensprache verfügt, hat das Land Burgenland - sofern dies nicht von dritter Seite erfolgt - für die Beistellung einer pädagogischen Fachkraft Sorge zu tragen, die neben den Erfordernissen gemäß § 14 Abs. 2 nachweislich auch über Kenntnisse der betreffenden Volksgruppensprache verfügt. Der Rechtsträger der Kinderbildungs- und -betreuungseinrichtung gemäß Abs. 1 ist dem Land Burgenland zur Rückerstattung der Kosten für die Beistellung der pädagogischen Fachkraft verpflichtet.
+(6) Die kroatische und ungarische Volksgruppensprache kann zusätzlich zum Deutschen auch in Kinderbildungs- und -betreuungseinrichtungen von Gemeinden (Ortsverwaltungsteilen) des Burgenlandes verwendet werden, die nicht unter Abs. 1 fallen, wenn dies mindestens 25% der Eltern bei der Anmeldung ihrer Kinder in der Kinderbildungs- und -betreuungseinrichtung in einer solchen Gemeinde (einem solchen Ortsverwaltungsteil) verlangen. Die Bestimmungen der Abs. 2 bis 4 gelten hiebei sinngemäß.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40009018","since":"2009-01-01"} -->
+<!-- {"label":"§ 8","id":"LBG40021466","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **2. Abschnitt**
 **Organisation**
 **§ 8**
 **Aufgaben**
-(1) Kinderbetreuungseinrichtungen haben die Aufgabe,
+(1) Kinderbildungs- und -betreuungseinrichtungen haben die Aufgabe,
 - 1. jedes Kind seinem Entwicklungsstand entsprechend unter Berücksichtigung allgemein anerkannter Grundsätze der Bildung, Erziehung, Betreuung und Pflege sowie der Erkenntnisse der einschlägigen Wissenschaften zu fördern und
 - 2. die Selbstkompetenz der Kinder zu stärken und zur Entwicklung der Sozial- und Sachkompetenz beizutragen.
 (2) Bei der Erfüllung dieser Aufgaben ist darauf Bedacht zu nehmen, dass alle Bildungsangebote altersgemäßen Lernformen entsprechen und die Sozialisation der Kinder in einer Gruppe sichergestellt ist.
@@ -171,84 +182,79 @@ Rotenturm an der Pinka (im Ortsverwaltungsteil Siget in der Wart), Oberwart und 
 (4) Kinderkrippengruppen haben bei der Wahrnehmung ihrer Aufgaben auf die emotionale, soziale, kognitive, sprachliche und motorische Entwicklung besonders Bedacht zu nehmen und den Kindern in altersgemäßer Weise Werte zu vermitteln.
 (5) Kindergartengruppen haben über Abs. 1 bis 3 hinaus die Aufgabe, die Kinder auf den Schuleintritt vorzubereiten. Dabei ist mit der Schule, welche die Kinder voraussichtlich besuchen werden, zusammenzuarbeiten. In alterserweiterten Kindergartengruppen sind hinsichtlich der Kinder unter drei Jahren die Aufgaben der Kinderkrippe und hinsichtlich der Kinder im volksschulpflichtigen Alter die Aufgaben des Horts zu erfüllen.
 (6) Hortgruppen haben über Abs. 1 bis 3 hinaus die Aufgabe, die Erziehung der Kinder durch die Schule zu unterstützen und zu ergänzen. Die pädagogischen Fachkräfte haben mit den Lehrkräften der Kinder zusammenzuarbeiten. Dabei sind Möglichkeiten und Hilfen zur Erfüllung schulischer Aufgaben unter Anwendung aktueller Lerntechniken zu bieten und Rahmenbedingungen für eine sinnvolle Freizeitgestaltung zu schaffen.
-(7) Integrationsgruppen haben die Aufgabe Kinder, die in ihrer körperlichen, geistigen oder seelischen Entwicklung beeinträchtigt sind, nach den im Abs. 1 geltenden Zielsetzungen nach wissenschaftlichen, insbesondere heilpädagogischen und praxisbezogenen Grundsätzen in einer Gruppe mit nicht beeinträchtigten Kindern zu betreuen und zu fördern.
-(8) Heilpädagogische Gruppen haben die Aufgaben von Kinderbetreuungseinrichtungen unter Bedachtnahme auf Art und Grad der Beeinträchtigung der Kinder nach allgemein anerkannten Erkenntnissen der Heilpädagogik zu erfüllen.
+(7) Gruppen, in denen Kinder, die in ihrer körperlichen, geistigen oder seelischen Entwicklung beeinträchtigt sind, betreut werden, haben die Aufgabe nach den in Abs. 1 geltenden Zielsetzungen nach wissenschaftlichen, insbesondere heilpädagogischen und praxisbezogenen, Grundsätzen in einer Gruppe mit nicht beeinträchtigten Kindern zu betreuen und zu fördern.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40009019","since":"2009-01-01"} -->
+<!-- {"label":"§ 9","id":"LBG40021467","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 9**
 **Besuchsrecht gesetzlich anerkannter Kirchen und Religionsgesellschaften**
-Den gesetzlich anerkannten Kirchen und Religionsgesellschaften steht das Besuchsrecht bei den Kindern ihres Bekenntnisses in der Kinderbetreuungseinrichtung zu. Vor jedem Besuch ist das Einvernehmen mit der zuständigen Leitung herzustellen.
+Den gesetzlich anerkannten Kirchen und Religionsgesellschaften steht das Besuchsrecht bei den Kindern ihres Bekenntnisses in der Kinderbildungs- und -betreuungseinrichtung zu. Vor jedem Besuch ist das Einvernehmen mit der zuständigen Leitung herzustellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40020681","since":"2019-04-01","amended_by":"LGBl. Nr. 14/2019"} -->
+<!-- {"label":"§ 10","id":"LBG40021468","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 10**
 **Sprachliche Frühförderung**
-(1) Zur Feststellung der Sprachkompetenz haben die Kinderbetreuungseinrichtungen Sprachstandsfeststellungen durchzuführen. Dafür haben sie ab dem Kindergartenjahr 2019/2020 ein bundesweit standardisiertes Instrument (Beobachtungsbogen) zu verwenden. Sprachstandsfeststellungen sind durch pädagogische Fachkräfte anhand eines bundesweiten Beobachtungsbogens zur Erfassung der Sprachkompetenz in Deutsch von Kindern mit Deutsch als Erstsprache (BESK kompakt) oder von Kindern mit Deutsch als Zweitsprache (BESK-DaZ kompakt) durchzuführen.
+(1) Zur Feststellung der Sprachkompetenz haben die Kinderbildungs- und -betreuungseinrichtungen Sprachstandsfeststellungen durchzuführen. Dafür haben sie ab dem Kindergartenjahr 2019/2020 ein bundesweit standardisiertes Instrument (Beobachtungsbogen) zu verwenden. Sprachstandsfeststellungen sind durch pädagogische Fachkräfte anhand eines bundesweiten Beobachtungsbogens zur Erfassung der Sprachkompetenz in Deutsch von Kindern mit Deutsch als Erstsprache (BESK kompakt) oder von Kindern mit Deutsch als Zweitsprache (BESK-DaZ kompakt) durchzuführen.
 (2) Für das Kindergartenjahr 2018/2019 gelten folgende Beobachtungszeiträume:
-Kinder im Alter von vier Jahren, die geeignete elementare Bildungseinrichtungen besuchen, sind bis spätestens 30. November 2018 einer Sprachstandsfeststellung zu unterziehen. Die Kinder, die in Erfüllung ihrer Besuchspflicht erstmals eine Kinderbetreuungseinrichtung besuchen, sind bis spätestens 31. Oktober 2018 einer Sprachstandsfeststellung zu unterziehen. Wird dabei ein Sprachförderbedarf festgestellt, so sind sie so zu fördern, dass sie mit Eintritt in die Schule die sprachlichen Kompetenzen in der Bildungssprache Deutsch möglichst beherrschen. Abs. 2a erster Satz findet erstmalig im Zeitraum zwischen Mai und Juni 2019 Anwendung. Für weitere Sprachstandsfeststellungen findet Abs. 2a vierter bis sechster Satz Anwendung.
+Kinder im Alter von vier Jahren, die geeignete elementare Bildungseinrichtungen besuchen, sind bis spätestens 30. November 2018 einer Sprachstandsfeststellung zu unterziehen. Die Kinder, die in Erfüllung ihrer Besuchspflicht erstmals eine Kinderbildungs- und -betreuungseinrichtung besuchen, sind bis spätestens 31. Oktober 2018 einer Sprachstandsfeststellung zu unterziehen. Wird dabei ein Sprachförderbedarf festgestellt, so sind sie so zu fördern, dass sie mit Eintritt in die Schule die sprachlichen Kompetenzen in der Bildungssprache Deutsch möglichst beherrschen. Abs. 2a erster Satz findet erstmalig im Zeitraum zwischen Mai und Juni 2019 Anwendung. Für weitere Sprachstandsfeststellungen findet Abs. 2a vierter bis sechster Satz Anwendung.
 (2a) Ab dem Kindergartenjahr 2019/2020 gelten folgende Beobachtungszeiträume:
-Kinder, die im Alter von drei Jahren (vorvorletztes Kindergartenjahr) geeignete elementare Bildungseinrichtungen besuchen, sind im Zeitraum zwischen Mai und Juni einer Sprachstandsfeststellung zu unterziehen. Kinder im Alter von vier Jahren, die erstmals eine geeignete elementare Bildungseinrichtung besuchen, sind bis spätestens 31. Oktober des betreffenden Kindergartenjahres einer Sprachstandsfeststellung zu unterziehen. Wird dabei ein Sprachförderbedarf festgestellt, so sind sie sie so zu fördern, dass sie mit Eintritt in die Schule die sprachlichen Kompetenzen in der Bildungssprache Deutsch möglichst beherrschen. Die Kinder, die im Alter von vier Jahren eine Sprachförderung erhalten haben, sind zum Ende des vorletzten Kindergartenjahres, jedoch bis spätestens 31. Oktober wieder einer Sprachstandsfeststellung zu unterziehen. Dazu kommen auch jene Kinder im Alter von fünf Jahren, die in Erfüllung ihrer Besuchspflicht erstmals eine Kinderbetreuungseinrichtung besuchen. Ergibt die Feststellung einen Sprachförderbedarf, ist (abermals) eine Sprachförderung durchzuführen. Die letzte Sprachstandsfeststellung vor Schuleintritt erfolgt am Ende des letzten Kindergartenjahres.
+Kinder, die im Alter von drei Jahren (vorvorletztes Kindergartenjahr) geeignete elementare Bildungseinrichtungen besuchen, sind im Zeitraum zwischen Mai und Juni einer Sprachstandsfeststellung zu unterziehen. Kinder im Alter von vier Jahren, die erstmals eine geeignete elementare Bildungseinrichtung besuchen, sind bis spätestens 31. Oktober des betreffenden Kindergartenjahres einer Sprachstandsfeststellung zu unterziehen. Wird dabei ein Sprachförderbedarf festgestellt, so sind sie sie so zu fördern, dass sie mit Eintritt in die Schule die sprachlichen Kompetenzen in der Bildungssprache Deutsch möglichst beherrschen. Die Kinder, die im Alter von vier Jahren eine Sprachförderung erhalten haben, sind zum Ende des vorletzten Kindergartenjahres, jedoch bis spätestens 31. Oktober wieder einer Sprachstandsfeststellung zu unterziehen. Dazu kommen auch jene Kinder im Alter von fünf Jahren, die in Erfüllung ihrer Besuchspflicht erstmals eine Kinderbildungs- und -betreuungseinrichtung besuchen. Ergibt die Feststellung einen Sprachförderbedarf, ist (abermals) eine Sprachförderung durchzuführen. Die letzte Sprachstandsfeststellung vor Schuleintritt erfolgt am Ende des letzten Kindergartenjahres.
 (3) Ein Sprachförderbedarf liegt dann vor, wenn der entsprechende Schwellenwert des Instruments als Ergebnis der Beobachtung unterschritten wird.
 (4) Besteht während des Kindergartenjahres die begründete Annahme, dass ein Kind keinen Sprachförderbedarf mehr aufweist, kann dies durch eine außerordentliche Sprachstandsfeststellung festgestellt werden.
-(5) Die Kinderbetreuungseinrichtungen haben auf Verlangen der jeweils zuständigen Volksschule, bei der das Kind zum Besuch angemeldet ist, auf deren Ersuchen Daten zur Sprachstandsfeststellung und zur erfolgten Sprachförderung zu übermitteln, wenn das Ergebnis der Sprachstandsfeststellung gemäß § 10 Abs. 2 einen Sprachförderbedarf ergeben hat und die Eltern oder andere zur Obsorge berechtigte Personen des Kindes ihrer Verpflichtung zur Vorlage der Unterlagen gemäß § 6 Abs. 1a Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, nicht nachkommen. Die Unterlagen bzw. personenbezogene Daten sind nach Beendigung des Betreuungsverhältnisses vom Rechtsträger ein Jahr aufzubewahren und nach Ablauf dieses Jahres zu vernichten bzw. zu löschen.
+(5) Die Kinderbildungs- und -betreuungseinrichtungen haben auf Verlangen der jeweils zuständigen Volksschule, bei der das Kind zum Besuch angemeldet ist, auf deren Ersuchen Daten zur Sprachstandsfeststellung und zur erfolgten Sprachförderung zu übermitteln, wenn das Ergebnis der Sprachstandsfeststellung gemäß § 10 Abs. 2 einen Sprachförderbedarf ergeben hat und die Eltern oder andere zur Obsorge berechtigte Personen des Kindes ihrer Verpflichtung zur Vorlage der Unterlagen gemäß § 6 Abs. 1a Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, nicht nachkommen. Die Unterlagen bzw. personenbezogene Daten sind nach Beendigung des Betreuungsverhältnisses vom Rechtsträger ein Jahr aufzubewahren und nach Ablauf dieses Jahres zu vernichten bzw. zu löschen.
 (6) Die Rechtsträger haben dafür Sorge zu tragen, dass in den Kindergärten die pädagogischen Fachkräfte in ausreichender Anzahl den Lehrgang für sprachliche Frühförderung besuchen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40009021","since":"2009-01-01"} -->
+<!-- {"label":"§ 11","id":"LBG40021469","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 11**
 **Pädagogisches Konzept**
-(1) Jede Kinderbetreuungseinrichtung hat ihre Aufgaben auf der Grundlage eines pädagogischen Konzepts wahrzunehmen, das vom Rechtsträger in Abstimmung mit den pädagogischen Fachkräften nach dem aktuellen Stand der einschlägigen Wissenschaften, insbesondere Pädagogik, Psychologie, Erziehungswissenschaft und Qualitätsforschung zu erstellen ist.
-(2) Das pädagogische Konzept hat Aussagen zur Orientierungs- , Struktur- und Prozessqualität zu enthalten und darf den Bestimmungen dieses Landesgesetzes nicht widersprechen.
-(3) Das pädagogische Konzept muss in der Kinderbetreuungseinrichtung aufliegen. Den Eltern und dem von der Landesregierung zur Ausübung der pädagogischen Aufsicht betrauten Organ ist auf Verlangen die Einsichtnahme in das pädagogische Konzept zu ermöglichen.
+(1) Jede Kinderbildungs- und -betreuungseinrichtung hat ihre Aufgaben auf der Grundlage eines pädagogischen Konzepts wahrzunehmen, das vom Rechtsträger in Abstimmung mit den pädagogischen Fachkräften nach dem aktuellen Stand der einschlägigen Wissenschaften, insbesondere Pädagogik, Psychologie, Erziehungswissenschaft und Qualitätsforschung zu erstellen ist.
+(2) Das pädagogische Konzept hat Aussagen zur Orientierungs-, Struktur- und Prozessqualität zu enthalten und darf den Bestimmungen dieses Landesgesetzes nicht widersprechen.
+(3) Das pädagogische Konzept muss in der Kinderbildungs- und -betreuungseinrichtung aufliegen. Den Eltern und dem von der Landesregierung zur Ausübung der pädagogischen Aufsicht betrauten Organ ist auf Verlangen die Einsichtnahme in das pädagogische Konzept zu ermöglichen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40014553","since":"2013-09-01","amended_by":"LGBl. Nr. 36/2013"} -->
+<!-- {"label":"§ 12","id":"LBG40021470","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 12**
 **Organisationsform**
-(1) In Kinderbetreuungseinrichtungen werden entweder Kinderkrippen-, Kindergarten-, alterserweiterte Kindergarten- oder Hortgruppen geführt. Die Kombination von Gruppen unterschiedlicher Arten von Kinderbetreuungseinrichtungen unter einer gemeinsamen Leitung ist zulässig.
-(2) Kinderbetreuungseinrichtungen sind ganzjährig zu betreiben und an mindestens fünf Tagen pro Woche offen zu halten. Mangels entsprechenden Bedarfs können Horte auch an nur vier Tagen pro Woche offen gehalten werden.
+(1) In Kinderbildungs- und -betreuungseinrichtungen werden Kinderkrippen-, Kindergarten-, alterserweiterte Kindergarten- und/oder Hortgruppen geführt.
+(2) Kinderbildungs- und -betreuungseinrichtungen sind ganzjährig zu betreiben und an mindestens fünf Tagen pro Woche offen zu halten. Mangels entsprechenden Bedarfs können Horte auch nur an vier Tagen pro Woche offen gehalten werden.
+(3) Die Kombination von Gruppen unterschiedlicher Formen in einer Kinderbildungs- und -betreuungseinrichtung unter einer gemeinsamen Leitung ist zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40009023","since":"2009-01-01"} -->
+<!-- {"label":"§ 13","id":"LBG40021471","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 13**
 **Gruppengröße**
-(1) In allen Gruppen der Kinderbetreuungseinrichtungen ist eine Mindestanzahl von vier Kindern erforderlich.
-(2) In Kinderkrippengruppen dürfen höchstens 15 Kinder aufgenommen werden. Eine Überschreitung der Gruppenhöchstzahl ist nicht zulässig.
-(3) In Kindergartengruppen dürfen grundsätzlich höchstens 25 Kinder aufgenommen werden. Bei der Feststellung dieser Zahl zählen Kinder, die das dritte Lebensjahr noch nicht vollendet haben, eineinhalbfach. Eine Überschreitung der Höchstzahl ist bis zum Beginn des nächsten Arbeitsjahres zulässig, wenn es dazu während des Arbeitsjahres aus nicht dem Entwicklungskonzept vorhersehbaren Gründen kommt.
-(4) In Hortgruppen dürfen grundsätzlich höchstens 25 Kinder aufgenommen werden. Eine Überschreitung der Höchstzahl ist bis zum Beginn des nächsten Arbeitsjahres zulässig, wenn es dazu während des Arbeitsjahres aus nicht dem Entwicklungskonzept vorhersehbaren Gründen kommt.
-(5) In alterserweiterten Kindergartengruppen dürfen grundsätzlich höchstens 25 Kinder aufgenommen werden. Bei der Feststellung dieser Zahl zählen Kinder, die das dritte Lebensjahr noch nicht vollendet haben, und schulpflichtige Kinder eineinhalbfach. Eine Überschreitung der Höchstzahl ist bis zum Beginn des nächsten Arbeitsjahres zulässig, wenn es dazu während des Arbeitsjahres aus nicht dem Entwicklungskonzept vorhersehbaren Gründen kommt.
-(6) In einer heilpädagogischen Gruppe dürfen höchstens fünf Kinder angemeldet werden. Eine Überschreitung der Gruppenhöchstzahl ist nicht zulässig.
-(7) In einer Integrationsgruppe dürfen höchstens drei Kinder mit erhöhtem Förderbedarf angemeldet werden. Die Beurteilung obliegt der Fachberatung für Integration gemäß § 6. Eine Überschreitung der Gruppenhöchstzahl ist nicht zulässig.
+(1) In allen Gruppen der Kinderbildungs- und -betreuungseinrichtungen ist eine Mindestanzahl von vier Kindern erforderlich.
+(2) In Kinderkrippengruppen dürfen höchstens 15 Kinder aufgenommen werden. Eine Überschreitung der Gruppenhöchstzahl ist grundsätzlich nicht zulässig. In Ausnahmefällen kann die Landesregierung jedoch die Überschreitung auf eine bestimmte Zeitdauer und eine maximale Überschreitungszahl von Kindern genehmigen, wenn nachweislich berücksichtigungswürdige Gründe vorliegen und die Einhaltung der Grundsätze der Sicherheit und Pädagogik trotzdem gewährleistet ist. Der Rechtsträger hat zeitgerecht, jedoch mindestens drei Monate vor Ablauf der befristeten Bewilligung, der Landesregierung ein Konzept für die Zeit nach Ablauf der befristeten Ausnahmebewilligung vorzulegen, aufgrund dessen die Landesregierung mittels Bescheid im Bedarfsfall eine Verlängerung der befristeten Ausnahmebewilligung verfügen kann. Nach endgültigem Auslaufen der befristeten Bewilligung und Nichtvorlage eines entsprechenden Konzepts seitens des Rechtsträgers gilt § 31 Abs. 3. Für die Zeit der Überschreitung gilt § 14 Abs. 8.
+(3) In Kindergartengruppen dürfen grundsätzlich höchstens 25 Kinder aufgenommen werden. Bei der Feststellung dieser Zahl zählen Kinder die das dritte Lebensjahr noch nicht vollendet haben eineinhalbfach. Eine Überschreitung der Höchstzahl ist bis zum Beginn des nächsten Arbeitsjahres zulässig, wenn es dazu während des Kindergartenjahres aus „nicht aus dem Entwicklungskonzept vorhersehbaren Gründen“ kommt. Für die Zeit der Überschreitung gilt § 14 Abs. 8.
+(3a) In den Ferienzeiten gemäß § 2 Abs. 4 Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2019, kann die Landesregierung jedoch die zusätzliche Aufnahme von bis zu drei schulpflichtigen Kindern pro Kinderbildungs- und -betreuungseinrichtung in Kindergartengruppen gemäß Abs. 3 im Sinne des § 4 Abs. 2 genehmigen, wenn in der Kinderbildungs- und -betreuungseinrichtung keine weiteren Gruppen im Sinne des § 2 Abs. 1 Z 4 und 5 im Gemeindegebiet oder gemeindeübergreifend vorhanden sind und die Einhaltung der Grundsätze der Sicherheit und Pädagogik trotzdem gewährleistet ist. Für die Zeit der Überschreitung gilt § 14 Abs. 8.
+(4) In Hortgruppen dürfen grundsätzlich höchstens 25 Kinder aufgenommen werden. Eine Überschreitung der Höchstzahl ist bis zum Beginn des nächsten Kindergartenjahres zulässig, wenn es dazu während des Kindergartenjahres aus nicht dem Entwicklungskonzept vorhersehbaren Gründen kommt.
+(5) In alterserweiterten Kindergartengruppen dürfen grundsätzlich höchstens 25 Kinder aufgenommen werden. Bei der Feststellung dieser Zahl zählen Kinder, die das dritte Lebensjahr noch nicht vollendet haben, und schulpflichtige Kinder eineinhalbfach. Eine Überschreitung der Höchstzahl ist bis zum Beginn des nächsten Kindergartenjahres zulässig, wenn es dazu während des Kindergartenjahres aus nicht dem Entwicklungskonzept vorhersehbaren Gründen kommt.
+(6) In den Ferienzeiten gemäß § 2 Abs. 4 Schulzeitgesetz 1985, BGBl. Nr. 77/1985 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2019, zählen abweichend von § 13 Abs. 5 Schulkinder nur einfach und ist auch die vorübergehende Aufnahme von zusätzlichen Schulkindern für diesen Zeitraum bis zur Gruppengröße gemäß Abs. 5 zulässig. Eine Überschreitung der Höchstzahl ist bis zum Beginn des nächsten Kindergartenjahres zulässig, wenn es dazu während des Kindergartenjahres aus „nicht aus dem Entwicklungskonzept vorhersehbaren Gründen“ kommt. Für die Zeit der Überschreitung gilt § 14 Abs. 8.
+(7) Pro Gruppe dürfen grundsätzlich drei Kinder mit erhöhtem Förderbedarf angemeldet werden. In Ausnahmefällen kann die Landesregierung jedoch die Überschreitung auf eine bestimmte Zeitdauer und eine maximale Überschreitungszahl von Kindern genehmigen, wenn nachweislich berücksichtigungswürdige Gründe vorliegen und die Einhaltung der Grundsätze der Sicherheit und Pädagogik trotzdem gewährleistet ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40017827","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+<!-- {"label":"§ 14","id":"LBG40021472","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 14**
 **Personaleinsatz**
-(1) Der Personaleinsatz ist auf das Alter der Kinder, die Gruppengröße und die Gruppenzusammensetzung, bei Integrationsgruppen auch auf die Art und den Grad des erhöhten Förderbedarfs abzustimmen und im pädagogischen Konzept gemäß § 11 darzustellen sowie mit der Landesregierung abzustimmen.
-(2) Der Rechtsträger hat die erforderlichen pädagogischen Fachkräfte, die für die Mitarbeit in der Gruppe erforderlichen Helferinnen oder Helfer, die für die Integration erforderlichen pädagogischen Fachkräfte und das notwendige Hauspersonal zu bestellen. Das Personal muss eigenberechtigt sowie körperlich, persönlich und fachlich für die jeweilige Tätigkeit geeignet sein. Helferinnen oder Helfer haben einen erfolgreichen Abschluss einer facheinschlägigen Ausbildung von mindestens 200 Stunden oder die Ausbildung zur Tagesmutter oder zum Tagesvater nachzuweisen. Von der Erfüllung dieser Voraussetzung ist abzusehen, wenn Helferinnen oder Helfer am 5. September 2005 das 45. Lebensjahr vollendet und 15 Jahre in einem Dienstverhältnis als Helferin oder Helfer zugebracht haben. Die Landesregierung hat die Voraussetzungen über die facheinschlägige Ausbildung von Helferinnen und Helfern mit Verordnung festzulegen.
-(3) In allen Kinderbetreuungseinrichtungen ist zumindest eine pädagogische Fachkraft pro Gruppe einzusetzen.
-(4) In eingruppigen Kindergärten, eingruppigen alterserweiterten Kindergärten sowie eingruppigen Horten ist zusätzlich zur pädagogischen Fachkraft gemäß Abs. 3 mindestens eine Helferin oder ein Helfer für mindestens die Hälfte der Öffnungszeit pro Gruppe einzusetzen. In mehrgruppigen Kindergärten und mehrgruppigen alterserweiterten Kindergärten ist für eine Gruppe zusätzlich zur pädagogischen Fachkraft gemäß Abs. 3 mindestens eine Helferin oder ein Helfer für mindestens die Hälfte der Öffnungszeit pro Gruppe, mindestens aber im Beschäftigungsausmaß von 20 Wochenstunden, einzusetzen; für jede weitere Gruppe sowie jede Gruppe in mehrgruppigen Horten ist zusätzlich zur pädagogischen Fachkraft gemäß Abs. 3 mindestens eine Helferin oder ein Helfer im Beschäftigungsausmaß von mindestens 10 Wochenstunden einzusetzen. Werden in einer ganztägig geführten alterserweiterten Kindergartengruppe sowohl Kinder unter drei Jahren als auch Kinder im Volksschulalter betreut, ist die Helferin oder der Helfer zu etwa gleichen Teilen vormittags und nachmittags einzusetzen.
-(5) In Kinderkrippengruppen ist zusätzlich zur pädagogischen Fachkraft gemäß Abs. 3 mindestens eine Helferin oder ein Helfer für die gesamte Kernzeit gemäß § 17 Abs. 4 einzusetzen.
-(6) In Integrationsgruppen ist grundsätzlich zusätzlich zur pädagogischen Fachkraft gemäß Abs. 3 mindestens eine Helferin oder ein Helfer pro Gruppe einzusetzen; wenn ein entsprechendes Gutachten der Fachberatung der Integration gemäß § 6 vorliegt, ist für die erforderliche Anzahl an Integrationsstunden eine weitere pädagogische Fachkraft einzusetzen.
-(7) In Heilpädagogischen Gruppen ist zusätzlich zur pädagogischen Fachkraft gemäß Abs. 3 mindestens eine Helferin oder ein Helfer pro Gruppe einzusetzen.
-(8) Der Personaleinsatz gemäß Abs. 3 bis 7 gilt jedenfalls für die im § 17 Abs. 2 festgelegte Öffnungszeit.
-(9) Bei Überschreitung der Gruppenhöchstzahl gemäß § 13 Abs. 3 bis 5 ist zusätzlich zu dem in diesen Bestimmungen angegebenen Personal entweder eine Tagesmutter oder ein Tagesvater gemäß § 26 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013, oder eine Helferin oder ein Helfer für die Zeit der Überschreitung einzusetzen.
-(10) (Anm.: entfallen mit LGBl. Nr. 36/2013)
-(11) Wird in der Kinderbetreuungseinrichtung Mittagessen verabreicht, ist für diese Zeit eine Helferin oder ein Helfer einzustellen; diese Verpflichtung entfällt, sofern für diese Zeit eine pädagogische Fachkraft oder eine Helferin oder ein Helfer gemäß Abs. 3 bis 6 zur Verfügung steht.
-(12) In alterserweiterten Kindergartengruppen und in Hortgruppen kann der Rechtsträger für die Lernzeiten anstatt der pädagogischen Fachkraft eine Lehrkraft mit Eignung zum Unterricht an Volksschulen, Hauptschulen oder Neuen Mittelschulen einsetzen.
-(13) Die pädagogische Betreuung der Kinder obliegt der pädagogischen Fachkraft. Außerhalb der Kernzeit gemäß § 17 Abs. 4 ist die Helferin oder der Helfer befugt die Kinder
-- 1. bei einer Wochenöffnungszeit bis einschließlich 30 Stunden 60 Minuten pro Tag,
-- 2. bei einer Wochenöffnungszeit von über 30 und weniger als 45 Stunden 120 Minuten pro Tag,
-- 3. ab einer Wochenöffnungszeit von 45 Stunden 180 Minuten pro Tag
-selbständig zu beaufsichtigen. In Kinderkrippengruppen dürfen in diesen Zeiträumen regelmäßig nicht mehr als sechs Kinder anwesend sein.
-(14) Im Falle der Abwesenheit der pädagogischen Fachkraft infolge Krankheit oder sonstiger triftiger Gründe ist die Helferin oder der Helfer auf Anordnung des Rechtsträgers befugt, für einen Zeitraum von höchstens zehn aufeinander folgenden Tagen die pädagogische Betreuung der Kinder in der betreffenden Gruppe zu übernehmen.
+(1) Der Personaleinsatz ist auf das Alter der Kinder, die Gruppengröße, die Gruppenzusammensetzung und auf die Art und den Grad des erhöhten Förderbedarfs abzustimmen und im pädagogischen Konzept gemäß § 11 darzustellen.
+(2) Der Rechtsträger hat die erforderlichen pädagogischen Fach- und Hilfskräfte und das notwendige Hauspersonal zu bestellen sowie falls erforderlich, die für Stützstunden von inklusiv geführten Gruppen erforderlichen zusätzlichen Stützkräfte gemäß § 2 Abs. 1 Z 11 oder weiteres sonstiges qualifiziertes Personal. Die pädagogischen Fach- und Hilfskräfte müssen eigenberechtigt sowie körperlich, persönlich und fachlich für die jeweilige Tätigkeit geeignet sein. Die pädagogischen Fachkräfte müssen den Anstellungserfordernissen gemäß §§ 1 und 2 des Gesetzes über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen), LGBl. Nr. 1/1998, in der jeweils geltenden Fassung, entsprechen, die pädagogischen Hilfskräfte müssen eine Ausbildung gemäß Burgenländischer Helferinnen- und Helferausbildungs-Verordnung, LGBl. Nr. 20/2018, in der jeweils geltenden Fassung, aufweisen.
+(3) In allen Kinderbildungs- und -betreuungseinrichtungen ist zumindest eine pädagogische Fachkraft pro Gruppe einzusetzen.
+(4) In eingruppigen Kindergärten, eingruppigen alterserweiterten Kindergärten sowie eingruppigen Horten ist zusätzlich zur pädagogischen Fachkraft gemäß Abs. 3 mindestens eine pädagogische Hilfskraft für mindestens die Hälfte der Öffnungszeit pro Gruppe einzusetzen. In mehrgruppigen Kindergärten und mehrgruppigen alterserweiterten Kindergärten ist für eine Gruppe zusätzlich zur pädagogischen Fachkraft gemäß Abs. 3 mindestens eine pädagogische Hilfskraft für mindestens die Hälfte der Öffnungszeit pro Gruppe, mindestens aber im Beschäftigungsausmaß von 20 Wochenstunden, einzusetzen; für jede weitere Gruppe sowie jede Gruppe in mehrgruppigen Horten ist zusätzlich zur pädagogischen Fachkraft gemäß Abs. 3 mindestens eine pädagogische Hilfskraft im Beschäftigungsausmaß von mindestens zehn Wochenstunden einzusetzen. Werden in einer ganztägig geführten alterserweiterten Kindergartengruppe sowohl Kinder unter drei Jahren als auch Kinder im Volksschulalter betreut, ist die pädagogische Hilfskraft zu etwa gleichen Teilen vormittags und nachmittags einzusetzen. Ein Betreuungsschlüssel für Kindergartengruppen und alterserweiterte Kindergartengruppen von 1 : 10 ist anzustreben.
+(5) In Kinderkrippengruppen ist zusätzlich zur pädagogischen Fachkraft gemäß Abs. 3 mindestens eine pädagogische Hilfskraft für die gesamte Kernzeit gemäß § 17 Abs. 4 einzusetzen. Ein Betreuungsschlüssel für Kinderkrippengruppen von 1 : 4 ist anzustreben.
+(6) In Gruppen, in denen auch Kinder mit erhöhtem Förderbedarf sind, sind pro Gruppe entsprechend der Anzahl der bewilligten Stützstunden gemäß § 6 zusätzlich zur pädagogischen Fachkraft mindestens eine pädagogische Hilfskraft und eine Stützkraft einzusetzen.
+(7) Der Personaleinsatz gemäß Abs. 3 bis 6 gilt jedenfalls für die gesamte Kernzeit, wobei durch den Rechtsträger die Anzahl der pädagogischen Fach- und Hilfskräfte jedenfalls so zu bemessen ist, dass die Aufsichtspflicht entsprechend wahrgenommen werden kann. In den Ferienzeiten gemäß § 16 Abs. 3 kann statt der pädagogischen Fachkraft eine pädagogische Hilfskraft eingesetzt werden.
+(8) Bei Überschreitung der Gruppenhöchstzahl gemäß § 13 Abs. 3 bis 5 ist zusätzlich zu dem in diesen Bestimmungen angegebenen Personal entweder eine Tagesmutter oder ein Tagesvater oder eine pädagogische Hilfskraft für die Zeit der Überschreitung einzusetzen, wobei durch den Rechtsträger die Anzahl der pädagogischen Hilfskräfte so zu bemessen ist, dass die Aufsichtspflicht entsprechend wahrgenommen werden kann.
+(9) Wird in der Kinderbetreuungseinrichtung Mittagessen verabreicht, ist für diese Zeit eine pädagogische Hilfskraft einzustellen; diese Verpflichtung entfällt, sofern für diese Zeit eine pädagogische Fachkraft oder eine pädagogische Hilfskraft gemäß Abs. 3 bis 6 zur Verfügung steht.
+(10) In alterserweiterten Kindergartengruppen kann der Rechtsträger für die Lernzeiten zusätzlich zur pädagogischen Fachkraft eine Lehrkraft mit Eignung zum Unterricht an Volksschulen oder Mittelschulen einsetzen, in Hortgruppen kann der Rechtsträger für die Lernzeiten anstatt der pädagogischen Fachkraft eine Lehrkraft mit Eignung zum Unterricht an Volksschulen oder Mittelschulen einsetzen.
+(11) Die pädagogische Betreuung der Kinder obliegt der pädagogischen Fachkraft. Außerhalb der Kernzeit gemäß § 17 Abs. 4 ist die pädagogische Hilfskraft befugt, die Kinder selbständig zu beaufsichtigen. In Kinderkrippengruppen dürfen in diesen Zeiträumen regelmäßig nicht mehr als sechs Kinder anwesend sein. In diesen Fällen ist durch den Rechtsträger die Anzahl der pädagogischen Hilfskräfte so zu bemessen, dass die Aufsichtspflicht entsprechend wahrgenommen werden kann.
+(12) Im Falle der Abwesenheit der pädagogischen Fachkraft infolge Krankheit oder sonstiger triftiger Gründe ist die pädagogische Hilfskraft auf Anordnung des Rechtsträgers befugt, für einen Zeitraum von höchstens zwölf aufeinander folgenden Tagen die pädagogische Betreuung der Kinder in der betreffenden Gruppe zu übernehmen. In diesen Fällen ist durch den Rechtsträger die Anzahl der pädagogischen Hilfskräfte so zu bemessen, dass die Aufsichtspflicht entsprechend wahrgenommen werden kann.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"LBG40017825","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
@@ -288,31 +294,31 @@ Die Sachgebiete sind aufgrund eines Vergleichs zwischen der Ausbildung nach der 
 (13) Die Bestimmungen des Burgenländischen EU-Berufsanerkennungsrahmengesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sind anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40016022","since":"2013-12-01","amended_by":"LGBl. Nr. 1/2014"} -->
+<!-- {"label":"§ 15","id":"LBG40021473","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 15**
 **Betreuung durch Tagesmütter oder Tagesväter**
-Wenn eine Kinderbetreuung wegen einer zu geringen Kinderzahl von bis zu vier Kindern in den gemäß § 16 Abs. 3 festgelegten Ferien nicht stattfinden kann, so kann für diese Kinder eine Betreuung durch eine Tagesmutter oder einen Tagesvater gemäß § 26 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013, in den Räumen der jeweiligen Kinderbetreuungseinrichtung erfolgen. Die Tagesmutter oder der Tagesvater hat dabei mit dem Personal der Kinderbetreuungseinrichtung zusammenzuarbeiten.
+Wenn eine Kinderbetreuung wegen einer zu geringen Kinderzahl von bis zu vier Kindern in den gemäß § 16 Abs. 3 festgelegten Ferien nicht stattfinden kann, so kann für diese Kinder eine Betreuung durch eine Tagesmutter oder einen Tagesvater gemäß § 26 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013, in den Räumen der jeweiligen Kinderbildungs- und -betreuungseinrichtung erfolgen. Die Tagesmutter oder der Tagesvater hat dabei mit dem Personal der Kinderbildungs- und -betreuungseinrichtung zusammenzuarbeiten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40009026","since":"2009-01-01"} -->
+<!-- {"label":"§ 16","id":"LBG40021474","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 16**
-**Arbeitsjahr und Ferien**
-(1) Das Arbeitsjahr ganzjährig geführter Kinderbetreuungseinrichtungen beginnt grundsätzlich jeweils am ersten Montag im September und dauert bis zum Beginn des nächsten Arbeitsjahres.
-(2) Die Kinderbetreuungseinrichtungen sind an Sonntagen, an gesetzlichen Feiertagen sowie am 24. Dezember und am 31. Dezember geschlossen zu halten.
-(3) Der Beginn eines Arbeitsjahres, die Hauptferien sowie die Weihnachts-, Oster- und Pfingstferien sind unter Berücksichtigung der jeweiligen örtlichen Bedürfnisse vom Rechtsträger festzulegen. Überdies kann der Rechtsträger nach Bedarf festlegen, eine Woche zwischen den zwei Schulhalbjahren (Semesterferien) geschlossen zu halten. Die Hauptferien dauern ununterbrochen vier Wochen. Der Rechtsträger darf auch entsprechend dem Bedarf der Eltern längere oder kürzere Hauptferien festsetzen oder von der Festsetzung von Hauptferien absehen.
+**Kindergartenjahr und Ferien**
+(1) Das Kindergartenjahr beginnt jeweils am ersten Montag im September und dauert bis zum Beginn des nächsten Kindergartenjahres.
+(2) Die Kinderbildungs- und -betreuungseinrichtungen sind an Sonntagen, an gesetzlichen Feiertagen sowie am 24. Dezember und am 31. Dezember geschlossen zu halten.
+(3) Die Semesterferien, die Hauptferien, die Herbstferien sowie die Weihnachts-, Oster- und Pfingstferien im Sinne des § 2 Abs. 4 Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. Nr. I 49/2019, sind unter Berücksichtigung der jeweiligen örtlichen Bedürfnisse und entsprechend dem nachweislichen Bedarf der Eltern vom Rechtsträger festzulegen. Die Hauptferien dauern grundsätzlich ununterbrochen zwei Wochen. Der Rechtsträger hat jedoch entsprechend dem Bedarf der Eltern kürzere Ferienzeiten festzusetzen oder von der Festsetzung dieser, bis auf jene Tage gemäß Abs. 2, abzusehen sobald dem Rechtsträger zumindest für vier Kinder bis zur Beendigung der Schulpflicht mit Hauptwohnsitz im Gemeindegebiet bis zu einem seitens des Rechtsträgers für jedes Kindergartenjahr festgelegten Termin ein konkreter, nachweislicher Bedarf bekanntgeben wird. VIF-konforme Öffnungszeiten gemäß § 2 Abs. 1 Z 15 sind anzustreben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40014555","since":"2013-09-01","amended_by":"LGBl. Nr. 36/2013"} -->
+<!-- {"label":"§ 17","id":"LBG40021475","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 17**
 **Öffnungszeiten**
-(1) Die Wochenöffnungszeit von Kinderbetreuungseinrichtungen hat mindestens 20 Stunden (Horte mit vier Tagen Wochenöffnungszeit mindestens 16 Stunden) zu betragen.
-(2) Die Tagesöffnungszeit von Kinderkrippen- und Kindergartengruppen muss mindestens von 8 Uhr bis 12 Uhr und von Hortgruppen mindestens von 12 Uhr bis 16 Uhr festgesetzt sein. Eine andere, mindestens gleich lange Öffnungszeit ist zulässig.
-(3) Ob Gruppen einer Kinderbetreuungseinrichtung länger als die Tagesöffnungszeit gemäß Abs. 2 geöffnet sind, entscheidet der Rechtsträger auf Grundlage der Bedarfserhebung und des Entwicklungskonzepts der Standortgemeinde (§ 5).
-(4) Für jede Gruppe einer Kinderbetreuungseinrichtung, die länger als die Tagesöffnungszeit gemäß Abs. 2 geöffnet hat, darf der Rechtsträger die Öffnungszeit in eine Kernzeit und Randzeiten für Frühdienst und/oder Spätdienst unterteilen.
-(5) Im Übrigen hat der Rechtsträger bei der Festlegung der Öffnungszeiten (einschließlich des Mittagessens) auf die Bedürfnisse der Kinder und deren Eltern sowie auf die Dienstzeit des Personals Bedacht zu nehmen.
+(1) Die Wochenöffnungszeit von Kinderbildungs- und -betreuungseinrichtungen hat unter Berücksichtigung der jeweiligen örtlichen Bedürfnisse und entsprechend dem Bedarf der Eltern mindestens 20 Stunden (Horte mit vier Tagen Wochenöffnungszeit mindestens 16 Stunden) und maximal 60 Stunden zu betragen. Die Wochenöffnungszeit ist für die jeweilige Kinderbildungs- und -betreuungseinrichtung jedenfalls dann zu verlängern, sobald im Gemeindegebiet zumindest für vier Kinder derselben Altersklasse im Sinne des § 2 Abs. 1 Z 2 und 3 bis zu einem seitens des Rechtsträgers für jedes Kindergartenjahr festgelegten Termin ein nachweislicher Bedarf von den Eltern bekanntgeben wird.
+(2) Die Tagesöffnungszeit von Kinderkrippen-, Kindergartengruppen und alterserweiterten Kindergartengruppen muss mindestens von 8 Uhr bis 12 Uhr und von Hortgruppen mindestens von 12 Uhr bis 16 Uhr festgesetzt sein.
+(3) Ob Gruppen einer Kinderbildungs- und -betreuungseinrichtung länger als die Tagesöffnungszeit gemäß Abs. 2 geöffnet sind, entscheidet der Rechtsträger auf Grundlage der Bedarfserhebung und des Entwicklungskonzepts der Standortgemeinde (§ 5). Die Tagesöffnungszeit gemäß Abs. 2 ist für die jeweilige Kinderbildungs- und -betreuungseinrichtung jedenfalls dann zu verlängern, sobald im Gemeindegebiet zumindest für vier Kinder derselben Altersklasse im Sinne des § 2 Abs. 1 Z 2 und 3 bis zu einem seitens des Rechtsträgers für jedes Kindergartenjahr festgelegten Termin ein nachweislicher Bedarf von den Eltern bekanntgeben wird.
+(4) Für jede Gruppe einer Kinderbildungs- und -betreuungseinrichtung, die länger als die Tagesöffnungszeit gemäß Abs. 2 geöffnet hat, hat der Rechtsträger die Öffnungszeit in eine Kernzeit und Randzeiten für Frühdienst und/oder Spätdienst gemäß § 2 Abs. 1 Z 16 zu unterteilen. Die Kernzeit hat jedenfalls von 8 Uhr bis 12 Uhr festgesetzt zu werden, bei einer Tagesöffnungszeit über 15 Uhr hinausgehend von 8 Uhr bis 15 Uhr. Randzeiten sind jene Zeiten, in denen die Kinderbildungs- und -betreuungseinrichtung außerhalb der Kernzeiten betrieben wird.
+(5) Im Übrigen hat der Rechtsträger bei der Festlegung der Öffnungszeiten (einschließlich des Mittagessens) auf die Bedürfnisse der Kinder und der Eltern, insbesondere wegen Berufstätigkeit, sowie auf die Dienstzeit des Personals Bedacht zu nehmen. VIF-konforme Öffnungszeiten gemäß § 2 Abs. 1 Z 15 sind anzustreben.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG40014556","since":"2013-09-01","amended_by":"LGBl. Nr. 36/2013"} -->
@@ -323,41 +329,43 @@ Wenn eine Kinderbetreuung wegen einer zu geringen Kinderzahl von bis zu vier Kin
 (2) Alle Gruppen einer Kinderbetreuungseinrichtung werden durch eine pädagogische Fachkraft gemeinsam geleitet, die vom Rechtsträger bestellt wird. Ihr obliegt die pädagogische und administrative Leitung der Kinderbetreuungseinrichtung. Die Leitung mehrerer Kinderbetreuungseinrichtungen desselben Rechtsträgers durch eine pädagogische Fachkraft ist zulässig.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40014557","since":"2013-09-01","amended_by":"LGBl. Nr. 36/2013"} -->
+<!-- {"label":"§ 19","id":"LBG40021476","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 19**
 **Örtliche Lage, bauliche Gestaltung und Einrichtung**
-(1) Die Gebäude, Räume und sonstigen Liegenschaften, die für eine Kinderbetreuungseinrichtung verwendet werden, haben bezüglich ihrer örtlichen Lage, ihrer baulichen Gestaltung und ihrer Einrichtung den Grundsätzen der Pädagogik und Hygiene sowie den Erfordernissen der Sicherheit zu entsprechen.
-(2) Die Liegenschaft hat unter Berücksichtigung der örtlichen Verhältnisse so groß zu sein, dass für Kindergärten und Horte mindestens 500 m² sowie für Kinderkrippen mindestens 400 m² pro Gruppe zur Verfügung stehen. Es müssen pro Kind mindestens 14 m² an Außenspielfläche vorhanden sein. In die Liegenschaft können auch geeignete Grundflächen, die sich in unmittelbarer Nähe zum Gebäude der Kinderbetreuungseinrichtung befinden, miteinbezogen werden. In durch örtliche oder sachliche Verhältnisse begründeten Fällen kann die Landesregierung über Ansuchen Ausnahmen von den Mindestflächenvoraussetzungen bewilligen, sofern die Grundsätze der Sicherheit und Pädagogik trotzdem gewährleistet sind.
-(3) In jeder Kinderbetreuungseinrichtung sind für jede Gruppe ein Gruppenraum und die erforderlichen Nebenräume einzurichten. Jede Kinderbetreuungseinrichtung ist mit den zur Erfüllung ihrer Aufgabe erforderlichen Bildungsmitteln sowie mit einer geeigneten Außenspielfläche auszustatten. Als staatliche Symbole sind zumindest in jedem Gruppenraum ein Kreuz sowie das Bundes- und Landeswappen und in jeder Kinderbetreuungseinrichtung ein Bild des Bundespräsidenten anzubringen.
+(1) Die Gebäude, Räume und sonstigen Liegenschaften, die für eine Kinderbildungs- und -betreuungseinrichtung verwendet werden, haben bezüglich ihrer örtlichen Lage, ihrer baulichen Gestaltung und ihrer Einrichtung den Grundsätzen der Pädagogik und Hygiene sowie den Erfordernissen der Sicherheit zu entsprechen.
+(2) Die Liegenschaft hat unter Berücksichtigung der örtlichen Verhältnisse so groß zu sein, dass für Kindergärten und Horte mindestens 500 m² sowie für Kinderkrippen mindestens 400 m² pro Gruppe zur Verfügung stehen. Es müssen pro Kind mindestens 14 m² an Außenspielfläche vorhanden sein. In die Liegenschaft können auch geeignete Grundflächen, die sich in unmittelbarer Nähe zum Gebäude der Kinderbildungs- und -betreuungseinrichtung befinden, miteinbezogen werden. In durch örtliche oder sachliche Verhältnisse begründeten Fällen kann die Landesregierung über Ansuchen Ausnahmen von den Mindestflächenvoraussetzungen bewilligen, sofern die Grundsätze der Sicherheit und Pädagogik trotzdem gewährleistet sind.
+(3) In jeder Kinderbildungs- und -betreuungseinrichtung sind für jede Gruppe ein Gruppenraum und die erforderlichen Nebenräume einzurichten. Jede Kinderbildungs- und -betreuungseinrichtung ist mit den zur Erfüllung ihrer Aufgabe erforderlichen Bildungsmitteln sowie mit einer geeigneten Außenspielfläche auszustatten. Als staatliche Symbole sind zumindest in jedem Gruppenraum ein Kreuz sowie das Bundes- und Landeswappen und in jeder Kinderbildungs- und -betreuungseinrichtung ein Bild des Bundespräsidenten anzubringen.
 (4) Die Landesregierung hat durch Verordnung das Nähere über die bauliche Gestaltung, die Größe, die Belichtung, die Lüftung, die Beheizung und die Einrichtung der Gebäude, Räume und sonstigen Liegenschaften zu regeln.
-(5) Die Gebäude, Räume und sonstigen Liegenschaften, die für eine Kinderbetreuungseinrichtung verwendet werden, dürfen inner- und außerhalb der Öffnungszeit für andere Zwecke verwendet werden, wenn dadurch der ordnungsgemäße Betrieb der Kinderbetreuungseinrichtung, insbesondere nach den Grundsätzen der Pädagogik und Hygiene sowie den Erfordernissen der Sicherheit nicht beeinträchtigt wird. Die Verwendung für andere Zwecke innerhalb der Öffnungszeit bedarf der Zustimmung des Rechtsträgers und der Landesregierung; die Verwendung für andere Zwecke außerhalb der Öffnungszeit bedarf der Zustimmung des Rechtsträgers. Diese Einschränkungen der Mitverwendung gelten jedoch nicht in Katastrophenfällen.
+(5) Die Gebäude, Räume und sonstigen Liegenschaften, die für eine Kinderbildungs- und -betreuungseinrichtung verwendet werden, dürfen inner- und außerhalb der Öffnungszeit für andere Zwecke verwendet werden, wenn dadurch der ordnungsgemäße Betrieb der Kinderbildungs- und -betreuungseinrichtung , insbesondere nach den Grundsätzen der Pädagogik und Hygiene sowie den Erfordernissen der Sicherheit nicht beeinträchtigt wird. Die Verwendung für andere Zwecke innerhalb der Öffnungszeit bedarf der Zustimmung des Rechtsträgers und der Landesregierung; die Verwendung für andere Zwecke außerhalb der Öffnungszeit bedarf der Zustimmung des Rechtsträgers. Diese Einschränkungen der Mitverwendung gelten jedoch nicht in Katastrophenfällen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40014558","since":"2013-09-01","amended_by":"LGBl. Nr. 36/2013"} -->
+<!-- {"label":"§ 20","id":"LBG40021477","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 20**
 **Errichtung, Stilllegung und Auflassung**
-(1) Die Errichtung einer Kinderbetreuungseinrichtung ist zulässig, wenn
+(1) Die Errichtung einer Kinderbildungs- und -betreuungseinrichtung ist zulässig, wenn
 - 1. der Rechtsträger oder sein vertretungsbefugtes Organ entweder die österreichische Staatsbürgerschaft oder die Staatsbürgerschaft eines Staates, dessen Angehörigen Österreich auf Grund von Staatsverträgen im Rahmen der Europäischen Integration dieselben Rechte zu gewähren hat wie Inländerinnen oder Inländern, besitzt,
-- 2. die pädagogischen, personellen und räumlichen Voraussetzungen für eine diesem Landesgesetz entsprechende Führung der Kinderbetreuungseinrichtung vorliegen und
-- 3. zu erwarten ist, dass die Kinderbetreuungseinrichtung von der im § 13 festgelegten Mindestzahl an Kindern ständig und regelmäßig besucht werden wird.
-(2) Eine Kinderbetreuungseinrichtung kann stillgelegt werden, wenn die Kinderzahl soweit zurückgeht, dass dem Rechtsträger der Weiterbetrieb wirtschaftlich nicht zugemutet werden kann. Sie ist stillzulegen, wenn
+- 2. die pädagogischen, personellen und räumlichen Voraussetzungen für eine diesem Landesgesetz entsprechende Führung der Kinderbildungs- und -betreuungseinrichtung vorliegen und
+- 3. zu erwarten ist, dass die Kinderbildungs- und -betreuungseinrichtung von der im § 13 festgelegten Mindestzahl an Kindern ständig und regelmäßig besucht werden wird.
+(2) Eine Kinderbildungs- und -betreuungseinrichtung kann stillgelegt werden, wenn die Kinderzahl soweit zurückgeht, dass dem Rechtsträger der Weiterbetrieb wirtschaftlich nicht zugemutet werden kann. Dies liegt dann vor, wenn die Mindestkinderanzahl im Sinne des § 13 Abs. 1 in drei aufeinanderfolgenden Kindergartenjahren dauerhaft unterschritten wurde und der Weiterbetrieb in keinem vertretbaren Verhältnis zu den Aufwendungen des Rechtsträgers steht. Dies liegt beispielsweise dann vor, wenn die notwendigen Investitionen zur Gewährleistung einer pädagogisch und fachlich qualitativ hochwertigen Bildungsarbeit unter Fortführung des Standortes in der bestehenden Form das hierfür zur Verfügung stehende Budget des Rechtsträgers in aus wirtschaftlicher Sicht unzumutbarer Höhe überschreiten würde. Sie ist stillzulegen, wenn
 - 1. das für einen ordnungsgemäßen Betrieb erforderliche Personal nicht zur Verfügung steht oder
 - 2. die Bau- und Einrichtungsvorschriften nicht mehr erfüllt werden können.
-(3) Eine Kinderbetreuungseinrichtung ist aufzulassen, wenn eine der im Abs. 1 festgesetzten Voraussetzungen auf Dauer weggefallen ist. Eine Kinderbetreuungseinrichtung, die über einen zusammenhängenden Zeitraum von mehr als fünf Jahren stillgelegt ist, gilt als aufgelassen.
-(4) Der Rechtsträger hat seine Absicht, eine Kinderbetreuungseinrichtung zu errichten, stillzulegen oder aufzulassen oder nach einer Stilllegung den Betrieb wieder aufzunehmen, der Landesregierung rechtzeitig vorher schriftlich anzuzeigen. Die Anzeige hat eine Begründung der vorgesehenen Maßnahme und eine darauf Bezug nehmende Stellungnahme der Standortgemeinde zu enthalten. Der Errichtungsanzeige sind Nachweise für das Vorliegen der Voraussetzungen gemäß Abs. 1 anzuschließen.
-(5) Die Landesregierung hat die Errichtung einer Kinderbetreuungseinrichtung zu untersagen, wenn die Voraussetzungen für die Errichtung nicht vorliegen. Vom Erfordernis des Abs. 1 Z 1 kann die Landesregierung Nachsicht erteilen, wenn keine nachteiligen Auswirkungen auf die Führung der Kinderbetreuungseinrichtung zu erwarten sind.
-(6) Kommt der Rechtsträger seiner Verpflichtung zur Stilllegung oder Auflassung der Kinderbetreuungseinrichtung nicht unverzüglich nach, hat die Landesregierung die Stilllegung oder Auflassung mit Bescheid zu verfügen.
+Wenn der Zeitraum der Stilllegung fünf Jahre überschreitet, gilt die Kinderbildungs- und -betreuungseinrichtung als aufgelassen.
+(3) Eine Kinderbildungs- und -betreuungseinrichtung ist aufzulassen, wenn eine der im Abs. 1 festgesetzten Voraussetzungen auf Dauer weggefallen ist. Eine Kinderbildungs- und -betreuungseinrichtung, die über einen zusammenhängenden Zeitraum von mehr als fünf Jahren stillgelegt ist, gilt als aufgelassen.
+(4) Der Rechtsträger hat seine Absicht, eine Kinderbildungs- und -betreuungseinrichtung zu errichten, stillzulegen oder aufzulassen oder nach einer Stilllegung den Betrieb wieder aufzunehmen, der Landesregierung rechtzeitig vorher schriftlich anzuzeigen. Die Anzeige hat eine Begründung der vorgesehenen Maßnahme und eine darauf Bezug nehmende Stellungnahme der Standortgemeinde zu enthalten. Der Errichtungsanzeige sind Nachweise für das Vorliegen der Voraussetzungen gemäß Abs. 1 anzuschließen.
+(5) Die Landesregierung hat die Errichtung einer Kinderbildungs- und -betreuungseinrichtung zu untersagen, wenn die Voraussetzungen für die Errichtung nicht vorliegen. Vom Erfordernis des Abs. 1 Z 1 kann die Landesregierung Nachsicht erteilen, wenn keine nachteiligen Auswirkungen auf die Führung der Kinderbildungs- und -betreuungseinrichtung zu erwarten sind.
+(6) Kommt der Rechtsträger seiner Verpflichtung zur Stilllegung oder Auflassung der Kinderbildungs- und -betreuungseinrichtung nicht unverzüglich nach, hat die Landesregierung die Stilllegung oder Auflassung mit Bescheid zu verfügen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40015623","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 21","id":"LBG40021478","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 21**
 **Inbetriebnahme**
-(1) Die Errichtung, Erweiterung oder bauliche Umgestaltung einer Kinderbetreuungseinrichtung sowie die Verwendung von Gebäuden, einzelner Räume, Liegenschaften oder Liegenschaftsteile für Zwecke einer Kinderbetreuungseinrichtung bedarf - unbeschadet der baurechtlichen Vorschriften - der Bewilligung der Landesregierung. Der Rechtsträger hat der Landesregierung die Fertigstellung unter Bekanntgabe der zum Besuch der Kinderbetreuungseinrichtung gemeldeten Kinder vor Inbetriebnahme rechtzeitig anzuzeigen und zu erklären, dass die Kinderbetreuungseinrichtung entsprechend der Bewilligung betrieben wird. Der Anzeige ist ein Schlussüberprüfungsprotokoll einer gewerberechtlich oder nach dem Ziviltechnikergesetz befugten Fachkraft, einer bzw. eines gerichtlich oder von der Gemeinde beeideten Bausachverständigen oder einer bzw. eines Amtssachverständigen, die bzw. der an der Ausführung der baulichen Maßnahme nicht beteiligt gewesen sein darf, anzuschließen, in dem diese bzw. dieser die bewilligungsgemäße Ausführung bestätigt.
+(1) Die Errichtung, Erweiterung oder bauliche Umgestaltung einer Kinderbildungs- und -betreuungseinrichtung sowie die Verwendung von Gebäuden, einzelner Räume, Liegenschaften oder Liegenschaftsteile für Zwecke einer Kinderbildungs- und -betreuungseinrichtung bedarf - unbeschadet der baurechtlichen Vorschriften - der Bewilligung der Landesregierung. Der Rechtsträger hat der Landesregierung die Fertigstellung unter Bekanntgabe der zum Besuch der Kinderbildungs- und -betreuungseinrichtung gemeldeten Kinder vor Inbetriebnahme rechtzeitig anzuzeigen und zu erklären, dass die Kinderbildungs- und -betreuungseinrichtung entsprechend der Bewilligung betrieben wird. Der Anzeige ist ein Schlussüberprüfungsprotokoll einer gewerberechtlich oder nach dem Ziviltechnikergesetz befugten Fachkraft, einer bzw. eines gerichtlich oder von der Gemeinde beeideten Bausachverständigen oder einer bzw. eines Amtssachverständigen, die bzw. der an der Ausführung der baulichen Maßnahme nicht beteiligt gewesen sein darf, anzuschließen, in dem diese bzw. dieser die bewilligungsgemäße Ausführung bestätigt.
 (2) (Anm.: entfallen mit LGBl. Nr. 36/2013)
-(3) Ergibt sich nach Aufnahme des Betriebs einer Kinderbetreuungseinrichtung, dass trotz Einhaltung der in der Bewilligung vorgeschriebenen Auflagen gegen die Verwendung der Gebäude, einzelner Räume oder sonstiger Liegenschaften Bedenken nach diesem Landesgesetz bestehen, ist die Vorschreibung zusätzlicher erforderlicher Auflagen zulässig. Die Vorschreibung zusätzlicher Auflagen ist auch zulässig, wenn in einem bestehenden Kindergarten eine alterserweiterte Gruppe errichtet wird.
+(3) Ergibt sich nach Aufnahme des Betriebs einer Kinderbildungs- und -betreuungseinrichtung , dass trotz Einhaltung der in der Bewilligung vorgeschriebenen Auflagen gegen die Verwendung der Gebäude, einzelner Räume oder sonstiger Liegenschaften Bedenken nach diesem Landesgesetz bestehen, ist die Vorschreibung zusätzlicher erforderlicher Auflagen zulässig. Die Vorschreibung zusätzlicher Auflagen ist auch zulässig, wenn in einem bestehenden Kindergarten eine alterserweiterte Gruppe errichtet wird.
+(4) Die Landesregierung kann die Bewilligung gemäß Abs. 1 auf eine bestimmte Zeitdauer beschränken, wenn nachweislich berücksichtigungswürdige Gründe vorliegen (Provisorium). Der Rechtsträger hat zeitgerecht, jedoch jedenfalls zumindest drei Monate vor Ablauf der befristeten Bewilligung der Landesregierung ein Konzept für die Zeit nach dem Provisorium vorzulegen, aufgrund dessen die Landesregierung mittels Bescheid im Bedarfsfall eine Verlängerung der befristeten Bewilligung verfügen kann. Nach endgültigem Auslaufen der befristeten Bewilligung und Nichtvorlage eines entsprechenden Konzepts seitens des Rechtsträgers gilt § 20 Abs. 5 sinngemäß.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG40009032","since":"2009-01-01"} -->
@@ -371,149 +379,130 @@ Wenn eine Kinderbetreuung wegen einer zu geringen Kinderzahl von bis zu vier Kin
 (5) Die Landesregierung kann aber an Stelle der Aufhebung der Bewilligung mit Bescheid Auflagen oder Bedingungen für die Durchführung der Sonderform oder des Pilotprojekts vorschreiben, soweit dadurch die festgestellten Aufhebungsgründe entfallen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40009033","since":"2009-01-01"} -->
+<!-- {"label":"§ 23","id":"LBG40021479","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **3. Abschnitt**
-**Besuch einer Kinderbetreuungseinrichtung**
+**Besuch einer Kinderbildungs- und -betreuungseinrichtung**
 **§ 23**
 **Aufnahme und Widerruf der Aufnahme**
-(1) Für die Aufnahme in eine Kinderbetreuungseinrichtung ist eine Anmeldung des Kindes durch die Eltern beim Rechtsträger erforderlich, wobei der Rechtsträger in einer schriftlichen Vereinbarung gegenseitige Rechte und Pflichten festlegen kann. Es dürfen nur Kinder nach Maßgabe des vorhandenen Raums aufgenommen werden, wobei für ein Kind mindestens 2 m² Bodenfläche des Gruppenraums zu rechnen sind. Können nicht alle für den Besuch in der Kindergartengruppe angemeldeten Kinder aufgenommen werden, sind in erster Linie jene Kinder aufzunehmen, die im Gebiet, für das die Kinderbetreuungseinrichtung eingerichtet ist, ihren Hauptwohnsitz haben und die altersmäßig dem Schuleintritt am nächsten sind.
-(2) Bei der ersten Anmeldung des Kindes für den Besuch der Kinderbetreuungseinrichtung ist der Nachweis der gesundheitlichen Unbedenklichkeit des Kindes durch ärztliche Bescheinigung zu erbringen.
+(1) Für die Aufnahme in eine Kinderbildungs- und -betreuungseinrichtung ist eine Anmeldung des Kindes durch die Eltern beim Rechtsträger erforderlich, wobei der Rechtsträger in einer schriftlichen Vereinbarung gegenseitige Rechte und Pflichten festlegen kann. Es dürfen nur Kinder nach Maßgabe des vorhandenen Raums aufgenommen werden, wobei für ein Kind mindestens 2 m² Bodenfläche des Gruppenraums zu rechnen sind. Können nicht alle für den Besuch in der Kindergartengruppe angemeldeten Kinder aufgenommen werden, sind in erster Linie jene Kinder aufzunehmen, die im Gebiet, für das die Kinderbildungs- und -betreuungseinrichtung eingerichtet ist, ihren Hauptwohnsitz haben und die altersmäßig dem Schuleintritt am nächsten sind.
+(2) Bei der ersten Anmeldung des Kindes für den Besuch der Kinderbildungs- und -betreuungseinrichtung ist der Nachweis der gesundheitlichen Unbedenklichkeit des Kindes durch ärztliche Bescheinigung zu erbringen.
 (3) Der Rechtsträger darf die Aufnahme eines Kindes nur widerrufen, wenn
-- 1. die Eltern für die Begleitung zu und von der Kinderbetreuungseinrichtung (Kinderkrippe oder Kindergarten) wiederholt nicht sorgen, Infektionskrankheiten in der Familie verschweigen oder eine ihnen sonstige obliegende Verpflichtung trotz vorheriger schriftlicher Mahnung nicht erfüllen oder
-- 2. nachweislich eine andere Form der Bildung, Erziehung, Betreuung und Pflege den Bedürfnissen des Kindes besser gerecht wird. Ein solcher Widerruf darf nur auf Antrag der Leitung der Kinderbetreuungseinrichtung und nur in begründeten Ausnahmefällen nach Anhörung der Eltern, der gruppenführenden pädagogischen Fachkraft und gegebenenfalls der Vertreterin oder des Vertreters der Fachberatung für Integration gemäß § 6, die oder der das Kind vorher betreut hat, nach Einholung entsprechender Gutachten eines von der Landesregierung zur Ausübung der pädagogischen Aufsicht betrauten Organs, einer Amtsärztin oder eines Amtsarztes und einer Kinderpsychologin oder eines Kinderpsychologen erfolgen.
-(4) Im Übrigen kann der Rechtsträger unter Bedachtnahme auf die Bestimmungen dieses Gesetzes über Kinderbetreuungseinrichtungen für den Betrieb der Kinderbetreuungseinrichtung nähere Bestimmungen in einer Kinderbetreuungseinrichtungsordnung treffen. Die Kinderbetreuungseinrichtungsordnung ist den Eltern bei der Anmeldung der Kinder für den Besuch der Kinderbetreuungseinrichtung zur Kenntnis zu bringen. Die Eltern sind verpflichtet sich gemäß der Kinderbetreuungseinrichtungsordnung zu verhalten.
+- 1. die Eltern für die Begleitung zu und von der Kinderbildungs- und -betreuungseinrichtung (Kinderkrippe oder Kindergarten) wiederholt nicht sorgen, Infektionskrankheiten in der Familie verschweigen oder eine ihnen sonstige obliegende Verpflichtung trotz vorheriger schriftlicher Mahnung nicht erfüllen oder
+- 2. nachweislich eine andere Form der Bildung, Erziehung, Betreuung und Pflege den Bedürfnissen des Kindes besser gerecht wird. Ein solcher Widerruf darf nur auf Antrag der Leitung der Kinderbildungs- und -betreuungseinrichtung und nur in begründeten Ausnahmefällen nach Anhörung der Eltern, der gruppenführenden pädagogischen Fachkraft und gegebenenfalls der Vertreterin oder des Vertreters der Fachberatung für Integration gemäß § 6, die oder der das Kind vorher betreut hat, nach Einholung entsprechender Gutachten eines von der Landesregierung zur Ausübung der pädagogischen Aufsicht betrauten Organs, einer Amtsärztin oder eines Amtsarztes und einer Kinderpsychologin oder eines Kinderpsychologen erfolgen.
+(4) Im Übrigen kann der Rechtsträger unter Bedachtnahme auf die Bestimmungen dieses Gesetzes über Kinderbildungs- und -betreuungseinrichtungen für den Betrieb der Kinderbetreuungseinrichtung nähere Bestimmungen in einer Kinderbetreuungseinrichtungsordnung treffen. Die Kinderbetreuungseinrichtungsordnung ist den Eltern bei der Anmeldung der Kinder für den Besuch der Kinderbetreuungseinrichtung zur Kenntnis zu bringen. Die Eltern sind verpflichtet sich gemäß der Kinderbetreuungseinrichtungsordnung zu verhalten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40020687","since":"2019-09-01","amended_by":"LGBl. Nr. 14/2019"} -->
+<!-- {"label":"§ 24","id":"LBG40021480","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 24**
 **Aufenthaltsdauer und Besuchspflicht**
-(1) Der Rechtsträger hat mit den Eltern zu vereinbaren, dass ihr Kind insgesamt mindestens fünf Wochen pro Arbeitsjahr, davon mindestens zwei Wochen durchgehend, außerhalb der Kinderbetreuungseinrichtung verbringt.
-(2) Die Leitung der Kinderbetreuungseinrichtung hat für jedes Kind Aufzeichnungen über die An- und Abwesenheit in der oder von der Kinderbetreuungseinrichtung zu führen.
-(3) Mit Ausnahme der Fälle der Besuchspflicht ist die Inanspruchnahme einer Kinderbetreuungseinrichtung freiwillig.
+(1) Der Rechtsträger hat mit den Eltern zu vereinbaren, dass ihr Kind insgesamt mindestens zwei Wochen pro Kindergartenjahr außerhalb der Kinderbildungs- und -betreuungseinrichtung verbringt.
+(2) Die Leitung der Kinderbildungs- und -betreuungseinrichtung hat für jedes Kind Aufzeichnungen über die An- und Abwesenheit in der oder von der Kinderbildungs- und -betreuungseinrichtung zu führen.
+(3) Mit Ausnahme der Fälle der Besuchspflicht ist die Inanspruchnahme einer Kinderbildungs- und -betreuungseinrichtung freiwillig.
 (4) Zum Besuch von Kinderbetreuungseinrichtungen sind jene Kinder mit Hauptwohnsitz im Burgenland verpflichtet, die vor dem 1. September des jeweiligen Jahres das 5. Lebensjahr vollendet haben und im Folgejahr schulpflichtig werden.
-(5) Die jeweilige Gemeinde hat die der Besuchspflicht unterliegenden Kinder zu ermitteln, ein Verzeichnis der in ihrem Gebiet wohnenden besuchspflichtigen Kinder zu führen und dieses der jeweiligen Leitung der Kinderbetreuungseinrichtung zu übermitteln. Die Führung dieses Verzeichnisses unterliegt der pädagogischen Aufsicht, die im besonderen darüber zu wachen hat, dass alle besuchspflichtigen und alle gemäß Abs. 6 von der Besuchspflicht befreiten Kinder erfasst werden und die besuchspflichtigen Kinder ihre Besuchspflicht in einer Kinderbetreuungseinrichtung erfüllen.
-(6) Die besuchspflichtigen Kinder sind von ihren Eltern zur Einschreibung bei jener Kinderbetreuungseinrichtung anzumelden, die sie besuchen sollen; hiebei sind die Kinder nach Tunlichkeit persönlich vorzustellen. Im Fall, dass ein Kind eine Kinderbetreuungseinrichtung außerhalb der Gemeinde seines Wohnortes besuchen soll, ist dies den jeweiligen Gemeinden sowie der pädagogischen Aufsicht von den Eltern mitzuteilen. Von der Besuchspflicht ausgenommen sind auf Antrag der Eltern jene Kinder,
+(5) Die jeweilige Gemeinde hat die der Besuchspflicht unterliegenden Kinder zu ermitteln, ein Verzeichnis der in ihrem Gebiet wohnenden besuchspflichtigen Kinder zu führen und dieses der jeweiligen Leitung der Kinderbildungs- und -betreuungseinrichtung zu übermitteln. Die Führung dieses Verzeichnisses unterliegt der pädagogischen Aufsicht, die im besonderen darüber zu wachen hat, dass alle besuchspflichtigen und alle gemäß Abs. 6 von der Besuchspflicht befreiten Kinder erfasst werden und die besuchspflichtigen Kinder ihre Besuchspflicht in einer Kinderbildungs- und -betreuungseinrichtung erfüllen.
+(6) Die besuchspflichtigen Kinder sind von ihren Eltern zur Einschreibung bei jener Kinderbildungs- und -betreuungseinrichtung anzumelden, die sie besuchen sollen; hiebei sind die Kinder nach Tunlichkeit persönlich vorzustellen. Im Fall, dass ein Kind eine Kinderbildungs- und -betreuungseinrichtung außerhalb der Gemeinde seines Wohnortes besuchen soll, ist dies den jeweiligen Gemeinden sowie der pädagogischen Aufsicht von den Eltern mitzuteilen. Von der Besuchspflicht ausgenommen sind auf Antrag der Eltern jene Kinder,
 - 1. die vorzeitig die Schule besuchen,
 - 2. denen auf Grund einer Behinderung oder aus medizinischen Gründen oder auf Grund eines besonderen sonderpädagogischen Förderbedarfs der Besuch nicht zugemutet werden kann,
-- 3. denen auf Grund der Entfernung bzw. schwieriger Wegverhältnisse zwischen Wohnort und nächstgelegener Kinderbetreuungseinrichtung der Besuch nicht zugemutet werden kann,
+- 3. denen auf Grund der Entfernung bzw. schwieriger Wegverhältnisse zwischen Wohnort und nächstgelegener Kinderbildungs- und -betreuungseinrichtung der Besuch nicht zugemutet werden kann,
 - 4. bei denen die Verpflichtung im Rahmen der häuslichen Erziehung bzw. durch eine Tagesmutter oder einen Tagesvater erfolgt, sofern die Bildungsaufgaben und Zielsetzungen gemäß Art. 2 der Vereinbarung gemäß Art. 15a B-VG über die Einführung der halbtägig kostenlosen und verpflichtenden frühen Förderung in Kinderbetreuungseinrichtungen erfüllt werden oder
 - 5. die Übungskindergärten und Übungshorte, die einer öffentlichen Schule oder einer Privatschule mit Öffentlichkeitsrecht zum Zweck lehrplanmäßig vorgesehener Übungen eingegliedert sind, besuchen.
 (7) Ein Antrag gemäß Abs. 6 setzt voraus, dass das Kind keiner Förderung in der Bildungssprache Deutsch bedarf und dass die Erfüllung der Bildungsaufgaben und der Werteerziehung gewährleistet ist und ist bis Ende Februar vor Beginn des Arbeitsjahres gemäß § 16 bei der Bezirksverwaltungsbehörde schriftlich zu stellen und näher zu begründen. In begründeten Fällen kann der Antrag gemäß Abs. 6 auch nach Ende Februar, spätestens jedoch vor Beginn des Arbeitsjahres gemäß § 16, gestellt werden. Die Bezirksverwaltungsbehörde hat in Abwägung des Rechts des Kindes auf Bildung, der berechtigten Interessen der Eltern sowie allenfalls für das Kind verursachte Belastungen zu entscheiden, ob eine Ausnahme vorliegt. Davon hat sie die Eltern ohne unnötigen Aufschub schriftlich zu informieren. Auf schriftliches Verlangen der Eltern hat die Bezirksverwaltungsbehörde über den Antrag mit Bescheid zu entscheiden.
 (8) Über eine Information sowie einen Bescheid der Bezirksverwaltungsbehörde gemäß Abs. 7 ist die Gemeinde, in der das Kind den Hauptwohnsitz hat, zu verständigen.
-(9) Der Rechtsträger hat den verpflichtenden Besuch der Kinderbetreuungseinrichtung an mindestens vier Tagen pro Woche für mindestens 20 Stunden festzulegen.
-(10) Die Besuchspflicht gilt während des Arbeitsjahres gemäß § 16, ausgenommen sind die nach den jeweiligen landesgesetzlichen Vorschriften geregelten schulfreien Tage und Schulferien gemäß § 8 Abs. 3 und 4 Schulzeitgesetz 1985, BGBI. 71, idF BGBl. I Nr. 29/2008, eine allfällige Unbenützbarkeit des Gebäudes sowie die sonstigen im § 8 Abs. 8 leg. cit. angeführten Gründe.
+(9) Der Rechtsträger hat den verpflichtenden Besuch der Kinderbildungs- und -betreuungseinrichtung an mindestens vier Tagen pro Woche für mindestens 20 Stunden festzulegen.
+(10) Die Besuchspflicht gilt während des gesamten Kindergartenjahres mit Ausnahme der schulfreien Tage gemäß § 2 Abs. 4 Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2019.
 (11) Die Eltern jener Kinder, für die eine Besuchspflicht besteht, haben dafür Sorge zu tragen, dass ihre Kinder der Besuchspflicht nachkommen. Bei Verletzung der Besuchspflicht hat die Bezirksverwaltungsbehörde die Eltern schriftlich zur Einhaltung der Besuchspflicht aufzufordern. Wird die Besuchspflicht weiter verletzt, hat die Bezirksverwaltungsbehörde die Eltern zu einem Informationsgespräch über Sinn und Rahmenbedingungen der Besuchspflicht vorzuladen. Das Fernbleiben ist nur im Fall einer gerechtfertigten Verhinderung des Kindes zulässig und ist der Kindergartenleitung ohne Aufschub mündlich oder schriftlich unter Angabe des Grundes mitzuteilen. Eine gerechtfertigte Verhinderung liegt insbesondere bei Urlaub (max. fünf Wochen), Erkrankung des Kindes oder der Eltern sowie außergewöhnlichen Ereignissen vor.
 
-## § 24a
-<!-- {"label":"§ 24a","id":"LBG40018218","since":"2016-09-01","amended_by":"LGBl. Nr. 66/2016"} -->
-
-**§ 24a**
-**Beratungsgespräch zum halbtägigen Besuch im vorletzten Jahr vor Schulpflicht**
-(1) Die Rechtsträger von Kinderbildungs- und -betreuungseinrichtungen haben in den Kindergartenjahren 2016/2017 und 2017/2018 die Anmeldungen von Kindern, die vor dem 1. September des jeweiligen Jahres ihr viertes Lebensjahr vollenden, den Gemeinden, in denen die Kinder ihren Hauptwohnsitz per Stichtag 15. April begründet haben, bis 30. April unter Angabe folgender Daten bekanntzugeben:
-- 1. Name, Geburtsdatum und Wohnadresse des Kindes,
-- 2. Name und Wohnadresse der Eltern.
-(2) Nach Bekanntgabe der Daten gemäß Abs. 1 haben die Gemeinden jene Eltern, deren Kinder nicht bereits für den Besuch in einer Kinderbildungs- und -betreuungseinrichtung angemeldet sind, schriftlich zu einem verpflichtenden Beratungsgespräch einzuladen, welches bis 30. Juni stattzufinden hat. In dem verpflichtenden Beratungsgespräch, bei dem das Kind anwesend sein muss, sind von einer geeigneten Fachperson die positiven Auswirkungen des Besuches einer institutionellen Kinderbildungs- und -betreuungseinrichtung auf die kognitiven, sprachlichen, körperlichen und sozialen Fähigkeiten des Kindes darzulegen.
-
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40009035","since":"2009-01-01"} -->
+<!-- {"label":"§ 25","id":"LBG40021482","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 25**
 **Aufsichtspflicht, Meldepflicht und ärztliche Untersuchung**
-(1) Dem Personal einer Kinderbetreuungseinrichtung obliegt neben den ihm sonst zukommenden Aufgaben auch die Pflicht zur Beaufsichtigung der Kinder während des Besuchs der Kinderbetreuungseinrichtung. Die Aufsichtspflicht des Personals beginnt mit der Übernahme des Kindes in der Kinderbetreuungseinrichtung. Sie endet bei nicht schulpflichtigen Kindern mit der Übergabe des Kindes an die Eltern oder an Personen, die von den Eltern zur Übernahme des Kindes bevollmächtigt wurden; bei schulpflichtigen Kindern endet die Aufsichtspflicht nach Verlassen der Kinderbetreuungseinrichtung.
-(2) Die in bewilligten Kinderbetreuungseinrichtungen, Sonderformen und Pilotprojekten tätigen pädagogischen Fachkräfte haben in Absprache mit dem Rechtsträger dem Jugendwohlfahrtsträger den Verdacht der Vernachlässigung, Misshandlung oder des sexuellen Missbrauchs von Minderjährigen, die in diesen Einrichtungen betreut werden, unverzüglich zu melden.
-(3) Der Rechtsträger hat für den Zeitraum des Besuchs der Kinderbetreuungseinrichtung sicherzustellen, dass die Kinder einmal im Jahr ärztlich untersucht werden.
+(1) Dem Personal einer Kinderbildungs- und -betreuungseinrichtung obliegt neben den ihm sonst zukommenden Aufgaben auch die Pflicht zur Beaufsichtigung der Kinder während des Besuchs der Kinderbildungs- und -betreuungseinrichtung. Die Aufsichtspflicht des Personals beginnt mit der Übernahme des Kindes in der Kinderbildungs- und -betreuungseinrichtung. Sie endet bei nicht schulpflichtigen Kindern mit der Übergabe des Kindes an die Eltern oder an Personen, die von den Eltern zur Übernahme des Kindes bevollmächtigt wurden; bei schulpflichtigen Kindern endet die Aufsichtspflicht nach Verlassen der Kinderbildungs- und -betreuungseinrichtung.
+(2) Die in bewilligten Kinderbildungs- und -betreuungseinrichtungen, Sonderformen und Pilotprojekten tätigen pädagogischen Fach- und Hilfskräften haben dem Jugendwohlfahrtsträger den Verdacht der Vernachlässigung, Misshandlung oder des sexuellen Missbrauchs von Minderjährigen, die in diesen Einrichtungen betreut werden, unverzüglich zu melden. Der Rechtsträger und die pädagogische Aufsicht sind darüber in Kenntnis zu setzen.
+(3) Der Rechtsträger hat für den Zeitraum des Besuchs der Kinderbildungs- und -betreuungseinrichtung jährlich eine ärztliche Untersuchung der Kinder, ausgenommen der schulpflichtigen Kinder, sicherzustellen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40009036","since":"2009-01-01"} -->
+<!-- {"label":"§ 26","id":"LBG40021483","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 26**
 **Elternabende**
-(1) Jede gruppenführende pädagogische Fachkraft hat mindestens zweimal im Jahr Elternabende durchzuführen, die zumindest zwei Wochen vorher den Eltern angekündigt und dem Rechtsträger mitgeteilt werden müssen. Der erste Elternabend ist innerhalb der ersten vier Wochen des Arbeitsjahres durchzuführen.
-(2) Die Eltern haben mit dem Rechtsträger und den pädagogischen Fachkräften zusammenzuarbeiten und die bei der Aufnahme des Kindes festgelegten Pflichten einzuhalten.
+(1) Jede gruppenführende pädagogische Fachkraft hat mindestens zweimal im Jahr Elternabende durchzuführen, die zumindest zwei Wochen vorher den Eltern angekündigt und dem Rechtsträger mitgeteilt werden müssen. Der erste Elternabend ist innerhalb der ersten vier Wochen des Kindergartenjahres durchzuführen.
+(2) Die Eltern haben mit dem Rechtsträger und den pädagogischen Fach- und Hilfskräften zusammenzuarbeiten und die bei der Aufnahme des Kindes festgelegten Pflichten einzuhalten.
 (3) Wenn sich die Mehrheit der anwesenden Eltern dafür entscheidet, ist am Elternabend ein Elternbeirat einzusetzen. Dabei wählen die Eltern aus ihrer Mitte drei Vertreter in den Elternbeirat. Dieser wählt aus seiner Mitte die Vorsitzende oder den Vorsitzenden und deren oder dessen Stellvertretung. Für jedes Elternbeiratsmitglied kann auch eine Stellvertretung gewählt werden.
 (4) Die Organe des Elternbeirats können der pädagogischen Fachkraft Vorschläge, Wünsche und Beschwerden mitteilen. Diese hat das Vorbringen zu prüfen und mit den Organen des Elternbeirats zu besprechen und anschließend den Rechtsträger zu informieren.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40009037","since":"2009-01-01"} -->
+<!-- {"label":"§ 27","id":"LBG40021484","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 27**
 **Mitwirkung und Pflichten der Eltern**
-(1) Die Eltern können, soweit sie dazu bereit sind, von der gruppenführenden pädagogischen Fachkraft als Begleitpersonen (zB bei Ausflügen) eingesetzt werden.
-(2) Die Eltern haben für eine entsprechende Körperpflege und Kleidung ihrer Kinder Sorge zu tragen.
+(1) Die Eltern können, soweit sie dazu bereit und geeignet sind, von der gruppenführenden pädagogischen Fachkraft als Begleitpersonen (zB bei Ausflügen) eingesetzt werden.
+(2) Die Eltern haben
+- 1. für eine entsprechende Körperpflege und Kleidung ihrer Kinder Sorge zu tragen,
+- 2. sämtliche ihnen obliegende Verpflichtungen gemäß diesem Landesgesetz einzuhalten und
+- 3. die Vorlagepflicht gemäß § 6 Abs. 1a des Schulpflichtgesetzes 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2019, zu erfüllen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40009038","since":"2009-01-01"} -->
+<!-- {"label":"§ 28","id":"LBG40021485","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 28**
 **Hospitieren und Praktizieren**
-Der Rechtsträger einer Kinderbetreuungseinrichtung hat Schülerinnen oder Schülern über Antrag der Direktion der betreffenden Anstalt das Hospitieren und Praktizieren zu gestatten, wenn dadurch eine Störung des ordnungsgemäßen Betriebs nicht zu befürchten ist.
+Der Rechtsträger einer Kinderbildungs- und -betreuungseinrichtung hat Schülerinnen oder Schülern über Antrag der Direktion der betreffenden Anstalt das Hospitieren und Praktizieren zu gestatten, wenn dadurch eine Störung des ordnungsgemäßen Betriebs nicht zu befürchten ist.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40009039","since":"2009-01-01"} -->
+<!-- {"label":"§ 29","id":"LBG40021486","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **4. Abschnitt**
 **Aufsicht**
 **§ 29**
 **Aufsichtsbehörde und Befugnisse**
-(1) Der Betrieb einer Kinderbetreuungseinrichtung unterliegt einer behördlichen Aufsicht. Aufsichtsbehörde über Kinderkrippen, Kindergärten, Horte, Sonderformen und Pilotprojekte ist die Landesregierung.
+(1) Der Betrieb einer Kinderbildungs- und -betreuungseinrichtung unterliegt einer behördlichen Aufsicht. Aufsichtsbehörde über Kinderkrippen, Kindergärten, Horte, Sonderformen und Pilotprojekte ist die Landesregierung.
 (2) Die Aufsichtsbehörde über Kinderkrippen, Kindergärten, Horte, Sonderformen und Pilotprojekte hat die Aufsicht in rechtlicher und pädagogischer Hinsicht dahingehend auszuüben, dass die Rechtsträger die ihnen nach diesem Landesgesetz obliegenden Aufgaben erfüllen und die gesetzlichen Anforderungen einhalten.
-(3) Die Rechtsträger sind verpflichtet, den Organen der Aufsichtsbehörde die Aufsicht zu ermöglichen. Insbesondere ist ihnen der Kontakt mit den Minderjährigen und der Zutritt zu den Gebäuden, Räumen und sonstigen Liegenschaften der Kinderbetreuungseinrichtung zu gewähren sowie die Beobachtung des Betriebs und die Einsicht in die Aufzeichnungen über den Betrieb zu ermöglichen, sodass sie sich insbesondere vom Wohl der Kinder überzeugen können.
+(3) Die Rechtsträger sind verpflichtet, den Organen der Aufsichtsbehörde die Aufsicht zu ermöglichen. Insbesondere ist ihnen der Kontakt mit den Minderjährigen und der Zutritt zu den Gebäuden, Räumen und sonstigen Liegenschaften der Kinderbildungs- und -betreuungseinrichtung zu gewähren sowie die Beobachtung des Betriebs und die Einsicht in die Aufzeichnungen über den Betrieb zu ermöglichen, sodass sie sich insbesondere vom Wohl der Kinder überzeugen können.
 (4) Die Rechtsträger haben der Landesregierung über Aufforderung die für statistische Zwecke über das Kinderbetreuungswesen notwendigen Auskünfte zu erteilen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40009040","since":"2009-01-01"} -->
+<!-- {"label":"§ 30","id":"LBG40021487","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 30**
 **Pädagogische Aufsicht**
 (1) Die Landesregierung hat für die Ausübung der Aufsicht über Kinderkrippen, Kindergärten, Horte, Sonderformen und Pilotprojekte in pädagogischer Hinsicht entsprechend qualifizierte Organe mit ausreichender praktischer Erfahrung im Berufsfeld zu bestellen.
 (2) Die Aufsicht setzt sich aus folgenden Organen zusammen:
 - 1. ein mit der Leitung und Gesamtkoordination beauftragtes Organ (Landesfachaufsicht) und
-- 2. der Fachaufsicht für gemischtsprachige Kinderbetreuungseinrichtungen gemäß § 7.
+- 2. der Fachaufsicht für gemischtsprachige Kinderbildungs- und -betreuungseinrichtungen gemäß § 7.
 (3) Die Aufsicht gemäß Abs. 2 Z 1 erstreckt sich auf:
 - 1. die Tätigkeit der pädagogischen Fachkräfte in pädagogischdidaktischer Hinsicht,
 - 2. die fachliche Beratung und Fortbildung der pädagogischen Fachkräfte und
-- 3. die Ausstattung, Einrichtung und Ordnung in der Kinderbetreuungseinrichtung.
-(4) Zur Unterstützung der Aufsicht gemäß Abs. 1 in Kinderbetreuungseinrichtungen, in denen Kinder auch in der kroatischen oder ungarischen Sprache betreut werden, hat die Landesregierung je eine Fachberaterin oder einen Fachberater für diese Volksgruppensprachen zu bestellen.
+- 3. die Ausstattung, Einrichtung und Ordnung in der Kinderbildungs- und -betreuungseinrichtung.
+(4) Zur Unterstützung der Aufsicht gemäß Abs. 1 in Kinderbildungs- und -betreuungseinrichtungen, in denen Kinder auch in der kroatischen oder ungarischen Sprache betreut werden, hat die Landesregierung je eine Fachberaterin oder einen Fachberater für diese Volksgruppensprachen zu bestellen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40018216","since":"2016-09-01","amended_by":"LGBl. Nr. 66/2016"} -->
+<!-- {"label":"§ 31","id":"LBG40021488","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **5. Abschnitt**
 **Finanzierung**
 **§ 31**
 **Beiträge des Landes**
-(1) Das Land hat über Antrag der Rechtsträger einen Beitrag zum Personalaufwand einer Kinderbetreuungseinrichtung nach Maßgabe der folgenden Bestimmungen zu leisten.
-(2) Private Rechtsträger haben Anspruch auf einen Landesbeitrag, wenn
-- 1. die Führung der Kinderbetreuungseinrichtung einem Bedarf entspricht,
-- 2. mit der Führung der Kinderbetreuungseinrichtung nicht die Erzielung eines Gewinnes bezweckt wird,
+(1) Das Land hat über Antrag dem Rechtsträger einen Beitrag zum Personalaufwand einer Kinderbildungs- und -betreuungseinrichtung nach Maßgabe der durch das Land erlassenen und jeweils in Geltung stehenden Richtlinien. Die Förderbeträge für die Betreuung von Kindern gemäß § 3 Abs. 7 betragen pro vollzeitbeschäftigter Pädagoginnen und Pädagogen bis zu 27 000 Euro, bei Führung einer Kinderbildungs- und -betreuungseinrichtung in Form einer interkommunalen Zusammenarbeit bis zu 28 000 Euro, pro vollzeitbeschäftigter Helferinnen und Helfer bis zu 19 500 Euro und bei Führung einer Kinderbildungs- und -betreuungseinrichtung in Form einer interkommunalen Zusammenarbeit bis zu 21 000 Euro sowie für die Betreuung von schulpflichtigen Kindern gemäß § 3 Abs. 8 und von in § 3 Abs.7 ausgenommenen Kindern eine prozentuelle Förderung in der in der Richtlinie angeführten Höhe. Die genannten Beträge sind mit den entsprechenden Prozentpunkten zu valorisieren, um den sich das Monatsentgelt eines Gemeindebediensteten im Burgenland gemäß Gemeindebedienstetengesetz 2014, LGBl. Nr. 42/2014, in der jeweils geltenden Fassung, erhöht.
+(1a) Private Rechtsträger haben Anspruch auf einen Landesbeitrag, wenn
+- 1. die Führung der Kinderbildungs- und -betreuungseinrichtung beitragsfrei im Sinne des § 3 Abs. 7 erfolgt,
+- 2. mit der Führung der Kinderbildungs- und -betreuungseinrichtung nicht die Erzielung eines Gewinnes bezweckt wird,
 - 3. die Kinderbetreuungseinrichtung die im § 8 festgesetzten Aufgaben erfüllt,
-- 4. die Kinderbetreuungseinrichtung allgemein zugänglich ist, mit Ausnahme von Kinderbetreuungseinrichtungen, die im Zusammenhang mit einem Betrieb ausschließlich für Kinder der im Betrieb Beschäftigten betrieben werden und
-- 5. alle weiteren in diesem Gesetz geforderten Voraussetzungen gegeben sind und die dienst- und besoldungsrechtliche Behandlung ihres Personals nach den für das Personal an öffentlichen Kinderbetreuungseinrichtungen geltenden landesgesetzlichen Vorschriften erfolgt.
-(3) Beim Landesbeitrag ist von jenem Beitrag auszugehen, der dem 14-fachen des monatlichen Entgelts für einen Landesvertragsbediensteten des Entlohnungsschemas IL, Entlohnungsgruppe I 2b 1, Entlohnungsstufe 14, entspricht. Von diesem Beitrag wird für jede Gruppe einer Kinderbetreuungseinrichtung bei einer Mindestöffnungszeit von 20 Stunden pro Woche folgender Prozentsatz gewährt:
-- 1. für eine Kinderkrippengruppe 60 %,
-- 2. für einen eingruppigen Kindergarten oder einen Kindergarten mit nur einer alterserweiterten Kindergartengruppe 50 %,
-- 3. für eine Kindergartengruppe oder eine alterserweiterte Kindergartengruppe eines mehrgruppigen Kindergartens 40 %,
-- 4. für eine Hortgruppe 46 %, wenn mindestens dreimal wöchentlich eine lernbezogene Stunde pro Tag durch eine Lehrkraft mit Eignung zum Unterricht an Volksschulen, Hauptschulen oder Neuen Mittelschulen stattfindet und
-- 5. für eine heilpädagogische Gruppe 40 %.
-(4) Der Landesbeitrag erhöht sich für jede weitere Stunde der Öffnungszeiten der jeweiligen Gruppe um 2,5 % des Ausgangsbeitrags gemäß Abs. 3. Die Anzahl der weiteren Stunden ist jedoch mit höchstens 60 Stunden Öffnungszeit pro Woche begrenzt.
-(5) Wird eine Kinderkrippengruppe, eine Kindergartengruppe oder eine alterserweiterte Kindergartengruppe in Form einer interkommunalen Zusammenarbeit geführt, bei welcher mindestens zwei burgenländische Gemeinden mit jeweils mindestens drei Kindern die Kinderbetreuung in einer gemeinsamen Einrichtung durchführen oder von einem Dritten durchführen lassen (gemeindeübergreifende Kinderbetreuungseinrichtung), erhöht sich der Landesbeitrag für den Personalaufwand gemäß Abs. 3 um 10%.
-(6) Der Landesbeitrag erhöht sich um je 2 % des Ausgangsbeitrags gemäß Abs. 3 für Hortgruppen pro Stunde, wenn eine weitere lernbezogene Stunde pro zusätzlichen Tag zu Abs. 3 Z 5 durch eine Lehrkraft mit Eignung zum Unterricht an Volksschulen, Hauptschulen oder Neuen Mittelschulen stattfindet.
-(7) Der Landesbeitrag erhöht sich um je 1 % des Ausgangsbeitrags gemäß Abs. 3 für alterserweiterte Gruppen pro Stunde, wenn mindestens dreimal, jedoch höchstens fünfmal, wöchentlich eine lernbezogene Stunde pro Tag durch eine Lehrkraft mit Eignung zum Unterricht an Volksschulen, Hauptschulen oder Neuen Mittelschulen stattfindet.
-(8) Der Landesbeitrag erhöht sich um je 2 % des Ausgangsbeitrags gemäß Abs. 3 für jede Wochenstunde für Gruppen in denen folgende Maßnahmen angeboten oder folgende Voraussetzungen erfüllt werden:
-- 1. für die Führung einer Integrationsgruppe und die Einstellung einer entsprechenden pädagogischen Fachkraft und
-- 2. für die Verabreichung eines Mittagessens, wobei hier diese Maßnahme mit einer Stunde pro Tag pauschaliert ist.
-(9) Die Gesamtsumme des jeweiligen Landesbeitrags darf bei Kinderkrippengruppen 70%, ansonsten 60% der tatsächlichen Kosten pro Gruppe einer Kinderbetreuungseinrichtung nicht überschreiten, wobei bei mehrgruppigen Kinderbetreuungseinrichtungen die gesamten tatsächlichen Kosten durch die jeweilige Gruppenanzahl zu dividieren sind. Die Gesamtsumme des Landesbeitrags darf bei Kinderkrippengruppen gemäß Abs. 5 (gemeindeübergreifende Kinderkrippengruppen) 80% und bei Kindergartengruppen gemäß Abs. 5 (gemeindeübergreifende Kindergartengruppen) 70% der tatsächlichen Kosten der jeweiligen Gruppe nicht überschreiten.
-(10) Diese Landesbeiträge gebühren nur dann, wenn der Rechtsträger allen Voraussetzungen dieses Gesetzes entspricht. Sie sind in annähernd gleichen Teilbeträgen jeweils zum 1. April und 1. November des laufenden Kalenderjahres zu akontieren. Stichtag für die Feststellung der hiefür maßgeblichen Voraussetzungen ist jeweils der 15. Oktober des Vorjahres. Wird eine Kinderbetreuungseinrichtung oder eine weitere Gruppe erst nach diesem Tag in Betrieb genommen, gilt der Tag der Inbetriebnahme als Stichtag. Die endgültige Abrechnung der Landesbeiträge erfolgt mit dem zweiten Teilbetrag des Folgejahres.
-(11) Das Land kann den Rechtsträgern oder Dritten, die für die Rechtsträger Kinderbetreuungseinrichtungen herstellen, zu den Kosten des Bau- und Einrichtungsaufwands der Kinderbetreuungseinrichtungen Beiträge unter Berücksichtigung der Art und Größe der Kinderbetreuungseinrichtungen und der finanziellen Leistungskraft der Rechtsträger bis zu einem im jeweiligen Landesvoranschlag festgesetzten Ausmaß gewähren.
+- 4. die Kinderbildungs- und -betreuungseinrichtung allgemein zugänglich ist, mit Ausnahme von Kinderbildungs- und -betreuungseinrichtungen, die im Zusammenhang mit einem Betrieb ausschließlich für Kinder der im Betrieb Beschäftigten betrieben werden und
+- 5. alle weiteren in diesem Gesetz geforderten Voraussetzungen gegeben sind und die dienst- und -besoldungsrechtliche Behandlung ihres Personals nach den für das Personal an öffentlichen Kinderbildungs- und -betreuungseinrichtungen geltenden landesgesetzlichen Vorschriften erfolgt.
+(2) Das Land kann den Rechtsträgern oder Dritten, die für die Rechtsträger Kinderbildungs- und -betreuungseinrichtungen herstellen, zu den förderbaren Kosten des Bau- und Einrichtungsaufwands exklusive Mehrwertsteuer der Kinderbildungs- und -betreuungseinrichtung Beiträge unter Berücksichtigung der Art und Größe der Kinderbildungs- und -betreuungseinrichtungen nach Maßgabe der durch die Landesregierung erlassenen und jeweils in Geltung stehenden Richtlinie bis zu einem im jeweiligen Landesvoranschlag festgesetzten Ausmaß gewähren.
+(3) Die Landesbeiträge gebühren nur dann in voller Höhe, wenn der Rechtsträger allen Voraussetzungen dieses Gesetzes entspricht.
+(4) Das Land kann über die in Abs. 1 bis 2 genannten Zweckzuschüsse hinaus den Rechtsträgern von Kinderbildungs- und -betreuungseinrichtungen sowie Eltern weitere Beiträge gewähren. Das Land kann dafür nähere Vorschriften über Art und Ausmaß der Verwendung der in Betracht kommenden Beiträge erlassen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40009042","since":"2009-01-01"} -->
+<!-- {"label":"§ 32","id":"LBG40021489","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 32**
 **Fortbildung**
-Das Land fördert die Fortbildung der pädagogischen Fachkräfte, der Helferinnen oder Helfer und der Integrationskräfte für Kinderbetreuungseinrichtungen. Zu diesem Zweck sind Fortbildungsveranstaltungen, besonders in den Bereichen der Erziehungswissenschaften, Kinderpsychologie und Didaktik, im erforderlichen Ausmaß anzubieten.
+(1) Die pädagogischen Fachkräfte haben pro Kindergartenjahr an einer von der Landesregierung festzulegenden Fortbildungsstätte einschlägige Fortbildungsveranstaltungen, insbesondere in den Bereichen der Erziehungswissenschaften, Kinderpsychologie und Didaktik, im Ausmaß von drei Tagen zu absolvieren.
+(2) Die pädagogischen Hilfskräfte haben pro Kindergartenjahr an einer von der Landesregierung festzulegenden Fortbildungsstätte einschlägige Fortbildungsveranstaltungen, insbesondere in den Bereichen der Erziehungswissenschaften, Kinderpsychologie und Didaktik im Ausmaß von zwei Tagen zu absolvieren.
 
 ## § 33
 <!-- {"label":"§ 33","id":"LBG40009043","since":"2009-01-01"} -->
@@ -525,7 +514,7 @@ Das Land fördert die Fortbildung der pädagogischen Fachkräfte, der Helferinne
 Die in diesem Landesgesetz festgelegten Aufgaben der Gemeinden sind im eigenen Wirkungsbereich wahrzunehmen.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"LBG40020683","since":"2019-04-01","amended_by":"LGBl. Nr. 14/2019"} -->
+<!-- {"label":"§ 33a","id":"LBG40021490","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 33a**
 **Verarbeitung personenbezogener Daten**
@@ -536,21 +525,22 @@ Die in diesem Landesgesetz festgelegten Aufgaben der Gemeinden sind im eigenen W
 - 4. der Gewährleistung der Besuchspflicht,
 - 5. der Kontrolle des Personaleinsatzes und der Anstellungserfordernisse,
 - 6. der Abwicklung der finanziellen Förderungen,
-- 7. der rechtlichen und pädagogischen Aufsicht über die Kinderbetreuungseinrichtungen und
+- 7. der rechtlichen und pädagogischen Aufsicht über die Kinderbildungs- und -betreuungseinrichtung und
 - 8. der Statistik
 unter Berücksichtigung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, sowie des Datenschutzgesetzes - DSG, BGBl. I Nr. 165/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2018, zu verarbeiten, sofern diese personenbezogenen Daten für die Erfüllung der nach diesem Gesetz obliegenden Aufgaben erforderlich sind.
+(1a) Die Rechtsträger sind für die Vollständigkeit und Richtigkeit der Angaben entsprechend dieses Gesetzes verantwortlich.
 (2) Die für die Vollziehung dieses Gesetzes erforderlichen personenbezogenen Daten können durch die Landesregierung verarbeitet werden. In diesem Fall obliegt die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten unter Berücksichtigung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, sowie des Datenschutzgesetzes - DSG, BGBl. I Nr. 165/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2018, jedem Verantwortlichen hinsichtlich jener personenbezogenen Daten, die im Zusammenhang mit den von ihm wahrgenommenen Aufgaben verarbeitet werden. Nimmt eine betroffene Person ein Recht nach der Datenschutz-Grundverordnung gegenüber einem gemäß dem zweiten Satz unzuständigen Verantwortlichen wahr, ist sie an den zuständigen Verantwortlichen zu verweisen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40020684","since":"2019-04-01","amended_by":"LGBl. Nr. 14/2019"} -->
+<!-- {"label":"§ 34","id":"LBG40021491","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 34**
 **Strafbestimmungen**
 (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 200 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen, zu bestrafen,
 - 1. wer eine gemäß § 2 Abs. 3 geschützte Bezeichnung verwendet, ohne diese Einrichtung nach den Bestimmungen dieses Landesgesetzes zu führen;
 - 2. wer eine Kinderkrippe, einen Kindergarten oder Hort ohne die dafür erforderliche Bewilligung betreibt;
-- 3. wer eine pädagogische Fachkraft, deren weitere Verwendung untersagt wurde, in der Eigenschaft als pädagogische Fachkraft weiter beschäftigt;
-- 4. wer den mit der pädagogischen Aufsicht betrauten Organen den Zutritt zu den Gebäuden, Räumen und sonstigen Liegenschaften der Kinderbetreuungseinrichtung verweigert, die erforderlichen Ermittlungen durch diese Organe behindert oder die Einsicht in Aufzeichnungen verweigert oder
+- 3. wer eine pädagogische Fach- oder Hilfskraft, deren weitere Verwendung untersagt wurde, in der Eigenschaft als pädagogische Fach- oder Hilfskraft weiter beschäftigt;
+- 4. wer den mit der pädagogischen Aufsicht betrauten Organen den Zutritt zu den Gebäuden, Räumen und sonstigen Liegenschaften der Kinderbildungs- und -betreuungseinrichtung verweigert, die erforderlichen Ermittlungen durch diese Organe behindert oder die Einsicht in Aufzeichnungen verweigert oder
 - 5. wer die nach den Bestimmungen dieses Gesetzes zu erstattenden Anzeigen unterlässt.
 (2) Wer als Elternteil gegen die Besuchspflicht gemäß § 24 verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 110 Euro bis 440 Euro zu bestrafen.
 (3) Wer als Elternteil gegen das Verbot gemäß § 3a verstößt, ist von der Bezirksverwaltungsbehörde schriftlich zur Einhaltung des Verbots gemäß § 3a aufzufordern. Kommen die Eltern dieser Aufforderung nicht nach, so hat die Bezirksverwaltungsbehörde die Eltern zu einem Informationsgespräch über Sinn und Rahmenbedingungen des Verbots des Tragens weltanschaulicher oder religiös geprägter Bekleidung im Sinne des § 3a vorzuladen. Wer als Elternteil weiterhin gegen das Verbot gemäß § 3a verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 110 Euro zu bestrafen.
@@ -563,7 +553,7 @@ unter Berücksichtigung der Verordnung (EU) 2016/679 zum Schutz natürlicher Per
 Mit dem Gesetz LGBl. Nr. 23/2016 wird die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 268 vom 15.10.2015 S. 35, umgesetzt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40020685","since":"2019-04-01","amended_by":"LGBl. Nr. 14/2019"} -->
+<!-- {"label":"§ 35","id":"LBG40021492","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
 **§ 35**
 **In- und Außerkrafttreten und Übergangsbestimmungen**
@@ -589,3 +579,4 @@ Mit dem Gesetz LGBl. Nr. 23/2016 wird die Richtlinie 2005/36/EG über die Anerke
 (18) Das Inhaltsverzeichnis, § 1 Abs. 3, § 3 Abs. 8, § 24 Abs. 11, § 24a sowie § 31 Abs. 3 und 7 in der Fassung des Gesetzes LGBl. Nr. 66/2016 treten mit 1. September 2016 in Kraft.
 (19) Das Inhaltsverzeichnis und § 33a in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft.
 (20) Das Inhaltsverzeichnis, §§ 1 Abs. 2 und 4, §§ 3a, 10, 24 Abs. 7, §§ 33a, 34 Abs. 2 und 3 in der Fassung des Gesetzes LGBl. Nr. 14/2019 treten mit dem der Kundmachung folgenden Monatsersten und § 24 Abs. 9 tritt mit 1. September 2019 in Kraft.
+(21) Das Inhaltsverzeichnis, § 2 Abs. 1, §§ 3, 3a, 4, 5, 6, 7 und 8 Abs. 1 und 7, §§ 9, 10 Abs. 1, 2, 2a und 5, § 11 Abs. 1 und 3, §§ 12, 13, 14, 16, 17, 19 Abs. 1, 2, 3 und 5, § 20 Abs. 1, 2, 3, 4, 5 und 6, § 21 Abs. 1, 3 und 4, die Überschrift des 3. Abschnittes, § 23 Abs. 1, 2, 3, 4 und 6, § 24 Abs. 1, 2, 3, 5, 6, 9 und 10, § 25 Abs. 1, 2 und 3, § 26 Abs. 2, §§ 27, 28 und 29 Abs. 1 und 3, § 30 Abs. 2 Z 2, Abs. 3 Z 3 und Abs. 4, §§ 31, 32, 33a Abs. 1 Z 7 und Abs. 1a sowie § 34 Abs. 1 Z 3 und 4 in der Fassung des Gesetzes LGBl. Nr. 70/2019 treten mit dem der Kundmachung folgenden Monatsersten in Kraft; gleichzeitig treten § 8 Abs. 8 und § 24a außer Kraft.
