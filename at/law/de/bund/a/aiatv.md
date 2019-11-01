@@ -13,17 +13,16 @@ language_status: "official"
 # Verordnung Arbeitsinspektorate
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40188830","since":"2017-05-01","amended_by":"BGBl. II Nr. 400/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40188831","since":"2019-11-01","amended_by":"BGBl. II Nr. 400/2016"} -->
 
 **Aufsichtsbezirke der allgemeinen Arbeitsinspektorate**
 § 1. Das Bundesgebiet wird in folgende Aufsichtsbezirke der allgemeinen Arbeitsinspektorate eingeteilt:
 (Anm.: Z 1 aufgehoben durch BGBl. II Nr. 400/2016)
-- 2. Aufsichtsbezirk (Wien Ost):
-4., 5., 6., 10. und 11. Wiener Gemeindebezirk;
+- 2. Aufsichtsbezirk (Wien West-Ost):
+4., 5., 6., 7., 10., 11., 12., 13., 14. und 15. Wiener Gemeindebezirk;
 - 3. Aufsichtsbezirk (Wien Zentrum):
 1., 2., 3., 8., 9., 16., 17., 18., 19. und 20. Wiener Gemeindebezirk;
-- 4. Aufsichtsbezirk (Wien West):
-7., 12., 13., 14. und 15. Wiener Gemeindebezirk;
+(Anm.: Z 4 aufgehoben durch BGBl. II Nr. 400/2016)
 - 5. Aufsichtsbezirk (Wien Süd und Umgebung):
 23. Wiener Gemeindebezirk; die Verwaltungsbezirke Bruck a. d. Leitha, Mödling und Tulln;
 - 6. Aufsichtsbezirk (Wien Nord und NÖ Weinviertel):
@@ -76,10 +75,10 @@ für den 18. Aufsichtsbezirk in Vöcklabruck.
 - 3. Außenstelle Lienz zum Sitz in Innsbruck
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40188834","since":"2017-05-01","amended_by":"BGBl. II Nr. 400/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40188835","since":"2019-11-01","amended_by":"BGBl. II Nr. 400/2016"} -->
 
 **Arbeitsinspektorat für Bauarbeiten**
-§ 3. (1) Die Wahrnehmung des Arbeitnehmerschutzes bei Bauarbeiten im Sinn des § 2 Abs. 1 der Bauarbeiterschutzverordnung, BGBl. Nr. 340/1994 in der jeweils geltenden Fassung, im Gebiet des 2., 3., 5. und 6. Aufsichtsbezirkes (örtlicher Wirkungsbereich) wird dem Arbeitsinspektorat für Bauarbeiten mit Sitz in Wien übertragen. Bis zum Ablauf des 31. Oktober 2019 umfasst der örtliche Wirkungsbereich des Arbeitsinspektorates für Bauarbeiten auch das Gebiet des 4. Aufsichtsbezirkes.
+§ 3. (1) Die Wahrnehmung des Arbeitnehmerschutzes bei Bauarbeiten im Sinn des § 2 Abs. 1 der Bauarbeiterschutzverordnung, BGBl. Nr. 340/1994 in der jeweils geltenden Fassung, im Gebiet des 2., 3., 5. und 6. Aufsichtsbezirkes (örtlicher Wirkungsbereich) wird dem Arbeitsinspektorat für Bauarbeiten mit Sitz in Wien übertragen.
 (2) Soweit im folgenden nicht anderes bestimmt ist, stehen die Befugnisse nach dem Arbeitsinspektionsgesetz 1993 dem Arbeitsinspektorat für Bauarbeiten hinsichtlich aller im örtlichen Wirkungsbereich (Abs. 1) gelegenen Arbeitsstellen zu, an denen Bauarbeiten im Sinne des Abs. 1 ausgeführt werden (Baustellen).
 (3) Erstreckt sich eine Baustelle über diesen örtlichen Wirkungsbereich hinaus auch auf andere Aufsichtsbezirke, so ist für die Wahrnehmung des Arbeitnehmerschutzes auf der gesamten Baustelle das Arbeitsinspektorat für Bauarbeiten zuständig, wenn sich die Leitung der Baustelle in seinem örtlichen Wirkungsbereich befindet. Befindet sich die Leitung der Baustelle außerhalb des örtlichen Wirkungsbereiches, so ist für die Wahrnehmung des Arbeitnehmerschutzes auf der gesamten Baustelle jenes allgemeine Arbeitsinspektorat zuständig, in dessen Aufsichtsbezirk sich die Leitung befindet.
 (4) Die Befugnisse nach § 8 Abs. 1 und 2 ArbIG (Einsichtnahme in Unterlagen, Anfertigung von Ablichtungen, Abschriften oder Auszügen) stehen dem Arbeitsinspektorat für Bauarbeiten hinsichtlich aller Unterlagen zu, die sich auf den im örtlichen Wirkungsbereich gelegenen Baustellen befinden. Die Befugnisse nach § 8 Abs. 3 ArbIG (Anforderung von Unterlagen) stehen dem Arbeitsinspektorat für Bauarbeiten hinsichtlich aller Unterlagen zu, die mit dem Schutz der auf den im örtlichen Wirkungsbereich gelegenen Baustellen beschäftigten Arbeitnehmer/innen im Zusammenhang stehen, unabhängig davon, ob sich diese Unterlagen im örtlichen Wirkungsbereich befinden.
@@ -89,10 +88,10 @@ für den 18. Aufsichtsbezirk in Vöcklabruck.
 (8) Für die Durchführung von Verwaltungsverfahren ist das Arbeitsinspektorat für Bauarbeiten nur zuständig, wenn sich das Verfahren auf im örtlichen Wirkungsbereich gelegene Baustellen bezieht und diese Baustellen keiner Betriebsstätte organisatorisch zuzurechnen sind. Die Aufgaben und Befugnisse nach § 10 Abs. 3 bis 6 stehen dem Arbeitsinspektorat für Bauarbeiten hinsichtlich aller im örtlichen Wirkungsbereich gelegenen Baustellen unabhängig davon zu, ob diese Baustelle einer Betriebsstätte organisatorisch zuzurechnen sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40188828","since":"2017-01-01","amended_by":"BGBl. II Nr. 400/2016"} -->
+<!-- {"label":"§ 4","id":"NOR40188836","since":"2019-11-01","amended_by":"BGBl. II Nr. 400/2016"} -->
 
 **Wahrnehmung des Arbeitnehmerschutzes nach dem Heimarbeitsgesetz 1960**
-§ 4. (1) Für die Wahrnehmung des Arbeitnehmerschutzes nach §§ 16 und 17 des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/1961, in der jeweils geltenden Fassung, stehen die Befugnisse nach dem Arbeitsinspektionsgesetz 1993 und dem Heimarbeitsgesetz 1960 den Arbeitsinspektoraten für den 7. bis 18. Aufsichtsbezirk hinsichtlich aller Auftraggeber/innen und Heimarbeiter/innen zu, die im Aufsichtsbezirk ihren Standort bzw. Aufenthalt haben. Dem Arbeitsinspektorat für den 6. Aufsichtsbezirk stehen diese Befugnisse hinsichtlich aller Auftraggeber/innen und Heimarbeiter/innen zu, die im 2., 3., 5. und 6. Aufsichtsbezirk (örtlicher Wirkungsbereich) ihren Standort bzw. Aufenthalt haben. Der örtliche Wirkungsbereich des Arbeitsinspektorates für den 6. Aufsichtsbezirk umfasst bis zum Ablauf des 30. April 2017 auch den 1. Aufsichtsbezirk und bis zum Ablauf des 31. Oktober 2019 auch den 4. Aufsichtsbezirk.
+§ 4. (1) Für die Wahrnehmung des Arbeitnehmerschutzes nach §§ 16 und 17 des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/1961, in der jeweils geltenden Fassung, stehen die Befugnisse nach dem Arbeitsinspektionsgesetz 1993 und dem Heimarbeitsgesetz 1960 den Arbeitsinspektoraten für den 7. bis 18. Aufsichtsbezirk hinsichtlich aller Auftraggeber/innen und Heimarbeiter/innen zu, die im Aufsichtsbezirk ihren Standort bzw. Aufenthalt haben. Dem Arbeitsinspektorat für den 6. Aufsichtsbezirk stehen diese Befugnisse hinsichtlich aller Auftraggeber/innen und Heimarbeiter/innen zu, die im 2., 3., 5. und 6. Aufsichtsbezirk (örtlicher Wirkungsbereich) ihren Standort bzw. Aufenthalt haben.
 (2) Wenn Auftraggeber/innen außerhalb jenes Aufsichtsbezirkes bzw. örtlichen Wirkungsbereiches (Abs. 1), in dem sie ihren Standort haben, Heimarbeiter/innen beschäftigen, so stehen die Befugnisse auch jenem Arbeitsinspektorat zu, in dessen Aufsichtsbezirk bzw. örtlichem Wirkungsbereich diese Personen ihren Aufenthalt haben.
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 400/2016)
 (4) In Verwaltungsstrafverfahren wegen Übertretung von §§ 16 oder 17 des Heimarbeitsgesetzes 1960, die ohne Anzeige eines Arbeitsinspektorates eingeleitet wurden, ist im Sinne des § 15 Abs. 6 ArbIG jenes Arbeitsinspektorat zuständig, in dessen Aufsichtsbezirk bzw. örtlichem Wirkungsbereich der Auftraggeber/die Auftraggeberin, auf die sich das Verfahren bezieht, seinen/ihren Standort hat.
