@@ -52,7 +52,7 @@ für Kalenderjahre zu erstellen und zu veröffentlichen. Die Erstellung der Stat
 - 3. Art der Heizung, Dienstgebernummer, persönliche Zufriedenheit, aktuelles Haushaltseinkommen, Entwicklung des Haushaltseinkommens in der Vergangenheit, zukünftige Entwicklung des Haushaltseinkommens, die finanziellen Möglichkeiten, die Leistbarkeit von Konsumgütern, die Teilhabemöglichkeiten von im Haushalt lebenden Kindern sowie Kinderbetreuungskosten, Besuch von Kindergarten oder Vorschule und Schulform bei Abschluss der Unterstufe von im Haushalt lebenden Kindern, Art, Stundenausmaß und Kostentragung für Aus- und Weiterbildung sowie Kursteilnahmen in den letzten zwölf Monaten, ehemalige Staatsbürgerschaft, Geburtsland der Eltern.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40121481","since":"2010-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR40219050","since":"2019-11-05","amended_by":"BGBl. II Nr. 319/2019"} -->
 
 **Erhebungsarten**
 § 6. (1) Die Erhebungsmerkmale gemäß § 5 sind unter Verwendung bereichsspezifischer Personenkennzeichen (bPK) durch Beschaffung von Statistik- und Verwaltungsdaten ohne Namen der Betroffenen auf folgende Arten zu erheben:
@@ -71,10 +71,21 @@ durch Beschaffung von Verwaltungsdaten von den entsprechenden Sozialversicherung
   - b) von den leistungsbeziehenden Personen: Beginn- und Enddatum des Bezugs von Leistungen sowie Art und Höhe der Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 und
   - c) von den geförderten Personen: Beginn- und Enddatum des Erhalts von Beihilfen sowie Art der Beihilfen nach dem Arbeitsmarktservicegesetz; ergänzend die Höhe der Beihilfe für jene Beihilfen, bei denen es sich um nicht nur einmalige, direkte Transferleistungen an Personen für deren allgemeinen finanziellen Unterhalt handelt; damit mit Stand 1. März 2010 die Höhe der Beihilfe zur Deckung des Lebensunterhalts, der Kinderbetreuungsbeihilfe, der Kombilohnbeihilfe, der Entfernungsbeihilfe und der Gründerbeihilfe;
 durch Beschaffung von Verwaltungsdaten vom Arbeitsmarktservice;
+- 2a. die Merkmale der Bezugsberechtigten von Leistungen der Sozialhilfe auf Personen- bzw. Haushaltsgemeinschaftsebene
+  - a) Geschlecht, Geburtsjahr, Geburtsmonat und Staatsangehörigkeit,
+  - b) Beginn- und Enddatum der jeweiligen Bezugsperiode sowie Gesamtbezugsdauer,
+  - c) Höhe der Geldleistungen, Art und Höhe der Sachleistungen,
+  - d) Höhe der Zahlungen für Lebensunterhalt, Krankenversicherung und sonstige Krankenhilfe sowie Höhe der Sachleistungen für ergänzenden Wohnungsaufwand und
+  - e) Identifikationsnummer der Person und der Haushaltsgemeinschaft
+durch Verwendung der von den Ländern gemäß § 1 Abs. 2 des Sozialhilfe-Statistikgesetzes an die Bundesanstalt übermittelten Daten;
 - 3. die Merkmale der Bezieher von Kinderbetreuungsgeld gemäß Kinderbetreuungsgeldgesetz
   - a) Geschlecht, Geburtsjahr, Geburtsmonat und Staatsangehörigkeit und
   - b) Beginn, Ende und Höhe des Kinderbetreuungsgeldes
-durch Beschaffung von Verwaltungsdaten von der Niederösterreichischen Gebietskrankenkasse;
+durch Beschaffung von Verwaltungsdaten von der Niederösterreichischen Gebietskrankenkasse (ab 1. Jänner 2020 Österreichische Gesundheitskasse);
+- 3a. die Merkmale der Bezieher eines Familienzeitbonus gemäß Familienzeitbonusgesetz
+  - a) Geschlecht, Geburtsjahr, Geburtsmonat und Staatsangehörigkeit und
+  - b) Beginn, Ende und Höhe des Bonus
+durch Beschaffung von Verwaltungsdaten von der Niederösterreichischen Gebietskrankenkasse (ab 1. Jänner 2020 Österreichische Gesundheitskasse);
 - 4. die Merkmale der Arbeitsstätten
   - a) Wirtschaftszweig der Arbeitsstätte,
   - b) Zahl der Personen, die in dieser Arbeitsstätte arbeiten und
@@ -149,22 +160,24 @@ durch Beschaffung von Verwaltungsdaten der Meldebehörden im Wege des zentralen 
 § 14. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40209956","since":"2018-12-07","amended_by":"BGBl. II Nr. 313/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40219051","since":"2019-11-05","amended_by":"BGBl. II Nr. 319/2019"} -->
 
 **Verweisungen**
 § 15. Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in der folgenden Fassung anzuwenden:
-- 1. Verordnung (EG) Nr. 1177/2003 für die Gemeinschaftsstatistik über Einkommen und Lebensbedingungen (EU-SILC), ABl. Nr. L 165 vom 3.7.2003 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1;
-- 2. Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2010 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018;
-- 3. Arbeitsmarktservicegesetz, BGBl. Nr. 313/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
-- 4. Bildungsdokumentationsgesetz, BGBl. I Nr. 12/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2008 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
-- 5. Bundesgesetz über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung des Bundesgesetzes zuletzt geändert durch BGBl. I Nr. 1/2013;
-- 6. Bundesgesetz über Regelungen zur Erleichterung des elektronischen Verkehrs mit öffentlichen Stellen (EGovernment-Gesetz – E-GovG), BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
-- 7. Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
-- 8. EGovernment-Bereichsabgrenzungsverordnung (E-Gov-BerAbgrV), BGBl. II Nr. 289/2004 in der Fassung der Verordnung BGBl. II Nr. 213/2013;
-- 9. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
-- 10. Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
-- 11. Meldegesetz 1991, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2006 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
-- 12. Registerzählungsgesetz, BGBl. I Nr. 33/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2009;
-- 13. Schülerbeihilfengesetz 1983, BGBl. Nr. 455, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2007 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
-- 14. Steuerstatistik-Verordnung, BGBl. II Nr. 229/2003 in der Fassung der Verordnung BGBl. II Nr. 252/2011;
-- 15. Studienförderungsgesetz 1992, BGBl. Nr. 305, in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2018.
+- 1. Verordnung (EG) Nr. 1177/2003 für die Gemeinschaftsstatistik über Einkommen und Lebensbedingungen (EU-SILC), ABl. Nr. L 165 vom 03.07.2003 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 517/2013, ABl. Nr. L 158 vom 10.06.2013 S. 1;
+- 2. Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018;
+- 3. Arbeitsmarktservicegesetz, BGBl. Nr. 313/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018;
+- 4. Bildungsdokumentationsgesetz, BGBl. I Nr. 12/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2019;
+- 5. Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
+- 6. Bundesgesetz über Regelungen zur Erleichterung des elektronischen Verkehrs mit öffentlichen Stellen (EGovernment-Gesetz – E-GovG), BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018;
+- 7. EGovernment-Bereichsabgrenzungsverordnung (E-Gov-BerAbgrV), BGBl. II Nr. 289/2004, in der Fassung der Verordnung BGBl. II Nr. 213/2013;
+- 8. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2019;
+- 9. Familienzeitbonusgesetz, BGBl. I Nr. 53/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2019;
+- 10. Bundesgesetz über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2018;
+- 11. Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2019;
+- 12. Meldegesetz 1991, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018;
+- 13. Registerzählungsgesetz, BGBl. I Nr. 33/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018;
+- 14. Schülerbeihilfengesetz 1983, BGBl. Nr. 455/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2018;
+- 15. Bundesgesetz betreffend die bundesweite Gesamtstatistik über Leistungen der Sozialhilfe (Sozialhilfe-Statistikgesetz), BGBl. I Nr. 41/2019;
+- 16. Steuerstatistik-Verordnung, BGBl. II Nr. 229/2003, in der Fassung der Verordnung BGBl. II Nr. 252/2011;
+- 17. Studienförderungsgesetz 1992, BGBl. Nr. 305/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2019.
