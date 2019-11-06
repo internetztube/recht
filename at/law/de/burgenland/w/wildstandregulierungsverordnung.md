@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländische Wildstandregulierungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40020884","since":"2019-05-14","amended_by":"LGBl. Nr. 32/2019"} -->
+<!-- {"label":"§ 1","id":"LBG40021619","since":"2019-11-06","amended_by":"LGBl. Nr. 79/2019"} -->
 
 **§ 1**
 **Schusszeiten und Klasseneinteilung**
@@ -36,6 +36,7 @@ language_status: "official"
 | g) | Feldhase | vom 1. Oktober bis 31. Dezember |
 | h) | Baum- und Edelmarder | vom 1. Juli bis 31. März |
 | i) | Dachs | vom 1. Juni bis 31. Jänner |
+| j) | Goldschakal | vom 1. Oktober bis 15. März |
 | 2. | Federwild: |
 | a) | Rebhuhn | vom 16. September bis 30. November |
 | b) | Fasane: |
@@ -78,7 +79,7 @@ language_status: "official"
 (6) Rehböcke der Klasse II und Schmalgeißen des Rehwildes können zur Verhinderung von Schäden an Weinbaukulturen in diesen bereits ab 1. April erlegt werden. Über die geplanten Abschüsse in den Weinbaukulturen ist in der Zeit von 1. April bis 15. April die Bezirksverwaltungsbehörde vorab vom zuständigen Jagdleiter in Kenntnis zu setzen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40019062","since":"2017-05-18"} -->
+<!-- {"label":"§ 2","id":"LBG40021620","since":"2019-11-06","amended_by":"LGBl. Nr. 79/2019"} -->
 
 **§ 2**
 **Ganzjährig geschontes Wild; ganzjährig jagdbares Wild**
@@ -94,7 +95,6 @@ language_status: "official"
     - dd) Fischotter
     - ee) Wildkatze
     - ff) Steppeniltis
-    - gg) Goldschakal
 - 2. Federwild:
   - a) Trappen
   - b) Auerwild
@@ -230,13 +230,14 @@ Keinesfalls dürfen in der Klasse II mehr Hirsche als in der Klasse I zum Abschu
 Abschusspläne und Abschussverfügungen für das beim Inkrafttreten der Verordnung laufende Jagdjahr behalten ihre Gültigkeit.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40020888","since":"2019-05-14","amended_by":"LGBl. Nr. 32/2019"} -->
+<!-- {"label":"§ 12","id":"LBG40021621","since":"2019-11-06","amended_by":"LGBl. Nr. 79/2019"} -->
 
 **§ 12**
 **Inkrafttreten; Außerkrafttreten**
 (1) Diese Verordnung sowie die Anlagen 1 und 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die §§ 76 bis 90 der Bgld. Jagdverordnung, LGBl. Nr. 23/2005, in der Fassung der Verordnung LGBl. Nr. 3/2016, treten mit dem der Kundmachung folgenden Tag außer Kraft.
 (3) § 1 Abs. 1, § 8 Abs. 3, § 9 Abs. 1, § 10 und Anlage 2 in der Fassung der Verordnung LGBl. Nr. 32/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(4) § 1 Abs. 1 und § 2 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 79/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40019074","since":"2017-05-18"} -->
