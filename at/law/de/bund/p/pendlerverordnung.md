@@ -48,7 +48,7 @@ language_status: "official"
 (4) Sind die zeitlichen oder örtlichen Umstände der Erbringung der Arbeitsleistung während des gesamten Kalendermonats nicht im Wesentlichen gleich, ist jene Zeit maßgebend, die erforderlich ist, um die Entfernung von der Wohnung zur Arbeitsstätte bzw. von der Arbeitsstätte zur Wohnung im Lohnzahlungszeitraum überwiegend zurückzulegen. Liegt kein Überwiegen vor, ist die längere Zeitdauer gemäß § 2 Abs. 2 maßgebend.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40163103","since":"2014-06-25","amended_by":"BGBl. II Nr. 154/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40219107","since":"2019-11-07","amended_by":"BGBl. II Nr. 324/2019"} -->
 
 **Pendlerrechner**
 § 3. (1) Für die Ermittlung der Entfernung zwischen Wohnung und Arbeitsstätte bzw. zwischen Arbeitsstätte und Wohnung (§ 1) und für die Beurteilung, ob die Benützung eines Massenbeförderungsmittels zumutbar oder unzumutbar ist (§ 2), ist für Verhältnisse innerhalb Österreichs der vom Bundesministerium für Finanzen im Internet zur Verfügung gestellte Pendlerrechner zu verwenden.
@@ -59,8 +59,8 @@ language_status: "official"
 - 1. bei der Berechnung der Entfernung zwischen Wohnung und Arbeitsstätte bzw. der Entfernung zwischen Arbeitsstätte und Wohnung (§ 1) oder
 - 2. bei der Beurteilung, ob die Benützung eines Massenbeförderungsmittels unzumutbar ist (§ 2)
 unrichtige Verhältnisse berücksichtigt werden. Dieser Nachweis kann vom Steuerpflichtigen nur im Rahmen der Einkommensteuerveranlagung erbracht werden. Die Nachweismöglichkeit erstreckt sich jedoch nicht auf jene Verhältnisse, die dem Pendlerrechner auf Grund einer abstrakten Betrachtung des Individualverkehrs hinterlegt sind und auf einer typisierenden Betrachtung beruhen (beispielsweise die hinterlegte Durchschnittsgeschwindigkeit).
-(6) Der Arbeitnehmer hat das Ergebnis des Pendlerrechners auszudrucken. Dieser Ausdruck gilt als amtlicher Vordruck im Sinne des § 16 Abs. 1 Z 6 lit. g EStG 1988. Erfolgt keine Berücksichtigung des Pendlerpauschales und des Pendlereuro durch den Arbeitgeber bei Anwendung des Lohnsteuertarifs, hat der Arbeitnehmer den Ausdruck des ermittelten Ergebnisses des Pendlerrechners für Zwecke der Berücksichtigung bei der Einkommensteuerveranlagung heranzuziehen und aufzubewahren.
-(7) Ist die Verwendung des Pendlerrechners nicht möglich (insbesondere weil die Wohnung oder Arbeitsstätte im Ausland liegt) oder liefert der Pendlerrechner dauerhaft kein Ergebnis (insbesondere bei Fehlermeldung wegen Zeitüberschreitung), hat der Arbeitnehmer für die Inanspruchnahme des Pendlerpauschales und des Pendlereuro den für derartige Fälle aufgelegten amtlichen Vordruck zu verwenden. Wenn der Pendlerrechner dauerhaft kein Ergebnis liefert, ist dies durch einen entsprechenden Ausdruck des Pendlerrechners nachzuweisen.
+(6) Das Ergebnis des Pendlerrechners gilt als amtliches Formular im Sinne des § 16 Abs. 1 Z 6 lit. g EStG 1988, das der Arbeitnehmer dem Arbeitgeber ausgedruckt und unterschrieben oder elektronisch signiert übermitteln kann. Erfolgt keine Berücksichtigung des Pendlerpauschales und des Pendlereuro durch den Arbeitgeber bei Anwendung des Lohnsteuertarifs, hat der Arbeitnehmer das Ergebnis des Pendlerrechners für Zwecke der Berücksichtigung bei der Einkommensteuerveranlagung heranzuziehen und aufzubewahren.
+(7) Ist die Verwendung des Pendlerrechners nicht möglich (insbesondere weil die Wohnung oder Arbeitsstätte im Ausland liegt) oder liefert der Pendlerrechner dauerhaft kein Ergebnis (insbesondere bei Fehlermeldung wegen Zeitüberschreitung), hat der Arbeitnehmer für die Inanspruchnahme des Pendlerpauschales und des Pendlereuro das für derartige Fälle vorgesehene amtliche Formular zu verwenden. Wenn der Pendlerrechner dauerhaft kein Ergebnis liefert, ist dies durch einen entsprechenden Ausdruck oder durch ein PDF-Dokument des Pendlerrechners nachzuweisen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40156250","since":"2013-09-20"} -->
@@ -73,7 +73,7 @@ seine engsten persönlichen Beziehungen (zB Familie, Freundeskreis) und einen ei
 (2) Der Steuerpflichtige hat einen eigenen Hausstand, wenn er eine Wohnung besitzt, deren Einrichtung seinen Lebensbedürfnissen entspricht. Ein eigener Hausstand liegt jedenfalls nicht vor, wenn der Steuerpflichtige Räumlichkeiten innerhalb eines Wohnverbandes einer oder mehrerer Person(en), die nicht (Ehe)Partner sind oder mit denen eine Lebensgemeinschaft besteht, mitbewohnt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40163104","since":"2014-06-25","amended_by":"BGBl. II Nr. 154/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40219108","since":"2019-11-07","amended_by":"BGBl. II Nr. 324/2019"} -->
 
 **Inkrafttreten**
 § 5. (1) Diese Verordnung ist vorbehaltlich des Abs. 2 anzuwenden, wenn
@@ -83,6 +83,7 @@ seine engsten persönlichen Beziehungen (zB Familie, Freundeskreis) und einen ei
 - 1. Die Verordnung ist rückwirkend für den Zeitraum vom 1. Jänner 2014 bis zur Zurverfügungstellung des Pendlerrechners anwendbar, wenn dies für den Steuerpflichtigen mit keinen steuerlichen Nachteilen verbunden ist.
 - 2. Trifft Z 1 zu, hat eine Aufrollung gemäß § 77 Abs. 3 EStG 1988 so bald als möglich, jedoch spätestens bis 31. Oktober 2014 zu erfolgen, sofern die technischen und organisatorischen Möglichkeiten beim Arbeitgeber dazu vorliegen und ein aufrechtes Dienstverhältnis bei demselben Arbeitgeber vorliegt.
 - 3. Wurde bereits vor der Anwendbarkeit der Verordnung vom Arbeitnehmer eine Erklärung zur Berücksichtigung des Pendlerpauschales (amtlicher Vordruck L 34) abgegeben, so hat dieser einen Ausdruck des ermittelten Ergebnisses des Pendlerrechners (§ 3 Abs. 6) bis spätesten 30. September 2014 beim Arbeitgeber abzugeben.
+(3) Elektronische Übermittlungen gemäß § 3 Abs. 6 und 7 in der Fassung BGBl. II Nr. 324/2019 sind nicht vor dem Vorliegen der technischen Voraussetzungen zulässig.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40163105","since":"2014-06-25","amended_by":"BGBl. II Nr. 154/2014"} -->
