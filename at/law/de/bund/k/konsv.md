@@ -1,0 +1,48 @@
+---
+title: "Konsularverordnung"
+short: "KonsV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 327/2019"
+source_id: "20010798"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Konsularverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40219123","since":"2019-11-14"} -->
+
+**Örtliche Zuständigkeit der Berufsvertretungsbehörden**
+§ 1. Die Berufsvertretungsbehörden haben ihre konsularischen Aufgaben gemäß § 3 Abs. 1 KonsG innerhalb ihres jeweiligen, in Anlage 1 angeführten, örtlichen Zuständigkeitsbereichs (sogenannter Konsularbezirk gemäß Art. 1 Abs. 1 lit. b des Wiener Übereinkommens über konsularische Beziehungen, BGBl. Nr. 318/1969) wahrzunehmen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40219124","since":"2019-11-14"} -->
+
+**Zuständigkeit der von Honorarkonsulinnen oder Honorarkonsuln geleiteten Konsulate**
+§ 2. Die von Honorarkonsulinnen oder Honorarkonsuln geleiteten Konsulate haben
+- 1. ihre Aufgaben im Rahmen der ihnen dafür unter Berücksichtigung des ehrenamtlichen Charakters ihrer Tätigkeit zur Verfügung stehenden zeitlichen und materiellen Möglichkeiten unter Aufsicht der jeweils örtlich zuständigen Berufsvertretungsbehörde wahrzunehmen. Kann das Konsulat nicht erreicht oder nicht tätig werden, so geht die Zuständigkeit auf die Aufsicht führende Berufsvertretungsbehörde über;
+- 2. konsularischen Schutz gemäß § 3 Abs. 2 KonsG zu leisten und die ihnen zusätzlich übertragenen, in Anlage 2 angeführten Aufgaben nach dem Passgesetz 1992, BGBl. Nr. 839/1992, und dem Konsularbeglaubigungsgesetz, BGBl. I Nr. 95/2012, wahrzunehmen; und
+- 3. ihre Aufgaben innerhalb ihres jeweiligen, aus Anlage 2 ersichtlichen örtlichen Zuständigkeitsbereichs (sogenannter Konsularbezirk gemäß Art. 1 Abs. 1 lit. b des Wiener Übereinkommens über konsularische Beziehungen) wahrzunehmen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40219125","since":"2019-11-14"} -->
+
+**Inkrafttreten**
+§ 3. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40219126","since":"2019-11-14"} -->
+
+**Anlage 1**
+**Örtliche Zuständigkeit von Berufsvertretungsbehörden**
+(Anm.: Anlage 1 als PDF dokumentiert)
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40219127","since":"2019-11-14"} -->
+
+**Anlage 2**
+**Zuständigkeit von Konsulaten, die von Honorarkonsulinnen oder Honorarkonsuln geleiteten werden**
+(Anm.: Anlage 2 als PDF dokumentiert)
