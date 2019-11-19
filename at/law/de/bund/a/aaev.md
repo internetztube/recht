@@ -13,7 +13,7 @@ language_status: "official"
 # Allgemeine Abwasseremissionsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40214691","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40219195","since":"2019-11-19","amended_by":"BGBl. II Nr. 332/2019"} -->
 
 **Geltungsbereich und Begriffsbestimmungen**
 § 1. (1) Diese Verordnung gilt für die Einleitung von
@@ -32,7 +32,7 @@ in Fließgewässer oder öffentliche Kanalisationen. Die Bestimmungen dieser Ver
 - 3. untertägig oder obertägig bei Bergbautätigkeiten anfallendem Grundwasser (siehe technische Norm betreffend „Hydrologie – Hydrographische Fachausdrücke und Zeichen“ gemäß Anlage A Abschnitt IV der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung);
 - 4. Tiefengrundwasser aus dem Bohrlochbergbau;
 - 5. natürlich anfallendem oder künstlich erschlossenem Thermalwasser;
-- 6. Wasser aus Heilquellen oder Heilmooren (§ 37 WRG 1959)
+- 6. Wasser aus Heilquellen oder Heilmooren (§ 37 Wasserrechtsgesetz 1959, WRG 1959, BGBl. Nr. 215/1959)
 in Fließgewässer oder öffentliche Kanalisationen.
 (3) Im Sinne dieser Verordnung ist:
 - 1. Abwasser:
@@ -277,24 +277,25 @@ bezieht sich auf die Beschaffenheit des Abwassers im Ablauf der Teilstromreinigu
 - 3. Für Eigen- und Fremdüberwachung sind regelmäßig wiederkehrende Zeitintervalle vorzusehen, sofern nicht auf Grund besonderer Bedingungen des Abwasseranfalles eine Erhöhung der Überwachungshäufigkeit in definierten Zeitperioden (zB Saisonanfall, Campagnebetrieb) zweckmäßig ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12139522","since":"1996-04-20"} -->
+<!-- {"label":"§ 8","id":"NOR40219196","since":"2019-11-19","amended_by":"BGBl. II Nr. 332/2019"} -->
 
 **Anpassung bestehender Anlagen**
 § 8. (1) Für eine am 13. April 1991 rechtmäßig bestehende, in den Geltungsbereich dieser Verordnung fallende Abwassereinleitung endet die Frist gemäß § 33c Abs. 1 WRG 1959 für die Anpassung der nach § 4 Abs. 1 maßgeblichen Parameter an die Emissionsbegrenzungen der Anlage A mit Ablauf des 13. April 2001; enthält das Abwasser maßgebliche gefährliche Inhaltsstoffe der Anlage B, so endet die Anpassungsfrist mit Ablauf des 13. April 1996.
-(2) Sofern in einer Verordnung gemäß § 4 Abs. 3 keine abweichende Regelung getroffen wird, gelten auch für eine derartige Verordnung die in Anlage D festgelegten Anpassungsfristen ab dem Zeitpunkt ihres Inkrafttretens.
-(3) Im Falle der individuellen Beurteilung gemäß § 4 Abs. 4 ist Anlage D sinngemäß anzuwenden.
-(4) Für eine rechtmäßig bestehende Einleitung einer Abwassermischung, die gemäß § 4 Abs. 5 Z 1 (Zuordnung) beurteilt werden kann, gilt je nach Zuordnung entweder Anlage D oder die in der maßgeblichen Verordnung nach § 4 Abs. 3 vorgesehene Anpassungsregelung. Muß die Abwassermischung gemäß § 4 Abs. 5 Z 2 oder 3 (Mischungsrechnung oder individuelle Festlegung) beurteilt werden, so beginnt die Anpassung mit der kürzesten in den maßgeblichen Verordnungen nach § 4 Abs. 3 festgelegten Frist oder der in Anlage D festgelegten Frist, wenn alle für die Abwassermischung maßgeblichen Verordnungen nach § 4 Abs. 3 in Kraft getreten sind. Wird bei einem Teilstrom einer Abwassermischung die Emissionsbegrenzung für einen maßgeblichen gefährlichen Abwasserinhaltsstoff nach § 4 Abs. 7 Z 1 festgelegt, so ist auch die Anpassungsregelung der für den Teilstrom geltenden Verordnung nach § 4 Abs. 3 anzuwenden.
+(2) Sofern in einer Verordnung gemäß § 4 Abs. 3 keine abweichende Regelung getroffen wird, gelten auch für eine derartige Verordnung die in Anlage C festgelegten Anpassungsfristen ab dem Zeitpunkt ihres Inkrafttretens.
+(3) Im Falle der individuellen Beurteilung gemäß § 4 Abs. 4 ist Anlage C sinngemäß anzuwenden.
+(4) Für eine rechtmäßig bestehende Einleitung einer Abwassermischung, die gemäß § 4 Abs. 5 Z 1 (Zuordnung) beurteilt werden kann, gilt je nach Zuordnung entweder Anlage C oder die in der maßgeblichen Verordnung nach § 4 Abs. 3 vorgesehene Anpassungsregelung. Muß die Abwassermischung gemäß § 4 Abs. 5 Z 2 oder 3 (Mischungsrechnung oder individuelle Festlegung) beurteilt werden, so beginnt die Anpassung mit der kürzesten in den maßgeblichen Verordnungen nach § 4 Abs. 3 festgelegten Frist oder der in Anlage C festgelegten Frist, wenn alle für die Abwassermischung maßgeblichen Verordnungen nach § 4 Abs. 3 in Kraft getreten sind. Wird bei einem Teilstrom einer Abwassermischung die Emissionsbegrenzung für einen maßgeblichen gefährlichen Abwasserinhaltsstoff nach § 4 Abs. 7 Z 1 festgelegt, so ist auch die Anpassungsregelung der für den Teilstrom geltenden Verordnung nach § 4 Abs. 3 anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40214693","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40219197","since":"2019-11-19","amended_by":"BGBl. II Nr. 332/2019"} -->
 
 **Inkrafttreten**
 § 9. (1) Die Verordnung über die Allgemeine Begrenzung von Abwasseremissionen in Fließgewässer und öffentliche Kanalisationen, BGBl. Nr. 179/1991, sowie der Abschnitt I des BGBl. Nr. 537/1993 treten mit Inkrafttreten dieser Verordnung außer Kraft.
 (2) § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 63/2018 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (3) § 1 Abs. 2 Z 3, § 1 Abs. 3 Z 25, § 7 Abs. 4, Anlage A Pkt. 2.4, Pkt. 30 und Pkt. 38, Anlage A Fußnoten aa), c Z 1 und Z 2, d und Anlage B Pkt. 38 in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage C außer Kraft.
+(4) § 1 Abs. 2 Z 6, § 8, Anlage A und Anlage C in der Fassung der Verordnung BGBl. II Nr. 332/2019 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40214694","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40219198","since":"2019-11-19","amended_by":"BGBl. II Nr. 332/2019"} -->
 
 **ANLAGE A**
 **Emissionsbegrenzungen gemäß § 4**
@@ -309,7 +310,7 @@ bezieht sich auf die Beschaffenheit des Abwassers im Ablauf der Teilstromreinigu
 | 2.5 | Beeinträchtigung der biologischen Abbauvorgänge | – | c) |
 | 3. | Abfiltrierbare Stoffe | 30 mg/l 50 mg/l bei betrieblichen Abwässern mit vorwiegend ungelösten anorganischen Stoffen | keine Beeinträchtigungen des Betriebes von Kanalisations- und Abwasserreinigungsanlagen |
 | 4. | Absetzbare Stoffe | 0,3 ml/l | 10 ml/l oder keine den Kanalisationsbetrieb beeinträchtigende Ablagerungen |
-| 5. | pH-Wert | 6,5–8,5 | 6,5–9,5 |
+| 5. | pH-Wert | 6,5–8,5 | 6,5 – 9,5 d) |
 | A.2Anorganische Parameter |
 | 6. | Aluminium ber. als Al | 2 mg/l | durch absetzbare Stoffe begrenzt |
 | 7. | Arsen ber. als As | 0,1 mg/l | 0,1 mg/l |
@@ -328,13 +329,13 @@ bezieht sich auf die Beschaffenheit des Abwassers im Ablauf der Teilstromreinigu
 | 20. | Zinn ber. als Sn | 2,0 mg/l | 2,0 mg/l |
 | 21. | Freies Chlor ber. als Cl2 | 0,2 mg/l | 0,2 mg/l |
 | 22. | Gesamtchlor ber. als Cl2 | 0,4 mg/l | 0,4 mg/l |
-| 23. | Ammonium ber. als N | 10 mg/l | d) |
+| 23. | Ammonium ber. als N | 10 mg/l | e) |
 | 24. | Chlorid ber. als Cl | durch GA, GD oder GF begrenzt | – |
 | 25. | Cyanid, leicht freisetzbar ber. als CN | 0,1 mg/l | 0,1 mg/l |
 | 26. | Fluorid ber. als F | 10 mg/l | 20 mg/l |
 | 27. | Nitrat ber. als N | a) | – |
 | 28. | Nitrit ber. als N | 1,0 mg/l | 10 mg/l |
-| 29. | Gesamt-Phosphor ber. als P | 2 mg/l e) | – |
+| 29. | Gesamt-Phosphor ber. als P | 2 mg/l f) | – |
 | 30. | Sulfat ber. als SO4 | a) | 200 mg/l, aa) |
 | 31. | Sulfid ber. als S | 0,1 mg/l | 1,0 mg/l |
 | 32. | Sulfit ber. als SO3 | 1,0 mg/l | 10 mg/l |
@@ -343,7 +344,7 @@ bezieht sich auf die Beschaffenheit des Abwassers im Ablauf der Teilstromreinigu
 | 34. | Chem. Sauerstoffbedarf, CSB ber. als O2 | 75 mg/l | – |
 | 35. | Biochem. Sauerstoffbedarf, BSB5 ber. als O2 | 20 mg/l | – |
 | 36. | Adsorb. org. geb. Halogene, (AOX) ber. als Cl | 0,5 mg/l | 0,5 mg/l |
-| 37. | Schwerflüchtige lipophile Stoffe | 20 mg/l | 100 mg/l |
+| 37. | Schwerflüchtige lipophile Stoffe | 20 mg/l | 100 mg/l g) |
 | 38. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 | 39. | Ausblasbare org. geb. Halogene (POX), ber. als Cl | 0,1 mg/l | 0,1 mg/l |
 | 40. | Phenolindex ber. als Phenol | 0,1 mg/l | 10 mg/l |
@@ -356,8 +357,10 @@ bezieht sich auf die Beschaffenheit des Abwassers im Ablauf der Teilstromreinigu
   - 1. das Abwasser im Sauerstoffverbrauchshemmtest nach der Methode betreffend „Toxizität – Hemmung des Sauerstoffverbrauchs“ gemäß Anlage A Abschnitt II der MVW eine Hemmung des Sauerstoffverbrauches von größer als 50% aufweist oder
   - 2. das Abwasser im Nitrifikationshemmtest nach der Methode betreffend „Toxizität – Hemmung der Nitrifikation“ gemäß Anlage A Abschnitt II der MVW eine Hemmung der Nitrifikationsvorgänge von größer als 50% aufweist.
 Liegt bei einem Versuch gemäß Z 1 oder 2 das Versuchsergebnis unter dem jeweils genannten Kriterium, ohne daß der Verdacht der Beeinträchtigung der biologischen Abbauvorgänge in der Abwasserreinigungsanlage ausgeräumt werden kann, so ist mittels Bestätigungstest das Ergebnis des Versuches gemäß Z 1 oder 2 abzusichern. Die Einzelheiten dieses Bestätigungstestes sind von der Wasserrechtsbehörde unter Berücksichtigung der Gegebenheiten der Abwassereinleitung derart festzulegen, daß Aussagen über die langfristige Beeinträchtigung des Abbauvermögens und der Wachstumsverhältnisse der von der Einleitung betroffenen Biozönose der öffentlichen Abwasserreinigungsanlage gewonnen werden können.
-- d) Im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festlegen.
-- e) Im Einzugsgebiet von nationalen oder internationalen Seen ist die Anforderung auf wenigstens 1 mg/l zu verschärfen.
+- d) Für Anwendungen, insbesondere im Gastgewerbe, wo unter Berücksichtigung der Kriterien des § 12a WRG 1959 Schwerkraft-Fettabscheider als Hauptreinigungsschritt den Stand der Technik darstellen, ist im Einzelfall nach Zustimmung des Kanalisationsunternehmens eine Erweiterung des Emissionsbereiches auf 5,0-9,5 zulässig.
+- e) Im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festlegen.
+- f) Im Einzugsgebiet von nationalen oder internationalen Seen ist die Anforderung auf wenigstens 1 mg/l zu verschärfen.
+- g) Für Anwendungen, insbesondere im Gastgewerbe, wo unter Berücksichtigung der Kriterien des § 12a WRG 1959 Schwerkraft-Fettabscheider als Hauptreinigungsschritt den Stand der Technik darstellen, ist eine Emissionsbegrenzung von 200 mg/l zulässig.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40214695","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
@@ -390,10 +393,10 @@ Für folgende gefährliche Abwasserinhaltsstoffe ist die Frist gemäß § 33b Ab
 | 40 | Phenolindex |
 | 42 | Summe der flücht. aromatischen Kohlenwasserstoffe Benzol, Toluol und Xylole (BTX) |
 
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12139527","since":"1996-04-20"} -->
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40219199","since":"2019-11-19","amended_by":"BGBl. II Nr. 332/2019"} -->
 
-**ANLAGE D**
+**ANLAGE C**
 Anpassungsfristen gemäß § 33c Abs. 1 WRG 1959:
 1. Für die Einleitung von Abwasser mit gefährlichen Inhaltsstoffen nach Anlage B: fünf Jahre
 2. Für die Einleitung von Abwasser mit Inhaltsstoffen gemäß Anlage A ausgenommen jener gemäß Anlage B: zehn Jahre.
