@@ -160,11 +160,12 @@ Institute, die über eine Akkreditierung gemäß Bundesgesetz über die Akkredit
 § 8. Für eine bei Inkrafttreten dieser Verordnung bestehende Abwassereinleitung gemäß §§ 32 und 32b WRG 1959 sind die in Anlagen A bis C beschriebenen Methoden und technischen Normen anzuwenden. Dabei ist für den Parameter „Fischtoxizität“ die Methode des Parameters „Fischeitoxizität“ und für den Parameter „Summe der Kohlenwasserstoffe“ die Methode des Parameters „Kohlenwasserstoff-Index“ heranzuziehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40214703","since":"2019-05-28","amended_by":"BGBl. II Nr. 133/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40219204","since":"2019-11-19","amended_by":"BGBl. II Nr. 332/2019"} -->
 
 **Inkrafttreten**
 § 9. (1) Diese Verordnung tritt zum gleichen Zeitpunkt wie die Methodenanpassungsverordnung Wasser, BGBl. II Nr. 128/2019, in Kraft.
 (2) Die Anlagen A bis D in der Fassung der Verordnung BGBl. II Nr. 133/2019, treten am 24. Mai 2019 in Kraft.
+(3) Anlage A Abschnitt V in der Fassung der Verordnung BGBl. II Nr. 332/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40214668","since":"2019-05-24"} -->
@@ -178,7 +179,7 @@ Institute, die über eine Akkreditierung gemäß Bundesgesetz über die Akkredit
 - 5. Richtlinie 2010/75/EU über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung) (im Folgenden: IE-Richtlinie) (ABl. Nr. L 334 vom 17.12.2010 S. 17, in der Fassung der Berichtigung ABl. Nr. L 158 vom 19.06.2012 S. 25).
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40214704","since":"2019-05-24","amended_by":"BGBl. II Nr. 133/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40219205","since":"2019-11-19","amended_by":"BGBl. II Nr. 332/2019"} -->
 
 **Anlage A**
 **Methodenvorschriften für Emissionsmessungen**
@@ -613,11 +614,14 @@ Die Methoden und technischen Normen der nachstehenden Listen sind im Rahmen der 
 | Trockenmasse – Schlämme | ÖNORM EN 12880 | 2000-12-01 |
 **Abschnitt V**
 Folgende branchenspezifische Abwasseremissionsverordnungen enthalten von Anlage A Abschnitt I abweichende Bestimmungen zur Abwassermengenmessung und von Anlage A Abschnitt II Spalte 3 abweichende oder spezielle Bestimmungen zur Probenahme:
-(1) 1. AEV für kommunales Abwasser
-Für die 1. AEV für kommunales Abwasser, BGBl. Nr. 210/1996 idF BGBl. II Nr. 392/2000, gilt:
+(1) Allgemeine Abwasseremissionsverordnung – AAEV
+Für die AAEV, BGBl. Nr. 186/1996 in der Fassung der Verordnung BGBl. II Nr. 332/2019 gilt:
+Die Parameter schwerflüchtige lipophile Stoffe (SLS), pH-Wert, absetzbare Stoffe und abfiltrierbare Stoffe sind bei Anwendungen, insbesondere im Gastgewerbe, wo unter Berücksichtigung der Kriterien des § 12a WRG 1959 Schwerkraft-Fettabscheider als Hauptreinigungsschritt den Stand der Technik darstellen, an der qualifizierten Stichprobe zu bestimmen.
+(2) 1. AEV für kommunales Abwasser
+Für die 1. AEV für kommunales Abwasser, BGBl. Nr. 210/1996 in der Fassung der Verordnung BGBl. II Nr. 128/2019, gilt:
 Bei einer Abwasserreinigungsanlage der Größenklasse I oder der Größenklasse II nicht größer als 1 000 EW60 gemäß Anlage A der 1. AEV für kommunales Abwasser sind die Abwasserparameter anhand einer nicht abgesetzten homogenisierten Zweistundenmischprobe oder qualifizierten Stichprobe zu bestimmen.
-(2) 3. AEV für kommunales Abwasser
-Für die 3. AEV für kommunales Abwasser, BGBl. II Nr. 249/2006, gilt:
+(3) 3. AEV für kommunales Abwasser
+Für die 3. AEV für kommunales Abwasser, BGBl. II Nr. 249/2006 in der Fassung der Verordnung BGBl. II Nr. 128/2019, gilt:
 - 1. Der Parameter Absetzbare Stoffe ist
 - a) anhand einer nicht abgesetzten homogenisierten Stichprobe zu bestimmen, sofern die Probenahme aus einer Speichereinrichtung erfolgen kann, in welcher das gesamte gereinigte Abwasser vor der Ableitung gespeichert wird und zu Folge des verfügbaren Speichervolumens ein Tagesausgleich der Konzentrationsschwankungen erzielt wird oder
 - b) sofern eine Speichereinrichtung gemäß lit. a nicht vorhanden ist, anhand von mindestens fünf Stichproben zu bestimmen, die über einen Messzeitraum von mindestens zwei Stunden entnommen werden. Dabei haben die Entnahme der ersten Stichprobe am Beginn des Messzeitraums, die Entnahme der letzten Stichprobe am Ende des Messzeitraums und die Entnahmen der restlichen Stichproben zeitlich gleichmäßig verteilt über den Messzeitraum zu erfolgen. Der Messzeitraum ist derart festzulegen, dass durch die in ihm erfolgenden Stichprobennahmen eine Situation mit hoher Belastung der Abwasserreinigungsanlage erfasst wird.
@@ -628,35 +632,35 @@ Für die 3. AEV für kommunales Abwasser, BGBl. II Nr. 249/2006, gilt:
 - a) Ablesung eines im Zulauf zur Wasserversorgungsanlage des Einzelobjekts angeordneten Wasserzählers oder
 - b) eine andere gleichwertige Messmethode, sofern sie genau und nachvollziehbar beschrieben ist und entsprechend der Beschreibung ausgeführt wird,
 ermittelt werden.
-(3) AEV Aquakultur
-Für die AEV Aquakultur, BGBl. II Nr. 397/2004, gilt:
+(4) AEV Aquakultur
+Für die AEV Aquakultur, BGBl. II Nr. 397/2004 in der Fassung der Verordnung BGBl. II Nr. 128/2019, gilt:
 Die Parameter Ges. geb. Stickstoff (TNb), Phosphor-Gesamt, Biochemischer Sauerstoffbedarf (BSB5) und Ges. org. geb. Kohlenstoff (TOC) sind anhand nicht abgesetzter homogenisierter Stichproben zu bestimmen.
-(4) AEV Fahrzeugtechnik
-Für die AEV Fahrzeugtechnik, BGBl. II Nr. 265/2003, gilt:
+(5) AEV Fahrzeugtechnik
+Für die AEV Fahrzeugtechnik, BGBl. II Nr. 265/2003 in der Fassung der Verordnung BGBl. II Nr. 128/2019, gilt:
 - 1. Die Parameter Toxizität, Blei, Cadmium, Chrom-Gesamt, Eisen, Kupfer, Nickel, Quecksilber, Zink, Phosphor-Gesamt, Sulfat, Ges. org. geb. Kohlenstoff (TOC), Chemischer Sauerstoffbedarf (CSB), Biochemischer Sauerstoffbedarf (BSB5), Adsorb. Org. geb. Halogene (AOX), Schwerflüchtige lipophile Stoffe, Kohlenwasserstoff-Index und Summe anion. und nichtion. Tenside sind anhand einer nicht abgesetzten homogenisierten qualifizierten Stichprobe zu bestimmen.
 - 2. Ein gemäß § 4 Abs. 3 AAEV zusätzlich vorgeschriebener Parameter nach Anhang A der AAEV ist an Hand einer nicht abgesetzten homogenisierten qualifizierten Stichprobe zu bestimmen.
-(5) AEV Industrieminerale
-Für die AEV Industrieminerale, BGBl. II Nr. 347/1997, gilt:
+(6) AEV Industrieminerale
+Für die AEV Industrieminerale, BGBl. II Nr. 347/1997 in der Fassung der Verordnung BGBl. II Nr. 128/2019, gilt:
 - 1. Die Parameter Fischeitoxizität, Aluminium, Blei, Cadmium, Chrom-Gesamt, Cobalt, Eisen, Kupfer, Nickel, Zink, Ammonium, Fluorid, Sulfat, Chemischer Sauerstoffbedarf (CSB), Adsorb. Org. geb. Halogene (AOX), Kohlenwasserstoff-Index und Phenolindex sind anhand einer nicht abgesetzten homogenisierten Zweistundenmischprobe oder qualifizierten Stichprobe zu bestimmen. Bei diskontinuierlicher Entleerung eines Stapelbehälters gilt die Stichprobe als Zweistundenmischprobe oder qualifizierte Stichprobe für das entleerte Abwasservolumen.
 - 2. Ein gemäß § 4 Abs. 3 AAEV zusätzlich vorgeschriebener Abwasserparameter ist anhand einer nicht abgesetzten homogenisierten Zweistundenmischprobe oder qualifizierten Stichprobe zu bestimmen.
-(6) AEV Kühlsysteme und Dampferzeuger
-Für die AEV Kühlsysteme und Dampferzeuger, BGBl. II Nr. 266/2003, gilt:
+(7) AEV Kühlsysteme und Dampferzeuger
+Für die AEV Kühlsysteme und Dampferzeuger, BGBl. II Nr. 266/2003 in der Fassung der Verordnung BGBl. II Nr. 128/2019, gilt:
 - 1. Die Parameter Toxizität, Blei, Cadmium, Chrom-Gesamt, Eisen, Kupfer, Nickel, Vanadium, Zink, Ammonium, Phosphor-Gesamt, Ges. org. geb. Kohlenstoff (TOC), Chemischer Sauerstoffbedarf (CSB), Adsorb. Org. geb. Halogene (AOX) und Kohlenwasserstoff-Index sind anhand einer nicht abgesetzten homogenisierten qualifizierten Stichprobe zu bestimmen. Bei Entleerung eines Stapelbehälters oder einer Chargenbehandlungsanlage gilt die Stichprobe als qualifizierte Stichprobe.
 - 2. Ein bei Abwasser gemäß § 1 Abs. 3 (offene Umlaufkühlsysteme) oder 4 (Kesselanlagen) der AEV Kühlsysteme und Dampferzeuger gemäß § 4 Abs. 3 AAEV zusätzlich vorgeschriebener Parameter ist anhand einer nicht abgesetzten homogenisierten qualifizierten Stichprobe zu bestimmen.
 - 3. Bei einer Einleitung gemäß § 1 Abs. 5 (geschlossene Umlaufkühlsysteme) der AEV Kühlsysteme und Dampferzeuger ist ein Parameter des Anhangs A der AAEV anhand einer nicht abgesetzten homogenisierten qualifizierten Stichprobe zu bestimmen. Bei Entleerung eines Stapelbehälters oder einer Chargenbehandlungsanlage gilt die Stichprobe als qualifizierte Stichprobe.
-(7) AEV Soda
-Für die AEV Soda, BGBl. Nr. 92/1996, gilt:
+(8) AEV Soda
+Für die AEV Soda, BGBl. Nr. 92/1996 in der Fassung der Verordnung BGBl. II Nr. 128/2019, gilt:
 Der Abwasserparameter Abfiltrierbare Stoffe ist anhand einer mengenproportionalen nicht abgesetzten Tagesmischprobe zu bestimmen.
-(8) AEV Wasch- und Chemischreinigungsprozesse
-Für die AEV Wasch- und Chemischreinigungsprozesse, BGBl. II Nr. 267/2003, gilt:
+(9) AEV Wasch- und Chemischreinigungsprozesse
+Für die AEV Wasch- und Chemischreinigungsprozesse, BGBl. II Nr. 267/2003 in der Fassung der Verordnung BGBl. II Nr. 128/2019, gilt:
 - 1. Die Parameter Adsorbierbare org. geb. Halogene (AOX) und Ausblasbare org. geb. Halogene (POX) des Anhangs B der AEV Wasch- und Chemischreinigungsprozesse sind anhand nicht abgesetzter homogenisierter qualifizierter Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen.
 - 2. Ein gemäß § 4 Abs. 3 AAEV zusätzlich vorgeschriebener Parameter ist anhand einer nicht abgesetzten homogenisierten qualifizierten Stichprobe zu bestimmen.
-(9) AEV Wasseraufbereitung
-Für die AEV Wasseraufbereitung, BGBl. Nr. 892/1995, gilt:
+(10) AEV Wasseraufbereitung
+Für die AEV Wasseraufbereitung, BGBl. Nr. 892/1995 in der Fassung der Verordnung BGBl. II Nr. 128/2019, gilt:
 - 1. Die Parameter Fischeitoxizität, Aluminium, Arsen, Blei, Cadmium, Eisen, Kupfer, Mangan, Quecksilber, Zink, Chlorid, Ges. geb. Stickstoff, Phosphor-Gesamt, Sulfat, Ges. org. geb. Kohlenstoff (TOC), Chemischer Sauerstoffbedarf (CSB), Biochemischer Sauerstoffbedarf (BSB5), Adsorb. Org. geb. Halogene (AOX), Summe anion. und nichtion. Tenside sind anhand einer nicht abgesetzten homogenisierten Zweistundenmischprobe oder qualifizierten Stichprobe zu bestimmen; bei biologischer Behandlung des Abwassers ist der Parameter Ges. geb. Stickstoff anhand einer mengenproportionalen nicht abgesetzten homogenisierten Mischprobe zu bestimmen, die über einen Zeitraum von bis zu 24 Stunden gezogen wird.
 - 2. Ein gemäß § 4 Abs. 3 AAEV zusätzlich vorgeschriebener Abwasserparameter ist anhand einer nicht abgesetzten homogenisierten Zweistundenmischprobe oder qualifizierten Stichprobe zu bestimmen.
-(10) Indirekteinleiterverordnung
-Für die Indirekteinleiterverordnung (IEV), BGBl. II Nr. 222/1998 idF BGBl. II Nr. 523/2006 gilt:
+(11) Indirekteinleiterverordnung
+Für die Indirekteinleiterverordnung (IEV), BGBl. II Nr. 222/1998 in der Fassung der Verordnung BGBl. II Nr. 332/2019, gilt:
 Es wird auf die Bestimmung zur erleichterten Überwachung von wasserrechtlich nicht bewilligungspflichtigen Indirekteinleitungen gemäß § 4 Abs. 4 IEV hingewiesen.
 **Abschnitt VI**
 Die Analyse der Prioritären Stoffe im Abwasser im Rahmen der Messung von Emissionen aus Punktquellen gemäß EmRegV-OW ist mit folgenden Analysenmethoden vorzunehmen:
