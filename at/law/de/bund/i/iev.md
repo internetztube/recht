@@ -132,7 +132,7 @@ in einem Zeitraum von zwei Jahren zu berichten, sofern das Kanalisationsunterneh
 (4) Im Einvernehmen zwischen Wasserrechtsbehörde und Kanalisationsunternehmen können die Berichte nach Abs. 2 und 3 auch telegrafisch, fernschriftlich, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12141898","since":"1998-07-12"} -->
+<!-- {"label":"§ 7","id":"NOR40219202","since":"2019-11-19","amended_by":"BGBl. II Nr. 332/2019"} -->
 
 **Inkrafttreten und Übergangsbestimmungen für bestehende Indirekteinleitungen**
 § 7. (1) Diese Verordnung tritt am 12. Juli 1998 in Kraft. Die erstmalige Vorlage eines Berichtes gemäß § 6 Abs. 2 und 3 hat bis 12. Juli 2001 zu erfolgen.
@@ -143,6 +143,7 @@ in einem Zeitraum von zwei Jahren zu berichten, sofern das Kanalisationsunterneh
 mitzuteilen. Eine derartige Mitteilung ist nicht erforderlich, wenn am Tag des Inkrafttretens dieser Verordnung eine rechtliche Regelung zwischen dem Indirekteinleiter und dem Kanalisationsunternehmen mit gleichartigem Inhalt besteht oder wenn eine solche Mitteilung nachweislich schon früher erfolgt ist.
 (3) Eine bei Inkrafttreten dieser Verordnung bestehende Indirekteinleitung, für die gemäß § 2 eine wasserrechtliche Bewilligung erforderlich wäre und die am 11. Juli 1997 bewilligt war (§§ 32 Abs. 4 oder 33g Abs. 3 WRG 1959), ist nach Maßgabe jener Bewilligung von der Bewilligungspflicht des § 32b Abs. 5 WRG 1959 ausgenommen; eine allfällige Befristung endet nicht vor Ablauf des 11. Juli 1999.
 (4) Für eine bei Inkrafttreten dieser Verordnung bestehende Indirekteinleitung, für die gemäß § 2 eine wasserrechtliche Bewilligung erforderlich wäre und die nicht unter Abs. 3 fällt, gilt diese Bewilligungspflicht erst ab dem 12. Juli 1999, wenn sie mit Zustimmung des Kanalisationsunternehmens erfolgt und für sie längstens innerhalb von sechs Monaten ab Inkrafttreten dieser Verordnung eine wasserrechtliche Bewilligung (§ 114 WRG 1959) beantragt wird; eine Bewilligung darf bereits vor dem 12. Juli 1999 erteilt werden.
+(5) § 4 Abs. 5a in der Fassung der Verordnung BGBl. II Nr. 332/2019 tritt ein Jahr nach Ablauf des Tages der Kundmachung in Kraft. Anlage B in der Fassung der Verordnung BGBl. II Nr. 332/2019 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12141899","since":"1998-07-12"} -->
@@ -175,7 +176,7 @@ Die in Klammern gesetzte Ziffernfolge nach einem Herkunftsbereich ist identisch 
 - 22. Physikalisch-chemische oder biologische Abfallbehandlung (12.2)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12141900","since":"1998-07-12"} -->
+<!-- {"label":"Anl. 2","id":"NOR40219203","since":"2019-11-19","amended_by":"BGBl. II Nr. 332/2019"} -->
 
 **Anlage B**
 **Schwellenwerte für Tagesfrachten gefährlicher Abwasserinhaltsstoffe nach § 3 Z 1**
@@ -211,7 +212,7 @@ Die in Klammern gesetzte Ziffernfolge nach einem Herkunftsbereich ist identisch 
 | Sulfid ber. als S | 2,0 |
 | Adsorbierbare organisch gebundene Halogene |
 | (AOX) ber. als Cl | 1,0 |
-| Summe der Kohlenwasserstoffe | 20,0 |
+| Kohlenwasserstoff-Index | 20,0 |
 | Ausblasbare organisch gebundene Halogene |
 | (POX) ber. als Cl | 0,2 |
 | Phenolindex | 20,0 |
