@@ -13,11 +13,11 @@ language_status: "official"
 # Burgenländische Lebensmittelkontrollgebührenverordnung 2019
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40020527","since":"2019-01-09"} -->
+<!-- {"label":"§ 1","id":"LBG40021636","since":"2019-11-20","amended_by":"LGBl. Nr. 84/2019"} -->
 
 **§ 1**
 **Gebühren**
-(1) Die Höhe der Gebühren gemäß § 2 des Burgenländischen Lebensmittelkontrollgebührengesetzes - Bgld. LMKGG, LGBl. Nr. 12/2008, in der Fassung des Gesetzes LGBl. Nr. 79/2013, sowie die Höhe der Zuschläge zu den Gebühren werden in der Anlage 1 festgesetzt. Sollte die Zusammenrechnung aller Untersuchungstätigkeiten der Schlachttier- und Fleischuntersuchung die Höhe der Mindestgebühr nicht erreichen, ist die Mindestgebühr zu verrechnen.
+(1) Die Höhe der Gebühren gemäß § 2 des Burgenländischen Lebensmittelkontrollgebührengesetzes - Bgld. LMKGG, LGBl. Nr. 12/2008, in der Fassung des Gesetzes LGBl. Nr. 79/2013, sowie die Höhe der Zuschläge zu den Gebühren werden in der Anlage 1 festgesetzt. Sollte die Zusammenrechnung aller Untersuchungstätigkeiten der Schlachttier- und Fleischuntersuchung die Höhe der Mindestgebühr nicht erreichen, ist die Mindestgebühr zu verrechnen. Die Höhe der Gebühren der Trichinenuntersuchung gemäß § 5 Z 2 Lebensmittelhygiene-Direktvermarktungsverordnung, BGBl. II Nr. 108/2006, in der Fassung der Verordnung BGBl. II Nr. 210/2012, wird in Anlage 3 festgesetzt.
 (2) Die Gebühren gemäß Abs. 1 gelten nicht für Großbetriebe im Sinne des § 64 Abs. 4 Lebensmittelsicherheits- und Verbraucherschutzgesetz - LMSVG, BGBl. I Nr. 13/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018.
 
 ## § 2
@@ -39,12 +39,13 @@ Die Höhe der Entschädigung gemäß § 7 Burgenländisches Lebensmittelkontroll
 - 3. die Art des zu erbringenden Nachweises über die Zahlung des Vorschusses.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40020530","since":"2019-01-09"} -->
+<!-- {"label":"§ 4","id":"LBG40021638","since":"2019-11-20","amended_by":"LGBl. Nr. 84/2019"} -->
 
 **§ 4**
 **Inkrafttreten und Außerkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Gleichzeitig tritt die Burgenländische Lebensmittelkontrollgebührenverordnung - Bgld. LMKG-VO, LGBl. Nr. 84/2010, außer Kraft.
+(3) § 2 und die Anlage 2 in der Fassung der Verordnung LGBl. Nr. 84/2019 treten rückwirkend mit 1. Jänner 2019 in Kraft. Die Anlagen 1 und 3 in der Fassung der Verordnung LGBl. Nr. 84/2019 treten mit 1. Dezember 2019 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40020560","since":"2019-01-09"} -->
