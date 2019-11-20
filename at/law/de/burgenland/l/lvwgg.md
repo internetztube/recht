@@ -76,7 +76,7 @@ Dienstrechtliche Angelegenheiten betreffend die Präsidentin oder den Präsident
 (9) Die Verfügung über die im Landesvoranschlag veranschlagten Einnahmen und Ausgaben für den Sachaufwand des Landesverwaltungsgerichtes steht der Präsidentin oder dem Präsidenten zu (Verfassungsbestimmung). Soweit die Präsidentin oder der Präsident aus Gründen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit nicht gemäß erster Satz vorgehen kann, hat die Landesregierung dem Landesverwaltungsgericht auch die erforderlichen Sachmittel gemäß dem Landesvoranschlag zur Verfügung zu stellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40014667","since":"2014-01-01"} -->
+<!-- {"label":"§ 7","id":"LBG40021643","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
 
 **§ 7**
 **Vollversammlung**
@@ -87,33 +87,27 @@ Dienstrechtliche Angelegenheiten betreffend die Präsidentin oder den Präsident
 - 3. die Erlassung einer Geschäftsordnung (§ 18);
 - 4. die Beschlussfassung über den Tätigkeitsbericht (§ 20);
 - 5. die Abgabe eines Besetzungsvorschlags (§ 21 Abs. 4);
-- 6. die Amtsenthebung eines Mitglieds (§ 22) oder einer fachkundigen Laienrichterin oder eines fachkundigen Laienrichters (§ 14 Abs. 6);
-- 7. die Mitteilung des Beurteilungsergebnisses der Leistungsfeststellung (§ 29 Abs. 1 Z 4);
-- 8. die Wahrnehmung des Disziplinarrechts (§ 32).
+- 6. die Mitteilung des Beurteilungsergebnisses der Leistungsfeststellung (§ 29 Abs. 1 Z 4).
 (3) Die Vollversammlung ist beschlussfähig, wenn alle Mitglieder des Landesverwaltungsgerichtes, soweit sie nicht von der Entscheidung ausgeschlossen sind, ordnungsgemäß eingeladen worden und wenigstens zwei Drittel der nicht von der Entscheidung ausgeschlossenen Mitglieder anwesend sind. Sie beschließt mit Stimmenmehrheit der abgegebenen Stimmen. Bei Stimmengleichheit gibt die Stimme der Präsidentin oder des Präsidenten den Ausschlag. Eine Stimmenthaltung ist unzulässig.
-(4) Zu einem Beschluss über die Amtsenthebung eines Mitglieds (Abs. 2 Z 6) ist eine Mehrheit von zwei Dritteln der abgegebenen Stimmen erforderlich. Das betroffene Mitglied ist in diesen Fällen von der Beratung und Abstimmung ausgeschlossen.
-(5) Die Vollversammlung ist von der Präsidentin bzw. dem Präsidenten nach Bedarf einzuberufen. Eine Einberufung hat auch binnen drei Wochen zu erfolgen, wenn dies von mindestens einem Viertel der Mitglieder unter gleichzeitiger Vorlage eines begründeten, beschlussfähigen Antrags schriftlich verlangt wird. Wenn nicht sämtliche Mitglieder darauf verzichten, sind sie spätestens eine Woche vor der Sitzung unter Bekanntgabe der Tagesordnung schriftlich zu der Vollversammlung einzuladen. Die Mitwirkung in der Vollversammlung ist für die jeweiligen Mitglieder eine Dienstpflicht.
-(6) Die Beratungen und Abstimmungen der Vollversammlung sind nicht öffentlich. Über die Sitzungen der Vollversammlung ist ein Protokoll zu führen. In diesem sind jedenfalls die begründeten Anträge und die gefassten Beschlüsse festzuhalten.
+(4) Die Vollversammlung ist von der Präsidentin bzw. dem Präsidenten nach Bedarf einzuberufen. Eine Einberufung hat auch binnen drei Wochen zu erfolgen, wenn dies von mindestens einem Viertel der Mitglieder unter gleichzeitiger Vorlage eines begründeten, beschlussfähigen Antrags schriftlich verlangt wird. Wenn nicht sämtliche Mitglieder darauf verzichten, sind sie spätestens eine Woche vor der Sitzung unter Bekanntgabe der Tagesordnung schriftlich zu der Vollversammlung einzuladen. Die Mitwirkung in der Vollversammlung ist für die jeweiligen Mitglieder eine Dienstpflicht.
+(5) Die Beratungen und Abstimmungen der Vollversammlung sind nicht öffentlich. Über die Sitzungen der Vollversammlung ist ein Protokoll zu führen. In diesem sind jedenfalls die begründeten Anträge und die gefassten Beschlüsse festzuhalten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40014668","since":"2014-01-01"} -->
+<!-- {"label":"§ 8","id":"LBG40021644","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
 
 **§ 8**
-**Zusammensetzung der Vollversammlung in Disziplinarangelegenheiten von Mitgliedern des Landesverwaltungsgerichtes**
-(1) Die Präsidentin oder der Präsident darf nicht Mitglied der Vollversammlung in Disziplinarangelegenheiten sein. Der Vorsitz in der Vollversammlung obliegt der Vizepräsidentin oder dem Vizepräsidenten.
-(2) Ist die Vorsitzende oder der Vorsitzende verhindert, ist zur Vertretung dasjenige Mitglied des Landesverwaltungsgerichtes berufen, das dem Landesverwaltungsgericht unter Berücksichtigung einer allfälligen Dienstzeit als Mitglied des Unabhängigen Verwaltungssenates Burgenland am längsten angehört, bei mehreren gleich lang angehörenden Mitgliedern das Mitglied mit der längsten Dienstzeit zum Land Burgenland.
-(3) Die oder der Vorsitzende hat die Vollversammlung in Disziplinarangelegenheiten nach Bedarf einzuberufen. Die Einberufung hat außer in dringenden Fällen schriftlich und unter Bekanntgabe der Tagesordnung zu erfolgen.
-(4) Die Vollversammlung in Disziplinarangelegenheiten ist nur bei Anwesenheit aller nicht befangenen Mitglieder des Landesverwaltungsgerichtes beschlussfähig, wobei eine Anwesenheit von mindestens fünf Personen vorliegen muss. Das vom Disziplinarverfahren betroffene Mitglied ist von der Vollversammlung ausgeschlossen. Die Beschlussfassung erfolgt mit zwei Dritteln der abgegebenen Stimmen. Davon abweichend darf die Verhängung der Disziplinarstrafe der Entlassung nur einstimmig erfolgen. Stimmenthaltung ist nicht zulässig. Die oder der Vorsitzende hat seine Stimme als Letzte oder Letzter abzugeben. Bei Stimmengleichheit gibt die Stimme der oder des Vorsitzenden den Ausschlag.
-(5) Über die Beratung und Abstimmung ist eine Niederschrift aufzunehmen. Darin ist der wesentliche Verlauf der Beratung festzuhalten. Das Abstimmungsergebnis ist außer im Fall der Einstimmigkeit namentlich festzuhalten.
+**Disziplinargericht**
+(1) Disziplinargericht ist das Bundesverwaltungsgericht, welches durch einen Senat entscheidet.
+(2) Das Disziplinargericht ist zuständig zur Entscheidung über eine Amtsenthebung - und zwar über Antrag der Präsidentin oder des Präsidenten des Landesverwaltungsgerichtes oder der Disziplinaranwältin oder des Disziplinaranwaltes - und zur Erlassung von Beschlüssen und Disziplinarerkenntnissen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40014669","since":"2014-01-01"} -->
+<!-- {"label":"§ 9","id":"LBG40021645","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
 
 **3. Abschnitt**
 **Geschäftsgang**
 **§ 9**
 **Einzelrichterinnen, Einzelrichter, Senate**
-(1) Das Landesverwaltungsgericht entscheidet durch Einzelrichter, soweit im Gesetz über das Verfahren der Verwaltungsgerichte oder in den Verwaltungsvorschriften nicht eine Entscheidung durch Senate vorgesehen ist.
+(1) Das Landesverwaltungsgericht entscheidet durch Einzelrichterinnen und Einzelrichter, soweit im Gesetz über das Verfahren der Verwaltungsgerichte oder in den Verwaltungsvorschriften nicht eine Entscheidung durch Senate vorgesehen ist.
 (2) Die Bildung der Senate erfolgt im Rahmen der Geschäftsverteilung. Jeder Senat besteht aus der oder dem Senatsvorsitzenden und zwei sonstigen Mitgliedern des Landesverwaltungsgerichtes, von denen einem die Funktion des Berichterstatters zukommt.
 (3) Sofern gesetzlich die Beteiligung von fachkundigen Laienrichterinnen oder Laienrichtern vorgesehen ist, besteht der Senat aus den fachkundigen Laienrichterinnen oder Laienrichtern und ebenso vielen Mitgliedern des Landesverwaltungsgerichtes, mindestens jedoch aus zwei Mitgliedern des Landesverwaltungsgerichtes. Der Vorsitz und die Berichterstattung obliegen jedenfalls einem Mitglied des Landesverwaltungsgerichtes. Bei Stimmengleichheit gibt die Stimme der oder des Vorsitzenden den Ausschlag.
 (4) Die Senate und die Einzelrichterinnen und -richter entscheiden in den einzelnen Rechtssachen, die ihnen nach den Gesetzen und der Geschäftsverteilung zukommen. Die Präsidentin oder der Präsident weist die anfallenden Rechtssachen der zuständigen Einzelrichterin oder dem zuständigen Einzelrichter oder der oder dem zuständigen Senatsvorsitzenden zu.
@@ -193,17 +187,14 @@ In den Fällen der Z 2 und 3 ist für den Rest der Funktionsdauer eine neue fach
 Dem Landesverwaltungsgericht stehen die bei den Dienststellen des Landes tätigen Amtssachverständigen zur Verfügung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40014676","since":"2014-01-01"} -->
+<!-- {"label":"§ 16","id":"LBG40021646","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
 
 **§ 16**
 **Revisionsbefugnisse**
-(1) Gegen Erkenntnisse des Landesverwaltungsgerichtes kann die Landesregierung wegen Rechtswidrigkeit gemäß Art. 133 Abs. 8 B-VG Revision an den Verwaltungsgerichtshof erheben:
-- 1. in Angelegenheiten, die in der Gesetzgebung Landessache sind, binnen sechs Wochen ab Zustellung an die belangte Behörde,
-- 2. in Angelegenheiten des § 7 Abs. 2 Z 6 (Enthebung eines Mitglieds des Landesverwaltungsgerichtes oder einer fachkundigen Laienrichterin oder eines fachkundigen Laienrichters) binnen sechs Wochen ab Zustellung an die Landesregierung.
-(2) Erkenntnisse nach Abs. 1 Z 2 sind auch der Landesregierung zuzustellen.
+Gegen Erkenntnisse des Landesverwaltungsgerichtes kann die Landesregierung in Angelegenheiten, die in der Gesetzgebung Landessache sind, binnen sechs Wochen ab Zustellung an die belangte Behörde Revision an den Verwaltungsgerichtshof wegen Rechtswidrigkeit gemäß Art. 133 Abs. 8 B-VG erheben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40014677","since":"2014-01-01"} -->
+<!-- {"label":"§ 17","id":"LBG40021647","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
 
 **§ 17**
 **Geschäftsverteilung**
@@ -216,7 +207,7 @@ Dem Landesverwaltungsgericht stehen die bei den Dienststellen des Landes tätige
 (4) Bei der Verteilung der Geschäfte ist auf eine möglichst gleichmäßige Auslastung aller Mitglieder des Landesverwaltungsgerichtes und auf allfällige Wahrnehmung der Aufgaben der Justizverwaltung Bedacht zu nehmen. Weiters ist dafür Sorge zu tragen, dass Zweifel an der Unabhängigkeit und strukturellen Unparteilichkeit des zur Entscheidung berufenen Mitglieds des Landesverwaltungsgerichtes nach Möglichkeit hintangehalten werden, sei es auch, dass diese bloß durch den äußeren Anschein hervorgerufen würden.
 (5) Sind Senatsmitglieder oder zur Entscheidung berufene Einzelrichterinnen und -richter kurzfristig verhindert, verfügt die Präsidentin oder der Präsident den Eintritt der in der Geschäftsverteilung jeweils vorgesehenen Vertreterinnen und Vertreter, soweit dies für den ordnungsgemäßen Geschäftsgang notwendig ist.
 (6) Die Geschäftsverteilung ist während des Jahres zu ändern, wenn dies
-- 1. auf Grund von Veränderungen im Personalstand; als solche Veränderungen gelten auch Dienstfreistellungen, Karenzierungen und länger dauernde Dienstverhinderungen,
+- 1. auf Grund von Veränderungen im Personalstand - als solche Veränderungen gelten auch Dienstfreistellungen, Karenzierungen und länger dauernde Dienstverhinderungen -,
 - 2. auf Grund von Zuweisung neuer Aufgaben an das Landesverwaltungsgericht oder
 - 3. auf Grund der Überbelastung einzelner Senate oder von Einzelrichterinnen und -richtern
 für einen ordnungsgemäßen Geschäftsgang erforderlich ist.
@@ -241,14 +232,15 @@ für einen ordnungsgemäßen Geschäftsgang erforderlich ist.
 (4) Für die vorläufige Berechnung der Gebühren der Zeugen und Beteiligten, deren Bekanntgabe und Auszahlung hat die Präsidentin oder der Präsident eine Bedienstete oder einen Bediensteten oder mehrere Bedienstete als Kostenbeamtinnen bzw. -beamte zu bestimmen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40014680","since":"2014-01-01"} -->
+<!-- {"label":"§ 20","id":"LBG40021648","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
 
 **§ 20**
-**Tätigkeitsbericht**
-Das Landesverwaltungsgericht hat alle zwei Jahre einen Bericht über seine Tätigkeit und die dabei gesammelten Erfahrungen zu erstatten. Der Bericht ist von der Präsidentin oder vom Präsidenten der Landesregierung längstens innerhalb von sechs Monaten nach Ablauf jedes zweiten Kalenderjahres zu übermitteln.
+**Tätigkeitsbericht und Übermittlungspflicht**
+(1) Das Landesverwaltungsgericht hat alle zwei Jahre einen Bericht über seine Tätigkeit und die dabei gesammelten Erfahrungen zu erstatten. Der Bericht ist von der Präsidentin oder vom Präsidenten der Landesregierung längstens innerhalb von sechs Monaten nach Ablauf jedes zweiten Kalenderjahres zu übermitteln.
+(2) Ist die belangte Behörde in einer Rechtssache in einer Angelegenheit der Landesverwaltung nicht die Landesregierung oder in einer Angelegenheit der mittelbaren Bundesverwaltung nicht der Landeshauptmann, so ist die Entscheidung des Landesverwaltungsgerichtes ohne unnötigen Aufschub auch dem Amt der Landesregierung zur Kenntnis zu bringen. Dies gilt nicht für Entscheidungen in Verwaltungsstrafsachen oder wenn die Entscheidung ohnehin der Landesregierung oder dem Landeshauptmann als revisionsberechtigte Stelle zuzustellen ist.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40014681","since":"2014-01-01"} -->
+<!-- {"label":"§ 21","id":"LBG40021649","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
 
 **2. Hauptstück**
 **Dienst- und Besoldungsrecht**
@@ -258,32 +250,24 @@ Das Landesverwaltungsgericht hat alle zwei Jahre einen Bericht über seine Täti
 **Ernennung der Mitglieder**
 (1) Die Mitglieder des Landesverwaltungsgerichtes werden von der Landesregierung unbefristet zu Landesverwaltungsrichterinnen oder Landesverwaltungsrichtern ernannt. Durch die Ernennung wird ein definitives öffentlich-rechtliches Dienstverhältnis zum Land begründet, wenn ein solches noch nicht besteht.
 (2) Zu Landesverwaltungsrichterinnen oder Landesverwaltungsrichtern können nur Personen ernannt werden, die zum Zeitpunkt des Wirksamwerdens der Ernennung
-- 1. soweit sie noch nicht in einem öffentlich-rechtlichen Dienstverhältnis zum Land Burgenland stehen, die allgemeinen Anstellungserfordernisse für Landesbeamtinnen oder Landesbeamte erfüllen,
-- 2. in keinem weiteren öffentlich-rechtlichen Dienstverhältnis stehen,
-- 3. ein Studium des österreichischen Rechts nach § 2 Abs. 1 Z 4 des Richter- und Staatsanwaltsdienstgesetzes, BGBl. Nr. 305/1961, vollendet haben,
-- 4. eine Prüfung, die für die Ausübung eines Rechtsberufs staatlich anerkannt ist, erfolgreich abgelegt haben, oder die Lehrbefugnis auf dem Gebiet der Rechtswissenschaften an einer österreichischen Universität erworben haben und
-- 5. mindestens fünf Jahre einen Beruf ausgeübt haben, für den die Vollendung des Studiums nach Z 3 Voraussetzung ist.
-(3) Für die Ernennung der Präsidentin oder des Präsidenten und der Vizepräsidentin oder des Vizepräsidenten gelten § 4 Abs. 5, 7 und 7a, §§ 5, 7 Abs. 6 sowie §§ 8, 10 und 11 des Objektivierungsgesetzes, LGBl. Nr. 56/1988, mit der Maßgabe, dass
+- 1. die österreichische Staatsbürgerschaft besitzen,
+- 2. ein Studium des österreichischen Rechts nach § 2a des Richter- und Staatsanwaltschaftsdienstgesetzes, BGBl. Nr. 305/1961 in der Fassung des BGBl. I Nr. 102/2018, vollendet haben,
+- 3. zumindest über eine fünfjährige juristische Berufserfahrung verfügen und
+- 4. für die mit der Ausübung der Tätigkeit einer Richterin oder eines Richters des Landesverwaltungsgerichtes verbundenen Aufgaben persönlich und fachlich geeignet sind.
+(3) Für die Ernennung der Präsidentin oder des Präsidenten und der Vizepräsidentin oder des Vizepräsidenten gelten § 4 Abs. 7 und 7a, §§ 5, 7 Abs. 6 sowie §§ 8 und 11 des Objektivierungsgesetzes, LGBl. Nr. 56/1988 in der geltenden Fassung, mit der Maßgabe, dass
 - 1. der Ernennung eine öffentliche Ausschreibung in sinngemäßer Anwendung des § 2 des Objektivierungsgesetzes vorauszugehen hat;
-- 2. der Objektivierungskommission folgende Personen angehören:
-  - a) die Präsidentin oder der Präsident des Landesgerichtes Eisenstadt oder eine oder ein von ihr oder von ihm nominierte Vertreterin oder nominierter Vertreter;
-  - b) die Landesamtsdirektorin oder der Landesamtsdirektor oder eine oder ein von ihr oder ihm nominierte Vertreterin oder nominierter Vertreter;
-  - c) die Leiterin oder der Leiter der für die Personalverwaltung zuständigen Organisationseinheit des Amtes der Landesregierung;
-  - d) eine Expertin oder ein Experte aus der für allgemeine Verfassungs- und Verwaltungsrechtsfragen zuständigen Organisationseinheit des Amtes der Landesregierung;
-  - e) eine Expertin oder ein Experte eines Personalberatungsunternehmens;
-  - f) im Fall der Ernennung der Vizepräsidentin oder des Vizepräsidenten die Präsidentin oder der Präsident des Landesverwaltungsgerichtes;
-- 3. die Kommission die Vorsitzende oder den Vorsitzenden aus ihrer Mitte wählt;
-- 4. die Kommission die Gesamtbeurteilung mit Stimmenmehrheit trifft.
+- 2. der von der Landesregierung zu bestellenden dreiköpfigen Objektivierungskommission Vertreterinnen oder Vertreter aus Gerichtsbarkeit und Verwaltung sowie eines Personalberatungsunternehmens angehören wobei der Vorsitz von der Vertreterin oder dem Vertreter der Gerichtsbarkeit geführt wird;
+- 3. die Kommission die Gesamtbeurteilung mit Stimmenmehrheit trifft.
 (4) Der Ernennung der sonstigen Mitglieder des Landesverwaltungsgerichtes hat eine Ausschreibung durch die Präsidentin oder den Präsidenten unter sinngemäßer Anwendung des § 2 des Objektivierungsgesetzes vorauszugehen. Die Bewerberinnen oder Bewerber sind der Vollversammlung bekannt zu geben, welche der Landesregierung aus den gemäß Abs. 2 in Betracht kommenden Bewerberinnen oder Bewerbern die am höchsten befähigten und am besten verwendbaren für die Ernennung zum Mitglied vorzuschlagen, zu reihen und diesen Vorschlag und die Reihung zu begründen hat. Jeder Vorschlag hat drei Bewerberinnen oder Bewerber zu enthalten. Sind mehrere sonstige Mitglieder gleichzeitig zu ernennen, hat der Vorschlag doppelt so viel Bewerberinnen oder Bewerber zu umfassen, als zu ernennen sind. Gibt es weniger als drei geeignete Bewerberinnen oder Bewerber oder weniger als doppelt so viel geeignete Bewerberinnen oder Bewerber als zu ernennen sind, kann auf dieser Grundlage ein Vorschlag für alle oder einen Teil der zu besetzenden Stellen erstellt werden oder eine neuerliche Ausschreibung aller oder eines Teils dieser Stellen erfolgen. Auf das Objektivierungsverfahren ist § 11 des Objektivierungsgesetzes sinngemäß anzuwenden. Werden die freien Stellen nicht besetzt, sind sie weiterhin auszuschreiben.
 (5) Die §§ 4, 5, 11, 12, 13 und die Anlage 1 des LBDG 1997 sind nicht anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40014682","since":"2014-01-01"} -->
+<!-- {"label":"§ 22","id":"LBG40021650","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
 
 **§ 22**
 **Amtsenthebung**
-(1) Ein Mitglied des Landesverwaltungsgerichtes kann seines Amtes nur durch ein richterliches Erkenntnis der Vollversammlung enthoben werden, wenn
-- 1. sich herausstellt, dass es die im Zeitpunkt seiner Ernennung maßgeblichen allgemeinen Ernennungserfordernisse für Landesbeamtinnen und Landesbeamte (§ 4 LBDG 1997) oder die im Zeitpunkt seiner Ernennung maßgeblichen besonderen Ernennungsvoraussetzungen für Mitglieder des Landesverwaltungsgerichtes (§ 21 Abs. 2) nicht erfüllt hat oder nicht mehr erfüllt,
+(1) Ein Mitglied des Landesverwaltungsgerichtes kann seines Amtes nur durch ein richterliches Erkenntnis des Disziplinargerichtes enthoben werden, wenn
+- 1. sich herausstellt, dass es die im Zeitpunkt seiner Ernennung maßgeblichen Ernennungsvoraussetzungen für Mitglieder des Landesverwaltungsgerichtes (§ 21 Abs. 2) nicht erfüllt hat oder nicht mehr erfüllt,
 - 2. es infolge seiner gesundheitlichen Verfassung seine Aufgaben als Mitglied des Landesverwaltungsgerichtes nicht erfüllen kann (Amtsunfähigkeit),
 - 3. es schriftlich darum ansucht und ihm von der Landesregierung die Verwendung bei einer anderen Dienststelle mit Bescheid zugesagt wurde oder
 - 4. es trotz festgestellter Unvereinbarkeit eine nach § 5 unzulässige Tätigkeit weiterhin ausgeübt hat.
@@ -307,7 +291,7 @@ Das Landesverwaltungsgericht hat alle zwei Jahre einen Bericht über seine Täti
 Für die Mitglieder des Landesverwaltungsgerichtes gelten - bei voller Wahrung ihrer Unabhängigkeit - die Bestimmungen des Dienst-, Besoldungs- und Pensionsrechts der Landesbeamtinnen und Landesbeamten sinngemäß, soweit in diesem Landesgesetz nicht anderes bestimmt ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40020966","since":"2019-01-01","amended_by":"LGBl. Nr. 39/2019"} -->
+<!-- {"label":"§ 24","id":"LBG40021651","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
 
 **§ 24**
 **Anwendbarkeit des Burgenländischen Landesbeamten-Besoldungsrechtsgesetzes 2001**
@@ -330,8 +314,8 @@ Für die Mitglieder des Landesverwaltungsgerichtes gelten - bei voller Wahrung i
 | 9 | 7.417,30 |
 (5) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter. Für die Vorrückungen ist § 8 Abs. 1 und 2 LBBG 2001 mit der Maßgabe anzuwenden, dass anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (6) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten.
-(7) Der Präsidentin oder dem Präsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 1 680,40 Euro.
-(8) Der Vizepräsidentin oder dem Vizepräsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 672,20 Euro.
+(7) Der Präsidentin oder dem Präsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 2 607,10 Euro.
+(8) Der Vizepräsidentin oder dem Vizepräsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 1 183,20 Euro.
 (9) Den Mitgliedern des Landesverwaltungsgerichtes gebührt eine Aufwandsentschädigung in der Höhe von 40,70 Euro.
 (10) Wird eine Beamtin oder ein Beamter einer anderen Besoldungsgruppe zum Mitglied des Landesverwaltungsgerichtes ernannt, so bestimmen sich seine Gehaltsstufe und sein Vorrückungstermin nach der Zeit, die für seine Vorrückung als Mitglied des Landesverwaltungsgerichtes nach den Abs. 4 und 5 maßgebend gewesen wäre.
 (11) Die §§ 33 und 41 bis 50 LBBG 2001 sind nicht anzuwenden.
@@ -420,26 +404,26 @@ Die §§ 24 bis 36 LBDG 1997 sind auf die Mitglieder des Landesverwaltungsgerich
 Die §§ 39 bis 43 LBDG 1997 sind auf die Mitglieder des Landesverwaltungsgerichtes nicht anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40014692","since":"2014-01-01"} -->
+<!-- {"label":"§ 32","id":"LBG40021652","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
 
 **§ 32**
 **Disziplinarrecht**
 (1) Der disziplinären Verantwortlichkeit im Sinne dieser Bestimmung unterliegen die Mitglieder des Landesverwaltungsgerichtes sowie ehemalige Mitglieder des Dienst- oder Ruhestands, sofern die Dienstpflichtverletzung als Mitglied des Landesverwaltungsgerichtes begangen wurde.
 (2) Die Bestimmungen des LBDG 1997 über das Disziplinarrecht sind mit der Maßgabe anzuwenden, dass
 - 1. die der oder dem Vorgesetzten und der Dienstbehörde zukommenden Aufgaben der Präsidentin oder dem Präsidenten - im Fall von Anschuldigungspunkten gegen die Person der Präsidentin oder des Präsidenten - der Vizepräsidentin oder dem Vizepräsidenten obliegen,
-- 2. die der Disziplinarkommission für Landesbeamtinnen und Landesbeamte zukommenden Aufgaben der Vollversammlung in Disziplinarangelegenheiten obliegen,
-- 3. die Präsidentin oder der Präsident bzw. die Vizepräsidentin oder der Vizepräsident - abweichend von § 125 Abs. 1 LBDG 1997 - die Disziplinaranzeige unmittelbar an die Vollversammlung in Disziplinarangelegenheiten zu erstatten oder gemäß § 78 StPO vorzugehen hat,
-- 4. die Präsidentin oder der Präsident bzw. die Vizepräsidentin oder der Vizepräsident - abweichend von § 126 Abs. 1 LBDG 1997 - auf Grund des Ergebnisses der zur vorläufigen Klarstellung des Sachverhaltes durchgeführten Erhebungen eine Disziplinarverfügung zu erlassen oder die Disziplinaranzeige an die Vollversammlung in Disziplinarangelegenheiten und an die Disziplinaranwältin oder den Disziplinaranwalt weiterzuleiten hat.
+- 2. die der Disziplinarkommission für Landesbeamtinnen und Landesbeamte zukommenden Aufgaben dem Disziplinargericht obliegen,
+- 3. die Präsidentin oder der Präsident bzw. die Vizepräsidentin oder der Vizepräsident - abweichend von § 125 Abs. 1 LBDG 1997 - die Disziplinaranzeige unmittelbar an das Disziplinargericht zu erstatten oder gemäß § 78 StPO vorzugehen hat,
+- 4. die Präsidentin oder der Präsident bzw. die Vizepräsidentin oder der Vizepräsident - abweichend von § 126 Abs. 1 LBDG 1997 - auf Grund des Ergebnisses der zur vorläufigen Klarstellung des Sachverhaltes durchgeführten Erhebungen eine Disziplinarverfügung zu erlassen oder die Disziplinaranzeige an das Disziplinargericht und an die Disziplinaranwältin oder den Disziplinaranwalt weiterzuleiten hat.
 (3) Disziplinaranwältin oder Disziplinaranwalt ist jene oder jener Landesbedienstete, die oder der zur Disziplinaranwältin oder zum Disziplinaranwalt der Disziplinarkommission für Landesbeamtinnen und Landesbeamte beim Amt der Burgenländischen Landesregierung bestellt ist.
 (4) Die §§ 116 bis 119 LBDG 1997 sind nicht anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40014693","since":"2014-01-01"} -->
+<!-- {"label":"§ 33","id":"LBG40021653","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
 
 **§ 33**
 **Entscheidungen in Dienstrechtsangelegenheiten**
 (1) Über Beschwerden in dienstrechtlichen Angelegenheiten der Mitglieder des Landesverwaltungsgerichtes und des übrigen Personals - ausgenommen in Angelegenheiten des Disziplinar- und Leistungsfeststellungsrechts - entscheidet das Bundesverwaltungsgericht durch einen Senat. Dienstrechtliche Bescheide sind auch der Landesregierung zuzustellen, die dagegen Beschwerde an das Bundesverwaltungsgericht und gegen die Entscheidung des Bundesverwaltungsgerichtes Revision an den Verwaltungsgerichtshof erheben kann.
-(2) Gegen Entscheidungen der Vollversammlung in Disziplinarangelegenheiten (§ 32 Abs. 2 Z 2) kann auch die Disziplinaranwältin oder der Disziplinaranwalt Revision an den Verwaltungsgerichtshof erheben.
+(2) Gegen Entscheidungen des Disziplinargerichtes (§ 32 Abs. 2 Z 2) kann auch die Disziplinaranwältin oder der Disziplinaranwalt Revision an den Verwaltungsgerichtshof erheben.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG40014694","since":"2014-01-01"} -->
@@ -499,7 +483,7 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der in § 197 Abs. 3 LBDG 1997 zitierten Fassung anzuwenden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40020967","since":"2019-06-13","amended_by":"LGBl. Nr. 39/2019"} -->
+<!-- {"label":"§ 39","id":"LBG40021654","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
 
 **§ 39**
 **Inkrafttreten, Außerkrafttreten**
@@ -518,3 +502,4 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (7) § 37 Abs. 2 bis 5 in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
 (8) § 24 Abs. 4, 7, 8 und 9 in der Fassung des Gesetzes LGBl. Nr. 73/2018 treten mit 1. Jänner 2018 in Kraft.
 (9) § 24 Abs. 4, 7, 8 und 9 in der Fassung des Gesetzes LGBl. Nr. 39/2019 treten mit 1. Jänner 2019 in Kraft.
+(10) Die Änderungen im Inhaltsverzeichnis sowie in §§ 7 und 8, § 9 Abs. 1, § 16, § 17 Abs. 6, § 20, § 21 Abs. 2 und 3, § 22 Abs. 1, § 32 Abs. 2, § 33 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 85/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. § 24 Abs. 7 und 8 in der Fassung des Gesetzes LGBl. Nr. 85/2019 treten mit 1. Jänner 2020 in Kraft.
