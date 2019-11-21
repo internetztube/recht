@@ -46,6 +46,7 @@ language_status: "official"
 - 11. Versicherungen und Pensionsinvestmentfonds im Rahmen der Zukunftsvorsorge im Sinne der §§ 108g bis 108i EStG 1988 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40177244","since":"2016-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40219270","since":"2019-11-21","amended_by":"BGBl. II Nr. 339/2019"} -->
 
 § 3. Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
+(2) § 1 und § 2, jeweils in der Fassung BGBl. II Nr. 339/2019, treten mit 1.1.2020 in Kraft.
