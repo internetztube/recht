@@ -13,13 +13,13 @@ language_status: "official"
 # Bgld. Veranstaltungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40017772","since":"2016-03-31","amended_by":"LGBl. Nr. 18/2016"} -->
+<!-- {"label":"§ 1","id":"LBG40021655","since":"2019-11-22","amended_by":"LGBl. Nr. 86/2019"} -->
 
 **I. Abschnitt**
 **Allgemeine Bestimmungen**
 **§ 1**
 **Anwendungsbereich**
-(1) Öffentliche Veranstaltungen im Sinne dieses Gesetzes sind allgemein zugängliche, zum Vergnügen oder zur Erbauung der Teilnehmerinnen und der Teilnehmer bestimmte Darbietungen und Einrichtungen; hiezu gehören insbesondere Theatervorstellungen, Konzerte, Musikfestivals, Ausstellungen, Tierschauen, Schaustellungen, Belustigungen, Volksfeste, Weinkosten, sportliche Wettkämpfe und Vorführungen, sowie die Aufstellung und der Betrieb von jenen Spielautomaten, die der Gesetzgebungskompetenz des Landes unterliegen.
+(1) Öffentliche Veranstaltungen im Sinne dieses Gesetzes sind allgemein zugängliche, zum Vergnügen oder zur Erbauung der Teilnehmerinnen und der Teilnehmer bestimmte Darbietungen und Einrichtungen; hiezu gehören insbesondere Theatervorstellungen, Konzerte, Musikfestivals, Ausstellungen, Tierschauen, Schaustellungen, Belustigungen, Volksfeste, Weinkosten, sportliche Wettkämpfe, Filmvorführungen und Vorführungen, sowie die Aufstellung und der Betrieb von jenen Spielautomaten, die der Gesetzgebungskompetenz des Landes unterliegen.
 (2) Eine Veranstaltung ist auch dann als öffentlich anzusehen, wenn sie von einem Verein oder einer sonstigen Personenvereinigung abgehalten wird, wobei die Mitgliedschaft lediglich durch die Teilnahme an der Veranstaltung, allenfalls verbunden mit der Leistung eines Beitrages an den Verein und dgl., erworben wird.
 (3) Öffentliche Veranstaltungen - im folgenden als Veranstaltungen bezeichnet - dürfen, soweit sich aus Abs. 4 nichts anderes ergibt, nur nach Maßgabe der Bestimmungen dieses Gesetzes abgehalten werden.
 (4) Von der Anwendung dieses Gesetzes sind ausgenommen:
@@ -38,8 +38,8 @@ language_status: "official"
 - 13. Sportveranstaltungen, die eine Gefährdung der Zuschauer nicht erwarten lassen,
 - 13a. Wandertage, die eine Gefährdung der Teilnehmer nicht erwarten lassen,
 - 14. Veranstaltungen in gerichtlichen Gefangenenhäusern,
-- 15. Veranstaltungen, die unter das Burgenländische Lichtspielgesetz 1960, LGBl. Nr. 1/1962, in der jeweils geltenden Fassung, fallen,
-- 16. Theaterveranstaltungen, Konzerte und Ausstellungen in Veranstaltungsstätten gemäß § 12,
+- 15. nicht öffentliche Filmvorführungen im Aufgabenbereich von Unterrichtsanstalten und Volksbildungseinrichtungen, Filmvorführungen die keine Spielhandlung beinhalten und lediglich der Information dienen, wie Reiseberichte, die Rundfunkübertragungen wiedergeben, die von Körperschaften öffentlichen Rechts im Rahmen ihres gesetzlichen Wirkungsbereiches durchgeführt werden und kultur- oder wirtschaftsfördernden Zwecken dienen sowie Filmvorführungen von gesetzlich anerkannten Kirchen und Religionsgemeinschaften, die religiösen Zwecken dienen, und von diesen im Rahmen von religiösen Veranstaltungen oder in religiösen Bildungsstätten durchgeführt werden,
+- 16. Theaterveranstaltungen, Konzerte und Ausstellungen in für diesen Verwendungszweck baubehördlich bewilligten Räumlichkeiten,
 - 17. alle nicht ausdrücklich aufgezählten Veranstaltungen, die in die ausschließliche Gesetzgebungskompetenz des Bundes fallen.
 
 ## § 2
@@ -50,7 +50,7 @@ language_status: "official"
 Veranstalterin oder Veranstalter im Sinne dieses Gesetzes ist jede natürliche oder juristische Person oder eingetragene Personengesellschaft, die eine Veranstaltung abhält, oder öffentlich oder der Behörde gegenüber als Veranstalterin oder Veranstalter auftritt sowie jede Bewilligungsinhaberin von Glücksspielautomaten gemäß § 8b. Im Zweifel hat als Veranstalterin oder Veranstalter zu gelten, wer über die Veranstaltungsstätte, die Betriebsräumlichkeit mit Einzelaufstellung oder den Automatensalon verfügungsberechtigt ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40013048","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 3","id":"LBG40021656","since":"2019-11-22","amended_by":"LGBl. Nr. 86/2019"} -->
 
 **II. Abschnitt**
 **Bestimmungen über die Bewilligung von Veranstaltungen**
@@ -63,7 +63,7 @@ Folgende Veranstaltungen dürfen nur auf Grund einer Bewilligung durchgeführt w
 - 4. Tierschauen mit Raubtieren,
 - 5. Veranstaltungen, die im Umherziehen durchgeführt werden,
 - 6. Sonstige Veranstaltungen, deren Durchführung sich über den Bereich einer Gemeinde hinaus erstreckt,
-- 7. Aufstellung sowie Betrieb von Glücksspielautomaten.
+- 7. öffentliche Filmvorführungen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG12005136","since":"1994-02-01"} -->
@@ -284,7 +284,7 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 (4) Die Landesregierung hat jede Änderung oder jedes Erlöschen der Bewilligung von Glückspielautomaten der örtlich zuständigen Bezirksverwaltungsbehörde, im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust der Landespolizeidirektion, sowie der Bundesministerin oder dem Bundesminister für Finanzen unverzüglich nach der Bekanntgabe bekanntzugeben.
 
 ## § 8j
-<!-- {"label":"§ 8j","id":"LBG40015492","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 8j","id":"LBG40021657","since":"2019-11-22","amended_by":"LGBl. Nr. 86/2019"} -->
 
 **§ 8j**
 **Besuch eines Automatensalons**
@@ -300,7 +300,7 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
   - b) Im Anschluss daran ist die Spielerin oder der Spieler zu befragen, ob ihre oder seine Einkommens- und Vermögenssituation derart ist, dass durch ihre oder seine Teilnahme am Spiel ihr oder sein konkretes Existenzminimum gefährdet ist.
   - c) Wird durch das Beratungsgespräch und die Befragung der Spielerin oder des Spielers über eine allfällige Gefährdung ihres oder seines Existenzminimums die begründete Annahme bestätigt, dass die fortgesetzte und nach Häufigkeit und Intensität unveränderte Teilnahme am Spiel ihr oder sein konkretes Existenzminimum gefährden würde, oder verweigert die Spielerin oder der Spieler das Beratungsgespräch oder die Auskunft, ob eine Gefährdung ihres oder seines Existenzminimums vorliegt, ist die Geschäftsleitung verpflichtet, ihr oder ihm den Besuch des Automatensalons oder der Betriebsräumlichkeiten mit Einzelaufstellung dauernd oder auf eine bestimmte Zeit zu untersagen oder die Anzahl der Besuche einzuschränken.
 (5) Eine über die Einholung der unabhängigen Bonitätsauskünfte, das Beratungsgespräch oder die Befragung der Spielerin oder des Spielers hinausgehende Überprüfungs- und Nachforschungspflicht der Geschäftsleitung besteht nicht.
-(6) Verletzt die Geschäftsleitung ihre vorgeschriebenen Pflichten und beeinträchtigt die Spielerin oder der Spieler durch die deshalb unveränderte Teilnahme am Spiel ihr oder sein konkretes Existenzminimum, haftet die Bewilligungsinhaberin für die dadurch während der unveränderten Teilnahme am Spiel eintretenden Verluste. Die Haftung ist der Höhe nach mit der Differenz zwischen dem nach Verlusten das Existenzminimum unterschreitenden Nettoeinkommen der Spielerin oder des Spielers unter Berücksichtigung seines liquidierbaren Vermögens einerseits und dem Existenzminimum andererseits abschließend beschränkt; höchstens beträgt der Ersatz das konkrete Existenzminimum.
+(6) Verletzt die Geschäftsleitung ihre vorgeschriebenen Pflichten und beeinträchtigt die Spielerin oder der Spieler durch die deshalb unveränderte Teilnahme am Spiel ihr oder sein konkretes Existenzminimum, haftet die Bewilligungsinhaberin für die dadurch während der unveränderten Teilnahme am Spiel eintretenden Verluste.
 (7) Die Haftung ist innerhalb von drei Jahren nach dem jeweiligen Verlust bei den ordentlichen Gerichten geltend zu machen. Die Haftung der Bewilligungsinhaberin besteht nicht, sofern die Spielerin oder der Spieler bei ihrer oder seiner Befragung nicht offensichtlich unrichtige oder unvollständige Angaben macht oder wenn ihr bei der Erfüllung ihrer Pflichten nur leichte Fahrlässigkeit vorwerfbar ist.
 (8) Den Besucherinnen oder den Besuchern eines Automatensalons ist das Mitführen technischer Hilfsmittel, die geeignet sind, sich oder anderen einen Spielvorteil zu verschaffen, nicht gestattet.
 (9) Ergeben sich begründete Anhaltspunkte dafür, dass eine Person technische Hilfsmittel im Sinne des Abs. 8 mit sich führt, so hat die Geschäftsleitung diese vom Besuch des Automatensalons auszuschließen.
@@ -614,14 +614,13 @@ beigelegt wird.
 (7) Der Stand der Technik im Sinne dieses Gesetzes ist der auf den einschlägigen wissenschaftlichen Erkenntissen beruhende Entwicklungsstand fortschrittlicher technologischer Verfahren, Einrichtungen, Bau- und Betriebsweisen, deren Funktionstüchtigkeit erprobt und erwiesen ist. Bei der Bestimmung des Standes der Technik sind insbesondere vergleichbare Verfahren, Einrichtungen, Bau- oder Betriebsweisen heranzuziehen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40014369","since":"2013-03-26","amended_by":"LGBl. Nr. 24/2013"} -->
+<!-- {"label":"§ 14","id":"LBG40021658","since":"2019-11-22","amended_by":"LGBl. Nr. 86/2019"} -->
 
 **VI. Abschnitt**
 **Betriebsvorschriften**
 **§ 14**
 (1) Der Veranstalter - bei juristischen Personen, Personengesellschaften des Handelsrechtes sowie eingetragenen Erwerbsgesellschaften der verantwortliche Beauftragte - hat bei allen Veranstaltungen entweder selbst anwesend zu sein oder dafür zu sorgen, daß eine für die Veranstaltung verantwortliche Person, die die Voraussetzungen des § 5 Abs. 2 erfüllen muß, während der gesamten Dauer der Veranstaltung anwesend ist.
-(2) Der Bewilligungsbescheid oder die Anmeldebestätigung müssen vom Veranstalter bzw. von der für die Veranstaltung verantwortlichen Person während der Dauer der Veranstaltung in Urschrift zur jederzeitigen Einsichtnahme für die Überwachungsorgane bereitgehalten werden.
-(3) Der Bewilligungsbescheid für Veranstaltungen im Umherziehen ist vom Veranstalter bzw. von der für die Veranstaltung verantwortlichen Person vor Beginn der Veranstaltung unter Angabe des Ortes und der Zeit der Veranstaltung der Gemeinde des Veranstaltungsortes und der zuständigen Bezirksverwaltungsbehörde, im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust der Landespolizeidirektion, zur Einsichtnahme vorzulegen. Diese Einsichtnahme ist auf dem Bewilligungsbescheid zu vermerken.
+(2) Der Bewilligungsbescheid für Veranstaltungen im Umherziehen ist vom Veranstalter bzw. von der für die Veranstaltung verantwortlichen Person vor Beginn der Veranstaltung unter Angabe des Ortes und der Zeit der Veranstaltung der Gemeinde des Veranstaltungsortes und der zuständigen Bezirksverwaltungsbehörde, im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust der Landespolizeidirektion, zur Einsichtnahme vorzulegen. Diese Einsichtnahme ist auf dem Bewilligungsbescheid zu vermerken.
 
 ## § 15
 <!-- {"label":"§ 15","id":"LBG40013072","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
@@ -710,12 +709,12 @@ Die Organe der Bundespolizei haben - ausgenommen Fälle des § 25 Abs. 1 Z 30 un
 - 5. Zwangsmaßnahmen gemäß § 20 Abs. 5.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40014370","since":"2013-03-26","amended_by":"LGBl. Nr. 24/2013"} -->
+<!-- {"label":"§ 23","id":"LBG40021659","since":"2019-11-22","amended_by":"LGBl. Nr. 86/2019"} -->
 
 **IX. Abschnitt**
 **Behörden**
 **§ 23**
-(1) Die Landesregierung ist unbeschadet der Bestimmungen des III. Abschnitts zuständig für die Erteilung der Bewilligung von Veranstaltungen im Umherziehen.
+(1) Die Landesregierung ist unbeschadet der Bestimmungen des III. Abschnitts zuständig für die Erteilung der Bewilligung von Veranstaltungen im Umherziehen sowie für öffentliche Filmvorführungen für Wanderbetriebe.
 (2) Die Bezirksverwaltungsbehörde ist unbeschadet der Bestimmungen des III. Abschnitts zuständig für alle sonstigen bewilligungspflichtigen Veranstaltungen, für die Genehmigungen von Veranstaltungsstätten im Sinne des § 13 und für Überwachungen, soweit sie nicht unter Abs. 3 und 4 fallen.
 (3) Die Gemeinde ist zuständig für anmeldepflichtige Veranstaltungen gemäß § 9 Abs. 1 und für deren Überwachung.
 (4) Im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust ist die Landespolizeidirektion für die Überwachung in sicherheitspolizeilicher Hinsicht zuständig.
@@ -728,13 +727,13 @@ Die Organe der Bundespolizei haben - ausgenommen Fälle des § 25 Abs. 1 Z 30 un
 Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 2; 9 Abs. 3; 10 Abs. 3 bis 6, 11; 14 Abs. 3.; 17 Abs. 1; 19; 20) fallen in deren eigenen Wirkungsbereich.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40021195","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
+<!-- {"label":"§ 25","id":"LBG40021660","since":"2019-11-22","amended_by":"LGBl. Nr. 86/2019"} -->
 
 **X. Abschnitt**
 **§ 25**
 **Strafbestimmungen**
 (1) Eine Verwaltungsübertretung begeht, wer
-- 1. gemäß § 3 Z 1 bis 6 bewilligungspflichtige Veranstaltungen ohne Bewilligung durchführt oder gegen die vorgeschriebenen Auflagen verstößt,
+- 1. gemäß § 3 Z 1 bis 7 bewilligungspflichtige Veranstaltungen ohne Bewilligung durchführt oder gegen die vorgeschriebenen Auflagen verstößt,
 - 2. anmeldepflichtige Veranstaltungen ohne rechtzeitige Anmeldung (§ 10 Abs. 1) oder vor Wirksamkeit der Anmeldung (§ 10 Abs. 10) durchführt, oder gegen die gemäß § 10 Abs. 4 bis 6 vorgeschriebenen Auflagen verstößt,
 - 3. es unterläßt für eine vollständige Erfüllung der Aufgaben des Ordnerdienstes zu sorgen (§ 10 Abs. 7),
 - 4. eine gemäß § 11 Z 1 und 5 untersagte Veranstaltung abhält,
@@ -790,7 +789,7 @@ zu bestrafen.
 - 3. Veranstaltungen mit historischem oder traditionellem Charakter.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40021196","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
+<!-- {"label":"§ 26","id":"LBG40021661","since":"2019-11-22","amended_by":"LGBl. Nr. 86/2019"} -->
 
 **XI. Abschnitt**
 **§ 26**
@@ -817,6 +816,8 @@ zu bestrafen.
 (10) § 8b Abs. 5, § 8d Abs. 3 erster und dritter Satz, § 8e Abs. 3, § 8g Abs. 1 und 2, § 8h Abs. 2 Z 7, § 12 Abs. 2 Z 4 und 6 und § 17 Abs. 1 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (11) § 12 Abs. 1 zweiter, dritter und vierter Satz, § 25 Abs. 1 Z 30 und 31 und § 25 Abs. 2 Z 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (12) §§ 8m bis 8y, § 25 Abs. 1 Z 9 und 24, § 27 und § 29 in der Fassung des Gesetzes LGBl. Nr. 56/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(13) § 1 Abs. 1, § 1 Abs. 4 Z 15 und 16, § 3 Z 7, § 14 Abs. 2, § 23 Abs. 1 und § 25 Abs. 1 Z 1 in der Fassung des Gesetzes LGBl. Nr. 86/2019 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 8j Abs. 6 zweiter Satz außer Kraft.
+(14) Die im Zeitpunkt des Inkrafttretens dieses Gesetzes LGBl. Nr. 86/2019 bestehenden Lichtspielbetriebe können auf Grund der bis dahin erteilten Bewilligungen weitergeführt werden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40021197","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->
