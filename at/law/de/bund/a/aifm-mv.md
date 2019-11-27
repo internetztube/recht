@@ -51,7 +51,8 @@ language_status: "official"
 § 4. Die Meldungen sind im Extensible Markup Language (XML) – Format zu übermitteln. Die Meldungen sind anhand der XML Schema Definition (XSD) – Vorgaben der FMA zu erstellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40174820","since":"2015-10-01"} -->
+<!-- {"label":"§ 5","id":"NOR40219361","since":"2019-11-27","amended_by":"BGBl. II Nr. 351/2019"} -->
 
 **Inkrafttreten**
-§ 5. Diese Verordnung tritt mit 1. Oktober 2015 in Kraft. Sie ist erstmals auf Meldungen zum Stichtag 31. Dezember 2015 anzuwenden.
+§ 5. (1) Diese Verordnung tritt mit 1. Oktober 2015 in Kraft. Sie ist erstmals auf Meldungen zum Stichtag 31. Dezember 2015 anzuwenden.
+(2) § 2 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 351/2019 tritt mit 1. Jänner 2020 in Kraft und ist erstmalig auf Meldungen zum Stichtag 31. März 2020 anzuwenden.
