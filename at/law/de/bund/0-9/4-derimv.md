@@ -454,7 +454,7 @@ language_status: "official"
 (2) Die Berichte der Rechtsbefolgung gemäß § 14 Abs. 4 Z 2 InvFG 2011 sind dem Aufsichtsrat schriftlich, vollumfänglich, nachweislich und zumindest einmal jährlich zu übermitteln. Der Geschäftsleitung sind die Berichte der Rechtsbefolgung gemäß § 14 Abs. 4 Z 2 InvFG 2011 in gleichem Umfang und in gleicher Form zumindest einmal jährlich zu übermitteln.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40186646","since":"2016-09-07","amended_by":"BGBl. II Nr. 242/2016"} -->
+<!-- {"label":"§ 36","id":"NOR40219359","since":"2019-11-27","amended_by":"BGBl. II Nr. 351/2019"} -->
 
 **10. Hauptstück**
 **Inkrafttreten und Außerkrafttreten**
@@ -464,6 +464,7 @@ language_status: "official"
 (4) § 2a samt Überschrift und § 27 Z 2 bis 4 in der Fassung der Verordnung BGBl. II Nr. 355/2013 treten mit 1. Jänner 2014 in Kraft. § 2a ist erstmals auf Meldungen zum 31. März 2014 anzuwenden.
 (5) Die Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die Art der elektronischen Übermittlung der Meldung von Derivaten (Derivate-Meldesystemverordnung 2011 – DMV 2011), BGBl. II Nr. 267/2011, tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
 (6) Der Titel, § 2a Abs. 2, § 16 Abs. 1 Z 3 und § 35 in der Fassung der Verordnung BGBl. II Nr. 242/2016 treten mit 1. Oktober 2016 in Kraft. § 2a Abs. 2 und § 16 Abs. 1 Z 3 sind erstmals auf Meldungen zum Stichtag 31. Dezember 2016 anzuwenden. § 2a Abs. 3 tritt mit Ablauf des 30. September 2016 außer Kraft.
+(7) § 1 und § 2 in der Fassung der Verordnung BGBl. II Nr. 351/2019 treten mit 1. Jänner 2020 in Kraft und sind erstmalig auf Meldungen zum Stichtag 31. März 2020 anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40131315","since":"2011-09-01"} -->
