@@ -456,7 +456,7 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 - d) soweit sie nach § 48b Abs. 3 befugt ist.
 
 ## § 48b
-<!-- {"label":"§ 48b","id":"NOR40218798","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 48b","id":"NOR40218797","since":"2019-12-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 48b. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter § 4 Abs. 4 ASVG fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens den örtlich zuständigen Gebietskrankenkassen mitzuteilen.
 (2) Die Abgabenbehörden sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu einem begründeten Verdacht gelangen, dass eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher oder berufsrechtlicher Vorschriften oder eine Übertretung der vorgeschriebenen Auflagen für die Zulassung oder Bewilligung einer Probe- oder Überstellungsfahrt oder eine widerrechtliche Verwendung von Kraftfahrzeugen und Anhängern mit ausländischem Kennzeichen vorliegt.
@@ -806,10 +806,10 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 - 2. Eine Übermittlung im Weg automationsunterstützter Datenübertragung oder in jeder anderen technischen Form ist weiters zulässig, wenn die Partei ein Anbringen in derselben Art eingebracht und dieser Übermittlungsart nicht gegenüber der Behörde ausdrücklich widersprochen hat, sofern die Übermittlung spätestens zwei Werktage nach Einlangen des Anbringens erfolgt. § 96 Abs. 2 gilt sinngemäß.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40093314","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
+<!-- {"label":"§ 98","id":"NOR40211773","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **G. Zustellungen.**
-§ 98. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind Zustellungen nach dem Zustellgesetz, BGBl. Nr. 200/1982, ausgenommen Abschnitt III (Elektronische Zustellung), vorzunehmen.
+§ 98. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind Zustellungen nach dem Zustellgesetz, BGBl. Nr. 200/1982, vorzunehmen; das gilt nicht für den 3. Abschnitt des ZustG (Elektronische Zustellung).
 (2) Elektronisch zugestellte Dokumente gelten als zugestellt, sobald sie in den elektronischen Verfügungsbereich des Empfängers gelangt sind. Im Zweifel hat die Behörde die Tatsache und den Zeitpunkt des Einlangens von Amts wegen festzustellen. Die Zustellung gilt als nicht bewirkt, wenn sich ergibt, dass der Empfänger wegen Abwesenheit von der Abgabestelle nicht rechtzeitig vom Zustellvorgang Kenntnis erlangen konnte, doch wird die Zustellung mit dem der Rückkehr an die Abgabestelle folgenden Tag wirksam.
 
 ## § 98a
@@ -817,10 +817,13 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 
 § 98a. Für Landes- und Gemeindeabgaben ist abweichend von § 98 Abs. 1 für Zustellungen auch der 3. Abschnitt des Zustellgesetzes (elektronische Zustellung) anzuwenden.
 
-## § 99
-<!-- {"label":"§ 99","id":"NOR40104650","since":"2009-03-26"} -->
+## § 100
+<!-- {"label":"§ 100","id":"NOR40211807","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
-§ 99. Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung zu bestimmen, auf welche Erledigungen der 3. Abschnitt des Zustellgesetzes (Elektronische Zustellung) anzuwenden ist. Ist der 3. Abschnitt des Zustellgesetzes anzuwenden, so gilt § 37 Abs. 2 ZustG nicht, wenn der Empfänger die Zustellung über den Zustelldienst der Abgabenbehörde gegenüber ausgeschlossen hat.
+§ 100. (1) Abweichend von § 98 Abs. 1 ist für Zustellungen vom Bundesminister für Finanzen oder von Finanzämtern auch der 3. Abschnitt des ZustG (Elektronische Zustellung) anzuwenden, wenn
+- 1. die Voraussetzungen für eine elektronische Zustellung über FinanzOnline nicht vorliegen oder
+- 2. eine elektronische Zustellung mit Zustellnachweis (§ 35 ZustG) erfolgen soll.
+(2) In den Fällen des Abs. 1 ist eine elektronische Zustellung nur über ein Zustellsystem gemäß § 28 Abs. 3 ZustG zulässig.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR40189973","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
@@ -831,9 +834,10 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (4) Schriftliche Ausfertigungen, die nach Beendigung einer Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit in einem Feststellungsverfahren (§ 188) an diejenigen ergehen, denen gemeinschaftliche Einkünfte zugeflossen sind (§ 191 Abs. 1 lit. c), sind einer nach § 81 vertretungsbefugten Person zuzustellen. Mit der Zustellung einer einzigen Ausfertigung an diese Person gilt die Zustellung an alle, denen der Bescheid gemeinschaftliche Einkünfte zurechnet, als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12043875","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+<!-- {"label":"§ 102","id":"NOR40211774","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
-§ 102. Wenn wichtige Gründe hiefür vorliegen, hat die Abgabenbehörde die schriftlichen Ausfertigungen mit Zustellnachweis zuzustellen. Bei Vorliegen besonders wichtiger Gründe ist die Zustellung zu eigenen Handen des Empfängers zu bewirken.
+§ 102. (1) Bei Vorliegen wichtiger Gründe hat die Abgabenbehörde zu verfügen, dass schriftliche Ausfertigungen mit Zustellnachweis zuzustellen sind. Liegen besonders wichtige Gründe vor, hat sie die Zustellung zu eigenen Handen des Empfängers zu verfügen.
+(2) Im Falle einer elektronischen Zustellung kann die Abgabenbehörde bei Vorliegen wichtiger Gründe die Zustellung mit Zustellnachweis (§ 35 ZustG) verfügen.
 
 ## § 102a
 <!-- {"label":"§ 102a","id":"NOR40104651","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->

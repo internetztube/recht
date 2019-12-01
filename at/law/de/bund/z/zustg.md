@@ -243,13 +243,20 @@ ausgefolgt werden. Die Ausfolgung ist von der Behörde bzw. von der Dienststelle
 zu erlassen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40192231","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 28","id":"NOR40211383","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **3. Abschnitt**
 **Elektronische Zustellung**
 **Anwendungsbereich**
 § 28. (1) Soweit die für das Verfahren geltenden Vorschriften nicht anderes bestimmen, ist eine elektronische Zustellung nach den Bestimmungen dieses Abschnitts vorzunehmen.
-(2) Die elektronische Zustellung der ordentlichen Gerichte richtet sich nach den §§ 89a ff des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896.
+(2) Die elektronische Zustellung der ordentlichen Gerichte richtet sich nach den §§ 89a ff des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896. Im Anwendungsbereich der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, und des Zollrechts (§ 1 Abs. 2 und im erweiterten Sinn gemäß § 2 Abs. 1 des ZollrechtsDurchführungsgesetzes – ZollRDG, BGBl. Nr. 659/1994) richtet sich die elektronische Zustellung nach der BAO und den einschlägigen zollrechtlichen Vorschriften.
+(3) Die elektronische Zustellung hat über eine elektronische Zustelladresse gemäß § 37 Abs. 1 iVm. § 2 Z 5, durch unmittelbare elektronische Ausfolgung gemäß § 37a oder durch eines der folgenden Zustellsysteme zu erfolgen:
+- 1. zugelassener Zustelldienst gemäß § 30,
+- 2. Kommunikationssystem der Behörde gemäß § 37,
+- 3. elektronischer Rechtsverkehr gemäß den §§ 89a ff GOG,
+- 4. vom Bundeskanzler zur Verfügung gestellte IKT-Lösungen und IT-Verfahren für das Personalmanagement.
+Die Auswahl des Zustellsystems obliegt dem Absender.
+(4) Elektronische Zustellungen mit Zustellnachweis sind ausschließlich durch Zustellsysteme gemäß Abs. 3 Z 1 und 3 sowie im Fall des § 37a zweiter Satz zulässig.
 
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR40211394","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
@@ -267,7 +274,7 @@ zu erlassen.
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 kundgemacht (vgl. BGBl. II Nr. 140/2019).
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR40215242","since":"2019-07-01","amended_by":"BGBl. I Nr. 104/2018"} -->
+<!-- {"label":"§ 28b","id":"NOR40211395","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Anmeldung zum und Abmeldung vom Teilnehmerverzeichnis**
 § 28b. (Anm.: Abs. 1 bis 3 treten mit 1.12.2019 in Kraft)
@@ -276,126 +283,110 @@ Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 kundg
 (Anm.: Abs. 6 tritt mit 1.12.2019 in Kraft)
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40192240","since":"2018-12-01","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 29","id":"NOR40211384","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Leistungen der Zustelldienste**
-§ 29. (1) Jeder Zustelldienst hat nach den näheren Bestimmungen dieses Bundesgesetzes die Zustellung behördlicher Dokumente an seine Kunden vorzunehmen (Zustellleistung). Die Zustellleistung umfasst folgende, nach dem jeweiligen Stand der Technik zu erbringende Leistungen:
-- 1. die unverzügliche Weiterleitung
-  - a) der Daten gemäß § 33 Abs. 1,
-  - b) einer vom Kunden bekanntgegebenen Änderung dieser Daten (§ 33 Abs. 2 erster Satz) sowie
-  - c) von Mitteilungen gemäß § 33 Abs. 2 zweiter Satz
-an den Ermittlungs- und Zustelldienst;
-- 2. die Schaffung der technischen Voraussetzungen für die Entgegennahme der zuzustellenden Dokumente (§ 34 Abs. 1);
-- 3. das Betreiben einer technischen Einrichtung für die sichere elektronische Bereithaltung der zuzustellenden Dokumente;
-- 4. die Verständigung des Empfängers, dass auf der technischen Einrichtung ein Dokument für ihn zur Abholung bereitliegt (§ 35 Abs. 1 und 2);
-- 5. die gegebenenfalls verschlüsselte (§ 33 Abs. 1 Z 7) Speicherung der zuzustellenden Dokumente;
-- 6. die Bereitstellung eines Verfahrens zur identifizierten und authentifizierten Abholung der bereitgehaltenen Dokumente;
-- 7. die Protokollierung von Daten im Sinn des § 35 Abs. 3 vierter Satz und die Übermittlung dieser Daten an den Absender;
-- 8. die unverzügliche Verständigung des Absenders, wenn ein Dokument nicht abgeholt wird;
-- 9. die Beratung des Empfängers, wenn bei der Abholung von Dokumenten technische Probleme auftreten;
-- 10. die Erstellung von Ausdrucken oder Kopien des zuzustellenden Dokuments auf Papier oder Kopien dieses Dokuments auf Datenträgern sowie die Übermittlung dieser Ausdrucke und Datenträger an den Empfänger auf dessen Verlangen;
-- 11. sofern der Zustelldienst diese Leistung anbietet, die Weiterleitung eines zuzustellenden Dokuments zur elektronischen Übermittlung nach den §§ 89a ff GOG auf Verlangen des Empfängers sowie die Mitteilung an den Absender, wann das zuzustellende Dokument in den elektronischen Verfügungsbereich des Empfängers (§ 89d GOG) gelangt ist;
-- 12. die Weiterleitung der das Dokument beschreibenden Daten sowie die elektronische Information für die technische Möglichkeit der elektronischen identifizierten und authentifizierten Abholung des Dokuments an das Anzeigemodul (§ 37b).
-Die Behörde hat für die Erbringung der Leistungen gemäß Z 1 bis 9 ein Entgelt zu entrichten, dessen Höhe dem Entgelt entspricht, das dem Zuschlagsempfänger gemäß § 32 Abs. 1 für die Erbringung dieser Leistungen zusteht. Das Entgelt für die Erbringung der Leistung gemäß Z 10 ist vom Empfänger zu entrichten.
-(2) Einer der Zustelldienste hat außerdem folgende Leistungen zu erbringen:
-- 1. die Speicherung der gemäß Abs. 1 Z 1 weitergeleiteten Daten,
-- 2. die Leistungen gemäß § 34 Abs. 1 erster und zweiter Satz (Ermittlungsleistung) und
-- 3. die Weiterleitung des von den Behörden für eine Zustellung entrichteten Entgelts an jene Zustelldienste, die die Zustellleistung erbracht haben, sowie die Verrechnung der weitergegebenen Entgelte mit den Behörden (Verrechnungsleistung).
-Die Behörde hat für die Erbringung der Verrechnungsleistung ein Entgelt zu entrichten.
-(3) Zustelldienste können weitere Leistungen, wie insbesondere die nachweisliche Zusendung von Dokumenten im Auftrag von Privaten, entgeltlich anbieten. Für die nachweisliche Zusendung von Dokumenten im Auftrag von Privaten hat der Ermittlungs- und Zustelldienst die Ermittlungsleistung (Abs. 2 Z 2) zu denselben Bedingungen wie bei der Zustellung behördlicher Dokumente zu erbringen.
-(4) Zustelldienste sind hinsichtlich der von ihnen für die Besorgung ihrer Aufgaben verwendeten Daten Auftraggeber im Sinne des § 4 Z 4 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999. Sie dürfen die ihnen zur Kenntnis gelangten Daten über ihre Kunden – soweit keine besonderen vertraglichen Vereinbarungen mit diesen bestehen – ausschließlich für den Zweck der Zustellung verwenden. Der Abschluss eines Vertrags über die Zustellleistung sowie der Inhalt eines solchen Vertrags dürfen nicht von der Zustimmung zur Weitergabe von Daten an Dritte abhängig gemacht werden; eine Weitergabe von Daten über Herkunft und Inhalt zuzustellender Dokumente an Dritte darf nicht vereinbart werden.
-(5) Auf natürliche Personen, die an der Erbringung der Leistungen gemäß Abs. 1 und 2 mitwirken, ist in Hinblick auf Daten über Herkunft und Inhalt zuzustellender behördlicher Dokumente § 46 Abs. 1 bis 4 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333/1979, sinngemäß anzuwenden. Hinsichtlich der abgabenrechtlichen Geheimhaltungspflicht des § 48a der Bundesabgabenordnung, BGBl. Nr. 194/1961, gelten diese Personen als Beamte im Sinne des § 74 Abs. 1 Z 4 des Strafgesetzbuches, BGBl. Nr. 60/1974.
-(6) Zustelldienste können in ihren allgemeinen Geschäftsbedingungen vorsehen, dass sie Zustellungen nur an bestimmte Personengruppen anbieten; Angehörige der betreffenden Personengruppe dürfen vom Abschluss eines Vertrags über die Zustellleistung gemäß Abs. 1 nicht ausgeschlossen werden. Einschränkungen in Hinblick auf die Herkunft der zuzustellenden behördlichen Dokumente dürfen nicht vorgesehen werden.
+§ 29. (1) Jeder Zustelldienst hat die Zustellung behördlicher Dokumente an Teilnehmer vorzunehmen (Zustellleistung). Die Zustellleistung umfasst folgende, nach dem jeweiligen Stand der Technik zu erbringende Leistungen:
+- 1. die Schaffung der technischen Voraussetzungen für die Entgegennahme der zuzustellenden Dokumente (§ 34 Abs. 1);
+- 2. das Betreiben einer technischen Einrichtung mit hoher Zuverlässigkeit für die sichere elektronische Bereithaltung der zuzustellenden Dokumente;
+- 3. die Bereitstellung eines Verfahrens zur identifizierten und authentifizierten Abholung der bereitgehaltenen Dokumente über das Anzeigemodul gemäß § 37b Abs. 2;
+- 4. die Protokollierung von Daten im Sinn des § 35 Abs. 3 fünfter Satz und die Übermittlung dieser Daten an den Absender;
+- 5. die unverzügliche Verständigung des Absenders, wenn ein Dokument nicht abgeholt wird;
+- 6. die Weiterleitung des Dokuments, der das Dokument beschreibenden Daten, der Verständigungsadressdaten gemäß § 28b Abs. 1 Z 4 sowie die elektronische Information für die technische Möglichkeit der elektronischen identifizierten und authentifizierten Abholung des Dokuments an das Anzeigemodul (§ 37b).
+Die Behörde hat für die Erbringung der Leistungen gemäß Z 1 bis 6 ein Entgelt zu entrichten.
+(Anm.: Abs. 2 aufgehoben durch Art. 6 Z 5, BGBl. I Nr. 104/2018)
+(3) Zustelldienste haben als weitere Leistung die Zusendung von Dokumenten im Auftrag von Verantwortlichen des öffentlichen Bereichs nicht in Vollziehung der Gesetze (§ 1) gemäß den Anforderungen des Abs. 1 zu erfüllen. Für diese Zusendungen darf vom Zustelldienst zum Zweck der Anzeige über das Anzeigemodul das Teilnehmerverzeichnis und das Anzeigemodul zu denselben Bedingungen wie bei der Zustellung behördlicher Dokumente verwendet werden.
+(4) Zustelldienste sind hinsichtlich der von ihnen für die Besorgung ihrer Aufgaben verwendeten Daten Verantwortliche (Art. 4 Z 7 Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) – DSGVO, ABl. Nr. L 119 vom 4. 5. 2016 S. 1). Sie dürfen die ihnen zur Kenntnis gelangten Daten der Empfänger – soweit keine besonderen vertraglichen Vereinbarungen mit diesen bestehen – ausschließlich für den Zweck der Zustellung bzw. Zusendung verwenden. Der Abschluss eines Vertrags über die Zustellleistung sowie der Inhalt eines solchen Vertrags dürfen nicht von der Einwilligung zur Weitergabe von Daten an Dritte abhängig gemacht werden; eine Weitergabe von Daten über Herkunft und Inhalt zuzustellender Dokumente an Dritte darf nicht vereinbart werden.
+(5) Auf natürliche Personen, die an der Erbringung der Leistungen gemäß Abs. 1 mitwirken, ist in Hinblick auf Daten über Herkunft und Inhalt zuzustellender behördlicher Dokumente § 46 Abs. 1 bis 4 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333/1979, sinngemäß anzuwenden. Hinsichtlich der abgabenrechtlichen Geheimhaltungspflicht des § 48a der Bundesabgabenordnung, BGBl. Nr. 194/1961, gelten diese Personen als Beamte im Sinne des § 74 Abs. 1 Z 4 des Strafgesetzbuches, BGBl. Nr. 60/1974.
+(Anm.: Abs. 6 aufgehoben durch Art. 6 Z 11, BGBl. I Nr. 104/2018)
 (7) Die Zustellleistung (Abs. 1) ist so zu erbringen, dass für behinderte Menschen ein barrierefreier Zugang zu dieser Leistung nach dem jeweiligen Stand der Technik gewährleistet ist.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40096045","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 30","id":"NOR40211385","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Zulassung als Zustelldienst**
-§ 30. (1) Die Erbringung der Zustellleistung (§ 29 Abs. 1) bedarf einer Zulassung, deren Erteilung beim Bundeskanzler zu beantragen ist. Voraussetzungen für die Erteilung der Zulassung sind die für die ordnungsgemäße Erbringung der Zustellleistung erforderliche technische und organisatorische Leistungsfähigkeit sowie die rechtliche, insbesondere datenschutzrechtliche Verlässlichkeit des Zustelldienstes. Mit dem Antrag auf Zulassung sind allgemeine Geschäftsbedingungen vorzulegen, die den gesetzlichen Anforderungen zu entsprechen haben und der ordnungsgemäßen Erbringung der Zustellleistung nicht entgegenstehen dürfen.
+§ 30. (1) Die Erbringung der Zustellleistung (§ 29 Abs. 1) bedarf einer Zulassung, deren Erteilung beim Bundesminister für Digitalisierung und Wirtschaftsstandort zu beantragen ist. Voraussetzungen für die Erteilung der Zulassung sind die für die ordnungsgemäße Erbringung der Zustellleistung erforderliche technische und organisatorische Leistungsfähigkeit sowie die rechtliche, insbesondere datenschutzrechtliche Verlässlichkeit des Zustelldienstes. Die Erfüllung der Zulassungsvoraussetzungen ist durch ein Gutachten einer Konformitätsbewertungsstelle gemäß Artikel 2 Nummer 13 der Verordnung (EG) Nr. 765/2008, über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, ABl. Nr. L 218 vom 13.08.2008 S. 30, die zur Durchführung der Konformitätsbewertung qualifizierter Vertrauensdiensteanbieter und der von ihnen erbrachten qualifizierten Diensten für die Zustellung elektronischer Einschreiben gemäß Art. 44 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.08.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 23 vom 29.01.2015 S. 19 (eIDASVO) akkreditiert ist, nachzuweisen. Das Gutachten darf nicht älter als zwei Monate sein und ist dem Bundesminister für Digitalisierung und Wirtschaftsstandort vorzulegen. Mit dem Antrag auf Zulassung sind weiters allgemeine Geschäftsbedingungen vorzulegen, die den gesetzlichen Anforderungen zu entsprechen haben und der ordnungsgemäßen Erbringung der Zustellleistung nicht entgegenstehen dürfen.
 (2) Der Zulassungsbescheid ist schriftlich zu erlassen; wenn es für die Gewährleistung der Leistungsfähigkeit und Verlässlichkeit erforderlich ist, sind darin Auflagen zu erteilen und Bedingungen vorzuschreiben.
-(3) Der Bundeskanzler hat eine Liste der zugelassenen Zustelldienste einschließlich der in den Zulassungsbescheiden erteilten Auflagen und vorgeschriebenen Bedingungen (Abs. 2) und der gemäß § 31 Abs. 2 zweiter Satz erteilten Auflagen im Internet zu veröffentlichen.
-(4) Wenn eine Zulassungsvoraussetzung wegfällt oder ihr ursprünglicher Mangel nachträglich hervorkommt, hat der Bundeskanzler die Behebung des Mangels innerhalb einer angemessenen Frist anzuordnen. Ist die Behebung des Mangels nicht möglich oder erfolgt sie nicht innerhalb der gesetzten Frist, ist die Zulassung durch Bescheid zu widerrufen.
+(3) Der Bundesminister für Digitalisierung und Wirtschaftsstandort hat eine Liste der zugelassenen Zustelldienste einschließlich der in den Zulassungsbescheiden erteilten Auflagen und vorgeschriebenen Bedingungen (Abs. 2) und der gemäß § 31 Abs. 2 zweiter Satz erteilten Auflagen im Internet zu veröffentlichen.
+(4) Wenn eine Zulassungsvoraussetzung wegfällt oder ihr ursprünglicher Mangel nachträglich hervorkommt, hat der Bundesminister für Digitalisierung und Wirtschaftsstandort die Behebung des Mangels innerhalb einer angemessenen Frist anzuordnen. Ist die Behebung des Mangels nicht möglich oder erfolgt sie nicht innerhalb der gesetzten Frist, ist die Zulassung durch Bescheid zu widerrufen.
+(5) Zugelassene Zustelldienste haben ab der Rechtskraft des Zulassungsbescheids alle zwei Jahre ein Gutachten gemäß Abs. 1 dem Bundesminister für Digitalisierung und Wirtschaftsstandort vorzulegen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40096046","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 31","id":"NOR40211386","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Aufsicht**
-§ 31. (1) Die Zustelldienste unterliegen der Aufsicht durch den Bundeskanzler. Sie sind verpflichtet, dem Bundeskanzler jede Änderung der die Voraussetzung der Zulassung gemäß § 30 bildenden Umstände unverzüglich bekanntzugeben.
-(2) Der Bundeskanzler hat die Aufsicht über die Zustelldienste dahin auszuüben, dass diese die Gesetze und Verordnungen nicht verletzen, insbesondere ihren Aufgabenbereich nicht überschreiten und die ihnen gesetzlich obliegenden Aufgaben erfüllen. Zu diesem Zweck ist der Bundeskanzler berechtigt, Auskünfte einzuholen und gegebenenfalls Auflagen vorzuschreiben, wenn die ordnungsgemäße Erbringung der Leistungen sonst nicht gewährleistet ist. Die Zustelldienste haben dem Bundeskanzler die geforderten Auskünfte unverzüglich, spätestens jedoch binnen zwei Wochen zu erteilen.
-
-## § 32
-<!-- {"label":"§ 32","id":"NOR40192233","since":"2017-04-13"} -->
-
-**Bestimmung des Ermittlungs- und Zustelldienstes**
-§ 32. (1) Zur Bestimmung des Ermittlungs- und Zustelldienstes hat der Bundeskanzler die Leistungen gemäß § 29 Abs. 1 Z 1 bis 9 und Abs. 2 in einem gemeinsamen Vergabeverfahren im Sinne des Bundesvergabegesetzes 2006, BGBl. I Nr. 17/2006, auszuschreiben. Der Zuschlag darf nur einem zugelassenen Zustelldienst erteilt werden. Der Bundeskanzler hat den Zuschlagsempfänger und die Höhe des diesem für die Erbringung der Leistungen gemäß § 29 Abs. 1 Z 1 bis 9 zustehenden Entgelts im Internet zu veröffentlichen.
-(2) In Zeiträumen, in denen die Leistungen gemäß § 29 Abs. 2 nicht von einem Ermittlungs- und Zustelldienst erbracht werden, sind sie durch einen beim Bundeskanzleramt eingerichteten Übergangszustelldienst zu erbringen. Der Übergangszustelldienst kann auch Leistungen gemäß § 29 Abs. 1 erbringen und nachweisliche Zusendungen im Auftrag von Privaten gemäß § 29 Abs. 3 vornehmen; er unterliegt nicht der Aufsicht gemäß § 31. Die Leistungen gemäß § 29 Abs. 1 Z 1 bis 9 und Abs. 2 sind unentgeltlich zu erbringen.
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR40124492","since":"2011-01-01"} -->
-
-**An- und Abmeldung**
-§ 33. (1) Die Anmeldung bei einem Zustelldienst kann nur unter Verwendung der Bürgerkarte (§ 2 Z 10 E-GovG) erfolgen. Sofern es sich beim Kunden nicht um eine natürliche Person handelt, kann an die Stelle der Anmeldung mit der Bürgerkarte auch die Übermittlung der Daten aus dem elektronischen Rechtsverkehr (§§ 89a ff GOG) treten, die zu seinem Anschriftcode gespeichert und zum Nachweis der eindeutigen Identität geeignet sind. Jeder Zustelldienst hat im Internet ein elektronisches Verfahren für die Anmeldung bereitzustellen. Bei der Anmeldung sind folgende Daten zu speichern:
-- 1. Name bzw. Bezeichnung des Kunden,
-- 2. bei natürlichen Personen das Geburtsdatum,
-- 3. die zur eindeutigen Identifikation des Kunden im Bereich „Zustellwesen“ erforderlichen Daten:
-  - a) bei natürlichen Personen das bereichsspezifische Personenkennzeichen (§ 9 E-GovG),
-  - b) sonst die Stammzahl (§ 6 E-GovG),
-- 4. eine elektronische Adresse, an die die Verständigungen gemäß § 35 Abs. 1 und 2 erster Satz übermittelt werden können,
-- 5. gegebenenfalls eine inländische Abgabestelle, an die die Verständigungen gemäß § 35 Abs. 2 übermittelt werden können,
-- 6. Angaben des Kunden darüber, welche Formate die zuzustellenden Dokumente aufweisen müssen, damit er zu ihrer Annahme bereit ist, und
-- 7. Angaben des Kunden, die für eine allfällige inhaltliche Verschlüsselung der zuzustellenden Dokumente erforderlich sind.
-Wurde als weitere Leistung im Sinne des § 29 Abs. 3 vereinbart, dass die Verständigungen gemäß § 35 an mehrere elektronische Adressen oder mehrere Abgabestellen zu übermitteln sind, sind alle Adressen zu speichern.
-(2) Der Kunde hat Änderungen der in Abs. 1 genannten Daten dem Zustelldienst unverzüglich bekanntzugeben. Darüber hinaus kann er dem Zustelldienst mitteilen, dass die Zustellung innerhalb bestimmter Zeiträume ausgeschlossen sein soll.
-(3) Die Abmeldung von einem Zustelldienst kann unter Verwendung der Bürgerkarte (§ 2 Z 10 E-GovG) oder durch eine vom Kunden unterschriebene schriftliche Erklärung erfolgen. Sie wird mit ihrem Einlangen beim Zustelldienst wirksam.
+§ 31. (1) Die Zustelldienste unterliegen der Aufsicht durch den Bundesminister für Digitalisierung und Wirtschaftsstandort. Sie sind verpflichtet, dem Bundesminister für Digitalisierung und Wirtschaftsstandort jede Änderung der die Voraussetzung der Zulassung gemäß § 30 bildenden Umstände unverzüglich bekanntzugeben.
+(2) Der Bundesminister für Digitalisierung und Wirtschaftsstandort hat die Aufsicht über die Zustelldienste dahin auszuüben, dass diese die Gesetze und Verordnungen nicht verletzen, insbesondere ihren Aufgabenbereich nicht überschreiten und die ihnen gesetzlich obliegenden Aufgaben erfüllen. Zu diesem Zweck ist der Bundesminister für Digitalisierung und Wirtschaftsstandort berechtigt, Auskünfte einzuholen und gegebenenfalls Auflagen vorzuschreiben, wenn die ordnungsgemäße Erbringung der Leistungen sonst nicht gewährleistet ist. Die Zustelldienste haben dem Bundesminister für Digitalisierung und Wirtschaftsstandort die geforderten Auskünfte unverzüglich, spätestens jedoch binnen zwei Wochen zu erteilen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40096049","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 34","id":"NOR40211387","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
-**Ermittlung des Zustelldienstes und Übermittlung des zuzustellenden Dokuments an diesen**
-§ 34. (1) Soll die Zustellung durch einen Zustelldienst erfolgen, so hat die Behörde den Ermittlungs- und Zustelldienst zu beauftragen, zu ermitteln, ob der Empfänger
-- 1. bei einem Zustelldienst angemeldet ist und
-- 2. die Zustellung nicht gemäß § 33 Abs. 2 zweiter Satz ausgeschlossen hat.
-Liegen diese Voraussetzungen vor, so sind die Informationen gemäß § 33 Abs. 1 Z 6 und 7 sowie die Internetadresse des Zustelldienstes, bei dem der Empfänger angemeldet ist, der Behörde zu übermitteln; andernfalls ist der Behörde mitzuteilen, dass diese Voraussetzungen nicht vorliegen. Steht der Behörde ein vom Empfänger akzeptiertes Format zur Verfügung, so hat sie das zuzustellende Dokument in diesem Format sowie gegebenenfalls in verschlüsselter Form dem Zustelldienst zu übermitteln.
-(2) Eine Abfrage zur Ermittlung der in Abs. 1 angeführten Daten darf nur auf Grund eines Auftrags einer Behörde nach Abs. 1 oder zum Zweck der nachweislichen Zusendung von Dokumenten im Auftrag von Privaten (§ 29 Abs. 3) vorgenommen werden. Als Suchkriterien dürfen nur die Daten gemäß § 33 Abs. 1 Z 1 bis 5 verwendet werden.
-(3) Bei der Auswahl zwischen mehreren in Betracht kommenden Zustelldiensten ist jenen der Vorzug zu geben, gegenüber denen der Empfänger Angaben über die inhaltliche Verschlüsselung (§ 33 Abs. 1 Z 7) gemacht hat.
+**Abfrage des Teilnehmerverzeichnisses und Übermittlung des zuzustellenden Dokuments**
+§ 34. (1) Die zustellende Behörde oder in ihrem Auftrag ein Zustellsystem gemäß § 28 Abs. 3 Z 1 bis 4 hat durch elektronische Abfrage des Teilnehmerverzeichnisses zu ermitteln, ob der Empfänger
+- 1. beim Teilnehmerverzeichnis angemeldet ist und
+- 2. die Zustellung nicht gemäß § 28b Abs. 2 zweiter Satz ausgeschlossen hat.
+Liegen diese Voraussetzungen der Z 1 und 2 vor, so sind die Informationen gemäß § 28b Abs. 1 Z 3 und 6 bis 8 der Behörde oder dem in ihrem Auftrag tätigen Zustellsystem zu übermitteln; andernfalls ist dieser oder diesem mitzuteilen, dass diese Voraussetzungen nicht vorliegen. Steht der Behörde ein vom Empfänger akzeptiertes Format zur Verfügung, so hat sie das zuzustellende Dokument in diesem Format dem in ihrem Auftrag tätigen Zustellsystem zu übermitteln.
+(2) Eine Abfrage zur Ermittlung der in Abs. 1 angeführten Daten darf nur
+- 1. zum Zweck der Zustellung von Dokumenten auf Grund eines Auftrags einer Behörde nach Abs. 1 oder
+- 2. zum Zweck der Zusendung von Dokumenten auf Grund eines Auftrags eines Verantwortlichen des öffentlichen Bereichs erfolgen.
+Als Suchkriterien dürfen nur die Daten gemäß § 28b Abs. 1 Z 1 bis 5, 9 und 10 verwendet werden.
+(3) Verpflichteten Teilnehmern des elektronischen Rechtsverkehrs (§ 89c GOG) ist in das Zustellsystem gemäß § 28 Abs. 3 Z 3 zuzustellen.
+(4) Liegen die Voraussetzungen für eine elektronische Zustellung gemäß Abs. 1 nicht vor, kann auf Verlangen des Versenders vom Teilnehmerverzeichnis an die elektronische Verständigungsadresse gemäß § 28b Abs. 1 Z 4 oder an eine beigestellte elektronische Verständigungsadresse eine Information über eine beabsichtigte elektronische Zustellung versendet werden. Eine solche beigestellte elektronische Verständigungsadresse darf im Teilnehmerverzeichnis auch ohne Anmeldung zu diesem gespeichert und verwendet werden.
+(5) Die Betreiber von Internetportalen, die das Anzeigemodul gemäß § 37b Abs. 4 anbinden dürfen, sowie die Betreiber des Unternehmensserviceportals und des Bürgerserviceportals gemäß § 3 des Unternehmensserviceportalgesetzes – USPG, BGBl. I Nr. 52/2009, in die das Anzeigemodul gemäß § 37b Abs. 4 eingebunden ist, sind berechtigt das Teilnehmerverzeichnis abzufragen, um eine allfällige Anmeldung oder Abmeldung vom Teilnehmerverzeichnis zielgerichtet zu erleichtern.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40192234","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 35","id":"NOR40211388","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Zustellung mit Zustellnachweis durch einen Zustelldienst**
-§ 35. (1) Der Zustelldienst hat den Empfänger unverzüglich davon zu verständigen, dass ein Dokument für ihn zur Abholung bereitliegt. Diese elektronische Verständigung ist an die dem Zustelldienst bekanntgegebene elektronische Adresse des Empfängers zu versenden. Hat der Empfänger dem Zustelldienst mehrere solcher Adressen bekanntgegeben, so ist die elektronische Verständigung an alle Adressen zu versenden; für die Berechnung der Frist gemäß Abs. 2 erster Satz ist der Zeitpunkt der frühesten Versendung maßgeblich. Die elektronische Verständigung hat jedenfalls folgende Angaben zu enthalten:
-- 1. das Datum der Versendung,
-- 2. die Internetadresse, unter der das zuzustellende Dokument zur Abholung bereitliegt,
-- 3. das Ende der Abholfrist,
-- 4. einen Hinweis auf das Erfordernis einer Signierung bei der Abholung von Dokumenten, die mit Zustellnachweis zugestellt werden sollen, und
-- 5. einen Hinweis auf den Zeitpunkt, mit dem die Zustellung wirksam wird.
-Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere Bestimmungen über die Verständigungsformulare zu erlassen.
-(2) Wird das Dokument nicht innerhalb von 48 Stunden abgeholt, so hat eine zweite elektronische Verständigung zu erfolgen; Abs. 1 dritter Satz ist sinngemäß anzuwenden.
-(3) Der Zustelldienst hat sicherzustellen, dass zur Abholung bereitgehaltene Dokumente nur von Personen abgeholt werden können, die zur Abholung berechtigt sind und im Falle einer Zustellung mit Zustellnachweis oder einer nachweislichen Zusendung ihre Identität und die Authentizität der Kommunikation mit der Bürgerkarte (§ 2 Z 10 E-GovG) nachgewiesen haben. Zur Abholung berechtigt sind der Empfänger und, soweit dies von der Behörde nicht ausgeschlossen worden ist, eine zur Empfangnahme bevollmächtigte Person. Identifikation und Authentifizierung können auf Grund einer besonderen Vereinbarung des Empfängers mit dem Zustelldienst auch durch eine an die Verwendung sicherer Technik gebundene automatisiert ausgelöste Signatur erfolgen. Der Zustelldienst hat alle Daten über die Verständigungen gemäß Abs. 1 und 2 und die Abholung des Dokuments zu protokollieren und dem Absender unverzüglich zu übermitteln; die Gesamtheit dieser Daten bildet den Zustellnachweis.
-(4) Der Zustelldienst hat das Dokument zwei Wochen zur Abholung bereitzuhalten. Wird das Dokument innerhalb dieser Frist nicht abgeholt, ist es zu löschen; andernfalls ist es nach Ablauf der Abholfrist (Abs. 1 Z 3) zwei weitere Wochen bereitzuhalten und danach, wenn zwischen Empfänger und Zustelldienst nicht anderes vereinbart wurde, zu löschen.
-(5) Ein zur Abholung bereitgehaltenes Dokument gilt spätestens mit seiner Abholung als zugestellt.
+§ 35. (1) Der im Auftrag der Behörde tätige Zustelldienst hat im Fall einer Zustellung mit Zustellnachweis bzw. nachweislichen Zusendung bei Vorliegen der Voraussetzungen des § 34 Abs. 1 erster Satz die Daten gemäß § 29 Abs. 1 Z 6 an das Anzeigemodul zu übermitteln. Das Anzeigemodul hat den Empfänger unverzüglich davon zu verständigen, dass ein Dokument für ihn zur Abholung bereitliegt. Diese elektronische Verständigung ist an die dem Teilnehmerverzeichnis gemäß § 28b Abs. 1 Z 4 bekanntgegebene elektronische Adresse des Empfängers zu versenden. Hat der Empfänger mehrere solcher Adressen bekanntgegeben, so ist die elektronische Verständigung an alle Adressen zu versenden; für die Berechnung der Frist gemäß Abs. 2 erster Satz ist der Zeitpunkt der frühesten Versendung maßgeblich. Die elektronische Verständigung hat jedenfalls folgende Angaben zu enthalten:
+- 1. Absender,
+- 2. Datum der Versendung,
+- 3. Internetadresse, unter der das zuzustellende Dokument zur Abholung bereitliegt,
+- 4. Ende der Abholfrist,
+- 5. Hinweis auf das Erfordernis einer Bürgerkarte (§ 2 Z 10 E-GovG) bei der Abholung von Dokumenten, die mit Zustellnachweis zugestellt oder als nachweisliche Zusendung übermittelt werden sollen und
+- 6. Hinweis auf den Zeitpunkt, mit dem die Zustellung wirksam wird.
+Soweit dies erforderlich ist, hat der Bundesminister für Digitalisierung und Wirtschaftsstandort durch Verordnung nähere Bestimmungen über die elektronischen Verständigungsformulare zu erlassen.
+(2) Wird das Dokument nicht innerhalb von 48 Stunden abgeholt, so hat eine zweite elektronische Verständigung zu erfolgen; Abs. 1 vierter Satz ist sinngemäß anzuwenden.
+(3) Die Abholung des bereitgehaltenen Dokuments kann ausschließlich über das Anzeigemodul erfolgen. Der Zustelldienst hat sicherzustellen, dass zur Abholung bereitgehaltene Dokumente nur von Personen abgeholt werden können, die zur Abholung berechtigt sind und im Falle einer Zustellung mit Zustellnachweis oder einer nachweislichen Zusendung ihre Identität und die Authentizität der Kommunikation mit der Bürgerkarte (§ 2 Z 10 E-GovG) nachgewiesen haben. Zur Abholung berechtigt sind der Empfänger und, soweit dies von der Behörde nicht ausgeschlossen worden ist, eine zur Empfangnahme bevollmächtigte Person. Identifikation und Authentifizierung können auch durch eine an die Verwendung sicherer Technik gebundene Schnittstelle erfolgen. Der Zustelldienst hat alle Daten über die Verständigungen gemäß Abs. 1 und 2 und die Abholung des Dokuments zu protokollieren und dem Absender unverzüglich zu übermitteln; die Gesamtheit dieser Daten bildet den Zustellnachweis.
+(4) Der Zustelldienst hat das Dokument zwei Wochen zur Abholung bereitzuhalten und nach Ablauf weiterer acht Wochen zu löschen.
+(5) Ein zur Abholung bereitgehaltenes Dokument gilt jedenfalls mit seiner Abholung als zugestellt.
 (6) Die Zustellung gilt als am ersten Werktag nach der Versendung der ersten elektronischen Verständigung bewirkt, wobei Samstage nicht als Werktage gelten. Sie gilt als nicht bewirkt, wenn sich ergibt, dass die elektronischen Verständigungen nicht beim Empfänger eingelangt waren, doch wird sie mit dem dem Einlangen einer elektronischen Verständigung folgenden Tag innerhalb der Abholfrist (Abs. 1 Z 3) wirksam.
 (7) Die Zustellung gilt als nicht bewirkt, wenn sich ergibt, dass der Empfänger
 - 1. von den elektronischen Verständigungen keine Kenntnis hatte oder
 - 2. von diesen zwar Kenntnis hatte, aber während der Abholfrist von allen Abgabestellen (§ 2 Z 4) nicht bloß vorübergehend abwesend war, doch wird die Zustellung an dem der Rückkehr an eine der Abgabestellen folgenden Tag innerhalb der Abholfrist wirksam, an dem das Dokument abgeholt werden könnte
 (8) Wurde dieselbe elektronische Verständigung an mehrere elektronische Adressen versendet, so ist der Zeitpunkt der frühesten Versendung maßgeblich.
-(9) Leitet der Zustelldienst ein zuzustellendes Dokument zur elektronischen Übermittlung nach den §§ 89a ff GOG weiter, ist die Zustellung nach diesen Bestimmungen vorzunehmen.
+(Anm.: Abs. 9 aufgehoben durch Art. 6 Z 25, BGBl. I Nr. 104/2018)
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40192235","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 36","id":"NOR40211389","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
-**Zustellung ohne Zustellnachweis durch einen Zustelldienst**
-§ 36. Für die Zustellung ohne Zustellnachweis durch einen Zustelldienst gilt § 35 mit der Maßgabe, dass die gemäß Abs. 3 letzter Satz übermittelten Daten nicht als Zustellnachweis gelten.
+**Zustellung ohne Zustellnachweis durch ein Zustellsystem**
+§ 36. (1) Das im Auftrag der Behörde tätige Zustellsystem hat bei Vorliegen der Voraussetzungen des § 34 Abs. 1 Z 1 und 2 die Daten gemäß § 29 Abs. 1 Z 6 an das Anzeigemodul zu übermitteln. Das Anzeigemodul hat den Empfänger davon zu verständigen, dass ein Dokument für ihn zur Abholung bereitliegt. Diese elektronische Verständigung ist an die dem Teilnehmerverzeichnis gemäß § 28b Abs. 1 Z 4 bekanntgegebene elektronische Adresse des Empfängers unverzüglich oder spätestens am selben Tag als Sammelverständigung zu versenden. Hat der Empfänger mehrere solcher Adressen bekanntgegeben, so ist die elektronische Verständigung an alle Adressen zu versenden. Die elektronische Verständigung hat jedenfalls folgende Angaben zu enthalten:
+- 1. Absender,
+- 2. Datum der Versendung und
+- 3. Internetadresse, unter der das zuzustellende Dokument zur Abholung bereitliegt.
+Soweit dies erforderlich ist, hat der Bundesminister für Digitalisierung und Wirtschaftsstandort durch Verordnung nähere Bestimmungen über die Verständigungsformulare zu erlassen.
+(2) Die Abholung des bereitgehaltenen Dokuments kann ausschließlich über das Anzeigemodul erfolgen. Das Zustellsystem hat sicherzustellen, dass zur Abholung bereitgehaltene Dokumente nur von Personen abgeholt werden können, die zur Abholung berechtigt sind. Zur Abholung berechtigt sind der Empfänger und, soweit dies von der Behörde nicht ausgeschlossen worden ist, eine zur Empfangnahme bevollmächtigte Person. Identifikation und Authentifizierung können auch durch eine an die Verwendung sicherer Technik gebundene Schnittstelle erfolgen. Das Zustellsystem hat alle Daten über die Verständigung gemäß Abs. 1 und 2 und die Abholung des Dokuments zu protokollieren.
+(3) Das Zustellsystem hat das Dokument zehn Wochen zur Abholung bereitzuhalten und danach zu löschen.
+(4) Das Dokument gilt mit dem Zeitpunkt der erstmaligen Bereithaltung zur Abholung als zugestellt. Bestehen Zweifel darüber, ob bzw. wann das Dokument für den Empfänger zur Abholung bereitgehalten wurde, hat die Behörde Tatsache und Zeitpunkt der Bereithaltung von Amts wegen festzustellen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40192241","since":"2018-12-01","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 37","id":"NOR40211390","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Zustellung an einer elektronischen Zustelladresse oder über das elektronische Kommunikationssystem der Behörde**
 § 37. (1) Zustellungen ohne Zustellnachweis können auch an einer elektronischen Zustelladresse oder über das elektronische Kommunikationssystem der Behörde erfolgen. Das Dokument gilt mit dem Zeitpunkt des Einlangens bzw. nach dem erstmaligen Bereithalten des Dokuments beim bzw. für den Empfänger als zugestellt. Bestehen Zweifel darüber, ob bzw. wann das Dokument beim Empfänger eingelangt ist bzw. für ihn bereitgehalten wird, hat die Behörde Tatsache und Zeitpunkt des Einlangens bzw. der Bereithaltung von Amts wegen festzustellen.
-(1a) Das elektronische Kommunikationssystem der Behörde hat den Empfänger unverzüglich davon zu verständigen, dass ein Dokument für ihn zur Abholung bereitliegt. Diese elektronische Verständigung ist an die dem Kommunikationssystem der Behörde bekanntgegebene elektronische Adresse des Empfängers zu versenden. Hat der Empfänger mehrere solcher Adressen bekanntgegeben, so ist die elektronische Verständigung an alle Adressen zu versenden.
-(2) Bevor eine Zustellung über das elektronische Kommunikationssystem erfolgt, hat die Behörde einen Auftrag gemäß § 34 Abs. 1 zu erteilen. Die Zustellung über das elektronische Kommunikationssystem ist unzulässig, wenn sich ergibt, dass die Voraussetzungen für die Zustellung durch einen Zustelldienst vorliegen.
-(3) Das elektronische Kommunikationssystem der Behörde hat die Weiterleitung der das Dokument beschreibenden Daten sowie die elektronische Information für die technische Möglichkeit der elektronischen identifizierten und authentifizierten Abholung des Dokuments dem Anzeigemodul (§ 37b) anzubieten.
+(1a) Das Kommunikationssystem der Behörde hat bei Vorliegen der Voraussetzungen des § 34 Abs. 1 Z 1 und 2 die Daten gemäß Abs. 3 an das Anzeigemodul zu übermitteln.
+(2) Für die Zulässigkeit der Abfrage des Teilnehmerverzeichnisses und der Weiterleitung der Daten gemäß Abs. 3 hat das elektronische Kommunikationssystem der Behörde folgende Leistungen nach dem jeweiligen Stand der Technik zu erbringen:
+- 1. das Betreiben einer technischen Einrichtung mit hoher Zuverlässigkeit für die sichere elektronische Bereithaltung der zuzustellenden Dokumente;
+- 2. die unverzügliche Weiterleitung der Daten gemäß Abs. 3 an das Anzeigemodul;
+- 3. die Bereitstellung eines Verfahrens zur identifizierten und authentifizierten Abholung der bereitgehaltenen Dokumente über das Anzeigemodul;
+- 4. die Protokollierung der Abholung des Dokuments;
+- 5. die Beratung des Empfängers, wenn bei der Abholung von Dokumenten technische Probleme auftreten.
+Soweit dies erforderlich ist, hat der Bundesminister für Digitalisierung und Wirtschaftsstandort durch Verordnung nähere Bestimmungen über Leistungen zu erlassen.
+(2a) Vor der Abfrage des Teilnehmerverzeichnisses und der Weiterleitung der Daten gemäß Abs. 3 hat die Behörde die ordnungsgemäße Erfüllung der Anforderungen und den einwandfreien Betrieb des Kommunikationssystems der Behörde dem Bundesminister für Digitalisierung und Wirtschaftsstandort anzuzeigen. Der Bundesminister für Digitalisierung und Wirtschaftsstandort hat die Liste der Kommunikationssysteme der Behörde im Internet zu veröffentlichen. Bei Nichteinhaltung ist die Abfrage und Entgegennahme der Daten zu unterbinden.
+(3) Das elektronische Kommunikationssystem der Behörde hat die Weiterleitung der das Dokument beschreibenden Daten, das Dokument, die Verständigungsadressdaten sowie die elektronische Information für die technische Möglichkeit der elektronischen identifizierten und authentifizierten Abholung des Dokuments dem Anzeigemodul (§ 37b) anzubieten.
+(4) Zustellungen ohne Zustellnachweis können auch über ein zur Verfügung stehendes Kommunikationssystem einer anderen Behörde im selben Vollziehungsbereich erfolgen.
+(5) Die Zustellleistung (Abs. 1) ist so zu erbringen, dass für behinderte Menschen ein barrierefreier Zugang zu dieser Leistung nach dem jeweiligen Stand der Technik gewährleistet ist.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR40096053","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
@@ -404,7 +395,7 @@ Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere B
 § 37a. Versandbereite Dokumente können dem Empfänger unmittelbar elektronisch ausgefolgt werden, wenn dieser bei der Antragstellung seine Identität und die Authentizität der Kommunikation nachgewiesen hat und die Ausfolgung in einem so engen zeitlichen Zusammenhang mit der Antragstellung steht, dass sie von diesem Nachweis umfasst ist. Wenn mit Zustellnachweis zuzustellen ist, sind die Identität und die Authentizität der Kommunikation mit der Bürgerkarte (§ 2 Z 10 E-GovG) nachzuweisen.
 
 ## § 37b
-<!-- {"label":"§ 37b","id":"NOR40211391","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
+<!-- {"label":"§ 37b","id":"NOR40211414","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Anzeigemodul**
 § 37b. (1) Das Anzeigemodul ermöglicht Empfängern online die Anzeige der das Dokument beschreibenden Daten von zur Abholung für sie bereitgehaltenen Dokumenten sowie die Abholung dieser Dokumente.
@@ -426,13 +417,13 @@ Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere B
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40192237","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 39","id":"NOR40211392","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Vollziehung**
-§ 39. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 30 bis 32 der Bundeskanzler, hinsichtlich § 37b Abs. 1 bis 5, 7 und 8 die Bundesministerin oder der Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen die Bundesregierung betraut.
+§ 39. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 28a, 28b, 30 bis 32 und § 37b der Bundesminister für Digitalisierung und Wirtschaftsstandort, hinsichtlich der übrigen Bestimmungen die Bundesregierung betraut.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40211393","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
+<!-- {"label":"§ 40","id":"NOR40211415","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen**
 § 40. (1) § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1998 in Kraft. Die §§ 1 Abs. 2, 2a samt Überschrift, 7 samt Überschrift, die Überschrift vor § 8a, die §§ 8a, 9, 10, 24 samt Überschrift, 26 Abs. 2 und 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 treten mit 1. Jänner 1999 in Kraft. § 1 Abs. 3, § 1a und die Überschrift zu § 10 treten mit Ablauf des 31. Dezember 1998 außer Kraft.
