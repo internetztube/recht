@@ -20,10 +20,10 @@ language_status: "official"
 (2) Der Aufenthalt umfasst das Überqueren der Grenze zu, den vorübergehenden Aufenthalt in und das Verlassen von österreichischem Hoheitsgebiet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40109936","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40218252","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Gestatten des Aufenthaltes ausländischer Truppen**
-§ 2. (1) Soweit nicht völkerrechtliche Verpflichtungen oder überwiegende außenpolitische Interessen der Republik Österreich entgegenstehen, ist der Bundesminister für Landesverteidigung und Sport im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten ermächtigt, den Aufenthalt von Truppen zu gestatten, insbesondere
+§ 2. (1) Soweit nicht völkerrechtliche Verpflichtungen oder überwiegende außenpolitische Interessen der Republik Österreich entgegenstehen, ist der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Europa, Integration und Äußeres ermächtigt, den Aufenthalt von Truppen zu gestatten, insbesondere
 - 1. zur Durchführung eines Beschlusses des Sicherheitsrates der Vereinten Nationen,
 - 2. zur Durchführung eines Beschlusses auf Grund des Titels V des Vertrages über die Europäische Union,
 - 3. zur Durchführung eines Beschlusses im Rahmen der Organisation für Sicherheit und Zusammenarbeit in Europa (OSZE),
@@ -36,7 +36,7 @@ language_status: "official"
 (3) Bei der Gestattung des Aufenthaltes gemäß Abs. 1 ist luftfahrtrechtlichen Vorschriften Rechnung zu tragen.
 (4) Soweit öffentliche Interessen dies erfordern, kann das Gestatten mit der Aufforderung zu bestimmtem Verhalten während des Aufenthaltes verbunden werden, insbesondere in Bezug auf die Art des Transportes von Kriegsmaterial und anderen Waffen oder die Wahl bestimmter Transportrouten.
 (5) Soweit das Völkerrecht für das Tragen von Uniformen oder Hoheitszeichen anderer Staaten oder zwischenstaatlicher Einrichtungen eine Zustimmung Österreichs vorsieht, gilt diese mit dem Gestatten des Aufenthaltes als erteilt, sofern im Einzelfall nicht anderes mitgeteilt wird.
-(6) Wird der Aufenthalt gemäß Abs. 1 gestattet, setzt der Bundesminister für Landesverteidigung und Sport hievon den Bundesminister für Inneres in Kenntnis.
+(6) Wird der Aufenthalt gemäß Abs. 1 gestattet, setzt der Bundesminister für Landesverteidigung hievon den Bundesminister für Inneres in Kenntnis.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40155577","since":"2013-08-07","amended_by":"BGBl. I Nr. 181/2013"} -->
@@ -54,7 +54,7 @@ language_status: "official"
 (2) Kraftfahrrechtliche Vorschriften über die Zulassung von Kraftfahrzeugen und straßenverkehrsrechtliche Bestimmungen über das Fahrverbot von Lastkraftfahrzeugen sind nur insoweit anwendbar, als sie auch für Fahrzeuge des Bundesheeres gelten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40109937","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40218253","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Stellung der Truppen**
 § 4. Das Übereinkommen zwischen den Vertragsstaaten des Nordatlantikvertrages und den anderen an der Partnerschaft für den Frieden teilnehmenden Staaten über die Rechtsstellung ihrer Truppen (BGBl. III Nr. 136/1998 in Verbindung mit BGBl. III Nr. 135/1998) bleibt unberührt. Soweit dieses Übereinkommen keine Anwendung findet oder die Stellung von Truppen durch Völkerrecht nicht in anderer Weise ausreichend geregelt wird, kann die Bundesregierung – sofern sie zum Abschluss von Übereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist – völkerrechtliche Vereinbarungen schließen, die den Truppen einen den genannten Übereinkommen gleichwertigen Status gewährleisten; diese Übereinkommen können folgende Elemente enthalten:
@@ -62,11 +62,11 @@ language_status: "official"
 - 2. Es besteht die Pflicht, bei der Einreise amtliche Gesundheitszeugnisse vorzuweisen, aus denen hervorgeht, dass das Personal frei von ansteckenden Krankheiten ist.
 - 3. Es besteht die Pflicht, Personal, das die öffentliche Ordnung oder Sicherheit gefährdet, auf Verlangen unverzüglich aus dem Bundesgebiet durch die Truppe zu entfernen.
 - 4. Es besteht die Pflicht zur An- und Abmeldung in Beherbergungsbetrieben nach Maßgabe des Meldegesetzes 1991.
-- 5. Das Waffengesetz 1996 und das Kriegsmaterialgesetz gelten für mitgeführte Waffen, Munition oder Kriegsmaterial und das Außenhandelsgesetz für andere mitgeführte Güter.
+- 5. Das Waffengesetz 1996 und das Kriegsmaterialgesetz gelten für mitgeführte Waffen, Munition oder Kriegsmaterial und das Außenwirtschaftsgesetz 2011 für andere mitgeführte Güter.
 - 6. Von der Ausübung innerstaatlicher Strafgerichtsbarkeit wird für nach österreichischem Recht strafbarem Verhalten nur abgesehen, wenn dieses ausschließlich gegen das Vermögen oder die Sicherheit des entsendenden Staates oder die Person oder das Vermögen eines anderen Truppenangehörigen dieses Staates gerichtet ist oder sich aus einer Handlung oder Unterlassung in Ausübung des Dienstes ergibt; die Übergabe eines Truppenangehörigen an den Entsendestaat darf nur unter der Bedingung vorgesehen werden, dass die Todesstrafe durch den Entsendestaat weder verhängt noch vollstreckt wird.
 - 7. Die vom entsendenden Staat zu bestimmende Behörde und die Vorgesetzten der Truppenangehörigen haben das Recht, die zur Aufrechterhaltung der Ordnung und Disziplin gegenüber Mitgliedern ihrer Truppen notwendigen Disziplinarmaßnahmen zu treffen, die ihnen nach dem Recht dieses Staates zustehen. Sie haben keine Disziplinargewalt gegenüber Truppenangehörigen anderer Staaten. Disziplinarmaßnahmen, die in unmenschlicher oder erniedrigender Behandlung eines Menschen bestehen, dürfen auf österreichischem Hoheitsgebiet weder verhängt noch vollstreckt werden.
 - 8. Von jeder Festnahme Truppenangehöriger ist unverzüglich eine vom entsendenden Staat zu bezeichnende Stelle unter Benennung des Gerichtes oder der Behörde, der der Betroffene vorgeführt wird, in Kenntnis zu setzen.
-- 9. Ist es zur Erreichung des Aufenthaltszweckes erforderlich, dürfen Telekommunikationseinrichtungen innerhalb eines bestimmten Zeitraumes mit Zustimmung der Fernmeldebehörde ohne weitere Bewilligung errichtet und betrieben werden, soweit sichergestellt ist, dass dadurch anderer Telekommunikationsverkehr nicht beeinträchtigt wird; falls erforderlich, wird ein so in Betrieb genommener Telekommunikationsverkehr auf Verlangen der Fernmeldebehörde unverzüglich eingestellt; für die vom Bundesminister für Landesverteidigung und Sport verwalteten Funkfrequenzen ist die Zustimmung zur Nutzung von diesem einzuholen.
+- 9. Ist es zur Erreichung des Aufenthaltszweckes erforderlich, dürfen Telekommunikationseinrichtungen innerhalb eines bestimmten Zeitraumes mit Zustimmung der Fernmeldebehörde ohne weitere Bewilligung errichtet und betrieben werden, soweit sichergestellt ist, dass dadurch anderer Telekommunikationsverkehr nicht beeinträchtigt wird; falls erforderlich, wird ein so in Betrieb genommener Telekommunikationsverkehr auf Verlangen der Fernmeldebehörde unverzüglich eingestellt; für die vom Bundesminister für Landesverteidigung verwalteten Funkfrequenzen ist die Zustimmung zur Nutzung von diesem einzuholen.
 - 10. Steht der Truppe keine ausreichende eigene medizinische Versorgung zur Verfügung, kann diese durch Sanitätsstellen des Bundesheeres im Rahmen der Erfüllung von Aufgaben nach Art. 79 B-VG sichergestellt werden.
 - 11. Für den Transport von Waffen, schwerem Gerät oder Gefahrengut werden Transportwege und Transportmittel festgelegt; der Kontrolle der Einhaltung verkehrs- und kraftfahrrechtlicher Vorschriften durch die zuständigen Organe kann Personal der Truppe beiwohnen.
 - 12. Von den zuständigen Stellen des Entsendestaates ausgestellte Führerscheine oder vergleichbare Erlaubnisscheine werden von den österreichischen Behörden als Lenkberechtigungen anerkannt; eine Übersetzung dieser Dokumente in deutscher Sprache ist mitzuführen und auf Verlangen der zuständigen Behörde oder der Organe der Straßenaufsicht zusammen mit dem Originaldokument auszuhändigen.
@@ -106,7 +106,7 @@ language_status: "official"
 (4) § 2 Abs. 1 und 6, § 4 und § 8, jeweils in der Fassung BGBl. I Nr. 102/2019, treten mit 1. Dezember 2019 in Kraft.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40109938","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40218255","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Vollziehung**
-§ 8. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 4 die Bundesregierung, sonst der Bundesminister für Landesverteidigung und Sport im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten betraut.
+§ 8. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 4 die Bundesregierung, sonst der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Europa, Integration und Äußeres betraut.
