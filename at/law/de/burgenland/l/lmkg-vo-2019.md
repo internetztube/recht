@@ -48,7 +48,7 @@ Die Höhe der Entschädigung gemäß § 7 Burgenländisches Lebensmittelkontroll
 (3) § 2 und die Anlage 2 in der Fassung der Verordnung LGBl. Nr. 84/2019 treten rückwirkend mit 1. Jänner 2019 in Kraft. Die Anlagen 1 und 3 in der Fassung der Verordnung LGBl. Nr. 84/2019 treten mit 1. Dezember 2019 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40020560","since":"2019-01-09"} -->
+<!-- {"label":"Anl. 1","id":"LBG40021639","since":"2019-12-01","amended_by":"LGBl. Nr. 84/2019"} -->
 
 **Anlage 1**
 
@@ -56,3 +56,8 @@ Die Höhe der Entschädigung gemäß § 7 Burgenländisches Lebensmittelkontroll
 <!-- {"label":"Anl. 2","id":"LBG40021640","since":"2019-01-09","amended_by":"LGBl. Nr. 84/2019"} -->
 
 **Anlage 2**
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"LBG40021641","since":"2019-12-01","amended_by":"LGBl. Nr. 84/2019"} -->
+
+**Anlage 3**
