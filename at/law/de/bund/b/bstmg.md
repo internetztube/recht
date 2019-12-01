@@ -273,7 +273,7 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 - 3. Transaktionsdaten bei der Streckenmaut;
 - 4. Daten über Fälle der Mautprellerei;
 - 5. Daten, die gemäß § 19a Abs. 3 gespeichert werden.
-(4) Das Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) ist berechtigt, die in Anträgen gemäß § 13 Abs. 2 angegebenen Kennzeichen von Kraftfahrzeugen automationsunterstützt zu verarbeiten.
+(Anm.: Abs. 4 aufgehoben durch Art. 17 Z 5, BGBl. I Nr. 62/2018)
 
 ## § 16b
 <!-- {"label":"§ 16b","id":"NOR40193146","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
