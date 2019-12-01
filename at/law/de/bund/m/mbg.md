@@ -876,7 +876,8 @@ begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z
 <!-- {"label":"§ 60a","id":"NOR40218328","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Zuständigkeiten und verfahrensrechtliche Sonderbestimmungen**
-(Anm.: § 60a tritt mit 1.12.2019 in Kraft)
+§ 60a. (1) In Verfahren vor dem Bundesverwaltungsgericht gegen Bescheide nach diesem Bundesgesetz kann der Bundesminister für Landesverteidigung jederzeit an Stelle der belangten Behörde eintreten.
+(2) Gegen Erkenntnisse und Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide nach diesem Bundesgesetz steht auch dem Bundesminister für Landesverteidigung das Recht zu, beim Verwaltungsgerichtshof Revision zu erheben.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40218326","since":"2019-10-26","amended_by":"BGBl. I Nr. 102/2019"} -->
