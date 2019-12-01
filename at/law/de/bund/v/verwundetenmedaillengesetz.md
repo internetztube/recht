@@ -22,11 +22,11 @@ zu verleihen.
 (2) Die Verleihung der Verwundetenmedaille obliegt hinsichtlich der im Abs. 1 lit. a genannten Personen dem Bundesminister für Landesverteidigung, hinsichtlich der im Abs. 1 lit. b genannten Personen dem Bundesminister für Inneres.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40153511","since":"2013-09-01","amended_by":"BGBl. I Nr. 153/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40218249","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 § 2. (1) Die Verwundetenmedaille ist Personen zu verleihen, die
 - 1. als Angehörige des Bundesheeres
-  - a) bei Kampfhandlungen während eines Einsatzes im Falle des § 2 Abs. 1 lit. a des Wehrgesetzes, BGBl. Nr. 181/1955, oder
+  - a) bei Kampfhandlungen während eines Einsatzes im Falle des § 2 Abs. 1 lit. a des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146/2001, oder
   - b) infolge ihres Dienstes während eines Auslandseinsatzes gemäß § 1 des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997,
 - 2. als Angehörige des Bundesministeriums für Inneres oder einer diesem nachgeordneter Dienstbehörde infolge ihres Dienstes während eines Auslandseinsatzes gemäß § 1 des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997,
 eine Körperbeschädigung durch unmittelbare oder mittelbare Einwirkung von Kampfmitteln (Verwundung) erlitten haben. Eine Verwundung begründet den Anspruch auf Verleihung der Verwundetenmedaille.
@@ -46,9 +46,10 @@ zu verleihen. Verwundungen mit schweren Dauerfolgen begründen den Anspruch auf 
 zur Folge hat.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40153515","since":"2013-09-01","amended_by":"BGBl. I Nr. 153/2013"} -->
+<!-- {"label":"§ 3a","id":"NOR40218250","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
-§ 3a. Die Verwundetenmedaille kann als Verwundetenmedaille im Inland verliehen werden, wenn ein dem Bundesministerium für Inneres oder einer nachgeordneten Dienstbehörde angehöriger Bediensteter in unmittelbarer Ausübung seiner dienstlichen Pflichten, ausgenommen Ausbildung und Teilnahme an Schulungs- und Übungseinsätzen, eine Körperbeschädigung erleidet, die eine Minderung der Erwerbsfähigkeit durch mindestens 30 Kalendertage zur Folge hat. Auf die Verleihung besteht kein Rechtsanspruch. Die Verleihung obliegt hinsichtlich der im § 1 Abs. 1 lit. b genannten Personen der für den jeweiligen Bediensteten zuständigen Dienstbehörde oder Personalstelle im Bundesministerium für Inneres.
+§ 3a. (1) Die Verwundetenmedaille kann als Verwundetenmedaille im Inland verliehen werden, wenn ein dem Bundesministerium für Inneres oder einer nachgeordneten Dienstbehörde angehöriger Bediensteter in unmittelbarer Ausübung seiner dienstlichen Pflichten, ausgenommen Ausbildung und Teilnahme an Schulungs- und Übungseinsätzen, eine Körperbeschädigung erleidet, die eine Minderung der Erwerbsfähigkeit durch mindestens 30 Kalendertage zur Folge hat. Auf die Verleihung besteht kein Rechtsanspruch. Die Verleihung obliegt hinsichtlich der im § 1 Abs. 1 lit. b genannten Personen der für den jeweiligen Bediensteten zuständigen Dienstbehörde oder Personalstelle im Bundesministerium für Inneres.
+(2) Abs. 1 ist auch auf Soldaten anzuwenden, die während eines Assistenzeinsatzes nach § 2 Abs. 1 lit. b WG 2001 eine solche Körperbeschädigung erleiden. Diesfalls obliegt die Verleihung dem Bundesminister für Landesverteidigung.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40203127","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
