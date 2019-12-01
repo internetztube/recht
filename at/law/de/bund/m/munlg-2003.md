@@ -13,7 +13,7 @@ language_status: "official"
 # Munitionslagergesetz 2003
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40203123","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40218227","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -21,10 +21,10 @@ language_status: "official"
 § 1. (1) Dieses Bundesgesetz regelt die Lagerung militärischer Munition, die Errichtung und Veränderung militärischer Munitionslager, die Beschränkungen im Gefährdungsbereich und die Entschädigung von Vermögensnachteilen. Die Bestimmungen dieses Bundesgesetzes für die Errichtung von Munitionslagern sind auch auf deren Erweiterung anzuwenden.
 (2) Militärische Munition darf, soweit in diesem Bundesgesetz und in den darauf beruhenden Verordnungen nicht anderes bestimmt ist, im militärischen Bereich ausschließlich in Munitionslagern gelagert werden.
 (3) Der Bundesminister für Landesverteidigung und die sonstigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen im Zusammenhang mit der Errichtung und Sicherung eines Munitionslagers Grunddaten nach § 55a Abs. 1 Z 1 WG 2001 von Personen, deren Daten im Rahmen eines Verwaltungsverfahrens nach diesem Bundesgesetz benötigt werden, verarbeiten, sofern die jeweiligen Daten zur Aufgabenerfüllung erforderlich sind.
-(4) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+(4) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, alle Geschlechter gleichermaßen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40109918","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40218228","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Munitionslager nach diesem Bundesgesetz sind militärische Baulichkeiten und Anlagen, die zur Lagerung militärischer Munition bestimmt sind (militärische Munitionslager).
@@ -37,25 +37,25 @@ language_status: "official"
   - b) als Mittel der Sichterleichterung oder -behinderung oder
   - c) zu Markierungs- oder Signalzwecken oder
   - d) für Übungszwecke anstelle von Mitteln der Gewaltanwendung.
-Der Bundesminister für Landesverteidigung und Sport hat nach dem jeweiligen Stand der technischen und militärischen Erkenntnisse in Wissenschaft und Praxis durch Verordnung festzulegen, welche Gegenstände und Stoffe zur militärischen Munition zu zählen sind.
+Der Bundesminister für Landesverteidigung hat nach dem jeweiligen Stand der technischen und militärischen Erkenntnisse in Wissenschaft und Praxis durch Verordnung festzulegen, welche Gegenstände und Stoffe zur militärischen Munition zu zählen sind.
 (3) Der militärische Bereich nach diesem Bundesgesetz umfasst alle Baulichkeiten und Anlagen, die dem Bundesheer oder der Heeresverwaltung ständig oder vorübergehend zur Verfügung stehen.
 (4) Der Gefährdungsbereich eines Munitionslagers umfasst jenes Gebiet, an dessen äußerer Grenze bei einem Zündschlag nur noch geringe Schäden zu erwarten sind.
 (5) Der engere Gefährdungsbereich umfasst jenen Teil des Gefährdungsbereiches, in dem bei einem Zündschlag die Masse der schweren Schäden zu erwarten ist. Der übrige Teil des Gefährdungsbereiches bildet den weiteren Gefährdungsbereich. Dieser Bereich darf höchstens die gleichen Entfernungsmaße wie der engere Gefährdungsbereich aufweisen.
 (6) Der voraussichtliche Gefährdungsbereich umfasst jenes Gebiet, das im Falle der Errichtung eines Munitionslagers jeweils als Gefährdungsbereich zu bestimmen wäre.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40109919","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40218229","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Ausnahmen**
 § 3. (1) Die Lagerung militärischer Munition im militärischen Bereich außerhalb von Munitionslagern ist zulässig, wenn entsprechend dem jeweiligen Stand der technischen und militärischen Erkenntnisse in Wissenschaft und Praxis nach Möglichkeit Gefahren für das Leben oder die Gesundheit von Menschen sowie Zerstörungen oder Beschädigungen von Sachen vermieden werden durch
 - 1. die Beschränkung der gelagerten Munition auf bestimmte Arten und Mengen und
 - 2. die Lage und Beschaffenheit der Lagerobjekte und Lagerräume.
-Die näheren Bestimmungen für eine solche Lagerung sind vom Bundesminister für Landesverteidigung und Sport entsprechend den genannten Bedingungen und unter Bedachtnahme auf die jeweiligen militärischen Erfordernisse durch Verordnung festzulegen.
+Die näheren Bestimmungen für eine solche Lagerung sind vom Bundesminister für Landesverteidigung entsprechend den genannten Bedingungen und unter Bedachtnahme auf die jeweiligen militärischen Erfordernisse durch Verordnung festzulegen.
 (2) Im Falle eines Einsatzes des Bundesheeres nach § 2 Abs. 1 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, sowie der unmittelbaren Vorbereitung eines solchen Einsatzes sind die Bestimmungen dieses Bundesgesetzes für die Lagerung militärischer Munition insoweit nicht anzuwenden, als es militärische Interessen erfordern und die notwendigen Sicherheitsvorkehrungen sonst in geeigneter Weise getroffen werden.
 (3) Die Bereitstellung militärischer Munition zur unmittelbaren Verwendung gilt nicht als Lagerung nach diesem Bundesgesetz.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40109920","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40218230","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **2. Abschnitt**
 **Beschaffenheit und Errichtung von Munitionslagern**
@@ -67,7 +67,7 @@ Die näheren Bestimmungen für eine solche Lagerung sind vom Bundesminister für
   - a) Gefahren für das Leben oder die Gesundheit von Menschen,
   - b) Zerstörungen oder Beschädigungen von Sachen und
   - c) Gefährdungen der Umwelt.
-(3) Der Bundesminister für Landesverteidigung und Sport hat die näheren Bestimmungen über die Beschaffenheit von Munitionslagern entsprechend dem jeweiligen Stand der technischen und militärischen Erkenntnisse in Wissenschaft und Praxis durch Verordnung festzulegen. Diese Verordnung hat insbesondere zu regeln
+(3) Der Bundesminister für Landesverteidigung hat die näheren Bestimmungen über die Beschaffenheit von Munitionslagern entsprechend dem jeweiligen Stand der technischen und militärischen Erkenntnisse in Wissenschaft und Praxis durch Verordnung festzulegen. Diese Verordnung hat insbesondere zu regeln
 - 1. die Lage, die räumliche Verteilung und die Bauart der einzelnen Objekte,
 - 2. die Beschaffenheit der Lagerräume,
 - 3. die Beschaffenheit von Verkehrsflächen,
@@ -95,27 +95,27 @@ Einer derartigen Änderung des Verwendungszweckes bedarf es nicht hinsichtlich s
 (4) Befindet sich im voraussichtlichen engeren Gefährdungsbereich Kulturgut nach Art. 1 der Konvention zum Schutz von Kulturgut bei bewaffneten Konflikten, BGBl. Nr. 58/1964, so ist die Errichtung des Munitionslagers nicht zulässig. Befindet sich ein solches Kulturgut im voraussichtlichen weiteren Gefährdungsbereich, so darf das Munitionslager nur errichtet werden, wenn durch die Lage dieses Gutes eine Gefährdung von Menschen oder Sachen oder der Umwelt entsprechend dem jeweiligen Stand der technischen und militärischen Erkenntnisse in Wissenschaft und Praxis nach Möglichkeit ausgeschlossen ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40109921","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40218231","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Bestimmung des Gefährdungsbereiches**
-§ 6. (1) Vor der Errichtung eines Munitionslagers mit einem Gefährdungsbereich hat der Bundesminister für Landesverteidigung und Sport durch Verordnung diesen Bereich und innerhalb dieses Bereiches den engeren Gefährdungsbereich zu bestimmen. Dabei ist insbesondere Bedacht zu nehmen auf
+§ 6. (1) Vor der Errichtung eines Munitionslagers mit einem Gefährdungsbereich hat der Bundesminister für Landesverteidigung durch Verordnung diesen Bereich und innerhalb dieses Bereiches den engeren Gefährdungsbereich zu bestimmen. Dabei ist insbesondere Bedacht zu nehmen auf
 - 1. die Lage und die Beschaffenheit der Lagerräume,
 - 2. die Art und die Menge der zu lagernden militärischen Munition und
 - 3. die Geländeverhältnisse.
 (2) Die Verordnung nach Abs. 1 ist unverzüglich nach ihrer Kundmachung im Bundesgesetzblatt für die Dauer von sechs Monaten anzuschlagen
-- 1. an der Amtstafel des Bundesministeriums für Landesverteidigung und Sport und
+- 1. an der Amtstafel des Bundesministeriums für Landesverteidigung und
 - 2. an der Amtstafel der Ämter der Landesregierungen und der Gemeinden, deren Gebiet jeweils durch den Gefährdungsbereich berührt wird.
 (3) In einer Verordnung nach Abs. 1 sind die Gemeinden anzuführen, die vom Gefährdungsbereich berührt werden. Hinsichtlich der Abgrenzung des jeweiligen Gefährdungsbereiches ist auf Planunterlagen zu verweisen, sofern der Grenzverlauf nicht auf andere Weise einfacher dargestellt werden kann. Diese Planunterlagen sind zur Einsicht aufzulegen
-- 1. beim Bundesministerium für Landesverteidigung und Sport und
+- 1. beim Bundesministerium für Landesverteidigung und
 - 2. bei den Ämtern der Landesregierungen und den Gemeinden, deren Gebiet jeweils durch den Gefährdungsbereich berührt wird.
-(4) Der Bundesminister für Landesverteidigung und Sport hat die Verordnung nach Abs. 1 nach ihrer Kundmachung unverzüglich den Grundbuchsgerichten bekannt zu geben, deren Zuständigkeitsbereich sich jeweils auf die vom Gefährdungsbereich berührten Gebiete erstreckt. Diese Gerichte haben den Umstand, dass eine Liegenschaft ganz oder teilweise im Gefährdungsbereich liegt, von Amts wegen im Grundbuch ersichtlich zu machen.
+(4) Der Bundesminister für Landesverteidigung hat die Verordnung nach Abs. 1 nach ihrer Kundmachung unverzüglich den Grundbuchsgerichten bekannt zu geben, deren Zuständigkeitsbereich sich jeweils auf die vom Gefährdungsbereich berührten Gebiete erstreckt. Diese Gerichte haben den Umstand, dass eine Liegenschaft ganz oder teilweise im Gefährdungsbereich liegt, von Amts wegen im Grundbuch ersichtlich zu machen.
 (5) Die Verordnung nach Abs. 1 ist aufzuheben, wenn das Munitionslager endgültig aufgelassen wird. Sie ist abzuändern, wenn die für die Bestimmung des Gefährdungsbereiches maßgeblichen Voraussetzungen nach Abs. 1 eine dauernde Änderung erfahren. Auf diese Abänderung sind die Abs. 1 bis 4 anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40109922","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40218232","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Mitwirkungsrechte**
-§ 7. Vor der Errichtung eines Munitionslagers mit einem Gefährdungsbereich hat der Bundesminister für Landesverteidigung und Sport zu hören
+§ 7. Vor der Errichtung eines Munitionslagers mit einem Gefährdungsbereich hat der Bundesminister für Landesverteidigung zu hören
 - 1. jene Länder, Bezirksverwaltungsbehörden und Gemeinden, deren Bereich sich jeweils auf die vom Gefährdungsbereich umfassten Gebiete erstreckt, und
 - 2. jene Behörden und Organe, die die Rechtsvorschriften betreffend die Errichtung, die Änderung und den Betrieb der Baulichkeiten oder Anlagen nach § 5 Abs. 2 zweiter Satz zu vollziehen haben, sofern sich derartige Baulichkeiten oder Anlagen im voraussichtlichen Gefährdungsbereich befinden.
 Das Recht der Gemeinden auf Anhörung ist im eigenen Wirkungsbereich wahrzunehmen.
@@ -202,12 +202,12 @@ den Antrag auf Feststellung der Entschädigung beim zuständigen Gericht einbrin
 (2) Wird dem Anspruchsberechtigten die Entschädigung nicht spätestens an dem nach Abs. 1 maßgeblichen Tag ausbezahlt, so gebühren ihm ab diesem Tag die gesetzlichen Verzugszinsen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40109923","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40218233","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Zuständigkeit**
 § 14. (1) Die Vertretung des Bundes nach diesem Abschnitt obliegt
 - 1. dem Militärkommando, in dessen Gebiet das Munitionslager zur Gänze oder überwiegend gelegen ist, oder
-- 2. in allen übrigen Fällen dem Bundesminister für Landesverteidigung und Sport.
+- 2. in allen übrigen Fällen dem Bundesminister für Landesverteidigung.
 (2) Zuständiges Gericht nach § 12 Abs. 2 und 3 ist jenes Gericht, in dessen Sprengel das Munitionslager errichtet wird. Sofern sich das Munitionslager auf die Sprengel mehrerer Gerichte erstreckt, ist von diesen Gerichten jenes zuständig, bei dem ein Antrag auf Feststellung der Entschädigung zuerst eingebracht wurde.
 
 ## § 15
@@ -223,12 +223,12 @@ den Antrag auf Feststellung der Entschädigung beim zuständigen Gericht einbrin
 zuwiderhandelt, begeht, sofern die Tat nicht einen gerichtlich strafbaren Tatbestand darstellt, eine Verwaltungsübertretung. Er ist hiefür von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 7 300 € oder mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen. Überwiegen erschwerende Umstände, können Geld- und Freiheitsstrafen auch nebeneinander verhängt werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40155572","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
+<!-- {"label":"§ 16","id":"NOR40218234","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Zuständigkeiten und verfahrensrechtliche Sonderbestimmungen**
 § 16. (1) Die Zuständigkeit zur Erlassung von Bescheiden nach diesem Bundesgesetz obliegt, sofern nicht ausdrücklich anderes bestimmt ist, dem Militärkommando, in dessen Gebiet das Munitionslager zu Gänze oder überwiegend gelegen ist.
-(2) In Verfahren vor dem Bundesverwaltungsgericht gegen Bescheide nach diesem Bundesgesetz kann der Bundesminister für Landesverteidigung und Sport jederzeit an Stelle der belangten Behörde eintreten.
-(3) Gegen Erkenntnisse und Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide nach diesem Bundesgesetz steht auch dem Bundesminister für Landesverteidigung und Sport das Recht zu, beim Verwaltungsgerichtshof Revision zu erheben.
+(2) In Verfahren vor dem Bundesverwaltungsgericht gegen Bescheide nach diesem Bundesgesetz kann der Bundesminister für Landesverteidigung jederzeit an Stelle der belangten Behörde eintreten.
+(3) Gegen Erkenntnisse und Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide nach diesem Bundesgesetz steht auch dem Bundesminister für Landesverteidigung das Recht zu, beim Verwaltungsgerichtshof Revision zu erheben.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40039962","since":"2003-03-12"} -->
@@ -257,9 +257,9 @@ zuwiderhandelt, begeht, sofern die Tat nicht einen gerichtlich strafbaren Tatbes
 (2) Verordnungen über die Bestimmung von Gefährdungsbereichen, die vor dem 1. Jänner 2004 kundgemacht wurden, bleiben auch nach diesem Zeitpunkt in ihrer rechtlichen Geltung unverändert.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40155574","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40218236","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Vollziehung**
 § 20. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der von den ordentlichen Gerichten anzuwendenden Bestimmungen der Bundesminister für Justiz und
-- 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Landesverteidigung und Sport.
+- 1. hinsichtlich der von den ordentlichen Gerichten anzuwendenden Bestimmungen der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz und
+- 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Landesverteidigung.

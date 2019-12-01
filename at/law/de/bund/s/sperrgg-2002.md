@@ -13,7 +13,7 @@ language_status: "official"
 # Sperrgebietsgesetz 2002
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40203083","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40218222","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 § 1. (1) Ein Gebiet, das dem Bundesheer zur Verfügung steht,
 - 1. ständig
@@ -23,20 +23,20 @@ language_status: "official"
 - 2. vorübergehend zur Durchführung militärischer Übungen mit scharfem Schuss,
 kann nach Maßgabe militärischer Erfordernisse durch Verordnung zum Sperrgebiet erklärt werden.
 (2) Der Zeitraum, für den ein Gebiet nach Abs. 1 Z 2 zum Sperrgebiet erklärt wird, darf über den Zeitraum nicht hinausgehen, für den dieses Gebiet dem Bundesheer zur Verfügung steht.
-(3) Die Erklärung eines Gebietes zum Sperrgebiet obliegt dem Bundesminister für Landesverteidigung und Sport.
+(3) Die Erklärung eines Gebietes zum Sperrgebiet obliegt dem Bundesminister für Landesverteidigung.
 (4) Der Bundesminister für Landesverteidigung und die sonstigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen im Zusammenhang mit der Errichtung eines Sperrgebietes sowie der Gestattung zum Betreten, Befahren, Fotografieren, Filmen und einer zeichnerischen Darstellung eines Sperrgebietes Grunddaten nach § 55a Abs. 1 Z 1 WG 2001 von Personen nach § 4 Abs. 2 und 3 verarbeiten, sofern die jeweiligen Daten zur Aufgabenerfüllung erforderlich sind.
-(5) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+(5) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, alle Geschlechter gleichermaßen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40109914","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40218223","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 § 2. (1) Eine Verordnung, mit der ein Gebiet nach § 1 Abs. 1 Z 1 zum Sperrgebiet erklärt wird, ist unverzüglich nach ihrer Kundmachung im Bundesgesetzblatt für die Dauer von sechs Monaten anzuschlagen an den Amtstafeln der Ämter der Landesregierungen und der Gemeinden, deren Gebiet jeweils durch die Erklärung zum Sperrgebiet berührt wird.
 (2) Eine Verordnung, mit der ein Gebiet nach § 1 Abs. 1 Z 2 zum Sperrgebiet erklärt wird, ist für die Geltungsdauer dieser Erklärung anzuschlagen
-- 1. an der Amtstafel des Bundesministeriums für Landesverteidigung und Sport und
+- 1. an der Amtstafel des Bundesministeriums für Landesverteidigung und
 - 2. an den Amtstafeln der Ämter der Landesregierungen und der Gemeinden, deren Gebiet jeweils durch die Erklärung zum Sperrgebiet berührt wird.
-Diese Verordnung gilt als kundgemacht mit Ablauf des Tages, an dem sie an der Amtstafel des Bundesministeriums für Landesverteidigung und Sport angeschlagen wird. Dieser Tag ist auf dem Anschlag zu vermerken. Einer Kundmachung im Bundesgesetzblatt bedarf es nicht.
+Diese Verordnung gilt als kundgemacht mit Ablauf des Tages, an dem sie an der Amtstafel des Bundesministeriums für Landesverteidigung angeschlagen wird. Dieser Tag ist auf dem Anschlag zu vermerken. Einer Kundmachung im Bundesgesetzblatt bedarf es nicht.
 (3) In einer Verordnung nach § 1 sind die Gemeinden anzuführen, in denen ein Sperrgebiet liegt. Hinsichtlich der Abgrenzung des jeweiligen Sperrgebietes ist auf Planunterlagen zu verweisen, sofern der Grenzverlauf nicht auf andere Weise einfacher dargestellt werden kann. Diese Planunterlagen sind zur Einsicht aufzulegen
-- 1. beim Bundesministerium für Landesverteidigung und Sport und
+- 1. beim Bundesministerium für Landesverteidigung und
 - 2. bei den Ämtern der Landesregierungen und den Gemeinden, deren Gebiet jeweils durch die Erklärung zum Sperrgebiet berührt wird.
 (4) Ein Sperrgebiet ist in der Natur deutlich als solches zu kennzeichnen.
 
@@ -83,11 +83,11 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, 
 § 6. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung zu verstehen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40155556","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
+<!-- {"label":"§ 6a","id":"NOR40218224","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 § 6a. (1) Die Zuständigkeit zur Erlassung von Bescheiden nach diesem Bundesgesetz obliegt dem Militärkommando, in dessen Gebiet das Sperrgebiet zur Gänze oder überwiegend gelegen ist.
-(2) In Verfahren vor dem Bundesverwaltungsgericht gegen Bescheide nach diesem Bundesgesetz kann der Bundesminister für Landesverteidigung und Sport jederzeit an Stelle der belangten Behörde eintreten.
-(3) Gegen Erkenntnisse und Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide nach diesem Bundesgesetz steht auch dem Bundesminister für Landesverteidigung und Sport das Recht zu, beim Verwaltungsgerichtshof Revision zu erheben.
+(2) In Verfahren vor dem Bundesverwaltungsgericht gegen Bescheide nach diesem Bundesgesetz kann der Bundesminister für Landesverteidigung jederzeit an Stelle der belangten Behörde eintreten.
+(3) Gegen Erkenntnisse und Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide nach diesem Bundesgesetz steht auch dem Bundesminister für Landesverteidigung das Recht zu, beim Verwaltungsgerichtshof Revision zu erheben.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40218225","since":"2019-10-26","amended_by":"BGBl. I Nr. 102/2019"} -->
@@ -107,6 +107,6 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, 
 § 8. Verordnungen und Bescheide auf Grund des Bundesgesetzes über militärische Sperrgebiete, BGBl. Nr. 204/1963, des Sperrgebietsgesetzes, BGBl. Nr. 387/1993, und des Sperrgebietsgesetzes 1995, BGBl. Nr. 260, gelten als auf Grund dieses Bundesgesetzes erlassen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40109916","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 9","id":"NOR40218226","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
-§ 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Landesverteidigung und Sport betraut.
+§ 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Landesverteidigung betraut.
