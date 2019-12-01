@@ -13,14 +13,14 @@ language_status: "official"
 # Auslandseinsatzgesetz 2001
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40065396","since":"2005-07-01","amended_by":"BGBl. I Nr. 58/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40218212","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Anwendungsbereich**
 § 1. (1) Dieses Bundesgesetz ist, sofern nicht ausdrücklich anderes bestimmt wird, auf Soldaten anzuwenden, die in das Ausland entsendet werden nach § 1 Z 1 lit. a bis c des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997. Ein solcher Auslandseinsatz ist nur zulässig im Rahmen eines
 - 1. Dienstverhältnisses oder
 - 2. Auslandseinsatzpräsenzdienstes.
 Eine Entsendung von Soldaten, die das 18. Lebensjahr noch nicht vollendet haben, zum Auslandseinsatz ist nicht zulässig.
-(2) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+(2) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, alle Geschlechter gleichermaßen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40155528","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
@@ -34,7 +34,7 @@ Eine Entsendung von Soldaten, die das 18. Lebensjahr noch nicht vollendet haben,
 (4) Die Eignung von Personen nach Abs. 2 zum Auslandseinsatzpräsenzdienst darf auch außerhalb eines solchen Wehrdienstes auf Grund einer entsprechenden Untersuchung festgestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40124680","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40218213","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Sonderbestimmungen für den Auslandseinsatzpräsenzdienst**
 § 3. (1) Werden Soldaten während des Auslandseinsatzpräsenzdienstes in einer Funktion verwendet, die im Rahmen dieses Auslandseinsatzes nach der internationalen Übung das Führen eines anderen als jenes Dienstgrades erfordert, den sie unmittelbar vor dieser Verwendung geführt haben, so kann ihnen für die Dauer dieser Verwendung der erforderliche andere Dienstgrad zuerkannt werden. Die Höhe der Besoldung wird von dieser Zuerkennung jedoch nicht berührt.
@@ -43,32 +43,34 @@ Eine Entsendung von Soldaten, die das 18. Lebensjahr noch nicht vollendet haben,
 - 1. Wehrdienst als Zeitsoldat oder
 - 2. Ausbildungsdienst
 als nach Abs. 2 vorzeitig entlassen, so wird der entsprechende Wehrdienst unmittelbar nach Beendigung des Auslandseinsatzpräsenzdienstes fortgesetzt. In diesem Fall gilt der Soldat mit diesem Tag als zu einem solchen Wehrdienst einberufen.
-(4) Gilt ein Soldat aus dem Grundwehrdienst als nach Abs. 2 vorzeitig entlassen, so ist die Dauer des Auslandseinsatzpräsenzdienstes auf die Dauer des Grundwehrdienstes anzurechnen. Sofern in diesen Fällen die Dauer des Grundwehrdienstes noch nicht abgelaufen ist, ist Abs. 3 über die Fortsetzung des Wehrdienstes und Einberufung zu diesem Wehrdienst anzuwenden.
+(4) Gilt ein Soldat aus dem Grundwehrdienst als nach Abs. 2 vorzeitig entlassen, so ist Abs. 3 über die Fortsetzung des Wehrdienstes und Einberufung zu diesem Wehrdienst anzuwenden, sofern die Dauer des Grundwehrdienstes noch nicht abgelaufen ist.
 (5) Die Bestätigung einer Feststellung der Dienstunfähigkeit nach § 30 Abs. 1 WG 2001 obliegt hinsichtlich des Auslandseinsatzpräsenzdienstes dem Militärarzt beim Heerespersonalamt.
-(6) Soldaten, die Auslandseinsatzpräsenzdienst leisten, haben Anspruch auf Dienstfreistellung nach § 45 Abs. 1 und 2 WG 2001.
+(6) Soldaten, die Auslandseinsatzpräsenzdienst leisten, haben Anspruch auf Dienstfreistellung nach § 45 WG 2001.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40109890","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40218214","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Besoldung**
 § 4. (1) Auf Soldaten, die Auslandseinsatzpräsenzdienst leisten, sind ausschließlich folgende Bestimmungen des Heeresgebührengesetzes 2001 (HGG 2001), BGBl. I Nr. 31/2001, anzuwenden:
 - 1. § 2 Abs. 1 und 2 über die Dauer der Ansprüche,
+- 1a. § 4a betreffend die Anerkennungsprämie,
 - 2. § 7 betreffend die Fahrtkostenvergütung bei Antritt und Beendigung des Präsenzdienstes,
 - 3. das 3. Hauptstück betreffend Sachleistungen und Aufwandsersatz, mit Ausnahme des § 15 betreffend das Verlassen des Garnisonsortes,
 - 4. das 4. Hauptstück betreffend Leistungen bei Erkrankung oder Verletzung sowie im Falle des Todes,
-- 5. § 55 betreffend den Übergenuss und
-- 6. § 56 betreffend den Härteausgleich.
+- 5. § 55 betreffend den Übergenuss,
+- 6. § 56 betreffend den Härteausgleich und
+- 7. § 56a betreffend die Verjährung.
 (2) Soldaten, die Auslandseinsatzpräsenzdienst leisten, gebührt für die Dauer dieses Präsenzdienstes eine Geldleistung, die gebildet wird aus
 - 1. dem Grundbetrag und
 - 2. der Auslandseinsatzzulage.
-(3) Der Bundesminister für Landesverteidigung und Sport hat die Höhe des für einen Kalendermonat gebührenden Grundbetrages für die einzelnen Dienstgrade in Hundertsätzen des Gehaltes vergleichbarer Militärpersonen nach dem Gehaltsgesetz 1956 (GehG), BGBl. Nr. 54, nach den jeweiligen militärischen Erfordernissen durch Verordnung festzusetzen.
+(3) Der Bundesminister für Landesverteidigung hat die Höhe des für einen Kalendermonat gebührenden Grundbetrages für die einzelnen Dienstgrade in Hundertsätzen des Gehaltes vergleichbarer Militärpersonen nach dem Gehaltsgesetz 1956 (GehG), BGBl. Nr. 54, nach den jeweiligen militärischen Erfordernissen durch Verordnung festzusetzen.
 (4) Die Auslandseinsatzzulage gebührt unter Anwendung des Auslandszulagen- und hilfeleistungsesetzes (AZHG), BGBl. I Nr. 66/1999, mit der Maßgabe, dass Anspruchsberechtigte mit dem Dienstgrad Rekrut in die Zulagengruppe 1 nach § 3 Abs. 2 AZHG einzureihen sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40155529","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40218215","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Gemeinsame Bestimmungen über die Besoldung**
-§ 5. (1) Soldaten, die während des Auslandseinsatzpräsenzdienstes dauernd in erheblichem Ausmaß Dienste leisten, die einer bestimmten Funktion zuzuordnen sind, gebührt für die Dauer dieser Dienstleistung an Stelle der durch ihren Dienstgrad bestimmten Besoldung jene Geldleistung, die einem dieser Funktion zugeordneten Dienstgrad entspricht. Der Bundesminister für Landesverteidigung und Sport hat nach den militärischen Erfordernissen durch Verordnung zu bestimmen, welcher Dienst einer bestimmten Funktion und welcher Dienstgrad der jeweiligen Funktion zuzuordnen ist.
+§ 5. (1) Soldaten, die während des Auslandseinsatzpräsenzdienstes dauernd in erheblichem Ausmaß Dienste leisten, die einer bestimmten Funktion zuzuordnen sind, gebührt für die Dauer dieser Dienstleistung an Stelle der durch ihren Dienstgrad bestimmten Besoldung jene Geldleistung, die einem dieser Funktion zugeordneten Dienstgrad entspricht. Der Bundesminister für Landesverteidigung hat nach den militärischen Erfordernissen durch Verordnung zu bestimmen, welcher Dienst einer bestimmten Funktion und welcher Dienstgrad der jeweiligen Funktion zuzuordnen ist.
 (1a) Gilt ein Soldat aus dem Ausbildungsdienst als nach § 3 Abs. 2 vorzeitig entlassen, so entfällt die Verpflichtung zur Leistung eines Erstattungsbetrages nach § 6 Abs. 4 HGG 2001.
 (2) Erstreckt sich ein Anspruch auf die Geldleistung nur auf einen Teil des Kalendermonates oder ändert sich im Laufe des Kalendermonates die Höhe dieser Geldleistung, so gebührt für jeden Kalendertag der verhältnismäßige Teil dieser Geldleistung.
 (3) Beträge nach diesem Bundesgesetz sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
@@ -77,20 +79,23 @@ als nach Abs. 2 vorzeitig entlassen, so wird der entsprechende Wehrdienst unmitt
 (5) Die Pfändbarkeit des Grundbetrages richtet sich nach der Exekutionsordnung, RGBl. Nr. 79/1896, jene der Auslandseinsatzzulage nach dem Auslandszulagen- und hilfeleistungsgesetz.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40155530","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40218216","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Disziplinarrecht**
-§ 6. Pflichtverletzungen, die von Soldaten in unmittelbarem Zusammenhang mit einer Dienstverwendung nach § 1 Z 1 lit. a bis c KSE-BVG begangen werden, sind nach dem Heeresdisziplinargesetz 2002 (HDG 2002), BGBl. I Nr. 167, zu ahnden. Dabei gelten folgende Maßgaben:
-- 1. Das 1. Hauptstück des Schlussteiles des Heeresdisziplinargesetzes 2002 betreffend das Disziplinarrecht im Einsatz ist anzuwenden.
+§ 6. Pflichtverletzungen, die von Soldaten in unmittelbarem Zusammenhang mit einer Dienstverwendung nach § 1 Z 1 lit. a bis c KSE-BVG begangen werden, sind nach dem Heeresdisziplinargesetz 2014 (HDG 2014), BGBl. I Nr. 2/2014, zu ahnden. Dabei gelten folgende Maßgaben:
+- 1. Das 1. Hauptstück des Schlussteiles des Heeresdisziplinargesetzes 2014 betreffend das Disziplinarrecht im Einsatz ist mit den Maßgaben anzuwenden, dass
+  - a) die Disziplinarstrafe des Ausgangsverbotes nach § 80 Abs. 1 Z 3 HDG 2014 für alle Soldaten auch im abgekürzten Verfahren erlassen werden darf und
+  - b) § 80 Abs. 2 Z 2 lit. d HDG 2014 über den Beginn des Einsatzpräsenzdienstes nicht gilt.
 - 2. Dem Vorgesetzten einer entsendeten Einheit nach § 4 Abs. 5 KSE-BVG kommt, sofern er kein Soldat ist, eine Funktion als Disziplinarbehörde jedenfalls nicht zu.
-- 3. Bei Soldaten, die Auslandseinsatzpräsenzdienst leisten, ist als Bemessungsgrundlage für die Geldbuße und die Ersatzgeldstrafe an Stelle der Geldleistungen nach § 51 Abs. 2 Z 3 HDG 2002 der Grundbetrag heranzuziehen. Auf die Auslandseinsatzzulage ist § 51 Abs. 4 HDG 2002 betreffend die Einbeziehung in die Bemessungsgrundlage anzuwenden.
+- 3. Bei Soldaten, die Auslandseinsatzpräsenzdienst leisten, ist als Bemessungsgrundlage für die Geldbuße und die Ersatzgeldstrafe an Stelle der Geldleistungen nach § 52 Abs. 2 Z 3 HDG 2014 der Grundbetrag heranzuziehen. Auf die Auslandseinsatzzulage ist § 52 Abs. 4 HDG 2014 betreffend die Einbeziehung in die Bemessungsgrundlage anzuwenden.
 - 4. Die Geldbuße und die Ersatzgeldstrafe sind bei Bedarf auch durch Abzug vom Grundbetrag und der Auslandseinsatzzulage zu vollstrecken. Beim Grundbetrag darf dabei der Abzug 15 vH des für den jeweiligen Kalendermonat gebührenden Betrages nicht übersteigen.
+- 5. Auf Auslandseinsatz-VB nach § 1 Abs. 3 Z 2 lit. d WG 2001 ist § 85 Abs. 7 HDG 2014 über die Einstellung des Kommandantenverfahrens im Zeitpunkt des Ausscheidens aus dem Präsenzstand nicht anzuwenden.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40203080","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 6a","id":"NOR40218217","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Aufgaben und Befugnisse im Auslandseinsatz**
-§ 6a. (1) Personen, die im Zuständigkeitsbereich des Bundesministers für Landesverteidigung und Sport zu einem Auslandseinsatz nach § 1 Z 1 lit. a bis c KSEBVG entsendet werden, sind zur Erfüllung konkreter Aufgaben dieses Auslandseinsatzes sowie zur Ausübung und Durchsetzung der hiezu notwendigen Befugnisse, soweit sie in den zugrunde liegenden völkerrechtlichen Regelungen vorgesehen sind, nach Maßgabe der Abs. 2 bis 4 ermächtigt. Dabei dürfen auch die erforderlichen Maßnahmen zur Eigensicherung sowie zum Schutz und zur Sicherung sonstiger Personen und Sachen im jeweils notwendigen Umfang wahrgenommen werden.
+§ 6a. (1) Personen, die im Zuständigkeitsbereich des Bundesministers für Landesverteidigung zu einem Auslandseinsatz nach § 1 Z 1 lit. a bis c KSEBVG entsendet werden, sind zur Erfüllung konkreter Aufgaben dieses Auslandseinsatzes sowie zur Ausübung und Durchsetzung der hiezu notwendigen Befugnisse, soweit sie in den zugrunde liegenden völkerrechtlichen Regelungen vorgesehen sind, nach Maßgabe der Abs. 2 bis 4 ermächtigt. Dabei dürfen auch die erforderlichen Maßnahmen zur Eigensicherung sowie zum Schutz und zur Sicherung sonstiger Personen und Sachen im jeweils notwendigen Umfang wahrgenommen werden.
 (2) Als Befugnisse zur Wahrnehmung der Aufgaben nach Abs. 1 kommen in Betracht
 - 1. Verarbeitung jener personenbezogenen Daten, die zur Wahrnehmung der im Auslandseinsatz anfallenden Aufgaben erforderlich sind,
 - 2. Auskunftsverlangen,
@@ -105,13 +110,13 @@ als nach Abs. 2 vorzeitig entlassen, so wird der entsprechende Wehrdienst unmitt
 (4) Bei der Ausübung und Durchsetzung der Befugnisse nach Abs. 2 sind jedenfalls die §§ 3 bis 5 und 16 bis 19 des Militärbefugnisgesetzes (MBG), BGBl. I Nr. 86/2000, betreffend allgemeine Grundsätze und Maßnahmen zur Befugnisausübung einschließlich des Verhältnismäßigkeitsgrundsatzes anzuwenden. Dabei dürfen die §§ 18 Abs. 5 und 19 Abs. 5 MBG betreffend Sonderregelungen im Einsatz nur dann angewendet werden, wenn dies nach den völkerrechtlichen Regelungen für den jeweiligen Auslandseinsatz zulässig ist. Jegliche Befugnisausübung in einem Auslandseinsatz hat nach Maßgabe der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten (EMRK), BGBl. Nr. 210/1958, sowie sonstiger völkerrechtlicher Regelungen zu erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40203081","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40218218","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Zuständigkeiten und verfahrensrechtliche Sonderbestimmungen**
 § 7. (1) Die Zuständigkeit zur Erlassung von Bescheiden nach diesem Bundesgesetz sowie nach dem Wehrgesetz 2001 und dem Heeresgebührengesetz 2001, jeweils im Zusammenhang mit dem Auslandseinsatzpräsenzdienst, obliegt dem Heerespersonalamt.
-(2) Der Bundesminister für Landesverteidigung und die sonstigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen zur Wahrnehmung der ihnen jeweils nach diesem Bundesgesetz übertragenen Aufgaben personenbezogene Daten nach § 55a Abs. 1 Z 1 bis 3 und 5 WG 2001 von Personen nach Abs. 1 verarbeiten, sofern die jeweiligen Daten zur Aufgabenerfüllung erforderlich sind.
-(3) In Verfahren vor dem Bundesverwaltungsgericht gegen Bescheide nach diesem Bundesgesetz kann der Bundesminister für Landesverteidigung und Sport jederzeit an Stelle der belangten Behörde eintreten.
-(4) Gegen Erkenntnisse und Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide nach diesem Bundesgesetz steht auch dem Bundesminister für Landesverteidigung und Sport das Recht zu, beim Verwaltungsgerichtshof Revision zu erheben.
+(2) Der Bundesminister für Landesverteidigung und die sonstigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen zur Wahrnehmung der ihnen jeweils nach diesem Bundesgesetz übertragenen Aufgaben personenbezogene Daten nach § 55a Abs. 1 Z 1 bis 3 und 5 WG 2001 von Personen nach § 1 verarbeiten, sofern die jeweiligen Daten zur Aufgabenerfüllung erforderlich sind.
+(3) In Verfahren vor dem Bundesverwaltungsgericht gegen Bescheide nach diesem Bundesgesetz kann der Bundesminister für Landesverteidigung jederzeit an Stelle der belangten Behörde eintreten.
+(4) Gegen Erkenntnisse und Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide nach diesem Bundesgesetz steht auch dem Bundesminister für Landesverteidigung das Recht zu, beim Verwaltungsgerichtshof Revision zu erheben.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40018671","since":"2001-07-01"} -->
@@ -165,21 +170,17 @@ als nach Abs. 2 vorzeitig entlassen, so wird der entsprechende Wehrdienst unmitt
 (5) Vollziehungsmaßnahmen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an gesetzt werden, der der Kundmachung der durchzuführenden Gesetzesbestimmung folgt. Außenwirksame Vollziehungsmaßnahmen dürfen jedoch frühestens mit dem In-Kraft-Treten der durchzuführenden Gesetzesbestimmung in Kraft gesetzt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40155533","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40218220","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Übergangsbestimmungen**
-§ 12. (Anm.: Abs. 1 bis Abs. 3 aufgehoben durch BGBl. I Nr. 181/2013)
-(Anm.: Abs. 4 tritt mit Ablauf des 31.12.2001 außer Kraft)
-(Anm.: Abs. 5 und Abs. 6 aufgehoben durch BGBl. I Nr. 58/2005)
-(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 85/2009)
-(8) Hinsichtlich jener Auslandseinsätze, die vor dem Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 105/2011, beschlossen und noch nicht beendet wurden, sind die jeweils erforderlichen Verordnungen nach § 6a Abs. 3 bis spätestens 1. Juli 2012 zu erlassen.
+§ 12. Auf Pflichtverletzungen nach § 6, die bis zum Ablauf des 30. November 2019 beendet aber noch nicht geahndet wurden, ist § 6 in der bis zum Ablauf des 30. November 2019 geltenden Fassung weiterhin anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40109894","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 13","id":"NOR40218221","since":"2019-12-01","amended_by":"BGBl. I Nr. 102/2019"} -->
 
 **Vollziehung**
 § 13. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 8,
   - a) soweit sich dieser auf Stempel- und Rechtsgebühren sowie auf Bundesverwaltungsabgaben bezieht, der Bundesminister für Finanzen,
-  - b) soweit sich dieser auf Gerichts- und Justizverwaltungsabgaben bezieht, der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen,
-- 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Landesverteidigung und Sport.
+  - b) soweit sich dieser auf Gerichts- und Justizverwaltungsabgaben bezieht, der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz im Einvernehmen mit dem Bundesminister für Finanzen,
+- 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Landesverteidigung.
