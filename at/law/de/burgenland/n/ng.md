@@ -875,6 +875,40 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 **Verfahrensstellung der Gemeinden**
 In Bewilligungsverfahren nach den § 5 Abs. 2 und § 22e kommt den Gemeinden, in deren Gebiet das Vorhaben vorgesehen ist, zum Schutz der öffentlichen Interessen im Sinne des § 1 die Stellung von Parteien zu (§ 8 AVG). In diesen Fällen kann die Gemeinde zum Schutz der angeführten öffentlichen Interessen gegen Bescheide Beschwerde an das Landesverwaltungsgericht und Revision an den Verwaltungsgerichtshof erheben. Dieselben Rechte gelten für die Gemeinde auch in Verfahren über bewilligungspflichtige Vorhaben nach den Landschaftsschutzgebietsverordnungen (§ 23).
 
+## § 52a
+<!-- {"label":"§ 52a","id":"LBG40021673","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
+
+**§ 52a**
+**Beteiligung von Umweltorganisationen**
+(1) Umweltorganisationen, die gemäß § 19 Abs. 7 Umweltverträglichkeitsprüfungsgesetz 2000 - UVP-G 2000, BGBl. Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, anerkannt und für Burgenland zugelassen sind, haben in Bewilligungsverfahren gemäß § 22e Abs. 1 und Feststellungsverfahren gemäß § 22e Abs. 2 die Stellung eines Beteiligten im Sinne des § 8 AVG, um einen möglichen Verstoß gegen die in Umsetzung der FFH-Richtlinie und VS-Richtlinie getroffenen Bestimmungen dieses Gesetzes geltend zu machen.
+(2) Das Einlangen eines Antrags gemäß § 22e Abs. 1 und 2 ist von der Behörde im elektronischen Informationssystem bekannt zu machen (Verfahrenskundmachung). In der Verfahrenskundmachung sind Art, Lage, Umfang und Verwendung des Vorhabens anzugeben und auf die in Abs. 3 und 4 sowie § 52b Abs. 1 Z 2 und Abs. 4 festgelegten Rechte hinzuweisen. Dies gilt auch für Antragsänderungen.
+(3) Im Rahmen des Ermittlungsverfahrens von der Behörde eingeholte Sachverständigengutachten sind im elektronischen Informationssystem bereitzustellen.
+(4) Umweltorganisationen können
+- 1. ab Verfahrenskundmachung Akteneinsicht nehmen und
+- 2. binnen vier Wochen ab Verfahrenskundmachung oder Bereitstellung eines naturschutzfachlichen Sachverständigengutachtens eine schriftliche Stellungnahme zu dem Vorhaben oder den Sachverständigengutachten abgeben. Begründete Stellungnahmen sind bei der Entscheidung über Anträge gemäß Abs. 2 zu berücksichtigen.
+
+## § 52b
+<!-- {"label":"§ 52b","id":"LBG40021674","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
+
+**§ 52b**
+**Rechtsmittelbefugnis von Umweltorganisationen**
+(1) Umweltorganisationen im Sinne des § 52a Abs. 1 haben das Recht,
+- 1. gegen Bescheide gemäß § 5, § 23 Abs. 7 und § 18 Abs. 1 (Ausnahmen von den artenschutzrechtlichen Verboten), sofern jeweils geschützte Tier- und Pflanzenarten betroffen sind, die in Anhang IV der FFH-Richtlinie aufgelistet sind, oder es sich um wildlebende Vogelarten gemäß Anhang 1 VS-Richtlinie handelt, und
+- 2. gegen Bescheide gemäß § 22e Abs. 1 und 2
+eine Beschwerde beim Landesverwaltungsgericht zu erheben, um einen möglichen Verstoß gegen die in Umsetzung der FFH-Richtlinie und VS-Richtlinie getroffenen Bestimmungen dieses Gesetzes geltend zu machen.
+(2) Die Bescheide im Sinne des Abs. 1 sind von der Behörde im elektronischen Informationssystem bereitzustellen. Mit dem Ablauf von zwei Wochen ab dem Tag der Bereitstellung gilt der Bescheid den berechtigten Umweltorganisationen als zugestellt.
+(3) Ab dem Tag der Bereitstellung eines Bescheides gemäß Abs. 1 Z 1 im elektronischen Informationssystem ist einer Umweltorganisation im Sinne des § 52a Abs. 1 für sechs Wochen Einsicht in den Verwaltungsakt zu gewähren. Auf das Recht zur Akteneinsicht ist im Zuge der Bereitstellung des Bescheides hinzuweisen.
+(4) Werden in einer Beschwerde gegen Bescheide gemäß § 22e Abs. 1 und 2 Beschwerdegründe erstmalig vorgebracht, sind diese nur zulässig, wenn darin begründet wird, warum sie nicht bereits im Feststellungs- oder Bewilligungsverfahren geltend gemacht werden konnten und die beschwerdeführende Umweltorganisation glaubhaft macht, dass sie daran kein Verschulden oder nur ein minderer Grad des Versehens trifft. Wenn dies bei sämtlichen Beschwerdegründen nicht glaubhaft gemacht werden kann, ist die Beschwerde als unzulässig zurückzuweisen, wenn jedoch nur teilweise Gründe betroffen sind, ist die Beschwerde in diesen Punkten nicht zu behandeln.
+
+## § 52c
+<!-- {"label":"§ 52c","id":"LBG40021675","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
+
+**§ 52c**
+**Elektronisches Informationssystem**
+(1) Die Landesregierung hat zur Bereitstellung der in §§ 52a und 52b vorgesehenen Benachrichtigungen, Schriftstücke und Bescheide ein elektronisches Informationssystem einzurichten.
+(2) Umweltorganisationen im Sinne des § 52a Abs. 1 ist Zugriff auf dieses Informationssystem zu gewähren.
+(3) Die in Abs. 1 genannten Unterlagen können frühestens sechs Wochen nach der Bereitstellung aus dem elektronischen Informationssystem entfernt werden.
+
 ## § 53
 <!-- {"label":"§ 53","id":"LBG40021027","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
 
@@ -911,7 +945,7 @@ In Bewilligungsverfahren nach den § 5 Abs. 2 und § 22e kommt den Gemeinden, in
 (6) Ein Bescheid betreffend die Herstellung des gesetzmäßigen Zustands wird trotz Anhängigkeit eines Ansuchens um Erteilung der nachträglichen Bewilligung oder einer nachträglichen Vorhabensanzeige vollstreckbar, wenn hinsichtlich des verfahrensgegenständlichen Objekts bereits zweimal nachträgliche Bewilligungen beantragt und verweigert wurden oder das Vorhaben zweimal angezeigt und untersagt wurde.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40021613","since":"2019-10-24","amended_by":"LGBl. Nr. 74/2019"} -->
+<!-- {"label":"§ 56","id":"LBG40021669","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
 
 **XIII. Abschnitt**
 **Organisation**
@@ -926,6 +960,7 @@ In Bewilligungsverfahren nach den § 5 Abs. 2 und § 22e kommt den Gemeinden, in
 - 3. für Maßnahmen im Bereich der Zone des Neusiedler Sees einschließlich des Schilfgürtels und des Seevorgeländes gemäß der Anlage 2;
 - 4. für Maßnahmen, die sich auf Sprengel mehrerer Bezirksverwaltungsbehörden beziehen oder die mit Anlagen in einem anderen Verwaltungssprengel in einem sachlichen, funktionellen oder örtlichen Zusammenhang stehen.
 (3) Die Landesregierung kann mit Verordnung einzelne in ihre Zuständigkeit fallende Angelegenheiten an die Bezirksverwaltungsbehörden delegieren, wenn dies im Interesse der Zweckmäßigkeit, Einfachheit und Sparsamkeit gelegen ist.
+(4) Sofern für ein Vorhaben sowohl eine Bewilligung nach diesem Gesetz als auch nach den Bestimmungen des Bgld. Starkstromwegegesetzes, LGBl. Nr. 10/1971, oder des Burgenländischen Elektizitätswesengesetzes 2006 - Bgld. ElWG 2006, LGBl. Nr. 59/2006, erforderlich ist, obliegt die Vollziehung dieses Gesetzes der zuständigen Elektrizitätsbehörde. Die näheren Bestimmungen enthalten die elektrizitätsrechtlichen Gesetze.
 
 ## § 57
 <!-- {"label":"§ 57","id":"LBG12003981","since":"1991-03-01"} -->
@@ -1227,7 +1262,7 @@ Werden durch die Einleitung eines Verfahrens nach landesrechtlichen Vorschriften
 Soweit in diesem Gesetz auf landesgesetzliche Vorschriften, die Rote Liste, Richtlinien und Anhänge von Richtlinien verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"LBG40021615","since":"2019-10-24","amended_by":"LGBl. Nr. 74/2019"} -->
+<!-- {"label":"§ 80","id":"LBG40021670","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
 
 **§ 80**
 **Inkrafttreten, Außerkrafttreten**
@@ -1242,9 +1277,10 @@ Soweit in diesem Gesetz auf landesgesetzliche Vorschriften, die Rote Liste, Rich
 (7) § 1 Abs. 1 und 3, § 3 lit. b bis d, der Einleitungssatz des § 5, § 5 lit. b, h und i, § 6 Abs. 1, 2 und 3a, §§ 6a und 7 Abs. 1, §§ 11, 11a, 15a, 16 Abs. 1 und 2, die Überschrift des § 16a, § 16a Abs. 1 und 4, § 18 Abs. 3 bis 6, die Überschrift des § 22, § 22 Abs. 5, §§ 22a, 22b Abs. 1, § 22c Abs. 1, 3 und 6, die Überschrift des § 22d, § 22d Abs. 1 bis 3, 5 und 6, § 48 Abs. 1, §§ 49, 50 Abs. 3, § 51 Abs. 1, 2, 4 und 5, §§ 51a, 52, 53 Abs. 2 und 3, § 55 Abs. 2 und 3, § 56 Abs. 4, § 61 Abs. 2, § 66 Abs. 3, § 75a Abs. 1 und 2, §§ 75b bis 75d, 76a Abs. 1 bis 3, § 78 Abs. 1 und 3, §§ 78a, 81 Abs. 4, 6, 18 bis 20, § 81a sowie die Anlage des Gesetzes in der Fassung des Gesetzes LGBl. Nr. 20/2016 treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft; gleichzeitig entfallen § 55 Abs. 4 und 5 und § 82.
 (8) Das Inhaltsverzeichnis, die §§ 5, 5a, § 6 Abs. 2 lit. c, § 6 Abs. 3 lit. a, d, e und f, § 7 Abs. 5, § 8 Abs. 1, § 9 Abs. 2, § 22d Abs. 1, 5 und 6, § 22e Abs. 1 bis 5, § 23 Abs. 6 und 7, § 26 Abs. 4, § 31 Abs. 4, § 49 Abs. 2, § 50 Abs. 3, 5 und 7, § 51 Abs. 2, § 51a Abs. 1, §§ 52, 53 Abs. 2, § 54 Abs. 1, §§ 55, § 56, 75b Abs. 1, § 75c Abs. 6, §§ 75d, 78 Abs. 1 Z 1 und 3, § 78 Abs. 3 und 4, § 81 Abs. 2, 5, 5a, 19 und 21, die Anlagenbezeichnung „Anlage 1“ und die Anlage 2 in der Fassung des Gesetzes LGBl. Nr. 43/2019 treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
 (9) § 78 Abs. 1 Z 5 in der Fassung des Gesetzes LGBl. Nr. 74/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten § 56 Abs. 4 und § 78 Abs. 1 Z 6 außer Kraft.
+(10) Das Inhaltsverzeichnis, §§ 52a, 52b, 52c und 81 Abs. 21 und die Änderung in der Anlage 1 in der Fassung des Gesetzes LGBl. Nr. 89/2019 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 
 ## § 81
-<!-- {"label":"§ 81","id":"LBG40021036","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
+<!-- {"label":"§ 81","id":"LBG40021671","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
 
 **§ 81**
 **Übergangsbestimmungen**
@@ -1274,6 +1310,7 @@ Voraussetzung dafür ist eine grundsätzliche Absichtserklärung der Gemeinde un
 (19) Für die zum Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 20/2016 bereits bestehenden Anlagen zur Entnahme mineralischer Rohstoffe gemäß Abs. 18 und nach § 5 Abs. 2 Z 1 lit. c bewilligten Anlagen ist eine Sicherheitsleistung für die Ausführung der Maßnahmen bzw. Auflagen zur Endgestaltung der offenen, noch nicht endgestalteten Abschnitte in Höhe der voraussichtlichen Ausführungskosten vorzuschreiben. Die erste Sicherheitsleistung für diese Anlagen ist frühestens ein Jahr nach Inkrafttreten des Gesetzes LGBl. Nr. 20/2016 zu erbringen. Die Vorschreibung einer Sicherheitsleistung hat insoweit zu unterbleiben, als für denselben Sicherungszweck bereits aufgrund anderer Rechtsvorschriften eine Sicherheitsleistung zu erbringen ist. § 49 Abs. 3 bis 5 gilt sinngemäß. Eine Neufestsetzung ist jedenfalls vorzunehmen, wenn sich die im letzten Sicherstellungsbescheid zugrunde gelegte offene Fläche um mehr als 5 ha vergrößert oder verkleinert hat.
 (20) Für den bis zum Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 20/2016 in einer Kies-, Sand-, Schotter-, Stein- oder Lehmabbauanlage erfolgten Abbau gelten die bis zu diesem Zeitpunkt geltenden abgabenrechtlichen Bestimmungen weiter.
 (21) Die zum Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 43/2019 anhängigen Verfahren sind von der bisher zuständigen Behörde weiterzuführen.
+(22) Umweltorganisationen im Sinne des § 52a Abs. 1 haben das Recht gegen Bescheide, die zwischen 23. November 2017 und dem Zeitpunkt des Inkrafttretens dieses Gesetzes in Rechtskraft erwachsen sind, gemäß § 52b Abs. 1 Beschwerde an das Landesverwaltungsgericht zu erheben. Beschwerden gegen solche Bescheide haben keine aufschiebende Wirkung. § 52b Abs. 2 und 3 gilt sinngemäß.
 
 ## § 81a
 <!-- {"label":"§ 81a","id":"LBG40021037","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
@@ -1299,7 +1336,7 @@ Für bestehende Anlagen zur Entnahme mineralischer Rohstoffe gemäß § 81 Abs. 
 Die gemäß § 81 Abs. 2 NG 1990 als Landesgesetz geltende Verordnung der Burgenländischen Landesregierung vom 6. Dezember 1961 zum Schutz der wildwachsenden Pflanzen und der freilebenden nicht jagdbaren Tiere (1. Naturschutzverordnung), LGBl. Nr. 26/1961, in der Fassung der Verordnung LGBl. Nr.24/1992, wird aufgehoben.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40021038","since":"2019-07-01","amended_by":"LGBl. Nr. 43/2019"} -->
+<!-- {"label":"Anl. 1","id":"LBG40021672","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
 
 **Anlage 1**
 **Leitfaden für die Naturverträglichkeitserklärung**
@@ -1338,4 +1375,3 @@ Die Unterlagen gemäß Punkt A oder B sind gemäß § 50 Abs. 4 des Burgenländi
 Der Antrag und die Naturverträglichkeitserklärung sind der Behörde zur Weiterleitung an die jeweiligen Sachverständigen zur Stellungnahme zu übermitteln.
 **Beteiligung der Öffentlichkeit:**
 Die Naturverträglichkeitserklärung ist zur allgemeinen Einsicht in der Standortgemeinde und bei der für die Vollziehung dieses Gesetzes zuständigen Abteilung im Amt der Burgenländischen Landesregierung zur allgemeinen Einsicht und Möglichkeit der Abgabe einer Stellungnahme für jedermann zwei Wochen aufzulegen. Das Ergebnis dieser öffentlichen Auflage ist bei der Entscheidungsfindung zu berücksichtigen.
-Nach der Entscheidungsfindung ist der Bescheid im Internet durch zwei Wochen zu veröffentlichen.

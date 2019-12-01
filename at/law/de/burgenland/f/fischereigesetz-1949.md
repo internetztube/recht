@@ -607,10 +607,12 @@ Wenn die Freistadt Eisenstadt oder Freistadt Rust in Fischereiangelegenheiten al
 (3) Zu allen nach diesem Gesetze stattfindenden mündlichen Behandlungen ist der Fischereirevierausschuß zu laden.
 
 ## § 71
-<!-- {"label":"§ 71","id":"LBG40015834","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 71","id":"LBG40021676","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
 
 **§ 71**
-(Anm.: entfallen mit LGBl. Nr. 79/2013)
+(1) Bei Verfahren, die erhebliche Auswirkungen auf die Umwelt haben können, sind Informationen dazu auf einer für Umweltorganisationen gemäß § 19 Abs. 7 Umweltverträglichkeitsprüfungsgesetz 2000 - UVP-G 2000, BGBl. I Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, sowie der Burgenländischen Landesumweltanwaltschaft zugänglichen elektronischen Informationssystem kundzumachen. Innerhalb von vier Wochen ab Kundmachung können Umweltorganisationen gemäß § 19 Abs. 7 UVP-G 2000, BGBl. I Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, und die Burgenländische Landesumweltanwaltschaft Stellungnahmen zum Verfahren einbringen. Beginnend mit der Kundmachung ist den Umweltorganisationen gemäß § 19 Abs. 7 UVP-G 2000, BGBl. I Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, und der Burgenländischen Landesumweltanwaltschaft Zugang zu den verfahrensrelevanten Informationen zu gewähren.
+(2) Bescheide in Verfahren gemäß Abs. 1 sind auf einer den einer für Umweltorganisationen gemäß § 19 Abs. 7 UVP-G 2000, BGBl. I Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, sowie der Burgenländischen Landesumweltanwaltschaft zugänglichen elektronischen Informationssystem für sechs Wochen bereit zu stellen. Mit dem Ablauf von zwei Wochen ab dem Tag der Bereitstellung gilt der Bescheid den berechtigten Umweltorganisationen als zugestellt.
+(3) Die Burgenländische Landesumweltanwaltschaft sowie die Umweltorganisationen, die gemäß § 19 Abs. 7 UVP-G 2000, BGBl. Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, anerkannt sind, sind befugt Rechtsmittel gegen Bescheide gemäß Abs. 2 an das Landesverwaltungsgericht zu erheben.
 
 ## § 72
 <!-- {"label":"§ 72","id":"LBG12000324","since":"1935-07-01"} -->
@@ -636,7 +638,7 @@ Die Landesregierung setzt durch Verordnung fest, für welche nach diesem Gesetze
 (2) Andernfalls sind diese Ansprüche auf den Zivilrechtsweg zu verweisen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"LBG40021618","since":"2019-10-24","amended_by":"LGBl. Nr. 74/2019"} -->
+<!-- {"label":"§ 75","id":"LBG40021677","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
 
 **VIII. Wirksamkeitsbeginn und Übergangsbestimmungen**
 **§ 75.**
@@ -646,6 +648,7 @@ Die Landesregierung setzt durch Verordnung fest, für welche nach diesem Gesetze
 (4) § 4 Abs. 2, § 13 Abs. 1, § 17 Abs. 8, § 43 Abs. 4 und § 68 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 71.
 (5) § 68 Abs. 5 und § 73 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 19/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 68 Abs. 5 und § 73 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 19/2017 treten mit dem der Kundmachung des Gesetzes LGBl. Nr. 74/2019 folgenden Tag außer Kraft.
+(7) § 71 in der Fassung des Gesetzes LGBl. Nr. 89/2019 tritt mit dem der Kundmachung folgenden Monatsersten in Kraft. Umweltorganisationen gemäß § 19 Abs. 7 UVP-G 2000, BGBl. I Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, können gegen Bescheide, die zwischen 23. November 2017 und dem Zeitpunkt des Inkrafttretens dieses Gesetzes in Rechtskraft erwachsen sind, Beschwerde an das Landesverwaltungsgericht erheben. Beschwerden gegen solche Bescheide haben keine aufschiebende Wirkung. § 71 Abs. 1 und 2 gelten sinngemäß.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG12000249","since":"1935-07-01"} -->

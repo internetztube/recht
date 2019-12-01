@@ -956,7 +956,7 @@ Die Jagdschutzorgane können unter den Voraussetzungen des § 37a des Verwaltung
 (2) Der Gebrauch der Waffe ist jedoch nur insoweit zulässig, als er zur Abwehr des unternommenen oder drohenden Angriffes notwendig ist. Stehen verschiedene Waffen zur Verfügung, so darf nur von der am wenigsten gefährlichen, nach der jeweiligen Lage noch geeignet erscheinenden Waffe Gebrauch gemacht werden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG40018966","since":"2017-05-01"} -->
+<!-- {"label":"§ 78","id":"LBG40021678","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
 
 **VIII. Hauptstück**
 **Schonvorschriften**
@@ -981,6 +981,9 @@ Die Ausnahmebewilligung ist unter der Voraussetzung zu erteilen, dass die Popula
 - 2. das absichtliche Stören, insbesondere während der Brut- und Aufzuchtzeit;
 - 3. das Sammeln der Eier in der Natur und der Besitz dieser Eier, auch in leerem Zustand.
 (7) Die Bestimmungen über die Schonzeiten finden auf das in Wildgehegen und umfriedeten Eigenjagdgebieten gehaltene Wild keine Anwendung.
+(8) Sofern die Landesregierung beabsichtigt, Ausnahmen von den Schonvorschriften gemäß Abs. 4 zu bewilligen, sind Informationen über die beabsichtigten Ausnahmen auf einer für Umweltorganisationen gemäß § 19 Abs. 7 Umweltverträglichkeitsprüfungsgesetz 2000 - UVP-G 2000, BGBl. I Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, sowie der Burgenländischen Landesumweltanwaltschaft zugänglichen elektronischen Informationssystem kundzumachen. Innerhalb von vier Wochen ab Kundmachung können Umweltorganisationen gemäß § 19 Abs. 7 UVP-G 2000, BGBl. I Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, und die Burgenländische Landesumweltanwaltschaft Stellungnahmen zum Verfahren einbringen. Beginnend mit der Kundmachung ist den Umweltorganisationen gemäß § 19 Abs. 7 UVP-G 2000, BGBl. I Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, und der Burgenländischen Landesumweltanwaltschaft Zugang zu den verfahrensrelevanten Informationen zu gewähren.
+(9) Bescheide gemäß Abs. 4 sind auf einer für Umweltorganisationen gemäß § 19 Abs. 7 UVP-G 2000, BGBl. I Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, sowie der Burgenländischen Landesumweltanwaltschaft zugänglichen elektronischen Informationssystem für sechs Wochen bereit zu stellen. Mit dem Ablauf von zwei Wochen ab dem Tag der Bereitstellung gilt der Bescheid den berechtigten Umweltorganisationen als zugestellt.
+(10) Die Burgenländische Landesumweltanwaltschaft sowie die Umweltorganisationen, die gemäß § 19 Abs. 7 UVP-G 2000, BGBl. I Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, anerkannt sind, sind befugt, Rechtsmittel gegen Bescheide gemäß Abs. 4 an das Landesverwaltungsgericht zu erheben.
 
 ## § 79
 <!-- {"label":"§ 79","id":"LBG40018967","since":"2017-05-01"} -->
@@ -1199,7 +1202,7 @@ Wenn die oder der Jagdausübungsberechtigte und die von ihr oder ihm im Jagdbetr
 (3) Soweit dies zur Durchsetzung der Maßnahmen nach Abs. 2 erforderlich ist, hat die Behörde die Maßnahmen mit Bescheid vorzuschreiben. Abschussaufträge im Sinne des Abs. 2 kann sie auch ohne entsprechende Verordnungsregelung nach Abs. 2 mit Bescheid erteilen, wenn dies zur Vorbeugung und Bekämpfung von ansteckenden Tierkrankheiten bzw. zur Erhaltung eines gesunden Wildbestandes erforderlich ist. Vor Erteilung eines solchen Abschussauftrages ist jedenfalls eine veterinärmedizinische und eine wildbiologische Stellungnahme einzuholen. Der Abschussauftrag hat auf die notwendige Anzahl von Tieren zu lauten und eine angemessene Frist für den Abschuss zu enthalten.
 
 ## § 95
-<!-- {"label":"§ 95","id":"LBG40018983","since":"2017-05-01"} -->
+<!-- {"label":"§ 95","id":"LBG40021679","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
 
 **§ 95**
 **Verbote sachlicher Art**
@@ -1208,7 +1211,7 @@ Wenn die oder der Jagdausübungsberechtigte und die von ihr oder ihm im Jagdbetr
   - a) Luftdruckwaffen, Armbrüsten, Bögen und Waffen, die für die jagdliche Verwendung nicht bestimmt sind;
   - b) Faustfeuerwaffen, ausgenommen für Fangschüsse;
   - c) halbautomatischen oder automatischen Waffen, die mehr als zwei Patronen in das Magazin aufnehmen können;
-  - d) Waffen mit Schalldämpfern (sofern diese Person nicht im Besitz von Ausnahmebewilligungen nach anderen Gesetzen ist) oder mit Gewehren, deren ursprüngliche Form so verändert wurde, dass sie als Gewehre unkenntlich sind;
+  - d) Gewehren, deren ursprüngliche Form so verändert wurde, dass sie als Gewehre unkenntlich sind;
   - e) Verwendung von Gift;
 - 2. auf Schalenwild mit Kugelpatronen zu schießen, die keine der Stärke des Wildes entsprechende, ausreichend schnell tötende Wirkung erwarten lassen;
 - 3. Schalenwild mit Vollmantelgeschossen, Schrot, Posten oder gehacktem Blei oder mit Büchsenpatronen, deren Hülsen kürzer als 40 mm sind, zu beschießen;
@@ -1229,7 +1232,7 @@ Wenn die oder der Jagdausübungsberechtigte und die von ihr oder ihm im Jagdbetr
 - 15. bei Treib-, Drück-, Streif- und Lappjagden auf Niederwild, Schalenwild, ausgenommen Schwarzwild, zu beschießen;
 - 16. den Abschuss von Niederwild und die Überlassung von Ansitzen und Ständen gegen Entgelt zu vergeben, ausgenommen bei Treib-, Drück- und Riegeljagden - bei diesen darf auch Niederwild bejagt werden - sowie bei Schalenwild in umfriedeten Eigenjagdgebieten.
 (2) Die Landesregierung kann im Verordnungswege die für die Bejagung erforderlichen Mindestwerte der Auftreffenergie der Jagdmunition bestimmen und die Verwendung von Narkosewaffen oder Narkosemitteln in Wildgehegen oder sonst im Interesse der Jagdwirtschaft oder für Zwecke der Wissenschaft zulassen.
-(3) Die Landesregierung kann auf Antrag mit Bescheid und allenfalls unter Setzung von Auflagen im Einzelfall Ausnahmen von den Verboten gemäß Abs. 1 genehmigen, wenn diese Ausnahmen der Wildschadensverhütung, zu Forschungszwecken oder der Tierseuchenprävention oder -bekämpfung dienen, oder sofern eine Ausnahmebewilligung gemäß § 17 Abs. 3 Waffengesetz - WaffG, BGBl. I Nr. 12/1997, in der Fassung des Gesetzes BGBl. I Nr. 52/2015, erteilt wurde. Die oder der Jagdausübungsberechtigte und der Jagdausschuss des Jagdgebietes, für das die Ausnahme erwirkt werden soll, sind vor Genehmigung zu hören.
+(3) Die Landesregierung kann auf Antrag mit Bescheid und allenfalls unter Setzung von Auflagen im Einzelfall Ausnahmen von den Verboten gemäß Abs. 1 genehmigen, wenn diese Ausnahmen der Wildschadensverhütung, zu Forschungszwecken oder der Tierseuchenprävention oder -bekämpfung dienen, oder sofern eine Ausnahmebewilligung gemäß § 17 Abs. 3 Waffengesetz - WaffG, BGBl. I Nr. 12/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2018, erteilt wurde. Die oder der Jagdausübungsberechtigte und der Jagdausschuss des Jagdgebietes, für das die Ausnahme erwirkt werden soll, sind vor Genehmigung zu hören.
 
 ## § 96
 <!-- {"label":"§ 96","id":"LBG40018984","since":"2017-05-01"} -->
@@ -1560,7 +1563,7 @@ Die Organe des Burgenländischen Landesjagdverbandes sind
 (6) Der für eine Funktionsperiode gewählte Ausschuss hat seine Tätigkeit bis zur erfolgten Neuwahl auszuüben.
 
 ## § 123
-<!-- {"label":"§ 123","id":"LBG40019011","since":"2017-05-01"} -->
+<!-- {"label":"§ 123","id":"LBG40021680","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
 
 **§ 123**
 **Vorstand**
@@ -1570,7 +1573,7 @@ Die Organe des Burgenländischen Landesjagdverbandes sind
 - 2. die Erstattung von Anträgen und Stellungnahmen an die Behörden, insbesondere zu Gesetzes- und Verordnungsentwürfen;
 - 3. die Erstellung einer Dienstordnung für die Bediensteten der Landesgeschäftsstelle.
 (3) Die Vorstandssitzungen sind nach Bedarf, jedenfalls aber dann einzuberufen, wenn mindestens zwei stimmberechtigte Vorstandsmitglieder dies verlangen. Die Einberufung hat unter Bekanntgabe der Verhandlungsgegenstände mindestens zwei Wochen vorher zu erfolgen.
-(4) Der Vorstand ist bei Anwesenheit des Vorsitzes und einem weiteren stimmberechtigten Vorstandsmitglied beschlussfähig. Die Beschlüsse werden mit einfacher Stimmenmehrheit gefasst; bei Stimmengleichheit entscheidet die Stimme der oder des Vorsitzenden.
+(4) Der Vorstand ist bei Anwesenheit des Vorsitzes und einem weiteren stimmberechtigten Vorstandsmitglied beschlussfähig. Die Beschlüsse werden mit einfacher Stimmenmehrheit gefasst; bei Stimmengleichheit entscheidet die Stimme der oder des Vorsitzenden. Beschlüsse können auch im Umlaufweg gefasst werden. Dazu ist der maßgebliche Sachverhalt den Mitgliedern des Vorstandes nachweislich schriftlich zur Kenntnis zu bringen. Diese können binnen drei Tagen ab Zustellung des Sachverhaltes Stellungnahmen an den Verbandsvorsitz übermitteln. Nach Ablauf dieser drei Tage kann der Beschluss im Umlaufweg erfolgen und ist bei der nächsten Vorstandssitzung allen Mitgliedern zur Kenntnis zu bringen.
 (5) Sind die oder der Verbandsvorsitzende oder deren oder dessen Stellvertretung oder das andere Mitglied bzw. das Ersatzmitglied aus dem Vorstand vor Ablauf ihrer Funktionsperiode ausgeschieden, so ist für die restliche Dauer der Funktionsperiode binnen einem Monat eine Ersatzwahl vorzunehmen. Wenn jedoch nur eines der drei gewählten Vorstandsmitglieder ausscheidet, so hat die Ersatzwahl bei der nächsten Vollversammlung zu erfolgen.
 (6) Der für eine Funktionsperiode gewählte Vorstand hat seine Tätigkeit bis zur erfolgten Neuwahl auszuüben.
 
@@ -2113,7 +2116,7 @@ zu verwenden.
 (4) Die bis zum Ende der Jagdperiode nicht verbrauchten Mittel sind dem Land abzuführen.
 
 ## § 170
-<!-- {"label":"§ 170","id":"LBG40021612","since":"2019-10-24","amended_by":"LGBl. Nr. 74/2019"} -->
+<!-- {"label":"§ 170","id":"LBG40021681","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
 
 **XVI. Hauptstück**
 **Schlussbestimmungen**
@@ -2128,9 +2131,10 @@ zu verwenden.
 (7) Gesellschaftsverträge, die vor Inkrafttreten dieses Gesetzes abgeschlossen wurden, behalten auch ohne bestellte Stellvertretung der Jagdleitung gemäß § 35 Abs. 2 ihre Gültigkeit.
 (8) Die Änderung des Inhaltsverzeichnisses, § 85 Abs. 3 und 4, § 158 sowie § 171 Abs. 4 und 9 in der Fassung des Gesetzes LGBl. Nr. 63/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (9) Das Inhaltsverzeichnis und § 162 Abs. 2 Z 18 in der Fassung des Gesetzes LGBl. Nr. 74/2019 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten §§ 157 und 162 Abs. 2 Z 19 außer Kraft.
+(10) § 78 Abs. 8 bis 10, § 95 Abs. 1 und 3, § 123 Abs. 4 und § 171 Abs. 10 in der Fassung des Gesetzes LGBl. Nr. 89/2019 treten mit dem der Kundmachung folgenden Monatsersten in Kraft. Gleichzeitig treten die §§ 1 bis 10, 13 Abs. 2, §§ 14 bis 29, 31 bis 54, 56 bis 75, 77 bis 110, 122 bis 178 und 180 bis 193 des Bgld. Jagdgesetzes 2004, LGBl. Nr. 11/2005, in der Fassung des Gesetzes LGBl. Nr. 17/2016, außer Kraft.
 
 ## § 171
-<!-- {"label":"§ 171","id":"LBG40020352","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
+<!-- {"label":"§ 171","id":"LBG40021682","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
 
 **§ 171**
 **Funktionsperioden, Bescheide, Verfahren**
@@ -2143,3 +2147,4 @@ zu verwenden.
 (7) Hasendichte Zäune mit einer Höhe von mindestens 120 cm, die am 1. Mai 2017 bereits bestanden haben, gelten bis 1. Jänner 2023 als Vorkehrungen im Sinne des § 109 Abs. 3.
 (8) Auf vor Inkrafttreten dieses Gesetzes laufende Wahlen gemäß Abschnitt 2 des XI. Hauptstückes (Wahl der Organe des Burgenländischen Landesjagdverbandes im Jagdbezirk) sind die Bestimmungen des Bgld. Jagdgesetzes 2004, LGBl. Nr. 11/2005, anzuwenden.
 (9) Ab Inkrafttreten des Gesetzes LGBl. Nr. 63/2018 beim Landesverwaltungsgericht Burgenland anhängige Entschädigungsverfahren sind nach den Vorschriften des Bgld. JagdG 2017, LGBl. Nr. 24/2017, fortzuführen.
+(10) Umweltorganisationen gemäß § 19 Abs. 7 UVP-G 2000, BGBl. I Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, können gegen Bescheide, die zwischen 23. November 2017 und dem Zeitpunkt des Inkrafttretens dieses Gesetzes in Rechtskraft erwachsen sind, Beschwerde an das Landesverwaltungsgericht erheben. Beschwerden gegen solche Bescheide haben keine aufschiebende Wirkung. § 78 Abs. 8 und 9 gelten sinngemäß.
