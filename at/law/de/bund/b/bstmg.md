@@ -146,7 +146,7 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 (Anm.: Abs. 14 aufgehoben durch Z 4, BGBl. I Nr. 45/2019)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40091918","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
+<!-- {"label":"§ 10","id":"NOR40214099","since":"2019-12-01","amended_by":"BGBl. I Nr. 45/2019"} -->
 
 **3. Teil**
 **Zeitabhängige Maut**
@@ -158,7 +158,7 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 - 3. A 11 Karawanken Autobahn im Abschnitt zwischen der Anschlussstelle St. Jakob im Rosental und der Staatsgrenze im Karawankentunnel,
 - 4. A 13 Brenner Autobahn,
 - 5. S 16 Arlberg Schnellstraße im Abschnitt zwischen der Anschlussstelle St. Anton und der Anschlussstelle Langen.
-(3) Mehrspurige Fahrzeuge, die noch nie zum Verkehr zugelassen waren und ein Probefahrt- oder Überstellungskennzeichen führen, unterliegen der zeitabhängigen Maut, sofern ihr Eigengewicht nicht mehr als 3,5 Tonnen beträgt. Sofern kein Nachweis des Eigengewichtes erbracht wird, gelten diese Fahrzeuge als solche mit einem Eigengewicht von mehr als 3,5 Tonnen. Kraftfahrzeuge mit drei Rädern gelten als mehrspurige Kraftfahrzeuge.
+(3) Mehrspurige Fahrzeuge, die noch nie zum Verkehr zugelassen waren und ein Probefahrt- oder Überstellungskennzeichen führen, unterliegen der zeitabhängigen Maut, sofern ihr Eigengewicht nicht mehr als 3,5 Tonnen beträgt. Sofern kein Nachweis des Eigengewichtes erbracht wird, gelten diese Fahrzeuge als solche mit einem Eigengewicht von mehr als 3,5 Tonnen. Kraftfahrzeuge mit drei Rädern gelten als einspurige Kraftfahrzeuge.
 (4) Für Anhänger, die von mehrspurigen Kraftfahrzeugen gezogen werden, deren höchstes zulässiges Gesamtgewicht nicht mehr als 3,5 Tonnen beträgt, und für Beiwagen einspuriger Kraftfahrzeuge ist keine zeitabhängige Maut zu entrichten.
 
 ## § 11
@@ -256,7 +256,7 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 (2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat die Mautordnung auf Verlangen jedermann gegen angemessenen Kostenersatz zuzusenden.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40214102","since":"2019-05-29","amended_by":"BGBl. I Nr. 45/2019"} -->
+<!-- {"label":"§ 16a","id":"NOR40214119","since":"2019-12-01","amended_by":"BGBl. I Nr. 45/2019"} -->
 
 **Datenverarbeitung**
 § 16a. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist berechtigt, die zur Mauteinhebung, zur Mautaufsicht und zur Verfolgung von Mautprellerei erforderlichen personenbezogenen Daten automationsunterstützt zu verarbeiten.
