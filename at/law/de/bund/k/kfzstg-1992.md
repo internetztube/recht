@@ -28,7 +28,7 @@ language_status: "official"
 Anhänger, die von einem Kraftfahrzeug eines anderen Steuerschuldners gezogen werden, sind bei der Feststellung, ob überzählige Anhänger vorhanden sind, nicht zu berücksichtigen; für sie ist die Steuer für den Kalendermonat, in dem die Verwendung erfolgt, zu erheben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40218263","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40218267","since":"2019-12-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Steuerbefreiungen**
 § 2. (1) Von der Steuer sind befreit:
@@ -46,13 +46,13 @@ Anhänger, die von einem Kraftfahrzeug eines anderen Steuerschuldners gezogen we
   - – bei anderen Fahrzeugen für einen Zeitraum von mindestens 45 Tagen;
 der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werden nicht in die Frist einbezogen.
 - 11. Kraftfahrzeuge von Personen, denen eine Steuerbefreiung auf Grund von Staatsverträgen, Gegenseitigkeitserklärungen oder sonst nach den Grundsätzen des zwischenstaatlichen Steuerrechtes zukommt oder auf Grund tatsächlich gewährter Gegenseitigkeit zuerkannt wird;
-- 12. Kraftfahrzeuge, die für Körperbehinderte zugelassen sind und von diesen infolge körperlicher Schädigung zur persönlichen Fortbewegung verwendet werden müssen, unter folgenden Voraussetzungen:
-  - a) Überreichung einer Abgabenerklärung an das Finanzamt. Bei Erfüllung aller Voraussetzungen entsteht der Anspruch auf Steuerfreiheit mit der Überreichung der Abgabenerklärung; dies gilt auch, wenn der Nachweis über die Körperbehinderung erst nachträglich beigebracht wird;
-  - b) Nachweis der Körperbehinderung durch
+- 12. Kraftfahrzeuge, die ausschließlich für Menschen mit Behinderung zugelassen sind und von diesen zur persönlichen Fortbewegung verwendet werden müssen, unter folgenden Voraussetzungen:
+  - a) Überreichung einer Abgabenerklärung an das Finanzamt. Bei Erfüllung aller Voraussetzungen entsteht der Anspruch auf Steuerfreiheit mit der Überreichung der Abgabenerklärung; dies gilt auch, wenn der Nachweis über die Behinderung erst nachträglich beigebracht wird;
+  - b) Nachweis der Behinderung durch
     - – einen Ausweis gemäß § 29b der Straßenverkehrsordnung 1960 oder
-    - – einen Eintrag der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel im Behindertenpass gemäß § 42 Abs. 1 Bundesbehindertengesetzes 1990.
-  - c) vorwiegende Verwendung des Kraftfahrzeuges zur persönlichen Fortbewegung des Körperbehinderten und für Fahrten, die Zwecken des Körperbehinderten und seiner Haushaltsführung dienen;
-  - d) die Steuerbefreiung steht von zeitlichen Überschneidungen bis zu einer Dauer von einem Monat abgesehen nur für ein Kraftfahrzeug zu. Unter einem Wechselkennzeichen zum Verkehr zugelassene Kraftfahrzeuge werden von der Steuerbefreiung miterfaßt;
+    - – einen Eintrag der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel oder der Blindheit im Behindertenpass gemäß § 40 ff. Bundesbehindertengesetz, BGBl. Nr. 283/1990 in der geltenden Fassung;
+  - c) vorwiegende Verwendung des Kraftfahrzeuges zur persönlichen Fortbewegung des Menschen mit Behinderung und für Fahrten, die Zwecken des Menschen mit Behinderung und seiner Haushaltsführung dienen;
+  - d) die Steuerbefreiung steht nur für ein Kraftfahrzeug zu. Unter einem Wechselkennzeichen zum Verkehr zugelassene Kraftfahrzeuge werden von der Steuerbefreiung miterfasst;
 - 13. Anhänger, die für die Beförderung von Schienenfahrzeugen auf der Straße eingerichtet sind und ausschließlich dafür verwendet werden;
 - 14. in einem inländischen Zulassungsverfahren zugelassene Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen in dem Kalendermonat, in welchem diese ausschließlich im Vor- und Nachlaufverkehr zum kombinierten Verkehr Straße/Schiene für die Zustellung und Abholung von Containern von mindestens 20 Fuß Länge, von auswechselbaren Aufbauten oder von bahnbeförderten Anhängern verwendet werden. Ein Vor- oder Nachlaufverkehr liegt nur dann vor, wenn von der Be- oder Entladestelle der nächstgelegene technisch geeignete inländische Ver- oder Entladebahnhof benützt wird.
 (2) Wird zwei oder drei Kraftfahrzeugen ein Wechselkennzeichen gemäß § 48 Abs. 2 des Kraftfahrgesetzes 1967 zugewiesen, so ist die Steuer nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt. In die Berechnung sind auch Kraftfahrzeuge, die der motorbezogenen Versicherungssteuer (§ 6 Abs. 3 VersStG 1953) unterliegen, einzubeziehen. Kraftfahrzeuge, die gemäß Abs. 1 von der Steuer befreit sind, sind nicht zu berücksichtigen. Wird für eines der unter Wechselkennzeichen zugelassenen Kraftfahrzeuge motorbezogene Versicherungssteuer entrichtet, so ist diese, soweit sie auf den Steuerberechnungszeitraum (§ 6 Abs. 3) entfällt, auf die Kraftfahrzeugsteuer anzurechnen.
