@@ -23,7 +23,7 @@ language_status: "official"
 - 4. Angaben zur Kontaktaufnahme, insbesondere den derzeitigen ständigen Aufenthaltsort.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12143382","since":"1999-03-31"} -->
+<!-- {"label":"§ 2","id":"NOR40219485","since":"2019-12-03","amended_by":"BGBl. II Nr. 371/2019"} -->
 
 **Gesundheitliche Eignung des Spenders**
 § 2. (1) Im Rahmen jeder Spende ist die gesundheitliche Eignung des Spenders zur Gewinnung von Blut oder Blutbestandteilen festzustellen. Diese Feststellung hat dabei sowohl den Gesundheitsschutz des Spenders als auch die einwandfreie Beschaffenheit des Blutes oder der Blutbestandteile zu beachten.
@@ -31,16 +31,16 @@ language_status: "official"
 - 1. einer vor jeder Spende zu erhebenden Anamnese gemäß § 3 und
 - 2. der Ergebnisse einer durchzuführenden Untersuchung auf dessen gesundheitliche Eignung im Sinne des § 4
 zu erfolgen.
-(3) Die Beurteilung der gesundheitlichen Eignung von Spendern ist durch einen hiezu qualifizierten und zur selbständigen Berufsausübung in Österreich berechtigten Arzt vorzunehmen.
+(3) Die Beurteilung der gesundheitlichen Eignung von Spendern ist auf Grundlage eines standardisierten Algorithmus durch einen hiezu qualifizierten und zur selbständigen Berufsausübung in Österreich berechtigten Arzt oder gemäß den Vorgaben des § 9 Abs. 2 des Blutsicherheitsgesetzes 1999, BGBl. Nr. 44/1999, in der jeweils geltenden Fassung, durch einen hiefür qualifizierten Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege vorzunehmen.
 (4) Das entnommene Blut des Spenders ist zur Prüfung der einwandfreien Beschaffenheit des gewonnenen Blutes oder der Blutbestandteile den Laboruntersuchungen gemäß § 12 zu unterziehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40065549","since":"2005-06-23","amended_by":"BGBl. II Nr. 188/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40219486","since":"2019-12-03","amended_by":"BGBl. II Nr. 371/2019"} -->
 
 **Anamnese**
 § 3. (1) Die Befragung des Spenders zu seinem Gesundheitszustand hat mindestens die in den §§ 5 und 6 angeführten Sachverhalte zu umfassen.
 (2) Die Befragung ist in Form eines Anamnesebogens oder auf sonstigen geeigneten Datenträgern, deren Lesbarkeit für den Aufbewahrungszeitraum gesichert sein muss, zu dokumentieren. Die Vollständigkeit der Befragung ist von der befragenden Person mit ihrer Unterschrift zu bestätigen.
-(3) Der Anamnesebogen hat die Unterschrift des Spenders aufzuweisen. Diese ist gegen zu kennzeichnen von einem Arzt, der für die Erfassung von Gesundheitszustand und Vorerkrankungen verantwortlich ist und bestätigt, dass der Spender
+(3) Der Anamnesebogen hat die Unterschrift des Spenders aufzuweisen. Diese ist gegen zu kennzeichnen von einem Arzt oder von einem hiefür qualifizierten Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege,, der für die Erfassung von Gesundheitszustand und Vorerkrankungen verantwortlich ist und bestätigt, dass der Spender
 - 1. das zur Verfügung gestellte Aufklärungsmaterial gelesen und verstanden hat,
 - 2. Gelegenheit hatte, Fragen zu stellen,
 - 3. zufrieden stellende Antworten auf alle gestellten Fragen erhalten hat,
@@ -52,7 +52,7 @@ zu erfolgen.
 (6) Dem Spender sind vor der Befragung die in Anhang A genannten Informationen zu erteilen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40114877","since":"2010-01-15","amended_by":"BGBl. II Nr. 17/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40219487","since":"2019-12-03","amended_by":"BGBl. II Nr. 371/2019"} -->
 
 **Eignungsuntersuchung**
 § 4. (1) Im Rahmen einer Eignungsuntersuchung des Spenders sind insbesondere die in den Abs. 2 bis 4 angeführten Untersuchungen vorzunehmen und deren Ergebnisse zu dokumentieren.
@@ -70,7 +70,7 @@ zu erfolgen.
 - 4. Leukozyten, Erythrozyten, MCV (Mittleres corpuskoläres Volumen): kein pathologischer Befund.
 (Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 217/2008)
 (5) Eine Abnahme von Vollblut für Blutuntersuchungen, die über die in standardisierten Verfahren vorgesehene Vollblutmenge hinausgeht, ist zu dokumentieren.
-(6) Diese Eignungsuntersuchung ist durch einen zur selbständigen Berufsausübung in Österreich berechtigten und hiezu qualifizierten Arzt durchzuführen. Die Vornahme einzelner Tätigkeiten durch Turnusärzte oder Angehörige nichtärztlicher Gesundheitsberufe richtet sich nach den dafür bestehenden Vorschriften. Die Beurteilung der erhobenen Befunde und die Entscheidung zur Zulassung zur Spende obliegt einem hiezu qualifizierten Arzt.
+(6) Diese Eignungsuntersuchung sowie die Beurteilung der erhobenen Befunde und die Entscheidung zur Zulassung zur Spende sind auf Grundlage eines standardisierten Algorithmus durch einen zur selbständigen Berufsausübung in Österreich berechtigten und hiezu qualifizierten Arzt oder gemäß den Vorgaben des § 9 Abs. 2 des Blutsicherheitsgesetzes 1999 durch einen hiefür qualifizierten Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege durchzuführen. Die Vornahme einzelner Tätigkeiten durch Turnusärzte oder Angehörige nichtärztlicher Gesundheitsberufe richtet sich nach den dafür bestehenden Vorschriften.
 (7) In Ausnahmefällen können nach ärztlicher Beurteilung Spender, die den in den Abs. 2 und 3, § 5 Abs. 1 Z 1 und 2 oder § 6 Abs. 1 genannten Kriterien nicht entsprechen, zur Spende herangezogen werden, soweit eine gesundheitliche Gefährdung des Spenders ausgeschlossen ist. Dies ist mit einer entsprechenden Begründung zu dokumentieren.
 (8) Zusätzliche Untersuchungen müssen durchgeführt werden, wenn dies nach ärztlicher Beurteilung zur Feststellung der gesundheitlichen Eignung des Spenders erforderlich ist.
 
@@ -121,11 +121,11 @@ litten oder leiden;
 (2) Unter besonderen Umständen können einzelne Spenden von Spendern nach ärztlicher Entscheidung zugelassen werden, die die in Abs. 1 genannten Ausschlussgründe erfüllen. Solche Spenden sind sorgfältig zu dokumentieren und unterliegen ebenso dem Qualitätsmanagement und den entsprechenden Transportrichtlinien.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40178845","since":"2016-01-01","amended_by":"BGBl. II Nr. 461/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40219488","since":"2019-12-03","amended_by":"BGBl. II Nr. 371/2019"} -->
 
 **Zeitlich begrenzte Ausschlussgründe von der Gewinnung (Rückstellung)**
 § 6. (1) Von der Gewinnung sind Personen, die das 18. Lebensjahr nicht vollendet haben, ausgeschlossen.
-(2) Weiters sind nach ärztlicher Beurteilung folgende Personen nach Maßgabe der Abs. 3 bis 5 für die im folgenden angegebene Dauer auszuschließen:
+(2) Weiters sind nach ärztlicher Beurteilung oder durch Beurteilung eines hiefür qualifizierten Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege gemäß den Vorgaben des § 9 Abs. 2 des Blutsicherheitsgesetzes 1999 folgende Personen nach Maßgabe der Abs. 3 bis 5 für die im folgenden angegebene Dauer auszuschließen:
 - 1. Personen, die an akuten Nierenerkrankungen (zB akuter Glomerulonephritis oder Pyelonephritis) leiden oder gelitten haben: für die Dauer von fünf Jahren ab vollständiger Heilung,
 - 2. Personen, die an Tuberkulose erkrankt sind oder waren: für die Dauer von 2 Jahren nach bestätigter Heilung,
 - 3. Personen, die an Toxoplasmose erkrankt sind oder waren: für die Dauer von 6 Monaten nach klinischer Heilung,
