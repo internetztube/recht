@@ -186,7 +186,8 @@ Gruppen von Arzneispezialitäten;
 § 16. Die Krankenversicherungsträger haben dem Hauptverband bis 31. Jänner 2005 einen Kontrollplan vorzulegen. Der Kontrollplan hat insbesondere Aufschluss zu geben über die Durchführung der Kontrollen nach § 5, § 12 und § 14 Abs. 2 durch Darstellung eines voraussichtlichen Mengengerüstes betreffend die zu kontrollierenden Verordnerinnen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40058923","since":"2004-12-11"} -->
+<!-- {"label":"§ 17","id":"NOR40219505","since":"2019-12-04","amended_by":"BGBl. II Nr. 372/2019"} -->
 
 **Schlussbestimmung**
-§ 17. Die §§ 4 bis 7, 9 und 12 treten mit 1. Jänner 2005 in Kraft.
+§ 17. (1) Die §§ 4 bis 7, 9 und 12 treten mit 1. Jänner 2005 in Kraft.
+(2) Die §§ 1 Abs. 1, 3 Abs. 1 und 2 sowie 5 Abs. 6 und 9 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 372/2019 treten mit 1. Jänner 2020 in Kraft.
