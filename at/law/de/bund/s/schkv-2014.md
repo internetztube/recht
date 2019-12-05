@@ -216,9 +216,10 @@ language_status: "official"
 § 24. § 12 ist sinngemäß anzuwenden, wobei an Stelle des beteiligten Versicherungsträgers der Hauptverband tritt.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40157614","since":"2014-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40219521","since":"2019-12-05","amended_by":"BGBl. II Nr. 376/2019"} -->
 
 **4. ABSCHNITT**
 **Übergangs- und Schlussbestimmungen**
 § 25. (1) Diese Verordnung tritt mit 1. Jänner 2014 in Kraft und ist auf Verfahren anzuwenden, die zu diesem Zeitpunkt bei den jeweiligen Schiedskommissionen anhängig sind.
 (2) Die Verordnung des Bundesministers für Gesundheit über die Geschäftsordnungen der Schiedskommissionen (Schiedskommissionsverordnung 2010 – SchKV 2010), BGBl. II Nr. 446/2010, tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
+(3) Die §§ 4 Abs. 1 und 4, 15 Abs. 2 und 3, 20 Abs. 1 und 3, 21 Abs. 1 sowie 24 in der Fassung der Verordnung BGBl. II Nr. 376/2019 treten mit 1. Jänner 2020 in Kraft.
