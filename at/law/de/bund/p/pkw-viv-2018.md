@@ -128,7 +128,7 @@ Wird in der Werbeschrift lediglich auf die Fabrikmarke und nicht auf ein bestimm
 § 9. Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft; gleichzeitig tritt die Personenkraftwagen-Verbraucherinformationsverordnung – Pkw-VIV, BGBl. II Nr. 187/2006, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40209327","since":"2018-11-15"} -->
+<!-- {"label":"Anl. 1","id":"NOR40219546","since":"2019-12-06","amended_by":"BGBl. II Nr. 379/2019"} -->
 
 **Anhang**
-/Dokumente/Bundesnormen/NOR40209327/image001.jpg
+/Dokumente/Bundesnormen/NOR40219546/image001.jpg
