@@ -197,18 +197,17 @@ vorzulegen. Weiters sind die Unabhängigkeit, Unparteilichkeit, der Ausschluss j
 § 15. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40208789","since":"2018-10-25","amended_by":"BGBl. II Nr. 272/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40219583","since":"2019-12-07","amended_by":"BGBl. II Nr. 387/2019"} -->
 
 **Inkrafttreten und Übergangsbestimmung**
 § 16. (1) Diese Verordnung tritt mit 20. Juli 2011 in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Spielzeugverordnung, BGBl. Nr. 823/1994, geändert durch BGBl. II Nr. 245/2003, außer Kraft.
-(2) Spielzeug, das hinsichtlich Blei nicht der Anlage 2 Teil III Z 12 dieser Verordnung, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 28. Oktober 2018 in Verkehr gebracht und belassen werden. Spielzeug, das hinsichtlich Phenol nicht der Anlage 2 Anhang C dieser Verordnung, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 4. November 2018 in Verkehr gebracht und belassen werden. Spielzeug, das hinsichtlich Bisphenol A nicht der Anlage 2 Anhang C dieser Verordnung, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 26. November 2018 in Verkehr gebracht und belassen werden.
-(3) Spielzeug, das mit Ausnahme der Anforderungen in Anlage 2 Teil III sämtliche Anforderungen dieser Verordnung erfüllt, sofern dieses Spielzeug die Anforderungen in Anlage 2 Teil II Z 3 der Spielzeugverordnung, BGBl. Nr. 823/1994 erfüllt, darf bis zum Abbau der Bestände in Verkehr belassen werden, sofern es vor dem 20. Juli 2013 erstmalig in Verkehr gebracht wurde.
+(2) Spielzeug, das mit Ausnahme der Anforderungen in Anlage 2 Teil III sämtliche Anforderungen dieser Verordnung erfüllt, sofern dieses Spielzeug die Anforderungen in Anlage 2 Teil II Z 3 der Spielzeugverordnung, BGBl. Nr. 823/1994 erfüllt, darf bis zum Abbau der Bestände in Verkehr belassen werden, sofern es vor dem 20. Juli 2013 erstmalig in Verkehr gebracht wurde.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40208790","since":"2018-10-25","amended_by":"BGBl. II Nr. 272/2018"} -->
+<!-- {"label":"§ 17","id":"NOR40219584","since":"2019-12-07","amended_by":"BGBl. II Nr. 387/2019"} -->
 
 **Umsetzungshinweis**
-§ 17. Durch diese Verordnung wird die Richtlinie 2009/48/EG über die Sicherheit von Spielzeug, ABl. Nr. L 170 vom 30. Juni 2009 in der Fassung der Richtlinien (EU) 2017/738, ABl. Nr. L 110 vom 27.4.2017, S. 6, 2017/774, ABl. Nr. L 115 vom 4.5.2017, S. 47 und 2017/898, ABl. Nr. L 138 vom 25.5.2017, S. 128, in österreichisches Recht umgesetzt.
+§ 17. Durch diese Verordnung wird die Richtlinie 2009/48/EG über die Sicherheit von Spielzeug, ABl. Nr. L 170 vom 30.06.2009 S. 1, zuletzt geändert durch die Richtlinie (EU) 2018/725, ABl. Nr. L 122 vom 17.05.2018 S. 29, in österreichisches Recht umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40172517","since":"2015-07-10","amended_by":"BGBl. II Nr. 195/2015"} -->
@@ -241,7 +240,7 @@ vorzulegen. Weiters sind die Unabhängigkeit, Unparteilichkeit, der Ausschluss j
 - 19. Mode-Accessoires für Kinder, die nicht für den Gebrauch beim Spielen gedacht sind.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40208791","since":"2018-10-25","amended_by":"BGBl. II Nr. 272/2018"} -->
+<!-- {"label":"Anl. 2","id":"NOR40219585","since":"2019-12-07","amended_by":"BGBl. II Nr. 387/2019"} -->
 
 **Anlage 2**
 **Besondere Sicherheitsanforderungen**
@@ -382,7 +381,7 @@ Ferner müssen die Bezeichnungen der folgenden allergenen Duftstoffe auf dem Spi
 | Bor | 1 200 | 300 | 15 000 |
 | Cadmium | 1,3 | 0,3 | 17 |
 | Chrom (III) | 37,5 | 9,4 | 460 |
-| Chrom (VI) | 0,02 | 0,005 | 0,2 |
+| Chrom (VI) | 0,02 | 0,005 | 0,053 |
 | Cobalt | 10,5 | 2,6 | 130 |
 | Kupfer | 622,5 | 156 | 7 700 |
 | Blei | 2,0 | 0,5 | 23 |
