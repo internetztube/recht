@@ -58,7 +58,7 @@ der in der Anwartschaftsperiode geleisteten Zuschläge (§ 1).
 § 5. Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 3 BUAG zur Bestreitung des Aufwandes für die Abfertigungsregelung (Abfertigungsbeiträge an die Betriebliche Vorsorgekasse gemäß § 33b BUAG und Abfertigungen nach Abschnitt III BUAG) einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für die Zuschlagszeiträume 2019/1 bis 2019/12 für eine Kalenderwoche (Beschäftigungswoche) das 1,5fache des um 20% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40211269","since":"2018-12-22","amended_by":"BGBl. II Nr. 362/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40219565","since":"2019-12-07","amended_by":"BGBl. II Nr. 383/2019"} -->
 
 **Inkrafttreten**
 § 6. (1) Diese Verordnung tritt mit 1. Jänner 2011 in Kraft.
@@ -72,3 +72,4 @@ der in der Anwartschaftsperiode geleisteten Zuschläge (§ 1).
 (8) § 5 in der Fassung der Verordnung BGBl. II Nr. 344/2016 tritt mit 1. Jänner 2017 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2017 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
 (9) § 5 in der Fassung der Verordnung BGBl. II Nr. 351/2017 tritt mit 1. Jänner 2018 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2018 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
 (10) § 5 in der Fassung der Verordnung BGBl. II Nr. 362/2018 tritt mit 1. Jänner 2019 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2019 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
+(11) § 5 in der Fassung der Verordnung BGBl. II Nr. 383/2019 tritt mit 1. Jänner 2020 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2020 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
