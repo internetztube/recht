@@ -97,7 +97,8 @@ Angaben zu der Person oder den Personen, die für Produktion, Be-, Verarbeitung 
 § 8. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40108654","since":"2009-07-18"} -->
+<!-- {"label":"§ 9","id":"NOR40219599","since":"2019-12-07","amended_by":"BGBl. II Nr. 386/2019"} -->
 
 **Inkrafttreten**
-§ 9. Mit Inkrafttreten dieser Verordnung tritt die Eintragungs- und Zulassungsverordnung, BGBl. II Nr. 93/2006, außer Kraft.
+§ 9. (1) Mit Inkrafttreten dieser Verordnung tritt die Eintragungs- und Zulassungsverordnung, BGBl. II Nr. 93/2006, außer Kraft.
+(2) Die §§ 3 Abs. 1 und 2, 5 Abs. 1 und 2, 6 sowie 7 Abs. 1 und 4 in der Fassung der Verordnung BGBl. II Nr. 386/2019 treten mit 14. Dezember 2019 in Kraft.
