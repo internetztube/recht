@@ -22,6 +22,16 @@ language_status: "official"
 
 § 2. Die Monographien und Texte des fünften Nachtrags zum Europäischen Arzneibuch, neunte Ausgabe 2017, Nachtrag 9.5, sowie die Monographien und Texte des Österreichischen Arzneibuches, die jeweils durch Vorschriften des sechsten Nachtrags zum Europäischen Arzneibuch, neunte Ausgabe 2017, Nachtrag 9.6, ersetzt werden, werden außer Kraft gesetzt.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40219573","since":"2019-12-09"} -->
+
+§ 3. Die deutschsprachige Fassung des siebten Nachtrags zum Europäischen Arzneibuch, neunte Ausgabe 2017, Nachtrag 9.7, Amtliche österreichische Ausgabe, wird in Kraft gesetzt.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40219574","since":"2019-12-09"} -->
+
+§ 4. Die Monographien und Texte des sechsten Nachtrags zum Europäischen Arzneibuch, neunte Ausgabe 2017, Nachtrag 9.6, sowie die Monographien und Texte des Österreichischen Arzneibuches, die jeweils durch Vorschriften des siebten Nachtrags zum Europäischen Arzneibuch, neunte Ausgabe 2017, Nachtrag 9.7, ersetzt werden, werden außer Kraft gesetzt.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40219575","since":"2019-12-07"} -->
 
