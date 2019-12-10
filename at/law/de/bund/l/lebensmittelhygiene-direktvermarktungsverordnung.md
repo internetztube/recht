@@ -99,3 +99,8 @@ erforderlichenfalls müssen die Tiere entblutet werden. Es müssen insbesondere 
 
 **Personenbezogene Bezeichnungen**
 § 9. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40219613","since":"2019-12-10","amended_by":"BGBl. II Nr. 392/2019"} -->
+
+§ 10. Die §§ 5 Z 3 und 6 Z 2 in der Fassung der Verordnung BGBl. II Nr. 392/2019 treten mit 14. Dezember 2019 in Kraft.
