@@ -178,7 +178,7 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 Die in den Anlagen jeweils im fünften Teil wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40214226","since":"2019-09-01","amended_by":"BGBl. II Nr. 107/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40219812","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A**
 **LEHRPLAN DER ALLGEMEINBILDENDEN HÖHEREN SCHULE**
@@ -519,7 +519,7 @@ Teil der Freizeit ist das Mittagessen mit einem altersgerechten Speisenangebot u
 | Physik | 5-9 | (III) |
 | Musikerziehung | 6-11 | (IVa) |
 | Bildnerische Erziehung | 7-12 | (IVa) |
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40214226/image001.png | – | – | 3-6 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40219812/image001.png | – | – | 3-6 | IV |
 | Textiles Werken 4) |
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
@@ -556,7 +556,7 @@ __________________________
 | Physik | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 | 2 | – | – | 4 | IV |
+| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40219812/image001.png | 2 | 2 | – | – | 4 | IV |
 | Textiles Werken 2) |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
@@ -663,7 +663,7 @@ ________________________
 | Physik | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40219812/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
 | Digitale Grundbildung | - | x | x | - | x6) | III4) |
@@ -726,7 +726,7 @@ _________________________
 | Physik | 5-9 | (III) |
 | Musikerziehung | 7-12 | (IVa) |
 | Bildnerische Erziehung | 7-12 | (IVa) |
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40214226/image001.png | 7-14 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40219812/image001.png | 7-14 | IV |
 | Textiles Werken 4) |
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen |
@@ -763,7 +763,7 @@ _____________________
 | Physik | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40219812/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
 | Digitale Grundbildung | - | x | x | - | x6) | III4) |
@@ -900,11 +900,11 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 | Physik | - | 3 | 2 | 2 | 7 | (III) |
 | Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40214226/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40219812/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40219812/image001.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
-| /Dokumente/Bundesnormen/NOR40214226/image002.png |
+| /Dokumente/Bundesnormen/NOR40219812/image002.png |
 | bb) Wahlpflichtgegenstände 2) | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) 130 |
 _______________
@@ -962,11 +962,11 @@ ___________________
 | Darstellende Geometrie *) | - | - | 2/- | 2/- | 4/- | II |
 | Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40214226/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40219812/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40219812/image001.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 28 | 31 | 32 | 122 | III 4) |
-| /Dokumente/Bundesnormen/NOR40214226/image003.png |
+| /Dokumente/Bundesnormen/NOR40219812/image003.png |
 | bb) Wahlpflichtgegenstände 2) | 8 | 8 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 _________________________
@@ -1023,11 +1023,11 @@ _________________________
 | Haushaltsökonomie und Ernährung (Theorie) *) | 2 | 2 | - | - | 4 | III |
 | Psychologie und Philosophie (einschließlich Praktikum) *) | - | 1 | 2 | 2 | 5 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40214226/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40219812/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40219812/image001.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 30 | 30 | 29 | 31 | 120 |
-| /Dokumente/Bundesnormen/NOR40214226/image003.png |
+| /Dokumente/Bundesnormen/NOR40219812/image003.png |
 | bb) Wahlpflichtgegenstände 2) | 10 | 10 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 _________________
@@ -1134,9 +1134,9 @@ Siehe die Bekanntmachung BGBl. II Nr. 75/2016 in der jeweils geltenden Fassung.
 **b) EVANGELISCHER RELIGIONSUNTERRICHT**
 **aa) PFLICHTGEGENSTAND EVANGELISCHER RELIGIONSUNTERRICHT**
 Unterstufe
-Siehe die Bekanntmachung BGBl. II Nr. 201/2002.
-**Oberstufe**
-Siehe die Bekanntmachung BGBl. II Nr. 279/2016.
+Siehe die Bekanntmachung BGBl. II Nr. 201/2002 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
+Oberstufe
+Siehe die Bekanntmachung BGBl. II Nr. 279/2016 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 **bb) WAHLPFLICHTGEGENSTAND EVANGELISCHER RELIGIONSUNTERRICHT**
 **Bildungs- und Lehraufgabe:**
 Der Wahlpflichtgegenstand Evangelische Religion erfüllt die Bildungs- und Lehraufgaben des Pflichtgegenstandes Evangelische Religion an der Oberstufe der allgemeinbildenden höheren Schulen. Die semestrierten inhaltsbezogenen Kompetenzen des Pflichtgegenstands werden im Wahlpflichtgegenstand vertieft und erweitert.
@@ -4380,42 +4380,42 @@ Funktionen
 - – Abhängigkeiten, die durch reelle Funktionen in einer Variablen erfassbar sind, mittels Termen, Tabellen und Graphen beschreiben und über den Modellcharakter von Funktionen reflektieren können
 - – Lineare Funktionen beschreiben und untersuchen können
 - – Quadratische Funktionen der Form
-/Dokumente/Bundesnormen/NOR40214226/image004.png
+/Dokumente/Bundesnormen/NOR40219812/image004.png
   beschreiben und untersuchen können
 - – Einige weitere nichtlineare Funktionen beschreiben und untersuchen können, zB f(x) =
-/Dokumente/Bundesnormen/NOR40214226/image005.png
+/Dokumente/Bundesnormen/NOR40219812/image005.png
   , f(x) =
-/Dokumente/Bundesnormen/NOR40214226/image006.png
+/Dokumente/Bundesnormen/NOR40219812/image006.png
   , abschnittweise definierte Funktionen
 - – Formeln in Hinblick auf funktionale Aspekte untersuchen können; direkte und indirekte Proportionalitäten mit Hilfe von Funktionen beschreiben können
 - – Mit Funktionen in anwendungsorientierten Bereichen arbeiten können; Funktionen als mathematische Modelle auffassen können
 Trigonometrie
 - – sin(
-/Dokumente/Bundesnormen/NOR40214226/image007.png
+/Dokumente/Bundesnormen/NOR40219812/image007.png
   ), cos(
-/Dokumente/Bundesnormen/NOR40214226/image007.png
+/Dokumente/Bundesnormen/NOR40219812/image007.png
   ) und tan(
-/Dokumente/Bundesnormen/NOR40214226/image007.png
+/Dokumente/Bundesnormen/NOR40219812/image007.png
   ) definieren und am Einheitskreis darstellen können
 - – Gleichungen der Form sin(
-/Dokumente/Bundesnormen/NOR40214226/image007.png
+/Dokumente/Bundesnormen/NOR40219812/image007.png
   ) = c und cos(
-/Dokumente/Bundesnormen/NOR40214226/image007.png
+/Dokumente/Bundesnormen/NOR40219812/image007.png
   ) = c nach
-/Dokumente/Bundesnormen/NOR40214226/image007.png
+/Dokumente/Bundesnormen/NOR40219812/image007.png
   lösen können
 - – Berechnungen an rechtwinkeligen und allgemeinen Dreiecken, an Figuren und Körpern (auch mittels Sinus- und Cosinussatz) durchführen können
 - – Polarkoordinaten verwenden können
 Vektoren und analytische Geometrie in
-/Dokumente/Bundesnormen/NOR40214226/image008.png
+/Dokumente/Bundesnormen/NOR40219812/image008.png
 ²
 - – Vektoren addieren, subtrahieren, mit reellen Zahlen multiplizieren und diese Rechenoperationen geometrisch veranschaulichen können
 - – Einheitsvektoren und Normalvektoren ermitteln können
 - – Mit dem Skalarprodukt arbeiten können; den Winkel zwischen zwei Vektoren ermitteln können
 - – Geraden durch Parameterdarstellungen in
-/Dokumente/Bundesnormen/NOR40214226/image009.png
+/Dokumente/Bundesnormen/NOR40219812/image009.png
   ² und durch Gleichungen (Normalvektordarstellungen) in
-/Dokumente/Bundesnormen/NOR40214226/image009.png
+/Dokumente/Bundesnormen/NOR40219812/image009.png
   beschreiben, Geraden schneiden und die gegenseitige Lage von Geraden ermitteln können
 - – Abstände ermitteln können (Punkt-Punkt, Punkt-Gerade)
 **6. Klasse**
@@ -4430,39 +4430,39 @@ Potenzen, Wurzeln und Logarithmen; Ungleichungen
 Reelle Funktionen
 - – Funktionen folgender Arten definieren und darstellen können; typische Formen ihrer Graphen skizzieren können; charakteristische Eigenschaften angeben und im Kontext deuten können
     - – Potenzfunktionen:
-/Dokumente/Bundesnormen/NOR40214226/image010.png
+/Dokumente/Bundesnormen/NOR40219812/image010.png
     - – Polynomfunktionen:
-/Dokumente/Bundesnormen/NOR40214226/image011.png
-/Dokumente/Bundesnormen/NOR40214226/image012.png
+/Dokumente/Bundesnormen/NOR40219812/image011.png
+/Dokumente/Bundesnormen/NOR40219812/image012.png
     - – Exponentialfunktionen:
-/Dokumente/Bundesnormen/NOR40214226/image013.png
+/Dokumente/Bundesnormen/NOR40219812/image013.png
 ;
-/Dokumente/Bundesnormen/NOR40214226/image014.png
+/Dokumente/Bundesnormen/NOR40219812/image014.png
     - – Logarithmusfunktionen:
-/Dokumente/Bundesnormen/NOR40214226/image015.png
+/Dokumente/Bundesnormen/NOR40219812/image015.png
 ;
-/Dokumente/Bundesnormen/NOR40214226/image016.png
+/Dokumente/Bundesnormen/NOR40219812/image016.png
     - – Winkelfunktionen:
-/Dokumente/Bundesnormen/NOR40214226/image017.png
+/Dokumente/Bundesnormen/NOR40219812/image017.png
 ;
-/Dokumente/Bundesnormen/NOR40214226/image018.png
+/Dokumente/Bundesnormen/NOR40219812/image018.png
 ;
-/Dokumente/Bundesnormen/NOR40214226/image019.png
+/Dokumente/Bundesnormen/NOR40219812/image019.png
 ;
-/Dokumente/Bundesnormen/NOR40214226/image020.png
+/Dokumente/Bundesnormen/NOR40219812/image020.png
 - – Reelle Funktionen untersuchen können (Monotonie, lokale und globale Extremstellen, Symmetrie, Periodizität)
 - – Verkettungen von Funktionen kennen; Umkehrfunktionen kennen
 - – Die Veränderung des Graphen einer Funktion f beschreiben können, wenn man von f(x) zu c ∙ f(x), f(x) + c, f(x + c), bzw. f(c ∙ x) übergeht
 - – Änderungen von Größen durch Änderungsmaße beschreiben können (absolute und relative Änderung, mittlere Änderungsrate, Änderungsfaktor)
 - – Die oben genannten Typen reeller Funktionen, insbesondere Exponentialfunktionen, in außermathematischen Situationen anwenden können; Funktionen als Modelle auffassen, Modelle vergleichen und Grenzen von Modellbildungen reflektieren können
 - – Reelle Funktionen in mehreren Variablen kennen; Funktionen in Formeln erkennen können; den allgemeinen Funktionsbegriff kennen (
-/Dokumente/Bundesnormen/NOR40214226/image021.png
+/Dokumente/Bundesnormen/NOR40219812/image021.png
   , wobei A und B beliebige Mengen sind)
 Folgen
 - – Zahlenfolgen als auf
-/Dokumente/Bundesnormen/NOR40214226/image022.png
+/Dokumente/Bundesnormen/NOR40219812/image022.png
   bzw.
-/Dokumente/Bundesnormen/NOR40214226/image022.png
+/Dokumente/Bundesnormen/NOR40219812/image022.png
   * definierte reelle Funktionen kennen (insbesondere arithmetische Folgen als lineare Funktionen und geometrische Folgen als Exponentialfunktionen); sie durch explizite und rekursive Bildungsgesetze darstellen und in außermathematischen Bereichen anwenden können
 - – Eigenschaften von Folgen kennen und untersuchen können (Monotonie, Beschränktheit, Grenzwert)
 **4. Semester – Kompetenzmodul 4**
@@ -4474,15 +4474,15 @@ Reihen
 - – Summen endlicher arithmetischer und geometrischer Reihen berechnen können
 - – Summen unendlicher Reihen definieren und für konvergente geometrische Reihen berechnen können
 Vektoren und analytische Geometrie in
-/Dokumente/Bundesnormen/NOR40214226/image008.png
+/Dokumente/Bundesnormen/NOR40219812/image008.png
 ³; Vektoren in
-/Dokumente/Bundesnormen/NOR40214226/image008.png
+/Dokumente/Bundesnormen/NOR40219812/image008.png
 n
 - – Die aus der zweidimensionalen analytischen Geometrie bekannten Begriffe und Methoden auf den dreidimensionalen Fall übertragen können (insbesondere Geraden durch Parameterdarstellungen beschreiben können)
 - – Normalvektoren ermitteln können; Ebenen durch Parameterdarstellungen bzw. Gleichungen (Normalvektordarstellungen) beschreiben können
 - – Lineare Gleichungssysteme in drei Variablen lösen können
 - – Vektoren in
-/Dokumente/Bundesnormen/NOR40214226/image009.png
+/Dokumente/Bundesnormen/NOR40219812/image009.png
   n und deren Rechenoperationen kennen, in Anwendungskontexten interpretieren und verständig einsetzen können
 Beschreibende Statistik; Wahrscheinlichkeit
 - – Darstellungen und Kennzahlen der beschreibenden Statistik kennen und damit arbeiten können
@@ -4540,7 +4540,7 @@ Sicherung der Nachhaltigkeit
 - – Grundkompetenzen nachhaltig sichern
 Grundlagen der Integralrechnung
 - – Das bestimmte Integral kennen und als Zahl „zwischen“ allen Ober- und Untersummen auffassen können sowie näherungsweise als Summe von Produkten auffassen und berechnen können:
-/Dokumente/Bundesnormen/NOR40214226/image023.png
+/Dokumente/Bundesnormen/NOR40219812/image023.png
 - – Größen durch Integrale ausdrücken können, insbesondere als Verallgemeinerungen von Formeln mit Produkten (zB für Flächeninhalte oder zurückgelegte Wege)
 - – Den Begriff Stammfunktion kennen und anwenden können
 - – Bestimmte Integrale mit Hilfe von Stammfunktionen unter Verwendung elementarer Integrationsregeln berechnen können
