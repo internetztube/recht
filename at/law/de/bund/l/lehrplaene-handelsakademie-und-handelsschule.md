@@ -10894,7 +10894,7 @@ Als fremdsprachlicher Schwerpunkt sind in einzelnen Pflichtgegenständen (ausgen
 - 1. Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung
 - 2. Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009 in der geltenden Fassung
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung
 - 3. Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 - 4. Islamischer Religionsunterricht
