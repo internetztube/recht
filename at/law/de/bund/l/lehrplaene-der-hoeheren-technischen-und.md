@@ -77,7 +77,7 @@ language_status: "official"
 Die in den Anlagen unter Abschnitt V enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 36/2012 (Anm.: richtig: BGBl. I Nr. 36/2012), bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40217354","since":"2019-09-10","amended_by":"BGBl. II Nr. 273/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40219846","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage 1**
 **ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN, DIDAKTISCHE GRUNDSÄTZE, BILDUNGS- UND LEHRAUFGABE SOWIE LEHRSTOFF DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND GEWERBLICHEN (EINSCHLIESSLICH KUNSTGEWERBLICHEN) LEHRANSTALTEN**
@@ -280,7 +280,7 @@ Ein weiteres Unterrichtsprinzip stellt die Entwicklung der sozialen Kompetenzen 
 - 1. Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 - 2. Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 - 3. Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemein bildenden höheren Schulen anzuwenden.
 - 4. Islamischer Religionsunterricht
