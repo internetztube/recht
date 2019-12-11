@@ -95,7 +95,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 Die in den Anlagen wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, in seiner jeweils geltenden Fassung, bekanntgemacht.
 
 ## Anl. 1/01
-<!-- {"label":"Anl. 1/01","id":"NOR40216996","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/01","id":"NOR40219854","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A1**
 **Lehrplan der Handelsakademie**
@@ -309,7 +309,7 @@ Als fremdsprachlicher Schwerpunkt sind in einzelnen Pflichtgegenständen (ausgen
 - 1. Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung
 - 2. Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009 in der geltenden Fassung
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung
 - 3. Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 - 4. Islamischer Religionsunterricht
@@ -5599,7 +5599,7 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen sind sowohl die
 Für die Freigegenstände und unverbindliche Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/02
-<!-- {"label":"Anl. 1/02","id":"NOR40202469","since":"2018-05-24","amended_by":"BGBl. II Nr. 105/2018"} -->
+<!-- {"label":"Anl. 1/02","id":"NOR40219855","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A2**
 **Lehrplan der Zweisprachigen Handelsakademie**
@@ -5807,7 +5807,7 @@ Als fremdsprachlicher Schwerpunkt sind in einzelnen Pflichtgegenständen (ausgen
 - 1. Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung
 - 2. Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009 in der geltenden Fassung
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung
 - 3. Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 - 4. Islamischer Religionsunterricht
@@ -6451,7 +6451,7 @@ Wie im Lehrplan der Handelsakademie (Anlage A1)
 Wie im Lehrplan der Handelsakademie (Anlage A1)
 
 ## Anl. 1/03
-<!-- {"label":"Anl. 1/03","id":"NOR40216997","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/03","id":"NOR40219856","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A3**
 **LEHRPLAN DES AUFBAULEHRGANGES AN HANDELSAKADEMIEN**
@@ -6551,7 +6551,7 @@ Gemäß § 1 Abs. 4 der Eröffnungs- und Teilungszahlenverordnung, BGBl Nr. 86/1
 - 1. Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung
 - 2. Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009 in der geltenden Fassung
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung
 - 3. Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 - 4. Islamischer Religionsunterricht
@@ -10810,7 +10810,7 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen sind sowohl die
 Für die Freigegenstände und unverbindliche Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/04
-<!-- {"label":"Anl. 1/04","id":"NOR40202471","since":"2018-05-24","amended_by":"BGBl. II Nr. 105/2018"} -->
+<!-- {"label":"Anl. 1/04","id":"NOR40219857","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/201VI."} -->
 
 **Anlage A4**
 **Lehrplan des Kollegs an Handelsakademien**
@@ -13270,7 +13270,7 @@ Wie im Lehrplan der Handelsakademie (siehe Anlage A1).
 Wie im Lehrplan der Handelsakademie (siehe Anlage A1).
 
 ## Anl. 1/1B
-<!-- {"label":"Anl. 1/1B","id":"NOR40202468","since":"2018-05-24","amended_by":"BGBl. II Nr. 105/2018"} -->
+<!-- {"label":"Anl. 1/1B","id":"NOR40219858","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A1B**
 **Lehrplan der Handelsakademie für Berufstätige**
@@ -13358,7 +13358,7 @@ Gemäß § 1 Abs. 4 der Eröffnungs- und Teilungszahlenverordnung, BGBl Nr. 86/1
 - 1. Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung
 - 2. Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009 in der geltenden Fassung
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung
 - 3. Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 - 4. Islamischer Religionsunterricht
@@ -16884,7 +16884,7 @@ Wie im Lehrplan der Handelsakademie (siehe Anlage A1).
 Wie im Lehrplan der Handelsakademie (siehe Anlage A1).
 
 ## Anl. 1/1DB
-<!-- {"label":"Anl. 1/1DB","id":"NOR40216998","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/1DB","id":"NOR40219859","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A1DB**
 **Lehrplan der Handelsakademie Digital Business**
@@ -17081,7 +17081,7 @@ Als fremdsprachlicher Schwerpunkt sind in einzelnen Pflichtgegenständen (ausgen
 - 1. Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung
 - 2. Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009 in der geltenden Fassung
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung
 - 3. Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 - 4. Islamischer Religionsunterricht
@@ -20285,7 +20285,7 @@ Für die weiteren Pflichtgegenstände sind sowohl die Bildungs- und Lehraufgabe 
 Für die Freigegenstände und unverbindliche Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/4B
-<!-- {"label":"Anl. 1/4B","id":"NOR40202472","since":"2018-05-24","amended_by":"BGBl. II Nr. 105/2018"} -->
+<!-- {"label":"Anl. 1/4B","id":"NOR40219860","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A4B**
 **Lehrplan des Kollegs an Handelsakademien für Berufstätige**
@@ -20367,7 +20367,7 @@ Als fremdsprachlicher Schwerpunkt sind in einzelnen Pflichtgegenständen (ausgen
 - 1. Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung
 - 2. Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009 in der geltenden Fassung
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung
 - 3. Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 - 4. Islamischer Religionsunterricht
@@ -20552,7 +20552,7 @@ Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
 Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
 
 ## Anl. 2/01
-<!-- {"label":"Anl. 2/01","id":"NOR40216999","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 2/01","id":"NOR40219861","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage B1**
 **LEHRPLAN DER HANDELSSCHULE**
@@ -20736,7 +20736,7 @@ Gemäß § 1 Abs. 4 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/
 - 1. Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung
 - 2. Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009 in der geltenden Fassung
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung
 - 3. Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 - 4. Islamischer Religionsunterricht
