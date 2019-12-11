@@ -43,7 +43,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 Die in den Anlagen 1, 2 und 3 jeweils unter Abschnitt VI enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2012, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40197009","since":"2017-09-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40219851","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage 1**
 **LEHRPLAN DES KOLLEGS DER BILDUNGSANSTALT FÜR ELEMENTARPÄDAGOGIK**
@@ -298,7 +298,7 @@ Das Kolleg hat Bildungs- und Erziehungsaufgaben, die nicht einzelnen Unterrichts
 **1. Katholischer Religionsunterricht**
 Siehe Bekanntmachung BGBl. II Nr. 299/2016 in der geltenden Fassung.
 **2. Evangelischer Religionsunterricht**
-Siehe Bekanntmachung BGBl. Nr. 906/1994.
+Siehe Bekanntmachung BGBl. Nr. 906/1994 (auslaufend) und Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der geltenden Fassung.
 **3. Altkatholischer Religionsunterricht**
 Siehe Bekanntmachung BGBl. Nr. 279/1965.
 **4. Islamischer Religionsunterricht**
@@ -2601,7 +2601,7 @@ Die von einem Leistungsabfall betroffenen Studierenden sollen jene Kompetenzen e
 Wie im jeweiligen Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40197010","since":"2017-09-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40219852","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage 2**
 **LEHRPLAN DES KOLLEGS DER BILDUNGSANSTALT FÜR ELEMENTARPÄDAGOGIK (einschließlich der Qualifikation für Hortpädagogik)**
@@ -2865,7 +2865,7 @@ Das Kolleg hat Bildungs- und Erziehungsaufgaben, die nicht einzelnen Unterrichts
 **1. Katholischer Religionsunterricht**
 Siehe Bekanntmachung BGBl. II Nr. 299/2016 in der geltenden Fassung.
 **2. Evangelischer Religionsunterricht**
-Siehe Bekanntmachung BGBl. Nr. 906/1994.
+Siehe Bekanntmachung BGBl. Nr. 906/1994 (auslaufend) und Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der geltenden Fassung.
 **3. Altkatholischer Religionsunterricht**
 Siehe Bekanntmachung BGBl. Nr. 279/1965.
 **4. Islamischer Religionsunterricht**
@@ -5510,7 +5510,7 @@ Die von einem Leistungsabfall betroffenen Studierenden sollen jene Kompetenzen e
 Wie im jeweiligen Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40197011","since":"2017-09-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40219853","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage 3**
 **LEHRPLAN DES KOLLEGS DER BILDUNGSANSTALT FÜR SOZIALPÄDAGOGIK**
@@ -5754,7 +5754,7 @@ Das Kolleg hat Bildungs- und Erziehungsaufgaben, die nicht einzelnen Unterrichts
 **1. Katholischer Religionsunterricht**
 Siehe Bekanntmachung BGBl. II Nr. 300/2016 in der geltenden Fassung.
 **2. Evangelischer Religionsunterricht**
-Siehe Bekanntmachung BGBl. Nr. 355/1985.
+Siehe Bekanntmachung BGBl. Nr. 355/1985 (auslaufend) und Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der geltenden Fassung.
 **3. Islamischer Religionsunterricht**
 Siehe Bekanntmachung BGBl. II Nr. 234/2011 in der geltenden Fassung.
 **4. Neuapostolischer Religionsunterricht**

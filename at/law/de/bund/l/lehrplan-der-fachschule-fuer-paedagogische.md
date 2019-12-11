@@ -34,7 +34,7 @@ language_status: "official"
 Die in der Anlage in Abschnitt VI enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 138/2017, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40214543","since":"2019-09-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40219815","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage**
 **FACHSCHULE FÜR PÄDAGOGISCHE ASSISTENZBERUFE**
@@ -520,7 +520,7 @@ Islam als dritte abrahamitische Religion
 Arbeiten in multikulturellen und multireligiösen Kindergruppen
 Religiöse Praxis im Alltag einer säkularisierten Gesellschaft
 **2. Evangelischer Religionsunterricht**
-Siehe Bekanntmachung BGBl. II Nr. 130/2009 in der geltenden Fassung.
+Siehe Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 **3. Islamischer Religionsunterricht**
 Siehe Bekanntmachung BGBl. II Nr. 234/2011 in der geltenden Fassung.
 **4. Neuapostolischer Religionsunterricht**
