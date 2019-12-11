@@ -48,7 +48,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 § 2. Der mit der Verordnung der Bundesministerin für Bildung, Wissenschaft und Kultur, mit der die Verordnung über den Lehrplan der Bildungsanstalt für Kindergartenpädagogik geändert wird, BGBl. II Nr. 327/2004, bekannt gemachte Lehrplan für den katholischen Religionsunterricht wird von der katholischen Kirche hinsichtlich der I. und II. Jahrgänge mit Wirksamkeit vom Ablauf des 31. August 2016 und hinsichtlich der weiteren Jahrgänge jeweils mit Wirksamkeit vom Ablauf des 31. August der Folgejahre jahrgangsweise auslaufend als nicht mehr geltend festgestellt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40216991","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40219847","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage 1**
 **LEHRPLAN DER BILDUNGSANSTALT FÜR ELEMENTARPÄDAGOGIK**
@@ -381,7 +381,7 @@ Die Schule hat Bildungs- und Erziehungsaufgaben, die nicht einzelnen Unterrichts
 **1. Katholischer Religionsunterricht:**
 Siehe die Bekanntmachung BGBl. II Nr. 297/2016 in der geltenden Fassung.
 **2. Evangelischer Religionsunterricht**
-Siehe Bekanntmachung BGBl. II Nr. 327/2004.
+Siehe Bekanntmachung BGBl. II Nr. 327/2004 (auslaufend) und Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 **3. Altkatholischer Religionsunterricht**
 Siehe Bekanntmachung BGBl. Nr. 514/1992.
 **4. Islamischer Religionsunterricht**
@@ -6095,7 +6095,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind sowohl di
 Für die Freigegenstände und unverbindlichen Übungen sind sowohl die Bildungs- und Lehraufgabe als auch der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40216992","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 2","id":"NOR40219848","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage 2**
 **LEHRPLAN DER BILDUNGSANSTALT FÜR SOZIALPÄDAGOGIK**
@@ -6423,8 +6423,9 @@ Die Schule hat Bildungs- und Erziehungsaufgaben, die nicht einzelnen Unterrichts
 **VI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 **1. Katholischer Religionsunterricht:**
-**Siehe die Bekanntmachung BGBl. II Nr. 298/2016 in der geltenden Fassung.2. Evangelischer Religionsunterricht**
-Siehe Bekanntmachung BGBl. Nr. 355/1985.
+Siehe die Bekanntmachung BGBl. II Nr. 298/2016 in der geltenden Fassung.
+**2. Evangelischer Religionsunterricht**
+Siehe Bekanntmachung BGBl. Nr. 355/1985 (auslaufend) und Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 **3. Islamischer Religionsunterricht**
 Siehe Bekanntmachung BGBl. II Nr. 234/2011 in der geltenden Fassung.
 **4. Neuapostolischer Religionsunterricht**

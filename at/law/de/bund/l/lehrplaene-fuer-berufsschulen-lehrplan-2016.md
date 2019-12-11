@@ -293,7 +293,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 Die in den Anlagen enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2012, bekannt gemacht.
 
 ## Anl. 0/Rel-LP
-<!-- {"label":"Anl. 0/Rel-LP","id":"NOR40207920","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 0/Rel-LP","id":"NOR40219813","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage Rel-LP**
 **Lehrpläne für den Religionsunterricht**
@@ -301,7 +301,7 @@ Die in den Anlagen enthaltenen Lehrpläne für den Religionsunterricht wurden vo
 - 1. Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung.
 - 2. Evangelischer Religionsunterricht
-Die Bekanntmachung BGBl. II Nr. 130/2009 (Lehrplan für den Evangelischen Religionsunterricht an berufsbildenden mittleren und höheren Schulen) findet mit der Maßgabe Anwendung, dass Themenbereiche aus jeder Kompetenz A – H einer dem Lehrberuf und den jeweiligen Lehrgangsformen entsprechenden Verteilung von der Lehrperson nach eigenem Ermessen ausgewählt werden sollen.
+Siehe die Bekanntmachung BGBl. II Nr. 395/2019 in der jeweils geltenden Fassung
 - 3. Islamischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 234/2011 in der geltenden Fassung.
 - 4. Neuapostolischer Religionsunterricht
