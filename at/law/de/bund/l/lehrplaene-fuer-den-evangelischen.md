@@ -1,0 +1,33 @@
+---
+title: "Lehrpläne für den Evangelischen Religionsunterricht"
+short: "Lehrpläne für den Evangelischen Religionsunterricht"
+type: "kundmachungen"
+first_published: "BGBl. II Nr. 395/2019"
+source_id: "20010867"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Lehrpläne für den Evangelischen Religionsunterricht
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40219796","since":"2019-12-11"} -->
+
+§ 1. Die nachstehend genannten Lehrpläne für den Evangelischen Religionsunterricht wurden von der Evangelischen Kirche in Österreich erlassen und werden gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht:
+| 1. Lehrplan für den Evangelischen Religionsunterricht in der Volksschule und in Sonderschulen (Grundschule) | Anlage 1 |
+| 2. Lehrplan für den Evangelischen Religionsunterricht in der Mittelschule, Sonderschule (ab der 5. Schulstufe) und der Unterstufe der allgemeinbildenden höheren Schule | Anlage 2 |
+| 3. Lehrplan für den Evangelischen Religionsunterricht an der Oberstufe der allgemeinbildenden höheren Schule einschließlich deren Sonderformen | Anlage 3 |
+| 4. Lehrplan für den Evangelischen Religionsunterricht an berufsbildenden mittleren und höheren Schulen (ausgenommen Fachschulen für pädagogische Assistenzberufe und Bildungsanstalten für Elementarpädagogik), einschließlich deren Sonderformen sowie an der Polytechnischen Schule und an Berufsschulen | Anlage 4 |
+| 5. Lehrplan für den Evangelischen Religionsunterricht an der Fachschule für Pädagogische Assistenzberufe sowie an Bildungsanstalten für Elementarpädagogik einschließlich deren Sonderformen | Anlage 5 |
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40219797","since":"2019-12-11"} -->
+
+§ 2. Diese Bekanntmachung tritt
+- 1. die Anlage 1 betreffend hinsichtlich der 1. Klasse mit 1. September 2020 und hinsichtlich der weiteren Klassen jeweils mit Wirksamkeit vom 1. September der Folgejahre klassenweise aufsteigend an die Stelle der Bekanntmachung BGBl. II Nr. 255/2010.
+- 2. die Anlage 2 betreffend hinsichtlich der 1. Klasse mit 1. September 2020 und hinsichtlich der weiteren Klassen jeweils mit Wirksamkeit vom 1. September der Folgejahre klassenweise aufsteigend an die Stelle der Bekanntmachungen BGBl. II Nr. 201/2002 und BGBl. II Nr. 255/2010 sowie hinsichtlich des Berufsvorbereitungslehrganges mit Wirksamkeit vom 1. September 2020 an die Stelle der Bekanntmachung BGBl. II Nr. 479/2001.
+- 3. die Anlage 3 betreffend hinsichtlich der 5. Klasse mit 1. September 2020 und hinsichtlich der weiteren Klassen jeweils mit Wirksamkeit vom 1. September der Folgejahre klassenweise aufsteigend bzw. für die in Semester gegliederte Sonderformen der allgemeinbildenden höheren Schule hinsichtlich des 1. Semesters mit 1. September 2020, hinsichtlich des 2. Semesters mit 1. Februar 2021 und hinsichtlich der weiteren Semester jeweils mit 1. September bzw. 1. Februar der Folgejahre semesterweise aufsteigend an die Stelle der Bekanntmachung BGBl. II Nr. 279/2016.
+- 4. die Anlage 4 betreffend hinsichtlich des I. Jahrganges bzw. der 1. Klasse mit 1. September 2020 und hinsichtlich der weiteren Jahrgänge bzw. Klassen jeweils mit Wirksamkeit vom 1. September der Folgejahre jahrgangs- bzw. klassenweise aufsteigend bzw. für die in Semester gegliederte Sonderformen hinsichtlich des 1. Semesters mit 1. September 2020, hinsichtlich des 2. Semesters mit 1. Februar 2021 und hinsichtlich der weiteren Semester jeweils mit 1. September bzw. 1. Februar der Folgejahre semesterweise aufsteigend an die Stelle der Bekanntmachungen BGBl. Nr. 355/1985, BGBl. II Nr. 236/1997 und BGBl. II Nr. 130/2009.
+- 5. die Anlage 5 betreffend hinsichtlich des I. Jahrganges bzw. der 1. Klasse mit 1. September 2020 und hinsichtlich der weiteren Jahrgänge bzw. Klassen jeweils mit Wirksamkeit vom 1. September der Folgejahre jahrgangs- bzw. klassenweise aufsteigend bzw. für die in Semester gegliederte Sonderformen hinsichtlich des 1. Semesters mit 1. September 2020, hinsichtlich des 2. Semesters mit 1. Februar 2021 und hinsichtlich der weiteren Semester jeweils mit 1. September bzw. 1. Februar der Folgejahre semesterweise aufsteigend an die Stelle der Bekanntmachungen BGBl. Nr. 906/1994, BGBl. II Nr. 327/2004 und BGBl. II Nr. 130/2009.
