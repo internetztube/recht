@@ -70,7 +70,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 Die in Anlage 1 unter Abschnitt VI enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. I Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 36/2012 (Anm.: richtig: BGBl. I Nr. 36/2012), bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40217065","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40219814","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage 1**
 **ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN, DIDAKTISCHE GRUNDSÄTZE UND BILDUNGS- UND LEHRAUFGABE SOWIE LEHRSTOFF DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE AN DEN TECHNISCHEN, GEWERBLICHEN UND KUNSTGEWERBLICHEN FACHSCHULEN**
@@ -165,7 +165,7 @@ Durch schulautonome Lehrplanbestimmungen können unter Beachtung der Bildungs- u
 Ferner können durch schulautonome Lehrplanbestimmungen Freigegenstände und Unverbindliche Übungen, ein Förderunterricht sowie ein geändertes Stundenausmaß in den, im Lehrplan vorgesehenen Freigegenständen, Unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden.
 **Bestimmungen über Ausbildungsschwerpunkte und schulautonome Vertiefungen:**
 Die Führung eines Ausbildungsschwerpunktes ist in der Bezeichnung des Lehrplans sichtbar zu machen, indem der Bezeichnung der Fachrichtung der Zusatz „Ausbildungsschwerpunkt …“ (mit der festgelegten Bezeichnung) angefügt wird.
-Durch schulautonome Beschlussfassung können weitere Pflichtgegenstände im Ausmaß der im Lehrplan als Ausbildungsschwerpunkt festgelegten Semesterwochenstunden als schulautonome Vertiefung festgelegt werden, wenn das zur Erreichung einer Ausbildung in einem Gewerbe auf technischem, gewerblichem oder kunstgewerblichem Gebiet erforderlich ist. Die Führung einer schulautonomen Vertiefung ist in der Bezeichnung des Lehrplans sichtbar zu machen, indem der Bezeichnung des Lehrplans der Zusatz „…- schulautonome Vertiefung …“ (mit der festgelegten Bezeichnung) angefügt wird. Die Bezeichnung der schulautonomen Vertiefung hat jedenfalls abweichend von der Bezeichnung eines anderen verlautbarten Lehrplanes zu erfolgen.
+Durch schulautonome Beschlussfassung können weitere Pflichtgegenstände im Ausmaß der im Lehrplan als Ausbildungsschwerpunkt festgelegten Semesterwochenstunden als schulautonome Vertiefung festgelegt werden, wenn das zur Erreichung einer Ausbildung in einem Gewerbe auf technischem, gewerblichem oder kunstgewerblichem Gebiet erforderlich ist. Die Führung einer schulautonomen Vertiefung ist in der Bezeichnung des Lehrplans sichtbar zu machen, indem der Bezeichnung des Lehrplans der Zusatz „…– schulautonome Vertiefung …“ (mit der festgelegten Bezeichnung) angefügt wird. Die Bezeichnung der schulautonomen Vertiefung hat jedenfalls abweichend von der Bezeichnung eines anderen verlautbarten Lehrplanes zu erfolgen.
 **Bestimmungen bezüglich integriertes Fremdsprachenlernen (Content and Language Integrated Learning – CLIL):**
 Als fremdsprachlicher Schwerpunkt können in einzelnen Pflichtgegenständen (vorzugsweise in fachtheoretischen Pflichtgegenständen, aber auch in allgemein bildenden und fachpraktischen Pflichtgegenständen, ausgenommen jedoch die Pflichtgegenstände „Religion“, „Deutsch und Kommunikation“ und „Englisch“) ab der 2. Klasse bis zu 36 Unterrichtsstunden pro Klasse in Abstimmung mit dem Pflichtgegenstand „Englisch“ in englischer Sprache unterrichtet werden. Die Festlegung der Pflichtgegenstände und des Stundenausmaßes in den einzelnen Pflichtgegenständen und Klassen hat durch schulautonome Lehrplanbestimmungen zu erfolgen. Unberührt bleibt die Möglichkeit der Anordnung einer lebenden Fremdsprache als Unterrichtssprache gemäß § 16 Abs. 3 des Schulunterrichtsgesetzes.
 **Richtlinien für die Bildungs- und Lehraufgabe sowie die didaktischen Grundsätze:**
@@ -254,7 +254,7 @@ Ein weiteres Unterrichtsprinzip stellt die Entwicklung der sozialen Kompetenzen 
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009 in der geltenden Fassung.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 592/1986.
 d) Islamischer Religionsunterricht
