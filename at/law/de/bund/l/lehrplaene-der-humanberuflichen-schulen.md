@@ -77,7 +77,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 Die in den Anlagen A1 bis A11, B1 bis B5, C1 bis C6, D1 und D2, E1 sowie F1 jeweils unter Abschnitt V enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht.
 
 ## Anl. 1/1
-<!-- {"label":"Anl. 1/1","id":"NOR40217001","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/1","id":"NOR40219818","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A1**
 **EINJÄHRIGE FACHSCHULE FÜR WIRTSCHAFTLICHE BERUFE**
@@ -277,7 +277,7 @@ Lehrstoffinhalte eines Unterrichtsgegenstandes sind durch jene Lehrenden zu unte
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -808,7 +808,7 @@ Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufg
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/10
-<!-- {"label":"Anl. 1/10","id":"NOR40217010","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/10","id":"NOR40219819","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A10**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE FACHRICHTUNG „UMWELT UND WIRTSCHAFT“**
@@ -1233,7 +1233,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -4542,7 +4542,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/11
-<!-- {"label":"Anl. 1/11","id":"NOR40217011","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/11","id":"NOR40219820","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A11**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE – FACHRICHTUNG „KULTUR- UND KONGRESSMANAGEMENT“**
@@ -5025,7 +5025,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -7443,7 +7443,7 @@ Die Schülerinnen und Schüler können
 - – mit Variablen und mit Termen (Klammerterme, Binome, Brüche und Potenzen mit ganzzahligen Exponenten) ohne Technologieeinsatz operieren;
 - – die Regeln zum Auflösen von Klammern beschreiben;
 - – folgende binomische Formeln (a
-/Dokumente/Bundesnormen/NOR40217011/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40219820/hauptdokument.img1is.png
   b)² und a² – b² anwenden und damit Terme auflösen bzw. Terme faktorisieren;
 - – die Rechengesetze für das Rechnen mit Potenzen mit ganzzahligen Hochzahlen nennen;
 - – diese Rechengesetze argumentieren, sie in geeigneten Aufgaben anwenden und die Ergebnisse interpretieren und kommunizieren;
@@ -8182,7 +8182,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/12
-<!-- {"label":"Anl. 1/12","id":"NOR40186592","since":"2016-09-01","amended_by":"BGBl. II Nr. 239/2016"} -->
+<!-- {"label":"Anl. 1/12","id":"NOR40219816","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A12**
 **KOLLEG FÜR WIRTSCHAFTLICHE BERUFE**
@@ -8294,12 +8294,12 @@ Phonologische Kompetenz
 Die Studierenden zeigen eine gut verständliche Aussprache, auch wenn ein fremder Akzent teilweise offensichtlich ist und manchmal etwas falsch ausgesprochen wird; eine sprachentypische Intonation ist erkennbar.
 Orthographische Kompetenz
 Die Studierenden zeigen eine Rechtschreibung und Zeichensetzung die sprachenspezifisch soweit korrekt ist, dass die Schreibintention klar erkennbar bleibt.
-2. Soziolinguistische Kompetenzen:
+- 2. Soziolinguistische Kompetenzen:
 Die Studierenden
 - – können ein breites Spektrum von Sprachfunktionen realisieren und auf sie reagieren, indem sie die dafür gebräuchlichsten Redemittel benutzen und dabei zwischen formellem und informellem Register unterscheiden;
 - – sind sich der wichtigsten Höflichkeitskonventionen bewusst und handeln entsprechend;
 - – sind sich der wichtigsten Unterschiede zwischen den Sitten und Gebräuchen, den Einstellungen, Werten und Überzeugungen in der betreffenden Gesellschaft und ihrer eigenen bewusst und achten auf entsprechende Signale.
-3. Pragmatische Kompetenzen:
+- 3. Pragmatische Kompetenzen:
 Die Studierenden verfügen über angemessene sprachliche Mittel, um
 - – einfache Gespräche auf natürliche Art zu beginnen, mit Unterstützung des Kommunikationspartners in Gang zu halten und zu beenden;
 - – das Wort zu ergreifen, wenn eine Situation im alltäglichen oder beruflichen Bereich es dringend erfordert;
@@ -8340,15 +8340,15 @@ Die Dauer der Schularbeiten ist durch den Schulgemeinschaftsausschuss innerhalb 
 **Schulautonome Abweichungen von der Stundentafel:**
 Die Gesamtwochenstunden im Pflichtgegenstand „Unternehmens- und Dienstleistungsmanagement“ können schulautonom im Ausmaß von mindestens 4 bis maximal 24 Semesterwochenstunden festgelegt werden. Die Bildungs- und Lehraufgabe sowie der Lehrstoff sind an das schulautonom festgelegte Stundenausmaß anzupassen.
 Die daraus gegebenenfalls frei werdenden Wochenstunden (max. 20 Semesterwochenstunden) sind nach Maßgabe folgender Bestimmungen zu verteilen:
-1. Schulautonome Vertiefung:
+- 1. Schulautonome Vertiefung:
 Es muss entweder
   - – innerhalb eines Clusters ein neuer Pflichtgegenstand mit mindestens 6 Semesterwochenstunden eingeführt werden oder
   - – das Wochenstundenausmaß der Pflichtgegenstände innerhalb eines Clusters um mindestens 6 Semesterwochenstunden erhöht werden.
-2. Darüber hinaus kann mit den allenfalls verbleibenden schulautonomen Wochenstunden das Wochenstundenausmaß anderer Pflichtgegenstände erhöht werden.
-3. Im Rahmen der schulautonomen Abweichungen bestehen darüber hinaus ab dem 3. Semester folgende Bestimmungen zur Gestaltung von Wahlpflichtbereichen für die Studierenden (Studierenden-Autonomie). Dabei sind jedenfalls die geltenden Eröffnungs- und Teilungszahlen und die Möglichkeit einer übergreifenden Führung in Paralleljahrgängen zu berücksichtigen:
+- 2. Darüber hinaus kann mit den allenfalls verbleibenden schulautonomen Wochenstunden das Wochenstundenausmaß anderer Pflichtgegenstände erhöht werden.
+- 3. Im Rahmen der schulautonomen Abweichungen bestehen darüber hinaus ab dem 3. Semester folgende Bestimmungen zur Gestaltung von Wahlpflichtbereichen für die Studierenden (Studierenden-Autonomie). Dabei sind jedenfalls die geltenden Eröffnungs- und Teilungszahlen und die Möglichkeit einer übergreifenden Führung in Paralleljahrgängen zu berücksichtigen:
   - (1) Von den nach Z 1 verwendeten Wochenstunden können maximal 3 Wochenstunden zum Angebot eines Wahlpflichtbereiches mit 2 Wahlmöglichkeiten herangezogen werden, und/oder
   - (2) Von den nach Z 2 verwendeten Wochenstunden können bis zu 3 Wochenstunden – maximal jedoch das Wochenstundenausmaß der vorgenommenen Erhöhung – zum Angebot eines Wahlpflichtbereiches mit 2 inhaltlichen Wahlmöglichkeiten verwendet werden;
-4. Lebende Fremdsprachen
+- 4. Lebende Fremdsprachen
 Der Schulstandort hat das Angebot der zur Wahl stehenden Fremdsprachen unter Bedachtnahme auf die zur Verfügung stehenden Ressourcen und Gegebenheiten festzulegen.
 Folgende Bedingungen sind dabei zu beachten:
 Es können bis zu drei lebende Fremdsprachen geführt werden, wobei
@@ -8485,7 +8485,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 416/1989 in der jeweils geltenden Fassung.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009 in der jeweils geltenden Fassung.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -9975,7 +9975,7 @@ Die von einem Leistungsabfall betroffenen Studierenden sollen jene Kompetenzen e
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 1/13
-<!-- {"label":"Anl. 1/13","id":"NOR40186593","since":"2016-09-01","amended_by":"BGBl. II Nr. 239/2016"} -->
+<!-- {"label":"Anl. 1/13","id":"NOR40219817","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A13**
 **KOLLEG FÜR WIRTSCHAFTLICHE BERUFE**
@@ -10196,7 +10196,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 416/1989 in der jeweils geltenden Fassung.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009 in der jeweils geltenden Fassung.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -11386,7 +11386,7 @@ Die von einem Leistungsabfall betroffenen Studierenden sollen jene Kompetenzen e
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 1/2
-<!-- {"label":"Anl. 1/2","id":"NOR40217002","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/2","id":"NOR40219821","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A2**
 **ZWEIJÄHRIGE FACHSCHULE FÜR WIRTSCHAFTLICHE BERUFE**
@@ -11600,7 +11600,7 @@ Lehrstoffinhalte eines Unterrichtsgegenstandes sind durch jene Lehrenden zu unte
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -12275,7 +12275,7 @@ Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufg
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/3
-<!-- {"label":"Anl. 1/3","id":"NOR40217003","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/3","id":"NOR40219822","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A3**
 **DREIJÄHRIGE FACHSCHULE FÜR WIRTSCHAFTLICHE BERUFE**
@@ -12600,7 +12600,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -14165,7 +14165,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/4
-<!-- {"label":"Anl. 1/4","id":"NOR40217004","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/4","id":"NOR40219823","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A4**
 **DREIJÄHRIGE FACHSCHULE FÜR WIRTSCHAFTLICHE BERUFE FÜR HÖRBEEINTRÄCHTIGTE**
@@ -14437,7 +14437,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -15930,7 +15930,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/5
-<!-- {"label":"Anl. 1/5","id":"NOR40217005","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/5","id":"NOR40219824","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A5**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE**
@@ -16361,7 +16361,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -19751,8 +19751,9 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/6
-<!-- {"label":"Anl. 1/6","id":"NOR40217006","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/6","id":"NOR40219825","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
+**Anlage A6**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE – AUFBAULEHRGANG**
 **I. STUNDENTAFEL1**
 (Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
@@ -20143,7 +20144,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -22642,7 +22643,7 @@ Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufg
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/7
-<!-- {"label":"Anl. 1/7","id":"NOR40217007","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/7","id":"NOR40219826","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A7**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE – AUFBAULEHRGANG FÜR HÖRBEEINTRÄCHTIGTE**
@@ -23020,7 +23021,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -25231,7 +25232,7 @@ Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufg
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/8
-<!-- {"label":"Anl. 1/8","id":"NOR40217008","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/8","id":"NOR40219827","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A8**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE – FACHRICHTUNG „KOMMUNIKATIONS- UND MEDIENDESIGN“**
@@ -25657,7 +25658,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -27799,7 +27800,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/9
-<!-- {"label":"Anl. 1/9","id":"NOR40217009","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 1/9","id":"NOR40219828","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage A9**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE - FACHRICHTUNG „SOZIALMANAGEMENT“**
@@ -28235,7 +28236,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -29914,7 +29915,7 @@ Die Schülerinnen und Schüler können
 - – mit Variablen und mit Termen (Klammerterme, Binome, Brüche und Potenzen mit ganzzahligen Exponenten) ohne Technologieeinsatz operieren;
 - – die Regeln zum Auflösen von Klammern beschreiben;
 - – folgende binomische Formeln (a
-/Dokumente/Bundesnormen/NOR40217009/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40219828/hauptdokument.img1is.png
   b)² und a² – b² anwenden und damit Terme auflösen bzw. Terme faktorisieren;
 - – die Rechengesetze für das Rechnen mit Potenzen mit ganzzahligen Hochzahlen nennen;
 - – diese Rechengesetze argumentieren, sie in geeigneten Aufgaben anwenden und die Ergebnisse interpretieren und kommunizieren;
@@ -31204,7 +31205,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt E anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/1
-<!-- {"label":"Anl. 2/1","id":"NOR40217012","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 2/1","id":"NOR40219830","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage B1**
 **HOTELFACHSCHULE**
@@ -31525,7 +31526,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -32824,7 +32825,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/2
-<!-- {"label":"Anl. 2/2","id":"NOR40217013","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 2/2","id":"NOR40219831","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage B2**
 **TOURISMUSFACHSCHULE**
@@ -33177,7 +33178,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -34462,7 +34463,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/3
-<!-- {"label":"Anl. 2/3","id":"NOR40217014","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 2/3","id":"NOR40219832","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage B3**
 **HÖHERE LEHRANSTALT FÜR TOURISMUS**
@@ -34878,7 +34879,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -36225,9 +36226,9 @@ Die Schülerinnen und Schüler können
 - – mit Variablen und mit Termen (Klammerterme, Binome, Brüche und Potenzen mit ganzzahligen Exponenten) ohne Technologieeinsatz operieren;
 - – nach den Regeln Klammern auflösen;
 - – folgende binomische Formeln
-/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40219832/hauptdokument.img1is.png
   und
-/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img2is.png
+/Dokumente/Bundesnormen/NOR40219832/hauptdokument.img2is.png
   anwenden und damit Terme auflösen bzw. faktorisieren Terme;
 - – die Rechengesetze für das Rechnen mit Potenzen mit ganzzahligen Hochzahlen und diese anwenden;
 - – diese Rechengesetze argumentieren und in geeigneten Aufgaben anwenden sowie die Ergebnisse interpretieren und kommunizieren;
@@ -36322,14 +36323,14 @@ Die Schülerinnen und Schüler
 - – können einen Produktionsprozess ausgehend von Rohstoffen bis zu den Endprodukten grafisch darstellen sowie zugehörige Berechnungen mit Matrizen beschreiben und durchführen;
 - – können die Begriffe natürlicher und dekadischer Logarithmus als Urheberfunktion der Exponentialfunktion erklären;
 - – können die Rechengesetze für Logarithmen (
-/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img3is.png
+/Dokumente/Bundesnormen/NOR40219832/hauptdokument.img3is.png
   ,
-/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img4is.png
+/Dokumente/Bundesnormen/NOR40219832/hauptdokument.img4is.png
   ,
-/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img5is.png
+/Dokumente/Bundesnormen/NOR40219832/hauptdokument.img5is.png
   ) beschreiben und diese in Grundaufgaben anwenden;
 - – können Gleichungen vom Typ
-/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img6is.png
+/Dokumente/Bundesnormen/NOR40219832/hauptdokument.img6is.png
   mit Hilfe des Logarithmus lösen.
 Funktionale Zusammenhänge:
 Die Schülerinnen und Schüler
@@ -36344,7 +36345,7 @@ Matrizenrechnung.
 Anwendung der Matrizen auf einen Produktionsprozess.
 Rechengesetze für Logarithmen.
 Exponentialgleichungen vom Typ
-/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img7is.png
+/Dokumente/Bundesnormen/NOR40219832/hauptdokument.img7is.png
 (a und b sind positive reelle Zahlen).
 Funktionale Zusammenhänge:
 Eigenschaften der Exponentialfunktionen.
@@ -37680,7 +37681,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/4
-<!-- {"label":"Anl. 2/4","id":"NOR40217015","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 2/4","id":"NOR40219833","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage B4**
 **HÖHERE LEHRANSTALT FÜR TOURISMUS – AUFBAULEHRGANG**
@@ -38064,7 +38065,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -40061,7 +40062,7 @@ Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufg
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/5
-<!-- {"label":"Anl. 2/5","id":"NOR40186586","since":"2016-09-01","amended_by":"BGBl. II Nr. 239/2016"} -->
+<!-- {"label":"Anl. 2/5","id":"NOR40219829","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage B5**
 **KOLLEG FÜR TOURISMUS**
@@ -40369,7 +40370,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 416/1989 in der jeweils geltenden Fassung.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -41850,7 +41851,7 @@ Die von einem Leistungsabfall betroffenen Studierenden sollen jene Kompetenzen e
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 3/1
-<!-- {"label":"Anl. 3/1","id":"NOR40217016","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 3/1","id":"NOR40219837","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage C1**
 **FACHSCHULE FÜR MODE**
@@ -42152,7 +42153,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -43612,7 +43613,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3/2
-<!-- {"label":"Anl. 3/2","id":"NOR40217017","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 3/2","id":"NOR40219838","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage C2**
 **HÖHERE LEHRANSTALT FÜR MODE**
@@ -44054,7 +44055,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -45105,7 +45106,7 @@ Die Schülerinnen und Schüler können
 - – mit Variablen und mit Termen (Klammerterme, Binome, Brüche und Potenzen mit ganzzahligen Exponenten) ohne Technologieeinsatz operieren;
 - – die Regeln zum Auflösen von Klammern beschreiben;
 - – folgende binomische Formeln (a
-/Dokumente/Bundesnormen/NOR40217017/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40219838/hauptdokument.img1is.png
   b)² und a² – b² anwenden und damit Terme auflösen bzw. Terme faktorisieren;
 - – die Rechengesetze für das Rechnen mit Potenzen mit ganzzahligen Hochzahlen nennen;
 - – diese Rechengesetze argumentieren, sie in geeigneten Aufgaben anwenden und die Ergebnisse interpretieren und kommunizieren;
@@ -47118,7 +47119,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3/3
-<!-- {"label":"Anl. 3/3","id":"NOR40217018","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 3/3","id":"NOR40219839","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage C3**
 **HÖHERE LEHRANSTALT FÜR MODE – AUFBAULEHRGANG**
@@ -47490,7 +47491,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -49654,7 +49655,7 @@ Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufg
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3/4
-<!-- {"label":"Anl. 3/4","id":"NOR40217019","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 3/4","id":"NOR40219840","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage C4**
 **HÖHERE LEHRANSTALT FÜR MODEDESIGN UND PRODUKTGESTALTUNG**
@@ -50092,7 +50093,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der jeweils geltenden Fassung.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009 in der jeweils geltenden Fassung.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -51104,7 +51105,7 @@ Die Schülerinnen und Schüler können
 - – mit Variablen und mit Termen (Klammerterme, Binome, Brüche und Potenzen mit ganzzahligen Exponenten) ohne Technologieeinsatz operieren;
 - – die Regeln zum Auflösen von Klammern beschreiben;
 - – folgende binomische Formeln (a
-/Dokumente/Bundesnormen/NOR40217019/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40219840/hauptdokument.img1is.png
   b)² und a² – b² anwenden und damit Terme auflösen bzw. Terme faktorisieren;
 - – die Rechengesetze für das Rechnen mit Potenzen mit ganzzahligen Hochzahlen nennen;
 - – diese Rechengesetze argumentieren, sie in geeigneten Aufgaben anwenden und die Ergebnisse interpretieren und kommunizieren;
@@ -54214,7 +54215,7 @@ Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufg
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3/5
-<!-- {"label":"Anl. 3/5","id":"NOR40186587","since":"2016-09-01","amended_by":"BGBl. II Nr. 239/2016"} -->
+<!-- {"label":"Anl. 3/5","id":"NOR40219834","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage C5**
 **KOLLEG FÜR MODE FACHRICHTUNG MODEMANAGEMENT UND DESIGN**
@@ -54418,7 +54419,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 416/1989 in der jeweils geltenden Fassung.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -55137,7 +55138,7 @@ Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 3/6
-<!-- {"label":"Anl. 3/6","id":"NOR40186588","since":"2016-09-01","amended_by":"BGBl. II Nr. 239/2016"} -->
+<!-- {"label":"Anl. 3/6","id":"NOR40219835","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage C6**
 **KOLLEG FÜR MODE FACHRICHTUNG MODEDESIGN DAMEN/ FACHRICHTUNG MODEDESIGN HERREN**
@@ -55334,7 +55335,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 416/1989 in der jeweils geltenden Fassung.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -56156,7 +56157,7 @@ Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 3/7
-<!-- {"label":"Anl. 3/7","id":"NOR40186589","since":"2016-09-01","amended_by":"BGBl. II Nr. 239/2016"} -->
+<!-- {"label":"Anl. 3/7","id":"NOR40219836","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage C7**
 **KOLLEG FÜR MODE FACHRICHTUNG MODE – DESIGN TEXTIL**
@@ -56330,7 +56331,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 416/1989 in der jeweils geltenden Fassung.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -57120,7 +57121,7 @@ Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 4/1
-<!-- {"label":"Anl. 4/1","id":"NOR40217020","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 4/1","id":"NOR40219842","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage D1**
 **HÖHERE LEHRANSTALT FÜR KUNST UND GESTALTUNG**
@@ -57558,7 +57559,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -60433,7 +60434,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 4/2
-<!-- {"label":"Anl. 4/2","id":"NOR40186590","since":"2016-09-01","amended_by":"BGBl. II Nr. 239/2016"} -->
+<!-- {"label":"Anl. 4/2","id":"NOR40219841","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage D2**
 **KOLLEG FÜR KUNST UND GESTALTUNG SCHWERPUNKT „SCHMUCK – DESIGN“**
@@ -60698,7 +60699,7 @@ Lehrstoffinhalte eines Unterrichtsgegenstandes sind durch jene Lehrenden zu unte
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 416/1989 in der jeweils geltenden Fassung.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -61576,7 +61577,7 @@ Die von einem Leistungsabfall betroffenen Studierenden sollen jene Kompetenzen e
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 5/1
-<!-- {"label":"Anl. 5/1","id":"NOR40217021","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 5/1","id":"NOR40219843","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage E1**
 **FACHSCHULE FÜR SOZIALBERUFE**
@@ -61850,7 +61851,7 @@ Die Lernenden sind vor dem Beginn des Praktikums über ihre Rechte und Pflichten
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
@@ -63416,7 +63417,7 @@ Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 6/1
-<!-- {"label":"Anl. 6/1","id":"NOR40217022","since":"2019-09-01","amended_by":"BGBl. II Nr. 235/2019"} -->
+<!-- {"label":"Anl. 6/1","id":"NOR40219844","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
 
 **Anlage F1**
 **HÖHERE LEHRANSTALT FÜR PRODUKTMANAGEMENT UND PRÄSENTATION**
@@ -63888,7 +63889,7 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
 Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 d) Islamischer Religionsunterricht
