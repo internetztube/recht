@@ -171,6 +171,12 @@ language_status: "official"
 - 5. das Datum der Erbringung des Nachweises der erfolgreichen Unterweisung.
 (3) Die Ausbildungsbestätigung ist von der Person, die festgestellt hat, daß der Nachweis der erfolgreichen Unterweisung erbracht ist, sowie vom Verantwortlichen des ermächtigten Ausbildungsunternehmens zu unterfertigen.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR40219766","since":"2019-12-13","amended_by":"BGBl. II Nr. 398/2019"} -->
+
+**Inkrafttreten**
+§ 16. § 5 Abs. 1 sowie die Anlagen 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 398/2019 treten mit 1. Jänner 2020 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40028343","since":"2002-02-13","amended_by":"BGBl. II Nr. 68/2002"} -->
 
