@@ -77,10 +77,11 @@ language_status: "official"
 § 6. Die nicht den Bestimmungen dieser Verordnung entsprechenden Dienstausweise zur Ausübung der fernmeldebehördlichen Aufsicht verlieren mit Ablauf des 31. Dezember 2015 ihre Gültigkeit.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40175224","since":"2015-10-14"} -->
+<!-- {"label":"§ 7","id":"NOR40219756","since":"2019-12-13","amended_by":"BGBl. II Nr. 398/2019"} -->
 
 **In- und Außerkrafttreten**
 § 7. Mit Inkrafttreten dieser Verordnung tritt die Verordnung über Dienstausweise für Organe der Fernmeldebehörde, BGBl. II Nr. 98/2007, außer Kraft.
+(2) §§ 5 und 6 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 398/2019 treten mit 1. Jänner 2020 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40175225","since":"2015-10-14"} -->
