@@ -135,6 +135,12 @@ language_status: "official"
 **Verlautbarungen**
 § 14. Die in Anlage 4 A zitierten Unterlagen mit technischem Inhalt liegen beim Bundesministerium für Verkehr, Innovation und Technologie, Sektion III, sowie bei den Fernmeldebüros während der Amtsstunden zur Einsicht auf.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR40219762","since":"2019-12-13","amended_by":"BGBl. II Nr. 398/2019"} -->
+
+**Inkrafttreten**
+§ 15. § 14 in der Fassung der Verordnung BGBl. II Nr. 398/2019 tritt mit 1. Jänner 2020 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188113","since":"2016-12-06","amended_by":"BGBl. II Nr. 364/2016"} -->
 
