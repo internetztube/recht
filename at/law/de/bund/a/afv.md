@@ -511,6 +511,12 @@ Fernsteuer-Empfänger: Frequenz
 **Außerkrafttreten**
 § 48. Die Aussendungen auf Frequenzen über 275,000 GHz betreffende Zeile in Anlage 2 tritt mit 31. Dezember 2011 außer Kraft.
 
+## § 49
+<!-- {"label":"§ 49","id":"NOR40219780","since":"2019-12-13","amended_by":"BGBl. II Nr. 398/2019"} -->
+
+**Inkrafttreten**
+§ 49. § 28 Abs. 1 erster Satz sowie die Anlagen 1 und 4 in der Fassung der Verordnung BGBl. II Nr. 398/2019 treten mit 1. Jänner 2020 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40102484","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
 
