@@ -294,11 +294,12 @@ gelten um 6 dB höhere Werte als die gemäß Abs. 3 ermittelten.
 § 17. Verweisungen in dieser Verordnung auf andere Verordnungen sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40135543","since":"2012-01-12"} -->
+<!-- {"label":"§ 18","id":"NOR40219759","since":"2019-12-13","amended_by":"BGBl. II Nr. 398/2019"} -->
 
 **In-Kraft-Treten**
 § 18. (1) Mit dem In-Kraft-Treten dieser Verordnung tritt die Betriebsfunkverordnung, BGBl. Nr. 264/2004 (Anm.: richtig: BGBl. II Nr. 264/2004), außer Kraft.
 (2) Eine Notifizierung gemäß der Richtlinie 98/94/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21. Juli 1998, S 37, geändert durch die Richtlinie 98/48/EG, ABl. Nr. L 217 vom 5. August 1998, S 18, erfolgte unter der Zahl 2011/151/A.
+(3) § 16 in der Fassung der Verordnung BGBl. II Nr. 398/2019 tritt mit 1. Jänner 2020 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40135545","since":"2012-01-12"} -->
