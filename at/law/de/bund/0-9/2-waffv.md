@@ -158,22 +158,23 @@ language_status: "official"
 (7) § 10 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 294/2019 tritt mit Ablauf des Tages der Kundmachung in Kraft. Die Anlagen 1 bis 3 in der Fassung der Verordnung BGBl. II Nr. 294/2019 treten mit dem in § 62 Abs. 21 WaffG festgelegten Zeitpunkt in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40142347","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40218610","since":"2019-12-14","amended_by":"BGBl. II Nr. 294/2019"} -->
 
 **Anlage 1**
-/Dokumente/Bundesnormen/NOR40142347/image001.png
+/Dokumente/Bundesnormen/NOR40218610/hauptdokument.img1is.png
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40142348","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+<!-- {"label":"Anl. 2","id":"NOR40218611","since":"2019-12-14","amended_by":"BGBl. II Nr. 294/2019"} -->
 
 **Anlage 2**
-/Dokumente/Bundesnormen/NOR40142348/image001.png
+/Dokumente/Bundesnormen/NOR40218611/hauptdokument.img1is.png
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40163180","since":"2014-07-01","amended_by":"BGBl. II Nr. 166/2014"} -->
+<!-- {"label":"Anl. 3","id":"NOR40218612","since":"2019-12-14","amended_by":"BGBl. II Nr. 294/2019"} -->
 
 **Anlage 3**
-(Anm.: Anlage 3 – Europäischer Feuerwaffenpass – als PDF dokumentiert)
+/Dokumente/Bundesnormen/NOR40218612/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40218612/hauptdokument.img2is.png
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40142350","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
