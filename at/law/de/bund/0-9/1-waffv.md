@@ -67,11 +67,17 @@ Verwendung finden. Im Falle der Anwendung des NEO-FFI oder des B5PO sind diese j
 **Sonstige verbotene Munition**
 § 6. Die Einfuhr und die entgeltliche Überlassung von Geschossen und Patronen mit Geschossen, die Explosivstoff oder andere chemische Wirkstoffe (ausgenommen Leuchtsätze) enthalten, sind verboten.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40218362","since":"2019-12-14","amended_by":"BGBl. II Nr. 294/2019"} -->
+
+**Schreckschusswaffen**
+§ 6a. Schreckschusswaffen gemäß § 3b Abs. 1 WaffG haben den im Anhang der Durchführungsrichtlinie (EU) 2019/69 zur Festlegung technischer Spezifikationen für Schreckschuss- und Signalwaffen gemäß der Richtlinie 91/477/EWG über die Kontrolle des Erwerbs und des Besitzes von Waffen, ABl. Nr. L 15 vom 17.01.2019 S. 22, angeführten technischen Spezifikationen zu entsprechen.
+
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12066150","since":"1997-08-30","amended_by":"BGBl. II Nr. 244/1997"} -->
+<!-- {"label":"§ 7","id":"NOR40218360","since":"2019-12-14","amended_by":"BGBl. II Nr. 294/2019"} -->
 
 **Ausnahmen von der vorherigen Einwilligung**
-§ 7. Für das Verbringen von Schußwaffen (§ 37 WaffG) der Kategorien B, C und D sowie von Munition für diese Schußwaffen aus einem Mitgliedstaat der Europäischen Union in das Bundesgebiet benötigen Gewerbetreibende, die zum Handel mit nichtmilitärischen Schußwaffen berechtigt sind, keine vorherige Einwilligungserklärung der zuständigen Behörde; für andere Menschen gilt dies nur hinsichtlich des Verbringens der in § 45 genannten Schußwaffen sowie der Munition für diese Schußwaffen.
+§ 7. Für das Verbringen von Schußwaffen (§ 37 WaffG) der Kategorie B und C sowie von Munition für diese Schußwaffen aus einem Mitgliedstaat der Europäischen Union in das Bundesgebiet benötigen Gewerbetreibende, die zum Handel mit nichtmilitärischen Schußwaffen berechtigt sind, keine vorherige Einwilligungserklärung der zuständigen Behörde; für andere Menschen gilt dies nur hinsichtlich des Verbringens der in § 45 genannten Schußwaffen sowie der Munition für diese Schußwaffen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40142333","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
