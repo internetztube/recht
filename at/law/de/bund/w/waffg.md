@@ -23,7 +23,7 @@ language_status: "official"
 - 2. bei der Jagd oder beim Schießsport zur Abgabe von Schüssen verwendet zu werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40211231","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40211241","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **Schusswaffen**
 § 2. (1) Schusswaffen sind Waffen, mit denen feste Körper (Geschosse) durch einen Lauf in eine bestimmbare Richtung verschossen werden können; es sind dies Schusswaffen
@@ -39,6 +39,19 @@ language_status: "official"
 **Faustfeuerwaffen**
 § 3. Faustfeuerwaffen sind Schußwaffen, bei denen die Geschosse durch Verbrennung eines Treibmittels ihren Antrieb erhalten und die eine Gesamtlänge von höchstens 60 cm aufweisen.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40211238","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
+
+**Salutwaffen**
+§ 3a. Salutwaffen sind ehemalige Schusswaffen, die zum ausschließlichen Abfeuern von Knallpatronen, Gasen oder Flüssigkeiten umgebaut wurden.
+
+## § 3b
+<!-- {"label":"§ 3b","id":"NOR40211239","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
+
+**Schreckschusswaffen**
+§ 3b. (1) Schreckschusswaffen sind Waffen, die zum ausschließlichen Abfeuern von Knallpatronen, Gasen oder Flüssigkeiten erzeugt wurden.
+(2) Schreckschusswaffen, die am oder nach dem 14. September 2018 in der Europäischen Union hergestellt oder in diese eingeführt werden und nicht dem Durchführungsrechtsakt der Europäischen Union gemäß Art. 10a Abs. 3 der Richtlinie 91/477/EWG über die Kontrolle des Erwerbs und des Besitzes von Waffen, ABl. Nr. L 256 vom 13.09.1991 S. 51, zuletzt geändert durch die Richtlinie (EU) 2017/853, ABl. Nr. L 137 vom 24.05.2017 S. 22, entsprechen, gelten als Schusswaffe der entsprechenden Kategorie.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12066041","since":"1997-07-01"} -->
 
@@ -46,13 +59,16 @@ language_status: "official"
 § 4. Munition ist ein verwendungsfertiges Schießmittel, das seinem Wesen nach für den Gebrauch in Schußwaffen bestimmt ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40140677","since":"2012-10-01","amended_by":"BGBl. I Nr. 63/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40211232","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **Kriegsmaterial**
-§ 5. (1) Kriegsmaterial sind die auf Grund des § 2 des Bundesgesetzes über die Ein-, Aus- und Durchfuhr von Kriegsmaterial, BGBl. Nr. 540/1977, durch Verordnung bestimmten Waffen, Munitions- und Ausrüstungsgegenstände.
+§ 5. (1) Kriegsmaterial im Sinne dieses Bundesgesetzes sind
+- 1. die auf Grund der Verordnung der Bundesregierung vom 22. November 1977 betreffend Kriegsmaterial bestimmten Waffen, Munitions- und Ausrüstungsgegenstände, soweit es sich dabei nicht um halbautomatische Karabiner oder Gewehre handelt, sowie
+- 2. Rahmen und Gehäuse des in Z 1 genannten Kriegsmaterials, sofern sie bei der Schussabgabe gasdruckbelastet sind und es sich nicht um Kriegsmaterial gemäß § 1 Art. I Z 1 lit. b der Verordnung der Bundesregierung vom 22. November 1977 betreffend Kriegsmaterial handelt.
 (2) Abweichend von Abs. 1 sind nicht Kriegsmaterial im Sinne dieses Bundesgesetzes
 - 1. Kartuschen verschossener Munition und
 - 2. Läufe und Verschlüsse gemäß § 1 Art. I Z 1 lit. c der Verordnung betreffend Kriegsmaterial, die jeweils gemäß § 42b deaktiviert worden sind.
+(3) Die Regelungen des Kriegsmaterialgesetzes (KMG), BGBl. Nr. 540/1977, bleiben durch Abs. 1 und 2 unberührt.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40119222","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
@@ -70,7 +86,7 @@ language_status: "official"
 (3) Eine Waffe führt weiters nicht, wer sie in den Fällen einer Schußwaffe ungeladen in einem geschlossenen Behältnis und lediglich zu dem Zweck, sie von einem Ort zu einem anderen zu bringen, bei sich hat (Transport).
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40211233","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40211242","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **Verlässlichkeit**
 § 8. (1) Ein Mensch ist verlässlich, wenn er voraussichtlich mit Waffen sachgemäß umgehen wird und keine Tatsachen die Annahme rechtfertigen, dass er
@@ -111,7 +127,7 @@ language_status: "official"
 § 10. Bei der Anwendung der in diesem Bundesgesetz enthaltenen Ermessensbestimmungen sind private Rechte und Interessen nur insoweit zu berücksichtigen, als dies ohne unverhältnismäßige Beeinträchtigung des öffentlichen Interesses, das an der Abwehr der mit dem Gebrauch von Waffen verbundenen Gefahr besteht, möglich ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40211524","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40211235","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **Jugendliche**
 § 11. (1) Der Besitz von Waffen, Munition und Knallpatronen ist Menschen unter 18 Jahren verboten.
@@ -208,7 +224,7 @@ sicherzustellen. Die Organe haben dem Betroffenen über die Aussprache des vorl�
 § 16b. Schusswaffen und Munition sind sicher zu verwahren. Der Bundesminister für Inneres ist ermächtigt, durch Verordnung nähere Bestimmungen über die Anforderungen an eine sichere Verwahrung zu erlassen, sodass Waffen und Munition in zumutbarer Weise vor unberechtigtem Zugriff geschützt sind.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40211243","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 17","id":"NOR40211252","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **3. Abschnitt**
 **Waffen der Kategorie A (Verbotene Waffen und Kriegsmaterial)**
@@ -287,7 +303,7 @@ kann die Behörde auf Antrag des Arbeitgebers Ausnahmen vom Verbot des Erwerbs u
 - 4. es sich um einen Angehörigen der Justizwache handelt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40211248","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 23","id":"NOR40211253","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **Anzahl der erlaubten Waffen**
 § 23. (1) Im Waffenpaß und in der Waffenbesitzkarte ist die Anzahl der Schusswaffen der Kategorie B, die der Berechtigte besitzen darf, festzusetzen.
@@ -332,7 +348,7 @@ ist verpflichtet, diese Dokumente unverzüglich der Behörde abzuliefern. Die Be
 (2) Über die Ablieferung oder Einziehung solcher Dokumente stellt die Behörde eine Bestätigung aus, die das Dokument hinsichtlich der Berechtigung, Waffen zu besitzen und zu führen, für 14 Tage – gerechnet vom Tag der Anzeige an – ersetzt, im Falle der Einbringung eines Antrages auf Ausstellung eines Ersatzdokumentes jedoch bis zu dessen rechtskräftiger Erledigung.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40211250","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 28","id":"NOR40211254","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **Überlassen von Schusswaffen der Kategorie B**
 § 28. (1) Schusswaffen der Kategorie B dürfen nur dem Inhaber eines entsprechenden Waffenpasses oder einer entsprechenden Waffenbesitzkarte überlassen werden; einem Menschen, der den Mittelpunkt seiner Lebensbeziehungen zwar in der Europäischen Union aber nicht im Bundesgebiet hat, darüber hinaus nur dann, wenn er hierfür die vorherige Einwilligung des Wohnsitzstaates nachzuweisen vermag. Einer solchen Einwilligung bedarf es nicht, wenn der Erwerber dem Veräußerer eine schriftliche, begründete Erklärung übergibt, wonach er diese Waffen nur im Bundesgebiet zu besitzen beabsichtigt.
@@ -350,12 +366,12 @@ ist verpflichtet, diese Dokumente unverzüglich der Behörde abzuliefern. Die Be
 § 29. Werden Schusswaffen der Kategorie B oder Munition für Faustfeuerwaffen unmittelbar in einen anderen Staat verbracht und im Inland nicht ausgehändigt oder der Besitz daran einer Person abgetreten, die diese Gegenstände ohne Waffenpaß oder Waffenbesitzkarte erwerben darf, liegt kein Überlassen im Sinne der §§ 24 und 28 vor.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40119238","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 30","id":"NOR40211251","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **5. Abschnitt**
-**Schusswaffen der Kategorien C und D**
 **Schusswaffen der Kategorie C**
-§ 30. Schusswaffen der Kategorie C sind Schusswaffen mit gezogenem Lauf, die weder unter den 3. noch unter den 4. Abschnitt dieses Bundesgesetzes fallen.
+**Definition**
+§ 30. Schusswaffen der Kategorie C sind alle Schusswaffen, die nicht der Kategorie A oder B angehören, sowie alle Schusswaffen, die nach dem 8. April 2016 gemäß der Durchführungsverordnung (EU) 2015/2403 zur Festlegung gemeinsamer Leitlinien über Deaktivierungsstandards und -techniken, die gewährleisten, dass Feuerwaffen bei der Deaktivierung endgültig unbrauchbar gemacht werden, ABl. Nr. L 333 vom 19.12.2015 S. 62, deaktiviert worden sind.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40119240","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
@@ -367,7 +383,7 @@ ist verpflichtet, diese Dokumente unverzüglich der Behörde abzuliefern. Die Be
 (4) Der Bundesminister für Inneres hat die Ermächtigung zur Registrierung gemäß Abs. 1 durch Bescheid zu entziehen, wenn nachträglich Tatsachen bekannt werden oder eintreten, die die Versagung der Ermächtigung rechtfertigen, der Gewerbetreibende trotz Abmahnung Weisungen nicht befolgt oder von seiner Ermächtigung auf andere Weise nicht rechtskonform Gebrauch macht.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40211255","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 33","id":"NOR40211256","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **Registrierungspflicht und Vornahme der Registrierung**
 § 33. (1) Schusswaffen der Kategorien C und D sind beim Erwerb durch Menschen mit Wohnsitz im Bundesgebiet binnen sechs Wochen vom Erwerber (Registrierungspflichtigen) bei einem im Bundesgebiet niedergelassenen, dazu ermächtigten Gewerbetreibenden, der zum Handel mit nichtmilitärischen Schusswaffen berechtigt ist, registrieren zu lassen. Im Falle des Erwerbs durch eine juristische Person mit Sitz im Bundesgebiet ist die Schusswaffe auf den Namen eines waffenrechtlichen Verantwortlichen zu registrieren. Der Gewerbetreibende hat darüber eine Bestätigung (Registrierungsbestätigung) auszustellen und dem Registrierungspflichtigen zu übergeben. Die Registrierungspflicht ist erfüllt, sobald der Registrierungspflichtige die Bestätigung in Händen hat.
@@ -387,15 +403,15 @@ Der Gewerbetreibende hat das Unterlassen der Registrierung dem Betroffenen mitzu
 (11) Nach Maßgabe der technischen Möglichkeiten kann die Waffenregisterbescheinigung auch im Datenfernverkehr aus dem ZWR unter Verwendung der Funktion der Bürgerkarte (§§ 4 ff E-GovG) kostenfrei beantragt und ausgestellt werden.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40189788","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 33a","id":"NOR40211257","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **Register traditioneller Schützenvereinigungen**
-§ 33a. (1) Von der Registrierungspflicht gemäß § 33 sind Schusswaffen traditioneller Schützenvereinigungen der Kategorie C und D ausgenommen, die von diesen in einem elektronischen Register verwaltet werden, wenn die jeweilige Schützenvereinigung dem Bundesminister für Inneres anzeigt, dass sie ein solches Register führt.
+§ 33a. (1) Von der Registrierungspflicht gemäß § 33 sind Schusswaffen traditioneller Schützenvereinigungen der Kategorie C ausgenommen, die von diesen in einem elektronischen Register verwaltet werden, wenn die jeweilige Schützenvereinigung dem Bundesminister für Inneres anzeigt, dass sie ein solches Register führt.
 (2) Im Fall des Abs. 1 hat die traditionelle Schützenvereinigung jede Änderung eines Verantwortlichen (§ 33 Abs. 1) und jeden Erwerb nach Kategorie, Marke, Type, Kaliber und Herstellungsnummer bestimmter Schusswaffen zumindest alle sechs Monate der nach dem Sitz der traditionellen Schützenvereinigung zuständigen Waffenbehörde zur Eintragung in die Zentrale Informationssammlung (§ 55) zu melden.
 (3) Auf Verlangen der Behörde oder eines Organs des öffentlichen Sicherheitsdienstes ist die traditionelle Schützenvereinigung verpflichtet, diesen Zugriff auf den Datenbestand des Registers zu gewähren und einen Ausdruck auszuhändigen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40211258","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 34","id":"NOR40211259","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **Überlassen und Besitz von Schusswaffen der Kategorien C und D**
 § 34. (1) Erfolgt der Erwerb einer Schusswaffe der Kategorie C oder D bei einem einschlägigen Gewerbetreibenden, darf dieser die Waffe nach Abschluss des maßgeblichen Rechtsgeschäfts nur dann sofort überlassen, wenn der Erwerber
@@ -409,7 +425,7 @@ Der Gewerbetreibende hat das Unterlassen der Registrierung dem Betroffenen mitzu
 (6) Wer seinen Besitz an einer Schusswaffe der Kategorie C anders als durch Veräußerung aufgegeben hat, hat dies der Behörde binnen sechs Wochen zu melden und einen Nachweis über den Verbleib dieser Waffe zu erbringen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40211260","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 35","id":"NOR40211261","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **Führen von Schusswaffen der Kategorien C und D**
 § 35. (1) Das Führen von Schusswaffen der Kategorie C oder D ist Menschen mit Wohnsitz im Bundesgebiet nur auf Grund eines hierfür von der Behörde ausgestellten Waffenpasses gestattet.
@@ -422,14 +438,14 @@ dies gilt auch für das Ausrücken zu den hiezu erforderlichen, vorbereitenden �
 (3) Die Behörde hat einen Waffenpaß auszustellen, wenn der Antragsteller verlässlich ist und einen Bedarf (§ 22 Abs. 2) zum Führen solcher Schußwaffen nachweist. Die §§ 25 bis 27 gelten; § 25 Abs. 4 jedoch mit der Maßgabe, daß die Schusswaffen der Kategorie C oder D nach der Entziehung der Bewilligung zum Führen dieser Waffen beim Besitzer verbleiben.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40169889","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
+<!-- {"label":"§ 36","id":"NOR40211499","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **6. Abschnitt**
 **Verkehr mit Schußwaffen innerhalb der Europäischen Union und Einfuhr von Schußwaffen in das Bundesgebiet aus Drittstaaten**
 **Europäischer Feuerwaffenpaß**
 § 36. (1) Der Europäische Feuerwaffenpaß berechtigt Menschen mit Wohnsitz in einem Mitgliedstaat der Europäischen Union zur Mitnahme der darin eingetragenen Schußwaffen in andere Mitgliedstaaten nach Maßgabe des die Richtlinie des Rates vom 18. Juni 1991 über die Kontrolle des Erwerbes und des Besitzes von Waffen (91/477/EWG) jeweils umsetzenden nationalen Rechtes.
 (2) In Österreich wird der Europäische Feuerwaffenpaß auf Antrag Menschen mit Wohnsitz im Bundesgebiet von der Behörde ausgestellt. Seine Geltungsdauer beträgt fünf Jahre und ist einmal um den gleichen Zeitraum verlängerbar.
-(3) Auf Antrag hat die Behörde in den Europäischen Feuerwaffenpaß jene Schußwaffen einzutragen, die der Betroffene besitzen darf. Anlässlich der Eintragung einer noch nicht registrierten Schusswaffe der Kategorie D erfolgt die Registrierung dieser Schusswaffe gemäß § 33 von Amts wegen. Der Europäische Feuerwaffenpaß ist in dem Ausmaß, in dem der Inhaber die eingetragenen Schußwaffen nicht mehr besitzen darf, einzuschränken oder zu entziehen.
+(3) Auf Antrag hat die Behörde in den Europäischen Feuerwaffenpaß jene Schußwaffen einzutragen, die der Betroffene besitzen darf. Anlässlich der Eintragung einer noch nicht registrierten Schusswaffe der Kategorie C erfolgt die Registrierung dieser Schusswaffe gemäß § 33 von Amts wegen. Der Europäische Feuerwaffenpaß ist in dem Ausmaß, in dem der Inhaber die eingetragenen Schußwaffen nicht mehr besitzen darf, einzuschränken oder zu entziehen.
 (4) Die nähere Gestaltung des Europäischen Feuerwaffenpasses wird durch Verordnung des Bundesministers für Inneres bestimmt.
 
 ## § 37
@@ -446,16 +462,16 @@ dies gilt auch für das Ausrücken zu den hiezu erforderlichen, vorbereitenden �
 (8) Die nähere Gestaltung des Erlaubnisscheines gemäß Abs. 1, der Anzeige eines Transportes gemäß Abs. 2 und der Einwilligungserklärung gemäß Abs. 3 wird durch Verordnung des Bundesministers für Inneres bestimmt.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40154793","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 38","id":"NOR40211501","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **Mitbringen von Schußwaffen und Munition**
 § 38. (1) Mitbringen von Schußwaffen und Munition ist deren Verbringen durch persönlichen Transport im Rahmen einer Reise.
 (2) Schußwaffen und Munition für diese dürfen von Menschen mit Wohnsitz in einem anderen Mitgliedstaat der Europäischen Union in das Bundesgebiet mitgebracht werden, sofern diese Waffen in einem dem Betroffenen ausgestellten Europäischen Feuerwaffenpaß eingetragen sind und deren Mitbringen von der nach dem Ort des beabsichtigten Aufenthaltes oder, im Falle der Durchreise, des Grenzübertrittes im Bundesgebiet zuständigen Behörde bewilligt worden ist. Der Antrag kann auch bei der für den Mittelpunkt der Lebensbeziehungen zuständigen österreichischen Vertretungsbehörde eingebracht werden. Die Bewilligung kann für die Dauer von bis zu einem Jahr erteilt werden, wenn keine Tatsachen die Annahme rechtfertigen, daß das Mitbringen der Waffen durch den Feuerwaffenpaßinhaber die öffentliche Ruhe, Ordnung und Sicherheit in Österreich gefährden könnte. Sie ist in den Europäischen Feuerwaffenpaß einzutragen und kann mehrfach um jeweils ein Jahr verlängert werden.
 (3) Einer Bewilligung nach Abs. 2 bedürfen nicht
-- 1. Jäger für bis zu drei Schußwaffen, ausgenommen Faustfeuerwaffen, und dafür bestimmte Munition und
-- 2. Sportschützen für bis zu drei Schußwaffen und dafür bestimmte Munition,
-sofern diese Schußwaffen in einem von deren Wohnsitzstaat ausgestellten Europäischen Feuerwaffenpaß eingetragen sind und der Betroffene als Anlaß seiner Reise je nachdem eine bestimmte Jagd- oder Sportausübung nachweist.
-(4) Wer Schußwaffen und die dafür bestimmte Munition auf Grund eines Europäischen Feuerwaffenpasses mitgebracht hat, muß diesen und in den Fällen des Abs. 3 den Nachweis für den Anlaß der Reise mit sich führen und diese Dokumente den Organen der öffentlichen Aufsicht auf Verlangen zur Überprüfung übergeben.
+- 1. Jäger und Nachsteller historischer Ereignisse für bis zu fünf Schusswaffen der Kategorie B oder C, ausgenommen Faustfeuerwaffen, und dafür bestimmte Munition und
+- 2. Schießsportausübende für bis zu fünf Schusswaffen der Kategorie B oder C sowie für Schusswaffen gemäß § 17 Abs. 1 Z 7 und 8 und dafür bestimmte Munition,
+sofern diese Schusswaffen in einem von deren Wohnsitzstaat ausgestellten Europäischen Feuerwaffenpass eingetragen sind und der Betroffene als Anlass seiner Reise je nachdem eine bestimmte Jagd- oder Sportausübung oder die Teilnahme an historischen Nachstellungen nachweist.
+(4) Wer Schußwaffen und die dafür bestimmte Munition auf Grund eines Europäischen Feuerwaffenpasses mitgebracht hat, muß diesen und – in den Fällen des Abs. 3 – den Nachweis für den Anlaß der Reise mit sich führen und diese Dokumente den Organen der öffentlichen Aufsicht auf Verlangen zur Überprüfung übergeben.
 (5) Ausländischen Staatsoberhäuptern, Regierungsmitgliedern, diesen vergleichbaren Persönlichkeiten und deren Begleitpersonen kann die Grenzübergangsstelle, über die die Einreise erfolgen soll, nach Zustimmung des Bundesministers für Inneres von Amts wegen eine Bewilligung gemäß Abs. 2 erteilen. Im Falle der Einreise über eine Binnengrenze (§ 1 Abs. 9 des Grenzkontrollgesetzes, BGBl. Nr. 435/1996) tritt an die Stelle der Grenzübergangsstelle jene Waffenbehörde, die der Bundesminister für Inneres damit im Einzelfall betraut; sie erteilt die Bewilligung mit Wirksamkeit ab dem Zeitpunkt des Grenzübertrittes.
 
 ## § 39
@@ -507,7 +523,7 @@ vgl. BGBl. I Nr. 90/2026).
 § 41b. Gewerbetreibende gemäß § 47 Abs. 2 haben der nächsten Sicherheitsdienststelle oder Sicherheitsbehörde unverzüglich sämtliche verdächtigen Umstände zu melden, wenn der dringende Verdacht besteht, dass die zu erwerbende Munition im Zuge der Begehung von strafbaren Handlungen verwendet werden könnte.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40211502","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 42","id":"NOR40211770","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **Finden von Waffen oder Kriegsmaterial**
 § 42. (1) Bestimmungen anderer Bundesgesetze über das Finden sind auf das Finden von Waffen oder Kriegsmaterial nur insoweit anzuwenden, als sich aus den nachfolgenden Bestimmungen nichts anderes ergibt.
@@ -552,7 +568,7 @@ vgl. BGBl. I Nr. 90/2026).
 (7) Ermächtigten Gewerbetreibenden gebührt vom Besitzer des gekennzeichneten Gegenstandes für ihre Tätigkeit gemäß Abs. 3 ein angemessenes Entgelt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40211505","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 43","id":"NOR40211771","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **Erbschaft oder Vermächtnis**
 § 43. (1) Befinden sich im Nachlaß eines Verstorbenen Schusswaffen der Kategorie B, Kriegsmaterial oder verbotene Waffen, so hat derjenige, in dessen Obhut sich die Gegenstände im Erbfall befinden, dies unverzüglich der Behörde oder sofern es sich um Kriegsmaterial handelt der nächsten Militär- oder Sicherheitsdienststelle anzuzeigen. Die Behörde hat gegebenenfalls die Sicherstellung oder vorläufige Beschlagnahme dieser Gegenstände zu veranlassen oder die zur sicheren Verwahrung erforderlichen Anordnungen zu treffen.
@@ -633,7 +649,7 @@ zur Beförderung oder Aufbewahrung von Gütern befugt sind.
 Anm. 1: Art. 2 Abs. 2 der Novelle BGBl. I Nr. 97/2018 lautet: „Soweit im Waffengesetz 1996 auf die Wortfolge „Bundesminister für Landesverteidigung und Sport“ Bezug genommen wird, tritt mit Wirkung vom 1. Jänner 2019 an dessen Stelle die Wortfolge „Bundesminister für Landesverteidigung“.“. Diese Anordnung konnte nicht eingearbeitet werden.)
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40211510","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 50","id":"NOR40211520","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **10. Abschnitt**
 **Strafbestimmungen und Durchsuchungsermächtigung**
@@ -652,7 +668,7 @@ ist vom ordentlichen Gericht in den Fällen der Z 2, 3 und 6 mit Freiheitsstrafe
 (4) Gemäß Abs. 3 abgelieferte Waffen oder Gegenstände gelten als verfallen. Sie sind dem Betroffenen jedoch wieder auszufolgen, sofern dieser innerhalb von sechs Monaten die Erlangung der für den Besitz dieser Waffen oder Gegenstände erforderlichen behördlichen Bewilligung nachweist. § 43 Abs. 3 gilt mit der Maßgabe, daß keine Entschädigung gebührt, wenn sie dem zustehen würde, der das tatbestandmäßige Verhalten verwirklicht hat oder an diesem beteiligt war.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40211511","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 51","id":"NOR40211521","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **Verwaltungsübertretungen**
 § 51. (1) Sofern das Verhalten nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen, wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
@@ -701,7 +717,7 @@ Der Versuch ist strafbar.
 (3) Die Bundesrechenzentrums GmbH hat als Auftragsverarbeiterin bei der Führung von Datenverarbeitungen gemäß § 55 gegen Entgelt mitzuwirken. Sie ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40211512","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 55","id":"NOR40211522","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **Zentrale Informationssammlung**
 § 55. (1) Die Waffenbehörden sind als gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 Abs. 1 DSGVO ermächtigt, zur Wahrnehmung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben zum Betroffenen
@@ -728,13 +744,13 @@ zu ermitteln, sofern die jeweiligen Daten zur Aufgabenerfüllung erforderlich si
 (10) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40119261","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 56","id":"NOR40211513","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **Information über das Verbot Waffen zu überlassen**
-§ 56. (1) Nach Abschluss des für den Erwerb einer Schusswaffe der Kategorie C oder D maßgeblichen Rechtsgeschäfts, für das die Wartepflicht gemäß § 34 Abs. 2 gilt, hat – sofern nicht zeitgleich eine Registrierung dieser Waffe vorgenommen wird – der zum Handel damit berechtigte Gewerbetreibende unverzüglich bei der nach dem Ort der Betriebsstätte zuständigen Behörde unter Angabe der Namen, des Geschlechts, des Geburtsdatums sowie des Geburtsortes des Erwerbers anzufragen, ob gegen diesen ein Waffenverbot erlassen worden ist. Die Behörde hat dem Gewerbetreibenden innerhalb der in § 34 Abs. 2 genannten Frist mitzuteilen, ob gegen den Erwerber ein Waffenverbot vorliegt oder nicht; das gegenständliche Rechtsgeschäft wird im Fall des Vorliegens eines Waffenverbots nichtig.
+§ 56. (1) Nach Abschluss des für den Erwerb einer Schusswaffe der Kategorie C maßgeblichen Rechtsgeschäfts, für das die Wartepflicht gemäß § 34 Abs. 2 gilt, hat – sofern nicht zeitgleich eine Registrierung dieser Waffe vorgenommen wird – der zum Handel damit berechtigte Gewerbetreibende unverzüglich bei der nach dem Ort der Betriebsstätte zuständigen Behörde unter Angabe der Namen, des Geschlechts, des Geburtsdatums sowie des Geburtsortes des Erwerbers anzufragen, ob gegen diesen ein Waffenverbot erlassen worden ist. Die Behörde hat dem Gewerbetreibenden innerhalb der in § 34 Abs. 2 genannten Frist mitzuteilen, ob gegen den Erwerber ein Waffenverbot vorliegt oder nicht; das gegenständliche Rechtsgeschäft wird im Fall des Vorliegens eines Waffenverbots nichtig.
 (2) Anfragen gemäß Abs. 1 können auch bei einer dem Gewerbetreibenden von der Behörde bekanntgegebenen Sicherheitsdienststelle ihres Sprengels eingebracht werden.
 (3) Kann die Behörde, ohne Kenntnis des Grunddatensatzes des Betroffenen, auf Grund einer Anfrage gemäß Abs. 1 nicht klären, ob ein Waffenverbot besteht, hat sie dies dem Gewerbetreibenden mitzuteilen. Diesfalls verlängert sich die Frist des § 34 Abs. 2 bis zur Zustimmung zur Überlassung durch die Behörde.
-(4) In den Fällen des Abs. 3 hat der Gewerbetreibende den Betroffenen aufzufordern, entweder ihm zur Weiterleitung an die Behörde oder der Behörde selbst, den ihn betreffenden Grunddatensatz bekannt zu geben. Kommt der Betroffene dieser Aufforderung nicht innerhalb einer Frist von zwei Wochen ab der Aufforderung nach, tritt die Rechtsfolge des Abs. 1 letzter Satz ein.
+(4) In den Fällen des Abs. 3 hat der Gewerbetreibende den Betroffenen aufzufordern, entweder ihm – zur Weiterleitung an die Behörde – oder der Behörde selbst, den ihn betreffenden Grunddatensatz bekannt zu geben. Kommt der Betroffene dieser Aufforderung nicht innerhalb einer Frist von zwei Wochen ab der Aufforderung nach, tritt die Rechtsfolge des Abs. 1 letzter Satz ein.
 (5) Die Behörde darf personenbezogene Daten aus Anfragen gemäß Abs. 1 nur nach dem Datum geordnet aufbewahren. Sie hat diese Unterlagen drei Jahre nach der Anfrage zu vernichten. Dies gilt auch, wenn die Behörde die Aufzeichnungen automationsunterstützt verarbeitet, wobei die Speicherung der Aufbewahrung und die Vernichtung der Löschung gleichzuhalten ist.
 
 ## § 56a
@@ -761,7 +777,7 @@ an zuständige Behörden anderer Mitgliedstaaten der Europäischen Union in Erf�
 (6) Ausnahmebewilligungen gemäß § 11 Abs. 2 des Waffengesetzes 1986 behalten ihre Gültigkeit. Beziehen sich diese Bewilligungen auch auf den Besitz verbotener Waffen, so gilt dies nur bis zum Ablauf eines Jahres nach Inkrafttreten dieses Bundesgesetzes. In diesen Fällen stellt die Behörde auf Antrag eine entsprechende Waffenbesitzkarte aus, wenn nicht wesentliche Änderungen in den Voraussetzungen, die zur Erteilung der Ausnahmebewilligung geführt haben, eingetreten sind. Bis zur Rechtskraft der Entscheidung ist der Betroffene zum Besitz berechtigt.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40211514","since":"2019-01-01","amended_by":"BGBl. I Nr. 97/2018"} -->
+<!-- {"label":"§ 58","id":"NOR40211523","since":"2019-12-14","amended_by":"BGBl. I Nr. 97/2018"} -->
 
 **Übergangsbestimmungen**
 § 58. (1) Der Bundesminister für Inneres legt durch Verordnung den Zeitpunkt fest, ab dem die Registrierungspflicht gemäß § 33 eintritt.
