@@ -25,10 +25,10 @@ language_status: "official"
 und legt die Grundsätze der Weiterbildung für diesen Personenkreis fest.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40100684","since":"2008-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40219650","since":"2019-12-14","amended_by":"BGBl. II Nr. 402/2019"} -->
 
 **Zielbestimmung**
-§ 2. Ziel dieser Verordnung ist es, die Aus- und Weiterbildung der in § 1 genannten Personen so zu regeln, dass ihre fachliche Befähigung durch eine standardisierte und hochqualifizierte Aus- und Weiterbildung in Übereinstimmung mit den Aus- und Weiterbildungserfordernissen für diese Berufsgruppen nach der Verordnung (EG) Nr. 882/2004 vom 29. April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz (ABl. Nr. L 165 vom 30. April 2004, berichtigt durch ABl. Nr. L 191 vom 28. Mai 2004) und der Verordnung (EG) Nr. 854/2004 vom 29. April 2004 mit besonderen Verfahrensvorschriften für die amtliche Überwachung von zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs (ABl. Nr. L 139 vom 30. April 2004, berichtigt durch ABl. Nr. L 226 vom 25. Juni 2004) sichergestellt ist.
+§ 2. Ziel dieser Verordnung ist es, die Aus- und Weiterbildung der in § 1 genannten Personen so zu regeln, dass ihre fachliche Befähigung durch eine standardisierte und hochqualifizierte Aus- und Weiterbildung in Übereinstimmung mit den Aus- und Weiterbildungserfordernissen für diese Berufsgruppen nach der Verordnung (EU) 2017/625 vom 15. März 2017 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, zur Änderung der Verordnungen (EG) Nr. 999/2001, (EG) Nr. 396/2005, (EG) Nr. 1069/2009, (EG) Nr. 1107/2009, (EU) Nr. 1151/2012, (EU) Nr. 652/2014, (EU) 2016/429 und (EU) 2016/2031 des Europäischen Parlaments und des Rates, der Verordnungen (EG) Nr. 1/2005 und (EG) Nr. 1099/2009 des Rates sowie der Richtlinien 98/58/EG, 1999/74/EG, 2007/43/EG, 2008/119/EG und 2008/120/EG des Rates und zur Aufhebung der Verordnungen (EG) Nr. 854/2004 und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates, der Richtlinien 89/ 608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EEG, 96/23/EG, 96/93/EG und 97/78/EG des Rates und des Beschlusses 92/438/EWG des Rates (Verordnung über amtliche Kontrollen) (ABl. Nr. L 95 vom 7. April 2017 S. 1) und der Delegierten Verordnung (EU) 2019/624 vom 8. Februar 2019 mit besonderen Bestimmungen für die Durchführung amtlicher Kontrollen der Fleischerzeugung sowie von Erzeugungs- und Umsetzgebieten für lebende Muscheln gemäß der Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates (ABl. Nr. L 131 vom 17. Mai 2019 S. 1) sichergestellt ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40153490","since":"2013-07-11","amended_by":"BGBl. II Nr. 205/2013"} -->
@@ -54,11 +54,11 @@ Ein zumindest provisorisches Dienstverhältnis zu der entsendenden Behörde ist 
 (3) Die Zulassung zur Ausbildung als Person, die für die Erstattung von Gutachten in der Agentur oder in einer Untersuchungsanstalt der Länder herangezogen wird, setzt eine wissenschaftliche Berufsvorbildung gemäß § 2 der Lebensmittelgutachterverordnung, BGBl. II Nr. 161/1997, voraus.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40111005","since":"2009-10-03","amended_by":"BGBl. II Nr. 322/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40219652","since":"2019-12-14","amended_by":"BGBl. II Nr. 402/2019"} -->
 
 **Struktur und Inhalt**
-§ 4. (1) Die Ausbildung der Personen gemäß § 1 ist modular aufzubauen. Die Ausbildungserfordernisse gemäß den Verordnungen (EG) Nr. 882/2004 und (EG) Nr. 854/2004 für diese Berufsgruppen sind Bestandteil der Ausbildungsrahmenpläne, in denen die Ausbildungsinhalte in den Grundzügen festgelegt sind.
-(2) Der Bundesminister für Gesundheit
+§ 4. (1) Die Ausbildung der Personen gemäß § 1 ist modular aufzubauen. Die Ausbildungserfordernisse gemäß den Verordnungen (EU) 2017/625 und (EU) 2019/624 für diese Berufsgruppen sind Bestandteil der Ausbildungsrahmenpläne, in denen die Ausbildungsinhalte in den Grundzügen festgelegt sind.
+(2) Der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz
 - 1. hat für die theoretische Ausbildung und
 - 2. kann für die praktische Ausbildung
 auf Vorschlag des Ausbildungsrates detaillierte Lehrpläne erlassen.
@@ -74,10 +74,12 @@ auf Vorschlag des Ausbildungsrates detaillierte Lehrpläne erlassen.
 (2) Theoretische und praktische Ausbildung folgen den Ausbildungsrahmenplänen gemäß den Anlagen 1 oder 2 entsprechend dem jeweiligen Tätigkeitsbereich. Inhaltlich gleiche Module der Anlagen sind wechselseitig anzuerkennen. Für den spezifischen Aufgabenbereich der amtlichen Kontrolle von Wasser für den menschlichen Gebrauch gemäß § 3 Z 2 LMSVG durch Amtsärzte als Aufsichtsorgane gemäß § 24 Abs. 3 LMSVG gilt der Ausbildungsrahmenplan gemäß Anlage 4. Die Ausbildung kann durch die Absolvierung einer Zusatzausbildung im Rahmen des Studiums oder im Anschluss an das Studium ganz oder teilweise ersetzt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40100688","since":"2008-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR40219653","since":"2019-12-14","amended_by":"BGBl. II Nr. 402/2019"} -->
 
 **Ausbildung für beauftragte amtliche Tierärzte**
-§ 6. Die Ausbildungserfordernisse für beauftragte amtliche Tierärzte gemäß § 24 Abs. 4 LMSVG, die als Aufsichtsorgane tätig werden, folgen der theoretischen und praktischen Ausbildung gemäß dem Ausbildungsrahmenplan in Anlage 2. Die Ausbildung kann durch die Absolvierung einer einschlägigen Zusatzausbildung im Rahmen des Studiums oder im Anschluss an das Studium ganz oder teilweise ersetzt werden.
+§ 6. (1) Die Ausbildungserfordernisse für beauftragte amtliche Tierärzte gemäß § 24 Abs. 4 LMSVG, die als Aufsichtsorgane tätig werden, folgen der theoretischen und praktischen Ausbildung gemäß dem Ausbildungsrahmenplan in Anlage 2a.
+(2) Die Ausbildungserfordernisse für beauftragte amtliche Tierärzte gemäß § 24 Abs. 4 LMSVG, die ausschließlich Schlachttier- und Fleischuntersuchung in Betrieben mit jährlicher Schlachtung von weniger als 1000 Großvieheinheiten oder von weniger als 150.000 Stück Geflügel und Hasentieren durchführen, folgen der theoretischen und praktischen Ausbildung gemäß dem Ausbildungsrahmenplan in Anlage 2b.
+(3) Die Ausbildung gemäß Abs. 1 oder Abs. 2 kann durch die Absolvierung einer einschlägigen Zusatzausbildung im Rahmen des Studiums oder im Anschluss an das Studium ganz oder teilweise ersetzt werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40100689","since":"2008-09-01"} -->
@@ -91,23 +93,23 @@ auf Vorschlag des Ausbildungsrates detaillierte Lehrpläne erlassen.
 - 2. der Ausbildungsrahmenplan „B“ für amtliche Fachassistenten für Trichinenuntersuchung gemäß Anlage 3.B regelt die Ausbildung für amtliche Fachassistenten für die Trichinenuntersuchung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40100690","since":"2008-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR40219654","since":"2019-12-14","amended_by":"BGBl. II Nr. 402/2019"} -->
 
 **Ausbildung für Personen, die für die Erstattung von Gutachten in der Agentur oder in den Untersuchungsanstalten der Länder herangezogen werden**
 § 8. (1) Die Dauer der Ausbildung für Personen, die für die Erstattung von Gutachten in der Agentur oder in den Untersuchungsanstalten der Länder herangezogen werden, richtet sich nach den Bestimmungen der Lebensmittelgutachterverordnung. Die Ausbildung gliedert sich in eine
 - 1. tätigkeitsbezogene theoretische Ausbildung und
 - 2. geregelte praktische Ausbildung
-(2) Theoretische und praktische Ausbildung folgen dem Ausbildungsrahmenplan gemäß der Anlage 5. Die Ausbildung kann durch die Absolvierung einer Zusatzausbildung im Rahmen des Studiums oder im Anschluss an das Studium ganz oder teilweise ersetzt werden.
+(2) Theoretische und praktische Ausbildung folgen dem Ausbildungsrahmenplan gemäß der Anlage 5. Die Ausbildung kann durch die Absolvierung einer Zusatzausbildung im Rahmen des Studiums oder im Anschluss an das Studium ganz oder teilweise ersetzt werden. Ausbildungszeiten gemäß den §§ 3 und 4 der Lebensmittelgutachterverordnung zur Erlangung einer Bewilligung gemäß § 73 Abs. 2 LMSVG können angerechnet werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40111006","since":"2009-10-03","amended_by":"BGBl. II Nr. 322/2009"} -->
+<!-- {"label":"§ 9","id":"NOR40219655","since":"2019-12-14","amended_by":"BGBl. II Nr. 402/2019"} -->
 
 **Ausbildungsstellen**
 § 9. Als Ausbildungsstellen gelten insbesondere:
 - 1. die für die amtliche Kontrolle zuständige Behörde (Dienststelle),
 - 2. die Agentur sowie die Untersuchungsanstalten der Länder,
 - 3. die Akademie der Agentur (AGES-Akademie), einschlägige Universitäten sowie einschlägige Aus- und Weiterbildungseinrichtungen der Interessenvertretungen der Berufsgruppen und
-- 4. das Bundesministerium für Gesundheit.
+- 4. das Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40100692","since":"2008-09-01"} -->
@@ -133,7 +135,7 @@ auf Vorschlag des Ausbildungsrates detaillierte Lehrpläne erlassen.
 (3) Für Module oder Teile von Modulen können auch Lehr- und Lernformen wie Seminare, Praktika und E-Learning eingesetzt werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40111007","since":"2009-10-03","amended_by":"BGBl. II Nr. 322/2009"} -->
+<!-- {"label":"§ 13","id":"NOR40219656","since":"2019-12-14","amended_by":"BGBl. II Nr. 402/2019"} -->
 
 **Leistungsnachweis im Rahmen der theoretischen Ausbildung**
 § 13. (1) Leistungsnachweise im Rahmen der theoretischen Ausbildung werden durch schriftliche oder mündliche Prüfungen über die einzelnen Module erbracht, außer der Ausbildungsrahmenplan bestimmt anderes. Die Prüfungen erfolgen durch den für das jeweilige Modul Verantwortlichen. Die auszubildenden Personen dürfen nur die zugelassenen Hilfsmittel verwenden. Die Prüfungen dürfen jeweils zweimal wiederholt werden.
@@ -144,27 +146,26 @@ auf Vorschlag des Ausbildungsrates detaillierte Lehrpläne erlassen.
 - 3. „nicht bestanden“.
 (4) Die Leistungen sind nach dem Abschluss des Moduls unverzüglich zu bewerten und den auszubildenden Personen umgehend bekanntzugeben. Über die Leistungsnachweise ist eine Bescheinigung durch die zuständige Ausbildungsstelle auszustellen.
 (5) Hat eine auszubildende Person mehr als ein Drittel des jeweils vorgesehenen Gesamtausmaßes eines zu besuchenden Moduls versäumt, so gilt dieses Modul als nicht absolviert.
-(6) Abweichend von Abs. 1 haben auszubildenden Personen gemäß § 6 durch einen schriftlichen Test nachzuweisen, dass sie über die fachlichen und allgemeinen Kenntnisse verfügen, die für ihre geplante Tätigkeit im Rahmen der amtlichen Kontrolle erforderlich sind. Der Test darf zweimal wiederholt werden. Die kommissionelle Abschlussprüfung gemäß dem 4. Abschnitt entfällt.
+(6) Abweichend von Abs. 1 haben auszubildende Personen gemäß den §§ 6 und 7 durch einen schriftlichen Test nachzuweisen, dass sie über die fachlichen und allgemeinen Kenntnisse verfügen, die für ihre geplante Tätigkeit im Rahmen der amtlichen Kontrolle erforderlich sind. Der Test darf zweimal wiederholt werden. Die kommissionelle Abschlussprüfung gemäß dem 4. Abschnitt entfällt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40111008","since":"2009-10-03","amended_by":"BGBl. II Nr. 322/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40219657","since":"2019-12-14","amended_by":"BGBl. II Nr. 402/2019"} -->
 
 **4. Abschnitt**
 **Kommissionelle Abschlussprüfung**
 **Voraussetzung**
-§ 14. (1) Die auszubildenden Personen, ausgenommen jene gemäß § 6, haben durch eine kommissionelle Abschlussprüfung, die sowohl schriftlich als auch mündlich zu erfolgen hat, nachzuweisen, dass sie über die fachlichen und allgemeinen Kenntnisse verfügen, die für ihre geplante Tätigkeit im Rahmen der amtlichen Kontrolle erforderlich sind. Die kommissionelle Abschlussprüfung darf zweimal wiederholt werden. Der kommissionellen Abschlussprüfung für amtliche Tierärzte gemäß § 24 Abs. 3 LMSVG gleichgestellt ist die Physikatsprüfung gemäß der tierärztlichen Physikatsprüfungsordnung, BGBl. Nr. 215/1949.
+§ 14. (1) Die auszubildenden Personen gemäß § 5 haben durch eine kommissionelle Abschlussprüfung, die sowohl schriftlich als auch mündlich zu erfolgen hat, nachzuweisen, dass sie über die fachlichen und allgemeinen Kenntnisse verfügen, die für ihre geplante Tätigkeit im Rahmen der amtlichen Kontrolle erforderlich sind. Die kommissionelle Abschlussprüfung darf zweimal wiederholt werden. Der kommissionellen Abschlussprüfung für amtliche Tierärzte gemäß § 24 Abs. 3 LMSVG gleichgestellt ist die Physikatsprüfung gemäß der tierärztlichen Physikatsprüfungsordnung, BGBl. Nr. 215/1949.
 (2) Wird von einer auszubildenden Person gemäß § 1 Z 2 eine nur auf einzelne Teilgebiete der Lebensmittelgutachterverordnung beschränkte Heranziehung zur Ausarbeitung von Gutachten angestrebt, beinhaltet die kommissionelle Abschlussprüfung nur die allgemeinen Inhalte des Ausbildungsrahmenplans und die speziellen Inhalte des jeweiligen Teilgebietes.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40111009","since":"2009-10-03","amended_by":"BGBl. II Nr. 322/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40219658","since":"2019-12-14","amended_by":"BGBl. II Nr. 402/2019"} -->
 
 **Prüfungskommission**
-§ 15. (1) Die Bundesminister für Gesundheit hat eine Prüfungskommission einzurichten sowie einen Vorsitzenden, dessen Stellvertreter, die Mitglieder der Kommission und deren Stellvertreter für die Dauer von fünf Jahren zu bestellen. Als Vorsitzender ist ein fachkundiger Bediensteter des Bundesministeriums für Gesundheit zu bestellen.
+§ 15. (1) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat eine Prüfungskommission einzurichten sowie einen Vorsitzenden, dessen Stellvertreter, die Mitglieder der Kommission und deren Stellvertreter für die Dauer von fünf Jahren zu bestellen. Als Vorsitzender ist ein fachkundiger Bediensteter des Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu bestellen.
 (2) Die Kommission besteht neben dem Vorsitzenden aus folgenden vier Mitgliedern, die darin jeweils ihre Berufsgruppe vertreten:
 - 1. einem Aufsichtsorgan, ausgenommen die Berufsgruppe der Z 2
-- 2. einem bestellten amtlichen Tierarzt,
-- 3. einer Lehrkraft, die ihm Rahmen der theoretischen Ausbildung lebensmittelrechtliche Vorschriften lehrt, und
-- 4. einem im Rahmen der amtlichen Kontrolle tätigen Gutachter der Agentur oder einer Untersuchungsanstalt der Länder.
+- 2. einem bestellten amtlichen Tierarzt, und
+- 3. einer Lehrkraft, die ihm Rahmen der theoretischen Ausbildung lebensmittelrechtliche Vorschriften lehrt.
 (3) Zuständig für die Durchführung der Prüfung, Entscheidung in Prüfungsangelegenheiten sowie für die Abnahme der Abschlussprüfung ist die Prüfungskommission.
 (4) Die Prüfungskommission ist beschlussfähig, wenn mindestens drei Mitglieder mitwirken, sie entscheidet mit Stimmenmehrheit, bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 (5) Die Prüfungskommission wird bei der Durchführung und Organisation ihrer Angelegenheiten von der bei der Agentur eingerichteten Geschäftstelle des Ausbildungsrates unterstützt.
@@ -263,7 +264,7 @@ Bei Bedarf kann die Prüfungskommission für den Rest ihrer Funktionsdauer um ne
 (2) Den Zeitpunkt der Wiederholungsprüfung bestimmt der Vorsitzende der Prüfungskommission.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40100708","since":"2008-09-01"} -->
+<!-- {"label":"§ 26","id":"NOR40219659","since":"2019-12-14","amended_by":"BGBl. II Nr. 402/2019"} -->
 
 **5. Abschnitt**
 **Weiterbildung**
@@ -272,7 +273,7 @@ Bei Bedarf kann die Prüfungskommission für den Rest ihrer Funktionsdauer um ne
 (2) Abweichend von Abs. 1 gilt für Aufsichtsorgane gemäß § 24 Abs. 5 LMSVG, soweit es sich um Personen handelt, deren Tätigkeit sich auf die Trichinenuntersuchung oder die Schlachttier- und Fleischuntersuchung bei Geflügel und Kaninchen beschränkt, ein Ausmaß von insgesamt mindestens 4 Weiterbildungseinheiten zu 50 Minuten.
 (3) Bei Nichterfüllung der Verpflichtung zur regelmäßigen Teilnahme gemäß Abs. 1 und 2 ist die Teilnahme an dem vorgeschriebenen Ausmaß der Weiterbildung jedenfalls für einen Gesamtzeitraum von vier Jahren sicherzustellen. Karenzzeiten sind zu berücksichtigen.
 (4) Die Festlegung der Kriterien für die Anerkennung von Weiterbildungsveranstaltungen nach Personenkreis, Inhalt und Ausmaß erfolgt durch den Ausbildungsrat.
-(5) Personen, die für die Erstattung von Gutachten in der Agentur oder in den Untersuchungsanstalten der Länder herangezogen werden, haben den Nachweis der erfolgten Weiterbildung gegenüber dem Bundesministerium für Gesundheit, Familie und Jugend zu erbringen.
+(5) Personen, die für die Erstattung von Gutachten in der Agentur oder in den Untersuchungsanstalten der Länder herangezogen werden, haben den Nachweis der erfolgten Weiterbildung gegenüber dem Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu erbringen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40100709","since":"2008-09-01"} -->
@@ -289,11 +290,11 @@ Bei Bedarf kann die Prüfungskommission für den Rest ihrer Funktionsdauer um ne
 § 28. Die Ausbildungsunterlagen und -materialien sowie geeignete Prüfungsunterlagen sind im Auftrag und unter Aufsicht des Ausbildungsrates mit Unterstützung der Geschäftsstelle des Ausbildungsrates bei der Agentur zentral zu erstellen und werden bei Bedarf aktualisiert.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40111010","since":"2009-10-03","amended_by":"BGBl. II Nr. 322/2009"} -->
+<!-- {"label":"§ 29","id":"NOR40219660","since":"2019-12-14","amended_by":"BGBl. II Nr. 402/2019"} -->
 
 **Finanzielle Bestimmungen**
 § 29. (1) Die Kosten der Ausbildung für Aufsichtsorgane gemäß § 24 Abs. 3 LMSVG, ausgenommen die amtlichen Tierärzte, sind, soweit es den Sachaufwand (Organisation, Verwaltung, Unterlagen, Vortragende) betrifft, vom Bund zu tragen. Sonstige Kosten im Rahmen der verpflichtenden Ausbildung von Aufsichtsorganen nach § 24 Abs. 3 LMSVG sowie Kosten der Weiterbildung sind vom Dienstgeber zu tragen, wobei sich im Fall der beauftragten amtlichen Tierärzte die Kostentragung gemäß § 64 Abs. 5 LMSVG auf vom Landeshauptmann vorgesehene Weiterbildungsveranstaltungen beschränkt.
-(2) Bei einer vom Bundesministerium für Gesundheit und dem Ausbildungsrat für alle betreffenden Aufsichtsorgane verpflichtend vorgeschriebenen spezifischen Weiterbildungsveranstaltung sind die Kosten für den Sachaufwand (Organisation, Verwaltung, Unterlagen, Vortragende) vom Bund zu tragen.
+(2) Bei einer vom Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz und dem Ausbildungsrat für alle betreffenden Aufsichtsorgane verpflichtend vorgeschriebenen spezifischen Weiterbildungsveranstaltung sind die Kosten für den Sachaufwand (Organisation, Verwaltung, Unterlagen, Vortragende) vom Bund zu tragen.
 (3) Die Kosten der Ausbildung für Personen, die für die Erstattung von Gutachten in der Agentur herangezogen werden, sowie die Kosten der Weiterbildung sind von der Agentur zu tragen. Die Kostenregelung für die Untersuchungsanstalten der Länder richtet sich nach § 72 Abs. 4 LMSVG.
 
 ## § 30
@@ -314,10 +315,11 @@ Bei Bedarf kann die Prüfungskommission für den Rest ihrer Funktionsdauer um ne
 (2) Auf Personen, die ihre Ausbildung für die Erstattung von Gutachten in der Agentur oder in einer Untersuchungsanstalt der Länder vor dem Inkrafttreten dieser Verordnung bereits begonnen haben, finden die bisherigen Bestimmungen Anwendung.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40111012","since":"2009-10-03","amended_by":"BGBl. II Nr. 322/2009"} -->
+<!-- {"label":"§ 32","id":"NOR40219661","since":"2019-12-14","amended_by":"BGBl. II Nr. 402/2019"} -->
 
 **Inkrafttreten**
-§ 32. Diese Verordnung tritt mit 1. September 2008 in Kraft.
+§ 32. (1) Diese Verordnung tritt mit 1. September 2008 in Kraft.
+(2) § 2, § 4 Abs. 1, § 6, § 8 Abs. 2, § 9 Z 4, § 13 Abs. 6, § 14 Abs. 1, § 15 Abs. 1 und 2, § 26 Abs. 5, § 29 Abs. 2, Anlage 1, Anlage 2a und 2b, Anlage 3a und 3b und Anlage 5 in der Fassung der Verordnung BGBl. II Nr. 402/2019 treten mit 14. Dezember 2019 in Kraft. § 3 Abs. 1 Z 1 lit.a in der Fassung der Verordnung BGBl. II Nr. 402/2019 tritt mit 1. Juli 2020 in Kraft.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40111013","since":"2009-10-03","amended_by":"BGBl. II Nr. 322/2009"} -->
@@ -332,7 +334,7 @@ Bei Bedarf kann die Prüfungskommission für den Rest ihrer Funktionsdauer um ne
 § 34. Bei allen in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40111015","since":"2009-10-03","amended_by":"BGBl. II Nr. 322/2009"} -->
+<!-- {"label":"Anl. 1","id":"NOR40219662","since":"2019-12-14","amended_by":"BGBl. II Nr. 402/2019"} -->
 
 **Anlage 1**
 **Ausbildungsrahmenplan für Aufsichtsorgane**
@@ -342,11 +344,11 @@ Ausbildungsdauer: 960 UE
 Ausbildungsinhalte:
 1. Amtliche Kontrolle gemäß dem LMSVG
 2. Organisation und Aufgaben der Agentur oder einer Untersuchungsanstalt der Länder im Rahmen der amtlichen Lebensmittelkontrolle
-3. Organisation und Aufgaben des BMG.
+3. Organisation und Aufgaben des BMASGK.
 **Theoretische Ausbildung**
 Ausbildungsdauer: 480 UE
 Ausbildungsinhalte:
-1. Lebensmittelrechtliche Vorschriften einschließlich der Bewertung von diesbezüglichen Verstößen; Grundzüge der Verwaltungsverfahrensgesetze, des Strafgesetzbuches und der Strafprozessordnung sowie des Gemeinschaftsrechtes
+1. Lebensmittelrechtliche Vorschriften einschließlich der Bewertung von diesbezüglichen Verstößen; Grundzüge der Verwaltungsverfahrensgesetze sowie des Unionsrechts
 2. Überblick über weitere relevante Vorschriften entlang der Lebensmittelkette (z. B. Futtermittel, Weinrecht, Vermarktungsnormen, Tierschutz, GAP, WTO, FAO/WHO, Codex Alimentarius)
 3. Grundzüge der Mikrobiologie, Hygiene im Lebensmittelverkehr, spezielle Lebensmittel- und Betriebshygiene
 4. Betriebliche Eigenkontrollsysteme, HACCP- Verfahren, Managementsysteme wie z. B. Qualitätssicherungsprogramme der Lebensmittelunternehmen und ihre Bewertung
@@ -357,18 +359,19 @@ Ausbildungsinhalte:
 9. Warenkunde und Technologie von kosmetischen Mitteln
 10. Warenkunde und Technologie von Gebrauchsgegenständen
 
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40111016","since":"2009-10-03","amended_by":"BGBl. II Nr. 322/2009"} -->
+## Anl. 2a
+<!-- {"label":"Anl. 2a","id":"NOR40219663","since":"2019-12-14","amended_by":"BGBl. II Nr. 402/2019"} -->
 
-**Anlage 2**
-**Ausbildungsrahmenplan für amtliche Tierärzte**
+**Anlage 2a**
+**Ausbildungsrahmenplan „A“ für amtliche Tierärzte**
 (Schlachttier- und Fleischuntersuchung sowie Hygienekontrollen)
-Die in der Verordnung (EG) Nr. 854/2004 Anhang I Abschnitt III Kapitel IV Teil A genannten spezifischen Ausbildungserfordernisse werden zu Ausbildungsinhalten zusammengefasst.
+Die in der Delegierten Verordnung (EU) 2019/624 genannten spezifischen Ausbildungserfordernisse werden zu Ausbildungsinhalten zusammengefasst.
 Ausbildungsdauer insgesamt: 274 UE
 **Praktische Ausbildung**
 Ausbildungsdauer: 200 UE (80 UE im Falle der vertieften Ausbildung im Bereich der Lebensmittelsicherheit im Rahmen des Veterinärmedizinischen Studiums)
 Ausbildungsinhalte:
 Praktische Anwendung in Schlachtbetrieben, Zerlegungsbetrieben, Wildbearbeitungsbetrieben,Kühlhäusern und Fleischverarbeitungsbetrieben der im theoretischen Teil vermittelten Wissensinhalte.
+Relevante Schulungen während der tierärztlichen Ausbildung können bei der praktischen Ausbildung berücksichtigt werden.
 **Theoretische Ausbildung**
 Ausbildungsdauer 74 UE
 Ausbildungsinhalte:
@@ -383,33 +386,56 @@ Ausbildungsinhalte:
 9. Amtliche Kontrollen
 Die theoretische Ausbildung kann durch die Absolvierung der vertieften Ausbildung im Rahmen des veterinärmedizinischen Studiums ganz oder teilweise ersetzt werden.
 
-## Anl. 3A
-<!-- {"label":"Anl. 3A","id":"NOR40111017","since":"2009-10-03","amended_by":"BGBl. II Nr. 322/2009"} -->
+## Anl. 2b
+<!-- {"label":"Anl. 2b","id":"NOR40219667","since":"2019-12-14","amended_by":"BGBl. II Nr. 402/2019"} -->
 
-**Anlage 3.A**
+**Anlage 2b**
+**Ausbildungsrahmenplan „B“ für amtliche Tierärzte**
+**(in Betrieben mit jährlicher Schlachtung von weniger als 1000 Großvieheinheiten oder von weniger als 150.000 Stück Geflügel und Hasentieren)**
+Die in der Delegierten Verordnung (EU) 2019/624 genannten spezifischen Ausbildungserfordernisse werden zu Ausbildungsinhalten zusammengefasst.
+Ausbildungsdauer insgesamt: 110 UE
+**Praktische Ausbildung**
+Ausbildungsdauer: 80 UE
+Ausbildungsinhalte:
+Praktische Anwendung in Schlachtbetrieben der im theoretischen Teil vermittelten Wissensinhalte.
+Relevante Schulungen während der tierärztlichen Ausbildung können bei der praktischen Ausbildung berücksichtigt werden.
+**Theoretische Ausbildung**
+Ausbildungsdauer: 30 UE
+Ausbildungsinhalte:
+1. Rechtsbestimmungen
+2. Lebensmittelsicherheit
+3. TSE und tierische Nebenprodukte
+4. Tierschutz
+5. Amtliche Kontrollen
+Die theoretische Ausbildung kann durch die Absolvierung der vertieften Ausbildung im Rahmen des veterinärmedizinischen Studiums ganz oder teilweise ersetzt werden.
+
+## Anl. 3a
+<!-- {"label":"Anl. 3a","id":"NOR40219664","since":"2019-12-14","amended_by":"BGBl. II Nr. 402/2019"} -->
+
+**Anlage 3a**
 **Ausbildungsrahmenplan „A“ für amtliche Fachassistenten**
-(Für amtliche Fachassistenten, ausgenommen jene, deren Einsatzbereich auf die Trichinenuntersuchung eingeschränkt ist) Ausbildungsdauer insgesamt: 900 UE
-Die in der Verordnung (EG) Nr. 854/2004 Anhang I Abschnitt III Kapitel IV Teil B genannten spezifischen Ausbildungserfordernisse werden zu Ausbildungsinhalten zusammengefasst.
+(Für amtliche Fachassistenten, ausgenommen jene, deren Einsatzbereich auf die Trichinenuntersuchung eingeschränkt ist) Ausbildungsdauer insgesamt: 500 UE
+Die in der Delegierten Verordnung (EU) 2019/624 genannten spezifischen Ausbildungserfordernisse werden zu Ausbildungsinhalten zusammengefasst. Eine ausreichende Berufserfahrung kann die praktische Ausbildung entsprechend verkürzen.
 **Praktische Ausbildung**
 Ausbildungsdauer: 400 UE
-- Ausbildungsinhalte für Haltungsbetriebe:
+– Ausbildungsinhalte für Haltungsbetriebe:
 1. Tierhaltung, Tierproduktion und Transport
 2. Amtliche Kontrolle
-- Ausbildungsinhalte für Untersuchungen im Schlachthof und in Zerlegungsbetrieben:
+– Ausbildungsinhalte für Untersuchungen im Schlachthof und in Zerlegungsbetrieben:
 1. Kontrolle der lebenden Tiere
 2. Kontrolle der geschlachteten Tiere und von Fleisch
 3. Hygienekontrollen
 4. Dokumentation
 **Theoretische Ausbildung**
-Ausbildungsdauer: 500 UE
-- Allgemein
+Ausbildungsdauer 100 UE
+– Allgemein
 Rechtsvorschriften
-- Ausbildungsinhalte für die Kontrolle von Haltungsbetrieben:
+– Ausbildungsinhalte für die Kontrolle von Haltungsbetrieben:
 1. Tierhaltung, Tierproduktion und Transport
 2. Produktionsorganisation
 3. Produktionshygiene
 4. Amtliche Kontrolle
-- Ausbildungsinhalte für Untersuchungen im Schlachthof und in Zerlegungsbetrieben:
+– Ausbildungsinhalte für Untersuchungen im Schlachthof und in Zerlegungsbetrieben:
 1. Produktionsorganisation
 2. Produktionshygiene
 3. Tierschutz
@@ -417,10 +443,10 @@ Rechtsvorschriften
 5. Amtliche Kontrolle
 Von der Gesamtausbildungszeit sind je nach Ausbildungsschwerpunkt für die Untersuchung von Huftieren und Wild einerseits sowie Geflügel und Kaninchen andererseits jeweils 50 UE theoretische und praktische Ausbildung vorzusehen.
 
-## Anl. 3B
-<!-- {"label":"Anl. 3B","id":"NOR40111018","since":"2009-10-03","amended_by":"BGBl. II Nr. 322/2009"} -->
+## Anl. 3b
+<!-- {"label":"Anl. 3b","id":"NOR40219665","since":"2019-12-14","amended_by":"BGBl. II Nr. 402/2019"} -->
 
-**Anlage 3.B**
+**Anlage 3b**
 **Ausbildungsrahmenplan „B“ für amtliche Fachassistenten für Trichinenuntersuchungen**
 (Für amtliche Fachassistenten, deren Einsatzbereich auf die Trichinenuntersuchung eingeschränkt ist)
 Ausbildungsdauer insgesamt: 40 UE
@@ -460,7 +486,7 @@ Ausbildungsinhalte:
 5. Wasserversorgungsanlagen: Hygienisch-technische Grundlagen
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40111022","since":"2009-10-03","amended_by":"BGBl. II Nr. 322/2009"} -->
+<!-- {"label":"Anl. 5","id":"NOR40219666","since":"2019-12-14","amended_by":"BGBl. II Nr. 402/2019"} -->
 
 **Anlage 5**
 **Ausbildungsrahmenplan für Personen, die für die Erstattung von Gutachten in der Agentur oder in den Untersuchungsanstalten der Länder herangezogen werden**
@@ -468,12 +494,12 @@ Ausbildungsdauer insgesamt: entsprechend den Bestimmungen der Lebensmittelgutach
 **Praktische Ausbildung**
 Ausbildungsdauer: entsprechend den Bestimmungen der Lebensmittelgutachterverordnung
 Ausbildungsinhalte:
-- Allgemein:
+– Allgemein:
 1. Organisation und Aufgaben der Agentur oder der jeweiligen Untersuchungsanstalt des Landes
 2. Abläufe bei der Untersuchung, Sachverständigentätigkeit, Probennahme(methoden), Probenbeschreibung, Sensorik, Analytik (Eignung von Analysenmethoden, Parameter)
 3. Amtliche Kontrolle gemäß dem LMSVG bei den zuständigen Behörden
-4. Organisation und Aufgaben des BMG
-- Entsprechend den Bestimmungen der Lebensmittelgutachterverordnung:
+4. Organisation und Aufgaben des BMASGK
+– Entsprechend den Bestimmungen der Lebensmittelgutachterverordnung:
 1. Lebensmittel tierischer Herkunft, soweit es sich nicht um in Z 2 genannte Waren oder um Honig handelt
 2. Milch und Milchprodukte einschließlich Käse
 3. Lebensmittel pflanzlicher Herkunft, soweit es sich nicht um in Z 4, 5 und 6 angeführte Waren handelt, sowie alkoholfreie Getränke
@@ -488,20 +514,10 @@ Ausbildungsinhalte:
 12. Mikrobiologie/Hygiene der Waren, die dem LMSVG unterliegen
 13. Toxikologische Bewertung von Waren, die dem LMSVG unterliegen
 **Theoretische Ausbildung**
-Ausbildungsdauer: 480 UE
+Ausbildungsdauer: 60 UE
 Ausbildungsinhalte:
-- Allgemein:
-1. Lebensmittelrechtliche Vorschriften einschließlich der Bewertung von diesbezüglichen Verstößen; Grundzüge der Verwaltungsverfahrensgesetze, des Strafgesetzbuches und der Strafprozessordnung sowie des Gemeinschaftsrechtes
+1. Lebensmittelrechtliche Vorschriften einschließlich der Bewertung von diesbezüglichen Verstößen; Grundzüge der Verwaltungsverfahrensgesetze sowie des Unionsrechts
 2. Überblick über weitere relevante Vorschriften entlang der Lebensmittelkette (z. B. Futtermittel, Weinrecht, Vermarktungsnormen, Tierschutz, GAP, WTO, FAO/WHO, Codex Alimentarius)
-3. Grundzüge der Mikrobiologie, Hygiene im Lebensmittelverkehr, spezielle Lebensmittel- und Betriebshygiene
-4. Betriebliche Eigenkontrollsysteme, HACCP- Verfahren, Managementsysteme wie z. B. Qualitätssicherungsprogramme der Lebensmittelunternehmen und ihre Bewertung
-5. Durchführung der amtlichen Kontrolle (Überwachungsmethoden, Kontrollverfahren, Prüfung schriftlichen Dokumentenmaterials und sonstiger Aufzeichnungen), Qualitätsmanagement der amtlichen Lebensmittelkontrolle; Statistik und Informationstechnologien; amtliche Bescheinigungssysteme, Schnellwarnsysteme RASFF und RAPEX und ihre konkreten Auswirkungen auf die amtliche Lebensmittelkontrolle; Notfallpläne für Krisensituationen einschließlich der Kommunikation zwischen den Mitgliedsstaaten und der Kommission
-6. Grundzüge der Ernährungslehre und Toxikologie unter besonderer Berücksichtigung der dem LMSVG unterliegenden Erzeugnisse
-- Spezielle Sachgebiete:
-1. Warenkunde und Technologie von Lebensmitteln
-2. Warenkunde und Technologie von kosmetischen Mitteln
-3. Warenkunde und Technologie von Gebrauchsgegenständen
-4. Trinkwasser
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR40111021","since":"2009-10-03","amended_by":"BGBl. II Nr. 322/2009"} -->
