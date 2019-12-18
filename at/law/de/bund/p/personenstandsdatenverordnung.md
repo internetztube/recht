@@ -165,7 +165,8 @@ language_status: "official"
 (4) Die von den Personenstandsbehörden mitgeteilten und beim Hauptverband gespeicherten Daten sind für die Verfahren der Versicherungsträger im Rahmen der von ihnen zu vollziehenden Bundesgesetze verbindlich (§§ 457 ff. ASVG), solange nicht deren Unrichtigkeit – wie etwa bei Geburtsdaten nach § 358 Abs. 3 ASVG – im Einzelfall bewiesen wird.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40053200","since":"2004-09-12"} -->
+<!-- {"label":"§ 9","id":"NOR40219733","since":"2019-12-18","amended_by":"BGBl. II Nr. 405/2019"} -->
 
 **In-Kraft-Treten**
-§ 9. Diese Verordnung tritt drei Monate nach dem Tag ihrer Kundmachung in Kraft.
+§ 9. (1) Diese Verordnung tritt drei Monate nach dem Tag ihrer Kundmachung in Kraft.
+(2) Die §§ 1, 3 Abs. 1 und 2, 4 bis 6, 7 Abs. 1 und 2 sowie 8 Abs. 1, 2 und 4 in der Fassung der Verordnung BGBl. II Nr. 405/2019 treten mit 1. Jänner 2020 in Kraft.
