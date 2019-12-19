@@ -13,7 +13,7 @@ language_status: "official"
 # FMA-Incoming-Plattformverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40210140","since":"2019-01-01","amended_by":"BGBl. II Nr. 334/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40219793","since":"2019-12-19","amended_by":"BGBl. II Nr. 411/2019"} -->
 
 **Ausschließliche elektronische Einbringung**
 § 1. (1) Die Anzeigen, Übermittlungen, Unterrichtungen, das Zur-Kenntnis-Bringen und das Vorlegen gemäß folgender Bestimmungen haben in elektronischer Form im Wege der Incoming-Plattform der FMA zu erfolgen:
@@ -28,7 +28,7 @@ language_status: "official"
 - 8. § 7 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018,, in Verbindung mit § 73 Abs. 1 Z 1 bis 8 und 11 BWG, § 12 Abs. 8, § 14 Abs. 4 Z 1, § 18 Abs. 1, 3 bis 5, § 20 Abs. 1, 6 und 7, § 44, § 71 Abs. 2 und § 72 Abs. 2 WAG 2018;
 - 9. § 1 Abs. 5 Z 4, 5 und 5a, § 8 Abs. 1, § 18 Abs. 1 Z 1, § 22 Abs. 1 bis 5 und 7, § 25 Abs. 1, § 29 Abs. 2, § 30 Abs. 2 und 6, § 32 Abs. 2, 3 und 6, § 38 Abs. 2, 6 und 7 und § 48 Abs. 6 Alternative Investment Fonds Manager-Gesetz – AIFMG, BGBl. I Nr. 135/2013, in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2018;
 - 10. § 12 Abs. 1 und § 21 Abs. 1 des Sanierungs- und Abwicklungsgesetzes – BaSAG, BGBl. I Nr. 98/2014;, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018
-- 11. § 11 Abs. 2, § 21 Abs. 1, § 23 Abs. 1 und 5, § 24 Abs. 1 und 2, § 63 Abs. 5, § 65 Abs. 3, § 66 Abs. 3 Z 4, § 79 Abs. 3, § 85 Abs. 2, § 86 Abs. 1, 4 und 5, § 87 Abs. 4, § 92 Abs. 1, 2 und 5, § 100 Abs. 4, § 102 Abs. 1, § 109 Abs. 2 und 4, § 115 Abs. 2 und 4, § 116 Abs. 3, § 122 Abs. 1 und 3, § 123 Abs. 3 und 4, § 127 Abs. 1 bis 3, § 176 Abs. 1, § 185 Abs. 2, § 193 Abs. 3, § 194 Abs. 2 und 3, § 196 Abs. 3, § 202 Abs. 4, § 203 Abs. 2 und 3, § 220 Abs. 1, § 221 Abs. 1 und 3, § 224 Abs. 2, § 225 Abs. 1 in Verbindung mit § 122 Abs. 1 und 3, § 225 Abs. 2, § 248 Abs. 2 bis 6, § 250 Abs. 1 und 2, § 260 Abs. 1, § 265 Abs. 1, § 272 Abs. 2, § 273 Abs. 4, § 278 Abs. 1, § 279 Abs. 1, § 280 Abs. 1 und 3, § 300 Abs. 3, § 305 Abs. 1 Z 3 und Abs. 6, § 306 Abs. 1 und § 309 Abs. 1 des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2018;
+- 11. § 11 Abs. 2, § 21 Abs. 1, § 23 Abs. 1 und 5, § 24 Abs. 1 und 2, § 63 Abs. 5, § 65 Abs. 3, § 66 Abs. 3 Z 4, § 79 Abs. 3, § 85 Abs. 2, § 86 Abs. 1, 4 und 5, § 87 Abs. 4, § 92 Abs. 1, 2 und 5, § 100 Abs. 4, § 102 Abs. 1, § 109 Abs. 2 und 4, § 115 Abs. 2 und 4, § 116 Abs. 3, § 122 Abs. 1 und 3, § 123 Abs. 3 und 4, § 127 Abs. 1 bis 3, § 176 Abs. 1, § 185 Abs. 2, § 193 Abs. 3, § 194 Abs. 2 und 3, § 196 Abs. 3, § 202 Abs. 4, § 203 Abs. 2 und 3, § 220 Abs. 1, § 221 Abs. 1 und 3, § 224 Abs. 2, § 225 Abs. 1 in Verbindung mit § 122 Abs. 1 und 3, § 225 Abs. 2, § 248 Abs. 2 bis 6, § 250 Abs. 1 und 2, § 260 Abs. 1, § 265 Abs. 1, § 272 Abs. 2, § 273 Abs. 4, § 278 Abs. 1, § 279 Abs. 1, § 280 Abs. 1 und 3, § 300 Abs. 3, § 305 Abs. 1 Z 3 und Abs. 6, § 306 Abs. 1 und § 309 Abs. 1 des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 sowie § 1 Z 10 der Versicherungsunternehmen Meldeverordnung 2020 – VU-MV 2020, BGBl. II Nr. 411/2019;
 - 12. Art. 300 Z. 2, Art. 312, Art. 362, Art. 368, Art. 373 der Delegierten Verordnung (EU) Nr. 35/2015 zur Ergänzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und Rückversicherungstätigkeit (Solvabilität II), ABl. Nr. L 12 vom 17.01.2015 S. 1;
 - 13. § 22 Abs. 5 des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018;;
 - 14. § 2 Abs. 6 erster Satz, § 31 Abs. 6 und § 34 Z 1 bis 13 des Einlagensicherungs- und Anlegerentschädigungsgesetzes – ESAEG, BGBl. I Nr. 117/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018.
@@ -44,7 +44,7 @@ language_status: "official"
 § 2. Die Incoming-Plattform ist eine webbasierte Applikation der FMA und der OeNB, welche über die Webauftritte von OeNB und FMA erreichbar ist und die, soweit gesetzlich vorgesehen, der gleichzeitigen Übermittlung von Daten, Meldungen und Dokumenten an beide Institutionen ausschließlich auf elektronischem Weg dient. Sie gewährleistet ein hohes Sicherheitsniveau durch ein mehrstufiges, vollständiges Source-Code-Audit bei der Zertifizierung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40210141","since":"2018-12-18","amended_by":"BGBl. II Nr. 334/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40219794","since":"2019-12-19","amended_by":"BGBl. II Nr. 411/2019"} -->
 
 **In-Kraft-Treten**
 § 3. (1) Diese Verordnung tritt mit 1. Juli 2010 in Kraft.
@@ -56,3 +56,4 @@ language_status: "official"
 (7) § 1 Abs. 1 Z 1, 8, 13 und 14 und Abs. 2 Z 2 in der Fassung der Verordnung BGBl. II Nr. 391/2017 tritt mit 3. Jänner 2018 in Kraft.
 (8) § 1 Abs. 1 Z 2 und 3, 5 bis 11, 13 und 14 in der Fassung der Verordnung BGBl. II Nr. 219/2018 tritt mit 1. September 2018 in Kraft. § 1 Abs. 1 Z 4 tritt mit Ablauf des 31. August 2018 außer Kraft.
 (9) § 1 Abs. 1 Z 7 in der Fassung der Verordnung BGBl. II Nr. 334/2018 tritt mit 1. Jänner 2019 in Kraft.
+(10) § 1 Abs. 1 Z 11 in der Fassung der Verordnung BGBl. II Nr. 411/2019 ist erstmals auf Meldungen zum Stichtag 1. Jänner 2020 anzuwenden.
