@@ -13,7 +13,7 @@ language_status: "official"
 # Fleischuntersuchungsverordnung 2006
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40220005","since":"2019-12-14","amended_by":"BGBl. II Nr. 410/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40220006","since":"2019-12-19","amended_by":"BGBl. II Nr. 410/2019"} -->
 
 **Verfahren bei Verdacht auf Rückstände**
 § 4. (1) Die Erlaubnis zur Schlachtung darf so lange nicht erteilt werden, als der Verdacht besteht, dass die Verwendbarkeit des Fleisches als Lebensmittel durch Rückstände von Arzneimitteln, Antibiotika, Hormonen, Antihormonen, Stoffen mit hormonaler Wirkung oder den Hormonstoffwechsel spezifisch beeinflussenden Stoffen, Schädlingsbekämpfungsmitteln, Desinfektions- und Reinigungsmitteln, Pflanzenschutzmitteln oder sonstigen Stoffen, die geeignet sind, die menschliche Gesundheit zu gefährden, beeinträchtigt ist oder so lange sich das Tier in einer aufrechten Wartezeit befindet. Die Erlaubnis zur Schlachtung darf ebenso nicht erteilt werden, wenn Substanzen verabreicht wurden, deren Anwendung am Tier verboten ist.
@@ -253,11 +253,12 @@ Richtlinie 2002/99/EG vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtl
 § 27. Diese Verordnung dient der Umsetzung der Richtlinie 2002/99/EG vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs (ABl. Nr. L 18 vom 23. Jänner 2003).
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40100192","since":"2008-07-15","amended_by":"BGBl. II Nr. 250/2008"} -->
+<!-- {"label":"§ 28","id":"NOR40220018","since":"2019-12-19","amended_by":"BGBl. II Nr. 410/2019"} -->
 
 **In-Kraft-Treten**
 § 28. (1) Diese Verordnung tritt mit 1. Februar 2006, nicht jedoch vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft.
 (2) § 13 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 250/2008 tritt mit 1. Jänner 2011 in Kraft.
+(3) Der 5. Abschnitt im Inhaltsverzeichnis und die §§ 1 Abs. 1, 2 Abs. 2, 3 Abs. 1, 4 Abs. 3, 6 Abs. 1, 7 Abs. 2, 8 Abs. 1, Abs. 1 1c, Abs. 2 Z 2 und Abs. 6, 9 Abs. 3, 4 und 5, 11 Abs. 1, 13 Abs. 1 Z 1 und 2, 14 Abs. 1, 18 Abs. 1, der Entfall der Überschrift im Abschnitt 5, die Überschrift zu § 20, die §§ 20 Abs. 1 und 2, sowie 23 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 410/2019 treten mit 14. Dezember 2019 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40076399","since":"2006-03-14"} -->
