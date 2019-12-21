@@ -41,10 +41,10 @@ jeweils einschließlich der Bereitstellung und des Anmarsches zu einem solchen D
 - 12. Garnison: die Gesamtheit der in einem Garnisonsort ständig untergebrachten Teile des Bundesheeres.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR12067009","since":"1998-01-16","amended_by":"BGBl. II Nr. 7/1998"} -->
+<!-- {"label":"§ 2a","id":"NOR40219972","since":"2019-12-21","amended_by":"BGBl. II Nr. 422/2019"} -->
 
 **Sprachliche Gleichbehandlung**
-§ 2a. Die in dieser Verordnung verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+§ 2a. Die in dieser Verordnung verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, alle Geschlechter gleichermaßen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12060384","since":"1979-03-01"} -->
@@ -204,18 +204,18 @@ Weiterführung eines Wunsches
 (5) Wird ein Wunsch nicht oder nicht vollständig erfüllt, so hat der Soldat das Recht, seinen Wunsch dem Vorgesetzten vorzutragen, der dem nach Abs. 4 zur Erledigung Zuständigen unmittelbar übergeordnet ist. Eine Weiterführung dieses Wunsches ist nicht zulässig. Die Befugnisse des Soldatenvertreters und der Personalvertretung bleiben jedoch unberührt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40017540","since":"2001-07-01","amended_by":"BGBl. II Nr. 134/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40219973","since":"2019-12-21","amended_by":"BGBl. II Nr. 422/2019"} -->
 
 **Beschwerderecht**
 § 12. (1) Dem Soldaten steht das Recht zu, sich über ihn betreffende Mängel und Übelstände im militärischen Dienstbereich, insbesondere über erlittenes Unrecht oder Eingriffe in seine dienstlichen Befugnisse, mündlich oder schriftlich zu beschweren.
 Arten der Beschwerde
-(2) Die Mittel zur Ausübung des Beschwerderechtes sind die ordentliche und die außerordentliche Beschwerde. Die ordentliche Beschwerde ist an den zur Erledigung der Beschwerde zuständigen Vorgesetzten, die außerordentliche Beschwerde an die beim Bundesministerium für Landesverteidigung eingerichtete Beschwerdekommission in militärischen Angelegenheiten (Bundesheer-Beschwerdekommission) zu richten.
+(2) Die Mittel zur Ausübung des Beschwerderechtes sind die ordentliche und die außerordentliche Beschwerde. Die ordentliche Beschwerde ist an den zur Erledigung der Beschwerde zuständigen Vorgesetzten, die außerordentliche Beschwerde an die Parlamentarische Bundesheerkommission zu richten.
 Beschwerdeniederschrift
 (3) Über jede mündliche Beschwerde ist eine Niederschrift zu verfassen, die alle Beschwerdepunkte zu enthalten hat. Diese Niederschrift ist dem Beschwerdeführer vorzulesen und nach Aufnahme aller Einwände gegen ihre Richtigkeit vom Verfasser und vom Beschwerdeführer zu unterfertigen.
 Beschwerde mehrerer Soldaten aus gleichem Anlaß
 (4) Erheben mehrere Soldaten aus gleichem Anlaß Beschwerde, so hat sie jeder für sich allein einzubringen. Soldaten, deren Interessen nach dem Wehrgesetz 1978 durch Soldatenvertreter wahrzunehmen sind, sowie Soldaten, die dem Geltungsbereich des Bundes-Personalvertretungsgesetzes unterliegen, bleibt es unbenommen, ihre Beschwerde gemeinsam durch ihren Soldatenvertreter bzw. durch das für sie zuständige Organ der Personalvertretung einbringen zu lassen.
 Erledigung von Beschwerden
-(5) Beschwerden sind ohne Verzögerung zu erledigen, spätestens aber innerhalb von sechs Wochen. Bei ordentlichen Beschwerden beginnt diese Frist am Tag der Einbringung, bei außerordentlichen Beschwerden am Tag, an dem die Empfehlung der Beschwerdekommission in militärischen Angelegenheiten beim Bundesministerium für Landesverteidigung einlangt. Die Erledigung hat
+(5) Beschwerden sind ohne Verzögerung zu erledigen, spätestens aber innerhalb von sechs Wochen. Bei ordentlichen Beschwerden beginnt diese Frist am Tag der Einbringung, bei außerordentlichen Beschwerden am Tag, an dem die Empfehlung der Parlamentarischen Bundesheerkommission beim Bundesministerium für Landesverteidigung einlangt. Die Erledigung hat
 - 1. die Feststellung, ob das Beschwerdevorbringen mit dem erhobenen Sachverhalt übereinstimmt,
 - 2. erforderlichenfalls die Würdigung der geltend gemachten Beschwerdegründe sowie
 - 3. allfällige Maßnahmen auf Grund des Beschwerdevorbringens
@@ -245,17 +245,17 @@ Weiterführung der Beschwerde
 (7) Wird einer ordentlichen Beschwerde zur Gänze oder teilweise nicht entsprochen oder wird eine Beschwerde nicht rechtzeitig erledigt, so ist der Beschwerdeführer berechtigt, die Beschwerde spätestens am siebenten Tag nach Erhalt der Mitteilung (§ 12 Abs. 6) bzw. nach Ablauf der Frist zu ihrer Erledigung (§ 12 Abs. 5) zum nächsthöheren Vorgesetzten weiterzuführen. Der letzte Satz des Abs. 3 gilt sinngemäß. Die Weiterführung der ordentlichen Beschwerde ist nur bis zum Kommandanten des zuständigen Heereskörpers zulässig. Ist dieser jedoch als erster zur Erledigung der Beschwerde zuständig, so kann die ordentliche Beschwerde unter den im ersten Satz angeführten Voraussetzungen bis zu dem diesem Kommandanten übergeordneten Vorgesetzten weitergeführt werden. Dieser hat sie endgültig zu erledigen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40017541","since":"2001-07-01","amended_by":"BGBl. II Nr. 134/2001"} -->
+<!-- {"label":"§ 14","id":"NOR40219974","since":"2019-12-21","amended_by":"BGBl. II Nr. 422/2019"} -->
 
 **Außerordentliche Beschwerde**
 Einbringen
 § 14. (1) Die außerordentliche Beschwerde kann
 - 1. bei der militärischen Dienststelle, bei der der Beschwerdeführer Dienst versieht, oder
-- 2. unmittelbar bei der beim Bundesministerium für Landesverteidigung eingerichteten Beschwerdekommission in militärischen Angelegenheiten
+- 2. unmittelbar bei der Parlamentarischen Bundesheerkommission
 eingebracht werden.
 Weiterleitung
-(2) Eine nach Abs. 1 Z. 1 eingebrachte außerordentliche Beschwerde bzw. die Niederschrift über eine solche Beschwerde ist ohne Stellungnahme und Zwischenerledigung unverzüglich unter Ausschluß des Dienstweges an die Beschwerdekommission in militärischen Angelegenheiten weiterzuleiten.
-(3) Die außerordentliche Beschwerde ist vom Bundesminister für Landesverteidigung zu erledigen (§ 12 Abs. 5). Liegt eine Empfehlung der Beschwerdekommission in militärischen Angelegenheiten vor, so ist auf diese Bedacht zu nehmen.
+(2) Eine nach Abs. 1 Z. 1 eingebrachte außerordentliche Beschwerde bzw. die Niederschrift über eine solche Beschwerde ist ohne Stellungnahme und Zwischenerledigung unverzüglich unter Ausschluß des Dienstweges an die Parlamentarische Bundesheerkommission weiterzuleiten.
+(3) Die außerordentliche Beschwerde ist vom Bundesminister für Landesverteidigung zu erledigen (§ 12 Abs. 5). Liegt eine Empfehlung der Parlamentarischen Bundesheerkommission vor, so ist auf diese Bedacht zu nehmen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12060363","since":"1979-03-01"} -->
@@ -401,11 +401,11 @@ Volle Bereitschaft
 (9) Bei Anordnung der vollen Bereitschaft haben sich alle Truppen in ihren Unterkünften zu jederzeitiger Verwendung zur Verfügung zu halten. Jeweils ein Drittel hat strenge Bereitschaft zu halten. Soldaten dürfen die Unterkunft einzeln und unbewaffnet nicht verlassen. Alle militärischen Objekte sind durch Wachen zu sichern. Streifen müssen mindestens die Stärke einer Schützengruppe haben.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40017542","since":"2001-07-01","amended_by":"BGBl. II Nr. 134/2001"} -->
+<!-- {"label":"§ 22","id":"NOR40219975","since":"2019-12-21","amended_by":"BGBl. II Nr. 422/2019"} -->
 
 **Wachdienst**
 Begriff
-§ 22. (1) Der Wachdienst als Dienst zum Schutz und zur Sicherung bestimmter Personen und Sachen auf Grund eines Wachauftrages ist von Soldaten als Wachkommandanten oder Posten oder Streifen oder Bedeckungen oder Wachbereitschaften zu versehen (Wachen). Soweit Soldaten vom Tag oder Militärstreifen Aufgaben zum Schutz und zur Sicherung von Personen und Sachen wahrzunehmen haben, gelten sie ebenfalls als Wachen. Auf diese Soldaten sind die Bestimmungen über den Wachdienst entsprechend ihrer jeweiligen Verwendung anzuwenden.
+§ 22. (1) Der Wachdienst als Dienst zum Schutz und zur Sicherung bestimmter Personen und Sachen auf Grund eines Wachauftrages ist von Soldaten als Wachkommandanten oder Posten oder Streifen oder Bedeckungen oder Wachbereitschaften zu versehen (Wachen). Soweit Soldaten vom Tag oder Angehörige der Militärpolizei Aufgaben zum Schutz und zur Sicherung von Personen und Sachen wahrzunehmen haben, gelten sie ebenfalls als Wachen. Auf diese Soldaten sind die Bestimmungen über den Wachdienst entsprechend ihrer jeweiligen Verwendung anzuwenden.
 Wachauftrag
 (2) Der Wachauftrag hat zu enthalten
 - 1. die genaue Bezeichnung der zu bewachenden Personen oder Sachen,
@@ -579,12 +579,13 @@ Beendigung der Assistenz
 (2) An anderen Veranstaltungen dürfen Soldaten in Uniform mit Bewilligung des zuständigen Militärkommandanten teilnehmen. Diese Bewilligung darf nur erteilt werden, wenn die Veranstaltung keinen parteipolitischen Charakter trägt und erwartet werden kann, daß sie einen solchen auch nicht durch die Veranstalter erhält.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40167521","since":"2014-12-19","amended_by":"BGBl. II Nr. 362/2014"} -->
+<!-- {"label":"§ 35","id":"NOR40219976","since":"2019-12-21","amended_by":"BGBl. II Nr. 422/2019"} -->
 
 **Schlußbestimmungen**
 § 35. (1) Diese Verordnung tritt mit 1. März 1979 in Kraft.
 (2) Die Promulgationsklausel, § 2 Z 6, § 2a samt Überschrift, § 8 Abs. 5, § 10 Abs. 1, 2, 3, 8 und 10, § 20 Abs. 2, § 29 Abs. 1, § 30 Abs. 5 sowie § 31 Abs. 2, jeweils in der Fassung der Verordnung BGBl. II Nr. 7/1998, sind mit 16. Jänner 1998 in Kraft getreten.
 (3) Die Promulgationsklausel, das Inhaltsverzeichnis, § 2 Z 3, § 12 Abs. 2, § 14 Abs. 3, § 22 Abs. 1 und 2, § 24 Abs. 6 sowie § 28, jeweils in der Fassung der Verordnung BGBl. II Nr. 134/2001, treten mit 1. Juli 2001 in Kraft.
 (3a) Die Promulgationsklausel und § 21 Abs. 1, jeweils in der Fassung der Verordnung BGBl. II Nr. 362/2014, treten mit 1. Jänner 2015 in Kraft.
+(3b) § 2a, § 12 Abs. 2 und 5, § 14 und § 22 Abs. 1, jeweils in der Fassung der Verordnung BGBl. II Nr. 422/2019, treten mit dem der Kundmachung folgenden Tag in Kraft.
 (4) Mit Ablauf des 28. Februar 1979 tritt die Verordnung der Bundesregierung vom 2. Juni 1970, BGBl. Nr. 193, womit die Allgemeinen Dienstvorschriften für das Bundesheer erlassen werden, außer Kraft.
 (5) Mit Ablauf des 30. Juni 2001 treten § 22 Abs. 12 sowie § 25 samt Überschrift außer Kraft.
