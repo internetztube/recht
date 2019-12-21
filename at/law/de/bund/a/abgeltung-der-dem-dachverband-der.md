@@ -23,6 +23,7 @@ language_status: "official"
 § 2. Die Vergütung gemäß § 1 wird vom Arbeitsmarktservice jeweils bis spätestens 31. Jänner des auf das betroffene Kalenderjahr nachfolgenden Jahres, erstmals für das Kalenderjahr 1992 bis spätestens 31. Jänner 1993, an den Hauptverband entrichtet.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12106534","since":"1993-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40220446","since":"2019-12-21","amended_by":"BGBl. II Nr. 429/2019"} -->
 
-§ 3. Diese Verordnung tritt mit 1. Jänner 1993 in Kraft.
+§ 3. (1) Diese Verordnung tritt mit 1. Jänner 1993 in Kraft.
+(2) Die Überschrift sowie die §§ 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 429/2019 treten mit 1. Jänner 2020 in Kraft.
