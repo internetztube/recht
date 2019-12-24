@@ -77,13 +77,15 @@ language_status: "official"
 - 2. Der Antragsteller hat mindestens vier Wochen vor der Vorlage geänderter Typen oder Ausführungsformen von Handfeuerwaffen und/oder höchstbeanspruchter Teile von Handfeuerwaffen dem zuständigen Beschussamt die Bezug habenden Unterlagen in zweifacher Ausfertigung zu übermitteln.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40001349","since":"1999-10-16"} -->
+<!-- {"label":"§ 8","id":"NOR40220401","since":"2019-12-24","amended_by":"BGBl. II Nr. 432/2019"} -->
 
-§ 8. Die Entsendung von Bediensteten der Beschussämter an eine eingerichtete Nebenstelle erfolgt nach Vorlage der in § 7 bezeichneten Unterlagen in Absprache zwischen dem Antragsteller und dem zuständigen Beschussamt.
+§ 8. (1) Die Entsendung von Bediensteten der Beschussämter an eine eingerichtete Nebenstelle erfolgt nach Vorlage der in § 7 bezeichneten Unterlagen in Absprache zwischen dem Antragsteller und dem zuständigen Beschussamt.
+(2) Die Bediensteten des Beschussamtes sind ermächtigt, dem gemäß § 4 Z 4 zur Verfügung gestellten Personal des Herstellers oder des Importeurs diejenigen Anweisungen zu erteilen, die notwendig sind, um die vorschriftsgemäße Durchführung des Beschusses sicher zu stellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40001350","since":"1999-10-16"} -->
+<!-- {"label":"§ 9","id":"NOR40220402","since":"2019-12-24","amended_by":"BGBl. II Nr. 432/2019"} -->
 
 **3. Abschnitt**
-**Außerkrafttreten von Rechtsvorschriften**
-§ 9. Mit dem Inkrafttreten dieser Verordnung tritt § 3 der Verordnung des Bundesministeriums für Handel und Wiederaufbau vom 8. September 1951 zur Durchführung des Bundesgesetzes vom 20. Juni 1951, BGBl. Nr. 141, über die obligatorische Erprobung aller Handfeuerwaffen und Patronen (Beschussgesetz), BGBl. Nr. 224/1951, außer Kraft.
+**Inkrafttreten; Außerkrafttreten**
+§ 9. (1) Mit dem Inkrafttreten dieser Verordnung tritt § 3 der Verordnung des Bundesministeriums für Handel und Wiederaufbau vom 8. September 1951 zur Durchführung des Bundesgesetzes vom 20. Juni 1951, BGBl. Nr. 141, über die obligatorische Erprobung aller Handfeuerwaffen und Patronen (Beschussgesetz), BGBl. Nr. 224/1951, außer Kraft.
+(2) Der Titel, § 8, die Überschrift des 3. Abschnitts und die Bezeichnung des § 9 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 432/2019 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
