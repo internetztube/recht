@@ -248,13 +248,14 @@ angetreten werden. In diesem Fall hat der Arbeitnehmer dies dem Arbeitgeber eins
 - 2. in § 1 Abs. 1 Z 4 angeführten Dienstverhältnis,
 - 3. Dienstverhältnis gemäß § 1 Abs. 2 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86,
 stehen, gelten die Abweichungen der folgenden Absätze.
+(1a) Abschnitt 1a ist nicht anzuwenden.
 (2) § 2 Abs. 5 letzter Satz und § 5 Abs. 3 letzter Satz ist mit der Maßgabe anzuwenden, dass Karenz gewährt werden kann, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (3) Lehrer können aufgeschobene Karenz nicht in den letzten vier Monaten des Schuljahres in Anspruch nehmen.
 (4) § 2 Abs. 8 ist nicht anzuwenden. Wird der gemeinsame Haushalt des Vaters mit dem Kind aufgehoben, so endet die Karenz nach diesem Bundesgesetz. Der Bedienstete gilt ab diesem Zeitpunkt bis zum Ende der ursprünglich nach diesem Bundesgesetz gewährten Karenz als gegen Entfall der Bezüge im Sinne der dienstrechtlichen Vorschriften beurlaubt. Wenn es der Dienstgeber jedoch begehrt, hat der Bedienstete vorzeitig den Dienst anzutreten.
 (5) § 4 ist mit der Maßgabe anzuwenden, dass der Beamte aufgeschobene Karenz zu dem von ihm gewünschten Zeitpunkt in Anspruch nehmen kann.
 (6) § 4 Abs. 3 zweiter bis letzter Satz und Abs. 4 zweiter Satz ist auf Bundesbeamte, Landeslehrer (§ 1 Abs. 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrer (§ 1 Abs. 1 LLDG 1985), Klassenlehrer, Richteramtsanwärter und Richter nicht anzuwenden.
 (7) Statt § 7 Abs. 3 sind die §§ 20 bis 22 MSchG anzuwenden.
-(8) § 7b Abs. 2 ist auf Lehrer, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, und auf Beamte des Schulaufsichtsdienstes nicht anzuwenden.
+(8) § 7b Abs. 2 ist auf Lehrer, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, auf Beamte des Schulaufsichtsdienstes, auf Bedienstete des Schulqualitätsmanagements und auf Bedienstete in der Schulevaluation nicht anzuwenden.
 (9) Eine Beschäftigung im Sinne des § 7b Abs. 3 bedarf der Genehmigung durch die Dienstbehörde (Personalstelle). § 56 Abs. 4 BDG 1979 ist anzuwenden.
 (9a) § 7c ist mit den Änderungen anzuwenden, die sich aus § 23 Abs. 5 MSchG ergeben.
 (10) § 8 Abs. 1 ist auf Bundesbeamte, Landeslehrer (§ 1 Abs. 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrer (§ 1 Abs. 1 LLDG 1985) und Klassenlehrer mit der Maßgabe anzuwenden, dass diese Beamten einen Anspruch auf Teilzeitbeschäftigung längstens bis zum Ablauf des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes haben. Die Bestimmungen des § 8 Abs. 1 betreffend Ausmaß und Lage der Teilzeitbeschäftigung und § 8b Abs. 5 und 6 sind mit folgenden Abweichungen anzuwenden:
