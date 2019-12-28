@@ -494,7 +494,7 @@ Anm. 1: Art. 20 Z 1 der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, lautet:
 § 22a. Beamtinnen und Vertragsbedienstete, die gemäß § 3 Abs. 3 nicht beschäftigt werden dürfen, haben keinen Anspruch nach § 14 Abs. 2 für Zeiten, während derer ein Anspruch nach § 13d Gehaltsgesetz 1956 (GehG), BGBl Nr. 54 oder § 24b VBG besteht.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40229843","since":"2019-08-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 23","id":"NOR40229844","since":"2019-12-28","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 23. (1) § 15 Abs. 3 letzter Satz und § 15a Abs. 3 letzter Satz sind mit der Maßgabe anzuwenden, dass Karenz gewährt werden kann, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) § 15b ist mit der Maßgabe anzuwenden, dass die Beamtin aufgeschobene Karenz zu dem von ihr gewünschten Zeitpunkt in Anspruch nehmen kann.
@@ -637,7 +637,7 @@ liegen.
 (5) Soweit § 35 Abs. 3 eine Befreiung von den Stempelgebühren vorsieht, ist der Bundesminister für Finanzen und soweit diese Bestimmung eine Befreiung von den Bundesverwaltungsabgaben vorsieht, der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen mit der Vollziehung betraut.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40215893","since":"2019-07-24","amended_by":"BGBl. I Nr. 68/2019"} -->
+<!-- {"label":"§ 40","id":"NOR40220079","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 § 40. (1) Die §§ 3 Abs. 4, 6 und 7, 4 Abs. 2 Z 2, 4, 9 und 10, 4 Abs. 5 und 6, 5 Abs. 1 und 5, 8, 10 Abs. 4 und 6, 10a, 11, 12, 14 Abs. 1 und 4, 15 Abs. 2, 15c Abs. 2 bis 6, 15d Abs. 1, 19, 21, 22, 23 Abs. 2, 24, 25, 27, 29 Abs. 1, 35, 36, 37 Abs. 1, 39 Abs. 1 Z 4 lit. c und 38a sowie der Entfall der §§ 26 und 28, in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 36 und die Bezeichnung des früheren § 39 Abs. 6 als § 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -685,3 +685,4 @@ liegen.
 (27) § 17 samt Überschrift und § 32 treten mit Ablauf des 30. Juni 2017 außer Kraft. § 25 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, tritt mit 1. Juli 2017 in Kraft.
 (28) § 4 Abs. 2 Z 4, § 6 Abs. 2 und 3 sowie § 7 Abs. 2 Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2017 treten mit 1. August 2017 in Kraft. § 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2017 tritt mit 1. Jänner 2018 in Kraft. Verordnungen auf Grund des § 3 Abs. 3 können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden, dürfen jedoch frühestens mit 1. Jänner 2018 in Kraft gesetzt werden.
 (29) § 15f Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2019 ritt mit 1. August 2019 in Kraft und gilt für Mütter (Adoptiv- oder Pflegemütter), deren Kind ab diesem Zeitpunkt geboren (adoptiert oder in unentgeltliche Pflege genommen) wird.
+(30) § 23 Abs. 6 in der Fassung der 3. Dienstrechts-Novelle 2019, BGBl. I Nr. 112/2019, tritt mit dem der Kundmachung folgenden Tag in Kraft.
