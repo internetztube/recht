@@ -1845,7 +1845,7 @@ im Anwendungsbereich dieses Bundesgesetzes abzuschließen.
 - 6. Durchführungsbeschluss (EU) 2017/1870 über die Veröffentlichung der Fundstelle der europäischen Norm für die elektronische Rechnungsstellung und die Liste von Syntaxen gemäß der Richtlinie 2014/55/EU, ABl. Nr. L 266 vom 17.10.2017 S. 19.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40181856","since":"2016-06-16","amended_by":"BGBl. II Nr. 148/2016"} -->
+<!-- {"label":"Anl. 1","id":"NOR40220465","since":"2019-12-28","amended_by":"BGBl. II Nr. 436/2019"} -->
 
 **Anhang I**
 **Liste der Militärausrüstung**
@@ -1894,7 +1894,7 @@ im Anwendungsbereich dieses Bundesgesetzes abzuschließen.
 - 15. Ausschließlich für die Entwicklung, Herstellung, Prüfung und Kontrolle der in dieser Liste aufgeführten Waffen, Munition und rein militärischen Geräte entwickelte Maschinen, Ausrüstungen und Werkzeuge.
 **TEIL B**
 **Militärgüter gemäß der Militärgüterliste der EU**
-Militärgüter, die in der Gemeinsamen Militärgüterliste der Europäischen Union, ABl. Nr. C 122 vom 06.04.2016 S. 1, angeführt sind
+Militärgüter, die in der Gemeinsamen Militärgüterliste der Europäischen Union, ABl. Nr. C 95 vom 12.03.2019 S. 1, angeführt sind.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40136504","since":"2012-04-01"} -->
