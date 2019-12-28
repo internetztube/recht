@@ -288,7 +288,7 @@ an Dienstleistung entfallen.
 (2) Die Inhaberin oder der Inhaber der Leitungsfunktion hat für ihre oder seine Vertretung eine Diensteinteilung dahingehend zu treffen, dass während ihrer oder seiner Abwesenheit eine dauernde Vertretung sicher gestellt ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40211730","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40220140","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Entgelt**
 § 19. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -303,7 +303,7 @@ an Dienstleistung entfallen.
 (2) Bei der Anwendung des § 15 VBG gelten
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
 - 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen.
-(3) § 26 Abs. 3 VBG ist mit der Maßgabe anzuwenden, dass mit Wirkung für die Dauer der Zugehörigkeit zur Entlohnungsgruppe pd nach dieser Bestimmung Zeiten bis zum Höchstausmaß von zwölf Jahren berücksichtigt werden können.
+(Anm.: Abs. 3 aufgehoben durch Art. 8 Z 2, BGBl. I Nr. 112/2019)
 (4) Abweichend von den allgemeinen Bestimmungen über die Vorrückung betragen die für die Vorrückung in weitere Entlohnungsstufen erforderlichen Zeiträume in der Entlohnungsgruppe pd
 - 1. in die Entlohnungsstufe 2 drei Jahre und sechs Monate,
 - 2. in die Entlohnungsstufe 3 fünf Jahre,
@@ -469,7 +469,7 @@ sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienst
 § 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40213466","since":"2019-03-26","amended_by":"BGBl. I Nr. 25/2019"} -->
+<!-- {"label":"§ 31","id":"NOR40220141","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 § 31. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -520,6 +520,11 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 2. § 20 Abs. 4 Z 1 bis 3 mit 1. September 2019,
 - 3. § 12 Abs. 6 Z 4 und 5 mit dem der Kundmachung folgenden Tag.
 (21) § 26a samt Überschrift in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, tritt mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
+(22) In der Fassung der 3. Dienstrechts-Novelle 2019, BGBl. I Nr. 112/2019, treten in Kraft:
+- 1. § 6 Abs. 4 mit 1. September 2019,
+- 2. § 31 Abs. 19 mit 31. Dezember 2019,
+- 3. § 19 Abs. 1, § 20 Abs. 4 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 sowie § 25 Abs. 1 und 2 mit 1. Jänner 2020,
+- 4. der Entfall des § 19 Abs. 3 mit Ablauf des 8. Juli 2019.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40205853","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
