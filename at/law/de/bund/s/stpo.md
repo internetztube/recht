@@ -174,7 +174,7 @@ aufzuheben.
 (3) Die Staatsanwaltschaft ist auch für die Erledigung von Rechtshilfeersuchen in- und ausländischer Justizbehörden zuständig, soweit im Einzelnen nichts anderes bestimmt wird.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40202482","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 20a","id":"NOR40219960","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
 
 **Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA)**
 § 20a. (1) Der WKStA obliegt für das gesamte Bundesgebiet die Leitung des Ermittlungsverfahrens, dessen Beendigung im Sinne des 10. und 11. Hauptstücks sowie die Einbringung der Anklage und deren Vertretung im Hauptverfahren und im Verfahren vor dem Oberlandesgericht wegen folgender Vergehen oder Verbrechen:
@@ -584,21 +584,22 @@ aufzuheben.
 (3) Einfache Auskünfte können auch mündlich erteilt werden. Hiefür gelten die Bestimmungen über Akteneinsicht sinngemäß.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40153714","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
+<!-- {"label":"§ 52","id":"NOR40217872","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 § 52. (1) Soweit dem Beschuldigten Akteneinsicht zusteht, sind ihm auf Antrag und gegen Gebühr Kopien (Ablichtungen oder andere Wiedergaben des Akteninhalts) auszufolgen oder ist ihm nach Maßgabe der technischen Möglichkeiten zu gestatten, Kopien selbst herzustellen, sofern dieses Recht nicht durch einen Verteidiger ausgeübt wird (§ 57 Abs. 2). Ton- oder Bildaufnahmen, deren Besitz allgemein verboten ist, oder die Inhalte betreffen, die gemäß § 51 Abs. 2 erster Satz der Akteneinsicht nicht unterliegen, sind davon ausgenommen; betrifft deren Inhalt schutzwürdige Geheimhaltungsinteressen anderer Beteiligter des Verfahrens oder Dritter, so ist dem Beschuldigten die Pflicht zur Geheimhaltung dieser Aufnahmen aufzuerlegen (§ 301 Abs. 2 StGB). Sofern dies zur Gewährleistung der Datensicherheit erforderlich ist, sind dem Beschuldigten die Kopien auf von den Strafverfolgungsbehörden zur Verfügung gestellten Datenträgern gegen den Ersatz deren Anschaffungskosten zu übergeben.
 (2) In folgenden Fällen hat der Beschuldigte keine Gebühren nach Abs. 1 zu entrichten:
 - 1. wenn und so lange ihm Verfahrenshilfe bewilligt wurde,
 - 2. wenn er sich in Haft befindet, bis zur ersten Haftverhandlung oder zur früher stattfindenden Hauptverhandlung hinsichtlich aller Aktenstücke, die für die Beurteilung des Tatverdachts oder der Haftgründe von Bedeutung sein können,
-- 3. für Befunde und Gutachten von Sachverständigen, Behörden, Dienststellen und Anstalten.
+- 3. für Befunde und Gutachten von Sachverständigen, Behörden, Dienststellen und Anstalten,
+- 4. für die Herstellung einer Abschrift oder Kopie des Protokolls seiner Vernehmung (§ 96 Abs. 5).
 (3) Dem Verfahrenshilfeverteidiger sind unverzüglich Kopien des Aktes von Amts wegen, im Haftfall durch das Gericht zuzustellen. Gleiches gilt für die Fälle des Abs. 2 Z 2 und 3. Der Verteidiger des in Haft befindlichen Beschuldigten kann beantragen, dass ihm durch die Staatsanwaltschaft Kopien der in Abs. 2 Z 2 und 3 angeführten Aktenstücke auch in weiterer Folge von Amts wegen übermittelt werden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40105979","since":"2009-06-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 53","id":"NOR40217873","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Verfahren bei Akteneinsicht**
 § 53. (1) Einsicht in den jeweiligen Akt kann im Ermittlungsverfahren bei der Staatsanwaltschaft und bis zur Erstattung des Abschlussberichts (§ 100 Abs. 2 Z 4) auch bei der Kriminalpolizei begehrt werden, im Hauptverfahren bei Gericht. Solange der Beschuldigte in Untersuchungshaft angehalten wird, hat ihm auf Antrag auch das Gericht Akteneinsicht in die im § 52 Abs. 2 Z 2 angeführten Aktenstücke zu gewähren.
-(2) Soweit Akteneinsicht zusteht, ist sie grundsätzlich während der Amtsstunden in den jeweiligen Amtsräumen zu ermöglichen. Im Rahmen der technischen Möglichkeiten kann sie auch über Bildschirm oder im Wege elektronischer Datenübertragung gewährt werden.
+(2) Soweit Akteneinsicht zusteht, ist sie grundsätzlich während der Amtsstunden in den jeweiligen Amtsräumen zu ermöglichen. Im Rahmen der technischen Möglichkeiten kann sie auch über Bildschirm oder im Wege elektronischer Datenübertragung gewährt werden. Es ist unzulässig, dem Beschuldigten oder seinem Vertreter Akten oder Teile davon zur Herstellung von Kopien [außerhalb des Amtsgebäudes] mitzugeben.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40202483","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -749,15 +750,16 @@ aufzuheben.
 (4) Der Bundesminister für Justiz ist ermächtigt, nähere Bestimmungen über die Voraussetzungen der Beauftragung einer Einrichtung nach Abs. 2 und im Einvernehmen mit der Bundesministerin für Bildung und Frauen sowie der Bundesministerin für Familien und Jugend über Qualitätsstandards der Prozessbegleitung, insbesondere über die Aus- und Weiterbildung von Prozessbegleitern, im Verordnungsweg zu erlassen.
 
 ## § 66a
-<!-- {"label":"§ 66a","id":"NOR40181062","since":"2016-06-01","amended_by":"BGBl. I Nr. 26/2016"} -->
+<!-- {"label":"§ 66a","id":"NOR40217874","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Besondere Schutzbedürftigkeit von Opfern**
-§ 66a. (1) Opfer haben das Recht auf ehestmögliche Beurteilung und Feststellung ihrer besonderen Schutzbedürftigkeit nach Maßgabe ihres Alters, ihres seelischen und gesundheitlichen Zustands sowie der Art und konkreten Umstände der Straftat. Als besonders schutzbedürftig gelten jedenfalls Opfer, die
-- 1. in ihrer sexuellen Integrität und Selbstbestimmung verletzt worden sein könnten,
-- 2. Gewalt in Wohnungen (§ 38a SPG) ausgesetzt gewesen sein könnten,
-- 3. minderjährig (§ 74 Abs. 1 Z 3 StGB) sind.
+§ 66a. (1) Opfer haben das Recht auf ehestmögliche Beurteilung und Feststellung ihrer besonderen Schutzbedürftigkeit nach Maßgabe ihres Alters, ihres seelischen und gesundheitlichen Zustands sowie der Art und konkreten Umstände der Straftat. Als besonders schutzbedürftig gelten jedenfalls Opfer,
+- 1. die in ihrer sexuellen Integrität und Selbstbestimmung verletzt worden sein könnten,
+- 2. zu deren Schutz ein Betretungs- und Annäherungsverbot zum Schutz vor Gewalt nach § 38a Abs. 1 SPG erteilt werden könnte,
+- 3. die minderjährig (§ 74 Abs. 1 Z 3 StGB) sind.
 (2) Besonders schutzbedürftige Opfer haben das Recht:
 - 1. zu verlangen, im Ermittlungsverfahren nach Möglichkeit von einer Person des gleichen Geschlechts vernommen zu werden,
+- 1a. zu verlangen, dass Dolmetschleistungen (§ 66 Abs. 3) bei Vernehmungen des Opfers im Ermittlungsverfahren und in der Hauptverhandlung nach Möglichkeit von einer Person des gleichen Geschlechts erbracht werden,
 - 2. die Beantwortung von Fragen nach Einzelheiten der Straftat, deren Schilderung sie für unzumutbar halten, oder nach Umständen aus ihrem höchstpersönlichen Lebensbereich zu verweigern (§ 158 Abs. 1 Z 2 und 3, Abs. 2),
 - 3. zu verlangen, im Ermittlungsverfahren und in der Hauptverhandlung auf schonende Weise vernommen zu werden (§§ 165, 250 Abs. 3), und zwar ein minderjähriges Opfer, das durch die dem Beschuldigten zur Last gelegte Straftat in seiner Geschlechtssphäre verletzt worden sein könnte, jedenfalls auf die in § 165 Abs. 3 beschriebene Art und Weise, gegebenenfalls durch einen Sachverständigen,
 - 4. zu verlangen, die Öffentlichkeit der Hauptverhandlung auszuschließen (§ 229 Abs. 1),
@@ -787,10 +789,10 @@ aufzuheben.
 (7) Privatbeteiligten ist – soweit ihnen nicht juristische Prozessbegleitung zu gewähren ist (§ 66 Abs. 2) – Verfahrenshilfe durch unentgeltliche Beigebung eines Rechtsanwalts zu bewilligen, soweit die Vertretung durch einen Rechtsanwalt im Interesse der Rechtspflege, vor allem im Interesse einer zweckentsprechenden Durchsetzung ihrer Ansprüche zur Vermeidung eines nachfolgenden Zivilverfahrens erforderlich ist, und sie außerstande sind, die Kosten ihrer anwaltlichen Vertretung ohne Beeinträchtigung des notwendigen Unterhalts zu bestreiten. Als notwendiger Unterhalt ist derjenige anzusehen, den die Person für sich und ihre Familie, für deren Unterhalt sie zu sorgen hat, zu einer einfachen Lebensführung benötigt. Für die Beigebung und Bestellung eines solchen Vertreters gelten die Bestimmungen der § 61 Abs. 4, § 62 Abs. 1, 2 und 4 sowie § 63 Abs. 1 sinngemäß.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40050527","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 68","id":"NOR40217875","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Akteneinsicht**
-§ 68. (1) Privatbeteiligte und Privatankläger sind zur Akteneinsicht berechtigt, soweit ihre Interessen betroffen sind; hiefür gelten die §§ 51, 52 Abs. 1, Abs. 2 Z 1 und 3 sowie 53 sinngemäß. Im Übrigen darf die Akteneinsicht nur verweigert oder beschränkt werden, soweit durch sie der Zweck der Ermittlungen oder eine unbeeinflusste Aussage als Zeuge gefährdet wäre.
+§ 68. (1) Privatbeteiligte und Privatankläger sind zur Akteneinsicht berechtigt, soweit ihre Interessen betroffen sind; hiefür gelten die §§ 51, 52 Abs. 1, Abs. 2 Z 1, 3 und 4 sowie 53 sinngemäß. Im Übrigen darf die Akteneinsicht nur verweigert oder beschränkt werden, soweit durch sie der Zweck der Ermittlungen oder eine unbeeinflusste Aussage als Zeuge gefährdet wäre.
 (2) Dieses Recht auf Akteneinsicht steht auch Opfern zu, die nicht als Privatbeteiligte am Verfahren mitwirken.
 (3) Das Verbot der Veröffentlichung nach § 54 gilt für Opfer, Privatbeteiligte und Privatankläger sinngemäß.
 
@@ -803,11 +805,17 @@ aufzuheben.
 (3) Im Fall einer Sicherstellung nach § 110 Abs. 1 Z 2 hat die Staatsanwaltschaft die Rückgabe des Gegenstandes an das Opfer anzuordnen, wenn eine Beschlagnahme aus Beweisgründen nicht erforderlich ist und in die Rechte Dritter dadurch nicht eingegriffen wird.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40208400","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
+<!-- {"label":"§ 70","id":"NOR40217876","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Recht auf Information**
-§ 70. (1) Sobald ein Ermittlungsverfahren gegen einen bestimmten Beschuldigten geführt wird, hat die Kriminalpolizei oder die Staatsanwaltschaft Opfer über ihre wesentlichen Rechte (§§ 66 bis 67) zu informieren. Dies darf nur solange unterbleiben, als dadurch der Zweck der Ermittlungen gefährdet wäre. Opfer im Sinn des § 65 Z 1 lit. a oder b sowie Opfer (§ 65 Z 1) terroristischer Straftaten (§ 278c StGB) sind spätestens vor ihrer ersten Befragung über die Voraussetzungen der Prozessbegleitung und besonders schutzbedürftige Opfer über ihre Rechte nach § 66a zu informieren. Opfer im Sinn des § 65 Z 1 sind überdies spätestens im Zeitpunkt ihrer Vernehmung im Sinne der §§ 172, Abs. 4, 177 Abs. 5 und 181a sowie darüber zu informieren, dass sie berechtigt sind, auf Antrag unverzüglich von der Flucht und Wiederergreifung des Geflohenen (§ 106 Abs. 4 StVG) sowie vom ersten unbewachten Verlassen der Anstalt oder von der bevorstehenden oder erfolgten Entlassung des Strafgefangenen (§ 149 Abs. 5 StVG) verständigt zu werden. § 50 Abs. 2 gilt sinngemäß.
-(2) Nach erfolgter Belehrung kann das Opfer in jeder Lage des Verfahrens erklären, auf weitere Verständigungen und Ladungen zu verzichten, in welchem Fall von einer weiteren Beteiligung des Opfers am Verfahren Abstand zu nehmen ist.
+§ 70. (1) Sobald ein Ermittlungsverfahren geführt wird, hat die Kriminalpolizei oder die Staatsanwaltschaft Opfer über ihre wesentlichen Rechte (§§ 66 bis 67) zu informieren. Dies darf nur so lange unterbleiben, als besondere Umstände befürchten lassen, dass ansonsten der Zweck der Ermittlungen gefährdet wäre. Opfer im Sinn des § 65 Z 1 sind spätestens im Zeitpunkt ihrer Vernehmung darüber zu informieren, dass sie berechtigt sind, auf Antrag unverzüglich von
+- 1. der Freilassung des Beschuldigten (§ 172 Abs. 4, § 177 Abs. 5),
+- 2. der Flucht des in der Untersuchungshaft befindlichen Beschuldigten und seiner Wiederergreifung (§ 181a),
+- 3. der Flucht und Wiederergreifung des Geflohenen (§ 106 Abs. 4 StVG) sowie
+- 4. dem ersten unbewachten Verlassen der Anstalt oder der bevorstehenden oder erfolgten Entlassung des Strafgefangenen (§ 149 Abs. 5 StVG)
+verständigt zu werden. § 50 Abs. 2 gilt sinngemäß.
+(2) Spätestens vor ihrer ersten Vernehmung sind Opfer im Sinn des § 65 Z 1 lit. a oder b sowie Opfer (§ 65 Z 1) terroristischer Straftaten (§ 278c StGB) überdies über die Voraussetzungen der Prozessbegleitung und besonders schutzbedürftige Opfer über ihre Rechte nach § 66a zu informieren.
+(3) Nach erfolgter Belehrung kann das Opfer in jeder Lage des Verfahrens erklären, auf weitere Verständigungen und Ladungen zu verzichten, in welchem Fall von einer weiteren Beteiligung des Opfers am Verfahren Abstand zu nehmen ist.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40050530","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -863,7 +871,7 @@ aufzuheben.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 71/2014)
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40202487","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 76","id":"NOR40217877","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **2. Abschnitt**
 **Amts- und Rechtshilfe, Akteneinsicht**
@@ -872,18 +880,11 @@ aufzuheben.
 (2) Ersuchen von kriminalpolizeilichen Behörden, Staatsanwaltschaften und Gerichten, die sich auf Straftaten einer bestimmten Person beziehen, dürfen mit dem Hinweis auf bestehende gesetzliche Verpflichtungen zur Verschwiegenheit oder darauf, dass es sich um automationsunterstützt verarbeitete personenbezogene Daten handelt, nur dann abgelehnt werden, wenn entweder diese Verpflichtungen ausdrücklich auch gegenüber Strafgerichten auferlegt sind oder wenn der Beantwortung überwiegende öffentliche Interessen entgegenstehen, die im Einzelnen anzuführen und zu begründen sind.
 (2a) Wird einem Ersuchen einer Staatsanwaltschaft um Amts- oder Rechtshilfe von einem ersuchten Gericht nicht oder nicht vollständig entsprochen, so hat das dem ersuchten Gericht übergeordnete Oberlandesgericht auf Antrag der Staatsanwaltschaft ohne vorhergehende mündliche Verhandlung über die Rechtsmäßigkeit der unterlassenen Amts- oder Rechtshilfe oder über den sonstigen Gegenstand der Meinungsverschiedenheit zu entscheiden.
 (3) Auf den Verkehr mit ausländischen Behörden sind völkerrechtliche Verträge, das Auslieferungs- und Rechtshilfegesetz, das Bundesgesetz über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union sowie das Polizeikooperationsgesetz anzuwenden.
-(4) Eine Übermittlung von nach diesem Gesetz ermittelten personenbezogenen Daten setzt eine ausdrückliche gesetzliche Ermächtigung sowie die Zulässigkeit deren Verwendung in einem Strafverfahren als Beweis voraus. Sie hat zu unterbleiben, wenn im Einzelfall schutzwürdige Geheimhaltungsinteressen (§ 1 Abs. 1 DSG) die mit der Übermittlung verfolgten Zwecke überwiegen. Darüber hinaus dürfen
-- 1. personenbezogene Daten, die durch eine körperliche Untersuchung, eine molekulargenetische Untersuchung (§§ 123, 124) oder eine Ermittlungsmaßnahme nach dem 4. bis 6. Abschnitt des 8. Hauptstücks ermittelt worden sind, nur
-  - a) an Staatsanwaltschaften und Gerichte für Zwecke der Strafrechtspflege,
-  - b) an Sicherheitsbehörden außer im Fall des § 124 Abs. 5 für Zwecke der Sicherheitspolizei, soweit dies für die Abwehr mit beträchtlicher Strafe bedrohter Handlungen (§ 17 SPG) sowie die Abwehr erheblicher Gefahren für Leben, Leib oder Freiheit einer Person oder für erhebliche Sach- und Vermögenswerte erforderlich ist, sowie
-  - c) an Gerichte und andere Behörden für Zwecke der Durchführung von Verfahren wegen durch die Straftat verwirklichter Disziplinarvergehen oder aus dieser Tat abgeleiteter zivilrechtlicher Ansprüche;
-- 2. andere nach diesem Gesetz ermittelte personenbezogene Daten
-  - a) Staatsanwaltschaften und Gerichten für Zwecke der Straf- und Zivilrechtspflege,
-  - b) Sicherheitsbehörden und Kriminalpolizei für Zwecke der Sicherheitsverwaltung und der Strafrechtspflege,
-  - c) Finanzstrafbehörden für deren Dienste im Rahmen der Strafrechtspflege, sowie
-  - d) all den erwähnten Gerichten und Behörden zur Kontrolle der Rechtmäßigkeit des Handelns der genannten Organe
-übermittelt werden.
+(4) Eine Übermittlung personenbezogener Daten, die nach diesem Gesetz ermittelt wurden, darf nur an Behörden und Gerichte auf Grund einer ausdrücklichen gesetzlichen Ermächtigung sowie nur dann vorgenommen werden, wenn die Verwendung dieser Daten in einem Strafverfahren als Beweis zulässig ist. Sie hat zu unterbleiben, wenn
+- 1. die mit der Übermittlung verfolgten Zwecke nicht im gesetzlichen Zuständigkeitsbereich der ersuchenden Behörden und Gerichte liegen oder
+- 2. im Einzelfall schutzwürdige Geheimhaltungsinteressen (§ 1 Abs. 1 DSG) die mit der Übermittlung verfolgten Zwecke überwiegen, insbesondere wenn es sich um personenbezogene Daten handelt, die durch eine körperliche Untersuchung, eine molekulargenetische Untersuchung (§§ 123 und 124) oder eine Ermittlungsmaßnahme nach dem 4. bis 6. Abschnitt des 8. Hauptstücks ermittelt worden sind, oder eine Übermittlung den Zweck der Ermittlungen gefährden würde.
 (5) Vom Beginn und von der Beendigung eines Strafverfahrens gegen Beamte ist die Dienstbehörde zu verständigen.
+(6) Kriminalpolizei, Staatsanwaltschaften und Gerichte sind zum Zweck der Vorbeugung einer mit beträchtlicher Strafe bedrohten Handlung (§ 17 SPG) gegen Leben, Gesundheit, Freiheit oder Sittlichkeit berechtigt, nach diesem Gesetz ermittelte personenbezogene Daten, die zulässig in einem Strafverfahren Verwendung finden können, an die Teilnehmer einer sicherheitspolizeilichen Fallkonferenz (§ 22 Abs. 2 SPG) zu übermitteln. Dies hat jedenfalls dann zu unterbleiben, wenn im Einzelfall schutzwürdige Geheimhaltungsinteressen (§ 1 Abs. 1 DSG) die mit der Übermittlung verfolgten Zwecke überwiegen.
 
 ## § 76a
 <!-- {"label":"§ 76a","id":"NOR40128449","since":"2012-04-01","amended_by":"BGBl. I Nr. 33/2011"} -->
@@ -926,10 +927,10 @@ Die Bestimmungen der §§ 138 Abs. 5 und 139 gelten für diese Anordnung sinngem
 § 79. Soweit eine gesetzliche Anzeigepflicht besteht, sind der Kriminalpolizei, den Staatsanwaltschaften und den Gerichten zur Aufklärung einer Straftat einer bestimmten Person von Amts wegen oder auf Grund von Ersuchen Ablichtungen der Akten und sonstigen schriftlichen Aufzeichnungen zu übermitteln oder Akteneinsicht zu gewähren. Eine Berufung auf bestehende gesetzliche Verschwiegenheitspflichten ist insoweit unzulässig.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40181029","since":"2016-06-01","amended_by":"BGBl. I Nr. 26/2016"} -->
+<!-- {"label":"§ 80","id":"NOR40217878","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Anzeige- und Anhalterecht**
-§ 80. (1) Wer von der Begehung einer strafbaren Handlung Kenntnis erlangt, ist zur Anzeige an Kriminalpolizei oder Staatsanwaltschaft berechtigt. Einem Opfer (§ 65 Z 1), das Anzeige erstattet hat, ist eine schriftliche Bestätigung der Anzeige auszufolgen.
+§ 80. (1) Wer von der Begehung einer strafbaren Handlung Kenntnis erlangt, ist zur Anzeige an Kriminalpolizei oder Staatsanwaltschaft berechtigt. Einem Opfer (§ 65 Z 1), das Anzeige erstattet hat, ist eine schriftliche Bestätigung der Anzeige gebührenfrei auszufolgen.
 (2) Wer auf Grund bestimmter Tatsachen annehmen kann, dass eine Person eine strafbare Handlung ausführe, unmittelbar zuvor ausgeführt habe oder dass wegen der Begehung einer strafbaren Handlung nach ihr gefahndet werde, ist berechtigt, diese Person auf verhältnismäßige Weise anzuhalten, jedoch zur unverzüglichen Anzeige an das nächst erreichbare Organ des öffentlichen Sicherheitsdienstes verpflichtet.
 
 ## § 81
@@ -1079,7 +1080,7 @@ Die Bestimmungen der §§ 138 Abs. 5 und 139 gelten für diese Anordnung sinngem
 § 95. Vorbringen von Personen und andere bedeutsame Vorgänge sind derart schriftlich festzuhalten, dass ihr wesentlicher Inhalt nachvollzogen werden kann. Ein solcher Amtsvermerk ist jedenfalls vom aufnehmenden Organ und allenfalls von anderen Personen zu unterfertigen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40050555","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 96","id":"NOR40217879","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Protokoll**
 § 96. (1) Die Aufnahme von Beweisen ist in einem Protokoll zu dokumentieren, welches insbesondere zu enthalten hat:
@@ -1092,7 +1093,7 @@ Die Bestimmungen der §§ 138 Abs. 5 und 139 gelten für diese Anordnung sinngem
 (2) Das Protokoll ist vom Leiter der Amtshandlung oder von einer anderen geeigneten Person als Schriftführer zu erstellen. Es ist in Vollschrift abzufassen. Sofern es diktiert wird, hat dies für die Anwesenden hörbar zu geschehen. Es ist aber zulässig, vorläufig Kurzschrift zu verwenden oder das Diktat mit einem technischen Hilfsmittel aufzunehmen. Eine solche Vorgangsweise und ein allenfalls verkündeter Beschluss sind jedenfalls sogleich in Vollschrift festzuhalten. Kurzschrift und Tonaufnahme sind unverzüglich in Vollschrift zu übertragen, die Tonaufnahme ist überdies zuvor wiederzugeben, sofern dies einer der Beteiligten verlangt.
 (3) Soweit dies für die Beurteilung der Sache und der Ergebnisse der Amtshandlung erforderlich ist oder eine vernommene Person es verlangt, ist ihre Aussage im Protokoll wörtlich wieder zu geben; im Übrigen sind die Antworten ihrem wesentlichen Inhalt nach erzählungsweise festzuhalten. Die gestellten Fragen sind nur soweit aufzunehmen, als dies für das Verständnis der Antwort erforderlich ist.
 (4) Das Protokoll ist der vernommenen Person zur Durchsicht mit der Information vorzulegen, dass sie berechtigt ist, Ergänzungen oder Berichtigungen zu verlangen. Erhebliche Zusätze oder Einwendungen sind in einen Nachtrag aufzunehmen und gesondert zu unterfertigen. Sofern dies abgelehnt wird, hat die vernommene Person das Recht, dem Protokoll eine Stellungnahme beizufügen. Im Übrigen darf in dem einmal Niedergeschriebenen nichts Erhebliches ausgelöscht, zugesetzt oder verändert werden. Durchgestrichene Stellen sollen noch lesbar bleiben. Das Protokoll ist von der vernommenen Person auf jeder Seite und am Ende vom Leiter der Amtshandlung, vom Schriftführer und den übrigen Beteiligten zu unterschreiben.
-(5) Das Protokoll ist zum Akt zu nehmen. Soweit die vernommene Person zur Akteneinsicht berechtigt ist, ist ihr auf Verlangen sogleich eine Abschrift oder Kopie auszufolgen, sofern dem schutzwürdige Interessen des Verfahrens oder Dritter nicht entgegen stehen; § 54 ist anzuwenden. Auf Kurzschriften und Tonaufnahmen (Abs. 2) ist § 271 Abs. 6 anzuwenden.
+(5) Das Protokoll ist zum Akt zu nehmen. Soweit die vernommene Person zur Akteneinsicht berechtigt ist, ist ihr auf Verlangen sogleich gebührenfrei eine Abschrift oder Kopie auszufolgen, sofern dem schutzwürdige Interessen des Verfahrens oder Dritter nicht entgegen stehen; § 54 ist anzuwenden. Auf Kurzschriften und Tonaufnahmen (Abs. 2) ist § 271 Abs. 6 anzuwenden.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR40105984","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
@@ -1874,13 +1875,13 @@ Anm. 1: Art. 1 Z 57 der Novelle BGBl. I Nr. 157/2024 lautet: „§ 157 Abs. 2 wi
 (4) Es dürfen weder Versprechungen oder Vorspiegelungen noch Drohungen oder Zwangsmittel angewendet werden, um den Beschuldigten zu einem Geständnis oder zu anderen Angaben zu bewegen. Die Freiheit seiner Willensentschließung und seiner Willensbetätigung sowie sein Erinnerungsvermögen und seine Einsichtsfähigkeit dürfen durch keinerlei Maßnahmen oder gar Eingriffe in seine körperliche Integrität beeinträchtigt werden. Dem Beschuldigten gestellte Fragen müssen deutlich und klar verständlich und dürfen nicht unbestimmt, mehrdeutig oder verfänglich sein. Fragen, mit denen ihm Umstände vorgehalten werden, die erst durch seine Antwort festgestellt werden sollen, dürfen nur dann gestellt werden, wenn dies zum Verständnis des Zusammenhanges erforderlich ist; solche Fragen und die darauf gegebenen Antworten sind wörtlich zu protokollieren. Fragen, die eine vom Beschuldigten nicht zugestandene Tatsache als bereits zugestanden behandeln, sind nicht zulässig.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR40181045","since":"2016-06-01","amended_by":"BGBl. I Nr. 26/2016"} -->
+<!-- {"label":"§ 165","id":"NOR40217880","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Kontradiktorische Vernehmung des Beschuldigten oder eines Zeugen**
 § 165. (1) Eine kontradiktorische Vernehmung sowie die Ton- oder Bildaufnahme einer solchen Vernehmung des Beschuldigten oder eines Zeugen ist zulässig, wenn zu besorgen ist, dass die Vernehmung in einer Hauptverhandlung aus tatsächlichen oder rechtlichen Gründen nicht möglich sein werde.
 (2) Die kontradiktorische Vernehmung hat das Gericht auf Antrag der Staatsanwaltschaft in sinngemäßer Anwendung der Bestimmungen der §§ 249 und 250 durchzuführen (§ 104). Das Gericht hat der Staatsanwaltschaft, dem Beschuldigten, dem Opfer, dem Privatbeteiligten und deren Vertretern Gelegenheit zu geben, sich an der Vernehmung zu beteiligen und Fragen zu stellen.
 (3) Bei der Vernehmung eines besonders schutzbedürftigen Opfers (§ 66a) oder sonst eines Zeugen, auf den die in § 66a erwähnten Kriterien zutreffen, oder sonst im Interesse der Wahrheitsfindung ist auf Antrag der Staatsanwaltschaft oder von Amts wegen die Gelegenheit zur Beteiligung derart zu beschränken, dass die Beteiligten des Verfahrens (Abs. 2) und ihre Vertreter die Vernehmung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung mitverfolgen und ihr Fragerecht ausüben können, ohne bei der Befragung anwesend zu sein. Insbesondere beim Vorliegen besonderer Schutzbedürftigkeit kann ein Sachverständiger mit der Befragung beauftragt werden. In jedem Fall ist dafür Sorge zu tragen, dass eine Begegnung des Zeugen mit dem Beschuldigten und anderen Verfahrensbeteiligten möglichst unterbleibt.
-(4) Einen minderjährigen Zeugen, der durch die dem Beschuldigten zur Last gelegte Straftat in seiner Geschlechtssphäre verletzt worden sein könnte, hat das Gericht in jedem Fall auf die in Abs. 3 beschriebene Art und Weise zu vernehmen, die übrigen besonders schutzbedürftigen Opfer (§ 66a) und die in § 156 Abs. 1 Z 1 und 2 erwähnten Zeugen über ihren Antrag oder jenen der Staatsanwaltschaft.
+(4) Einen minderjährigen Zeugen, der durch die dem Beschuldigten zur Last gelegte Straftat in seiner Geschlechtssphäre verletzt worden sein könnte, hat das Gericht in jedem Fall auf die in Abs. 3 beschriebene Art und Weise zu vernehmen, die übrigen besonders schutzbedürftigen Opfer (§ 66a), die in § 156 Abs. 1 Z 1 erwähnten Zeugen sowie Zeugen, auf die die in § 66a Abs. 1 erwähnten Kriterien zutreffen, über ihren Antrag oder jenen der Staatsanwaltschaft.
 (5) Vor der Vernehmung hat das Gericht den Zeugen überdies darüber zu informieren, dass das Protokoll in der Hauptverhandlung verlesen und Ton- oder Bildaufnahmen der Vernehmung vorgeführt werden können, auch wenn er im weiteren Verfahren die Aussage verweigern sollte. Soweit ein Sachverständiger mit der Durchführung der Befragung beauftragt wurde (Abs. 3), obliegt diesem die Vornahme dieser Information und jener nach § 161 Abs. 1. Auf das Alter und den Zustand des Zeugen ist dabei Rücksicht zu nehmen. Die Informationen und darüber abgegebene Erklärungen sind zu protokollieren.
 (5a) Erfolgt die Vernehmung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung, so ist die Aufnahme in jedem Fall unverzüglich in Vollschrift zu übertragen und als Protokoll zum Akt zu nehmen. Im Fall einer Vernehmung eines Zeugen, der durch die dem Beschuldigten zur Last gelegte Straftat in seiner Geschlechtssphäre verletzt worden sein könnte, ist die Aufnahme durch das Gericht (§ 31 Abs. 1) zu verwahren und nach Einbringen der Anklage dem zuständigen Gericht zu übermitteln. Entgegen § 52 Abs. 1 besteht in diesem Fall kein Recht auf Ausfolgung einer Kopie.
 (6) Im Übrigen sind die Bestimmungen dieses Abschnitts sinngemäß anzuwenden.
@@ -1972,7 +1973,7 @@ Ist die schriftliche Belehrung in einer Sprache, die der Beschuldigten versteht,
 (4) Die Sicherheit ist vom Gericht auf Antrag der Staatsanwaltschaft oder von Amts wegen mit Beschluss für verfallen zu erklären, wenn sich der Beschuldigte dem Verfahren oder der Vollstreckung der Strafe und der Kosten des Verfahrens oder der Zahlung der Entschädigung an den Privatbeteiligten entzieht, insbesondere dadurch, dass er eine Ladung oder die Aufforderung zum Strafantritt oder Zahlung der Geldstrafe oder der Kosten des Verfahrens nicht befolgt. § 180 Abs. 4 letzter Satz und Abs. 5 gelten sinngemäß.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40050632","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 173","id":"NOR40217881","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **3. Abschnitt**
 **Untersuchungshaft**
@@ -1991,7 +1992,7 @@ Ist die schriftliche Belehrung in einer Sprache, die der Beschuldigten versteht,
 (5) Als gelindere Mittel sind insbesondere anwendbar:
 - 1. das Gelöbnis, bis zur rechtskräftigen Beendigung des Strafverfahrens weder zu fliehen noch sich verborgen zu halten noch sich ohne Genehmigung der Staatsanwaltschaft von seinem Aufenthaltsort zu entfernen,
 - 2. das Gelöbnis, keinen Versuch zu unternehmen, die Ermittlungen zu erschweren,
-- 3. in Fällen von Gewalt in Wohnungen (§ 38a SPG) das Gelöbnis, jeden Kontakt mit dem Opfer zu unterlassen, und die Weisung, eine bestimmte Wohnung und deren unmittelbare Umgebung nicht zu betreten oder ein bereits erteiltes Betretungsverbot nach § 38a Abs. 2 SPG oder eine einstweilige Verfügung nach § 382b EO nicht zu übertreten, samt Abnahme aller Schlüssel zur Wohnung,
+- 3. in den Fällen des § 38a Abs. 1 SPG das Gelöbnis, jeden Kontakt mit dem Opfer zu unterlassen, und die Weisung, eine bestimmte Wohnung sowie bestimmte sonstige Örtlichkeiten nicht zu betreten und sich dem Opfer nicht anzunähern oder ein bereits erteiltes Betretungs- und Annäherungsverbot zum Schutz vor Gewalt nach § 38a Abs. 1 SPG oder eine einstweilige Verfügung nach § 382b EO nicht zu übertreten, samt Abnahme aller Schlüssel zur Wohnung,
 - 4. die Weisung, an einem bestimmten Ort, bei einer bestimmten Familie zu wohnen, eine bestimmte Wohnung, bestimmte Orte oder bestimmten Umgang zu meiden, sich alkoholischer Getränke oder anderer Suchtmittel zu enthalten oder einer geregelten Arbeit nachzugehen,
 - 5. die Weisung, jeden Wechsel des Aufenthaltes anzuzeigen oder sich in bestimmten Zeitabständen bei der Kriminalpolizei oder einer anderen Stelle zu melden,
 - 6. die vorübergehende Abnahme von Identitäts-, Kraftfahrzeugs- oder sonstigen Berechtigungsdokumenten,
@@ -2347,10 +2348,10 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 (5) Verpflichtungen, die der Beschuldigte übernommen, und Zahlungen und sonstige Ausgleichsmaßnahmen, zu denen er sich bereit erklärt hat, werden mit der nachträglichen Fortsetzung des Verfahrens gegenstandslos. Die Bewährungshilfe endet; § 179 bleibt jedoch unberührt. Geldbeträge, die der Beschuldigte geleistet hat (§ 200), sind auf eine nicht bedingt nachgesehene Geldstrafe unter sinngemäßer Anwendung des § 38 Abs. 1 Z 1 StGB anzurechnen; im Übrigen sind sie zurückzuzahlen. Andere Leistungen sind nicht zu ersetzen, im Fall einer Verurteilung jedoch gleichfalls angemessen auf die Strafe anzurechnen. Dabei sind insbesondere Art und Dauer der Leistung zu berücksichtigen.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR40173772","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 206","id":"NOR40217882","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Rechte und Interessen der Opfer**
-§ 206. (1) Bei einem Vorgehen nach diesem Hauptstück sind stets die Interessen des Opfers, insbesondere jenes auf Wiedergutmachung zu prüfen und im größtmöglichen Ausmaß zu fördern. Das Opfer hat das Recht, eine Vertrauensperson beizuziehen. Jedenfalls sind Opfer unverzüglich im Sinne von § 70 Abs. 1 über ihre Rechte, insbesondere jenes auf Prozessbegleitung und die in Betracht kommenden Opferschutzeinrichtungen zu informieren. Soweit dies zur Wahrung ihrer Interessen und Rechte, insbesondere jenem auf Schadensgutmachung geboten erscheint, ist ihnen und ihrer Vertretung, jedenfalls im Fall von Gewalt in Wohnungen (§ 38a SPG) und bei Opfern im Sinn des § 65 Z 1 lit. a vor einem Rücktritt von der Verfolgung ausreichend Zeit zur Stellungnahme zu geben.
+§ 206. (1) Bei einem Vorgehen nach diesem Hauptstück sind stets die Interessen des Opfers, insbesondere jenes auf Wiedergutmachung zu prüfen und im größtmöglichen Ausmaß zu fördern. Das Opfer hat das Recht, eine Vertrauensperson beizuziehen. Jedenfalls sind Opfer unverzüglich im Sinne von § 70 Abs. 1 über ihre Rechte, insbesondere jenes auf Prozessbegleitung und die in Betracht kommenden Opferschutzeinrichtungen zu informieren. Soweit dies zur Wahrung ihrer Interessen und Rechte, insbesondere jenem auf Schadensgutmachung geboten erscheint, ist ihnen und ihrer Vertretung, jedenfalls im Fall eines erteilten Betretungs- und Annäherungsverbotes zum Schutz vor Gewalt nach § 38a Abs. 1 SPG und bei Opfern im Sinn des § 65 Z 1 lit. a vor einem Rücktritt von der Verfolgung ausreichend Zeit zur Stellungnahme zu geben.
 (2) Das Opfer ist jedenfalls zu verständigen, wenn sich der Beschuldigte bereit erklärt, aus der Tat entstandenen Schaden gutzumachen oder sonst zum Ausgleich der Folgen der Tat beizutragen. Gleiches gilt für den Fall, dass der Beschuldigte eine Pflicht übernimmt, welche die Interessen des Geschädigten unmittelbar berührt.
 
 ## § 207
@@ -2690,11 +2691,11 @@ kann die nach Abs. 4 vorbehaltene Verfolgung wieder aufgenommen werden, es sei d
 (3) Der Angeklagte kann zur Befragung eines Sachverständigen eine Person mit besonderem Fachwissen beiziehen, der ein Sitz neben dem Verteidiger zu gestatten ist. Diese darf den Verteidiger bei der Fragestellung unterstützen oder selbst Fragen zu Befund und Gutachten an den Sachverständigen richten.
 
 ## § 250
-<!-- {"label":"§ 250","id":"NOR40093209","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 250","id":"NOR40217883","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 § 250. (1) Der Vorsitzende ist befugt, ausnahmsweise den Angeklagten während der Abhörung eines Zeugen oder eines Mitangeklagten aus dem Sitzungssaal abtreten zu lassen. Er muß ihn aber, sobald er ihn nach seiner Wiedereinführung über den in seiner Abwesenheit verhandelten Gegenstand vernommen hat, von allem in Kenntnis setzen, was in seiner Abwesenheit vorgenommen wurde, insbesondere von den Aussagen, die inzwischen gemacht worden sind.
 (2) Ist diese Mitteilung unterblieben, so muß sie jedenfalls bei sonstiger Nichtigkeit vor Schluß des Beweisverfahrens nachgetragen werden.
-(3) Opfer gemäß § 65 Z 1 lit. a hat der Vorsitzende auf ihren Antrag auf die in § 165 Abs. 3 beschriebene Art und Weise zu vernehmen; im Übrigen hat er bei der Vernehmung von Zeugen § 165 sinngemäß anzuwenden. Dabei hat er auch den bei der Befragung nicht anwesenden Mitgliedern des Schöffengerichts Gelegenheit zu geben, die Vernehmung des Zeugen mitzuverfolgen und den Zeugen zu befragen.
+(3) Opfer gemäß § 65 Z 1 lit. a und besonders schutzbedürftige Opfer (§ 66a) hat der Vorsitzende auf ihren Antrag auf die in § 165 Abs. 3 beschriebene Art und Weise zu vernehmen; im Übrigen hat er bei der Vernehmung von Zeugen § 165 sinngemäß anzuwenden. Dabei hat er auch den bei der Befragung nicht anwesenden Mitgliedern des Schöffengerichts Gelegenheit zu geben, die Vernehmung des Zeugen mitzuverfolgen und den Zeugen zu befragen.
 
 ## § 251
 <!-- {"label":"§ 251","id":"NOR40093216","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
@@ -3979,9 +3980,9 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (2) 20 vH der nach §§ 20, 20b StGB für verfallen erklärten Vermögenswerte fließen dem Bundesministerium für Inneres zu.
 
 ## § 410
-<!-- {"label":"§ 410","id":"NOR40123726","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+<!-- {"label":"§ 410","id":"NOR40217884","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
 
-§ 410. (1) Über die nachträgliche Strafmilderung, die Neubemessung des Tagessatzes sowie die Änderung der Entscheidung über den Verfall, den erweiterten Verfall (§ 31a StGB) oder über das Tätigkeitsverbot (§ 220b Abs. 3 und 4 StGB) entscheidet das Gericht, das in erster Instanz erkannt hat, auf Antrag oder von Amts wegen nach Erhebung der für die Entscheidung maßgebenden Umstände mit Beschluß.
+§ 410. (1) Über die nachträgliche Strafmilderung, die Neubemessung des Tagessatzes sowie die Änderung der Entscheidung über den Verfall, den erweiterten Verfall (§ 31a StGB) oder über das Tätigkeitsverbot (§ 220b Abs. 3 StGB) entscheidet das Gericht, das in erster Instanz erkannt hat, auf Antrag oder von Amts wegen nach Erhebung der für die Entscheidung maßgebenden Umstände mit Beschluß.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 93/2007)
 (3) Wenn der Zweck der Entscheidung nach Abs. 1 sonst ganz oder teilweise vereitelt werden könnte, hat das Gericht den Vollzug der Strafe, des Verfalls oder des erweiterten Verfalls bis zur Rechtskraft seiner Entscheidung vorläufig zu hemmen oder zu unterbrechen, es sei denn, daß ihm ein offenbar aussichtsloser Antrag vorliegt.
 
@@ -4555,7 +4556,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40217885","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 514","id":"NOR40219961","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
