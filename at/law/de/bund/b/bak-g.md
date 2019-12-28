@@ -36,7 +36,7 @@ language_status: "official"
 § 3. Der Direktor hat festzulegen, wem die Genehmigung von Entscheidungen im Rahmen der Geschäftseinteilung zukommt, in welchen Angelegenheiten ihm die Genehmigung vorbehalten ist und wem die Genehmigung im Fall von Verhinderungen obliegt (Geschäftsordnung).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40194010","since":"2017-07-27","amended_by":"BGBl. I Nr. 101/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40219957","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
 
 **Aufgaben**
 § 4. (1) Das Bundesamt ist bundesweit für sicherheits- und kriminalpolizeiliche Angelegenheiten wegen folgender strafbarer Handlungen zuständig:
@@ -51,10 +51,11 @@ language_status: "official"
 - 8a. Verletzung des Amtsgeheimnisses (§ 310 StGB),
 - 8b. Verstöße gegen § 18 Informationsordnungsgesetz, BGBl. I Nr. 102/2014,
 - 9. Untreue unter Ausnützung einer Amtsstellung oder unter Beteiligung eines Amtsträgers (§§ 153 Abs. 3, 313 oder in Verbindung mit § 74 Abs. 1 Z 4a StGB),
+- 9a. Missbräuchliche Verwendung von Mitteln und Vermögenswerten zum Nachteil der finanziellen Interessen der Europäischen Union (§ 168d StGB),
 - 10. Geschenkannahme durch Machthaber (§ 153a StGB),
 - 11. Wettbewerbsbeschränkende Absprachen bei Vergabeverfahren (§ 168b StGB) und Schwerer Betrug (§ 147 StGB) sowie Gewerbsmäßiger Betrug (§ 148 StGB) auf Grund einer solchen Absprache,
 - 12. Geschenkannahme und Bestechung von Bediensteten oder Beauftragten (§ 309 StGB),
-- 13. Geldwäscherei (§ 165 StGB), soweit die Vermögensbestandteile aus einem in Z 1 bis Z 8, Z 9, Z 11 zweiter und dritter Fall und Z 12 genannten Vergehen oder Verbrechen herrühren, Kriminelle Vereinigung oder Kriminelle Organisation (§§ 278 und 278a StGB), soweit die Vereinigung oder Organisation auf die Begehung der in Z 1 bis Z 9 und Z 11 zweiter und dritter Fall genannten Vergehen oder Verbrechen ausgerichtet ist,
+- 13. Geldwäscherei (§ 165 StGB), soweit die Vermögensbestandteile aus einem in Z 1 bis 8, Z 9, Z 9a, Z 11 zweiter und dritter Fall und Z 12 genannten Vergehen oder Verbrechen herrühren, Kriminelle Vereinigung oder Kriminelle Organisation (§§ 278 und 278a StGB), soweit die Vereinigung oder Organisation auf die Begehung der in Z 1 bis 9a und Z 11 zweiter und dritter Fall genannten Vergehen oder Verbrechen ausgerichtet ist,
 - 14. strafbare Handlungen nach dem StGB sowie nach den strafrechtlichen Nebengesetzen, soweit diese mit Z 1 bis 13 in Zusammenhang stehen und soweit diese über schriftlichen Auftrag eines Gerichtes oder einer Staatsanwaltschaft vom Bundesamt zu verfolgen sind,
 - 15. strafbare Handlungen nach dem StGB sowie nach den strafrechtlichen Nebengesetzen von öffentlich Bediensteten aus dem Ressortbereich des Bundesministeriums für Inneres, soweit diese über schriftlichen Auftrag eines Gerichtes oder einer Staatsanwaltschaft vom Bundesamt zu verfolgen sind.
 In den Fällen der Z 11 bis 13 kommt eine Zuständigkeit des Bundesamtes nur dann in Betracht, wenn die genannten Straftaten gemäß § 28 Abs. 1 2. Satz StGB für die Bestimmung der Strafhöhe maßgeblich sind.
@@ -122,7 +123,7 @@ In den Fällen der Z 11 bis 13 kommt eine Zuständigkeit des Bundesamtes nur dan
 § 12. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnungen auf bestimmte natürliche Personen ist die geschlechtsspezifische Form zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40194012","since":"2017-07-27","amended_by":"BGBl. I Nr. 101/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40219958","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
 
 **Inkrafttreten**
 § 13. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
@@ -130,6 +131,7 @@ In den Fällen der Z 11 bis 13 kommt eine Zuständigkeit des Bundesamtes nur dan
 (3) Der Titel, Kurztitel und die Abkürzung sowie § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2013 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
 (4) § 4 Abs. 1 Z 8b tritt mit Ablauf des Tages seiner Kundmachung in Kraft.
 (5) § 4 sowie § 8 Abs. 4 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2017 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
+(6) § 4 Abs. 1 Z 9a und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2019 treten mit xx.xx.20xx in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40108479","since":"2010-01-01"} -->
@@ -142,3 +144,11 @@ In den Fällen der Z 11 bis 13 kommt eine Zuständigkeit des Bundesamtes nur dan
 
 **Vollziehung**
 § 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres betraut.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40219959","since":"2019-12-28"} -->
+
+**Artikel 5**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 111/2019, zu § 4, BGBl. I Nr. 72/2009)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2017/1371 über die strafrechtliche Bekämpfung von gegen die finanziellen Interessen der Union gerichtetem Betrug, ABl. Nr. L 198 vom 28.07.2017 S 29, in der Fassung der Berichtigung ABl. Nr. L 350 vom 29.12.2017 S. 50.
