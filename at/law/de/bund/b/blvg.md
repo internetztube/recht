@@ -157,13 +157,13 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (Anm.: Abs. 8 und 9 aufgehoben durch BGBl. I Nr. 61/1997)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40205873","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40220076","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Einrechnung von Nebenleistungen**
 § 9. (1) Die Tätigkeit des Lehrers, der mit der verwaltungsmäßigen Unterstützung des Direktors betraut ist, wird als eine halbe Wochenstunde der Lehrverpflichtungsgruppe III je Klasse der Schule in die Lehrverpflichtung eingerechnet.
 (1a) Die Tätigkeit der Lehrperson, die mit der Funktion Schulcluster-Administration gemäß § 207p Abs. 1 BDG 1979 betraut ist, wird mit jener Zahl von Werteinheiten in die Lehrverpflichtung eingerechnet, die der Zuweisung im Sinne des § 207n Abs. 8 Z 2 BDG 1979 entspricht.
 (1b) Die Tätigkeit der Lehrperson, die (abgesehen von den Fällen des § 207n Abs. 11 letzter Satz BDG 1979) mit der Funktion Bereichsleitung betraut ist, wird nach Maßgabe der Zuweisung im Sinne des § 207n Abs. 4 BDG 1979 im Ausmaß von zwei bis 14 Wochenstunden der Lehrverpflichtungsgruppe III eingerechnet.
-(1c) Die Tätigkeit der Lehrperson, die nach Beendigung der leitenden Funktion gemäß § 207n Abs. 11 BDG 1979 die Schulcluster-Leitung in ihrem gesamten Aufgabenbereich unterstützt (§ 207p Abs. 2 letzter Satz BDG 1979), ist im ersten Jahr nach der Beendigung mit 100%, im zweiten Jahr nach der Beendigung mit 70% und im dritten Jahr nach der Beendigung mit 50% der Zahl von Werteinheiten in die Lehrverpflichtung einzurechnen, die der Minderung der Unterrichtsverpflichtung gemäß § 3 unmittelbar vor der Beendigung der leitenden Funktion entspricht. Eine Zuweisung für die Funktion Bereichsleitung gemäß Abs. 1b ist auf das Ausmaß der Einrechnung gemäß dem ersten Satz anzurechnen.
+(1c) Die Tätigkeit der Lehrperson, die nach Beendigung der leitenden Funktion gemäß § 207n Abs. 11 BDG 1979 die Schulcluster-Leitung in ihrem gesamten Aufgabenbereich unterstützt (§ 207p Abs. 3 BDG 1979), ist im ersten Jahr nach der Beendigung mit 100%, im zweiten Jahr nach der Beendigung mit 70% und im dritten Jahr nach der Beendigung mit 50% der Zahl von Werteinheiten in die Lehrverpflichtung einzurechnen, die der Minderung der Unterrichtsverpflichtung gemäß § 3 unmittelbar vor der Beendigung der leitenden Funktion entspricht. Eine Zuweisung für die Funktion Bereichsleitung gemäß Abs. 1b ist auf das Ausmaß der Einrechnung gemäß dem ersten Satz anzurechnen.
 (1d) Die Tätigkeit der Lehrperson, die im Schulcluster mit pädagogisch-didaktischen Projekten und Projekten der Unterrichtsorganisation und Schulentwicklung betraut ist, ist – soweit dafür nicht eine andere Form der Abgeltung oder Berücksichtigung im Rahmen der dienstlichen Pflichten vorgesehen ist – mit jener Zahl von Werteinheiten in die Lehrverpflichtung einzurechnen, die der Zuweisung gemäß § 207n Abs. 5 Z 3 BDG 1979 entspricht.
 (2) Eine Bestellung zur Unterstützung des Schulleiters nach Abs. 1 ist nur an höheren oder selbständig geführten mittleren Schulen zulässig, die mindestens acht Klassen aufweisen und an denen weder Direktor-Stellvertreter noch Abteilungsvorstände vorgesehen sind. Eine solche Bestellung ist weiters zulässig an Bildungsanstalten für Elementarpädagogik und für Sozialpädagogik, wenn diese Anstalten mindestens acht Klassen aufweisen. Die Bestellung mehrerer Lehrer an einer Schule ist unzulässig. Gruppen im Rahmen des Betreuungsteiles ganztägiger Schulformen und vergleichbarer Betreuungsteile sind bei der Ermittlung der Zahl der Klassen gemäß Satz 1 und Abs. 1 nicht zu berücksichtigen.
 (2a) Die Betreuung einer nach dem Modell „Schulbibliothek an höheren Schulen unter Mitarbeit von Schülern“ eingerichteten Schulbibliothek an allgemeinbildenden höheren Schulen oder (gemeinsam für mehr als eine Schule) an Schulzentren, denen eine allgemeinbildende höhere Schule angehört, wird in nachstehendem Ausmaß in die Lehrverpflichtung eingerechnet:
@@ -278,7 +278,7 @@ erbracht werden, in die Lehrverpflichtung eingerechnet werden, hat der zuständi
 (3) Zeiten einer Ermäßigung der Lehrverpflichtung nach § 8 Abs. 8 in der bis zum 30. Juni 1997 geltenden Fassung sind auf die Höchstdauer der Herabsetzung der Wochendienstzeit nach § 50a Abs. 3 BDG 1979 nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40211740","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40220077","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 § 15. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
@@ -351,6 +351,7 @@ mit 1. September 1996.
 - 1. § 3 Abs. 2, 8 und 10 sowie § 9 Abs. 2 und 2b mit 1. September 2016,
 - 2. § 6, § 9 Abs. 3, § 10 Abs. 10 und § 11 Abs. 5 Z 1 mit 8. Jänner 2018.
 (32) § 3 Abs. 2 und 7 in der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, treten mit 1. September 2019 in Kraft.
+(33) § 9 Abs. 1c in der Fassung der 3. Dienstrechts-Novelle 2019, BGBl. I Nr. 112/2019, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12108344","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
