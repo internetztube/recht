@@ -186,10 +186,11 @@ Z 6 ist auf jene Dienststellen im Bereich des Bundesministeriums für Landesvert
 (3) Hält der Vertragsbedienstete eine Weisung eines Vorgesetzten aus einem anderen Grund für rechtswidrig, hat er, wenn es sich nicht wegen Gefahr im Verzug um eine unaufschiebbare Maßnahme handelt, vor Befolgung der Weisung seine Bedenken dem Vorgesetzten mitzuteilen. Der Vorgesetzte hat eine solche Weisung schriftlich zu erteilen, widrigenfalls sie als zurückgezogen gilt.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40160462","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 5b","id":"NOR40220534","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Dienstpflichten des Vorgesetzten und des Dienststellenleiters**
-§ 5b. (1) Der Vorgesetzte hat darauf zu achten, daß seine Mitarbeiter ihre dienstlichen Aufgaben gesetzmäßig und in zweckmäßiger, wirtschaftlicher und sparsamer Weise erfüllen. Er hat seine Mitarbeiter dabei anzuleiten, ihnen erforderlichenfalls Weisungen zu erteilen, aufgetretene Fehler und Mißstände abzustellen und für die Einhaltung der Dienstzeit zu sorgen. Er hat das dienstliche Fortkommen seiner Mitarbeiter nach Maßgabe ihrer Leistungen zu fördern und ihre Verwendung so zu lenken, daß sie ihren Fähigkeiten weitgehend entspricht. Weiters hat sie oder er darauf hinzuwirken, dass ihre oder seine Mitarbeiterinnen und Mitarbeiter den Erholungsurlaub in Anspruch nehmen können und auch in Anspruch nehmen.
+§ 5b. (1) Der Vorgesetzte hat darauf zu achten, daß seine Mitarbeiter ihre dienstlichen Aufgaben gesetzmäßig und in zweckmäßiger, wirtschaftlicher und sparsamer Weise erfüllen. Er hat seine Mitarbeiter dabei anzuleiten, ihnen erforderlichenfalls Weisungen zu erteilen, aufgetretene Fehler und Mißstände abzustellen und für die Einhaltung der Dienstzeit zu sorgen. Er hat das dienstliche Fortkommen seiner Mitarbeiter nach Maßgabe ihrer Leistungen zu fördern und ihre Verwendung so zu lenken, daß sie ihren Fähigkeiten weitgehend entspricht.
+(1a) Die oder der Vorgesetzte hat im Falle eines drohenden Verfalls des Erholungsurlaubes gemäß § 27h oder einer absehbaren Beendigung des Dienstverhältnisses einer Mitarbeiterin oder eines Mitarbeiters rechtzeitig, unmissverständlich und nachweislich darauf hinzuwirken, dass ihre oder seine Mitarbeiterinnen und Mitarbeiter den Erholungsurlaub in Anspruch nehmen können und auch in Anspruch nehmen.
 (2) Der Leiter einer Dienststelle oder eines Dienststellenteiles hat außerdem für ein geordnetes Zusammenwirken der einzelnen ihm unterstehenden Organisationseinheiten zum Zwecke der Sicherstellung einer gesetzmäßigen Vollziehung sowie einer zweckmäßigen, wirtschaftlichen und sparsamen Geschäftsgebarung zu sorgen.
 (3) Wird dem Leiter einer Dienststelle in Ausübung seines Dienstes der begründete Verdacht einer von Amts wegen zu verfolgenden gerichtlich strafbaren Handlung bekannt, die den Wirkungsbereich der von ihm geleiteten Dienststelle betrifft, hat er dies unverzüglich der zur Anzeige berufenen Stelle zu melden oder, wenn er selbst hiezu berufen ist, die Anzeige zu erstatten. Die Anzeigepflicht richtet sich nach § 78 der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631.
 (4) Keine Pflicht zur Meldung nach Abs. 3 besteht,
@@ -745,10 +746,12 @@ so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in 
 (6) Die Abs. 1 bis 3 gelten auch für die notwendige Pflege eines Angehörigen gemäß § 29f Abs. 1 Z 1 und Abs. 4 während des Erholungsurlaubes mit der Maßgabe, dass die in Abs. 2 geregelte Nachweiserbringung im Hinblick auf den Pflegebedarf des Angehörigen zu erfolgen hat.
 
 ## § 27h
-<!-- {"label":"§ 27h","id":"NOR40125758","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 27h","id":"NOR40220538","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Verfall des Erholungsurlaubes**
-§ 27h. Der Anspruch auf Erholungsurlaub verfällt, wenn der Vertragsbedienstete den Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht hat. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen, aufgrund einer Dienstverhinderung durch Krankheit oder Unfall oder aufgrund eines Beschäftigungsverbotes nach dem MSchG nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat die Vertragsbedienstete eine Karenz nach dem MSchG oder der Vertragsbedienstete eine Karenz nach dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, in Anspruch genommen, so wird der Verfallstermin um den Zeitraum der Karenz hinausgeschoben.
+§ 27h. (1) Der Anspruch auf Erholungsurlaub verfällt, wenn die oder der Vertragsbedienstete den Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht hat. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen, aufgrund einer Dienstverhinderung durch Krankheit oder Unfall oder aufgrund eines Beschäftigungsverbotes nach dem MSchG nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein.
+(2) Wurde eine Karenz nach dem MSchG oder VKG in Anspruch genommen, so wird der Verfallstermin um den Zeitraum der Karenz hinausgeschoben.
+(3) Der Verfall tritt nicht ein, wenn die oder der Vorgesetzte nicht entsprechend dem § 5b Abs. 1a rechtzeitig, unmissverständlich und nachweislich auf die Inanspruchnahme des Erholungsurlaubes durch die jeweilige Vertragsbedienstete oder den jeweiligen Vertragsbediensteten hingewirkt hat.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12113042","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -1154,7 +1157,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 (4) Auf Sonderverträge, die anläßlich der Betrauung mit einer Leitungsfunktion befristet abgeschlossen werden, ist § 4 Abs. 4 nicht anzuwenden.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40213833","since":"2019-04-25","amended_by":"BGBl. I Nr. 32/2019"} -->
+<!-- {"label":"§ 36a","id":"NOR40220539","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Abschnitt Ia**
 **Verwaltungspraktikum**
@@ -1167,10 +1170,10 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 - 5. Lehrabschluss nach dem Berufsausbildungsgesetz oder
 - 6. beendete Schulpflicht.
 (2) Das Verwaltungspraktikum umfasst eine Einführung in die einschlägige Verwaltungstätigkeit, nach Möglichkeit eine ergänzende kursmäßige Ausbildung sowie die praktische Erprobung auf mindes-tens einem Arbeitsplatz. Übersteigt die Dauer eines Verwaltungspraktikums den Zeitraum von drei Mona-ten, hat die Erprobung nach Möglichkeit auf mindestens zwei Arbeitsplätzen stattzufinden. Das Verwaltungspraktikum endet spätestens nach einer Gesamtdauer von zwölf Monaten.
-(3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme von § 4 Abs. 4, §§ 6 bis 6b, § 7a, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50e BDG 1979 bezieht, §§ 20a bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27c, § 27e Abs. 2 und 4, § 27f, § 28b, §§ 29 bis 29k, § 29o, § 30, §§ 32 bis 33a und § 36 anzuwenden. § 18 ist mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt.
+(3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme von § 4 Abs. 4, §§ 6 bis 6b, § 7a, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50e BDG 1979 bezieht, §§ 20a bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27c, § 27e Abs. 2 und 4, § 27f, § 28b Abs. 1 bis 3 und 5 bis 8, §§ 29 bis 29k, § 29o, § 30, §§ 32 bis 33a und § 36 anzuwenden. § 18 ist mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR40213834","since":"2019-04-25","amended_by":"BGBl. I Nr. 32/2019"} -->
+<!-- {"label":"§ 36b","id":"NOR40220540","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Rechte des Verwaltungspraktikanten**
 § 36b. (1) Der Verwaltungspraktikantin oder dem Verwaltungspraktikanten gebührt für die Dauer der ordnungsgemäßen Teilnahme am Verwaltungspraktikum ein monatlicher Ausbildungsbeitrag. Dieser beträgt in den ersten drei Monaten als Verwaltungspraktikantin oder Verwaltungspraktikant 50% und in darüber hinausgehenden Zeiträumen 100% des Monatsentgelts einer Vertragsbediensteten oder eines Vertragsbediensteten während der Ausbildungsphase (§ 72 Abs. 1) der Entlohnungsgruppe v1, v2, v3 oder v4, jeweils Entlohnungsstufe 1. Die Zuordnung ist bei entsprechender Verwendung folgendermaßen vorzu-nehmen:
@@ -1184,7 +1187,16 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 (4a) Dem Verwaltungspraktikanten gebührt ein Fahrtkostenzuschuss nach Maßgabe des § 20b GehG. Der Anspruch auf Fahrtkostenzuschuss kann immer nur für Zeiträume bestehen, für die ein Ausbildungsbeitrag gebührt.
 (5) Für Verwaltungspraktikanten gilt die Reisegebührenvorschrift 1955 nach Maßgabe der für Vertragsbedienstete der Gebührenstufe 1 geltenden Bestimmungen.
 (6) Der Verwaltungspraktikant hat für ein Verwaltungspraktikum in der Dauer von zwölf Monaten Anspruch auf Freistellung im Ausmaß von 200 Stunden, wobei in den ersten sechs Monaten des Verwaltungspraktikums der Verbrauch des Freistellungsanspruches 16 Stunden für jeden begonnenen Kalendermonat nicht übersteigen darf. § 27e Abs. 1 und 3 und §§ 27g bis 28 sind mit der Maßgabe anzuwenden, dass an die Stelle des Erholungsurlaubes der Freistellungsanspruch tritt.
-(7) Aus wichtigen persönlichen Gründen kann dem Verwaltungspraktikanten über das im Abs. 6 angeführte Ausmaß hinaus eine dem Anlass angemessene Freistellung bis zu drei Arbeitstagen gewährt werden.
+(7) Der Verwaltungspraktikantin oder dem Verwaltungspraktikanten gebührt zum Zeitpunkt der Beendigung des Verwaltungspraktikums eine Ersatzleistung als Abgeltung für den der Dauer des Verwaltungspraktikums im Verhältnis zur Höchstdauer des Verwaltungspraktikums von zwölf Monaten entsprechenden Freistellungsanspruch. Bereits verbrauchte Freistellungen sind auf das aliquote Freistellungsausmaß anzurechnen.
+(8) Die Bemessungsbasis der Ersatzleistung wird anhand des Ausbildungsbeitrages und allfälliger Vergütungen, die für den Zeitraum des Freistellungsanspruchs für zwölf Monate gebühren würden, ermittelt, wobei von der am Ende des Verwaltungspraktikums erreichten Höhe des monatlichen Ausbildungsbeitrages gemäß Abs. 1 auszugehen ist. In die Bemessungsbasis sind einzurechnen:
+- 1. der monatliche Ausbildungsbeitrag,
+- 2. die aliquoten Sonderzahlungen (ein Sechstel des Betrags nach Z 1),
+- 3. ein allfälliger Kinderzuschuss und
+- 4. die Vergütungen, die auch während einer Freistellung gebührt hätten.
+Die Ersatzleistung gebührt in dem Ausmaß der Bemessungsbasis, das dem Verhältnis des aliquoten Freistellungsausmaßes unter Anrechnung bereits verbrauchter Freistellungen gemäß Abs. 7 zum Freistellungsanspruch für zwölf Monate entspricht.
+(9) Eine Ersatzleistung gebührt nicht, wenn die Verwaltungspraktikantin oder der Verwaltungspraktikant ohne wichtigen Grund vorzeitig austritt oder in ein Dienstverhältnis zum Bund übernommen wird. § 28b Abs. 4 ist mit der Maßgabe anzuwenden, dass an die Stelle des Erholungsurlaubes der Freistellungsanspruch tritt.
+(10) Die Ersatzleistung nach den Abs. 7 und 8 gebührt den Erbinnen und Erben, wenn das Verwaltungspraktikum durch Tod der Verwaltungspraktikantin oder des Verwaltungspraktikanten endet.
+(11) Aus wichtigen persönlichen Gründen kann dem Verwaltungspraktikanten über das im Abs. 6 angeführte Ausmaß hinaus eine dem Anlass angemessene Freistellung bis zu drei Arbeitstagen gewährt werden.
 
 ## § 36c
 <!-- {"label":"§ 36c","id":"NOR40047681","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -1323,7 +1335,7 @@ hat. Die Verlängerung des Dienstverhältnisses über die Dauer der Induktionsph
 - 3. die für diese Tätigkeit auf Grund ihrer bisherigen Verwendung insbesondere in den Bereichen Team- und Personalentwicklung sowie auf Grund ihrer Kommunikationsfähigkeit besonders geeignet sind.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40206110","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 40","id":"NOR40220543","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Ausbildungsphase**
 § 40. (1) Vertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 38 Abs. 3 (allenfalls in Verbindung mit § 38 Abs. 4 und 5) oder gemäß § 38 Abs. 3a (allenfalls in Verbindung mit § 38 Abs. 4) oder gemäß § 38 Abs. 11 erfüllen, beginnen ihr Dienstverhältnis mit der Ausbildungsphase.
@@ -1336,7 +1348,7 @@ hat. Die Verlängerung des Dienstverhältnisses über die Dauer der Induktionsph
   - d) in den Fällen des § 38 Abs. 11 das Lehramtsstudium gemäß § 38 Abs. 2 Z 1
 zu absolvieren.
 (3) Die Ausbildungsphase endet mit Ablauf des Monates, in dem das Studium gemäß Abs. 2 Z 2 erfolgreich abgeschlossen worden ist.
-(4) Anschließend an die Ausbildungsphase ist in den Fällen des Abs. 2 Z 2 lit. c das auf das berufsbegleitend abzuschließende Lehramtsstudium aufbauende Masterstudium gemäß § 38 Abs. 2 Z 2 zu absolvieren.
+(4) Anschließend an die Ausbildungsphase ist in den Fällen des Abs. 2 Z 2 lit. d das auf das berufsbegleitend abzuschließende Lehramtsstudium aufbauende Masterstudium gemäß § 38 Abs. 2 Z 2 zu absolvieren.
 (5) Bundesvertragslehrpersonen an berufsbildenden mittleren und höheren Schulen kann für ihr berufsbegleitend zu absolvierendes Bachelorstudium zur Erlangung eines Lehramtes im Bereich der Sekundarstufe Berufsbildung, mit Ausnahme des berufsbegleitenden Bachelorstudiums der Sekundarstufe Berufsbildung „Facheinschlägige Studien ergänzende Studien“, für den Besuch von Lehrveranstaltungen an der Pädagogischen Hochschule eine Freistellung von der Unterrichtsverpflichtung im Gesamtausmaß von bis zu 22 Wochen oder höchstens 110 Tagen, soweit dies für die Präsenz an der Pädagogischen Hochschule erforderlich ist, unter Beibehaltung des Entgeltes gewährt werden.
 (6) Die Zeit der Freistellungen ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
@@ -1457,7 +1469,7 @@ an Dienstleistung entfallen.
 § 43. Vertragslehrpersonen führen die Verwendungsbezeichnung Professorin oder Professor.
 
 ## § 43a
-<!-- {"label":"§ 43a","id":"NOR40197768","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 43a","id":"NOR40220544","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Leitende Funktionen**
 § 43a. (1) Leitende Funktionen sind die
@@ -1467,7 +1479,7 @@ an Dienstleistung entfallen.
 (2) Wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten (§ 40a Abs. 17 vorletzter Satz) mindestens zehn beträgt, ist eine Schulleitung einzurichten. Mit der Ausübung der Schulleitung in den übrigen Fällen hat die Personalstelle eine geeignete Lehrkraft zu betrauen (§ 40a Abs. 17).
 (3) Auf die Ausschreibung von Planstellen für leitende Funktionen sind die §§ 207 bis 207g und 207m BDG 1979 sinngemäß anzuwenden.
 (4) Wird eine Vertragslehrperson im Sinne dieses Abschnittes für die Schulleitung (Abs. 2 erster Satz) ausgewählt und bestellt, sind auf sie die §§ 44, 44a und 46b anzuwenden. Wird ein Lehrer im Sinne des § 2 Z 4 GehG für die Schulleitung (Abs. 2 erster Satz) ausgewählt und ernannt, sind auf ihn die Bestimmungen über die Besetzung von Planstellen für leitende Funktionen (7. Abschnitt 5. Unterabschnitt des Besonderen Teiles des BDG 1979) sowie § 3 BLVG und § 57 GehG anzuwenden. Wird eine Vertragslehrperson im Sinne des § 90 für die Schulleitung (Abs. 2 erster Satz) ausgewählt und bestellt, sind auf sie § 90a sowie § 3 BLVG und § 90e Abs. 2 anzuwenden.
-(5) Wird eine Vertragslehrperson im Sinne dieses Abschnittes mit der Schulleitung (Abs. 2 zweiter Satz) betraut, sind auf sie § 40a Abs. 11 und gegebenenfalls § 46a Abs. 4 anzuwenden. Wird ein Lehrer im Sinne des § 2 Z 4 GehG mit der Schulleitung (Abs. 2 zweiter Satz) betraut, ist auf ihn § 3 BLVG und § 59 GehG anzuwenden. Wird eine Vertragslehrperson im Sinne des § 90 mit der Schulleitung (Abs. 2 zweiter Satz) betraut, sind auf sie § 3 BLVG und § 90e Abs. 2 anzuwenden.
+(5) Wird eine Vertragslehrperson im Sinne dieses Abschnittes mit der Schulleitung (Abs. 2 zweiter Satz) betraut, sind auf sie § 40a Abs. 11 und gegebenenfalls § 46a Abs. 10 anzuwenden. Wird ein Lehrer im Sinne des § 2 Z 4 GehG mit der Schulleitung (Abs. 2 zweiter Satz) betraut, ist auf ihn § 3 BLVG und § 59 GehG anzuwenden. Wird eine Vertragslehrperson im Sinne des § 90 mit der Schulleitung (Abs. 2 zweiter Satz) betraut, sind auf sie § 3 BLVG und § 90e Abs. 2 anzuwenden.
 
 ## § 43b
 <!-- {"label":"§ 43b","id":"NOR40197781","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -1799,7 +1811,7 @@ der Verwendungsgruppe PH 3 die Entlohnungsgruppe ph 3.
 (3) Vertragshochschullehrpersonen in der Funktion Assistenz (§ 48e Abs. 7) haben an der Erfüllung der Aufgaben gemäß Abs. 1 mitzuwirken.
 
 ## § 48h
-<!-- {"label":"§ 48h","id":"NOR40139729","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+<!-- {"label":"§ 48h","id":"NOR40220554","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Festlegung der Dienstpflichten, Lehrverpflichtung**
 § 48h. (1) Der Rektor hat die dienstlichen Aufgaben der Vertragshochschullehrperson (§ 48g) unter Berücksichtigung des Bedarfs der Pädagogischen Hochschule und der Qualifikation der Vertragshochschullehrperson jeweils für den Zeitraum vom 1. September bis zum 31. August des Folgejahres schriftlich festzulegen.
@@ -1813,6 +1825,7 @@ vorzunehmen. Die Beauftragung darf im Bedarfsfall bis zu 320 weitere Lehrveranst
 (6) Die Vertragshochschullehrperson hat die gemäß Abs. 1 bis 5 festgelegten Dienstpflichten persönlich an der Pädagogischen Hochschule nach den Erfordernissen des Hochschulbetriebes in zeitlicher und örtlicher Bindung zu erfüllen. Im Rahmen der Festlegung der Dienstpflichten gemäß Abs. 1 kann, soweit dadurch die Erfüllung der dienstlichen Aufgaben nicht beeinträchtigt wird und die Erreichbarkeit der Vertragshochschullehrperson für eine dienstliche Inanspruchnahme sichergestellt ist, bestimmt werden, dass einzelne Aufgaben ohne örtliche Bindung an die Pädagogische Hochschule wahrgenommen werden dürfen.
 (7) Für Vertragshochschullehrpersonen in der Funktion Assistenz hat sich die Beauftragung mit Aufgaben in der Lehre zumindest auf die Mitwirkung an der Abhaltung von Lehrveranstaltungen im Ausmaß von 160 Lehrveranstaltungsstunden zu beziehen. Im Rahmen der Festlegung der Dienstpflichten gemäß Abs. 1 ist auf die für den Erwerb des Doktorats erforderliche Zeit Bedacht zu nehmen.
 (8) Das BLVG ist auf Vertragshochschullehrpersonen nicht anzuwenden.
+(9) Die zuständige Bundesministerin oder der zuständige Bundesminister kann die Aufgaben der Hochschullehrpersonen, die unter Berücksichtigung der wissenschaftlich-berufsfeldbezogenen Lehre und Forschung an der Schulentwicklung mitwirken und gemäß § 48g Abs. 2 Z 6 im Rahmen der Begleitung von Schulentwicklungsprozessen tätig sind sowie zur Qualitätsentwicklung von Schulen beitragen, durch Verordnung festlegen. Weiters kann die zuständige Bundesministerin oder der zuständige Bundesminister für die an der Schulentwicklung mitwirkenden Hochschullehrpersonen spezifische Qualifikationsanforderungen durch Verordnung festlegen.
 
 ## § 48i
 <!-- {"label":"§ 48i","id":"NOR40139730","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
@@ -1954,11 +1967,12 @@ Die Entscheidung über die Auswahl obliegt der Bundesministerin oder dem Bundesm
 (3) Kann die Leitung einer Bildungsregion ihre Funktion für die Dauer von mindestens einem Monat vorübergehend nicht wahrnehmen, darf ohne Durchführung eines Ausschreibungsverfahrens eine Person, die der Entlohnungsgruppe sqm angehört oder mit der Funktion Fachinspektion betraut ist, vorläufig mit der Funktion Leitung einer Bildungsregion betraut werden. Betrauungen für einen Gesamtzeitraum von bis zu einem Jahr obliegen der Bildungsdirektorin oder dem Bildungsdirektor; sie enden spätestens mit Ablauf dieses Zeitraumes; darüber hinausgehende Betrauungen obliegen der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung.
 
 ## § 48t
-<!-- {"label":"§ 48t","id":"NOR40212543","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 48t","id":"NOR40220557","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Ausnahmebestimmungen**
 § 48t. (1) Die Bestimmungen betreffend Dienstverhältnisse auf Probe sind auf Vertragsbedienstete des Schulqualitätsmanagements nicht anzuwenden.
 (2) § 20 Abs. 1 Z 1 iVm § 50a BDG 1979 und § 29g sind auf die Dienstzeit der Vertragsbediensteten des Schulqualitätsmanagements nicht anzuwenden.
+(3) Bei der Besetzung von Planstellen im Sinne des § 2a ist auch auf die Bestimmungen der Entlohnungsgruppe sqm sowie auf die Sonderbestimmungen der Vertragsbediensteten in der Schulevaluation Bedacht zu nehmen.
 
 ## § 48u
 <!-- {"label":"§ 48u","id":"NOR40212544","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
@@ -1968,7 +1982,7 @@ Die Entscheidung über die Auswahl obliegt der Bundesministerin oder dem Bundesm
 (2) Eine oder ein gemäß § 32 Minderheiten-Schulgesetz für Kärnten, BGBl. Nr. 101/1959, oder gemäß den §§ 15 und 16 Minderheiten-Schulgesetz für das Burgenland, BGBl. Nr. 641/1994, bestellte Schulinspektorin oder Schulinspektor führt die Verwendungsbezeichnung „Schulinspektorin“ oder „Schulinspektor“. Die oder der gemäß § 32 Abs. 3 Minderheiten-Schulgesetz für Kärnten zur Landesschulinspektorin bestellte Vertragsbedienstete oder zum Landesschulinspektor bestellter Vertragsbediensteter führt die Verwendungsbezeichnung „Landesschulinspektorin“ oder „Landesschulinspektor“.
 
 ## § 48v
-<!-- {"label":"§ 48v","id":"NOR40212545","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 48v","id":"NOR40220558","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Entgelt**
 § 48v. (1) Das Monatsentgelt der oder des Vertragsbediensteten des Schulqualitätsmanagements beträgt:
@@ -1978,7 +1992,7 @@ Die Entscheidung über die Auswahl obliegt der Bundesministerin oder dem Bundesm
 | 3 | 6 713,9 |
 (2) Das Monatsentgelt der oder des Vertragsbediensteten des Schulqualitätsmanagements beginnt mit der Entlohnungsstufe 1.
 (3) Die oder der Vertragsbedienstete des Schulqualitätsmanagements rückt nach jeweils fünf Jahren in die nächsthöhere für sie oder ihn vorgesehene Entlohnungsstufe vor. Zeiten, in denen die oder der Vertragsbedienstete mit der Funktion Schulqualitätsmanagement betraut war, sind für die Vorrückung anzurechnen.
-(4) Zeiten als Leiterin oder Leiter einer Schule (eines Schulclusters) oder als Abteilungsvorständin oder Abteilungsvorstand an berufsbildenden höheren Schulen (ausgenommen an Bildungsanstalten) sowie Zeiten, in denen die oder der Vertragsbedienstete mit einer dieser Funktionen betraut war, sind bis zum Höchstausmaß von fünf Jahren für die Vorrückung in die Fixgehaltsstufe 2 anzurechnen.
+(4) Zeiten als Leiterin oder Leiter einer Schule (eines Schulclusters) oder als Abteilungsvorständin oder Abteilungsvorstand an berufsbildenden höheren Schulen (ausgenommen an Bildungsanstalten) oder als Vertragsbedienstete oder Vertragsbediensteter in der Schulevaluation sowie Zeiten, in denen die oder der Vertragsbedienstete mit einer dieser Funktionen betraut war, sind bis zum Höchstausmaß von fünf Jahren für die Vorrückung in die Fixgehaltsstufe 2 anzurechnen.
 (5) Bei einer Anrechnung gemäß Abs. 4 erhöht sich die Verweildauer in der Entlohnungsstufe 2 um die angerechneten Zeiten. Dies gilt nicht für Zeiten, in denen die oder der Vertragsbedienstete als Leiterin oder Leiter einer Schule (eines Schulclusters) in der Entlohnungsgruppe l 1 verwendet worden ist.
 (6) Durch das Monatsentgelt sind alle Mehrleistungen der oder des Vertragsbediensteten des Schulqualitätsmanagements in zeitlicher und mengenmäßiger Hinsicht abgegolten. 13,65% des Monatsentgeltes gelten als Abgeltung für zeitliche Mehrleistungen.
 (7) Vertragsbedienstete des Schulqualitätsmanagements, die unmittelbar vor dem Zeitpunkt der Wirksamkeit der Bestellung (oder einer Betrauung gemäß § 48r Abs. 9) als Vertragslehrpersonen in den Entlohnungsgruppen l ph, l 1 oder l 2 eine Schule (einen Schulcluster) mit mindestens 25 Klassen geleitet haben und die mindestens fünf Jahre die Leitung einer Schule (eines Schulclusters) inne hatten, gebührt eine Dienstzulage in der Höhe von 12,5% des Referenzbetrages gemäß § 3 Abs. 4 GehG.
@@ -2664,6 +2678,27 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 § 58c. (1) Abweichend von § 84 Abs. 2 Z 1 gebührt dem Vertragsprofessor eine Abfertigung nach einer ununterbrochenen fünfjährigen tatsächlichen Verwendung in dieser Funktion. Zeiten, in denen der Vertragsprofessor gemäß § 160 BDG 1979 freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und einer Karenz nach dem MSchG oder dem VKG sind in die tatsächliche Verwendungsdauer einzurechnen.
 (2) Keine Abfertigung gebührt, wenn der Vertragsprofessor gleichzeitig in einem anderen Dienstverhältnis mit mindestens halbem Beschäftigungsausmaß zu einer inländischen Gebietskörperschaft oder in einem Arbeitsverhältnis mit mindestens halbem Beschäftigungsausmaß zu einer Universität steht.
 (3) Soweit nicht Abs. 2 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den in § 84 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens drei Jahre gedauert hat.
+
+## § 58d
+<!-- {"label":"§ 58d","id":"NOR40220577","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
+
+**Abschnitt IVa**
+**Sonderbestimmungen für Vertragsbedienstete in der Schulevaluation**
+§ 58d. (1) Dieser Abschnitt ist auf Vertragsbedienstete in der Schulevaluation anzuwenden.
+(2) Der Besetzung einer Planstelle in der Schulevaluation hat unter Abstellen auf die für die Funktion erforderlichen fachspezifischen Kenntnisse und Fähigkeiten eine öffentliche Ausschreibung durch die zuständige Bundesministerin oder durch den zuständigen Bundesminister voranzugehen. Auf das Ausschreibungs- und Besetzungsverfahren ist das Ausschreibungsgesetz 1989 – AusG, BGBl. Nr. 85/1989, mit der Maßgabe anzuwenden, dass eine Begutachtungskommission im Einzelfall einzurichten ist.
+(3) Die Besetzung einer Planstelle in der Schulevaluation erfolgt vorerst durch eine sechsmonatige Dienstzuteilung. In diesem Zeitraum ist eine theoretische und praktische Ausbildung zu absolvieren.
+(4) Dienststelle einer oder eines Vertragsbediensteten in der Schulevaluation ist die Zentralstelle. Die zuständige Bundesministerin oder der zuständige Bundesminister kann aus den Gründen einer einfacheren und kostensparenden Vollziehung für die Aufgaben der Schulevaluation eine Außenstelle außerhalb von Wien einrichten.
+(5) Vertragsbedienstete in der Schulevaluation sind im Hinblick auf die Vergabe der Qualitätsbeurteilung im Rahmen der Berichterstellung selbstständig und unabhängig. Werden die gemäß § 5 Abs. 2 BD-EG mittels Verordnung festzulegenden Mindestqualitätsstandards unterschritten, ist von der Schulevaluation umgehend die zuständige Schulaufsicht in Kenntnis zu setzen, welche einen mittels Verordnung gemäß § 5 Abs. 2 BD-EG festzulegenden Folgeprozess zur Qualitätsverbesserung einzuleiten hat.
+(6) Vertragsbedienstete in der Schulevaluation sind verpflichtet, Veranstaltungen zur Weiterbildung zu absolvieren. Die zuständige Bundesministerin oder der zuständige Bundesminister kann unter Bedachtnahme auf die Aufgaben in der Schulevaluation den Umfang und die Inhalte der Weiterbildung durch Verordnung festlegen.
+(7) Die Bestimmungen betreffend Dienstverhältnisse auf Probe sind auf Vertragsbedienstete in der Schulevaluation nicht anzuwenden. § 20 Abs. 1 Z 1 iVm § 50a BDG 1979 und § 29g sind auf die Dienstzeit der Vertragsbediensteten in der Schulevaluation nicht anzuwenden.
+(8) Die oder der Vertragsbedienstete in der Schulevaluation führt die Verwendungsbezeichnung „Schulevaluatorin“ oder „Schulevaluator“.
+(9) Die Voraussetzungen für die Verwendung in der Schulevaluation richten sich nach § 48r Abs. 4 mit der Maßgabe, dass an die Stelle der mindestens fünfjährigen erfolgreichen Lehr- und/oder Schulleitungspraxis eine mindestens zehnjährige entsprechende Praxis tritt und auch Zeiten in der Entlohnungsgruppe sqm anzurechnen sind.
+
+## § 58e
+<!-- {"label":"§ 58e","id":"NOR40220578","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
+
+**Entgelt**
+§ 58e. Für Vertragsbedienstete in der Schulevaluation sind die §§ 48v und 48x anzuwenden.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40206394","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -4034,7 +4069,7 @@ treten.
 (6) Wurde das Monatsentgelt einer übergeleiteten oder eines übergeleiteten Vertragsbediensteten des Entlohnungsschemas v oder des Entlohnungsschemas h im Überleitungsmonat nach § 72 bemessen, so ist sie oder er ab Abschluss der Ausbildungsphase so zu stellen, als wäre bei der Überleitung der entsprechende Entgeltansatz in § 71 als Überleitungsbetrag zugrunde gelegt worden. Wurde das Monatsentgelt jedoch für Teile des Monats nach § 72 und in Folge des Abschlusses der Ausbildungsphase für spätere Teile des Monats nach § 71 bemessen, ist als Überleitungsmonat jener Monat heranzuziehen, der nach § 169c Abs. 2 GehG im Falle einer Überstellung während des Februar 2015 maßgebend wäre.
 
 ## § 94b
-<!-- {"label":"§ 94b","id":"NOR40246092","since":"2015-02-12","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 94b","id":"NOR40246093","since":"2019-12-28","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Umsetzung der Richtlinie 2000/78/EG**
 § 94b. (1) Bei Vertragsbediensteten,
@@ -4157,7 +4192,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40216172","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 100","id":"NOR40220593","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4482,7 +4517,7 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 4. § 48v Abs. 7 und § 48w Abs. 4 treten mit Ablauf des 31. Dezember 2023 außer Kraft. Auf eine Vertragsbedienstete oder einen Vertragsbediensteten des Schulqualitätsmanagements, die oder der vor dem 1. Jänner 2024 einen Anspruch auf die Dienstzulage gemäß § 48v Abs. 7 begründet hat, sind der § 48v Abs. 7 und der § 48w Abs. 4 in der bis zum 31. Dezember 2023 geltenden Fassung weiterhin anzuwenden.
 - 5. § 4a Abs. 1 Z 1 und 3, § 29f Abs. 5 und 6, § 29j Abs. 1a, § 42a Abs. 6 Z 4 und 5, § 66 Abs. 6 Z 2, § 69 Abs. 7 Z 1, § 75 Abs. 8 Z 4 lit. c und Abs. 9 Z 2 sowie § 91c Abs. 2 Z 5 und 6 sowie der Entfall der § 68 Abs. 3 und 4, § 69 Abs. 4 sowie Abs. 7 der Anlage 2 zu § 38 mit dem der Kundmachung folgenden Tag.
 (86) § 73 Abs. 3b in der Fassung der Dienstrechts-Novelle 2017, BGBl. I Nr. 167/2017, treten mit 1. Jänner 2019 in Kraft.
-(87) Die den 6. Unterabschnitt betreffenden Einträge des Inhaltsverzeichnisses und der 6. Unterabschnitt in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
+(87) In der Fassung der 3. Dienstrechts-Novelle 2019, BGBl. I Nr. 112/2019, treten die den 6. Unterabschnitt betreffenden Einträge des Inhaltsverzeichnisses und der 6. Unterabschnitt mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt, in Kraft.
 (88) In der Fassung der Dienstrechts-Novelle 2019, BGBl. I Nr. 32/2019, treten in Kraft:
 - 1. § 73 Abs. 3a, § 74 Abs. 2 Z 3 Schlusssatz und § 95 mit 1. Jänner 2019,
 - 2. § 27e Abs. 3 und 4, § 36a Abs. 3 und § 36b Abs. 6 mit dem der Kundmachung folgenden Tag und ab diesem Tag ist § 1 Abs. 2 und 3 Feiertagsruhegesetz 1957, BGBl. Nr. 153/1957, idF. des BGBl. I Nr. 22/2019, nicht anzuwenden. Ein Erholungsurlaubstag, der vor Inkrafttreten des § 27e Abs. 3 und 4 unter Anwendung des § 1 Abs. 2 Feiertagsruhegesetz 1957 in Verbindung mit § 33a Abs. 29 Arbeitsruhegesetz, BGBl. Nr. 144/1983, einseitig bestimmt wurde, gilt als einseitig bestimmter Erholungsurlaubstag gemäß § 27e Abs. 3.
@@ -4492,6 +4527,16 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 3. § 100 Abs. 70 und der Entfall der Abs. 70a und 70b mit dem Ablauf des Tages der Kundmachung des Besoldungsrechtsanpassungsgesetzes, BGBl. I Nr. 104/2016;
 - 4. die Änderung der Absatzbezeichnung des § 100 Abs. 88 mit dem Tag nach der Kundmachung der Dienstrechts-Novelle 2019, BGBl. I Nr. 32/2019;
 - 5. § 26 Abs. 3, 5 und 6a mit dem der Kundmachung folgenden Tag.
+(90) In der Fassung der 3. Dienstrechts-Novelle 2019, BGBl. I Nr. 112/2019, treten in Kraft:
+- 1. § 94b Abs. 7 mit 1. Jänner 2004,
+- 2. § 94a Abs. 2 und § 94b Abs. 6a mit 12. Februar 2015,
+- 3. § 46 Abs. 3 mit 9. Juli 2019,
+- 4. § 38 Abs. 5 und § 39a Abs. 4 mit 1. September 2019,
+- 5. § 100 Abs. 84 mit 31. Dezember 2019,
+- 6. der den § 97a betreffende Eintrag des Inhaltsverzeichnisses, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 46 Abs. 1, § 46a Abs. 8 und Abs. 10 bis 11a, § 46b Abs. 3, § 46c Abs. 2, § 46e Abs. 2, § 46f, § 47 Abs. 4, § 47a, § 47b Abs. 2, § 48o Abs. 3 und 5, § 48p Abs. 2, § 48v Abs. 1, § 48w Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54a Abs. 4 und 4a, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 90e Abs. 1, § 90o, § 90p Abs. 2 bis 9, § 90q, § 90r Abs. 1, § 95 Abs. 1 und 2 sowie § 97a samt Überschrift mit 1. Jänner 2020,
+- 7. die den Abschnitt IVa betreffenden Einträge des Inhaltsverzeichnisses, § 5b Abs. 1 und 1a, § 27h samt Überschrift, § 36a Abs. 3, § 36b Abs. 7 bis 11, § 40 Abs. 4, § 43a Abs. 5, § 48h Abs. 9, § 48t Abs. 3, § 48v Abs. 4 und Abschnitt IVa mit dem der Kundmachung folgenden Tag,
+- 8. § 94b Abs. 2 mit dem der Kundmachung folgenden Tag; über bereits eingebrachte Anträge hat die nach dem Inkrafttreten zuständige Personalstelle zu entscheiden;
+- 9. der Entfall der den 6. Unterabschnitt betreffenden Einträge des Inhaltsverzeichnisses und der Entfall des 6. Unterabschnittes in der Fassung des Brexit-Begleitgesetzes 2019 – BreBeG 2019, BGBl. I Nr. 25/2019, mit dem Ablauf des Tages der Kundmachung der 3. Dienstrechts-Novelle 2019, BGBl. I Nr. 112/2019.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
