@@ -39,8 +39,9 @@ language_status: "official"
 (6) Sollte eine bereits erfolgte Zahlung eines Nutzungsentgeltes auf welche Art auch immer widerrufen werden, so kann ein zu diesem Zeitpunkt noch nicht ausgenütztes Kontingent nicht mehr weiter verwendet werden. Erst nach vollständiger Entrichtung des Nutzungsentgeltes kann ein noch nicht ausgenütztes Kontingent bis zum Ende des ursprünglichen Nutzungszeitraumes verwendet werden. Sollte eine bereits erfolgte Zahlung eines Nutzungsentgeltes in Missbrauchsabsicht widerrufen werden, so kann der Bundesminister für Finanzen vom Verpflichteten für die bereits erfolgte Ausnutzung des Kontingents eine angemessene Entschädigung verlangen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40214144","since":"2019-05-01","amended_by":"BGBl. II Nr. 108/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40220468","since":"2019-12-28","amended_by":"BGBl. II Nr. 437/2019"} -->
 
 **Inkrafttreten**
 § 3. (1) Diese Verordnung tritt mit 1. Mai 2018 in Kraft.
 (2) § 2 Abs. 3 in der Fassung der Verordnung, BGBl. II Nr. 108/2019, tritt mit 1. Mai 2019 in Kraft und § 2 Abs. 5 und 6 in der Fassung der Verordnung, BGBl. II Nr. 108/2019, tritt mit 1. Oktober 2019 in Kraft.
+(3) § 1 Abs. 1 und § 2 Abs. 1 und 2 in der Fassung der Verordnung, BGBl. II Nr. 437/2019 treten mit 10. Jänner 2020 in Kraft. § 2 Abs. 1 und 2 sind mit der Maßgabe anzuwenden, dass Nutzungsentgelte für Abrufe von erweiterten Auszügen unter gleichzeitiger Einsicht in ein Compliance-Package gemäß § 9 Abs. 5a WiEReG erst ab 10. November 2020 vorgeschrieben werden dürfen. § 2 Abs. 2 ist auf zum 10. Jänner 2020 bestehende Kontingente mit der Maßgabe anzuwenden, dass diese ab dem 10. Jänner 2020 zu Abfragen in der Höhe der noch vorhandenen einfachen oder erweiterten Auszügen berechtigen.
