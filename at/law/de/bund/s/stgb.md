@@ -782,7 +782,7 @@ in allen übrigen Fällen.
 § 73. Sofern das Gesetz nicht ausdrücklich auf die Verurteilung durch ein inländisches Gericht abstellt, stehen ausländische Verurteilungen inländischen gleich, wenn sie den Rechtsbrecher wegen einer Tat schuldig sprechen, die auch nach österreichischem Recht gerichtlich strafbar ist, und in einem den Grundsätzen des Art. 6 der europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen sind.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40177253","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
+<!-- {"label":"§ 74","id":"NOR40219963","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
 
 **Andere Begriffsbestimmungen**
 § 74. (1) Im Sinn dieses Bundesgesetzes ist
@@ -792,10 +792,10 @@ in allen übrigen Fällen.
 - 4. Beamter: jeder, der bestellt ist, im Namen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde oder einer anderen Person des öffentlichen Rechtes, ausgenommen einer Kirche oder Religionsgesellschaft, als deren Organ allein oder gemeinsam mit einem anderen Rechtshandlungen vorzunehmen, oder sonst mit Aufgaben der Bundes-, Landes- oder Gemeindeverwaltung betraut ist; als Beamter gilt auch, wer nach einem anderen Bundesgesetz oder auf Grund einer zwischenstaatlichen Vereinbarung bei einem Einsatz im Inland einem österreichischen Beamten gleichgestellt ist;
 - 4a. Amtsträger: jeder, der
 (Anm.: lit. a aufgehoben durch BGBl. I Nr. 61/2012)
-  - b. für den Bund, ein Land, einen Gemeindeverband, eine Gemeinde, für eine andere Person des öffentlichen Rechts, ausgenommen eine Kirche oder Religionsgesellschaft, für einen anderen Staat oder für eine internationale Organisation Aufgaben der Gesetzgebung, Verwaltung oder Justiz als deren Organ oder Dienstnehmer wahrnimmt,
+  - b. für den Bund, ein Land, einen Gemeindeverband, eine Gemeinde, für eine andere Person des öffentlichen Rechts, ausgenommen eine Kirche oder Religionsgesellschaft, für einen anderen Staat oder für eine internationale Organisation Aufgaben der Gesetzgebung, Verwaltung oder Justiz als deren Organ oder Dienstnehmer wahrnimmt, Unionsbeamter (Z 4b) ist oder - für die Zwecke der §§ 168d, 304, 305, 307 und 307a - der öffentliche Aufgaben im Zusammenhang mit der Verwaltung der oder Entscheidungen über die finanziellen Interessen der Europäischen Union in Mitgliedstaaten oder Drittstaaten übertragen bekommen hat und diese Aufgaben wahrnimmt,
   - c. sonst im Namen der in lit. b genannten Körperschaften befugt ist, in Vollziehung der Gesetze Amtsgeschäfte vorzunehmen, oder
   - d) als Organ oder Bediensteter eines Unternehmens tätig ist, an dem eine oder mehrere inländische oder ausländische Gebietskörperschaften unmittelbar oder mittelbar mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt sind, das eine solche Gebietskörperschaft allein oder gemeinsam mit anderen solchen Gebietskörperschaften betreibt oder durch finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen tatsächlich beherrscht, jedenfalls aber jedes Unternehmens, dessen Gebarung der Überprüfung durch den Rechnungshof, dem Rechnungshof gleichartige Einrichtungen der Länder oder einer vergleichbaren internationalen oder ausländischen Kontrolleinrichtung unterliegt.
-- 4b. Gemeinschaftsbeamter: jeder, der Beamter oder Vertragsbediensteter im Sinne des Statuts der Beamten der Europäischen Gemeinschaften oder der Beschäftigungsbedingungen für die sonstigen Bediensteten der Europäischen Gemeinschaften ist oder der den Europäischen Gemeinschaften von den Mitgliedstaaten oder von öffentlichen oder privaten Einrichtungen zur Verfügung gestellt wird und dort mit Aufgaben betraut ist, die den Aufgaben der Beamten oder sonstigen Bediensteten der Europäischen Gemeinschaften entsprechen; Gemeinschaftsbeamte sind auch die Mitglieder von Einrichtungen, die nach den Verträgen zur Gründung der Europäischen Gemeinschaften errichtet wurden, und die Bediensteten dieser Einrichtungen, die Mitglieder der Kommission, des Europäischen Parlaments, des Gerichtshofs und des Rechnungshofs der Europäischen Gemeinschaften sowie die Organwalter und Bediensteten des Europäischen Polizeiamtes (Europol);
+- 4b. Unionsbeamter: jeder, der Beamter oder sonstiger Bediensteter im Sinne des Statuts der Beamten der Europäischen Union oder der Beschäftigungsbedingungen für die sonstigen Bediensteten der Europäischen Union ist oder der der Europäischen Union von den Mitgliedstaaten oder von öffentlichen oder privaten Einrichtungen zur Verfügung gestellt wird und dort mit Aufgaben betraut ist, die den Aufgaben der Beamten oder sonstigen Bediensteten der Europäischen Union entsprechen; Unionsbeamte sind auch, soweit das Statut nicht gilt, die Mitglieder der Organe, Einrichtungen und sonstigen Stellen der Europäischen Union, die nach dem Vertrag über die Arbeitsweise der Europäischen Union oder dem Vertrag über die Europäische Union errichtet wurden, und die Bediensteten dieser Einrichtungen;
 - 4c. Schiedsrichter: jeder Entscheidungsträger eines Schiedsgerichtes im Sinne der §§ 577 ff ZPO mit Sitz im Inland oder noch nicht bestimmtem Sitz (österreichischer Schiedsrichter) oder mit Sitz im Ausland;
 - 5. gefährliche Drohung: eine Drohung mit einer Verletzung an Körper, Freiheit, Ehre, Vermögen oder des höchstpersönlichen Lebensbereiches durch Zugänglichmachen, Bekanntgeben oder Veröffentlichen von Tatsachen oder Bildaufnahmen, die geeignet ist, dem Bedrohten mit Rücksicht auf die Verhältnisse und seine persönliche Beschaffenheit oder die Wichtigkeit des angedrohten Übels begründete Besorgnisse einzuflößen, ohne Unterschied, ob das angedrohte Übel gegen den Bedrohten selbst, gegen dessen Angehörige oder gegen andere unter seinen Schutz gestellte oder ihm persönlich nahestehende Personen gerichtet ist;
 - 6. Entgelt: jede einer Bewertung in Geld zugängliche Gegenleistung, auch wenn sie einer anderen Person zugute kommen soll als der, der sie angeboten oder gegeben wird;
@@ -1595,14 +1595,14 @@ ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 § 153a. Wer für die Ausübung der ihm durch Gesetz, behördlichen Auftrag oder Rechtsgeschäft eingeräumten Befugnis, über fremdes Vermögen zu verfügen oder einen anderen zu verpflichten, einen nicht bloß geringfügigen Vermögensvorteil angenommen hat und pflichtwidrig nicht abführt, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
 
 ## § 153b
-<!-- {"label":"§ 153b","id":"NOR40173660","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 153b","id":"NOR40219964","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
 
 **Förderungsmißbrauch**
 § 153b. (1) Wer eine ihm gewährte Förderung mißbräuchlich zu anderen Zwecken als zu jenen verwendet, zu denen sie gewährt wurde, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Nach Abs. 1 ist auch zu bestrafen, wer die Tat als leitender Angestellter (§ 74 Abs. 3) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit, der die Förderung gewährt wurde, oder zwar ohne Einverständnis mit demjenigen, dem die Förderung gewährt wurde, aber als dessen leitender Angestellter (§ 74 Abs. 3) begeht.
 (3) Wer die Tat in bezug auf einen 5 000 Euro übersteigenden Betrag begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (4) Wer die Tat in bezug auf einen 300 000 Euro übersteigenden Betrag begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
-(5) Eine Förderung ist eine Zuwendung, die zur Verfolgung öffentlicher Interessen aus öffentlichen Haushalten gewährt wird und für die keine angemessene geldwerte Gegenleistung erbracht wird; ausgenommen sind Zuwendungen mit Sozialleistungscharakter und Zuschüsse nach § 12 des Finanz-Verfassungsgesetzes 1948. Öffentliche Haushalte sind die Haushalte der Gebietskörperschaften, anderer Personen des öffentlichen Rechts, mit Ausnahme der Kirchen und Religionsgesellschaften, sowie der Gesamthaushaltsplan der Europäischen Gemeinschaften und die Haushalte, die von den Europäischen Gemeinschaften oder in deren Auftrag verwaltet werden.
+(5) Eine Förderung ist eine Zuwendung, die zur Verfolgung öffentlicher Interessen aus öffentlichen Haushalten gewährt wird und für die keine angemessene geldwerte Gegenleistung erbracht wird; ausgenommen sind Zuwendungen mit Sozialleistungscharakter und Zuschüsse nach § 12 des Finanz-Verfassungsgesetzes 1948. Öffentliche Haushalte sind die Haushalte der Gebietskörperschaften sowie anderer Personen des öffentlichen Rechts, mit Ausnahme der Kirchen und Religionsgesellschaften.
 
 ## § 153c
 <!-- {"label":"§ 153c","id":"NOR40173661","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
@@ -1851,6 +1851,27 @@ ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tage
 **Wettbewerbsbeschränkende Absprachen bei Vergabeverfahren**
 § 168b. (1) Wer bei einem Vergabeverfahren einen Teilnahmeantrag stellt, ein Angebot legt oder Verhandlungen führt, die auf einer rechtswidrigen Absprache beruhen, die darauf abzielt, den Auftraggeber zur Annahme eines bestimmten Angebots zu veranlassen, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig verhindert, dass der Auftraggeber das Angebot annimmt oder dieser seine Leistung erbringt. Wird ohne Zutun des Täters das Angebot nicht angenommen oder die Leistung des Auftraggebers nicht erbracht, so wird er straflos, wenn er sich freiwillig und ernsthaft bemüht, die Annahme des Angebots oder das Erbringen der Leistung zu verhindern.
+
+## § 168c
+<!-- {"label":"§ 168c","id":"NOR40219969","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
+
+**Ausgabenseitiger Betrug zum Nachteil der finanziellen Interessen der Europäischen Union**
+§ 168c. (1) Wer in Bezug auf Ausgaben, die nicht in Zusammenhang mit einer Auftragsvergabe (Abs. 5) stehen, Mittel oder Vermögenswerte aus dem Gesamthaushalt der Europäischen Union oder aus den Haushalten, die von der Europäischen Union oder in deren Auftrag verwaltet werden,
+- 1. unter Verwendung oder Vorlage falscher, unrichtiger oder unvollständiger Erklärungen oder Unterlagen oder unter Verletzung einer spezifischen Informationspflicht unrechtmäßig erlangt oder zurückbehält, oder
+- 2. zu anderen Zwecken als jenen, für die sie ursprünglich gewährt wurden, missbräuchlich verwendet,
+ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer einen Betrug zum Nachteil der finanziellen Interessen der Europäischen Union (Abs. 1) in Bezug auf Ausgaben, die in Zusammenhang mit einer Auftragsvergabe (Abs. 5) stehen, mit dem Vorsatz begeht, sich oder einen Dritten unrechtmäßig zu bereichern.
+(3) Wer durch die Tat (Abs. 1 oder 2) einen 5 000 Euro übersteigenden Schaden herbeiführt oder die Tat im Rahmen einer kriminellen Vereinigung begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(4) Wer durch die Tat (Abs. 1 oder 2) einen 100 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren, wer durch die Tat einen 300 000 Euro übersteigenden Schaden herbeiführt, mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(5) Ausgaben im Zusammenhang mit der Vergabe öffentlicher Aufträge sind alle Ausgaben in Verbindung mit öffentlichen Aufträgen im Sinne des Art. 101 Abs. 1 der Verordnung (EU, Euratom) Nr. 966/2012 über die Haushaltsordnung für den Gesamthaushaltsplan der Union und zur Aufhebung der Verordnung (EG, Euratom) Nr. 1605/2002 des Rates, ABl. L 298 vom 26.10.2012, S. 1.
+
+## § 168d
+<!-- {"label":"§ 168d","id":"NOR40219970","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
+
+**Missbräuchliche Verwendung von Mitteln und Vermögenswerten zum Nachteil der finanziellen Interessen der Europäischen Union**
+§ 168d. (1) Wer als Amtsträger unmittelbar oder mittelbar Mittel oder Vermögenswerte verwaltet und diese Mittel entgegen ihrer Zweckbestimmung bindet oder ausbezahlt oder sonstige Vermögenswerte entgegen ihrer Zweckbestimmung zuweist oder verwendet und dadurch die finanziellen Interessen der Union schädigt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Wer durch die Tat einen 5 000 Euro übersteigenden Schaden herbeiführt oder die Tat im Rahmen einer kriminellen Vereinigung begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(3) Wer durch die Tat einen 100 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren, wer durch die Tat einen 300 000 Euro übersteigenden Schaden herbeiführt, mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR40173671","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
@@ -3249,14 +3270,15 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 § 303. Ein Beamter, der grob fahrlässig (§ 6 Abs. 3) durch eine gesetzwidrige Beeinträchtigung oder Entziehung der persönlichen Freiheit oder durch eine gesetzwidrige Hausdurchsuchung einen anderen an seinen Rechten schädigt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
 
 ## § 304
-<!-- {"label":"§ 304","id":"NOR40110127","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 304","id":"NOR40219965","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
 
 **Bestechlichkeit**
 § 304. (1) Ein Amtsträger oder Schiedsrichter, der für die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäfts einen Vorteil für sich oder einen Dritten fordert, annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Ebenso ist zu bestrafen, wer als von einem Gericht oder einer anderen Behörde für ein bestimmtes Verfahren bestellter Sachverständiger für die Erstattung eines unrichtigen Befundes oder Gutachtens einen Vorteil für sich oder einen Dritten fordert, annimmt oder sich versprechen lässt.
 (2) Wer die Tat in Bezug auf einen 3.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen, wer jedoch die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(3) Wer ausschließlich nach § 74 Abs. 1 Z 4a lit. b letzte Alternative Amtsträger ist, ist nach dieser Bestimmung strafbar, wenn er mit dem Vorsatz handelt, dass durch die Vornahme oder Unterlassung des Amtsgeschäftes die finanziellen Interessen der Union geschädigt oder wahrscheinlich geschädigt werden.
 
 ## § 305
-<!-- {"label":"§ 305","id":"NOR40140765","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
+<!-- {"label":"§ 305","id":"NOR40219966","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
 
 **Vorteilsannahme**
 § 305. (1) Ein Amtsträger oder Schiedsrichter, der für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäfts für sich oder einen Dritten einen Vorteil fordert oder einen ungebührlichen Vorteil (Abs. 4) annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
@@ -3266,6 +3288,7 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 - 1. Vorteile, deren Annahme gesetzlich erlaubt ist, oder die im Rahmen von Veranstaltungen gewährt werden, an deren Teilnahme ein amtlich oder sachlich gerechtfertigtes Interesse besteht,
 - 2. Vorteile für gemeinnützige Zwecke (§ 35 BAO), auf deren Verwendung der Amtsträger oder Schiedsrichter keinen bestimmenden Einfluss ausübt, sowie
 - 3. in Ermangelung von Erlaubnisnormen im Sinne der Z 1 orts- oder landesübliche Aufmerksamkeiten geringen Werts, es sei denn, dass die Tat gewerbsmäßig begangen wird.
+(5) § 304 Abs. 3 gilt sinngemäß.
 
 ## § 306
 <!-- {"label":"§ 306","id":"NOR40140766","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
@@ -3276,18 +3299,20 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (3) Wer lediglich einen geringfügigen Vorteil annimmt oder sich versprechen lässt, ist nach Abs. 1 nicht zu bestrafen, es sei denn, dass die Tat gewerbsmäßig begangen wird.
 
 ## § 307
-<!-- {"label":"§ 307","id":"NOR40110129","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 307","id":"NOR40219967","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
 
 **Bestechung**
 § 307. (1) Wer einem Amtsträger oder Schiedsrichter für die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäfts einen Vorteil für ihn oder einen Dritten anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Ebenso ist zu bestrafen, wer einem Sachverständigen (§ 304 Abs. 1) für die Erstattung eines unrichtigen Befundes oder Gutachtens einen Vorteil für ihn oder einen Dritten anbietet, verspricht oder gewährt.
 (2) Wer die Tat in Bezug auf einen 3.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen, wer jedoch die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(3) Wer die Tat in Bezug auf eine Person begeht, die ausschließlich nach § 74 Abs. 1 Z 4a lit. b letzte Alternative Amtsträger ist, ist nach dieser Bestimmung strafbar, wenn er mit dem Vorsatz handelt, dass durch die Vornahme oder Unterlassung des Amtsgeschäftes die finanziellen Interessen der Union geschädigt oder wahrscheinlich geschädigt werden.
 
 ## § 307a
-<!-- {"label":"§ 307a","id":"NOR40140767","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
+<!-- {"label":"§ 307a","id":"NOR40219968","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
 
 **Vorteilszuwendung**
 § 307a. (1) Wer einem Amtsträger oder Schiedsrichter für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäfts einen ungebührlichen Vorteil (§ 305 Abs. 4) für ihn oder einen Dritten anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Wer die Tat in Bezug auf einen 3.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen, wer jedoch die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(3) § 307 Abs. 3 gilt sinngemäß.
 
 ## § 307b
 <!-- {"label":"§ 307b","id":"NOR40140768","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
@@ -3625,14 +3650,12 @@ C. Die durch lit. A dieses Artikels geänderten Strafbestimmungen sind in Strafs
 Artikel 1 Z 1 bis 3 und 6 bis 11 dieses Bundesgesetzes dient der Umsetzung der Richtlinie 2017/541/EU des Europäischen Parlaments und des Rates vom 15. März 2017 zur Terrorismusbekämpfung und zur Ersetzung des Rahmenbeschlusses 2002/475/JI des Rates und zur Änderung des Beschlusses 2005/671/JI des Rates, ABl. Nr. L 88 vom 31.03.2017 S 6.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12160370","since":"1998-10-01"} -->
+<!-- {"label":"Art. 5","id":"NOR40219971","since":"2019-12-28"} -->
 
-**Artikel V**
-**Inkrafttreten und Schlußbestimmungen**
-**(Anm.: aus BGBl. I Nr. 153/1998, zu den §§ 58, 64, 72, 74, 153b, 165, 167, 206, 207, 261, 304, 305, 306, 306a, 307, 308, 310 und 320, BGBl. Nr. 60/1974)**
-(1) Dieses Bundesgesetz tritt mit 1. Oktober 1998 in Kraft, Art. I Z 14 jedoch zugleich mit dem Inkrafttreten des Vertrages von Amsterdam.
-(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
-(3) § 58 Abs. 3 Z 3 StGB in der Fassung dieses Bundesgesetzes ist auch auf vor dem Inkrafttreten begangene Taten anzuwenden, sofern die Strafbarkeit zu diesem Zeitpunkt nicht bereits erloschen ist.
+**Artikel 5**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 111/2019, zu den §§ 74, 153b, 168c, 168d, 304, 305, 307 und 307a, BGBl. Nr. 60/1974)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2017/1371 über die strafrechtliche Bekämpfung von gegen die finanziellen Interessen der Union gerichtetem Betrug, ABl. Nr. L 198 vom 28.07.2017 S 29, in der Fassung der Berichtigung ABl. Nr. L 350 vom 29.12.2017 S. 50.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR40093019","since":"2007-12-05"} -->

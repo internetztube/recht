@@ -178,12 +178,12 @@ aufzuheben.
 
 **Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA)**
 § 20a. (1) Der WKStA obliegt für das gesamte Bundesgebiet die Leitung des Ermittlungsverfahrens, dessen Beendigung im Sinne des 10. und 11. Hauptstücks sowie die Einbringung der Anklage und deren Vertretung im Hauptverfahren und im Verfahren vor dem Oberlandesgericht wegen folgender Vergehen oder Verbrechen:
-- 1. Veruntreuung, schwerer oder gewerbsmäßig schwerer Betrug, betrügerischer Datenverarbeitungsmissbrauch, Untreue, Förderungsmissbrauch und betrügerische Krida, soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass der durch die Tat herbeigeführte Schaden 5 000 000 Euro übersteigt oder sich der Vorsatz darauf erstreckt (§§ 133 Abs. 2 zweiter Fall, 147 Abs. 3, 148 zweiter Fall, 148a Abs. 2 zweiter Fall, § 153 Abs. 3 zweiter Fall, 153b Abs. 4 und 156 Abs. 2 StGB);
+- 1. Veruntreuung, schwerer oder gewerbsmäßig schwerer Betrug, betrügerischer Datenverarbeitungsmissbrauch, Untreue, Förderungsmissbrauch, betrügerische Krida, ausgabenseitiger Betrug zum Nachteil der finanziellen Interessen der Europäischen Union und missbräuchliche Verwendung von Mitteln und Vermögenswerten zum Nachteil der finanziellen Interessen der Europäischen Union, soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass der durch die Tat herbeigeführte Schaden 5 000 000 Euro übersteigt oder sich der Vorsatz darauf erstreckt (§ 133 Abs. 2 zweiter Fall, § 147 Abs. 3, § 148 zweiter Fall, § 148a Abs. 2 zweiter Fall, § 153 Abs. 3 zweiter Fall, § 153b Abs. 4, § 156 Abs. 2 168c Abs. 4 und § 168d Abs. 3 StGB);
 - 2. Betrügerisches Anmelden zur Sozialversicherung oder Bauarbeiter-Urlaubs- und Abfertigungskasse, soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass das Ausmaß der vorenthaltenen Beiträge oder Zuschläge 5 000 000 Euro übersteigt oder sich der Vorsatz darauf erstreckt (§ 153d Abs. 2 und 3 StGB) und Organisierte Schwarzarbeit (§ 153e StGB);
 - 3. Grob fahrlässige Beeinträchtigung von Gläubigerinteressen gemäß § 159 Abs. 4 StGB, in den Fällen des § 159 Abs. 4 Z 1 und 2 StGB jedoch nur, soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass der Befriedigungsausfall 5 000 000 Euro übersteigt;
 - 4. Ketten- oder Pyramidenspiele gemäß § 168a Abs. 2 StGB;
 - 5. Geschenkannahme durch Machthaber (§ 153a StGB), wettbewerbsbeschränkende Absprachen bei Vergabeverfahren (§ 168b StGB) und soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass die Tat in Bezug auf einen 3 000 Euro übersteigenden Wert des Vorteils begangen wurde oder sich der Vorsatz darauf erstreckt, strafbare Verletzungen der Amtspflicht, Korruption und verwandte strafbare Handlungen nach den §§ 304 bis 309 StGB;
-- 6. Unvertretbare Darstellung wesentlicher Informationen über bestimmte Verbände (§ 163a StGB) und unvertretbare Berichte von Prüfern bestimmter Verbände (§ 163b StGB) sowie Vergehen nach dem Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003, Investmentfondsgesetz 2011, BGBl. I Nr. 77/2011, Kapitalmarktgesetz, BGBl. Nr. 625/1991, jeweils jedoch nur soweit die betroffene Gesellschaft über ein Stammkapital von zumindest 5 000 000 Euro oder über mehr als 2000 Beschäftigte verfügt, sowie Straftaten nach dem BörseG, BGBl. I Nr. 79/2016, nach dem ElWOG 2010, BGBl. I Nr. 110/2010 und dem GWG 2011, BGBl. I Nr. 107/2011;
+- 6. Unvertretbare Darstellung wesentlicher Informationen über bestimmte Verbände (§ 163a StGB) und unvertretbare Berichte von Prüfern bestimmter Verbände (§ 163b StGB) sowie Vergehen nach dem Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003, Investmentfondsgesetz 2011, BGBl. I Nr. 77/2011, Kapitalmarktgesetz, BGBl. Nr. 625/1991, jeweils jedoch nur soweit die betroffene Gesellschaft über ein Stammkapital von zumindest 5 000 000 Euro oder über mehr als 2000 Beschäftigte verfügt, sowie Straftaten nach dem BörseG 2018, BGBl. I Nr. 107/2017, nach dem ElWOG 2010, BGBl. I Nr. 110/2010 und dem GWG 2011, BGBl. I Nr. 107/2011;
 - 7. in die Zuständigkeit der Gerichte fallende Finanzvergehen, soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass der strafbestimmende Wertbetrag 5 000 000 Euro übersteigt oder sich der Vorsatz darauf erstreckt;
 - 8. Geldwäscherei (§ 165 StGB), soweit die Vermögensbestandteile aus einer in den vorstehenden Ziffern genannten Straftat herrühren;
 - 9. Kriminelle Vereinigung oder kriminelle Organisation (§§ 278 und 278a StGB), soweit die Vereinigung oder Organisation auf die Begehung einer in den vorstehenden Ziffern genannten Straftaten ausgerichtet ist.
@@ -4616,7 +4616,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (38) § 20a Abs. 3 und § 99 Abs. 5, in der Fassung des BGBl. I Nr. 28/2018 treten mit 1. Juli 2018 in Kraft.
 (39) Die Einträge zu den §§ 74 und 75 im Inhaltsverzeichnis, § 54, die Überschrift zu § 74, § 74 Abs. 1 und 2, die Überschrift zu § 75, § 75 Abs. 1, 3 und 4, § 76 Abs. 4, § 77 Abs. 2, § 117 Z 1, § 141 Abs. 1 und 4, § 142 Abs. 2 Z 2 und 3 sowie § 143 Abs. 1 und 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (40) Der Eintrag des Titels von § 66a im Inhaltsverzeichnis sowie § 56 Abs. 3, § 66 Abs. 2 § 70 Abs. 1, § 115 Abs. 1 Z 3, § 155 Abs. 1 Z 3 und § 516a Abs. 8 bis 10 treten mit 1. November 2018 in Kraft.
-(41) § 52 Abs. 2 Z 4, § 53 Abs. 2, § 66a Abs. 1 zweiter Satz und Abs. 2 Z 1a, § 68 Abs. 1, § 70, § 76 Abs. 4 und 6, § 80 Abs. 1, § 96 Abs. 5, § 165 Abs. 4, § 173 Abs. 5 Z 3, § 206 Abs. 1, § 250 Abs. 3 und § 410 Abs. 1 in der Fassung des Gewaltschutzgesetzes 2019, BGBl. I Nr. 105/2019, treten mit 01.01.2020 in Kraft.
+(41) § 20 Abs. 1 Z 1 und 6 (Anm.: richtig: § 20a Abs. 1 Z 1 und 6) in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2019 treten mit 28.12.2019 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -4689,6 +4689,14 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend di
 **(Anm.: aus BGBl. I Nr. 98/2009, zu den §§ 20a, 28a, 30, 36, 100a, 282 und 465, BGBl. Nr. 631/1975)**
 (1) (Anm.: Inkrafttretensbestimmung zu Art. 1)
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40219962","since":"2019-12-28"} -->
+
+**Artikel 5**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 111/2019, zu § 20a, BGBl. Nr. 631/1975)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2017/1371 über die strafrechtliche Bekämpfung von gegen die finanziellen Interessen der Union gerichtetem Betrug, ABl. Nr. L 198 vom 28.07.2017 S 29, in der Fassung der Berichtigung ABl. Nr. L 350 vom 29.12.2017 S. 50.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR40093926","since":"2007-12-05"} -->
