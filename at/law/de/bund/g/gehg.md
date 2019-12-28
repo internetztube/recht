@@ -225,7 +225,7 @@ nach Maßgabe der Abs. 2 bis 5 zu bemessen. Überstellung ist die Ernennung zur 
 (5) Nach einer Überstellung von Amts wegen ist die Beamtin oder der Beamte zumindest so zu stellen, als wäre eine von ihr oder ihm nicht selbst zu vertretende Verwendungsänderung innerhalb ihrer oder seiner Verwendungsgruppe erfolgt.
 
 ## § 12c
-<!-- {"label":"§ 12c","id":"NOR40133913","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 12c","id":"NOR40220157","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Entfall der Bezüge**
 § 12c. (1) Die Bezüge entfallen
@@ -237,7 +237,7 @@ nach Maßgabe der Abs. 2 bis 5 zu bemessen. Überstellung ist die Ernennung zur 
 (3) Ist jedoch im Fall des Abs. 1 Z 1 der Beamte nach Beendigung des Karenzurlaubs am Dienstantritt wegen Krankheit, Unfall oder anderer wichtiger seine Person betreffende Gründe, an denen ihn kein Verschulden trifft, verhindert, tritt an die Stelle des Tages des Wiederantritts des Dienstes der auf das Ende des Karenzurlaubs folgende Arbeitstag.
 (4) Die Dienstbezüge eines Beamten, der gemäß § 17 Abs. 3 oder 4 letzter Satz, § 19 oder § 78b BDG 1979 außer Dienst oder gemäß § 78d Abs. 1 Z 3 BDG 1979 gänzlich dienstfrei gestellt wurde, entfallen für die Dauer der Außerdienststellung oder Dienstfreistellung. Abs. 2 ist mit der Maßgabe anzuwenden, dass an die Stelle des Karenzurlaubes die Außerdienststellung oder Dienstfreistellung und an die Stelle des Monatsbezuges die Dienstbezüge im Sinne des § 12d Abs. 4 (einschließlich der Geldleistungen für zeit- oder mengenmäßige Mehrleistungen) treten.
 (5) Unbeschadet des Abs. 4 kann ein Universitätsprofessor oder ein Universitätsdozent, der Mitglied des Europäischen Parlaments oder der Kommission der Europäischen Gemeinschaften ist, für eine Tätigkeit in Forschung und Lehre und die Prüfungstätigkeit Ansprüche auf Dienstbezüge erwerben. Die Dienstbezüge für diese Tätigkeit gebühren entsprechend den tatsächlich erbrachten Leistungen, höchstens jedoch im Ausmaß von 25% jener Dienstbezüge, auf die der Beamte Anspruch hätte, wenn er nicht außer Dienst gestellt wäre.
-(6) Für die Dauer des Entfalls der Bezüge nach Abs. 1 Z 3 gebühren den Angehörigen im Sinne des § 1 Abs. 7 PG 1965 monatliche Geldleistungen in Höhe der Richtsätze gemäß § 293 Abs. 1 lit. b und c ASVG, wenn sie im Fall des Todes der Beamtin oder des Beamten Anspruch auf Hinterbliebenenversorgung hätten. Die Summe dieser Geldleistungen darf die Bezüge der inhaftierten Beamtin bzw. des inhaftierten Beamten nicht übersteigen; erforderlichenfalls sind die Geldleistungen gleichmäßig zu kürzen. Diese Geldleistung ruht während der Dauer einer Strafhaft der oder des Angehörigen.
+(6) Für die Dauer des Entfalls der Bezüge nach Abs. 1 Z 3 gebühren den Angehörigen im Sinne des § 1 Abs. 7 des Pensionsgesetzes 1965 – PG 1965, BGBl. Nr. 340/1965, monatliche Geldleistungen in Höhe der Richtsätze gemäß § 293 Abs. 1 lit. b und c ASVG, wenn sie im Fall des Todes der Beamtin oder des Beamten Anspruch auf Hinterbliebenenversorgung hätten. Die Summe dieser Geldleistungen darf die Bezüge der inhaftierten Beamtin bzw. des inhaftierten Beamten nicht übersteigen; erforderlichenfalls sind die Geldleistungen gleichmäßig zu kürzen. Diese Geldleistung ruht während der Dauer einer Strafhaft der oder des Angehörigen.
 
 ## § 12d
 <!-- {"label":"§ 12d","id":"NOR40031034","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -367,17 +367,17 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
 § 13d. Beamtinnen, die am 31. Dezember 2010 kein Dienstverhältnis zum Bund hatten, gebühren für die Zeit, während der sie nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 MSchG nicht beschäftigt werden dürfen, die Monatsbezüge in Höhe des Durchschnitts der in den letzten drei Monaten vor Eintritt des Beschäftigungsverbotes gebührenden Monatsbezüge. Sofern das Dienstverhältnis zum Zeitpunkt des Eintrittes des Beschäftigungsverbots gemäß MSchG karenziert ist, ist der Durchschnitt der letzten drei Monate vor Antritt der Karenz maßgebend.
 
 ## § 13e
-<!-- {"label":"§ 13e","id":"NOR40189485","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 13e","id":"NOR40220158","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Ansprüche bei Ausscheiden aus dem Dienst (Urlaubsersatzleistung)**
-§ 13e. (1) Der Beamtin oder dem Beamten gebührt anlässlich des Ausscheidens aus dem Dienststand oder aus dem Dienstverhältnis eine Ersatzleistung für den noch nicht verbrauchten Erholungsurlaub, wenn sie oder er nicht unmittelbar in ein anderes Dienstverhältnis zum Bund übernommen wird (Urlaubsersatzleistung). Die Urlaubsersatzleistung gebührt nur insoweit, als die Beamtin oder der Beamte das Unterbleiben des Verbrauchs des Erholungsurlaubs nicht zu vertreten hat.
-(2) Die Beamtin oder der Beamte hat das Unterbleiben des Verbrauchs insbesondere dann zu vertreten, wenn sie oder er den Verbrauch durch
-- 1. ein Verhalten, welches die Kündigung des provisorischen Dienstverhältnisses aus einem der in § 10 Abs. 4 Z 1, 3 oder 4 BDG 1979 genannten Gründe zur Folge hatte,
-- 2. ein Verhalten, welches eine Auflösung des Dienstverhältnisses nach § 20 Abs. 1 Z 3, 3a oder 4 BDG 1979 zur Folge hatte, oder
-- 3. Versetzung in den Ruhestand vor Erreichen des gesetzlichen Pensionsalters durch Antrag oder Erklärung
-unmöglich gemacht hat. Das Unterbleiben des Verbrauchs ist von der Beamtin oder dem Beamten jedoch insoweit nicht zu vertreten, als ein Verbrauch wegen einer Dienstverhinderung durch Krankheit, Unfall oder Gebrechen ausgeschlossen war.
+§ 13e. (1) Der Beamtin oder dem Beamten gebührt anlässlich des Ausscheidens aus dem Dienststand oder aus dem Dienstverhältnis eine Ersatzleistung für den noch nicht verbrauchten Erholungsurlaub, wenn sie oder er nicht unmittelbar in ein anderes Dienstverhältnis zum Bund übernommen wird (Urlaubsersatzleistung).
+(2) Die Urlaubsersatzleistung gebührt nicht
+- 1. für jene Teile des Erholungsurlaubes, die die Beamtin oder der Beamte trotz rechtzeitigem, unmissverständlichem und nachweislichem Hinwirken entsprechend dem § 45 Abs. 1a BDG 1979 durch ihre oder seine Vorgesetzte bzw. ihren oder seinen Vorgesetzten nicht verbraucht hat, es sei denn der Verbrauch war wegen einer Dienstverhinderung durch Krankheit, Unfall oder Gebrechen unmöglich, oder
+- 2. wenn das Dienstverhältnis nach § 20 Abs. 1 Z 3, 3a oder 4 BDG 1979 aufgelöst wurde.
 (3) Die Urlaubsersatzleistung ist für jedes Kalenderjahr, aus dem ein noch nicht verbrauchter und nicht verfallener Anspruch auf Erholungsurlaub vorhanden ist, gesondert zu bemessen. Das ersatzleistungsfähige Urlaubsausmaß beträgt jenen Teil des Vierfachen der Wochendienstzeit, die dem durchschnittlichen Beschäftigungsausmaß im jeweiligen Kalenderjahr entspricht. Für das laufende Kalenderjahr reduziert sich das ersatzleistungsfähige Urlaubsausmaß entsprechend dem Verhältnis der Dauer der Dienstzeit in diesem Kalenderjahr zum gesamten Kalenderjahr. Für Richterinnen und Richter ist die Wochendienstzeit bei Vollauslastung mit 40 Stunden anzusetzen, bei Teilauslastung mit dem entsprechenden Teil davon.
-(4) Die Urlaubsersatzleistung gebührt für jenen Teil des ersatzleistungsfähigen Urlaubsausmaßes, der nach Abzug des tatsächlich verbrauchten Erholungsurlaubs aus diesem Kalenderjahr verbleibt. Ebenfalls abzuziehen ist die Zeit einer Beurlaubung gemäß § 14 Abs. 7 BDG 1979.
+(4) Die Urlaubsersatzleistung gebührt für jenen Teil des ersatzleistungsfähigen Urlaubsausmaßes, der nach Abzug des tatsächlich verbrauchten Erholungsurlaubs aus diesem Kalenderjahr verbleibt. Ebenfalls abzuziehen ist die Zeit einer Beurlaubung gemäß § 14 Abs. 7 BDG 1979, es sei denn,
+- 1. die Beamtin oder der Beamte wäre wegen Krankheit, Unfall oder Gebrechen am Dienst verhindert gewesen oder
+- 2. es stellt sich mit der Entscheidung über das Beschwerdeverfahren heraus, dass während des Beurlaubungszeitraumes eine Dienstunfähigkeit vorlag.
 (5) Die Bemessungsgrundlage für die Urlaubsersatzleistung für das laufende Kalenderjahr wird anhand der Bezüge und Vergütungen für den Monat des Ausscheidens aus dem Dienst ermittelt. Für die vergangenen Kalenderjahre sind die Bezüge und Vergütungen für den Dezember des jeweiligen Kalenderjahres maßgebend. In die Bemessungsgrundlage sind einzurechnen:
 - 1. der volle Monatsbezug,
 - 2. die aliquoten Sonderzahlungen (ein Sechstel des Betrags nach Z 1),
@@ -391,7 +391,7 @@ unmöglich gemacht hat. Das Unterbleiben des Verbrauchs ist von der Beamtin oder
   - a) an ihnen Dienst an der Schule oder Aus- und Fortbildungsdienst zu leisten war oder
   - b) die Lehrperson durch Krankheit, Unfall oder Behinderung an der Ausübung ihres Dienstes verhindert war.
 Samstage sind nur dann abzuziehen, wenn in der Schule oder den Schulen, an der oder an denen die betreffende Lehrperson überwiegend tätig war, Samstagunterricht vorgesehen war.
-(8) Im Fall des Ausscheidens aus dem Dienstverhältnis oder aus dem Dienststand vor dem 1. Jänner 2014 gebührt die Urlaubsersatzleistung nur auf Antrag und ist der Zeitraum vom 3. Mai 2012 bis zum Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 210/2013 nicht in den Lauf der Verjährungsfrist gemäß § 13b einzurechnen.
+(8) Die Urlaubsersatzleistung gebührt den Erbinnen und Erben, wenn das Dienstverhältnis durch Tod der Beamtin oder des Beamten endet.
 (9) Eine vor der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2016 bemessene Urlaubsersatzleistung, bei der die Beträge nach Abs. 5 Z 2 bis 4 nicht in die Bemessungsgrundlage eingerechnet wurden, ist nur auf Antrag neu zu bemessen.
 (10) Auf Antrag einer Beamtin oder eines Beamten ist ihre oder seine Urlaubsersatzleistung neuerlich zu bemessen, wenn
 - 1. über die Urlaubsersatzleistung vor 1. Jänner 2017 rechtskräftig entschieden wurde,
@@ -2255,7 +2255,7 @@ als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichar
 (2) Der mit Leitungsaufgaben teilbetrauten Lehrperson (§ 213a Abs. 1 oder 2 BDG 1979) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 57 und dem Ausmaß der Teilbetrauung zu bemessen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40212305","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 61","id":"NOR40222648","since":"2019-12-28","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 61. (1) Überschreitet der Lehrer durch
@@ -2512,7 +2512,7 @@ für jede vorzubereitende Kandidatin oder jeden vorzubereitenden Kandidaten. Abs
 § 64b. Auf gemäß § 223 BDG 1979 dienstzugeteilte Lehrpersonen und auf gemäß den §§ 22 und 23 LDG 1984 oder LLDG 1985 einer Pädagogischen Hochschule außerhalb der Praxisschule oder einer privaten Pädagogischen Hochschule außerhalb der Praxisschule, einem Studiengang, Hochschullehrgang oder Lehrgang gemäß § 4 Hochschulgesetz 2005 dienstzugeteilte Lehrpersonen sind die §§ 54c bis 54e anzuwenden. Nicht anzuwenden sind auf diese Lehrpersonen § 61 und § 50 LDG 1984 sowie § 69 LLDG 1985.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40212340","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 65","id":"NOR40220194","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **ABSCHNITT VI**
 **Schul- und Fachinspektoren**
@@ -2525,7 +2525,7 @@ für jede vorzubereitende Kandidatin oder jeden vorzubereitenden Kandidaten. Abs
 | 3 | 6 713,9 |
 (2) Das Fixgehalt der Beamtin oder des Beamten des Schulqualitätsmanagements beginnt mit der Fixgehaltsstufe 1.
 (3) Die Beamtin oder der Beamte des Schulqualitätsmanagements rückt nach jeweils fünf Jahren in die nächsthöhere für sie oder ihn vorgesehene Fixgehaltsstufe vor. Zeiten, in denen die Beamtin oder der Beamte mit der Funktion Schulqualitätsmanagement betraut war, sind für die Vorrückung anzurechnen. § 8 Abs. 3 und § 10 sind auf die Vorrückung mit der Maßgabe anzuwenden, dass sich § 10 Abs. 2 auf die im ersten Satz genannte Vorrückungsfrist bezieht.
-(4) Zeiten als Leiterin oder Leiter einer Schule (eines Schulclusters) oder als Abteilungsvorständin oder Abteilungsvorstand an berufsbildenden höheren Schulen (ausgenommen an Bildungsanstalten) sowie Zeiten, in denen die Beamtin oder der Beamte mit einer dieser Funktionen betraut war, sind bis zum Höchstausmaß von fünf Jahren für die Vorrückung in die Fixgehaltsstufe 2 anzurechnen.
+(4) Zeiten als Leiterin oder Leiter einer Schule (eines Schulclusters) oder als Abteilungsvorständin oder Abteilungsvorstand an berufsbildenden höheren Schulen (ausgenommen an Bildungsanstalten) oder als Beamtin oder Beamter in der Schulevaluation sowie Zeiten, in denen die Beamtin oder der Beamte mit einer dieser Funktionen betraut war, sind bis zum Höchstausmaß von fünf Jahren für die Vorrückung in die Fixgehaltsstufe 2 anzurechnen.
 (5) Bei einer Anrechnung gemäß Abs. 4 erhöht sich die Verweildauer in der Fixgehaltsstufe 2 um die angerechneten Zeiten. Dies gilt nicht für Zeiten, in denen die Beamtin oder der Beamte als Leiterin oder Leiter einer Schule (eines Schulclusters) in der Verwendungsgruppe L 1 verwendet worden ist.
 (6) Durch das Fixgehalt sind alle Mehrleistungen der Beamtin oder des Beamten des Schulqualitätsmanagements in zeitlicher und mengenmäßiger Hinsicht abgegolten. 13,65% des Fixgehaltes gelten als Abgeltung für zeitliche Mehrleistungen.
 (7) Der Beamtin oder dem Beamten des Schulqualitätsmanagements, die oder der unmittelbar vor dem Zeitpunkt der Wirksamkeit der Ernennung (oder einer Betrauung gemäß § 225 Abs. 8 BDG 1979) eine Schule (einen Schulcluster) mit mindestens 25 Klassen geleitet hat und die oder der mindestens fünf Jahre die Leitung einer Schule (eines Schulclusters) inne hatte, gebührt eine Dienstzulage in der Höhe von 12,5% des Referenzbetrages gemäß § 3 Abs. 4.
@@ -2561,6 +2561,13 @@ für jede vorzubereitende Kandidatin oder jeden vorzubereitenden Kandidaten. Abs
 (2) Die Höhe der Dienstzulage ist gleich dem Unterschiedsbetrag zwischen dem Gehalt der Lehrperson (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen) und dem Fixgehalt, auf das sie Anspruch hätte, wenn sie zur Beamtin oder zum Beamten des Schulqualitätsmanagements ernannt worden wäre.
 (3) Die Höhe der Vergütung beträgt 3,5% des Fixgehalts, auf das die Lehrperson Anspruch hätte, wenn sie zur Beamtin oder zum Beamten des Schulqualitätsmanagements ernannt worden wäre. Auf diese Vergütung ist § 67 Abs. 2 und 3 anzuwenden.
 (4) Durch die Dienstzulage und die Vergütung sind alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht, die auf Grund der Betrauung mit der Funktion Schulqualitätsmanagement geleistet werden, abgegolten. 30,89% der Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR40220244","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
+
+**Abschnitt VIa**
+**Beamtinnen und Beamte in der Schulevaluation**
+§ 69. Für Beamtinnen und Beamte in der Schulevaluation sind die §§ 65 und 67 anzuwenden.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40212346","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
@@ -5653,7 +5660,7 @@ Ab der Vorrückung in die Überleitungsstufe wird eine solche Zulage für die Da
 - 3. für die Dauer des Verbleibs in der Überleitungsstufe der Vorrückungsbetrag jener Betrag ist, um den das Gehalt (einschließlich Wahrungszulage) den Überleitungsbetrag übersteigt.
 
 ## § 169f
-<!-- {"label":"§ 169f","id":"NOR40246060","since":"2015-02-12","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 169f","id":"NOR40246061","since":"2019-12-28","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Umsetzung der Richtlinie 2000/78/EG**
 § 169f. (1) Bei Beamtinnen und Beamten,
@@ -5771,7 +5778,7 @@ mit 1. Jänner 2019 um 2,76 v.H. und werden sodann kaufmännisch auf ganze Cent 
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40215748","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 175","id":"NOR40220241","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -6220,7 +6227,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 2. § 58 Abs. 4 in der Fassung des Art. 2 Z 10 sowie Abs. 5 Z 1, 3 und 4, § 59 Abs. 5 Z 2, § 59a Abs. 4 Z 3 bis 5, § 59b Abs. 1 in der Fassung des Art. 2 Z 15, Abs. 1a in der Fassung des Art. 2 Z 16 und Abs. 4 in der Fassung des Art. 2 Z 17, § 60 Abs. 1 Z 1 lit. a bis c und Z 2 lit. a bis c, § 60 Abs. 3 Z 2 in der Fassung des Art. 2 Z 20, § 61c Abs. 1 Z 2 in der Fassung des Art. 2 Z 20 und § 63 Abs. 2 Z 1 bis 3 mit 1. September 2019,
 - 3. § 65 Abs. 7 und § 66 Abs. 4 treten mit Ablauf des 31. Dezember 2023 außer Kraft. Auf eine Beamtin oder einen Beamten des Schulqualitätsmanagements, die oder der vor dem 1. Jänner 2024 einen Anspruch auf die Dienstzulage gemäß § 65 Abs. 7 begründet hat, sind § 65 Abs. 7 und § 66 Abs. 4 in der bis zum 31. Dezember 2023 geltenden Fassung weiterhin anzuwenden.
 - 4. § 23b Abs. 4 und § 34 Abs. 7 Z 1 lit. b mit dem der Kundmachung folgenden Tag.
-(96) § 12j samt Überschrift und § 13c Abs. 2a treten mit 1. Jänner 2019 in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft. Auf eine vor dem 1. Jänner 2021 wirksam gewordene Wiedereingliederungsteilzeit sind die genannten Bestimmungen in der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, nach dem 31. Dezember 2020 weiterhin anzuwenden.
+(96) § 12j samt Überschrift und § 13c Abs. 2a treten mit 1. Jänner 2019 in Kraft.
 (97) In der Fassung der Dienstrechts-Novelle 2019, BGBl. I Nr. 32/2019, treten in Kraft:
 - 1. § 31 Abs. 2 Z 3 Schlusssatz mit 1. Jänner 2019,
 - 2. § 4 Abs. 1, § 17 Abs. 1 und 5 mit dem der Kundmachung folgenden Tag.
@@ -6230,6 +6237,13 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 3. § 175 Abs. 79 und der Entfall der Abs. 79a und 79b mit dem Ablauf des Tages der Kundmachung des Besoldungsrechtsanpassungsgesetzes, BGBl. I Nr. 104/2016;
 - 4. § 63 Abs. 1 mit 1. September 2019;
 - 5. § 12 Abs. 3 und 5 mit dem der Kundmachung folgenden Tag.
+(99) In der Fassung der 3. Dienstrechts-Novelle 2019, BGBl. I Nr. 112/2019, treten in Kraft:
+- 1. § 169f Abs. 7 mit 1. Jänner 2004,
+- 2. § 169e Abs. 1 und § 169f Abs. 6a mit 12. Februar 2015,
+- 3. § 116f mit 1. September 2019,
+- 4. § 28 Abs. 1 und 3, § 29 Abs. 2, § 30 Abs. 1, § 31 Abs. 2, § 34 Abs. 1 und 1a, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 49 Abs. 2 und 2a, § 50 Abs. 3 und 4, § 52 Abs. 1, § 53b Abs. 1, § 54c Abs. 1 und 3, § 54d Abs. 2, § 55 Abs. 1, § 56, § 57 Abs. 2, § 58 Abs. 4, 6 und 9, § 59 Abs. 2, § 59a Abs. 1 bis 3 und Abs. 5a Z 2, § 59b, § 60 Abs. 1a, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63 Abs. 2, § 63b Abs. 4 und 8, § 65 Abs. 1, § 66 Abs. 1, § 72, § 73 Abs. 2, § 74 Abs. 1, § 74a Abs. 1, § 75 Abs. 1 und 1a, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 86 Abs. 2, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 92 Abs. 1 und 1a, § 98 Abs. 2, § 101 Abs. 2, § 101a Abs. 5, § 109, § 110, § 111 Abs. 2, § 112 Abs. 1, § 115 Abs. 1, § 117a Abs. 2, § 117b Abs. 2, § 117c Abs. 1 und 3, § 117e Abs. 1 und 1a, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 138 Z 3, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 164 Abs. 1, § 170a samt Überschrift und § 174a samt Überschrift mit 1. Jänner 2020,
+- 5. § 12c Abs. 6, § 13e Abs. 1, 2, 4 und 8, § 61 Abs. 6, § 65 Abs. 4, Abschnitt VIa und § 175 Abs. 96 mit dem der Kundmachung folgenden Tag,
+- 6. § 169f Abs. 2 mit dem der Kundmachung folgenden Tag; über bereits eingebrachte Anträge hat die nach dem Inkrafttreten zuständige Dienstbehörde zu entscheiden, wobei die Frist nach § 73 Abs. 1 AVG mit dem Inkrafttreten unterbrochen wird.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
