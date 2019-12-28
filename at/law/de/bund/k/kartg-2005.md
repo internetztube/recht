@@ -945,7 +945,7 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 § 85. Soweit die Mitgliedstaaten nach Art. 15 Abs. 2 der Verordnung 1/2003 zur Übermittlung einer Kopie schriftlicher Urteile verpflichtet sind, hat das entscheidende Gericht gleichzeitig mit der Zustellung an die Parteien eine Urteilsausfertigung der Bundeswettbewerbsbehörde zwecks Weiterleitung an die Kommission zuzustellen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40192515","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
+<!-- {"label":"§ 86","id":"NOR40219946","since":"2019-12-28","amended_by":"BGBl. I Nr. 109/2019"} -->
 
 **VII. Hauptstück**
 **Schlussbestimmungen**
@@ -959,6 +959,7 @@ Die Hemmung endet im Fall der Z 1 und 2 ein Jahr nach der rechtskräftigen Entsc
 (7) Der Bundesminister für Justiz hat nach dem Inkrafttreten des § 68 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2017 erst dann weitere fachkundige Laienrichter des Kartellobergerichts zur Ernennung vorzuschlagen, wenn ihre Zahl fünf unterschreitet.
 (8) § 30 Abs. 3, §§ 37a bis 37m in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2017 treten mit 27. Dezember 2016 in Kraft. § 79 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2017 tritt mit 12. Februar 2015 in Kraft.
 (9) Die §§ 37a bis 37g in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2017 sind auf den Ersatz von Schäden anzuwenden, die nach dem 26. Dezember 2016 entstanden sind. § 37h ist auf Ansprüche anzuwenden, die am 26. Dezember 2016 noch nicht verjährt sind, sofern nicht die Anwendung des bis dahin geltenden Rechts für den Geschädigten günstiger ist. Die §§ 37j bis 37m in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2017 sind auf Verfahren anzuwenden, in denen der verfahrenseinleitende Schriftsatz nach dem 26. Dezember 2016 eingebracht wird. Ordnungstrafen nach § 37m dürfen jedoch nur für ein Verhalten verhängt werden, das nach dem 30. April 2017 gesetzt wurde. § 37a Abs. 1 und 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 56/2017 ist auf den Ersatz von Schäden weiterhin anzuwenden, die vor dem 27. Dezember 2016 entstanden sind.
+(10) § 32 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2019 tritt am 1. Jänner 2020 in Kraft.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40093916","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
