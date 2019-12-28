@@ -1010,10 +1010,12 @@ so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in 
 (5) Die Abs. 1 und 2 gelten auch für die notwendige Pflege eines Angehörigen gemäß § 75c Abs. 1 Z 1 und Abs. 4 während des Erholungsurlaubes.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40125873","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 73","id":"NOR40220252","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Verfall des Erholungsurlaubes**
-§ 73. Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wird. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen, einem der Gründe des § 62 Abs. 1 erster Satz oder aufgrund eines Beschäftigungsverbotes nach dem MSchG nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat die Richterin eine Karenz nach dem MSchG oder der Richter eine Karenz nach dem VKG in Anspruch genommen, so wird der Verfallstermin um den Zeitraum der Karenz hinausgeschoben.
+§ 73. (1) Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wird. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen, einem der Gründe des § 62 Abs. 1 erster Satz oder aufgrund eines Beschäftigungsverbotes nach dem MSchG nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein.
+(2) Wurde eine Karenz nach dem MSchG oder VKG in Anspruch genommen, so wird der Verfallstermin um den Zeitraum der Karenz hinausgeschoben.
+(3) Der Verfall tritt nicht ein, wenn es die Leiterin oder der Leiter jener Dienststelle, an der die Richterin oder der Richter verwendet wird, unterlassen hat, rechtzeitig, unmissverständlich und nachweislich auf die Inanspruchnahme des Erholungsurlaubes durch die Richterin oder den Richter hinzuwirken.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40031349","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -2630,7 +2632,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40212335","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 212","id":"NOR40220264","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2816,6 +2818,11 @@ anzuwenden und
 (72) In der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, treten in Kraft:
 - 1. § 9 Abs. 3, § 10 Abs. 1, § 13 Abs. 2, § 66 Abs. 1 und 12, § 67 Z 1 und 2, § 68, § 76c Abs. 2 und 3, § 77 Abs. 3 Z 2, Abs. 6 und Abs. 8, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2019,
 - 2. Artikel IIa Abs. 2, § 59 Abs. 1, 2 und Abs. 6 Z 4, § 75 Abs. 3, § 79 samt Überschrift, § 87a Abs. 3 und § 206 sowie der Entfall des § 208 samt Überschrift mit dem der Kundmachung folgenden Tag.
+(73) In der Fassung der 3. Dienstrechts-Novelle 2019, BGBl. I Nr. 112/2019, treten in Kraft:
+- 1. § 166h Abs. 2 Z 2 und 2a mit 1. Februar 2016,
+- 2. § 66 Abs. 1 und 12, § 67, § 68, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2020,
+- 3. § 73 samt Überschrift mit dem der Kundmachung folgenden Tag,
+- 4. § 87a Abs. 2 und § 88a Abs. 4 mit dem vierten auf die Kundmachung dieses Bundesgesetzes folgenden Monatsersten.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
