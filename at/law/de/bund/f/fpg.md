@@ -844,7 +844,7 @@ Der Fremde hat die Karte unverzüglich dem Bundesamt vorzulegen, wenn die Karte 
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40198494","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 52","id":"NOR40219951","since":"2019-12-28","amended_by":"BGBl. I Nr. 110/2019"} -->
 
 **8. Hauptstück**
 **Aufenthaltsbeendende Maßnahmen gegen Fremde**
@@ -872,7 +872,7 @@ Werden der Behörde nach dem NAG Tatsachen bekannt, die eine Rückkehrentscheidu
 (5) Gegen einen Drittstaatsangehörigen, der vor Verwirklichung des maßgeblichen Sachverhaltes auf Dauer rechtmäßig niedergelassen war und über einen Aufenthaltstitel „Daueraufenthalt – EU“ verfügt, hat das Bundesamt eine Rückkehrentscheidung zu erlassen, wenn die Voraussetzungen gemäß § 53 Abs. 3 die Annahme rechtfertigen, dass dessen weiterer Aufenthalt eine gegenwärtige, hinreichend schwere Gefahr für die öffentliche Ordnung oder Sicherheit darstellen würde.
 (6) Ist ein nicht rechtmäßig im Bundesgebiet aufhältiger Drittstaatsangehöriger im Besitz eines Aufenthaltstitels oder einer sonstigen Aufenthaltsberechtigung eines anderen Mitgliedstaates, hat er sich unverzüglich in das Hoheitsgebiet dieses Staates zu begeben. Dies hat der Drittstaatsangehörige nachzuweisen. Kommt er seiner Ausreiseverpflichtung nicht nach oder ist seine sofortige Ausreise aus dem Bundesgebiet aus Gründen der öffentlichen Ordnung oder Sicherheit erforderlich, ist eine Rückkehrentscheidung gemäß Abs. 1 zu erlassen.
 (7) Von der Erlassung einer Rückkehrentscheidung gemäß Abs. 1 ist abzusehen, wenn ein Fall des § 45 Abs. 1 vorliegt und ein Rückübernahmeabkommen mit jenem Mitgliedstaat besteht, in den der Drittstaatsangehörige zurückgeschoben werden soll.
-(8) Die Rückkehrentscheidung wird im Fall des § 16 Abs. 4 BFA-VG oder mit Eintritt der Rechtskraft durchsetzbar und verpflichtet den Drittstaatsangehörigen zur unverzüglichen Ausreise in dessen Herkunftsstaat, ein Transitland gemäß unionsrechtlichen oder bilateralen Rückübernahmeabkommen oder anderen Vereinbarungen oder einen anderen Drittstaat, sofern ihm eine Frist für die freiwillige Ausreise nicht eingeräumt wurde. Im Falle einer Beschwerde gegen eine Rückkehrentscheidung ist § 28 Abs. 2 Bundesgesetz über das Verfahren der Verwaltungsgerichte (Verwaltungsgerichtsverfahrensgesetz – VwGVG), BGBl. I Nr. 33/2013 auch dann anzuwenden, wenn er sich zum Zeitpunkt der Beschwerdeentscheidung nicht mehr im Bundesgebiet aufhält.
+(8) Die Rückkehrentscheidung wird im Fall des § 16 Abs. 4 BFA-VG oder mit Eintritt der Rechtskraft durchsetzbar und verpflichtet den Drittstaatsangehörigen zur unverzüglichen Ausreise in dessen Herkunftsstaat, ein Transitland gemäß unionsrechtlichen oder bilateralen Rückübernahmeabkommen oder anderen Vereinbarungen oder einen anderen Drittstaat, sofern ihm eine Frist für die freiwillige Ausreise nicht eingeräumt wurde. Liegt ein Fall des § 55a vor, so wird die Rückkehrentscheidung mit dem Ablauf der Frist für die freiwillige Ausreise durchsetzbar. Im Falle einer Beschwerde gegen eine Rückkehrentscheidung ist § 28 Abs. 2 Bundesgesetz über das Verfahren der Verwaltungsgerichte (Verwaltungsgerichtsverfahrensgesetz – VwGVG), BGBl. I Nr. 33/2013 auch dann anzuwenden, wenn er sich zum Zeitpunkt der Beschwerdeentscheidung nicht mehr im Bundesgebiet aufhält.
 (9) Mit der Rückkehrentscheidung ist gleichzeitig festzustellen, ob die Abschiebung des Drittstaatsangehörigen gemäß § 46 in einen oder mehrere bestimmte Staaten zulässig ist. Dies gilt nicht, wenn die Feststellung des Drittstaates, in den der Drittstaatsangehörige abgeschoben werden soll, aus vom Drittstaatsangehörigen zu vertretenden Gründen nicht möglich ist.
 (10) Die Abschiebung eines Drittstaatsangehörigen gemäß § 46 kann auch über andere als in Abs. 9 festgestellte Staaten erfolgen.
 (11) Der Umstand, dass in einem Verfahren zur Erlassung einer Rückkehrentscheidung deren Unzulässigkeit gemäß § 9 Abs. 3 BFA-VG festgestellt wurde, hindert nicht daran, im Rahmen eines weiteren Verfahrens zur Erlassung einer solchen Entscheidung neuerlich eine Abwägung gemäß § 9 Abs. 1 BFA-VG vorzunehmen, wenn der Fremde in der Zwischenzeit wieder ein Verhalten gesetzt hat, das die Erlassung einer Rückkehrentscheidung rechtfertigen würde.
@@ -928,6 +928,26 @@ Werden der Behörde nach dem NAG Tatsachen bekannt, die eine Rückkehrentscheidu
 (3) Bei Überwiegen besonderer Umstände kann die Frist für die freiwillige Ausreise einmalig mit einem längeren Zeitraum als die vorgesehenen 14 Tage festgesetzt werden. Die besonderen Umstände sind vom Drittstaatsangehörigen nachzuweisen und hat er zugleich einen Termin für seine Ausreise bekanntzugeben. § 37 AVG gilt.
 (4) Das Bundesamt hat von der Festlegung einer Frist für die freiwillige Ausreise abzusehen, wenn die aufschiebende Wirkung der Beschwerde gemäß § 18 Abs. 2 BFA-VG aberkannt wurde.
 (5) Die Einräumung einer Frist gemäß Abs. 1 ist mit Mandatsbescheid (§ 57 AVG) zu widerrufen, wenn bestimmte Tatsachen die Annahme rechtfertigen, dass der Aufenthalt des Drittstaatsangehörigen die öffentliche Ordnung oder Sicherheit gefährdet oder Fluchtgefahr besteht.
+
+## § 55a
+<!-- {"label":"§ 55a","id":"NOR40219956","since":"2019-12-28","amended_by":"BGBl. I Nr. 110/2019"} -->
+
+**Hemmung der Frist für die freiwillige Ausreise zum Zweck des Abschlusses einer begonnenen Berufsausbildung**
+§ 55a. (1) Ist ein Asylwerber, gegen den eine Rückkehrentscheidung erlassen wird oder nicht rechtskräftig erlassen worden ist, als Lehrling (§ 1 des Berufsausbildungsgesetzes – BAG, BGBl. Nr. 142/1969) beschäftigt und teilt er oder der Lehrberechtigte (§ 2 Abs. 1 BAG) dies rechtzeitig (Abs. 3) dem Bundesamt mit, so beginnt die Frist für die freiwillige Ausreise abweichend von § 55 Abs. 2
+- 1. ab dem Zeitpunkt der Endigung, der vorzeitigen oder der außerordentlichen Auflösung des Lehrverhältnisses oder
+- 2. im Falle der Beantragung der Zulassung zur Lehrabschlussprüfung mit Ablauf des von der zuständigen Lehrlingsstelle gemäß § 23 BAG festgesetzten Prüfungstermins, wenn dieser nach dem in Z 1 genannten Zeitpunkt liegt und dem Bundesamt mitgeteilt wurde,
+spätestens jedoch nach Ablauf von vier Jahren nach Beginn des Lehrverhältnisses zu laufen, sofern das Lehrverhältnis vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 110/2019 begonnen und seitdem ununterbrochen bestanden hat.
+(2) Abs. 1 gilt nicht für Asylwerber, die straffällig geworden sind (§ 2 Abs. 3 AsylG 2005) oder im Rahmen des Asylverfahrens über ihre Identität zu täuschen versucht haben.
+(3) Die Mitteilung gemäß Abs. 1 ist rechtzeitig, wenn sie dem Bundesamt spätestens vor der Zustellung der Rückkehrentscheidung zugeht. Ist diese zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 110/2019 bereits zugestellt und erhebt der Asylwerber dagegen Beschwerde, so ist die Mitteilung rechtzeitig, wenn sie dem Bundesamt spätestens vor der Zustellung der Entscheidung des Bundesverwaltungsgerichtes zugeht. Diesfalls ist das Bundesamt verpflichtet, die Mitteilung unverzüglich dem Bundesverwaltungsgericht zur Kenntnis zu bringen.
+(4) Die Mitteilung gemäß Abs. 1 bedarf der Schriftform. Ihr ist bei sonstiger Unwirksamkeit eine Abschrift des Lehrvertrags, in den Fällen des Abs. 1 Z 2 darüber hinaus eine Abschrift der Entscheidung der Lehrlingsstelle über die Festsetzung des Prüfungstermins beizulegen. Eine rechtzeitig erstattete und wirksame Mitteilung hat bei Vorliegen der sonstigen Voraussetzungen des Abs. 1 für den Fall der rechtskräftigen Erlassung einer Rückkehrentscheidung zur Folge, dass das Lehrverhältnis nicht als gemäß § 14 Abs. 2 lit. f BAG beendet gilt.
+(5) Endet das Lehrverhältnis vor dem Ablauf der vereinbarten Lehrzeit (§ 14 Abs. 2 lit. a bis e BAG) oder wird es vorzeitig oder außerordentlich aufgelöst (§§ 15 oder 15a Abs. 1 BAG), so ist der Lehrberechtigte verpflichtet, dies unverzüglich, spätestens jedoch innerhalb einer Woche, dem Bundesamt schriftlich mitzuteilen. In der Mitteilung ist neben den nach dem ersten Satz maßgeblichen Tatsachen und dem Zeitpunkt ihres Eintritts die Identität des Drittstaatsangehörigen anzugeben.
+(6) Eine gemäß Abs. 1 eingetretene Hemmung des Fristenlaufs erlischt, wenn
+- 1. das Lehrverhältnis vor dem Ablauf der vereinbarten Lehrzeit endet oder vorzeitig oder außerordentlich aufgelöst wird,
+- 2. der Drittstaatsangehörige straffällig geworden ist (§ 2 Abs. 3 AsylG 2005) oder
+- 3. die für das Lehrverhältnis erteilte Beschäftigungsbewilligung erlischt (§ 7 Abs. 6 AuslBG) oder widerrufen wird (§ 9 AuslBG) oder die Entscheidung, mit der sie erteilt wurde, im Rechtsweg nachträglich behoben wird.
+Die Anwendung der Z 1 setzt nicht voraus, dass der Lehrberechtigte die Mitteilung gemäß Abs. 5 erstattet hat.
+(7) Das Bundesamt hat ein Merkblatt über die Möglichkeit der Erstattung einer Mitteilung gemäß Abs. 1, deren Wirksamkeitsvoraussetzungen und Rechtsfolgen zu erstellen. Dieses ist beim Bundesamt und beim Bundesverwaltungsgericht bereitzuhalten. Ergibt sich aus der Aktenlage oder wird in einer Einvernahme (§ 19 AsylG 2005) oder einer mündlichen Verhandlung (§ 21 BFAVG) vorgebracht, dass ein Asylwerber als Lehrling beschäftigt ist, so ist ihm das Merkblatt nachweislich auszuhändigen.
+(8) Das Arbeitsmarktservice hat Lehrberechtigte, welche Asylwerber als Lehrlinge beschäftigen, umgehend von der Möglichkeit der Erstattung einer Mitteilung gemäß Abs. 1, deren Wirksamkeitsvoraussetzungen und Rechtsfolgen in geeigneter Form, insbesondere unter Verwendung des Merkblatts gemäß Abs. 7, zu informieren.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40198497","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
@@ -1558,7 +1578,7 @@ begeht, ist vom Gericht mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahre
 § 119. Wer sich unter Berufung auf ein gemäß § 120 Abs. 2 erschlichenes Recht, soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung, Leistungen aus dem Titel der Sozialhilfe oder eines Bundes- oder Landesgesetzes, das die Grundversorgungsvereinbarung – Art. 15a B-VG, BGBl. I Nr. 80/2004, umsetzt, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40205438","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 120","id":"NOR40219952","since":"2019-12-28","amended_by":"BGBl. I Nr. 110/2019"} -->
 
 **Rechtswidrige Einreise und rechtswidriger Aufenthalt**
 § 120. (1) Wer als Fremder nicht rechtmäßig in das Bundesgebiet einreist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 100 Euro bis zu 1 000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen, zu bestrafen. Wer wegen einer solchen Tat bereits einmal rechtskräftig bestraft wurde, ist mit Geldstrafe von 1 000 Euro bis zu 5 000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu drei Wochen, zu bestrafen. Als Tatort gilt der Ort der Betretung; bei Betretung in einem öffentlichen Beförderungsmittel die nächstgelegene Ausstiegsstelle, an der das Verlassen des öffentlichen Beförderungsmittels gemäß dem Fahrplan des Beförderungsunternehmers möglich ist. Die Verwaltungsübertretung gemäß erster Satz kann durch Organstrafverfügung gemäß § 50 VStG in der Höhe von bis zu 200 Euro geahndet werden.
@@ -1581,8 +1601,9 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 - 1. wenn die Ausreise nur in ein Land möglich wäre, in das eine Abschiebung unzulässig (§ 50) ist;
 - 2. solange der Fremde geduldet ist (§ 46a),
 - 3. im Fall des Aufenthalts eines begünstigten Drittstaatsangehörigen ohne Visum,
-- 4. solange dem Fremden die persönliche Freiheit entzogen ist oder
-- 5. während der Frist für die freiwillige Ausreise gemäß § 55.
+- 4. solange dem Fremden die persönliche Freiheit entzogen ist;
+- 5. während der Frist für die freiwillige Ausreise gemäß § 55;
+- 6. solange die Frist für die freiwillige Ausreise gemäß § 55a Abs. 1 gehemmt oder die Abschiebung gemäß § 125 Abs. 31 aufgeschoben ist.
 (6) Eine Bestrafung gemäß Abs. 1a schließt eine solche wegen der zugleich gemäß Abs. 1 begangenen Verwaltungsübertretung aus. Eine Bestrafung nach Abs. 1b schließt eine solche wegen der zugleich gemäß Abs. 1 und 1a begangenen Verwaltungsübertretung aus; eine Bestrafung nach Abs. 1c schließt eine solche wegen der zugleich gemäß Abs. 1 und 1a begangenen Verwaltungsübertretungen aus; eine Bestrafung nach Abs. 1c Z 2 schließt eine solche wegen der zugleich gemäß Abs. 1c Z 1 begangenen Verwaltungsübertretung aus.
 (7) Eine Verwaltungsübertretung nach Abs. 1 bis 1c liegt nicht vor, wenn der Fremde einen Antrag auf internationalen Schutz gestellt hat und ihm der Status des Asylberechtigten oder subsidiär Schutzberechtigten zuerkannt wurde. Während des Asylverfahrens ist das Verwaltungsstrafverfahren unterbrochen.
 (8) Der Fremde, dem eine Tat nach Abs. 3 zu Gute kommt oder kommen sollte, ist wegen Anstiftung oder Beihilfe nicht strafbar.
@@ -1642,7 +1663,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 25
 (2) Soweit in anderen Bundesgesetzen auf Bestimmungen des Fremdengesetzes 1997 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40198512","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 125","id":"NOR40219953","since":"2019-12-28","amended_by":"BGBl. I Nr. 110/2019"} -->
 
 **Übergangsbestimmungen**
 § 125. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 38/2011)
@@ -1680,9 +1701,21 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 25
 in der Fassung des Bundesgesetzes BGBl I Nr. 70/2015.
 (29) Auf einen Fremden, dem der Status des Asylberechtigten gemäß § 3 AsylG 2005 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 24/2016 zuerkannt wurde, sind die §§ 94 Abs. 5 und 94a in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 24/2016 anzuwenden.
 (30) Der Beginn und der Ablauf der Frist von vor dem 1. November 2017 erlassenen und durchsetzbar gewordenen Aufenthaltsverboten richten sich nach § 67 Abs. 4 Satz 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2012.
+(31) Die Abschiebung eines im Bundesgebiet aufhältigen Drittstaatsangehörigen ist bis zu dem nach Abs. 32 maßgeblichen Zeitpunkt aufzuschieben, wenn
+- 1. dieser als Lehrling beschäftigt war, sofern das Lehrverhältnis vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 110/2019 gemäß § 14 Abs. 2 lit. f BAG geendet und bis zu diesem Zeitpunkt ununterbrochen bestanden hat,
+- 2. das Bundesverwaltungsgericht die Beschwerde, deren Gegenstand die gegen ihn erlassene Rückkehrentscheidung umfasste, zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 110/2019 bereits zurück- oder abgewiesen hat,
+- 3. einer gegen die Entscheidung des Bundesverwaltungsgerichtes nach Z 2 erhobenen Revision (Art. 133 Abs. 1 Z 1 BVG) oder Beschwerde (Art. 144 BVG) die aufschiebende Wirkung zuerkannt wurde (§ 30 Abs. 2 des Verwaltungsgerichtshofgesetzes 1985 – VwGG, BGBl. Nr. 10/1985, oder § 85 Abs. 2 des Verfassungsgerichtshofgesetzes 1953 – VfGG, BGBl. Nr. 85/1953) und
+- 4. das Lehrverhältnis mit dem früheren Lehrberechtigten in demselben Lehrberuf wiederaufgenommen worden ist und der Drittstaatsangehörige oder der Lehrberechtigte dies dem Bundesamt rechtzeitig und wirksam (Abs. 33) mitgeteilt hat. Die Endigung des früheren Lehrverhältnisses gemäß § 14 Abs. 2 lit. f BAG steht einer Eintragung des Lehrvertrages gemäß § 20 BAG in diesen Fällen nicht entgegen.
+Die Z 1 bis 4 sind auf Drittstaatsangehörige, die straffällig geworden sind (§ 2 Abs. 3 AsylG 2005), denen keine Frist für die freiwillige Ausreise (§ 55) eingeräumt worden ist oder die im Rahmen des Asylverfahrens über ihre Identität zu täuschen versucht haben, nicht anzuwenden.
+(32) Der Aufschub der Abschiebung gemäß Abs. 31 endet
+- 1. mit dem gemäß § 55a Abs. 1 Z 1 oder 2 maßgeblichen Zeitpunkt oder
+- 2. nach Ablauf von vier Jahren, gerechnet ab der Wiederaufnahme des Lehrverhältnisses und abzüglich der anzurechnenden Dauer des früheren Lehrverhältnisses,
+je nachdem, welcher dieser Zeitpunkte früher eintritt. § 55a Abs. 5 und 6 gilt mit der Maßgabe, dass an die Stelle der Hemmung der Frist für die freiwillige Ausreise der Aufschub der Abschiebung gemäß Abs. 31 tritt.
+(33) Die Mitteilung gemäß Abs. 31 Z 4 ist rechtzeitig, wenn sie dem Bundesamt spätestens bis zum Ablauf von drei Wochen ab Zuerkennung der aufschiebenden Wirkung gemäß § 30 Abs. 2 VwGG oder § 85 Abs. 2 VfGG zugeht. Wurde die aufschiebende Wirkung bereits vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 110/2019 zuerkannt, so ist die Mitteilung rechtzeitig, wenn sie dem Bundesamt bis zum Ablauf von drei Wochen nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 110/2019 zugeht. § 55a Abs. 4 erster und zweiter Satz ist sinngemäß anzuwenden.
+(34) Eine rechtzeitige und wirksame Mitteilung gemäß Abs. 33 hat bei Vorliegen der sonstigen Voraussetzungen des Abs. 31 neben dem Aufschub der Abschiebung zur Folge, dass die dem Drittstaatsangehörigen für das frühere Lehrverhältnis erteilte Beschäftigungsbewilligung abweichend von § 7 Abs. 6 Z 1 AuslBG nicht als erloschen gilt.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40205439","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 126","id":"NOR40219954","since":"2019-12-28","amended_by":"BGBl. I Nr. 110/2019"} -->
 
 **In-Kraft-Treten**
 § 126. (1) Dieses Bundesgesetz mit Ausnahme des § 9 Abs. 1 tritt mit 1. Jänner 2006 in Kraft.
@@ -1707,12 +1740,13 @@ in der Fassung des Bundesgesetzes BGBl I Nr. 70/2015.
 (20) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 145/2017 sind so zu verstehen, dass sie sich auf jene Fassung der Bestimmungen dieses Bundesgesetzes beziehen, die sie durch das Bundesgesetz, mit dem ein Integrationsgesetz und ein Anti-Gesichtsverhüllungsgesetz erlassen sowie das Niederlassungs- und Aufenthaltsgesetz, das Asylgesetz 2005, das Fremdenpolizeigesetz 2005, das Staatsbürgerschaftsgesetz 1985 und die Straßenverkehrsordnung 1960 geändert werden, BGBl. I Nr. 68/2017, erhalten.
 (21) § 2 Abs. 4 Z 23 und 24, die Überschrift zu § 98 samt Eintrag im Inhaltsverzeichnis, § 98, die Überschrift zu § 99 samt Eintrag im Inhaltsverzeichnis, § 99 Abs. 1, 2a und 5, § 100 Abs. 1 und 4, § 104 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 105 Abs. 1, die Überschrift zu § 107 samt Eintrag im Inhaltsverzeichnis sowie § 108 Abs. 1 und 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 102 samt Überschrift und Eintrag im Inhaltsverzeichnis sowie § 108 Abs. 4 in der Fassung vor Inkrafttreten des Materien-Datenschutz-Anpassungsgesetzes 2018 treten mit Ablauf des 24. Mai 2018 außer Kraft.
 (22) Die §§ 2 Abs. 4 Z 13a, 22a, 24 und 25, 5 Abs. 1 Z 2 lit. e, 8 Abs. 1, 11 Abs. 9, 11b Abs. 3, 15 Abs. 4 Z 5 bis 7, 20 Abs. 1 Z 9 und 10, Abs. 2 Z 1, 21 Abs. 1 und 2 Z 4, 24 Abs. 1, 2 und 4, 31 Abs. 1, 32 Abs. 4, 34 Abs. 2, 35b samt Überschrift, 38 Abs. 2, 38a samt Überschrift sowie die Einträge im Inhaltsverzeichnis zu §§ 35b und 38a, die §§40 Abs. 1, 46 Abs. 7, 52a Abs. 1, Abs. 2 Z 1 und Abs. 3, 53 Abs. 3 Z 5 und 7, 57 Abs. 5, 76 Abs. 2, 3 und 5, 80 Abs. 5a, 119 und 120 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit 1. September 2018 in Kraft. § 12 Abs. 3 und 4, die Überschrift zu § 118, § 118 Abs. 1 und 2 sowie der Eintrag zu § 118 im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit dem Ablauf des Tages der Kundmachung in Kraft.
+(23) Die §§ 52 Abs. 8 zweiter Satz, 55a, 120 Abs. 5, 125 Abs. 31 bis 34 und 127 sowie der Eintrag im Inhaltsverzeichnis zu § 55a in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2019 treten mit Ablauf des Tages der Kundmachung in Kraft und nach Ablauf von vier Jahren nach ihrem Inkrafttreten außer Kraft. Eine bis dahin gemäß § 55a Abs. 1 eingetretene und nicht gemäß § 55a Abs. 6 erloschene Hemmung des Laufs der Frist für die freiwillige Ausreise dauert über diesen Zeitpunkt hinaus bis zu dem nach § 55a Abs. 1 oder Abs. 6 maßgeblichen Zeitpunkt fort. Ein bis dahin gemäß § 125 Abs. 31 eingetretener und nicht gemäß § 125 Abs. 32 zweiter Satz erloschener Aufschub der Abschiebung dauert über diesen Zeitpunkt hinaus bis zu dem nach § 125 Abs. 32 maßgeblichen Zeitpunkt fort.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40198514","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 127","id":"NOR40219955","since":"2019-12-28","amended_by":"BGBl. I Nr. 110/2019"} -->
 
 **Vollziehung**
-§ 127. Mit der Vollziehung der §§ 17 Abs. 1 und 2, 19 Abs. 4, 30 Abs. 3, 49 Abs. 1 und 2, sowie 108 ist die Bundesregierung, mit der Vollziehung der §§ 11, 16 Abs. 1, 17 Abs. 3, 21, 28 Abs. 2 und 31 Abs. 4 ist der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Europa, Integration und Äußeres, mit der Vollziehung des § 23 ist der Bundesminister für Gesundheit und Frauen, mit der Vollziehung der §§ 5 Abs. 4 2. Halbsatz, 8 Abs. 1 2. Satz und 95 ist der Bundesminister für auswärtige Angelegenheiten, mit der Vollziehung der §§ 114, 115, 116, 117, 118 und 119 ist der Bundesminister für Justiz, und mit der Vollziehung der übrigen Bestimmungen der Bundesminister für Inneres betraut.
+§ 127. Mit der Vollziehung der §§ 17 Abs. 1 und 2, 19 Abs. 4, 30 Abs. 3, 49 Abs. 1 und 2, sowie 108 ist die Bundesregierung, mit der Vollziehung der §§ 11, 16 Abs. 1, 17 Abs. 3, 21, 28 Abs. 2 und 31 Abs. 4 ist der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Europa, Integration und Äußeres, mit der Vollziehung des § 23 ist der Bundesminister für Gesundheit und Frauen, mit der Vollziehung der §§ 5 Abs. 4 2. Halbsatz, 8 Abs. 1 2. Satz und 95 ist der Bundesminister für auswärtige Angelegenheiten, mit der Vollziehung der §§ 114, 115, 116, 117, 118 und 119 ist der Bundesminister für Justiz, mit der Vollziehung des § 55a Abs. 8 die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz und mit der Vollziehung der übrigen Bestimmungen der Bundesminister für Inneres betraut.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40112989","since":"2009-12-31"} -->
