@@ -13,7 +13,7 @@ language_status: "official"
 # Bundesbahn-Pensionsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40146267","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40220091","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Anwendungsbereich**
 § 1. (1) Dieses Bundesgesetz regelt
@@ -26,12 +26,7 @@ Die Bestimmungen dieses Bundesgesetzes treten an die Stelle bisheriger und künf
 - 2. Angestellte der Österreichischen Bundesbahnen, auf die § 67 Abs. 3, 7 oder 8 AVB Anwendung findet und die nach In-Kraft Treten der AVB in den Ruhestand versetzt wurden.
 (3) Hinterbliebene sind die überlebende Ehegattin oder der überlebende Ehegatte oder der überlebende eingetragene Partner oder die überlebende eingetragene Partnerin, die Kinder und die frühere Ehegattin oder der frühere Ehegatte oder der frühere eingetragene Partner oder die frühere eingetragene Partnerin des verstorbenen Beamten oder der verstorbenen Beamtin.
 (4) Überlebender Ehegatte (Witwe, Witwer) ist, wer im Zeitpunkt des Todes des Beamten mit diesem verheiratet gewesen ist. Überlebende eingetragene Partnerin oder überlebender eingetragener Partner ist, wer im Zeitpunkt des Todes der Beamtin oder des Beamten mit dieser oder diesem in eingetragener Partnerschaft gelebt hat.
-(5) Kinder sind
-- a) die ehelichen Kinder,
-- b) die legitimierten Kinder,
-- c) die Wahlkinder,
-- d) die unehelichen Kinder und
-- e) die Stiefkinder.
+(5) Als Kinder gelten die eigenen Kinder, die Wahlkinder, die Stiefkinder und die legitimierten Kinder der Beamtin oder des Beamten.
 (6) Früherer Ehegatte ist, wessen Ehe mit dem Beamten für nichtig erklärt, aufgehoben oder geschieden worden ist. Frühere eingetragene Partnerin oder früherer eingetragener Partner ist, wessen eingetragene Partnerschaft mit der Beamtin oder dem Beamten für nichtig erklärt oder aufgelöst worden ist.
 (7) Angehörige sind die Personen, die im Fall des Todes des Beamten Hinterbliebene wären.
 (8) Dieses Bundesgesetz ist auch auf Personen anzuwenden, die im § 1 der Bundesbahn-Pensionsüberleitungsverordnung, BGBl. Nr. 267/1949, angeführt und nicht schon durch die Bestimmung des Abs. 2 erfasst sind, sowie auf deren Hinterbliebene und Angehörige.
@@ -1032,7 +1027,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40211788","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 62","id":"NOR40220092","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1113,6 +1108,7 @@ der Vollpension nicht überschreiten.
 - 2. § 1a Abs. 2 mit 1. Jänner 2018,
 - 3. § 32 Abs. 1, 3 und 4 mit 1. Juli 2018. § 32 Abs. 4 ist auch auf vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 60/2018 bestehende Konten oder Zeichnungs- und Verfügungsberechtigungen anzuwenden.
 (37) § 2b Abs. 3 in der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(38) § 1 Abs. 5 in der Fassung der 3. Dienstrechts-Novelle 2019, BGBl. I Nr. 112/2019, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40172018","since":"2016-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
