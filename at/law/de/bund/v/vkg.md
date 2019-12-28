@@ -239,7 +239,7 @@ angetreten werden. In diesem Fall hat der Arbeitnehmer dies dem Arbeitgeber eins
 § 9a. Der Arbeitnehmer kann bei Inanspruchnahme einer Karenz nach §§ 2, 3, 5, 6 oder 9 bis spätestens drei Monate vor Ende der Karenz seinen vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Dauert die Karenz weniger als drei Monate hat der Arbeitnehmer seinen vorzeitigen Austritt spätestens zwei Monate vor dem Ende der Karenz zu erklären.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40229875","since":"2019-08-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 10","id":"NOR40229878","since":"2019-12-28","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Abschnitt 5**
 **Sonderbestimmungen für Bedienstete des öffentlichen Dienstes**
@@ -334,7 +334,7 @@ liegen.
 - 4. im übrigen der Bundesminister für Arbeit und Soziales, hinsichtlich der Befreiung von Bundesverwaltungsabgaben im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40216902","since":"2019-08-01","amended_by":"BGBl. I Nr. 73/2019"} -->
+<!-- {"label":"§ 14","id":"NOR40220081","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Inkrafttreten**
 § 14. (1) § 8 Abs. 2 bis 5, § 8 Abs. 6 zweiter Satz, § 9 Abs. 1, §§ 12 und 13 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -363,6 +363,7 @@ liegen.
 (17) § 1 Abs. 1a, § 2 Abs. 5 und § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2015 treten mit 1. Jänner 2016 in Kraft.
 (18) § 8 Abs. 1, § 8a, § 8b Abs. 2, 5, 6 und 10, § 8c Abs. 1, § 8d Abs. 1 sowie § 10 Abs. 11a, 14 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2015 treten mit 1. Jänner 2016 in Kraft und gelten für Väter (Adoptiv- oder Pflegeväter), deren Kinder ab diesem Zeitpunkt geboren (adoptiert oder in unentgeltliche Pflege genommen) werden.
 (19) § 1a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2019 tritt mit 1. September 2019 in Kraft und gilt für Geburten, deren errechneter Geburtstermin frühestens drei Monate nach dem Inkrafttreten liegt. § 1a gilt auch für Geburten, deren errechneter Geburtstermin zwischen dem Inkrafttreten dieses Bundesgesetzes und drei Monate nach dessen Inkrafttreten liegt, mit der Maßgabe, dass die drei Monatsfrist des § 1a Abs. 3 unterschritten werden darf.
+(20) § 10 Abs. 1a und 8 in der Fassung der 3. Dienstrechts-Novelle 2019, BGBl. I Nr. 112/2019, tritt mit dem der Kundmachung folgenden Tag in Kraft. Bei Verlangen nach Freistellungen nach Abschnitt 1a, die vor diesem Zeitpunkt gestellt wurden, ist Abschnitt 1a weiter anzuwenden.
 
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12104239","since":"1990-01-01"} -->
