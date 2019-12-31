@@ -557,7 +557,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 31. Auf Berufsschullehrpersonen, welche im Studienjahr 2017/18 die Ausbildung für das Bachelor-Studium „Lehramt an Berufsschulen“ im Rahmen des 180 ECTS-Lehramtsstudiums absolvieren, ist § 30 in der bis 31. August 2017 geltenden Fassung weiterhin anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40220030","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 32","id":"NOR40220033","since":"2019-12-31","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 § 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
@@ -614,7 +614,7 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 2. § 3 Abs. 6 und § 33 Abs. 1 und 2 mit 8. Jänner 2018,
 - 3. § 3 Abs. 3 Z 3, § 18 Abs. 5 und § 25 Z 2 und 5 mit 1. September 2018,
 - 4. § 18 Abs. 2 mit dem der Kundmachung folgenden Tag.
-(25) § 2 Abs. 14 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018 tritt mit 1. August 2018 in Kraft und mit Ablauf des 31. Dezember 2019 außer Kraft. Auf eine vor dem 1. Jänner 2020 wirksam gewordene Wiedereingliederungsteilzeitvereinbarung ist § 2 Abs. 14 in Verbindung mit § 20c VBG, jeweils in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, nach dem 31. Dezember 2019 weiterhin anzuwenden; die Vereinbarung einer Verlängerung der Wiedereingliederungsteilzeit ist jedoch ausgeschlossen.
+(25) § 2 Abs. 14 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018 tritt mit 1. August 2018 in Kraft.
 (26) In der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, treten in Kraft:
 - 1. § 3b Abs. 5 mit 1. September 2018,
 - 2. § 9 Abs. 4b bis 4d, § 18 Abs. 1, § 19 Abs. 9, 10 und 10a, § 20 Abs. 2, § 21 Abs. 2 Z 1 und 2, § 21b, § 22 Abs 2 Z 1 und 2, § 23 Abs. 4 sowie § 24 Abs. 1 und 2 mit 1. Jänner 2019,
