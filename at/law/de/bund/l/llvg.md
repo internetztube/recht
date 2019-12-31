@@ -469,7 +469,7 @@ sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienst
 § 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40220141","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 31","id":"NOR40220143","since":"2019-12-31","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 § 31. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -514,7 +514,7 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 2. § 2 Abs. 13, § 3 Abs. 6 und § 32 Abs. 1 und 2 mit 8. Jänner 2018,
 - 3. § 3 Abs. 10a und § 5 Abs. 11 mit 1. September 2019,
 - 4. § 19 Abs. 2 und § 27 Abs. 2 mit dem der Kundmachung folgenden Tag.
-(19) § 2 Abs. 14 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018 tritt mit 1. August 2018 in Kraft und mit Ablauf des 31. Dezember 2019 außer Kraft. Auf eine vor dem 1. Jänner 2020 wirksam gewordene Wiedereingliederungsteilzeitvereinbarung ist § 2 Abs. 14 in Verbindung mit § 20c VBG, jeweils in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, nach dem 31. Dezember 2019 weiterhin anzuwenden; die Vereinbarung einer Verlängerung der Wiedereingliederungsteilzeit ist jedoch ausgeschlossen.
+(19) § 2 Abs. 14 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018 tritt mit 1. August 2018 in Kraft.
 (20) In der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, treten in Kraft:
 - 1. § 19 Abs. 1, § 20 Abs. 5, Abs. 6 und Abs. 7 Z 1 bis 3, § 21 Abs. 2, § 22 Abs. 2 Z 1 und 2, § 23 Abs. 2 Z 1 und 2, § 24 Abs. 4 sowie § 25 Abs. 1 und 2 mit 1. Jänner 2019,
 - 2. § 20 Abs. 4 Z 1 bis 3 mit 1. September 2019,
