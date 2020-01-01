@@ -635,11 +635,11 @@ zu belegen hat. Nachweise dürfen nur so weit festgelegt werden, wie es durch de
 (6) Kann ein Unternehmer aus einem von ihm glaubhaft zu machenden berechtigten Grund die vom Auftraggeber gemäß Abs. 1 geforderten Nachweise nicht beibringen, so kann er den Nachweis seiner Eignung durch Vorlage jedes anderen vom Auftraggeber für geeignet erachteten Nachweises erbringen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40206606","since":"2018-08-21"} -->
+<!-- {"label":"§ 47","id":"NOR40215341","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Nachweis der Befugnis**
 § 47. (1) Der Auftraggeber hat Nachweise für das Vorliegen der einschlägigen Befugnis gemäß § 46 Abs. 1 Z 1 festzulegen.
-(2) Der Auftraggeber hat über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer eine Auskunft aus der Verwaltungsstrafevidenz der Wiener Gebietskrankenkasse als Kompetenzzentrum Lohn- und Sozialdumpingbekämpfung (Kompetenzzentrum LSDB) gemäß § 35 des Lohn- und Sozialdumping-Bekämpfungsgesetzes – LSD-BG, BGBl. I Nr. 44/2016, einzuholen, ob diesen eine rechtskräftige Entscheidung gemäß § 31 LSD-BG zuzurechnen ist. Diese Auskunft darf nicht älter als sechs Monate sein.
+(2) Der Auftraggeber hat über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer eine Auskunft aus der Verwaltungsstrafevidenz der Österreichischen Gesundheitskasse als Kompetenzzentrum Lohn- und Sozialdumpingbekämpfung (Kompetenzzentrum LSDB) gemäß § 35 des Lohn- und Sozialdumping-Bekämpfungsgesetzes – LSD-BG, BGBl. I Nr. 44/2016, einzuholen, ob diesen eine rechtskräftige Entscheidung gemäß § 31 LSD-BG zuzurechnen ist. Diese Auskunft darf nicht älter als sechs Monate sein.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40206607","since":"2018-08-21"} -->

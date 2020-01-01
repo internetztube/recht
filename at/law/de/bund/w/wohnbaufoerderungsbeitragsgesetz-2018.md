@@ -28,7 +28,7 @@ language_status: "official"
 - 6. Dienstnehmer, soweit ihnen als Angehörigen ausländischer diplomatischer Vertretungsbehörden die Vorrechte der Exterritorialität zustehen oder, soweit sie als Angehörige konsularischer Vertretungsbehörden oder auf Grund der Verordnung der Bundesregierung vom 18. Jänner 1955, BGBl. Nr. 40/1955, womit zwischenstaatlichen Organisationen Privilegien und Immunitäten eingeräumt werden, von der Lohnsteuer befreit sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40198321","since":"2017-10-19"} -->
+<!-- {"label":"§ 2","id":"NOR40218260","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Bemessungsgrundlage und Höhe der Abgabe**
 § 2. (1) Bemessungsgrundlage ist
@@ -59,11 +59,11 @@ Anm. 1: „Gebietskrankenkasse“ ab 1.1.2020 ersetzt durch „Österreichische 
 (3) Die Träger der gesetzlichen Kranken- oder Pensionsversicherung haben die in einem Kalendermonat eingehobenen Abgaben nach Abzug der Vergütung nach Abs. 2 bis zum Zwanzigsten des darauffolgenden Monates an das jeweilige erhebungsberechtigte Land (§ 2 Abs. 4) abzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40198324","since":"2017-10-19"} -->
+<!-- {"label":"§ 5","id":"NOR40215419","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 5. (1) Soweit die Wohnbauförderungsbeiträge nicht von einem Versicherungsträger nach § 4 einzuheben sind, haben die abgabepflichtigen Dienstgeber den Wohnbauförderungsbeitrag jeweils bis zum Fünfzehnten des der Zahlung des Entgeltes nachfolgenden Monates unmittelbar an das jeweilige erhebungsberechtigte Land (§ 2 Abs. 4) abzuführen.
 (2) Gleichzeitig mit der Abfuhr hat der Dienstgeber (Abs. 1) dem jeweiligen Land eine schriftliche Mitteilung zu machen, die den Zeitraum, auf den sich die Abgabenleistung bezieht, die Anzahl der abgabepflichtigen Dienstnehmer sowie die Summe der abgeführten Abgaben zu enthalten hat.
-(3) Gemeindeverbände und Gemeinden, die nicht mehr als zehn in einem öffentlich-rechtlichen Dienstverhältnis stehende Bedienstete beschäftigen, die nicht bei der Versicherungsanstalt öffentlich Bediensteter krankenversichert sind, können den Wohnbauförderungsbeitrag abweichend von § 4 Abs. 3 halbjährlich im Nachhinein, und zwar bis spätestens 15. Juni und 15. Dezember jeden Jahres abrechnen und an das jeweilige erhebungsberechtigte Land (§ 2 Abs. 4) abführen.
+(3) Gemeindeverbände und Gemeinden, die nicht mehr als zehn in einem öffentlich-rechtlichen Dienstverhältnis stehende Bedienstete beschäftigen, die nicht bei der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau krankenversichert sind, können den Wohnbauförderungsbeitrag abweichend von § 4 Abs. 3 halbjährlich im Nachhinein, und zwar bis spätestens 15. Juni und 15. Dezember jeden Jahres abrechnen und an das jeweilige erhebungsberechtigte Land (§ 2 Abs. 4) abführen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40198325","since":"2017-10-19"} -->
