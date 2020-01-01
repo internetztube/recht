@@ -33,7 +33,7 @@ language_status: "official"
 - 3. Universitätslehrer,
 - 3a. Hochschullehrpersonen,
 - 4. Lehrer,
-  - 5.a) Beamtinnen und Beamte des Schulqualitätsmanagements und
+  - 5. a) Beamtinnen und Beamte des Schulqualitätsmanagements und
   - b) Schul- und Fachinspektoren gemäß § 273 Abs. 1 BDG 1979
   - 6. a) Exekutivdienst,
   - b) Wachebeamte,
@@ -41,7 +41,7 @@ language_status: "official"
   - b) Berufsoffiziere,
 - 8. Beamte des Post- und Fernmeldewesens,
 - 9. Beamte des Krankenpflegedienstes,
-- 10. Beamte der Post- und Fernmeldehoheitsverwaltung.
+- 10. Beamte der Fernmeldebehörde.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40172388","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
@@ -182,7 +182,7 @@ nach Maßgabe der Abs. 2 bis 5 zu bemessen. Überstellung ist die Ernennung zur 
   - e) Universitätsassistentinnen und Universitätsassistenten sowie Universitätsdozentinnen und Universitätsdozenten,
   - f) Richteramtsanwärterinnen und Richteramtsanwärter, Richterinnen und Richter sowie Staatsanwältinnen und Staatsanwälte,
   - g) im Post- und Fernmeldewesen die Verwendungsgruppe PT 1,
-  - h) in der Post- und Fernmeldehoheitsverwaltung die Gehaltsgruppe PF 1 und
+  - h) in der Fernmeldebehörde die Gehaltsgruppe PF 1 und
   - i) bei Bundesbediensteten der Dienstklassen die Verwendungsgruppen A und H1, und
 - 2. im Bachelor-Bereich
   - a) im allgemeinen Verwaltungsdienst die Verwendungsgruppe A 1, wenn das Erfordernis der Hochschulbildung lediglich durch ein Bachelor-Studium erfüllt wird,
@@ -4194,30 +4194,30 @@ nicht anzuwenden.
 <!-- {"label":"§ 117a","id":"NOR40230289","since":"2020-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Unterabschnitt D**
-**Beamte der Post- und Fernmeldehoheitsverwaltung**
+**Beamte der Fernmeldebehörde**
 **Anwendungsbereich und Gehalt**
-§ 117a. (1) Dieser Abschnitt ist auf die Beamten in der Post- und Fernmeldehoheitsverwaltung anzuwenden. Der Begriff „Post- und Fernmeldehoheitsverwaltung“ umfaßt alle Verwendungen bei der Obersten Post- und Fernmeldebehörde, in den nachgeordneten Fernmeldebüros sowie im Frequenzbüro und im Büro für Funkanlagen und Telekommunikationsendeinrichtungen.
-(2) Das Gehalt des Beamten der Post- und Fernmeldehoheitsverwaltung wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt:
-| in der Gehalts- stufe | in der Verwendungsgruppe |
-| PF 6 | PF 5 | PF 4 | PF 3 | PF 2 | PF 1 |
+§ 117a. (1) Dieser Abschnitt ist auf die Beamtinnen und Beamten in der Fernmeldebehörde anzuwenden. Der Begriff „Fernmeldebehörde“ umfasst alle Verwendungen bei der Fernmeldebehörde in der Zentralstelle und im nachgeordneten Fernmeldebüro.
+(2) Das Gehalt des Beamten der Fernmeldebehörde wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt:
+| in der Verwendungsgruppe |
+| in der Gehaltsstufe | PF 6 | PF 5 | PF 4 | PF 3 | PF 2 | PF 1 |
 | Euro |
-| 1 | 1 790,3 | 1 790,3 | 2 008,6 | 2 008,6 | 2 008,6 | 2 505,0 |
-| 2 | 1 809,7 | 1 849,4 | 2 051,5 | 2 051,5 | 2 051,5 | 2 627,5 |
-| 3 | 1 835,6 | 1 903,2 | 2 103,0 | 2 104,1 | 2 104,1 | 2 756,3 |
-| 4 | 1 866,6 | 1 912,8 | 2 162,2 | 2 165,4 | 2 201,9 | 2 892,8 |
-| 5 | 1 903,2 | 1 933,4 | 2 227,7 | 2 236,3 | 2 285,7 | 3 034,8 |
-| 6 | 1 946,2 | 1 965,4 | 2 301,9 | 2 316,9 | 2 370,5 | 3 185,1 |
-| 7 | 1 994,5 | 2 008,6 | 2 383,5 | 2 406,0 | 2 464,2 | 3 340,9 |
-| 8 | 2 050,4 | 2 063,2 | 2 470,5 | 2 503,9 | 2 570,6 | 3 505,4 |
-| 9 | 2 112,8 | 2 127,7 | 2 566,2 | 2 609,1 | 2 687,7 | 3 676,2 |
-| 10 | 2 181,5 | 2 204,0 | 2 666,1 | 2 724,1 | 2 814,4 | 3 854,5 |
-| 11 | 2 256,7 | 2 292,2 | 2 773,6 | 2 848,8 | 2 953,1 | 4 039,3 |
-| 12 | 2 338,4 | 2 392,1 | 2 887,4 | 2 980,9 | 3 102,4 | 4 231,7 |
-| 13 | 2 425,4 | 2 502,7 | 3 007,8 | 3 121,6 | 3 263,6 | 4 430,6 |
-| 14 | 2 519,9 | 2 625,2 | 3 135,7 | 3 270,9 | 3 435,5 | 4 583,0 |
-| 15 | 2 620,0 | 2 756,3 | 3 270,9 | 3 430,2 | 3 620,3 | -- |
-| 16 | 2 724,1 | 2 898,2 | 3 411,8 | 3 597,8 | 3 816,9 | -- |
-| 17 | 2 778,9 | 2 971,3 | 3 448,4 | 3 640,8 | 3 867,5 | -- |
+| 1 | 1 840,3 | 1 840,3 | 2 058,6 | 2 058,6 | 2 058,6 | 2 561,4 |
+| 2 | 1 859,7 | 1 899,4 | 2 101,5 | 2 101,5 | 2 101,5 | 2 686,6 |
+| 3 | 1 885,6 | 1 953,2 | 2 153,0 | 2 154,1 | 2 154,1 | 2 818,3 |
+| 4 | 1 916,6 | 1 962,8 | 2 212,2 | 2 215,4 | 2 251,9 | 2 957,9 |
+| 5 | 1 953,2 | 1 983,4 | 2 277,8 | 2 286,6 | 2 337,1 | 3 103,1 |
+| 6 | 1 996,2 | 2 015,4 | 2 353,7 | 2 369,0 | 2 423,8 | 3 256,8 |
+| 7 | 2 044,5 | 2 058,6 | 2 437,1 | 2 460,1 | 2 519,6 | 3 416,1 |
+| 8 | 2 100,4 | 2 113,2 | 2 526,1 | 2 560,2 | 2 628,4 | 3 584,3 |
+| 9 | 2 162,8 | 2 177,7 | 2 623,9 | 2 667,8 | 2 748,2 | 3 758,9 |
+| 10 | 2 231,5 | 2 254,0 | 2 726,1 | 2 785,4 | 2 877,7 | 3 941,2 |
+| 11 | 2 307,5 | 2 343,8 | 2 836,0 | 2 912,9 | 3 019,5 | 4 130,2 |
+| 12 | 2 391,0 | 2 445,9 | 2 952,4 | 3 048,0 | 3 172,2 | 4 326,9 |
+| 13 | 2 480,0 | 2 559,0 | 3 075,5 | 3 191,8 | 3 337,0 | 4 530,3 |
+| 14 | 2 576,6 | 2 684,3 | 3 206,3 | 3 344,5 | 3 512,8 | 4 686,1 |
+| 15 | 2 679,0 | 2 818,3 | 3 344,5 | 3 507,4 | 3 701,8 | -- |
+| 16 | 2 785,4 | 2 963,4 | 3 488,6 | 3 678,8 | 3 902,8 | -- |
+| 17 | 2 841,4 | 3 038,2 | 3 526,0 | 3 722,7 | 3 954,5 | -- |
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 32/2015)
 
 ## § 117b
@@ -4239,38 +4239,30 @@ nicht anzuwenden.
 <!-- {"label":"§ 117c","id":"NOR40230291","since":"2020-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Funktionszulage**
-§ 117c. (1) Der Beamtin oder dem Beamten der Post- und Fernmeldehoheitsverwaltung gebührt eine ruhegenussfähige Funktionszulage, wenn sie oder er dauernd mit einer Verwendung betraut ist, die nach der Anlage 1 zum BDG 1979 oder durch Verordnung nach § 249b Abs. 3 BDG 1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Sie beträgt:
-| auf Arbeits- | in der Funktions- gruppe | in der Zulagenstufe |
-| plätzen der |
-| Verwendungs- | 1 | 2 | 3 |
-| gruppe | Euro |
-| S | 1 362,8 | 2 600,4 | 4 161,9 |
-| PF 1 | 1b | 899,9 | 1 499,9 | 2 699,7 |
-| 2 | 899,9 | 1 199,9 | 2 399,9 |
-| 3 | 825,5 | 1 125,4 | 1 499,9 |
-| S | 1 313,2 | 1 864,7 | 2 316,7 |
-| 1 | 797,4 | 1 116,8 | 1 356,4 |
-| 1b | 159,6 | 717,6 | 1 356,4 |
-| PF 2 | 2 | 319,4 | 717,6 | 957,1 |
-| 2b | 112,3 | 319,4 | 957,1 |
-| 3 | 159,6 | 319,4 | 638,9 |
-| 3b | 112,3 | 319,4 | 638,9 |
-| 1 | 159,6 | 319,4 | 479,1 |
-| PF 3 | 1b | 112,3 | 319,4 | 479,1 |
-| 2 | 112,3 | 223,3 | 335,5 |
-| 3 | 79,9 | 128,3 | 175,8 |
-| PF 4 | 1 | 72,3 | 103,6 | 152,2 |
-| PF 5 | 1 | 32,4 | 48,6 | 64,7 |
+§ 117c. (1) Der Beamtin oder dem Beamten der Fernmeldebehörde gebührt eine ruhegenussfähige Funktionszulage, wenn sie oder er dauernd mit einer Verwendung betraut ist, die nach der Anlage 1 zum BDG 1979 oder durch Verordnung nach § 249b Abs. 3 BDG 1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Sie beträgt:
+| auf Arbeitsplätzen der Verwendungsgruppe | in der Funktionsgruppe | in der Zulagenstufe |
+| 1 | 2 | 3 |
+| Euro |
+| S | 1 394,1 | 2 660,2 | 4 257,6 |
+| PF 1 | 2 | 920,6 | 1 227,5 | 2 455,1 |
+| 3 | 844,5 | 1 151,3 | 1 534,4 |
+| PF 2 | 1 | 815,7 | 1 142,5 | 1 387,6 |
+| 1b | 163,3 | 734,1 | 1 387,6 |
+| 2 | 326,7 | 734,1 | 979,1 |
+| 2b | 114,9 | 326,7 | 979,1 |
+| 3 | 163,3 | 326,7 | 653,6 |
+| 3b | 114,9 | 326,7 | 653,6 |
+| PF 3 | 2 | 114,9 | 228,4 | 343,2 |
 Für den Anfall der Zulagenstufen gelten die Bestimmungen des § 105 Abs. 2 sinngemäß mit der Maßgabe, dass die Verwendungsgruppen der Post- und Fernmeldehoheitsverwaltung den Verwendungsgruppen des Post- und Fernmeldewesens gleicher Zahl entsprechen.
 (2) Durch die für die Verwendungsgruppe PF 1 und für die Funktionsgruppe S der Verwendungsgruppe PF 2 vorgesehene Funktionszulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
-(3) Dem Meßmechaniker in einer Funküberwachungsstelle, der dauernd mit der Ausübung dieser Verwendung betraut ist, gebührt eine ruhegenußfähige Funktionszulage in der Höhe von 96,1 €.
+(3) Der Sachbearbeiterin oder dem Sachbearbeiter in der Abteilung Technik im Fernmeldebüro, die oder der dauernd mit der Ausübung dieser Verwendung betraut ist, gebührt eine ruhegenußfähige Funktionszulage in der Höhe von .
 (4) Die Abs. 1 bis 3 sind nicht auf Zeiten anzuwenden, in denen die vom Beamten ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, in die der Beamte ernannt ist.
 
 ## § 117d
 <!-- {"label":"§ 117d","id":"NOR40230292","since":"2020-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Funktionsabgeltung**
-§ 117d. (1) Übt ein Beamter der Post- und Fernmeldehoheitsverwaltung eine nach § 249b Abs. 3 BDG 1979 einer Funktionsgruppe zugeordnete Verwendung mindestens durch 29 aufeinanderfolgende Kalendertage aus, ohne in die betreffende Funktionsgruppe ernannt zu sein, gebührt ihm hiefür eine nicht ruhegenußfähige Funktionsabgeltung im Ausmaß der Funktionszulage, die sich nach den entsprechenden Bestimmungen des § 117c ergibt. Hat der Beamte bereits Anspruch auf eine Funktionszulage, so gebührt die Funktionsabgeltung nur in dem diese Funktionszulage übersteigenden Ausmaß. § 117c Abs. 2 ist anzuwenden.
+§ 117d. (1) Übt ein Beamter der Fernmeldebehörde eine nach § 249b Abs. 3 BDG 1979 einer Funktionsgruppe zugeordnete Verwendung mindestens durch 29 aufeinanderfolgende Kalendertage aus, ohne in die betreffende Funktionsgruppe ernannt zu sein, gebührt ihm hiefür eine nicht ruhegenußfähige Funktionsabgeltung im Ausmaß der Funktionszulage, die sich nach den entsprechenden Bestimmungen des § 117c ergibt. Hat der Beamte bereits Anspruch auf eine Funktionszulage, so gebührt die Funktionsabgeltung nur in dem diese Funktionszulage übersteigenden Ausmaß. § 117c Abs. 2 ist anzuwenden.
 (2) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs. 1 zu laufen.
 (3) Die Abs. 1 und 2 sind nicht auf Zeiten anzuwenden, in denen die vom Beamten ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, in die der Beamte ernannt ist.
 (4) Gebührt die Funktionsabgeltung nur für einen Teil des Monats oder ändert sich im Laufe des Monats die Höhe der Funktionsabgeltung, entfällt auf jeden Kalendertag der verhältnismäßige Teil der entsprechenden Funktionsabgeltung.
@@ -4279,48 +4271,48 @@ Für den Anfall der Zulagenstufen gelten die Bestimmungen des § 105 Abs. 2 sinn
 <!-- {"label":"§ 117e","id":"NOR40230293","since":"2020-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Verwendungszulage, Verwendungsabgeltung und Ergänzungszulage**
-§ 117e. (1) Der Beamtin oder dem Beamten der Post- und Fernmeldehoheitsverwaltung gebührt eine ruhegenussfähige Verwendungszulage, wenn sie oder er dauernd auf einem Arbeitsplatz der nächsthöheren Verwendungsgruppe verwendet wird, ohne in diese Verwendungsgruppe ernannt zu sein. Die Verwendungszulage bemisst sich nach der Verwendungsgruppe, in welche die Beamtin oder der Beamte ernannt ist, sowie ihrer oder seiner Gehaltsstufe und beträgt
-| in der Gehaltsstufe | in der Verwendungsgruppe |
-| PF 6 | PF 5 | PF 4 | PF 3 | PF 2 |
+§ 117e. (1) Der Beamtin oder dem Beamten der Fernmeldebehörde gebührt eine ruhegenussfähige Verwendungszulage, wenn sie oder er dauernd auf einem Arbeitsplatz der nächsthöheren Verwendungsgruppe verwendet wird, ohne in diese Verwendungsgruppe ernannt zu sein. Die Verwendungszulage bemisst sich nach der Verwendungsgruppe, in welche die Beamtin oder der Beamte ernannt ist, sowie ihrer oder seiner Gehaltsstufe und beträgt
+| in der Verwendungsgruppe |
+| in der Gehaltsstufe | PF 6 | PF 5 | PF 4 | PF 3 | PF 2 |
 | Euro |
-| 1 | 0,0 | 104,7 | 0,0 | 0,0 | 177,0 |
-| 2 | 20,4 | 96,1 | 0,0 | 0,0 | 155,4 |
-| 3 | 34,5 | 95,0 | 1,0 | 0,0 | 171,6 |
-| 4 | 23,7 | 117,6 | 2,1 | 18,3 | 183,4 |
-| 5 | 16,2 | 140,3 | 4,4 | 25,9 | 204,0 |
-| 6 | 10,7 | 159,6 | 7,6 | 26,9 | 228,8 |
-| 7 | 7,6 | 178,0 | 11,8 | 30,3 | 251,5 |
-| 8 | 6,5 | 194,2 | 17,3 | 33,4 | 270,9 |
-| 9 | 7,6 | 208,2 | 22,7 | 38,9 | 289,2 |
-| 10 | 11,8 | 220,2 | 30,3 | 45,3 | 305,4 |
-| 11 | 18,3 | 228,8 | 38,9 | 52,8 | 320,5 |
-| 12 | 28,0 | 235,2 | 47,6 | 61,6 | 332,4 |
-| 13 | 38,9 | 238,5 | 57,2 | 71,3 | 343,1 |
-| 14 | 52,8 | 240,6 | 67,9 | 83,0 | 351,7 |
-| 15 | 69,0 | 241,7 | 81,0 | 96,1 | 357,2 |
-| 16 | 87,4 | 240,6 | 93,8 | 110,0 | 359,4 |
-| 17 | 97,2 | 239,5 | 97,2 | 114,4 | 360,4 |
+| 1 | 0,0 | 107,1 | 0,0 | 0,0 | 181,1 |
+| 2 | 20,9 | 98,3 | 0,0 | 0,0 | 159,0 |
+| 3 | 35,3 | 97,2 | 1,0 | 0,0 | 175,5 |
+| 4 | 24,2 | 120,3 | 2,1 | 18,7 | 187,6 |
+| 5 | 16,6 | 143,5 | 4,5 | 26,5 | 208,7 |
+| 6 | 10,9 | 163,3 | 7,8 | 27,5 | 234,1 |
+| 7 | 7,8 | 182,1 | 12,1 | 31,0 | 257,3 |
+| 8 | 6,6 | 198,7 | 17,7 | 34,2 | 277,1 |
+| 9 | 7,8 | 213,0 | 23,2 | 39,8 | 295,9 |
+| 10 | 12,1 | 225,3 | 31,0 | 46,3 | 312,4 |
+| 11 | 18,7 | 234,1 | 39,8 | 54,0 | 327,9 |
+| 12 | 28,6 | 240,6 | 48,7 | 63,0 | 340,0 |
+| 13 | 39,8 | 244,0 | 58,5 | 72,9 | 351,0 |
+| 14 | 54,0 | 246,1 | 69,5 | 84,9 | 359,8 |
+| 15 | 70,6 | 247,3 | 82,9 | 98,3 | 365,4 |
+| 16 | 89,4 | 246,1 | 96,0 | 112,5 | 367,7 |
+| 17 | 99,4 | 245,0 | 99,4 | 117,0 | 368,7 |
 (1a) Abweichend von Abs. 1 beträgt die Verwendungszulage bei einer Beamtin oder einem Beamten, die oder der nach § 169c Abs. 1 übergeleitet wurde, bis zum Erreichen der Zielstufe
-| in der Gehaltsstufe | in der Verwendungsgruppe |
-| PF 6 | PF 5 | PF 4 | PF 3 | PF 2 |
+| in der Verwendungsgruppe |
+| in der Gehaltsstufe | PF 6 | PF 5 | PF 4 | PF 3 | PF 2 |
 | Euro |
-| 1 | 0,0 | 110,0 | 0,0 | 0,0 | 172,6 |
-| 2 | 40,0 | 82,0 | 0,0 | 0,0 | 148,9 |
-| 3 | 28,0 | 106,9 | 1,0 | 0,0 | 179,2 |
-| 4 | 19,3 | 129,6 | 3,2 | 24,8 | 184,6 |
-| 5 | 13,1 | 151,0 | 5,4 | 25,9 | 210,5 |
-| 6 | 8,6 | 169,5 | 8,6 | 28,0 | 234,2 |
-| 7 | 6,5 | 186,6 | 13,1 | 30,3 | 256,8 |
-| 8 | 6,5 | 201,8 | 18,3 | 34,5 | 276,2 |
-| 9 | 9,7 | 214,8 | 24,8 | 41,0 | 293,5 |
-| 10 | 15,1 | 224,4 | 32,4 | 47,6 | 309,7 |
-| 11 | 22,7 | 231,9 | 40,0 | 54,1 | 323,8 |
-| 12 | 32,4 | 237,5 | 49,6 | 63,7 | 335,5 |
-| 13 | 45,3 | 240,6 | 60,3 | 74,4 | 345,4 |
-| 14 | 60,3 | 241,7 | 71,3 | 86,3 | 352,9 |
-| 15 | 77,6 | 241,7 | 83,0 | 99,3 | 358,2 |
-| 16 | 97,2 | 239,5 | 97,2 | 114,4 | 360,4 |
-| 17 | 97,2 | 239,5 | 97,2 | 114,4 | 360,4 |
+| 1 | 0,0 | 112,5 | 0,0 | 0,0 | 176,6 |
+| 2 | 40,9 | 83,9 | 0,0 | 0,0 | 152,3 |
+| 3 | 28,6 | 109,4 | 1,0 | 0,0 | 183,3 |
+| 4 | 19,7 | 132,6 | 3,3 | 25,4 | 188,8 |
+| 5 | 13,4 | 154,5 | 5,5 | 26,5 | 215,3 |
+| 6 | 8,8 | 173,4 | 8,8 | 28,6 | 239,6 |
+| 7 | 6,6 | 190,9 | 13,4 | 31,0 | 262,7 |
+| 8 | 6,6 | 206,4 | 18,7 | 35,3 | 282,6 |
+| 9 | 9,9 | 219,7 | 25,4 | 41,9 | 300,3 |
+| 10 | 15,4 | 229,6 | 33,1 | 48,7 | 316,8 |
+| 11 | 23,2 | 237,2 | 40,9 | 55,3 | 331,2 |
+| 12 | 33,1 | 243,0 | 50,7 | 65,2 | 343,2 |
+| 13 | 46,3 | 246,1 | 61,7 | 76,1 | 353,3 |
+| 14 | 61,7 | 247,3 | 72,9 | 88,3 | 361,0 |
+| 15 | 79,4 | 247,3 | 84,9 | 101,6 | 366,4 |
+| 16 | 99,4 | 245,0 | 99,4 | 117,0 | 368,7 |
+| 17 | 99,4 | 245,0 | 99,4 | 117,0 | 368,7 |
 (1b) Übersteigt bei einer dauernden Verwendung in der Verwendungsgruppe PF 2 die Funktionszulage der Beamtin oder des Beamten jene Funktionszulage, die ihr oder ihm gebühren würde, wenn sie oder er in die Verwendungsgruppe des höherwertigen Arbeitsplatzes ernannt worden wäre, so vermindert sich die Verwendungszulage um die Hälfte dieser Differenz.
 (2) Wird die Beamtin oder der Beamte auf einem Arbeitsplatz verwendet, der einer noch höheren Verwendungsgruppe als der nächsthöheren Verwendungsgruppe zugeordnet ist, so gebühren ihr oder ihm als Verwendungszulage zusätzlich zum Betrag nach Abs. 1 oder Abs. 1a die in derselben Gehaltsstufe angeführten Beträge jener Verwendungsgruppen, die höher als die Verwendungsgruppe der Beamtin oder des Beamten und zugleich niedriger als die Verwendungsgruppe des Arbeitsplatzes sind.
 (3) Abs. 1 ist auf Beamte, die solche Tätigkeiten mindestens durch 29 aufeinanderfolgende Kalendertage ausüben, ohne in die betreffende Funktionsgruppe ernannt zu sein, mit der Maßgabe anzuwenden, daß hiefür anstelle der Verwendungszulage eine nicht ruhegenußfähige Verwendungsabgeltung in derselben Höhe gebührt. Die Verwendungsabgeltung vermindert sich um die Hälfte der Funktionszulage und einer allfällig gebührenden Verwendungszulage, die der Beamtin oder dem Beamten gebührt.
@@ -5574,7 +5566,7 @@ Diese Verbesserung des Besoldungsdienstalters ist ausschließlich für die besol
   - b) des militärischen Dienstes M ZO 3,
   - c) der Lehrerinnen und Lehrer L 2b 1,
   - d) des Krankenpflegedienstes K 3 und K 4,
-  - e) der Post- und Fernmeldehoheitsverwaltung PF 2, PF 3 und PF 4,
+  - e) der Fernmeldebehörde PF 2, PF 3 und PF 4,
   - f) des Post- und Fernmeldewesens PT 2, PT 3 und PT 4,
   - g) Beamte der Allgemeinen Verwaltung B,
 um sechs Monate und
@@ -5601,7 +5593,7 @@ des Fehlbetrags vom Überleitungsbetrag auf das Gehalt der Überleitungsstufe bi
 - 7. die Beamtinnen und Beamten der Besoldungsgruppe Hochschullehrpersonen,
 - 8. die Universitätsdozentinnen und Universitätsdozenten sowie die Universitätsassistentinnen und Universitätsassistenten,
 - 9. die Beamtinnen und Beamten der Besoldungsgruppe Krankenpflegedienst,
-- 10. die Beamtinnen und Beamten der Besoldungsgruppe der Post- und Fernmeldehoheitsverwaltung,
+- 10. die Beamtinnen und Beamten der Besoldungsgruppe der Fernmeldebehörde,
 - 11. die Beamtinnen und Beamten der Besoldungsgruppe des Post- und Fernmeldewesen und
 - 12. die Richterinnen und Richter sowie die Staatsanwältinnen und Staatsanwälte.
 Ist der Überleitungsbetrag jedoch geringer als der für die erste Gehaltsstufe der Verwendungsgruppe der Beamtin oder des Beamten angeführte Betrag, so wird sie oder er nicht nach § 169c in das neue Besoldungssystem übergeleitet, sondern ihr oder sein Besoldungsdienstalter wird nach § 12 wie bei erstmaliger Begründung eines Bundesdienstverhältnisses bemessen. Die sich aus dem so bemessenen Besoldungsdienstalter ergebende besoldungsrechtliche Stellung wird nur für die Bemessung jener Bezüge wirksam, die ab dem 1. März 2015 gebühren.
@@ -6384,10 +6376,12 @@ anzurechnen.
 <!-- {"label":"Art. 15","id":"NOR40230194","since":"2020-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Artikel XV**
-**(Verfassungsbestimmung)**
-**Bemessung von Versorgungsbezügen**
-**(Anm.: aus BGBl. Nr. 334/1993, zu den §§ 22 und 161, BGBl. Nr. 54/1956)**
-Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist dessen sonstiges Einkommen zu berücksichtigen. Soweit es sich bei dieser Bemessung nicht um eine Erhöhung von Versorgungsbezügen auf eine Mindestversorgungsleistung handelt, ist dieses Einkommen nur in dem Ausmaß zu berücksichtigen, als es für Ansprüche oder Anwartschaften aus der Altersversorgung zugrunde zu legen ist.
+**(Anm.: aus BGBl. Nr. 656/1983, zu den §§ 82a bis 82e, BGBl. Nr. 54/1956)**
+(1) Durch den Monatsbezug, der für die Besoldungsgruppe der Beamten des Post- und Fernmeldewesens vorgesehen ist, gelten alle Leistungen und Erschwernisse als abgegolten, für die die Beamten der Allgemeinen Verwaltung und in handwerklicher Verwendung, soweit sie der Post und Telekom Austria Aktiengesellschaft (PTA) oder einem Unternehmen, an dem die PTA zumindest mehrheitlich beteiligt ist, zur Dienstleistung zugewiesen sind oder sich im Personalstand der Fernmeldebehörde befinden, Anspruch auf eine oder mehrere der folgenden Nebengebühren haben:
+- 1. Überstundenvergütung, soweit sie allgemein für Amtsvorstände des ausübenden Post- und Fernmeldedienstes vorgesehen ist (Amtsvorstandspauschale),
+- 2. Erschwerniszulage für Omnibuslenker.
+(Anm.: Abs. 2 zu § 12 PG 1965, BGBl. Nr. 340/1965)
+(3) Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 tritt mit 1. Mai 1996 in Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161523","since":"1990-07-01"} -->
