@@ -36,10 +36,10 @@ Die Bestimmungen dieses Bundesgesetzes treten an die Stelle bisheriger und künf
 (12) Auf Bedienstete, die nach dem 31. Dezember 1975 geboren sind, sind anstelle der für die vor dem 1. Jänner 1976 geborenen Beamtinnen und Beamten geltenden pensionsrechtlichen Vorschriften über das Beitrags- und Leistungsrecht die entsprechenden sozialversicherungsrechtlichen Vorschriften, insbesondere das Allgemeine Sozialversicherungsrecht (ASVG), BGBl. Nr. 189/1955, und das Allgemeine Pensionsgesetz (APG), BGBl. I Nr. 142/2004, anzuwenden. § 67 Abs. 4 ist sinngemäß anzuwenden.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40205760","since":"2018-05-25","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 1a","id":"NOR40215205","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Übermittlung personenbezogener Daten über Einkünfte**
-§ 1a. (1) Die Behörden des Bundes und der Länder, die Träger der Kranken-, Unfall- und Pensionsversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, den dieses Bundesgesetz vollziehenden Einrichtungen auf Verlangen diejenigen personenbezogenen Daten über Einkünfte erforderlichenfalls zu verarbeiten und zu übermitteln, von deren Höhe die Höhe wiederkehrender Leistungen nach diesem Bundesgesetz abhängig ist.
+§ 1a. (1) Die Behörden des Bundes und der Länder, die Träger der Kranken-, Unfall- und Pensionsversicherung und der Dachverband der Sozialversicherungsträger sind verpflichtet, den dieses Bundesgesetz vollziehenden Einrichtungen auf Verlangen diejenigen personenbezogenen Daten über Einkünfte erforderlichenfalls zu verarbeiten und zu übermitteln, von deren Höhe die Höhe wiederkehrender Leistungen nach diesem Bundesgesetz abhängig ist.
 (2) Nach Abs. 1 erforderlichenfalls zu verarbeiten und zu übermitteln sind personenbezogene Daten über
 - 1. die Höhe des Einkommens nach § 14 Abs. 4 und von Einkünften nach § 16 Abs. 11 und
 - 2. die Höhe des Erwerbseinkommens nach § 55 Abs. 2 Z 4 und
