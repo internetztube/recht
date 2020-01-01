@@ -341,3 +341,13 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
 **Finanzierungspläne gemäß § 5 Abs. 1 Z 5 und § 10b VERA-V**
 (Anm.: Anlage G1 als PDF dokumentiert)
+
+## Anl. 8
+<!-- {"label":"Anl. 8","id":"NOR40211878","since":"2020-01-01","amended_by":"BGBl. II Nr. 14/2018"} -->
+
+**Anlage H**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
+**Private Wohnimmobilienfinanzierung**
+**unkonsolidiert**
+**gemäß § 6a VERA-V**
+(Anm.: Anlage H als PDF dokumentiert)
