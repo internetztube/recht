@@ -44,7 +44,7 @@ language_status: "official"
 § 4. Ein Schwerarbeitsmonat ist jeder Kalendermonat, in dem eine oder mehrere Tätigkeiten nach § 1 Abs. 1 zumindest in jenem Ausmaß ausgeübt wurden, das einen Versicherungsmonat im Sinne des § 231 Z 1 lit. a ASVG begründet. Arbeitsunterbrechungen bleiben dabei außer Betracht, solange die Pflichtversicherung in der Pensionsversicherung weiter besteht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40153279","since":"2013-09-01","amended_by":"BGBl. II Nr. 201/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40219918","since":"2020-01-01","amended_by":"BGBl. II Nr. 413/2019"} -->
 
 **Meldung der Schwerarbeitszeiten**
 § 5. (1) Die DienstgeberInnen haben dem Träger der Krankenversicherung ab dem 1. Jänner 2007 folgende Daten der bei ihnen beschäftigten männlichen Versicherten, die bereits das 40. Lebensjahr vollendet haben, und weiblichen Versicherten, die bereits das 35. Lebensjahr vollendet haben, gesondert zu melden:
@@ -52,7 +52,7 @@ language_status: "official"
 - 2. die Namen und Versicherungsnummern jener Personen, die Tätigkeiten nach Z 1 verrichten, und
 - 3. die Dauer der Tätigkeiten nach Z 1.
 Die Meldung ist jeweils bis Ende Februar des Kalenderjahres, das der Verrichtung der Tätigkeiten nach Z 1 folgt, unter sinngemäßer Anwendung des § 41 ASVG zu erstatten. Personen, die nach dem GSVG oder FSVG oder BSVG versichert sind, haben die Meldung der Schwerarbeitszeiten ab dem 1. Jänner 2007 in gleicher Weise selbst zu erstatten.
-(2) Die BauarbeiterUrlaubs- und Abfertigungskasse hat alle Tätigkeiten, für die im § 1 Abs. 2 genannte Zuschläge zu entrichten sind, unter sinngemäßer Anwendung des Abs. 1 an den Hauptverband der österreichischen Sozialversicherungsträger zu melden.
+(2) Die BauarbeiterUrlaubs- und Abfertigungskasse hat alle Tätigkeiten, für die im § 1 Abs. 2 genannte Zuschläge zu entrichten sind, unter sinngemäßer Anwendung des Abs. 1 an den Dachverband der Sozialversicherungsträger zu melden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40219919","since":"2019-12-20","amended_by":"BGBl. II Nr. 413/2019"} -->
