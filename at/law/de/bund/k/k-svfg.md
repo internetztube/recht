@@ -69,7 +69,7 @@ language_status: "official"
 - 3. die Künstlerkommission (§ 11).
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40168051","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+<!-- {"label":"§ 7","id":"NOR40220743","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Kuratorium**
 § 7. (1) Das Kuratorium besteht aus neun Mitgliedern. Die Mitglieder
@@ -77,7 +77,7 @@ werden wie folgt bestellt:
 - 1. drei Mitglieder durch den Bundeskanzler,
 - 2. ein Mitglied durch die Bundesministerin/den Bundesminister für Soziales und Konsumentenschutz,
 - 3. ein Mitglied durch den Bundesminister für Finanzen,
-- 4. ein Mitglied durch die Sozialversicherungsanstalt der gewerblichen Wirtschaft,
+- 4. ein Mitglied durch die Sozialversicherungsanstalt der Selbständigen,
 - 5. ein Mitglied durch die Wirtschaftskammer Österreich und
 - 6. zwei Mitglieder durch den Österreichischen Gewerkschaftsbund.
 (2) Den Vorsitzenden und den Stellvertreter des Vorsitzenden des Kuratoriums bestellt der Bundeskanzler aus dem Kreis der Mitglieder gemäß Abs. 1 Z 1.
@@ -164,7 +164,7 @@ werden wie folgt bestellt:
 (3) Die Verschwiegenheitspflicht besteht für den Geschäftsführer auch nach Ende seines Anstellungsvertrages, für Bedienstete des Fonds nach Ende des Dienstverhältnisses und für Mitglieder eines Organs nach Ausscheiden aus der Organfunktion.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40201901","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40220744","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Elektronische Datenverarbeitung, Datenübermittlungen**
 § 13. (1) Der Fonds darf zum Zwecke der Wahrnehmung der Aufgaben nach diesem Gesetz folgende personenbezogenen Daten der Zuschusswerber und -berechtigten sowie Beihilfenwerber und berechtigten automationsunterstützt verarbeiten:
@@ -176,8 +176,8 @@ werden wie folgt bestellt:
 - 6. Angaben über den Anspruch auf Zuschuss nach diesem Gesetz,
 - 7. Angaben über Sorge- und Unterhaltspflichten, Vermögensverhältnisse und Aufwendungen sowie
 - 8. Gesundheitsdaten gemäß Art. 9 der Verordnung (EU) Nr. 679/2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 27.04.2016 S. 1, soweit sie für die Gewährung der Beihilfe gemäß § 25c und zur Kontrolle von deren widmungsgemäßer Verwendung erforderlich ist.
-(2) Der Fonds hat im Zusammenhang mit der Auszahlung der Zuschüsse der Sozialversicherungsanstalt der gewerblichen Wirtschaft die personenbezogenen Daten gemäß Abs. 1 Z 1 und Z 6 sowie die Sozialversicherungsnummer des Zuschussberechtigten zu übermitteln.
-(3) Nach Bekanntgabe der Personalien der Zuschusswerber und -berechtigten durch den Fonds hat die Sozialversicherungsanstalt der gewerblichen Wirtschaft dem Fonds zum Zwecke der Feststellung des Bestehens eines Anspruches auf Zuschuss die personenbezogenen Daten gemäß Abs. 1 Z 3 zu übermitteln.
+(2) Der Fonds hat im Zusammenhang mit der Auszahlung der Zuschüsse der Sozialversicherungsanstalt der Selbständigen die personenbezogenen Daten gemäß Abs. 1 Z 1 und Z 6 sowie die Sozialversicherungsnummer des Zuschussberechtigten zu übermitteln.
+(3) Nach Bekanntgabe der Personalien der Zuschusswerber und -berechtigten durch den Fonds hat die Sozialversicherungsanstalt der Selbständigen dem Fonds zum Zwecke der Feststellung des Bestehens eines Anspruches auf Zuschuss die personenbezogenen Daten gemäß Abs. 1 Z 3 zu übermitteln.
 (4) Nach Bekanntgabe der Personalien der Zuschusswerber und -berechtigten und der Sozialversicherungsnummer durch den Fonds haben die Abgabenbehörden des Bundes zum Zwecke der Feststellung des Bestehens eines Anspruches auf Zuschuss die personenbezogenen Daten gemäß Abs. 1 Z 4 zu übermitteln.
 
 ## § 14
@@ -219,7 +219,7 @@ werden wie folgt bestellt:
 (2) Solange die Beiträge auf der Basis einer vorläufigen Beitragsgrundlage gemäß § 25a GSVG entrichtet werden, leistet der Fonds vorläufige Beitragszuschüsse.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40168060","since":"2014-01-01","amended_by":"BGBl. I Nr. 15/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40220745","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Anspruchsvoraussetzungen**
 § 17. (1) Voraussetzung für die Leistung von Beitragszuschüssen sind:
@@ -228,7 +228,7 @@ werden wie folgt bestellt:
 - 3. Vorliegen der Pflichtversicherung in der Pensionsversicherung gemäß § 2 Abs. 1 Z 4 GSVG auf Grund der Tätigkeit gemäß § 2 Abs. 1;
 - 4. die gesamten Einkünfte der Künstlerin/des Künstlers überschreiten im Kalenderjahr nicht das 65-fache des für dieses Kalenderjahr geltenden Betrages gemäß § 5 Abs. 2 Z 2
 ASVG.
-(2) Der Antrag auf Beitragszuschuss kann beim Fonds oder bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft gestellt werden.
+(2) Der Antrag auf Beitragszuschuss kann beim Fonds oder bei der Sozialversicherungsanstalt der Selbständigen gestellt werden.
 (3) Bei der Antragstellung sind die vom Fonds aufgelegten Formblätter zu verwenden. Im Antrag sind die voraussichtlichen Gesamteinkünfte und die Einkünfte aus der selbständigen künstlerischen Tätigkeit in den Kalenderjahren, für die ein Zuschuss beantragt wird, sowie die künstlerische Tätigkeit und die damit verbundenen voraussichtlichen Einnahmen darzustellen. Bei der erstmaligen Antragstellung ist außerdem die künstlerische Tätigkeit darzustellen und zu belegen. Der Fonds ist jederzeit berechtigt, von der Antragstellerin/vom Antragsteller die Vorlage von Unterlagen, die zur Feststellung des Bestehens eines Anspruches erforderlich sind, zu verlangen.
 (4) Der Fonds ist verpflichtet, bei Bekanntwerden von Anhaltspunkten für den Wegfall gemäß § 19 Abs. 3 der Zuschussberechtigung und regelmäßig stichprobenweise nach dem Zufallsprinzip, das Vorliegen der Zuschussvoraussetzungen bei den Zuschussberechtigten zu überprüfen.
 (5) In die Mindesteinkünfte oder Mindesteinnahmen gemäß Abs. 1 Z 2 sind einzurechnen:
@@ -263,42 +263,42 @@ ASVG.
 - 2. ansonsten nur für jene Zeiträume, in denen die Mindesteinkünfte (Mindesteinnahmen) gemäß § 17 Abs. 1 Z 2 nicht erreicht wurden oder die Obergrenze der Einkünfte (§ 17 Abs. 1 Z 4) überschritten wurde.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40151964","since":"2014-01-01","amended_by":"BGBl. I Nr. 92/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40220746","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Entscheidung über den Anspruch auf Beitragszuschuss**
 § 20. (1) Über das Vorliegen der Voraussetzungen gemäß § 2 Abs. 1 stellt der Fonds mit Bescheid das Bestehen des Anspruchs auf Beitragszuschuss dem Grunde nach fest. Auf das Verfahren ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, anzuwenden. Über Beschwerden gegen Bescheide des Fonds entscheidet das Bundesverwaltungsgericht.
 (2) Ist das Vorliegen einer der Voraussetzungen gemäß § 2 Abs. 1 strittig, hat der Geschäftsführer unverzüglich die zuständige Kurie zur Abgabe eines entsprechenden Gutachtens aufzufordern. Hat diese Kurie im Gutachten das Fehlen der Voraussetzungen festgestellt, so hat der Geschäftsführer auf schriftlich begründetes Verlangen des Antragstellers ein Gutachten der Berufungskurie einzuholen.
-(3) Der Bescheid gemäß Abs. 1 ist vom Fonds der Sozialversicherungsanstalt der gewerblichen Wirtschaft unverzüglich zu übermitteln.
+(3) Der Bescheid gemäß Abs. 1 ist vom Fonds der Sozialversicherungsanstalt der Selbständigen unverzüglich zu übermitteln.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40168063","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+<!-- {"label":"§ 21","id":"NOR40220747","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Auszahlung des Beitragszuschusses**
 § 21. (1) Ist der Anspruch auf Beitragszuschuss bescheidmäßig gemäß § 20 dem Grunde nach festgestellt, so wird der Zuschuss in der gemäß § 18 entsprechenden Höhe auf die Dauer der Ausübung der dem Feststellungsbescheid zugrunde liegenden künstlerischen Tätigkeit und des Vorliegens der übrigen Anspruchsvoraussetzungen ausbezahlt. Wurde rechtskräftig eine Rückzahlungsverpflichtung festgestellt und auf diese nicht verzichtet, so hat die Auszahlung erst zu erfolgen, nachdem die/der Anspruchsberechtigte unter Berücksichtigung einer allfälligen Ratenbewilligung oder Stundung der Rückzahlungsverpflichtung nachgekommen ist.
-(2) Der Fonds zahlt den Beitragszuschuss unmittelbar an die Sozialversicherungsanstalt der gewerblichen Wirtschaft aus. Soweit Beiträge zur Pflichtversicherung an andere gesetzliche Sozialversicherungsträger zu leisten sind, hat die Sozialversicherungsanstalt der Gewerblichen Wirtschaft gemäß § 18 Abs. 4 die entsprechenden Beitragszuschussteile an diese weiterzuleiten. Über die Zahlungsmodalitäten ist eine Vereinbarung mit dieser Anstalt zu treffen.
-(3) Die Sozialversicherungsanstalt der gewerblichen Wirtschaft hat der betreffenden Künstlerin/dem betreffenden Künstler die um den Beitragszuschuss verringerten Versicherungsbeiträge vorzuschreiben.
+(2) Der Fonds zahlt den Beitragszuschuss unmittelbar an die Sozialversicherungsanstalt der Selbständigen aus. Soweit Beiträge zur Pflichtversicherung an andere gesetzliche Sozialversicherungsträger zu leisten sind, hat die Sozialversicherungsanstalt der Selbständigen gemäß § 18 Abs. 4 die entsprechenden Beitragszuschussteile an diese weiterzuleiten. Über die Zahlungsmodalitäten ist eine Vereinbarung mit dieser Anstalt zu treffen.
+(3) Die Sozialversicherungsanstalt der Selbständigen hat der betreffenden Künstlerin/dem betreffenden Künstler die um den Beitragszuschuss verringerten Versicherungsbeiträge vorzuschreiben.
 (4) Der Zuschussberechtigte darf den Anspruch auf Beitragszuschuss rechtswirksam weder übertragen noch verpfänden.
 (5) Wurde die Obergrenze der Einkünfte (§ 17 Abs. 1 Z 4 in Verbindung mit Abs. 6) oder Untergrenze der Einkünfte oder Einnahmen aus künstlerischer Tätigkeit (§ 17 Abs. 1 Z 2 in Verbindung mit Abs. 5, 7 und 9) jeweils in fünf Kalenderjahren, für die der Zuschuss gewährt wurde, überschritten bzw. nicht erreicht, so ist der Zuschuss ab dem der Feststellung nächstfolgenden Kalenderjahr jeweils erst nach Nachweis der Einkünfte bzw. Einnahmen aus künstlerischer Tätigkeit (Untergrenze) bzw. der Gesamteinkünfte (Obergrenze) im Nachhinein für das betreffende Kalenderjahr zuzuerkennen. Die Kalenderjahre gemäß § 17 Abs. 8 sind einzurechnen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40168064","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+<!-- {"label":"§ 22","id":"NOR40220748","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Melde- und Mitwirkungspflichten der Zuschussberechtigten**
 § 22. (1) Personen, für die ein Zuschuss gemäß § 21 geleistet wird, haben alle Tatsachen, die für den Wegfall oder die Änderung des Anspruchs auf Zuschuss von Bedeutung sind, nach deren Eintritt unverzüglich dem Fonds zu melden.
 (2) Die Personen gemäß Abs. 1 haben dem Fonds auf Anfrage über alle Umstände, die für die Prüfung des weiteren Vorliegens der Anspruchsberechtigung auf Beitragszuschuss maßgeblich sind, längstens binnen einem Monat wahrheitsgemäß Auskunft zu erteilen. Sie haben innerhalb derselben Frist auf Verlangen des Fonds auch alle Belege und Aufzeichnungen, die für diese Umstände von Bedeutung sind, zur Einsicht vorzulegen. Insbesondere haben sie alle für die Feststellung und für die Bemessung der Beitragszuschüsse erforderlichen Nachweise über die Einkünfte sowie Einnahmen und, falls vorhanden, Steuerbescheide zur Einsicht vorzulegen.
 (3) Auf Antrag des Betroffenen kann die Frist gemäß Abs. 2 bei Vorliegen berücksichtigungswürdiger Gründe vom Fonds verlängert werden.
-(4) Wird den Melde- und Mitwirkungspflichten gemäß Abs. 1 und 2 nicht nachgekommen, erlischt der Anspruch auf Beitragszuschuss gemäß § 19 Abs. 3. Die Sozialversicherungsanstalt der gewerblichen Wirtschaft ist vom Fonds hievon unverzüglich in Kenntnis zu setzen.
+(4) Wird den Melde- und Mitwirkungspflichten gemäß Abs. 1 und 2 nicht nachgekommen, erlischt der Anspruch auf Beitragszuschuss gemäß § 19 Abs. 3. Die Sozialversicherungsanstalt der Selbständigen ist vom Fonds hievon unverzüglich in Kenntnis zu setzen.
 (5) Das Erlöschen des Anspruchs steht einer neuerlichen Antragstellung gemäß § 17 Abs. 1 Z 1 und Durchführung eines Verfahrens gemäß § 20 nicht entgegen.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40151965","since":"2014-01-01","amended_by":"BGBl. I Nr. 92/2013"} -->
+<!-- {"label":"§ 22a","id":"NOR40220749","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Meldung des Ruhens der selbständigen künstlerischen Erwerbstätigkeit**
 § 22a. (1) Nach dem GSVG pflichtversicherte Künstlerinnen/Künstler gemäß § 2 Abs. 1 können dem Fonds das Ruhen der selbständigen künstlerischen Erwerbstätigkeit melden, um die Ausnahme von der Pflichtversicherung gemäß § 4 Abs. 1 Z 9 GSVG zu bewirken. Die vom Fonds aufgelegten Formblätter sind zu verwenden.
 (2) Für Personen, die eine Meldung nach Abs. 1 erstattet haben und für die das Vorliegen der Voraussetzungen gemäß § 2 Abs. 1 nach § 20 Abs. 1 noch nicht festgestellt wurde, hat der Fonds mit Bescheid festzustellen, ob die Voraussetzungen gemäß § 2 Abs. 1 vorliegen. Die §§ 17 Abs. 3 vorletzter und letzter Satz sowie 20 Abs. 2 sind sinngemäß anzuwenden. Über Beschwerden gegen Bescheide des Fonds entscheidet das Bundesverwaltungsgericht.
-(3) Der Fonds übermittelt die Meldung des Ruhens der selbständigen künstlerischen Erwerbstätigkeit von Künsterinnen/Künstlern gemäß § 2 Abs. 1, die nach dem GSVG pflichtversichert sind, auf elektronischem Wege an die Sozialversicherungsanstalt der gewerblichen Wirtschaft.
+(3) Der Fonds übermittelt die Meldung des Ruhens der selbständigen künstlerischen Erwerbstätigkeit von Künsterinnen/Künstlern gemäß § 2 Abs. 1, die nach dem GSVG pflichtversichert sind, auf elektronischem Wege an die Sozialversicherungsanstalt der Selbständigen.
 (4) Das Ruhen wird mit Ablauf des Kalendermonats wirksam, für den die Einstellung der künstlerischen Tätigkeit gemeldet wird, wobei eine Rückwirkung vor den Meldezeitpunkt ausgeschlossen ist. Das Ruhen endet mit Ablauf des Tages vor der Wiederaufnahme der selbständigen künstlerischen Erwerbstätigkeit.
-(5) Die Künstlerin/der Künstler ist verpflichtet, dem Fonds die Wiederaufnahme der selbständigen künstlerischen Erwerbstätigkeit unverzüglich zu melden. Der Fonds übermittelt diese Meldung auf elektronischem Wege an die Sozialversicherungsanstalt der gewerblichen Wirtschaft.
+(5) Die Künstlerin/der Künstler ist verpflichtet, dem Fonds die Wiederaufnahme der selbständigen künstlerischen Erwerbstätigkeit unverzüglich zu melden. Der Fonds übermittelt diese Meldung auf elektronischem Wege an die Sozialversicherungsanstalt der Selbständigen.
 (6) Für volle Kalendermonate des Ruhens der selbständigen künstlerischen Erwerbstätigkeit besteht kein Anspruch auf Beitragszuschuss.
 
 ## § 23
@@ -320,12 +320,12 @@ ASVG.
 (8) Zur Eintreibung der Forderungen des Fonds auf Grund der Rückerstattungsbescheide ist dem Fonds die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1991, BGBl. Nr. 53).
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40014235","since":"2001-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40220750","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Mitwirkung der Sozialversicherungsträger**
-§ 24. (1) Die Sozialversicherungsanstalt der gewerblichen Wirtschaft ist zur Mitwirkung gemäß § 13 Abs. 3 verpflichtet und hat die betreffenden Daten auf maschinenlesbaren Datenträgern zu übermitteln.
-(2) Erfolgt eine Anmeldung bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft unter Hinweis auf die behauptete Künstlereigenschaft im Sinne des § 2, so hat die Sozialversicherungsanstalt den Fonds hievon zu verständigen und ihm die vorhandenen Unterlagen und Belege, die für die Beurteilung der Anspruchsvoraussetzung gemäß § 17 Abs. 1 nützlich sein könnten, vorzulegen. Darüber hinaus hat die Sozialversicherungsanstalt der gewerblichen Wirtschaft den Fonds zu unterstützen und auf Verlangen alle notwendigen Auskünfte zu erteilen beziehungsweise unaufgefordert jene Tatsachen oder sonstigen Umstände mitzuteilen, die für die Beurteilung der Anspruchsvoraussetzungen gemäß § 17 Abs. 1 maßgeblich sind.
-(3) Anträge auf Beitragszuschuss, die gemäß § 17 Abs. 2 bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft eingebracht wurden, sind von dieser mit den vorhandenen Unterlagen und Belegen gemäß Abs. 2 unverzüglich an den Fonds weiterzuleiten.
+§ 24. (1) Die Sozialversicherungsanstalt der Selbständigen ist zur Mitwirkung gemäß § 13 Abs. 3 verpflichtet und hat die betreffenden Daten auf maschinenlesbaren Datenträgern zu übermitteln.
+(2) Erfolgt eine Anmeldung bei der Sozialversicherungsanstalt der Selbständigen unter Hinweis auf die behauptete Künstlereigenschaft im Sinne des § 2, so hat die Sozialversicherungsanstalt den Fonds hievon zu verständigen und ihm die vorhandenen Unterlagen und Belege, die für die Beurteilung der Anspruchsvoraussetzung gemäß § 17 Abs. 1 nützlich sein könnten, vorzulegen. Darüber hinaus hat die Sozialversicherungsanstalt der Selbständigen den Fonds zu unterstützen und auf Verlangen alle notwendigen Auskünfte zu erteilen beziehungsweise unaufgefordert jene Tatsachen oder sonstigen Umstände mitzuteilen, die für die Beurteilung der Anspruchsvoraussetzungen gemäß § 17 Abs. 1 maßgeblich sind.
+(3) Anträge auf Beitragszuschuss, die gemäß § 17 Abs. 2 bei der Sozialversicherungsanstalt der Selbständigen eingebracht wurden, sind von dieser mit den vorhandenen Unterlagen und Belegen gemäß Abs. 2 unverzüglich an den Fonds weiterzuleiten.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40014236","since":"2001-01-01"} -->
