@@ -41,6 +41,12 @@ language_status: "official"
 - 13. als G-TelG 2012 das Gesundheits-Telematikgesetz 2012 (G-TelG 2012), BGBl. I Nr. 111/2012.
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes bestimmt wird, in der jeweils geltenden Fassung anzuwenden.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40264501","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+
+**Sozialversicherungsanstalt der Selbständigen (SVS)**
+§ 3. Die Sozialversicherungsanstalt der Selbständigen ist für das ganze Bundesgebiet Träger der Kranken- und Pensionsversicherung nach dem GSVG, der Kranken-, Unfall- und Pensionsversicherung nach dem BSVG und dem FSVG sowie der Unfallversicherung nach § 28 Z 2 ASVG. Sitz der Sozialversicherungsanstalt der Selbständigen ist in Wien.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40210634","since":"2020-01-01"} -->
 
@@ -412,6 +418,12 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 - 3. der beschlussgegenständliche Bestandvertrag einen Kündigungsverzicht von mehr als zehn Jahren vorsieht.
 (5) Beschlüsse des Verwaltungsrates über Angelegenheiten nach dem Abs. 2 und 4 sind binnen einem Monat nach Beschlussfassung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz anzuzeigen.
 
+## § 35
+<!-- {"label":"§ 35","id":"NOR40264507","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+
+**Genehmigung der Beteiligung an fremden Einrichtungen**
+§ 35. Beschlüsse des Verwaltungsrates über eine Beteiligung an fremden Einrichtungen nach § 6 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse über Finanzierungs- und Betreibermodelle im Sinne des § 7 Abs. 2 sowie für die Gründung von Tochtergesellschaften bzw. die Beteiligung an weiteren Vereinen und Gesellschaften im Rahmen solcher Finanzierungs- und Betreibermodelle.
+
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40210667","since":"2020-01-01"} -->
 
@@ -577,6 +589,29 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 <!-- {"label":"§ 52","id":"NOR40264510","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **ABSCHNITT II**
-**Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 100/2018**
+**Schlussbestimmungen**
 **Vollziehung**
 § 52. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR40264556","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+
+**In-Kraft-Treten**
+§ 53. (1) Dieses Bundesgesetz tritt, soweit im Folgenden nichts anderes bestimmt wird, mit 1. Jänner 2020 in Kraft.
+(2) Der Abschnitt I des Dritten Teiles samt Überschrift sowie § 52 treten mit 1. Jänner 2019 in Kraft.
+(3) Mit 31. Dezember 2019 endet die laufende Funktionsperiode der Verwaltungskörper der Sozialversicherungsanstalt der gewerblichen Wirtschaft und der Sozialversicherungsanstalt der Bauern.
+(3a) § 17 Abs. 6 Z 5 ist auf Personen, die vor dem 1. Jänner 2022 als Versicherungsvertreter/innen in einen nach diesem Bundesgesetz einzurichtenden Verwaltungskörper entsendet werden, so anzuwenden, dass der Nachweis der fachlichen Eignung bis längstens zum Ablauf des 31. Dezember 2021 bei sonstiger Enthebung nach § 20 Abs. 1 Z 5 zu erbringen ist.
+(4) Die Sozialversicherungsanstalt der Selbständigen hat bis längstens 31. Dezember 2020 eine Satzung und eine Krankenordnung zu erlassen, die an die Stelle der von der Sozialversicherungsanstalt der gewerblichen Wirtschaft und der Sozialversicherungsanstalt der Bauern erlassenen Satzungen bzw. Krankenordnungen treten. Bis zur Erlassung dieser Satzung (Krankenordnung) gelten die Satzungen (Krankenordnungen) der Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. der Sozialversicherungsanstalt der Bauern weiter.
+(5) Die Sozialversicherungsanstalt der Selbständigen ist ab 1. Jänner 2020 für das Melde-, Versicherungs- und Beitragsrecht sowie das Leistungsrecht der in der Unfallversicherung nach § 8 Abs. 1 Z 3, sofern die Sozialversicherungsanstalt der Selbständigen nach § 28 Z 2 ASVG sachlich zuständig ist, § 19 Abs. 1 Z 1 und 2 sowie § 20 Abs. 1 ASVG versicherten selbstständig Erwerbstätigen zuständig und übernimmt ab diesem Zeitpunkt den einschlägigen Rentenstock von der bislang zuständigen Allgemeinen Unfallversicherungsanstalt. Die Sozialversicherungsanstalt der gewerblichen Wirtschaft, die Sozialversicherungsanstalt der Bauern und die Allgemeine Unfallversicherungsanstalt sind zwecks Zusammenführung bzw. Überführung der Unfallversicherung zur wechselseitigen Verarbeitung von Versicherten- und Vertragspartnerstammdaten, der leistungs-, beitrags- und versicherungsrechtlichen Daten im Sinne des Art. 4 Z 2 DSGVO im automationsunterstützten Datenverkehr ermächtigt und verpflichtet.
+(6) Zum 1. Jänner 2020 noch nicht rechtskräftig abgeschlossene Verfahren aus Anlass eines vermeintlichen Arbeitsunfalles oder einer vermeintlichen Berufskrankheit eines zum Zeitpunkt des mutmaßlichen Eintritts des Versicherungsfalles in der Unfallversicherung pflichtversicherten selbstständig Erwerbstätigen fallen mit 1. Jänner 2020 ausnahmslos in die Zuständigkeit der Sozialversicherungsanstalt der Selbständigen.
+(7) Ein gemeinsamer Rechnungskreis ist von der Hauptversammlung der Sozialversicherungsanstalt der Selbständigen dann zu beschließen, wenn die beitrags- und leistungsrechtlichen Voraussetzungen dafür geschaffen wurden. Das Vorliegen der Voraussetzung ist von der Hauptversammlung zu beurteilen. In diesem Beschluss ist der Zeitpunkt der Zusammenführung der Rechnungskreise ausdrücklich festzulegen. Bis zu diesem Zeitpunkt sind die Rechnungskreise getrennt nach:
+- 1. Personen, die dem GSVG und FSVG oder
+- 2. Personen, die dem BSVG
+unterliegen, zu führen.
+(8) Der Unterstützungsfonds ist getrennt nach zwei Rechnungskreisen zu führen für:
+- 1. Versicherte nach dem GSVG und FSVG sowie
+- 2. Versicherte nach dem BSVG.
+Ein gemeinsamer Rechnungskreis ist von der Hauptversammlung der Sozialversicherungsanstalt der Selbständigen erst dann zu beschließen, wenn die beitrags- und leistungsrechtlichen Voraussetzungen dafür geschaffen wurden. In diesem Beschluss ist der Zeitpunkt der Zusammenführung der Rechnungskreise ausdrücklich festzulegen.
+(9) Ziel ist es, das Beitrags- und Leistungsrecht innerhalb der Versicherungsanstalt zu vereinheitlichen. Die Versicherungsanstalt hat der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz und dem Bundesminister für Finanzen halbjährlich, beginnend ab 30. Juni 2020, über den Fortgang der Beitrags- und Leistungsvereinheitlichung zu berichten.
+(10) Für Bedienstete der Sozialversicherungsanstalt der gewerblichen Wirtschaft und der Sozialversicherungsanstalt der Bauern, die am 31. Dezember 2019 mit einer Funktion nach § 230 Abs. 3a GSVG (§ 218 Abs. 3a BSVG) in der am 31. Dezember 2019 geltenden Fassung betraut sind, finden hinsichtlich der Entgeltbedingungen abweichend von § 230 Abs. 3b GSVG (§ 218 Abs. 3b BSVG) in der am 31. Dezember 2019 geltenden Fassung die Regelungen des § 36 Abs. 3 DO. A bzw. des § 36 Abs. 2 DO. B sinngemäß Anwendung. Diese Bediensteten dürfen jedoch auch vor Ablauf der Befristung im Rahmen der Organisationsreform mit einem Dienstposten des bereichsleitenden Dienstes oder eines anderen gehobenen Aufgabenfeldes betraut werden.
+(11) Sozialversicherungsbedienstete, die sich am 31. Dezember 2018 in einem aufrechten Dienstverhältnis befanden, dürfen dienstgeberseitig nicht aus dem Grund der Organisationsänderungen durch das Bundesgesetz BGBl. I Nr. 100/2018 gekündigt werden.“
