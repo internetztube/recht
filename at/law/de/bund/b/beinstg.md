@@ -728,52 +728,6 @@ Die in Frage kommenden Datenarten sind:
 § 24. (1) Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
-## Art. 2 § 24a
-<!-- {"label":"Art. 2 § 24a","id":"NOR40066798","since":"2006-01-01"} -->
-
-**Grundsatzbestimmungen für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwirtschaft – Geltungsbereich**
-§ 24a. Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwirtschaft werden gemäß Art. 12 Abs. 1 Z 6 B VG die in §§ 24b bis 24f folgenden Grundsätze aufgestellt. Die Bestimmungen der §§ 24b bis 24f gelten für Dienstverhältnisse der land- und forstwirtschaftlichen Arbeiter im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287.
-
-## Art. 2 § 24b
-<!-- {"label":"Art. 2 § 24b","id":"NOR40066799","since":"2006-01-01"} -->
-
-**Diskriminierungsverbot**
-§ 24b. Auf Grund einer Behinderung darf im Zusammenhang mit einem Dienstverhältnis niemand unmittelbar oder mittelbar diskriminiert werden, insbesondere nicht
-- 1. bei der Begründung des Dienstverhältnisses,
-- 2. bei der Festsetzung des Entgelts,
-- 3. bei der Gewährung freiwilliger Sozialleistungen, die kein Entgelt darstellen,
-- 4. bei Maßnahmen der Aus- und Weiterbildung und Umschulung,
-- 5. beim beruflichen Aufstieg, insbesondere bei Beförderungen,
-- 6. bei den sonstigen Arbeitsbedingungen,
-- 7. bei der Beendigung des Dienstverhältnisses.
-
-## Art. 2 § 24c
-<!-- {"label":"Art. 2 § 24c","id":"NOR40066800","since":"2006-01-01"} -->
-
-**Begriffsbestimmungen**
-§ 24c. Für die Beurteilung des Vorliegens einer Behinderung im Sinne des Diskriminierungsverbots und des Vorliegens einer Diskriminierung sind die §§ 3, 7b Abs. 4 und 5, 7c und 7d heranzuziehen.
-
-## Art. 2 § 24d
-<!-- {"label":"Art. 2 § 24d","id":"NOR40066801","since":"2006-01-01"} -->
-
-**Entlohnungskriterien**
-§ 24d. Betriebliche Einstufungsregelungen und Normen der kollektiven Rechtsgestaltung dürfen bei der Regelung der Entlohnungskriterien keine Kriterien vorschreiben, die zu einer Diskriminierung wegen einer Behinderung führen.
-
-## Art. 2 § 24e
-<!-- {"label":"Art. 2 § 24e","id":"NOR40066802","since":"2006-01-01"} -->
-
-**Rechtsfolgen der Diskriminierung**
-§ 24e. (1) Wirksame, verhältnismäßige und abschreckende Rechtsfolgen für die Verletzung des Diskriminierungsverbots sind vorzusehen.
-(2) Für Personen, die als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots benachteiligt werden, sind angemessene Schutzbestimmungen vorzusehen.
-(3) Im gerichtlichen Verfahren sind Regelungen über die Beweislast zugunsten diskriminierter Personen vorzusehen.
-(4) Bei Vorliegen mehrerer Diskriminierungsgründe in Bezug auf einen Sachverhalt (Mehrfachdiskriminierung) ist zu gewährleisten, dass über den Anspruch wegen Diskriminierung in einem einzigen Verfahren entschieden wird.
-
-## Art. 2 § 24f
-<!-- {"label":"Art. 2 § 24f","id":"NOR40066803","since":"2006-01-01"} -->
-
-**Außergerichtliche Streitbeilegung**
-§ 24f. Regelungen über außergerichtliche Streitbeilegung, insbesondere unter Einsatz von Mediation, sind vorzusehen.
-
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161586","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
