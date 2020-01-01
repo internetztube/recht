@@ -911,17 +911,17 @@ beschränkt werden.
 (7) Soweit in diesem Bundesgesetz auf Ärzte, Ärzte für Allgemeinmedizin, approbierte Ärzte oder Fachärzte abgestellt wird, sind die jeweiligen Bestimmungen auf Gruppenpraxen gegebenenfalls anzuwenden.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR40120374","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 52b","id":"NOR40215271","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Gründung von Gruppenpraxen**
 § 52b. (1) Die Gründung einer Gruppenpraxis setzt die
 - 1. Eintragung in das Firmenbuch,
 - 2. Zulassung durch den Landeshauptmann gemäß § 52c, sofern nicht
-  - a) jeder Gesellschafter bereits einen Einzelvertrag mit der örtlich zuständigen Gebietskrankenkasse hat oder die zu gründende Gruppenpraxis bereits im Stellenplan vorgesehen ist und die Voraussetzungen des Abs. 2 einschließlich der nachweislichen Befassung der Landesgesundheitsplattform im Rahmen eines Ausschusses vorliegen oder
+  - a) jeder Gesellschafter bereits einen Einzelvertrag mit der Österreichischen Gesundheitskasse hat oder die zu gründende Gruppenpraxis bereits im Stellenplan vorgesehen ist und die Voraussetzungen des Abs. 2 einschließlich der nachweislichen Befassung der Landesgesundheitsplattform im Rahmen eines Ausschusses vorliegen oder
   - b) die Gruppenpraxis ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen zu erbringen beabsichtigt, sowie
 - 3. Eintragung in die Ärzteliste
 voraus.
-(2) Die Gründung einer Gruppenpraxis gemäß Abs. 1 Z 2 lit. a hat nach Maßgabe des jeweiligen Regionalen Strukturplans Gesundheit (RSG) zu erfolgen und bedarf einer schriftlichen Anzeige an den zuständigen Landeshauptmann über eine wechselseitige schriftliche Zusage zwischen der Gesellschaft oder Vorgesellschaft und der örtlich zuständigen Gebietskrankenkasse über einen unter Bedachtnahme auf den jeweiligen RSG abzuschließenden Gruppenpraxis-Einzelvertrag (§ 342a ASVG in Verbindung mit § 342 ASVG) hinsichtlich des Leistungsangebots (Leistungsvolumen einschließlich Personalausstattung, Leistungsspektrum und Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie erforderlichenfalls Bereitschaftszeiten). Mit der Anzeige hat der Landeshauptmann unverzüglich die jeweilige Landesgesundheitsplattform im Rahmen eines Ausschusses zu befassen. Die Gründung einer Gruppenpraxis, die im Stellenplan bereits vorgesehen ist, deren Gesellschafter aber nicht bereits über einen Einzelvertrag mit der örtlich zuständigen Gebietskrankenkasse verfügen (Abs. 1 Z 2 lit. a zweiter Satzteil), ist überdies der gesetzlichen Interessenvertretung privater Krankenanstalten des betreffenden Bundeslandes anzuzeigen.
+(2) Die Gründung einer Gruppenpraxis gemäß Abs. 1 Z 2 lit. a hat nach Maßgabe des jeweiligen Regionalen Strukturplans Gesundheit (RSG) zu erfolgen und bedarf einer schriftlichen Anzeige an den zuständigen Landeshauptmann über eine wechselseitige schriftliche Zusage zwischen der Gesellschaft oder Vorgesellschaft und der Österreichischen Gesundheitskasse über einen unter Bedachtnahme auf den jeweiligen RSG abzuschließenden Gruppenpraxis-Einzelvertrag (§ 342a ASVG in Verbindung mit § 342 ASVG) hinsichtlich des Leistungsangebots (Leistungsvolumen einschließlich Personalausstattung, Leistungsspektrum und Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie erforderlichenfalls Bereitschaftszeiten). Mit der Anzeige hat der Landeshauptmann unverzüglich die jeweilige Landesgesundheitsplattform im Rahmen eines Ausschusses zu befassen. Die Gründung einer Gruppenpraxis, die im Stellenplan bereits vorgesehen ist, deren Gesellschafter aber nicht bereits über einen Einzelvertrag mit der Österreichischen Gesundheitskasse verfügen (Abs. 1 Z 2 lit. a zweiter Satzteil), ist überdies der gesetzlichen Interessenvertretung privater Krankenanstalten des betreffenden Bundeslandes anzuzeigen.
 (3) Die Gruppenpraxis darf ihre ärztliche Tätigkeit nur nach Eintragung in die Ärzteliste, die gegebenenfalls erst nach Zulassung gemäß § 52c oder Befassung der Landesgesundheitsplattform im Rahmen eines Ausschusses gemäß Abs. 2 letzter Satz erfolgen darf, aufnehmen.
 (4) Wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. b sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt, sind diesbezüglich geschlossene Behandlungsverträge hinsichtlich des Honorars nichtig, worüber der Patient vor Inanspruchnahme der Leistung nachweislich aufzuklären ist. Gleiches gilt, wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. a oder eine gemäß § 52c zugelassene Gruppenpraxis über das zugelassene Leistungsangebot hinaus sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt.
 
@@ -1177,7 +1177,7 @@ unverzüglich bekanntzugeben, soweit Ärztinnen/Ärzte hievon betroffen sind. Gl
 - 9. Rechnungsabschluss.
 
 ## § 66b
-<!-- {"label":"§ 66b","id":"NOR40203541","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 66b","id":"NOR40215272","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verarbeitung personenbezogener Daten**
 § 66b. (1) Die Ärztekammern sind unter Einhaltung der Datenschutz-Grundverordnung und des DSG zur
@@ -1186,7 +1186,7 @@ unverzüglich bekanntzugeben, soweit Ärztinnen/Ärzte hievon betroffen sind. Gl
 ermächtigt.
 (2) Unbeschadet des Abs. 1 sind die Ärztekammern berechtigt, personenbezogene Daten in folgendem Umfang zu übermitteln:
 - 1. an Sozialversicherungsträger, Krankenfürsorgeanstalten und Dienstgeber von angestellten Ärzten die für die Durchführung der Einbehalte der Wohlfahrtsfondsbeiträge und Kammerumlagen vom Monatsbezug notwendigen Daten,
-- 2. an die Sozialversicherungsanstalt der gewerblichen Wirtschaft die in der Ärzteliste aufscheinenden Daten der Ärzte einschließlich der Änderungen und relevanten Angaben über Tätigkeiten und Einkünfte zur Durchführung der Sozialversicherung.
+- 2. an die Sozialversicherungsanstalt der Selbständigen die in der Ärzteliste aufscheinenden Daten der Ärzte einschließlich der Änderungen und relevanten Angaben über Tätigkeiten und Einkünfte zur Durchführung der Sozialversicherung.
 (3) Die Weitergabe von Daten durch Empfänger gemäß Abs. 2 ist untersagt.
 (4) Die Ärztekammern dürfen ihren Kammerangehörigen Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an ihre Kammerangehörigen, die der Erfüllung der gesetzlichen Aufgaben der Ärztekammern dienen, bedürfen keiner Einwilligung der Empfänger gemäß § 107 Telekommunikationsgesetz 2003 (TKG 2003), BGBl. I Nr. 70/2003.
 
@@ -1239,7 +1239,7 @@ Eine Verlegung des Dienstortes gemäß Z 1 liegt nicht vor, wenn der Arzt auf Gr
 (6) Jeder ordentliche Kammerangehörige ist berechtigt, im Wege seiner Landesärztekammer Einsicht in die von der Österreichischen Ärztekammer erlassene Satzung, Geschäftsordnung und Umlagen- und Beitragsordnung sowie in den von der Österreichischen Ärztekammer beschlossenen Jahresvoranschlag und Rechnungsabschluss zu nehmen oder gegen Kostenersatz Kopien zu erhalten.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40190745","since":"2018-07-01","amended_by":"BGBl. I Nr. 25/2017"} -->
+<!-- {"label":"§ 71","id":"NOR40215273","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Kurien**
 § 71. (1) In den Ärztekammern sind eingerichtet:
@@ -1254,8 +1254,8 @@ Eine Verlegung des Dienstortes gemäß Z 1 liegt nicht vor, wenn der Arzt auf Gr
 - 3. Ärzte gemäß Abs. 3 Z 4, die keine Erklärung gemäß Abs. 4 dritter Satz abgegeben haben.
 (3) Der Kurie der niedergelassenen Ärzte gehören an:
 - 1. ausschließlich freiberuflich tätige Ärzte sowohl einschließlich Gesellschafter von Gruppenpraxen als auch einschließlich Wohnsitzärzte,
-- 2. Vertragsärzte, ausgenommen Ärzte mit Leitungsfunktion in einer Krankenanstalt, einer Gebietskrankenkasse, unabhängig davon, ob sie ihren Beruf auch im Rahmen eines Dienstverhältnisses ausüben,
-- 3. Vertragsärzte, ausgenommen Ärzte mit Leitungsfunktion in einer Krankenanstalt, von zumindest zwei gesetzlichen Krankenversicherungsträgern, jedoch keiner Gebietskrankenkasse, unabhängig davon, ob sie ihren Beruf auch im Rahmen eines Dienstverhältnisses ausüben, sofern keine Erklärung gemäß Abs. 4 zweiter Satz vorliegt,
+- 2. Vertragsärzte, ausgenommen Ärzte mit Leitungsfunktion in einer Krankenanstalt, der Österreichischen Gesundheitskasse, unabhängig davon, ob sie ihren Beruf auch im Rahmen eines Dienstverhältnisses ausüben,
+- 3. Vertragsärzte, ausgenommen Ärzte mit Leitungsfunktion in einer Krankenanstalt, von zumindest zwei gesetzlichen Krankenversicherungsträgern, jedoch nicht der Österreichischen Gesundheitskasse, unabhängig davon, ob sie ihren Beruf auch im Rahmen eines Dienstverhältnisses ausüben, sofern keine Erklärung gemäß Abs. 4 zweiter Satz vorliegt,
 - 4. Ärzte, ausgenommen Ärzte mit Leitungsfunktion in einer Krankenanstalt, die sonst freiberuflich mit Berufssitz tätig sind und ihren Beruf auch im Rahmen eines Dienstverhältnisses ausüben, sofern eine Erklärung gemäß Abs. 4 dritter Satz vorliegt, sowie
 - 5. Ärzte, die eine Erklärung gemäß Abs. 4 erster Satz abgegeben haben.
 (4) Ein Arzt gemäß Abs. 2 Z 1 lit. c ist an Stelle der Kurie der angestellten Ärzte der Kurie der niedergelassenen Ärzte zuzuordnen, sofern er auch Vertragsarzt eines gesetzlichen Krankenversicherungsträgers oder einer Krankenfürsorgeeinrichtung ist und sofern er bei Eintragung in die Ärzteliste oder bis zum Ablauf der zwölften Stunde des siebenten Tages vor dem Tag der Wahlanordnung eine schriftliche Erklärung bei der zuständigen Ärztekammer hinterlegt hat, wonach er der Kurie der niedergelassenen Ärzte angehören will. Ein Arzt gemäß Abs. 3 Z 3 ist an Stelle der Kurie der niedergelassenen Ärzte der Kurie der angestellten Ärzte zuzuordnen, sofern er bei Eintragung in die Ärzteliste oder bis zum Ablauf der zwölften Stunde des siebenten Tages vor dem Tag der Wahlanordnung eine schriftliche Erklärung bei der zuständigen Ärztekammer hinterlegt hat, wonach er der Kurie der angestellten Ärzte angehören will. Ein Arzt gemäß Abs. 3 Z 4 ist an Stelle der Kurie der angestellten Ärzte der Kurie der niedergelassenen Ärzte zuzuordnen, sofern er bei Eintragung in die Ärzteliste oder bis zum Ablauf der zwölften Stunde des siebenten Tages vor dem Tag der Wahlanordnung eine schriftliche Erklärung bei der zuständigen Ärztekammer hinterlegt hat, wonach er der Kurie der niedergelassenen Ärzte angehören will.
@@ -2095,7 +2095,7 @@ Bei der Aufgabenerfüllung kann sich die Österreichische Ärztekammer hilfsweis
 - 13. Notärztinnen/Notärzte-Verordnung (§ 40b).
 
 ## § 117d
-<!-- {"label":"§ 117d","id":"NOR40203542","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 117d","id":"NOR40215274","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verarbeitung personenbezogener Daten**
 § 117d. (1) Die Österreichische Ärztekammer ist unter Einhaltung der Datenschutz-Grundverordnung und des DSG zur
@@ -2104,7 +2104,7 @@ Bei der Aufgabenerfüllung kann sich die Österreichische Ärztekammer hilfsweis
 ermächtigt.
 (2) Unbeschadet des Abs. 1 ist die Österreichische Ärztekammer berechtigt, personenbezogene Daten in folgendem Umfang zu übermitteln:
 - 1. an Sozialversicherungsträger, Krankenfürsorgeanstalten und Dienstgeber von angestellten Ärzten die für die Durchführung der Einbehalte der Wohlfahrtsfondsbeiträge und Kammerumlagen vom Monatsbezug notwendigen Daten,
-- 2. an die Sozialversicherungsanstalt der gewerblichen Wirtschaft die in der Ärzteliste aufscheinenden Daten der Ärzte einschließlich der Änderungen und relevanten Angaben über Tätigkeiten und Einkünfte zur Durchführung der Sozialversicherung.
+- 2. an die Sozialversicherungsanstalt der Selbständigen die in der Ärzteliste aufscheinenden Daten der Ärzte einschließlich der Änderungen und relevanten Angaben über Tätigkeiten und Einkünfte zur Durchführung der Sozialversicherung.
 (3) Die Weitergabe von Daten durch Empfänger gemäß Abs. 2 ist untersagt.
 (4) Die Österreichische Ärztekammer darf ihren Kammerangehörigen und den Kammerangehörigen der Ärztekammern in den Bundesländern Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an diesen Personenkreis, die der Erfüllung der gesetzlichen Aufgaben der Österreichischen Ärztekammer dienen, bedürfen keiner Einwilligung der Empfänger gemäß § 107 TKG 2003.
 (5) Bei Datenanwendungen durch die Österreichische Ärztekammer und die Ärztekammern in den Bundesländern ist § 31 Abs. 11 letzter Satz ASVG sinngemäß anzuwenden.
@@ -2131,7 +2131,7 @@ ermächtigt.
 § 118a. Die Österreichische Ärztekammer hat eine Gesellschaft für Qualitätssicherung zu errichten, die in der Rechtsform einer Gesellschaft mit beschränkter Haftung nach dem Gesetz vom 6. März 1906 über Gesellschaften mit beschränlter Haftung (GmbH-Gesetz – GmbHG), RGBl. Nr. 58/1906, zu führen ist. Der Präsident und der Finanzreferent der Österreichischen Ärztekammer haben in der Generalversammlung der Österreichischen Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin GmbH (ÖQMed) die Österreichische Ärztekammer als Alleingesellschafter zu vertreten. Die Generalversammlung hat keine inhaltlichen Kompetenzen im Bereich der Qualitätssicherung. Der Geschäftsführung, die aus einem Geschäftsführer zu bestehen hat und von der Generalversammlung zu bestellen ist, obliegt auch die rechtsgeschäftliche Vertretung der ÖQMed. Die Geschäftsführung hat in allen Organen der ÖQMed Sitz- und Antragsrecht, jedoch kein Stimmrecht.
 
 ## § 118b
-<!-- {"label":"§ 118b","id":"NOR40165470","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 118b","id":"NOR40215275","since":"2020-01-01"} -->
 
 **Wissenschaftlicher Beirat**
 § 118b. (1) Die ÖQMed hat neben den nach dem GmbHG verpflichtend vorzusehenden Organen auch einen Wissenschaftlichen Beirat einzurichten. Der Wissenschaftliche Beirat hat die Organe der ÖQMed und der Österreichischen Ärztekammer in der Wahrnehmung ihrer gesetzlichen Aufgaben in der Qualitätssicherung zu beraten. Der Wissenschaftliche Beirat hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben sicherstellt.
@@ -2139,7 +2139,7 @@ ermächtigt.
 - 1. einem Vertreter der Gesundheit Österreich GmbH, der den Vorsitz führt, und einem weiteren Vertreter der Gesundheit Österreich GmbH,
 - 2. zwei Vertretern des Bundesministers für Gesundheit,
 - 3. einem von der Verbindungsstelle der Bundesländer bestellten Vertreter der Bundesländer,
-- 4. zwei Vertretern des Hauptverbandes der österreichischen Sozialversicherungsträger,
+- 4. zwei Vertretern des Dachverbandes der Sozialversicherungsträger,
 - 5. einem vom Bundesminister für Gesundheit bestellten Experten, der über Erfahrung auf dem Gebiet der Wahrnehmung von Patienteninteressen verfügt,
 - 6. einem Vertreter der Bundessektion Ärzte für Allgemeinmedizin,
 - 7. einem Vertreter der Bundessektion Fachärzte,
@@ -2173,7 +2173,7 @@ für eine Geltungsdauer von fünf Jahren zu regeln.
 (3) Die Österreichische Ärztekammer hat die Inhalte der Verordnung im Sinne des § 49 laufend weiter zu entwickeln und die Verordnung erforderlichenfalls auch vor Ablauf der fünfjährigen Geltungsdauer anzupassen.
 
 ## § 118d
-<!-- {"label":"§ 118d","id":"NOR40190750","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
+<!-- {"label":"§ 118d","id":"NOR40215276","since":"2020-01-01"} -->
 
 **Evaluierungsbeirat**
 § 118d. (1) Die ÖQMed hat neben den nach dem GmbHG verpflichtend vorzusehenden Organen auch einen Evaluierungsbeirat einzurichten Der Evaluierungsbeirat hat auf der Grundlage der Verordnung zur Qualitätssicherung der ärztlichen Verordnung gemäß § 118c die Organe der ÖQMed bei der Planung, Durchführung und praxisgerechten Umsetzung der Evaluierung und Kontrolle, gegebenenfalls auch bei der Beurteilung individueller Evaluierungsergebnisse, zu unterstützen. Der Evaluierungsbeirat hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben sicherstellt.
@@ -2185,12 +2185,12 @@ für eine Geltungsdauer von fünf Jahren zu regeln.
 - 2. je einem Vertreter der Ärztekammern in den Bundesländern,
 - 3. einem Vertreter des Bundesministers für Gesundheit,
 - 4. einem von der Verbindungsstelle der Bundesländer bestellten Vertreter der Bundesländer,
-- 5. einem Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger,
-- 6. je einem Vertreter der Gebietskrankenkassen,
-- 7. einem Vertreter der Sozialversicherungsanstalt der Bauern,
-- 8. einem Vertreter der Sozialversicherungsanstalt der gewerblichen Wirtschaft,
-- 9. einem Vertreter der Versicherungsanstalt für Eisenbahnen und Bergbau,
-- 10. einem Vertreter der Versicherungsanstalt öffentlich Bediensteter,
+- 5. einem Vertreter des Dachverbandes der Sozialversicherungsträger,
+- 6. je einem Vertreter der Österreichischen Gesundheitskasse,
+- 7. einem Vertreter der Sozialversicherungsanstalt der Selbständigen,
+- 8. einem Vertreter der Sozialversicherungsanstalt der Selbständigen,
+- 9. einem Vertreter der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau,
+- 10. einem Vertreter der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau,
 - 11. einem Vertreter der Gesundheit Österreich GmbH,
 - 12. einem vom Bundesminister für Gesundheit bestellten Experten, der über Erfahrung auf dem Gebiet der Wahrnehmung von Patienteninteressen verfügt,
 - 13. einem Vertreter der Bundesarbeitskammer sowie
@@ -2201,7 +2201,7 @@ die, sofern nicht anderes bestimmt wird, von der betreffenden Einrichtung entsan
 - 1. einem Vertreter der Österreichischen Ärztekammer, der den Vorsitz führt,
 - 2. einem Vertreter der Ärztekammer des betreffenden Bundeslandes,
 - 3. einem Vertreter des Bundesministers für Gesundheit,
-- 4. einem Vertreter der betreffenden Gebietskrankenkasse,
+- 4. einem Vertreter der betreffenden Österreichischen Gesundheitskasse,
 - 5. einem gemeinsamen Vertreter der im Abs. 5 Z 7 bis 10 genannten Versicherungsträger,
 - 6. einem Vertreter der Gesundheit Österreich GmbH,
 - 7. einem vom Bundesminister für Gesundheit bestellten Experten, der über Erfahrung auf dem Gebiet der Wahrnehmung von Patienteninteressen verfügt,
@@ -2214,14 +2214,14 @@ die, sofern nicht anderes bestimmt wird, von der betreffenden Einrichtung entsan
 (11) Die Kosten für die Teilnahme der Mitglieder des Plenums und der Evaluierungsausschüsse haben die entsendenden Einrichtungen zu tragen.
 
 ## § 118e
-<!-- {"label":"§ 118e","id":"NOR40120388","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 118e","id":"NOR40215277","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verfahrensgrundsätze zur Evaluierung und Kontrolle**
 § 118e. (1) Sofern in der Verordnung gemäß § 118c kein kürzeres Intervall bestimmt wird, hat die ÖQMed zumindest alle fünf Jahre und darüber hinaus im Anlassfall unter Einbindung des Evaluierungsbeirats eine Evaluierung der niedergelassenen Ärzte einschließlich Gruppenpraxen mittels fachspezifischer Evaluierungsbögen unter Nutzung der elektronischen Datenübertragung nach Maßgabe der technischen Ausstattung (Selbstevaluierung gemäß § 49 Abs. 2a) durchzuführen. Die ÖQMed hat die Ergebnisse der Selbstevaluierung stichprobenartig durch Besuche der Ordinationsstätten sowie Sitze und Standorte von Gruppenpraxen zu überprüfen. Unabhängig von den durch Selbstevaluierung initiierten Besuchen der Ordinationsstätten sowie Sitze und Standorte von Gruppenpraxen hat die ÖQMed solche Besuche auch aufgrund begründeter Anregungen
 - 1. der Österreichischen Ärztekammer,
 - 2. der Ärztekammern in den Bundesländern,
 - 3. der Sozialversicherungsträger,
-- 4. des Hauptverbandes der österreichischen Sozialversicherungsträger,
+- 4. des Dachverbandes der Sozialversicherungsträger,
 - 5. der Vertreter von Patienteninteressen sowie
 - 6. der Behörden
 durchzuführen (spezifische Evaluierung). Zur Teilnahme am Besuch von Ordinationsstätten sowie Sitze und Standorte von Gruppenpraxen ist auch ein Vertreter von Patienteninteressen berechtigt.

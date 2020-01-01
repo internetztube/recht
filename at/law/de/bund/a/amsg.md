@@ -454,11 +454,11 @@ In seinen Aufgabenbereich fallen folgende Angelegenheiten:
 (11) Die auf Grundlage der Abs. 1 bis 10, des § 69 AlVG sowie der §§ 27 und 27a AuslBG vorzunehmenden Datenverarbeitungen erfüllen die Voraussetzungen des Art. 35 Abs. 10 DSGVO für den Entfall der Datenschutz-Folgenabschätzung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12112682","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 26","id":"NOR40210598","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Rechtshilfe**
 § 26. (1) Alle Behörden und Ämter des Bundes, die Träger der Sozialversicherung, die Bauarbeiter-Urlaubs- und Abfertigungskasse und die auf Grund bundesgesetzlicher Bestimmungen eingerichteten gesetzlichen Interessenvertretungen sind verpflichtet, das Arbeitsmarktservice in der Erfüllung seiner Aufgaben zu unterstützen.
-(2) Die Träger der Sozialversicherung und der Hauptverband der Österreichischen Sozialversicherungsträger sind verpflichtet, auf automationsunterstütztem Weg gespeicherte Daten (§ 31 Abs. 4 Z 3 und Abs. 5 Z 7 ASVG) über die Versicherungszeiten der Arbeitnehmer und die Beiträge, mit denen sie versichert sind oder waren, an das Arbeitsmarktservice und an das Bundesministerium für Arbeit, Gesundheit und Soziales zu übermitteln, die für diese eine wesentliche Voraussetzung zur Durchführung seiner Aufgaben bilden.
+(2) Die Träger der Sozialversicherung und der Dachverband der Sozialversicherungsträger sind verpflichtet, auf automationsunterstütztem Weg gespeicherte Daten (§ 31 Abs. 4 Z 3 und Abs. 5 Z 7 ASVG) über die Versicherungszeiten der Arbeitnehmer und die Beiträge, mit denen sie versichert sind oder waren, an das Arbeitsmarktservice und an das Bundesministerium für Arbeit, Gesundheit und Soziales zu übermitteln, die für diese eine wesentliche Voraussetzung zur Durchführung seiner Aufgaben bilden.
 (3) Die Organe und Mitarbeiter des Arbeitsmarktservice sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu dem begründeten Verdacht gelangen, daß eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher oder steuerrechtlicher Vorschriften vorliegt.
 
 ## § 27
