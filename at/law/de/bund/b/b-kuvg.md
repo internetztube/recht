@@ -1113,32 +1113,29 @@ gemäß BGBl. II Nr. 407/2023 für 2024: 7,10 €)
 - 1. 7,00 € (Anm. 1), wenn das Erwerbseinkommen oder die Pension monatlich den Betrag nach § 293 Abs. 1 lit. a sublit. bb ASVG zuzüglich 581,38 € nicht übersteigt;
 - 2. 12,00 € (Anm. 2), wenn das Erwerbseinkommen oder die Pension monatlich den Gesamtbetrag nach Z 1, nicht aber den Betrag nach § 293 Abs. 1 lit. a sublit. bb ASVG zuzüglich 1 162,77 € übersteigt;
 - 3. 17,00 € (Anm. 3), wenn das Erwerbseinkommen oder die Pension monatlich den Gesamtbetrag nach Z 2 übersteigt.
-An die Stelle dieser Zuzahlungsbeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2012, die unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachten Beträge. Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der versicherten Person von der Einhebung der Zuzahlung abzusehen oder diese herabzusetzen, und zwar nach Maßgabe der vom Hauptverband der österreichischen Sozialversicherungsträger hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 ASVG). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im Voraus an die Versicherungsanstalt zu leisten und darf für jede versicherte (angehörige) Person für höchstens 28 Tage pro Kalenderjahr eingehoben werden.
-___________________
-(Anm. 1: gemäß BGBl. II Nr. 398/2011 für 2012: 7,04 €
-gemäß BGBl. II Nr. 441/2012 für 2013: 7,24 €
-gemäß BGBl. II Nr. 434/2013 für 2014: 7,40 €
-gemäß BGBl. II Nr. 288/2014 für 2015: 7,60 €
-gemäß BGBl. II Nr. 417/2015 für 2016: 7,78 €
-gemäß BGBl. II Nr. 391/2016 für 2017: 7,97 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 8,20 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 8,36 €
-Anm. 2: für 2012: 12,07 €
-für 2013: 12,41 €
-für 2014: 12,68 €
-für 2015: 13,02 €
-für 2016: 13,33 €
-für 2017: 13,65 €
-für 2018: 14,05 €
-für 2019: 14,33 €
-Anm. 3: für 2012: 17,10 €
-für 2013: 17,58 €
-für 2014: 17,97 €
-für 2015: 18,46 €
-für 2016: 18,90 €
-für 2017: 19,35 €
-für 2018: 19,91 €
-für 2019: 20,31 €)
+An die Stelle dieser Zuzahlungsbeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2012, die unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachten Beträge. Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der versicherten Person von der Einhebung der Zuzahlung abzusehen oder diese herabzusetzen, und zwar nach Maßgabe der vom Dachverband der Sozialversicherungsträger hiezu erlassenen Richtlinien (§ 30a Abs. 1 Z 27 ASVG). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im Voraus an die Versicherungsanstalt zu leisten und darf für jede versicherte (angehörige) Person für höchstens 28 Tage pro Kalenderjahr eingehoben werden.
+(___________________
+Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 8,62 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 8,90 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 9,09 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 9,37 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 9,70 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 10,31 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 11,06 €
+Anm. 2: für 2020: 14,77 €
+für 2021: 15,26 €
+für 2022: 15,58 €
+für 2023: 16,06 €
+für 2024: 16,62 €
+für 2025: 17,67 €
+für 2026: 18,96 €
+Anm. 3: für 2020: 20,94 €
+für 2021: 21,63 €
+für 2022: 22,08 €
+für 2023: 22,76 €
+für 2024: 23,56 €
+für 2025: 25,04 €
+für 2026: 26,87 €)
 
 ## § 65b
 <!-- {"label":"§ 65b","id":"NOR40150981","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
@@ -1365,8 +1362,6 @@ Anm. 1: Art. 4 Z 70 der Novelle BGBl. I Nr. 100/2018 lautet: „In der Überschr
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40211561","since":"2020-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
 
-**ABSCHNITT III**
-**Leistungen der Unfallversicherung**
 **1. UNTERABSCHNITT**
 **Gemeinsame Bestimmungen**
 **Aufgaben**
