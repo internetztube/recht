@@ -2437,10 +2437,12 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 616,70 €)
 - o) das Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz;
 - p) Zins- und Kapitalerträge nach Abzug der Kapitalertragsteuer (§ 95 EStG 1988), wenn diese den Betrag von 50,00 € (Anm. 3) jährlich nicht übersteigen; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2010, der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag, gerundet auf volle Euro,
 (Anm.: lit. q wurde nicht vergeben)
-- r) das Taschengeld nach § 8 Abs. 4 Z 6 des Freiwilligengesetzes.
+- r) das Taschengeld nach § 8 Abs. 4 Z 6 des Freiwilligengesetzes;
+- s) der Ausgleichszulagenbonus/Pensionsbonus nach § 156a;
+- t) die SV-Rückerstattung nach § 33 Abs. 8 Z 3 EStG 1988.
 (5) Der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb sind 70 vH des Versicherungswertes (§ 23 des Bauern-Sozialversicherungsgesetzes) zugrunde zu legen. § 23 Abs. 10 des Bauern-Sozialversicherungsgesetzes ist hiebei nicht anzuwenden. Dieser Betrag, gerundet auf Cent, gilt als monatliches Nettoeinkommen aus einem land(forst)wirtschaftlichen Betrieb.
 (6) Steht das Recht zur Bewirtschaftung des land(forst)wirtschaftlichen Betriebes auf eigene Rechnung und Gefahr nicht einer einzigen Person zu, so gilt das gemäß Abs. 5 ermittelte Nettoeinkommen, sofern bei dessen Ermittlung die Bewirtschaftung durch mehrere Personen nicht bereits berücksichtigt wurde, nur im Verhältnis der Anteile am land(forst)wirtschaftlichen Betrieb als Nettoeinkommen.
-(7) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 9), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) oder dem (der) eingetragenen PartnerIn im gemeinsamen Haushalt leben, bei einem Einheitswert von 5 600 € und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 3 900 € und darüber ein Betrag von 13 % des jeweiligen Richtsatzes, und zwar
+(7) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 9), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) oder dem (der) eingetragenen PartnerIn im gemeinsamen Haushalt leben, bei einem Einheitswert von 5 600 € und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 3 900 € und darüber ein Betrag von 10% des jeweiligen Richtsatzes, und zwar
 - 1. für alleinstehende Personen und für Pensionsberechtigte auf Witwen(Witwer)pension bzw. auf Waisenpension des Richtsatzes nach § 150 Abs. 1 lit. a bb,
 - 2. für alle übrigen Personen des Richtsatzes nach § 150 Abs. 1 lit. a aa, gerundet auf Cent.
 Diese Beträge vermindern sich für Einheitswerte unter 5 600 € und 3 900 € im Verhältnis des maßgeblichen Einheitswertes zu den genannten Einheitswerten, gerundet auf Cent. Abs. 6 ist entsprechend anzuwenden.
@@ -2451,21 +2453,15 @@ Diese Beträge vermindern sich für Einheitswerte unter 5 600 € und 3 900 € 
 (12) In den Fällen des § 68 Abs. 2 erster Satz bleibt für die Anwendung der Abs. 7, 9 und 10 der Stichtag der erloschenen Pension weiterhin maßgebend. Das gleiche gilt für den Anfall einer Hinterbliebenenpension nach einem Pensionsempfänger, sofern der Anspruchsberechtigte auf Hinterbliebenenpension Eigentümer bzw. Miteigentümer des übergebenen (verpachteten, überlassenen) Betriebes bzw. der Fläche gewesen ist.
 (13) Bestehen begründete Zweifel am gewöhnlichen Aufenthalt im Inland nach Abs. 1, so ist ein Verfahren zur Entziehung der Ausgleichszulage einzuleiten. In diesem Verfahren ist der Beweis für den gewöhnlichen Aufenthalt im Inland von der pensionsbeziehenden Person zu erbringen.
 (_________________
-Anm. 1: gemäß BGBl. II Nr. 288/2014 für 2015: 278,72 €
-gemäß BGBl. II Nr. 417/2015 für 2016: 282,06 €
-gemäß BGBl. II Nr. 391/2016 für 2017: 284,32 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 288,87 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 294,65 €
-Anm. 2: für 2015: 204,89 €
-für 2016: 209,81 €
-für 2017: 214,85 €
-für 2018: 221,08 €
-für 2019: 225,50 €
-Anm. 3: für 2015: 55,00 €
-für 2016: 56,00 €
-für 2017: 57,00 €
-für 2018: 59,00 €
-für 2019: 60,00 €)
+Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 299,95 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 304,45 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 309,93 €
+Anm. 2: für 2020: 232,49 €
+für 2021: 240,16 €
+für 2022: 245,20 €
+Anm. 3: für 2020: 62,00 €
+für 2021: 64,00 €
+für 2022: 65,00 €)
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR40216132","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
