@@ -44,12 +44,12 @@ language_status: "official"
 (3) Die Pflichtversicherung in der Pensionsversicherung besteht nur, wenn sie das 15. Lebensjahr vollendet haben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12112662","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 3","id":"NOR40210491","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Abschnitt II**
 **SONDERBESTIMMUNGEN**
 **Anwendung von Bestimmungen des Gewerblichen Sozialversicherungsgesetzes und des Allgemeinen Sozialversicherungsgesetzes**
-§ 3. (1) Auf die Pensionsversicherung der nach § 2 pflichtversicherten Personen sind, mit Ausnahme des § 5 des Gewerblichen Sozialversicherungsgesetzes, BGBl. Nr. 560/1978, und soweit im folgenden nichts anderes bestimmt wird, die für Personen gemäß § 2 Abs. 1 Z 1 bis 3 des Gewerblichen Sozialversicherungsgesetzes maßgeblichen Vorschriften dieses Bundesgesetzes anzuwenden.
+§ 3. (1) Auf die Pensionsversicherung der nach § 2 pflichtversicherten Personen sind, mit Ausnahme des § 5 des Gewerblichen Sozialversicherungsgesetzes, BGBl. Nr. 560/1978, und soweit im folgenden nichts anderes bestimmt wird, die für Personen gemäß § 2 Abs. 1 Z 1 bis 3 des Gewerblichen Sozialversicherungsgesetzes maßgeblichen Vorschriften dieses Bundesgesetzes und des Bundesgesetzes über die Sozialversicherungsanstalt der Selbständigen (SVSG), BGBl. I Nr. 100/2018, anzuwenden.
 (2) Auf die Unfallversicherung der nach § 2 in diesem Versicherungszweig pflichtversicherten Personen sind die gesetzlichen Bestimmungen entsprechend anzuwenden, die für die Unfallversicherung der gemäß § 8 Abs. 1 Z. 3 lit. a des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, teilversicherten Personen gelten.
 
 ## § 4
@@ -133,18 +133,18 @@ Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Ansta
 (2) Wurden jedoch die monatlichen Beiträge gemäß § 20 Abs. 9 herabgesetzt, gilt als der für die Ermittlung der Bemessungsgrundlage heranzuziehende Betrag nur jener Teil des Betrages nach Abs. 1, der dem Ausmaß des herabgesetzten Beitrages verhältnismäßig entspricht.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12112665","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 15","id":"NOR40210492","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Gebarungsaufzeichnungen**
-§ 15. Unbeschadet der Bestimmungen des § 216 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes hat die Sozialversicherungsanstalt der gewerblichen Wirtschaft getrennte Aufzeichnungen über die Gebarung der in der Krankenversicherung und Pensionsversicherung nach diesem Bundesgesetz pflichtversicherten Personen für jede der im § 2 bezeichneten Gruppen zu führen.
+§ 15. Unbeschadet der Bestimmungen des § 216 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes hat die Sozialversicherungsanstalt der Selbständigen getrennte Aufzeichnungen über die Gebarung der in der Krankenversicherung und Pensionsversicherung nach diesem Bundesgesetz pflichtversicherten Personen für jede der im § 2 bezeichneten Gruppen zu führen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40071659","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 17","id":"NOR40210493","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Abschnitt III**
 **ÜBERGANGSBESTIMMUNGEN**
 **Erstmalige Meldungen**
-§ 17. (1) Personen, die nach den Bestimmungen dieses Bundesgesetzes in die Pflichtversicherung einbezogen werden, haben sich innerhalb von sechs Monaten nach ihrer Einbeziehung bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft anzumelden und den für die Feststellung der Beitragsgrundlage maßgebenden rechtskräftigen Einkommensteuerbescheid vorzulegen.
+§ 17. (1) Personen, die nach den Bestimmungen dieses Bundesgesetzes in die Pflichtversicherung einbezogen werden, haben sich innerhalb von sechs Monaten nach ihrer Einbeziehung bei der Sozialversicherungsanstalt der Selbständigen anzumelden und den für die Feststellung der Beitragsgrundlage maßgebenden rechtskräftigen Einkommensteuerbescheid vorzulegen.
 (2) Die gesetzlichen beruflichen Vertretungen der in die Pflichtversicherung einbezogenen Personen haben innerhalb von zwei Monaten nach Einbeziehung in die Pflichtversicherung dem zuständigen Versicherungsträger Verzeichnisse aller ihrer Mitglieder – die Österreichische Ärztekammer nur ein Verzeichnis der freiberuflich tätigen Ärzte, die Österreichische Zahnärztekammer nur ein Verzeichnis der freiberuflich tätigen Angehörigen des zahnärztlichen Berufs die Österreichische Apothekerkammer nur ein Verzeichnis ihrer Mitglieder in der Abteilung für selbständige Apotheker – nach dem Stande zum Zeitpunkt der Einbeziehung in die Pflichtversicherung zu übergeben.
 
 ## § 18
@@ -161,7 +161,7 @@ Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Ansta
 § 19. Zur Feststellung der Beitragsgrundlagen in der Kranken- und Pensionsversicherung nach diesem Bundesgesetz bei Beginn der Versicherung und in den folgenden zwei Kalenderjahren ist § 25 des Gewerblichen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß den Einkünften aus einer die Pflichtversicherung begründenden Erwerbstätigkeit die Einkünfte gleichzuhalten sind, die aus der Erwerbstätigkeit erzielt wurden, die bei früherem Wirksamkeitsbeginn der Bestimmungen über die Pflichtversicherung diese begründet hätte.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40021900","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 20","id":"NOR40210494","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Nachträglicher Einkauf von Versicherungszeiten**
 § 20. (1) Personen, die im Zeitpunkt des Inkrafttretens einer Verordnung nach § 2 Abs. 2 die Voraussetzungen für den Eintritt der Pflichtversicherung in der Pensionsversicherung erfüllen, können auf Antrag nach Maßgabe der Bestimmungen der Abs. 2 bis 13 für die nach dem 31. Dezember 1957 und vor dem Zeitpunkt ihrer Einbeziehung gelegenen Zeiten durch Entrichtung von Beiträgen für den eigenen Versicherungsverlauf wirksame Versicherungszeiten einkaufen. Auf Antrag des Versicherten ist der Einkauf auch auf sämtliche vor dem 1. Jänner 1958 gelegenen Zeiten einer freiberuflichen selbständigen Erwerbstätigkeit zu erstrecken, die bei früherem Wirksamkeitsbeginn der Verordnung nach § 2 Abs. 2 die Pflichtversicherung in der Pensionsversicherung nach § 2 begründet hätten. Die so erworbenen Versicherungsmonate sind Beitragsmonate der freiwilligen Versicherung. Ausgeschlossen sind Personen, die im Zeitpunkt der Antragstellung
@@ -169,7 +169,7 @@ Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Ansta
 - 2. in einem öffentlich-rechtlichen oder privatrechtlichen Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft oder zu von solchen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen und Fonds stehen, wenn ihnen aus ihrem Dienstverhältnis die Anwartschaft auf Ruhe- und Versorgungsgenüsse (Pensionen) zusteht, oder
 - 3. in einem Dienstverhältnis zu einer internationalen Organisation mit Amtssitz in Österreich stehen, wenn ihnen aus diesem Dienstverhältnis die Anwartschaft auf regelmäßig wiederkehrende Ruhestands- bzw. Versorgungsleistungen zusteht oder wenn sie auf Grund eines solchen Dienstverhältnisses solche Ruhestandsleistungen beziehen.
 (2) Die Entrichtung von Beiträgen ist nur für die Gesamtzahl der vollen Kalendermonate solcher nach Abs. 1 in Betracht kommenden Zeiten zulässig, die nicht schon als Versicherungsmonate aus einer gesetzlichen Pensionsversicherung gelten und nach dem Kalenderjahr liegen, in dem der Antragsteller das 15. Lebensjahr vollendet hat.
-(3) Der Antrag ist längstens innerhalb von zwei Jahren nach dem Zeitpunkt der Einbeziehung bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft einzubringen, die auch zur Durchführung des Einkaufes zuständig ist.
+(3) Der Antrag ist längstens innerhalb von zwei Jahren nach dem Zeitpunkt der Einbeziehung bei der Sozialversicherungsanstalt der Selbständigen einzubringen, die auch zur Durchführung des Einkaufes zuständig ist.
 (4) Verstirbt der Antragsteller vor der rechtskräftigen Entscheidung über seinen Antrag, so sind die im § 408 des Allgemeinen Sozialversicherungsgesetzes genannten Personen zur Fortsetzung des Verfahrens berechtigt.
 (5) Für jeden einzukaufenden Versicherungsmonat ist für Männer ein Betrag von 85,54 Euro, für Frauen ein Betrag von 59,88 Euro zu entrichten.
 (6) Die Entrichtung hat in einem Betrag innerhalb von sechs Monaten ab der Rechtskraft des Bescheides über die Bewilligung des Einkaufes von Versicherungszeiten zu erfolgen. Wenn dem Antragsteller die Zahlung in einem Betrag nach seiner wirtschaftlichen Lage nicht zugemutet werden kann, hat der Versicherungsträger Teilzahlungen, und zwar höchstens 60 aufeinanderfolgende Monatsraten, beginnend mit dem Kalendermonat, das der Zustellung des die Ratenzahlung bewilligenden Bescheides folgt, zuzulassen. Die Teilzahlungen sind jeweils am 20. des betreffenden Kalendermonates fällig.
@@ -184,29 +184,29 @@ In allen diesen Fällen sind die Beiträge in der zum Zeitpunkt der Antragstellu
 (12) Wurde der Einkauf von Versicherungszeiten bewilligt und ist vor dem im Abs. 7 genannten Zeitpunkt der Versicherungsfall der Erwerbsunfähigkeit oder der Versicherungsfall des Todes eingetreten, so sind der Versicherte bzw. die im Abs. 4 genannten Angehörigen berechtigt, den noch aushaftenden Beitrag (die noch aushaftenden Teilzahlungsbeträge) auch nach dem Eintritt des Versicherungsfalles zu entrichten. Der Leistungsanspruch ist in solchen Fällen vom Versicherungsträger zum maßgebenden Stichtag zunächst ohne Berücksichtigung der durch den Einkauf zu erwerbenden Versicherungszeiten festzustellen. Kommt es zu einem Leistungsanspruch und werden der noch aushaftende Beitrag bzw. die noch aushaftenden Teilzahlungsbeträge vom Versicherten bzw. von den im Abs. 4 genannten Personen rechtzeitig entrichtet, so hat der Versicherungsträger den Leistungsanspruch unter Berücksichtigung der durch den Einkauf erworbenen Versicherungszeiten mit Wirksamkeit ab dem dem Erwerb dieser Versicherungszeiten folgenden Monatsersten neu festzustellen. Machen der Versicherte bzw. die Angehörigen von dem Recht der vollständigen Entrichtung von Teilzahlungsbeträgen nach dem bereits eingetretenen Stichtag nicht Gebrauch, so hat der Versicherungsträger allenfalls entrichtete Teilzahlungsbeträge dem Versicherten bzw. den Angehörigen zurückzuerstatten.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR12098457","since":"1981-01-01","amended_by":"BGBl. Nr. 588/1980"} -->
+<!-- {"label":"§ 20a","id":"NOR40220809","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Erstattung von Beiträgen**
 § 20a. (1) Hat ein im Kalenderjahr 1979 nach diesem Bundesgesetz in der Pensionsversicherung Pflichtversicherter zugleich auch eine Beschäftigung (Erwerbstätigkeit) ausgeübt, die die Pflichtversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz begründet hat, so kann er bei sonstigem Ausschluß bis 30. September 1981 für die im Kalenderjahr 1979 entrichteten allgemeinen Beiträge beim hiefür zuständigen Versicherungsträger den Antrag stellen, ihm seinen Anteil von den allgemeinen Beiträgen zu erstatten.
 (2) Soweit in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz im Kalenderjahr 1979 Beiträge von den Sonderzahlungen gemäß § 54 des Allgemeinen Sozialversicherungsgesetzes entrichtet wurden, ist Abs. 1 entsprechend anzuwenden.
-(3) Werden Beiträge nach den Abs. 1 und 2 nicht erstattet, so hat der zuständige Versicherungsträger nach dem Allgemeinen Sozialversicherungsgesetz diese Beiträge an die Sozialversicherungsanstalt der gewerblichen Wirtschaft bis zum 30. Juni 1982 abzuführen. Die abgeführten Beiträge gelten als Beiträge zur Höherversicherung im Rahmen der Bestimmungen des § 33 Abs. 7 des Gewerblichen Sozialversicherungsgesetzes.
+(3) Werden Beiträge nach den Abs. 1 und 2 nicht erstattet, so hat der zuständige Versicherungsträger nach dem Allgemeinen Sozialversicherungsgesetz diese Beiträge an die Sozialversicherungsanstalt der Selbständigen bis zum 30. Juni 1982 abzuführen. Die abgeführten Beiträge gelten als Beiträge zur Höherversicherung im Rahmen der Bestimmungen des § 33 Abs. 7 des Gewerblichen Sozialversicherungsgesetzes.
 (4) Mit der Erstattung von Beiträgen nach den Abs. 1 und 2 verlieren die in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz zurückgelegten Versicherungszeiten jegliche Wirksamkeit.
 
 ## § 20c
-<!-- {"label":"§ 20c","id":"NOR40146620","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
+<!-- {"label":"§ 20c","id":"NOR40220810","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT IIIa**
 **Übertragung der Leistungen und Anwartschaften des Pensionsfonds nach dem Statut der Wohlfahrtseinrichtungen der Bundeskammer der Architekten und Ingenieurkonsulenten**
 **Besondere Pensionsleistung statt Leistungen des Pensionsfonds**
-§ 20c. Personen, die am 31. Jänner 2014 Anspruch auf eine Leistung des Pensionsfonds nach dem Statut der Wohlfahrtseinrichtungen der Bundeskammer der Architekten und Ingenieurkonsulenten (im Folgenden kurz Pensionsfonds) haben (kundgemacht in den Amtlichen Nachrichten der Bundes-Architekten- und Ingenieurkonsulentenkammer, Verordnung Nr. 179, zuletzt geändert durch Verordnung Nr. 209), gebührt diese Leistung ab 1. Februar 2014 als Besondere Pensionsleistung nach diesem Bundesgesetz, die von der Sozialversicherungsanstalt der gewerblichen Wirtschaft zu erbringen ist, und zwar in folgender Weise:
+§ 20c. Personen, die am 31. Jänner 2014 Anspruch auf eine Leistung des Pensionsfonds nach dem Statut der Wohlfahrtseinrichtungen der Bundeskammer der Architekten und Ingenieurkonsulenten (im Folgenden kurz Pensionsfonds) haben (kundgemacht in den Amtlichen Nachrichten der Bundes-Architekten- und Ingenieurkonsulentenkammer, Verordnung Nr. 179, zuletzt geändert durch Verordnung Nr. 209), gebührt diese Leistung ab 1. Februar 2014 als Besondere Pensionsleistung nach diesem Bundesgesetz, die von der Sozialversicherungsanstalt der Selbständigen zu erbringen ist, und zwar in folgender Weise:
 - 1. Die Höhe der Besonderen Pensionsleistung entspricht dem Ausmaß jener Pensionsleistung, die der anspruchsberechtigten Person zum 1. Jänner 2014 gemäß dem Feststellungsbescheid nach § 36 des Statuts der Wohlfahrtseinrichtungen in Verbindung mit § 78 Abs. 5 des Ziviltechnikerkammergesetzes 1993 gebührt.
 - 2. Auf die Besondere Pensionsleistung sind die der Art der bisherigen Leistung des Pensionsfonds (Alterspension oder Berufsunfähigkeitspension oder Hinterbliebenenpension) entsprechenden Bestimmungen des GSVG über den Bezug und die Anpassung von Alterspensionen, Erwerbsunfähigkeitspensionen und Hinterbliebenenpensionen anzuwenden; die §§ 143, 144, 145 Abs. 6a und 149 GSVG bleiben dabei jedenfalls außer Betracht.
 
 ## § 20d
-<!-- {"label":"§ 20d","id":"NOR40146621","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
+<!-- {"label":"§ 20d","id":"NOR40220811","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Besondere Pensionsleistung bei Anwartschaften auf eine Leistung des Pensionsfonds**
-§ 20d. Personen, die am 31. Dezember 2012 eine Anwartschaft auf eine Leistung des Pensionsfonds haben, gebührt ab 1. Februar 2014 anstelle dieser Anwartschaft auf Alterspension oder Berufsunfähigkeitspension im Leistungsfall eine Besondere Pensionsleistung nach diesem Bundesgesetz, die von der Sozialversicherungsanstalt der gewerblichen Wirtschaft nach den Bestimmungen des GSVG zu ermitteln und zu erbringen ist, und zwar nach folgenden Maßgaben:
+§ 20d. Personen, die am 31. Dezember 2012 eine Anwartschaft auf eine Leistung des Pensionsfonds haben, gebührt ab 1. Februar 2014 anstelle dieser Anwartschaft auf Alterspension oder Berufsunfähigkeitspension im Leistungsfall eine Besondere Pensionsleistung nach diesem Bundesgesetz, die von der Sozialversicherungsanstalt der Selbständigen nach den Bestimmungen des GSVG zu ermitteln und zu erbringen ist, und zwar nach folgenden Maßgaben:
 - 1. Das Bestehen einer Anwartschaft und die Höhe der Besonderen Pensionsleistung ergeben sich aus dem Feststellungsbescheid nach § 33 des Statuts der Wohlfahrtseinrichtungen unter Bedachtnahme auf
   - a) die Art der beanspruchten Pensionsleistung (Alterspension oder Berufsunfähigkeitspension),
   - b) die im Bescheid ausgewiesene Leistungshöhe bei Anwartschaften auf Alterspension im Altersklassen- und im Pensionskontensystem sowie bei Anwartschaft auf Berufsunfähigkeitspension, jeweils zu den im Bescheid ausgewiesenen Zeitpunkten,
@@ -232,10 +232,10 @@ In allen diesen Fällen sind die Beiträge in der zum Zeitpunkt der Antragstellu
 § 20f. Die in den Feststellungsbescheiden nach § 33 des Statuts der Wohlfahrtseinrichtungen festgestellten Anwartschaften sind bei der Leistungsermittlung (§ 20d) unter Heranziehung des § 30 des Statuts der Wohlfahrtseinrichtungen aufzuwerten.
 
 ## § 20g
-<!-- {"label":"§ 20g","id":"NOR40146624","since":"2012-10-01","amended_by":"BGBl. I Nr. 4/2013"} -->
+<!-- {"label":"§ 20g","id":"NOR40210495","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Datenübermittlung**
-§ 20g. Die Bundeskammer der Architekten und Ingenieurkonsulenten sowie die Länderkammern (§ 1 ZTKG) sind verpflichtet, der Sozialversicherungsanstalt der gewerblichen Wirtschaft die in den Feststellungsbescheiden nach den §§ 33 und 36 des Statuts der Wohlfahrtseinrichtungen enthaltenen Daten sowie die folgenden personenbezogenen Daten der in den §§ 2 Abs. 1 Z 3, 20c und 20d genannten Personen zu übermitteln: Namen, akademische Titel, Geschlecht, Sozialversicherungsnummer, Geburtsdatum, Adressen (Berufssitz und Wohnadresse), Beginn und Status der Kammermitgliedschaft (aktiv, ruhend, ausgeschieden) sowie Datum der letzten Statusänderung, Daten über den Bezug einer Eigenpension nach dem Statut der Wohlfahrtseinrichtungen und über die Selbständigenvorsorge nach dem Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz, BGBl. I Nr. 100/2002, sowie über die Zugehörigkeit zu einer Krankenvorsorgeeinrichtung (Gruppenvertrag). Die Sozialversicherungsanstalt der gewerblichen Wirtschaft ist berechtigt, die übermittelten Daten im Zuge der Erfüllung ihrer gesetzlichen Aufgaben zu verwenden.
+§ 20g. Die Bundeskammer der Architekten und Ingenieurkonsulenten sowie die Länderkammern (§ 1 ZTKG) sind verpflichtet, der Sozialversicherungsanstalt der Selbständigen die in den Feststellungsbescheiden nach den §§ 33 und 36 des Statuts der Wohlfahrtseinrichtungen enthaltenen Daten sowie die folgenden personenbezogenen Daten der in den §§ 2 Abs. 1 Z 3, 20c und 20d genannten Personen zu übermitteln: Namen, akademische Titel, Geschlecht, Sozialversicherungsnummer, Geburtsdatum, Adressen (Berufssitz und Wohnadresse), Beginn und Status der Kammermitgliedschaft (aktiv, ruhend, ausgeschieden) sowie Datum der letzten Statusänderung, Daten über den Bezug einer Eigenpension nach dem Statut der Wohlfahrtseinrichtungen und über die Selbständigenvorsorge nach dem Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz, BGBl. I Nr. 100/2002, sowie über die Zugehörigkeit zu einer Krankenvorsorgeeinrichtung (Gruppenvertrag). Die Sozialversicherungsanstalt der Selbständigen ist berechtigt, die übermittelten Daten im Zuge der Erfüllung ihrer gesetzlichen Aufgaben zu verwenden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40146618","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
