@@ -444,7 +444,7 @@ Die Mitteilung der Abgabenbehörde, dass kein Einkommensteuerbescheid ergangen i
 (4e) Im Falle einer Mitteilung der Abgabenbehörde im Sinne des Abs. 4d vorletzter Satz ist bei Antragstellung nach Abs. 1b bis zum Vorliegen eines neuerlichen Einkommensteuerbescheides die Beitragsgrundlage nach Abs. 10a maßgeblich.
 (5) Änderungen des Einheitswertes gemäß Abs. 3 lit. b, c, d und f sowie durch sonstige Flächenänderungen werden mit dem ersten Tag des Kalendermonates wirksam, der der Änderung folgt. Eine entgegen § 16 Abs. 2 nicht gemeldete Flächenänderung ist für die Dauer ihrer Nichtmeldung einer sonstigen Änderung gleichzuhalten. Im übrigen ist Abs. 3 entsprechend anzuwenden. Sonstige Änderungen des Einheitswertes werden mit dem ersten Tag des Kalendervierteljahres wirksam, das der Zustellung des Bescheides der Finanzbehörde erster Instanz folgt.
 (6) Beitragsgrundlage ist
-- 1. für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten ein Drittel der gemäß Abs. 1 ermittelten Beitragsgrundlage, die für den von den Eltern bzw. Groß-, Wahl-, Stief- oder Schwiegereltern des Pflichtversicherten geführten land(forst)wirtschaftlichen Betrieb, in dem diese Pflichtversicherten hauptberuflich beschäftigt sind, ermittelt wird,
+- 1. für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten ein Drittel der gemäß Abs. 1 ermittelten Beitragsgrundlage, die für den von den Eltern bzw. Groß-, Wahl-, Stief- oder Schwiegereltern des Pflichtversicherten geführten land(forst)wirtschaftlichen Betrieb, in dem diese Pflichtversicherten hauptberuflich beschäftigt sind, ermittelt wird, in der Pensionsversicherung jedoch die Hälfte dieser Beitragsgrundlage, wenn die nach § 2 Abs. 1 Z 2 pflichtversicherte Person das 27. Lebensjahr noch nicht vollendet hat,
 - 2. für Ehegatten oder eingetragene PartnerInnen, von denen beide nach § 2a Abs. 2 bzw. § 2b Abs. 2 als Kind bzw. Schwiegerkind auf Grund einer Beschäftigung im selben land(forst)wirtschaftlichen Betrieb pflichtversichert sind, jeweils ein Sechstel der Beitragsgrundlage, die für den land(forst)wirtschaftlichen Betrieb ermittelt wird, zuzüglich der Einkünfte nach Abs. 4, 4a und 4b,
 - 3. für Ehegatten oder eingetragene PartnerInnen, von denen beide nach § 2a Abs. 1 bzw. § 2b Abs. 1 pflichtversichert sind, die Hälfte der Beitragsgrundlage, die für den land(forst)wirtschaftlichen Betrieb ermittelt wird, zuzüglich die Hälfte der Einkünfte nach Abs. 4, 4a und 4b;
 - 4. für eine gemäß § 2 Abs. 1 Z 4 pflichtversicherte Person die Hälfte der gemäß Abs. 1 für den Betriebsführer ermittelten Beitragsgrundlage jenes Betriebes, in dem diese Person hauptberuflich beschäftigt ist.
@@ -453,16 +453,16 @@ Liegt für eine der in den Z 1 bis 4 genannten Personen ein rechtsgültiger Antr
 (8) Beitragsgrundlage für die gemäß § 2 Abs. 6 Pflichtversicherten ist das Dreißigfache des Betrages gemäß § 44 Abs. 6 lit. a des Allgemeinen Sozialversicherungsgesetzes.
 (9) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Höchstbeitragsgrundlage ist
 - a) für die gemäß § 2 Abs. 1 Z 1 und 1a und § 2 Abs. 1 Z 3 Pflichtversicherten der gemäß § 48 und § 53a des Gewerblichen Sozialversicherungsgesetzes jeweils festgesetzte Betrag;
-- b) für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten ein Drittel des in lit. a genannten Betrages, gerundet auf Cent;
+- b) für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten ein Drittel, in der Pensionsversicherung für Personen, die das 27. Lebensjahr noch nicht vollendet haben, die Hälfte des in lit. a genannten Betrages, gerundet auf Cent;
 - c) für die gemäß § 2 Abs. 1 Z 4 Pflichtversicherten die Hälfte des in lit. a genannten Betrages, gerundet auf Cent.
 Weist eine nach § 2 Abs. 1 Z 2 oder 3 pflichtversicherte Person auch Beitragsgrundlagen aus einer oder mehreren die Pflichtversicherung nach § 2 Abs. 1 Z 1 oder 1a begründenden Erwerbstätigkeiten auf, so ist bei der Bemessung der Beiträge die Höchstbeitragsgrundlage für das Beschäftigungsverhältnis (§ 2 Abs. 1 Z 2 oder 3) sowie für die Erwerbstätigkeit(en) nach § 2 Abs. 1 Z 1 oder 1a gesondert in Ansatz zu bringen.
 (10) Die Beitragsgrundlage beträgt mindestens
 - a) für die nach § 2 Abs. 1 Z 1 und 1a oder 3 Pflichtversicherten mit Ausnahme der in lit. c genannten Versicherten monatlich
-  - aa) in der Pensionsversicherung den Betrag nach § 5 Abs. 2 ASVG (Mindestbeitragsgrundlage),
-  - ab) in der Kranken- und Unfallversicherung 583,48 € (Anm. 2) (Mindestbeitragsgrundlage);
+  - aa) in der Kranken- und Pensionsversicherung den Betrag nach § 5 Abs. 2 ASVG (Mindestbeitragsgrundlage),
+  - ab) in der Unfallversicherung 824,51 € (Mindestbeitragsgrundlage);
 im Fall der Option nach Abs. 1a für die Beitragsgrundlage nach Abs. 4
   - ba) in der Pensionsversicherung 694,33 € (Anm. 2) (Mindestbeitragsgrundlage),
-  - bb) in der Kranken- und Unfallversicherung 1 096,42 € (Anm. 3) (Mindestbeitragsgrundlage).
+  - bb) in der Krankenversicherung den Betrag nach § 5 Abs. 2 ASVG (Mindestbeitragsgrundlage) und in der Unfallversicherung 1 549,35 € (Mindestbeitragsgrundlage).
 An die Stelle der in den sublit. aa und ba genannten Beträge treten ab 1. Jänner 2006 die mit den für die Jahre 2005 und 2006 geltenden Aufwertungszahlen (§ 45) vervielfachten Beträge sowie ab 1. Jänner eines jeden weiteren Jahres die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge. An die Stelle der in den sublit. ab und bb genannten Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge.
 - b) für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten mit Ausnahme der in lit. d genannten Versicherten den Betrag nach § 5 Abs. 2 ASVG (Mindestbeitragsgrundlage);
 - c) für die gemäß §§ 2a Abs. 1 und 2b Abs. 1 gemeinsam mit ihrem/ihrer Ehegatten/Ehegattin oder ihrem/ihrer eingetragene PartnerIn Pflichtversicherten in der Pensionsversicherung und Krankenversicherung jeweils die Hälfte des in lit. a genannten Betrages gerundet auf Cent;
@@ -473,15 +473,8 @@ Weist eine pflichtversicherte Person mit Beitragsgrundlagenoption nach Abs. 1a w
 (11) Als Beitragsmonat gilt jeweils der Kalendermonat, für den Beiträge zu entrichten sind.
 (12) Die vorläufigen Beitragsgrundlagen nach den Abs. 4a und 4d, die zum Stichtag (§ 104 Abs. 2) noch nicht nachbemessen sind, gelten als endgültig.
 (______________________
-Anm. 1: zu den Prozentsätzen vgl. BGBl. II Nr. 391/2016, BGBl. II Nr. 339/2017, BGBl. II Nr. 329/2018 und BGBl. II Nr. 348/2019
-Anm. 2: gemäß BGBl. II Nr. 391/2016 für 2017: 785,56 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 808,34 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 824,51 €
-gemäß BGBl. II Nr. 348/2019 für 2020: 850,07 €
-Anm. 3: für 2017: 1 476,16 €
-für 2018: 1 518,97 €
-für 2019: 1 549,35 €
-für 2020: 1 597,38 €)
+Anm. 1: zu den Prozentsätzen vgl. BGBl. II Nr. 348/2019
+Anm. 2: gemäß BGBl. II Nr. 348/2019 für 2020: 850,07 €)
 
 ## § 23a
 <!-- {"label":"§ 23a","id":"NOR40182394","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
@@ -559,13 +552,6 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 - 3. wenn und solange der (die) Angehörige Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat.
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 84/2009)
 (4) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Dachverband hiezu erlassenen Richtlinien (§ 30a Abs. 1 Z 16 ASVG) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 140 des (der) Versicherten den Richtsatz nach § 141 Abs. 1 lit. a sublit. aa nicht übersteigt.
-
-## § 24c
-<!-- {"label":"§ 24c","id":"NOR40022585","since":"2001-01-01"} -->
-
-**Zusatzbeitrag in der Kranken-, Unfall- und Pensionsversicherung im Falle einer Beitragsgrundlagenoption**
-§ 24c. (1) Pflichtversicherte, deren Beitragsgrundlage auf Grund einer Beitragsgrundlagenoption nach § 23 Abs. 1a gebildet wird, haben einen Zusatzbeitrag im Ausmaß von 3% der Summe der von ihnen zu entrichtenden Beiträge zu leisten.
-(2) Alle für die Beiträge zur Pflichtversicherung geltenden Rechtsvorschriften sind auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
 ## § 24d
 <!-- {"label":"§ 24d","id":"NOR40200488","since":"2018-04-01"} -->
@@ -672,12 +658,6 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 **Beiträge zur Höherversicherung in der Pensionsversicherung**
 § 29. (1) Für die Höherversicherung sind Beiträge in einer vom Versicherten gewählten Höhe zu entrichten; der jährliche Beitrag darf sechs Siebentel der doppelten Höchstbeitragsgrundlage gemäß § 23 Abs. 9 lit. a nicht übersteigen.
 (2) Die Beiträge zur Höherversicherung sind spätestens am 31. Dezember des Jahres einzuzahlen, für das sie gelten.
-
-## § 29a
-<!-- {"label":"§ 29a","id":"NOR40011642","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
-
-**Solidaritätsbeitrag**
-§ 29a. Von jeder nach diesem Bundesgesetz zur Auszahlung gelangenden Pension und Pensionssonderzahlung ist ein Betrag von 0,5% einzubehalten. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40137705","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
@@ -2369,10 +2349,12 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 616,70 €)
 - o) das Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz;
 - p) Zins- und Kapitalerträge nach Abzug der Kapitalertragsteuer (§ 95 EStG 1988), wenn diese den Betrag von 50 € (Anm. 3) jährlich nicht übersteigen; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2010, der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag, gerundet auf volle Euro;
 (Anm.: lit. q wurde nicht vergeben);
-- r) das Taschengeld nach § 8 Abs. 4 Z 6 des Freiwilligengesetzes.
+- r) das Taschengeld nach § 8 Abs. 4 Z 6 des Freiwilligengesetzes;
+- s) der Ausgleichszulagenbonus/Pensionsbonus nach § 147a;
+- t) die SV-Rückerstattung nach § 33 Abs. 8 Z 3 EStG 1988.
 (5) Der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb sind 70 vH des Versicherungswertes (§ 23) dieses Betriebes zugrunde zu legen. § 23 Abs. 10 ist hiebei nicht anzuwenden. Dieser Betrag, gerundet auf Cent, gilt als monatliches Nettoeinkommen aus einem land(forst)wirtschaftlichen Betrieb.
 (6) Steht das Recht zur Bewirtschaftung des land(forst)wirtschaftlichen Betriebes auf eigene Rechnung und Gefahr nicht einer einzigen Person zu, so gilt das gemäß Abs. 5 ermittelte Nettoeinkommen, sofern bei dessen Ermittlung die Bewirtschaftung durch mehrere Personen nicht bereits berücksichtigt wurde, nur im Verhältnis der Anteile am land(forst)wirtschaftlichen Betrieb als Nettoeinkommen.
-(7) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 9), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) oder dem/der eingetragenen PartnerIn im gemeinsamen Haushalt leben, bei einem Einheitswert von 5 600 € und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 3 900 € und darüber ein Betrag von 13 % des jeweiligen Richtsatzes, und zwar
+(7) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 9), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) oder dem/der eingetragenen PartnerIn im gemeinsamen Haushalt leben, bei einem Einheitswert von 5 600 € und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 3 900 € und darüber ein Betrag von 10% des jeweiligen Richtsatzes, und zwar
 - 1. für alleinstehende Personen und für Pensionsberechtigte auf Witwen(Witwer)pension bzw. auf Waisenpension des Richtsatzes nach § 141 Abs. 1 lit. a bb,
 - 2. für alle übrigen Personen des Richtsatzes nach § 141 Abs. 1 lit. a aa,
 gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600 € und 3 900 € im Verhältnis des maßgeblichen Einheitswertes zu den genannten Einheitswerten, gerundet auf Cent. Abs. 6 ist entsprechend anzuwenden.
@@ -2383,21 +2365,15 @@ gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600
 (12) In den Fällen des § 64 Abs. 2 erster Satz bleibt für die Anwendung der Abs. 7, 9 und 10 der Stichtag der erloschenen Pension weiterhin maßgebend. Das gleiche gilt für den Anfall einer Hinterbliebenenpension nach einem Pensionsempfänger, sofern der Anspruchsberechtigte auf Hinterbliebenenpension Eigentümer bzw. Miteigentümer des übergebenen (verpachteten, überlassenen) Betriebes bzw. der Fläche gewesen ist.
 (13) Bestehen begründete Zweifel am gewöhnlichen Aufenthalt im Inland nach Abs. 1, so ist ein Verfahren zur Entziehung der Ausgleichszulage einzuleiten. In diesem Verfahren ist der Beweis für den gewöhnlichen Aufenthalt im Inland von der pensionsbeziehenden Person zu erbringen.
 (________________
-Anm. 1: gemäß BGBl. II Nr. 288/2014 für 2015: 278,72 €
-gemäß BGBl. II Nr. 417/2015 für 2016: 282,06 €
-gemäß BGBl. II Nr. 391/2016 für 2017: 284,32 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 288,87 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 294,65 €
-Anm. 2: für 2015: 204,89 €
-für 2016: 209,81€
-für 2017: 214,85€
-für 2018: 221,08 €
-für 2019: 225,50 €
-Anm. 3: für 2015: 55,00 €
-für 2016: 56,00 €
-für 2017: 57,00 €
-für 2018: 59,00 €
-für 2019: 60,00 €)
+Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 299,95 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 304,45 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 309,93 €
+Anm. 2: für 2020: 232,49 €
+für 2021: 240,16 €
+für 2022: 245,20 €
+Anm. 3: für 2020: 62,00 €
+für 2021: 64,00 €
+für 2022: 65,00 €)
 
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40216144","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
