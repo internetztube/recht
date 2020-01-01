@@ -77,8 +77,8 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, dass die P
 <!-- {"label":"§ 8","id":"NOR40210895","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verfahren**
-§ 8. (1) Über Anträge auf Zuerkennung der Sonderunterstützung entscheidet die Versicherungsanstalt für Eisenbahnen und Bergbau.
-(2) Die Versicherungsanstalt für Eisenbahnen und Bergbau hat die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen der Bundesministerin oder des Bundesministers für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu vollziehen.
+§ 8. (1) Über Anträge auf Zuerkennung der Sonderunterstützung entscheidet die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau.
+(2) Die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau hat die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen der Bundesministerin oder des Bundesministers für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu vollziehen.
 (3) Bei Streit über den Anspruch auf Sonderunterstützung oder ihre Höhe sind die Bestimmungen über das Verfahren in Leistungssachen nach dem siebenten Teil Abschnitt II des Allgemeinen Sozialversicherungsgesetzes sinngemäß anzuwenden.
 
 ## § 9
@@ -101,8 +101,8 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, dass die P
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40210896","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 12. (1) Der Bund hat der Versicherungsanstalt für Eisenbahnen und Bergbau aus der Gebarung Arbeitsmarktpolitik (§ 1 des Arbeitsmarktpolitik-Finanzierungsgesetzes, BGBl. Nr. 315/1994) die in der nach den Rechnungsvorschriften für die Sozialversicherungsträger zu erstellenden gesonderten Erfolgsrechnung nachgewiesenen Aufwendungen für die Sonderunterstützung, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen nach diesem Bundesgesetz zu ersetzen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und vom Bund in der Höhe des festgesetzten Pauschalbetrages ersetzt werden. Die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat den Pauschalbetrag im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen und nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger festzusetzen.
-(2) Der Bund hat der Versicherungsanstalt für Eisenbahnen und Bergbau den gemäß Abs. 1 gebührenden Kostenersatz jeweils monatlich in der Höhe der zu erwartenden anteiligen Aufwendungen zu bevorschussen.
+§ 12. (1) Der Bund hat der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau aus der Gebarung Arbeitsmarktpolitik (§ 1 des Arbeitsmarktpolitik-Finanzierungsgesetzes, BGBl. Nr. 315/1994) die in der nach den Rechnungsvorschriften für die Sozialversicherungsträger zu erstellenden gesonderten Erfolgsrechnung nachgewiesenen Aufwendungen für die Sonderunterstützung, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen nach diesem Bundesgesetz zu ersetzen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und vom Bund in der Höhe des festgesetzten Pauschalbetrages ersetzt werden. Die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat den Pauschalbetrag im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen und nach Anhörung des Dachverbandes der Sozialversicherungsträger festzusetzen.
+(2) Der Bund hat der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau den gemäß Abs. 1 gebührenden Kostenersatz jeweils monatlich in der Höhe der zu erwartenden anteiligen Aufwendungen zu bevorschussen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40108836","since":"2009-08-01","amended_by":"BGBl. I Nr. 90/2009"} -->
