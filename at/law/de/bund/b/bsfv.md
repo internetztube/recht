@@ -130,10 +130,10 @@ language_status: "official"
 § 13. Verweisungen in dieser Verordnung auf andere Verordnungen oder auf Bundesgesetze gelten als Verweisung auf die jeweils geltende Fassung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40188112","since":"2016-12-06","amended_by":"BGBl. II Nr. 364/2016"} -->
+<!-- {"label":"§ 14","id":"NOR40219761","since":"2020-01-01","amended_by":"BGBl. II Nr. 398/2019"} -->
 
 **Verlautbarungen**
-§ 14. Die in Anlage 4 A zitierten Unterlagen mit technischem Inhalt liegen beim Bundesministerium für Verkehr, Innovation und Technologie, Sektion III, sowie bei den Fernmeldebüros während der Amtsstunden zur Einsicht auf.
+§ 14. Die in Anlage 4A zitierten Unterlagen mit technischem Inhalt liegen beim Bundesministerium für Verkehr, Innovation und Technologie, Sektion III, sowie beim Fernmeldebüro während der Amtsstunden zur Einsicht auf.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40219762","since":"2019-12-13","amended_by":"BGBl. II Nr. 398/2019"} -->
