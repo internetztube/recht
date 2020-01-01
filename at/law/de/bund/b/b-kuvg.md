@@ -27,8 +27,8 @@ language_status: "official"
   - b) ihnen aus diesem Dienstverhältnis die Anwartschaft auf Ruhe(Versorgungs)bezüge – im Falle des Vorbereitungsdienstes spätestens mit Ablauf dieses Dienstes – zusteht;
 - 3. die Dienstnehmer, auf deren Dienstverhältnis das Bundestheaterpensionsgesetz, BGBl. Nr. 159/1958, Anwendung findet;
 - 4. die Dienstnehmer, denen auf Grund ihres Dienstverhältnisses zur Oesterreichischen Nationalbank ausschließlich gegen diese Anwartschaftsrechte auf Ruhe- und Hinterbliebenenversorgung (Pension) zustehen;
-- 5. die unkündbaren Dienstnehmer der Versicherungsanstalt öffentlich Bediensteter;
-- 6. die Versicherungsvertreter in den Verwaltungskörpern der Versicherungsanstalt öffentlich Bediensteter sowie die Mitglieder des Beirates gemäß den §§ 149a ff.;
+- 5. die unkündbaren Dienstnehmer der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau;
+- 6. die Versicherungsvertreter/innen, Senior/inn/envertreter/innen und Behindertenvertreter/innen in den Verwaltungskörpern der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau in Ausübung der ihnen auf Grund ihrer Funktion obliegenden Pflichten;
 - 7. solange sie ihren Wohnsitz im Inland haben,
   - a) Personen, die auf Grund eines der in Z. 1 bis 5 bezeichneten Dienstverhältnisse einen Ruhe- oder Versorgungsbezug, einen Übergangsbeitrag, ein Versorgungsgeld oder einen Unterhaltsbezug im Sinne der Bestimmungen des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, oder gleichartiger Bestimmungen erhalten,
   - b) Personen, die von einem der in Z. 1 bis 5 genannten Dienstgeber einen außerordentlichen Versorgungsgenuß beziehen;
@@ -55,29 +55,51 @@ language_status: "official"
   - b) Übergangsgeld nach § 306 ASVG beziehen, ohne dass die Pension nach § 86 Abs. 3 Z 2 letzter Satz ASVG angefallen ist, und die auch nicht nach § 4 Abs. 1 Z 8 ASVG versichert sind,
 wenn sie auf Grund ihrer letzten Beschäftigung vor dem Anfall der Pension oder vor dem Tag, ab dem das Übergangsgeld gebührt, nach Z 17, 19, 21, 22 oder 23 in der Krankenversicherung pflichtversichert waren;
 - 19. Wissenschaftliche (Künstlerische) MitarbeiterInnen (in Ausbildung) nach § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974;
-- 20. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG die Versicherungsanstalt öffentlich Bediensteter zuständig ist;
+- 20. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau zuständig ist;
 - 21. ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002, BGBl. I Nr. 120/2002;
-- 22. Dienstnehmer und Dienstnehmerinnen der Versicherungsanstalt öffentlich Bediensteter, soweit sie nicht schon nach Z 5 versichert sind;
+- 22. Dienstnehmer und Dienstnehmerinnen der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau, soweit sie nicht schon nach Z 5 versichert sind;
 - 23. die zur Fremdsprachenassistenz nach § 3a des Lehrbeauftragtengesetzes, BGBl. Nr. 656/1987, bestellten Personen;
-- 24. Bezieher von Familienzeitbonus nach dem Familienzeitbonusgesetz (FamZeitbG), BGBl. I Nr. 53/2016, wenn nach § 4 FamZeitbG die Versicherungsanstalt öffentlich Bediensteter zuständig ist.
+- 24. Bezieher von Familienzeitbonus nach dem Familienzeitbonusgesetz (FamZeitbG), BGBl. I Nr. 53/2016, wenn nach § 4 FamZeitbG die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau zuständig ist;
+- 25. die bei Eisenbahnen im Sinne des 1. Teiles des Eisenbahngesetzes 1957, BGBl. Nr. 60, Beschäftigten, soweit diese Eisenbahnen – unabhängig von der Rechtsform des Betriebes bzw. Unternehmens – dem öffentlichen Verkehr dienen und Personen oder Sachgüter befördern;
+- 26. Beschäftigte von Schlaf- und Speisewagenbetrieben;
+- 27. Beschäftigte in einem Betrieb, an dem ein Unternehmen im Sinne der Z 25 oder Z 26 zu mehr als 25% beteiligt ist oder auf maßgebliche Aufgaben der Geschäftsführung wesentlichen Einfluss hat, und zwar unabhängig von der Rechtsform dieses Betriebes; umfasst sind sowohl Eigenbetriebe als auch solche Hilfseinrichtungen, die dem Bau, Betrieb und Verkehr dienen und in einer organisatorischen oder rechtlichen sowie funktionalen Verbindung zum Eisenbahnunternehmen stehen;
+- 28. am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigte Dienstnehmer/innen, auch wenn ihre Dienstverhältnisse nach dem 31. Dezember 2003 infolge eines (auch mehrmaligen) Betriebsüberganges auf ein anderes Unternehmen übergehen oder solange sie bei einem der in Art. I des Bundesbahnstrukturgesetzes 2003 genannten Unternehmen oder einer Rechtsnachfolgerin eines dieser Unternehmen oder bei einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen ist, beschäftigt sind;
+- 29. Bezieher/innen einer Pension aus einer Pensionsversicherung nach dem ASVG, wenn die Pension von der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau ausgezahlt wird, sowie für jene Personen, denen von der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau ein Rehabilitationsgeld zuerkannt wird und für Bezieher/innen einer laufenden Geldleistung aus der zusätzlichen Pensionsversicherung bei einem der im § 479 ASVG genannten Institute;
+- 30. Bezieher/innen einer Pension aus der Pensionsversicherung der Angestellten, wenn die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau auf Grund der letzten Beschäftigung vor dem Entstehen des Pensionsanspruches nach Z 25 bis 28, 31 oder 32 für die Krankenversicherung zuständig war oder gewesen wäre, sowie jene Personen, denen auf Grund vorübergehender Berufsunfähigkeit ein Rehabilitationsgeld von der Pensionsversicherungsanstalt zuerkannt wird, wenn die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau für die Krankenversicherung in der letzten Beschäftigung vor dem Entstehen des Rehabilitationsgeldanspruches zuständig war oder gewesen wäre;
+- 31. Beschäftigte in knappschaftlichen Betrieben nach § 15 Abs. 2 und 3 ASVG;
+- 32. Personen, die nach § 15 Abs. 4 ASVG der knappschaftlichen Pensionsversicherung angehören;
+- 33. Beschäftigte jener Betriebe, für deren Beschäftigte die Betriebskrankenkasse Pengg am 31. Dezember 2001 die Pflichtversicherung in der Krankenversicherung durchgeführt hat;
+- 34. am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigte
+  - a) Dienstnehmer/innen mit Anwartschaft auf Ruhe- und Versorgungsgenuss nach dem Bundesbahn-Pensionsgesetz, BGBl. I Nr. 86/2001,
+  - b) Dienstnehmer/innen, denen von den Österreichischen Bundesbahnen ein besonderer Kündigungsschutz gewährt wurde, auch wenn ihre Dienstverhältnisse nach dem 31. Dezember 2003 infolge eines (auch mehrmaligen) Betriebsüberganges auf ein anderes Unternehmen übergehen oder solange sie bei einem der in Art. I des Bundesbahnstrukturgesetzes 2003 genannten Unternehmen, einer Rechtsnachfolgerin eines dieser Unternehmen oder einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen ist, beschäftigt sind, sowie
+  - c) Personen, die von den Österreichischen Bundesbahnen, einem der in Art. I des Bundesbahnstrukturgesetzes 2003 genannten Unternehmen, einer Rechtsnachfolgerin eines dieser Unternehmen oder einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen ist, eine Pensionsleistung nach dem Bundesbahn-Pensionsgesetz oder eine gleichartige Pensionsleistung erhalten;
+- 35. die am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigten Sondervertragsangestellten, die im Erkrankungsfall Anspruch auf Weiterzahlung ihrer Dienstbezüge durch mindestens sechs Monate haben und denen aus ihrem Dienstverhältnis die Anwartschaft auf eine Pensionsleistung zusteht, auch wenn ihre Dienstverhältnisse nach dem 31. Dezember 2003 infolge eines (auch mehrmaligen) Betriebsüberganges auf ein anderes Unternehmen übergehen oder solange sie bei einem der in Art. I des Bundesbahnstrukturgesetzes 2003 genannten Unternehmen, einer Rechtsnachfolgerin eines dieser Unternehmen oder einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen ist, beschäftigt sind;
+- 36. Personen, die am 31. Dezember 2003 einen außerordentlichen Versorgungsgenuss von den Österreichischen Bundesbahnen bezogen haben, solange sie von den Österreichischen Bundesbahnen, einem der in Art. I des Bundesbahnstrukturgesetzes 2003 genannten Unternehmen, einer Rechtsnachfolgerin eines dieser Unternehmen oder einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen ist, einen außerordentlichen Versorgungsgenuss beziehen;
+- 37. die Bediensteten der WIENER LINIEN GmbH Co KG sowie die dieser Gesellschaft zur Dienstleistung zugewiesenen, in einem bis 31. Dezember 2000 durch Vertrag begründeten Dienstverhältnis zur Gemeinde Wien stehenden Beschäftigten;
+- 38. die in einem Lehrverhältnis stehenden Personen (Lehrlinge), sofern sie als Dienstnehmer der Pflichtversicherung nach diesem Bundesgesetz unterliegen würden.
 (2) Die Unfallversicherung erstreckt sich bei Personen
-- 1. nach Abs. 1 Z 1 bis 5, 17 und 22 auf ihr Dienstverhältnis zu den dort bezeichneten Dienstgebern,
+- 1. nach Abs. 1 Z 1 bis 5, 17, 22, 25 bis 28, 31 bis 33, 34 lit. a und b, 35 und 37 auf ihr Dienstverhältnis zu den dort bezeichneten Dienstgebern,
 - 2. nach Abs. 1 Z 6, 8 bis 11, 13, 15, 19 und 23 auf die Tätigkeiten, die sie auf Grund der dort bezeichneten Funktionen ausüben,
 - 3. nach Abs. 1 Z 14 lit. a auf ihre Dienstleistung bei dem dort bezeichneten Betrieb und
-- 4. nach Abs. 1 Z 21 auf ihr Arbeitsverhältnis zur Universität.
+- 4. nach Abs. 1 Z 21 auf ihr Arbeitsverhältnis zur Universität;
+- 5. nach Abs. 1 Z 38 auf ihr Lehrverhältnis.
 (3) Durch das Ruhen der in Abs. 1 Z 7, 14 lit. b und 18 angeführten Pensionsleistungen bzw. durch das Ruhen des Übergangsgeldes gemäß Abs. 1 Z 18 lit. b wird die Versicherung in der Krankenversicherung nicht berührt.
 (4) Der Wohnsitz in Grenzorten der benachbarten Staaten ist dem Wohnsitz im Inland gleichzuhalten. Als Grenzort gilt ein im Ausland gelegener Ort, wenn die Ortsgrenze von der österreichischen Staatsgrenze nicht mehr als zehn Kilometer in der Luftlinie entfernt ist.
+(4a) Der Wohnsitz eines Ruhegenussempfängers nach § 1 Abs. 1 Z 36 im Ausland ist dem Wohnsitz im Inland gleichzusetzen, wenn er mit einer früheren Verwendung des Versicherten auf Anschlussstrecken oder in Grenzbahnhöfen des Auslandes in Zusammenhang steht; das gleiche gilt auch für Empfänger von Versorgungsgenüssen, Unterhaltsbeiträgen und gleichartigen Leistungen, wenn der Wohnort im Ausland mit einer früheren Verwendung jener Personen, von denen der Versorgungsgenuss, der Unterhaltsbeitrag oder die gleichartige Leistung abgeleitet wird, auf Anschlussstrecken oder Grenzbahnhöfen des Auslandes in Zusammenhang steht.
 (5) § 1 Abs. 1 Z 24 ist nicht auf Personen anzuwenden, deren Pflichtversicherung nach § 7 Abs. 2 Z 2 weiter besteht.
+(6) Den Dienstnehmern im Sinne dieses Bundesgesetzes sind Personen gleichgestellt, die sich auf Grund freier Dienstverträge auf bestimmte oder unbestimmte Zeit zur Erbringung von Dienstleistungen verpflichten, wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im Wesentlichen persönlich erbringen und über keine wesentlichen eigenen Betriebsmittel verfügen; es sei denn,
+- 1. dass sie auf Grund dieser Tätigkeit bereits nach § 2 Abs. 1 Z 1 bis 3 GSVG oder § 2 Abs. 1 BSVG oder nach § 2 Abs. 1 und 2 FSVG versichert sind oder
+- 2. dass es sich bei dieser Tätigkeit um eine (Neben )Tätigkeit nach § 19 Abs. 1 Z 1 lit. f handelt oder
+- 3. dass eine selbständige Tätigkeit, die die Zugehörigkeit zu einer der Kammern der freien Berufe begründet, ausgeübt wird oder
+- 4. dass es sich um eine Tätigkeit als Kunstschaffender, insbesondere als Künstler im Sinne des § 2 Abs. 1 des Künstler-Sozialversicherungsfondsgesetzes, handelt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40264464","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Ausnahmen von der Krankenversicherung**
 § 2. (1) Von der Krankenversicherung sind – unbeschadet Abs. 2 – jeweils nur hinsichtlich der, von den folgenden Ausnahmetatbeständen umfassten Tätigkeiten ausgenommen:
-- 1. Personen, die auf Grund der Vorschriften
-  - a) der §§ 472 und 473 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, bei der Versicherungsanstalt der österreichischen Eisenbahnen oder
-  - b) der §§ 479a bis 479e des Allgemeinen Sozialversicherungsgesetzes bei der Betriebskrankenkasse der Wiener Verkehrsbetriebe in der Krankenversicherung pflichtversichert sind;
-- 2. Personen, denen im Erkrankungsfall Anspruch auf Leistungen zusteht, die den Leistungen der Krankenversicherung nach diesem Bundesgesetz mindestens gleichwertig sind, sofern dieser Anspruch auf einem der in § 1 bezeichneten Dienstverhältnisse, auf einer der dort bezeichneten Funktionen oder auf einem Anspruch auf eine Pensionsleistung der in § 1 Abs. 1 Z 7, 12 oder 18 bezeichneten Art beruht. Die Gleichwertigkeit ist als gegeben anzunehmen, wenn die Leistungsansprüche auf einer landesgesetzlichen Regelung über Krankenfürsorge beruhen. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind. Die Gleichwertigkeit ist jedenfalls gegeben, wenn die Leistungsansprüche gegenüber einer der im folgenden angeführten Krankenfürsorgeeinrichtungen bestehen:
+(Anm.: Z 1 aufgehoben durch Art. 4 Z 8, BGBl. I Nr. 100/2018)
+- 2. Personen, denen im Erkrankungsfall Anspruch auf Leistungen zusteht, die den Leistungen der Krankenversicherung nach diesem Bundesgesetz mindestens gleichwertig sind, sofern dieser Anspruch auf einem der in § 1 Z 1 bis 23 bezeichneten Dienstverhältnisse, auf einer der dort bezeichneten Funktionen oder auf einem Anspruch auf eine Pensionsleistung der in § 1 Abs. 1 Z 7, 12 oder 18 bezeichneten Art beruht. Die Gleichwertigkeit ist als gegeben anzunehmen, wenn die Leistungsansprüche auf einer landesgesetzlichen Regelung über Krankenfürsorge beruhen. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind. Die Gleichwertigkeit ist jedenfalls gegeben, wenn die Leistungsansprüche gegenüber einer der im folgenden angeführten Krankenfürsorgeeinrichtungen bestehen:
 Krankenfürsorgeanstalt der Bediensteten der Stadt Wien,
 Krankenfürsorge der Beamten der Stadtgemeinde Baden,
 Krankenfürsorge für die Beamten der Landeshauptstadt Linz,
@@ -94,12 +116,13 @@ Kranken- und Unfallfürsorge der Tiroler Landesbeamten,
 Kranken- und Unfallfürsorge der Tiroler Gemeindebeamten,
 Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 414/1996)
-- 4. die Versicherungsvertreter in den Verwaltungskörpern der Versicherungsanstalt öffentlich Bediensteter sowie die Mitglieder des Beirates gemäß den §§ 149a ff.;
-- 5. die in § 1 Abs. 1 Z 1 bis 5, 8 bis 11, 14a, 16, 17, 21 und 22 bezeichneten Personen, wenn ihre Beitragsgrundlage oder die Summe ihrer Beitragsgrundlagen nach § 19 den im § 5 Abs. 2 ASVG genannten Betrag nicht übersteigen würden;
+- 4. die Versicherungsvertreter/innen, Senior/inn/envertreter/innen und Behindertenvertreter/innen in den Verwaltungskörpern der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau;
+- 5. die in § 1 Abs. 1 Z 1 bis 5, 8 bis 11, 14 lit. a, 16, 17, 21, 22, 25 bis 28, 31 bis 33, 34 lit. a und b, 35 und 37 bezeichneten Personen, wenn ihre Beitragsgrundlage oder die Summe ihrer Beitragsgrundlagen nach § 19 den im § 5 Abs. 2 ASVG genannten Betrag nicht übersteigen würden;
 - 6. die ehrenamtlich tätigen Bewährungshelfer/innen im Sinne des Bewährungshilfegesetzes sowie die ehrenamtlich tätigen gerichtlichen Erwachsenenvertreter/innen im Sinne des Erwachsenenschutzvereinsgesetz;
 - 7. die Mitglieder der Vollzugskommissionen nach § 18 des Strafvollzugsgesetzes;
 - 8. die im § 1 Abs. 1 bezeichneten Personen, die Zivildienst im Sinne des Zivildienstgesetzes 1986, BGBl. Nr. 679, leisten.
 (2) Die Versicherung der Lehrer des Bundeslandes Wien und der Bezieher einer im Zusammenhang mit einem solchen Dienstverhältnis gewährten Pensionsleistung der in § 1 Abs. 1 Z. 7 bezeichneten Art wird durch die Bestimmung des Abs. 1 Z. 2 nicht berührt. Ebenso werden durch § 1 Abs. 1 Z 17 lit. b sublit. cc nicht berührt die Lehrer/innen des Bundeslandes Wien nach dem Landesvertragslehrergesetz 1966 einschließlich der Bezieher/innen einer aus dieser Tätigkeit herrührenden Pension oder eines aus dieser Tätigkeit herrührenden Übergangsgeldes.
+(3) Kein geringfügiges Beschäftigungsverhältnis nach Abs. 1 Z 5 liegt vor, wenn das im Kalendermonat gebührende Entgelt den in § 5 Abs. 2 ASVG genannten Betrag nur deshalb nicht übersteigt, weil infolge Arbeitsmangels im Betrieb die sonst übliche Zahl von Arbeitsstunden nicht erreicht wird (Kurzarbeit) oder die für mindestens einen Monat oder auf unbestimmte Zeit vereinbarte Beschäftigung im Lauf des betreffenden Kalendermonates begonnen oder geendet hat oder unterbrochen wurde.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40211564","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -530,9 +553,9 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 <!-- {"label":"§ 26a","id":"NOR40264446","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Beiträge**
-§ 26a. (1) Für jeden in § 26 genannten Versicherten ist ein Beitrag zu entrichten, dessen Höhe mit einem Hundertsatz der Beitragsgrundlage (§ 26), höchstens mit 0,5 v. H. dieser Grundlage, durch die Satzung der Versicherungsanstalt öffentlich Bediensteter festzusetzen ist. Der Hundertsatz darf durch die Satzung nicht höher festgesetzt werden, als dies zur Erfüllung der Aufgaben der Unfallversicherung notwendig ist.
+§ 26a. (1) Für jeden in § 26 genannten Versicherten ist, sofern sich aus den §§ 26d oder 26e nicht etwas anderes ergibt, ein Beitrag zu entrichten, dessen Höhe mit einem Hundertsatz der Beitragsgrundlage (§ 26), höchstens mit 0,5%. dieser Grundlage, durch die Satzung der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau festzusetzen ist. Der Hundertsatz darf durch die Satzung nicht höher festgesetzt werden, als dies zur Erfüllung der Aufgaben der Unfallversicherung notwendig ist.
 (2) Einen Beitrag in der Höhe von 15,77 € (Anm. 1) jährlich haben zu entrichten:
-- 1. für jeden nach § 1 Abs. 1 Z. 6 versicherten Versicherungsvertreter bzw. jedes nach dieser Bestimmung versicherte Beiratsmitglied die Versicherungsanstalt;
+- 1. für jede/n nach § 1 Abs. 1 Z 6 versicherte/n Versicherungsvertreter/in, Senior/inn/envertreter/in und Behindertenvertreter/in in den Verwaltungskörpern der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau die Versicherungsanstalt;
 - 2. für jeden nach § 1 Abs. 1 Z. 10 lit. b versicherten Gemeindevertreter die Gemeinde, deren Gemeindevertretung er angehört;
 - 3. für jeden nach § 1 Abs. 1 Z. 10 lit. b versicherten Ortsvorsteher (Ortsvertreter), sofern er nicht Mitglied der Gemeindevertretung ist, die Gemeinde, in der er tätig ist;
 - 4. für jede/n nach § 1 Abs. 1 Z 13 versicherte/n ehrenamtlich tätige/n Bewährungshelfer/in bzw. gerichtlichen/gerichtliche Erwachsenenvertreter/in die in Betracht kommende Dienststelle für Bewährungshilfe bzw. die in Betracht kommende private Vereinigung, der die Führung der Bewährungshilfe übertragen ist bzw. die den/die ehrenamtlich tätige/n Erwachsenenvertreter/in namhaft gemacht hat;
@@ -540,10 +563,13 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 Die angeführten Stellen haben den Beitrag zur Gänze zu tragen.
 (3) An die Stelle des in Abs. 2 genannten Betrages tritt ab 1. Jänner eines jeden Jahres jener Betrag, der sich durch die Erhöhung um den jeweiligen auf eine Dezimalstelle gerundeten Hundertsatz ergibt, um den sich zu diesem Zeitpunkt der Referenzbetrag nach § 3 Abs. 4 des Gehaltsgesetzes 1956 gegenüber dem vergleichbaren Gehalt am 1. Jänner des vorangegangenen Jahres ändert oder geändert hat. Tritt eine Änderung des genannten Gehaltes am 1. Jänner des in Betracht kommenden Jahres nicht ein, so gilt der zuletzt festgestellte Betrag als Beitrag. § 19 Abs. 6 letzter Satz und § 22 Abs. 6 gelten entsprechend.
 (_____________________
-Anm. 1: gemäß BGBl. II Nr. 289/2014 für 2015: 20,50 €
-gemäß BGBl. II Nr. 391/2016 für 2017: 21,41 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 21,90 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 22,58 €)
+Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 23,08 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 23,43 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 24,16 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 25,88 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 28,26 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 29,25 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 29,25 €)
 
 ## § 26b
 <!-- {"label":"§ 26b","id":"NOR12095494","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
