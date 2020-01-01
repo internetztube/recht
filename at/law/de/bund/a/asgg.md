@@ -36,7 +36,7 @@ language_status: "official"
 § 3. In erster Instanz sind die Landesgerichte, für den Sprengel des Landesgerichts für Zivilrechtssachen Wien das Arbeits- und Sozialgericht Wien zur Entscheidung in Arbeits- und Sozialrechtssachen zuständig.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40094084","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 4","id":"NOR40214642","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **2. Örtliche Zuständigkeiten**
 **1. Unterabschnitt – Arbeitsrechtssachen**
@@ -55,7 +55,7 @@ language_status: "official"
   - a) die Bauarbeiter-Urlaubs- und Abfertigungskasse, die Gehaltskasse, die Betriebliche Vorsorgekasse (BV-Kasse) oder der gleichartige Leistungsträger ihren Sitz oder
   - b) der Kläger seinen Wohnsitz oder gewöhnlichen Aufenthalt hat;
 - 4. in den Fällen der Z 8 nur das Gericht, in dessen Sprengel
-  - a) die Gebietskrankenkasse ihren Sitz oder
+  - a) die Österreichische Gesundheitskasse ihren Sitz oder
   - b) der Arbeitnehmer seinen Wohnsitz oder gewöhnlichen Aufenthalt hat.
 (2) Das Wahlrecht des Klägers nach Abs. 1 besteht auch in den Fällen, in denen die Rechtsstreitigkeit von einer im § 52 genannten Person geführt wird.
 
@@ -468,13 +468,13 @@ oder
 (7) Jeder Entscheidung eines Gerichts erster oder zweiter Instanz, die einer Partei zugestellt wird, ist eine Rechtsmittelbelehrung anzuschließen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40099718","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 40","id":"NOR40214643","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Vertretung**
 § 40. (1) Zur Vertretung vor den Gerichten erster und zweiter Instanz qualifizierte Personen sind:
 - 1. Rechtsanwälte;
 - 2. Funktionäre und Arbeitnehmer einer gesetzlichen Interessenvertretung oder freiwilligen kollektivvertragsfähigen Berufsvereinigung, die nach ihrem Wirkungsbereich für die Partei in Betracht kommt oder in Betracht käme, wenn diese noch berufstätig wäre oder ihren Aufenthalt im Inland hätte; die Funktionäre oder Arbeitnehmer bedürfen einer Befugnis der Interessenvertretung oder Berufsvereinigung;
-- 3. wenn die Partei Versicherungsträger ist, ihre Arbeitnehmer sowie ihre Prokuristen, auch wenn diese keine Arbeitnehmer sind, die Mitglieder ihrer jeweils geschäftsführenden Organe, die Arbeitnehmer oder ein Mitglied eines geschäftsführenden Organs eines anderen Versicherungsträgers oder des Hauptverbandes der österreichischen Sozialversicherungsträger;
+- 3. wenn die Partei Versicherungsträger ist, ihre Arbeitnehmer sowie ihre Prokuristen, auch wenn diese keine Arbeitnehmer sind, die Mitglieder ihrer jeweils geschäftsführenden Organe, die Arbeitnehmer oder ein Mitglied eines geschäftsführenden Organs eines anderen Versicherungsträgers oder des Dachverbandes der Sozialversicherungsträger;
 - 4. wenn es sich um eine Rechtsstreitigkeit nach § 65 Abs. 1 Z 7 handelt, die Dienstnehmer, Prokuristen oder Geschäftsführer der Insolvenz-Entgelt-Fonds-Service GmbH hinsichtlich der beklagten Parteien;
 - 5. wenn es sich um Rechtsstreitigkeiten handelt, die Ansprüche nach dem BPGG zum Inhalt haben, die Bediensteten der sonstigen Entscheidungsträger nach § 22 Abs. 1 Z 3 bis 8 BPGG hinsichtlich der beklagten Parteien.
 (2) Vor den Gerichten erster Instanz dürfen sich die Parteien außer durch qualifizierte Personen noch vertreten lassen:
@@ -540,7 +540,7 @@ oder
 § 49a. Die gesetzlichen Zinsen für Forderungen im Zusammenhang mit einem Arbeitsverhältnis (§ 50 Abs. 1) betragen 9,2 vom Hundert pro Jahr über dem am Tag nach dem Eintritt der Fälligkeit geltenden Basiszinssatz. Beruht aber die Verzögerung der Zahlung auf einer vertretbaren Rechtsansicht des Schuldners, so sind nur die sonstigen Bestimmungen über die gesetzlichen Zinsen anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40181312","since":"2017-01-01","amended_by":"BGBl. I Nr. 44/2016"} -->
+<!-- {"label":"§ 50","id":"NOR40214644","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Gegenstand der Arbeitsrechtssachen**
 § 50. (1) Arbeitsrechtssachen sind bürgerliche Rechtsstreitigkeiten
@@ -552,7 +552,7 @@ oder
 - 5a. Über Ansprüche nach dem Bauarbeiter-Schlechtwetterentschädigungsgesetz, BGBl. Nr. 129/1957, in der jeweils geltenden Fassung, zwischen der Urlaubs- und Abfertigungskasse und Arbeitgebern;
 - 6. über Ansprüche gegen die Gehaltskasse auf Zahlung der nach dem Gehaltskassengesetz 1959, BGBl. Nr. 254, gebührenden Bezüge;
 - 7. zwischen Arbeitnehmern und der Mitarbeitervorsorgekasse (MV-Kasse) oder gleichartigen Leistungsträgern im Zusammenhang mit gesetzlichen Abfertigungsansprüchen;
-- 8. zwischen Arbeitnehmern und einer Gebietskrankenkasse über Entgeltansprüche aus der Einlösung von Dienstleistungsschecks nach dem Dienstleistungsscheckgesetz, BGBl. I Nr. 45/2005;
+- 8. zwischen Arbeitnehmern und der Österreichischen Gesundheitskasse über Entgeltansprüche aus der Einlösung von Dienstleistungsschecks nach dem Dienstleistungsscheckgesetz, BGBl. I Nr. 45/2005;
 - 9. zwischen Arbeitnehmern und Personen, die aufgrund der §§ 8 bis 10 des Lohn- und Sozialdumping-Bekämpfungsgesetzes, BGBl. I Nr. 44/2016, für Entgeltansprüche haften.
 (2) Ferner sind Arbeitsrechtssachen Streitigkeiten über Rechte oder Rechtsverhältnisse, die sich aus dem II., V., VI., VII. oder VIII. Teil des ArbVG (betriebsverfassungsrechtliche Streitigkeiten), oder aus gleichartigen österreichischen Rechtsvorschriften ergeben.
 
@@ -940,12 +940,14 @@ ZPO;
 (3) In Angelegenheiten nach Abs. 1 sind die Schriften und Amtshandlungen von den Gerichts-, Justizverwaltungs- und Stempelgebühren befreit.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40133689","since":"2012-01-01","amended_by":"BGBl. I Nr. 135/2011"} -->
+<!-- {"label":"§ 93","id":"NOR40214645","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Ersatz des Aufwandes für Verfahren in Sozialrechtssachen**
 § 93. (1) Die bei den ordentlichen Gerichten im Rahmen ihrer Tätigkeit in Verfahren in Sozialrechtssachen erwachsenden Kosten, in denen ein Träger der Sozialversicherung Partei ist, sind von den Trägern der Sozialversicherung zu tragen; diese Kosten umfassen die den Zeugen, Sachverständigen und Parteien sowie den fachkundigen Laienrichtern zu leistenden Gebühren beziehungsweise Entschädigungen (§ 32).
-(2) Diese Kosten – ausgenommen der Aufwand für Personal und Infrastruktur – sind dem Bund vom Hauptverband der österreichischen Sozialversicherungsträger für das jeweilige laufende Jahr durch Zahlung an die Bundesministerin für Justiz wie folgt zu ersetzen: jährlich am 1. April die Hälfte der Vorjahreszahlung und am 1. Oktober die Hälfte der Vorjahreszahlung unter Berücksichtigung der Differenz zwischen der Vorjahreszahlung und den tatsächlichen gemäß Abs. 1 angefallenen Kosten des Vorjahres. Das Gerichtliche Einbringungsgesetz ist nicht anzuwenden.
-(3) Die oben genannten Beträge sind im Verhältnis der im jeweiligen Vorjahr insgesamt angefallenen Verfahren (§ 65 Abs. 1 Z 1 bis 5 ASGG) zur Zahl der hinsichtlich des jeweiligen einzelnen Versicherungsträgers angefallenen Verfahren vom Hauptverband auf die einzelnen Träger der Sozialversicherung aufzuteilen. Im Einvernehmen mit allen Trägern der Sozialversicherung kann vom Hauptverband auch ein anderer Aufteilungsschlüssel angewandt werden.
+(2) Diese Kosten – ausgenommen der Aufwand für Personal und Infrastruktur – sind dem Bund vom Dachverband der Sozialversicherungsträger für das jeweilige laufende Jahr durch Zahlung an die Bundesministerin für Justiz wie folgt zu ersetzen: jährlich am 1. April die Hälfte der Vorjahreszahlung und am 1. Oktober die Hälfte der Vorjahreszahlung unter Berücksichtigung der Differenz zwischen der Vorjahreszahlung und den tatsächlichen gemäß Abs. 1 angefallenen Kosten des Vorjahres. Das Gerichtliche Einbringungsgesetz ist nicht anzuwenden.
+(3) Die oben genannten Beträge sind im Verhältnis der im jeweiligen Vorjahr insgesamt angefallenen Verfahren (§ 65 Abs. 1 Z 1 bis 5 ASGG) zur Zahl der hinsichtlich des jeweiligen einzelnen Versicherungsträgers angefallenen Verfahren vom Hauptverband (Anm. 1) auf die einzelnen Träger der Sozialversicherung aufzuteilen. Im Einvernehmen mit allen Trägern der Sozialversicherung kann vom Hauptverband (Anm. 1) auch ein anderer Aufteilungsschlüssel angewandt werden.
+(__________________
+Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12011360","since":"1987-01-01"} -->
