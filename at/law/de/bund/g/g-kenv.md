@@ -100,6 +100,14 @@ Die Zusammenfassung von synthetischem Wasserstoff/Methan aus nuklearen Quellen m
 § 8. (1) Anlagen- und erzeugungsspezifische Stammdaten sind zum Zwecke der Generierung von Nachweisen an die Regulierungsbehörde durch den Anlagenbetreiber zu übermitteln. Auch eine indirekte Übermittlung durch die Datenbank des Bilanzgruppenkoordinators oder sonstige durch den Anlagenbetreiber beauftragte Dritte ist zulässig.
 (2) Dem Wirtschaftsprüfer oder dem gerichtlich zertifizierten Sachverständigen, der die Dokumentation gemäß § 130 Abs. 6 GWG 2011 überprüft, ist zum Zwecke der Nachvollziehbarkeit der entwerteten Nachweise Einblick in die Konten der jeweiligen Versorger in der Registerdatenbank der Regulierungsbehörde zu gewähren.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR40217373","since":"2020-01-01","amended_by":"BGBl. II Nr. 47/2022"} -->
+
+**4. Abschnitt**
+**Schlussbestimmungen**
+**Inkrafttreten**
+§ 10. Diese Verordnung tritt mit 1. Jänner 2020 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40217374","since":"2020-01-01"} -->
 
