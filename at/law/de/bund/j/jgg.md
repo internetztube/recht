@@ -143,12 +143,18 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 § 18. Das Gericht kann die Probezeit nach einem Schuldspruch unter Vorbehalt der Strafe, nach einer bedingten Strafnachsicht oder einer bedingten Entlassung aus einer wegen einer Jugendstraftat verhängten Freiheitsstrafe nach Ablauf von mindestens einem Jahr vorzeitig beenden und das Absehen vom Strafausspruch, die bedingte Strafnachsicht oder die bedingte Entlassung für endgültig erklären, wenn neue Tatsachen bekräftigen, daß der Verurteilte keine weiteren strafbaren Handlungen begehen werde. Vor der Beschlußfassung ist der Bewährungshelfer zu hören.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40177418","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
+<!-- {"label":"§ 19","id":"NOR40217785","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Sonderbestimmungen für Straftaten junger Erwachsener**
 § 19. (1) Gegen eine Person, die zur Zeit der Tat das einundzwanzigste Lebensjahr noch nicht vollendet hat, darf auf keine strengere als eine Freiheitsstrafe von fünfzehn Jahren erkannt werden. Das Mindestmaß aller angedrohten zeitlichen Freiheitsstrafen richtet sich nach jenem bei Jugendlichen (§ 5 Z 2 lit. a, 3 und 4).
 (2) § 5 Z 1, 6a und 9, die §§ 7, 8 Abs. 1, 3 und 4, die §§ 12, 13, 14 (soweit er auf §§ 12 und 13 verweist), 15, 16, 17, 17a und 18 gelten in allen Fällen, in denen die Tat vor Vollendung des einundzwanzigsten Lebensjahres begangen wurde, entsprechend.
 (3) Sind Werte oder Schadensbeträge einer Straftat, die vor Vollendung des einundzwanzigsten Lebensjahres begangen wurde, mit jenen einer Straftat, die nach diesem Zeitpunkt begangen wurde, zusammenzurechnen (§ 29 StGB), so richten sich die Strafdrohungen nach § 19 Abs. 1; begründet jedoch allein die Summe der Werte oder Schadensbeträge der nach dem genannten Zeitpunkt begangenen Straftaten eine höhere Strafdrohung, so ist diese maßgeblich.
+(4) Abweichend von Abs. 1 bleibt es bei den Strafandrohungen der allgemeinen Strafgesetze, wenn der Täter eine der folgenden Taten begangen hat und diese mit Freiheitsstrafe im Höchstmaß von mindestens fünf Jahren bedroht ist, wobei auf keine strengere Freiheitsstrafe als von zwanzig Jahren erkannt werden darf:
+- 1. eine strafbare Handlung gegen Leib und Leben,
+- 2. eine strafbare Handlung gegen die sexuelle Integrität und Selbstbestimmung,
+- 3. eine strafbare Handlung nach dem fünfundzwanzigsten Abschnitt des Besonderen Teils des Strafgesetzbuches,
+- 4. eine strafbare Handlung als Mitglied einer kriminellen Vereinigung oder
+- 5. das Anführen einer und die Beteiligung an einer terroristischen Vereinigung (§ 278b StGB).
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40041477","since":"2003-07-01","amended_by":"BGBl. I Nr. 30/2003"} -->
