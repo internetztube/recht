@@ -158,7 +158,7 @@ für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stun
 (7) Liegen zusätzliche Behinderungen vor, so ist der Pflegebedarf gemäß § 4 festzustellen. Ergibt diese Beurteilung eine höhere Einstufung, so gebührt das entsprechende Pflegegeld.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40168008","since":"2016-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40215950","since":"2020-01-01","amended_by":"BGBl. I Nr. 80/2019"} -->
 
 **3. ABSCHNITT**
 **Pflegegeld**
@@ -355,7 +355,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten Pflegegelder im Inland trägt der Bund bzw. der zuständige Unfallversicherungsträger.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40202366","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 21a","id":"NOR40215212","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **3a. ABSCHNITT**
 **Zuwendungen aus dem Unterstützungsfonds**
@@ -394,10 +394,10 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
   - m) Einbringungsdatum des Ansuchens,
   - n) Höhe der gewährten Zuwendung,
   - o) Datum der Erledigung des Ansuchens.
-(7) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, die in Abs. 6 Z 1 angeführten Datenarten im Einzelfall aus der Anwendung Pflegegeldinformation – PFIF des Hauptverbandes der österreichischen Sozialversicherungsträger abzufragen.
+(7) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, die in Abs. 6 Z 1 angeführten Datenarten im Einzelfall aus der Anwendung Pflegegeldinformation – PFIF des Dachverbandes der Sozialversicherungsträger abzufragen.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40202367","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 21b","id":"NOR40215213","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 21b. (1) Zum Zweck der Unterstützung der 24-Stunden-Betreuung pflegebedürftiger Personen im Sinne des HBeG können nach Maßgabe der dafür zur Verfügung stehenden Mittel aus dem Unterstützungsfonds für Menschen mit Behinderung (§ 22 des Bundesbehindertengesetzes) Zuwendungen an pflegebedürftige Personen oder deren Angehörige gewährt werden.
 (2) Voraussetzungen für die Gewährung einer Zuwendung sind:
@@ -439,7 +439,7 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
   - c) Geburtsdatum,
   - d) Versicherungsstatus,
   - e) Adresse.
-(8) Zur Feststellung, ob eine selbstständige Personenbetreuungskraft im gesetzlichen Ausmaß (voll)versichert und im Haushalt des jeweiligen Förderungswerbers bzw. der jeweiligen Förderungswerberin angemeldet ist, wird das Bundesamt für Soziales und Behindertenwesen ermächtigt, die in Abs. 7 Z 3 genannten personenbezogenen Daten, regelmäßig und automationsunterstützt vom Hauptverband der österreichischen Sozialversicherungsträger sowie über die gemäß § 2a SMSG, BGBl. I Nr. 18/2017, geführte Kontaktdatenbank abzufragen und zu verarbeiten.
+(8) Zur Feststellung, ob eine selbstständige Personenbetreuungskraft im gesetzlichen Ausmaß (voll)versichert und im Haushalt des jeweiligen Förderungswerbers bzw. der jeweiligen Förderungswerberin angemeldet ist, wird das Bundesamt für Soziales und Behindertenwesen ermächtigt, die in Abs. 7 Z 3 genannten personenbezogenen Daten, regelmäßig und automationsunterstützt vom Dachverband der Sozialversicherungsträger sowie über die gemäß § 2a SMSG, BGBl. I Nr. 18/2017, geführte Kontaktdatenbank abzufragen und zu verarbeiten.
 (9) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zur Erfüllung der ihm obliegenden Aufgaben im Zusammenhang mit der Kostenabrechnung und zur Information, personenbezogene Daten an die Länder, an den Fonds Soziales Wien und an die Pensionsversicherungsanstalt elektronisch zu übermitteln.
 (10) Die Zugriffsberechtigung auf die nach Abs. 7 und 8 im Rahmen der Vollziehung der Förderabwicklung verarbeiteten personenbezogenen Daten, sowie auf die gemäß Abs. 9 an die Länder, den Fonds Soziales Wien und an die Pensionsversicherungsanstalt übermittelten personenbezogenen Daten wird Bediensteten des Bundesamtes für Soziales und Behindertenwesen sowie, gemäß § 2a Abs. 3 SMSG, BGBl. I Nr. 18/2017, einzelnen Bediensteten des Bundesministeriums für Arbeit, Soziales, Gesundheit und Konsumentenschutz, zur Erfüllung der mit der Förderabwicklung verbundenen Aufgaben, eingeräumt.
 (11) Das Bundesamt für Soziales und Behindertenwesen hat die im Rahmen der Förderabwicklung und im Zuge der Kostenabrechnung verarbeiteten personenbezogenen Daten unverzüglich zu löschen, wenn sie zur Erfüllung der gesetzlichen Aufgaben nicht mehr erforderlich sind.
@@ -479,12 +479,12 @@ beim Bundesamt für Soziales und Behindertenwesen einzubringen. Wird der Antrag 
 (4) § 9 Abs. 4 ist sinngemäß anzuwenden; die Entziehung oder Neubemessung des Pflegekarenzgeldes sowie der Kinderzuschläge wird mit dem Tag wirksam, an dem diese Änderung eingetreten ist.
 
 ## § 21e
-<!-- {"label":"§ 21e","id":"NOR40202368","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 21e","id":"NOR40215214","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 21e. (1) Wenn ein Angehöriger erklärt, eine Pflegekarenz oder Pflegeteilzeit in Anspruch nehmen zu wollen, und das Verfahren auf Gewährung oder Erhöhung des Pflegegeldes noch nicht abgeschlossen ist, hat der Entscheidungsträger (§ 22) dieses Verfahren grundsätzlich binnen zwei Wochen ab Einlangen der Erklärung abzuschließen.
 (2) Die Auszahlung des Pflegekarenzgeldes sowie der Kinderzuschläge erfolgt jeweils an einem bestimmten Tag im Monat für einen Monat im Nachhinein. Diese Geldleistungen sind bargeldlos zu erbringen, wenn und solange der Anspruchsberechtigte nicht ausdrücklich Barzahlung verlangt.
 (3) Wird die Pflegekarenz, die Pflegeteilzeit oder die Familienhospizkarenz vorzeitig beendet (14 Tage nach Wegfall des Grundes für die jeweilige Maßnahme), so ist zu viel ausbezahltes Pflegekarenzgeld zurückzuzahlen.
-(4) Der Hauptverband der österreichischen Sozialversicherungsträger ist verpflichtet, dem Bundesamt für Soziales und Behindertenwesen auf automationsunterstütztem Weg die Bemessungsgrundlagen für die Berechnung der Höhe des Pflegekarenzgeldes zu übermitteln.
+(4) Der Dachverband der Sozialversicherungsträger ist verpflichtet, dem Bundesamt für Soziales und Behindertenwesen auf automationsunterstütztem Weg die Bemessungsgrundlagen für die Berechnung der Höhe des Pflegekarenzgeldes zu übermitteln.
 (5) Die Bundesrechenzentrum GmbH hat als Auftragsverarbeiter gemäß Art. 4 Z 8 der Datenschutz-Grundverordnung bei der Berechnung und Zahlbarstellung des Pflegekarenzgeldes sowie an der Durchführung der Verfahren mitzuwirken.
 (6) Das Bundesamt für Soziales und Behindertenwesen ist zur Verarbeitung von personenbezogenen Daten insoweit ermächtigt, als diese zur Erfüllung der in § 21d Abs. 1 normierten gesetzlichen Aufgaben eine wesentliche Voraussetzung sind. Die in Frage kommenden Datenarten sind:
 - 1. Stammdaten der Antragsteller:
@@ -515,7 +515,7 @@ beim Bundesamt für Soziales und Behindertenwesen einzubringen. Wird der Antrag 
 (3) In Fällen einer Familienhospizkarenz sind die Abs. 1 und 2 sinngemäß anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40154075","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40215215","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **4. ABSCHNITT**
 **Entscheidungsträger**
@@ -523,26 +523,26 @@ beim Bundesamt für Soziales und Behindertenwesen einzubringen. Wird der Antrag 
 Für Personen nach
 - 1. § 3 Abs. 1 Z 1 lit. a bis d und f sowie Z 7 der für die Gewährung der Vollrente, Pension oder des Sonderruhegeldes zuständige Sozialversicherungsträger; in jenem Bereich, in dem die Allgemeine Unfallversicherungsanstalt für die Gewährung der Vollrente zuständig ist, die Pensionsversicherungsanstalt;
 - 2. § 3 Abs. 1 Z 2 und 3 der zuständige Unfallversicherungsträger; in jenem Bereich, in dem die Allgemeine Unfallversicherungsanstalt zuständig ist, die Pensionsversicherungsanstalt;
-- 3. § 3 Abs. 1 Z 4 lit. a bis i und k sowie Z 9 die Versicherungsanstalt öffentlich Bediensteter;
-- 4. § 3 Abs. 1 Z 4 lit. j und l die Versicherungsanstalt für Eisenbahnen und Bergbau und
+- 3. § 3 Abs. 1 Z 4 lit. a bis i und k sowie Z 9 die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau;
+- 4. § 3 Abs. 1 Z 4 lit. j und l die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau und
 - 5. § 3 Abs. 1 Z 1 lit. e und g, Z 5, Z 6, Z 8 und Z 10 sowie § 3a die Pensionsversicherungsanstalt.
 (2) Bezüglich der örtlichen Zuständigkeit gelten die beim jeweiligen Entscheidungsträger in Vollziehung der im § 3 genannten Normen anzuwendenden Bestimmungen.
 (3) Der Bundesminister für Arbeit und Soziales ist ermächtigt, durch Verordnung die Durchführung des Bundespflegegeldgesetzes einem Entscheidungsträger zu entziehen und einem anderen Entscheidungsträger zu übertragen, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40154076","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 23","id":"NOR40215216","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **5. ABSCHNITT**
 **Kostenersatz**
-§ 23. (1) Der Bund hat den Trägern der gesetzlichen Pensionsversicherung die in der nach den Rechnungsvorschriften für die Sozialversicherungsträger zu erstellenden gesonderten Erfolgsrechnung nach diesem Bundesgesetz nachgewiesenen Aufwendungen für das Pflegegeld, die Sachleistungen, die Reisekosten, den vertrauensärztlichen Dienst und die sonstige Betreuung, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen zu ersetzen. Dabei sind Ersätze für Leistungsaufwendungen sowie sonstige Erträge in Abzug zu bringen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und vom Bund in der Höhe des festgesetzten Pauschalbetrages ersetzt werden. Der Bundesminister für Arbeit und Soziales hat die Pauschalbeträge nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
+§ 23. (1) Der Bund hat den Trägern der gesetzlichen Pensionsversicherung die in der nach den Rechnungsvorschriften für die Sozialversicherungsträger zu erstellenden gesonderten Erfolgsrechnung nach diesem Bundesgesetz nachgewiesenen Aufwendungen für das Pflegegeld, die Sachleistungen, die Reisekosten, den vertrauensärztlichen Dienst und die sonstige Betreuung, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen zu ersetzen. Dabei sind Ersätze für Leistungsaufwendungen sowie sonstige Erträge in Abzug zu bringen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und vom Bund in der Höhe des festgesetzten Pauschalbetrages ersetzt werden. Der Bundesminister für Arbeit und Soziales hat die Pauschalbeträge nach Anhörung des Dachverbandes der Sozialversicherungsträger im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
 (2) Der Bund hat den Trägern der gesetzlichen Unfallversicherung den Aufwand für das auf Grund akausaler Behinderungen geleistete Pflegegeld und den entsprechenden Anteil an den Verwaltungsaufwendungen hiefür zu ersetzen, wobei Ersätze für das auf Grund akausaler Behinderungen geleistete Pflegegeld in Abzug zu bringen sind. Der Aufwand für das auf Grund akausaler Behinderungen geleistete Pflegegeld kann pauschal ermittelt und vom Bund in der Höhe des festgesetzten Pauschalbetrages ersetzt werden. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat den Pauschalbetrag im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Im Übrigen ist Abs. 1 dritter und vierter Satz anzuwenden. Für die finanzielle Vollziehung der Aufgaben gemäß § 22 Abs. 1 Z 1 und Z 2 hat die Pensionsversicherungsanstalt als Entscheidungsträger nach diesem Bundesgesetz im Bereich der Allgemeinen Unfallversicherungsanstalt einen eigenen Rechenkreis als Teil ihres Rechnungsabschlusses einzurichten, der eine Zuordnung der für die Erfüllung dieser Aufgaben erforderlichen Aufwände sowie der damit verbundenen Erträge eindeutig ermöglicht, und im Zuge des jährlichen Rechnungsabschlusses eine eigene Erfolgsrechnung für diesen Aufgabenbereich zu erstellen.
-(3) Der Bund hat ab 1. Jänner 2011 bis 31. Dezember 2011 der von der ÖBBHolding AG gemäß § 52a des Bundesbahngesetzes, BGBl. Nr. 825/1992, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 95/2009, mit Angelegenheiten nach dem Bundespflegegeldgesetz beauftragten Gesellschaft und ab 1. Jänner 2012 der Versicherungsanstalt für Eisenbahnen und Bergbau, als Entscheidungsträger gemäß § 22 Abs. 1 Z 4, die in der Erfolgsrechnung nachgewiesenen Aufwendungen für das Pflegegeld sowie die den in Abs. 1 erster Satz angeführten weiteren Aufwendungen entsprechenden Aufwendungen analog Abs. 1 zu ersetzen, soweit diese den Anteil des Beitragsaufkommens für die gemäß § 472a des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, versicherten aktiven Bediensteten, der einem Beitragssatz von 0,8 vH entspricht, übersteigen.
-(3a) Die von der ÖBBHolding AG gemäß § 52a des Bundesbahngesetzes in der Fassung des Bundesgesetzes BGBl. I Nr.95/2009 beauftragte Gesellschaft oder deren Rechtsnachfolger hat, so lange dies von der Versicherungsanstalt für Eisenbahnen und Bergbau benötigt wird, ihre IT-Systeme und Unterstützungseinrichtungen entsprechend den Anforderungen der Versicherungsanstalt für Eisenbahnen und Bergbau gegen Entgelt zur Erfüllung der Aufgaben gemäß § 22 Abs. 1 Z 4 weiterhin einzusetzen und für die Versicherungsanstalt für Eisenbahnen und Bergbau entsprechend deren Bedarf nutzbar zu machen.
-(3b) Für die finanzielle Vollziehung der Aufgaben gemäß § 22 Abs. 1 Z 4 hat die Versicherungsanstalt für Eisenbahnen und Bergbau einen eigenen Rechenkreis als Teil ihres Rechnungsabschlusses einzurichten, der eine Zuordnung der für die Erfüllung dieser Aufgaben erforderlichen Aufwände sowie der damit verbundenen Erträge und der Ausgleichszahlungen gemäß Abs. 3c der ÖBBHolding AG oder deren Rechtsnachfolger eindeutig ermöglicht und im Zuge des jährlichen Rechnungsabschlusses eine eigene Erfolgsrechnung für diesen Aufgabenbereich zu erstellen.
-(3c) Der vom Bund gemäß Abs. 3 der Versicherungsanstalt für Eisenbahnen und Bergbau nicht abgegoltene Teil ihrer Aufwände ist durch die ÖBBHolding AG oder deren Rechtsnachfolger auszugleichen, wobei die ÖBBHolding AG diesen Aufwand von den betroffenen Gesellschaften ersetzt erhält. Dazu hat die ÖBBHolding AG oder deren Rechtsnachfolger der Versicherungsanstalt für Eisenbahnen und Bergbau den Anteil am Beitragsaufkommen gemäß Abs. 3, der einem Beitragssatz von 0,8 vH entspricht, zum ersten Tag jeden Monats, beginnend mit 1. Jänner 2012, anzuweisen. Die ÖBBHolding AG oder deren Rechtsnachfolger hat diese Ausgleichzahlung, nach Abstimmung mit der Versicherungsanstalt für Eisenbahnen und Bergbau, entsprechend der Fälligkeit der Pflegegeldzahlungen zeitgerecht vorzufinanzieren und bereits die Auszahlung der am 1. Jänner 2012 fälligen Pflegegeldzahlungen zu gewährleisten. Diese Vorfinanzierung wird jeweils mit dem zum ersten Tag jeden Monats fälligen Anteil am Beitragsaufkommen gegenverrechnet.
-(3d) Die ÖBBHolding AG oder deren Rechtsnachfolger haben für den von ihnen an die Versicherungsanstalt für Eisenbahnen und Bergbau zu leistenden Aufwandsersatz keinen Anspruch gegenüber dem Bund.
-(4) Der Bund hat den Trägern der gesetzlichen Pensions- und Unfallversicherung und der Versicherungsanstalt für Eisenbahnen und Bergbau den nach Abs. 1 bis 3 gebührenden Kostenersatz monatlich im erforderlichen Ausmaß unter Bedachtnahme auf seine Kassenlage zu bevorschussen.
-(5) Der Bund hat der Pensionsversicherungsanstalt als Entscheidungsträger gemäß § 22 Abs. 1 Z 5 und der Versicherungsanstalt öffentlich Bediensteter als Entscheidungsträger gemäß § 22 Abs. 1 Z 3 für Bezieher einer Leistung nach § 3 Abs. 1 Z 4 lit. b, c und e sowie § 3 Abs. 1 Z 9 die in der Erfolgsrechnung nachgewiesenen Aufwendungen für das Pflegegeld sowie die in Abs. 1 erster Satz angeführten weiteren Aufwendungen analog Abs. 1 zu ersetzen. Der Bund hat diesen Entscheidungsträgern den gebührenden Kostenersatz monatlich im erforderlichen Ausmaß unter Bedachtnahme auf seine Kassenlage zu bevorschussen. Dies gilt für die Versicherungsanstalt öffentlich Bediensteter insoweit nicht, als die Leistungen unter entsprechender Anwendung der §§ 4 und 5 Abs. 2 Bundespensionsamtübertragungs-Gesetz, BGBl. I Nr. 89/2006, aus Mitteln des Bundes erbracht werden.
+(3) Der Bund hat ab 1. Jänner 2011 bis 31. Dezember 2011 der von der ÖBBHolding AG gemäß § 52a des Bundesbahngesetzes, BGBl. Nr. 825/1992, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 95/2009, mit Angelegenheiten nach dem Bundespflegegeldgesetz beauftragten Gesellschaft und ab 1. Jänner 2012 der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau, als Entscheidungsträger gemäß § 22 Abs. 1 Z 4, die in der Erfolgsrechnung nachgewiesenen Aufwendungen für das Pflegegeld sowie die den in Abs. 1 erster Satz angeführten weiteren Aufwendungen entsprechenden Aufwendungen analog Abs. 1 zu ersetzen, soweit diese den Anteil des Beitragsaufkommens für die gemäß § 472a des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, versicherten aktiven Bediensteten, der einem Beitragssatz von 0,8 vH entspricht, übersteigen.
+(3a) Die von der ÖBBHolding AG gemäß § 52a des Bundesbahngesetzes in der Fassung des Bundesgesetzes BGBl. I Nr.95/2009 beauftragte Gesellschaft oder deren Rechtsnachfolger hat, so lange dies von der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau benötigt wird, ihre IT-Systeme und Unterstützungseinrichtungen entsprechend den Anforderungen der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau gegen Entgelt zur Erfüllung der Aufgaben gemäß § 22 Abs. 1 Z 4 weiterhin einzusetzen und für die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau entsprechend deren Bedarf nutzbar zu machen.
+(3b) Für die finanzielle Vollziehung der Aufgaben gemäß § 22 Abs. 1 Z 4 hat die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau einen eigenen Rechenkreis als Teil ihres Rechnungsabschlusses einzurichten, der eine Zuordnung der für die Erfüllung dieser Aufgaben erforderlichen Aufwände sowie der damit verbundenen Erträge und der Ausgleichszahlungen gemäß Abs. 3c der ÖBBHolding AG oder deren Rechtsnachfolger eindeutig ermöglicht und im Zuge des jährlichen Rechnungsabschlusses eine eigene Erfolgsrechnung für diesen Aufgabenbereich zu erstellen.
+(3c) Der vom Bund gemäß Abs. 3 der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau nicht abgegoltene Teil ihrer Aufwände ist durch die ÖBBHolding AG oder deren Rechtsnachfolger auszugleichen, wobei die ÖBBHolding AG diesen Aufwand von den betroffenen Gesellschaften ersetzt erhält. Dazu hat die ÖBBHolding AG oder deren Rechtsnachfolger der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau den Anteil am Beitragsaufkommen gemäß Abs. 3, der einem Beitragssatz von 0,8 vH entspricht, zum ersten Tag jeden Monats, beginnend mit 1. Jänner 2012, anzuweisen. Die ÖBBHolding AG oder deren Rechtsnachfolger hat diese Ausgleichzahlung, nach Abstimmung mit der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau, entsprechend der Fälligkeit der Pflegegeldzahlungen zeitgerecht vorzufinanzieren und bereits die Auszahlung der am 1. Jänner 2012 fälligen Pflegegeldzahlungen zu gewährleisten. Diese Vorfinanzierung wird jeweils mit dem zum ersten Tag jeden Monats fälligen Anteil am Beitragsaufkommen gegenverrechnet.
+(3d) Die ÖBBHolding AG oder deren Rechtsnachfolger haben für den von ihnen an die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau zu leistenden Aufwandsersatz keinen Anspruch gegenüber dem Bund.
+(4) Der Bund hat den Trägern der gesetzlichen Pensions- und Unfallversicherung und der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau den nach Abs. 1 bis 3 gebührenden Kostenersatz monatlich im erforderlichen Ausmaß unter Bedachtnahme auf seine Kassenlage zu bevorschussen.
+(5) Der Bund hat der Pensionsversicherungsanstalt als Entscheidungsträger gemäß § 22 Abs. 1 Z 5 und der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau als Entscheidungsträger gemäß § 22 Abs. 1 Z 3 für Bezieher einer Leistung nach § 3 Abs. 1 Z 4 lit. b, c und e sowie § 3 Abs. 1 Z 9 die in der Erfolgsrechnung nachgewiesenen Aufwendungen für das Pflegegeld sowie die in Abs. 1 erster Satz angeführten weiteren Aufwendungen analog Abs. 1 zu ersetzen. Der Bund hat diesen Entscheidungsträgern den gebührenden Kostenersatz monatlich im erforderlichen Ausmaß unter Bedachtnahme auf seine Kassenlage zu bevorschussen. Dies gilt für die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau insoweit nicht, als die Leistungen unter entsprechender Anwendung der §§ 4 und 5 Abs. 2 Bundespensionsamtübertragungs-Gesetz, BGBl. I Nr. 89/2006, aus Mitteln des Bundes erbracht werden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40149430","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
@@ -562,14 +562,14 @@ Für Personen nach
 (4) Anträge auf Zuerkennung oder Erhöhung des Pflegegeldes sind ohne Durchführung eines Ermittlungsverfahrens zurückzuweisen, wenn seit Rechtskraft der letzten Entscheidung noch kein Jahr verstrichen ist und keine wesentliche Änderung der Anspruchsvoraussetzungen glaubhaft bescheinigt ist.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40205191","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 25a","id":"NOR40215217","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Begutachtung**
 § 25a. (1) Auf Wunsch des Pflegebedürftigen oder seines gesetzlichen Vertreters (§ 1034 ABGB) ist bei der Untersuchung die Anwesenheit und Anhörung einer Person seines Vertrauens zu ermöglichen. Hieraus entstehende Kosten werden nicht ersetzt.
 (2) Bei der Begutachtung von pflegebedürftigen Personen in stationären Einrichtungen sind zur Beurteilung der konkreten Pflegesituation auch Informationen des Pflegepersonals einzuholen und die Pflegedokumentation zu berücksichtigen.
 (3) Bei pflegebedürftigen Personen, die durch ambulante Dienste betreut werden, sind bei der Begutachtung zur Verfügung gestellte Pflegedokumentationen zu berücksichtigen.
 (4) Bei pflegebedürftigen Personen, die im Rahmen eines Betreuungsverhältnisses im Sinne des HBeG oder gemäß § 159 GewO 1994 betreut werden, sind bei der Begutachtung Informationen der Betreuungskräfte zur Beurteilung der konkreten Pflegesituation einzuholen und zur Verfügung gestellte Betreuungsdokumentationen und Haushaltsbücher zu berücksichtigen. Die Betreuungskräfte sind dabei zur Auskunft verpflichtet; hieraus entstehende Kosten werden nicht ersetzt.
-(5) Für die Ausbildung von Personen, die zur Erstellung von Gutachten in Angelegenheiten des Pflegegeldes herangezogen werden dürfen, haben die Pensionsversicherungsträger nach dem ASVG – gemeinsam mit den Trägern der Pensionsversicherung nach dem GSVG und dem BSVG, der Versicherungsanstalt öffentlich Bediensteter und dem Bundesamt für Soziales und Behindertenwesen – im Rahmen eines gemeinnützigen Vereines eine Akademie für ärztliche und pflegerische Begutachtung aufzubauen und zu betreiben.
+(5) Für die Ausbildung von Personen, die zur Erstellung von Gutachten in Angelegenheiten des Pflegegeldes herangezogen werden dürfen, haben die Pensionsversicherungsträger nach dem ASVG – gemeinsam mit den Trägern der Pensionsversicherung nach dem GSVG und dem BSVG, der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau und dem Bundesamt für Soziales und Behindertenwesen – im Rahmen eines gemeinnützigen Vereines eine Akademie für ärztliche und pflegerische Begutachtung aufzubauen und zu betreiben.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40168011","since":"2015-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
@@ -617,11 +617,11 @@ Für Personen nach
 § 32. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 3 genannten Normen verarbeiteten personenbezogenen Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind personenbezogene Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes zu verarbeiten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40202370","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 33","id":"NOR40215218","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Mitwirkung**
 § 33. (1) Die Entscheidungsträger und die übrigen Träger der Sozialversicherung, die Bezirksverwaltungsbehörden und Ämter der Landesregierungen sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes erforderlichen personenbezogenen Daten betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis (§ 3), Art und Einschätzung der Gesundheitsschädigung, das sind personenbezogene Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zu übermitteln.
-(2) Die Entscheidungsträger (§ 22) sind verpflichtet, dem Hauptverband der österreichischen Sozialversicherungsträger auf Verlangen folgende personenbezogene Daten zur automationsunterstützten Besorgung der Statistik der Pflegevorsorge im Einzelfall zu übermitteln:
+(2) Die Entscheidungsträger (§ 22) sind verpflichtet, dem Dachverband der Sozialversicherungsträger auf Verlangen folgende personenbezogene Daten zur automationsunterstützten Besorgung der Statistik der Pflegevorsorge im Einzelfall zu übermitteln:
 - 1. Versicherungsnummer der Bezieher von Pflegegeld und Ordnungsbegriff des Entscheidungsträgers
 - 2. Geschlecht der Bezieher von Pflegegeld
 - 3. Postleitzahl und Bundesland des Wohnsitzes der Pflegegeldbezieher
@@ -641,22 +641,22 @@ Für Personen nach
 - 17. Höhe des Betrages, der gemäß § 18 Abs. 2 an den Empfänger des Kostenersatzes ausbezahlt wird.
 (3) Die Bezirksverwaltungsbehörden, die Ämter der Landesregierungen, die Sozialhilfeverbände, der Fonds Soziales Wien, die Gemeinden, die Abgabenbehörden des Bundes, die öffentlichen und privaten Krankenanstalten, die Krankenfürsorgeanstalten, die privaten stationären Betreuungs- und Pflegeeinrichtungen sowie die gesetzlichen beruflichen Vertretungen der Rechtsanwälte sind verpflichtet, auf begründetes Ersuchen der Entscheidungsträger oder der Gerichte im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken, wenn dies im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist. Die Mitwirkungspflicht umfasst auch die Übermittlung von personenbezogenen Daten im Sinne des Abs. 1.
 (4) Ist in Angelegenheiten nach diesem Bundesgesetz der in § 22 Abs. 1 Z 3 genannte Entscheidungsträger zuständig, so hat die Bundesrechenzentrum GmbH als Auftragsverarbeiter gemäß Art. 4 Z 8 der Datenschutz-Grundverordnung an der Berechnung und Zahlbarstellung des Pflegegeldes sowie an der Durchführung von Verfahren nach diesem Bundesgesetz mitzuwirken.
-(5) Die Ämter der Landesregierungen, der Landesschulrat für Oberösterreich, die Österreichische Post AG, die Telekom Austria AG und die Österreichische Postbus AG sind verpflichtet, der Versicherungsanstalt öffentlich Bediensteter als Entscheidungsträger gemäß § 22 Abs. 1 Z 3 sowie der Pensionsversicherungsanstalt als Entscheidungsträger gemäß § 22 Abs. 1 Z 5 sämtliche für die Übernahme der Pflegegeldfälle auf Grund des Bundesgesetzes BGBl. I Nr. 58/2011 erforderlichen personenbezogenen Daten in elektronisch verwertbarer Form zeitgerecht zu überlassen.
-(6) Der Hauptverband der österreichischen Sozialversicherungsträger hat zur Feststellung der Voraussetzungen oder der Höhe einer pflegebezogenen Leistung der Sozialhilfe oder der Bedarfsorientierten Mindestsicherung sowie für das damit im Zusammenhang stehende Kostenerstattungs- und Rückersatzverfahren den Ländern auf Anfrage folgende hiefür erforderliche personenbezogene Daten elektronisch durch eine Abfragemöglichkeit bei der Bundespflegegeld-Datenbank zur Verfügung zu stellen:
+(5) Die Ämter der Landesregierungen, der Landesschulrat für Oberösterreich, die Österreichische Post AG, die Telekom Austria AG und die Österreichische Postbus AG sind verpflichtet, der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau als Entscheidungsträger gemäß § 22 Abs. 1 Z 3 sowie der Pensionsversicherungsanstalt als Entscheidungsträger gemäß § 22 Abs. 1 Z 5 sämtliche für die Übernahme der Pflegegeldfälle auf Grund des Bundesgesetzes BGBl. I Nr. 58/2011 erforderlichen personenbezogenen Daten in elektronisch verwertbarer Form zeitgerecht zu überlassen.
+(6) Der Dachverband der Sozialversicherungsträger hat zur Feststellung der Voraussetzungen oder der Höhe einer pflegebezogenen Leistung der Sozialhilfe oder der Bedarfsorientierten Mindestsicherung sowie für das damit im Zusammenhang stehende Kostenerstattungs- und Rückersatzverfahren den Ländern auf Anfrage folgende hiefür erforderliche personenbezogene Daten elektronisch durch eine Abfragemöglichkeit bei der Bundespflegegeld-Datenbank zur Verfügung zu stellen:
 - 1. Pflegegeldstufe, Anweisungsbetrag der Leistung und Anweisungsmonat,
 - 2. Beginn der Leistung,
 - 3. Datum und Grund der Einstellung des Leistungsbezuges.
-Die beim Hauptverband der österreichischen Sozialversicherungsträger dafür anfallenden Kosten sind von den Ländern zu ersetzen.
+Die beim Dachverband der Sozialversicherungsträger dafür anfallenden Kosten sind von den Ländern zu ersetzen.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40202371","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 33a","id":"NOR40215219","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **6a. Abschnitt**
 **Qualitätssicherung**
 **Qualitätssicherung**
 § 33a. (1) Die Entscheidungsträger (§ 22) können Maßnahmen zur Qualitätssicherung durchführen. Insbesondere können sie in Form von Hausbesuchen überprüfen, ob eine den Bedürfnissen der pflegebedürftigen Person entsprechende Pflege gegeben ist und erforderlichenfalls durch Information und Beratung zu deren Verbesserung beitragen. Dabei sollen nach Möglichkeit auch die an der konkreten Pflegesituation beteiligten Personen einbezogen werden. Solche Hausbesuche können auch auf Wunsch der pflegebedürftigen Person oder der Angehörigen durchgeführt werden.
 (2) Die Entscheidungsträger (§ 22) können pflegenden Angehörigen, die im Rahmen eines Hausbesuches gemäß Abs. 1 psychische Belastungen angegeben haben, als Beitrag zur Prävention und als weitere qualitätssichernde Maßnahme Unterstützungsgespräche anbieten.
-(3) Die Sozialversicherungsanstalt der Bauern ist ermächtigt, die für die Durchführung der Unterstützungsgespräche nach Abs. 2 notwendigen, personenbezogenen Daten zu verarbeiten. Folgende Datenarten werden dabei verarbeitet:
+(3) Die Sozialversicherungsanstalt der Selbständigen ist ermächtigt, die für die Durchführung der Unterstützungsgespräche nach Abs. 2 notwendigen, personenbezogenen Daten zu verarbeiten. Folgende Datenarten werden dabei verarbeitet:
 - 1. personenbezogene Daten der pflegebedürftigen Person:
   - a) Sozialversicherungsnummer,
   - b) Pflegegeldstufe,
@@ -678,7 +678,7 @@ Die beim Hauptverband der österreichischen Sozialversicherungsträger dafür an
   - k) Energieressourcen,
   - l) Ziele zur Entlastung der Situation,
   - m) Empfehlungen durch Berater.
-(4) Die Sozialversicherungsanstalt der Bauern ist verpflichtet, die in Abs. 3 angeführten personenbezogenen Daten im Einzelfall der Anwendung Pflegegeldinformation – PFIF des Hauptverbandes der österreichischen Sozialversicherungsträger zur Selektionsmöglichkeit für weitere Qualitätssicherungsmaßnahmen und zur Besorgung der Statistik elektronisch zu übermitteln.
+(4) Die Sozialversicherungsanstalt der Selbständigen ist verpflichtet, die in Abs. 3 angeführten personenbezogenen Daten im Einzelfall der Anwendung Pflegegeldinformation – PFIF des Dachverbandes der Sozialversicherungsträger zur Selektionsmöglichkeit für weitere Qualitätssicherungsmaßnahmen und zur Besorgung der Statistik elektronisch zu übermitteln.
 
 ## § 33b
 <!-- {"label":"§ 33b","id":"NOR40205192","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
@@ -784,7 +784,7 @@ Solche Projekte sind insbesondere:
 (2) Allen am 1. Juli 1993 noch nicht rechtskräftig abgeschlossenen Verfahren sind für die Zeit bis zum 30. Juni 1993 die bis zu diesem Zeitpunkt jeweils für die Beurteilung des Anspruches geltenden Bestimmungen der im § 3 genannten Normen zugrunde zu legen; § 38 Abs. 1 erster Satz und Abs. 2 gelten sinngemäß. Dies gilt auch für gerichtliche Verfahren.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40168013","since":"2016-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
+<!-- {"label":"§ 44","id":"NOR40215951","since":"2020-01-01","amended_by":"BGBl. I Nr. 80/2019"} -->
 
 § 44. (1) Ab 1. Juli 1993 ist ein Ausgleich zu leisten, wenn
 - 1. das Pflegegeld gemäß § 38 oder § 40 betragsmäßig geringer ist als die bisherige pflegebezogene Geldleistung (einschließlich allfälliger Sonderzahlungsanteile),
