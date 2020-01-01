@@ -121,7 +121,7 @@ Die Einrichtung reduzierter Organisationsformen ist mit Ausnahme von Departments
 - 2. Herzchirurgie, Traumaversorgung, Kinder- und Jugendheilkunde (inklusive Kinder- und Jugendchirurgie), Transplantationschirurgie, Interventionelle Kardiologie für Personen, die das 14. Lebensjahr noch nicht vollendet haben, sowie Onkologische Versorgung und Stammzelltransplantation für Personen, die das 18. Lebensjahr noch nicht vollendet haben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40211915","since":"2019-01-16","amended_by":"BGBl. I Nr. 13/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40211914","since":"2020-01-01","amended_by":"BGBl. I Nr. 13/2019"} -->
 
 **Hauptstück B.**
 **Allgemeine Bestimmungen für die Errichtung und den Betrieb von Krankenanstalten.**
@@ -156,7 +156,7 @@ eine wesentliche Verbesserung des Versorgungsangebots nachgewiesen werden kann.
 (7) Durch die Landesgesetzgebung sind nähere Vorschriften über die Voraussetzungen zur Bewilligung der Errichtung und des Betriebes sowie die Sperre einer Krankenanstalt, die entgegen den Bestimmungen der Abs. 2 bis 4 betrieben wird, zu erlassen.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40211917","since":"2019-01-16","amended_by":"BGBl. I Nr. 13/2019"} -->
+<!-- {"label":"§ 3a","id":"NOR40211916","since":"2020-01-01","amended_by":"BGBl. I Nr. 13/2019"} -->
 
 **Zulassungsverfahren für selbstständige Ambulatorien**
 § 3a. (1) Selbständige Ambulatorien bedürfen, sofern § 42d nicht anderes bestimmt, sowohl zu ihrer Errichtung als auch zu ihrem Betrieb einer Bewilligung der Landesregierung. Anträge auf Erteilung der Bewilligung zur Errichtung haben den Anstaltszweck und das in Aussicht genommene Leistungsangebot (Leistungsspektrum, Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie Leistungsvolumen einschließlich vorgesehener Personalausstattung, insbesondere vorgesehene Anzahl von Ärzten bzw. Zahnärzten) genau zu bezeichnen. Eine Vorabfeststellung zu den Voraussetzungen des Abs. 3 ist zulässig.
@@ -627,7 +627,7 @@ unter Einhaltung der Datenschutz-Grundverordnung zu verarbeiten.
 (3) Im Falle eines Angliederungsvertrages gelten die von der Hauptanstalt in der angegliederten Anstalt untergebrachten Pfleglinge als Pfleglinge der Hauptanstalt.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40179633","since":"2016-02-24","amended_by":"BGBl. I Nr. 3/2016"} -->
+<!-- {"label":"§ 19a","id":"NOR40210570","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Arzneimittelkommission**
 § 19a. (1) Die Träger von Krankenanstalten haben hinsichtlich der Auswahl und des Einsatzes von Arzneimitteln Arzneimittelkommissionen einzurichten. Die Landesgesetzgebung kann vorsehen, dass eine Arzneimittelkommission auch für mehrere Krankenanstalten eingerichtet wird.
@@ -643,7 +643,7 @@ unter Einhaltung der Datenschutz-Grundverordnung zu verarbeiten.
 (4) Bei der Erarbeitung von Richtlinien über die Beschaffung und den Umgang mit Arzneimitteln ist neben den Grundsätzen gemäß Abs. 3 auch auf die Zweckmäßigkeit und Wirtschaftlichkeit Bedacht zu nehmen, insbesondere, dass
 - 1. von mehreren therapeutisch gleichwertigen Arzneimitteln das ökonomisch günstigste gewählt wird;
 - 2. gegebenenfalls statt der Verordnung von Arzneimitteln überhaupt andere, zB therapeutisch gleichwertige Maßnahmen, die zweckmäßiger und wirtschaftlicher wären, ergriffen werden;
-- 3. bei der Verordnung von Arzneimitteln für die Versorgung nach der Entlassung von mehreren therapeutisch gleichwertigen Arzneimitteln das im Falle einer entgeltlichen Beschaffung ökonomisch günstigste gewählt und, wenn medizinisch vertretbar, das vom Hauptverband der österreichischen Sozialversicherungsträger herausgegebene Heilmittelverzeichnis und die darin enthaltenen Richtlinien für die ökonomische Verschreibweise berücksichtigt werden.
+- 3. bei der Verordnung von Arzneimitteln für die Versorgung nach der Entlassung von mehreren therapeutisch gleichwertigen Arzneimitteln das im Falle einer entgeltlichen Beschaffung ökonomisch günstigste gewählt und, wenn medizinisch vertretbar, das vom Dachverband der Sozialversicherungsträger herausgegebene Heilmittelverzeichnis und die darin enthaltenen Richtlinien für die ökonomische Verschreibweise berücksichtigt werden.
 (5) Die Landesgesetzgebung hat die Träger von Krankenanstalten zu verpflichten, dafür Sorge zu tragen, dass die in der Arzneimittelliste enthaltenen Arzneimittel in der Krankenanstalt Anwendung finden und dass bei Abweichung von der Arzneimittelliste im Einzelfall die medizinische Notwendigkeit dieser Abweichung der Arzneimittelkommission nachträglich zur Kenntnis zu bringen und zu begründen ist.
 (6) Die Landesgesetzgebung hat sicher zu stellen, dass der Arzneimittelkommission jedenfalls ein Vertreter der Sozialversicherung angehört und dass im Wege der Geschäftsordnung der Arzneimittelkommission festgelegt wird, dass die Vorgangsweise gemäß Abs. 4 Z 3 mit diesem Vertreter abzustimmen ist. Darüber hinaus kann die Landesgesetzgebung weitere Vorschriften über die Arzneimittelkommission, insbesondere deren Zusammensetzung, über die Geschäftsordnung, die Einberufung der Kommission, die Verhandlungsführung sowie die von der Kommission allenfalls wahrzunehmenden Kontrollaufgaben, erlassen.
 (7) Die Arzneimittelkommission hat sich eine Geschäftsordnung zu geben. Weiters hat die Landesgesetzgebung sicherzustellen, dass die Mitglieder der Arzneimittelkommissionen in Ausübung ihrer Tätigkeit keinen Weisungen unterliegen.
@@ -684,7 +684,7 @@ unter Einhaltung der Datenschutz-Grundverordnung zu verarbeiten.
 (2) Kann ein Säugling nur gemeinsam mit der nicht anstaltsbedürftigen Mutter oder einer anderen Begleitperson oder eine anstaltsbedürftige Mutter nur gemeinsam mit ihrem Säugling aufgenommen werden, so sind Mutter (Begleitperson) und Säugling gemeinsam in Krankenanstaltspflege zu nehmen. Durch die Landesgesetzgebung ist unter Berücksichtigung der in der jeweiligen Krankenanstalt gegebenen räumlichen Verhältnisse die Zulässigkeit der Aufnahme sonstiger nicht anstaltsbedürftiger Begleitpersonen vorzusehen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40211929","since":"2019-01-16","amended_by":"BGBl. I Nr. 13/2019"} -->
+<!-- {"label":"§ 24","id":"NOR40211928","since":"2020-01-01","amended_by":"BGBl. I Nr. 13/2019"} -->
 
 **Entlassung von Pfleglingen.**
 § 24. (1) Pfleglinge, die auf Grund des durch anstaltsärztliche Untersuchung festgestellten Behandlungserfolges der Anstaltspflege nicht mehr bedürfen, sind aus der Anstaltspflege zu entlassen. Anstaltsbedürftige Pfleglinge sind zu entlassen, wenn ihre Überstellung in eine andere Krankenanstalt notwendig wird und sichergestellt ist. Die von der Anstaltsleitung bestimmten Anstaltsärzte haben vor jeder Entlassung durch Untersuchung festzustellen, ob der Pflegling geheilt, gebessert oder ungeheilt entlassen wird.
@@ -1054,14 +1054,14 @@ Diese Dokumentation muss jedenfalls auch statistische Auswertungen ermöglichen.
 § 56a. Zur Wahrnehmung der Aufgaben gemäß § 26 des Gesundheits-Zielsteuerungsgesetzes sowie der Aufgaben im Sinne der nachfolgenden Bestimmungen dieses Gesetzes ist beim für das Gesundheitswesen zuständigen Bundesministerium die Bundesgesundheitsagentur als Fonds mit eigener Rechtspersönlichkeit einzurichten.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40190595","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 57","id":"NOR40210572","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zweckzuschüsse des Bundes**
 § 57. (1) Der Bund hat der Bundesgesundheitsagentur gemäß § 56a jährlich folgende Mittel für die Finanzierung von öffentlichen Krankenanstalten gemäß § 2 Abs. 1 Z 1 und 2 mit Ausnahme der Pflegeabteilungen in öffentlichen Krankenanstalten für Psychiatrie und private Krankenanstalten der im § 2 Abs. 1 Z 1 bezeichneten Art, die gemäß § 16 gemeinnützig geführte Krankenanstalten sind, zu gewähren:
 - 1. 0,453115 % des Nettoaufkommens an den Abgaben mit einheitlichem Schlüssel (§ 10 Abs. 1 FAG 2017) und
 - 2. 0,411633 % des Nettoaufkommens an den Abgaben mit einheitlichem Schlüssel (§ 10 Abs. 1 FAG 2017).
 (2) Der Bund hat sich an den Kosten, die aus dem Absehen von einem Kostenbeitrag nach § 27a Abs. 7 und § 447f Z 4 ASVG resultieren, mit einem Betrag in der Höhe von fünf Millionen Euro jährlich zu beteiligen und diesen Betrag der Bundesgesundheitsagentur jeweils bis zum 13. April zu überweisen. Die Bundesgesundheitsagentur hat diese Mittel entsprechend der Volkszahl nach § 10 Abs. 7 FAG 2017, wobei die entsprechenden Hundertsätze auf drei Kommastellen kaufmännisch gerundet zu errechnen sind, den Landesgesundheitsfonds jeweils am 20. April zu überweisen.
-(3) Der Hauptverband der österreichischen Sozialversicherungsträger leistet für Rechnung der in ihm zusammengefassten Sozialversicherungsträger an die Bundesgesundheitsagentur gemäß § 56a jährlich Mittel in der Höhe von 83.573.759,29 Euro.
+(3) Der Dachverband der Sozialversicherungsträger leistet für Rechnung der in ihm zusammengefassten Sozialversicherungsträger an die Bundesgesundheitsagentur gemäß § 56a jährlich Mittel in der Höhe von 83.573.759,29 Euro.
 (4) Die Bundesgesundheitsagentur leistet an die Landesgesundheitsfonds zur Finanzierung der in Abs. 1 genannten Krankenanstalten jährlich folgende Beiträge:
 - 1. Mittel gemäß Abs. 1 Z 1 bzw. Abs. 2 Z 1,
 - 2. 9,29% der Mittel gemäß Abs. 1 Z 2 bzw. Abs. 2 Z 2,
