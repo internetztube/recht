@@ -609,7 +609,7 @@ bei Einheitswerten
 <!-- {"label":"§ 26","id":"NOR40216139","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
-§ 26. (1) Von jeder an eine der im § 4 Abs. 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 4 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 5,1% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 5 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
+§ 26. (1) Von jeder an eine der im § 4 Abs. 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 4 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 5,1% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 5 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse, die Ausgleichszulagenboni/Pensionsboni und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
 (Anm.: Abs. 1a aufgehoben durch BGBl. I Nr. 118/2015)
 (2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 387% der gemäß Abs. 1 einbehaltenen Beträge an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen.
 
@@ -1044,7 +1044,7 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 **Erlöschen von Leistungsansprüchen**
 § 64. (1) Der Anspruch auf eine laufende Leistung erlischt ohne weiteres Verfahren
 - a) in der Krankenversicherung, wenn die Voraussetzungen für den Anspruch weggefallen sind;
-- b) in der Unfallversicherung und in der Pensionsversicherung mit dem Tod des Anspruchsberechtigten, mit der Verheiratung oder mit der Begründung einer eingetragenen Partnerschaft der renten(pensions)berechtigten Witwe oder hinterbliebenen eingetragenen Partnerin [des renten(pensions)berechtigten Witwers oder hinterbliebenen eingetragenen Partners], mit dem Wegfall der Voraussetzungen für die Annahme der Verschollenheit, mit der Vollendung des 18. Lebensjahres bei Waisenrenten(pensionen) und bei zur Pension gewährten Kinderzuschüssen, mit dem Wegfall der Voraussetzungen für die Gewährung von Übergangsgeld und Versehrtengeld sowie nach Ablauf der Dauer, für die eine Rente (Pension) zuerkannt wurde. Für den Kalendermonat, in dem der Grund des Wegfalles eingetreten ist, gebührt nur der verhältnismäßige Teil der Rente (Pension), der Ausgleichszulage, des zur Pension gewährten Kinderzuschusses und des Übergangsgeldes, wobei der Kalendermonat einheitlich mit 30 Tagen anzunehmen ist und der verhältnismäßige Teil sich nach der Anzahl der Tage im betreffenden Kalendermonat bis zum Eintritt des Wegfallgrundes bestimmt;
+- b) in der Unfallversicherung und in der Pensionsversicherung mit dem Tod des Anspruchsberechtigten, mit der Verheiratung oder mit der Begründung einer eingetragenen Partnerschaft der renten(pensions)berechtigten Witwe oder hinterbliebenen eingetragenen Partnerin [des renten(pensions)berechtigten Witwers oder hinterbliebenen eingetragenen Partners], mit dem Wegfall der Voraussetzungen für die Annahme der Verschollenheit, mit der Vollendung des 18. Lebensjahres bei Waisenrenten(pensionen) und bei zur Pension gewährten Kinderzuschüssen, mit dem Wegfall der Voraussetzungen für die Gewährung von Übergangsgeld und Versehrtengeld sowie nach Ablauf der Dauer, für die eine Rente (Pension) zuerkannt wurde. Für den Kalendermonat, in dem der Grund des Wegfalles eingetreten ist, gebührt nur der verhältnismäßige Teil der Rente (Pension), der Ausgleichszulage und des Bonus nach § 147a, des zur Pension gewährten Kinderzuschusses und des Übergangsgeldes, wobei der Kalendermonat einheitlich mit 30 Tagen anzunehmen ist und der verhältnismäßige Teil sich nach der Anzahl der Tage im betreffenden Kalendermonat bis zum Eintritt des Wegfallgrundes bestimmt;
 - c) in der Pensionsversicherung überdies in den Fällen des § 166; die Pension und allfällige Zuschüsse gebühren noch für den Monat, der dem Einlangen des Antrages gemäß § 164 Abs. 1 dieses Bundesgesetzes, gemäß § 308 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes oder gemäß § 172 Abs. 1 bzw. Abs. 3 des Gewerblichen Sozialversicherungsgesetzes beim zuständigen Versicherungsträger folgt.
 (2) Der Anspruch auf eine laufende Leistung aus eigener Pensionsversicherung erlischt ferner mit dem Anfall eines Anspruches auf eine andere laufende Leistung aus eigener Pensionsversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz oder dem Gewerblichen Sozialversicherungsgesetz. Beträge, die nach Erlöschen des früheren Anspruches noch geleistet wurden, sind von den aus dem neuen Anspruch für den gleichen Zeitraum zu leistenden Beträgen einzubehalten und gegebenenfalls dem aus dem früheren Anspruch verpflichteten Versicherungsträger zu überweisen.
 
@@ -1094,7 +1094,7 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 **Pensions(renten)sonderzahlungen**
 § 69. (1) Zu Pensionen aus der Pensionsversicherung, die in den Monaten April bzw. Oktober bezogen werden, und zu Renten aus der Unfallversicherung, die in den Monaten April bzw. September bezogen werden, gebührt je eine Sonderzahlung.
 (2) Wird die Pension (Rente) einer anderen Person oder Stelle als dem ehemals versicherten Berechtigten (den berechtigten Hinterbliebenen) auf Grund eines Anspruchsüberganges überwiesen, so werden die Sonderzahlungen nur geleistet, wenn sie dem Berechtigten ungeschmälert zukommen.
-(3) Die Sonderzahlung gebührt in der Höhe der für den Monat April bzw. Oktober (September) ausgezahlten Pension (Rente) einschließlich der Zuschüsse und der Ausgleichszulage. Ruht der Pensionsanspruch für den Monat April bzw. Oktober (September) ganz oder zum Teil wegen des Zusammentreffens mit einem Anspruch auf Krankengeld nach dem Allgemeinen Sozialversicherungsgesetz, so sind die Sonderzahlungen unter Außerachtlassung der Ruhensbestimmung des § 57a zu berechnen.
+(3) Die Sonderzahlung gebührt in der Höhe der für den Monat April bzw. Oktober (September) ausgezahlten Pension (Rente) einschließlich der Zuschüsse, des Ausgleichszulagenbonus/Pensionsbonus und der Ausgleichszulage. Ruht der Pensionsanspruch für den Monat April bzw. Oktober (September) ganz oder zum Teil wegen des Zusammentreffens mit einem Anspruch auf Krankengeld nach dem Allgemeinen Sozialversicherungsgesetz, so sind die Sonderzahlungen unter Außerachtlassung der Ruhensbestimmung des § 57a zu berechnen.
 (3a) Abweichend von Abs. 3 gebührt die erstmalige Sonderzahlung nur anteilsmäßig, wenn die Pension (mit Ausnahme eines Kinderzuschusses und eines besonderen Steigerungsbetrages nach § 132) im jeweiligen Sonderzahlungsmonat und den letzten fünf Kalendermonaten davor nicht durchgehend bezogen wurde; dabei verringert sich die Höhe der Sonderzahlung je Kalendermonat ohne Pensionsbezug um ein Sechstel. Bei Hinterbliebenenpensionen, die aus einer Pensionsleistung abgeleitet sind, gelten auch Kalendermonate des Bezuges dieser Pensionsleistung als Kalendermonate mit Pensionsbezug.
 (4) Die Sonderzahlungen sind zu im Monat April bzw. Oktober (September) laufenden Pensionen (Renten) in diesen Monaten, sonst zugleich mit der Aufnahme der laufenden Pensions(Renten)zahlung, flüssig zu machen.
 (5) Ein schriftlicher Bescheid ist nur im Falle der Ablehnung und auch dann nur auf Begehren des Pensions(Renten)berechtigten zu erteilen.
@@ -2401,41 +2401,41 @@ für 2019: 60,00 €)
 **Richtsätze**
 § 141. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
 - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
-  - aa) wenn sie mit dem Ehegatten (der Ehegattin) oder dem/der eingetragenen PartnerIn im gemeinsamen Haushalt leben 1 120,00 € (Anm. 1),
-  - bb) wenn die Voraussetzungen nach sublit. aa nicht zutreffen und sublit. cc nicht anzuwenden ist 882,78 € (Anm. 2),
-  - cc) wenn die Voraussetzungen nach sublit. aa nicht zutreffen und die pensionsberechtigte Person mindestens 360 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit erworben hat 1 000 € (Anm. 3),
+  - aa) wenn sie mit dem Ehegatten (der Ehegattin) oder dem/der eingetragenen PartnerIn im gemeinsamen Haushalt leben 1 120,00 € (Anm. 1, 1a, 1b),
+  - bb) wenn die Voraussetzungen nach sublit. aa nicht zutreffen 882,78 € (Anm. 2),
+(Anm.: sublit. cc aufgehoben durch Art. 3 Z 2, BGBl. I Nr. 84/2019)
 - b) für Pensionsberechtigte auf Witwen(Witwer)pension oder Pension nach § 128 747,00 € (Anm. 2),
 - c) für Pensionsberechtigte auf Waisenpension:
-  - aa) bis zur Vollendung des 24. Lebensjahres 274,76 € (Anm. 4),
-falls beide Elternteile verstorben sind 412,54 € (Anm. 5),
-  - bb) nach Vollendung des 24. Lebensjahres 488,24 € (Anm. 6),
+  - aa) bis zur Vollendung des 24. Lebensjahres 274,76 € (Anm. 3),
+falls beide Elternteile verstorben sind 412,54 € (Anm. 4),
+  - bb) nach Vollendung des 24. Lebensjahres 488,24 € (Anm. 5),
 falls beide Elternteile verstorben sind 747,00 € (Anm. 2).
-Der Richtsatz nach lit. a erhöht sich um 120,96 € (Anm. 7) für jedes Kind (§ 119), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
+Der Richtsatz nach lit. a erhöht sich um 120,96 € (Anm. 6) für jedes Kind (§ 119), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
 (2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 47 mit dem Anpassungsfaktor (§ 45) vervielfachten Beträge. Ist die Erhöhung auf Grund der Anpassung mit dem Anpassungsfaktor niedriger als die Erhöhung der Verbraucherpreise nach § 147a Abs. 2, so ist die Erhöhung der Richtsätze auf Grund der Erhöhung der Verbraucherpreise nach § 147a Abs. 2 vorzunehmen.
 (3) Hat eine Person Anspruch auf mehrere Pensionen aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, so ist der höchste der in Betracht kommenden Richtsätze anzuwenden. In diesem Fall gebührt die Ausgleichszulage zu der Pension, zu der vor Anfall der weiteren Pension Anspruch auf Ausgleichszulage bestanden hat, sonst zur höheren Pension.
 (4) Haben beide Ehegatten oder eingetragene PartnerInnen Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 413/1996)
 (_______________
-Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 1 334,17 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 1 363,52 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 1 398,97 €
-Anm. 2: für 2017: 889,84 €
-für 2018: 909,42 €
-für 2019: 933,06 €
-Anm. 3: für 2018: 1 022,00 €
-für 2019: 1 048,57 €
-Anm. 4: für 2017: 327,29 €
-für 2018: 334,49 €
-für 2019: 343,19 €
-Anm. 5: für 2017: 491,43 €
-für 2018: 502,24 €
-für 2019: 515,30 €
-Anm. 6: für 2017: 581,60 €
-für 2018: 594,40 €
-für 2019: 609,85 €
-Anm. 7: für 2017: 137,30 €
-für 2018: 140,32 €
-für 2019: 143,97 €)
+Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 1 472,00 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 1 578,36 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 1 625,71 €
+Anm. 1a: Art. 23 Z 4b der Novelle BGBl. I Nr. 103/2019 lautet: „In § 141 Abs. 1 lit. a sublit. aa wird der Ausdruck „1 398,97 €“ durch den Ausdruck „1 472,00 €“ ersetzt.“. Da die Beträge jährlich durch Kundmachung angepasst wurden, konnte die Anweisung nicht durchgeführt werden.
+Anm. 1b: § 369 Z 3 idF BGBl. I Nr. 21/2020 lautet: „Der Richtsatz nach § 141 Abs. 1 lit. a sublit. aa in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 ist abweichend von § 141 Abs. 2 für das Kalenderjahr 2020 (rückwirkend) mit dem Faktor 1,036 zu vervielfachen.“
+Anm. 2: für 2020: 966,65 €
+für 2021: 1 000,48 €
+für 2022: 1 030,49 €
+Anm. 3: für 2020: 355,54 €
+für 2021: 367,98 €
+für 2022: 379,02 €
+Anm. 4: für 2020: 533,85 €
+für 2021: 552,53 €
+für 2022: 569,11 €
+Anm. 5: für 2020: 631,80 €
+für 2021: 653,91 €
+für 2022: 673,53 €
+Anm. 6: für 2020: 149,15 €
+für 2021: 154,37 €
+für 2022: 159,00 €)
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40114626","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
