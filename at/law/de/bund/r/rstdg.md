@@ -826,7 +826,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 119/2016)
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40212318","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 66","id":"NOR40220249","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Gehalt des Richters**
 § 66. (1) Das Gehalt der Richterin oder des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -869,7 +869,7 @@ Ein festes Gehalt gebührt:
 (12) Der Präsidentin oder dem Präsidenten eines Gerichtshofes erster Instanz gebührt statt des Gehalts nach Abs. 1 ein Gehalt im Ausmaß von 8 100,1 €. Dieses Gehalt erhöht sich ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten auf das Ausmaß von 8 677,0 €“.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40212319","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 67","id":"NOR40220250","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Gehalt des Richteramtsanwärters**
 § 67. Das Gehalt beträgt
@@ -878,7 +878,7 @@ Ein festes Gehalt gebührt:
 § 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40212320","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 68","id":"NOR40220251","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Dienstzulage**
 § 68. Eine ruhegenussfähige Dienstzulage gebührt folgenden Richterinnen und Richtern im nachgenannten Ausmaß:
@@ -1351,10 +1351,10 @@ ist für die Dauer dieser Funktion oder Mandatsausübung unter Entfall der Bezü
 (6) Die Erklärung nach Abs. 1 kann frühestens zwölf Monate vor dem beabsichtigten Wirksamkeitstermin der Ruhestandsversetzung abgegeben und bis spätestens drei Monate vor ihrem Wirksamwerden widerrufen werden. Ein späterer Widerruf wird nur wirksam, wenn die Dienstbehörde ausdrücklich zugestimmt hat. Während einer (einstweiligen) Suspendierung kann jedoch die Richterin oder der Richter die Erklärung nach Abs. 1 jederzeit widerrufen.
 
 ## § 89a
-<!-- {"label":"§ 89a","id":"NOR40206055","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 89a","id":"NOR40220737","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Ärztliche Untersuchung und Wirksamkeit der Versetzung in den Ruhestand**
-§ 89a. (1) Bei der Versetzung in den Ruhestand wegen Dienstunfähigkeit ist – soweit die Beurteilung eines Rechtsbegriffes von der Beantwortung von Fragen abhängt, die in das Gebiet ärztlichen oder berufskundlichen Fachwissens fallen – von der Versicherungsanstalt öffentlich Bediensteter Befund und Gutachten zu erstatten.
+§ 89a. (1) Bei der Versetzung in den Ruhestand wegen Dienstunfähigkeit ist – soweit die Beurteilung eines Rechtsbegriffes von der Beantwortung von Fragen abhängt, die in das Gebiet ärztlichen oder berufskundlichen Fachwissens fallen – von der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau Befund und Gutachten zu erstatten.
 (2) Die Versetzung in den Ruhestand wird mit Ablauf jenes Monats wirksam, in dem sie rechtskräftig wird.
 
 ## § 90
@@ -2027,7 +2027,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40212326","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 168","id":"NOR40220256","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III**
 § 168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
@@ -2101,7 +2101,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | b) Präsidenten eines Gerichtshofes erster Instanz | 14,12. |
 
 ## § 169a
-<!-- {"label":"§ 169a","id":"NOR40212327","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 169a","id":"NOR40220257","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Dienstalterszulage der Richterinnen und Richter der Gehaltsgruppen I bis III**
 § 169a. Der Richterin oder dem Richter der Gehaltsgruppe I, II oder III gebührt nach zwei Jahren, die sie oder er in der jeweils höchsten Gehaltsstufe verbracht hat, eine ruhegenussfähige Dienstalterszulage („kleine Daz“). Die Dienstalterszulage erhöht sich nach vier in der jeweils höchsten Gehaltsstufe verbrachten Jahren („große Daz“). Die §§ 8 und 10 sind auf diese Zeiten anzuwenden. Die Dienstalterszulage beträgt:
@@ -2110,7 +2110,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | große Daz | 437,0 |
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40212328","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 170","id":"NOR40220258","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Leistungsstrukturzulage für bestimmte Richter der Gehaltsgruppen I und II**
 § 170. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
@@ -2318,7 +2318,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 § 189. Die Bewerbungsgesuche und deren Auswertung sind vertraulich zu behandeln. Über sie ist gegen jedermann, dem gegenüber keine Verpflichtung zu einer amtlichen Mitteilung besteht, Stillschweigen zu beobachten. Nicht untersagt ist jedoch die Bekanntgabe der Namen und einer Reihung der Bewerber.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40212329","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 190","id":"NOR40220259","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Gehalt des Staatsanwaltes**
 § 190. (1) Das Gehalt der Staatsanwältin oder des Staatsanwalts wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -2367,7 +2367,7 @@ Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im
   - b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 8 677,00 €.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR40212330","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 192","id":"NOR40220260","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Dienstzulage**
 § 192. Eine ruhegenussfähige Dienstzulage gebührt folgenden Staatsanwälten in folgendem Ausmaß:
@@ -2413,7 +2413,7 @@ Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR40212331","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 197","id":"NOR40220261","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Planstellen für Staatsanwälte der Gehaltsgruppen I bis III**
 § 197. (1) Für die in den Gehaltsgruppen I bis III ernannten Staatsanwälte sind folgende Planstellen vorgesehen:
@@ -2461,7 +2461,7 @@ Es beträgt:
 (8) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe III.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40212332","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 198","id":"NOR40220262","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Dienstalterszulage der Staatsanwältinnen und Staatsanwälte der Gehaltsgruppen I bis III**
 § 198. Der Staatsanwältin oder dem Staatsanwalt der Gehaltsgruppe I, II oder III gebührt nach zwei Jahren, die sie oder er in der jeweils höchsten Gehaltsstufe verbracht hat, eine ruhegenussfähige Dienstalterszulage („kleine Daz“). Die Dienstalterszulage erhöht sich nach vier in der jeweils höchsten Gehaltsstufe verbrachten Jahren („große Daz“). Die §§ 8 und 10 sind auf diese Zeiten anzuwenden. Die Dienstalterszulage beträgt:
@@ -2491,7 +2491,7 @@ Es beträgt:
 | 4. Leiter einer Oberstaatsanwaltschaft | 28,24 |
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40212333","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 200","id":"NOR40220263","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Leistungsstrukturzulage für bestimmte Staatsanwälte der Gehaltsgruppen I und II**
 § 200. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
