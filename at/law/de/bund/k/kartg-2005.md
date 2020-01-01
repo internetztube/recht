@@ -363,11 +363,11 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 § 31. Bei der Bemessung von Geldbußen nach § 29 Z 1 gegen eine Unternehmervereinigung, deren Zuwiderhandlung mit der Tätigkeit ihrer Mitglieder im Zusammenhang steht, ist die Summe der Gesamtumsätze derjenigen Mitglieder maßgeblich, die auf dem Markt tätig waren, auf dem sich die Zuwiderhandlung der Vereinigung auswirkte. Dies gilt jedoch nicht für Unternehmervereinigungen mit gesetzlicher Mitgliedschaft.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40192500","since":"2018-01-01","amended_by":"BGBl. I Nr. 56/2017"} -->
+<!-- {"label":"§ 32","id":"NOR40219945","since":"2020-01-01","amended_by":"BGBl. I Nr. 109/2019"} -->
 
 **Einbringung**
 § 32. (1) Die Geldbuße fließt dem Bund zu und ist nach den Bestimmungen über die Eintreibung von gerichtlichen Geldstrafen einzubringen.
-(2) Von den Geldbußen sollen jeweils jährlich 1,5 Millionen Euro für Zwecke der Bundeswettbewerbsbehörde und des Vereins für Konsumenteninformation verwendet werden.
+(2) Von den Geldbußen sollen jährlich 1,5 Millionen Euro für Zwecke der Bundeswettbewerbsbehörde verwendet werden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40192501","since":"2017-05-01","amended_by":"BGBl. I Nr. 56/2017"} -->
