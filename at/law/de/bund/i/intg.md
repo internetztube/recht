@@ -38,18 +38,17 @@ language_status: "official"
 - 3. Drittstaatsangehörige gemäß § 2 Abs. 1 Z 6 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, die rechtmäßig niedergelassen sind (§ 2 Abs. 2 NAG).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40214327","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40214348","since":"2020-01-01","amended_by":"BGBl. I Nr. 41/2019"} -->
 
 **2. TEIL**
 **INTEGRATIONSMASSNAHMEN**
 **1. Hauptstück**
 **Sprachförderung und Orientierung für Asylberechtigte und subsidiär Schutzberechtigte**
 **Deutschkurse**
-§ 4. (1) Der Bund hat für Asylberechtigte und subsidiär Schutzberechtigte (§ 3 Z 1 und 2) ab dem vollendeten 15. Lebensjahr Deutschkurse zu fördern, die – wenn erforderlich – die Alphabetisierung in lateinischer Schrift und das Erreichen eines Sprachniveaus zumindest von A2 nach dem Gemeinsamen Europäischen Referenzrahmen für Sprachen ermöglichen.
-(2) Um dieses Ziel bestmöglich umzusetzen und ein abgestimmtes Vorgehen sicherzustellen, wird folgende Aufteilung zwischen den beteiligten Ressorts festgelegt:
-- a) Der Bundesminister für Europa, Integration und Äußeres hat Deutschkursmaßnahmen auf dem Sprachniveau A1 zur Verfügung zu stellen. In den Deutschkursen sind Werte und Orientierungswissen verpflichtend zu behandeln (§ 5 Abs. 4). Die Abwicklung dieser Maßnahmen erfolgt durch den Österreichischen Integrationsfonds, der sich dabei Kursträgern bedienen kann.
-(Anm.: lit. b aufgehoben durch Art. III Z 5, BGBl. I Nr. 41/2019)
-(3) Kursmaßnahmen gemäß Abs. 2 lit. a und b für Asylberechtigte und subsidiär Schutzberechtigte, die der Arbeitsvermittlung im Sinne des § 7 Abs. 2 Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977 zur Verfügung stehen, sind als Maßnahmen zur Eingliederung in den Arbeitsmarkt gemäß § 12 Abs. 5 AlVG, anzubieten. Der Arbeitsvermittlung im Sinne des § 7 Abs. 2 AlVG steht auch zur Verfügung, wer über keine oder geringe Deutschkenntnisse verfügt.
+§ 4. (1) Die Bundesministerin für Europa, Integration und Äußeres hat für Asylberechtigte und subsidiär Schutzberechtigte (§ 3 Z 1 und 2) ab dem vollendeten 15. Lebensjahr Deutschkurse, die – wenn erforderlich – die Alphabetisierung in lateinischer Schrift und das Erreichen eines Sprachniveaus zumindest von B1 nach dem Gemeinsamen Europäischen Referenzrahmen für Sprachen ermöglichen, zur Verfügung zu stellen.
+(2) In den Deutschkursen gemäß Abs. 1 sind Werte und Orientierungswissen verpflichtend zu behandeln (§ 5 Abs. 4). Die Abwicklung dieser Maßnahmen erfolgt durch den Österreichischen Integrationsfonds, der sich dabei Kursträgern bedienen kann.
+(2a) Von Deutschkursen gemäß Abs. 1 sind jene Personen, denen sprachqualifizierende Leistungen im Rahmen des § 5 Abs. 9 des Sozialhilfe-Grundsatzgesetzes, BGBl. I Nr. 41/2019, zukommen, ausgenommen.
+(3) Kursmaßnahmen gemäß Abs. 1 für Asylberechtigte und subsidiär Schutzberechtigte, die der Arbeitsvermittlung im Sinne des § 7 Abs. 2 Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977 zur Verfügung stehen, sind als Maßnahmen zur Eingliederung in den Arbeitsmarkt gemäß § 12 Abs. 5 AlVG, anzubieten. Der Arbeitsvermittlung im Sinne des § 7 Abs. 2 AlVG steht auch zur Verfügung, wer über keine oder geringe Deutschkenntnisse verfügt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40214328","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
