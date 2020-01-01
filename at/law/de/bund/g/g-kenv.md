@@ -1,0 +1,148 @@
+---
+title: "Gaskennzeichnungsverordnung"
+short: "G-KenV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 275/2019"
+source_id: "20010762"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Gaskennzeichnungsverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40217364","since":"2020-01-01"} -->
+
+**1. Abschnitt**
+**Allgemeines**
+**Regelungsgegenstand**
+§ 1. Die Verordnung hat den Umfang und die Ausgestaltung einer gemäß § 130 GWG 2011 freiwilligen Gaskennzeichnung durch Versorger sowie einer bei Erreichung der Schwellenwerts des § 130 Abs. 10 verpflichtenden Gaskennzeichnung, welche die Ausweisung der Herkunft sowie, auf freiwilliger Basis, der Umweltauswirkungen umfasst, sowie die Vorgaben für die Ausgestaltung der Nachweise zu den verschiedenen Primärenergieträgern zum Gegenstand. Diese Verordnung regelt ausschließlich die Kennzeichnung der in das öffentliche Gasnetz eingespeisten bzw. daraus entnommenen Gasmengen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40217365","since":"2020-01-01"} -->
+
+**Begriffsbestimmungen**
+§ 2. (1) Im Sinne dieser Verordnung bezeichnet der Ausdruck
+- 1. „Gas“ gemäß den Regeln der Technik in das Erdgasnetz eingespeistes
+  - a) Erdgas oder synthetisches Gas auf Basis von Erdgas als Energieträger,
+  - b) erneuerbares Gas gemäß Z 2 oder
+  - c) sonstige Gase gemäß Z 5;
+- 2. „erneuerbare Gase“ erneuerbarer Wasserstoff gemäß Z 3 oder Gas aus biologischer oder thermochemischer Umwandlung, das ausschließlich aus erneuerbaren Energieträgern gemäß § 5 Abs. 1 Z 13 ÖSG 2012 hergestellt wurde, oder synthetisches Gas, das auf Basis von erneuerbarem Wasserstoff hergestellt wurde;
+- 3. „erneuerbarer Wasserstoff“ Wasserstoff ausschließlich erzeugt aus Strom aus erneuerbaren Energieträgern gemäß § 5 Abs. 1 Z 13 ÖSG 2012 oder aus erneuerbaren Energieträgern gemäß § 5 Abs. 1 Z 13 ÖSG 2012;
+- 4. „synthetisches Gas“ Gas, das auf Basis von Wasserstoff hergestellt wurde;
+- 5. „sonstige Gase“ dekarbonisiertes Gas gemäß Z 6 sowie Gas, das weder unter Z 1 lit. a noch unter Z 1 lit. b fällt;
+- 6. „dekarbonisiertes Gas“ Wasserstoff, der aus Gas gemäß Z 1 lit. a erzeugt wurde und bei dessen Erzeugung durch technische Maßnahmen das Entstehen von daraus resultierenden Kohlendioxid-Emissionen, soweit technisch möglich, dauerhaft unterbunden wurde.
+(2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 7 Abs. 1 GWG 2011.
+(3) Personenbezogene Begriffe haben keine geschlechtsspezifische Bedeutung. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form anzuwenden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40217366","since":"2020-01-01"} -->
+
+**2. Abschnitt**
+**Ausgestaltung der Gaskennzeichnung**
+**Darstellungsform**
+§ 3. (1) Die Darstellung der Gaskennzeichnung hat deutlich lesbar, in übersichtlicher und verständlicher Form zu erfolgen.
+(2) Die Ausweisung der Herkunft des Gases ist in tabellarischer Form vorzunehmen. Auf der Gasrechnung kann die Ausweisung der Herkunft des Gases zusätzlich in Form eines leicht verständlichen und nicht irreführenden Diagramms erfolgen.
+(3) Die Schriftgröße, die für sämtliche Angaben im Abschnitt „Gaskennzeichnung“ verwendet wird, hat mit der des Haupttextes der Gasrechnung bzw. des kennzeichnungspflichtigen Werbematerials überein zu stimmen.
+(4) Die der Gaskennzeichnung zugrunde liegende Periode ist an den Anfang der Darstellung der Gaskennzeichnung zu setzen.
+(5) Diese Verordnung sowie § 130 GWG 2011 sind als gesetzliche Grundlagen bei der Ausweisung der Gaskennzeichnung anzuführen.
+(6) Der Begriff „Gaskennzeichnung“ ist bei der Ausweisung der Gaskennzeichnung einheitlich zu verwenden.
+(7) Darstellungen, die von den Vorgaben dieser Verordnung abweichen, dürfen nicht unter der Bezeichnung „Gaskennzeichnung“ angeführt werden. In der Reihenfolge der Darstellungen haben etwaige von den Vorgaben zur Gaskennzeichnung nicht umfasste Informationen jedenfalls nach dem Abschnitt „Gaskennzeichnung“ zu erfolgen. Zudem darf es durch die Bezeichnung oder Art der Darstellung zu keiner Verwechselbarkeit mit der Gaskennzeichnung im Sinne dieser Verordnung kommen.
+(8) Wird die Gaskennzeichnung in einem Anhang zur Gasrechnung vorgenommen, muss auf dieser jedenfalls in einem entsprechenden Hinweis darauf verwiesen werden, dass sich die Gaskennzeichnung im Anhang befindet.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40217367","since":"2020-01-01"} -->
+
+**Ausweisung des Versorgermixes**
+§ 4. (1) Die Ausweisung der Herkunft des Gases hat in Form einer prozentmäßigen Aufschlüsselung der Energieträgergruppen Erdgas, erneuerbare Gase sowie Sonstige Gase zu erfolgen. Eine weitergehende Ausweisung kann wie folgt erfolgen:
+- 1. Erdgas gemäß den Unterkategorien in Anhang 1 lit. a;
+- 2. erneuerbare Gase gemäß den Unterkategorien in Anhang 1 lit. b;
+- 3. sonstige Gase gemäß den Unterkategorien in Anhang 1 lit. c.
+Die Zusammenfassung von synthetischem Wasserstoff/Methan aus nuklearen Quellen mit Kategogien von erneuerbaren oder fossilen Energieträgern ist unzulässig.
+(2) Kann für einen Anteil oder die Gesamtheit des Versorgermixes kein Nachweis erbracht werden, ist dieser Anteil bzw. der gesamte Versorgermix als Erdgas zu behandeln. Gas, dessen Herkunft durch Entwerten eines Gasnachweises bekannt ist, darf nicht wahlweise als Erdgas ausgewiesen werden.
+(3) Folgende zusätzliche Angaben können im Abschnitt „Gaskennzeichnung“ angeführt werden:
+- 1. Angaben zur Kennzeichnung von Produkten: dem Konsumenten muss dabei eindeutig vermittelt werden, dass es sich hierbei um eine über den Versorgermix hinausgehende Zusatzinformation handelt;
+- 2. Angaben zu den Herkunftsländern der Nachweise: sofern Angaben zu den Herkunftsländern der Nachweise gemacht werden, sind diese anhand einer prozentmäßigen Aufschlüsselung zu untergliedern;
+- 3. Angaben zu den Umweltauswirkungen gemäß § 5, wobei radioaktiver Abfall, sofern er anfällt, jedenfalls verpflichtend in mg/kWh auszuweisen ist;
+- 4. Angaben, wie viel Prozent des Gases gemeinsam mit den dazugehörigen Nachweisen erworben wurden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40217368","since":"2020-01-01"} -->
+
+**Freiwillige zusätzliche Ausweisung der Umweltauswirkungen**
+§ 5. (1) Umweltauswirkungen können in Form von CO2-Emissionen in Gramm je kWh (g/kWh) erfolgen.
+(2) Für den Fall, dass anlagenspezifische Werte vorliegen, die von einer nach dem Akkreditierungsgesetz 2012 für relevante Fachgebiete zugelassenen Überwachungs-, Prüf- oder Zertifizierungsstelle bestätigt wurden, sind diese für die Ausweisung der Umweltauswirkungen zu verwenden. Die Datenquellen solcher anlagenspezifischen Werte sind anzuführen. Sofern keine anlagenspezifischen Werte vorliegen, sind die von der E-Control veröffentlichten Durchschnittswerte zu verwenden.
+(3) Für Power-to-Gas-Anlagen sind die Umweltauswirkungen der Stromerzeugung auf die Gaserzeugung zu übertragen. Dazu sind die der Stromerzeugung zugrundeliegenden Umweltauswirkungen reduziert um die bei der Gaserzeugung entstehenden Umwandlungsverluste anzuführen und im Strom-Nachweissystem als Energieeinsatz für die Gaserzeugung zu klassifizieren. Die Umwandlungsverluste sind in der Stromkennzeichnung als Endverbrauch zu berücksichtigen.
+(4) Sofern ein (Versorger-/Produkt)Mix zu 100% aus erneuerbaren Gasen besteht, können Versorger statt die Nullwerte für CO2-Emissionen anzuführen, in einem Satz erläutern, dass bei der Erzeugung des vorliegenden Versorger-/Produktmixes keine CO2-Emissionen anfallen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40217369","since":"2020-01-01"} -->
+
+**3. Abschnitt**
+**Nachweise**
+**Verwendung von Gasnachweisen für Gas aus nicht-österreichischer Erzeugung**
+§ 6. (1) Eine Verwendung von nicht-österreichischen Nachweisen für die Gaskennzeichnung in Österreich ist nur dann möglich, wenn in dem Land, in dem die Nachweise gemäß Art. 19 Abs. 7 der Richtlinie 2018/2001/EG ausgestellt wurden, ein Gaskennzeichnungssystem besteht, das elektronisch verfügbar, eindeutig und betrugssicher ist sowie sicherstellt, dass keine Doppelausstellung oder Doppelverwendung von Nachweisen erfolgt.
+(2) Über die Voraussetzung des Abs. 1 hinaus können Nachweise aus Anlagen der Erdgasförderung oder Gaserzeugung mit Standort in einem EWR-Vertragsstaat für die Gaskennzeichnung in Österreich nur verwendet werden, sofern sie zumindest den Anforderungen des Art. 19 Abs. 7 der Richtlinie 2018/2001/EG zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung), ABl. Nr. L 328 vom 21.12.2018S. 82, sinngemäß entsprechen. Zusätzlich dazu erfordert die Verwendung von Nachweisen aus einem Drittstaat den Abschluss einer Vereinbarung gemäß Art. 19 Abs. 11 der Richtlinie 2018/2001/EG.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40217370","since":"2020-01-01"} -->
+
+**Gültigkeit von Nachweisen**
+§ 7. (1) Wird von der Regulierungsbehörde festgestellt, dass ein Nachweis nicht den gesetzlichen Vorgaben oder den Bestimmungen dieser Verordnung entspricht, wird dieser Nachweis von der Regulierungsbehörde nicht für die in § 130 GWG 2011 und die in dieser Verordnung vorgesehenen Zwecke anerkannt.
+(2) Nachweise müssen durch den Versorger spätestens in dem der Erzeugung der entsprechenden Gaseinheit folgenden Kalenderjahr verwendet werden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40217371","since":"2020-01-01"} -->
+
+**Registerdatenbank**
+§ 8. (1) Anlagen- und erzeugungsspezifische Stammdaten sind zum Zwecke der Generierung von Nachweisen an die Regulierungsbehörde durch den Anlagenbetreiber zu übermitteln. Auch eine indirekte Übermittlung durch die Datenbank des Bilanzgruppenkoordinators oder sonstige durch den Anlagenbetreiber beauftragte Dritte ist zulässig.
+(2) Dem Wirtschaftsprüfer oder dem gerichtlich zertifizierten Sachverständigen, der die Dokumentation gemäß § 130 Abs. 6 GWG 2011 überprüft, ist zum Zwecke der Nachvollziehbarkeit der entwerteten Nachweise Einblick in die Konten der jeweiligen Versorger in der Registerdatenbank der Regulierungsbehörde zu gewähren.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40217374","since":"2020-01-01"} -->
+
+**Anhang 1**
+| A) Erdgas |
+| A.1. Natürliches Erdgas |
+| A.2. Synthetisches Gas auf Basis von Erdgas als Energieträger |
+| B) Erneuerbare Gase |
+| B.1 Biomethan |
+| B.1.1 Biomethan auf Basis von Biogas |
+| B.1.1.1 Biomethan auf Basis von Biogas aus landwirtschaftlichen Stoffen |
+| B.1.1.1.1 Reststoffe |
+| B.1.1.1.1.1 Wirtschaftsdünger |
+| B.1.1.1.1.2 Stroh |
+| B.1.1.1.1.3 Sonstige Reststoffe |
+| B.1.1.1.2 Energiepflanzen |
+| B.1.1.2 Biomethan auf Basis von Biogas aus Reststoffen der Lebensmittelindustrie |
+| B.1.1.3 Biomethan auf Basis von Biogas aus Reststoffen der getrennten Sammlung aus Haushalten, Gastronomie, Großküchen etc. |
+| B.1.1.4 Biomethan auf Basis von Biogas aus sonstigen biogenen Reststoffen |
+| B.1.2 Biomethan auf Basis von Deponiegas |
+| B.1.3 Biomethan auf Basis von Klärgas |
+| B.1.4 Biomethan aus Holzgas |
+| B.1.4.1 Biomethan auf Basis Waldrestholz |
+| B.1.4.2 Biomethan aus Sägenebenprodukten |
+| B.1.4.3 Biomethan aus Holzabfällen |
+| B.1.5 Biomethan sonstigen Ursprungs |
+| B.2 Wasserstoff auf Basis erneuerbarer Energieträger |
+| B.2.1 Wasserstoff auf Basis von elektrischer Wind- und Sonnenenergie |
+| B.2.2 Wasserstoff auf Basis von sonstiger, erneuerbarer elektrischer Energie (nicht B.2.1) |
+| B.2.2 Wasserstoff auf Basis von sonstiger, erneuerbarer Quellen |
+| B.3 Synthetisches Gas auf Basis erneuerbarer Energieträger |
+| B.3.1 Synthetisches Gas auf Basis von elektrischer Wind- oder Sonnenenergie |
+| B.3.2 Synthetisches Gas auf Basis von sonstiger, erneuerbarer elektrischer Energie (nicht B.3.1.) |
+| B.3.2 Synthetisches Gas auf Basis von sonstiger, erneuerbarer Quellen |
+| B.4 Andere erneuerbare Gase (unspezifisch) |
+| C) Sonstige Gase |
+| C.1 Dekarbonisiertes Gas |
+| C.2. Kokereigas |
+| C.3 Gichtgas |
+| C.4 Wasserstoff auf Basis sonstiger Energieträger (nicht B.2) |
+| C.4.1 Wasserstoff auf Basis fossiler Energieträger |
+| C.4.2 Wasserstoff auf Basis nuklearer Energie |
+| C.5 Synthetisches Gas auf Basis sonstiger Energieträger (nicht B.3) |
+| C.5.1 Synthetisches Gas auf Basis fossiler Energieträger (nicht A.) |
+| C.5.2 Synthetisches Gas auf Basis nuklearer Energie |
+| C.5 Gas sonstigen Ursprungs |
