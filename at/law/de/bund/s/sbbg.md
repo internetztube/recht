@@ -33,7 +33,7 @@ language_status: "official"
 - 6. Personen zur Sozialversicherung mit dem Vorsatz angemeldet werden, Versicherungs-, Sozial- oder sonstige Transferleistungen zu beziehen, obwohl diese keine unselbstständige Erwerbstätigkeit aufnehmen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40173937","since":"2016-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40210099","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **2. Abschnitt**
 **Behördenkooperation**
@@ -41,7 +41,7 @@ language_status: "official"
 § 3. (1) Die Sozialbetrugsbekämpfung obliegt den in diesem Gesetz aufgezählten Behörden oder Einrichtungen (im Folgenden Kooperations- und Informationsstellen genannt) im Rahmen ihres gesetzmäßigen Wirkungsbereichs.
 (2) Als Kooperationsstellen im Sinne dieses Bundesgesetzes gelten
 - 1. die Finanzstraf- und Abgabenbehörden des Bundes,
-- 2. die Träger der Krankenversicherung ausgenommen die Betriebskrankenkassen im Sinne des § 23 Abs. 1 Z 2 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955 (im Folgenden Träger der Krankenversicherung),
+- 2. der Träger der Krankenversicherung im Sinne des § 23 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955 (im Folgenden Träger der Krankenversicherung),
 - 3. die Bauarbeiter-Urlaubs- und Abfertigungskasse,
 - 4. die Insolvenz-Entgelt-Fonds-Service GmbH und
 - 5. die Sicherheitsbehörden
@@ -52,7 +52,7 @@ language_status: "official"
 - 4. das Arbeitsmarktservice.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40173938","since":"2016-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40210100","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zusammenarbeit**
 § 4. (1) Die Kooperations- und Informationsstellen haben im Rahmen ihres gesetzmäßigen Wirkungsbereichs zur Sozialbetrugsbekämpfung zusammenzuwirken und sich gegenseitig zu unterstützen.
@@ -61,7 +61,7 @@ language_status: "official"
 - 2. für den regelmäßigen Informations- und Erfahrungsaustausch mit anderen Kooperations- und Informationsstellen zu sorgen, und
 - 3. ihre Ermittlungen und Amtshandlungen bei der Verfolgung von Verstößen nach Möglichkeit aufeinander abzustimmen sowie bei Sachverhaltsermittlungen und Kontrollen koordiniert vorzugehen.
 (3) Zur Erleichterung der Kontaktaufnahme und der Umsetzung der in Abs. 2 genannten Verpflichtungen haben die Abgabenbehörden, die Träger der Krankenversicherung, die Bauarbeiter-Urlaubs- und Abfertigungskasse und die Sicherheitsbehörden jeweils einen/eine Sozialbetrugsbekämpfungsbeauftragte/n für jedes Bundesland zu bestellen.
-(4) Für Zwecke der Sozialbetrugsbekämpfung wird ein Beirat unter der Leitung des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz eingerichtet, dem jeweils ein/e Vertreter/in des Bundesministeriums für Finanzen, des Bundesministeriums für Inneres, des Bundesministeriums für Justiz, des Bundesministeriums für Gesundheit, des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft, des Hauptverbands der österreichischen Sozialversicherungsträger, der Bauarbeiter-Urlaubs- und Abfertigungskasse und die Insolvenz-Entgelt-Fonds-Service GmbH angehören.
+(4) Für Zwecke der Sozialbetrugsbekämpfung wird ein Beirat unter der Leitung des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz eingerichtet, dem jeweils ein/e Vertreter/in des Bundesministeriums für Finanzen, des Bundesministeriums für Inneres, des Bundesministeriums für Justiz, des Bundesministeriums für Gesundheit, des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft, des Dachverbandes der Sozialversicherungsträger, der Bauarbeiter-Urlaubs- und Abfertigungskasse und die Insolvenz-Entgelt-Fonds-Service GmbH angehören.
 (5) Aufgabe des Beirats ist die Verbesserung der Bekämpfung des Sozialbetrugs. Dazu zählen insbesondere:
 - 1. Diskussion allgemeiner Probleme im Zusammenhang mit der Sozialbetrugsbekämpfung,
 - 2. Erörterung von Trends und Entwicklungen sowie Erarbeitung und Bewertung möglicher Maßnahmen zur Verbesserung der Sozialbetrugsbekämpfung (wie etwa eine Weiterentwicklung von Ermittlungsmethoden)
