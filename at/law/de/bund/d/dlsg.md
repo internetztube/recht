@@ -62,9 +62,9 @@ language_status: "official"
 <!-- {"label":"§ 5","id":"NOR40210884","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zuständigkeit**
-§ 5. (1) Für die Schaffung und Aufrechterhaltung der organisatorischen Voraussetzungen für den Einsatz und die Einlösung von Dienstleistungsschecks sind die Gebietskrankenkassen sowie der gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmte Versicherungsträger zuständig.
-(2) Die Gebietskrankenkassen sowie der gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmte Versicherungsträger und der Hauptverband der österreichischen Sozialversicherungsträger haben die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich auf Weisung der Bundesministerin oder des Bundesministers für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu vollziehen.
-(3) Die örtliche Zuständigkeit einer Gebietskrankenkasse für Dienstleistungsschecks, die Arbeitnehmer von Arbeitgebern zur Entlohnung auf Grund von Arbeitsverhältnissen gemäß § 1 Abs. 1 erhalten haben, richtet sich nach dem Wohnsitz des Arbeitnehmers.
+§ 5. (1) Für die Schaffung und Aufrechterhaltung der organisatorischen Voraussetzungen für den Einsatz und die Einlösung von Dienstleistungsschecks sind die Österreichische Gesundheitskasse sowie der gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmte Versicherungsträger zuständig.
+(2) Die Österreichische Gesundheitskasse sowie der gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmte Versicherungsträger und der Dachverband haben die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich auf Weisung der Bundesministerin oder des Bundesministers für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu vollziehen.
+(Anm.: Abs. 3 aufgehoben durch Art. 27 Z 7, BGBl. I Nr. 100/2018)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40210869","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
