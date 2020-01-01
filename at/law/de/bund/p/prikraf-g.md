@@ -118,11 +118,11 @@ language_status: "official"
 (2) Die/Der Geschäftsführerin/Geschäftsführer ist nach öffentlicher Ausschreibung befristet zu bestellen. Die Bestellung und Abberufung erfolgt durch die/den Bundesministerin/Bundesminister für Gesundheit und Frauen. Weitere Mitarbeiterinnen/Mitarbeiter der Geschäftsführung können von der/vom Geschäftsführerin/Geschäftsführer mit Zustimmung der Fondskommission befristet angestellt und gekündigt bzw. entlassen werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40094010","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 12","id":"NOR40210592","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zusammensetzung der Fondskommission**
 § 12. (1) Die Fondskommission besteht aus 11 Mitgliedern. Als solche gehören ihr an:
-- 1. drei vom Hauptverband der österreichischen Sozialversicherungsträger entsandte Vertreterinnen/Vertreter,
+- 1. drei vom Dachverband der Sozialversicherungsträger entsandte Vertreterinnen/Vertreter,
 - 2. zwei Vertreterinnen/Vertreter des Bundesministeriums für Gesundheit, Familie und Jugend,
 - 3. fünf vom Fachverband der privaten Krankenanstalten und der Kurbetriebe der Wirtschaftskammer Österreichs (im Folgenden kurz Fachverband) entsandte Vertreterinnen/Vertreter,
 - 4. eine/ein von den Ländern nominierte Vertreterin/Vertreter.
@@ -134,16 +134,16 @@ language_status: "official"
 (4) Für jedes Mitglied ist von der zur Entsendung des Mitgliedes berufenen Institution ein Ersatzmitglied namhaft zu machen. Das Ersatzmitglied ist berechtigt, bei nicht dauerhafter Verhinderung des Mitgliedes die Vertretung in der Fondskommission wahrzunehmen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40094011","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 13","id":"NOR40210593","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Geschäftsordnung der Fondskommission**
 § 13. (1) Den Vorsitz führt das von der/dem Bundesministerin/Bundesminister für Gesundheit und Frauen bestimmte Mitglied; bei dessen Verhinderung die/der vom Fachverband bestimmte Stellvertreterin/Stellvertreter.
 (2) Die Einberufung der Fondskommission erfolgt durch die/den Vorsitzende/Vorsitzenden der Fondskommission. In jedem Jahr haben mindestens zwei Sitzungen stattzufinden. Die Fondskommission ist darüber hinaus auch einzuberufen, wenn dies mindestens drei Mitglieder schriftlich verlangen.
-(3) Die Fondskommission ist beschlussfähig, wenn alle Mitglieder ordnungsgemäß eingeladen wurden und mehr als die Hälfte ihrer Mitglieder, darunter mindestens ein vom Hauptverband der Sozialversicherungsträger entsandtes Mitglied anwesend ist. Beschlüsse werden mit der Mehrheit der abgegebenen Stimmen gefasst, wobei der/dem Vertreterin/Vertreter der Länder (§ 12 Abs. 1 Z 4) kein Stimmrecht zukommt. Bei Stimmengleichheit gibt die Stimme der/des Vorsitzenden den Ausschlag. Beschlüsse in Angelegenheiten gemäß § 14 Abs. 1 Z 2 bedürfen der Mehrheit von zwei Drittel der abgegebenen Stimmen.
+(3) Die Fondskommission ist beschlussfähig, wenn alle Mitglieder ordnungsgemäß eingeladen wurden und mehr als die Hälfte ihrer Mitglieder, darunter mindestens ein vom Dachverband der Sozialversicherungsträger entsandtes Mitglied anwesend ist. Beschlüsse werden mit der Mehrheit der abgegebenen Stimmen gefasst, wobei der/dem Vertreterin/Vertreter der Länder (§ 12 Abs. 1 Z 4) kein Stimmrecht zukommt. Bei Stimmengleichheit gibt die Stimme der/des Vorsitzenden den Ausschlag. Beschlüsse in Angelegenheiten gemäß § 14 Abs. 1 Z 2 bedürfen der Mehrheit von zwei Drittel der abgegebenen Stimmen.
 (4) Die Fondskommission hat sich eine Geschäftsordnung zu geben. Die Geschäftsordnung hat insbesondere vorzusehen, dass
 - 1. die Einberufung der Mitglieder zu einer Sitzung unter Anschluss der Tagesordnung und der erforderlichen Unterlagen nachweislich spätestens drei Wochen vor der Sitzung zu erfolgen hat;
 - 2. Anträge, deren zusätzliche Aufnahme in die Tagesordnung gewünscht wird, von jedem Mitglied der Fondskommission unter Anschluss geeigneter schriftlicher Unterlagen bis spätestens zehn Tage vor der Sitzung gestellt werden können, wobei die Wahrung der Frist nach dem Datum des Poststempels zu entscheiden ist.
-(5) Ist die Fondskommission nicht beschlussfähig, weil kein vom Hauptverband der Sozialversicherungsträger entsandtes Mitglied anwesend ist, hat innerhalb von drei Wochen neuerlich eine Sitzung zur selben Tagesordnung stattzufinden. In dieser Sitzung, zu der die Mitglieder nachweislich einzuladen sind, können Beschlüsse mit der Mehrheit der abgegebenen Stimmen gefasst werden, auch wenn kein vom Hauptverband der Sozialversicherungsträger entsandtes Mitglied anwesend ist.
+(5) Ist die Fondskommission nicht beschlussfähig, weil kein vom Dachverband der Sozialversicherungsträger entsandtes Mitglied anwesend ist, hat innerhalb von drei Wochen neuerlich eine Sitzung zur selben Tagesordnung stattzufinden. In dieser Sitzung, zu der die Mitglieder nachweislich einzuladen sind, können Beschlüsse mit der Mehrheit der abgegebenen Stimmen gefasst werden, auch wenn kein vom Dachverband der Sozialversicherungsträger entsandtes Mitglied anwesend ist.
 (6) Die Fondskommission kann, wenn dies zur Behandlung einzelner Tagesordnungspunkte erforderlich erscheint, Expertinnen/Experten beiziehen. Das Verfahren ist in der Geschäftsordnung zu regeln.
 (7) Den Mitgliedern der Fondskommission sind auf Verlangen seitens der Geschäftsführung Auskünfte über finanzierungsrelevante Angelegenheiten zu erteilen.
 
@@ -199,12 +199,12 @@ language_status: "official"
 (4) Die/Der Bundesministerin/Bundesminister für Gesundheit und Frauen oder die von ihr/ihm beauftragten Organe sind berechtigt, an den Sitzungen der Fondskommission teilzunehmen. Die Protokolle über die Sitzungen der Fondskommission des PRIKRAF sind im Wege der Aufsicht der/dem Bundesministerin/Bundesminister für Gesundheit und Frauen unverzüglich vorzulegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40059185","since":"2005-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40210594","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Kontrolle und Informationspflichten**
 § 18. (1) Die Gebarung des PRIKRAF unterliegt der Kontrolle durch den Rechnungshof.
 (2) Darüber hinaus sind die Organe des PRIKRAF ermächtigt, notwendige Kontrollvorkehrungen, insbesondere zur Diagnosen- und Leistungscodierung der PRIKRAF-Krankenanstalten (Datenqualitätskontrolle) sowie zur Ermittlung der weiteren zur Abrechnung erforderlichen Daten sicherzustellen. Mit diesen Kontrollmaßnahmen können auch Personen beauftragt werden, die nicht in einem Dienstverhältnis zum PRIKRAF stehen.
-(3) Der Hauptverband der österreichischen Sozialversicherungsträger und der Fachverband oder von diesen beauftragte Organe sind berechtigt, sich über alle Angelegenheiten des PRIKRAF zu informieren. Die Organe des PRIKRAF sind verpflichtet, dem Hauptverband der österreichischen Sozialversicherungsträger und dem Fachverband oder von diesen beauftragten Organen Auskünfte über alle Angelegenheiten des PRIKRAF zu erteilen sowie Geschäftsstücke und sonstige Unterlagen über die bezeichneten Gegenstände vorzulegen.
+(3) Der Dachverband der Sozialversicherungsträger und der Fachverband oder von diesen beauftragte Organe sind berechtigt, sich über alle Angelegenheiten des PRIKRAF zu informieren. Die Organe des PRIKRAF sind verpflichtet, dem Dachverband der Sozialversicherungsträger und dem Fachverband oder von diesen beauftragten Organen Auskünfte über alle Angelegenheiten des PRIKRAF zu erteilen sowie Geschäftsstücke und sonstige Unterlagen über die bezeichneten Gegenstände vorzulegen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40059186","since":"2005-01-01"} -->
@@ -216,12 +216,12 @@ language_status: "official"
 (2) Die Schiedskommission entscheidet über einen schriftlichen Antrag des PRIKRAF oder einer PRIKRAF-Krankenanstalt mit Bescheid.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40059187","since":"2005-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40210595","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Mitglieder der Schiedskommission**
 § 20. (1) Die Schiedskommission besteht aus
 - 1. einer/einem Richterin/Richter als Vorsitzenden,
-- 2. einer/einem Vertreterin/Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger,
+- 2. einer/einem Vertreterin/Vertreter des Dachverbandes der Sozialversicherungsträger,
 - 3. einer/einem Vertreterin/Vertreter des Fachverbandes der privaten Krankenanstalten der Wirtschaftskammer Österreich.
 (2) Die/Der Vorsitzende ist vom Bundesministerium für Gesundheit und Frauen auf Grund eines von der Präsidentin/vom Präsidenten des Oberlandesgerichtes Wien alphabetisch gereihten Dreiervorschlages, der im Wege des Bundesministeriums für Justiz zu übermitteln ist, zu bestellen. Mitglied der Schiedskommission kann nur sein, wer zum Nationalrat wählbar ist. Für jedes Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Die Mitglieder der Schiedskommission werden für die Dauer von fünf Jahren bestellt. Sie bleiben jedoch bis zum Zusammentritt der neu bestellten Mitglieder im Amt. Eine Wiederbestellung ist zulässig.
 (3) Das Amt als Mitglied (Ersatzmitglied) endet – abgesehen vom Fall der Enthebung nach Abs. 4 – nur mit dem Ablauf der Amtsdauer und dem Wegfall von für die Bestellung erforderlichen Voraussetzungen.
