@@ -617,9 +617,11 @@ anzugeben.
 (Anm.: Abs. 7 aufgehoben durch Art. 2 Z 36, BGBl. I Nr. 81/2018)
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40010117","since":"2000-09-01","amended_by":"BGBl. I Nr. 73/2000"} -->
+<!-- {"label":"§ 19a","id":"NOR40215043","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 19a. Die Gebietskrankenkassen sind verpflichtet, die Todesmeldungen gemäß § 360 Abs. 5 ASVG in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger gegen Ersatz der Kosten an die Pensionskassen weiterzuleiten.
+§ 19a. Die Österreichische Gesundheitskasse ist verpflichtet, die Todesmeldungen gemäß § 360 Abs. 5 ASVG in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger (Anm. 1) gegen Ersatz der Kosten an die Pensionskassen weiterzuleiten.
+(__________________
+Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 19b
 <!-- {"label":"§ 19b","id":"NOR40195292","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
