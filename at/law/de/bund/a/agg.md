@@ -29,7 +29,7 @@ language_status: "official"
 § 2. Für die Schaffung, Koordination und Aufrechterhaltung der organisatorischen Voraussetzungen für das Informations-, Beratungs- und Unterstützungsangebot ist das Sozialministeriumservice zuständig. Das Sozialministeriumservice kann sich bei der Aufgabenerfüllung Dritter (Dienstleister) bedienen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40157300","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40210603","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Steuerungsgruppe und Beirat**
 § 3. (1) Beim Sozialministeriumservice werden eine Steuerungsgruppe und ein Beirat eingerichtet.
@@ -42,7 +42,7 @@ language_status: "official"
 - 6. Pensionsversicherungsanstalt;
 - 7. einem Vertreter bzw. einer Vertreterin der Krankenversicherungsträger;
 - 8. Arbeitsmarktservice;
-- 9. Hauptverband der österreichischen Sozialversicherungsträger; dieses Mitglied hat nur beratende Stimme.
+- 9. Dachverband der Sozialversicherungsträger (Dachverband); dieses Mitglied hat nur beratende Stimme.
 (3) Der Beirat besteht aus je einem Mitglied der folgenden Institutionen:
 - 1. Bundesarbeitskammer;
 - 2. Wirtschaftskammer Österreich;
@@ -56,7 +56,7 @@ language_status: "official"
 (5) Die Mitglieder und stellvertretenden Mitglieder der Steuerungsgruppe sowie des Beirates haben ihr Amt gewissenhaft und unparteiisch auszuüben. Die (stellvertretende) Mitgliedschaft ist ein Ehrenamt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40157301","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40210604","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Organisation und Aufgaben von Steuerungsgruppe und Beirat**
 § 4. (1) Den Vorsitz in der Steuerungsgruppe führt der Vertreter bzw. die Vertreterin des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz.
@@ -74,21 +74,21 @@ language_status: "official"
 - 7. Mitwirkung an der Ausschreibung des Informations-, Beratungs- und Unterstützungsangebots im Wege der Abnahme des Leistungsverzeichnisses;
 - 8. Erstellung und Beschluss einer Geschäftsordnung.
 (7) Der Beirat hat beratende Funktion. Er ist vor wesentlichen Entscheidungen (insbesondere der jährlichen Berichterstattung gemäß Abs. 6 Z 1 sowie des Vorschlags zur Anpassung der Finanzierungsanteile gemäß Abs. 6 Z 6 anzuhören. Berichte (Evaluierungen, Controlling) über die Tätigkeiten der Träger des Informations-, Beratungs- und Unterstützungsangebots sind ihm zur Kenntnis zu bringen.
-(8) Die Behörden des Bundes, die Sozialversicherungsträger, der Hauptverband und das Arbeitsmarktservice haben der Steuerungsgruppe auf deren Verlangen vorhandene Informationen und Unterlagen, die zur Erfüllung ihrer Aufgaben erforderlich sind, zur Verfügung zu stellen. Dies darf nur in begründeten Ausnahmefällen, soweit die Aufgabenerfüllung sonst nicht möglich ist, personenbezogen erfolgen.
+(8) Die Behörden des Bundes, die Sozialversicherungsträger, der Dachverband und das Arbeitsmarktservice haben der Steuerungsgruppe auf deren Verlangen vorhandene Informationen und Unterlagen, die zur Erfüllung ihrer Aufgaben erforderlich sind, zur Verfügung zu stellen. Dies darf nur in begründeten Ausnahmefällen, soweit die Aufgabenerfüllung sonst nicht möglich ist, personenbezogen erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40124441","since":"2011-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40210605","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zusammenwirken**
-§ 5. Die Behörden des Bundes, die Träger der Sozialversicherung, der Hauptverband und das Arbeitsmarktservice haben bei der Vollziehung dieses Bundesgesetzes mit den Trägern des Informations-, Beratungs- und Unterstützungsangebots zusammen zu wirken.
+§ 5. Die Behörden des Bundes, die Träger der Sozialversicherung, der Dachverband und das Arbeitsmarktservice haben bei der Vollziehung dieses Bundesgesetzes mit den Trägern des Informations-, Beratungs- und Unterstützungsangebots zusammen zu wirken.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40157302","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40210606","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Finanzierung**
 § 6. (1) Die Finanzierung des mit diesem Bundesgesetz geschaffenen Informations-, Beratungs- und Unterstützungsangebots hat anteilig durch die Träger der Sozialversicherung, durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz zu Lasten der Gebarung Arbeitsmarktpolitik und durch das Sozialministeriumservice zu erfolgen.
 (2) Ab dem ersten Jahr der Tätigkeit der Träger des Informations-, Beratungs- und Unterstützungsangebots sind die dafür erforderlichen Mittel durch die Sozialversicherungsträger in Höhe von 40 Prozent, durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz zu Lasten der Gebarung Arbeitsmarktpolitik in Höhe von 40 Prozent und durch das Sozialministeriumservice in Höhe von 20 Prozent des Gesamtaufwandes für Personal- und Sachaufwendungen der Träger des Informations-, Beratungs- und Unterstützungsangebots bereitzustellen.
-(3) Die Sozialversicherungsträger, der Bundesminister für Arbeit, Soziales und Konsumentenschutz zu Lasten der Gebarung Arbeitsmarktpolitik und das Sozialministeriumservice sind ermächtigt, die erforderlichen Mittel für die Finanzierung des Informations-, Beratungs- und Unterstützungsangebots einzusetzen. Der Anteil der Sozialversicherungsträger ist zu einem Sechstel von den Trägern der Krankenversicherung, zu zwei Drittel von den Trägern der Pensionsversicherung und zu einem Sechstel von den Trägern der Unfallversicherung zu tragen. Der Hauptverband ist ermächtigt, die Finanzierungsanteile der einzelnen Sozialversicherungsträger festzulegen.
+(3) Die Sozialversicherungsträger, der Bundesminister für Arbeit, Soziales und Konsumentenschutz zu Lasten der Gebarung Arbeitsmarktpolitik und das Sozialministeriumservice sind ermächtigt, die erforderlichen Mittel für die Finanzierung des Informations-, Beratungs- und Unterstützungsangebots einzusetzen. Der Anteil der Sozialversicherungsträger ist zu einem Sechstel von den Trägern der Krankenversicherung, zu zwei Drittel von den Trägern der Pensionsversicherung und zu einem Sechstel von den Trägern der Unfallversicherung zu tragen. Der Dachverband ist ermächtigt, die Finanzierungsanteile der einzelnen Sozialversicherungsträger festzulegen.
 (4) In jedem weiteren Tätigkeitsjahr sind die Finanzierungsanteile gemäß Abs. 2 nach den im Abs. 5 genannten Nutzungskriterien durch die Steuerungsgruppe neu zu berechnen. Auf Grundlage dieser Berechnung ist dem Bundesminister für Arbeit, Soziales und Konsumentenschutz ein Vorschlag zur Neuverteilung der Finanzierungsanteile vorzulegen. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat die Neuverteilung der Finanzierungsanteile im Einvernehmen mit dem Bundesminister für Gesundheit fest zu setzen. Die Festsetzung der Finanzierungsanteile ist im Internet auf der Homepage des Bundesamts für Soziales und Behindertenwesen kundzumachen.
 (5) Die Mittelaufbringung ändert sich auf Basis der im Vorjahr verzeichneten Nutzung des Informations-, Beratungs- und Unterstützungsangebots. Die Personen, die die Information, Beratung und Unterstützung in Anspruch genommen haben, sind den finanzierenden Institutionen und Sozialversicherungsträgern wie folgt zuzurechnen:
 - 1. Personen, die die Voraussetzungen des § 2 Abs. 1 BEinstG erfüllen (begünstigte Behinderte), sind dem Sozialministeriumservice zuzurechnen.
