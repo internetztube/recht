@@ -285,7 +285,7 @@ zu übermitteln.
 betreffend einen Psychotherapeuten unverzüglich zu verständigen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40161845","since":"2014-04-25"} -->
+<!-- {"label":"§ 20","id":"NOR40215265","since":"2020-01-01"} -->
 
 **Psychotherapiebeirat**
 § 20. (1) Zur Beratung des Bundeskanzlers in sämtlichen Angelegenheiten dieses Bundesgesetzes ist ein Psychotherapiebeirat beim Bundeskanzleramt einzurichten.
@@ -296,7 +296,7 @@ betreffend einen Psychotherapeuten unverzüglich zu verständigen.
 - 4. je ein Vertreter einer anerkannten psychotherapeutischen Ausbildungseinrichtung,
 - 5. ein Vertreter der Österreichischen Ärztekammer,
 - 6. ein Vertreter der Bundeskammer der Gewerblichen Wirtschaft,
-- 7. ein Vertreter des Hauptverbandes der Österreichischen Sozialversicherungsträger,
+- 7. ein Vertreter des Dachverbandes der Sozialversicherungsträger,
 - 8. ein Vertreter des Österreichischen Arbeiterkammertages,
 - 9. ein Vertreter des Österreichischen Gewerkschaftsbundes,
 - 10. ein Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und
