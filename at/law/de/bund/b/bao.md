@@ -944,7 +944,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 - 1. Umgründungen,
 - 2. Unternehmensgruppen,
 - 3. dem internationalen Steuerrecht,
-(Anm.: Z 4 tritt mit 1.1.2020 in Kraft)
+- 4. dem Umsatzsteuerrecht,
 - 5. dem Vorliegen von Missbrauch (§ 22).
 (3) Zur Stellung des Antrages (Abs. 1) befugt sind:
 - a) Abgabepflichtige (§ 77),
