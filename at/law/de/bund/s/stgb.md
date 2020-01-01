@@ -304,7 +304,7 @@ language_status: "official"
 (3) Im allgemeinen ist die Strafe umso strenger zu bemessen, je größer die Schädigung oder Gefährdung ist, die der Täter verschuldet hat oder die er zwar nicht herbeigeführt, aber auf die sich sein Verschulden erstreckt hat, je mehr Pflichten er durch seine Handlung verletzt, je reiflicher er seine Tat überlegt, je sorgfältiger er sie vorbereitet oder je rücksichtsloser er sie ausgeführt hat und je weniger Vorsicht gegen die Tat hat gebraucht werden können.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40177249","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
+<!-- {"label":"§ 33","id":"NOR40217842","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Besondere Erschwerungsgründe**
 § 33. (1) Ein Erschwerungsgrund ist es insbesondere, wenn der Täter
@@ -316,13 +316,15 @@ language_status: "official"
 - 6. heimtückisch, grausam oder in einer für das Opfer qualvollen Weise gehandelt hat;
 - 7. bei Begehung der Tat die Wehr- oder Hilflosigkeit eines anderen ausgenützt hat;
 - 8. die Tat unter Missbrauch der personenbezogenen Daten einer anderen Person begangen hat, um das Vertrauen eines Dritten zu gewinnen, wodurch dem rechtmäßigen Identitätseigentümer ein Schaden zugefügt wird.
-(2) Ein Erschwerungsgrund ist es außer in den Fällen des § 39a Abs. 1 auch, wenn ein volljähriger Täter vorsätzlich eine strafbare Handlung unter Anwendung von Gewalt oder gefährlicher Drohung gegen eine unmündige Person oder für diese wahrnehmbar gegen eine ihr nahestehende Person begangen hat.
-(3) Ein Erschwerungsgrund ist es ferner auch, wenn der Täter vorsätzlich eine strafbare Handlung nach dem ersten bis dritten oder zehnten Abschnitt des Besonderen Teils,
-- 1. gegen eine Angehörige oder einen Angehörigen (§ 72), einschließlich einer früheren Ehefrau, eingetragenen Partnerin oder Lebensgefährtin oder eines früheren Ehemanns, eingetragenen Partners oder Lebensgefährten, als mit dem Opfer zusammenlebende Person oder eine ihre Autoritätsstellung missbrauchende Person;
-- 2. gegen eine aufgrund besonderer Umstände schutzbedürftige Person unter Ausnützung deren besonderer Schutzbedürftigkeit;
-- 3. unter Einsatz eines außergewöhnlich hohen Ausmaßes an Gewalt oder nachdem der Tat eine solche Gewaltanwendung vorausgegangen ist;
-- 4. unter Einsatz oder Drohung mit einer Waffe
+(2) Ein Erschwerungsgrund ist es auch, wenn der Täter eine vorsätzliche strafbare Handlung nach dem ersten bis dritten oder zehnten Abschnitt des Besonderen Teils oder eine sonstige strafbare Handlung unter Anwendung von Gewalt oder gefährlicher Drohung
+- 1. als Volljähriger gegen eine minderjährige Person oder für diese wahrnehmbar gegen eine ihr nahestehende Person
+- 2. gegen eine Angehörige oder einen Angehörigen (§ 72), einschließlich einer früheren Ehefrau, eingetragenen Partnerin oder Lebensgefährtin oder eines früheren Ehemanns, eingetragenen Partners oder Lebensgefährten oder als mit dem Opfer zusammenlebende Person;
+- 3. unter Missbrauch einer Autoritätsstellung;
+- 4. gegen eine aufgrund besonderer Umstände schutzbedürftige Person unter Ausnützung deren besonderer Schutzbedürftigkeit;
+- 5. unter Einsatz eines außergewöhnlich hohen Ausmaßes an Gewalt oder nachdem der Tat eine solche Gewaltanwendung vorausgegangen ist;
+- 6. unter Einsatz oder Drohung mit einer Waffe
 begangen hat.
+(Anm.: Abs. 3 aufgehoben durch Art. 4 Z 2, BGBl. I Nr. 105/2019)
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40017123","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
@@ -380,22 +382,32 @@ erlitten hat, und zwar in beiden Fällen nur soweit die Haft nicht bereits auf e
 (2) Für die Anrechnung der Vorhaft auf eine Geldstrafe ist die Ersatzfreiheitsstrafe maßgebend.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12029581","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"§ 39","id":"NOR40217843","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Strafschärfung bei Rückfall**
-§ 39. (1) Ist der Täter schon zweimal wegen Taten, die auf der gleichen schädlichen Neigung beruhen, zu einer Freiheitsstrafe verurteilt worden und hat er diese Strafen wenigstens zum Teil, wenn auch nur durch Anrechnung einer Vorhaft oder der mit dem Vollzug einer vorbeugenden Maßnahme verbundenen Freiheitsentziehung, verbüßt, so kann, wenn er nach Vollendung des neunzehnten Lebensjahres neuerlich aus der gleichen schädlichen Neigung eine strafbare Handlung begeht, das Höchstmaß der angedrohten Freiheitsstrafe oder Geldstrafe um die Hälfte überschritten werden. Doch darf die zeitliche Freiheitsstrafe die Dauer von zwanzig Jahren nicht überschreiten.
-(2) Eine frühere Strafe bleibt außer Betracht, wenn seit ihrer Verbüßung bis zur folgenden Tat mehr als fünf Jahre vergangen sind. In diese Frist werden Zeiten, in denen der Verurteilte auf behördliche Anordnung angehalten worden ist, nicht eingerechnet. Ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden, so beginnt die Frist erst mit Rechtskraft des Urteils.
+§ 39. (1) Ist der Täter schon zweimal wegen Taten, die auf der gleichen schädlichen Neigung beruhen, zu einer Freiheitsstrafe verurteilt worden und hat er diese Strafen wenigstens zum Teil, wenn auch nur durch Anrechnung einer Vorhaft oder der mit dem Vollzug einer vorbeugenden Maßnahme verbundenen Freiheitsentziehung, verbüßt, so erhöht sich, wenn er nach Vollendung des neunzehnten Lebensjahres neuerlich aus der gleichen schädlichen Neigung eine strafbare Handlung begeht, das Höchstmaß der angedrohten Freiheitsstrafe oder Geldstrafe um die Hälfte. Doch darf die zeitliche Freiheitsstrafe die Dauer von zwanzig Jahren nicht überschreiten.
+(1a) Ist der Täter schon zweimal wegen vorsätzlicher strafbarer Handlungen gegen Leib und Leben, gegen die Freiheit oder gegen die sexuelle Integrität und Selbstbestimmung zu einer Freiheitsstrafe verurteilt worden, so erhöht sich, wenn er nach Vollendung des neunzehnten Lebensjahres neuerlich eine vorsätzliche strafbare Handlung gegen eines dieser Rechtsgüter begeht, das Höchstmaß der angedrohten Freiheitsstrafe oder Geldstrafe um die Hälfte, höchstens jedoch auf zwanzig Jahre.
+(2) Eine frühere Strafe bleibt außer Betracht, wenn seit ihrer Verbüßung bis zur folgenden Tat mehr als fünf Jahre, bei einer Verurteilung wegen einer mit zehn oder mehr Jahren Freiheitsstrafe bedrohten strafbaren Handlung mehr als zehn Jahre, vergangen sind. In diese Frist werden Zeiten, in denen der Verurteilte auf behördliche Anordnung angehalten worden ist, nicht eingerechnet. Ist die Strafe bedingt nachgesehen oder (Anm. 1) nur durch Anrechnung einer Vorhaft verbüßt worden, so beginnt die Frist erst mit Rechtskraft des Urteils.
+(___________________
+Anm. 1: Art. 4 Z 4a der Novelle BGBl. I Nr. 105/2019 lautet: „In § 39 Abs. 2 wird im zweiten Satz nach dem Wort „Strafe“ die Wendung „bedingt nachgesehen oder“ eingefügt.“ Richtig wäre: „... wird im dritten Satz ...“.)
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR40134359","since":"2012-01-01","amended_by":"BGBl. I Nr. 130/2011"} -->
+<!-- {"label":"§ 39a","id":"NOR40217844","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
-**Änderung der Strafdrohung bei strafbaren Handlungen gegen unmündige Personen**
-§ 39a. (1) Hat ein volljähriger Täter eine vorsätzliche strafbare Handlung unter Anwendung von Gewalt oder gefährlicher Drohung gegen eine unmündige Person begangen, so tritt an die Stelle der Androhung
-- 1. einer Freiheitsstrafe bis zu einem Jahr oder der Androhung einer solchen Freiheitsstrafe oder einer Geldstrafe die Androhung einer Freiheitsstrafe von zwei Monaten bis zu einem Jahr,
+**Änderung der Strafdrohung bei bestimmten Gewalttaten**
+§ 39a. (1) Hat ein Täter eine vorsätzliche strafbare Handlung unter Anwendung von Gewalt oder gefährlicher Drohung
+- 1. als volljährige gegen eine unmündige Person,
+- 2. gegen eine aufgrund besonderer Umstände schutzbedürftige Person unter Ausnützung deren besonderer Schutzbedürftigkeit,
+- 3. unter Einsatz eines außergewöhnlich hohen Ausmaßes an Gewalt oder nachdem der Tat eine solche Gewaltanwendung vorausgegangen ist oder
+- 4. unter Einsatz oder Drohung mit einer Waffe oder
+- 5. mit mindestens einer weiteren Person in verabredeter Verbindung begangen,
+so treten die in Abs. 2 genannten Änderungen der Strafdrohung ein, wenn der jeweilige Umstand nicht schon die Strafdrohung bestimmt.
+(2) Demnach tritt an die Stelle der Androhung
+- 1. einer Freiheitsstrafe bis zu einem Jahr oder der Androhung einer solchen Freiheitsstrafe oder einer Geldstrafe bis zu 720 Tagessätzen die Androhung einer Freiheitsstrafe von zwei Monaten bis zu einem Jahr,
 - 2. einer Freiheitsstrafe, die kein Mindestmaß vorsieht und deren Höchstmaß ein Jahr übersteigt, die Androhung eines Mindestmaßes von drei Monaten Freiheitsstrafe,
 - 3. einer Freiheitsstrafe, deren Mindestmaß sechs Monate beträgt, die Androhung eines Mindestmaßes von einem Jahr Freiheitsstrafe,
 - 4. einer Freiheitsstrafe, deren Mindestmaß ein Jahr beträgt, die Androhung eines Mindestmaßes von zwei Jahren Freiheitsstrafe.
-(2) Bei der Anwendung der §§ 36 und 41 ist von den nach Abs. 1 geänderten Strafdrohungen auszugehen.
+(3) Die Anwendung des § 39 bleibt hievon unberührt. Bei der Anwendung des § 41 ist von den nach Abs. 2 geänderten Strafdrohungen auszugehen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12029582","since":"1975-01-01"} -->
@@ -429,22 +441,23 @@ so kann ein gesetzliches Mindestmaß der Strafe nach Maßgabe des § 41 untersch
 (3) Bezieht sich das Wissen des Täters auf strafbare Handlungen, für die die österreichischen Strafgesetze nicht gelten, so ist Abs. 1 gleichwohl anzuwenden, soweit die Leistung von Rechtshilfe zulässig wäre.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40124584","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 43","id":"NOR40217845","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Fünfter Abschnitt**
 **Bedingte Strafnachsicht und bedingte Entlassung, Weisungen und Bewährungshilfe**
 **Bedingte Strafnachsicht**
 § 43. (1) Wird ein Rechtsbrecher zu einer zwei Jahre nicht übersteigenden Freiheitsstrafe verurteilt, so hat ihm das Gericht die Strafe unter Bestimmung einer Probezeit von mindestens einem und höchstens drei Jahren bedingt nachzusehen, wenn anzunehmen ist, daß die bloße Androhung der Vollziehung allein oder in Verbindung mit anderen Maßnahmen genügen werde, um ihn von weiteren strafbaren Handlungen abzuhalten, und es nicht der Vollstreckung der Strafe bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken. Dabei sind insbesondere die Art der Tat, die Person des Rechtsbrechers, der Grad seiner Schuld, sein Vorleben und sein Verhalten nach der Tat zu berücksichtigen.
 (2) Wird die Nachsicht nicht widerrufen, so ist die Strafe endgültig nachzusehen. Fristen, deren Lauf beginnt, sobald die Strafe vollstreckt ist, sind in einem solchen Fall ab Rechtskraft des Urteils zu berechnen.
+(3) Die bedingte Nachsicht (Abs. 1) einer wegen Vergewaltigung (§ 201) verhängten Strafe ist ausgeschlossen.
 
 ## § 43a
-<!-- {"label":"§ 43a","id":"NOR40173606","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 43a","id":"NOR40217846","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Bedingte Nachsicht eines Teiles der Strafe**
-§ 43a. (1) Wird auf eine Geldstrafe erkannt und treffen die Voraussetzungen des § 43 auf einen Teil der Strafe zu, so hat das Gericht diesen Teil, höchstens jedoch drei Viertel davon, bedingt nachzusehen.
-(2) Wäre auf eine Freiheitsstrafe von mehr als sechs Monaten, aber nicht mehr als zwei Jahren zu erkennen und liegen nicht die Voraussetzungen für eine bedingte Nachsicht der ganzen Strafe vor, so ist an Stelle eines Teiles der Freiheitsstrafe auf eine Geldstrafe bis zu 720 Tagessätzen zu erkennen, wenn im Hinblick darauf der verbleibende Teil der Freiheitsstrafe nach § 43 bedingt nachgesehen werden kann.
-(3) Wird auf eine Freiheitsstrafe von mehr als sechs Monaten, aber nicht mehr als zwei Jahren erkannt und kann, insbesondere im Hinblick auf frühere Verurteilungen des Rechtsbrechers, weder die ganze Strafe bedingt nachgesehen noch nach Abs. 2 vorgegangen werden, so ist unter den Voraussetzungen des § 43 ein Teil der Strafe bedingt nachzusehen. Der nicht bedingt nachgesehene Teil der Strafe muß mindestens einen Monat und darf nicht mehr als ein Drittel der Strafe betragen.
-(4) Wird auf eine Freiheitsstrafe von mehr als zwei, aber nicht mehr als drei Jahren erkannt und besteht eine hohe Wahrscheinlichkeit, daß der Rechtsbrecher keine weiteren strafbaren Handlungen begehen werde, so ist unter den Voraussetzungen des § 43 ein Teil der Strafe bedingt nachzusehen. Abs. 3 letzter Satz ist anzuwenden.
+§ 43a. (1) Wird auf eine Geldstrafe erkannt und treffen die Voraussetzungen des § 43 Abs. 1 auf einen Teil der Strafe zu, so hat das Gericht diesen Teil, höchstens jedoch drei Viertel davon, bedingt nachzusehen.
+(2) Wäre auf eine Freiheitsstrafe von mehr als sechs Monaten, aber nicht mehr als zwei Jahren zu erkennen und liegen nicht die Voraussetzungen für eine bedingte Nachsicht der ganzen Strafe vor, so ist an Stelle eines Teiles der Freiheitsstrafe auf eine Geldstrafe bis zu 720 Tagessätzen zu erkennen, wenn im Hinblick darauf der verbleibende Teil der Freiheitsstrafe nach § 43 Abs. 1 bedingt nachgesehen werden kann.
+(3) Wird auf eine Freiheitsstrafe von mehr als sechs Monaten, aber nicht mehr als zwei Jahren erkannt und kann, insbesondere im Hinblick auf frühere Verurteilungen des Rechtsbrechers, weder die ganze Strafe bedingt nachgesehen noch nach Abs. 2 vorgegangen werden, so ist unter den Voraussetzungen des § 43 Abs. 1 ein Teil der Strafe bedingt nachzusehen. Der nicht bedingt nachgesehene Teil der Strafe muß mindestens einen Monat und darf nicht mehr als ein Drittel der Strafe betragen.
+(4) Wird auf eine Freiheitsstrafe von mehr als zwei, aber nicht mehr als drei Jahren erkannt und besteht eine hohe Wahrscheinlichkeit, daß der Rechtsbrecher keine weiteren strafbaren Handlungen begehen werde, so ist unter den Voraussetzungen des § 43 Abs. 1 ein Teil der Strafe bedingt nachzusehen. Abs. 3 letzter Satz ist anzuwenden.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 105/1997)
 
 ## § 44
@@ -663,7 +676,7 @@ in allen übrigen Fällen.
 § 63. Die österreichischen Strafgesetze gelten auch für Taten, die auf einem österreichischen Schiff oder Luftfahrzeug begangen worden sind, unabhängig davon, wo sich dieses befindet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40208388","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
+<!-- {"label":"§ 64","id":"NOR40217847","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze des Tatorts bestraft werden**
 § 64. (1) Die österreichischen Strafgesetze gelten unabhängig von den Strafgesetzen des Tatorts für folgende im Ausland begangene Taten:
@@ -674,7 +687,7 @@ in allen übrigen Fällen.
   - b) die Tat zugunsten eines österreichischen Amtsträgers oder österreichischen Schiedsrichters begangen wurde;
 - 3. falsche Beweisaussage (§ 288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§ 289) in einem Ermittlungsverfahren nach der Strafprozessordnung oder in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
 - 4. Geldfälschung (§ 232), Weitergabe und Besitz nachgemachten oder verfälschten Geldes (§ 233), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a) und die nach den §§ 28a, 31a sowie 32 Abs. 3 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
-- 4a. Genitalverstümmelung im Sinne von § 90 Abs. 3, erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel (§ 104a), schwere Nötigung nach § 106 Abs. 1 Z 3, Zwangsheirat (§ 106a), verbotene Adoptionsvermittlung (§ 194), Vergewaltigung (§ 201), geschlechtliche Nötigung (§ 202), sexueller Missbrauch einer wehrlosen oder psychisch beeinträchtigten Person (§ 205), schwerer sexueller Missbrauch von Unmündigen (§ 206), sexueller Missbrauch von Unmündigen (§ 207), pornographische Darstellungen Minderjähriger nach § 207a Abs. 1 und 2, sexueller Missbrauch von Jugendlichen (§ 207b), Missbrauch eines Autoritätsverhältnisses nach § 212 Abs. 1, Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§ 215a), grenzüberschreitender Prostitutionshandel (§ 217), wenn
+- 4a. Genitalverstümmelung (§ 85 Abs. 1 Z 2a), erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel (§ 104a), schwere Nötigung nach § 106 Abs. 1 Z 3, Zwangsheirat (§ 106a), verbotene Adoptionsvermittlung (§ 194), Vergewaltigung (§ 201), geschlechtliche Nötigung (§ 202), sexueller Missbrauch einer wehrlosen oder psychisch beeinträchtigten Person (§ 205), schwerer sexueller Missbrauch von Unmündigen (§ 206), sexueller Missbrauch von Unmündigen (§ 207), pornographische Darstellungen Minderjähriger nach § 207a Abs. 1 und 2, sexueller Missbrauch von Jugendlichen (§ 207b), Missbrauch eines Autoritätsverhältnisses nach § 212 Abs. 1, Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§ 215a), grenzüberschreitender Prostitutionshandel (§ 217), wenn
   - a) der Täter oder das Opfer Österreicher ist oder seinen gewöhnlichen Aufenthalt im Inland hat,
   - b) durch die Tat sonstige österreichische Interessen verletzt worden sind oder
   - c) der Täter zur Zeit der Tat Ausländer war, sich in Österreich aufhält und nicht ausgeliefert werden kann;
@@ -866,12 +879,15 @@ in allen übrigen Fällen.
 (3) Hat die Tat den Tod des Gefährdeten zur Folge, so ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40194042","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
+<!-- {"label":"§ 83","id":"NOR40217848","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Körperverletzung**
 § 83. (1) Wer einen anderen am Körper verletzt oder an der Gesundheit schädigt, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer einen anderen am Körper mißhandelt und dadurch fahrlässig verletzt oder an der Gesundheit schädigt.
-(3) Wer eine Körperverletzung nach Abs. 1 oder 2 an einer Person, die mit der Kontrolle der Einhaltung der Beförderungsbedingungen oder der Lenkung eines Beförderungsmittels einer dem öffentlichen Verkehr dienenden Anstalt betraut ist, während oder wegen der Ausübung ihrer Tätigkeit begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(3) Wer eine Körperverletzung nach Abs. 1 oder 2 an einer Person, die
+- 1. mit der Kontrolle der Einhaltung der Beförderungsbedingungen oder der Lenkung eines Beförderungsmittels einer dem öffentlichen Verkehr dienenden Anstalt betraut ist,
+- 2. in einem gesetzlich geregelten Gesundheitsberuf, in einer anerkannten Rettungsorganisation oder in der Verwaltung im Bereich eines solchen Berufes, insbesondere einer Krankenanstalt, oder als Organ der Feuerwehr tätig ist,
+während oder wegen der Ausübung ihrer Tätigkeit begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40177255","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
@@ -887,12 +903,13 @@ in allen übrigen Fällen.
 - 3. unter Zufügung besonderer Qualen.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40194043","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
+<!-- {"label":"§ 85","id":"NOR40217849","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Körperverletzung mit schweren Dauerfolgen**
 § 85. (1) Wer einen anderen am Körper misshandelt und dadurch fahrlässig für immer oder für lange Zeit
 - 1. den Verlust oder eine schwere Schädigung der Sprache, des Sehvermögens, des Gehörs oder der Fortpflanzungsfähigkeit,
-- 2. eine erhebliche Verstümmelung oder eine auffallende Verunstaltung oder
+- 2. eine erhebliche Verstümmelung oder eine auffallende Verunstaltung,
+- 2a. eine Verstümmelung oder sonstige Verletzung der Genitalien, die geeignet ist, eine nachhaltige Beeinträchtigung des sexuellen Empfindens herbeizuführen, oder
 - 3. ein schweres Leiden, Siechtum oder Berufsunfähigkeit des Geschädigten,
 herbeiführt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (2) Mit Freiheitsstrafe von einem bis zu zehn Jahren ist zu bestrafen, wer einen anderen am Körper verletzt oder an der Gesundheit schädigt und dadurch, wenn auch nur fahrlässig, eine schwere Dauerfolge (Abs. 1) beim Verletzten herbeiführt.
@@ -905,11 +922,12 @@ herbeiführt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu b
 (2) Wer einen anderen am Körper verletzt oder an der Gesundheit schädigt und dadurch fahrlässig dessen Tod herbeiführt, ist mit Freiheitsstrafe von einem bis zu fünfzehn Jahren zu bestrafen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40173618","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 87","id":"NOR40217850","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Absichtliche schwere Körperverletzung**
 § 87. (1) Wer einem anderen eine schwere Körperverletzung (§ 84 Abs. 1) absichtlich zufügt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
-(2) Zieht die Tat eine schwere Dauerfolge (§ 85) nach sich, so ist der Täter mit Freiheitsstrafe von einem bis zu fünfzehn Jahren, hat die Tat den Tod des Geschädigten zur Folge, mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
+(1a) Wer die Tat an einem Beamten, Zeugen oder Sachverständigen während oder wegen der Vollziehung seiner Aufgaben oder der Erfüllung seiner Pflichten begeht, ist mit Freiheitsstrafe von zwei bis zu zehn Jahren zu bestrafen.
+(2) Zieht die Tat nach Abs. 1 eine schwere Dauerfolge (§ 85) nach sich, so ist der Täter mit Freiheitsstrafe von einem bis zu fünfzehn Jahren, im Falle des Abs. 1a mit Freiheitsstrafe von zwei bis zu fünfzehn Jahren, hat die Tat den Tod des Geschädigten zur Folge, mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40177257","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
@@ -931,12 +949,12 @@ so ist der Täter nach Abs. 1 nicht zu bestrafen.
 § 89. Wer vorsätzlich, grob fahrlässig (§ 6 Abs. 3) oder fahrlässig unter den in § 81 Abs. 2 umschriebenen Umständen, eine Gefahr für das Leben, die Gesundheit oder die körperliche Sicherheit eines anderen herbeiführt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40023108","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 90","id":"NOR40217851","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Einwilligung des Verletzten**
 § 90. (1) Eine Körperverletzung oder Gefährdung der körperlichen Sicherheit ist nicht rechtswidrig, wenn der Verletzte oder Gefährdete in sie einwilligt und die Verletzung oder Gefährdung als solche nicht gegen die guten Sitten verstößt.
 (2) Die von einem Arzt an einer Person mit deren Einwilligung vorgenommene Sterilisation ist nicht rechtswidrig, wenn entweder die Person bereits das fünfundzwanzigste Lebensjahr vollendet hat oder der Eingriff aus anderen Gründen nicht gegen die guten Sitten verstößt.
-(3) In eine Verstümmelung oder sonstige Verletzung der Genitalien, die geeignet ist, eine nachhaltige Beeinträchtigung des sexuellen Empfindens herbeizuführen, kann nicht eingewilligt werden.
+(3) In eine Genitalverstümmelung (§ 85 Abs. 1 Z 2a) kann nicht eingewilligt werden.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40173621","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
@@ -948,11 +966,13 @@ so ist der Täter nach Abs. 1 nicht zu bestrafen.
 (3) Der Täter, dem aus der Teilnahme kein Vorwurf gemacht werden kann, ist nicht zu bestrafen.
 
 ## § 91a
-<!-- {"label":"§ 91a","id":"NOR40194054","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
+<!-- {"label":"§ 91a","id":"NOR40217852","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
-**Tätlicher Angriff auf mit bestimmten Aufgaben betraute Bedienstete einer dem öffentlichen Verkehr dienenden Anstalt**
-§ 91a. (1) Wer eine Person, die mit der Kontrolle der Einhaltung der Beförderungsbedingungen oder der Lenkung eines Beförderungsmittels einer dem öffentlichen Verkehr dienenden Anstalt betraut ist, während der Ausübung ihrer Tätigkeit tätlich angreift, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Der Täter ist nach Abs. 1 nicht zu bestrafen, wenn die Person zu der Kontroll- oder Lenkungstätigkeit ihrer Art nach nicht berechtigt ist oder diese gegen strafgesetzliche Vorschriften verstößt.
+**Tätlicher Angriff auf mit bestimmten Aufgaben betraute Bedienstete einer dem öffentlichen Verkehr dienenden Anstalt oder Angehörige des Gesundheits- oder Rettungswesens oder Organe der Feuerwehr**
+§ 91a. Wer eine Person,
+- 1. die mit der Kontrolle der Einhaltung der Beförderungsbedingungen oder der Lenkung eines Beförderungsmittels einer dem öffentlichen Verkehr dienenden Anstalt betraut ist,
+- 2. in einem gesetzlich geregelten Gesundheitsberuf, für eine anerkannte Rettungsorganisation oder in der Verwaltung im Bereich eines solchen Berufs, insbesondere einer Krankenanstalt, oder als Organ der Feuerwehr tätig ist,
+während der Ausübung ihrer Tätigkeit tätlich angreift, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40105137","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
@@ -1106,27 +1126,30 @@ ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 56/2006)
 
 ## § 107a
-<!-- {"label":"§ 107a","id":"NOR40173630","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 107a","id":"NOR40217853","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Beharrliche Verfolgung**
 § 107a. (1) Wer eine Person widerrechtlich beharrlich verfolgt (Abs. 2), ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
 (2) Beharrlich verfolgt eine Person, wer in einer Weise, die geeignet ist, sie in ihrer Lebensführung unzumutbar zu beeinträchtigen, eine längere Zeit hindurch fortgesetzt
 - 1. ihre räumliche Nähe aufsucht,
 - 2. im Wege einer Telekommunikation oder unter Verwendung eines sonstigen Kommunikationsmittels oder über Dritte Kontakt zu ihr herstellt,
-- 3. unter Verwendung ihrer personenbezogenen Daten Waren oder Dienstleistungen für sie bestellt oder
-- 4. unter Verwendung ihrer personenbezogenen Daten Dritte veranlasst, mit ihr Kontakt aufzunehmen.
-(3) Hat die Tat den Selbstmord oder einen Selbstmordversuch der im Sinn des Abs. 2 verfolgten Person zu Folge, so ist der Täter mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+- 3. unter Verwendung ihrer personenbezogenen Daten Waren oder Dienstleistungen für sie bestellt,
+- 4. unter Verwendung ihrer personenbezogenen Daten Dritte veranlasst, mit ihr Kontakt aufzunehmen oder
+- 5. Tatsachen oder Bildaufnahmen des höchstpersönlichen Lebensbereiches dieser Person ohne deren Zustimmung veröffentlicht.
+(3) Übersteigt der Tatzeitraum nach Abs. 1 ein Jahr oder hat die Tat den Selbstmord oder einen Selbstmordversuch der im Sinn des Abs. 2 verfolgten Person zur Folge, so ist der Täter mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 107b
-<!-- {"label":"§ 107b","id":"NOR40105139","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 107b","id":"NOR40217854","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Fortgesetzte Gewaltausübung**
 § 107b. (1) Wer gegen eine andere Person eine längere Zeit hindurch fortgesetzt Gewalt ausübt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Gewalt im Sinne von Abs. 1 übt aus, wer eine andere Person am Körper misshandelt oder vorsätzliche mit Strafe bedrohte Handlungen gegen Leib und Leben oder gegen die Freiheit mit Ausnahme der strafbaren Handlungen nach §§ 107a, 108 und 110 begeht.
-(3) Mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren ist zu bestrafen, wer
-- 1. die Tat gegen eine unmündige oder wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlose Person begeht oder
-- 2. durch die Tat eine umfassende Kontrolle des Verhaltens der verletzten Person herstellt oder eine erhebliche Einschränkung der autonomen Lebensführung der verletzten Person bewirkt.
-(4) Wer eine Tat nach Abs. 3 auf qualvolle Weise begeht oder im Rahmen einer fortgesetzten Gewaltausübung nach Abs. 3 wiederholt Straftaten gegen die sexuelle Selbstbestimmung und Integrität begeht, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen. Hat eine Tat nach Abs. 3 eine Körperverletzung mit schweren Dauerfolgen (§ 85) zur Folge oder wird die Gewalt nach Abs. 3 länger als ein Jahr ausgeübt, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat sie aber den Tod der verletzten Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen.
+(3) Mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren ist zu bestrafen, wer durch die Tat eine umfassende Kontrolle des Verhaltens der verletzten Person herstellt oder eine erhebliche Einschränkung der autonomen Lebensführung der verletzten Person bewirkt.
+(3a) Mit Freiheitsstrafe von einem bis zu zehn Jahren ist zu bestrafen, wer
+- 1. die Tat gegen eine unmündige oder wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlose Person begeht,
+- 2. eine Tat nach Abs. 3 auf qualvolle Weise begeht oder
+- 3. im Rahmen einer fortgesetzten Gewaltausübung nach Abs. 3 wiederholt Straftaten gegen die sexuelle Selbstbestimmung und Integrität begeht.
+(4) Hat eine Tat nach Abs. 3 oder Abs. 3a Z 1 eine Körperverletzung mit schweren Dauerfolgen (§ 85) zur Folge oder wird die Gewalt nach Abs. 3 oder Abs. 3a Z 1 länger als ein Jahr ausgeübt, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat sie aber den Tod der verletzten Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen.
 (5) Der Täter ist nicht nach den vorstehenden Bestimmungen zu bestrafen, wenn die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
 
 ## § 107c
@@ -2255,12 +2278,12 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 § 200. Wer ein Kind unterschiebt, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40152322","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
+<!-- {"label":"§ 201","id":"NOR40217855","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Zehnter Abschnitt**
 **Strafbare Handlungen gegen die sexuelle Integrität und Selbstbestimmung**
 **Vergewaltigung**
-§ 201. (1) Wer eine Person mit Gewalt, durch Entziehung der persönlichen Freiheit oder durch Drohung mit gegenwärtiger Gefahr für Leib oder Leben (§ 89) zur Vornahme oder Duldung des Beischlafes oder einer dem Beischlaf gleichzusetzenden geschlechtlichen Handlung nötigt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+§ 201. (1) Wer eine Person mit Gewalt, durch Entziehung der persönlichen Freiheit oder durch Drohung mit gegenwärtiger Gefahr für Leib oder Leben (§ 89) zur Vornahme oder Duldung des Beischlafes oder einer dem Beischlaf gleichzusetzenden geschlechtlichen Handlung nötigt, ist mit Freiheitsstrafe von zwei bis zu zehn Jahren zu bestrafen.
 (2) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) oder eine Schwangerschaft der vergewaltigten Person zur Folge oder wird die vergewaltigte Person durch die Tat längere Zeit hindurch in einen qualvollen Zustand versetzt oder in besonderer Weise erniedrigt, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat die Tat aber den Tod der vergewaltigten Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
 
 ## § 202
@@ -2448,15 +2471,13 @@ belästigt, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer
 § 219. Wer öffentlich eine Ankündigung erläßt, die bestimmt ist, unzüchtigen Verkehr herbeizuführen, und die nach ihrem Inhalt geeignet ist, berechtigtes Ärgernis zu erregen, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 220b
-<!-- {"label":"§ 220b","id":"NOR40152332","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
+<!-- {"label":"§ 220b","id":"NOR40217856","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Tätigkeitsverbot**
-§ 220b. (1) Hat der Täter eine strafbare Handlung gegen die sexuelle Integrität und Selbstbestimmung einer minderjährigen Person begangen und im Tatzeitpunkt eine Erwerbstätigkeit oder sonstige Tätigkeit in einem Verein oder einer anderen Einrichtung ausgeübt oder auszuüben beabsichtigt, welche die Erziehung, Ausbildung oder Beaufsichtigung Minderjähriger oder sonst intensive Kontakte mit Minderjährigen einschließt, so ist ihm für eine Dauer von mindestens einem und höchstens fünf Jahren die Ausübung dieser und vergleichbarer Tätigkeiten zu untersagen, sofern die Gefahr besteht, dass er sonst unter Ausnützung einer ihm durch eine solche Tätigkeit gebotenen Gelegenheit eine weitere derartige strafbare Handlung mit nicht bloß leichten Folgen begehen werde.
-(2) Besteht die Gefahr, dass der Täter bei Ausübung der Tätigkeit strafbare Handlungen der in Abs. 1genannten Art mit schweren Folgen begehen werde, oder hat der Täter unter Ausnützung der ihm durch seine Tätigkeit gebotenen Gelegenheit eine strafbare Handlung der in Abs. 1 genannten Art begangen, obwohl ihm zum Zeitpunkt der Tat die Ausübung dieser Tätigkeit strafgerichtlich untersagt war, so ist das Verbot auf unbestimmte Zeit auszusprechen.
-(3) Wenn nachträglich Umstände eintreten oder bekannt werden, bei deren Vorliegen im Zeitpunkt des Urteils kein Tätigkeitsverbot ausgesprochen worden wäre, hat das Gericht das Tätigkeitsverbot aufzuheben.
-(4) Im Falle eines auf unbestimmte Zeit ausgesprochenen Tätigkeitsverbotes hat das Gericht mindestens alle fünf Jahre zu überprüfen, ob die Voraussetzungen nach Abs. 2 vorliegen.
-(5) Die Dauer des Tätigkeitsverbotes beginnt mit Rechtskraft der Entscheidung, mit der das Verbot ausgesprochen wird. Zeiten, in denen der Täter auf behördliche Anordnung angehalten wird, werden in diese Zeit nicht eingerechnet.
-(6) Wer einer Tätigkeit nachgeht, obwohl er weiß, dass ihm deren Ausübung nach den vorstehenden Bestimmungen untersagt wurde, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+§ 220b. (1) Hat der Täter eine vorsätzlich begangene, mit mehr als einjähriger Freiheitsstrafe bedrohte strafbare Handlung gegen Leib und Leben oder die Freiheit oder eine strafbare Handlung gegen die sexuelle Integrität und Selbstbestimmung einer minderjährigen Person begangen und im Tatzeitpunkt eine Erwerbstätigkeit oder sonstige Tätigkeit in einem Verein oder einer anderen Einrichtung ausgeübt oder auszuüben beabsichtigt, welche die Erziehung, Ausbildung oder Beaufsichtigung Minderjähriger oder sonst intensive Kontakte mit Minderjährigen einschließt, so ist ihm für unbestimmte Zeit die Ausübung dieser und vergleichbarer Tätigkeiten zu untersagen, sofern die Gefahr besteht, dass er sonst unter Ausnützung einer ihm durch eine solche Tätigkeit gebotenen Gelegenheit eine weitere derartige strafbare Handlung mit nicht bloß leichten Folgen begehen werde.
+(2) Hat der Täter eine strafbare Handlung nach Abs. 1 zum Nachteil einer wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlosen Person begangen und im Tatzeitpunkt eine Erwerbstätigkeit oder sonstige Tätigkeit in einem Verein oder einer anderen Einrichtung ausgeübt oder auszuüben beabsichtigt, welche die Betreuung solcher wehrlosen Personen oder sonst intensive Kontakte mit solchen wehrlosen Personen einschließt, so ist ihm für unbestimmte Zeit die Ausübung dieser und vergleichbarer Tätigkeiten zu untersagen, sofern die Gefahr besteht, dass er sonst unter Ausnützung einer ihm durch eine solche Tätigkeit gebotenen Gelegenheit eine weitere derartige strafbare Handlung mit nicht bloß leichten Folgen begehen werde.
+(3) Das Tätigkeitsverbot beginnt mit Rechtskraft der Entscheidung, mit der das Verbot ausgesprochen wird. Das Gericht hat mindestens alle fünf Jahre zu überprüfen, ob die Gefahr, wegen der das Tätigkeitsverbot verhängt wurde, noch besteht. Wenn nachträglich Umstände eintreten oder bekannt werden, bei deren Vorliegen im Zeitpunkt des Urteils kein Tätigkeitsverbot ausgesprochen worden wäre, hat das Gericht das Tätigkeitsverbot aufzuheben.
+(4) Wer einer Tätigkeit nachgeht, obwohl ihm deren Ausübung nach den vorstehenden Bestimmungen untersagt wurde, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 222
 <!-- {"label":"§ 222","id":"NOR40173704","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->

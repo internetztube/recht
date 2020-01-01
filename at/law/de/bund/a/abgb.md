@@ -8276,11 +8276,11 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1493. Wer eine Sache von einem rechtmäßigen und redlichen Besitzer redlich übernimmt, der ist als Nachfolger berechtiget, die Ersitzungszeit seines Vorfahrers mit einzurechnen (§. 1463). Eben dieses gilt auch von der Verjährungszeit. Bey einer Ersitzung von dreyßig oder vierzig Jahren findet diese Einrechnung auch ohne einen rechtmäßigen Titel, und bey der eigentlichen Verjährung selbst ohne guten Glauben, oder schuldlose Unwissenheit Statt.
 
 ## § 1494
-<!-- {"label":"§ 1494","id":"NOR40193084","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 1494","id":"NOR40217803","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Hemmung der Verjährung.**
 § 1494. (1) Ist eine volljährige Person aufgrund einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung ihrer Entscheidungsfähigkeit an der Durchsetzung ihrer Rechte gehindert, so beginnt die Ersitzungs- oder Verjährungszeit erst zu laufen, wenn sie die Entscheidungsfähigkeit wieder erlangt oder ein gesetzlicher Vertreter die Rechte wahrnehmen kann.
-(2) Gegen eine minderjährige Person beginnt die Ersitzungs- und Verjährungszeit so lange nicht zu laufen, als sie keinen gesetzlichen Vertreter hat oder ihr gesetzlicher Vertreter an der Wahrnehmung ihrer Rechte gehindert ist.
+(2) Gegen eine minderjährige Person beginnt die Ersitzungs- und Verjährungszeit so lange nicht zu laufen, als sie keinen gesetzlichen Vertreter hat oder ihr gesetzlicher Vertreter an der Wahrnehmung ihrer Rechte gehindert ist. Unabhängig davon beginnt die Frist nach § 1489 Satz 2 zweiter Fall vor Vollendung des achtzehnten Lebensjahres des Geschädigten nicht zu laufen.
 (3) Die einmal angefangene Ersitzungs- oder Verjährungszeit läuft zwar fort; sie kann aber nie früher als zwei Jahre nach Wegfall der Hindernisse enden.
 
 ## § 1495

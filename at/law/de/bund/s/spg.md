@@ -271,7 +271,7 @@ handelt.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 5/2016)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40162533","since":"2014-07-01","amended_by":"BGBl. I Nr. 43/2014"} -->
+<!-- {"label":"§ 22","id":"NOR40217787","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Vorbeugender Schutz von Rechtsgütern**
 § 22. (1) Den Sicherheitsbehörden obliegt der besondere Schutz
@@ -282,7 +282,7 @@ handelt.
 - 5. von Menschen, die über einen gefährlichen Angriff oder eine kriminelle Verbindung Auskunft erteilen können und deshalb besonders gefährdet sind, sowie von allenfalls gefährdeten Angehörigen dieser Menschen;
 - 6. von Einrichtungen, Anlagen, Systemen oder Teilen davon, die eine wesentliche Bedeutung für die Aufrechterhaltung der öffentlichen Sicherheit, die Funktionsfähigkeit öffentlicher Informations- und Kommunikationstechnologie, die Verhütung oder Bekämpfung von Katastrophen, den öffentlichen Gesundheitsdienst, die öffentliche Versorgung mit Wasser, Energie sowie lebenswichtigen Gütern oder den öffentlichen Verkehr haben (kritische Infrastrukturen).
 (1a) Die Entgegennahme, Aufbewahrung und Ausfolgung verlorener oder vergessener Sachen obliegt dem Bürgermeister als Fundbehörde. Der österreichischen Vertretungsbehörde obliegt die Entgegennahme der im Ausland verlorenen oder vergessenen Sachen und deren Übergabe an die Fundbehörde, in deren Wirkungsbereich der Eigentümer oder rechtmäßige Besitzer seinen Wohnsitz oder Aufenthalt hat, zum Zweck der Ausfolgung.
-(2) Die Sicherheitsbehörden haben gefährlichen Angriffen auf Leben, Gesundheit, Freiheit, Sittlichkeit, Vermögen oder Umwelt vorzubeugen, sofern solche Angriffe wahrscheinlich sind.
+(2) Die Sicherheitsbehörden haben gefährlichen Angriffen auf Leben, Gesundheit, Freiheit, Sittlichkeit, Vermögen oder Umwelt vorzubeugen, sofern solche Angriffe wahrscheinlich sind. Zu diesem Zweck können die Sicherheitsbehörden im Einzelfall erforderliche Maßnahmen mit Behörden und jenen Einrichtungen, die mit dem Vollzug öffentlicher Aufgaben, insbesondere zum Zweck des Schutzes vor und der Vorbeugung von Gewalt sowie der Betreuung von Menschen, betraut sind, erarbeiten und koordinieren, wenn aufgrund bestimmter Tatsachen, insbesondere wegen eines vorangegangenen gefährlichen Angriffs, anzunehmen ist, dass ein bestimmter Mensch eine mit beträchtlicher Strafe bedrohte Handlung (§ 17) gegen Leben, Gesundheit, Freiheit oder Sittlichkeit eines Menschen begehen wird. (Sicherheitspolizeiliche Fallkonferenz).
 (3) Nach einem gefährlichen Angriff haben die Sicherheitsbehörden, unbeschadet ihrer Aufgaben nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, die maßgebenden Umstände, einschließlich der Identität des dafür Verantwortlichen, zu klären, soweit dies zur Vorbeugung weiterer gefährlicher Angriffe erforderlich ist. Sobald ein bestimmter Mensch der strafbaren Handlung verdächtig ist, gelten ausschließlich die Bestimmungen der StPO; die §§ 53 Abs. 1, 53a Abs. 2 bis 4 und 6, 57, 58 und 58a bis d, sowie die Bestimmungen über den Erkennungsdienst bleiben jedoch unberührt.
 (4) Hat die Sicherheitsbehörde Grund zur Annahme, es stehe ein gefährlicher Angriff gegen Leben, Gesundheit, Freiheit oder Vermögen bevor, so hat sie die betroffenen Menschen hievon nach Möglichkeit in Kenntnis zu setzen. Soweit diese das bedrohte Rechtsgut deshalb nicht durch zumutbare Maßnahmen selbst schützen, weil sie hiezu nicht in der Lage sind, haben die Sicherheitsbehörden die erforderlichen Schutzmaßnahmen zu treffen. Verzichtet jedoch derjenige, dessen Rechtsgut gefährdet ist, auf den Schutz ausdrücklich, so kann er unterbleiben, sofern die Hinnahme der Gefährdung nicht gegen die guten Sitten verstößt.
 
@@ -422,7 +422,7 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 § 34. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, von Menschen Auskunft zu verlangen, von denen anzunehmen ist, sie könnten in Fällen der ersten allgemeinen Hilfeleistungspflicht sachdienliche Hinweise über das Vorliegen einer Gefährdung und über die Gefahrenquelle geben. Die Ausübung von Zwangsgewalt zur Durchsetzung dieser Befugnis ist unzulässig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40194060","since":"2017-09-01","amended_by":"BGBl. I Nr. 130/2017"} -->
+<!-- {"label":"§ 35","id":"NOR40217789","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Identitätsfeststellung**
 § 35. (1) Die Organe des öffentlichen Sicherheitsdienstes sind zur Feststellung der Identität eines Menschen ermächtigt,
@@ -438,7 +438,7 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
   - c) um einen Untersuchungshäftling oder Strafgefangenen, der sich der Haft entzogen hat.
 - 6. wenn nach den Umständen anzunehmen ist, der Betroffene habe im Zuge einer noch andauernden Reisebewegung die Binnengrenze überschritten oder werde sie überschreiten;
 - 7. wenn der Betroffene entlang eines vom internationalen Durchzugsverkehr benützten Verkehrsweges unter Umständen angetroffen wird, die für grenzüberschreitend begangene gerichtlich strafbare Handlungen typisch sind;
-- 8. wenn dies für die Verhängung eines Betretungsverbotes nach den §§ 36a Abs. 3 und 4 und 38a Abs. 1 und 6 sowie für die Überprüfung und Durchsetzung desselben notwendig ist;
+- 8. wenn dies für die Verhängung eines Betretungsverbots nach § 36a oder eines Betretungs- und Annäherungsverbots nach § 38a sowie für die Überprüfung und Durchsetzung derselben notwendig ist;
 - 9. wenn dies für die Verhängung eines Betretungsverbots in einem Sicherheitsbereich bei Sportgroßveranstaltungen gemäß § 49a und die Durchsetzung desselben notwendig ist.
 (2) Die Feststellung der Identität ist das Erfassen der Namen, des Geburtsdatums und der Wohnanschrift eines Menschen in dessen Anwesenheit. Sie hat mit der vom Anlaß gebotenen Verläßlichkeit zu erfolgen.
 (3) Die Organe des öffentlichen Sicherheitsdienstes haben Menschen, deren Identität festgestellt werden soll, hievon in Kenntnis zu setzen. Jeder Betroffene ist verpflichtet, an der Feststellung seiner Identität mitzuwirken und die unmittelbare Durchsetzung der Identitätsfeststellung zu dulden.
@@ -504,36 +504,30 @@ Die Sicherheitsbehörde hat in diesen Fällen die Organe des öffentlichen Siche
 (5) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Menschen, der ohne Rechtsgrund und ohne Duldung des Besitzers dessen Grundstück oder Raum betreten hat und durch sein Verharren vor Ort schwerwiegend in die Rechte des Besitzers eingreift, auf Verlangen des Besitzers wegzuweisen.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40185357","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
+<!-- {"label":"§ 38a","id":"NOR40217790","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
-**Betretungsverbot und Wegweisung zum Schutz vor Gewalt**
-§ 38a. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einem Menschen, von dem auf Grund bestimmter Tatsachen, insbesondere wegen eines vorangegangenen gefährlichen Angriffs, anzunehmen ist, dass er einen gefährlichen Angriff auf Leben, Gesundheit oder Freiheit begehen werde (Gefährder),
-- 1. das Betreten einer Wohnung, in der ein Gefährdeter wohnt, und deren unmittelbarer Umgebung oder
-- 2. sofern es sich bei dem Gefährdeten um einen unmündigen Minderjährigen handelt, das Betreten
-  - a) einer vom gefährdeten Unmündigen zur Erfüllung der allgemeinen Schulpflicht im Sinne des Schulpflichtgesetzes 1985, BGBl. Nr. 76/1985, besuchten Schule oder
-  - b) einer von ihm besuchten institutionellen Kinderbetreuungseinrichtung oder
-  - c) eines von ihm besuchten Horts
-samt eines Bereichs im Umkreis von fünfzig Metern,
-zu untersagen.
-(2) Bei Anordnung eines Betretungsverbotes haben die Organe des öffentlichen Sicherheitsdienstes
-- 1. dem Gefährder den räumlichen Bereich, auf den sich das Betretungsverbot bezieht, zur Kenntnis zu bringen, wobei der Geltungsbereich des Betretungsverbotes nach Abs. 1 Z 1 nach Maßgabe der Erfordernisse eines wirkungsvollen vorbeugenden Schutzes zu bestimmen ist,
-- 2. ihn, im Falle einer Weigerung, den vom Betretungsverbot nach Abs. 1 umfassten Bereich zu verlassen, wegzuweisen,
-- 3. dem Gefährder alle in seiner Gewahrsame befindlichen Schlüssel zur Wohnung gemäß Abs. 1 Z 1 abzunehmen,
-- 4. ihm Gelegenheit zu geben, dringend benötigte Gegenstände des persönlichen Bedarfs mitzunehmen und sich darüber zu informieren, welche Möglichkeiten er hat, unterzukommen.
-Bei einem Verbot, in die eigene Wohnung zurückzukehren, ist besonders darauf Bedacht zu nehmen, dass dieser Eingriff in das Privatleben des Betroffenen die Verhältnismäßigkeit (§ 29) wahrt. Sofern sich die Notwendigkeit ergibt, dass der Betroffene die Wohnung oder eine Einrichtung nach Abs. 1 Z 2, deren Betreten ihm untersagt ist, aufsucht, darf er dies nur in Gegenwart eines Organs des öffentlichen Sicherheitsdienstes tun.
-(3) Die Organe des öffentlichen Sicherheitsdienstes sind verpflichtet, vom Gefährder die Bekanntgabe einer Abgabestelle für Zwecke der Zustellung der Aufhebung des Betretungsverbotes, der Ladung zu einer präventiven Rechtsaufklärung (Abs. 6a) oder einer einstweiligen Verfügung nach §§ 382b und 382e EO zu verlangen. Unterlässt er dies, kann die Zustellung solcher Schriftstücke so lange durch Hinterlegung ohne vorausgehenden Zustellversuch erfolgen, bis eine Bekanntgabe erfolgt; darauf ist der Gefährder hinzuweisen.
-(4) Die Organe des öffentlichen Sicherheitsdienstes sind weiters verpflichtet,
-- 1. den Gefährdeten von der Möglichkeit einer einstweiligen Verfügung nach §§ 382b und 382e EO und von geeigneten Opferschutzeinrichtungen (§ 25 Abs. 3) und
-- 2. sofern Unmündige gefährdet sind, unverzüglich
-  - a. den örtlich zuständigen Kinder- und Jugendhilfeträger gemäß § 37 Bundes-Kinder- und Jugendhilfegesetz 2013 (B-KJHG 2013), BGBl. I Nr. 69, und
-  - b. den Leiter einer Einrichtung gemäß Abs. 1 Z 2 für die das Betretungsverbot verhängt wurde
-zu informieren.
-(5) Bei der Dokumentation der Anordnung eines Betretungsverbotes ist nicht bloß auf die für das Einschreiten maßgeblichen Umstände, sondern auch auf jene Bedacht zu nehmen, die für ein Verfahren nach §§ 382b und 382e EO oder für eine Gefährdungsabklärung im Sinne des § 22 B-KJHG 2013 durch den zuständigen Kinder- und Jugendhilfeträger von Bedeutung sein können.
-(6) Die Anordnung eines Betretungsverbotes ist der Sicherheitsbehörde unverzüglich bekanntzugeben und von dieser binnen 48 Stunden zu überprüfen. Stellt die Sicherheitsbehörde fest, dass das Betretungsverbot nicht hätte angeordnet werden dürfen, so hat sie dieses dem Gefährder gegenüber unverzüglich aufzuheben; der Gefährdete ist unverzüglich darüber zu informieren, dass das Betretungsverbot aufgehoben werde; die Aufhebung des Betretungsverbotes sowie die Information des Gefährdeten haben nach Möglichkeit mündlich oder schriftlich durch persönliche Übergabe zu erfolgen. Die nach Abs. 2 abgenommenen Schlüssel sind mit Aufhebung des Betretungsverbotes dem Gefährder auszufolgen, im Falle eines Antrages auf Erlassung einer einstweiligen Verfügung nach §§ 382b und 382e EO beim ordentlichen Gericht zu erlegen.
-(6a) Ist das Betretungsverbot nach Abs. 6 nicht aufzuheben, so kann der Gefährder von der Sicherheitsbehörde während eines aufrechten Betretungsverbots (Abs. 8) vorgeladen werden, um über rechtskonformes Verhalten nachweislich belehrt zu werden, wenn dies wegen der Persönlichkeit des Gefährders oder der Umstände beim Einschreiten erforderlich erscheint (präventive Rechtsaufklärung). § 19 AVG gilt.
-(7) Soweit ein Betretungsverbot nach Abs. 1 Z 2 gemeinsam mit einem Betretungsverbot nach Abs. 1 Z 1 verhängt wird, kann ersteres auch für den örtlichen Wirkungsbereich einer anderen Sicherheitsbehörde (§§ 8 und 9) angeordnet werden; diese ist unverzüglich zu verständigen. Der über die Überprüfung des Betretungsverbotes (Abs. 6) hinausgehende Vollzug obliegt der jeweils örtlich zuständigen Sicherheitsbehörde.
-(8) Die Einhaltung eines Betretungsverbotes ist zumindest einmal während der ersten drei Tage seiner Geltung durch Organe des öffentlichen Sicherheitsdienstes zu überprüfen. Das Betretungsverbot endet zwei Wochen nach seiner Anordnung.Wird die Sicherheitsbehörde binnen dieser Frist vom ordentlichen Gericht über die Einbringung eines Antrages auf Erlassung einer einstweiligen Verfügung nach §§ 382b und 382e EO informiert, so verlängert sich das Betretungsverbot bis zum Zeitpunkt der Zustellung der Entscheidung des ordentlichen Gerichts an den Antragsgegner, längstens jedoch auf vier Wochen ab Anordnung. Im Falle einer Zurückziehung des Antrages endet das Betretungsverbot zwei Wochen nach seiner Anordnung, bei Zurückziehung des Antrags nach Eintritt der Verlängerung des Betretungsverbotes, sobald die Sicherheitsbehörde von der Zurückziehung durch Mitteilung des ordentlichen Gerichts Kenntnis erlangt.
-(9) Das ordentliche Gericht hat die örtlich zuständige Sicherheitsbehörde von der Einbringung eines Antrages auf Erlassung einer einstweiligen Verfügung nach §§ 382b und 382e EO und dessen Umfang sowie von einer allfälligen Zurückziehung unverzüglich in Kenntnis zu setzen.
+**Betretungs- und Annäherungsverbot zum Schutz vor Gewalt**
+§ 38a. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einem Menschen, von dem auf Grund bestimmter Tatsachen, insbesondere wegen eines vorangegangenen gefährlichen Angriffs, anzunehmen ist, dass er einen gefährlichen Angriff auf Leben, Gesundheit oder Freiheit begehen werde (Gefährder), das Betreten einer Wohnung, in der ein Gefährdeter wohnt, samt einem Bereich im Umkreis von hundert Metern zu untersagen (Betretungsverbot). Mit dem Betretungsverbot verbunden ist das Verbot der Annäherung an den Gefährdeten im Umkreis von hundert Metern (Annäherungsverbot).
+(2) Bei Anordnung eines Betretungs- und Annäherungsverbots haben die Organe des öffentlichen Sicherheitsdienstes
+- 1. dem Gefährder den Verbotsbereich nach Abs. 1 zur Kenntnis zu bringen;
+- 2. dem Gefährder alle in seiner Gewahrsame befindlichen Schlüssel zur Wohnung gemäß Abs. 1 abzunehmen und ihn zu diesem Zweck erforderlichenfalls zu durchsuchen; § 40 Abs. 3 und 4 gilt sinngemäß;
+- 3. dem Gefährder Gelegenheit zu geben, dringend benötigte Gegenstände des persönlichen Bedarfs mitzunehmen und sich darüber zu informieren, welche Möglichkeiten er hat, unterzukommen;
+- 4. den Gefährder über die Verpflichtung gemäß Abs. 8 und die Rechtsfolgen einer Zuwiderhandlung sowie über die Möglichkeit eines Antrags gemäß Abs. 9 zu informieren;
+- 5. vom Gefährder die Bekanntgabe einer Abgabestelle für Zwecke der Zustellung von Schriftstücken nach dieser Bestimmung oder der Exekutionsordnung (EO), RGBl. Nr. 79/1896, zu verlangen; unterlässt er dies, kann die Zustellung solcher Schriftstücke so lange durch Hinterlegung ohne vorausgehenden Zustellversuch erfolgen, bis eine Bekanntgabe erfolgt; darauf ist der Gefährder hinzuweisen;
+- 6. den Gefährder bei Aufenthalt in einem Verbotsbereich nach Abs. 1 wegzuweisen.
+(3) Betrifft das Betretungsverbot eine vom Gefährder bewohnte Wohnung, ist besonders darauf Bedacht zu nehmen, dass dieser Eingriff in das Privatleben des Gefährders die Verhältnismäßigkeit (§ 29) wahrt. Sofern keine Ausnahme gemäß Abs. 9 vorliegt, darf der Gefährder den Verbotsbereich gemäß Abs. 1 nur in Gegenwart eines Organs des öffentlichen Sicherheitsdienstes aufsuchen.
+(4) Die Organe des öffentlichen Sicherheitsdienstes sind verpflichtet, den Gefährdeten über die Möglichkeit einer einstweiligen Verfügung nach §§ 382b und 382e EO und geeignete Opferschutzeinrichtungen (§ 25 Abs. 3) zu informieren. Darüber hinaus sind sie verpflichtet,
+- 1. sofern der Gefährdete minderjährig ist und es im Einzelfall erforderlich erscheint, jene Menschen, in deren Obhut er sich regelmäßig befindet, sowie
+- 2. sofern ein Minderjähriger in der vom Betretungsverbot erfassten Wohnung wohnt, unverzüglich den örtlich zuständigen Kinder- und Jugendhilfeträger
+über die Anordnung eines Betretungs- und Annäherungsverbots zu informieren.
+(5) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, den Gefährder bei Verstoß gegen das Betretungs- und Annäherungsverbot wegzuweisen. Die Einhaltung eines Betretungsverbots ist zumindest einmal während der ersten drei Tage seiner Geltung durch Organe des öffentlichen Sicherheitsdienstes zu kontrollieren.
+(6) Bei der Dokumentation der Anordnung eines Betretungs- und Annäherungsverbots ist auf die für das Einschreiten maßgeblichen Umstände sowie auf jene Bedacht zu nehmen, die für ein Verfahren nach §§ 382b und 382e EO oder für eine Abklärung der Gefährdung des Kindeswohls durch den zuständigen Kinder- und Jugendhilfeträger von Bedeutung sein können.
+(7) Die Anordnung eines Betretungs- und Annäherungsverbots ist der Sicherheitsbehörde unverzüglich bekanntzugeben und von dieser binnen drei Tagen zu überprüfen. Stellt die Sicherheitsbehörde fest, dass das Betretungs- und Annäherungsverbot nicht hätte angeordnet werden dürfen, so hat sie unverzüglich den Gefährdeten über die beabsichtigte Aufhebung zu informieren und das Verbot gegenüber dem Gefährder aufzuheben. Die Information des Gefährdeten sowie die Aufhebung des Betretungs- und Annäherungsverbots haben nach Möglichkeit mündlich oder schriftlich durch persönliche Übergabe zu erfolgen.
+(Anm.: Abs. 8 tritt mit 1.9.2021 in Kraft)
+(9) Die Sicherheitsbehörde ist ermächtigt, bei Vorliegen zwingender Notwendigkeit auf begründeten Antrag des Gefährders mit Bescheid örtliche oder zeitliche Ausnahmen von dem Betretungs- und Annäherungsverbot festzulegen, sofern schutzwürdige Interessen des Gefährdeten dem nicht entgegenstehen; zu diesem Zweck ist dem Gefährdeten Gelegenheit zur Äußerung zu geben. Ausnahmen für die Wohnung, die vom Betretungsverbot betroffen ist, sind nicht zulässig. Die Entscheidung der Behörde ist dem Gefährdeten unverzüglich zur Kenntnis zu bringen.
+(10) Das Betretungs- und Annäherungsverbot endet zwei Wochen nach seiner Anordnung oder, wenn die Sicherheitsbehörde binnen dieser Frist vom ordentlichen Gericht über die Einbringung eines Antrags auf Erlassung einer einstweiligen Verfügung nach §§ 382b und 382e EO informiert wird, mit dem Zeitpunkt der Zustellung der Entscheidung des ordentlichen Gerichts an den Antragsgegner, längstens jedoch vier Wochen nach seiner Anordnung. Im Falle einer Zurückziehung des Antrags endet das Betretungs- und Annäherungsverbot sobald die Sicherheitsbehörde von der Zurückziehung durch Mitteilung des ordentlichen Gerichts Kenntnis erlangt, frühestens jedoch zwei Wochen nach seiner Anordnung.
+(11) Die nach Abs. 2 abgenommenen Schlüssel sind mit Aufhebung oder Beendigung des Betretungsverbots zur Abholung durch den Gefährder bereit zu halten und diesem auszufolgen. Werden die Schlüssel trotz nachweislicher Information des Gefährders über die Abholungsmöglichkeit nicht binnen einer Frist von zwei Wochen abgeholt, können die Schlüssel auch einem sonstigen Verfügungsberechtigten ausgefolgt werden. Sechs Wochen nach Aufhebung oder Beendigung des Betretungsverbots gelten diese als verfallen; § 43 Abs. 2 gilt sinngemäß. Im Falle eines Antrags auf Erlassung einer einstweiligen Verfügung nach §§ 382b und 382e EO sind die nach Abs. 2 abgenommenen Schlüssel beim ordentlichen Gericht zu erlegen.
+(12) Die Berechnung von Fristen nach dieser Bestimmung richtet sich nach §§ 32 und 33 Abs. 1 AVG.
 
 ## § 38b
 <!-- {"label":"§ 38b","id":"NOR40185376","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
@@ -908,19 +902,20 @@ sowie tat- und fallbezogene Informationen und Verwaltungsdaten verarbeiten.
 - 2. Maßnahmen zur Gewährleistung der nachträglichen Feststellbarkeit des Zuganges zu solchen Informationen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40202125","since":"2018-05-25","amended_by":"BGBl. I Nr. 29/2018"} -->
+<!-- {"label":"§ 56","id":"NOR40217791","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Zulässigkeit der Übermittlung**
 § 56. (1) Die Sicherheitsbehörden dürfen personenbezogene Daten nur übermitteln
 - 1. wenn der Betroffene in die Übermittlung – bei besonderen Kategorien personenbezogener Daten (§ 39 DSG) ausdrücklich – eingewilligt hat, wobei ein Widerruf jederzeit möglich ist und die Unzulässigkeit der weiteren Verarbeitung der Daten bewirkt;
 - 2. inländischen Behörden, soweit dies ausdrücklich gesetzlich vorgesehen ist oder für den Empfänger eine wesentliche Voraussetzung zur Wahrnehmung einer ihm gesetzlich übertragenen Aufgabe bildet;
-- 3. an geeignete Opferschutzeinrichtungen (§ 25 Abs. 3), soweit dies zum Schutz gefährdeter Menschen erforderlich ist, wobei personenbezogene Daten nur zu Gefährder und gefährdeten Personen sowie die Dokumentation (§ 38a Abs. 5) zu übermitteln sind;
+- 3. an Interventionsstellen (§ 25 Abs. 3) sowie Gewaltpräventionszentren (§ 25 Abs. 4), soweit dies zum Schutz gefährdeter Menschen oder zur Gewaltpräventionsberatung erforderlich ist, wobei nur die Dokumentation (§ 38a Abs. 6) und die darin enthaltenen personenbezogenen Daten zu übermitteln sind;
 - 3a. an den Österreichischen Fußballbund sowie die Österreichische Fußball-Bundesliga zur Prüfung und Veranlassung eines Sportstättenbetretungsverbotes, wenn der Betroffene einen gefährlichen Angriff gegen Leben, Gesundheit oder Eigentum unter Anwendung von Gewalt, nach dem Verbotsgesetz oder § 283 StGB im Zusammenhang mit einer Fußballsportgroßveranstaltung begangen hat. Dazu sind ausschließlich Namen, Geburtsdatum, Wohnanschrift, Angaben zum Grund und die maßgeblichen Umstände des Einschreitens und gegebenenfalls Informationen über den Ausgang des Strafverfahrens sowie auf begründete Nachfrage vorhandene Bilddaten des Betroffenen zu übermitteln;
 - 4. an einen Menschen, dessen Rechtsgut durch einen gefährlichen Angriff bedroht ist, soweit dies für seine Kenntnis von Art und Umfang der Bedrohung erforderlich ist (§ 22 Abs. 4);
 - 5. wenn lebenswichtige Interessen eines Menschen die Übermittlung erfordern;
 - 6. für die Zwecke des § 71 Abs. 3 Z 1 an Medienunternehmen oder durch Veröffentlichung durch die Sicherheitsbehörde selbst;
 - 7. für Zwecke wissenschaftlicher Forschung und Statistik;
-- 8. im Fall einer Anordnung eines Betretungsverbotes gemäß § 38a Abs. 1 Z 2, an den Leiter der jeweiligen Einrichtung zur Veranlassung von im Rahmen der Aufsichtspflicht zum Schutz des gefährdeten Unmündigen erforderlichen Maßnahmen. Zu übermitteln sind ausschließlich der Name des Gefährders und des gefährdeten Unmündigen sowie die Dauer des Betretungsverbotes und die Information über eine allfällige Aufhebung desselben.
+- 8. im Fall einer Anordnung eines Betretungs- und Annäherungsverbots gemäß § 38a Abs. 1, wenn der Gefährdete minderjährig ist, an jene Menschen, in deren Obhut er sich regelmäßig befindet. Zu übermitteln sind ausschließlich der Name des Gefährders und des gefährdeten Minderjährigen sowie die Dauer des Verbots und die Information über eine allfällige Aufhebung desselben;
+- 9. an die Teilnehmer einer sicherheitspolizeilichen Fallkonferenz (§ 22 Abs. 2 letzter Satz). Die Teilnehmer sind – sofern sie nicht ohnehin der Amtsverschwiegenheit unterliegen – zur vertraulichen Behandlung der Daten verpflichtet; darüber sind sie zu informieren.
 Für die Übermittlung personenbezogener Daten für Zwecke der internationalen polizeilichen Amtshilfe sind die Bestimmungen des Polizeikooperationsgesetzes – PolKG, BGBl. I Nr. 104/1997, anzuwenden.
 (Anm.: Abs. 2 aufgehoben durch Art. 1 Z 36, BGBl. I Nr. 29/2018)
 (3) Erweisen sich übermittelte personenbezogene Daten im Nachhinein als unvollständig oder unrichtig, so ist unverzüglich gemäß § 37 Abs. 8 und 9 DSG vorzugehen.
@@ -992,12 +987,12 @@ Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. W
 (4) Lichtbilder sind bei Entlassung des Betroffenen zu löschen. Daten von Häftlingen, die nach dem Verwaltungsstrafgesetz oder wegen eines Finanzvergehens angehalten werden, sind nach Ablauf von zwei Jahren ab Entlassung des Betroffenen zu löschen. Alle anderen Daten sind nach Ablauf von drei Jahren ab Entlassung für Zugriffe der Behörden zu sperren. Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen.
 
 ## § 58c
-<!-- {"label":"§ 58c","id":"NOR40202130","since":"2018-05-25","amended_by":"BGBl. I Nr. 29/2018"} -->
+<!-- {"label":"§ 58c","id":"NOR40217792","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Zentrale Gewaltschutzdatei**
 § 58c. (1) Die Sicherheitsbehörden sind als gemeinsam Verantwortliche ermächtigt, für den Vollzug von § 38a hinsichtlich Personen, gegen die sich eine Maßnahme nach § 38a richtet, Identifikationsdaten einschließlich der Erreichbarkeitsdaten und Vormerkungen wegen Gewaltdelikten, Angaben zu Grund und Umfang (räumlich und zeitlich) der verhängten Maßnahme einschließlich früherer Maßnahmen gemäß § 38a und Verfahrensdaten, sowie hinsichtlich zu schützender Menschen ausschließlich Alter, Geschlecht, Staatsangehörigkeit sowie Angehörigkeitsverhältnis zum Gefährder gemeinsam zu verarbeiten.
 (2) Übermittlungen von Daten gemäß Abs. 1 sind an Sicherheitsbehörden für Zwecke des Vollzugs der §§ 8 und 12 Waffengesetz 1996, BGBl. I Nr. 12/1997, sowie an Staatsanwaltschaften und ordentliche Gerichte für Zwecke der Strafrechtspflege zulässig. Sofern besondere gesetzliche Regelungen dies vorsehen, ist darüber hinaus eine Übermittlung dieser Daten auch an Kinder- und Jugendhilfeträger in Angelegenheiten der Kinder- und Jugendhilfe zulässig.
-(3) Die Daten sind zu löschen, wenn ein Betretungsverbot gemäß § 38a Abs. 6 aufgehoben wurde. Sonst sind die Daten von Personen, gegen die sich eine Maßnahme nach § 38a richtet, und der jeweils Gefährdeten ein Jahr nach Aufnahme in die zentrale Gewaltschutzdatei zu löschen, im Falle mehrerer Speicherungen ein Jahr nach der letzten.
+(3) Die Daten sind zu löschen, wenn ein Betretungs- und Annäherungsverbot gemäß § 38a Abs. 7 aufgehoben wurde. Sonst sind die Daten von Personen, gegen die sich eine Maßnahme nach § 38a richtet, und der jeweils Gefährdeten drei Jahre nach Aufnahme in die zentrale Gewaltschutzdatei zu löschen, im Falle mehrerer Speicherungen drei Jahre nach der letzten.
 
 ## § 58d
 <!-- {"label":"§ 58d","id":"NOR40202131","since":"2018-05-25","amended_by":"BGBl. I Nr. 29/2018"} -->
@@ -1272,21 +1267,26 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (2) Der Bundesminister für Inneres bezeichnet durch Verordnung die im Sinne des Abs. 1 geschützten grafischen Darstellungen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40204851","since":"2019-03-01","amended_by":"BGBl. I Nr. 55/2018"} -->
+<!-- {"label":"§ 84","id":"NOR40217793","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Sonstige Verwaltungsübertretungen**
 § 84. (1) Wer
 - 1. einem mit Verordnung gemäß § 36 Abs. 1 erlassenen Verbot zuwider einen Gefahrenbereich betritt oder sich in ihm aufhält oder
-- 2. trotz eines Betretungsverbotes nach § 38a den vom Betretungsverbot gemäß § 38a Abs. 1 umfassten Bereich betritt oder
+- 2. einer Verpflichtung gemäß § 56 Abs. 1 Z 9 zur vertraulichen Behandlung personenbezogener Daten zuwiderhandelt oder
 - 3. einer mit Verordnung gemäß § 49 Abs. 1 getroffenen Maßnahme, deren Nichtbefolgung mit Verwaltungsstrafe bedroht ist, zuwiderhandelt oder
 - 4. trotz eines Betretungsverbotes eine Schutzzone nach § 36a betritt oder
 - 4a. einem mit Verordnung gemäß § 36b Abs. 1 angeordnetem Waffenverbot zuwiderhandelt oder
 - 5. trotz eines Betretungsverbotes einen Sicherheitsbereich bei Sportgroßveranstaltungen nach § 49a betritt oder
 - 6. einem mit Verordnung gemäß § 37 Abs. 1 angeordneten Betretungsverbot zuwiderhandelt oder
-- 7. einer Verpflichtung nach § 53 Abs. 5 nicht unverzüglich nachkommt
-begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im Wiederholungsfall mit Geldstrafe bis zu 2 300 Euro, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen. Waffen und Gegenstände einer Verwaltungsübertretung gemäß Z 4a sind nach Maßgabe des § 17 VStG für verfallen zu erklären.
-(1a) Wer einer präventiven Rechtsaufklärung nach § 38a Abs. 6a, einer Meldeverpflichtung zur Normverdeutlichung nach § 38b, einer Meldeauflage nach § 49c, einer Gefährderansprache zur Deradikalisierung nach § 49d oder einer Meldeverpflichtung nach § 49e nicht nachkommt oder die amtliche Belehrung nach § 38a Abs. 6a, § 38b, § 49c oder § 49d behindert oder stört, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im Wiederholungsfall mit Geldstrafe bis zu 2 300 Euro, im Falle ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
-(2) Von der Festnahme eines Menschen, der bei einer Verwaltungsübertretung gemäß Abs. 1 auf frischer Tat betreten wurde und der trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht (§ 35 Z 3 VStG), haben die Organe des öffentlichen Sicherheitsdienstes abzusehen, wenn weiteres gleichartiges strafbares Handeln durch Anwendung eines oder beider gelinderer Mittel nach § 81 Abs. 3 verhindert werden kann. In solchen Fällen ist § 81 Abs. 4 bis 6 sinngemäß anzuwenden.
+- 7. einer Verpflichtung nach § 53 Abs. 5 nicht unverzüglich nachkommt,
+begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im Wiederholungsfall mit Geldstrafe bis zu 4 600 Euro, im Falle ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu bestrafen. Waffen und Gegenstände einer Verwaltungsübertretung gemäß Z 4a sind nach Maßgabe des § 17 VStG für verfallen zu erklären.
+(1a) Wer einer Meldeverpflichtung zur Normverdeutlichung nach § 38b, einer Meldeauflage nach § 49c, einer Gefährderansprache zur Deradikalisierung nach § 49d oder einer Meldeverpflichtung nach § 49e nicht nachkommt oder die amtliche Belehrung nach § 38b, § 49c oder § 49d behindert oder stört, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im Wiederholungsfall mit Geldstrafe bis zu 4 600 Euro, im Falle ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu bestrafen.
+(1b) Ein Gefährder (§ 38a), der
+- 1. den vom Betretungsverbot gemäß § 38a umfassten Bereich betritt,
+- 2. sich sonst trotz Annäherungsverbots gemäß § 38a einem Gefährdeten annähert,
+(Anm.: Z 3 tritt mit 1.9.2021 in Kraft)
+begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 500 Euro, im Wiederholungsfall mit Geldstrafe bis zu 5 000 Euro, im Falle ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen, zu bestrafen.
+(2) Von der Festnahme eines Menschen, der bei einer Verwaltungsübertretung gemäß Abs. 1 oder 1b auf frischer Tat betreten wurde und der trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht (§ 35 Z 3 VStG), haben die Organe des öffentlichen Sicherheitsdienstes abzusehen, wenn weiteres gleichartiges strafbares Handeln durch Anwendung eines oder beider gelinderer Mittel nach § 81 Abs. 3 verhindert werden kann. In solchen Fällen ist § 81 Abs. 4 bis 6 sinngemäß anzuwenden.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40154255","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
@@ -1504,7 +1504,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (9) § 91a Abs. 2 fünfter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2016 kommt bei Neu- oder Wiederbestellung eines Stellvertreters des Rechtsschutzbeauftragten nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 5/2016 zur Anwendung.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40179882","since":"2016-02-27","amended_by":"BGBl. I Nr. 5/2016"} -->
+<!-- {"label":"§ 97","id":"NOR40217795","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Außerkrafttreten**
 § 97. (1) Mit dem Inkrafttreten dieses Bundesgesetzes treten – soweit sie noch in Kraft stehen – folgende Rechtsvorschriften außer Kraft:
@@ -1518,11 +1518,11 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 - 1. das Gesetz vom 25. December 1894, betreffend die Gendarmerie der im Reichsrathe vertretenen Königreiche und Länder, RGBl. Nr. 1/1895, zuletzt geändert mit Bundesgesetz BGBl. I Nr. 191/1999;
 - 2. das Gesetz vom 27. November 1918, betreffend die Gendarmerie des Deutschösterreichischen Staates, StGBl. Nr. 75/1918, zuletzt geändert mit Bundesgesetz BGBl. I Nr. 191/1999;
 - 3. § 20 Behörden-Überleitungsgesetz, StGBl Nr. 94/1945, zuletzt geändert durch Bundesgesetz BGBl. I Nr. 64/2002.
-(4) § 13a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2016 tritt mit Ablauf des 31. Dezember 2019 außer Kraft.
+(Anm.: Abs. 4 aufgehoben durch Art. 1 Z 17, BGBl. I Nr. 105/2019)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12067224","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 98","id":"NOR40217796","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Vollziehung**
 § 98. (1) Mit der Vollziehung der §§ 5a ausgenommen Abs. 3 Z 1, 5b, 91 Abs. 2 und 93 ist die Bundesregierung betraut.
-(2) Im übrigen ist mit der Vollziehung dieses Bundesgesetzes der Bundesminister für Inneres, hinsichtlich der §§ 25 Abs. 3, 31 Abs. 3 und 59 Abs. 3 im Einvernehmen mit den beteiligten Bundesministern, hinsichtlich der §§ 38a Abs. 5 und 47 Abs. 3 im Einvernehmen mit dem Bundesminister für Justiz betraut.
+(2) Im übrigen ist mit der Vollziehung dieses Bundesgesetzes der Bundesminister für Inneres, hinsichtlich der §§ 25 Abs. 3, 31 Abs. 3 und 59 Abs. 3 im Einvernehmen mit den beteiligten Bundesministern, hinsichtlich der §§ 38a Abs. 6 und 47 Abs. 3 im Einvernehmen mit dem Bundesminister für Justiz betraut.

@@ -4086,40 +4086,42 @@ Zur Sicherung anderer Ansprüche können einstweilige Verfügungen getroffen wer
 - 1. das Verlassen der Wohnung und deren unmittelbarer Umgebung aufzutragen und
 - 2. die Rückkehr in die Wohnung und deren unmittelbare Umgebung zu verbieten,
 wenn die Wohnung der Befriedigung des dringenden Wohnbedürfnisses des Antragstellers dient.
-(2) Bei einstweiligen Verfügungen nach Abs. 1 ist keine Frist zur Einbringung der Klage (§ 391 Abs. 2) zu bestimmen, wenn die einstweilige Verfügung für längstens sechs Monate getroffen wird.
+(2) Eine einstweilige Verfügung nach Abs. 1 kann längstens für sechs Monate angeordnet werden. Das Gericht kann zusätzlich die Dauer mit dem rechtskräftigen Abschluss des anhängigen oder eines binnen der angeordneten Dauer einzuleitenden Verfahrens in der Hauptsache festsetzen.
 (3) Verfahren in der Hauptsache im Sinne des § 391 Abs. 2 können Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe, Verfahren über die Aufteilung des ehelichen Gebrauchsvermögens und der ehelichen Ersparnisse und Verfahren zur Klärung der Benützungsberechtigung an der Wohnung sein.
 
 ## § 382c
 <!-- {"label":"§ 382c","id":"NOR40217858","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Verfahren und Anordnung**
-§ 382c. (1) Von der Anhörung des Antragsgegners vor Erlassung der einstweiligen Verfügung nach § 382b Abs. 1 ist insbesondere abzusehen, wenn eine weitere Gefährdung durch den Antragsgegner unmittelbar droht. Dies kann sich vor allem aus einem Bericht der Sicherheitsbehörde ergeben, den das Gericht von Amts wegen beizuschaffen hat; die Sicherheitsbehörden sind verpflichtet, solche Berichte den Gerichten unverzüglich zu übersenden. Wird jedoch der Antrag ohne unnötigen Aufschub nach einem Betretungsverbot gestellt (§ 38a Abs. 7 SPG), ist dieser dem Antragsgegner unverzüglich zuzustellen.
+§ 382c. (1) Von der Anhörung des Antragsgegners vor Erlassung der einstweiligen Verfügung nach § 382b Abs. 1 ist insbesondere abzusehen, wenn eine weitere Gefährdung durch den Antragsgegner unmittelbar droht. Dies kann sich vor allem aus einem Bericht der Sicherheitsbehörde ergeben, den das Gericht von Amts wegen beizuschaffen hat; die Sicherheitsbehörden sind verpflichtet, solche Berichte den Gerichten unverzüglich zu übersenden. Wird jedoch der Antrag ohne unnötigen Aufschub nach einem Betretungs- und Annäherungsverbot gestellt (§ 38a Abs. 10 SPG), ist dieser dem Antragsgegner unverzüglich zuzustellen.
 (2) Der Auftrag zum Verlassen der Wohnung ist, wenn der Antragsteller nichts anderes beantragt, dem Antragsgegner durch das Vollstreckungsorgan beim Vollzug zuzustellen. Dieser Zeitpunkt ist dem Antragsteller mitzuteilen.
-(3) Vom Inhalt des Beschlusses, mit dem über einen Antrag auf Erlassung einer einstweiligen Verfügung nach § 382b entschieden wird, und von einem Beschluß, mit dem die einstweilige Verfügung aufgehoben wird, sind auch
+(3) Vom Inhalt des Beschlusses, mit dem über einen Antrag auf Erlassung einer einstweiligen Verfügung nach § 382b entschieden wird, und von einem Beschluss, mit dem die einstweilige Verfügung aufgehoben wird, sind auch
 - 1. im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion, sonst die örtlich zuständige Bezirksverwaltungsbehörde als Sicherheitsbehörde,
-- 2. ist eine der Parteien minderjährig, auch der örtlich zuständige Kinder- und Jugendhilfeträger
+- 2. ist eine der Parteien minderjährig, auch der örtlich zuständige Kinder- und Jugendhilfeträger sowie das Pflegschaftsgericht
 unverzüglich zu verständigen.
-(4) Hat der Antragsgegner gegenüber Organen des öffentlichen Sicherheitsdienstes aus Anlaß einer Wegweisung nach § 38a Abs. 3 SPG eine Abgabestelle bekanntgegeben, so gilt diese als Abgabestelle für das gerichtliche Verfahren. Hat der Antragsgegner eine solche Bekanntgabe trotz Hinweises auf die Rechtsfolgen unterlassen, so können die Zustellungen im Verfahren über die einstweilige Verfügung durch Hinterlegung so lange ohne vorausgehenden Zustellversuch vorgenommen werden (§§ 8 und 23 Zustellgesetz), bis dem Gericht eine Abgabestelle bekanntgegeben wird.
+(4) Hat der Antragsgegner gegenüber Organen des öffentlichen Sicherheitsdienstes nach § 38a Abs. 2 Z 5 SPG aus Anlass der Anordnung eines Betretungs- und Annäherungsverbots eine Abgabestelle bekanntgegeben, so gilt diese als Abgabestelle für das gerichtliche Verfahren. Hat der Antragsgegner eine solche Bekanntgabe trotz Hinweises auf die Rechtsfolgen unterlassen, so können die Zustellungen im Verfahren über die einstweilige Verfügung durch Hinterlegung so lange ohne vorausgehenden Zustellversuch vorgenommen werden (§§ 8 und 23 Zustellgesetz), bis dem Gericht eine Abgabestelle bekanntgegeben wird.
 
 ## § 382d
 <!-- {"label":"§ 382d","id":"NOR40217859","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Vollzug**
 § 382d. (1) Einstweilige Verfügungen nach § 382b sind sofort von Amts wegen oder auf Antrag zu vollziehen.
-(2) Beim Vollzug einer einstweiligen Verfügung nach § 382b Abs. 1 EO hat das Vollstreckungsorgan den Antragsgegner aus der Wohnung zu weisen und ihm alle Schlüssel zur Wohnung abzunehmen und bei Gericht zu erlegen. Es hat dem Antragsgegner Gelegenheit zur Mitnahme seiner persönlichen Wertsachen und Dokumente sowie jener Sachen zu gewähren, die seinem alleinigen persönlichen Gebrauch oder der Ausübung seines Berufs dienen.
+(2) Beim Vollzug einer einstweiligen Verfügung nach § 382b Abs. 1 hat das Vollstreckungsorgan den Antragsgegner aus der Wohnung zu weisen und ihm alle Schlüssel zur Wohnung abzunehmen und bei Gericht zu erlegen. Es hat dem Antragsgegner Gelegenheit zur Mitnahme seiner persönlichen Wertsachen und Dokumente sowie jener Sachen zu gewähren, die seinem alleinigen persönlichen Gebrauch oder der Ausübung seines Berufs dienen.
 (3) Ist der Antragsgegner beim Vollzug einer einstweiligen Verfügung nach § 382b Abs. 1 nicht anwesend, so hat ihm das Vollstreckungsorgan auf seinen Antrag binnen zweier Tage Gelegenheit zu geben, seine Sachen im Sinn des Abs. 2 aus der Wohnung abzuholen. Auf dieses Recht ist der Antragsgegner vom Vollstreckungsorgan durch Hinterlassung einer Nachricht an der Wohnungstüre hinzuweisen.
-(4) Das Gericht kann auch die Sicherheitsbehörden mit dem Vollzug einer einstweiligen Verfügung nach § 382b durch die ihnen zur Verfügung stehenden Organe des öffentlichen Sicherheitsdienstes beauftragen. In diesem Fall sind diese Organe als Vollstreckungsorgane jeweils auf Ersuchen des Antragstellers verpflichtet, den einer einstweiligen Verfügung nach § 382b entsprechenden Zustand durch unmittelbare Befehls- und Zwangsgewalt herzustellen und dem Gericht, das die einstweilige Verfügung erlassen hat, darüber zu berichten.
+(4) Das Gericht kann auch die Sicherheitsbehörden mit dem Vollzug einer einstweiligen Verfügung nach § 382b durch die ihnen zur Verfügung stehenden Organe des öffentlichen Sicherheitsdienstes beauftragen. In diesem Fall sind diese Organe als Vollstreckungsorgane jeweils auf Ersuchen des Antragstellers verpflichtet, den einer einstweiligen Verfügung nach § 382b entsprechenden Zustand durch unmittelbare Befehls- und Zwangsgewalt herzustellen und dem Gericht, das die einstweilige Verfügung erlassen hat, darüber zu berichten. Einstweilige Verfügungen nach § 382b können auch nach den Bestimmungen des Dritten Abschnitts im Ersten Teil vollzogen werden.
+(5) Vor der Ausfolgung gemäß Abs. 2 abgenommener oder nach § 38a SPG bei Gericht erlegter Schlüssel sind die Parteien einzuvernehmen. Ist strittig, wer über die Schlüssel verfügungsberechtigt ist, so sind die Parteien auf den streitigen Rechtsweg zu verweisen; die Schlüssel sind in diesem Fall weiter gerichtlich zu verwahren.
 
 ## § 382e
 <!-- {"label":"§ 382e","id":"NOR40217860","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Allgemeiner Schutz vor Gewalt**
 § 382e. (1) Das Gericht hat einer Person, die einer anderen Person durch einen körperlichen Angriff, eine Drohung mit einem solchen oder ein die psychische Gesundheit erheblich beeinträchtigendes Verhalten das weitere Zusammentreffen unzumutbar macht, auf deren Antrag
-- 1. den Aufenthalt an bestimmt zu bezeichnenden Orten zu verbieten und
-- 2. aufzutragen, das Zusammentreffen sowie die Kontaktaufnahme mit dem Antragsteller zu vermeiden,
+- 1. den Aufenthalt an bestimmt zu bezeichnenden Orten zu verbieten,
+- 2. aufzutragen, das Zusammentreffen sowie die Kontaktaufnahme mit dem Antragsteller zu vermeiden und
+- 3. zu verbieten, sich dem Antragsteller oder bestimmt zu bezeichnenden Orten in einem bestimmten Umkreis anzunähern,
 soweit dem nicht schwerwiegende Interessen des Antragsgegners zuwiderlaufen.
-(2) Bei einstweiligen Verfügungen nach Abs. 1 ist keine Frist zur Einbringung der Klage (§ 391 Abs. 2) zu bestimmen, wenn die einstweilige Verfügung für längstens ein Jahr getroffen wird. Gleiches gilt für eine Verlängerung der einstweiligen Verfügung nach Zuwiderhandeln durch den Antragsgegner.
-(3) Wird eine einstweilige Verfügung nach Abs. 1 gemeinsam mit einer einstweiligen Verfügung nach § 382b Abs. 1 erlassen, so gelten § 382b Abs. 3 und § 382c Abs. 4 sinngemäß.
+(2) Eine einstweilige Verfügung nach Abs. 1 kann längstens für ein Jahr angeordnet werden; § 382b Abs. 2 zweiter Satz ist anzuwenden. Gleiches gilt für eine Verlängerung der einstweiligen Verfügung nach Zuwiderhandeln durch den Antragsgegner.
+(3) § 382c Abs. 3 ist sinngemäß anzuwenden. Wird eine einstweilige Verfügung nach Abs. 1 gemeinsam mit einer einstweiligen Verfügung nach § 382b Abs. 1 erlassen, so gelten § 382b Abs. 3 und § 382c Abs. 4 sinngemäß.
 (4) Das Gericht kann mit dem Vollzug von einstweiligen Verfügungen nach Abs. 1 die Sicherheitsbehörden betrauen. § 382d Abs. 4 ist sinngemäß anzuwenden. Im Übrigen sind einstweilige Verfügungen nach Abs. 1 nach den Bestimmungen des Dritten Abschnitts im Ersten Teil zu vollziehen.
 
 ## § 382f
@@ -4139,9 +4141,11 @@ soweit dem nicht schwerwiegende Interessen des Antragsgegners zuwiderlaufen.
 - 3. Verbot des Aufenthalts an bestimmt zu bezeichnenden Orten,
 - 4. Verbot der Weitergabe und Verbreitung von personenbezogenen Daten und Lichtbildern der gefährdeten Partei,
 - 5. Verbot, Waren oder Dienstleistungen unter Verwendung personenbezogener Daten der gefährdeten Partei bei einem Dritten zu bestellen,
-- 6. Verbot, einen Dritten zur Aufnahme von Kontakten mit der gefährdeten Partei zu veranlassen.
-(2) Bei einstweiligen Verfügungen nach Abs. 1 Z 1 bis 6 ist keine Frist zur Einbringung der Klage (§ 391 Abs. 2) zu bestimmen, wenn die einstweilige Verfügung für längstens ein Jahr getroffen wird. Gleiches gilt für eine Verlängerung der einstweiligen Verfügung nach Zuwiderhandeln durch den Antragsgegner.
-(3) Das Gericht kann mit dem Vollzug von einstweiligen Verfügungen nach Abs. 1 Z 1 und 3 die Sicherheitsbehörden betrauen. § 382d Abs. 4 ist sinngemäß anzuwenden. Im Übrigen sind einstweilige Verfügungen nach Abs. 1 nach den Bestimmungen des Dritten Abschnitts im Ersten Teil zu vollziehen.
+- 6. Verbot, einen Dritten zur Aufnahme von Kontakten mit der gefährdeten Partei zu veranlassen,
+- 7. Verbot, insbesondere im Wege der Telekommunikation oder unter Verwendung eines Computersystems, Tatsachen oder Bildaufnahmen des höchstpersönlichen Lebensbereiches oder Verletzungen der Ehre oder Privatsphäre der gefährdeten Partei ohne ihre Zustimmung für eine größere Zahl von Menschen wahrnehmbar zu machen oder zu halten,
+- 8. Verbot, sich der gefährdeten Partei oder bestimmt zu bezeichnenden Orten in einem bestimmten Umkreis anzunähern.
+(2) Eine einstweilige Verfügung nach Abs. 1 kann längstens für ein Jahr angeordnet werden; § 382b Abs. 2 zweiter Satz ist anzuwenden. Gleiches gilt für eine Verlängerung der einstweiligen Verfügung nach Zuwiderhandeln durch den Antragsgegner.
+(3) Das Gericht kann mit dem Vollzug von einstweiligen Verfügungen nach Abs. 1 Z 1, 3 und 8 die Sicherheitsbehörden betrauen. § 382c Abs. 3 und § 382d Abs. 4 sind sinngemäß anzuwenden. Im Übrigen sind einstweilige Verfügungen nach Abs. 1 nach den Bestimmungen des Dritten Abschnitts im Ersten Teil zu vollziehen.
 
 ## § 382h
 <!-- {"label":"§ 382h","id":"NOR40105211","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
@@ -4236,7 +4240,7 @@ soweit dem nicht schwerwiegende Interessen des Antragsgegners zuwiderlaufen.
 
 **§. 391.**
 (1) Der Beschluss, durch welchen eine einstweilige Verfügung bewilligt wird, hat die Zeit, für welche diese Verfügung getroffen wird, und im Falle der Anordnung einer gerichtlichen Hinterlegung der Sachen oder der Vornahme von Handlungen die Frist zu bestimmen, innerhalb welcher der Gegner der gefährdeten Partei diesem Auftrage nachzukommen hat. Ferner ist in dem Beschlusse, sofern dies nach Beschaffenheit des Falles zur Sicherung des Antragstellers genügt, ein Geldbetrag festzustellen, durch dessen gerichtliche Hinterlegung die Vollziehung der bewilligten Verfügung gehemmt und der Gegner der gefährdeten Partei zu dem Antrage auf Aufhebung der bereits vollzogenen Verfügung berechtigt wird.
-(2) Wenn eine einstweilige Verfügung vor Eintritt der Fälligkeit des von der antragstellenden Partei behaupteten Rechtes oder sonst vor Einleitung des Processes oder der Execution bewilligt wird, ist im Beschlusse eine angemessene Frist für die Einbringung der Klage oder für den Antrag auf Bewilligung der Execution zu bestimmen. Nach vergeblichem Ablaufe der Frist ist die getroffene Verfügung auf Antrag oder von amtswegen aufzuheben.
+(2) Wenn eine einstweilige Verfügung vor Eintritt der Fälligkeit des von der antragstellenden Partei behaupteten Rechts oder sonst vor Einleitung des Prozesses oder der Exekution bewilligt wird, ist – außer bei einstweiligen Verfügungen nach §§ 382b, 382e oder 382g Abs. 1 Z 1 bis 8 – im Beschluss eine angemessene Frist für die Einbringung der Klage oder für den Antrag auf Bewilligung der Exekution zu bestimmen. Nach vergeblichem Ablauf der Frist ist die getroffene Verfügung auf Antrag oder von Amts wegen aufzuheben.
 
 ## § 392
 <!-- {"label":"§ 392","id":"NOR12021345","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -4266,6 +4270,7 @@ soweit dem nicht schwerwiegende Interessen des Antragsgegners zuwiderlaufen.
 **§. 395.**
 (1) Für die Zustellung des eine einstweilige Verfügung bewilligenden Beschlusses an den Gegner der gefährdeten Partei, an den Drittschuldner und an den Inhaber der mit Verbot belegten Sachen sind die für die Zustellung von Klagen geltenden Bestimmungen maßgebend.
 (2) Im Falle der Anordnung einer Haft hat die Zustellung des Beschlusses an die anzuhaltende Person bei Verhaftung derselben zu geschehen.
+(3) Das Gericht, bei dem der Antrag auf Erlassung einer einstweiligen Verfügung nach §§ 382b oder 382e eingebracht wurde, hat die örtlich zuständige Sicherheitsbehörde von der Einbringung des Antrags und dessen Umfang sowie von einer allfälligen Zurückziehung unverzüglich in Kenntnis zu setzen.
 
 ## § 396
 <!-- {"label":"§ 396","id":"NOR12021349","since":"1898-01-01"} -->
@@ -4293,14 +4298,14 @@ Die Vollziehung einer bewilligten Verfügung ist, soferne sie nicht wegen eines 
 ## § 399
 <!-- {"label":"§ 399","id":"NOR40217864","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
-**Aufhebung oder Einschränkung der getroffenen Verfügung.**
-**§. 399.**
-(1) Außer den in den §§. 386 und 391 angeführten Fällen der Aufhebung einer getroffenen Verfügung kann die Aufhebung oder Einschränkung, und zwar selbst nach Zurückweisung eines gemäß §. 397 erhobenen Widerspruches, beantragt werden:
-- 1. wenn die angeordnete Verfügung in weiterem Umfange ausgeführt wurde, als es zur Sicherung der gefährdeten Partei nothwendig ist;
-- 2. wenn sich inzwischen die Verhältnisse, in Anbetracht deren die einstweilige Verfügung bewilligt wurde, derart geändert haben, dass es des Fortbestandes dieser Verfügung zur Sicherung der Partei, auf deren Antrag sie bewilligt wurde, nicht mehr bedarf;
-- 3. wenn der Gegner der gefährdeten Partei die ihm vorbehaltene oder eine anderweitige, dem Gerichte genügend erscheinende Sicherheit geleistet hat und sich darüber ausweist;
-- 4. wenn der Anspruch der gefährdeten Partei, für welchen die einstweilige Verfügung bewilligt wurde, berichtigt oder rechtskräftig aberkannt oder dessen Erlöschen rechtskräftig festgestellt wurde.
-(2) Über solche Anträge hat, wenn sie zu einer Zeit gestellt werden, da der Process in der Hauptsache noch anhängig ist, das Processgericht erster Instanz, in allen anderen Fällen das Gericht, bei welchem der Antrag auf Bewilligung der einstweiligen Verfügung angebracht wurde, durch Beschluss zu entscheiden. Vor der Entscheidung ist die gefährdete Partei einzuvernehmen.
+**Aufhebung oder Einschränkung der angeordneten Verfügung**
+§ 399. (1) Das Gericht kann auf Antrag eine angeordnete Verfügung selbst nach Zurückweisung eines gemäß § 397 erhobenen Widerspruchs insbesondere dann aufheben oder einschränken, wenn
+- 1. die Verfügung in weiterem Umfang ausgeführt wurde, als es zur Sicherung der gefährdeten Partei notwendig ist,
+- 2. sich inzwischen die Verhältnisse, in Anbetracht deren die einstweilige Verfügung bewilligt wurde, derart geändert haben, dass es des Fortbestandes dieser Verfügung zur Sicherung der Partei, auf deren Antrag sie bewilligt wurde, nicht mehr bedarf,
+- 3. der Gegner der gefährdeten Partei die ihm vorbehaltene oder eine anderweitige, dem Gericht genügend erscheinende Sicherheit geleistet hat und sich darüber ausweist,
+- 4. der Anspruch der gefährdeten Partei, für welchen die einstweilige Verfügung bewilligt wurde, berichtigt oder rechtskräftig aberkannt oder dessen Erlöschen rechtskräftig festgestellt wurde,
+- 5. ein Fall des § 39 Abs. 1 oder des § 391 vorliegt.
+(2) Über solche Anträge hat, wenn sie während des in der Hauptsache noch anhängigen Prozesses gestellt werden, das Prozessgericht erster Instanz, sonst das Gericht, das über Antrag auf Bewilligung der einstweiligen Verfügung in erster Instanz entschieden hat, mit Beschluss zu entscheiden. Vor der Entscheidung ist die gefährdete Partei einzuvernehmen.
 
 ## § 399a
 <!-- {"label":"§ 399a","id":"NOR12021353","since":"1988-01-01","amended_by":"BGBl. Nr. 645/1987"} -->
@@ -4318,6 +4323,14 @@ Die Vollziehung einer bewilligten Verfügung ist, soferne sie nicht wegen eines 
 § 399b. (1) Im Fall der Aufhebung oder Einschränkung der einstweiligen Verfügung nach § 382a kann der Gegner den Ersatz der Beträge verlangen, die er nach Wirksamwerden der Aufhebung oder Einschränkung dem Minderjährigen zu Unrecht geleistet hat. Über den Grund und die Höhe des Ersatzanspruchs sowie die Leistungsfrist ist nach Billigkeit zu entscheiden. Dabei sind besonders die Bedürfnisse des Minderjährigen und des Gegners auf eigenen angemessenen Unterhalt sowie seine Sorgepflichten abzuwägen; es ist auch zu berücksichtigen, ob der Minderjährige oder sein gesetzlicher Vertreter wußte oder ohne weitere Erhebungen wissen mußte, daß der Gegner zu Unterhaltsleistung nicht oder nicht in der bewilligten Höhe verpflichtet ist.
 (2) Das Gericht kann die Aufrechnung des Ersatzanspruchs gegen künftig fällig werdende Unterhaltsbeiträge nach Billigkeit bewilligen.
 (3) Das Gericht kann sich die Entscheidung über den Antrag auf Ersatz und Aufrechnung bis zur Beendigung des Unterhaltsverfahrens vorbehalten.
+
+## § 399c
+<!-- {"label":"§ 399c","id":"NOR40217865","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
+
+**Anpassung einer einstweiligen Verfügung zum Schutz vor Gewalt und Eingriffen in die Privatsphäre**
+§ 399c. (1) Das für die Erlassung einer einstweiligen Verfügung nach §§ 382b, 382e und 382g zuständige Gericht erster Instanz hat auf Antrag der gefährdeten Partei die faktischen Elemente einer solchen einstweiligen Verfügung an die geänderten Umstände anzupassen, sofern und soweit das erforderlich ist, um der Verfügung Wirkung zu verleihen.
+(2) Das Gericht hat über den Antrag ohne Einvernehmung des Antragsgegners zu entscheiden; dieser kann gegen den Beschluss auf Anpassung Widerspruch im Sinn des § 397 Abs. 2 erheben. Im Übrigen sind auf das Verfahren über die Anpassung die für die Entscheidung über den Antrag auf Erlassung einer Verfügung nach §§ 382b, 382e und 382g geltenden Bestimmungen sowie § 393 Abs. 2 anzuwenden.
+(3) Die für den Vollzug einer Verfügung nach §§ 382b, 382e und 382g geltenden Bestimmungen sind auf den Vollzug der angepassten Verfügung anzuwenden.
 
 ## § 400
 <!-- {"label":"§ 400","id":"NOR12021355","since":"1898-01-01"} -->
