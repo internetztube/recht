@@ -13,7 +13,7 @@ language_status: "official"
 # Bildung des Standesamtsverbandes Bezirk Neusiedl am See und Führung als zusammengeschlossenen Standesamts- und Staatsbürgerschaftsverband
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40020369","since":"2019-01-01","amended_by":"LGBl. Nr. 65/2018"} -->
+<!-- {"label":"§ 1","id":"LBG40021746","since":"2020-01-01","amended_by":"LGBl. Nr. 99/2019"} -->
 
 **§ 1**
 (1) Die Gemeinden
@@ -30,6 +30,7 @@ Neudorf,
 Neusiedl am See,
 Nickelsdorf,
 Pamhagen,
+Parndorf,
 Podersdorf am See,
 Potzneusiedl,
 Wallern im Burgenland,
@@ -41,9 +42,10 @@ werden zur besseren Führung der Verwaltungsgeschäfte bei der Besorgung der den
 (3) Der Standesamts- und Staatsbürgerschaftsverband führt die Bezeichnung „Standesamts- und Staatsbürgerschaftsverband Bezirk Neusiedl am See“ und hat seinen Sitz in Neusiedl am See.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40020370","since":"2019-01-01","amended_by":"LGBl. Nr. 65/2018"} -->
+<!-- {"label":"§ 2","id":"LBG40021747","since":"2020-01-01","amended_by":"LGBl. Nr. 99/2019"} -->
 
 **§ 2**
 (1) Diese Verordnung tritt am 1. Jänner 2017 in Kraft.
 (2) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 74/2017 tritt mit 1. Jänner 2018 in Kraft.
 (3) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 65/2018 tritt mit 1. Jänner 2019 in Kraft.
+(4) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 99/2019 tritt mit 1. Jänner 2020 in Kraft.
