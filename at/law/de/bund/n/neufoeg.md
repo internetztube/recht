@@ -46,7 +46,7 @@ language_status: "official"
 § 3. Als Kalendermonat der Neugründung gilt jener, in dem der Betriebsinhaber erstmals werbend nach außen in Erscheinung tritt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40192172","since":"2017-07-31","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40220732","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Erklärung der Neugründung**
 § 4. Die Wirkungen nach § 1 treten unter den Voraussetzungen der Abs. 1 bis 4 ein.
@@ -55,7 +55,7 @@ language_status: "official"
 - 2. der Kalendermonat nach § 3,
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 112/2012)
 (2) Die Wirkungen nach § 1 Z 7 treten nur dann ein, wenn der Betriebsinhaber ein amtliches Formular im Sinne des Abs. 1 erstellt.
-(3) Auf dem amtlichen Vordruck muß in den Fällen des Abs. 1 und 2 bestätigt sein, daß die Erklärung der Neugründung unter Inanspruchnahme der Beratung jener gesetzlichen Berufsvertretung, der der Betriebsinhaber zuzurechnen ist, erstellt worden ist. Betrifft die Neugründung ein freies Gewerbe, so hat die entsprechend dem vorhergehenden Satz zuständige gesetzliche Berufsvertretung auch zu bestätigen, dass der Betriebsinhaber über grundlegende unternehmerische Kenntnisse verfügt. Kann der Betriebsinhaber keiner gesetzlichen Berufsvertretung zugerechnet werden, ist eine Beratung durch die Sozialversicherungsanstalt der gewerblichen Wirtschaft oder durch die Wirtschaftskammer in Anspruch zu nehmen. Der Bundesminister für Finanzen ist ermächtigt, das Verfahren der Bestätigung sowie die Voraussetzungen, unter denen in Bagatellfällen ein solches Verfahren unterbleiben kann, mit Verordnung festzulegen.
+(3) Auf dem amtlichen Vordruck muß in den Fällen des Abs. 1 und 2 bestätigt sein, daß die Erklärung der Neugründung unter Inanspruchnahme der Beratung jener gesetzlichen Berufsvertretung, der der Betriebsinhaber zuzurechnen ist, erstellt worden ist. Betrifft die Neugründung ein freies Gewerbe, so hat die entsprechend dem vorhergehenden Satz zuständige gesetzliche Berufsvertretung auch zu bestätigen, dass der Betriebsinhaber über grundlegende unternehmerische Kenntnisse verfügt. Kann der Betriebsinhaber keiner gesetzlichen Berufsvertretung zugerechnet werden, ist eine Beratung durch die Sozialversicherungsanstalt der Selbständigen oder durch die Wirtschaftskammer in Anspruch zu nehmen. Der Bundesminister für Finanzen ist ermächtigt, das Verfahren der Bestätigung sowie die Voraussetzungen, unter denen in Bagatellfällen ein solches Verfahren unterbleiben kann, mit Verordnung festzulegen.
 (4) Unbeschadet der Abs. 1 bis 3 kann der Betriebsinhaber die Erkärung über die Neugründung über das Unternehmensserviceportal alternativ auch elektronisch vornehmen, soweit die technischen Voraussetzungen gegeben sind. Die Beratung durch die Sozialversicherungsanstalt oder durch die Berufsvertretung gemäß Abs. 3 kann in diesen Fällen auch auf fernmündlichen Kommunikationswegen oder unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung erfolgen und ist durch den Betriebsinhaber zu bestätigen. Die Erklärung hat jedenfalls folgende Inhalte zu umfassen:
 - 1. das Vorliegen der Voraussetzungen nach § 2,
 - 2. den Kalendermonat nach § 3.
@@ -95,11 +95,11 @@ Die Wirkungen nach § 1 treten ein, wenn die in Betracht kommenden Behörden ele
 (7) § 4 Abs. 3 und 4 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, tritt mit 31. Juli 2017 in Kraft.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40062136","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40220733","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Amtshilfe**
-§ 7. (1) Die gesetzlichen Berufsvertretungen und die Sozialversicherungsanstalt der gewerblichen Wirtschaft sind verpflichtet, Abschriften der amtlichen Vordrucke, auf denen Bestätigungen im Sinne des § 4 angebracht worden sind, herzustellen und sieben Jahre ab Ende des Jahres, in dem die Bestätigung angebracht worden ist, aufzubewahren. Im Falle einer elektronischen Erklärungsübermittlung gemäß § 4 Abs. 5 sind die Daten bis zum Ablauf von sieben Jahren ab Ende des Jahres, in dem die Daten elektronisch übermittelt wurden, aufzubewahren. Die Aufbewahrung kann entweder in Form dauerhafter Wiedergaben der übermittelten Daten oder durch Speicherung der übermittelten Daten auf einem Datenträger erfolgen; eine Aufbewahrung auf Datenträgern ist nur zulässig, wenn die vollständige, geordnete und inhaltsgleiche Wiedergabe bis zum Ablauf der im zweiten Satz genannten Aufbewahrungsfrist jederzeit gewährleistet ist.
-(2) Die gesetzlichen Berufsvertretungen und die Sozialversicherungsanstalt der gewerblichen Wirtschaft sind verpflichtet, den für die Erhebung der in § 1 genannten Abgaben, Gebühren und Beiträge zuständigen Institutionen auf Verlangen Auskünfte zu erteilen, die zur Vollziehung dieses Gesetzes erforderlich sind.
+§ 7. (1) Die gesetzlichen Berufsvertretungen und die Sozialversicherungsanstalt der Selbständigen sind verpflichtet, Abschriften der amtlichen Vordrucke, auf denen Bestätigungen im Sinne des § 4 angebracht worden sind, herzustellen und sieben Jahre ab Ende des Jahres, in dem die Bestätigung angebracht worden ist, aufzubewahren. Im Falle einer elektronischen Erklärungsübermittlung gemäß § 4 Abs. 5 sind die Daten bis zum Ablauf von sieben Jahren ab Ende des Jahres, in dem die Daten elektronisch übermittelt wurden, aufzubewahren. Die Aufbewahrung kann entweder in Form dauerhafter Wiedergaben der übermittelten Daten oder durch Speicherung der übermittelten Daten auf einem Datenträger erfolgen; eine Aufbewahrung auf Datenträgern ist nur zulässig, wenn die vollständige, geordnete und inhaltsgleiche Wiedergabe bis zum Ablauf der im zweiten Satz genannten Aufbewahrungsfrist jederzeit gewährleistet ist.
+(2) Die gesetzlichen Berufsvertretungen und die Sozialversicherungsanstalt der Selbständigen sind verpflichtet, den für die Erhebung der in § 1 genannten Abgaben, Gebühren und Beiträge zuständigen Institutionen auf Verlangen Auskünfte zu erteilen, die zur Vollziehung dieses Gesetzes erforderlich sind.
 (3) Die für die Erhebung der in § 1 genannten Abgaben, Gebühren und Beiträge zuständigen Institutionen sind berechtigt, den jeweils zuständigen Institutionen Umstände mitzuteilen, die dafür sprechen, daß die Voraussetzungen für eine geltend gemachte Befreiung nicht oder nicht mehr vorliegen.
 
 ## § 7a
