@@ -413,7 +413,7 @@ notwendig und verhältnismäßig ist.
 (6) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40214915","since":"2019-06-20","amended_by":"BGBl. I Nr. 53/2019"} -->
+<!-- {"label":"§ 29","id":"NOR40214914","since":"2020-01-01","amended_by":"BGBl. I Nr. 53/2019"} -->
 
 **Übermittlung personenbezogener Daten**
 § 29. (1) Die gemäß §§ 27 Abs. 1 sowie 28 verarbeiteten personenbezogenen Daten dürfen folgenden Empfängern übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen:
@@ -443,7 +443,7 @@ Im Übrigen sind Übermittlungen nur zulässig, wenn dafür eine ausdrückliche 
 (2) Die gemäß § 27 Abs. 1 Z 1 bis 11, 19 und 21 und gemäß § 28 verarbeiteten personenbezogenen Daten dürfen folgenden Empfängern übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen:
 - 1. Organen des Bundes und der Länder, die Aufgaben zur Erfüllung der Grundversorgungsvereinbarung vollziehen,
 - 2. dem Arbeitsmarktservice und den mit Betreuung und Integrationshilfe betrauten Einrichtungen der Gebietskörperschaften,
-- 3. den Gebietskrankenkassen und dem Hauptverband der österreichischen Sozialversicherungsträger,
+- 3. der Österreichischen Gesundheitskasse und dem Dachverband der Sozialversicherungsträger,
 - 4. dem Bundesministerium für Europa, Integration und Äußeres,
 - 5. dem Österreichischen Integrationsfonds, und
 - 6. den für die Gewährung von Sozial- oder sonstigen Transferleistungen zuständigen Stellen.
