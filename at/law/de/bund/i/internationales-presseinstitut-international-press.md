@@ -44,13 +44,13 @@ language_status: "official"
 (2) Das Institut wird von der Verpflichtung zur Entrichtung des Dienstgeberbeitrags zum Ausgleichsfonds für Familienbeihilfen befreit. Im Hinblick auf diese Befreiung sind die Bediensteten des Instituts, die nicht österreichische Staatsbürger sind, von den Leistungen aus dem Familienlastenausgleich ausgeschlossen; gleiches gilt für deren Ehegatten und minderjährige Kinder, sofern sie mit dem Bediensteten in einer Haushaltsgemeinschaft leben.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12051631","since":"1992-07-01"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40220665","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 3. (1) Bedienstete des Instituts, die nicht österreichische Staatsbürger und im Zeitpunkt des ersten Dienstantritts im Institut in Österreich nicht ständig ansässig sind, sind von der Anwendung der österreichischen Rechtsvorschriften im Bereich der Sozialversicherung befreit, es sei denn, der Bedienstete unterstellt sich nach Maßgabe des Abs. 2 durch eine unwiderrufliche, im Einvernehmen mit dem Institut abzugebende Erklärung diesen Rechtsvorschriften.
-(2) Eine Erklärung nach Abs. 1 ist innerhalb von drei Monaten nach Beginn des Dienstverhältnisses beim Institut schriftlich der Wiener Gebietskrankenkasse zu übermitteln.
+(2) Eine Erklärung nach Abs. 1 ist innerhalb von drei Monaten nach Beginn des Dienstverhältnisses beim Institut schriftlich der Österreichischen Gesundheitskasse zu übermitteln.
 (3) Die Versicherung nach Abs. 1 beginnt mit dem der Abgabe der Erklärung nachfolgenden Monatsersten.
 (4) Die Versicherung nach Abs. 1 endet mit dem Ende der Beschäftigung beim Institut.
-(5) Bedienstete nach Abs. 1, deren Dienstverhältnis beim Institut bereits vor Inkrafttreten dieses Bundesgesetzes begonnen hat, haben die Erklärung nach Abs. 1 innerhalb von drei Monaten nach Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt schriftlich der Wiener Gebietskrankenkasse zu übermitteln; Abs. 3 gilt entsprechend.
+(5) Bedienstete nach Abs. 1, deren Dienstverhältnis beim Institut bereits vor Inkrafttreten dieses Bundesgesetzes begonnen hat, haben die Erklärung nach Abs. 1 innerhalb von drei Monaten nach Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt schriftlich der Österreichischen Gesundheitskasse zu übermitteln; Abs. 3 gilt entsprechend.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12051632","since":"1992-07-01"} -->
