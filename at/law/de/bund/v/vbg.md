@@ -1564,14 +1564,14 @@ an Dienstleistung entfallen.
 
 **Entgelt**
 § 46. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
-| in der Entlohnungs- stufe | Euro |
-| 1 | 2 719,9 |
-| 2 | 3 095,9 |
-| 3 | 3 473,0 |
-| 4 | 3 850,1 |
-| 5 | 4 227,4 |
-| 6 | 4 604,6 |
-| 7 | 4 837,7 |
+| in der Entlohnungsstufe | Euro |
+| 1 | 2 781,1 |
+| 2 | 3 165,6 |
+| 3 | 3 551,1 |
+| 4 | 3 936,7 |
+| 5 | 4 322,5 |
+| 6 | 4 708,2 |
+| 7 | 4 946,5 |
 (2) Bei der Anwendung des § 15 gelten
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
 - 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen.
@@ -1987,9 +1987,9 @@ Die Entscheidung über die Auswahl obliegt der Bundesministerin oder dem Bundesm
 **Entgelt**
 § 48v. (1) Das Monatsentgelt der oder des Vertragsbediensteten des Schulqualitätsmanagements beträgt:
 | in der Entlohnungsstufe | Euro |
-| 1 | 5 447,1 |
-| 2 | 6 132,6 |
-| 3 | 6 713,9 |
+| 1 | 5 569,7 |
+| 2 | 6 270,6 |
+| 3 | 6 865,0 |
 (2) Das Monatsentgelt der oder des Vertragsbediensteten des Schulqualitätsmanagements beginnt mit der Entlohnungsstufe 1.
 (3) Die oder der Vertragsbedienstete des Schulqualitätsmanagements rückt nach jeweils fünf Jahren in die nächsthöhere für sie oder ihn vorgesehene Entlohnungsstufe vor. Zeiten, in denen die oder der Vertragsbedienstete mit der Funktion Schulqualitätsmanagement betraut war, sind für die Vorrückung anzurechnen.
 (4) Zeiten als Leiterin oder Leiter einer Schule (eines Schulclusters) oder als Abteilungsvorständin oder Abteilungsvorstand an berufsbildenden höheren Schulen (ausgenommen an Bildungsanstalten) oder als Vertragsbedienstete oder Vertragsbediensteter in der Schulevaluation sowie Zeiten, in denen die oder der Vertragsbedienstete mit einer dieser Funktionen betraut war, sind bis zum Höchstausmaß von fünf Jahren für die Vorrückung in die Fixgehaltsstufe 2 anzurechnen.
