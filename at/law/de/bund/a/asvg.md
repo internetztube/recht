@@ -1798,22 +1798,19 @@ die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich d
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40216116","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
 
+**2. UNTERABSCHNITT**
+**Sonstige Beiträge zur Pflichtversicherung**
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
 § 73. (1) Von jeder auszuzahlenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen sowie von jedem auszuzahlenden Übergangsgeld ist, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält, ein Betrag einzubehalten, und zwar
 - 1. bei Personen nach den §§ 8 Abs. 1 Z 1 lit. a, 572 Abs. 4 oder 600 Abs. 5 in der Höhe von 5,1%,
 - 2. bei Personen nach § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG in der Höhe von 5,1%, handelt es sich dabei jedoch um eine Person, die nach § 2 Abs. 1 Z 2 B-KUVG ausgenommen ist, in der nach der jeweiligen landesrechtlichen Bestimmung vorgesehenen Höhe für die Krankenfürsorge
-der auszuzahlenden Leistung. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
+der auszuzahlenden Leistung. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse, die Ausgleichszulagenboni/Pensionsboni und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
 (Anm.: Abs. 1a aufgehoben durch BGBl. I Nr. 118/2015)
-(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher), mit Ausnahme der im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen, haben die Pensionsversicherungsanstalt und die Sozialversicherungsanstalt der gewerblichen Wirtschaft hinsichtlich der gemäß § 8 Abs. 1 Z 1 lit. d krankenversicherten Personen 178% der gemäß Abs. 1 einbehaltenen Beträge an den Hauptverband der österreichischen Sozialversicherungsträger zu überweisen. Als Beitrag für die im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen, mit Ausnahme jener in Abs. 2a genannten Personen hat die Pensionsversicherungsanstalt 171% der gemäß Abs. 1 einbehaltenen Beträge an die Versicherungsanstalt öffentlich Bediensteter zu überweisen. Die Versicherungsanstalt für Eisenbahnen und Bergbau hat 308% der nach Abs. 1 einbehaltenen Beträge an die von ihr durchgeführte Krankenversicherung zu überweisen.
+(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher), mit Ausnahme der im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen, hat die Pensionsversicherungsanstalt 178% der nach Abs. 1 einbehaltenen Beträge an den Dachverband zu überweisen. Als Beitrag für die im § 1 Abs. 1 Z 18 B-KUVG oder § 19 Abs. 2 Z 2 B-KUVG genannten Personen, mit Ausnahme jener in Abs. 2a genannten Personen hat die Pensionsversicherungsanstalt 171% der nach Abs. 1 einbehaltenen Beträge an die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau zu überweisen. Die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau hat für die im § 1 Abs. 1 Z 29 B-KUVG genannten Personen 308% der nach Abs. 1 einbehaltenen Beträge an die von ihr durchgeführte Krankenversicherung zu überweisen.
 (2a) Als Beitrag für Personen nach § 1 Abs. 1 Z 18 B-KUVG, die nach § 2 Abs. 1 Z 2 B-KUVG ausgenommen sind, hat die Pensionsversicherungsanstalt die nach Abs. 1 Z 2 einbehaltenen Beträge vervielfacht mit dem im Abs. 2 zweiter Satz genannten Hundertsatz an die jeweilige Krankenfürsorgeeinrichtung zu überweisen. Dabei darf die Differenz zwischen dem so ermittelten Überweisungsbetrag und dem Einbehalt jene Differenz nicht übersteigen, die sich bei Anwendung des Beitragssatzes nach Abs. 1 Z 2 ergeben würde.
 (3) Die Träger der zusätzlichen Pensionsversicherung nach § 479 haben von jeder von ihnen zur Auszahlung gelangenden laufenden Geldleistung und Sonderzahlung, durch die eine Teilversicherung nach § 8 Abs. 1 Z 1 lit. b begründet wird, einen Betrag in der gleichen Höhe einzubehalten, wie er bei den im Abs. 1 genannten Pensionen einzubehalten ist. Abs. 1a ist anzuwenden.
-(4) In der Krankenversicherung der nach § 8 Abs. 1 Z 1 lit. b teilversicherten Bezieher einer laufenden Geldleistung aus der zusätzlichen Pensionsversicherung nach § 479 haben die Träger der zusätzlichen Pensionsversicherung 180% der nach Abs. 3 einbehaltenen Beträge an die Versicherungsanstalt für Eisenbahnen und Bergbau zu überweisen.
-(5) Die Beiträge gemäß Abs. 2 erster Satz sind vorschußweise in monatlichen Raten auf Grund der im vorangegangenen Kalendermonat gemäß Abs. 1 einbehaltenen Beträge dem Hauptverband zu überweisen. Der Ausgleich zu den gemäß Abs. 2 erster Satz in einem Kalenderjahr zu überweisenden Beiträgen ist innerhalb der ersten sechs Monate des folgenden Kalenderjahres vorzunehmen. Der Hauptverband teilt die einlangenden Beiträge auf die zuständigen Träger der Krankenversicherung nach einem Schlüssel auf, der vom Bundesminister für Arbeit und Soziales bis 31. Oktober des folgenden Kalenderjahres mit Verordnung festzusetzen ist. Der Schlüssel ist für jedes Geschäftsjahr wie folgt zu berechnen:
-- 1. Die Beiträge sind zunächst unter Berücksichtigung des Verhältnisses, in welchem der Pensionsaufwand einschließlich des Aufwandes für Ausgleichszulagen aller nach Abs. 2 erster Satz beitragspflichtigen Träger der Pensionsversicherung auf die bei den einzelnen Trägern der Krankenversicherung gemäß § 8 Abs. 1 Z 1 lit. a oder d krankenversicherten Personen entfällt, aufzuteilen.
-- 2. Für jede einzelne Gebiets- und Betriebskrankenkasse (ausgenommen die Betriebskrankenkasse der Wiener Verkehrsbetriebe) ist das Beitragsaufkommen für pflichtversicherte Erwerbstätige, das einem Beitragssatz von 0,8 vH entspricht, zu ermitteln.
-- 3. Die Summe des nach Z 2 ermittelten Beitragsaufkommens für alle Gebiets- und Betriebskrankenkassen (ausgenommen die Betriebskrankenkasse der Wiener Verkehrsbetriebe) ist im gleichen Verhältnis wie die Beiträge gemäß Z 1 aufzuteilen.
-- 4. Die Summe der Beträge gemäß Z 1 und 3 abzüglich der Beträge gemäß Z 2 für jede einzelne Gebiets- und Betriebskrankenkasse bildet die Grundlage für den Aufteilungsschlüssel.
-Der Hauptverband hat die vorschußweise einlangenden Beiträge nach dem 20. eines jeden Kalendermonates vorläufig nach einem Schlüssel aufzuteilen und an die zuständigen Träger der Krankenversicherung zu überweisen, der jährlich bis zum 30. November für das Folgejahr nach den gleichen Grundsätzen wie der endgültige Schlüssel nach den jeweils aktuellsten Daten festzusetzen ist. Der Ausgleich ist innerhalb von zwei Monaten nach dem Inkrafttreten der jeweiligen Verordnung vorzunehmen. Hinsichtlich der Bevorschussung der Beiträge gemäß Abs. 2 zweiter und dritter Satz und des Ausgleiches für ein Kalenderjahr ist entsprechend vorzugehen.
+(4) In der Krankenversicherung der nach § 8 Abs. 1 Z 1 lit. b teilversicherten Bezieher einer laufenden Geldleistung aus der zusätzlichen Pensionsversicherung nach § 479 haben die Träger der zusätzlichen Pensionsversicherung 180% der nach Abs. 3 einbehaltenen Beträge an die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau zu überweisen.
+(5) Die Beiträge gemäß Abs. 2 erster Satz sind vorschussweise in monatlichen Raten auf Grund der im vorangegangenen Kalendermonat gemäß Abs. 1 einbehaltenen Beträge dem Dachverband zu überweisen. Der Ausgleich zu den gemäß Abs. 2 erster Satz in einem Kalenderjahr zu überweisenden Beiträgen ist innerhalb der ersten sechs Monate des folgenden Kalenderjahres vorzunehmen. Der Dachverband teilt die einlangenden Beiträge auf die zuständigen Träger der Krankenversicherung nach einem Schlüssel auf, der von der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz bis 31. Oktober des folgenden Kalenderjahres mit Verordnung festzusetzen ist. Der Schlüssel ist für jedes Geschäftsjahr so zu berechnen, dass die Beiträge unter Berücksichtigung des Verhältnisses, in dem der Pensionsaufwand einschließlich des Aufwandes für Ausgleichszulagen aller nach Abs. 2 erster Satz beitragspflichtigen Träger der Pensionsversicherung auf die bei den einzelnen Trägern der Krankenversicherung gemäß § 8 Abs. 1 Z 1 lit. a oder d krankenversicherten Personen entfällt, aufzuteilen sind. Der Dachverband hat die vorschussweise einlangenden Beiträge nach dem 20. eines jeden Kalendermonates vorläufig nach einem Schlüssel aufzuteilen und an die zuständigen Träger der Krankenversicherung zu überweisen, der jährlich bis zum 30. November für das Folgejahr nach den gleichen Grundsätzen wie der endgültige Schlüssel nach den jeweils aktuellsten Daten festzusetzen ist. Der Ausgleich ist innerhalb von zwei Monaten nach dem Inkrafttreten der jeweiligen Verordnung vorzunehmen. Hinsichtlich der Bevorschussung der Beiträge gemäß Abs. 2 zweiter und dritter Satz und des Ausgleiches für ein Kalenderjahr ist entsprechend vorzugehen.
 
 ## § 73a
 <!-- {"label":"§ 73a","id":"NOR40178756","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -2379,7 +2376,7 @@ Alle personenbezogenen Daten sind vor der Übermittlung an die Bundesgesundheits
 **Erlöschen von Leistungsansprüchen.**
 § 100. (1) Der Anspruch auf eine laufende Leistung erlischt ohne weiteres Verfahren
 - a) in der Krankenversicherung, wenn die Voraussetzungen für den Anspruch weggefallen sind;
-- b) in der Unfallversicherung und in der Pensionsversicherung mit dem Tod des Anspruchsberechtigten, mit der Verheiratung oder mit der Begründung einer eingetragenen Partnerschaft der renten(pensions)berechtigten Witwe oder hinterbliebenen eingetragenen Partnerin [des renten(pensions)berechtigten Witwers oder hinterbliebenen eingetragenen Partners], mit dem Wegfall der Voraussetzungen für die Annahme der Verschollenheit, mit der Vollendung des 18. Lebensjahres bei Waisenrenten (-pensionen), Geschwisterrenten und Kinderzuschüssen, mit dem Wegfall der Voraussetzungen für die Gewährung von Übergangsgeld sowie nach Ablauf der Dauer, für die eine Rente (Pension) zuerkannt wurde. Für den Kalendermonat, in dem der Grund des Wegfalles eingetreten ist, gebührt nur der verhältnismäßige Teil der Rente (Pension), der Ausgleichszulage, des Kinderzuschusses und des Übergangsgeldes, wobei der Kalendermonat einheitlich mit 30 Tagen anzunehmen ist und der verhältnismäßige Teil sich nach der Anzahl der Tage im betreffenden Kalendermonat bis zum Eintritt des Wegfallgrundes bestimmt;
+- b) in der Unfallversicherung und in der Pensionsversicherung mit dem Tod des Anspruchsberechtigten, mit der Verheiratung oder mit der Begründung einer eingetragenen Partnerschaft der renten(pensions)berechtigten Witwe oder hinterbliebenen eingetragenen Partnerin [des renten(pensions)berechtigten Witwers oder hinterbliebenen eingetragenen Partners], mit dem Wegfall der Voraussetzungen für die Annahme der Verschollenheit, mit der Vollendung des 18. Lebensjahres bei Waisenrenten (-pensionen), Geschwisterrenten und Kinderzuschüssen, mit dem Wegfall der Voraussetzungen für die Gewährung von Übergangsgeld sowie nach Ablauf der Dauer, für die eine Rente (Pension) zuerkannt wurde. Für den Kalendermonat, in dem der Grund des Wegfalles eingetreten ist, gebührt nur der verhältnismäßige Teil der Rente (Pension), der Ausgleichszulage und des Bonus nach § 299a, des Kinderzuschusses und des Übergangsgeldes, wobei der Kalendermonat einheitlich mit 30 Tagen anzunehmen ist und der verhältnismäßige Teil sich nach der Anzahl der Tage im betreffenden Kalendermonat bis zum Eintritt des Wegfallgrundes bestimmt;
 - c) in der Pensionsversicherung überdies in den Fällen des § 310; die Pension und allfällige Zuschüsse gebühren noch für den Monat, der dem Einlangen des Antrages nach § 308 Abs. 1 dieses Bundesgesetzes, nach § 172 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes oder nach § 164 Abs. 1 des Bauern-Sozialversicherungsgesetzes beim zuständigen Versicherungsträger folgt.
 (2) Der Anspruch auf eine laufende Leistung aus eigener Pensionsversicherung erlischt ferner mit dem Anfall eines Anspruches auf eine andere laufende Leistung aus eigener Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz; § 275 Abs. 2 erster Satz und § 277 Abs. 3 erster Satz bleiben hievon unberührt. Beträge, die nach Erlöschen des früheren Anspruches noch geleistet wurden, sind von den aus dem neuen Anspruch für den gleichen Zeitraum zu leistenden Beträgen einzubehalten und gegebenenfalls dem aus dem früheren Anspruch verpflichteten Versicherungsträger zu überweisen.
 (3) Der Anspruch auf Rehabilitationsgeld aus der Krankenversicherung (§ 143a) erlischt mit dem Anfall einer (vorzeitigen) Alterspension nach diesem oder einem anderen Bundesgesetz.
@@ -2430,7 +2427,7 @@ Alle personenbezogenen Daten sind vor der Übermittlung an die Bundesgesundheits
 **Pensions(Renten)sonderzahlungen**
 § 105. (1) Zu Pensionen aus der Pensionsversicherung, die in den Monaten April bzw. Oktober bezogen werden, und zu Renten aus der Unfallversicherung, die in den Monaten April bzw. September bezogen werden, gebührt je eine Sonderzahlung.
 (2) Wird die Pension (Rente) einer anderen Person oder Stelle als dem ehemals versicherten Berechtigten (den berechtigten Hinterbliebenen) auf Grund eines Anspruchsüberganges überwiesen, so werden die Sonderzahlungen nur geleistet, wenn sie dem Berechtigten ungeschmälert zukommen.
-(3) Die Sonderzahlung gebührt in der Höhe der für den Monat April bzw. Oktober (September) ausgezahlten Pension (Rente) einschließlich der Zuschüsse und der Ausgleichszulage. Ruht der Pensions(Renten)anspruch für den Monat April bzw. Oktober (September) ganz oder zum Teil wegen des Zusammentreffens mit einem Anspruch auf Krankengeld, so sind die Sonderzahlungen unter Außerachtlassung der Ruhensbestimmung des § 90 beziehungsweise des § 90a zu berechnen.
+(3) Die Sonderzahlung gebührt in der Höhe der für den Monat April bzw. Oktober (September) ausgezahlten Pension (Rente) einschließlich der Zuschüsse, des Ausgleichszulagenbonus/Pensionsbonus und der Ausgleichszulage. Ruht der Pensions(Renten)anspruch für den Monat April bzw. Oktober (September) ganz oder zum Teil wegen des Zusammentreffens mit einem Anspruch auf Krankengeld, so sind die Sonderzahlungen unter Außerachtlassung der Ruhensbestimmung des § 90 beziehungsweise des § 90a zu berechnen.
 (3a) Abweichend von Abs. 3 gebührt die erstmalige Sonderzahlung nur anteilsmäßig, wenn die Pension (mit Ausnahme eines Kinderzuschusses und eines besonderen Steigerungsbetrages nach § 248) im jeweiligen Sonderzahlungsmonat und den letzten fünf Kalendermonaten davor nicht durchgehend bezogen wurde; dabei verringert sich die Höhe der Sonderzahlung je Kalendermonat ohne Pensionsbezug um ein Sechstel. Bei Hinterbliebenenpensionen, die aus einer Pensionsleistung abgeleitet sind, gelten auch Kalendermonate des Bezuges dieser Pensionsleistung als Kalendermonate mit Pensionsbezug.
 (4) Die Sonderzahlungen sind zu im Monat April bzw. Oktober (September) laufenden Pensionen (Renten) in diesen Monaten, sonst zugleich mit der Aufnahme der laufenden Pensions(Renten)zahlung flüssigzumachen.
 (5) Ein schriftlicher Bescheid ist nur im Falle der Ablehnung und auch dann nur auf Begehren des Pensions(Renten)berechtigten zu erteilen.
@@ -5417,41 +5414,41 @@ gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600
 **Richtsätze**
 § 293. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
 - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
-  - aa) wenn sie mit dem Ehegatten (der Ehegattin) oder dem/der eingetragenen PartnerIn im gemeinsamen Haushalt leben 1 120,00 € (Anm. 1),
-  - bb) wenn die Voraussetzungen nach sublit. aa nicht zutreffen und sublit. cc nicht anzuwenden ist 882,78 € (Anm. 2),
-  - cc) wenn die Voraussetzungen nach sublit. aa nicht zutreffen und die pensionsberechtigte Person mindestens 360 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit erworben hat 1 000 € (Anm. 3),
+  - aa) wenn sie mit dem Ehegatten (der Ehegattin) oder dem/der eingetragenen PartnerIn im gemeinsamen Haushalt leben 1 120,00 € (Anm. 1, 1a, 1b),
+  - bb) wenn die Voraussetzungen nach sublit. aa nicht zutreffen 882,78 € (Anm. 2),
+(Anm.: sublit. cc aufgehoben durch Art. 1 Z 2, BGBl. I Nr 84/2019)
 - b) für Pensionsberechtigte auf Witwen(Witwer)pension oder Pension nach § 259 747,00 € (Anm. 2),
 - c) für Pensionsberechtigte auf Waisenpension:
-  - aa) bis zur Vollendung des 24. Lebensjahres 274,76 € (Anm. 4),
-falls beide Elternteile verstorben sind 412,54 € (Anm. 5),
-  - bb) nach Vollendung des 24. Lebensjahres 488,24 € (Anm. 6),
+  - aa) bis zur Vollendung des 24. Lebensjahres 274,76 € (Anm. 3),
+falls beide Elternteile verstorben sind 412,54 € (Anm. 4),
+  - bb) nach Vollendung des 24. Lebensjahres 488,24 € (Anm. 5),
 falls beide Elternteile verstorben sind 747,00 € (Anm. 2).
-Der Richtsatz nach lit. a erhöht sich um 120,96 € (Anm. 7) für jedes Kind (§ 252), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
+Der Richtsatz nach lit. a erhöht sich um 120,96 € (Anm. 6) für jedes Kind (§ 252), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
 (2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2001, die unter Bedachtnahme auf § 108 Abs. 6 mit dem Anpassungsfaktor (§ 108f) vervielfachten Beträge.
 (3) Hat eine Person Anspruch auf mehrere Pensionen aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, so ist der höchste der in Betracht kommenden Richtsätze anzuwenden. In diesem Fall gebührt die Ausgleichszulage zu der Pension, zu der vor Anfall der weiteren Pension Anspruch auf Ausgleichszulage bestanden hat, sonst zur höheren Pension.
 (4) Haben beide Ehegatten oder eingetragenen PartnerInnen Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 411/1996)
 (________________________
-Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 1 334,17 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 1 363,52 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 1 398,97 €
-Anm. 2: für 2017: 889,84 €
-für 2018: 909,42 €
-für 2019: 933,06 €
-Anm. 3: für 2018: 1 022,00 €
-für 2019: 1 048,57 €
-Anm. 4: für 2017: 327,29 €
-für 2018: 334,49 €
-für 2019: 343,19 €
-Anm. 5: für 2017: 491,43 €
-für 2018: 502,24 €
-für 2019: 515,30 €
-Anm. 6: für 2017: 581,60 €
-für 2018: 594,40 €
-für 2019: 609,85 €
-Anm. 7: für 2017: 137,30 €
-für 2018: 140,32 €
-für 2019: 143,97 €)
+Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 1 472,00 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 1 578,36 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 1 625,71 €
+Anm. 1a: Art. 1 Z 2 der Novelle BGBl. I Nr. 98/2019 lautet: „In § 293 Abs. 1 lit. a sublit. aa wird der Ausdruck „1 398,97 €“ durch den Ausdruck „1 472,00 €“ ersetzt.“. Da die Beträge jährlich durch Kundmachung angepasst wurden, konnte die Anweisung nicht durchgeführt werden.
+Anm. 1b: § 727 Abs. 2 idF BGBl. I Nr. 21/2020 lautet: „Der Richtsatz nach § 293 Abs. 1 lit. a sublit. aa in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2019 ist abweichend von § 293 Abs. 2 für das Kalenderjahr 2020 (rückwirkend) mit dem Faktor 1,036 zu vervielfachen.“
+Anm. 2: für 2020: 966,65 €
+für 2021: 1 000,48 €
+für 2022: 1 030,49 €
+Anm. 3: für 2020: 355,54 €
+für 2021: 367,98 €
+für 2022: 379,02 €
+Anm. 4: für 2020: 533,85 €
+für 2021: 552,53 €
+für 2022: 569,11 €
+Anm. 5: für 2020: 631,80 €
+für 2021: 653,91 €
+für 2022: 673,53 €
+Anm. 6: für 2020: 149,15 €
+für 2021: 154,37 €
+für 2022: 159,00 €)
 
 ## § 294
 <!-- {"label":"§ 294","id":"NOR40114498","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
@@ -5511,6 +5508,64 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Eine Beteiligung des Bundes am Aufwand der ausgezahlten Ausgleichszulagen richtet sich nach dem jeweiligen Finanzausgleichsgesetz.
 (3) Das Land hat die von ihm ersetzten Beträge an Ausgleichszulagen auf die Träger der Sozialhilfe des Landes in dem Verhältnis aufzuteilen, das sich aus den Betragssummen an Ausgleichszulage ergibt, die im jeweiligen Jahr an jene Empfänger der Ausgleichszulage überwiesen wurden, die in den verbandsangehörigen Gemeinden ihren ständigen Wohnsitz hatten.
 (4) Die näheren Bestimmungen zur Durchführung der Abs. 1 bis 3 trifft der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Inneres.
+
+## § 299a
+<!-- {"label":"§ 299a","id":"NOR40216122","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
+
+**Ausgleichszulagenbonus/Pensionsbonus**
+§ 299a. (1) Langzeitversicherten Personen gebührt, solange sie ihren rechtmäßigen, gewöhnlichen Aufenthalt im Inland haben, zur Ausgleichszulage nach § 293 Abs. 1 lit. a sublit. bb oder zur Pension aus eigener Pensionsversicherung ein Bonus (Ausgleichszulagenbonus/Pensionsbonus), wenn sie
+- 1. bis zum Stichtag (§ 223 Abs. 2) mindestens 360 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit erworben haben und
+- 2. ihr Gesamteinkommen (Abs. 8) 1 080 € (Anm. 1) nicht übersteigt.
+(2) Die Höhe des Bonus nach Abs. 1 ergibt sich aus der Differenz von 1 080 € (Anm. 1) und dem Gesamteinkommen und ist mit 146,94 € (Anm. 2) begrenzt.
+(3) Langzeitversicherten Personen gebührt, solange sie ihren rechtmäßigen, gewöhnlichen Aufenthalt im Inland haben, zur Ausgleichszulage nach § 293 Abs. 1 lit. a sublit. bb oder zur Pension aus eigener Pensionsversicherung ein Bonus (Ausgleichszulagenbonus/Pensionsbonus), wenn sie
+- 1. bis zum Stichtag (§ 223 Abs. 2) mindestens 480 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit erworben haben und
+- 2. ihr Gesamteinkommen (Abs. 8) 1 315 € (Anm. 3) nicht übersteigt.
+(4) Die Höhe des Bonus nach Abs. 3 ergibt sich aus der Differenz von 1 315 € (Anm. 3) und dem Gesamteinkommen und ist mit 381,94 € (Anm. 4) begrenzt.
+(5) Langzeitversicherten Personen, die mit dem Ehegatten bzw. der Ehegattin oder dem eingetragenen Partner bzw. der eingetragenen Partnerin im gemeinsamen Haushalt leben, gebührt, solange sie ihren rechtmäßigen, gewöhnlichen Aufenthalt im Inland haben, zur Ausgleichszulage nach § 293 Abs. 1 lit. a sublit. aa oder zur Pension aus eigener Pensionsversicherung ein Bonus (Ausgleichszulagenbonus/Pensionsbonus), wenn sie
+- 1. bis zum Stichtag (§ 223 Abs. 2) mindestens 480 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit erworben haben und
+- 2. ihr Gesamteinkommen (Abs. 8) samt dem Nettoeinkommen des/der im gemeinsamen Haushalt lebenden Ehegatten/Ehegattin oder eingetragenen Partners/Partnerin und der nach § 294 Abs. 4 zu berücksichtigenden Beträge 1 782 € (Anm. 5) nicht übersteigt.
+(6) Die Höhe des Bonus nach Abs. 5 ergibt sich aus der Differenz von 1 782 € (Anm. 5) und dem Gesamteinkommen samt dem Nettoeinkommen des Ehegatten/der Ehegattin bzw. des eingetragenen Partners/der eingetragenen Partnerin und der zu berücksichtigenden Beträge nach § 294 Abs. 4 und ist mit 383,03 € (Anm. 6) begrenzt. Haben beide Eheleute (eingetragenen Partner bzw. Partnerinnen) einen Anspruch auf den Bonus nach Abs. 5, so gebührt er zu jener Pension, die früher entstanden ist.
+(7) Als Beitragsmonate auf Grund einer Erwerbstätigkeit nach Abs. 1 Z 1, Abs. 3 Z1 und Abs. 5 Z 1 gelten auch
+- 1. bis zu zwölf Versicherungsmonate für Zeiten eines Präsenz- oder Zivildienstes (§§ 8 Abs. 1 Z 2 lit. d und e oder 227 Abs. 1 Z 7 und 8 dieses Bundesgesetzes oder §§ 3 Abs. 3 Z 1 und 2 oder 116 Abs. 1 Z 3 GSVG oder §§ 4a Abs. 1 Z 1 und 2 oder 107 Abs. 1 Z 3 BSVG),
+- 2. bis zu 60 Versicherungsmonate für Zeiten der Kindererziehung (§§ 8 Abs. 1 Z 2 lit. g, 227a oder 228a dieses Bundesgesetzes oder §§ 3 Abs. 3 Z 4, 116a oder 116b GSVG oder §§ 4a Abs. 1 Z 4, 107a oder 107b BSVG),
+wenn sie sich nicht mit Zeiten einer Pflichtversicherung in der Pensionsversicherung auf Grund einer Erwerbstätigkeit decken.
+(8) Das Gesamteinkommen nach Abs. 1 Z 2, Abs. 3 Z 2 und Abs. 5 Z 2 besteht aus
+- 1. der Pension samt einer allfälligen Ausgleichszulage, mit Ausnahme des auf die Richtsatzerhöhung nach § 293 Abs. 1 letzter Satz entfallenden Teiles,
+- 2. dem Nettoeinkommen aus sonstigen Einkünften der pensionsberechtigten Person nach § 292 Abs. 3 bis 13 und
+- 3. den auf Grund von Unterhaltsansprüchen der pensionsberechtigten Person nach § 294 Abs. 1 bis 3 zu berücksichtigenden Beträgen.
+(9) An die Stelle der in den Abs. 1 bis 6 genannten Beträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2021, die unter Bedachtnahme auf § 108 Abs. 6 mit dem Anpassungsfaktor (§ 108f) vervielfachten Beträge.
+(10) Auf den Bonus nach den Abs. 1 bis 6 sind die Bestimmungen über die Ausgleichszulage nach den §§ 292 Abs. 14, 293 Abs. 3, 295, 296 Abs. 2 bis 7, 297, 298 und 299 sinngemäß anzuwenden. Der Bonus hat die Rechtswirkungen der Ausgleichszulage; die Befreiung nach § 3 Abs. 1 Z 4 lit. f EStG 1988 gilt nicht für den Bonus.
+(_____________________
+Anm. 1: gemäß BGBl. II Nr. 576/2020 für 2021: 1 113,48 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 1 141,83 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 1 208,06 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 1 325,24 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 1 386,20 €
+Anm. 2: für 2021: 151,50 €
+für 2022: 155,36 €
+für 2023: 164,37 €
+für 2024: 180,31 €
+für 2025: 188,60 €
+Anm. 3: für 2021: 1 339,99 €
+für 2022: 1 364,11 €
+für 2023: 1 443,23 €
+für 2024: 1 583,22 €
+für 2025: 1 656,05 €
+Anm. 4: für 2021: 389,20 €
+für 2022: 396,21 €
+für 2023: 419,19 €
+für 2024: 459,85 €
+für 2025: 481,00 €
+Anm. 5: für 2021: 1 808,73 €
+für 2022: 1 841,29 €
+für 2023: 1 948,08 €
+für 2024: 2 137,04 €
+für 2025: 2 235,34 €
+Anm. 6: für 2021: 388,78 €
+für 2022: 395,78 €
+für 2023: 418,74 €
+für 2024: 459,36 €
+für 2025: 480,49 €)
 
 ## § 300
 <!-- {"label":"§ 300","id":"NOR40191775","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
