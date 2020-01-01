@@ -528,7 +528,10 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 <!-- {"label":"§ 24","id":"NOR40219099","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Beiträge zur Pflichtversicherung in der Krankenversicherung und Pensionsversicherung**
-§ 24. (1) Die in der Krankenversicherung Pflichtversicherten haben, sofern sich nicht aus den Abs. 3 und 4 etwas anderes ergibt, für die Dauer der Beitragspflicht (§ 32) als Beitrag 7,65% der Beitragsgrundlage zu leisten.
+§ 24. (1) Die in der Krankenversicherung Pflichtversicherten haben, sofern sich nicht aus den Abs. 3 und 4 etwas anderes ergibt, für die Dauer der Beitragspflicht (§ 32) als Beitrag 7,65 % der Beitragsgrundlage zu leisten. Dieser Beitrag wird aufgebracht
+- 1. durch Leistungen der Pflichtversicherten in der Höhe von 6,8 % der Beitragsgrundlage.
+- 2. durch eine Leistung des Bundes in der Höhe von 0,85 % der Beitragsgrundlage.
+Die Leistung nach Z 2 ist dem Versicherungsträger vom Bund monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 (2) Die in der Pensionsversicherung Pflichtversicherten haben für die Dauer der Pflichtversicherung als Beitrag 22,8% der Beitragsgrundlage zu leisten. Dieser Beitrag wird aufgebracht
 - 1. durch Leistungen der Pflichtversicherten in der Höhe folgender Prozentsätze der Beitragsgrundlage:
   - – ab 1. Juli 2012 16 %,
@@ -539,8 +542,8 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
   - – ab 1. Juli 2013 6,3 %,
   - – ab 1. Jänner 2015 5,8 %.
 Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträger monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
-(3) Für die gemäß § 2 Abs. 1 Z. 2 Pflichtversicherten, die das 18. Lebensjahr noch nicht vollendet haben, ist die Hälfte des sich gemäß Abs. 1 bzw. gemäß Abs. 2 Z 1 ergebenden Beitrages zu leisten. Der Prozentsatz nach Abs. 2 Z 2 ist diesfalls so zu erhöhen, dass insgesamt 22,8% erreicht werden.
-(4) In den Fällen des § 2 Abs. 5 ist für alle gemäß § 2 Abs. 1 Z. 1 als pflichtversichert geltenden Personen ein Beitrag zur Krankenversicherung in dem Ausmaß zu leisten, in dem er zuletzt für den verstorbenen Pflichtversicherten fällig wurde. Für die weiterhin als gemäß § 2 Abs. 1 Z. 2 pflichtversichert geltenden Angehörigen sind die Beiträge im gleichen Ausmaß zu leisten, in dem sie vor dem Tod des gemäß § 2 Abs. 1 Z. 1 Pflichtversicherten fällig wurden. Ändert sich dadurch der Prozentsatz nach Abs. 2 Z 1, so ist der Prozentsatz nach Abs. 2 Z 2 so zu erhöhen, dass insgesamt 22,8% erreicht werden.
+(3) Für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten, die das 18. Lebensjahr noch nicht vollendet haben, ist die Hälfte des sich gemäß Abs. 1 Z 1 bzw. gemäß Abs. 2 Z 1 ergebenden Beitrages zu leisten. Die Leistung des Bundes für die nach diesem Absatz in der Krankenversicherung Pflichtversicherten beträgt 0,85 % der Beitragsgrundlage. Der Prozentsatz nach Abs. 2 Z 2 ist diesfalls so zu erhöhen, dass insgesamt 22,8 % erreicht werden.
+(4) In den Fällen des § 2 Abs. 5 ist für alle gemäß § 2 Abs. 1 Z 1 als pflichtversichert geltenden Personen ein Beitrag zur Krankenversicherung in dem Ausmaß zu leisten, in dem er zuletzt für den verstorbenen Pflichtversicherten fällig wurde. Für die weiterhin als gemäß § 2 Abs. 1 Z 2 pflichtversichert geltenden Angehörigen sind die Beiträge im gleichen Ausmaß zu leisten, in dem sie vor dem Tod des gemäß § 2 Abs. 1 Z 1 Pflichtversicherten fällig wurden. Ändert sich dadurch der Prozentsatz nach Abs. 2 Z 1, ist der Prozentsatz nach Abs. 2 Z 2 so zu erhöhen, dass insgesamt 22,8% erreicht werden. Abs. 1 ist sinngemäß anzuwenden.
 (5) Der Beitrag gemäß den Abs. 1 bis 3 ist auf Cent zu runden.
 (6) Abweichend von Abs. 2 ist für Personen, deren Alterspension sich wegen Aufschubes der Geltendmachung des Anspruches erhöht (§ 134a, § 5 Abs. 4 APG), für jeden für diese Erhöhung zu berücksichtigenden Monat die Hälfte des auf die pflichtversicherte Person entfallenden Beitragsteiles aus Mitteln der Pensionsversicherung zu zahlen.
 
@@ -1865,6 +1868,7 @@ leistungsunwirksamer Ersatzmonat.
 - 1. für diese Zeiten Anspruch auf Kinderbetreuungsgeld besteht oder der Anspruch darauf ausschließlich nach § 6 Abs. 1 Z 1 KBGG ruht und
 - 2. sich diese Ersatzmonate nicht mit Beitragsmonaten decken.
 Als Beitragsmonate für die Erfüllung der Wartezeit nach Abs. 6 Z 2 sind auch Ersatzmonate nach § 107 Abs. 1 Z 3 dieses Bundesgesetzes oder nach § 227 Abs. 1 Z 7 und 8 ASVG oder nach § 116 Abs. 1 Z 3 GSVG im Ausmaß von höchstens 30 Kalendermonaten zu berücksichtigen.
+(8) Hat die versicherte Person mindestens 540 Beitragsmonate auf Grund einer Erwerbstätigkeit erworben, so ist eine Verminderung der Leistung nach diesem Bundesgesetz sowie nach dem APG unzulässig; § 130 Abs. 4 dieses Bundesgesetzes sowie die §§ 5 Abs. 2 und 6 Abs. 1 APG sind nicht anzuwenden. Als Beitragsmonate auf Grund einer Erwerbstätigkeit gelten auch bis zu 60 Versicherungsmonate für Zeiten der Kindererziehung (§§ 4a Abs. 1 Z 4, 107a oder 107b dieses Bundesgesetzes oder §§ 8 Abs. 1 Z 2 lit. g, 227a oder 228a ASVG oder §§ 3 Abs. 3 Z 4, 116a oder 116b GSVG), wenn sie sich nicht mit Zeiten einer Pflichtversicherung auf Grund einer Erwerbstätigkeit decken.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40006149","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
