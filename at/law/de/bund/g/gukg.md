@@ -679,53 +679,13 @@ sind Qualifikationsnachweise gemäß § 28a Abs. 1 und 2 nach den Bestimmungen d
 - 2. die betroffenen Patienten, Klienten oder pflegebedürftigen Menschen, die Dienstgeber bzw. die Dienstleistungsempfänger eindeutig über den Umfang ihrer beruflichen Tätigkeiten zu informieren.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40097140","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 31","id":"NOR40185030","since":"2020-01-01","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **Qualifikationsnachweis – außerhalb des EWR**
-§ 31. Eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege, die nicht unter §§ 28a ff fällt, gilt als Qualifikationsnachweis, wenn
-- 1. die Gleichwertigkeit der Urkunde mit einem österreichischen Diplom gemäß § 32 (Nostrifikation) festgestellt oder die Urkunde den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Krankenpflegegesetzes als gleichwertig anerkannt wurde und
+§ 31. (1) Eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege, die nicht unter §§ 28a ff. fällt, gilt als Qualifikationsnachweis, wenn der an einer ausländischen Fachhochschule oder einer vergleichbaren postsekundären oder tertiären Bildungseinrichtung erworbene Grad als an einem Fachhochschul-Bachelorstudiengang gemäß § 28 Abs. 2 erworbener akademischer Grad gemäß § 6 Abs. 6 FHStG nostrifiziert wurde.
+(2) Weiters gilt als Qualifikationsnachweis eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege, wenn
+- 1. die Gleichwertigkeit der Urkunde mit einem österreichischen Diplom gemäß § 32 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 75/2016 festgestellt oder die Urkunde den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Krankenpflegegesetzes als gleichwertig anerkannt wurde und
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
-
-## § 32
-<!-- {"label":"§ 32","id":"NOR40155728","since":"2014-01-01"} -->
-
-**Nostrifikation**
-§ 32. (1) Personen, die eine im Ausland staatlich anerkannte Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege absolviert haben und beabsichtigen, in Österreich eine Tätigkeit im gehobenen Dienst für Gesundheits- und Krankenpflege auszuüben, sind berechtigt, die Anerkennung ihrer außerhalb Österreichs erworbenen Urkunden über eine mit Erfolg abgeschlossene Ausbildung im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege beim Landeshauptmann jenes Landes, in dessen Bereich
-- 1. der Hauptwohnsitz,
-- 2. dann der in Aussicht genommene Wohnsitz,
-- 3. dann der in Aussicht genommene Berufssitz,
-- 4. dann der in Aussicht genommene Dienstort und
-- 5. schließlich der in Aussicht genommene Ort der beruflichen Tätigkeit
-gelegen ist, zu beantragen.
-(2) Der Antragsteller hat folgende Nachweise vorzulegen:
-- 1. den Reisepaß,
-- 2. den Nachweis eines Hauptwohnsitzes oder eines Zustellungsbevollmächtigten in Österreich,
-- 3. den Nachweis, daß die im Ausland absolvierte Ausbildung in Inhalt und Umfang der entsprechenden österreichischen vergleichbar ist,
-- 4. den Nachweis über die an der ausländischen Ausbildungseinrichtung besuchten Lehrveranstaltungen, über die abgelegten Prüfungen und über allfällige wissenschaftliche Arbeiten und
-- 5. die Urkunde, die als Nachweis des ordnungsgemäßen Ausbildungsabschlusses ausgestellt wurde und die zur Berufsausübung in dem Staat, in dem sie erworben wurde, berechtigt.
-(3) Die in Abs. 2 angeführten Unterlagen sind im Original oder in beglaubigter Abschrift samt Übersetzung durch einen gerichtlich beeidigten Übersetzer vorzulegen.
-(4) Von der Vorlage einzelner Urkunden gemäß Abs. 2 Z 3 und 4 kann abgesehen werden, wenn innerhalb angemessener Frist vom Antragsteller glaubhaft gemacht wird, daß die Urkunden nicht beigebracht werden können, und die vorgelegten Urkunden für eine Entscheidung ausreichen.
-(5) Für Flüchtlinge gemäß Artikel 1 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, die sich erlaubterweise auf dem Gebiet der Republik Österreich aufhalten oder um die österreichische Staatsbürgerschaft angesucht haben, entfällt die Verpflichtung zur Vorlage des Reisepasses gemäß Abs. 2 Z 1.
-(6) Der Landeshauptmann hat zu prüfen, ob die vom Antragsteller im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfanges und der Ausbildungsinhalte der österreichischen Ausbildung gleichwertig ist. Im Rahmen der Nostrifikation ist eine einschlägige Berufserfahrung zu berücksichtigen, sofern diese fehlende Inhalte abdeckt. Zur Beurteilung der ausländischen Ausbildung ist im Falle des Abs. 4 jedenfalls ein Sachverständigengutachten einzuholen.
-(7) Bei Erfüllung sämtlicher Voraussetzungen gemäß Abs. 2 bis 6 hat der Landeshauptmann die Gleichwertigkeit der ausländischen Ausbildung bescheidmäßig festzustellen.
-(8) Sofern die Gleichwertigkeit nicht zur Gänze vorliegt, ist die Nostrifikation an eine oder beide der folgenden Bedingungen zu knüpfen:
-- 1. erfolgreiche Ablegung einer oder mehrerer kommissioneller Ergänzungsprüfungen,
-- 2. erfolgreiche Absolvierung eines Praktikums oder mehrerer Praktika an einer Schule für Gesundheits- und Krankenpflege.
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR40192844","since":"2018-07-01"} -->
-
-**Ergänzungsausbildung und -prüfung**
-§ 33. (1) Über die Zulassung der Nostrifikanten zur ergänzenden Ausbildung gemäß § 32 Abs. 8 entscheidet die Aufnahmekommission gemäß § 55 Abs. 1.
-(2) Hinsichtlich
-- 1. des Ausschlusses von der Ausbildung,
-- 2. der Durchführung der Prüfungen,
-- 3. der Zusammensetzung der Prüfungskommission,
-- 4. der Wertung der Prüfungsergebnisse und
-- 5. der Voraussetzungen, unter denen Prüfungen wiederholt werden können,
-gelten die Regelungen über die Ausbildung an einer Schule für Gesundheits- und Krankenpflege.
-(3) Die Erfüllung der auferlegten Bedingungen gemäß § 32 Abs. 8 ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen.
-(4) Personen, deren außerhalb Österreichs erworbene Urkunden über eine mit Erfolg abgeschlossene Ausbildung im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege gemäß § 32 Abs. 8 unter Bedingungen bescheidmäßig nostrifiziert wurde, können innerhalb von zwei Jahren ab Erlassung des Nostrifikationsbescheides im Rahmen eines Dienstverhältnisses als Pflegeassistent die erforderliche Ergänzungsausbildung absolvieren. Diese Frist ist nicht verlängerbar.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40150014","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
