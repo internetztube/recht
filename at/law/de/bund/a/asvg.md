@@ -5921,11 +5921,11 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 <!-- {"label":"§ 319a","id":"NOR40211206","since":"2020-01-01"} -->
 
 **Besonderer Pauschbetrag**
-§ 319a. (1) Die Ersatzansprüche im Verhältnis zwischen den Gebietskrankenkassen, Betriebskrankenkassen – ausgenommen die Betriebskrankenkasse der Wiener Verkehrsbetriebe – sowie der Versicherungsanstalt für Eisenbahnen und Bergbau, soweit nicht Abs. 6 anzuwenden ist, zu der Allgemeinen Unfallversicherungsanstalt werden durch die Zahlung eines jährlichen Pauschbetrages abgegolten; zwischen diesen Versicherungsträgern sind die Bestimmungen der §§ 315 bis 319 nicht anzuwenden.
+§ 319a. (1) Die Ersatzansprüche im Verhältnis zwischen der Österreichischen Gesundheitskasse zu der Allgemeinen Unfallversicherungsanstalt werden durch die Zahlung eines jährlichen Pauschbetrages abgegolten; zwischen diesen Versicherungsträgern sind die Bestimmungen der §§ 315 bis 319 nicht anzuwenden.
 (2) Für die Jahre 2018 bis einschließlich 2022 beträgt der jährliche Pauschbetrag 209 Mio. Euro.
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 775/1974)
-(5) Der Pauschbetrag ist monatlich im vorhinein mit einem Zwölftel dem Hauptverband zu überweisen; dieser hat die einlangenden Beträge nach einem Schlüssel unter Berücksichtigung der Zahl der Versicherten und der eingetretenen Arbeitsunfälle bei den im Abs. 1 genannten Krankenversicherungsträgern auf diese aufzuteilen.
-(6) Die Bestimmungen der Abs. 1 und 2 sind auf die Versicherungsanstalt für Eisenbahnen und Bergbau, soweit diese Anstalt sowohl Träger der Krankenversicherung als auch Träger der Unfallversicherung für Personen nach § 28 Z 3 lit. a bis c ist, mit der Maßgabe entsprechend anzuwenden, daß der aus Mitteln der Unfallversicherung für Personen nach § 28 Z 3 lit. a bis c zu leistende jährliche Pauschbetrag für das Kalenderjahr 1975 10,7 Millionen Schilling zu betragen hat. Bei der Festsetzung des Pauschbetrages für die folgenden Kalenderjahre sind die Aufwendungen der von der Versicherungsanstalt durchgeführten Krankenversicherung zu berücksichtigen.
+(5) Der Pauschbetrag ist monatlich im vorhinein mit einem Zwölftel dem Dachverband zu überweisen; dieser hat die einlangenden Beträge nach einem Schlüssel unter Berücksichtigung der Zahl der Versicherten und der eingetretenen Arbeitsunfälle bei den im Abs. 1 genannten Krankenversicherungsträgern auf diese aufzuteilen.
+(Anm.: Abs. 6 aufgehoben durch Art. 1 Z 99, BGBl. I Nr. 100/2018)
 
 ## § 320
 <!-- {"label":"§ 320","id":"NOR12093855","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
@@ -6135,7 +6135,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 <!-- {"label":"§ 339","id":"NOR40211092","since":"2020-01-01"} -->
 
 **Errichtung, Erwerbung oder Erweiterung von Ambulatorien durch die Träger der Krankenversicherung**
-§ 339. (1) Vor der beabsichtigten Errichtung, Erwerbung oder Erweiterung von Ambulatorien (§ 2 Abs. 1 Z. 7 des Bundesgesetzes über Krankenanstalten und Kuranstalten) haben die Träger der Krankenversicherung das Einvernehmen mit der in Betracht kommenden örtlich zuständigen Ärztekammer bzw. der Österreichischen Zahnärztekammer herzustellen. Kommt ein Einvernehmen innerhalb von drei Monaten nach der diesbezüglichen Anzeige des Krankenversicherungsträgers nicht zustande, so ist über Ersuchen des Krankenversicherungsträgers oder der zuständigen gesetzlichen beruflichen Vertretung innerhalb weiterer drei Monate der Versuch zu unternehmen, das Einvernehmen zwischen dem Hauptverband und der Österreichischen Ärztekammer bzw. der Österreichischen Zahnärztekammer herzustellen. Die beiden Fristen verkürzen sich um die Dauer eines Auswahlverfahrens nach § 14 des Primärversorgungsgesetzes (PrimVG), BGBl. I Nr. 131/2017.
+§ 339. (1) Vor der beabsichtigten Errichtung, Erwerbung oder Erweiterung von Ambulatorien (§ 2 Abs. 1 Z 5 KAKuG) haben die Träger der Krankenversicherung das Einvernehmen mit der in Betracht kommenden örtlich zuständigen Ärztekammer bzw. der Österreichischen Zahnärztekammer herzustellen. Kommt ein Einvernehmen innerhalb von drei Monaten nach der diesbezüglichen Anzeige des Krankenversicherungsträgers nicht zustande, so ist über Ersuchen des Krankenversicherungsträgers oder der zuständigen gesetzlichen beruflichen Vertretung innerhalb weiterer drei Monate der Versuch zu unternehmen, das Einvernehmen zwischen dem Dachverband und der Österreichischen Ärztekammer bzw. der Österreichischen Zahnärztekammer herzustellen. Die beiden Fristen verkürzen sich um die Dauer eines Auswahlverfahrens nach § 14 des Primärversorgungsgesetzes (PrimVG), BGBl. I Nr. 131/2017.
 (2) Ein nach Abs. 1 erzieltes Einvernehmen ist schriftlich festzuhalten.
 
 ## § 340
@@ -7306,22 +7306,6 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 **Veröffentlichung von Beschlüssen**
 § 437. Die Beschlüsse des Verwaltungsrates sind im Internet zu veröffentlichen.
 
-## § 438
-<!-- {"label":"§ 438","id":"NOR12093988","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
-
-**Sitzungen**
-§ 438. (1) Die Sitzungen der Verwaltungskörper sind nichtöffentlich. Der leitende Angestellte und seine Stellvertreter sind berechtigt, an den Sitzungen der Verwaltungskörper und ihrer Ausschüsse mit beratender Stimme teilzunehmen. Der Obmann kann die Teilnahme von Bediensteten des Versicherungsträgers verfügen.
-(2) Der ordnungsmäßig einberufene Verwaltungskörper ist bei Anwesenheit eines Vorsitzenden und von mindestens der Hälfte der Versicherungsvertreter beschlußfähig. Der Vorsitzende zählt hiebei auf die erforderliche Mindestzahl von anwesenden Versicherungsvertretern.
-(3) In den Sitzungen der Verwaltungskörper hat auch der Vorsitzende Stimmrecht, bei Stimmengleichheit gibt seine Stimme den Ausschlag, sofern dieses Bundesgesetz nichts anderes bestimmt.
-(4) Verstoßen Beschlüsse eines Verwaltungskörpers gegen eine Rechtsvorschrift oder in einer wichtigen Frage gegen den Grundsatz der Zweckmäßigkeit der Gebarung des Versicherungsträgers, so hat der Obmann oder der Vorsitzende des Verwaltungskörpers ihre Durchführung vorläufig aufzuschieben und unter gleichzeitiger Angabe der Gründe für seine Vorgangsweise die Entscheidung der Aufsichtsbehörde einzuholen.
-
-## § 439
-<!-- {"label":"§ 439","id":"NOR12093989","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
-
-**Teilnahme der Betriebsvertretung an den Sitzungen der Verwaltungskörper der Versicherungsträger**
-§ 439. (1) An den Sitzungen der Generalversammlung, des Vorstandes und der Landesstellenausschüsse und, insoweit Angelegenheiten zur Erörterung stehen, die Belange der Bediensteten berühren, auch an den Sitzungen der Ausschüsse (§ 434 Abs. 1) ist die Betriebsvertretung des Versicherungsträgers mit zwei Vertretern mit beratender Stimme teilnahmeberechtigt.
-(2) Das nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in Betracht kommende Organ der Betriebsvertretung hat dem Obmann des Versicherungsträgers die für die Teilnahme an den Sitzungen der Verwaltungskörper vorgesehenen Vertreter namhaft zu machen. Diese Vertreter sind von jeder Sitzung des Verwaltungskörpers ebenso in Kenntnis zu setzen wie die Mitglieder dieses Verwaltungskörpers; es sind ihnen auch die diesen zur Verfügung gestellten Behelfe (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu übermitteln.
-
 ## § 441
 <!-- {"label":"§ 441","id":"NOR40211008","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
@@ -7403,12 +7387,6 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 
 **Teilnahme der Betriebsvertretungen an den Sitzungen der Verwaltungskörper des Dachverbandes**
 § 441g. Zwei in einer gemeinsamen Sitzung der Vorsitzenden der Betriebsvertretungen aller Versicherungsträger aus ihrer Mitte mit einfacher Mehrheit der gültig abgegebenen Stimmen gewählte Vertreter/innen sind an den Sitzungen der Konferenz und der Hauptversammlung mit beratender Stimme teilnahmeberechtigt. § 436 ist entsprechend anzuwenden.
-
-## § 441h
-<!-- {"label":"§ 441h","id":"NOR40061126","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
-
-**Teilnahme der Betriebsvertretungen an den Sitzungen der Verwaltungskörper des Hauptverbandes**
-§ 441h. Zwei in einer gemeinsamen Sitzung der Vorsitzenden der Betriebsvertretungen aller Versicherungsträger aus ihrer Mitte mit einfacher Mehrheit der gültig abgegebenen Stimmen gewählte VertreterInnen sind an den Sitzungen der Trägerkonferenz und des Verbandsvorstandes mit beratender Stimme teilnahmeberechtigt. § 439 ist entsprechend anzuwenden.
 
 ## § 443
 <!-- {"label":"§ 443","id":"NOR40211169","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
