@@ -545,14 +545,14 @@ Alle nicht in Teil 1 sowie in den Artikeln 1 bis 7 angeführten Gewässer
 Diejenigen Wasserstraßen, für die gemäß Artikel 22 der Revidierten Rheinschifffahrtsakte in der am 6. Oktober 2016 geltenden Fassung ein Schiffsattest auszustellen ist.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40208362","since":"2018-10-07"} -->
+<!-- {"label":"Anl. 2","id":"NOR40218453","since":"2020-01-01","amended_by":"BGBl. II Nr. 301/2019"} -->
 
 **Anlage 2 zu § 2 Abs. 2**
 **Technische Mindestanforderungen für Fahrzeuge der Kategorie 1 (§ 3 Abs. 2 Z 1) auf Gewässern der Zonen 1, 2, 3 und 4 sowie der Zone R**
 (Anm.: Anlage 2 als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40218434","since":"2019-10-12","amended_by":"BGBl. II Nr. 301/2019"} -->
+<!-- {"label":"Anl. 3","id":"NOR40218435","since":"2020-01-01","amended_by":"BGBl. II Nr. 301/2019"} -->
 
 **Anlage 3 zu § 2 Abs. 2**
 **Technische Vorschriften für Fahrzeuge der Kategorie 2 (§ 3 Abs. 2 Z 2) auf Gewässern der Zonen 1, 2, 3 und 4**
@@ -701,7 +701,11 @@ Artikel 10.12, Abs. 2 und 4
 Artikel 10.15, wobei abweichend davon auch die Bestimmungen der EN ISO 10133:2013 angewendet werden können
 Artikel 10.16 Abs. 1 und 2
 **KAPITEL 11**
-**(Ohne Inhalt)**
+**SONDERBESTIMMUNGEN FÜR ELEKTRISCHE SCHIFFSANTRIEBE**
+**Artikel 11.01**
+**Anwendung der Vorschriften des ES-TRIN-Standards**
+Für Fahrzeuge gemäß Artikel 1.02, ausgenommen solche, die in den Geltungsbereich des Artikels 2.01 fallen, gelten folgende Bestimmungen des ES-TRIN-Standards:
+Kapitel 11 vollständig mit Ausnahme von Artikel 11.01 Abs. 1 lit. a.
 **KAPITEL 12**
 **(Ohne Inhalt)**
 **KAPITEL 13**
@@ -716,13 +720,13 @@ Artikel 13.08, wobei abweichend von Abs. 1 mindestens ein Rettungsring vorhanden
 **Ankerausrüstung**
 (1) Fahrzeuge müssen mit für das Fahrzeug und die Gewässer, für die das Fahrzeug zugelassen wird, geigneten Ankern ausgerüstet sein. Die Gesamtmasse P muss mindestens betragen:
 P = k
-/Dokumente/Bundesnormen/NOR40218434/image001.png
+/Dokumente/Bundesnormen/NOR40218435/image001.png
 B
-/Dokumente/Bundesnormen/NOR40218434/image001.png
+/Dokumente/Bundesnormen/NOR40218435/image001.png
 T [kg]
 In dieser Formel bezeichnet
 - k den Koeffizienten, der das Verhältnis von L und B sowie die Art des Fahrzeugs berücksichtigt:
-/Dokumente/Bundesnormen/NOR40218434/image002.png
+/Dokumente/Bundesnormen/NOR40218435/image002.png
 - c die Erfahrungszahl nach folgender Tabelle:
 | Erfahrungszahl c |
 | Fahrzeuge, die für den Einsatz auf Wasserstraßen bestimmt sind | 30 |
@@ -743,9 +747,9 @@ eine oder zwei Ankerketten mit einer Länge [m] von mindestens 4 m und einer Bru
 oder
 eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 40 m und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg;
 (7) Die Mindestbruchkraft R einer Ankerkette ist nach folgender Formel zu berechnen:
-/Dokumente/Bundesnormen/NOR40218434/image003.png
+/Dokumente/Bundesnormen/NOR40218435/image003.png
 In dieser Formel bezeichnet
-P' die theoretische, nach den Abs. 1 bis 3 ermittelte Masse des einzelnen Ankers.
+- P' die theoretische, nach den Abs. 1 bis 3 ermittelte Masse des einzelnen Ankers.
 Die Bruchkraft der Ankerketten ist den in einem Mitgliedstaat geltenden Normen zu entnehmen.
 Werden schwerere Anker gewählt als sich aus den Abs. 1 bis 3 ergibt, ist die Mindestbruchkraft der Ankerkette nach der vorhandenen größeren Masse zu ermitteln.
 (8) Verbindungsteile (Wirbel) zwischen Anker und Kette müssen einer Zugkraft standhalten, die 20 % höher als die Bruchkraft der entsprechenden Kette ist.
@@ -790,7 +794,7 @@ Kapitel 16 vollständig, wenn sich Heiz- Koch- und Kühleinrichtungen, die mit B
 **Artikel 17.01**
 **Anwendung der Vorschriften des ES-TRIN-Standards**
 Für Fahrzeuge gemäß Artikel 1.02, ausgenommen solche, die in den Geltungsbereich des Artikels 2.01 fallen, gelten folgende Bestimmungen des ES-TRIN-Standards:
-Kapitel 17 vollständig, wenn sich Flüssiggasanlagen für Haushaltszwecke an Bord befinden.
+Kapitel 17 vollständig, wenn sich Flüssiggasanlagen für Haushaltszwecke an Bord befinden. Abweichend von Artikel 17.03 Abs. 1 sind auch Behälter mit einer Füllmasse von weniger als 5 kg zulässig.
 **KAPITEL 18**
 **(Ohne Inhalt)**
 **KAPITEL 19**
@@ -866,7 +870,7 @@ Kapitel 23 vollständig
 (Anm.: Anhang 1 ÖNORM Z 1020 als PDF dokumentiert)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40218454","since":"2019-10-12","amended_by":"BGBl. II Nr. 301/2019"} -->
+<!-- {"label":"Anl. 4","id":"NOR40218455","since":"2020-01-01","amended_by":"BGBl. II Nr. 301/2019"} -->
 
 **Anlage 4 zu § 2 Abs. 2**
 **Technische Vorschriften für Sportfahrzeuge auf Gewässern der Zonen 1, 2, 3 und 4**
@@ -901,7 +905,7 @@ Für Sportfahrzeuge, deren Fahrtauglichkeit gemäß Artikel 2.01 Abs. 1 nachgewi
   - aa) Artikel 17.12;
   - bb) Artikel 17.13, wobei die Abnahme nach Inbetriebnahme der Flüssiggasanlage nach Maßgabe der Bestimmungen der Sportboot-Richtlinie erfolgt und der zuständigen Behörde hierüber ein Abnahmebericht vorzulegen ist;
   - cc) Artikel 17.14 mit der Maßgabe, dass die Flüssiggasanlage den Bestimmungen der Sportboot-Richtlinie entsprechen muss;
-  - dd) Kapitel 17 vollständig, wenn die Flüssiggasanlage nach Inverkehrbringen des Fahrzeuges eingebaut wird.
+  - dd) Kapitel 17 vollständig, wenn die Flüssiggasanlage nach Inverkehrbringen des Fahrzeuges eingebaut wird. Abweichend von Artikel 17.03 Abs. 1 sind auch Behälter mit einer Füllmasse von weniger als 5 kg zulässig.
 **Artikel 2.03**
 **Sportfahrzeuge, die nicht über eine CE-Kennzeichnung verfügen**
 Bei Sportfahrzeugen, die nicht über eine CE-Kennzeichnung verfügen, ist bei der Erstüberprüfung die Fahrtauglichkeit anhand der grundlegenden Anforderungen der Sportboot-Richtlinie sowie gegebenenfalls gemäß Artikel 2.02 zu überprüfen. Dies ist vom Verfügungsberechtigten durch ein Gutachten einer anerkannten Klassifikationsgesellschaft oder eines Ziviltechnikers für Schiffstechnik bzw. für Maschinenbau (Schiffstechnik) nachzuweisen.
@@ -967,7 +971,7 @@ Schraubventile und Abdeckkappen sind gegen Verlust zu sichern.
 (3) Das Verhältnis Länge zu Breite muss zwischen 1,5 und 3,0 liegen. Bei Rafts für nicht mehr als drei Personen ist auch ein höherer Wert für das Verhältnis Länge zu Breite zulässig.
 (4) Rafts müssen den notwendigen Auftrieb für die zugelassene Anzahl von Personen und Gepäck aufweisen. Der Auftrieb ergibt sich aus dem Volumen aller miteinander fest verbundenen und wasserbenetzten Auftriebskörper bzw. Luftkammern.
 (5) Die höchstzulässige Nutzlast eines Rafts ist nach folgender Formel zu berechnen:
-/Dokumente/Bundesnormen/NOR40218454/image001.png
+/Dokumente/Bundesnormen/NOR40218455/image001.png
 In dieser Formel bezeichnet
 - N = die höchstzulässige Nutzlast in kg (gesamte Lademasse einschließlich Personen und Ausrüstung);
 - V = das Volumen der aufgeblasenen Auftriebskörper in m3
