@@ -24,10 +24,12 @@ language_status: "official"
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12039005","since":"1997-03-01"} -->
+<!-- {"label":"§ 2","id":"NOR40214652","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Kostenersatz**
-§ 2. Der Bund hat dem Hauptverband der österreichischen Sozialversicherungsträger die Kosten zu ersetzen, die durch die Übermittlung von Daten an die Sicherheitsbehörden nach § 1 entstehen. Dieser Kostenersatz ist von den Bundesministern für Inneres, für Justiz und für Arbeit und Soziales nach Anhörung des Hauptverbandes einvernehmlich festzusetzen; er kann mit einem Pauschalbetrag festgesetzt werden.
+§ 2. Der Bund hat dem Dachverband der Sozialversicherungsträger die Kosten zu ersetzen, die durch die Übermittlung von Daten an die Sicherheitsbehörden nach § 1 entstehen. Dieser Kostenersatz ist von den Bundesministern für Inneres, für Justiz und für Arbeit und Soziales nach Anhörung des Hauptverbandes (Anm. 1) einvernehmlich festzusetzen; er kann mit einem Pauschalbetrag festgesetzt werden.
+(__________________
+Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12039006","since":"1996-12-31"} -->
