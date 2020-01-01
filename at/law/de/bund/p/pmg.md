@@ -396,7 +396,7 @@ Die Schlusszeiten sind in geeigneter Weise kundzumachen.
 (2) Die vom Universaldienstbetreiber verwendeten Postleitzahlen und deren Änderungen sind der Regulierungsbehörde in Papierform und elektronisch verarbeitbarer Form zu übermitteln und von dieser im Internet zu veröffentlichen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40176229","since":"2015-11-27","amended_by":"BGBl. I Nr. 134/2015"} -->
+<!-- {"label":"§ 37","id":"NOR40208876","since":"2020-01-01","amended_by":"BGBl. I Nr. 78/2018"} -->
 
 **5. Abschnitt**
 **Postbehörden, Aufsichtsrecht**
@@ -404,7 +404,7 @@ Die Schlusszeiten sind in geeigneter Weise kundzumachen.
 § 37. (1) Postbehörde ist der Bundesminister für Verkehr, Innovation und Technologie als Oberste Postbehörde.
 (2) Regulierungsbehörde im Sinne dieses Gesetzes und im Sinne der Richtlinie des Europäischen Parlaments und des Rates über gemeinsame Vorschriften für die Entwicklung des Binnenmarktes der Postdienste der Gemeinschaft und die Verbesserung der Dienstequalität ist hinsichtlich der Aufgaben nach § 40 die Post-Control-Kommission, hinsichtlich sämtlicher anderer Aufgaben die Rundfunk und Telekom Regulierungs-GmbH (RTR-GmbH).
 (3) Der örtliche Zuständigkeitsbereich der Obersten Postbehörde und der Regulierungsbehörde umfasst das gesamte Bundesgebiet.
-(4) Zur Durchführung von Verwaltungsverfahren nach diesem Bundesgesetz ist für das gesamte Bundesgebiet das mit § 113 Abs. 2 Z 4 des Telekommunikationsgesetzes 2003, BGBl. I Nr. 70/2003, eingerichtete Fernmeldebüro für Wien, Niederösterreich und Burgenland zuständig. Gegen dessen Bescheide kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
+(4) Zur Durchführung von Verwaltungsverfahren nach diesem Bundesgesetz ist für das gesamte Bundesgebiet das mit § 112 des Telekommunikationsgesetzes 2003, BGBl. I Nr. 70/2003, eingerichtete Fernmeldebüro zuständig. Gegen dessen Bescheide kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40112393","since":"2011-01-01"} -->
