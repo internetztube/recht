@@ -27,11 +27,11 @@ das Allgemeine Sozialversicherungsgesetz, BGBl. Nr. 189/1955, in der jeweils gel
 das Gewerbliche Sozialversicherungsgesetz, BGBl. Nr. 560/1978, in der jeweils geltenden Fassung;
 - 5. „BSVG“
 das Bauern-Sozialversicherungsgesetz, BGBl. Nr. 559/1978, in der jeweils geltenden Fassung;
-- 6. „NVG 1972“
-das Notarversicherungsgesetz 1972, BGBl. Nr. 66/1972, in der jeweils geltenden Fassung;
+- 6. „NVG 2020“
+das Notarversorgungsgesetz, BGBl. I Nr. 100/2018, in der jeweils geltenden Fassung;
 - 7. „Abkommen“ ein von Österreich geschlossenes Abkommen im Bereich der sozialen Sicherheit;
-- 8. „Hauptverband“
-der Hauptverband der österreichischen Sozialversicherungsträger;
+- 8. „Dachverband“
+der Dachverband der Sozialversicherungsträger;
 - 9. „Zugangstelle“
 die Zugangsstelle nach Art. 1 Abs. 2 lit. a der Durchführungsverordnung;
 - 10. „Verbindungsstelle“
@@ -44,7 +44,7 @@ die Verbindungsstelle nach Art. 1 Abs. 2 lit. b der Durchführungsverordnung.
 **Berücksichtigung einer im Ausland ausgeübten selbständigen Erwerbstätigkeit**
 § 2. (1) Führt die Anwendung des Titels II der Verordnung dazu, dass eine Person den österreichischen Rechtsvorschriften unterliegt, die im Gebiet eines anderen Staates, für den die Verordnung gilt, eine selbständige Erwerbstätigkeit ausübt oder deren in Österreich ausgeübte selbständige Erwerbstätigkeit sich auf das Gebiet eines solchen anderen Staates erstreckt, so ist für die Ermittlung der Beitragsgrundlage für diese im Ausland ausgeübte selbständige Erwerbstätigkeit, sofern im Folgenden nichts Anderes bestimmt wird, die jeweilige steuerbehördliche Entscheidung über die Einkünfte aus dieser im Ausland ausgeübten selbständigen Tätigkeit maßgebend. Der in dieser Entscheidung ausgewiesene Betrag gilt
 - a) für die Anwendung des GSVG oder BSVG als für die Bemessung der Einkommensteuer nach den österreichischen Vorschriften über die Einkommensteuer steuerbare Einkünfte;
-- b) für die Anwendung des NVG 1972 als nach den Vorschriften über die Einkommensteuer steuerbare Einkünfte.
+- b) für die Anwendung des NVG 2020 als nach den Vorschriften über die Einkommensteuer steuerbare Einkünfte.
 In Fällen von landwirtschaftlichen Teilflächen eines österreichischen Betriebes, die keine organisatorische Einheit bilden, ist der Bildung des Versicherungswertes nach § 23 Abs. 3 BSVG durch den zuständigen österreichischen Träger der unter Heranziehung der Daten gleichgelagerter Betriebe in Österreich (§§ 29 bis 50 des Bewertungsgesetzes 1955) ermittelte Ertragswert zu Grunde zu legen.
 (2) Wird nach einem Abkommen vorgesehen, dass eine Person, die aufgrund ihrer selbständigen Erwerbstätigkeit den Rechtsvorschriften beider Vertragsstaaten unterliegen würde, nur den Rechtsvorschriften des Vertragsstaates unterliegt, in dem sie sich gewöhnlich aufhält, so ist diese Person bei einer Zuständigkeit Österreichs so zu behandeln, als ob sie ihre gesamte selbständige Erwerbstätigkeit im Gebiet Österreichs ausüben und dort ihre gesamten Einkünfte erzielen würde.
 
@@ -161,7 +161,7 @@ Näheres zu den Abs. 4 und 5 wird insbesondere durch die Krankenordnung entsprec
 <!-- {"label":"§ 8a","id":"NOR40264440","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Abfindung**
-§ 8a. Besteht wegen Nichterfüllung der Wartezeit kein Anspruch auf eine österreichische Pension und werden die österreichischen Versicherungszeiten von einem anderen Staat aufgrund eines Abkommens oder der Verordnung für die Berechnung der Leistung nach dessen Rechtsvorschriften übernommen, besteht kein Anspruch auf Abfindung nach § 269 Abs. 1 Z 1 ASVG, § 148a Abs. 1 Z 1 GSVG, § 139a Abs. 1 Z 1 BSVG oder § 59 NVG.
+§ 8a. Besteht wegen Nichterfüllung der Wartezeit kein Anspruch auf eine österreichische Pension und werden die österreichischen Versicherungszeiten von einem anderen Staat aufgrund eines Abkommens oder der Verordnung für die Berechnung der Leistung nach dessen Rechtsvorschriften übernommen, besteht kein Anspruch auf Abfindung nach § 269 Abs. 1 Z 1 ASVG, § 148a Abs. 1 Z 1 GSVG, § 139a Abs. 1 Z 1 BSVG oder § 66 NVG 2020.
 
 ## § 8b
 <!-- {"label":"§ 8b","id":"NOR40134498","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
