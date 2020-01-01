@@ -33,21 +33,21 @@ language_status: "official"
 (4) Die Berichte nach Abs. 3 haben im Fall der Erstattung von Vorschlägen nach Abs. 1 Z 3 bis 5 auch Vorschläge zu deren Umsetzung zu enthalten oder alternativ darzulegen, durch welche Maßnahmen die Bundesregierung die Aufrechterhaltung der langfristigen Finanzierbarkeit (Nachhaltigkeit) des öffentlichen Pensionssystems gewährleisten will, und zwar bis längstens 30. Juni des dem Berichtsjahr nach Abs. 3 folgenden Jahres.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40215953","since":"2019-07-01","amended_by":"BGBl. I Nr. 67/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40216748","since":"2020-01-01","amended_by":"BGBl. I Nr. 67/2019"} -->
 
 **Zusammensetzung**
 § 3. (1) Der Alterssicherungskommission gehören an:
-- 1. als stimmberechtigte Mitglieder
+- 1. als Mitglieder mit vollem Stimmrecht
   - a) je ein Experte/eine Expertin der Bundesarbeitskammer und der Wirtschaftskammer Österreich;
   - b) zwei Experten/Expertinnen des Österreichischen Gewerkschaftsbundes;
   - c) ein Experte/eine Expertin der Industriellenvereinigung;
   - d) ein Experte/eine Expertin der Präsidentenkonferenz der Landwirtschaftskammern Österreichs;
   - e) je zwei Experten/Expertinnen des Österreichischen Seniorenrates und der Bundesjugendvertretung;
   - f) je ein Experte/eine Expertin des Bundesministeriums für öffentlichen Dienst und Sport, des Bundesministeriums für Finanzen, des Bundesministeriums für Digitalisierung und Wirtschaftsstandort sowie des Bundesministeriums für Arbeit, Soziales, Gesundheit und Konsumentenschutz;
-(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 67/2019)
+(Anm.: Z 2 aufgehoben duch BGBl. I Nr. 67/2019)
 - 3. als Mitglieder ohne Stimmrecht
 (Anm.: lit. a aufgehoben durch BGBl. I Nr. 67/2019)
-  - b) je ein Experte/eine Expertin der Pensionsversicherungsanstalt und der Versicherungsanstalt öffentlich Bediensteter;
+  - b) je ein Experte/eine Expertin der Pensionsversicherungsanstalt und der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau;
   - c) je ein Experte/eine Expertin des Österreichischen Instituts für Wirtschaftsforschung und des Instituts für Höhere Studien;
   - d) zwei Experten/Expertinnen auf dem Gebiet der Wirtschafts- und Sozialwissenschaften oder des Arbeits- und Sozialrechts, tunlich mit internationaler akademischer Lehrbefugnis.
 (2) Für jedes Mitglied ist gleichzeitig ein/e StellvertreterIn zu bestellen.
@@ -101,15 +101,15 @@ language_status: "official"
 § 9. Die Amtsdauer der Alterssicherungskommission beträgt jeweils fünf Jahre. Nach Ablauf der Amtsdauer hat die alte Kommission die Geschäfte so lange weiterzuführen, bis die neue Kommission zusammentritt. Die Zeit der Weiterführung der Geschäfte durch die alte Kommission wird auf die fünfjährige Amtsdauer der neuen Kommission angerechnet.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40215955","since":"2019-07-01","amended_by":"BGBl. I Nr. 67/2019"} -->
+<!-- {"label":"§ 10","id":"NOR40216186","since":"2020-01-01","amended_by":"BGBl. I Nr. 67/2019"} -->
 
 **Büros**
 § 10. (1) Die Bürogeschäfte der Alterssicherungskommission sind zu führen:
 - 1. bezüglich der gesetzlichen Pensionsversicherung vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz;
 - 2. bezüglich der Pensionen der Beamten und Beamtinnen des Bundes, der Länder und der Gemeinden vom Bundesministerium für Finanzen.
-(2) Die Behörden des Bundes, die gesetzlichen beruflichen Vertretungen der Versicherten und der Dienstgeber, die Träger der Unfall- und der Pensionsversicherung sowie der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, den Büros auf Verlangen alle ihnen zur Verfügung stehenden Unterlagen vorzulegen und Daten zu übermitteln, die zur Erfüllung der Aufgaben der Alterssicherungskommission erforderlich sind.
+(2) Die Behörden des Bundes, die gesetzlichen beruflichen Vertretungen der Versicherten und der Dienstgeber, die Träger der Unfall- und der Pensionsversicherung sowie der Dachverband der Sozialversicherungsträger sind verpflichtet, den Büros auf Verlangen alle ihnen zur Verfügung stehenden Unterlagen vorzulegen und Daten zu übermitteln, die zur Erfüllung der Aufgaben der Alterssicherungskommission erforderlich sind.
 (3) Die beiden Büros haben sich bezüglich der ihrer Tätigkeit zugrunde zu legenden wissenschaftlichen Prognosen abzustimmen und die von ihnen erstellten Gutachtens- und Berichtsentwürfe bis spätestens 1. November eines jeden Jahres wechselseitig auszutauschen.
-(4) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz hat die von den Büros erstellten Unterlagen der Alterssicherungskommission zu übermitteln; dafür bedarf es des Einvernehmens mit dem Bundesminister für öffentlichen Dienst und Sport sowie dem Bundesministerium für Finanzen.
+(4) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz hat die von den Büros erstellten Unterlagen der Alterssicherungskommission zu übermitteln; dafür bedarf es des Einvernehmens mit dem Bundesministerium für öffentlichen Dienst und Sport dem Bundesministerium für Finanzen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40215956","since":"2019-07-01","amended_by":"BGBl. I Nr. 67/2019"} -->
