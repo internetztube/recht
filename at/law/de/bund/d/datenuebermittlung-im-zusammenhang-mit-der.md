@@ -13,9 +13,9 @@ language_status: "official"
 # Datenübermittlung im Zusammenhang mit der gemeinsamen Prüfung lohnabhängiger Abgaben und Beiträge
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40220470","since":"2019-12-28","amended_by":"BGBl. II Nr. 438/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40220473","since":"2020-01-01","amended_by":"BGBl. II Nr. 438/2019"} -->
 
-§ 1. (1) Die Übermittlung jener Daten, die eine wesentliche Voraussetzung zur Wahrnehmung der Aufgaben im Zusammenhang mit der Kommunalsteuerprüfung darstellen, welche gemäß § 14 Abs. 1 Kommunalsteuergesetz von den für die Lohnsteuerprüfung zuständigen Finanzämtern (§ 81 EStG 1988) und von den für die Sozialversicherungsprüfung zuständigen Krankenversicherungsträgern (§ 41a Abs. 1 und 2 ASVG) durchzuführen ist, erfolgt im Weg des Verfahrens FinanzOnline (FinanzOnline-Verordnung - FOnV 2002).
+§ 1. (1) Die Übermittlung jener Daten, die eine wesentliche Voraussetzung zur Wahrnehmung der Aufgaben im Zusammenhang mit der Kommunalsteuerprüfung darstellen, erfolgt im Weg des Verfahrens FinanzOnline (FinanzOnline-Verordnung – FOnV 2006, BGBl. II Nr. 97/2006 in der geltenden Fassung).
 (2) Teilnehmer im Sinne des § 2 FOnV 2006 sind alle im Bundesgebiet gelegenen Gemeinden.
 (3) Die Anmeldung zur automationsunterstützten Datenübermittlung hat nach § 18 § 3 FOnV 2006, jedoch ausschließlich persönlich, zu erfolgen.
 
