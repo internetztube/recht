@@ -46,13 +46,13 @@ language_status: "official"
 (3) Der Familienzeitbonus gebührt auf Antrag, frühestens ab dem Tag der Geburt des Kindes, bei Adoptiv- und Pflegekindern gebührt der Bonus frühestens ab dem Tag, an dem das Kind in Pflege genommen wird. Der Antrag muss, bei sonstigem Anspruchsverlust, spätestens binnen 91 Tagen ab dem Tag der Geburt des Kindes gestellt werden. Bei der Antragstellung ist die Anspruchsdauer verbindlich festzulegen, diese kann ausschließlich 28, 29, 30 oder 31 Kalendertage betragen und kann später nicht geändert werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40202053","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40215128","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zuständigkeit und Krankenversicherung**
 § 4. (1) In Angelegenheiten des Familienzeitbonus ist jener gesetzliche Krankenversicherungsträger zuständig, dessen Zuständigkeit sich aus Abs. 2 für die Durchführung der Krankenversicherung ergibt.
-(2) Die Bezieher des Familienzeitbonus sind in der gesetzlichen Krankenversicherung teilversichert, sofern nicht eine Leistungszugehörigkeit zu einer Krankenfürsorgeeinrichtung im Sinne des § 2 Abs. 1 Z 2 B-KUVG besteht. Zur Durchführung der Krankenversicherung ist jener gesetzliche Krankenversicherungsträger zuständig, bei dem der Vater am letzten Tag vor Beginn des Leistungsanspruches versichert ist oder zuletzt versichert war, ansonsten die Gebietskrankenkasse, bei der der Antrag gestellt wurde. Bei mehreren möglichen zuständigen Krankenversicherungsträgern ist jener zuständig, bei dem der Antrag zuerst gestellt wird.
-(3) Die Krankenversicherungsträger sowie die Niederösterreichische Gebietskrankenkasse in ihrer Funktion als Kompetenzzentrum und Verbindungsstelle (Abs. 4) haben die ihnen nach diesem Bundesgesetz übertragenen Aufgaben im übertragenen Wirkungsbereich nach den Weisungen des Bundeskanzlers zu vollziehen.
-(4) Für die finanzielle Abwicklung und die Koordinierung der Krankenversicherungsträger in Angelegenheiten der Leistung nach diesem Bundesgesetz wird die Niederösterreichische Gebietskrankenkasse als Kompetenzzentrum und als Verbindungsstelle für Vaterschaftsleistungen im Sinne der Verordnung (EG) Nr. 987/2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit, ABl. Nr. L 284 vom 30.10.2009 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 1368/2014, ABl. Nr. L 366 vom 20.12.2014 S. 15, eingerichtet. Der Niederösterreichischen Gebietskrankenkasse obliegt auch die Auszahlung des Familienzeitbonus. Die Durchführung des Verfahrens obliegt dem nach Abs. 1 zuständigen Krankenversicherungsträger.
+(2) Die Bezieher des Familienzeitbonus sind in der gesetzlichen Krankenversicherung teilversichert, sofern nicht eine Leistungszugehörigkeit zu einer Krankenfürsorgeeinrichtung im Sinne des § 2 Abs. 1 Z 2 B-KUVG besteht. Zur Durchführung der Krankenversicherung ist jener gesetzliche Krankenversicherungsträger zuständig, bei dem der Vater am letzten Tag vor Beginn des Leistungsanspruches versichert ist oder zuletzt versichert war, ansonsten die Österreichische Gesundheitskasse, bei der der Antrag gestellt wurde. Bei mehreren möglichen zuständigen Krankenversicherungsträgern ist jener zuständig, bei dem der Antrag zuerst gestellt wird.
+(3) Die Krankenversicherungsträger sowie die Österreichische Gesundheitskasse in ihrer Funktion als Kompetenzzentrum und Verbindungsstelle (Abs. 4) haben die ihnen nach diesem Bundesgesetz übertragenen Aufgaben im übertragenen Wirkungsbereich nach den Weisungen des Bundeskanzlers zu vollziehen.
+(4) Für die finanzielle Abwicklung und die Koordinierung der Krankenversicherungsträger in Angelegenheiten der Leistung nach diesem Bundesgesetz wird die Österreichische Gesundheitskasse als Kompetenzzentrum und als Verbindungsstelle für Vaterschaftsleistungen im Sinne der Verordnung (EG) Nr. 987/2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit, ABl. Nr. L 284 vom 30.10.2009 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 1368/2014, ABl. Nr. L 366 vom 20.12.2014 S. 15, eingerichtet. Der Österreichischen Gesundheitskasse obliegt auch die Auszahlung des Familienzeitbonus. Die Durchführung des Verfahrens obliegt dem nach Abs. 1 zuständigen Krankenversicherungsträger.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40184774","since":"2017-03-01"} -->
@@ -86,7 +86,7 @@ language_status: "official"
 § 8. Die §§ 24e letzter Satz, 25a, 27 Abs. 4, 29, 32, 34, 36 Abs. 1, 3 und 4, 37 bis 39, 41, 43 Abs. 2, 44 und 45 KBGG sind sinngemäß anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40202055","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40215129","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verarbeitung von personenbezogenen Daten**
 § 9. (1) Die für die Wahrnehmung der nach diesem Bundesgesetz übertragenen Aufgaben erforderlichen personenbezogenen Daten werden in der Kinderbetreuungsgeld-Datenbank verarbeitet.
@@ -103,7 +103,7 @@ language_status: "official"
 - 10. Bankverbindung und Kontonummer;
 - 11. Vertreter, Zahlungsempfänger sowie die Art und Dauer der Vollmacht;
 - 12. Zahlungsbeträge.
-(3) Die Niederösterreichische Gebietskrankenkasse in ihrer Funktion als Kompetenzzentrum (§ 4 Abs. 4) hat dem Bundeskanzler Daten zur automatisierten Besorgung der Statistik zu übermitteln.
+(3) Die Österreichische Gesundheitskasse in ihrer Funktion als Kompetenzzentrum (§ 4 Abs. 4) hat dem Bundeskanzler Daten zur automatisierten Besorgung der Statistik zu übermitteln.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40184779","since":"2017-03-01"} -->
