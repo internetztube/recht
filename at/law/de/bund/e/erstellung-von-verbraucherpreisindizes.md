@@ -125,7 +125,7 @@ soweit sie eine Tätigkeit gemäß Abteilung 94 der ÖNACE 2008 ausüben.
 - 3. In den Erhebungsunterlagen für kommunale Dienstleistungen bei Gemeinden und für Erhebungen, die nicht bei örtlichen Einheiten durchgeführt werden, eine Liste von Waren und Dienstleistungen und deren detaillierte Merkmalsbeschreibungen sowie die zuletzt (Vormonat) festgestellten Preise und Produktmerkmale.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40217108","since":"2019-12-01","amended_by":"BGBl. II Nr. 240/2019"} -->
+<!-- {"label":"§ 7","id":"NOR40217117","since":"2020-01-01","amended_by":"BGBl. II Nr. 240/2019"} -->
 
 **Erhebungsregionen**
 § 7. (1) Erhebungsregionen sind die Bundeshauptstadt, die Landeshauptstädte und die Städte Amstetten, Baden, Dornbirn, Feldkirch, Kapfenberg, Krems, Steyr, Villach, Wels, Wolfsberg und Wiener Neustadt.
@@ -225,30 +225,29 @@ kostenlos in aktualisierter und detaillierter Form elektronisch zur Verfügung z
 (3) § 4 Abs. 6 und § 10 Z 2 in der Fassung BGBl. II Nr. 240/2019 gelten mit der Maßgabe, dass die Bundesanstalt ihren Verpflichtungen unmittelbar nach Kundmachung der Verordnung in der Fassung BGBl. II Nr. 240/2019 nachkommt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40042655","since":"2003-08-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40217114","since":"2020-01-01","amended_by":"BGBl. II Nr. 240/2019"} -->
 
 **Anlage I**
 | Stadt | Prozentanteil |
-| Graz | 12,1 |
-| Linz | 12,6 |
-| Wien | 16,2 |
-| Innsbruck | 7,5 |
-| Klagenfurt | 7,5 |
-| Salzburg | 7,6 |
-| Kapfenberg | 3,1 |
-| St. Pölten | 3,2 |
-| Steyr | 3,5 |
-| Villach | 3,5 |
-| Wels | 3,5 |
-| Wiener Neustadt | 3,1 |
-| Amstetten | 2,1 |
-| Baden | 1,8 |
-| Bregenz | 2,2 |
-| Dornbirn | 2,3 |
-| Eisenstadt | 1,9 |
-| Feldkirch | 2,2 |
-| Krems/Donau | 2,1 |
-| Wolfsberg | 2,1 |
+| Amstetten | 2,150 |
+| Bregenz | 2,253 |
+| Dornbirn | 2,355 |
+| Eisenstadt | 1,946 |
+| Graz | 12,365 |
+| Innsbruck | 7,667 |
+| Kapfenberg | 3,174 |
+| Klagenfurt | 7,667 |
+| Krems/Donau | 2,150 |
+| Linz | 12,877 |
+| Saalbach-Hinterglemm | 1,938 |
+| Salzburg | 7,770 |
+| St. Pölten | 3,276 |
+| Schladming | 1,938 |
+| Steyr | 3,583 |
+| Villach | 3,583 |
+| Wels | 3,583 |
+| Wien | 16,551 |
+| Wiener Neustadt | 3,174 |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40217120","since":"2019-12-01","amended_by":"BGBl. II Nr. 240/2019"} -->
