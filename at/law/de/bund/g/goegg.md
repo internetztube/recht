@@ -130,11 +130,11 @@ Hinsichtlich dieser personenbezogenen Daten sind die Rechte der Betroffenen gem�
 - 3. direkt personenbezogene Daten der Spenderinnen und Spender ausschließlich zum Abschluss einer einheitlichen Spenderversicherung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40150336","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40210574","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Tochtergesellschaften**
 § 5. (1) Die Gesellschaft hat zur Erbringung von Dienstleistungen für andere öffentliche oder private Auftraggeber/Auftraggeberinnen eine Tochtergesellschaft zu gründen. Bezieht die Tochtergesellschaft in Erfüllung solcher Aufträge Leistungen der Gesellschaft, so hat sie diese der Gesellschaft nach marktüblichen Preisen abzugelten.
-(1a) Weiters hat die Gesellschaft zur Umsetzung ihrer Aufgaben im Rahmen der Zielsteuerung-Gesundheit gemäß des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 81/2013 in der jeweils geltenden Fassung, insbesondere Monitoring (Berichtswesen) und Qualitätsarbeit eine eigene Tochtergesellschaft zu gründen, an der der Bund, vertreten durch die Gesundheit Österreich GmbH, die Länder und die gesetzliche Krankenversicherung, vertreten durch den Hauptverband der österreichischen Sozialversicherungsträger, zu gleichen Teilen (je ein Drittel) zu beteiligen sind. Der Geschäftsführer der Gesundheit Österreich GmbH führt die Geschäfte der Tochtergesellschaft. Bezieht die Tochtergesellschaft in Erfüllung solcher Aufträge Leistungen der Gesellschaft, so ist der entstehende Aufwand der Gesellschaft nach Maßgabe einer abzuschließenden vertraglichen Regelung kostendeckend zu vergüten.
+(1a) Weiters hat die Gesellschaft zur Umsetzung ihrer Aufgaben im Rahmen der Zielsteuerung-Gesundheit gemäß des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 81/2013 in der jeweils geltenden Fassung, insbesondere Monitoring (Berichtswesen) und Qualitätsarbeit eine eigene Tochtergesellschaft zu gründen, an der der Bund, vertreten durch die Gesundheit Österreich GmbH, die Länder und die gesetzliche Krankenversicherung, vertreten durch den Dachverband der Sozialversicherungsträger, zu gleichen Teilen (je ein Drittel) zu beteiligen sind. Der Geschäftsführer der Gesundheit Österreich GmbH führt die Geschäfte der Tochtergesellschaft. Bezieht die Tochtergesellschaft in Erfüllung solcher Aufträge Leistungen der Gesellschaft, so ist der entstehende Aufwand der Gesellschaft nach Maßgabe einer abzuschließenden vertraglichen Regelung kostendeckend zu vergüten.
 (2) Aufträge, welche die Tochtergesellschaft im Rahmen ihrer Tätigkeit gemäß Abs. 1 durchführt, sind entsprechend der Auftragserteilung umzusetzen und dürfen durch den Gesellschafter nicht verändert werden. § 2 Abs. 5 ist anzuwenden.
 
 ## § 6
@@ -169,14 +169,14 @@ Hinsichtlich dieser personenbezogenen Daten sind die Rechte der Betroffenen gem�
 (3) Der/Die Geschäftsführer/Geschäftsführerin hat innerhalb von drei Monaten ab Bestellung den Entwurf einer Geschäftsordnung vorzulegen, der der Genehmigung der Generalversammlung bedarf. Jede Änderung bedarf der Genehmigung der Generalversammlung.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40080796","since":"2006-08-01"} -->
+<!-- {"label":"§ 9","id":"NOR40210575","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Institutsversammlung**
 § 9. (1) Die Institutsversammlung besteht aus höchstens 27 Mitgliedern und setzt sich wie folgt zusammen:
 - 1. neun Vertreter/Vertreterinnen des Bundes, wobei jedenfalls ein Mitglied vom/von der Bundesminister/Bundesministerin für soziale Sicherheit, Generationen und Konsumentenschutz, vom/von der Bundesminister/Bundesministerin für Finanzen und vom/von der Bundesminister/Bundesministerin für Bildung, Wissenschaft und Kultur zu nominieren ist,
 - 2. neun Vertreter/Vertreterinnen der Bundesländer,
-- 3. neun vom Hauptverband der österreichischen Sozialversicherungsträger zu nominierende Mitglieder.
-(2) Den Vorsitz in der Institutsversammlung führt der/die Bundesminister/Bundesministerin für Gesundheit und Frauen. Die Institutsversammlung hat aus ihrer Mitte zwei Stellvertreter/Stellvertreterinnen mit einfacher Mehrheit, mindestens jedoch mit zehn Stimmen, zu wählen, wobei je einer/eine aus der Mitte der Vertreter/Vertreterinnen der Bundesländer und einer/eine aus der Mitte der vom Hauptverband der österreichischen Sozialversicherungsträger zu nominierenden Mitglieder zu wählen ist.
+- 3. neun vom Dachverband der Sozialversicherungsträger zu nominierende Mitglieder.
+(2) Den Vorsitz in der Institutsversammlung führt der/die Bundesminister/Bundesministerin für Gesundheit und Frauen. Die Institutsversammlung hat aus ihrer Mitte zwei Stellvertreter/Stellvertreterinnen mit einfacher Mehrheit, mindestens jedoch mit zehn Stimmen, zu wählen, wobei je einer/eine aus der Mitte der Vertreter/Vertreterinnen der Bundesländer und einer/eine aus der Mitte der vom Dachverband der Sozialversicherungsträger zu nominierenden Mitglieder zu wählen ist.
 (3) Die Institutsversammlung ist von seinem/seiner Vorsitzenden mindestens zweimal im Jahr einzuberufen, ferner wenn es mindestens zwölf Mitglieder der Institutsversammlung verlangen. Die Institutsversammlung ist bei Anwesenheit von mindestens der Hälfte der Mitglieder beschlussfähig. Die Institutsversammlung fasst ihre Beschlüsse mit einfacher Mehrheit. Bei Stimmengleichheit gibt die Stimme des/der Vorsitzenden den Ausschlag.
 (4) Die Mitglieder der Institutsversammlung üben ihre Tätigkeit ehrenamtlich aus.
 
@@ -194,7 +194,7 @@ Hinsichtlich dieser personenbezogenen Daten sind die Rechte der Betroffenen gem�
 - 7. Anhörung bei der Bestellung des/der Geschäftsführers/Geschäftsführerin gemäß § 8.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40080798","since":"2006-08-01"} -->
+<!-- {"label":"§ 11","id":"NOR40210576","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Kuratorium**
 § 11. (1) Das Kuratorium besteht aus 13 Mitgliedern und setzt sich wie folgt zusammen:
@@ -204,7 +204,7 @@ Hinsichtlich dieser personenbezogenen Daten sind die Rechte der Betroffenen gem�
 - 4. einem vom Österreichischen Städtebund bestellten Mitglied,
 - 5. einem von der Österreichischen Ärztekammer bestellten Mitglied,
 - 6. einem von der Österreichischen Apothekerkammer bestellten Mitglied,
-- 7. einem vom Hauptverband der österreichischen Sozialversicherungsträger bestellten Mitglied und
+- 7. einem vom Dachverband der Sozialversicherungsträger bestellten Mitglied und
 - 8. einem vom Verband der österreichischen Versicherungsunternehmer bestellten Mitglied und
 - 9. zwei vom Österreichischen Seniorenrat bestellte Mitglieder.
 (2) Die Mitglieder des Kuratoriums üben ihre Tätigkeit ehrenamtlich aus.
@@ -299,7 +299,7 @@ zur Verfügung. Auf Anfrage werden – soweit öffentlich zugänglich – auch I
 (5) Die Durchführung der angeführten Dienste obliegt der Gesellschaft als Trägerin von Privatrechten. Die Gesellschaft übernimmt keine Haftung für die Vollständigkeit oder dauernde Verfügbarkeit der Inhalte.
 
 ## § 15c
-<!-- {"label":"§ 15c","id":"NOR40203900","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 15c","id":"NOR40210577","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Mitwirkung bei der Evaluierung und Qualitätssicherung des Österreichischen Brustkrebs-Früherkennungsprogrammes**
 § 15c. (1) Die Gesellschaft ist berechtigt, im Rahmen der Mitwirkung an der Evaluierung und Qualitätssicherung des Österreichischen Brustkrebs-Früherkennungsprogrammes folgende Datenarten zu verarbeiten und zu übermitteln:
@@ -310,8 +310,8 @@ zur Verfügung. Auf Anfrage werden – soweit öffentlich zugänglich – auch I
 - 5. technische, klinische, organisatorische, zeitliche und ereignisbezogene Daten zur Früherkennung und
 - 6. verschlüsseltes bereichsspezifisches Personenkennzeichen AS.
 (2) Die Bundesministerin/Der Bundesminister für Gesundheit hat durch Verordnung die notwendigen spezifischen Datensätze, die konkreten Verarbeitungszwecke und die dem jeweiligen Verarbeitungszweck entsprechenden Zugriffsberechtigungen festzulegen.
-(3) Die Träger von Krankenanstalten und in Betracht kommende Angehörige gesetzlich geregelter Gesundheitsberufe sind ermächtigt, der Gesundheit Österreich GmbH die Daten gemäß Abs. 1 für Zwecke der Evaluierung und Qualitätssicherung des Österreichischen Brustkrebs-Früherkennungsprogrammes verschlüsselt über das e-card System im Wege der beim Hauptverband der österreichischen Sozialversicherungsträger eingerichteten Pseudonymisierungsstelle (gemäß § 31 Abs. 4 Z 10 ASVG) zur Verfügung zu stellen. Dies gilt auch für Daten, die seit Beginn des Betriebes des Österreichischen Brustkrebs-Früherkennungsprogrammes mit 1. Jänner 2014 dokumentiert worden sind.
-(4) Die beim Hauptverband der österreichischen Sozialversicherungsträger eingerichtete Pseudonymisierungsstelle hat die Sozialversicherungsnummer unumkehrbar zu pseudonymisieren sowie diese, die übrigen Daten und das verschlüsselte bereichsspezifische Personenkennzeichen AS der Gesundheit Österreich GmbH zur Verfügung zu stellen. Darüber hinaus dürfen weder der Hauptverband der österreichischen Sozialversicherungsträger noch die bei ihm eingerichtete Pseudonymisierungsstelle diese Daten speichern oder verarbeiten.
+(3) Die Träger von Krankenanstalten und in Betracht kommende Angehörige gesetzlich geregelter Gesundheitsberufe sind ermächtigt, der Gesundheit Österreich GmbH die Daten gemäß Abs. 1 für Zwecke der Evaluierung und Qualitätssicherung des Österreichischen Brustkrebs-Früherkennungsprogrammes verschlüsselt über das e-card System im Wege der beim Dachverband der Sozialversicherungsträger eingerichteten Pseudonymisierungsstelle (gemäß § 31 Abs. 4 Z 10 ASVG) zur Verfügung zu stellen. Dies gilt auch für Daten, die seit Beginn des Betriebes des Österreichischen Brustkrebs-Früherkennungsprogrammes mit 1. Jänner 2014 dokumentiert worden sind.
+(4) Die beim Dachverband der Sozialversicherungsträger eingerichtete Pseudonymisierungsstelle hat die Sozialversicherungsnummer unumkehrbar zu pseudonymisieren sowie diese, die übrigen Daten und das verschlüsselte bereichsspezifische Personenkennzeichen AS der Gesundheit Österreich GmbH zur Verfügung zu stellen. Darüber hinaus dürfen weder der Dachverband der Sozialversicherungsträger noch die bei ihm eingerichtete Pseudonymisierungsstelle diese Daten speichern oder verarbeiten.
 (5) Die zum Zweck der Pseudonymisierung gemäß Art. 4 Z 5 DSGVO getrennt aufbewahrten und besonders gesicherten zusätzlichen Daten sind zu löschen, sobald sie für die Zwecke nach Abs. 1 nicht mehr erforderlich sind. Die Gesundheit Österreich GmbH ist berechtigt, zum Zweck der Evaluierung und Qualitätssicherung des Österreichischen Brustkrebs-Früherkennungsprogrammes bei der Bundesanstalt „Statistik Österreich“ mit dem bereichsspezifischen Personenkennzeichen AS pseudnonymisierte Daten zum Todeszeitpunkt und zur Todesursache sowie über die ICD 10 Codierung bei Krebserkrankten und Informationen zum Tumorstadium anzufordern, deren Daten sie verarbeitet. Die Übermittlung dieser Informationen durch die Bundesanstalt „Statistik Österreich“ ist nur dann zulässig, wenn die dafür erforderlichen Statistiken einen Abgleichen mit dem bereichsspezifischen Personenkennzeichen AS ermöglichen.
 (6) Zum Zweck der medizinischen Evaluierung (Erstellung von Feedbackberichten) ist die Gesundheit Österreich GmbH ermächtigt, der in der Sozialversicherung eingerichteten bundesweiten Koordinierungsstelle des Österreichischen Brustkrebs-Früherkennungsprogrammes Daten gemäß Abs. 1 Z 1 bis Z 5 zur Verfügung zu stellen.
 (7) Die Bestimmungen des § 15a Abs. 7 bis 9 und 11 bis 13 sind anzuwenden.
