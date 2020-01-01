@@ -902,7 +902,7 @@ Die Probebetriebe sind im Rahmen angemeldeter Brennverfahren vorzunehmen.
 (3) Der Antrag auf Durchführung eines Probebetriebes ist spätestens mit der Abfindungsanmeldung bei dem Zollamt, in dessen Bereich die Herstellung des Alkohols erfolgen soll, schriftlich einzubringen. Beim Probebetrieb ist Alkohol aus einer hinreichenden Menge des alkoholbildenden Stoffes von durchschnittlicher Beschaffenheit herzustellen. Das Zollamt hat für einen alkoholbildenden Stoff einen besonderen Ausbeutesatz oder eine besondere Formel für die Ermittlung der Brenndauer festzusetzen, wenn die bei einem Probebetrieb festgestellte Alkoholausbeute von der in der Verordnung festgesetzten um mehr als 20% abweicht oder die festgestellte Brenndauer, die nach der Verordnung vorgesehene, übersteigt. Die mit der Durchführung des Probebetriebs gemäß Abs. 1 Z 1 im Zusammenhang stehenden Kosten hat der Abfindungsberechtigte zu tragen. Das Ergebnis des Probebetriebs gilt für die weitere Verarbeitung alkoholbildender Stoffe einer Ernte.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40115120","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 70","id":"NOR40218893","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Hausbrand**
 § 70. (1) Von dem Alkohol, der im Rahmen eines land- und forstwirtschaftlichen Betriebes in einem Jahr unter Abfindung hergestellt wird, sind als Hausbrand für den abfindungsberechtigten Landwirt (Abs. 2), der am Sitz des land- und forstwirtschaftlichen Betriebes den Wohnsitz hat, der den Mittelpunkt seiner Lebensinteressen darstellt 15 l A, und für jeden Haushaltsangehörigen (Abs. 3), der zu Beginn des Kalenderjahres das 19. Lebensjahr vollendet hat,
@@ -913,7 +913,7 @@ bestimmt.
 (3) Haushaltsangehörige sind,
 - 1. andere Angehörige als Ehegatten oder eingetragene Partner, die die Voraussetzungen für Dienstnehmer erfüllen oder für deren Rechnung der land- und forstwirtschaftliche Betrieb auch geführt wird,
 - 2. Dienstnehmer, die ohne Unterbrechung mindestens sechs Monate im land- und forstwirtschaftlichen Betrieb hauptberuflich beschäftigt sind,
-- 3. Personen, denen der Abfindungsberechtigte auf Grund eines land- und forstwirtschaftlichen Ausgedingevertrages freie Verköstigung zu leisten hat,
+- 3. Personen, denen der Abfindungsberechtigte auf Grund eines land- und forstwirtschaftlichen Übergabsvertrages ein höchstpersönliches Wohnungsgebrauchsrecht eingeräumt hat,
 wenn sie mit dem Abfindungsberechtigten am Sitz des land- und forstwirtschaftlichen Betriebes im gemeinsamen Haushalt leben und nicht zur Herstellung von Alkohol unter Abfindung zugelassen sind.
 
 ## § 71
@@ -1081,10 +1081,10 @@ ersichtlich sind. § 71 Abs. 3 gilt sinngemäß.
 § 83. Der Inhaber eines Freischeins oder ein registrierter Empfänger hat auf Verlangen des Zollamts, in dessen Bereich der Betrieb gelegen ist, für einen bestimmten Zeitraum aus den zu führenden Aufzeichnungen die Alkoholmengen rechnerisch zu ermitteln, die in dem Betrieb in Erzeugnissen aufgenommen, verwendet und aus dem Betrieb weggebracht wurden. § 81 Abs. 1 gilt sinngemäß.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40014352","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 84","id":"NOR40218894","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Überwachungspflichtige Geräte**
-§ 84. Wer ein zugelassenes einfaches Brenngerät oder eine zur Herstellung von Alkohol geeignete amtlich gesicherte Vorrichtung zu anderen Zwecken als zum Herstellen von Alkohol verwenden will, hat dem Zollamt den Beginn und das voraussichtliche Ende der Benützung mindestens eine Woche im Voraus, gerechnet vom Eintritt des anzuzeigenden Ereignisses, schriftlich anzuzeigen.
+§ 84. Wer ein zugelassenes einfaches Brenngerät oder eine zur Herstellung von Alkohol geeignete amtlich gesicherte Vorrichtung zu anderen Zwecken als zum Herstellen von Alkohol verwenden will, hat dem Zollamt den Beginn und das voraussichtliche Ende der Benützung im Voraus schriftlich anzuzeigen.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40030663","since":"2002-07-01","amended_by":"BGBl. I Nr. 84/2002"} -->
