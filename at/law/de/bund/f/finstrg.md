@@ -558,6 +558,13 @@ und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 (2) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit Geldstrafe bis zu 25 000 Euro zu bestrafen. Die fahrlässige Übermittlung unrichtiger Daten ist nach dieser Bestimmung nicht strafbar.
 (3) § 29 ist nicht anzuwenden.
 
+## Art. 1 § 49d
+<!-- {"label":"Art. 1 § 49d","id":"NOR40218700","since":"2020-01-01","amended_by":"BGBl. I Nr. 91/2019"} -->
+
+§ 49d. (1) Einer Finanzordnungswidrigkeit macht sich schuldig, wer vorsätzlich die Pflicht zur Führung, Aufbewahrung oder Übermittlung von Aufzeichnungen nach § 18 Abs. 11 oder 12 Umsatzsteuergesetz 1994 verletzt.
+Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50 000 Euro geahndet.
+(2) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit Geldstrafe bis zu 25 000 Euro zu bestrafen.
+
 ## Art. 1 § 50
 <!-- {"label":"Art. 1 § 50","id":"NOR40093325","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
