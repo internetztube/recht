@@ -100,6 +100,14 @@ Die Zusammenfassung von synthetischem Wasserstoff/Methan aus nuklearen Quellen m
 § 8. (1) Anlagen- und erzeugungsspezifische Stammdaten sind zum Zwecke der Generierung von Nachweisen an die Regulierungsbehörde durch den Anlagenbetreiber zu übermitteln. Auch eine indirekte Übermittlung durch die Datenbank des Bilanzgruppenkoordinators oder sonstige durch den Anlagenbetreiber beauftragte Dritte ist zulässig.
 (2) Dem Wirtschaftsprüfer oder dem gerichtlich zertifizierten Sachverständigen, der die Dokumentation gemäß § 130 Abs. 6 GWG 2011 überprüft, ist zum Zwecke der Nachvollziehbarkeit der entwerteten Nachweise Einblick in die Konten der jeweiligen Versorger in der Registerdatenbank der Regulierungsbehörde zu gewähren.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR40217372","since":"2020-01-01"} -->
+
+**Ausstellung, Übertragung und Entwertung von Nachweisen**
+§ 9. (1) Auf Verlangen des Anlagenbetreibers hat der Bilanzgruppenkoordinator, im Namen der Netzbetreiber, an deren Netze Betreiber von Anlagen der Erdgasförderung oder Gaserzeugung angeschlossen sind, der Regulierungsbehörde Daten über die aus diesen Anlagen in das Netz eingespeisten Gasmengen monatlich zu melden. Dies erfolgt durch Eingabe in der automationsunterstützten Datenbank der Regulierungsbehörde. Die Ausstellung, Übertragung und Entwertung von Nachweisen hat mittels der automationsunterstützten Datenverarbeitung durch die Regulierungsbehörde zu erfolgen.
+(2) Der Bilanzgruppenkoordinator im Auftrag der Netzbetreiber, an deren Netze Endkunden angeschlossen sind, hat für den jeweiligen Versorger die von dessen Endkunden aus dem öffentlichen Netz entnommenen Gasmengen an die automationsunterstützte Datenbank der Regulierungsbehörde zu übermitteln.
+(3) Die Versorger haben ihre Systeme soweit umzustellen, dass für eine Kennzeichnung von Gas gegenüber dem Endverbraucher ausschließlich die Nachweisdatenbank der Regulierungsbehörde und daraus generierte Nachweise genutzt werden.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40217373","since":"2020-01-01","amended_by":"BGBl. II Nr. 47/2022"} -->
 
