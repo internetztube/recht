@@ -39,14 +39,6 @@ Zu den Angelegenheiten des Gewerbes im Sinne des Artikels 10 Absatz 1 Z 8 des Bu
 **(Zu Artikel 10 Absatz 1 Z 9 und Artikel 11 Absatz 1 Z 6 B-VG)**
 Durch Artikel 10 Absatz 1 Z 6 und Artikel 11 Absatz 1 Z 6 des Bundes-Verfassungsgesetzes in der Fassung dieses Bundesverfassungsgesetzes wird die Verfassungsbestimmung des § 1 des Handelskammergesetzes, BGBl. Nr. 182/1946, in der Fassung des Bundesgesetzes BGBl. Nr. 183/1954 nicht berührt.
 
-## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12007802","since":"1975-01-01"} -->
-
-**Artikel V**
-**(Zu Artikel 10 Absatz 1 Z 11 B-VG)**
-(1) Die im § 1 Absätze 1 und 2 des Bundesverfassungsgesetzes vom 2. Juni 1948, BGBl. Nr. 139, betreffend die Zuständigkeit des Bundes auf dem Gebiete des Arbeiterrechtes sowie des Arbeiter- und Angestelltenschutzes und der Berufsvertretung festgelegte Zuständigkeit des Bundes in Gesetzgebung und Vollziehung für Angelegenheiten der beruflichen Vertretung der dort genannten Dienstnehmer bleibt unberührt.
-(2) Der Kompetenztatbestand „Kammern für Arbeiter und Angestellte, mit Ausnahme solcher auf land- und forstwirtschaftlichem Gebiet“ umfaßt auch die in den Verfassungsbestimmungen des § 5 Absatz 1 lit. d und e des Arbeiterkammergesetzes, BGBl. Nr. 105/1954, bezeichneten Dienstnehmer mit Ausnahme der in der Verfassungsbestimmung des § 5 Absatz 2 lit. a dieses Bundesgesetzes genannten Dienstnehmer.
-
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12007804","since":"1975-01-01"} -->
 
