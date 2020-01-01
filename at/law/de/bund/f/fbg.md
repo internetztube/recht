@@ -226,11 +226,11 @@ bei eingetragenen Personengesellschaften außerdem:
 (5) Sonstige gesetzliche Zustellungsanordnungen bleiben unberührt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40192667","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
+<!-- {"label":"§ 22","id":"NOR40220731","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Benachrichtigungen**
 § 22. (1) Von allen Eintragungen ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zu benachrichtigen. Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit im Einvernehmen mit dem Bundesminister für Finanzen anzuordnen, daß diese Benachrichtigungen auf elektronischem Wege erfolgen; er kann hiebei zur Vereinfachung von Verwaltungsabläufen bestimmen, auf welche Daten die Benachrichtigungspflicht beschränkt wird und an welche Organisationseinheiten diese Daten zu übermitteln sind.
-(2) Die Sozialversicherungsanstalt der gewerblichen Wirtschaft ist zu benachrichtigen:
+(2) Die Sozialversicherungsanstalt der Selbständigen ist zu benachrichtigen:
 - 1. Bei einer eingetragenen Personengesellschaft, in der zumindest eine natürliche Person unbeschränkt haftender Gesellschafter ist bzw. wird,
   - a) von der Eintragung oder Löschung einer solchen natürlichen Person als unbeschränkt haftender Gesellschafter, unter Anführung des Tages, an dem die Anmeldung bei Gericht eingelangt ist;
   - b) von Änderungen der Firma, der Rechtsform, des Sitzes oder der Geschäftsanschrift der Gesellschaft.
