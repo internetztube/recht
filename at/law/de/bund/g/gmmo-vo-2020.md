@@ -1,0 +1,49 @@
+---
+title: "Gas-Marktmodell-Verordnung 2020"
+short: "GMMO-VO 2020"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 425/2019"
+source_id: "20010887"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Gas-Marktmodell-Verordnung 2020
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40220333","since":"2020-01-01"} -->
+
+**3. Abschnitt**
+**Gesonderte Regelungen zum Netzzugang für Speicherunternehmen, Produzenten und Erzeuger von erneuerbaren Gasen**
+**Gesonderte Regelungen zum Netzzugang für Speicherunternehmen**
+§ 14. (1) Speicherunternehmen vereinbaren einmal jährlich für das jeweils folgende Kalenderjahr mit dem Netzbetreiber, an dessen Netz die Speicheranlage angeschlossen ist (oder angeschlossen werden soll), die für die Ein- und Ausspeicherung maximal erforderliche Kapazität. Die Netzbetreiber sind verpflichtet, die zuletzt gebuchte feste Kapazität bzw. Standardkapazität für das Folgejahr dauerhaft vorzuhalten. Kommen Speicherunternehmen der Aufforderung der Netzbetreiber zur Kapazitätsbuchung nicht innerhalb der von den Netzbetreibern gesetzten angemessenen Frist nach, ist die zuletzt gebuchte Kapazität des jeweiligen Speicherunternehmens für das Folgejahr zugrunde zu legen. Eine Reduktion von mehr als zehn Prozent der jährlichen Buchung von fester Kapazität bzw. Standardkapazität gegenüber der zwischen dem Speicherunternehmen und dem Netzbetreiber für das betroffene Jahr vereinbarten festen Kapazität bzw. Standardkapazität ist nur in jenem Umfang möglich, in dem diese feste Kapazität bzw. Standardkapazität im Marktgebiet wirtschaftlich gleichwertig vermarktet werden kann. Die Reduktion der jährlichen Buchung von unterbrechbarer Kapazität gegenüber der zwischen dem Speicherunternehmen und dem Netzbetreiber für das betroffene Jahr vereinbarten unterbrechbaren Kapazität ist nicht durch die Bedingung einer wirtschaftlich gleichwertigen Vermarktung im Marktgebiet limitiert. Bei ausschließlich von einem einzelnen Speicherunternehmen initiiertem Kapazitätserweiterungsprojekt ist eine Reduktion der jährlichen Buchung nur nach Maßgabe des Kapazitätserweiterungsvertrags möglich. Eine Erhöhung der jährlichen Buchung gegenüber der bisher erforderlichen Kapazität ist im Wege des Netzzugangsantrags gemäß § 11 möglich. Kapazitätserhöhungen von bestehenden Buchungen für die Dauer von mindestens einem Monat bis zu zwei Jahren erhöhen nicht die Berechnungsgrundlage für die maximal mögliche jährliche Reduktion der Buchung, sind jedoch von den Netzbetreibern dementsprechend nicht dauerhaft vorzuhalten.
+(2) Abweichend von Abs. 1 können Speicherunternehmen mit dem Netzbetreiber, an dessen Netz die Speicheranlage angeschlossen ist (oder angeschlossen werden soll), die für die Ein- und Ausspeicherung maximal erforderliche Kapazität für eine Mindestdauer von jeweils 15 Jahren vereinbaren. Die Verpflichtung zur Vorhaltung der gebuchten festen Kapazität bzw. Standardkapazität endet mit Ablauf der Vertragsdauer, wenn nicht bis drei Jahre vor Ablauf eine Vereinbarung über die danach vorzuhaltende feste Kapazität bzw. Standardkapazität getroffen wird. Eine Reduktion der Buchung gegenüber der für die Vertragsdauer vereinbarten festen Kapazität bzw. Standardkapazität ist nur in jenem Umfang möglich, in dem diese feste Kapazität bzw. Standardkapazität im Marktgebiet wirtschaftlich gleichwertig vermarktet werden kann. Bei ausschließlich von einem einzelnen Speicherunternehmen initiierten Kapazitätserweiterungsprojekt ist eine Reduktion der Buchung nur nach Maßgabe des Kapazitätserweiterungsvertrags möglich. Eine Erhöhung der Buchung gegenüber der vorgehaltenen Kapazität ist im Wege des Netzzugangsantrags für die Vertragsdauer der vorgehaltenen Kapazität gemäß § 11 möglich. Kapazitätserhöhungen von bestehenden Buchungen für die Dauer von mindestens einem Monat bis zu zwei Jahren erhöhen nicht die Berechnungsgrundlage für die maximal mögliche jährliche Reduktion der Buchung, sind jedoch von den Netzbetreibern dementsprechend nicht dauerhaft vorzuhalten.
+(3) Die Bestimmungen gemäß §§ 11 und 12 gelten sinngemäß auch für Speicherunternehmen, deren Speicheranlagen an ein Fernleitungsnetz angeschlossen sind.
+(4) MVGM und Speicherunternehmen, deren Speicheranlagen an ein Verteilernetz angeschlossen sind, haben die für die operative Abwicklung notwendigen Rechte und Pflichten in Verträgen zu vereinbaren.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40220372","since":"2020-01-01"} -->
+
+**Netzbilanzierung**
+§ 26. (Anm.: Abs. 1, 3 bis 5 und 7 bis 12 treten mit 1.10.2021, 6 Uhr, in Kraft)
+(Abs. 2 tritt mit 1.1.2024, 6 Uhr, in Kraft)
+(6) Die Ausübung der Tätigkeit eines Bilanzgruppenverantwortlichen für Bilanzgruppen gemäß Abs. 5, für besondere Bilanzgruppen des MVGM zur Abwicklung von Maßnahmenplänen gemäß § 25 GWG 2011, Notaushilfslieferungen und sonstige betriebliche Transportabwicklungen und für die besondere Bilanzgruppe der Bilanzierungsstelle bedarf keiner Genehmigung gemäß § 93 GWG 2011. Diese sind der Regulierungsbehörde jedoch vorab anzuzeigen. Mit der Einrichtung einer besonderen Bilanzgruppe haben Netzbetreiber einen Vertrag mit der Bilanzierungsstelle abzuschließen, in dem die Rechte und Pflichten im Zusammenhang mit den jeweiligen Aufgaben der Vertragsparteien geregelt werden. Bilden mehrere Netzbetreiber gemeinsam eine besondere Bilanzgruppe, so hat der Bilanzgruppenverantwortliche dem MVGM zu melden, welche Netzbetreiber an dieser beteiligt sind.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40220365","since":"2020-01-01"} -->
+
+**7. Teil**
+**Schlussbestimmungen**
+**Übergangsbestimmungen**
+§ 46. (1) Das erste und zweite Clearing von Bilanzgruppen und besonderen Bilanzgruppen für Zeiträume vor dem Inkrafttreten dieser Verordnung hat nach der bis dahin gültigen Systematik der Gas-Marktmodell-Verordnung 2012 (GMMO-VO 2012), BGBl. II Nr. 171/2012, zu erfolgen. Die involvierten Marktteilnehmer haben dazu die bestehenden Prozesse und Systeme für diesen Zeitraum aufrechtzuerhalten.
+(2) Die zum 1. Oktober 2021 vorliegende Über- oder Unterdeckung aus der Ausgleichsenergieabrechnung gemäß § 87 Abs. 5 GWG 2011 sind auf das jeweilige Umlagekonto gemäß § 25 Abs. 2 bzw. § 41 Abs. 6 zu übertragen.
+(3) Dem MVGM sind sämtliche historischen Daten und Informationen bis zum 30. September 2021, die ab dem zur Erfüllung der Aufgaben gemäß § 19, § 20, § 37 und § 45 sowie zur Bereitstellung historischer Daten und Informationen des Clearings je Bilanzgruppe auf der Online-Plattform erforderlich sind, rechtzeitig zur Verfügung zu stellen.
+(4) Alle Marktteilnehmer gemäß § 32 sind im Rahmen ihres Wirkungsbereiches zur wechselseitigen Hilfeleistung sowie zur Weitergabe der von einem anderen Marktteilnehmer benötigten Informationen, welche für die Wahrnehmung seiner in dieser Verordnung festgelegten Pflichten erforderlich sind, verpflichtet.
+(5) Aus Gründen der Einfachheit und Zweckmäßigkeit ist die Bilanzierungsstelle binnen eines Monats nach rechtskräftiger Bestellung gemäß § 170a Abs. 1 GWG 2011 berechtigt, in Abstimmung mit dem MVGM die Einrichtung des Systems der Bereitstellung und datenbankmäßigen Verwaltung von Allokationsdaten gemäß § 32 wie folgt, in Abweichung zu den Bestimmungen des § 32, zu veranlassen:
+- 1. die Übermittlung der Allokationsdaten gemäß § 32 Abs. 5 Z 1 und Z 4, Abs. 6 Z 1, Abs. 7 Z 1, Abs. 8 und Abs. 9 Z 5 bis Z 10 erfolgt nur an den MVGM;
+- 2. die Übermittlung der Allokationsdaten gemäß § 32 Abs. 10 Z 3 und Z 7 durch den MVGM an die Bilanzierungsstelle entfällt;
+- 3. die Übermittlung der für die Informationsbereitstellung gemäß § 33 und § 34 benötigten, aggregierten Allokationsdaten und Mengensalden je Bilanzgruppe durch die Bilanzierungsstelle an den MVGM gemäß § 32 Abs. 11 Z 2 entfällt;
+- 4. der MVGM gewährleistet der Bilanzierungsstelle einen unmittelbaren Direktzugriff auf sämtliche Allokationsdaten gemäß § 32 und daraus durch den MVGM ermittelten Mengensalden der Bilanzgruppen, welche von der Bilanzierungsstelle unmittelbar für das erste und zweite Clearing von Bilanzgruppen gemäß § 24, die Netzbilanzierung gemäß § 26 sowie das Risikomanagement gemäß § 24 Abs. 5 herangezogen werden. MVGM und Bilanzierungsstelle haben zur Sicherstellung eines effizienten Echtzeit-Zugriffs der Bilanzierungsstelle auf diese Daten entsprechend zu kooperieren. Die Verantwortung für die korrekte Darstellung der gemäß § 32 erhaltenen Allokationsdaten, die Korrektheit der auf Basis dieser Daten ermittelten Mengensalden sowie die Datensicherheit liegt beim MVGM.
+Diese Einrichtung ist im Zuge einer nachgelagerten Detaillierung der Informationsflüsse sowie der damit verbundenen Rechte und Pflichten für Marktteilnehmer im Rahmen der Sonstigen Marktregeln gemäß § 22 E-ControlG sowie, soweit gesetzlich vorgesehen, in auf diesen Bestimmungen basierenden Allgemeinen Bedingungen der Marktteilnehmer näher auszugestalten. Der MVGM hat bei dieser Einrichtung die Bilanzierungsstelle nach Kräften zu unterstützen.
