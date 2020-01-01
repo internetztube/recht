@@ -13,9 +13,9 @@ language_status: "official"
 # Meldung der Dauer des Präsenz- oder Ausbildungsdienstes
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12115757","since":"1998-07-30"} -->
+<!-- {"label":"§ 1","id":"NOR40223458","since":"2020-01-01","amended_by":"BGBl. II Nr. 228/2020"} -->
 
-§ 1. Das Bundesministerium für Landesverteidigung hat auf automationsunterstütztem Wege nach Maßgabe der technischen Möglichkeiten in Abstimmung mit dem Hauptverband der österreichischen Sozialversicherungsträger diesem folgende Daten betreffend die im § 8 Abs. 1 Z 1 lit. c ASVG genannten Personen zu übermitteln:
+§ 1. Das Bundesministerium für Landesverteidigung hat auf automationsunterstütztem Wege nach Maßgabe der technischen Möglichkeiten in Abstimmung mit dem Dachverband der Sozialversicherungsträger diesem folgende Daten betreffend die im § 8 Abs. 1 Z 1 lit. c ASVG genannten Personen zu übermitteln:
 - 1. die Vor- und Familiennamen, den Wohnsitz, soweit dieser im Inland liegt unter Angabe des Bundeslandes, sowie das Geburtsdatum,
 - 2. die Versicherungsnummer gemäß § 31 Abs. 4 Z 1 ASVG, sofern sie dem Bundesministerium für Landesverteidigung bekannt ist,
 - 3. die Art sowie den Beginn und das (voraussichtliche) Ende des Präsenz- oder Ausbildungsdienstes und
