@@ -676,14 +676,6 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 **Sprachliche Gleichbehandlung**
 § 45. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
-## § 46
-<!-- {"label":"§ 46","id":"NOR40203525","since":"2018-06-15"} -->
-
-**Übergangsbestimmungen**
-§ 46. Bis zum Ablauf des 31. Dezember 2019 kann die Anwendung der Sorgfaltspflichten gemäß § 6 Abs. 1, 2 und 3 in den in § 5 Z 1, 2 und 5 genannten Fällen in Bezug auf elektronisches Geld (E-Geld im Sinne von § 1 Abs. 1 E-Geldgesetz 2010) unterbleiben, sofern
-- 1. im Falle eines nicht wieder aufladbaren Datenträgers der darauf gespeicherte Betrag nicht mehr als 250 Euro oder bei Zahlungsvorgängen innerhalb Österreichs nicht mehr als 500 Euro beträgt;
-- 2. im Falle eines wieder aufladbaren Datenträgers sich der in einem Kalenderjahr insgesamt abgewickelte Betrag auf nicht mehr als 2 500 Euro beläuft, außer wenn ein Betrag von 1 000 Euro oder mehr in demselben Kalenderjahr auf Antrag des E-Geld-Inhabers gemäß §§ 18 und 19 E-Geldgesetz 2010 erstattet wird.
-
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40189708","since":"2017-01-01"} -->
 
