@@ -13,7 +13,7 @@ language_status: "official"
 # Verbrechensopfergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40149726","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40218026","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Kreis der Anspruchsberechtigten**
 § 1. (1) Anspruch auf Hilfe haben österreichische Staatsbürger, wenn mit Wahrscheinlichkeit anzunehmen ist, dass sie
@@ -88,24 +88,24 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 § 3a. Zum Ersatz des Verdienst- und Unterhaltsentganges gebührt eine einkommensabhängige Zusatzleistung in dem Ausmaß, als die Ersatzleistung und das Einkommen im Sinne des § 292 ASVG die Höhe des jeweiligen dem Familienstand des Antragstellers entsprechenden aktuellen Richtsatzes gemäß § 293 ASVG nicht erreicht, sofern kein Anspruch auf eine Ausgleichszulage besteht. Bei der Ermittlung des Einkommens aus Land- und Forstwirtschaft gilt als Stichtag bei Opfern der auf die Antragstellung auf Ersatz des Verdienstentganges folgende Monatserste, bei Hinterbliebenen der dem Todestag des Opfers folgende Monatserste. Die Sachbezugswerte sind auch dann heranzuziehen, wenn Ausfertigungen der maßgeblichen Einheitswertbescheide nicht mehr verfügbar sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40170136","since":"2015-07-01","amended_by":"BGBl. I Nr. 57/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40210624","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Heilfürsorge**
 § 4. (1) Hilfe nach § 2 Z. 2 ist nur für Körperverletzungen und Gesundheitsschädigungen im Sinne des § 1 Abs. 1 zu leisten. Opfer, die infolge einer Handlung im Sinne des § 1 Abs. 1 eine zumutbare Beschäftigung, die den krankenversicherungsrechtlichen Schutz gewährleistet, nicht mehr ausüben können, sowie Hinterbliebene (§ 1 Abs. 4) erhalten Heilfürsorge bei jeder Gesundheitsstörung.
 (2) Die Hilfe nach § 2 Z. 2 hat,
 - 1. wenn das Opfer oder der Hinterbliebene einer gesetzlichen Krankenversicherung unterliegt, freiwillig krankenversichert ist oder ein Anspruch auf Leistungen der Krankenversicherung besteht, der zuständige Träger der Krankenversicherung,
-- 2. sonst die örtlich zuständige Gebietskrankenkasse zu erbringen. Die im § 2 Z. 2 angeführten Leistungen gebühren in dem Umfang, in dem sie einem bei der örtlich zuständigen Gebietskrankenkasse Pflichtversicherten auf Grund des Gesetzes und der Satzung zustehen.
+- 2. sonst die Österreichische Gesundheitskasse zu erbringen. Die im § 2 Z. 2 angeführten Leistungen gebühren in dem Umfang, in dem sie einem bei der Österreichischen Gesundheitskasse Pflichtversicherten auf Grund des Gesetzes und der Satzung zustehen.
 Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungsmäßige Kostenbeteiligungen einschließlich Rezeptgebühren sind nach diesem Bundesgesetz zu übernehmen.
 (2a) Eine Übernahme von Kosten nach Abs. 2 letzter Satz ist bis zu einem Rechnungsbetrag von 100 Euro pro Antragsteller in voller Höhe möglich, sofern der ursächliche Zusammenhang mit der Schädigung glaubhaft ist.
-(3) Der Bund ersetzt einem im Abs. 2 Z. 2 genannten Träger der Krankenversicherung die entstandenen Kosten, einem im Abs. 2 Z. 1 genannten Träger der Krankenversicherung die Kosten, die über den ihnen erwachsenden Kosten liegen, hätten sie die Leistungen auf Grund eines anderen Bundesgesetzes und der Satzung zu erbringen gehabt. Ferner ersetzt der Bund den Trägern der Krankenversicherung einen entsprechenden Anteil an den Verwaltungskosten.
+(3) Der Bund ersetzt dem im Abs. 2 Z 2 genannten Träger der Krankenversicherung die entstandenen Kosten, einem im Abs. 2 Z. 1 genannten Träger der Krankenversicherung die Kosten, die über den ihnen erwachsenden Kosten liegen, hätten sie die Leistungen auf Grund eines anderen Bundesgesetzes und der Satzung zu erbringen gehabt. Ferner ersetzt der Bund den Trägern der Krankenversicherung einen entsprechenden Anteil an den Verwaltungskosten.
 (4) Haben Opfer oder Hinterbliebene die Kosten der Heilfürsorge selbst getragen, so sind ihnen diese Kosten in der Höhe zu ersetzen, die dem Bund erwachsen wären, wenn die Heilfürsorge durch den Träger der Krankenversicherung auf Grund dieses Bundesgesetzes erbracht worden wäre.
 (5) Erbringt der Träger der Krankenversicherung auf Grund der Satzung dem Opfer oder dem Hinterbliebenen einen Kostenzuschuß für psychotherapeutische Krankenbehandlung infolge einer Handlung im Sinne des § 1 Abs. 1, so sind die Kosten für die vom Träger der Krankenversicherung bewilligte Anzahl der Sitzungen, die das Opfer oder der Hinterbliebene selbst zu tragen hat, bis zur Höhe des dreifachen Betrages des Kostenzuschusses des Trägers der Krankenversicherung zu übernehmen. Sobald feststeht, dass der Träger der Krankenversicherung einen Kostenzuschuss erbringt, kann vom Bundesamt für Soziales und Behindertenwesen auch eine Direktabrechnung der Kosten mit dem Psychotherapeuten unter Bevorschussung des Kostenzuschusses des Trägers der Krankenversicherung vorgenommen werden, in diesem Fall ist der geleistete Kostenzuschuss vom Bundesamt für Soziales und Behindertenwesen zu vereinnahmen. Eine Kostenübernahme bis zum angeführten Höchstausmaß erfolgt auch, sofern der Träger der Krankenversicherung Kosten im Rahmen der Wahlarzthilfe erstattet.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40170137","since":"2015-07-01","amended_by":"BGBl. I Nr. 57/2015"} -->
+<!-- {"label":"§ 4a","id":"NOR40210625","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Kostenübernahme bei Krisenintervention durch klinische Psychologen und Gesundheitspsychologen sowie Psychotherapeuten**
-§ 4a. Die Kosten einer Krisenintervention (klinisch-psychologische und gesundheitspsychologische Behandlung durch klinische Psychologen und Gesundheitspsychologen und Behandlung durch Psychotherapeuten) in Notfällen, die Opfer oder Hinterbliebene infolge einer Handlung nach § 1 Abs. 1 zu tragen haben, sind pro Sitzung bis zur Höhe des vierfachen Betrages des Kostenzuschusses nach § 4 Abs. 5 des örtlich zuständigen Trägers der Krankenversicherung zu übernehmen. Eine Kostenübernahme gebührt für höchstens zehn Sitzungen.
+§ 4a. Die Kosten einer Krisenintervention (klinisch-psychologische und gesundheitspsychologische Behandlung durch klinische Psychologen und Gesundheitspsychologen und Behandlung durch Psychotherapeuten) in Notfällen, die Opfer oder Hinterbliebene infolge einer Handlung nach § 1 Abs. 1 zu tragen haben, sind pro Sitzung bis zur Höhe des vierfachen Betrages des Kostenzuschusses nach § 4 Abs. 5 des zuständigen Trägers der Krankenversicherung zu übernehmen. Eine Kostenübernahme gebührt für höchstens zehn Sitzungen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40149764","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
@@ -145,14 +145,14 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 § 7. Hatte eine Handlung im Sinne des § 1 Abs. 1 den Tod eines Menschen zur Folge, dann sind die Kosten der Bestattung demjenigen, der sie bestritten hat, bis zur Höhe des Betrages von 3 300 Euro zu ersetzen. Dieser Betrag ist ab 1. Jänner 2014 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Der vervielfachte Betrag ist auf einen Betrag von vollen 10 Cent zu runden; hiebei ist ein Betrag unter 5 Cent zu vernachlässigen und ein Betrag von 5 Cent an auf 10 Cent zu ergänzen. Auf diesen Betrag sind einmalige Leistungen, die aus Anlass des Todes aus Mitteln der Sozialversicherung oder sonstigen öffentlichen Mitteln gewährt werden, anzurechnen.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40149737","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"§ 7a","id":"NOR40210626","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Vorläufige Verfügungen**
-§ 7a. (1) Im Falle eines nachgewiesenen dringenden Bedarfes kann das Bundesamt für Soziales und Behindertenwesen Antragstellern noch vor Abschluss des Ermittlungsverfahrens Vorschüsse auf die nach diesem Bundesgesetz zu gewährenden Geldleistungen gewähren, wenn wahrscheinlich ist, dass der angemeldete Anspruch begründet ist. Unter gleichen Voraussetzungen können Opfer, die nicht als Versicherte einem Träger der Krankenversicherung angehören, der Gebietskrankenkasse ihres Wohnsitzes zur Durchführung der Heilfürsorge vorläufig zugewiesen werden.
+§ 7a. (1) Im Falle eines nachgewiesenen dringenden Bedarfes kann das Bundesamt für Soziales und Behindertenwesen Antragstellern noch vor Abschluss des Ermittlungsverfahrens Vorschüsse auf die nach diesem Bundesgesetz zu gewährenden Geldleistungen gewähren, wenn wahrscheinlich ist, dass der angemeldete Anspruch begründet ist. Unter gleichen Voraussetzungen können Opfer, die nicht als Versicherte einem Träger der Krankenversicherung angehören, der Österreichischen Gesundheitskasse zur Durchführung der Heilfürsorge vorläufig zugewiesen werden.
 (2) Die nach Abs. 1 gewährten Vorschüsse sind im Falle der Anerkennung des Anspruches auf die gebührenden Leistungen anzurechnen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40149738","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40218027","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Ausschlußbestimmungen**
 § 8. (1) Von den Hilfeleistungen sind Opfer ausgeschlossen, wenn sie
@@ -218,7 +218,7 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 § 9e. Reisekosten, die einem Hilfeleistungsempfänger (Hilfeleistungswerber) dadurch erwachsen, daß er einer Vorladung durch eine zur Durchführung dieses Bundesgesetzes berufene Stelle Folge leistet oder die ihm nach § 5 Abs. 4 entstehen, sind nach Maßgabe des § 49 des Kriegsopferversorgungsgesetzes 1957 zu ersetzen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40149744","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40218028","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Beginn und Ende der Hilfeleistungen, Rückersatz und Ruhen**
 § 10. (1) Leistungen nach § 2 dürfen nur von dem Monat an erbracht werden, in dem die Voraussetzungen hiefür erfüllt sind, sofern der Antrag binnen zwei Jahren nach der Körperverletzung oder Gesundheitsschädigung (§ 1 Abs. 1) bzw. nach dem Tod des Opfers (§ 1 Abs. 4) gestellt wird. Wird ein Antrag erst nach Ablauf dieser Frist gestellt, so sind die Leistungen nach § 2 Z 1, 2, 3 bis 7 und 9 mit Beginn des auf den Antrag folgenden Monates zu erbringen. Bei erstmaliger Zuerkennung von Ersatz des Verdienst- und Unterhaltsentganges ist von Amts wegen auch darüber zu entscheiden, ob und in welcher Höhe eine einkommensabhängige Zusatzleistung zu gewähren ist. Anträge auf Leistungen gemäß § 4 Abs. 5 unterliegen keiner Frist.
