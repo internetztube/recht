@@ -20,9 +20,12 @@ language_status: "official"
 (3) Die Beihilfe für die Träger des öffentlichen Fürsorgewesens ergibt sich weiters aus einem Ausgleich für die Kürzung der Beihilfe bei Kranken- oder Kuranstalten auf Grund von Leistungen an den Träger des öffentlichen Fürsorgewesens, sofern der Kürzungsbetrag dem Träger des öffentlichen Fürsorgewesens in der über diese Leistung gelegten Rechnung bekanntgegeben wird.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40190529","since":"2017-01-01","amended_by":"BGBl. I Nr. 17/2017"} -->
+<!-- {"label":"§ 1a","id":"NOR40210519","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 1a. Zusätzlich zur Beihilfe nach § 1 ist dem Ausgleichsfonds der Gebietskrankenkassen eine pauschalierte Beihilfe in der Höhe von 122 Millionen Euro pro Jahr zu gewähren. Ab dem Folgejahr der erstmaligen Gewährung richtet sich die Höhe dieser pauschalierten Beihilfe nach dem mit der Aufwertungszahl für dieses Kalenderjahr nach § 108 Abs. 2 ASVG vervielfachten Vorjahreswert.
+§ 1a. Zusätzlich zur Beihilfe nach § 1 ist eine pauschalierte Beihilfe
+- 1. der Österreichischen Gesundheitskasse in der Höhe von 100 Millionen Euro pro Jahr;
+- 2. der Sozialversicherungsanstalt der Selbständigen in der Höhe von 30 Millionen Euro pro Jahr, zuzurechnen dem Rechenkreis der bäuerlichen Sozialversicherung,
+zu gewähren. Der Betrag ist monatlich bis zum 25. des Folgemonates vom Bundesminister für Finanzen an die in den Z 1 und 2 genannten Versicherungsträger zu überweisen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40205396","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
