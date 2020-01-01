@@ -2845,7 +2845,7 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 | Entlohnungsgruppe h3 |
 | Verwendungsgruppe A 6 | Entlohnungsgruppe h4 |
 | Verwendungsgruppe A 7 | Entlohnungsgruppen v5 und h5 |
-(5) Die für die Beamten des Allgemeinen Verwaltungsdienstes geltenden Bewertungs- und Zuordnungsbestimmungen des BDG 1979 sind auch auf die Arbeitsplätze in der Post- und Fernmeldehoheitsverwaltung anzuwenden.
+(5) Die für die Beamten des Allgemeinen Verwaltungsdienstes geltenden Bewertungs- und Zuordnungsbestimmungen des BDG 1979 sind auch auf die Arbeitsplätze in der Fernmeldebehörde anzuwenden.
 (6) Die in der Anlage 1 zum BDG 1979 geregelten Ernennungserfordernisse für die in handwerklicher Verwendung befindlichen Beamten des Allgemeinen Verwaltungsdienstes gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas h. Es entsprechen
 der Verwendungsgruppe A 3 die Entlohnungsgruppe h1,
 der Verwendungsgruppe A 4 die Entlohnungsgruppe h2,
