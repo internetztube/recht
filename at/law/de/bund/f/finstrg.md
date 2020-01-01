@@ -940,9 +940,9 @@ diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verk
 (2) Die Finanzstrafbehörden sowie der Bundesminister für Finanzen sind berechtigt, für finanzstrafrechtliche Zwecke oder sonst zur Erfüllung ihrer Aufgaben in alle Daten der Abgabenbehörden und der Finanzstrafbehörden Einsicht zu nehmen und diese zu verarbeiten.
 
 ## Art. 1 § 81
-<!-- {"label":"Art. 1 § 81","id":"NOR40144894","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 81","id":"NOR40214688","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 81. Alle Dienststellen der Gebietskörperschaften mit behördlichem Aufgabenbereich, alle Gebietskrankenkassen und das Arbeitsmarktservice sind verpflichtet, die entweder von ihnen selbst wahrgenommenen oder sonst zu ihrer Kenntnis gelangten Finanzvergehen der nächsten Finanzstrafbehörde mitzuteilen.
+§ 81. Alle Dienststellen der Gebietskörperschaften mit behördlichem Aufgabenbereich, die Österreichische Gesundheitskasse und das Arbeitsmarktservice sind verpflichtet, die entweder von ihnen selbst wahrgenommenen oder sonst zu ihrer Kenntnis gelangten Finanzvergehen der nächsten Finanzstrafbehörde mitzuteilen.
 
 ## Art. 1 § 82
 <!-- {"label":"Art. 1 § 82","id":"NOR40144895","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
