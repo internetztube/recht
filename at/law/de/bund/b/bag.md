@@ -507,10 +507,10 @@ ______________________
 (2) Die Prüfung der Zweckmäßigkeit und Wirkung von Beihilfen oder ergänzenden Unterstützungsstrukturen gemäß § 19c Abs. 1 Z 8 obliegt dem Bundesminister für Wirtschaft, Familie und Jugend im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 
 ## § 19f
-<!-- {"label":"§ 19f","id":"NOR40202713","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 19f","id":"NOR40215011","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Informationspflicht**
-§ 19f. Alle Behörden und Ämter, die Träger der Sozialversicherung sowie die gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer sind verpflichtet, die Lehrlingsstellen in der Erfüllung ihrer Aufgaben zu unterstützen. Die Träger der Sozialversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, zum Zweck der Beurteilung der Voraussetzungen für die Vergabe von Beihilfen gemäß § 19c auf automationsunterstütztem Weg gespeicherte personenbezogene Daten (§ 31 Abs. 4 Z 3 lit. b ASVG) über die Versicherungszeiten der Lehrlinge und die Beiträge, mit denen sie versichert waren, an die Lehrlingsstellen zu übermitteln, soweit diese personenbezogenen Daten eine wesentliche Voraussetzung zur Durchführung ihrer Aufgaben nach diesem Bundesgesetz bilden.
+§ 19f. Alle Behörden und Ämter, die Träger der Sozialversicherung sowie die gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer sind verpflichtet, die Lehrlingsstellen in der Erfüllung ihrer Aufgaben zu unterstützen. Die Träger der Sozialversicherung und der Dachverband der Sozialversicherungsträger sind verpflichtet, zum Zweck der Beurteilung der Voraussetzungen für die Vergabe von Beihilfen gemäß § 19c auf automationsunterstütztem Weg gespeicherte personenbezogene Daten (§ 31 Abs. 4 Z 3 lit. b ASVG) über die Versicherungszeiten der Lehrlinge und die Beiträge, mit denen sie versichert waren, an die Lehrlingsstellen zu übermitteln, soweit diese personenbezogenen Daten eine wesentliche Voraussetzung zur Durchführung ihrer Aufgaben nach diesem Bundesgesetz bilden.
 
 ## § 19g
 <!-- {"label":"§ 19g","id":"NOR40202724","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
