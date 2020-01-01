@@ -110,16 +110,17 @@ durch Aufschriften mit der Angabe des Metalles, Gegenstände gemäß Z 4 zusätz
 (5) Bei der Lagerung müssen Gegenstände gemäß Abs. 3 Z 1 bis 5 sowie für das Verbringen aus dem Bundesgebiet erzeugte Edelmetallgegenstände von den übrigen Edelmetallgegenständen getrennt aufbewahrt werden oder durch Aufschriften deutlich gekennzeichnet sein.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40017017","since":"2001-04-01"} -->
+<!-- {"label":"§ 8","id":"NOR40218988","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Prüfung und Punzierung von Edelmetallgegenständen**
 § 8. (1) Edelmetallgegenstände gemäß § 1 Abs. 1 und 2 sind während oder unverzüglich nach der Erzeugung sowie unverzüglich nach dem Verbringen ins Bundesgebiet oder der Übernahme zum Verkauf auf ihre Übereinstimmung mit den §§ 1 bis 7 zu überprüfen und mit den erforderlichen Punzen zu versehen.
 (2) Die Überprüfung und Punzierung gemäß Abs. 1 ist nicht erforderlich bei Edelmetallgegenständen, die bereits
-- 1. gemäß dem Übereinkommen über die Prüfung und Bezeichnung von Edelmetallgegenständen, BGBl. Nr. 346/1975, in seiner jeweils geltenden Fassung,
+- 1. gemäß dem Übereinkommen über die Prüfung und Bezeichnung von Edelmetallgegenständen, BGBl. Nr. 346/1975, in der Fassung des Bundesgesetzes BGBl. III Nr. 131/2011,
 - 2. gemäß dem Abkommen zwischen der Republik Österreich und der Schweizerischen Eidgenossenschaft über die gegenseitige Anerkennung der amtlichen Punzen auf Uhrgehäusen aus Edelmetall, BGBl. Nr. 180/1973, in seiner jeweils geltenden Fassung,
 - 3. gemäß vor dem 1. April 2001 geltenden österreichischen Rechtsvorschriften von einem Punzierungsamt oder einer Punzierungsstätte innerhalb oder außerhalb des heutigen Bundesgebietes,
 - 4. in einem EWR-Staat auf Grund seiner Rechtsvorschriften von einer unabhängigen Stelle
 geprüft und punziert worden sind.
+(3) Der Bundesminister für Finanzen kann aus Gründen der Gleichbehandlung und zur Entlastung der Verantwortlichen gemäß § 10 Abs. 1 unter Bedachtnahme auf den Konsumentenschutz durch Verordnung Überprüfungen und Punzierungen gemäß anderer als der in Abs. 2 genannten Rechtsvorschriften als den Überprüfungen und Punzierungen gemäß Abs. 2 gleichwertig anerkennen, sofern die Überprüfung und Punzierung durch eine unabhängige Stelle erfolgt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40017018","since":"2001-04-01"} -->
@@ -162,13 +163,13 @@ zu erfolgen.
 (6) Sofern ein gemäß § 10 Abs. 1 Verantwortlicher von einem Beauftragten lediglich Feingehaltsprüfungen gemäß § 9 an Rohmaterialien, Halbfertigwaren oder am fertigen Edelmetallgegenstand vornehmen lässt, hat er sich die entsprechenden Prüfunterlagen oder Bestätigungen ausfolgen zu lassen. Abs. 5 ist sinngemäß anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40017022","since":"2001-04-01"} -->
+<!-- {"label":"§ 13","id":"NOR40218989","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 13. (1) Die Punzierungskontrollorgane (§ 21 Abs. 1 Z 1) und das Edelmetallkontrolllabor (§ 21 Abs. 1 Z 2) sind berechtigt, nach Maßgabe der vorhandenen technischen und personellen Kapazitäten gegen Einhebung eines Kostenersatzes Feingehaltsprüfungen an bei ihnen zur Überprüfung eingereichten Edelmetallgegenständen, Rohmaterialien und Halbfertigwaren aus Edelmetallen vorzunehmen und Gutachten darüber zu erstatten. Die Höhe des für die Überprüfung einzuhebenden Kostenersatzes ist entsprechend den erfahrungsgemäß im Durchschnitt hiebei auflaufenden Kosten vom Bundesminister für Finanzen mit Verordnung in einem Tarif festzulegen. Wenn die Untersuchung eines von einem Konsumenten eingereichten Gegenstandes Anlass zu einer Anzeige gegeben hat, ist kein Kostenersatz zu entrichten.
-(2) Inländische Erzeuger und Händler können für das Verbringen aus dem Bundesgebiet bestimmte Gegenstände beim Edelmetallkontrolllabor nach den Bestimmungen des Übereinkommens über die Prüfung und Bezeichnung von Edelmetallgegenständen, BGBl. Nr. 346/1975, in der jeweils geltenden Fassung, überprüfen und punzieren lassen. Die näheren Bestimmungen sowie die Höhe der dafür zu entrichtenden Gebühr ist vom Bundesminister für Finanzen mit Verordnung festzulegen. Die Gebühr ist nach dem Gewicht des Edelmetallgegenstandes zu bemessen. Für Uhren ist die Gebühr pro Stück zu entrichten. Die Höhe der Gebühr darf pro Gramm des Edelmetallgegenstandes bei Platin- und Goldgegenständen höchstens mit dem auf 0,1 Gramm Feingold, für Silbergegenstände höchstens mit dem auf 1 Gramm Feinsilber entfallenden Preis festgesetzt werden, welcher am ersten Börsentag des dem Inkrafttreten der Verordnung vorangehenden Kalendervierteljahres auf der Londoner Börse notiert ist.
+(Anm.: Abs. 2 aufgehoben durch Art. 20 Z 3, BGBl. I Nr. 103/2019)
 (3) Die Münze Österreich Aktiengesellschaft hat von jedem Guss, der zur Ausprägung von Edelmetallmünzen bestimmt ist, eine Gussprobe und von den aus einem solchen Guss geprägten Münzen eine Stockprobe dem Edelmetallkontrolllabor zur Bestimmung des Feingehaltes sowie des Rau- und Feingewichtes zu übermitteln. Das Edelmetallkontrolllabor hat darüber hinaus auch vor Ort stichprobenweise Überprüfungen des von der Münze Österreich Aktiengesellschaft zur Ausprägung von Edelmetallmünzen verwendeten Gussmaterials sowie der geprägten Münzen vorzunehmen. Die Höhe der dafür zu entrichtenden Gebühr ist entsprechend den erfahrungsgemäß im Durchschnitt hiebei auflaufenden Kosten vom Bundesminister für Finanzen mit Verordnung in einem Tarif festzulegen.
-(4) Die Punzierungskontrollorgane und das Edelmetallkontrolllabor haben Feingehaltsüberprüfungen gemäß Abs. 1 bis 3 sowie § 15 Abs. 1 nach den in § 9 Abs. 1 vorgesehenen Prüfverfahren durchzuführen. Die gemäß § 15 Abs. 1 eingereichten Gegenstände sind ohne unnötigen Aufschub zu überprüfen und an den Einreicher zurückzustellen.
-(5) Gebühren gemäß Abs. 1 bis 3 sind Abgaben im Sinne des § 1 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, und ausschließliche Bundesabgaben. Die geprüften Gegenstände dürfen erst ausgefolgt werden, wenn die Gebühr entrichtet wurde oder deren Entrichtung sichergestellt ist.
+(4) Die Punzierungskontrollorgane und das Edelmetallkontrolllabor haben Feingehaltsüberprüfungen gemäß Abs. 1 und 3 sowie § 15 Abs. 1 nach den in § 9 Abs. 1 vorgesehenen Prüfverfahren durchzuführen. Die gemäß § 15 Abs. 1 eingereichten Gegenstände sind ohne unnötigen Aufschub zu überprüfen und an den Einreicher zurückzustellen.
+(5) Gebühren gemäß Abs. 1 und 3 sind Abgaben im Sinne des § 1 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, und ausschließliche Bundesabgaben. Die geprüften Gegenstände dürfen erst ausgefolgt werden, wenn die Gebühr entrichtet wurde oder deren Entrichtung sichergestellt ist.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40017023","since":"2001-04-01"} -->
@@ -236,27 +237,6 @@ verwechselt werden können.
 (3) Alle Änderungen der gemäß § 17 registrierten Daten sind binnen 14 Tagen dem Zollamt Wien schriftlich bekannt zu geben.
 (4) Bei vorübergehender oder dauernder Betriebseinstellung sowie bei Entzug der Berechtigung zur Überprüfung und Punzierung auf bestimmte Zeit gemäß § 15 Abs. 3 sind innerhalb von 14 Tagen sämtliche Stempel für die Verantwortlichkeitspunze und die Ausfuhrpunze dem Zollamt Wien zur amtlichen Verwahrung, im Falle des Erlöschens der Gewerbeberechtigung oder des dauernden Entzuges der Berechtigung zur Überprüfung und Punzierung gemäß § 15 Abs. 3 zur Unbrauchbarmachung vorzulegen.
 (5) In das Register (§ 28 Abs. 4) sind die Ergebnisse jeder amtlichen Überprüfung des Betriebes aufzunehmen. Die Registrierung kann auch automationsunterstützt erfolgen.
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR40051395","since":"2004-05-01"} -->
-
-**Punzierungskontrollgebühren**
-§ 20. (1) Für jeden Edelmetallgegenstand, der im Inland erzeugt, zu Handelszwecken ins Bundesgebiet verbracht oder von Privatpersonen zur öffentlichen oder gewerbsmäßigen Veräußerung übernommen wird, ist eine Punzierungskontrollgebühr zu entrichten. Die Punzierungskontrollgebühr ist eine Abgabe im Sinne des § 1 der BAO und eine ausschließliche Bundesabgabe.
-(2) Abgabenschuldner ist jeder, der einen Edelmetallgegenstand im Inland erzeugt, zu Handelszwecken ins Bundesgebiet verbringt oder von Privatpersonen zur öffentlichen oder gewerbsmäßigen Veräußerung übernimmt.
-(3) Die Abgabe ist nach dem Gewicht des Edelmetallgegenstandes zu bemessen. Für Uhren ist die Abgabe pro Stück zu entrichten. Die Höhe der Punzierungskontrollgebühr hat der Bundesminister für Finanzen entsprechend den erfahrungsgemäß im Durchschnitt durch die Punzierungskontrolle nach den Vorschriften dieses Bundesgesetzes auflaufenden Kosten mit Verordnung festzusetzen.
-(4) Die Abgabenschuld entsteht mit Ablauf des Kalendervierteljahres, in dem der Edelmetallgegenstand erzeugt, ins Bundesgebiet verbracht oder zur Veräußerung übernommen worden ist. Die Erhebung der Abgabe obliegt dem Zollamt gemäß Abs. 9, in dessen Zuständigkeitsbereich der Abgabenschuldner seinen Sitz oder Wohnsitz hat. Hat der Abgabenschuldner seinen Sitz oder Wohnsitz im Ausland, so ist das Zollamt Innsbruck zuständig.
-(5) Der Abgabenschuldner hat spätestens am 15. Tag (Fälligkeitstag) des auf das Kalendervierteljahr, in dem die Abgabenschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Monats eine Anmeldung bei dem für die Einhebung der Abgabe zuständigen Zollamt einzureichen, in der er den für den Anmeldungszeitraum zu entrichtenden Betrag selbst zu berechnen hat. Die Anmeldung gilt als Abgabenerklärung. Beträge unter 10 Euro sind nicht zu entrichten und buchmäßig nicht zu erfassen.
-(6) Der Abgabenschuldner hat die Abgabe spätestens am Fälligkeitstag zu entrichten. Eine gemäß § 201 BAO festgesetzte Abgabe hat den in Abs. 5 genanten Fälligkeitstag.
-(7) Ein Bescheid nach § 201 BAO ist nicht zu erlassen, wenn der Abgabenschuldner vor Erlassung eines derartigen Bescheides von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 5 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
-(8) Der Abgabenschuldner hat Aufzeichnungen über Anzahl, Art und Gewicht der von ihm erzeugten, ins Bundesgebiet verbrachten oder zur Veräußerung übernommenen Edelmetallgegenstände zu führen, aus denen auch der Zeitpunkt der Entstehung der Abgabenschuld zu ersehen sein muss.
-(9) Für die Erhebung der Abgabe zuständig sind
-- 1. das Zollamt Wien für die Bundsländer Wien, Niederösterreich und Burgenland,
-- 2. das Zollamt Linz für das Bundesland Oberösterreich,
-- 3. das Zollamt Salzburg für das Bundesland Salzburg,
-- 4. das Zollamt Graz für das Bundesland Steiermark,
-- 5. das Zollamt Klagenfurt für das Bundesland Kärnten,
-- 6. das Zollamt Innsbruck für das Bundesland Tirol,
-- 7. das Zollamt Feldkirch für das Bundesland Vorarlberg.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40149187","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
