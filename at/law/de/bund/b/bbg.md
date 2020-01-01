@@ -96,14 +96,14 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 60/2001)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40163648","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
+<!-- {"label":"§ 9","id":"NOR40215256","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 9. (1) Dem Beirat gehören als stimmberechtigte Mitglieder an:
 - 1. der Vorsitzende,
 - 2. je ein Vertreter der im Nationalrat vertretenen Parteien,
 - 3. je ein Vertreter/eine Vertreterin des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz, des Bundesministeriums für Gesundheit, des Bundesministeriums für Familie und Jugend, des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft sowie des Bundesministeriums für Bildung und Frauen,
 - 4. zwei Vertreter der Bundesländer,
-- 5. ein Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger,
+- 5. ein Vertreter des Dachverbandes der Sozialversicherungsträger,
 - 6. je drei Vertreter der Dienstgeber- und Dienstnehmerorganisationen,
 - 7. acht Vertreter/Vertreterinnen der organisierten Menschen mit Behinderung, der organisierten Selbstvertreter und der organisierten Kriegsopfer,
 - 8. der Behindertenanwalt (§ 13b),
@@ -115,13 +115,13 @@ language_status: "official"
 (5) Die Bürogeschäfte des Beirates sind vom Bundesministerium für Arbeit und Soziales zu führen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40124747","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 10","id":"NOR40215257","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 10. (1) Die im § 9 Abs. 1 Z 2 bis 7 und Z 9 genannten Mitglieder werden vom Bundesminister für Arbeit und Soziales in den Beirat berufen. Das Vorschlagsrecht steht zu:
 - 1. Für die im § 9 Abs. 1 Z 2 genannten Mitglieder den Klubs der im Nationalrat vertretenen Parteien, und wenn kein Klub vorhanden ist, den Abgeordneten der Partei gemeinsam;
 - 2. für die im § 9 Abs. 1 Z 3 und Abs. 3 genannten Mitglieder den zuständigen Bundesministern;
 - 3. für die im § 9 Abs. 1 Z 4 genannten Mitglieder den Bundesländern gemeinsam;
-- 4. für das im § 9 Abs. 1 Z 5 genannte Mitglied dem Hauptverband der österreichischen Sozialversicherungsträger;
+- 4. für das im § 9 Abs. 1 Z 5 genannte Mitglied dem Dachverband der Sozialversicherungsträger;
 - 5. für die im § 9 Abs. 1 Z 6 genannten Mitglieder hinsichtlich je eines Vertreters der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Vereinigung der Österreichischen Industrie, der Bundesarbeitskammer, dem Österreichischen Landarbeiterkammertag und dem Österreichischen Gewerkschaftsbund;
 - 6. für die im § 9 Abs. 1 Z 7 genannten Mitglieder der Vereinigung, die für das gesamte Bundesgebiet als Dachorganisation konstituiert ist und in der die Mehrzahl jener Vereinigungen vertreten ist, die gemäß deren Satzungen für das ganze Bundesgebiet gebildet sind, Zweigorganisationen besitzen und die Förderung der wirtschaftlichen, sozialen und kulturellen Interessen von behinderten Menschen zum Ziele haben.
 (2) Bestehen nebeneinander mehrere Vereinigungen, auf die die Voraussetzungen des Abs. 1 Z 6 zutreffen, so ist für die Aufteilung des Vorschlagsrechtes das zwischen ihnen erzielte Übereinkommen maßgebend. Kommt eine Vereinbarung über das Vorschlagsrecht nicht zustande, so entscheidet hierüber der Bundesminister für Arbeit und Soziales unter Bedachtnahme auf die Mitgliederstärke der in Betracht kommenden Vereinigungen.

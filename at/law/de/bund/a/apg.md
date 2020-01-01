@@ -120,12 +120,12 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 (2) Zum Monatsersten nach der Erreichung des Regelpensionsalters ist die Leistung mit Ausnahme eines besonderen Steigerungsbetrages nach den §§ 248 Abs. 1 ASVG, 141 Abs. 1 GSVG und 132 Abs. 1 BSVG – von Amts wegen neu festzustellen und dabei für jeden Monat, in dem die Korridorpension (§ 4 Abs. 2) weggefallen ist, um 0,55% und für jeden Monat, in dem die Schwerarbeitspension (§ 4 Abs. 3) weggefallen ist, um 0,312% zu erhöhen. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40060234","since":"2005-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40215222","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT 3**
 **Pensionskonto**
 **Kontoführung**
-§ 10. (1) Der Hauptverband der österreichischen Sozialversicherungsträger (§ 31 ASVG) hat für jede Person, die in den Geltungsbereich dieses Bundesgesetzes fällt, ein Pensionskonto einzurichten.
+§ 10. (1) Der Dachverband der Sozialversicherungsträger (§ 31 ASVG) hat für jede Person, die in den Geltungsbereich dieses Bundesgesetzes fällt, ein Pensionskonto einzurichten.
 (2) Die Kontoführung beginnt mit jenem Kalenderjahr, in dem erstmals ein Versicherungsverhältnis in der Pensionsversicherung begründet wird, und endet mit Ablauf jenes Kalenderjahres, in das der Stichtag für die (vorzeitige) Alterspension oder der Tod der versicherten Person fällt. Im letzten Jahr der Kontoführung sind nur Versicherungsdaten bis zum Stichtag oder Todeszeitpunkt zu berücksichtigen. Das Pensionskonto ist jährlich nach den §§ 11 und 12 zu aktualisieren.
 
 ## § 11
