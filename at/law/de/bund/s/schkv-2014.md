@@ -46,15 +46,15 @@ language_status: "official"
 (4) Wird eine Beisitzerin/ein Beisitzer (Stellvertreterin/Stellvertreter) von einer zur Bestellung verpflichteten Stelle nicht innerhalb von vier Wochen nach der Aufforderung durch die Geschäftsstelle (§ 4) bestellt, so geht das Recht der Bestellung auf den Bundesminister für Gesundheit über.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40157593","since":"2014-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40219516","since":"2020-01-01","amended_by":"BGBl. II Nr. 376/2019"} -->
 
 **Führung der Kanzleigeschäfte, Geschäftsstelle**
-§ 4. (1) Die Kanzleigeschäfte sind kalenderjährlich abwechselnd, in Kalenderjahren mit gerader Jahreszahl von der örtlich in Betracht kommenden gesetzlichen Interessenvertretung, in den anderen Kalenderjahren von der örtlich zuständigen Gebietskrankenkasse, zu führen (Geschäftsstelle). Dies gilt auch für Verfahren, die vor einem Jahreswechsel anhängig geworden sind.
+§ 4. (1) Die Kanzleigeschäfte sind kalenderjährlich abwechselnd, in Kalenderjahren mit gerader Jahreszahl von der örtlich in Betracht kommenden gesetzlichen Interessenvertretung, in den anderen Kalenderjahren von der Österreichischen Gesundheitskasse, zu führen (Geschäftsstelle). Dies gilt auch für Verfahren, die vor einem Jahreswechsel anhängig geworden sind.
 (2) Die Geschäftsstelle hat insbesondere
 - 1. die rechtzeitige Bestellung der Beisitzerinnen/Beisitzer der paritätischen Schiedskommission zu veranlassen und die erforderlichen Maßnahmen zu treffen und
 - 2. eine Liste der berufenen Beisitzerinnen/Beisitzer und deren Stellvertreterinnen/Stellvertreter an die Vorsitzende/den Vorsitzenden sowie deren Stellvertreter/in bzw. dessen Stellvertreter/in zu übermitteln.
 (3) Die Geschäftsstelle hat des Weiteren für die Sitzungen und Verhandlungen der paritätischen Schiedskommission eine Schriftführerin/einen Schriftführer und ein geeignetes Sitzungs(Verhandlungs)zimmer beizustellen.
-(4) Die im Zeitpunkt der Einleitung des Schiedsverfahrens zuständige Geschäftsstelle hat für die endgültige Aufbewahrung der Verfahrensunterlagen (Akten) zu sorgen; nach Ablauf von vier Jahren nach Rechtskraft der verfahrenserledigenden Entscheidung kann diese auch mittels Mikrofilm, Datenträger oder dergleichen erfolgen. Der Aufbewahrungszeitraum beträgt 30 Jahre ab Ablauf des Jahres, in dem die verfahrenserledigende Entscheidung in Rechtskraft erwachsen ist. Nach Ende der Aufbewahrungsfrist sind die darauf enthaltenen Daten zu löschen bzw. zu vernichten. Dem jeweiligen Datenträger entsprechend sind geeignete Datensicherheitsmaßnahmen nach § 14 des Bundesgesetzes über den Schutz personenbezogener Daten (Datenschutzgesetz 2000 – DSG 2000), BGBl. I Nr. 165/1999, insbesondere hinsichtlich Zugriffsberechtigung, Protokollführung und Dokumentation zu treffen.
+(4) Die im Zeitpunkt der Einleitung des Schiedsverfahrens zuständige Geschäftsstelle hat für die endgültige Aufbewahrung der Verfahrensunterlagen (Akten) zu sorgen; nach Ablauf von vier Jahren nach Rechtskraft der verfahrenserledigenden Entscheidung kann diese auch mittels Mikrofilm, Datenträger oder dergleichen erfolgen. Der Aufbewahrungszeitraum beträgt 30 Jahre ab Ablauf des Jahres, in dem die verfahrenserledigende Entscheidung in Rechtskraft erwachsen ist. Nach Ende der Aufbewahrungsfrist sind die darauf enthaltenen Daten zu löschen bzw. zu vernichten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40157594","since":"2014-01-01"} -->
@@ -142,12 +142,12 @@ language_status: "official"
 (2) Bei Streitigkeiten aus einem Gesamtvertrag ist für die örtliche Zuständigkeit der Sitz der am Verfahren beteiligten gesetzlichen Interessenvertretung maßgebend. Unbeschadet dessen ist die Landesschiedskommission für Niederösterreich zuständig, wenn die beteiligte Interessenvertretung die Ärztekammer für Niederösterreich ist. Bei Streitigkeiten aus einem Vertragsverhältnis nach Abs. 1 Z 2 wird die örtliche Zuständigkeit durch den Berufssitz der Vertragsärztin/des Vertragsarztes, der Vertragszahnärztin/Vertragszahnarztes (der Vertragsdentistin/des Vertragsdentisten), der ärztlichen oder zahnärztlichen Vertrags-Gruppenpraxis oder der Hebamme bestimmt, die/der am Streitverfahren als Partei beteiligt ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40157604","since":"2014-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40219517","since":"2020-01-01","amended_by":"BGBl. II Nr. 376/2019"} -->
 
 **Zusammensetzung, Amtsdauer**
 § 15. (1) Die Landesschiedskommission besteht aus der/dem vom Bundesminister für Justiz als Vorsitzende/Vorsitzenden bestellten Richterin/Richter des Ruhestandes und aus vier Beisitzerinnen/Beisitzern. Die Amtsdauer der/des Vorsitzenden (Stellvertreterin/Stellvertreters) beträgt fünf Jahre.
-(2) Die/Der Vorsitzende und die/der stellvertretende Vorsitzende sind nach § 345 Abs. 1 ASVG vom Bundesminister für Justiz zu bestellen. Je zwei Beisitzerinnen/Beisitzer werden von der in Betracht kommenden gesetzlichen Interessenvertretung und vom Hauptverband entsendet.
-(3) Der Hauptverband und die in Betracht kommenden gesetzlichen Interessenvertretungen haben die Beisitzerinnen/Beisitzer in der Landesschiedskommission für den einzelnen Streitfall zu entsenden. Für jede Beisitzerin/jeden Beisitzer sind gleichzeitig zwei Stellvertreterinnen/Stellvertreter zu entsenden. Die Entsendung der Beisitzerinnen/Beisitzer ist den anderen zur Entsendung von Beisitzerinnen/Beisitzern verpflichteten Stellen unverzüglich bekanntzugeben.
+(2) Die/Der Vorsitzende und die/der stellvertretende Vorsitzende sind nach § 345 Abs. 1 ASVG vom Bundesminister für Justiz zu bestellen. Je zwei Beisitzerinnen/Beisitzer werden von der in Betracht kommenden gesetzlichen Interessenvertretung und vom Dachverband entsendet.
+(3) Der Dachverband und die in Betracht kommenden gesetzlichen Interessenvertretungen haben die Beisitzerinnen/Beisitzer in der Landesschiedskommission für den einzelnen Streitfall zu entsenden. Für jede Beisitzerin/jeden Beisitzer sind gleichzeitig zwei Stellvertreterinnen/Stellvertreter zu entsenden. Die Entsendung der Beisitzerinnen/Beisitzer ist den anderen zur Entsendung von Beisitzerinnen/Beisitzern verpflichteten Stellen unverzüglich bekanntzugeben.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40157605","since":"2014-01-01"} -->
@@ -181,20 +181,20 @@ language_status: "official"
 - 2. zur Schlichtung und Entscheidung von Streitigkeiten nach den §§ 348c, 348d und 348e ASVG.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40157609","since":"2014-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40219518","since":"2020-01-01","amended_by":"BGBl. II Nr. 376/2019"} -->
 
 **Zusammensetzung, Amtsdauer**
-§ 20. (1) Die Bundesschiedskommission besteht aus der/dem vom Bundesminister für Justiz als Vorsitzende/Vorsitzenden bestellten aktiven Richterin/Richter des Obersten Gerichtshofes und aus vier weiteren Beisitzerinnen/Beisitzern, von denen je zwei von der in Betracht kommenden gesetzlichen Interessenvertretung und vom Hauptverband entsendet werden. Die Amtsdauer beträgt fünf Jahre.
+§ 20. (1) Die Bundesschiedskommission besteht aus der/dem vom Bundesminister für Justiz als Vorsitzende/Vorsitzenden bestellten aktiven Richterin/Richter des Obersten Gerichtshofes und aus vier weiteren Beisitzerinnen/Beisitzern, von denen je zwei von der in Betracht kommenden gesetzlichen Interessenvertretung und vom Dachverband entsendet werden. Die Amtsdauer beträgt fünf Jahre.
 (2) Die/Der Vorsitzende und die/der stellvertretende Vorsitzende sind nach § 346 ASVG vom Bundesminister für Justiz zu bestellen.
-(3) Die in Betracht kommende gesetzliche Interessenvertretung und der Hauptverband haben die Beisitzerinnen/Beisitzer für die nächstfolgende Amtsdauer spätestens drei Monate vor deren Beginn zu entsenden. Für jede Beisitzerin/jeden Beisitzer sind gleichzeitig zwei Stellvertreterinnen/Stellvertreter zu bestellen bzw. zu entsenden. Die Entsendung ist unverzüglich dem Bundesministerium für Justiz bekanntzugeben.
+(3) Die in Betracht kommende gesetzliche Interessenvertretung und der Dachverband haben die Beisitzerinnen/Beisitzer für die nächstfolgende Amtsdauer spätestens drei Monate vor deren Beginn zu entsenden. Für jede Beisitzerin/jeden Beisitzer sind gleichzeitig zwei Stellvertreterinnen/Stellvertreter zu bestellen bzw. zu entsenden. Die Entsendung ist unverzüglich dem Bundesministerium für Justiz bekanntzugeben.
 (4) Die Mitglieder der Bundesschiedskommission werden vom Bundesminister für Justiz berufen (§ 346 Abs. 3 ASVG).
 (5) Je nachdem, ob es sich um eine Angelegenheit handelt, welche die Ärztinnen/Ärzte, Zahnärztinnen/Zahnärzte (Dentistinnen/Dentisten), ärztliche oder zahnärztliche Gruppenpraxen, Hebammen oder Apothekerinnen/Apotheker betrifft, sind die Beisitzerinnen/Beisitzer aus dem Bereich ihrer gesetzlichen Interessenvertretung zur Verhandlung heranzuziehen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40157610","since":"2014-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40219519","since":"2020-01-01","amended_by":"BGBl. II Nr. 376/2019"} -->
 
 **Führung der Kanzleigeschäfte, Geschäftsstelle**
-§ 21. (1) Die Kanzleigeschäfte der Bundesschiedskommission sind kalenderjährlich abwechselnd, in Kalenderjahren mit gerader Jahreszahl von der in Betracht kommenden gesetzlichen Interessenvertretung, in den anderen Kalenderjahren vom Hauptverband, zu führen (Geschäftsstelle). Dies gilt auch für Verfahren, die vor einem Jahreswechsel anhängig geworden sind.
+§ 21. (1) Die Kanzleigeschäfte der Bundesschiedskommission sind kalenderjährlich abwechselnd, in Kalenderjahren mit gerader Jahreszahl von der in Betracht kommenden gesetzlichen Interessenvertretung, in den anderen Kalenderjahren vom Dachverband, zu führen (Geschäftsstelle). Dies gilt auch für Verfahren, die vor einem Jahreswechsel anhängig geworden sind.
 (2) § 4 Abs. 3 und 4 sowie § 11 sind sinngemäß anzuwenden.
 
 ## § 22
@@ -210,10 +210,10 @@ language_status: "official"
 § 23. In Verfahren der Angelegenheiten nach § 19 Z 2 sind die §§ 5 bis 11 sinngemäß anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40157613","since":"2014-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40219520","since":"2020-01-01","amended_by":"BGBl. II Nr. 376/2019"} -->
 
 **Kosten**
-§ 24. § 12 ist sinngemäß anzuwenden, wobei an Stelle des beteiligten Versicherungsträgers der Hauptverband tritt.
+§ 24. § 12 ist sinngemäß anzuwenden, wobei an Stelle des beteiligten Versicherungsträgers der Dachverband tritt.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40219521","since":"2019-12-05","amended_by":"BGBl. II Nr. 376/2019"} -->
