@@ -1109,11 +1109,11 @@ zu belegen hat. Nachweise dürfen nur so weit festgelegt werden, wie es durch de
 (7) Legt ein Unternehmer mit Sitz in einer anderen Vertragspartei des EWR-Abkommens Nachweise vor, so hat der öffentliche Auftraggeber zur Überprüfung, ob der vorgelegte Nachweis seiner Art nach dem geforderten Nachweis entspricht, auf die OnlineDatenbank eCertis zurückzugreifen.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40206782","since":"2018-08-21"} -->
+<!-- {"label":"§ 81","id":"NOR40215340","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Nachweis der Befugnis**
 § 81. (1) Der öffentliche Auftraggeber hat als Nachweis für das Vorliegen der einschlägigen Befugnis gemäß § 80 Abs. 1 Z 1 die Vorlage einer Urkunde über die Eintragung des Unternehmers im betreffenden in Anhang IX angeführten Berufs- oder Handelsregister des Sitzstaates oder die Vorlage der betreffenden in Anhang IX genannten Bescheinigung festzulegen.
-(2) Der öffentliche Auftraggeber hat überdies über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer eine Auskunft aus der Verwaltungsstrafevidenz der Wiener Gebietskrankenkasse als Kompetenzzentrum Lohn- und Sozialdumpingbekämpfung (Kompetenzzentrum LSDB) gemäß § 35 des Lohn- und Sozialdumping-Bekämpfungsgesetzes – LSD-BG, BGBl. I Nr. 44/2016, einzuholen, ob diesen eine rechtskräftige Entscheidung gemäß § 31 LSD-BG zuzurechnen ist. Diese Auskunft darf nicht älter als sechs Monate sein.
+(2) Der öffentliche Auftraggeber hat überdies über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer eine Auskunft aus der Verwaltungsstrafevidenz der Österreichischen Gesundheitskasse als Kompetenzzentrum Lohn- und Sozialdumpingbekämpfung (Kompetenzzentrum LSDB) gemäß § 35 des Lohn- und Sozialdumping-Bekämpfungsgesetzes – LSD-BG, BGBl. I Nr. 44/2016, einzuholen, ob diesen eine rechtskräftige Entscheidung gemäß § 31 LSD-BG zuzurechnen ist. Diese Auskunft darf nicht älter als sechs Monate sein.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40206783","since":"2018-08-21"} -->

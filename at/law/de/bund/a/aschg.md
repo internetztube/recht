@@ -872,13 +872,13 @@ gekennzeichnet oder deklariert ist, können Arbeitgeber/innen, die über keine a
 Vor der Streichung ist dem Arzt/der Ärztin Gelegenheit zu geben, Stellung zu nehmen. Auf Antrag des Arztes/der Ärztin ist mit Bescheid festzustellen, dass die Voraussetzungen für eine Streichung vorliegen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40144427","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 57","id":"NOR40210308","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Kosten der Untersuchungen**
 § 57. (1) Die Kosten von Eignungs- und Folgeuntersuchungen sind vom Arbeitgeber zu tragen.
 (2) Die Kosten von sonstigen besonderen Untersuchungen hat der Arbeitgeber zu tragen, soweit sie nicht auf Kosten eines Versicherungsträgers erfolgen.
 (3) Wenn Eignungs- und Folgeuntersuchungen oder sonstige besondere Untersuchungen im Zusammenhang mit Tätigkeiten, die eine Berufskrankheit verursachen können, durchgeführt werden, hat der Arbeitgeber gegenüber dem zuständigen Träger der Unfallversicherung Anspruch auf Ersatz der Kosten. Dies gilt auch für Eignungsuntersuchungen, die unmittelbar vor Aufnahme einer Tätigkeit durchgeführt werden, die die Unfallversicherungspflicht auslöst.
-(4) Die Höhe des Kostenersatzes wird durch einen privatrechtlichen Vertrag geregelt, welcher für die Träger der Unfallversicherung mit deren Zustimmung durch den Hauptverband der österreichischen Sozialversicherungsträger mit der Österreichischen Ärztekammer abzuschließen ist. Der Vertrag bedarf zu seiner Rechtsgültigkeit der schriftlichen Form. Im übrigen gelten die Bestimmungen des Sechsten Teils des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, sinngemäß.
+(4) Die Höhe des Kostenersatzes wird durch einen privatrechtlichen Vertrag geregelt, welcher für die Träger der Unfallversicherung mit deren Zustimmung durch den Dachverband der Sozialversicherungsträger mit der Österreichischen Ärztekammer abzuschließen ist. Der Vertrag bedarf zu seiner Rechtsgültigkeit der schriftlichen Form. Im übrigen gelten die Bestimmungen des Sechsten Teils des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, sinngemäß.
 (5) Der zuständige Träger der Unfallversicherung ist berechtigt, mit ermächtigten Ärzten die direkte Verrechnung der Kosten von Untersuchungen nach Abs. 3 zu vereinbaren.
 (6) Die zuständigen Träger der Unfallversicherung sind berechtigt, die sachliche und rechnerische Richtigkeit der Kosten von Untersuchungen nach Abs. 3 stichprobenartig bei den Ärzten zu überprüfen. Die Ärzte haben in diesem Zusammenhang Auskünfte im erforderlichen Umfang nach Maßgabe des Abs. 7 zu erteilen. Das Vorliegen der Voraussetzungen für eine Auskunftserteilung ist dem betreffenden Arzt gegenüber glaubhaft zu machen.
 (7) Auskünfte im Sinne des Abs. 6 dürfen nur insoweit in personenbezogener Form erteilt werden, als dies der Zweck der im Einzelfall vorgenommenen Überprüfung unbedingt erfordert. Medizinische Daten, insbesondere die Diagnose, dürfen nur einem ordnungsgemäß ausgewiesenen bevollmächtigten Arzt des zuständigen Trägers der Unfallversicherung bekannt gegeben werden. Der erste Satz ist auch anzuwenden auf jede weitere Übermittlung innerhalb der Organisation des zuständigen Trägers der Unfallversicherung hinsichtlich der Daten, die in einer Auskunft im Sinne des Abs. 6 enthalten sind.
@@ -1199,10 +1199,10 @@ Zu diesen Maßnahmen zählen insbesondere:
 (4) Die Arbeitgeber haben die Sicherheitsvertrauenspersonen und die Belegschaftsorgane, sind weder Sicherheitsvertrauenspersonen bestellt noch Belegschaftsorgane errichtet, alle Arbeitnehmer, von ihrer Absicht, für eine Arbeitsstätte ein Präventionszentrum in Anspruch zu nehmen oder die sicherheitstechnische Betreuung selbst durchzuführen, zu informieren und mit ihnen darüber zu beraten.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR40196061","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
+<!-- {"label":"§ 78a","id":"NOR40210309","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Präventionszentren der Unfallversicherungsträger**
-§ 78a. (1) Für die sicherheitstechnische und arbeitsmedizinische Betreuung der Arbeitnehmer in Arbeitsstätten mit bis zu 50 Arbeitnehmern hat der zuständige Träger der Unfallversicherung Präventionszentren einzurichten. Diesen Präventionszentren müssen Sicherheitsfachkräfte mit den Fachkenntnissen nach § 74 und Arbeitsmediziner mit der Ausbildung nach § 79 Abs. 2, das erforderliche Fach- und Hilfspersonal und die zur arbeitsmedizinischen und sicherheitstechnischen Betreuung erforderlichen Einrichtungen, Geräte und Mittel zur Verfügung stehen. Der zuständige Träger der Unfallversicherung kann sich dabei externer Präventivfachkräfte und sicherheitstechnischer und arbeitsmedizinischer Zentren bedienen, die die Betreuungsleistungen in seinem Auftrag zu erbringen haben.
+§ 78a. (1) Für die sicherheitstechnische und arbeitsmedizinische Betreuung der Arbeitnehmer in Arbeitsstätten mit bis zu 50 Arbeitnehmern haben die Allgemeine Unfallversicherungsanstalt und die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau Präventionszentren einzurichten. Diesen Präventionszentren müssen Sicherheitsfachkräfte mit den Fachkenntnissen nach § 74 und Arbeitsmediziner mit der Ausbildung nach § 79 Abs. 2, das erforderliche Fach- und Hilfspersonal und die zur arbeitsmedizinischen und sicherheitstechnischen Betreuung erforderlichen Einrichtungen, Geräte und Mittel zur Verfügung stehen. Der zuständige Träger der Unfallversicherung kann sich dabei externer Präventivfachkräfte und sicherheitstechnischer und arbeitsmedizinischer Zentren bedienen, die die Betreuungsleistungen in seinem Auftrag zu erbringen haben.
 (2) Die Präventionszentren haben auf Verlangen der Arbeitgeber nach Begehung und Betreuung unter Berücksichtigung der Dringlichkeit so bald als möglich, bei Gefahr im Verzug unverzüglich, nachzukommen und darüber hinaus nach pflichtgemäßem Ermessen den Arbeitgebern von sich aus die sicherheitstechnische und arbeitsmedizinische Betreuung für Arbeitsstätten mit bis zu 50 Arbeitnehmern anzubieten. Die Präventionszentren können die Betreuung ablehnen, wenn ihnen der Arbeitgeber die erforderlichen Informationen und Unterlagen gemäß § 76 Abs. 2 oder § 81 Abs. 2 nicht zur Verfügung stellt. Das Präventionszentrum hat das zuständige Arbeitsinspektorat spätestens binnen zwei Wochen von jeder erfolgten Ablehnung der Betreuung einer Arbeitsstätte unter Bekanntgabe von Namen oder sonstiger Bezeichnung des Arbeitgebers sowie Anschrift der Arbeitsstätte zu verständigen.
 (3) Nimmt der Arbeitgeber ein Präventionszentrum in Anspruch, sind die Sicherheitsvertrauenspersonen und die Belegschaftsorgane, sind weder Sicherheitsvertrauenspersonen bestellt noch Belegschaftsorgane errichtet, alle Arbeitnehmer, berechtigt, direkt beim zuständigen Unfallversicherungsträger Auskunftserteilung, Beratung und Zusammenarbeit und erforderlichenfalls Begehungen durch ein Präventionszentrum zu verlangen. Die Präventionszentren haben die Quelle solcher Verlangen als vertraulich zu behandeln. Abs. 2 erster Halbsatz gilt sinngemäß.
 (4) Die §§ 76 Abs. 1 bis 3, 81 Abs. 1 bis 3, 84 Abs. 1 und 4, 85 Abs. 1 und § 86 gelten sinngemäß. Weiters gilt § 85 Abs. 3 sinngemäß mit der Maßgabe, daß die Sicherheitsvertrauenspersonen und Belegschaftsorgane auch beizuziehen sind, wenn die Begehungen nicht gemeinsam erfolgen.
@@ -1432,10 +1432,10 @@ Bei der Berechnung der jährlichen Präventionszeit für die jeweilige Arbeitsst
 (7) § 88 Abs. 6 und Abs. 7 sowie Abs. 8 erster, dritter und vierter Satz sind anzuwenden.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40144403","since":"2012-12-29","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 89","id":"NOR40210310","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zentren der Unfallversicherungsträger**
-§ 89. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann durch Verordnung die Allgemeine Unfallversicherungsanstalt oder die Versicherungsanstalt für Eisenbahnen und Bergbau für deren Zuständigkeitsbereich beauftragen, sicherheitstechnische Zentren und arbeitsmedizinische Zentren einzurichten und zu betreiben, wenn dies für eine ausreichende sicherheitstechnische und arbeitsmedizinische Betreuung geboten ist.
+§ 89. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann durch Verordnung die Allgemeine Unfallversicherungsanstalt oder die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau für deren Zuständigkeitsbereich beauftragen, sicherheitstechnische Zentren und arbeitsmedizinische Zentren einzurichten und zu betreiben, wenn dies für eine ausreichende sicherheitstechnische und arbeitsmedizinische Betreuung geboten ist.
 (2) Für sicherheitstechnische Zentren gemäß Abs. 1 gilt § 75 Abs. 1. Arbeitsmedizinische Zentren gemäß Abs. 1 müssen die Anforderungen des § 80 Abs. 1 erfüllen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 35/2012)
 
@@ -1448,7 +1448,7 @@ Bei der Berechnung der jährlichen Präventionszeit für die jeweilige Arbeitsst
 - 2. die Voraussetzungen für sicherheitstechnische und arbeitsmedizinische Zentren.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40145558","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 91","id":"NOR40210311","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **8. Abschnitt**
 **Behörden und Verfahren**
@@ -1463,7 +1463,7 @@ Bei der Berechnung der jährlichen Präventionszeit für die jeweilige Arbeitsst
 - 6. zwei Vertreter der Bundesingenieurkammer,
 - 7. zwei Vertreter der österreichischen Ärztekammer und
 - 8. zwei Vertreter der Allgemeinen Unfallversicherungsanstalt.
-(3) Dem Arbeitnehmerschutzbeirat gehören weiters je ein Vertreter der Versicherungsanstalt für Eisenbahnen und Bergbau und der Versicherungsanstalt öffentlich Bediensteter an, wenn der gesetzliche Aufgabenbereich dieser Institutionen durch den Beratungsgegenstand berührt wird.
+(3) Dem Arbeitnehmerschutzbeirat gehören weiters ein Vertreter der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau an, wenn der gesetzliche Aufgabenbereich dieser Institution durch den Beratungsgegenstand berührt wird.
 Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter von Österreichs Energie an, wenn nach dem Beratungsgegenstand die Interessen der Elektrizitätswirtschaft berührt werden.
 (4) Zu den Sitzungen des Arbeitnehmerschutzbeirates sind weiters die Verbindungsstelle der Bundesländer beim Amt der Niederösterreichischen Landesregierung sowie gegebenenfalls die nach dem Beratungsgegenstand in Betracht kommenden Bundesministerien einzuladen.
 (5) Die Tätigkeit im Arbeitnehmerschutzbeirat ist ehrenamtlich.

@@ -130,12 +130,12 @@ Wenn die in § 7 Abs. 1 und 2, § 8 Abs. 2 und § 9 geforderten urkundlichen Bew
 Auf Grund einer Entscheidung, in der mehrere von einander unabhängige Ansprüche zuerkannt wurden, kann, wenn nur hinsichtlich einzelner dieser Ansprüche ein die Execution hemmendes Rechtsmittel erhoben wurde, zu Gunsten der übrigen nicht angefochtenen Ansprüche die Execution bewilligt werden, sobald die Entscheidung über diese Ansprüche in Rechtskraft erwachsen ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12020936","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 14","id":"NOR40214648","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **§. 14.**
 (1) Die gleichzeitige Anwendung mehrerer Executionsmittel ist gestattet; die Bewilligung kann jedoch auf einzelne Executionsmittel beschränkt werden, wenn aus dem Executionsantrage offenbar erhellt, dass bereits eines oder mehrere der beantragten Executionsmittel zur Befriedigung des betreibenden Gläubigers hinreichen.
 (2) Ist eine Exekution auf eine Gehaltsforderung oder eine andere in fortlaufenden Bezügen bestehende Forderung anhängig, so ist zur Hereinbringung derselben Forderung eine Exekution auf bewegliche körperliche Sachen erst dann zu vollziehen, wenn
-- 1. die Exekution nach § 294a erfolglos geblieben ist, weil der Hauptverband der österreichischen Sozialversicherungsträger die Anfrage des Gerichts nach § 294a nicht positiv beantwortet hat, oder
+- 1. die Exekution nach § 294a erfolglos geblieben ist, weil der Dachverband der Sozialversicherungsträger die Anfrage des Gerichts nach § 294a nicht positiv beantwortet hat, oder
 - 2. der Drittschuldner in seiner Erklärung die gepfändete Forderung nicht als begründet anerkannt oder keine Erklärung abgegeben hat oder
 - 3. der betreibende Gläubiger den Vollzug der Exekution auf bewegliche körperliche Sachen nach Erhalt der Erklärung des Drittschuldners beantragt.
 (3) Eine Exekution nach § 294a darf ein betreibender Gläubiger nach Bewilligung einer Exekution auf bewegliche körperliche Sachen erst dann beantragen, wenn seit Bewilligung ein Jahr vergangen ist oder der betreibende Gläubiger glaubhaft macht, daß er erst nach seinem Antrag auf Exekution auf bewegliche körperliche Sachen erfahren hat, daß dem Verpflichteten Forderungen im Sinn des § 290a zustehen.
@@ -485,12 +485,12 @@ so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Recurs gegen 
 § 46. Das Vollstreckungsorgan darf mit der Vollziehung der ihm aufgetragenen Exekutionshandlung nur dann innehalten, wenn ihm nachgewiesen wird, dass der betreibende Gläubiger nach Erlassung des Exekutionstitels befriedigt worden ist, Stundung bewilligt hat oder von der Fortsetzung des Exekutionsverfahrens abgestanden ist.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40066129","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
+<!-- {"label":"§ 47","id":"NOR40214649","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Vermögensverzeichnis**
 § 47. (1) Wenn der betreibende Gläubiger nichts anderes beantragt, hat der Verpflichtete unter Angabe seines Geburtsdatums gegenüber dem Gericht sein gesamtes Vermögen anzugeben (Vermögensverzeichnis), wenn
 - 1. der Vollzug einer Exekution auf bewegliche körperliche Sachen erfolglos geblieben ist, weil beim Verpflichteten keine pfändbaren Sachen oder nur solche Sachen vorgefunden wurden, deren Unzulänglichkeit sich mit Rücksicht auf ihren geringen Wert oder auf die daran zugunsten anderer Gläubiger bereits begründeten Pfandrechte klar ergibt oder die von dritten Personen in Anspruch genommen werden, oder wenn
-- 2. eine Forderungsexekution nach § 294a erfolglos geblieben ist, weil der Hauptverband der österreichischen Sozialversicherungsträger die Anfrage des Gerichts nach § 294a nicht positiv beantwortet hat, oder wenn der Erlös dieser Exekution voraussichtlich nicht ausreichen wird, die vollstreckbare Forderung samt Nebengebühren im Lauf eines Jahres zu tilgen.
+- 2. eine Forderungsexekution nach § 294a erfolglos geblieben ist, weil der Dachverband der Sozialversicherungsträger die Anfrage des Gerichts nach § 294a nicht positiv beantwortet hat, oder wenn der Erlös dieser Exekution voraussichtlich nicht ausreichen wird, die vollstreckbare Forderung samt Nebengebühren im Lauf eines Jahres zu tilgen.
 (2) Im Vermögensverzeichnis hat der Verpflichtete insbesondere
 - 1. bei Vermögensstücken anzugeben, wo sie sich befinden; bei Sachen, die zugleich gepfändet werden, genügt ein Hinweis auf das Pfändungsprotokoll;
 - 2. bei Forderungen die Person des Schuldners und den Schuldgrund anzugeben. Ist eine Forderung streitig oder vermutlich nicht zur Gänze einbringlich, so ist darauf hinzuweisen. Die Beweismittel sind zu bezeichnen.
@@ -3219,18 +3219,20 @@ In diesen Fällen hat jede Partei ihre Kosten selbst zu tragen.
 (4) Der Drittschuldner kann das Zahlungsverbot mit Rekurs anfechten oder dem Exekutionsgericht anzeigen, daß die Exekutionsführung nach den darüber bestehenden Vorschriften unzulässig sei.
 
 ## § 294a
-<!-- {"label":"§ 294a","id":"NOR12038176","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 294a","id":"NOR40214650","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Unbekannter Drittschuldner**
 § 294a. (1) Behauptet der Gläubiger, daß dem Verpflichteten Forderungen im Sinn des § 290a zustünden, er jedoch den bzw. die Drittschuldner nicht kenne, so gelten nachstehende Besonderheiten:
 - 1. Der Drittschuldner muß im Exekutionsantrag nicht, die Forderung muß nicht näher bezeichnet sein. Es ist jedoch das Geburtsdatum des Verpflichteten anzugeben.
-- 2. Das Exekutionsgericht hat den Hauptverband der österreichischen Sozialversicherungsträger um die Bekanntgabe zu ersuchen, ob nach den bei ihm gespeicherten Daten (§ 31 Abs. 4 Z 3 ASVG) der Verpflichtete in einer Rechtsbeziehung steht, aus der ihm Forderungen im Sinn des § 290a zustehen können, und bejahendenfalls mit wem.
-- 3. Gibt der Hauptverband der österreichischen Sozialversicherungsträger einen oder mehrere mögliche Drittschuldner bekannt, so hat das Gericht mit den in § 294 vorgesehenen Zustellungen an den Verpflichteten und den bzw. die Drittschuldner vorzugehen.
+- 2. Das Exekutionsgericht hat den Dachverband der Sozialversicherungsträger um die Bekanntgabe zu ersuchen, ob nach den bei ihm gespeicherten Daten (§ 31 Abs. 4 Z 3 ASVG) der Verpflichtete in einer Rechtsbeziehung steht, aus der ihm Forderungen im Sinn des § 290a zustehen können, und bejahendenfalls mit wem.
+- 3. Gibt der Dachverband der Sozialversicherungsträger einen oder mehrere mögliche Drittschuldner bekannt, so hat das Gericht mit den in § 294 vorgesehenen Zustellungen an den Verpflichteten und den bzw. die Drittschuldner vorzugehen.
 (2) Ein Exekutionsantrag nach Abs. 1 darf vor Ablauf eines Jahres nach seiner Einbringung nur dann wiederholt werden, wenn glaubhaft gemacht wird, daß der Verpflichtete inzwischen eine derartige Forderung erworben hat.
 (3) Die Meldebehörden haben Personen, die ihnen eine Ausfertigung eines Exekutionstitels oder eine Ablichtung hievon vorlegen, aus dem Melderegister Auskunft über das Geburtsdatum des im Exekutionstitel genannten Schuldners zu erteilen.
-(4) Die Anfrage an den Hauptverband der österreichischen Sozialversicherungsträger und dessen Antwort sind mit Hilfe automationsunterstützter Datenverarbeitung durchzuführen. Hiefür gilt:
-- 1. Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Bundesminister für soziale Verwaltung und nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger die Durchführung der Anfrage und ihrer Beantwortung näher zu regeln, um ihre rasche, richtige und kostensparende Durchführung sicherzustellen.
-- 2. Die Sozialversicherungsträger und deren Hauptverband sind verpflichtet, die in Abs. 1 Z 2 angeführten Daten den Gerichten zu übermitteln.
+(4) Die Anfrage an den Dachverband der Sozialversicherungsträger und dessen Antwort sind mit Hilfe automationsunterstützter Datenverarbeitung durchzuführen. Hiefür gilt:
+- 1. Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Bundesminister für soziale Verwaltung und nach Anhörung des Dachverbandes der Sozialversicherungsträger die Durchführung der Anfrage und ihrer Beantwortung näher zu regeln, um ihre rasche, richtige und kostensparende Durchführung sicherzustellen.
+- 2. Die Sozialversicherungsträger und deren Hauptverband (Anm. 1) sind verpflichtet, die in Abs. 1 Z 2 angeführten Daten den Gerichten zu übermitteln.
+(__________________
+Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 295
 <!-- {"label":"§ 295","id":"NOR12021242","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -4077,7 +4079,7 @@ Zur Sicherung anderer Ansprüche können einstweilige Verfügungen getroffen wer
 (5) Die Möglichkeit der Anordnung einer einstweiligen Verfügung nach § 382 Abs. 1 Z 8 lit. a bleibt unberührt.
 
 ## § 382b
-<!-- {"label":"§ 382b","id":"NOR40105209","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 382b","id":"NOR40217857","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Schutz vor Gewalt in Wohnungen**
 § 382b. (1) Das Gericht hat einer Person, die einer anderen Person durch einen körperlichen Angriff, eine Drohung mit einem solchen oder ein die psychische Gesundheit erheblich beeinträchtigendes Verhalten das weitere Zusammenleben unzumutbar macht, auf deren Antrag
@@ -4088,7 +4090,7 @@ wenn die Wohnung der Befriedigung des dringenden Wohnbedürfnisses des Antragste
 (3) Verfahren in der Hauptsache im Sinne des § 391 Abs. 2 können Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe, Verfahren über die Aufteilung des ehelichen Gebrauchsvermögens und der ehelichen Ersparnisse und Verfahren zur Klärung der Benützungsberechtigung an der Wohnung sein.
 
 ## § 382c
-<!-- {"label":"§ 382c","id":"NOR40163875","since":"2014-08-12","amended_by":"BGBl. I Nr. 69/2014"} -->
+<!-- {"label":"§ 382c","id":"NOR40217858","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Verfahren und Anordnung**
 § 382c. (1) Von der Anhörung des Antragsgegners vor Erlassung der einstweiligen Verfügung nach § 382b Abs. 1 ist insbesondere abzusehen, wenn eine weitere Gefährdung durch den Antragsgegner unmittelbar droht. Dies kann sich vor allem aus einem Bericht der Sicherheitsbehörde ergeben, den das Gericht von Amts wegen beizuschaffen hat; die Sicherheitsbehörden sind verpflichtet, solche Berichte den Gerichten unverzüglich zu übersenden. Wird jedoch der Antrag ohne unnötigen Aufschub nach einem Betretungsverbot gestellt (§ 38a Abs. 7 SPG), ist dieser dem Antragsgegner unverzüglich zuzustellen.
@@ -4100,7 +4102,7 @@ unverzüglich zu verständigen.
 (4) Hat der Antragsgegner gegenüber Organen des öffentlichen Sicherheitsdienstes aus Anlaß einer Wegweisung nach § 38a Abs. 3 SPG eine Abgabestelle bekanntgegeben, so gilt diese als Abgabestelle für das gerichtliche Verfahren. Hat der Antragsgegner eine solche Bekanntgabe trotz Hinweises auf die Rechtsfolgen unterlassen, so können die Zustellungen im Verfahren über die einstweilige Verfügung durch Hinterlegung so lange ohne vorausgehenden Zustellversuch vorgenommen werden (§§ 8 und 23 Zustellgesetz), bis dem Gericht eine Abgabestelle bekanntgegeben wird.
 
 ## § 382d
-<!-- {"label":"§ 382d","id":"NOR40041601","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 382d","id":"NOR40217859","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Vollzug**
 § 382d. (1) Einstweilige Verfügungen nach § 382b sind sofort von Amts wegen oder auf Antrag zu vollziehen.
@@ -4109,7 +4111,7 @@ unverzüglich zu verständigen.
 (4) Das Gericht kann auch die Sicherheitsbehörden mit dem Vollzug einer einstweiligen Verfügung nach § 382b durch die ihnen zur Verfügung stehenden Organe des öffentlichen Sicherheitsdienstes beauftragen. In diesem Fall sind diese Organe als Vollstreckungsorgane jeweils auf Ersuchen des Antragstellers verpflichtet, den einer einstweiligen Verfügung nach § 382b entsprechenden Zustand durch unmittelbare Befehls- und Zwangsgewalt herzustellen und dem Gericht, das die einstweilige Verfügung erlassen hat, darüber zu berichten.
 
 ## § 382e
-<!-- {"label":"§ 382e","id":"NOR40105210","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 382e","id":"NOR40217860","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Allgemeiner Schutz vor Gewalt**
 § 382e. (1) Das Gericht hat einer Person, die einer anderen Person durch einen körperlichen Angriff, eine Drohung mit einem solchen oder ein die psychische Gesundheit erheblich beeinträchtigendes Verhalten das weitere Zusammentreffen unzumutbar macht, auf deren Antrag
@@ -4128,7 +4130,7 @@ soweit dem nicht schwerwiegende Interessen des Antragsgegners zuwiderlaufen.
 (2) Der einstweilige Mietzins nach Abs. 1 ist mit dem in § 45 Abs. 1 oder 2 MRG für den jeweiligen Mietgegenstand vorgesehenen Betrag zuzüglich des im Antragszeitpunkt für den Mietgegenstand vorgeschriebenen gleichbleibenden Teilbetrags an Betriebskosten und öffentlichen Abgaben nach § 21 Abs. 3 MRG festzusetzen. Liegt aber der vertraglich vereinbarte Hauptmietzins unter dem für den Mietgegenstand geltenden Betrag nach § 45 Abs. 1 oder 2 MRG, so ist der Festsetzung des einstweiligen Mietzinses die Mietzinsvereinbarung zugrunde zu legen. § 15 Abs. 2 MRG ist anzuwenden. Bei einer Wohnung ist für die Bescheinigung der Ausstattungskategorie deren Anführung in der Mietvertragsurkunde ausreichend.
 
 ## § 382g
-<!-- {"label":"§ 382g","id":"NOR40202620","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 382g","id":"NOR40217861","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Schutz vor Eingriffen in die Privatsphäre**
 § 382g. (1) Der Anspruch auf Unterlassung von Eingriffen in die Privatsphäre kann insbesondere durch folgende Mittel gesichert werden:
@@ -4230,7 +4232,7 @@ soweit dem nicht schwerwiegende Interessen des Antragsgegners zuwiderlaufen.
 (4) Die Bewilligung einer einstweiligen Verfügung nach § 382 Abs. 1 Z 8 lit. a, §§ 382a, 382b, 382e oder 382g kann nicht von einer Sicherheitsleistung abhängig gemacht werden.
 
 ## § 391
-<!-- {"label":"§ 391","id":"NOR12021344","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 391","id":"NOR40217862","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **§. 391.**
 (1) Der Beschluss, durch welchen eine einstweilige Verfügung bewilligt wird, hat die Zeit, für welche diese Verfügung getroffen wird, und im Falle der Anordnung einer gerichtlichen Hinterlegung der Sachen oder der Vornahme von Handlungen die Frist zu bestimmen, innerhalb welcher der Gegner der gefährdeten Partei diesem Auftrage nachzukommen hat. Ferner ist in dem Beschlusse, sofern dies nach Beschaffenheit des Falles zur Sicherung des Antragstellers genügt, ein Geldbetrag festzustellen, durch dessen gerichtliche Hinterlegung die Vollziehung der bewilligten Verfügung gehemmt und der Gegner der gefährdeten Partei zu dem Antrage auf Aufhebung der bereits vollzogenen Verfügung berechtigt wird.
@@ -4259,7 +4261,7 @@ soweit dem nicht schwerwiegende Interessen des Antragsgegners zuwiderlaufen.
 (2) Wurde die einstweilige Verfügung offenbar muthwillig erwirkt, so ist der Partei überdies auf Antrag ihres Gegners eine vom Gericht mit Rücksicht auf die besonderen Umstände des einzelnen Falles zu bemessende Muthwillensstrafe aufzuerlegen.
 
 ## § 395
-<!-- {"label":"§ 395","id":"NOR12021348","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 395","id":"NOR40217863","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **§. 395.**
 (1) Für die Zustellung des eine einstweilige Verfügung bewilligenden Beschlusses an den Gegner der gefährdeten Partei, an den Drittschuldner und an den Inhaber der mit Verbot belegten Sachen sind die für die Zustellung von Klagen geltenden Bestimmungen maßgebend.
@@ -4289,7 +4291,7 @@ Die Vollziehung einer bewilligten Verfügung ist, soferne sie nicht wegen eines 
 (2) Das Gericht kann die Bestätigung, Abänderung oder Aufhebung der getroffenen Verfügung von der Leistung einer von ihm nach freiem Ermessen zu bestimmenden Sicherheit abhängig machen.
 
 ## § 399
-<!-- {"label":"§ 399","id":"NOR40066156","since":"2005-09-01","amended_by":"BGBl. I Nr. 68/2005"} -->
+<!-- {"label":"§ 399","id":"NOR40217864","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Aufhebung oder Einschränkung der getroffenen Verfügung.**
 **§. 399.**
@@ -4361,10 +4363,10 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 (4) Der Widerspruch muss innerhalb von vierzehn Tagen nach Zustellung des Beschlusses erhoben werden. Zufolge erhobenen Widerspruches ist über die Rechtmäßigkeit der Anpassung mündlich zu verhandeln und mit Beschluss zu entscheiden.
 
 ## § 405
-<!-- {"label":"§ 405","id":"NOR40187935","since":"2017-01-02","amended_by":"BGBl. I Nr. 100/2016"} -->
+<!-- {"label":"§ 405","id":"NOR40214651","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Anpassung von Bruchteilstiteln**
-§ 405. (1) Wird aufgrund von ausländischen Exekutionstiteln Unterhalt oder eine Forderung auf sonstige wiederkehrende Leistungen, die auf demselben Rechtsgrund beruhen, in einem Bruchteil der Bezüge geschuldet, so hat das Gericht vor Bewilligung der Exekution der vom betreibenden Gläubiger bekannt gegebenen oder der vom Hauptverband der österreichischen Sozialversicherungsträger erhobenen bezugauszahlenden Person aufzutragen, sich binnen vier Wochen über das Ausmaß der Bezüge zu erklären. Der Beschluss kann durch ein Rechtsmittel nicht angefochten werden. Bei Säumnis hat das Gericht von Amts wegen eine neuerliche Frist zu bestimmen und für den Fall der erneuten Säumnis eine Ordnungsstrafe anzudrohen. Nach fruchtlosem Ablauf dieser neuerlichen Frist ist die Ordnungsstrafe zu vollziehen und zugleich unter jeweiliger Bestimmung einer weiteren Frist eine Ordnungsstrafe anzudrohen. Der Vollzug erfolgt von Amts wegen. § 301 Abs. 2 und 3 dritter und vierter Satz sind anzuwenden.
+§ 405. (1) Wird aufgrund von ausländischen Exekutionstiteln Unterhalt oder eine Forderung auf sonstige wiederkehrende Leistungen, die auf demselben Rechtsgrund beruhen, in einem Bruchteil der Bezüge geschuldet, so hat das Gericht vor Bewilligung der Exekution der vom betreibenden Gläubiger bekannt gegebenen oder der vom Dachverband der Sozialversicherungsträger erhobenen bezugauszahlenden Person aufzutragen, sich binnen vier Wochen über das Ausmaß der Bezüge zu erklären. Der Beschluss kann durch ein Rechtsmittel nicht angefochten werden. Bei Säumnis hat das Gericht von Amts wegen eine neuerliche Frist zu bestimmen und für den Fall der erneuten Säumnis eine Ordnungsstrafe anzudrohen. Nach fruchtlosem Ablauf dieser neuerlichen Frist ist die Ordnungsstrafe zu vollziehen und zugleich unter jeweiliger Bestimmung einer weiteren Frist eine Ordnungsstrafe anzudrohen. Der Vollzug erfolgt von Amts wegen. § 301 Abs. 2 und 3 dritter und vierter Satz sind anzuwenden.
 (2) Das Gericht hat aufgrund der Erklärung der bezugauszahlenden Person den Umfang der zu vollstreckenden Forderung in der Exekutionsbewilligung festzusetzen, den laufenden Unterhalt mit einem Durchschnittswert aus den letzten sechs Monaten. Gegen die Höhe des festgesetzten Betrages können die Parteien Widerspruch erheben. § 404 Abs. 4 ist anzuwenden.
 (3) Bei einer wesentlichen Verschlechterung der Bezüge ist auf Antrag des Verpflichteten die Exekution einzuschränken. Ein Exekutionsantrag nach Abs. 1 darf vor Ablauf eines Jahres nach seiner Einbringung nur dann wiederholt werden, wenn glaubhaft gemacht wird, dass sich die Bezüge wesentlich geändert haben.
 (4) Für die mit der Abgabe der Erklärung verbundenen Kosten stehen der bezugauszahlenden Person 35 Euro als Ersatz zu. § 302 Abs. 2 ist anzuwenden.

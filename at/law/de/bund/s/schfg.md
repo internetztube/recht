@@ -1118,11 +1118,11 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 - 5. die Höhe der vom Prüfungskandidaten zu entrichtenden Prüfungsgebühr.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40104789","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 81","id":"NOR40215338","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Finanzielle Leistungsfähigkeit**
 § 81. (1) Der Konzessionswerber hat durch geeignete Unterlagen nachzuweisen, daß er über wirtschaftliche Mittel in einem für die Aufnahme und Fortführung des Schifffahrtsbetriebes hinreichenden Ausmaß wird verfügen können, die zu mehr als 50 vom Hundert von EWR-Staatsangehörigen stammen. Hinreichende wirtschaftliche Mittel sind insbesondere dann nicht gegeben, wenn erhebliche Rückstände an Steuern und, soweit dies in Betracht kommt, an Beiträgen zur Sozialversicherung bestehen, die aus unternehmerischer Tätigkeit geschuldet werden.
-(2) Als Nachweis über die Verfügbarkeit finanzieller Mittel kommen insbesondere Kreditgarantien oder Gutachten beeideter Wirtschaftsprüfer, als Nachweis über das Nichtvorhandensein von Rückständen an Steuern und Sozialversicherungsbeiträgen insbesondere eine Unbedenklichkeitsbescheinigung des zuständigen Finanzamtes und eine entsprechende Erklärung der zuständigen Gebietskrankenkasse in Betracht.
+(2) Als Nachweis über die Verfügbarkeit finanzieller Mittel kommen insbesondere Kreditgarantien oder Gutachten beeideter Wirtschaftsprüfer, als Nachweis über das Nichtvorhandensein von Rückständen an Steuern und Sozialversicherungsbeiträgen insbesondere eine Unbedenklichkeitsbescheinigung des zuständigen Finanzamtes und eine entsprechende Erklärung der Österreichischen Gesundheitskasse in Betracht.
 (3) Die in Abs. 2 genannten Nachweise dürfen bei Antragstellung nicht älter als drei Monate sein.
 
 ## § 82
