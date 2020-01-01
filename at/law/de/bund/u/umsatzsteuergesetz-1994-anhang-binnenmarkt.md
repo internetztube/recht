@@ -63,6 +63,27 @@ Erwerb durch diplomatische Missionen und zwischenstaatliche Einrichtungen
 - 2. im Inland ansässige zwischenstaatliche Einrichtungen.
 Diese Einrichtungen gelten nicht als Erwerber im Sinne des Abs. 2 Z 2. Die Abs. 7 bis 9 bleiben unberührt.
 
+## Art. 1a
+<!-- {"label":"Art. 1a","id":"NOR40219090","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+
+**Konsignationslagerregelung**
+Art. 1a. (1) Das Verbringen eines Gegenstandes gemäß Art. 1 Abs. 3 gilt nicht als innergemeinschaftlicher Erwerb gegen Entgelt (Konsignationslagerregelung), wenn
+  - a) die Gegenstände vom Unternehmer oder auf seine Rechnung von einem Dritten in das Inland im Hinblick darauf befördert oder versandt werden, um zu einem späteren Zeitpunkt an einen anderen Unternehmer geliefert zu werden, der gemäß einer bestehenden Vereinbarung zwischen den beiden Unternehmern zum Erwerb des Eigentums an diesen Gegenständen berechtigt ist (geplanter Erwerber);
+  - b) der Unternehmer im Inland weder sein Unternehmen betreibt noch eine Betriebstätte hat;
+  - c) dem Unternehmer die Identität und die inländische Umsatzsteuer-Identifikationsnummer des geplanten Erwerbers zum Zeitpunkt des Beginns der Beförderung oder Versendung bekannt sind und der Unternehmer diese Informationen in die Zusammenfassende Meldung gemäß Art. 21 Abs. 3 aufnimmt; und
+  - d) der Unternehmer die Verbringung der Gegenstände in das Register gemäß Abs. 6 einträgt.
+(2) Wurde ein Gegenstand gemäß Abs. 1 verbracht und wird der Gegenstand, wie geplant, innerhalb der in Abs. 3 genannten Frist an den Erwerber geliefert, gelten die Voraussetzungen des Art. 1 Abs. 2 Z 1 in diesem Zeitpunkt als erfüllt.
+(3) Werden die Gegenstände nicht innerhalb von 12 Monaten nach ihrer Ankunft im Inland an den geplanten Erwerber geliefert und ist keiner der in Abs. 4 Z 1 oder Abs. 5 genannten Umstände eingetreten, liegt ein innergemeinschaftlicher Erwerb gegen Entgelt gemäß Art. 1 Abs. 3 am Tag nach Ablauf dieses Zeitraums vor.
+(4) Kein Verbringen eines Gegenstandes gemäß Art. 1 Abs. 3 liegt vor, wenn vor der Lieferung an den geplanten Erwerber und innerhalb des in Abs. 3 genannten Zeitraums:
+- 1. der Gegenstand in den Mitgliedstaat zurückgesandt wird, von dem aus er befördert oder versandt wurde und der Unternehmer den Rückversand in das Register gemäß Abs. 6 einträgt; oder
+- 2. der geplante Erwerber durch einen anderen Erwerber ersetzt wird, die Voraussetzungen gemäß Abs. 1 sinngemäß erfüllt sind und der Unternehmer die Ersetzung in das Register gemäß Abs. 6 einträgt.
+(5) Ist eine der Voraussetzungen gemäß Abs. 1 und Abs. 4 Z 2 innerhalb des in Abs. 3 genannten Zeitraums nicht mehr erfüllt, liegt ein innergemeinschaftlicher Erwerb gegen Entgelt gemäß Art. 1 Abs. 3 vor:
+- 1. unmittelbar vor der Lieferung, wenn die Gegenstände an eine andere Person als den geplanten Erwerber geliefert werden;
+- 2. unmittelbar vor dem Beginn dieser Beförderung oder Versendung, wenn die Gegenstände in ein anderes Land als den Mitgliedstaat, aus dem sie ursprünglich verbracht wurden, befördert oder versandt werden;
+- 3. an dem Tag, an dem die Gegenstände tatsächlich abhandenkamen oder zerstört wurden, oder – falls ein solcher Tag nicht bestimmt werden kann – an dem Tag, an dem die Zerstörung oder das Fehlen der Gegenstände festgestellt wurde, bei Zerstörung, Verlust oder Diebstahl der Gegenstände;
+- 4. zum Zeitpunkt, zu dem die betreffende Voraussetzung nicht mehr erfüllt ist, in allen anderen Fällen.
+(6) Unternehmer, die Gegenstände im Rahmen dieser Konsignationslagerregelung verbringen, sowie geplante Erwerber gemäß Abs. 1 lit. a müssen ein Register führen, das es den Steuerbehörden ermöglicht, die korrekte Anwendung des genannten Artikels zu überprüfen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12054190","since":"1995-01-01"} -->
 
@@ -70,21 +91,22 @@ Diese Einrichtungen gelten nicht als Erwerber im Sinne des Abs. 2 Z 2. Die Abs. 
 Art. 2. Wer im Inland ein neues Fahrzeug liefert, das bei der Lieferung in das übrige Gemeinschaftsgebiet gelangt, wird, wenn er nicht Unternehmer im Sinne des § 2 ist, für diese Lieferung wie ein Unternehmer behandelt. Dasselbe gilt, wenn der Lieferer eines neuen Fahrzeugs Unternehmer im Sinne des § 2 ist und die Lieferung nicht im Rahmen des Unternehmens ausführt.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40143629","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 3","id":"NOR40219086","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Lieferung**
 Art. 3. (1) Als Lieferung gegen Entgelt gilt:
-- 1. Das Verbringen eines Gegenstandes des Unternehmens aus dem Inland in das übrige Gemeinschaftsgebiet durch einen Unternehmer zu seiner Verfügung, ausgenommen einer nur vorübergehenden Verwendung, auch wenn der Unternehmer den Gegenstand in das Inland eingeführt hat. Der Unternehmer gilt als Lieferer. Eine vorübergehende Verwendung liegt vor, wenn der Unternehmer den Gegenstand verwendet:
-  - a) zur Ausführung einer Werklieferung oder einer Lieferung, bei der sich der Lieferort nach Art. 3 Abs. 3 bestimmt;
-  - b) zur Ausführung einer Lieferung, deren Lieferort sich nach § 3 Abs. 11 bestimmt;
-  - c) zur Ausführung einer steuerfreien Lieferung im Sinne des § 7 oder Art. 7;
+Das Verbringen eines Gegenstandes des Unternehmens aus dem Inland in das übrige Gemeinschaftsgebiet durch einen Unternehmer zu seiner Verfügung, ausgenommen einer nur vorübergehenden Verwendung, auch wenn der Unternehmer den Gegenstand in das Inland eingeführt hat. Der Unternehmer gilt als Lieferer. Eine vorübergehende Verwendung liegt vor, wenn der Unternehmer den Gegenstand verwendet:
+- a) zur Ausführung einer Werklieferung oder einer Lieferung, bei der sich der Lieferort nach Art. 3 Abs. 3 bestimmt;
+- b) zur Ausführung einer Lieferung, deren Lieferort sich nach § 3 Abs. 11 bestimmt;
+- c) zur Ausführung einer steuerfreien Lieferung im Sinne des § 7 oder Art. 7;
 (Anm.: lit. d aufgehoben durch BGBl. Nr. 756/1996)
-  - e) für Arbeiten an dem Gegenstand oder die Begutachtung dieses Gegenstandes durch einen anderen Unternehmer, sofern der Gegenstand nach Erbringung der sonstigen Leistung wieder zur Verfügung des Auftraggebers in den Mitgliedstaat gelangt, von dem aus der Gegenstand versendet oder befördert worden ist;
-  - f) vorübergehend zur Ausführung einer sonstigen Leistung und der Unternehmer im Inland einen Wohnsitz oder Sitz hat;
-  - g) während höchstens 24 Monaten in dem Gebiet eines anderen Mitgliedstaats, in dem für die Einfuhr des gleichen Gegenstands aus einem Drittland im Hinblick auf eine vorübergehende Verwendung die Regelung über die vollständige Befreiung von Eingangsabgaben bei der vorübergehenden Einfuhr gelten würde.
-  - h) zur Ausführung einer Lieferung von Gas über ein Erdgasnetz im Gebiet der Gemeinschaft oder ein an ein solches Netz angeschlossenes Netz, von Elektrizität oder von Wärme oder Kälte über Wärme- oder Kältenetze, wenn sich der Ort dieser Lieferungen nach § 3 Abs. 13 oder 14 bestimmt.
+- e) für Arbeiten an dem Gegenstand oder die Begutachtung dieses Gegenstandes durch einen anderen Unternehmer, sofern der Gegenstand nach Erbringung der sonstigen Leistung wieder zur Verfügung des Auftraggebers in den Mitgliedstaat gelangt, von dem aus der Gegenstand versendet oder befördert worden ist;
+- f) vorübergehend zur Ausführung einer sonstigen Leistung und der Unternehmer im Inland einen Wohnsitz oder Sitz hat;
+- g) während höchstens 24 Monaten in dem Gebiet eines anderen Mitgliedstaats, in dem für die Einfuhr des gleichen Gegenstands aus einem Drittland im Hinblick auf eine vorübergehende Verwendung die Regelung über die vollständige Befreiung von Eingangsabgaben bei der vorübergehenden Einfuhr gelten würde.
+- h) zur Ausführung einer Lieferung von Gas über ein Erdgasnetz im Gebiet der Gemeinschaft oder ein an ein solches Netz angeschlossenes Netz, von Elektrizität oder von Wärme oder Kälte über Wärme- oder Kältenetze, wenn sich der Ort dieser Lieferungen nach § 3 Abs. 13 oder 14 bestimmt.
 Bei Wegfall der unter lit. a bis g genannten Bedingungen gilt die Verbringung in diesem Zeitpunkt als erfolgt;
-(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 756/1996)
+**Konsignationslagerregelung**
+(2) Das Verbringen eines Gegenstandes gemäß Abs. 1 im Rahmen einer Konsignationslagerregelung gilt nicht als Lieferung gegen Entgelt. Art. 1a ist sinngemäß anzuwenden.
 Versandhandel
 (3) Wird bei einer Lieferung der Gegenstand durch den Lieferer oder einen von ihm beauftragten Dritten aus dem Gebiet eines Mitgliedstaates in das Gebiet eines anderen Mitgliedstaates befördert oder versendet, so gilt die Lieferung nach Maßgabe der Abs. 4 bis 7 dort als ausgeführt, wo die Beförderung oder Versendung endet. Das gilt auch, wenn der Lieferer den Gegenstand in das Gemeinschaftsgebiet eingeführt hat.
 (4) Abs. 3 ist anzuwenden, wenn der Abnehmer
@@ -143,20 +165,20 @@ Weiters ist Voraussetzung für die Anwendung der Steuerbefreiung, dass der Schul
 (5) § 6 Abs. 1 Z 27 gilt nicht für die innergemeinschaftliche Lieferung neuer Fahrzeuge.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12054866","since":"1996-12-31","amended_by":"BGBl. Nr. 756/1996"} -->
+<!-- {"label":"Art. 7","id":"NOR40219087","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Innergemeinschaftliche Lieferung**
 Art. 7. (1) Eine innergemeinschaftliche Lieferung (Art. 6 Abs. 1) liegt vor, wenn bei einer Lieferung die folgenden Voraussetzungen vorliegen:
-- 1. Der Unternehmer oder der Abnehmer hat den Gegenstand der Lieferung in das übrige Gemeinschaftsgebiet befördert oder versendet;
+- 1. Der Unternehmer oder der Abnehmer hat den Gegenstand der Lieferung in das übrige Gemeinschaftsgebiet befördert oder versendet. Wurde ein Gegenstand gemäß Art. 3 Abs. 2 im Rahmen einer Konsignationslagerregelung verbracht und wird der Gegenstand, innerhalb der in Art. 1a Abs. 3 genannten Frist an den geplanten Erwerber geliefert, gilt die Voraussetzung des ersten Satzes in diesem Zeitpunkt als erfüllt;
 - 2. der Abnehmer ist
   - a) ein Unternehmer, der den Gegenstand der Lieferung für sein Unternehmen erworben hat,
   - b) eine juristische Person, die nicht Unternehmer ist oder die den Gegenstand der Lieferung nicht für ihr Unternehmen erworben hat, oder
   - c) bei der Lieferung eines neuen Fahrzeuges auch jeder andere Erwerber und
-- 3. der Erwerb des Gegenstandes der Lieferung ist beim Abnehmer in einem anderen Mitgliedstaat steuerbar.
+- 3. der Erwerb des Gegenstandes der Lieferung ist beim Abnehmer in einem anderen Mitgliedstaat steuerbar;
+- 4. der Abnehmer im Sinne der Z 2 lit. a und lit. b hat dem Unternehmer, die in einem anderen Mitgliedstaat erteilte Umsatzsteuer-Identifikationsnummer mitgeteilt;
+- 5. der Unternehmer ist der Verpflichtung zur Abgabe einer Zusammenfassenden Meldung nach Art. 21 Abs. 3 nachgekommen oder hat sein Versäumnis zur Zufriedenheit der zuständigen Behörden ordnungsgemäß begründet.
 Der Gegenstand der Lieferung kann durch Beauftragte vor der Beförderung oder Versendung in das übrige Gemeinschaftsgebiet bearbeitet oder verarbeitet worden sein.
-(2) Als innergemeinschaftliche Lieferung gelten auch
-- 1. das einer Lieferung gleichgestellte Verbringen eines Gegenstandes (Art. 3 Abs. 1 Z 1) und
-(Anm.: Z 2 aufgehoben durch BGBl. Nr. 756/1996)
+(2) Als innergemeinschaftliche Lieferung gilt auch das einer Lieferung gleichgestellte Verbringen eines Gegenstandes (Art. 3 Abs. 1).
 (3) Die Voraussetzungen der Abs. 1 und 2 müssen vom Unternehmer buchmäßig nachgewiesen sein. Der Bundesminister für Finanzen kann durch Verordnung bestimmen, wie der Unternehmer den Nachweis zu führen hat, daß der Gegenstand in das übrige Gemeinschaftsgebiet befördert oder versendet worden ist.
 (4) Hat der Unternehmer eine Lieferung als steuerfrei behandelt, obwohl die Voraussetzungen nach Abs. 1 nicht vorliegen, so ist die Lieferung dennoch als steuerfrei anzusehen, wenn die Inanspruchnahme der Steuerbefreiung auf unrichtigen Angaben des Abnehmers beruht und der Unternehmer die Unrichtigkeit dieser Angaben auch bei Beachtung der Sorgfalt eines ordentlichen Kaufmanns nicht erkennen konnte. In diesem Fall schuldet der Abnehmer die entgangene Steuer. In Abholfällen hat der Unternehmer die Identität des Abholenden festzuhalten.
 
@@ -223,7 +245,7 @@ Art. 20. (1) Bei der Berechnung der Steuer ist die Summe der Umsätze gem. Art. 
 (2) Beim innergemeinschaftlichen Erwerb neuer Fahrzeuge durch andere Erwerber als die in Art. 1 Abs. 2 Z 2 genannten Personen ist die Steuer für jeden einzelnen steuerpflichtigen Erwerb zu berechnen (Fahrzeugeinzelbesteuerung).
 
 ## Art. 21
-<!-- {"label":"Art. 21","id":"NOR40143632","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 21","id":"NOR40219088","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 Voranmeldung und Vorauszahlung, Veranlagung
 **Nichtunternehmer**
@@ -231,23 +253,24 @@ Art. 21. (1) Die Bestimmung des § 21 gilt sinngemäß auch für juristische Per
 **Fahrzeugeinzelbesteuerung**
 (2) In den Fällen der Fahrzeugeinzelbesteuerung (Art. 20 Abs. 2) hat der Erwerber spätestens bis zum Ablauf eines Monates, nach dem die Steuerschuld entstanden ist (Fälligkeitstag), eine Steuererklärung auf amtlichem Vordruck abzugeben, in der er die zu entrichtende Steuer selbst zu berechnen hat (Steueranmeldung). Gibt der Erwerber die Steueranmeldung nicht ab oder erweist sich die Selbstberechnung als nicht richtig, so kann das Finanzamt die Steuer festsetzen. Die Steuer ist spätestens am Fälligkeitstag zu entrichten.
 **Zusammenfassende Meldung**
-(3) Der Unternehmer im Sinne des § 2 hat bis zum Ablauf des auf jeden Kalendermonat (Meldezeitraum) folgenden Kalendermonates, in dem er innergemeinschaftliche Warenlieferungen ausgeführt hat, beim Finanzamt eine Meldung abzugeben (Zusammenfassende Meldung), in der er die Angaben nach Abs. 6 zu machen hat. Das gilt auch, wenn er im übrigen Gemeinschaftsgebiet steuerpflichtige sonstige Leistungen ausgeführt hat, für die der Leistungsempfänger entsprechend Art. 196 der Richtlinie 2006/112/EG in der Fassung der Richtlinie 2008/8/EG die Steuer schuldet. Unternehmer, für die das Kalendervierteljahr der Voranmeldungszeitraum ist (§ 21 Abs. 2), haben diese Meldung bis zum Ablauf des auf jedes Kalendervierteljahr (Meldezeitraum) folgenden Kalendermonates abzugeben. Für die Anwendung dieser Vorschrift gelten auch nichtselbständige juristische Personen im Sinne des § 2 Abs. 2 Z 2 als Unternehmer, sofern sie eine eigene Umsatzsteuer-Identifikationsnummer haben. Die Zuständigkeit in Angelegenheiten der Zusammenfassenden Meldung richtet sich nach der Zuständigkeit für die Festsetzung der Umsatzsteuer des Unternehmers.
+(3) Der Unternehmer im Sinne des § 2 hat bis zum Ablauf des auf jeden Kalendermonat (Meldezeitraum) folgenden Kalendermonates, in dem er innergemeinschaftliche Warenlieferungen ausgeführt oder Gegenstände im Rahmen einer Konsignationslagerregelung gemäß Art. 3 Abs. 2 verbracht hat, beim Finanzamt eine Meldung abzugeben (Zusammenfassende Meldung), in der er die Angaben nach Abs. 6 zu machen hat. Das gilt auch, wenn er im übrigen Gemeinschaftsgebiet steuerpflichtige sonstige Leistungen ausgeführt hat, für die der Leistungsempfänger entsprechend Art. 196 der Richtlinie 2006/112/EG in der Fassung der Richtlinie 2008/8/EG die Steuer schuldet. Unternehmer, für die das Kalendervierteljahr der Voranmeldungszeitraum ist (§ 21 Abs. 2), haben diese Meldung bis zum Ablauf des auf jedes Kalendervierteljahr (Meldezeitraum) folgenden Kalendermonates abzugeben. Für die Anwendung dieser Vorschrift gelten auch nichtselbständige juristische Personen im Sinne des § 2 Abs. 2 Z 2 als Unternehmer, sofern sie eine eigene Umsatzsteuer-Identifikationsnummer haben. Die Zuständigkeit in Angelegenheiten der Zusammenfassenden Meldung richtet sich nach der Zuständigkeit für die Festsetzung der Umsatzsteuer des Unternehmers.
 (4) Eine innergemeinschaftliche Warenlieferung im Sinne dieser Vorschrift ist
 - 1. eine innergemeinschaftliche Lieferung im Sinne des Art. 7 Abs. 1 mit Ausnahme der Lieferungen neuer Fahrzeuge an Abnehmer ohne Umsatzsteuer-Identifikationsnummer;
-- 2. eine innergemeinschaftliche Lieferung im Sinne des Art. 7 Abs. 2 Z 1;
+- 2. eine innergemeinschaftliche Lieferung im Sinne des Art. 7 Abs. 2.
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 756/1996)
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 756/1996)
-(6) Die Zusammenfassende Meldung muß folgende Angaben enthalten:
+(6) Die Zusammenfassende Meldung muss folgende Angaben enthalten:
 - 1. für innergemeinschaftliche Warenlieferungen im Sinne des Abs. 4 Z 1
   - a) die Umsatzsteuer-Identifikationsnummer jedes Erwerbers, die ihm in einem anderen Mitgliedstaat erteilt worden ist und unter der die innergemeinschaftlichen Warenlieferungen an ihn ausgeführt worden sind, und
   - b) für jeden Erwerber die Summe der Bemessungsgrundlagen der an ihn ausgeführten innergemeinschaftlichen Warenlieferungen;
 - 2. für innergemeinschaftliche Warenlieferungen im Sinne des Abs. 4 Z 2
   - a) die Umsatzsteuer-Identifikationsnummern des Unternehmers in den Mitgliedstaaten, in die er Gegenstände verbracht hat und
   - b) die darauf entfallende Summe der Bemessungsgrundlagen;
+- 2a. für das Verbringen von Gegenständen im Rahmen einer Konsignationslagerregelung gemäß Art. 3 Abs. 2 die Umsatzsteuer-Identifikationsnummern der geplanten Erwerber im Sinne des Art. 1a Abs. 1 lit. a sowie jede Änderung der gemeldeten Angaben;
 - 3. für im übrigen Gemeinschaftsgebiet ausgeführte steuerpflichtige sonstige Leistungen, für die der Leistungsempfänger entsprechend Art. 196 der Richtlinie 2006/112/EG in der Fassung der Richtlinie 2008/8/EG die Steuer schuldet
   - a) die Umsatzsteuer-Identifikationsnummer jedes Leistungsempfängers, die ihm in einem anderen Mitgliedstaat erteilt worden ist und unter der die steuerpflichtigen sonstigen Leistungen an ihn erbracht worden sind, und
   - b) für jeden Leistungsempfänger die Summe der Bemessungsgrundlagen der an ihn erbrachten steuerpflichtigen sonstigen Leistungen.
-(7) Die Angaben nach Abs. 6 Z 1 und 2 sind für den Meldezeitraum zu machen, in dem die Rechnung für die innergemeinschaftliche Warenlieferung ausgestellt wird, spätestens jedoch für den Meldezeitraum, in dem der auf die Ausführung der innergemeinschaftlichen Warenlieferung folgende Monat endet.
+(7) Die Angaben nach Abs. 6 Z 1 und 2 sind für den Meldezeitraum zu machen, in dem die Rechnung für die innergemeinschaftliche Warenlieferung ausgestellt wird, spätestens jedoch für den Meldezeitraum, in dem der auf die Ausführung der innergemeinschaftlichen Warenlieferung folgende Monat endet. Die Angaben nach Abs. 6 Z 2a sind für den Meldezeitraum zu machen, in dem der auf die Verbringung der Gegenstände gemäß Art. 3 Abs. 2 bzw. die Änderung folgende Monat endet.
 Die Angaben nach Abs. 6 Z 3 sind für den Meldezeitraum zu machen, in dem die steuerpflichtige sonstige Leistung ausgeführt wird.
 (8) Erkennt der Unternehmer nachträglich, daß eine von ihm abgegebene Zusammenfassende Meldung unrichtig oder unvollständig ist, so ist er verpflichtet, die ursprüngliche Zusammenfassende Meldung innerhalb eines Monates zu berichtigen.
 (9) Die Zusammenfassende Meldung gilt als Steuererklärung. § 135 der Bundesabgabenordnung ist sinngemäß mit der Maßgabe anzuwenden, dass der Verspätungszuschlag 1% der Summe aller nach Abs. 6 Z 1 lit. b, Z 2 lit. b und Z 3 lit. b zu meldenden Bemessungsgrundlagen für innergemeinschaftliche Warenlieferungen im Sinne des Abs. 4 und im übrigen Gemeinschaftsgebiet ausgeführte steuerpflichtige sonstige Leistungen, für die der Leistungsempfänger entsprechend Art. 196 der Richtlinie 2006/112/EG in der Fassung der Richtlinie 2008/8/EG die Steuer schuldet, nicht übersteigen und höchstens 2 200 Euro betragen darf.
@@ -257,12 +280,12 @@ Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren 
 (11) Der Unternehmer im Sinne des § 2 hat für jeden Voranmeldungszeitraum in der Voranmeldung (§ 21 Abs. 1 und 2) die Bemessungsgrundlagen seiner innergemeinschaftlichen Lieferungen und seiner Lieferungen im Sinne des Art. 25 Abs. 5 gesondert zu erklären. Die Angaben sind in dem Voranmeldungszeitraum zu machen, in dem die Rechnung für die innergemeinschaftliche Lieferung ausgestellt wird, spätestens jedoch in dem Voranmeldungszeitraum, in dem der auf die Ausführung der innergemeinschaftlichen Lieferung folgende Monat endet. Der zweite Satz gilt für die Steuererklärung (§ 21 Abs. 4) entsprechend.
 
 ## Art. 24
-<!-- {"label":"Art. 24","id":"NOR40048959","since":"2003-12-31","amended_by":"BGBl. I Nr. 134/2003"} -->
+<!-- {"label":"Art. 24","id":"NOR40219089","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Innergemeinschaftlicher Warenverkehr mit Gebrauchtgegenständen, Kunstgegenständen, Sammlungsstücken und Antiquitäten**
 Art. 24. (1) Die Differenzbesteuerung gemäß § 24 findet keine Anwendung,
-- a) auf die Lieferung eines Gegenstandes, den der Wiederverkäufer innergemeinschaftlich erworben hat, wenn auf die Lieferung des Gegenstandes an den Wiederverkäufer die Steuerbefreiung für innergemeinschaftliche Lieferungen im übrigen Gemeinschaftsgebiet angewendet worden ist,
-- b) auf die innergemeinschaftliche Lieferung neuer Fahrzeuge im Sinne des Art. 1 Abs. 8 und 9.
+  - a) auf die Lieferung eines Gegenstandes, den der Wiederverkäufer innergemeinschaftlich erworben hat, wenn auf die Lieferung des Gegenstandes an den Wiederverkäufer die Steuerbefreiung für innergemeinschaftliche Lieferungen im übrigen Gemeinschaftsgebiet angewendet worden ist. Dies gilt nicht für Kunstgegenstände, die vom Urheber oder dessen Rechtsnachfolgern geliefert wurden;
+  - b) auf die innergemeinschaftliche Lieferung neuer Fahrzeuge im Sinne des Art. 1 Abs. 8 und 9.
 (2) Der innergemeinschaftliche Erwerb unterliegt nicht der Umsatzsteuer, wenn auf die Lieferung der Gegenstände an den Erwerber im Sinne des Art. 1 Abs. 2 im übrigen Gemeinschaftsgebiet die Differenzbesteuerung (§ 24) angewendet worden ist.
 (3) Die Anwendung des Art. 3 Abs. 3 und die Steuerbefreiung für innergemeinschaftliche Lieferungen (Art. 7 Abs. 1) sind bei der Differenzbesteuerung (§ 24) ausgeschlossen.
 
