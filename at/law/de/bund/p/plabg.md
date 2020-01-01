@@ -12,6 +12,61 @@ language_status: "official"
 
 # Prüfung lohnabhängiger Abgaben und Beiträge
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40210403","since":"2020-01-01"} -->
+
+**1. Abschnitt**
+**Prüfdienst für lohnabhängige Abgaben und Beiträge**
+**Einrichtung**
+§ 1. Der Bundesminister für Finanzen hat einen Prüfdienst für lohnabhängige Abgaben und Beiträge (PLAB) einzurichten. Der Wirkungsbereich des Prüfdienstes für lohnabhängige Abgaben und Beiträge erstreckt sich auf das gesamte Bundesgebiet.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40210404","since":"2020-01-01"} -->
+
+**Organisation**
+§ 2. (1) Die Leitung des Prüfdienstes für lohnabhängige Abgaben und Beiträge erfolgt durch den Vorstand. Ihm obliegt insbesondere die organisatorische, personelle, wirtschaftliche und finanzielle Leitung.
+(2) Dem Vorstand können für die fachliche Leitung Fachvorstände zur Seite gestellt werden. Einer der Fachvorstände hat im Fall der Verhinderung des Vorstandes dessen Aufgaben als sein Stellvertreter wahrzunehmen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40210405","since":"2020-01-01"} -->
+
+**Aufgaben**
+§ 3. Dem Prüfdienst für lohnabhängige Abgaben und Beiträge obliegt
+- 1. die Durchführung der Prüfung lohnabhängiger Abgaben und Beiträge (§ 4) im Auftrag des Finanzamtes der Betriebsstätte des Arbeitgebers (§ 81 des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988);
+- 2. die Durchführung von allgemeinen Aufsichts- und Erhebungsmaßnahmen nach Maßgabe des § 5 Abs. 1 und 2.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40210406","since":"2020-01-01"} -->
+
+**Prüfung lohnabhängiger Abgaben und Beiträge**
+§ 4. Die Prüfung lohnabhängiger Abgaben und Beiträge stellt eine Außenprüfung gemäß § 147 der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, dar und umfasst
+- 1. die Lohnsteuerprüfung gemäß § 86 EStG 1988,
+- 2. die Sozialversicherungsprüfung gemäß § 41a des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, und
+- 3. die Kommunalsteuerprüfung gemäß § 14 des Kommunalsteuergesetzes 1993, BGBl. Nr. 819/1993.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40210407","since":"2020-01-01"} -->
+
+**Allgemeine Aufsichts- und Erhebungsmaßnahmen**
+§ 5. (1) Die Organe des Prüfdienstes für lohnabhängige Abgaben und Beiträge sind berechtigt, für Zwecke der Erhebung von lohnabhängigen Abgaben und Beiträgen die allgemeinen Aufsichts- und Erhebungsmaßnahmen gemäß § 143 bis § 146 BAO und gemäß § 42 und § 43 ASVG durchzuführen.
+(2) Der Prüfdienst für lohnabhängige Abgaben und Beiträge hat allgemeine Aufsichts- und Erhebungsmaßnahmen (§ 143 bis § 146 BAO bzw. § 42 und § 43 ASVG) auf Anforderung
+- 1. des Finanzamts der Betriebsstätte (§ 81 EStG 1988),
+- 2. der Österreichischen Gesundheitskasse oder
+- 3. der Gemeinde
+durchzuführen.
+(3) Die Organe des Prüfdienstes für lohnabhängige Abgaben und Beiträge sind berechtigt, für die Erfüllung ihrer Aufgaben (§ 3) die Befugnisse gemäß § 12 des Abgabenverwaltungsorganisationsgesetzes 2010, BGBl. I Nr. 9/2010, wahrzunehmen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40210408","since":"2020-01-01"} -->
+
+**Zurechnung**
+§ 6. Das Organ des Prüfdienstes für lohnabhängige Abgaben und Beiträge wird
+- 1. bei der Durchführung
+  - – der Lohnsteuerprüfung als Organ des Finanzamtes der Betriebsstätte (§ 81 EStG 1988),
+  - – der Sozialversicherungsprüfung als Organ der Österreichischen Gesundheitskasse,
+  - – der Kommunalsteuerprüfung als Organ der jeweils einhebungsberechtigten Gemeinde tätig;
+- 2. bei der Durchführung von allgemeinen Aufsichts- und Erhebungsmaßnahmen als Organ der mit der Einhebung der betreffenden Abgaben oder Beiträge betrauten Stelle tätig.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40210409","since":"2018-12-23"} -->
 
@@ -51,3 +106,79 @@ language_status: "official"
 (4) Für die Beschlussfassung der Geschäftsordnung und jede ihrer Änderungen ist eine Mehrheit von mindestens zwei Dritteln der Stimmen aller anwesenden Mitglieder des Beirates erforderlich.
 (5) Das Nähere über die Sitzungen und die Beschlussfassung hat die vom Prüfungsbeirat zu beschließende Geschäftsordnung zu bestimmen.
 (6) Die Tätigkeit der Mitglieder des Prüfungsbeirats ist ehrenamtlich. Die Mitglieder haben gegenüber der sie entsendenden Institution Anspruch auf Ersatz der ihnen aus ihrer Tätigkeit im Prüfungsbeirat erwachsenden Barauslagen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40210412","since":"2020-01-01"} -->
+
+**3. Abschnitt**
+**Verfahren**
+**Grundsätze**
+§ 10. (1) Auf die Prüfung lohnabhängiger Abgaben und Beiträge sind die für Außenprüfungen maßgeblichen Vorschriften der BAO anzuwenden.
+(2) Der Prüfungsauftrag ist vom Finanzamt der Betriebsstätte (§ 81 EStG 1988) zu erteilen.
+(3) Das Finanzamt der Betriebsstätte (§ 81 EStG 1988), die Österreichische Gesundheitskasse und die Gemeinden sind an das Prüfungsergebnis nicht gebunden. Soll in einer Erledigung von den Sachverhaltsfeststellungen des Prüfdienstes für lohnabhängige Abgaben und Beiträge abgewichen werden, ist dies dem Prüfdienst für lohnabhängige Abgaben und Beiträge vor der Erledigung mitzuteilen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40210413","since":"2020-01-01"} -->
+
+**Anforderungsrecht**
+§ 11. Der Prüfdienst für lohnabhängige Abgaben und Beiträge hat auf Anforderung der Österreichischen Gesundheitskasse eine Sozialversicherungsprüfung oder auf Anforderung einer Gemeinde eine Kommunalsteuerprüfung durchzuführen (Anm. 1).
+(_______________
+Anm. 1:
+Der Verfassungsgerichtshof hat mit am 13. Dezember 2019 mündlich verkündetem Erkenntnis, G 78-81/201956 ua., der Bundeskanzlerin zugestellt am 30. Dezember 2019, zu Recht erkannt:
+- „I. und II. …
+- III. Im Bundesgesetz über die Prüfung lohnabhängiger Abgaben und Beiträge (PLABG), BGBl. I Nr. 98/2018, werden als verfassungswidrig aufgehoben:
+  - 1. bis 8. …
+  - 9. die Wortfolge „auf Anforderung der Österreichischen Gesundheitskasse eine Sozialversicherungsprüfung oder“ in § 11;
+  - 10. bis 13. …
+- IV. Die Aufhebungen zu den Punkten I. und III. treten mit Ablauf des 30. Juni 2020 in Kraft.
+- V. Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.
+Vgl. BGBl. I Nr. 5/2020)
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40210414","since":"2020-01-01"} -->
+
+**Informationsaustausch**
+§ 12. (1) Der Prüfdienst für lohnabhängige Abgaben und Beiträge hat das Finanzamt der Betriebsstätte (§ 81 EStG 1988) hinsichtlich der Lohnsteuerprüfung, die Österreichische Gesundheitskasse hinsichtlich der Sozialversicherungsprüfung und die jeweils einhebungsberechtigte Gemeinde hinsichtlich der Kommunalsteuerprüfung elektronisch
+- 1. von der Prüfung sowie vom Inhalt des Prüfungsberichtes zu verständigen,
+- 2. auf Ersuchen über den Stand der Prüfung und Zwischenergebnisse zu informieren sowie
+- 3. auf Ersuchen die für ein Rechtsmittelverfahren gegen Bescheide, denen eine Prüfung lohnabhängiger Abgaben und Beiträge vorausgegangen ist, erforderlichen Informationen zu übermitteln.
+(2) Die Österreichische Gesundheitskasse und die Gemeinde haben unverzüglich nach erfolgter Verständigung von der Prüfung gemäß Abs. 1 Z 1 dem Finanzamt der Betriebsstätte (§ 81 EStG 1988) ohne Aufforderung die für die Prüfung maßgeblichen Ergebnisse von allgemeinen Aufsichts- und Erhebungsmaßnahmen elektronisch zu übermitteln.
+(3) Dem Prüfdienst für lohnabhängige Abgaben und Beiträge sind für Zwecke der Erfüllung der Aufgaben gemäß § 3 vom Finanzamt der Betriebsstätte (§ 81 EStG 1988) alle für die Erhebung von lohnabhängigen Abgaben, von der Österreichischen Gesundheitskasse alle für das Versicherungsverhältnis und die Beitragsentrichtung und von den Gemeinden alle für die Erhebung der Kommunalsteuer bedeutsamen Daten elektronisch zur Verfügung zu stellen. Daten, die mit an Sicherheit grenzender Wahrscheinlichkeit nicht mehr benötigt werden, sind möglichst rasch zu löschen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40210415","since":"2020-01-01"} -->
+
+**Revision**
+§ 13. Der Bundesminister für Finanzen ist berechtigt, gegen Entscheidungen des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide, denen eine Prüfung lohnabhängiger Abgaben und Beiträge vorausgegangen ist, Revision an den Verwaltungsgerichtshof zu erheben. Das Bundesverwaltungsgericht hat Ausfertigungen solcher Entscheidungen unverzüglich dem Bundesminister für Finanzen zu übermitteln.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40210416","since":"2020-01-01"} -->
+
+**4. Abschnitt**
+**Datenschutz**
+**Datenverarbeitung**
+§ 14. Die Verarbeitung personenbezogener Daten (insbesondere die gemäß § 12 Abs. 3 erlangten personenbezogenen Daten sowie die Versicherungsnummer gemäß § 31 Abs. 4 Z 1 ASVG) durch den Prüfdienst für lohnabhängige Abgaben und Beiträge ist zulässig, wenn sie für Zwecke der Erfüllung der Aufgaben gemäß § 3, für den Informationsaustausch gemäß § 12 Abs. 1 oder sonst zur Erfüllung seiner Aufgaben oder in Ausübung öffentlicher Gewalt, die ihm übertragen wurde, erforderlich ist.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40210424","since":"2020-01-01"} -->
+
+**Begriffsbestimmung**
+§ 22. Unter Erhebung im Sinne dieses Bundesgesetzes sind alle der Durchführung der Abgabenvorschriften und der sozialversicherungsrechtlichen Vorschriften dienenden behördlichen Maßnahmen zu verstehen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40210425","since":"2020-01-01"} -->
+
+**Geschlechtsneutrale Bezeichnung**
+§ 23. Die in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen sind geschlechtsneutral zu verstehen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40210426","since":"2020-01-01"} -->
+
+**Verweise auf andere Bundesgesetze**
+§ 24. Wenn in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40210427","since":"2020-01-01"} -->
+
+**Vollziehung**
+§ 25. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
