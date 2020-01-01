@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Gemeindebedienstetengesetz 2014
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40020489","since":"2018-12-20","amended_by":"LGBl. Nr. 74/2018"} -->
+<!-- {"label":"§ 1","id":"LBG40022966","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
 
 **I. HAUPTSTÜCK**
 **Allgemeine Bestimmungen**
@@ -21,7 +21,7 @@ language_status: "official"
 **Anwendungsbereich, Zuständigkeit, Begriffsbestimmung**
 **§ 1**
 **Anwendungsbereich**
-(1) Dieses Gesetz ist, soweit Abs. 2 und das Gemeindebediensteten-Überleitungsgesetz 2014 - GemBÜG 2014, LBGl. Nr. 44/2014 nicht anderes bestimmen, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zu einer Gemeinde, einem Gemeindeverband einer Verwaltungsgemeinschaft oder einer Stadt mit eigenem Statut stehen (Gemeindebedienstete).
+(1) Dieses Gesetz ist, soweit Abs. 2 und das Gemeindebediensteten-Überleitungsgesetz 2014 - GemBÜG 2014, LGBl. Nr. 44/2014 nicht anderes bestimmen, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zu einer Gemeinde, einem Gemeindeverband einer Verwaltungsgemeinschaft oder einer Stadt mit eigenem Statut stehen (Gemeindebedienstete).
 (2) Dieses Gesetz ist, unbeschadet der Bestimmung des Abs. 3, nicht anzuwenden
 - 1. auf Lehrlinge,
 - 2. auf die Magistratsdirektorin oder den Magistratsdirektor der Freistädte Eisenstadt und Rust.
@@ -707,46 +707,46 @@ der Verwendungsgruppe P4 die Entlohnungsgruppe gh4,
 der Verwendungsgruppe P5 die Entlohnungsgruppe gh5.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40020969","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
+<!-- {"label":"§ 57","id":"LBG40022967","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
 
 **§ 57**
 **Monatsentgelt des Entlohnungsschemas I**
 Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas I beträgt:
 | Entlohnungs- stufe | Entlohnungsgruppe |
 | gv1 | gv2 | gv3 | gv4 | gv5 |
-| 1 | 3.489,50 | 2.653,80 | 2.156,00 | 2.013,40 | 1.945,00 |
-| 2 | 3.666,80 | 2.771,50 | 2.212,90 | 2.047,80 | 1.972,90 |
-| 3 | 3.844,20 | 2.889,30 | 2.269,80 | 2.082,30 | 2.000,80 |
-| 4 | 4.021,30 | 3.007,00 | 2.326,60 | 2.116,70 | 2.028,50 |
-| 5 | 4.198,80 | 3.124,90 | 2.383,60 | 2.150,90 | 2.056,40 |
-| 6 | 4.376,00 | 3.242,70 | 2.440,60 | 2.185,30 | 2.084,20 |
-| 7 | 4.553,50 | 3.360,40 | 2.497,40 | 2.219,80 | 2.112,00 |
-| 8 | 4.730,70 | 3.478,20 | 2.554,30 | 2.254,00 | 2.140,00 |
-| 9 | 4.907,90 | 3.595,90 | 2.611,20 | 2.288,60 | 2.167,70 |
-| 10 | 5.085,30 | 3.713,70 | 2.668,00 | 2.322,80 | 2.195,50 |
-| 11 | 5.151,90 | 3.831,40 | 2.725,00 | 2.357,10 | 2.223,40 |
-| 12 | - | 3.905,10 | 2.767,60 | 2.383,10 | 2.244,30 |
+| 1 | 3.568,00 | 2.713,50 | 2.206,00 | 2.063,40 | 1.995,00 |
+| 2 | 3.749,30 | 2.833,90 | 2.262,90 | 2.097,80 | 2.022,90 |
+| 3 | 3.930,70 | 2.954,30 | 2.320,90 | 2.132,30 | 2.050,80 |
+| 4 | 4.111,80 | 3.074,70 | 2.378,90 | 2.166,70 | 2.078,50 |
+| 5 | 4.293,30 | 3.195,20 | 2.437,20 | 2.200,90 | 2.106,40 |
+| 6 | 4.474,50 | 3.315,70 | 2.495,50 | 2.235,30 | 2.134,20 |
+| 7 | 4.656,00 | 3.436,00 | 2.553,60 | 2.269,80 | 2.162,00 |
+| 8 | 4.837,10 | 3.556,50 | 2.611,80 | 2.304,70 | 2.190,00 |
+| 9 | 5.018,30 | 3.676,80 | 2.670,00 | 2.340,10 | 2.217,70 |
+| 10 | 5.199,70 | 3.797,30 | 2.728,00 | 2.375,10 | 2.245,50 |
+| 11 | 5.267,80 | 3.917,60 | 2.786,30 | 2.410,10 | 2.273,40 |
+| 12 | - | 3.993,00 | 2.829,90 | 2.436,70 | 2.294,80 |
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40020982","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
+<!-- {"label":"§ 58","id":"LBG40022968","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
 
 **§ 58**
 **Monatsentgelt des Entlohnungsschemas II**
 (1) Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas II beträgt:
 | Entlohnungs- stufe | Entlohnungsgruppe |
 | gh1 | gh2 | gh3 | gh4 | gh5 |
-| 1 | 2.108,20 | 2.020,60 | 1.983,50 | 1.945,00 | 1.904,10 |
-| 2 | 2.159,10 | 2.062,80 | 2.019,00 | 1.972,90 | 1.919,70 |
-| 3 | 2.210,00 | 2.105,10 | 2.055,30 | 2.000,80 | 1.935,00 |
-| 4 | 2.261,10 | 2.147,40 | 2.091,30 | 2.028,50 | 1.950,60 |
-| 5 | 2.312,10 | 2.189,70 | 2.127,10 | 2.056,40 | 1.965,80 |
-| 6 | 2.363,10 | 2.231,80 | 2.163,00 | 2.084,20 | 1.981,30 |
-| 7 | 2.414,20 | 2.274,10 | 2.199,00 | 2.112,00 | 1.996,60 |
-| 8 | 2.465,20 | 2.316,30 | 2.235,00 | 2.140,00 | 2.012,10 |
-| 9 | 2.516,20 | 2.358,60 | 2.270,90 | 2.167,70 | 2.027,50 |
-| 10 | 2.567,10 | 2.400,90 | 2.306,90 | 2.195,50 | 2.043,00 |
-| 11 | 2.618,10 | 2.443,10 | 2.342,80 | 2.223,40 | 2.058,40 |
-| 12 | 2.656,40 | 2.474,70 | 2.369,60 | 2.244,30 | 2.069,90 |
+| 1 | 2.158,20 | 2.070,60 | 2.033,50 | 1.995,00 | 1.954,10 |
+| 2 | 2.209,10 | 2.112,80 | 2.069,00 | 2.022,90 | 1.969,70 |
+| 3 | 2.260,00 | 2.155,10 | 2.105,30 | 2.050,80 | 1.985,00 |
+| 4 | 2.312,00 | 2.197,40 | 2.141,30 | 2.078,50 | 2.000,60 |
+| 5 | 2.364,10 | 2.239,70 | 2.177,10 | 2.106,40 | 2.015,80 |
+| 6 | 2.416,30 | 2.282,00 | 2.213,00 | 2.134,20 | 2.031,30 |
+| 7 | 2.468,50 | 2.325,30 | 2.249,00 | 2.162,00 | 2.046,60 |
+| 8 | 2.520,70 | 2.368,40 | 2.285,30 | 2.190,00 | 2.062,10 |
+| 9 | 2.572,80 | 2.411,70 | 2.322,00 | 2.217,70 | 2.077,50 |
+| 10 | 2.624,90 | 2.454,90 | 2.358,80 | 2.245,50 | 2.093,00 |
+| 11 | 2.677,00 | 2.498,10 | 2.395,50 | 2.273,40 | 2.108,40 |
+| 12 | 2.716,20 | 2.530,40 | 2.422,90 | 2.294,80 | 2.119,90 |
 (2) Ergibt sich die Notwendigkeit, Gemeindebedienstete des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Gemeindebediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihnen für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das sie in der höheren Entlohnungsgruppe Anspruch hätten, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 59
@@ -784,16 +784,16 @@ Nicht vollbeschäftigte Gemeindebedienstete erhalten den ihrer Arbeitszeit entsp
 (5) Die Gemeindebediensteten sind verpflichtet, alle Tatsachen, die für den Anfall, die Änderung oder die Einstellung der Kinderzulage von Bedeutung sind, binnen einem Monat nach dem Eintritt der Tatsache, wenn sie aber nachweisen, dass sie von dieser Tatsache erst später Kenntnis erlangt haben, binnen einem Monat nach Kenntnis, ihrer Gemeinde zu melden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"LBG40020970","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
+<!-- {"label":"§ 62","id":"LBG40022969","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
 
 **§ 62**
 **Funktionszulage**
 (1) Die Leiterinnen und Leiter der Gemeindeämter beziehen ab dem dem Zeitpunkt des Wirksamwerdens ihrer Bestellung folgenden Monatsersten, wird die Bestellung mit einem Monatsersten wirksam, ab diesem Tag, für die Dauer der Ausübung dieser Funktion eine Funktionszulage; sie beträgt in Euro monatlich:
 | in der Funktionszulagen- gruppe | in Gemeinden | Euro |
-| 1 | bis 2000 Einwohner | 494,30 |
-| 2 | von 2001 bis 3500 Einwohner | 604,00 |
-| 3 | von 3501 bis 5000 Einwohner | 713,80 |
-| 4 | über 5000 Einwohner | 823,70 |
+| 1 | bis 2000 Einwohner | 505,70 |
+| 2 | von 2001 bis 3500 Einwohner | 617,90 |
+| 3 | von 3501 bis 5000 Einwohner | 730,20 |
+| 4 | über 5000 Einwohner | 842,50 |
 Die Ermittlung der Einwohnerzahl richtet sich nach § 25 des Burgenländischen Gemeindebezügegesetzes.
 (2) Eine Zulage gemäß der der Einwohnerzahl der Gemeinde nach nächsthöheren Funktionszulagengruppe beziehen Leiterinnen und Leiter von Gemeindeämtern, die auf Grund des Umfangs der Gemeindegeschäfte im Hinblick auf die wirtschaftliche, touristische oder kulturelle Bedeutung der Gemeinde ein besonderes Maß an Verantwortung für die Führung der Gemeindegeschäfte zu tragen haben und diese Verantwortung über dem Maß an Verantwortung liegt, das Leiterinnen und Leiter von Gemeindeämtern in Gemeinden der gleichen Funktionszulagengruppe zu tragen haben. Dies trifft auf folgende Leiterinnen und Leiter von Gemeindeämtern zu:
 - 1. Leiterinnen und Leiter von Gemeindeämtern jener Gemeinden, die nach der Anlage A zur Verordnung der Burgenländischen Landesregierung, mit der ein Landesentwicklungsprogramm 2011 erlassen wird (LEP 2011), LGBl. Nr. 71/2011, als
@@ -1135,7 +1135,7 @@ Nach Maßgabe der vorhandenen Mittel können Gemeindebediensteten für besondere
 (5) Die Abs. 1 bis 4 sind auf Gemeindebedienstete, die eine Dienstzulage gemäß § 151e Abs. 1 beziehen, und auf Gemeindebedienstete, die die Sprache einer Volksgruppe im Sinne des Abs. 1 ausschließlich in ihrer Eigenschaft als hiefür bestellte Dolmetscherinnen oder Dolmetscher oder Übersetzerinnen oder Übersetzer verwenden, nicht anzuwenden.
 
 ## § 88
-<!-- {"label":"§ 88","id":"LBG40020971","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
+<!-- {"label":"§ 88","id":"LBG40022970","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
 
 **3. Abschnitt**
 **Sonstige Zuwendungen**
@@ -1144,7 +1144,7 @@ Nach Maßgabe der vorhandenen Mittel können Gemeindebediensteten für besondere
 (1) Gemeindebediensteten gebührt ein Fahrtkostenzuschuss, wenn
 - 1. die kürzeste einfache Wegstrecke zwischen der Dienststelle und der nächstgelegenen Wohnung mindestens elf Kilometer beträgt und
 - 2. sie diese Wegstrecke an den Arbeitstagen regelmäßig zurücklegen.
-(2) Der Fahrtkostenzuschuss beträgt für jeden vollen Kalendermonat 1,36 Euro pro Kilometer der kürzesten einfachen Wegstrecke nach Abs. 1 Z 1 und darf jenen Betrag nicht übersteigen, der für eine Wegstrecke nach Abs. 1 Z 1 von 80 km gebührt.
+(2) Der Fahrtkostenzuschuss beträgt für jeden vollen Kalendermonat 1,39 Euro pro Kilometer der kürzesten einfachen Wegstrecke nach Abs. 1 Z 1 und darf jenen Betrag nicht übersteigen, der für eine Wegstrecke nach Abs. 1 Z 1 von 80 km gebührt.
 (3) Für die Ermittlung der Kilometerzahl ist die Wegstrecke im Sinne des Abs. 1 Z 1 - mit Ausnahme einer Wegstrecke von weniger als elf Kilometern - auf volle Kilometer kaufmännisch zu runden.
 (4) Der Betrag nach Abs. 2 ändert sich um den Prozentsatz, um den sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 ändert. Der geänderte Betrag ist nötigenfalls auf ganze Cent kaufmännisch zu runden.
 (5) Auf den Anspruch und das Ruhen des Fahrtkostenzuschusses ist § 74 Abs. 1, 5, 6 und 7 sinngemäß anzuwenden.
@@ -2035,7 +2035,7 @@ Bei Betreuungspersonen mit einer Gesamtverwendungsdauer von weniger als fünf Ja
 Unbeschadet des § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist dieser Abschnitt auf jene Betreuungspersonen anzuwenden, die bereits am 31. August 2016 als Betreuungsperson oder als pädagogische Fachkraft (§ 151a Abs. 1) in einem Dienstverhältnis zu einer burgenländischen Gemeinde gestanden sind und keine Erklärung nach § 157g abgegeben haben.
 
 ## § 150c
-<!-- {"label":"§ 150c","id":"LBG40020972","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
+<!-- {"label":"§ 150c","id":"LBG40022971","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
 
 **§ 150c**
 **Monatsentgelt**
@@ -2043,25 +2043,25 @@ Unbeschadet des § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist dieser Ab
 | in der Entlohnungsstufe | in der Entlohnungsgruppe |
 | l2b1 | l3 |
 | Euro |
-| 1 | 1.985,80 | 1.785,30 |
-| 2 | 2.021,10 | 1.813,70 |
-| 3 | 2.057,30 | 1.842,00 |
-| 4 | 2.095,50 | 1.870,50 |
-| 5 | 2.180,10 | 1.906,70 |
-| 6 | 2.281,30 | 1.963,10 |
-| 7 | 2.383,10 | 2.034,20 |
-| 8 | 2.483,90 | 2.109,10 |
-| 9 | 2.585,10 | 2.186,20 |
-| 10 | 2.686,30 | 2.264,60 |
-| 11 | 2.816,50 | 2.342,60 |
-| 12 | 2.956,60 | 2.420,60 |
-| 13 | 3.096,30 | 2.499,70 |
-| 14 | 3.235,60 | 2.593,10 |
-| 15 | 3.363,20 | 2.701,40 |
-| 16 | 3.490,80 | 2.809,30 |
-| 17 | 3.627,70 | 2.916,90 |
-| 18 | 3.757,40 | 3.024,60 |
-| 19 | 3.789,10 | 3.078,50 |
+| 1 | 2.035,80 | 1.835,30 |
+| 2 | 2.071,10 | 1.863,70 |
+| 3 | 2.107,30 | 1.892,00 |
+| 4 | 2.145,50 | 1.920,50 |
+| 5 | 2.230,10 | 1.956,70 |
+| 6 | 2.332,60 | 2.013,10 |
+| 7 | 2.436,70 | 2.084,20 |
+| 8 | 2.539,80 | 2.159,10 |
+| 9 | 2.643,30 | 2.236,20 |
+| 10 | 2.746,70 | 2.315,60 |
+| 11 | 2.879,90 | 2.395,30 |
+| 12 | 3.023,10 | 2.475,10 |
+| 13 | 3.166,00 | 2.555,90 |
+| 14 | 3.308,40 | 2.651,40 |
+| 15 | 3.438,90 | 2.762,20 |
+| 16 | 3.569,30 | 2.872,50 |
+| 17 | 3.709,30 | 2.982,50 |
+| 18 | 3.841,90 | 3.092,70 |
+| 19 | 3.874,40 | 3.147,80 |
 (2) Abweichend von § 66 Abs. 2 beträgt der Vorrückungszeitraum zwei Jahre.
 
 ## § 150d
@@ -2081,7 +2081,7 @@ Dieser Abschnitt ist auf jene Betreuungspersonen anzuwenden, die ab dem 1. Septe
 Mindestens die Hälfte der Vor- und Nachbereitungszeit (§ 148 Abs. 2 und 4) ist in der Schule abzuleisten. Die in der Schule abzuleistende Vor- und Nachbereitungszeit ist unter Berücksichtigung der dienstlichen Erfordernisse durch einen Dienstplan möglichst gleichmäßig bleibend aufzuteilen. § 151o Abs. 2 und 3 ist mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle einer wöchentlichen Aufsichtspflicht von zwei Stunden eine solche von einer Stunde tritt.
 
 ## § 151
-<!-- {"label":"§ 151","id":"LBG40020973","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
+<!-- {"label":"§ 151","id":"LBG40022972","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
 
 **§ 151**
 **Monatsentgelt**
@@ -2089,18 +2089,18 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 | in der Entlohnungsstufe | in der Entlohnungsgruppe |
 | gb1 | gb2 |
 | Euro |
-| 1 | 2.495,70 | 2.241,50 |
-| 2 | 2.606,40 | 2.300,70 |
-| 3 | 2.717,10 | 2.359,90 |
-| 4 | 2.827,70 | 2.418,90 |
-| 5 | 2.938,70 | 2.478,10 |
-| 6 | 3.049,30 | 2.537,40 |
-| 7 | 3.160,00 | 2.596,50 |
-| 8 | 3.270,50 | 2.655,70 |
-| 9 | 3.381,30 | 2.714,80 |
-| 10 | 3.492,10 | 2.774,00 |
-| 11 | 3.602,70 | 2.833,20 |
-| 12 | 3.672,00 | 2.877,50 |
+| 1 | 2.551,90 | 2.291,90 |
+| 2 | 2.665,00 | 2.352,50 |
+| 3 | 2.778,20 | 2.413,00 |
+| 4 | 2.891,30 | 2.473,30 |
+| 5 | 3.004,80 | 2.533,90 |
+| 6 | 3.117,90 | 2.594,50 |
+| 7 | 3.231,10 | 2.654,90 |
+| 8 | 3.344,10 | 2.715,50 |
+| 9 | 3.457,40 | 2.775,90 |
+| 10 | 3.570,70 | 2.836,40 |
+| 11 | 3.683,80 | 2.896,90 |
+| 12 | 3.754,60 | 2.942,20 |
 
 ## § 151a
 <!-- {"label":"§ 151a","id":"LBG40018069","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
@@ -2123,7 +2123,7 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 (2) Auf Helferinnen und Helfer sind die Aufnahmevoraussetzungen des § 14 Abs. 2 Bgld. KBBG 2009 anzuwenden.
 
 ## § 151c
-<!-- {"label":"§ 151c","id":"LBG40020974","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
+<!-- {"label":"§ 151c","id":"LBG40022973","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
 
 **§ 151c**
 **Einstufung**
@@ -2131,18 +2131,18 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 (1a) Helferinnen und Helfer sind in das Entlohnungsschema gb, Entlohnungsgruppe gb3, einzustufen. Das Monatsentgelt in der Entlohnungsgruppe gb3 beträgt:
 | in der Entlohnungsstufe | in der Entlohnungsgruppe gb3 |
 | Euro |
-| 1 | 2.013,40 |
-| 2 | 2.047,80 |
-| 3 | 2.082,30 |
-| 4 | 2.116,70 |
-| 5 | 2.150,90 |
-| 6 | 2.185,30 |
-| 7 | 2.219,80 |
-| 8 | 2.254,00 |
-| 9 | 2.288,60 |
-| 10 | 2.322,80 |
-| 11 | 2.357,10 |
-| 12 | 2.383,10 |
+| 1 | 2.063,40 |
+| 2 | 2.097,80 |
+| 3 | 2.132,30 |
+| 4 | 2.166,70 |
+| 5 | 2.200,90 |
+| 6 | 2.235,30 |
+| 7 | 2.269,80 |
+| 8 | 2.304,70 |
+| 9 | 2.340,10 |
+| 10 | 2.375,10 |
+| 11 | 2.410,10 |
+| 12 | 2.436,70 |
 (2) Im Dienstvertrag ist die Anzahl der Stunden
 - 1. der gesicherten Verwendung und
 - 2. der nicht gesicherten Verwendung
@@ -2164,20 +2164,20 @@ getrennt festzulegen.
 (2) Der Dienstvertrag hat den Namen der vertretenen Person (die Namen der vertretenen Personen) zu enthalten.
 
 ## § 151e
-<!-- {"label":"§ 151e","id":"LBG40020975","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
+<!-- {"label":"§ 151e","id":"LBG40022974","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
 
 **§ 151e**
 **Dienstzulagen**
-(1) Pädagogischen Fachkräften der Entlohnungsgruppe l2b1 oder der Entlohnungsgruppe gb1 an gemischtsprachigen Kinderbetreuungseinrichtungen, die ihre Gruppe auch in kroatischer oder ungarischer Sprache führen oder die die Kinder sonst in einer dieser Volksgruppensprachen betreuen, gebührt anstelle der Vergütung gemäß § 87 eine Dienstzulage in der Höhe von 85,00 Euro.
+(1) Pädagogischen Fachkräften der Entlohnungsgruppe l2b1 oder der Entlohnungsgruppe gb1 an gemischtsprachigen Kinderbetreuungseinrichtungen, die ihre Gruppe auch in kroatischer oder ungarischer Sprache führen oder die die Kinder sonst in einer dieser Volksgruppensprachen betreuen, gebührt anstelle der Vergütung gemäß § 87 eine Dienstzulage in der Höhe von 87,00 Euro.
 (2) Bis zur Erbringung des Nachweises der ausreichenden Kenntnisse der betreffenden Volksgruppensprache (§ 1 Abs. 2 des Gesetzes über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen)) gebührt die Dienstzulage nach Abs. 1 in der Höhe von 50%.
 (3) Den Leiterinnen und Leitern von Kinderbetreuungseinrichtungen (§ 18 Abs. 2 Bgld. KBBG 2009) der Entlohnungsgruppe l2b1 oder gb1 gebührt eine Dienstzulage (Leiterinnen- und Leiterzulage). Diese beträgt monatlich
-- 1. bei mehr als drei Gruppen 263,80 Euro,
-- 2. bei drei Gruppen 196,10 Euro,
-- 3. bei zwei Gruppen 132,50 Euro,
-- 4. bei einer Gruppe 85,70 Euro.
+- 1. bei mehr als drei Gruppen 269,90 Euro,
+- 2. bei drei Gruppen 200,60 Euro,
+- 3. bei zwei Gruppen 135,50 Euro,
+- 4. bei einer Gruppe 87,70 Euro.
 (4) Leitet die pädagogische Fachkraft mehrere Kinderbetreuungseinrichtungen (§ 18 Abs. 2 letzter Satz Bgld. KBBG 2009), so gebührt nur eine Dienstzulage, deren Höhe sich nach der Anzahl der Gruppen in allen geleiteten Kinderbetreuungseinrichtungen richtet.
 (5) Wenn eine pädagogische Fachkraft die Leiterin oder den Leiter der Kinderbetreuungseinrichtung durch mindestens 12 Kalendertage vertritt, so gebührt der Vertreterin oder dem Vertreter eine Dienstzulage (Vertretungszulage) von 1/30 der Leitungszulage pro Tag für die Dauer der tatsächlichen Vertretung.
-(6) Sonderkindergärtnerinnen und Sonderkindergärtnern sowie Erzieherinnen und Erziehern an Sonderhorten der Entlohnungsgruppe l2b1 oder der Entlohnungsgruppe gb1 gebührt eine Dienstzulage in der Höhe von 217,00 Euro.
+(6) Sonderkindergärtnerinnen und Sonderkindergärtnern sowie Erzieherinnen und Erziehern an Sonderhorten der Entlohnungsgruppe l2b1 oder der Entlohnungsgruppe gb1 gebührt eine Dienstzulage in der Höhe von 222,00 Euro.
 
 ## § 151f
 <!-- {"label":"§ 151f","id":"LBG40017482","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
@@ -2491,8 +2491,15 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 **Anpassung der Wahrungszulagen für das Jahr 2019**
 Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 157a Abs. 6 oder 8 erhöhen sich bei übergeleiteten Gemeindebediensteten mit 1. Jänner 2019 um 2,33% und danach um einen Fixbetrag in der Höhe von 19,50 Euro und werden sodann kaufmännisch auf ganze Cent gerundet. Die bereits erfolgte Überleitung bleibt davon unberührt.
 
+## § 157o
+<!-- {"label":"§ 157o","id":"LBG40022979","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
+
+**§ 157o**
+**Anpassung der Wahrungszulagen für das Jahr 2020**
+Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 157a Abs. 6 oder 8 erhöhen sich bei übergeleiteten Gemeindebediensteten mit 1. Jänner 2020 um 2,25%, mindestens jedoch um 50,00 Euro und werden sodann kaufmännisch auf ganze Cent gerundet. Die bereits erfolgte Überleitung bleibt davon unberührt.
+
 ## § 158
-<!-- {"label":"§ 158","id":"LBG40020504","since":"2018-12-20","amended_by":"LGBl. Nr. 74/2018"} -->
+<!-- {"label":"§ 158","id":"LBG40022976","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
 
 **X. HAUPTSTÜCK**
 **Schlussbestimmungen**
@@ -2500,38 +2507,38 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 **Verweise**
 (1) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese Landesgesetze in der jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I. Nr. 59/2018,
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I. Nr. 73/2020,
 - 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018,
-- 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018,
+- 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2020,
 - 4. Arbeitsplatz-Sicherungsgesetz 1991 - APSG, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2017,
-- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2018,
+- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2020,
 - 6. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
-- 7. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2018,
-- 8. Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G, BGBl. I Nr. 72/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2017,
-- 9. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018,
+- 7. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
+- 8. Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G, BGBl. I Nr. 72/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2019,
+- 9. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2020,
 - 10. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2017 und der Kundmachung BGBl. I Nr. 161/2017,
-- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2018,
-- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
-- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2018,
-- 14. Heeresentschädigungsgesetz - HEG, BGBl. I Nr. 162/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
+- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2020,
+- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2020,
+- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2020,
+- 14. Heeresentschädigungsgesetz - HEG, BGBl. I Nr. 162/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
 - 15. Heeresversorgungsgesetz, BGBl. Nr. 27/1964, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
-- 16. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018,
-- 17. Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
-- 18. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2018,
-- 19. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2017,
-- 20. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2017,
-- 21. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2018,
-- 22. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2018,
-- 23. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2017,
-- 24. Strafprozeßordnung 1975 - StPO, BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
-- 25. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
-- 26. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018,
+- 16. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018,
+- 17. Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2019,
+- 18. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020,
+- 19. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2019,
+- 20. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2019,
+- 21. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2020,
+- 22. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020,
+- 23. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2019,
+- 24. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020,
+- 25. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019,
+- 26. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2019,
 - 27. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017,
-- 28. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
+- 28. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2020,
 - 29. Volksgruppengesetz - VoGrG, BGBl. Nr. 396/1976, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013,
-- 30. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
-- 31. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2018,
-- 32. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2017 und der Kundmachung BGBl. I Nr. 33/2018.
+- 30. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2019,
+- 31. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020,
+- 32. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2020.
 
 ## § 159
 <!-- {"label":"§ 159","id":"LBG40017474","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
@@ -2541,7 +2548,7 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 Bezug genommen oder verwiesen oder dieses Gesetz für anwendbar erklärt wird, treten an die Stelle der oder zusätzlich zu den bezogenen oder verwiesenen Bestimmungen die Bestimmungen dieses Gesetzes.
 
 ## § 160
-<!-- {"label":"§ 160","id":"LBG40019189","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 160","id":"LBG40022977","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
 
 **§ 160**
 **Umsetzungshinweise**
@@ -2562,6 +2569,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 - 14. Richtlinie 2011/51/EU zur Änderung der Richtlinie 2003/109/EG zur Erweiterung ihres Anwendungsbereiches auf Personen, die internationalen Schutz genießen, ABl. Nr. L 132 vom 19.05.2011 S. 1,
 - 15. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9,
 - 16. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1.
+- 17. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornographie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1.
 (2) Durch § 162 Abs. 7 zweiter und dritter Halbsatz und Abs. 7a wird Art. 16 lit. a der Richtlinie 2000/78/EG zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303 vom 02.12.2000 S. 16, für den Bereich des Dienstrechts des Landesbediensteten im österreichischen Recht umgesetzt.
 
 ## § 161
