@@ -388,11 +388,12 @@ und kein Leistungsanspruch gegenüber einer Krankenvorsorgeeinrichtung ihrer ges
 <!-- {"label":"§ 14f","id":"NOR40218732","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Beitragssatz**
-§ 14f. Für die Dauer der Versicherung in der Krankenversicherung haben die Versicherten
-- 1. gemäß den §§ 14a Abs. 1 Z 1, Abs. 3 und 4 sowie 14b Abs. 1 und Abs. 3 als Beitrag 7,65%,
-- 2. gemäß den §§ 14a Abs. 1 Z 2, 14a Abs. 5 und 14b Abs. 2, sofern sie auf Grund ihrer freiberuflichen Erwerbstätigkeit auch von der Pensionsversicherung gemäß § 5 ausgenommen waren, als Beitrag 7,65%, in allen übrigen Fällen 7% und
-- 3. gemäß § 14a Abs. 2 als Beitrag 7%
-der Beitragsgrundlage zu leisten.
+§ 14f. (1) Für die Dauer der Versicherung in der Krankenversicherung haben die versicherten Personen nach den §§ 14a und 14b als Beitrag 7,65% der Beitragsgrundlage zu leisten.
+(1) Für die Dauer der Versicherung in der Krankenversicherung haben die versicherten Personen nach den §§ 14a und 14b als Beitrag 7,65% der Beitragsgrundlage zu leisten.
+(2) Der Beitrag zur Krankenversicherung nach Abs. 1 wird aufgebracht
+- 1. durch Leistungen der Pflichtversicherten in der Höhe von 6,8 % der Beitragsgrundlage;
+- 2. durch eine Leistung des Bundes in der Höhe von 0,85 % der Beitragsgrundlage.
+Die Leistung nach Z 2 ist dem Versicherungsträger vom Bund monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 
 ## § 14g
 <!-- {"label":"§ 14g","id":"NOR12117776","since":"1999-07-01","amended_by":"BGBl. I Nr. 175/1999"} -->
@@ -553,6 +554,10 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 - 1. als Beitrag zur Krankenversicherung 7,65%,
 - 2. als Beitrag zur Pensionsversicherung 22,8%
 der Beitragsgrundlage zu leisten. Zahlungen, die von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem Versicherungsträger oder aus Mitteln des Künstler-Sozialversicherungsfonds geleistet werden, sind auf den Beitrag anzurechnen.
+(1a) Der Beitrag zur Krankenversicherung nach Abs. 1 Z 1 wird aufgebracht
+- 1. durch Leistungen der Pflichtversicherten in der Höhe von 6,8 % der Beitragsgrundlage;
+- 2. durch eine Leistung des Bundes in der Höhe von 0,85 % der Beitragsgrundlage.
+Die Leistung nach Z 2 ist dem Versicherungsträger vom Bund monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 (2) Der Beitrag zur Pensionsversicherung nach Abs. 1 Z 2 wird aufgebracht
 - 1. durch Leistungen der Pflichtversicherten in der Höhe von 18,5 % der Beitragsgrundlage;
 - 2. durch eine Leistung aus dem Steueraufkommen der Pflichtversicherten in der Höhe von 4,3 % der Beitragsgrundlage.
@@ -1928,6 +1933,7 @@ leistungsunwirksamer Ersatzmonat.
 - 1. für diese Zeiten Anspruch auf Kinderbetreuungsgeld besteht oder der Anspruch darauf ausschließlich nach § 6 Abs. 1 Z 1 KBGG ruht und
 - 2. sich diese Ersatzmonate nicht mit Beitragsmonaten decken.
 Als Beitragsmonate für die Erfüllung der Wartezeit nach Abs. 6 Z 2 sind auch Ersatzmonate nach § 116 Abs. 1 Z 3 dieses Bundesgesetzes oder nach § 227 Abs. 1 Z 7 und 8 ASVG oder nach § 107 Abs. 1 Z 3 BSVG im Ausmaß von höchstens 30 Kalendermonaten zu berücksichtigen.
+(7) Hat die versicherte Person mindestens 540 Beitragsmonate auf Grund einer Erwerbstätigkeit erworben, so ist eine Verminderung der Leistung nach diesem Bundesgesetz sowie nach dem APG unzulässig; § 139 Abs. 4 dieses Bundesgesetzes sowie die §§ 5 Abs. 2 und 6 Abs. 1 APG sind nicht anzuwenden. Als Beitragsmonate auf Grund einer Erwerbstätigkeit gelten auch bis zu 60 Versicherungsmonate für Zeiten der Kindererziehung (§§ 3 Abs. 3 Z 4, 116a oder 116b dieses Bundesgesetzes oder §§ 8 Abs. 1 Z 2 lit. g, 227a oder 228a ASVG oder §§ 4a Abs. 1 Z 4, 107a oder 107b BSVG), wenn sie sich nicht mit Zeiten einer Pflichtversicherung auf Grund einer Erwerbstätigkeit decken.
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR12098608","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
