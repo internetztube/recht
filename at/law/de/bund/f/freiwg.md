@@ -126,15 +126,15 @@ erbringen. Als freiwilliges Engagement gelten auch Maßnahmen zur persönlichen 
 § 10. Die nach § 8 anerkannten Träger haben die Teilnehmer/innen nachweislich über die Rahmenbedingungen des Freiwilligen Sozialjahres aufzuklären und zwar insbesondere über die für die Teilnehmer/innen geltenden Rechtsvorschriften, sozialrechtliche Absicherung und Familienbeihilfe, Tätigkeitsfelder, Ansprechperson und fachliche Anleitung in der Einsatzstelle, pädagogische Betreuung und Begleitung, wesentliche Inhalte der Vereinbarung nach § 12, Tätigkeitsnachweis/Zertifikat, sowie Taschengeld bzw. allfällige Aufwandsentschädigung.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40137442","since":"2012-06-01"} -->
+<!-- {"label":"§ 11","id":"NOR40215141","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Qualitätssicherung**
 § 11. (1) Die nach § 8 anerkannten Träger sind verpflichtet, eine regelmäßige Evaluierung insbesondere der fachlichen Anleitung und der pädagogischen Betreuung und Begleitung durch pädagogisch geschulte Kräfte in den Bereichen Reflexion, Persönlichkeitsbildung und fachspezifische Seminare und des praktischen Einsatzes durchzuführen.
 (2) Die nach § 8 anerkannten Träger haben dem/der Bundesminister/in für Arbeit, Soziales und Konsumentenschutz und dem/der Bundesminister/in für Wirtschaft, Familie und Jugend alle drei Jahre – oder gegebenenfalls auch zusätzlich auf ausdrückliche Aufforderung – schriftliche Berichte über die Durchführung und Evaluierung des Freiwilligen Sozialjahres, einschließlich der Anzahl der in den Einsatzstellen insgesamt beschäftigten Arbeitnehmer/innen, vorzulegen.
-(3) Für die Zwecke der Evaluierung des Freiwilligen Sozialjahres und der Überprüfung der Anerkennungsvoraussetzungen der Träger ist der Hauptverband der österreichischen Sozialversicherungsträger verpflichtet, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesministerium für Wirtschaft, Familie und Jugend auf Anfrage, mindestens jedoch einmal jährlich Anzahl, Alter, Geschlecht und Dauer des Einsatzes der Teilnehmer/innen am Freiwilligen Sozialjahr und deren Einsatzstelle im jeweiligen Bundesland, gegliedert nach Trägern, sowie die Gesamtanzahl der in der jeweiligen Einsatzstelle beschäftigten Arbeitnehmer/innen bekannt zu geben.
+(3) Für die Zwecke der Evaluierung des Freiwilligen Sozialjahres und der Überprüfung der Anerkennungsvoraussetzungen der Träger ist der Dachverband der Sozialversicherungsträger verpflichtet, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesministerium für Wirtschaft, Familie und Jugend auf Anfrage, mindestens jedoch einmal jährlich Anzahl, Alter, Geschlecht und Dauer des Einsatzes der Teilnehmer/innen am Freiwilligen Sozialjahr und deren Einsatzstelle im jeweiligen Bundesland, gegliedert nach Trägern, sowie die Gesamtanzahl der in der jeweiligen Einsatzstelle beschäftigten Arbeitnehmer/innen bekannt zu geben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40191085","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 12","id":"NOR40215142","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Vereinbarung, Zertifikat**
 § 12. (1) Der nach § 8 anerkannte Träger und der/die Teilnehmer/in am Freiwilligen Sozialjahr schließen vor Beginn des Einsatzes eine schriftliche Vereinbarung ab. Sie muss enthalten:
@@ -148,7 +148,7 @@ erbringen. Als freiwilliges Engagement gelten auch Maßnahmen zur persönlichen 
 - 8. die Ziele des Einsatzes und die wesentlichen der Zielerreichung dienenden Maßnahmen,
 - 9. die Zustimmung des/der Teilnehmer/in, dass die Daten der Vereinbarung
   - a) an die Einsatzstellen und deren Träger für die Zwecke der Abwicklung des Freiwilligen Sozialjahres,
-  - b) an den Hauptverband der österreichischen Sozialversicherungsträger für die Zwecke der Überprüfung der Anerkennungsvoraussetzungen der Träger und der Evaluierung und
+  - b) an den Dachverband der Sozialversicherungsträger für die Zwecke der Überprüfung der Anerkennungsvoraussetzungen der Träger und der Evaluierung und
   - c) an die Träger der Sozialversicherung für die Zwecke der Sozialversicherung, sowie
   - d) an Abgabenbehörden für Zwecke der Familienbeihilfe
 übermittelt werden.
@@ -197,14 +197,14 @@ zu bestrafen ist, sofern die Tat nicht nach anderen Vorschriften einer strengere
 § 18. Der I. und II. Teil des Gleichbehandlungsgesetzes, BGBl. I Nr. 66/2004, sowie die Bestimmungen des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, betreffend den Diskriminierungsschutz gelten sinngemäß.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40137450","since":"2012-06-01"} -->
+<!-- {"label":"§ 19","id":"NOR40215143","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verwendung personenbezogener Daten**
 § 19. (1) Die nach § 8 anerkannten Träger und die Einsatzstellen und deren Träger dürfen personenbezogene Daten gemäß Abs. 2 nur verwenden, wenn die Verwendung der Daten eine wesentliche Voraussetzung für die Wahrnehmung einer ihnen gesetzlich übertragenen Aufgabe ist.
 (2) Die nach § 8 anerkannten Träger sind ermächtigt, an die in Abs. 3 genannten Empfänger folgende Daten zu übermitteln, soweit dies für die Erfüllung der diesen Empfängern jeweils übertragenen Aufgaben erforderlich ist: Name, Geburtsdatum, Sozialversicherungsnummer und Adresse des/der Teilnehmers/in am Freiwilligen Sozialjahr (Stammdatensatz), Daten des Bescheides gemäß § 8 sowie der Vereinbarung nach § 12, Dauer des Freiwilligen Sozialjahres und Art der vom/von der Teilnehmer/in zu erbringenden Tätigkeiten, Bezeichnung und Adresse von anerkannten Trägern und Einsatzstellen und deren Rechtsträgern.
 (3) Die Empfänger der Daten sind:
 - 1. die Einsatzstellen nach § 9 und deren Träger für die Vollziehung dieses Abschnittes,
-- 2. der Hauptverband der österreichischen Sozialversicherungsträger für die Zwecke der Überprüfung der Anerkennungsvoraussetzungen der Träger und der Evaluierung nach § 11 Abs. 3 und die Träger der Sozialversicherung für die Zwecke der Sozialversicherung,
+- 2. der Dachverband der Sozialversicherungsträger für die Zwecke der Überprüfung der Anerkennungsvoraussetzungen der Träger und der Evaluierung nach § 11 Abs. 3 und die Träger der Sozialversicherung für die Zwecke der Sozialversicherung,
 - 3. die Abgabenbehörden für die Vollziehung des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967.
 
 ## § 20
@@ -234,7 +234,7 @@ zu bestrafen ist, sofern die Tat nicht nach anderen Vorschriften einer strengere
 § 23. Das Freiwillige Umweltschutzjahr gehört zu den besonderen Formen des freiwilligen Engagements, ist im Interesse des Gemeinwohls und kann nicht im Rahmen eines Arbeitsverhältnisses absolviert werden. Ziele des Freiwilligen Umweltschutzjahres sind insbesondere die Vertiefung von schulischer Vorbildung, das Kennenlernen der Arbeit in der Einsatzstelle, die Persönlichkeitsentwicklung, die Erweiterung und Anwendung von Kenntnissen zum Erwerb von Fertigkeiten für Berufsfelder im Umwelt-, Natur- und Klimaschutz, die Berufsorientierung, die Stärkung der Kompetenzen im Umwelt- Natur- und Klimaschutzbereich und die Förderung des Engagements für Umweltschutz der Teilnehmer/innen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40137455","since":"2012-06-01"} -->
+<!-- {"label":"§ 24","id":"NOR40215144","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Anzuwendende Regelungen**
 § 24. Die Regelungen des Abschnittes 2 gelten für das Freiwillige Umweltschutzjahr sinngemäß mit folgenden Abweichungen:
@@ -242,7 +242,7 @@ zu bestrafen ist, sofern die Tat nicht nach anderen Vorschriften einer strengere
 - 2. Der/die Bundesminister/Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat zur Information für mögliche Interessenten/innen ein Verzeichnis der zur Durchführung des Freiwilligen Umweltschutzjahres anerkannten Träger im Internet zu veröffentlichen.
 - 3. Geeignete Einsatzstellen sind gemeinwohlorientierte und nicht gewinnorientierte Einrichtungen aus einem der folgenden Bereiche: Allgemeiner Umweltschutz, Umweltbildung, Natur- und Artenschutz, ökologische Landwirtschaft mit Gemeinwohlzielen wie Kultur- und Landschaftsschutz und Erhaltung der Biodiversität, Tierschutz, Nachhaltige Entwicklung und Bewusstseinsbildung in der Entwicklungszusammenarbeit.
 - 4. Die Berichte gemäß § 11 Abs. 2 gehen auch an den/die Bundesminister/Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
-- 5. Für die Zwecke der Evaluierung des Freiwilligen Umweltschutzjahres und der Überprüfung der Anerkennungsvoraussetzungen der Träger ist der Hauptverband der österreichischen Sozialversicherungsträger verpflichtet, die in § 11 Abs. 3 genannten Daten auf Anfrage auch dem/der Bundesminister/Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bekanntzugeben.
+- 5. Für die Zwecke der Evaluierung des Freiwilligen Umweltschutzjahres und der Überprüfung der Anerkennungsvoraussetzungen der Träger ist der Dachverband der Sozialversicherungsträger verpflichtet, die in § 11 Abs. 3 genannten Daten auf Anfrage auch dem/der Bundesminister/Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bekanntzugeben.
 - 6. Ein Freiwilliges Umweltschutzjahr kann nach Maßgabe der im jeweiligen Bundesfinanzgesetz dafür verfügbaren Mittel vom/von der Bundesminister/in für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gefördert werden, wenn die Voraussetzungen nach diesem Abschnitt erfüllt sind und das Freiwillige Umweltschutzjahr von einem anerkannten Träger durchgeführt wird. Förderungen können auf Antrag des nach § 8 iVm § 24 anerkannten Trägers in Form von Zuschüssen gewährt werden, ein Anspruch darauf besteht nicht.
 
 ## § 25
