@@ -24,7 +24,8 @@ language_status: "official"
 - 4. privaten Einrichtungen der Kinder- und Jugendhilfe;
 - 5. Kranken- und Kuranstalten;
 - 6. Einrichtungen der Hauskrankenpflege;
-(2) Die Entscheidung über die Mitteilung ist erforderlichenfalls im Zusammenwirken von zumindest zwei Fachkräften zu treffen.
+(1a) Ergibt sich in Ausübung einer beruflichen Tätigkeit im Rahmen der Geburt oder der Geburtsanmeldung in einer Krankenanstalt der begründete Verdacht, dass das Wohl eines Kindes, dessen Mutter Opfer von weiblicher Genitalverstümmelung geworden ist, erheblich gefährdet ist, und kann diese konkrete erhebliche Gefährdung des Kindes anders nicht verhindert werden, ist von der Krankenanstalt unverzüglich schriftlich Mitteilung an den örtlich zuständigen Kinder- und Jugendhilfeträger zu erstatten.
+(2) Die Entscheidung über die Mitteilung gemäß Abs. 1 und 1a ist erforderlichenfalls im Zusammenwirken von zumindest zwei Fachkräften zu treffen.
 (3) Die Mitteilungspflicht gemäß Abs. 1 trifft auch:
 - 1. Personen, die freiberuflich die Betreuung oder den Unterricht von Kindern und Jugendlichen übernehmen;
 - 2. von der Kinder- und Jugendhilfe beauftragte freiberuflich tätige Personen;
