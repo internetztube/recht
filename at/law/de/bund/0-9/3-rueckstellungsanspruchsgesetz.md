@@ -41,10 +41,10 @@ language_status: "official"
 (2) Insoweit in diesem oder in dem 2. Rückstellungsanspruchsgesetz in Spalte B des § 1 von juristischen Personen die Rede ist, sind auch Stiftungen und Fonds, Organisationen, Einrichtungen und Unternehmungen inbegriffen, die den gleichen Zwecken gedient haben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40025392","since":"1954-01-31"} -->
+<!-- {"label":"§ 2","id":"NOR40214638","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 2. (1) War der Eigentümer ein Träger der Sozialversicherung (Verband, Arbeitsgemeinschaft), so ist zur Erhebung von Rückstellungsansprüchen der Versicherungsträger (Verband) berechtigt, auf den der gesamte örtliche und sachliche Wirkungsbereich des Eigentümers übergangen ist.
-(2) Ist der örtliche und sachliche Wirkungsbereich des Eigentümers auf mehrere Versicherungsträger (Verbände) übergegangen oder ist ein Übergang überhaupt nicht erfolgt, so bestimmt das Bundesministerium für soziale Verwaltung, nach Anhörung des Hauptverbandes der österreichischen Sozailversicherungsträger, die (den) anspruchsberechtigten Träger (Verband) durch Kundmachung, die im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren ist.
+(2) Ist der örtliche und sachliche Wirkungsbereich des Eigentümers auf mehrere Versicherungsträger (Verbände) übergegangen oder ist ein Übergang überhaupt nicht erfolgt, so bestimmt das Bundesministerium für soziale Verwaltung, nach Anhörung des Dachverbandes der Sozialversicherungsträger, die (den) anspruchsberechtigten Träger (Verband) durch Kundmachung, die im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40025393","since":"1954-01-31"} -->
