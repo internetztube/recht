@@ -50,7 +50,7 @@ language_status: "official"
 (5) Anlässlich des Übertritts bzw. der Versetzung eines Beamten in den Ruhestand ist bis 31. Dezember 2006 ein neuer Dienstausweis nur über seinen Antrag und auf seine Kosten nach Maßgabe der Anlage 2 (graues Formular) auszustellen. Ein solcher Dienstausweis muss zusätzlich den Schriftzug „im Ruhestand“ aufweisen und dient lediglich dem Nachweis der Identität des Inhabers.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40161210","since":"2014-01-01","amended_by":"BGBl. II Nr. 27/2014"} -->
+<!-- {"label":"§ 7","id":"NOR40218814","since":"2020-01-01","amended_by":"BGBl. II Nr. 312/2019"} -->
 
 **Inhalt**
 § 7. (1) Der Dienstausweis hat folgende Daten zu enthalten:
@@ -73,7 +73,7 @@ language_status: "official"
   - i) Schriftzug „a.sign premium“ und Kartennummer des Dienstausweises
   - j) DVR-Nummer
   - k) Schriftzug „Gebühr entrichtet“
-- 3. Folgende Bezeichnungen der Behörde sind vorgesehen: Bundesfinanzakademie, Bundesfinanzgericht, Bundesministerium für Finanzen, Central Liaison Office, Finanzamt, Finanzpolizei, Finanzprokuratur, Großbetriebsprüfung, Steuerfahndung und Zollamt.
+- 3. Folgende Bezeichnungen der Behörde sind vorgesehen: Bundesfinanzakademie, Bundesfinanzgericht, Bundesministerium für Finanzen, Central Liaison Office, Finanzamt, Finanzpolizei, Finanzprokuratur, Großbetriebsprüfung, Prüfdienst für lohnabhängige Abgaben und Beiträge, Steuerfahndung und Zollamt.
 (2) Ferner kann der Dienstausweis auf der Vorderseite (Bildseite) die Bezeichnung der Funktion, der Organisationseinheit und/oder einer bestimmten Befugnis beinhalten.
 
 ## § 9
