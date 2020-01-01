@@ -74,10 +74,10 @@ language_status: "official"
 (3) Hat das anhörungsberechtigte Kind seinen Wohnsitz oder gewöhnlichen Aufenthalt im Inland, so ist es mündlich bei der nach § 7 zuständigen Bezirksverwaltungsbehörde oder bei der von dieser um die Vernehmung des Berechtigten ersuchten Bezirksverwaltungsbehörde anzuhören. In den übrigen Fällen kann die Anhörung schriftlich oder mündlich erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12065057","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
+<!-- {"label":"§ 5","id":"NOR40214907","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Ermittlungen**
-§ 5. Die Behörde kann zur Ermittlung von Personen mit gleichen oder verwechslungsfähigen Familiennamen, Vornamen und Tagen der Geburt sowie von Parteien nach § 8 Abs. 1 Z 2 Anfragen an den Hauptverband der österreichischen Sozialversicherungsträger richten und auch die Bekanntgabe jener Daten verlangen, die die Behörde zur Kontaktaufnahme mit den betreffenden Personen benötigt. Der Hauptverband der österreichischen Sozialversicherungsträger ist zur Auskunftserteilung aus den bei ihm vorhandenen Daten verpflichtet und hat allenfalls die Stellen bekanntzugeben, bei denen weitere Daten vorhanden sein könnten. Diese Stellen sind ebenfalls zur Auskunftserteilung verpflichtet.
+§ 5. Die Behörde kann zur Ermittlung von Personen mit gleichen oder verwechslungsfähigen Familiennamen, Vornamen und Tagen der Geburt sowie von Parteien nach § 8 Abs. 1 Z 2 Anfragen an den Dachverband der Sozialversicherungsträger richten und auch die Bekanntgabe jener Daten verlangen, die die Behörde zur Kontaktaufnahme mit den betreffenden Personen benötigt. Der Dachverband der Sozialversicherungsträger ist zur Auskunftserteilung aus den bei ihm vorhandenen Daten verpflichtet und hat allenfalls die Stellen bekanntzugeben, bei denen weitere Daten vorhanden sein könnten. Diese Stellen sind ebenfalls zur Auskunftserteilung verpflichtet.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12065058","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
@@ -102,12 +102,12 @@ language_status: "official"
 (2) Lassen sich Parteien nach Abs. 1 Z 2 nicht nach § 5 ermitteln, ist eine mündliche Verhandlung anzuberaumen und im Sinn des § 41 AVG bekanntzumachen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40147158","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40214908","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Übermittlungen**
 § 9. Die Behörde hat die Änderung eines Familiennamens oder eines Vornamens im Wege des Zentrales Personenstandsregisters (ZPR) zur Verfügung zu stellen
 - 1. allen Verwaltungsbehörden und Gerichten, für die die Kenntnis davon eine wesentliche Voraussetzung für die Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben bildet;
-- 2. dem Hauptverband der österreichischen Sozialversicherungsträger.
+- 2. dem Dachverband der Sozialversicherungsträger.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12065061","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->

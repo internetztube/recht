@@ -77,7 +77,7 @@ haben Anspruch auf eine Leistung nach Maßgabe der Bestimmungen dieses Bundesges
 (3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten Leistung trägt der Bund.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40124726","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40210614","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Entscheidungsträger**
 § 11. (1) Zur Entscheidung in Angelegenheiten nach diesem Bundesgesetz sind zuständig:
@@ -95,13 +95,13 @@ der für die Gewährung der Pension oder Rente zuständige Sozialversicherungstr
   - d) dem Epidemiegesetz 1950, BGBl. Nr. 186,
   - e) Artikel V des Bundesgesetzes BGBl. Nr. 148/1988 und nach § 163 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, in der bis 28. Februar 1998 geltenden Fassung,
   - f) Entschließungen des Bundespräsidenten, mit denen außerordentliche Versorgungsgenüsse gewährt wurden,
-die Versicherungsanstalt öffentlich Bediensteter; für Personen nach lit. a und f im Bereich der Österreichischen Post Aktiengesellschaft und der Telekom Austria Aktiengesellschaft die gemäß § 17 Abs. 3 des Poststrukturgesetzes (PTSG), BGBl. Nr. 201/1996, eingerichteten nachgeordneten Personalämter;
+die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau; für Personen nach lit. a und f im Bereich der Österreichischen Post Aktiengesellschaft und der Telekom Austria Aktiengesellschaft die gemäß § 17 Abs. 3 des Poststrukturgesetzes (PTSG), BGBl. Nr. 201/1996, eingerichteten nachgeordneten Personalämter;
 - 3. für Bezieher eines Ruhe- oder Versorgungsgenusses nach
   - a) dem Landeslehrer-Dienstrechtsgesetz (LDG 1984), BGBl. Nr. 302,
   - b) dem Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz (LLDG 1985), BGBl. Nr. 296,
 der Landeshauptmann; im Bereich des Landes Oberösterreich für Personen nach lit. a der Landesschulrat;
 - 4. für Bezieher von Renten, Beihilfen oder Ausgleichen nach dem Opferfürsorgegesetz (OFG), BGBl. Nr. 183/1947, der Landeshauptmann;
-- 5. für Bezieher einer Pension, eines Ruhe- oder Versorgungsgenusses nach der Bundesbahn-Pensionsordnung 1966, BGBl. Nr. 313, oder dem Bundesbahn-Pensionsgesetz, BGBl. I Nr. 95/2000, die Versicherungsanstalt für Eisenbahnen und Bergbau;
+- 5. für Bezieher einer Pension, eines Ruhe- oder Versorgungsgenusses nach der Bundesbahn-Pensionsordnung 1966, BGBl. Nr. 313, oder dem Bundesbahn-Pensionsgesetz, BGBl. I Nr. 95/2000, die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau;
 - 6. für Bezieher eines Ruhe- oder Versorgungsgenusses nach dem Verfassungsgerichtshofgesetz (VerfGG 1953), BGBl. Nr. 85, der Bundeskanzler;
 - 7. für Bezieher von Renten, Beihilfen oder Ausgleichen nach dem Kriegsopferversorgungsgesetz 1957 (KOVG 1957), BGBl. Nr. 152, Heeresversorgungsgesetz (HVG), BGBl. Nr. 27/1964, und für Bezieher einer Hilfeleistung nach dem Verbrechensopfergesetz (VOG), BGBl. Nr. 288/1972,
 das Bundesamt für Soziales und Behindertenwesen;
@@ -109,25 +109,24 @@ das Bundesamt für Soziales und Behindertenwesen;
 (2) Bezüglich der örtlichen Zuständigkeit gelten die beim jeweiligen Entscheidungsträger in Vollziehung der im Abs. 1 genannten Normen anzuwendenden Bestimmungen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40124727","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40210615","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zusammentreffen gleichartiger Ansprüche**
 § 12. (1) Bei Zusammentreffen mehrerer Ansprüche auf eine Leistung nach diesem Bundesgesetz wird diese nur einmal geleistet.
 (2) In den Fällen des Abs. 1 ist primär der Träger zuständig, gegenüber dem ein Eigenanspruch besteht, vor dem, gegenüber dem ein Hinterbliebenenanspruch besteht. Subsidiär gilt folgende Rangordnung:
 - 1. Träger der Pensionsversicherung,
-- 2. Versicherungsanstalt öffentlich Bediensteter sowie die Personalämter gemäß § 11 Abs. 1 Z 2,
-- 3. Versicherungsanstalt für Eisenbahnen und Bergbau,
-- 4. Bundesamt für Soziales und Behindertenwesen,
-- 5. Landeshauptmann oder Landesschulrat.
+- 2. Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau sowie die Personalämter gemäß § 11 Abs. 1 Z 2,
+- 3. Bundesamt für Soziales und Behindertenwesen,
+- 4. Landeshauptmann oder Landesschulrat.
 Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der höchste Leistungsanspruch besteht.
 (3) Eine später erworbene zusätzliche Leistung nach § 11 sowie Änderungen der Rechtslage berühren die Zuständigkeit hinsichtlich rechtskräftig entschiedener Ansprüche nicht.
 (4) Bestehen über die Zuständigkeit Zweifel, bestimmt der Bundesminister für soziale Sicherheit und Generationen, welcher Entscheidungsträger zuständig ist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40124728","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40210616","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Kostenersatz**
-§ 13. (1) Der Bund hat den Entscheidungsträgern (§ 11) die Aufwendungen nach diesem Bundesgesetz für die Leistungen gemäß § 4, den Trägern der Pensionsversicherung, der Unfallversicherung und der Versicherungsanstalt für Eisenbahnen und Bergbau weiters die Zustellgebühren (§ 10 Abs. 3), den entsprechenden Anteil an den Verwaltungsaufwendungen und die sonstigen Aufwendungen zu ersetzen. Für die anteiligen Verwaltungsaufwendungen und die sonstigen Aufwendungen werden pauschal 5 vH der Aufwendungen für die Leistungen gemäß § 4 ersetzt.
+§ 13. (1) Der Bund hat den Entscheidungsträgern (§ 11) die Aufwendungen nach diesem Bundesgesetz für die Leistungen gemäß § 4, den Trägern der Pensionsversicherung, der Unfallversicherung und der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau weiters die Zustellgebühren (§ 10 Abs. 3), den entsprechenden Anteil an den Verwaltungsaufwendungen und die sonstigen Aufwendungen zu ersetzen. Für die anteiligen Verwaltungsaufwendungen und die sonstigen Aufwendungen werden pauschal 5 vH der Aufwendungen für die Leistungen gemäß § 4 ersetzt.
 (2) Der Bund hat den Entscheidungsträgern (§ 11) den nach Abs. 1 gebührenden Kostenersatz im erforderlichen Ausmaß unter Bedachtnahme auf seine Kassenlage zu bevorschussen.
 
 ## § 14
@@ -169,11 +168,10 @@ Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der h�
 (3) Sind in Angelegenheiten nach diesem Bundesgesetz die im § 11 Abs. 1 Z 2, 4, 6, 7 und 8 genannten Entscheidungsträger zuständig, so obliegen die Mitwirkung an der Berechnung und Zahlbarstellung der Leistung sowie die Mitwirkung an der Durchführung von Verfahren nach diesem Bundesgesetz der Bundesrechenzentrum GmbH.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40114761","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 19","id":"NOR40210617","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Übertragener Wirkungsbereich**
-§ 19. (1) Die Sozialversicherungsträger gemäß § 11 Abs. 1 Z 1 haben die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zu vollziehen.
-(2) Der Entscheidungsträger gemäß § 11 Abs. 1 Z 5 hat die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Finanzen zu vollziehen.
+§ 19. Die Sozialversicherungsträger gemäß § 11 Abs. 1 Z 1 haben die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zu vollziehen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40013661","since":"2001-01-01"} -->
