@@ -13,7 +13,7 @@ language_status: "official"
 # Krankenversicherung für Personen gemäß § 9 ASVG
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40189748","since":"2017-01-01","amended_by":"BGBl. II Nr. 439/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40219929","since":"2020-01-01","amended_by":"BGBl. II Nr. 419/2019"} -->
 
 **Personenkreis**
 § 1. Nachstehend bezeichnete Gruppen von Personen sind gemäß § 9 ASVG. in die Krankenversicherung einbezogen, wenn diese Personen ihren Wohnsitz im Inland haben und nicht schon nach anderer gesetzlicher Vorschrift in der Krankenversicherung pflichtversichert sind:
@@ -35,7 +35,7 @@ language_status: "official"
 - 17. Asylwerber, die nach dem Bundesgesetz BGBl. Nr. 405/1991 in die Bundesbetreuung aufgenommen sind;
 - 18. aus dem Kosovo vertriebene Personen, die vorübergehend in Österreich aufgenommen werden;
 - 19. unterstützungswürdige hilfs- und schutzbedürftige Fremde nach Art. 2 der Vereinbarung gemäß Art. 15a B-VG über gemeinsame Maßnahmen zur vorübergehenden Grundversorgung für hilfs- und schutzbedürftige Fremde;
-- 20. Bezieherinnen und Bezieher einer Leistung der Bedarfsorientierten Mindestsicherung nach den Sozialhilfe- oder Mindestsicherungsgesetzen der Länder mit Ausnahme der nach § 19a ASVG selbstversicherten Personen sowie der anspruchsberechtigten Angehörigen einer nach einer anderen Bestimmung pflichtversicherten Person.
+- 20. Bezieherinnen und Bezieher einer Leistung der Sozialhilfe oder der Bedarfsorientierten Mindestsicherung nach den in Ausführung der Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über eine bundesweite Bedarfsorientierte Mindestsicherung beschlossenen Sozialhilfe- oder Mindestsicherungsgesetzen der Länder mit Ausnahme der nach § 19a ASVG selbstversicherten Personen sowie der anspruchsberechtigten Angehörigen einer nach einer anderen Bestimmung pflichtversicherten Person.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40121297","since":"2010-09-01","amended_by":"BGBl. II Nr. 262/2010"} -->
@@ -70,24 +70,11 @@ language_status: "official"
 - l) für die im § 1 Z 20 genannten Personen mit dem letzten Tag des Zeitraumes, für den eine in § 1 Z 20 genannte Leistung zuerkannt wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40121298","since":"2010-09-01","amended_by":"BGBl. II Nr. 262/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40219930","since":"2020-01-01","amended_by":"BGBl. II Nr. 419/2019"} -->
 
 **Zuständigkeit**
-§ 3. Zur Durchführung der Krankenversicherung sind zuständig:
-- a) für die im § 1 Z 1 genannten Personen die für den Ort des Lehrganges örtlich zuständige Gebietskrankenkasse;
-- b) für die im § 1 Z 2 genannten Personen die nach ihrem Wohnsitz örtlich zuständige Gebietskrankenkasse,
-- c) für die im § 1 Z 3 genannten Personen die Betriebskrankenkasse der Österreichischen Staatsdruckerei,
-(Anm.: lit. d aufgehoben durch BGBl. Nr. 761/1988),
-- e) für die im § 1 Z 6 genannten Personen die nach dem Tätigkeitsgebiet der Station der Schwesternvereinigung, innerhalb deren die Angehörige der Schwesternvereinigung verwendet wird, örtlich zuständige Gebietskrankenkasse,
-- f) für die im § 1 Z 7 genannten Personen bei Vorschüssen der Pensionsversicherungsanstalt der Angestellten und der Pensionsversicherungsanstalt der Arbeiter die Gebietskrankenkassen, in deren Wirkungsbereich der Vorschußempfänger wohnt, bei Vorschüssen der Versicherungsanstalt der österreichischen Eisenbahnen oder der Versicherungsanstalt des österreichischen Bergbaues die betreffende Anstalt; bei Bezug von mehreren Vorschüssen richtet sich die Zuständigkeit nach dem höheren (höchsten) Bezug,
-- g) für die im § 1 Z 8 genannten Personen die Wiener Gebietskrankenkasse,
-- h) für die im § 1 Z 9 genannten Personen die Oberösterreichische Gebietskrankenkasse,
-- i) für die im § 1 Z 10 genannten Personen die Burgenländische Gebietskrankenkasse für Arbeiter und Angestellte,
-- j) für die im § 1 Z 11 genannten Personen die Steiermärkische Gebietskrankenkasse,
-- k) für die im § 1 Z 12 bis 14 und 16 genannten Personen die nach ihrem Wohnsitz örtlich zuständige Gebietskrankenkasse,
-- l) für die im § 1 Z 15 genannten Personen die Betriebskrankenkasse der Austria Tabakwerke AG,
-- m) für die im § 1 Z 17 bis 19 genannten Personen die nach dem zugewiesenen Quartier örtlich zuständige Gebietskrankenkasse,
-- n) für die im § 1 Z 20 genannten Personen die im Bereich des jeweiligen Trägers der Sozialhilfe örtlich zuständige Gebietskrankenkasse.
+§ 3. (1) Zur Durchführung der Krankenversicherung für die im § 1 Z 1 bis 6 sowie 8 bis 20 genannten Personen ist die Österreichische Gesundheitskasse zuständig.
+(2) Zur Durchführung der Krankenversicherung für die im § 1 Z 7 genannten Personen ist bei Vorschüssen der Pensionsversicherungsanstalt die Österreichische Gesundheitskasse, bei Vorschüssen der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau die betreffende Anstalt zuständig; bei Bezug von mehreren Vorschüssen richtet sich die Zuständigkeit nach dem höheren (höchsten) Bezug.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40121299","since":"2010-09-01","amended_by":"BGBl. II Nr. 262/2010"} -->
@@ -126,7 +113,7 @@ language_status: "official"
 (5) Beitragszeitraum ist der Kalendermonat; er ist einheitlich mit 30 Kalendertagen anzunehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40121301","since":"2010-09-01","amended_by":"BGBl. II Nr. 262/2010"} -->
+<!-- {"label":"§ 6","id":"NOR40219931","since":"2020-01-01","amended_by":"BGBl. II Nr. 419/2019"} -->
 
 **Entrichtung der Beiträge**
 § 6. (1) Die Beiträge sind für die im § 1 Z 1 genannten Personen aus den Mitteln der Arbeitslosenversicherung, für die im § 1 Z 6 genannten Personen von der Schwesternvereinigung,Caritas Socialis`, für die im § 1 Z 8 genannten Personen von der Stadt Wien, für die im § 1 Z 9 genannten Personen vom Verein Evangelische Diakonissen-Anstalt Gallneukirchen und für die im § 1 Z 11 genannten Personen von der Stadt Graz zur Gänze zu tragen.
@@ -137,12 +124,12 @@ language_status: "official"
 - d) für die im § 1 Z 12 genannten Personen von der Ersten Donau-Dampfschiffahrtsgesellschaft,
 - e) für die im § 1 Z 15 genannten Personen, soweit der Pensionsaufwand vom Bund zu tragen ist, von diesem und soweit der Pensionsaufwand von der Austria Tabakwerke AG zu tragen ist, von dieser,
 - f) für die im § 1 Z 16 genannten Personen vom Fonds der Wiener Kaufmannschaft.
-(3) Die zur Entrichtung der Beiträge nach Abs. 2 verpflichteten Stellen haben von jeder an eine der im § 1 Z 2, 3, 12 und 15 genannten Personen zur Auszahlung gelangenden Leistung mit Ausnahme von Sonderzahlungen einen Betrag in der Höhe von 3 vH der Beitragsgrundlage (§ 5 Abs. 1) einzubehalten, wenn und solange sich der in Betracht kommende Leistungsempfänger ständig im Inland aufhält. Diese Beitragsanteile des Versicherten sind gemeinsam mit den übrigen Beitragsanteilen an die zuständige Gebietskrankenkasse bzw. an die Betriebskrankenkasse der Österreichischen Staatsdruckerei bzw. an die Betriebskrankenkasse der Austria Tabakwerke AG abzuführen.
+(3) Die zur Entrichtung der Beiträge nach Abs. 2 verpflichteten Stellen haben von jeder an eine der im § 1 Z 2, 3, 12 und 15 genannten Personen zur Auszahlung gelangenden Leistung mit Ausnahme von Sonderzahlungen einen Betrag in der Höhe von 3 vH der Beitragsgrundlage (§ 5 Abs. 1) einzubehalten, wenn und solange sich der in Betracht kommende Leistungsempfänger ständig im Inland aufhält. Diese Beitragsanteile des/der Versicherten sind gemeinsam mit den übrigen Beitragsanteilen an die Österreichische Gesundheitskasse abzuführen.
 (4) Für die im § 1 Z 10, 13, 17 und 18 genannten Personen sind die Beiträge zur Gänze vom Bund zu tragen.
 (5) Für die im § 1 Z 14 genannten Personen sind die Beiträge zur Gänze von dem Bundesland zu tragen, in dessen Bereich der Wohnsitz des Versicherten gelegen ist.
 (6) Der Fonds der Wiener Kaufmannschaft hat von jedem an eine der im § 1 Z 16 genannten Personen zur Auszahlung gelangenden Ruhegenuß einen Betrag in der Höhe von 5,25 vH der Beitragsgrundlage (§ 5 Abs. 1) einzubehalten. Der Beitragsanteil des Versicherten ist gemeinsam mit dem übrigen Beitragsanteil an die zuständige Gebietskrankenkasse abzuführen.
 (7) Die Beiträge für die im § 1 Z 19 genannten Personen sind, soweit diese von einem Bundesland betreut werden, von diesem Bundesland, sonst vom Bund zu entrichten.
-(8) Die Beiträge für die im § 1 Z 20 genannten Personen sind von jenem Bundesland zu entrichten, das für die Bedarfsorientierte Mindestsicherung der jeweiligen Person zuständig ist.
+(8) Die Beiträge für die im § 1 Z 20 genannten Personen sind von jenem Bundesland zu entrichten, das für die Sozialhilfe oder Bedarfsorientierte Mindestsicherung der jeweiligen Person zuständig ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40057305","since":"1992-01-01","amended_by":"BGBl. Nr. 669/1991"} -->
