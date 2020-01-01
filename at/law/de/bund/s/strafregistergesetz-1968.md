@@ -79,14 +79,14 @@ alle vom Strafgericht ausgesprochenen mit Freiheitsentziehung verbundenen vorbeu
 (5) Die näheren Vorschriften über die Form der Strafkarten sind von den mit der Vollziehung dieses Bundesgesetzes betrauten Bundesministerien einvernehmlich durch Dienstanweisungen zu erlassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40154808","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40217826","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Sonstige Mitteilungen**
 § 4. (1) Die sich auf eine der in den Z 1 bis 3 des § 2 Abs. 1 angeführten Verurteilungen beziehenden Entschließungen des Bundespräsidenten und rechtskräftigen Entscheidungen inländischer Strafgerichte sind der Landespolizeidirektion Wien von dem ordentlichen Gerichte mitzuteilen, das den Verurteilten davon zu verständigen hat. In der Mitteilung ist die Verurteilung anzugeben, auf die sich die Entschließung oder Entscheidung bezieht. Die näheren Vorschriften über die äußere Form dieser Mitteilungen sind von den mit der Vollziehung dieses Bundesgesetzes betrauten Bundesministerien einvernehmlich durch Dienstanweisungen zu erlassen.
 (2) Der Umstand, wann alle in einer Verurteilung ausgesprochenen Freiheitsstrafen, Geldstrafen (Verfallsersatz- und Wertersatzstrafen) und mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen vollzogen sind, als vollzogen gelten, nachgesehen werden dürfen (§ 2 Abs. 1 Z 5), ist der Landespolizeidirektion Wien durch das ordentliche Gericht, das in erster Instanz erkannt hat, mitzuteilen. Liegt in den Fällen einer Verurteilung im Sinne des § 6 Abs. 4 des Tilgungsgesetzes 1972, BGBl. Nr. 68, zu einer nicht bedingt nachgesehenen Freiheitsstrafe oder zu einer ganz oder zum Teil bedingt nachgesehenen Freiheitsstrafe, deren Nachsicht widerrufen worden ist, der Zeitpunkt der Entlassung aus der Freiheitsstrafe vor dem im ersten Satz angegebenen Zeitpunkt, so ist auch diese Entlassung mitzuteilen.
 (3) Die Verurteilungen und die sich auf Verurteilungen beziehenden Entscheidungen, Verfügungen und Mitteilungen ausländischer Organe sind der Landespolizeidirektion Wien von allen inländischen Behörden und Ämtern mitzuteilen, die hievon Kenntnis erlangen, falls ihnen nicht bekannt ist, daß der Landespolizeidirektion Wien bereits eine entsprechende Mitteilung zugegangen ist.
 (4) Erlangen inländische Behörden oder Ämter Kenntnis vom Ableben einer Person, deren Verurteilung in das Strafregister aufzunehmen war, so haben sie hievon der Landespolizeidirektion Wien Mitteilung zu machen, falls ihnen nicht bekannt ist, daß dieser Behörde eine entsprechende Mitteilung bereits zugegangen ist.
-(5) Die ordentlichen Gerichte haben der Landespolizeidirektion Wien die Anordnung der gerichtlichen Aufsicht gemäß § 52a StGB, Weisungen gemäß § 51 StGB, die einem wegen einer strafbaren Handlungen gegen die sexuelle Integrität und Selbstbestimmung Verurteilten erteilt wurden, rechtskräftige Tätigkeitsverbote und ihre Dauer gemäß § 220b StGB sowie Beschlüsse, mit denen die Verlängerung der Tilgungsfrist beendet oder die Tilgbarkeit ausgesprochen wird (§§ 4a Abs. 3 und 5 Abs. 2 des Tilgungsgesetzes 1972, BGBl. Nr. 68), für die Aufnahme in das Strafregister zu übermitteln.
+(5) Die ordentlichen Gerichte haben der Landespolizeidirektion Wien die Anordnung der gerichtlichen Aufsicht gemäß § 52a StGB, Weisungen gemäß § 51 StGB, die einem wegen einer strafbaren Handlungen gegen die sexuelle Integrität und Selbstbestimmung Verurteilten erteilt wurden, rechtskräftige Tätigkeitsverbote und ihre Aufhebung gemäß § 220b StGB sowie Beschlüsse, mit denen die Verlängerung der Tilgungsfrist beendet oder die Tilgbarkeit ausgesprochen wird (§§ 4a Abs. 3 und 5 Abs. 2 des Tilgungsgesetzes 1972, BGBl. Nr. 68), für die Aufnahme in das Strafregister zu übermitteln.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40154809","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
@@ -121,7 +121,7 @@ alle vom Strafgericht ausgesprochenen mit Freiheitsentziehung verbundenen vorbeu
 (5) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Datenschutz-Grundverordnung. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40203065","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40217827","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Strafregisterauskünfte**
 § 9. (1) Von den in anderen Bundesgesetzen und in zwischenstaatlichen Vereinbarungen vorgesehenen Fällen abgesehen, hat die Landespolizeidirektion Wien über Verlangen kostenfrei aus dem Strafregister Auskunft über die gemäß § 2 Abs. 1 Z 1 bis 6 aufgenommenen Daten zu erteilen:
@@ -129,22 +129,25 @@ alle vom Strafgericht ausgesprochenen mit Freiheitsentziehung verbundenen vorbeu
 - 2. Behörden eines Mitgliedstaates der Europäischen Union für Zwecke der Sicherheitsverwaltung, sowie allen ausländischen Behörden, sofern Gegenseitigkeit besteht,
 - 2a. Behörden eines Mitgliedstaates der Europäischen Union für sonstige Zwecke, sofern Gegenseitigkeit besteht,
 - 2b. allen ausländischen Behörden nach Maßgabe der Bestimmungen des Kapitels V der Datenschutz-Grundverordnung,
-- 3. nach Maßgabe besonderer gesetzlicher Regelungen Jugendwohlfahrtsträgern zur Vermeidung oder zur Abwehr einer konkreten Gefährdung eines bestimmten minderjährigen Kindes durch eine bestimmte Person.
+- 3. nach Maßgabe besonderer gesetzlicher Regelungen Kinder- und Jugendhilfeträgern zur Vermeidung oder zur Abwehr einer konkreten von einer bestimmten Person ausgehenden Gefährdung eines bestimmten minderjährigen Kindes,
+- 4. nach Maßgabe besonderer gesetzlicher Regelungen Vereinen und Einrichtungen gemäß § 220b StGB zur Vermeidung oder zur Abwehr einer konkreten von einer bestimmten Person ausgehenden Gefährdung einer bestimmten wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlosen Person.
 (2) Zwischenstaatliche Vereinbarungen, nach denen Verurteilungen durch inländische Strafgerichte und die sich darauf beziehenden Entschließungen des Bundespräsidenten und rechtskräftige Entscheidungen inländischer Strafgerichte ausländischen Staaten ohne besonderes Verlangen mitzuteilen sind, bleiben unberührt.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40203066","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 9a","id":"NOR40217828","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
-**Sonderauskünfte zu Sexualstraftätern**
+**Sonderauskünfte zu Sexualstraftätern und über Tätigkeitsverbote**
 § 9a. (1) Die Landespolizeidirektion Wien hat kostenfrei und wenn möglich im Wege des Datenfernverkehrs
-- 1. ordentlichen Gerichten in Strafverfahren, Verfahren nach dem Strafvollzugsgesetz, in Verfahren über die Annahme an Kindes statt und über die Regelung der Obsorge und des persönlichen Verkehrs zwischen Eltern und minderjährigen Kindern, über die Sachwalterschaft sowie in Unterbringungsverfahren,
+- 1. ordentlichen Gerichten in Strafverfahren, Verfahren nach dem Strafvollzugsgesetz, in Verfahren über die Annahme an Kindes statt und über die Regelung der Obsorge und des persönlichen Verkehrs zwischen Eltern und minderjährigen Kindern, über den Erwachsenenschutz sowie in Unterbringungsverfahren,
 - 2. Staatsanwaltschaften, Sicherheitsbehörden und Sicherheitsdienststellen für Zwecke der Strafverfolgung und der Überwachung der gerichtlichen Aufsicht und der Überprüfung von Tätigkeitsverboten,
 - 3. Strafvollzugsbehörden für Zwecke des Strafvollzugs,
 - 4. Sicherheitsbehörden und Sicherheitsdienststellen für Zwecke der Vorbeugung und Abwehr gefährlicher Angriffe und
 - 5. Gerichten, Staatsanwaltschaften und Sicherheitsbehörden eines Mitgliedstaates der Europäischen Union in Strafverfahren sowie
 - 6. anderen ausländischen Gerichten, Staatsanwaltschaften und Sicherheitsbehörden in Strafverfahren nach Maßgabe der Bestimmungen des Kapitels V der Datenschutz-Grundverordnung
 Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Daten gemäß § 2 Abs. 1 Z 7 und 8 zu erteilen.
-(2) Nach Maßgabe besonderer gesetzlicher Regelungen hat die Landespolizeidirektion Wien den Jugendwohlfahrtsträgern, Schulbehörden sowie Dienstbehörden und Personalstellen der Gebietskörperschaften im Zusammenhang mit der Anstellung von Personen an Einrichtungen zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen sowie zur Eignungsbeurteilung von Pflege- oder Adoptivwerberinnen und –werbern Auskunft über die gemäß § 2 Abs. 1a gekennzeichneten Verurteilungen sowie über Daten gemäß § 2 Abs. 1 Z 7 und 8 zu erteilen.
+(2) Nach Maßgabe besonderer gesetzlicher Regelungen hat die Landespolizeidirektion Wien Auskunft über die gemäß § 2 Abs. 1a gekennzeichneten Verurteilungen sowie über Daten gemäß § 2 Abs. 1 Z 7 und 8 zu erteilen:
+- 1. Kinder- und Jugendhilfeträgern, Schulbehörden sowie Dienstbehörden und Personalstellen der Gebietskörperschaften im Zusammenhang mit der Anstellung von Personen an Einrichtungen zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen sowie zur Eignungsbeurteilung von Pflege- und Adoptivwerberinnen und -werbern,
+- 2. Vereinen und Einrichtungen gemäß § 220b StGB im Zusammenhang mit der Anstellung von Personen in der Pflege und Betreuung solcher wehrlosen Personen.
 (3) Für Auskünfte gemäß Abs. 1 und 2 gelten die Auskunftsbeschränkungen des § 6 Tilgungsgesetz nicht.
 
 ## § 9b
@@ -182,11 +185,11 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 (3) Die nach § 10 für die Ausstellung einer Strafregisterbescheinigung zuständigen Behörden sind im Zusammenhang mit einem Auskunftsersuchen an den Herkunftsstaat, insbesondere bei der Feststellung der Identität der abgefragten Person, zur Mitwirkung verpflichtet. Die Zuständigkeit zur Mitwirkung richtet sich zunächst nach dem Hauptwohnsitz des Antragstellers im Inland, in Ermangelung eines solchen nach seinem Aufenthalt im Inland, dann nach seinem letzten Hauptwohnsitz im Inland und schließlich nach seinem letzten Aufenthalt im Inland.
 
 ## § 10b
-<!-- {"label":"§ 10b","id":"NOR40203069","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 10b","id":"NOR40217829","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Beantwortung eines über die Zentralbehörde eines anderen Mitgliedstaates einlangenden Ersuchens um Information aus dem Strafregister**
 § 10b. (1) Die Landespolizeidirektion Wien hat von Zentralbehörden der anderen Mitgliedstaaten übermittelte Ersuchen um Abfrage aus dem Strafregister zum Zwecke der Auskunft an den betroffenen österreichischen Staatsbürger innerhalb von zwanzig Arbeitstagen ab Eingang des Ersuchens zu beantworten. Die inhaltlichen Beschränkungen des § 10 Abs. 1 in Bezug auf Daten gemäß § 2 Abs. 1 Z 7 bis 9 und der in § 10 Abs. 3 zweiter Satz geregelte Ablehnungsgrund sind dabei zu berücksichtigen.
-(2) Wird von Zentralbehörden der anderen Mitgliedstaaten mit Zustimmung des Betroffenen um Abfragen aus dem Strafregister ersucht, weil dieser eine berufliche oder organisierte ehrenamtliche Tätigkeit ausüben will, die hauptsächlich die Beaufsichtigung, Betreuung, Erziehung, Pflege oder Ausbildung Minderjähriger umfasst, so ist über die gemäß § 2 Abs. 1a gekennzeichneten Verurteilungen sowie Daten gemäß § 2 Abs. 1 Z 7 und 8 innerhalb von zehn Arbeitstagen ab Eingang des Ersuchens Auskunft zu erteilen. Die Ablehnungsgründe nach § 10 Abs. 3 und die Auskunftsbeschränkungen nach § 6 des Tilgungsgesetzes 1972 sind dabei nicht zu berücksichtigen. § 10 Abs. 1b ist nicht anzuwenden.
+(2) Wird von Zentralbehörden der anderen Mitgliedstaaten mit Zustimmung des Betroffenen um Abfragen aus dem Strafregister ersucht, weil dieser eine berufliche oder organisierte ehrenamtliche Tätigkeit ausüben will, die hauptsächlich die Beaufsichtigung, Betreuung, Erziehung, Pflege oder Ausbildung Minderjähriger oder die Pflege und Betreuung wehrloser Personen (§ 220b StGB) umfasst, so ist über die gemäß § 2 Abs. 1a gekennzeichneten Verurteilungen sowie Daten gemäß § 2 Abs. 1 Z 7 und 8 innerhalb von zehn Arbeitstagen ab Eingang des Ersuchens Auskunft zu erteilen. Die Ablehnungsgründe nach § 10 Abs. 3 und die Auskunftsbeschränkungen nach § 6 des Tilgungsgesetzes 1972 sind dabei nicht zu berücksichtigen. § 10 Abs. 1b und Abs. 1d sind nicht anzuwenden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40203070","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -208,10 +211,10 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 § 11a. Die Landespolizeidirektion Wien hat die Zentralbehörde des Herkunftsstaates des Verurteilten und, sofern ihr bekannt ist, dass der Verurteilte die Staatsangehörigkeit mehrerer Mitgliedstaaten besitzt, die Zentralbehörden der betreffenden Herkunftsstaaten so schnell wie möglich von jeder deren Staatsangehörige betreffenden, im Strafregister eingetragenen Verurteilung sowie über spätere Änderungen oder Tilgungen bzw. über Löschungen der Einträge in Kenntnis zu setzen. Ersuchen der Zentralbehörde des Herkunftsstaates im Einzelfall um Übermittlung einer Abschrift des der Verurteilung zugrunde liegenden Urteils und um Erteilung zusätzlicher Auskünfte sind dem ordentlichen Gericht, das in erster Instanz erkannt hat, zur weiteren Veranlassung weiterzuleiten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40203071","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40217831","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Aufbewahrung und Löschung von Strafregisterdaten**
-§ 12. (1) Nach Ablauf von zwei Jahren nach Eintritt der Tilgung sind die die getilgte Verurteilung und den Verurteilten betreffenden Daten im Strafregister zu löschen. Die Löschung von Tätigkeitsverboten nach § 220b StGB bestimmt sich nach deren vom ordentlichen Gericht verfügten Dauer. Von den übrigen Mitgliedstaaten ausgesprochene Tätigkeitsverbote gemäß § 2 Abs. 1 Z 8 sind über Mitteilung des Urteilsstaates, in Ermangelung einer solchen nach Ablauf von zehn Jahren ab Eintragung zu löschen.
+§ 12. (1) Nach Ablauf von zwei Jahren nach Eintritt der Tilgung sind die die getilgte Verurteilung und den Verurteilten betreffenden Daten im Strafregister zu löschen. Die Löschung von Tätigkeitsverboten nach § 220b StGB erfolgt nach der Mitteilung des ordentlichen Gerichtes über dessen rechtskräftig erfolgte Aufhebung. Von den übrigen Mitgliedstaaten ausgesprochene Tätigkeitsverbote gemäß § 2 Abs. 1 Z 8 sind über Mitteilung des Urteilsstaates, in Ermangelung einer solchen nach Ablauf von zehn Jahren ab Eintragung zu löschen.
 (2) § 50 des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, gilt mit der Maßgabe, dass Protokolldaten drei Jahre lang aufzubewahren sind.
 
 ## § 13
