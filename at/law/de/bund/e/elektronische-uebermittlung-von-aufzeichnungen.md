@@ -1,0 +1,57 @@
+---
+title: "Elektronische Übermittlung von Aufzeichnungen gemäß § 18 Abs. 12 des Umsatzsteuergesetzes 1994"
+short: "Elektronische Übermittlung von Aufzeichnungen gemäß § 18 Abs. 12 des Umsatzsteuergesetzes 1994"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 377/2019"
+source_id: "20010832"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Elektronische Übermittlung von Aufzeichnungen gemäß § 18 Abs. 12 des Umsatzsteuergesetzes 1994
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40219523","since":"2020-01-01"} -->
+
+§ 1. Gemäß § 18 Abs. 11 UStG 1994 zur Führung von Aufzeichnungen verpflichtete Unternehmer, die FinanzOnline-Teilnehmer (§ 2 Abs. 1 der FinanzOnline-Verordnung 2006 – FOnV 2006, BGBl. II Nr. 97/2006) sind, sowie Parteienvertreter (§ 2 Abs. 2 FOnV 2006) haben die elektronische Übermittlung bzw. Zurverfügungstellung von Aufzeichnungen gemäß § 18 Abs. 12 UStG 1994 nach der FOnV 2006 im Verfahren FinanzOnline im Weg eines Webservices durchzuführen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40219524","since":"2020-01-01"} -->
+
+§ 2. Gemäß § 18 Abs. 11 UStG 1994 zur Führung von Aufzeichnungen verpflichtete Unternehmer, die weder selbst FinanzOnlineTeilnehmer sind noch über einen Vertreter verfügen, der als Parteienvertreter am Verfahren FinanzOnline teilnimmt, haben für die elektronische Übermittlung bzw. Zurverfügungstellung von Aufzeichnungen gemäß § 18 Abs. 12 UStG 1994 an einem Onlineverfahren nach Maßgabe der §§ 3 bis 5 teilzunehmen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40219525","since":"2020-01-01"} -->
+
+§ 3. (1) Für die in § 2 angeführte Datenübertragung ist vom Bundesminister für Finanzen ein Onlineverfahren bereitzustellen. Auf das Onlineverfahren sind § 1 Abs. 2 bis 4, § 5 und § 6 FOnV 2006 mit Ausnahme der Regelungen für Parteienvertreter sinngemäß anzuwenden.
+(2) Die elektronische Übermittlung bzw. Zurverfügungstellung von Aufzeichnungen gemäß § 18 Abs. 12 UStG 1994 über das Onlineverfahren ist im Weg eines Webservices durchzuführen. Die dafür erforderlichen organisatorischen und technischen Spezifikationen (z. B. XML-Struktur; WSDL) sind auf der Website des Bundesministeriums für Finanzen (https://www.bmf.gv.at) abrufbar zu halten.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40219526","since":"2020-01-01"} -->
+
+§ 4. (1) Die Anmeldung zum Onlineverfahren erfolgt über ein hiefür auf der Website des Bundesministeriums für Finanzen (https://www.bmf.gv.at) zur Verfügung gestelltes Webformular. Der Unternehmer hat bekanntzugeben:
+- 1. Name bzw. Firmenbezeichnung
+- 2. Adresse
+- 3. E-Mailadresse
+- 4. Umsatzsteueridentifikationsnummer oder, wenn diese nicht vorhanden ist, eine andere Steueridentifikationsnummer
+(2) Dem Anmeldeformular sind folgende Dokumente in elektronischer Form anzuschließen:
+- 1. ein Firmenbuchauszug oder ein vergleichbarer Nachweis über die Registrierung im Sitzstaat
+- 2. ein Nachweis über die Identität und die Vertretungsbefugnis der die Anmeldung durchführenden Person
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40219527","since":"2020-01-01"} -->
+
+§ 5. (1) Liegen sämtliche für die Anmeldung erforderlichen Informationen und Dokumente vor, sind dem Unternehmer die Zugangsdaten zum Onlineverfahren sowie die Internetadresse, über die das Onlineverfahren zur Verfügung steht, an die von ihm bekanntgegebene EMailadresse zu übermitteln.
+(2) Fehlen für die Anmeldung erforderliche Informationen oder Dokumente, ist der Unternehmer von diesem Umstand zu verständigen. Dies kann auch über die von ihm bekanntgegebene E-Mailadresse erfolgen. Die fehlenden Informationen oder Dokumente können per E-Mail nachgereicht werden.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40219528","since":"2020-01-01"} -->
+
+§ 6. Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40219529","since":"2020-01-01"} -->
+
+§ 7. Die Verordnung tritt am 1. Jänner 2020 in Kraft.
