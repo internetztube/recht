@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40193307","since":"2017-09-01","amended_by":"BGBl. I Nr. 75/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40210720","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Gebarung Arbeitsmarktpolitik**
 § 1. (1) Durch die Einnahmen aus
@@ -48,7 +48,7 @@ language_status: "official"
 (5) Die Mittel der Gebarung Arbeitsmarktpolitik sind insbesondere auch zur Förderung der Beschäftigung älterer Personen mit dem Ziel, eine dem Anteil älterer Personen an der Bevölkerung im erwerbsfähigen Alter entsprechende Beschäftigungsquote älterer Personen zu erreichen, einzusetzen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40174090","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40210721","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Arbeitslosenversicherungsbeitrag**
 § 2. (1) Zur Finanzierung der Arbeitsmarktpolitik des Bundes wird ein Arbeitslosenversicherungsbeitrag von allen Personen, die der Arbeitslosenversicherungspflicht gemäß § 1 des Arbeitslosenversicherungsgesetzes 1977 (AlVG) oder der Arbeitslosenversicherung gemäß § 3 AlVG unterliegen, und den Dienstgebern pflichtversicherter Personen eingehoben. Der Arbeitslosenversicherungsbeitrag beträgt für Lehrlinge 2,4 vH und für die übrigen Versicherten 6 vH der Beitragsgrundlage. Die Beitragsgrundlage für Pflichtversicherte entspricht der nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, geltenden allgemeinen Beitragsgrundlage bis zur Höhe der gemäß § 45 ASVG festgelegten Höchstbeitragsgrundlage. Beitragsgrundlage für gemäß § 3 Abs. 1 AlVG versicherte Personen ist nach Wahl der versicherten Person ein Viertel, die Hälfte oder drei Viertel der Höchstbeitragsgrundlage gemäß § 48 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978. Liegt für gemäß § 3 Abs. 8 AlVG versicherte Personen kein Entgelt im Sinne des § 49 ASVG vor, so ist der dreifache Betrag des jeweils gemäß § 44 Abs. 6 lit. c ASVG geltenden Betrages als täglicher Arbeitsverdienst anzunehmen.
@@ -77,41 +77,6 @@ language_status: "official"
 (5) Abs. 1 und 2 gelten für selbständig Erwerbstätige und sonstige gemäß § 3 AlVG Versicherte mit der Maßgabe, dass bei einer innerhalb der jeweiligen Betragsgrenzen liegenden Beitragsgrundlage an Stelle des vom Arbeitnehmer zu tragenden Anteils die Hälfte des Arbeitslosenversicherungsbeitrages entsprechend vermindert wird.
 (6) Abs. 1 Z 3 ist auf Lehrverhältnisse (Lehrlinge) auf Grund von Lehrverträgen, deren Laufzeit nach Ablauf des 31. Dezember 2015 begonnen hat, nicht anzuwenden.
 
-## § 2b
-<!-- {"label":"§ 2b","id":"NOR40147201","since":"2013-01-17"} -->
-
-**Auflösungsabgabe**
-§ 2b. (1) Zum Ende jedes arbeitslosenversicherungspflichtigen Dienstverhältnisses oder arbeitslosenversicherungspflichtigen freien Dienstverhältnisses hat der Dienstgeber eine Abgabe in Höhe von 110 € zu entrichten. Der zu entrichtende Betrag ist jährlich, erstmals für das Jahr 2013, mit der Aufwertungszahl gemäß § 108 Abs. 2 ASVG zu vervielfachen und kaufmännisch auf einen Euro zu runden sowie vom Bundesminister für Arbeit, Soziales und Konsumentenschutz im Bundesgesetzblatt kundzumachen.
-(Anm.: Höhe der Auflösungsabgabe:
-für 2013: 113 €, vgl. BGBl. II Nr. 29/2013;
-für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
-(2) Die Abgabe gemäß Abs. 1 ist nicht zu entrichten, wenn
-- 1. das Dienstverhältnis oder freie Dienstverhältnis auf längstens sechs Monate befristet war oder
-- 2. die Auflösung des Dienstverhältnisses während des Probemonats erfolgt oder
-- 3. die Dienstnehmerin oder der Dienstnehmer
-  - a) gekündigt hat oder
-  - b) ohne wichtigen Grund vorzeitig ausgetreten ist oder
-  - c) aus gesundheitlichen Gründen vorzeitig ausgetreten ist oder
-  - d) im Zeitpunkt der Auflösung des Dienstverhältnisses einen Anspruch auf eine Invaliditäts- oder Berufsunfähigkeitspension hat oder
-  - e) bei einvernehmlicher Auflösung des Dienstverhältnisses das Regelpensionsalter vollendet hat und die Anspruchsvoraussetzungen für eine Alterspension erfüllt oder
-  - f) bei einvernehmlicher Auflösung des Dienstverhältnisses die Voraussetzungen für die Inanspruchnahme eines Sonderruhegeldes nach Art. X des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, erfüllt oder
-  - g) gerechtfertigt entlassen wurde oder
-- 4. die freie Dienstnehmerin oder der freie Dienstnehmer
-  - a) gekündigt hat oder
-  - b) das freie Dienstverhältnis ohne Vorliegen eines wichtigen Grundes vorzeitig aufgelöst hat oder
-  - c) einen wichtigen Grund gesetzt hat, der den Dienstgeber veranlasst hat, das freie Dienstverhältnis vorzeitig aufzulösen, oder
-  - d) im Zeitpunkt der Auflösung des freien Dienstverhältnisses einen Anspruch auf eine Invaliditäts- oder Berufsunfähigkeitspension hat oder
-  - e) bei einvernehmlicher Auflösung des freien Dienstverhältnisses das Regelpensionsalter vollendet hat und die Anspruchsvoraussetzungen für eine Alterspension erfüllt oder
-- 5. ein Lehrverhältnis aufgelöst wird oder
-- 6. ein verpflichtendes Ferial- oder Berufspraktikum beendet wird oder
-- 7. das Dienstverhältnis oder freie Dienstverhältnis nach § 25 der Insolvenzordnung, RGBl. Nr. 337/1914, gelöst wird oder
-- 8. innerhalb eines Konzerns im unmittelbaren Anschluss an das beendete Dienstverhältnis ein neues Dienstverhältnis begründet wird oder
-- 9. das Dienstverhältnis oder freie Dienstverhältnis durch den Tod der Dienstnehmerin oder freien Dienstnehmerin oder des Dienstnehmers oder freien Dienstnehmers endet.
-(3) Die Abgabe gemäß Abs. 1 ist eine ausschließliche Bundesabgabe zugunsten der zweckgebundenen Gebarung Arbeitsmarktpolitik, die von den Krankenversicherungsträgern im übertragenen Wirkungsbereich einzuheben ist. Die Hälfte der Einnahmen aus der Abgabe gemäß Abs. 1 ist der Arbeitsmarktrücklage gemäß § 50 AMSG zuzuführen und für Beihilfen an Unternehmen zur Förderung der Beschäftigung älterer Personen zu verwenden.
-(4) Die Einhebung der Abgabe gemäß Abs. 1 und die Prüfung der korrekten Einhaltung der Abgabepflicht obliegt dem zuständigen Krankenversicherungsträger nach dem für die Prüfung und die Abfuhr der Dienstgeberbeiträge zur Krankenversicherung geltenden Verfahren, wobei an die Stelle der Beiträge die Abgabe und an die Stelle des Beitragsschuldners der Abgabepflichtige tritt. § 5 Abs. 3 bis 6 sind mit der Maßgabe anzuwenden, dass an die Stelle der Arbeitslosenversicherungsbeiträge die Abgabe gemäß Abs. 1 tritt.
-(5) Die Abgabe gemäß Abs. 1 ist im Monat der Auflösung des Dienstverhältnisses oder freien Dienstverhältnisses gemeinsam mit den Sozialversicherungsbeiträgen fällig und vom Dienstgeber unaufgefordert zu entrichten. Im Falle der Einbringung einer Klage über die Rechtswirksamkeit der Beendigung des Dienstverhältnisses oder freien Dienstverhältnisses ist die Verjährung der Verpflichtung zur Leistung der Abgabe ab der Klagseinbringung bis zur Zustellung der Ausfertigung der rechtskräftigen Entscheidung des Gerichtes oder der Vergleichsausfertigung an den zuständigen Krankenversicherungsträger gehemmt.
-(6) Die Auswirkungen der Auflösungsabgabe sind im Jahr 2014 zu evaluieren.
-
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40128676","since":"2011-07-01","amended_by":"BGBl. I Nr. 39/2011"} -->
 
@@ -130,7 +95,7 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (3) Für die Zeit des Präsenz- oder Ausbildungs- oder Zivildienstes ist kein Beitrag zur Arbeitslosenversicherung zu leisten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40114689","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40210722","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Durchführung der Einhebung**
 § 5. (1) Die Beiträge gemäß § 2 sind durch die zuständigen Sozialversicherungsträger einzuheben, soweit es sich um Beiträge pflichtversicherter Personen handelt, gemeinsam mit dem Beitrag zur Krankenversicherung. Für die Beiträge pflichtversicherter Personen und gemäß § 3 Abs. 8 AlVG versicherter Personen gelten die vom jeweils zuständigen Sozialversicherungsträger anzuwendenden krankenversicherungsrechtlichen Vorschriften über die Berechnung, Fälligkeit, Einzahlung, Eintreibung, Beitragszuschläge, Sicherung, Verjährung und Rückforderung der Pflichtbeiträge mit der Maßgabe, dass an die Stelle der Beiträge zur Krankenversicherung die Beiträge zur Arbeitslosenversicherung treten, soweit sich aus bundesgesetzlichen Vorschriften nicht Abweichendes ergibt.
@@ -278,7 +243,7 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (5) Über die Bestimmungen der Abs. (1) bis (4) hinaus, sind zusätzliche Ausgaben für Beihilfen, Maßnahmen und Beschäftigungsprojekte zur Schaffung und Förderung von Arbeitsplätzen für über 50jährige Arbeitslose insbesondere Langzeitbeschäftigungslose (Zielgruppe der Aktion 20.000) in den Jahren 2019 und 2020 zusammen bis zu einer Obergrenze von 50 Mio. € wie Ausgaben nach dem ALVG zu behandeln.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40202015","since":"2018-01-08","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 14","id":"NOR40210725","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Überweisung an den Insolvenz-Entgelt-Fonds**
 § 14. (1) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat dem Insolvenz-Entgelt-Fonds als Beitrag zur Erfüllung seiner Verpflichtungen ab dem Jahr 2011 Mittel aus der Gebarung Arbeitsmarktpolitik im Ausmaß von jeweils 41 vH der auf Grund der Neuregelung des § 2 Abs. 8 durch das Bundesgesetz BGBl. I Nr. 39/2011 sowie des Entfalls des § 2 Abs. 8 durch das 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, durch Beitragsleistungen für Personen, die das 60. Lebensjahr noch nicht vollendet haben, erzielten zusätzlichen Mehreinnahmen zur Verfügung zu stellen.
@@ -286,7 +251,7 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (3) Die Akontierung der Mittel hat für das Jahr 2011 im Dezember 2011 und ab 2012 jeweils im Oktober des betreffenden Jahres zu erfolgen. Im Jahr 2014 hat im Juni eine Anzahlung auf die in Abs. 2 genannte Akontierung iHv 70 %, ab dem Jahr 2015 im Februar iHv jeweils 40 %, und im Juni iHv 30 % zu erfolgen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40202016","since":"2018-01-08","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40210726","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zuführung an die Arbeitsmarktrücklage**
 § 15. (1) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat zur Sicherstellung der Finanzierung besonderer arbeitsmarktpolitischer Projekte insbesondere für Jugendliche, Frauen und Ältere Mittel im Ausmaß von jeweils 41 vH der auf Grund der Änderung des § 2 Abs. 8 durch das Bundesgesetz BGBl. I Nr. 39/2011 sowie des Entfalls des § 2 Abs. 8 durch das 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, durch Beitragsleistungen für Personen, die das 60. Lebensjahr noch nicht vollendet haben, erzielten zusätzlichen Mehreinnahmen der Arbeitsmarktrücklage gemäß § 50 AMSG zur Verfügung zu stellen.
