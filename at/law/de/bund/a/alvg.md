@@ -48,7 +48,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 § 2. Für die Versicherung der in Heimarbeit beschäftigten Personen gilt § 1 Abs. 1 nur insoweit, als nicht durch Verordnung abweichende, die Eigenart dieser Beschäftigungsverhältnisse berücksichtigende Bestimmungen getroffen werden. Diese können sich auf die Meldungen, den Beginn und das Ende der Versicherungspflicht, die Berechnung, Einhebung und Einzahlung der Versicherungsbeiträge sowie auf die Voraussetzungen des Anspruches auf die Versicherungsleistungen beziehen. (BGBl. Nr. 17/1962, Art. I Z. 7; BGBl. Nr. 289/1976, Art. I Z. 2)
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR40210693","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40210694","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Arbeitslosenversicherung selbständig Erwerbstätiger**
 § 3. (1) Erwerbstätige Personen, die auf Grund einer Erwerbstätigkeit der Pflichtversicherung in der Pensionsversicherung nach dem GSVG unterliegen oder gemäß § 5 GSVG von dieser Pflichtversicherung ausgenommen sind, können nach Maßgabe der folgenden Bestimmungen in die Arbeitslosenversicherung einbezogen werden, wenn diese nicht auf Grund ihres Lebensalters gemäß § 1 Abs. 2 lit. e von der Arbeitslosenversicherungspflicht ausgenommen sind.
@@ -406,7 +406,7 @@ beendet wurde.
 (3) Der Ausschluss des Anspruches gemäß Abs. 1 gilt auch bei Bezug vergleichbarer ausländischer Leistungen oder Leistungen internationaler Organisationen, wenn diese hinsichtlich der Zuerkennung einer Ausgleichszulage inländischen Leistungen gleich gestellt sind oder diese (insgesamt) monatlich mindestens die Höhe des Ausgleichszulagenrichtsatzes gemäß § 293 Abs. 1 lit. a ASVG erreichen.
 
 ## Art. 2 § 23
-<!-- {"label":"Art. 2 § 23","id":"NOR40174003","since":"2016-01-01","amended_by":"BGBl. I Nr. 106/2015"} -->
+<!-- {"label":"Art. 2 § 23","id":"NOR40210700","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Bevorschussung von Leistungen aus der Pensionsversicherung**
 § 23. (1) Arbeitslosen, die die Zuerkennung
@@ -421,7 +421,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (4) Der Anspruch kann auch durch eine Vertreterin oder einen Vertreter geltend gemacht werden und ruht entgegen § 16 Abs. 1 lit. c nicht während der Unterbringung in einer Heil- oder Pflegeanstalt und entgegen § 16 Abs. 1 lit. g nicht während des der regionalen Geschäftsstelle gemeldeten Aufenthaltes im Ausland. Bei Personen, die aus einem aufrechten Dienstverhältnis keinen Entgeltanspruch mehr haben und deren Anspruch auf Krankengeld erschöpft ist, ist bei Beantragung einer Leistung nach Abs. 1 Z 1 Arbeitslosigkeit anzunehmen. Bei Personen, die nach dem vorigen Satz als arbeitslos gelten, und bei Personen, deren Anspruch auf Arbeitslosengeld (Notstandshilfe) wegen der Unterbringung in einer Heil- oder Pflegeanstalt ruht und deren Anspruch auf Krankengeld erschöpft ist, ist unter der Voraussetzung, dass sich die betroffene Person so rasch wie möglich der Begutachtung unterzieht, bis zum Vorliegen des entsprechenden Gutachtens gemäß Abs. 3 davon auszugehen, dass Arbeitsfähigkeit nicht vorliegt.
 (5) Der Vorschuss ist in der Höhe des gebührenden Arbeitslosengeldes (der gebührenden Notstandshilfe) zu gewähren. Sofern der regionalen Geschäftsstelle des Arbeitsmarktservice auf Grund einer schriftlichen Mitteilung des Sozialversicherungsträgers bekannt ist, dass die zu erwartende Leistung niedriger sein wird, ist die Vorschussleistung entsprechend zu vermindern. Der Vorschuss ist im Falle des Abs. 1 Z 2 rückwirkend ab dem Stichtag für die Pension zu gewähren, sofern der Pensionswerber den Antrag binnen 14 Tagen nach Ausstellung der Bestätigung gemäß Abs. 2 Z 3 gestellt hat.
 (6) Hat eine regionale Geschäftsstelle einen Vorschuss nach Abs. 1 oder Arbeitslosengeld oder Notstandshilfe oder eine sonstige Leistung nach diesem Bundesgesetz gewährt, so geht ein Anspruch des Arbeitslosen auf eine Leistung gemäß Abs. 1 Z 1 oder Abs. 1 Z 2 oder auf Rehabilitationsgeld für denselben Zeitraum auf den Bund zugunsten der Gebarung Arbeitsmarktpolitik in der Höhe der von der regionalen Geschäftsstelle gewährten Leistung, mit Ausnahme der Krankenversicherungsbeiträge, über, sobald die regionale Geschäftsstelle beim Träger der Sozialversicherung den Übergang des Anspruches geltend macht (Legalzession). Der Übergang des Anspruches wird nur bis zur Höhe der nachzuzahlenden Beträge wirksam und ist vorrangig zu befriedigen.
-(7) Die Krankenversicherungsbeiträge, die aus den Mitteln der Arbeitslosenversicherung (§ 42 Abs. 3) für den im Abs. 6 bezeichneten Zeitraum geleistet wurden, sind von den Trägern der gesetzlichen Krankenversicherung im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger zu erstatten, und zwar mit dem nach § 42 Abs. 1 in Verbindung mit § 42 Abs. 5 festgelegten Prozentsatz von jenen Beträgen, die von den Pensionsversicherungsträgern gemäß Abs. 6 rückerstattet wurden.
+(7) Die Krankenversicherungsbeiträge, die aus den Mitteln der Arbeitslosenversicherung (§ 42 Abs. 3) für den im Abs. 6 bezeichneten Zeitraum geleistet wurden, sind von den Trägern der gesetzlichen Krankenversicherung im Wege des Dachverbandes zu erstatten, und zwar mit dem nach § 42 Abs. 1 in Verbindung mit § 42 Abs. 5 festgelegten Prozentsatz von jenen Beträgen, die von den Pensionsversicherungsträgern gemäß Abs. 6 rückerstattet wurden.
 (8) Wird eine Leistung gemäß Abs. 1 oder Rehabilitationsgeld nicht zuerkannt, so gilt der Vorschuss als Arbeitslosengeld oder Notstandshilfe.
 
 ## Art. 2 § 24
@@ -537,7 +537,7 @@ bereits in Bildungsteilzeit befinden und Bildungsteilzeitgeld beziehen, besteht 
 § 28. Leistet der Arbeitnehmer über die Altersteilzeitarbeit hinaus Mehrarbeit, die üblicherweise zu einem Einkommen führt, welches die Geringfügigkeitsgrenze für den Kalendermonat gemäß § 5 Abs. 2 ASVG überschreitet, so gebührt für diesen Zeitraum kein Altersteilzeitgeld.
 
 ## Art. 2 § 29
-<!-- {"label":"Art. 2 § 29","id":"NOR40162450","since":"2014-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"Art. 2 § 29","id":"NOR40210701","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Abschnitt 2a**
 **Kranken- und Pensionsversicherung bei Sterbebegleitung, bei Begleitung von schwerst erkrankten Kindern, bei Pflegekarenz und bei Pflegeteilzeit**
@@ -546,7 +546,7 @@ bereits in Bildungsteilzeit befinden und Bildungsteilzeitgeld beziehen, besteht 
 (2) Besteht die Pflichtversicherung nur auf Grund des Abs. 1 weiter, so ist als Beitragsgrundlage für die Krankenversicherung der Richtsatz gemäß § 293 Abs. 1 lit. a sublit. bb ASVG und als Beitragsgrundlage für die Pensionsversicherung der im § 44 Abs. 1 Z 18 ASVG genannte Betrag heranzuziehen. In der Krankenversicherung besteht nur Anspruch auf Sachleistungen, in der Pensionsversicherung werden Beitragszeiten der Pflichtversicherung erworben.
 (3) Zuständig für die Durchführung der Versicherung ist entsprechend der Meldung des Dienstgebers der auf Grund des Dienstverhältnisses jeweils zuständige Kranken- oder Pensionsversicherungsträger.
 (4) Die nach Abs. 2 zu berechnenden Beiträge zur Kranken- und Pensionsversicherung gemäß Abs. 1 sind vom Bund zu tragen und jährlich im Nachhinein abzurechnen.
-(5) Der Hauptverband der österreichischen Sozialversicherungsträger und die anderen betroffenen Rechtsträger sind berechtigt, geeignete Vereinbarungen zur Durchführung dieser Bestimmungen zu treffen.
+(5) Der Dachverband und die anderen betroffenen Rechtsträger sind berechtigt, geeignete Vereinbarungen zur Durchführung dieser Bestimmungen zu treffen.
 
 ## Art. 2 § 30
 <!-- {"label":"Art. 2 § 30","id":"NOR40163669","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
@@ -556,14 +556,15 @@ bereits in Bildungsteilzeit befinden und Bildungsteilzeitgeld beziehen, besteht 
 (2) Der Beitragssatz gemäß Abs. 1 entspricht dem Prozentsatz des jeweils gesetzlich vorgesehenen Beitrages zur Deckung des Pensionsaufwandes oder eines gleichartigen Beitrages.
 
 ## Art. 2 § 31
-<!-- {"label":"Art. 2 § 31","id":"NOR40163670","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"Art. 2 § 31","id":"NOR40210702","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Sonderbestimmungen für Dienstnehmer ohne Krankenversicherung**
 § 31. (1) Abweichend von § 29 treten für Personen, die in einem privatrechtlichen oder öffentlich-rechtlichen Dienstverhältnis stehen und auf Grund des Dienstverhältnisses nicht der Krankenversicherung unterliegen, unter der Voraussetzung eines vergleichbaren gesetzlichen Anspruches auf Leistungen der Krankenfürsorge an die Stelle der Beiträge zur Krankenversicherung entsprechende Beitragsleistungen an jene Rechtsträger, die die Leistungen der Krankenfürsorge tragen. Für die Zeit einer Herabsetzung der Normalarbeitszeit oder einer Freistellung gegen Entfall des Arbeitsentgelts im Sinne der §§ 14a bis 14c AVRAG besteht jedenfalls Anspruch auf Leistungen der Krankenfürsorge.
 (2) Der Beitragssatz gemäß Abs. 1 entspricht dem Prozentsatz des jeweils gesetzlich vorgesehenen Beitrages zur Deckung des Aufwandes für die Leistungen der Krankenfürsorge oder eines gleichartigen Beitrages.
+(3) Abs. 1 und 2 gelten entsprechend auch für Ansprüche auf Leistungen einer betrieblichen Gesundheitseinrichtung.
 
 ## Art. 2 § 32
-<!-- {"label":"Art. 2 § 32","id":"NOR40162451","since":"2014-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"Art. 2 § 32","id":"NOR40210703","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Kranken- und Pensionsversicherung für Arbeitslose**
 § 32. (1) Arbeitslose, die der zuständigen regionalen Geschäftsstelle schriftlich bekannt geben, dass sie sich vom Bezug von Arbeitslosengeld oder Notstandshilfe abmelden, um sich
@@ -574,7 +575,7 @@ zu widmen, sind im Fall der Z 1 für längstens sechs Monate, im Fall der Z 2 f�
 (2) Die Arbeitslosen haben der zuständigen regionalen Geschäftsstelle den Grund für die Abmeldung gemäß Abs. 1 glaubhaft zu machen; auf Verlangen der regionalen Geschäftsstelle ist eine entsprechende Bescheinigung vorzulegen. Das Arbeitsmarktservice hat eine Bestätigung über den Abmeldegrund und bei Abmeldungen ab 1. Juli 2014 auch über die Höhe der zuletzt bezogenen Leistung aus der Arbeitslosenversicherung auszustellen. Erfolgt die Abmeldung mit Beginn des Leistungsanspruches, so ist die Höhe der Leistung, die gebührt hätte, zu bestätigen. Personen, die einen Anspruch auf Kranken- und Pensionsversicherung gemäß § 34 haben, sind wie Bezieher von Arbeitslosengeld oder Notstandshilfe zu behandeln.
 (3) Zuständig für die Durchführung der Versicherung ist entsprechend der Meldung des Arbeitsmarktservice der auf Grund des Leistungsbezuges zuständige Kranken- bzw. Pensionsversicherungsträger.
 (4) Die Beiträge zur Kranken- und Pensionsversicherung gemäß Abs. 1 sind vom Bund zu tragen und jährlich im Nachhinein abzurechnen.
-(5) Das Arbeitsmarktservice, der Hauptverband der österreichischen Sozialversicherungsträger und die anderen betroffenen Rechtsträger sind berechtigt, geeignete Vereinbarungen zur Durchführung dieser Bestimmungen zu treffen.
+(5) Das Arbeitsmarktservice, der Dachverband und die anderen betroffenen Rechtsträger sind berechtigt, geeignete Vereinbarungen zur Durchführung dieser Bestimmungen zu treffen.
 (6) Abweichend von Abs. 1 beträgt der Beitrag zur Krankenversicherung ab dem Jahr 2008 7,65 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG.
 
 ## Art. 2 § 33
@@ -596,7 +597,7 @@ zu widmen, sind im Fall der Z 1 für längstens sechs Monate, im Fall der Z 2 f�
 § 35. Die Notstandshilfe wird jeweils für einen bestimmten, jedoch 52 Wochen nicht übersteigenden Zeitraum gewährt.
 
 ## Art. 2 § 36
-<!-- {"label":"Art. 2 § 36","id":"NOR40198282","since":"2018-07-01","amended_by":"BGBl. I Nr. 157/2017"} -->
+<!-- {"label":"Art. 2 § 36","id":"NOR40210704","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Ausmaß**
 § 36. (1) Vorbehaltlich einer Minderung des Anspruches durch anzurechnendes Einkommen beträgt das Ausmaß der täglichen Notstandshilfe:
@@ -605,7 +606,7 @@ zu widmen, sind im Fall der Z 1 für längstens sechs Monate, im Fall der Z 2 f�
 zuzüglich gebühren Familienzuschläge gemäß § 20 AlVG, soweit dadurch die Obergrenze gemäß § 21 Abs. 5 nicht überschritten wird.
 (2) Bei der Beurteilung der Notlage sind die gesamten wirtschaftlichen Verhältnisse des (der) Arbeitslosen zu berücksichtigen.
 (3) Bei der Anrechnung von Einkommen (§ 36a) des (der) Arbeitslosen auf die Notstandshilfe ist Folgendes zu beachten:
-Das in einem Kalendermonat erzielte und ohne Auswirkung auf den Leistungsanspruch in diesem Kalendermonat gebliebene Einkommen des Arbeitslosen ist im Folgemonat nach Abzug des zur Erzielung des Einkommens notwendigen Aufwandes auf die Notstandshilfe anzurechnen. Ausgenommen ist ein Einkommen aus einer Erwerbstätigkeit, das den der Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG für den Kalendermonat entsprechenden Betrag nicht übersteigt. Wiederkehrende Bezüge an gesetzlich unterhaltsberechtigte Personen (§ 29 Abs. 1 Z 2 zweiter Teilstrich EStG 1988) sind nur insoweit anzurechnen, als sie den Betrag der monatlichen Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG übersteigen.
+Das in einem Kalendermonat erzielte und ohne Auswirkung auf den Leistungsanspruch in diesem Kalendermonat gebliebene Einkommen des Arbeitslosen ist im Folgemonat nach Abzug des zur Erzielung des Einkommens notwendigen Aufwandes auf die Notstandshilfe anzurechnen. Ausgenommen ist ein Einkommen aus einer Erwerbstätigkeit, das den der Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG für den Kalendermonat entsprechenden Betrag nicht übersteigt. Wiederkehrende Bezüge an gesetzlich unterhaltsberechtigte Personen (§ 29 Z 1 zweiter Teilstrich EStG 1988) sind nur insoweit anzurechnen, als sie den Betrag der monatlichen Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG übersteigen.
 (4) Wird Einkommen auf die Notstandshilfe angerechnet, so ist der anzurechnende Betrag kaufmännisch auf einen vollen Eurobetrag zu runden. Bei Besuch von Aus- oder Weiterbildungsmaßnahmen gewährte Beihilfen und andere Zuwendungen, die zur Abdeckung schulungsbedingter Mehraufwendungen dienen, sind nicht anzurechnen. Finanzielle Zuschüsse des Sozial- und Weiterbildungsfonds gemäß § 22c des Arbeitskräfteüberlassungsgesetzes (AÜG) sind auf die Notstandshilfe nicht anzurechnen.
 (5) Abweichend von Abs. 1 ist bei der Festsetzung des Betrages der Notstandshilfe für Zuerkennungen auf Notstandshilfe bzw. Verlängerungen der Notstandshilfe ab 1. Mai 1996 wie folgt vorzugehen:
 Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 20 Wochen (§ 18 Abs. 1 erster Satz) anschließt, darf der Grundbetrag der Notstandshilfe nach Einkommensanrechnung mit keinem höheren Betrag als dem Ausgleichszulagenrichtsatz (§ 293 Abs. 1 lit. a lit. bb ASVG) festgelegt werden; wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 30 Wochen (§ 18 Abs. 1 zweiter Satz) anschließt, darf der Grundbetrag der Notstandshilfe nach Einkommensanrechnung mit keinem höheren Betrag als dem Existenzminimum gemäß § 291a Abs. 2 Z 1 der Exekutionsordnung, RGBl. Nr. 79/1896, festgelegt werden. Bei Anschluß von Notstandshilfe an Karenzgeld oder Arbeitslosengeld gemäß § 18 Abs. 8 ist jenes Ausmaß des Arbeitslosengeldes maßgeblich, das gebührt hätte, wenn anstelle des Karenzgeldes Arbeitslosengeld oder anstelle des Arbeitslosengeldes gemäß § 18 Abs. 8 Arbeitslosengeld gemäß § 18 Abs. 1 beantragt worden wäre. Bei erstmaligen Anträgen auf Notstandshilfe im Anschluß an den Bezug von Arbeitslosengeld bzw. Karenzgeld ist diese Bestimmung erst ab dem ersten Tag des Monats, der auf den Zeitraum von sechs Monaten nach dem Anfallstag folgt, anzuwenden. Der Beurteilung der Bezugsdauer des zugrundeliegenden Arbeitslosengeldes ist § 18 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. Nr. 364/1989 zugrunde zu legen. Hat der Arbeitslose das 45. Lebensjahr vollendet, so ist der Bemessung der Notstandshilfe die längste zuerkannte Bezugsdauer von Arbeitslosengeld zu Grunde zu legen.
@@ -710,12 +711,12 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (5) Im Übrigen sind auf das Umschulungsgeld die für das Arbeitslosengeld geltenden Bestimmungen mit der Maßgabe anzuwenden, dass an die Stelle des Arbeitslosengeldes das Umschulungsgeld tritt. § 7 Abs. 1 Z 2 und Z 3, Abs. 3 Z 1, Abs. 4 und Abs. 8, § 8 Abs. 1 erster Satz und Abs. 4, § 9, § 10 Abs. 1 Z 1, Z 3 und Z 4 sowie Abs. 2, § 11, § 12 Abs. 3 lit. f, § 13, § 14, § 15, § 16 Abs. 1 lit. p, § 18, § 19 und § 23 Abs. 1 bis 5 sind jedoch nicht anzuwenden. § 7 Abs. 7 gilt mit der Maßgabe, dass das wöchentliche Mindeststundenausmaß für die Bereithaltung zur Teilnahme an der Auswahl, Planung und Durchführung der beruflichen Maßnahmen der Rehabilitation gilt. § 12 Abs. 1 Z 1 ist bei Personen, die aus einem aufrechten Dienstverhältnis keinen Entgeltanspruch mehr haben und deren Anspruch auf eine Geldleistung der Krankenversicherung erschöpft ist, nicht anzuwenden.
 
 ## Art. 2 § 40
-<!-- {"label":"Art. 2 § 40","id":"NOR40149270","since":"2014-01-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"Art. 2 § 40","id":"NOR40210705","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Abschnitt 4**
 **Krankenversicherung der Leistungsbezieher**
-§ 40. (1) Die Bezieher von Leistungen nach § 6 Abs. 1 Z 1 bis 5 sowie 7 bis 9 sind während des Leistungsbezuges bei der Gebietskrankenkasse ihres Wohnortes krankenversichert. Für diese Versicherung gelten die Vorschriften des Allgemeinen Sozialversicherungsgesetzes über die gesetzliche Krankenversicherung für Pflichtversicherte, soweit sich nicht aus den folgenden Bestimmungen Abweichendes ergibt.
-(2) Abweichend von Abs. 1 sind Personen, die während ihres letzten anspruchsbegründenden Dienstverhältnisses bei der Versicherungsanstalt für Eisenbahnen und Bergbau krankenversichert waren, bei dieser Versicherungsanstalt, sowie Bezieher, die während des letzten anspruchsbegründenden Dienstverhältnisses bei einer Betriebskrankenkasse krankenversichert waren, bei dieser Betriebskrankenkasse krankenversichert, wenn sie Arbeitslosengeld für eine Bezugsdauer gemäß § 18 Abs. 2 lit. b oder c oder für eine verlängerte Bezugsdauer gemäß § 18 Abs. 5 oder Umschulungsgeld erhalten. Dies gilt auch, wenn nach Erschöpfung der Bezugsdauer einer derartigen Leistung Notstandshilfe bezogen wird oder ein Anspruch auf Krankenversicherung gemäß § 34 besteht. Abweichend von Abs. 1 sind weiters Personen, die Bildungsteilzeitgeld beziehen, bei jenem Krankenversicherungsträger versichert, bei dem sie auf Grund ihres Arbeitsverhältnisses versichert sind.
+§ 40. (1) Die Bezieher von Leistungen nach § 6 Abs. 1 Z 1 bis 5 sowie 7 bis 9 sind während des Leistungsbezuges bei der Österreichischen Gesundheitskasse krankenversichert. Für diese Versicherung gelten die Vorschriften des Allgemeinen Sozialversicherungsgesetzes über die gesetzliche Krankenversicherung für Pflichtversicherte, soweit sich nicht aus den folgenden Bestimmungen Abweichendes ergibt.
+(2) Abweichend von Abs. 1 sind Personen, die Bildungsteilzeitgeld beziehen, bei jenem Krankenversicherungsträger versichert, bei dem sie auf Grund ihres Arbeitsverhältnisses versichert sind, oder haben, wenn sie von der Krankenversicherung ausgenommen sind, Anspruch auf Leistungen jener betrieblichen Gesundheitseinrichtung, der sie auf Grund ihres Arbeitsverhältnisses zugehörig sind. An die Stelle der Beiträge zur Krankenversicherung treten entsprechende Beitragsleistungen an jene Rechtsträger, die die Leistungen der betrieblichen Gesundheitseinrichtung tragen.
 (3) Die Bezieher von Leistungen gemäß § 6 Abs. 1 Z 1 bis 3 sowie 7 bis 9 sind überdies während der Zeit zwischen dem Ende der Anspruchsberechtigung auf die Leistungen der Krankenversicherung und dem Beginn (Wiederbeginn) des Anspruches auf eine Leistung gemäß § 6 Abs. 1 Z 1 bis 3 sowie 7 bis 9 bei fehlender Schutzfrist nach § 122 Abs. 2 Z 2 ASVG für längstens sechs Wochen in gleicher Weise wie während der Schutzfrist des § 122 Abs. 2 ASVG krankenversichert.
 
 ## Art. 2 § 40a
@@ -774,7 +775,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (4) Dieses Bundesgesetz tritt, soweit nicht anderes bestimmt ist, mit 1. Jänner 1992 in Kraft.
 
 ## Art. 3 § 44
-<!-- {"label":"Art. 3 § 44","id":"NOR40144567","since":"2013-01-11","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"Art. 3 § 44","id":"NOR40210708","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ARTIKEL III**
 **Verfahren**
@@ -782,7 +783,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 44. (1) Die Zuständigkeit der regionalen Geschäftsstellen des Arbeitsmarktservice (in den übrigen Bestimmungen „regionale Geschäftsstellen“ genannt) und der Landesgeschäftsstellen des Arbeitsmarktservice (in den übrigen Bestimmungen „Landesgeschäftsstellen“ genannt) richtet sich
 - 1. soweit Rechte und Pflichten des Arbeitgebers betroffen sind, nach dem Sitz des Betriebes;
 - 2. soweit Rechte und Pflichten der arbeitslosen, beschäftigten oder karenzierten Person betroffen sind, nach deren Wohnsitz, mangels eines solchen nach deren gewöhnlichem Aufenthaltsort; nach Beendigung des Bezuges einer Leistung nach diesem Bundesgesetz bleibt die bisherige Zuständigkeit auch bei Wechsel des Wohnsitzes oder gewöhnlichen Aufenthaltsortes, insbesondere betreffend den Widerruf oder auch die Rückforderung von Leistungen, so lange aufrecht, bis ein neuer Anspruch geltend gemacht wird.
-(2) Ist auf Grund internationaler Verträge bei einem Wohnsitz im Ausland der Bezug von Arbeitslosengeld oder Notstandshilfe im Inland zulässig, so ist die regionale Geschäftsstelle zuständig, in deren Bezirk der Arbeitslose zuletzt beschäftigt war. Dies gilt auch für die Geltendmachung des Anspruches (§ 46), die Einhaltung der Kontrollmeldungen (§ 49) und die Erfüllung der Meldepflicht (§ 50). Das gleiche gilt für den Bezug eines Pensionsvorschusses gemäß § 23. Für die Krankenversicherung des Leistungsbeziehers (§ 40 Abs. 1) ist die nach dem Sitz der regionalen Geschäftsstelle örtlich zuständige Gebietskrankenkasse zuständig.
+(2) Ist auf Grund internationaler Verträge bei einem Wohnsitz im Ausland der Bezug von Arbeitslosengeld oder Notstandshilfe im Inland zulässig, so ist die regionale Geschäftsstelle zuständig, in deren Bezirk der Arbeitslose zuletzt beschäftigt war. Dies gilt auch für die Geltendmachung des Anspruches (§ 46), die Einhaltung der Kontrollmeldungen (§ 49) und die Erfüllung der Meldepflicht (§ 50). Das gleiche gilt für den Bezug eines Pensionsvorschusses gemäß § 23. Für die Krankenversicherung des Leistungsbeziehers (§ 40 Abs. 1) ist die Österreichische Gesundheitskasse zuständig.
 
 ## Art. 3 § 45
 <!-- {"label":"Art. 3 § 45","id":"NOR40138041","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
@@ -834,13 +835,13 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Die regionale Geschäftsstelle ist berechtigt, das Vorliegen der Anspruchsvoraussetzungen durch zweckdienliche Erhebungen zu überprüfen.
 
 ## Art. 3 § 51
-<!-- {"label":"Art. 3 § 51","id":"NOR40174008","since":"2016-01-01","amended_by":"BGBl. I Nr. 106/2015"} -->
+<!-- {"label":"Art. 3 § 51","id":"NOR40210710","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Auszahlung der Leistungen**
 § 51. (1) Die Mitwirkung bei der Berechnung und die Zahlbarstellung der Leistungen nach diesem Bundesgesetz (§ 6 Abs. 1) obliegen nach Maßgabe des § 2 Abs. 1 bis 4 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996, der Bundesrechenzentrum GmbH. Generelle Änderungen in der Höhe dieser Leistungen sind auf Mitteilung des Arbeitsmarktservice von der Bundesrechenzentrum GmbH vorzunehmen, sofern sie automationsunterstützt durchführbar sind.
 (2) Die Auszahlung der Leistungen nach diesem Bundesgesetz erfolgt jeweils an einem bestimmten Tag im Monat für einen Monat im Nachhinein über die Österreichische Postsparkasse auf ein Konto des Leistungsbeziehers bei einer Kreditunternehmung im Inland, in einem anderen Mitgliedstaat des Europäischen Wirtschaftsraums oder in der Schweiz. Ist die Überweisung auf ein Konto nicht möglich, so hat die Auszahlung der Leistungen in einer anderen geeigneten Weise zu erfolgen. In besonders berücksichtigungswürdigen Fällen kann die regionale Geschäftsstelle jeweils eine Sonder- oder Zwischenauszahlung veranlassen.
 (3) In besonders berücksichtigungswürdigen Fällen, wie zB im Falle einer besonderen finanziellen Notlage oder einer Rückbuchung, kann die regionale Geschäftsstelle eine vorzeitige Auszahlung unter Bedachtnahme auf die vorliegenden Anspruchstage vornehmen. Diese kann auch vor der Zuerkennung des Anspruches erfolgen, sofern mit der Zuerkennung gerechnet werden kann. Eine wiederholte vorzeitige Auszahlung ist jedoch nicht vorzunehmen, wenn sie in der Absicht begehrt wird, die im Abs. 2 festgelegte monatliche Auszahlung zu umgehen.
-(4) Die von den Leistungsbeziehern zu entrichtende Gebühr für Krankenscheine (§ 135 Abs. 3 ASVG) und Zahnbehandlungsscheine (§ 153 Abs. 4 ASVG) sowie das Service-Entgelt (§ 31c Abs. 2 ASVG) sind vom auszuzahlenden Betrag einzubehalten. Das Service-Entgelt ist höchstens bis zur Höhe der für den Monat November gebührenden Leistung Anfang Dezember an die Krankenkassen abzuführen. Der Hauptverband hat dem Arbeitsmarktservice alle zur Einhebung des Service-Entgelts notwendigen Daten jeweils bis 20. November eines Jahres elektronisch zur Verfügung zu stellen.
+(4) Die von den Leistungsbeziehern zu entrichtende Gebühr für Krankenscheine (§ 135 Abs. 3 ASVG) und Zahnbehandlungsscheine (§ 153 Abs. 4 ASVG) sowie das Service-Entgelt (§ 31c Abs. 2 ASVG) sind vom auszuzahlenden Betrag einzubehalten. Das Service-Entgelt ist höchstens bis zur Höhe der für den Monat November gebührenden Leistung Anfang Dezember an die Krankenkassen abzuführen. Der Dachverband hat dem Arbeitsmarktservice alle zur Einhebung des Service-Entgelts notwendigen Daten jeweils bis 20. November eines Jahres elektronisch zur Verfügung zu stellen.
 
 ## Art. 3 § 52
 <!-- {"label":"Art. 3 § 52","id":"NOR40030005","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2002"} -->
@@ -887,7 +888,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 58. Auf das Verfahren in Angelegenheiten der Notstandshilfe ist dieser Artikel mit der Maßgabe anzuwenden, daß an die Stelle des Arbeitslosengeldes die Notstandshilfe tritt.
 
 ## Art. 5 § 66a
-<!-- {"label":"Art. 5 § 66a","id":"NOR40210712","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"Art. 5 § 66a","id":"NOR40210717","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ARTIKEL V**
 **Sonderbestimmungen für Strafgefangene**
@@ -916,7 +917,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Die Exekutionsordnung regelt, inwieweit Ansprüche auf Leistungen nach diesem Bundesgesetz pfändbar sind.
 
 ## Art. 6 § 69
-<!-- {"label":"Art. 6 § 69","id":"NOR40210713","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"Art. 6 § 69","id":"NOR40210718","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Rechtshilfe und Auskunftspflicht**
 § 69. (1) Alle Behörden und Ämter, die Träger der Sozialversicherung, die Urlaubskasse der Arbeiter in der Bauwirtschaft, die gesetzlichen Interessenvertretungen sowie die Berufsvereinigungen der Dienstgeber und der Dienstnehmer sind verpflichtet, die Landesgeschäftsstellen und die regionalen Geschäftsstellen in der Erfüllung ihrer Aufgaben zu unterstützen. Die Träger der Sozialversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, auf automationsunterstütztem Weg gespeicherte Daten (§ 31 Abs. 4 Z 3 lit. b ASVG) über die Versicherungszeiten der Arbeitnehmer und die Beträge, mit denen sie versichert waren, an die regionalen Geschäftsstellen, Landesgeschäftsstellen sowie an das Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu übermitteln, die für diese Stellen eine wesentliche Voraussetzung zur Durchführung ihrer Aufgaben nach diesem Bundesgesetz bilden. § 321 des Allgemeinen Sozialversicherungsgesetzes gilt auch zwischen den regionalen Geschäftsstellen bzw. Landesgeschäftsstellen und den Versicherungsträgern (dem Hauptverband).
