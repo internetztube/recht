@@ -159,6 +159,66 @@ Vgl. BGBl. I Nr. 5/2020)
 **Datenverarbeitung**
 § 14. Die Verarbeitung personenbezogener Daten (insbesondere die gemäß § 12 Abs. 3 erlangten personenbezogenen Daten sowie die Versicherungsnummer gemäß § 31 Abs. 4 Z 1 ASVG) durch den Prüfdienst für lohnabhängige Abgaben und Beiträge ist zulässig, wenn sie für Zwecke der Erfüllung der Aufgaben gemäß § 3, für den Informationsaustausch gemäß § 12 Abs. 1 oder sonst zur Erfüllung seiner Aufgaben oder in Ausübung öffentlicher Gewalt, die ihm übertragen wurde, erforderlich ist.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR40210417","since":"2020-01-01"} -->
+
+**5. Abschnitt**
+**Personal**
+**Verwendung von Bediensteten der Österreichischen Gesundheitskasse**
+§ 15. (1) Bedienstete der Österreichischen Gesundheitskasse, die zum 1. Oktober 2018 als Bedienstete einer Gebietskrankenkasse
+- 1 überwiegend dem administrativen Bereich der gemeinsamen Prüfung lohnabhängiger Abgaben – GPLA angehörten, oder
+- 2. überwiegend als Prüfer im Zusammenhang mit der gemeinsamen Prüfung lohnabhängiger Abgaben – GPLA im Sinne des § 4 tätig waren, oder
+- 3. überwiegend als Erhebungs- und Kontrollorgan im Zusammenhang mit der gemeinsamen Prüfung lohnabhängiger Abgaben – GPLA im Sinne des § 5 Abs. 1 tätig waren, oder
+- 4. überwiegend mit juristischen Tätigkeiten bzw. überwiegend mit Leitungstätigkeiten der gemeinsamen Prüfung lohnabhängiger Abgaben – GPLA befasst waren, oder
+- 5. überwiegend im Competence Center GPLA (CCGPLA) mit dem IT Betrieb, der Einhaltung des Service Level Agreements, der operativen Steuerung des Betriebs und der Weiterentwicklung für die Prüfsoftware befasst waren,
+werden von der Österreichischen Gesundheitskasse nach Maßgabe der Abs. 3 bis 8 auf unbeschränkte Dauer dem Bund zur Dienstleistung im Prüfdienst für lohnabhängige Abgaben und Beiträge spätestens mit Wirksamkeit zum 1. Jänner 2020 zugewiesen, soweit sie am 31. Dezember 2019 unbefristet beschäftigt waren. Die Zuweisung kann aus wichtigen, in der Person des Bediensteten gelegenen Gründen unterbleiben oder beendet werden. Das Arbeitskräfteüberlassungsgesetz – AÜG, BGBl. Nr. 196/1988, ist auf die Zuweisungsregelungen nach diesem Bundesgesetz nicht anwendbar.
+(2) Die zugewiesenen Bediensteten der Österreichischen Gesundheitskasse werden in die durch den Bundesminister für Finanzen einzurichtende Dienstbehörde bzw. Personalstelle eingegliedert, bleiben aber hinsichtlich ihrer dienst- und besoldungsrechtlichen Stellung Angestellte der Österreichischen Gesundheitskasse. Die für die Bediensteten nach Abs. 1 bisher anzuwendenden Rechtsvorschriften bleiben für die Dauer der Zuweisung weiterhin anwendbar, sofern in diesem Bundesgesetz nichts anderes vorgesehen ist.
+(3) Die Fachaufsicht über die gemäß Abs. 1 zugewiesenen Bediensteten kommt den nach den organisationsrechtlichen Bestimmungen in diesem Bundesgesetz zuständigen vorgesetzten Organen des Bundes zu.
+(4) Die über die nach Abs. 1 zugewiesenen Bediensteten der Österreichischen Gesundheitskasse bestehende Dienstaufsicht wird an die für die Fachaufsicht zuständigen Organe des Bundes nach Abs. 3 insoweit übertragen, als es sich nicht um die Begründung oder Beendigung eines Dienstverhältnisses zur Österreichischen Gesundheitskasse handelt. In allen übrigen Fällen ist das Einvernehmen mit dem nach Abs. 3 berufenen Organ herzustellen.
+(5) Die gemäß Abs. 1 zugewiesenen Bediensteten haben einen Anspruch auf Aufnahme in ein Dienstverhältnis zum Bund und können bis 30. November 2021, die Aufnahme in ein Dienstverhältnis zum Bund nach den Bestimmungen des Vertragsbedienstetengesetzes 1948 – VBG, BGBl. Nr. 86/1948 mit Wirksamkeit vom 1. Jänner 2022 durch Erklärung erwirken. Das Beisetzen einer Bedingung macht die Erklärung unwirksam. Die im Rahmen der Zuweisung zum Bund zurückgelegte Dienstzeit ist nach Maßgabe der Regelungen für zeitabhängige Ansprüche anzurechnen.
+(6) Sollten sich in der Zeit zwischen Abgabe der Erklärung und der Aufnahme in ein Dienstverhältnis zum Bund die anzuwendenden Rechtsvorschriften ändern, gelangt für den die Erklärung abgebenden Bediensteten bis zur Aufnahme in das Dienstverhältnis zum Bund die jeweils günstigere Regelung zur Anwendung.
+(7) Die Zuweisung individueller Bediensteter gemäß Abs. 1 kann vom Bund aus wichtigen Gründen vorzeitig beendet werden. Die Zuweisung endet spätestens mit Übernahme in ein Dienstverhältnis gemäß Abs. 5 oder mit Pensionsantritt.
+(8) Auf Schäden, die von einem zugewiesenen Bediensteten verursacht werden, kommen die Bestimmungen des Dienstnehmerhaftpflichtgesetzes, BGBl. Nr. 80/1965, des Organhaftpflichtgesetzes – OrgHG, BGBl. Nr. 181/1967, und des Amtshaftungsgesetzes – AHG, BGBl. Nr. 20/1949, zur Anwendung.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40210418","since":"2020-01-01"} -->
+
+**Personalaufwand**
+§ 16. (1) Die Anzahl und Qualifikation der gemäß § 15 Abs. 1 dem Bund zugewiesenen Bediensteten richtet sich nach der Anzahl und Qualifikation der Bediensteten der Österreichischen Gesundheitskasse, die zum Stichtag 1. Oktober 2018 als Bedienstete einer Gebietskrankenkasse im Bereich der Gemeinsamen Prüfung aller lohnabhängigen Abgaben – GPLA sowie im Competence Center GPLA (CCGPLA) tätig sind.
+(2) Zu der Anzahl nach Abs. 1 zum Stichtag 1. Oktober 2018 sind auch Bedienstete einzurechnen, die im Zeitpunkt dieses Stichtages dem Bereich der Gemeinsamen Prüfung aller lohnabhängigen Abgaben – GPLA sowie dem Competence Center GPLA (CCGPLA) angehörten und insbesondere karenziert sind oder gemäß den §§ 3 und 5 des Mutterschutzgesetzes 1979 nicht beschäftigt werden dürfen oder Präsenzdienst bzw. Zivildienst leisten oder vorübergehend zur Dienstleistung in einen anderen Bereich der Krankenversicherungsträger zugewiesen wurden.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40210419","since":"2020-01-01"} -->
+
+**Refundierung**
+§ 17. Für die im § 15 Abs. 1 zugewiesenen Bediensteten hat der Bund der Österreichischen Gesundheitskasse den Aufwand der Dienstbezüge einschließlich einer Abgeltung für Abfertigungs- oder Pensionsansprüche bzw. Beiträge zu einer Pensionskasse nach der Dienstordnung A für Verwaltungsangestellte bei den Sozialversicherungsträgern zu ersetzen. Der konkrete Ersatz der Kosten, die diesbezügliche Refundierungsobergrenze und die näheren Modalitäten, insbesondere die Aufschlüsselung der Kosten, sind durch gesonderte Vereinbarung zu regeln. Dienstbezüge sind sämtliche den zugewiesenen Bediensteten gemäß der Dienstordnung A für Verwaltungsangestellte bei den Sozialversicherungsträgern gezahlten wiederkehrenden oder einmaligen Geldleistungen (ständige Bezüge und nichtständige Bezüge). Die Art und die Höhe der ersatzfähigen Dienstbezüge richten sich nach dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes und erhöhen sich gemäß der Dienstordnung A für Verwaltungsangestellte bei den Sozialversicherungsträgern unbeschadet der in Arbeitsverträgen, Kollektivverträgen oder Betriebsvereinbarungen getroffenen günstigeren Regelungen, sofern keine andere Art der Valorisierung vorgesehen ist.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40210420","since":"2020-01-01"} -->
+
+**Individuelle Beendigung**
+§ 18. Die individuelle Beendigung eines gemäß § 15 Abs. 1 zugewiesenen Bediensteten bewirkt für den Bund keine Reduktion des zum Stichtag 1. Oktober 2018 nach Anzahl und Qualifikation festgelegten Kontingents gemäß § 16. Der Ersatz des Aufwandes der Dienstbezüge durch den Bund gemäß § 17 reduziert sich aber diesfalls im entsprechenden Ausmaß.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40210421","since":"2020-01-01"} -->
+
+**Übermittlung personenbezogener Daten**
+§ 19. Die jeweiligen Gebietskrankenkassen bzw. die Österreichische Gesundheitskasse sind zur Wahrnehmung der in den §§ 15 bis 17 enthaltenen Bestimmungen verpflichtet, die erforderlichen personenbezogenen Daten bezüglich der in § 15 Abs. 1 zugewiesenen Bediensteten dem Bundesminister für Finanzen zur Verfügung zu stellen. Die von den jeweiligen Gebietskrankenkassen bzw. der Österreichischen Gesundheitskasse übermittelten personenbezogenen Daten werden vom Bundesministerium für Finanzen gemäß den datenschutzrechtlichen Bestimmungen zweckentsprechend verarbeitet.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40210422","since":"2020-01-01"} -->
+
+**Sonstige Bestimmungen**
+§ 20. Die Sozialversicherungsanstalten in Form der Gebietskrankenkassen bzw. die Österreichische Gesundheitskasse sind verpflichtet, bis 31. Dezember 2021 für eine einheitliche Anwendung ihrer Dienstordnungen zu sorgen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40210423","since":"2020-01-01"} -->
+
+**6. Abschnitt**
+**Kostentragung und Schlussbestimmungen**
+**Entgelt für die Dienstleistungserbringung an die Österreichische Gesundheitskasse**
+§ 21. Für die Durchführung der Sozialversicherungsprüfung hat die Österreichische Gesundheitskasse dem Bundesministerium für Finanzen bis längstens 31. März des Folgejahres ein Entgelt zu leisten. Das konkrete Entgelt und die näheren Modalitäten, insbesondere die Aufschlüsselung des Entgelts, sind durch gesonderte Vereinbarung zu regeln.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40210424","since":"2020-01-01"} -->
 
