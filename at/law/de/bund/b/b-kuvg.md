@@ -1924,12 +1924,22 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 ## § 133
 <!-- {"label":"§ 133","id":"NOR40211602","since":"2020-01-01"} -->
 
-**Entsendung der Versicherungsvertreter**
-§ 133. (1) Die Versicherungsvertreter/innen aus der Gruppe der Dienstnehmer/innen sind vom Bundesminister für Gesundheit zu entsenden. Der Bundesminister für Gesundheit hat hiezu Vorschläge des Österreichischen Gewerkschaftsbundes einzuholen, welche dieser im Einvernehmen mit der in Betracht kommenden Gewerkschaft zu erstatten hat. Die Versicherungsvertreter/innen aus der Gruppe der Dienstgeber/innen sind für Landesstellenausschüsse vom zuständigen Landeshauptmann im Einvernehmen mit dem Bundesminister für Finanzen, für die übrigen Verwaltungskörper vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen zu entsenden. Kommt ein Einvernehmen zwischen dem Landeshauptmann und dem Bundesminister für Finanzen nicht zustande, so entsendet auf Antrag einer dieser beiden Stellen der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen die DienstgeberInnenvertreter. Bei der Entsendung ist auf die fachliche Eignung und durch ein ausgewogenes Verhältnis an Versicherungsvertreterinnen und Versicherungsvertretern auf das Erreichen der Geschlechterparität in den Verwaltungskörpern Bedacht zu nehmen. Die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter/in sowohl in die Kontrollversammlung als auch in die Generalversammlung der Versicherungsanstalt ist unzulässig.
-(2) Der Bundesminister für Arbeit und Soziales hat, sofern er nicht selbst zur Entsendung berechtigt ist, die in Betracht kommenden entsendeberechtigten Stellen aufzufordern, die Vertreter innerhalb einer angemessenen Frist, die mindestens einen Monat zu betragen hat, zu entsenden. Werden die Vertreter innerhalb dieser Frist nicht entsendet, so hat sie der Bundesminister für Arbeit und Soziales zu entsenden, ohne an einen Vorschlag gebunden zu sein.
-(3) Vor Verfügungen im Sinne des Abs. 2 ist den entsendeberechtigten Stellen Gelegenheit zur Stellungnahme zu geben.
-(4) Für jeden Versicherungsvertreter ist gleichzeitig mit dessen Entsendung und auf dieselbe Art ein Stellvertreter zu entsenden. Der entsendete Stellvertreter hat das Mitglied zu vertreten, wenn es an der Ausübung seiner Funktion in Verwaltungskörpern oder Ausschüssen verhindert ist. Mitglieder von Verwaltungskörpern oder Ausschüssen können ihre Stellvertretung im Einzelfall auch einem Mitglied der Generalversammlung übertragen. Ruht die Funktion des Versicherungsvertreters wegen Unvereinbarkeit nach § 441e Abs. 1 ASVG, so ist auch für dessen Stellvertreter auf Dauer ein Stellvertreter zu bestellen.
-(5) Scheidet ein Mitglied oder ein Stellvertreter dauernd aus seinem Amt aus, so hat die Stelle, die den Ausgeschiedenen entsendet hat, für den Rest der Amtsdauer ein neues Mitglied (einen neuen Stellvertreter) zu entsenden. Bis zur Entsendung des neuen Mitgliedes gilt Abs. 4 zweiter Satz. Ist die Entsendung des neuen Mitgliedes (Stellvertreters) durch eine Enthebung des ausgeschiedenen Mitgliedes (Stellvertreters) von seinem Amt (§ 135) erforderlich geworden und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen der Entsendung des neuen Mitgliedes (Stellvertreters).
+**Entsendung der Versicherungsvertreter/innen**
+§ 133. (1) Die Versicherungsvertreter/innen aus der Gruppe der Dienstnehmer/innen sind von der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu entsenden, und zwar auf Vorschlag des Österreichischen Gewerkschaftsbundes im Einvernehmen mit der in Betracht kommenden Gewerkschaft. Die Gewerkschaften haben ihre Vorschläge nach dem Mandatsergebnis der Wahl zu ihrem jeweiligen satzungsgebenden Organ (z. B. Vollversammlung, Hauptversammlung) auf Vorschlag der jeweils wahlwerbenden Gruppe nach dem System d‘Hondt unter sinngemäßer Anwendung von Abs. 2 Z 1 und 2 zu erstellen.
+(2) Kommen mehrere vorschlagsberechtigte Gewerkschaften in der Gruppe der Dienstnehmer/innen in Betracht, so hat die Aufsichtsbehörde die auf die einzelnen Gewerkschaften entfallende Zahl von Versicherungsvertreter/inne/n unter Bedachtnahme auf die Zahl der den einzelnen Gewerkschaften zugehörigen und nach diesem Bundesgesetz pflichtversicherten aktiven Dienstnehmer/inne/n festzusetzen. Die Zahl der pflichtversicherten Dienstnehmer/innen ist auf Grund einer Stichtagserhebung zum 1. Juli jenes Kalenderjahres zu ermitteln, das der Neubestellung der Verwaltungskörper zweitvorangeht. Die Berechnung der auf die einzelnen Gewerkschaften entfallenden Zahl von Versicherungsvertreter/inne/n hat nach dem System d‘Hondt zu erfolgen, wobei
+- 1. die Wahlzahl ungerundet zu errechnen ist und
+- 2. bei gleichem Anspruch mehrerer Gewerkschaften auf einen Versicherungsvertreter/eine Versicherungsvertreterin nach dieser Berechnung das Los entscheidet.
+Die Aufteilung gilt jeweils für die betreffende Amtsdauer. Vor Aufteilung der Zahl der Versicherungsvertreter/innen ist den vorschlagsberechtigten Gewerkschaften Gelegenheit zur Stellungnahme zu geben.
+(3) Die Versicherungsvertreter/innen aus der Gruppe der Dienstgeber/innen sind für Landesstellenausschüsse vom Bundesminister für öffentlichen Dienst und Sport im Einvernehmen mit dem/der zuständigen Landeshauptmann/Landeshauptfrau zu entsenden. Für den Verwaltungsrat entsendet je einen Versicherungsvertreter/eine Versicherungsvertreterin aus der Gruppe der Dienstgeber/innen
+- 1. der Bundesminister für öffentlichen Dienst und Sport;
+- 2. der Bundesminister für Verkehr, Innovation und Technologie;
+- 3. die Wirtschaftskammer Österreich.
+Dies gilt entsprechend für die Entsendung in die Hauptversammlung.
+(4) Bei der Entsendung nach den Abs. 1 und 3 ist auf die fachliche Eignung (§ 132 Abs. 6 Z 5) und durch ein ausgewogenes Verhältnis an Versicherungsvertreterinnen und Versicherungsvertretern auf das Erreichen der Geschlechterparität in den Verwaltungskörpern Bedacht zu nehmen. Unzulässig ist die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter/in
+- 1. sowohl in den Verwaltungsrat als auch in einen Landesstellenausschuss der Versicherungsanstalt;
+- 2. in die Verwaltungskörper mehrerer Versicherungsträger.
+(5) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat, sofern sie nicht selbst zur Entsendung berechtigt ist, die in Betracht kommenden entsendeberechtigten Stellen aufzufordern, die Vertreter/innen innerhalb einer angemessenen Frist, die mindestens einen Monat zu betragen hat, zu entsenden. Werden die Vertreter/innen innerhalb dieser Frist nicht entsendet, so hat sie die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu entsenden, ohne an einen Vorschlag gebunden zu sein.
+(6) Scheidet ein Versicherungsvertreter/eine Versicherungsvertreterin dauernd aus seinem/ihrem Amt aus, so hat die Stelle, die die ausgeschiedene Person entsendet hat, für den Rest der Amtsdauer einen neuen Versicherungsvertreter/eine neue Versicherungsvertreterin zu entsenden. Ist die neue Entsendung durch eine Enthebung (§ 135) erforderlich geworden und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen der neuen Entsendung.
 
 ## § 134
 <!-- {"label":"§ 134","id":"NOR40211603","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -1994,12 +2004,6 @@ Vor der Enthebung des Versicherungsvertreters/der Versicherungsvertreterin nach 
 (3) Die Landesstellenausschüsse der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau haben für ihre Amtsdauer einen Vorsitzenden/eine Vorsitzende aus ihrer Mitte zu wählen. Er/Sie muss der Gruppe der Dienstnehmer/innen angehören. Für die Wahl ist die einfache Mehrheit aller Mitglieder des Landesstellenausschusses erforderlich. Im Anschluss daran ist ein Stellvertreter/eine Stellvertreterin des/der Vorsitzenden zu wählen, der/die der Gruppe der Dienstgeber/innen anzugehören hat. Bei Stimmengleichheit entscheidet die einfache Mehrheit in der Gruppe jener Versicherungsvertreter/innen, der die zu wählende Person angehört. Der/Die Vorsitzende und sein/ihr Stellvertreter bzw. seine/ihre Stellvertreterin vertreten den jeweiligen Landesstellenausschuss in der Hauptversammlung (§ 138 Abs. 2 Z 2).
 (4) Der gewählte Obmann/Die gewählte Obfrau und sein/ihr Stellvertreter bzw. seine/ihre Stellvertreterin sowie die gewählten Vorsitzenden der Hauptversammlung sowie der Landesstellenausschüsse und ihre Stellvertreter/innen sind, wenn sie die Annahme der Wahl dem zur Wahl berufenen Verwaltungskörper ausdrücklich erklärt haben, sogleich oder ab einem anlässlich der Wahl vom Verwaltungskörper festgelegten Zeitpunkt zur Ausübung ihrer Funktion berechtigt.
 (5) Scheidet ein Vorsitzender/eine Vorsitzende (ein Stellvertreter/eine Stellvertreterin) eines Verwaltungskörpers infolge Enthebung (§ 135) vom Amt als Versicherungsvertreter/in aus und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen einer bereits erfolgten Wahl seines Nachfolgers/seiner Nachfolgerin und es ist neuerlich eine entsprechende Wahl durchzuführen.
-
-## § 139a
-<!-- {"label":"§ 139a","id":"NOR12095627","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
-
-**Vorstand**
-§ 139a. Die Zahl der Versicherungsvertreter im Vorstand beträgt 16.
 
 ## § 140
 <!-- {"label":"§ 140","id":"NOR40211609","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -2071,63 +2075,6 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 **Teilnahme der Betriebsvertretung**
 § 145. (1) An den Sitzungen des Verwaltungsrates, der Hauptversammlung und der Landesstellenausschüsse ist die Betriebsvertretung des Versicherungsträgers mit zwei Vertreter/inne/n mit beratender Stimme teilnahmeberechtigt.
 (2) Das nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in Betracht kommende Organ der Betriebsvertretung hat dem Obmann/der Obfrau der Versicherungsanstalt die für die Teilnahme an den Sitzungen der Verwaltungskörper vorgesehenen Vertreter/innen namhaft zu machen. Diese Vertreter/innen sind von jeder Sitzung des Verwaltungskörpers ebenso in Kenntnis zu setzen wie die Mitglieder dieses Verwaltungskörpers; es sind ihnen auch die diesen zur Verfügung gestellten Behelfe (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu übermitteln.
-
-## § 146
-<!-- {"label":"§ 146","id":"NOR12095634","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
-
-**Aufgaben der Landesstellenausschüsse**
-§ 146. (1) Den Landesstellenausschüssen obliegt die Geschäftsführung in folgenden Angelegenheiten:
-- 1. Feststellung aller Leistungen, soweit dies nicht in den Aufgabenbereich anderer Verwaltungskörper fällt;
-- 2. Standesführung und Kontrolle der Rentenempfänger, die in den Bundesländern beziehungsweise dem Bundesland wohnen, für die (das) der Landesstellenausschuß besteht;
-- 3. Mitwirkung bei der Durchführung der Personalangelegenheiten der Bediensteten der Landesstelle.
-(2) Die den Landesvorständen nach den am 31. Dezember 1993 in Geltung stehenden Satzungsbestimmungen übertragenen Aufgaben gelten ab 1. Jänner 1994 als durch den Vorstand gemäß § 145 Abs. 1 an die Landesstellenausschüsse übertragene Obliegenheiten.
-(3) Die örtliche Zuständigkeit eines Landesstellenausschusses richtet sich bei Versicherten nach deren Wohnsitz. Ist kein Wohnsitz im Inland vorhanden, ist der für Wien, Niederösterreich und Burgenland bestehende Landesstellenausschuß zuständig.
-(4) Der Landesstellenausschuß kann unbeschadet seiner eigenen Verantwortlichkeit einzelne seiner Obliegenheiten dem Vorsitzenden und die Besorgung bestimmter laufender Angelegenheiten dem Büro der Landesstelle übertragen.
-(5) Die Landesstellenausschüsse sind bei ihrer Geschäftsführung an die Weisungen des Vorstandes gebunden. Dieser kann auch Beschlüsse der genannten Ausschüsse aufheben oder abändern.
-
-## § 147
-<!-- {"label":"§ 147","id":"NOR12095635","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
-
-**Aufgaben der Kontrollversammlung**
-§ 147. (1) Die Kontrollversammlung ist berufen, die gesamte Gebarung der Versicherungsanstalt ständig zu überwachen, zu diesem Zweck insbesondere die Buch- und Kassenführung und den Rechnungsabschluß zu überprüfen, über ihre Wahrnehmungen Bericht zu erstatten und die entsprechenden Anträge zu stellen. Insbesondere hat sie den Antrag auf Genehmigung des Rechnungsabschlusses und Entlastung des Vorstandes in der Generalversammlung zu stellen.
-(2) Der Vorstand und der leitende Angestellte der Versicherungsanstalt sind verpflichtet, der Kontrollversammlung alle Aufklärungen zu geben und alle Belege und Behelfe vorzulegen, die sie zur Ausübung ihrer Tätigkeit benötigt. Der Kontrollversammlung ist vor der Beschlußfassung über den Jahresvoranschlag Gelegenheit zur Stellungnahme zu geben.
-(3) Die Kontrollversammlung ist berechtigt, an den Sitzungen der Generalversammlung und des Vorstandes durch je drei Vertreter mit beratender Stimme teilzunehmen. Sie ist deshalb von jeder Sitzung der Generalversammlung oder des Vorstandes ebenso in Kenntnis zu setzen wie deren Mitglieder; in gleicher Weise ist sie auch mit den den Mitgliedern der Generalversammlung und des Vorstandes etwa zur Verfügung gestellten Behelfen (Tagesordnung, Ausweisen, Berichten und anderen Behelfen) zu beteilen.
-(4) Auf Begehren des Vorstandes hat die Kontrollversammlung ihre Anträge samt deren Begründung dem Vorstand auch schriftlich ausgefertigt zu übergeben. Die Kontrollversammlung ist berechtigt, ihre Ausführungen binnen drei Tagen nach der durch den Vorstand erfolgten Beschlußfassung zu ergänzen. Handelt es sich um Beschlüsse des Vorstandes, die zu ihrem Vollzug der Genehmigung der Aufsichtsbehörde bedürfen, so hat er dem Ansuchen um Erteilung dieser Genehmigung die Ausführungen der Kontrollversammlung beizuschließen.
-(5) Die Kontrollversammlung kann mit Zweidrittelmehrheit die Einberufung einer außerordentlichen Generalversammlung beschließen. Der Obmann ist verpflichtet, einen solchen Beschluß der Kontrollversammlung ohne Verzug zu vollziehen.
-(6) Beschließt die Generalversammlung ungeachtet eines Antrages der Kontrollversammlung auf Verfolgung von Ansprüchen gegen Mitglieder des Vorstandes von einer Verfolgung abzusehen, so hat die Kontrollversammlung hievon die Aufsichtsbehörde in Kenntnis zu setzen. Diese kann in einem solchen Falle auf Antrag der Kontrollversammlung deren Vorsitzenden beauftragen, die Verfolgung namens der Versicherungsanstalt einzuleiten.
-
-## § 147a
-<!-- {"label":"§ 147a","id":"NOR12095636","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
-
-**Zustimmung der Kontrollversammlung**
-§ 147a. (1) In folgenden Angelegenheiten bedürfen Beschlüsse des Vorstandes zu ihrer Wirksamkeit der Zustimmung der Kontrollversammlung:
-- 1. die dauernde Veranlagung von Vermögensbeständen, soweit sie nicht unter Z 2 fallen;
-- 2. die Beschlußfassung über Veränderungen im Bestand von Liegenschaften, insbesondere über die Erwerbung, Belastung oder Veräußerung von Liegenschaften, ferner über die Errichtung oder Erweiterung von Gebäuden; das gleiche gilt bei der Schaffung von Einrichtungen, die Zwecken der Verwaltung, der Krankenbehandlung, der Zahnbehandlung, der Anstaltspflege, der Jugendlichen- und Vorsorge(Gesunden)untersuchungen, der Unfallheilbehandlung, der erweiterten Heilbehandlung, der Rehabilitation, der Krankheitsverhütung oder der Gesundheitsvorsorge dienen sollen, in eigenen oder fremden Gebäuden, sowie für Umbauten von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist; Erhaltungs- oder Instandsetzungsarbeiten oder die Erneuerung des Inventars bedürfen nicht der Zustimmung der Kontrollversammlung, sofern sie nicht mit diesen Vorhaben in einem ursächlichen Zusammenhang stehen;
-- 3. die Beschlußfassung über eine Beteiligung an fremden Einrichtungen gemäß § 9 Abs. 3;
-- 4. die Beschlußfassung über die Bestellung, Kündigung und Entlassung des leitenden Angestellten und des leitenden Arztes sowie deren ständigen Stellvertreter;
-- 5. die Regelung der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten und die Erstellung von Dienstpostenplänen;
-- 6. der Abschluß von Verträgen mit den Ärzten, Dentisten, Hebammen, Apothekern, Krankenanstalten und sonstigen Vertragspartnern, wenn diese Verträge eine wesentliche dauernde Belastung der Versicherungsanstalt herbeiführen;
-- 7. die Erlassung von Richtlinien gemäß § 28 Abs. 2 über die Verwendung der Mittel des Unterstützungsfonds;
-- 8. die Beschlussfassung über die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung und die Beschlussfassung über die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die von der Versicherungsanstalt errichtet (gegründet) wurden, nach § 27 Abs. 2;
-- 9. der Abschluss von Landes-Zielsteuerungsübereinkommen nach den Gesundheits-Zielsteuerungsgesetz – G-ZG, BGBl. I Nr. 26/2017.
-(2) Stimmt die Kontrollversammlung in den in Abs. 1 bezeichneten Angelegenheiten dem Beschluß des Vorstandes nicht zu, so hat eine außerordentliche Generalversammlung hierüber zu beschließen und diesen Beschluß der Kontrollversammlung zu seiner Wirksamkeit zur Zustimmung vorzulegen. Die außerordentliche Generalversammlung ist innerhalb einer angemessenen Frist vom Obmann einzuberufen.
-(3) Stimmt die Kontrollversammlung auch dem Beschluß der außerordentlichen Generalversammlung gemäß Abs. 2 nicht zu, so hat sie den Obmann unverzüglich in Kenntnis zu setzen und die Angelegenheit dem Bundesminister für Arbeit und Soziales zur Entscheidung vorzulegen. Dieser hat diesen Beschluß der außerordentlichen Generalversammlung entweder zu bestätigen oder aufzuheben. Ein bestätigter Beschluß der außerordentlichen Generalversammlung ist zu vollziehen.
-
-## § 148
-<!-- {"label":"§ 148","id":"NOR12095637","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
-
-**Sitzungen**
-§ 148. (1) Die Sitzungen der Verwaltungskörper sind nichtöffentlich. Der leitende Angestellte und seine Stellvertreter sind berechtigt, an den Sitzungen der Verwaltungskörper und ihrer Ausschüsse mit beratender Stimme teilzunehmen. Der Obmann kann die Teilnahme von Bediensteten der Versicherungsanstalt verfügen.
-(2) Der ordnungsmäßig einberufene Verwaltungskörper ist bei Anwesenheit eines Vorsitzenden und von mindestens der Hälfte der Versicherungsvertreter beschlußfähig. Der Vorsitzende zählt hiebei auf die erforderliche Mindestzahl von anwesenden Versicherungsvertretern.
-(3) In den Sitzungen der Verwaltungskörper hat auch der Vorsitzende Stimmrecht, bei Stimmengleichheit gibt seine Stimme den Ausschlag, sofern dieses Bundesgesetz nichts anderes bestimmt.
-(4) Verstoßen Beschlüsse eines Verwaltungskörpers gegen eine Rechtsvorschrift oder in einer wichtigen Frage gegen den Grundsatz der Zweckmäßigkeit der Gebarung der Versicherungsanstalt, so hat der Obmann oder der Vorsitzende des Verwaltungskörpers ihre Durchführung vorläufig aufzuschieben und unter gleichzeitiger Angabe der Gründe für seine Vorgangsweise die Entscheidung der Aufsichtsbehörde einzuholen.
-
-## § 149
-<!-- {"label":"§ 149","id":"NOR12095638","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
-
-**Teilnahme der Betriebsvertretung an den Sitzungen der Verwaltungskörper der Versicherungsanstalt**
-§ 149. (1) An den Sitzungen der Generalversammlung, des Vorstandes und der Landesstellenausschüsse und, insoweit Angelegenheiten zur Erörterung stehen, die Belange der Bediensteten berühren, auch an den Sitzungen der Ausschüsse (§ 145 Abs. 1) ist die Betriebsvertretung der Versicherungsanstalt mit zwei Vertretern mit beratender Stimme teilnahmeberechtigt.
-(2) Das nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in Betracht kommende Organ der Betriebsvertretung hat dem Obmann der Versicherungsanstalt die für die Teilnahme an den Sitzungen der Verwaltungskörper vorgesehenen Vertreter namhaft zu machen. Diese Vertreter sind von jeder Sitzung des Verwaltungskörpers ebenso in Kenntnis zu setzen wie die Mitglieder dieses Verwaltungskörpers; es sind ihnen auch die diesen zur Verfügung gestellten Behelfe (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu übermitteln.
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR40211615","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
