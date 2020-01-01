@@ -61,21 +61,21 @@ language_status: "official"
 (6) In den gemeldeten Informationen muss die Währung genannt werden, auf die die Beträge lauten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40205317","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40218469","since":"2020-01-01","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Zeitpunkt, Form und Übermittlung der Meldung**
 § 4. (1) Meldende Finanzinstitute haben die Meldung jeweils bis Ende des Monates Juli eines Kalenderjahres für den davor liegenden Meldezeitraum zu übermitteln. Die Übermittlung hat elektronisch zu erfolgen. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung mit Verordnung festzulegen. Die Meldung gilt als Abgabenerklärung.
 (2) § 112 Abs. 2 ist sinngemäß anzuwenden.
-(3) Die meldenden Finanzinstitute melden dem Finanzamt gemäß § 3 Abs. 1 nur Informationen betreffend jene Staaten und Jurisdiktionen, die
+(3) Die meldenden Finanzinstitute melden dem zuständigen Finanzamt nur Informationen betreffend jene Staaten und Jurisdiktionen, die
 - 1. teilnehmende Staaten gemäß § 91 Z 1 und Z 3 sind, oder
 - 2. teilnehmende Staaten gemäß § 91 Z 2 sind, welche entweder die in § 7 der mehrseitigen Vereinbarung vom 29. Oktober 2014, BGBl. III Nr. 182/2017, über den automatischen Austausch von Informationen über Finanzkonten (OECD-MCAA) geforderten Voraussetzungen erfüllen oder ein anderes bilaterales Übereinkommen abgeschlossen haben. Eine Liste dieser Staaten und Jurisdiktionen findet sich in der Verordnung des Bundesministers für Finanzen zu § 91 Z 2 GMSG über die Liste der teilnehmenden Staaten in der jeweils gültigen Fassung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40205324","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40218470","since":"2020-01-01","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Identifikation von meldepflichtigen Konten und Information der zu meldenden Personen**
 § 5. (1) Zur Durchführung dieses Bundesgesetzes ist jedes meldende Finanzinstitut verpflichtet, die in § 3 bzw. § 12 genannten Informationen für alle Kontoinhaber und sonstigen Kunden hinsichtlich aller bestehenden Konten und aller Neukonten zu ermitteln, zu erfassen, zu speichern und zu verarbeiten, unabhängig davon, ob es sich bei dem Kontoinhaber oder dem sonstigen Kunden um eine meldepflichtige Person im Sinne dieses Gesetzes handelt.
-(2) Jedes meldende Finanzinstitut teilt vor der erstmaligen Übermittlung der Informationen an das zuständige Finanzamt gemäß § 3 jeder betroffenen Person in allgemeiner Form mit oder macht dieser zugänglich, dass die gemäß diesem Gesetz ermittelten Informationen, soweit aufgrund dieses Bundesgesetzes erforderlich, an das Finanzamt übermittelt werden.
+(2) Jedes meldende Finanzinstitut teilt vor der erstmaligen Übermittlung der Informationen an das zuständige Finanzamt jeder betroffenen Person in allgemeiner Form mit oder macht dieser zugänglich, dass die gemäß diesem Gesetz ermittelten Informationen, soweit aufgrund dieses Bundesgesetzes erforderlich, an das Finanzamt übermittelt werden.
 (3) Jedes meldepflichtige Finanzinstitut hat die gemäß diesem Bundesgesetz übermittelten Informationen 5 Jahre nach Ablauf des Meldezeitraumes, auf den sich diese Informationen beziehen, zu löschen.
 
 ## § 6
@@ -122,7 +122,7 @@ language_status: "official"
 § 10. Die in den §§ 11 bis 16 geregelten Verfahren gelten für Konten von geringem Wert.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40218472","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 11","id":"NOR40218483","since":"2020-01-01","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Wohnsitzadresse**
 § 11. (1) Liegt dem meldenden Finanzinstitut anhand der erfassten Belege eine aktuelle Wohnsitzadresse der natürlichen Person vor, die Kontoinhaber ist, kann das meldende Finanzinstitut die natürliche Person, die Kontoinhaber ist, zur Feststellung, ob diese Person, die Kontoinhaber ist, eine meldepflichtige Person ist, als in dem Staat steuerlich ansässig behandeln, in dem die Adresse liegt.
@@ -155,10 +155,10 @@ language_status: "official"
 § 14. Werden bei der elektronischen Suche Indizien im Sinne von § 12 Z 1 bis 5 festgestellt oder tritt eine Änderung der Gegebenheiten ein, die dazu führt, dass dem Konto ein oder mehrere Indizien zugeordnet werden können, muss das meldende Finanzinstitut den Kontoinhaber als steuerlich ansässige Person in jedem teilnehmenden Staat, für den ein Indiz identifiziert wird, betrachten, es sei denn, es entscheidet sich für die Anwendung von § 16 und eine der dort genannten Ausnahmen trifft auf dieses Konto zu.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40174162","since":"2016-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40218473","since":"2020-01-01","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Sonderbestimmungen bei Postlagerungsauftrag oder c/o-Adresse**
-§ 15. Werden bei der elektronischen Suche ein Postlagerungsauftrag oder eine c/o-Adresse und keine andere Adresse und keine der in § 12 Z 1 bis 5 angeführten Indizien für den Kontoinhaber festgestellt, wendet das meldende Finanzinstitut in der jeweils geeignetsten Reihenfolge die Suche in Papierunterlagen gemäß § 19 an oder versucht, vom Kontoinhaber eine Selbstauskunft oder Belege zu beschaffen, um die steuerliche(n) Ansässigkeit(en) des Kontoinhabers festzustellen. Wird bei der Suche in Papierunterlagen kein Indiz festgestellt und ist der Versuch, eine Selbstauskunft oder Belege zu beschaffen erfolglos, meldet gemäß § 4 das meldende Finanzinstitut dem gemäß § 3 Abs. 1 zuständigen Finanzamt das Konto als nicht dokumentiertes Konto.
+§ 15. Werden bei der elektronischen Suche ein Postlagerungsauftrag oder eine c/o-Adresse und keine andere Adresse und keine der in § 12 Z 1 bis 5 angeführten Indizien für den Kontoinhaber festgestellt, wendet das meldende Finanzinstitut in der jeweils geeignetsten Reihenfolge die Suche in Papierunterlagen gemäß § 19 an oder versucht, vom Kontoinhaber eine Selbstauskunft oder Belege zu beschaffen, um die steuerliche(n) Ansässigkeit(en) des Kontoinhabers festzustellen. Wird bei der Suche in Papierunterlagen kein Indiz festgestellt und ist der Versuch, eine Selbstauskunft oder Belege zu beschaffen erfolglos, meldet gemäß § 4 das meldende Finanzinstitut dem zuständigen Finanzamt das Konto als nicht dokumentiertes Konto.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40174163","since":"2016-01-01"} -->
@@ -216,12 +216,12 @@ language_status: "official"
 § 21. Zusätzlich zur Suche in elektronischen Datensätzen und Papierunterlagen gemäß § 18 und § 19 muss ein meldendes Finanzinstitut das einem Kundenbetreuer zugewiesene Konto von hohem Wert (einschließlich der mit diesem Konto von hohem Wert zusammengefassten Finanzkonten) als meldepflichtiges Konto betrachten, wenn dem Kundenbetreuer tatsächlich bekannt ist, dass der Kontoinhaber eine meldepflichtige Person ist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40174169","since":"2016-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40218474","since":"2020-01-01","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Folgen der Feststellung von Indizien**
 § 22. (1) Werden bei der in diesem Abschnitt beschriebenen erweiterten Überprüfung von Konten von hohem Wert keine der in § 12 angeführten Indizien festgestellt und wird das Konto nicht aufgrund von § 21 als Konto einer meldepflichtigen Person identifiziert, sind keine weiteren Maßnahmen erforderlich, bis eine Änderung der Gegebenheiten eintritt, die dazu führt, dass dem Konto ein oder mehrere Indizien zugeordnet werden.
 (2) Werden hingegen bei der in diesem Abschnitt beschriebenen erweiterten Überprüfung von Konten von hohem Wert Indizien gemäß § 12 Z 1 bis 5 festgestellt oder tritt anschließend eine Änderung der Gegebenheiten ein, die dazu führt, dass dem Konto ein oder mehrere Indizien zugeordnet werden, so muss das meldende Finanzinstitut das Konto für jeden teilnehmenden Staat, für den ein Indiz festgestellt wird, als meldepflichtiges Konto betrachten, es sei denn, es entscheidet sich für die Anwendung von § 16 und eine der in § 16 genannten Ausnahmen trifft auf dieses Konto zu.
-(3) Werden bei der in diesem Abschnitt beschriebenen erweiterten Überprüfung von Konten von hohem Wert ein Postlagerungsauftrag oder eine c/o-Adresse festgestellt und keine andere Adresse und keine der in § 12 Z 1 bis 5 angeführten Indizien für den Kontoinhaber festgestellt, muss das meldende Finanzinstitut vom Kontoinhaber eine Selbstauskunft oder Belege beschaffen, um die steuerliche(n) Ansässigkeit(en) des Kontoinhabers festzustellen. Kann das meldende Finanzinstitut keine Selbstauskunft oder Belege beschaffen, muss es das Konto dem gemäß § 3 Abs. 1 zuständigen Finanzamt als nicht dokumentiertes Konto gemäß § 4 melden.
+(3) Werden bei der in diesem Abschnitt beschriebenen erweiterten Überprüfung von Konten von hohem Wert ein Postlagerungsauftrag oder eine c/o-Adresse festgestellt und keine andere Adresse und keine der in § 12 Z 1 bis 5 angeführten Indizien für den Kontoinhaber festgestellt, muss das meldende Finanzinstitut vom Kontoinhaber eine Selbstauskunft oder Belege beschaffen, um die steuerliche(n) Ansässigkeit(en) des Kontoinhabers festzustellen. Kann das meldende Finanzinstitut keine Selbstauskunft oder Belege beschaffen, muss es das Konto dem gemäß zuständigen Finanzamt als nicht dokumentiertes Konto gemäß § 4 melden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40174170","since":"2016-01-01"} -->
@@ -992,10 +992,10 @@ macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 
 (2) Die meldenden Finanzinstitute berichten der zuständigen Abgabenbehörde aus Anlass von Maßnahmen gemäß § 144, § 147 und § 153a BAO über die Kontrollmaßnahmen gemäß Abs. 1.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40174258","since":"2016-01-01"} -->
+<!-- {"label":"§ 111","id":"NOR40218482","since":"2020-01-01","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **Zuständigkeit für die Kontrolle der Einhaltung der Sorgfalts- und Meldeverpflichtungen**
-§ 111. Die Kontrolle der Einhaltung der Vorschriften der §§ 3 bis 53 obliegt den Abgabenbehörden des Bundes. Zuständig ist das Finanzamt, das für die Erhebung der Körperschaftsteuer des meldenden Finanzinstituts zuständig ist. Hierbei sind die für die Erhebung der Abgaben geltenden Bestimmungen, wie insbesondere die Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, sinngemäß anzuwenden. Die Meldungen (§ 3) gelten als Abgabenerklärungen.
+§ 111. Die Kontrolle der Einhaltung der Vorschriften der §§ 3 bis 53 obliegt dem zuständigen Finanzamt. Hierbei sind die für die Erhebung der Abgaben geltenden Bestimmungen, wie insbesondere die Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, sinngemäß anzuwenden. Die Meldungen (§ 3) gelten als Abgabenerklärungen.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40205322","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
