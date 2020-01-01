@@ -46,7 +46,7 @@ Treuhändig gehaltene Gesellschaftsanteile sind dem Treugeber zuzurechnen. Ein i
 (3) Bezieht sich ein Rechtsvorgang auf mehrere Grundstücke, die zu einer wirtschaftlichen Einheit gehören, so werden diese Grundstücke als ein Grundstück behandelt. Bezieht sich ein Rechtsvorgang auf einen oder mehrere Teile eines Grundstückes, so werden diese Teile als ein Grundstück behandelt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40205217","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40218864","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Ausnahmen von der Besteuerung**
 § 3. (1) Von der Besteuerung sind ausgenommen:
@@ -78,7 +78,7 @@ Bei einem Erwerb durch mehrere Erwerber steht jedem Erwerber unter Berücksichti
   - b) Die Befreiung steht nur bis zu einem Wert von 365 000 Euro (Freibetrag) zu.
   - c) Z 2 lit. b und d bis g sind anzuwenden.
 - 3. der unentgeltliche Erwerb eines Grundstückes durch Körperschaften, Personenvereinigungen oder Vermögensmassen, die der Förderung gemeinnütziger, mildtätiger oder kirchlicher Zwecke nach Maßgabe der §§ 34 bis 47 BAO in der jeweils geltenden Fassung dienen.
-- 4. der Erwerb eines Grundstückes im Wege eines Zusammenlegungsverfahrens im Sinne des I. Hauptstückes, I. Abschnitt, und im Wege eines Flurbereinigungsverfahrens im Sinne des II. Hauptstückes des Flurverfassungs-Grundsatzgesetzes 1951, BGBl. Nr. 103, in der jeweils geltenden Fassung,
+- 4. Der Erwerb eines land- und forstwirtschaftlichen Grundstückes im Rahmen eines Zusammenlegungs- oder Flurbereinigungsverfahrens im Sinne der jeweiligen Landesgesetze, soweit sie den Vorschriften des Flurverfassungs-Grundsatzgesetzes 1951, BGBl. Nr. 103/1951 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 entsprechen.
 - 5. bei behördlichen Maßnahmen zur besseren Gestaltung von Bauland der Erwerb eines Grundstückes nach den für die bessere Gestaltung von Bauland geltenden Vorschriften,
 - 6. der Erwerb eines Grundstückes durch einen fremden Staat für Zwecke seiner ausländischen Vertretungsbehörden, soweit Gegenseitigkeit gewährleistet ist.
 - 7. Erwerbe eines Grundstückes unter Lebenden durch den Ehegatten oder eingetragenen Partner unmittelbar zum Zwecke der gleichteiligen Anschaffung oder Errichtung einer Wohnstätte zur Befriedigung des dringenden Wohnbedürfnisses der Ehegatten oder eingetragenen Partner, soweit die Wohnnutzfläche 150 m² nicht übersteigt. Die Steuerbefreiung tritt außer Kraft, wenn diese Wohnstätte nicht unter Aufgabe der Rechte an der bisherigen Ehewohnung oder der gemeinsamen Wohnung der eingetragenen Partner innerhalb von drei Monaten ab Übergabe zur Befriedigung des dringenden Wohnbedürfnisses bezogen und ohne Änderung der Eigentumsverhältnisse weitere fünf Jahre benützt wird; wird die Wohnstätte erst errichtet, muss die Benutzung zur Befriedigung des dringenden Wohnbedürfnisses innerhalb von drei Monaten ab Fertigstellung, längstens jedoch innerhalb von acht Jahren nach vertraglicher Begründung des Miteigentums – bei schon bestehendem, nicht nach dieser Bestimmung steuerfrei erworbenem Miteigentum ab Einreichung des Ansuchens um Erteilung der Baubewilligung – erfolgen; Umstände, die zur Nacherhebung der Steuer führen, sind innerhalb eines Monats nach ihrem Eintritt dem Finanzamt anzuzeigen,

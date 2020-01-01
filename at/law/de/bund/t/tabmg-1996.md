@@ -150,7 +150,7 @@ Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändl
 (6) Die Gesellschaft kann sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, unbeschadet der Rechte und Pflichten der Gesellschaftsorgane rechtlich beraten und vertreten lassen.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40166814","since":"2015-04-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 14a","id":"NOR40218563","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 14a. (1) Bei der Monopolverwaltung GmbH wird ein Solidaritäts- und Strukturfonds zur Erbringung von Geldleistungen mit einer der folgenden Zweckwidmungen eingerichtet:
 - 1. Unterstützung von in wirtschaftliche Schwierigkeiten geratenen Inhabern von Tabakfachgeschäften,
@@ -158,7 +158,7 @@ Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändl
 - 3. Neuanstellung von behinderten Mitarbeitern von Tabakfachgeschäften in einem Dauerdienstverhältnis,
 - 4. Restrukturierung des Einzelhandels mit Tabakerzeugnissen.
 Behinderte Personen im Sinne der Z 2 und 3 sind begünstigte Behinderte im Sinne des § 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, und Inhaber eines Behindertenpasses nach dem Bundesbehindertengesetz, BGBl. Nr. 283/1990, mit einem Grad der Behinderung von mindestens 50%.
-(2) Der Solidaritäts- und Strukturfonds dient der Einhebung, Verwaltung und Ausschüttung der gemäß § 38a Abs. 1 eingehobenen Zuschläge. Er erlangt mit der Veröffentlichung der Solidaritäts- und Strukturfondsordnung (§ 38a Abs. 2) im Amtsblatt zur Wiener Zeitung eigene Rechtspersönlichkeit. Nach der vollständigen Ausschüttung des Fondsvermögens erlischt der Fonds. Das Erlöschen wird von der Monopolverwaltung GmbH im Amtsblatt zur Wiener Zeitung veröffentlicht.
+(2) Der Solidaritäts- und Strukturfonds dient der Einhebung, Verwaltung und Ausschüttung der gemäß § 16 Abs. 5, § 35 Abs. 6 und § 38a Abs. 1 eingehobenen Gelder. Er erlangt mit der Veröffentlichung der Solidaritäts- und Strukturfondsordnung (§ 38a Abs. 2) im Amtsblatt zur Wiener Zeitung eigene Rechtspersönlichkeit. Nach der vollständigen Ausschüttung des Fondsvermögens erlischt der Fonds. Das Erlöschen wird von der Monopolverwaltung GmbH im Amtsblatt zur Wiener Zeitung veröffentlicht.
 (3) Die Monopolverwaltung GmbH hat für die Aufgaben des Solidaritäts- und Strukturfonds einen Beirat zu bilden. Diesem Beirat gehören je ein Vertreter
 - 1. des Bundesministeriums für Finanzen, der rechtskundig sein muss,
 - 2. der Monopolverwaltung GmbH und
@@ -176,7 +176,7 @@ Den Vorsitz führt das vom Bundesministerium für Finanzen namhaft gemachte Mitg
 (2) Die Gesellschaft hat jedem Großhändler alle für seine Tätigkeit notwendigen Daten, insbesondere die Bestellung von Tabaktrafikanten und das Erlöschen einer Bestellung ehestmöglich zu übermitteln.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40211331","since":"2019-01-10","amended_by":"BGBl. I Nr. 5/2019"} -->
+<!-- {"label":"§ 16","id":"NOR40218564","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Entgelte**
 § 16. (1) Die Monopolverwaltung GmbH hat für ihre Leistungen Entgelte zu verlangen. Solche Entgelte sind
@@ -186,6 +186,7 @@ zu leisten.
 (2) Die Höhe der Entgelte ist in einer von der Gesellschaft mit Zustimmung des Bundesministers für Finanzen zu erlassenden Entgeltordnung so festzulegen, daß die Gesellschaft voraussichtlich ihre Kosten decken kann. Die Entgeltordnung und jede Änderung sind von der Gesellschaft im Amtsblatt zur Wiener Zeitung zu veröffentlichen. Darin ist auch die Form der Abfuhr und der Verrechnung der Entgelte zu regeln.
 (3) Schuldner der nach Abs. 1 zu leistenden Entgelte sind der Tabaktrafikant und der Bewerber um eine Tabaktrafik. Die nach Abs. 1 Z 2 zu leistenden Entgelte sind durch den Großhändler dem Tabaktrafikanten anläßlich der Lieferung der Tabakerzeugnisse in Rechnung zu stellen und spätestens bis zum 25. des Kalendermonats, der dem Monat der Lieferung folgt, vom Großhändler an die Gesellschaft abzuführen. Das Risiko der Einbringlichkeit der vom Großhändler in Rechnung gestellten Entgelte trägt die Monopolverwaltung GmbH. Der Großhändler und der Tabaktrafikant sind verpflichtet, über Verlangen der Gesellschaft die erforderlichen Auskünfte zu erteilen.
 (4) Die Monopolverwaltung GmbH hat für ihre Leistungen als für das Generieren und die Ausgabe von individuellen Erkennungsmerkmalen zuständige Ausgabestelle (§ 14 Abs. 1) Ausgabeentgelte zu verlangen. Schuldner der Ausgabeentgelte sind die im Art. 6 der Durchführungsverordnung (EU) 2018/574 angeführten Hersteller und Importeure. Die Entgelte sind in der nach Abs. 2 zu erlassenden Entgeltordnung festzulegen und müssen diskriminierungsfrei und im Verhältnis zur Anzahl der generierten und an die Wirtschaftsteilnehmer ausgegebenen individuellen Erkennungsmerkmale angemessen sein und der Art der Zustellung Rechnung tragen.
+(5) Übersteigen die nach Abs. 1 für ein Kalenderjahr geleisteten Entgelte den nach Abs. 2 erforderlichen Betrag, hat die Monopolverwaltung GmbH den übersteigenden Anteil jeweils bis zum Ende des zweiten Quartals des darauffolgenden Kalenderjahrs an den Solidaritäts- und Strukturfonds (§ 14a) abzuführen. Der anteilige Betrag wird von der Monopolverwaltung GmbH im Auftrag des Solidaritäts- und Strukturfonds für diesen eingehoben und im Einvernehmen mit dem Eigentümer festgelegt. Die Bestimmungen des § 38a Abs. 2 und 3 gelten sinngemäß.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40190054","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
@@ -365,17 +366,18 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 - 4. begünstigte Behinderte im Sinne des § 2 des Behinderteneinstellungsgesetzes 1969, BGBl. Nr. 22/1970.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12054711","since":"1996-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40218567","since":"2020-01-01"} -->
 
 **Auswahl unter mehreren Bewerbern**
-§ 30. (1) Für die Auswahl unter mehreren im § 29 Abs. 3 genannten Personen ist das Maß der Bedürftigkeit entscheidend. Dabei sind die besonderen Verhältnisse des einzelnen Falles, insbesondere die Höhe der Einkommen der Bewerber und des weiteren ihre Familienverhältnisse, Unterhalts- und Sorgepflichten, die Art ihrer Behinderung und ihre Chancen zur Einkommenserzielung am freien Arbeitsmarkt zu berücksichtigen.
-(2) Ist ein Tatbestand, der das Vorzugsrecht eines Bewerbers begründet, auf Grund gesetzlicher Vorschriften zugleich Anspruchsgrundlage für Geldleistungen, die von der Einkommensteuer befreit sind, so sind diese nicht als Einkommen zu berücksichtigen.
-(3) Unter gleich bedürftigen Vorzugsberechtigten sind Personen vorzuziehen, deren Erwerbsfähigkeit gemindert ist oder die eine Behinderung aufweisen. Unter diesen entscheidet der Grad der Minderung der Erwerbsfähigkeit (Grad der Behinderung). Unter Bewerbern gleichen Grades der Minderung der Erwerbsfähigkeit (Grad der Behinderung) gebührt blinden Personen der Vorzug. Die Auswahl unter Bewerbern, deren Erwerbsfähigkeit nicht oder in gleichem Grade gemindert ist beziehungsweise die nicht oder im gleichen Grade behindert sind, ist nach kaufmännischen Grundsätzen zu treffen.
-(4) Die Auswahl unter nicht vorzugsberechtigten Bewerbern ist nach kaufmännischen Grundsätzen zu treffen.
-(5) Bei einer Auswahl nach kaufmännischen Grundsätzen ist insbesondere auf die Erfordernisse der Nahversorgung, die Ausbildung und berufliche Erfahrung der Bewerber und die Eignung der Geschäftslokale Bedacht zu nehmen.
+§ 30. (1) Bewerben sich um eine öffentlich ausgeschriebene Tabaktrafik sowohl vorzugsberechtigte aktive Inhaber eines Tabakfachgeschäftes, die ihre Tabaktrafik schon seit mindestens 5 Jahren innehaben, als auch vorzugsberechtigte oder nicht vorzugsberechtigte Nichttrafikanten, so sind vorzugsberechtigte Tabakfachgeschäftsinhaber bevorzugt zu berücksichtigen. Unter mehreren vorzugsberechtigten Trafikanten sind die Auswahlkriterien der Abs. 2 bis 4 anzuwenden.
+(2) Für die Auswahl unter mehreren im § 29 Abs. 3 genannten Personen ist das Maß der Bedürftigkeit entscheidend. Dabei sind die besonderen Verhältnisse des einzelnen Falles, insbesondere die Höhe der Einkommen der Bewerber und des weiteren ihre Familienverhältnisse, Unterhalts- und Sorgepflichten, die Art ihrer Behinderung und ihre Chancen zur Einkommenserzielung am freien Arbeitsmarkt zu berücksichtigen.
+(3) Ist ein Tatbestand, der das Vorzugsrecht eines Bewerbers begründet, auf Grund gesetzlicher Vorschriften zugleich Anspruchsgrundlage für Geldleistungen, die von der Einkommensteuer befreit sind, so sind diese nicht als Einkommen zu berücksichtigen.
+(4) Unter gleich bedürftigen Vorzugsberechtigten sind Personen vorzuziehen, deren Erwerbsfähigkeit gemindert ist oder die eine Behinderung aufweisen. Unter diesen entscheidet der Grad der Minderung der Erwerbsfähigkeit (Grad der Behinderung). Unter Bewerbern gleichen Grades der Minderung der Erwerbsfähigkeit (Grad der Behinderung) gebührt blinden Personen der Vorzug. Die Auswahl unter Bewerbern, deren Erwerbsfähigkeit nicht oder in gleichem Grade gemindert ist beziehungsweise die nicht oder im gleichen Grade behindert sind, ist nach kaufmännischen Grundsätzen zu treffen.
+(5) Die Auswahl unter nicht vorzugsberechtigten Bewerbern ist nach kaufmännischen Grundsätzen zu treffen.
+(6) Bei einer Auswahl nach kaufmännischen Grundsätzen ist insbesondere auf die Erfordernisse der Nahversorgung, die Ausbildung und berufliche Erfahrung der Bewerber und die Eignung der Geschäftslokale Bedacht zu nehmen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40143740","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 31","id":"NOR40214902","since":"2020-01-01"} -->
 
 **Ansprüche der Angehörigen von Tabaktrafikanten**
 § 31. (1) Hat der Inhaber eines Tabakfachgeschäftes den Bestellungsvertrag gekündigt, weil er nach den für ihn geltenden Sozialversicherungsvorschriften die Voraussetzungen für einen Pensionsanspruch aus dem Versicherungsfall des Alters erfüllt oder infolge Krankheit oder Behinderung zur Führung seines Tabakfachgeschäftes unfähig geworden ist, oder ist der Inhaber eines Tabakfachgeschäftes verstorben, so ist für das frei gewordene Tabakfachgeschäft ein sich darum bewerbender Angehöriger des bisherigen Inhabers zum Tabaktrafikanten zu bestellen, wenn die in den Abs. 3 bis 10 angeführten Voraussetzungen vorliegen und kein Ausschließungsgrund nach § 27 vorliegt.
@@ -389,9 +391,11 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 - 3. wenn auf Grund der Ertragslage des Tabakfachgeschäftes die Anstellung eines vollbeschäftigten Angestellten wirtschaftlich nicht vertretbar war; dies gilt jedoch nur hinsichtlich des Erfordernisses der Erwerbstätigkeit in Vollbeschäftigung, oder,
 - 4. wenn im Falle des Ablebens des Trafikanten besonders berücksichtigungswürdige Umstände für eine Verleihung an einen in der Tabaktrafik bereits erwerbstätig gewesenen Angehörigen vorliegen.
 (7) Von den Voraussetzungen des Abs. 5 kann mit Zustimmung der Besetzungskommission abgesehen werden, wenn die Nichtverleihung der Tabaktrafik für den Angehörigen eine besondere soziale Härte wäre.
-(8) Zeiten der Erwerbstätigkeit gemäß Abs. 3 gelten nur dann, wenn die Aufnahme und allfällige Beendigung der Erwerbstätigkeit der Monopolverwaltung GmbH jeweils unverzüglich schriftlich angezeigt wurde. Diese Anzeige hat gemeinsam mit der Anmeldung (Änderungsmeldung bzw. Abmeldung) zur Sozialversicherung (§§ 33 ff. des Allgemeinen Sozialversicherungsgesetzes) im Wege der Sozialversicherungsträger und des Hauptverbandes der österreichischen Sozialversicherungsträger zu erfolgen. Der Hauptverband hat hiefür in den von ihm festzulegenden Datensätzen (§ 31 Abs. 4 Z 6, § 41 des Allgemeinen Sozialversicherungsgesetzes) Vorsorge zu treffen und die bei ihm einlangenden Meldungen unverzüglich elektronisch an die Monopolverwaltung zu übermitteln.
+(8) Zeiten der Erwerbstätigkeit gemäß Abs. 3 gelten nur dann, wenn die Aufnahme und allfällige Beendigung der Erwerbstätigkeit der Monopolverwaltung GmbH jeweils unverzüglich schriftlich angezeigt wurde. Diese Anzeige hat gemeinsam mit der Anmeldung (Änderungsmeldung bzw. Abmeldung) zur Sozialversicherung (§§ 33 ff. des Allgemeinen Sozialversicherungsgesetzes) im Wege der Sozialversicherungsträger und des Dachverbandes der Sozialversicherungsträger zu erfolgen. Der Hauptverband (Anm. 1) hat hiefür in den von ihm festzulegenden Datensätzen (§ 31 Abs. 4 Z 6, § 41 des Allgemeinen Sozialversicherungsgesetzes) Vorsorge zu treffen und die bei ihm einlangenden Meldungen unverzüglich elektronisch an die Monopolverwaltung zu übermitteln.
 (9) Für die Auswahl unter mehreren anspruchsberechtigten Angehörigen ist das Maß der Bedürftigkeit entscheidend. Bei gleicher Bedürftigkeit ist der Ehegatte vor anderen Angehörigen zu berücksichtigen.
 (10) Der Angehörige muß sich um das frei gewordene Tabakfachgeschäft binnen einem Monat nach dem Erlöschen des Bestellungsvertrages des bisherigen Tabaktrafikanten bei der Monopolverwaltung GmbH beworben haben. Die Tage des Postlaufes werden in diese Frist nicht eingerechnet.
+(__________________
+Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40143741","since":"2012-12-15"} -->
@@ -432,7 +436,7 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (5) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Bundesgremium der Tabaktrafikanten Änderungen und Ergänzungen des Bestellungsvertrages durch Mitteilung an den Tabaktrafikanten verfügen, wenn diese im Monopolinteresse erforderlich sind und für den Tabaktrafikanten keine unzumutbare Belastung darstellen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40190059","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 35","id":"NOR40218568","since":"2020-01-01"} -->
 
 **Erlöschen und Kündigung des Bestellungsvertrages**
 § 35. (1) Der Bestellungsvertrag erlischt:
@@ -452,9 +456,10 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (3) Die im Abs. 2 Z 1 bis 3 angeführten Gründe gelten auch für die zur Geschäftsführung befugten Personen.
 (4) Der Kündigung hat eine schriftliche Verwarnung unter Androhung der Kündigung durch die Monopolverwaltung GmbH vorauszugehen. Die Monopolverwaltung GmbH kann gemeinsam mit dieser Verwarnung eine Geldbuße gemäß Abs. 6 verhängen. Die Monopolverwaltung GmbH kann weiters gemeinsam mit der Verwarnung eine verbindliche Nachschulung des Tabaktrafikanten auf dessen Kosten anordnen. Weist der Tabaktrafikant nicht innerhalb angemessener Zeit die erfolgreiche Absolvierung dieser Nachschulung nach, ist der Bestellungsvertrag zu kündigen. Inhalt und Umfang legt die Monopolverwaltung GmbH nach Anhörung des Landesgremiums der Tabaktrafikanten fest.
 (5) Die Monopolverwaltung GmbH hat vor der Kündigung des Bestellungsvertrages das Landesgremium der Tabaktrafikanten anzuhören.
-(6) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten anstelle einer Kündigung gemäß Abs. 2 Z 2, 3 oder 5 bei Vorliegen besonders berücksichtigungswürdiger Gründe eine Geldbuße in Höhe von höchstens zehn Prozent des durchschnittlichen Monatsumsatzes mit Tabakerzeugnissen der vorangehenden zwölf Monate verhängen. Die eingenommenen Bußgelder sind der Wohlfahrtseinrichtung der Tabaktrafikanten zu überweisen.
+(6) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten anstelle einer Kündigung gemäß Abs. 2 Z 2, 3 oder 5 bei Vorliegen besonders berücksichtigungswürdiger Gründe eine Geldbuße in Höhe von höchstens zehn Prozent des durchschnittlichen Monatsumsatzes mit Tabakerzeugnissen der vorangehenden zwölf Monate verhängen. Die eingenommenen Bußgelder sind dem Solidaritäts- und Strukturfonds (§ 14a) zu überweisen.
 (7) Wenn über das Vermögen des Tabaktrafikanten der Konkurs eröffnet oder der Antrag auf Konkurseröffnung mangels eines zur Deckung der Kosten des Konkursverfahrens voraussichtlich hinreichenden Vermögens abgewiesen wird, kann die Monopolverwaltung GmbH den Bestellungsvertrag kündigen.
 (8) Ein Bestellungsvertrag zur vorläufigen Führung einer Tabaktrafik (§ 32 Abs. 3) kann von der Monopolverwaltung GmbH ohne Angabe von Gründen und ohne Anhörung des Landesgremiums der Tabaktrafikanten und vom Tabaktrafikanten jederzeit gekündigt werden.
+(9) Sofern dies zur Erfüllung der der Monopolverwaltung GmbH übertragenen Aufgaben (§ 14) erforderlich ist, dürfen unbefristete Bestellungsverträge mit Inhabern von Tabakverkaufsstellen (§ 23 Abs. 5), die nach dem 31. August 2019 abgeschlossen werden, zusätzlich zu den in Abs. 1 bis 4, 7 und 8 genannten Fällen durch die Monopolverwaltung GmbH gekündigt werden. Diese Kündigung ist frühestens nach Ablauf von fünf Jahren und unter Einhaltung einer Kündigungsfrist von sechs Monaten zulässig.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40190060","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
