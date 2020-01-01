@@ -39,13 +39,13 @@ language_status: "official"
 (4) Scheidet ein/e öffentlich-rechtlich Bedienstete/r aus dem Dienststand oder ein/e Bedienstete/r aus dem privatrechtlichen Dienstverhältnis aus, ist der Ausweis einzuziehen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40175222","since":"2015-10-14"} -->
+<!-- {"label":"§ 5","id":"NOR40219754","since":"2020-01-01","amended_by":"BGBl. II Nr. 398/2019"} -->
 
 **Inhalt**
 § 5. Der Ausweis hat folgende Daten zu enthalten:
 - 1. Vorderseite (Bildseite)
   - a) Schriftzug „Republik Österreich – Ausweis“;
-  - b) Schriftzug „Fernmeldebüro für Wien, Niederösterreich und Burgenland“ oder „Fernmeldebüro für Steiermark und Kärnten“ oder „Fernmeldebüro für Oberösterreich und Salzburg“ oder „Fernmeldebüro für Tirol und Vorarlberg“ oder „Büro für Funkanlagen und Telekommunikationsendeinrichtungen“;
+  - b) Schriftzug „Fernmeldebüro“
   - c) Bundeswappen;
   - d) Lichtbild;
   - e) Schriftzug „Funktion“ und Funktionsbezeichnung „Organ der Fernmeldebehörde“;
@@ -55,26 +55,26 @@ language_status: "official"
   - i) Schriftzug „Gültig bis“ und das Datum des Gültigkeitsablaufes des Ausweises;
   - j) aufgedruckte Unterschrift des/der Bediensteten;
 - 2. Rückseite
-  - a) Schriftzug „Fernmeldebüro für Wien, Niederösterreich und Burgenland“ oder „Fernmeldebüro für Steiermark und Kärnten“ oder „Fernmeldebüro für Oberösterreich und Salzburg“ oder „Fernmeldebüro für Tirol und Vorarlberg“ oder „Büro für Funkanlagen und Telekommunikationsendeinrichtungen“;
+  - b) Schriftzug „Fernmeldebüro“
   - b) Die wesentlichen Befugnisse der Organe der Fernmeldebehörde sind auf der Rückseite des Dienstausweises wie folgt anzugeben:
-„Wesentliche Befugnisse der Organe der Fernmeldebehörde gemäß Telekommunikationsgesetz 2003 (TKG 2003), BGBl. I Nr. 70/2003, idgF, und Bundesgesetz über Funkanlagen und Telekommunikationsendeinrichtungen (FTEG), BGBl. I Nr. 134/2001, idgF
-  - - Betreten von Grundstücken und Räumen
-  - - Inanspruchnahme der Hilfeleistung der Organe des öffentlichen Sicherheitsdienstes zur Sicherung der Überwachungsbefugnisse
-  - - Überprüfung von Telekommunikationsanlagen
-  - - Einholen von Auskünften und Urkunden
-  - - Anordnung von Maßnahmen zum Schutz gestörter Anlagen
-  - - Außerbetriebsetzen unbefugt errichteter und betriebener Telekommunikationsanlagen
-  - - Einholen von Auskünften, Unterlagen und Benutzerinformationen
-  - - Ziehen von Proben
-  - - vorläufige Beschlagnahme“
+„Wesentliche Befugnisse der Organe der Fernmeldebehörde gemäß Telekommunikationsgesetz 2003 (TKG 2003), BGBl. I Nr. 70/2003, idgF, und Funkanlagen-Marktüberwachungs-Gesetz, BGBl. I Nr. 57/2017,, idgF
+    - – Betreten von Grundstücken und Räumen
+    - – Inanspruchnahme der Hilfeleistung der Organe des öffentlichen Sicherheitsdienstes zur Sicherung der Überwachungsbefugnisse
+    - – Überprüfung von Telekommunikationsanlagen
+    - – Einholen von Auskünften und Urkunden
+    - – Anordnung von Maßnahmen zum Schutz gestörter Anlagen
+    - – Außerbetriebsetzen unbefugt errichteter und betriebener Telekommunikationsanlagen
+    - – Einholen von Auskünften, Unterlagen und Benutzerinformationen
+    - – Ziehen von Proben
+    - – vorläufige Beschlagnahme“
 - c) Schriftzug „a.sign premium“ und Kartennummer des Ausweises;
 - d) Schriftzug „Gebührenbefr. § 2 GebG“.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40175223","since":"2015-10-14"} -->
+<!-- {"label":"§ 6","id":"NOR40219755","since":"2020-01-01","amended_by":"BGBl. II Nr. 398/2019"} -->
 
 **Übergangsbestimmung**
-§ 6. Die nicht den Bestimmungen dieser Verordnung entsprechenden Dienstausweise zur Ausübung der fernmeldebehördlichen Aufsicht verlieren mit Ablauf des 31. Dezember 2015 ihre Gültigkeit.
+§ 6. Die nicht den Bestimmungen dieser Verordnung entsprechenden Dienstausweise zur Ausübung der fernmeldebehördlichen Aufsicht verlieren mit Ablauf des 31. Dezember 2022 ihre Gültigkeit.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40219756","since":"2019-12-13","amended_by":"BGBl. II Nr. 398/2019"} -->
@@ -84,8 +84,10 @@ language_status: "official"
 (2) §§ 5 und 6 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 398/2019 treten mit 1. Jänner 2020 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40175225","since":"2015-10-14"} -->
+<!-- {"label":"Anl. 1","id":"NOR40219757","since":"2020-01-01","amended_by":"BGBl. II Nr. 398/2019"} -->
 
 **Anlage**
-/Dokumente/Bundesnormen/NOR40175225/image001.png
-/Dokumente/Bundesnormen/NOR40175225/image002.png
+/Dokumente/Bundesnormen/NOR40219757/image001.png
+/Dokumente/Bundesnormen/NOR40219757/image002.png
+(Anm.: Die Novellierungsanweisung der Novelle BGBl. II Nr. 398/2019 konnte nicht eingearbeitet werden und lautet:
+6. In Anlage werden die Wortfolge „Fernmeldebüro für“ durch das Wort „Fernmeldebüro“ und die Wortfolge „Bundesgesetz über Funkanlagen und Telekommunikationsendeinrichtungen (FTEG), BGBl. I Nr. 134/2001,“ durch die Wortfolge „Funkanlagen-Marktüberwachungs-Gesetz, BGBl. I Nr. 57/2017,“ ersetzt.)
