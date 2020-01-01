@@ -821,7 +821,7 @@ zu wählen.
 (2) Der Bundesminister für Inneres hat dem Nationalrat erstmals im Jahre 1993 und in der Folge jeweils nach drei Jahren über den Zivildienst und die mit ihm zusammenhängende finanzielle Gebarung in den abgelaufenen drei Kalenderjahren Bericht zu erstatten. Dieser Bericht ist bis spätestens 15. April des dem Berichtszeitraum folgenden Jahres vorzulegen.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR40202752","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 57a","id":"NOR40214974","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Abschnitt IXa**
 **Datenverarbeitung**
@@ -845,7 +845,7 @@ zu wählen.
 - 3. die ordentlichen Gerichte, soweit diese im Rahmen von Strafverfahren gemäß §§ 58 und 59 oder Auskünften in Zusammenhang mit Verfahren gemäß § 6 Abs. 3 tätig werden, sowie die Verwaltungsgerichte in den Ländern und das Bundesverwaltungsgericht, soweit diese im Rahmen einer Beschwerde nach diesem Bundesgesetz tätig werden;
 - 4. die Militärkommanden;
 - 5. der Unabhängige Beirat für Zivildienstbeschwerdeangelegenheiten;
-- 6. der Hauptverband der österreichischen Sozialversicherungsträger und die Träger der Sozialversicherung;
+- 6. der Dachverband der Sozialversicherungsträger und die Träger der Sozialversicherung;
 - 7. der Bundesminister für Inneres;
 - 8. das Heerespersonalamt;
 - 9. der Bundesminister für Landesverteidigung und Sport.
