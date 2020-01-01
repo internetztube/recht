@@ -195,13 +195,13 @@ Sprechfunkdienst in englischer und deutscher Sprache bei Binnen- und Seefunkstel
 (2) Durch Verordnung hat der Bundesminister für Wissenschaft und Verkehr unter Berücksichtigung internationaler Vereinbarungen und der Art des angestrebten Funker-Zeugnisses den Umfang der einzelnen Prüfungsgegenstände festzusetzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12159500","since":"1999-02-01"} -->
+<!-- {"label":"§ 14","id":"NOR40209051","since":"2020-01-01","amended_by":"BGBl. I Nr. 78/2018"} -->
 
 **Einrichtung einer Prüfungskommission**
-§ 14. (1) Bei jedem Fernmeldebüro ist eine Prüfungskommission zur Abnahme der zum Erwerb eines Zeugnisses gemäß § 4 Z 1 erforderlichen Funkerprüfungen einzurichten.
-(2) Die Prüfungskommission zur Abnahme der zum Erwerb eines Zeugnisses gemäß § 4 Z 2 erforderlichen Funkerprüfungen ist beim Fernmeldebüro für Wien, Niederösterreich und Burgenland einzurichten.
-(3) Die Mitglieder der Funkerprüfungskommission werden vom Bundesminister für Wissenschaft und Verkehr für die Dauer von drei Kalenderjahren bestellt.
-(4) Die Funkerprüfungskommission besteht aus zwei Mitgliedern. Als Prüfer sind fachkundige öffentlich Bedienstete der Fernmeldebehörden, der Obersten Zivilluftfahrtbehörde, der Obersten Schifffahrtsbehörde sowie fachkundige Bedienstete der Austro Control Gesellschaft mbH zu bestellen. Den Vorsitz führt der Prüfer für den Gegenstand Rechtliche Bestimmungen.
+§ 14. (1) Beim Fernmeldebüro sind Prüfungskommissionen zur Abnahme der zum Erwerb von Zeugnissen gemäß § 4 Z 1 und 2 erforderlichen Funkerprüfungen einzurichten.
+(Anm.: Abs. 2 aufgehoben durch Art. 3 Z 2, BGBl. I Nr. 78/2018)
+(3) Die Mitglieder der Funkerprüfungskommissionen werden vom Bundesminister für Verkehr, Innovation und Technologie für die Dauer von drei Kalenderjahren bestellt.
+(4) Die Funkerprüfungskommissionen bestehen aus zwei Mitgliedern. Als Prüfer sind fachkundige öffentlich Bedienstete der Fernmeldebehörden, der Obersten Zivilluftfahrtbehörde, der Obersten Schifffahrtsbehörde sowie fachkundige Bedienstete der Austro Control Gesellschaft mbH zu bestellen. Den Vorsitz führt der Prüfer für den Gegenstand Rechtliche Bestimmungen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12159501","since":"1999-02-01"} -->
@@ -244,15 +244,15 @@ Sprechfunkdienst in englischer und deutscher Sprache bei Binnen- und Seefunkstel
 § 18. Den Prüfern sowie dem Schriftführer gebührt für jede Prüfung eine Vergütung, deren Höhe vom Bundesminister für Wissenschaft und Verkehr unter Bedachtnahme auf den Umfang der Prüfer- oder Schriftführertätigkeit durch Verordnung zu bestimmen ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40151315","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40209052","since":"2020-01-01","amended_by":"BGBl. I Nr. 78/2018"} -->
 
 **7. Abschnitt**
 **Behördenzuständigkeit und Strafbestimmungen**
 **Behördenzuständigkeit**
 § 19. (1) Für die in diesem Bundesgesetz vorgesehenen Amtshandlungen ist, sofern in Abs. 2 und 3 nicht anderes bestimmt ist, der Bundesminister für Wissenschaft und Verkehr zuständig.
-(2) Zur Durchführung der Verfahren gemäß §§ 6 und 10 sowie für die auf Grund dieses Bundesgesetzes durchzuführenden Verwaltungsstrafverfahren ist das örtlich in Betracht kommende Fernmeldebüro zuständig.
-(3) Funkerprüfungen werden von den bei den Fernmeldebüros eingerichteten Funkerprüfungskommissionen abgenommen.
-(4) Gegen Bescheide des Bundesministers bzw. der Bundesministerin für Verkehr, Innovation und Technologie sowie der Fernmeldebüros und wegen Verletzung ihrer (seiner) Entscheidungspflicht in Verwaltungssachen kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
+(2) Zur Durchführung der Verfahren gemäß §§ 6 und 10 sowie für die auf Grund dieses Bundesgesetzes durchzuführenden Verwaltungsstrafverfahren ist das Fernmeldebüro zuständig.
+(3) Funkerprüfungen werden von den beim Fernmeldebüro eingerichteten Funkerprüfungskommissionen abgenommen.
+(4) Gegen Bescheide des Bundesministers für Verkehr, Innovation und Technologie sowie des Fernmeldebüros und wegen Verletzung seiner Entscheidungspflicht in Verwaltungssachen kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40026709","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
@@ -273,7 +273,7 @@ Sprechfunkdienst in englischer und deutscher Sprache bei Binnen- und Seefunkstel
 § 21. Mit Inkrafttreten dieses Bundesgesetzes tritt die gemäß Bundesgesetz vom 5. Juli 1972, BGBl. Nr. 267, als Bundesgesetz geltende Verordnung des Bundesministeriums für Verkehr und verstaatlichte Unternehmungen vom 6. April 1967 über Funker-Zeugnisse (Funker-Zeugnisverordnung), BGBl. Nr. 139/1967, außer Kraft.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12159508","since":"1999-02-01"} -->
+<!-- {"label":"§ 22","id":"NOR40209053","since":"2020-01-01","amended_by":"BGBl. I Nr. 78/2018"} -->
 
 **Übergangsbestimmungen**
 § 22. (1) Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Zeugnisse und Anerkennungen bleiben aufrecht.
@@ -285,6 +285,7 @@ Sprechfunkdienst in englischer und deutscher Sprache bei Binnen- und Seefunkstel
 - 5. das Eingeschränkte Funktelephonisten-Zeugnis für den Schiffsfunkdienst dem Eingeschränkten Sprechfunkzeugnis für den beweglichen Seefunkdienst und
 - 6. das Allgemeine Funktelephonisten-Zeugnis für den Schiffsfunkdienst dem Allgemeinen Sprechfunkzeugnis für den beweglichen Seefunkdienst.
 (3) Zulassungen zur praktischen Funker-Zeugnisausbildung erlöschen mit Inkrafttreten dieses Bundesgesetzes.
+(4) Die Bestellung der Mitglieder der Prüfungskommissionen endet mit Ablauf des 31. Dezember 2019. Der Bundesminister für Verkehr, Innovation und Technologie hat spätestens drei Monate danach die Mitglieder der Prüfungskommissionen neu zu bestellen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12159509","since":"1999-02-01"} -->
