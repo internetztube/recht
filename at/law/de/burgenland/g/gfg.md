@@ -103,7 +103,7 @@ Organe des Burgenländischen Gesundheitsfonds sind:
 Der Burgenländische Gesundheitsfonds wird nach Außen durch die oder den Vorsitzenden der Gesundheitsplattform vertreten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40019779","since":"2017-01-01"} -->
+<!-- {"label":"§ 9","id":"LBG40022681","since":"2020-01-01","amended_by":"LGBl. Nr. 53/2020"} -->
 
 **§ 9**
 **Zusammensetzung der Gesundheitsplattform**
@@ -114,7 +114,7 @@ Der Burgenländische Gesundheitsfonds wird nach Außen durch die oder den Vorsit
 - 4. ein vom Bund entsandtes Mitglied,
 - 5. ein vom Österreichischen Städtebund entsandtes Mitglied,
 - 6. jeweils ein Mitglied der Interessenvertretungen von Gemeinden. Als Interessenvertretungen von Gemeinden gelten insbesondere der Sozialdemokratische Gemeindevertreterverband Burgenland, der Burgenländische Gemeindebund, der Verband Freiheitlicher und Unabhängiger Gemeindevertreter Burgenland-VFG, der Interessensverband grüner und unabhängiger Gemeinderätinnen, -räte und Gemeinden und das unabhängige Gemeindevertreterforum oder vergleichbare Einrichtungen (zB juristische Personen, Vereine), wenn bei ihnen zumindest zwei oder mehr burgenländische Gemeinden Mitglied sind,
-- 7. ein vom Hauptverband der österreichischen Sozialversicherungsträger entsandtes Mitglied,
+- 7. ein vom Dachverband der Sozialversicherungsträger entsandtes Mitglied,
 - 8. ein von der Burgenländischen Gesundheits-, Patientinnen-, Patienten- und Behindertenanwaltschaft entsandtes Mitglied,
 - 9. ein von der Burgenländischen Krankenanstalten-Gesellschaft m. b. H. als Rechtsträger der a.ö. Krankenanstalt Güssing, der a.ö. Ladislaus Batthyány-Strattmann Krankenanstalt Kittsee, der a.ö. Krankenanstalt Oberpullendorf und der a.ö. Krankenanstalt Oberwart entsandtes Mitglied,
 - 10. ein vom Konvent der Barmherzigen Brüder als Rechtsträger der a.ö. Krankenanstalt der Barmherzigen Brüder Eisenstadt entsandtes Mitglied,
@@ -122,7 +122,7 @@ Der Burgenländische Gesundheitsfonds wird nach Außen durch die oder den Vorsit
 - 12. ein von der Landeszahnärztekammer Burgenland entsandtes Mitglied sowie
 - 13. ein von der Apothekerkammer Landesgeschäftsstelle Burgenland entsandtes Mitglied.
 Stimmberechtigt sind nur die in Z 1 bis 6 genannten Mitglieder.
-(2) Das in Abs. 1 Z 1 genannte Mitglied hat die Funktion der oder des Vorsitzenden der Gesundheitsplattform inne. Die Stellvertreterin oder der Stellvertreter der oder des Vorsitzenden ist die Obfrau oder der Obmann der Burgenländischen Gebietskrankenkasse.
+(2) Das in Abs. 1 Z 1 genannte Mitglied hat die Funktion der oder des Vorsitzenden der Gesundheitsplattform inne. Die Stellvertreterin oder der Stellvertreter der oder des Vorsitzenden ist die Vorsitzende oder der Vorsitzende des Landesstellenausschusses der Landesstelle der Österreichischen Gesundheitskasse.
 (3) Für jedes in Abs. 1 Z 2 bis 13 genannte Mitglied kann die entsendungsberechtigte Institution ein Ersatzmitglied namhaft machen, das im Falle der Verhinderung eines Mitglieds an dessen Stelle tritt. Auch kann sich jedes Mitglied, mit Ausnahme der oder des Vorsitzenden, mittels Vollmacht durch ein anderes Mitglied oder eine andere Person für eine bestimmte Sitzung vertreten lassen.
 (4) Ist die Entsendung von Mitgliedern in die Gesundheitsplattform erforderlich, hat die Geschäftsstelle des Burgenländischen Gesundheitsfonds die entsendungsberechtigten Institutionen schriftlich dazu aufzufordern. Machen diese von ihrem Recht keinen oder keinen fristgerechten Gebrauch, gilt die Gesundheitsplattform bis zur nachträglichen Entsendung der fehlenden Mitglieder auch ohne diese als vollständig.
 (5) Die Funktionsperiode der Gesundheitsplattform ist an die Geltungsdauer der Vereinbarung OF geknüpft. Vor Ablauf der Funktionsperiode endet die Mitgliedschaft (Ersatzmitgliedschaft) durch Verzicht, Tod oder durch Abberufung durch die entsendungsberechtigten Institutionen. Die entsendungsberechtigten Institutionen haben für den Rest der Funktionsperiode ein neues Mitglied zu entsenden. Die Funktion als Mitglied der Gesundheitsplattform ist ein unbesoldetes Ehrenamt.
@@ -190,7 +190,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 (6) Bei Einschränkungen des Leistungsangebotes ist einvernehmlich vorzugehen. Die bislang maßgebliche Vertragslage ist dabei zu berücksichtigen. Die finanziellen Folgen von plan- und vertragswidrigen Leistungseinschränkungen hat jene Institution zu tragen, die sie verursacht hat.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40019782","since":"2017-01-01"} -->
+<!-- {"label":"§ 12","id":"LBG40022682","since":"2020-01-01","amended_by":"LGBl. Nr. 53/2020"} -->
 
 **§ 12**
 **Ausschuss der Gesundheitsplattform**
@@ -203,10 +203,10 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 - 6. dem vom Konvent der Barmherzigen Brüder Eisenstadt entsandten Mitglied.
 (2) Im Falle der Verhinderung eines Mitglieds tritt an dessen Stelle das entsprechende für die Gesundheitsplattform namhaft gemachte Ersatzmitglied. Jedes Mitglied des Ausschusses kann sich mittels Vollmacht durch ein anderes Mitglied oder durch eine andere Person der entsendenden Institution für eine bestimmte Sitzung vertreten lassen.
 (3) Aufgabe dieses Ausschusses ist die Behandlung von Anzeigen und Abgabe von Empfehlungen im Zuge von Gründungen von Gruppenpraxen im Sinne des § 52b Ärztegesetz 1998, BGBl. I Nr. 169/1998, in der Fassung des Gesetzes BGBl. I Nr. 26/2017, und des § 26a Zahnärztegesetz, BGBl. I Nr. 126/2005, in der Fassung des Gesetzes BGBl. I Nr. 8/2016, an den Landeshauptmann.
-(4) Der Ausschuss ist von der oder dem Vorsitzenden oder bei Verhinderung vom Ersatzmitglied nach Bedarf schriftlich unter Bekanntgabe der Tagesordnung unverzüglich einzuberufen. Die Einberufung hat gegen Nachweis derart zu ergehen, dass sie spätestens drei Tage vor der Sitzung jedem Mitglied zukommt. Das jeweilige Mitglied der Ärztekammer für Burgenland und der Landeszahnärztekammer Burgenland ist je nach Betroffenheit einzuladen. Der Ausschuss ist beschlussfähig, wenn sämtliche betroffene Mitglieder ordnungsgemäß eingeladen wurden, und die oder der Vorsitzende oder das Ersatzmitglied und zumindest die Vertreterin oder der Vertreter der Sozialversicherung und der Ärztekammer für Burgenland oder der Landeszahnärztekammer Burgenland anwesend sind. Zu einem Beschluss ist Einstimmigkeit erforderlich. Über die Sitzungen ist ein Beschlussprotokoll durch die Geschäftsstelle des Burgenländischen Gesundheitsfonds zu führen. § 7 ist anzuwenden.
+(4) Der Ausschuss ist von der oder dem Vorsitzenden oder bei Verhinderung vom Ersatzmitglied nach Bedarf schriftlich unter Bekanntgabe der Tagesordnung unverzüglich einzuberufen. Die Einberufung hat gegen Nachweis derart zu ergehen, dass sie spätestens drei Tage vor der Sitzung jedem Mitglied zukommt. Das jeweilige Mitglied der Ärztekammer für Burgenland und der Landeszahnärztekammer Burgenland ist je nach Betroffenheit einzuladen. Der Ausschuss ist beschlussfähig, wenn sämtliche betroffene Mitglieder ordnungsgemäß eingeladen wurden, und die oder der Vorsitzende oder das Ersatzmitglied und zumindest die Vertreterin oder der Vertreter der Sozialversicherung und der Ärztekammer für Burgenland oder der Landeszahnärztekammer Burgenland anwesend sind. Zu einem Beschluss ist Einstimmigkeit erforderlich. Über die Sitzungen ist ein Beschlussprotokoll durch die Geschäftsstelle des Burgenländischen Gesundheitsfonds zu führen. § 10 Abs. 7 ist anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40019783","since":"2017-01-01"} -->
+<!-- {"label":"§ 13","id":"LBG40022683","since":"2020-01-01","amended_by":"LGBl. Nr. 53/2020"} -->
 
 **§ 13**
 **Zusammensetzung der Landes-Zielsteuerungskommission**
@@ -219,8 +219,8 @@ Weiters können der Österreichische Städtebund und die Interessenvertretungen 
 - 1. das für die Angelegenheiten der Krankenanstalten zuständige Mitglied der Landesregierung und
 - 2. vier von der Landesregierung entsandte Mitglieder.
 (3) Der Kurie der Sozialversicherung gehören fünf von der Sozialversicherung gemäß § 84a ASVG entsandte Mitglieder an.
-(4) Den Vorsitz in der Landes-Zielsteuerungskommission führt das für die Angelegenheiten der Krankenanstalten zuständige Mitglied der Landesregierung gleichberechtigt mit der Obfrau oder dem Obmann der Burgenländischen Gebietskrankenkasse (Co-Vorsitz).
-(5) Die Landesregierung hat zu bestimmen, welches der in Abs. 2 Z 2 genannten Mitglieder das für die Angelegenheiten der Krankenanstalten zuständige Mitglied in dessen Funktion als Co-Vorsitzenden bei dessen Abwesenheit zu vertreten hat. Die Burgenländische Gebietskrankenkasse hat zu bestimmen, welches der der Kurie der Sozialversicherung angehörende Mitglied die Obfrau oder den Obmann der Burgenländischen Gebietskrankenkasse in dessen Funktion als Co-Vorsitzenden bei dessen Abwesenheit zu vertreten hat (Co-Vorsitz-Stellvertreter).
+(4) Den Vorsitz in der Landes-Zielsteuerungskommission führt das für die Angelegenheiten der Krankenanstalten zuständige Mitglied der Landesregierung gleichberechtigt mit der Vorsitzenden oder dem Vorsitzenden des Landesstellenausschusses der Landesstelle der Österreichischen Gesundheitskasse (Co-Vorsitz).
+(5) Die Landesregierung hat zu bestimmen, welches der in Abs. 2 Z 2 genannten Mitglieder das für die Angelegenheiten der Krankenanstalten zuständige Mitglied in dessen Funktion als Co-Vorsitzenden bei dessen Abwesenheit zu vertreten hat. Die Österreichische Gesundheitskasse hat zu bestimmen, welches der der Kurie der Sozialversicherung angehörende Mitglied die Vorsitzende oder den Vorsitzenden des Landesstellenausschusses der Landesstelle der Österreichischen Gesundheitskasse in dessen Funktion als Co-Vorsitzende oder Co-Vorsitzenden bei dessen Abwesenheit zu vertreten hat (Co-Vorsitz-Stellvertreterin oder -Stellvertreter).
 (6) Für jedes Mitglied, mit Ausnahme der den Co-Vorsitz innehabenden Mitglieder, kann die entsendungsberechtigte Institution ein Ersatzmitglied namhaft machen, das im Falle der Verhinderung eines Mitglieds an dessen Stelle tritt. Auch kann sich jedes Mitglied, mit Ausnahme der den Co-Vorsitz innehabenden Mitglieder, mittels Vollmacht durch ein anderes Mitglied oder eine andere Person für eine bestimmte Sitzung vertreten lassen.
 (7) Ist die Entsendung von Mitgliedern in die Landes-Zielsteuerungskommission erforderlich, hat die Geschäftsstelle des Burgenländischen Gesundheitsfonds die entsendungsberechtigten Institutionen schriftlich dazu aufzufordern.
 (8) Die Funktionsperiode der Landes-Zielsteuerungskommission ist an die Geltungsdauer der Vereinbarung OF geknüpft. Vor Ablauf der Funktionsperiode endet die Mitgliedschaft (Ersatzmitgliedschaft) durch Verzicht, Tod oder durch Abberufung durch die entsendungsberechtigten Institutionen. Die entsendungsberechtigten Institutionen haben für den Rest der Funktionsperiode ein neues Mitglied zu entsenden. Die Funktion als Mitglied der Landes-Zielsteuerungskommission ist ein unbesoldetes Ehrenamt.
@@ -273,7 +273,7 @@ Weiters können der Österreichische Städtebund und die Interessenvertretungen 
 Der RSG und seine Änderungen sind vom Landeshauptmann nach einvernehmlicher Beschlussfassung in der Landes-Zielsteuerungskommission jedenfalls im Landesgesetzblatt sowie auf der Website der Landesregierung zu veröffentlichen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40019786","since":"2017-01-01"} -->
+<!-- {"label":"§ 16","id":"LBG40022684","since":"2020-01-01","amended_by":"LGBl. Nr. 53/2020"} -->
 
 **§ 16**
 **Zusammensetzung des Intramuralen Rates**
@@ -282,8 +282,7 @@ Der RSG und seine Änderungen sind vom Landeshauptmann nach einvernehmlicher Bes
 - 2. zwei von der Landesregierung entsandte Mitglieder mit jeweils beschließender Stimme,
 - 3. ein von der Burgenländischen Krankenanstalten-Gesellschaft m. b. H. als Rechtsträger der a.ö. Krankenanstalt Güssing, der a.ö. Ladislaus Batthyány-Strattmann Krankenanstalt Kittsee, der a.ö. Krankenanstalt Oberpullendorf und der a.ö. Krankenanstalt Oberwart entsandtes Mitglied mit beratender Stimme,
 - 4. ein vom Konvent der Barmherzigen Brüder als Rechtsträger der a.ö. Krankenanstalt der Barmherzigen Brüder Eisenstadt entsandtes Mitglied mit beratender Stimme,
-- 5. ein von der Burgenländischen Gesundheits-, Patientinnen-, Patienten- und Behindertenanwaltschaft entsandtes Mitglied mit beratender Stimme, sowie
-- 6. ein von der Burgenländischen Gebietskrankenkasse entsandtes Mitglied mit beratender Stimme.
+- 5. ein von der Burgenländischen Gesundheits-, Patientinnen-, Patienten- und Behindertenanwaltschaft entsandtes Mitglied mit beratender Stimme,
 (2) Das in Abs. 1 Z 1 genannte Mitglied hat die Funktion der oder des Vorsitzenden des Intramuralen Rates inne. Die Landesregierung hat zu bestimmen, welches der in Abs. 1 Z 2 genannten Mitglieder die Funktion der Vorsitzenden-Stellvertreterin oder des Vorsitzenden-Stellvertreters des Intramuralen Rates innehat.
 (3) Für jedes in Abs. 1 Z 2 bis 6 genannte Mitglied kann die entsendungsberechtigte Institution ein Ersatzmitglied namhaft machen, das im Falle der Verhinderung eines Mitglieds an dessen Stelle tritt. Auch kann sich jedes Mitglied, mit Ausnahme der oder des Vorsitzenden, mittels Vollmacht durch ein anderes Mitglied oder eine andere Person für eine bestimmte Sitzung vertreten lassen.
 (4) Ist die Entsendung von Mitgliedern in den Intramuralen Rat erforderlich, hat die Geschäftsstelle des Burgenländischen Gesundheitsfonds die entsendungsberechtigten Institutionen schriftlich dazu aufzufordern. Machen diese von ihrem Recht keinen oder keinen fristgerechten Gebrauch, gilt der Intramurale Rat bis zur nachträglichen Entsendung der fehlenden Mitglieder auch ohne diese als vollständig.
@@ -415,7 +414,7 @@ Wird im Zuge des Monitorings festgestellt, dass die Ziele, die in der Vereinbaru
 - 2. Kommt innerhalb von drei Monaten nach Veröffentlichung kein Zielsteuerungsvertrag zustande, hat die/der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister befristet für ein Jahr handlungsleitende Vorgaben im Hinblick auf die bestehenden Dissens-Punkte bzw. auf allenfalls fehlende Punkte festzulegen. Bei finanziellen Auswirkungen ist das Einvernehmen mit der Bundesministerin für Finanzen herzustellen. Bei diesen Festlegungen hat die/der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister von den bereits bestehenden Vorarbeiten und von den handlungsleitenden Vorgaben, die geeignet sind die wesentlichen Ziele zu erreichen, auszugehen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40019797","since":"2017-01-01"} -->
+<!-- {"label":"§ 27","id":"LBG40022685","since":"2020-01-01","amended_by":"LGBl. Nr. 53/2020"} -->
 
 **§ 27**
 **Schlichtungsverfahren für Streitigkeiten aus dem Zielsteuerungsvertrag oder dem vierjährigen Landes-Zielsteuerungsübereinkommen im Rahmen der Zielsteuerung-Gesundheit**
@@ -424,7 +423,7 @@ Wird im Zuge des Monitorings festgestellt, dass die Ziele, die in der Vereinbaru
 - 1. Eine/ein von der Bundes-Zielsteuerungskommission bestellte/bestellter ausgewiesene/ausgewiesener und unabhängige/unabhängiger Gesundheitsexpertin/Gesundheitsexperte als Vorsitzender
 - 2. zwei vom Bund entsendete Mitglieder
 - 3. zwei von den Ländern gemeinsam entsendete Mitglieder
-- 4. zwei vom Hauptverband der österreichischen Sozialversicherungsträger entsendete Mitglieder
+- 4. zwei vom Dachverband der Sozialversicherungsträger entsendete Mitglieder
 Für Entscheidungen der Schlichtungsstelle ist die einfache Mehrheit erforderlich, wobei allen Mitgliedern je eine Stimme zukommt, bei Entscheidungen über Streitigkeiten aus den vierjährigen Landes-Zielsteuerungsübereinkommen haben die vom Bund entsandten Mitglieder kein Stimmrecht.
 (3) Wird die Schlichtungsstelle angerufen, hat sie unter Anhörung der Betroffenen in der Sache zu entscheiden und diese Entscheidung durch Veröffentlichung transparent zu machen. Diese Entscheidung ist von den Betroffenen anzuerkennen. Die Schlichtungsstelle hat diese Entscheidung
 - 1. den Betroffenen und
@@ -433,22 +432,23 @@ Für Entscheidungen der Schlichtungsstelle ist die einfache Mehrheit erforderlic
 zur Kenntnis zu bringen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40019798","since":"2017-01-01"} -->
+<!-- {"label":"§ 28","id":"LBG40022686","since":"2020-01-01","amended_by":"LGBl. Nr. 53/2020"} -->
 
 **4. Hauptstück**
 **Schlussbestimmungen**
 **§ 28**
 **Verweisungen auf Bundes- und Landesgesetze**
 Die in diesem Gesetz enthaltenen Verweisungen auf Bundes- und Landesgesetze sind in folgender Fassung anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, zuletzt geändert durch das Gesetz BGBl. I Nr. 131/2017
-- 2. Finanzausgleichsgesetz 2017 - FAG 2017, BGBl. I Nr. 116/2016
-- 3. Gesundheits- und Sozialbereich-Beihilfengesetz - GSBG, BGBl. Nr. 746/1996, zuletzt geändert durch das Gesetz BGBl. I Nr. 17/2017
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019
+- 2. Finanzausgleichsgesetz 2017 - FAG 2017, BGBl. I Nr. 116/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019
+- 3. Gesundheits- und Sozialbereich-Beihilfengesetz - GSBG, BGBl. Nr. 746/1996, in der Fassung des Bundesgesetzes BGBl. I Nr. 104 /2019
 - 4. Burgenländisches Krankenanstaltengesetz 2000 - Bgld. KAG 2000, LGBl. Nr. 52/2000, in der geltenden Fassung.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40019799","since":"2017-01-01"} -->
+<!-- {"label":"§ 29","id":"LBG40022687","since":"2020-01-01","amended_by":"LGBl. Nr. 53/2020"} -->
 
 **§ 29**
 **Übergangsbestimmung, Inkrafttreten, Außerkrafttreten**
-(1) Ein aufgrund des Burgenländischen Gesundheitswesengesetzes 2013 bestelltes Mitglied der Organe des BURGEF bleibt so lange Mitglied der aufgrund dieses Gesetzes eingerichteten Organe, bis für dieses ein anderes Mitglied bestellt wird. Dies gilt ebenso für Ersatzmitglieder, Koordinatorinnen oder Koordinatoren sowie für die oder den Vorsitzenden des Ausschusses der Gesundheitsplattform.
+(1) Ein aufgrund des Burgenländischen Gesundheitswesengesetzes 2017 in der Fassung des Gesetzes LGBL. Nr. 6/2018 bestelltes Mitglied der Organe des BURGEF bleibt so lange Mitglied der aufgrund dieses Gesetzes eingerichteten Organe, bis für dieses ein anderes Mitglied bestellt wird. Dies gilt ebenso für Ersatzmitglieder, Koordinatorinnen oder Koordinatoren sowie für die oder den Vorsitzenden des Ausschusses der Gesundheitsplattform.
 (2) Dieses Gesetz tritt mit 1. Jänner 2017 in Kraft. Gleichzeitig tritt das Burgenländische Gesundheitswesengesetz 2013, LGBl. Nr. 73/2013, außer Kraft.
+(3) § 9 Abs. 1 Z 7, § 9 Abs. 2, § 12 Abs. 4, § 13 Abs. 4 und 5, § 16 Abs. 1 Z 5 und der Entfall der Z 6, § 27 Abs. 2 Z 4, § 28 Z 1 bis 3 und § 29 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 53/2020 treten mit 1. Jänner 2020 in Kraft.
