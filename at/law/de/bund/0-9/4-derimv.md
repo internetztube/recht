@@ -13,18 +13,19 @@ language_status: "official"
 # 4. Derivate-Risikoberechnungs- und Meldeverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40174821","since":"2015-09-22","amended_by":"BGBl. II Nr. 267/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40219357","since":"2020-01-01","amended_by":"BGBl. II Nr. 351/2019"} -->
 
 **1. Hauptstück**
 **Derivate-Meldungen**
 **Meldepflicht**
-§ 1. Die Verwaltungsgesellschaften haben der Finanzmarktaufsichtsbehörde (FMA) nach den Vorschriften dieser Verordnung quartalsweise in standardisierter elektronisch lesbarer Form Meldungen mit den Stichtagen 31. März, 30. Juni, 30. September und 31. Dezember zu erstatten; diese sind der FMA innerhalb eines Monats zu übermitteln.
+§ 1. (1) Die Verwaltungsgesellschaften haben der Finanzmarktaufsichtsbehörde (FMA) nach den Vorschriften dieser Verordnung quartalsweise in standardisierter elektronisch lesbarer Form Meldungen mit den Stichtagen 31. März, 30. Juni, 30. September und 31. Dezember zu erstatten; diese sind der FMA innerhalb eines Monats zu übermitteln.
+(2) Wird ein Organismus zur gemeinsamen Veranlagung in Wertpapieren gemäß § 2 Abs. 1 InvFG 2011 (OGAW) innerhalb einer Berichtsperiode aufgelöst, gilt er als ein von der Verwaltungsgesellschaft in dieser Berichtsperiode verwalteter OGAW gemäß § 2. Als Daten zu dem für die Berichtsperiode relevanten Stichtag gemäß Abs. 1 gelten seine Daten zum Zeitpunkt der Auflösung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40131280","since":"2011-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40219358","since":"2020-01-01","amended_by":"BGBl. II Nr. 351/2019"} -->
 
 **Meldeinhalt**
-§ 2. Die Meldungen haben für jeden von der Verwaltungsgesellschaft verwalteten Organismus zur gemeinsamen Veranlagung in Wertpapieren (OGAW, § 2 Abs. 1 InvFG 2011) Angaben betreffend das Gesamtrisiko als Prozentsatz des jeweiligen Nettovermögens unter Anführung des Fondsnamens und der International Securities Identification Number (ISIN) in der Form einer Gesamtaufstellung der Verwaltungsgesellschaft zu enthalten. Es ist insbesondere der höchste Prozentsatz der abgelaufenen Periode zu melden.
+§ 2. Die Meldungen haben für jeden von der Verwaltungsgesellschaft verwalteten OGAW Angaben betreffend das Gesamtrisiko als Prozentsatz des jeweiligen Nettovermögens unter Anführung des Fondsnamens und der International Securities Identification Number (ISIN) in der Form einer Gesamtaufstellung der Verwaltungsgesellschaft zu enthalten. Es ist insbesondere der höchste Prozentsatz der abgelaufenen Periode zu melden.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40186643","since":"2016-10-01","amended_by":"BGBl. II Nr. 242/2016"} -->
