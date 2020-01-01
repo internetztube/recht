@@ -145,11 +145,11 @@ des Verbandsvorstandes für den durch ihre Stellung erforderlichen Mehraufwand, 
 (3) Die Bestellung des Verbandsobmannes und des Verbandsobmannstellvertreters sowie jede Änderung sind öffentlich kundzumachen. § 21 Abs. 1 ist sinngemäß anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40009300","since":"2009-06-11","amended_by":"LGBl. Nr. 43/2009"} -->
+<!-- {"label":"§ 11","id":"LBG40021582","since":"2020-01-01","amended_by":"LGBl. Nr. 72/2019"} -->
 
 **§ 11**
 **Geschäftsführung**
-Soweit durch dieses Gesetz nicht anderes bestimmt wird, ist die Geschäftsführung der Verbandsorgane unter sinngemäßer Anwendung der Bestimmungen der §§ 36 bis 43, § 45 Abs. 1 bis 5, § 45 Abs. 6 erster Satz und § 49 der Burgenländischen Gemeindeordnung 2003, LGBl. Nr. 55, in der jeweils geltenden Fassung, vorzunehmen; hiebei tritt an die Stelle des Gemeinderates die Verbandsversammlung, an die Stelle des Gemeindevorstandes der Verbandsvorstand und an die Stelle des Bürgermeisters der Verbandsobmann. Für die von der Verbandsversammlung bzw. vom Verbandsvorstand zu fassenden Beschlüsse können in der Satzung strengere Erfordernisse festgelegt werden.
+Soweit durch dieses Gesetz nicht anderes bestimmt wird, ist die Geschäftsführung der Verbandsorgane unter sinngemäßer Anwendung der Bestimmungen der §§ 36 bis 43, § 45 Abs. 1 bis 5, § 45 Abs. 6 erster Satz und § 49 der Burgenländischen Gemeindeordnung 2003, LGBl. Nr. 55/2003, in der jeweils geltenden Fassung, vorzunehmen; hiebei tritt an die Stelle des Gemeinderates die Verbandsversammlung, an die Stelle des Gemeindevorstandes der Verbandsvorstand und an die Stelle des Bürgermeisters der Verbandsobmann. Für die von der Verbandsversammlung bzw. vom Verbandsvorstand zu fassenden Beschlüsse können in der Satzung strengere Erfordernisse festgelegt werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12003158","since":"1986-12-31"} -->
@@ -256,11 +256,12 @@ zu erfolgen.
 Wer durch einen Bescheid des Verbandsvorstandes in seinen Rechten verletzt zu sein behauptet, kann innerhalb von vier Wochen nach Zustellung des Bescheides dagegen Beschwerde erheben. Die Beschwerde ist beim Gemeindeverband einzubringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40009303","since":"2009-06-11","amended_by":"LGBl. Nr. 43/2009"} -->
+<!-- {"label":"§ 23","id":"LBG40021583","since":"2020-01-01","amended_by":"LGBl. Nr. 72/2019"} -->
 
 **§ 23**
 **Haushaltsführung**
-Soweit durch dieses Gesetz nicht anderes bestimmt wird, gelten für die Haushaltsführung des Gemeindeverbandes die Bestimmungen des 4. Hauptstücks der Burgenländischen Gemeindeordnung 2003, LGBl. Nr. 55, in der jeweils geltenden Fassung, sinngemäß.
+(1) Soweit durch dieses Gesetz nichts Anderes bestimmt wird, gelten für die Haushaltsführung des Gemeindeverbandes die Bestimmungen des 4. Hauptstücks der Burgenländischen Gemeindeordnung 2003 - Bgld. GemO 2003, LGBl. Nr. 55/2003, in der jeweils geltenden Fassung, sinngemäß.
+(2) Gemeindeverbänden mit einem Budgetvolumen bis zum Schwellenwert des § 189 Abs. 1 Z 3 Unternehmensgesetzbuch - UGB, dRGBl. S 219/1897, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, steht es frei, alternativ eine Finanzierungsrechnung samt damit verbundener Unterlagen vorzulegen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"LBG40009304","since":"2009-06-11","amended_by":"LGBl. Nr. 43/2009"} -->
@@ -327,7 +328,7 @@ Die Organe des Standesamtsverbandes und des Staatsbürgerschaftsverbandes sind
 Die Differenz zwischen den Einnahmen und Ausgaben des Verbandes ist auf die verbandsangehörigen Gemeinden nach dem Verhältnis der bei der jeweils letzten Volkszählung ermittelten Einwohnerzahl dieser Gemeinden aufzuteilen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40015424","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 31","id":"LBG40021584","since":"2020-01-01","amended_by":"LGBl. Nr. 72/2019"} -->
 
 **7. Abschnitt**
 **Übergangsbestimmungen und Wirksamkeitsbeginn**
@@ -336,3 +337,4 @@ Die Differenz zwischen den Einnahmen und Ausgaben des Verbandes ist auf die verb
 (2) Dieses Gesetz tritt mit 31. Dezember 1986 in Kraft.
 (3) Der 6. Abschnitt in der Fassung des Gesetzes LGBl. Nr. 43/2009 tritt rückwirkend mit 31. Dezember 1986 in Kraft. Abweichend vom § 28 Abs. 2 und 4 gilt vom 31. Dezember 1986 bis 30. Juni 1997 jener Bürgermeister als zum Obmann des Gemeindeverbandes ´Standesamtsverband Bocksdorf in Stegersbach´ gewählt, der zum Obmann des nach dem Gemeindebedienstetengesetz 1971, LGBl. Nr. 13/1972, in der jeweils geltenden Fassung, gebildeten Gemeindeverbandes dieser Gemeinden gewählt wurde; dies gilt sinngemäß auch für seine Vertretung.
 (4) § 19 Abs. 2 und § 22 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(5) §§ 11 und 23 in der Fassung des Gesetzes LGBl. Nr. 72/2019 treten am 1. Jänner 2020 in Kraft.
