@@ -60,12 +60,12 @@ language_status: "official"
 (2) Die Anerkennung eines ausländischen Funker-Zeugnisses gemäß § 8 Abs. 2 FZG ist nach dem Muster der Anlage 3 auszufertigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12159298","since":"1999-03-24"} -->
+<!-- {"label":"§ 5","id":"NOR40219763","since":"2020-01-01","amended_by":"BGBl. II Nr. 398/2019"} -->
 
 **4. Abschnitt**
 **Funkerprüfungen**
 **Ort und Zeitpunkt**
-§ 5. (1) Die Funkerprüfungskommissionen für den Flugfunkdienst haben ihren Sitz beim jeweiligen Fernmeldebüro. Die Funkerprüfungskommission für den See- und Binnenschiffsfunkdienst hat ihren Sitz beim Fernmeldebüro für Wien, Niederösterreich und Burgenland in Wien. Sie können einen Prüfungsort außerhalb ihres Sitzes bestimmen, wenn sichergestellt ist, daß dort die technischen Einrichtungen für die Prüfung bereitgestellt und mindestens sechs Antragsteller zur Prüfung antreten werden.
+§ 5. (1) Die Funkerprüfungskommissionen haben ihren Sitz beim Fernmeldebüro. Sie können einen Prüfungsort außerhalb ihres Sitzes bestimmen, wenn sichergestellt ist, dass dort die technischen Einrichtungen für die Prüfung bereitgestellt und mindestens sechs Antragsteller zur Prüfung antreten werden.
 (2) Die Prüfungstermine sind nach Maßgabe der Zahl der Antragsteller, mindestens jedoch zweimal im Jahr festzusetzen.
 
 ## § 6
@@ -247,20 +247,24 @@ language_status: "official"
 | 136,925 | Erbringung von Kommunikationsdiensten für die Luftfahrt |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40028344","since":"2002-02-13","amended_by":"BGBl. II Nr. 68/2002"} -->
+<!-- {"label":"Anl. 2","id":"NOR40219764","since":"2020-01-01","amended_by":"BGBl. II Nr. 398/2019"} -->
 
 **Anlage 2**
 **Eingeschränktes Sprechfunkzeugnis für den Binnenflugfunkdienst**
-(Anm.: Anlage 2 ist als PDF dokumentiert.
+(Anm.: Anlage 2 als PDF dokumentiert
 Die Novellierungsanweisung der Novelle BGBl. II Nr. 68/2002 konnte nicht eingearbeitet werden und lautet: „In Anlage 2 wird in den Mustern für das Allgemeine Betriebszeugnis II (LRC) nach dem Ausdruck „Radio Operator’s Certificates Law“ der Satz „He passed an examination which fulfills the requirements laid down in Annex 2 of the CEPT/ERC/REC 31-05.“ und nach dem Wort „erfüllt“ der Satz „Die von ihm abgelegte Funker-Zeugnisprüfung entspricht den in Annex 2 der CEPT/ERC/REC 31-05 festgelegten Erfordernissen.“ eingfügt.
-In Anlage 2 wird in den Mustern für das UKW-Betriebszeugnis I (ROC) und für das Allgemeine Betriebszeugnis I (GOC) nach dem Ausdruck „Radio Operator’s Certificates Law“ der Satz „He passed an examination which fulfills the requirements laid down in CEPT/ERC/DEC (99)01.“ und nach dem Wort „erfüllt“ der Satz „Die von ihm abgelegte Funker-Zeugnisprüfung entspricht den in CEPT/ERC/DEC (99)01 festgelegten Erfordernissen.“ eingefügt.“)
+In Anlage 2 wird in den Mustern für das UKW-Betriebszeugnis I (ROC) und für das Allgemeine Betriebszeugnis I (GOC) nach dem Ausdruck „Radio Operator’s Certificates Law“ der Satz „He passed an examination which fulfills the requirements laid down in CEPT/ERC/DEC (99)01.“ und nach dem Wort „erfüllt“ der Satz „Die von ihm abgelegte Funker-Zeugnisprüfung entspricht den in CEPT/ERC/DEC (99)01 festgelegten Erfordernissen.“ eingefügt.“
+Die Novellierungsanweisung der Novelle BGBl. II Nr. 398/2019 konnte nicht eingearbeitet werden und lautet:
+3. In Anlage 2 werden die Wortfolgen „Fernmeldebüro für“ und „Fernmeldebüro für Wien, Niederösterreich und Burgenland“ durch das Wort „Fernmeldebüro“ ersetzt.)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12159311","since":"1999-03-24"} -->
+<!-- {"label":"Anl. 3","id":"NOR40219765","since":"2020-01-01","amended_by":"BGBl. II Nr. 398/2019"} -->
 
 **Anlage 3**
 **Anerkennung eines Funker-Zeugnisses**
-(Anm.: Anlage 3 ist als PDF dokumentiert.)
+(Anm.: Anlage 3 als PDF dokumentiert
+Die Novellierungsanweisung der Novelle BGBl. II Nr. 398/2019 konnte nicht eingearbeitet werden und lautet:
+4. In Anlage 3 wird die Wortfolge „Bundesministerium für Wissenschaft und Verkehr als oberste Fernmeldebehörde“ durch die Wortfolge „Bundesminister für Verkehr, Innovation und Technologie“ ersetzt.)
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40028345","since":"2002-02-13","amended_by":"BGBl. II Nr. 68/2002"} -->
