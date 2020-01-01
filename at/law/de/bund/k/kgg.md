@@ -137,7 +137,7 @@ der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 ASVG für den Kalendermona
 (Anm.: Abs. 7 und 8 aufgehoben durch BGBl. I Nr. 142/2000).
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40022393","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40215044","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Ruhen des Karenzgeldes**
 § 9. (1) Der Anspruch auf Karenzgeld ruht während
@@ -151,7 +151,7 @@ ASVG;
 - 7. des Bezuges von Kinderbetreuungsgeld.
 (2) Abs. 1 Z 6 findet keine Anwendung
 - 1. auf österreichische Staatsbürger(innen), die im Ausland beschäftigt und nach dem AlVG arbeitslosenversichert waren, sofern sie sich während des Karenzgeldbezuges im Ausland aufhalten;
-- 2. soweit die Gebietskrankenkasse auf Antrag des Leistungsbeziehers das Ruhen aus berücksichtigungswürdigen Gründen, wie insbesondere aus gesundheitlichen, familiären oder partnerschaftlichen Gründen, nachsieht.
+- 2. soweit die Österreichische Gesundheitskasse auf Antrag des Leistungsbeziehers das Ruhen aus berücksichtigungswürdigen Gründen, wie insbesondere aus gesundheitlichen, familiären oder partnerschaftlichen Gründen, nachsieht.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40044007","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -282,10 +282,10 @@ ASVG;
 (2) Der im § 2 Abs. 2 Z 2 lit. a genannte Betrag ist mit Wirkung ab 1. Jänner des Jahres 2003 und jedes darauffolgenden Jahres mit der Aufwertungszahl (§ 108a ASVG) des jeweiligen Kalenderjahres zu vervielfachen und kaufmännisch auf einen vollen Eurobetrag zu runden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12115819","since":"1998-01-01","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"§ 26","id":"NOR40215045","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Datenübermittlung**
-§ 26. Die Gebietskrankenkassen und die für die Gewährung des Zuschusses zur Teilzeitbeihilfe nach dem BSVG oder nach dem GSVG zuständigen Träger der Krankenversicherung haben den Finanzämtern die Daten, die für die Finanzämter zur Wahrnehmung der ihnen durch dieses Gesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung mitzuteilen.
+§ 26. Die Österreichische Gesundheitskasse und die für die Gewährung des Zuschusses zur Teilzeitbeihilfe nach dem BSVG oder nach dem GSVG zuständigen Träger der Krankenversicherung haben den Finanzämtern die Daten, die für die Finanzämter zur Wahrnehmung der ihnen durch dieses Gesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung mitzuteilen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12113756","since":"1998-01-01"} -->
@@ -302,15 +302,15 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (5) Die Abs. 1 bis 4 gelten nicht für den Bund, die Länder, die Gemeindeverbände und die Gemeinden, die von diesen Körperschaften verwalteten Betriebe, Unternehmungen, Anstalten, Stiftungen oder Fonds und für Körperschaften des öffentlichen Rechts.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40114696","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 34","id":"NOR40215046","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Abschnitt 7**
 **Verfahren**
 **Zuständigkeit**
-§ 34. (1) In Angelegenheiten des Karenzgeldes, der Teilzeitbeihilfe für unselbständig erwerbstätige Mütter und des Zuschusses zu diesen Leistungen sind die Gebietskrankenkassen (§ 26 Abs. 1 Z 1 ASVG) zuständig. Die örtliche Zuständigkeit richtet sich nach dem Wohnsitz, mangels eines solchen nach dem gewöhnlichen Aufenthaltsort oder nach dem letzten Beschäftigungsort der Antragstellerin (des Antragstellers). In den Fällen des § 9 Abs. 2 Z 1 ist die Wiener Gebietskrankenkasse zuständig. Änderungen in der örtlichen Zuständigkeit werden mit dem dem Tag der Meldung der Wohnsitzänderung folgenden Monatsersten wirksam.
+§ 34. (1) In Angelegenheiten des Karenzgeldes, der Teilzeitbeihilfe für unselbständig erwerbstätige Mütter und des Zuschusses zu diesen Leistungen ist die Österreichische Gesundheitskasse (§ 26 Abs. 1 Z 1 ASVG) zuständig. Die örtliche Zuständigkeit richtet sich nach dem Wohnsitz, mangels eines solchen nach dem gewöhnlichen Aufenthaltsort oder nach dem letzten Beschäftigungsort der Antragstellerin (des Antragstellers). In den Fällen des § 9 Abs. 2 Z 1 ist die Österreichische Gesundheitskasse zuständig. Änderungen in der örtlichen Zuständigkeit werden mit dem dem Tag der Meldung der Wohnsitzänderung folgenden Monatsersten wirksam.
 (2) Für den Anspruch auf Zuschuß zur Teilzeitbeihilfe nach dem BSVG oder nach dem GSVG ist der für die Gewährung dieser Teilzeitbeihilfe zuständige Träger der Krankenversicherung zuständig.
-(3) In Angelegenheiten der Wiedereinstellungsbeihilfe ist die gemäß den §§ 26 und 30 ASVG zuständige Gebietskrankenkasse zuständig.
-(4) Die Gebietskrankenkassen haben die in den Absätzen 1 und 3 genannten Angelegenheiten im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zu vollziehen.
+(3) In Angelegenheiten der Wiedereinstellungsbeihilfe ist die gemäß den §§ 26 und 30 ASVG Österreichische Gesundheitskasse zuständig.
+(4) Die Österreichische Gesundheitskasse hat die in den Absätzen 1 und 3 genannten Angelegenheiten im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zu vollziehen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12113758","since":"1997-07-01"} -->
@@ -329,13 +329,13 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (2) Wird der Anspruch nicht oder nicht im begehrten Ausmaß anerkannt, so ist darüber dem Antragsteller ein Bescheid auszufolgen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12113760","since":"1997-07-01"} -->
+<!-- {"label":"§ 37","id":"NOR40215047","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Abschnitt 8**
 **Allgemeine Bestimmungen**
 **Mitteilungspflichten**
 § 37. (1) Wer Leistungen nach diesem Bundesgesetz bezieht, ist verpflichtet, die Aufnahme einer Tätigkeit gemäß § 2 Abs. 2 Z 1, 2, 4 und 5 unverzüglich anzuzeigen. Darüber hinaus hat der Leistungsbezieher jede andere für das Fortbestehen und das Ausmaß des Anspruches bedeutsame Änderung, insbesondere jede Änderung der wirtschaftlichen Verhältnisse und des Wohnsitzes, ohne Verzug, spätestens jedoch eine Woche nach dem Eintritt des Ereignisses, anzuzeigen.
-(2) Die Krankenversicherungsträger haben im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger dem Bundesminister für Arbeit, Gesundheit und Soziales und dem Arbeitsmarktservice statistische Daten über die Anträge und Leistungen nach diesem Bundesgesetz zur Verfügung zu stellen.
+(2) Die Krankenversicherungsträger haben im Wege des Dachverbandes der Sozialversicherungsträger dem Bundesminister für Arbeit, Gesundheit und Soziales und dem Arbeitsmarktservice statistische Daten über die Anträge und Leistungen nach diesem Bundesgesetz zur Verfügung zu stellen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12113761","since":"1997-07-01"} -->
@@ -345,10 +345,10 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (2) Wenn sich die Zuerkennung oder die Bemessung einer Leistung nach diesem Bundesgesetz nachträglich als gesetzlich nicht begründet herausstellt, ist mit Bescheid die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40044013","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 39","id":"NOR40215048","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Rückforderung**
-§ 39. § 31 KBGG ist mit der Maßgabe anzuwenden, dass an die Stelle des Kinderbetreuungsgeldes das Karenzgeld oder die Teilzeitbeihilfe und an die Stelle der Niederösterreichischen Gebietskrankenkasse die jeweils zuständige Gebietskrankenkasse tritt.
+§ 39. § 31 KBGG ist mit der Maßgabe anzuwenden, dass an die Stelle des Kinderbetreuungsgeldes das Karenzgeld oder die Teilzeitbeihilfe und an die Stelle der Österreichischen Gesundheitskasse die Österreichische Gesundheitskasse tritt.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40022405","since":"2001-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
@@ -389,14 +389,14 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (7) Wenn der Leistungsbezieher oder dessen Angehöriger (Lebensgefährte) keine Nachweise nach § 40 Abs. 5 und § 41 Abs. 2 vorlegt bzw. keine Erklärung nach § 40 Abs. 6 und § 41 Abs. 2 abgibt, so ist für den Leistungsbezieher kein geringfügiges Einkommen anzunehmen bzw. kein Anspruch des Leistungsbeziehers auf Zuschlag gegeben.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12116476","since":"2000-01-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+<!-- {"label":"§ 43","id":"NOR40215049","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Abschnitt 9**
 **Krankenversicherung**
 **Krankenversicherung der Leistungsbezieher**
 § 43. (1) Die Bezieher von Karenzgeld und Teilzeitbeihilfe nach diesem Bundesgesetz sind in der Krankenversicherung nach dem ASVG teilversichert, wobei die Bestimmungen des ASVG über die Krankenversicherung Pflichtversicherter anzuwenden sind, soweit sich aus den folgenden Bestimmungen nicht anderes ergibt.
-(2) Bezieher, die den Bezug von Karenzgeld oder Teilzeitbeihilfe nach Vollendung des ersten oder während des zweiten Lebensjahres des Kindes beendet (unterbrochen) haben, sind darüber hinaus für insgesamt längstens sechs Monate für jene Zeiträume, in denen keine Pflichtversicherung in der gesetzlichen Krankenversicherung vorliegt, gemäß Abs. 1 teilversichert, wenn sie dies für Zeiträume bis zur Vollendung des zweiten Lebensjahres des Kindes binnen neun Monaten nach Ende des Bezuges und für spätere Zeiträume eines Karenzurlaubes aus Anlaß der Mutter- oder Elternschaft binnen drei Monaten nach Ende des jeweiligen Karenzurlaubes bei der zuständigen Gebietskrankenkasse (§ 34 Abs. 1) beantragen. § 11 Abs. 3 lit. a und § 53 Abs. 3 lit. c ASVG sind in einem solchen Fall nicht anzuwenden. Einer Pflichtversicherung in der gesetzlichen Krankenversicherung steht eine Erwerbstätigkeit im Ausland gleich, die, würde sie im Inland ausgeübt werden, eine Pflichtversicherung in der gesetzlichen Krankenversicherung begründet.
-(3) Für Bedienstete des Bundes gemäß § 1 Abs. 1 Z 17 B-KUVG gilt abweichend von Abs. 1, daß diese in der Krankenversicherung nach dem B-KUVG teilversichert sind; auf diese Teilversicherung sind die Bestimmungen des B-KUVG anzuwenden, soweit sich aus den folgenden Bestimmungen nicht anderes ergibt. Abs. 2 ist für diesen Personenkreis mit der Maßgabe anzuwenden, daß der Antrag bei der Versicherungsanstalt öffentlich Bediensteter zu stellen ist. Die Gebietskrankenkassen haben die für die Teilversicherten nach dem B-KUVG einbehaltenen Krankenversicherungsbeiträge an die Versicherungsanstalt öffentlich Bediensteter abzuführen.
+(2) Bezieher, die den Bezug von Karenzgeld oder Teilzeitbeihilfe nach Vollendung des ersten oder während des zweiten Lebensjahres des Kindes beendet (unterbrochen) haben, sind darüber hinaus für insgesamt längstens sechs Monate für jene Zeiträume, in denen keine Pflichtversicherung in der gesetzlichen Krankenversicherung vorliegt, gemäß Abs. 1 teilversichert, wenn sie dies für Zeiträume bis zur Vollendung des zweiten Lebensjahres des Kindes binnen neun Monaten nach Ende des Bezuges und für spätere Zeiträume eines Karenzurlaubes aus Anlaß der Mutter- oder Elternschaft binnen drei Monaten nach Ende des jeweiligen Karenzurlaubes bei der Österreichischen Gesundheitskasse (§ 34 Abs. 1) beantragen. § 11 Abs. 3 lit. a und § 53 Abs. 3 lit. c ASVG sind in einem solchen Fall nicht anzuwenden. Einer Pflichtversicherung in der gesetzlichen Krankenversicherung steht eine Erwerbstätigkeit im Ausland gleich, die, würde sie im Inland ausgeübt werden, eine Pflichtversicherung in der gesetzlichen Krankenversicherung begründet.
+(3) Für Bedienstete des Bundes gemäß § 1 Abs. 1 Z 17 B-KUVG gilt abweichend von Abs. 1, daß diese in der Krankenversicherung nach dem B-KUVG teilversichert sind; auf diese Teilversicherung sind die Bestimmungen des B-KUVG anzuwenden, soweit sich aus den folgenden Bestimmungen nicht anderes ergibt. Abs. 2 ist für diesen Personenkreis mit der Maßgabe anzuwenden, daß der Antrag bei der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau zu stellen ist. Die Österreichische Gesundheitskasse hat die für die Teilversicherten nach dem B-KUVG einbehaltenen Krankenversicherungsbeiträge an die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau abzuführen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12113767","since":"1997-07-01"} -->
@@ -438,24 +438,24 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (3) Ist der Bezugsberechtigte trunk- oder rauschgiftsüchtig, so kann die Leistung verläßlichen Familienangehörigen oder der Aufenthaltsgemeinde zur Verwendung für den Bezugsberechtigten ausgezahlt werden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40022407","since":"2001-09-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 49","id":"NOR40215050","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Abschnitt 11**
 **Finanzierung**
 **Deckung des Aufwandes bei Änderungen**
-§ 49. Der Ausgleichsfonds für Familienbeihilfen hat der Niederösterreichischen Gebietskrankenkasse den nachgewiesenen, für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes im Falle von Gesetzesänderungen unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit erforderlichen einmaligen Aufwand zu ersetzen. Die Höhe des zustehenden Ersatzes der einmaligen Aufwendungen und die Fälligkeit ist jeweils vom Bundesminister für soziale Sicherheit und Generationen auf der Grundlage der von der Niederösterreichischen Gebietskrankenkasse vorzulegenden Nachweise zu ermitteln und durch Verordnung festzusetzen.
+§ 49. Der Ausgleichsfonds für Familienbeihilfen hat der Österreichischen Gesundheitskasse den nachgewiesenen, für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes im Falle von Gesetzesänderungen unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit erforderlichen einmaligen Aufwand zu ersetzen. Die Höhe des zustehenden Ersatzes der einmaligen Aufwendungen und die Fälligkeit ist jeweils vom Bundesminister für soziale Sicherheit und Generationen auf der Grundlage der von der Österreichischen Gesundheitskasse vorzulegenden Nachweise zu ermitteln und durch Verordnung festzusetzen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40022408","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 50","id":"NOR40215051","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Deckung des laufenden Aufwandes**
-§ 50. Der Ausgleichsfonds für Familienbeihilfen hat der Niederösterreichischen Gebietskrankenkasse die nach den Rechnungsvorschriften für die Sozialversicherungsträger nachgewiesenen Aufwendungen der Gebietskrankenkassen für die Leistungen, die Beiträge zur Krankenversicherung, die Verfahrenskosten, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen nach diesem Bundesgesetz zu ersetzen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und in der Höhe der festgesetzten Pauschalbeträge ersetzt werden. Der Bundesminister für soziale Sicherheit und Generationen hat die Pauschalbeträge nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Bis zur Festsetzung neuer Pauschalbeträge gelten weiterhin die durch die KGG-Pauschalbeträgeverordnung, BGBl. II Nr. 197/1997, und die KGG-Pauschalbetragsverordnung-WEB, BGBl. II Nr. 45/1998, festgesetzten Pauschalbeträge. Die Pauschalbeträge sind neu festzusetzen, wenn die anteiligen Verwaltungsaufwendungen, insbesondere auf Grund von Gesetzesänderungen, um mehr als 5 vH zu- oder abnehmen. Mit Wirkung ab 1. Jänner jeden Jahres sind die Pauschalbeträge mit der Aufwertungszahl des jeweiligen Kalenderjahres (§ 108a ASVG) zu vervielfachen. Die vervielfachten Beträge sind kaufmännisch auf einen Cent zu runden.
+§ 50. Der Ausgleichsfonds für Familienbeihilfen hat der Österreichischen Gesundheitskasse die nach den Rechnungsvorschriften für die Sozialversicherungsträger nachgewiesenen Aufwendungen der Österreichischen Gesundheitskasse für die Leistungen, die Beiträge zur Krankenversicherung, die Verfahrenskosten, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen nach diesem Bundesgesetz zu ersetzen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und in der Höhe der festgesetzten Pauschalbeträge ersetzt werden. Der Bundesminister für soziale Sicherheit und Generationen hat die Pauschalbeträge nach Anhörung des Dachverbandes der Sozialversicherungsträger im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Bis zur Festsetzung neuer Pauschalbeträge gelten weiterhin die durch die KGG-Pauschalbeträgeverordnung, BGBl. II Nr. 197/1997, und die KGG-Pauschalbetragsverordnung-WEB, BGBl. II Nr. 45/1998, festgesetzten Pauschalbeträge. Die Pauschalbeträge sind neu festzusetzen, wenn die anteiligen Verwaltungsaufwendungen, insbesondere auf Grund von Gesetzesänderungen, um mehr als 5 vH zu- oder abnehmen. Mit Wirkung ab 1. Jänner jeden Jahres sind die Pauschalbeträge mit der Aufwertungszahl des jeweiligen Kalenderjahres (§ 108a ASVG) zu vervielfachen. Die vervielfachten Beträge sind kaufmännisch auf einen Cent zu runden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40022409","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 51","id":"NOR40215052","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Vorauszahlung des Leistungsaufwandes**
-§ 51. Der Ausgleichsfonds für Familienbeihilfen hat der Niederösterreichischen Gebietskrankenkasse die Aufwendungen der Gebietskrankenkassen für die Leistungen und die Beiträge zur Krankenversicherung monatlich auf der Grundlage der entsprechenden Aufwendungen im vorletzten Monat zu bevorschussen. Die Endabrechnung ist jährlich im Nachhinein vorzunehmen.
+§ 51. Der Ausgleichsfonds für Familienbeihilfen hat der Österreichischen Gesundheitskasse die Aufwendungen der Österreichischen Gesundheitskasse für die Leistungen und die Beiträge zur Krankenversicherung monatlich auf der Grundlage der entsprechenden Aufwendungen im vorletzten Monat zu bevorschussen. Die Endabrechnung ist jährlich im Nachhinein vorzunehmen.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12113775","since":"1997-07-01"} -->
