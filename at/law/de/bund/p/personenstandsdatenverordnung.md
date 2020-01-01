@@ -13,10 +13,10 @@ language_status: "official"
 # Personenstandsdatenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40053192","since":"2004-09-12"} -->
+<!-- {"label":"§ 1","id":"NOR40219726","since":"2020-01-01","amended_by":"BGBl. II Nr. 405/2019"} -->
 
 **Gegenstand**
-§ 1. Diese Verordnung regelt den Umfang und die Art der von den Personenstandsbehörden an die Gebietskrankenkassen nach § 360 Abs. 5 ASVG zu übermittelnden Daten sowie deren Verwendung bei den Versicherungsträgern.
+§ 1. Diese Verordnung regelt den Umfang und die Art der von den Personenstandsbehörden an die Österreichische Gesundheitskasse nach § 360 Abs. 5 ASVG zu übermittelnden Daten sowie deren Verwendung bei den Versicherungsträgern.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40053193","since":"2004-09-12"} -->
@@ -30,10 +30,10 @@ language_status: "official"
 (4) Akademische Grade zählen zum Namen im Sinne dieser Verordnung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40053194","since":"2004-09-12"} -->
+<!-- {"label":"§ 3","id":"NOR40219727","since":"2020-01-01","amended_by":"BGBl. II Nr. 405/2019"} -->
 
 **Geburt, Anerkennung der Vaterschaft, Änderung der Abstammung durch gerichtliche Entscheidung (Unehelicherklärung), Legitimation, Annahme an Kindes Statt, Inkognitoadoption**
-§ 3. (1) Die Personenstandsbehörde, die das Geburtenbuch führt, hat der Gebietskrankenkasse mitzuteilen
+§ 3. (1) Die Personenstandsbehörde, die das Geburtenbuch führt, hat der Österreichischen Gesundheitskasse mitzuteilen
 - 1. jede Geburt durch Angabe folgender Daten:
   - a) Familiennamen und Vornamen des Kindes,
   - b) Tag und Ort der Geburt,
@@ -90,13 +90,13 @@ language_status: "official"
   - i) bei verheirateten Annehmenden: Eheschließungsdaten,
   - j) Wohnanschrift des/der Annehmenden,
   - k) Vermerk, dass es sich um eine Inkognitoadoption handelt und die Daten der früheren Eltern des/der Angenommenen nur nach Maßgabe des Abs. 2 verwendet werden dürfen.
-(2) Getrennt von der Mitteilung nach Abs. 1 Z 5 sind auf jeweilige konkrete Anfrage des zuständigen Krankenversicherungsträgers im Einzelfall zur tatsächlichen (physischen) Lösung bestehender Verbindungen zu den leiblichen Eltern (Angehörigeneigenschaft, Hinterbliebenenanwartschaften) Daten der früheren Eltern des/der Angenommenen unter Hinweis auf strengste Geheimhaltungspflicht und nur unter besonderen Sicherheitsvorkehrungen zu übermitteln. Diese Daten dürfen nur zur sofortigen Lösung der genannten Verbindungen verwendet werden und sind sofort danach tatsächlich (physisch) zu vernichten. Das Anbringen eines bloßen technischen Löschungsvermerkes (logische Löschung) reicht in aktuellen Daten dafür nicht aus.
+(2) Getrennt von der Mitteilung nach Abs. 1 Z 5 sind auf jeweilige konkrete Anfrage der Österreichischen Gesundheitskasse im Einzelfall zur tatsächlichen (physischen) Lösung bestehender Verbindungen zu den leiblichen Eltern (Angehörigeneigenschaft, Hinterbliebenenanwartschaften) Daten der früheren Eltern des/der Angenommenen unter Hinweis auf strengste Geheimhaltungspflicht und nur unter besonderen Sicherheitsvorkehrungen zu übermitteln. Diese Daten dürfen nur zur sofortigen Lösung der genannten Verbindungen verwendet werden und sind sofort danach tatsächlich (physisch) zu vernichten. Das Anbringen eines bloßen technischen Löschungsvermerkes (logische Löschung) reicht in aktuellen Daten dafür nicht aus.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40053195","since":"2004-09-12"} -->
+<!-- {"label":"§ 4","id":"NOR40219728","since":"2020-01-01","amended_by":"BGBl. II Nr. 405/2019"} -->
 
 **Behördliche Namensänderung bzw. namensrechtliche Wirkungen bei Adoption oder Legitimation**
-§ 4. Die Personenstandsbehörde, die das Geburten- oder das Ehebuch führt, hat der Gebietskrankenkasse jede behördliche Namensänderung bzw. alle namensrechtlichen Wirkungen bei Adoption oder Legitimation durch Angabe folgender Daten mitzuteilen:
+§ 4. Die Personenstandsbehörde, die das Geburten- oder das Ehebuch führt, hat der Österreichischen Gesundheitskasse jede behördliche Namensänderung bzw. alle namensrechtlichen Wirkungen bei Adoption oder Legitimation durch Angabe folgender Daten mitzuteilen:
 - 1. Familiennamen und Vornamen bzw. andere Namen (zum Beispiel middle name, Vatersname, Namenszusätze) vor der Namensänderung,
 - 2. Familiennamen und Vornamen nach der Namensänderung,
 - 3. Datum der Wirksamkeit der Namensänderung,
@@ -104,10 +104,10 @@ language_status: "official"
 - 5. Wohnanschrift der von der Namensänderung betroffenen Person.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40053196","since":"2004-09-12"} -->
+<!-- {"label":"§ 5","id":"NOR40219729","since":"2020-01-01","amended_by":"BGBl. II Nr. 405/2019"} -->
 
 **Eheschließung, Auflösung der Ehe (Tod, Scheidung, Aufhebung oder Nichtigerklärung), Wiederannahme eines früheren Familiennamens**
-§ 5. Die Personenstandsbehörde, die das Ehebuch führt, hat der Gebietskrankenkasse mitzuteilen:
+§ 5. Die Personenstandsbehörde, die das Ehebuch führt, hat der Österreichischen Gesundheitskasse mitzuteilen:
 - 1. jede Eheschließung durch Angabe folgender Daten:
   - a) Tag und Ort der Eheschließung,
   - b) frühere Namen des Mannes,
@@ -134,10 +134,10 @@ language_status: "official"
   - f) Wohnanschrift des/der Erklärenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40053197","since":"2004-09-12"} -->
+<!-- {"label":"§ 6","id":"NOR40219730","since":"2020-01-01","amended_by":"BGBl. II Nr. 405/2019"} -->
 
 **Todesfall**
-§ 6. Die Personenstandsbehörde, die das Sterbebuch führt, hat der Gebietskrankenkasse jeden Todesfall durch Angabe folgender Daten unverzüglich mitzuteilen:
+§ 6. Die Personenstandsbehörde, die das Sterbebuch führt, hat der Österreichischen Gesundheitskasse jeden Todesfall durch Angabe folgender Daten unverzüglich mitzuteilen:
 - 1. Tag und Ort des Todes,
 - 2. Familiennamen, Vornamen und frühere Namen des/der Verstorbenen,
 - 3. Geschlecht des/der Verstorbenen,
@@ -149,20 +149,20 @@ language_status: "official"
 - 9. bei Verstorbenen, die verheiratet waren: Eheschließungsdaten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40053198","since":"2004-09-12"} -->
+<!-- {"label":"§ 7","id":"NOR40219731","since":"2020-01-01","amended_by":"BGBl. II Nr. 405/2019"} -->
 
 **Art der Datenübermittlung**
-§ 7. (1) Die Datenübermittlung hat in automationsunterstützter Form über die vom Hauptverband der österreichischen Sozialversicherungsträger (im Folgenden kurz Hauptverband) angebotenen Datenübermittlungszugänge (Abs. 2) zu erfolgen. Mitteilungen auf anderen Wegen, insbesondere auf Papier, sind nur dann zulässig, wenn und solange kein automationsunterstützter Weg der Datenübermittlung zur Verfügung steht; solche Mitteilungen sind direkt an die Gebietskrankenkasse zu richten, in deren Zuständigkeitsbereich die Personenstandsbehörde ihren Sitz hat.
-(2) Der Hauptverband hat im Rahmen seiner Zuständigkeit nach § 31 Abs. 4 Z 6 ASVG für die automationsunterstützte Datenübermittlung nach Abs. 1 einheitliche EDV-Formulare, Datensätze und Übermittlungswege vorzusehen. Die Automationsunterstützung ist so zu gestalten, dass sie im Regelfall eine vollständige Verarbeitung der Meldungen durch die Personenstandsbehörden und die Sozialversicherungsträger (den Hauptverband) ermöglicht. Der Hauptverband hat den Personenstandsbehörden die zur Gewährleistung einer sicheren und nachvollziehbaren Datenübermittlung getroffenen Regelungen (zum Beispiel Datensatzbeschreibung, Schnittstellen) im Weg des Internet zur Verfügung zu stellen. Formulare auf Papier sind nicht zur Verfügung zu stellen.
+§ 7. (1) Die Datenübermittlung hat in automationsunterstützter Form über die vom Dachverband der Sozialversicherungsträger (im Folgenden kurz Dachverband) angebotenen Datenübermittlungszugänge (Abs. 2) zu erfolgen. Mitteilungen auf anderen Wegen, insbesondere auf Papier, sind nur dann zulässig, wenn und solange kein automationsunterstützter Weg der Datenübermittlung zur Verfügung steht; solche Mitteilungen sind direkt an die Österreichische Gesundheitskasse zu richten, in deren Zuständigkeitsbereich die Personenstandsbehörde ihren Sitz hat.
+(2) Der Dachverband hat im Rahmen seiner Zuständigkeit nach § 30c Abs. 1 Z 3 ASVG für die automationsunterstützte Datenübermittlung nach Abs. 1 einheitliche EDV-Formulare, Datensätze und Übermittlungswege vorzusehen. Die Automationsunterstützung ist so zu gestalten, dass sie im Regelfall eine vollständige Verarbeitung der Meldungen durch die Personenstandsbehörden und die Sozialversicherungsträger (den Dachverband) ermöglicht. Der Dachverband hat den Personenstandsbehörden die zur Gewährleistung einer sicheren und nachvollziehbaren Datenübermittlung getroffenen Regelungen (zum Beispiel Datensatzbeschreibung, Schnittstellen) im Weg des Internet zur Verfügung zu stellen. Formulare auf Papier sind nicht zur Verfügung zu stellen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40053199","since":"2004-09-12"} -->
+<!-- {"label":"§ 8","id":"NOR40219732","since":"2020-01-01","amended_by":"BGBl. II Nr. 405/2019"} -->
 
 **Verwendung der Daten bei den Versicherungsträgern**
-§ 8. (1) Soweit bei den Gebietskrankenkassen bereits Daten über die von den Mitteilungen der Personenstandsbehörden betroffenen Personen vorhanden sind, sind die Mitteilungen unverzüglich diesen Daten zuzuordnen und in der EDV-Anlage des Hauptverbandes (§ 31 Abs. 4 Z 3 lit. a in Verbindung mit Abs. 11 ASVG) zur Verwendung durch die anderen Sozialversicherungsträger – insbesondere zur Beurteilung von Leistungsansprüchen Angehöriger (§§ 123 und 252 ASVG, §§ 83 und 128 des Gewerblichen Sozialversicherungsgesetzes, §§ 78 und 119 des Bauern-Sozialversicherungsgesetzes, §§ 56 und 105 des Beamten-Kranken- und Unfallversicherungsgesetzes) – zu speichern. Mitteilungen, die bei den Gebietskrankenkassen nicht auf elektronischem Weg einlangen (zum Beispiel Mitteilungen auf Papier), sind von diesen so schnell wie möglich elektronisch zu erfassen und in der EDV-Anlage des Hauptverbandes zu speichern.
-(2) Der Hauptverband hat im Rahmen der ihm zur Verfügung stehenden Gestaltungsmöglichkeiten (zum Beispiel im Rahmen von Richtlinien) einheitliche Programme und Organisationsbeschreibungen für die Verwendung der von den Personenstandsbehörden mitgeteilten Daten durch die Sozialversicherungsträger zu erstellen.
+§ 8. (1) Soweit bei der Österreichischen Gesundheitskasse bereits Daten über die von den Mitteilungen der Personenstandsbehörden betroffenen Personen vorhanden sind, sind die Mitteilungen unverzüglich diesen Daten zuzuordnen und in der EDV-Anlage des Dachverbandes (§ 30c Abs. 1 Z 2 lit. a in Verbindung mit § 30d Abs. 1 ASVG) zur Verwendung durch die anderen Sozialversicherungsträger – insbesondere zur Beurteilung von Leistungsansprüchen Angehöriger (§§ 123 und 252 ASVG, §§ 83 und 128 des Gewerblichen Sozialversicherungsgesetzes, §§ 78 und 119 des Bauern-Sozialversicherungsgesetzes, §§ 56 und 105 des Beamten-Kranken- und Unfallversicherungsgesetzes) – zu speichern. Mitteilungen, die bei der Österreichischen Gesundheitskasse nicht auf elektronischem Weg einlangen (zum Beispiel Mitteilungen auf Papier), sind von diesen so schnell wie möglich elektronisch zu erfassen und in der EDV-Anlage des Dachverbandes zu speichern.
+(2) Der Dachverband hat im Rahmen der ihm zur Verfügung stehenden Gestaltungsmöglichkeiten (zum Beispiel im Rahmen von Richtlinien) einheitliche Programme und Organisationsbeschreibungen für die Verwendung der von den Personenstandsbehörden mitgeteilten Daten durch die Sozialversicherungsträger zu erstellen.
 (3) Liegt keine zeitlich vorangehende andere Angabe des/der Versicherten vor, so ist das erstmals von der Personenstandsbehörde mitgeteilte Geburtsdatum für die Feststellung des Geburtsdatums im Sinne des § 358 Abs. 3 ASVG heranzuziehen.
-(4) Die von den Personenstandsbehörden mitgeteilten und beim Hauptverband gespeicherten Daten sind für die Verfahren der Versicherungsträger im Rahmen der von ihnen zu vollziehenden Bundesgesetze verbindlich (§§ 457 ff. ASVG), solange nicht deren Unrichtigkeit – wie etwa bei Geburtsdaten nach § 358 Abs. 3 ASVG – im Einzelfall bewiesen wird.
+(4) Die von den Personenstandsbehörden mitgeteilten und beim Dachverband gespeicherten Daten sind für die Verfahren der Versicherungsträger im Rahmen der von ihnen zu vollziehenden Bundesgesetze verbindlich (§§ 457 ff. ASVG), solange nicht deren Unrichtigkeit – wie etwa bei Geburtsdaten nach § 358 Abs. 3 ASVG – im Einzelfall bewiesen wird.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40219733","since":"2019-12-18","amended_by":"BGBl. II Nr. 405/2019"} -->
