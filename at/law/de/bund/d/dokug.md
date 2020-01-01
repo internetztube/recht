@@ -68,69 +68,69 @@ Die Träger von Krankenanstalten, die nicht über Landesgesundheitsfonds abgerec
 (3) Die Berichte gemäß Abs. 1 und 2 haben je stationärem Aufenthalt weiters die Ergebnisse der Bepunktung im LKF-Kernbereich auf Grundlage des österreichweit einheitlichen Systems der leistungsorientierten Diagnosenfallgruppen zu beinhalten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40203903","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40210579","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 4. (1) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen hat durch Verordnung nähere Bestimmungen
-- 1. über die Art der Datenübermittlung vom Hauptverband der österreichischen Sozialversicherungsträger (im Folgenden Hauptverband), den Trägern der Krankenanstalten, den Landeshauptleuten und den Landesgesundheitsfonds sowie über die Art der Gliederung der Merkmale der im § 2 Abs. 4 genannten Daten und den konkreten Datensatzaufbau einschließlich Formatierung,
-- 2. hinsichtlich der Generierung des Pseudonyms für die Patientinnen/Patienten sowie der technischen und organisatorischen Rahmenbedingungen für die Pseudonymisierungen innerhalb der vom Hauptverband zu betreibenden Pseudonymisierungsstelle und
+- 1. über die Art der Datenübermittlung vom Dachverband der Sozialversicherungsträger (im Folgenden Dachverband), den Trägern der Krankenanstalten, den Landeshauptleuten und den Landesgesundheitsfonds sowie über die Art der Gliederung der Merkmale der im § 2 Abs. 4 genannten Daten und den konkreten Datensatzaufbau einschließlich Formatierung,
+- 2. hinsichtlich der Generierung des Pseudonyms für die Patientinnen/Patienten sowie der technischen und organisatorischen Rahmenbedingungen für die Pseudonymisierungen innerhalb der vom Dachverband zu betreibenden Pseudonymisierungsstelle und
 - 3. hinsichtlich der Einweg-Ableitung einer nicht rückrechenbaren Datensatz-ID aus der Aufnahmezahl
 zu erlassen.
 (2) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen hat durch Verordnung nähere Bestimmungen zu den Datensicherheitsmaßnahmen, insbesondere zur Verschlüsselung der Daten, zur Zugriffs- und Zutrittsberechtigung, zur Identifizierung und Authentifizierung, zur Protokollierung der Verarbeitungsvorgänge und zur Dokumentation, gemäß § 5c Abs. 2 und § 6c Abs. 1 Z 2 zu erlassen.
 (3) Das Data Warehouse „Dokumentations- und Informationssystem für Analysen im Gesundheitswesen“ (DIAG) ist von der/dem für das Gesundheitswesen zuständigen Bundesministerin/Bundesminister als datenschutzrechtlich Verantwortliche/Verantwortlicher zu betreiben. Das DIAG umfasst die gemäß den Hauptstücken A bis D an das für das Gesundheitswesen zuständige Bundesministerium zu übermittelnden Daten. Der Zugriff auf die im DIAG enthaltenen Rohdaten, einschließlich der gespeicherten Pseudonyme gemäß § 5a Abs. 1 Z 1 und § 6c Abs. 1 Z 2, ist ausschließlich für die im für das Gesundheitswesen zuständigen Bundesministerium unmittelbar mit der Erstellung und Wartung des DIAG beschäftigten Personen zulässig. Das für das Gesundheitswesen zuständige Bundesministerium hat dabei sicherzustellen, dass der Zugriff auf Rohdaten durch Mitarbeiterinnen und Mitarbeiter, die mit der Erstellung und Wartung des DIAG beschäftigt sind, darauf beschränkt ist, dass die Rohdaten nur in der Art und dem Umfang verarbeitet werden dürfen, als dies eine wesentliche Voraussetzung zur Wahrnehmung der gesetzlich übertragenen Aufgaben ist. Die Verarbeitung dafür nicht erforderlicher Daten ist unzulässig. Jene Mitarbeiterinnen und Mitarbeiter, die mit der Erstellung und Wartung des DIAG beschäftigt sind, sind über § 6 des Datenschutzgesetzes, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung, hinaus zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Tatsachen verpflichtet. Die Pflicht besteht auch nach Beendigung ihrer Tätigkeit. Insbesondere ist für die Einhaltung der Datenverarbeitungsgrundsätze gemäß Art. 5 der DSGVO zu sorgen. Die Nutzung der im DIAG gespeicherten Daten zu Analysezwecken gemäß § 1 unterliegt strengen Regelungen zur Datensicherheit. Die zur Nutzung des DIAG für Analysezwecke autorisierten Personen haben keinen Zugang zu den enthaltenen Rohdaten und zu den gespeicherten Pseudonymen gemäß § 5a Abs. 1 Z 1 und § 6c Abs. 1 Z 2.
 (4) Das für den Pseudonymisierungsvorgang gemäß § 5a Abs. 1 Z 1 und § 6c Abs. 1 Z 2 zu verwendende bereichsspezifische Personenkennzeichen Gesundheit – Gesundheitsdokumentation (im Folgenden bPK GH-GD) ist der Bundesministerin/dem Bundesminister für Gesundheit und Frauen zugeordnet.
-(5) Die vom Hauptverband im Wege der Pseudonymisierungsstelle generierten Pseudonyme gemäß § 5a Abs. 1 Z 1 und § 6c Abs. 1 Z 2, die im DIAG gespeichert sind, sind spätestens nach einem Zeitraum von 15 Jahren zu löschen. Die vom Pseudonym befreiten Daten dürfen für die in § 1 definierten Zwecke für einen Zeitraum von weiteren 10 Jahren weiterverarbeitet werden.
+(5) Die vom Dachverband im Wege der Pseudonymisierungsstelle generierten Pseudonyme gemäß § 5a Abs. 1 Z 1 und § 6c Abs. 1 Z 2, die im DIAG gespeichert sind, sind spätestens nach einem Zeitraum von 15 Jahren zu löschen. Die vom Pseudonym befreiten Daten dürfen für die in § 1 definierten Zwecke für einen Zeitraum von weiteren 10 Jahren weiterverarbeitet werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40190670","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40210580","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 5. (1) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen hat die vorgelegten Jahresberichte ohne Pseudonym gemäß § 5a Abs. 1 Z 1 und ohne die Berichte gemäß Hauptstück C der Bundesanstalt „Statistik Österreich“ in maschinenlesbarer Form zwecks Erstellung einer länderbezogenen Statistik über die Krankenbewegung und deren Veröffentlichung im Gesundheitsstatistischen Jahrbuch zu übermitteln. Die Statistik hat die Krankheitsarten, gegliedert nach Altersgruppen, Geschlecht und Entlassungsart, sowie ausgewählte medizinische Leistungen zu enthalten. Zur Sicherstellung der Anonymität sind Einzelfallkategorien durch entsprechend erweiterte Gliederungsbreiten auszuschließen. Die in § 4 Abs. 5 normierten Löschfristen sind von der Bundesanstalt „Statistik Austria“ einzuhalten.
-(2) Das Bundesministerium für Gesundheit und Frauen hat die vorgelegten Berichte ohne Pseudonym gemäß § 5a Abs. 1 Z 1 der Bundesgesundheitsagentur, den Landesgesundheitsfonds, den Ländern, dem Hauptverband der österreichischen Sozialversicherungsträger und den Trägern der Sozialversicherung insoweit zu übermitteln, als dies zur Wahrnehmung der diesen obliegenden gesetzlichen Aufgaben erforderlich ist. Die in § 4 Abs. 5 normierten Löschfristen sind von allen Empfängerinnen/Empfängern der Berichte einzuhalten.
+(2) Das Bundesministerium für Gesundheit und Frauen hat die vorgelegten Berichte ohne Pseudonym gemäß § 5a Abs. 1 Z 1 der Bundesgesundheitsagentur, den Landesgesundheitsfonds, den Ländern, dem Dachverband der Sozialversicherungsträger und den Trägern der Sozialversicherung insoweit zu übermitteln, als dies zur Wahrnehmung der diesen obliegenden gesetzlichen Aufgaben erforderlich ist. Die in § 4 Abs. 5 normierten Löschfristen sind von allen Empfängerinnen/Empfängern der Berichte einzuhalten.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40203904","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 5a","id":"NOR40210581","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 5a. (1) Der Hauptverband als Auftragsverarbeiter der Bundesministerin/des Bundesministers für Gesundheit und Frauen hat im Wege der bei ihm eingerichteten Pseudonymisierungsstelle (gemäß § 31 Abs. 4 Z 10 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung)
-- 1. innerhalb einer den Anforderungen des Datenschutzes und der Datensicherheit entsprechenden technischen Infrastruktur mittels des von der Bundesministerin/vom Bundesminister für Gesundheit und Frauen zur Verfügung gestellten Hardware Security Moduls (HSM) aus dem bPK GH-GD der Patientin/des Patienten ein nicht rückrechenbares Pseudonym zu generieren und zu verschlüsseln, wobei das bPK GH-GD einem Bereich zugeordnet ist, in dem der Hauptverband nicht zur Vollziehung berufen ist,
+§ 5a. (1) Der Dachverband als Auftragsverarbeiter der Bundesministerin/des Bundesministers für Gesundheit und Frauen hat im Wege der bei ihm eingerichteten Pseudonymisierungsstelle (gemäß § 31 Abs. 4 Z 10 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung)
+- 1. innerhalb einer den Anforderungen des Datenschutzes und der Datensicherheit entsprechenden technischen Infrastruktur mittels des von der Bundesministerin/vom Bundesminister für Gesundheit und Frauen zur Verfügung gestellten Hardware Security Moduls (HSM) aus dem bPK GH-GD der Patientin/des Patienten ein nicht rückrechenbares Pseudonym zu generieren und zu verschlüsseln, wobei das bPK GH-GD einem Bereich zugeordnet ist, in dem der Dachverband nicht zur Vollziehung berufen ist,
 - 2. aus der Aufnahmezahl durch Einweg-Ableitung eine nicht rückrechenbare Datensatz-ID zu bilden und
 - 3. die folgenden Daten für das erste Halbjahr bis 30. September des laufenden Jahres sowie für das vorangegangene Kalenderjahr bis 31. März des laufenden Jahres an die Bundesministerin/den Bundesminister für Gesundheit und Frauen zu übermitteln:
   - a) Verschlüsselte Pseudonyme der Patientinnen/Patienten gemäß Z 1,
   - b) Krankenanstaltennummer,
   - c) Datensatz-ID.
 Maßgeblich für die Zuordnung der Daten zu einer Datenmeldung ist das Aufnahmedatum.
-(2) Der technische Prozess zur Generierung der Pseudonyme ist so zu gestalten, dass keine Möglichkeit des Zugriffes auf die automatisierten Verarbeitungen im HSM während des Pseudonymisierungsvorgangs gemäß Abs. 1 Z 1 besteht. Es ist sicherzustellen, dass der für die Generierung der Pseudonyme zu verwendende Algorithmus dem Bundesministerium für Gesundheit und Frauen und dem Hauptverband nicht bekannt ist und an einer unabhängigen dritten Stelle sicher verwahrt wird.
+(2) Der technische Prozess zur Generierung der Pseudonyme ist so zu gestalten, dass keine Möglichkeit des Zugriffes auf die automatisierten Verarbeitungen im HSM während des Pseudonymisierungsvorgangs gemäß Abs. 1 Z 1 besteht. Es ist sicherzustellen, dass der für die Generierung der Pseudonyme zu verwendende Algorithmus dem Bundesministerium für Gesundheit und Frauen und dem Dachverband nicht bekannt ist und an einer unabhängigen dritten Stelle sicher verwahrt wird.
 (3) Die erstmalige Konfiguration des HSM hat in den Räumlichkeiten der beim Hauptverband (datenschutzrechtlicher Auftragsverarbeiter) eingerichteten Pseudonymisierungsstelle unter Anwesenheit einer Vertreterin/eines Vertreters des datenschutzrechtlichen Verantwortlichen (Bundesministeriums für Gesundheit und Frauen) und unter der Aufsicht einer Bestätigungsstelle gemäß § 7 des Signatur- und Vertrauensdienstegesetzes (SVG), BGBl. I Nr. 50/2016, zu erfolgen. Der gesamte Vorgang ist zu protokollieren.
 (4) Nach der erstmaligen Konfiguration gemäß Abs. 3 ist die Sicherungskopie der verwendeten kryptografischen Schlüssel an eine Bestätigungsstelle gemäß § 7 SVG zu übergeben und von dieser sicher und geheim zu verwahren. Die Sicherungskopie darf ausschließlich zu folgenden Zwecken und nur mit Zustimmung des Bundesministeriums für Gesundheit und Frauen verwendet werden:
 - 1. für die Wiederherstellung der Konfiguration eines HSM im Störungsfall sowie
 - 2. für Konfigurationen zusätzlicher erforderlicher HSM (Erweiterungsfall).
-Diese Konfigurationen haben in den Räumlichkeiten der beim Hauptverband eingerichteten Pseudonymisierungsstelle unter Anwesenheit einer Vertreterin/eines Vertreters des Bundesministeriums für Gesundheit und Frauen und unter der Aufsicht einer Bestätigungsstelle gemäß § 7 SVG zu erfolgen. Der gesamte Vorgang ist zu protokollieren.
+Diese Konfigurationen haben in den Räumlichkeiten der beim Dachverband eingerichteten Pseudonymisierungsstelle unter Anwesenheit einer Vertreterin/eines Vertreters des Bundesministeriums für Gesundheit und Frauen und unter der Aufsicht einer Bestätigungsstelle gemäß § 7 SVG zu erfolgen. Der gesamte Vorgang ist zu protokollieren.
 (5) Die Mitarbeiterinnen und Mitarbeiter der Pseudonymisierungsstelle sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Tatsachen verpflichtet. Die Pflicht besteht auch nach Beendigung ihrer Tätigkeit. Insbesondere ist für die Einhaltung der Datenverarbeitungsgrundsätze gemäß Art. 5 der DSGVO zu sorgen.
 (6) Die Mitarbeiterinnen und Mitarbeiter der Pseudonymisierungsstelle müssen über ihre nach den innerorganisatorischen Datenschutzvorschriften, einschließlich der Datensicherheitsvorschriften, bestehenden Pflichten belehrt werden. Über die Verschwiegenheitsverpflichtung sind die Mitarbeiterinnen und Mitarbeiter vor Aufnahme ihrer Tätigkeit nachweislich zu informieren.
 (7) Die Einhaltung des Datenschutzes im Rahmen der Pseudonymisierung und der damit zusammenhängenden Prozesse muss durch einen/eine unabhängigen/unabhängige externen/externe Gutachter/Gutachterin bei regelmäßigen Audits geprüft und bestätigt werden. Für die Durchführung der Audits gilt Folgendes:
 - 1. Ein erstes Audit ist im Zuge der erstmaligen Konfiguration des HSM und weitere Audits sind regelmäßig, zumindest aber alle zwei Jahre durchzuführen.
-- 2. Die beim Hauptverband der österreichischen Sozialversicherungsträger eingerichtete Pseudonymisierungsstelle hat die Durchführung der Audits durch eigenes Personal zu unterstützen und dafür Sorge zu tragen, dass der/die externe Gutachter/Gutachterin Zugriff auf alle für die Durchführung der Audits notwendigen Informationen erhält.
+- 2. Die beim Dachverband eingerichtete Pseudonymisierungsstelle hat die Durchführung der Audits durch eigenes Personal zu unterstützen und dafür Sorge zu tragen, dass der/die externe Gutachter/Gutachterin Zugriff auf alle für die Durchführung der Audits notwendigen Informationen erhält.
 - 3. Die Auswahl und die Beauftragung des/der externen Gutachters/Gutachterin erfolgen durch das Bundesministerium für Gesundheit und Frauen.
 - 4. Der/Die externe Gutachter/Gutachterin darf vom verwendeten kryptografischen Schlüssel keine Kenntnis erlangen.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40190672","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 5b","id":"NOR40210582","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 5b. Träger der Sozialversicherung und von Krankenfürsorgeanstalten – letztere, wenn sie die Daten ihrer Versicherten EDV-unterstützt verwalten – haben dem Hauptverband die zur Erfüllung seiner Verpflichtungen gemäß § 5a erforderlichen Daten für das erste Halbjahr bis 31. August des laufenden Jahres sowie für das vorangegangene Kalenderjahr bis 28. Februar des laufenden Jahres zur Verfügung zu stellen. Maßgeblich für die Zuordnung der Daten zu einer Datenmeldung ist das Aufnahmedatum.
+§ 5b. Träger der Sozialversicherung und von Krankenfürsorgeanstalten – letztere, wenn sie die Daten ihrer Versicherten EDV-unterstützt verwalten – haben dem Dachverband die zur Erfüllung seiner Verpflichtungen gemäß § 5a erforderlichen Daten für das erste Halbjahr bis 31. August des laufenden Jahres sowie für das vorangegangene Kalenderjahr bis 28. Februar des laufenden Jahres zur Verfügung zu stellen. Maßgeblich für die Zuordnung der Daten zu einer Datenmeldung ist das Aufnahmedatum.
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR40203905","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 5c","id":"NOR40210583","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 5c. (1) Dem Hauptverband und dem Bundesministerium für Gesundheit und Frauen ist die Herstellung eines Personenbezugs bei Verarbeitung der in diesem Hauptstück genannten Daten untersagt.
+§ 5c. (1) Dem Dachverband und dem Bundesministerium für Gesundheit und Frauen ist die Herstellung eines Personenbezugs bei Verarbeitung der in diesem Hauptstück genannten Daten untersagt.
 (2) Die in diesem Hauptstück genannten Institutionen haben dem Stand der Technik und der jeweils geltenden Rechtslage entsprechende Datensicherheitsmaßnahmen zu gewährleisten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40203902","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40210584","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Hauptstück B**
 **Diagnosen- und Leistungsdokumentation im ambulanten Bereich**
 § 6. (1) Zur Erarbeitung eines für alle leistungsanbietenden Gesundheitseinrichtungen im ambulanten Bereich (Spitalsambulanzen, niedergelassener Bereich und selbstständige Ambulatorien) praktikablen Dokumentationssystems ist spätestens ab 1. Juli 2001 auf Grundlage von Vereinbarungen mit leistungsanbietenden Gesundheitseinrichtungen eine geeignete Diagnosen- und Leistungsdokumentation in Form von Modellversuchen zu erproben. Als Grundlage für die Diagnosendokumentation ist der Diagnosenschlüssel ICD-10 bzw. ein mit dem Diagnosenschlüssel ICD-10 kompatibler Codierschlüssel, als Grundlage für die Leistungsdokumentation ein praxisorientierter, leicht administrierbarer Leistungskatalog anzuwenden.
 (2) Das für den ambulanten Bereich zu erarbeitende Dokumentationssystem soll Daten für die Entwicklung einer österreichweiten, alle Gesundheitsbereiche umfassenden Gesundheitsplanung und geeigneter Abrechnungssysteme liefern.
 (3) Soweit zur Beurteilung der Modellversuche und als Grundlage für die in Abs. 2 genannten Entwicklungsarbeiten die Übermittlung von Daten erforderlich ist, können diesbezüglich entsprechende Regelungen im Rahmen der Vereinbarungen mit den an den Modellversuchen teilnehmenden Einrichtungen getroffen werden. Dabei dürfen Datenübermittlungen nur in anonymisierter Form und nur im notwendigen Ausmaß vorgesehen werden. Im Rahmen dieser Regelungen sind insbesondere der notwendige Datenumfang, der Datensatzaufbau, die zu verwendenden Datenträger und die Form der Datenübermittlung zu konkretisieren.
-(4) Zur Erstellung eines Berichtswesens über den ambulanten Bereich sind ab dem 1. Jänner 2014 von den Trägern von Krankenanstalten, die über Landesgesundheitsfonds abgerechnet werden, von den Landesgesundheitsfonds, vom Hauptverband, von den Trägern der Sozialversicherung, sowie von den Trägern der Krankenfürsorgeanstalten und vom Bundesministerium für Gesundheit und Frauen folgende Daten gemäß den nachfolgenden Bestimmungen zu verarbeiten:
+(4) Zur Erstellung eines Berichtswesens über den ambulanten Bereich sind ab dem 1. Jänner 2014 von den Trägern von Krankenanstalten, die über Landesgesundheitsfonds abgerechnet werden, von den Landesgesundheitsfonds, vom Dachverband, von den Trägern der Sozialversicherung, sowie von den Trägern der Krankenfürsorgeanstalten und vom Bundesministerium für Gesundheit und Frauen folgende Daten gemäß den nachfolgenden Bestimmungen zu verarbeiten:
 - 1. über Patientinnen/Patienten:
   - a) Altersgruppe zum Kontaktzeitpunkt (Ereignisdatum),
   - b) Geschlecht,
@@ -160,56 +160,56 @@ Diese Konfigurationen haben in den Räumlichkeiten der beim Hauptverband eingeri
 § 6b. Die Landesgesundheitsfonds haben dem Bundesministerium für Gesundheit und Frauen die von ihnen überprüften und gegebenenfalls korrigierten Daten gemäß § 6 Abs. 4 für das erste Halbjahr bis zum 30. September des laufenden Jahres sowie für das vorangegangene Kalenderjahr bis zum 31. März des laufenden Jahres zu übermitteln. Dabei ist die Aufnahmezahl durch eine mittels Einweg-Ableitung erstellte nicht rückrechenbare Datensatz-ID zu ersetzen.
 
 ## § 6c
-<!-- {"label":"§ 6c","id":"NOR40203906","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 6c","id":"NOR40210585","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 6c. (1) Der Hauptverband hat
+§ 6c. (1) Der Dachverband hat
 - 1. die von den Leistungserbringerinnen und Leistungserbringern aus dem extramuralen ambulanten Bereich auf Grundlage der Honorarordnungen der Krankenkassen dokumentierten medizinischen Leistungen auf einen von der Bundesministerin/vom Bundesminister für Gesundheit und Frauen herausgegebenen Leistungskatalog überzuleiten,
 - 2. als Auftragsverarbeiter der Bundesministerin/des Bundesministers für Gesundheit und Frauen im Wege der bei ihm eingerichteten Pseudonymisierungsstelle (gemäß § 31 Abs. 4 Z 10 Allgemeines Sozialversicherungsgesetz, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung) innerhalb einer den Anforderungen des Datenschutzes und der Datensicherheit entsprechenden technischen Infrastruktur mittels des von der Bundesministerin/vom Bundesminister für Gesundheit und Frauen zur Verfügung gestellten Hardware Security Moduls (HSM)
   - a) aus dem bPK GH-GD der Patientin/des Patienten ein nicht rückrechenbares Pseudonym und
   - b) aus der eindeutigen Vertragspartnerkennung ein nicht rückrechenbares Pseudonym der Leistungserbringerin/des Leistungserbringers aus dem ambulanten extramuralen Bereich
 zu generieren und zu verschlüsseln.
-- 3. Der Hauptverband hat weiters
+- 3. Der Dachverband hat weiters
   - a) für den extramuralen ambulanten Bereich zur Zusammenführung der Datensätze aus der Kombination von Jahr, Quartal, Sozialversicherungsträger-Code und aufsteigender Laufnummer eine eindeutige Kennung (Leistungserbringer-ID),
   - b) für den extramuralen ambulanten Bereich aus der Laufnummer durch Einweg-Ableitung eine nicht rückrechenbare Datensatz-ID und
   - c) für den intramuralen ambulanten Bereich aus der Aufnahmezahl durch Einweg-Ableitung eine nicht rückrechenbare Datensatz-ID
 zu generieren.
-(2) Der Hauptverband hat dem Bundesministerium für Gesundheit und Frauen die Daten gemäß Abs. 1 für den extramuralen ambulanten Bereich für das erste Halbjahr bis zum 31. Jänner des folgenden Jahres sowie für das vorangegangene Kalenderjahr bis zum 20. Juli des laufenden Jahres zu übermitteln. Der Hauptverband hat dem Bundesministerium für Gesundheit und Frauen die Daten gemäß Abs. 1 für den intramuralen ambulanten Bereich für das erste Halbjahr bis 30. September des laufenden Jahres sowie für das vorangegangene Kalenderjahr bis 31. März des laufenden Jahres zu übermitteln. Für die Zuordnung der Datensätze ist jeweils das Kontaktdatum (Ereignisdatum) maßgeblich.
+(2) Der Dachverband hat dem Bundesministerium für Gesundheit und Frauen die Daten gemäß Abs. 1 für den extramuralen ambulanten Bereich für das erste Halbjahr bis zum 31. Jänner des folgenden Jahres sowie für das vorangegangene Kalenderjahr bis zum 20. Juli des laufenden Jahres zu übermitteln. Der Dachverband hat dem Bundesministerium für Gesundheit und Frauen die Daten gemäß Abs. 1 für den intramuralen ambulanten Bereich für das erste Halbjahr bis 30. September des laufenden Jahres sowie für das vorangegangene Kalenderjahr bis 31. März des laufenden Jahres zu übermitteln. Für die Zuordnung der Datensätze ist jeweils das Kontaktdatum (Ereignisdatum) maßgeblich.
 (3) Der technische Prozess zur Generierung der Pseudonyme ist so zu gestalten, dass keine Möglichkeit des Zugriffes auf die automatisierten Verarbeitungen im HSM während des Pseudonymisierungsvorgangs gemäß Abs. 1 Z 2 besteht.
 (4) Die erstmalige Konfiguration des HSM hat in den Räumlichkeiten der beim Hauptverband (datenschutzrechtlicher Auftragsverarbeiter) eingerichteten Pseudonymisierungsstelle unter Anwesenheit einer Vertreterin/eines Vertreters des datenschutzrechtlichen Verantwortlichen (Bundesministeriums für Gesundheit und Frauen) und unter der Aufsicht einer Bestätigungsstelle gemäß § 7 SVG zu erfolgen. Der gesamte Vorgang ist zu protokollieren.
 (5) Nach der erstmaligen Konfiguration gemäß Abs. 4 ist die Sicherungskopie der verwendeten kryptografischen Schlüssel an eine Bestätigungsstelle gemäß § 7 SVG zu übergeben und von dieser sicher und geheim zu verwahren. Die Sicherungskopie darf ausschließlich zu folgenden Zwecken und nur mit Zustimmung des Bundesministeriums für Gesundheit und Frauen verwendet werden:
 - 1. für die Wiederherstellung der Konfiguration eines HSM im Störungsfall sowie
 - 2. für Konfigurationen zusätzlicher erforderlicher HSM (Erweiterungsfall).
-Diese Konfigurationen haben in den Räumlichkeiten der beim Hauptverband eingerichteten Pseudonymisierungsstelle unter Anwesenheit einer Vertreterin/eines Vertreters des Bundesministeriums für Gesundheit und Frauen und unter der Aufsicht einer Bestätigungsstelle gemäß § 7 SVG zu erfolgen. Der gesamte Vorgang ist zu protokollieren.
+Diese Konfigurationen haben in den Räumlichkeiten der beim Dachverband eingerichteten Pseudonymisierungsstelle unter Anwesenheit einer Vertreterin/eines Vertreters des Bundesministeriums für Gesundheit und Frauen und unter der Aufsicht einer Bestätigungsstelle gemäß § 7 SVG zu erfolgen. Der gesamte Vorgang ist zu protokollieren.
 (6) Die Mitarbeiterinnen und Mitarbeiter der Pseudonymisierungsstelle sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Tatsachen verpflichtet. Die Pflicht besteht auch nach Beendigung ihrer Tätigkeit. Insbesondere ist für die Einhaltung der Datenverarbeitungsgrundsätze gemäß Art. 5 der DSGVO und die Sicherheit der Verarbeitung gemäß Art. 32 der DSGVO zu sorgen.
 (7) Die Mitarbeiterinnen und Mitarbeiter der Pseudonymisierungsstelle müssen über ihre nach den innerorganisatorischen Datenschutzvorschriften, einschließlich der Datensicherheitsvorschriften, bestehenden Pflichten belehrt werden. Über die Verschwiegenheitsverpflichtung sind die Mitarbeiterinnen und Mitarbeiter vor Aufnahme ihrer Tätigkeit nachweislich zu informieren.
 (8) Die Einhaltung des Datenschutzes im Rahmen der Pseudonymisierung und der damit zusammenhängenden Prozesse muss durch einen/eine unabhängigen/unabhängige externen/externe Gutachter/Gutachterin bei regelmäßigen Audits geprüft und bestätigt werden. Für die Durchführung der Audits gilt Folgendes:
 - 1. Ein erstes Audit ist im Zuge der erstmaligen Konfiguration des HSM und weitere Audits sind regelmäßig, zumindest aber alle zwei Jahre durchzuführen.
-- 2. Die beim Hauptverband der österreichischen Sozialversicherungsträger eingerichtete Pseudonymisierungsstelle hat die Durchführung der Audits durch eigenes Personal zu unterstützen und dafür Sorge zu tragen, dass der/die externe Gutachter/Gutachterin Zugriff auf alle für die Durchführung der Audits notwendigen Informationen erhält.
+- 2. Die beim Dachverband eingerichtete Pseudonymisierungsstelle hat die Durchführung der Audits durch eigenes Personal zu unterstützen und dafür Sorge zu tragen, dass der/die externe Gutachter/Gutachterin Zugriff auf alle für die Durchführung der Audits notwendigen Informationen erhält.
 - 3. Die Auswahl und die Beauftragung des/der externen Gutachters/Gutachterin erfolgen durch das Bundesministerium für Gesundheit und Frauen.
 - 4. Der/Die externe Gutachter/Gutachterin darf vom verwendeten kryptografischen Schlüssel keine Kenntnis erlangen.
 
 ## § 6d
-<!-- {"label":"§ 6d","id":"NOR40190678","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 6d","id":"NOR40210586","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 6d. Die Träger der Sozialversicherung und der Krankenfürsorgeanstalten – letztere, wenn sie die Daten ihrer Versicherten EDV-unterstützt verwalten – haben dem Hauptverband die für die Meldung des Hauptverbandes nach § 6c Abs. 2 erforderlichen von ihnen überprüften und gegebenenfalls korrigierten Daten quartalsweise für das jeweilige zweitvorrangegangene Quartal jeweils bis zum 31. August und 30. November des laufenden Jahres sowie bis zum 28. Februar und 31. Mai des folgenden Jahres zur Verfügung zu stellen.
+§ 6d. Die Träger der Sozialversicherung und der Krankenfürsorgeanstalten – letztere, wenn sie die Daten ihrer Versicherten EDV-unterstützt verwalten – haben dem Dachverband die für die Meldung des Dachverbandes nach § 6c Abs. 2 erforderlichen von ihnen überprüften und gegebenenfalls korrigierten Daten quartalsweise für das jeweilige zweitvorrangegangene Quartal jeweils bis zum 31. August und 30. November des laufenden Jahres sowie bis zum 28. Februar und 31. Mai des folgenden Jahres zur Verfügung zu stellen.
 
 ## § 6e
-<!-- {"label":"§ 6e","id":"NOR40190679","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 6e","id":"NOR40210587","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 6e. Das Bundesministerium für Gesundheit und Frauen hat Daten aus dem Berichtswesen gemäß § 6 Abs. 4 ohne Pseudonyme gemäß § 6c Abs. 1 Z 2 der Bundesgesundheitsagentur, den Landesgesundheitsfonds, den Ländern, dem Hauptverband und den Trägern der Sozialversicherung insoweit zu übermitteln, als dies zur Wahrnehmung der diesen obliegenden gesetzlichen Aufgaben erforderlich ist. Die in § 4 Abs. 5 normierten Löschfristen sind von allen Empfängerinnen/Empfängern der Berichte einzuhalten.
+§ 6e. Das Bundesministerium für Gesundheit und Frauen hat Daten aus dem Berichtswesen gemäß § 6 Abs. 4 ohne Pseudonyme gemäß § 6c Abs. 1 Z 2 der Bundesgesundheitsagentur, den Landesgesundheitsfonds, den Ländern, dem Dachverband und den Trägern der Sozialversicherung insoweit zu übermitteln, als dies zur Wahrnehmung der diesen obliegenden gesetzlichen Aufgaben erforderlich ist. Die in § 4 Abs. 5 normierten Löschfristen sind von allen Empfängerinnen/Empfängern der Berichte einzuhalten.
 
 ## § 6f
-<!-- {"label":"§ 6f","id":"NOR40203907","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 6f","id":"NOR40210588","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 6f. (1) Dem Hauptverband und dem Bundesministerium für Gesundheit und Frauen ist die Herstellung eines Personenbezugs bei Verarbeitung der in diesem Hauptstück genannten Daten untersagt.
+§ 6f. (1) Dem Dachverband und dem Bundesministerium für Gesundheit und Frauen ist die Herstellung eines Personenbezugs bei Verarbeitung der in diesem Hauptstück genannten Daten untersagt.
 (2) Die in § 6 Abs. 4 genannten Institutionen haben dem Stand der Technik und der jeweils geltenden Rechtslage entsprechende Datensicherheitsmaßnahmen zu gewährleisten.
 
 ## § 6g
-<!-- {"label":"§ 6g","id":"NOR40190681","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 6g","id":"NOR40210589","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 6g. Die Bundesministerin/der Bundesminister für Gesundheit und Frauen hat durch Verordnung nähere Bestimmungen
-- 1. über die Art der vom Hauptverband, den Trägern von Krankenanstalten, die über Landesgesundheitsfonds abgerechnet werden, und den Landesgesundheitsfonds vorzunehmenden Datenübermittlung sowie über die Gliederung der Merkmale der im § 6 Abs. 4 genannten Daten und den konkreten Datensatzaufbau einschließlich Formatierung,
-- 2. hinsichtlich der Generierung der Pseudonyme für die Patientinnen/Patienten und für die Leistungserbringerinnen/Leistungserbringer aus dem ambulanten extramuralen Bereich sowie der technischen und organisatorischen Rahmenbedingungen für die Pseudonymisierungen innerhalb der vom Hauptverband zu betreibenden Pseudonymisierungsstelle und
+- 1. über die Art der vom Dachverband, den Trägern von Krankenanstalten, die über Landesgesundheitsfonds abgerechnet werden, und den Landesgesundheitsfonds vorzunehmenden Datenübermittlung sowie über die Gliederung der Merkmale der im § 6 Abs. 4 genannten Daten und den konkreten Datensatzaufbau einschließlich Formatierung,
+- 2. hinsichtlich der Generierung der Pseudonyme für die Patientinnen/Patienten und für die Leistungserbringerinnen/Leistungserbringer aus dem ambulanten extramuralen Bereich sowie der technischen und organisatorischen Rahmenbedingungen für die Pseudonymisierungen innerhalb der vom Dachverband zu betreibenden Pseudonymisierungsstelle und
 - 3. hinsichtlich der Einweg-Ableitung einer nicht rückrechenbaren Datensatz-ID aus der Aufnahmezahl oder der laufenden Abrechnungs-Nummer
 zu erlassen.
 
@@ -230,9 +230,9 @@ zu erlassen.
 (2) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen hat durch Verordnung nähere Bestimmungen über die zu erfassenden und zu meldenden Statistikdaten sowie über die Art der von den Trägern der Krankenanstalten vorzunehmenden Datenübermittlung und den konkreten Datensatzaufbau einschließlich Formatierung zu erlassen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40190684","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 8a","id":"NOR40210590","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 8a. Das Bundesministerium für Gesundheit und Frauen hat die vorgelegten Berichte gemäß §§ 7 und 8 der Bundesgesundheitsagentur, den Landesgesundheitsfonds, den Ländern, dem Hauptverband der österreichischen Sozialversicherungsträger und den Trägern der Sozialversicherung insoweit zu übermitteln, als dies zur Wahrnehmung der diesen obliegenden gesetzlichen Aufgaben erforderlich ist.
+§ 8a. Das Bundesministerium für Gesundheit und Frauen hat die vorgelegten Berichte gemäß §§ 7 und 8 der Bundesgesundheitsagentur, den Landesgesundheitsfonds, den Ländern, dem Dachverband der Sozialversicherungsträger und den Trägern der Sozialversicherung insoweit zu übermitteln, als dies zur Wahrnehmung der diesen obliegenden gesetzlichen Aufgaben erforderlich ist.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40190685","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
