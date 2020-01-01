@@ -13,10 +13,10 @@ language_status: "official"
 # Personenkraftwagen-Verbraucherinformationsverordnung 2018
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40209318","since":"2018-11-15"} -->
+<!-- {"label":"§ 1","id":"NOR40219540","since":"2020-01-01","amended_by":"BGBl. II Nr. 379/2019"} -->
 
 **Anwendungsbereich**
-§ 1. Diese Verordnung regelt die Bereitstellung von sachdienlichen, in sich widerspruchsfreien und verständlichen Informationen darüber, welche Kraftfahrzeuge der Fahrzeugklasse M1 gemäß der Richtlinie 2007/46/EG zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, ABl. Nr. L 263 vom 09.10.2007, S. 1, Teil A, zuletzt geändert durch die Verordnung (EU) 2017/2400 zur Durchführung der Verordnung (EG) Nr. 595/2009 hinsichtlich der Bestimmung der CO2-Emissionen und des Kraftstoffverbrauches von schweren Nutzfahrzeugen sowie zur Änderung der Richtlinie 2007/46/EG sowie der Verordnung (EU) Nr. 582/2011 der Kommission, ABl. Nr. L 349 vom 29.12.2017, S. 1, regelmäßig mit welchen einzelnen in Verkehr gebrachten flüssigen oder gasförmigen Kraftstoffen betankt werden können.
+§ 1. Diese Verordnung regelt die Bereitstellung von sachdienlichen, in sich widerspruchsfreien und verständlichen Informationen darüber, welche Kraftfahrzeuge der Fahrzeugklasse M1 gemäß Anhang II Teil A der Richtlinie 2007/46/EG zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, ABl. Nr. L 263 vom 09.10.2007, S. 1, zuletzt geändert durch die Verordnung (EU) 2019/543, ABl. Nr. L 95 vom 4.4.2019 S. 1, regelmäßig mit welchen einzelnen in Verkehr gebrachten flüssigen oder gasförmigen Kraftstoffen betankt werden können. Weiters wird die Bereitstellung von Informationen für Verbraucherinnen und Verbraucher durch geeignete Informationskampagnen über die Einführung des WLTP und seiner Folgen für die Kraftstoffverbrauchs-und CO2-Emissionswerte, insbesondere über den Anstieg dieser Werte gegenüber den nach dem NEFZ abgeleiteten Werten, und die Bedeutung der Werte aus den verschiedenen Prüfphasen geregelt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40209319","since":"2018-11-15"} -->
@@ -36,7 +36,7 @@ language_status: "official"
 - 11. „NEFZ“, Neuer Europäischer Fahrzyklus gemäß der Verordnung (EG) Nr. 692/2008 zur Durchführung und Änderung der Verordnung (EG) Nr. 715/2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge, ABl. Nr. L 199 vom 28.07.2008, S. 1 ist einVerfahren, welches festlegt, unter welchen Bedingungen und mit welchen Geschwindigkeitsabläufen ein Fahrzeug zur Ermittlung des Normverbrauches, des Kraftstoffverbrauches oder des Stromverbrauches und der CO2-Emissionen bei Fahrzeugen betrieben werden muss.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40209320","since":"2018-11-15"} -->
+<!-- {"label":"§ 3","id":"NOR40219541","since":"2020-01-01","amended_by":"BGBl. II Nr. 379/2019"} -->
 
 **Hinweis auf Kraftstoffverbrauch bzw. Stromverbrauch und CO2-Emissionen**
 § 3. (1) Die Größe des Hinweises gemäß § 4 Pkw-VIG beträgt 297 mm × 210 mm (DIN A4). Der Hinweis ist grundsätzlich in Hochformat und Farbdruck zu erstellen. Sollte einem Händler die Herstellung des Hinweises in Farbdruck auf Grund seiner EDV-Ausstattung nicht möglich sein und sind auch die anderen Händlerangaben am Personenkraftwagen in Schwarz-Weiß gedruckt, so kann auch für den Hinweis Schwarzweißdruck verwendet werden.
@@ -46,8 +46,8 @@ language_status: "official"
 - 3. Leistung in kW;
 - 4. Kraftstofftyp im Sinne der Eintragung der Antriebsart gemäß EG-Übereinstimmungsbescheinigung oder Einzelgenehmigungsbescheid;
 - 5. Verwendbare Kraftstoffe,Verbraucherinformation hinsichtlich der Tauglichkeit zur Verwendung von handelsüblichen Kraftstoffen gemäß der ÖNORM EN 16942 „Kraftstoffe – Identifizierung der Fahrzeug-Kompatibilität – Graphische Darstellung zur Verbraucherinformation“, ausgegeben am 15. November 2016;
-- 6. offizieller Kraftstoffverbrauch nach NEFZ in Liter je 100 Kilometer (l/100 km), in Kubikmeter je 100 Kilometer (m3/100 km) oder in Kilogramm je 100 Kilometer (kg/100 km) bzw. Stromverbrauch in Kilowattstunden je 100 Kilometer (kWh/100 km), bei mit CNG-betriebenen Fahrzeugen zusätzlich in Kilogramm je 100 Kilometer (kg/100 km), bis zur ersten Dezimalstelle nach dem Komma, ausgedrückt;
-- 7. offizielle spezifische CO2-Emissionen nach NEFZ, ausgedrückt in Gramm je Kilometer (g/km), auf eine ganze Zahl kaufmännisch gerundet; der Wert ist mittels eines Pfeiles auf der CO2-Skala zu markieren.
+- 6. offizieller Kraftstoffverbrauch nach WLTP in Liter je 100 Kilometer (l/100 km), in Kubikmeter je 100 Kilometer (m3/100 km), in Kilogramm je 100 Kilometer (kg/100 km) bzw. Stromverbrauch nach WLTP in Kilowattstunden je 100 Kilometer (kWh/100 km), bis zur ersten Dezimalstelle nach dem Komma, ausgedrückt;
+- 7. offizielle spezifische CO2-Emissionen nach WLTP, ausgedrückt in Gramm je Kilometer (g/km), auf eine ganze Zahl kaufmännisch gerundet; der Wert ist mittels eines Pfeiles auf der CO2-Skala zu markieren.
 (3) Die graphische Darstellung des Hinweises hat gemäß Anhang zu erfolgen. Der Hinweis hat folgende Angaben zu enthalten: offizieller Kraftstoffverbrauch und CO2-Emissionen sowie das der jeweiligen Kraftstoffart entsprechend der ÖNORM EN 16942; „Kraftstoffe – Identifizierung der Fahrzeug-Kompatibilität – Graphische Darstellung zur Verbraucherinformation“, ausgegeben am 15. November 2016 (erhältlich beim Austrian Standards Institute/Österreichischen Normungsinstitut, Heinestraße 38, 1021 Wien), zugeordnete geometrische Symbol.
 
 ## § 4
@@ -59,13 +59,13 @@ language_status: "official"
 (3) Werden Kraftstoffe mit metallischen Zusätzen an den Verbraucher abgegeben, so sind die entsprechenden Entnahmestellen mit dem Text „Enthält metallische Zusätze“ in einer angemessenen Größe in gut lesbarer Schriftart an einer deutlich sichtbaren Stelle zu kennzeichnen, wo auch die Informationen zum Kraftstofftyp angezeigt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40209322","since":"2018-11-15"} -->
+<!-- {"label":"§ 5","id":"NOR40219542","since":"2020-01-01","amended_by":"BGBl. II Nr. 379/2019"} -->
 
 **Leitfaden über Kraftstoffverbrauch, Stromverbrauch und CO2-Emissionen**
 § 5. (1) Der Leitfaden über den Kraftstoffverbrauch, Stromverbrauch und die CO2-Emissionen gemäß § 5 Pkw-VIG hat zumindest folgende Inhalte zu umfassen:
 - 1. eine auf Basis der gemäß § 8 Pkw-VIG seitens der Lieferanten vorzulegenden Angaben erstellte und aktualisierte Auflistung aller neuen Personenkraftwagenmodelle des aktuellen Modelljahrganges, die in Österreich zum Verkauf angeboten werden, aufgeschlüsselt nach Fabrikmarken in alphabetischer Reihenfolge;
-- 2. für jedes im Leitfaden angeführte Modell die Angabe des offiziellen Kraftstoffverbrauches nach NEFZ in Litern je 100 Kilometer (l/100 km) in Kubikmeter je 100 Kilometer (m3/100 km) oder in Kilogramm je 100 Kilometer (kg/100 km) bzw.zur Angabe des Stromverbrauches in Kilowattstunden je 100 Kilometer (kWh/100 km), bei mit CNG-betriebenen Fahrzeugen zusätzlich in Kilogramm je 100 Kilometer (kg/100 km), bis zur ersten Dezimalstelle nach dem Komma, sowie die offiziellen spezifischen CO2-Emissionswerte in Gramm je Kilometer (g/km), kaufmännisch auf eine ganze Zahl gerundet;
-- 3. für jeden Kraftstofftyp soll der im Zuge des Genehmigungsverfahrens jeweils ermittelte kombinierte Kraftstoffverbrauch nach NEFZ bzw. der in der EG-Übereinstimmungsbescheinigung oder der im Einzelgenehmigungsbescheid angegebene Wert nach NEFZ aufgelistet werden. Es soll eine hervorgehobene Auflistung der zehn sparsamsten neuen Personenkraftwagenmodelle erfolgen, wobei an oberster Stelle das Modell mit den niedrigsten CO2-Emissionswerten anzugeben ist. Für jedes Fahrzeug sind das Modell, der numerische Wert des offiziellen Kraftstoffverbrauches und die offiziellen spezifischen CO2-Emissionswerte anzugeben;
+- 2. für jedes im Leitfaden angeführte Modell die Angabe des offiziellen Kraftstoffverbrauches nach WLTP in Litern je 100 Kilometer (l/100 km), in Kubikmeter je 100 Kilometer (m3/100 km), in Kilogramm je 100 Kilometer (kg/100 km) bzw. zur Angabe des Stromverbrauches nach WLTP in Kilowattstunden je 100 Kilometer (kWh/100 km), bis zur ersten Dezimalstelle nach dem Komma, sowie die offiziellen spezifischen CO2-Emissionswerte in Gramm je Kilometer (g/km), kaufmännisch auf eine ganze Zahl gerundet. Werden mehrere Varianten und/oder Versionen unter einem Modell zusammengefasst, sollten die angegebenen Werte die des Einzelfahrzeugs sein, das innerhalb der Gruppe die höchsten Werte aufweist;
+- 3. für jeden Kraftstofftyp soll der im Zuge des Genehmigungsverfahrens jeweils ermittelte kombinierte Kraftstoffverbrauch nach WLTP bzw. der in der EG-Übereinstimmungsbescheinigung oder der im Einzelgenehmigungsbescheid angegebene Wert nach WLTP aufgelistet werden. Es soll eine hervorgehobene Auflistung der zehn sparsamsten neuen Personenkraftwagenmodelle erfolgen, wobei an oberster Stelle das Modell mit den niedrigsten CO2-Emissionswerten anzugeben ist. Für jedes Fahrzeug sind das Modell, der numerische Wert des offiziellen Kraftstoffverbrauches und die offiziellen spezifischen CO2-Emissionswerte anzugeben;
 - 4. einen von der Bundesministerin für Nachhaltigkeit und Tourismus zur Verfügung gestellten Text über die Kraftstoffverbrauch reduzierende Benützung von Personenkraftwagen;
 - 5. eine von der Bundesministerin für Nachhaltigkeit und Tourismus zur Verfügung gestellte Erläuterung der Auswirkungen von Treibhausgasemissionen, der möglichen Klimaänderungen und des Einflusses von Fahrzeugen sowie Erläuterungen über die zur Verfügung stehenden Kraftstoffe und ihre Umweltauswirkungen;
 - 6. einen von der Bundesministerin für Nachhaltigkeit und Tourismus zur Verfügung gestellten Text über die Zielvorgabe der Europäischen Union für die durchschnittlichen CO2-Emissionen neuer Personenkraftwagen sowie über die Frist zur Erreichung dieses Ziels;
@@ -75,7 +75,7 @@ language_status: "official"
 (3) Sofern eine im Internet abrufbare Version des Leitfadens bereitgehalten wird, hat diese zumindest die Informationen gemäß Abs. 1 Z 1 bis 7 und einen Verweis auf eine gedruckte Version des Leitfadens zu enthalten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40209323","since":"2018-11-15"} -->
+<!-- {"label":"§ 6","id":"NOR40219543","since":"2020-01-01","amended_by":"BGBl. II Nr. 379/2019"} -->
 
 **Aushang bzw. Anzeige**
 § 6. Aushang bzw. Anzeige gemäß § 6 Pkw-VIG haben zumindest folgenden Anforderungen zu genügen:
@@ -83,7 +83,7 @@ language_status: "official"
 - 2. Wird eine elektronische Anzeige verwendet, hat die Mindestgröße des Bildschirms 25 cm × 32 cm (17 Zoll) zu betragen. Die Informationen können unter Verwendung von Rolltechniken (Scrolling) gezeigt werden.
 - 3. Die Angaben haben gut lesbar zu sein.
 - 4. Die Personenkraftwagenmodelle sind in Gruppen, getrennt nach Kraftstofftyp im Sinne der Eintragung der Antriebsart und des Kraftstoffes gemäß EG-Übereinstimmungsbescheinigung bzw. Einzelgenehmigungsbescheid des Kraftfahrzeuges, aufzulisten. Bei jedem Kraftstofftyp sind die einzelnen Modelle in aufsteigender Reihenfolge der CO2-Emissionen aufzulisten, wobei das Modell mit dem geringsten offiziellen Kraftstoffverbrauch an erster Stelle steht.
-- 5. Für jedes Personenkraftwagenmodell auf der Liste sind die Handelsbezeichnung, der numerische Wert des offiziellen Kraftstoffverbrauches bzw. Stromverbrauches nach NEFZ sowie der Wert der offiziellen spezifischen CO2-Emissionen anzugeben. Der offizielle Kraftstoffverbrauch ist in Litern je 100 Kilometer (l/100 km) bzw. in Kubikmeter je 100 Kilometer (m3/100 km) oder in Kilogramm je 100 Kilometer (kg/100 km) bzw. zur Angabe des Stromverbrauches in Kilowattstunden je 100 Kilometer (kWh/100 km), bei mit CNG-betriebenen Fahrzeugen zusätzlich in Kilogramm je 100 Kilometer (kg/100 km) bis zur ersten Dezimalstelle nach dem Komma, auszudrücken. Der offizielle spezifische CO2-Emissionswert nach NEFZ ist in Gramm je Kilometer (g/km) kaufmännisch auf eine ganze Zahl gerundet anzugeben. Aushang bzw. Anzeige sind nach folgenden Muster zu erstellen:
+- 5. Für jedes Personenkraftwagenmodell auf der Liste sind die Handelsbezeichnung, der numerische Wert des offiziellen Kraftstoffverbrauches bzw. Stromverbrauches nach WLTP sowie der Wert der offiziellen spezifischen CO2-Emissionen anzugeben. Der offizielle Kraftstoffverbrauch ist in Litern je 100 Kilometer (l/100 km), in Kubikmeter je 100 Kilometer (m3/100 km), in Kilogramm je 100 Kilometer (kg/100 km) bzw. zur Angabe des Stromverbrauches nach WLTP in Kilowattstunden je 100 Kilometer (kWh/100 km), bis zur ersten Dezimalstelle nach dem Komma, auszudrücken. Der offizielle spezifische CO2-Emissionswert nach WLTP ist in Gramm je Kilometer (g/km) kaufmännisch auf eine ganze Zahl gerundet anzugeben. Aushang bzw. Anzeige sind nach folgenden Muster zu erstellen:
 | Kraftstoffart | Modell | Kraftstoffverbrauch | CO2-Emissionen |
 | Benzin |
 | Kraftstoffart | Modell | Kraftstoffverbrauch | CO2-Emissionen |
@@ -96,20 +96,30 @@ language_status: "official"
 | Erdgas (CNG) |
 | Kraftstoffart | Modell | Kraftstoffverbrauch | CO2-Emissionen |
 | Wasserstoff |
-| Plug-In Hybridfahrzeuge bzw. Range Extender Fahrzeuge sind in der Kategorie „Elektro“ unter Angabe sowohl des fossilen (Benzin, Diesel) als auch des elektrischen Verbrauches, aufzulisten. |
+Plug-In Hybridfahrzeuge bzw. Range Extender Fahrzeuge sind in der Kategorie „Elektro“ unter Angabe sowohl des fossilen (Benzin, Diesel) als auch des elektrischen Verbrauches, aufzulisten.“
 - 6. Folgender Hinweis auf den Leitfaden über den Kraftstoffverbrauch, Stromverbrauch und die CO2-Emissionen hat auf Aushang bzw. Anzeige zu erscheinen: „Ein Leitfaden über den Kraftstoffverbrauch, Stromverbrauch und die CO2-Emissionen, der Daten für alle neuen Personenkraftwagenmodelle enthält, ist kostenlos an allen Verkaufsorten erhältlich.“ Auf einer elektronischen Anzeige muss dieser Hinweis ständig sichtbar sein.
 - 7. Auf Aushang bzw. Anzeige ist folgender Text zu vermerken: „Der Kraftstoffverbrauch bzw. der Stromverbrauch und der CO2- Ausstoß eines Fahrzeugs sind nicht nur von der effizienten Ausnutzung des Kraftstoffes durch das Fahrzeug, sondern auch vom Fahrstil sowie von anderen nicht technischen Faktoren abhängig. CO2 ist das für die Erderwärmung hauptsächlich verantwortliche Treibhausgas.“ Auf einer elektronischen Anzeige muss dieser Hinweis ständig sichtbar sein.
 - 8. Aushang bzw. Anzeige sind mindestens alle sechs Monate zu aktualisieren. Wird eine elektronische Anzeige verwendet, sind die Angaben mindestens alle drei Monate zu aktualisieren. Zwischen den Aktualisierungen sind die Angaben zu neuen Personenkraftwagenmodellen am Ende der Liste hinzuzufügen.
 - 9. Im Falle der Verwendung eines Bildschirmes ist dieser so anzubringen, dass er die Aufmerksamkeit des Verbrauchers mindestens ebenso stark erregt wie ein Aushang oder eine sonstige Anzeige.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40209324","since":"2018-11-15"} -->
+<!-- {"label":"§ 7","id":"NOR40219544","since":"2020-01-01","amended_by":"BGBl. II Nr. 379/2019"} -->
 
-**Angaben über Kraftstoffverbrauch, Stromverbrauch und CO2-Emissionen in Werbeschriften**
+**Angaben über Kraftstoffverbrauch, Stromverbrauch und CO2-Emissionen in Werbeschriften und Informationskampagnen**
 § 7. Angaben in Werbeschriften gemäß § 7 Pkw-VIG haben zumindest folgende Anforderungen zu erfüllen:
 - 1. Die Angaben haben gut lesbar und nicht weniger hervorgehoben als die hauptsächliche Werbebotschaft zu sein.
 - 2. Die Angaben haben bereits bei flüchtigem Lesen leicht verständlich zu sein.
-- 3. Die offiziellen Kraftstoffverbrauchs – bzw. Stromverbrauchswerte und CO2-Emissionen nach NEFZ müssen für alle in der Werbeschrift genannten unterschiedlichen Fahrzeugmodelle angegeben werden. Wird für mehrere Modelle geworben, sind entweder die Kraftstoffverbrauchswerte und Stromverbrauchswerte aller Modelle oder die jeweiligen Spannweiten zwischen ungünstigstem und günstigstem Kraftstoff – bzw. Stromverbrauch anzuführen. Der offizielle Kraftstoffverbrauch ist in Litern je 100 Kilometer (l/100 km), in Kubikmeter je 100 Kilometer (m3/100 km) oder in Kilogramm je 100 Kilometer (kg/100) bzw. zur Angabe des Stromverbrauches in Kilowattstunden je 100 Kilometer (kWh/100 km), bei mit CNG-betriebenen Fahrzeugen zusätzlich in Kilogramm je 100 Kilometer (kg/100 km) bis zur ersten Dezimalstelle nach dem Komma, auszudrücken. Der offizielle spezifische CO2-Emissionswert ist in Gramm je Kilometer (g/km) kaufmännisch auf eine ganze Zahl gerundet anzugeben.
+- 3. Die offiziellen Kraftstoffverbrauchs – bzw. Stromverbrauchswerte und CO2-Emissionen nach WLTP müssen für alle in der Werbeschrift genannten unterschiedlichen Fahrzeugmodelle angegeben werden. Wird für mehrere Modelle geworben, sind entweder die Kraftstoffverbrauchswerte und Stromverbrauchswerte aller Modelle oder die jeweiligen Spannweiten zwischen ungünstigstem und günstigstem Kraftstoff – bzw. Stromverbrauch anzuführen. Der offizielle Kraftstoffverbrauch ist in Litern je 100 Kilometer (l/100 km), in Kubikmeter je 100 Kilometer (m3/100 km), in Kilogramm je 100 Kilometer (kg/100) bzw. zur Angabe des Stromverbrauches nach WLTP in Kilowattstunden je 100 Kilometer (kWh/100 km) bis zur ersten Dezimalstelle nach dem Komma, auszudrücken. Der offizielle spezifische CO2-Emissionswert ist in Gramm je Kilometer (g/km) kaufmännisch auf eine ganze Zahl gerundet anzugeben.
+- 4. Wird in der Werbeschrift lediglich auf die Fabrikmarke und nicht auf ein bestimmtes Modell verwiesen, müssen der Kraftstoffverbrauch bzw. der Stromverbrauch und die CO2-Emissionswerte nicht angegeben werden.
+- 5. Werbematerial, das auf ein bestimmtes Modell bzw. eine bestimmte Version oder Variante eines neuen Personenkraftwagens verweist, hat Angaben zum offiziellen Kraftstoffverbrauch und zu den offiziellen spezifischen CO2-Emissionswerten des Fahrzeugs zu enthalten, auf das sich das Material bezieht. Wird mehr als ein Modell genannt, müssen die Angaben den offiziellen Kraftstoffverbrauch und die offiziellen spezifischen CO2-Emissionswerte aller Fahrzeuge, auf die sich das Material bezieht, oder die Spanne zwischen dem schlechtesten und dem besten Wert aller Fahrzeuge, auf die sich das Material bezieht, umfassen. Bei Fahrzeugen, die nach dem WLTP typgenehmigt wurden, sollten der schlechteste und der beste Wert die Werte von neuen, am Markt erhältlichen Personenkraftwagen widerspiegeln, die in die Übereinstimmungsbescheinigung eingetragen sind.
+- 6. Elektronisch verbreitetes Werbematerial, mit dem Verbraucherinnen oder Verbraucher ein spezifisches Fahrzeug konfigurieren können, wie Online-Fahrzeugkonfiguratoren, soll der Verbraucherin oder dem Verbraucher deutlich aufzeigen, wie sich Unterschiede bei der spezifischen Ausrüstung und der Zusatzausrüstung auf nach dem WLTP typgenehmigte und gemessene Kraftstoffverbrauchs- und CO2-Emissionswerte auswirken.
+- 7. Verbraucherinnen und Verbraucher sind über die Änderungen bei den Kraftstoffverbrauchs- und CO2-Emissionswerten, die sich aus der Einführung des WLTP ergeben, und über die Folgen dieser Änderungen zum Zeitpunkt der Zulassung zu informieren, bevor sie sich zum Fahrzeugkauf entscheiden.
+- 8. Die offiziellen Kraftstoffverbrauchs- und offiziellen spezifischen CO2-Emissionswerte müssen zumindest die nach dem entsprechenden Prüfverfahren gemessenen „kombinierten“, bei extern aufladbaren Hybridelektrofahrzeugen jedoch die „gewichtet, kombinierten“ Werte, umfassen.
+- 9. Werden den Verbraucherinnen und Verbrauchern in anderer Form als den gemäß der Richtlinie 1999/94/EG erforderlichen Hinweisen, Leitfäden, Aushängen oder Werbeschriften sowie -material Angaben zum Kraftstoffverbrauch oder zu den CO2-Emissionen bereitgestellt, die auf nichtharmonisierten Prüfprotokollen im Rahmen freiwilliger Regelungen der Hersteller beruhen, müssen solche Angaben folgenden Hinweis enthalten: „Die angegebenen Kraftstoffverbrauchs- und CO2-Emissionswerte beruhen auf nichtharmonisierten Prüfprotokollen und dienen lediglich der Information. Für einen Vergleich der auf einem harmonisierten EU-Prüfprotokoll beruhenden Kraftstoffverbrauchs- und CO2-Emissionswerte sollten offizielle Kraftstoffverbrauchs- und CO2-Emissionswerte herangezogen werden, wie sie auf www.autoverbrauch.at dargestellt sind“.
+- 10. Informationskampagnen über die Einführung des WLTP sollen folgende Punkte erklären:
+  - a) WLTP und seine Folgen für die Kraftstoffverbrauchs- und CO2-Emissionswerte
+  - b) Anstieg der WLTP-Werte gegenüber den nach dem NEFZ abgeleiteten Werten und
+  - c) Bedeutung der unterschiedlichen Werte aus den verschiedenen Prüfphasen.
 Wird in der Werbeschrift lediglich auf die Fabrikmarke und nicht auf ein bestimmtes Modell verwiesen, müssen der Kraftstoffverbrauch bzw. der Stromverbrauch und die CO2-Emissionswerte nicht angegeben werden.
 
 ## § 8
@@ -122,10 +132,11 @@ Wird in der Werbeschrift lediglich auf die Fabrikmarke und nicht auf ein bestimm
 - 3. Richtlinie 2014/94/EU über den Aufbau der Infrastruktur für alternative Kraftstoffe, ABl. Nr. L 307 vom 28.10.2014 S. 1.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40209326","since":"2018-11-15"} -->
+<!-- {"label":"§ 9","id":"NOR40219545","since":"2020-01-01","amended_by":"BGBl. II Nr. 379/2019"} -->
 
 **In- und Außerkrafttreten**
-§ 9. Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft; gleichzeitig tritt die Personenkraftwagen-Verbraucherinformationsverordnung – Pkw-VIV, BGBl. II Nr. 187/2006, außer Kraft.
+§ 9. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft; gleichzeitig tritt die Personenkraftwagen-Verbraucherinformationsverordnung – Pkw-VIV, BGBl. II Nr. 187/2006, außer Kraft.
+(2) § 1, § 3 Abs. 2 Z 6 und 7, § 5 Abs. 1 Z 2 und 3, § 6 Z 5, § 7 Z 3 bis 10 samt Überschrift und § 9 in der Fassung des BGBl. II Nr. 379/2019 treten mit 1. Jänner 2020 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40219546","since":"2019-12-06","amended_by":"BGBl. II Nr. 379/2019"} -->
