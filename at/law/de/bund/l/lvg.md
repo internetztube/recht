@@ -337,13 +337,13 @@ an Dienstleistung entfallen.
 **Entgelt**
 § 18. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
 | in der Entlohnungsstufe | Euro |
-| 1 | 2 719,9 |
-| 2 | 3 095,9 |
-| 3 | 3 473,0 |
-| 4 | 3 850,1 |
-| 5 | 4 227,4 |
-| 6 | 4 604,6 |
-| 7 | 4 837,7 |
+| 1 | 2 781,1 |
+| 2 | 3 165,6 |
+| 3 | 3 551,1 |
+| 4 | 3 936,7 |
+| 5 | 4 322,5 |
+| 6 | 4 708,2 |
+| 7 | 4 946,5 |
 (2) Bei der Anwendung des § 15 VBG gelten
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
 - 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen.
