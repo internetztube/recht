@@ -2286,9 +2286,9 @@ zur Gänze unterbleibt.
 - 2. bei einem Lehrer, der auf Grund der Diensteinteilung an sechs Tagen der Woche Unterricht zu erteilen hat, ein Sechstel
 der Vergütung gemäß Abs. 1 und 2. Unterbleibt der Unterricht während einer gesamten Woche, ist die Vergütung gemäß Abs. 1 und 2 (mit Ausnahme des Abs. 5 Z 6) zur Gänze einzustellen.
 (8) Einem Lehrer, der außerhalb seiner laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten gehinderten Lehrers herangezogen wird, gebührt für jede Vertretungsstunde, die in der jeweiligen Woche über eine Vertretungsstunde und im jeweiligen Unterrichtsjahr über zehn Vertretungsstunden hinausgeht, eine Vergütung. Diese Vergütung beträgt
-- 1. 37,8 € für Lehrer der Verwendungsgruppen L 1 und L PH,
-- 2. 32,4 € für Lehrer anderer Verwendungsgruppen.
-Für die Lehrer, auf die Abs. 4 anzuwenden ist, beträgt diese Vergütung für die Verwendungsgruppe L 1 33,4 €, für andere Verwendungsgruppen 29,2 €. Auf Lehrpersonen, auf die Abs. 12 anzuwenden ist, tritt an die Stelle von zehn Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden.
+- 1. 38,7 € für Lehrer der Verwendungsgruppen L 1 und L PH,
+- 2. 33,1 € für Lehrer anderer Verwendungsgruppen.
+Für die Lehrer, auf die Abs. 4 anzuwenden ist, beträgt diese Vergütung für die Verwendungsgruppe L 1 34,2 €, für andere Verwendungsgruppen 29,9 €. Auf Lehrpersonen, auf die Abs. 12 anzuwenden ist, tritt an die Stelle von zehn Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden.
 (8a) Für die Vertretung eines Lehrers, der an der Erfüllung seiner Erziehertätigkeit oder Aufsichtsführung gemäß den §§ 10 und 12 Abs. 3 BLVG gehindert ist, gebühren die in Abs. 8 Z 1 und 2 genannten Beträge im Ausmaß von
 - 1. 50% für eine Beschäftigungsstunde an Werktagen,
 - 2. 25% für eine Nachtdienststunde an Werktagen oder je Stunde einer Tätigkeit nach § 10 Abs. 6 BLVG,
@@ -2305,7 +2305,7 @@ Wird die Nachtdienststunde an einer im § 10 Abs. 5 BLVG angeführten Lehranstal
 (11) Stunden einer Aufsichtsführung während der Klausurprüfung im Rahmen einer Reifeprüfung, einer Reife- und Diplomprüfung, einer Diplomprüfung gemäß dem Schulorganisationsgesetz, BGBl. Nr. 242/1962, und einer Abschlussprüfung gelten unter den Voraussetzungen des Abs. 8 erster Satz als Vertretungsstunden im Sinne der Abs. 8 bis 10.
 (12) Auf einen Lehrer, dessen Lehrverpflichtung nach den §§ 50a, 50b oder 50e BDG 1979 oder nach § 8 BLVG herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt, sind die Abs. 1 bis 11 mit folgenden Abweichungen anzuwenden:
 - 1. Die herabgesetzte Lehrverpflichtung des Lehrers gilt als wöchentliche Lehrverpflichtung im Sinne des Abs. 1.
-- 2. Für Zeiten, mit denen der Lehrer lediglich das Ausmaß der herabgesetzten und nicht einer vollen Lehrverpflichtung überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Gehaltes des Lehrers.
+- 2. Für Zeiten, mit denen der Lehrer lediglich das Ausmaß der herabgesetzten – und nicht einer vollen – Lehrverpflichtung überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Gehaltes des Lehrers.
 (13) Der Lehrer kann durch Erklärung bewirken, dass Mehrdienstleistungen, die mit einer Vergütung gemäß Abs. 2 (gegebenenfalls in Verbindung mit Abs. 4) abzugelten wären, zur Gänze oder zu einem bestimmten Hundertsatz nicht zu vergüten sind, sondern mit der Zahl von Unterrichtsstunden im Sinne des Abs. 2 (Wochen-Werteinheiten) seinem Zeitkonto gutgeschrieben werden (Teilgutschrift).
 (14) Die Erklärung gemäß Abs. 13 bezieht sich auf ein Unterrichtsjahr. Sie ist bis 30. September des betreffenden Unterrichtsjahres abzugeben und ist unwiderruflich.
 (15) Die von Erklärungen gemäß Abs. 13 und 14 erfassten Unterrichtsjahre bilden die Ansparphase. Die Summe der während der Ansparphase je Unterrichtsjahr erworbenen Teilgutschriften bildet die Gesamtgutschrift. Die jeweiligen Teilgutschriften und die Gesamtgutschrift sind dem Lehrer auf Verlangen einmal jährlich mitzuteilen.
@@ -2520,9 +2520,9 @@ für jede vorzubereitende Kandidatin oder jeden vorzubereitenden Kandidaten. Abs
 **Gehalt**
 § 65. (1) Der Beamtin oder dem Beamten des Schulqualitätsmanagements gebührt ein Fixgehalt. Das Fixgehalt wird durch die Fixgehaltsstufe bestimmt und beträgt
 | in der Fixgehaltsstufe | Euro |
-| 1 | 5 447,1 |
-| 2 | 6 132,6 |
-| 3 | 6 713,9 |
+| 1 | 5 569,7 |
+| 2 | 6 270,6 |
+| 3 | 6 865,0 |
 (2) Das Fixgehalt der Beamtin oder des Beamten des Schulqualitätsmanagements beginnt mit der Fixgehaltsstufe 1.
 (3) Die Beamtin oder der Beamte des Schulqualitätsmanagements rückt nach jeweils fünf Jahren in die nächsthöhere für sie oder ihn vorgesehene Fixgehaltsstufe vor. Zeiten, in denen die Beamtin oder der Beamte mit der Funktion Schulqualitätsmanagement betraut war, sind für die Vorrückung anzurechnen. § 8 Abs. 3 und § 10 sind auf die Vorrückung mit der Maßgabe anzuwenden, dass sich § 10 Abs. 2 auf die im ersten Satz genannte Vorrückungsfrist bezieht.
 (4) Zeiten als Leiterin oder Leiter einer Schule (eines Schulclusters) oder als Abteilungsvorständin oder Abteilungsvorstand an berufsbildenden höheren Schulen (ausgenommen an Bildungsanstalten) oder als Beamtin oder Beamter in der Schulevaluation sowie Zeiten, in denen die Beamtin oder der Beamte mit einer dieser Funktionen betraut war, sind bis zum Höchstausmaß von fünf Jahren für die Vorrückung in die Fixgehaltsstufe 2 anzurechnen.
