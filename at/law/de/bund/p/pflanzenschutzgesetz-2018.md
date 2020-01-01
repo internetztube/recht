@@ -13,7 +13,7 @@ language_status: "official"
 # Pflanzenschutzgesetz 2018
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40204865","since":"2019-12-14"} -->
+<!-- {"label":"§ 1","id":"NOR40219734","since":"2020-01-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 **Anwendungsbereich**
 § 1. (1) Dieses Bundesgesetz legt Begleitmaßnahmen zur Durchführung folgender Verordnungen der Europäischen Union fest:
@@ -25,18 +25,17 @@ language_status: "official"
 - 2. die natürliche Rundung seiner Oberfläche durch Sägen, Hacken oder Spalten nicht erhalten geblieben ist oder
 - 3. es sich um Plättchen, Schnitzeln, Sägespäne, Holzabfälle oder Holzausschuss handelt.
 (3) Dieses Bundesgesetz ist auf Holz, unabhängig davon, ob die Voraussetzungen des Abs. 2 erfüllt sind, auch dann anzuwenden, wenn es bei der Beförderung von Gegenständen aller Art in Form von Staumaterial, Stapelholz, Paletten oder Verpackungsmaterial verwendet wird oder dafür vorgesehen ist, unabhängig davon, ob es als Verpackungsmaterial tatsächlich für den Transport von Waren verwendet wird, sofern es eine Gefahr für die Pflanzengesundheit darstellt.
-(4) (Grundsatzbestimmung) Dieses Bundesgesetz betrifft nicht die im Forstgesetz 1975, BGBl. Nr. 440/1975, vorgesehenen Maßnahmen zum Schutz von Pflanzen. Abweichend davon gelten die Verpflichtungen nach diesem Bundesgesetz jedoch auch dann für Grundflächen, auf die die Bestimmungen des Forstgesetzes Anwendung finden, wenn diese unmittelbar an landwirtschaftlich oder gärtnerisch genutzte Grundflächen angrenzen und dies im Interesse des Pflanzenschutzes geboten ist.
-(5) (Grundsatzbestimmung) Dieses Bundesgesetz betrifft weiters nicht den Schutz vor Schädigungen der Pflanzen durch jagdbare Tiere.
+(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 14/2019, vgl. Art. 151 Abs. 63 Z 4 B-VG, BGBl. Nr. 1/1930 idF BGBl. I Nr. 14/2019)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40204866","since":"2019-12-14"} -->
+<!-- {"label":"§ 2","id":"NOR40219738","since":"2020-01-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 **Amtliche Stellen**
 § 2. (1) Amtliche Stellen im Sinne dieses Bundesgesetzes sind:
 - 1. auf nationaler Ebene: die Bundesministerin für Nachhaltigkeit und Tourismus sowie das Bundesamt für Wald und das Bundesamt für Ernährungssicherheit;
 - 2. auf regionaler Ebene: der Landeshauptmann, der zur Durchführung von Verfahren einschließlich der Erlassung von Bescheiden – wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist – die nachgeordneten Behörden mit Verordnung ermächtigen kann;
 - 3. juristische Personen des öffentlichen oder privaten Rechts, sofern ihnen die amtlichen Stellen gemäß Z 1 oder Z 2 Aufgaben, einschließlich Laboruntersuchungen, gemäß diesem Bundesgesetz, die unter ihrer Aufsicht und Kontrolle zu erfüllen sind, mit Verordnung übertragen haben.
-(2) (Grundsatzbestimmung) Die Landesgesetzgebung hat vorzusehen, dass die zuständigen Behörden juristischen Personen des öffentlichen oder privaten Rechts Aufgaben der Durchführung des Pflanzenschutzes, einschließlich Laboruntersuchungen, die unter ihrer Aufsicht und Kontrolle zu erfüllen sind, übertragen können.
+(Abs. 2 aufgehoben durch BGBl. I Nr. 14/2019, vgl. Art. 151 Abs. 63 Z 4 B-VG, BGBl. Nr. 1/1930 idF BGBl. I Nr. 14/2019)
 (3) Die amtlichen Stellen sowie die mit der Vollziehung der die grundsätzlichen Bestimmungen dieses Bundesgesetzes ausführenden Landesgesetze betrauten Behörden (Pflanzenschutzdienste der Länder) bilden in ihrer Gesamtheit den Amtlichen Österreichischen Pflanzenschutzdienst.
 
 ## § 3
@@ -65,22 +64,13 @@ Hinsichtlich der Artikel 100 bis 102 der Verordnung (EU) 2016/2031 besteht im Fa
 - 2. Verordnung (EU) 2017/625: Art. 4 bis 14, 22 und 28 bis 42,
 jeweils hinsichtlich des Verbringens im Gemeinsamen Markt oder der Ausfuhr in Drittländer.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR40204869","since":"2019-12-14"} -->
-
-**Zuständigkeit in Landesverwaltung**
-§ 5. (Grundsatzbestimmung) Die Landesgesetzgebung hat vorzusehen, dass für die Vollziehung folgender Bestimmungen Landesbehörden zuständig gemacht werden:
-- 1. Verordnung (EU) 2016/2031: Artikel 8 bis 13, 15 bis 20, 22 bis 27, 29, 31, 48, 58 und 60 bis 64,
-- 2. Verordnung (EU) 2017/625: Artikel 4 bis 14, 22 und 28 bis 42,
-jeweils hinsichtlich der Zuständigkeiten gemäß Art. 12 B-VG.
-
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40204870","since":"2019-12-14"} -->
+<!-- {"label":"§ 6","id":"NOR40219739","since":"2020-01-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 **Kontrollorgane**
 § 6. (1) Kontrollorgane haben den Anforderungen der Artikel 30 bis 32 der Verordnung (EU) 2017/625 zu entsprechen.
 (2) Die Bundesministerin für Nachhaltigkeit und Tourismus kann, insbesondere zur weiteren Ausführung von Vorgaben der Europäischen Union, nähere Vorschriften über die Aus- und Weiterbildung von Kontrollorganen mit Verordnung erlassen.
-(3) (Grundsatzbestimmung) Die Landesgesetzgebung kann vorsehen, dass insbesondere zur weiteren Ausführung von Vorgaben der Europäischen Union, nähere Vorschriften über die Aus- und Weiterbildung von Kontrollorganen erlassen werden können.
+(Abs. 3 aufgehoben durch BGBl. I Nr. 14/2019, vgl. Art. 151 Abs. 63 Z 4 B-VG, BGBl. Nr. 1/1930 idF BGBl. I Nr. 14/2019)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40204871","since":"2019-12-14"} -->
@@ -146,35 +136,18 @@ festzulegen.
 (4) Soweit Tätigkeiten von Organen des Bundesamtes für Ernährungssicherheit durchgeführt werden, ist für die in den Abs. 2 und 4 angeführte Verrechnung § 19 Abs. 15 des Gesundheits- und Ernährungssicherheitsgesetzes anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40204875","since":"2019-12-14"} -->
+<!-- {"label":"§ 11","id":"NOR40219740","since":"2020-01-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 **Kostentragung**
-§ 11. (1) (Grundsatzbestimmung) Die Landesgesetzgebung hat vorzusehen, dass alle Eigentümer und sonstigen Verfügungsberechtigten von Grundstücken, Baulichkeiten und Transportmitteln die Kosten behördlich angeordneter oder von der Behörde selbst durchgeführter Bekämpfungsmaßnahmen zu tragen haben, soweit diese nicht aus öffentlichen Mitteln bestritten werden, sowie dass für die sonstigen Tätigkeiten der zuständigen Behörde in Vollziehung der dieses Bundesgesetz ausführenden Landesgesetze Gebühren erhoben werden können.
+§ 11. (Abs. 1 aufgehoben durch BGBl. I Nr. 14/2019, vgl. Art. 151 Abs. 63 Z 4 B-VG, BGBl. Nr. 1/1930 idF BGBl. I Nr. 14/2019)
 (2) Alle Eigentümer und sonstigen Verfügungsberechtigten von Pflanzen, Pflanzenerzeugnissen oder sonstigen geregelten Gegenständen, einschließlich der Transportmittel, haben die Kosten behördlich angeordneter oder von der Behörde selbst durchgeführter Bekämpfungsmaßnahmen zu tragen. Registrierte Unternehmer haben die Kosten für den Erwerb der Kenntnisse im Sinne des Artikel 89 der Verordnung (EU) 2016/2031 selbst zu tragen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40204876","since":"2019-12-14"} -->
+<!-- {"label":"§ 12","id":"NOR40219741","since":"2020-01-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 **Pflanzenschutzmaßnahmen**
-§ 12. (1) (Grundsatzbestimmung) Die Landesgesetzgebung hat vorzusehen:
-- 1. die Verpflichtung der Unternehmer im Sinne des Artikel 2 Z 9 der Verordnung (EU) 2016/2031, Eigentümer und sonstigen Verfügungsberechtigten von Grundstücken, Baulichkeiten und Transportmitteln, auf oder in denen sich Pflanzen, Pflanzenerzeugnisse oder andere Gegenstände, die als Überträger von Schädlingen gemäß Artikel 1 der Verordnung (EU) 2016/2031 in Betracht kommen, befinden, diese Grundstücke, Baulichkeiten oder Transportmittel sowie Pflanzen und Pflanzenerzeugnisse frei von solchen Schädlingen zu halten und jedes Auftreten oder jeden Verdacht des Auftretens solcher Schädlinge der zuständigen Behörde zu melden und die ihnen von dieser aufgetragenen Maßnahmen durchzuführen oder die Durchführung von Maßnahmen sowie das Betreten ihrer Grundstücke, Baulichkeiten oder Transportmittel durch die Behörde, auch zum Zwecke der Überwachung, zu dulden sowie die zur Durchführung dieser Maßnahmen erforderlichen Auskünfte zu gewähren;
-- 2. die Überwachung von Grundstücken, Baulichkeiten und Transportmitteln, auf bzw. in denen Schädlinge auftreten können, sowie erforderlichenfalls eine örtliche Beschränkung oder ein Verbot des örtlichen Verbringens von Pflanzen und Pflanzenerzeugnissen, Schädlingen sowie Überträgern von Schädlingen durch die zuständige Behörde;
-- 3. das Verbot oder die Einschränkung des Anbaus bestimmter Pflanzenarten oder der Verwendung bestimmter Kultursubstrate im Interesse des Pflanzenschutzes;
-- 4. die Anwendung und die Überwachung bestimmter Pflanzenschutzverfahren sowie die Einhaltung bestimmter Fruchtfolgen;
-- 5. Maßnahmen zur Beschränkung oder Sperre der Nutzung von Grundstücken, die von Schädlingen in einem gefahrdrohenden Ausmaß befallen oder eines solchen Befalles verdächtig oder gefährdet sind, sowie zur Vernichtung, Entseuchung oder Entwesung von Befallsgegenständen, des Bodens, von Kultursubstraten oder Räumlichkeiten;
-- 6. die Möglichkeit der Begleitung von Kontrollorganen durch Sachverständige der Kommission der Europäischen Union bei der Durchführung von Tätigkeiten nach den dieses Bundesgesetz ausführenden Landesgesetzen, soweit dies zur Erfüllung unionsrechtlicher Verpflichtungen erforderlich ist;
-- 7. Maßnahmen gemäß der Verordnung (EU) Nr. 1143/2014, soweit dies zum Schutz der Pflanzen vor Krankheiten und Schädlingen erforderlich ist.
-(2) (Grundsatzbestimmung) Die Landesgesetzgebung kann vorsehen, dass insbesondere soweit dies zur ordnungsgemäßen Durchführung der in § 1 Abs. 1 angeführten Verordnungen der Europäischen Union erforderlich ist, Einzelheiten und Bedingungen für die Ergreifung von in diesen Verordnungen der Europäischen Union oder aufgrund von diesen erlassenen Durchführungsvorschriften angeführten Maßnahmen festgelegt werden können.
+§ 12. (Abs. 1 und 2 aufgehoben durch BGBl. I Nr. 14/2019, vgl. Art. 151 Abs. 63 Z 4 B-VG, BGBl. Nr. 1/1930 idF BGBl. I Nr. 14/2019)
 (3) Die Bundesministerin für Nachhaltigkeit und Tourismus kann, insbesondere soweit dies zur ordnungsgemäßen Durchführung der in § 1 Abs. 1 angeführten Verordnungen der Europäischen Union erforderlich ist, Einzelheiten und Bedingungen für die Ergreifung von in diesen Verordnungen der Europäischen Union oder aufgrund von diesen erlassenen Durchführungsvorschriften angeführten Maßnahmen mit Verordnung festlegen. Die Bundesministerin für Nachhaltigkeit und Tourismus kann dazu fachliche Gutachten des Bundesamtes für Wald oder des Bundesamtes für Ernährungssicherheit einholen.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR40204877","since":"2019-12-14"} -->
-
-**Strafbestimmungen, grenzüberschreitende Maßnahmen, Koordinierungsaufgaben, Festlegung einer Frist zur Erlassung von Ausführungsbestimmungen**
-§ 13. (Grundsatzbestimmung) (1) Die Landesgesetzgebung hat Übertretungen der in den Landesausführungsgesetzen festgelegten Vorschriften, der aufgrund dieser Ausführungsgesetze erlassenen Verordnungen, unmittelbar anwendbarer Bestimmungen der Verordnungen (EU) 2016/2031, (EU) 2017/625 oder (EU) Nr. 1143/2014 oder aufgrund dieser Verordnungen der Europäischen Union erlassener Durchführungsvorschriften, soweit sich diese Bestimmungen auf die Zuständigkeit gemäß Art. 12 B-VG beziehen, unter Strafe zu stellen sowie erforderliche Sicherungsmaßnahmen vorzusehen. Diese Strafen und allfällige Sicherungsmaßnahmen müssen wirksam, verhältnismäßig und abschreckend sein.
-(2) Die Landesgesetzgebung hat vorzusehen, dass bei Maßnahmen zur Einrichtung abgegrenzter Gebiete im Sinne des Artikel 18 der Verordnung (EU) 2016/2031 die Bestimmungen des Artikel 18 Abs. 5 der Verordnung (EU) 2016/2031 über die Grenzen von Mitgliedstaaten überschreitende abgegrenzte Gebiete hinsichtlich abgegrenzter Gebiete, die die Grenzen von Bundesländern überschreiten, sinngemäß Anwendung finden.
-(3) Die Landesgesetzgebung hat Vorsorge zu treffen, dass alle einschlägigen Unterlagen, Dokumente, Berichte und Statistiken, insbesondere betreffend Notfallpläne gemäß Artikel 25 oder Aktionspläne gemäß Artikel 27 der Verordnung (EU) 2016/2031, jeweils so rechtzeitig der Bundesministerin für Nachhaltigkeit und Tourismus vorzulegen sind, dass die Koordinierungsaufgaben sowie Auskunfts- und Berichtspflichten, die gemäß den Unionsvorschriften zu erfüllen sind, wahrgenommen werden können und eine den Unionsvorschriften entsprechende Übermittlung an die Europäischen Kommission möglich ist.
-(4) Die Landesausführungsgesetze sind binnen eines Jahres nach Kundmachung dieses Bundesgesetzes oder nachfolgender Änderungen dieses Bundesgesetzes zu erlassen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40204878","since":"2019-12-14"} -->
@@ -196,7 +169,7 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde m
 (2) Die Vollstreckung von Bescheiden, die anlässlich der Einfuhr von Pflanzen, Pflanzenerzeugnissen oder sonstigen geregelten Gegenständen aus Drittländern vom Bundesamt für Ernährungssicherheit erlassen worden sind, obliegt dem Bundesamt für Ernährungssicherheit. Die Vollstreckung von Bescheiden, die anlässlich der Vollziehung der Einfuhr von Pflanzen, Pflanzenerzeugnissen oder sonstigen geregelten Gegenständen aus Drittländern im Falle von forstlichen Pflanzen und Pflanzenerzeugnissen gemäß dem Anhang des Forstgesetzes 1975 vom Bundesamt für Wald erlassen worden sind, obliegt dem Bundesamt für Wald. Diese Bundesämter sind dabei Vollstreckungsbehörde im Sinne des Verwaltungsvollstreckungsgesetzes 1991 (VVG), BGBl. Nr. 53/1991. Die §§ 2, 4 bis 9, § 10 Abs. 1, 2 und 3 erster Satz sowie § 11 des VVG sind anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40204880","since":"2019-12-14"} -->
+<!-- {"label":"§ 16","id":"NOR40219743","since":"2020-01-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 **Datenschutz und Datenübermittlung**
 § 16. (1) Anfragen gemäß Artikel 68 Abs. 2 der Verordnung (EU) 2016/2031 sind schriftlich beim örtlich jeweils zuständigen Landeshauptmann einzubringen.
@@ -205,10 +178,7 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde m
 - 1. zur Erfüllung unionsrechtlicher oder internationaler Verpflichtungen oder
 - 2. aus Gründen des überwiegenden öffentlichen Interesses an der Erhaltung der Pflanzengesundheit
 erforderlich ist.
-(4) (Grundsatzbestimmung) Die Landesgesetzgebung hat vorzusehen, dass die Übermittlung von Daten, die in Vollziehung von aufgrund grundsatzgesetzlicher Bestimmungen dieses Bundesgesetzes ausführenden Landesgesetze erhoben worden sind, sowie solcher Daten, die aufgrund des Pflanzenschutzgesetzes 2018, des Saatgutgesetzes 1997 oder des Forstgesetzes 1975 erhoben worden sind, zwischen den einzelnen amtlichen Stellen gemäß Pflanzenschutzgesetz 2018, den mit der Vollziehung des Saatgutgesetzes 1997 oder des Forstgesetzes 1975 betrauten Behörden sowie den gemäß den Ausführungsgesetzen der Länder zu den grundsätzlichen Bestimmungen des Pflanzenschutzgesetzes 2018 mit der Vollziehung betrauten Behörden, dann zulässig ist, wenn dies
-- 1. zur Erfüllung unionsrechtlicher oder internationaler Verpflichtungen oder
-- 2. aus Gründen des überwiegenden öffentlichen Interesses an der Erhaltung der Pflanzengesundheit
-erforderlich ist.
+(Abs. 4 aufgehoben durch BGBl. I Nr. 14/2019, vgl. Art. 151 Abs. 63 Z 4 B-VG, BGBl. Nr. 1/1930 idF BGBl. I Nr. 14/2019)
 (5) Die „Agrarmarkt Austria“ (AMA) hat den amtlichen Stellen sowie den mit der Vollziehung der die grundsätzlichen Bestimmungen dieses Bundesgesetzes ausführenden Landesgesetze betrauten Behörden (Pflanzenschutzdienste der Länder) auf deren Verlangen, insbesondere zum Zwecke der Erstellung risikobasierter Überwachungsprogramme sowie der Feststellung des Verfügungsberechtigten bei Auftreten von Schädlingen, folgende Daten zu übermitteln:
 - 1. Name und Anschrift des Bewirtschafters,
 - 2. Feldstücknummer und Feldstückname,
@@ -221,23 +191,23 @@ erforderlich ist.
 § 17. Die Bundesministerin für Nachhaltigkeit und Tourismus kann, insbesondere zur ordnungsgemäßen Durchführung von Rechtsvorschriften der Europäischen Union, durch Verordnungvorläufige Schutzmaßnahmen im Sinne des Artikel 52 der Verordnung (EU) 2016/2031 zur Verhinderung der Ausbreitung von Schadorganismen, bei denen sich aufgrund einer vorläufigen Risikoanalyse erweist, dass sie in der Europäischen Union oder Teilen davon eine beträchtliche Gefahr für die Pflanzengesundheit darstellen, einschließlich Maßnahmen zur Sicherstellung der Rückverfolgbarkeit, festlegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40204882","since":"2019-12-14"} -->
+<!-- {"label":"§ 18","id":"NOR40219744","since":"2020-01-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 **Zuständigkeit und Anwendbarkeit anderer Rechtsvorschriften**
 § 18. (1) In den Vollzugsbereichen gemäß den §§ 3 und 4 ist die Bundesministerin für Nachhaltigkeit und Tourismus weisungsberechtigte Oberbehörde.
 (2) Verweise in diesem Bundesgesetz auf andere Rechtsvorschriften sind als Verweis auf die jeweils geltende Fassung zu verstehen.
 (3) Die Zuständigkeit zur Vollziehung gemäß den §§ 3 und 4 erstreckt sich auch auf gemäß den Verordnungen (EU) 2016/2031, (EU) 2017/625 und (EU) Nr. 1143/2014 erlassene Durchführungsvorschriften (Durchführungsrechtsakte und Delegierte Rechtsakte).
-(4) (Grundsatzbestimmung) Die Landesgesetzgebung hat vorzusehen, dass sich die Zuständigkeit zur Vollziehung gemäß § 5 auch auf gemäß den Verordnungen (EU) 2016/2031, (EU) 2017/625 und (EU) Nr. 1143/2014 erlassene Durchführungsvorschriften (Durchführungsrechtsakte und Delegierte Rechtsakte) zu erstrecken hat.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 14/2019, vgl. Art. 151 Abs. 63 Z 4 B-VG, BGBl. Nr 1/1930 idF BGBl. I Nr. 14/2019)
 (5) Rechtsakte, die aufgrund der in § 1 Abs. 1 Z 1 und 2 genannten Verordnungen der Europäischen Union erlassen werden und die sich an die Mitgliedstaaten richten, soweit sich diese auf die Einfuhr aus Drittländern, die Ausfuhr in Drittländer oder das Verbringen im gemeinsamen Markt beziehen, sind in Österreich unmittelbar anwendbar.
-(6) (Grundsatzbestimmung) Die Landesgesetzgebung hat vorzusehen, dass Rechtsakte, die aufgrund der in § 1 Abs. 1 Z 1 und 2 genannten Verordnungen der Europäischen Union erlassen werden und die sich an die Mitgliedstaaten richten, soweit sich diese auf Zuständigkeiten gemäß Art. 12 B-VG beziehen, im jeweiligen Bundesland für anwendbar zu erklären sind.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 14/2019, vgl. Art. 151 Abs. 63 Z 4 B-VG, BGBl. Nr 1/1930 idF BGBl. I Nr. 14/2019)
 (7) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 des Bundes-Verfassungsgesetzes ist die Bundesministerin für Nachhaltigkeit und Tourismus betraut.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40204883","since":"2019-12-14"} -->
+<!-- {"label":"§ 19","id":"NOR40219745","since":"2020-01-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 **Inkrafttreten, Vollzugsklausel**
 § 19. (1) Dieses Bundesgesetz tritt am 14. Dezember 2019 in Kraft.
-(2) (Grundsatzbestimmung) Die Landesgesetzgebung hat vorzusehen, dass das jeweilige Ausführungsgesetz mit 14. Dezember 2019 in Kraft zu setzen ist.
+(Abs. 2 aufgehoben durch BGBl. I Nr. 14/2019, vgl. Art. 151 Abs. 63 Z 4 B-VG, BGBl. Nr. 1/1930 idF BGBl. I Nr. 14/2019)
 (3) Verordnungen aufgrund dieses Bundesgesetzes können bereits nach Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt erlassen werden, das Inkrafttreten der jeweiligen Verordnung ist jedoch mit 14. Dezember 2019 vorzusehen.
 (4) Mit Inkrafttreten dieses Bundesgesetzes treten das Pflanzenschutzgesetz 2011, BGBl. I Nr. 10/2011, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 58/2017, sowie die gemäß § 49 Abs. 3 leg.cit. als Bundesgesetze weiter in Kraft stehenden Verordnungen außer Kraft.
 (5) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 3 Abs. 6 und des § 14 Abs. 3, soweit es die Mitwirkung von Zollorganen betrifft, der Bundesminister für Finanzen, hinsichtlich der sonstigen Angelegenheiten die Bundesministerin für Nachhaltigkeit und Tourismus betraut.
