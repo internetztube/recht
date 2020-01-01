@@ -140,7 +140,9 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
   - 3. a) Dienstnehmer hinsichtlich einer Beschäftigung in einem öffentlich-rechtlichen oder unkündbaren privatrechtlichen Dienstverhältnis zum Bund, zu einem Bundesland, einem Bezirk oder einer Gemeinde sowie zu von diesen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen oder Fonds, ferner die dauernd angestellten Dienstnehmer der gesetzlich anerkannten Religionsgesellschaften und die dauernd angestellten Dienstnehmer und die Vorstandsmitglieder der Salzburger Sparkasse sowie deren Rechtsnachfolger alle diese, wenn
     - aa) ihnen aus ihrem Dienstverhältnis die Anwartschaft auf Ruhe- und Versorgungsgenüsse, die den Leistungen der betreffenden Unfall- und Pensionsversicherung gleichwertig sind – im Falle des Vorbereitungsdienstes spätestens mit Ablauf dieses Dienstes – zusteht und
     - bb) sie im Erkrankungsfalle Anspruch auf Weiterzahlung ihrer Dienstbezüge durch mindestens sechs Monate haben;
-  - b) nicht schon unter lit. a fallende Dienstnehmer hinsichtlich einer Beschäftigung in einem Dienstverhältnis, das die Krankenversicherung nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter bei der Versicherungsanstalt öffentlich Bediensteter oder bei der Versicherungsanstalt für Eisenbahnen und Bergbau begründet, wenn ihnen aus ihrem Dienstverhältnis die Anwartschaft auf Ruhe- und Versorgungsgenüsse, die den Leistungen der betreffenden Unfall- und Pensionsversicherung gleichwertig sind – im Falle des Vorbereitungsdienstes spätestens mit Ablauf dieses Dienstes – zusteht;
+  - b) nicht schon unter lit. a fallende Dienstnehmer hinsichtlich einer Beschäftigung in einem Dienstverhältnis, das die Krankenversicherung nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter bei der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau begründet, wenn ihnen aus ihrem Dienstverhältnis die Anwartschaft auf Ruhe- und Versorgungsgenüsse, die den Leistungen der betreffenden Unfall- und Pensionsversicherung gleichwertig sind – im Falle des Vorbereitungsdienstes spätestens mit Ablauf dieses Dienstes – zusteht;
+  - c) nicht schon unter lit. a und b fallende Dienstnehmer/innen und ihnen nach § 1 Abs. 6 BKUVG gleichgestellte Personen hinsichtlich einer Beschäftigung in einem (freien) Dienstverhältnis (Beschäftigungsverhältnis), das die Krankenversicherung nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter bei der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau begründet;
+  - d) die in einem Lehrverhältnis stehenden Personen (Lehrlinge), sofern sie als Dienstnehmer/innen der Pflichtversicherung nach dem BKUVG unterliegen würden;
 - 3a. Bedienstete des Bundes,
   - a) deren Dienstverhältnis gemäß dem Vertragsbedienstetengesetz 1948 nach Ablauf des 31. Dezember 1998 begründet wird oder
   - b) auf deren öffentlich-rechtliches Dienstverhältnis gemäß § 136b Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 die für Vertragsbedienstete des Bundes geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
@@ -152,8 +154,8 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 - 5. die ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002, BGBl. I Nr. 120;
 - 6. die ständigen Arbeiter des Hauptmünzamtes, die den Bestimmungen über die Ruhe- und Versorgungsgenüsse der Münzarbeiterschaft sowie deren Hinterbliebenen unterstellt sind;
 - 7. Priester der Katholischen Kirche hinsichtlich der Seelsorgetätigkeit und der sonstigen Tätigkeit, die sie in Erfüllung ihrer geistlichen Verpflichtung ausüben, zum Beispiel des Religionsunterrichtes, ferner Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie, alle diese Personen, wenn sie nicht in einem Dienstverhältnis zu einer anderen Körperschaft (Person) als ihrer Kirche bzw. deren Einrichtungen (Orden, Kongregation, Anstalt der Evangelischen Diakonie) stehen;
-- 8. Notariatskandidaten im Sinne des Notarversicherungsgesetzes 1972, hinsichtlich einer Beschäftigung, welche die Pensionsversicherung für das Notariat begründet, sowie Rechtsanwaltsanwärter;
-(Anm.: Z 9 aufgehoben durch BGBl. I Nr. 162/2015)
+- 8. Notariatskandidaten/Notariatskandidatinnen hinsichtlich einer Beschäftigung, welche die Einbeziehung in die Vorsorge nach dem Notarversorgungsgesetz begründet, sowie Rechtsanwaltsanwärter/innen;
+- 9. (freie) Dienstnehmer/innen und Lehrlinge, die einem Betrieb, für den zum 31. Dezember 2019 eine Betriebskrankenkasse errichtet war, zugehörig sind, wenn und solange sie im Erkrankungsfall gegenüber einer auf Betriebsvereinbarung beruhenden betrieblichen Gesundheitseinrichtung nach den §§ 5a und 5b Anspruch auf Leistungen haben, die den Leistungen nach diesem Bundesgesetz gleichartig oder zumindest annähernd gleichwertig sind;
 - 10. den Heimarbeitern nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit gleichgestellte Zwischenmeister (Stückmeister), die als solche in der Gewerblichen Selbständigenkrankenversicherung versichert sind;
 - 11. Präsenz- oder Ausbildungsdienst Leistende nach dem Wehrgesetz 2001, BGBl. I Nr. 146;
 - 12. in einem befristeten öffentlich-rechtlichen Dienstverhältnis ohne Pensionsanwartschaft zu einem Land (zur Gemeinde Wien) stehende Mitglieder eines Landesverwaltungsgerichtes, wenn sie zum Zweck der Ausübung dieser Mitgliedschaft in einem pensionsversicherungsfreien Dienstverhältnis gegen Entfall der Bezüge beurlaubt sind (Karenzurlaub) und die Zeit dieses Karenzurlaubes für den Ruhegenuß wirksam ist;
@@ -171,8 +173,9 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 - 1. das im Kalendermonat gebührende Entgelt den in Abs. 2 genannten Betrag nur deshalb nicht übersteigt, weil infolge Arbeitsmangels im Betrieb die sonst übliche Zahl von Arbeitsstunden nicht erreicht wird (Kurzarbeit) oder die für mindestens einen Monat oder auf unbestimmte Zeit vereinbarte Beschäftigung im Lauf des betreffenden Kalendermonates begonnen oder geendet hat oder unterbrochen wurde;
 - 2. es sich um eine Beschäftigung als HausbesorgerIn nach dem Hausbesorgergesetz, BGBl. Nr. 16/1970, handelt, außer während der Zeit eines Beschäftigungsverbotes nach den §§ 3 und 5 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221/1979, oder einer Karenz nach dem MSchG oder dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, oder bei Anspruch auf Wochengeld.
 (_________________
-Anm. 1: gemäß BGBl. II Nr. 339/2017 für 2018: 438,05 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 446,81 €)
+Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 460,66 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 475,86 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 485,85 €)
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40211199","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -206,24 +209,36 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 446,81 €)
 (Anm.: lit. f aufgehoben durch Art. 2 Z 3, BGBl. I Nr. 66/2017)
   - g) die angestellten Geschäftsführer von Ziviltechnikergesellschaften im Sinne des Ziviltechnikerkammergesetzes 1993.
 - 2. in der Unfall- und Pensionsversicherung
-  - a) Dienstnehmer hinsichtlich einer Beschäftigung in einem Dienstverhältnis zu einer der im § 5 Abs. 1 Z. 3 lit. a bezeichneten Gebietskörperschaften sowie von solchen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen und Fonds oder zu einem anderen Dienstgeber – ausgenommen die unkündbaren Bediensteten der Versicherungsanstalt öffentlich Bediensteter sowie die Mitglieder von unabhängigen Verwaltungssenaten gemäß § 5 Abs. 1 Z 12 –, wenn
-    - aa) sie in dieser Beschäftigung nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter versichert sind oder wenn ihnen durch eine eigene Krankenfürsorgeeinrichtung des Dienstgebers mindestens die Leistungen der Krankenversicherung öffentlich Bediensteter gesichert sind und
-    - bb) ihnen aus ihrem Dienstverhältnis keine Anwartschaft auf Ruhe- und Versorgungsgenüsse im Sinne des § 5 Abs. 1 Z. 3 lit. b und des § 6 zusteht;
+(Anm.: lit. a aufgehoben durch Art. 1 Z 10, BGBl. I Nr. 100/2018)
   - b) die gemäß § 5 Abs. 1 Z. 10 von der Vollversicherung ausgenommenen Zwischenmeister (Stückmeister);
+  - c) die nach § 5 Abs. 1 Z 9 von der Vollversicherung ausgenommenen Personen;
 - 3. in der Unfallversicherung hinsichtlich der nachstehend bezeichneten Tätigkeiten (Beschäftigungsverhältnisse):
   - a) die im § 5 Abs. 1 Z. 2 von der Vollversicherung ausgenommenen Beschäftigten;
-  - b) die am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigten Dienstnehmer/innen mit Anwartschaft auf Ruhe- und Versorgungsgenuss nach dem Bundesbahn-Pensionsgesetz, auch wenn ihre Dienstverhältnisse nach dem 31. Dezember 2003 infolge eines (auch mehrmaligen) Betriebsüberganges auf ein anderes Unternehmen übergehen oder solange sie bei einem der in Art. I des Bundesbahnstrukturgesetzes 2003 genannten Unternehmen oder einer Rechtsnachfolgerin eines dieser Unternehmen oder bei einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen ist, beschäftigt sind;
+(Anm.: lit. b aufgehoben durch Art. 1 Z 12, BGBl. I Nr. 100/2018)
   - c) die öffentlichen Verwalter, soweit sie unmittelbar vor ihrer Bestellung zu öffentlichen Verwaltern ausschließlich selbständig erwerbstätig gewesen sind;
 (Anm.: lit. d aufgehoben durch BGBl. I Nr. 139/1997)
-- 4. in der Pensionsversicherung, wenn das ihnen aus einem oder mehreren Beschäftigungsverhältnissen im Sinne der lit. a bis e im Kalendermonat gebührende Entgelt den im § 5 Abs. 2 genannten Betrag übersteigt
+- 4. in der Pensionsversicherung, wenn das ihnen aus einem oder mehreren Beschäftigungsverhältnissen im Sinne der lit. a bis o im Kalendermonat gebührende Entgelt den im § 5 Abs. 2 genannten Betrag übersteigt
   - a) die Vertragsbediensteten des Bundes, deren Dienstverhältnis gemäß dem Vertragsbedienstetengesetz 1948 nach Ablauf des 31. Dezember 1998 begründet wird;
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 62/2010)
   - c) Bedienstete der Länder, Gemeindeverbände und Gemeinden,
     - aa) deren auf einer dem Vertragsbedienstetengesetz 1948 gleichartigen landesgesetzlichen Regelung beruhendes Dienstverhältnis nach Ablauf des 31. Dezember 2000 begründet wird oder
     - bb) auf deren öffentlich-rechtliches Dienstverhältnis nach einer dem § 136b Abs. 4 BDG 1979 gleichartigen landesgesetzlichen Regelung die für Vertragsbedienstete geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
     - cc) deren Dienstverhältnis auf dem Landesvertragslehrergesetz 1966, BGBl. Nr. 172, mit Ausnahme der Lehrer/innen des Bundeslandes Wien, oder auf dem Land- und forstwirtschaftlichen Landesvertragslehrergesetz, BGBl. Nr. 244/1969, beruht und nach Ablauf des 31. Dezember 2000 begründet wird;
-  - d) die Bediensteten der Versicherungsanstalt öffentlich Bediensteter;
-  - e) die ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002.
+  - d) die Bediensteten der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau;
+  - e) die ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002;
+  - f. Dienstnehmer hinsichtlich einer Beschäftigung in einem Dienstverhältnis zu einer der im § 5 Abs. 1 Z 3 lit. a bezeichneten Gebietskörperschaften sowie von solchen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen und Fonds oder zu einem anderen Dienstgeber – ausgenommen die unkündbaren Bediensteten der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau sowie die Mitglieder von unabhängigen Verwaltungssenaten gemäß § 5 Abs. 1 Z 12 –, wenn
+    - aa. sie in dieser Beschäftigung nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter versichert sind oder wenn ihnen durch eine eigene Krankenfürsorgeeinrichtung des Dienstgebers mindestens die Leistungen der Krankenversicherung öffentlich Bediensteter gesichert sind und
+    - bb. ihnen aus ihrem Dienstverhältnis keine Anwartschaft auf Ruhe- und Versorgungsgenüsse im Sinne des § 5 Abs. 1 Z 3 lit. b und des § 6 zusteht;
+  - g. die bei Eisenbahnen im Sinne des 1. Teiles des Eisenbahngesetzes 1957, BGBl. Nr. 60, Beschäftigten, soweit diese Eisenbahnen – unabhängig von der Rechtsform des Betriebes bzw. Unternehmens – dem öffentlichen Verkehr dienen und Personen oder Sachgüter befördern;
+  - h. Beschäftigte von Schlaf- und Speisewagenbetrieben;
+  - i. Beschäftigte in einem Betrieb, an dem ein Unternehmen im Sinne der lit. f oder lit. g zu mehr als 25% beteiligt ist oder auf maßgebliche Aufgaben der Geschäftsführung wesentlichen Einfluss hat, und zwar unabhängig von der Rechtsform dieses Betriebes; umfasst sind sowohl Eigenbetriebe als auch solche Hilfseinrichtungen, die dem Bau, Betrieb und Verkehr dienen und in einer organisatorischen oder rechtlichen sowie funktionalen Verbindung zum Eisenbahnunternehmen stehen;
+  - j. am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigte Dienstnehmer/innen, auch wenn ihre Dienstverhältnisse nach dem 31. Dezember 2003 infolge eines (auch mehrmaligen) Betriebsüberganges auf ein anderes Unternehmen übergehen oder solange sie bei einem der in Art. I des Bundesbahnstrukturgesetzes 2003 genannten Unternehmen oder einer Rechtsnachfolgerin eines dieser Unternehmen oder bei einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen ist, beschäftigt sind;
+  - k. in knappschaftlichen Betrieben (§ 15 Abs. 2 und 3) Beschäftigte;
+  - l. nach § 15 Abs. 4 zur knappschaftlichen Pensionsversicherung gehörende Personen;
+  - m. Beschäftigte jener Betriebe, für deren Beschäftigte die Betriebskrankenkasse Pengg am 31. Dezember 2001 die Pflichtversicherung in der Krankenversicherung durchgeführt hat;
+  - n. die Bediensteten der WIENER LINIEN GmbH Co KG sowie die dieser Gesellschaft zur Dienstleistung zugewiesenen, in einem bis 31. Dezember 2000 durch Vertrag begründeten Dienstverhältnis zur Gemeinde Wien stehenden Beschäftigten;
+  - o) die freien Dienstnehmer/innen nach § 1 Abs. 6 BKUVG;
+- 5. in der Pensionsversicherung überdies Lehrlinge, sofern sie nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter bei der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau versichert sind.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40264326","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
@@ -233,7 +248,8 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 446,81 €)
 - 1. in der Krankenversicherung
   - a) die Bezieher einer Pension aus der Pensionsversicherung nach diesem Bundesgesetz und die Bezieher von Übergangsgeld gemäß § 306, wenn die Pension gemäß § 86 Abs. 3 Z 2 letzter Satz nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 versichert sind, mit Ausnahme
     - aa) der im § 1 Abs. 1 Z 18 B-KUVG genannten Personen und
-    - bb) der nach § 4 B-KUVG versicherten Personen, soweit ihre Pension nach diesem Bundesgesetz einen Bestandteil des Ruhe(Versorgungs)bezuges bildet, der von einer im § 4 zweiter Satz B-KUVG genannten Einrichtung gewährt wird.
+    - bb) der nach § 4 B-KUVG versicherten Personen, soweit ihre Pension nach diesem Bundesgesetz einen Bestandteil des Ruhe(Versorgungs)bezuges bildet, der von einer im § 4 zweiter Satz B-KUVG genannten Einrichtung gewährt wird;
+    - cc) der Personen, die einem Betrieb, für den zum 31. Dezember 2019 eine Betriebskrankenkasse errichtet war, zugehörig waren, wenn und solange sie im Erkrankungsfall gegenüber einer auf Betriebsvereinbarung beruhenden betrieblichen Gesundheitseinrichtung nach den §§ 5a und 5b Anspruch auf Leistungen haben, die den Leistungen nach diesem Bundesgesetz gleichartig oder zumindest annähernd gleichwertig sind;
   - b) die Bezieher einer laufenden Geldleistung aus der zusätzlichen Pensionsversicherung bei den im § 479 genannten Instituten, sofern sie nicht bereits nach lit. a versichert sind,
   - c) Personen, die aufgrund des Wehrgesetzes 2001 Präsenz- oder Ausbildungsdienst leisten – ausgenommen die in lit. e genannten Personen –, soweit sie nicht nach diesem oder einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert sind,
   - d) die BezieherInnen von Rehabilitationsgeld (§ 143a) mit Ausnahme der im § 1 Abs. 1 Z 17 bis 19 und 21 bis 23 BKUVG genannten Personen,
@@ -265,13 +281,13 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 101/2007)
   - c) die Teilnehmer an Umschulungs-, Nachschulungs- und sonstigen beruflichen Ausbildungslehrgängen der Gebietskörperschaften, des Arbeitsmarktservice, des Bundesamtes für Soziales und Behindertenwesen, der Sozialversicherungsträger sowie der gesetzlichen beruflichen Vertretungen der Dienstgeber und Dienstnehmer, soweit die Schulung nicht im Rahmen eines Dienst- oder Lehrverhältnisses durchgeführt wird, sowie die Lehrenden bei solchen Lehrgängen, desgleichen die Volontäre, ferner Personen, die in einer Einrichtung untergebracht sind, die der medizinischen Rehabilitation oder Gesundheitsvorsorge dient;
   - d) Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie in ihrer Tätigkeit in einem land(forst)wirtschaftlichen Betrieb ihres Ordens, ihrer Kongregation bzw. ihrer Anstalt;
-  - e) die Versicherungsvertreter in den Verwaltungskörpern der Sozialversicherungsträger – ausgenommen die Verwaltungskörper der Versicherungsanstalt öffentlich Bediensteter – und des Hauptverbandes sowie die Mitglieder der Beiräte gemäß den §§ 440 ff. dieses Bundesgesetzes, den §§ 213 ff. des Gewerblichen Sozialversicherungsgesetzes und den §§ 201 ff. des Bauern-Sozialversicherungsgesetzes in Ausübung der ihnen auf Grund ihrer Funktion obliegenden Pflichten;
+  - e. die Versicherungsvertreter/innen, Senior/inn/envertreter/innen und Behindertenvertreter/innen in den Verwaltungskörpern der Sozialversicherungsträger – ausgenommen die Verwaltungskörper der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau – und des Dachverbandes in Ausübung der ihnen auf Grund ihrer Funktion obliegenden Pflichten;
 (Anm.: lit. f aufgehoben durch BGBl. I Nr. 139/1997)
   - g) Einzelorgane und Mitglieder von Kollektivorganen der gesetzlichen beruflichen Vertretungen sowie der kollektivvertragsfähigen Berufsvereinigungen der Dienstnehmer und der Dienstgeber, der Landwirtschaftskammern, der Kammer der Wirtschaftstreuhänder, des Österreichischen Hebammengremiums, des Tiroler Skilehrerverbandes, des Salzburger Berufs-Schi- und Snowboardlehrerverbandes, des Vorarlberger Schilehrerverbandes, der Tierärztekammer und der Österreichischen Zahnärztekammer, die aufgrund der diese Vertretung regelnden Vorschriften bzw. aufgrund des Statuts der Berufsvereinigung gewählt oder sonst bestellt sind, in Ausübung der ihnen aufgrund ihrer Funktion obliegenden Pflichten, soweit nicht eine landesgesetzliche Regelung über Unfallfürsorge besteht;
   - h) Schüler an Schulen im Sinne des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, an Schulen zur Ausbildung von Leibeserziehern und Sportlehrern im Sinne des Bundesgesetzes BGBl. Nr. 140/1974, an Privatschulen im Sinne des Privatschulgesetzes, BGBl. Nr. 244/1962, an land- und forstwirtschaftlichen Schulen im Sinne des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, an Forstfachschulen im Sinne des Forstgesetzes 1975, BGBl. Nr. 440, an land- und forstwirtschaftlichen Berufsschulen im Sinne des Bundesgesetzes betreffend die Grundsätze für land- und forstwirtschaftliche Berufsschulen, BGBl. Nr. 319/1975, an land- und forstwirtschaftlichen Fachschulen im Sinne des Bundesgesetzes betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen, BGBl. Nr. 320/1975, sowie an land- und forstwirtschaftlichen Privatschulen im Sinne des land- und forstwirtschaftlichen Privatschulgesetzes, BGBl. Nr. 318/1975;
   - i) Personen im Sinne des § 3 Abs. 1 Z 1 bis 7 und 9 und des § 4 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, die im Rahmen des für die betreffende Studienart vorgeschriebenen normalen Studienganges inskribiert (zum Studium zugelassen) sind, Hörer (Lehrgangsteilnehmer) der Diplomatischen Akademie in Wien sowie Personen, die zur Studienberechtigungsprüfung im Sinne des Studienberechtigungsgesetzes, BGBl. Nr. 292/1985, zugelassen sind, und Personen, die sich auf Prüfungen zwecks Zulassung zu einem Fachhochschul-Studiengang vorbereiten und zwecks Vorbereitung auf diese Prüfungen Kurse bzw. Lehrgänge an Universitäten, Hochschulen, Einrichtungen der Erwachsenenbildung, privaten Werkmeisterschulen mit Öffentlichkeitsrecht, Einrichtungen, die Fachhochschul-Studiengänge durchführen, oder staatlich organisierte Lehrgänge besuchen; zum Studien(Lehr)gang zählt auch ein angemessener Zeitraum für die Vorbereitung auf die Ablegung der entsprechenden Abschlußprüfungen und auf die Erwerbung eines akademischen Grades;
   - j) Mitglieder (Ersatzmitglieder) der Bundesförderungs- und prüfungskommission nach § 8 des Bundesministeriengesetzes 1973, BGBl. Nr. 389, der Kommission nach § 7 des Landwirtschaftsgesetzes, BGBl. Nr. 299/1976, des Beirates nach § 12 des Bundesgesetzes über das land- und forstwirtschaftliche Betriebsinformationssystem, BGBl. Nr. 448/1980, und der amtlichen Weinkostkommissionen nach § 57 des Weingesetzes 1999, BGBl. I Nr. 141, in Ausübung ihrer Funktion, soweit sie nicht aufgrund anderer bundesgesetzlicher Bestimmungen unfallversichert sind;
-  - k) fachkundige und fachmännische Laienrichter/Laienrichterinnen in der ordentlichen Gerichtsbarkeit, an den Verwaltungsgerichten sowie am Bundesfinanzgericht, sowie Schöffen und Geschworene in Ausübung dieser Tätigkeit und bei der Teilnahme an Schulungen (Informationsveranstaltungen) für diese Tätigkeit;
+  - k) fachkundige und fachmännische Laienrichter/Laienrichterinnen (Anm. 1) in der ordentlichen Gerichtsbarkeit, an den Verwaltungsgerichten sowie am Bundesfinanzgericht, sowie Schöffen und Geschworene in Ausübung dieser Tätigkeit und bei der Teilnahme an Schulungen (Informationsveranstaltungen) für diese Tätigkeit;
   - l) Kinder, die im letzten Jahr vor Schulpflicht eine institutionelle Kinderbetreuungseinrichtung im Sinne des Art. 3 Z 1 der Vereinbarung gemäß Art. 15a B-VG über die Einführung der halbtägigen kostenlosen und verpflichtenden frühen Förderung in institutionellen Kinderbetreuungseinrichtungen, BGBl. I Nr. 99/2009, im Ausmaß von 16 Stunden oder mehr besuchen;
   - m) die in den von den Ländern anerkannten Einrichtungen der Beschäftigungstherapie tätigen Personen mit Behinderung;
 - 4. in der Kranken- und Unfallversicherung Zivildienstleistende im Sinne des Zivildienstgesetzes, BGBl. Nr. 187/1974;
@@ -291,6 +307,8 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 (4) Abs. 1 Z 3 lit. c ist nicht auf Personen anzuwenden, die als Volontäre an einem Programm der Europäischen Union zur Förderung der Mobilität junger Menschen teilnehmen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 684/1978)
 (6) Schüler an berufsbildenden Schulen sind nur dann gemäß Abs. 1 Z. 3 lit. h pflichtversichert, wenn sie nicht bereits auf Grund eines Lehr- oder Ausbildungsverhältnisses (§ 4 Abs. 1 Z. 2 oder 4) bzw. gemäß Abs. 1 Z. 3 lit. c oder gemäß § 4 Abs. 1 Z. 8 dieses Bundesgesetzes bzw. gemäß § 3 Abs. 1 Z. 2 des Bauern-Sozialversicherungsgesetzes pflichtversichert sind.
+(_________________
+Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweiligen grammatikalischen Form Bezug genommen wird, tritt mit Wirkung vom 1. Mai 2022 an dessen Stelle der Begriff „fachkundiger Laienrichter“ in der jeweiligen grammatikalisch richtigen Form (vgl. § 123 Abs. 2 Z 3 JN).)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40211014","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -662,24 +680,21 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40264333","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
-**Sachliche Zuständigkeit der Träger der Unfallversicherung.**
+**Sachliche Zuständigkeit der Träger der Unfallversicherung**
 § 28. Zur Durchführung der Unfallversicherung sind sachlich zuständig:
-- 1. die Allgemeine Unfallversicherungsanstalt, soweit nicht einer der unter Z. 2 und 3 genannten Versicherungsträger zuständig ist;
-- 2. die Sozialversicherungsanstalt der Bauern (§ 13 des Bauern-Sozialversicherungsgesetzes) für
-  - a) die gemäß § 3 des Bauern-Sozialversicherungsgesetzes in der Unfallversicherung pflichtversicherten selbständig Erwerbstätigen und ihre teilversicherten Familienangehörigen, soweit es sich nicht um eine Teilversicherung nach § 8 Abs. 1 Z 3 lit. h, i und l handelt, sowie die gemäß § 8 Abs. 1 Z. 3 lit. d teilversicherten Angehörigen von Orden, Kongregationen und Anstalten,
-(Anm.: lit. b aufgehoben durch Art. 7 Z 33, BGBl. I Nr. 139/1997)
-  - c) die öffentlichen Verwalter eines land(forst)wirtschaftlichen Betriebes (§ 7 Z. 3 lit. c),
-  - d) die Versicherungsvertreter in den Verwaltungskörpern der Sozialversicherungsanstalt der Bauern und die Mitglieder der Beiräte gemäß den §§ 201 ff. des Bauern-Sozialversicherungsgesetzes,
-  - e) die in lit. a bis c genannten Personen, die eine der im § 176 Abs. 1 Z. 3 genannten Tätigkeiten ausüben,
-  - f) die Personen, die eine der im § 176 Abs. 1 Z. 2, 4, 5, 7 und 13 genannten Tätigkeiten ausüben, sofern die Sozialversicherungsanstalt der Bauern für sie gemäß lit. a bis c zur Durchführung der Unfallversicherung sachlich zuständig ist, bei den im § 176 Abs. 1 Z. 7 genannten Tätigkeiten jedoch nur, wenn es sich nicht um Tätigkeiten als Mitglied einer der dort genannten Körperschaften (Vereinigungen) handelt und diese Personen in der Zusatzversicherung gemäß § 22a versichert sind,
-  - g) die gemäß § 11 des Bauern-Sozialversicherungsgesetzes in der Unfallversicherung selbstversicherten selbständig Erwerbstätigen und ihre selbstversicherten Familienangehörigen, die einen land(forst)wirtschaftlichen Betrieb führen oder in einem solchen tätig sind,
-  - h) Einzelorgane und Mitglieder von Kollektivorganen der Landwirtschaftskammern bzw. der kollektivvertragsfähigen Berufsvereinigungen der land(forst)wirtschaftlichen Dienstgeber,
-  - i. die nach § 8 Abs. 1 Z 3 lit. c in der Unfallversicherung teilversicherten Personen, die in einer Einrichtung untergebracht sind, die der medizinischen Rehabilitation oder Gesundheitsvorsorge dient, sofern die Sozialversicherungsanstalt der Bauern für sie nach lit. a bis c dieses Bundesgesetzes oder nach § 13 BSVG zur Durchführung der Kranken-, Unfall- oder Pensionsversicherung sachlich zuständig ist,
-  - j) die gemäß § 8 Abs. 1 Z 3 lit. j in der Unfallversicherung teilversicherten Personen.
-- 3. die Versicherungsanstalt für Eisenbahnen und Bergbau für
-  - a) die Personen nach § 26 Abs. 1 Z 4 lit. a bis e, für welche die Versicherungsanstalt für Eisenbahnen und Bergbau oder die Betriebskrankenkasse der Wiener Verkehrsbetriebe zur Durchführung der Krankenversicherung sachlich zuständig ist oder nach Art der Beschäftigung zuständig wäre;
-  - b) die Versicherungsvertreter(innen) in den Verwaltungskörpern der Versicherungsanstalt für Eisenbahnen und Bergbau, der Betriebskrankenkasse der Wiener Verkehrsbetriebe und der Träger der zusätzlichen Pensionsversicherung (§ 479);
-  - c) die Mitglieder der Beiräte (§§ 440 ff) der Versicherungsanstalt für Eisenbahnen und Bergbau.
+- 1. die Allgemeine Unfallversicherungsanstalt, soweit nicht der unter Z 2 genannte Versicherungsträger zuständig ist;
+- 2. die Sozialversicherungsanstalt der Selbständigen für
+  - a) die nach § 3 des Bauern-Sozialversicherungsgesetzes in der Unfallversicherung pflichtversicherten selbständig Erwerbstätigen und ihre teilversicherten Familienangehörigen, soweit es sich nicht um eine Teilversicherung nach § 8 Abs. 1 Z 3 lit. h, i und l handelt, sowie die gemäß § 8 Abs. 1 Z 3 lit. d teilversicherten Angehörigen von Orden, Kongregationen und Anstalten,
+  - b) die nach § 8 Abs. 1 Z 3 lit. a pflichtversicherten selbständig Erwerbstätigen,
+  - c) die öffentlichen Verwalter eines land(forst)wirtschaftlichen Betriebes (§ 7 Z 3 lit. c),
+  - d) die Versicherungsvertreter/innen, Senior/inn/envertreter/innen und Behindertenvertreter/innen in den Verwaltungskörpern der Sozialversicherungsanstalt der Selbständigen,
+  - e) die in lit. a und c genannten Personen, die eine der im § 176 Abs. 1 Z 3 genannten Tätigkeiten ausüben,
+  - f) die Personen, die eine der im § 176 Abs. 1 Z 2, 4, 5, 7 und 13 genannten Tätigkeiten ausüben, sofern die Sozialversicherungsanstalt der Selbständigen für sie nach lit. a bis c zur Durchführung der Unfallversicherung sachlich zuständig ist, bei den im § 176 Abs. 1 Z 7 genannten Tätigkeiten jedoch nur, wenn es sich nicht um Tätigkeiten als Mitglied einer der dort genannten Körperschaften (Vereinigungen) handelt und diese Personen in der Zusatzversicherung nach § 22a versichert sind,
+  - g) die nach § 11 des Bauern-Sozialversicherungsgesetzes in der Unfallversicherung selbstversicherten selbständig Erwerbstätigen und ihre selbstversicherten Familienangehörigen, die einen land(forst)wirtschaftlichen Betrieb führen oder in einem solchen tätig sind,
+  - h) Einzelorgane und Mitglieder von Kollektivorganen der Landwirtschaftskammern, der Wirtschaftskammern bzw. der kollektivvertragsfähigen Berufsvereinigungen der land(forst)wirtschaftlichen Dienstgeber,
+  - i) die nach § 8 Abs. 1 Z 3 lit. c in der Unfallversicherung teilversicherten Personen, die in einer Einrichtung untergebracht sind, die der medizinischen Rehabilitation oder Gesundheitsvorsorge dient, sofern die Sozialversicherungsanstalt der Selbständigen für sie nach lit. a bis c dieses Bundesgesetzes in Verbindung mit § 3 des Bundesgesetzes über die Sozialversicherungsanstalt der Selbständigen (SVSG) zur Durchführung der Kranken-, Unfall- oder Pensionsversicherung sachlich zuständig ist,
+  - j) die nach § 8 Abs. 1 Z 3 lit. j in der Unfallversicherung teilversicherten Personen,
+  - k) die nach § 19 Abs. 1 Z 1 und 2 in der Unfallversicherung selbstversicherten Personen und die nach § 20 Abs. 1 in der Unfallversicherung höherversicherten Personen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40211027","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -788,6 +803,13 @@ Arzneispezialitäten und Stoffe für magistrale Zubereitungen können nur dann a
 (1a) Soweit die Forschung nach Abs. 1 Z 11 im Bereich der gesetzlich übertragenen Aufgaben der Versicherungsträger erfolgt, ist sie Aufgabe des jeweiligen Versicherungsträgers.
 (Anm.: Abs. 2 und 3 treten mit 1.1.2020 in Kraft)
 
+## § 30d
+<!-- {"label":"§ 30d","id":"NOR40264334","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+
+**Datenschutz**
+§ 30d. (1) Die Versicherungsträger dürfen bei ihrer Datenverarbeitung andere Versicherungsträger, den Dachverband und die Abgabenbehörden des Bundes als Auftragsverarbeiter im Sinne des Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, (im Folgenden: DSGVO) in Anspruch nehmen. Auch der Dachverband darf Versicherungsträger als Auftragsverarbeiter in Anspruch nehmen. Der Dachverband ist in jenen Fällen, in denen er auf Grund gesetzlicher Bestimmungen für die Versicherungsträger tätig wird, jedenfalls Auftragsverarbeiter im Sinne des Art. 4 Z 8 DSGVO. Der Dachverband und die Versicherungsträger haften nicht für Nachteile, die bei der Erfüllung ihrer Auskunftspflichten im Sinne des § 30c Abs. 1 Z 2 lit. b auf Grund von Unvollständigkeiten oder Unrichtigkeiten der in ihren Anlagen enthaltenen Daten entstehen.
+(2) Der Dachverband ist verpflichtet, eine Datenschutzverordnung für alle Sozialversicherungsträger zu erlassen und im Internet zu veröffentlichen.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40210885","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
@@ -838,22 +860,22 @@ beizubringen. Der Hauptverband trägt die Gesamtverantwortung für die Umsetzung
 <!-- {"label":"§ 31b","id":"NOR40264335","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Durchführung des ELSY**
-§ 31b. (1) Der Hauptverband ist zur Durchführung der in § 31a getroffenen Anordnungen ermächtigt,
+§ 31b. (1) Der Dachverband ist zur Durchführung der in § 31a getroffenen Anordnungen ermächtigt,
 - 1. eine Gesellschaft mit beschränkter Haftung zu errichten,
 - 2. die Beteiligung von juristischen Personen an der von ihm errichteten Gesellschaft mit beschränkter Haftung zuzulassen,
 - 3. sich an juristischen Personen des Privatrechts zu beteiligen;
-eine Beteiligung nach Z 2 oder nach Z 3 ist nur dann zulässig, wenn sie an oder von juristischen Personen erfolgt, die der Kontrolle des Rechnungshofes unterliegen (Art. 121 Abs. 1 B-VG), und dem Hauptverband maßgeblicher Einfluß auf die Geschäftsführung jener juristischen Person zukommt, die das ELSY betreibt. Die Verantwortlichkeit des Hauptverbandes und der Versicherungsträger als datenschutzrechtliche Verantwortliche bleibt auch im Fall der Errichtung oder Beteiligung an einer juristischen Person im Sinne der Z 1 bis 3 unberührt.
-(2) Beschlüsse des Hauptverbandes zur Ausübung der nach Abs. 1 vorgesehenen Ermächtigungen bedürfen der Zustimmung von drei Vierteln der Mitglieder der Trägerkonferenz. Die Ausübung der aus der Gesellschaftsgründung nach Abs. 1 resultierenden Gesellschafterrechte des Hauptverbandes bedarf – unbeschadet jener Rechte nach dem Gesetz über Gesellschaften mit beschränkter Haftung, die anderen juristischen Personen aus einer Beteiligung an dieser Gesellschaft zustehen – in folgenden Angelegenheiten der Zustimmung von drei Vierteln der Mitglieder der Trägerkonferenz:
+eine Beteiligung nach Z 2 oder nach Z 3 ist nur dann zulässig, wenn sie an oder von juristischen Personen erfolgt, die der Kontrolle des Rechnungshofes unterliegen (Art. 121 Abs. 1 B-VG), und dem Dachverband maßgeblicher Einfluß auf die Geschäftsführung jener juristischen Person zukommt, die das ELSY betreibt. Die Verantwortlichkeit des Dachverbandes und der Versicherungsträger als datenschutzrechtliche Verantwortliche bleibt auch im Fall der Errichtung oder Beteiligung an einer juristischen Person im Sinne der Z 1 bis 3 unberührt.
+(2) Beschlüsse des Dachverbandes zur Ausübung der nach Abs. 1 vorgesehenen Ermächtigungen bedürfen der Zustimmung von drei Vierteln der Mitglieder der Trägerkonferenz. Die Ausübung der aus der Gesellschaftsgründung nach Abs. 1 resultierenden Gesellschafterrechte des Dachverbandes bedarf – unbeschadet jener Rechte nach dem Gesetz über Gesellschaften mit beschränkter Haftung, die anderen juristischen Personen aus einer Beteiligung an dieser Gesellschaft zustehen – in folgenden Angelegenheiten der Zustimmung von drei Vierteln der Mitglieder der Trägerkonferenz:
 - 1. Bestellung und Abberufung von Geschäftsführern einschließlich des Abschlusses und der Beendigung des Anstellungsvertrages und der Festlegung seines Inhaltes;
 - 2. Bestellung und Abberufung von Aufsichtsratsmitgliedern;
 - 3. Änderungen des Gesellschaftsvertrages;
 - 4. Auflösung der Gesellschaft;
 - 5. Verfügungen über Geschäftsanteile der Gesellschaft;
 - 6. Beschlüsse, mit denen Weisungen an die Gesellschaftsorgane in den Angelegenheiten des § 442d Abs. 2 erteilt werden, soweit solche Angelegenheiten von der Gesellschaft besorgt werden, sowie Beschlüsse, mit denen eine Geschäftsordnung für die Geschäftsführung der Gesellschaft festgelegt oder sonst wie die Aufgabenverteilung zwischen den Geschäftsführern geregelt wird.
-Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mitglieder ein Schlichtungsverfahren in den Angelegenheiten nach Z 1 und 2 für den Fall vorsehen, dass ein beantragter Beschluss in solchen Angelegenheiten zwar eine absolute Stimmenmehrheit, nicht aber die erforderliche Zustimmung von drei Vierteln der Mitglieder der Trägerkonferenz erreicht. Die auf Grund eines solchen Schlichtungsverfahrens ergehende Entscheidung ersetzt die Beschlussfassung der Trägerkonferenz. Solange der Hauptverband an der auf Grund von Abs. 1 Z 1 errichteten Gesellschaft mit mehr als 50% der Geschäftsanteile beteiligt ist, ist der Vorsitzende des Aufsichtsrates der Gesellschaft aus den auf Vorschlag der Trägerkonferenz zu bestellenden Aufsichtsratsmitgliedern der Gesellschaft zu wählen. Schlagen drei Aufsichtsratsmitglieder der genannten Gruppe ein Mitglied für die Funktion des Vorsitzenden vor, so ist nur dieses Mitglied zum Vorsitzenden des Aufsichtsrates wählbar. Eine solche Gesellschaft mit beschränkter Haftung hat zwei Geschäftsführer zu haben. Des Weiteren gilt eine solche Gesellschaft mit beschränkter Haftung als Versicherungsträger im Sinne der §§ 109 und 110. Die Finanzierung einer solchen Gesellschaft erfolgt durch die Versicherungsträger im Sinne der Bestimmungen über die Aufbringung der Mittel für die Verbandszwecke (Hauptverband) nach Maßgabe des Abs. 2a. Wird zur Wahrung der Aufgaben als Gesellschafter der genannten Gesellschaft ein Ausschuss nach § 442c Abs. 1 gebildet, so gehören diesem der Präsident, der erste Stellvertreter und der zweite Stellvertreter an.
-(2a) Bei den Kosten für die Finanzierung einer Gesellschaft nach Abs. 2 ist zwischen Errichtungskosten, Entwicklungskosten und laufenden Betriebskosten zu unterscheiden. Die Versicherungsanstalt des österreichischen Notariates ist von der Beteiligung an der Tragung der laufenden Betriebskosten sowie künftiger Entwicklungskosten ausgenommen.
-(3) Die innerhalb des ELSY zu verwendenden Chipkarten sind von dem nach diesem oder einem anderen Bundesgesetz zuständigen Krankenversicherungsträger auszustellen. Ist kein zuständiger Krankenversicherungsträger vorhanden, so sind diese Chipkarten von der Gebietskrankenkasse jenes Landes auszustellen, in dem sie voraussichtlich hauptsächlich verwendet werden.
-(4) Näheres über die Organisation und Technik des ELSY sowie über seine Verwendung ist durch Verordnung des Hauptverbandes nach Maßgabe der technischen Entwicklung und der volkswirtschaftlichen Zweckmäßigkeit von Chipkartensystemen zu regeln. Diese Verordnung bedarf der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Sie ist im Internet zu verlautbaren (§ 31 Abs. 9).
+Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln ihrer Mitglieder ein Schlichtungsverfahren in den Angelegenheiten nach Z 1 und 2 für den Fall vorsehen, dass ein beantragter Beschluss in solchen Angelegenheiten zwar eine absolute Stimmenmehrheit, nicht aber die erforderliche Zustimmung von drei Vierteln der Mitglieder der Trägerkonferenz erreicht. Die auf Grund eines solchen Schlichtungsverfahrens ergehende Entscheidung ersetzt die Beschlussfassung der Trägerkonferenz. Solange der Dachverband an der auf Grund von Abs. 1 Z 1 errichteten Gesellschaft mit mehr als 50% der Geschäftsanteile beteiligt ist, ist der Vorsitzende des Aufsichtsrates der Gesellschaft aus den auf Vorschlag der Trägerkonferenz zu bestellenden Aufsichtsratsmitgliedern der Gesellschaft zu wählen. Schlagen drei Aufsichtsratsmitglieder der genannten Gruppe ein Mitglied für die Funktion des Vorsitzenden vor, so ist nur dieses Mitglied zum Vorsitzenden des Aufsichtsrates wählbar. Eine solche Gesellschaft mit beschränkter Haftung hat zwei Geschäftsführer zu haben. Des Weiteren gilt eine solche Gesellschaft mit beschränkter Haftung als Versicherungsträger im Sinne der §§ 109 und 110. Die Finanzierung einer solchen Gesellschaft erfolgt durch die Versicherungsträger im Sinne der Bestimmungen über die Aufbringung der Mittel für die Verbandszwecke (Dachverband) nach Maßgabe des Abs. 2a. Wird zur Wahrung der Aufgaben als Gesellschafter der genannten Gesellschaft ein Ausschuss nach § 442c Abs. 1 gebildet, so gehören diesem der Präsident, der erste Stellvertreter und der zweite Stellvertreter an.
+(2a) Bei den Kosten für die Finanzierung einer Gesellschaft nach Abs. 2 ist zwischen Errichtungskosten, Entwicklungskosten und laufenden Betriebskosten zu unterscheiden.
+(3) Die innerhalb des ELSY zu verwendenden Chipkarten sind von dem nach diesem oder einem anderen Bundesgesetz zuständigen Krankenversicherungsträger auszustellen. Ist kein zuständiger Krankenversicherungsträger vorhanden, so sind diese Chipkarten von der Österreichischen Gesundheitskasse auszustellen.
+(4) Näheres über die Organisation und Technik des ELSY sowie über seine Verwendung ist durch Verordnung des Dachverbandes nach Maßgabe der technischen Entwicklung und der volkswirtschaftlichen Zweckmäßigkeit von Chipkartensystemen zu regeln. Diese Verordnung bedarf der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Sie ist im Internet zu verlautbaren (§ 30a Abs. 4).
 
 ## § 31c
 <!-- {"label":"§ 31c","id":"NOR40211031","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -1839,7 +1861,7 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 (3) Die Beiträge sind zur Gänze zu tragen:
 - 1. für die nach § 8 Abs. 1 Z 3 lit. a in der Unfallversicherung teilversicherten selbständig Erwerbstätigen vom Versicherten;
 - 2. für die nach § 8 Abs. 1 Z. 3 lit. c teilversicherten Teilnehmer an Umschulungs-, Nachschulungs- und sonstigen beruflichen Ausbildungslehrgängen sowie für Lehrende bei solchen Lehrgängen von der den Lehrgang veranstaltenden Körperschaft, für die nach § 8 Abs. 1 Z. 3 lit. c teilversicherten Volontäre vom Inhaber des Betriebes, in dem die Tätigkeit ausgeübt wird, für die nach § 8 Abs. 1 Z. 3 lit. c teilversicherten Personen, die in einer Einrichtung untergebracht sind, die der medizinischen Rehabilitation oder Gesundheitsvorsorge dient, vom Träger der Einrichtung, in der die Unterbringung erfolgt;
-- 3. für die nach § 8 Abs. 1 Z. 3 lit. e teilversicherten Versicherungsvertreter und Beiratsmitglieder von dem in Betracht kommenden Versicherungsträger bzw. vom Hauptverband;
+- 3. für die nach § 8 Abs. 1 Z. 3 lit. e teilversicherten Versicherungsvertreter/innen, Senior/inn/envertreter/innen und Behindertenvertreter/innen von dem in Betracht kommenden Versicherungsträger bzw. vom Dachverband;
 - 4. für die nach § 8 Abs. 1 Z. 3 lit. g teilversicherten Mitglieder der Organe der gesetzlichen beruflichen Vertretungen (kollektivvertragsfähigen Berufsvereinigungen) von der in Betracht kommenden gesetzlichen beruflichen Vertretung (kollektivvertragsfähigen Berufsvereinigung);
 - 5. für die nach § 8 Abs. 1 Z 3 lit. j teilversicherten Personen vom Bund;
 - 6. für die nach § 8 Abs. 1 Z 3 lit. m teilversicherten Personen, die in von den Ländern anerkannten Einrichtungen der Beschäftigungstherapie tätig sind, vom jeweiligen Träger der Einrichtung.
@@ -1847,15 +1869,27 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 (5) Als Beitrag für die gemäß § 8 Abs. 1 Z 3 lit. h, i und l teilversicherten Personen hat die Allgemeine Unfallversicherungsanstalt zuzüglich zu dem aus Mitteln des Familienlastenausgleichsfonds zu leistenden Beitrag jährlich den Betrag bereitzustellen, der zur Deckung des Aufwandes der Unfallversicherung für diese Personen notwendig ist.
 (6) Als Beitrag für die nach § 8 Abs. 1 Z 3 lit. k teilversicherten Personen hat der Bund jährlich im Voraus einen Pauschbetrag in der Höhe von 23 232,19 € (Anm. 3) an die Allgemeine Unfallversicherungsanstalt zu überweisen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (___________________
-Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 9,33 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 9,60 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 9,79 €
-Anm. 2: für 2017: 2,34 €
-für 2018: 2,41 €
-für 2019: 2,46 €
-Anm. 3: für 2017: 24 360,71 €
-für 2018: 25 067,17 €
-für 2019: 25 568,51 €)
+Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 10,09 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 10,42 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 10,64 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 10,97 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 11,35 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 12,07 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 12,95 €
+Anm. 2: für 2020: 2,54 €
+für 2021: 2,62 €
+für 2022: 2,68 €
+für 2023: 2,76 €
+für 2024: 2,86 €
+für 2025: 3,04 €
+für 2026: 3,26 €
+Anm. 3: für 2020: 26 361,13 €
+für 2021: 27 231,05 €
+für 2022: 27 802,90 €
+für 2023: 28 664,79 €
+für 2024: 29 668,06 €
+für 2025: 31 537,15 €
+für 2026: 33 839,36 €)
 
 ## § 74a
 <!-- {"label":"§ 74a","id":"NOR40176641","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
@@ -3376,17 +3410,29 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 - 1. 7,00 € (Anm. 1), wenn das Erwerbseinkommen oder die Pension monatlich den Betrag nach § 293 Abs. 1 lit. a sublit. bb zuzüglich 581,38 € nicht übersteigt;
 - 2. 12,00 € (Anm. 2), wenn das Erwerbseinkommen oder die Pension monatlich den Gesamtbetrag nach Z 1, nicht aber den Betrag nach § 293 Abs. 1 lit. a sublit. bb zuzüglich 1 162,77 € übersteigt;
 - 3. 17,00 € (Anm. 3), wenn das Erwerbseinkommen oder die Pension monatlich den Gesamtbetrag nach Z 2 übersteigt.
-An die Stelle dieser Zuzahlungsbeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2012, die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge. Der Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der versicherten (pensionsbeziehenden) Person von der Einhebung der Zuzahlung abzusehen oder diese herabzusetzen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im Voraus an den Krankenversicherungsträger zu leisten und darf für jede versicherte (pensionsbeziehende, angehörige) Person für höchstens 28 Tage pro Kalenderjahr eingehoben werden.
-(__________________
-Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 7,97 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 8,20 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 8,36 €
-Anm. 2: für 2017: 13,65 €
-für 2018: 14,05 €
-für 2019: 14,33 €
-Anm. 3: für 2017: 19,35 €
-für 2018: 19,91 €
-für 2019: 20,31 €)
+An die Stelle dieser Zuzahlungsbeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2012, die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge. Der Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der versicherten (pensionsbeziehenden) Person von der Einhebung der Zuzahlung abzusehen oder diese herabzusetzen, und zwar nach Maßgabe der vom Dachverband hiezu erlassenen Richtlinien (§ 30a Abs. 1 Z 27). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im Voraus an den Krankenversicherungsträger zu leisten und darf für jede versicherte (pensionsbeziehende, angehörige) Person für höchstens 28 Tage pro Kalenderjahr eingehoben werden.
+(_____________
+Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 8,62 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 8,90 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 9,09 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 9,37 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 9,70 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 10,31 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 11,06 €
+Anm. 2: für 2020: 14,77 €
+für 2021: 15,26 €
+für 2022: 15,58 €
+für 2023: 16,06 €
+für 2024: 16,62 €
+für 2025: 17,67 €
+für 2026: 18,96 €
+Anm. 3: für 2020: 20,94 €
+für 2021: 21,63 €
+für 2022: 22,08 €
+für 2023: 22,76 €
+für 2024: 23,56 €
+für 2025: 25,04 €
+für 2026: 26,87 €)
 
 ## § 154b
 <!-- {"label":"§ 154b","id":"NOR40150944","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
@@ -6233,7 +6279,7 @@ Die gekündigte Primärversorgungseinheit kann innerhalb von zwei Wochen die Kü
 <!-- {"label":"§ 342e","id":"NOR40264360","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Gesamtvertragliche Regelung betreffend angestellte Ärztinnen/Ärzte in Vertragsordinationen und Vertragsgruppenpraxen**
-§ 342e. (1) Zwischen dem Hauptverband für alle Krankenversicherungsträger und der Österreichischen Ärztekammer für sich und die Landesärztekammern ist eine für die Vertragsparteien verbindliche gesamtvertragliche Regelung über den Einsatz von angestellten Ärztinnen/Ärzten nach § 47a des Ärztegesetzes 1998 bei Vertragsärztinnen/Vertragsärzte sowie Vertragsgruppenpraxen abzuschließen.
+§ 342e. (1) Zwischen dem Dachverband für alle Krankenversicherungsträger und der Österreichischen Ärztekammer für sich und die Landesärztekammern ist eine für die Vertragsparteien verbindliche gesamtvertragliche Regelung über den Einsatz von angestellten Ärztinnen/Ärzten nach § 47a des Ärztegesetzes 1998 bei Vertragsärztinnen/Vertragsärzte sowie Vertragsgruppenpraxen abzuschließen.
 (2) Dieser Gesamtvertrag hat insbesondere Art, Umfang und Grundsätze der Verrechenbarkeit jener Leistungen zu regeln, die von angestellten Ärztinnen/Ärzten für Vertragsärztinnen/Vertragsärzte sowie Vertragsgruppenpraxen auf Kosten der Krankenversicherungsträger erbracht werden können.
 (3) Ist ein solcher Gesamtvertrag nicht anwendbar, so müssen Regelungen über die Verrechenbarkeit von Leistungen, die von angestellten Ärztinnen/Ärzten für Vertragsärztinnen/Vertragsärzte sowie Vertragsgruppenpraxen auf Kosten der Krankenversicherungsträger erbracht werden, im jeweiligen Einzelvertrag erfolgen.
 
@@ -7355,9 +7401,8 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 ## § 441g
 <!-- {"label":"§ 441g","id":"NOR40264374","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
-**Verbandsmanagement**
-§ 441g. (1) Das Verbandsmanagement besteht aus dem/der leitenden Angestellten und seinen/ihren höchstens drei Stellvertretern/Stellvertreterinnen. Sie werden vom Verbandsvorstand im Wege einer öffentlichen Stellenausschreibung für eine Funktionsperiode von vier Jahren bestellt, wobei das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, anzuwenden ist. Wiederbestellungen sind zulässig.
-(2) Das Verbandsmanagement ist an die Weisungen des Verbandsvorstandes gebunden; es hat dem Verbandsvorstand regelmäßig über die ihm übertragenen Aufgaben zu berichten und alle Aufklärungen zu geben und alle Unterlagen vorzulegen, die dieser zur Ausübung seiner Tätigkeit benötigt.
+**Teilnahme der Betriebsvertretungen an den Sitzungen der Verwaltungskörper des Dachverbandes**
+§ 441g. Zwei in einer gemeinsamen Sitzung der Vorsitzenden der Betriebsvertretungen aller Versicherungsträger aus ihrer Mitte mit einfacher Mehrheit der gültig abgegebenen Stimmen gewählte Vertreter/innen sind an den Sitzungen der Konferenz und der Hauptversammlung mit beratender Stimme teilnahmeberechtigt. § 436 ist entsprechend anzuwenden.
 
 ## § 441h
 <!-- {"label":"§ 441h","id":"NOR40061126","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
@@ -7409,7 +7454,7 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 <!-- {"label":"§ 446a","id":"NOR40264368","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Genehmigung der Beteiligung an fremden Einrichtungen**
-§ 446a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß den §§ 23 Abs. 6, 24 Abs. 2 und 25 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den jeweils zuständigen Bundesminister (§ 446 Abs. 3 Z 1 und 2) im Einvernehmen mit dem jeweils anderen Bundesminister und dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 81 Abs. 2 sowie für die Gründung von Tochtergesellschaften bzw. die Beteiligung an weiteren Vereinen und Gesellschaften im Rahmen solcher Finanzierungs- und Betreibermodelle.
+§ 446a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß den §§ 23 Abs. 6, 24 Abs. 2 und 25 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz (§ 446 Abs. 3) im Einvernehmen mit dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 81 Abs. 2 sowie für die Gründung von Tochtergesellschaften bzw. die Beteiligung an weiteren Vereinen und Gesellschaften im Rahmen solcher Finanzierungs- und Betreibermodelle.
 
 ## § 447
 <!-- {"label":"§ 447","id":"NOR40211173","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -7446,14 +7491,14 @@ Nähere Regelungen sind durch die Geschäftsordnung zu treffen. Dem Bundesminist
 - – der auf Grund der Beitragssatzerhöhung um 0,15 Prozentpunkte für Pensionisten und Pensionistinnen ab 1. Jänner 2008 aus Budgetmittel des Bundes erhöhten Überweisung der Pensionsversicherungsträger an die Krankenversicherung
 sind bei der Berechnung der Steigerungssätze ab dem Jahr 2008 nicht zu berücksichtigen.
 (2) Der vorläufige Pauschalbeitrag nach Abs. 1 ist bis zum 31. Dezember des jeweiligen Vorjahres aus dem Jahresbetrag des Pauschalbeitrages nach endgültiger Abrechnung für das jeweils zweitvorangegangene Jahr, vervielfacht mit den vorläufigen Prozentsätzen des jeweiligen Folgejahres, zu errechnen. Die vorläufigen Prozentsätze sind die geschätzten prozentuellen Steigerungen der Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr. Die endgültige Abrechnung des Pauschalbeitrages nach Abs. 3 Z 1 und 2 hat bis zum 31. Oktober des Folgejahres zu erfolgen, wobei Abrechnungsreste unverzüglich zu überweisen sind.
-(3) Der beim Hauptverband errichtete Ausgleichsfonds für die Krankenanstaltenfinanzierung überweist an die Landesgesundheitsfonds der Länder
+(3) Der beim Dachverband errichtete Ausgleichsfonds für die Krankenanstaltenfinanzierung überweist an die Landesgesundheitsfonds der Länder
 - 1. 70% des Pauschalbeitrages nach Abs. 1 in zwölf gleich hohen Monatsraten jeweils am Monatszwanzigsten, beginnend mit dem Monat April bis zum Monat März des Folgejahres;
 - 2. 30% des Pauschalbeitrages nach Abs. 1 in vier gleich hohen Quartalsbeträgen jeweils am 20. April, 20. Juli, 20. Oktober und 20. Jänner des Folgejahres;
 - 3. den Betrag von
   - a) 15 Mio. Euro aus der Erhöhung der Höchstbeitragsgrundlagen auf Grund des Pensionsharmonisierungsgesetzes und
   - b) 60 Mio. Euro aus den Beitragseinnahmen auf Grund der Erhöhung der Krankenversicherungsbeitragssätze um 0,1 Prozentpunkte zum 1. Jänner 2005
 in zwölf gleich hohen Monatsraten jeweils am Monatszwanzigsten, beginnend mit dem Monat April bis zum Monat März des Folgejahres nach Maßgabe der Abs. 4, 4a, 16 und 17;
-- 4. die Mittel nach § 447a Abs. 11 Z 1 nach Maßgabe des Einlangens und nach Maßgabe der Abs. 5, 16 und 17.
+- 4. Die Mittel nach Abs. 6a nach Maßgabe des Einlangens und nach Maßgabe der Abs. 5, 16 und 17.
 (4) Die Mittel für die Überweisungen nach Abs. 3 Z 1 und 2 sind auf die Landesgesundheitsfonds nach folgendem Schlüssel zu verteilen:
 | Burgenland | 2,426210014% |
 | Kärnten | 7,425630646% |
@@ -7467,17 +7512,18 @@ in zwölf gleich hohen Monatsraten jeweils am Monatszwanzigsten, beginnend mit d
 (4a) Die nach den Vorwegabzügen nach Abs. 16 verbleibenden Beträge nach Abs. 3 Z 3 sind rechnerisch um die Hälfte der bundesweiten Einnahmen an Beiträgen nach § 27a Abs. 3 KAKuG zu erhöhen und auf die Landesgesundheitsfonds nach dem im Abs. 4 genannten Schlüssel zu verteilen. Die so errechneten Ansprüche der Landesgesundheitsfonds sind um die Hälfte ihrer jeweiligen Einnahmen an Beiträgen nach § 27a Abs. 3 KAKuG zu verringern.
 (5) Die nach den Vorwegabzügen nach Abs. 16 verbleibenden Beträge für die Überweisungen nach Abs. 3 Z 4 sind rechnerisch um die Hälfte der bundesweiten Einnahmen an Beiträgen nach § 27a Abs. 3 KAKuG zu erhöhen und auf die Landesgesundheitsfonds je zur Hälfte wie folgt zu verteilen:
 - 1. nach der Volkszahl entsprechend der aufgrund der Volkszählung 2001 errechneten und auf drei Dezimalstellen kaufmännisch gerundeten Prozentsätze und
-- 2. entsprechend dem Verhältnis der vom Bundesministerium für Gesundheit und Frauen dem Hauptverband und den Landesgesundheitsfonds bekannt zu gebenden endgültigen LKF relevanten Kernpunkte des Jahres 2003.
+- 2. entsprechend dem Verhältnis der vom Bundesministerium für Gesundheit und Frauen dem Dachverband und den Landesgesundheitsfonds bekannt zu gebenden endgültigen LKF relevanten Kernpunkte des Jahres 2003.
 Abs. 4a letzter Satz ist anzuwenden.
 (6) Die Träger der Krankenversicherung leisten an die Bundesgesundheitsagentur ab dem Jahr 2008 einen Pauschalbeitrag in der Höhe von 83 573 759,29 Euro. Dieser Pauschalbeitrag ist in vier gleich hohen Quartalsbeträgen jeweils am 25. März, 25. Juni, 25. September und 25. Dezember zu überweisen.
+(6a) Der Bundesminister für Finanzen überweist an den Fonds für die Jahre ab 2020 einen Betrag von 8 282 506,06 Euro jeweils im September des Jahres.
 (7) Ausgenommen im ambulanten Bereich hat der (die) Versicherte bei Anstaltspflege eines Angehörigen nach diesem Bundesgesetz und nach dem BSVG und bei Anstaltspflege eines Versicherten nach dem BSVG an den Landesgesundheitsfonds einen Kostenbeitrag zu leisten. Dieser beträgt für jeden Verpflegstag 10% der am 31. Dezember 1996 in Geltung gestandenen Pflegegebührenersätze, vervielfacht mit dem Prozentsatz für das Jahr 1997 nach § 28 KAG in der Fassung des Bundesgesetzes BGBl. Nr. 853/1995. Diese Beträge sind jährlich anzupassen, wobei die Prozentsätze nach Abs. 1 zweiter und dritter Satz anzuwenden sind. Solange keine endgültigen Prozentsätze vorliegen, sind die vorläufigen Prozentsätze heranzuziehen. Die angepassten Beträge sind auf volle 10 Cent zu runden. Vom Kostenbeitrag ist abzusehen:
 - 1. sobald die Zeiten der Anstaltspflege in einem Kalenderjahr die Dauer von vier Wochen übersteigen,
 - 2. für Anstaltspflege, die aus dem Versicherungsfall der Mutterschaft geleistet wird,
 - 3. für Leistungen nach § 120a dieses Bundesgesetzes und nach § 76a BSVG (Organspenden) sowie nach § 80 Abs. 3 lit. b, d und g BSVG,
 - 4. für Personen, die das 18. Lebensjahr noch nicht vollendet haben.
-(7a) Die Sozialversicherungsträger als Träger der Krankenversicherung haben sich an den Kosten, die aus dem Absehen von einem Kostenbeitrag nach § 27a Abs. 7 KAKuG und Abs. 7 Z 4 resultieren, mit einem Betrag in der Höhe von fünf Millionen Euro jährlich zu beteiligen. Die Mittel werden durch die gesetzlichen Krankenversicherungsträger im Verhältnis der Versichertenzahlen des zweitvorangegangenen Jahres aufgebracht. Dieses Verhältnis ist von der Trägerkonferenz festzustellen. Die Mittel sind am 20. April jeden Jahres im Wege des Hauptverbandes im Verhältnis der zu Grunde gelegten Versichertenzahlen an den jeweiligen Landesgesundheitsfonds zu überweisen. Die Beträge der gesetzlichen Krankenversicherungsträger an den Hauptverband sind so zu überweisen, dass sie am jeweils vorletzten Bankarbeitstag vor dem Überweisungstermin bei diesem eingetroffen sind.
+(7a) Die Sozialversicherungsträger als Träger der Krankenversicherung haben sich an den Kosten, die aus dem Absehen von einem Kostenbeitrag nach § 27a Abs. 7 KAKuG und Abs. 7 Z 4 resultieren, mit einem Betrag in der Höhe von fünf Millionen Euro jährlich zu beteiligen. Die Mittel werden durch die gesetzlichen Krankenversicherungsträger im Verhältnis der Versichertenzahlen des zweitvorangegangenen Jahres aufgebracht. Dieses Verhältnis ist von der Konferenz festzustellen. Die Mittel sind am 20. April jeden Jahres im Wege des Dachverbandes im Verhältnis der zu Grunde gelegten Versichertenzahlen an den jeweiligen Landesgesundheitsfonds zu überweisen. Die Beträge der gesetzlichen Krankenversicherungsträger an den Dachverband sind so zu überweisen, dass sie am jeweils vorletzten Bankarbeitstag vor dem Überweisungstermin bei diesem eingetroffen sind.
 (8) Mit den Pauschalbeiträgen der Träger der Sozialversicherung nach Abs. 1, den Überweisungen nach Abs. 3 Z 3 und 4 und den Beiträgen der Versicherten nach Abs. 7 an die Landesgesundheitsfonds sind alle Leistungen der im § 148 genannten Krankenanstalten insbesondere im stationären, halbstationären, tagesklinischen und spitalsambulanten Bereich einschließlich der aus dem medizinischen Fortschritt resultierenden Leistungen für Versicherte und anspruchsberechtigte Angehörige der Träger der Sozialversicherung nach Maßgabe des § 148 Z 3 zur Gänze abgegolten.
-(9) Der beim Hauptverband errichtete Ausgleichsfonds für die Krankenanstaltenfinanzierung hat die Überweisungen der Träger der Sozialversicherung nach Maßgabe der Abs. 1 bis 6 und die Aufbringung der dazu benötigten Mittel zu gewährleisten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Allfällige Vermögenserträgnisse eines Geschäftsjahres sind an den Ausgleichsfonds der Gebietskrankenkassen nach § 447a zu überweisen. Für jedes Jahr ist ein Rechnungsabschluss zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss. Weiters ist zum Abschluss eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluss dem Bundesministerium für Gesundheit und Frauen vorzulegen.
+(9) Der beim Dachverband errichtete Ausgleichsfonds für die Krankenanstaltenfinanzierung hat die Überweisungen der Träger der Sozialversicherung nach Maßgabe der Abs. 1 bis 6 und die Aufbringung der dazu benötigten Mittel zu gewährleisten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Dachverbandes zu verwalten. Allfällige Vermögenserträgnisse eines Geschäftsjahres sind an den Ausgleichsfonds der Gebietskrankenkassen nach § 447a zu überweisen. Für jedes Jahr ist ein Rechnungsabschluss zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss. Weiters ist zum Abschluss eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluss dem Bundesministerium für Gesundheit und Frauen vorzulegen.
 (10) Die Mittel für die Überweisungen des Ausgleichsfonds nach Abs. 3 Z 1 werden durch Überweisungen der Sozialversicherungsträger nach folgendem Schlüssel aufgebracht:
 | Wiener Gebietskrankenkasse | 17,44201%, |
 | Niederösterreichische Gebietskrankenkasse | 11,83115%, |
@@ -7505,7 +7551,7 @@ Abs. 4a letzter Satz ist anzuwenden.
 | Pensionsversicherungsanstalt | 0,09091%, |
 | Versicherungsanstalt für Eisenbahnen und Bergbau (als Träger der Pensionsversicherung) | 0,00481%, |
 | Sozialversicherungsanstalt der Bauern (als Träger der Pensionsversicherung) | 0,00279%. |
-Die Höhe der vorschussweisen Zahlungen sind durch Beschluss der Trägerkonferenz festzulegen.
+Die Höhe der vorschussweisen Zahlungen sind durch Beschluss der Konferenz festzulegen.
 (11) Die Mittel für die Überweisungen des Ausgleichsfonds nach Abs. 3 Z 2 werden aufgebracht
 - 1. durch Beiträge in der Krankenversicherung in Höhe von 0,5% der allgemeinen Beitragsgrundlage (§§ 44, 44a, 472a Abs. 1, 474 Abs. 1 und 479d dieses Bundesgesetzes, § 25 GSVG, § 23 BSVG, § 19 B-KUVG) und der Beitragsgrundlage für Sonderbeiträge (§§ 49 Abs. 2 und 54 dieses Bundesgesetzes, § 21 B-KUVG);
 - 2. soweit die Beiträge nach Z 1 nicht ausreichen, durch Überweisungen der Krankenversicherungsträger (§ 31 Abs. 1) nach folgendem Schlüssel:
@@ -7529,11 +7575,11 @@ Die Höhe der vorschussweisen Zahlungen sind durch Beschluss der Trägerkonferen
 | Versicherungsanstalt öffentlich Bediensteter (als Träger der Krankenversicherung) | 13,60647 % |
 | Sozialversicherungsanstalt der gewerblichen Wirtschaft (als Träger der Krankenversicherung) | 7,38738 % |
 | Sozialversicherungsanstalt der Bauern (als Träger der Krankenversicherung) | 2,98889 % |
-Dieser Schlüssel ist jährlich, erstmals für das Geschäftsjahr 2012, unter Berücksichtigung der Entwicklung der Beitragseinnahmen der einzelnen Krankenversicherungsträger von diesem Geschäftsjahr zum Geschäftsjahr 2010 in weiterer Folge vom laufenden Geschäftsjahr zum vorangegangenen Geschäftsjahr vom Hauptverband neu festzusetzen. Hiebei sind als Beitragseinnahmen die Beiträge für pflichtversicherte Erwerbstätige, für freiwillig Versicherte und für Arbeitslose heranzuziehen. Die Zusatzbeiträge nach Z 1 sind außer Betracht zu lassen. Abs. 10 letzter Satz ist anzuwenden. Für das Geschäftsjahr 2011 ist § 447f Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011 anzuwenden.
-(12) Die Mittel für die Überweisungen des Ausgleichsfonds nach Abs. 3 Z 3 und Abs. 6 werden aufgebracht durch Überweisungen der Krankenversicherungsträger nach einem Schlüssel, der sich aus den Gesamtüberweisungen nach Abs. 3 Z 1 und 2 anteilsmäßig für jeden einzelnen Krankenversicherungsträger errechnet. Die Prozentsätze des Schlüssels sind auf fünf Dezimalstellen zu runden. Die Höhe der vorschussweisen Zahlungen sind durch Beschluss der Trägerkonferenz festzulegen.
-(13) Alle von den Krankenversicherungsträgern an den Ausgleichsfonds für die Krankenanstaltenfinanzierung zu überweisenden Beträge sind so zu überweisen, dass die betreffenden Beträge beim Hauptverband am jeweils letzten Bankarbeitstag vor den Überweisungsterminen nach den Abs. 3 und 6 bereits eingetroffen sind.
-(14) Die Sozialversicherungsträger leisten an den Fonds nach § 149 Abs. 3 zweiter Satz ab dem Jahr 2008 jährlich einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 149 Abs. 3. Die Höhe des Pauschalbeitrages richtet sich nach § 149 Abs. 3 und 3a. Die Höhe und Fälligkeitstermine der monatlichen Teilzahlungen für die vorläufigen Beträge nach § 149 Abs. 3a sind zwischen dem Hauptverband und dem nach dem Privatkrankenanstalten-Finanzierungsfondsgesetz eingerichteten Fonds zu vereinbaren.
-(15) Die Trägerkonferenz hat mit verbindlicher Wirkung im Sinne des § 31 Abs. 6 zu beschließen, zu welchen Teilen die Überweisungen nach § 149 Abs. 3 und 3a von den einzelnen Sozialversicherungsträgern vorläufig aufzubringen sind. Ferner sind mit diesem Beschluss der Trägerkonferenz die Höhe der vorschussweisen Zahlungen sowie deren Fälligkeitstermine festzulegen. Die endgültige Berechnung der auf die einzelnen Sozialversicherungsträger entfallenden Überweisungsbeträge hat unter Berücksichtigung der Inanspruchnahme der Leistungen nach § 149 Abs. 3 im jeweiligen Jahr bis zum 30. November des Folgejahres zu erfolgen. Die sich daraus ergebenden Differenzbeträge sind zwischen den Sozialversicherungsträgern unverzüglich auszugleichen.
+Dieser Schlüssel ist jährlich, erstmals für das Geschäftsjahr 2012, unter Berücksichtigung der Entwicklung der Beitragseinnahmen der einzelnen Krankenversicherungsträger von diesem Geschäftsjahr zum Geschäftsjahr 2010 in weiterer Folge vom laufenden Geschäftsjahr zum vorangegangenen Geschäftsjahr vom Dachverband neu festzusetzen. Hiebei sind als Beitragseinnahmen die Beiträge für pflichtversicherte Erwerbstätige, für freiwillig Versicherte und für Arbeitslose heranzuziehen. Die Zusatzbeiträge nach Z 1 sind außer Betracht zu lassen. Abs. 10 letzter Satz ist anzuwenden. Für das Geschäftsjahr 2011 ist § 447f Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011 anzuwenden.
+(12) Die Mittel für die Überweisungen des Ausgleichsfonds nach Abs. 3 Z 3 und Abs. 6 werden aufgebracht durch Überweisungen der Krankenversicherungsträger nach einem Schlüssel, der sich aus den Gesamtüberweisungen nach Abs. 3 Z 1 und 2 anteilsmäßig für jeden einzelnen Krankenversicherungsträger errechnet. Die Prozentsätze des Schlüssels sind auf fünf Dezimalstellen zu runden. Die Höhe der vorschussweisen Zahlungen sind durch Beschluss der Konferenz festzulegen.
+(13) Alle von den Krankenversicherungsträgern an den Ausgleichsfonds für die Krankenanstaltenfinanzierung zu überweisenden Beträge sind so zu überweisen, dass die betreffenden Beträge beim Dachverband am jeweils letzten Bankarbeitstag vor den Überweisungsterminen nach den Abs. 3 und 6 bereits eingetroffen sind.
+(14) Die Sozialversicherungsträger leisten an den Fonds nach § 149 Abs. 3 zweiter Satz ab dem Jahr 2008 jährlich einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 149 Abs. 3. Die Höhe des Pauschalbeitrages richtet sich nach § 149 Abs. 3 und 3a. Die Höhe und Fälligkeitstermine der monatlichen Teilzahlungen für die vorläufigen Beträge nach § 149 Abs. 3a sind zwischen dem Dachverband und dem nach dem Privatkrankenanstalten-Finanzierungsfondsgesetz eingerichteten Fonds zu vereinbaren.
+(15) Die Konferenz hat mit verbindlicher Wirkung im Sinne des § 30 Abs. 3 zu beschließen, zu welchen Teilen die Überweisungen nach § 149 Abs. 3 und 3a von den einzelnen Sozialversicherungsträgern vorläufig aufzubringen sind. Ferner sind mit diesem Beschluss der Konferenz die Höhe der vorschussweisen Zahlungen sowie deren Fälligkeitstermine festzulegen. Die endgültige Berechnung der auf die einzelnen Sozialversicherungsträger entfallenden Überweisungsbeträge hat unter Berücksichtigung der Inanspruchnahme der Leistungen nach § 149 Abs. 3 im jeweiligen Jahr bis zum 30. November des Folgejahres zu erfolgen. Die sich daraus ergebenden Differenzbeträge sind zwischen den Sozialversicherungsträgern unverzüglich auszugleichen.
 (16) Aus den Mitteln gemäß Abs. 3 Z 3 und 4 erhalten die Landesgesundheitsfonds der Länder Niederösterreich, Oberösterreich, Salzburg und Tirol Vorweganteile jährlich in folgender Höhe in Millionen Euro:
 | ab dem Jahr 2008 |
 | Niederösterreich | 1,50 |
@@ -7541,7 +7587,7 @@ Dieser Schlüssel ist jährlich, erstmals für das Geschäftsjahr 2012, unter Be
 | Salzburg | 3,25 |
 | Tirol | 14,00 |
 Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und zur Hälfte von den Mitteln nach Abs. 3 Z 4 zu überweisen, und zwar hinsichtlich der Mittel nach Abs. 3 Z 3 ab dem Jahr 2008 jeweils in zwölf gleichen Monatsbeträgen, bei den Mitteln nach Abs. 3 Z 4 jeweils zur Gänze bei der Überweisung des Jahresbetrages.
-(17) Die Landesgesundheitsfonds haben dem Hauptverband bis jeweils spätestens 31. März eines jeden Jahres die Höhe der Einnahmen des Vorjahres an den Beiträgen nach § 27a Abs. 3 KAKuG bekannt zu geben. Der Ausgleichsfonds für die Krankenanstaltenfinanzierung hat die endgültige Abrechnung der Mittel vorbehaltlich des fristgerechten Vorliegens der Mitteilungen aller Landesgesundheitsfonds bis spätestens 30. Juni eines jeden Jahres durchzuführen und die Differenzen bei den jeweils nächsten Fälligkeiten auszuzahlen bzw. einzubehalten.
+(17) Die Landesgesundheitsfonds haben dem Dachverband bis jeweils spätestens 31. März eines jeden Jahres die Höhe der Einnahmen des Vorjahres an den Beiträgen nach § 27a Abs. 3 KAKuG bekannt zu geben. Der Ausgleichsfonds für die Krankenanstaltenfinanzierung hat die endgültige Abrechnung der Mittel vorbehaltlich des fristgerechten Vorliegens der Mitteilungen aller Landesgesundheitsfonds bis spätestens 30. Juni eines jeden Jahres durchzuführen und die Differenzen bei den jeweils nächsten Fälligkeiten auszuzahlen bzw. einzubehalten.
 (18) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz setzt mit Verordnung für das Jahr 2020 und die folgenden Jahre jene Beträge und Aufteilungsschlüssel der §§ 149 und 447f fest, wie sie in Folge der Strukturreform der Sozialversicherungsträger durch das Bundesgesetz BGBl. I Nr. 100/2018 und der sich daraus ergebenden Zuordnung von Versichertengruppen, insbesondere im Zusammenhang mit der Auflösung der Betriebskrankenkassen, neu zu berechnen sind. In der Verordnung ist festzulegen, dass die Hälfte der nach § 1a GSBG an die Sozialversicherungsanstalt der Selbständigen zugewiesenen Beihilfe für die Beiträge der Träger der Sozialversicherung zur Krankenanstaltenfinanzierung zu widmen ist, wobei gleichzeitig eine Entlastung der Österreichischen Gesundheitskasse um diese Summe zu erfolgen hat.
 
 ## § 447g
@@ -7572,13 +7618,13 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 <!-- {"label":"§ 447i","id":"NOR40264371","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Zahngesundheitsfonds**
-§ 447i. (1) Beim Hauptverband ist ein Fonds für Zahngesundheit zu errichten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Jahr ist ein Rechnungsabschluss zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss. Weiters ist zum Abschluss eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluss dem Bundesministerium für Gesundheit vorzulegen.
+§ 447i. (1) Beim Dachverband ist ein Fonds für Zahngesundheit zu errichten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Dachverbandes zu verwalten. Für jedes Jahr ist ein Rechnungsabschluss zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss. Weiters ist zum Abschluss eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluss dem Bundesministerium für Gesundheit vorzulegen.
 (2) Die Mittel des Fonds werden aufgebracht durch:
 - 1. Mittel des Bundes nach § 80c und
 - 2. sonstige Einnahmen.
 (3) Die Mittel des Fonds im Ausmaß von 80 Mio. Euro jährlich sind für Kieferregulierungen für Kinder und Jugendliche nach Maßgabe der §§ 153a dieses Bundesgesetzes, 94a GSVG, 95a BSVG und 69a B-KUVG zu verwenden. Verbleibende Mittel sind für weitere Leistungen im Zahngesundheitsbereich zu verwenden.
-(4) Der Hauptverband hat die Mittel nach Abs. 2 unter Bedachtnahme auf die Aufwendungen für Kieferregulierungen nach den §§ 153a dieses Bundesgesetzes, 94a GSVG, 95a BSVG sowie 69a BKUVG angemessen aufzuteilen. Tritt der Falle des § 80c Abs. 4 ein, so ist nach Vorliegen der endgültigen Ergebnisse der tatsächlich angefallene Aufwand heranzuziehen.
-(5) Die Überweisung der an die Krankenversicherungsträger nach diesem Bundesgesetz, die Sozialversicherungsanstalt der gewerblichen Wirtschaft, die Sozialversicherungsanstalt der Bauern und die Versicherungsanstalt öffentlich Bediensteter als Träger der Krankenversicherung erfolgt jedenfalls halbjährlich durch Beschluss der Trägerkonferenz.
+(4) Der Dachverband hat die Mittel nach Abs. 2 unter Bedachtnahme auf die Aufwendungen für Kieferregulierungen nach den §§ 153a dieses Bundesgesetzes, 94a GSVG, 95a BSVG sowie 69a BKUVG angemessen aufzuteilen. Tritt der Falle des § 80c Abs. 4 ein, so ist nach Vorliegen der endgültigen Ergebnisse der tatsächlich angefallene Aufwand heranzuziehen.
+(5) Die Überweisung der Mittel an die Krankenversicherungsträger nach diesem oder einem anderen Bundesgesetz erfolgt jedenfalls halbjährlich durch Beschluss der Konferenz.
 
 ## § 448
 <!-- {"label":"§ 448","id":"NOR40211177","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -7654,8 +7700,8 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 
 **Genehmigungspflicht**
 § 455. (1) Die Satzung und jede ihrer Änderungen bedürfen zu ihrer Wirksamkeit der Genehmigung durch den jeweils zuständigen Bundesminister (§ 446 Abs. 3 Z 1 und 2), der das Einvernehmen mit dem jeweils anderen Bundesminister herzustellen hat, und sind unverzüglich nach der Genehmigung im Internet zu verlautbaren. Nach jeder fünften Änderung der Satzung, frühestens am Beginn der Amtsdauer (§ 425), ist diese unverzüglich neu zu beschließen.
-(2) Der Hauptverband hat für den Bereich der Krankenversicherung eine Mustersatzung aufzustellen und Bestimmungen dieser Mustersatzung für alle Versicherungsträger oder bestimmte Gruppen von Versicherungsträgern für verbindlich zu erklären, insoweit dies zur Wahrung der Einheitlichkeit der Durchführung sozialversicherungsrechtlicher Bestimmungen notwendig erscheint. Er hat dabei auch auf das Interesse der Versicherten und der Dienstgeber an einer bundeseinheitlichen Vorgangsweise der Versicherungsträger Bedacht zu nehmen. In der Mustersatzung ist unter Bedachtnahme auf die finanzielle Leistungsfähigkeit der Krankenversicherung nach diesem Bundesgesetz eine für alle Krankenversicherungsträger verbindliche Bandbreite für die über die gesetzlichen Mindestleistungen hinausgehenden Mehrleistungen (§ 121 Abs. 3) festzulegen. Die Erklärung der Verbindlichkeit von Bestimmungen der Mustersatzung und die Mustersatzung selbst bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen und sind unverzüglich nach der Genehmigung im Internet zu verlautbaren. Abs. 1 letzter Satz ist anzuwenden.
-(3) Wird eine verbindliche Bestimmung der Mustersatzung nicht durch eine ihr entsprechende Änderung der Satzung eines Krankenversicherungsträgers in der der Verlautbarung dieser verbindlichen Bestimmung nächstfolgenden Generalversammlung dieses Krankenversicherungsträgers übernommen, so geht die Zuständigkeit zur Änderung der Satzung, die die Übernahme der verbindlichen Bestimmung der Mustersatzung zum Gegenstand hat, auf die Trägerkonferenz über. Sobald die Generalversammlung des Krankenversicherungsträgers die Übernahme der verbindlichen Bestimmung der Mustersatzung durch eine ihr entsprechende Satzungsänderung beschlossen hat, tritt der Beschluß der Trägerkonferenz mit Wirksamkeitsbeginn der Satzungsänderung außer Kraft.
+(2) Die Konferenz des Dachverbandes hat für den Bereich der Krankenversicherung eine Mustersatzung zu beschließen und kann Bestimmungen dieser Mustersatzung für alle Versicherungsträger für verbindlich erklären. Er hat dabei auch auf das Interesse der Versicherten und der Dienstgeber an einer bundeseinheitlichen Vorgangsweise der Versicherungsträger Bedacht zu nehmen. In der Mustersatzung ist unter Bedachtnahme auf die finanzielle Leistungsfähigkeit der Krankenversicherung nach diesem Bundesgesetz eine für alle Krankenversicherungsträger verbindliche Bandbreite für die über die gesetzlichen Mindestleistungen hinausgehenden Mehrleistungen (§ 121 Abs. 3) festzulegen. Die Erklärung der Verbindlichkeit von Bestimmungen der Mustersatzung und die Mustersatzung selbst bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen und sind unverzüglich nach der Genehmigung im Internet zu verlautbaren. Abs. 1 letzter Satz ist anzuwenden.
+(3) Wird eine verbindliche Bestimmung der Mustersatzung nicht durch eine ihr entsprechende Änderung der Satzung eines Krankenversicherungsträgers in der der Verlautbarung dieser verbindlichen Bestimmung nächstfolgenden Hauptversammlung dieses Krankenversicherungsträgers übernommen, so geht die Zuständigkeit zur Änderung der Satzung, die die Übernahme der verbindlichen Bestimmung der Mustersatzung zum Gegenstand hat, auf die Konferenz über. Sobald die Hauptversammlung des Krankenversicherungsträgers die Übernahme der verbindlichen Bestimmung der Mustersatzung durch eine ihr entsprechende Satzungsänderung beschlossen hat, tritt der Beschluß der Konferenz mit Wirksamkeitsbeginn der Satzungsänderung außer Kraft.
 
 ## § 456
 <!-- {"label":"§ 456","id":"NOR40211186","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -11491,7 +11537,7 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 ## § 727
 <!-- {"label":"§ 727","id":"NOR40264381","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
-**Schlussbestimmung zum Bundesgesetzes BGBl. I Nr. 98/2019**
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 98/2019**
 § 727. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2019 in Kraft:
 - 1. mit 1. Jänner 2020 die §§ 236 Abs. 4b, 292 Abs. 4 lit. s und t sowie 293 Abs. 1 lit. a sublit. aa;
 - 2. rückwirkend mit 1. September 2019 § 689 Abs. 9.
