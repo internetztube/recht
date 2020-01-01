@@ -1558,10 +1558,10 @@ in deutlich lesbarer Form die wesentlichen Informationen über die Arzneispezial
 Dabei ist insbesondere Bedacht zu nehmen, dass jeglicher Anschein der unsachlichen Beeinflussung von zur Verschreibung und Abgabe berechtigten Personen in ihrer Therapieentscheidung oder empfehlung vermieden wird.
 
 ## § 55b
-<!-- {"label":"§ 55b","id":"NOR40071259","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 55b","id":"NOR40215327","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Naturalrabatte**
-§ 55b. (1) Die Gewährung, das Anbieten und das Versprechen von Naturalrabatten an zur Verschreibung oder Abgabe berechtigte Personen ist verboten, sofern es sich dabei um Arzneimittel handelt, die im vom Hauptverband der österreichischen Sozialversicherungsträger herausgegebenen Erstattungskodex enthalten sind.
+§ 55b. (1) Die Gewährung, das Anbieten und das Versprechen von Naturalrabatten an zur Verschreibung oder Abgabe berechtigte Personen ist verboten, sofern es sich dabei um Arzneimittel handelt, die im vom Dachverband der Sozialversicherungsträger herausgegebenen Erstattungskodex enthalten sind.
 (2) Das Fordern, das sich Versprechen lassen oder das Annehmen von durch Abs. 1 erfassten Naturalrabatten durch die zur Verschreibung oder Abgabe berechtigten Personen ist verboten.
 
 ## § 56
@@ -1684,7 +1684,7 @@ abgegeben werden.
 (7) Der Bundesminister für Gesundheit hat unter Bedachtnahme auf die Arzneimittelsicherheit durch Verordnung nähere Bestimmungen hinsichtlich der Anforderungen an die Abgabe von Humanarzneispezialitäten durch Fernabsatz und an deren Versendung, insbesondere über den Bestellvorgang, die Verpackung, den Transport, die Lagerung, die Lieferung, die Abholung, die Sicherstellung der pharmazeutischen Beratung und das Erfordernis eines Qualitätssicherungssystems zu erlassen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40143542","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 60","id":"NOR40215328","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Abgrenzungskommission**
 § 60. (1) Zur Beratung des Bundesministers für Gesundheit und Umweltschutz und des Bundesministers für Handel, Gewerbe und Industrie in Fragen der Abgrenzung der Verkaufsrechte im Sinne des § 59 ist beim Bundesministerium für Gesundheit und Umweltschutz eine Kommission (Abgrenzungskommission) einzurichten.
@@ -1696,7 +1696,7 @@ abgegeben werden.
 - 5. ein Vertreter der Österreichischen Ärztekammer,
 - 6. ein Vertreter der Bundeskammer der Tierärzte Österreichs,
 - 7. ein Vertreter der Bundesarbeitskammer,
-- 8. ein Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger und
+- 8. ein Vertreter des Dachverbandes der Sozialversicherungsträger und
 - 9. ein fachkundiger Bediensteter der Österreichischen Agentur für Gesundheit und Ernährungssicherheit.
 (3) Die Mitglieder der Abgrenzungskommission sind vom Bundesminister für Gesundheit und Umweltschutz für die Dauer von fünf Jahren zu bestellen. Hinsichtlich der in Abs. 2 Z 3 bis 8 genannten Vertreter steht den betreffenden Institutionen das Vorschlagsrecht zu.
 (4) Der Bundesminister für Gesundheit und Umweltschutz hat für die in Abs. 3 genannte Zeit einen Bediensteten seines Ministeriums mit dem Vorsitz in der Abgrenzungskommission zu betrauen.
@@ -2236,7 +2236,7 @@ Ausfertigungen des Tarifs sind vom Bundeministerium (Anm.: richtig: Bundesminist
 (4) Für Barauslagen hat die Partei unabhängig von den im Tarif festgelegten Gebühren gemäß § 76 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, aufzukommen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40203740","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 80","id":"NOR40215329","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **XI. ABSCHNITT**
 **Automationsunterstützter Datenverkehr**
@@ -2246,7 +2246,7 @@ Ausfertigungen des Tarifs sind vom Bundeministerium (Anm.: richtig: Bundesminist
 - 1. das Bundesministerium für Gesundheit und Frauen und nachgeordnete Behörden für Zwecke im Sinne der Abs. 1 und 2,
 - 2. die Österreichischen Agentur für Gesundheit und Ernährungssicherheit, den Arzneimittelbeirat, die Abgrenzungskommission sowie Sachverständige, soweit ihnen in Vollziehung dieses Bundesgesetzes Aufgaben zugewiesen werden, die der Zweckbestimmung der Abs. 1 und 2 entsprechen,
 - 3. die Gesundheit Österreich GesmbH, Universitätsinstitute und sonstige der Forschung dienende Institutionen, soweit sie im Interesse der Volksgesundheit tätig sind, für Aufgaben im Sinne der Zweckbestimmung der Abs. 1 und 2,
-- 4. die Österreichische Apothekerkammer, die Österreichische Ärztekammer, die Österreichische Zahnärztekammer, die Österreichische Tierärztekammer und den Hauptverband der österreichischen Sozialversicherungsträger, soweit diese Daten eine wesentliche Voraussetzung für die Erfüllung der ihnen gesetzlich übertragenen Aufgaben bilden,
+- 4. die Österreichische Apothekerkammer, die Österreichische Ärztekammer, die Österreichische Zahnärztekammer, die Österreichische Tierärztekammer und den Dachverband der Sozialversicherungsträger, soweit diese Daten eine wesentliche Voraussetzung für die Erfüllung der ihnen gesetzlich übertragenen Aufgaben bilden,
 - 5. die Weltgesundheitsorganisation im Sinne der in Abs. 1 und 2 angeführten Zweckbestimmung, und
 - 6. die Agentur, die Europäische Kommission, die Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, das European Directorate for the Quality of Medicines (EDQM), den Europarat und ausländische Behörden im Rahmen eines Abkommens über die gegenseitige Anerkennung von Inspektionen, sofern eine Verpflichtung zur Übermittlung der Daten an diese besteht.
 (4) Das Bundesamt für Sicherheit im Gesundheitswesen ist ferner ermächtigt, personenbezogene Daten automationsunterstützt zu übermitteln an
@@ -2392,11 +2392,11 @@ macht sich, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Ge
 (3) Das Bundesamt für Sicherheit und Gesundheitswesen kann einer sachkundigen Person auf Zeit oder auf Dauer die Berechtigung zur Ausübung der Tätigkeit einer sachkundigen Person untersagen, wenn diese mindestens dreimal wegen Verstößen gegen arzneimittelrechtliche Vorschriften bestraft wurde.
 
 ## § 85a
-<!-- {"label":"§ 85a","id":"NOR40143559","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 85a","id":"NOR40215330","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Unterlassungsklagen**
 § 85a. (1) Wer Werbung betreibt, die nicht den §§ 50 bis 56 entspricht, kann auf Unterlassung geklagt werden. Die Gefahr eines entsprechenden Verstoßes besteht nicht, wenn der Unternehmer nach Abmahnung durch eine gemäß Abs. 2 klagsberechtigte Einrichtung binnen angemessener Frist eine mit angemessener Konventionalstrafe (§ 1336 ABGB) besicherte Unterlassungserklärung abgibt.
-(2) Der Anspruch kann von der Wirtschaftskammer Österreich, der Bundesarbeitskammer, dem Österreichischen Landarbeiterkammertag, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, dem Hauptverband der österreichischen Sozialversicherungsträger, dem Österreichischen Gewerkschaftsbund, der Patientenanwaltschaft, dem Verein für Konsumenteninformation, dem Österreichischen Seniorenrat, der Pharmig (Vereinigung pharmazeutischer Unternehmer), der Österreichischen Ärztekammer und der Österreichischen Apothekerkammer geltend gemacht werden.
+(2) Der Anspruch kann von der Wirtschaftskammer Österreich, der Bundesarbeitskammer, dem Österreichischen Landarbeiterkammertag, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, dem Dachverband der Sozialversicherungsträger, dem Österreichischen Gewerkschaftsbund, der Patientenanwaltschaft, dem Verein für Konsumenteninformation, dem Österreichischen Seniorenrat, der Pharmig (Vereinigung pharmazeutischer Unternehmer), der Österreichischen Ärztekammer und der Österreichischen Apothekerkammer geltend gemacht werden.
 (3) Liegt der Ursprung des Verstoßes im Sinne des Abs. 1 in Österreich, so kann der Anspruch auch von jeder der im Amtsblatt der Europäischen Union von der Kommission gemäß Art. 4 Abs. 3 der Richtlinie 2009/22/EG vom 23. April 2009 über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 110 vom 1. Mai 2009 S. 30, veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates der Europäischen Union geltend gemacht werden, sofern
 - 1. die von dieser Einrichtung geschützten Interessen in diesem Mitgliedstaat beeinträchtigt werden und
 - 2. der in der Veröffentlichung angegebene Zweck der Einrichtung diese Klagsführung rechtfertigt.
