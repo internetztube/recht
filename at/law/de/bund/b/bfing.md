@@ -67,9 +67,9 @@ Die Entscheidung, ob die Länder oder Rechtsträger bezüglich der Angelegenheit
 - 4. Grundsatz der Transparenz über getätigte Transaktionen gegenüber den hiefür zuständigen Organen.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40192556","since":"2017-04-25","amended_by":"BGBl. I Nr. 53/2017"} -->
+<!-- {"label":"§ 2b","id":"NOR40214678","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 2b. Die in § 2a angeführten Grundsätze sind auch von den Rechtsträgern der Sektoren 1311 (Bund) und 1314 (Sozialversicherung) gemäß Europäischem System Volkswirtschaftlicher Gesamtrechnungen (ESVG) mit Ausnahme der im Hauptverband der österreichischen Sozialversicherungsträger zusammengefassten Träger der Sozialversicherung sowie mit Ausnahme der Vorsorge- und Pensionseinrichtungen der Kammern, die nicht aus öffentlichen Mitteln finanziert werden, sinngemäß anzuwenden.
+§ 2b. Die in § 2a angeführten Grundsätze sind auch von den Rechtsträgern der Sektoren 1311 (Bund) und 1314 (Sozialversicherung) gemäß Europäischem System Volkswirtschaftlicher Gesamtrechnungen (ESVG) mit Ausnahme der im Dachverband der Sozialversicherungsträger zusammengefassten Träger der Sozialversicherung sowie mit Ausnahme der Vorsorge- und Pensionseinrichtungen der Kammern, die nicht aus öffentlichen Mitteln finanziert werden, sinngemäß anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40120554","since":"2010-08-19","amended_by":"BGBl. I Nr. 67/2010"} -->
