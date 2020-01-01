@@ -125,7 +125,7 @@ verfügen; ferner die
 (4) Korrekturmeldungen von meldepflichtigen Instituten betreffend Daten des vorangegangenen Geschäftsjahres hat die FMA zu berücksichtigen, sofern sie bis längstens 10. Juni des Folgejahres bei der FMA einlangen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40207212","since":"2018-09-01","amended_by":"BGBl. II Nr. 218/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40207217","since":"2020-01-01","amended_by":"BGBl. II Nr. 218/2018"} -->
 
 **Behördliche Festsetzung der Datenbasis**
 § 7. (1) Die FMA hat die Basis der Berechnung der Kosten festzusetzen, wenn die für die Kostenbemessung erforderlichen Datenmeldungen gemäß § 6
@@ -135,21 +135,22 @@ verfügen; ferner die
 - 1. eine Berechnung des Kostenanteils auf Basis der letztvorliegenden Datenmeldung gemäß § 6 oder den entsprechenden Vorgängerbestimmungen zuzüglich eines Zuschlages vorzunehmen oder
 - 2. hilfsweise den Kostenanteil in Höhe der Beträge gemäß Abs. 4 oder § 14 Abs. 3 Z 3 festzusetzen.
 (3) Der Zuschlag gemäß Abs. 2 Z 1 berechnet sich wie folgt:
-/Dokumente/Bundesnormen/NOR40207212/image001.png
+/Dokumente/Bundesnormen/NOR40207217/image001.png
 wobei Folgendes gilt:
 - 1. n ist die Anzahl der lückenlos aufeinander folgenden Jahre, für die die FMA die Basis der Berechnung der Kosten auf Basis der letztvorliegenden Datenmeldung festzusetzen hat;
 - 2. b ist die für die letzte Vorperiode für den jeweiligen Kostenpflichtigen errechenbare Bemessungsgrundlage.
 (4) Liegen für einen Kostenpflichtigen keine Datenmeldungen gemäß § 6 oder den entsprechenden Vorgängerbestimmungen aus Vorperioden vor, so hat die FMA den Kostenanteil
 - 1. eines Kreditinstituts oder sonstigen Kostenpflichtigen gemäß § 3 Abs. 1 Z 1 mit dem Mindestbetrag gemäß § 69a Abs. 4 BWG,
 - 2. eines Zahlungsinstitutes mit dem Mindestbetrag gemäß § 89 Abs. 4 ZaDiG 2018,
-- 3. eines E-Geldinstitutes mit dem Mindestbetrag gemäß § 22 Abs. 2 E-Geldgesetz 2010 in Verbindung mit § 89 Abs. 4 ZaDiG 2018, 4. eines Kostenpflichtigen gemäß § 3 Abs. 1 Z 2 mit den betraglichen Mindestkosten gemäß § 12 Abs. 1,
+- 3. eines E-Geldinstitutes mit dem Mindestbetrag gemäß § 22 Abs. 2 E-Geldgesetz 2010 in Verbindung mit § 89 Abs. 4 ZaDiG 2018,
+- 4. eines Kostenpflichtigen gemäß § 3 Abs. 1 Z 2 mit den betraglichen Mindestkosten gemäß § 12 Abs. 1,
 - 5. einer Pensionskasse mit dem sich aus § 35 Abs. 1 Z 1 PKG ergebenden Betrag,
 - 6. eines meldepflichtigen Instituts mit der Mindestpauschale gemäß § 14 Abs. 3 Z 1,
 - 7. eines Emittenten mit der Mindestpauschale gemäß § 14 Abs. 3 Z 2,
-- 8. einer zentralen Gegenpartei mit der Mindestpauschale gemäß § 14 Abs. 3 Z 4,
+(Anm.: Z 8 aufgehoben durch Z 11, BGBl. II Nr. 223/2017)
 - 9. eines Clearingmitgliedes mit der Mindestpauschale gemäß § 14 Abs. 3 Z 5,
 - 10. eines der in § 3 Abs. 1 Z 3 lit. f genannten Kostenpflichtigen mit der Mindestpauschale gemäß § 14 Abs. 3 Z 6 oder 7,
-- 11. eines Zentralverwahrers mit der Mindestpauschale gemäß § 14 Abs. 3 Z 8
+(Anm.: Z 11 aufgehoben durch Z 11, BGBl. II Nr. 223/2017)
 - 12. eines Administrators mit der Mindestpauschale gemäß § 14 Abs. 3 Z 9
 festzusetzen.
 (5) Im Falle des Abs. 4 ist die FMA berechtigt, den Kostenanteil eines Kostenpflichtigen, dem eine Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 WAG 2018 erteilt wurde, auf Grundlage der im Rahmen der Konzessionierung gemäß § 3 Abs. 8 WAG 2018 in Verbindung mit § 4 Abs. 3 Z 3 BWG vorzulegenden Budgetrechnung festzusetzen. § 17 bleibt hierbei unberührt.
@@ -217,7 +218,7 @@ festzusetzen.
 - 7. Subrechnungskreis 7, dem die Administratoren gemäß § 3 Abs. 1 Z 3 lit. g zugeordnet sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40196664","since":"2017-08-24","amended_by":"BGBl. II Nr. 223/2017"} -->
+<!-- {"label":"§ 14","id":"NOR40196676","since":"2020-01-01","amended_by":"BGBl. II Nr. 223/2017"} -->
 
 **Mindestpauschale**
 § 14. (1) Ergibt sich auf Grund der nach den Bestimmungen dieser Verordnung erstellten Kostenbemessung ein vorzuschreibender Kostenanteil, der unter dem für den Kostenpflichtigen gemäß Abs. 3 festgelegten Mindestpauschalbetrag liegt, so ist dem Kostenpflichtigen der Mindestpauschalbetrag vorzuschreiben.
@@ -226,11 +227,11 @@ festzusetzen.
 - 1. meldepflichtige Institute gemäß § 13 Z 1 500 Euro;
 - 2. Emittenten gemäß § 13 Z 2 500 Euro;
 - 3. Erbringer von Wertpapierdienstleistungen gemäß § 13 Z 3 500 Euro;
-- 4. zentrale Gegenparteien gemäß § 13 Z 4 1 000 Euro;
+(Anm.: Z 4 aufgehoben durch Z 21, BGBl. II Nr. 223/2017)
 - 5. Clearingmitglieder gemäß § 13 Z 5 500 Euro;
 - 6. Verwalter kollektiver Portfolios gemäß § 13 Z 6, soweit diese nicht ausschließlich registrierte AIFM gemäß § 3 Abs. 1 Z 3 lit. f sind 1 000 Euro;
 - 7. registrierte AIFM gemäß § 3 Abs. 1 Z 3 lit. f 500 Euro;
-- 8. Zentralverwahrer gemäß § 13 Z 7 1 000 Euro.
+(Anm.: Z 8 aufgehoben durch Z 21, BGBl. II Nr. 223/2017)
 - 9. Administratoren gemäß § 13Z 7 500 Euro.
 
 ## § 15
