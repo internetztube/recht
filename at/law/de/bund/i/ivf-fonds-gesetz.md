@@ -42,7 +42,7 @@ language_status: "official"
 (4) Der Fonds hat eine Geschäftsordnung zu beschließen, welche die Erfüllung der ihm übertragenen Aufgaben sicherstellt. Die Geschäftsordnung bedarf der Genehmigung durch den Bundesminister für Gesundheit im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40051548","since":"2004-05-01","amended_by":"BGBl. I Nr. 42/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40214679","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Mittel des Fonds**
 § 3. (1) Die Mittel des Fonds werden aufgebracht durch Überweisungen
@@ -54,7 +54,7 @@ language_status: "official"
 (2) Die Mittel zur Kostentragung nach § 2 Abs. 2 sind
 - 1. zu 50 % aus dem Ausgleichsfonds für Familienbeihilfen und
 - 2. zu 50 % durch
-  - a) die Krankenversicherungsträger im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger,
+  - a) die Krankenversicherungsträger im Wege des Dachverbandes der Sozialversicherungsträger,
   - b) die Krankenfürsorgeeinrichtungen,
   - c) den Verband der Versicherungsunternehmen Österreichs oder
   - d) mit deren Einverständnis sonstige private Versicherungsunternehmen
@@ -99,10 +99,10 @@ vorliegt und
 (6) Stellen Versicherungsunternehmen gemäß § 4 Abs. 4 Z 2 keine Einverständniserklärung zur Kostenübernahme aus, so kann – sofern alle anderen Anspruchsvoraussetzungen gemäß Abs. 1 bis 4a für beide Partner des Paares vorliegen – dieser Anteil nach Prüfung und Zustimmung durch den Fonds vom Paar übernommen werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40168414","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40214680","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Vertragskrankenanstalten; Qualitätssicherung**
-§ 5. (1) Der Hauptverband der österreichischen Sozialversicherungsträger schließt für den Fonds mit Trägern von Krankenanstalten, die In-vitro-Fertilisationen durchführen, Verträge ab. Durch diese Verträge wird die Berechtigung zur Durchführung der In-vitro-Fertilisationen unter Kostentragung des Fonds (§ 2 Abs. 2 und 2a) begründet. Sie bedürfen zu ihrer Rechtsgültigkeit der Zustimmung des Fonds.
+§ 5. (1) Der Dachverband der Sozialversicherungsträger schließt für den Fonds mit Trägern von Krankenanstalten, die In-vitro-Fertilisationen durchführen, Verträge ab. Durch diese Verträge wird die Berechtigung zur Durchführung der In-vitro-Fertilisationen unter Kostentragung des Fonds (§ 2 Abs. 2 und 2a) begründet. Sie bedürfen zu ihrer Rechtsgültigkeit der Zustimmung des Fonds.
 (2) Die Verträge nach Abs. 1 haben bundeseinheitlich zu sein und zumindest folgenden Inhalt aufzuweisen:
 - 1. Leistungsumfang und Honorierung;
 - 2. Dokumentation;
