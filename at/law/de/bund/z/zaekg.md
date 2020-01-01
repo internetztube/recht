@@ -66,7 +66,7 @@ Das Auskunftspflichtgesetz, BGBl. Nr. 357/1990, ist anzuwenden.
 - 2. Auskünfte zu erteilen, soweit diese nicht vom/von der betroffenen Berufsangehörigen selbst an die jeweilige Ärztekammer zu übermitteln bzw. zu erteilen sind.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40203418","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40215304","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2019"} -->
 
 **Datenverarbeitung**
 § 6. (1) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern sind unter Einhaltung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, ermächtigt, im Rahmen ihres Wirkungsbereichs zur Durchführung der ihnen gesetzlich übertragenen Aufgaben
@@ -74,7 +74,7 @@ Das Auskunftspflichtgesetz, BGBl. Nr. 357/1990, ist anzuwenden.
 - 2. öffentliche Daten der Kammermitglieder zu übermitteln.
 (2) Unbeschadet Abs. 1 sind die Österreichische Zahnärztekammer und die Landeszahnärztekammern berechtigt,
 - 1. an die Sozialversicherungsträger und Krankenfürsorgeanstalten die für die Durchführung der Einbehalte der Kammerbeiträge vom Kassenhonorar erforderlichen Daten und
-- 2. an die Sozialversicherungsanstalt der gewerblichen Wirtschaft die in der Zahnärzteliste aufscheinenden Daten der Kammermitglieder einschließlich deren Änderungen zur Durchführung der auf Grund der Sozialversicherungsvorschriften vorgesehenen Maßnahmen
+- 2. an die Sozialversicherungsanstalt der Selbständigen die in der Zahnärzteliste aufscheinenden Daten der Kammermitglieder einschließlich deren Änderungen zur Durchführung der auf Grund der Sozialversicherungsvorschriften vorgesehenen Maßnahmen
 zu übermitteln. Die Weitergabe von Daten durch Empfänger gemäß Z 1 und 2 ist nicht zulässig.
 (3) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 und 2 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen.
 (4) Werden Daten gemäß Abs. 1 und 2 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 DSGVO vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
@@ -120,7 +120,7 @@ für ein Kammermitglied zu verständigen.
 (4) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 bis 3 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40071842","since":"2006-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40215305","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2019"} -->
 
 **2. Abschnitt**
 **Kammermitgliedschaft**
@@ -133,7 +133,7 @@ für ein Kammermitglied zu verständigen.
 (3) Die Zuordnung jedes Kammermitglieds zu einer Landeszahnärztekammer richtet sich
 - 1. nach dem Berufssitz,
 - 2. sofern zwei Berufssitze vorliegen, nach jenem, für den ein Einzelvertrag mit einem Träger der Krankenversicherung besteht,
-- 3. sofern zwei Berufssitze gemäß Z 2 vorliegen, nach jenem, für den ein Einzelvertrag mit der zuständigen Gebietskrankenkasse besteht,
+- 3. sofern zwei Berufssitze gemäß Z 2 vorliegen, nach jenem, für den ein Einzelvertrag mit der Österreichischen Gesundheitskasse besteht,
 - 4. sofern zwei Berufssitze gemäß Z 3 vorliegen, nach jenem, für den der Einzelvertrag früher abgeschlossen wurde,
 - 5. sofern zwei Berufssitze bestehen, für die kein Einzelvertrag abgeschlossen wurde, nach jenem, der früher begründet wurde,
 - 6. sofern kein Berufssitz besteht, nach dem Dienstort,
