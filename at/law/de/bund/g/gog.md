@@ -812,7 +812,7 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 (2) Die nähere Vorgangsweise bei der elektronischen Übermittlung von Eingaben, Beilagen und Erledigungen ist durch Verordnung des Bundesministers für Justiz zu regeln. Dazu gehören insbesondere die zulässigen elektronischen Formate und Signaturen, die Regelungen für die Ausgestaltung der automationsunterstützt hergestellten Ausfertigungen einschließlich der technischen Vorgaben für die elektronische Signatur der Justiz (§ 89c Abs. 3) und deren Überprüfung (§ 89c Abs. 4). In der Regelung kann vorgeschrieben werden, dass sich der Einbringer einer Übermittlungsstelle zu bedienen hat.
 
 ## § 89c
-<!-- {"label":"§ 89c","id":"NOR40214641","since":"2019-07-01","amended_by":"BGBl. I Nr. 44/2019"} -->
+<!-- {"label":"§ 89c","id":"NOR40214640","since":"2020-01-01","amended_by":"BGBl. I Nr. 44/2019"} -->
 
 § 89c. (1) Für Eingaben im elektronischen Rechtsverkehr gelten die Bestimmungen über den Inhalt schriftlicher Eingaben; sie bedürfen keiner Gleichschriften und Rubriken. Soweit solche benötigt werden, hat das Gericht die entsprechenden Ausdrucke herzustellen. Eingaben im elektronischen Rechtsverkehr entfalten auch die Rechtswirkungen der Schriftlichkeit im Sinne des § 886 ABGB.
 (2) Soweit dies in der Verordnung nach § 89b Abs. 2 angeordnet ist,
@@ -829,7 +829,7 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 - 4. Unternehmen gemäß § 1 Abs. 1 Z 1, 2, 4, 6, 7 und 8 des Versicherungsaufsichtsgesetzes 2016 (VAG 2016), BGBl. I Nr. 34/2015,
 - 5. Sozialversicherungsträger (§§ 23 bis 25 ASVG, § 15 GSVG, § 13 BSVG, § 9 B-KUVG, § 4 NVG 1972),
 - 6. Pensionsinstitute (§ 479 ASVG), die Bauarbeiter-Urlaubs- und Abfertigungskasse (§ 14 BUAG), die Pharmazeutische Gehaltskasse (§ 1 Gehaltskassengesetz 2002), der Insolvenz-Entgelt-Fonds (§ 13 IESG) und die IEF-Service GmbH (§ 1 IEFG),
-- 7. der Hauptverband der österreichischen Sozialversicherungsträger (§ 31 ASVG),
+- 7. der Dachverband der Sozialversicherungsträger (§ 31 ASVG),
 - 8. die Finanzprokuratur (§ 1 ProkG) und
 - 9. die Rechtsanwaltskammern
 zur Teilnahme am elektronischen Rechtsverkehr verpflichtet.
