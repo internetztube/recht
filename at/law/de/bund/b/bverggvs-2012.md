@@ -763,13 +763,13 @@ zu belegen haben. Nachweise dürfen nur so weit festgelegt werden, wie es durch 
 (6) Im Falle der Angebotslegung durch eine Arbeitsgemeinschaft oder eine Bietergemeinschaft hat jedes Mitglied die Befugnis für den ihm konkret zufallenden Leistungsteil nach Maßgabe der Abs. 2 und 3 nachzuweisen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40180235","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
+<!-- {"label":"§ 60","id":"NOR40215339","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Nachweis der Befugnis**
 § 60. (1) Der Auftraggeber hat als Nachweis für das Vorliegen der einschlägigen Befugnis gemäß § 59 Abs. 1 Z 1, dass der Unternehmer nach den Vorschriften seines Herkunftslandes befugt ist, die konkrete Leistung zu erbringen, festzulegen:
 - 1. nach Maßgabe der Vorschriften des Herkunftslandes des Unternehmers eine Urkunde über die Eintragung im betreffenden in Anhang V angeführten Berufs- oder Handelsregister des Herkunftslandes oder die Vorlage der betreffenden in Anhang V genannten Bescheinigung oder eine eidesstattlichen Erklärung, oder
 - 2. im Falle eines Dienstleistungsauftrages die Vorlage der im Herkunftsland des Unternehmers zur Ausführung der betreffenden Dienstleistung erforderlichen Berechtigung oder eine Urkunde betreffend die im Herkunftsland des Unternehmers zur Ausführung der betreffenden Dienstleistung erforderliche Mitgliedschaft zu einer bestimmten Organisation.
-(2) Der Auftraggeber hat überdies über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer eine Auskunft aus der Verwaltungsstrafevidenz der Wiener Gebietskrankenkasse als Kompetenzzentrum Lohn und Sozialdumping Bekämpfung (Kompetenzzentrum LSDB) gemäß § 7n des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, einzuholen, ob diesen eine rechtskräftige Entscheidung gemäß § 7k AVRAG zuzurechnen ist. Diese Auskunft darf nicht älter als sechs Monate sein.
+(2) Der Auftraggeber hat überdies über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer eine Auskunft aus der Verwaltungsstrafevidenz der Österreichischen Gesundheitskasse als Kompetenzzentrum Lohn und Sozialdumping Bekämpfung (Kompetenzzentrum LSDB) gemäß § 7n des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, einzuholen, ob diesen eine rechtskräftige Entscheidung gemäß § 7k AVRAG zuzurechnen ist. Diese Auskunft darf nicht älter als sechs Monate sein.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40207161","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
