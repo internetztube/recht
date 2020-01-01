@@ -324,10 +324,10 @@ In diesen Fällen gilt auch eine chronologisch geführte Tondokumentation als Fu
 (4) Auf Antrag kann eine zusätzliche Prüfung in Morsetelegraphie abgelegt werden. Diese Prüfung besteht im Aufnehmen und Geben eines Amateurfunk-Klartextes durch jeweils drei Minuten, im Tempo von mindestens 12 Worten pro Minute (60 Zeichen pro Minute) ohne fremde Hilfe mit einer Morsetaste freier Wahl. Es sind höchstens vier Fehler bei der Aufnahme und höchstens ein unkorrigierter und vier korrigierte Fehler beim Geben zulässig.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12159652","since":"1999-04-23"} -->
+<!-- {"label":"§ 28","id":"NOR40219777","since":"2020-01-01","amended_by":"BGBl. II Nr. 398/2019"} -->
 
 **Durchführung der Amateurfunkprüfung**
-§ 28. (1) Die Amateurfunkprüfung ist vor der Prüfungskommission abzulegen, die bei dem Fernmeldebüro eingerichtet ist, in dessen örtlichem Wirkungsbereich der Prüfungswerber seinen Hauptwohnsitz hat. Die Prüfung ist öffentlich.
+§ 28. (1) Die Amateurfunkprüfung ist vor der beim Fernmeldebüro eingerichteten Prüfungskommission abzulegen. Die Prüfung ist öffentlich.
 (2) Die Prüfungskommission entscheidet unmittelbar nach Durchführung der Prüfung in nicht öffentlicher Beratung über das Prüfungsergebnis mit der Feststellung „bestanden“ oder „nicht bestanden“. Die Prüfung ist bestanden, wenn die Mehrheit der Mitglieder der Prüfungskommission die Überzeugung gewonnen hat, dass der Antragsteller den Prüfungsstoff genügend beherrscht. Dabei kommt jedem Prüfer eine Stimme zu.
 (3) Die Entscheidung der Prüfungskommission ist unmittelbar nach Abschluss der Beratung vom Vorsitzenden öffentlich zu verkünden.
 (4) Wurde die Prüfung nicht bestanden, hat die Prüfungskommission einen Zeitraum von mindestens drei Monaten zu bestimmen, nach welchem der Antragsteller frühestens zu einer Wiederholung der Prüfung antreten darf.
@@ -518,10 +518,14 @@ Fernsteuer-Empfänger: Frequenz
 § 49. § 28 Abs. 1 erster Satz sowie die Anlagen 1 und 4 in der Fassung der Verordnung BGBl. II Nr. 398/2019 treten mit 1. Jänner 2020 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40102484","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
+<!-- {"label":"Anl. 1","id":"NOR40219778","since":"2020-01-01","amended_by":"BGBl. II Nr. 398/2019"} -->
 
 **Anlage 1**
-(Anm.: Anlage ist als PDF dokumentiert.)
+(Anm.: Anlage ist als PDF dokumentiert.
+Die Novellierungsanweisungen der Novelle BGBl. II Nr. 398/2019 konnten nicht eingearbeitet werden und lauten:
+„3. In Anlage 1 werden die Wortfolge „Fernmeldebüro für“ jeweils durch das Wort „Fernmeldebüro“ und die Wortfolge „Telecommunication Office for“ jeweils durch die Wortfolge „Telecommunication Office“ ersetzt.
+4. In Anlage 1 wird der Satz „Dem Inhaber wird gemäß § 74 Telekommunikationsgesetz, BGBl. I Nr. 70/2003, und §§ 3 und 4 Amateurfunkgesetz, BGBl. I Nr. 25/1998, die Bewilligung erteilt, nach den Bestimmungen des Amateurfunkgesetzes und der darauf ergangenen Verordnungen Amateurfunkstellen zu errichten und zu betreiben.“ jeweils durch den Satz „Dem Inhaber wird gemäß dem Telekommunikationsgesetz 2003, BGBl. I Nr. 70/2003, die Bewilligung erteilt, nach den Bestimmungen des Telekommunikationsgesetzes 2003 und der darauf ergangenen Verordnungen Amateurfunkstellen zu errichten und zu betreiben“ ersetzt.
+5. In Anlage 1 wird der Satz „Für diese Bewilligung ist gemäß § 8 Amateurfunkgesetz, BGBl. I Nr. 25/1998, in Verbindung mit der Amateurfunkgebührenverordnung, BGBl. II Nr. 125/1999, in der jeweils geltenden Fassung eine monatliche Gebühr zu entrichten.“ jeweils durch den Satz „Für diese Bewilligung ist gemäß Telekommunikationsgesetz, BGBl. I Nr. 70/2003, in Verbindung mit der Amateurfunkgebührenverordnung, BGBl. II Nr. 125/1999, in der jeweils geltenden Fassung eine monatliche Gebühr zu entrichten.“ ersetzt.“)
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40121988","since":"2012-01-01"} -->
@@ -591,7 +595,11 @@ Fernsehen (Bild und Ton) unterhalb von 440 MHz: Bild in C3F wobei der Bildträge
 mit einem Hub von maximal 5 kHz moduliert wird.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40102488","since":"2008-11-13","amended_by":"BGBl. II Nr. 390/2008"} -->
+<!-- {"label":"Anl. 4","id":"NOR40219779","since":"2020-01-01","amended_by":"BGBl. II Nr. 398/2019"} -->
 
 **Anlage 4**
-(Anm.: Anlage ist als PDF dokumentiert.)
+(Anm.: Anlage ist als PDF dokumentiert.
+Die Novellierungsanweisungen der Novelle BGBl. II Nr. 398/2019 konnten nicht eingearbeitet werden und lauten:
+6. In Anlage 4 wird die Wortfolge „Fernmeldebüro für“ jeweils durch das Wort „Fernmeldebüro“ ersetzt.
+7. In Anlage 4 wird die Wortfolge „hat am die gemäß § 20 Amateurfunkgesetz, BGBl. I Nr. 25/1999,“ jeweils durch die Wortfolge „hat am die gemäß Telekommunikationsgesetz, BGBl. I Nr. 70/2003,“ ersetzt.
+8. In Anlage 4 wird die Wortfolge „Telefax/Telefax/Téléfax“ jeweils durch das Wort „E-Mail-Adresse/email address/adresse électronique“ ersetzt.“)
