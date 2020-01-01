@@ -513,12 +513,12 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 (2) Fällt der Grund für die Nichterteilung der Information weg, ist die Erteilung der Information ohne unnötigen Aufschub nachzuholen, sofern das nicht unmöglich oder mit einem unverhältnismäßigen Aufwand verbunden ist.
 
 ## § 48f
-<!-- {"label":"§ 48f","id":"NOR40202630","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 48f","id":"NOR40218799","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 48f. (1) Das Recht der betroffenen Person auf Auskunft gemäß Art. 15 DSGVO besteht gegenüber einer Abgabenbehörde nicht, soweit
 - 1. die betroffene Person nach § 48e Abs. 1 Z 1 bis 6 nicht zu informieren ist oder
 - 2. die betroffene Person am Auskunftsverfahren nicht gemäß Abs. 3 mitwirkt.
-(2) Soweit personenbezogene Daten in einem Akt enthalten sind, besteht für die betroffene Person das Recht auf Auskunft gemäß Art. 15 DSGVO ausschließlich nach Maßgabe des § 90. Für das Verfahren der Einsicht- oder Abschriftnahme (einschließlich deren Verweigerung) gelten die Regelungen dieses Bundesgesetzes.
+(2) Soweit personenbezogene Daten in einem Akt enthalten sind, besteht für die betroffene Person das Recht auf Auskunft gemäß Art. 15 DSGVO ausschließlich nach Maßgabe der §§ 90 und 90a. Für das Verfahren der Einsicht- oder Abschriftnahme (einschließlich deren Verweigerung) gelten die Regelungen dieses Bundesgesetzes.
 (3) Die betroffene Person hat am Auskunftsverfahren gemäß Art. 15 DSGVO in dem ihr zumutbaren Ausmaß mitzuwirken, um ungerechtfertigten oder unverhältnismäßigen Aufwand bei der Abgabenbehörde zu vermeiden. Insbesondere hat sie zu präzisieren, auf welche Informationen oder Verarbeitungsvorgänge sich ihr Auskunftsersuchen bezieht, wenn von der Auskunftserteilung eine große Menge personenbezogener Daten erfasst wäre oder dies aus sonstigen Gründen erforderlich ist.
 (4) Im Falle der Nichterteilung der Auskunft gemäß Abs. 1 Z 1 hat die Begründung der Unterrichtung der betroffenen Person gemäß Art. 12 Abs. 4 DSGVO soweit zu unterbleiben, als sie dem mit der Nichterteilung der Auskunft verfolgten Zweck zuwiderliefe.
 
@@ -724,17 +724,17 @@ Anbringen, für die Abgabenvorschriften Schriftlichkeit vorsehen oder gestatten,
 (3) Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40043929","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 90a","id":"NOR40218800","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
-§ 90a. (1) Soweit durch Verordnung zugelassen, kann die Abgabenbehörde Akteneinsicht (§ 90) auch in automationsunterstützter Form gestatten. Diese Akteneinsicht ist so zu ermöglichen, daß die Partei sowie die in den §§ 80 ff bezeichneten Vertreter auf Antrag der Partei berechtigt werden, Daten dieser Partei im Wege einer automationsunterstützten Datenübertragung mit einem Datenendgerät abzufragen und auszugeben.
-(2) Die Bewilligung zur Abfrage darf nur unter dem Vorbehalt des Widerrufs erteilt werden und kann mit Bedingungen und Auflagen, die der Datensicherheit dienen, verbunden werden. Die Bewilligung ist zu widerrufen, wenn sich die tatsächlichen oder rechtlichen Verhältnisse geändert haben, die für die Erteilung der Bewilligung maßgebend gewesen sind, oder wenn das Vorhandensein dieser Verhältnisse zu Unrecht angenommen worden ist.
+§ 90a. (1) Soweit durch Verordnung zugelassen, kann die Abgabenbehörde der Partei sowie den in den §§ 80 ff bezeichneten Vertretern ermöglichen, personenbezogene Daten dieser Partei aus Akten oder Aktenteilen im Wege automationsunterstützter Datenübertragung abzufragen. Bei der Ausgestaltung dieser Abfragemöglichkeit sind die in § 48e Abs. 1 Z 1 bis 6, § 90 Abs. 2 und Art. 15 Abs. 4 DSGVO angeführten Beschränkungen unter sinngemäßer Anwendung zu beachten.
+(2) Von der gemäß Abs. 1 einem Vertreter eingeräumten Möglichkeit zur Abfrage von personenbezogenen Daten der Partei ist die Partei ungeachtet einer Zustellungsbevollmächtigung umgehend zu verständigen. Dem Vertreter ist die gemäß Abs. 1 eingeräumte Möglichkeit zur Abfrage von personenbezogenen Daten der Partei dann unverzüglich zu verwehren, wenn die erforderliche Vertretungsbefugnis nicht (mehr) vorhanden ist oder Zweifel über deren Inhalt, Umfang oder Bestand aufkommen.
 (3) Der technische und organisatorische Ablauf des dabei anzuwendenden Verfahrens ist durch Verordnung zu bestimmen. In der Verordnung kann vorgesehen werden, daß sich die Abgabenbehörde einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen kann.
 (4) Der Bund leistet keine Gewähr für die Richtigkeit der abgefragten Daten.
 
 ## § 90b
-<!-- {"label":"§ 90b","id":"NOR40104648","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 90b","id":"NOR40218801","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
-§ 90b. Für Landes- und Gemeindeabgaben gilt abweichend von § 90a Folgendes:
+§ 90b. Für Landes- und Gemeindeabgaben gilt Folgendes:
 Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 90) auch im Weg automationsunterstützter Datenverarbeitung gestattet werden.
 
 ## § 91
@@ -935,7 +935,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (2) Entscheidungen der Gerichte, durch die privatrechtliche Vorfragen als Hauptfragen entschieden wurden, sind von der Abgabenbehörde im Sinn des Abs. 1 zu beurteilen. Eine Bindung besteht nur insoweit, als in dem gerichtlichen Verfahren, in dem die Entscheidung ergangen ist, bei der Ermittlung des Sachverhaltes von Amts wegen vorzugehen war.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40215994","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 118","id":"NOR40215993","since":"2020-01-01","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **B. Auskunftsbescheid, Forschungsbestätigung**
 **Auskunftsbescheid**
@@ -1063,7 +1063,7 @@ Wird durch einen anzeigepflichtigen Vorgang die Betragsgrenze der lit. a oder b 
 § 124. Wer nach dem Unternehmensgesetzbuch oder anderen gesetzlichen Vorschriften zur Führung und Aufbewahrung von Büchern oder Aufzeichnungen verpflichtet ist, hat diese Verpflichtungen auch im Interesse der Abgabenerhebung zu erfüllen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40178361","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 125","id":"NOR40225602","since":"2020-01-01","amended_by":"BGBl. I Nr. 96/2020"} -->
 
 § 125. (1) Soweit sich eine Verpflichtung zur Buchführung nicht schon aus § 124 ergibt, sind Unternehmer für einen land- und forstwirtschaftlichen Betrieb oder wirtschaftlichen Geschäftsbetrieb (§ 31),
 - a) dessen Umsatz in zwei aufeinander folgenden Kalenderjahren jeweils 550 000 Euro überstiegen hat, oder
