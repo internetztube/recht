@@ -114,14 +114,14 @@ Für die Dauer einer Schul- oder Berufsausbildung – mit Ausnahme einer land(fo
 (3) Die im Zeitpunkt des Todes eines im Abs. 1 Z. 1 bezeichneten Betriebsführers in der Unfallversicherung pflichtversicherten Angehörigen gelten für die Dauer des Verlassenschaftsverfahrens weiter als nach dieser Bestimmung pflichtversichert; dies gilt auch für Personen, bei denen die Voraussetzungen für die Pflichtversicherung erst während des Verlassenschaftsverfahrens eintreten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40182389","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 4","id":"NOR40211464","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Teilversicherung in der Krankenversicherung**
 § 4. In der Krankenversicherung sind überdies auf Grund dieses Bundesgesetzes pflichtversichert:
 - 1. die Bezieher einer Pension (Übergangspension) und die Bezieher von Übergangsgeld gemäß § 156, wenn sie nicht gemäß § 2 Abs. 6 dieses Bundesgesetzes oder gemäß § 4 Abs. 1 Z 8 des Allgemeinen Sozialversicherungsgesetzes oder gemäß § 3 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes versichert sind, solange sich diese Personen ständig im Inland aufhalten;
 - 2. die im § 2 Abs. 1 Z 2 genannten Personen mit Ausnahme der nach § 8 Abs. 1 Z 1 lit. e ASVG Teilversicherten für die Dauer des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 2001, BGBl. I Nr. 146, sofern nicht im Zeitpunkt des Antrittes des Präsenz- oder Ausbildungsdienstes ein Ausnahmegrund nach § 5 gegeben war;
-- 3. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG die Sozialversicherungsanstalt der Bauern zuständig ist;
-- 4. Bezieher von Familienzeitbonus nach dem Familienzeitbonusgesetz (FamZeitbG), BGBl. I Nr. 53/2016, wenn nach § 4 FamZeitbG die Sozialversicherungsanstalt der Bauern zuständig ist.
+- 3. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG die Sozialversicherungsanstalt der Selbständigen zuständig ist;
+- 4. Bezieher von Familienzeitbonus nach dem Familienzeitbonusgesetz (FamZeitbG), BGBl. I Nr. 53/2016, wenn nach § 4 FamZeitbG die Sozialversicherungsanstalt der Selbständigen zuständig ist.
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR40182390","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
@@ -141,7 +141,7 @@ wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder
 - 2. nach dem 31. Dezember 2004 oder nach § 136b des BeamtenDienstrechtsgesetzes 1979 in das pensionsversicherungsfreie Dienstverhältnis aufgenommen wurden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40006015","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 5","id":"NOR40211465","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Ausnahmen von der Pflichtversicherung**
 § 5. (1) Von der Pflichtversicherung in der Kranken- und Pensionsversicherung sind ausgenommen:
@@ -149,7 +149,7 @@ wenn sie zuletzt nach diesem Bundesgesetz, nicht jedoch nach dem ASVG, GSVG oder
 - 2. Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie;
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 337/1993)
 (2) Von der Pflichtversicherung in der Krankenversicherung sind überdies die Kinder, Enkel, Wahl- und Stiefkinder, die das 15. Lebensjahr noch nicht vollendet haben, ausgenommen, sofern diese mit einem der Pflichtversicherung gemäß § 2 Abs. 1 Z 1 unterliegenden Elternteil ein und denselben land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr führen.
-(3) Von der Pflichtversicherung in der Pensionsversicherung sind überdies Personen ausgenommen, die der Pflichtversicherung in der Pensionsversicherung nach dem Notarversicherungsgesetz 1972 unterliegen, für die Dauer dieser Pflichtversicherung.
+(3) Von der Pflichtversicherung in der Pensionsversicherung sind überdies Personen ausgenommen, die der Pflichtversicherung in der Pensionsversicherung nach dem Notarversicherungsgesetz 1972 in der am 31. Dezember 2019 geltenden Fassung unterliegen oder die in die Vorsorge nach dem Notarversorgungsgesetz einbezogen sind, für die Dauer dieser Pflichtversicherung oder Einbeziehung.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 532/1979)
 
 ## § 6
@@ -290,33 +290,6 @@ sowie Personen, die aus der Versicherung gemäß lit. a einen bescheidmäßig zu
 - 2. in der Pensionsversicherung mit dem auf die Zustellung des Bescheides des Versicherungsträgers über das Ausscheiden aus der Versicherung folgenden Monatsletzten, wenn nicht eine frühere Beendigung gemäß § 9 Abs. 7 eintritt.
 (5) Die Formalversicherung hat die gleichen Rechtswirkungen wie die Pflichtversicherung bzw. die Weiter- oder Selbstversicherung.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR40178509","since":"2016-01-01"} -->
-
-**ABSCHNITT III**
-**Versicherungsträger**
-**Sozialversicherungsanstalt der Bauern**
-§ 13. (1) Träger der Kranken-, Unfall- und Pensionsversicherung nach diesem Bundesgesetz ist für das ganze Bundesgebiet die Sozialversicherungsanstalt der Bauern mit dem Sitz in Wien.
-(2) Zur Erfüllung der dem Versicherungsträger obliegenden Aufgaben ist er berechtigt, nach Maßgabe der hiefür geltenden gesetzlichen Vorschriften
-- a) Krankenanstalten, Heil- und Kuranstalten, sonstige Einrichtungen der Krankenbehandlung,
-- b) Einrichtungen zur Feststellung des Gesundheitszustandes,
-- c) Unfallkrankenhäuser, Unfallstationen, Sonderkrankenanstalten zur Untersuchung und Behandlung von Berufskrankheiten und
-- d) Krankenanstalten, die vorwiegend der Rehabilitation dienen, sowie Einrichtungen für berufliche Rehabilitation
-zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu beteiligen. Die Neuerrichtung von Ambulatorien oder deren Erweiterung ist nur zulässig, wenn der Bedarf von der zur Genehmigung berufenen Behörde festgestellt ist. Der Versicherungsträger ist überdies berechtigt, nach Maßgabe der jeweils hiefür geltenden Vorschriften Einrichtungen zur Erfüllung der in den §§ 148y und 150 bis 161 bezeichneten Aufgaben, ausgenommen Einrichtungen zur Durchführung von Maßnahmen gemäß § 19 Abs. 1 lit. a oder b des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, zu errichten, zu erwerben oder zu betreiben oder sich an solchen Einrichtungen zur Erfüllung der in den §§ 148y und 150 bis 161 bezeichneten Aufgaben zu beteiligen. Der Versicherungsträger ist überdies berechtigt, arbeitsmedizinische Untersuchungs-, Behandlungs- und Forschungsstellen sowie arbeitsmedizinische Zentren im Sinne des ArbeitnehmerInnenschutzgesetzes – ASchG, BGBl. Nr. 450/1994 – zu errichten, zu erwerben oder zu betreiben oder sich an solchen Einrichtungen zu beteiligen bzw. solche Einrichtungen zu fördern.
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR40006024","since":"1979-01-01"} -->
-
-**Zugehörigkeit zum Hauptverband der österreichischen Sozialversicherungsträger**
-§ 14. Die Sozialversicherungsanstalt der Bauern gehört dem Hauptverband der österreichischen Sozialversicherungsträger an.
-
-## § 15
-<!-- {"label":"§ 15","id":"NOR40006025","since":"1979-01-01"} -->
-
-**Rechtliche Stellung des Versicherungsträgers**
-§ 15. (1) Die Sozialversicherungsanstalt der Bauern ist eine Körperschaft des öffentlichen Rechtes und hat Rechtspersönlichkeit. Sie ist berechtigt, das Wappen der Republik Österreich in Siegeln, Drucksorten und Aufschriften zu führen.
-(2) Der allgemeine Gerichtsstand des Versicherungsträgers ist das sachlich und örtlich zuständige Gericht seines Sitzes.
-
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40182393","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
 
@@ -413,7 +386,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 aufzubringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40178511","since":"2018-04-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 23","id":"NOR40225039","since":"2020-01-01","amended_by":"BGBl. I Nr. 73/2020"} -->
 
 **Beitragsgrundlage**
 § 23. (1) Grundlage für die Bemessung der Beiträge in der Kranken- und Pensionsversicherung ist für die gemäß § 2 Abs. 1 Z 1 und 1a Pflichtversicherten nach Maßgabe der folgenden Bestimmungen
@@ -552,7 +525,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 (5) Wird im Rahmen der Datenübermittlung nach § 217 Abs. 2c eine Antragstellung bei der „Agrarmarkt-Austria“ festgestellt oder sind in einer Mitteilung nach § 217 Abs. 2 Z 6 Zuschläge enthalten, so sind diese Zuschläge abweichend von Abs. 1 Z 4 rückwirkend (ab dem Zeitpunkt des Wegfalls) zu berücksichtigen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40190617","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
+<!-- {"label":"§ 24","id":"NOR40219099","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Beiträge zur Pflichtversicherung in der Krankenversicherung und Pensionsversicherung**
 § 24. (1) Die in der Krankenversicherung Pflichtversicherten haben, sofern sich nicht aus den Abs. 3 und 4 etwas anderes ergibt, für die Dauer der Beitragspflicht (§ 32) als Beitrag 7,65% der Beitragsgrundlage zu leisten.
@@ -572,7 +545,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (6) Abweichend von Abs. 2 ist für Personen, deren Alterspension sich wegen Aufschubes der Geltendmachung des Anspruches erhöht (§ 134a, § 5 Abs. 4 APG), für jeden für diese Erhöhung zu berücksichtigenden Monat die Hälfte des auf die pflichtversicherte Person entfallenden Beitragsteiles aus Mitteln der Pensionsversicherung zu zahlen.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR40110710","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 24b","id":"NOR40211466","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zusatzbeitrag für Angehörige**
 § 24b. (1) Für Angehörige (§ 78) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (Pension) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbeitrag entfällt zur Gänze auf den (die) Versicherte(n).
@@ -582,7 +555,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 - 2. wenn und solange sich der (die) Angehörige, mit Ausnahme solcher nach § 78 Abs. 7, der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach § 78 Abs. 4 erster Satz widmet oder durch mindestens vier Jahre hindurch der Kindererziehung gewidmet hat;
 - 3. wenn und solange der (die) Angehörige Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat.
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 84/2009)
-(4) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16a ASVG) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 140 des (der) Versicherten den Richtsatz nach § 141 Abs. 1 lit. a sublit. aa nicht übersteigt.
+(4) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Dachverband hiezu erlassenen Richtlinien (§ 30a Abs. 1 Z 16 ASVG) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 140 des (der) Versicherten den Richtsatz nach § 141 Abs. 1 lit. a sublit. aa nicht übersteigt.
 
 ## § 24c
 <!-- {"label":"§ 24c","id":"NOR40022585","since":"2001-01-01"} -->
@@ -633,7 +606,7 @@ bei Einheitswerten
 (4) Die Abs. 1 und 2 sind auf nach § 8 Abs. 1 Z 1 lit. e ASVG Teilversicherte nicht anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40174415","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 26","id":"NOR40216139","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
 § 26. (1) Von jeder an eine der im § 4 Abs. 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 4 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 5,1% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 5 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
@@ -698,7 +671,7 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 (2) Die Beiträge zur Höherversicherung sind spätestens am 31. Dezember des Jahres einzuzahlen, für das sie gelten.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR40018018","since":"2001-04-18"} -->
+<!-- {"label":"§ 29a","id":"NOR40011642","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Solidaritätsbeitrag**
 § 29a. Von jeder nach diesem Bundesgesetz zur Auszahlung gelangenden Pension und Pensionssonderzahlung ist ein Betrag von 0,5% einzubehalten. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen.
@@ -762,29 +735,33 @@ gemäß BGBl. II Nr. 348/2019 für 2020: 19,08 €)
 (4) Die Bestimmungen über Eintreibung und Sicherung, Haftung, Verjährung und Rückforderung von Beiträgen gelten entsprechend für Beitragszuschläge und Verwaltungskostenersätze.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40006049","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 33a","id":"NOR40211467","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Fälligkeit und Einzahlung der Beiträge zur Pensionsversicherung bei Ausübung mehrerer versicherungspflichtiger Erwerbstätigkeiten**
-§ 33a. (1) Übt ein nach den Bestimmungen dieses Bundesgesetzes in der Pensionsversicherung Pflichtversicherter auch eine Erwerbstätigkeit aus, die die Pflichtversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) nach dem Gewerblichen Sozialversicherungsgesetz begründet, und macht der Versicherte glaubhaft, daß die Summe aus den Beitragsgrundlagen in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz einschließlich der Sonderzahlungen und (oder) den Beitragsgrundlagen in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz und nach diesem Bundesgesetz die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 23 Abs. 9 lit. a für im Kalenderjahr liegende Beitragsmonate der Pflichtversicherung, wobei sich deckende Beitragsmonate nur einmal zu zählen sind, überschreiten wird, so ist die Beitragsgrundlage in der Pensionsversicherung nach diesem Bundesgesetz für die Monate eines gleichzeitigen Bestandes der Pflichtversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) nach dem Gewerblichen Sozialversicherungsgesetz und nach diesem Bundesgesetz in einer Höhe festzusetzen, die voraussichtlich nicht zu einer solchen Überschreitung führt.
+§ 33a. (1) Übt eine in der Pensionsversicherung nach diesem Bundesgesetz pflichtversicherte Person auch eine Erwerbstätigkeit aus, die die Pflichtversicherung in der Pensionsversicherung nach dem ASVG und/oder GSVG begründet, so ist die Beitragsgrundlage in der Pensionsversicherung nach diesem Bundesgesetz für die Monate der gleichzeitigen Pflichtversicherung in der Pensionsversicherung nach dem ASVG und/oder GSVG und nach diesem Bundesgesetz so festzusetzen, dass die Summe aus
+- 1. den Beitragsgrundlagen in der Pensionsversicherung nach dem ASVG (einschließlich der Sonderzahlungen) und/oder den Beitragsgrundlagen in der Pensionsversicherung nach dem GSVG und
+- 2. den Beitragsgrundlagen in der Pensionsversicherung nach diesem Bundesgesetz
+die Summe der monatlichen Höchstbeitragsgrundlagen nach § 23 Abs. 9 lit. a für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung voraussichtlich nicht überschreitet; sich deckende Beitragsmonate sind dabei nur einmal zu zählen.
 (2) Ergibt sich in den Fällen des Abs. 1 nach Feststellung der endgültigen Beitragsgrundlage, daß noch Beiträge zur Pensionsversicherung nach diesem Bundesgesetz zu entrichten sind, so sind diese Beiträge mit dem Ablauf des auf die Vorschreibung folgenden Monates fällig.
 
 ## § 33b
-<!-- {"label":"§ 33b","id":"NOR40071170","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 33b","id":"NOR40211468","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Fälligkeit und Einzahlung der Beiträge zur Krankenversicherung bei Ausübung mehrerer versicherungspflichtiger Erwerbstätigkeiten**
-§ 33b. (1) Übt ein nach den Bestimmungen dieses Bundesgesetzes in der Krankenversicherung Pflichtversicherter auch eine oder mehrere Erwerbstätigkeiten aus, die die Pflichtversicherung in der Krankenversicherung nach einem anderen Bundesgesetz begründen, und macht der Versicherte glaubhaft, daß die Summe aus den monatlichen Beitragsgrundlagen in der Krankenversicherung (einschließlich der Sonderzahlungen) in den Pflichtversicherungen in der Krankenversicherung nach diesem und den anderen Bundesgesetzen die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 des Gewerblichen Sozialversicherungsgesetzes für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung, wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, überschreiten wird, so ist die Beitragsgrundlage in der Krankenversicherung nach diesem Bundesgesetz für die Monate eines gleichzeitigen Bestandes der Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz und anderen Bundesgesetzen vorläufig in einer Höhe festzusetzen, die voraussichtlich nicht zu einer solchen Überschreitung führt (vorläufige Differenzbeitragsgrundlage). Können die vorgenannten Voraussetzungen erst nach Ablauf des Beitragsjahres festgestellt werden, so ist eine vorläufige Festsetzung der Beitragsgrundlage so lange zulässig, als die Summe der monatlichen Beitragsgrundlagen für dieses Kalenderjahr noch nicht endgültig festgestellt werden kann. § 33c Abs. 2 ist anzuwenden.
+§ 33b. (1) Übt eine in der Krankenversicherung nach diesem Bundesgesetz pflichtversicherte Person auch eine oder mehrere Erwerbstätigkeiten aus, die die Pflichtversicherung in der Krankenversicherung nach einem anderen Bundesgesetz begründen, so ist die Beitragsgrundlage in der Krankenversicherung nach diesem Bundesgesetz für die Monate der gleichzeitigen Pflichtversicherung in der Krankenversicherung nach diesem und anderen Bundesgesetzen vorläufig so festzusetzen, dass die Summe aus den monatlichen Beitragsgrundlagen (einschließlich der Sonderzahlungen) in der Krankenversicherung nach diesen Bundesgesetzen die Summe der monatlichen Höchstbeitragsgrundlagen nach § 48 GSVG für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung voraussichtlich nicht überschreitet (vorläufige Differenzbeitragsgrundlage); sich deckende Monate der Pflichtversicherung in der Krankenversicherung sind dabei nur einmal zu zählen. Können die vorgenannten Voraussetzungen erst nach Ablauf des Beitragsjahres festgestellt werden, so ist eine vorläufige Festsetzung der Beitragsgrundlage so lange zulässig, als die Summe der monatlichen Beitragsgrundlagen für dieses Kalenderjahr noch nicht endgültig festgestellt werden kann. § 33c Abs. 2 ist anzuwenden.
 (2) Abs. 1 ist entsprechend anzuwenden, wenn eine nach diesem Bundesgesetz erwerbstätige pflichtversicherte Person auch eine Pension nach dem ASVG, GSVG oder diesem Bundesgesetz oder eine der in § 1 Abs. 1 Z 7, 12 und 14 lit. b B KUVG genannten Leistungen bezieht.
 (3) Sobald in den Fällen des Abs. 1 und 2 die Summe aus den Beitragsgrundlagen und Pensionen nach dem ASVG, GSVG und B KUVG und aus den endgültigen Beitragsgrundlagen nach diesem Bundesgesetz feststeht, ist eine endgültige Differenzbeitragsgrundlage in entsprechender Anwendung des Abs. 1 festzustellen.
 (4) Ergibt sich nach Feststellung der endgültigen Differenzbeitragsgrundlage nach Abs. 3, dass noch Beiträge zur Krankenversicherung nach diesem Bundesgesetz zu entrichten sind, so sind diese Beiträge mit dem Ablauf des auf die Vorschreibung folgenden Monates fällig. Übersteigt die vorläufige Differenzbeitragsgrundlage die endgültige Differenzbeitragsgrundlage, so sind die auf diesen Differenzbetrag entfallenden Beitragsteile dem/der Versicherten zu vergüten.
 
 ## § 33c
-<!-- {"label":"§ 33c","id":"NOR40167814","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 33c","id":"NOR40211469","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
-§ 33c. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung und beitragspflichtigen Pensionen, einschließlich der Sonderzahlungen, die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4%, soweit jedoch ein Zusatzbeitrag nach § 24b geleistet wurde, mit 7,4% zu erstatten, vorausgesetzt, die versicherte Person war nach diesem Bundesgesetz zur Beitragszahlung verpflichtet.
+§ 33c. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung und beitragspflichtigen Pensionen, einschließlich der Sonderzahlungen, die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so hat der leistungszuständige nach Abs. 3 Versicherungsträger der versicherten Person die auf den Überschreitungsbetrag entfallenden Beiträge zur Krankenversicherung in jener Höhe zu erstatten, in der diese Beiträge von der versicherten Person zu tragen sind, vorausgesetzt, die versicherte Person war nach diesem Bundesgesetz zur Beitragszahlung verpflichtet.
 (2) Als Monate der Pflichtversicherung in der Krankenversicherung gemäß Abs. 1 sind alle Kalendermonate zu zählen, in denen der (die) Versicherte zumindest für einen Tag in der Krankenversicherung pflichtversichert war.
-(3) Der (die) Versicherte kann bei sonstigem Ausschluß bis zum Ablauf des dem Beitragsjahr drittfolgenden Kalenderjahres für die im Beitragsjahr fällig gewordenen Beiträge bei der Sozialversicherungsanstalt der Bauern den Antrag auf Erstattung stellen. Ein Antrag kann auch für die folgenden Beitragsjahre gestellt werden.
-(4) Der dem/der Versicherten zu erstattende Betrag ist nach dem Verhältnis der Summen aller Beitragsgrundlagen der Pflichtversicherung und beitragspflichtigen Pensionen (einschließlich der Sonderzahlungen) nach diesem Bundesgesetz, dem ASVG, GSVG und B KUVG aufzuteilen. Die Sozialversicherungsanstalt der Bauern hat Anspruch auf Ersatz des Anteils des Krankenversicherungsträgers nach dem ASVG, der Sozialversicherungsanstalt der gewerblichen Wirtschaft und der Versicherungsanstalt öffentlich Bediensteter.
+(3) Der durch die Richtlinie nach § 30a Abs. 1 Z 33 ASVG festzulegende leistungszuständige Versicherungsträger hat die Beitragserstattung bis zum 30. Juni des Kalenderjahres, das dem Jahr der gänzlichen Entrichtung der Beiträge zur Krankenversicherung für ein Kalenderjahr folgt, durchzuführen, erstmals bis zum 30. Juni 2020 für die im Jahr 2019 gänzlich für ein Kalenderjahr entrichteten Beiträge.
+(4) Der dem/der Versicherten zu erstattende Betrag ist nach dem Verhältnis der Summen aller Beitragsgrundlagen der Pflichtversicherung und beitragspflichtigen Pensionen (einschließlich der Sonderzahlungen) nach diesem Bundesgesetz, dem ASVG, GSVG und B KUVG aufzuteilen. Die Sozialversicherungsanstalt der Selbständigen hat Anspruch auf Ersatz des Anteils des Krankenversicherungsträgers nach dem ASVG und der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau.
+(5) Dies gilt nicht, wenn ausschließlich Beiträge nach dem ASVG entrichtet wurden; in diesen Fällen erfolgt die Beitragserstattung nach § 70 ASVG.
 
 ## § 33d
 <!-- {"label":"§ 33d","id":"NOR40050045","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
@@ -871,67 +848,14 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 (4) Alle für die Entrichtung von Beiträgen geltenden Bestimmungen gelten auch für die Nachentrichtung verjährter Beiträge, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist; Einbringungsmaßnahmen bei Nichtzahlung der verjährten Beiträge sind ausgeschlossen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40196068","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
+<!-- {"label":"§ 40","id":"NOR40211470","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Rückforderung ungebührlich entrichteter Beiträge**
 § 40. (1) Zu Ungebühr entrichtete Beiträge können, soweit im folgenden nichts anderes bestimmt wird, zurückgefordert werden. Das Recht auf Rückforderung verjährt nach Ablauf von fünf Jahren nach deren Zahlung. Der Lauf der Verjährung des Rückforderungsrechtes wird durch Einleitung eines Verwaltungsverfahrens zur Herbeiführung einer Entscheidung, aus der sich die Ungebührlichkeit der Beitragsentrichtung ergibt, bis zu einem Anerkenntnis durch den Versicherungsträger bzw. bis zum Eintritt der Rechtskraft der Entscheidung im Verwaltungsverfahren unterbrochen.
 (2) Die Rückforderung von Beiträgen, durch welche eine Formalversicherung begründet wurde, sowie von Beiträgen zu einer Versicherung, aus welcher innerhalb des Zeitraumes, für den Beiträge ungebührlich entrichtet worden sind, eine Leistung erbracht wurde, ist für den gesamten Zeitraum ausgeschlossen. Desgleichen ist die Rückforderung ausgeschlossen, wenn nach dem Zeitraum, für den Beiträge ungebührlich entrichtet worden sind, eine Leistung zuerkannt worden ist und die Beiträge auf den Bestand oder das Ausmaß des Leistungsanspruches von Einfluß waren, es sei denn, der zur Leistungserbringung zuständige Versicherungsträger hatte die Möglichkeit, im Wege einer Wiederaufnahme des Verfahrens (§ 69 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51) neuerlich über den Leistungsanspruch zu entscheiden und konnte die zu Unrecht geleisteten Beträge mit Erfolg zur Gänze zurückfordern.
-(3) Wird rückwirkend festgestellt, dass eine bestimmte Nebentätigkeit im Sinne des § 2 Abs. 1 Z 1 letzter Satz die Pflichtversicherung nach dem ASVG begründet, so hat die Sozialversicherungsanstalt der Bauern die auf diese Tätigkeit entfallenden Teile der Beiträge zur Pflichtversicherung in der Kranken-, Pensions- und Unfallversicherung, die zu Ungebühr entrichtet wurden, an den für die Beitragseinhebung zuständigen Krankenversicherungsträger zu überweisen, wenn es sich bei der in Betracht kommenden Person um den Betriebsführer/die Betriebsführerin selbst handelt. Bezieht sich die Beitragsüberweisung hingegen auf eine hauptberuflich beschäftigte angehörige Person, so sind nur die personenbezogenen Teile der Beiträge zur Pflichtversicherung in der Kranken- und Pensionsversicherung davon umfasst. Abs. 1 ist nicht anzuwenden. Der zuständige Versicherungsträger hat die überwiesenen Beitragsteile auf die ihm geschuldeten Beiträge anzurechnen. Übersteigen die anzurechnenden die dem zuständigen Versicherungsträger geschuldeten Beiträge, so ist der Überschuss dem Beitragsschuldner/der Beitragsschuldnerin nach diesem Bundesgesetz durch den zuständigen Versicherungsträger zu erstatten.
+(3) Wird rückwirkend festgestellt, dass eine bestimmte Nebentätigkeit im Sinne des § 2 Abs. 1 Z 1 letzter Satz die Pflichtversicherung nach dem ASVG begründet, so hat die Sozialversicherungsanstalt der Selbständigen die auf diese Tätigkeit entfallenden Teile der Beiträge zur Pflichtversicherung in der Kranken-, Pensions- und Unfallversicherung, die zu Ungebühr entrichtet wurden, an den für die Beitragseinhebung zuständigen Krankenversicherungsträger zu überweisen, wenn es sich bei der in Betracht kommenden Person um den Betriebsführer/die Betriebsführerin selbst handelt. Bezieht sich die Beitragsüberweisung hingegen auf eine hauptberuflich beschäftigte angehörige Person, so sind nur die personenbezogenen Teile der Beiträge zur Pflichtversicherung in der Kranken- und Pensionsversicherung davon umfasst. Abs. 1 ist nicht anzuwenden. Der zuständige Versicherungsträger hat die überwiesenen Beitragsteile auf die ihm geschuldeten Beiträge anzurechnen. Übersteigen die anzurechnenden die dem zuständigen Versicherungsträger geschuldeten Beiträge, so ist der Überschuss dem Beitragsschuldner/der Beitragsschuldnerin nach diesem Bundesgesetz durch den zuständigen Versicherungsträger zu erstatten.
 (4) Abs. 2 gilt nicht für Beiträge, die zwar nicht zur Gänze ungebührlich, jedoch von einer zu hohen Beitragsgrundlage oder unter Anwendung eines zu hohen Beitragssatzes entrichtet worden sind, sofern innerhalb des in Betracht kommenden Zeitraumes nur solche Leistungen erbracht wurden, die auch dann, wenn die Beiträge in richtiger Höhe entrichtet worden wären, im gleichen Ausmaß gebührt hätten.
 (5) Die Rückforderung ungebührlich entrichteter Beiträge steht dem Beitragsschuldner (§ 33 Abs. 2), in den Fällen des § 2 Abs. 5 und § 3 Abs. 3 der Verlassenschaft zu.
-
-## § 41
-<!-- {"label":"§ 41","id":"NOR40144714","since":"2012-12-15"} -->
-
-**Verwendung der Mittel**
-§ 41. (1)Die Mittel der Versicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit des Versicherungsträgers auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen. Darüber hinaus hat der Versicherungsträger einmal im Kalenderjahr die Versicherten über die Kosten der von ihnen und ihren Angehörigen im Bereich der Krankenversicherung in Anspruch genommenen Sachleistungen zu informieren. Diese Information hat weiters für die Versicherten und ihre Angehörigen den Hinweis zu enthalten, dass ELGA-Teilnehmer/inne/n der jederzeitige generelle Widerspruch (§ 15 Abs. 2 des Gesundheitstelematikgesetzes 2012 [GTelG 2012], BGBl. I Nr. 111/2012), das jederzeitige Einsichtsrecht (§ 16 Abs. 1 Z 1 GTelG 2012), das Recht auf Aufnahme von ELGA-Gesundheitsdaten (§ 16 Abs. 2 Z 1 GTelG 2012), der Widerspruch im Einzelfall (§ 16 Abs. 2 Z 2 GTelG 2012), die Bestimmung der individuellen Zugriffsberechtigungen für Gesundheitsdiensteanbieter und ELGA-Gesundheitsdaten (§ 16 Abs. 1 Z 2 GTelG 2012) sowie die Möglichkeit der Inanspruchnahme der ELGA-Ombudsstelle (§ 17 GTelG 2012) offensteht.
-(2) Zulässig ist auch die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung im Rahmen von Finanzierungs- und Betreibermodellen, wenn sie der Verbesserung der Servicequalität oder der Erzielung von Einsparungen dient; dabei können auch Gebietskörperschaften einbezogen werden. Unter den gleichen Voraussetzungen ist die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die vom Versicherungsträger errichtet (gegründet) wurden, zulässig.
-
-## § 41a
-<!-- {"label":"§ 41a","id":"NOR40134380","since":"2012-01-01"} -->
-
-**Informations- und Aufklärungspflicht**
-§ 41a. Der Versicherungsträger und das Bundesministerium für soziale Sicherheit und Generationen sowie das Bundesministerium für Gesundheit und Frauen haben die Versicherten (LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären.
-
-## § 42
-<!-- {"label":"§ 42","id":"NOR40146695","since":"2011-01-01"} -->
-
-**Unterstützungsfonds**
-§ 42. (1) Der Versicherungsträger kann einen Unterstützungsfonds anlegen.
-(2) Dem Unterstützungsfonds können
-- 1. für den Bereich der Krankenversicherung bis zu 3 vT der Erträge an Versicherungsbeiträgen,
-- 2. für den Bereich der Unfallversicherung bis zu 1 vT der Erträge an Versicherungsbeiträgen nach § 30 Abs. 1, 3 und 6,
-- 3. für den Bereich der Pensionsversicherung bis zu 1,25 vT der Erträge an Versicherungsbeiträgen
-überwiesen werden.
-(3) Überweisungen nach Abs. 2 dürfen nur insoweit erfolgen, daß die Mittel des Unterstützungsfonds am Ende des Geschäftsjahres
-- 1. im Bereich der Krankenversicherung den Betrag von 15 vT der in Abs. 2 Z 1 bezeichneten Erträge,
-- 2. im Bereich der Unfallversicherung 15 vT der in Abs. 2 Z 2 bezeichneten Erträge,
-- 3. im Bereich der Pensionsversicherung 2,5 vT der in Abs. 2 Z 3 bezeichneten Erträge
-nicht übersteigen.
-(4) Die Mittel des Unterstützungsfonds können in besonders berücksichtigungswürdigen Fällen, insbesondere in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des zu Unterstützenden, für Unterstützungen nach Maßgabe der hiefür vom Vorstand zu erlassenden Richtlinien verwendet werden.
-
-## § 43
-<!-- {"label":"§ 43","id":"NOR40006061","since":"1990-07-01"} -->
-
-**ABSCHNITT VI**
-**Befreiung von Abgaben**
-**Persönliche Abgabenfreiheit**
-§ 43. Der Versicherungsträger genießt die persönliche Gebührenfreiheit von den Stempel- und Rechtsgebühren. Inwieweit er körperschaftsteuerpflichtig ist, wird durch das Körperschaftsteuergesetz 1988, BGBl. Nr. 401 bestimmt.
-
-## § 44
-<!-- {"label":"§ 44","id":"NOR40151907","since":"2014-01-01"} -->
-
-**Sachliche Abgabenfreiheit**
-§ 44. (1) Von der Entrichtung der bundesrechtlich geregelten öffentlichen Abgaben und der Bundesverwaltungsabgaben sind – unbeschadet des § 6 des Umsatzsteuergesetzes 1994 – befreit:
-- 1. Rechtsgeschäfte, Rechtsurkunden, sonstige Schriften sowie die im Verfahren vor den Gerichtshöfen des öffentlichen Rechts und Verwaltungsbehörden durchgeführten Amtshandlungen, wenn sie die Übertragung von Liegenschaften, Räumen, Einrichtungsgegenständen und Gerätschaften betreffen, die zwischen dem Versicherungsträger und anderen Trägern der Sozialversicherung (dem Hauptverband der österreichischen Sozialversicherungsträger) vorgenommen wird, auch wenn diese Gegenstände nicht ganz oder überwiegend der Erfüllung der Aufgaben der Versicherungsträger dienen;
-- 2. Rechtsgeschäfte, Rechtsurkunden, sonstige Schriften und die im Verfahren vor den Gerichtshöfen des öffentlichen Rechts, Verwaltungsgerichten, Verwaltungsbehörden, Einigungskommissionen, nach sozialversicherungsrechtlichen Vorschriften errichteten Kommissionen, Ausschüssen und Schiedsgerichten durchgeführten Amtshandlungen, wenn sie Rechtsverhältnisse betreffen, die begründet oder abgewickelt werden
-  - a) in Durchführung der in diesem Bundesgesetz geregelten Versicherungen zwischen dem Versicherungsträger einerseits und den Versicherten, den Anspruchswerbern und Anspruchsberechtigten auf Leistungen der Versicherung, den Vertragspartnern des Versicherungsträgers sowie den Trägern der Sozialhilfe andererseits,
-  - b) vom Versicherungsträger zur Beschaffung, Sicherung, Instandhaltung oder Erneuerung von Liegenschaften, Räumen, Einrichtungsgegenständen und Gerätschaften, die der Erfüllung der Aufgaben der Versicherung dienen, soweit sie nicht ausschließlich oder überwiegend für die Anlage von Vermögensbeständen bestimmt sind;
-- 3. alle Amtshandlungen, Urkunden und sonstigen Schriften, die zur Bildung der Verwaltungskörper des Versicherungsträgers notwendig sind;
-- 4. Kostenbeteiligungen (Zuzahlungen), die von den Versicherten bei der Inanspruchnahme der nach diesem Bundesgesetz gebührenden Leistungen zu tragen sind.
-(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 106/1999)
-(3) Die Befreiung gemäß Abs. 1 besteht für Rechtsurkunden und sonstige Schriften nur so lange, als diese zur Begründung und Abwicklung der dort bezeichneten Rechtsverhältnisse verwendet werden. Wird davon ein anderer Gebrauch gemacht, so sind die in Betracht kommenden Abgaben nachträglich zu entrichten.
-(4) Das Disziplinarverfahren gegen Bedienstete des Versicherungsträgers ist von den Stempel- und Rechtsgebühren befreit.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40060108","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
@@ -942,7 +866,7 @@ nicht übersteigen.
 § 45. Die nach den Vorschriften des Abschnittes VIa des Ersten Teiles des Allgemeinen Sozialversicherungsgesetzes ermittelte und kundgemachte Aufwertungszahl und die Aufwertungsfaktoren gelten auch für die Pensionsversicherung nach diesem Bundesgesetz; Der durch Verordnung des Bundesministers für soziale Sicherheit und Generationen für den Bereich des Allgemeinen Sozialversicherungsgesetzes jeweils festgesetzte Anpassungsfaktor (§ 108 Abs. 5 ASVG) gelten auch für den Bereich dieses Bundesgesetzes. Für die Anpassung der Renten aus der Unfallversicherung gilt § 108g ASVG sinngemäß.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40219065","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 46","id":"NOR40219066","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Anpassung der Pensionen aus der Pensionsversicherung**
 § 46. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind
@@ -1115,7 +1039,7 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 (4) Die Entziehung einer Leistung aus dem Versicherungsfall der Erwerbsunfähigkeit ist nach der Erreichung des Anfallsalters für die Alterspension (§ 121) nicht mehr zulässig.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40114615","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 64","id":"NOR40216141","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
 
 **Erlöschen von Leistungsansprüchen**
 § 64. (1) Der Anspruch auf eine laufende Leistung erlischt ohne weiteres Verfahren
@@ -1165,7 +1089,7 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 (7) Der Versicherungsträger kann sich verpflichten, Geldleistungen der Länder (zB Heizkostenzuschüsse) gegen entsprechende Abgeltung der vollen Kosten zusammen mit den Pensionen auszuzahlen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40125267","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 69","id":"NOR40216142","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
 
 **Pensions(renten)sonderzahlungen**
 § 69. (1) Zu Pensionen aus der Pensionsversicherung, die in den Monaten April bzw. Oktober bezogen werden, und zu Renten aus der Unfallversicherung, die in den Monaten April bzw. September bezogen werden, gebührt je eine Sonderzahlung.
@@ -1282,7 +1206,7 @@ gewährt werden.
 (2) Über die Bestimmungen des Abs. 1 hinaus sind weiters Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung zu gewähren, wenn Versicherungsschutz aufgrund einer Pflichtversicherung oder einer Anspruchsberechtigung als Angehörige/r bestanden hat, die Erkrankung innerhalb von sechs Wochen nach dem Ende der Anspruchsberechtigung eintritt und kein anderer Anspruch auf Leistungen einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40178516","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 78","id":"NOR40211471","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Anspruchsberechtigung für Angehörige**
 § 78. (1) Anspruch auf die Leistungen besteht für Angehörige,
@@ -1313,7 +1237,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 - b) zu den im § 4 Abs. 2 Z 2 GSVG genannten Personen gehört oder
 - c) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, in der am 31. Dezember 1997 geltenden Fassung angeführt ist oder
 - d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht, oder
-- e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht oder
+- e) in die Vorsorge nach dem Notarversorgungsgesetz einbezogen ist oder eine Pension nach dem Notarversicherungsgesetz 1972 oder dem Notarversorgungsgesetz bezieht oder
 - f) einer Berufsgruppe angehörte, die nach § 5 Abs. 1 auch von der Pflichtversicherung in der Krankenversicherung ausgenommen ist, und eine Alters-, Berufsunfähigkeits- oder Todesversorgungsleistung aus einer Einrichtung ihrer gesetzlichen beruflichen Vertretung bezieht. Besondere Pensionsleistungen nach den §§ 20c, 20d und 20e FSVG gelten als Versorgungsleistungen.
 (6a) Als Angehörige/r gilt auch eine mit der/dem Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und ihm/ihr seit dieser Zeit unentgeltlich den Haushalt führt, wenn eine/ein im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegattin/Ehegatte oder eingetragene/r Partner/Partnerin nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, den Haushalt zu führen. Angehörige/r aus diesem Grund kann nur eine einzige Person sein.
 (6b) Als Angehörige gelten auch Personen, die eine/n Versicherte/n mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter ganz überwiegender Beanspruchung ihrer Arbeitskraft nicht erwerbsmäßig in häuslicher Umgebung pflegen. Als Angehörige gelten die/der Ehegattin/Ehegatte, eingetragene Partnerin/Partner und Personen, die mit der pflegebedürftigen Person in gerader Linie oder bis zum vierten Grad der Seitenlinie verwandt oder verschwägert sind, ferner Wahl-, Stief- und Pflegekinder, Wahl-, Stief- und Pflegeeltern sowie Angehörige nach Abs. 6a.
@@ -1379,10 +1303,10 @@ gemäß BGBl. II Nr. 590/2021 für 2022: 10,97 €)
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 144/2015)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40006106","since":"1990-07-01","amended_by":"BGBl. Nr. 296/1990"} -->
+<!-- {"label":"§ 82","id":"NOR40211472","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Vorsorge(Gesunden)untersuchungen**
-§ 82. (1) Die Versicherten und ihre Angehörigen (§ 78) haben Anspruch auf jährlich eine Vorsorge(Gesunden)untersuchung. Sie ist vom Versicherungsträger nach Maßgabe der gemäß § 132b Abs. 2 des Allgemeinen Sozialversicherungsgesetzes erlassenen Richtlinien des Hauptverbandes der österreichischen Sozialversicherungsträger durchzuführen.
+§ 82. (1) Die Versicherten und ihre Angehörigen (§ 78) haben Anspruch auf jährlich eine Vorsorge(Gesunden)untersuchung. Sie ist vom Versicherungsträger nach Maßgabe der gemäß § 132b Abs. 2 des Allgemeinen Sozialversicherungsgesetzes erlassenen Richtlinien des Dachverbandes der Sozialversicherungsträger durchzuführen.
 (2) Die im Zusammenhang mit den Vorsorge(Gesunden)untersuchungen entstehenden Fahrtkosten sind nach Maßgabe der Bestimmungen des § 85 Abs. 4 zu ersetzen.
 
 ## § 82a
@@ -1431,7 +1355,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (5) Die Satzung bestimmt unter Bedachtnahme auf Abs. 4, unter welchen Voraussetzungen für gehunfähig erkrankte Versicherte und Angehörige der Transport mit einem Krankentransportwagen zur Inanspruchnahme ärztlicher Hilfe sowie der Ersatz der Kosten für die Inanspruchnahme eines Lohnfuhrwerkes bzw. privaten Kraftfahrzeuges gewährt werden können. Die medizinische Notwendigkeit eines solchen Transportes muß ärztlich bescheinigt sein.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40094908","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 86","id":"NOR40211473","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Heilmittel**
 § 86. (1) Die Heilmittel umfassen
@@ -1439,21 +1363,15 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 - b) die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen.
 (2) Die Kosten der Heilmittel sind vom Versicherungsträger durch Abrechnung mit den Apotheken zu übernehmen. Ein Kostenanteil des Versicherten (§ 80 Abs. 2) ist nicht einzuheben.
 (3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 4,35 € (Anm. 1) zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Die Satzung kann, soweit dies für die Sicherstellung der finanziellen Leistungsfähigkeit des Versicherungsträgers erforderlich ist, die Rezeptgebühr im Fall des Abs. 5 als verminderte Rezeptgebühr, deren Höchstausmaß 50% der jeweils geltenden Rezeptgebühr nicht übersteigen darf, festsetzen. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
-(____________________
-Anm. 1: gemäß BGBl. II Nr. 289/2008 für 2009: 4,90 €
-gemäß BGBl. II Nr. 450/2009 für 2010: 5,00 €
-gemäß BGBl. II Nr. 403/2010 für 2011: 5,10 €
-gemäß BGBl. II Nr. 398/2011 für 2012: 5,15 €
-gemäß BGBl. II Nr. 441/2012 für 2013: 5,30 €
-gemäß BGBl. II Nr. 434/2013 für 2014: 5,40 €
-gemäß BGBl. II Nr. 288/2014 für 2015: 5,55 €
-gemäß BGBl. II Nr. 417/2015 für 2016: 5,70 €
-gemäß BGBl. II Nr. 391/2016 für 2017: 5,85 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 6,00 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden. Der Versicherungsträger hat für diese Fälle besondere Rezeptvordrucke aufzulegen, die mit dem Vermerk „rezeptgebührenfrei“ zu versehen sind.
-(5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Hauptverband der österreichischen Sozialversicherungsträger hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr dann abzusehen, wenn durch die Satzung gemäß Abs. 3 nichts anderes bestimmt wird.
-(6) Der Versicherungsträger hat von der Einhebung der Rezeptgebühr auch bei Erreichen der in den Richtlinien des Hauptverbandes gemäß § 31 Abs. 5 Z 16 ASVG vorgesehenen Obergrenze abzusehen.
+(5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Dachverband der Sozialversicherungsträger hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr dann abzusehen, wenn durch die Satzung gemäß Abs. 3 nichts anderes bestimmt wird.
+(6) Der Versicherungsträger hat von der Einhebung der Rezeptgebühr auch bei Erreichen der in den Richtlinien des Dachverbandes nach § 30a Abs. 1 Z 15 ASVG vorgesehenen Obergrenze abzusehen.
+(____________________
+Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 6,30 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 6,50 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 6,65 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 6,85 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 7,10 €)
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40110717","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
@@ -1576,7 +1494,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (4) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Hilfsmitteln erwachsen, gilt § 85 Abs. 4 und 5 entsprechend.
 
 ## § 96a
-<!-- {"label":"§ 96a","id":"NOR40125268","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 96a","id":"NOR40211474","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
 § 96a. (1) Der Versicherungsträger als Krankenversicherungsträger gewährt, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 83 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
@@ -1594,32 +1512,29 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 - 1. 7,00 € (Anm. 1), wenn das Erwerbseinkommen oder die Pension monatlich den Betrag nach § 141 Abs. 1 lit. a sublit. bb zuzüglich 581,38 € nicht übersteigt;
 - 2. 12,00 € (Anm. 2), wenn das Erwerbseinkommen oder die Pension monatlich den Gesamtbetrag nach Z 1, nicht aber den Betrag nach § 141 Abs. 1 lit. a sublit. bb zuzüglich 1 162,77 € übersteigt;
 - 3. 17,00 € (Anm. 3), wenn das Erwerbseinkommen oder die Pension monatlich den Gesamtbetrag nach Z 2 übersteigt.
-An die Stelle dieser Zuzahlungsbeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2012, die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge. Der Versicherungsträger als Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der versicherten (pensionsbeziehenden) Person von der Einhebung der Zuzahlung abzusehen oder diese herabzusetzen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 ASVG). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im Voraus an den Versicherungsträger als Krankenversicherungsträger zu leisten und darf für jede versicherte (pensionsbeziehende, angehörige) Person für höchstens 28 Tage pro Kalenderjahr eingehoben werden.
+An die Stelle dieser Zuzahlungsbeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2012, die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge. Der Versicherungsträger als Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der versicherten (pensionsbeziehenden) Person von der Einhebung der Zuzahlung abzusehen oder diese herabzusetzen, und zwar nach Maßgabe der vom Dachverband hiezu erlassenen Richtlinien (§ 30a Abs. 1 Z 27 ASVG). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im Voraus an den Versicherungsträger als Krankenversicherungsträger zu leisten und darf für jede versicherte (pensionsbeziehende, angehörige) Person für höchstens 28 Tage pro Kalenderjahr eingehoben werden.
 (____________________
-Anm. 1: gemäß BGBl. II Nr. 398/2011 für 2012: 7,04 €
-gemäß BGBl. II Nr. 441/2012 für 2013: 7,24 €
-gemäß BGBl. II Nr. 434/2013 für 2014: 7,40 €
-gemäß BGBl. II Nr. 288/2014 für 2015: 7,60 €
-gemäß BGBl. II Nr. 417/2015 für 2016: 7,78 €
-gemäß BGBl. II Nr. 391/2016 für 2017: 7,97 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 8,20 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 8,36 €
-Anm. 2: für 2012: 12,07 €
-für 2013: 12,41 €
-für 2014: 12,68 €
-für 2015: 13,02 €
-für 2016: 13,33 €
-für 2017: 13,65 €
-für 2018: 14,05 €
-für 2019: 14,33 €
-Anm. 3: für 2012: 17,10 €
-für 2013: 17,58 €
-für 2014: 17,97 €
-für 2015: 18,46 €
-für 2016: 18,90 €
-für 2017: 19,35 €
-für 2018: 19,91 €
-für 2019: 20,31 €)
+Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 8,62 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 8,90 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 9,09 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 9,37 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 9,70 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 10,31 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 11,06 €
+Anm. 2: für 2020: 14,77 €
+für 2021: 15,26 €
+für 2022: 15,58 €
+für 2023: 16,06 €
+für 2024: 16,62 €
+für 2025: 17,67 €
+für 2026: 18,96 €
+Anm. 3: für 2020: 20,94 €
+für 2021: 21,63 €
+für 2022: 22,08 €
+für 2023: 22,76 €
+für 2024: 23,56 €
+für 2025: 25,04 €
+für 2026: 26,87 €)
 
 ## § 96b
 <!-- {"label":"§ 96b","id":"NOR40150975","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
@@ -1670,13 +1585,13 @@ gemäß BGBl. II Nr. 576/2020 für 2021: 56,87 €
 gemäß BGBl. II Nr. 590/2021 für 2022: 57,89 €)
 
 ## § 99b
-<!-- {"label":"§ 99b","id":"NOR40023079","since":"2005-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 99b","id":"NOR40211463","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Beitrag des Ausgleichsfonds für Familienbeihilfe**
-§ 99b. Der Ausgleichsfonds für Familienbeihilfen leistet der Sozialversicherungsanstalt der Bauern einen Beitrag in der Höhe von 70% der Aufwendungen für die Leistungen nach § 98.
+§ 99b. Der Ausgleichsfonds für Familienbeihilfen leistet der Sozialversicherungsanstalt der Selbständigen einen Beitrag in der Höhe von 70% der Aufwendungen für die Leistungen nach § 98.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40178520","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 100","id":"NOR40211476","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 100. (1) Der Versicherungsträger als Krankenversicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1688,7 +1603,7 @@ gemäß BGBl. II Nr. 590/2021 für 2022: 57,89 €)
 - 3. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen;
 - 4. Übernahme von Kosten für Betriebshelfer und Haushaltshelferinnen.
 (3) Werden Versicherte (Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschussgewährung durch den Versicherungsträger als Krankenversicherungsträger) untergebracht, so haben diese eine Zuzahlung zu leisten, deren Höhe sich nach § 96a Abs. 7 zweiter bis vierter Satz richtet. Sie ist sogleich bei Antritt des Aufenthaltes im Voraus an den Versicherungsträger als Krankenversicherungsträger zu leisten.
-(4) Die Maßnahmen zur Festigung der Gesundheit können auch nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28 des Allgemeinen Sozialversicherungsgesetzes) durch Gewährung von Zuschüssen für Landaufenthalt und Aufenthalt in Kurorten bzw. Kuranstalten erbracht werden.
+(4) Die Maßnahmen zur Festigung der Gesundheit können auch nach Maßgabe der vom Dachverband hiezu erlassenen Richtlinien (§ 30a Abs. 1 Z 28 ASVG) durch Gewährung von Zuschüssen für Landaufenthalt und Aufenthalt in Kurorten bzw. Kuranstalten erbracht werden.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR40150976","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
@@ -1919,7 +1834,7 @@ leistungsunwirksamer Ersatzmonat.
 (3) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung, geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 130) als leistungswirksamer Ersatzmonat zu zählen.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40050062","since":"2004-07-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 111","id":"NOR40219067","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Wartezeit**
 § 111. (1) Der Anspruch auf jede der im § 103 Abs. 1 angeführten Leistungen ist, abgesehen von den im 2. Unterabschnitt festgesetzten besonderen Voraussetzungen, an die allgemeine Voraussetzung geknüpft, daß die Wartezeit durch Versicherungsmonate, ausgenommen Zeiten einer Selbstversicherung gemäß § 16a des Allgemeinen Sozialversicherungsgesetzes, soweit sie zwölf Versicherungsmonate überschreiten, im Sinne des § 110 erfüllt ist.
@@ -2029,21 +1944,21 @@ Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der inner
 (10) Wenn innerhalb eines Beitragsjahres die Höchstbeitragsgrundlage mit einem anderen Wirksamkeitsbeginn als dem 1. Jänner bzw. dem Beginn des Beitragszeitraumes Jänner geändert wurde, gilt die jeweils höhere Höchstbeitragsgrundlage für das ganze Jahr.
 
 ## § 118b
-<!-- {"label":"§ 118b","id":"NOR40130043","since":"2012-01-01","amended_by":"BGBl. I Nr. 52/2011"} -->
+<!-- {"label":"§ 118b","id":"NOR40211477","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Erstattung von Beiträgen in der Pensionsversicherung**
 § 118b. (1) Überschreitet in einem Kalenderjahr
 - 1. bei einer oder mehreren die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeiten oder
 - 2. bei einer oder mehreren die Pflichtversicherung nach dem ASVG begründenden Beschäftigungen und einer oder mehreren die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeiten oder
 - 3. bei einer oder mehreren die Pflichtversicherung nach dem GSVG und nach diesem Bundesgesetz begründenden Erwerbstätigkeiten
-die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich der Sonderzahlungen – die Summe der monatlichen Höchstbeitragsgrundlagen nach § 48 GSVG für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit, wobei sich deckende Beitragsmonate nur ein Mal zu zählen sind, so hat die versicherte Person Anspruch auf Beitragserstattung nach den Abs. 2 und 3. Dies gilt nicht, wenn ausschließlich Beiträge nach dem ASVG und/oder GSVG entrichtet wurden; in diesen Fällen erfolgt die Beitragserstattung nach § 70 ASVG oder nach § 127b GSVG.
-(2) Bei Anfall einer Leistung aus den Versicherungsfällen des Alters oder der Erwerbsunfähigkeit sind der versicherten Person von Amts wegen zu erstatten:
-- 1. die auf den Überschreitungsbetrag entfallenden Beiträge nach dem ASVG in halber Höhe,
+die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich der Sonderzahlungen – die Summe der monatlichen Höchstbeitragsgrundlagen nach § 48 GSVG für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit, wobei sich deckende Beitragsmonate nur ein Mal zu zählen sind, so hat die versicherte Person Anspruch auf Beitragserstattung nach Abs. 2. Dies gilt nicht, wenn ausschließlich Beiträge nach dem ASVG und/oder GSVG entrichtet wurden; in diesen Fällen erfolgt die Beitragserstattung nach § 70 ASVG oder nach § 127b GSVG.
+(2) Der versicherten Person sind zu erstatten:–
+- 1. 45% der auf den Überschreitungsbetrag entfallenden Beiträge nach dem ASVG,
 - 2. die auf den Überschreitungsbetrag entfallenden Beiträge nach § 27 Abs. 2 Z 1 GSVG oder nach § 8 FSVG in voller Höhe und
 - 3. die auf den Überschreitungsbetrag entfallenden Beiträge nach diesem Bundesgesetz in jener Höhe, in der die Beiträge von der versicherten Person zu tragen sind,
-jeweils aufgewertet mit dem der zeitlichen Lagerung entsprechenden Aufwertungsfaktor (§ 45). Ist jedoch das APG anzuwenden, so ist in gleicher Weise nur der Überschreitungsbetrag nach § 12 Abs. 1 zweiter Satz APG zu erstatten, wenn die Pflichtversicherung auf Grund einer Erwerbstätigkeit das gesamte Kalenderjahr hindurch bestanden hat; ist dies nicht der Fall, so ist die für die Erstattung maßgebliche Jahreshöchstbeitragsgrundlage abweichend von § 12 Abs. 1 zweiter Satz APG aus der Summe der monatlichen Höchstbeitragsgrundlagen zu bilden.
-(3) Die auf den Überschreitungsbetrag entfallenden Beiträge sind auf Antrag auch vor Anfall der Leistung nach Abs. 2 zu erstatten. Für die Erstattung der Beiträge gilt Abs. 2 entsprechend.
-(4) Die Abs. 1 bis 3 sind auf die Fälle eines Anrechnungsbetrages nach § 13 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, entsprechend anzuwenden.
+und zwar bis zum 30. Juni des Kalenderjahres, das dem Jahr der gänzlichen Entrichtung dieser Beiträge für ein Kalenderjahr folgt, erstmals bis zum 30. Juni 2020 für die im Jahr 2019 gänzlich für ein Kalenderjahr entrichteten Beiträge; die Aufwertung der Beiträge erfolgt mit dem ihrer zeitlichen Lagerung entsprechenden Aufwertungsfaktor (§ 45). Ist jedoch das APG anzuwenden, so ist in gleicher Weise nur der Überschreitungsbetrag nach § 12 Abs. 1 zweiter Satz APG zu erstatten, wenn die Pflichtversicherung auf Grund einer Erwerbstätigkeit das gesamte Kalenderjahr hindurch bestanden hat; ist dies nicht der Fall, so ist die für die Erstattung maßgebliche Jahreshöchstbeitragsgrundlage abweichend von § 12 Abs. 1 zweiter Satz APG aus der Summe der monatlichen Höchstbeitragsgrundlagen zu bilden.
+(Anm.: Abs. 3 aufgehoben durch Art. 3 Z 23, BGBl. I Nr. 100/2018)
+(4) Die Abs. 1 und 2 sind auf die Fälle eines Anrechnungsbetrages nach § 13 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, entsprechend anzuwenden.
 
 ## § 118c
 <!-- {"label":"§ 118c","id":"NOR40006160","since":"2000-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -2425,7 +2340,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 616,70 €)
 (3) Die Witwe (Der Witwer) oder der/die hinterbliebene eingetragene PartnerIn hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe oder früherer eingetragener Partnerschaft nach § 137 Abs. 2 wieder auflebt.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40146884","since":"2015-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 140","id":"NOR40225020","since":"2020-01-01","amended_by":"BGBl. I Nr. 73/2020"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage**
@@ -2481,7 +2396,7 @@ für 2018: 59,00 €
 für 2019: 60,00 €)
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40190628","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
+<!-- {"label":"§ 141","id":"NOR40216144","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
 
 **Richtsätze**
 § 141. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
@@ -3028,11 +2943,11 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 15,83 €)
 § 149k. Kann die Betriebsrente während der ersten zwei Jahre nach dem Eintritt des Versicherungsfalles wegen der noch nicht absehbaren Entwicklung der Folgen des Arbeitsunfalles oder der Berufskrankheit ihrer Höhe nach noch nicht als Dauerrente festgestellt werden, so hat der Versicherungsträger die Betriebsrente als vorläufige Rente zu gewähren. Spätestens mit Ablauf des zweijährigen Zeitraumes ist die Betriebsrente als Dauerrente festzustellen; diese Feststellung setzt eine Änderung der Verhältnisse (§ 148h Abs. 1) nicht voraus und ist an die Grundlagen für die Berechnung der vorläufigen Rente nicht gebunden.
 
 ## § 149l
-<!-- {"label":"§ 149l","id":"NOR40088306","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 149l","id":"NOR40211478","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Entschädigung aus mehreren Versicherungsfällen**
 § 149l. (1) Wird ein Versehrter neuerlich durch einen Arbeitsunfall oder eine Berufskrankheit geschädigt und erreicht die Gesamtminderung der Erwerbsfähigkeit aus Versicherungsfällen nach diesem Bundesgesetz mindestens 20% (bei einer Berufskrankheit im Sinne des § 148e Abs. 2 50%), so ist spätestens vom Beginn des dritten Jahres nach dem Eintritt des letzten Versicherungsfalles an die Gesamtrente festzustellen. Bei einer verspäteten Feststellung der Gesamtrente sind die bis zur Wirksamkeit der Gesamtrentenbildung ausbezahlten Betriebsrenten als zu Recht erbracht anzusehen. Der Gesamtrente ist die Bemessungsgrundlage nach § 148f Abs. 1 zu Grunde zu legen, es sei denn, dass alle für die Gesamtrentenbildung maßgeblichen Versicherungsfälle eine andere Bemessungsgrundlage als die nach § 148f Abs. 1 aufweisen; diesfalls ist die Bemessungsgrundlage des jüngst in die Gesamtrente einbezogenen Versicherungsfalls heranzuziehen. Liegt die Leistungshöhe der in die Gesamtrente einzubeziehenden Betriebsrente über der Leistungshöhe der Gesamtrente, so gebührt die Gesamtrente in der Höhe dieser Betriebsrente. Eine abgefundene Betriebsrente ist bei Bildung der Gesamtrente so zu berücksichtigen, dass die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zu Grunde gelegten Minderung der Erwerbsfähigkeit entspricht.
-(2) Eine Gesamtrente gemäß Abs. 1 ist auch zu bilden, wenn neben einer Betriebsrente ein Anspruch auf eine Versehrtenrente besteht, für die gemäß § 28 ASVG die Sozialversicherungsanstalt der Bauern leistungszuständig ist. Abs. 1 vorletzter Satz ist entsprechend anzuwenden.
+(2) Eine Gesamtrente gemäß Abs. 1 ist auch zu bilden, wenn neben einer Betriebsrente ein Anspruch auf eine Versehrtenrente besteht, für die gemäß § 28 Z 2 lit. a ASVG die Sozialversicherungsanstalt der Selbständigen leistungszuständig ist. Abs. 1 vorletzter Satz ist entsprechend anzuwenden.
 (3) Wird das rentenbegründende Gesamtausmaß der Minderung der Erwerbsfähigkeit für die erstmalige Feststellung einer Dauerrente oder einer Gesamtrente zwar nicht aus Versicherungsfällen nach diesem Bundesgesetz, aber unter Berücksichtigung
 - a) eines Arbeitsunfalles oder einer Berufskrankheit nach den §§ 175 bis 177 ASVG oder
 - b) eines Dienstunfalles oder einer Berufskrankheit nach den §§ 90 bis 93 B-KUVG oder
@@ -3045,13 +2960,13 @@ erreicht, sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag ab
 (4) Bis zur Feststellung einer Gesamtrente nach Abs. 1 ist der letzte Versicherungsfall gesondert zu entschädigen, wenn und solange er eine Minderung der Erwerbsfähigkeit im rentenbegründenden Ausmaß (§ 149d Abs. 1 und 2) verursacht hat. Hat der neuerliche Versicherungsfall für sich allein keine Minderung der Erwerbsfähigkeit im rentenbegründenden Ausmaß verursacht, so ist dieser Versicherungsfall rückwirkend unter Bedachtnahme auf § 149d Abs. 3 zu entschädigen, wenn er zum Zeitpunkt der Feststellung der Gesamtrente zu einer Erhöhung der Gesamtminderung der Erwerbsfähigkeit um mindestens 5% geführt hat. Dies gilt jeweils auch, wenn nur ein Versicherungsfall (Arbeitsunfall oder Berufskrankheit) vorliegt und diesem eine anerkannte Schädigung nach einer der im Abs. 3 angeführten gesetzlichen Vorschriften vorangegangen ist.
 
 ## § 149m
-<!-- {"label":"§ 149m","id":"NOR40022613","since":"2002-01-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 149m","id":"NOR40211479","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Integritätsabgeltung**
 § 149m. (1) Wurde der Arbeitsunfall oder die Berufskrankheit durch die grob fahrlässige Außerachtlassung von Arbeitnehmerschutzvorschriften verursacht und hat der Versicherte dadurch eine erhebliche und dauernde Beeinträchtigung der körperlichen oder geistigen Integrität erlitten, so gebührt, wenn wegen der Folgen dieses Arbeitsunfalles oder dieser Berufskrankheit auch ein Anspruch auf Betriebsrente (§ 149d Abs. 1) besteht, eine angemessene Integritätsabgeltung.
 (2) Die Integritätsabgeltung wird als einmalige Leistung gewährt; sie darf das 24fache der monatlichen bei Eintritt des Versicherungsfalles geltenden Höchstbeitragsgrundlage nach § 23 Abs. 9 lit. a nicht überschreiten. Wird die Integritätsabgeltung nicht im Kalenderjahr des Anfalls der Betriebsrente zuerkannt, so ist der nach § 148f bei Eintritt des Versicherungsfalles jeweils geltende Betrag mit dem sich nach Abs. 3 ergebenden Faktor zu vervielfachen. Die Integritätsabgeltung ist entsprechend der Schwere des Integritätsschadens abzustufen.
 (3) Der nach Abs. 2 anzuwendende Faktor ergibt sich aus der Teilung der Bemessungsgrundlage gemäß § 148f des Jahres, in dem die Integritätsabgeltung zuerkannt wurde, durch die Bemessungsgrundlage gemäß § 148f des Jahres, in dem der Versicherungsfall eingetreten ist.
-(4) Die näheren Bestimmungen zur Durchführung der Abs. 1 und 2, insbesondere über das Ausmaß der Leistung, sind in vom Vorstand im Einvernehmen mit der Kontrollversammlung des Versicherungsträgers zu erlassenden Richtlinien zu regeln, die der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales bedürfen. Die Richtlinien haben auf das wirtschaftliche Bedürfnis der Versicherten sowie auf den Grad der Beeinträchtigung von Körperfunktionen, den Grad der Verunstaltung des äußerlichen Erscheinungsbildes des Versicherten sowie den Grad einer unfall- oder berufskrankheitsbedingten seelischen Störung Bedacht zu nehmen. Die Richtlinien sind im Internet zu verlautbaren.
+(4) Die näheren Bestimmungen zur Durchführung der Abs. 1 und 2, insbesondere über das Ausmaß der Leistung, sind in vom Verwaltungsrat des Versicherungsträgers zu erlassenden Richtlinien zu regeln, die der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales bedürfen. Die Richtlinien haben auf das wirtschaftliche Bedürfnis der Versicherten sowie auf den Grad der Beeinträchtigung von Körperfunktionen, den Grad der Verunstaltung des äußerlichen Erscheinungsbildes des Versicherten sowie den Grad einer unfall- oder berufskrankheitsbedingten seelischen Störung Bedacht zu nehmen. Die Richtlinien sind im Internet zu verlautbaren.
 
 ## § 149n
 <!-- {"label":"§ 149n","id":"NOR40114628","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
@@ -3216,12 +3131,12 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 157. Für die Dauer der Gewährung von Maßnahmen der Rehabilitation besteht kein Anspruch auf eine Leistung aus dem Versicherungsfall der Erwerbsunfähigkeit. Der Anspruch auf eine solche vor der Gewährung von Maßnahmen der Rehabilitation angefallene Leistung wird hiedurch nicht berührt.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40125284","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 158","id":"NOR40211480","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Übertragung der Durchführung von Maßnahmen der Rehabilitation**
 § 158. (1) Der Versicherungsträger kann die Durchführung von medizinischen Maßnahmen der Rehabilitation – mit Ausnahme der beruflichen Rehabilitation nach § 122 – bei einem Versicherten, der nicht bei ihm in der Krankenversicherung versichert ist, dem Träger der Krankenversicherung übertragen, bei dem der Versicherte in der Krankenversicherung versichert ist. Er hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten zu ersetzen.
 (2) Der Versicherungsträger kann die Durchführung von beruflichen Maßnahmen der Rehabilitation einer geeigneten Einrichtung der gesetzlichen beruflichen Vertretung der nach diesem Bundesgesetz Versicherten bzw. dem Arbeitsmarktservice übertragen. Er hat diesen die ausgewiesenen tatsächlichen Kosten zu ersetzen. Er kann mit ihnen zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten beruflichen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschbeträge vereinbaren.
-(3) Die beteiligten Versicherungsträger bzw. die Sozialversicherungsanstalt der Bauern und die im Abs. 2 genannten Einrichtungen können zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten medizinischen bzw. beruflichen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschbeträge vereinbaren.
+(3) Die beteiligten Versicherungsträger bzw. die Sozialversicherungsanstalt der Selbständigen und die im Abs. 2 genannten Einrichtungen können zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten medizinischen bzw. beruflichen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschbeträge vereinbaren.
 
 ## § 159
 <!-- {"label":"§ 159","id":"NOR40006256","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -3236,12 +3151,12 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 160. Der Versicherungsträger hat die von ihm jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern und Einrichtungen zu koordinieren und aufeinander abzustimmen. § 307c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR40178524","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 161","id":"NOR40211481","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Gesundheitsvorsorge des Versicherungsträgers**
 § 161. (1) Der Versicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
 (2) Als Maßnahmen im Sinne des Abs. 1 kommen insbesondere in Frage
-- 1. Aufenthalt in Kurorten bzw. Kuranstalten oder Zuschüsse zu einem solchen nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28 des Allgemeinen Sozialversicherungsgesetzes);
+- 1. Aufenthalt in Kurorten bzw. Kuranstalten oder Zuschüsse zu einem solchen nach Maßgabe der vom Dachverband hiezu erlassenen Richtlinien (§ 30a Abs. 1 Z 28 ASVG);
 - 2. Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen;
 - 3. die Übernahme der Reise- und Transportkosten in den Fällen der Z 1 bis 4 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
 § 100 Abs. 3 gilt entsprechend.
@@ -3292,13 +3207,13 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 708,74 €)
 § 163. Der Anspruch auf Pension wird unbeschadet eines allfälligen Ruhens nach § 57a durch die Unterbringung des Erkrankten in einer der im § 161 Abs. 2 genannten Einrichtungen nicht berührt. Familien- und Taggeld nach § 162 werden Pensionisten aus eigener Versicherung (ausgenommen Pensionsberechtigte, die in der Pensionsversicherung pflichtversichert sind oder deren Pension gemäß § 57a ruht) nicht gewährt.
 
 ## § 163a
-<!-- {"label":"§ 163a","id":"NOR40146710","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 163a","id":"NOR40211482","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Kompetenzzentrum Begutachtung**
 § 163a. (1) Für die Erstellung von medizinischen und berufskundlichen Gutachten im Bereich dieses Bundesgesetzes hat der Versicherungsträger gemeinsam mit dem Träger der Pensionsversicherung nach dem GSVG ein „Kompetenzzentrum Begutachtung“ in der Rechtsform einer Gesellschaft mit beschränkter Haftung einzurichten.
 (2) Bei der Erstellung von Gutachten in Angelegenheiten der Versicherungsfälle der Erwerbsunfähigkeit und des Pflegegeldes im Sinne des Bundespflegegeldgesetzes sind die Standards der Fachgesellschaften betreffend die medizinische Begutachtung zu beachten.
-(3) Die Gutachten in Angelegenheiten der beruflichen Rehabilitation sind unter Beachtung der Grundsätze nach den Richtlinien des Hauptverbandes (§ 31 Abs. 5 Z 36 ASVG) zu erstellen.
-(4) Für die Ausbildung von Personen, die zur Erstellung von Gutachten in Angelegenheiten der Versicherungsfälle der Erwerbsunfähigkeit und des Pflegegeldes im Sinne des Bundespflegegeldgesetzes herangezogen werden dürfen, hat der Versicherungsträger – gemeinsam mit den Trägern der Pensionsversicherung nach dem ASVG und dem GSVG und der Versicherungsanstalt öffentlich Bediensteter – im Rahmen eines gemeinnützigen Vereines eine Akademie für ärztliche und pflegerische Begutachtung aufzubauen und zu betreiben.
+(3) Die Gutachten in Angelegenheiten der beruflichen Rehabilitation sind unter Beachtung der Grundsätze nach den Richtlinien des Dachverbandes (§ 30a Abs. 1 Z 35 ASVG) zu erstellen.
+(4) Für die Ausbildung von Personen, die zur Erstellung von Gutachten in Angelegenheiten der Versicherungsfälle der Erwerbsunfähigkeit und des Pflegegeldes im Sinne des Bundespflegegeldgesetzes herangezogen werden dürfen, hat der Versicherungsträger – gemeinsam mit den Trägern der Pensionsversicherung nach dem ASVG und der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau – im Rahmen eines gemeinnützigen Vereines eine Akademie für ärztliche und pflegerische Begutachtung aufzubauen und zu betreiben.
 
 ## § 164
 <!-- {"label":"§ 164","id":"NOR40120845","since":"2005-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
@@ -3409,11 +3324,11 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 § 170a. Für den Ausgleich der sich aus der Durchführung der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR40204040","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 171","id":"NOR40215210","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **3. Unterabschnitt**
 **Verwaltungshilfe**
-§ 171. (1) Der Versicherungsträger nach diesem Bundesgesetz und die übrigen Träger der Sozialversicherung (der Hauptverband der österreichischen Sozialversicherungsträger) sind verpflichtet, bei Erfüllung ihrer (seiner) Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von personenbezogenen Daten im automationsunterstützten Datenverkehr zwischen den Versicherungsträgern, die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
+§ 171. (1) Der Versicherungsträger nach diesem Bundesgesetz und die übrigen Träger der Sozialversicherung (der Dachverband der Sozialversicherungsträger) sind verpflichtet, bei Erfüllung ihrer (seiner) Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von personenbezogenen Daten im automationsunterstützten Datenverkehr zwischen den Versicherungsträgern, die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
 (2) Gewährt ein Träger der Unfallversicherung einem Berechtigten, der eine Pension aus der Pensionsversicherung nach diesem Bundesgesetz bezieht, Rente oder Anstaltspflege aus der Unfallversicherung oder treten Änderungen hierin ein, so ist der Versicherungsträger unverzüglich zu benachrichtigen.
 
 ## § 172
@@ -3487,20 +3402,6 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 **Verjährung der Ersatzansprüche**
 § 180. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
-## § 181
-<!-- {"label":"§ 181","id":"NOR40196072","since":"2017-08-03"} -->
-
-**ABSCHNITT IV**
-**Beziehungen zu den Vertragspartnern**
-§ 181. Hinsichtlich der Beziehungen des Versicherungsträgers zu den Ärzten/Ärztinnen, Zahnärzten/Zahnärztinnen, Dentisten/Dentistinnen, Hebammen, Apothekern/Apothekerinnen, freiberuflich tätigen klinischen Psychologen/Psychologinnen bzw. freiberuflich tätigen Psychotherapeuten/Psychotherapeutinnen, freiberuflich tätigen Heilmasseuren/Heilmasseurinnen, Primärversorgungseinheiten, Gruppenpraxen, Krankenanstalten und anderen Vertragspartnern/Vertragspartnerinnen gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
-- 1. für die Beziehungen des Versicherungsträgers zu den freiberuflich tätigen Ärzten und zu den Gruppenpraxen ein zwischen dem Hauptverband der österreichischen Sozialversicherungsträger namens einer Gebietskrankenkasse (§ 26 Abs. 1 Z 1 ASVG) und der örtlich zuständigen Ärztekammer jeweils abgeschlossener Gesamtvertrag bindend ist und der Versicherungsträger kraft Gesetzes zur Vertragspartei wird;
-- 1a. für die Beziehungen des Versicherungsträgers zu den freiberuflich tätigen Zahnärzten/Zahnärztinnen und zu den Gruppenpraxen die zwischen dem Hauptverband der österreichischen Sozialversicherungsträger namens der Gebietskrankenkassen (§ 26 Abs. 1 Z 1 ASVG) und der Österreichischen Zahnärztekammer geltenden Gesamtverträge bindend sind und der Versicherungsträger kraft Gesetzes jeweils Vertragspartei ist;
-- 2. für die Beziehungen des Versicherungsträgers zu den freiberuflich tätigen Dentisten ein zwischen dem Hauptverband der österreichischen Sozialversicherungsträger namens der Gebietskrankenkassen (§ 26 Abs. 1 Z 1 ASVG) und der Österreichischen Dentistenkammer abgeschlossener Gesamtvertrag bindend ist und der Versicherungsträger kraft Gesetzes zur Vertragspartei wird;
-- 3. § 343 Abs. 1 zweiter Satz des Allgemeinen Sozialversicherungsgesetzes für die im § 85 Abs. 1 Z 1 bis 3 des Bauern-Sozialversicherungsgesetzes den Ärzten Gleichgestellten nicht anzuwenden ist;
-- 4. die Bestimmungen des § 343a des Allgemeinen Sozialversicherungsgesetzes entsprechend auch auf die Durchführung der Untersuchungen bzw. Maßnahmen gemäß den §§ 81, 82 und 82a anzuwenden sind;
-- 5. die für jedes Land gemäß den §§ 344 und 345 des Allgemeinen Sozialversicherungsgesetzes errichteten Kommissionen bzw. die gemäß § 346 des Allgemeinen Sozialversicherungsgesetzes errichtete Bundesschiedskommission auch zuständig ist, wenn am Verfahren der Versicherungsträger beteiligt ist;
-- 6. die Bestimmungen des § 350 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes auch auf Verschreibungen von Heilmitteln durch nicht in einem Vertragsverhältnis mit dem Versicherungsträger stehende Ärzte anzuwenden sind.
-
 ## § 182
 <!-- {"label":"§ 182","id":"NOR40167820","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
@@ -3523,341 +3424,8 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 **Verfahren zur Klärung der Versicherungszuordnung, Bindungswirkung**
 § 182a. Der Versicherungsträger hat die §§ 412a bis 412e ASVG sinngemäß anzuwenden. Wird die Pflichtversicherung nach diesem Bundesgesetz vom Krankenversicherungsträger nach dem ASVG und dem Versicherungsträger bejaht (§ 412c Abs. 1 Z 2 ASVG), so hat der Versicherungsträger die Pflichtversicherung nach diesem Bundesgesetz mit Bescheid festzustellen.
 
-## § 183
-<!-- {"label":"§ 183","id":"NOR40027156","since":"2001-01-01"} -->
-
-**VIERTER TEIL**
-**Aufbau der Verwaltung**
-**ABSCHNITT I**
-**Hauptstelle und Regionalbüros**
-§ 183. (1) Die Verwaltung des Versicherungsträgers ist durch die Hauptstelle und durch Regionalbüros zu führen.
-(2) Die Hauptstelle ist am Sitz des Versicherungsträgers eingerichtet.
-(3) Der Versicherungsträger hat für die Bundesländer Niederösterreich und Wien ein gemeinsames und für jedes weitere Bundesland ein eigenes Regionalbüro zu errichten, deren jeweiliger Sitz durch die Satzung zu bestimmen ist.
-
-## § 184
-<!-- {"label":"§ 184","id":"NOR40018043","since":"2001-04-18"} -->
-
-**ABSCHNITT II**
-**Verwaltungskörper**
-**Arten der Verwaltungskörper**
-§ 184. Die Verwaltungskörper des Versicherungsträgers sind
-- 1. der Vorstand;
-- 2. die Generalversammlung;
-- 3. die Kontrollversammlung;
-- 4. die regionalen Leistungsausschüsse.
-
-## § 185
-<!-- {"label":"§ 185","id":"NOR40043392","since":"2003-05-01"} -->
-
-**Versicherungsvertreter**
-§ 185. (1) Die Verwaltungskörper bestehen aus Vertretern der Versicherten (Versicherungsvertreter).
-(2) Versicherungsvertreter können nur österreichische Staatsbürger sein, die nicht vom Wahlrecht in die gesetzgebenden Organe ausgeschlossen sind, am Tag der Berufung das 18. Lebensjahr vollendet und ihren Wohnort oder Betriebssitz im Gebiet der Republik Österreich haben. Sie müssen entweder seit mindestens sechs Monaten in Österreich eine die Pflichtversicherung nach diesem Bundesgesetz begründende selbständige Erwerbstätigkeit ausüben oder Vorstandsmitglieder oder Bedienstete einer gesetzlichen beruflichen Vertretung oder einer Berufsvereinigung der nach diesem Bundesgesetz Pflichtversicherten sein.
-(3) Jeder Versicherungsvertreter muß, sofern es sich nicht um ein Vorstandsmitglied oder um einen Bediensteten einer gesetzlichen beruflichen Vertretung oder einer Berufsvereinigung der im Abs. 2 genannten Pflichtversicherten handelt, im Zeitpunkt seiner Entsendung dem Versicherungsträger als Pflichtversicherter oder als freiwillig Versicherter angehören.
-(4) Kein Mitglied eines Verwaltungskörpers darf in diesem mehr als eine Stimme führen.
-(5) Die Tätigkeit als Mitglied eines Verwaltungskörpers erfolgt auf Grund einer öffentlichen Verpflichtung und begründet kein Dienstverhältnis zum Versicherungsträger. Hiefür gebühren Entschädigungen nach folgenden Grundsätzen:
-- 1. Die Mitglieder der Verwaltungskörper haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten nach Maßgabe von Richtlinien gemäß § 31 Abs. 5 Z 31 des Allgemeinen Sozialversicherungsgesetzes.
-- 2. Der Obmann und die Obmann-Stellvertreter, der Vorsitzende und der Vorsitzende-Stellvertreter der Kontrollversammlung sowie die Vorsitzenden der regionalen Leistungsausschüsse haben Anspruch auf Funktionsgebühren. Das Nähere hat der Bundesminister für Arbeit, Gesundheit und Soziales nach Anhörung des Hauptverbandes im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen durch Verordnung unter Bedachtnahme auf den örtlichen Wirkungsbereich und die Zahl der Versicherten des Versicherungsträgers zu bestimmen; dabei darf die für ein Jahr zustehende Funktionsgebühr 40 vH des einem Mitglied des Nationalrates jährlich gebührenden Bezuges nicht übersteigen.
-- 3. Die Mitglieder der Verwaltungskörper, soweit sie nicht unter Z 2 fallen, haben Anspruch auf Sitzungsgeld, dessen Höhe durch Verordnung des Bundesministers für Arbeit und Soziales nach Anhörung des Hauptverbandes im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen festzusetzen ist.
-§ 72 Abs. 4 ist anzuwenden.
-(6) Bedienstete eines Versicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
-
-## § 186
-<!-- {"label":"§ 186","id":"NOR40120847","since":"2010-08-01"} -->
-
-**Bestellung der VersicherungsvertreterInnen**
-§ 186. (1) Die VersicherungsvertreterInnen sind nach den Abs. 2 und 2a in die Verwaltungskörper des Versicherungsträgers zu entsenden, und zwar unter Bedachtnahme auf ihre fachliche Eignung und auf das Erreichen der Geschlechterparität in den Verwaltungskörpern durch ein ausgewogenes Verhältnis an Versicherungsvertreterinnen und Versicherungsvertretern. Stichtag für die Entsendung ist der 1. Juli des dem Beginn der Amtsdauer (§ 190) vorangegangenen Kalenderjahres.
-(2) Die örtlich und sachlich zuständigen gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Versicherten haben im Wege der Landwirtschaftskammer Österreich 30 VersicherungsvertreterInnen in die Generalversammlung und acht VersicherungsvertreterInnen in den Vorstand zu entsenden. Dabei sind namhaft zu machen:
-- 1. für die Entsendebereiche Niederösterreich/Wien, Oberösterreich und Steiermark je vier Mitglieder für die Generalversammlung und je ein Mitglied sowohl für die Generalversammlung als auch für den Vorstand;
-- 2. für die Entsendebereiche Salzburg, Tirol, Vorarlberg, Burgenland und Kärnten je zwei Mitglieder für die Generalversammlung und je ein Mitglied sowohl für die Generalversammlung als auch für den Vorstand.
-(2a) Die Landwirtschaftskammer Österreich hat 30 VersicherungsvertreterInnen in die Generalversammlung, sechs VersicherungsvertreterInnen in den Vorstand sowie die Mitglieder der Kontrollversammlung zu entsenden. Die Entsendung ist auf Vorschlag der jeweils wahlwerbenden Gruppen so vorzunehmen, dass diese im jeweiligen Verwaltungskörper insgesamt nach dem System d’Hondt vertreten sind. Dabei ist die Summe der auf die einzelnen wahlwerbenden Gruppen entfallenden gültigen Stimmen bei den Wahlen zu den satzungsgebenden Organen der gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Versicherten zugrunde zu legen. § 191 Abs. 2 ist zu beachten. Die Wahlzahl ist ungerundet zu errechnen. Haben nach dieser Berechnung mehrere wahlwerbende Gruppen den gleichen Anspruch auf einen Versicherungsvertreter/eine Versicherungsvertreterin, so entscheidet das Los. Auf die zweitstärkste wahlwerbende Gruppe hat jedenfalls ein Mandat in der Kontrollversammlung zu entfallen. Die gleichzeitige Entsendung ein und derselben Person als VersicherungsvertreterIn sowohl in die Kontrollversammlung als auch in die Generalversammlung ist unzulässig.
-(Anm.: Abs. 2b tritt mit 1.1.2011 in Kraft und wurde mit Ablauf des 31.7.2010 aufgehoben durch BGBl. I Nr. 62/2010)
-(3) Die Bundesministerin für Gesundheit und Frauen hat die in Betracht kommenden entsendeberechtigten Stellen aufzufordern, die Vertreter innerhalb einer angemessenen Frist, die mindestens einen Monat zu betragen hat, zu entsenden. Im Falle der Säumigkeit einer entsendeberechtigten Stelle hat die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz nach dem System d’Hondt unter Zugrundelegung der Mandatsergebnisse der Wahl zum jeweils satzungsgebenden Organ unter Anwendung von Abs. 2a fünfter und sechster Satz zu bestellen, ohne an einen Vorschlag gebunden zu sein.
-(4) Für jeden Versicherungsvertreter ist gleichzeitig mit dessen Bestellung und auf dieselbe Art ein Stellvertreter zu bestellen. Der bestellte Stellvertreter hat das Mitglied zu vertreten, wenn es an der Ausübung seiner Funktion in Verwaltungskörpern oder Ausschüssen verhindert ist. Mitglieder von Verwaltungskörpern oder Ausschüssen können ihre Stellvertretung im Einzelfall auch einem Mitglied der Generalversammlung übertragen. Ruht die Funktion des Versicherungsvertreters wegen Unvereinbarkeit nach § 441e Abs. 1 ASVG, so ist auch für dessen Stellvertreter auf Dauer ein Stellvertreter zu bestellen.
-(5) Scheidet ein Mitglied oder ein Stellvertreter dauernd aus, so hat die Stelle, die den Ausgeschiedenen bestellt hat, für den Rest der Amtsdauer ein neues Mitglied (einen neuen Stellvertreter) zu bestellen. Bis zur Bestellung des neuen Mitgliedes gilt Abs. 4 zweiter Satz. Ist die Bestellung des neuen Mitgliedes (Stellvertreters) durch eine Enthebung des ausgeschiedenen Mitgliedes (Stellvertreters) von seinem Amt (§ 188) erforderlich geworden und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen der Bestellung des neuen Mitgliedes (Stellvertreters).
-
-## § 187
-<!-- {"label":"§ 187","id":"NOR40006289","since":"1994-01-01"} -->
-
-**Ablehnung des Amtes und Recht zur Amtsausübung**
-§ 187. (1) Das Amt eines Versicherungsvertreters (Stellvertreters) darf nur aus wichtigen Gründen abgelehnt werden. Nach mindestens zweijähriger Amtsführung kann eine Wiederbestellung für die nächste Amtsdauer abgelehnt werden.
-(2) Der Versicherungsvertreter (Stellvertreter) hat von der Annahme seiner Bestellung (§ 186) den Versicherungsträger nachweislich in Kenntnis zu setzen und ist unbeschadet des § 190 zweiter Satz ab dem Zeitpunkt des Einlangens dieser Mitteilung beim Versicherungsträger zur Ausübung seines Amtes ab dem Zeitpunkt, ab dem er bestellt ist, berechtigt.
-
-## § 188
-<!-- {"label":"§ 188","id":"NOR40088317","since":"2008-01-01"} -->
-
-**Enthebung von Versicherungsvertretern (Stellvertretern)**
-§ 188. (1) Ein Versicherungsvertreter (Stellvertreter) ist seines Amtes zu entheben:
-- 1. wenn Tatsachen bekannt werden, die seine Bestellung ausschließen würden;
-- 2. wenn der Versicherungsvertreter (Stellvertreter) seine Pflichten verletzt;
-- 3. unbeschadet der Bestimmung des § 185 Abs. 2 zweiter Satz, wenn ein Versicherungsvertreter (Stellvertreter) seit mehr als drei Monaten aufgehört hat, in der Kranken-, Unfall- oder Pensionsversicherung nach diesem Bundesgesetz versichert zu sein;
-- 4. wenn ein wichtiger persönlicher Grund zur Enthebung vorliegt und der Versicherungsvertreter (Stellvertreter) seine Enthebung unter Berufung darauf beantragt;
-- 5. wenn einer der im § 185 Abs. 6 genannten Ausschließungsgründe nach der Entsendung eingetreten ist.
-Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder 5 ist die zur Entsendung berufene Stelle anzuhören.
-(2) Die Enthebung des Obmannes, des Vorsitzenden der Kontrollversammlung sowie deren Stellvertreter steht der Aufsichtsbehörde, die der sonstigen Mitglieder der Kontrollversammlung dem Vorsitzenden dieser Versammlung, die der sonstigen Versicherungsvertreter (Stellvertreter) dem Obmann zu.
-(3) Die Aufsichtsbehörde kann Versicherungsvertreter (Stellvertreter) auf begründeten Antrag der zur Entsendung berufenen Stelle ihres Amtes entheben.
-(4) Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Abs. 1 Z 1 bis 3, Abs. 2 und 3 ist diesem Gelegenheit zur Äußerung zu geben und gleichzeitig die zur Entsendung berufene Stelle zu verständigen. Dem vom Obmann oder vom Vorsitzenden der Kontrollversammlung Enthobenen steht das Recht der Beschwerde zu. Sie ist binnen zwei Wochen nach Zustellung des Beschlusses über die Enthebung bei der Aufsichtsbehörde einzubringen. Dieser entscheidet endgültig.
-(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 31/2007)
-(6) Ist das Mitglied eines Verwaltungskörpers gleichzeitig auch Mitglied eines anderen Verwaltungskörpers beim Versicherungsträger (§ 191 Abs. 2), so erstreckt sich die Enthebung auch auf das Amt in anderen Verwaltungskörpern.
-(7) Von einer Enthebung ist die Aufsichtsbehörde in Kenntnis zu setzen, die die entsendeberechtigte Stelle zur Entsendung eines neuen Versicherungsvertreters (Stellvertreters) aufzufordern hat.
-(8) Der Beschwerde gegen die Enthebung eines Versicherungsvertreters (Stellvertreters) von seinem Amt kommt keine aufschiebende Wirkung zu. Eine Aufhebung der Entscheidung über die Enthebung eines Versicherungsvertreters (Stellvertreters) wirkt nicht zurück.
-
-## § 189
-<!-- {"label":"§ 189","id":"NOR40006291","since":"1996-08-01"} -->
-
-**Pflichten und Haftung der Versicherungsvertreter**
-§ 189. Die Mitglieder der Verwaltungskörper des Versicherungsträgers haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Amtsverschwiegenheit sowie zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet der Bestimmungen des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der dem Versicherungsträger aus der Vernachlässigung ihrer Pflichten erwächst. Der Versicherungsträger kann auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht der Versicherungsträger trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung an Stelle und auf Kosten des Versicherungsträgers geltend machen.
-
-## § 190
-<!-- {"label":"§ 190","id":"NOR40006292","since":"1994-01-01"} -->
-
-**Amtsdauer**
-§ 190. Die Amtsdauer der Verwaltungskörper währt jeweils fünf Jahre. Nach Ablauf der Amtsdauer hat der alte Verwaltungskörper die Geschäfte so lange weiterzuführen, bis der neue Verwaltungskörper zusammentritt. Die Zeit der Weiterführung der Geschäfte durch den alten Verwaltungskörper zählt auf die fünfjährige Amtsdauer des neuen Verwaltungskörpers.
-
-## § 191
-<!-- {"label":"§ 191","id":"NOR40018047","since":"2001-04-18"} -->
-
-**Zusammensetzung der Verwaltungskörper**
-§ 191. (1) Die Zahl der Versicherungsvertreter beträgt:
-- 1. in der Generalversammlung 60;
-- 2. im Vorstand 14;
-- 3. in der Kontrollversammlung 9.
-(2) Die Mitglieder des Vorstandes gehören gleichzeitig der Generalversammlung an. Ihre Zahl ist auf die Zahl der Gruppe anzurechnen, der sie im Vorstand angehören.
-
-## § 192
-<!-- {"label":"§ 192","id":"NOR40018048","since":"2001-04-18"} -->
-
-**Vorsitz in den Verwaltungskörpern**
-§ 192. (1) Den Vorsitz im Vorstand und in der Generalversammlung hat der vom Vorstand auf dessen Amtsdauer gewählte Obmann zu führen. Der Obmann ist aus der Mitte des Vorstandes zu wählen. Für die Wahl ist die einfache Mehrheit aller Versicherungsvertreter im Vorstand erforderlich.
-(2) Im Anschluß an die Wahl des Obmannes sind für diesen aus der Mitte des Vorstandes zwei Stellvertreter zu wählen.
-(3) Den Vorsitzenden der Kontrollversammlung hat die Versammlung aus ihrer Mitte zu wählen. Im Anschluß daran ist ein Stellvertreter des Vorsitzenden zu wählen.
-(4) Die Mitglieder der regionalen Leistungsausschüsse haben aus ihrer Mitte einen Vorsitzenden zu wählen.
-(5) Der gewählte Obmann und die sonstigen Vorsitzenden von Verwaltungskörpern sowie ihre Stellvertreter sind, wenn sie die Annahme der Wahl dem zur Wahl berufenen Verwaltungskörper ausdrücklich erklärt haben, sofort oder ab einem anläßlich der Wahl vom Verwaltungskörper festgelegten Zeitpunkt zur Ausübung ihrer Funktion berechtigt.
-(6) Scheidet ein Vorsitzender (Stellvertreter) eines Verwaltungskörpers infolge einer Enthebung von seinem Amt als Versicherungsvertreter (§ 188) aus und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen einer bereits erfolgten Wahl seines Nachfolgers und es ist neuerlich eine entsprechende Wahl durchzuführen.
-
-## § 193
-<!-- {"label":"§ 193","id":"NOR40006295","since":"1994-01-01"} -->
-
-**Angelobung der Versicherungsvertreter**
-§ 193. Der Obmann und die sonstigen Vorsitzenden der Verwaltungskörper sowie ihre Stellvertreter sind von der Aufsichtsbehörde, die übrigen Versicherungsvertreter vom Obmann bzw. vom vorläufigen Verwalter anzugeloben und dabei nachweislich auf ihre Pflichten gemäß § 189 hinzuweisen.
-
-## § 194
-<!-- {"label":"§ 194","id":"NOR40006296","since":"1994-01-01"} -->
-
-**ABSCHNITT III**
-**Aufgaben der Verwaltungskörper**
-**Aufgaben der Generalversammlung**
-§ 194. (1) Die Generalversammlung hat jährlich mindestens einmal zusammenzutreten. Sie ist vom Vorstand einzuberufen. Ihr ist vorbehalten:
-- 1. die Beschlußfassung über den Jahresvoranschlag (Haushaltsplan);
-- 2. die Beschlußfassung über den aus dem Rechnungsabschluß und den Statistischen Nachweisungen bestehenden Jahresbericht des Vorstandes und über dessen Entlastung;
-- 3. die Beschlußfassung über allfällige Zuweisungen an den Unterstützungsfonds;
-- 4. die Beschlußfassung über die Satzung und deren Änderung;
-- 5. die Entscheidung über die Verfolgung von Ansprüchen, die dem Versicherungsträger gegen Mitglieder der Verwaltungskörper aus deren Amtsführung erwachsen, und die Bestellung der zur Verfolgung dieser Ansprüche Beauftragten;
-- 6. die Beschlußfassung über die Zahl der Mitglieder des Beirates und deren Bestellung.
-(2) Über die im Abs. 1 Z 2 und 4 genannten Gegenstände kann nur mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gültig Beschluß gefaßt werden. Die Aufsichtsbehörde kann eine vorläufige Verfügung treffen, wenn innerhalb einer von ihr festgesetzten Frist ein gültiger Beschluß der Generalversammlung über die Satzung und deren Änderung nicht zustande kommt. Die vorläufige Verfügung der Aufsichtsbehörde tritt außer Kraft, sobald ein gesetzmäßiger gültiger Beschluß der Generalversammlung über die Satzung bzw. deren Änderung gefaßt und der Aufsichtsbehörde zur Kenntnis gebracht worden ist. Bei Ablehnung der Entlastung hat die Aufsichtsbehörde zu entscheiden.
-
-## § 195
-<!-- {"label":"§ 195","id":"NOR40110704","since":"2009-08-01"} -->
-
-**Aufgaben des Vorstandes und Vertretung des Versicherungsträgers**
-§ 195. (1) Dem Vorstand obliegt die Geschäftsführung, soweit diese nicht durch Gesetz der Generalversammlung zugewiesen ist, sowie die Vertretung des Versicherungsträgers. Er hat für die Bundesländer Niederösterreich und Wien einen gemeinsamen, für jedes weitere Bundesland einen eigenen regionalen Leistungsausschuss aus Mitgliedern der Generalversammlung mit Sitz am jeweiligen Regionalbüro einzurichten. Die Zahl der Versicherungsvertreter beträgt in den Ausschüssen der Bundesländer Niederösterreich/Wien, Oberösterreich und Steiermark jeweils fünf, in den übrigen jeweils drei. Darüber hinaus kann er unbeschadet seiner eigenen Verantwortlichkeit weitere Ausschüsse aus Mitgliedern der Generalversammlung einsetzen und diesen einzelne seiner Obliegenheiten übertragen; darüber hinaus kann er einzelne seiner Obliegenheiten dem Obmann und die Besorgung bestimmter laufender Angelegenheiten dem Büro des Versicherungsträgers übertragen.
-(2) Die Vertretungsbefugnis natürlicher Personen wird durch eine Bescheinigung der Aufsichtsbehörde oder einen Auszug aus dem die sonstigen Betroffenen erfassenden Teil des Ergänzungsregisters (§ 6 Abs. 4 in Verbindung mit § 2 Z 7 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004) nachgewiesen.
-(3) Der Vorstand ist berechtigt, an den Sitzungen der Kontrollversammlung durch drei Vertreter mit beratender Stimme teilzunehmen. Er ist deshalb von jeder Sitzung der Kontrollversammlung ebenso in Kenntnis zu setzen wie deren Mitglieder; in gleicher Weise ist er auch mit den den Mitgliedern der Kontrollversammlung etwa zur Verfügung gestellten Behelfen (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu beteilen.
-
-## § 196
-<!-- {"label":"§ 196","id":"NOR40018050","since":"2001-04-18"} -->
-
-**Aufgaben der regionalen Leistungsausschüsse**
-§ 196. Den Leistungsausschüssen obliegt
-- 1. die Feststellung der Leistungen der Pensionsversicherung sowie außerhalb des Leistungsfeststellungsverfahrens die Feststellung von Versicherungszeiten der Pensionsversicherung,
-- 2. die Feststellung der Leistungen nach dem Bundespflegegeldgesetz,
-- 3. die Feststellung der Leistungen der Unfallversicherung mit Ausnahme der Bewilligung einer Abfindung der Rente durch die Gewährung eines dem Werte der abzufindenden Jahresrente entsprechenden Kapitals,
-- 4. die Gewährung von Maßnahmen der Rehabilitation nach Maßgabe der Richtlinien des Vorstandes,
-- 5. die Gewährung einer Leistung aus dem Unterstützungsfonds nach Maßgabe der Richtlinien des Vorstandes,
-- 6. die Gewährung einer freiwilligen Leistung,
-soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegenheiten dem Büro gemäß § 195 Abs. 1 übertragen ist. Hiebei richtet sich der örtliche Wirkungsbereich nach dem Wohnsitz des Versicherten im Inland, in Ermangelung eines solchen nach dem (letzten) Betriebssitz im Inland.
-
-## § 197
-<!-- {"label":"§ 197","id":"NOR40043395","since":"2003-05-01"} -->
-
-**Aufgaben der Kontrollversammlung**
-§ 197. (1) Die Kontrollversammlung ist berufen, die gesamte Gebarung des Versicherungsträgers ständig zu überwachen, zu diesem Zweck insbesondere die Buch- und Kassenführung und den Rechnungsabschluß zu überprüfen, über ihre Wahrnehmungen Bericht zu erstatten und die entsprechenden Anträge zu stellen. Insbesondere hat sie den Antrag auf Genehmigung des Rechnungsabschlusses und Entlastung des Vorstandes in der Generalversammlung zu stellen.
-(2) Der Vorstand und der leitende Angestellte des Versicherungsträgers sind verpflichtet, der Kontrollversammlung alle Aufklärungen zu geben und alle Belege und Behelfe vorzulegen, die sie zur Ausübung ihrer Tätigkeit benötigt. Der Kontrollversammlung ist vor der Beschlußfassung über den Jahresvoranschlag Gelegenheit zur Stellungnahme zu geben.
-(3) Die Kontrollversammlung ist berechtigt, an den Sitzungen der Generalversammlung und des Vorstandes durch je drei Vertreter mit beratender Stimme teilzunehmen. Sie ist deshalb von jeder Sitzung der Generalversammlung und des Vorstandes ebenso in Kenntnis zu setzen wie deren Mitglieder; in gleicher Weise ist sie auch mit den den Mitgliedern der Generalversammlung oder des Vorstandes etwa zur Verfügung gestellten Behelfen (Tagesordnung, Ausweisen, Berichten und anderen Behelfen) zu beteilen.
-(4) Auf Begehren des Vorstandes hat die Kontrollversammlung ihre Anträge samt deren Begründung dem Vorstand auch schriftlich ausgefertigt zu übergeben. Die Kontrollversammlung ist berechtigt, ihre Ausführungen binnen drei Tagen nach der durch den Vorstand erfolgten Beschlußfassung zu ergänzen. Handelt es sich um Beschlüsse des Vorstandes, die zu ihrem Vollzug der Genehmigung der Aufsichtsbehörde bedürfen, so hat diese dem Ansuchen um Erteilung dieser Genehmigung die Ausführungen der Kontrollversammlung beizuschließen.
-(5) Die Kontrollversammlung kann mit Zweidrittelmehrheit die Einberufung einer außerordentlichen Generalversammlung beschließen. Der Obmann ist verpflichtet, einen solchen Beschluß der Kontrollversammlung ohne Verzug zu vollziehen.
-(6) Beschließt die Generalversammlung ungeachtet eines Antrages der Kontrollversammlung auf Verfolgung von Ansprüchen gegen Mitglieder des Vorstandes von einer Verfolgung abzusehen, so hat die Kontrollversammlung hievon die Aufsichtsbehörde in Kenntnis zu setzen. Diese kann in einem solchen Fall auf Antrag der Kontrollversammlung deren Vorsitzenden beauftragen, die Verfolgung namens des Versicherungsträgers einzuleiten.
-
-## § 198
-<!-- {"label":"§ 198","id":"NOR40190614","since":"2017-01-01"} -->
-
-**Zustimmung der Kontrollversammlung**
-§ 198. (1) In folgenden Angelegenheiten bedürfen Beschlüsse des Vorstandes zu ihrer Wirksamkeit der Zustimmung der Kontrollversammlung:
-- 1. die dauernde Veranlagung von Vermögensbeständen, soweit sie nicht unter Z 2 fallen;
-- 2. die Beschlußfassung über Veränderungen im Bestand von Liegenschaften, insbesondere über die Erwerbung, Belastung oder Veräußerung von Liegenschaften, ferner über die Errichtung oder Erweiterung von Gebäuden; das gleiche gilt bei der Schaffung von Einrichtungen, die Zwecken der Verwaltung, der Krankenbehandlung, der Zahnbehandlung, der Anstaltspflege, der Jugendlichen- und Vorsorge(Gesunden)untersuchungen, der Unfallheilbehandlung, der Rehabilitation, der Maßnahmen zur Festigung der Gesundheit, der Krankheitsverhütung oder der Gesundheitsvorsorge dienen sollen, in eigenen oder fremden Gebäuden, sowie für Umbauten von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist; Erhaltungs- oder Instandsetzungsarbeiten oder die Erneuerung des Inventars bedürfen nicht der Zustimmung der Kontrollversammlung, sofern sie nicht mit diesen Vorhaben in einem ursächlichen Zusammenhang stehen;
-- 3. die Beschlußfassung über eine Beteiligung an fremden Einrichtungen gemäß § 13 Abs. 2;
-- 4. die Beschlußfassung über die Bestellung, Kündigung und Entlassung des leitenden Angestellten und des leitenden Arztes sowie deren ständigen Stellvertreter;
-- 5. die Regelung der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten und die Erstellung von Dienstpostenplänen;
-- 6. der Abschluß von Verträgen mit den im Dritten Teil dieses Bundesgesetzes bezeichneten und sonstigen Vertragspartnern, wenn diese Verträge eine wesentliche dauernde Belastung des Versicherungsträgers herbeiführen;
-- 7. die Erlassung von Richtlinien gemäß § 42 Abs. 4 über die Verwendung der Mittel des Unterstützungsfonds;
-- 8. die Beschlussfassung über die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung und die Beschlussfassung über die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die vom Versicherungsträger errichtet (gegründet) wurden, nach § 41 Abs. 2;
-- 9. der Abschluss von Landes-Zielsteuerungsübereinkommen nach dem Gesundheits-Zielsteuerungsgesetz – G-ZG, BGBl. I Nr. 26/2017.
-(2) Stimmt die Kontrollversammlung in den in Abs. 1 bezeichneten Angelegenheiten dem Beschluß des Vorstandes nicht zu, so hat eine außerordentliche Generalversammlung hierüber zu beschließen und diesen Beschluß der Kontrollversammlung zu seiner Wirksamkeit zur Zustimmung vorzulegen. Die außerordentliche Generalversammlung ist innerhalb einer angemessenen Frist vom Obmann einzuberufen.
-(3) Stimmt die Kontrollversammlung auch dem Beschluß der außerordentlichen Generalversammlung gemäß Abs. 2 nicht zu, so hat sie den Obmann unverzüglich in Kenntnis zu setzen und die Angelegenheit dem Bundesminister für Arbeit und Soziales zur Entscheidung vorzulegen. Dieser hat diesen Beschluß der außerordentlichen Generalversammlung entweder zu bestätigen oder aufzuheben. Ein bestätigter Beschluß der außerordentlichen Generalversammlung ist zu vollziehen.
-
-## § 199
-<!-- {"label":"§ 199","id":"NOR40006301","since":"1994-01-01"} -->
-
-**Sitzungen**
-§ 199. (1) Die Sitzungen der Verwaltungskörper sind nichtöffentlich. Der leitende Angestellte und seine Stellvertreter sind berechtigt, an den Sitzungen der Verwaltungskörper und ihrer Ausschüsse mit beratender Stimme teilzunehmen. Der Obmann kann die Teilnahme von Bediensteten des Versicherungsträgers verfügen.
-(2) Der ordnungsmäßig einberufene Verwaltungskörper ist bei Anwesenheit eines Vorsitzenden und von mindestens der Hälfte der Versicherungsvertreter beschlußfähig. Der Vorsitzende zählt hiebei auf die erforderliche Mindestzahl von anwesenden Versicherungsvertretern.
-(3) In den Sitzungen der Verwaltungskörper hat auch der Vorsitzende Stimmrecht, bei Stimmengleichheit gibt seine Stimme den Ausschlag, sofern dieses Bundesgesetz nichts anderes bestimmt.
-(4) Verstoßen Beschlüsse eines Verwaltungskörpers gegen eine Rechtsvorschrift oder in einer wichtigen Frage gegen den Grundsatz der Zweckmäßigkeit der Gebarung des Versicherungsträgers, so hat der Obmann oder der Vorsitzende des Verwaltungskörpers ihre Durchführung vorläufig aufzuschieben und unter gleichzeitiger Angabe der Gründe für seine Vorgangsweise die Entscheidung der Aufsichtsbehörde einzuholen.
-
-## § 200
-<!-- {"label":"§ 200","id":"NOR40018051","since":"2001-04-18"} -->
-
-**Teilnahme der Betriebsvertretung an den Sitzungen der Verwaltungskörper des Versicherungsträgers**
-§ 200. (1) An den Sitzungen der Generalversammlung, des Vorstandes und, insoweit Angelegenheiten zur Erörterung stehen, die Belange der Bediensteten berühren, auch an den Sitzungen der Ausschüsse (§ 195 Abs. 1) ist die Betriebsvertretung des Versicherungsträgers mit zwei Vertretern mit beratender Stimme teilnahmeberechtigt.
-(2) Das nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in Betracht kommende Organ der Betriebsvertretung hat dem Obmann des Versicherungsträgers die für die Teilnahme an den Sitzungen der Verwaltungskörper vorgesehenen Vertreter namhaft zu machen. Diese Vertreter sind von jeder Sitzung des Verwaltungskörpers ebenso in Kenntnis zu setzen wie die Mitglieder dieses Verwaltungskörpers; es sind ihnen auch die diesen zur Verfügung gestellten Behelfe (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu übermitteln.
-
-## § 201
-<!-- {"label":"§ 201","id":"NOR40018052","since":"2001-04-18"} -->
-
-**ABSCHNITT IIIa**
-**Beirat**
-**Aufgaben des Beirates**
-§ 201. (1) Der Versicherungsträger hat zur Wahrnehmung sozialversicherungsrechtlicher Anliegen der Versicherten und der Leistungsbezieher (§ 202) an seinem Sitz einen Beirat zu errichten.
-(2) Der Beirat hat jährlich mindestens einmal zusammenzutreten. Er ist vom Vorsitzenden des Beirates einzuberufen.
-(3) Der Beirat kann unter Bedachtnahme auf die Aufgaben des Versicherungsträgers in Fragen von grundsätzlicher Bedeutung seine Anhörung verlangen, Anträge stellen und Stellungnahmen abgeben. Darüber kann nur mit der absoluten Mehrheit der Stimmen aller Mitglieder des Beirates Beschluß gefaßt werden. Abweichend davon genügt für die Beschlussfassung über Anträge eines Beiratsmitgliedes nach § 202 Abs. 1 Z 1 oder 3 die absolute Stimmenmehrheit der in diesen Ziffern genannten Beiratsmitglieder.
-(4) Das Nähere über die Sitzungen und die Beschlußfassung hat die vom Beirat zu beschließende Geschäftsordnung zu bestimmen. Für die Beschlußfassung der Geschäftsordnung und jede ihrer Änderungen gilt Abs. 3 zweiter Satz.
-(5) Der Vorsitzende des Beirates und sein Stellvertreter sind – unbeschadet des Anhörungsrechtes des Beirates in grundsätzlichen Fragen – berechtigt,
-- 1. an den Sitzungen der Generalversammlung und des Vorstandes mit beratender Stimme teilzunehmen;
-- 2. die nach Abs. 3 beschlossenen Anträge und Stellungnahmen des Beirates im zuständigen Verwaltungskörper einzubringen.
-(6) Auf Antrag des Vorsitzenden hat der Beirat Vertreter in erforderlicher Anzahl zu wählen, die berechtigt sind, an den Sitzungen der Ausschüsse des Vorstandes mit beratender Stimme teilzunehmen. Sie müssen der Personengruppe nach § 202 Abs. 1 Z 1 oder 3 angehören. Abs. 3 dritter Satz ist anzuwenden.
-
-## § 202
-<!-- {"label":"§ 202","id":"NOR40146707","since":"2013-01-01"} -->
-
-**Mitglieder des Beirates**
-§ 202. (1) Der beim Versicherungsträger errichtete Beirat besteht aus Vertretern von
-- 1. Beziehern einer Pension (Rente), sofern sie auf Dauer aus dem Erwerbsleben ausgeschieden sind,
-- 2. nach diesem Bundesgesetz Pflichtversicherten,
-- 3. Beziehern einer Leistung nach dem Bundespflegegeldgesetz oder nach einer gleichartigen landesgesetzlichen Vorschrift, sofern sie die Voraussetzungen bezüglich der Altersgrenze für eine Leistung aus einem der Versicherungsfälle des Alters nicht erfüllen.
-(2) Die Beiratsmitglieder müssen im Zeitpunkt ihrer Bestellung das 19. Lebensjahr vollendet und ihren Wohnsitz oder Betriebssitz im Gebiet der Republik Österreich haben. Überdies müssen sie zu diesem Zeitpunkt dem Versicherungsträger als Leistungsberechtigte oder Pflichtversicherte angehören. Beiratsmitglieder können auch Vorstandsmitglieder oder Bedienstete von gemäß § 202b Abs. 2 vorschlagsberechtigten Vereinen und deren Verbänden sein.
-(3) Versicherungsvertreter, Bedienstete eines Versicherungsträgers und des Hauptverbandes sind von der Bestellung als Beiratsmitglied ausgeschlossen.
-(4) § 185 Abs. 5 Z 1 und 3 ist so anzuwenden, dass Anspruch auf Ersatz der Reise- und Aufenthaltskosten sowie auf Sitzungsgeld besteht
-- 1. für die Teilnahme an Sitzungen des Beirates nach § 201 Abs. 2 höchstens viermal im Kalenderjahr,
-- 2. für die Teilnahme an Sitzungen der Generalversammlung, des Vorstandes und seiner Ausschüsse.
-
-## § 202a
-<!-- {"label":"§ 202a","id":"NOR40006305","since":"1994-01-01"} -->
-
-**Pflichten der Beiratsmitglieder**
-§ 202a. (1) Den Mitgliedern des Beirates obliegt es,
-- 1. zum Zwecke der Information und Vertretung im sozialversicherungsrechtlichen Bereich Verbindung zu möglichst vielen Mitgliedern jenes Personenkreises aufzunehmen, als dessen Vertreter sie bestellt worden sind, und
-- 2. an den Sitzungen des Beirates teilzunehmen und dabei unter Bedachtnahme auf die Aufgaben des Versicherungsträgers die sozialversicherungsrechtlichen Interessen des von ihnen zu vertretenden Personenkreises durch die Anregung von und die Teilnahme an darauf abzielenden Erörterungen sowie die Einbringung entsprechender Anträge an den Beirat wahrzunehmen.
-(2) § 189 erster und zweiter Satz ist anzuwenden.
-
-## § 202b
-<!-- {"label":"§ 202b","id":"NOR40011621","since":"2000-07-01"} -->
-
-**Bestellung der Beiratsmitglieder**
-§ 202b. (1) Die Mitglieder des beim Versicherungsträger errichteten Beirates werden über Vorschlag eines gemäß Abs. 2 in Betracht kommenden Vereins von der Generalversammlung des Versicherungsträgers für die Amtsdauer der Verwaltungskörper (§ 190) bestellt. Für jedes Mitglied des Beirates ist gleichzeitig mit dessen Bestellung auf dieselbe Art ein Stellvertreter zu bestellen. Bei der Bestellung der Beiratsmitglieder ist für jede der im Beirat vertretenen Gruppen im Verhältnis der Zahl der den Vereinen angehörenden Mitgliedern nach dem System d’Hondt vorzugehen und nach Möglichkeit auf regionale, betriebliche oder wirtschaftliche Interessen der Gruppen Bedacht zu nehmen.
-(2) Das Vorschlagsrecht steht Vereinen zu, die sich beim Versicherungsträger angemeldet haben und der Generalversammlung glaubhaft machen, daß sie durch die Zahl ihrer Mitglieder und durch die Qualität ihrer Vereinstätigkeit die Interessen des von ihnen vertretenen Personenkreises wirksam vertreten können. Sofern sie diese Voraussetzungen erfüllen, stehen Vorschlagsrechte insbesondere folgenden Vereinen zu:
-- 1. Hinsichtlich der Vertreter von Pensionsbeziehern jenen Vereinen, zu deren Vereinszwecken die Wahrnehmung oder Förderung der Interessen von Pensionsbeziehern gehört,
-- 2. hinsichtlich der Vertreter von beim Versicherungsträger Pflichtversicherten jenen Vereinen, zu deren Vereinszwecken die Wahrnehmung oder Förderung der Interessen auch solcher Versicherter gehört,
-- 3. hinsichtlich der Vertreter der im § 202 Abs. 1 Z 3 genannten Leistungsbezieher jenen Vereinen, die von ihrer Tätigkeit her dazu geeignet erscheinen, die Interessen dieses Personenkreises wahrzunehmen oder zumindest wirksam zu fördern.
-(3) Die Bestellungsvorschläge sind spätestens am Tag vor Beginn einer neuen Amtsdauer zugleich mit dem Nachweis der Voraussetzungen nach Abs. 2 beim Versicherungsträger einzubringen.
-(4) Scheidet ein Beiratsmitglied vor Ablauf der Amtsdauer der Verwaltungskörper aus seinem Amt, so hat der Vorstand des Versicherungsträgers den vorschlagsberechtigten Verein davon unverzüglich zu verständigen und aufzufordern, binnen vier Wochen ein neues Mitglied vorzuschlagen, das abweichend von Abs. 1 vom Vorstand ehestmöglich zu bestellen ist.
-
-## § 202c
-<!-- {"label":"§ 202c","id":"NOR40006307","since":"1994-01-01"} -->
-
-**Enthebung von Beiratsmitgliedern (Stellvertretern)**
-§ 202c. (1) Ein Mitglied des Beirates (Stellvertreter) ist von seinem Amt zu entheben:
-- 1. wenn die im § 202 Abs. 2 genannten Bedingungen nicht mehr zutreffen;
-- 2. wenn einer der im § 202 Abs. 3 bezeichneten Ausschließungsgründe nach der Bestellung eingetreten ist.
-Überdies findet § 188 Abs. 1 Z 1 bis 4 Anwendung.
-(2) Die Enthebung des Vorsitzenden des Beirates steht der Generalversammlung, die Enthebung der sonstigen Mitglieder (Stellvertreter) des Beirates dem Vorstand zu.
-
-## § 202d
-<!-- {"label":"§ 202d","id":"NOR40006308","since":"1994-01-01"} -->
-
-**Zusammensetzung des Beirates**
-§ 202d. (1) Die Generalversammlung hat unter Berücksichtigung des sachlichen und örtlichen Wirkungskreises des Versicherungsträgers die Zahl der Mitglieder des Beirates festzusetzen; sie muß durch sechs teilbar sein und darf 18 nicht übersteigen.
-(2) Die Mitglieder des Beirates setzen sich zusammen zu
-- 1. zwei Sechsteln aus Vertretern der im § 202 Abs. 1 Z 1 bezeichneten Gruppe,
-- 2. drei Sechsteln aus Vertretern der im § 202 Abs. 1 Z 2 bezeichneten Gruppe,
-- 3. einem Sechstel aus Vertretern der im § 202 Abs. 1 Z 3 bezeichneten Gruppe.
-
-## § 202e
-<!-- {"label":"§ 202e","id":"NOR40011622","since":"2000-07-01"} -->
-
-**Vorsitz im Beirat, Sitzungen**
-§ 202e. (1) Den Vorsitz im Beirat hat der vom Beirat aus der Gruppe der im § 202 Abs. 1 Z 1 und Z 3 genannten Personen und für dessen Amtsdauer gewählte Vorsitzende zu führen. Für die Wahl ist die einfache Mehrheit sowohl aller Beiratsmitglieder als auch jener Gruppe der Beiratsmitglieder, welcher der zu Wählende angehört, erforderlich. Gleichzeitig ist auf dieselbe Art ein Stellvertreter zu wählen. Der Vorsitzende hat unbeschadet des Abs. 2 zu den Sitzungen einzuberufen.
-(2) Die erstmalige Sitzung des Beirates ist vom Obmann des Versicherungsträgers einzuberufen. Er hat dabei auf die Wahl des Vorsitzenden des Beirates hinzuwirken. Bis zu dessen Wahl hat seine Obliegenheiten der Obmann wahrzunehmen.
-(3) Die Sitzungen des Beirates sind nichtöffentlich. Der ordnungsgemäß einberufene Beirat ist bei Anwesenheit des Vorsitzenden und von mindestens der Hälfte seiner Mitglieder beschlußfähig.
-(4) Der Obmann oder ein von ihm bestimmter Versicherungsvertreter und der leitende Angestellte oder ein von ihm bestimmter Bediensteter haben an den Sitzungen des Beirates mit beratender Stimme teilzunehmen.
-
-## § 203
-<!-- {"label":"§ 203","id":"NOR40050098","since":"2004-01-01"} -->
-
-**ABSCHNITT IV**
-**Vermögensverwaltung**
-**Jahresvoranschlag und Gebarungsvorschaurechnung**
-§ 203. (1) Der Versicherungsträger hat für jedes Geschäftsjahr einen Voranschlag und im Zusammenhang damit vierteljährlich für den Bereich der Kranken-, Unfall- und Pensionsversicherung eine rollierende Gebarungsvorschaurechnung zu erstellen.
-(2) Geschäftsjahr ist das Kalenderjahr. Der der Gebarungsvorschau zu Grunde zu legende Planungszeitraum sind die dem jeweiligen Geschäftsjahr nächstfolgenden zwei Geschäftsjahre.
-
-## § 204
-<!-- {"label":"§ 204","id":"NOR40137710","since":"2012-07-01"} -->
-
-**Rechnungsabschluß und Nachweisungen**
-§ 204. (1) Der Versicherungsträger hat für jedes Geschäftsjahr einen Rechnungsabschluss, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss, und einen Geschäftsbericht zu verfassen und dem Bundesministerium für Gesundheit und Frauen, soweit es sich jedoch um Angelegenheiten der Pensionsversicherung handelt, dem Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz vorzulegen.
-(2) Der Versicherungsträger hat statistische Nachweisungen zu verfassen.
-(3) In der Kranken-, Unfall- und Pensionsversicherung hat der Versicherungsträger für jede dieser Versicherungen die Erfolgsrechnung und die statistischen Nachweisungen getrennt zu erstellen. Gemeinsame Erträge und Aufwendungen sind auf die genannten Versicherungen nach den Bestimmungen der Rechnungsvorschriften aufzuteilen.
-(4) Die Bundesministerin für Gesundheit und Frauen hat nach Anhörung des Hauptverbandes im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz Weisungen für die Rechnungsführung, Rechnungslegung, die Erstellung des Jahresvoranschlages sowie des Jahresberichtes (Abs. 1) zu erlassen. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat nach Anhörung des Hauptverbandes im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen Weisungen für die statistischen Nachweisungen (Abs. 2) zu erlassen.
-(5) Der Versicherungsträger hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung im Internet zu verlautbaren.
-(6) Der Versicherungsträger ist ermächtigt, aus der allgemeinen Rücklage der Unfallversicherung jährlich Mittel in die allgemeine Rücklage der Krankenversicherung oder aus der allgemeinen Rücklage der Krankenversicherung jährlich Mittel in die allgemeine Rücklage der Unfallversicherung zu übertragen.
-
-## § 206
-<!-- {"label":"§ 206","id":"NOR40192627","since":"2017-04-25"} -->
-
-**Schulden-, Vermögens- und Liquiditätsmanagement**
-§ 206. (1) Der Versicherungsträger hat bei der Vermögensverwaltung sowie beim Schulden- und Liquiditätsmanagement die Grundsätze nach § 2a des Bundesfinanzierungsgesetzes sinngemäß anzuwenden. Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind grundsätzlich zinsbringend anzulegen. Anlagesicherheit und Liquidität haben Vorrang gegenüber der Erzielung eines angemessenen Ertrages. Die Mittel dürfen im Sinne der Anlagesicherheit unbeschadet des Abs. 3 und des § 207 nur angelegt werden:
-- 1. in verzinslichen Schuldverschreibungen (verzinslichen Wertpapieren), die in Euro von Mitgliedstaaten (bzw. deren Teilstaaten, Bundesländern, Provinzen) des EWR begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
-- 2. in verzinslichen Schuldverschreibungen, die in Euro von Kreditinstituten begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird und die ihren Sitz in einem Mitgliedstaat des EWR haben, oder
-- 3. in auf Euro lautenden Einlagen bei Kreditinstituten, deren Bonität als zweifelsfrei vorhanden erachtet wird und die ihren Sitz in einem Mitgliedstaat des EWR haben, oder
-- 4. in verzinslichen Schuldverschreibungen (Emissionen), deren Bonität als zweifelsfrei vorhanden erachtet wird und die von Emittenten/Emittentinnen mit Sitz in einem Mitgliedstaat des EWR begeben wurden, oder
-- 5. in Unternehmensanleihen von Emittenten/Emittentinnen, deren Bonität als zweifelsfrei vorhanden erachtet wird und die ihren Sitz in einem Mitgliedstaat des EWR haben, oder
-- 6. in Fonds im Sinne des Investmentfondsgesetzes 2011, BGBl. I Nr. 77/2011, die den Kriterien nach den Z 1 bis 5 entsprechen.
-Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkannten Rating-Agenturen herangezogen werden. Veranlagungen in nachrangige Schuldverschreibungen (nachrangige Wertpapiere) sind nicht zulässig.
-(2) Der Einsatz derivativer Instrumente im Sinne der Arten von Derivatgeschäften nach Anhang II Abs. 1 lit. a bis d der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012, ABl. Nr. L 176 vom 27.06.2013 S 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2015/1556, ABl. Nr. L 244 vom 19.09.2015 S. 9, ist zulässig, wenn er nachweislich zur Absicherung bestehender Positionen nach Abs. 1 dient.
-(3) Beschlüsse der Verwaltungskörper über Vermögensveranlagungen, die in den Abs. 1 und 2 nicht erwähnt sind, bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz und dem Bundesminister für Finanzen. Kriterien für die Genehmigung der beabsichtigten Vermögensveranlagung sind jedenfalls Anlagensicherheit, Liquidität und Ertragsangemessenheit. Gegenstand solcher Beschlüsse können sowohl konkrete Vermögensanlagen in einem einzelnen Fall als auch durch gemeinsame Gruppenmerkmale gekennzeichnete und voraussichtlich vorzunehmende Vermögensanlagen sein.
-(4) Der Versicherungsträger hat dafür zu sorgen, dass die Veranlagung durch Personen erfolgt, die dafür fachlich geeignet sind und eine entsprechende Berufserfahrung nachweisen können. Für jede Vermögensanlage ist begleitend ein Risikomanagement durchzuführen. Eine angemessene Funktionstrennung zwischen der Veranlagung und dem Risikomanagement ist zu gewährleisten.
-
-## § 206a
-<!-- {"label":"§ 206a","id":"NOR40061348","since":"2005-01-01"} -->
-
-**Genehmigung der Beteiligung an fremden Einrichtungen**
-§ 206a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 13 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 41 Abs. 2 sowie für die Gründung von Tochtergesellschaften bzw. die Beteiligung an weiteren Vereinen und Gesellschaften im Rahmen solcher Finanzierungs- und Betreibermodelle.
-
-## § 207
-<!-- {"label":"§ 207","id":"NOR40110705","since":"2009-08-01"} -->
-
-**Genehmigung zu Veränderungen von Vermögensbeständen**
-§ 207. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 ASVG – zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
-(1a) Beschlüsse der Verwaltungskörper über den Abschluss von Bestandverträgen bedürfen – nach Zustimmung des Hauptverbandes nach § 31 Abs. 7 Z 1 ASVG – zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz.
-(2) Die Genehmigung gemäß Abs. 1 ist nicht erforderlich,
-- 1. wenn dem Beschluß ein Betrag zugrunde liegt, der das Dreitausendfache der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 ASVG nicht übersteigt, oder
-- 2. wenn Erhaltungs- oder Instandsetzungsarbeiten mit genehmigungspflichtigen Vorhaben in keinem ursächlichen Zusammenhang stehen.
-(2a) Die Genehmigung nach Abs. 1a ist nicht erforderlich, wenn
-- 1. die den beschlussgegenständlichen Bestandvertrag betreffende Gesamtfläche weniger als 500 m2 beträgt und
-- 2. der Jahresbruttobestandzins auf Grund des beschlussgegenständlichen Bestandvertrages das Tausendfache der Höchstbeitragsgrundlage nach § 45 Abs. 1 ASVG nicht übersteigt und
-- 3. der beschlussgegenständliche Bestandvertrag keinen Kündigungsverzicht von mehr als zehn Jahren vorsieht.
-(3) Beschlüsse der Verwaltungskörper über Angelegenheiten nach den Abs. 2 und 2a sind binnen einem Monat nach Beschlussfassung der Bundesministerin für Gesundheit und Frauen anzuzeigen.
-
 ## § 208
-<!-- {"label":"§ 208","id":"NOR40114668","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 208","id":"NOR40006316","since":"1994-01-01","amended_by":"BGBl. Nr. 22/1994"} -->
 
 **ABSCHNITT V**
 **Aufsicht des Bundes**
@@ -3867,86 +3435,16 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 (2) Die Bundesministerin für Gesundheit und Frauen kann bestimmte Bedienstete ihres Bundesministeriums mit der Aufsicht über den Versicherungsträger betrauen. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz kann zu den Sitzungen der Verwaltungskörper des Versicherungsträgers einen Vertreter zur Wahrung der Interessen in Angelegenheiten, die in seinen Wirkungsbereich fallen, entsenden. Der Bundesminister für Finanzen kann zu den Sitzungen der Verwaltungskörper des Versicherungsträgers einen Vertreter zur Wahrung der finanziellen Interessen des Bundes entsenden. Den mit der Ausübung der Aufsicht bzw. mit der Wahrung der Interessen des Bundes betrauten Bediensteten (deren Stellvertretern) sind Aufwandsentschädigungen zu gewähren, deren Höhe 60 vH der niedrigsten Funktionsgebühr (§ 185 Abs. 5) des Vorsitzenden (des Stellvertreters des Vorsitzenden) der Kontrollversammlung des beaufsichtigten Versicherungsträgers entspricht. Bei mehrfacher Aufsichtstätigkeit nach diesem Bundesgesetz, nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Beamten-Kranken- und Unfallversicherungsgesetz oder dem Notarversicherungsgesetz 1972 gebührt nur eine, und zwar die jeweils höhere Aufwandsentschädigung.
 (3) Der Vertreter der Bundesministerin für Gesundheit und Frauen sowie der Vertreter des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz können gegen Beschlüsse eines Verwaltungskörpers, die gegen eine Rechtsvorschrift verstoßen, der Vertreter des Bundesministers für Finanzen gegen Beschlüsse, welche die finanziellen Interessen des Bundes berühren, Einspruch mit aufschiebender Wirkung erheben. Der Vorsitzende hat die Durchführung des Beschlusses, gegen den Einspruch erhoben wurde, vorläufig aufzuschieben und die Entscheidung der Aufsichtsbehörde einzuholen. Diese hat die Entscheidung bei einem Einspruch in Angelegenheiten, die in den Wirkungsbereich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz fallen, im Einvernehmen mit diesem zu treffen. Bei einem Einspruch des Vertreters des Bundesministers für Finanzen hat die Aufsichtsbehörde die Entscheidung im Einvernehmen mit dem Bundesminister für Finanzen sowie in Angelegenheiten, die in den Wirkungsbereich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz fallen, im Einvernehmen mit diesem zu treffen.
 
-## § 209
-<!-- {"label":"§ 209","id":"NOR40114669","since":"2010-01-01"} -->
-
-**Aufgaben der Aufsicht**
-§ 209. (1) Die Aufsichtsbehörde hat die Gebarung des Versicherungsträgers zu überwachen und darauf hinzuwirken, dass im Zuge dieser Gebarung nicht gegen Rechtsvorschriften verstoßen wird. Sie kann ihre Aufsicht auf Fragen der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit erstrecken; sie soll sich in diesen Fällen auf wichtige Fragen beschränken und in das Eigenleben und die Selbstverantwortung des Versicherungsträgers nicht unnötig eingreifen. Die Aufsichtsbehörde kann in Ausübung des Aufsichtsrechtes Beschlüsse der Verwaltungskörper aufheben.
-(2) Der Aufsichtsbehörde und dem Bundesminister für Finanzen sind auf Verlangen alle Bücher, Rechnungen, Belege, Urkunden, Wertpapiere, Schriften und sonstige Bestände vorzulegen und alle zur Ausübung des Aufsichtsrechtes geforderten Mitteilungen zu machen; alle Verlautbarungen sind den Bundesministern für Gesundheit und Frauen und für Finanzen unverzüglich zur Kenntnis zu bringen. Die Aufsichtsbehörde kann die Satzung und Krankenordnung jederzeit überprüfen und Änderungen solcher Bestimmungen verlangen, die mit dem Gesetz in Widerspruch stehen oder dem Zwecke der Versicherung zuwiderlaufen. Dies gilt bezüglich der Satzung auch für den Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz. Wird diesem Verlangen nicht binnen drei Monaten entsprochen, so kann sie die erforderlichen Verfügungen von Amts wegen treffen.
-(3) Die Aufsichtsbehörde kann verlangen, dass die Verwaltungskörper mit einer bestimmten Tagesordnung zu Sitzungen einberufen werden. Wird dem nicht entsprochen, so kann sie die Sitzungen selbst anberaumen und die Verhandlungen leiten. Sie kann zu allen Sitzungen Vertreter entsenden, denen beratende Stimme zukommt. Die Aufsichtsbehörde, der mit der Aufsicht betraute Bedienstete der Aufsichtsbehörde und der Vertreter des Bundesministers für Finanzen sind von jeder Sitzung der Verwaltungskörper ebenso in Kenntnis zu setzen wie die Mitglieder dieser Verwaltungskörper; es sind ihnen auch die diesen zur Verfügung gestellten Behelfe (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu übermitteln.
-(4) Die Aufsichtsbehörde und der Bundesminister für Finanzen, letzterer zur Wahrung der finanziellen Interessen des Bundes, sind berechtigt, den Versicherungsträger amtlichen Untersuchungen zu unterziehen, wobei sie sich bei Untersuchungen des Versicherungsträgers der Mitwirkung des Hauptverbandes der österreichischen Sozialversicherungsträger sowie geeigneter Sachverständiger bedienen können.
-(5) Die Abs. 1, 2 erster Satz, 3 und 4 gelten auch bezüglich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz bzw. dessen Vertreter.
-
-## § 210
-<!-- {"label":"§ 210","id":"NOR40043404","since":"2003-05-01"} -->
-
-**Entscheidungsbefugnis**
-§ 210. Die Aufsichtsbehörde hat vorbehaltlich der gesetzlichen Bestimmungen über die Zuständigkeit anderer Stellen und unbeschadet der Rechte Dritter bei Streit über Rechte und Pflichten der Verwaltungskörper und deren Mitglieder sowie über die Auslegung der Satzung zu entscheiden.
-
-## § 211
-<!-- {"label":"§ 211","id":"NOR40043405","since":"2003-05-01"} -->
-
-**Vorläufiger Verwalter**
-§ 211. (1) Die Aufsichtsbehörde ist berechtigt, die Verwaltungskörper, wenn sie ungeachtet zweimaliger schriftlicher Verwarnung gesetzliche oder satzungsmäßige Bestimmungen außer Acht lassen, aufzulösen und die vorläufige Geschäftsführung und Vertretung vorübergehend einem vorläufigen Verwalter zu übertragen. Diesem ist ein Beirat zur Seite zu stellen, der aus Vertretern der Versicherten bestehen soll und dessen Aufgaben und Befugnisse von der Aufsichtsbehörde bestimmt werden; die Vorschriften der §§ 185 Abs. 2 bis 6 und 193 sind auf die Mitglieder des Beirates entsprechend anzuwenden. Der vorläufige Verwalter hat binnen acht Wochen vom Zeitpunkt seiner Bestellung an die nötigen Verfügungen wegen Neubestellung des Verwaltungskörpers nach den Vorschriften des § 186 zu treffen. Ihm obliegt die erstmalige Einberufung der Verwaltungskörper.
-(2) Die Bestimmungen des Abs. 1 über die Auflösung eines Verwaltungskörpers und die Übertragung der vorläufigen Geschäftsführung und Vertretung auf einen vorläufigen Verwalter sind entsprechend anzuwenden, solange und soweit ein Verwaltungskörper die ihm obliegenden Geschäfte nicht ausführt.
-(3) Verfügungen des vorläufigen Verwalters, die über den Rahmen laufender Geschäftsführung hinausgehen, wie insbesondere derartige Verfügungen über die dauernde Anlage von Vermögensbeständen im Werte von mehr als 14 534,57 €, über den Abschluss von Verträgen, die den Versicherungsträger für länger als sechs Monate verpflichten, und über den Abschluss, die Änderung oder Auflösung von Dienstverträgen mit einer Kündigungsfrist von mehr als drei Monaten oder von unkündbaren Dienstverträgen bedürfen der Genehmigung durch die Aufsichtsbehörde.
-
-## § 212
-<!-- {"label":"§ 212","id":"NOR40043406","since":"2003-05-01"} -->
-
-**Kosten der Aufsicht**
-§ 212. Die Kosten der von der Aufsichtsbehörde angeordneten Maßnahmen belasten den Versicherungsträger. Zur Deckung der durch die Aufsicht erwachsenden sonstigen Kosten hat der Versicherungsträger durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen zu bestimmen.
-
-## § 212a
-<!-- {"label":"§ 212a","id":"NOR40151908","since":"2014-01-01"} -->
-
-**Beschwerde an das Bundesverwaltungsgericht**
-§ 212a. Gegen Bescheide der Aufsichtsbehörde und wegen Verletzung ihrer Entscheidungspflicht kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
-
-## § 213
-<!-- {"label":"§ 213","id":"NOR40011623","since":"2000-07-01"} -->
-
-**ABSCHNITT VI**
-**Satzung, Krankenordnung und Geschäftsordnungen**
-**Satzung**
-§ 213. (1) Die Satzung hat, soweit dies gesetzlich vorgesehen und nicht der Regelung durch die Krankenordnung überlassen ist, die Tätigkeit des Versicherungsträgers zu regeln und insbesondere Bestimmungen zu enthalten:
-- 1. über Rechte und Pflichten der Versicherten (Anspruchsberechtigten) sowie der Beitragsschuldner;
-- 2. über die Form der Kundmachungen und rechtsverbindlichen Akte;
-- 3. über die in regelmäßigen Abständen abzuhaltenden Informationsveranstaltungen, zu der Versicherte einzuladen sind;
-- 4. über die Zahl der Mitglieder des Beirates und deren Bestellung.
-(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 43/2000)
-(2) Durch die Satzung des Versicherungsträgers kann vorgesehen werden, daß Angelegenheiten, die in den Wirkungsbereich der Generalversammlung oder des Vorstandes fallen, bei Gefahr im Verzug zur Abwendung eines dem Versicherungsträger drohenden Schadens bzw. zur Sicherung eines dem Versicherungsträger entgehenden Vorteiles vorläufig durch Verfügung des Obmannes des Versicherungsträgers zu regeln sind, wenn der in Betracht kommende Verwaltungskörper nicht rechtzeitig zusammentreten kann. Die Verfügungen sind im Einvernehmen mit den Stellvertretern des Obmannes zu treffen, bei ihrer Abwesenheit oder ihrer Verhinderung auch ohne deren Mitwirkung. Der Obmann hat in derartigen Fällen vom zuständigen Verwaltungskörper die nachträgliche Genehmigung einzuholen.
-(3) Änderungen der Satzung des Versicherungsträgers, die durch Änderungen der Gesetzeslage oder der Vertragslage (§ 181) erforderlich oder zulässig geworden sind, können rückwirkend mit jenem Zeitpunkt vorgenommen werden, mit dem sich die damit zusammenhängende Gesetzeslage oder Vertragslage (§ 181) geändert hat.
-
-## § 214
-<!-- {"label":"§ 214","id":"NOR40043407","since":"2003-05-01"} -->
-
-**Krankenordnung**
-§ 214. (1) Der Versicherungsträger hat eine Krankenordnung aufzustellen, die insbesondere die Pflichten der Versicherten und der Leistungsempfänger im Leistungsfalle, das Verfahren bei Inanspruchnahme von Leistungen der Krankenversicherung und die Kontrolle der Kranken zu regeln hat. § 215 ist mit der Maßgabe anzuwenden, dass für die Genehmigung der Krankenordnung und jede ihrer Änderungen ausschließlich die Bundesministerin für Gesundheit und Frauen zuständig ist.
-(2) Änderungen der Krankenordnung, die durch Änderungen der Gesetzeslage oder der Vertragslage (§ 181) erforderlich oder zulässig geworden sind, können rückwirkend mit jenem Zeitpunkt vorgenommen werden, mit dem sich die damit zusammenhängende Gesetzeslage oder Vertragslage (§ 181) geändert hat.
-
-## § 215
-<!-- {"label":"§ 215","id":"NOR40043408","since":"2003-05-01"} -->
-
-**Genehmigungspflicht**
-§ 215. Die Satzung und jede ihrer Änderungen bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen, die das Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz herzustellen hat, und sind unverzüglich nach der Genehmigung im Internet zu verlautbaren. Nach jeder fünften Änderung der Satzung, frühestens am Beginn der Amtsdauer (§ 190), ist diese unverzüglich neu zu beschließen.
-
-## § 215a
-<!-- {"label":"§ 215a","id":"NOR40043409","since":"2003-05-01"} -->
-
-**Geschäftsordnungen der Verwaltungskörper**
-§ 215a. (1) Die einzelnen Verwaltungskörper des Versicherungsträgers haben zur Regelung der Vorgangsweise bei der Wahrnehmung der ihnen obliegenden Geschäfte für ihre jeweiligen Zuständigkeitsbereiche Geschäftsordnungen zu beschließen, die insbesondere nähere Bestimmungen über die ordnungsgemäße Einberufung und Abwicklung der Sitzungen (Verhandlungsleitung, Berichterstattung, Antragsrechte, Protokollführung usw.) zu enthalten haben.
-(2) Die Geschäftsordnungen der Verwaltungskörper und jede ihrer Änderungen sind innerhalb von vier Wochen nach der Beschlussfassung der Bundesministerin für Gesundheit und Frauen und dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz gesondert zur Kenntnis zu bringen.
-(3) Die Geschäftsordnung des Vorstandes hat einen Anhang zu enthalten, in dem Zeitpunkt und Wortlaut der Beschlüsse dieses Verwaltungskörpers anzuführen sind, mit denen dieser einzelne seiner Obliegenheiten Ausschüssen oder dem Obmann oder die Besorgung bestimmter laufender Angelegenheiten dem Büro des Versicherungsträgers übertragen hat. Dieser Anhang ist in seiner jeweils gültigen Form unverzüglich allen Versicherungsvertretern und dem Vorsitzenden des Beirates des Versicherungsträgers sowie der Bundesministerin für Gesundheit und Frauen und dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz zur Kenntnis zu bringen und außerdem im Internet zu verlautbaren.
-
 ## § 216
-<!-- {"label":"§ 216","id":"NOR40006325","since":"1979-01-01"} -->
+<!-- {"label":"§ 216","id":"NOR40211652","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
+**VIERTER TEIL**
+**Aufbau der Verwaltung**
 **ABSCHNITT VII**
 **Versicherungsunterlagen**
 **Führung der Versicherungsunterlagen**
-§ 216. (1) Der Versicherungsträger hat für jeden Versicherten, für den er Beiträge zur Pensionsversicherung einhebt, die Versicherungsunterlagen, die zur Feststellung der Leistungen der Pensionsversicherung erforderlich sind, genau aufzuzeichnen, diese Aufzeichnungen durch eine im Verordnungsweg zu bestimmende Frist aufzubewahren und auf Verlangen dem Hauptverband der österreichischen Sozialversicherungsträger bekanntzugeben.
-(2) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger nähere Vorschriften über den Umfang, den Inhalt und die Form der vom Versicherungsträger zu führenden Aufzeichnungen zu erlassen.
+§ 216. (1) Der Versicherungsträger hat für jeden Versicherten, für den er Beiträge zur Pensionsversicherung einhebt, die Versicherungsunterlagen, die zur Feststellung der Leistungen der Pensionsversicherung erforderlich sind, genau aufzuzeichnen, diese Aufzeichnungen durch eine im Verordnungsweg zu bestimmende Frist aufzubewahren und auf Verlangen dem Dachverband der Sozialversicherungsträger bekanntzugeben.
+(2) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Dachverbandes der Sozialversicherungsträger nähere Vorschriften über den Umfang, den Inhalt und die Form der vom Versicherungsträger zu führenden Aufzeichnungen zu erlassen.
 
 ## § 217
 <!-- {"label":"§ 217","id":"NOR40190959","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
@@ -4009,36 +3507,6 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (3) Das Verfahren der Übermittlung sowie der Zeitpunkt der erstmaligen Übermittlung der in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz nach Maßgabe der technisch-organisatorischen Möglichkeiten festzulegen. Die Datenübermittlungen sind vollständig in elektronischer Form im Wege des Hauptverbandes (Anm. 1) vorzunehmen.
 (__________________
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
-
-## § 218
-<!-- {"label":"§ 218","id":"NOR40178528","since":"2015-01-01"} -->
-
-**ABSCHNITT VIII**
-**Bedienstete**
-§ 218. (1) Die dienst-, besoldungs- und pensionsrechtlichen Verhältnisse sind für die Bediensteten des Versicherungsträgers durch privatrechtliche Verträge zu regeln. In begründeten Fällen können im Dienstvertrag von den Dienstordnungen (§ 31 Abs. 3 Z 9 des Allgemeinen Sozialversicherungsgesetzes) abweichende Vereinbarungen, ausgenommen solche über die Höhe einer Leitungszulage, getroffen werden. Der Abschluß solcher Vereinbarungen obliegt dem Vorstand; eine Übertragung dieser Obliegenheit ist nicht zulässig. Dienstverträge mit solchen Vereinbarungen sind als Sonderverträge zu bezeichnen und nur dann gültig, wenn sie schriftlich abgeschlossen werden und der Hauptverband vor dem Abschluß schriftlich zugestimmt hat. Der Versicherungsträger hat unter Rücksichtnahme auf seine wirtschaftliche Lage die Zahl der Dienstposten auf das unumgängliche Maß einzuschränken und darnach für seinen Bereich einen Dienstpostenplan zu erstellen.
-(1a) Der Versicherungsträger ist berechtigt, zur Unterstützung der Ausbildung von Turnusärztinnen und -ärzten nach den §§ 12 und 12a des Ärztegesetzes 1988 befristete Ausbildungsverhältnisse im Rahmen eines Dienstverhältnisses einzugehen. Diese Dienstverhältnisse sind im Dienstpostenplan nicht zu berücksichtigen.
-(2) Am 31. Dezember 1993 bereits bestehende Sonderverträge über die Höhe einer Leitungszulage bleiben unberührt.
-(3) Die Bediensteten des Versicherungsträgers unterstehen dienstlich dem Vorstand. Der Obmann ist berechtigt, nach Maßgabe der dienstrechtlichen Bestimmungen eine einstweilige Enthebung vom Dienste zu verfügen.
-(3a) Der (die) leitende Angestellte und der leitende Arzt (die leitende Ärztin) des Versicherungsträgers sowie deren ständige StellvertreterInnen sind im Wege einer öffentlichen Ausschreibung für jeweils fünf Jahre zu bestellen; Wiederbestellungen sind zulässig. Davon abweichende Vereinbarungen sind rechtsunwirksam.
-(3b) Ist ein Bediensteter (eine Bedienstete) des Versicherungsträgers mit einer Funktion nach Abs. 3a betraut worden, so darf er (sie) nach Ablauf der Befristung mit einem Dienstposten betraut werden, der mit einer Verschlechterung der Entgelt- oder sonstigen Arbeitsbedingungen verbunden ist.
-(4) Der leitende Angestellte und der leitende Arzt des Versicherungsträgers dürfen erst nach vorher eingeholter Zustimmung der Aufsichtsbehörde bestellt und entlassen werden.
-(4a) Für den leitenden Angestellten (die leitende Angestellte) und für den leitenden Arzt (die leitende Ärztin) des Versicherungsträgers darf jeweils nur ein ständiger Stellvertreter (eine ständige Stellvertreterin) bestellt werden.
-(5) Der Bedienstete hat beim Dienstantritt dem Obmann durch Handschlag zu geloben, die Gesetze der Republik Österreich unverbrüchlich zu beachten, sich mit ganzer Kraft dem Dienst zu widmen, seine Dienstobliegenheiten gewissenhaft, unparteiisch und uneigennützig zu erfüllen, jederzeit auf die Wahrung der öffentlichen Interessen bedacht zu sein, die dienstlichen Anordnungen seiner Vorgesetzten zu befolgen, das Dienstgeheimnis treu zu bewahren und bei seinem Verhalten in und außer Dienst sich seiner Stellung angemessen zu betragen. Die Angelobung der Bediensteten der Regionalbüros kann vom Obmann einem anderen Versicherungsvertreter übertragen werden. Über die Pflichtenangelobung ist eine Niederschrift aufzunehmen, die der Bedienstete zu unterzeichnen hat.
-
-## § 219
-<!-- {"label":"§ 219","id":"NOR40006330","since":"1994-01-01"} -->
-
-**Verschwiegenheitspflicht der Bediensteten**
-§ 219. (1) Die Bediensteten haben über alle ihnen in Ausübung des Dienstes oder mit Beziehung auf ihre Stellung bekanntgewordenen Angelegenheiten, die im Interesse des Versicherungsträgers oder der Versicherten und ihrer Angehörigen Geheimhaltung erfordern oder ihnen ausdrücklich als vertraulich bezeichnet worden sind, gegen jedermann, dem sie über solche Angelegenheiten eine dienstliche Mitteilung zu machen nicht verpflichtet sind, Verschwiegenheit zu beobachten.
-(2) Eine Ausnahme von der im Abs. 1 bezeichneten Verpflichtung tritt nur insoweit ein, als ein Bediensteter für einen bestimmten Fall von der Verpflichtung zur Wahrung des Dienstgeheimnisses entbunden wurde.
-(3) Die Bediensteten sind an die Verschwiegenheitspflicht auch im Verhältnis außer Dienst, im Ruhestand sowie nach Auflösung des Dienstverhältnisses gebunden.
-
-## § 219a
-<!-- {"label":"§ 219a","id":"NOR40204041","since":"2018-05-25"} -->
-
-**Abschnitt IX**
-**Elektronische Datenverarbeitung**
-§ 219a. Der Versicherungsträger ist insoweit zur Verarbeitung von personenbezogenen Daten ermächtigt, als dies zur Erfüllung der ihm gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihm gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Bundesgesetzes über Krankenanstalten und Kuranstalten vorgesehenen Kostenbeiträge notwendigen Daten.
 
 ## § 220
 <!-- {"label":"§ 220","id":"NOR40006332","since":"1979-01-01"} -->
