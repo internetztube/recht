@@ -13,10 +13,10 @@ language_status: "official"
 # Heilmittel-Bewilligungs- und Kontroll-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40058907","since":"2004-12-11"} -->
+<!-- {"label":"§ 1","id":"NOR40219501","since":"2020-01-01","amended_by":"BGBl. II Nr. 372/2019"} -->
 
 **Ziel und Gegenstand dieser Verordnung**
-§ 1. (1) Diese Verordnung verfolgt das Ziel der nachhaltigen gesicherten Versorgung der Patientinnen und Patienten mit Arzneispezialitäten nach dem aktuellen Stand der medizinischen Wissenschaft und einer gesundheitsökonomischen Bewertung zur Wahrung des finanziellen Gleichgewichtes des Systems der sozialen Sicherheit. Die Auswahl der Arzneispezialitäten für eine Verschreibung auf Kosten der Sozialversicherung hat aus dem vom Hauptverband der österreichischen Sozialversicherungsträger (im Folgenden Hauptverband) nach § 31 Abs. 3 Z 12 ASVG herauszugebenden Erstattungskodex, und zwar vorrangig aus dem grünen Bereich des Erstattungskodex, zu erfolgen. Die Richtlinien des Hauptverbandes über die ökonomische Verschreibweise von Heilmitteln und Heilbehelfen nach § 31 Abs. 5 Z 13 ASVG bleiben unberührt.
+§ 1. (1) Diese Verordnung verfolgt das Ziel der nachhaltigen gesicherten Versorgung der Patientinnen und Patienten mit Arzneispezialitäten nach dem aktuellen Stand der medizinischen Wissenschaft und einer gesundheitsökonomischen Bewertung zur Wahrung des finanziellen Gleichgewichtes des Systems der sozialen Sicherheit. Die Auswahl der Arzneispezialitäten für eine Verschreibung auf Kosten der Sozialversicherung hat aus dem vom Dachverband der Sozialversicherungsträger (im Folgenden Dachverband) nach § 30b Abs. 1 Z 4 ASVG herauszugebenden Erstattungskodex, und zwar vorrangig aus dem grünen Bereich des Erstattungskodex, zu erfolgen. Die Richtlinien des Dachverbandes über die ökonomische Verschreibweise von Heilmitteln und Heilbehelfen nach § 30a Abs. 1 Z 12 ASVG bleiben unberührt.
 (2) Für Arzneispezialitäten, die im gelben Bereich des Erstattungskodex unter Bezug auf eine oder mehrere bestimmte Verwendungen angeführt sind und an Stelle der ärztlichen Bewilligung durch den chef- und kontrollärztlichen Dienst der Sozialversicherungsträger einer nachfolgenden Kontrolle unterliegen, ist vom Hauptverband nach § 31 Abs. 5 Z 13 ASVG eine einheitliche Dokumentation als Nachweis für die Einhaltung der bestimmten Verwendungen festzulegen. Die Verordnung regelt die Grundsätze dieser Dokumentation und ihrer nachfolgenden Kontrolle durch den chef- und kontrollärztlichen Dienst der Sozialversicherungsträger.
 (3) Die sonstigen Arzneispezialitäten des gelben und des roten Bereiches des Erstattungskodex, sowie Arzneispezialitäten, die nicht im Erstattungskodex angeführt sind, unterliegen der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes der Sozialversicherungsträger. Die Verordnung regelt die Grundsätze der Einholung dieser Bewilligung.
 (4) Auf Stoffe für magistrale Zubereitungen sind die Regeln für Arzneispezialitäten entsprechend anzuwenden.
@@ -33,11 +33,11 @@ language_status: "official"
 - 5. „Bewilligung“: in elektronischer verschlüsselter Form vorliegende positive Antwort eines Sozialversicherungsträgers (chef- und kontrollärztlicher Dienst) auf eine Bewilligungsanfrage.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40058909","since":"2004-12-11"} -->
+<!-- {"label":"§ 3","id":"NOR40219502","since":"2020-01-01","amended_by":"BGBl. II Nr. 372/2019"} -->
 
 **Grundsätze der Dokumentation**
-§ 3. (1) Die Festlegung von Arzneispezialitäten nach § 1 Abs. 2 ist im Ergebnis vom Hauptverband im Internet zu veröffentlichen.
-(2) Mit der Festlegung einer Arzneispezialität nach § 1 Abs. 2 hat der Hauptverband einheitlich in den Richtlinien nach § 31 Abs. 5 Z 13 ASVG nach Maßgabe des § 4 festzulegen, welche Informationen in der Dokumentation für den Nachweis des Vorliegens einer bestimmten Verwendung notwendig und zulässig sind. Diese Dokumentationsvorgaben sind vor Kundmachung der Österreichischen Ärztekammer zu übermitteln und in der Folge einer Qualitätssicherung zu unterziehen und jährlich auf Grund der praktischen Erfahrungen in Zusammenarbeit mit der Österreichischen Ärztekammer zu evaluieren sowie laufend weiter zu entwickeln.
+§ 3. (1) Die Festlegung von Arzneispezialitäten nach § 1 Abs. 2 ist im Ergebnis vom Dachverband im Internet zu veröffentlichen.
+(2) Mit der Festlegung einer Arzneispezialität nach § 1 Abs. 2 hat der Dachverband einheitlich in den Richtlinien nach § 30a Abs. 1 Z 12 ASVG nach Maßgabe des § 4 festzulegen, welche Informationen in der Dokumentation für den Nachweis des Vorliegens einer bestimmten Verwendung notwendig und zulässig sind. Diese Dokumentationsvorgaben sind vor Kundmachung der Österreichischen Ärztekammer zu übermitteln und in der Folge einer Qualitätssicherung zu unterziehen und jährlich auf Grund der praktischen Erfahrungen in Zusammenarbeit mit der Österreichischen Ärztekammer zu evaluieren sowie laufend weiter zu entwickeln.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40058910","since":"2005-01-01"} -->
@@ -54,7 +54,7 @@ language_status: "official"
 (5) Jede Einzeldokumentation muss in elektronischer oder papiergebundener Form vorliegen. Die Aufbewahrungsfrist der Einzeldokumentation beträgt mindestens zwei Jahre ab Ausstellung der der Einzeldokumentation zu Grunde liegenden Verschreibung und endet jährlich mit Ablauf des 31. Dezember.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40058911","since":"2005-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40219503","since":"2020-01-01","amended_by":"BGBl. II Nr. 372/2019"} -->
 
 **Grundsätze der Kontrolle**
 § 5. (1) Die Verschreibung und die Dokumentation zur Verschreibung von Arzneispezialitäten nach § 1 Abs. 2 unterliegen der nachfolgenden Kontrolle durch den chef- und kontrollärztlichen Dienst der Sozialversicherungsträger. Die Dokumentation ist innerhalb der Aufbewahrungsfrist nach § 4 Abs. 5 dem chef- und kontrollärztlichen Dienst nach Aufforderung unverzüglich zu übermitteln oder vorzuweisen und im Original oder in Kopie zu übergeben. Eine Überprüfung ist der Verordnerin zumindest 24 Stunden vor ihrer Durchführung anzuzeigen.
@@ -64,7 +64,7 @@ language_status: "official"
 - 2. mit der Anzahl der Verschreibungen oder den Kosten pro Verschreibung der in den jeweils letzten drei Monaten vor Beginn eines Kalenderquartals abgerechneten Arzneispezialitäten nach § 1 Abs. 2 mehr als 10 % über dem Durchschnittswert der Verschreibungen vergleichbarer Verordnerinnen aus dem Bereich der Allgemeinmedizin oder dem selben Sonderfach liegen, wenn eine Gesamtbetrachtung aller Verschreibungen der Verordnerin (gesamte verursachte Heilmittelkosten, individuelle verursachte Heilmittelkostensteigerung) keine ausreichende Erklärung für die Überschreitung ergibt.
 (4) Die Verordnerinnen sind zeitnahe – möglichst nach jeweils acht Wochen nach Monatsende über den vorangegangenen Monat – über ihr individuelles Verschreibeverhalten von Arzneispezialitäten nach § 1 Abs. 2 und die dadurch verursachten Heilmittelkosten auf Basis der Auswertungen nach Abs. 3 Z 2 zu informieren.
 (5) Werden von der Verordnerin Arzneispezialitäten nach § 1 Abs. 2 ohne oder mit nur mangelhafter (unvollständiger) Dokumentation verschrieben, so ist die Verordnerin vom chef- und kontrollärztlichen Dienst nachweislich zu verwarnen. Im Wiederholungsfall einer solchen Verletzung der Dokumentationspflicht sind dem Sozialversicherungsträger die Kosten der betreffenden Arzneispezialität(en) von der Verordnerin zu ersetzen. Findet der Ersatz nicht statt oder nach wiederholter Verletzung der Dokumentationspflicht trotz Verwarnung, kann der Verordnerin die ausnahmslose Bewilligungspflicht für Arzneispezialitäten des gelben Bereiches des Erstattungskodex befristet bis zur Dauer von drei Jahren auferlegt werden. Diesfalls sind die §§ 6 bis 9 entsprechend sowie § 15 anzuwenden. Ein Verstoß der Verordnerin gegen eine solche Bewilligungspflicht berechtigt den Sozialversicherungsträger zu einer Kündigung des Vertrages nach § 343 Abs. 5 ASVG.
-(6) Zur Evaluierung der Mengen- und Kostenentwicklung von Arzneispezialitäten nach § 1 Abs. 2 sind von den Sozialversicherungsträgern folgende Daten über die Kontrollen zu erfassen und bis zum 30. September bzw. 31. März für das jeweils vorangegangene Kalenderhalbjahr elektronisch an den Hauptverband, die Österreichische Ärztekammer und das Bundesministerium für Gesundheit und Frauen, inhaltlich jeweils getrennt in die Bereiche der Allgemeinmedizin und der einzelnen Sonderfächer, zu übermitteln:
+(6) Zur Evaluierung der Mengen- und Kostenentwicklung von Arzneispezialitäten nach § 1 Abs. 2 sind von den Sozialversicherungsträgern folgende Daten über die Kontrollen zu erfassen und bis zum 30. September bzw. 31. März für das jeweils vorangegangene Kalenderhalbjahr elektronisch an den Dachverband, die Österreichische Ärztekammer und das Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz, inhaltlich jeweils getrennt in die Bereiche der Allgemeinmedizin und der einzelnen Sonderfächer, zu übermitteln:
 - 1. eine Zusammenfassung der statistischen Auswertungen nach den Abs. 2 und 3;
 - 2. die Anzahl der Kontrollen und Verwarnungen;
 - 3. die Anzahl und Höhe der Ersätze wegen Verletzung der Dokumentationspflicht;
@@ -101,7 +101,7 @@ language_status: "official"
 - 9. die Organisation der Stamm- und Berechtigungsdaten der Kommunikationspartner und Kommunikationspartnerinnen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40058915","since":"2005-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40219504","since":"2020-01-01","amended_by":"BGBl. II Nr. 372/2019"} -->
 
 **Organisatorische Anforderungen**
 § 9. (1) Bewilligungsanfragen sind durch den chef- und kontrollärztlichen Dienst der Sozialversicherungsträger im Regelfall innerhalb von 30 Minuten zu beantworten. Mit jeder weiteren Übermittlung der Verordnerin an den chef- und kontrollärztlichen Dienst zum jeweiligen Einzelfall, beginnt diese Zeitspanne neu zu laufen.
@@ -109,7 +109,7 @@ language_status: "official"
 - 1. jeweils von Montag bis Freitag zwischen 7:00 Uhr und 19:30 Uhr und
 - 2. an Samstagen zwischen 8:00 Uhr und 12:30 Uhr.
 (3) Eine außerhalb der Zeitspannen nach Abs. 2 einlangende Bewilligungsanfrage gilt mit dem Beginn der jeweils nächstfolgenden Zeitspanne nach Abs. 2 Z 1 oder 2 als eingelangt.
-(4) Die Sozialversicherungsträger haben die Anzahl jener Fälle, in denen auf eine Übermittlung der Verordnerin nicht innerhalb von 30 Minuten nach deren Einlangen (Abs. 2 und 3) geantwortet wurde, samt Angabe der dafür im Wesentlichen ursächlichen Gründe bis zum 30. September bzw. 31. März für das jeweils vorangegangene Kalenderhalbjahr elektronisch an den Hauptverband und das Bundesministerium für Gesundheit und Frauen zu übermitteln.
+(4) Die Sozialversicherungsträger haben die Anzahl jener Fälle, in denen auf eine Übermittlung der Verordnerin nicht innerhalb von 30 Minuten nach deren Einlangen (Abs. 2 und 3) geantwortet wurde, samt Angabe der dafür im Wesentlichen ursächlichen Gründe bis zum 30. September bzw. 31. März für das jeweils vorangegangene Kalenderhalbjahr elektronisch an den Dachverband und das Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu übermitteln.
 (5) Sonderfälle über die Verschreibung und die Abgabe von Arzneispezialitäten in Notfällen fallen nicht in den Regelungsbereich dieser Verordnung; die diesbezüglichen Vereinbarungen (z. B. „per.vit.“) bleiben unberührt.
 
 ## § 10
