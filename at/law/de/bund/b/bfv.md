@@ -282,10 +282,10 @@ gelten um 6 dB höhere Werte als die gemäß Abs. 3 ermittelten.
 § 15. Vor dem In-Kraft-Treten dieser Verordnung erteilte Bewilligungen bleiben aufrecht.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40135541","since":"2012-01-12"} -->
+<!-- {"label":"§ 16","id":"NOR40219758","since":"2020-01-01","amended_by":"BGBl. II Nr. 398/2019"} -->
 
 **Verlautbarungen**
-§ 16. Die in Anlage 2 zitierte Vereinbarung liegt bei den Fernmeldebüros während der Amtsstunden zur Einsicht auf. Sie wird weiters auf der Homepage des Bundesministeriums für Verkehr, Innovation und Technologie veröffentlicht.
+§ 16. (1) Die in Anlage 2 zitierte Vereinbarung liegt beim Fernmeldebüro während der Amtsstunden zur Einsicht auf. Sie wird weiters auf der Homepage des Bundesministeriums für Verkehr, Innovation und Technologie veröffentlicht.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40135542","since":"2012-01-12"} -->
