@@ -2477,49 +2477,49 @@ beträgt; eine darüber hinausgehende Beauftragung bis zu insgesamt acht Semeste
 - 1. von mehr als sechs Jahren bei Vollbeschäftigung oder
 - 2. von mehr als acht Jahren bei Teilbeschäftigung
 aufweist, gebührt eine Dienstzulage, wenn sie oder er das Erfordernis nach § 52 Abs. 2 Z 2 erfüllt. Ab Erlangung der Lehrbefugnis als Universitätsdozentin oder Universitätsdozent oder in jenen Fächern, in denen eine Habilitation nicht möglich ist, ab der Erlangung einer gleichzuwertenden Befähigung, gebührt eine erhöhte Dienstzulage. Die Dienstzulage beträgt
-| in der Entlohnungs-stufe | ohne Lehr-befugnis | mit Lehr-befugnis oder gleichzu-wertender Befähigung |
+| in der Entlohnungs- stufe | ohne Lehr- befugnis | mit Lehr- befugnis oder gleichzu- wertender Befähigung |
 | Euro |
-| 1 | 82,0 | 291,4 |
-| 2 | 114,4 | 406,8 |
-| 3 | 193,2 | 492,0 |
-| 4 | 200,6 | 496,4 |
-| 5 | 198,5 | 495,3 |
-| 6 | 196,5 | 498,5 |
-| 7 | 202,8 | 497,5 |
-| 8 | 201,8 | 488,8 |
-| 9 | 187,8 | 487,8 |
-| 10 | 200,6 | 500,6 |
-| 11 | 200,6 | 500,6 |
-| 12 | 200,6 | 504,0 |
-| 13 | 199,6 | 502,8 |
-| 14 | 209,3 | 446,8 |
-| 15 | 189,9 | 474,8 |
-| 16 | 95,0 | 663,6 |
-| 17 | 379,8 | 948,5 |
-| 18 | 379,8 | 948,5 |
-| 19 | 379,8 | 948,5 |
+| 1 | 83,9 | 298,1 |
+| 2 | 117,0 | 416,2 |
+| 3 | 197,6 | 503,3 |
+| 4 | 205,2 | 507,8 |
+| 5 | 203,1 | 506,7 |
+| 6 | 201,0 | 510,0 |
+| 7 | 207,5 | 508,9 |
+| 8 | 206,4 | 500,0 |
+| 9 | 192,1 | 499,0 |
+| 10 | 205,2 | 512,1 |
+| 11 | 205,2 | 512,1 |
+| 12 | 205,2 | 515,6 |
+| 13 | 204,2 | 514,4 |
+| 14 | 214,1 | 457,1 |
+| 15 | 194,3 | 485,7 |
+| 16 | 97,2 | 678,9 |
+| 17 | 388,5 | 970,3 |
+| 18 | 388,5 | 970,3 |
+| 19 | 388,5 | 970,3 |
 (4a) Abweichend von Abs. 4 beträgt die Dienstzulage bei einer Vertragsassistentin oder einem Vertragsassistenten, die oder der nach § 94a Abs. 1 übergeleitet wurde, bis zum Erreichen der Zielstufe
-| in der Entlohnungs-stufe | ohne Lehr-befugnis | mit Lehr-befugnis oder gleichzu-wertender Befähigung |
+| in der Entlohnungs- stufe | ohne Lehr- befugnis | mit Lehr- befugnis oder gleichzu- wertender Befähigung |
 | Euro |
-| 1 | 88,6 | 378,8 |
-| 2 | 190,9 | 491,0 |
-| 3 | 200,6 | 497,5 |
-| 4 | 200,6 | 494,3 |
-| 5 | 194,2 | 498,5 |
-| 6 | 201,8 | 499,6 |
-| 7 | 207,2 | 490,0 |
-| 8 | 183,4 | 483,4 |
-| 9 | 200,6 | 500,6 |
-| 10 | 200,6 | 500,6 |
-| 11 | 200,6 | 498,5 |
-| 12 | 200,6 | 521,2 |
-| 13 | 194,2 | 447,8 |
-| 14 | 253,6 | 443,4 |
-| 15 | 0,0 | 568,7 |
-| 16 | 379,8 | 948,5 |
-| 17 | 379,8 | 948,5 |
-| 18 | 379,8 | 948,5 |
-| 19 | 379,8 | 948,5 |
+| 1 | 90,6 | 387,5 |
+| 2 | 195,3 | 502,3 |
+| 3 | 205,2 | 508,9 |
+| 4 | 205,2 | 505,7 |
+| 5 | 198,7 | 510,0 |
+| 6 | 206,4 | 511,1 |
+| 7 | 212,0 | 501,3 |
+| 8 | 187,6 | 494,5 |
+| 9 | 205,2 | 512,1 |
+| 10 | 205,2 | 512,1 |
+| 11 | 205,2 | 510,0 |
+| 12 | 205,2 | 533,2 |
+| 13 | 198,7 | 458,1 |
+| 14 | 259,4 | 453,6 |
+| 15 | 0,0 | 581,8 |
+| 16 | 388,5 | 970,3 |
+| 17 | 388,5 | 970,3 |
+| 18 | 388,5 | 970,3 |
+| 19 | 388,5 | 970,3 |
 
 ## § 54b
 <!-- {"label":"§ 54b","id":"NOR12112004","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
