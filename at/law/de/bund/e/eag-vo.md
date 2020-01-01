@@ -363,11 +363,11 @@ Die in Z 2 genannten Informationen sind mit den Betreibern von Sammelstellen gem
 Die diese Angaben bestätigenden Unterlagen sind vom Sammel- und Verwertungssystem aufzubewahren. § 17 Abs. 5 erster bis dritter Satz AWG 2002 gilt sinngemäß.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40164254","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
+<!-- {"label":"§ 18","id":"NOR40215437","since":"2020-01-01","amended_by":"BGBl. II Nr. 173/2019"} -->
 
 **Zusätzliche Nachweispflichten für Sammel- und Verwertungssysteme**
 § 18. (1) Der Betreiber eines Sammel- und Verwertungssystems hat unbeschadet der vertraglich übernommenen Nachweispflichten zum Nachweis der ordnungsgemäßen Geschäftstätigkeit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jedenfalls jährlich bis zum 10. April des darauf folgenden Jahres zu übermitteln:
-- 1. eine Aufstellung der Teilnehmenden, insbesondere der Hersteller und allenfalls deren Bevollmächtigten unter Angabe der GLN, und die Masse der im vorangegangenen Kalenderjahr in Verkehr gesetzten oder zum Eigengebrauch importierten Elektro- und Elektronikgeräte, hinsichtlich der eine Teilnahme an diesem System erfolgt ist, getrennt nach den Sammel- und Behandlungskategorien, diese gegliedert nach Geräten für private Haushalte und Geräten für gewerbliche Zwecke, und
+- 1. eine Aufstellung der Teilnehmenden, insbesondere der Hersteller und allenfalls deren Bevollmächtigten unter Angabe der GLN, und die Masse der im vorangegangenen Kalenderjahr in Verkehr gesetzten oder zum Eigengebrauch importierten Elektro- und Elektronikgeräte, hinsichtlich der eine Teilnahme an diesem System erfolgt ist, getrennt nach den Gerätekategorien gemäß Anhang 1a, diese gegliedert nach Geräten für private Haushalte und Geräten für gewerbliche Zwecke, und
 - 2. einen Tätigkeitsbericht.
 Die Aufstellung gemäß Z 1 ist im Wege des Registers zu übermitteln.
 (2) Weiters hat der Betreiber eines Sammel- und Verwertungssystems dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jährlich bis spätestens 10. September jeden Jahres einen Geschäftsbericht (jedenfalls den um den Anhang erweiterten Jahresabschluss) über das vorangegangene Kalenderjahr zu übermitteln.
@@ -417,7 +417,7 @@ diese Vergütung haben die Sammel- und Verwertungssysteme entsprechend ihrer Mas
 (7) Sammel- und Verwertungssysteme können die Meldestrukturen gemäß Abs. 1 bis 3 und 5 für die Erfassung eigener Sammelleistungen verwenden. In diesem Fall hat der beauftragte Übernehmer abweichend zu Abs. 2 und 3 das Sammel- und Verwertungssystem, für das die eigene Sammelleistung erfasst werden soll, anzugeben.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40180449","since":"2016-03-26","amended_by":"BGBl. II Nr. 71/2016"} -->
+<!-- {"label":"§ 21","id":"NOR40215438","since":"2020-01-01","amended_by":"BGBl. II Nr. 173/2019"} -->
 
 **Registrierung der Verpflichteten**
 § 21. (1) Hersteller, welche die Verpflichtung zur Rücknahme gemäß § 7 Abs. 2 oder 3 Z 2 oder § 10 erfüllen, haben folgende Daten elektronisch im Register gemäß § 22 Abs. 1 AWG 2002 zu registrieren:
@@ -426,17 +426,18 @@ diese Vergütung haben die Sammel- und Verwertungssysteme entsprechend ihrer Mas
 - 2a. Steuernummer,
 - 3. Branchencode gemäß § 2 Abs. 8 Z 6 AWG 2002,
 - 4. Kontaktadressen, einschließlich vorhandener E-Mail-Adressen, und Kontaktpersonen,
-- 5. die in Verkehr gesetzten Elektro- und Elektronikgeräte unter Angabe der Sammel- und Behandlungskategorie,
-- 5a. Markennamen der erstmals in Verkehr gesetzten Elektro- und Elektronikgeräte,
+- 4a. Internetseite des Herstellers, sofern vorhanden,
+- 5. die in Verkehr gesetzten Elektro- und Elektronikgeräte unter Angabe der Gerätekategorie gemäß Anhang 1a,
+(Anm.: Z 5a aufgehoben durch Z 5, BGBl. II Nr. 173/2019)
 - 6. Angabe, ob Elektro- und Elektronikgeräte für private Haushalte oder für gewerbliche Zwecke in Verkehr gesetzt werden,
 - 7. für Elektro- und Elektronikgeräte für private Haushalte die Sammelstellen gemäß § 3 Z 13 lit. b durch Angabe der GLN,
 - 8. Angabe des jeweiligen Sammel- und Verwertungssystems sowie
-- 9. für Elektro- und Elektronikgeräte für private Haushalte Angabe, ob im Rahmen des Fernabsatzes (im Sinne des § 5a KSchG) Geräte vertrieben werden.
+- 9. Angabe, ob im Rahmen des Fernabsatzes Geräte in andere Mitgliedstaaten der Europäischen Union vertrieben werden, unter Angabe des jeweiligen Mitgliedstaates und des Namen des Bevollmächtigten im jeweiligen Mitgliedstaat.
 Hersteller haben die Daten gemäß Z 1 bis 9 innerhalb eines Monats nach Aufnahme der Tätigkeit an das Register zu übermitteln. Änderungen der Daten gemäß Z 1 bis 9 sind innerhalb eines Monats an das Register zu übermitteln. Stellt ein Hersteller seine Tätigkeit ein, hat er dies im Wege des Registers mitzuteilen.
 (2) Sammel- und Verwertungssysteme haben auf Verlangen ihrer Teilnehmer die Registrierungsdaten gemäß Abs. 1 Z 1 bis 6 und 8 und –
 sofern der Hersteller lediglich an einem Sammel- und Verwertungssystem teilnimmt – die Registrierungsdaten gemäß Abs. 1 Z 9 an das Register weiterzuleiten.
 (3) Hersteller, welche die Verpflichtung zur Rücknahme individuell gemäß § 7 Abs. 3 Z 1 erfüllen, haben innerhalb von einem Monat nach Kennzeichnung als individueller Rücknehmer folgende Daten an das Register zu übermitteln:
-- 1. die in Verkehr gesetzten Elektro- und Elektronikgeräte unter Angabe der Sammel- und Behandlungskategorie,
+- 1. die in Verkehr gesetzten Elektro- und Elektronikgeräte unter Angabe der Gerätekategorien gemäß Anhang 1a,
 - 1a. Markennamen der in Verkehr gesetzten Elektro- und Elektronikgeräte und Steuernummer,
 - 2. Angabe, ob Elektro- und Elektronikgeräte für private Haushalte oder für gewerbliche Zwecke in Verkehr gesetzt werden,
 - 3. Art der Sicherstellung unter Angabe der Versicherungsgesellschaft oder des Bankinstitutes und des begünstigten Sammel- und Verwertungsystems,
@@ -503,14 +504,14 @@ Für die Registrierung als Bevollmächtigter müssen folgende Voraussetzungen er
 im Register gemäß § 22 Abs. 1 AWG 2002 zu veröffentlichen und quartalsweise zu aktualisieren.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40164258","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
+<!-- {"label":"§ 23","id":"NOR40215439","since":"2020-01-01","amended_by":"BGBl. II Nr. 173/2019"} -->
 
 **Meldungen der in Verkehr gesetzten Elektro- und Elektronikgeräte**
-§ 23. (1) Hersteller von Elektro- und Elektronikgeräten für private Haushalte haben die jeweils im Kalenderquartal in Österreich in Verkehr gesetzten Massen an Elektro- und Elektronikgeräten bis spätestens sieben Wochen nach Ablauf des zu meldenden Quartals elektronisch im Wege des Registers an die Koordinierungsstelle zu melden. Die Meldung hat die Massen an Elektro- und Elektronikgeräten getrennt nach Sammel- und Behandlungskategorien, und die Angabe des Kalenderquartals zu umfassen. Sofern in einem Kalenderquartal keine Elektro- und Elektronikgeräte in Verkehr gesetzt werden, ist eine Leermeldung abzugeben.
+§ 23. (1) Hersteller von Elektro- und Elektronikgeräten für private Haushalte haben die jeweils im Kalenderquartal in Österreich in Verkehr gesetzten Massen an Elektro- und Elektronikgeräten bis spätestens sieben Wochen nach Ablauf des zu meldenden Quartals elektronisch im Wege des Registers an die Koordinierungsstelle zu melden. Die Meldung hat die Massen an Elektro- und Elektronikgeräten getrennt nach Gerätekategorien gemäß Anhang 1a, und die Angabe des Kalenderquartals zu umfassen. Sofern in einem Kalenderquartal keine Elektro- und Elektronikgeräte in Verkehr gesetzt werden, ist eine Leermeldung abzugeben.
 (1a) Der Meldepflicht gemäß Abs. 1 ist auch entsprochen, wenn die Daten im Zuge der Meldung eines Sammel- und Verwertungssystems gemäß Abs. 3 gesamthaft elektronisch im Wege des Registers an die Koordinierungsstelle übermittelt wurden.
 (Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 193/2014)
-(3) Sammel- und Verwertungssysteme haben für jedes Kalenderquartal jeweils eine Gesamtsumme der von ihren Teilnehmern in Österreich in Verkehr gesetzten oder zum Eigengebrauch importierten Massen an Elektro- und Elektronikgeräten getrennt nach den Sammel- und Behandlungskategorien bis spätestens sieben Wochen nach Ablauf des zu meldenden Quartals elektronisch im Wege des Registers an die Koordinierungsstelle zu melden.
-(4) Hersteller von Elektro- und Elektronikgeräten für gewerbliche Zwecke haben die jeweils im Kalenderjahr in Österreich in Verkehr gesetzten Massen an Elektro- und Elektronikgeräten bis zum 10. April jedes Kalenderjahres für das vorangegangene Kalenderjahr der Koordinierungsstelle im Wege des Registers zu melden. Die Meldung hat die Massen an Elektro- und Elektronikgeräten getrennt nach Sammel- und Behandlungskategorien zu umfassen. Sofern in einem Kalenderjahr keine Elektro- und Elektronikgeräte in Verkehr gesetzt werden, ist eine Leermeldung abzugeben.
+(3) Sammel- und Verwertungssysteme haben für jedes Kalenderquartal jeweils eine Gesamtsumme der von ihren Teilnehmern in Österreich in Verkehr gesetzten oder zum Eigengebrauch importierten Massen an Elektro- und Elektronikgeräten getrennt nach den Gerätekategorien gemäß Anhang 1a bis spätestens sieben Wochen nach Ablauf des zu meldenden Quartals elektronisch im Wege des Registers an die Koordinierungsstelle zu melden.
+(4) Hersteller von Elektro- und Elektronikgeräten für gewerbliche Zwecke haben die jeweils im Kalenderjahr in Österreich in Verkehr gesetzten Massen an Elektro- und Elektronikgeräten bis zum 10. April jedes Kalenderjahres für das vorangegangene Kalenderjahr der Koordinierungsstelle im Wege des Registers zu melden. Die Meldung hat die Massen an Elektro- und Elektronikgeräten getrennt nach Gerätekategorien gemäß Anhang 1a zu umfassen. Sofern in einem Kalenderjahr keine Elektro- und Elektronikgeräte in Verkehr gesetzt werden, ist eine Leermeldung abzugeben.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40164259","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
