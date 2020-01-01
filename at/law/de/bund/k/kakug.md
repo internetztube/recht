@@ -943,38 +943,6 @@ Diese Dokumentation muss jedenfalls auch statistische Auswertungen ermöglichen.
 (2) Natürliche Heilvorkommen sind ortsgebundene natürliche Vorkommen, die auf Grund besonderer Eigenschaften und ohne Veränderung ihrer natürlichen Zusammensetzung eine wissenschaftlich anerkannte Heilwirkung ausüben oder erwarten lassen.
 (3) Neben den in Abs. 1 genannten Behandlungsarten ist in Kuranstalten auch die Anwendung solcher Zusatztherapien zulässig, die zur Ergänzung der Kurbehandlung nach ärztlicher Anordnung angewendet werden und bei denen nach dem Stand der medizinischen Wissenschaft davon auszugehen ist, dass die ärztliche Aufsicht über den Betrieb ausreicht, um schädliche Wirkungen auf das Leben oder die Gesundheit der behandelten Personen auszuschließen. Die Behandlung im Rahmen von Zusatztherapien hat nach den Grundsätzen und anerkannten Methoden der medizinischen Wissenschaft zu erfolgen.
 
-## § 42b
-<!-- {"label":"§ 42b","id":"NOR40029742","since":"2002-04-20"} -->
-
-**Kuranstalten**
-§ 42b. (1) Der Betrieb einer Kuranstalt bedarf einer Bewilligung der Bezirksverwaltungsbehörde.
-(2) Eine Betriebsbewilligung darf nur erteilt werden, wenn insbesondere
-- 1. das Eigentumsrecht oder sonstige Nutzungsrechte des Bewerbers an der für eine Kuranstalt in Aussicht genommenen Betriebsanlage nachgewiesen sind,
-- 2. die für den unmittelbaren Betrieb der Kuranstalt erforderlichen medizinischen Apparate und technischen Einrichtungen vorhanden sind und die Betriebsanlage sowie alle medizinischen Apparate und technischen Einrichtungen den Sicherheitsvorschriften entsprechen,
-- 3. die Aufsicht über den Betrieb durch einen Arzt, der in Österreich zur selbständigen Ausübung des ärztlichen Berufes berechtigt ist und Kenntnisse auf dem Gebiet der Balneologie und Kurortemedizin besitzt, gewährleistet ist, und auch die sonstige personelle Ausstattung gesichert ist,
-- 4. gegen den Bewerber keine Bedenken bestehen,
-- 5. allenfalls angebotene Zusatztherapien den Voraussetzungen des § 42a Abs. 3 entsprechen und
-- 6. gegen die für den inneren Betrieb der Kuranstalt vorgesehenen Anstaltsordnung keine Bedenken bestehen.
-(3) Wesentliche räumliche Änderungen der Kuranstalt sowie wesentliche Änderungen im Leistungsangebot, insbesondere Zusatztherapien, bedürfen der Bewilligung der Bezirksverwaltungsbehörde.
-(4) Durch die Landesgesetzgebung sind Vorschriften über die Sperre von Kuranstalten, die entgegen den Bestimmungen des Abs. 2 und 3 betrieben werden, sowie Bestimmungen über die Verpachtung oder den Übergang auf einen anderen Rechtsträger zu erlassen.
-
-## § 42c
-<!-- {"label":"§ 42c","id":"NOR40029743","since":"2002-04-20"} -->
-
-**Kuranstaltsordnung**
-§ 42c. (1) Der innere Betrieb einer Kuranstalt ist durch eine Kuranstaltsordnung zu regeln. Diese hat insbesondere folgende Bereiche zu regeln:
-- 1. Die Aufgaben und Einrichtungen der Kuranstalt,
-- 2. die Grundzüge ihrer Verwaltung und ihrer Betriebsform,
-- 3. die Dienstobliegenheiten der in der Kuranstalt beschäftigten Personen,
-- 4. die dem aufsichtführenden Arzt zukommenden Aufgaben wie Erstellung des Kurplans und die damit zusammenhängenden Anfangs-, Zwischen- und Enduntersuchungen,
-- 5. eine Aufstellung der sich aus dem ortsgebundenen Heilvorkommen oder dessen Produkten ergebenden Behandlungsarten und den angebotenen Zusatztherapien,
-- 6. Maßnahmen der Qualitätssicherung,
-- 7. die zum Schutz der Nichtraucher getroffenen Maßnahmen,
-- 8. das in der Kuranstalt zu beobachtende Verhalten und
-- 9. Informations- und Beschwerdemöglichkeiten.
-(2) Die Kuranstaltsordnung und jede wesentliche Änderung derselben ist der Bezirksverwaltungsbehörde anzuzeigen. Entspricht diese nicht dem Abs. 1, so hat die Bezirksverwaltungsbehörde deren Genehmigung zu versagen.
-(3) Die Kuranstaltsordnung ist in der Kuranstalt so aufzulegen, dass sie für jedermann zugänglich ist.
-
 ## § 42d
 <!-- {"label":"§ 42d","id":"NOR40179643","since":"2016-02-24","amended_by":"BGBl. I Nr. 3/2016"} -->
 
@@ -1300,11 +1268,6 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 § 63. (1) Rechte zur Führung öffentlicher Krankenanstalten sowie Bewilligungen und Genehmigungen, die den Rechtsträgern von Krankenanstalten auf Grund bisher geltender Vorschriften verliehen oder erteilt worden sind, werden durch die Bestimmungen dieses Bundesgesetzes nicht berührt.
 (2) Sind private Krankenanstalten bisher auf Grund ihrer Satzung gemeinnützig betrieben worden und erfüllen sie die Voraussetzungen des § 16 Abs. 1 lit. a bis f, sind sie auch weiterhin als gemeinnützige Krankenanstalten im Sinne des § 16 zu betrachten.
 (3) Durch die Bestimmungen dieses Bundesgesetzes werden die Vorschriften des Allgemeinen Sozialversicherungsgesetzes (ASVG.), insbesondere die §§ 23 bis einschließlich 25, 31, 144 bis einschließlich 149, 189, 301, 338, 339 und 534, soweit in diesen das Krankenanstaltenwesen regelnde Vorschriften enthalten sind, nicht berührt.
-
-## § 63a
-<!-- {"label":"§ 63a","id":"NOR40029748","since":"2002-04-20"} -->
-
-§ 63a. (Grundsatzbestimmung) Bewilligungen und Genehmigungen, die den Rechtsträgern von Kuranstalten auf Grund der in Ausführung des Bundesgesetzes über natürliche Heilvorkommen und Kurorte erlassenen landesgesetzlichen Regelungen erteilt worden sind, bleiben bestehen.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40060903","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
