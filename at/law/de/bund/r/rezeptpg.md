@@ -88,7 +88,7 @@ language_status: "official"
 (6) Der Apotheker ist berechtigt, in besonderen Notfällen Arzneimittel auch ohne Vorliegen eines Rezeptes abzugeben; jedoch nur in der kleinsten im Handel erhältlichen Packung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40153254","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40215325","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 5. (1) Beim Bundesministerium für Gesundheit und Umweltschutz ist als beratendes Organ in Fragen der Abgabebeschränkung von Arzneimitteln eine Kommission (Rezeptpflichtkommission) einzurichten.
 (2) Der Rezeptpflichtkommission haben als Mitglieder anzugehören:
@@ -96,7 +96,7 @@ language_status: "official"
 - 2. ein Vertreter der Österreichischen Apothekerkammer;
 - 3. ein Vertreter der Österreichischen Ärztekammer;
 - 4. ein Vertreter der Bundeskammer der Tierärzte Österreichs;
-- 5. ein Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger;
+- 5. ein Vertreter des Dachverbandes der Sozialversicherungsträger;
 - 6. ein fachkundiger Vertreter der Österreichischen Agentur für Gesundheit und Ernährungssicherheit;
 - 7. ein Experte der Hersteller pharmazeutischer Produkte.
 (3) Für jedes Mitglied ist ein Stellvertreter zu bestellen.
