@@ -22,7 +22,7 @@ language_status: "official"
 (4) Entgeltgrenze ist die monatliche Geringfügigkeitsgrenze gemäß § 5 Abs. 2 Z 2 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955. Die Entgeltgrenze gilt für sämtliche Entgelte eines Arbeitnehmers aus Arbeitsverhältnissen im Sinne des Abs. 1 mit einem bestimmten Arbeitgeber in einem Kalendermonat. Urlaubsersatzleistungen und aliquote Sonderzahlungen sind für die Entgeltgrenze nicht zu berücksichtigen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40064823","since":"2006-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40210865","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verpflichtungen des Arbeitgebers**
 § 2. (1) Der Arbeitgeber hat sich vor Abschluss des Arbeitsverhältnisses, jedenfalls aber vor Aufnahme der Beschäftigung des Arbeitnehmers, von der Arbeitsberechtigung des Arbeitnehmers zu überzeugen.
@@ -30,20 +30,20 @@ language_status: "official"
 (3) Der Arbeitgeber hat dafür Sorge zu tragen, dass die Vorschriften des Hausgehilfen- und Hausangestelltengesetzes, BGBl. Nr. 235/1962, und des jeweils anzuwendenden Mindestlohntarifs eingehalten werden. Das Entgelt hat neben dem entsprechend der jeweiligen Arbeitszeit gebührenden Stundenlohn auch eine Abgeltung für nicht verbrauchten Urlaub nach § 10 Urlaubsgesetz, BGBl. Nr. 390/1976, und die aliquoten Sonderzahlungen zu enthalten.
 (4) Der Arbeitgeber hat auf dem Dienstleistungsscheck seinen Namen und die aus seiner ecard ersichtliche Sozialversicherungsnummer, den Namen des Arbeitnehmers und die aus der ecard des Arbeitnehmers ersichtliche Sozialversicherungsnummer des Arbeitnehmers sowie den Beschäftigungstag einzusetzen.
 (5) Bei erstmaliger Entlohnung eines bestimmten Arbeitnehmers mit Dienstleistungsscheck und im Falle von Änderungen hat der Arbeitgeber dem Arbeitnehmer ein Beiblatt zu übergeben und zu bestätigen, dass seine Angaben auf den von ihm übergebenen Dienstleistungsschecks richtig sind.
-(6) Verfügt der Arbeitgeber noch nicht über eine ecard, so hat er auf dem Beiblatt die zur Vergabe einer ecard durch den Hauptverband der österreichischen Sozialversicherungsträger erforderlichen Daten, insbesondere sein Geburtsdatum und seine Anschrift, anzugeben.
+(6) Verfügt der Arbeitgeber noch nicht über eine ecard, so hat er auf dem Beiblatt die zur Vergabe einer ecard durch den Dachverband der Sozialversicherungsträger (Dachverband) erforderlichen Daten, insbesondere sein Geburtsdatum und seine Anschrift, anzugeben.
 (7) Mit der Übergabe von Dienstleistungsschecks in Höhe des nach Abs. 3 geschuldeten Entgelts sowie eines allenfalls erforderlichen Beiblattes an den Arbeitnehmer sind sämtliche Entgeltverpflichtungen und sozialversicherungsrechtlichen Verpflichtungen des Arbeitgebers auf Grund von Arbeitsverhältnissen im Sinne des § 1 Abs. 1 erfüllt. Darüber hinausgehende Ansprüche und Verpflichtungen, die sich aus der Nichteinhaltung oder Nichterfüllung der Rahmenbedingungen für Arbeitsverhältnisse gemäß § 1 ergeben, bleiben unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40064824","since":"2006-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40210866","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verpflichtungen des Arbeitnehmers**
 § 3. (1) Der Arbeitnehmer hat dem Arbeitgeber vor Abschluss des Arbeitsverhältnisses, jedenfalls aber vor Aufnahme der Beschäftigung, seine ecard vorzulegen und seine Arbeitsberechtigung nachzuweisen.
-(2) Der Arbeitnehmer hat die in einem Kalendermonat erhaltenen Dienstleistungsschecks spätestens bis zum Ablauf des nächsten Kalendermonates der nach seinem Wohnort zuständigen Gebietskrankenkasse zu übermitteln.
+(2) Der Arbeitnehmer hat die in einem Kalendermonat erhaltenen Dienstleistungsschecks spätestens bis zum Ablauf des nächsten Kalendermonates der Österreichischen Gesundheitskasse zu übermitteln.
 (3) Bei erstmaliger Vorlage und im Falle von Änderungen hat der Arbeitnehmer ein Beiblatt zu übermitteln. Der Arbeitnehmer hat auf dem Beiblatt die zur Bearbeitung erforderlichen Daten, insbesondere seinen Namen, seine Anschrift, seine Staatsangehörigkeit und einen Hinweis, auf welchem Weg eine rasche Kontaktaufnahme möglich ist (e-mail-Adresse, Faxnummer, Telefonnummer), anzugeben und zu bestätigen, dass die ihn betreffenden Angaben auf dem Beiblatt und auf den von ihm vorgelegten Dienstleistungsschecks richtig sind. Zur Erleichterung der Auszahlung des Entgelts hat der Arbeitnehmer nach Möglichkeit auch ein Girokonto bei einer Kreditunternehmung anzugeben.
-(4) Verfügt der Arbeitnehmer noch nicht über eine ecard, so hat er auf dem Beiblatt auch weitere zur Vergabe einer ecard durch den Hauptverband der österreichischen Sozialversicherungsträger erforderliche Daten, insbesondere sein Geburtsdatum, anzugeben.
+(4) Verfügt der Arbeitnehmer noch nicht über eine ecard, so hat er auf dem Beiblatt auch weitere zur Vergabe einer ecard durch den Dachverband erforderliche Daten, insbesondere sein Geburtsdatum, anzugeben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40161706","since":"2014-07-01","amended_by":"BGBl. I Nr. 30/2014"} -->
+<!-- {"label":"§ 4","id":"NOR40210867","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Dienstleistungsscheck**
 § 4. (1) Der Dienstleistungsscheck hat insbesondere folgende Merkmale zu enthalten:
@@ -55,11 +55,11 @@ language_status: "official"
 (2) Der Wert des Dienstleistungsschecks entspricht dem Entgelt (§ 49 ASVG).
 (3) Der Preis des Dienstleistungsschecks besteht aus dem Entgelt, dem Unfallversicherungsbeitrag und dem Verwaltungskostenanteil. Der Unfallversicherungsbeitrag und der Verwaltungskostenanteil betragen zusammen 2 vH des Entgelts, wobei der Verwaltungskostenanteil in jener Höhe zu leisten ist, welche der Differenz zwischen dem Prozentsatz des Unfallversicherungsbeitrages und 2 vH entspricht. Der Verwaltungskostenanteil ist vom Dienstgeber zu tragen.
 (4) Der Dienstleistungsscheck kann nur eingelöst werden, wenn die erforderlichen Angaben auf dem Dienstleistungsscheck oder auf einem Beiblatt vorliegen.
-(5) Die zuständige Gebietskrankenkasse hat dem Arbeitnehmer das Entgelt jeweils auf ein Girokonto des Arbeitnehmers bei einer Kreditunternehmung auszuzahlen. Ist die Überweisung auf ein Konto nicht möglich, so hat die Auszahlung der Leistungen jeweils durch Postanweisung zu erfolgen.
+(5) Die Österreichische Gesundheitskasse hat dem Arbeitnehmer das Entgelt jeweils auf ein Girokonto des Arbeitnehmers bei einer Kreditunternehmung auszuzahlen. Ist die Überweisung auf ein Konto nicht möglich, so hat die Auszahlung der Leistungen jeweils durch Postanweisung zu erfolgen.
 (6) Der Dienstleistungsscheck ist auch gültig, wenn der Arbeitnehmer nicht arbeitsberechtigt im Sinne des § 1 Abs. 2 ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40210868","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40210884","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zuständigkeit**
 § 5. (1) Für die Schaffung und Aufrechterhaltung der organisatorischen Voraussetzungen für den Einsatz und die Einlösung von Dienstleistungsschecks sind die Gebietskrankenkassen sowie der gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmte Versicherungsträger zuständig.
@@ -67,22 +67,22 @@ language_status: "official"
 (3) Die örtliche Zuständigkeit einer Gebietskrankenkasse für Dienstleistungsschecks, die Arbeitnehmer von Arbeitgebern zur Entlohnung auf Grund von Arbeitsverhältnissen gemäß § 1 Abs. 1 erhalten haben, richtet sich nach dem Wohnsitz des Arbeitnehmers.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40069465","since":"2006-01-01","amended_by":"BGBl. I Nr. 114/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40210869","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Deckung des Aufwandes**
-§ 6. (1) Für die Erfassung der für die Vollziehung dieses Bundesgesetzes erforderlichen Aufwendungen im übertragenen Wirkungsbereich sind eigene Rechnungskreise einzurichten, die eine Zuordnung dieses Aufwandes der Gebietskrankenkassen sowie des gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmten Versicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit eindeutig ermöglichen.
-(2) Die der Erfüllung der Aufgaben dieses Bundesgesetzes im übertragenen Wirkungsbereich und der Übermittlung der Lohnzettel gemäß § 69 Abs. 7 EStG dienenden (anteiligen) laufenden Personal- und Sachaufwendungen der Gebietskrankenkassen sowie des gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmten Versicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger sind unter Bedachtnahme auf die Ergebnisse der Kostenrechnung zu ermitteln und, soweit diese durch den Verwaltungskostenanteil (§ 4 Abs. 3) nicht gedeckt sind, vom Bund aus der Gebarung Arbeitsmarktpolitik zu ersetzen. Diese Aufwendungen sind jeweils monatlich in Höhe der zu erwartenden anteiligen Aufwendungen zu bevorschussen und nach Vorliegen der endgültigen Abrechnungen auszugleichen.
+§ 6. (1) Für die Erfassung der für die Vollziehung dieses Bundesgesetzes erforderlichen Aufwendungen im übertragenen Wirkungsbereich sind eigene Rechnungskreise einzurichten, die eine Zuordnung dieses Aufwandes der Österreichischen Gesundheitskasse sowie des gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmten Versicherungsträgers und des Dachverbandes unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit eindeutig ermöglichen.
+(2) Die der Erfüllung der Aufgaben dieses Bundesgesetzes im übertragenen Wirkungsbereich und der Übermittlung der Lohnzettel gemäß § 69 Abs. 7 EStG dienenden (anteiligen) laufenden Personal- und Sachaufwendungen der Österreichischen Gesundheitskasse sowie des gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmten Versicherungsträgers und des Dachverbandes sind unter Bedachtnahme auf die Ergebnisse der Kostenrechnung zu ermitteln und, soweit diese durch den Verwaltungskostenanteil (§ 4 Abs. 3) nicht gedeckt sind, vom Bund aus der Gebarung Arbeitsmarktpolitik zu ersetzen. Diese Aufwendungen sind jeweils monatlich in Höhe der zu erwartenden anteiligen Aufwendungen zu bevorschussen und nach Vorliegen der endgültigen Abrechnungen auszugleichen.
 (3) Die zur Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes, auch im Falle von Gesetzesänderungen, erforderlichen einmaligen Aufwendungen sind in der nachgewiesenen Höhe vom Bund aus der Gebarung Arbeitsmarktpolitik zu ersetzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40069466","since":"2006-01-01","amended_by":"BGBl. I Nr. 114/2005"} -->
+<!-- {"label":"§ 7","id":"NOR40210870","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Organisation**
-§ 7. (1) Die Gebietskrankenkassen haben den Einsatz und den Umgang mit Dienstleistungsschecks unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie der Gewährleistung eines bundesweit einheitlichen flächendeckenden Angebotes der Dienstleistungsschecks zu organisieren.
-(2) Die Trägerkonferenz im Hauptverband der österreichischen Sozialversicherungsträger hat einen Versicherungsträger als Kompetenzzentrum zu bestimmen, der zur Vollziehung der Aufgaben nach Abs. 1 sowie zur finanziellen Abwicklung und Koordinierung der Gebietskrankenkassen in Angelegenheiten nach diesem Bundesgesetz zuständig ist.
+§ 7. (1) Der Einsatz und der Umgang mit Dienstleistungsschecks ist unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie der Gewährleistung eines bundesweit einheitlichen flächendeckenden Angebotes des Dienstleistungsschecks zu organisieren.
+(2) Zur Vollziehung der Aufgaben nach Abs. 1, zur Koordinierung mit der österreichischen Gesundheitskasse und zur finanziellen Abwicklung der Angelegenheiten nach diesem Bundesgesetz ist die Versicherungsanstalt für öffentlich Bedienstete, Eisenbahnen und Bergbau als Kompetenzzentrum zuständig.
 (3) Das Kompetenzzentrum kann Dienstleister, insbesondere für die Herstellung und den Vertrieb von Dienstleistungsschecks, heranziehen.
 (4) Das Kompetenzzentrum hat darauf zu achten, dass der Dienstleistungsscheck Sicherheitsmerkmale aufweist, die eine Aufdeckung gefälschter Dienstleistungsschecks ermöglichen.
-(5) Der Hauptverband der österreichischen Sozialversicherungsträger hat die technischen Vorkehrungen zur automationsunterstützten Verarbeitung der Daten auf den Dienstleistungsschecks und den Beiblättern sicher zu stellen.
+(5) Der Dachverband hat die technischen Vorkehrungen zur automationsunterstützten Verarbeitung der Daten auf den Dienstleistungsschecks und den Beiblättern sicher zu stellen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40064829","since":"2006-01-01"} -->
@@ -123,10 +123,10 @@ language_status: "official"
 § 13. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sich diese auf Frauen und Männer in gleicher Weise.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40064835","since":"2006-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40210871","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Vollziehung**
-§ 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft und Arbeit betraut.
+§ 14. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40064836","since":"2006-01-01"} -->
