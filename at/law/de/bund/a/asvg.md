@@ -23,7 +23,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die Allgemeine Sozialversicherung im Inland beschäftigter Personen einschließlich der den Dienstnehmern nach Maßgabe dieses Bundesgesetzes gleichgestellten selbständig Erwerbstätigen und die Krankenversicherung der Rentner aus der Allgemeinen Sozialversicherung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12113220","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"§ 2","id":"NOR40211009","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Umfang der Allgemeinen Sozialversicherung.**
 § 2. (1) Die Allgemeine Sozialversicherung umfaßt die Krankenversicherung, die Unfallversicherung und die Pensionsversicherung mit Ausnahme der im Abs. 2 bezeichneten Sonderversicherungen. Die Pensionsversicherung gliedert sich in folgende Zweige: Pensionsversicherung der Arbeiter, Pensionsversicherung der Angestellten, knappschaftliche Pensionsversicherung.
@@ -51,7 +51,7 @@ language_status: "official"
 (2) Auf Personen, die nach dem 31. Dezember 1954 geboren sind und bis zum Ablauf des 31. Dezember 2004 mindestens einen Versicherungsmonat nach diesem oder einem anderen Bundesgesetz erworben haben, sind die Bestimmungen des Vierten und Zehnten Teiles nur so weit anzuwenden, als das APG nichts anderes bestimmt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40178739","since":"2017-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40211010","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Beschäftigung im Inland.**
 § 3. (1) Als im Inland beschäftigt gelten unselbständig Erwerbstätige, deren Beschäftigungsort (§ 30 Abs. 2) im Inland gelegen ist, selbständig Erwerbstätige, wenn der Sitz ihres Betriebes im Inland gelegen ist.
@@ -130,7 +130,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40213165","since":"2019-07-01","amended_by":"BGBl. I Nr. 20/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40264319","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -179,7 +179,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 446,81 €)
 § 6. Die Gleichwertigkeit der Anwartschaft auf Ruhe- und Versorgungsgenüsse mit den Leistungen der Pensions- oder Unfallversicherung im Sinne des § 5 Abs. 1 Z. 3 ist als gegeben anzunehmen, wenn die Anwartschaft auf bundesgesetzlicher oder einer der bundesgesetzlichen Regelung gleichartigen landesgesetzlichen Regelung beruht. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind. Die Gleichwertigkeit ist jedenfalls nicht gegeben, wenn auf die vom Dienstgeber zugesicherten Ruhe- und Versorgungsgenüsse nach den hiefür maßgebenden dienstrechtlichen Bestimmungen Leistungen aus der Pensions- beziehungsweise Unfallversicherung anzurechnen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40216113","since":"2019-07-01","amended_by":"BGBl. I Nr. 65/2019"} -->
+<!-- {"label":"§ 7","id":"NOR40264323","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Teilversicherung von im § 4 genannten Personen.**
 § 7. Nur in den nachstehend angeführten Versicherungen sind von den im § 4 genannten Personen auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -212,7 +212,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 446,81 €)
   - e) die ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40190871","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40264326","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Sonstige Teilversicherung.**
 § 8. (1) Nur in den nachstehend angeführten Versicherungen sind überdies auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -279,7 +279,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 (6) Schüler an berufsbildenden Schulen sind nur dann gemäß Abs. 1 Z. 3 lit. h pflichtversichert, wenn sie nicht bereits auf Grund eines Lehr- oder Ausbildungsverhältnisses (§ 4 Abs. 1 Z. 2 oder 4) bzw. gemäß Abs. 1 Z. 3 lit. c oder gemäß § 4 Abs. 1 Z. 8 dieses Bundesgesetzes bzw. gemäß § 3 Abs. 1 Z. 2 des Bauern-Sozialversicherungsgesetzes pflichtversichert sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12093444","since":"1956-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40211014","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Einbeziehung in die Krankenversicherung im Verordnungsweg.**
 § 9. Das Bundesministerium für soziale Verwaltung kann nach Anhörung der in Betracht kommenden Interessenvertretungen und des Hauptverbandes (§ 31) Gruppen von Personen, die keinem Erwerbe nachgehen oder als Grenzgänger in einem benachbarten Staat unselbständig erwerbstätig sind und einer gesetzlichen Pflichtversicherung für den Fall der Krankheit nicht unterliegen, aber eines Versicherungsschutzes bedürfen, durch Verordnung in die Krankenversicherung nach diesem Bundesgesetz einbeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
@@ -317,7 +317,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweiligen grammatikalischen Form Bezug genommen wird, tritt mit Wirkung vom 1. Mai 2022 an dessen Stelle der Begriff „fachkundiger Laienrichter“ in der jeweiligen grammatikalisch richtigen Form (vgl. § 123 Abs. 2 Z 3 JN).)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40182317","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 11","id":"NOR40211015","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Ende der Pflichtversicherung.**
 § 11. (1) Die Pflichtversicherung der im § 10 Abs. 1 bezeichneten Personen erlischt, soweit in den Abs. 2 bis 6 nichts anderes bestimmt wird, mit dem Ende des Beschäftigungs-, Lehr- oder Ausbildungsverhältnisses. Fällt jedoch der Zeitpunkt, an dem der Anspruch auf Entgelt endet, nicht mit dem Zeitpunkt des Endes des Beschäftigungsverhältnisses zusammen, so erlischt die Pflichtversicherung mit dem Ende des Entgeltanspruches.
@@ -337,7 +337,7 @@ Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweili
 - 2. wenn sie nicht glaubhaft machen können, dass sie tatsächlich Arbeitsleistungen verrichtet haben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40182318","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 12","id":"NOR40211016","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 12. (1) Die Pflichtversicherung der in § 10 Abs. 2 bezeichneten Personen erlischt mit dem Letzten des Kalendermonats, in dem die die Pflichtversicherung begründende Tätigkeit aufgegeben wird, bei den nach § 2 Abs. 1 Z 4 GSVG oder nach § 3 Abs. 1 Z 2 GSVG pflichtversicherten Personen mit dem Tag, an dem die Pflichtversicherung in der Kranken- bzw. Pensionsversicherung endet.
 (2) Die Pflichtversicherung der im § 10 Abs. 3 bezeichneten Personen endet mit der Entziehung der amtlichen Bewilligung zur Ausübung der versicherungspflichtigen Tätigkeit, mit der Enthebung als öffentlicher Verwalter bzw. mit dem Ausscheiden des Vorstandsmitgliedes (Geschäftsleiters), Kommissions- oder Beiratsmitgliedes bzw. mit dem Ende der Funktionsausübung eines Versicherungsvertreters.
@@ -361,7 +361,7 @@ Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweili
 § 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen. Zur Pensionsversicherung der Arbeiter gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g und k sowie Z 5 versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40182320","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 14","id":"NOR40211017","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **b) Pensionsversicherung der Angestellten.**
 § 14. (1) Zur Pensionsversicherung der Angestellten gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur knappschaftlichen Pensionsversicherung nach § 15 begründen,
@@ -385,7 +385,7 @@ Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweili
 (5) Zur Pensionsversicherung der Angestellten gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g und k versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren oder bisher nicht in der Pensionsversicherung pflichtversichert waren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40060004","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 15","id":"NOR40211018","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **c) Knappschaftliche Pensionsversicherung.**
 § 15. (1) Zur knappschaftlichen Pensionsversicherung gehören die in der Pensionsversicherung pflichtversicherten Personen, die in knappschaftlichen Betrieben mit wesentlich bergmännischen oder diesen gleichgestellten Arbeiten im Sinne der Anlagen 9 und 10 zu diesem Bundesgesetz beschäftigt sind.
@@ -398,7 +398,7 @@ Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweili
 (5) Zur knappschaftlichen Pensionsversicherung gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40178747","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40211019","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **3. UNTERABSCHNITT.**
 **Freiwillige Versicherung.**
@@ -445,7 +445,7 @@ In den Fällen der Z. 1 und 2 endet die Selbstversicherung frühestens mit dem A
 (5) Die Selbstversicherung endet, außer mit dem Wegfall der Voraussetzungen, mit dem Ende des Kalendermonates, in dem der (die) Versicherte seinen (ihren) Austritt erklärt hat.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40176632","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40211020","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Weiterversicherung in der Pensionsversicherung.**
 § 17. (1) Personen, die
@@ -589,7 +589,7 @@ alle diese Personen jedoch nur, wenn sie ihren Wohnsitz im Inland haben und nich
 (4) Soll sich der Versicherungsschutz auch auf Tätigkeiten gemäß § 176 Abs. 1 Z 7 lit. b erstrecken, so ist dies in einem Antrag an den Unfallversicherungsträger gesondert zu erklären. Der erweiterte Versicherungsschutz beginnt mit jenem Tag, der dem Tag der Antragstellung folgt. Ein Antrag auf Beendigung dieses erweiterten Versicherungsschutzes kann nur mit Wirkung ab dem jeweils nächstfolgenden Kalenderjahr gestellt werden. Abs. 2 ist sinngemäß anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40178748","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 23","id":"NOR40211021","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT III.**
 **Versicherungsträger und ihre Zuständigkeit; Hauptverband der österreichischen Sozialverversicherungsträger.**
@@ -612,7 +612,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (7) Die Träger der Krankenversicherung sind berechtigt, sich davon zu überzeugen, dass die ärztlichen Anordnungen und die Bestimmungen der Krankenordnung vom Versicherten/von der Versicherten eingehalten werden. Die Träger der Krankenversicherung sind weiters berechtigt, den Gesundheitszustand des/der Erkrankten zu prüfen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40049361","since":"2005-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 24","id":"NOR40211022","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Träger der Unfallversicherung.**
 § 24. (1) Träger der Unfallversicherung nach diesem Bundesgesetz sind für das ganze Bundesgebiet im Rahmen ihrer im § 28 bezeichneten sachlichen Zuständigkeit:
@@ -622,7 +622,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Die Träger der Unfallversicherung im Sinne des Abs. 1 führen die Unfallversicherung nach den Vorschriften dieses Bundesgesetzes durch. Insbesondere obliegt es ihnen, für die Unfallheilbehandlung der Versicherten ausreichend Vorsorge zu treffen. Sie sind nach Maßgabe der jeweils hiefür geltenden Vorschriften berechtigt, Unfallkrankenhäuser, Unfallstationen, Sonderkrankenanstalten zur Untersuchung und Behandlung von Berufskrankheiten, Krankenanstalten, die vorwiegend der Rehabilitation dienen, sowie Einrichtungen für berufliche Rehabilitation zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu beteiligen. Der zuständige Unfallversicherungsträger ist überdies berechtigt, arbeitsmedizinische Untersuchungs-, Behandlungs- und Forschungsstellen sowie arbeitsmedizinische Zentren im Sinne des ArbeitnehmerInnenschutzgesetzes – ASchG, BGBl. Nr. 450/1994, zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu beteiligen bzw. solche Einrichtungen zu fördern.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40049362","since":"2005-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 25","id":"NOR40211023","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Träger der Pensionsversicherung.**
 § 25. (1) Träger der Pensionsversicherung nach diesem Bundesgesetz sind für das ganze Bundesgebiet, und zwar
@@ -638,7 +638,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Die Träger der Pensionsversicherung führen die Pensionsversicherung, für die sie zuständig sind, nach den Vorschriften dieses Bundesgesetzes durch. Sie sind nach Maßgabe der jeweils hiefür geltenden Vorschriften berechtigt, Einrichtungen zur Erfüllung der in den §§ 300 bis 307d bezeichneten Aufgaben, ausgenommen Einrichtungen zur Durchführung von Maßnahmen gemäß § 34 Abs. 2 Z 2 und 3 des Arbeitsmarktservicegesetzes zu errichten, zu erwerben und zu betreiben oder sich an Einrichtungen zur Erfüllung der in den §§ 300 bis 307d bezeichneten Aufgaben zu beteiligen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40178749","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 26","id":"NOR40211024","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **2. UNTERABSCHNITT.**
 **Zuständigkeit der Versicherungsträger.**
@@ -670,7 +670,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (4) Für Personen, denen Leistungen der beruflichen Ausbildung gewährt werden (§ 4 Abs. 1 Z. 8), bleibt für die Dauer dieser Ausbildung jener Träger der Krankenversicherung sachlich zuständig, der die der Ausbildung zuletzt vorangegangene Krankenversicherung durchgeführt hat.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12093467","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
+<!-- {"label":"§ 27","id":"NOR40211025","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Land- und forstwirtschaftliche Betriebe.**
 § 27. (1) Land- und forstwirtschaftliche Betriebe sind Betriebe im Sinne der Bestimmungen des Landarbeitsgesetzes 1984, BGBl. Nr. 287, mit Ausnahme der von land- und forstwirtschaftlichen Erwerbs- und Wirtschaftsgenossenschaften betriebenen Sägen, Harzverarbeitungsstätten, Mühlen und Molkereien, sofern diese dauernd mehr als fünf Dienstnehmer beschäftigen.
@@ -679,7 +679,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 2. die Umschulungs-, Nachschulungs- und sonstigen beruflichen Ausbildungslehrgänge der Sozialversicherungsträger sowie der Standes- und Interessenvertretungen, alle diese, soweit sie für die Dienstnehmer und Dienstgeber in der Land- und Forstwirtschaft in Betracht kommen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40178750","since":"2011-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 28","id":"NOR40264333","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Sachliche Zuständigkeit der Träger der Unfallversicherung.**
 § 28. Zur Durchführung der Unfallversicherung sind sachlich zuständig:
@@ -701,7 +701,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
   - c) die Mitglieder der Beiräte (§§ 440 ff) der Versicherungsanstalt für Eisenbahnen und Bergbau.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40049365","since":"2005-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 29","id":"NOR40211027","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Sachliche Zuständigkeit der Träger der Pensionsversicherung.**
 § 29. Zur Durchführung der Pensionsversicherung der Arbeiter und der Pensionsversicherung der Angestellten ist – unbeschadet des § 17 Abs. 3 über die Weiterversicherung und des § 245 über die Leistungszugehörigkeit – sachlich zuständig:
@@ -711,7 +711,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
   - b) für die Bezieher(innen) einer Sonderunterstützung nach § 1 Abs. 1 oder Art. V Abs. 7 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40176633","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 30","id":"NOR40211028","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Örtliche Zuständigkeit der Gebietskrankenkassen**
 § 30. (1) Die örtliche Zuständigkeit der Gebietskrankenkassen richtet sich, soweit in den Abs. 3 bis 5, im § 11 Abs. 2 und im § 16 Abs. 5 nichts anderes bestimmt wird, nach dem Beschäftigungsort des Versicherten, bei selbständig Erwerbstätigen nach dem Standort des Betriebes bzw. in Ermangelung eines solchen nach dem Wohnsitz.
@@ -722,14 +722,14 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 30c
-<!-- {"label":"§ 30c","id":"NOR40250351","since":"2018-05-25","amended_by":"BGBl. I Nr. 217/2022"} -->
+<!-- {"label":"§ 30c","id":"NOR40250350","since":"2020-01-01","amended_by":"BGBl. I Nr. 217/2022"} -->
 
 § 30c. (Anm.: Abs. 1 tritt mit 1.1.2020 in Kraft)
 (1a) Soweit die Forschung nach Abs. 1 Z 11 im Bereich der gesetzlich übertragenen Aufgaben der Versicherungsträger erfolgt, ist sie Aufgabe des jeweiligen Versicherungsträgers.
 (Anm.: Abs. 2 und 3 treten mit 1.1.2020 in Kraft)
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40203988","since":"2018-07-01","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40210885","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -844,7 +844,7 @@ Die aus der Verlautbarung im Internet zusätzlich entstehenden Kosten sind von j
 (Anm.: Abs. 14 bis 16 aufgehoben durch Art. 21 Z 1, BGBl. I Nr. 30/2018)
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40213388","since":"2019-03-22","amended_by":"BGBl. I Nr. 23/2019"} -->
+<!-- {"label":"§ 31a","id":"NOR40213389","since":"2020-01-01","amended_by":"BGBl. I Nr. 23/2019"} -->
 
 **4. Unterabschnitt**
 **Elektronisches Verwaltungssystem und Elektronische Gesundheitsakte**
@@ -885,7 +885,7 @@ beizubringen. Der Hauptverband trägt die Gesamtverantwortung für die Umsetzung
 (12) Nähere Bestimmungen über die Verwaltungsabläufe und die Kostentragung sowie Ausnahmen bezüglich der Pflicht ein Lichtbild beizubringen, wenn und solange dies aus besonders schwerwiegenden insbesondere gesundheitlichen Gründen im Einzelfall nicht zumutbar ist, werden durch Verordnung der Bundesregierung festgelegt. Ebenso können in der Verordnung für einen zwölfjährigen Übergangszeitraum altersbedingte Ausnahmen festgelegt werden. Die für die Umsetzung der Abs. 8 und 9 bis 31. Dezember 2023 erforderlichen Mittel sind dem Hauptverband vom Bundesminister für Finanzen aus dem allgemeinen Bundeshaushalt zusätzlich zur Verfügung zu stellen, wobei der Kostenersatz mit einem Betrag in Höhe von 7,5 Mio. € begrenzt ist. Die Höhe der Abgeltung der bei den Passbehörden sowie den Bürgermeisterinnen und Bürgermeistern nach Abs. 9 Z 2 entstandenen Aufwände ist zwischen dem Hauptverband und diesen Behörden zu regeln. Die bei den Landespolizeidirektionen nach Abs. 9 Z 2 entstandenen Aufwände werden im Jahr 2020 durch eine vom Bundesministerium für Finanzen an das Bundesministerium für Inneres zu leistenden Pauschale in der Höhe von 500 000 € abgegolten. Darüber hinaus werden durch den Dachverband beginnend mit dem Jahr 2020 bis einschließlich dem Jahr 2023 dem Bundesministerium für Inneres dessen Aufwände durch eine Pauschale in der Höhe von jeweils 250 000 € abgegolten.
 
 ## § 31b
-<!-- {"label":"§ 31b","id":"NOR40203992","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 31b","id":"NOR40264335","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Durchführung des ELSY**
 § 31b. (1) Der Hauptverband ist zur Durchführung der in § 31a getroffenen Anordnungen ermächtigt,
@@ -906,7 +906,7 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mit
 (4) Näheres über die Organisation und Technik des ELSY sowie über seine Verwendung ist durch Verordnung des Hauptverbandes nach Maßgabe der technischen Entwicklung und der volkswirtschaftlichen Zweckmäßigkeit von Chipkartensystemen zu regeln. Diese Verordnung bedarf der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Sie ist im Internet zu verlautbaren (§ 31 Abs. 9).
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40182321","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 31c","id":"NOR40211031","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Service-Entgelt**
 § 31c. (1) Eine innerhalb des ELSY zu verwendende Chipkarte (insbesondere die e-card) hat alle Arten von Krankenscheinen (Krankenkassenschecks, Behandlungsscheine, Patientenscheine, Arzthilfescheine) zu ersetzen. Sie ist zu diesem Zweck ab dem Zeitpunkt ihrer Verfügbarkeit bei jeder Inanspruchnahme eines/einer mit der entsprechenden technischen Infrastruktur ausgestatteten Vertragspartners/Vertragspartnerin (§§ 338 ff.) vorzulegen. Die Bundesministerin für Gesundheit und Frauen ist ermächtigt, im Einführungszeitraum regional jeweils den Zeitpunkt festzulegen, ab dem von der Vorlage des Krankenscheines wegen der gesicherten Verfügbarkeit der technischen Infrastruktur der ecard abzusehen ist.
@@ -945,7 +945,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 11,95 €)
 - 4. im Ausmaß des über Abs. 2 hinausgehenden Betrages, wenn es für eine Person für ein Kalenderjahr mehrfach eingehoben wurde.
 
 ## § 31d
-<!-- {"label":"§ 31d","id":"NOR40176635","since":"2015-11-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 31d","id":"NOR40211032","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Elektronische Gesundheitsakte (ELGA)**
 § 31d. (1) Der Hauptverband hat sich an der Einführung und Umsetzung der Elektronischen Gesundheitsakte (ELGA) zu beteiligen.
@@ -956,7 +956,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 11,95 €)
 (4) Zur Sicherstellung der korrekten Ausübung der Widerspruchs- sowie Widerrufsrechte nach § 15 GTelG 2012 sowie der Teilnehmer/innen/rechte nach § 16 GTelG 2012 darf auch die Sozialversicherungsnummer verwendet werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12117670","since":"1999-08-20","amended_by":"BGBl. I Nr. 172/1999"} -->
+<!-- {"label":"§ 32","id":"NOR40211033","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **5. Unterabschnitt**
 **Rechtliche Stellung der Versicherungsträger und des Hauptverbandes.**
@@ -964,7 +964,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 11,95 €)
 (2) Der allgemeine Gerichtsstand der Versicherungsträger und des Hauptverbandes ist das sachlich und örtlich zuständige Gericht ihres Sitzes.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR40174082","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 32a","id":"NOR40211034","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **6. Unterabschnitt**
 **Kontrolle und Controlling in der Sozialversicherung**
@@ -1082,13 +1082,13 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 11,95 €)
 § 37b. Für die Meldungen der in der Zusatzversicherung in der Unfallversicherung gemäß § 22a Versicherten sind die Grundsätze der §§ 33 und 34 mit der Maßgabe entsprechend anzuwenden, daß die Meldungen von dem Rechtsträger, der die Einbeziehung in die Zusatzversicherung beantragt hat, bei der Allgemeinen Unfallversicherungsanstalt zu erstatten sind; das Nähere ist unter Bedachtnahme auf die besonderen Verhältnisse der in Betracht kommenden Versichertengruppen in der Satzung dieses Versicherungsträgers zu regeln.
 
 ## § 37c
-<!-- {"label":"§ 37c","id":"NOR12115391","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 37c","id":"NOR40211035","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Meldung über die Dauer des Präsenz- oder Ausbildungsdienstes**
 § 37c. Das Bundesministerium für Landesverteidigung hat für die im § 8 Abs. 1 Z 1 lit. c genannten Personen den Beginn, das Ende und die Art des Präsenz- oder Ausbildungsdienstes sowie den Evidenzbereich dem Hauptverband auf automationsunterstütztem Wege mitzuteilen. Das Nähere über die Art, den Umfang und den Zeitpunkt der Mitteilung hat der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Landesverteidigung durch Verordnung festzusetzen.
 
 ## § 37d
-<!-- {"label":"§ 37d","id":"NOR12093483","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 37d","id":"NOR40211036","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Meldung über die Dauer des ordentlichen Zivildienstes**
 § 37d. Das Bundesministerium für Inneres hat für die pflichtversicherten Zivildienstleistenden den Beginn, das Ende und die Art des ordentlichen Zivildienstes dem Hauptverband auf automationsunterstütztem Wege mitzuteilen. Das Nähere über die Art, den Umfang und den Zeitpunkt der Mitteilung hat der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Inneres durch Verordnung festzusetzen.
@@ -1125,7 +1125,7 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 (3) Durch die Krankenordnung sind nähere Regelungen über die Meldungen nach Abs. 1 Z 1 zu treffen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40174070","since":"2019-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 41","id":"NOR40211037","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Form der Meldungen**
 § 41. (1) Die Meldungen nach § 33 Abs. 1 und 2 sowie nach § 34 Abs. 1 und 2 sind mittels elektronischer Datenfernübertragung in den vom Hauptverband festgelegten einheitlichen Datensätzen (§ 31 Abs. 4 Z 6) zu erstatten.
@@ -1141,17 +1141,21 @@ Für die Anmeldung nach § 33 Abs. 1a Z 1 ist in den Richtlinien auch die telefo
 (6) Die Meldung nach § 35 Abs. 4 lit. c wird bei Personen, die dem Dienstleistungsscheckgesetz unterliegen, durch die Übermittlung des Dienstleistungsschecks sowie eines allfälligen Beiblattes im Sinne des § 3 Abs. 3 DLSG erfüllt.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40203993","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 41a","id":"NOR40210430","since":"2020-01-01","amended_by":"BGBl. I Nr. 98/2018"} -->
 
 **Sozialversicherungsprüfung**
-§ 41a. (1) Die Krankenversicherungsträger (§ 23 Abs. 1) haben die Einhaltung aller für das Versicherungsverhältnis maßgebenden Tatsachen zu prüfen (Sozialversicherungsprüfung). Hiezu gehört insbesondere
+§ 41a. (1) Die Prüfung der Einhaltung aller für das Versicherungsverhältnis maßgebenden Tatsachen (Sozialversicherungsprüfung) obliegt dem Finanzamt der Betriebsstätte (§ 81 EStG 1988). Es hat sich für die Durchführung der Prüfung des Prüfdienstes für lohnabhängige Abgaben und Beiträge gemäß dem Bundesgesetz über die Prüfung lohnabhängiger Abgaben und Beiträge zu bedienen. Zur Sozialversicherungsprüfung gehört insbesondere
 - – die Prüfung der Einhaltung der Meldeverpflichtungen in allen Versicherungs- und Beitragsangelegenheiten und der Beitragsabrechnung,
 - – die Prüfung der Grundlagen von Geldleistungen (Krankengeld, Wochengeld, Arbeitslosengeld usw.),
-- – die Beratung in Fragen von Melde-, Versicherungs- und Beitragsangelegenheiten.
-(2) Sind für einen Dienstgeber mehrere Krankenversicherungsträger zuständig, so hat die Sozialversicherungsprüfung jener Krankenversicherungsträger durchzuführen, in dessen Bereich sich die Betriebsstätte im Sinne des § 81 des Einkommensteuergesetzes 1988 befindet.
-(3) Gemeinsam mit der Sozialversicherungsprüfung ist vom Krankenversicherungsträger auch die Lohnsteuerprüfung nach § 86 des Einkommensteuergesetzes 1988 durchzuführen. Der Prüfungsauftrag ist von jenem Krankenversicherungsträger zu erteilen, der die Prüfung durchführen wird.
-(4) Für die Sozialversicherungsprüfung gelten die für Außenprüfungen (§ 147 der Bundesabgabenordnung) maßgeblichen Vorschriften der Bundesabgabenordnung. Bei der Durchführung der Lohnsteuerprüfung (§ 86 EStG 1988) ist das Prüforgan des Krankenversicherungsträgers als Organ des für die Lohnsteuerprüfung zuständigen Finanzamtes tätig. Das Finanzamt ist von der Prüfung und vom Inhalt des Prüfungsberichtes oder der aufgenommenen Niederschrift zu verständigen.
-(5) Die Krankenversicherungsträger (§ 23 Abs. 1) haben den Finanzämtern der Betriebsstätte (§ 81 EStG 1988) und den Gemeinden alle für das Versicherungsverhältnis und die Beitragsentrichtung bedeutsamen Daten zur Verfügung zu stellen. Diese Daten dürfen nur in der Art und dem Umfang verarbeitet werden, als dies zur Wahrnehmung der gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Die Verarbeitung nicht notwendiger personenbezogener Daten (Ballastwissen, Überschusswissen) ist unzulässig. Personenbezogene Daten, die mit an Sicherheit grenzender Wahrscheinlichkeit nicht mehr benötigt werden, sind möglichst rasch zu löschen.
+- – die Beratung in Fragen von Melde-, Versicherungs- und Beitragsangelegenheiten. (Anm. 1)
+(2) Die Österreichische Gesundheitskasse hat den Finanzämtern der Betriebsstätte (§ 81 EStG 1988) und den Gemeinden alle für das Versicherungsverhältnis und die Beitragsentrichtung bedeutsamen Daten zur Verfügung zu stellen. Diese Daten dürfen nur in der Art und dem Umfang verarbeitet werden, als dies zur Wahrnehmung der gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Die Verarbeitung nicht notwendiger personenbezogener Daten (Ballastwissen, Überschusswissen) ist unzulässig. Personenbezogene Daten, die mit an Sicherheit grenzender Wahrscheinlichkeit nicht mehr benötigt werden, sind möglichst rasch zu löschen.
+(_______________
+Anm. 1: Der Verfassungsgerichtshof hat mit am 13. Dezember 2019 mündlich verkündetem Erkenntnis, G 78-81/201956 ua., der Bundeskanzlerin zugestellt am 30. Dezember 2019, zu Recht erkannt:
+- „I. § 41a Abs. 1 des Bundesgesetzes vom 9. September 1955 über die Allgemeine Sozialversicherung (Allgemeines Sozialversicherungsgesetz – ASVG), BGBl. I Nr. 189/1955 idF BGBl. I Nr. 98/2018, wird als verfassungswidrig aufgehoben.
+- II. und III. …
+- IV. Die Aufhebungen zu den Punkten I. und III. treten mit Ablauf des 30. Juni 2020 in Kraft.
+- V. Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.
+Vgl. BGBl. I Nr. 5/2020)
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40174072","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
@@ -1175,13 +1179,13 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
 (4) Die Versicherungsträger sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu dem begründeten Verdacht gelangen, daß eine Übertretung arbeitsrechtlicher, gewerberechtlicher oder steuerrechtlicher Vorschriften vorliegt.
 
 ## § 42a
-<!-- {"label":"§ 42a","id":"NOR40049368","since":"2005-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 42a","id":"NOR40211038","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Besondere Auskunftspflicht der Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben**
 § 42a. Die Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben sind verpflichtet, der Versicherungsanstalt für Eisenbahnen und Bergbau jene nichtknappschaftlichen Betriebe bekanntzugeben, die mit Arbeiten im Bereich des knappschaftlichen oder gleichgestellten Betriebes befaßt sind; sie sind ferner verpflichtet, der Versicherungsanstalt für Eisenbahnen und Bergbau alle für die Feststellung der Versicherungszugehörigkeit nach § 15 Abs. 4 erforderlichen Auskünfte über die Art der im Bereich des knappschaftlichen oder gleichgestellten Betriebes vergebenen Arbeiten zu erteilen. § 42 gilt entsprechend.
 
 ## § 42b
-<!-- {"label":"§ 42b","id":"NOR40206221","since":"2018-09-01","amended_by":"BGBl. I Nr. 53/2018"} -->
+<!-- {"label":"§ 42b","id":"NOR40211039","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Risiko- und Auffälligkeitsanalyse**
 § 42b. (1) Die Krankenversicherungsträger haben zur Ergreifung von Maßnahmen gegen den Versicherungsmissbrauch sowie zur Sicherstellung des Versicherungsschutzes Risiko- und Auffälligkeitsanalysen im Dienstgeber- und Dienstnehmer/innenbereich durchzuführen. Dabei ist unter Verarbeitung der in der Anlage 14 genannten Versicherten- und Dienstgeberdaten nach folgenden Gesichtspunkten zu prüfen:
@@ -1321,7 +1325,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40201623","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 49","id":"NOR40211040","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -1442,7 +1446,7 @@ der allgemeinen Beitragsgrundlage.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Pensionsversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
 ## § 51d
-<!-- {"label":"§ 51d","id":"NOR40201624","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 51d","id":"NOR40211041","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zusatzbeitrag für Angehörige**
 § 51d. (1) Für Angehörige (§ 123) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (Pension) zu leisten. Der Zusatzbetrag entfällt zur Gänze auf den (die) Versicherte(n).
@@ -1515,7 +1519,7 @@ Abweichend von Abs. 1 ist für DienstnehmerInnen bei Vorliegen der Voraussetzung
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 142/2004)
 
 ## § 53b
-<!-- {"label":"§ 53b","id":"NOR40198577","since":"2018-07-01","amended_by":"BGBl. I Nr. 151/2017"} -->
+<!-- {"label":"§ 53b","id":"NOR40211044","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zuschüsse an die Dienstgeber/innen**
 § 53b. (1) Den Dienstgeber/inne/n können Zuschüsse aus Mitteln der Unfallversicherung zur teilweisen Vergütung des Aufwandes für die Entgeltfortzahlung einschließlich allfälliger Sonderzahlungen im Sinne des § 3 EFZG oder vergleichbarer österreichischer Rechtsvorschriften an bei der Allgemeinen Unfallversicherungsanstalt oder der Versicherungsanstalt für Eisenbahnen und Bergbau unfallversicherte Dienstnehmer/innen geleistet werden.
@@ -1706,7 +1710,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (10) Die zur Vertretung juristischer Personen oder Personenhandelsgesellschaften (offene Gesellschaft, Kommanditgesellschaft) berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haften im Rahmen ihrer Vertretungsmacht neben den durch sie vertretenen Beitragsschuldnern für die von diesen zu entrichtenden Beiträge insoweit, als die Beiträge infolge schuldhafter Verletzung der den Vertretern auferlegten Pflichten nicht eingebracht werden können. Vermögensverwalter haften, soweit ihre Verwaltung reicht, entsprechend.
 
 ## § 67a
-<!-- {"label":"§ 67a","id":"NOR40174074","since":"2019-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 67a","id":"NOR40211045","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Haftung bei Beauftragung zur Erbringung von Bauleistungen**
 § 67a. (1) Wird die Erbringung von Bauleistungen nach § 19 Abs. 1a des Umsatzsteuergesetzes 1994 von einem Unternehmen (Auftrag gebendes Unternehmen) an ein anderes Unternehmen (beauftragtes Unternehmen) ganz oder teilweise weitergegeben, so haftet das Auftrag gebende Unternehmen für alle Beiträge und Umlagen (§ 58 Abs. 6), die das beauftragte Unternehmen an österreichische Krankenversicherungsträger abzuführen hat oder für die es nach dieser Bestimmung haftet, bis zum Höchstausmaß von 20 % des geleisteten Werklohnes, wenn kein Befreiungsgrund nach Abs. 3 vorliegt.
@@ -1744,7 +1748,7 @@ Wird dem Antrag nicht stattgegeben, so ist das Guthaben mit Verbindlichkeiten de
 (13) Ansprüche aus der Haftung der Auftrag gebenden Unternehmen sind im Zivilrechtsweg vor den zur Ausübung der Gerichtsbarkeit in Handelssachen berufenen Gerichten geltend zu machen.
 
 ## § 67b
-<!-- {"label":"§ 67b","id":"NOR40172554","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
+<!-- {"label":"§ 67b","id":"NOR40211046","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Liste der haftungsfreistellenden Unternehmen (HFU-Liste)**
 § 67b. (1) Unternehmen, die insgesamt mindestens drei Jahre lang Bauleistungen nach § 19 Abs. 1a des Umsatzsteuergesetzes 1994 erbracht haben und als DienstgeberInnen nach diesem Bundesgesetz angemeldete DienstnehmerInnen beschäftigen, sind auf schriftlichen Antrag, der an das Dienstleistungszentrum (§ 67c) zu richten ist, vom beitragskontenführenden Krankenversicherungsträger in eine von diesem jeweils tagesaktuell zu führende elektronische HFU-Liste aufzunehmen, wenn sie zum Antragszeitpunkt keine rückständigen Beiträge (§ 59) für Zeiträume bis zu dem der Antragstellung zweitvorangegangenen Kalendermonat aufweisen und keine Beitragsgrundlagenmeldungen nach § 34 Abs. 2 für diesen Zeitraum ausständig sind; eine förmliche Entscheidung über das Bestehen eines Beitragsrückstandes ist nicht erforderlich. Außer Betracht bleiben dabei Beitragsrückstande, die 10 % der im Kalendermonat vor Antragstellung abzuführenden Beiträge nicht übersteigen, sowie vereinbarungsgemäße Beitragsstundungen und Ratenzahlungen. Über die Versagung der Aufnahme in die HFU-Liste ist das Unternehmen zu verständigen; ein Bescheid ist nur dann zu erlassen, wenn dies das Unternehmen im Fall der Versagung verlangt.
@@ -1761,7 +1765,7 @@ Handelt es sich beim betreffenden Unternehmen um eine juristische Person oder Pe
 (6) Die von den Krankenversicherungsträgern geführten HFU-Listen sind vom Dienstleistungszentrum (§ 67c) zu einer Gesamtliste der haftungsfreistellenden Unternehmen (HFU-Gesamtliste) tagesaktuell zusammenzuführen. Es ist dafür zu sorgen, dass die betroffenen Unternehmen in die HFU-Gesamtliste auf elektronischem Weg kostenlos Einsicht nehmen können. Unternehmen, deren Aufnahme in eine HFU-Liste versagt wurde oder die aus einer HFU-Liste gestrichen wurden, sind nicht in die HFU-Gesamtliste aufzunehmen.
 
 ## § 67c
-<!-- {"label":"§ 67c","id":"NOR40154293","since":"2015-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"§ 67c","id":"NOR40211047","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Dienstleistungszentrum**
 § 67c. (1) Für das Zusammenwirken der Krankenversicherungsträger zur Geltendmachung der Haftung nach § 67a ist bei der Wiener Gebietskrankenkasse ein Dienstleistungszentrum einzurichten, das folgende Aufgaben hat:
@@ -1811,7 +1815,7 @@ Außer Betracht bleiben dabei jeweils Beitragsrückstände bis zu 500 €.
 (6) Die Rückforderung ungebührlich entrichteter Beiträge steht dem Versicherten zu, soweit er die Beiträge selbst getragen hat, im übrigen dem Dienstgeber.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40130034","since":"2012-01-01","amended_by":"BGBl. I Nr. 52/2011"} -->
+<!-- {"label":"§ 70","id":"NOR40211048","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Erstattung von Beiträgen in der Pensionsversicherung**
 § 70. (1) Überschreitet in einem Kalenderjahr
@@ -1824,7 +1828,7 @@ die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich d
 (5) Versicherte, die im Rahmen eines pensionsversicherungsfreien Dienstverhältnisses gegen Entfall der Bezüge beurlaubt sind (Karenzurlaub) und während des Karenzurlaubes eine die Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz begründende Erwerbstätigkeit ausüben, können beantragen, daß ihnen die auf Grund dieser Erwerbstätigkeit für nach dem 31. Dezember 1994 liegende Zeiten des Karenzurlaubes, soweit diese für die ruhegenußfähige Gesamtdienstzeit angerechnet werden, entrichteten Beiträge erstattet werden; hiebei ist als Beitragssatz jeweils die Hälfte der Summe der Beitragssätze gemäß § 51 Abs. 1 Z 3 lit. a und § 51a zur Zeit der Entrichtung heranzuziehen. Der Antrag auf Erstattung ist beim zuständigen Pensionsversicherungsträger zu stellen und bedarf zu seiner Wirksamkeit einer Bestätigung über die Anrechenbarkeit des Karenzurlaubes für die ruhegenußfähige Gesamtdienstzeit. Die Beiträge sind aufgewertet mit dem der zeitlichen Lagerung entsprechenden Aufwertungsfaktor (§ 108 Abs. 4) zu erstatten. Mit der Erstattung der Beiträge erlöschen alle Ansprüche und Berechtigungen aus der Pensionsversicherung, die aus den Versicherungsmonaten erhoben werden können, für die die Beiträge erstattet wurden.
 
 ## § 70a
-<!-- {"label":"§ 70a","id":"NOR40070907","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 70a","id":"NOR40211049","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
 § 70a. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung und der beitragspflichtigen Pensionen einschließlich der Sonderzahlungen die Summe der Beträge des 35fachen der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4%, soweit jedoch ein Zusatzbeitrag nach § 51d geleistet wurde, mit 7,4% zu erstatten.
@@ -1840,7 +1844,7 @@ die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich d
 (3) Die Beiträge sind entsprechend ihrer zeitlichen Lagerung mit den Aufwertungsfaktoren (§ 108 Abs. 4) zum Stichtag der zuerkannten Leistung aufzuwerten. Mit der Erstattung erlöschen alle Ansprüche und Berechtigungen, die auf der Beitragsentrichtung beruhen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40178755","since":"2015-01-01"} -->
+<!-- {"label":"§ 71","id":"NOR12093526","since":"1956-01-01"} -->
 
 **2. UNTERABSCHNITT.**
 **Sonstige Beiträge zur Pflichtversicherung.**
@@ -1852,7 +1856,7 @@ die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich d
 (4) Der Beitrag gemäß Abs. 1 und 2 tritt an die Stelle der in den §§ 51 bis 54 vorgesehenen Beiträge zur Unfallversicherung. Im übrigen sind die Bestimmungen der §§ 49, 50, 59, 64 bis 68 entsprechend anzuwenden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40174284","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 73","id":"NOR40216116","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
 § 73. (1) Von jeder auszuzahlenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen sowie von jedem auszuzahlenden Übergangsgeld ist, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält, ein Betrag einzubehalten, und zwar
@@ -1886,7 +1890,7 @@ erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländ
 (5) Wird neben der ausländischen Rente keine inländische Pension bezogen, so ist der Krankenversicherungsträger zur Vorschreibung des von der ausländischen Rente zu entrichtenden Krankenversicherungsbeitrages nach Abs. 1 und zur Einhebung vom/von der Versicherten verpflichtet. Der Krankenversicherungsträger ist berechtigt, zur Vereinfachung der Verwaltung, insbesondere bei geringfügigen Beträgen, die Vorschreibung in längeren Abständen, mindestens jedoch einmal jährlich, vorzunehmen. Die für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf die Krankenversicherungsbeiträge nach Abs. 1 anzuwenden.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40188769","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 74","id":"NOR40264339","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Beiträge für Teilversicherte in der Unfallversicherung.**
 § 74. (1) Der Beitrag beläuft sich für den Kalendermonat
@@ -1931,7 +1935,7 @@ für 2019: 25 568,51 €)
 § 75. Die Aufbringung der Mittel in der Krankenversicherung der nach § 9 in diese Versicherung einbezogenen Personen wird durch Verordnung in der Weise geregelt, daß die Aufwendungen des Versicherungsträgers unter Berücksichtigung eines angemessenen Anteiles an den Verwaltungskosten durch Beiträge der Körperschaften, auf deren Antrag die Einbeziehung in die Versicherung vorgenommen wurde, oder durch Beiträge der Körperschaften privaten Rechtes, der die einbezogenen Versicherten angehören, voraussichtlich gedeckt werden. Die Beiträge können in einer die Aufwendungen voraussichtlich nicht deckenden Höhe festgesetzt werden, wenn eine gesetzliche Verpflichtung zur Leistung des Unterschiedsbetrages zwischen den Aufwendungen und den Beiträgen für die jeweilige Personengruppe besteht. Die in die Versicherung einbezogenen Personen selbst können, soweit ein ihnen gewährtes Entgelt eine ausreichende Beitragsgrundlage abgibt, gleichfalls zur Beitragsleistung herangezogen werden.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR40178758","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 75a","id":"NOR40211051","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Aufwandersatz des Bundes für die in die Krankenversicherung einbezogenen Bezieher/innen von Leistungen der Bedarfsorientierten Mindestsicherung**
 § 75a. (1) Übersteigen in einem Geschäftsjahr die gesamten Leistungsaufwendungen der Krankenversicherungsträger für die mit Verordnung nach § 9 in die Krankenversicherung einbezogenen Bezieher/innen von Leistungen der Bedarfsorientierten Mindestsicherung und für ihre anspruchsberechtigten Angehörigen die von den Ländern für diese Personen entrichteten Beiträge zur Krankenversicherung, so leistet der Bund den Unterschiedsbetrag zwischen den gesamten Leistungsaufwendungen und den für diese Personen durch die Länder geleisteten Beiträgen.
@@ -2137,7 +2141,7 @@ für 2026: 233,60 €)
 (2) Der den einzelnen Trägern der Pensionsversicherung nach Abs. 1 gebührende Beitrag des Bundes ist monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 
 ## § 80a
-<!-- {"label":"§ 80a","id":"NOR40105957","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 80a","id":"NOR40211052","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 80a. (1) Die Allgemeine Unfallversicherungsanstalt hat an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g) 1,5 Milliarden Schilling am 20. November 1992 zu überweisen.
 (2) Abweichend von § 80 Abs. 1 leistet der Bund für das Geschäftsjahr 1992 einen Beitrag, der sich gegenüber dem nach § 80 Abs. 1 zu ermittelnden Betrag vermindert:
@@ -2163,7 +2167,7 @@ zu überweisen.
 § 80b. Der Bund leistet in den Geschäftsjahren 1996 und 1997 zur Tragung des Verwaltungs- und Verrechnungsaufwandes der Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger einen Beitrag in der Höhe des Verwaltungs- und Verrechnungsaufwandes des Jahres 1995 mit Ausnahme der Vergütungen an Sozialversicherungsträger. Unterschreitet der tatsächliche Verwaltungs- und Verrechnungsaufwand eines Pensionsversicherungsträgers im betreffenden Geschäftsjahr den für ihn geltenden Betrag, so leistet der Bund den Zuschuß in der Höhe des tatsächlichen Aufwandes.
 
 ## § 80c
-<!-- {"label":"§ 80c","id":"NOR40161665","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+<!-- {"label":"§ 80c","id":"NOR40211053","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Beitrag des Bundes zur Finanzierung von Kieferregulierungen**
 § 80c. (1) Der Bund hat bis zum 31. Jänner eines jeden Jahres, erstmals bis zum 31. Jänner 2016 für Kieferregulierungen 80 Mio. Euro an den beim Hauptverband eingerichteten Zahngesundheitsfonds (§ 447i) zu überweisen.
@@ -2172,7 +2176,7 @@ zu überweisen.
 (4) Wird die Sachleistung nach den §§ 153a dieses Bundesgesetzes, 94a GSVG, 95a BSVG und 69a B-KUVG auf Grund von Verträgen nach § 343e Abs. 2 erbracht, so hat der Bund die Mittel für diese Leistungen in der Höhe des voraussichtlich anfallenden Aufwandes, höchstens jedoch in der Höhe nach Abs. 1, an den beim Hauptverband eingerichteten Zahngesundheitsfonds (§ 447i) zu überweisen.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40165604","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 81","id":"NOR40211054","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **5. UNTERABSCHNITT.**
 **Gemeinsame Bestimmungen.**
@@ -2184,13 +2188,13 @@ zu überweisen.
 (3) Zulässig ist auch die Bereitstellung von Mitteln für epidemiologische Maßnahmen und zur Unterstützung von Versicherten und ihren Angehörigen nach Elementarereignissen, wie zum Beispiel Hochwasser, Erdrutsch, Vermurung oder Lawinen. Das Nähere hat der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen und dem Bundesminister für Finanzen nach Anhörung des Hauptverbandes durch Verordnung zu regeln.
 
 ## § 81a
-<!-- {"label":"§ 81a","id":"NOR40134253","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 81a","id":"NOR40211055","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Informations- und Aufklärungspflicht**
 § 81a. Die Versicherungsträger (der Hauptverband) und das Bundesministerium für soziale Sicherheit und Generationen sowie das Bundesministerium für Gesundheit und Frauen haben die Versicherten (Dienstgeber, LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40150937","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 82","id":"NOR40211056","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Vergütung für die Mitwirkung an fremden Aufgaben.**
 § 82. (1) Soweit die Versicherungsträger, ausgenommen die Betriebskrankenkassen, an der Durchführung der Unfall- und Pensionsversicherung und der Beitragseinhebung nach § 73a bei einem anderen Versicherungsträger nach diesem oder einem anderen Bundesgesetz mitwirken, erhalten sie zur Abgeltung der ihnen daraus erwachsenden Kosten eine Vergütung aus den Beiträgen zu diesen Versicherungen in der Höhe eines Hundertsatzes der abgeführten Beiträge. Das Nähere wird durch Verordnung des Bundesministers für Gesundheit im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz geregelt; in Angelegenheiten der Beitragseinhebung nach § 73a ist die Abgeltung durch Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Gesundheit festzulegen. Die Höhe des Hundertsatzes ist unter Bedachtnahme auf die Ergebnisse der Kostenrechnung festzusetzen. Für die Einhebung der Zusatzbeiträge fällt keine Vergütung an.
@@ -2206,7 +2210,7 @@ zu überweisen.
 § 83. Die Bestimmungen über Eintreibung und Sicherung, Haftung, Verjährung und Rückforderung von Beiträgen gelten entsprechend für Verzugszinsen und Verwaltungskostenersätze bei zwangsweiser Eintreibung.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40049384","since":"2005-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 84","id":"NOR40211057","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **6. UNTERABSCHNITT.**
 **Unterstützungsfonds.**
@@ -2233,7 +2237,7 @@ der Erträge an Versicherungsbeiträgen nicht übersteigen.
 (6) Die Mittel des Unterstützungsfonds können in besonders berücksichtigungswürdigen Fällen, insbesondere in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des zu Unterstützenden, für Unterstützungen nach Maßgabe der hiefür vom Vorstand zu erlassenden Richtlinien verwendet werden.
 
 ## § 84a
-<!-- {"label":"§ 84a","id":"NOR40203995","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 84a","id":"NOR40211058","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **7. UNTERABSCHNITT**
 **Mitwirkung und Beteiligung der Sozialversicherung an der Planung und Steuerung des Gesundheitswesens sowie an der Zielsteuerung-Gesundheit**
@@ -2264,13 +2268,13 @@ Alle personenbezogenen Daten sind vor der Übermittlung an die Bundesgesundheits
 - 3. die Bestimmung über geeignete Koordinationsformen für den gesamten Behandlungsprozess eines Krankheitsbildes.
 
 ## § 84c
-<!-- {"label":"§ 84c","id":"NOR40190798","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 84c","id":"NOR40211059","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Beteiligung an der Zielsteuerung-Gesundheit**
 § 84c. Der Hauptverband und die Träger der Krankenversicherung haben sich an der Zielsteuerung-Gesundheit nach dem G-ZG zu beteiligen und sind zum Abschluss entsprechender Verträge, insbesondere im Sinne der Abschnitte 4 und 5 G-ZG berechtigt.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40064795","since":"2006-01-01","amended_by":"BGBl. I Nr. 45/2005"} -->
+<!-- {"label":"§ 85","id":"NOR40211060","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT VI.**
 **Leistungsansprüche.**
@@ -2410,7 +2414,7 @@ Alle personenbezogenen Daten sind vor der Übermittlung an die Bundesgesundheits
 § 98a. Die Exekutionsordnung regelt, inwieweit Leistungsansprüche nach diesem Bundesgesetz pfändbar sind.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40190879","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 99","id":"NOR40211061","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Entziehung von Leistungsansprüchen.**
 § 99. (1) Sind die Voraussetzungen des Anspruches auf eine laufende Leistung nicht mehr vorhanden, so ist die Leistung zu entziehen, sofern nicht der Anspruch gemäß § 100 Abs. 1 ohne weiteres Verfahren erlischt.
@@ -2429,7 +2433,7 @@ Alle personenbezogenen Daten sind vor der Übermittlung an die Bundesgesundheits
 (4) Die Entziehung einer Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit ist nach der Erreichung des Anfallsalters für die Alterspension bzw. Knappschaftsalterspension (§§ 253 bzw. 276) nicht mehr zulässig.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40206225","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2018"} -->
+<!-- {"label":"§ 100","id":"NOR40216117","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
 
 **Erlöschen von Leistungsansprüchen.**
 § 100. (1) Der Anspruch auf eine laufende Leistung erlischt ohne weiteres Verfahren
@@ -2480,7 +2484,7 @@ Alle personenbezogenen Daten sind vor der Übermittlung an die Bundesgesundheits
 (7) Die Träger der Pensionsversicherung können sich verpflichten, Geldleistungen der Länder (zB Heizkostenzuschüsse) gegen entsprechende Abgeltung der vollen Kosten zusammen mit den Pensionen auszuzahlen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40124973","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 105","id":"NOR40216118","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
 
 **Pensions(Renten)sonderzahlungen**
 § 105. (1) Zu Pensionen aus der Pensionsversicherung, die in den Monaten April bzw. Oktober bezogen werden, und zu Renten aus der Unfallversicherung, die in den Monaten April bzw. September bezogen werden, gebührt je eine Sonderzahlung.
@@ -2620,7 +2624,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 1,073)
 (6) Bei der Anwendung des Abs. 5 und der §§ 207 Abs. 1, 210 Abs. 2, 213 Abs. 2 und 220 sowie in Fällen des § 183, die mit einer Änderung der Bemessungsgrundlage gemäß § 181 Abs. 2 in Verbindung stehen, tritt an die Stelle der Bemessungsgrundlage der mit dem Anpassungsfaktor vervielfachte Betrag der Bemessungsgrundlage. Diese Vervielfachung ist ab 1. Jänner eines jeden Jahres in der Weise vorzunehmen, daß der Vervielfachung der für das vorangegangene Jahr ermittelte Betrag zugrunde zu legen ist.
 
 ## § 108h
-<!-- {"label":"§ 108h","id":"NOR40219102","since":"2019-10-23","amended_by":"BGBl. I Nr. 98/2019"} -->
+<!-- {"label":"§ 108h","id":"NOR40218685","since":"2020-01-01","amended_by":"BGBl. I Nr. 98/2019"} -->
 
 **Anpassung der Pensionen aus der Pensionsversicherung**
 § 108h. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind
@@ -2647,7 +2651,7 @@ mit dem Anpassungsfaktor zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der
 (3) Die Höchstbeitragsgrundlage (§ 108b Abs. 1 in der Fassung der 50. Novelle, BGBl. Nr. 676/1991) beträgt für das Jahr 1992 77,03 € für den Kalendertag.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR12093587","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
+<!-- {"label":"§ 109","id":"NOR40211062","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT VII.**
 **Befreiung von Abgaben.**
@@ -2655,7 +2659,7 @@ mit dem Anpassungsfaktor zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der
 § 109. Die Versicherungsträger und der Hauptverband genießen die persönliche Gebührenfreiheit von den Stempel- und Rechtsgebühren. Inwieweit die Versicherungsträger (der Hauptverband) körperschaftsteuerpflichtig sind, wird durch das Körperschaftsteuergesetz 1988, BGBl. Nr. 401, bestimmt.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40151851","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
+<!-- {"label":"§ 110","id":"NOR40211063","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Sachliche Abgabenfreiheit.**
 § 110. (1) Von der Entrichtung der bundesrechtlich geregelten öffentlichen Abgaben und der Bundesverwaltungsabgaben sind – unbeschadet des § 6 des Umsatzsteuergesetzes 1994 – befreit:
@@ -2887,7 +2891,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 660,52 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 708,74 €)
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40178767","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 123","id":"NOR40211064","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Anspruchsberechtigung für Angehörige.**
 § 123. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
@@ -2971,7 +2975,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 128. Bei mehrfacher Krankenversicherung nach den Bestimmungen dieses oder eines anderen Bundesgesetzes sind die Sachleistungen (die Erstattung von Kosten anstelle von Sachleistungen) für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Versicherungsträger, den die/der Versicherte zuerst in Anspruch nimmt. Die Barleistungen gebühren aus jeder der in Betracht kommenden Versicherungen.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40123297","since":"2011-07-01"} -->
+<!-- {"label":"§ 129","id":"NOR12093608","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
 **Leistungen außerhalb des Sprengels des zuständigen Krankenversicherungsträgers**
 § 129. (1) Nimmt eine/ein Anspruchsberechtigte/r eine Leistung außerhalb des Sprengels des für sie/ihn zuständigen Krankenversicherungsträgers in Anspruch, so ist jener Krankenversicherungsträger, in dessen Sprengel die Leistung in Anspruch genommen wird, verpflichtet, Sachleistungen aus den Versicherungsfällen der Krankheit (§ 117 Abs. 1 Z 2) und Mutterschaft (§ 117 Abs. 1 Z 4) sowie die Zahnbehandlung nach § 153 gegen Verrechnung der tatsächlich entstandenen Kosten ohne Verwaltungsauslagen zu gewähren. Davon abweichend erfolgen die Bewilligung und die Kostenübernahme von Anstaltspflege, Heilbehelfen, Hilfsmitteln und Kieferregulierungen nach den Bestimmungen des zuständigen Krankenversicherungsträgers. Die mit dem aushelfenden Krankenversicherungsträger in vertraglichen Beziehungen stehenden Personen und Einrichtungen (Ärzte/Ärztinnen, Apotheker/Apothekerinnen usw.) sind aber auch in diesen Fällen zur Leistung nach den für sie geltenden Verträgen verpflichtet. Alle übrigen Leistungen sowie Kostenerstattungen und Kostenzuschüsse sind beim zuständigen Krankenversicherungsträger nach seinen Regelungen in Anspruch zu nehmen.
@@ -2987,7 +2991,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (4) Die im Abs. 3 als Ersatz der Kosten für Heilmittel und ärztliche Hilfe für den Kalendertag der Behandlungszeit vorgesehenen Höchstsätze werden für jene Zeit verdoppelt, in welcher der Anspruch des Versicherten auf Krankengeld gemäß § 143 Abs. 1 Z. 3 zur Gänze ruht.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40196106","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 131","id":"NOR40211065","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Erstattung von Kosten der Krankenbehandlung.**
 § 131. (1) Nimmt der Anspruchsberechtigte nicht die Vertragspartner (§ 338) oder die eigenen Einrichtungen (Vertragseinrichtungen) des Versicherungsträgers zur Erbringung der Sachleistungen der Krankenbehandlung (ärztliche Hilfe, Heilmittel, Heilbehelfe) in Anspruch, so gebührt ihm der Ersatz der Kosten dieser Krankenbehandlung im Ausmaß von 80 vH des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner des Versicherungsträgers von diesem aufzuwenden gewesen wäre. Wird die Vergütung für die Tätigkeit des entsprechenden Vertragspartners nicht nach den erbrachten Einzelleistungen oder nicht nach Fallpauschalen, wenn diese einer erbrachten Einzelleistung gleichkommen, bestimmt, so hat die Satzung des Versicherungsträgers Pauschbeträge für die Kostenerstattung festzusetzen.
@@ -3017,7 +3021,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 132. Die Träger der Krankenversicherung können in ihren Satzungen bestimmen, daß für Versicherte, deren Arbeitsverdienst einen in der Satzung festzusetzenden Betrag überschreitet, an Stelle der Sachleistungen bare Leistungen gewährt werden. Die Höhe der baren Leistungen darf 80 v. H. der dem Versicherten tatsächlich erwachsenen Kosten nicht überschreiten.
 
 ## § 132a
-<!-- {"label":"§ 132a","id":"NOR40176643","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 132a","id":"NOR40211066","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT II.**
 **Leistungen im Besonderen.**
@@ -3032,7 +3036,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (6) Der Hauptverband hat die nach seinen Richtlinien (§ 31 Abs. 5 Z 17) ausgewerteten Ergebnisse der Jugendlichenuntersuchungen unverzüglich nach deren Vorliegen den Bundesministerien für Gesundheit und Umweltschutz, für Handel, Gewerbe und Industrie, für Land- und Forstwirtschaft sowie für soziale Verwaltung bekanntzugeben.
 
 ## § 132b
-<!-- {"label":"§ 132b","id":"NOR40176644","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 132b","id":"NOR40211067","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Vorsorge(Gesunden)untersuchungen**
 § 132b. (1) Die Versicherten haben für sich und ihre Angehörigen (§ 123) Anspruch auf jährlich eine Vorsorge(Gesunden)untersuchung.
@@ -3043,7 +3047,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (6) Die Träger der Krankenversicherung haben auch für Personen, die ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland haben und für die nicht bereits auf Grund einer Pflichtversicherung oder einer freiwilligen Versicherung nach diesem oder einem anderen Bundesgesetz ein Anspruch auf diese Leistung besteht und diese auch nicht durch eine Krankenfürsorgeeinrichtung (§ 2 Abs. 1 Z 2 BKUVG) gewährt wird, Vorsorge(Gesunden)untersuchungen vorzunehmen. Dies gilt nicht für Personen, für die aufgrund der Verordnung (EG) Nr. 883/2004 und/oder eines zwischenstaatlichen Abkommens ein anderer Staat für die Durchführung der Krankenversicherung zuständig ist. Der Bund hat den tatsächlich entstandenen nachgewiesenen Aufwand der Krankenversicherung an derartigen Untersuchungskosten zu ersetzen und dem Hauptverband zu überweisen. Wenn dies der Verwaltungsvereinfachung dient, so kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für Gesundheit unter Bedachtnahme auf die Zahl der von den einzelnen Trägern der Krankenversicherung vorzunehmenden Untersuchungen und die durchschnittlichen Kosten der Untersuchungen festzusetzen ist. Der Hauptverband hat diesen Betrag auf die von dem genannten Personenkreis in Anspruch genommenen Träger der Krankenversicherung im Verhältnis der Inanspruchnahme durch diesen Personenkreis aufzuteilen. Im übrigen sind auf diese Vorsorge(Gesunden)untersuchungen die Bestimmungen der Abs. 2 bis 4 entsprechend mit der Maßgabe anzuwenden, daß die Personen, für die nicht bereits auf Grund einer Pflicht- oder freiwilligen Versicherung ein Anspruch auf diese Leistung besteht, gegenüber den untersuchenden Stellen bei der Durchführung der Vorsorge(Gesunden)untersuchungen den Versicherten bzw. ihren Angehörigen (§ 123) gleichgestellt sind.
 
 ## § 132c
-<!-- {"label":"§ 132c","id":"NOR40088180","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 132c","id":"NOR40210917","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Sonstige Maßnahmen zur Erhaltung der Volksgesundheit**
 § 132c. (1) Maßnahmen zur Erhaltung der Volksgesundheit sind insbesondere
@@ -3083,7 +3087,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (3) Für Versicherungsfälle, die nach dem Ende der Versicherung eintreten, sind die Leistungen der Krankenbehandlung sowie der chirurgischen und konservierenden Zahnbehandlung an die im § 122 Abs. 2 Z 2 bis 4 und Abs. 3a bezeichneten Personen, auch für deren Familienangehörige, längstens durch 26 Wochen zu gewähren.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40196107","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 135","id":"NOR40211068","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Ärztliche Hilfe.**
 § 135. (1) Die ärztliche Hilfe wird durch Vertragsärztinnen/Vertragsärzte, durch Vertrags-Gruppenpraxen, Wahlärztinnen/Wahlärzte, Wahl-Gruppenpraxen sowie in eigenen Einrichtungen oder Vertragseinrichtungen der Versicherungsträger gewährt. Im Rahmen der Krankenbehandlung (§ 133 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -3103,7 +3107,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (6) In den Fällen der Inanspruchnahme einer Leistung eines Psychotherapeuten (Abs. 1 Z 3) hat der (die) Versicherte an den Vertragspartner für Rechnung des Versicherungsträgers einen Behandlungsbeitrag in der Höhe von 20% des jeweiligen Vertragshonorares zu zahlen, wenn Gesamtverträge nach § 349 Abs. 2 bestehen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40188780","since":"2017-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 136","id":"NOR40211069","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Heilmittel.**
 § 136. (1) Die Heilmittel umfassen
@@ -3259,7 +3263,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 § 143b. Die Krankenversicherungsträger haben die nach § 8 Abs. 1 Z 1 lit. d pflichtversicherten Personen umfassend zu unterstützen, um einen dem Stand der medizinischen Wissenschaft entsprechenden Behandlungsprozess für den Übergang zwischen einer Krankenbehandlung und der Rehabilitation zur Wiederherstellung der Arbeitsfähigkeit sicherzustellen und für einen optimalen Ablauf der notwendigen Versorgungsschritte zu sorgen. In diesem Rahmen ist die versicherte Person während der Krankenbehandlung sowie der medizinischen Rehabilitation zur Wiederherstellung der Arbeitsfähigkeit bei der Koordinierung der weiter zu setzenden Schritte zu unterstützen und dahingehend zu begleiten, dass nach einer entsprechenden Bedarfserhebung ein individueller Versorgungsplan erstellt und durch die einzelnen LeistungserbringerInnen umgesetzt wird. Im Rahmen des Case Managements ist darauf Bedacht zu nehmen, dass sich die Versicherten regelmäßigen Begutachtungen im Kompetenzzentrum nach § 307g unterziehen. Die Krankenversicherungsträger haben sich hiebei mit dem Arbeitsmarktservice und dem zuständigen Pensionsversicherungsträger rechtzeitig abzustimmen. Der Pensionsversicherungsträger kann eine Begutachtung im Kompetenzzentrum Begutachtung unter Einbindung des Case Managements verlangen.
 
 ## § 143c
-<!-- {"label":"§ 143c","id":"NOR40150989","since":"2014-01-01","amended_by":"BGBl. I Nr. 86/2013"} -->
+<!-- {"label":"§ 143c","id":"NOR40211070","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Kostenersatz**
 § 143c. (1) Die Pensionsversicherungsträger haben für BezieherInnen von Rehabilitationsgeld (§ 143a und vergleichbare landesgesetzliche Regelungen) den Krankenversicherungsträgern und – soweit es sich um Vertragsbedienstete handelt – den Krankenfürsorgeeinrichtungen nach § 2 Abs. 1 Z 2 BKUVG die ausgewiesenen tatsächlichen Kosten für das Rehabilitationsgeld sowie die anteiligen Verwaltungskosten zu ersetzen.
@@ -3282,7 +3286,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (7) Die Abs. 1 bis 6 gelten entsprechend für eine Wiedereingliederungsteilzeit, die nach landes- oder bundesgesetzlichen Regelungen vereinbart wurde. Dies gilt auch für die sonstigen Bestimmungen, in denen auf § 13a AVRAG verwiesen wird.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR40178774","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 144","id":"NOR40211071","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **4. UNTERABSCHNITT.**
 **Anstaltspflege, medizinische Hauskrankenpflege**
@@ -3306,7 +3310,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (2) In Fällen, in denen mit der Aufnahme in die Anstaltspflege bis zur Einweisung durch den Versicherungsträger ohne Gefahr für den Erkrankten nicht zugewartet werden konnte, ist die Aufnahme in eine landesgesundheitsfondsfinanzierte Krankenanstalt der Einweisung durch den Versicherungsträger gleichzuhalten, sofern die übrigen Voraussetzungen für den Anspruch auf Anstaltspflege gegeben sind. Die Krankenanstalt zeigt dem Versicherungsträger die Aufnahme binnen acht Tagen an.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40174079","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 148","id":"NOR40211072","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Beziehungen zu den Krankenanstalten, die über Landesgesundheitsfonds finanziert werden**
 § 148. (Grundsatzbestimmung) Die Beziehungen der Versicherungsträger zu den Rechtsträgern von Krankenanstalten, die über Landesgesundheitsfonds nach Art. 18 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens finanziert werden, sind nach Art. 12 Abs. 1 Z 1 B-VG nach folgenden Grundsätzen zu regeln:
@@ -3331,7 +3335,7 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Pass-Untersuchungen,
 - 10. Die Beziehungen der Versicherungsträger zu den Krankenanstalten werden durch privatrechtliche Verträge geregelt. Ansprüche auf Zahlungen können durch diese Verträge nicht rechtsgültig begründet werden, sofern es sich nicht um Leistungen nach Z 3 zweiter Satz handelt. Die Verträge sind zwischen dem Hauptverband im Einvernehmen mit den in Betracht kommenden Versicherungsträgern einerseits und dem Rechtsträger der Krankenanstalt andererseits im Einvernehmen mit dem zuständigen Landesgesundheitsfonds abzuschließen. Diese Verträge sind nur dann gültig, wenn sie schriftlich abgeschlossen wurden.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40174089","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 149","id":"NOR40211660","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Beziehungen zu anderen als in § 148 genannten Krankenanstalten**
 § 149. (1) Der Erkrankte kann auch in eine eigene Krankenanstalt des Versicherungsträgers oder in eine andere als in § 148 genannte Krankenanstalt eingewiesen werden, mit der der leistungszuständige Versicherungsträger in einem Vertragsverhältnis steht, wenn im Sprengel des Versicherungsträgers keine Krankenanstalt im Sinne des § 148 besteht oder der Erkrankte zustimmt. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 148 bei der Anwendung der Bestimmungen des § 145 Abs. 2 gleichzuhalten. § 144 Abs. 3 gilt entsprechend.
@@ -3371,7 +3375,7 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Pass-Untersuchungen,
 (6) Medizinische Hauskrankenpflege wird nicht gewährt, wenn der (die) Anspruchsberechtigte in einer der im § 144 Abs. 4 bezeichneten Einrichtungen untergebracht ist.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR40146955","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 153","id":"NOR40211073","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **5. UNTERABSCHNITT.**
 **Zahnbehandlung und Zahnersatz; Hilfe bei körperlichen Gebrechen.**
@@ -3385,7 +3389,7 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Pass-Untersuchungen,
 (5) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 153a
-<!-- {"label":"§ 153a","id":"NOR40161667","since":"2015-07-01","amended_by":"BGBl. I Nr. 28/2014"} -->
+<!-- {"label":"§ 153a","id":"NOR40211074","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Kieferregulierungen für Kinder und Jugendliche**
 § 153a. (1) Behandlungsbedürftigen Kindern und Jugendlichen wird bis zur Vollendung des 18. Lebensjahres unbeschadet des Anspruches nach § 153 die zahnmedizinisch geeignete Versorgung durch Kieferregulierung als Sachleistung gewährt. § 153 Abs. 3 dritter und vierter Satz sind nicht anzuwenden. Behandlungsbedürftigkeit liegt vor, wenn eine erhebliche Zahn- oder Kieferfehlstellung besteht.
@@ -3411,7 +3415,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (4) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Hilfsmitteln erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 154a
-<!-- {"label":"§ 154a","id":"NOR40188782","since":"2017-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 154a","id":"NOR40264346","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
 § 154a. (1) Die Krankenversicherungsträger gewähren, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 133 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
@@ -3450,7 +3454,7 @@ für 2019: 20,31 €)
 (3) Der Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR40178776","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 155","id":"NOR40211076","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **6. UNTERABSCHNITT.**
 **Maßnahmen zur Festigung der Gesundheit; Krankheitsverhütung**
@@ -3916,7 +3920,7 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 § 193. Der Träger der Unfallversicherung kann die Unfallheilbehandlung entweder unmittelbar durch hiezu bestimmte Einrichtungen oder Ärzte gewähren oder einen Krankenversicherungsträger mit der Durchführung der Heilbehandlung gegen Kostenersatz betrauen. Der Träger der Krankenversicherung ist verpflichtet, einem solchen Ersuchen Folge zu leisten und die Behandlung so zu besorgen, wie es der Träger der Unfallversicherung verlangt.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40027895","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 194","id":"NOR40211077","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Richtlinien für die Unfallheilbehandlung.**
 § 194. In den vom Hauptverband nach § 31 Abs. 5 Z 22 zu erlassenden Richtlinien ist auch die Zusammenarbeit der Träger der Kranken- und der Unfallversicherung bei der Durchführung der Unfallheilbehandlung, insbesondere hinsichtlich eines zweckmäßigen Verfahrens zur rechtzeitigen Erfassung der Verletzten für die Heilbehandlung, deren Zuweisung zu der erforderlichen fachärztlichen Behandlung oder Krankenanstaltspflege zu regeln. Hiebei kann bestimmt werden, daß der in Betracht kommende Facharzt über die weitere Art der Behandlung zu entscheiden hat und bei welcher Art von Verletzungen die Unfallheilbehandlung in besonders bezeichneten Krankenanstalten stattfinden soll.
@@ -4159,7 +4163,7 @@ für 2026: 935,32 €)
 (3) § 217 ist entsprechend anzuwenden.
 
 ## § 213a
-<!-- {"label":"§ 213a","id":"NOR40023707","since":"2002-01-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 213a","id":"NOR40211078","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Integritätsabgeltung**
 § 213a. (1) Wurde der Arbeitsunfall oder die Berufskrankheit durch die grob fahrlässige Außerachtlassung von Arbeitnehmerschutzvorschriften verursacht und hat der Versicherte dadurch eine erhebliche und dauernde Beeinträchtigung der körperlichen oder geistigen Integrität erlitten, so gebührt, wenn wegen der Folgen dieses Arbeitsunfalls oder dieser Berufskrankheit auch ein Anspruch auf Versehrtenrente (§ 203 Abs. 1) besteht, eine angemessene Integritätsabgeltung.
@@ -4507,7 +4511,7 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 - h) auf Beiträge, die nach § 52 Abs. 4 der Bund, das Bundesministerium für Landesverteidigung, das Arbeitsmarktservice oder ein öffentlicher Fonds zu zahlen hat.
 
 ## § 231
-<!-- {"label":"§ 231","id":"NOR40060051","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 231","id":"NOR40211079","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Versicherungsmonate, Begriff**
 § 231. Zur Feststellung der Leistungen aus der Pensionsversicherung und der Überweisungsbeträge nach den §§ 308 und 311 sind Versicherungszeiten in Versicherungsmonate zusammenzufassen, wobei in folgender Weise vorzugehen ist:
@@ -4536,7 +4540,7 @@ Die Bestimmungen des § 244 Abs. 2 und des § 249 Abs. 1 bleiben hievon unberüh
   - b) die Z 2 und 3 anzuwenden, so ist dieser Monat als Versicherungsmonat sowohl gemäß Z 2 als auch gemäß Z 3 zu zählen.
 
 ## § 232
-<!-- {"label":"§ 232","id":"NOR40060052","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 232","id":"NOR40211080","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Versicherungsmonate, Arten.**
 § 232. (1) Der einzelne Versicherungsmonat nach § 231 Z 1 gilt als Beitragsmonat der Pflichtversicherung auf Grund einer Erwerbstätigkeit, als Beitragsmonat der freiwilligen Versicherung, als Ersatzmonat oder als Monat einer Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. a bis g und nach § 225 Abs. 1 Z 8, je nachdem, ob Beitragszeiten der Pflichtversicherung auf Grund einer Erwerbstätigkeit, Beitragszeiten der freiwilligen Versicherung, Ersatzzeiten oder Zeiten der Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. a bis g und nach § 225 Abs. 1 Z 8 in dem betreffenden Monat das zeitliche Übergewicht haben. Hat keine der in dem Versicherungsmonat liegenden Arten von Versicherungszeiten das zeitliche Übergewicht, so bestimmt sich die Art des Versicherungsmonates nach der im § 231 Z 1 drittletzter und vorletzter Satz angegebenen Reihenfolge. Ein Versicherungsmonat gemäß § 231 Z 2 und 3 gilt als Ersatzmonat.
@@ -4604,7 +4608,7 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
 - c) der Versicherungsfall die Folge einer anerkannten Dienstbeschädigung im Sinne der versorgungsrechtlichen Vorschriften für Präsenz- oder Ausbildungsdienst Leistende ist.
 
 ## § 236
-<!-- {"label":"§ 236","id":"NOR40043188","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 236","id":"NOR40218686","since":"2020-01-01","amended_by":"BGBl. I Nr. 98/2019"} -->
 
 **Erfüllung der Wartezeit**
 § 236. (1) Die Wartezeit ist erfüllt, wenn am Stichtag (§ 223 Abs. 2) Versicherungsmonate im Sinne des § 235 Abs. 2 in folgender Mindestzahl vorliegen:
@@ -4701,7 +4705,7 @@ Die Tagesbeitragsgrundlage ist mit der Zahl der innerhalb des entsprechenden Kal
 (11) Wenn innerhalb eines Beitragsjahres die Höchstbeitragsgrundlage mit einem anderen Wirksamkeitsbeginn als dem 1. Jänner bzw. dem Beginn des Beitragszeitraumes Jänner geändert wurde, gilt die jeweils höhere Höchstbeitragsgrundlage für das ganze Jahr.
 
 ## § 243
-<!-- {"label":"§ 243","id":"NOR40121030","since":"2005-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 243","id":"NOR40211081","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Beitragsgrundlage in normalen Fällen**
 § 243. (1) Beitragsgrundlage ist
@@ -5410,7 +5414,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 147,46 €)
 § 291. § 269 ist entsprechend anzuwenden.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR40188797","since":"2017-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 292","id":"NOR40225015","since":"2020-01-01","amended_by":"BGBl. I Nr. 73/2020"} -->
 
 **ABSCHNITT V**
 **Ausgleichszulage zu Pensionen aus der Pensionsversicherung**
@@ -5462,7 +5466,7 @@ gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600
 (14) Bestehen begründete Zweifel am gewöhnlichen Aufenthalt im Inland nach Abs. 1, so ist ein Verfahren zur Entziehung der Ausgleichszulage einzuleiten. In diesem Verfahren ist der Beweis für den gewöhnlichen Aufenthalt im Inland von der pensionsbeziehenden Person zu erbringen.
 
 ## § 293
-<!-- {"label":"§ 293","id":"NOR40190821","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
+<!-- {"label":"§ 293","id":"NOR40216121","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
 
 **Richtsätze**
 § 293. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
@@ -5650,7 +5654,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 307b. Entzieht sich der Behinderte den Maßnahmen der Rehabilitation oder vereitelt oder gefährdet er durch sein Verhalten ihren Zweck, so sind, wenn ihm diese Maßnahmen unter Berücksichtigung der Dauer und des Umfanges seiner Ausbildung sowie der von ihm bisher ausgeübten Tätigkeit zumutbar sind, das Übergangsgeld und allfällige Zuschüsse und Zulagen zu versagen.
 
 ## § 307c
-<!-- {"label":"§ 307c","id":"NOR12093835","since":"1994-01-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 307c","id":"NOR40211082","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Vereinbarungen zur Durchführung der Rehabilitation**
 § 307c. Die Pensionsversicherungsträger haben die von ihnen jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern, Dienststellen und Einrichtungen zu koordinieren und aufeinander abzustimmen. Zu diesem Zweck hat der Hauptverband entsprechende Vereinbarungen herbeizuführen sowie in den gemäß § 31 Abs. 5 Z 20 zu erlassenden Richtlinien insbesondere folgendes zu regeln:
@@ -5664,7 +5668,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 - 8. Grundsätze für die Gewährung von Maßnahmen der Rehabilitation für die im § 300 Abs. 1 bezeichneten Pensionsbezieher.
 
 ## § 307d
-<!-- {"label":"§ 307d","id":"NOR40178782","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 307d","id":"NOR40211083","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Gesundheitsvorsorge der Pensionsversicherungsträger**
 § 307d. (1) Die Pensionsversicherungsträger können unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
@@ -5693,7 +5697,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 307f. Der Anspruch auf Pension wird unbeschadet eines allfälligen Ruhens nach § 90 durch die Unterbringung des Erkrankten in einer der im § 307d Abs. 2 genannten Einrichtungen nicht berührt. Familien- und Taggeld nach § 307e werden Pensionisten aus eigener Versicherung (ausgenommen Pensionsberechtigte die in der Pensionsversicherung pflichtversichert sind oder deren Pension gemäß § 90 ruht) und Beziehern von Sonderunterstützung nach dem Sonderunterstützungsgesetz nicht gewährt.
 
 ## § 307g
-<!-- {"label":"§ 307g","id":"NOR40147046","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 307g","id":"NOR40211084","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Kompetenzzentrum Begutachtung**
 § 307g. (1) Für die Erstellung von medizinischen, berufskundlichen und arbeitsmarktbezogenen Gutachten wird bei der Pensionsversicherungsanstalt ein „Kompetenzzentrum Begutachtung“ eingerichtet. Zur Klärung arbeitsmarktbezogener Fragen ist bei Bedarf ein sachkundiger Vertreter/eine sachkundige Vertreterin des Arbeitsmarktservice beizuziehen.
@@ -5817,7 +5821,7 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 (Anm.: § 314a aufgehoben durch BGBl. Nr. 411/1996)
 
 ## § 315
-<!-- {"label":"§ 315","id":"NOR12093847","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
+<!-- {"label":"§ 315","id":"NOR40211085","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **FÜNFTER TEIL.**
 **Beziehungen der Versicherungsträger (des Hauptverbandes) zueinander und Ersatzleistungen. Haftung des Dienstgebers bei Arbeitsunfällen.**
@@ -5849,7 +5853,7 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 (5) In der Krankenversicherung nach § 472 Abs. 1 und 2 sind von den Bestimmungen des Fünften Teiles die §§ 315 bis 319 mit der Maßgabe entsprechend anzuwenden, daß bei der Berechnung des Ersatzanspruches nach § 317 Abs. 1 an die Stelle des Krankengeldes ein Sechzigstel des Monatsentgeltes tritt.
 
 ## § 318
-<!-- {"label":"§ 318","id":"NOR12093850","since":"1956-01-01"} -->
+<!-- {"label":"§ 318","id":"NOR40211086","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Festsetzung des Inhaltes der Vereinbarung (§ 317 Abs. 3) durch das Bundesministerium für soziale Verwaltung.**
 § 318. (1) Das Bundesministerium für soziale Verwaltung bestimmt nach Anhörung des Hauptverbandes den Inhalt der Vereinbarung gemäß § 317 Abs. 3, insbesondere die Höhe des Pauschbetrages, wenn
@@ -5865,7 +5869,7 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 (2) Der Ersatzanspruch ist ausgeschlossen, wenn er nicht spätestens sechs Monate nach Beendigung der Leistungen bei dem zum Ersatz Verpflichteten geltend gemacht wird. Hat der Ersatzberechtigte ohne sein Verschulden erst nach Ablauf dieser Zeit davon Kenntnis erhalten, daß die Voraussetzungen für einen Ersatzanspruch zutreffen, so kann er noch innerhalb von zwei Wochen nach dem Tage, an dem er diese Kenntnis erlangt hat, den Anspruch geltend machen.
 
 ## § 319a
-<!-- {"label":"§ 319a","id":"NOR40211087","since":"2019-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 319a","id":"NOR40211206","since":"2020-01-01"} -->
 
 **Besonderer Pauschbetrag**
 § 319a. (1) Die Ersatzansprüche im Verhältnis zwischen den Gebietskrankenkassen, Betriebskrankenkassen – ausgenommen die Betriebskrankenkasse der Wiener Verkehrsbetriebe – sowie der Versicherungsanstalt für Eisenbahnen und Bergbau, soweit nicht Abs. 6 anzuwenden ist, zu der Allgemeinen Unfallversicherungsanstalt werden durch die Zahlung eines jährlichen Pauschbetrages abgegolten; zwischen diesen Versicherungsträgern sind die Bestimmungen der §§ 315 bis 319 nicht anzuwenden.
@@ -5889,7 +5893,7 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 § 320b. Ersatzansprüche der Versicherungsträger untereinander sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, bei sonstigem Verlust des Anspruches binnen sechs Jahren von dem Tag an, an dem der Versicherungsträger die letzte Leistung erbracht hat, geltend zu machen.
 
 ## § 321
-<!-- {"label":"§ 321","id":"NOR40203997","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 321","id":"NOR40211088","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **4. UNTERABSCHNITT.**
 **Zusammenarbeit der Versicherungsträger (des Hauptverbandes).**
@@ -5899,14 +5903,14 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 (3) Gewährt ein Träger der Unfallversicherung einem Berechtigten, der eine Rente aus der Pensionsversicherung bezieht, Rente oder Anstaltspflege aus der Unfallversicherung oder treten Änderungen hierin ein, so ist der Träger der Pensionsversicherung unverzüglich zu benachrichtigen.
 
 ## § 322
-<!-- {"label":"§ 322","id":"NOR40178785","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 322","id":"NOR40211089","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verpflegskosten in den Einrichtungen der Sozialversicherungsträger.**
 § 322. (1) Die Versicherungsträger, die Krankenanstalten, Heil(Kur)anstalten sowie ähnliche Einrichtungen betreiben, sollen mit anderen Versicherungsträgern, die diese Einrichtungen für ihre Versicherten in Anspruch nehmen, über die zu ersetzenden Verpflegskosten Vereinbarungen treffen.
 (2) Kommt eine Vereinbarung im Sinne des Abs. 1 nicht zustande, setzt der Hauptverband die Verpflegskosten mit verbindlicher Wirkung fest.
 
 ## § 322a
-<!-- {"label":"§ 322a","id":"NOR40178786","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 322a","id":"NOR40211675","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Belastungsausgleich der Krankenversicherungsträger für den Aufwand für Anstaltspflege**
 § 322a. (1) Die sich aus der Durchführung der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger werden über ein vom Hauptverband zu führendes Verrechnungskonto nach Maßgabe der folgenden Abs. 2 bis 7 ausgeglichen.
@@ -5919,7 +5923,7 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 (8) Übersteigen die Differenzbeträge nach Abs. 6 die Summe der Ansprüche nach Abs. 5, hat der Hauptverband die betreffenden Krankenversicherungsträger aufzufordern, nur die dem tatsächlichen Erfordernis entsprechend anteilig gekürzten Differenzbeträge (Abs. 6) bis 30. November eines jeden Folgejahres auf das Verrechnungskonto einzuzahlen; er hat ferner die gemäß Abs. 5 geltend gemachten Ansprüche voll zu befriedigen.
 
 ## § 322b
-<!-- {"label":"§ 322b","id":"NOR40094999","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 322b","id":"NOR40211090","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Belastungsausgleich der Krankenversicherungsträger für die zusätzlichen Aufwände aus der Einführung der Obergrenze bei Rezeptgebühren**
 § 322b. (1) Der Hauptverband hat jährlich bis zum 31. Oktober für das jeweils vorangegangene Kalenderjahr, erstmals zum 31. Oktober 2009, zu ermitteln, wie hoch die Ausfälle an Rezeptgebühren für jeden Krankenversicherungsträger nach diesem Bundesgesetz, dem GSVG und dem BSVG waren. Die Beträge sind kaufmännisch auf volle tausend Euro zu runden.
@@ -6064,7 +6068,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (2) Im übrigen gelten für die Verjährung der Ersatzansprüche die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 338
-<!-- {"label":"§ 338","id":"NOR40196111","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 338","id":"NOR40211091","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **SECHSTER TEIL.**
 **Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu den Angehörigen der Gesundheitsberufe und anderen Vertragspartnerinnen und Vertragspartnern**
@@ -6079,14 +6083,14 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (5) Weder durch Vertrag im Sinne des Sechsten Teiles noch durch Nebenabrede kann die Kontrolle der Vertragspartner/innen durch die Versicherungsträger und der Einsatz einzelner Kontrollinstrumente durch die Versicherungsträger ausgeschlossen werden.
 
 ## § 339
-<!-- {"label":"§ 339","id":"NOR40196112","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 339","id":"NOR40211092","since":"2020-01-01"} -->
 
 **Errichtung, Erwerbung oder Erweiterung von Ambulatorien durch die Träger der Krankenversicherung**
 § 339. (1) Vor der beabsichtigten Errichtung, Erwerbung oder Erweiterung von Ambulatorien (§ 2 Abs. 1 Z. 7 des Bundesgesetzes über Krankenanstalten und Kuranstalten) haben die Träger der Krankenversicherung das Einvernehmen mit der in Betracht kommenden örtlich zuständigen Ärztekammer bzw. der Österreichischen Zahnärztekammer herzustellen. Kommt ein Einvernehmen innerhalb von drei Monaten nach der diesbezüglichen Anzeige des Krankenversicherungsträgers nicht zustande, so ist über Ersuchen des Krankenversicherungsträgers oder der zuständigen gesetzlichen beruflichen Vertretung innerhalb weiterer drei Monate der Versuch zu unternehmen, das Einvernehmen zwischen dem Hauptverband und der Österreichischen Ärztekammer bzw. der Österreichischen Zahnärztekammer herzustellen. Die beiden Fristen verkürzen sich um die Dauer eines Auswahlverfahrens nach § 14 des Primärversorgungsgesetzes (PrimVG), BGBl. I Nr. 131/2017.
 (2) Ein nach Abs. 1 erzieltes Einvernehmen ist schriftlich festzuhalten.
 
 ## § 340
-<!-- {"label":"§ 340","id":"NOR40121041","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 340","id":"NOR40211093","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT II.**
 **Beziehungen der Träger der Sozialversicherung (Hauptverband) zu den Ärztinnen/Ärzten und Zahnärztinnen/Zahnärzten**
@@ -6098,13 +6102,13 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (3) Die Aufgaben und die Tätigkeit des Bundes-Ärzteausschusses und der Landes-Ärzteausschüsse regeln Geschäftsordnungen, die zwischen der Österreichischen Ärztekammer und dem Hauptverband vereinbart werden.
 
 ## § 340a
-<!-- {"label":"§ 340a","id":"NOR40114518","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 340a","id":"NOR40211094","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Elektronische Abrechnung**
 § 340a. Die Vertragsärzte sind verpflichtet, spätestens ab 1. Jänner 2003 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen. Der Hauptverband hat diese Grundsätze im übertragenen Wirkungsbereich festzusetzen und im Internet kundzumachen. Bei der Festsetzung der Grundsätze unterliegt er den Weisungen des Bundesministers für Gesundheit.
 
 ## § 341
-<!-- {"label":"§ 341","id":"NOR40023712","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 341","id":"NOR40211095","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Gesamtverträge.**
 § 341. (1) Die Beziehungen zwischen den Trägern der Krankenversicherung und den freiberuflich tätigen Ärzten sowie den Gruppenpraxen werden jeweils durch Gesamtverträge geregelt. Diese sind für die Träger der Krankenversicherung durch den Hauptverband mit den örtlich zuständigen Ärztekammern abzuschließen. Die Gesamtverträge bedürfen der Zustimmung des Trägers der Krankenversicherung, für den der Gesamtvertrag abgeschlossen wird. Die Österreichische Ärztekammer kann mit Zustimmung der beteiligten Ärztekammer den Gesamtvertrag mit Wirkung für diese abschließen.
@@ -6113,7 +6117,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (4) Für Verträge zwischen den Trägern der Unfall- und Pensionsversicherung und den freiberuflich tätigen Ärzten oder den Gruppenpraxen zum Zwecke der Leistungserbringung (§ 338 Abs. 2 erster Satz) gelten unbeschadet der Bestimmungen des § 343b die Abs. 1 und 3 entsprechend.
 
 ## § 342
-<!-- {"label":"§ 342","id":"NOR40196113","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 342","id":"NOR40211096","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Inhalt der Gesamtverträge.**
 § 342. (1) Die zwischen dem Hauptverband und den Ärztekammern abzuschließenden Gesamtverträge haben nach Maßgabe der nachfolgenden Bestimmungen insbesondere folgende Gegenstände zu regeln:
@@ -6147,7 +6151,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 jeweils bei Freiwerden einer geeigneten Planstelle zu reduzieren.
 
 ## § 342a
-<!-- {"label":"§ 342a","id":"NOR40196114","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 342a","id":"NOR40211097","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Sonderregelungen für Gruppenpraxen, die keine Primärversorgungseinheiten sind**
 § 342a. (1) Ergänzend zu den §§ 341 und 342 sind in den Gesamtverträgen für Vertrags-Gruppenpraxen spezielle Regelungen im Hinblick auf deren spezifische Versorgungsaufgaben (insbesondere hinsichtlich Öffnungszeiten und Leistungsspektren) und Honorierung vorzusehen.
@@ -6161,7 +6165,7 @@ jeweils bei Freiwerden einer geeigneten Planstelle zu reduzieren.
 (5) Ist für eine Gruppenpraxis kein Gruppenpraxis-Gesamtvertrag anwendbar, so können zur Sicherstellung oder Verbesserung des Sachleistungsangebotes vom Hauptverband unter Bedachtnahme auf die Regionalen Strukturpläne Gesundheit (RSG) für die Träger der Krankenversicherung Sonder-Einzelverträge mit Gruppenpraxen nach einheitlichen Grundsätzen abgeschlossen werden. Ein solcher Sonder-Einzelvertrag bedarf der Zustimmung des Krankenversicherungsträgers, für den er abgeschlossen wird, und der zuständigen Ärztekammer. Der Sonder-Einzelvertrag hat insbesondere die Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie erforderlichenfalls Bereitschaftszeiten sowie das Leistungsspektrum festzulegen.
 
 ## § 342b
-<!-- {"label":"§ 342b","id":"NOR40196135","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 342b","id":"NOR40211098","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Primärversorgungs-Gesamtvertrag für Primärversorgungseinheiten betreffend ärztliche Hilfe und dessen Inhalt**
 § 342b. (1) Die Beziehungen der Träger der Krankenversicherung nach diesem oder einem anderen Bundesgesetz zu Primärversorgungseinheiten im Sinne des Primärversorgungsgesetzes, sofern diese nicht in der Organisationsform von selbständigen Ambulatorien (§ 2 Abs. 1 Z 5 KAKuG) betrieben werden, werden betreffend die ärztliche Hilfe, unbeschadet des Abs. 4, durch einen bundesweit einheitlichen Gesamtvertrag geregelt. Dieser Gesamtvertrag ist für die Träger der Krankenversicherung durch den Hauptverband mit der Österreichischen Ärztekammer für die Landesärztekammern auf unbestimmte Zeit abzuschließen. Er kann vom Hauptverband und der Österreichischen Ärztekammer zum Ende eines jeden Kalenderhalbjahres unter Einhaltung einer dreimonatigen Kündigungsfrist schriftlich gekündigt werden.
@@ -6181,7 +6185,7 @@ jeweils bei Freiwerden einer geeigneten Planstelle zu reduzieren.
 (6) Der Bestand oder die Kündigungsfristen eines nach dieser Bestimmung abgeschlossenen Gesamtvertrags oder eines Teiles davon können nicht rechtswirksam an den Bestand oder die Kündigungsfristen eines anderen nach dem Sechsten Teil dieses Bundesgesetzes abgeschlossenen Gesamtvertrags gebunden werden.
 
 ## § 342c
-<!-- {"label":"§ 342c","id":"NOR40196136","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 342c","id":"NOR40211099","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Vertragliche Beziehungen zu Primärversorgungseinheiten nach § 8 Abs. 1 Z 1 und 3 des Primärversorgungsgesetzes**
 § 342c. (1) Die vertraglichen Beziehungen zu Primärversorgungseinheiten nach § 8 Abs. 1 Z 1 und 3 des Primärversorgungsgesetzes werden durch die in den folgenden Absätzen enthaltenen Bestimmungen geregelt. Der Vertragsinhalt des Primärversorgungsvertrags und des Primärversorgungs-Einzelvertrags bestimmt sich nach § 8 des Primärversorgungsgesetzes.
@@ -6214,14 +6218,14 @@ Die gekündigte Primärversorgungseinheit kann innerhalb von zwei Wochen die Kü
 (13) Kommt bis 31. Dezember 2018 für die ärztlichen Leistungen ein Gesamtvertrag nach § 342b mit Wirksamkeit 1. Juli 2019 nicht zustande oder tritt danach ein vertragsloser Zustand ein, so kann der Hauptverband unter Bedachtnahme auf die Regionalen Strukturpläne Gesundheit (RSG) für die Träger der Krankenversicherung nach diesem oder einem anderen Bundesgesetz Primärversorgungs-Sonderverträge mit Primärversorgungseinheiten nach § 8 Abs. 3 und 5 des Primärversorgungsgesetzes nach einheitlichen Grundsätzen abschließen. Ein solcher Primärversorgungs-Sondervertrag bedarf der Zustimmung des Krankenversicherungsträgers, für den er abgeschlossen wird, und der zuständigen Ärztekammer. Der Primärversorgungs-Sondervertrag hat insbesondere die in den §§ 4 bis 6 des Primärversorgungsgesetzes vorgesehenen Anforderungen und den Leistungsumfang zu konkretisieren, im Übrigen sind die Bestimmungen der Abs. 1 bis 12 sinngemäß anzuwenden.
 
 ## § 342d
-<!-- {"label":"§ 342d","id":"NOR40196115","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 342d","id":"NOR40211100","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Gesamtvertragliche Regelung betreffend Turnusärztinnen und ärzte in Ausbildung bei Vertragsärztinnen und ärzten und in Vertragsgruppenpraxen**
 § 342d. (1) Zwischen dem Hauptverband für alle Krankenversicherungsträger und der Österreichischen Ärztekammer für sich und die Landesärztekammern ist eine für die Vertragsparteien verbindliche gesamtvertragliche Regelung über den Einsatz von Turnusärztinnen und ärzten bei Vertragsärztinnen und ärzten und in Vertragsgruppenpraxen abzuschließen.
 (2) Dieser Gesamtvertrag hat insbesondere Art, Umfang und Grundsätze der Verrechenbarkeit jener Leistungen zu regeln, welche von Turnusärztinnen und ärzten für Vertragsärztinnen und ärzte und Vertragsgruppenpraxen auf Kosten der Krankenversicherungsträger erbracht werden können. Bis zum 30. Juni 2016 ist ein Gesamtvertrag abzuschließen.
 
 ## § 342e
-<!-- {"label":"§ 342e","id":"NOR40213161","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
+<!-- {"label":"§ 342e","id":"NOR40264360","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Gesamtvertragliche Regelung betreffend angestellte Ärztinnen/Ärzte in Vertragsordinationen und Vertragsgruppenpraxen**
 § 342e. (1) Zwischen dem Hauptverband für alle Krankenversicherungsträger und der Österreichischen Ärztekammer für sich und die Landesärztekammern ist eine für die Vertragsparteien verbindliche gesamtvertragliche Regelung über den Einsatz von angestellten Ärztinnen/Ärzten nach § 47a des Ärztegesetzes 1998 bei Vertragsärztinnen/Vertragsärzte sowie Vertragsgruppenpraxen abzuschließen.
@@ -6229,7 +6233,7 @@ Die gekündigte Primärversorgungseinheit kann innerhalb von zwei Wochen die Kü
 (3) Ist ein solcher Gesamtvertrag nicht anwendbar, so müssen Regelungen über die Verrechenbarkeit von Leistungen, die von angestellten Ärztinnen/Ärzten für Vertragsärztinnen/Vertragsärzte sowie Vertragsgruppenpraxen auf Kosten der Krankenversicherungsträger erbracht werden, im jeweiligen Einzelvertrag erfolgen.
 
 ## § 343
-<!-- {"label":"§ 343","id":"NOR40196116","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 343","id":"NOR40211101","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Aufnahme der Ärzte in den Vertrag und Auflösung des Vertragsverhältnisses.**
 § 343. (1) Die Auswahl der Vertragsärztinnen/Vertragsärzte und der Vertrags-Gruppenpraxen und der Abschluss der Einzelverträge zwischen dem zuständigen Träger der Krankenversicherung und dem Arzt/der Ärztin oder der Gruppenpraxis erfolgt nach den Bestimmungen des Gesamtvertrages und im Einvernehmen mit der zuständigen Ärztekammer. Diese Einzelverträge sind sodann für alle Gebiets- und Betriebskrankenkassen sowie für die Sozialversicherungsanstalt der Bauern wirksam. Die Einzelvertragsparteien können abweichend von § 341 Abs. 3 mit Zustimmung der zuständigen Ärztekammer ergänzende oder abweichende Regelungen hinsichtlich Art, Umfang und Honorierung der vertragsärztlichen Tätigkeit insbesondere im Zusammenhang mit der Festlegung der Öffnungszeiten, für Spitalsambulanzen entlastende Leistungen, oder für dislozierte Standorte treffen. Wurden in einem Zulassungsverfahren nach § 52c ÄrzteG 1998 oder § 26b Abs. 1 ZÄG Auflagen erteilt, so sind diese Inhalt des jeweiligen Einzelvertrages. Einzelverträge, die nicht im Rahmen der jeweils nach § 342 Abs. 1 Z 1 vereinbarten Zahl und örtlichen Verteilung abgeschlossen werden, bedürfen zu ihrer Wirksamkeit der Zustimmung des Hauptverbandes und der zuständigen Ärztekammer, bei Nichteinigung der Zustimmung des Hauptverbandes und der Österreichischen Ärztekammer. Mit approbierten Ärztinnen/Ärzten (§ 44 Abs. 1 ÄrzteG 1998) kann kein Einzelvertrag abgeschlossen werden, es sei denn, der Arzt/die Ärztin hat gemäß Artikel 29 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen das Recht erworben, den ärztlichen Beruf als Arzt/Ärztin für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben.
@@ -6254,7 +6258,7 @@ In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 61/2010)
 
 ## § 343a
-<!-- {"label":"§ 343a","id":"NOR40023720","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 343a","id":"NOR40211102","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Gesamtvertrag für die Durchführung der Untersuchungen nach den §§ 132a und 132b sowie der sonstigen Maßnahmen zur Erhaltung der Volksgesundheit nach § 132c Abs. 1 Z 1**
 § 343a. (1) Zwischen dem Hauptverband und der Österreichischen Ärztekammer ist ein für die Vertragsparteien verbindlicher Gesamtvertrag abzuschließen, der die Durchführung der Untersuchungen nach den §§ 132a und 132b sowie der sonstigen Maßnahmen zur Erhaltung der Volksgesundheit nach § 132c Abs. 1 Z 1 regelt und der die Vergütung der ärztlichen Leistungen vorsieht; dieser Gesamtvertrag bedarf der Zustimmung der beteiligten Träger der Krankenversicherung und der beteiligten Ärztekammern.
@@ -6262,7 +6266,7 @@ In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 (3) Im übrigen gelten die Bestimmungen der §§ 338 bis 351 sinngemäß, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist.
 
 ## § 343b
-<!-- {"label":"§ 343b","id":"NOR40049785","since":"2005-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 343b","id":"NOR40211103","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Gesamtvertrag für die Durchführung der arbeitsmedizinischen Betreuung**
 § 343b. (1) Zwischen dem Hauptverband und der Österreichischen Ärztekammer ist ein für die Vertragsparteien verbindlicher Gesamtvertrag abzuschließen, der für die arbeitsmedizinische Betreuung gemäß § 172 Abs. 1 die Tätigkeiten und die Vergütung der freiberuflich tätigen Ärzte regelt; dieser Gesamtvertrag bedarf der Zustimmung der Allgemeinen Unfallversicherungsanstalt sowie der Versicherungsanstalt für Eisenbahnen und Bergbau.
@@ -6270,7 +6274,7 @@ In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 (3) Im übrigen gelten die Bestimmungen der §§ 338 bis 351 sinngemäß, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist.
 
 ## § 343c
-<!-- {"label":"§ 343c","id":"NOR40161663","since":"2015-07-01","amended_by":"BGBl. I Nr. 28/2014"} -->
+<!-- {"label":"§ 343c","id":"NOR40211104","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **2. Unterabschnitt**
 **Zahnärztinnen/Zahnärzte**
@@ -6279,7 +6283,7 @@ In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 (2) Die gemäß Abs. 1 festgesetzten Richttarife sind für alle in einem Vertragsverhältnis stehenden freiberuflich tätigen Zahnärzte/Zahnärztinnen und Dentisten/Dentistinnen oder Vertrags-Gruppenpraxen verbindlich.
 
 ## § 343d
-<!-- {"label":"§ 343d","id":"NOR40165605","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 343d","id":"NOR40211105","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zahnärzte/Zahnärztinnen**
 § 343d. (1) Auf die Beziehungen zwischen den Trägern der Krankenversicherung und den Angehörigen des zahnärztlichen Berufs nach dem Zahnärztegesetz finden die Bestimmungen dieses Abschnittes mit der Maßgabe Anwendung, dass
@@ -6292,7 +6296,7 @@ In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 - 2. die Kanzleigeschäfte der in den §§ 344 und 345 vorgesehenen Kommissionen kalenderjährlich abwechselnd von den Landeszahnärztekammern und den Gebietskrankenkassen jener Länder zu führen sind, in denen die betreffende Kommission eingerichtet ist oder im Einzelfall einzurichten ist.
 
 ## § 343e
-<!-- {"label":"§ 343e","id":"NOR40178787","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 343e","id":"NOR40211106","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Vertragliche Regelung für die Durchführung von Kieferregulierungen für Kinder und Jugendliche**
 § 343e. (1) Zwischen dem Hauptverband und der Österreichischen Zahnärztekammer ist ein Gesamtvertrag abzuschließen, der die Erbringung der Leistung nach § 153a regelt. Dieser Gesamtvertrag wird nur dann wirksam, wenn eine in ihm unter Bedachtnahme auf eine regional ausgewogene Versorgung festzusetzende Anzahl von Zahnärzten/Zahnärztinnen Einzelverträge nach diesem Gesamtvertrag abgeschlossen hat und damit eine flächendeckende Sachleistungsversorgung nach § 153a gewährleistet werden kann.
@@ -6301,7 +6305,7 @@ In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 (4) Ist die flächendeckende ausgewogene Sachleistungsversorgung nach Abs. 1 oder 3 insbesondere auf Grund der Auflösung von Vertragsverhältnissen nicht mehr gegeben, so gilt der Gesamtvertrag als gekündigt. Dies ist dann anzunehmen, wenn die Sachleistungsversorgung durch Einzelverträge auf Grund des Gesamtvertrages weniger als zwei Drittel des Leistungsbedarfes der Kinder und Jugendlichen abdeckt. Der Hauptverband hat diese Tatsache im Internet kundzumachen. § 348 ist mit der Maßgabe anzuwenden, dass Umfang, Höhe und Ausmaß des Leistungsbedarfes nicht Gegenstand des Verfahrens ist, keine Vertragsänderung festgesetzt werden kann und die Antragstellung innerhalb von vier Wochen nach der Kundmachung durch den Hauptverband zu erfolgen hat.
 
 ## § 343f
-<!-- {"label":"§ 343f","id":"NOR40161669","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+<!-- {"label":"§ 343f","id":"NOR40211107","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Preistransparenz**
 § 343f. Die Anbieter/Anbieterinnen von Kieferregulierungen sollen die Preise für die von ihnen angebotenen Leistungen der Kieferregulierung nach § 153a, 94a GSVG, 95a BSVG und 69a B-KUVG jährlich dem Hauptverband oder der Österreichischen Zahnärztekammer bekanntgeben. Die Österreichische Zahnärztekammer hat die bei ihr eingelangten Meldungen dem Hauptverband zur Verfügung zu stellen. Der Hauptverband hat alle ihm diesbezüglich gemeldeten Angaben im Internet zu veröffentlichen.
@@ -6317,7 +6321,7 @@ In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 130/2013)
 
 ## § 345
-<!-- {"label":"§ 345","id":"NOR40196117","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 345","id":"NOR40211108","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Landesschiedskommission**
 § 345. (1) Für jedes Land ist auf Dauer eine Landesschiedskommission zu errichten. Diese besteht aus einem Richter/einer Richterin des Ruhestandes als Vorsitzenden und vier Beisitzern/Beisitzerinnen. Der/Die Vorsitzende soll durch längere Zeit hindurch in Arbeits- und Sozialrechtssachen tätig gewesen sein. Er/Sie ist vom Bundesminister für Justiz jeweils auf fünf Jahre zu bestellen. Je zwei Beisitzer/Beisitzerinnen werden im Einzelfall von der zuständigen Ärztekammer und dem Hauptverband entsendet.
@@ -6327,7 +6331,7 @@ In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 - 3. zur Entscheidung bei Anträgen nach § 343 Abs. 1b.
 
 ## § 346
-<!-- {"label":"§ 346","id":"NOR40153359","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+<!-- {"label":"§ 346","id":"NOR40211109","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Bundesschiedskommission**
 § 346. (1) Zur Entscheidung über Angelegenheiten nach § 348 Abs. 1 ist eine Bundesschiedskommission zu errichten.
@@ -6343,7 +6347,7 @@ Wird ein Mitglied enthoben, ist sein/ihr Stellvertreter für die Dauer eines lau
 (6) Die Mitglieder der Bundesschiedskommission sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Der Bundesminister für Gesundheit hat das Recht, sich über alle Gegenstände der Geschäftsführung zu unterrichten.
 
 ## § 347
-<!-- {"label":"§ 347","id":"NOR40211110","since":"2019-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 347","id":"NOR40211207","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Allgemeine Bestimmungen über die Kommissionen.**
 § 347. (1) Für die Vorsitzenden der in den §§ 344 bis 346 genannten Kommissionen ist je ein Stellvertreter/eine Stellvertreterin, für die Mitglieder dieser Kommissionen sind je zwei Stellvertreter/Stellvertreterinnen von den gleichen Organen und auf die gleiche Weise zu bestellen wie jene. Als Mitglieder der Kommissionen können auch Funktionäre und Arbeitnehmer/Arbeitnehmerinnen der jeweiligen gesetzlichen Interessenvertretungen bestellt (entsendet) werden.
@@ -6362,7 +6366,7 @@ Wird ein Mitglied enthoben, ist sein/ihr Stellvertreter für die Dauer eines lau
 § 347a. Gegen einen Bescheid der Paritätischen Schiedskommissionen, der Landesschiedskommissionen und der Bundesschiedskommission und wegen Verletzung ihrer Entscheidungspflicht kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 
 ## § 347b
-<!-- {"label":"§ 347b","id":"NOR40167637","since":"2015-01-14","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 347b","id":"NOR40211111","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Bundesverwaltungsgericht, Mitwirkung fachkundiger Laienrichter/Laienrichterinnen**
 § 347b. (1) Die Entscheidung des Bundesverwaltungsgerichts hat in Angelegenheiten nach § 347a durch einen Senat zu erfolgen, der aus dem/der Senatsvorsitzenden und vier fachkundigen Laienrichtern/Laienrichterinnen besteht, wobei davon zwei Ärzte/Ärztinnen sind und zwei spezifische Kenntnisse auf dem Gebiet des Gesundheits- und des Sozialversicherungswesens haben müssen. Die Zusammensetzung der Laienrichter/Laienrichterinnen im Senat hat das paritätische Nominierungsrecht nach Abs. 2 abzubilden.
@@ -6370,7 +6374,7 @@ Wird ein Mitglied enthoben, ist sein/ihr Stellvertreter für die Dauer eines lau
 (3) Die Kosten des Verfahrens tragen je zur Hälfte die in Betracht kommende gesetzliche Interessenvertretung und der beteiligte Versicherungsträger (Hauptverband).
 
 ## § 348
-<!-- {"label":"§ 348","id":"NOR40196118","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 348","id":"NOR40211112","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Festsetzung des Inhaltes eines Gesamtvertrags oder einer gesamtvertraglichen Honorarvereinbarung nach § 342b Abs. 4 durch die Bundesschiedskommission**
 § 348. (1) Auf Antrag der Österreichischen Ärztekammer oder des Hauptverbandes setzt die Bundesschiedskommission den Inhalt eines aufgekündigten Gesamtvertrags oder einer gesamtvertraglichen Honorarvereinbarung nach § 342b Abs. 4 für höchstens drei Monate – gerechnet vom Tage der Entscheidung – fest. Dieser Antrag kann gestellt werden, wenn sechs Wochen vor Ablauf der Geltungsdauer des Gesamtvertrags oder der gesamtvertraglichen Honorarvereinbarung ein neuer Gesamtvertrag oder eine neue gesamtvertragliche Honorarvereinbarung nicht geschlossen wurde und wenn die Geltungsdauer des aufgekündigten Gesamtvertrags oder der gesamtvertraglichen Honorarvereinbarung noch nicht abgelaufen ist. Der Inhalt des festgesetzten Gesamtvertrags oder der gesamtvertraglichen Honorarvereinbarung ist vom Hauptverband im Internet zu veröffentlichen.
@@ -6379,7 +6383,7 @@ Wird ein Mitglied enthoben, ist sein/ihr Stellvertreter für die Dauer eines lau
 (4) Die Österreichische Ärztekammer und der Hauptverband sind Parteien des Verfahrens vor dem Bundesverwaltungsgericht. Ihnen kommt auch die Berechtigung zu, gegen das Erkenntnis des Bundesverwaltungsgerichts Revision an den Verwaltungsgerichtshof zu erheben.
 
 ## § 348a
-<!-- {"label":"§ 348a","id":"NOR40153362","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+<!-- {"label":"§ 348a","id":"NOR40211113","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT III**
 **Beziehungen der Krankenversicherungsträger (des Hauptverbandes) zu den Apothekern**
@@ -6396,7 +6400,7 @@ Wird ein Mitglied enthoben, ist sein/ihr Stellvertreter für die Dauer eines lau
 (4) Im Gesamtvertrag können auch Beziehungen zwischen den Krankenversicherungsträgern und dem Hauptverband einerseits, der Österreichischen Apothekerkammer und der Pharmazeutischen Gehaltskasse für Österreich andererseits geregelt werden. Soweit der Gesamtvertrag Beziehungen der Pharmazeutischen Gehaltskasse regelt, bedarf er deren Zustimmung.
 
 ## § 348b
-<!-- {"label":"§ 348b","id":"NOR12093891","since":"1986-01-01","amended_by":"BGBl. Nr. 111/1986"} -->
+<!-- {"label":"§ 348b","id":"NOR40211114","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Auflösung des Gesamtvertrages**
 § 348b. (1) Der Gesamtvertrag kann vom Hauptverband mit Zustimmung der Krankenversicherungsträger oder von der Österreichischen Apothekerkammer namens der Apotheker unter Einhaltung einer dreimonatigen Kündigungsfrist zum Ende jedes Kalendervierteljahres schriftlich gekündigt werden.
@@ -6404,7 +6408,7 @@ Wird ein Mitglied enthoben, ist sein/ihr Stellvertreter für die Dauer eines lau
 (3) Für einen nach Abs. 1 oder Abs. 2 aufgekündigten Gesamtvertrag gilt § 348 sinngemäß.
 
 ## § 348c
-<!-- {"label":"§ 348c","id":"NOR40153363","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+<!-- {"label":"§ 348c","id":"NOR40211115","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Beendigung von Vertragsbeziehungen**
 § 348c. (1) Der Gesamtvertrag kann durch den Hauptverband namens der Krankenversicherungsträger gegenüber einem Apotheker zum Ende jedes Kalendervierteljahres unter Einhaltung einer einmonatigen Kündigungsfrist teilgekündigt werden, wenn eine so beharrliche oder eine so schwerwiegende Verletzung des Gesamtvertrages vorliegt, daß die Aufrechterhaltung vertraglicher Beziehungen für die hauptsächlich betroffenen Krankenversicherungsträger nicht mehr zumutbar ist. Die Kündigung ist schriftlich auszusprechen und zu begründen.
@@ -6412,7 +6416,7 @@ Wird ein Mitglied enthoben, ist sein/ihr Stellvertreter für die Dauer eines lau
 (3) Der/Die gekündigte Apotheker/Apothekerin kann die Teilkündigung innerhalb von zwei Wochen beim Schlichtungsausschuss mit Einspruch anfechten. Der Schlichtungsausschuss hat die Kündigung für unwirksam zu erklären, wenn die in Abs. 1 genannten Kündigungsgründe nicht vorliegen. Der Einspruch hat bis zur Entscheidung des Schlichtungsausschusses aufschiebende Wirkung. Die Bundesschiedskommission kann in solchen Fällen erst nach Entscheidung des Schlichtungsausschusses und nur durch den Hauptverband oder die Österreichische Apothekerkammer innerhalb von sechs Wochen angerufen werden. Trifft der Schlichtungsausschuss innerhalb von sechs Monaten keine Entscheidung, so kann die Bundesschiedskommission auch von den Verfahrensparteien angerufen werden.
 
 ## § 348d
-<!-- {"label":"§ 348d","id":"NOR40167638","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 348d","id":"NOR40211116","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 348d. (1) Die Vertragsbeziehungen zwischen den Krankenversicherungsträgern und einem Apotheker enden ohne Kündigung im Falle des
 - 1. Ausscheidens dieses Apothekers aus der Apothekenleitung,
@@ -6431,7 +6435,7 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (5) Die nach dem Apothekengesetz zuständigen Behörden haben bei Veränderungen in der Leitung einer Apotheke Name und Anschrift jedes Apothekers (§ 348a Abs. 2) sowie den Namen der Apotheke sofort nach Bekanntwerden an den Hauptverband und an die Österreichische Apothekerkammer zu übermitteln.
 
 ## § 348e
-<!-- {"label":"§ 348e","id":"NOR40153365","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+<!-- {"label":"§ 348e","id":"NOR40211117","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verfahren bei Streitigkeiten**
 § 348e. (1) Zur Schlichtung und Entscheidung von Streitigkeiten über die Auslegung oder über die Anwendung des bestehenden Gesamtvertrages zwischen dem Hauptverband oder einem Krankenversicherungsträger einerseits, der Österreichischen Apothekerkammer oder der Pharmazeutischen Gehaltskasse andererseits, ist der Schlichtungsausschuss zuständig. Die Bundesschiedskommission kann in solchen Fällen erst nach Entscheidung des Schlichtungsausschusses oder wenn dieser innerhalb von sechs Monaten keine Entscheidung trifft und nur durch den Hauptverband oder die Österreichische Apothekerkammer innerhalb von sechs Wochen angerufen werden.
@@ -6446,13 +6450,13 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (2) Gegen Entscheidungen der Bundesschiedskommission nach diesem Abschnitt und im Falle der Verletzung ihrer Entscheidungspflicht ist Beschwerde an das Bundesverwaltungsgericht zulässig, wobei § 347b mit der Maßgabe anzuwenden ist, dass die Österreichische Apothekerkammer ein zur selbstständigen Berufsausübung berechtigtes Kammermitglied mit Kenntnissen im Gesundheits- und Sozialversicherungsbereich als Laienrichter/Laienrichterin vorschlägt.
 
 ## § 348g
-<!-- {"label":"§ 348g","id":"NOR40114522","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 348g","id":"NOR40211118","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Elektronische Abrechnung**
 § 348g. Die Vertragspartner nach diesem Abschnitt sind verpflichtet, spätestens ab 1. Jänner 2004 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen. Der Hauptverband hat diese Grundsätze im übertragenen Wirkungsbereich festzusetzen und im Internet kundzumachen. Bei der Festsetzung der Grundsätze unterliegt er den Weisungen des Bundesministers für Gesundheit.
 
 ## § 349
-<!-- {"label":"§ 349","id":"NOR40178789","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 349","id":"NOR40211119","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT IV**
 **Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu anderen Vertragspartnern.**
@@ -6467,13 +6471,13 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (5) Bei den Vereinbarungen über die Vergütungen der Tätigkeiten sind die im Rahmen der Planung der Gesundheitsversorgungsstruktur beschlossenen Qualitätsvorgaben einzubeziehen.
 
 ## § 349a
-<!-- {"label":"§ 349a","id":"NOR40114524","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 349a","id":"NOR40211120","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Elektronische Abrechnung**
 § 349a. Die Vertragspartner nach diesem Abschnitt sind verpflichtet, spätestens ab 1. Jänner 2004 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen. Der Hauptverband hat diese Grundsätze im übertragenen Wirkungsbereich festzusetzen und im Internet kundzumachen. Bei der Festsetzung der Grundsätze unterliegt er den Weisungen des Bundesministers für Gesundheit.
 
 ## § 350
-<!-- {"label":"§ 350","id":"NOR40196119","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 350","id":"NOR40211121","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Abgabe von Heilmitteln.**
 § 350. (1) Heilmittel (§ 136) und Heilbehelfe (§ 137) usw. dürfen für Rechnung der Krankenversicherungsträger von Apothekern und Hausapotheken führenden Ärzten nur unter folgenden Voraussetzungen abgegeben werden:
@@ -6498,7 +6502,7 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 § 351. Die Bestimmungen der §§ 344 bis 348 gelten sinngemäß für das Vertragsverhältnis zwischen den Krankenversicherungsträgern einerseits und den Hebammen und deren gesetzlicher Interessenvertretung andererseits. Soweit in diesen Bestimmungen den Ärztekammern die Berufung von Beisitzern/Beisitzerinnen bzw. Vorschlagsberechtigung für Laienrichter/Laienrichterinnen vorbehalten ist, tritt an die Stelle der Ärztekammern die in Betracht kommende öffentlich-rechtliche Interessenvertretung der Hebammen.
 
 ## § 351a
-<!-- {"label":"§ 351a","id":"NOR12093899","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
+<!-- {"label":"§ 351a","id":"NOR40211123","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verträge für die Durchführung der Untersuchungen nach § 132b mit anderen Vertragspartnern**
 § 351a. Zwischen dem Hauptverband und den in Betracht kommenden Bundesländern und Gemeinden sowie sonstigen Rechtsträgern von Krankenanstalten sind Verträge abzuschließen, die die Durchführung der Untersuchungen nach § 132b in den Vorsorge(Gesunden)-Untersuchungsstellen sowie Spitalsambulanzen und die hiefür zu entrichtenden Vergütungen regeln; diese Verträge bedürfen auch der Zustimmung des beteiligten Trägers der Krankenversicherung.
@@ -6513,7 +6517,7 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (4) Zur Abgeltung der Ersatzansprüche nach Abs. 3 kann unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der medizinischen Gutachten die Zahlung von Pauschalbeträgen vereinbart werden.
 
 ## § 351c
-<!-- {"label":"§ 351c","id":"NOR40192731","since":"2018-01-01","amended_by":"BGBl. I Nr. 49/2017"} -->
+<!-- {"label":"§ 351c","id":"NOR40211125","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Abschnitt V**
 **Erstattungskodex**
@@ -6560,7 +6564,7 @@ liegt.
 (13) Im Jahr 2019 ist das in Abs. 11 und 12 vorgesehene Verfahren zu den Stichtagen 1. Februar 2019, 30. Juni 2019 und 1. Oktober 2019 erneut durchzuführen.
 
 ## § 351d
-<!-- {"label":"§ 351d","id":"NOR40153368","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+<!-- {"label":"§ 351d","id":"NOR40211126","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Entscheidung des Hauptverbandes**
 § 351d. (1) Der Hauptverband hat schriftlich über den Antrag auf Aufnahme in den gelben oder grünen Bereich des Erstattungskodex innerhalb von 90 Tagen (wird auch über den Preis entschieden, innerhalb von 180 Tagen) ab Antragstellung auf Grundlage der Empfehlung der Heilmittel-Evaluierungs-Kommission im Rahmen des ihm nach diesem Bundesgesetz eingeräumten Ermessens zu entscheiden. Der Fristenlauf wird gehemmt, wenn die vom vertriebsberechtigten Unternehmen vorzulegenden Unterlagen (zB Studien, Gutachten usw.) nicht, nicht vollständig oder nicht in der aktuellen Fassung vorgelegt werden. Bei der Entscheidung über die Aufnahme in den Erstattungskodex sind für alle Arzneispezialitäten die selben Prüfmaßstäbe anzulegen.
@@ -6568,21 +6572,21 @@ liegt.
 (3) Ist ein Verfahren abgeschlossen, so ist der Hauptverband zur Entscheidung über einen neuerlichen Antrag hinsichtlich ein und der selben Arzneispezialität erst dann verpflichtet, wenn das vertriebsberechtigte Unternehmen dem Hauptverband das Vorliegen wesentlicher neuer Erkenntnisse nachweist.
 
 ## § 351e
-<!-- {"label":"§ 351e","id":"NOR40153369","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+<!-- {"label":"§ 351e","id":"NOR40211127","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Änderung der Verschreibbarkeit, Preiserhöhung**
 § 351e. (1) Das vertriebsberechtigte Unternehmen kann die Änderung der Verschreibbarkeit seiner im gelben und grünen Bereich des Erstattungskodex angeführten Arzneispezialität (entweder allgemein oder nur für bestimmte Verwendungen) beantragen. Der Hauptverband entscheidet schriftlich über den Antrag (einschließlich des Preises) innerhalb von 180 Tagen im Rahmen des ihm nach diesem Bundesgesetz eingeräumten Ermessens.
 (2) Das vertriebsberechtigte Unternehmen kann die Erhöhung des Preises seiner im Erstattungskodex angeführten Arzneispezialität beantragen. § 351d Abs. 1 ist so anzuwenden, dass der Hauptverband bereits innerhalb von 90 Tagen zu entscheiden hat. Bei einer außergewöhnlich hohen Zahl von Anträgen kann diese Frist ein einziges Mal um 60 Tage verlängert werden; die Verlängerung ist dem vertriebsberechtigten Unternehmen vor Ablauf der 90-Tage-Frist mitzuteilen.
 
 ## § 351f
-<!-- {"label":"§ 351f","id":"NOR40153370","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+<!-- {"label":"§ 351f","id":"NOR40211128","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Streichung aus dem Erstattungskodex**
 § 351f. (1) Der Hauptverband hat den Erstattungskodex regelmäßig daraufhin zu überprüfen, ob die angeführten Arzneispezialitäten den Prüfmaßstäben nach den §§ 31 Abs. 3 Z 12 und 351c entsprechen. Er hat im Rahmen des ihm nach diesem Bundesgesetz eingeräumten Ermessens mit schriftlicher Entscheidung eine Arzneispezialität aus dem Erstattungskodex zu streichen, in einen anderen Bereich zu übernehmen oder die Anführung auf bestimmte Verwendungen einzuschränken, wenn die Voraussetzungen für die Aufnahme nicht oder nur mehr für bestimmte Verwendungen erfüllt sind, insbesondere weil neue pharmakologische oder medizinisch-therapeutische oder gesundheitsökonomische Umstände eingetreten sind. Der Hauptverband hat vor der Entscheidung, eine Arzneispezialität aus dem Erstattungskodex zu streichen oder in einen anderen Bereich zu übernehmen, dem vertriebsberechtigten Unternehmen Gelegenheit zur Stellungnahme binnen 30 Tagen zu geben. Das vertriebsberechtigte Unternehmen legt dem Hauptverband auf Verlangen binnen 60 Tagen jene Unterlagen vor, die geeignet sind, die Zweifel aus pharmakologischer oder medizinisch-therapeutischer oder gesundheitsökonomischer Sicht auszuräumen. Allfällige Kosten für die Erstellung diesbezüglicher Gutachten oder Studien trägt das vertriebsberechtigte Unternehmen.
 (2) Das Bundesministerium für Gesundheit und Frauen hat jede Aufhebung der Zulassung einer Arzneispezialität dem Hauptverband mitzuteilen. Die Arzneispezialität ist unverzüglich aus dem Erstattungskodex zu streichen.
 
 ## § 351g
-<!-- {"label":"§ 351g","id":"NOR40190800","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 351g","id":"NOR40211129","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verordnungsermächtigung, Werbeverbot**
 § 351g. (1) Die nähere Organisation zur Aufnahme einer Arzneispezialität und das Verfahren zur Herausgabe des Erstattungskodex regelt der Hauptverband durch Verordnung, die der Genehmigung der Bundesministerin für Gesundheit und Frauen bedarf. Vor Genehmigung hat eine Anhörung der Wirtschaftskammer Österreich zu erfolgen. Diese Verfahrensordnung hat insbesondere Zahl, Qualität, Form und Zeitpunkt der vorzulegenden Unterlagen festzusetzen und Regeln darüber zu enthalten, in welchen Fällen weiterführende Studien notwendig sind. Die Verordnung ist vom Hauptverband im Internet kundzumachen.
@@ -6600,7 +6604,7 @@ Die Empfehlungen der Heilmittel-Evaluierungs-Kommission haben den Kriterien der 
 (5) Für die im Erstattungskodex angeführten Arzneispezialitäten, insbesondere für rezeptfreie Produkte, ist jegliche Werbung, die für die Verbraucher/innen bestimmt ist, zu unterlassen; ausgenommen von diesem Werbeverbot sind rezeptfreie Arzneispezialitäten, die vom Hauptverband von sich aus (§ 351c Abs. 5) gegen den Willen des vertriebsberechtigten Unternehmens in den Erstattungskodex aufgenommen wurden.
 
 ## § 351h
-<!-- {"label":"§ 351h","id":"NOR40153374","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+<!-- {"label":"§ 351h","id":"NOR40211130","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Beschwerde an das Bundesverwaltungsgericht im Zusammenhang mit dem Erstattungskodex**
 § 351h. (1) Das Bundesverwaltungsgericht entscheidet
@@ -6614,7 +6618,7 @@ Die Empfehlungen der Heilmittel-Evaluierungs-Kommission haben den Kriterien der 
 (5) Das Bundesverwaltungsgericht hat die Entscheidung des Hauptverbandes im Falle des Vorliegens der Voraussetzungen nach § 28 Abs. 2 VwGVG bei Rechtswidrigkeit abzuändern. Der Hauptverband hat im Falle einer Entscheidung des Bundesverwaltungsgerichts nach § 28 Abs. 4 VwGVG innerhalb von 120 Tagen nach Zustellung der Aufhebungsentscheidung neu zu entscheiden, widrigenfalls der Antrag als angenommen gilt oder die Arzneispezialität wieder in den Erstattungskodex aufzunehmen ist oder die Einschränkung der Verschreibbarkeit aufzuheben ist. Für die Zeit der Einholung eines Gutachtens eines/einer unabhängigen Experten/Expertin auf Betreiben des antragstellenden vertriebsberechtigten Unternehmens nach Maßgabe der Verordnung nach § 351g wird der Lauf der Frist von 120 Tagen gehemmt. Wird jedoch eine Entscheidung des Hauptverbandes aufgehoben, mit der ein Antrag wegen mangelnder Erstattungsfähigkeit (§ 351c Abs. 2 und 4) der Arzneispezialität nach § 351c Abs. 1 abgewiesen wurde, beginnt mit dem Tag der Zustellung der Aufhebungsentscheidung an den Hauptverband die Frist nach § 351c Abs. 1 neu zu laufen.
 
 ## § 351i
-<!-- {"label":"§ 351i","id":"NOR40167639","since":"2015-01-14","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 351i","id":"NOR40211131","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Bundesverwaltungsgericht, Mitwirkung fachkundiger Laienrichter/Laienrichterinnen**
 § 351i. (1) In Angelegenheiten nach § 351h hat die Entscheidung des Bundesverwaltungsgerichts durch einen Senat zu erfolgen, der aus dem/der Senatsvorsitzenden und vier fachkundigen Laienrichtern/Laienrichterinnen besteht, wobei zwei davon Fachärzte/Fachärztinnen für Pharmakologie und Toxikologie oder Fachärzte/Fachärztinnen mit dem Additivfach klinische Pharmakologie und zwei Ökonomen/Ökonominnen mit spezifischen Kenntnissen im Gesundheits- und Sozialversicherungsbereich (Gesundheitsökonomen/Gesundheitsökonominnen) sind. Die Zusammensetzung der Laienrichter/Laienrichterinnen im Senat hat das paritätische Nominierungsrecht nach Abs. 2 abzubilden.
@@ -6622,7 +6626,7 @@ Die Empfehlungen der Heilmittel-Evaluierungs-Kommission haben den Kriterien der 
 (3) Sachverhalte, die ein Naheverhältnis zur Sozial- oder Privatversicherung oder zu Pharmaunternehmen begründen könnten, sind vor der Bestellung sowie nach ihrem Eintreten gegenüber dem Bundesverwaltungsgericht und dem Bundesminister für Gesundheit offen zu legen. Mitglieder der Heilmittel-Evaluierungs-Kommission nach § 351g Abs. 3 und Arbeitnehmer/Arbeitnehmerinnen des Hauptverbandes sind als Laienrichter/Laienrichterinnen (Stellvertreter/Stellvertreterinnen) ausgeschlossen.
 
 ## § 351j
-<!-- {"label":"§ 351j","id":"NOR40153376","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+<!-- {"label":"§ 351j","id":"NOR40211132","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Kostentragung im Verfahren vor dem Bundesverwaltungsgericht**
 § 351j. (1) Die Kosten des Verfahrens vor dem Bundesverwaltungsgericht werden durch einen pauschalierten Kostenersatz in der Höhe von 2 620 Euro abgegolten. Den Kostenersatz hat diejenige Partei des Beschwerdeverfahrens zu tragen, die im Beschwerdeverfahren unterlegen ist. Im Falle eines teilweisen Unterliegens ist der Kostenersatz von beiden Parteien zur Hälfte zu tragen. In Verfahren bei Verletzung der Entscheidungspflicht durch den Hauptverband hat den Kostenersatz jedenfalls der Hauptverband zu tragen, wenn nicht die Beschwerde mangels Säumigkeit zurückgewiesen wird.
@@ -6651,7 +6655,7 @@ Die Empfehlungen der Heilmittel-Evaluierungs-Kommission haben den Kriterien der 
 § 353. Das in diesem Teil geregelte Verfahren gliedert sich in das Verfahren in Leistungssachen (§ 354) und das Verfahren in Verwaltungssachen (§ 355).
 
 ## § 354
-<!-- {"label":"§ 354","id":"NOR40191779","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
+<!-- {"label":"§ 354","id":"NOR40211133","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Leistungssachen.**
 § 354. Leistungssachen sind die Angelegenheiten, in denen es sich handelt um
@@ -6664,7 +6668,7 @@ Die Empfehlungen der Heilmittel-Evaluierungs-Kommission haben den Kriterien der 
 - 6. die Feststellung des Rechtsanspruches auf berufliche Maßnahmen der Rehabilitation nach § 253e (§ 270a, § 276e).
 
 ## § 355
-<!-- {"label":"§ 355","id":"NOR12093904","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
+<!-- {"label":"§ 355","id":"NOR40211134","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verwaltungssachen.**
 § 355. Alle nicht gemäß § 354 als Leistungssachen geltenden Angelegenheiten, für die nach § 352 die Bestimmungen dieses Teiles gelten, sind Verwaltungssachen. Insbesondere gehören zu den Verwaltungssachen die
@@ -6701,7 +6705,7 @@ Die Empfehlungen der Heilmittel-Evaluierungs-Kommission haben den Kriterien der 
 (5) Lehnt der Versicherungsträger den Kostenersatz gemäß Abs. 2 ganz oder zum Teil ab, so hat er die Ablehnung auf Antrag bescheidmäßig auszusprechen. Ein Kostenersatz gemäß Abs. 4 ist auf jeden Fall bescheidmäßig aufzuerlegen. Gegen Bescheide über Kostenersatz im Verfahren in Verwaltungssachen ist Beschwerde an das Bundesverwaltungsgericht und Revision an den Verwaltungsgerichtshof zulässig.
 
 ## § 360
-<!-- {"label":"§ 360","id":"NOR40203998","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 360","id":"NOR40211135","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Rechts- und Verwaltungshilfe.**
 § 360. (1) Die Verwaltungsbehörden und die Gerichte sind verpflichtet, den im Vollzug dieses Bundesgesetzes an sie ergehenden Ersuchen der Versicherungsträger und des Hauptverbandes im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen. In gleicher Weise haben die Versicherungsträger (der Hauptverband) den Verwaltungsbehörden und den Gerichten Verwaltungshilfe zu leisten.
@@ -6717,7 +6721,7 @@ Die Empfehlungen der Heilmittel-Evaluierungs-Kommission haben den Kriterien der 
 (7) Die Abgabenbehörden und ihre Organe nach Maßgabe der Bestimmungen des Abgabenverwaltungsorganisationsgesetzes – AVOG, BGBl. Nr. 18/1975, haben in ihrem Wirkungsbereich an der Vollziehung der sozialversicherungsrechtlichen Bestimmungen mitzuwirken. Soweit Organe der Abgabenbehörden nach Maßgabe der Bestimmungen des AVOG Maßnahmen im Sinne des ersten Satzes setzen, ist ihr Handeln dem zuständigen Krankenversicherungsträger zuzurechnen.
 
 ## § 360a
-<!-- {"label":"§ 360a","id":"NOR40151857","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
+<!-- {"label":"§ 360a","id":"NOR40211136","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Auskünfte an Verwaltungsgerichte**
 § 360a. Die Versicherungsträger und der Hauptverband haben dem Bundesverwaltungsgericht und den Verwaltungsgerichten der Länder auf Ersuchen Auskünfte über verfahrenserhebliche Umstände zu erteilen; die Ersuchen und die Auskünfte haben möglichst automationsunterstützt zu erfolgen (§ 31 Abs. 4 Z 3 lit. b). Im Ersuchen ist der genaue Auskunftszweck samt Aktenzahl anzugeben; dieser ist vom jeweiligen Versicherungsträger (vom Hauptverband) zu vermerken. Vorschriften, die für bestimmte Verfahren Besonderes anordnen, bleiben unberührt.
@@ -6839,7 +6843,7 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 Die unter den Z 1 und 2 genannten Feststellungen hat der Versicherungsträger von Amts wegen zu treffen, wenn nach § 255a (§ 273a, § 280a) festgestellt wird, dass die Invalidität (Berufsunfähigkeit) voraussichtlich nicht dauerhaft vorliegt. Bei Anspruch auf Rehabilitationsgeld können die Feststellungen nach Z 1 auch erst im Bescheid zur Entziehung des Rehabilitationsgeldes (§ 99 Abs. 3 Z 1 lit. b) erfolgen.
 
 ## § 367a
-<!-- {"label":"§ 367a","id":"NOR40150993","since":"2014-01-01","amended_by":"BGBl. I Nr. 86/2013"} -->
+<!-- {"label":"§ 367a","id":"NOR40211137","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Widerspruch gegen Bescheide über die Feststellung der Kontoerstgutschrift (Ergänzungsgutschrift) nach § 15 APG**
 § 367a. (1) Gegen Bescheide der Versicherungsträger in Leistungssachen nach § 354 Z 5 kann binnen drei Monaten nach Zustellung Widerspruch erhoben werden. Der Widerspruch hat den Bescheid zu bezeichnen, gegen den er sich richtet, und einen begründeten Entscheidungsantrag zu enthalten. Er bedarf der Schriftform und ist bei jenem Versicherungsträger einzubringen, der den Bescheid erlassen hat. Ein beim Gericht eingebrachter Widerspruch gilt als beim Versicherungsträger eingebracht und ist an diesen unverzüglich weiterzuleiten.
@@ -6917,7 +6921,7 @@ Die unter den Z 1 und 2 genannten Feststellungen hat der Versicherungsträger vo
 (6) In Fällen des Abs. 1, die Angelegenheiten der Kranken- und Unfallversicherung berühren, hat der Bundesminister für Arbeit, Soziales und Konsumentenschutz vor der Entscheidung das Einvernehmen mit dem Bundesminister für Gesundheit herzustellen.
 
 ## § 412a
-<!-- {"label":"§ 412a","id":"NOR40196126","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
+<!-- {"label":"§ 412a","id":"NOR40211138","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verfahren zur Klärung der Versicherungszuordnung**
 § 412a. Zur Klärung der Versicherungszuordnung ist ein Verfahren mit wechselseitigen Verständigungspflichten des Krankenversicherungsträgers und der Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. der Sozialversicherungsanstalt der Bauern durchzuführen. Die Einleitung dieses Verfahrens erfolgt
@@ -6929,14 +6933,14 @@ Die unter den Z 1 und 2 genannten Feststellungen hat der Versicherungsträger vo
 - 3. auf Antrag der versicherten Person oder ihres Auftraggebers/ihrer Auftraggeberin (§ 412e).
 
 ## § 412b
-<!-- {"label":"§ 412b","id":"NOR40196127","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
+<!-- {"label":"§ 412b","id":"NOR40211139","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Versicherungszuordnung auf Grund einer amtswegigen Sachverhaltsfeststellung (Neuzuordnung)**
 § 412b. (1) Stellt der Krankenversicherungsträger oder das Finanzamt bei der Prüfung nach § 41a dieses Bundesgesetzes oder nach § 86 EStG 1988 für eine im geprüften Zeitraum nach dem GSVG bzw. nach dem BSVG versicherte Person einen Sachverhalt fest, der zu weiteren Erhebungen über eine rückwirkende Feststellung der Pflichtversicherung nach diesem Bundesgesetz (Neuzuordnung) Anlass gibt, so hat der Krankenversicherungsträger oder das Finanzamt die Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. die Sozialversicherungsanstalt der Bauern ohne unnötigen Aufschub von dieser Prüfung zu verständigen. Die Verständigung hat den Namen, die Versicherungsnummer sowie den geprüften Zeitraum und die Art der Tätigkeit zu enthalten.
 (2) Erfolgt eine Verständigung nach Abs. 1, so sind die weiteren Ermittlungen vom Krankenversicherungsträger und von der Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. der Sozialversicherungsanstalt der Bauern im Rahmen ihres jeweiligen Wirkungsbereiches durchzuführen.
 
 ## § 412c
-<!-- {"label":"§ 412c","id":"NOR40196128","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
+<!-- {"label":"§ 412c","id":"NOR40211140","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Bindungswirkung, Bescheidzustellung**
 § 412c. (1) Wird nach Abschluss der Prüfungen nach § 412b das Vorliegen einer Pflichtversicherung
@@ -6949,7 +6953,7 @@ bejaht, so sind die Krankenversicherungsträger, die Sozialversicherungsanstalt 
 (5) Die Bindungswirkung nach den Abs. 1 und 2 gilt nicht, wenn eine Änderung des für die Beurteilung der Pflichtversicherung maßgeblichen Sachverhaltes eingetreten ist.
 
 ## § 412d
-<!-- {"label":"§ 412d","id":"NOR40196129","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
+<!-- {"label":"§ 412d","id":"NOR40211141","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Versicherungszuordnung auf Grund der Anmeldung zur Pflichtversicherung (Vorabprüfung)**
 § 412d. Auf die Versicherungszuordnung auf Grund der Anmeldung zur Pflichtversicherung nach § 2 Abs. 1 Z 1 GSVG (im Umfang nach § 412a Z 2) oder nach § 2 Abs. 1 Z 4 GSVG bzw. nach § 2 Abs. 1 Z 1 letzter Satz BSVG in Verbindung mit Punkt 6 oder 7 der Anlage 2 zum BSVG sind die §§ 412b und 412c so anzuwenden, dass
@@ -6964,7 +6968,7 @@ bejaht, so sind die Krankenversicherungsträger, die Sozialversicherungsanstalt 
 § 412e. Die versicherte Person oder ihr Auftraggeber/ihre Auftraggeberin kann bei Vorliegen einer Pflichtversicherung nach § 2 GSVG bzw. § 2 Abs. 1 Z 1 letzter Satz BSVG beantragen, dass der Krankenversicherungsträger die dieser Versicherungszuordnung zugrunde liegende Erwerbstätigkeit prüft und feststellt, ob eine Pflichtversicherung nach diesem Bundesgesetz (Neuzuordnung) vorliegt. Die §§ 412b und 412c sind sinngemäß anzuwenden.
 
 ## § 413
-<!-- {"label":"§ 413","id":"NOR40151862","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
+<!-- {"label":"§ 413","id":"NOR40211142","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Entscheidungen über Streitigkeiten zwischen Versicherungsträgern (und dem Hauptverband)**
 § 413. (1) Über Streitigkeiten zwischen Versicherungsträgern in Verwaltungssachen, ausgenommen Streitigkeiten nach § 412 Abs. 1, sowie Streitigkeiten zwischen dem Hauptverband und den Versicherungsträgern entscheidet der Bundesminister für Arbeit, Soziales und Konsumentenschutz, soweit es sich jedoch um Angelegenheiten der Kranken- und Unfallversicherung handelt, der Bundesminister für Gesundheit.
@@ -6996,7 +7000,7 @@ bejaht, so sind die Krankenversicherungsträger, die Sozialversicherungsanstalt 
 (2) Bei Nichtigerklärung findet keine Nachzahlung und kein Rückersatz von Versicherungsbeiträgen oder Versicherungsleistungen statt. Zeiten, für die bis zur Zustellung des Bescheides über die Nichtigerklärung Beiträge zur Pensionsversicherung geleistet worden sind, gelten als Beitragszeiten dieser Versicherung.
 
 ## § 418
-<!-- {"label":"§ 418","id":"NOR40203999","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 418","id":"NOR40211143","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ACHTER TEIL.**
 **Aufbau der Verwaltung.**
@@ -7023,7 +7027,7 @@ bejaht, so sind die Krankenversicherungsträger, die Sozialversicherungsanstalt 
 (8) Die den Landesstellen nach den am 31. Dezember 1993 in Geltung stehenden Satzungsbestimmungen übertragenen Aufgaben gelten ab 1. Jänner 1994 als durch den Vorstand gemäß § 434 Abs. 1 übertragene Obliegenheiten.
 
 ## § 419
-<!-- {"label":"§ 419","id":"NOR40027940","since":"2003-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 419","id":"NOR40211144","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT II**
 **Verwaltungskörper der Versicherungsträger**
@@ -7035,7 +7039,7 @@ bejaht, so sind die Krankenversicherungsträger, die Sozialversicherungsanstalt 
 (2) Überdies sind Verwaltungskörper bei der Allgemeinen Unfallversicherungsanstalt und der Pensionsversicherungsanstalt am Sitz der Landesstellen die Landesstellenausschüsse.
 
 ## § 420
-<!-- {"label":"§ 420","id":"NOR40192726","since":"2016-01-01","amended_by":"BGBl. I Nr. 49/2017"} -->
+<!-- {"label":"§ 420","id":"NOR40211145","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Versicherungsvertreter**
 § 420. (1) Die Verwaltungskörper bestehen aus Vertretern der Dienstnehmer und Vertretern der Dienstgeber (Versicherungsvertreter). Bei der Allgemeinen Unfallversicherungsanstalt sind die gemäß § 8 Abs. 1 Z 3 lit. a pflichtversicherten selbständig Erwerbstätigen, auch wenn sie pflichtversicherte Dienstnehmer nicht beschäftigen, bei der Entsendung der Versicherungsvertreter den Dienstgebern gleichgestellt.
@@ -7054,7 +7058,7 @@ sein.
 (6) Bedienstete eines Versicherungsträgers und des Hauptverbandes sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
 
 ## § 421
-<!-- {"label":"§ 421","id":"NOR40125031","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 421","id":"NOR40211146","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Bestellung der Versicherungsvertreter**
 § 421. (1) Die Versicherungsvertreter sind von den geschäftsführenden Organen der örtlich und sachlich zuständigen öffentlich-rechtlichen Interessenvertretungen der Dienstnehmer und der Dienstgeber unter Bedachtnahme auf ihre fachliche Eignung und auf die einzelnen von den entsendeberechtigten Stellen jeweils zu vertretenden Berufsgruppen in die Verwaltungskörper der Versicherungsträger zu entsenden. Hiebei ist durch ein ausgewogenes Verhältnis an Versicherungsvertreterinnen und Versicherungsvertretern auf das Erreichen der Geschlechterparität in den Verwaltungskörpern Bedacht zu nehmen. Die Interessenvertretungen haben die Entsendung nach dem Mandatsergebnis der Wahl zu ihrem jeweiligen satzungsgebenden Organ (zB Vollversammlung, Hauptversammlung) auf Vorschlag der jeweils wahlwerbenden Gruppe nach dem System d’Hondt unter sinngemäßer Anwendung von Abs. 2 dritt- und vorletzter Satz vorzunehmen; sind die Interessenvertretungen mehrerer Länder oder eine bundesweite Interessenvertretung zur Entsendung berufen, so sind dabei die jeweiligen (bei bundesweiter Zuständigkeit: sämtliche) Landesmandatsergebnisse zusammenzuzählen. Soweit die Wirtschaftskammern zur Entsendung berechtigt sind, hat die Nominierung der Versicherungsvertreter nach dem Mandatsergebnis der Wahlen zu den Fachorganisationen (Fachvertretungen) zu erfolgen. Bestehen solche Interessenvertretungen nicht, so sind die Versicherungsvertreter/innen der Dienstnehmer/innengruppe vom Österreichischen Gewerkschaftsbund, und zwar von der in Betracht kommenden Gewerkschaft zu entsenden. Die Versicherungsvertreter/innen der DienstgeberInnengruppe sind in einem solchen Fall
@@ -7078,14 +7082,14 @@ In den Fällen der Z 1 sind die Versicherungsvertreter/innen von jener Interesse
 (8) Scheidet ein Mitglied oder ein Stellvertreter dauernd aus, so hat die Stelle, die den Ausgeschiedenen bestellt hat, für den Rest der Amtsdauer ein neues Mitglied (einen neuen Stellvertreter) zu bestellen. Bis zur Bestellung des neuen Mitgliedes gilt Abs. 7 zweiter Satz. Ist die Bestellung des neuen Mitgliedes (Stellvertreters) durch eine Enthebung des ausgeschiedenen Mitgliedes (Stellvertreters) von seinem Amt (§ 423) erforderlich geworden und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen der Bestellung des neuen Mitgliedes (Stellvertreters).
 
 ## § 422
-<!-- {"label":"§ 422","id":"NOR12093972","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 422","id":"NOR40211147","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Ablehnung des Amtes und Recht zur Amtsausübung**
 § 422. (1) Das Amt eines Versicherungsvertreters (Stellvertreters) darf nur aus wichtigen Gründen abgelehnt werden. Nach mindestens zweijähriger Amtsführung kann eine Wiederbestellung für die nächste Amtsdauer abgelehnt werden.
 (2) Der Versicherungsvertreter (Stellvertreter) hat von der Annahme seiner Bestellung (§ 421) den Versicherungsträger nachweislich in Kenntnis zu setzen und ist unbeschadet des § 425 zweiter Satz ab dem Zeitpunkt des Einlangens dieser Mitteilung beim Versicherungsträger zur Ausübung seines Amtes ab dem Zeitpunkt, ab dem er bestellt ist, berechtigt.
 
 ## § 423
-<!-- {"label":"§ 423","id":"NOR40192727","since":"2016-01-01","amended_by":"BGBl. I Nr. 49/2017"} -->
+<!-- {"label":"§ 423","id":"NOR40211148","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Enthebung von Versicherungsvertretern (Stellvertretern)**
 § 423. (1) Ein Versicherungsvertreter (Stellvertreter) ist seines Amtes zu entheben:
@@ -7106,19 +7110,19 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (8) Der Beschwerde gegen die Enthebung eines Versicherungsvertreters (Stellvertreters) von seinem Amt kommt keine aufschiebende Wirkung zu. Eine Aufhebung der Entscheidung über die Enthebung eines Versicherungsvertreters (Stellvertreters) wirkt nicht zurück.
 
 ## § 424
-<!-- {"label":"§ 424","id":"NOR12093974","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 424","id":"NOR40211149","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Pflichten und Haftung der Versicherungsvertreter**
 § 424. Die Mitglieder der Verwaltungskörper der Versicherungsträger und des Hauptverbandes haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Amtsverschwiegenheit sowie zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet der Bestimmungen des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der dem Versicherungsträger (dem Hauptverband) aus der Vernachlässigung ihrer Pflichten erwächst. Die Versicherungsträger (der Hauptverband) können auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht ein Versicherungsträger (der Hauptverband) trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung an Stelle und auf Kosten des Versicherungsträgers (des Hauptverbandes) geltend machen.
 
 ## § 425
-<!-- {"label":"§ 425","id":"NOR12093975","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 425","id":"NOR40211150","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Amtsdauer**
 § 425. Die Amtsdauer der Verwaltungskörper währt jeweils fünf Jahre. Nach Ablauf der Amtsdauer hat der alte Verwaltungskörper die Geschäfte solange weiterzuführen, bis der neue Verwaltungskörper zusammentritt. Die Zeit der Weiterführung der Geschäfte durch den alten Verwaltungskörper zählt auf die fünfjährige Amtsdauer des neuen Verwaltungskörpers.
 
 ## § 426
-<!-- {"label":"§ 426","id":"NOR40049828","since":"2005-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 426","id":"NOR40211151","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zusammensetzung der Verwaltungskörper**
 § 426. (1) Die Generalversammlung, der Vorstand und die Landesstellenausschüsse der Versicherungsträger werden wie folgt zusammengesetzt:
@@ -7128,7 +7132,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (2) Die Kontrollversammlung der Allgemeinen Unfallversicherungsanstalt wird im gleichen Verhältnis, die Kontrollversammlungen der übrigen im Abs. 1 genannten Versicherungsträger im umgekehrten Verhältnis wie die im Abs. 1 bezeichneten Verwaltungskörper aus Vertretern der Dienstnehmer und der Dienstgeber zusammengesetzt.
 
 ## § 427
-<!-- {"label":"§ 427","id":"NOR40049830","since":"2005-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 427","id":"NOR40211152","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Generalversammlung**
 § 427. (1) Die Zahl der Versicherungsvertreter in der Generalversammlung beträgt:
@@ -7140,7 +7144,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (2) Die Mitglieder des Vorstandes und der Landesstellenausschüsse gehören gleichzeitig der Generalversammlung an. Ihre Zahl ist auf die Zahl der Versicherungsvertreter in der Generalversammlung in der Gruppe anzurechnen, der sie im Vorstand und in den Landesstellenausschüssen angehören.
 
 ## § 428
-<!-- {"label":"§ 428","id":"NOR40049832","since":"2005-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 428","id":"NOR40211153","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Vorstand**
 § 428. Die Zahl der Versicherungsvertreter im Vorstand beträgt:
@@ -7153,7 +7157,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 - 5. bei den Betriebskrankenkassen je 5.
 
 ## § 429
-<!-- {"label":"§ 429","id":"NOR40049834","since":"2005-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 429","id":"NOR40211154","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Kontrollversammlung**
 § 429. Die Zahl der Versicherungsvertreter in der Kontrollversammlung beträgt:
@@ -7164,7 +7168,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 - 5. bei den Betriebskrankenkassen je 5.
 
 ## § 430
-<!-- {"label":"§ 430","id":"NOR40027954","since":"2003-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 430","id":"NOR40211155","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Landesstellenausschüsse**
 § 430. Die Zahl der Versicherungsvertreter in jedem Landesstellenausschuß beträgt:
@@ -7172,7 +7176,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 - 2. bei der Pensionsversicherungsanstalt 6.
 
 ## § 431
-<!-- {"label":"§ 431","id":"NOR12093981","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 431","id":"NOR40211156","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Vorsitz in den Verwaltungskörpern**
 § 431. (1) Den Vorsitz im Vorstand und in der Generalversammlung hat der vom Vorstand auf dessen Amtsdauer gewählte Obmann zu führen. Der Obmann ist aus der Mitte des Vorstandes zu wählen. Bei der Allgemeinen Unfallversicherungsanstalt muß der Obmann der Gruppe der Dienstgeber angehören, bei allen anderen Versicherungsträgern der Gruppe der Dienstnehmer. Für die Wahl ist die einfache Mehrheit sowohl aller Versicherungsvertreter im Vorstand als auch jener Gruppe der Versicherungsvertreter im Vorstand, welcher der zu Wählende angehört, erforderlich; bei Stimmengleichheit in der Gruppe der Versicherungsvertreter, welcher der zu Wählende angehört, entscheidet die einfache Mehrheit aller Versicherungsvertreter im Vorstand.
@@ -7183,13 +7187,13 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (6) Scheidet ein Vorsitzender (Stellvertreter) eines Verwaltungskörpers infolge einer Enthebung von seinem Amt als Versicherungsvertreter (§ 423) aus und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen einer bereits erfolgten Wahl seines Nachfolgers und es ist neuerlich eine entsprechende Wahl durchzuführen.
 
 ## § 432
-<!-- {"label":"§ 432","id":"NOR12093982","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 432","id":"NOR40211157","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Angelobung der Versicherungsvertreter**
 § 432. Die Obmänner und die sonstigen Vorsitzenden der Verwaltungskörper sowie ihre Stellvertreter sind von der Aufsichtsbehörde, die übrigen Versicherungsvertreter vom Obmann bzw. vom vorläufigen Verwalter anzugeloben und dabei nachweislich auf ihre Pflichten gemäß § 424 hinzuweisen.
 
 ## § 433
-<!-- {"label":"§ 433","id":"NOR12093983","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 433","id":"NOR40211158","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT III**
 **Aufgaben der Verwaltungskörper**
@@ -7205,7 +7209,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (3) Über die im Abs. 1 Z 2 und 4 und im Abs. 2 genannten Gegenstände kann nur mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gültig Beschluß gefaßt werden. Die Aufsichtsbehörde kann eine vorläufige Verfügung treffen, wenn innerhalb einer von ihr festgesetzten Frist ein gültiger Beschluß der Generalversammlung über die Satzung und deren Änderung nicht zustande kommt. Die vorläufige Verfügung der Aufsichtsbehörde tritt außer Kraft, sobald ein gesetzmäßiger gültiger Beschluß der Generalversammlung über die Satzung bzw. deren Änderung gefaßt und der Aufsichtsbehörde zur Kenntnis gebracht worden ist. Bei Ablehnung der Entlastung hat die Aufsichtsbehörde zu entscheiden.
 
 ## § 434
-<!-- {"label":"§ 434","id":"NOR40110555","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 434","id":"NOR40211159","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Aufgaben des Vorstandes und Vertretung des Versicherungsträgers**
 § 434. (1) Dem Vorstand obliegt die Geschäftsführung, soweit diese nicht durch das Gesetz der Generalversammlung oder einem Landesstellenausschuß zugewiesen ist, sowie die Vertretung des Versicherungsträgers. Er kann unbeschadet seiner eigenen Verantwortlichkeit Ausschüsse aus Mitgliedern der Generalversammlung einsetzen und diesen sowie einem Landesstellenausschuß einzelne seiner Obliegenheiten übertragen; darüber hinaus kann er einzelne seiner Obliegenheiten dem Obmann bzw. dem Vorsitzenden eines Landesstellenausschusses und die Besorgung bestimmter laufender Angelegenheiten dem Büro des Versicherungsträgers übertragen.
@@ -7213,14 +7217,14 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (3) Der Vorstand ist berechtigt, an den Sitzungen der Kontrollversammlung durch drei Vertreter mit beratender Stimme teilzunehmen. Er ist deshalb von jeder Sitzung der Kontrollversammlung ebenso in Kenntnis zu setzen wie deren Mitglieder; in gleicher Weise ist er auch mit den den Mitgliedern der Kontrollversammlung etwa zur Verfügung gestellten Behelfen (Tagesordnung, Ausweisen, Berichten und anderen Behelfen) zu beteilen.
 
 ## § 435
-<!-- {"label":"§ 435","id":"NOR12093985","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 435","id":"NOR40211160","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Aufgaben der Landesstellenausschüsse**
 § 435. (1) Den Landesstellenausschüssen obliegt die Geschäftsführung hinsichtlich der den Landesstellen zugewiesenen Aufgaben. Der Landesstellenausschuß kann unbeschadet seiner eigenen Verantwortlichkeit einzelne seiner Obliegenheiten dem Vorsitzenden und die Besorgung bestimmter laufender Angelegenheiten dem Büro der Landesstelle übertragen.
 (2) Die Landesstellenausschüsse sind bei ihrer Geschäftsführung an die Weisungen des Vorstandes gebunden. Dieser kann auch Beschlüsse der genannten Ausschüsse aufheben oder abändern.
 
 ## § 436
-<!-- {"label":"§ 436","id":"NOR12093986","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 436","id":"NOR40211161","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Aufgaben der Kontrollversammlung**
 § 436. (1) Die Kontrollversammlung ist berufen, die gesamte Gebarung des Versicherungsträgers ständig zu überwachen, zu diesem Zweck insbesondere die Buch- und Kassenführung und den Rechnungsabschluß zu überprüfen, über ihre Wahrnehmungen Bericht zu erstatten und die entsprechenden Anträge zu stellen. Insbesondere hat sie den Antrag auf Genehmigung des Rechnungsabschlusses und Entlastung des Vorstandes in der Generalversammlung zu stellen.
@@ -7231,7 +7235,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (6) Beschließt die Generalversammlung ungeachtet eines Antrages der Kontrollversammlung auf Verfolgung von Ansprüchen gegen Mitglieder des Vorstandes von einer Verfolgung abzusehen, so hat die Kontrollversammlung hievon die Aufsichtsbehörde in Kenntnis zu setzen. Diese kann in einem solchen Fall auf Antrag der Kontrollversammlung deren Vorsitzenden beauftragen, die Verfolgung namens des Versicherungsträgers einzuleiten.
 
 ## § 437
-<!-- {"label":"§ 437","id":"NOR40190801","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 437","id":"NOR40211162","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zustimmung der Kontrollversammlung**
 § 437. (1) In folgenden Angelegenheiten bedürfen Beschlüsse des Vorstandes zu ihrer Wirksamkeit der Zustimmung der Kontrollversammlung:
@@ -7264,7 +7268,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (2) Das nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in Betracht kommende Organ der Betriebsvertretung hat dem Obmann des Versicherungsträgers die für die Teilnahme an den Sitzungen der Verwaltungskörper vorgesehenen Vertreter namhaft zu machen. Diese Vertreter sind von jeder Sitzung des Verwaltungskörpers ebenso in Kenntnis zu setzen wie die Mitglieder dieses Verwaltungskörpers; es sind ihnen auch die diesen zur Verfügung gestellten Behelfe (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu übermitteln.
 
 ## § 440
-<!-- {"label":"§ 440","id":"NOR40071002","since":"2005-01-01"} -->
+<!-- {"label":"§ 440","id":"NOR12093990","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
 
 **ABSCHNITT IV**
 **Beiräte**
@@ -7279,7 +7283,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (6) Auf Antrag des Vorsitzenden hat der Beirat Vertreter in erforderlicher Anzahl zu wählen, die berechtigt sind, an den Sitzungen der Landesstellenausschüsse und der Ausschüsse des Vorstandes (Verbandsvorstandes) mit beratender Stimme teilzunehmen. Sie müssen der Personengruppe nach § 440a Abs. 1 Z 1 oder 4 angehören. Abs. 3 dritter Satz ist anzuwenden.
 
 ## § 440a
-<!-- {"label":"§ 440a","id":"NOR40147034","since":"2013-01-01"} -->
+<!-- {"label":"§ 440a","id":"NOR12093991","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
 
 **Mitglieder des Beirates**
 § 440a. (1) Die bei den Versicherungsträgern errichteten Beiräte bestehen aus Vertretern von
@@ -7308,7 +7312,7 @@ Für den Vorsitzenden und die Vorsitzenden-Stellvertreter sind gleichzeitig mit 
 (2) § 424 erster und zweiter Satz ist anzuwenden.
 
 ## § 440c
-<!-- {"label":"§ 440c","id":"NOR40011854","since":"2000-07-01"} -->
+<!-- {"label":"§ 440c","id":"NOR12093993","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
 
 **Bestellung der Beiratsmitglieder**
 § 440c. (1) Die Mitglieder des bei den Versicherungsträgern errichteten Beirates werden über Vorschlag eines gemäß Abs. 2 in Betracht kommenden Vereins von der Generalversammlung des Versicherungsträgers für die Amtsdauer der Verwaltungskörper (§ 425) bestellt. Für jedes Mitglied des Beirates ist gleichzeitig mit dessen Bestellung auf dieselbe Art ein Stellvertreter zu bestellen. Bei der Bestellung der Beiratsmitglieder ist für jede der im Beirat vertretenen Gruppen im Verhältnis der Zahl der den Vereinen angehörenden Mitgliedern nach dem System d’Hondt vorzugehen und nach Möglichkeit auf regionale, betriebliche oder wirtschaftliche Interessen der Gruppen Bedacht zu nehmen.
@@ -7340,7 +7344,7 @@ Für den Vorsitzenden und die Vorsitzenden-Stellvertreter sind gleichzeitig mit 
 - 2. je einem Sechstel aus Vertretern der im § 440a Abs. 1 Z 3 und 4 bezeichneten Gruppen.
 
 ## § 440f
-<!-- {"label":"§ 440f","id":"NOR40061107","since":"2005-01-01"} -->
+<!-- {"label":"§ 440f","id":"NOR12093996","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
 
 **Vorsitz im Beirat, Sitzungen**
 § 440f. (1) Den Vorsitz im Beirat hat der vom Beirat aus der Gruppe der im § 440a Abs. 1 Z 1 und 4 genannten Personen und für dessen Amtsdauer gewählte oder nach § 440a Abs. 3 Z 1 entsendete Vorsitzende zu führen. Für die Wahl ist die einfache Mehrheit sowohl aller Beiratsmitglieder als auch jener Gruppe der Beiratsmitglieder, welcher der zu Wählende angehört, erforderlich. Gleichzeitig ist auf dieselbe Art, ausgenommen im Falle des § 440a Abs. 3 Z 1, ein Stellvertreter zu wählen. Der Vorsitzende hat unbeschadet des Abs. 2 zu den Sitzungen einzuberufen.
@@ -7349,7 +7353,7 @@ Für den Vorsitzenden und die Vorsitzenden-Stellvertreter sind gleichzeitig mit 
 (4) Der Obmann (der/die Verbandsvorsitzende) oder ein von ihm bestimmter Versicherungsvertreter und der leitende Angestellte oder ein von ihm bestimmter Bediensteter haben an den Sitzungen des Beirates mit beratender Stimme teilzunehmen.
 
 ## § 441
-<!-- {"label":"§ 441","id":"NOR40061108","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 441","id":"NOR40211008","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT IVa**
 **Verwaltungskörper des Hauptverbandes**
@@ -7359,7 +7363,7 @@ Für den Vorsitzenden und die Vorsitzenden-Stellvertreter sind gleichzeitig mit 
 - – der Verbandsvorstand.
 
 ## § 441a
-<!-- {"label":"§ 441a","id":"NOR40066295","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 441a","id":"NOR40211163","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Trägerkonferenz**
 § 441a. (1) Die Trägerkonferenz besteht
@@ -7379,7 +7383,7 @@ Für jeden Obmann/jede Obfrau und für jeden ersten Stellvertreter/jede erste St
 (3) Die Trägerkonferenz wählt aus ihrer Mitte für eine Funktionsdauer von vier Jahren einen Vorsitzenden/eine Vorsitzende und drei StellvertreterInnen, denen die Vertretung der Trägerkonferenz gegenüber dem Verbandsvorstand und gegenüber den Versicherungsträgern obliegt. Wiederwahlen sind zulässig. Der/die Vorsitzende hat insbesondere für die rechtzeitige Einberufung der Trägerkonferenz Sorge zu tragen, die Trägerkonferenz zu leiten und die Sitzungspolizei wahrzunehmen. Die näheren Bestimmungen sind in einer von der Trägerkonferenz zu beschließenden „Geschäftsordnung der Trägerkonferenz“ (§ 456a) zu treffen.
 
 ## § 441b
-<!-- {"label":"§ 441b","id":"NOR40066296","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 441b","id":"NOR40211164","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verbandsvorstand**
 § 441b. (1) Der Verbandsvorstand besteht aus zwölf Mitgliedern, die von der Trägerkonferenz auf der Grundlage der nach Abs. 2 vorgelegten Vorschläge für vier Jahre entsendet werden; hiebei hat eine Hälfte der Verbandsvorstandsmitglieder der Gruppe der DienstgeberInnen, die andere Hälfte der Gruppe der DienstnehmerInnen anzugehören; die VersicherungsvertreterInnen der Sozialversicherungsanstalt der gewerblichen Wirtschaft, der Sozialversicherungsanstalt der Bauern und der Versicherungsanstalt des österreichischen Notariates sind der Gruppe der DienstgeberInnen, das von der Gewerkschaft Öffentlicher Dienst vorzuschlagende Mitglied ist der Gruppe der DienstnehmerInnen zuzurechnen. Wiederholte Entsendungen sind zulässig. Für jedes Mitglied ist ein Ersatzmitglied zu entsenden, das derselben Gruppe wie der/die zu Vertretende anzugehören hat. Wird in den Vorschlägen nach Abs. 2 eine wahlwerbende Fraktion nach Abs. 3 nicht berücksichtigt, die in mehr als einem Drittel aller Generalversammlungen der Versicherungsträger nach § 441a Abs. 1 Z 1 lit. a bis d und i – jeweils in der Gruppe der DienstnehmerInnen oder in der Gruppe der DienstgeberInnen – vertreten ist, so hat die betreffende Fraktion jeweils ein weiteres Mitglied in den Verbandsvorstand zu entsenden; diesem Mitglied kommt kein Stimmrecht zu.
@@ -7397,7 +7401,7 @@ Für jeden Obmann/jede Obfrau und für jeden ersten Stellvertreter/jede erste St
 (8) Dem/der Verbandsvorsitzenden obliegt die Vertretung des Verbandsvorstandes gegenüber der Trägerkonferenz und gegenüber den Versicherungsträgern. Er/sie hat insbesondere für die rechtzeitige Einberufung des Verbandsvorstandes Sorge zu tragen, die Sitzungen des Verbandsvorstandes zu leiten und die Sitzungspolizei wahrzunehmen. Die näheren Bestimmungen sind in einer vom Verbandsvorstand zu beschließenden „Geschäftsordnung des Verbandsvorstandes“ (§ 456a) zu treffen. In dieser Geschäftsordnung sind auch die näheren Bestimmungen über die Wahl des/der Verbandsvorsitzenden und des/der Verbandsvorsitzenden-StellvertreterIn festzulegen.
 
 ## § 441c
-<!-- {"label":"§ 441c","id":"NOR40061111","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 441c","id":"NOR40211165","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Unvereinbarkeit**
 § 441c. (1) Für die Dauer der Ausübung einer Funktion im Verbandsvorstand ruht die Funktion als VersicherungsvertreterIn in einem Versicherungsträger.
@@ -7405,7 +7409,7 @@ Für jeden Obmann/jede Obfrau und für jeden ersten Stellvertreter/jede erste St
 (3) Die Mitglieder des Nationalrates, des Bundesrates, der Landtage, der Bundesregierung und der Landesregierungen dürfen nicht Mitglieder des Verbandsvorstandes sein.
 
 ## § 441d
-<!-- {"label":"§ 441d","id":"NOR40190802","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 441d","id":"NOR40211166","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Aufgaben der Trägerkonferenz**
 § 441d. (1) Die Trägerkonferenz hat mindestens einmal im Jahr zusammenzutreten.
@@ -7428,7 +7432,7 @@ Für jeden Obmann/jede Obfrau und für jeden ersten Stellvertreter/jede erste St
 (4) Der/die Vorsitzende der Trägerkonferenz und seine/ihre StellvertreterInnen sind berechtigt, an den Sitzungen des Verbandsvorstandes mit beratender Stimme teilzunehmen. Sie sind deshalb in gleicher Weise wie deren Mitglieder von jeder Sitzung des Verbandsvorstandes in Kenntnis zu setzen und mit den diesen zur Verfügung gestellten Unterlagen zu beteilen.
 
 ## § 441e
-<!-- {"label":"§ 441e","id":"NOR40178794","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 441e","id":"NOR40211167","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zielsteuerung**
 § 441e. (1) Die Trägerkonferenz hat nach Anhörung der Versicherungsträger und des Verbandsvorstandes zur Koordinierung des Verwaltungshandelns der Versicherungsträger im Rahmen ihrer Zuständigkeit Ziele zu beschließen. Sie hat sich dabei eines Zielsteuerungssystems zu bedienen.
@@ -7440,7 +7444,7 @@ zu beschließen.
 (3) Der/die Vorsitzende der Trägerkonferenz hat diese Ziele mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und der Bundesministerin für Gesundheit und Frauen abzustimmen.
 
 ## § 441f
-<!-- {"label":"§ 441f","id":"NOR40061124","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 441f","id":"NOR40211168","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Aufgaben des Verbandsvorstandes**
 § 441f. (1) Dem Verbandsvorstand obliegt die Besorgung aller Aufgaben des Hauptverbandes, die nicht ausdrücklich durch Gesetz der Trägerkonferenz zugewiesen sind. Er vertritt den Hauptverband nach außen.
@@ -7453,7 +7457,7 @@ zu beschließen.
 (8) Der Verbandsvorstand hat zu den Beschlüssen des Sozial- und Gesundheitsforums Österreich (§ 442) innerhalb angemessener Frist Stellung zu nehmen und diese Stellungnahme auch der Trägerkonferenz vorzulegen.
 
 ## § 441g
-<!-- {"label":"§ 441g","id":"NOR40061125","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 441g","id":"NOR40264374","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Verbandsmanagement**
 § 441g. (1) Das Verbandsmanagement besteht aus dem/der leitenden Angestellten und seinen/ihren höchstens drei Stellvertretern/Stellvertreterinnen. Sie werden vom Verbandsvorstand im Wege einer öffentlichen Stellenausschreibung für eine Funktionsperiode von vier Jahren bestellt, wobei das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, anzuwenden ist. Wiederbestellungen sind zulässig.
@@ -7466,7 +7470,7 @@ zu beschließen.
 § 441h. Zwei in einer gemeinsamen Sitzung der Vorsitzenden der Betriebsvertretungen aller Versicherungsträger aus ihrer Mitte mit einfacher Mehrheit der gültig abgegebenen Stimmen gewählte VertreterInnen sind an den Sitzungen der Trägerkonferenz und des Verbandsvorstandes mit beratender Stimme teilnahmeberechtigt. § 439 ist entsprechend anzuwenden.
 
 ## § 443
-<!-- {"label":"§ 443","id":"NOR40049864","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 443","id":"NOR40211169","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT V.**
 **Vermögensverwaltung.**
@@ -7475,7 +7479,7 @@ zu beschließen.
 (2) Geschäftsjahr ist das Kalenderjahr. Der der Gebarungsvorschau zu Grunde zu legende Planungszeitraum sind die dem jeweiligen Geschäftsjahr nächstfolgenden zwei Geschäftsjahre.
 
 ## § 444
-<!-- {"label":"§ 444","id":"NOR40049863","since":"2005-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 444","id":"NOR40211170","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Rechnungsabschluß und Nachweisungen**
 § 444. (1) Der Versicherungsträger hat für jedes Geschäftsjahr einen Rechnungsabschluss, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss, und einen Geschäftsbericht zu verfassen und dem Bundesministerium für Gesundheit und Frauen, soweit es sich jedoch um Angelegenheiten der Pensionsversicherung handelt, dem Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz vorzulegen.
@@ -7487,7 +7491,7 @@ zu beschließen.
 (7) Die Träger der Sozialversicherung haben die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung im Internet zu verlautbaren.
 
 ## § 445
-<!-- {"label":"§ 445","id":"NOR40049865","since":"2003-01-01"} -->
+<!-- {"label":"§ 445","id":"NOR12094007","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
 **Sondervorschriften für Betriebskrankenkassen.**
 § 445. Für Betriebskrankenkassen gelten folgende Sondervorschriften:
@@ -7498,7 +7502,7 @@ zu beschließen.
 - 5. Unbeschadet der Z 1 kann die Betriebskrankenkasse Sachkosten zur ordnungsgemäßen Verwaltung aus der ordentlichen Gebarung bestreiten, wenn die liquiden Mittel am Ende eines Geschäftsjahres zur Deckung von mindestens drei Monatsaufwendungen ausreichen; die so verwendeten Mittel dürfen pro Kalenderjahr nicht mehr als 3 vT der Beitragseinnahmen eines Geschäftsjahres betragen. Als liquide Mittel gelten die Barbestände zuzüglich der Einlagen bei Geldinstituten und der Bilanzwert der Wertpapiere abzüglich der noch nicht abgeführten, für fremde Rechnung eingehobenen Beiträge sowie der am Ende des Geschäftsjahres buchmäßig fälligen unberichtigten Versicherungsleistungen und sonstigen Verbindlichkeiten.
 
 ## § 446
-<!-- {"label":"§ 446","id":"NOR40192586","since":"2017-04-25","amended_by":"BGBl. I Nr. 53/2017"} -->
+<!-- {"label":"§ 446","id":"NOR40211171","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Schulden-, Vermögens- und Liquiditätsmanagement**
 § 446. (1) Die Versicherungsträger (der Hauptverband) haben bei der Vermögensverwaltung sowie beim Schulden- und Liquiditätsmanagement die Grundsätze nach § 2a des Bundesfinanzierungsgesetzes sinngemäß anzuwenden. Die zur Anlage verfügbaren Mittel der Versicherungsträger (des Hauptverbandes) sind grundsätzlich zinsbringend anzulegen. Anlagesicherheit und Liquidität haben Vorrang gegenüber der Erzielung eines angemessenen Ertrages. Die Mittel dürfen im Sinne der Anlagesicherheit unbeschadet des Abs. 3 und des § 447 nur angelegt werden:
@@ -7517,13 +7521,13 @@ Kriterien für die Genehmigung der beabsichtigten Vermögensveranlagung sind jed
 (4) Der Versicherungsträger (der Hauptverband) hat dafür zu sorgen, dass die Veranlagung durch Personen erfolgt, die dafür fachlich geeignet sind und eine entsprechende Berufserfahrung nachweisen können. Für jede Vermögensanlage ist begleitend ein Risikomanagement durchzuführen. Eine angemessene Funktionstrennung zwischen der Veranlagung und dem Risikomanagement ist zu gewährleisten.
 
 ## § 446a
-<!-- {"label":"§ 446a","id":"NOR40061130","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 446a","id":"NOR40264368","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Genehmigung der Beteiligung an fremden Einrichtungen**
 § 446a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß den §§ 23 Abs. 6, 24 Abs. 2 und 25 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den jeweils zuständigen Bundesminister (§ 446 Abs. 3 Z 1 und 2) im Einvernehmen mit dem jeweils anderen Bundesminister und dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 81 Abs. 2 sowie für die Gründung von Tochtergesellschaften bzw. die Beteiligung an weiteren Vereinen und Gesellschaften im Rahmen solcher Finanzierungs- und Betreibermodelle.
 
 ## § 447
-<!-- {"label":"§ 447","id":"NOR40178796","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 447","id":"NOR40211173","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Genehmigung zu Veränderungen von Vermögensbeständen**
 § 447. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 – zu ihrer Wirksamkeit der Genehmigung des jeweils zuständigen Bundesministers (§ 446 Abs. 3 Z 1 und 2) im Einvernehmen mit dem jeweils anderen Bundesminister. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
@@ -7538,7 +7542,7 @@ Kriterien für die Genehmigung der beabsichtigten Vermögensveranlagung sind jed
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 162/2015)
 
 ## § 447a
-<!-- {"label":"§ 447a","id":"NOR40190774","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 447a","id":"NOR40211661","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Ausgleichsfonds der Gebietskrankenkassen**
 § 447a. (1) Der beim Hauptverband errichtete Ausgleichsfonds hat eine ausgeglichene Gebarung bzw. eine ausreichende Liquidität der Gebietskrankenkassen zu gewährleisten und nach Maßgabe der vorhandenen Mittel entsprechend den nachfolgend angeführten Bestimmungen Zahlungen an die Gebietskrankenkassen zu leisten.
@@ -7570,7 +7574,7 @@ zu überweisen.
 (12) Leistungen aus dem Ausgleichsfonds der Gebietskrankenkassen gebühren nicht, wenn die Gebietskrankenkasse eine ungünstige Kassenlage durch Außerachtlassung der Grundsätze einer wirtschaftlichen Verwaltung selbst herbeigeführt hat.
 
 ## § 447b
-<!-- {"label":"§ 447b","id":"NOR40080759","since":"2006-07-01"} -->
+<!-- {"label":"§ 447b","id":"NOR12094012","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
 **Ausgleich unterschiedlicher Strukturen**
 § 447b. (1) Für den Ausgleich unterschiedlicher Strukturen (§ 447a Abs. 6 Z 1) sind folgende Bestimmungsgrößen zu berücksichtigen:
@@ -7587,7 +7591,7 @@ zu ermitteln. Alle Berechnungen nach Abs. 1 haben durch den Hauptverband zu erfo
 (4) Die in den §§ 447a und 447b vorgesehenen Beschlüsse der Trägerkonferenz kommen nur dann gültig zustande, wenn dem Beschluss zusätzlich zu den allgemeinen Beschlusserfordernissen (§ 441a Abs. 2) auch eine Mehrheit von zwei Dritteln der anwesenden stimmberechtigten Obmänner der Gebietskrankenkassen (§ 441a Abs. 1 Z 1 lit. d) zugestimmt hat.
 
 ## § 447f
-<!-- {"label":"§ 447f","id":"NOR40211662","since":"2019-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 447f","id":"NOR40264370","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung; Ausgleichsfonds**
 § 447f. (1) Die Träger der Sozialversicherung leisten an die Landesgesundheitsfonds ab dem Jahr 2008 einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 148 Z 3. Die Pauschalbeiträge ab dem Jahr 2009 errechnen sich aus dem jeweiligen Jahresbeitrag des Vorjahres, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr gestiegen sind. Mehreinnahmen aus
@@ -7695,14 +7699,14 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (18) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz setzt mit Verordnung für das Jahr 2020 und die folgenden Jahre jene Beträge und Aufteilungsschlüssel der §§ 149 und 447f fest, wie sie in Folge der Strukturreform der Sozialversicherungsträger durch das Bundesgesetz BGBl. I Nr. 100/2018 und der sich daraus ergebenden Zuordnung von Versichertengruppen, insbesondere im Zusammenhang mit der Auflösung der Betriebskrankenkassen, neu zu berechnen sind. In der Verordnung ist festzulegen, dass die Hälfte der nach § 1a GSBG an die Sozialversicherungsanstalt der Selbständigen zugewiesenen Beihilfe für die Beiträge der Träger der Sozialversicherung zur Krankenanstaltenfinanzierung zu widmen ist, wobei gleichzeitig eine Entlastung der Österreichischen Gesundheitskasse um diese Summe zu erfolgen hat.
 
 ## § 447g
-<!-- {"label":"§ 447g","id":"NOR40190803","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 447g","id":"NOR40211174","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Gesundheitsförderungsfonds nach § 9 des Gesundheits-Zielsteuerungsgesetzes – G-ZG**
 § 447g. (1) Die Sozialversicherungsträger als Träger der Krankenversicherung haben sich an den in den jeweiligen Landesgesundheitsfonds nach § 9 G-ZG eingerichteten Gesundheitsförderungsfonds zu beteiligen.
 (2) Die Mittel werden durch die gesetzlichen Krankenversicherungsträger im Verhältnis der Versichertenzahlen des zweitvorangegangenen Jahres aufgebracht. Dieses Verhältnis ist von der Trägerkonferenz festzustellen. Die Mittel sind am 20. April jeden Jahres im Wege des Hauptverbandes im Verhältnis der zu Grunde gelegten Versichertenzahlen an den jeweiligen Landesgesundheitsfonds zu überweisen. Die Beträge der gesetzlichen Krankenversicherungsträger an den Hauptverband der österreichischen Sozialversicherungsträger sind so zu überweisen, dass sie am jeweils vorletzten Bankarbeitstag vor dem Überweisungstermin bei diesem eingetroffen sind.
 
 ## § 447h
-<!-- {"label":"§ 447h","id":"NOR40150964","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 447h","id":"NOR40211175","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Fonds für Vorsorge(Gesunden)untersuchungen und Gesundheitsförderung**
 § 447h. (1) Beim Hauptverband ist ein Fonds für Vorsorge(Gesunden)untersuchungen und Gesundheitsförderung zu errichten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Jahr ist ein Rechnungsabschluss zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss. Weiters ist zum Abschluss eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluss dem Bundesministerium für Gesundheit und Frauen vorzulegen.
@@ -7718,7 +7722,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 - 5. die Maßnahmen für zielgerichtete, wirkungsorientierte Gesundheitsförderung und Prävention, die in Koordination durch den Hauptverband (teil-)finanziert wurden.
 
 ## § 447i
-<!-- {"label":"§ 447i","id":"NOR40161670","since":"2014-04-25","amended_by":"BGBl. I Nr. 28/2014"} -->
+<!-- {"label":"§ 447i","id":"NOR40264371","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Zahngesundheitsfonds**
 § 447i. (1) Beim Hauptverband ist ein Fonds für Zahngesundheit zu errichten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Jahr ist ein Rechnungsabschluss zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss. Weiters ist zum Abschluss eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluss dem Bundesministerium für Gesundheit vorzulegen.
@@ -7730,7 +7734,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (5) Die Überweisung der an die Krankenversicherungsträger nach diesem Bundesgesetz, die Sozialversicherungsanstalt der gewerblichen Wirtschaft, die Sozialversicherungsanstalt der Bauern und die Versicherungsanstalt öffentlich Bediensteter als Träger der Krankenversicherung erfolgt jedenfalls halbjährlich durch Beschluss der Trägerkonferenz.
 
 ## § 448
-<!-- {"label":"§ 448","id":"NOR40114532","since":"2010-03-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 448","id":"NOR40211177","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT VI**
 **Aufsicht des Bundes**
@@ -7743,7 +7747,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 147/2009)
 
 ## § 449
-<!-- {"label":"§ 449","id":"NOR40114533","since":"2010-03-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 449","id":"NOR40211178","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Aufgaben der Aufsicht**
 § 449. (1) Die Aufsichtsbehörden haben die Gebarung der Versicherungsträger (des Hauptverbandes) zu überwachen und darauf hinzuwirken, daß im Zuge dieser Gebarung nicht gegen Rechtsvorschriften verstoßen wird. Sie können ihre Aufsicht auf Fragen der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit erstrecken; sie sollen sich in diesen Fällen auf wichtige Fragen beschränken und in das Eigenleben und die Selbstverantwortung der Versicherungsträger (des Hauptverbandes) nicht unnötig eingreifen. Die Aufsichtsbehörden können in Ausübung des Aufsichtsrechtes Beschlüsse der Verwaltungskörper aufheben.
@@ -7753,14 +7757,14 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (5) Die Abs. 1, 2 erster Satz, 3 und 4 erster und letzter Satz gelten bei dem im § 427 Abs. 1 Z 3 genannten Versicherungsträger auch bezüglich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz, beim Hauptverband auch bezüglich der Bundesministerin für Gesundheit und Frauen bzw. deren Vertretern.
 
 ## § 450
-<!-- {"label":"§ 450","id":"NOR40114529","since":"2010-03-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 450","id":"NOR40211179","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Entscheidungsbefugnis**
 § 450. (1) Die Aufsichtsbehörde hat vorbehaltlich der gesetzlichen Bestimmungen über die Zuständigkeit anderer Stellen und unbeschadet der Rechte Dritter bei Streit über Rechte und Pflichten der Verwaltungskörper und deren Mitglieder sowie über die Auslegung der Satzung zu entscheiden. In Angelegenheiten, die in den Wirkungsbereich beider Bundesminister oder ausschließlich in den Wirkungsbereich des jeweils anderen Bundesministers fallen, entscheidet jener Bundesminister, der die Aufsicht ausübt, im Einvernehmen mit dem anderen Bundesminister.
 (2) Die Aufsichtsbehörde ist berechtigt, wenn ein Träger der Krankenversicherung seiner Verpflichtung zur Abfuhr der anderen Stellen gebührenden Beiträge oder zur Weiterleitung der für fremde Rechnung eingehobenen Beiträge, Umlagen und dergleichen nicht nachkommt, die zur Sicherstellung der pünktlichen Abfuhr erforderlichen Veranlassungen namens des säumigen Trägers der Krankenversicherung selbst zu treffen.
 
 ## § 451
-<!-- {"label":"§ 451","id":"NOR40114530","since":"2010-03-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 451","id":"NOR40211180","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Vorläufiger Verwalter**
 § 451. (1) Die Aufsichtsbehörde ist berechtigt, die Verwaltungskörper, wenn sie ungeachtet zweimaliger schriftlicher Verwarnung gesetzliche oder satzungsmäßige Bestimmungen außer acht lassen, aufzulösen und die vorläufige Geschäftsführung und Vertretung vorübergehend einem vorläufigen Verwalter zu übertragen. Diesem ist ein Beirat zur Seite zu stellen, der im gleichen Verhältnis wie der aufgelöste Verwaltungskörper aus Vertretern der Dienstgeber und der Dienstnehmer bestehen soll und dessen Aufgaben und Befugnisse von der Aufsichtsbehörde bestimmt werden; die Vorschriften der §§ 420 Abs. 2 bis 6 und 432 sind auf die Mitglieder des Beirates entsprechend anzuwenden. Der vorläufige Verwalter hat binnen acht Wochen vom Zeitpunkt seiner Bestellung an die nötigen Verfügungen wegen Neubestellung des Verwaltungskörpers nach den Vorschriften des § 421 zu treffen. Ihm obliegt die erstmalige Einberufung der Verwaltungskörper.
@@ -7768,19 +7772,19 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (3) Verfügungen des vorläufigen Verwalters, die über den Rahmen laufender Geschäftsführung hinausgehen, wie insbesondere derartige Verfügungen über die dauernde Anlage von Vermögensbeständen im Werte von mehr als 14 534,57 €, über den Abschluß von Verträgen, die den Versicherungsträger für länger als sechs Monate verpflichten, und über den Abschluß, die Änderung oder Auflösung von Dienstverträgen mit einer Kündigungsfrist von mehr als drei Monaten oder von unkündbaren Dienstverträgen bedürfen der Genehmigung durch die Aufsichtsbehörde.
 
 ## § 452
-<!-- {"label":"§ 452","id":"NOR40043257","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 452","id":"NOR40211181","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Kosten der Aufsicht**
 § 452. Die Kosten der von der Aufsichtsbehörde angeordneten Maßnahmen belasten den Versicherungsträger (Hauptverband). Zur Deckung der durch die Aufsicht erwachsenden sonstigen Kosten haben die Versicherungsträger (der Hauptverband) durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen nach Anhörung des betreffenden Versicherungsträgers (des Hauptverbandes) zu bestimmen.
 
 ## § 452a
-<!-- {"label":"§ 452a","id":"NOR40151868","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
+<!-- {"label":"§ 452a","id":"NOR40211182","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Beschwerde an das Bundesverwaltungsgericht**
 § 452a. Gegen Bescheide der Aufsichtsbehörde und wegen Verletzung ihrer Entscheidungspflicht kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 
 ## § 453
-<!-- {"label":"§ 453","id":"NOR40110991","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 453","id":"NOR40211183","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT VII**
 **Satzung, Krankenordnung und Geschäftsordnungen**
@@ -7795,13 +7799,13 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (3) Änderungen der Mustersatzung (§ 455 Abs. 2 und 3), der Satzung des Hauptverbandes (§ 454) oder der Satzungen der Versicherungsträger, die durch Änderungen der Rechtslage oder der Vertragslage (§ 338 Abs. 1) erforderlich oder zulässig geworden sind, können rückwirkend mit jenem Zeitpunkt vorgenommen werden, mit dem sich die damit zusammenhängende Rechtslage oder Vertragslage (§ 338 Abs. 1) geändert hat.
 
 ## § 454
-<!-- {"label":"§ 454","id":"NOR12094024","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 454","id":"NOR40211184","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Satzung des Hauptverbandes**
 § 454. Die Satzung des Hauptverbandes hat außer den im § 453 Abs. 1 Einleitung und Abs. 1 Z 2 genannten Bestimmungen auch Bestimmungen über die Aufbringung der Mittel für die Verbandszwecke zu enthalten.
 
 ## § 455
-<!-- {"label":"§ 455","id":"NOR40061138","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 455","id":"NOR40264372","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Genehmigungspflicht**
 § 455. (1) Die Satzung und jede ihrer Änderungen bedürfen zu ihrer Wirksamkeit der Genehmigung durch den jeweils zuständigen Bundesminister (§ 446 Abs. 3 Z 1 und 2), der das Einvernehmen mit dem jeweils anderen Bundesminister herzustellen hat, und sind unverzüglich nach der Genehmigung im Internet zu verlautbaren. Nach jeder fünften Änderung der Satzung, frühestens am Beginn der Amtsdauer (§ 425), ist diese unverzüglich neu zu beschließen.
@@ -7809,7 +7813,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (3) Wird eine verbindliche Bestimmung der Mustersatzung nicht durch eine ihr entsprechende Änderung der Satzung eines Krankenversicherungsträgers in der der Verlautbarung dieser verbindlichen Bestimmung nächstfolgenden Generalversammlung dieses Krankenversicherungsträgers übernommen, so geht die Zuständigkeit zur Änderung der Satzung, die die Übernahme der verbindlichen Bestimmung der Mustersatzung zum Gegenstand hat, auf die Trägerkonferenz über. Sobald die Generalversammlung des Krankenversicherungsträgers die Übernahme der verbindlichen Bestimmung der Mustersatzung durch eine ihr entsprechende Satzungsänderung beschlossen hat, tritt der Beschluß der Trägerkonferenz mit Wirksamkeitsbeginn der Satzungsänderung außer Kraft.
 
 ## § 456
-<!-- {"label":"§ 456","id":"NOR40110992","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 456","id":"NOR40211186","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Krankenordnung der Träger der Krankenversicherung**
 § 456. (1) Die Träger der Krankenversicherung haben eine Krankenordnung aufzustellen, die insbesondere die Pflichten der Versicherten und der Leistungsempfänger im Leistungsfalle, das Verfahren bei Inanspruchnahme von Leistungen der Krankenversicherung und die Kontrolle der Kranken zu regeln hat. § 455 Abs. 1 ist mit der Maßgabe anzuwenden, dass für die Genehmigung der Krankenordnung und jeder ihrer Änderungen ausschließlich die Bundesministerin für Gesundheit und Frauen zuständig ist.
@@ -7827,7 +7831,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (5) Die Abs. 3 und 4 sind auf die Verwaltungskörper des Dachverbandes sinngemäß anzuwenden.
 
 ## § 457
-<!-- {"label":"§ 457","id":"NOR12094028","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
+<!-- {"label":"§ 457","id":"NOR40211188","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT VIII.**
 **Versicherungsunterlagen für die Pensionsversicherung.**
@@ -7837,13 +7841,13 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (3) Soweit die Beiträge zur Pensionsversicherung der Arbeiter und Angestellten unmittelbar an den Träger der Pensionsversicherung zu entrichten sind, hat dieser die Aufzeichnungen nach den Abs. 1 und 2 selbst zu führen und auf Verlangen dem Hauptverband bekanntzugeben.
 
 ## § 458
-<!-- {"label":"§ 458","id":"NOR12094029","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+<!-- {"label":"§ 458","id":"NOR40211189","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Mitwirkung der Behörden der Arbeitslosenversicherung und der Kriegsopferversorgung.**
 § 458. Die Behörden der Arbeitslosenversicherung sowie der Kriegsopferversorgung sind verpflichtet, den Trägern der Sozialversicherung und dem Hauptverband alle Tatsachen aus ihrem Geschäftsbereich bekanntzugeben, die für die Pensionsansprüche aus der Pensionsversicherung von Bedeutung sind. Die Träger der Krankenversicherung sind verpflichtet, diese mitgeteilten Tatsachen in ihre Aufzeichungen gemäß § 457 Abs. 1 einzubeziehen.
 
 ## § 459
-<!-- {"label":"§ 459","id":"NOR12094030","since":"1956-01-01"} -->
+<!-- {"label":"§ 459","id":"NOR40211190","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Nähere Vorschriften über die Führung der Versicherungsunterlagen.**
 § 459. Das Bundesministerium für soziale Verwaltung hat nach Anhörung des Hauptverbandes nähere Vorschriften über den Umfang, den Inhalt und die Form der von den Versicherungsträgern nach § 457 zu führenden Aufzeichnungen sowie über die Mitwirkung der Behörden der Arbeitslosenversicherung und der Kriegsopferversorgung nach § 458 zu erlassen.
@@ -7885,7 +7889,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (4) Jene Stellen, die zur Durchführung der im § 264 Abs. 5 genannten Rechtsvorschriften zuständig sind, gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension oder Pension für hinterbliebene eingetragene PartnerInnen als Versicherungsträger im Sinne des § 321.
 
 ## § 459d
-<!-- {"label":"§ 459d","id":"NOR40150992","since":"2013-02-01","amended_by":"BGBl. I Nr. 86/2013"} -->
+<!-- {"label":"§ 459d","id":"NOR40211191","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Mitwirkung bei der Feststellung von Kindererziehungszeiten**
 § 459d. (1) Die Niederösterreichische Gebietskrankenkasse als Kompetenzzentrum nach § 24 Abs. 3 KBGG hat zum Zweck der Feststellung von Ersatzzeiten nach § 227a dieses Bundesgesetzes (§ 116a GSVG, § 107a BSVG) bzw. der Pflichtversicherung in der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. g dieses Bundesgesetzes (§ 3 Abs. 3 Z 4 GSVG, § 4a Z 4 BSVG) folgende Daten an den Hauptverband zu übermitteln:
@@ -7903,7 +7907,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (2) Der Hauptverband wird ermächtigt, die nach Abs. 1 übermittelten Daten an den zuständigen Träger der Pensionsversicherung weiterzuleiten. Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz, dem GSVG und dem BSVG verwendet werden.
 
 ## § 459e
-<!-- {"label":"§ 459e","id":"NOR40095009","since":"2007-12-29","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 459e","id":"NOR40211192","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT VIIIa**
 **Mitwirkung im Gesundheitsbereich und Berechtigung zur Datenverarbeitung**
@@ -7926,7 +7930,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 § 459f. Die Fremdenpolizeibehörden und die Niederlassungs- und Aufenthaltsbehörden haben den Trägern der Pensionsversicherung auf Anfrage alle maßgebenden Informationen, insbesondere jene zur Feststellung und Überprüfung des gewöhnlichen Aufenthalts im Inland und dessen Rechtmäßigkeit, über tatsächlich verfügbare Unterhaltsmittel, getrennt nach der Bezugsquelle (wie Erwerbs- oder Pensionseinkommen, Unterhalt, Sachleistungen, Leistungen der Sozialhilfe, Haftungen oder Leistungen aus einer Haftungserklärung oder Patenschaftserklärung oder Verpflichtungserklärung), und über die Angehörigeneigenschaft, zu übermitteln, soweit diese Informationen den Behörden vorliegen und für ihre Entscheidung relevant waren.
 
 ## § 459g
-<!-- {"label":"§ 459g","id":"NOR40190957","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 459g","id":"NOR40211193","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT VIIIc**
 **Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges ausländischer Renten (§ 73a)**
@@ -7964,7 +7968,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (5) Die nach den Abs. 1 bis 4 übermittelten Daten dürfen nur zur Feststellung des Bestandes und Umfanges von Leistungen der Krankenversicherung bzw. der Krankenfürsorge verwendet werden.
 
 ## § 460
-<!-- {"label":"§ 460","id":"NOR40165606","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 460","id":"NOR40211194","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **ABSCHNITT IX**
 **Bedienstete**
@@ -8001,7 +8005,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (2) In eine Pensionskassenregelung einbezogene Dienstnehmer(innen) haben Beiträge zur Pensionskasse im kollektivvertraglich festgesetzten Ausmaß zu entrichten. § 25 Abs. 1 Z 2 lit. a zweiter Satz EStG 1988 ist nicht anzuwenden.
 
 ## § 460c
-<!-- {"label":"§ 460c","id":"NOR40163070","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
+<!-- {"label":"§ 460c","id":"NOR40211195","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Sicherungsbeitrag für Pensionen nach den Dienstordnungen**
 § 460c. BezieherInnen von Leistungen auf Grund des Pensionsrechts nach den Dienstordnungen haben von diesen Leistungen jeweils einen Sicherungsbeitrag zu leisten. Dieser beläuft sich für Leistungen (Leistungsteile)
@@ -8011,14 +8015,14 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 Zu diesem Sicherungsbeitrag ist ein Zusatzbeitrag nach § 31 Abs. 3 Z 9 zu leisten.
 
 ## § 460d
-<!-- {"label":"§ 460d","id":"NOR40190958","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 460d","id":"NOR40218999","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **ABSCHNITT X**
 **Elektronische Datenverarbeitung**
 § 460d. Die Versicherungsnummer nach § 31 Abs. 4 Z 1 sowie die bei den Sozialversicherungsträgern (Hauptverband) verwendeten personenbezogenen Ordnungsbegriffe (wie beispielsweise Dienstgeberkontonummer und Vertragspartnernummer) können in der elektronischen Datenverarbeitung für Zwecke der Sozialversicherung und des Arbeitsmarktservice verwendet werden. Veränderungen oder Feststellungen der Versicherungsnummer sowie von Familiennamen, Vornamen, Geschlechtsangaben, Staatsbürgerschaft und Geburtsdaten, deren Notwendigkeit sich im Verfahren vor den Sozialversicherungsträgern ergeben hat, sind dem Bundesminister für Inneres zur Verwendung im Rahmen der Gleichsetzungstabelle (§ 16b des Meldegesetzes 1991 in der Fassung des Art. II des Bundesgesetzes BGBl. I Nr. 28/2001) zu übermitteln.
 
 ## § 460e
-<!-- {"label":"§ 460e","id":"NOR40250354","since":"2019-03-22","amended_by":"BGBl. I Nr. 217/2022"} -->
+<!-- {"label":"§ 460e","id":"NOR40250353","since":"2020-01-01","amended_by":"BGBl. I Nr. 217/2022"} -->
 
 **Berechtigung zur Datenverarbeitung**
 § 460e. (1) Die Versicherungsträger und der Hauptverband sind insoweit zur Verarbeitung von personenbezogenen Daten ermächtigt, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihnen gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Bundesgesetzes über Krankenanstalten und Kuranstalten vorgesehenen Kostenbeiträge und der gemäß § 45a des Arbeiterkammergesetzes 1992 zum Zwecke der Erfassung der Kammerzugehörigen notwendigen Daten. Weiters zählt zu den ihnen gesetzlich übertragenen Aufgaben für Zwecke des § 31a Abs. 8 bis 12 die Verarbeitung der für diese Zwecke notwendigen aus den in den §§ 31 Abs. 4 Z 3 und 31a Abs. 8 und 10 genannten Registern abgerufenen personenbezogenen Daten.
@@ -8057,7 +8061,7 @@ Die Mitteilung ist einer Meldung gemäß § 56 gleichzuhalten. Für Personen, di
 (2) Die Pflichtversicherung endet mit dem Ablauf des Kalendermonates, in dem die Voraussetzungen hiefür wegfallen.
 
 ## § 471i
-<!-- {"label":"§ 471i","id":"NOR12115954","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 471i","id":"NOR40211197","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Träger der Krankenversicherung**
 § 471i. Zur Durchführung der Krankenversicherung ist die nach dem Wohnsitz der versicherten Person örtlich zuständige Gebietskrankenkasse berufen, es sei denn, die versicherte Person ist
@@ -8094,7 +8098,7 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 § 471m. Bei Personen, die dem Dienstleistungsscheckgesetz unterliegen und bei denen das Entgelt den Betrag nach § 5 Abs. 2 überschreitet, sind die Beiträge auf Grund der vorgelegten Dienstleistungsschecks vom zuständigen Krankenversicherungsträger vorzuschreiben.
 
 ## § 472
-<!-- {"label":"§ 472","id":"NOR40206232","since":"2018-07-01"} -->
+<!-- {"label":"§ 472","id":"NOR12094058","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
 
 **ABSCHNITT II.**
 **Sonderbestimmungen für die bei der Versicherungsanstalt für Eisenbahnen und Bergbau versicherten Personen**
@@ -8126,7 +8130,7 @@ haben.
 (3) Für Personen, die ab 1. Jänner 2005 nach Abs. 2 Z 4 Anspruch auf Krankengeld haben, sind am 31. Dezember 2004 bestehende und auf Einzelverträgen oder auf betrieblichen Vereinbarungen beruhende Ansprüche von Arbeitnehmern/Arbeitnehmerinnen auf Entgeltfortzahlung im Krankheitsfall nur für Dienstverhinderungen rechtswirksam, die vor dem 1. Jänner 2005 eingetreten sind. Für Dienstverhinderungen, die nach dem 31. Dezember 2004 eintreten, haben diese Personen, unter Zugrundelegung der für sie anzurechnenden Dienstzeit, Anspruch auf Fortzahlung des Entgelts nach § 8 Abs. 1 und 2 des Angestelltengesetzes, BGBl. Nr. 292/1921.
 
 ## § 472a
-<!-- {"label":"§ 472a","id":"NOR40174287","since":"2016-01-01"} -->
+<!-- {"label":"§ 472a","id":"NOR12094059","since":"1993-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
 **Versicherungsbeiträge**
 § 472a. (1) In der Krankenversicherung nach § 472 gilt als Grundlage für die Bemessung der Beiträge (Beitragsgrundlage) und der Leistungen der Monatsbezug bzw. die Pensionsleistung. Die Beitragsgrundlage darf die Mindestbeitragsgrundlage nicht unter- und die Höchstbeitragsgrundlage nicht überschreiten. Monatliche Höchstbeitragsgrundlage ist der jeweils nach § 19 Abs. 6 B-KUVG als Höchstbeitragsgrundlage geltende Betrag; als monatliche Mindestbeitragsgrundlage gelten 15% der Höchstbeitragsgrundlage. Für die Ermittlung des Monatsbezuges gilt § 49 entsprechend. Die Bestimmungen des § 49 Abs. 2 und des § 54 Abs. 1 über die Sonderzahlungen und Sonderbeiträge sind bei der Bemessung der Beiträge entsprechend mit der Maßgabe anzuwenden, daß die in einem Kalenderjahr fällig werdenden Sonderzahlungen bis zum doppelten Betrag der für Jänner dieses Jahres geltenden Höchstbeitragsgrundlage der Bemessung der Sonderbeiträge zugrunde zu legen sind.
@@ -8136,7 +8140,7 @@ haben.
 (5) Der Dienstgeber/die Dienstgeberin eines/einer nach § 472 Abs. 1 Versicherten hat der Versicherungsanstalt für Eisenbahnen und Bergbau den nachgewiesenen Aufwand für das geleistete Krankengeld nach § 472 Abs. 2 Z 4 lit. a zuzüglich 5% dieses Aufwandes als anteiligen Verwaltungsaufwand jeweils bis zum Ende des folgenden Quartals zu ersetzen.
 
 ## § 472b
-<!-- {"label":"§ 472b","id":"NOR40055162","since":"2004-07-01"} -->
+<!-- {"label":"§ 472b","id":"NOR12094060","since":"1971-01-01","amended_by":"BGBl. Nr. 385/1970"} -->
 
 **Anwendung von Bestimmungen des Zweiten, Fünften, Sechsten, Siebenten und Achten Teiles**
 § 472b. In der Krankenversicherung nach § 472 sind entsprechend anzuwenden:
@@ -8148,7 +8152,7 @@ haben.
 - 6. die Bestimmungen des Achten Teiles über den Aufbau der Verwaltung; bei der Entsendung der Versicherungsvertreter in die Verwaltungskörper ist darauf Bedacht zu nehmen, daß die nach § 472 versicherten Dienstnehmer durch eine ihrer Zahl entsprechende Anzahl von Versicherungsvertretern vertreten sind.
 
 ## § 473
-<!-- {"label":"§ 473","id":"NOR40061162","since":"2005-01-01"} -->
+<!-- {"label":"§ 473","id":"NOR12094061","since":"1974-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
 **Träger der Krankenversicherung.**
 § 473. (1) Träger der Krankenversicherung für die im § 472 bezeichneten Personen ist die im § 23 Abs. 1 Z. 3 genannte Versicherungsanstalt für Eisenbahnen und Bergbau.
@@ -8156,20 +8160,20 @@ haben.
 (3) Die Satzung und die Krankenordnung der Versicherungsanstalt für Eisenbahnen und Bergbau haben je einen besonderen Teil für die Krankenversicherung nach § 472 zu enthalten.
 
 ## § 474
-<!-- {"label":"§ 474","id":"NOR40174288","since":"2016-01-01"} -->
+<!-- {"label":"§ 474","id":"NOR12094062","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Leistungen in der allgemeinen Krankenversicherung der Eisenbahnbediensteten.**
 § 474. (1) Auf die bei der Versicherungsanstalt für Eisenbahnen und Bergbau Versicherten, die nicht zu den im § 472 bezeichneten Personen gehören, sind die Bestimmungen der §§ 55 Abs. 1 und 2, 59 bis 61, 61b, 62 bis 70a, 71, 74 Abs. 1, 76 bis 78, 82, 83 und 83a des Bundesgesetzes über die Kranken- und Unfallversicherung öffentlich Bediensteter mit den sich aus § 472 Abs. 2 Z. 1 bis 3 ergebenden Änderungen entsprechend anzuwenden, die Bestimmung des § 70 jedoch nur hinsichtlich der Maßnahmen zur Festigung der Gesundheit und die Bestimmungen des § 74 Abs. 1 nur hinsichtlich der Leistungen des ärztlichen Beistandes und des Hebammenbeistandes, der Heilmittel und Heilbehelfe und Pflege in einer Krankenanstalt. Die Bestimmungen des § 51 Abs. 1 Z 1 sind auf die im ersten Satz genannten Versicherten, soweit es sich um Personen handelt, die im Erkrankungsfall Anspruch auf Weiterzahlung ihrer Dienstbezüge durch mindestens sechs Wochen haben, mit der Maßgabe anzuwenden, dass der Beitragssatz 7,65% beträgt, für alle übrigen im ersten Satz genannten Versicherten gilt der im § 51 Abs. 1 Z 1 lit. b oder f bezeichnete Beitragssatz. Der Beitragssatz in der Krankenversicherung für Selbstversicherte mit Ausnahme der Selbstversicherten nach § 19a beträgt 7,55% der Beitragsgrundlage.
 (2) Durch die Satzung der Versicherungsanstalt kann für die im Abs. 1 bezeichneten Versicherten auch bestimmt werden, daß die laufenden Geldleistungen aus der Krankenversicherung sowie das Versehrten-, Familien- und Taggeld aus der Unfallversicherung für alle diese Versicherten oder für einzelne Versichertengruppen in kürzeren oder längeren Zeitabschnitten als wöchentlich, längstens aber monatlich, im nachhinein ausgezahlt werden.
 
 ## § 475
-<!-- {"label":"§ 475","id":"NOR40049885","since":"2005-01-01"} -->
+<!-- {"label":"§ 475","id":"NOR12094063","since":"1967-07-01","amended_by":"BGBl. Nr. 201/1967"} -->
 
 **Regelung aus Anlaß der Aufnahme in ein öffentlich-rechtliches Dienstverhältnis oder beim Ausscheiden aus einem solchen.**
 § 475. Die Bestimmungen des § 10 Abs. 1 zweiter Satz und des § 11 Abs. 5 über den Wirksamkeitsbeginn des Ausscheidens aus einem öffentlich-rechtlichen Dienstverhältnis beziehungsweise der Aufnahme in ein solches in der Pflichtversicherung sind in der nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter geregelten Krankenversicherung bei der Versicherungsanstalt für Eisenbahnen und Bergbau entsprechend anzuwenden.
 
 ## § 476
-<!-- {"label":"§ 476","id":"NOR40049886","since":"2005-01-01"} -->
+<!-- {"label":"§ 476","id":"NOR12094064","since":"1967-07-01","amended_by":"BGBl. Nr. 201/1967"} -->
 
 **2. UNTERABSCHNITT.**
 **Unfallversicherung.**
@@ -8177,13 +8181,13 @@ haben.
 § 476. Zur Information des Bundesministers für Wissenschaft und Verkehr über Organisation und Tätigkeit des Präventionszentrums der Versicherungsanstalt für Eisenbahnen und Bergbau hat diese einen Präventionsbeirat einzurichten.
 
 ## § 477
-<!-- {"label":"§ 477","id":"NOR40049890","since":"2005-01-01"} -->
+<!-- {"label":"§ 477","id":"NOR12094065","since":"1956-01-01"} -->
 
 **Erhöhung der Renten bei Entfall des Schadenersatzanspruches gegen das Eisenbahnunternehmen.**
 § 477. Die Satzung der Versicherungsanstalt für Eisenbahnen und Bergbau kann die dem Verletzten gebührende Versehrtenrente um die Hälfte, die Hinterbliebenenrenten um zwei Drittel erhöhen, wenn dem Anspruchsberechtigten neben der Rente aus der Unfallversicherung ein gesetzlich begründeter Schadenersatzanspruch nach den gesetzlichen Bestimmungen über die erhöhte Haftpflicht der Eisenbahnen bei Dienst- und Arbeitsunfällen gegen ein dem öffentlichen Verkehr dienendes Eisenbahnunternehmen zustünde; im Falle einer solchen Erhöhung entfällt der Schadenersatzanspruch gegen das Unternehmen.
 
 ## § 479
-<!-- {"label":"§ 479","id":"NOR40071042","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 479","id":"NOR40211198","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **3. UNTERABSCHNITT.**
 **Pensionsversicherung.**
@@ -8198,7 +8202,7 @@ haben.
 (4) Die finanzielle Leistungsfähigkeit der in Abs. 1 bezeichneten Pensionsinstitute ist gegeben, wenn und solange der Abgang in der versicherungstechnischen Bilanz 5% der bilanzierten Summe nicht überschreitet. Bei Überschreiten dieses Betrages sind zur Deckung des Abganges die Versicherungsleistungen zu vermindern oder die Beiträge zu erhöhen.
 
 ## § 479a
-<!-- {"label":"§ 479a","id":"NOR12117185","since":"1999-06-12"} -->
+<!-- {"label":"§ 479a","id":"NOR12094068","since":"1967-01-01","amended_by":"BGBl. Nr. 67/1967"} -->
 
 **ABSCHNITT IIa**
 **Krankenversicherung der öffentlich-rechtlich Bediensteten, die der WIENER LINIEN GmbH Co KG zur Dienstleistung zugewiesen sind**
@@ -8209,20 +8213,20 @@ haben.
 (2) Für die Durchführung der Krankenversicherung der im Abs. 1 genannten Personen und für die sonstigen Rechtsverhältnisse der Betriebskrankenkasse der Wiener Verkehrsbetriebe als Träger dieser Krankenversicherung gelten, soweit im folgenden nichts Abweichendes bestimmt wird, die Vorschriften des Ersten, Zweiten, Fünften, Sechsten, Siebenten, Achten und Zehnten Teiles dieses Bundesgesetzes.
 
 ## § 479b
-<!-- {"label":"§ 479b","id":"NOR12117186","since":"1999-06-12"} -->
+<!-- {"label":"§ 479b","id":"NOR12094069","since":"1967-01-01","amended_by":"BGBl. Nr. 67/1967"} -->
 
 **Beginn und Ende der Pflichtversicherung**
 § 479b. (1) Die Krankenversicherung der im § 479a Abs. 1 Z. 1 genannten Personen beginnt mit der im Rahmen des öffentlich-rechtlichen Dienstverhältnisses erfolgten Zuweisung zur WIENER LINIEN GmbH Co KG. Die Krankenversicherung der im § 479a Abs. 1 Z. 2 genannten Personen beginnt mit dem Anfall des Ruhe(Versorgungs)genusses oder der außerordentlichen, nicht auf einem Rechtsanspruch beruhenden Zuwendung.
 (2) Die Krankenversicherung endet mit dem Ausscheiden aus dem öffentlich-rechtlichen Dienstverhältnis oder mit dem Widerruf der im Rahmen des öffentlich-rechtlichen Dienstverhältnisses erfolgten Zuweisung zur WIENER LINIEN GmbH Co KG beziehungsweise mit dem Ablauf des Kalendermonates, für den letztmalig ein Ruhe(Versorgungs)genuß oder eine außerordentliche, nicht auf einem Rechtsanspruch beruhende Zuwendung ausgezahlt wird.
 
 ## § 479c
-<!-- {"label":"§ 479c","id":"NOR12117187","since":"1999-06-12"} -->
+<!-- {"label":"§ 479c","id":"NOR12094070","since":"1967-01-01","amended_by":"BGBl. Nr. 67/1967"} -->
 
 **Meldungen und Auskunftspflicht**
 § 479c. Die Bestimmungen im Ersten Teil dieses Bundesgesetzes über Meldungen und Auskunftspflicht gelten mit der Maßgabe, daß die Gemeinde Wien auch hinsichtlich der im § 479a Abs. 1 Z. 2 angeführten Versicherten die Verpflichtungen eines Dienstgebers zu erfüllen hat.
 
 ## § 479d
-<!-- {"label":"§ 479d","id":"NOR40174289","since":"2016-01-01"} -->
+<!-- {"label":"§ 479d","id":"NOR12094071","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
 **Beiträge**
 § 479d. (1) Die allgemeine Beitragsgrundlage und die Grundlage zur Berechnung der Sonderbeiträge richten sich nach den Bestimmungen des Ersten Teiles dieses Bundesgesetzes; diese Bestimmungen sind auf die im § 479a Abs. 1 Z. 2 angeführten Versicherten mit der Maßgabe anzuwenden, daß der in einem Kalendermonat gebührende Ruhe(Versorgungs)genuß beziehungsweise die außerordentliche, nicht auf einem Rechtsanspruch beruhende Zuwendung als allgemeine Beitragsgrundlage beziehungsweise als Grundlage für die Berechnung der Sonderbeiträge gilt.
@@ -8232,7 +8236,7 @@ haben.
 (3) Durch Verordnung des Bundesministeriums für soziale Verwaltung kann der Beitragssatz für die im § 479a Abs. 1 Z. 2 angeführten Versicherten bis auf 8,2% erhöht werden, wenn nachgewiesen wird, daß die Summe der Aufwendungen in der Krankenversicherung für diesen Personenkreis bei Anwendung des Beitragssatzes nach Abs. 2 nicht gedeckt erscheint und die allgemeine finanzielle Lage der Betriebskrankenkasse der Wiener Verkehrsbetriebe dies erfordert. Eine solche Erhöhung ist ausschließlich von der Gemeinde Wien zu tragen.
 
 ## § 479e
-<!-- {"label":"§ 479e","id":"NOR40022004","since":"2002-01-01"} -->
+<!-- {"label":"§ 479e","id":"NOR12094072","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
 
 **Leistungen**
 § 479e. (1) Die Barleistungen aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit sind unter Anwendung der Bemessungsgrundlage nach § 125 zu bemessen.
@@ -11766,7 +11770,7 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 (4) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat in Ergänzung der in § 700 Abs. 6 dieses Bundesgesetzes, in § 365 Abs. 3 GSVG und in § 357 Abs. 3 BSVG vorgesehenen Evaluierung auch die sozialen Auswirkungen und die finanziellen Auswirkungen, die sich durch die Einführung des Ausgleichszulagenbonus nach § 299a dieses Bundesgesetzes, nach § 156a GSVG und nach § 147a BSVG ergeben, bis 31. Dezember 2021 zu evaluieren.
 
 ## § 727
-<!-- {"label":"§ 727","id":"NOR40219002","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 727","id":"NOR40264381","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Schlussbestimmung zum Bundesgesetzes BGBl. I Nr. 98/2019**
 § 727. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2019 in Kraft:
@@ -11805,7 +11809,7 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 § 730. § 460d in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019 tritt mit 1. Jänner 2020 in Kraft.
 
 ## § 731
-<!-- {"label":"§ 731","id":"NOR40219004","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 731","id":"NOR40219005","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Ergänzende Schlussbestimmungen zum Sozialversicherungs-Organisationsgesetz, BGBl. I Nr. 100/2018**
 § 731. (1) Die folgenden Bestimmungen gelten für die Zusammenführung der Gebietskrankenkassen zur Österreichischen Gesundheitskasse, der Versicherungsanstalt öffentlich Bediensteter und der Versicherungsanstalt für Eisenbahnen und Bergbau zur Versicherungsanstalt für öffentlich Bedienstete, Eisenbahnen und Bergbau, der Sozialversicherungsanstalt der gewerblichen Wirtschaft und der Sozialversicherungsanstalt der Bauern zur Sozialversicherungsanstalt der Selbständigen sowie im Verhältnis zwischen den bisherigen Betriebskrankenkassen und einem Sozialversicherungsträger nach diesem oder einem anderen Bundesgesetz bzw. der Krankenfürsorgeanstalt der Bediensteten der Stadt Wien für die im Zusammenhang mit dem Sozialversicherungs-Organisationsgesetz, BGBl. I Nr. 100/2018, erforderlichen und im Folgenden näher bezeichneten Vorgänge, Rechtshandlungen und Rechtsgeschäfte.
