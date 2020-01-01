@@ -61,11 +61,11 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, dass die P
 § 6. Arbeitslosen, die Sonderunterstützung bereits bezogen haben, ist auf Antrag der Fortbezug der Sonderunterstützung zu gewähren, sofern nicht die Anspruchsvoraussetzungen für die Gewährung einer im § 4 genannten Pension erfüllt sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40150363","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40210887","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Krankenversicherung**
-§ 7. (1) Die Bezieher von Sonderunterstützung sind gemäß Artikel II Abschnitt 5 des Arbeitslosenversicherungsgesetzes 1977 mit der Maßgabe krankenversichert, daß
-- 1. Dienstnehmer, die während ihres letzten Dienstverhältnisses bei der Versicherungsanstalt für Eisenbahnen und Bergbau krankenversichert waren, bei dieser Versicherungsanstalt, Dienstnehmer, die während des letzten Dienstverhältnisses bei einer Betriebskrankenkasse krankenversichert waren, bei dieser Betriebskrankenkasse, alle übrigen Dienstnehmer bei der Gebietskrankenkasse ihres Wohnortes versicherungszuständig sind,
+§ 7. (1) Die Bezieher von Sonderunterstützung sind gemäß Artikel II Abschnitt 4 des Arbeitslosenversicherungsgesetzes 1977 mit der Maßgabe krankenversichert, daß
+- 1. Personen, die während ihres letzten Dienstverhältnisses bei der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau krankenversichert waren, bei dieser Versicherungsanstalt und Personen, die bei der Österreichischen Gesundheitskasse krankenversichert waren, bei der Österreichischen Gesundheitskasse krankenversichert sind sowie Personen, die während des letzten Dienstverhältnisses Anspruch auf Leistungen einer betrieblichen Gesundheitseinrichtung hatten, weiterhin Anspruch auf Leistungen dieser betrieblichen Gesundheitseinrichtung haben, wobei der Beitragssatz dem Beitrag zur Krankenversicherung gemäß Z 2 entspricht,
 - 2. der Beitrag zur Krankenversicherung 7,45 vH beträgt,
 - 3. als Beitragsgrundlage die Sonderunterstützung einschließlich der Sonderzahlungen (§ 5 Abs. 4) bzw. bei deren Ruhen gemäß § 2 die sich aus § 89 ASVG ergebende Leistung gilt und
 - 4. für die Leistungen aus der Krankenversicherung der Anspruch auf Sonderunterstützung dem Bezug einer Pension gleichsteht.
@@ -74,7 +74,7 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, dass die P
 (4) Abweichend von Abs. 1 Z 2 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH und ab dem Jahr 2008 7,65 vH.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40210888","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40210895","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verfahren**
 § 8. (1) Über Anträge auf Zuerkennung der Sonderunterstützung entscheidet die Versicherungsanstalt für Eisenbahnen und Bergbau.
@@ -82,24 +82,24 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, dass die P
 (3) Bei Streit über den Anspruch auf Sonderunterstützung oder ihre Höhe sind die Bestimmungen über das Verfahren in Leistungssachen nach dem siebenten Teil Abschnitt II des Allgemeinen Sozialversicherungsgesetzes sinngemäß anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40059393","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 9","id":"NOR40210889","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 9. Die Versicherungsanstalt für Eisenbahnen und Bergbau hat die gemäß § 44 des Arbeitslosenversicherungsgesetzes 1977 zuständige regionale Geschäftsstelle des Arbeitsmarktservice bei Erfüllung der übrigen Anspruchsvoraussetzungen, allenfalls mit Ausnahme der Wartezeit, gemäß § 1 um Mitteilung zu ersuchen, ob das Arbeitsmarktservice dem Antragsteller eine zumutbare Beschäftigung (§ 1 Abs. 2) vermitteln kann. Das Arbeitsmarktservice hat die Anfrage unverzüglich zu beantworten und den Antragsteller, wenn es ihm auch unter weitestmöglichem Einsatz von Förderungsmaßnahmen keine zumutbare Beschäftigung vermitteln kann, zur Arbeitsvermittlung vorzumerken.
+§ 9. Die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau hat die gemäß § 44 des Arbeitslosenversicherungsgesetzes 1977 zuständige regionale Geschäftsstelle des Arbeitsmarktservice bei Erfüllung der übrigen Anspruchsvoraussetzungen, allenfalls mit Ausnahme der Wartezeit, gemäß § 1 um Mitteilung zu ersuchen, ob das Arbeitsmarktservice dem Antragsteller eine zumutbare Beschäftigung (§ 1 Abs. 2) vermitteln kann. Das Arbeitsmarktservice hat die Anfrage unverzüglich zu beantworten und den Antragsteller, wenn es ihm auch unter weitestmöglichem Einsatz von Förderungsmaßnahmen keine zumutbare Beschäftigung vermitteln kann, zur Arbeitsvermittlung vorzumerken.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40059395","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40210890","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 10. (1) Das Arbeitsmarktservice hat für Bezieher von Sonderunterstützung bei Vorliegen einer im Sinne des § 1 Abs. 2 zumutbaren Beschäftigungsmöglichkeit eine Kontrollmeldung gemäß § 49 Abs. 1 des Arbeitslosenversicherungsgesetzes 1977 vorzuschreiben. Das Arbeitsmarktservice hat die Versicherungsanstalt für Eisenbahnen und Bergbau unverzüglich zu verständigen, wenn ein Bezieher von Sonderunterstützung eine Kontrollmeldung versäumt oder sich weigert, eine zumutbare Beschäftigung anzunehmen, oder die Annahme einer derartigen Beschäftigung vereitelt.
+§ 10. (1) Das Arbeitsmarktservice hat für Bezieher von Sonderunterstützung bei Vorliegen einer im Sinne des § 1 Abs. 2 zumutbaren Beschäftigungsmöglichkeit eine Kontrollmeldung gemäß § 49 Abs. 1 des Arbeitslosenversicherungsgesetzes 1977 vorzuschreiben. Das Arbeitsmarktservice hat die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau unverzüglich zu verständigen, wenn ein Bezieher von Sonderunterstützung eine Kontrollmeldung versäumt oder sich weigert, eine zumutbare Beschäftigung anzunehmen, oder die Annahme einer derartigen Beschäftigung vereitelt.
 (2) Hat ein Bezieher von Sonderunterstützung trotz Belehrung über die Rechtsfolgen eine Kontrollmeldung unterlassen, ohne hiefür einen triftigen Grund glaubhaft zu machen, gebührt ab dem Tag der versäumten Kontrollmeldung bis zur Geltendmachung des Fortbezuges keine Sonderunterstützung.
 (3) Hat ein Bezieher von Sonderunterstützung sich geweigert, eine zumutbare Beschäftigung anzunehmen oder die Annahme einer derartigen Beschäftigung vereitelt, ist § 10 des Arbeitslosenversicherungsgesetzes 1977 mit der Maßgabe anzuwenden, daß an die Stelle des Arbeitslosengeldes die Sonderunterstützung tritt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40059396","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40210891","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 11. Personen, die Sonderunterstützung beantragt haben und hiefür mit Ausnahme der Wartezeit gemäß § 1 Abs. 1 die Voraussetzungen erfüllen, ist von der Versicherungsanstalt für Eisenbahnen und Bergbau bis zur Leistungsfeststellung ein Vorschuß gemäß § 368 Abs. 2 ASVG zu gewähren. Dieser Vorschuß ist auf die später gewährte Sonderunterstützung anzurechnen.
+§ 11. Personen, die Sonderunterstützung beantragt haben und hiefür mit Ausnahme der Wartezeit gemäß § 1 Abs. 1 die Voraussetzungen erfüllen, ist von der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau bis zur Leistungsfeststellung ein Vorschuß gemäß § 368 Abs. 2 ASVG zu gewähren. Dieser Vorschuß ist auf die später gewährte Sonderunterstützung anzurechnen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40210892","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40210896","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 12. (1) Der Bund hat der Versicherungsanstalt für Eisenbahnen und Bergbau aus der Gebarung Arbeitsmarktpolitik (§ 1 des Arbeitsmarktpolitik-Finanzierungsgesetzes, BGBl. Nr. 315/1994) die in der nach den Rechnungsvorschriften für die Sozialversicherungsträger zu erstellenden gesonderten Erfolgsrechnung nachgewiesenen Aufwendungen für die Sonderunterstützung, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen nach diesem Bundesgesetz zu ersetzen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und vom Bund in der Höhe des festgesetzten Pauschalbetrages ersetzt werden. Die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat den Pauschalbetrag im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen und nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger festzusetzen.
 (2) Der Bund hat der Versicherungsanstalt für Eisenbahnen und Bergbau den gemäß Abs. 1 gebührenden Kostenersatz jeweils monatlich in der Höhe der zu erwartenden anteiligen Aufwendungen zu bevorschussen.
@@ -134,12 +134,12 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, dass die P
 § 17. Für den Anspruch auf die einmalige Leistung des Bergmannstreuegeldes (§ 281 des Allgemeinen Sozialversicherungsgesetzes) ist der Anfall der Sonderunterstützung dem Anfall einer Leistung aus der Pensionsversicherung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit oder des Alters gleichzuhalten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40124852","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40210893","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 18. (1) Die Beurteilung von Zeiten des Bezuges von Sonderunterstützungen als Versicherungszeiten oder als Ersatzzeiten in der Pensionsversicherung richtet sich nach den entsprechenden Regelungen des Allgemeinen Sozialversicherungsgesetzes.
+§ 18. (1) Die Beurteilung von Zeiten des Bezuges von Sonderunterstützungen als Versicherungsz eiten oder als Ersatzzeiten in der Pensionsversicherung richtet sich nach den entsprechenden Regelungen des Allgemeinen Sozialversicherungsgesetzes.
 (2) Zeiten des Bezuges einer Sonderunterstützung sind bei Anwendung des § 2a Abs. 2 Z 1 des Bauern-Sozialversicherungsgesetzes Zeiten des Bezuges einer Leistung aus der Pensionsversicherung gleichzuhalten.
-(3) Von den Ansprüchen auf Sonderunterstützung ist von der Versicherungsanstalt für Eisenbahnen und Bergbau ein Beitrag in der Höhe von 6 vH zur teilweisen Abgeltung der Berücksichtigung in der Pensionsversicherung einzubehalten.
-(4) Der Arbeitgeber des knappschaftlichen Betriebes, bei dem der Sonderunterstützungsbezieher vor Eintritt der Arbeitslosigkeit beschäftigt war, hat einen Beitrag in der Höhe von 12,55 vH der ausbezahlten Sonderunterstützung an die Versicherungsanstalt für Eisenbahnen und Bergbau zu zahlen. Dieser Beitrag ist für die anteilige Abgeltung des Aufwandes für die Versicherungszeiten und Ersatzzeiten in der Pensionsversicherung zu verwenden. Die Vorschreibung erfolgt quartalsweise durch die Versicherungsanstalt für Eisenbahnen und Bergbau, wobei das für die Beitragseinhebung zur Krankenversicherung maßgebende Verfahren gilt.
+(3) Von den Ansprüchen auf Sonderunterstützung ist von der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau ein Beitrag in der Höhe von 6 vH zur teilweisen Abgeltung der Berücksichtigung in der Pensionsversicherung einzubehalten.
+(4) Der Arbeitgeber des knappschaftlichen Betriebes, bei dem der Sonderunterstützungsbezieher vor Eintritt der Arbeitslosigkeit beschäftigt war, hat einen Beitrag in der Höhe von 12,55 vH der ausbezahlten Sonderunterstützung an die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau zu zahlen. Dieser Beitrag ist für die anteilige Abgeltung des Aufwandes für die Versicherungszeiten und Ersatzzeiten in der Pensionsversicherung zu verwenden. Die Vorschreibung erfolgt quartalsweise durch die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau, wobei das für die Beitragseinhebung zur Krankenversicherung maßgebende Verfahren gilt.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12111618","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
