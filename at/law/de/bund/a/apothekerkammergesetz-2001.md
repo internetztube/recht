@@ -23,12 +23,12 @@ language_status: "official"
 (3) Die Apothekerkammer ist berechtigt, das Bundeswappen mit der Aufschrift „Österreichische Apothekerkammer“ zu führen. Die Landesgeschäftsstellen haben in der Aufschrift auf ihren Wirkungsbereich hinzuweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40203847","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40215331","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Eigener Wirkungsbereich**
 § 2. (1) Die Apothekerkammer ist berufen, die gemeinsamen beruflichen, wirtschaftlichen und sozialen Belange der selbständigen und angestellten Apotheker wahrzunehmen und zu fördern, die Berufsausübung näher zu regeln, das Standesansehen zu wahren und die Berufspflichten zu überwachen.
 (2) Im eigenen Wirkungsbereich hat die Apothekerkammer zur Vertretung der Interessen der Apotheker insbesondere folgende Aufgaben wahrzunehmen:
-- 1. Verträge zur Regelung der Beziehungen der Apotheker zu den Trägern der Sozialversicherung und dem Hauptverband der österreichischen Sozialversicherungsträger, den Trägern der Sozialhilfe und der Grundversorgung sowie der Krankenfürsorge abzuschließen,
+- 1. Verträge zur Regelung der Beziehungen der Apotheker zu den Trägern der Sozialversicherung und dem Dachverband der Sozialversicherungsträger, den Trägern der Sozialhilfe und der Grundversorgung sowie der Krankenfürsorge abzuschließen,
 - 2. auf die Regelung von Arbeitsbedingungen ihrer Mitglieder hinzuwirken und Kollektivverträge abzuschließen,
 - 3. gemeinsame wirtschaftliche Einrichtungen, Wohlfahrts- und Unterstützungseinrichtungen für die Mitglieder und ihre Hinterbliebenen zu errichten, zu betreiben oder zu fördern; die Apothekerkammer in der Verwaltungsgemeinschaft mit der Pharmazeutischen Gehaltskasse für Österreich kann auch Einrichtungen zur Versorgung ihrer Mitglieder und deren Angehöriger für den Fall der Krankheit schaffen, die die Voraussetzungen des § 5 GSVG, BGBl. Nr. 560/1978, erfüllen. Diese Einrichtungen können auch in einer von der Apothekerkammer abgeschlossenen vertraglichen Gruppenversicherung bestehen,
 - 4. Öffentlichkeitsarbeit zu betreiben,
