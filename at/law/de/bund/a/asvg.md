@@ -719,7 +719,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Die vom Dachverband beschlossenen Richtlinien und im Rahmen seines gesetzlichen Wirkungskreises gefassten Beschlüsse sind für die dem Dachverband angehörenden Versicherungsträger verbindlich.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40211201","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 30a","id":"NOR40220376","since":"2020-01-03","amended_by":"BGBl. I Nr. 5/2020"} -->
 
 **Beschlussfassung von Richtlinien**
 § 30a. (1) Zur Förderung der Zweckmäßigkeit und der Einheitlichkeit der Vollzugspraxis der Sozialversicherungsträger sind folgende Richtlinien zu beschließen:
@@ -761,7 +761,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 36. für das Zusammenwirken der Versicherungsträger untereinander und mit dem Arbeitsmarktservice bei der Durchführung der medizinischen und beruflichen Maßnahmen der Rehabilitation zur Erhaltung oder Wiedererlangung der Arbeitsfähigkeit;
 - 37. für die trägerübergreifende Zusammenarbeit der mit der Internen Revision befassten Abteilungen der Versicherungsträger;
 - 38. für die Zusammenarbeit der Versicherungsträger, soweit davon nicht ein Regelungsbereich betroffen wird, der Gegenstand einer anderen Richtlinie ist oder zu sein hätte.
-(2) Der Dachverband kann die Vorbereitung der Richtlinien nach Abs. 1 mit Beschluss der Konferenz zur Gänze oder zum Teil auf einen oder mehrere Versicherungsträger übertragen. Wenn und soweit der Dachverband die Vorbereitung bis zum Ablauf des 30. Juni 2021 nicht überträgt, kann die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz Übertragungen mit Verordnung vornehmen. Die Übertragung der Aufgabe mittels Verordnung gilt solange und soweit, als die Konferenz keinen eigenen Beschluss fasst.
+(2) Der Dachverband kann die Vorbereitung der Richtlinien nach Abs. 1 mit Beschluss der Konferenz zur Gänze oder zum Teil auf einen oder mehrere Versicherungsträger übertragen.
 (3) Die Richtlinien nach Abs. 1 sind im Internet zu verlautbaren.
 (4) Die nach den Sozialversicherungsgesetzen im Internet zu verlautbarenden Rechtsvorschriften und deren Änderungen müssen
 - 1. jederzeit ohne Identitätsnachweis und sondergebührenfrei zugänglich sein;
@@ -771,7 +771,7 @@ Die aus der Verlautbarung im Internet zusätzlich entstehenden Kosten sind von j
 (6) Dem Dachverband obliegt die Führung eines Registers der nach den §§ 30a und 30b beschlossenen Richtlinien.
 
 ## § 30b
-<!-- {"label":"§ 30b","id":"NOR40211202","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 30b","id":"NOR40220377","since":"2020-01-03","amended_by":"BGBl. I Nr. 5/2020"} -->
 
 **Koordination der Vollziehungstätigkeit**
 § 30b. (1) Zur zentralen Erbringung von Dienstleistungen für die Sozialversicherungsträger gehören:
@@ -794,10 +794,10 @@ Arzneispezialitäten und Stoffe für magistrale Zubereitungen können nur dann a
 - 9. die Verwaltung des Ausgleichsfonds nach § 447f, die Verwaltung des Fonds für Vorsorge(Gesunden)untersuchungen und Gesundheitsförderung nach § 447h sowie die Verwaltung des Zahngesundheitsfonds nach § 447i;
 - 10. der Abschluss von bundesweiten, trägerübergreifenden Gesamtverträgen.
 (2) Die Richtlinien nach Abs. 1 Z 1 und die Vorschriften nach Abs. 1 Z 2 sowie der Erstattungskodex nach Abs. 1 Z 4 sind im Internet zu verlautbaren. Die Richtlinien nach Abs. 1 Z 1 können entsprechend den Abschlüssen der Kollektivverträge für die Versicherungsträger auch rückwirkend geändert werden. § 30a Abs. 4 und 5 ist anzuwenden.
-(3) Der Dachverband kann die Vorbereitung von Richtlinien, Vorschriften und des Rehabilitationsplanes sowie die Aufgaben nach Abs. 1 mit Ausnahme der Z 4 und 6 mit Beschluss der Konferenz zur Gänze oder zum Teil auf einen oder mehrere Versicherungsträger übertragen. Wenn und soweit der Dachverband die Vorbereitung bis zum Ablauf des 30. Juni 2021 nicht überträgt, kann die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz Übertragungen mit Verordnung vornehmen. Die Übertragung der Vorbereitung bzw. der Aufgabe mittels Verordnung gilt solange und soweit, als die Konferenz keinen eigenen Beschluss fasst.
+(3) Der Dachverband kann die Vorbereitung von Richtlinien, Vorschriften und des Rehabilitationsplanes sowie die Aufgaben nach Abs. 1 mit Ausnahme der Z 4 und 6 mit Beschluss der Konferenz zur Gänze oder zum Teil auf einen oder mehrere Versicherungsträger übertragen.
 
 ## § 30c
-<!-- {"label":"§ 30c","id":"NOR40250350","since":"2020-01-01","amended_by":"BGBl. I Nr. 217/2022"} -->
+<!-- {"label":"§ 30c","id":"NOR40250349","since":"2020-01-03","amended_by":"BGBl. I Nr. 217/2022"} -->
 
 **Wahrnehmung trägerübergreifender Verwaltungsaufgaben**
 § 30c. (1) Zur Wahrnehmung trägerübergreifender Verwaltungsaufgaben gehören:
@@ -7093,7 +7093,7 @@ bejaht, so sind die Krankenversicherungsträger, die Sozialversicherungsanstalt 
 - 3. die Landesstellenausschüsse am Sitz der Landesstellen.
 
 ## § 420
-<!-- {"label":"§ 420","id":"NOR40211145","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 420","id":"NOR40220371","since":"2020-01-03","amended_by":"BGBl. I Nr. 5/2020"} -->
 
 **Versicherungsvertreter/innen**
 § 420. (1) Die Verwaltungskörper bestehen aus Vertreter/inne/n der Dienstnehmer/innen und der Dienstgeber/innen (Versicherungsvertreter/innen).
@@ -7114,9 +7114,11 @@ sein.
 - 2. Bedienstete eines Versicherungsträgers und des Dachverbandes;
 - 3. Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit einem Versicherungsträger oder dem Dachverband in regelmäßigen geschäftlichen Beziehungen stehen;
 - 4. Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist;
-- 5. Personen, deren fachliche Eignung nicht durch den Besuch einer regelmäßig vom Dachverband durchzuführenden Informationsveranstaltung für angehende Versicherungsvertreter/innen samt erfolgreich absolviertem Eignungstest nachgewiesen ist.
-(7) Den Eignungstest nach Abs. 6 Z 5 hat eine Prüfungskommission durchzuführen, die beim Dachverband einzurichten ist. Die Mitglieder dieser Kommission sind von der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen für die Dauer von fünf Jahren zu bestellen.
-(8) Die Prüfungskommission nach Abs. 7 besteht aus drei Mitgliedern. Als Prüfer/innen für die Gegenstände „Organisationsrecht der Sozialversicherung“, „Strukturen der Selbstverwaltung und Aufsichtsrecht“, „Rechte und Pflichten der Versicherungsvertreter/innen“, „Leistungsrecht der Kranken-, Unfall- und Pensionsversicherung“ sowie „Melde-, Versicherungs- und Beitragswesen“ sind fachkundige Bedienstete des Bundesministeriums für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu bestellen. Als Prüfer/innen für die Gegenstände „Finanzierungsströme der öffentlichen Hand“ und „Grundzüge der Buchhaltung und Bilanzierung sowie volks- und betriebswirtschaftliche Grundlagen“ sind fachkundige Bedienstete des Bundesministeriums für Finanzen zu bestellen. Näheres über die Organisation der Prüfungskommission sowie über die Gestaltung des Lehrplanes und die Anrechenbarkeit gleichwertiger Ausbildungsteile oder beruflich erworbener Qualifikationen ist durch Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
+- 5. Personen, deren fachliche Eignung nicht durch den Besuch einer regelmäßig vom Dachverband durchzuführenden Informationsveranstaltung für angehende Versicherungsvertreter/innen nachgewiesen ist. (Anm. 1)
+(Anm.: Abs. 7 aufgehoben durch VfGH, BGBl. I Nr. 3/2020 und BGBl. I Nr. 5/2020
+Abs. 8 aufgehoben durch VfGH, BGBl. I Nr. 5/2020)
+(___________________
+Anm. 1: Die Wortfolge „samt erfolgreich absolviertem Eignungstest“ in Abs. 6 Z 5 wurde durch den VfGH aufgehoben, vgl. BGBl. I Nr. 3/2020 und BGBl. I Nr. 5/2020.)
 
 ## § 421
 <!-- {"label":"§ 421","id":"NOR40211146","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -7389,10 +7391,10 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 (2) Der Büroleiter/Die Büroleiterin des Dachverbandes und sein/ihr Stellvertreter bzw. seine/ihre Stellvertreterin sind an die Weisungen der Konferenz gebunden; sie haben der Konferenz regelmäßig über die ihnen übertragenen Aufgaben zu berichten und alle Aufklärungen zu geben und alle Unterlagen vorzulegen, die die Konferenz zur Ausübung ihrer Tätigkeit benötigt.
 
 ## § 441f
-<!-- {"label":"§ 441f","id":"NOR40211168","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 441f","id":"NOR40220379","since":"2020-01-03","amended_by":"BGBl. I Nr. 5/2020"} -->
 
 **Zielsteuerung-Sozialversicherung**
-§ 441f. (1) Die Konferenz hat nach Anhörung der Versicherungsträger zur Koordinierung des Verwaltungshandelns der Versicherungsträger im Rahmen ihrer Zuständigkeit Ziele zu beschließen. Sie hat sich dabei eines Zielsteuerungssystems entsprechend den Weisungen nach § 444 Abs. 5 zu bedienen.
+§ 441f. (1) Die Konferenz hat nach Anhörung der Versicherungsträger zur Koordinierung des Verwaltungshandelns der Versicherungsträger im Rahmen ihrer Zuständigkeit Ziele zu beschließen. Sie hat sich dabei eines Zielsteuerungssystems zu bedienen.
 (2) Die Konferenz hat spätestens im Dezember eines jeden Jahres gesundheits- und sozialpolitische Ziele
 - 1. für das folgende Kalenderjahr und
 - 2. für eine mittelfristige Periode zu beschließen.
@@ -7416,7 +7418,7 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 (2) Geschäftsjahr ist das Kalenderjahr. Der der Gebarungsvorschau zu Grunde zu legende Planungszeitraum sind die dem jeweiligen Geschäftsjahr nächstfolgenden vier Geschäftsjahre.
 
 ## § 444
-<!-- {"label":"§ 444","id":"NOR40211170","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 444","id":"NOR40261469","since":"2020-01-03","amended_by":"BGBl. I Nr. 46/2024"} -->
 
 **Rechnungsabschluss und Nachweisungen**
 § 444. (1) Die Versicherungsträger und der Dachverband haben für jedes Geschäftsjahr einen Rechnungsabschluss, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss und durch einen beeideten Wirtschaftsprüfer/eine beeidete Wirtschaftsprüferin geprüft wurde, und einen Geschäftsbericht zu verfassen und dem Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz vorzulegen.
@@ -7634,7 +7636,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (4) Der Vertreter/Die Vertreterin der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz kann gegen Beschlüsse eines Verwaltungskörpers, die gegen eine Rechtsvorschrift oder in wichtigen Fragen (§ 449 Abs. 2) gegen den Grundsatz der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit verstoßen oder die die finanziellen Interessen des Bundes berühren, Einspruch mit aufschiebender Wirkung erheben. Der Vertreter/Die Vertreterin des Bundesministers für Finanzen kann Einspruch mit aufschiebender Wirkung gegen Beschlüsse erheben, die die finanziellen Interessen des Bundes berühren oder in wichtigen Fragen (§ 449 Abs. 2) gegen den Grundsatz der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit verstoßen. Der/Die Vorsitzende hat die Durchführung des Beschlusses, gegen den Einspruch erhoben wurde, vorläufig aufzuschieben und die Entscheidung der Aufsichtsbehörde einzuholen. Bei einem Einspruch des Vertreters/der Vertreterin des Bundesministers für Finanzen hat die Aufsichtsbehörde die Entscheidung im Einvernehmen mit dem Bundesminister für Finanzen zu treffen.
 
 ## § 449
-<!-- {"label":"§ 449","id":"NOR40211178","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 449","id":"NOR40261470","since":"2020-01-03","amended_by":"BGBl. I Nr. 46/2024"} -->
 
 **Aufgaben der Aufsicht**
 § 449. (1) Die Aufsichtsbehörde hat die Gebarung der Versicherungsträger und des Dachverbandes zu überwachen und darauf hinzuwirken, dass im Zuge dieser Gebarung nicht gegen Rechtsvorschriften verstoßen wird. Sie kann ihre Aufsicht auf Fragen der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit erstrecken. Sie soll sich in diesen Fällen auf wichtige Fragen beschränken und in das Eigenleben und die Selbstverantwortung der Versicherungsträger und des Dachverbandes nicht unnötig eingreifen. Die Aufsichtsbehörde kann in Ausübung des Aufsichtsrechtes Beschlüsse der Verwaltungskörper aufheben.
@@ -7708,11 +7710,11 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (3) Änderungen der Musterkrankenordnung oder der Krankenordnungen, die durch Änderungen der Rechtslage oder der Vertragslage (§ 338 Abs. 1) erforderlich oder zulässig geworden sind, können rückwirkend mit jenem Zeitpunkt vorgenommen werden, mit dem sich die damit zusammenhängende Rechtslage oder Vertragslage (§ 338 Abs. 1) geändert hat.
 
 ## § 456a
-<!-- {"label":"§ 456a","id":"NOR40211187","since":"2019-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 456a","id":"NOR40220382","since":"2020-01-03","amended_by":"BGBl. I Nr. 5/2020"} -->
 
 **Geschäftsordnungen der Verwaltungskörper**
 § 456a. (1) Die einzelnen Verwaltungskörper der Versicherungsträger und des Dachverbandes haben zur Regelung der Vorgangsweise bei der Wahrnehmung der ihnen obliegenden Geschäfte für ihre jeweiligen Zuständigkeitsbereiche Geschäftsordnungen zu beschließen, die insbesondere nähere Bestimmungen über die ordnungsgemäße Einberufung und Abwicklung der Sitzungen (Verhandlungsleitung, Berichterstattung, Antragsrechte, Protokollführung usw.) zu enthalten haben.
-(2) Die Geschäftsordnungen (samt Anhang) der Verwaltungskörper und jede ihrer Änderungen sind innerhalb von vier Wochen nach der Beschlussfassung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zur Genehmigung vorzulegen. Die Genehmigung ist zu erteilen, wenn die Grundsätze der jeweiligen Mustergeschäftsordnung eingehalten werden.
+(2) Die Geschäftsordnungen (samt Anhang) der Verwaltungskörper und jede ihrer Änderungen sind innerhalb von vier Wochen nach der Beschlussfassung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zur Genehmigung vorzulegen.
 (3) Die Geschäftsordnungen der Verwaltungsräte haben Anhänge zu enthalten, in denen der Zeitpunkt und der Wortlaut ihrer Beschlüsse anzuführen sind, mit denen sie einzelne ihrer Obliegenheiten dem Obmann/der Obfrau oder die Besorgung bestimmter laufender Angelegenheiten, insbesondere jener nach § 432 Abs. 1 Z 1 bis 4, dem Büro des Versicherungsträgers übertragen haben. Diese Anhänge sind in ihrer jeweils gültigen Form unverzüglich allen Versicherungsvertreter/inne/n des Versicherungsträgers sowie der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zur Kenntnis zu bringen und außerdem im Internet zu verlautbaren.
 (4) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat bis längstens 1. April 2019 durch Verordnung für den Verwaltungsrat und die Hauptversammlung gesonderte Mustergeschäftsordnungen aufzustellen, wobei die Mustergeschäftsordnung für den Verwaltungsrat auch einen Anhang nach Abs. 3 zu enthalten hat. Diese Mustergeschäftsordnungen gelten so lange unmittelbar als Geschäftsordnungen für die genannten Verwaltungskörper, bis für den einzelnen Verwaltungskörper eine Geschäftsordnung nach Abs. 1 erlassen worden ist.
 (5) Die Abs. 3 und 4 sind auf die Verwaltungskörper des Dachverbandes sinngemäß anzuwenden.
@@ -8782,12 +8784,12 @@ zusätzlich zu entsenden.
 (4) Die Amtsdauer nach § 425 beginnt für alle Verwaltungskörper mit 1. Jänner 2020.
 
 ## § 538v
-<!-- {"label":"§ 538v","id":"NOR40211210","since":"2019-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 538v","id":"NOR40220383","since":"2020-01-03","amended_by":"BGBl. I Nr. 5/2020"} -->
 
 **Überleitungsausschuss – Errichtung**
-§ 538v. (1) Für den Zeitraum 1. April 2019 bis 31. Dezember 2019 wird ein Überleitungsausschuss nach den für den Verwaltungsrat maßgeblichen Bestimmungen der §§ 420 ff. in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 gebildet. Die Mitglieder des Überleitungsausschusses dürfen keinem anderen Verwaltungskörper eines Versicherungsträgers oder des Hauptverbandes angehören. Die §§ 448 und 449 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 sind hinsichtlich des Überleitungsausschusses sinngemäß anzuwenden. Kommt ein gültiger Beschluss (Abs. 3) des Überleitungsausschusses nicht zustande, so kann der/die Vorsitzende, wenn wichtige Interessen der Österreichischen Gesundheitskasse gefährdet scheinen, die Angelegenheit der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zur Entscheidung vorlegen. Sind finanzielle Interessen des Bundes berührt, so ist das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
+§ 538v. (1) Für den Zeitraum 1. April 2019 bis 31. Dezember 2019 wird ein Überleitungsausschuss nach den für den Verwaltungsrat maßgeblichen Bestimmungen der §§ 420 ff. in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 gebildet. Die Mitglieder des Überleitungsausschusses dürfen keinem anderen Verwaltungskörper eines Versicherungsträgers oder des Hauptverbandes angehören. Die §§ 448 und 449 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 sind hinsichtlich des Überleitungsausschusses sinngemäß anzuwenden.
 (2) Im Fall der Verhinderung der im Abs. 1 genannten Versicherungsvertreter/innen kann eine Übertragung des Stimmrechtes nach § 420 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 erfolgen. Im Übrigen finden für die Mitglieder des Überleitungsausschusses die Bestimmungen dieses Bundesgesetzes über die Versicherungsvertreter/innen in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 sinngemäß Anwendung.
-(3) Die Mitglieder des Überleitungsausschusses sind erstmals von der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zur konstituierenden Sitzung so einzuladen, dass der Überleitungsausschuss ab 1. April 2019 seine Aufgaben und Obliegenheiten nach § 538w wahrnehmen kann. Mit seinem ersten Zusammentreten ist der Überleitungsausschuss konstituiert. In der konstituierenden Sitzung wählen die Mitglieder des Ausschusses aus ihrer Mitte eine/n Vorsitzende/n und eine/n Stellvertreter/in; das an Lebensjahren älteste Mitglied führt hierbei den Vorsitz. Der/Die Vorsitzende hat der Gruppe der Dienstgeber/innen anzugehören; der/die Stellvertreter/in hat der Gruppe der Dienstnehmer/innen anzugehören. Der Ausschuss ist bei Anwesenheit der Hälfte der Mitglieder beschlussfähig. Er fasst seine Beschlüsse mit einfacher Mehrheit, sofern im § 432 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 nichts anderes bestimmt ist. Der Ausschuss wird vom Vorsitzenden/von der Vorsitzenden, bei dessen/deren Verhinderung vom seinem/ihrem Stellvertreter/seiner/ihrer Stellvertreterin einberufen. Der Überleitungsausschuss hat sich zur zweckmäßigen Erfüllung seiner Aufgaben auf Basis der von der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu erlassenden Mustergeschäftsordnung eine Geschäftsordnung zu geben.
+(3) Die Mitglieder des Überleitungsausschusses sind erstmals von der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zur konstituierenden Sitzung so einzuladen, dass der Überleitungsausschuss ab 1. April 2019 seine Aufgaben und Obliegenheiten nach § 538w wahrnehmen kann. Mit seinem ersten Zusammentreten ist der Überleitungsausschuss konstituiert. In der konstituierenden Sitzung wählen die Mitglieder des Ausschusses aus ihrer Mitte eine/n Vorsitzende/n und eine/n Stellvertreter/in; das an Lebensjahren älteste Mitglied führt hierbei den Vorsitz. Der Ausschuss ist bei Anwesenheit der Hälfte der Mitglieder beschlussfähig. Er fasst seine Beschlüsse mit einfacher Mehrheit, sofern im § 432 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 nichts anderes bestimmt ist. Der Ausschuss wird vom Vorsitzenden/von der Vorsitzenden, bei dessen/deren Verhinderung vom seinem/ihrem Stellvertreter/seiner/ihrer Stellvertreterin einberufen. Der Überleitungsausschuss hat sich zur zweckmäßigen Erfüllung seiner Aufgaben auf Basis der von der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu erlassenden Mustergeschäftsordnung eine Geschäftsordnung zu geben.
 (4) Die Organisation der Bürogeschäfte des Überleitungsausschusses obliegt bis zur Bestellung des leitenden Angestellten der Österreichischen Gesundheitskasse (§ 538w Abs. 4) einem/einer von der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen zu bestellenden/zu bestellender kommissarischen Leiter/in, der/die von den leitenden Angestellten der Gebietskrankenkassen (des Hauptverbandes) zu unterstützen ist. Für die Durchführung der Bürogeschäfte des Überleitungsausschusses sowie die Vorbereitungshandlungen der Zusammenführung der Versicherungsträger ist der kommissarische Leiter/die kommissarische Leiterin bzw. der/die bestellte leitende Angestellte ausschließlich dem Überleitungsausschuss verantwortlich. Der/Die kommissarische Leiter/Leiterin kann sich zur Erfüllung seiner/ihrer Aufgaben der Infrastruktur der Gebietskrankenkassen (des Hauptverbandes) bedienen. Mit Bestellung des/der leitenden Angestellten der Österreichischen Gesundheitskasse geht diese Aufgabe auf diese/n über, wobei er/sie von den leitenden Angestellten der Gebietskrankenkassen (des Hauptverbandes) zu unterstützen ist. In den Angelegenheiten des § 538w sind die leitenden Angestellten der Gebietskrankenkassen an die Weisungen des kommissarischen Leiters/der kommissarischen Leiterin bzw. des/der bestellten leitenden Angestellten der Österreichischen Gesundheitskasse gebunden.
 (5) Der Überleitungsausschuss kann in der Zeit bis 31. Dezember 2019 Rechte und Pflichten für die Österreichische Gesundheitskasse begründen. Der Hauptverband hat diese Rechte und Pflichten bis 31. Dezember 2019 wahrzunehmen. Der zur Ausführung der Tätigkeit des Überleitungssauschusses erforderliche sowie auf Grund seiner Beschlüsse anfallende Aufwand ist anteilsmäßig im Verhältnis der Anspruchsberechtigten der Gebietskrankenkassen zum Stichtag 1. Jänner 2018 zu tragen. Zur Ermittlung der jeweiligen Anteile sind diese Aufwendungen beim Hauptverband in einem eigenen Rechenkreis darzustellen.
 
@@ -8835,7 +8837,7 @@ zusätzlich zu entsenden.
 (7) Für die Durchführung der Bürogeschäfte des Verwaltungsrates ist der/die bestellte leitende Angestellte ausschließlich dem Verwaltungsrat verantwortlich.
 
 ## § 538z
-<!-- {"label":"§ 538z","id":"NOR40264379","since":"2019-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 538z","id":"NOR40264378","since":"2020-01-03","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Dachverband der Sozialversicherungsträger – Mitglieder und Konstituierung der Verwaltungskörper**
 § 538z. (1) Der/Die jeweilige Vorsitzende des Verwaltungsrates bzw. Überleitungsausschusses der Sozialversicherungsträger sowie deren Stellvertreter/in sind ab 15. April 2019 Mitglieder der Überleitungskonferenz, die in sinngemäßer Anwendung des § 441a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 zu bilden ist. Die §§ 448 und 449 sind hinsichtlich der Überleitungskonferenz sinngemäß anzuwenden.
