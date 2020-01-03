@@ -180,7 +180,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 3. die Landesstellenausschüsse.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40210647","since":"2020-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40244938","since":"2020-01-03","amended_by":"BGBl. I Nr. 92/2022"} -->
 
 **Versicherungsvertreter/innen**
 § 17. (1) Die Verwaltungskörper bestehen aus Vertretern und Vertreterinnen der Versicherten (Versicherungsvertreter/innen).
@@ -197,7 +197,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 2. Bedienstete eines Versicherungsträgers und des Dachverbandes;
 - 3. Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit einem Versicherungsträger oder dem Dachverband in regelmäßigen geschäftlichen Beziehungen stehen;
 - 4. Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist;
-- 5. Personen, deren fachliche Eignung nicht durch den Besuch einer regelmäßig vom Dachverband durchzuführenden Informationsveranstaltung für angehende Versicherungsvertreter/innen samt erfolgreich absolviertem Eignungstest (§ 420 Abs. 7 und 8 ASVG) nachgewiesen ist.
+- 5. Personen, deren fachliche Eignung nicht durch den Besuch einer regelmäßig vom Dachverband durchzuführenden Informationsveranstaltung für angehende Versicherungsvertreter/innen nachgewiesen ist.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40210648","since":"2020-01-01"} -->
@@ -365,7 +365,7 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 (2) Geschäftsjahr ist das Kalenderjahr. Der der Gebarungsvorschau zu Grunde zu legende Planungszeitraum sind die dem jeweiligen Geschäftsjahr nächstfolgenden vier Geschäftsjahre.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40210662","since":"2020-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40261478","since":"2020-01-03","amended_by":"BGBl. I Nr. 46/2024"} -->
 
 **Rechnungsabschluss und Nachweisungen**
 § 31. (1) Der Versicherungsträger hat für jedes Geschäftsjahr einen Rechnungsabschluss, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss und durch einen beeideten Wirtschaftsprüfer/eine beeidete Wirtschaftsprüferin geprüft wurde, und einen Geschäftsbericht zu verfassen und dem Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz vorzulegen.
@@ -436,7 +436,7 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 (4) Der Vertreter/Die Vertreterin der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz kann gegen Beschlüsse eines Verwaltungskörpers, die gegen eine Rechtsvorschrift oder in wichtigen Fragen (§ 37 Abs. 2) gegen den Grundsatz der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit verstoßen, Einspruch mit aufschiebender Wirkung erheben. Der Vertreter/Die Vertreterin des Bundesministers für Finanzen kann Einspruch mit aufschiebender Wirkung gegen Beschlüsse erheben, die die finanziellen Interessen des Bundes berühren oder in wichtigen Fragen (§ 37 Abs. 2) gegen den Grundsatz der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit verstoßen. Der/Die Vorsitzende hat die Durchführung des Beschlusses, gegen den Einspruch erhoben wurde, vorläufig aufzuschieben und die Entscheidung der Aufsichtsbehörde einzuholen. Bei einem Einspruch des Vertreters/der Vertreterin des Bundesministers für Finanzen hat die Aufsichtsbehörde die Entscheidung im Einvernehmen mit dem Bundesminister für Finanzen zu treffen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40210668","since":"2020-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR40261479","since":"2020-01-03","amended_by":"BGBl. I Nr. 46/2024"} -->
 
 **Aufgaben der Aufsicht**
 § 37. (1) Die Aufsichtsbehörde hat die Gebarung des Versicherungsträgers zu überwachen und darauf hinzuwirken, dass im Zuge dieser Gebarung nicht gegen Rechtsvorschriften verstoßen wird. Sie kann ihre Aufsicht auf Fragen der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit erstrecken. Sie soll sich in diesen Fällen auf wichtige Fragen beschränken und in das Eigenleben und die Selbstverantwortung des Versicherungsträgers nicht unnötig eingreifen. Die Aufsichtsbehörde kann in Ausübung des Aufsichtsrechtes Beschlüsse der Verwaltungskörper aufheben.
@@ -551,7 +551,7 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 (4) Die Amtsdauer nach § 22 beginnt für alle Verwaltungskörper mit 1. Jänner 2020.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40210681","since":"2019-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR40261480","since":"2020-01-03","amended_by":"BGBl. I Nr. 46/2024"} -->
 
 **Überleitungsausschuss – Errichtung**
 § 49. (1) Für den Zeitraum 1. April 2019 bis 31. Dezember 2019 wird ein Überleitungsausschuss nach den für den Verwaltungsrat maßgeblichen Bestimmungen der §§ 17 ff. gebildet. Die Mitglieder des Überleitungsausschusses dürfen keinem anderen Verwaltungskörper eines Versicherungsträgers oder des Hauptverbandes angehören. Die §§ 36 und 37 sind hinsichtlich des Überleitungsausschusses sinngemäß anzuwenden. Kommt ein gültiger Beschluss (Abs. 3) des Überleitungsausschusses nicht zustande, so kann der/die Vorsitzende, wenn wichtige Interessen der Sozialversicherungsanstalt der Selbständigen gefährdet scheinen, die Angelegenheit der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zur Entscheidung vorlegen. Sind finanzielle Interessen des Bundes berührt, so ist das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
