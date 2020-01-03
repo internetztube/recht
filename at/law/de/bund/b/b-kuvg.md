@@ -1914,7 +1914,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 - 2. Bedienstete eines Sozialversicherungsträgers und des Dachverbandes der Sozialversicherungsträger;
 - 3. Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit einem Sozialversicherungsträger oder dem Dachverband der Sozialversicherungsträger in regelmäßigen geschäftlichen Beziehungen stehen;
 - 4. Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist;
-- 5. Personen, deren fachliche Eignung nicht durch den Besuch einer regelmäßig vom Dachverband der Sozialversicherungsträger durchzuführenden Informationsveranstaltung für angehende Versicherungsvertreter/innen samt erfolgreich absolviertem Eignungstest (§ 420 Abs. 7 und 8 ASVG) nachgewiesen ist.
+- 5. Personen, deren fachliche Eignung nicht durch den Besuch einer regelmäßig vom Dachverband der Sozialversicherungsträger durchzuführenden Informationsveranstaltung für angehende Versicherungsvertreter/innen nachgewiesen ist.
 
 ## § 134
 <!-- {"label":"§ 134","id":"NOR40211603","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
