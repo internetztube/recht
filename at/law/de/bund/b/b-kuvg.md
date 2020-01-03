@@ -1897,7 +1897,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (5) Die Versicherungsanstalt kann, soweit eine im Verhältnis zu den Versicherten und den Dienstgeber/inne/n örtlich nahe Verwaltung zweckmäßig ist, Außenstellen einrichten.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40211601","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 132","id":"NOR40244932","since":"2020-01-03","amended_by":"BGBl. I Nr. 92/2022"} -->
 
 **Versicherungsvertreter/innen**
 § 132. (1) Die Verwaltungskörper bestehen aus Vertreter/inne/n der Dienstnehmer/innen und der Dienstgeber/innen (Versicherungsvertreter/innen).
@@ -1915,26 +1915,6 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 - 3. Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit einem Sozialversicherungsträger oder dem Dachverband der Sozialversicherungsträger in regelmäßigen geschäftlichen Beziehungen stehen;
 - 4. Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist;
 - 5. Personen, deren fachliche Eignung nicht durch den Besuch einer regelmäßig vom Dachverband der Sozialversicherungsträger durchzuführenden Informationsveranstaltung für angehende Versicherungsvertreter/innen samt erfolgreich absolviertem Eignungstest (§ 420 Abs. 7 und 8 ASVG) nachgewiesen ist.
-
-## § 133
-<!-- {"label":"§ 133","id":"NOR40211602","since":"2020-01-01"} -->
-
-**Entsendung der Versicherungsvertreter/innen**
-§ 133. (1) Die Versicherungsvertreter/innen aus der Gruppe der Dienstnehmer/innen sind von der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu entsenden, und zwar auf Vorschlag des Österreichischen Gewerkschaftsbundes im Einvernehmen mit der in Betracht kommenden Gewerkschaft. Die Gewerkschaften haben ihre Vorschläge nach dem Mandatsergebnis der Wahl zu ihrem jeweiligen satzungsgebenden Organ (z. B. Vollversammlung, Hauptversammlung) auf Vorschlag der jeweils wahlwerbenden Gruppe nach dem System d‘Hondt unter sinngemäßer Anwendung von Abs. 2 Z 1 und 2 zu erstellen.
-(2) Kommen mehrere vorschlagsberechtigte Gewerkschaften in der Gruppe der Dienstnehmer/innen in Betracht, so hat die Aufsichtsbehörde die auf die einzelnen Gewerkschaften entfallende Zahl von Versicherungsvertreter/inne/n unter Bedachtnahme auf die Zahl der den einzelnen Gewerkschaften zugehörigen und nach diesem Bundesgesetz pflichtversicherten aktiven Dienstnehmer/inne/n festzusetzen. Die Zahl der pflichtversicherten Dienstnehmer/innen ist auf Grund einer Stichtagserhebung zum 1. Juli jenes Kalenderjahres zu ermitteln, das der Neubestellung der Verwaltungskörper zweitvorangeht. Die Berechnung der auf die einzelnen Gewerkschaften entfallenden Zahl von Versicherungsvertreter/inne/n hat nach dem System d‘Hondt zu erfolgen, wobei
-- 1. die Wahlzahl ungerundet zu errechnen ist und
-- 2. bei gleichem Anspruch mehrerer Gewerkschaften auf einen Versicherungsvertreter/eine Versicherungsvertreterin nach dieser Berechnung das Los entscheidet.
-Die Aufteilung gilt jeweils für die betreffende Amtsdauer. Vor Aufteilung der Zahl der Versicherungsvertreter/innen ist den vorschlagsberechtigten Gewerkschaften Gelegenheit zur Stellungnahme zu geben.
-(3) Die Versicherungsvertreter/innen aus der Gruppe der Dienstgeber/innen sind für Landesstellenausschüsse vom Bundesminister für öffentlichen Dienst und Sport im Einvernehmen mit dem/der zuständigen Landeshauptmann/Landeshauptfrau zu entsenden. Für den Verwaltungsrat entsendet je einen Versicherungsvertreter/eine Versicherungsvertreterin aus der Gruppe der Dienstgeber/innen
-- 1. der Bundesminister für öffentlichen Dienst und Sport;
-- 2. der Bundesminister für Verkehr, Innovation und Technologie;
-- 3. die Wirtschaftskammer Österreich.
-Dies gilt entsprechend für die Entsendung in die Hauptversammlung.
-(4) Bei der Entsendung nach den Abs. 1 und 3 ist auf die fachliche Eignung (§ 132 Abs. 6 Z 5) und durch ein ausgewogenes Verhältnis an Versicherungsvertreterinnen und Versicherungsvertretern auf das Erreichen der Geschlechterparität in den Verwaltungskörpern Bedacht zu nehmen. Unzulässig ist die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter/in
-- 1. sowohl in den Verwaltungsrat als auch in einen Landesstellenausschuss der Versicherungsanstalt;
-- 2. in die Verwaltungskörper mehrerer Versicherungsträger.
-(5) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat, sofern sie nicht selbst zur Entsendung berechtigt ist, die in Betracht kommenden entsendeberechtigten Stellen aufzufordern, die Vertreter/innen innerhalb einer angemessenen Frist, die mindestens einen Monat zu betragen hat, zu entsenden. Werden die Vertreter/innen innerhalb dieser Frist nicht entsendet, so hat sie die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu entsenden, ohne an einen Vorschlag gebunden zu sein.
-(6) Scheidet ein Versicherungsvertreter/eine Versicherungsvertreterin dauernd aus seinem/ihrem Amt aus, so hat die Stelle, die die ausgeschiedene Person entsendet hat, für den Rest der Amtsdauer einen neuen Versicherungsvertreter/eine neue Versicherungsvertreterin zu entsenden. Ist die neue Entsendung durch eine Enthebung (§ 135) erforderlich geworden und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen der neuen Entsendung.
 
 ## § 134
 <!-- {"label":"§ 134","id":"NOR40211603","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -2081,7 +2061,7 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 (2) Geschäftsjahr ist das Kalenderjahr. Der der Gebarungsvorschau zu Grunde zu legende Planungszeitraum sind die dem jeweiligen Geschäftsjahr nächstfolgenden vier Geschäftsjahre.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR40211616","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 151","id":"NOR40261482","since":"2020-01-03","amended_by":"BGBl. I Nr. 46/2024"} -->
 
 **Rechnungsabschluss und Nachweisungen**
 § 151. (1) Die Versicherungsanstalt hat für jedes Geschäftsjahr einen Rechnungsabschluss, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss und durch einen beeideten Wirtschaftsprüfer/eine beeidete Wirtschaftsprüferin geprüft wurde, und einen Geschäftsbericht zu verfassen und dem Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz vorzulegen.
@@ -2152,7 +2132,7 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 (3) Der Vertreter/Die Vertreterin der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz kann gegen Beschlüsse eines Verwaltungskörpers, die gegen eine Rechtsvorschrift oder in wichtigen Fragen (§ 155 Abs. 2) gegen den Grundsatz der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit verstoßen oder die die finanziellen Interessen des Bundes berühren, Einspruch mit aufschiebender Wirkung erheben. Der Vertreter/Die Vertreterin des Bundesministers für Finanzen kann Einspruch mit aufschiebender Wirkung gegen Beschlüsse erheben, die die finanziellen Interessen des Bundes berühren oder in wichtigen Fragen (§ 155 Abs. 2) gegen den Grundsatz der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit verstoßen. Der/Die Vorsitzende hat die Durchführung des Beschlusses, gegen den Einspruch erhoben wurde, vorläufig aufzuschieben und die Entscheidung der Aufsichtsbehörde einzuholen. Bei einem Einspruch des Vertreters/der Vertreterin des Bundesministers für Finanzen hat die Aufsichtsbehörde die Entscheidung im Einvernehmen mit dem Bundesminister für Finanzen zu treffen.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR40211621","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 155","id":"NOR40261483","since":"2020-01-03","amended_by":"BGBl. I Nr. 46/2024"} -->
 
 **Aufgaben der Aufsicht**
 § 155. (1) Die Aufsichtsbehörde hat die Gebarung der Versicherungsanstalt zu überwachen und darauf hinzuwirken, dass im Zuge dieser Gebarung nicht gegen Rechtsvorschriften verstoßen wird. Sie kann ihre Aufsicht auf Fragen der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit erstrecken. Sie soll sich in diesen Fällen auf wichtige Fragen beschränken und in das Eigenleben und die Selbstverantwortung der Versicherungsanstalt nicht unnötig eingreifen. Die Aufsichtsbehörde kann in Ausübung des Aufsichtsrechtes Beschlüsse der Verwaltungskörper aufheben.
@@ -2342,7 +2322,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (4) Die Amtsdauer nach § 137 beginnt für alle Verwaltungskörper mit 1. Jänner 2020.
 
 ## § 168c
-<!-- {"label":"§ 168c","id":"NOR40211644","since":"2019-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 168c","id":"NOR40261484","since":"2020-01-03","amended_by":"BGBl. I Nr. 46/2024"} -->
 
 **Überleitungsausschuss – Errichtung**
 § 168c. (1) Für den Zeitraum 1. April 2019 bis 31. Dezember 2019 wird ein Überleitungsausschuss nach den für den Verwaltungsrat maßgeblichen Bestimmungen der §§ 132 ff. in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 gebildet. Die Mitglieder des Überleitungsausschusses dürfen keinem anderen Verwaltungskörper eines Versicherungsträgers oder des Hauptverbandes angehören. Die §§ 154 und 155 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 sind hinsichtlich des Überleitungsausschusses sinngemäß anzuwenden. Kommt ein gültiger Beschluss (Abs. 3) des Überleitungsausschusses nicht zustande, so kann der/die Vorsitzende, wenn wichtige Interessen der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau gefährdet scheinen, die Angelegenheit der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zur Entscheidung vorlegen. Sind finanzielle Interessen des Bundes berührt, so ist das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
