@@ -34,24 +34,25 @@ language_status: "official"
 (4) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat die in Abs. 3 genannten Regelungen in geeigneter Weise bekannt zu machen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40193208","since":"2017-05-13","amended_by":"BGBl. II Nr. 127/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40220088","since":"2020-01-04","amended_by":"BGBl. II Nr. 3/2020"} -->
 
 **Inkrafttreten**
 § 3. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung treten die §§ 1 und 6 sowie die Anlagen 1 bis 3 der Ersten Außenwirtschaftsverordnung 2011 (1. AußWV 2011), BGBl. II Nr. 343/2011, in der Fassung der Verordnung BGBl. II Nr. 23/2013, außer Kraft.
 (3) Sofern auf Bestimmungen oder Anlagen der 1. AußWV 2011 verwiesen wird, die durch diese Verordnung ersetzt werden, treten an deren Stelle die Bestimmungen oder Anlagen dieser Verordnung.
 (4) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 127/2017 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(5) Der Titel und die Anlagen 1 und 2 in der Fassung der Verordnung, BGBl. II Nr. 3/2020, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40193209","since":"2017-05-13","amended_by":"BGBl. II Nr. 127/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40220089","since":"2020-01-04","amended_by":"BGBl. II Nr. 3/2020"} -->
 
 **Anlage 1**
 **Waffenembargoländer**
-Armenien, Aserbaidschan, Belarus, Birma/Myanmar, Demokratische Republik Kongo, Demokratische Volksrepublik Korea, Eritrea, Irak, Iran, Libanon, Libyen, Russland, Simbabwe, Somalia, Sudan, Südsudan, Zentralafrikanische Republik.
+Armenien, Aserbaidschan, Belarus, Birma/Myanmar, Bolivarische Republik Venezuela, Demokratische Republik Kongo, Demokratische Volksrepublik Korea, Irak, Iran, Libanon, Libyen, Russland, Simbabwe, Somalia, Sudan, Südsudan, Zentralafrikanische Republik.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40168284","since":"2015-01-23"} -->
+<!-- {"label":"Anl. 2","id":"NOR40220090","since":"2020-01-04","amended_by":"BGBl. II Nr. 3/2020"} -->
 
 **Anlage 2**
 **Waffenembargoländer – Einfuhrverbot**
-Demokratische Volksrepublik Korea, Eritrea, Iran, Libyen, Russland.
+Demokratische Volksrepublik Korea, Iran, Libyen, Russland.
