@@ -13,18 +13,18 @@ language_status: "official"
 # VwGH-elektronischer-Verkehr-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40184985","since":"2016-07-15","amended_by":"BGBl. II Nr. 188/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40220488","since":"2020-01-17","amended_by":"BGBl. II Nr. 12/2020"} -->
 
 **Elektronische Einbringung von Schriftsätzen und von Beilagen zu Schriftsätzen**
 § 1. (1) Schriftsätze und Beilagen zu Schriftsätzen können beim Verwaltungsgerichtshof nach Maßgabe technischer Möglichkeiten auf folgende Weise elektronisch eingebracht werden:
 - 1. im Wege des elektronischen Rechtsverkehrs;
-- 2. über elektronische Zustelldienste nach den Bestimmungen des 3. Abschnittes des Zustellgesetzes – ZustG, BGBl. Nr. 200/1982 in der Fassung BGBl. I Nr. 33/2013;
+- 2. über elektronische Zustelldienste nach den Bestimmungen des 3. Abschnittes des Zustellgesetzes – ZustG, BGBl. Nr. 200/1982 in der Fassung BGBl. I Nr. 104/2018;
 - 3. mit auf der Website www.vwgh.gv.at abrufbaren elektronischen Formblättern;
 - 4. mittels Telefax.
 E-Mail ist keine zulässige Form der elektronischen Einbringung von Schriftsätzen im Sinne dieser Verordnung.
 (2) Sofern Rechtsanwältinnen oder Rechtsanwälte, Steuerberaterinnen oder Steuerberater oder Wirtschaftsprüferinnen oder Wirtschaftsprüfer Schriftsätze nicht im elektronischen Rechtsverkehr einbringen, haben sie in der Eingabe zu bescheinigen, dass die technischen Möglichkeiten zur Teilnahme am elektronischen Rechtsverkehr nicht vorliegen.
 (3) Beilagen zu Schriftsätzen sind als getrennte Anhänge einzubringen.
-(4) Schriftsätze von Behörden sind mit einer Amtssignatur (§ 19 des EGovernment-Gesetzes – EGovG, BGBl. I Nr. 10/2004 in der Fassung BGBl. I Nr. 50/2016) zu versehen.
+(4) Schriftsätze von Behörden sind mit einer Amtssignatur (§ 19 des EGovernment-Gesetzes – EGovG, BGBl. I Nr. 10/2004 in der Fassung BGBl. I Nr. 104/2018) zu versehen.
 (5) Wer Schriftsätze und Beilagen zu Schriftsätzen im Wege des elektronischen Rechtsverkehrs (Abs. 1 Z 1) einbringt, hat sich hiefür einer auf der Website www.edikte.justiz.gv.at bekanntgemachten Übermittlungsstelle zu bedienen.
 (6) Hat die Übermittlungsstelle die Daten der Eingabe zur Weiterleitung an die Bundesrechenzentrum GmbH übernommen, so hat sie dies der Einbringerin oder dem Einbringer sofort mitzuteilen sowie das Datum (Tag und Uhrzeit) dieser Rückmeldung zu protokollieren; dieses Datum ist mit den Daten der Eingabe zu übermitteln.
 (7) Die Bundesrechenzentrum GmbH hat zu protokollieren, wann die Daten der Eingabe bei ihr eingelangt sind (Tag und Uhrzeit).
@@ -59,6 +59,12 @@ E-Mail ist keine zulässige Form der elektronischen Einbringung von Schriftsätz
 
 **Abbuchung und Einziehung der Gebühr**
 § 5. Wird der Schriftsatz beim Verwaltungsgerichtshof im Weg des elektronischen Rechtsverkehrs eingebracht, so hat die Gebührenentrichterin oder der Gebührenentrichter das Konto, von dem die Eingabengebühr einzuziehen ist, oder einen Anschriftcode, unter dem ein Konto zur Einziehung der Eingabengebühr gespeichert ist, anzugeben. Gibt die Gebührenentrichterin oder der Gebührenentrichter sowohl einen Anschriftcode, unter dem ein Konto zur Einziehung der Eingabengebühr gespeichert ist, als auch ein Konto zur Einziehung der Eingabengebühr an, so ist die Eingabengebühr von diesem Konto einzuziehen. Die Abbuchung und die Einziehung der Eingabengebühr sind im Weg der automationsunterstützten Datenverarbeitung durchzuführen.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40220489","since":"2020-01-17","amended_by":"BGBl. II Nr. 12/2020"} -->
+
+**Elektronischer Rechtsverkehr mit dem Gerichtshof der Europäischen Union im Vorabentscheidungsverfahren**
+§ 5a. In Vorabentscheidungsverfahren können Ausfertigungen des Verwaltungsgerichtshofes gemäß Beschluss des Europäischen Gerichtshofes vom 16. Oktober 2018 über die Einreichung und die Zustellung von Verfahrensschriftstücken im Wege der Anwendung e-Curia, ABl. Nr. L 293 vom 20.11.2018, S. 36, im Wege der Informatikanwendung mit der Bezeichnung „e-Curia“ beim Gerichtshof der Europäischen Union auf elektronischem Weg eingereicht und von diesem dem Verwaltungsgerichtshof zugestellt werden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40167510","since":"2015-01-01"} -->
