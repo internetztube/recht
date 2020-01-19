@@ -279,17 +279,6 @@ Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Minima 
 (5) Das Netznutzungsentgelt für die grenzüberschreitende Nutzung einer Speicheranlage im Verteilernetz gemäß § 4 Abs. 8 Z 2 wird in Cent/kWh/h pro Tag wie folgt bestimmt: 0,36
 Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Maxima der gemäß § 4 Abs. 8 Z 2 ermittelten Kontosaldi der Bilanzgruppen eines Gastages in kWh/h. § 4 Abs. 8 bis 11 gelten sinngemäß.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR40220059","since":"2020-01-01","amended_by":"BGBl. II Nr. 423/2019"} -->
-
-**Netznutzungsentgelt im Verteilernetz für Produktion und die Erzeugung von biogenen Gasen**
-§ 13. (1) Für das Netznutzungsentgelt für die Einspeisung in das Verteilernetz aus Produktion bzw. aus Erzeugung von biogenen Gasen werden gemäß § 73 Abs. 6 GWG 2011 Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Einspeisepunkt angegeben werden. Das Entgelt ist auch dann zu entrichten, wenn für gebuchte Kapazität nicht oder nur teilweise nominiert wird.
-(2) Das Netznutzungsentgelt für die Einspeisung in das Verteilernetz aus Produktion bzw. aus Erzeugung von biogenen Gasen wird für Verträge mit einer Laufzeit von einem Jahr, bezogen auf die vertraglich vereinbarte Leistung für Standardkapazitäten wie folgt bestimmt:
-- 1. Einspeisung aus Produktion im Netzbereich Niederösterreich: 0,65;
-- 2. Einspeisung aus Produktion im Netzbereich Oberösterreich: 0,45;
-- 3. Einspeisung aus Produktion im Netzbereich Salzburg: 1,25;
-- 4. Einspeisung aus Erzeugung von biogenen Gasen in allen Netzbereichen: 0,12.
-
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40220060","since":"2020-01-01","amended_by":"BGBl. II Nr. 423/2019"} -->
 
