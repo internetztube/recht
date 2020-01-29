@@ -405,7 +405,7 @@ Samstage sind nur dann abzuziehen, wenn in der Schule oder den Schulen, an der o
 § 14. Wird ein Beamter des Ruhestandes wieder in den Dienststand aufgenommen und ist damit keine Beförderung verbunden, so gebührt ihm die besoldungsrechtliche Stellung, die er im Zeitpunkt seiner Versetzung in den Ruhestand innegehabt hat. In diesem Fall ist dem Beamten in der Gehaltsstufe, die er anläßlich der Wiederaufnahme in den Dienststand erhält, die Zeit, die er vor seiner Versetzung in den Ruhestand in dieser Gehaltsstufe verbracht hat, soweit für die Vorrückung anzurechnen, als sie nach den damals geltenden Vorschriften für die Vorrückung wirksam gewesen ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40206470","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40230200","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Nebengebühren**
 § 15. (1) Nebengebühren sind
@@ -423,8 +423,8 @@ Samstage sind nur dann abzuziehen, wenn in der Schule oder den Schulen, an der o
 (Anm.: Z 12 und 13 aufgehoben durch BGBl. I Nr. 96/2007)
 - 14. die Vergütung nach § 23 des Volksgruppengesetzes, BGBl. Nr. 396/1976 (§ 20d).
 Anspruch auf eine Nebengebühr kann immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Gehalt besteht.
-(2) Die unter Abs. 1 Z 1, 4 bis 6 und 8 bis 11 angeführten Nebengebühren sowie die im Abs. 1 Z 3 angeführte Sonn- und Feiertagsvergütung können pauschaliert werden, wenn die Dienstleistungen, die einen Anspruch auf eine solche Nebengebühr begründen, dauernd oder so regelmäßig erbracht werden, dass die Ermittlung monatlicher Durchschnittswerte möglich ist (Einzelpauschale). Die Pauschalierung bedarf in den Fällen des Abs. 1 Z 1, 3 bis 6 und 10 der Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport. Die Festsetzung einheitlicher Pauschale für im Wesentlichen gleichartige Dienste ist zulässig (Gruppenpauschale). Bei pauschalierten Nebengebühren für zeitliche Mehrleistungen ist zu bestimmen, welcher Teil der Vergütung den Überstundenzuschlag darstellt.
-(2a) Bei der Aufnahme in das öffentlich-rechtliche Dienstverhältnis bedarf die Pauschalierung abweichend vom Abs. 2 nicht der Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport, wenn
+(2) Die unter Abs. 1 Z 1, 4 bis 6 und 8 bis 11 angeführten Nebengebühren sowie die im Abs. 1 Z 3 angeführte Sonn- und Feiertagsvergütung können pauschaliert werden, wenn die Dienstleistungen, die einen Anspruch auf eine solche Nebengebühr begründen, dauernd oder so regelmäßig erbracht werden, dass die Ermittlung monatlicher Durchschnittswerte möglich ist (Einzelpauschale). Die Pauschalierung bedarf in den Fällen des Abs. 1 Z 1, 3 bis 6 und 10 der Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport. Die Festsetzung einheitlicher Pauschale für im Wesentlichen gleichartige Dienste ist zulässig (Gruppenpauschale). Bei pauschalierten Nebengebühren für zeitliche Mehrleistungen ist zu bestimmen, welcher Teil der Vergütung den Überstundenzuschlag darstellt.
+(2a) Bei der Aufnahme in das öffentlich-rechtliche Dienstverhältnis bedarf die Pauschalierung abweichend vom Abs. 2 nicht der Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport, wenn
 - 1. der Beamte am Ende des unmittelbar vorangegangenen Dienstverhältnisses als Vertragsbediensteter des Bundes das betreffende Pauschale bereits gemäß § 22 Abs. 1 des Vertragsbedienstetengesetzes 1948 in Verbindung mit § 15 Abs. 2 bezogen hat und
 - 2. die Anspruchsvoraussetzungen für die Nebengebühr sowie Art und Ausmaß der Dienstleistungen nach wie vor unverändert gegeben sind.
 (3) Das Pauschale hat den ermittelten Durchschnittswerten unter Bedachtnahme auf Abs. 5 angemessen zu sein und ist
@@ -445,7 +445,7 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 - 1. nach Ablauf eines Karenzurlaubes oder einer Karenz oder
 - 2. im Anschluss an einen Präsenz- oder Ausbildungs- oder Zivildienst
 erst nach dem ersten Arbeitstag eines Kalendermonats den Dienst wieder an, so gebührt ihm diese Nebengebühr für den betreffenden Kalendermonat in dem Ausmaß, das sich aus § 12c Abs. 1 ergibt.
-(8) Die Bundesministerin oder der Bundesminister für öffentlichen Dienst und Sport hat, soweit ihm eine Mitwirkung bei der Zuerkennung oder Bemessung von Nebengebühren zukommt, dafür zu sorgen, daß eine gleichmäßige Behandlung der Bundesbeamten im Bereich sämtlicher Bundesdienststellen gewährleistet ist.
+(8) Die Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport hat, soweit ihm eine Mitwirkung bei der Zuerkennung oder Bemessung von Nebengebühren zukommt, dafür zu sorgen, daß eine gleichmäßige Behandlung der Bundesbeamten im Bereich sämtlicher Bundesdienststellen gewährleistet ist.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40212221","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
@@ -482,12 +482,12 @@ der Grundvergütung.
 (9) Der Zuschlag nach Abs. 4 Z 2 gebührt nicht, wenn bei gleitender Dienstzeit die Wochendienstzeit innerhalb des Kalendervierteljahres im Durchschnitt nicht überschritten wird.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40206471","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 16a","id":"NOR40230202","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Pauschalvergütung für verlängerten Dienstplan**
 § 16a. (1) Beamten, für die ein Dienstplan gemäß § 48 Abs. 6 des Beamten-Dienstrechtsgesetz 1979 gilt, gebührt für die über die im § 48 Abs. 2 des Beamten-Dienstrechtsgesetzes 1979 angeführte Wochendienstzeit hinausgehende, in den Dienstplan fallende Zeit, eine monatliche Pauschalvergütung. Dies gilt nicht für Beamtinnen und Beamte, deren Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht durch ein Fixgehalt oder eine Zulage als abgegolten gelten.
 (2) Bei der Festsetzung der Pauschalvergütung ist auf das Ausmaß und die Intensität der Inanspruchnahme Bedacht zu nehmen. Eine einheitliche Festsetzung der Höhe der Pauschalvergütung für Beamte gleicher Verwendungsgruppen ist zulässig.
-(3) Die Festsetzung der Pauschalvergütung bedarf der Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport.
+(3) Die Festsetzung der Pauschalvergütung bedarf der Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport.
 (4) Auf die Pauschalvergütung ist § 15 Abs. 2 letzter Satz und Abs. 3 bis 6 anzuwenden.
 (5) Erfüllt ein Beamter im Bereich des Bundesministeriums für Landesverteidigung innerhalb desselben Monats die Voraussetzung für die Pauschalvergütung einer bestimmten Höhe nicht für den gesamten Kalendermonat, so entfällt auf jeden Kalendertag der verhältnismäßige Teil der entsprechenden Pauschalvergütung. In diesem Fall gilt § 15 Abs. 6 zweiter Satz nicht.
 
@@ -504,27 +504,27 @@ der Grundvergütung.
 (6) § 16 Abs. 7 bis 9 ist anzuwenden.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40206472","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 17a","id":"NOR40230203","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Journaldienstzulage**
 § 17a. (1) Dem Beamten, der außerhalb der im Dienstplan vorgeschriebenen Dienststunden zu einem Journaldienst herangezogen wird, gebührt für die im Journaldienst enthaltene Bereitschaftszeit und Dienstleistung an Stelle der Vergütungen nach den §§ 16 und 17 eine Journaldienstzulage.
-(2) Die Höhe der Journaldienstzulage ist unter Bedachtnahme auf die Dauer des Dienstes und die durchschnittliche Inanspruchnahme während dieses Dienstes festzusetzen; ihre Bemessung bedarf der Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport.
+(2) Die Höhe der Journaldienstzulage ist unter Bedachtnahme auf die Dauer des Dienstes und die durchschnittliche Inanspruchnahme während dieses Dienstes festzusetzen; ihre Bemessung bedarf der Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40206473","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 17b","id":"NOR40230204","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Bereitschaftsentschädigung**
 § 17b. (1) Dem Beamten, der sich außerhalb der im Dienstplan vorgeschriebenen Dienststunden auf Anordnung in einer Dienststelle oder an einem bestimmten anderen Ort aufzuhalten hat, um bei Bedarf auf der Stelle seine dienstliche Tätigkeit aufnehmen zu können, gebührt hiefür an Stelle der in den §§ 16 bis 17a bestimmten Nebengebühren eine Bereitschaftsentschädigung, bei deren Bemessung auf die Dauer der Bereitschaft Bedacht zu nehmen ist.
 (2) Dem Beamten, der sich außerhalb der im Dienstplan vorgeschriebenen Dienststunden sowohl in seiner Wohnung erreichbar zu halten, als auch von sich aus bei Eintritt von ihm zu beobachtender Umstände seine dienstliche Tätigkeit aufzunehmen hat, gebührt hiefür an Stelle der in den §§ 16 bis 17a bestimmten Nebengebühren eine Bereitschaftsentschädigung, bei deren Bemessung auf die Dauer der Bereitschaft und die Häufigkeit allenfalls vorgeschriebener Beobachtungen Bedacht zu nehmen ist.
 (3) Dem Beamten, der sich außerhalb der im Dienstplan vorgeschriebenen Dienststunden erreichbar zu halten hat (Rufbereitschaft), gebührt hiefür an Stelle der in den §§ 16 bis 17a bestimmten Nebengebühren eine Bereitschaftsentschädigung, deren Höhe nach der Dauer der Bereitschaft zu bemessen ist.
-(4) Die Bemessung der Bereitschaftsentschädigungen nach den Abs. 1 bis 3 bedarf der Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport.
+(4) Die Bemessung der Bereitschaftsentschädigungen nach den Abs. 1 bis 3 bedarf der Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40206474","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40230205","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Mehrleistungszulagen**
 § 18. (1) Dem Beamten, der eine in fachlicher Hinsicht zumindest gute Leistung erbringt, die – bezogen auf eine Zeiteinheit – in mengenmäßiger Hinsicht erheblich über der Normalleistung liegt, gebührt eine Mehrleistungszulage.
-(2) Bei der Bemessung der Mehrleistungszulage ist auf das Verhältnis der Mehrleistung zur Normalleistung Bedacht zu nehmen. Die Bemessung der Mehrleistungszulage bedarf der Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport.
+(2) Bei der Bemessung der Mehrleistungszulage ist auf das Verhältnis der Mehrleistung zur Normalleistung Bedacht zu nehmen. Die Bemessung der Mehrleistungszulage bedarf der Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40047524","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -533,18 +533,18 @@ der Grundvergütung.
 § 19. Nach Maßgabe der vorhandenen Mittel können dem Beamten für besondere Leistungen, die nicht nach anderen Vorschriften abzugelten sind, Belohnungen gewährt werden.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40206475","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 19a","id":"NOR40230206","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Erschwerniszulage**
 § 19a. (1) Dem Beamten, der seinen Dienst unter besonderen körperlichen Anstrengungen oder sonstigen besonders erschwerten Umständen verrichten muß, gebührt eine Erschwerniszulage.
-(2) Bei der Bemessung der Erschwerniszulage ist auf die Art und das Ausmaß der Erschwernis angemessen Rücksicht zu nehmen. Die Bemessung der Erschwerniszulage und ihre Pauschalierung bedürfen der Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport.
+(2) Bei der Bemessung der Erschwerniszulage ist auf die Art und das Ausmaß der Erschwernis angemessen Rücksicht zu nehmen. Die Bemessung der Erschwerniszulage und ihre Pauschalierung bedürfen der Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport.
 
 ## § 19b
-<!-- {"label":"§ 19b","id":"NOR40206476","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 19b","id":"NOR40230207","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Gefahrenzulage**
 § 19b. (1) Dem Beamten, der Dienste verrichtet, die mit besonderen Gefahren für Gesundheit und Leben verbunden sind, gebührt eine Gefahrenzulage.
-(2) Bei der Bemessung der Gefahrenzulage ist auf die Art und das Ausmaß der Gefahr angemessen Rücksicht zu nehmen. Die Bemessung der Gefahrenzulage und ihre Pauschalierung bedürfen der Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport.
+(2) Bei der Bemessung der Gefahrenzulage ist auf die Art und das Ausmaß der Gefahr angemessen Rücksicht zu nehmen. Die Bemessung der Gefahrenzulage und ihre Pauschalierung bedürfen der Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12104570","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
@@ -554,14 +554,14 @@ der Grundvergütung.
 (2) Der Ersatz des Mehraufwandes, der einem Beamten durch eine auswärtige Dienstverrichtung oder eine Versetzung entsteht, wird, soweit es sich nicht um den Ersatz eines Schadens handelt, durch ein besonderes Bundesgesetz geregelt.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40206477","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 20a","id":"NOR40230208","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Fehlgeldentschädigung**
 § 20a. (1) Dem Beamten, der in erheblichem Ausmaß mit der Annahme oder Auszahlung von Bargeld, mit dem Verschleiß von Wertzeichen oder mit der Einlösung von Wertpapieren und Zinsscheinen beschäftigt ist, gebührt zum Ausgleich von Verlusten, die ihm durch entschuldbare Fehlleistungen im Verkehr mit Parteien und im inneren Amtsverkehr entstehen können, eine Fehlgeldentschädigung.
-(2) Die Fehlgeldentschädigung ist unter Zugrundelegung von Erfahrungswerten nach Billigkeit zu bemessen. Die Bemessung der Fehlgeldentschädigung und ihre Pauschalierung bedürfen der Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport.
+(2) Die Fehlgeldentschädigung ist unter Zugrundelegung von Erfahrungswerten nach Billigkeit zu bemessen. Die Bemessung der Fehlgeldentschädigung und ihre Pauschalierung bedürfen der Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR40206478","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 20b","id":"NOR40230209","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Fahrtkostenzuschuss**
 § 20b. (1) Dem Beamten, der durch Erklärung beim Arbeitgeber einen Pauschbetrag gemäß § 16 Abs. 1 Z 6 lit. c, d oder e EStG 1988 in Anspruch nimmt, gebührt ab dem Tag der Abgabe dieser Erklärung bei seiner Dienstbehörde, frühestens ab 1. Jänner 2008, ein Fahrtkostenzuschuss.
@@ -579,26 +579,47 @@ der Grundvergütung.
 | mindestens 8, aber nicht mehr als 10 Tagen im Kalendermonat | …….…………………zwei Drittel, |
 | mindestens 4, aber nicht mehr als 7 Tagen im Kalendermonat | ...…………….………..…ein Drittel |
 des jeweiligen Monatsbetrags nach Z 1 oder 2.
-Diese Monatsbeträge vermindern oder erhöhen sich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2005 oder des an seine Stelle tretenden Index gegenüber der für September 2012 verlautbarten Indexzahl ergibt, wobei Änderungen so lange nicht zu berücksichtigen sind, als sie 5% dieser Indexzahl und in der Folge 5% der zuletzt für die Valorisierung maßgebenden Indexzahl nicht übersteigen. Die neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch die Bundesanstalt Statistik Österreich folgenden übernächsten Monatsersten. Die Bundesministerin oder der Bundesminister für öffentlichen Dienst und Sport hat die durch die Valorisierung geänderten Beträge und den Zeitpunkt, in dem deren Änderung wirksam wird, im Bundesgesetzblatt kundzumachen.
+Diese Monatsbeträge vermindern oder erhöhen sich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2005 oder des an seine Stelle tretenden Index gegenüber der für September 2012 verlautbarten Indexzahl ergibt, wobei Änderungen so lange nicht zu berücksichtigen sind, als sie 5% dieser Indexzahl und in der Folge 5% der zuletzt für die Valorisierung maßgebenden Indexzahl nicht übersteigen. Die neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch die Bundesanstalt Statistik Österreich folgenden übernächsten Monatsersten. Die Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport hat die durch die Valorisierung geänderten Beträge und den Zeitpunkt, in dem deren Änderung wirksam wird, im Bundesgesetzblatt kundzumachen.
 (3) Der Anspruch auf Fahrtkostenzuschuss endet mit Ablauf des Tages, an dem die Voraussetzungen des § 16 Abs. 1 Z 6 lit. c, d oder e EStG 1988 wegfallen.
 (4) Auf das Ruhen des Fahrtkostenzuschusses ist § 15 Abs. 5 anzuwenden. Der Fahrtkostenzuschuss ruht weiters während eines Zeitraumes, für den der Beamte Anspruch auf Leistungen nach den §§ 22 oder 34 der Reisegebührenvorschrift 1955 hat oder in dem die Bezüge des Beamten entfallen.
 (5) Der Fahrtkostenzuschuss ist mit dem jeweiligen Monatsbezug im Voraus auszuzahlen. Bereits ausgezahlte, nicht gebührende Beträge sind hereinzubringen.
 (6) Der Fahrtkostenzuschuss gilt als Aufwandsentschädigung.
 (_________________
-Anm. 1: gemäß BGBl. II Nr. 28/2017 ab 1.2.2017: 19,63 €
-gemäß BGBl. II Nr. 239/2019 ab 1.9.2019: 20,64 €
-Anm. 2: ab 1.4.2011: 38,81 €
-ab 1.1.2013: 40,80 €
-Anm. 3: ab 1.4.2011: 58,02 €
-ab 1.1.2013: 60,99 €
-Anm. 4: ab 1.4.2011: 10,68 €
-ab 1.1.2013: 11,23 €
-Anm. 5: ab 1.4.2011: 42,38 €
-ab 1.1.2013: 44,55 €
-Anm. 6: ab 1.4.2011: 73,76 €
-ab 1.1.2013: 77,54 €
-Anm. 7: ab 1.4.2011: 105,34 €
-ab 1.1.2013: 110,74 €)
+Anm. 1: gemäß BGBl. II Nr. 239/2019 ab 1.9.2019: 20,64 €
+gemäß BGBl. II Nr. 19/2022 ab 1.2.2022: 21,78 €
+gemäß BGBl. II Nr. 335/2022 ab 1.9.2022: 23,01 €
+gemäß BGBl. II Nr. 29/2023 ab 1.2.2023: 24,18 €
+gemäß BGBl. II Nr. 422/2023 ab 1.1.2024: 25,39 €
+Anm. 2: ab 1.9.2019: 40,80 €
+ab 1.2.2022: 43,06 €
+ab 1.9.2022: 45,50 €
+ab 1.2.2023: 47,82 €
+ab 1.1.2024: 50,22 €
+Anm. 3: ab 1.9.2019: 60,99 €
+ab 1.2.2022: 64,36 €
+ab 1.9.2022: 68,01 €
+ab 1.2.2023: 71,47 €
+ab 1.1.2024: 75,06 €
+Anm. 4: ab 1.9.2019: 11,23 €
+ab 1.2.2022: 11,85 €
+ab 1.9.2022: 12,52 €
+ab 1.2.2023: 13,16 €
+ab 1.1.2024: 13,82 €
+Anm. 5: ab 1.9.2019: 44,55 €
+ab 1.2.2022: 47,01 €
+ab 1.9.2022: 49,67 €
+ab 1.2.2023: 52,20 €
+ab 1.1.2024: 54,82 €
+Anm. 6: ab 1.9.2019: 77,54 €
+ab 1.2.2022: 81,83 €
+ab 1.9.2022: 86,47 €
+ab 1.2.2023: 90,87 €
+ab 1.1.2024: 95,43 €
+Anm. 7: ab 1.9.2019: 110,74 €
+ab 1.2.2022: 116,86 €
+ab 1.9.2022: 123,48 €
+ab 1.2.2023: 129,77 €
+ab 1.1.2024: 136,28 €)
 
 ## § 20c
 <!-- {"label":"§ 20c","id":"NOR40206455","since":"2017-09-02","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -618,11 +639,11 @@ als nächster folgt. Scheidet jedoch die Beamtin oder der Beamte aus dem Dienstv
 (6) Wird das Dienstverhältnis der Beamtin oder des Beamten durch den Tod gelöst, so gebührt den Hinterbliebenen eine Zuwendung im Ausmaß von 1,5 Referenzbeträgen gemäß § 3 Abs. 4. Mehreren Hinterbliebenen gebührt die Zuwendung zur ungeteilten Hand.
 
 ## § 20d
-<!-- {"label":"§ 20d","id":"NOR40206479","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 20d","id":"NOR40230210","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Vergütung nach § 23 des Volksgruppengesetzes**
 § 20d. (1) Der Beamtin oder dem Beamten, die oder der bei einer in der Anlage 2 zum Volksgruppengesetz – VoGrG, BGBl. Nr. 396/1976, bezeichneten Behörde oder Dienststelle beschäftigt ist, die dort zugelassene Sprache einer Volksgruppe im Sinne des § 1 Abs. 2 VoGrG beherrscht und diese Sprache in Vollziehung des VoGrG tatsächlich verwendet, gebührt auf Antrag eine monatliche Vergütung.
-(2) Die Vergütung gilt als Erschwerniszulage. Sie ist nach Art und Umfang der tatsächlichen Anwendung der Sprache gemäß Abs. 1 in Prozentsätzen der im § 59a Abs. 2 angeführten Dienstzulage zu bemessen. Die Bemessung bedarf der Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport.
+(2) Die Vergütung gilt als Erschwerniszulage. Sie ist nach Art und Umfang der tatsächlichen Anwendung der Sprache gemäß Abs. 1 in Prozentsätzen der im § 59a Abs. 2 angeführten Dienstzulage zu bemessen. Die Bemessung bedarf der Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport.
 (3) Auf den Anspruch und das Ruhen der Vergütung ist § 15 Abs. 5 und 6 sinngemäß anzuwenden.
 (4) Sind – bezogen auf den Zeitraum eines Kalenderjahres – erhebliche Änderungen in den Bemessungsvoraussetzungen des Abs. 2 eingetreten, so ist die Vergütung mit Beginn des Folgejahres neu festzusetzen.
 (5) Die Abs. 1 bis 4 sind auf Beamte, die eine Dienstzulage gemäß § 59a Abs. 2 beziehen, und auf Beamte, die die Sprache einer Volksgruppe im Sinne des Abs. 1 ausschließlich in ihrer Eigenschaft als hiefür bestellter Dolmetscher oder Übersetzer verwenden, nicht anzuwenden.
@@ -648,11 +669,11 @@ als nächster folgt. Scheidet jedoch die Beamtin oder der Beamte aus dem Dienstv
 - 8. einem Kinderzuschlag für jedes Kind, Wahl-, Pflege- oder Stiefkind des Beamten, für das er gemäß § 4 Anspruch auf Kinderzuschuss hat, solange es sich ständig am ausländischen Dienst- und Wohnort des Beamten aufhält.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40206480","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 21b","id":"NOR40230211","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Kaufkraftausgleichszulage**
 § 21b. (1) Dem Beamten gebührt, solange für seinen ausländischen Dienstort ein Hundertsatz nach Abs. 2 festgesetzt ist, eine Kaufkraftausgleichszulage im Ausmaß dieses Hundertsatzes seines Monatsbezuges, seiner Sonderzahlung und seiner Auslandsverwendungszulage.
-(2) Die Bundesministerin oder der Bundesminister für Europa, Integration und Äußeres hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport für Dienstorte im Ausland, an denen die Kaufkraft des Euro geringer ist als in Wien, durch Verordnung monatliche Hundertsätze für die Bemessung von Kaufkraftausgleichszulagen festzusetzen. Der kundgemachte Hundertsatz gilt jeweils für den in der Verordnung festgesetzten Monat.
+(2) Die Bundesministerin oder der Bundesminister für europäische und internationale Angelegenheiten hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport für Dienstorte im Ausland, an denen die Kaufkraft des Euro geringer ist als in Wien, durch Verordnung monatliche Hundertsätze für die Bemessung von Kaufkraftausgleichszulagen festzusetzen. Der kundgemachte Hundertsatz gilt jeweils für den in der Verordnung festgesetzten Monat.
 (3) Zum Zwecke der Festsetzung der monatlichen Hundertsätze nach Abs. 2 sind die Ergebnisse von wirtschaftswissenschaftlichen Kaufkrafterhebungs- und Kaufkraftberechnungsverfahren heranzuziehen, die auf möglichst zeitnahen Wirtschaftsdaten beruhen. Können für einzelne Dienstorte Kaufkrafterhebungen und Kaufkraftberechnungen auf Grund außerordentlicher Ereignisse im Aufenthaltsland nicht oder nur unter Aufbietung unverhältnismäßig hoher Mittel durchgeführt werden, sind für diese Dienstorte mit Bedacht auf die Gegebenheiten des jeweiligen Landes Hundertsätze näherungsweise festzusetzen.
 
 ## § 21c
@@ -697,16 +718,16 @@ Der Anspruch für einen Familienangehörigen auf einen Zuschuss nach Z 2 und 3 i
 entstanden sind, deren Ursache zwingend in der früheren Verwendung im Ausland liegt und die der Beamte nicht selbst zu vertreten hat.
 
 ## § 21g
-<!-- {"label":"§ 21g","id":"NOR40206481","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 21g","id":"NOR40230212","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Gemeinsame Bestimmungen zu den §§ 21a bis 21f**
 § 21g. (1) Der Anspruch auf Zulagen und Zuschüsse gemäß den §§ 21a bis 21e kann immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Gehalt besteht.
 (2) Die Zuschläge gemäß § 21a Z 7 und 8 sowie die Zuschüsse gemäß den §§ 21c bis 21f gebühren nur auf Antrag des Beamten.
-(3) Die Zulagen und Zuschüsse gemäß den §§ 21a bis 21f gelten als Aufwandsentschädigung. Die Bundesregierung kann die anspruchsbegründenden Umstände und die Bemessung der Zulagen und Zuschüsse gemäß den §§ 21a und 21c bis 21f durch Verordnung näher regeln. Die Bemessung im Einzelfall obliegt dem zuständigen Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport.
+(3) Die Zulagen und Zuschüsse gemäß den §§ 21a bis 21f gelten als Aufwandsentschädigung. Die Bundesregierung kann die anspruchsbegründenden Umstände und die Bemessung der Zulagen und Zuschüsse gemäß den §§ 21a und 21c bis 21f durch Verordnung näher regeln. Die Bemessung im Einzelfall obliegt dem zuständigen Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport.
 (4) Festzusetzen sind
 - 1. die Auslandsverwendungszulage und die Zuschüsse gemäß § 21d Z 2 bis 4 und § 21e in Pauschalbeträgen und
 - 2. die Zuschüsse gemäß § 21c, § 21d Z 1 und § 21f im jeweils zu bemessenden Betrag.
-Die Pauschalbeträge nach Z 1 ändern sich jährlich zum 1. Jänner in dem Maß, in dem sich nach dem von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2005 oder dem an seine Stelle tretenden Index der Durchschnitt der Indexzahlen für die Monate Oktober des vorvergangenen Jahres bis September des vergangenen Jahres gegenüber dem Durchschnitt der Indexzahlen für den jeweils davor liegenden zwölfmonatigen Vergleichszeitraum ändert. Die Bundesministerin oder der Bundesminister für öffentlichen Dienst und Sport hat die neuen Beträge und den Zeitpunkt, in dem diese wirksam werden, im Bundesgesetzblatt kundzumachen.
+Die Pauschalbeträge nach Z 1 ändern sich jährlich zum 1. Jänner in dem Maß, in dem sich nach dem von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2005 oder dem an seine Stelle tretenden Index der Durchschnitt der Indexzahlen für die Monate Oktober des vorvergangenen Jahres bis September des vergangenen Jahres gegenüber dem Durchschnitt der Indexzahlen für den jeweils davor liegenden zwölfmonatigen Vergleichszeitraum ändert. Die Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport hat die neuen Beträge und den Zeitpunkt, in dem diese wirksam werden, im Bundesgesetzblatt kundzumachen.
 (5) Die Auslandsverwendungszulage und die Kaufkraftausgleichszulage sind mit dem jeweiligen Monatsbezug im Voraus auszuzahlen. Abrechnungszeitraum für die Zuschüsse gemäß den §§ 21c, 21d und 21f ist der Kalendermonat, in dem die besonderen Kosten entstanden sind.
 (6) Auf den Funktionszuschlag gemäß § 21a Z 2 ist § 15 Abs. 5 anzuwenden. Innerhalb des Ruhenszeitraumes ruhen weiters die Auslandsverwendungszulage und die Kaufkraftausgleichszulage jeweils für Zeiträume, in denen sich der Beamte nicht am ausländischen Dienst- und Wohnort aufhält.
 (7) Ist der Familienangehörige innerhalb eines Kalenderjahres mehr als 91 Kalendertage vom Dienst- und Wohnort des Beamten abwesend, ruht während des verbleibenden Kalenderjahres der jeweilige Zuschlag gemäß § 21a Z 7 oder 8 an jedem weiteren Tag der Abwesenheit. Zeiträume, in denen der Familienangehörige auf Grund
@@ -722,10 +743,10 @@ bleiben außer Betracht. Liegen die Voraussetzungen der Z 1 für einen länger a
 - 2. wenn der Beamte nachweist, dass er von dieser Tatsache erst später Kenntnis erlangt hat, binnen einem Monat nach Kenntnis.
 
 ## § 21h
-<!-- {"label":"§ 21h","id":"NOR40206482","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 21h","id":"NOR40230213","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Besondere Auszahlungsbestimmungen**
-§ 21h. (1) Wenn es die Verhältnisse erfordern oder wenn es zweckmäßig ist, können mit Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport sämtliche Bezüge ganz oder teilweise in einer ausländischen Währung ausgezahlt werden.
+§ 21h. (1) Wenn es die Verhältnisse erfordern oder wenn es zweckmäßig ist, können mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport sämtliche Bezüge ganz oder teilweise in einer ausländischen Währung ausgezahlt werden.
 (2) Wenn besondere Verhältnisse es erfordern, kann dem Beamten auf seinen Antrag ein Vorschuss bis zur Höhe des Dreifachen seiner Auslandsverwendungszulage und Kaufkraftausgleichszulage gezahlt werden. Dieser Vorschuss ist längstens binnen einem Jahr durch Abzug von den Bezügen des Beamten hereinzubringen.
 (3) Ist im Zuge der Anmietung einer Wohnung im Sinne des § 21c Abs. 1 eine Kaution zu hinterlegen, kann dem Beamten auf seinen Antrag ein Vorschuss bis zur Höhe der ortsüblichen Kaution gezahlt werden. Diesen Vorschuss hat der Beamte in allen Fällen längstens binnen 30 Tagen nach Enden der Verwendung am ausländischen Dienstort oder, wenn das Mietverhältnis früher endet, binnen 30 Tagen nach Enden des Mietverhältnisses zur Gänze zurück zu zahlen. Die Rückzahlung des ausgezahlten Vorschusses zuzüglich allenfalls erzielter Zinserträge hat entweder in jener Währung zu erfolgen, in der die Kaution entrichtet wurde, oder, wenn dies unzweckmäßig ist, in Euro zum Gegenwert dieser Währung zum Zeitpunkt der Rückzahlung oder deren Fälligkeit. Kommt der Beamte der Rückzahlungspflicht innerhalb der jeweiligen Frist nicht oder nur teilweise nach, ist der aushaftende Betrag binnen kürzestmöglicher Zeit durch Abzug von den Bezügen des Beamten hereinzubringen.
 
@@ -795,20 +816,20 @@ keinen Anspruch auf Bezüge hat, entfällt die Verpflichtung zur Leistung des Pe
 weiter anzuwenden. Dies gilt auch für Verweise auf die in Z 1 und 2 angeführten Bestimmungen.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40206483","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 22a","id":"NOR40230214","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Pensionskassenvorsorge**
 § 22a. (1) Der Bund hat allen nach dem 31. Dezember 1954 geborenen Beamten eine betriebliche Pensionskassenzusage im Sinne des § 2 Z 1 des Betriebspensionsgesetzes (BPG), BGBl. Nr. 282/1990, und des § 3 Abs. 1 des Pensionskassengesetzes (PKG), BGBl. Nr. 281/1990, zu erteilen. Zu diesem Zweck kann der Bund einen Kollektivvertrag nach Abs. 2 in Verbindung mit § 3 BPG mit dem Österreichischen Gewerkschaftsbund – Gewerkschaft Öffentlicher Dienst sowie einen Pensionskassenvertrag nach § 15 PKG abschließen. Das BPG ist unbeschadet dessen § 1 Abs. 1 auf die im ersten Satz angeführten Beamten anzuwenden.
 (2) Soweit dies zur Regelung der Pensionskassenvorsorge der Beamten erforderlich ist, ist abweichend von § 1 Abs. 2 Z 3 des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974, und von § 3 Abs. 1a Z 1 BPG ein Kollektivvertrag abzuschließen. Der Kollektivvertrag hat insbesondere Regelungen über das Beitrags- und Leistungsrecht entsprechend dem BPG und PKG zu enthalten. Im Übrigen finden auf diesen Kollektivvertrag die Bestimmungen des 1. Hauptstückes des I. Teiles des ArbVG Anwendung. Der Bund hat den Kollektivvertrag und dessen Änderungen auf geeignete Art kundzumachen.
-(3) Der Bund wird beim Abschluss des Kollektivvertrages und des Pensionskassenvertrages durch die Bundesministerin oder den Bundesministers für öffentlichen Dienst und Sport vertreten.
+(3) Der Bund wird beim Abschluss des Kollektivvertrages und des Pensionskassenvertrages durch die Bundesministerin oder den Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport vertreten.
 (4) Die Abs. 1 bis 3 sind auf Landeslehrer nach dem LDG 1984 und dem LLDG 1985 mit den Maßgaben anzuwenden, dass
 - 1. vom jeweiligen Land auch eine überbetriebliche Pensionskassenzusage erteilt werden kann,
-- 2. an die Stelle der in Abs. 3 angeführten Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport das jeweils in Betracht kommende Organ des Landes tritt,
+- 2. an die Stelle der in Abs. 3 angeführten Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport das jeweils in Betracht kommende Organ des Landes tritt,
 - 3. die Regelungen des Kollektivvertrages des Bundes über die Einbeziehung von Beamten in die Pensionskasse, über das Beitragsrecht und über das Leistungsrecht auch für das Rechtsverhältnis zwischen Land und Landeslehrern unmittelbar anwendbar sind, und
 - 4. das ArbVG und das BPG für die Rechtsverhältnisse der Landeslehrer gelten, soweit dies für die Regelung der Pensionskassenvorsorge erforderlich ist.
 (4a) Das jeweilige Land kann seine Verpflichtung nach Abs. 4 auch auf folgende Weise erfüllen:
 - 1. Der Kollektivvertrag des Bundes hat Anpassungsbestimmungen für die Landeslehrer vorzusehen. Der Pensionskassenvertrag des Bundes hat ein Angebot der Bundespensionskasse an die Länder zum Abschluss eines Pensionskassenvertrages für die Landeslehrer auf Grundlage des genannten Kollektivvertrages und seines im Verhältnis zum Bund geltenden Vertragsinhaltes vorzusehen, sowie dabei Anpassungsbestimmungen für die Landeslehrer vorzusehen.
-- 2. Ein Land kann durch Verordnung den Kollektivvertrag des Bundes auch bezüglich der noch nicht geltenden Bestimmungen auf die jeweiligen Landeslehrer für anwendbar erklären. In diesem Fall hat das Land das in Z 1 angeführte Angebot eines Pensionskassenvertrages mit der Bundespensionskasse anzunehmen. Das Land hat die Erlassung der Verordnung sowie eine allfällige Aufhebung der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport schriftlich mitzuteilen. Die Verordnung kann im Jahr 2009 rückwirkend erlassen werden, frühestens jedoch ab 1. Jänner 2009.
+- 2. Ein Land kann durch Verordnung den Kollektivvertrag des Bundes auch bezüglich der noch nicht geltenden Bestimmungen auf die jeweiligen Landeslehrer für anwendbar erklären. In diesem Fall hat das Land das in Z 1 angeführte Angebot eines Pensionskassenvertrages mit der Bundespensionskasse anzunehmen. Das Land hat die Erlassung der Verordnung sowie eine allfällige Aufhebung der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport schriftlich mitzuteilen. Die Verordnung kann im Jahr 2009 rückwirkend erlassen werden, frühestens jedoch ab 1. Jänner 2009.
 - 3. Hat ein Land eine Verordnung gemäß Z 2 erlassen, so gilt der Kollektivvertrag des Bundes mit seinem gesamten Inhalt für das betreffende Land und dessen Landeslehrer in seiner jeweils geltenden Fassung. Änderungen im Pensionskassenvertrag des Bundes sind, soweit sie auch Länder betreffen, die eine Verordnung nach Z 2 erlassen haben, für den Pensionskassenvertrag zwischen dem jeweiligen Land und der Bundespensionskasse wirksam.
 - 4. Eine Kündigung des Pensionskassenvertrages des jeweiligen Landes mit der Bundespensionskasse durch das Land wird erst wirksam, wenn die gemäß Z 2 erlassene jeweilige Verordnung außer Kraft getreten ist.
 - 5. Ein Land kann eine gemäß Z 2 erlassene Verordnung aufheben,
@@ -820,7 +841,7 @@ Die Aufhebung der Verordnung kann in den Fällen der lit. a und lit. b nur erfol
 (4b) Fällt die bundesgesetzliche Verpflichtung der Länder zur Pensionskassenvorsorge für die Landeslehrer weg, so hat das jeweilige Land den für diese Vorsorge geschlossenen Kollektivvertrag zu kündigen oder die nach Abs. 4a Z 2 erlassene Verordnung aufzuheben sowie den Pensionskassenvertrag zu kündigen. Die Rechte der anwartschafts- oder leistungsberechtigten Landeslehrer richten sich in diesen Fällen nach § 6 Abs. 2 und 3 BPG.
 (5) Die Abs. 1 bis 3 sind auf nach § 17 Abs. 1a des Poststrukturgesetzes (PTSG), BGBl. Nr. 201/1996, zur Dienstleistung zugewiesene Beamte mit den Maßgaben anzuwenden, dass
 - 1. vom jeweiligen Unternehmen auch eine überbetriebliche Pensionskassenzusage erteilt werden kann,
-- 2. an die Stelle der in Abs. 3 angeführten Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport der Vorstandsvorsitzende des jeweiligen Unternehmens tritt und der Kollektivvertrag nach den Abs. 1 und 2 mit dem Österreichischen Gewerkschaftsbund – Gewerkschaft der Post- und Fernmeldebediensteten abzuschließen ist, und
+- 2. an die Stelle der in Abs. 3 angeführten Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport der Vorstandsvorsitzende des jeweiligen Unternehmens tritt und der Kollektivvertrag nach den Abs. 1 und 2 mit dem Österreichischen Gewerkschaftsbund – Gewerkschaft der Post- und Fernmeldebediensteten abzuschließen ist, und
 - 3. die Regelungen des Kollektivvertrages des Bundes über die Einbeziehung von Beamten in die Pensionskasse, über das Beitragsrecht und über das Leistungsrecht auch für die nach § 17 Abs. 1a PTSG zur Dienstleistung zugewiesenen Beamten gelten.
 
 ## § 22b
@@ -908,15 +929,15 @@ in unmittelbarer Ausübung ihrer oder seiner dienstlichen Pflichten erleidet, un
 § 23f. Die auf Grund der §§ 23a bis 23e erbrachten Geldleistungen unterliegen nicht der Einkommensteuer.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40206485","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40230217","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Sachleistungen**
-§ 24. (1) Werden einem Beamten neben seinem Monatsbezug Sachleistungen gewährt, so hat er hiefür eine angemessene Vergütung zu leisten, die im Wege der Aufrechnung hereingebracht werden kann. Bei der Festsetzung der Höhe der Vergütung ist auf die örtlichen Verhältnisse sowie auf die dem Bund erwachsenden Gestehungskosten Bedacht zu nehmen. Die Höhe der Vergütung wird allgemein von der Bundesregierung durch Verordnung oder im Einzelfall vom zuständigen Bundesministerium im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport festgesetzt.
-(2) Abweichend vom Abs. 1 letzter Satz ist die Höhe der Vergütung für Dienstkleider vom zuständigen Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport festzusetzen. Die Vergütung für Dienstkleider kann ermäßigt oder auch erlassen werden, wenn es das Interesse des Bundes geboten erscheinen läßt. Eine unentgeltliche Überlassung von Dienstkleidern in das Eigentum des Beamten ist jedoch nur zulässig, wenn die Tragdauer abgelaufen ist.
+§ 24. (1) Werden einem Beamten neben seinem Monatsbezug Sachleistungen gewährt, so hat er hiefür eine angemessene Vergütung zu leisten, die im Wege der Aufrechnung hereingebracht werden kann. Bei der Festsetzung der Höhe der Vergütung ist auf die örtlichen Verhältnisse sowie auf die dem Bund erwachsenden Gestehungskosten Bedacht zu nehmen. Die Höhe der Vergütung wird allgemein von der Bundesregierung durch Verordnung oder im Einzelfall vom zuständigen Bundesministerium im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport festgesetzt.
+(2) Abweichend vom Abs. 1 letzter Satz ist die Höhe der Vergütung für Dienstkleider vom zuständigen Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport festzusetzen. Die Vergütung für Dienstkleider kann ermäßigt oder auch erlassen werden, wenn es das Interesse des Bundes geboten erscheinen läßt. Eine unentgeltliche Überlassung von Dienstkleidern in das Eigentum des Beamten ist jedoch nur zulässig, wenn die Tragdauer abgelaufen ist.
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 387/1986 Art. I Z 3)
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40206486","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 24a","id":"NOR40230218","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Vergütung für Dienst- und Naturalwohnungen**
 § 24a. (1) Der Beamte hat für eine Wohnung oder eine sonstige Räumlichkeit, die ihm nach § 80 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen überlassen oder zugewiesen worden ist, eine monatliche Vergütung zu leisten. Die Vergütung besteht aus der Grundvergütung und den auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteilen an den Betriebskosten und den öffentlichen Abgaben sowie an den Nebenkosten.
@@ -929,7 +950,7 @@ der Hauptmietzins, den der Bund zu leisten hat,
 (3) Für Beamte des Dienststandes beträgt die Grundvergütung für
 - 1. Naturalwohnungen 75 vH,
 - 2. Dienstwohnungen 50 vH
-der Bemessungsgrundlage. Aus wichtigen dienstlichen Gründen kann mit Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport die Grundvergütung mit einem niedrigeren Hundertsatz bemessen werden.
+der Bemessungsgrundlage. Aus wichtigen dienstlichen Gründen kann mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport die Grundvergütung mit einem niedrigeren Hundertsatz bemessen werden.
 (4) Wird die tatsächliche Benützung der Naturalwohnung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen Beamten des Ruhestandes oder Hinterbliebenen des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, gestattet, so beträgt die Grundvergütung 100 vH der Bemessungsgrundlage. Für Beamte des Ruhestandes ist die Grundvergütung mit Wirksamkeit von dem auf das Ausscheiden aus dem Dienststand folgenden Monatsersten neu zu bemessen. Für die Hinterbliebenen des Beamten ist die Grundvergütung mit Wirksamkeit von dem auf den Tod des Beamten folgenden Monatsersten neu zu bemessen.
 (5) Die Grundvergütungen
 - 1. für die im Abs. 2 genannten Wohnungen und sonstigen Baulichkeiten, die ab dem 1. April 1997 festgesetzt worden sind, und
@@ -939,10 +960,10 @@ vermindern oder erhöhen sich jeweils im Ausmaß der Änderung des Hauptmietzins
 (7) Soweit über das Benützungsentgelt für Grundstücke, Garagen oder PKW-Abstellplätze nicht eine privatrechtliche Vereinbarung getroffen ist, sind die Abs. 1, 2, 5 und 6 mit den nachstehenden Abweichungen anzuwenden. Das Benützungsentgelt ist
 - 1. für eine Garage in der Höhe des Zwanzigfachen,
 - 2. für einen PKW-Abstellplatz in der Höhe des Zehnfachen
-jenes Betrages festzusetzen, der von der Bundesministerin oder dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz im Bundesgesetzblatt jeweils als Kategoriebetrag für einen Quadratmeter Nutzfläche einer Wohnung erster Qualität verlautbart wird. Ist die Garage nicht beheizt oder der Abstellplatz nicht überdacht, ist ein Benützungsentgelt nur in der Höhe von 80 vH dieser Größe vorzuschreiben.
+jenes Betrages festzusetzen, der von der Bundesministerin oder dem Bundesminister für Justiz im Bundesgesetzblatt jeweils als Kategoriebetrag für einen Quadratmeter Nutzfläche einer Wohnung erster Qualität verlautbart wird. Ist die Garage nicht beheizt oder der Abstellplatz nicht überdacht, ist ein Benützungsentgelt nur in der Höhe von 80 vH dieser Größe vorzuschreiben.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR40206487","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 24b","id":"NOR40230219","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 24b. (1) Die auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteile an den Betriebskosten und den öffentlichen Abgaben sowie an den Nebenkosten hat der Beamte in voller Höhe zu tragen.
 (2) Die auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteile an den Betriebskosten und den öffentlichen Abgaben richten sich nach dem Verhältnis der Nutzfläche der Wohnung oder sonstigen Räumlichkeit zur Gesamtnutzfläche der Baulichkeit.
@@ -953,7 +974,7 @@ jenes Betrages festzusetzen, der von der Bundesministerin oder dem Bundesministe
 zu erfolgen hat.
 (5) Bei gemischtgenutzten Gebäuden können für die Betriebskosten und die öffentlichen Abgaben sowie für die Heiz- und Warmwasserkosten abweichend von den Abs. 1 bis 4 angemessene monatliche Pauschalbeträge festgesetzt werden.
 (6) Für eine Dienstwohnung auf einer Liegenschaft, die einem Schulwart oder einem in ähnlicher Verwendung stehenden Beamten wegen seiner dienstlichen Aufsichts- oder Betreuungspflicht für diese Liegenschaft überlassen worden ist, hat der Beamte weder die Grundvergütung noch den Anteil an den Betriebskosten und den öffentlichen Abgaben zu entrichten.
-(7) Der zuständige Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport festzusetzen, welche Verwendungen in seinem Ressort als ,ähnliche Verwendungen‘ im Sinne des Abs. 6 anzusehen sind.
+(7) Der zuständige Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport festzusetzen, welche Verwendungen in seinem Ressort als ,ähnliche Verwendungen‘ im Sinne des Abs. 6 anzusehen sind.
 
 ## § 24c
 <!-- {"label":"§ 24c","id":"NOR12102460","since":"1987-01-01","amended_by":"BGBl. Nr. 387/1986"} -->
@@ -962,10 +983,10 @@ zu erfolgen hat.
 (2) Die im Laufe des Kalenderjahres fällig gewordenen Betriebskosten und öffentlichen Abgaben sowie Heiz- und Warmwasserkosten sind bis spätestens 30. Juni des folgenden Kalenderjahres abzurechnen. Ergibt sich aus der Abrechnung ein Überschuß zugunsten des Beamten, so ist der Überschußbetrag in dem der Abrechnung folgenden Kalendermonat zu erstatten. Ergibt sich aus der Abrechnung ein Fehlbetrag zu Lasten des Beamten, so hat dieser den Fehlbetrag in dem der Abrechnung folgenden Kalendermonat zu entrichten; aus Billigkeitsgründen kann diese Frist erstreckt werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40206488","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 25","id":"NOR40230220","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Vergütung für Nebentätigkeit**
-§ 25. (1) Soweit die Nebentätigkeit eines Beamten nicht nach anderen bundesgesetzlichen Vorschriften oder den Bestimmungen eines privatrechtlichen Vertrages zu entlohnen ist, gebührt dem Beamten eine angemessene Nebentätigkeitsvergütung. Ihre Bemessung bedarf der Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport.
+§ 25. (1) Soweit die Nebentätigkeit eines Beamten nicht nach anderen bundesgesetzlichen Vorschriften oder den Bestimmungen eines privatrechtlichen Vertrages zu entlohnen ist, gebührt dem Beamten eine angemessene Nebentätigkeitsvergütung. Ihre Bemessung bedarf der Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport.
 (1a) Dem Beamten gebührt keine Vergütung für eine Nebentätigkeit nach Abs. 1, nach anderen bundesgesetzlichen Vorschriften oder nach den Bestimmungen eines privatrechtlichen Vertrages, wenn die Nebentätigkeit anstelle der ihm obliegenden dienstlichen Aufgaben ausgeübt wird. Die Gewährung anderer Gegenleistungen für eine Nebentätigkeit in Geld oder geldwerten Vorteilen ist unzulässig. Nicht als Vergütung im Sinne des Abs. 1 gilt der Ersatz der Reise (Fahrt)Auslagen nach Maßgabe der Reisegebührenvorschrift des Bundes.
 (2) Die Vergütungen, die eine juristische Person des privaten Rechts nach den für sie maßgebenden Bestimmungen einem Beamten für seine Nebentätigkeit in einem ihrer Organe zu leisten hätte, sind – mit Ausnahme der Sitzungsgelder und des Reisekostenersatzes – dem Bund (Bundesministerium für Finanzen) abzuführen. Die Bemessung der Vergütung, die dem Beamten für eine solche Nebentätigkeit aus Bundesmitteln gebührt, bedarf abweichend vom Abs. 1 der Zustimmung des Bundesministers für Finanzen.
 
@@ -1296,11 +1317,11 @@ Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 141 Abs. 2 Z 2 und Ab
 (2) Abs. 1 gilt auch für Beamte von Dienststellen gemäß § 254 Abs. 16 BDG, auf die § 31 Abs. 4 anzuwenden ist, sowie diesen Dienststellen dienstzugeteilte Beamte.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR40206490","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 36b","id":"NOR40230226","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Ergänzungszulage für bestimmte vorübergehende Verwendungen**
 § 36b. (1) Der Beamtin oder dem Beamten gebührt eine ruhegenussfähige Ergänzungszulage, wenn sie oder er für einen sechs Monate überschreitenden Zeitraum mit einer Tätigkeit auf einem Arbeitsplatz betraut ist, ohne damit dauernd oder gemäß § 141 Abs. 1, 1a oder Abs. 2 Z 1 oder § 141a Abs. 9 BDG 1979 betraut zu sein, und ihr oder ihm für den Fall einer dauernden Betrauung oder einer Betrauung gemäß § 141 Abs. 1 oder 1a BDG 1979 mit dieser Verwendung ein Monatsbezug gebühren würde, der den Monatsbezug der Beamtin oder des Beamten übersteigt.
-(1a) Voraussetzung für eine Ergänzungszulage nach Abs. 1 ist, dass der Inhalt des Arbeitsplatzes, mit dem der Beamte gemäß Abs. 1 betraut ist, gleich geblieben ist. Ist die Identität dieses Arbeitsplatzes auf Grund von inhaltlichen Änderungen nicht mehr gegeben oder ist der Beamte mit einem neu eingerichteten Arbeitsplatz gemäß Abs. 1 betraut, gebührt eine Ergänzungszulage nach Abs. 1 nur unter der Bedingung, dass der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport ein Bewertungsverfahren nach den Kriterien des § 137 BDG 1979 durchgeführt hat. Dies gilt insbesondere für Projektarbeitsplätze, die zusätzlich folgende Kriterien erfüllen müssen:
+(1a) Voraussetzung für eine Ergänzungszulage nach Abs. 1 ist, dass der Inhalt des Arbeitsplatzes, mit dem der Beamte gemäß Abs. 1 betraut ist, gleich geblieben ist. Ist die Identität dieses Arbeitsplatzes auf Grund von inhaltlichen Änderungen nicht mehr gegeben oder ist der Beamte mit einem neu eingerichteten Arbeitsplatz gemäß Abs. 1 betraut, gebührt eine Ergänzungszulage nach Abs. 1 nur unter der Bedingung, dass der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport ein Bewertungsverfahren nach den Kriterien des § 137 BDG 1979 durchgeführt hat. Dies gilt insbesondere für Projektarbeitsplätze, die zusätzlich folgende Kriterien erfüllen müssen:
 - 1. die Projektdauer beträgt mindestens sechs Monate und maximal zwei Jahre; in begründeten Ausnahmefällen ist das Überschreiten der Höchstdauer um bis zu sechs Monate möglich, und
 - 2. mit den Qualitäten des Personalplans kann das Auslangen gefunden werden.
 (2) Die Ergänzungszulage gebührt,
@@ -2255,7 +2276,7 @@ als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichar
 (2) Der mit Leitungsaufgaben teilbetrauten Lehrperson (§ 213a Abs. 1 oder 2 BDG 1979) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 57 und dem Ausmaß der Teilbetrauung zu bemessen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40222649","since":"2020-01-01","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 61","id":"NOR40230538","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 61. (1) Überschreitet der Lehrer durch
@@ -2323,7 +2344,7 @@ Wird die Nachtdienststunde an einer im § 10 Abs. 5 BLVG angeführten Lehranstal
 - 2. im Fall des Ausscheidens aus dem Dienststand oder Dienstverhältnis oder
 - 3. im Fall der Überstellung in eine andere Besoldungsgruppe
 gemäß Abs. 2 unter Zugrundelegung der besoldungsrechtlichen Stellung im Zeitpunkt der Antragstellung, des Ausscheidens oder der Überstellung zu vergüten.
-(19) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport der Bundesregierung jährlich, erstmals im Jahr 2010, einen schriftlichen Bericht über die Inanspruchnahme des Zeitkontomodells und über die aufgrund von Freistellungen erforderlichen Neuaufnahmen vorzulegen.
+(19) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport der Bundesregierung jährlich, erstmals im Jahr 2010, einen schriftlichen Bericht über die Inanspruchnahme des Zeitkontomodells und über die aufgrund von Freistellungen erforderlichen Neuaufnahmen vorzulegen.
 
 ## § 61a
 <!-- {"label":"§ 61a","id":"NOR40220185","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
@@ -2338,7 +2359,7 @@ gemäß Abs. 2 unter Zugrundelegung der besoldungsrechtlichen Stellung im Zeitpu
 (5) Bei Schularten mit einem gemäß Schulzeitgesetz abweichendem Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 61b
-<!-- {"label":"§ 61b","id":"NOR40220186","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 61b","id":"NOR40230250","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Vergütung für Kustodiate und Nebenleistungen**
 § 61b. (1) Einer Lehrperson, der von der Schulleitung im Rahmen der der Schule zugewiesenen Ressourcen die Verwaltung eines Kustodiates oder die Erbringung einer Nebenleistung übertragen wird, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
@@ -2349,7 +2370,7 @@ gemäß Abs. 2 unter Zugrundelegung der besoldungsrechtlichen Stellung im Zeitpu
   - a) in der Höhe von 83,9, € für Lehrpersonen der Verwendungsgruppen L 1 und L PA,
   - b) in der Höhe von 71,2 € für Lehrpersonen der übrigen Verwendungsgruppen.
 (Anm.: Abs. 2 aufgehoben durch Art. 31 Z 120, BGBl. I Nr. 138/2017)
-(3) Der zuständige Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen, inwieweit für die nachstehend angeführten Nebenleistungen, die durch Abs. 1 nicht erfasst sind und vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden, monatliche Vergütungen im Sinne des Abs. 1 vorgesehen werden:
+(3) Der zuständige Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen, inwieweit für die nachstehend angeführten Nebenleistungen, die durch Abs. 1 nicht erfasst sind und vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden, monatliche Vergütungen im Sinne des Abs. 1 vorgesehen werden:
 - 1. Nebenleistungen, die in keinem inhaltlichen Zusammenhang mit den nach dem Bundeslehrer-Lehrverpflichtungsgesetz durch Einrechnungen in die Lehrverpflichtung abzugeltenden Nebenleistungen stehen,
 - 2. Nebenleistungen, die in der Verwaltung einer Schüler-, Lehrer- oder Fachbücherei bestehen,
 - 3. sonstige Nebenleistungen, die in einem Ausmaß bemessen sind, das höchstens einer Einrechnung von zwei Wochenstunden der Lehrverpflichtungsgruppe II in die Lehrverpflichtung entspricht, und die Nebenleistungen, die im § 3 Abs. 1 Z 2 und 3 und im § 4 der Verordnung über die Einrechnung von Nebenleistungen in die Lehrverpflichtung der Bundeslehrer, BGBl. Nr. 346/1973, in der am 1. Oktober 2000 geltenden Fassung geregelt sind.
@@ -2790,7 +2811,7 @@ ruhegenussfähig ist. Zeiten, in denen der Beamte des Exekutivdienstes Anspruch 
 so sind 86,35% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage nach Abs. 2 zugrunde zu legen.
 
 ## § 77a
-<!-- {"label":"§ 77a","id":"NOR40206506","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 77a","id":"NOR40230266","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Ergänzungszulage für bestimmte vorübergehende Verwendungen**
 § 77a. (1) Dem Beamten des Exekutivdienstes gebührt eine ruhegenussfähige Ergänzungszulage, wenn
@@ -2798,7 +2819,7 @@ so sind 86,35% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage na
   - a) gemäß § 145b Abs. 8 BDG 1979 in Verbindung mit § 145b Abs. 9 erster Satz BDG 1979 mit einer in diesen Bestimmungen angeführten Funktion betraut ist oder
   - b) für einen sechs Monate überschreitenden Zeitraum mit einer Tätigkeit auf einem Arbeitsplatz betraut ist, ohne damit dauernd oder gemäß § 145d Abs. 1 oder § 145b Abs. 8 BDG 1979 betraut zu sein, und
 - 2. ihm für den Fall einer dauernden Betrauung oder einer Betrauung gemäß § 145d Abs. 1 BDG 1979 mit dieser Verwendung ein Monatsbezug gebühren würde, der den Monatsbezug des Beamten übersteigt.
-(1a) Voraussetzung für eine Ergänzungszulage nach Abs. 1 ist, dass der Inhalt des Arbeitsplatzes, mit dem der Beamte gemäß Abs. 1 betraut ist, gleich geblieben ist. Ist die Identität dieses Arbeitsplatzes auf Grund von inhaltlichen Änderungen nicht mehr gegeben oder ist der Beamte mit einem neu eingerichteten Arbeitsplatz gemäß Abs. 1 betraut, gebührt eine Ergänzungszulage nach Abs. 1 nur unter der Bedingung, dass der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport ein Bewertungsverfahren nach den Kriterien des § 143 BDG 1979 durchgeführt hat. Dies gilt insbesondere für Projektarbeitsplätze, die zusätzlich folgende Kriterien erfüllen müssen:
+(1a) Voraussetzung für eine Ergänzungszulage nach Abs. 1 ist, dass der Inhalt des Arbeitsplatzes, mit dem der Beamte gemäß Abs. 1 betraut ist, gleich geblieben ist. Ist die Identität dieses Arbeitsplatzes auf Grund von inhaltlichen Änderungen nicht mehr gegeben oder ist der Beamte mit einem neu eingerichteten Arbeitsplatz gemäß Abs. 1 betraut, gebührt eine Ergänzungszulage nach Abs. 1 nur unter der Bedingung, dass der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport ein Bewertungsverfahren nach den Kriterien des § 143 BDG 1979 durchgeführt hat. Dies gilt insbesondere für Projektarbeitsplätze, die zusätzlich folgende Kriterien erfüllen müssen:
 - 1. die Projektdauer beträgt mindestens sechs Monate und maximal zwei Jahre; in begründeten Ausnahmefällen ist das Überschreiten der Höchstdauer um bis zu sechs Monate möglich, und
 - 2. mit den Qualitäten des Personalplans kann das Auslangen gefunden werden.
 (2) Die Ergänzungszulage gebührt,
@@ -2892,7 +2913,7 @@ eine ruhegenußfähige Wachdienstzulage.
 (4) Von der Wachdienstzulage und dem der Wachdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40206507","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 82","id":"NOR40230268","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Vergütung für besondere Gefährdung**
 § 82. (1) Dem exekutivdienstfähigen Beamten des Exekutivdienstes gebührt für die mit seiner dienstplanmäßigen Tätigkeit verbundene besondere Gefährdung an Stelle der im § 19b vorgesehenen Nebengebühr eine monatliche Vergütung von 7,30% des Referenzbetrages gemäß § 3 Abs. 4, soweit nicht für seine Verwendung gemäß Abs. 3 ein höheres Ausmaß festgesetzt ist.
@@ -2900,7 +2921,7 @@ eine ruhegenußfähige Wachdienstzulage.
 (3) Der zuständige Bundesminister hat durch Verordnung
 - 1. jene Verwendungen zu bestimmen, mit deren Ausübung ein höherer Grad an Gefährdung verbunden ist, und hiefür unter Berücksichtigung des zeitlichen Ausmaßes dieser Gefährdung an Stelle des in Abs. 1 genannten Betrages einen entsprechend höheren Vergütungsbetrag festzusetzen und
 - 2. den nach Abs. 2 der Bemessung zugrunde zu legenden Zeitanteil einer außerhalb des Dienstplanes erbrachten Dienstleistung zu bestimmen.
-Die Verordnung bedarf der Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport.
+Die Verordnung bedarf der Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport.
 (4) Abweichend vom Abs. 2 beträgt die Erhöhung der Vergütung für die Beamten der Bundespolizei für jede zu berücksichtigende Stunde, die durch Freizeit ausgeglichen wird, 0,1% des Referenzbetrages gemäß § 3 Abs. 4 abzüglich 1/173,2 der sich aus Abs. 1 oder Abs. 3 Z 1 ergebenden Vergütung.
 (5) Ergeben sich bei Berechnung der nach den Abs. 2 und 4 der Bemessung zugrunde zu legenden Stunden Bruchteile von Stunden, so gebührt der verhältnismäßige Teil der Vergütung.
 (6) Auf die nach Abs. 1 und Abs. 3 Z 1 gebührende Vergütung sind anzuwenden:
@@ -3273,7 +3294,7 @@ Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 152b Abs. 2 Z 2 und A
 (11) Mit Überleitung von Militärpersonen der Verwendungsgruppen M BUO 2 und M ZUO 2 in die Verwendungsgruppen M BUO und M ZUO erlischt der Anspruch auf Ergänzungszulage gemäß Abs. 1.
 
 ## § 94a
-<!-- {"label":"§ 94a","id":"NOR40206509","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 94a","id":"NOR40230276","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Ergänzungszulage für bestimmte vorübergehende Verwendungen**
 § 94a. (1) Der Militärperson gebührt eine ruhegenussfähige Ergänzungszulage, wenn
@@ -3281,7 +3302,7 @@ Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 152b Abs. 2 Z 2 und A
   - a) gemäß § 152b Abs. 2 BDG 1979 oder gemäß § 152c Abs. 11 in Verbindung mit § 152c Abs. 12 erster Satz BDG 1979 mit einer in diesen Bestimmungen angeführten Funktion betraut ist oder
   - b) für einen sechs Monate überschreitenden Zeitraum mit einer Tätigkeit auf einem Arbeitsplatz betraut ist, ohne damit dauernd oder gemäß § 152b Abs. 1 oder 2 oder § 152c Abs. 11 BDG 1979 betraut zu sein, und
 - 2. ihr für den Fall einer dauernden Betrauung oder einer Betrauung gemäß § 152b Abs. 1 BDG 1979 mit dieser Verwendung ein Monatsbezug gebühren würde, der den Monatsbezug der Militärperson übersteigt.
-(1a) Voraussetzung für eine Ergänzungszulage nach Abs. 1 ist, dass der Inhalt des Arbeitsplatzes, mit dem der Beamte gemäß Abs. 1 betraut ist, gleich geblieben ist. Ist die Identität dieses Arbeitsplatzes auf Grund von inhaltlichen Änderungen nicht mehr gegeben oder ist der Beamte mit einem neu eingerichteten Arbeitsplatz gemäß Abs. 1 betraut, gebührt eine Ergänzungszulage nach Abs. 1 nur unter der Bedingung, dass der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport ein Bewertungsverfahren nach den Kriterien des § 147 BDG 1979 durchgeführt hat. Dies gilt insbesondere für Projektarbeitsplätze, die zusätzlich folgende Kriterien erfüllen müssen:
+(1a) Voraussetzung für eine Ergänzungszulage nach Abs. 1 ist, dass der Inhalt des Arbeitsplatzes, mit dem der Beamte gemäß Abs. 1 betraut ist, gleich geblieben ist. Ist die Identität dieses Arbeitsplatzes auf Grund von inhaltlichen Änderungen nicht mehr gegeben oder ist der Beamte mit einem neu eingerichteten Arbeitsplatz gemäß Abs. 1 betraut, gebührt eine Ergänzungszulage nach Abs. 1 nur unter der Bedingung, dass der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport ein Bewertungsverfahren nach den Kriterien des § 147 BDG 1979 durchgeführt hat. Dies gilt insbesondere für Projektarbeitsplätze, die zusätzlich folgende Kriterien erfüllen müssen:
 - 1. die Projektdauer beträgt mindestens sechs Monate und maximal zwei Jahre; in begründeten Ausnahmefällen ist das Überschreiten der Höchstdauer um bis zu sechs Monate möglich, und
 - 2. mit den Qualitäten des Personalplans kann das Auslangen gefunden werden.
 (2) Die Ergänzungszulage gebührt,
@@ -3966,15 +3987,15 @@ vorgesehene Wertsicherung.
 (8) Ist dem Beamten zur Reinigung und Pflege seiner Dienstwohnung im Ausland oder für die Ausübung seiner Funktion die Aufnahme von Hausangestellten aufgetragen worden, so gebührt ihm der Ersatz der hiefür notwendigen Kosten unter Aufrechnung eines vom Beamten zu tragenden Eigenanteiles. Dieser Eigenanteil ist mit 40% des Entgeltes für einen Hausangestellten in Österreich und unter Anwendung des § 21b zu bemessen.
 
 ## § 112f
-<!-- {"label":"§ 112f","id":"NOR40206511","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 112f","id":"NOR40230284","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 112f. (1) Wurde die tatsächliche Benützung der Naturalwohnung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen vor dem 1. Juli 1998 Beamten des Ruhestandes oder Hinterbliebenen des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, gestattet, so ist die Grundvergütung nach § 24a Abs. 4 mit Wirksamkeit vom 1. Juli 1998 neu zu bemessen.
-(2) Übersteigt bei einer Neubemessung nach Abs. 1 die Höhe der Grundvergütung 25 vH des Haushaltseinkommens des Naturalwohnungsbenützers und der mit ihm im gemeinsamen Haushalt lebenden Personen, so kann mit Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport die Grundvergütung mit einem niedrigeren Hundertsatz bemessen werden.
+(2) Übersteigt bei einer Neubemessung nach Abs. 1 die Höhe der Grundvergütung 25 vH des Haushaltseinkommens des Naturalwohnungsbenützers und der mit ihm im gemeinsamen Haushalt lebenden Personen, so kann mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport die Grundvergütung mit einem niedrigeren Hundertsatz bemessen werden.
 
 ## § 112h
-<!-- {"label":"§ 112h","id":"NOR40206512","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 112h","id":"NOR40230285","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
-§ 112h. Für die Zeit vom 1. Juli 1998 bis 31. März 2005 ist § 24a auf Beamte des Ruhestandes oder Hinterbliebene des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, mit folgender Abweichung anzuwenden: Übersteigt die Grundvergütung für eine Naturalwohnung, deren tatsächliche Benützung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen Beamten des Ruhestandes oder Hinterbliebenen des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, ab dem 1. Juli 1998, aber noch vor dem 1. April 2005, gestattet worden ist, 25 vH des Haushaltseinkommens des Naturalwohnungsbenützers und der mit ihm im gemeinsamen Haushalt lebenden Personen, kann mit Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport die Grundvergütung bis längstens 31. März 2005 mit einem niedrigeren Hundertsatz bemessen werden.
+§ 112h. Für die Zeit vom 1. Juli 1998 bis 31. März 2005 ist § 24a auf Beamte des Ruhestandes oder Hinterbliebene des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, mit folgender Abweichung anzuwenden: Übersteigt die Grundvergütung für eine Naturalwohnung, deren tatsächliche Benützung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen Beamten des Ruhestandes oder Hinterbliebenen des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, ab dem 1. Juli 1998, aber noch vor dem 1. April 2005, gestattet worden ist, 25 vH des Haushaltseinkommens des Naturalwohnungsbenützers und der mit ihm im gemeinsamen Haushalt lebenden Personen, kann mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport die Grundvergütung bis längstens 31. März 2005 mit einem niedrigeren Hundertsatz bemessen werden.
 
 ## § 112i
 <!-- {"label":"§ 112i","id":"NOR40034642","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
@@ -3991,10 +4012,10 @@ vorgesehene Wertsicherung.
 (3) An Stelle oder neben der im Abs. 2 angeführten Leistungsprämie können auch Belohnungen in Form von nichtmonetären, aber geldwerten Leistungen gewährt werden. Solche Leistungen können insbesondere darin bestehen, dem Beamten eine von ihm angestrebte, nicht im Rahmen des allgemeinen Fortbildungsplanes vorgesehene berufliche Fortbildung zu ermöglichen, oder Freizeit einzuräumen. Der Gegenwert solcher Belohnungen ist auf die im Abs. 2 angeführte Untergrenze anzurechnen.
 
 ## § 113b
-<!-- {"label":"§ 113b","id":"NOR40206513","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 113b","id":"NOR40230286","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Nebengebühren**
-§ 113b. (1) Die Verordnung der Bundesministerin oder des Bundesministers für Verfassung, Reformen, Deregulierung und Justiz über die Pauschalierung der Überstunden- und der Sonn- und Feiertagsvergütung für die in der Bewährungshilfe tätigen Bediensteten der Dienstzweige „Höherer Dienst in Justizanstalten und in der Bewährungshilfe“ und „Gehobener sozialer Betreuungsdienst“, BGBl. Nr. 49/1976, gilt als Bundesgesetz weiter, bis eine auf Grund des § 15 Abs. 2 erlassene, ihren Gegenstand regelnde Pauschalierungsverordnung in Kraft tritt.
+§ 113b. (1) Die Verordnung der Bundesministerin oder des Bundesministers für Justiz über die Pauschalierung der Überstunden- und der Sonn- und Feiertagsvergütung für die in der Bewährungshilfe tätigen Bediensteten der Dienstzweige „Höherer Dienst in Justizanstalten und in der Bewährungshilfe“ und „Gehobener sozialer Betreuungsdienst“, BGBl. Nr. 49/1976, gilt als Bundesgesetz weiter, bis eine auf Grund des § 15 Abs. 2 erlassene, ihren Gegenstand regelnde Pauschalierungsverordnung in Kraft tritt.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 119/2002)
 (3) § 2 der gemäß Abs. 1 auf Gesetzesstufe gehobenen Verordnung lautet für die Zeit ab dem 1. Jänner 1997:
 „§ 2. Die pauschalierten Überstunden- und Sonn- und Feiertagsvergütungen werden in Hundertsätzen des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung für die nachgenannten Gruppen wie folgt festgesetzt:
@@ -4021,10 +4042,10 @@ vorgesehene Wertsicherung.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 119/2002)
 
 ## § 113c
-<!-- {"label":"§ 113c","id":"NOR40206514","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 113c","id":"NOR40230287","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 113c. (1) Einer Beamtin oder einem Beamten des Allgemeinen Verwaltungsdienstes, die oder der am 31. März 2017 auf einem Arbeitsplatz mit ADV-Aufgaben (Leiterin oder Leiter einer IT/ADV-Anlage, Cheforganisatorin oder Cheforganisator, Organisatorin oder Organisator, Organisationsassistentin oder Organisationsassistent, Datenerfasserin oder Datenerfasser) verwendet wurde und dafür eine Erschwerniszulage erhielt, gebührt für die Dauer der weiteren Verwendung auf einem dieser Arbeitsplätze ab 1. April 2017 für die mit der dienstlichen Tätigkeit auf diesem Arbeitsplatz verbundenen Anforderungen und Belastungen anstelle der in § 19a vorgesehenen Nebengebühr eine monatliche Vergütung.
-(2) Bei der Bemessung der Vergütung ist auf die Anforderungen und Belastungen angemessen Rücksicht zu nehmen. Die Bemessung der Vergütung bedarf der Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport.
+(2) Bei der Bemessung der Vergütung ist auf die Anforderungen und Belastungen angemessen Rücksicht zu nehmen. Die Bemessung der Vergütung bedarf der Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport.
 (3) Auf die Vergütung nach Abs. 1 sind anzuwenden:
 - 1. § 15 Abs. 1 letzter Satz,
 - 2. § 15 Abs. 4 und 5,
@@ -5745,10 +5766,10 @@ mit 1. Jänner 2020 um 2,25 v.H., mindestens jedoch um 50,0 € und werden sodan
 (2) Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 169c Abs. 7 oder 9 sind bei Beamtinnen und Beamten des Post- und Fernmeldewesens gemeinsam mit der Gehaltsanpassung vom jeweils zuständigen Vorsitzenden des Vorstands nach § 17a Abs. 3 Z 2 PTSG anzupassen.
 
 ## § 171a
-<!-- {"label":"§ 171a","id":"NOR40206520","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 171a","id":"NOR40230316","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Ausgleichstaxe nach dem Behinderteneinstellungsgesetz**
-§ 171a. Die dem Dienstgeber Republik Österreich zentral zu verrechnende Ausgleichstaxe nach § 9 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ist von der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport nach dem Verursacherprinzip je Kalenderjahr im Nachhinein den einzelnen Bundesministerien weiterzuverrechnen.
+§ 171a. Die dem Dienstgeber Republik Österreich zentral zu verrechnende Ausgleichstaxe nach § 9 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ist von der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport nach dem Verursacherprinzip je Kalenderjahr im Nachhinein den einzelnen Bundesministerien weiterzuverrechnen.
 
 ## § 172
 <!-- {"label":"§ 172","id":"NOR12117449","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -5769,10 +5790,10 @@ mit 1. Jänner 2020 um 2,25 v.H., mindestens jedoch um 50,0 € und werden sodan
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 174a
-<!-- {"label":"§ 174a","id":"NOR40220248","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 174a","id":"NOR40230317","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Mitwirkungsbefugnisse**
-§ 174a. Soweit dieses Bundesgesetz Mitwirkungsbefugnisse der Bundesregierung oder der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport bei Rechtsakten anderer Behörden vorsieht, beziehen sich diese nicht auf Rechtsakte der Bundespräsidentin oder des Bundespräsidenten, der Präsidentin oder des Präsidenten des Nationalrates, der Präsidentin oder des Präsidenten des Verfassungsgerichtshofes, der Präsidentin oder des Präsidenten des Verwaltungsgerichtshofes, der Präsidentin oder des Präsidenten des Rechnungshofes und der oder des Vorsitzenden der Volksanwaltschaft.
+§ 174a. Soweit dieses Bundesgesetz Mitwirkungsbefugnisse der Bundesregierung oder der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport bei Rechtsakten anderer Behörden vorsieht, beziehen sich diese nicht auf Rechtsakte der Bundespräsidentin oder des Bundespräsidenten, der Präsidentin oder des Präsidenten des Nationalrates, der Präsidentin oder des Präsidenten des Verfassungsgerichtshofes, der Präsidentin oder des Präsidenten des Verwaltungsgerichtshofes, der Präsidentin oder des Präsidenten des Rechnungshofes und der oder des Vorsitzenden der Volksanwaltschaft.
 
 ## § 175
 <!-- {"label":"§ 175","id":"NOR40220241","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
