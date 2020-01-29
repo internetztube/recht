@@ -27,13 +27,13 @@ zu vollziehen.
 (2) Entscheidungen gemäß Abs. 1 obliegen den zuständigen Verwaltungskörpern der Versicherungsanstalt. Sie können sich dabei im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung vom Büro der Versicherungsanstalt vertreten lassen. Zum Nachweis einer solchen Vertretungsbefugnis genügt eine Bescheinigung des Bundesministeriums für Finanzen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40205766","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40229537","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Weisungs- und Informationsrechte**
 § 2. (1) Im Vollzug der Angelegenheiten im übertragenen Wirkungsbereich unterliegt die Versicherungsanstalt, unbeschadet ihrer Rechte als Selbstverwaltungskörper, den Weisungen des Bundesministers für Finanzen.
 (2) Dem Bundesminister für Finanzen sind von der Versicherungsanstalt alle zur Erfüllung seiner Aufgaben erforderlichen Auskünfte zu erteilen und alle entsprechenden Unterlagen zu übermitteln.
 (3) Der Bundesminister für Finanzen kann in Angelegenheiten nach § 1 Abs. 1, wenn die Versicherungsanstalt trotz zweimaliger schriftlicher Aufforderung eine Weisung nicht befolgt oder eine Auskunft nicht erteilt, die Besorgung dieser Angelegenheit einem von ihm bestellten vorläufigen Verwalter übertragen.
-(4) Die Versicherungsanstalt ist verpflichtet, der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport und dem Bundesminister für Finanzen diejenigen mit dem Pensionsverhältnis der Beamten, für die sie Pensionsbehörde ist, in unmittelbarem Zusammenhang stehenden Daten anonymisiert und zusammengefasst zur Verfügung zu stellen, die Voraussetzung der Wahrnehmung der ihnen übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten und der finanziellen Angelegenheiten öffentlich Bediensteter bilden. Die auszuwertenden Daten und die Art der Übermittlung sind von der Bundesministerin oder vom Bundesminister für öffentlichen Dienst und Sport im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzulegen.
+(4) Die Versicherungsanstalt ist verpflichtet, der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport und dem Bundesminister für Finanzen diejenigen mit dem Pensionsverhältnis der Beamten, für die sie Pensionsbehörde ist, in unmittelbarem Zusammenhang stehenden Daten anonymisiert und zusammengefasst zur Verfügung zu stellen, die Voraussetzung der Wahrnehmung der ihnen übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten und der finanziellen Angelegenheiten öffentlich Bediensteter bilden. Die auszuwertenden Daten und die Art der Übermittlung sind von der Bundesministerin oder vom Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzulegen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40149223","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
@@ -168,9 +168,9 @@ im Jahr 2011 in Höhe von 14 082 900 Euro.
 (7) § 2 Abs. 4 und § 16 Z 1 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten mit 8. Jänner 2018 in Kraft.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40205768","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40229540","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Vollziehung**
 § 16. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich des § 2 Abs. 4 die Bundesministerin oder der Bundesminister für öffentlichen Dienst und Sport im Einvernehmen mit dem Bundesminister für Finanzen,
+- 1. hinsichtlich des § 2 Abs. 4 die Bundesministerin oder der Bundesminister für Kunst, Kultur öffentlichen Dienst und Sport im Einvernehmen mit dem Bundesminister für Finanzen,
 - 2. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
