@@ -763,10 +763,10 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 - 2. § 18n Abs. 2 Z 2 mit 1. Februar 2016.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40205725","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 23","id":"NOR40229509","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Vollziehung.**
-§ 23. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für öffentlichen Dienst und Sport betraut, soweit jedoch in diesem Bundesgesetz die Mitwirkung des Bundesministers für Finanzen vorgesehen ist, im Einvernehmen mit diesem.
+§ 23. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport betraut, soweit jedoch in diesem Bundesgesetz die Mitwirkung des Bundesministers für Finanzen vorgesehen ist, im Einvernehmen mit diesem.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161130","since":"1977-01-01"} -->
