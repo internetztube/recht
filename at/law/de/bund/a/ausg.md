@@ -137,7 +137,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 - 1. für Ausschreibungen gemäß den §§ 2 und 3 Begutachtungskommissionen im Einzelfall und
 - 2. für Ausschreibungen gemäß § 4 ständige Begutachtungskommissionen,
 einzurichten.
-(1a) Für Ausschreibungen gemäß § 2 Abs. 1 Z 3 ist im Bereich des Bundesministeriums für Europa, Integration und Äußeres die gemäß Abs. 1 Z 2 eingerichtete ständige Begutachtungskommission zuständig.
+(1a) Für Ausschreibungen gemäß § 2 Abs. 1 Z 3 ist im Bereich des Bundesministeriums für europäische und internationale Angelegenheiten die gemäß Abs. 1 Z 2 eingerichtete ständige Begutachtungskommission zuständig.
 (1b) Für Ausschreibungen gemäß § 18 Abs. 3 und § 19 Abs. 2 des Bildungsdirektionen-Einrichtungsgesetzes – BD-EG, BGBl. I Nr. 138/2017, ist eine Begutachtungskommission im Einzelfall einzurichten.
 (2) Die Begutachtungskommissionen haben aus vier Mitgliedern zu bestehen. Die Leiterin/der Leiter der zuständigen Zentralstelle hat ein weibliches und ein männliches Mitglied zu bestellen. Die Gewerkschaft Öffentlicher Dienst und der zuständige Zentralausschuss haben je ein Mitglied zu entsenden.
 (2a) Wird eine Funktion oder eine Arbeitsplatz in einer Dienststelle mit mehreren Dienststellenausschüssen ausgeschrieben und ist die Bewerbung von Personen unterschiedlicher Besoldungsgruppen zulässig, so ist von mehreren zuständigen Zentralausschüssen jener Zentralausschuss zur Entsendung eines Mitgliedes nach Abs. 2 berufen, zu dessen Vertretungsbereich der Dienststellenausschuss gehört, der am Tag der Ausschreibung der letzten Wahl die größte Zahl der wahlberechtigten Bediensteten aufgewiesen hat.
