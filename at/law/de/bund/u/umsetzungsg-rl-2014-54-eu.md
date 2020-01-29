@@ -29,10 +29,10 @@ language_status: "official"
 § 2. Bedienstete des Bundes, die von ihrem Recht auf Freizügigkeit im Sinne des Art. 45 AEUV und Art. 1 bis 10 der Verordnung (EU) Nr. 492/2011 über die Freizügigkeit der Arbeitnehmer innerhalb der Union, ABl. L 141 vom 27.05.2011 S. 1, in der Fassung der Verordnung (EU) Nr. 2016/589 ABl. Nr. L 107 vom 22.04.2016 S. 1, Gebrauch machen, dürfen als Reaktion auf eine Beschwerde wegen einer Verletzung der durch die Freizügigkeit gemäß Art. 45 AEUV, Art. 1 bis 10 Verordnung (EU) 492/2011 und Art. 1 Richtlinie 2014/54/EU gewährten Rechte oder wegen der Einleitung eines Verfahrens zur Durchsetzung dieser Rechte nicht gekündigt, entlassen oder auf andere Weise benachteiligt werden. Dieses Benachteiligungsverbot gilt ebenso für Personen, die ein Dienstverhältnis zum Bund anstreben, soweit sie von ihrem Recht auf Freizügigkeit im Sinne des Art. 45 AEUV und Art. 1 bis 10 der Verordnung (EU) Nr. 492/2011 Gebrauch machen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40205884","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40229872","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Stelle zur Förderung der Gleichbehandlung und zur Unterstützung Bediensteter gemäß § 2 sowie ihrer Familienangehöriger**
-§ 3. Für die in § 2 genannten Bediensteten und Personen wird als Stelle zur Förderung der Gleichbehandlung und zur Unterstützung im Sinne des Art. 4 der Richtlinie 2014/54/EU das Bundesministerium für öffentlichen Dienst und Sport benannt.
+§ 3. Für die in § 2 genannten Bediensteten und Personen wird als Stelle zur Förderung der Gleichbehandlung und zur Unterstützung im Sinne des Art. 4 der Richtlinie 2014/54/EU das Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport benannt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40205885","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
