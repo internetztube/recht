@@ -33,7 +33,7 @@ erwächst.
 (5) Auszahlungsbeträge oder ihre einzelnen Bestandteile sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40211748","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40229439","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 2. (1) Eine Dienstreise im Sinne dieser Verordnung liegt vor, wenn sich ein Beamter zur Ausführung eines ihm erteilten Dienstauftrages oder auf Grund einer Dienstinstruktion an einen außerhalb des Dienstortes (außerhalb des Ortes der Dienstzuteilung) gelegenen Ort begibt und die Wegstrecke von der Dienststelle zu diesem Ort mehr als 2 Kilometer beträgt. Als Dienstreise gilt auch
 - a) die Reise zur Ablegung dienstrechtlich vorgesehener Fachprüfungen,
@@ -42,7 +42,7 @@ erwächst.
 (2) Eine Dienstverrichtung im Dienstort im Sinne dieser Verordnung liegt vor, wenn sich ein Beamter zur Ausführung eines ihm erteilten Dienstauftrages oder auf Grund seiner Dienstinstruktion im Dienstort zu einer Dienstverrichtungsstelle begibt und die Wegstrecke von der Dienststelle zur Dienstverrichtungsstelle mehr als 2 Kilometer beträgt.
 (3) Eine Dienstzuteilung im Sinne dieser Verordnung liegt vor, wenn ein Beamter an einem anderen Ort als dem Dienstort einer Dienststelle zur vorübergehenden Dienstleistung zugewiesen wird und für die Dauer dieser Verwendung entweder der Dienstaufsicht des Leiters dieser Dienststelle unterliegt oder mit der Leitung der zugewiesenen Dienststelle betraut wird.
 (4) Eine Versetzung im Sinne dieser Verordnung liegt vor, wenn der Beamte in einem neuen Dienstort einer Dienststelle zur dauernden Dienstleistung zugewiesen wird. Als Versetzung gilt auch der mit der Aufnahme eines Vertragsbediensteten des Bundes in das öffentlich-rechtliche Dienstverhältnis verbundene Wechsel des Dienstortes.
-(5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann die Bundesministerin oder der Bundesminister für öffentlichen Dienst und Sport festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
+(5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann die Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 (6) Haushaltsmitglieder im Sinne dieses Bundesgesetzes sind
 - 1. der Ehegatte der Beamtin oder die Ehegattin des Beamten,
 - 2. Kinder, Wahl-, Pflege- und Stiefkinder der Beamtin oder des Beamten, für die ein Kinderzuschuss nach § 4 GehG bezogen wird,
@@ -220,7 +220,7 @@ In den Fällen der Z 1 und 2 tritt an die Stelle der Nächtigungsgebühr die Rei
 § 19. Bei Dienstreisen eines Beamten in seinen Wohnort oder eines dienstzugeteilten Beamten in seinen Dienstort oder Wohnort gelten für die Zeit des Aufenthaltes im Dienst(Wohn)ort die Bestimmungen über Dienstverrichtungen im Dienstort; hiebei gilt für Dienstverrichtungen im Wohnort die Wohnung als Dienststelle. Für Reisebewegungen zwischen dem Dienst(zuteilungs)ort und dem Wohnort besteht kein Anspruch auf Reisekostenvergütung. Allfällige Mehraufwendungen für Fahrtkosten gegenüber dem Aufwand für die tägliche Fahrt zum und vom Dienst(zuteilungs)ort sind gegen Nachweis zu ersetzen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40205875","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40229440","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **ABSCHNITT III**
 **Dienstverrichtungen im Dienstort**
@@ -229,14 +229,14 @@ In den Fällen der Z 1 und 2 tritt an die Stelle der Nächtigungsgebühr die Rei
 - 2. die Tagesgebühr nach Tarif II, wenn der ununterbrochene Aufenthalt außerhalb der Dienststelle die Dauer von zwölf Stunden übersteigt; übersteigt die Dauer des ununterbrochenen Aufenthaltes acht Stunden, so gebühren zwei Drittel dieser Tagesgebühr, übersteigt die Dauer des ununterbrochenen Aufenthaltes fünf Stunden, so gebührt ein Drittel dieser Tagesgebühr.
 (2) Die Teilnahme an Sitzungen und Beratungen begründet keinen Anspruch auf die Tagesgebühr.
 (3) Für Dienstverrichtungen, die im Dienstort außerhalb der Dienststelle vorgenommen werden und als regelmäßige und in der Natur des Dienstes gelegene Dienstverrichtungen anzusehen sind, besteht kein Anspruch auf eine Vergütung nach Abs. 1.
-(4) Beamten, auf die Abs. 3 anzuwenden ist, kann im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport eine besondere Vergütung zuerkannt werden.
+(4) Beamten, auf die Abs. 3 anzuwenden ist, kann im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport eine besondere Vergütung zuerkannt werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40205876","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40229441","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **ABSCHNITT IV**
 **Pauschalierung**
-§ 21. (1) Für Beamte, die in regelmäßiger Wiederkehr Dienstreisen oder Dienstverrichtungen im Dienstort auszuführen haben, kann der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport an Stelle der zukommenden Gebühren gegen jederzeitigen Widerruf eine Bauschvergütung festsetzen. Diese Bauschvergütung ist für einzelne Gebühren oder für ihre Gesamtheit mit der Maßgabe zu bemessen, daß sie in keinem Fall über das Ausmaß der nach dieser Verordnung zustehenden Gebühren hinausgeht.
+§ 21. (1) Für Beamte, die in regelmäßiger Wiederkehr Dienstreisen oder Dienstverrichtungen im Dienstort auszuführen haben, kann der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport an Stelle der zukommenden Gebühren gegen jederzeitigen Widerruf eine Bauschvergütung festsetzen. Diese Bauschvergütung ist für einzelne Gebühren oder für ihre Gesamtheit mit der Maßgabe zu bemessen, daß sie in keinem Fall über das Ausmaß der nach dieser Verordnung zustehenden Gebühren hinausgeht.
 (2) Werden Reisegebühren der Höhe oder der Anspruchsberechtigung nach geändert, so ist die Bauschvergütung mit gleicher Wirksamkeit verhältnismäßig abzuändern.
 (3) Neben der Bauschvergütung erhalten die Beamten die nach dieser Verordnung zustehenden Gebühren, wenn sie Dienstreisen oder Dienstverrichtungen im Dienstort ausführen, für die die Bauschvergütung nicht bestimmt ist.
 (4) Wird der Beamte bei Dienstreisen oder bei Dienstverrichtungen im Dienstort, für die er eine Bauschvergütung bezieht, wegen Verhinderung abgesehen von dem Falle des normalmäßigen Erholungsurlaubes vertreten, so wird die Bauschvergütung verhältnismäßig gekürzt.
@@ -312,12 +312,12 @@ anzuwenden.
 (4) Liegt die Teilnahme eines der in § 2 Abs. 6 Z 1 oder 3 angeführten Haushaltsmitglieder an einer Dienstreise nach § 25 Abs. 1 lit. a oder b im Dienstinteresse, gebührt der Beamtin oder dem Beamten die Reisekostenvergütung auch für diese mitreisende Person.
 
 ## § 25c
-<!-- {"label":"§ 25c","id":"NOR40205877","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 25c","id":"NOR40229442","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 25c. (1) Das Ausmaß der Reisezulage (§ 4 Z 2) ist unter Bedachtnahme auf die Gebührenstufe, in die die Beamtin oder der Beamte nach § 3 Abs. 1 in der bis zum 31. Dezember 2010 geltenden Fassung einzureihen gewesen wäre, sowie auf die durchschnittlichen Kosten für Verpflegung und Unterkunft im ausländischen Aufenthaltsort durch Verordnung der Bundesregierung festzusetzen.
 (2) Der zuständige Bundesminister hat die Nächtigungsgebühr im Einzelfall abweichend von den nach Abs. 1 bestimmten Ansätzen festzusetzen, wenn der Beamte mit Rücksicht auf die Verhältnisse des Landes, in das die Dienstreise führt oder das bei der Dienstreise durchfahren wird, oder wegen der Besonderheit des Dienstauftrages mit der nach Abs. 1 festgesetzten Nächtigungsgebühr nicht das Auslangen zu finden vermag.
 (3) Wird dem Beamten volle Verpflegung und Unterkunft unentgeltlich beigestellt, so gebühren die nach Abs. 1 festgesetzten Ansätze der Reisezulage nur zu einem Drittel. Wird nicht die volle Verpflegung beigestellt, so gebührt die Tagesgebühr im vollen Ausmaß.
-(4) Ist für ein Land keine Reisezulage festgesetzt, so hat der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport die Reisezulage unter Bedachtnahme auf Abs. 1 im Einzelfall festzusetzen.
+(4) Ist für ein Land keine Reisezulage festgesetzt, so hat der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport die Reisezulage unter Bedachtnahme auf Abs. 1 im Einzelfall festzusetzen.
 
 ## § 25d
 <!-- {"label":"§ 25d","id":"NOR40125141","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -548,9 +548,9 @@ an Stelle der Tagesgebühren nach dem I. Hauptstück eine monatliche Pauschalver
 (3) Die Pauschalvergütung nach Abs. 1 und Abs. 1a entfällt für Zeiten, für die ein Exekutivbeamter Gebühren nach den §§ 22 und 34 erhält. Werden die Gebühren nach den §§ 22 und 34 nur für einen Teil des Monates bezogen, gebührt für den restlichen Teil des Monates je Tag der verhältnismäßige Teil der Pauschalvergütung. Im Übrigen ist auf den Anspruch und das Ruhen dieser Pauschalvergütung § 15 Abs. 5 und § 15a Abs. 2 des Gehaltsgesetzes 1956 anzuwenden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40205878","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 40","id":"NOR40229443","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
-§ 40. Für Beamte des Wachkörpers Bundespolizei, die an Veranstaltungen zum Zwecke der eigenen Aus- und Fortbildung teilnehmen oder zur regelmäßig wiederkehrenden Erfüllung gesetzlicher Aufgaben herangezogen werden, kann, soweit nicht § 39 Anwendung findet, der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport aus Zweckmäßigkeitsgründen an Stelle der zukommenden Gebühren gegen jederzeitigen Widerruf eine Pauschalvergütung festlegen. Diese Pauschalvergütung ist für einzelne Gebühren oder für ihre Gesamtheit mit der Maßgabe zu bemessen, dass sie in keinem Fall über das Ausmaß der nach diesem Bundesgesetz zustehenden Gebühren hinausgeht. Werden Reisegebühren der Höhe oder der Anspruchsberechtigung nach geändert, so ist die Pauschalvergütung mit gleicher Wirksamkeit verhältnismäßig abzuändern.
+§ 40. Für Beamte des Wachkörpers Bundespolizei, die an Veranstaltungen zum Zwecke der eigenen Aus- und Fortbildung teilnehmen oder zur regelmäßig wiederkehrenden Erfüllung gesetzlicher Aufgaben herangezogen werden, kann, soweit nicht § 39 Anwendung findet, der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport aus Zweckmäßigkeitsgründen an Stelle der zukommenden Gebühren gegen jederzeitigen Widerruf eine Pauschalvergütung festlegen. Diese Pauschalvergütung ist für einzelne Gebühren oder für ihre Gesamtheit mit der Maßgabe zu bemessen, dass sie in keinem Fall über das Ausmaß der nach diesem Bundesgesetz zustehenden Gebühren hinausgeht. Werden Reisegebühren der Höhe oder der Anspruchsberechtigung nach geändert, so ist die Pauschalvergütung mit gleicher Wirksamkeit verhältnismäßig abzuändern.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40125145","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -576,10 +576,10 @@ keinen Anspruch auf Reisezulage.
 § 44a. Eine unter Anwendung des § 41 Abs. 4 BDG 1979 durchgeführte Versetzung eines Beamten begründet keinen Anspruch auf Leistungen nach Abschnitt VII des I. Hauptstücks dieses Bundesgesetzes.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40205879","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 45","id":"NOR40229444","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Richter und Staatsanwälte**
-§ 45. (1) Als Dienstort eines Richters, der auf eine bei zwei Gerichten systemisierte Planstelle ernannt ist, ist von der Bundesministerin oder vom Bundesminister für Verfassung, Reformen, Deregulierung und Justiz der Sitz desjenigen Gerichtes zu bestimmen, bei dem der Richter überwiegend tätig ist.
+§ 45. (1) Als Dienstort eines Richters, der auf eine bei zwei Gerichten systemisierte Planstelle ernannt ist, ist von der Bundesministerin oder vom Bundesminister für Justiz der Sitz desjenigen Gerichtes zu bestimmen, bei dem der Richter überwiegend tätig ist.
 (2) Als Dienstort eines Richteramtsanwärters gilt der Sitz desjenigen Gerichtshofes erster Instanz, in dessen Sprengel der vom Richteramtsanwärter im Sinn des § 61 Abs. 1 Richter- und Staatsanwaltschaftsdienstgesetzes (RStDG), BGBl. Nr. 305/1961, gewählte Wohnsitz liegt. Liegt der Wohnsitz außerhalb des Oberlandesgerichtssprengels, für den der Richteramtsanwärter ernannt ist, gilt als Dienstort der dem Wohnsitz nächstliegende Gerichtshof erster Instanz innerhalb dieses Oberlandesgerichtssprengels.
 (3) Auf Sprengelrichter und auf Sprengelstaatsanwälte ist Abs. 2 mit der Maßgabe anzuwenden, daß bei Sprengelstaatsanwälten anstelle der Verweisung auf § 61 Abs. 1 RStDG die Verweisung auf § 55 Abs. 1 BDG 1979 tritt.
 
@@ -631,12 +631,12 @@ gewährt werden.
 § 49. Bei Lehrern, die mehreren Schulen zugewiesen sind, gilt als Dienststelle die Stammschule.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR40205880","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 49a","id":"NOR40229445","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 49a. (1) Für die Aufwendungen, die mit der Teilnahme an
 - 1. Schulveranstaltungen im Sinne der Schulveranstaltungenverordnung, BGBl. Nr. 498/1995, und
 - 2. gleichwertigen Veranstaltungen, die an den Pädagogischen Hochschulen durchgeführt werden,
-verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetzes Anspruch auf Reisegebühren, die unter Bedachtnahme auf die Art dieser Veranstaltungen und die mit der Teilnahme an ihnen verbundenen Gegebenheiten vom zuständigen Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport durch Verordnung festzusetzen sind.
+verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetzes Anspruch auf Reisegebühren, die unter Bedachtnahme auf die Art dieser Veranstaltungen und die mit der Teilnahme an ihnen verbundenen Gegebenheiten vom zuständigen Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport durch Verordnung festzusetzen sind.
 (2) In der Verordnung sind die Ermittlungsgrundlagen der Reisekostenvergütung unter Berücksichtigung der tatsächlichen Aufwendungen zu regeln. Die Festsetzung der Reisezulage hat in der Verordnung je nach Art der Schulveranstaltung bzw. Veranstaltung in einheitlichen Sätzen zu erfolgen, wobei vom Betrag der Tagesgebühr des Tarifes I auszugehen ist. Ein tatsächlicher Mehraufwand für die Nächtigung ist darüber hinaus unter Zugrundelegung der Nächtigungskosten festzusetzen, die an der Schulveranstaltung bzw. Veranstaltung teilnehmende Schüler je Nacht zu tragen haben.
 (3) Abweichend von § 25 Abs. 2 erster Satz bedürfen Auslandsdienstreisen anläßlich der Leitung oder Begleitung einer Schulveranstaltung gemäß der Schulveranstaltungenverordnung nicht der Zustimmung des zuständigen Bundesministers.
 
@@ -718,14 +718,14 @@ verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetz
 § 66. Das Schiffspersonal des Wasserbaudienstes erhält für die Zeitdauer seiner Einschiffung auf schwimmenden Fahrzeugen und Geräten, falls diese außerhalb des Bauleitungsbereiches des Beamten eingesetzt sind, an Stelle der Reisezulage eine monatliche Bauschvergütung in Höhe des 30fachen der nach dem 31. Tage zustehenden Tagesgebühr gemäß § 22 Abs. 2.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40205881","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 67","id":"NOR40229446","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Straßenbaudienst**
 § 67. (1) Für die den Beamten des Straßenwärterdienstes obliegenden Dienstverrichtungen gilt die ständig zugewiesene Dienststrecke als Dienststelle.
-(2) Inwieweit für die Beamten des Straßenbauhilfsdienstes bei Dienstverrichtungen im Bereich ihrer Straßenmeisterei (Straßenaufsicht) Gebühren anfallen, bestimmt der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport.
+(2) Inwieweit für die Beamten des Straßenbauhilfsdienstes bei Dienstverrichtungen im Bereich ihrer Straßenmeisterei (Straßenaufsicht) Gebühren anfallen, bestimmt der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40229447","since":"2020-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 68","id":"NOR40229449","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **PTA-Bereich und Fernmeldebehörde**
 § 68. (1) Inwieweit für Dienstverrichtungen von Beamten, die der Post und Telekom Austria Aktiengesellschaft (PTA) oder einem Unternehmen, an dem die PTA zumindest mehrheitlich beteiligt ist, zur Dienstleistung zugewiesen sind (der die PTA und die übrigen angeführten Unternehmen umfassende Bereich wird in diesem Bundesgesetz als „PTA-Bereich“ bezeichnet), und von Beamten der Fernmeldebehörde an Stelle der in den Abschnitten I bis V des I. Hauptstückes geregelten Gebühren besondere Vergütungen gewährt werden, bestimmt der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport.
