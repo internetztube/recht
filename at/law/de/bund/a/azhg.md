@@ -171,10 +171,10 @@ anzusetzen.
 - 6. mit Aufgaben und Tätigkeiten der Militärpolizei beauftragt sind 2 Werteinheiten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40205830","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40229865","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Unterkunfts- und Verpflegszuschlag**
-§ 11. Die Höhe des Unterkunfts- und Verpflegszuschlages ist nach Maßgabe des § 4 Z 7 durch die jeweils zuständige Bundesministerin oder den jeweils zuständigen Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport festzusetzen.
+§ 11. Die Höhe des Unterkunfts- und Verpflegszuschlages ist nach Maßgabe des § 4 Z 7 durch die jeweils zuständige Bundesministerin oder den jeweils zuständigen Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport festzusetzen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40134223","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -204,7 +204,7 @@ nicht für einen vollen Kalendermonat, so gebühren diese nur mit dem verhältni
 § 14. Bei berücksichtigungswürdigen Gründen, oder wenn es die Verhältnisse erfordern, ist dem Bediensteten auf Verlangen ein Vorschuss auf die monatlich gebührende Auslandszulage bis zu zwei Drittel der Zulage zu gewähren. Der Vorschuss ist bei der nächsten Auszahlung durch Abzug hereinzubringen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40189305","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 15","id":"NOR40229866","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **2. Abschnitt**
 **Dienstverhältnis aus Anlaß der Entsendung**
@@ -223,7 +223,7 @@ eines Vertragsbediensteten gemäß § 71 Abs. 1 des Vertragsbedienstetengesetzes
 der für sie jeweils nach Abs. 3 in Betracht kommenden Entlohnungsgruppe.
 (5) Neben dem Monatsentgelt gebührt ihnen die Auslandszulage.
 (6) Auf Personen, die nach diesem Abschnitt entsandt werden, ist das Arbeitsplatz-Sicherungsgesetz 1991, BGBl. Nr. 683, anzuwenden.
-(7) Die Abs. 1 bis 6 können auf Personen, die in einer militärischen Verwendung im Vollziehungsbereich der Bundesministerin oder des Bundesministers für Landesverteidigung und Sport entsendet werden und nicht dem Bundesheer auf Grund eines Dienstverhältnisses angehören, mit folgenden Maßgaben angewendet werden:
+(7) Die Abs. 1 bis 6 können auf Personen, die in einer militärischen Verwendung im Vollziehungsbereich der Bundesministerin oder der Bundesminister für Landesverteidigung entsendet werden und nicht dem Bundesheer auf Grund eines Dienstverhältnisses angehören, mit folgenden Maßgaben angewendet werden:
 - 1. Diese Personen dürfen auch in einem aktiven Dienstverhältnis zum Bund stehen. Diese sind für die Dauer des Dienstvertrages nach Abs. 1 gegen Entfall der Bezüge oder des Monatsentgelts beurlaubt (Karenzurlaub). In diesen Fällen sind die bundesgesetzlichen Bestimmungen über die Auswirkungen des Karenzurlaubes und der Karenz auf den Arbeitsplatz nicht anzuwenden.
 - 2. Abweichend von Abs. 3 und 4 beträgt das nicht steigerungsfähige Monatsentgelt für Personen mit dem während einer Entsendung zu führenden Dienstgrad
   - a) Rekrut bis Zugsführer die Gehaltsstufe 10 der Verwendungsgruppe M ZCh,
@@ -236,12 +236,12 @@ einer Beamtin oder eines Beamten gemäß den §§ 85 und 89 des Gehaltsgesetzes 
 - 4. Auf diese Personen ist § 3 Abs. 2 bis 4 des Auslandseinsatzgesetzes 2001 – AuslEG 2001, BGBl. I Nr. 55/2001, anzuwenden, wobei an die Stelle des Auslandseinsatzpräsenzdienstes jeweils das Dienstverhältnis aus Anlass der Entsendung tritt.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40172083","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 15a","id":"NOR40229867","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **3. Abschnitt**
 **Allgemeines**
 **Zuständigkeit**
-§ 15a. Die Vollziehung dieses Teiles obliegt, soweit der Zuständigkeitsbereich der Bundesministerin oder des Bundesministers für Landesverteidigung und Sport betroffen ist, dem Heerespersonalamt.
+§ 15a. Die Vollziehung dieses Teiles obliegt, soweit der Zuständigkeitsbereich der Bundesministerin oder der Bundesminister für Landesverteidigung betroffen ist, dem Heerespersonalamt.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40205831","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -287,12 +287,12 @@ einer Beamtin oder eines Beamten gemäß den §§ 85 und 89 des Gehaltsgesetzes 
 - 2. innerhalb der Organisationseinheit an bestimmte Funktionen oder Verwendungen kein Bedarf mehr besteht.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40172084","since":"2015-06-30","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 26","id":"NOR40229868","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Pflichten während der Auslandseinsatzbereitschaft**
 § 26. Personen in der Auslandseinsatzbereitschaft haben
 - 1. über Aufforderung der Behörde einen Nachweis ihrer Eignung zur Teilnahme an Auslandseinsätzen zu erbringen sowie sich den erforderlichen Untersuchungen und Vorsorgemaßnahmen zu unterziehen und
-- 2. die für die Evidenthaltung erforderlichen Meldepflichten zu erfüllen, die von der Bundesministerin oder dem Bundesminister für Landesverteidigung und Sport durch Verordnung festzulegen sind.
+- 2. die für die Evidenthaltung erforderlichen Meldepflichten zu erfüllen, die von der Bundesministerin oder der Bundesminister für Landesverteidigung durch Verordnung festzulegen sind.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40061727","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
