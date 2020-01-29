@@ -152,13 +152,13 @@ gebührt neben der Beihilfe gemäß Abs. 1 zusätzlich ein monatlich im nachhine
 § 15. Auf Berufsförderungen, die vor dem 1. Jänner 2004 genehmigt oder begonnen wurden, ist das MilBFG in der bis zum 31. Dezember 2003 geltenden Fassung weiterhin anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40205887","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40229871","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Vollziehung**
 § 16. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich des § 2 Abs. 2, des § 9 Abs. 1 bis 3 und des § 10 die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz,
+- 1. hinsichtlich des § 2 Abs. 2, des § 9 Abs. 1 bis 3 und des § 10 die Bundesministerin oder der Bundesminister für Arbeit, Familie und Jugend,
 - 2. hinsichtlich des § 11 die Bundesministerin oder der Bundesminister für Finanzen,
 - 3. hinsichtlich des § 12,
   - a) soweit sich dieser auf Stempel- und Rechtsgebühren sowie auf Bundesverwaltungsabgaben bezieht, die Bundesministerin oder der Bundesminister für Finanzen,
-  - b) soweit sich dieser auf Gerichts- und Justizverwaltungsabgaben bezieht, die Bundesministerin oder der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen,
+  - b) soweit sich dieser auf Gerichts- und Justizverwaltungsabgaben bezieht, die Bundesministerin oder der Bundesminister für Justiz im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen,
 - 4. hinsichtlich der übrigen Bestimmungen die Bundesministerin oder der Bundesminister für Landesverteidigung.
