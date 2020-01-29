@@ -67,11 +67,11 @@ language_status: "official"
 § 9. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## Art. 3 § 10
-<!-- {"label":"Art. 3 § 10","id":"NOR40205825","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"Art. 3 § 10","id":"NOR40229835","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
-§ 10. (1) Mit der Vollziehung der §§ 1 bis 3 und 6 Z 1 ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
-(2) Mit der Vollziehung der §§ 4 und 5 ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
-(3) Mit der Vollziehung des § 6 Z 2 ist, soweit die Vollziehung nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung, soweit es sich jedoch um Dienstverhältnisse handelt, die eine Tätigkeit an land- und forstwirtschaftlichen Berufs- oder anderen Fachschulen betreffen, im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Nachhaltigkeit und Tourismus betraut.
+§ 10. (1) Mit der Vollziehung der §§ 1 bis 3 und 6 Z 1 ist die Bundesministerin oder der Bundesminister für Arbeit, Familie und Jugend betraut.
+(2) Mit der Vollziehung der §§ 4 und 5 ist die Bundesministerin oder der Bundesminister für Arbeit, Familie und Jugend betraut.
+(3) Mit der Vollziehung des § 6 Z 2 ist, soweit die Vollziehung nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Arbeit, Familie und Jugend im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung, soweit es sich jedoch um Dienstverhältnisse handelt, die eine Tätigkeit an land- und forstwirtschaftlichen Berufs- oder anderen Fachschulen betreffen, im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Landwirtschaft, Regionen und Tourismus betraut.
 (4) Mit der Vollziehung der §§ 7 und 8 ist die Bundesministerin oder der Bundesminister für Finanzen betraut.
 
 ## Art. 3 § 11
