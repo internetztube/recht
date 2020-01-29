@@ -728,7 +728,7 @@ verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetz
 <!-- {"label":"§ 68","id":"NOR40229449","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **PTA-Bereich und Fernmeldebehörde**
-§ 68. (1) Inwieweit für Dienstverrichtungen von Beamten, die der Post und Telekom Austria Aktiengesellschaft (PTA) oder einem Unternehmen, an dem die PTA zumindest mehrheitlich beteiligt ist, zur Dienstleistung zugewiesen sind (der die PTA und die übrigen angeführten Unternehmen umfassende Bereich wird in diesem Bundesgesetz als „PTA-Bereich“ bezeichnet), und von Beamten der Fernmeldebehörde an Stelle der in den Abschnitten I bis V des I. Hauptstückes geregelten Gebühren besondere Vergütungen gewährt werden, bestimmt der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport.
+§ 68. (1) Inwieweit für Dienstverrichtungen von Beamten, die der Post und Telekom Austria Aktiengesellschaft (PTA) oder einem Unternehmen, an dem die PTA zumindest mehrheitlich beteiligt ist, zur Dienstleistung zugewiesen sind (der die PTA und die übrigen angeführten Unternehmen umfassende Bereich wird in diesem Bundesgesetz als „PTA-Bereich“ bezeichnet), und von Beamten der Fernmeldebehörde an Stelle der in den Abschnitten I bis V des I. Hauptstückes geregelten Gebühren besondere Vergütungen gewährt werden, bestimmt der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport.
 (2) Für die Anwendung der Bestimmungen des § 2 Abs. 4 letzter Satz tritt bei der Aufnahme eines Sprengelbediensteten in das öffentlich-rechtliche Dienstverhältnis an die Stelle des Dienstortes der Verwendungsort.
 
 ## § 69
