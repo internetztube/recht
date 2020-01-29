@@ -61,11 +61,11 @@ Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des
 (4) Ein von einem österreichischen Staatsangehörigen an einer Universität zurückgelegtes und mit einem rechtswissenschaftlichen akademischen Grad abgeschlossenes anderes rechtswissenschaftliches Studium entspricht nur bei Gleichwertigkeit den Erfordernissen nach Abs. 1. Die Gleichwertigkeit der Ausbildung und ihrer Inhalte ist dann gegeben, wenn die Kenntnisse und Fähigkeiten des Studienabsolventen den durch Absolvierung eines Studiums des österreichischen Rechts nach den Abs. 2 und 3 bescheinigten Kenntnissen und Fähigkeiten entsprechen. Die Prüfung der Gleichwertigkeit, gegebenenfalls auch deren Herstellung bei nur teilweiser Entsprechung hat nach den Vorschriften des ersten Abschnittes des Ausbildungs- und Berufsprüfungsanrechnungsgesetzes (ABAG), BGBl. Nr. 523/1987, zu erfolgen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40206036","since":"2018-05-25","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40230440","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Aufnahmeverfahren**
 § 3. (1) Die Präsidentin oder der Präsident des Oberlandesgerichtes hat das Vorliegen der Aufnahmeerfordernisse zu prüfen und dabei durch die dafür erforderliche Einsichtnahme in die Verfahrensautomation Justiz im Rahmen einer schriftlich dokumentierten Verarbeitung zu erheben, ob der Ausschlussgrund nach § 2 Abs. 1a Z 2 vorliegt. Die abgefragten personenbezogenen Daten und besonderen Kategorien personenbezogener Daten dürfen nur solange verarbeitet werden, als dies zur Zweckerreichung unbedingt erforderlich ist. Die Präsidentin oder der Präsident des Oberlandesgerichtes hat überdies eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968, BGBl. Nr. 277/1968, einzuholen und schriftlich dokumentiert zu verarbeiten und diese nach ihrer Überprüfung unverzüglich zu löschen. Der weiteren Prüfung sind die Äußerungen der während der Gerichtspraxis mit der Ausbildung der Aufnahmewerberin oder des Aufnahmewerbers beauftragt gewesenen Richterinnen und Richter sowie der Leiterinnen und Leiter der Übungskurse zugrunde zu legen. Hat die Aufnahmewerberin oder der Aufnahmewerber weitere gemäß § 15 einrechenbare Praxiszeiten zurückgelegt, ist auch auf die darüber ausgestellten Zeugnisse oder Verwendungsbestätigungen Bedacht zu nehmen. In jedem Fall hat sich die Präsidentin oder der Präsident des Oberlandesgerichtes persönlich oder durch beauftragte Richterinnen und Richter in einem Gespräch mit der Aufnahmewerberin oder dem Aufnahmewerber von deren oder dessen Eignung zu vergewissern und einen Eindruck über die Gesamtpersönlichkeit zu verschaffen.
-(2) Die Präsidentin oder der Präsident des Oberlandesgerichtes hat nach Maßgabe der zur Verfügung stehenden Planstellen der Bundesministerin oder dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz Aufnahmewerber zur Ernennung vorzuschlagen. Der Vorschlag ist zu begründen und samt den Aufnahmegesuchen und den Nachweisen über die Aufnahmeerfordernisse vorzulegen.
+(2) Die Präsidentin oder der Präsident des Oberlandesgerichtes hat nach Maßgabe der zur Verfügung stehenden Planstellen der Bundesministerin oder dem Bundesminister für Justiz Aufnahmewerber zur Ernennung vorzuschlagen. Der Vorschlag ist zu begründen und samt den Aufnahmegesuchen und den Nachweisen über die Aufnahmeerfordernisse vorzulegen.
 (3) Unter mehreren Aufnahmewerbern ist denjenigen der Vorzug zu geben, bei denen nach Abwägung der sich aus § 54 Abs. 1 ergebenden Eignungskriterien die Eignung für den Richterberuf in höherem Maße gegeben ist.
 (4) Ist fraglich, ob das vom Aufnahmewerber abgeschlossene Studium des österreichischen Rechts den Voraussetzungen des § 2a entspricht, kann die Präsidentin oder der Präsident des Oberlandesgerichtes als oder im Wege des Präses der gemäß § 5 Abs. 3 Ausbildungs- und Berufsprüfungs-Anrechnungsgesetz – ABAG, BGBl. Nr. 523/1987, zuständigen Ausbildungsprüfungskommission ein Gutachten eines oder mehrerer Prüfungskommissäre aus dem Kreis der Universitätsprofessoren (§ 3 Abs. 2 ABAG) einholen.
 
@@ -109,15 +109,15 @@ Ich gelobe, daß ich die in der Republik Österreich geltende Rechtsordnung unve
 § 8. Wird der Richteramtsanwärter zu einer Strafe verurteilt, die den Verlust des Amtes kraft Gesetzes nach sich zieht, so ist vom Präsidenten des Oberlandesgerichtes die Dienstentlassung zu vollziehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40212314","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40230441","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **II. ABSCHNITT**
 **Ausbildung des Richteramtsanwärters**
 **Dauer und Ablauf des Ausbildungsdienstes**
 § 9. (1) Der Ausbildungsdienst dauert vier Jahre; wird die Richteramtsprüfung nicht innerhalb dieses Zeitraumes erfolgreich abgelegt, verlängert sich der Ausbildungsdienst bis zur erfolgreichen Ablegung der Richteramtsprüfung.
 (2) Der Ausbildungsdienst ist beim Bezirksgericht, beim Gerichtshof erster Instanz, bei einer Staatsanwaltschaft, bei einer Anstalt zum Vollzug von Freiheitsstrafen oder vorbeugenden Maßnahmen, bei einem Rechtsanwalt oder bei einem Notar oder bei der Finanzprokuratur sowie bei einer Opferschutz- oder Fürsorgeeinrichtung zu leisten.
-(3) Ein Teil des Ausbildungsdienstes kann beim Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz, bei der Datenschutzbehörde, beim Obersten Gerichtshof, bei der Generalprokuratur, bei einem Oberlandesgericht, beim Bundesverwaltungsgericht, bei einer Oberstaatsanwaltschaft, bei der oder dem Rechtschutzbeauftragten im Justizressort, bei einer Einrichtung für Bewährungshilfe (§ 24 Abs. 2 des Bewährungshilfegesetzes 1969, BGBl. Nr. 146/1969), bei einem Erwachsenenschutzverein (§ 1 Abs. 1 des Bundesgesetzes über Erwachsenenschutzvereine, BGBl. Nr. 156/1990), bei einem Kinder- und Jugendhilfeträger (§ 10 des Bundes-Kinder- und Jugendhilfegesetzes 2013 – B-KJHG 2013, BGBl. I Nr. 69/2013) oder im Finanzwesen geleistet werden.
-(4) Die näheren Bestimmungen über die inhaltliche und zeitliche Ausgestaltung des Ausbildungsdienstes sind durch die die Bundesministerin oder den Bundesminister für Verfassung, Reformen, Deregulierung und Justiz durch Verordnung festzulegen.
+(3) Ein Teil des Ausbildungsdienstes kann beim Bundesministerium für Justiz, bei der Datenschutzbehörde, beim Obersten Gerichtshof, bei der Generalprokuratur, bei einem Oberlandesgericht, beim Bundesverwaltungsgericht, bei einer Oberstaatsanwaltschaft, bei der oder dem Rechtschutzbeauftragten im Justizressort, bei einer Einrichtung für Bewährungshilfe (§ 24 Abs. 2 des Bewährungshilfegesetzes 1969, BGBl. Nr. 146/1969), bei einem Erwachsenenschutzverein (§ 1 Abs. 1 des Bundesgesetzes über Erwachsenenschutzvereine, BGBl. Nr. 156/1990), bei einem Kinder- und Jugendhilfeträger (§ 10 des Bundes-Kinder- und Jugendhilfegesetzes 2013 – B-KJHG 2013, BGBl. I Nr. 69/2013) oder im Finanzwesen geleistet werden.
+(4) Die näheren Bestimmungen über die inhaltliche und zeitliche Ausgestaltung des Ausbildungsdienstes sind durch die die Bundesministerin oder den Bundesminister für Justiz durch Verordnung festzulegen.
 (5) Der Präsident des Oberlandesgerichtes hat im Einvernehmen mit den in Betracht kommenden Verwaltungsstellen dem Richteramtsanwärter Gelegenheit zu geben, die Einrichtungen und die Arbeitsweisen der Dienststellen des Bundes kennenzulernen, die für die Tätigkeit des Richters oder des Staatsanwaltes von Bedeutung sind. Zu diesem Zweck sind Exkursionen zu den betreffenden Dienststellen, verbunden mit Vorträgen durch Vertreter dieser Dienststellen, zu veranstalten.
 
 ## § 9a
@@ -233,10 +233,10 @@ stattfinden.
 § 17. Bei jedem Oberlandesgericht besteht eine Richteramtsprüfungskommission. Prüfungskommissäre sind der Präsident, der Vizepräsident und die Senatspräsidenten des Oberlandesgerichtes sowie der Leiter der Oberstaatsanwaltschaft und dessen Erster Stellvertreter. Darüber hinaus ist für die Dauer von jeweils fünf Jahren, längstens jedoch für die Dauer ihres Aktivstandes, eine angemessene Anzahl von Prüfungskommissären zu bestellen, die entweder zum Richteramt befähigt sind (§ 26) oder die Voraussetzungen für eine Eintragung in die Liste der Rechtsanwälte erfüllen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40206038","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40230442","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Bestellung der Prüfungskommissäre**
-§ 18. (1) Der Präsident des Oberlandesgerichtes hat spätestens im November des letzten Jahres der Funktionsdauer der bestellten Prüfungskommissäre der Bundesministerin oder dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz Vorschläge über die neu zu bestellenden Prüfungskommissäre zu erstatten. Hinsichtlich der Personen, die nicht dem Personalstand des Oberlandesgerichtes angehören, hat er das Einvernehmen mit deren Dienstbehörde zu pflegen.
+§ 18. (1) Der Präsident des Oberlandesgerichtes hat spätestens im November des letzten Jahres der Funktionsdauer der bestellten Prüfungskommissäre der Bundesministerin oder dem Bundesminister für Justiz Vorschläge über die neu zu bestellenden Prüfungskommissäre zu erstatten. Hinsichtlich der Personen, die nicht dem Personalstand des Oberlandesgerichtes angehören, hat er das Einvernehmen mit deren Dienstbehörde zu pflegen.
 (2) Die Rechtsanwaltskammern, die im Sprengel des Oberlandesgerichtes ihren Sitz haben, haben auf Aufforderung des Präsidenten des Oberlandesgerichtes fristgerecht Rechtsanwälte ihres Sprengels in der geforderten Anzahl zur Bestellung zu Prüfungskommissären namhaft zu machen.
 
 ## § 19
@@ -248,10 +248,10 @@ stattfinden.
 (3) Wer zu einem Kandidaten in einem im § 34 angeführten Angehörigkeitsverhältnis steht oder diesen gemäß § 9a ausgebildet hat, kann nicht dessen Prüfungskommissär sein.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40206039","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40230443","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Ort und Zeit der Richteramtsprüfung**
-§ 20. (1) Die Richteramtsprüfung ist in der Regel bei dem Oberlandesgericht abzulegen, für dessen Sprengel der Richteramtsanwärter ernannt ist. Aus berücksichtigungswürdigen Gründen kann die Bundesministerin oder der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz die Ablegung der Richteramtsprüfung bei einem anderen Oberlandesgericht bewilligen.
+§ 20. (1) Die Richteramtsprüfung ist in der Regel bei dem Oberlandesgericht abzulegen, für dessen Sprengel der Richteramtsanwärter ernannt ist. Aus berücksichtigungswürdigen Gründen kann die Bundesministerin oder der Bundesminister für Justiz die Ablegung der Richteramtsprüfung bei einem anderen Oberlandesgericht bewilligen.
 (2) Die Richteramtsprüfung soll innerhalb der letzten vier Monate des Ausbildungsdienstes abgelegt werden; eine frühere Ablegung ist nicht zulässig. Die Prüfungstermine sind vom Präsidenten des Oberlandesgerichtes nach Bedarf zu bestimmen.
 
 ## § 21
@@ -298,7 +298,7 @@ stattfinden.
 (4) Von den für Richteramtsanwärterinnen und Richteramtsanwärter vorgesehenen Ausbildungsstationen ist nach bestandener Richteramtsprüfung eine Verwendung bei einer Rechtsanwaltskanzlei oder Notariatskanzlei und der Finanzprokuratur nicht mehr zulässig.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40206040","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 25","id":"NOR40230444","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **III. ABSCHNITT**
 **Ernennung zum Richter**
@@ -306,10 +306,10 @@ stattfinden.
 § 25. (1) Der Richter erhält seine erste und jede spätere Planstelle durch Ernennung.
 (2) Eine rückwirkende Ernennung ist, soweit nicht durch Gesetz etwas anderes bestimmt wird, rechtsunwirksam.
 (3) Der Richter wird auf Grund eines Bewerbungsgesuches nach Einholung von Besetzungsvorschlägen der Personalsenate ernannt.
-(4) Die Ernennung des Richters auf eine andere Planstelle derselben Gehaltsgruppe (Versetzung) bedarf weder eines Bewerbungsgesuches noch der Einholung eines Besetzungsvorschlages der Personalsenate, wenn sie in Vollziehung eines Erkenntnisses des Disziplinargerichtes oder des Dienstgerichtes erfolgt. Die Bundesministerin oder der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz soll jedoch vor Durchführung von Versetzungen innerhalb eines Oberlandesgerichtssprengels ein Gutachten des Personalsenates des Oberlandesgerichtes, in anderen Fällen ein Gutachten des Personalsenates des Obersten Gerichtshofes einholen.
+(4) Die Ernennung des Richters auf eine andere Planstelle derselben Gehaltsgruppe (Versetzung) bedarf weder eines Bewerbungsgesuches noch der Einholung eines Besetzungsvorschlages der Personalsenate, wenn sie in Vollziehung eines Erkenntnisses des Disziplinargerichtes oder des Dienstgerichtes erfolgt. Die Bundesministerin oder der Bundesminister für Justiz soll jedoch vor Durchführung von Versetzungen innerhalb eines Oberlandesgerichtssprengels ein Gutachten des Personalsenates des Oberlandesgerichtes, in anderen Fällen ein Gutachten des Personalsenates des Obersten Gerichtshofes einholen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40206041","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 26","id":"NOR40230445","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Ernennungserfordernisse**
 § 26. (1) Zum Richter kann nur ernannt werden, wer
@@ -318,7 +318,7 @@ stattfinden.
 - 3. eine insgesamt vierjährige Rechtspraxis, davon zumindest ein Jahr im richterlichen Vorbereitungsdienst zurückgelegt hat.
 Die restliche Zeit der Rechtspraxis kann in jeder der im § 15 genannten Verwendungen zurückgelegt worden sein. Bei der Berechnung der Dauer der außerhalb des Ausbildungsdienstes zurückgelegten Rechtspraxis ist § 13 anzuwenden.
 (2) Universitätsprofessoren der rechtswissenschaftlichen Fakultät einer inländischen Universität, die für die im § 16 Abs. 4 Z 1 bis 4 angeführten Fächer ernannt sind, können auch ohne die Erfordernisse nach Abs. 1 zu Richtern ernannt werden.
-(3) Vom Erfordernis der einjährigen Rechtspraxis im richterlichen Vorbereitungsdienst nach Abs. 1 Z 3 kann die Bundesministerin oder der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz Nachsicht erteilen, wenn kein gleichwertiger Mitbewerber aufgetreten ist, der die Ernennungserfordernisse erfüllt.
+(3) Vom Erfordernis der einjährigen Rechtspraxis im richterlichen Vorbereitungsdienst nach Abs. 1 Z 3 kann die Bundesministerin oder der Bundesminister für Justiz Nachsicht erteilen, wenn kein gleichwertiger Mitbewerber aufgetreten ist, der die Ernennungserfordernisse erfüllt.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12094579","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
@@ -345,32 +345,32 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 - 3. der Bundespräsident hinsichtlich der übrigen Richter.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40206042","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 30","id":"NOR40230446","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Ausschreibung der Planstellen**
 § 30. (1) Jede zu besetzende Planstelle ist auszuschreiben, mehrere gleichartige Planstellen können gemeinsam ausgeschrieben werden. Mit der Ausschreibung einer Planstelle kann die Ausschreibung der durch die Besetzung dieser Planstelle allenfalls freiwerdenden Planstelle (Folgeposten) verbunden werden.
-(2) Die Planstellen des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes und der Präsidenten der Oberlandesgerichte sind vom Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz auszuschreiben. Mit seiner Ermächtigung sind die anderen Planstellen des Obersten Gerichtshofes vom Präsidenten dieses Gerichtshofes, alle übrigen Planstellen vom Präsidenten des Oberlandesgerichtes, in dessen Sprengel die Planstelle zu besetzen ist, auszuschreiben.
-(3) Die Ausschreibung ist auf der beim Bundesministerium für öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ und zusätzlich im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
+(2) Die Planstellen des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes und der Präsidenten der Oberlandesgerichte sind vom Bundesministerium für Justiz auszuschreiben. Mit seiner Ermächtigung sind die anderen Planstellen des Obersten Gerichtshofes vom Präsidenten dieses Gerichtshofes, alle übrigen Planstellen vom Präsidenten des Oberlandesgerichtes, in dessen Sprengel die Planstelle zu besetzen ist, auszuschreiben.
+(3) Die Ausschreibung ist auf der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ und zusätzlich im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40206043","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40230447","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Bewerbungsgesuche**
 § 31. (1) Zur Einbringung der Bewerbungsgesuche ist eine Frist zu setzen, deren Ende mit dem Ablauf eines Kalendertages festzulegen ist, der vier Wochen nach der Veröffentlichung der Ausschreibung liegen soll. Die Ausschreibungsfrist darf zwei Wochen nicht unterschreiten. Wird innerhalb der Bewerbungsfrist kein Bewerbungsgesuch eingebracht, verlängert sich die Bewerbungsfrist um zwei Wochen (Nachfrist).
 (2) Richter, Staatsanwälte und Richteramtsanwärter haben ihrem Bewerbungsgesuch einen Standesbogen anzuschließen. Andere Bewerber haben die Aufnahmeerfordernisse für die Ernennung zum Richter nachzuweisen.
-(3) Die Bewerbungsgesuche sind im Dienstweg an den Präsidenten des Gerichtshofes zu richten, dessen Personalsenat zur Erstattung des ersten Besetzungsvorschlages zuständig ist. Bewerbungsgesuche um die Planstellen des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes sind an das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz zu richten.
+(3) Die Bewerbungsgesuche sind im Dienstweg an den Präsidenten des Gerichtshofes zu richten, dessen Personalsenat zur Erstattung des ersten Besetzungsvorschlages zuständig ist. Bewerbungsgesuche um die Planstellen des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes sind an das Bundesministerium für Justiz zu richten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40206044","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 32","id":"NOR40230448","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Besetzungsvorschläge**
-§ 32. (1) Für die Planstellen bei den Bezirksgerichten und beim Gerichtshof erster Instanz, mit Ausnahme der Planstellen der (des) Vizepräsidenten und des Präsidenten, hat der Personalsenat des Gerichtshofes erster Instanz einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist dem Oberlandesgericht vorzulegen, dessen Außensenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz weiterzuleiten.
-(2) Für die Planstellen der Vizepräsidenten und der Präsidenten der Gerichtshöfe erster Instanz und für die Planstellen beim Oberlandesgericht, mit Ausnahme der Planstellen des Vizepräsidenten und des Präsidenten, hat der Personalsenat des Oberlandesgerichtes einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist dem Obersten Gerichtshof vorzulegen, dessen Außensenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz weiterzuleiten.
-(3) Für die Planstellen der Richter für den Sprengel des Oberlandesgerichtes ist nur vom Außensenat des Oberlandesgerichtes ein Besetzungsvorschlag zu erstatten und dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz vorzulegen.
-(4) Für die Planstellen der Vizepräsidenten und der Präsidenten der Oberlandesgerichte und für die Planstellen beim Obersten Gerichtshof, ausgenommen die der Vizepräsidenten und des Präsidenten, ist ein Besetzungsvorschlag vom Personalsenat des Obersten Gerichtshofes zu erstatten und an das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz weiterzuleiten.
+§ 32. (1) Für die Planstellen bei den Bezirksgerichten und beim Gerichtshof erster Instanz, mit Ausnahme der Planstellen der (des) Vizepräsidenten und des Präsidenten, hat der Personalsenat des Gerichtshofes erster Instanz einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist dem Oberlandesgericht vorzulegen, dessen Außensenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz weiterzuleiten.
+(2) Für die Planstellen der Vizepräsidenten und der Präsidenten der Gerichtshöfe erster Instanz und für die Planstellen beim Oberlandesgericht, mit Ausnahme der Planstellen des Vizepräsidenten und des Präsidenten, hat der Personalsenat des Oberlandesgerichtes einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist dem Obersten Gerichtshof vorzulegen, dessen Außensenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz weiterzuleiten.
+(3) Für die Planstellen der Richter für den Sprengel des Oberlandesgerichtes ist nur vom Außensenat des Oberlandesgerichtes ein Besetzungsvorschlag zu erstatten und dem Bundesministerium für Justiz vorzulegen.
+(4) Für die Planstellen der Vizepräsidenten und der Präsidenten der Oberlandesgerichte und für die Planstellen beim Obersten Gerichtshof, ausgenommen die der Vizepräsidenten und des Präsidenten, ist ein Besetzungsvorschlag vom Personalsenat des Obersten Gerichtshofes zu erstatten und an das Bundesministerium für Justiz weiterzuleiten.
 (5) Jeder Besetzungsvorschlag ist ohne Verzug zu erstatten und weiterzuleiten.
 (6) Bewerbungsgesuche, die nach Ablauf der Bewerbungsfrist oder im Fall des § 31 Abs. 1 nach Ablauf der Nachfrist eingebracht werden, dürfen nicht berücksichtigt werden.
-(7) Unverzüglich nach Einlangen der Besetzungsvorschläge sind auf der Internethomepage des Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz zu veröffentlichen:
+(7) Unverzüglich nach Einlangen der Besetzungsvorschläge sind auf der Internethomepage des Bundesministerium für Justiz zu veröffentlichen:
 - 1. geschlechterweise aufgeschlüsselt die Anzahl der für die Ausübung der ausgeschriebenen Funktion oder die Erfüllung der Aufgaben des ausgeschriebenen Arbeitsplatzes als geeignet angesehenen Bewerberinnen und Bewerber und
 - 2. die Namen der Mitglieder des Personalsenates, die an diesem Besetzungsvorschlag mitgewirkt haben.
 
@@ -499,14 +499,14 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 (2) Die Annahme einer Wahl ist vorbehaltlich der §§ 46a Abs. 5 und 46b Abs. 5 Amtspflicht.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40206045","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 45","id":"NOR40230451","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Beurkundung des Wahlvorganges und Bekanntgabe des Ergebnisses**
 § 45. (1) Über den Wahlvorgang ist eine Niederschrift aufzunehmen, die alles Wesentliche zu enthalten hat, von den Mitgliedern der Wahlkommission zu unterschreiben und mit dem Verzeichnis der Wahlberechtigten, den abgegebenen Stimmzetteln und den allfälligen Vollmachten bei den Justizverwaltungsakten aufzubewahren ist. Jeder Wahlberechtigte kann in diese Akten Einsicht nehmen.
 (2) Das Ergebnis der Wahl ist spätestens am dritten Arbeitstag nach der Wahl durch Aushang an der Gerichtstafel des Gerichtshofes kundzumachen. Außerdem ist es
 - 1. beim Gerichtshof erster Instanz dem Präsidenten des Oberlandesgerichtes,
-- 2. beim Oberlandesgericht (einschließlich der Wahlergebnisse der unterstellten Gerichtshöfe erster Instanz) dem Präsidenten des Obersten Gerichtshofes und dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz sowie
-- 3. beim Obersten Gerichtshof dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz
+- 2. beim Oberlandesgericht (einschließlich der Wahlergebnisse der unterstellten Gerichtshöfe erster Instanz) dem Präsidenten des Obersten Gerichtshofes und dem Bundesministerium für Justiz sowie
+- 3. beim Obersten Gerichtshof dem Bundesministerium für Justiz
 bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österreichischen Justizverwaltung“ zu verlautbaren.
 
 ## § 46
@@ -517,17 +517,17 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 (2) Über die Anfechtung einer bei einem Gerichtshof erster Instanz abgehaltenen Wahl entscheidet der Personalsenat des Oberlandesgerichtes, über die Anfechtung einer bei einem Oberlandesgericht oder beim Obersten Gerichtshof abgehaltenen Wahl entscheidet der Personalsenat des Obersten Gerichtshofes. Die Wahl ist neu durchzuführen, wenn es rechnerisch möglich ist, daß ohne den geltend gemachten Wahlanfechtungsgrund ein anderer Richter als Mitglied oder Ersatzmitglied gewählt gewesen wäre.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40206046","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 46a","id":"NOR40230452","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Sonderbestimmungen für die Außensenate bei den Oberlandesgerichten**
-§ 46a. (1) Sobald die Wahlergebnisse bei allen Gerichtshöfen erster Instanz eines Oberlandesgerichtssprengels endgültig feststehen, hat der Präsident des Oberlandesgerichtes die Wahlkommission des Oberlandesgerichtes und die Wahlmitglieder der Personalsenate der Gerichtshöfe erster Instanz dieses Oberlandesgerichtssprengels unter Anschluß der Wahlergebnisse dieser Gerichtshöfe und je einer Ausfertigung der beim Oberlandesgericht und bei den unterstellten Gerichtshöfen erster Instanz verwendeten Listen der wählbaren Richter zu einer Sitzung beim Oberlandesgericht einzuberufen, die an einem Arbeitstag im Dezember abzuhalten ist und in der die drei Außensenatsmitglieder und die sechs Außensenatsersatzmitglieder des Außensenates des Oberlandesgerichtes zu wählen sind. Falls ein Wahlmitglied verhindert ist, hat das nächstberufene Ersatzmitglied des Personalsenates des betreffenden Gerichtshofes erster Instanz teilzunehmen.
+§ 46a. (1) Sobald die Wahlergebnisse bei allen Gerichtshöfen erster Instanz eines Oberlandesgerichtssprengels endgültig feststehen, hat der Präsident des Oberlandesgerichtes die Wahlkommission des Oberlandesgerichtes und die Wahlmitglieder der Personalsenate der Gerichtshöfe erster Instanz dieses Oberlandesgerichtssprengels – unter Anschluß der Wahlergebnisse dieser Gerichtshöfe und je einer Ausfertigung der beim Oberlandesgericht und bei den unterstellten Gerichtshöfen erster Instanz verwendeten Listen der wählbaren Richter – zu einer Sitzung beim Oberlandesgericht einzuberufen, die an einem Arbeitstag im Dezember abzuhalten ist und in der die drei Außensenatsmitglieder und die sechs Außensenatsersatzmitglieder des Außensenates des Oberlandesgerichtes zu wählen sind. Falls ein Wahlmitglied verhindert ist, hat das nächstberufene Ersatzmitglied des Personalsenates des betreffenden Gerichtshofes erster Instanz teilzunehmen.
 (2) Wählbar sind alle Richter des Oberlandesgerichtssprengels, die in die bei den Personalsenatswahlen verwendeten Listen der wählbaren Richter eingetragen sind.
 (3) Das Wahlrecht ist durch Übergabe des in ein zur Verfügung gestelltes Wahlkuvert gesteckten amtlichen Stimmzettels an die Wahlkommission auszuüben. Es sind Stimmzettel nach dem Muster in der Anlage 3 zu verwenden.
 (4) Gewählt sind die Richter mit den drei höchsten Punktezahlen. Die sechs Richter mit den nächstniedrigeren Punktezahlen sind als Ersatzmitglieder gewählt.
 (5) Erreicht ein Wahlmitglied oder Ersatzmitglied eines Personalsenates eines Gerichtshofes erster Instanz so viele Wahlpunkte, daß es als Außensenatsmitglied oder Außensenatsersatzmitglied gewählt wäre, hat es gegenüber der Wahlkommission nach der vorläufigen Bekanntgabe des Wahlergebnisses unverzüglich zu erklären, ob es die Wahl annimmt. Diese Erklärung kann nicht widerrufen werden.
 (6) Nimmt ein Wahlmitglied die Wahl zum Außensenatsmitglied oder Außensenatsersatzmitglied an, so scheidet es als Wahlmitglied oder Ersatzmitglied des Personalsenates des Gerichtshofes erster Instanz aus.
-(7) Nimmt ein Wahlmitglied die Wahl zum Außensenatsmitglied (Außensenatsersatzmitglied) nicht an, gilt der Richter mit der nächstniedrigeren Punkteanzahl vorbehaltlich des Abs. 5 als gewählt.
-(8) Das Ergebnis der Wahl ist dem Präsidenten des Obersten Gerichtshofes und dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz bekanntzugeben.
+(7) Nimmt ein Wahlmitglied die Wahl zum Außensenatsmitglied (Außensenatsersatzmitglied) nicht an, gilt der Richter mit der nächstniedrigeren Punkteanzahl – vorbehaltlich des Abs. 5 – als gewählt.
+(8) Das Ergebnis der Wahl ist dem Präsidenten des Obersten Gerichtshofes und dem Bundesministerium für Justiz bekanntzugeben.
 (9) § 46 ist mit der Maßgabe anzuwenden, daß jeder wählbare Richter anfechtungsberechtigt ist. Über die Anfechtung der Wahl entscheidet der Personalsenat des Obersten Gerichtshofes.
 
 ## § 46b
@@ -563,7 +563,7 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 - 3. der Erledigungsvorschlag stimmeneinhellig angenommen wird und nicht einer der Stimmführer die Behandlung des Vorschlages in einer Vollsitzung verlangt.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40206047","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 49","id":"NOR40230454","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Geschäftsführung und Beschlußfassung des Personalsenates**
 § 49. (1) Den Vorsitz im Personalsenat hat der Präsident des Gerichtshofes, bei Verhinderung des Präsidenten sein Stellvertreter zu führen.
@@ -574,10 +574,10 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 (6) Der Berichterstatter hat seine Stimme zuerst, der Vorsitzende seine Stimme zuletzt abzugeben. Die anderen Mitglieder haben nach dem Lebensalter abzustimmen und zwar die älteren vor den jüngeren.
 (7) Die Urschrift jedes Beschlusses des Personalsenates ist vom Vorsitzenden und vom Berichterstatter zu unterschreiben, die damit das ordnungsgemäße Zustandekommen des Beschlusses beurkunden.
 (8) Mitteilungen über Beratung und Abstimmung im Zusammenhang mit Besetzungsvorschlägen sind untersagt.
-(9) Das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz hat die Veröffentlichung gemäß § 32 Abs. 7 durch die Angabe des Namens derjenigen Person zu ergänzen, die mit der ausgeschriebenen Funktion oder dem ausgeschriebenen Arbeitsplatz betraut wurde. Beide Veröffentlichungen haben gleichzeitig mindestens einen Monat auf der Internethomepage ersichtlich zu bleiben.
+(9) Das Bundesministerium für Justiz hat die Veröffentlichung gemäß § 32 Abs. 7 durch die Angabe des Namens derjenigen Person zu ergänzen, die mit der ausgeschriebenen Funktion oder dem ausgeschriebenen Arbeitsplatz betraut wurde. Beide Veröffentlichungen haben gleichzeitig mindestens einen Monat auf der Internethomepage ersichtlich zu bleiben.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40206048","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 50","id":"NOR40230455","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **V. ABSCHNITT**
 **Standesausweis und Dienstbeschreibung**
@@ -585,7 +585,7 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 § 50. (1) Über den Richter ist ein Standesausweis zu führen, in den alle für das Dienstverhältnis im allgemeinen und insbesondere für die Vorrückung und für die Bemessung des Ruhegenusses maßgebenden Umstände einzutragen sind.
 (2) Der Richter hat diese Umstände unmittelbar nach seinem Dienstantritt anzugeben und alle Veränderungen, soweit sie nicht auf Verfügungen einer vorgesetzten Stelle beruhen, anzuzeigen.
 (3) Der Richter hat das Recht, seinen Standesausweis einzusehen und abzuschreiben.
-(4) Nähere Bestimmungen über die Einrichtung des Standesausweises können durch Verordnung des Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz getroffen werden.
+(4) Nähere Bestimmungen über die Einrichtung des Standesausweises können durch Verordnung des Bundesministerium für Justiz getroffen werden.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12107816","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -930,7 +930,7 @@ Ein festes Gehalt gebührt:
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 153/2009)
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40206050","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 70","id":"NOR40230460","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Amtskleid**
 § 70. (1) Dem Richter ist bei seiner ersten Ernennung ein Amtskleid aus Bundesmitteln beizustellen.
@@ -943,7 +943,7 @@ Ein festes Gehalt gebührt:
 - 4. den Hofrat des Obersten Gerichtshofes;
 - 5. den Senatspräsidenten des Obersten Gerichtshofes und den Vizepräsidenten des Obersten Gerichtshofes;
 - 6. den Präsidenten des Obersten Gerichtshofes.
-(5) Die näheren Bestimmungen über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides hat das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz durch Verordnung zu erlassen.
+(5) Die näheren Bestimmungen über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides hat das Bundesministerium für Justiz durch Verordnung zu erlassen.
 
 ## § 70a
 <!-- {"label":"§ 70a","id":"NOR12116599","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -1257,10 +1257,10 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 (8) Soweit im Abs. 6 sowie in den Regelungen für die Planstellenbewirtschaftung gem. § 44 BHG 2013 des jährlichen Personalplans auf Gerichtshöfe erster Instanz abgestellt wird, sind darunter sinngemäß auch Bezirksgerichte mit zumindest zehn (ganzen) systemisierten Richterplanstellen zu verstehen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40206053","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 78","id":"NOR40230468","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Dienstzuteilung**
-§ 78. Der Richter kann mit seinem Einverständnis dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz, einer Staatsanwaltschaft oder einer anderen Dienststelle sowie dem Präsidenten eines anderen Gerichtshofes zur Besorgung von Verwaltungsaufgaben zugeteilt werden.
+§ 78. Der Richter kann mit seinem Einverständnis dem Bundesministerium für Justiz, einer Staatsanwaltschaft oder einer anderen Dienststelle sowie dem Präsidenten eines anderen Gerichtshofes zur Besorgung von Verwaltungsaufgaben zugeteilt werden.
 
 ## § 78a
 <!-- {"label":"§ 78a","id":"NOR40134127","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -1310,13 +1310,13 @@ ist für die Dauer dieser Funktion oder Mandatsausübung unter Entfall der Bezü
 § 84. Solange ein in den zeitlichen Ruhestand versetzter Richter Mitglied eines Verwaltungsgerichts ist, ruht sein allfälliger Anspruch auf einen Ruhebezug. Diesem Richter steht auch keine Abfertigung zu.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40206054","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 85","id":"NOR40230469","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Prüfung des Fortbestandes der Dienstunfähigkeit**
 **Reaktivierung**
 § 85. (1) Der im zeitlichen Ruhestand befindliche Richter hat seiner letzten Dienststelle jede erwerbsmäßige Tätigkeit vor ihrer Aufnahme zu melden.
 (2) Der wegen Dienstunfähigkeit in den zeitlichen Ruhestand versetzte Richter hat sich auf Anordnung seiner letzten Dienststelle einer ärztlichen Untersuchung zur Prüfung des Fortbestandes seiner Dienstunfähigkeit zu unterziehen. Bei dieser Prüfung ist insbesondere auch auf seine Tätigkeit im zeitlichen Ruhestand Bedacht zu nehmen.
-(3) Erlangt der Richter wieder die Dienstfähigkeit oder scheidet ein im zeitlichen Ruhestand befindlicher Richter aus einem Verwaltungsgericht aus, so kann er auf Grund eines Bewerbungsgesuches oder von Amts wegen, jedoch nach Einholung von Besetzungsvorschlägen der Personalsenate, durch Ernennung reaktiviert werden. Von Amts wegen darf der Richter nur durch Ernennung auf eine Planstelle an seinem letzten Dienstort und seiner letzten Gehaltsgruppe reaktiviert werden. Die Bundesministerin oder der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat darauf hinzuwirken, daß dem Richter, der wegen seiner Tätigkeit in einem Verwaltungsgericht in den zeitlichen Ruhestand versetzt worden ist, der Wechsel auf eine entsprechende Planstelle eines Richters gewahrt bleibt.
+(3) Erlangt der Richter wieder die Dienstfähigkeit oder scheidet ein im zeitlichen Ruhestand befindlicher Richter aus einem Verwaltungsgericht aus, so kann er auf Grund eines Bewerbungsgesuches oder von Amts wegen, jedoch nach Einholung von Besetzungsvorschlägen der Personalsenate, durch Ernennung reaktiviert werden. Von Amts wegen darf der Richter nur durch Ernennung auf eine Planstelle an seinem letzten Dienstort und seiner letzten Gehaltsgruppe reaktiviert werden. Die Bundesministerin oder der Bundesminister für Justiz hat darauf hinzuwirken, daß dem Richter, der wegen seiner Tätigkeit in einem Verwaltungsgericht in den zeitlichen Ruhestand versetzt worden ist, der Wechsel auf eine entsprechende Planstelle eines Richters gewahrt bleibt.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40145667","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
@@ -1366,12 +1366,12 @@ ist für die Dauer dieser Funktion oder Mandatsausübung unter Entfall der Bezü
 - 2. der Oberste Gerichtshof hinsichtlich aller übrigen Richter und als Rechtsmittelgericht hinsichtlich der in Z 1 genannten Richter.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40206056","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 91","id":"NOR40230471","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Aufforderung an den Richter**
 § 91. (1) Wenn die Gesamtbeurteilung des Richters für zwei aufeinanderfolgende Kalenderjahre auf nicht entsprechend lautet oder Umstände vorliegen, die die Vermutung begründen, daß der Richter die Aufnahmeerfordernisse nach § 2 Abs. 1 Z 2 und 3 nicht mehr erfüllt, so ist er schriftlich aufzufordern, binnen einem Monat nach Zustellung der Aufforderung seine Versetzung in den Ruhestand zum frühestmöglichen Wirksamkeitstermin (§ 89a) zu beantragen.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 120/2012)
-(3) Die Aufforderung hat der Präsident des Oberlandesgerichtes (Präsident des Obersten Gerichtshofes) hinsichtlich der ihm unterstellten Richter, bezüglich der übrigen Richter die Bundesministerin oder der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz zu erlassen.
+(3) Die Aufforderung hat der Präsident des Oberlandesgerichtes (Präsident des Obersten Gerichtshofes) hinsichtlich der ihm unterstellten Richter, bezüglich der übrigen Richter die Bundesministerin oder der Bundesminister für Justiz zu erlassen.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40145673","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
@@ -1528,13 +1528,13 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 - 5. der Oberste Gerichtshof für die Richterinnen und Richter des Obersten Gerichtshofes und für die Präsidentinnen oder Präsidenten und Vizepräsidentinnen oder Vizepräsidenten der Oberlandesgerichte sowie für die Mitglieder der Generalprokuratur und die Leiterinnen und Leiter sowie die Ersten Stellvertreterinnen und Stellvertreter der Leiterinnen und Leiter der Oberstaatsanwaltschaften.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40206057","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 112","id":"NOR40230472","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Besetzung des Disziplinargerichtes**
 § 112. (1) Das Disziplinargericht hat in einem Senat von drei Richterinnen oder Richtern, von denen eine oder einer den Vorsitz führt, zu verhandeln und zu entscheiden. Die Vorerhebungen und die Disziplinaruntersuchung sind von einem Mitglied des Disziplinargerichts als Untersuchungskommissärin oder Untersuchungskommissär durchzuführen.
 (2) Der Untersuchungskommissär kann in derselben Sache nicht Mitglied des Disziplinarsenates sein.
 (3) Der Personalsenat des Oberlandesgerichtes (Obersten Gerichtshofes) hat mit Wirkung vom 1. Jänner auf die Dauer von fünf Jahren einen Disziplinarsenat aus dem Personalstand dieses Gerichtshofes zusammenzusetzen und erforderlichenfalls im Laufe des Jahres für die Restlaufzeit des Senats zu ergänzen. Zugleich sind die oder der Vorsitzende, ihre oder seine Stellvertreter und die Ersatzmitglieder zu bestimmen. Die Zahl der Ersatzmitglieder hat mindestens zwei zu betragen. Sie haben im Falle der Verhinderung von Mitgliedern in den Disziplinarsenat einzutreten.
-(4) Die Zusammensetzung der Disziplinarsenate ist dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz, vom Präsidenten des Oberlandesgerichtes auch dem Obersten Gerichtshof anzuzeigen.
+(4) Die Zusammensetzung der Disziplinarsenate ist dem Bundesministerium für Justiz, vom Präsidenten des Oberlandesgerichtes auch dem Obersten Gerichtshof anzuzeigen.
 (5) Abweichend von Abs. 1 hat das Disziplinargericht beim Obersten Gerichtshof in einem Senat von fünf Richterinnen oder Richtern, von denen eine oder einer den Vorsitz führt, zu verhandeln und zu entscheiden.
 
 ## § 113
@@ -2176,7 +2176,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (3) Wird eine Richteramtsanwärterin oder ein Richteramtsanwärter unter Nachsichterteilung nach Abs. 2 ernannt, gilt mit dieser das zeitliche Definitivstellungserfordernis (§ 11 Abs. 1 Z 2 BDG 1979) als erfüllt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40206060","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 175","id":"NOR40230477","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Planstellen und Amtstitel**
 § 175. (1) Für Staatsanwälte sind nachstehende Planstellen und Amtstitel vorgesehen:
@@ -2197,7 +2197,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 - 2. Entlastung von Staatsanwälten, in deren Referaten Rückstände bestehen oder zu entstehen drohen,
 - 3. Vertretung von Staatsanwälten hinsichtlich jener Aufgaben, die sie wegen Bearbeitung von Akten ungewöhnlichen Umfangs nicht wahrnehmen können,
 - 4. Vertretung von suspendierten Staatsanwälten.
-(3) Ein Sprengelstaatsanwalt kann aus den im Abs. 2 angeführten Gründen mit Verfügung der Bundesministerin oder des Bundesministers für Verfassung, Reformen, Deregulierung und Justiz bis zu sechs Monate je Kalenderjahr einer Staatsanwaltschaft außerhalb des Oberstaatsanwaltschaftssprengels zur Dienstleistung zugeteilt werden.
+(3) Ein Sprengelstaatsanwalt kann aus den im Abs. 2 angeführten Gründen mit Verfügung der Bundesministerin oder des Bundesministers für Justiz bis zu sechs Monate je Kalenderjahr einer Staatsanwaltschaft außerhalb des Oberstaatsanwaltschaftssprengels zur Dienstleistung zugeteilt werden.
 (4) § 38 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, ist auf Staatsanwälte mit der Maßgabe anzuwenden, dass eine Versetzung nur zu einer anderen Staatsanwaltschaft zulässig ist.
 
 ## § 176
@@ -2213,60 +2213,60 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 - 5. den Leiter der Generalprokuratur.
 
 ## § 177
-<!-- {"label":"§ 177","id":"NOR40206061","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 177","id":"NOR40230478","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Ausschreibung der Planstellen**
 § 177. (1) Alle Planstellen von Staatsanwälten sind vor ihrer Besetzung auszuschreiben.
-(2) Die Ausschreibung der Planstelle des Leiters der Generalprokuratur sowie die Ausschreibung der Planstellen der Leiter der Oberstaatsanwaltschaften hat das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz zu veranlassen.
-(3) Mit Ermächtigung des Bundesministeriums für Verfassung, Reformen, Deregulierung und Justiz haben der Leiter der Generalprokuratur die Ausschreibung der übrigen Planstellen bei der Generalprokuratur und der Leiter der Oberstaatsanwaltschaft die Ausschreibung der übrigen Planstellen im Bereich der Oberstaatsanwaltschaft zu veranlassen.
+(2) Die Ausschreibung der Planstelle des Leiters der Generalprokuratur sowie die Ausschreibung der Planstellen der Leiter der Oberstaatsanwaltschaften hat das Bundesministerium für Justiz zu veranlassen.
+(3) Mit Ermächtigung des Bundesministeriums für Justiz haben der Leiter der Generalprokuratur die Ausschreibung der übrigen Planstellen bei der Generalprokuratur und der Leiter der Oberstaatsanwaltschaft die Ausschreibung der übrigen Planstellen im Bereich der Oberstaatsanwaltschaft zu veranlassen.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR40206062","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 178","id":"NOR40230479","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 178. (1) Die Ausschreibung hat die staatsanwaltschaftliche Planstelle zu bezeichnen und den Hinweis zu enthalten, dass Bewerber die gesetzlichen Voraussetzungen für die Ernennung zum Staatsanwalt erfüllen müssen.
 (2) Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monats nach Freiwerden der Planstelle zu erfolgen.
-(3) Die Ausschreibung hat auf der beim Bundesministerium für öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ und zusätzlich im Amtsblatt zur Wiener Zeitung zu erfolgen. Sie kann daneben auch auf andere geeignete Weise verlautbart werden.
+(3) Die Ausschreibung hat auf der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ und zusätzlich im Amtsblatt zur Wiener Zeitung zu erfolgen. Sie kann daneben auch auf andere geeignete Weise verlautbart werden.
 (4) Für die Überreichung der Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als einen Monat betragen soll.
 (5) Sobald eine Staatsanwältin, die bei Justizbehörden in den Ländern, oder bei der Generalprokuratur verwendet wird, die beabsichtigte Inanspruchnahme einer Karenz nach dem MSchG meldet, kann die Ausschreibung der nach dem Allgemeinen Teil des jährlichen Personalplans hiefür vorgesehenen Ersatzplanstelle erfolgen. Die Planstelle kann frühestens mit dem Beginn der mutterschutzbedingten Abwesenheit der Staatsanwältin besetzt werden.
 
 ## § 179
-<!-- {"label":"§ 179","id":"NOR40206063","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 179","id":"NOR40230480","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Bewerbungsgesuche**
 § 179. (1) Bewerbungsgesuche sind an jene Dienstbehörde zu richten, die die Ausschreibung veranlasst hat. Staatsanwälte, Richter und Beamte des Dienststandes haben ihr Bewerbungsgesuch im Dienstweg einzubringen; die vorgesetzten Dienststellenleiter haben Äußerungen zur Eignung des Bewerbers abzugeben.
-(2) Bewerber, die weder Staatsanwälte noch Richter oder Beamte des Bundesministeriums für Verfassung, Reformen, Deregulierung und Justiz sind, haben in ihrem Bewerbungsgesuch die Erfüllung der Erfordernisse für die Ernennung zum Staatsanwalt nachzuweisen.
+(2) Bewerber, die weder Staatsanwälte noch Richter oder Beamte des Bundesministeriums für Justiz sind, haben in ihrem Bewerbungsgesuch die Erfüllung der Erfordernisse für die Ernennung zum Staatsanwalt nachzuweisen.
 (3) Die Dienstbehörde, von der die Ausschreibung veranlasst wurde, hat das Bewerbungsgesuch an die nach den Bestimmungen dieses Bundesgesetzes zuständige Personalkommission zur Begutachtung der Eignung der Bewerber weiterzuleiten.
 
 ## § 180
-<!-- {"label":"§ 180","id":"NOR40206064","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 180","id":"NOR40230481","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Personalkommissionen**
-§ 180. (1) Beim Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz, bei der Generalprokuratur und bei den Oberstaatsanwaltschaften ist je eine Kommission einzurichten, die die eingelangten Bewerbungsgesuche zu prüfen und sich – soweit erforderlich, im Rahmen einer persönlichen Aussprache mit dem Bewerber – einen Eindruck von der Gesamtpersönlichkeit des Bewerbers zu verschaffen hat (Personalkommission).
-(2) Die Personalkommission hat nach Durchführung der erforderlichen Erhebungen und unter Berücksichtigung von deren Ergebnissen der Bundesministerin oder dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz einen Vorschlag unter sinngemäßer Anwendung des § 33 zu erstatten.
-(3) Unverzüglich nach Einlangen der Vorschläge sind auf der Internethomepage des Bundesministeriums für Verfassung, Reformen, Deregulierung und Justiz zu veröffentlichen:
+§ 180. (1) Beim Bundesministerium für Justiz, bei der Generalprokuratur und bei den Oberstaatsanwaltschaften ist je eine Kommission einzurichten, die die eingelangten Bewerbungsgesuche zu prüfen und sich – soweit erforderlich, im Rahmen einer persönlichen Aussprache mit dem Bewerber – einen Eindruck von der Gesamtpersönlichkeit des Bewerbers zu verschaffen hat (Personalkommission).
+(2) Die Personalkommission hat nach Durchführung der erforderlichen Erhebungen und unter Berücksichtigung von deren Ergebnissen der Bundesministerin oder dem Bundesminister für Justiz einen Vorschlag unter sinngemäßer Anwendung des § 33 zu erstatten.
+(3) Unverzüglich nach Einlangen der Vorschläge sind auf der Internethomepage des Bundesministeriums für Justiz zu veröffentlichen:
 - 1. geschlechterweise aufgeschlüsselt die Anzahl der für die Ausübung der ausgeschriebenen Funktion oder die Erfüllung der Aufgaben des ausgeschriebenen Arbeitsplatzes als geeignet angesehenen Bewerberinnen und Bewerber und
 - 2. die Namen der Mitglieder der Personalkommission, die an diesem Vorschlag mitgewirkt haben.
-(4) Das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz hat die Veröffentlichung gemäß Abs. 3 durch die Angabe des Namens derjenigen Person zu ergänzen, die mit der ausgeschriebenen Funktion oder dem ausgeschriebenen Arbeitsplatz betraut wurde. Beide Veröffentlichungen haben gleichzeitig mindestens einen Monat auf der Internethomepage ersichtlich zu bleiben.
+(4) Das Bundesministerium für Justiz hat die Veröffentlichung gemäß Abs. 3 durch die Angabe des Namens derjenigen Person zu ergänzen, die mit der ausgeschriebenen Funktion oder dem ausgeschriebenen Arbeitsplatz betraut wurde. Beide Veröffentlichungen haben gleichzeitig mindestens einen Monat auf der Internethomepage ersichtlich zu bleiben.
 (5) Die Mitglieder der Personalkommissionen sind in Ausübung dieses Amtes selbständig und unabhängig.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40206065","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 181","id":"NOR40230482","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
-§ 181. (1) Die Personalkommission beim Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz ist mit Wirkung vom 1. Juli auf die Dauer von jeweils fünf Jahren einzurichten. Sie ist zur Erstattung des Vorschlages für die Besetzung der Planstellen des Leiters der Oberstaatsanwaltschaft und des Leiters der Generalprokuratur zuständig.
+§ 181. (1) Die Personalkommission beim Bundesministerium für Justiz ist mit Wirkung vom 1. Juli auf die Dauer von jeweils fünf Jahren einzurichten. Sie ist zur Erstattung des Vorschlages für die Besetzung der Planstellen des Leiters der Oberstaatsanwaltschaft und des Leiters der Generalprokuratur zuständig.
 (2) Die Personalkommissionen bei der Generalprokuratur und bei der Oberstaatsanwaltschaft sind auf Dauer einzurichten.
 (3) Die Personalkommission bei der Generalprokuratur ist zur Erstattung des Vorschlages für die Besetzung der Planstellen bei der Generalprokuratur mit Ausnahme der Planstelle des Leiters der Generalprokuratur zuständig.
 (4) Die Personalkommission bei der Oberstaatsanwaltschaft ist zur Erstattung des Vorschlages für die Besetzung der gemäß § 177 Abs. 3 vom Leiter der Oberstaatsanwaltschaft auszuschreibenden Planstellen zuständig.
 
 ## § 182
-<!-- {"label":"§ 182","id":"NOR40206066","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 182","id":"NOR40230483","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 182. (1) Jede Personalkommission besteht aus vier Mitgliedern. Alle Mitglieder der Personalkommission müssen die Erfordernisse für die Ernennung zum Staatsanwalt erfüllen.
-(2) Die Bundesministerin oder der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat in die Personalkommission beim Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz ein weibliches und ein männliches Mitglied zu entsenden und dabei eines dieser Mitglieder zum Vorsitzenden der Personalkommission zu bestimmen.
+(2) Die Bundesministerin oder der Bundesminister für Justiz hat in die Personalkommission beim Bundesministerium für Justiz ein weibliches und ein männliches Mitglied zu entsenden und dabei eines dieser Mitglieder zum Vorsitzenden der Personalkommission zu bestimmen.
 (3) Der Personalkommission bei der Generalprokuratur gehören der Leiter der Generalprokuratur und derjenige Erste Stellvertreter des Leiters der Generalprokuratur kraft Amtes als Mitglieder an, der die längste Dienstzeit auf dieser Planstelle aufweist; bei gleich langer Dauer dieser Dienstzeit entscheidet die längere Dienstzeit als Richterin oder Richter und Staatsanwältin oder Staatsanwalt. Der Leiter der Generalprokuratur ist Vorsitzender der Personalkommission.
 (4) Der Personalkommission bei der Oberstaatsanwaltschaft gehören der Leiter der Oberstaatsanwaltschaft und derjenige Leiter einer Staatsanwaltschaft kraft Amtes als Mitglieder an, in deren Sprengel die zu besetzende Planstelle systemisiert ist, bei Besetzung der Planstellen eines Sprengelstaatsanwaltes, des Leiters einer Staatsanwaltschaft und eines Stellvertreters des Leiters der Oberstaatsanwaltschaft aber der Behördenleiter, der die längste Dienstzeit als Leiter der Staatsanwaltschaft aufweist; bei gleichlanger Dienstzeit als Leiter entscheidet die längere Dienstzeit als Richterin oder Richter und Staatsanwältin oder Staatsanwalt. Der Leiter der Oberstaatsanwaltschaft ist Vorsitzender der Personalkommission.
 (5) Die Gewerkschaft Öffentlicher Dienst hat je einen Staatsanwalt als Mitglied in jede Personalkommission zu entsenden.
 (6) Je ein weiterer Staatsanwalt ist als Mitglied zu entsenden:
-- 1. vom Zentralausschuss beim Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz für die Staatsanwälte in die Personalkommission beim Bundesministerium für Justiz,
+- 1. vom Zentralausschuss beim Bundesministerium für Justiz für die Staatsanwälte in die Personalkommission beim Bundesministerium für Justiz,
 - 2. von dem bei der Generalprokuratur errichteten Organ der gesetzlichen Personalvertretung der Staatsanwälte in die Personalkommission bei der Generalprokuratur und
 - 3. von dem bei der Oberstaatsanwaltschaft errichteten Organ der gesetzlichen Personalvertretung der Staatsanwälte in die Personalkommission bei der Oberstaatsanwaltschaft.
 
@@ -2286,20 +2286,20 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (3) Von den der Personalkommission bei der Oberstaatsanwaltschaft kraft Amtes angehörenden Leitern einer Staatsanwaltschaft wird im Verhinderungsfalle der Leiter, in dessen Sprengel die zu besetzende Planstelle systemisiert ist, durch seinen Ersten Stellvertreter, der Leiter einer Staatsanwaltschaft mit der längsten Dienstzeit durch den in der Länge der Dienstzeit folgenden, nicht verhinderten Leiter einer Staatsanwaltschaft vertreten.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR40206067","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 185","id":"NOR40230484","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
-§ 185. (1) Für jedes von der Bundesministerin oder dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz, von der Gewerkschaft Öffentlicher Dienst und von der gesetzlichen Personalvertretung der Staatsanwälte in die Personalkommission entsendete Mitglied ist je ein Stellvertreter zu entsenden, der im Falle des Ruhens der Mitgliedschaft oder der sonstigen Verhinderung des Mitgliedes in die Kommission einzutreten hat. Die Vorschriften über die Entsendung der Mitglieder und deren Stellung gelten für die Stellvertreter sinngemäß.
+§ 185. (1) Für jedes von der Bundesministerin oder dem Bundesminister für Justiz, von der Gewerkschaft Öffentlicher Dienst und von der gesetzlichen Personalvertretung der Staatsanwälte in die Personalkommission entsendete Mitglied ist je ein Stellvertreter zu entsenden, der im Falle des Ruhens der Mitgliedschaft oder der sonstigen Verhinderung des Mitgliedes in die Kommission einzutreten hat. Die Vorschriften über die Entsendung der Mitglieder und deren Stellung gelten für die Stellvertreter sinngemäß.
 (2) Im Bedarfsfall ist die Personalkommission durch Neuentsendung von Mitgliedern zu ergänzen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40206068","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 186","id":"NOR40230485","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 186. (1) Auf das Verfahren der Personalkommission sind die Bestimmungen der §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32, 33, 45 und 46 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51/1991, sinngemäß anzuwenden.
 (2) Die Sitzungen der Personalkommission sind von deren Vorsitzendem einzuberufen und vorzubereiten.
 (3) Zur Beschlussfähigkeit der Personalkommission ist die Anwesenheit sämtlicher vier Mitglieder erforderlich.
 (4) Die Personalkommission hat ihre Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 (5) Bei der Abstimmung haben als erstes das von der gesetzlichen Personalvertretung der Staatsanwälte entsendete Mitglied, sodann das von der Gewerkschaft entsendete Mitglied, zuletzt der Vorsitzende seine Stimme abzugeben.
-(6) Die Personalkommission hat ihren Vorschlag innerhalb eines Monats nach Ablauf der Bewerbungsfrist der Bundesministerin oder dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz zu erstatten. Jedes Kommissionsmitglied, das bei der Abstimmung in der Minderheit geblieben ist, kann verlangen, dass auch seine Meinung samt Begründung im Vorschlag festgehalten werde.
+(6) Die Personalkommission hat ihren Vorschlag innerhalb eines Monats nach Ablauf der Bewerbungsfrist der Bundesministerin oder dem Bundesminister für Justiz zu erstatten. Jedes Kommissionsmitglied, das bei der Abstimmung in der Minderheit geblieben ist, kann verlangen, dass auch seine Meinung samt Begründung im Vorschlag festgehalten werde.
 (7) Steht der Bewerber in einem Dienstverhältnis zum Bund, so hat die Personalkommission das Recht, in seinen Standesausweis (Personalakt) sowie in die ihn betreffenden Leistungsfeststellungen und Dienstbeschreibungen Einsicht zu nehmen.
 
 ## § 187
@@ -2529,16 +2529,16 @@ Es beträgt:
 § 202. Wird ein Richter der Gehaltsgruppen I bis III zum Staatsanwalt ernannt, so ändern sich seine Gehaltsstufe und sein Vorrückungstermin nicht, sofern sich nicht aus § 190 Abs. 1 letzter Satz oder § 197 Abs. 5 oder 6 anderes ergibt.
 
 ## § 203
-<!-- {"label":"§ 203","id":"NOR40206069","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 203","id":"NOR40230491","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Dienstbeschreibung**
 § 203. (1) Die Staatsanwälte der Gehaltsgruppen St 1 und St 2 (I und II) mit Ausnahme der Ersten Stellvertreter der Leiter der Oberstaatsanwaltschaften und der Leiter der Staatsanwaltschaften sind für das zweite ihrer Ernennung folgende Kalenderjahr zu beschreiben. Im Übrigen gilt § 51 sinngemäß mit der Maßgabe, dass den Antrag auf Neubeschreibung eines Staatsanwalts im Falle des Vorliegens der Voraussetzungen (§ 51 Abs. 3) der Leiter der Oberstaatsanwaltschaft (der Leiter der Staatsanwaltschaft) zu stellen hat.
 (2) Für die Dienstbeschreibung der Staatsanwälte ist zuständig:
 - 1. die Personalkommission bei der Oberstaatsanwaltschaft hinsichtlich der Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft sowie der bei den unterstellten Staatsanwaltschaften und bei der Oberstaatsanwaltschaft verwendeten Staatsanwälte mit Ausnahme des Leiters und des (der) Ersten Stellvertreter des Leiters der Oberstaatsanwaltschaft;
 - 2. die Personalkommission bei der Generalprokuratur hinsichtlich der Mitglieder der Generalprokuratur mit Ausnahme des Leiters und der Ersten Stellvertreter des Leiters der Generalprokuratur;
-- 3. die Personalkommission beim Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz hinsichtlich der Leiter und Ersten Stellvertreter der Leiter der Oberstaatsanwaltschaften, des Leiters und der Ersten Stellvertreter des Leiters der Generalprokuratur sowie der in § 205 genannten Staatsanwälte.
+- 3. die Personalkommission beim Bundesministerium für Justiz hinsichtlich der Leiter und Ersten Stellvertreter der Leiter der Oberstaatsanwaltschaften, des Leiters und der Ersten Stellvertreter des Leiters der Generalprokuratur sowie der in § 205 genannten Staatsanwälte.
 (3) § 53 gilt mit der Maßgabe, dass vor der Beschlussfassung über die Dienstbeschreibung der bei den Staatsanwaltschaften verwendeten Staatsanwälte eine Äußerung des Leiters der Staatsanwaltschaft einzuholen ist.
-(4) Gegen die Gesamtbeurteilung in einer Dienstbeschreibung der Personalkommission bei einer Oberstaatsanwaltschaft kann der Staatsanwalt binnen zwei Wochen nach Zustellung der Mitteilung Beschwerde an die Personalkommission beim Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz erheben.
+(4) Gegen die Gesamtbeurteilung in einer Dienstbeschreibung der Personalkommission bei einer Oberstaatsanwaltschaft kann der Staatsanwalt binnen zwei Wochen nach Zustellung der Mitteilung Beschwerde an die Personalkommission beim Bundesministerium für Justiz erheben.
 (5) Die zum Standesausweis zu nehmende Ausfertigung der Dienstbeschreibung (§ 55 Abs. 4) ist vom Vorsitzenden der Personalkommission eigenhändig zu unterschreiben.
 (6) Der Staatsanwalt, dessen Gesamtbeurteilung für zwei aufeinanderfolgende Kalenderjahre auf nicht entsprechend lautet, ist mit der Rechtskraft der zweiten Feststellung entlassen.
 
@@ -2552,10 +2552,10 @@ Es beträgt:
 - 2. dem Ersten Stellvertreter des Leiters der WKStA in der Gehaltsgruppe St 2 eine Dienstzulage gemäß § 192 Z 2, in der Gehaltsgruppe II ein Zuschlag zur Dienstzulage gemäß § 199 Abs. 5 Z 2.
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR40206070","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 205","id":"NOR40230492","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
-**Staatsanwälte im Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz**
-§ 205. (1) In der Zentralstelle des Bundesministeriums für Verfassung, Reformen, Deregulierung und Justiz können die Planstellen der Verwendungsgruppe A 1, soweit im Folgenden nichts anderes bestimmt ist, nach Maßgabe der folgenden Zuordnung mit Staatsanwältinnen oder Staatsanwälten besetzt werden. Davon ausgenommen sind die Generaldirektion für den Strafvollzug und den Vollzug freiheitsentziehender Maßnahmen (Sektion II) sowie der Verfassungsdienst (Sektion V). Im Bereich der Generaldirektion für den Strafvollzug und den Vollzug freiheitsentziehender Maßnahmen (Sektion II) können diese Planstellen mit jenen Staatsanwältinnen oder Staatsanwälten besetzt werden, die zum Stichtag 1.1.2013 auf A 1-Planstellen in der Vollzugsdirektion bzw. der Abteilung III/1 in der Zentralstelle tätig waren:
+**Staatsanwälte im Bundesministerium für Justiz**
+§ 205. (1) In der Zentralstelle des Bundesministeriums für Justiz können die Planstellen der Verwendungsgruppe A 1, soweit im Folgenden nichts anderes bestimmt ist, nach Maßgabe der folgenden Zuordnung mit Staatsanwältinnen oder Staatsanwälten besetzt werden. Davon ausgenommen sind die Generaldirektion für den Strafvollzug und den Vollzug freiheitsentziehender Maßnahmen (Sektion II) sowie der Verfassungsdienst (Sektion V). Im Bereich der Generaldirektion für den Strafvollzug und den Vollzug freiheitsentziehender Maßnahmen (Sektion II) können diese Planstellen mit jenen Staatsanwältinnen oder Staatsanwälten besetzt werden, die zum Stichtag 1.1.2013 auf A 1-Planstellen in der Vollzugsdirektion bzw. der Abteilung III/1 in der Zentralstelle tätig waren:
 - 1. Funktionsgruppe 6: Leitender Staatsanwalt nach § 192 Z 4 oder nach § 199 Abs. 2 Z 3,
 - 2. Funktionsgruppe 5: Leitender Staatsanwalt nach § 192 Z 3 oder nach § 199 Abs. 2 Z 2,
 - 3. Funktionsgruppe 4: Oberstaatsanwalt,
@@ -2563,9 +2563,9 @@ Es beträgt:
 - 5. Funktionsgruppe 2: Staatsanwalt.
 (2) Auf die in Abs. 1 Z 4 genannten Staatsanwälte ist § 199 Abs. 3 mit Ausnahme der Wortfolgen „die bei einer Justizbehörde in den Ländern verwendet werden“ und „beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I“ anzuwenden.
 (3) Auf die Ausschreibung der Planstellen nach Abs. 1 sind § 177 Abs. 1 und 2, § 178 Abs. 1 bis 4, § 179, § 180, § 181 Abs. 1, § 182 Abs. 1, 2, 5, 6 Z 1, § 183 und die §§ 185 bis 189 anzuwenden.
-(4) Die Besetzung einer Planstelle in der Funktionsgruppe 4 mit einem Staatsanwalt hat zur Voraussetzung, dass der Betreffende eine achtjährige Praxis als Richter oder Staatsanwalt aufweist. Die Besetzung einer Planstelle in den Funktionsgruppen 2 und 3 mit einem Staatsanwalt hat zur Voraussetzung, dass der Betreffende eine einjährige Praxis als Richter bei einem Gericht oder als Staatsanwalt bei einer Staatsanwaltschaft und eine zweijährige Praxis in der Zentralleitung aufweist. Die Voraussetzung einer einjährigen Praxis als Richter bei einem Gericht oder als Staatsanwalt bei einer Staatsanwaltschaft entfällt für diejenigen Staatsanwälte und Beamten der Allgemeinen Verwaltung in der Verwendungsgruppe A, die zumindest seit 1. Jänner 1992 ohne Unterbrechung in der Zentralstelle des Bundesministeriums für Verfassung, Reformen, Deregulierung und Justiz ernannt sind.
+(4) Die Besetzung einer Planstelle in der Funktionsgruppe 4 mit einem Staatsanwalt hat zur Voraussetzung, dass der Betreffende eine achtjährige Praxis als Richter oder Staatsanwalt aufweist. Die Besetzung einer Planstelle in den Funktionsgruppen 2 und 3 mit einem Staatsanwalt hat zur Voraussetzung, dass der Betreffende eine einjährige Praxis als Richter bei einem Gericht oder als Staatsanwalt bei einer Staatsanwaltschaft und eine zweijährige Praxis in der Zentralleitung aufweist. Die Voraussetzung einer einjährigen Praxis als Richter bei einem Gericht oder als Staatsanwalt bei einer Staatsanwaltschaft entfällt für diejenigen Staatsanwälte und Beamten der Allgemeinen Verwaltung in der Verwendungsgruppe A, die zumindest seit 1. Jänner 1992 ohne Unterbrechung in der Zentralstelle des Bundesministeriums für Justiz ernannt sind.
 (5) Die für die Funktionsgruppen 2 bis 6 der Verwendungsgruppe A 1 in Betracht kommenden Bestimmungen der §§ 35 und 36 des GehG und der §§ 137 und 141a BDG 1979 sind auf die im Abs. 1 angeführten Staatsanwälte mit der Maßgabe anzuwenden, dass Bezugnahmen auf die Funktionsgruppen 2, 3, 4, 5 oder 6 der Verwendungsgruppe A 1 auch die gemäß Abs. 1 der entsprechenden Funktionsgruppe zugeordneten Verwendungen umfassen.
-(6) § 175 ist auf Staatsanwälte, die auf Planstellen im Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz ernannt sind, nicht anzuwenden.
+(6) § 175 ist auf Staatsanwälte, die auf Planstellen im Bundesministerium für Justiz ernannt sind, nicht anzuwenden.
 
 ## § 206
 <!-- {"label":"§ 206","id":"NOR40212334","since":"2018-12-23"} -->
@@ -2574,7 +2574,7 @@ Es beträgt:
 § 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind die §§ 4, 17 bis 19, 22, 43, 43a, 53a, 65 und 78e BDG 1979.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40206071","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 207","id":"NOR40230493","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **5. Teil**
 **Sonderbestimmungen für Richterinnen und Richter des Bundesverwaltungsgerichts und des Bundesfinanzgerichts**
@@ -2585,8 +2585,8 @@ Es beträgt:
 - 3. zumindest über eine fünfjährige juristische Berufserfahrung verfügt und
 - 4. für die mit der Ausübung der Tätigkeit einer Richterin oder eines Richters des Bundesverwaltungsgerichts oder des Bundesfinanzgerichts verbundenen Aufgaben persönlich und fachlich geeignet ist.
 - 5. Abweichend von Z 2 und 3 müssen die Richterinnen und Richter des Bundesfinanzgerichts ein einschlägiges Hochschulstudium, das dem Studium des österreichischen Rechts (§ 2a) in qualitativer und quantitativer Hinsicht entspricht, abgeschlossen haben und über eine fünfjährige einschlägige Berufserfahrung verfügen.
-(2) Vor der Ernennung der Präsidentin oder des Präsidenten oder der Vizepräsidentin oder des Vizepräsidenten ist die betreffende Planstelle von der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport, vor der Ernennung einer Richterin oder eines Richters von der Präsidentin oder vom Präsidenten zur allgemeinen Bewerbung auszuschreiben. Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monats nach Freiwerden der Planstelle zu erfolgen.
-(3) Die Ausschreibung ist auf der beim Bundesministerium für öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ und zusätzlich im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen. Die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden.
+(2) Vor der Ernennung der Präsidentin oder des Präsidenten oder der Vizepräsidentin oder des Vizepräsidenten ist die betreffende Planstelle von der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport, vor der Ernennung einer Richterin oder eines Richters von der Präsidentin oder vom Präsidenten zur allgemeinen Bewerbung auszuschreiben. Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monats nach Freiwerden der Planstelle zu erfolgen.
+(3) Die Ausschreibung ist auf der beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ und zusätzlich im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen. Die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden.
 (4) Spätere Ernennungen gemäß § 25 Abs. 1 können bei Vorliegen der Voraussetzungen gemäß Abs. 1 Z 1 und Z 2 erfolgen, wenn die Richterin oder der Richter des Bundesverwaltungs- oder des Bundesfinanzgerichtes, eines Landesverwaltungsgerichtes oder des Verwaltungsgerichtshofes eine tatsächliche Dienstzeit von fünf Jahren als Richterin oder Richter zurückgelegt hat. Die in § 72 Abs. 5 angeführten Zeiten sind nicht einzurechnen.
 
 ## § 209
@@ -2837,10 +2837,10 @@ anzuwenden und
 (5) (Anm.: aufgehoben durch BGBl. I Nr. 32/2015)
 
 ## § 213
-<!-- {"label":"§ 213","id":"NOR40206073","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 213","id":"NOR40230495","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
-§ 213. (1) Mit der Vollziehung dieses Bundesgesetzes ist mit Ausnahme des 5. Teils die die Bundesministerin oder der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz im Einvernehmen mit den beteiligten Bundesministerinnen und Bundesministern betraut.
-(2) Mit der Vollziehung des 5. Teils dieses Bundesgesetzes ist in Angelegenheiten des Bundesverwaltungsgerichtes die Bundesministerin oder der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz und in Angelegenheiten des Bundesfinanzgerichtes die Bundesministerin für Finanzen oder der Bundesminister für Finanzen betraut.
+§ 213. (1) Mit der Vollziehung dieses Bundesgesetzes ist mit Ausnahme des 5. Teils die die Bundesministerin oder der Bundesminister für Justiz im Einvernehmen mit den beteiligten Bundesministerinnen und Bundesministern betraut.
+(2) Mit der Vollziehung des 5. Teils dieses Bundesgesetzes ist in Angelegenheiten des Bundesverwaltungsgerichtes die Bundesministerin oder der Bundesminister für Justiz und in Angelegenheiten des Bundesfinanzgerichtes die Bundesministerin für Finanzen oder der Bundesminister für Finanzen betraut.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40125862","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
