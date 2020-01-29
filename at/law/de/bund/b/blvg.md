@@ -117,12 +117,12 @@ mit wöchentlich unterschiedlichem Beschäftigungsausmaß mit der Maßgabe anzuw
 sind Unterrichtsstunden, die stundenplanmäßig um oder nach 18.45 Uhr beginnen, mit 4/3 des in § 2 Abs. 1 vorgesehenen Ausmaßes zu werten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40205866","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40229435","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 6. Soweit für einzelne Unterrichtsgegenstände lehrplanmäßig nicht die Erteilung wöchentlicher Unterrichtsstunden Wochenstunden), sondern
 - 1. nur die Abhaltung von Exkursionen oder tageweisen Lehrveranstaltungen oder
 - 2. Fernunterricht
-vorgesehen ist, hat der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport unter Bedachtnahme auf die Inanspruchnahme des Lehrers bei diesen Lehrveranstaltungen das Ausmaß der Anrechnung auf die Lehrverpflichtung allgemein durch Verordnung oder im Einzelfall zu bestimmen.
+vorgesehen ist, hat der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport unter Bedachtnahme auf die Inanspruchnahme des Lehrers bei diesen Lehrveranstaltungen das Ausmaß der Anrechnung auf die Lehrverpflichtung allgemein durch Verordnung oder im Einzelfall zu bestimmen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40197101","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -157,7 +157,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (Anm.: Abs. 8 und 9 aufgehoben durch BGBl. I Nr. 61/1997)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40220076","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40229436","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Einrechnung von Nebenleistungen**
 § 9. (1) Die Tätigkeit des Lehrers, der mit der verwaltungsmäßigen Unterstützung des Direktors betraut ist, wird als eine halbe Wochenstunde der Lehrverpflichtungsgruppe III je Klasse der Schule in die Lehrverpflichtung eingerechnet.
@@ -185,7 +185,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (3) Inwieweit Nebenleistungen, für die keine Vergütungen vorgesehen sind und die
 - 1. vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden und
 - 2. durch die Bestimmungen dieses Bundesgesetzes nicht erfasst sind,
-in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Lehrers im Vergleich zu den in den Bestimmungen dieses Bundesgesetzes angeführten Leistungen.
+in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Lehrers im Vergleich zu den in den Bestimmungen dieses Bundesgesetzes angeführten Leistungen.
 (3a) Der Schulleiter kann unter Berücksichtigung der unterschiedlichen Belastung der Lehrer durch die Nebenleistungen eine andere Verteilung der Einrechnungen vornehmen, die für die betreffende Schule nach den Bestimmungen dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung vorgesehen sind. Er hat hiebei im Einvernehmen mit dem Dienststellenausschuss vorzugehen.
 (3b) Zusätzlich zu den auf Grund einer Verordnung gemäß Abs. 3 an einer Schule zustehenden Einrechnungen kann der Schulleiter für die pädagogisch-fachliche Betreuung der für den lehrplanmäßigen Unterricht verwendeten Informationstechnologie-Arbeitsplätze an mittleren und höheren Schulen
 - 1. mit mindestens 11 Klassen eine Einrechnung von einer Wochenstunde,
@@ -202,7 +202,7 @@ der Lehrverpflichtungsgruppe II je Schule in die Lehrverpflichtung eines Lehrers
 § 9a. Die von einem Unterrichtspraktikanten in einem Unterrichtsgegenstand zu haltenden Unterrichtsstunden sind in die Lehrverpflichtung des Lehrers einzurechnen, der mit der Betreuung des Unterrichtspraktikanten im betreffenden Unterrichtsgegenstand betraut ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40205868","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40229437","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Einrechnung von Erziehertätigkeiten und Aufsichtsführung in die Lehrverpflichtung**
 § 10. (1) Die Erziehertätigkeit der Lehrer (Erzieher) an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten ist, soweit in den folgenden Absätzen nicht anderes bestimmt wird, je Beschäftigungsstunde in der Woche mit 0,5 Werteinheiten auf die Lehrverpflichtung anzurechnen beziehungsweise zu vergüten. Beschäftigungsstunde ist eine Stunde, in der der Erzieher nach der bestehenden Diensteinteilung mit der Betreuung und Beaufsichtigung von Zöglingen außerhalb der Zeit des Nachtdienstes (Abs. 3) und der im Abs. 6 angeführten Dienstleistung beauftragt ist und die nicht durch die Erzieherzulage gemäß § 60a des Gehaltsgesetzes 1956 abgegolten wird.
@@ -221,7 +221,7 @@ auf die Lehrverpflichtung anzurechnen beziehungsweise zu vergüten.
 (10) Inwieweit Nebenleistungen, die vom Erzieher außerhalb
 - 1. der gemäß Abs. 1 bis 7 und 9 genannten Leistungen und
 - 2. der durch die Erzieherzulage gemäß § 60a des Gehaltsgesetzes 1956 abgegoltenen Leistungen
-erbracht werden, in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Erziehers im Vergleich zu den im § 9 angeführten Leistungen.
+erbracht werden, in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Erziehers im Vergleich zu den im § 9 angeführten Leistungen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40205869","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
