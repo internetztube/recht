@@ -257,7 +257,7 @@ innehaben, mit Ausnahme der Bediensteten der Finanzprokuratur, der Bundesfinanza
 - 1. beim Bundesministerium für Inneres zwei, und zwar je einer für
   - a) die Bediensteten der Landespolizeidirektionen einschließlich der ihnen nachgeordneten Dienststellen, soweit diese nicht unter lit. b fallen, des Bundeskriminalamtes, der Sondereinheit Einsatzkommando Cobra/Direktion für Spezialeinheiten, des Bundesamts für Verfassungsschutz und Terrorismusbekämpfung, der Sicherheitsakademie einschließlich der ihr nachgeordneten Bildungszentren sowie die den Besoldungsgruppen Exekutivdienst oder Wachebeamte angehörenden bzw. in vertraglicher Verwendung als Exekutivbedienstete stehenden Bediensteten der Zentralleitung (Zentralausschuss für die Bediensteten des öffentlichen Sicherheitswesens),
   - b) die sonstigen Bediensteten bei der Zentralleitung des Bundesministeriums für Inneres, soweit diese nicht unter lit. a fallen, die Bediensteten der dem Geschäftsbereich B zugeordneten Büros, der sicherheits- und verwaltungspolizeilichen Abteilungen, der Polizeikommissariate der Landespolizeidirektionen, der Personalabteilung und der nicht der Besoldungsgruppen Exekutivdienst oder Wachebeamte angehörenden oder nicht in vertraglicher Verwendung als Exekutivbedienstete stehenden Bediensteten der Logistikabteilung der Landespolizeidirektion Wien, sowie die Bediensteten des Bundesamts für Fremdenwesen und Asyl (Zentralausschuss für die Bediensteten der Sicherheitsverwaltung),
-- 2. beim Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz vier, und zwar je einer für
+- 2. beim Bundesministerium für Justiz vier, und zwar je einer für
   - a) die Staatsanwältinnen oder Staatsanwälte,
   - b) die Beamtinnen oder Beamten des Allgemeinen Verwaltungsdienstes und des Exekutivdienstes sowie die Vertragsbediensteten der Planstellenbereiche Justizbehörden in den Ländern und Zentralleitung,
   - c) die Bediensteten des Exekutivdienstes der Justizanstalten,
@@ -269,7 +269,7 @@ innehaben, mit Ausnahme der Bediensteten der Finanzprokuratur, der Bundesfinanza
   - d) die beim Bundesministerium für Bildung, Wissenschaft und Forschung und den nachgeordneten Dienststellen verwendeten Bundesbediensteten (ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrerinnen oder Bundeslehrer und Bundeserzieherinnen oder Bundeserzieher und die an Pädagogischen Hochschulen und Einrichtungen gemäß § 4 des Hochschulgesetzes 2005 verwendeten Hochschullehrpersonen),
   - e) die Universitätslehrerinnen und Universitätslehrer der Ämter der Universitäten,
   - f) die Bediensteten im Bereich der Angelegenheiten der Wissenschaft und Forschung, an den zugehörigen nachgeordneten Dienststellen und an den wissenschaftlichen Anstalten, Bedienstete der Ämter der Universitäten mit Ausnahme der Universitätslehrerinnen und Universitätslehrer,
-- 4. beim Bundesministerium für Verkehr, Innovation und Technologie zwei, und zwar je einer für
+- 4. beim Bundesministerium für Landwirtschaft, Regionen und Tourismus zwei, und zwar je einer für
   - a) die Bediensteten mit Ausnahme der Fernmeldebehörde und
   - b) die Bediensteten der Fernmeldebehörde,
 - 5. bei den übrigen Bundesministerien je einer.
