@@ -37,7 +37,7 @@ Die Entwicklung neuer Planzeichen darf nur durch das Amt der Burgenländischen L
 (3) Jede Änderung des Digitalen Flächenwidmungsplanes samt den dazugehörigen Erläuterungen ist auf einem neuen Datenträger mit dem gesamten Digitalen Flächenwidmungsplan einer Gemeinde der Landesregierung vorzulegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40017647","since":"2016-01-22","amended_by":"LGBl. Nr. 2/2016"} -->
+<!-- {"label":"§ 3","id":"LBG40022190","since":"2020-01-31","amended_by":"LGBl. Nr. 4/2020"} -->
 
 **§ 3**
 **In-Kraft-Treten**
@@ -47,8 +47,9 @@ Die Entwicklung neuer Planzeichen darf nur durch das Amt der Burgenländischen L
 - 1. Die Verordnung tritt mit dem der Verlautbarung folgenden Tag in Kraft.
 - 2. Die in § 1 Abs. 4 genannte Anlage bildet einen wesentlichen Bestandteil dieser und wird gemäß § 6 des Bgld. Verlautbarungsgesetzes 1990 verlautbart. Sie ist während der Dauer der Wirksamkeit der Verordnung bei allen Bezirkshauptmannschaften und Magistraten des Landes Burgenland sowie bei der für die Vollziehung des Burgenländischen Raumplanungsgesetzes zuständigen Dienststelle des Amtes der Burgenländischen Landesregierung während der Amtsstunden zur öffentlichen Einsicht aufzulegen. Unabhängig von dieser Kundmachung ist die Anlage auch im Internet unter http://e-government.bgld.gv.at/landesrecht abrufbar.
 (4) Die Anlage in der Fassung der Verordnung LGBl. Nr. 2/2016 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(5) Die Anlage in der Fassung der Verordnung LGBl. Nr. 4/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40017648","since":"2016-01-22","amended_by":"LGBl. Nr. 2/2016"} -->
+<!-- {"label":"Anl. 1","id":"LBG40022191","since":"2020-01-31","amended_by":"LGBl. Nr. 4/2020"} -->
 
 **Anlage**
