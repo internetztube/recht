@@ -205,7 +205,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (3) Die Einsichtnahme in einen Personalakt und in mit Hilfe automatisierter Verfahren aufgezeichnete Daten der Bediensteten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung der oder des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40230400","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 11","id":"NOR40230401","since":"2020-02-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Fachausschüsse**
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
@@ -229,9 +229,9 @@ innehaben, mit Ausnahme der Bediensteten der Finanzprokuratur, der Bundesfinanza
   - a) für die Bediensteten der Burghauptmannschaft Österreich und der Bundesmobilienverwaltung sowie
   - b) für die Bediensteten des Bundesamtes für Eich- und Vermessungswesen,
 - 9. beim Bundesministerium für Arbeit, Familie und Jugend einer für die Bediensteten der Arbeitsinspektorate,
-- 10. beim Kommando Streitkräfte je einer für dessen Bedienstete im örtlichen Wirkungsbereich eines jeden Militärkommandos, ausgenommen die Bediensteten des Kommandos Luftraumüberwachung und der diesem nachgeordneten Dienststellen, des Kommandos Luftunterstützung und der diesem nachgeordneten Dienststellen, des Materialstabes Luft, der Flieger- und Fliegerabwehrtruppenschule und der Militärischen Servicezentren,
+- 10. beim Kommando Streitkräfte je einer für dessen Bedienstete im örtlichen Wirkungsbereich eines jeden Militärkommandos, ausgenommen die Bediensteten des Kommandos Luftraumüberwachung und der diesem nachgeordneten Dienststellen, des Kommandos Luftunterstützung und der diesem nachgeordneten Dienststellen, des Materialstabes Luft, der Flieger- und Fliegerabwehrtruppenschule,
 - 11. beim Kommando Streitkräfte einer und zwar für die Bediensteten des Kommandos Luftunterstützung und der diesem nachgeordneten Dienststellen, des Kommandos Luftraumüberwachung und der diesem nachgeordneten Dienststellen, des Materialstabes Luft und der Flieger- und Fliegerabwehrtruppenschule,
-- 12. beim Kommando Streitkräfte einer und zwar für die Bediensteten der Militärischen Servicezentren, dem Militärischen Immobilienmanagementzentrums und der diesem nachgeordneten Dienststellen und Dienststellenteile,
+- 12. beim Militärischen Immobilien Management,
 - 13. beim Kommando Streitkräftebasis.
 (Anm.: Z 14 aufgehoben durch Art. 15 Z 3, BGBl. I Nr. 102/2018)
 (1a) Im Anwendungsbereich des Abs. 1 Z 5 ist jener Fachausschuss zuständig, in dessen Wirkungsbereich die jeweilige Angelegenheit fällt. Sind unterschiedliche Schularten betroffen, die in den Zuständigkeitsbereich verschiedener Fachausschüsse fallen, haben die betroffenen Fachausschüsse einvernehmlich vorzugehen.
