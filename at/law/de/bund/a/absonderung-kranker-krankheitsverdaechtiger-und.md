@@ -44,10 +44,10 @@ Auch sind, nach Infektionskrankheiten getrennt, für Kranke, Krankheitsverdächt
 Es kann angeordnet werden, daß den für die Wartung und Pflege notwendigen Personen ein eigener, mit dem Krankenraume unmittelbar verbundener sanitär einwandfreier Schlafraum zur Verfügung stehe.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40173123","since":"2015-08-01","amended_by":"BGBl. II Nr. 215/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40220692","since":"2020-02-01","amended_by":"BGBl. II Nr. 21/2020"} -->
 
 **§ 4.**
-Bei Diphtherie, Abdominaltyphus, Paratyphus, Ruhr (Dysenterie), epidemischer Genickstarre, Flecktyphus, Blattern, asiatischer Cholera, Pest, Rückfalltyphus, gelbem Fieber, Rotz der Poliomyelitis anterior acuta, SARS (Severe Acute Respiratory Syndrome),viralem hämorrhagischem Fieber oder MERS-CoV (Middle East Respiratory Syndrome Coronavirus/“neues Corona-Virus“) sind die Kranken oder Krankheitsverdächtigen abzusondern und Influenzainfektion mit dem Virus A/H5N1 oder einem anderen Vogelgrippevirus. Bei Wochenbettfieber, Aussatz (Lepra) oder Wutkrankheit und wenn eine besondere Gefahr der Übertragung besteht, auch bei ägyptischer Augenentzündung (Trachom) oder Milzbrand, sind die Kranken abzusondern oder nach den Umständen des Falles lediglich bestimmten Verkehrsbeschränkungen zu unterwerfen. Bei Masern sind die Kranken und Krankheitsverdächtigen abzusondern oder nach den Umständen des Falles lediglich bestimmten Verkehrsbeschränkungen zu unterwerfen.
+Bei Diphtherie, Abdominaltyphus, Paratyphus, Ruhr (Dysenterie), epidemischer Genickstarre, Flecktyphus, Blattern, asiatischer Cholera, Pest, Rückfalltyphus, gelbem Fieber, Rotz der Poliomyelitis anterior acuta, SARS (Severe Acute Respiratory Syndrome),viralem hämorrhagischem Fieber oder MERS-CoV (Middle East Respiratory Syndrome Coronavirus/“neues Corona-Virus“) sind die Kranken oder Krankheitsverdächtigen abzusondern und Influenzainfektion mit dem Virus A/H5N1 oder einem anderen Vogelgrippevirus. Bei Wochenbettfieber, Aussatz (Lepra) oder Wutkrankheit und wenn eine besondere Gefahr der Übertragung besteht, auch bei ägyptischer Augenentzündung (Trachom) oder Milzbrand, sind die Kranken abzusondern oder nach den Umständen des Falles lediglich bestimmten Verkehrsbeschränkungen zu unterwerfen. Bei Masern oder Infektion mit 2019-nCoV (“2019 neuartiges Coronavirus„) sind die Kranken und Krankheitsverdächtigen abzusondern oder nach den Umständen des Falles lediglich bestimmten Verkehrsbeschränkungen zu unterwerfen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12129139","since":"1915-02-23"} -->
