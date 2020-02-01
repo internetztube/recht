@@ -95,13 +95,13 @@ language_status: "official"
 (3) Auf Verlangen der Bezirksverwaltungsbehörde sind alle Personen, wie insbesondere behandelnde Ärzte, Labors, Arbeitgeber, Familienangehörige und Personal von Gemeinschaftseinrichtungen, die zu den Erhebungen einen Beitrag leisten könnten, zur Auskunftserteilung verpflichtet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12129990","since":"1947-08-22"} -->
+<!-- {"label":"§ 6","id":"NOR40222476","since":"2020-02-01","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **II. HAUPTSTÜCK.**
 **Vorkehrungen zur Verhütung und Bekämpfung anzeigepflichtiger Krankheiten.**
 **Einleitung von Vorkehrungen bei Auftreten anzeigepflichtiger Krankheiten.**
 § 6. (1) Über jeden Fall einer anzeigepflichtigen Krankheit sowie über jeden Verdachtsfall einer solchen Krankheit sind, neben den nach § 5 etwa erforderlichen Erhebungen, ohne Verzug die zur Verhütung der Weiterverbreitung der betreffenden Krankheit notwendigen Vorkehrungen im Sinne der folgenden Bestimmungen für die Dauer der Ansteckungsgefahr zu treffen.
-(2) Zur allgemeinen Kenntnis bestimmte Anordnungen sind in jeder Gemeinde des betroffenen Gebietes in ortsüblicher Weise und nach Erfordernis in den zu amtlichen Kundmachungen bestimmten Zeitungen zu verlautbaren. In der gleichen Weise ist auch die Aufhebung solcher Anordnungen ohne Verzug kundzumachen.
+(2) Verordnungen der Bezirksverwaltungsbehörden sind in elektronischer Form auf der Internetseite der Behörde kundzumachen; sie können ohne Auswirkung auf die Kundmachung auch in anderer Form veröffentlicht werden, insbesondere durch Anschlag an der Amtstafel der Behörde oder an der Amtstafel der Gemeinden des betroffenen Gebiets.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40185448","since":"2016-07-31","amended_by":"BGBl. I Nr. 63/2016"} -->
