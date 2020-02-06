@@ -26,9 +26,9 @@ language_status: "official"
 verfügen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40052100","since":"2004-05-18"} -->
+<!-- {"label":"§ 3","id":"NOR40220706","since":"2020-02-06","amended_by":"BGBl. II Nr. 23/2020"} -->
 
-§ 3. (1) Die Ethikkommission muss über ausreichende Erfahrung in der Beurteilung von klinischen Prüfungen in einer Vielzahl repräsentativer unterschiedlicher Sonderfächer verfügen. Diese ist dann gegeben, wenn die Ethikkommission seit mindestens drei Jahren besteht und in dieser Zeit eine größere Zahl von klinischen Prüfungen verschiedener Phasen beurteilt hat.
+§ 3. (1) Die Ethikkommission muss über ausreichende Erfahrung in der Beurteilung von klinischen Prüfungen in einer Vielzahl repräsentativer unterschiedlicher Sonderfächer verfügen. Diese ist dann gegeben, wenn die Ethikkommission – oder ihre Rechtsvorgängerin – seit mindestens drei Jahren besteht und in dieser Zeit eine größere Zahl von klinischen Prüfungen verschiedener Phasen beurteilt hat.
 (2) Für Fälle, in denen die Expertise der Mitglieder zur Beurteilung nicht ausreicht, hat die Ethikkommission unter Berücksichtigung der im Arzneimittelgesetz genannten Fristen über ein Verfahren zur Beiziehung externer Experten zu verfügen.
 
 ## § 4
