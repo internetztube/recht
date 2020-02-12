@@ -92,11 +92,12 @@ Den in Anlage 4 angeführten Meldepflichtigen wird in Ausübung des Wahlrechts g
 Meldepflichtige sind verpflichtet, ihre Meldungen gemäß der AnaCredit-Verordnung und der gegenständlichen Verordnung in standardisierter Form mittels elektronischer Übermittlung an die Oesterreichische Nationalbank zu erstatten. Die Übermittlung muss bestimmten, von der Oesterreichischen Nationalbank auf ihrer Homepage bekannt gegebenen Mindestanforderungen entsprechen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40199404","since":"2017-12-05"} -->
+<!-- {"label":"§ 11","id":"NOR40220741","since":"2020-02-12","amended_by":"BGBl. II Nr. 26/2020"} -->
 
 **§ 11 Inkrafttreten**
 Die gegenständliche Verordnung tritt mit dem auf ihre Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft.
 Abweichend von § 7 hat die Erstmeldung einer Gegenpartei, bei der im Zeitraum von 31. Dezember 2017 bis 31. Jänner 2018 erstmals eine Meldepflicht gemäß § 3 Abs. 1 dieser Verordnung entsteht, bis 15. Februar 2018 zu erfolgen.
+§ 7 Abs. 2 und 3 in der Fassung BGBl. II Nr. 26/2020 treten mit 30. März 2020 in Kraft und sind erstmals auf Meldungen zum Meldestichtag 31. März 2020 anzuwenden. § 7 Abs. 2 und 3 in der Fassung BGBl. II Nr. 26/2020 sind letztmals auf Meldungen zum Meldestichtag 30. Juni 2021 anzuwenden, mit 1. Juli 2021 treten § 7 Abs. 2 und 3 in der Fassung BGBl. II Nr. 349/2017 wieder in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40199405","since":"2017-12-05"} -->
