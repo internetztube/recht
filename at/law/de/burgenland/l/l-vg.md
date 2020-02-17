@@ -539,11 +539,11 @@ Der Landtag hat auf Beschluß oder auf Verlangen von mindestens einem Drittel se
 (4) Die im Absatz 2 bezeichneten Verordnungen dürfen jedenfalls nicht eine Abänderung landesverfassungsgesetzlicher Bestimmungen bedeuten und weder eine dauernde finanzielle Belastung des Landes, noch eine finanzielle Belastung des Bundes oder der Gemeinden, noch finanzielle Verpflichtungen der Staatsbürger, noch eine Veräußerung von Landeseigentum, noch Maßnahmen in Angelegenheiten des Arbeiterrechtes sowie Arbeiter- und Angestelltenschutzes, soweit es sich um land- und forstwirtschaftliche Arbeiter und Angestellte handelt, noch endlich solche in Angelegenheiten der Kammern für Arbeiter und Angestellte auf land- und forstwirtschaftlichem Gebiet zum Gegenstand haben.
 
 ## Art. 51
-<!-- {"label":"Art. 51","id":"LBG40016831","since":"2015-07-09","amended_by":"LGBl. Nr. 64/2014"} -->
+<!-- {"label":"Art. 51","id":"LBG40016841","since":"2020-02-17","amended_by":"LGBl. Nr. 64/2014"} -->
 
 **Artikel 51**
 **Zusammensetzung**
-(1) Die Landesregierung besteht aus dem Landeshauptmann, dem Landeshauptmann-Stellvertreter sowie mindestens drei und höchstens fünf weiteren Mitgliedern, die den Titel Landesrat führen.
+(1) Die Landesregierung besteht aus dem Landeshauptmann, dem Landeshauptmann-Stellvertreter und drei weiteren Mitgliedern, die den Titel Landesrat führen.
 (2) Die Mitglieder der Landesregierung müssen zum Landtag wählbar sein.
 
 ## Art. 52
