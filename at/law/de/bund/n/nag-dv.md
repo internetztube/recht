@@ -13,12 +13,12 @@ language_status: "official"
 # Niederlassungs- und Aufenthaltsgesetz-Durchführungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40129615","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40220999","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **1. Abschnitt**
 **Zu § 8 Abs. 2 NAG**
 **Form und Inhalt der Aufenthaltstitel**
-§ 1. Aufenthaltstitel (§ 8 Abs. 1 NAG) werden als Karte entsprechend der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EG) Nr. 380/2008, ABl. Nr. L 115 vom 29.4.2008 S. 1, erteilt und sind nach dem Muster der Anlage A auszustellen.
+§ 1. Aufenthaltstitel (§ 8 Abs. 1 NAG) werden als Karte nach Maßgabe der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EU) 2017/1954, ABl. Nr. L 286 vom 1.11.2017 S. 9, erteilt und sind nach dem Muster der Anlage A auszustellen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40207199","since":"2018-09-01","amended_by":"BGBl. II Nr. 229/2018"} -->
@@ -54,10 +54,10 @@ language_status: "official"
 (6) Der Bezeichnung der Aufenthaltsbewilligung „Student“, die an Teilnehmer eines Unions- oder multilateralen Programms mit Mobilitätsmaßnahmen ausgestellt werden oder für die eine Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen gilt, ist ein Hinweis auf das betreffende Programm oder die Vereinbarung beizufügen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40196729","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
+<!-- {"label":"§ 2a","id":"NOR40221000","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **Lichtbild**
-§ 2a. (1) Das Lichtbild muss farbig sein und den Anforderungen der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EG) Nr. 380/2008, ABl. Nr. L 115 vom 29.4.2008 S. 1, insbesondere den geforderten Aufnahmemodalitäten und Qualitätsmerkmalen, entsprechen.
+§ 2a. (1) Das Lichtbild muss farbig sein und den Anforderungen der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EU) 2017/1954, ABl. Nr. L 286 vom 1.11.2017 S. 9, insbesondere den geforderten Aufnahmemodalitäten und Qualitätsmerkmalen, entsprechen.
 (2) Das Lichtbild darf zum Entscheidungszeitpunkt nicht älter als sechs Monate sein und muss den Antragsteller zweifelsfrei erkennen lassen. Es ist in der Größe von 45 Millimeter x 35 Millimeter im Hochformat abzugeben. Für das Lichtbild darf nur glattes und glänzendes Papier ohne Oberflächenstruktur verwendet werden. Das Lichtbild darf keine Beschädigung, Verunreinigungen oder unnatürliche Farben aufweisen.
 (3) Das Lichtbild darf ausschließlich die Person des Antragstellers zeigen, weitere Personen oder Gegenstände im Lichtbild sind unzulässig. Der Hintergrund muss einfärbig hell sein und darf keine Muster aufweisen.
 (4) Der Kopf der Person soll etwa zwei Drittel des Bildes einnehmen. Der Augenabstand muss zumindest 8 Millimeter betragen. Das Lichtbild muss die Person in einer Frontalaufnahme, mit unverdeckten Augen und neutralem Gesichtsausdruck zeigen, die Hauttöne sind möglichst natürlich wiederzugeben. Eine Darstellung der Person mit geneigtem oder gedrehtem Kopf ist unzulässig. Das Tragen von Kopfbedeckungen ist nur aus medizinischen oder religiösen Gründen zulässig.
@@ -75,27 +75,27 @@ language_status: "official"
 (5) Bei Minderjährigen, die das sechste Lebensjahr noch nicht vollendet haben, ist von der Abnahme der Papillarlinien Abstand zu nehmen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40115149","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40221001","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **2. Abschnitt**
 **Zu § 9 Abs. 3 NAG**
 **Form und Inhalt der Anmeldebescheinigung und der Bescheinigung des Daueraufenthalts**
 § 3. (1) Anmeldebescheinigungen (§ 53 NAG) sind nach dem Muster der Anlage B auszustellen.
 (2) Bescheinigungen des Daueraufenthalts (§ 53a NAG) sind nach dem Muster der Anlage C auszustellen.
-(3) Für die Ausfertigung der in den Abs. 1 und 2 genannten Urkunden dürfen nur von der Österreichischen Staatsdruckerei hergestellte Vordrucke auf Sicherheitspapier nach dem Muster der Anlage H verwendet werden. Die Vordrucke sind von den Behörden streng zu verrechnen.
+(3) Für die Ausfertigung der in den Abs. 1 und 2 genannten Urkunden dürfen nur von einem Dienstleister hergestellte Vordrucke auf Sicherheitspapier nach dem Muster der Anlage H verwendet werden. Die Vordrucke sind von den Behörden streng zu verrechnen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40115150","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40221002","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **Form und Inhalt des Lichtbildausweises für EWR-Bürger**
-§ 4. Lichtbildausweise für EWR-Bürger (§ 9 Abs. 3 NAG) sind als Karten nach dem Muster der Anlage D auszustellen.
+§ 4. Lichtbildausweise für EWR-Bürger (§ 9 Abs. 3 NAG) sind als Karten nach dem Muster der Anlage D auszustellen. § 2a gilt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40115151","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40221003","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **Form und Inhalt der Aufenthaltskarte und der Daueraufenthaltskarte**
-§ 5. (1) Aufenthaltskarten (§ 54 NAG) sind als Karten nach dem Muster der Anlage E auszustellen.
-(2) Daueraufenthaltskarten (§ 54a NAG) sind als Karten nach dem Muster der Anlage F auszustellen.
+§ 5. (1) Aufenthaltskarten (§ 54 NAG) sind als Karten nach Maßgabe der Verordnung (EU) 2019/1157 zur Erhöhung der Sicherheit der Personalausweise von Unionsbürgern und der Aufenthaltsdokumente, die Unionsbürgern und deren Familienangehörigen ausgestellt werden, die ihr Recht auf Freizügigkeit ausüben, ABl. Nr. L 188 vom 12.7.2019 S. 67, nach dem Muster der Anlage E auszustellen. §§ 2a und 2b gelten sinngemäß.
+(2) Daueraufenthaltskarten (§ 54a NAG) sind als Karten nach Maßgabe der Verordnung (EU) 2019/1157 zur Erhöhung der Sicherheit der Personalausweise von Unionsbürgern und der Aufenthaltsdokumente, die Unionsbürgern und deren Familienangehörigen ausgestellt werden, die ihr Recht auf Freizügigkeit ausüben, ABl. Nr. L 188 vom 12.7.2019 S. 67, nach dem Muster der Anlage F auszustellen. §§ 2a und 2b gelten sinngemäß.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40115152","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
@@ -301,13 +301,13 @@ Diese Bestimmung gilt auch für Fälle des § 49 Abs. 2 NAG, sofern gemäß § 4
 § 10. Bestätigungen über die rechtzeitige Stellung eines Verlängerungsantrages sind nach dem Muster der Anlage G in Form einer Vignette auszustellen.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40129632","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"§ 10a","id":"NOR40221004","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **4a. Abschnitt**
 **Zu § 50a Abs. 3 NAG**
 **Form und Inhalt der Bestätigung über die Antragstellung gemäß § 50a Abs. 3 NAG**
 § 10a. (1) Bestätigungen über die Antragstellung gemäß § 50a NAG sind nach dem Muster der Anlage I auszustellen.
-(2) Für die Ausfertigung der in Abs. 1 genannten Bestätigung dürfen nur von der Österreichischen Staatsdruckerei hergestellte Vordrucke auf Sicherheitspapier nach dem Muster der Anlage H verwendet werden. Die Vordrucke sind von den Behörden streng zu verrechnen.
+(2) Für die Ausfertigung der in Abs. 1 genannten Bestätigung dürfen nur von einem Dienstleister hergestellte Vordrucke auf Sicherheitspapier nach dem Muster der Anlage H verwendet werden. Die Vordrucke sind von den Behörden streng zu verrechnen.
 
 ## § 10b
 <!-- {"label":"§ 10b","id":"NOR40129620","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
@@ -410,7 +410,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
   - b) bei Kindern über 18 Jahre und bei Angehörigen in aufsteigender Linie als Aufenthaltstitel „Daueraufenthalt – EG“.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40207203","since":"2018-09-01","amended_by":"BGBl. II Nr. 229/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40221005","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **6. Abschnitt**
 **Schlussbestimmungen**
@@ -421,9 +421,12 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (4) Vor dem 1. Jänner 2014 oder gemäß § 81 Abs. 23 NAG nach Ablauf des 31. Dezember 2013 ausgestellte Aufenthaltsbewilligungen gemäß § 69a Abs. 1 Z 1 bis 3 NAG gelten innerhalb ihrer Gültigkeitsdauer als „Aufenthaltsberechtigung besonderer Schutz“ gemäß § 57 AsylG 2005 weiter.
 (5) Vor dem 1. Jänner 2014 ausgestellte Aufenthaltsbewilligungen gemäß § 69a Abs. 1 Z 4 NAG gelten innerhalb ihrer Gültigkeitsdauer und ihres Berechtigungsumfanges weiter.
 (6) Bestätigungen über die rechtzeitige Stellung eines Verlängerungsantrages gemäß § 10 können im Zeitraum vom 1. September 2018 bis zum Ablauf des 31. Dezember 2019 auch nach dem Muster der Anlage G in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 229/2018, ausgestellt werden.
+(7) Aufenthaltstitel gemäß § 1 können bis zum Ablauf des 9. Juli 2020 auch nach dem Muster der Anlage A in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 40/2020, ausgestellt werden.
+(8) Lichtbildausweise für EWR-Bürger gemäß § 4 können bis zum Ablauf des 2. August 2026 auch nach dem Muster der Anlage D in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 40/2020, ausgestellt werden.
+(9) Bis zum Ablauf des 2. August 2026 können Aufenthaltskarten gemäß § 5 Abs. 1 auch nach dem Muster der Anlage E und Daueraufenthaltskarten gemäß § 5 Abs. 2 auch nach dem Muster der Anlage F, jeweils in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 40/2020, ausgestellt werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40213754","since":"2019-03-29","amended_by":"BGBl. II Nr. 81/2019"} -->
+<!-- {"label":"§ 13","id":"NOR40221006","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **Inkrafttreten**
 § 13. (1) Diese Verordnung tritt am 1. Jänner 2006 in Kraft.
@@ -437,18 +440,19 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (9) Die Promulgationsklausel, die §§ 2 Abs. 1 Z 9 bis 11, Abs. 2 und Abs. 4, 2a Abs. 2, 7 Abs. 2 und 3, 8, 9, 9a, 9b Abs. 2 und 3 sowie die Anlagen B, C und I in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 231/2017, treten mit 1. Oktober 2017 in Kraft. § 2 Abs. 5, Abschnitt 4c. und die Anlage J treten mit Ablauf des 30. September 2017 außer Kraft.
 (10) Die Promulgationsklausel, die §§ 2 Abs. 2, 5 und 6, 8 Z 5 bis 11, 9 Abs. 7, 9a Z 6, 12 Abs. 6 sowie die Anlage G in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 229/2018, treten mit 1. September 2018 in Kraft.
 (11) Die Promulgationsklausel, der 3b. Abschnitt sowie die Anlage L in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 81/2019, treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
+(12) Die §§ 1, 2a Abs. 1, 3 bis 5, §§ 10a Abs. 2, 12 Abs. 7 bis 9 und 14 sowie die Anlagen A und D bis F in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 40/2020, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40115162","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40221007","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **Sprachliche Gleichbehandlung**
-§ 14. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+§ 14. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40160275","since":"2014-01-01","amended_by":"BGBl. II Nr. 481/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40221010","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **Anlage A**
-/Dokumente/Bundesnormen/NOR40160275/image001.png
+(Anm.: Anlage A ist als PDF dokumentiert)
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40196736","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
@@ -463,22 +467,22 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 /Dokumente/Bundesnormen/NOR40196737/image001.png
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40129625","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"Anl. 4","id":"NOR40221011","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **Anlage D**
-/Dokumente/Bundesnormen/NOR40129625/image001.png
+(Anm.: Anlage D als PDF dokumentiert)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40129626","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"Anl. 5","id":"NOR40221013","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **Anlage E**
-/Dokumente/Bundesnormen/NOR40129626/image001.png
+(Anm.: Anlage E als PDF dokumentiert)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40129627","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"Anl. 6","id":"NOR40221015","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **Anlage F**
-/Dokumente/Bundesnormen/NOR40129627/image001.png
+(Anm.: Anlage F als PDF dokumentiert)
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40207205","since":"2018-09-01","amended_by":"BGBl. II Nr. 229/2018"} -->
