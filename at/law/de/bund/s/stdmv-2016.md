@@ -28,12 +28,12 @@ language_status: "official"
 (2) Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben die Meldeinhalte gemäß § 8 entsprechend der Anlage 1 zu gliedern.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40188322","since":"2017-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40220980","since":"2020-02-28","amended_by":"BGBl. II Nr. 39/2020"} -->
 
 **Begriffsbestimmungen**
 § 3. Für die Zwecke dieser Verordnung gelten folgende Begriffsbestimmungen:
 - 1. Atypische stille Beteiligung: eine Beteiligung, bei der sich der Gesellschafter nicht nur am Gewinn und am Verlust, sondern zusätzlich an den stillen Reserven und dem Geschäftswert des Unternehmens beteiligt und er steuerlich als Mitunternehmer behandelt wird;
-- 2. Anteilsrecht: eine Beteiligung gemäß Art. 4 Abs. 1 Nr. 35 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2016/1014, ABl. Nr. L 171 vom 29.06.2016 S. 153, aus Sicht des Beteiligungsunternehmens;
+- 2. Anteilsrecht: eine Beteiligung gemäß Art. 4 Abs. 1 Nr. 35 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2019/876, ABl. Nr. L 150 vom 07.06.2019 S. 1, aus Sicht des Beteiligungsunternehmens;
 - 3. Beteiligung: eine Beteiligung gemäß Art. 4 Abs. 1 Nr. 35 der Verordnung (EU) Nr. 575/2013;
 - 4. Finanzunternehmen: Unternehmen, welche in Art. 89 Abs. 1 Buchstaben a und b der Verordnung (EU) Nr. 575/2013 genannt werden;
 - 5. Nichtfinanzunternehmen: andere Unternehmen, als jene in Art. 89 Abs. 1 Buchstaben a und b der Verordnung (EU) Nr. 575/2013 genannten;
@@ -94,13 +94,14 @@ language_status: "official"
 (3) Soweit der OeNB bereits Meldeinhalte gemäß Abs. 1 vorliegen und diese Daten in den Meldesystemen der OeNB als vorliegend gekennzeichnet sind, kann von der Übermittlung dieser Daten abgesehen werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40188330","since":"2017-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40220981","since":"2020-02-28","amended_by":"BGBl. II Nr. 39/2020"} -->
 
 **3. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
 **In- und Außerkrafttreten**
 § 11. (1) Diese Verordnung tritt mit 1. Jänner 2017 in Kraft.
 (2) Die Verordnung der Finanzmarktaufsichtsbehörde (FMA) zur Stammdatenmeldung (Stammdatenmeldungs-Verordnung – STDM-V), BGBl. II Nr. 474/2006, in der Fassung der Verordnung BGBl. II Nr. 342/2015, tritt mit Ablauf des 31. Dezember 2016 außer Kraft.
+(3) Anlage 1 und Anlage 3 in der Fassung der Verordnung BGBl. II Nr. 39/2020 treten mit 30. März 2020 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188331","since":"2017-01-01"} -->
