@@ -33,12 +33,12 @@ language_status: "official"
 (4) Die Karten gemäß Abs. 1 bis 3a sind 86 x 54 mm groß. Auf der Vorderseite der Karten gemäß Abs. 1 bis 3a ist eine Kartennummer, die sich aus der Aktenzahl des Verfahrens (IFA-Zahl) und einer die jeweilige Karte individualisierenden Zahl zusammensetzt, anzubringen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40196722","since":"2017-11-01","amended_by":"BGBl. II Nr. 230/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40221031","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **2. Abschnitt**
 **Aufenthaltstitel aus berücksichtigungswürdigen Gründen**
 **Form und Inhalt der Aufenthaltstitel**
-§ 3. (1) Aufenthaltstitel (§ 54 Abs. 1 AsylG 2005) werden als Karte entsprechend der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EG) Nr. 380/2008, ABl. Nr. L 115 vom 29.04.2008 S. 1, erteilt und sind nach dem Muster der Anlage E auszustellen.
+§ 3. (1) Aufenthaltstitel (§ 54 Abs. 1 AsylG 2005) werden als Karte nach Maßgabe der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EU) 2017/1954, ABl. Nr. L 286 vom 1.11.2017 S. 9, erteilt und sind nach dem Muster der Anlage E auszustellen.
 (2) Ein Aufenthaltstitel aus berücksichtigungswürdigen Gründen kann erteilt werden als:
 - 1. „Aufenthaltsberechtigungskarte plus“,
 - 2. „Aufenthaltsberechtigung“ oder
@@ -56,10 +56,10 @@ language_status: "official"
 (2) Beabsichtigt die Behörde den Antrag nach Abs. 1 zurück- oder abzuweisen, so hat die Behörde darüber im verfahrensabschließenden Bescheid abzusprechen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40196723","since":"2017-11-01","amended_by":"BGBl. II Nr. 230/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40221032","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **Lichtbild**
-§ 5. (1) Das Lichtbild muss farbig sein und den Anforderungen der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EG) Nr. 380/2008, ABl. Nr. L 115 vom 29.04.2008 S. 1, insbesondere den geforderten Aufnahmemodalitäten und Qualitätsmerkmalen, entsprechen.
+§ 5. (1) Das Lichtbild muss farbig sein und den Anforderungen der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EU) 2017/1954, ABl. Nr. L 286 vom 1.11.2017 S. 9, insbesondere den geforderten Aufnahmemodalitäten und Qualitätsmerkmalen, entsprechen.
 (2) Das Lichtbild darf nicht älter als sechs Monate sein und muss den Antragsteller zweifelsfrei erkennen lassen. Es ist in der Größe von 45 Millimeter x 35 Millimeter im Hochformat abzugeben. Für das Lichtbild darf nur glattes und glänzendes Papier ohne Oberflächenstruktur verwendet werden. Das Lichtbild darf keine Beschädigung, Verunreinigungen oder unnatürliche Farben aufweisen.
 (3) Das Lichtbild darf ausschließlich die Person des Antragstellers zeigen, weitere Personen oder Gegenstände im Lichtbild sind unzulässig. Der Hintergrund muss einfärbig hell sein und darf keine Muster aufweisen.
 (4) Der Kopf der Person soll etwa zwei Drittel des Bildes einnehmen. Der Augenabstand muss zumindest 8 Millimeter betragen. Das Lichtbild muss die Person in einer Frontalaufnahme, mit unverdeckten Augen und neutralem Gesichtsausdruck zeigen, die Hauttöne sind möglichst natürlich wiederzugeben. Eine Darstellung der Person mit geneigtem oder gedrehtem Kopf ist unzulässig. Das Tragen von Kopfbedeckungen ist nur aus medizinischen oder religiösen Gründen zulässig.
@@ -109,23 +109,24 @@ language_status: "official"
 § 9. Bestätigungen über die rechtzeitige Stellung eines Verlängerungsantrages gemäß § 59 AsylG 2005 sind nach dem Muster der Anlage F in Form einer Vignette auszustellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40160340","since":"2014-01-01","amended_by":"BGBl. II Nr. 492/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40221033","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **3. Abschnitt**
 **Schlussbestimmungen**
 **Sprachliche Gleichbehandlung**
-§ 10. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+§ 10. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40207180","since":"2018-09-01","amended_by":"BGBl. II Nr. 228/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40221034","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **Übergangsbestimmungen**
 § 11. (1) Vor dem 1. Jänner 2014 ausgestellte Karten für Asylwerber und subsidiär Schutzberechtigte (§§ 50 bis 52 AsylG 2005) gelten innerhalb der Gültigkeitsdauer und ihres Berechtigungsumfanges weiter.
 (2) Aufenthaltstitel gemäß § 3 Abs. 1 können im Zeitraum vom 1. Jänner 2014 bis zum Ablauf des 31. Dezember 2014 auch nach dem Muster der Anlage G ausgestellt werden.
 (3) Bestätigungen über die rechtzeitige Stellung eines Verlängerungsantrages gemäß § 9 können im Zeitraum vom 1. September 2018 bis zum Ablauf des 31. Dezember 2019 auch nach dem Muster der Anlage F in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 228/2018, ausgestellt werden.
+(4) Aufenthaltstitel gemäß § 3 Abs. 1 können bis zum Ablauf des 9. Juli 2020 auch nach dem Muster der Anlage E in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 40/2020, ausgestellt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40207181","since":"2018-08-31","amended_by":"BGBl. II Nr. 228/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40221035","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **In-Kraft-Treten**
 § 12. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
@@ -137,6 +138,7 @@ language_status: "official"
 (7) Die Anlagen A, C, D und G in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 133/2016, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (8) Die Promulgationsklausel, § 1 Abs. 1, die Überschrift des § 2, die §§ 3 Abs. 1, 5 Abs. 1, 8 Abs. 2 Z 1 sowie die Anlage A in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 230/2017, treten mit 1. November 2017 in Kraft.
 (9) § 11 Abs. 3 sowie die Anlage F in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 228/2018, treten mit 1. September 2018 in Kraft.
+(10) Die §§ 3 Abs. 1, 5 Abs. 1, 10 und 11 sowie die Anlage E in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 40/2020, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40196726","since":"2017-11-01"} -->
@@ -172,10 +174,10 @@ language_status: "official"
 /Dokumente/Bundesnormen/NOR40181560/hauptdokument.img1is.png
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40160376","since":"2014-01-01","amended_by":"BGBl. II Nr. 492/2013"} -->
+<!-- {"label":"Anl. 5","id":"NOR40221036","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
 
 **Anlage E**
-/Dokumente/Bundesnormen/NOR40160376/image001.png
+/Dokumente/Bundesnormen/NOR40221036/hauptdokument.img1is.png
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR40207182","since":"2018-09-01","amended_by":"BGBl. II Nr. 228/2018"} -->
