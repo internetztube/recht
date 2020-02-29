@@ -218,13 +218,14 @@ zB Wirtschaftlichkeit, Umweltauswirkungen, Verbrennungsberechnungen, umweltrelev
 - 4. fachgerechte Arbeitsweise.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40204718","since":"2019-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40221081","since":"2020-02-29","amended_by":"BGBl. II Nr. 42/2020"} -->
 
 **Fachgespräch**
 § 13. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
 (2) Das Fachgespräch hat sich aus der praktischen betrieblichen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüfungskandidaten/der Prüfungskandidatin festzustellen. Der Prüfungskandidat/die Prüfungskandidatin hat fachbezogene Probleme und deren Lösungen darzustellen, die für den Auftrag relevanten fachlichen Hintergründe aufzuzeigen und die Vorgehensweise bei der Ausführung des Auftrags zu begründen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen und Problemen zu führen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis des Prüfungskandidaten/der Prüfungskandidatin zu entsprechen. Hierbei sind Prüfstücke, Materialproben, Demonstrationsobjekte, Werkzeuge, Bauteile, Zeichnungen oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften und Schutzmaßnahmen, über Unfallverhütung und Brandschutz sowie über einschlägige Umweltschutz- und Entsorgungsmaßnahmen sind miteinzubeziehen.
 (4) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
+(4a) Die Rauchfangkehrer-Ausbildungsverordnung, BGBl. Nr. 610/1995, in der Fassung der Verordnungen BGBl. II Nr. 177/2005 und BGBl. II Nr. 158/2018, tritt, soweit sie nicht bereits gemäß Abs. 3 oder 4 außer Kraft getreten ist, unbeschadet des Abs. 5 mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 42/2020 außer Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40204719","since":"2019-01-01"} -->
