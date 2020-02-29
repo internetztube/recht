@@ -13,11 +13,11 @@ language_status: "official"
 # Beförderung von Personen, die mit übertragbaren Krankheiten behaftet oder solcher Krankheiten verdächtig sind
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12130466","since":"1957-09-04"} -->
+<!-- {"label":"§ 1","id":"NOR40221215","since":"2020-02-29","amended_by":"BGBl. II Nr. 74/2020"} -->
 
 **A. Beförderung mit der Eisenbahn.**
 **Beförderung von kranken Personen.**
-§ 1. Personen, die an Cholera, Pest oder Pocken (Blattern) erkrankt, sowie Personen, die einer dieser Krankheiten verdächtig sind, sind von der Beförderung mit der Eisenbahn ausgeschlossen.
+§ 1. Personen, die an Cholera, COVID-19, Pest oder Pocken (Blattern) erkrankt, sowie Personen, die einer dieser Krankheiten verdächtig sind, sind von der Beförderung mit der Eisenbahn ausgeschlossen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12130467","since":"1957-09-04"} -->
@@ -73,10 +73,10 @@ language_status: "official"
 § 9. Für die Beförderung von Personen mit Straßenbahnen gelten sinngemäß die im Abschnitt B festgesetzten Bestimmungen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12130475","since":"1957-09-04"} -->
+<!-- {"label":"§ 10","id":"NOR40221216","since":"2020-02-29","amended_by":"BGBl. II Nr. 74/2020"} -->
 
 **B. Beförderung durch Straßenfahrzeuge.**
-§ 10. Personen, die von einer der in den §§ 1 und 2 genannten Krankheiten befallen oder solcher Krankheiten verdächtig sind, sind von der Beförderung mit Omnibussen des Kraftfahrlinienverkehrs gemäß § 8 Z 2 des Kraftfahrliniengesetzes, BGBl. Nr. 84/1952, sowie mit Fahrzeugen, die zu jedermanns Gebrauch an öffentlichen Orten bereitgehalten werden, oder der Beförderung eines geschlossenen Teilnehmerkreises im Sinne des § 3 lit. b des Gelegenheitsverkehrsgesetzes, BGBl. Nr. 85/1952, dienen, ausgeschlossen.
+§ 10. Personen, die von einer der in den §§ 1 und 2 genannten Krankheiten befallen oder solcher Krankheiten verdächtig sind, sind von der linienmäßigen Beförderung mit Omnibussen im Sinne des Kraftfahrliniengesetzes, BGBl. I Nr. 203/1999, in der geltenden Fassung, sowie von der nichtlinienmäßigen gewerbsmäßigen Beförderung mit Straßenfahrzeugen im Sinne des Gelegenheitsverkehrs-Gesetzes 1996, BGBl. Nr. 112/1996, in der geltenden Fassung, ausgeschlossen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12130476","since":"1957-09-04"} -->
@@ -96,18 +96,18 @@ language_status: "official"
 § 13. Auf die Beförderung mit Straßenfahrzeugen, die nur im Ortslinienverkehr eingesetzt sind, finden die Vorschriften des § 10 Anwendung, wonach von einer der in den §§ 1 und 2 genannten Krankheiten befallene oder solcher Krankheiten verdächtige Personen von der Beförderung ausgeschlossen sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12130479","since":"1957-09-04"} -->
+<!-- {"label":"§ 14","id":"NOR40221217","since":"2020-02-29","amended_by":"BGBl. II Nr. 74/2020"} -->
 
-**C. Beförderung auf Wasserfahrzeugen.**
-§ 14. (1) Für die Beförderung von Personen auf Wasserfahrzeugen gelten sinngemäß die in den Abschnitten A und B festgesetzten Bestimmungen.
-(2) Die erforderlichen Maßnahmen sind in solchen Fällen von den zuständigen Schiffahrtsbehörden im Einvernehmen mit dem zuständigen Amtsarzt zu treffen.
-(3) Für die Donau gelten die Bestimmungen der Abs. 1 und 2 nur insolange, als nicht eine den internationalen Vorschriften entsprechende Sonderregelung erlassen wurde.
+**C. Beförderung auf Wasserfahrzeugen, Inlandsflüge**
+§ 14. (1) Für die Beförderung von Personen auf Wasserfahrzeugen oder bei Inlandsflügen gelten sinngemäß die in den Abschnitten A und B festgesetzten Bestimmungen.
+(2) Die erforderlichen Maßnahmen sind in solchen Fällen von den zuständigen Bezirksverwaltungsbehörden im Einvernehmen mit dem zuständigen Amtsarzt zu treffen.
+(3) Die Bestimmungen der Abs. 1 und 2 gelten nur insolange, als nicht eine den internationalen Vorschriften entsprechende Sonderregelung erlassen wurde.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12130480","since":"1957-09-04"} -->
+<!-- {"label":"§ 15","id":"NOR40221218","since":"2020-02-29","amended_by":"BGBl. II Nr. 74/2020"} -->
 
 **D. Gemeinsame Bestimmungen.**
-§ 15. Für den Fall des epidemischen Auftretens von Pest, Cholera, Pocken (Blattern), Gelbfieber, Fleckfieber (Flecktyphus), Rückfallfieber und Ruhr im Ausland kann das Bundesministerium für soziale Verwaltung Grenzübertrittsstellen bestimmen, die von Reisenden, die aus einem mit einer solchen Krankheit befallenen Land nach Österreich einreisen, ausschließlich benützt werden dürfen. Diese Reisenden können den im Epidemiegesetz 1950, BGBl. Nr. 186, vorgesehenen Maßnahmen (Absonderung usw.), die zur Verhütung des Einschleppens der im Abs. 1 genannten Krankheiten erforderlich sind, unterworfen werden.
+§ 15. Für den Fall des epidemischen Auftretens von Pest, Cholera, Pocken (Blattern), Gelbfieber, Fleckfieber (Flecktyphus), Rückfallfieber,Ruhr oder SARS-CoV-2 („2019 neuartiges Coronavirus“) im Ausland kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz Grenzübertrittsstellen bestimmen, die von Reisenden, die aus einem mit einer solchen Krankheit befallenen Land nach Österreich einreisen, ausschließlich benützt werden dürfen. Diese Reisenden können den im Epidemiegesetz 1950, BGBl. Nr. 186, vorgesehenen Maßnahmen (Absonderung usw.), die zur Verhütung des Einschleppens der im Abs. 1 genannten Krankheiten erforderlich sind, unterworfen werden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12130481","since":"1957-09-04"} -->
