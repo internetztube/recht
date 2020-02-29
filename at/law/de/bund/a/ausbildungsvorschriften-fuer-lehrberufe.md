@@ -13,10 +13,10 @@ language_status: "official"
 # Ausbildungsvorschriften für Lehrberufe
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12072857","since":"1981-07-01","amended_by":"BGBl. Nr. 305/1981"} -->
+<!-- {"label":"§ 1","id":"NOR40221014","since":"2020-02-29","amended_by":"BGBl. II Nr. 42/2020"} -->
 
 § 1. Für die nachstehend genannten Lehrberufe werden die in den jeweils angeführten Anlagen enthaltenen Ausbildungsvorschriften festgelegt:
-- 1. für den Lehrberuf Bonbon- und Konfektmacher in der Anlage 1;
+- 1. für den Lehrberuf Bonbon- und Konfektmacher in der Anlage 1 (Anm.: durch V, BGBl. II Nr. 334/2021, mit Ablauf des 31. Juli 2021 aufgehoben);
 - 2. für den Lehrberuf Destillateur in der Anlage 2;
 - 3. für den Lehrberuf Fahrzeugtapezierer (Fahrzeugsattler) in der Anlage 3 (Anm.: durch V, BGBl. II Nr. 190/2010 mit Ablauf des 30. Juni 2010 aufgehoben);
 - 4. für den Lehrberuf Feinoptiker in der Anlage 4 (Anm.: durch V, BGBl. II Nr. 187/2000, mit Ablauf des 30. Juni 2000 aufgehoben);
@@ -24,11 +24,11 @@ language_status: "official"
 - 6. für den Lehrberuf Galvaniseur in der Anlage 6 (Anm.: durch V, BGBl. Nr. 215/1988, mit Ablauf des 30. Juni 1988 aufgehoben);
 - 7. für den Lehrberuf Kartonagewarenerzeuger in der Anlage 7;
 - 8. für den Lehrberuf Ledergalanteriewarenerzeuger und Taschner in der Anlage 8 (Anm.: durch V, BGBl. II Nr. 190/2010 mit Ablauf des 30. Juni 2010 aufgehoben);
-- 9. für den Lehrberuf Metall- und Eisengießer in der Anlage 9;
+(Anm.: Z 9 aufgehoben durch Art. 1 Z 7, BGBl. II Nr. 42/2020)
 - 10. für den Lehrberuf Präzisionsschleifer in der Anlage 10 (Anm.: durch V, BGBl. Nr. 291/1979, mit Ablauf des 30. Juni 1979 aufgehoben);
 - 11. für den Lehrberuf Metall- und Stahlschleifer und Galvaniseur in der Anlage 11 (Anm.: durch V, BGBl. Nr. 216/1988, mit Ablauf des 30. Juni 1988 aufgehoben);
 - 12. für den Lehrberuf Papiermacher in der Anlage 12 (Anm.: durch V, BGBl. Nr. 329/1992, mit Ablauf des 30. Juni 1992 aufgehoben);
-- 13. für den Lehrberuf Präparator in der Anlage 13;
+(Anm.: Z 13 aufgehoben durch BGBl. II Nr. 202/2026)
 - 14. für den Lehrberuf Rotgerber in der Anlage 14 (Anm.: durch V, BGBl. II Nr. 305/2000, mit Ablauf des 30. Juni 2001 aufgehoben);
 - 15. für den Lehrberuf Lederbekleidungserzeuger (Säckler) in der Anlage 15 (Anm.: durch V, BGBl. II Nr. 191/2010 mit Ablauf des 31. Juli 2013 aufgehoben);
 - 16. für den Lehrberuf Schönheitspfleger (Kosmetiker) in der Anlage 16 (Anm.: durch V, BGBl. Nr. 638/1996, mit Ablauf des 31. Dezember 1996 aufgehoben);
@@ -195,77 +195,6 @@ Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in de
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
 **(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
-
-## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR12069980","since":"1975-01-01"} -->
-
-**Anlage 9**
-| Ausbildungsvorschriften für den Lehrberuf Metall- und Eisengießer |
-**Berufsbild**
-Handhaben und Instandhalten der verwendenden Werkzeuge, Maschinen,
-Formeinrichtungen und Arbeitsgeräte
-Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften und Verarbeitungsmöglichkeiten
-Aufbereiten und Prüfen der Form- und Hilfsstoffe
-Formen
-Sandverdichten
-Anfertigen von Kernstücken bei Hinterschneidungen
-Anfertigen und Einbauen von Befestigungen (Gehängen)
-Entlüften
-Polieren
-Ausheben des Modells
-Herstellen von Eingußsystemen und Steigern
-Ausbessern der Form
-Auftragen von Formüberzügen
-Trocknen
-Herstellen, Einlegen und Entlüften von Kernen
-Zusammenbauen und Zurichten von Formen
-Gießen
-Ausleeren
-Gußputzen (wie Meißeln, Schleifen, Sägen, Entgraten)
-Gußkontrolle
-Ausbessern von Gußfehlern
-Anfertigen von Sparhälften aus Gips oder Masse
-Grundkenntnisse des Schmelzens und der Ofenführung
-Grundkenntnisse der Modellherstellung
-Grundkenntnisse der Form- und Gießtechnik weiterer Gußwerkstoffe
-Grundkenntnisse der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10
-Berufsausbildungsgesetz)
-Kenntnis der einschlägigen Sicherheitsvorschriften sowie der sonstigen in Betracht kommenden
-Vorschriften zum Schutze des Lebens und der Gesundheit
-Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften
-**Verhältniszahlen**
-**Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz**
-1 fachlich einschlägig ausgebildete Person
-| 2 Lehrlinge |
-2 fachlich einschlägig ausgebildete Personen
-| 3 Lehrlinge |
-3 fachlich einschlägig ausgebildete Personen
-| 4 Lehrlinge |
-4 fachlich einschlägig ausgebildete Personen
-| 5 Lehrlinge |
-5 fachlich einschlägig ausgebildete Personen
-| 6 Lehrlinge |
-von der 6. bis 50.
-fachlich einschlägig ausgebildeten Person
-auf jede fachlich einschlägig
-| ausgebildete Person | 1 weiterer Lehrling |
-von der 51. bis 102.
-fachlich einschlägig ausgebildeten Person
-auf je 3 fachlich einschlägig
-| ausgebildete Personen | 1 weiterer Lehrling |
-ab der 103.
-fachlich einschlägig ausgebildeten Person
-auf je 5 fachlich einschlägig
-| ausgebildete Personen | 1 weiterer Lehrling |
-Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
-Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
-Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 3 Lehrlinge ausgebildet werden.
-Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
-**Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz**
-Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
-Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
-Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
-Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
 
 ## Anl. 13
 <!-- {"label":"Anl. 13","id":"NOR40065271","since":"2005-04-01"} -->
