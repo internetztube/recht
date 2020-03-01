@@ -292,6 +292,16 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 **Übergangsrecht betreffend das Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017**
 § 28a. Sofern in Bestimmungen gemäß dem Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, auf die Schulbehörde Bildungsdirektion abgestellt wird, tritt bis zum Ablauf des 31. Dezember 2018 der Landesschulrat bzw. der Stadtschulrat für Wien an die Stelle der Bildungsdirektion.
 
+## § 28b
+<!-- {"label":"§ 28b","id":"NOR40222303","since":"2020-03-01","amended_by":"BGBl. I Nr. 23/2020"} -->
+
+**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 und 2020/21 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
+§ 28b. In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 und 2020/21 mit Verordnung
+- 1. bestehende Stichtage abweichend festsetzen und gesetzliche Fristen verkürzen, verlängern oder verlegen,
+- 2. ein gerechtfertigtes Fernbleiben und die Einbringung der dadurch entfallenen Unterrichtszeit für Lehrlinge bestimmter Lehrberufe in Betrieben, die zur Aufrechterhaltung der kritischen Infrastruktur beitragen, regeln und
+- 3. den Einsatz von elektronischer Kommunikation für die Abhaltung von Konferenzen, Unterricht und Leistungsfeststellung und beurteilung einschließlich des Nachweises des zureichenden Erfolges regeln.
+Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung jene gesetzlichen Bestimmungen benennen, von welchen abgewichen werden soll und rückwirkend mit 16. März 2020 in Kraft gesetzt werden.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12121431","since":"1985-02-22"} -->
 
