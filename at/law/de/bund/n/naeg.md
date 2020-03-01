@@ -25,7 +25,7 @@ language_status: "official"
 (4) Der Antrag einer volljährigen nicht entscheidungsfähigen Person ist durch ihren gesetzlichen Vertreter einzubringen und zu bewilligen, wenn dies zur Wahrung ihres Wohles erforderlich ist. Gibt die vertretene Person zu erkennen, dass sie die vom gesetzlichen Vertreter angestrebte Namensänderung ablehnt, so hat sie zu unterbleiben, es sei denn, ihr Wohl wäre sonst erheblich gefährdet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40189448","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40217799","since":"2020-03-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Voraussetzungen der Bewilligung**
 § 2. (1) Ein Grund für die Änderung des Familiennamens liegt vor, wenn
@@ -41,15 +41,16 @@ language_status: "official"
 - 9. der Antragsteller einen § 155 ABGB entsprechenden Familiennamen der Person erhalten will, der die Obsorge für ihn zukommt oder in deren Pflege er sich befindet und das Pflegeverhältnis nicht nur für kurze Zeit beabsichtigt ist;
 - 9a. der Antragsteller, der neben der österreichischen Staatsbürgerschaft eine weitere Staatsangehörigkeit besitzt, einen Familiennamen erhalten will, den er nach einem anderen Personalstatut bereits rechtmäßig führt und Ziel der Namensänderung ist, nach den beiden Heimatrechten denselben Namen zu führen;
 - 10. der Antragsteller glaubhaft macht, daß die Änderung des Familiennamens notwendig ist, um unzumutbare Nachteile in wirtschaftlicher Hinsicht oder in seinen sozialen Beziehungen zu vermeiden und diese Nachteile auf andere Weise nicht abgewendet werden können;
+- 10a. der Antragsteller glaubhaft macht, Opfer im Sinne des § 65 Z 1 lit. a Strafprozessordnung – StPO, BGBl. Nr. 631/1975, zu sein und dass eine Änderung des Familiennamens Straftaten im Sinne des § 65 Z 1 lit. a StPO vorbeugen kann;
 - 11. der Antragsteller aus sonstigen Gründen einen anderen Familiennamen wünscht.
-(2) Die in Abs. 1 Z 1 bis 6, 9a, 10 und 11 angeführten Gründe gelten auch für die Änderung von Vornamen; ein Grund liegt weiter vor, wenn
+(2) Die in Abs. 1 Z 1 bis 6, 9a, 10, 10a und 11 angeführten Gründe gelten auch für die Änderung von Vornamen; ein Grund liegt weiter vor, wenn
 - 1. das minderjährige Wahlkind andere als die bei der Geburt gegebenen Vornamen erhalten soll und der Antrag innerhalb von zwei Jahren nach der Bewilligung der Annahme an Kindesstatt oder dem Erwerb der österreichischen Staatsbürgerschaft eingebracht wird;
 - 2. der Antragsteller nach Änderung seiner Religionszugehörigkeit einen zur nunmehrigen Religionsgemeinschaft in besonderer Beziehung stehenden Vornamen erhalten oder einen zur früheren Religionsgemeinschaft in besonderer Beziehung stehenden Vornamen ablegen will und der Antrag innerhalb von zwei Jahren nach der Änderung der Religionszugehörigkeit eingebracht wird;
 - 3. ein Vorname nicht dem Geschlecht des Antragstellers entspricht.
 (3) Sonstige Namen (§ 38 Abs. 2 PStG 2013) können auf Antrag aus dem aktuellen Namen entfernt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40192583","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40217800","since":"2020-03-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Versagung der Bewilligung**
 § 3. (1) Die Änderung des Familiennamens oder Vornamens darf nicht bewilligt werden, wenn
@@ -60,7 +61,7 @@ language_status: "official"
 - 5. die beantragte Änderung des Familiennamens nach § 2 Abs. 1 Z 1 bis 3, 6, 10 und 11 oder des Vornamens nach § 2 Abs. 2, gegebenenfalls in Verbindung mit § 2 Abs. 1 Z 1 bis 3, 6, 10 und 11, dazu führen würde, daß eine Verwechslungsfähigkeit mit einer anderen Person im Sinn des § 2 Abs. 1 Z 6 eintritt;
 - 6. die beantragte Änderung des Familiennamens oder Vornamens dem Wohl einer hievon betroffenen, minderjährigen oder nicht entscheidungsfähigen Person abträglich ist;
 - 7. der beantragte Vorname nicht gebräuchlich ist oder als erster Vorname nicht dem Geschlecht des Antragstellers entspricht;
-- 8. der Antragsteller die Änderung eines Familiennamens oder Vornamens beantragt, den er durch eine Namensänderung auf Grund eines von ihm selbst gestellten Antrags innerhalb der letzten zehn Jahre erhalten hat; dies gilt nicht, wenn die Namensänderung nach § 2 Abs. 1 Z 5 bis 9a erfolgen soll.
+- 8. der Antragsteller die Änderung eines Familiennamens oder Vornamens beantragt, den er durch eine Namensänderung auf Grund eines von ihm selbst gestellten Antrags innerhalb der letzten zehn Jahre erhalten hat; dies gilt nicht, wenn die Namensänderung nach § 2 Abs. 1 Z 5 bis 9a oder 10a erfolgen soll.
 (2) Die Namensänderung ist jedoch zulässig, wenn
 - 1. im Fall des Abs. 1 Z 4 eine Namensänderung nach § 2 Abs. 1 Z 5, 7 bis 9a beantragt wird;
 - 2. im Fall des Abs. 1 Z 5 der Antragsteller aus besonders gewichtigen Gründen einen bestimmten Familiennamen wünscht.
@@ -122,7 +123,7 @@ language_status: "official"
 (3) Zwischenstaatliche Übereinkommen auf dem Gebiet des Namensrechts werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40217801","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 11","id":"NOR40217802","since":"2020-03-01","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 § 11. (1) Dieses Bundesgesetz tritt am 1. Juli 1988 in Kraft.
 (2) Ferner treten in Kraft:der § 1 Abs. 1, die §§ 2, 3 Abs. 1 Z 3 bis 8 und Abs. 2, die §§ 4 bis 6, 8, 9, 10 Abs. 2a, die §§ 11 und 12 in der Fassung des Bundesgesetzes BGBl. Nr. 25/1995 mit 1. Mai 1995.
