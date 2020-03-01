@@ -243,12 +243,12 @@ ist vom Inhaber eines Betriebes, der diese Erzeugnisse hergestellt hat, bei dem 
 (4) Das Zollamt kann dem Inhaber eines Freischeins über schriftlichen Antrag gestatten, Alkohol an einen anderen Inhaber eines Freischeins oder ein Alkohollager abzugeben. Für Alkohol, der im Verwendungsbetrieb untergeht oder unter amtlicher Überwachung vernichtet wird, gilt § 82 sinngemäß. Solcher Alkohol gilt nicht als weggebracht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40030646","since":"2002-07-01","amended_by":"BGBl. I Nr. 84/2002"} -->
+<!-- {"label":"§ 17","id":"NOR40222296","since":"2020-03-01","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Vergällung**
-§ 17. (1) Alkohol, der gemäß § 4 Abs. 1 Z 2, 4, 5 und 8 genannten Zwecke verwendet werden soll, ist nach Maßgabe der Abs. 2 bis 5 zum menschlichen Genuß unbrauchbar zu machen (Vergällung).
+§ 17. (1) Alkohol, der für die in § 4 Abs. 1 Z 2, 4, 5 und 8 genannten Zwecke verwendet werden soll, ist nach Maßgabe der Abs. 2 bis 5 zum menschlichen Genuss unbrauchbar zu machen (Vergällung).
 (2) Für Alkohol, der nicht vergällt bezogen wird, hat der Inhaber eines Freischeines, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, die Vergällung unverzüglich im Anschluß an die Aufnahme in den Betrieb, unter Angabe des Vergällungsmittels und der zu vergällenden Alkoholmenge, beim Zollamt zu beantragen. Das Zollamt kann zusätzliche Angaben verlangen: Der Inhaber des Freischeines hat die für die Vergällung notwendigen Geräte sowie das Vergällungsmittel bereitzuhalten und auf Verlangen des Zollamts diesem Proben des Vergällungsmittels und des vergällten Alkohols unentgeltlich für Untersuchungszwecke zu überlassen.
-(3) Das Zollamt kann dem Inhaber eines Alkohollagers auf schriftlichen Antrag bewilligen, bestimmte Vergällungen selbst durchzuführen. Das Zollamt kann besondere Überwachungsmaßnahmen anordnen. Es kann die amtliche Vergällung nach Abs. 2 anordnen, wenn dies zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheint. Abs. 2 letzter Halbsatz gilt sinngemäß.
+(3) Das Zollamt kann dem Inhaber eines Alkohollagers oder eines Verwendungsbetriebes auf schriftlichen Antrag bewilligen, bestimmte Vergällungen selbst durchzuführen. Das Zollamt kann besondere Überwachungsmaßnahmen anordnen. Es kann die amtliche Vergällung nach Abs. 2 anordnen, wenn dies zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheint. Abs. 2 letzter Halbsatz gilt sinngemäß.
 (4) Der Bundesminister für Finanzen hat unter Bedachtnahme auf die Sicherung des Steueraufkommens, des Gesundheitsschutzes, die Verwendungszwecke für Erzeugnisse und die für Vergällungsmittel in anderen Mitgliedstaaten geltenden Vorschriften durch Verordnung zu bestimmen,
 - 1. in welcher Weise Vergällungen vorzunehmen sind und
 - 2. welche Mindestmengen an Vergällungsmitteln zur vollständigen Vergällung von 100 l A zugelassen werden.
@@ -1316,6 +1316,24 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 <!-- {"label":"§ 116k","id":"NOR40218895","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 116k. § 70 Abs. 3 Z 3 und § 84, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019, treten mit 1. Jänner 2020 in Kraft. § 84 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 ist auch auf § 84 in der Fassung des Finanz-Organisationsreformgesetzes BGBl. I Nr. 104/2019 anwendbar.
+
+## § 116l
+<!-- {"label":"§ 116l","id":"NOR40222297","since":"2020-03-01","amended_by":"BGBl. I Nr. 23/2020"} -->
+
+**Befristete Sonderregelungen für die Desinfektionsmittelherstellung durch Verwendungsbetriebe**
+§ 116l. (1) Die Steuer wird auf Antrag vergütet, wenn ein Erzeugnis für die Herstellung von Desinfektionsmitteln in einen Verwendungsbetrieb (§ 11) aufgenommen wurde und dem Zollamt, in dessen Bereich sich dieser Betrieb befindet, nachgewiesen wird, dass
+- 1. für dieses Erzeugnis im Steuergebiet die Steuer nach dem Regelsatz entrichtet wurde und
+- 2. das Erzeugnis im Steuergebiet für die begünstigten Zwecke eingesetzt wurde.
+(2) Desinfektionsmittel im Sinne dieses Bundesgesetzes sind
+- 1. Biozidprodukte im Sinne der Verordnung (EU) Nr. 528/2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten, ABl. Nr. L 167 vom 27.06.2012, S. 1, oder
+- 2. vergleichbare Desinfektionsmittel
+zur hygienischen Händedesinfektion und Flächendesinfektion, ausgenommen reine Alkohol-Wasser-Mischungen.
+(3) Vergütungsberechtigt ist der Inhaber des Verwendungsbetriebs. Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Aufnahme des Erzeugnisses in den Betrieb folgenden Kalenderjahres zu stellen. Die Regelungen des § 6 Abs. 2 und 3 und des § 7 Abs. 2 gelten sinngemäß. Soweit Steuerbelange dadurch nicht beeinträchtigt werden, kann das Zollamt auf Antrag zur Vermeidung unnötigen Verwaltungsaufwands auf einzelne dieser Angaben oder den Anschluss bestimmter Beilagen verzichten.
+
+## § 116m
+<!-- {"label":"§ 116m","id":"NOR40222298","since":"2020-03-01","amended_by":"BGBl. I Nr. 23/2020"} -->
+
+§ 116m. Ergänzend zu den Bestimmungen des § 17 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 ist Alkohol, der bei der Herstellung von Desinfektionsmitteln nach § 116l Abs. 2 verwendet wird, mit seiner Verarbeitung zu einem solchen Desinfektionsmittel als hinreichend vergällt anzusehen. Entsprechende Vergällungen dürfen auch ohne Bewilligung des Zollamtes selbst durchgeführt werden.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12053445","since":"1995-01-01"} -->
