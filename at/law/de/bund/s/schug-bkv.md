@@ -843,3 +843,14 @@ Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmu
 - 1. deren erstmalige Zulassung zu einer abschließenden Prüfung einer Sonderform einer allgemeinbildenden höheren Schule gemäß § 36 in der Fassung des Bundesgesetz BGBl. I Nr. 97/2015 oder einer späteren Fassung vor dem Haupttermin 2019 erfolgte und
 - 2. die gemäß § 39 Abs. 2 Z 7 in Verbindung mit § 40 Abs. 1 zur Wiederholung des Prüfungsgebietes Mathematik zugelassen wurden,
 gilt ab dem Haupttermin 2019 oder einem nachfolgenden Termin bis einschließlich des Termins gemäß § 36 Abs. 2 Z 3 lit. b des Jahres 2022, längstens jedoch drei Jahre gerechnet vom Zeitpunkt des erstmaligen Antretens – abweichend von § 40 Abs. 3 – hinsichtlich des Inhalts und Umfangs der Klausurarbeit im Prüfungsgebiet Mathematik die am 1. Mai 2019 für abschließende Prüfungen in den als Sonderformen für Berufstätige geführten allgemein bildenden höheren Schulen geltende Verordnung.
+
+## § 72b
+<!-- {"label":"§ 72b","id":"NOR40222284","since":"2020-03-01","amended_by":"BGBl. I Nr. 23/2020"} -->
+
+**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 und 2020/21 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
+§ 72b. In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 und 2020/21 mit Verordnung
+- 1. bestehende Stichtage abweichend festsetzen und gesetzliche Fristen verkürzen, verlängern oder verlegen,
+- 2. die Schulleitung ermächtigen, in Abstimmung mit den die einzelnen Unterrichtsgegenstände unterrichtenden Lehrerinnen und Lehrern von der Aufteilung der Bildungs- und Lehraufgaben und des Lehrstoffes, auf die einzelnen Schulstufen und Semester in den Lehrplänen abzuweichen,
+- 3. den Einsatz von elektronischer Kommunikation für die Abhaltung von Konferenzen, für Unterricht und Leistungsfeststellung und beurteilung regeln und
+- 4. für Schularten, Schulformen, Schulen, Schulstandorte, einzelne Klassen oder Gruppen oder Teile von diesen einen ortsungebundenen Unterricht mit oder ohne angeleitetem Erarbeiten des Lehrstoffes anordnen.
+Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung jene gesetzlichen Bestimmungen benennen, von welchen abgewichen werden soll und kann rückwirkend mit 16. März 2020 in Kraft gesetzt werden.
