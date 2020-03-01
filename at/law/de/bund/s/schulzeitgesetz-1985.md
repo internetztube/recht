@@ -261,6 +261,15 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 **Übergangsrecht betreffend das Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017**
 § 16d. Sofern in Bestimmungen gemäß dem Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, auf die Schulbehörde Bildungsdirektion abgestellt wird, tritt bis zum Ablauf des 31. Dezember 2018 der Landesschulrat bzw. der Stadtschulrat für Wien an die Stelle der Bildungsdirektion.
 
+## § 16e
+<!-- {"label":"§ 16e","id":"NOR40222288","since":"2020-03-01","amended_by":"BGBl. I Nr. 23/2020"} -->
+
+**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 und 2020/21 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
+§ 16e. In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 und 2020/21 mit Verordnung
+- 1. bestehende Stichtage abweichend festsetzen und gesetzliche Fristen einschließlich der in den Grundsatzbestimmungen des Abschnittes II genannten, verkürzen, verlängern oder verlegen und
+- 2. Schulfreierklärungen gemäß § 10 Abs. 5a aussetzen oder aufheben, sowie die Zahl der Unterrichtsstunden je Tag in § 10 Abs. 8 auf höchstens 10 erhöhen.
+Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung jene gesetzlichen Bestimmungen benennen, von welchen abgewichen werden soll und kann rückwirkend mit 16. März 2020 in Kraft gesetzt werden.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40204856","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
