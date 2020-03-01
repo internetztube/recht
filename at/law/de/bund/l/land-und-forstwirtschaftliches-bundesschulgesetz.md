@@ -416,3 +416,14 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 
 **Übergangsbestimmung betreffend die Einführung der Mittelschule**
 § 41. Für Aufnahmsbewerberinnen und Aufnahmsbewerber an land- und forstwirtschaftlichen Lehranstalten, die die Hauptschule bis Ablauf des Schuljahres 2018/19 oder die Neue Mittelschule bis Ablauf des Schuljahres 2020/21 oder die Pflichtschulabschluss-Prüfung nach dem Pflichtschulabschluss-Prüfungs-Gesetz, BGBl. I Nr. 72/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 oder einer früheren Fassung, bis Ablauf des Schuljahres 2022/23 abgeschlossen haben, gilt der § 12 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR40222301","since":"2020-03-01","amended_by":"BGBl. I Nr. 23/2020"} -->
+
+**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 und 2020/21 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
+§ 42. In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 und 2020/21 mit Verordnung
+- 1. bestehende Stichtage abweichend festsetzen und gesetzliche Fristen verkürzen, verlängern oder verlegen und
+- 2. die Schulleitung ermächtigen, in Abstimmung mit den die einzelnen Unterrichtsgegenstände unterrichtenden Lehrerinnen und Lehrern von der Aufteilung der Bildungs- und Lehraufgaben und des Lehrstoffes, auf die einzelnen Schulstufen in den Lehrplänen abzuweichen,
+- 3. den Einsatz von elektronischer Kommunikation für Unterricht und Leistungsfeststellung und beurteilung regeln und
+- 4. für einzelne Jahrgänge oder Gruppen oder Teile von diesen einen ortsungebundenen Unterricht mit oder ohne angeleitetem Erarbeiten des Lehrstoffes anordnen.
+Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung jene gesetzlichen Bestimmungen benennen, von welchen abgewichen werden soll und kann rückwirkend mit 16. März 2020 in Kraft gesetzt werden.
