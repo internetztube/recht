@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Zur Herbeiführung eines Lastenausgleiches im Interesse der Familie werden die nach diesem Bundesgesetz vorgesehenen Leistungen gewährt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40213394","since":"2018-07-01","amended_by":"BGBl. I Nr. 24/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40223012","since":"2020-03-01","amended_by":"BGBl. I Nr. 28/2020"} -->
 
 **ABSCHNITT I**
 **Familienbeihilfe**
@@ -58,6 +58,11 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (6) Bezieht ein Kind Einkünfte, die durch Gesetz als einkommensteuerfrei erklärt sind, ist bei Beurteilung der Frage, ob ein Kind auf Kosten einer Person unterhalten wird, von dem um jene Einkünfte geminderten Betrag der Kosten des Unterhalts auszugehen; in diesen Fällen trägt eine Person die Kosten des Unterhalts jedoch nur dann überwiegend, wenn sie hiezu monatlich mindestens in einem Ausmaß beiträgt, das betragsmäßig der Familienbeihilfe für ein Kind (§ 8 Abs. 2) oder, wenn es sich um ein erheblich behindertes Kind handelt, der Familienbeihilfe für ein erheblich behindertes Kind (§ 8 Abs. 2 und 4) entspricht.
 (7) Unterhaltsleistungen auf Grund eines Ausgedinges gelten als auf Kosten des Unterhaltsleistenden erbracht, wenn der Unterhaltsleistende mit dem Empfänger der Unterhaltsleistungen verwandt oder verschwägert ist; solche Unterhaltsleistungen zählen für den Anspruch auf Familienbeihilfe auch nicht als eigene Einkünfte des Kindes.
 (8) Personen haben nur dann Anspruch auf Familienbeihilfe, wenn sie den Mittelpunkt der Lebensinteressen im Bundesgebiet haben. Eine Person hat den Mittelpunkt ihrer Lebensinteressen in dem Staat, zu dem sie die engeren persönlichen und wirtschaftlichen Beziehungen hat.
+(9) Die Anspruchsdauer nach Abs. 1 lit. b und lit. d bis j verlängert sich im Zusammenhang mit der COVID-19-Krise, unabhängig von der Dauer der Beeinträchtigung durch diese Krise, nach Maßgabe folgender Bestimmungen:
+- a) für volljährige Kinder, die eine Berufsausbildung absolvieren, über die Altersgrenze hinaus um längstens sechs Monate, bei einer vor Erreichung der Altersgrenze begonnenen Berufsausbildung infolge der COVID-19-Krise,
+- b) für volljährige Kinder, die eine in § 3 des Studienförderungsgesetzes genannte Einrichtung besuchen, abweichend von lit. a über die Altersgrenze und die Studiendauer, für die nach Abs. 1 Anspruch auf Familienbeihilfe besteht, hinaus um ein weiteres Semester oder um ein weiteres Ausbildungsjahr, bei einem vor Erreichung der Altersgrenze begonnenem Studium infolge der COVID-19-Krise,
+- c) für volljährige Kinder, die eine Berufsausbildung beginnen oder fortsetzen möchten (Abs. 1 lit. d bis g), über die Altersgrenze hinaus um längstens sechs Monate, wenn zum Zeitpunkt der Erreichung der Altersgrenze der Beginn oder die Fortsetzung der Berufsausbildung infolge der COVID-19-Krise nicht möglich ist,
+- d) für volljährige Kinder, die eine in § 3 des Studienförderungsgesetzes genannte Einrichtung besuchen möchten (Abs. 1 lit. d bis g), abweichend von lit. a über die Altersgrenze und die Studiendauer, für die nach Abs. 1 Anspruch auf Familienbeihilfe besteht, hinaus um ein Semester oder um ein Ausbildungsjahr, wenn zum Zeitpunkt der Erreichung der Altersgrenze der Beginn oder die Fortsetzung des Studiums infolge der COVID-19-Krise nicht möglich ist.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR12095458","since":"1995-07-01","amended_by":"BGBl. Nr. 367/1991"} -->
@@ -99,7 +104,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (4) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40226736","since":"2020-01-01","amended_by":"BGBl. I Nr. 109/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40223699","since":"2020-03-01","amended_by":"BGBl. I Nr. 98/2020"} -->
 
 § 6. (1) Anspruch auf Familienbeihilfe haben auch minderjährige Vollwaisen, wenn
 - a) sie im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
