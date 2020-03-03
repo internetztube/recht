@@ -13,7 +13,7 @@ language_status: "official"
 # Vorgezogene Lenkberechtigung für die Klasse B
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40160305","since":"2013-12-21","amended_by":"BGBl. II Nr. 489/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40221223","since":"2020-03-03","amended_by":"BGBl. II Nr. 76/2020"} -->
 
 **Voraussetzungen für die Bewilligung von Ausbildungsfahrten**
 § 2. (1) Die Bewilligung zur Durchführung von Ausbildungsfahrten darf nur erteilt werden, wenn der Bewerber
@@ -21,7 +21,7 @@ language_status: "official"
 - 2. eine praktische Schulung in der Dauer von zwölf Unterrichtseinheiten, die die Elemente Vorbereitung, Vorschulung, Überprüfung, Grundschulung und Hauptschulung aus Anlage 10c der KDV 1967 zu umfassen hat, absolviert hat.
 (2) Eine Unterrichtseinheit im Sinne dieser Verordnung hat 50 Minuten zu betragen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 489/2013)
-(4) Nach Abschluss der Schulung gemäß Abs. 1 und vor Beginn der Ausbildungsfahrten ist eine theoretische Einweisung gemeinsam mit zumindest einem Begleiter und dem Ausbildner gemäß § 7 in der Dauer von einer Unterrichtseinheit durchzuführen.
+(4) Zusätzlich zu der in Abs. 1 genannten Schulung ist vor Beginn der Ausbildungsfahrten eine theoretische Einweisung gemeinsam mit zumindest einem Begleiter und dem Ausbildner gemäß § 7 in der Dauer von einer Unterrichtseinheit durchzuführen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40160306","since":"2013-12-21","amended_by":"BGBl. II Nr. 489/2013"} -->
@@ -30,28 +30,28 @@ language_status: "official"
 § 3. Die Durchführung jeder Ausbildungsfahrt ist in das Fahrtenprotokoll gemäß der Anlage einzutragen. Das Fahrtenprotokoll ist wahrheitsgetreu zu führen und ist vom jeweiligen Begleiter und vom Bewerber zu unterschreiben. Zu den begleitenden Schulungen und zur Perfektionsschulung ist das Fahrtenprotokoll dem Ausbildner gemäß § 7 vorzulegen. Das Fahrtenprotokoll ist spätestens vor der Zulassung zur praktischen Fahrprüfung der Behörde vorzulegen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40160307","since":"2013-12-21","amended_by":"BGBl. II Nr. 489/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40221224","since":"2020-03-03","amended_by":"BGBl. II Nr. 76/2020"} -->
 
 **Begleitende Schulung**
-§ 4. (1) Nachdem vom Bewerber mindestens 1 000 km im Zuge von Ausbildungsfahrten zurückgelegt worden sind, haben sich der Bewerber und der oder die Begleiter einer begleitenden Schulung durch einen Ausbildner gemäß § 7 zu unterziehen. Diese umfaßt
+§ 4. (1) Nachdem vom Bewerber mindestens 1 000 km im Zuge von Ausbildungsfahrten zurückgelegt worden sind, haben sich der Bewerber und der oder ein Begleiter einer begleitenden Schulung durch einen Ausbildner gemäß § 7 zu unterziehen. Diese umfaßt
 - 1. die Durchführung einer Ausbildungsfahrt in der Dauer von einer Unterrichtseinheit, wobei der oder ein Begleiter neben dem Bewerber sitzt,
-- 2. ein individuelles Gespräch des Ausbildners gemäß § 7 mit dem Bewerber und dem oder den Begleiter(n) in der Dauer von einer Unterrichtseinheit über die Erkenntnisse der Ausbildungsfahrten, wobei jedenfalls das Thema Geschwindigkeit und Blicktechniken (bisherige persönliche Erfahrungen, Analysen von Gefahrenschwerpunkten, Konsequenzen, Erkenntnisse und Vorsätze) ausführlich besprochen werden muß.
-(2) Nach der begleitenden Schulung gemäß Abs. 1 und weiteren mindestens 1 000 km im Zuge von Ausbildungsfahrten haben sich der Bewerber und der oder die Begleiter einer weiteren begleitenden Schulung durch einen Ausbildner gemäß § 7 zu unterziehen. Diese umfaßt
+- 2. ein individuelles Gespräch des Ausbildners gemäß § 7 mit dem Bewerber und dem oder einem Begleiter in der Dauer von einer Unterrichtseinheit über die Erkenntnisse der Ausbildungsfahrten, wobei jedenfalls das Thema Geschwindigkeit und Blicktechniken (bisherige persönliche Erfahrungen, Analysen von Gefahrenschwerpunkten, Konsequenzen, Erkenntnisse und Vorsätze) ausführlich besprochen werden muß.
+(2) Nach der begleitenden Schulung gemäß Abs. 1 und weiteren mindestens 1 000 km im Zuge von Ausbildungsfahrten haben sich der Bewerber und der oder ein Begleiter einer weiteren begleitenden Schulung durch einen Ausbildner gemäß § 7 zu unterziehen. Diese umfaßt
 - 1. die Durchführung einer Ausbildungsfahrt in der Dauer von einer Unterrichtseinheit, wobei der oder ein Begleiter neben dem Bewerber sitzt.
-- 2. ein individuelles Gespräch des Ausbildners gemäß § 7 mit dem Bewerber und dem oder den Begleiter(n) in der Dauer von einer Unterrichtseinheit über die Erkenntnisse der Ausbildungsfahrten, wobei jedenfalls das Thema Partnerkunde und Gefahrenlehre (bisherige persönliche Erfahrungen, Analysen von Gefahrenschwerpunkten, Konsequenzen, Erkenntnisse und Vorsätze) ausführlich besprochen werden muß.
+- 2. ein individuelles Gespräch des Ausbildners gemäß § 7 mit dem Bewerber und dem oder einem Begleiter in der Dauer von einer Unterrichtseinheit über die Erkenntnisse der Ausbildungsfahrten, wobei jedenfalls das Thema Partnerkunde und Gefahrenlehre (bisherige persönliche Erfahrungen, Analysen von Gefahrenschwerpunkten, Konsequenzen, Erkenntnisse und Vorsätze) ausführlich besprochen werden muß.
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. II Nr. 489/2013)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40160308","since":"2013-12-21","amended_by":"BGBl. II Nr. 489/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40221225","since":"2020-03-03","amended_by":"BGBl. II Nr. 76/2020"} -->
 
 **Perfektionsschulung**
-§ 5. Nach mindestens 3000 gefahrenen Kilometern hat der Bewerber die praktische Perfektionsschulung aus Anlage 10c der KDV 1967 zu absolvieren. Diese umfasst Schulfahrten in der Dauer von insgesamt drei Unterrichtseinheiten, in deren Rahmen der komplette Prüfungsablauf der praktischen Fahrprüfung in der Dauer von 25 Minuten zu simulieren ist und jedenfalls eine Autobahnfahrt enthalten sein muss. Der oder die Begleiter ist (sind) berechtigt, an der praktischen Perfektionsschulung teilzunehmen.
+§ 5. Nach mindestens 3000 gefahrenen Kilometern hat der Bewerber die praktische Perfektionsschulung aus Anlage 10c der KDV 1967 zu absolvieren. Diese umfasst Schulfahrten in der Dauer von insgesamt drei Unterrichtseinheiten, in deren Rahmen der komplette Prüfungsablauf der praktischen Fahrprüfung in der Dauer von 25 Minuten zu simulieren ist und jedenfalls eine Autobahnfahrt enthalten sein muss. Der, ein oder die Begleiter ist (sind) berechtigt, an der praktischen Perfektionsschulung teilzunehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40160309","since":"2013-12-21","amended_by":"BGBl. II Nr. 489/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40221226","since":"2020-03-03","amended_by":"BGBl. II Nr. 76/2020"} -->
 
 **Kennzeichnung der Fahrzeuge**
-§ 6. Der Begleiter hat dafür zu sorgen, daß bei Ausbildungsfahrten vorne und hinten am Fahrzeug eine Tafel mit der Aufschrift „L 17“ in vollständig sichtbarer und gut lesbarer und unverwischbarer weißer Schrift auf hellblauem Grund sowie eine Tafel mit der vollständig sichtbaren und dauernd gut lesbaren und unverwischbaren Aufschrift „Ausbildungsfahrt“ angebracht ist. Die Tafel mit der Aufschrift „L 17“ hat eine Höhe und eine Länge von jeweils 160 mm. Die Höhe der Aufschrift muss den Abmessungen der Anlage 10 lit. b KDV 1967 entsprechen und so gestaltet sein, dass eine ausreichende Erkennbarkeit gegeben ist.
+§ 6. Der Begleiter hat dafür zu sorgen, daß bei Ausbildungsfahrten vorne und hinten am Fahrzeug eine Tafel mit der Aufschrift „L 17“ in vollständig sichtbarer und gut lesbarer und unverwischbarer weißer Schrift auf blauem Grund sowie eine Tafel mit der vollständig sichtbaren und dauernd gut lesbaren und unverwischbaren Aufschrift „Ausbildungsfahrt“ angebracht ist. Die Tafel mit der Aufschrift „L 17“ hat eine Höhe und eine Länge von jeweils 160 mm. Die Höhe der Aufschrift muss den Abmessungen der Anlage 10 lit. b KDV 1967 entsprechen und so gestaltet sein, dass eine ausreichende Erkennbarkeit gegeben ist. Wahlweise ist es auch zulässig, das bei Ausbildungsfahrten verwendete Kraftfahrzeug mit einer Tafel für Übungsfahrten gemäß § 122 Abs. 7 KFG 1967 zu kennzeichnen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40038070","since":"2002-12-21","amended_by":"BGBl. II Nr. 496/2002"} -->
@@ -72,12 +72,13 @@ language_status: "official"
 (3) Die besondere Ausbildung gemäß Abs. 2 Z 1 hat durch Psychologen gemäß § 1 Psychologengesetz, BGBl. Nr. 360/1990, zu erfolgen, die Ausbildung gemäß Abs. 2 Z 2 und 3 von zur Ausbildung von Fahrlehrern und Fahrschullehrern berechtigten Instruktoren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40038071","since":"2002-12-21","amended_by":"BGBl. II Nr. 496/2002"} -->
+<!-- {"label":"§ 8","id":"NOR40221227","since":"2020-03-03","amended_by":"BGBl. II Nr. 76/2020"} -->
 
 **Inkrafttreten**
 § 8. (1) Diese Verordnung tritt am 1. März 1999 in Kraft.
 (2) Schulungen gemäß § 7 Abs. 1 Z 2 lit. b dürfen ab dem auf die Kundmachung im Bundesgesetzblatt folgenden Tag durchgeführt werden.
 (3) § 2 Abs. 1 und § 5 Abs. 1 jeweils in der Fassung BGBl. II Nr. 496/2002 treten mit 1. Jänner 2003 in Kraft.
+(4) § 2 Abs. 4, § 4 Abs. 1 und, 2, § 5 und § 6 jeweils in der Fassung BGBl. II Nr. 76/2020 treten nach Ablauf des Tages der Kundmachung dieser Verordnung in Kraft. Vorhandene Tafeln gemäß § 6, die bisher zur Kennzeichnung der Fahrzeuge verwendet wurden, dürfen weiterverwendet werden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40160312","since":"2013-12-21","amended_by":"BGBl. II Nr. 489/2013"} -->
