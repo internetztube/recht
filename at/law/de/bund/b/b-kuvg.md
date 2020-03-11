@@ -1393,10 +1393,12 @@ Anm. 1: Art. 4 Z 70 der Novelle BGBl. I Nr. 100/2018 lautet: „In der Überschr
 - 2. bei Berufskrankheiten mit dem Beginn der Krankheit (§ 53 Abs. 1 Z. 1) oder, wenn dies für den Versicherten günstiger ist, mit dem Beginn der Minderung der Erwerbsfähigkeit (§ 101).
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40146682","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 90","id":"NOR40232063","since":"2020-03-11","amended_by":"BGBl. I Nr. 61/2021"} -->
 
 **Dienstunfall**
 § 90. (1) Dienstunfälle sind Unfälle, die sich im örtlichen, zeitlichen und ursächlichen Zusammenhang mit dem die Versicherung begründenden Dienstverhältnis oder mit der die Versicherung begründenden Funktion ereignen.
+(1a) Für die Dauer von Maßnahmen zur Verhinderung der Verbreitung von COVID-19 nach dem COVID-19-Maßnahmengesetz, BGBl. I Nr. 12/2020, sind Arbeitsunfälle auch Unfälle, die sich im zeitlichen und ursächlichen Zusammenhang mit dem die Versicherung begründenden Dienstverhältnis oder mit der die Versicherung begründenden Funktion am Aufenthaltsort der versicherten Person (Homeoffice) ereignen.
+(1b) Der Aufenthaltsort der versicherten Person (Homeoffice) gilt für den Anwendungsbereich dieses Bundesgesetzes als Dienststätte im Sinne des Abs. 2 Z 1 bis 3 sowie 5 bis 9.
 (2) Dienstunfälle sind auch Unfälle, die sich ereignen:
 - 1. auf einem mit dem Dienstverhältnis (mit der die Versicherung begründenden Funktion) zusammenhängenden Weg zur oder von der Dienststätte; hat der Versicherte wegen der Entfernung seines ständigen Aufenthaltsortes von der Dienststätte auf dieser oder in ihrer Nähe eine Unterkunft, so wird die Versicherung des Weges von oder nach dem ständigen Aufenthaltsort nicht ausgeschlossen;
 - 2. auf einem Weg von der Dienststätte oder der Wohnung zu einer Untersuchungs- oder Behandlungsstelle (wie freiberuflich tätiger Arzt, Ambulatorium, Krankenanstalt) zur Inanspruchnahme ärztlicher Hilfe (§ 63), Zahnbehandlung (§ 69) oder der Durchführung einer Vorsorge(Gesunden)untersuchung (§ 61a) und anschließend auf dem Weg zurück zur Dienststätte oder zur Wohnung, sofern dem Dienstgeber oder einer sonst zur Entgegennahme von solchen Mitteilungen befugten Person der Arztbesuch vor Antritt des Weges bekanntgegeben wurde, ferner auf dem Weg von der Dienststätte oder von der Wohnung zu einer Untersuchungsstelle, wenn sich der Versicherte der Untersuchung auf Grund einer gesetzlichen Vorschrift oder einer Anordnung der Versicherungsanstalt oder des Dienstgebers unterziehen muß, und anschließend auf dem Weg zurück zur Dienststätte oder zur Wohnung;
