@@ -298,12 +298,13 @@ language_status: "official"
 (3) Dauert eine Verhandlung vor dem erkennenden Gericht über die Amtszeit hinaus, so hat nach Weisung des Verhandlungsleiters eine in der Geschäftsabteilung verwendete Person bis zum Schlusse der Verhandlung im Gerichtshause zu bleiben.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40159489","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 24","id":"NOR40221324","since":"2020-03-14","amended_by":"BGBl. II Nr. 90/2020"} -->
 
-**Zeitliche Beschränkung des Parteienverkehrs**
-§ 24. (1) Der Verkehr nicht vorgeladener Parteien in den Amtsräumen des Gerichtes kann vom Gerichtsvorsteher auf bestimmte Stunden mindestens vier im Tage beschränkt werden. Diese Bestimmung findet auf die Geschäfte der Einlaufstelle keine Anwendung. Hinsichtlich des Grundbuches, des Handels-, Genossenschafts- und Schiffsregisters bedarf die Anordnung des Gerichtsvorstehers der Genehmigung durch den des übergeordneten Gerichtshofes.
-(2) Außerhalb der für den Parteienverkehr bestimmten Zeit werden nur in dringenden Fällen Anträge und Erklärungen zu Protokoll genommen, Akteneinsicht, Auskünfte und Beglaubigungen erteilt.
-(3) Wenn Personen, die wegen Entfernung ihres Wohnsitzes oder aus anderen Gründen den Gang zu Gericht nur schwer wiederholen können, bei Gericht erschienen sind, ist ihr Vorbringen als dringlich im Sinne des vorangehenden Abs. 2 und im Sinne des § 54 Abs. 1 anzusehen. Ganz kurze Auskünfte, deren Ablehnung nicht weniger Zeit erfordert als die Erteilung, sollen in der Regel nicht verweigert werden.
+**Parteienverkehr**
+§ 24. Für den Gerichtsbetrieb gelten folgende Regelungen:
+- 1. Der Parteienverkehr ist auf das zur Wahrung der Verfahrens- und Parteienrechte erforderliche Ausmaß zu beschränken. Damit diese Rechte in vollem Umfang wahrgenommen werden können, hat die Dienststellenleitung die erforderlichen organisatorischen Vorkehrungen zu treffen und diese in geeigneter Form kundzumachen.
+- 2. Die Einschränkung des Parteienverkehrs findet auf die Geschäfte der Einlaufstelle keine Anwendung.
+- 3. § 54 bleibt von diesen Regelungen unberührt.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40159490","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
@@ -640,12 +641,13 @@ Jährlich fortlaufende Zahl, Tag der Gebarung, Gegenstand (Bezeichnung des Einli
 (5) Bei Anführung der Namen ist auf richtig Schreibweise zu achten; in Strafsachen ist die Schreibweise des Namens der Beschuldigten im Zweifel durch Standesurkunden festzustellen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40159519","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 54","id":"NOR40221325","since":"2020-03-14","amended_by":"BGBl. II Nr. 90/2020"} -->
 
 **Mündliches Parteianbringen bei Gericht**
 § 54. (1) Bei Bezirksgerichten können für die Entgegennahme von mündlichen Klagen, Anträgen und Erklärungen in Streit- und außerstreitigen Sachen sowie in Privatanklagesachen bestimmte Tage und Stunden, und zwar wöchentlich mindestens ein Tag, mit der Wirkung angesetzt werden, daß zu anderen Zeiten alles nicht dringliche Anbringen dieser Art wegen unaufschiebbarer amtlicher Geschäfte auf diesen Tag verwiesen werden kann (Amtstag).
 (2) Der Gerichtsvorsteher kann, nötigenfalls unter Festsetzung der Reihenfolge, im vorhinein die Richter und sonstigen Bediensteten bestimmen, die gewisse Arten von mündlichem Anbringen, ohne Unterschied, zu welcher Gerichtsabteilung die Sache gehört, entgegenzunehmen haben.
 (3) Die Stelle, an die sich die Parteien mit mündlichem Anbringen nach Abs. 2 zu wenden haben, die gemäß Abs. 1 für solches Anbringen bestimmte Zeit und der Tag, an dem Parteien ohne Vorladung vor Gericht erscheinen können, um einen Rechtstreit anhängig zu machen und darüber zu verhandeln (§ 439 ZPO.), sind durch Anschlag beim Eingang ins Gerichtshaus bekanntzumachen.
+(3a) Bei der Organisation und Abwicklung des Amtstags können Voranmeldesysteme mit der Maßgabe eingesetzt werden, dass die Entgegennahme nicht dringlicher Anbringen ohne entsprechende zeitgerechte Voranmeldung unterbleiben kann.
 (4) Der mit der Entgegennahme und Beurkundung mündlichen Anbringens betraute Richter oder sonstige Bedienstete hat die Parteien über die in Betracht kommenden gesetzlichen Bestimmungen zu belehren und zu allen nach der Sach- und Rechtslage erforderlichen Angaben zu veranlassen.
 (5) Ladungen und Benachrichtigungen, die auf Grund eines protokollarischen Anbringens ergehen, sind der Partei, mit der das Protokoll aufgenommen wurde, womöglich mündlich bekanntzugeben; dies ist im Protokoll zu beurkunden (§ 81 StPO), allenfalls ist der Partei ein Zettel mit dem wesentlichen Inhalt des verkündeten Beschlusses als Erinnerungsbehelf mitzugeben.
 (6) Von einem Richter oder in der Geschäftsstelle aufgenommene Protokolle über Anträge und Erklärungen, deren Erledigung einem anderen Gerichte zusteht, sind diesem vom Richter mit einem kurzen, die Übersendung betreffenden Vermerk in Urschrift zu übersenden.
@@ -4954,10 +4956,11 @@ betreffen, sind zu einem Akt zu vereinigen (Personalakt bzw. elektronischer Pers
 § 644. Die besonderen Bestimmungen, welche die Vorschriften über bedingte Verurteilung, bedingte Entlassung und bedingte Begnadigung sowie die zur Durchführung des Jugendgerichtsgesetzes erlassenen Vorschriften über Gegenstände dieser Geschäftsordnung enthalten, bleiben, soweit sie nicht schon früher außer Wirksamkeit getreten sind (Art. II B Z 3, 4, 5 der Einführungsbestimmungen zur Verordnung BGBl. Nr. 74/1930) oder hierüber in dieser Verordnung Vorschriften enthalten sind, unberührt.
 
 ## § 645
-<!-- {"label":"§ 645","id":"NOR40204360","since":"2018-07-03","amended_by":"BGBl. II Nr. 141/2018"} -->
+<!-- {"label":"§ 645","id":"NOR40221326","since":"2020-03-14","amended_by":"BGBl. II Nr. 90/2020"} -->
 
 **Inkrafttreten**
-§ 645. Die §§ 1, 2, 5, 7 und 31 in der Fassung der Verordnung BGBl. II Nr. 141/2018 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt § 30 außer Kraft.
+§ 645. (1) Die §§ 1, 2, 5, 7 und 31 in der Fassung der Verordnung BGBl. II Nr. 141/2018 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt § 30 außer Kraft.
+(2) § 24 samt Überschrift und § 54 Abs. 3a in der Fassung der Verordnung BGBl. II Nr. 90/2020 treten mit dem der Kundmachung folgenden Tag in Kraft; § 24 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 90/2020 tritt mit Ablauf des 13. April 2020 außer Kraft und in der Fassung der Verordnung BGBl. II Nr. 141/2018 mit 14. April 2020 wieder in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40141606","since":"2012-10-01"} -->
