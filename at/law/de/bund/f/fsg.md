@@ -1239,6 +1239,13 @@ Im Fall einer Wiedererteilung der Lenkberechtigung gehen die vor dem 19. Jänner
 - 2. zum Entfernen eines Busses aus der Gefahrenzone
 zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin ausüben. Dies gilt auch, wenn die Lenkberechtigung für die Klasse C gemäß § 17a Abs. 2 verlängert wird. Im Fall der Wiedererteilung der Lenkberechtigung geht diese Berechtigung hingegen verloren.
 
+## § 41b
+<!-- {"label":"§ 41b","id":"NOR40222674","since":"2020-03-14","amended_by":"BGBl. I Nr. 24/2020"} -->
+
+**Bestimmungen in Zusammenhang mit COVID-19**
+§ 41b. (1) Die in diesem Bundesgesetz und in den aufgrund dieses Bundesgesetzes erlassenen Verordnungen geregelte Dokumente, Urkunden, Nachweise und dergleichen mit zeitlich begrenzter Gültigkeit, die nach dem 13. März 2020 enden würde und die aufgrund der zur Verhinderung der Verbreitung von COVID-19 erlassenen beschränkenden Maßnahmen nicht verlängert werden kann, behalten bis längstens 31. Mai 2020 im Bundesgebiet ihre Gültigkeit. Materiellrechtliche Fristen nach diesem Bundesgesetz und den aufgrund dieses Bundesgesetzes erlassenen Verordnungen, die nach dem 13. März 2020 ablaufen würden und die aufgrund der zur Verhinderung der Verbreitung von COVID-19 erlassenen beschränkenden Maßnahmen nicht verlängert werden können, werden bis zum Ablauf des 31. Mai 2020 gehemmt.
+(2) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie wird ermächtigt, durch Verordnung den in Abs. 1 genannten Zeitpunkt bis längstens 31. Dezember 2020 zu verlängern, soweit dies aufgrund von Maßnahmen zur Verhinderung der Verbreitung von COVID-19 erforderlich ist. Es können dabei auch Ausnahmen von der Verlängerung bzw. Fristenhemmung für bestimmte Fälle vorgesehen werden, soweit dies im Hinblick auf die Verkehrssicherheit erforderlich ist.
+
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12157963","since":"1997-11-01"} -->
 
