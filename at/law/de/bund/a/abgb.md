@@ -6277,10 +6277,15 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 (6) Ist der Dienstnehmer nach Antritt des Dienstverhältnisses wegen eines Einsatzes als freiwilliges Mitglied einer Katastrophenhilfsorganisation, eines Rettungsdienstes oder einer freiwilligen Feuerwehr bei einem Großschadensereignis nach § 3 Z 2 lit. b des Katastrophenfondsgesetzes, BGBl. Nr. 201/1996 oder als Mitglied eines Bergrettungsdienstes an der Dienstleistung verhindert, so hat er unbeschadet seiner Ansprüche nach Abs. 5 einen Anspruch auf Fortzahlung des Entgelts, wenn das Ausmaß und die Lage der Dienstfreistellung mit dem Dienstgeber vereinbart wird.
 
 ## § 1155
-<!-- {"label":"§ 1155","id":"NOR12018886","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 1155","id":"NOR40221524","since":"2020-03-15","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 1155. (1) Auch für Dienstleistungen, die nicht zustande gekommen sind, gebührt dem Dienstnehmer das Entgelt, wenn er zur Leistung bereit war und durch Umstände, die auf Seite des Dienstgebers liegen, daran verhindert worden ist; er muß sich jedoch anrechnen, was er infolge Unterbleibens der Dienstleistung erspart oder durch anderweitige Verwendung erworben oder zu erwerben absichtlich versäumt hat.
 (2) Wurde er infolge solcher Umstände durch Zeitverlust bei der Dienstleistung verkürzt, so gebührt ihm angemessene Entschädigung.
+(3) Maßnahmen auf Grundlage des COVID-19-Maßnahmengesetzes, BGBl. Nr. 12/2020, die zum Verbot oder zu Einschränkungen des Betretens von Betrieben führen, gelten als Umstände im Sinne des Abs. 1. Arbeitnehmer, deren Dienstleistungen aufgrund solcher Maßnahmen nicht zustande kommen, sind verpflichtet, auf Verlangen des Arbeitgebers in dieser Zeit Urlaubs- und Zeitguthaben zu verbrauchen.
+(4) Für den Verbrauch gemäß Abs. 3 gilt:
+- 1. Urlaubsansprüche aus dem laufenden Urlaubsjahr müssen nur im Ausmaß von bis zu 2 Wochen verbraucht werden.
+- 2. Von der Verbrauchspflicht sind weiters ausgenommen solche Zeitguthaben, die auf der durch kollektive Rechtsquellen geregelten Umwandlung von Geldansprüchen beruhen.
+- 3. Insgesamt müssen nicht mehr als 8 Wochen an Urlaubs- und Zeitguthaben verbraucht werden.
 
 ## § 1156
 <!-- {"label":"§ 1156","id":"NOR40009451","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
