@@ -111,11 +111,17 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 (4) Sonstige besondere Untersuchungen gemäß Abs. 1 und 3 dürfen nur von Ärzten/Ärztinnen vorgenommen werden, die den Anforderungen für Arbeitsmediziner/innen gemäß § 79 Abs. 2 ASchG entsprechen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40208138","since":"2018-09-25","amended_by":"BGBl. II Nr. 254/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40228275","since":"2020-03-15","amended_by":"BGBl. II Nr. 550/2020"} -->
 
 **Gemeinsame Bestimmungen**
 § 6. (1) Als Eignungsuntersuchung im Sinne dieser Verordnung gilt die für die erstmalige Aufnahme einer Tätigkeit durchgeführte Untersuchung betreffend eine bestimmte Einwirkung, unabhängig davon, in welchem Betrieb die Tätigkeit erfolgte.
 (2) Die Zeitabstände der Folgeuntersuchungen sowie der wiederkehrenden Untersuchungen der Hörfähigkeit werden in der Anlage 1 dieser Verordnung festgelegt.
+(2a) Kann eine Folgeuntersuchung oder eine wiederkehrende Untersuchung der Hörfähigkeit, die seit 15. März 2020 im Zeitabstand gemäß Anlage 1 Teil I und II sowie Anlage 2 Teil II und III durchzuführen gewesen wäre, aufgrund von Maßnahmen zur Eindämmung der Covid-19-Pandemie im laufenden Kalenderjahr 2020 nicht zeitgerecht erfolgen, so ist sie bis spätestens 30. Juni 2021 nachzuholen. Die Folgeuntersuchung oder wiederkehrende Untersuchung der Hörfähigkeit ist innerhalb dieses Zeitraums ehestmöglich durchzuführen. Die Verlängerung des Zeitabstandes gilt auch bei einer Zusammenführung von Untersuchungszeitpunkten gemäß § 6 Abs. 3 zweiter Satz, die denselben/dieselbe Arbeitnehmer/Arbeitnehmerin betreffen.
+(2b) Abs. 2a gilt nicht für Folgeuntersuchungen
+- 1. bei Verkürzung des Zeitabstandes gem. § 54 Abs. 1 Z 1 ASchG;
+- 2. bei Einwirkung von Blei, seinen Legierungen oder Verbindungen bei Glasherstellung, Akkumulatorenfertigung und Rostschutzarbeiten (§ 2 Abs. 1 Z 1);
+- 3. bei Einwirkung von Quecksilber oder seinen anorganischen Verbindungen bei Leuchstoffröhrenrecycling und Amalgamentsorgung (§ 2 Abs. 1 Z 2);
+- 4. bei Einwirkung von Benzol bei Kokereiarbeiten (§ 2 Abs. 1 Z 14).
 (3) Untersuchungen, die denselben/dieselbe Arbeitnehmer/in betreffen, sind möglichst zu demselben Zeitpunkt durchzuführen. Zur Zusammenführung der Untersuchungszeitpunkte können die in Anlage 1 geltenden Zeitabstände auf maximal das 1,5fache erstreckt werden, bis ein einheitlicher Untersuchungszeitpunkt erreicht ist.
 (4) Eignungs- und Folgeuntersuchungen gemäß § 49 ASchG, Untersuchungen der Hörfähigkeit gemäß § 50 ASchG und sonstige besondere Untersuchungen gemäß § 51 ASchG sind in dem in Anlage 2 (Untersuchungsrichtlinien) festgelegten Umfang durchzuführen.
 (5) Bei Durchführung der Untersuchungen ist nach den anerkannten Regeln der Arbeitsmedizin vorzugehen. Der/die untersuchende Arzt/Ärztin hat allenfalls vorhandene Befunde vorangegangener Untersuchungen im Sinne dieser Verordnung zu berücksichtigen.
@@ -201,7 +207,7 @@ Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher L�
 (16) Die Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz, mit der die Grenzwerteverordnung 2011 (GKV 2011) und die Verordnung über die Gesundheitsüberwachung am Arbeitsplatz 2017 (VGÜ 2017) geändert werden, BGBl. II Nr. 238/2018, ist nicht in Kraft getreten.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40184878","since":"2016-08-01","amended_by":"BGBl. II Nr. 179/2016"} -->
+<!-- {"label":"Anl. 1","id":"NOR40228277","since":"2020-03-15","amended_by":"BGBl. II Nr. 550/2020"} -->
 
 **Anlage 1**
 **Zeitabstände der ärztlichen Untersuchungen**
@@ -248,13 +254,14 @@ Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher L�
 | 5. | Künstliche optische Strahlung | 2 Jahre |
 | 6. | Elektromagnetische Felder | 5 Jahre |
 Die in dieser Anlage enthaltenen Zeitabstände der Folgeuntersuchungen und wiederkehrenden Untersuchungen der Hörfähigkeit dürfen um 10 %, höchstens aber um 30 Tage überschritten werden. § 6 Abs. 3 erster Satz bleibt unberührt.
+Kann eine Folgeuntersuchung oder wiederkehrende Untersuchung der Hörfähigkeit aufgrund von Maßnahmen zur Eindämmung der Covid-19-Pandemie im Kalenderjahr 2020 nicht zeitgerecht durchgeführt werden, so gilt § 6 Abs. 2a und 2b.
 ____________________________
 1 Rostschutzarbeiten einschließlich Trennen und Schneiden von rostschutzbeschichteten Teilen.
 2 Ruß mit hohem Anteil an polyzyklischen aromatischen Kohlenwasserstoffen, wenn die Ermittlung und Beurteilung der Gefahren ergibt, dass eine Gesundheitsgefährdung bestehen könnte.
 3 Bei zeitlich begrenzten Saisonarbeiten, die kürzer als 1 Jahr dauern.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40184879","since":"2016-08-01","amended_by":"BGBl. II Nr. 179/2016"} -->
+<!-- {"label":"Anl. 2","id":"NOR40228278","since":"2020-03-15","amended_by":"BGBl. II Nr. 550/2020"} -->
 
 **Anlage 2**
 **Richtlinien zur Durchführung der ärztlichen Untersuchungen**
@@ -322,6 +329,8 @@ Bei anamnestischem und/oder klinischem Verdacht auf das Vorliegen einer Erkranku
 Ermächtigte Ärzte/Ärztinnen müssen bei Vorliegen einer Berufskrankheit oder bei Krankheitserscheinungen, die den begründeten Verdacht einer solchen rechtfertigen, eine BK-Meldung an die zuständige Unfallversicherungsanstalt durchführen (gemäß § 363 Abs. 2 ASVG).
 **1.5 Übermittlung von Befunden**
 Spirometrie-Kurven, Ergometrie- und/oder Röntgenbefunde müssen nicht routinemäßig den Arbeitsinspektionsärztinnen/-ärzten übermittelt werden. Sie sind dem/der zuständigen Arbeitsinspektionsarzt/-ärztin auf Anforderung zu übersenden.
+Verlängerung des Zeitabstandes aufgrund der Covid-19-Pandemie:
+Kann eine Folgeuntersuchung oder wiederkehrende Untersuchung der Hörfähigkeit aufgrund von Maßnahmen zur Eindämmung der Covid-19-Pandemie im Kalenderjahr 2020 nicht zeitgerecht durchgeführt werden, so gilt § 6 Abs. 2a und 2b.
 **2. Spirometrie**
 Spirometrien sind nach wissenschaftlich anerkannten Verfahren (siehe zB Leitlinie der deutschen Gesellschaft für Arbeitsmedizin) durchzuführen, wobei als Sollwerte die Werte nach Forche und Neuberger (siehe Teil V. Regressionsgleichungen) heranzuziehen sind.
 Pro Untersuchung ist die Lungenfunktionsüberprüfung mindestens dreimal vorzunehmen und der jeweils beste Messwert ist zu registrieren.
@@ -2021,10 +2030,10 @@ Männer: n = 4.928, 18 – 90 Jahre, 1,44 – 2,00 m
 | r2 | se |
 | FVC | = 11.606 + 8172H – 0.0339 A x H + 1.2869 In(A) | 0.594 | 0.628 |
 | FEV1 | = 8.125 + 6.212H – 0.0300 A x H + 0.9770 In(A) | 0.611 | 0.533 |
-| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
-| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
-| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
-| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
+| /Dokumente/Bundesnormen/NOR40228278/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
+| /Dokumente/Bundesnormen/NOR40228278/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
+| /Dokumente/Bundesnormen/NOR40228278/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
+| /Dokumente/Bundesnormen/NOR40228278/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
 | FEV1%FVC | = 101.99 – 1.191H2 – 3.962 In(A) | 0.257 | 5.45 |
 | TLC = (1.134 + 0.0053A)VC | se = 1.36se(VC) |
 **TABELLE 2**
@@ -2033,10 +2042,10 @@ Frauen: n= 6.633, 16 – 90 Jahre, 1,40 – 1,90 m
 | r2 | se |
 | FVC | = 10. 815 + 6.640H – 0.0408 A x H + 1.7293 In(A) | 0.658 | 0.450 |
 | FEV1 | = 6.995 +5.174H – 0.0314A x H + 1.0251 In (A) | 0.711 | 0.384 |
-| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
-| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
-| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
-| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
+| /Dokumente/Bundesnormen/NOR40228278/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
+| /Dokumente/Bundesnormen/NOR40228278/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
+| /Dokumente/Bundesnormen/NOR40228278/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
+| /Dokumente/Bundesnormen/NOR40228278/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
 | FEV1%FVC | = 118.993 – 3.0320H2 – 6.9053 In(A) | 0.249 | 5.318 |
 | TLC = (1.2413 + 0.0036A)VC | se 136se (VC) |
 | H = Größe [m], A = Alter[J] |
