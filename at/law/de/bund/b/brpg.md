@@ -184,8 +184,14 @@ zu übermitteln.
 **Übergangsbestimmung hinsichtlich § 3 Abs. 1a der Novelle BGBl. I Nr. 32/2011**
 § 11c. Prüfungskandidaten, die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 32/2011 bereits zur Berufsreifeprüfung zugelassen wurden, sind hinsichtlich des § 3 Abs. 1a berechtigt, die Berufsreifeprüfung nach der zum Zeitpunkt der Zulassung geltenden Rechtslage zu absolvieren oder im Wege über den Vorsitzenden der zulassenden Prüfungskommission eine neuerliche Zulassung nach Maßgabe der Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2011 zu begehren. Zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 32/2011 noch nicht zugelassene Prüfungskandidaten sind berechtigt, bis zum Ablauf des 31. Dezember 2011 den Antrag zu stellen, die Berufsreifeprüfung nach der am 1. Jänner 2011 geltenden Rechtslage zu absolvieren.
 
+## § 11d
+<!-- {"label":"§ 11d","id":"NOR40221380","since":"2020-03-16"} -->
+
+**Prüfungen der Berufsreifeprüfung für das Schuljahr 2019/20**
+§ 11d. In Ausnahme zu den Bestimmungen der §§ 5, 6 und 8a nach diesem Bundesgesetz kann der Bundesminister für Bildung, Wissenschaft und Forschung für das Schuljahr 2019/2020 mit Verordnung Regelungen treffen. Diese Verordnung muss zumindest Regelungen über die Zusammensetzung der Prüfungskommissionen, die Prüfungstermine und den Prüfungsvorgang enthalten.
+
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40197026","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40221379","since":"2020-03-16","amended_by":"BGBl. I Nr. 13/2020"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -208,6 +214,7 @@ zu übermitteln.
 - 1. § 13 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 5 Abs. 2 und § 6 Abs. 4 treten mit 1. September 2018 in Kraft;
 - 3. § 8 Abs. 3, § 8a Abs. 1, Abs. 4 Z 2 und Abs. 4a sowie § 11 Abs. 1 treten mit 1. Jänner 2019 in Kraft.
+(15) § 11d samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2020 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40192077","since":"2017-04-02","amended_by":"BGBl. I Nr. 47/2017"} -->
