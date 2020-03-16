@@ -889,6 +889,15 @@ Hiezu gehören insbesondere:
 (5) Die Hauptwahlkommission der Landeskammer hat auch zu beschließen, ob die Wahl auf elektronischem Weg durchgeführt wird. Der diesbezügliche Beschluss bedarf der Genehmigung durch die Hauptwahlkommission der Bundeskammer.
 (6) Bei der Mandatsaufteilung in den Spartenvertretungen und den Spartenkonferenzen der Landeskammer und der Bundeskammer sowie in den Fachverbandsausschüssen sind jene Wahlkörper, in denen nicht gewählt werden konnte, mit der Mandatsverteilung der bisherigen Funktionsperiode zu berücksichtigen.
 
+## § 76a
+<!-- {"label":"§ 76a","id":"NOR40221366","since":"2020-03-16","amended_by":"BGBl. I Nr. 15/2020"} -->
+
+**Besondere Maßnahmen bei außergewöhnlichen Ereignissen**
+§ 76a. (1) Treten Umstände ein, die den Anfang, die Fortsetzung oder Beendigung der Wahlhandlung verhindern, so kann die jeweils zuständige Wahlbehörde die Wahlhandlung verlängern oder auf den nächsten Tag verschieben.
+(2) Jede Verlängerung oder Verschiebung ist sofort auf ortsübliche Weise bekannt zu geben und im Weg der jeweils übergeordneten Wahlbehörde der bei der Wirtschaftskammer Österreich eingerichteten Hauptwahlkommission mitzuteilen.
+(3) Hatte die Stimmabgabe bereits begonnen, so sind die Wahlakten und die Wahlurne mit den darin enthaltenen Wahlkuverts und Stimmzetteln von der Wahlbehörde bis zur Fortsetzung der Wahlhandlung unter Verschluss zu legen und sicher zu verwahren.
+(4) Treten Umstände ein, die die Abhaltung der Urwahlen oder von auf deren Ergebnissen aufbauenden Wahlen innerhalb der in der Wahlkundmachung festgesetzten Fristen verhindern, so kann die jeweils zuständige Hauptwahlkommission im Wege einer Novellierung der Wahlkundmachung die sich aus dieser ergebenden Zeitpunkte und Fristen wie insbesondere den gemäß § 107 bestimmten so abändern, dass die reibungslose Abwicklung der jeweiligen Wahl(en) möglich wird.
+
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40025931","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
 
