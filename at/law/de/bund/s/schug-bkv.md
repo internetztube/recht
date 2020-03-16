@@ -783,7 +783,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40216860","since":"2019-08-01","amended_by":"BGBl. I Nr. 86/2019"} -->
+<!-- {"label":"§ 69","id":"NOR40221378","since":"2020-03-16","amended_by":"BGBl. I Nr. 13/2020"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
@@ -822,6 +822,8 @@ Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmu
 - 2. § 37 Abs. 2 Z 2 tritt mit 1. September 2019 in Kraft und findet abweichend von diesem Zeitpunkt auf Reife- und Diplomprüfungen, Diplomprüfungen und Abschlussprüfungen mit dem Haupttermin ab 2020 sowie auf Reifeprüfungen mit dem Haupttermin ab 2021 Anwendung.
 (14) § 72 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2019 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (14) § 36 Abs. 2 letzter Satz und § 37 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2019 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und sind abweichend von diesem Zeitpunkt ab dem Haupttermin des Schuljahres 2019/20 oder im Falle des § 69 Abs. 9 Z 2 lit. b ab diesem Zeitpunkt anzuwenden.
+(Anm.: Abs. 15 wurde nicht vergeben)
+(16) § 72a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2020 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40202561","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -843,6 +845,12 @@ Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmu
 - 1. deren erstmalige Zulassung zu einer abschließenden Prüfung einer Sonderform einer allgemeinbildenden höheren Schule gemäß § 36 in der Fassung des Bundesgesetz BGBl. I Nr. 97/2015 oder einer späteren Fassung vor dem Haupttermin 2019 erfolgte und
 - 2. die gemäß § 39 Abs. 2 Z 7 in Verbindung mit § 40 Abs. 1 zur Wiederholung des Prüfungsgebietes Mathematik zugelassen wurden,
 gilt ab dem Haupttermin 2019 oder einem nachfolgenden Termin bis einschließlich des Termins gemäß § 36 Abs. 2 Z 3 lit. b des Jahres 2022, längstens jedoch drei Jahre gerechnet vom Zeitpunkt des erstmaligen Antretens – abweichend von § 40 Abs. 3 – hinsichtlich des Inhalts und Umfangs der Klausurarbeit im Prüfungsgebiet Mathematik die am 1. Mai 2019 für abschließende Prüfungen in den als Sonderformen für Berufstätige geführten allgemein bildenden höheren Schulen geltende Verordnung.
+
+## § 72a
+<!-- {"label":"§ 72a","id":"NOR40221377","since":"2020-03-16","amended_by":"BGBl. I Nr. 13/2020"} -->
+
+**Abschließende Prüfungen einschließlich Reife- und Diplomprüfungen für das Schuljahr 2019/20**
+§ 72a. In Ausnahme zu den Bestimmungen des 5. bis 8. Abschnittes dieses Bundesgesetzes über abschließende Prüfungen einschließlich Reife- und Diplomprüfungen kann der Bundesminister für Bildung, Wissenschaft und Forschung für die genannten Prüfungen für das Schuljahr 2019/2020 mit Verordnung Regelungen treffen. Diese Verordnung muss zumindest Regelungen über Form und Umfang der Prüfungen, die Zusammensetzung der Prüfungskommissionen, die Prüfungstermine, die Zulassung zur Prüfung, die Prüfungsgebiete, die Aufgabenstellungen und den Prüfungsvorgang enthalten.
 
 ## § 72b
 <!-- {"label":"§ 72b","id":"NOR40222284","since":"2020-03-01","amended_by":"BGBl. I Nr. 23/2020"} -->
