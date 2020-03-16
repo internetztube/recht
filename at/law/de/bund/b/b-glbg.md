@@ -852,7 +852,7 @@ tritt.
 § 46. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40215569","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 47","id":"NOR40229504","since":"2020-03-16","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Inkrafttreten**
 § 47. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, § 21 mit 1. März 1993 in Kraft.
@@ -898,6 +898,7 @@ tritt.
 - 3. § 40 Z 15 mit 1. Jänner 2019,
 - 4. § 1 Abs. 1 Z 6, § 2 Abs. 5, § 13 Abs. 1, § 20 Abs. 6 und § 24 Abs. 8 mit dem der Kundmachung folgenden Tag.
 (27) In der Fassung der 2. Dienstrechts-Novelle 2019, BGBl. I Nr. 58/2019, treten § 27 Abs. 4 und 5 mit dem der Kundmachung folgenden Tag in Kraft.
+(28) Der den § 46a betreffende Eintrag im Inhaltsverzeichnis und § 46a samt Überschrift in der Fassung des 4. COVID19-Gesetzes, BGBl. I Nr. 24/2020, treten mit 16. März 2020 in Kraft. Dauert die COVID-19 Krisensituation über den 30. April 2020 hinaus an, so hat die Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport durch Verordnung den im § 46a festgesetzten Endtermin 30. April 2020 zu verlängern, nicht jedoch über den 31. Dezember 2020 hinaus.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40052880","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
