@@ -2012,10 +2012,10 @@ Ist die schriftliche Belehrung in einer Sprache, die der Beschuldigten versteht,
 (5) Wird der Hausarrest nicht nach Abs. 4 widerrufen, so gilt für den Fall der Rechtskraft des Urteils § 3 Abs. 2 StVG sinngemäß.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR40189438","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
+<!-- {"label":"§ 174","id":"NOR40221361","since":"2020-03-16","amended_by":"BGBl. I Nr. 14/2020"} -->
 
 **Verhängung der Untersuchungshaft**
-§ 174. (1) Jeder festgenommene Beschuldigte ist vom Gericht unverzüglich nach seiner Einlieferung in die Justizanstalt zu den Voraussetzungen der Untersuchungshaft zu vernehmen. Dem Verteidiger und der Staatsanwaltschaft ist die Möglichkeit zur Teilnahme an dieser Vernehmung einzuräumen. Das Gericht kann aber vor seiner Entscheidung sofortige Ermittlungen vornehmen oder durch die Kriminalpolizei vornehmen lassen, wenn deren Ergebnis maßgebenden Einfluss auf die Beurteilung von Tatverdacht oder Haftgrund erwarten lässt. In jedem Fall hat das Gericht längstens binnen 48 Stunden nach der Einlieferung zu entscheiden, ob der Beschuldigte, allenfalls unter Anwendung gelinderer Mittel (§ 173 Abs. 5), freigelassen oder ob die Untersuchungshaft verhängt wird.
+§ 174. (1) Jeder festgenommene Beschuldigte ist vom Gericht unverzüglich nach seiner Einlieferung in die Justizanstalt zu den Voraussetzungen der Untersuchungshaft zu vernehmen. In Fällen einer Pandemie oder wenn es zur Verhütung und Bekämpfung anzeigepflichtiger Krankheiten nach dem Epidemiegesetz 1950, BGBl. Nr. 186/1959, nach Maßgabe einer Verordnung der Bundesministerin für Justiz notwendig erscheint kann gemäß § 153 Abs. 4 vorgegangen werden. Dem Verteidiger und der Staatsanwaltschaft ist die Möglichkeit zur Teilnahme an dieser Vernehmung einzuräumen. Das Gericht kann aber vor seiner Entscheidung sofortige Ermittlungen vornehmen oder durch die Kriminalpolizei vornehmen lassen, wenn deren Ergebnis maßgebenden Einfluss auf die Beurteilung von Tatverdacht oder Haftgrund erwarten lässt. In jedem Fall hat das Gericht längstens binnen 48 Stunden nach der Einlieferung zu entscheiden, ob der Beschuldigte, allenfalls unter Anwendung gelinderer Mittel (§ 173 Abs. 5), freigelassen oder ob die Untersuchungshaft verhängt wird.
 (2) Der Beschluss nach Abs. 1 ist dem Beschuldigten sofort mündlich zu verkünden. Ein Beschluss auf Freilassung ist der Staatsanwaltschaft binnen 24 Stunden zuzustellen und der Kriminalpolizei zur Kenntnis zu bringen. Wird die Untersuchungshaft verhängt, so ist die Zustellung an den Beschuldigten binnen 24 Stunden zu veranlassen und unverzüglich eine Ausfertigung der Staatsanwaltschaft, dem Verteidiger, der Justizanstalt und einem gegebenenfalls bestellten Bewährungshelfer zu übermitteln. Der Beschuldigte kann auf die Zustellung nicht wirksam verzichten.
 (3) Ein Beschluss, mit dem die Untersuchungshaft verhängt wird, hat zu enthalten:
 - 1. den Namen des Beschuldigten sowie weitere Angaben zur Person,
@@ -2042,7 +2042,7 @@ Ist die schriftliche Belehrung in einer Sprache, die der Beschuldigten versteht,
 (5) Nach Einbringen der Anklage ist die Wirksamkeit eines Beschlusses auf Verhängung oder Fortsetzung der Untersuchungshaft durch die Haftfrist nicht mehr begrenzt; Haftverhandlungen finden nach diesem Zeitpunkt nur statt, wenn der Angeklagte seine Enthaftung beantragt und darüber nicht ohne Verzug in einer Hauptverhandlung entschieden werden kann. Die §§ 233 bis 237 gelten in diesem Fall sinngemäß.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40138166","since":"2012-06-01","amended_by":"BGBl. I Nr. 29/2012"} -->
+<!-- {"label":"§ 176","id":"NOR40221362","since":"2020-03-16","amended_by":"BGBl. I Nr. 14/2020"} -->
 
 **Haftverhandlung**
 § 176. (1) Eine Haftverhandlung hat das Gericht von Amts wegen anzuberaumen:
@@ -2050,7 +2050,7 @@ Ist die schriftliche Belehrung in einer Sprache, die der Beschuldigten versteht,
 - 2. ohne Verzug, wenn der Beschuldigte seine Freilassung beantragt und sich die Staatsanwaltschaft dagegen ausspricht oder die Anordnung des Hausarrests (§ 173a) beantragt wird,
 - 3. sofern das Gericht Bedenken gegen die Fortsetzung der Untersuchungshaft hegt.
 (2) Die Haftverhandlung leitet das Gericht; sie ist nicht öffentlich. Die Staatsanwaltschaft, der Beschuldigte, sein gesetzlicher Vertreter, sein Verteidiger, die Kriminalpolizei, soweit sie darum ersucht hat, und der Bewährungshelfer sind vom Termin zu verständigen.
-(3) Der Beschuldigte ist zur Verhandlung vorzuführen, es sei denn, dass dies wegen Krankheit nicht möglich ist. Er muss durch einen Verteidiger vertreten sein. Anstelle der Vorführung kann bei Beschuldigten, die in einer Außenstelle der Justizanstalt des zuständigen Gerichts oder in einer anderen als der Justizanstalt des zuständigen Gerichts (§ 183) angehalten werden, gemäß § 153 Abs. 4 vorgegangen werden.
+(3) Der Beschuldigte ist zur Verhandlung vorzuführen, es sei denn, dass dies wegen Krankheit nicht möglich ist. Er muss durch einen Verteidiger vertreten sein. Anstelle der Vorführung kann in den in § 174 Abs. 1 geregelten Fällen sowie bei Beschuldigten, die in einer Außenstelle der Justizanstalt des zuständigen Gerichts oder in einer anderen als der Justizanstalt des zuständigen Gerichts (§ 183) angehalten werden, gemäß § 153 Abs. 4 vorgegangen werden.
 (4) Zunächst trägt die Staatsanwaltschaft ihren Antrag auf Fortsetzung der Untersuchungshaft vor und begründet ihn. Der Beschuldigte, sein gesetzlicher Vertreter und sein Verteidiger haben das Recht zu erwidern. Der Bewährungshelfer kann sich zur Haftfrage äußern. Staatsanwaltschaft und Beschuldigter können ergänzende Feststellungen aus dem Akt begehren. Das Gericht kann von Amts wegen oder auf Anregung Zeugen vernehmen oder andere Beweise aufnehmen, soweit dies für die Beurteilung der Haftfrage erforderlich ist. Dem Beschuldigten oder seinem Verteidiger gebührt das Recht der letzten Äußerung. Sodann entscheidet das Gericht über die Aufhebung oder Fortsetzung der Untersuchungshaft. § 174 Abs. 3 Z 1 bis 5 und 8 gilt sinngemäß.
 (5) Eine Beschwerde gegen einen Beschluss nach Abs. 4 ist binnen drei Tagen nach Verkündung des Beschlusses einzubringen; § 174 Abs. 4 zweiter Satz ist anzuwenden.
 
@@ -2604,10 +2604,10 @@ kann die nach Abs. 4 vorbehaltene Verfolgung wieder aufgenommen werden, es sei d
 (3) Der Beschluss ist samt seinen Entscheidungsgründen sofort, jedenfalls jedoch vor Schluss der Verhandlung mündlich zu verkünden. Den Beteiligten steht ein selbständiges, die weitere Verhandlung hemmendes Rechtsmittel gegen ihn nicht zu (§ 86 Abs. 3).
 
 ## § 239
-<!-- {"label":"§ 239","id":"NOR40059288","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
+<!-- {"label":"§ 239","id":"NOR40221363","since":"2020-03-16","amended_by":"BGBl. I Nr. 14/2020"} -->
 
 **3. Beginn der Hauptverhandlung**
-§ 239. Die Hauptverhandlung beginnt mit dem Aufruf der Sache. Der Angeklagte erscheint ungefesselt, jedoch, wenn er in Untersuchungshaft ist, in Begleitung einer Wache. Die zur Beweisführung etwa erforderlichen Gegenstände, die dem Angeklagten oder den Zeugen zur Anerkennung vorzulegen sind, müssen vor dem Beginn der Verhandlung in den Gerichtssaal gebracht werden.
+§ 239. Die Hauptverhandlung beginnt mit dem Aufruf der Sache. Der Angeklagte erscheint ungefesselt, jedoch, wenn er in Untersuchungshaft ist, in Begleitung einer Wache. In den in § 174 Abs. 1 geregelten Fällen kann bei Angeklagten, die in Untersuchungshaft angehalten werden gemäß § 153 Abs. 4 vorgegangen werden. Die zur Beweisführung etwa erforderlichen Gegenstände, die dem Angeklagten oder den Zeugen zur Anerkennung vorzulegen sind, müssen vor dem Beginn der Verhandlung in den Gerichtssaal gebracht werden.
 
 ## § 240
 <!-- {"label":"§ 240","id":"NOR12030546","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -4556,7 +4556,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40219961","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
+<!-- {"label":"§ 514","id":"NOR40221364","since":"2020-03-16","amended_by":"BGBl. I Nr. 14/2020"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4617,6 +4617,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (39) Die Einträge zu den §§ 74 und 75 im Inhaltsverzeichnis, § 54, die Überschrift zu § 74, § 74 Abs. 1 und 2, die Überschrift zu § 75, § 75 Abs. 1, 3 und 4, § 76 Abs. 4, § 77 Abs. 2, § 117 Z 1, § 141 Abs. 1 und 4, § 142 Abs. 2 Z 2 und 3 sowie § 143 Abs. 1 und 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (40) Der Eintrag des Titels von § 66a im Inhaltsverzeichnis sowie § 56 Abs. 3, § 66 Abs. 2 § 70 Abs. 1, § 115 Abs. 1 Z 3, § 155 Abs. 1 Z 3 und § 516a Abs. 8 bis 10 treten mit 1. November 2018 in Kraft.
 (41) § 20 Abs. 1 Z 1 und 6 (Anm.: richtig: § 20a Abs. 1 Z 1 und 6) in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2019 treten mit 28.12.2019 in Kraft.
+(42) § 174 Abs. 1, § 176 Abs. 3 und § 239 treten mit dem der Kundmachung des bezeichneten Bundesgesetzes folgenden Tag in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
