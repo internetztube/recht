@@ -183,10 +183,10 @@ language_status: "official"
 (3) Die Versicherer sind verpflichtet, dem Bundesminister für Justiz unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen des Bundesministers für Justiz über solche Umstände Auskunft zu erteilen. Der Mediator hat diesem den Bestand der Haftpflichtversicherung jederzeit nachzuweisen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40041425","since":"2004-05-01"} -->
+<!-- {"label":"§ 20","id":"NOR40223002","since":"2020-03-16","amended_by":"BGBl. I Nr. 30/2020"} -->
 
 **Fortbildung**
-§ 20. Der Mediator hat sich angemessen, zumindest im Ausmaß von fünfzig Stunden innerhalb eines Zeitraums von fünf Jahren, fortzubilden und dies dem Bundesminister für Justiz alle fünf Jahre nachzuweisen.
+§ 20. Der Mediator hat sich angemessen, zumindest im Ausmaß von fünfzig Stunden innerhalb eines Zeitraums von fünf Jahren, fortzubilden und dies dem Bundesminister für Justiz alle fünf Jahre nachzuweisen. Endet dieser Zeitraum vor dem 1. Jänner 2021, so wird er bis zum 31. Dezember 2021 verlängert.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40041426","since":"2004-05-01"} -->
