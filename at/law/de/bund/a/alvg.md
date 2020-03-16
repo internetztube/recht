@@ -112,7 +112,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 (4) Als Versicherungen aus Mitteln des Bundes werden Krankenversicherung und Pensionsversicherung für Dienstnehmer und Arbeitslose bei Sterbebegleitung, bei Begleitung von schwerst erkrankten Kindern und bei Pflegekarenz nach Maßgabe der §§ 29 bis 32 gewährt.
 
 ## Art. 2 § 7
-<!-- {"label":"Art. 2 § 7","id":"NOR40149257","since":"2014-01-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"Art. 2 § 7","id":"NOR40223006","since":"2020-03-16","amended_by":"BGBl. I Nr. 28/2020"} -->
 
 **Abschnitt 1**
 **Arbeitslosengeld**
@@ -129,7 +129,8 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 (4) Von der Voraussetzung der Arbeitsfähigkeit ist für eine Bezugsdauer von längstens 78 Wochen abzusehen, wenn Arbeitslose berufliche Maßnahmen der Rehabilitation beendet haben und die Anwartschaft danach ohne Berücksichtigung von Zeiten, die vor Ende dieser Maßnahmen liegen, erfüllen sowie weder eine Leistung aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder der Erwerbsunfähigkeit beziehen noch die Anspruchsvoraussetzungen für eine derartige Leistung erfüllen.
 (5) Die Voraussetzungen des Abs. 3 Z 1 liegen
 - 1. während der Teilnahme am Freiwilligen Sozialjahr, am Freiwilligen Umweltschutzjahr, am Gedenkdienst und am Friedens- und Sozialdienst im Ausland nach dem Freiwilligengesetz nicht vor;
-- 2. während des Bezuges von Kinderbetreuungsgeld nur dann vor, wenn das Kind von einer anderen geeigneten Person oder in einer geeigneten Einrichtung betreut wird.
+- 2. während des Bezuges von Kinderbetreuungsgeld nur dann vor, wenn das Kind von einer anderen geeigneten Person oder in einer geeigneten Einrichtung betreut wird;
+- 3. während einer Absonderung gemäß § 7 oder § 17 des Epidemiegesetzes 1950, BGBl. Nr. 186/1950, vor.
 (6) Personen, die gemäß § 5 AuslBG befristet beschäftigt sind, halten sich nach Beendigung ihrer Beschäftigung nicht berechtigt im Bundesgebiet auf, um eine unselbständige Beschäftigung aufzunehmen und auszuüben.
 (7) Als auf dem Arbeitsmarkt üblicherweise angebotene, den gesetzlichen und kollektivvertraglichen Voraussetzungen entsprechende Beschäftigung gilt ein Arbeitsverhältnis mit einer wöchentlichen Normalarbeitszeit von mindestens 20 Stunden. Personen mit Betreuungsverpflichtungen für Kinder bis zum vollendeten zehnten Lebensjahr oder behinderte Kinder, für die nachweislich keine längere Betreuungsmöglichkeit besteht, erfüllen die Voraussetzung des Abs. 3 Z 1 auch dann, wenn sie sich für ein Arbeitsverhältnis mit einer wöchentlichen Normalarbeitszeit von mindestens 16 Stunden bereithalten.
 (8) Eine Person, die eine die Gesamtdauer von drei Monaten nicht überschreitende Ausbildung gemäß § 12 Abs. 4 macht oder an Maßnahmen der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt im Auftrag des Arbeitsmarktservice gemäß § 12 Abs. 5 teilnimmt, erfüllt die Voraussetzung des Abs. 3 Z 1 auch dann, wenn sie sich auf Grund der Ausbildung nur in einem geringeren als dem im Abs. 7 festgelegten zeitlichen Ausmaß für ein Arbeitsverhältnis bereithält. Die übrigen Voraussetzungen, insbesondere auch die Arbeitswilligkeit, müssen jedenfalls gegeben sein.
@@ -176,7 +177,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (2) Der Ausschluss vom Bezug des Arbeitslosengeldes ist in berücksichtigungswürdigen Fällen, wie zB wegen Aufnahme einer anderen Beschäftigung, freiwilliger Beendigung eines Dienstverhältnisses oder einer Erwerbstätigkeit aus zwingenden gesundheitlichen Gründen oder Einstellung der Erwerbstätigkeit wegen drohender Überschuldung oder Zahlungsunfähigkeit oder bei Saisonabhängigkeit wegen Saisonende, nach Anhörung des Regionalbeirates ganz oder teilweise nachzusehen.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40172706","since":"2017-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40223007","since":"2020-03-16","amended_by":"BGBl. I Nr. 28/2020"} -->
 
 **Arbeitslosigkeit**
 § 12. (1) Arbeitslos ist, wer
@@ -184,6 +185,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 - 2. nicht mehr der Pflichtversicherung in der Pensionsversicherung unterliegt oder dieser ausschließlich auf Grund eines Einheitswertes, der kein Einkommen über der Geringfügigkeitsgrenze erwarten lässt, unterliegt oder auf Grund des Weiterbestehens der Pflichtversicherung für den Zeitraum, für den Kündigungsentschädigung gebührt oder eine Ersatzleistung für Urlaubsentgelt oder eine Urlaubsabfindung gewährt wird (§ 16 Abs. 1 lit. k und l), unterliegt und
 - 3. keine neue oder weitere (unselbständige oder selbständige) Erwerbstätigkeit (Beschäftigung) ausübt.
 (2) Ein selbständiger Pecher gilt in der Zeit der saisonmäßigen Erwerbsmöglichkeit, das ist vom dritten Montag im März bis einschließlich dritten Sonntag im November eines jeden Jahres, nicht als arbeitslos. In der übrigen Zeit des Jahres gilt der selbständige Pecher als arbeitslos, wenn er keine andere Beschäftigung gefunden hat.
+(2a) Für in der gewerblichen Wirtschaft selbständig Erwerbstätige, die ihre Erwerbstätigkeit eingestellt haben, schadet die Pflichtversicherung in der Pensionsversicherung in den Monaten März bis September 2020 nicht.
 (3) Als arbeitslos im Sinne der Abs. 1 und 2 gilt insbesondere nicht:
 - a) wer in einem Dienstverhältnis steht;
 - b) wer selbständig erwerbstätig ist;
@@ -270,13 +272,13 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (10) Die Rahmenfrist verlängert sich um Zeiträume eines Aufenthaltes im Ausland als Ehegatte, Ehegattin, eingetragener Partner, eingetragene Partnerin oder minderjähriges Kind von in einem Dienstverhältnis zu einer Körperschaft des öffentlichen Rechts stehenden österreichischen Staatsangehörigen im Sinne des § 26 Abs. 3 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, sofern diese gemeinsam in dauernder Hausgemeinschaft leben oder als minderjährige Kinder zu deren Haushalt gehören.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40210697","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40223008","since":"2020-03-16","amended_by":"BGBl. I Nr. 28/2020"} -->
 
 **Ruhen des Arbeitslosengeldes**
 § 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
 - a) des Bezuges von Kranken- oder Wochengeld sowie bei Nichtgewährung von Krankengeld gemäß § 142 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes,
 - b) während einer Bezugsfortzahlung nach dem Ende einer öffentlichen Funktion,
-- c) der Unterbringung des Arbeitslosen in einer Heil- oder Pflegeanstalt,
+- c) der Unterbringung des Arbeitslosen in einer Heil- oder Pflegeanstalt, es sei denn, die Unterbringung erfolgt nach den Bestimmungen des Epidemiegesetzes 1950,
 - d) des Zeitraumes, für den Schadenersatz nach § 25 Abs. 2 der Insolvenzordnung (IO), RGBl. Nr. 337/1914, gebührt,
 - e) des Zeitraumes, für den Schadenersatz nach § 20d der Ausgleichsordnung (AO), BGBl. II Nr. 221/1934, gebührt,
 - f) des Bezuges von Entgelt gemäß § 5 des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/1974,
@@ -1198,7 +1200,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (16) § 34 samt Überschrift und § 42 Abs. 6 sowie die Notstandshilfeverordnung, BGBl. Nr. 352/1973, in der Fassung der Verordnung BGBl. II Nr. 490/2001, treten mit 1. Juli 2018 außer Kraft; sie gelten jedoch für Zeiträume vor dem 1. Juli 2018 weiter.
 
 ## Art. 7 § 81
-<!-- {"label":"Art. 7 § 81","id":"NOR40198287","since":"2017-11-14","amended_by":"BGBl. I Nr. 157/2017"} -->
+<!-- {"label":"Art. 7 § 81","id":"NOR40224998","since":"2020-03-16","amended_by":"BGBl. I Nr. 71/2020"} -->
 
 **Übergangsrecht**
 § 81. (1) Dienstnehmer, die ihren Anspruch auf Arbeitslosengeld nach Ablauf des 31. Juli 1993 geltend machen, haben Anspruch auf Arbeitslosengeld gemäß § 18 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 682/1991 und der auf Grund des § 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 232/1988 erlassenen Verordnung des Bundesministers für Arbeit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, wenn
@@ -1223,14 +1225,14 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 (14) Personen, die am 30. Juni 2018 einen Kranken- und Pensionsversicherungsanspruch gemäß § 34 haben, sind ab 1. Juli 2018 amtswegig auf Notstandshilfe umzustellen, wenn sie zu diesem Zeitpunkt die Voraussetzungen für den Anspruch auf Notstandshilfe erfüllen. Ruht der Anspruch auf Notstandshilfe zu diesem Zeitpunkt gemäß § 16, so gebührt die Notstandshilfe bei Vorliegen der Voraussetzungen ab dem Tag nach dem Wegfall des Ruhensgrundes.
 
 ## Art. 7 § 82
-<!-- {"label":"Art. 7 § 82","id":"NOR40221495","since":"2020-03-15","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"Art. 7 § 82","id":"NOR40223011","since":"2020-03-16","amended_by":"BGBl. I Nr. 28/2020"} -->
 
 **Übergangsregelungen für Altersteilzeitvereinbarungen**
 § 82. (1) Einem Arbeitgeber, der auf Grund einer Altersteilzeitvereinbarung, die nach dem 31. März 2003 und vor dem 1. Jänner 2004 wirksam geworden ist, Anspruch auf Altersteilzeitgeld gemäß § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 hat, gebührt Altersteilzeitgeld für Personen, die auf Grund der Erhöhung des für einen Anspruch auf Alterspension erforderlichen Mindestalters nicht mit dem Ende der ursprünglichen Altersteilzeitvereinbarung in Pension gehen können, bei Verlängerung der Altersteilzeitvereinbarung und Erfüllung der übrigen Voraussetzungen nach der bisherigen Rechtslage längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters.
 (2) Liegen die Anspruchsvoraussetzungen für eine Leistung aus der gesetzlichen Pensionsversicherung aus dem Versicherungsfall des Alters nur auf Grund des § 607 Abs. 12 und 14 ASVG, des § 298 Abs. 12 und 13a GSVG oder des § 287 Abs. 12 und 13a BSVG vor und wird eine derartige Leistung aber nicht bezogen, so steht § 27 Abs. 3 dem Anspruch auf Altersteilzeitgeld auf Grund einer Altersteilzeitvereinbarung, die vor dem 1. Jänner 2005 wirksam geworden ist, nicht entgegen. Bei später wirksam gewordenen Altersteilzeitvereinbarungen gilt das nur dann, wenn das Ende der Laufzeit der Altersteilzeitvereinbarung auf Grund des zum Zeitpunkt des Abschlusses der Vereinbarung bestehenden voraussichtlichen frühestmöglichen Pensionsstichtages festgelegt wurde.
 (3) Liegen die Anspruchsvoraussetzungen für eine Leistung aus der gesetzlichen Pensionsversicherung aus dem Versicherungsfall des Alters auf Grund des § 4 Abs. 2 oder 3 APG vor und wird eine derartige Korridorpension oder Schwerarbeitspension aber nicht bezogen, so steht § 27 Abs. 3 dem Anspruch auf Altersteilzeitgeld nicht entgegen, wenn das Ende der Laufzeit der Altersteilzeitvereinbarung auf Grund des zum Zeitpunkt des Abschlusses der Vereinbarung bestehenden voraussichtlichen frühestmöglichen Pensionsstichtages festgelegt wurde.
 (4) Altersteilzeitvereinbarungen, die eine kontinuierliche Arbeitszeitverkürzung vorsehen, vor dem 1. Jänner 2013 wirksam geworden sind und kürzer als fünf Jahre dauern, können auf bis zu fünf Jahre verlängert werden. Außerdem können Altersteilzeitvereinbarungen bis zum frühestmöglichen Pensionsantritt verlängert werden, wenn der Pensionsstichtag für die frühestmögliche Inanspruchnahme einer Pensionsleistung auf Grund von Änderungen im Pensionsrecht auf einen späteren Zeitpunkt fällt. Für die Verlängerungszeit gelten im Übrigen die zuvor geltenden Regelungen weiter.
-(5) Unterbrechungen des Dienstverhältnisses von Beschäftigten, die sich in Altersteilzeit befinden, zwischen dem 15. März 2020 bis höchstens 30. September 2020 als Folge von Maßnahmen zur Verhinderung der Verbreitung von COVID-19 (BGBl. I Nr. 12/2020) schaden der vereinbarten Altersteilzeit (Teilpension) der §§ 27, 27a nicht, wenn das Dienstverhältnis danach entsprechend der wiederauflebenden Altersteilzeitvereinbarung fortgesetzt wird. Entgegenstehende Bestimmungen der §§ 27, 27a bleiben unangewendet. Das Höchstausmaß der Altersteilzeit erhöht sich dadurch nicht.
+(5) Unterbrechungen des Dienstverhältnisses wie auch eine Reduzierung oder Anhebung der verkürzten Normalarbeitszeit von Beschäftigten, die sich in Altersteilzeit befinden, zwischen dem 15. März 2020 bis höchstens 30. September 2020 als Folge von Maßnahmen zur Verhinderung der Verbreitung von COVID-19 (BGBl. I Nr. 12/2020) schaden der vereinbarten Altersteilzeit (Teilpension) der §§ 27, 27a nicht, wenn das Dienstverhältnis danach entsprechend der wiederauflebenden Altersteilzeitvereinbarung fortgesetzt wird. Die Einstellung einer Ersatzarbeitskraft ist im genannten Zeitraum nicht verpflichtend. Abweichungen in diesem Zeitraum führen zu keiner Änderung des ursprünglich gewählten Altersteilzeitmodells. Entgegenstehende Bestimmungen der §§ 27, 27a und 28 bleiben außer Betracht. Bei Neuanträgen auf Altersteilzeitgeld bleiben Unterbrechungen oder Reduzierungen der Normalarbeitszeit infolge der COVID-19-Maßnahmen im oben genannten Zeitraum unberücksichtigt; der in § 27 Abs. 2 Z 2 und 3 bestimmte Jahreszeitraum (oder kürzer bei Beschäftigung in einem neuen Betrieb) verlängert sich um den Zeitraum der unterbrochenen oder reduzierten Normalarbeitszeit. Das Höchstausmaß der Altersteilzeit erhöht sich dadurch nicht.
 
 ## Art. 7 § 83
 <!-- {"label":"Art. 7 § 83","id":"NOR40163672","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
