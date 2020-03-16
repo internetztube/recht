@@ -1694,7 +1694,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40216855","since":"2019-08-01","amended_by":"BGBl. I Nr. 86/2019"} -->
+<!-- {"label":"§ 82","id":"NOR40221375","since":"2020-03-16","amended_by":"BGBl. I Nr. 13/2020"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1829,6 +1829,7 @@ Anwendung.
 - 1. § 11 Abs. 1, § 17 Abs. 1a dritter und letzter Satz sowie die Überschrift des § 31a, § 31a Abs. 2 und 3 treten mit 1. September 2020 in Kraft,
 - 2. § 36a Abs. 2 letzter Satz und Abs. 3 sowie § 37 Abs. 3a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und sind abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2020 anzuwenden,
 - 3. § 82e Abs. 2 und 5 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(15) § 82l samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2020 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40185164","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
@@ -1909,6 +1910,12 @@ und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahr
 - 2. die gemäß § 39 Abs. 2 Z 7 in Verbindung mit § 40 Abs. 1 zur Wiederholung des Prüfungsgebietes Mathematik zugelassen wurden,
 gilt ab dem Haupttermin 2019 oder einem nachfolgenden Termin bis einschließlich des Termins gemäß § 36 Abs. 2 Z 3 lit. b des Jahres 2022, längstens jedoch drei Jahre gerechnet vom Zeitpunkt des erstmaligen Antretens – abweichend von § 40 Abs. 3 – hinsichtlich des Inhalts und Umfangs der Klausurarbeit im Prüfungsgebiet Mathematik die am 1. Mai 2019 für abschließende Prüfungen an allgemeinbildenden höheren Schulen geltende Verordnung.
 (2) Abweichend von § 42 Abs. 12 letzter Satz gilt Abs. 1 für Prüfungskandidatinnen und Prüfungskandidaten, deren erstmaliger Antritt zur Klausurprüfung im Prüfungsgebiet Mathematik einer der Reifeprüfung einer allgemeinbildenden höheren Schule entsprechenden Externistenreifeprüfung vor dem Haupttermin 2019 erfolgte, sinngemäß.
+
+## § 82l
+<!-- {"label":"§ 82l","id":"NOR40221374","since":"2020-03-16","amended_by":"BGBl. I Nr. 13/2020"} -->
+
+**Abschließende Prüfungen einschließlich Reife- und Diplomprüfungen für das Schuljahr 2019/20**
+§ 82l. In Ausnahme zu den Bestimmungen des 5. bis 8. Abschnittes dieses Bundesgesetzes über abschließende Prüfungen einschließlich Reife- und Diplomprüfungen kann der Bundesminister für Bildung, Wissenschaft und Forschung für die genannten Prüfungen für das Schuljahr 2019/2020 mit Verordnung Regelungen treffen. Diese Verordnung muss zumindest Regelungen über Form und Umfang der Prüfungen, die Zusammensetzung der Prüfungskommissionen, die Prüfungstermine, die Zulassung zur Prüfung, die Prüfungsgebiete, die Aufgabenstellungen und den Prüfungsvorgang enthalten.
 
 ## § 82m
 <!-- {"label":"§ 82m","id":"NOR40222286","since":"2020-03-01","amended_by":"BGBl. I Nr. 23/2020"} -->
