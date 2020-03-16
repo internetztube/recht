@@ -1,0 +1,54 @@
+---
+title: "Errichtung des COVID-19-Krisenbewältigungsfonds"
+short: "COVID-19-FondsG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 12/2020"
+source_id: "20011074"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Errichtung des COVID-19-Krisenbewältigungsfonds
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40221310","since":"2020-03-16"} -->
+
+**COVID-19-Krisenbewältigungsfonds**
+§ 1. (1) Mit diesem Bundesgesetz wird der „COVID-19-Krisenbewältigungsfonds“ (in weiterer Folge „Fonds“) errichtet. Er verfügt über keine eigene Rechtspersönlichkeit und wird beim Bundesminister für Finanzen eingerichtet und von diesem verwaltet.
+(2) Der Fonds verfolgt das Ziel, den Bundesministerien gemäß Art. 77 B-VG die notwendigen finanziellen Mittel zur Verfügung zu stellen, damit diesen auf effizientestem Wege ermöglicht wird, die erforderlichen Maßnahmen im Zusammenhang mit der Bewältigung der COVID-19 Krisensituation setzen zu können.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40221311","since":"2020-03-16"} -->
+
+**Mittel des Fonds**
+§ 2. Der Fonds erhält eine Dotierung im Umfang von bis zu vier Milliarden Euro. Die Mittel des Fonds werden aus Kreditoperationen des Bundes aufgebracht.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40221312","since":"2020-03-16"} -->
+
+**Verwendung der Mittel des Fonds**
+§ 3. (1) Die finanziellen Mittel des Fonds können insbesondere für die folgenden Handlungsfelder verwendet werden:
+- 1. Maßnahmen zur Stabilisierung der Gesundheitsversorgung;
+- 2. Maßnahmen zur Belebung des Arbeitsmarkts (vor allem Kurzarbeit im Sinne des § 13 Abs. 1 Arbeitsmarktpolitik-Finanzierungsgesetz (AMPFG));
+- 3. Maßnahmen zur Aufrechterhaltung der öffentlichen Ordnung und Sicherheit;
+- 4. Maßnahmen im Zusammenhang mit den Vorgaben für die Bildungseinrichtungen;
+- 5. Maßnahmen zur Abfederung von Einnahmenausfällen in Folge der Krise;
+- 6. Maßnahmen im Zusammenhang mit dem Epidemiegesetz 1950, BGBl. Nr. 186/1950;
+- 7. Maßnahmen zur Konjunkturbelebung.
+(2) Der Bundesminister für Finanzen hat per Verordnung Richtlinien für die Abwicklung der Fondsmittel festzulegen.
+(3) Über die konkrete Auszahlung der finanziellen Mittel entscheidet der Bundesminister für Finanzen im Einvernehmen mit dem Vizekanzler.
+(4) Der Bundesminister für Finanzen hat dem Budgetausschuss monatlich einen Bericht, in dem sämtliche Maßnahmen, die nach diesem Bundesgesetz ergriffen wurden, detailliert dargestellt sind, vorzulegen. Der Bericht hat insbesondere die finanziellen Auswirkungen der gesetzten Maßnahmen auszuweisen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40221313","since":"2020-03-16"} -->
+
+**Inkrafttreten**
+§ 4. Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40221314","since":"2020-03-16"} -->
+
+**Vollziehung**
+§ 5. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
