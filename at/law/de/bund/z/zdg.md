@@ -46,7 +46,7 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 (3) Durch Verordnung des Bundesministers für Inneres können im Einvernehmen mit dem Hauptausschuß des Nationalrates weitere Dienstleistungsgebiete bestimmt werden, die dem Abs. 1 entsprechen und in ihrer Bedeutung den in Abs. 2 genannten Leistungen für die Allgemeinheit gleichkommen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40211693","since":"2019-07-01","amended_by":"BGBl. I Nr. 107/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40221542","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 4. (1) Der Zivildienst ist in Einrichtungen zu leisten, die auf Antrag ihres Rechtsträgers vom Landeshauptmann als Träger des Zivildienstes anerkannt sind. Im Anerkennungsbescheid ist anzugeben,
 - 1. welche Dienstleistungen die Zivildienstpflichtigen bei der Einrichtung zu verrichten haben. Für den Fall des Vorliegens einer Berufsberechtigung in einem der Gebiete des § 3 Abs. 2 und des Einvernehmens zwischen dem Rechtsträger und dem Zivildienstpflichtigen ist auch ein qualifizierter Einsatz zulässig;
@@ -54,6 +54,7 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 - 3. welchem Gebiet nach § 3 Abs. 2 die Einrichtung zuzuordnen ist;
 - 4. gegebenenfalls welche Einsatzstellen einer Einrichtung zuzuordnen sind und wie viele Zivildienstplätze diese Einsatzstellen jeweils umfassen;
 - 5. dass eine Beherrschung des Rechtsträgers einer Einrichtung durch eine Gebietskörperschaft vorliegt, wenn die Beherrschungskriterien gemäß § 28 Abs. 3 erfüllt sind.
+Die Anzahl der gemäß § 21 Abs. 1 zugewiesenen außerordentlichen Zivildienstleistenden ist auf die Anzahl der in den Z 2 und 4 genannten Zivildienstplätze nicht anzurechnen.
 (2) In Betracht kommen Einrichtungen
 - 1. des Bundes, der Länder, der Gemeinden und Gemeindeverbände,
 - 2. sonstiger öffentlich-rechtlicher Körperschaften oder
@@ -174,14 +175,14 @@ versehen zu können. Dazu muss er glaubhaft machen, dass er Dienst in einer von 
 (Anm.: Abs. 7 aufgehoben durch Art. 81 Z 7, BGBl. I Nr. 32/2018)
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40068152","since":"2005-10-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 8a","id":"NOR40221543","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 8a. (1) Die Zivildienstserviceagentur kann den Rechtsträger der Einrichtung (§ 4 Abs. 1) anweisen, seiner Einrichtung zugewiesene Zivildienstleistende (§ 8 Abs. 1) zur Erbringung von Dienstleistungen nach § 21 Abs. 1
 - 1. in der Einrichtung selbst heranzuziehen oder
 - 2. an eine von der Zivildienstserviceagentur bestimmte andere Einrichtung abzustellen.
 § 21 Abs. 1 ist sinngemäß anzuwenden. Die nach den Z 1 und 2 geleisteten Dienste gelten als ordentlicher Zivildienst gemäß § 7.
 (2) Bei Verfügungen nach Abs. 1 ist nach Maßgabe der den Einsatz bedingenden Voraussetzungen auf die Aufrechterhaltung des Dienstbetriebes der Einrichtung Bedacht zu nehmen.
-(3) In den Fällen des Abs. 1 hat der Rechtsträger der Einrichtung die Zivildienstleistenden entsprechend anzuweisen.
+(3) In den Fällen des Abs. 1 hat der Rechtsträger der Einrichtung die Zivildienstleistenden entsprechend anzuweisen. Abweichend von § 22 Abs. 1 Verwaltungsgerichtsverfahrensgesetz kann einer Beschwerde gegen eine solche Anweisung jedoch aufgrund zwingenden öffentlichen Interesses eine aufschiebende Wirkung nicht zuerkannt werden.
 (4) Der Zivildienstleistende ist verpflichtet, einer Anordnung nach Abs. 3 unverzüglich Folge zu leisten.
 (5) In den Fällen, in denen der Zivildienstleistende nicht bei der bisherigen Einrichtung Dienst verrichtet, gilt er als der Einrichtung zugewiesen, zu der er nach Abs. 1 Z 2 abgestellt worden ist.
 (6) Sofern ein Einsatz nach Abs. 1 über die bescheidmäßig verfügte Dauer des ordentlichen Zivildienstes (§ 8 Abs. 1) hinaus erforderlich wird, ist der weitere Einsatz von der Zivildienstserviceagentur bescheidmäßig zu verfügen und gilt als außerordentlicher Zivildienst gemäß § 21 Abs. 1.
@@ -322,15 +323,18 @@ vorgelegt haben.
 § 20. In den Verfahren nach diesem Abschnitt kommt dem Zivildienstpflichtigen Parteistellung zu. Der jeweilige Rechtsträger ist über die Zuweisung und andere behördliche Entscheidungen nach diesem Abschnitt zu informieren.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40202749","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40221544","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Abschnitt IV**
 **Außerordentlicher Zivildienst**
-§ 21. (1) Die Zivildienstserviceagentur hat Zivildienstpflichtige bei Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen (insbesondere in Zeiten, in denen Wehrpflichtige zur Leistung des Einsatzpräsenzdienstes einberufen werden) im personell und zeitlich notwendigen Ausmaß zur Leistung des außerordentlichen Zivildienstes zu verpflichten. Die Zivildienstpflichtigen sind anerkannten Einrichtungen (§ 4 Abs. 1) zuzuweisen, die in besonderem Maße geeignet sind, die Erfüllung des Zweckes dieses außerordentlichen Zivildienstes zu gewährleisten.
+§ 21. (1) Die Zivildienstserviceagentur hat Zivildienstpflichtige bei Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen (insbesondere in Zeiten, in denen Wehrpflichtige zur Leistung des Einsatzpräsenzdienstes einberufen werden) im personell und zeitlich notwendigen Ausmaß zur Leistung des außerordentlichen Zivildienstes zu verpflichten. Die Zivildienstpflichtigen sind anerkannten Einrichtungen (§ 4 Abs. 1) zuzuweisen, die in besonderem Maße geeignet sind, die Erfüllung des Zweckes dieses außerordentlichen Zivildienstes zu gewährleisten. Hinsichtlich der Zuweisung von Zivildienstleistenden an Rechtsträger sowie die Anweisung Zivildienstleistender durch Rechtsträger gilt § 8a sinngemäß.
 (2) Die §§ 8 (ausgenommen Abs. 2), 9, 11 (ausgenommen Abs. 1, soweit dieser die Angabe des Zeitpunktes, in dem der Zivildienst endet, und den Ausspruch der Verpflichtung nach Abs. 1 letzter Satz betrifft), 12, 13, 13a, 15, 17, 18, 19, 19a und 20 sind anzuwenden.
 (3) Die Pflicht, außerordentlichen Zivildienst zu leisten, erlischt mit der Vollendung des 50. Lebensjahres.
 (4) Sofern der Umfang der für die Verpflichtung gemäß Abs. 1 maßgeblichen Umstände den Einsatz so vieler Zivildienstpflichtiger erfordert, dass die Kapazität der zur Verfügung stehenden Einrichtungen für ihre Aufnahme nicht ausreicht, kann die Zivildienstserviceagentur die Zuweisung zur Leistung des außerordentlichen Zivildienstes zum Bundesministerium für Inneres vornehmen.
-(Anm.: Abs. 5 aufgehoben durch Art. 81 Z 8, BGBl. I Nr. 32/2018)
+(5) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann durch Verordnung für die Dauer des außerordentlichen Zivildienstes zur Sicherung der Aufrechterhaltung der kritischen Infrastruktur und der Daseinsvorsorge weitere Dienstleistungsgebiete bestimmen, in denen die Mitwirkung von Zivildienstleistenden vorgesehen werden kann.
+(6) Entgegen § 4 Abs. 2 Z 3 können auch sonstige juristische Personen, die auf Gewinn berechnet sind und ihre Geschäftsleitung oder ihren Sitz im Inland haben, anerkannt werden. Diese Anerkennung ist jedenfalls mit der Dauer des außerordentlichen Zivildienstes befristet. Solchermaßen anerkannte Rechtsträger haben dem Bund vollen Kostenersatz für den Einsatz der Zivildienstleistenden zu erstatten. Ein solcher Anerkennungsbescheid gilt als Bescheid im Sinne des § 57 Abs. 1 AVG.
+(7) Bescheide gemäß § 18 gelten für die Dauer des außerordentlichen Zivildienstes als Bescheide im Sinne des § 57 Abs. 1 AVG (unaufschiebbare Maßnahmen).
+(8) Die Dienstzeit-Verordnung für Zivildienstleistende-DZ-V, BGBl. Nr. 678/1988, gilt auch für den außerordentlichen Zivildienst.
 
 ## § 21a
 <!-- {"label":"§ 21a","id":"NOR12061639","since":"1986-12-24"} -->
@@ -505,7 +509,7 @@ Zuschlag: € 144,00)
 (3) Dienstort im Sinne dieses Bundesgesetzes ist jene Ortsgemeinde, in der der Zivildienstleistende seinen Dienst regelmäßig beginnt und beendet.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40124644","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 28","id":"NOR40221545","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 28. (1) Die Rechtsträger der Einrichtungen haben dafür Sorge zu tragen, dass die Zivildienstleistenden angemessen verpflegt werden, sie die für die Leistung des Zivildienstes erforderliche Ausbildung, Bekleidung samt deren Reinigung erhalten, die Beiträge für Kranken- und Unfallversicherung im Umfang der nach dem Allgemeinen Sozialversicherungsgesetz – ASVG, BGBl. Nr. 189/1955, vorgesehenen Leistungen entrichtet werden und ihnen die Pauschalvergütung gemäß § 25a geleistet wird.
 (2) Die Rechtsträger der Einrichtungen haben dem Bund eine monatliche Vergütung von 130 Euro je Zivildienstleistendem zu leisten.
@@ -514,6 +518,12 @@ Zuschlag: € 144,00)
 - 1. im Rettungswesen und in der Katastrophenhilfe 600 Euro und
 - 2. in der Sozial- und Behindertenhilfe, in der Altenbetreuung, in der Krankenbetreuung, in der Betreuung von Drogenabhängigen, von Vertriebenen, Asylwerbern und Flüchtlingen sowie von Menschen in Schubhaft 410 Euro.
 (5) Wird der Zivildienst nur während Bruchteilen eines Monats geleistet, so gebührt für jeden Kalendertag ein Dreißigstel der in Abs. 2 und 4 genannten Beträge. Keine Verpflichtungen bestehen für Zeiten, die in den Zivildienst nicht eingerechnet werden. Vom Bund gemäß Abs. 4 geleistete Beträge sind entsprechend zurückzuzahlen.
+(6) Für die Dauer des außerordentlichen Zivildienstes sind anstelle der in den Absätzen 1 bis 5 sowie der in § 8a und § 21 Abs. 4 festgelegten Regelungen die in den Absätzen 7 bis 11 festgelegten Regelungen anzuwenden.
+(7) Die Zivildienstserviceagentur kann sich für die administrative Abwicklung der Zuweisung von Zivildienstleistenden gemäß § 21 eines anerkannten Rechtsträgers oder, falls es besondere Umstände notwendig machen, auch mehrerer anerkannter Rechtsträger bedienen. Die Zivildienstserviceagentur hat Zivildienstleistende gemäß § 21 einem solchen anerkannten Rechtsträger zuzuweisen.
+(8) Ein mit der administrativen Abwicklung betrauter Rechtsträger, dem Zivildienstleistende gemäß § 21 zugewiesen worden sind, hat den Bedarf für eine weitere Zuweisung zu erheben und entsprechend dem gemeldeten Bedarf Zivildienstleistende an andere anerkannte Rechtsträger zuzuweisen, um deren Bedarf zu decken. Die weitere Dienstleistung bei einer Einrichtung des mit der administrativen Abwicklung betrauten Rechtsträgers ist zulässig.
+(9) Mit der Zuweisung an einen anderen anerkannten Rechtsträger, der zugewiesene Zivildienstleistende gemäß § 21 nur in eigenen anerkannten Einrichtungen zur Dienstleistung heranziehen darf, gehen alle Pflichten und Rechte betreffend die Zivildienstleistenden gemäß § 21 auf den anderen anerkannten Rechtsträger über.
+(10) Die Zivildienstserviceagentur hat dem Zivildienstleistenden gemäß § 21 die Pauschalvergütung gemäß § 25a (bestehend aus der Grundvergütung sowie dem Zuschlag zur Grundvergütung) sowie die Entschädigung oder Fortzahlung der Dienstbezüge gemäß § 34b Abs. 1 auszuzahlen.
+(11) Die Beiträge für Kranken- und Unfallversicherung im Umfang der nach dem Allgemeinen Sozialversicherungsgesetz-ASVG, BGBl. Nr. 189/1955, vorgesehenen Leistungen sind von dem mit der administrativen Abwicklung betrauten Rechtsträger zu entrichten. Der mit der administrativen Abwicklung betraute Rechtsträger gilt diesbezüglich als Dienstgeber im Sinne des § 33 ASVG und hat die An- und Abmeldungen der Zivildienstleistenden gemäß § 21 vorzunehmen.
 
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR40154849","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
@@ -587,14 +597,17 @@ hat Anspruch auf Familienunterhalt, Partnerunterhalt und Wohnkostenbeihilfe, wie
 (4) Über Beschwerden gegen Bescheide des Heerespersonalamtes gemäß Abs. 3 entscheidet das Bundesverwaltungsgericht.
 
 ## § 34b
-<!-- {"label":"§ 34b","id":"NOR40202751","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 34b","id":"NOR40221937","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 34b. (1) Der Zivildienstpflichtige, der einen außerordentlichen Zivildienst gemäß § 21 Abs. 1 leistet, hat für die Dauer eines solchen Dienstes Anspruch auf Entschädigung oder Fortzahlung der Dienstbezüge, wie er einem Wehrpflichtigen zusteht, der gemäß § 2 Abs. 1 lit. a WG 2001 einen Einsatzpräsenzdienst leistet.
-(2) Auf die Entschädigung und die Fortzahlung der Dienstbezüge sind die Bestimmung des 6. Hauptstückes des HGG 2001 sowie dessen §§ 50, 51 Abs. 1, 54 Abs. 1 bis 5 und 55 nach Maßgabe des Abs. 3 anzuwenden. Dabei treten an die Stelle
-- 1. des Heerespersonalamtes die Bezirksverwaltungsbehörde, in deren Sprengel der Hauptwohnsitz des Zivildienstpflichtigen liegt,
-- 2. des in § 51 Abs. 1 Z 2 HGG 2001 genannten Bundesministers für Landesverteidigung der Landeshauptmann und des in § 55 Abs. 3 HGG 2001 genannten Bundesministers für Landesverteidigung die Zivildienstserviceagentur und
-- 3. der in § 44 Abs. 2 Z 1 und 2 HGG 2001 genannten militärischen Dienststelle und des Heerespersonalamtes die Bezirksverwaltungsbehörde.
+(2) Auf die Entschädigung und die Fortzahlung der Dienstbezüge sind die Bestimmung des 6. Hauptstückes des HGG 2001 sowie dessen §§ 50, 51 Abs. 1, 54 Abs. 1 bis 5 und 55 anzuwenden. Dabei tritt an die Stelle der in § 44 Abs. 2 Z 1 HGG 2001 genannten militärischen Dienststelle die Zivildienstserviceagentur. (Anm. 1)
 (Anm.: Abs. 3 aufgehoben durch Art. 81 Z 11, BGBl. I Nr. 32/2018)
+(_______________________
+Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 17. Juni 2021, G 47-75/2021-8, G 184/20214, G 194/2021-4, dem Bundeskanzler zugestellt am 19. Juli 2021, zu Recht erkannt:
+- „I. Die Zeichenfolge „51 Abs. 1,“ in § 34b Abs. 2 ZDG, BGBl. Nr. 679/1986 (WV), in der Fassung BGBl. I Nr. 16/2020 wird als verfassungswidrig aufgehoben.
+- II. Die Aufhebung tritt mit Ablauf des 31. August 2021 in Kraft.
+- III. Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.“
+vgl. BGBl. I Nr. 169/2021)
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12061659","since":"1986-12-24"} -->
@@ -984,10 +997,9 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (2) Anträge auf Aufschub des Antritts des ordentlichen Zivildienstes, die vor dem 1. Jänner 1997 eingebracht wurden, sind nach den Bestimmungen dieses Bundesgesetzes zu behandeln. Als für den Anspruch auf Aufschub maßgeblicher Zeitpunkt gilt das Datum der Einbringung des Antrages.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40093630","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 76a","id":"NOR40221539","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
-§ 76a. (1) Für Wehrpflichtige, deren Tauglichkeit vor dem 1. Jänner 1994 festgestellt worden ist und seither fortbesteht und die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch keinen Grundwehrdienst geleistet haben, ruht das Recht, eine Zivildiensterklärung abzugeben. Nach Ablauf von fünf Jahren ab Abschluß des Stellungsverfahrens kann in diesen Fällen während eines Zeitraumes von sechs Wochen wieder eine Zivildiensterklärung abgegeben werden.
-(2) Die in Abs. 1 genannten Wehrpflichtigen sind vom Bundesminister für Landesverteidigung über die neuerliche Möglichkeit der Abgabe einer Zivildiensterklärung rechtzeitig in Kenntnis zu setzen.
+§ 76a. § 4 Abs. 1, § 8a Abs. 3, § 21 Abs. 1 letzter Satz und die Abs. 5 bis 8, § 28 Abs. 6 bis 11 und § 34b Abs. 2 in der Fassung BGBl. I Nr. 16/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2020 außer Kraft.
 
 ## § 76b
 <!-- {"label":"§ 76b","id":"NOR40211695","since":"2019-07-01","amended_by":"BGBl. I Nr. 107/2018"} -->
