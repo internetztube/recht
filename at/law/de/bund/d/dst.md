@@ -190,6 +190,12 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (4) Im Verfahren vor dem Disziplinarrat und dem Kammeranwalt richten sich die sich aus Art. 12 bis 22 und Art. 34 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, sowie die sich aus dem Recht auf Auskunft, Richtigstellung und Löschung nach § 1 DSG ergebenden Rechte und Pflichten sowie deren Durchsetzung nach dem 5. Abschnitt dieses Bundesgesetzes.
 (5) Eine Information oder Auskunft zum Disziplinarverfahren kann soweit und solange aufgeschoben, eingeschränkt oder unterlassen werden, wie dies im Einzelfall zur Verhütung, Aufdeckung, Ermittlung und Verfolgung von Disziplinarvergehen unbedingt erforderlich und verhältnismäßig ist.
 
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR40221849","since":"2020-03-22","amended_by":"BGBl. I Nr. 19/2020"} -->
+
+§ 20a. (1) Die Rechtsanwaltskammer hat zumindest einen sicheren Kommunikationskanal zur Verfügung zu stellen, der gewährleistet, dass die Identität der Personen, die den Verdacht eines Verstoßes gegen die Bestimmungen der Rechtsanwaltsordnung, die der Verhinderung oder der Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen, anzeigen oder melden, nur der Rechtsanwaltskammer oder dem Disziplinarrat bekannt wird; die nach den anzuwendenden verfahrensrechtlichen Bestimmungen dem Beschuldigten sowie sonstigen Verfahrensbeteiligten eingeräumten Rechte bleiben davon unberührt. Der Schutz personenbezogener Daten gemäß den Grundsätzen der Datenschutz-Grundverordnung sowohl für die Person, die die Verstöße meldet, als auch für den Beschuldigten ist nach Maßgabe des § 20 Abs. 4 zu gewährleisten.
+(2) Die Rechtsanwaltskammer und der Disziplinarrat haben dafür vorzukehren, dass die im Weg eines Kommunikationskanals nach Abs. 1 einlangenden Meldungen oder Anzeigen vertraulich weiterbehandelt werden.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12035262","since":"1991-01-01"} -->
 
@@ -563,7 +569,7 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 79. Mit Ausnahme der im § 70 vorgesehenen Mitteilungen und Bekanntmachungen sind Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer nichtöffentlichen mündlichen Verhandlung und der Disziplinarentscheidungen untersagt. Die Bestimmungen über die Entscheidungsdokumentation Justiz (§ 15 OGH-Gesetz) bleiben unberührt. Der Rechtsanwalt, auf den sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als er damit nicht seine berufliche Verschwiegenheit verletzt.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40216582","since":"2019-07-23","amended_by":"BGBl. I Nr. 61/2019"} -->
+<!-- {"label":"§ 80","id":"NOR40221861","since":"2020-03-22","amended_by":"BGBl. I Nr. 19/2020"} -->
 
 **Dreizehnter Abschnitt**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2017**
@@ -572,6 +578,7 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (3) § 15 Abs. 1 bis 4 und 6 in der Fassung des Berufsrechts-Änderungsgesetzes 2016 sind auf Disziplinarsachen anzuwenden, bei denen der Kammeranwalt oder der Disziplinarrat vom Verdacht des Disziplinarvergehens nach dem 31. Dezember 2016 Kenntnis erlangt.
 (4) § 20 Abs. 4 und 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 (5) § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2019 tritt mit 1. August 2019 in Kraft.
+(6) § 7 Abs. 1, § 13, § 15 Abs. 1, § 16 Abs. 2 und 3, § 19 Abs. 1, 1a, 3 und 5, § 41 Abs. 2, § 69 und § 70 Abs. 1 in der Fassung des Berufsrechts-Änderungsgesetzes 2020, BGBl. I Nr. 19/2020, treten mit 1. April 2020 in Kraft. § 20a tritt mit Ablauf des Tages der Kundmachung des Berufsrechts-Änderungsgesetzes 2020 im Bundesgesetzblatt in Kraft. § 9 Abs. 1 in der Fassung des Berufsrechts-Änderungsgesetzes 2020 tritt mit 30. Juli 2020 in Kraft. § 16 Abs. 2 und 3 in der Fassung des Berufsrechts-Änderungsgesetzes 2020 ist auf Disziplinarvergehen anzuwenden, die nach dem 31. März 2020 begangen werden. § 39 tritt mit Ablauf des 31. März 2020 außer Kraft und ist weiter auf Disziplinarvergehen anzuwenden, die vor dem 1. April 2020 begangen wurden.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12160378","since":"1999-06-01"} -->
@@ -590,6 +597,17 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 **Umsetzungshinweis**
 **(Anm.: aus BGBl. I Nr. 61/2019 zu § 24, BGBl. Nr. 474/1990)**
 Mit Art. 1 bis 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 5.6.2015 S. 73, umgesetzt.
+
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR40221862","since":"2020-03-22"} -->
+
+**Artikel 8**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 19/2020, zu den §§ 7, 9, 13, 15, 16, 19, 20a, 41, 69 und 70, BGBl. Nr. 474/1990)**
+Mit
+- 1. Art. 1 bis 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2018/843 zur Änderung der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung und zur Änderung der Richtlinien 2009/138/EG und 2013/36/EU, ABl. Nr. L 156 vom 19.6.2018, S. 43, und
+- 2. Art. 1 und 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2018/958 über eine Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen, ABl. Nr. L 173 vom 9.7.2018, S. 25,
+umgesetzt.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR40190471","since":"2017-01-14"} -->
