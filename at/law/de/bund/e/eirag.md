@@ -358,13 +358,14 @@ elektronisch zugänglich sind und in regelmäßigen Abständen aktualisiert werd
 § 43. Die in diesem Bundesgesetz verwendete Bezeichnung „international tätiger Rechtsanwalt“ darf als Berufsbezeichnung und in der Werbung nicht verwendet werden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40213502","since":"2019-03-26","amended_by":"BGBl. I Nr. 25/2019"} -->
+<!-- {"label":"§ 44","id":"NOR40221884","since":"2020-03-22","amended_by":"BGBl. I Nr. 19/2020"} -->
 
 **6. Teil**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2016**
 § 44. (1) §§ 27, 37 und 37a in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2015 treten mit 1. Jänner 2016 in Kraft.
 (2) § 31 Abs. 3 in der Fassung des Berufsrechts-Änderungsgesetzes 2016, BGBl. I Nr. 10/2017, tritt mit 1. Jänner 2017 in Kraft.
 (3) §§ 1 Abs. 1a, 16 Abs. 5 und 26 Abs. 2 Z 3 sowie die Anpassung der Anlage zu § 1 in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt. Auf Personen, die die Voraussetzungen nach § 1 Abs. 1a in der Fassung des Brexit-Begleitgesetzes 2019 erfüllen, sind § 26 Abs. 2 Z 3 und die Anlage zu § 1 in der bis zu diesem Bundesgesetz geltenden Fassung weiterhin anzuwenden.
+(4) §§ 13, 37 Abs. 1 und 41 in der Fassung des Berufsrechts-Änderungsgesetzes 2020, BGBl. I Nr. 19/2020, treten mit 1. April 2020 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40052546","since":"2004-06-22"} -->
