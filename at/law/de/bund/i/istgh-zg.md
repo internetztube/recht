@@ -29,10 +29,15 @@ language_status: "official"
 (3) Soweit sich aus diesem Bundesgesetz nichts anderes ergibt, sind auf das Verfahren die Bestimmungen des Auslieferungs- und Rechtshilfegesetzes (ARHG) und der Strafprozessordnung 1975 (StPO) anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40034519","since":"2002-10-01"} -->
+<!-- {"label":"§ 3","id":"NOR40221818","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Zuständigkeit des Internationalen Strafgerichtshofs**
-§ 3. Der Internationale Strafgerichtshof ist nach Maßgabe der Bestimmungen des Statuts über die Ausübung seiner Gerichtsbarkeit für die Verfolgung und Bestrafung von Personen zuständig, denen ein Verbrechen im Sinne der Art. 5 Abs. 1 lit. a bis c, 6 bis 8 und 25 des Statuts (Völkermord, Verbrechen gegen die Menschlichkeit und Kriegsverbrechen) zur Last liegt, das nach dessen In-Kraft-Treten (Art. 10 bis 13 des Statuts) begangen wurde.
+§ 3. Der Internationale Strafgerichtshof ist nach Maßgabe der Bestimmungen des Statuts über die Ausübung seiner Gerichtsbarkeit für die Verfolgung und Bestrafung von Personen zuständig, denen nach Art. 25 des Statuts
+- 1. Völkermord (Art. 6 des Statuts),
+- 2. ein Verbrechen gegen die Menschlichkeit (Art. 7 des Statuts),
+- 3. ein Kriegsverbrechen (Art. 8 des Statuts) oder
+- 4. das Verbrechen der Aggression (Art. 8bis des Statuts)
+zur Last liegt, wenn das Verbrechen nach dem 30. Juni 2002 (Z 1, 2 oder 3) beziehungsweise nach dem 16. Juli 2018 (Z 4) begangen wurde.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40034520","since":"2002-10-01"} -->
@@ -162,14 +167,16 @@ Ausgenommen sind:
 (3) Auf Ersuchen des Internationalen Strafgerichtshofs hat das österreichische Gericht Zeugen und Sachverständigen, die vor den Internationalen Strafgerichtshof geladen wurden, auf Antrag einen angemessenen Vorschuss auf die Reisekosten anzuweisen. Dieser Vorschuss ist zurückzufordern, wenn der Zeuge oder Sachverständige der Verhandlung vor dem Internationalen Strafgerichtshof fernbleibt oder den Pflichten, die durch die Ladung begründet werden, auf andere Weise nicht nachkommt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40034533","since":"2002-10-01"} -->
+<!-- {"label":"§ 17","id":"NOR40221819","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Vernehmung einer verdächtigen Person**
 § 17. (1) Eine Person, die auf Grund eines Ersuchens des Internationalen Strafgerichtshofs wegen des Verdachts, eine in seine Zuständigkeit fallende strafbare Handlung begangen zu haben, vernommen wird, ist vor der Vernehmung über den gegen sie bestehenden Tatverdacht sowie darüber zu unterrichten, dass sie das Recht habe,
 - 1. nicht auszusagen, ohne dabei befürchten zu müssen, dass ihr Schweigen bei der Feststellung von Schuld oder Unschuld in Betracht gezogen werde,
-- 2. sich von einem Verteidiger ihrer Wahl vertreten zu lassen, und, falls sie keinen Verteidiger hat, die Beigebung eines Verfahrenshilfeverteidigers nach § 41 Abs. 2 StPO zu verlangen und
+- 2. sich von einem Verteidiger ihrer Wahl vertreten zu lassen, und, falls sie keinen Verteidiger hat, die Beigebung eines Verfahrenshilfeverteidigers nach § 61 Abs. 2 StPO zu verlangen und
 - 3. in Anwesenheit eines Verteidigers vernommen zu werden, es sei denn, sie würde auf dieses Recht ausdrücklich und freiwillig verzichten.
-(2) Die Belehrung und die darüber abgegebenene Erklärungen der zu vernehmenden Person sind in das Protokoll aufzunehmen. Liegen die Voraussetzungen nach § 41 Abs. 2 vor und verlangt die Person, in Anwesenheit eines Verteidigers vernommen zu werden, ohne einen Antrag auf Beigebung eines Verteidigers zu stellen, ist nach § 41 Abs. 4 StPO vorzugehen.
+(2) Die Belehrung und die darüber abgegebenene Erklärungen der zu vernehmenden Person sind in das Protokoll aufzunehmen. Liegen die Voraussetzungen nach § 41 Abs. 2 (Anm. 1) vor und verlangt die Person, in Anwesenheit eines Verteidigers vernommen zu werden, ohne einen Antrag auf Beigebung eines Verteidigers zu stellen, ist nach § 61 Abs. 3 zweiter Satz StPO vorzugehen.
+(______________
+Anm. 1: Art. 6 Z 5 lautet: „In § 17 Abs. 2 werden das Zitat „§ 41 Abs. 2 StPO“ durch das Zitat „§ 61 Abs. 2 StPO“ und … ersetzt.“. Diese Anweisung konnte nicht durchgeführt werden.)
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40034534","since":"2002-10-01"} -->
@@ -205,68 +212,68 @@ Ausgenommen sind:
 (3) Die Gerichte und Staatsanwaltschaften haben an den Internationalen Strafgerichtshof gerichtete Ersuchen dem Bundesministerium für Justiz zur Weiterleitung vorzulegen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40034538","since":"2002-10-01"} -->
+<!-- {"label":"§ 22","id":"NOR40221820","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **DRITTER ABSCHNITT**
 **Fahndung**
-§ 22. (1) Ersucht der Internationale Strafgerichtshof um Fahndung zur Festnahme oder erlangen die österreichischen Behörden sonst Kenntnis von einer Haftanordnung dieses Gerichtshofs, so hat das Bundesministerium für Inneres die gesuchte Person zur Verhaftung im Inland zum Zweck der Überstellung an den Internationalen Strafgerichtshof auszuschreiben, wenn das Ersuchen oder die Haftanordnung die notwendigen Angaben über die gesuchte Person und die ihr zur Last gelegte Tat enthält. Eine Befassung des nach § 26 Abs. 1 ARHG zuständigen Gerichts kann unterbleiben, wenn die gesuchte Person weder österreichischer Staatsbürger ist noch Grund zur Annahme besteht, dass sie sich in Österreich aufhält.
+§ 22. (1) Ersucht der Internationale Strafgerichtshof um Fahndung zur Festnahme oder erlangen die österreichischen Behörden sonst Kenntnis von einer Haftanordnung dieses Gerichtshofs, so hat das Bundesministerium für Inneres die gesuchte Person zur Verhaftung im Inland zum Zweck der Überstellung an den Internationalen Strafgerichtshof auszuschreiben, wenn das Ersuchen oder die Haftanordnung die notwendigen Angaben über die gesuchte Person und die ihr zur Last gelegte Tat enthält. Eine Befassung des nach § 26 Abs. 2 ARHG zuständigen Gerichts kann unterbleiben, wenn die gesuchte Person weder österreichischer Staatsbürger ist noch Grund zur Annahme besteht, dass sie sich in Österreich aufhält.
 (2) Wird eine vom Internationalen Strafgerichtshof gesuchte Person in Österreich ausgeforscht oder festgenommen, so hat das Bundesministerium für Inneres dies im Weg der Internationalen Kriminalpolizeilichen Organisation (INTERPOL) dem Internationalen Strafgerichtshof mitzuteilen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40034539","since":"2002-10-01"} -->
+<!-- {"label":"§ 23","id":"NOR40221821","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **VIERTER ABSCHNITT**
 **Überstellungshaft, Überstellung und Durchlieferung**
 **Anbot der Überstellung**
-§ 23. (1) Liegen hinreichende Gründe für die Annahme vor, dass eine im Inland betretene Person eine in die Zuständigkeit des Internationalen Strafgerichtshofs fallende strafbare Handlung begangen habe, bei der die Voraussetzungen nach § 5 Abs. 2 nicht vorliegen, so hat die Staatsanwaltschaft nach Vernehmung der Person durch den Untersuchungsrichter bei diesem die Vorlage einer Sachverhaltsdarstellung an das Bundesministerium für Justiz zu beantragen.
+§ 23. (1) Liegen hinreichende Gründe für die Annahme vor, dass eine im Inland betretene Person eine in die Zuständigkeit des Internationalen Strafgerichtshofs fallende strafbare Handlung begangen habe, bei der die Zulässigkeit des Verfahrens nicht nach § 5 Abs. 2 anzufechten ist, so hat die Staatsanwaltschaft bei Gericht die Vernehmung der Person und die Vorlage einer Sachverhaltsdarstellung an das Bundesministerium für Justiz zu beantragen.
 (2) Das Bundesministerium für Justiz hat den Internationalen Strafgerichtshof zu befragen, ob die Überstellung begehrt wird. Befindet sich der Beschuldigte in Haft, so ist für das Einlangen des Überstellungsersuchens eine angemessene Frist zu bestimmen. Langt das Überstellungsersuchen nicht rechtzeitig ein, so ist dies dem Untersuchungsrichter unverzüglich mitzuteilen.
 (3) Die Vorschriften über das Anbot der Auslieferung nach § 28 Abs. 1 ARHG an den Staat, in dem die strafbare Handlung begangen worden ist, bleiben unberührt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40034540","since":"2002-10-01"} -->
+<!-- {"label":"§ 24","id":"NOR40221822","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Vorläufige Überstellungshaft**
-§ 24. (1) Liegt ein Ersuchen des Internationalen Strafgerichtshofs um vorläufige Festnahme vor, so hat der Untersuchungsrichter auf Antrag der Staatsanwaltschaft die Festnahme der gesuchten Person zu veranlassen und über sie die vorläufige Überstellungshaft zu verhängen, wenn auf Grund der vom Internationalen Strafgerichtshof mitgeteilten Tatsachen hinreichende Gründe für die Annahme vorliegen, dass eine im Inland betretene Person eine in die Zuständigkeit des Internationalen Strafgerichtshofs fallende strafbare Handlung begangen habe, welche die Verhängung der Untersuchungshaft (§ 180 StPO) rechtfertigen würde, wenn die strafbare Handlung im Inland begangen worden wäre.
-(2) Die vorläufige Überstellungshaft darf nicht verhängt oder aufrechterhalten werden, wenn die Haftzwecke durch eine gleichzeitige Strafhaft, Untersuchungshaft oder Auslieferungshaft erreicht werden können. In diesem Fall hat der Untersuchungsrichter die Abweichungen vom Haftvollzug zu verfügen, die für die Zwecke der vorläufigen Überstellungshaft für den Internationalen Strafgerichtshof unentbehrlich sind. Im Übrigen sind auf die vorläufige Überstellungshaft die Bestimmungen der StPO über die Untersuchungshaft anzuwenden.
+§ 24. (1) Liegt ein Ersuchen des Internationalen Strafgerichtshofs um vorläufige Festnahme vor, so hat das Gericht auf Antrag der Staatsanwaltschaft die Anordnung der Festnahme der gesuchten Person zu bewilligen und die vorläufige Überstellungshaft zu verhängen, wenn auf Grund der vom Internationalen Strafgerichtshof mitgeteilten Tatsachen hinreichende Gründe für die Annahme vorliegen, dass eine im Inland betretene Person eine in die Zuständigkeit des Internationalen Strafgerichtshofs fallende strafbare Handlung begangen habe, welche die Verhängung der Untersuchungshaft (§ 173 StPO) rechtfertigen würde, wenn die strafbare Handlung im Inland begangen worden wäre.
+(2) Die vorläufige Überstellungshaft darf nicht verhängt oder aufrechterhalten werden, wenn die Haftzwecke durch eine gleichzeitige Strafhaft, Untersuchungshaft oder Auslieferungshaft erreicht werden können. In diesem Fall hat das Gericht die Abweichungen vom Haftvollzug zu verfügen, die für die Zwecke der vorläufigen Überstellungshaft für den Internationalen Strafgerichtshof unentbehrlich sind. Im Übrigen sind auf die vorläufige Überstellungshaft die Bestimmungen der StPO über die Untersuchungshaft anzuwenden.
 (3) Die vorläufige Überstellungshaft kann aufgehoben werden, wenn das Überstellungsersuchen und die beigefügten Unterlagen nicht innerhalb von 60 Tagen ab dem Zeitpunkt der Festnahme übermittelt werden. Die Enthaftung steht einer neuerlichen Festnahme und Überstellung nicht entgegen, wenn das Überstellungsersuchen und die beigefügten Unterlagen zu einem späteren Zeitpunkt übermittelt werden.
-(4) Der Untersuchungsrichter hat der Sicherheitsbehörde zum Zweck der Unterrichtung des Internationalen Strafgerichtshofs im Weg der Internationalen Kriminalpolizeilichen Organisation (INTERPOL) und dem Bundesministerium für Justiz unverzüglich Ausfertigungen der Beschlüsse über die Verhängung, Fortsetzung oder Aufhebung der vorläufigen Überstellungshaft zu übermitteln.
+(4) Das Gericht hat der Sicherheitsbehörde zum Zweck der Unterrichtung des Internationalen Strafgerichtshofs im Weg der Internationalen Kriminalpolizeilichen Organisation (INTERPOL) und dem Bundesministerium für Justiz unverzüglich Ausfertigungen der Beschlüsse über die Verhängung, Fortsetzung oder Aufhebung der vorläufigen Überstellungshaft zu übermitteln.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40034541","since":"2002-10-01"} -->
+<!-- {"label":"§ 25","id":"NOR40221823","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Vereinfachte Überstellung**
-§ 25. (1) Hat die auf Grund eines Ersuchens des Internationalen Strafgerichtshofs gemäß § 24 Abs. 1 in vorläufige Überstellungshaft genommene Person vor Ablauf der in § 24 Abs. 3 angeführten Frist eingewilligt, an den Internationalen Strafgerichtshof überstellt zu werden, so hat der Untersuchungsrichter, vorbehaltlich einer Anfechtung der Zulässigkeit nach § 5 Abs. 2, die Überstellung anzuordnen. Die Person ist in einem solchen Fall so bald wie möglich an den Internationalen Strafgerichtshof zu überstellen.
-(2) Der Untersuchungsrichter hat die Person zu belehren, dass ihre Einwilligung nicht widerrufen werden kann. Die erfolgte Belehrung ist im Protokoll festzuhalten.
+§ 25. (1) Hat die auf Grund eines Ersuchens des Internationalen Strafgerichtshofs gemäß § 24 Abs. 1 in vorläufige Überstellungshaft genommene Person vor Ablauf der in § 24 Abs. 3 angeführten Frist eingewilligt, an den Internationalen Strafgerichtshof überstellt zu werden, so hat das Gericht, vorbehaltlich einer Anfechtung der Zulässigkeit nach § 5 Abs. 2, die Überstellung anzuordnen. Die Person ist in einem solchen Fall so bald wie möglich an den Internationalen Strafgerichtshof zu überstellen.
+(2) Das Gericht hat die Person zu belehren, dass ihre Einwilligung nicht widerrufen werden kann. Die erfolgte Belehrung ist im Protokoll festzuhalten.
 (3) Im Fall der vereinfachten Überstellung kann die Übermittlung des Überstellungsersuchens und der begleitenden Unterlagen durch den Internationalen Strafgerichtshof unterbleiben.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40034542","since":"2002-10-01"} -->
+<!-- {"label":"§ 26","id":"NOR40221824","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Überstellungshaft und Anordnung der Überstellung**
-§ 26. (1) Ersucht der Internationale Strafgerichtshof um Festnahme und Überstellung eines Beschuldigten, so hat der Untersuchungsrichter auf Antrag der Staatsanwaltschaft ein Überstellungsverfahren einzuleiten, die Festnahme des Beschuldigten zu veranlassen und über ihn die Überstellungshaft zu verhängen sowie nach Maßgabe der folgenden Absätze seine Überstellung an den Internationalen Strafgerichtshof anzuordnen. Die Prüfung des dem Haftbefehl zu Grunde liegenden Verdachts und der Haftgründe steht dem Untersuchungsrichter nicht zu.
-(2) Ergeben sich erhebliche Zweifel an der Identität der festgenommenen Person, so hat der Untersuchungsrichter geeignete Erhebungen zu veranlassen oder den Internationalen Strafgerichtshof um die Vorlage zusätzlicher Unterlagen zu ersuchen. In jedem Fall hat der Untersuchungsrichter den Beschuldigten über die Begründung des gegen ihn ergangenen Haftbefehls des Internationalen Strafgerichtshofs und über sein Recht zu informieren, die Überstellung wegen Verletzung des in Art. 20 des Statuts festgelegten Grundsatzes “ne bis in idem” oder mangels Zuständigkeit des Internationalen Strafgerichtshofs nach den Art. 17 bis 19 des Statuts anzufechten. Er ist darüber hinaus auf sein Recht hinzuweisen, bis zur Anordnung der Überstellung seine vorläufige Enthaftung zu beantragen. Dem Beschuldigten sind Abschriften (Ablichtungen) des Haftbefehls oder verurteilenden Erkenntnisses und der Bezug habenden Bestimmungen des Statuts samt der vom Internationalen Strafgerichtshof übermittelten Übersetzung auszufolgen.
+§ 26. (1) Ersucht der Internationale Strafgerichtshof um Festnahme und Überstellung eines Beschuldigten, so hat die Staatsanwaltschaft bei Gericht die Bewilligung einer Anordnung der Festnahme und die Verhängung der Überstellungshaft zu beantragen. Das Gericht hat nach Maßgabe der folgenden Absätze die Überstellung des Beschuldigten an den Internationalen Strafgerichtshof anzuordnen. Der dem Ersuchen des Internationalen Strafgerichtshofs zugrundeliegende Verdacht und die Haftgründe sind nicht zu prüfen.
+(2) Ergeben sich erhebliche Zweifel an der Identität der festgenommenen Person, so hat die Staatsanwaltschaft geeignete Erhebungen zu veranlassen oder den Internationalen Strafgerichtshof um die Vorlage zusätzlicher Unterlagen zu ersuchen. In jedem Fall hat das Gericht den Beschuldigten über die Begründung des gegen ihn ergangenen Haftbefehls des Internationalen Strafgerichtshofs und über sein Recht zu informieren, die Überstellung wegen Verletzung des in Art. 20 des Statuts festgelegten Grundsatzes “ne bis in idem” oder mangels Zuständigkeit des Internationalen Strafgerichtshofs nach den Art. 17 bis 19 des Statuts anzufechten. Er ist darüber hinaus auf sein Recht hinzuweisen, bis zur Anordnung der Überstellung seine vorläufige Enthaftung zu beantragen. Dem Beschuldigten sind Abschriften (Ablichtungen) des Haftbefehls oder verurteilenden Erkenntnisses und der Bezug habenden Bestimmungen des Statuts samt der vom Internationalen Strafgerichtshof übermittelten Übersetzung auszufolgen.
 (3) Erklärt der Beschuldigte, die Überstellung wegen Verletzung des Art. 20 des Statuts oder mangels Zuständigkeit des Internationalen Strafgerichtshofs anzufechten, so ist dies dem Internationalen Strafgerichtshof unter Anschluss der erforderlichen Unterlagen mitzuteilen. Zugleich ist der Gerichtshof davon in Kenntnis zu setzen, ob der Anfechtung aufschiebende Wirkung zukommt.
 (4) Die Entscheidung über die Überstellung ist nur im Fall einer Anfechtung der Zulässigkeit nach § 5 Abs. 2 bis zur Entscheidung des Internationalen Strafgerichtshofs aufzuschieben. Im Fall der Anfechtung der Zuständigkeit nach den Art. 17 bis 19 des Statuts durch einen dritten Staat ist nach § 28 vorzugehen.
-(5) Bis zur Anordnung der Überstellung hat der Beschuldigte das Recht, seine vorläufige Enthaftung zu beantragen. Bei der Entscheidung über einen solchen Antrag ist zu prüfen, ob ungeachtet der Schwere der zur Last gelegten Verbrechen dringende und außergewöhnliche Umstände vorliegen, die eine vorläufige Enthaftung rechtfertigen und ob der Zweck der Haft durch gelindere Mittel (§ 180 Abs. 5 StPO) erreicht werden kann. Einem solchen Antrag kommt aufschiebende Wirkung nicht zu.
+(5) Bis zur Anordnung der Überstellung hat der Beschuldigte das Recht, seine vorläufige Enthaftung zu beantragen. Bei der Entscheidung über einen solchen Antrag ist zu prüfen, ob ungeachtet der Schwere der zur Last gelegten Verbrechen dringende und außergewöhnliche Umstände vorliegen, die eine vorläufige Enthaftung rechtfertigen und ob der Zweck der Haft durch gelindere Mittel (§ 173 Abs. 5 StPO) erreicht werden kann. Einem solchen Antrag kommt aufschiebende Wirkung nicht zu.
 (6) Ein Antrag nach Abs. 5 ist dem Internationalen Strafgerichtshof mit dem Bemerken mitzuteilen, dass er das Recht habe, dazu binnen sieben Tagen eine Empfehlung abzugeben. Die Empfehlung ist bei der Entscheidung über den Enthaftungsantrag zu berücksichtigen.
-(7) Spricht sich der Internationale Strafgerichtshof in seiner Empfehlung oder spricht sich die Staatsanwaltschaft gegen die Enthaftung des Beschuldigten aus, so hat der Untersuchungsrichter über den Antrag unverzüglich in einer Haftverhandlung zu entscheiden.
+(7) Spricht sich der Internationale Strafgerichtshof in seiner Empfehlung oder spricht sich die Staatsanwaltschaft gegen die Enthaftung des Beschuldigten aus, so hat das Gericht über den Antrag unverzüglich in einer Haftverhandlung zu entscheiden.
 (8) Gegen einen Beschluss, mit dem der Antrag des Beschuldigten auf vorläufige Enthaftung abgelehnt wird, steht diesem die binnen drei Tagen nach Eröffnung des Beschlusses einzubringende Beschwerde an den Gerichtshof zweiter Instanz zu. Einer solchen Beschwerde kommt aufschiebende Wirkung nicht zu.
-(9) Gegen Beschlüsse auf Verhängung der Überstellungshaft und auf Anordnung der Überstellung steht nur die Beschwerde nach § 1 Abs. 1 des Grundrechtsbeschwerdegesetzes, BGBl. Nr. 864/1992, zu. Gegen einen Beschluss, mit dem das Überstellungsverfahren eingeleitet wird, steht ein Rechtsmittel nicht zu.
+(9) Gegen Beschlüsse auf Verhängung der Überstellungshaft und auf Anordnung der Überstellung steht nur die Beschwerde nach § 1 Abs. 1 des Grundrechtsbeschwerdegesetzes, BGBl. Nr. 864/1992, zu.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40034543","since":"2002-10-01"} -->
+<!-- {"label":"§ 27","id":"NOR40221825","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Übergabe an den Internationalen Strafgerichtshof**
-§ 27. (1) Nach Rechtskraft der Anordnung der Überstellung an den Internationalen Strafgerichtshof hat der Untersuchungsrichter die Sicherheitsbehörde zu beauftragen, die zu überstellende Person unverzüglich dem Internationalen Strafgerichtshof zu übergeben. Sofern keine schwerwiegenden Sicherheitsbedenken entgegenstehen oder der Internationale Strafgerichtshof nicht eine andere Art der Übergabe begehrt, ist die zu überstellende Person im Luftweg unter Eskorte österreichischer Beamter zu befördern.
+§ 27. (1) Nach Rechtskraft der Anordnung der Überstellung an den Internationalen Strafgerichtshof hat das Gericht die Sicherheitsbehörde zu beauftragen, die zu überstellende Person unverzüglich dem Internationalen Strafgerichtshof zu übergeben. Sofern keine schwerwiegenden Sicherheitsbedenken entgegenstehen oder der Internationale Strafgerichtshof nicht eine andere Art der Übergabe begehrt, ist die zu überstellende Person im Luftweg unter Eskorte österreichischer Beamter zu befördern.
 (2) Der Zeitpunkt der Überstellung ist mit dem Internationalen Strafgerichtshof zu vereinbaren. Wird die Übergabe der zu überstellenden Person durch bestimmte Umstände verhindert, so ist mit dem Gerichtshof ein neuer Überstellungszeitpunkt zu vereinbaren.
-(3) Der Untersuchungsrichter hat eine Ausfertigung des Beschlusses, mit dem die Überstellung angeordnet wird, dem Bundesministerium für Justiz zur Weiterleitung an den Internationalen Strafgerichtshof vorzulegen.
+(3) Das Gericht hat eine Ausfertigung des Beschlusses, mit dem die Überstellung angeordnet wird, dem Bundesministerium für Justiz zur Weiterleitung an den Internationalen Strafgerichtshof vorzulegen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40034544","since":"2002-10-01"} -->
+<!-- {"label":"§ 28","id":"NOR40221826","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Vorläufige Übergabe und Widerruf der Anordnung der Überstellung**
 § 28. (1) Ist gegen den Beschuldigten ein inländisches Strafverfahren anhängig oder verbüßt er im Inland eine Strafe wegen einer anderen Tat als derjenigen, derentwegen die Überstellung an den Internationalen Strafgerichtshof angeordnet wurde, so kann er dem Internationalen Strafgerichtshof unter den mit diesem zu vereinbarenden Bedingungen vorläufig übergeben werden.
-(2) Der Untersuchungsrichter hat unverzüglich die Überstellungshaft aufzuheben und die Anordnung der Überstellung zu widerrufen, wenn
+(2) Das Gericht hat unverzüglich die Überstellungshaft aufzuheben und die Anordnung der Überstellung zu widerrufen, wenn
 - 1. der Internationale Strafgerichtshof darum ersucht oder sein Ersuchen um Überstellung sonst widerruft,
 - 2. festgestellt wird, dass die festgenommene Person allem Anschein nach nicht mit der gesuchten Person ident ist, oder
 - 3. der Internationale Strafgerichtshof seine Unzuständigkeit oder die Unzulässigkeit des Verfahrens vor diesem Gerichtshof feststellt.
@@ -310,13 +317,13 @@ Ausgenommen sind:
 (5) Verurteilten Personen im Sinne dieses Abschnitts ist der ungehinderte und vertrauliche schriftliche Verkehr mit dem Internationalen Strafgerichtshof zu ermöglichen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40034549","since":"2002-10-01"} -->
+<!-- {"label":"§ 33","id":"NOR40221827","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Verfahren zur Übernahme der Strafvollstreckung**
 § 33. (1) Hat der Internationale Strafgerichtshof bestimmt, dass ein Verurteilter die über ihn verhängte Freiheitsstrafe in Österreich zu verbüßen hat, und ersucht er, den Verurteilten zum Strafvollzug zu übernehmen, so ist diese Mitteilung dem Bundesminister für Justiz zuzuleiten.
 (2) Der Bundesminister für Justiz darf die Übernahme einer Vollstreckung, die der Erklärung nach § 32 Abs. 1 entspricht, nur ablehnen, wenn sie unvertretbare Nachteile für die Sicherheit und die öffentliche Ordnung der Republik Österreich nach sich ziehen würde. Bei österreichischen Staatsbürgern darf die Übernahme der Vollstreckung nicht abgelehnt werden. Gegen die Entscheidung des Bundesministers für Justiz ist ein Rechtsmittel nicht zulässig.
 (3) Die Entscheidung des Bundesministers für Justiz ist dem Internationalen Strafgerichtshof mit dem Ersuchen zu übermitteln, Ort und Zeitpunkt der Übergabe des Verurteilten den österreichischen Behörden vorzuschlagen.
-(4) Flieht die verurteilte Person vor Abschluss der Vollstreckung der Freiheitsstrafe aus der Haft, so hat das Vollzugsgericht (§ 16 des Strafvollzugsgesetzes) einen Haftbefehl zu erlassen und die Fahndung einzuleiten. Wird die gesuchte Person in der Folge im Ausland festgenommen, so hat das Gericht auch ohne Antrag der Staatsanwaltschaft die Verhängung der Auslieferungshaft nach § 69 ARHG zu erwirken und dem Bundesminister für Justiz die nach § 68 ARHG erforderlichen Unterlagen zu übermitteln. Der Bundesminister für Justiz hat die Auslieferung zu erwirken, sofern der ersuchte Staat nicht der Überstellung ohne Auslieferungsverfahren zustimmt oder der Internationale Strafgerichtshof nicht eine andere Entscheidung trifft.
+(4) Flieht die verurteilte Person vor Abschluss der Vollstreckung der Freiheitsstrafe aus der Haft, so hat das Vollzugsgericht (§ 16 Abs. 1 des Strafvollzugsgesetzes) eine Anordnung der Festnahme zu erlassen und die Fahndung einzuleiten. Wird die gesuchte Person in der Folge im Ausland festgenommen, so hat das Gericht auch ohne Antrag der Staatsanwaltschaft die Verhängung der Auslieferungshaft nach § 69 ARHG zu erwirken und dem Bundesminister für Justiz die nach § 68 ARHG erforderlichen Unterlagen zu übermitteln. Der Bundesminister für Justiz hat die Auslieferung zu erwirken, sofern der ersuchte Staat nicht der Überstellung ohne Auslieferungsverfahren zustimmt oder der Internationale Strafgerichtshof nicht eine andere Entscheidung trifft.
 (5) Die im ersuchten Staat oder beim Internationalen Strafgerichtshof in Haft verbrachte Zeit ist auf die zu verbüßende Freiheitsstrafe anzurechnen.
 (6) Werden in Österreich Personen festgenommen, die aus dem Vollzug einer vom Internationalen Strafgerichtshof verhängten Freiheitsstrafe geflohen sind, so ist bei der Überstellung dieser Personen an den Staat, der die Vollstreckung übernommen hat, nach den Bestimmungen über die Überstellung von Personen an den Internationalen Strafgerichtshof vorzugehen.
 
@@ -372,13 +379,13 @@ Ausgenommen sind:
 § 40. Auf die Vollstreckung von Freiheitsstrafen, die vom Internationalen Strafgerichtshof wegen Straftaten gegen die Rechtspflege nach Art. 70 des Statuts verhängt wurden, findet dieses Bundesgesetz mit Ausnahme der Bestimmungen der §§ 32 Abs. 1 und 5, 33 Abs. 1 bis 5 und 39 keine Anwendung. Das Verfahren richtet sich nach den §§ 65 bis 67 ARHG.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40034557","since":"2002-10-01"} -->
+<!-- {"label":"§ 41","id":"NOR40221828","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **SECHSTER ABSCHNITT**
 **Übernahme der Vollstreckung von Geldstrafen und vermögensrechtlichen**
 **Anordnungen**
 § 41. (1) Einem Ersuchen des Internationalen Strafgerichtshofs um Vollstreckung einer Entscheidung, mit der eine Geldstrafe verhängt oder eine vermögensrechtliche Anordnung ausgesprochen wurde, ist durch das zuständige Gericht zu entsprechen, wenn die Einbringung der Geldstrafe im Inland zu erwarten ist oder wenn sich die von der Entscheidung erfassten Gegenstände oder Vermögenswerte im Inland befinden. Vor der Bewilligung der Vollstreckung sind der zur Zahlung der Geldstrafe Verurteilte und Personen, die Rechte an den Gegenständen oder Vermögenswerten behaupten, zu hören. Von der Anhörung des Verurteilten kann abgesehen werden, wenn er unerreichbar ist.
-(2) Über das Ersuchen um Vollstreckung einer Geldstrafe entscheidet der im § 26 Abs. 1 ARHG bezeichnete Gerichtshof erster Instanz, über das Ersuchen um Vollstreckung einer vermögensrechtlichen Anordnung jedoch der Gerichtshof erster Instanz, in dessen Sprengel sich der Vermögenswert oder Gegenstand befindet, jeweils durch einen Senat von drei Richtern (§ 13 Abs. 3 StPO) mit Beschluss. Eine Anpassung der vom Internationalen Strafgerichtshof verhängten Geldstrafe oder vermögensrechtlichen Anordnung ist nicht zulässig. Gegen den Beschluss steht der Staatsanwaltschaft und dem Betroffenen die binnen 14 Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz offen.
+(2) Über das Ersuchen um Vollstreckung einer Geldstrafe entscheidet das in § 26 Abs. 2 ARHG bezeichnete Gericht, über das Ersuchen um Vollstreckung einer vermögensrechtlichen Anordnung jedoch der Gerichtshof erster Instanz, in dessen Sprengel sich der Vermögenswert oder Gegenstand befindet, jeweils durch einen Senat von drei Richtern (§ 31 Abs. 6 StPO) mit Beschluss. Eine Anpassung der vom Internationalen Strafgerichtshof verhängten Geldstrafe oder vermögensrechtlichen Anordnung ist nicht zulässig. Gegen den Beschluss steht der Staatsanwaltschaft und dem Betroffenen die binnen 14 Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz offen.
 (3) Eine vom Internationalen Strafgerichtshof verhängte Geldstrafe wird in Euro vollstreckt. Ist die Höhe der zu vollstreckenden Geldstrafe in einer anderen Währung als Euro angegeben, so ist für die Umrechnung der zum Zeitpunkt der Entscheidung des Internationalen Strafgerichtshofs geltende amtliche Devisenkurs maßgebend.
 (4) Alle vom Internationalen Strafgerichtshof gewährten Erleichterungen in Bezug auf den Zahlungstermin verhängter Geldstrafen oder deren Entrichtung in Teilbeträgen werden berücksichtigt.
 (5) Erweist sich die Vollstreckung einer vom Internationalen Strafgerichtshof verhängten Geldstrafe ganz oder teilweise als unmöglich, so ist der Internationale Strafgerichtshof von diesem Umstand in Kenntnis zu setzen.
@@ -394,12 +401,12 @@ Ausgenommen sind:
 (11) Die Bestimmungen dieses Abschnitts finden auch auf die Vollstreckung von Geldstrafen Anwendung, die vom Internationalen Strafgerichtshof wegen Straftaten gegen die Rechtspflege nach Artikel 70 des Statuts verhängt wurden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40034558","since":"2002-10-01"} -->
+<!-- {"label":"§ 42","id":"NOR40221829","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Übernahme der Vollstreckung von Wiedergutmachungsanordnungen**
 § 42. (1) Die Vollstreckung der Entscheidung des Internationalen Strafgerichtshofs, mit der eine Wiedergutmachungsanordnung, die auf die Zahlung einer Geldsumme gerichtet ist, rechtskräftig ausgesprochen worden ist, ist auf Ersuchen des Internationalen Strafgerichtshofs zulässig, wenn die Einbringung im Inland zu erwarten ist.
 (2) Die Vollstreckung richtet sich nach § 41.
-(3) Rechtskräftige Entscheidungen des Internationalen Strafgerichtshofs auf Rückstellung von Eigentum oder Erträgen aus strafbaren Handlungen gelten als Erkenntnisse auswärtiger Gerichte, die die Bedingungen des § 79 Abs. 2 der Exekutionsordnung erfüllen.
+(3) Rechtskräftige Entscheidungen des Internationalen Strafgerichtshofs auf Rückstellung von Eigentum oder Erträgen aus strafbaren Handlungen gelten als Erkenntnisse auswärtiger Gerichte, die die Bedingungen des § 406 der Exekutionsordnung erfüllen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40100456","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
@@ -418,10 +425,22 @@ Ausgenommen sind:
 (3) § 60 ARHG ist mit der Maßgabe anzuwenden, dass die in dieser Bestimmung enthaltenen Verweise auf den ersuchenden Staat als solche auf den Internationalen Strafgerichtshof zu verstehen sind.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40034561","since":"2002-10-01"} -->
+<!-- {"label":"§ 45","id":"NOR40221830","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Dritter Teil**
-**In-Kraft-Treten und Schlussbestimmungen**
+**Schlussbestimmungen**
+**Inkrafttreten der Stammfassung, Verweise**
 § 45. (1) Dieses Bundesgesetz tritt mit 1. Oktober 2002 in Kraft.
 (2) In diesem Bundesgesetz enthaltene Verweisungen auf andere Rechtsvorschriften des Bundes sind als Verweisung auf die jeweils geltende Fassung zu verstehen.
-(3) Mit der Vollziehung dieses Bundesgesetzes sind die Bundesminister für auswärtige Angelegenheiten, für Justiz und für Inneres - je nach ihrem Wirkungsbereich - betraut.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40221816","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
+
+**Inkrafttreten von Novellen ab 2020**
+§ 46. Der Titel, der Eintrag im Inhaltsverzeichnis, die §§ 3, 17 Abs. 1 Z 2, Abs. 2, § 22 Abs. 1, § 23 Abs. 1, § 24 Abs. 1, 2 und 4, § 25 Abs. 1 und 2, § 26 Abs 1, 2, 5, 7 und 9, § 27 Abs. 1 und 3, § 28 Abs. 2, § 33 Abs. 4, § 41 Abs. 2 und 3, die Überschrift zum Dritten Teil, § 45 samt Überschrift und § 47 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2020 treten mit dem der Kundmachung des bezeichneten Bundesgesetzes folgenden Tag in Kraft.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR40221817","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
+
+**Vollziehung**
+§ 47. Mit der Vollziehung dieses Bundesgesetzes sind die Bundesminister für auswärtige Angelegenheiten, für Justiz und für Inneres - je nach ihrem Wirkungsbereich - betraut.
