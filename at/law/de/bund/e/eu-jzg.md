@@ -2191,7 +2191,7 @@ vorliegen;
 (7) Der Zweite Abschnitt des III. Hauptstücks tritt mit 1. Jänner 2005 in Kraft.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40202779","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 140","id":"NOR40221793","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen zu Novellen**
 § 140. (1) Die §§ 24 und 29 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, treten mit 1. Jänner 2005 in Kraft.
@@ -2205,7 +2205,7 @@ vorliegen;
 (6) Die §§ 77 bis 80 sowie der Anhang IX in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2011 treten mit 27. April 2012 in Kraft.
 (7) Im Verhältnis zu Italien treten die §§ 11, 40 Z 9, 52a Abs. 1 Z 8, 53a Z 10 und 10a sowie die Anhänge II, V und VI in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2011 mit 1. Jänner 2014 in Kraft.
 (8) Die Bestimmungen des Ersten Unterabschnitts des Ersten Abschnitts des III. Hauptstücks finden auf Urteile samt Bescheinigungen nach Anhang VII, die vor dem 5. Dezember 2011 bei den österreichischen Behörden eingegangen sind, keine Anwendung.
-(9) Im Verhältnis zu Lettland, Litauen, den Niederlanden und Polen richtet sich die Vollstreckung von Freiheitsstrafen und mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen sowie deren Erwirkung in den Fällen, in denen das Urteil vor Ablauf des 5. Dezember 2011 ergangen ist, nach den anwendbaren Bestimmungen des ARHG und den zum betreffenden Zeitpunkt mit den betreffenden Staaten in Geltung stehenden zwischenstaatlichen Vereinbarungen.
+(Anm.: Abs. 9 aufgehoben durch Art. 4 Z 43, BGBl. I Nr. 20/2020)
 (10) Im Verhältnis zu Polen setzt in jenen Fällen, in denen das Urteil vor Ablauf des 5. Dezember 2016 ergangen ist,
 - 1. die Zulässigkeit der Vollstreckung abweichend von § 39 Abs. 1 Z 1 lit. a sowie
 - 2. die Erwirkung der Vollstreckung abweichend von § 42 Abs. 1 Z 1 lit. a
@@ -2216,14 +2216,18 @@ die Zustimmung des Verurteilten voraus.
 (14) § 1 Abs. 1 Z 1 lit. g, § 2 Z 3a, Z 7 lit. h, Z 12 und 13, die §§ 5a, 39 Abs. 1 Z 1 und 3, 41i Abs. 3, 41j Z 1, 42 Abs. 1 Z 1, 42b Abs. 4, 42c Z 2, 57 Abs. 3, 59a Abs. 3, 59b sowie die §§ 122 bis 137 und die Anhänge XV und XVI in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2014 treten mit 1.1.2015 in Kraft.
 (15) § 16a Abs. 1 Z 3 und 5 sowie Abs. 2, § 21 Abs. 2a und § 30a in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2016 treten mit 1. Jänner 2017 in Kraft.
 (16) §§ 1 Abs. 1 lit. h, 2 Z 3, 4a, 5a, 7 lit. a, 14, 15, §§ 45 Abs. 1 und 2, 55 bis 59a, 61 Abs. 4, 62 Abs. 1, 95 Abs. 1, 134 Abs. 1 und die Anhänge XVII bis XIX in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2018 treten mit 1. Juli 2018 in Kraft.
+(17) Die Einträge im Inhaltsverzeichnis zu §§ 16a, 27a, 38, 63, 65, 97a und zu den Anhängen, die § 2 Z 10 und 11, § 3 Abs. 4, § 16a Abs. 1 Z 3, Abs. 2 und 3 samt Überschrift, § 19 Abs. 4, § 27a samt Überschrift, § 30a Abs. 2 und 3, § 31 Abs. 8, §§ 36, 40 Z 2, § 42b Abs. 7a, § 42e Abs. 3, § 42f Abs. 1, § 52a Abs. 1 Z 10, § 53a Z 11, § 55c Abs. 3 und 5, § 57a Abs. 1, § 63 samt Überschrift, § 64 Abs. 1 bis 4, § 65 samt Überschrift, §§ 67, 68a Abs. 1 Z 3, § 97a samt Überschrift, § 120 Abs. 2 und die Änderung des Anhangs IV samt Anlagen in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2020 treten mit mit 1. Juni 2020 in Kraft. Gleichzeitig treten § 38 samt Überschrift, § 64 Abs. 5 bis 7, § 68 samt Überschrift, § 68a Abs. 2 bis 4, § 140 Abs. 9 sowie Anhang XIV außer Kraft.
+(18) (Verfassungsbestimmung) § 5 Abs. 4 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2020 treten mit 1. Juni 2020 in Kraft.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40202780","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 141","id":"NOR40221794","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Umsetzung von Richtlinien der Europäischen Union**
 § 141. (1) § 1 Abs. 1 Z 1 lit. g, § 2 Z 3a, Z 7 lit. h, Z 12 und 13, die §§ 122 bis 138 sowie die Anhänge XV und XVI in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2014 dienen der Umsetzung der Richtlinie 2011/99/EU über die Europäische Schutzanordnung, ABl. L 2011/338, 2.
 (2) § 16a Abs. 1 Z 3 und 5 sowie Abs. 2, § 21 Abs. 2a und § 30a in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2016 dienen der Umsetzung der Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 06.11.2013 S. 1.
 (3) § 1 Abs. 1 lit. h, § 2 Z 3 lit. a, 4a, 5a und 7 lit. a und 14, § 45 Abs. 1 und 2, §§ 55 bis 56b, § 57a, § 61 Abs. 4 und § 62 Abs. 1 sowie die Anhänge XVII bis XIX in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2018 dienen der Umsetzung der Richtlinie 2014/41/EU über die Europäische Ermittlungsanordnung, ABl. L 2014/130, 1
+(4) Die §§ 5 bis 38 dienen der Umsetzung der Richtlinie (EU) 2016/800 über Verfahrensgarantien in Strafverfahren für Kinder, die Verdächtige oder beschuldigte Personen in Strafverfahren sind, ABl. Nr. L 132 vom 21.5.2016 S. 1.
+(5) Die §§ 5 bis 38 dienen der Umsetzung der Richtlinie (EU) 2016/1919 über Prozesskostenhilfe für Verdächtige und beschuldigte Personen in Strafverfahren sowie für gesuchte Personen in Verfahren zur Vollstreckung eines Europäischen Haftbefehls, ABl. Nr. L 297 vom 4.11.2016 S. 1.
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40166641","since":"2014-12-30","amended_by":"BGBl. I Nr. 107/2014"} -->
