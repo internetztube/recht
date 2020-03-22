@@ -25,12 +25,12 @@ language_status: "official"
 - 2. die Bezeichnung „Turnusarzt“ auf alle Turnusärzte in Ausbildung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40211895","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40221505","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Der Beruf des Arztes**
 § 2. (1) Der Arzt ist zur Ausübung der Medizin berufen.
 (2) Die Ausübung des ärztlichen Berufes umfaßt jede auf medizinisch-wissenschaftlichen Erkenntnissen begründete Tätigkeit, die unmittelbar am Menschen oder mittelbar für den Menschen ausgeführt wird, insbesondere
-- 1. die Untersuchung auf das Vorliegen oder Nichtvorliegen von körperlichen und psychischen Krankheiten oder Störungen, von Behinderungen oder Mißbildungen und Anomalien, die krankhafter Natur sind;
+- 1. die Untersuchung auf das Vorliegen oder Nichtvorliegen von körperlichen und psychischen Krankheiten oder Störungen, von Behinderungen oder Mißbildungen und Anomalien, die krankhafter Natur sind, ausgenommen Untersuchungen, die im Rahmen einer Pandemie durch naturwissenschaftliche, insbesondere veterinärmedizinische Einrichtungen, durchgeführt werden;
 - 2. die Beurteilung von in Z 1 angeführten Zuständen bei Verwendung medizinisch-diagnostischer Hilfsmittel;
 - 3. die Behandlung solcher Zustände (Z 1);
 - 4. die Vornahme operativer Eingriffe einschließlich der Entnahme oder Infusion von Blut;
@@ -531,7 +531,7 @@ ab Einlangen der vollständigen erforderlichen Dokumente beim einheitlichen Ansp
 (6) Der Bundesminister für Gesundheit oder die Österreichische Ärztekammer haben im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40211899","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
+<!-- {"label":"§ 31","id":"NOR40221506","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Selbständige Berufsausübung**
 § 31. (1) Ärzte, die die Erfordernisse für die Ausübung des ärztlichen Berufes als Arzt für Allgemeinmedizin oder als approbierter Arzt erfüllt haben, sind zur selbständigen Ausübung einer allgemeinärztlichen Berufstätigkeit als Arzt für Allgemeinmedizin oder als approbierter Arzt berechtigt, gleichgültig, ob diese Berufstätigkeit freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt wird.
@@ -541,7 +541,7 @@ ab Einlangen der vollständigen erforderlichen Dokumente beim einheitlichen Ansp
 - 2. Fachärzte, die unter den Voraussetzungen des § 40 in organisierten Notarztdiensten (Notarztwagen bzw. Notarzthubschrauber) fächerüberschreitend tätig werden,
 - 3. Fachärztinnen/Fachärzte der chirurgischen und internistischen Sonderfächer sowie der Sonderfächer Anästhesiologie und Intensivmedizin, Orthopädie und Traumatologie sowie Unfallchirurgie, sofern diese auf Grund krankenanstaltenrechtlicher Organisationsvorschriften im Rahmen sofortiger notfallmedizinischer Versorgung tätig werden und die notärztliche Qualifikation gemäß § 40 erworben haben,
 - 4. Fachärzte in Ausbildung in einem Additivfach, sofern diese Ausbildung an einer für ein anderes Sonderfach anerkannten Ausbildungsstätte erfolgt, diese Ausbildungsstätte aber auch als Ausbildungsstätte für das angestrebte Additivfach anerkannt ist sowie für
-- 5. Fachärztinnen/Fachärzte klinischer Sonderfächer im Hinblick auf notwendige Impfungen im Kontext epidemiologischer Situationen, insbesondere bei einer Pandemie.
+- 5. Fachärztinnen/Fachärzte im Kontext epidemiologischer Situationen, insbesondere bei einer Pandemie.
 (Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 156/2005)
 
 ## § 34
@@ -582,6 +582,15 @@ ab Einlangen der vollständigen erforderlichen Dokumente beim einheitlichen Ansp
 **Ärztliche Tätigkeit im Rahmen von Staatsgrenzen überschreitenden Kooperationen zwischen Krankenanstalten**
 § 36a. (1) Ärzte für Allgemeinmedizin, approbierte Ärzte und Fachärzte, deren Berufssitz, Dienstort oder Hauptwohnsitz im Ausland gelegen ist, dürfen, sofern nicht § 37 anzuwenden ist, ungeachtet eines allfälligen Mangels des allgemeinen Erfordernisses des § 4 Abs. 2 Z 5 und der im § 4 genannten besonderen Erfordernisse den ärztlichen Beruf im Inland in österreichischen Krankenanstalten im Rahmen einer Staatsgrenzen überschreitenden dislozierten Führung von Abteilungen oder sonstigen Organisationseinheiten ausüben. Die Anmeldung zur Eintragung in die Ärzteliste hat spätestens innerhalb von vier Wochen ab dem Tag der Aufnahme der Ausübung des ärztlichen Berufes zu erfolgen. Im Übrigen sind § 27 über die Eintragung in die Ärzteliste und § 59 über das Erlöschen der Berechtigung zur Ausübung des ärztlichen Berufes sinngemäß anzuwenden.
 (2) Ärzte gemäß Abs. 1 sind ab dem Tag der Aufnahme der Ausübung des ärztlichen Berufes ordentliche Kammermitglieder jener Ärztekammer, in deren Bereich sie den ärztlichen Beruf ausüben. Sie sind unbeschadet der Nichtanwendung des § 69 verpflichtet, die von der Ärztekammer im Rahmen ihres gesetzlichen Wirkungskreises gefassten Beschlüsse, die das Ansehen der in Österreich tätigen Ärzteschaft oder die Berufspflichten betreffen, zu befolgen.
+
+## § 36b
+<!-- {"label":"§ 36b","id":"NOR40221507","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+
+**Ärztliche Tätigkeit im Rahmen einer Pandemie**
+§ 36b. (1) Ärztinnen/Ärzte dürfen, ungeachtet eines allfälligen Mangels der im § 4 angegebenen Erfordernisse, den ärztlichen Beruf im Inland im Rahmen einer Pandemie nur in Zusammenarbeit mit im Inland zur selbständigen Berufsausübung berechtigten Ärztinnen/Ärzten für Allgemeinmedizin oder Fachärztinnen/Fachärzten ausüben.
+(2) Tätigkeiten gemäß Abs. 1 sind vor Aufnahme der Tätigkeit der Österreichischen Ärztekammer zu melden.
+(3) Ärztinnen/Ärzte gemäß Abs. 1 unterliegen bei ihrer Tätigkeit im Inland den im Geltungsbereich dieses Bundesgesetzes geltenden Berufspflichten und Disziplinarvorschriften. Verstößt eine ausländische Ärztin/ein ausländischer Arzt gemäß Abs. 1 gegen diese Pflichten, so hat die Österreichische Ärztekammer unverzüglich auch die zuständige Behörde ihres/seines Herkunftsstaates zu unterrichten.
+(4) Sämtliche Fristen auf Grundlage des Ärztegesetzes 1998 im Zusammenhang mit der ärztlichen Aus-, Fort- und Weiterbildung sowie ärztlichen Berufsausübung werden für die Dauer einer Pandemie ausgesetzt.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40179652","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->

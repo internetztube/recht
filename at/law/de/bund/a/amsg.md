@@ -1079,7 +1079,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 - 1. Satz, § 62 Abs. 1, 2 und 3 und § 70 der Bundesminister für Finanzen, hinsichtlich § 61 Abs. 2, § 62 Abs. 4 und § 66 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich § 61 Abs. 1, soweit es Gerichts- und Justizverwaltungsabgaben betrifft, und § 62 Abs. 5 der Bundesminister für Justiz, hinsichtlich § 61 Abs. 1, soweit es Bundesverwaltungsabgaben betrifft, und § 65 der Bundeskanzler, hinsichtlich § 40 Abs. 2, § 43 Abs. 4, 5 und 6, § 44 Abs. 2, § 45 Abs. 2, § 47 Abs. 2 und 3 und § 48 Abs. 2 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40221432","since":"2020-03-16","amended_by":"BGBl. I Nr. 12/2020"} -->
+<!-- {"label":"§ 78","id":"NOR40221503","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 5 Abs. 4, 7 Abs. 4 Z 5 und 6, 13 Abs. 1, 15 Abs. 2, 20 Abs. 2, 54 Abs. 3 und 4, 62 Abs. 2 bis 4, 69 und 75 am 1. Juli 1994 in Kraft.
@@ -1119,14 +1119,15 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 (35) § 25 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 (36) § 26 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 tritt mit 1. Jänner 2020 in Kraft.
 (37) § 37b Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2020 tritt rückwirkend mit 1. März 2020 in Kraft.
+(38) § 37b Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 tritt rückwirkend mit 1. März 2020 in Kraft und mit 31. Dezember 2020 außer Kraft.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40190633","since":"2017-01-19","amended_by":"BGBl. I Nr. 31/2017"} -->
+<!-- {"label":"§ 79","id":"NOR40221504","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Außerkrafttreten**
 § 79. (1) § 37b in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 tritt mit Ablauf des 31. Dezember 2001 außer Kraft; er ist jedoch auf vor diesem Zeitpunkt erworbene Berechtigungen und Verpflichtungen weiter anzuwenden.
 (2) Die Verordnung des Bundesministers für Arbeit und Soziales über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge zur Arbeitslosen-, Kranken-, Unfall- und Pensionsversicherung für Bezieher einer Beihilfe zur Deckung des Lebensunterhaltes, BGBl. Nr. 432/1994, tritt mit Ablauf des 31. Dezember 2003 außer Kraft.
-(Anm.: Abs. 3 aufgehoben durch Art. 1 Z 5, BGBl. I Nr. 31/2017)
+(3) § 37b Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2020 tritt rückwirkend mit 1. März 2020 außer Kraft.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40149285","since":"2013-07-01"} -->
