@@ -177,6 +177,12 @@ jeweils mit abgaben- und tarifrechtlicher Beurteilung und allfälligen zur Durch
 (2) Die Prüfungswerber haben Prüfungsgebühren (Justizverwaltungsgebühren) zu entrichten.
 (3) Die Höhe der Vergütungen und der Prüfungsgebühren im Sinn der Abs. 1 und 2 ist durch Verordnung des Bundesministers für Justiz im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Bei der Festsetzung der Höhe der Vergütungen für die Mitglieder der Notariatsprüfungskommission, die Aufsichtspersonen und die Schreibkräfte ist auf Art und Umfang ihrer Tätigkeit, bei der Festsetzung der Prüfungsgebühren auf den mit der Vorbereitung und Durchführung der Prüfungen verbundenen Aufwand, insbesondere auch auf die Höhe der Vergütungen, Bedacht zu nehmen.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR40221888","since":"2020-03-22","amended_by":"BGBl. I Nr. 19/2020"} -->
+
+**Inkrafttreten und Übergangsbestimmungen ab 1. April 2020**
+§ 29. §§ 14 und 16 in der Fassung des Berufsrechts-Änderungsgesetzes 2020, BGBl. I Nr. 19/2020, treten mit 1. April 2020 in Kraft.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12034213","since":"1988-01-01"} -->
 
