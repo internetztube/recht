@@ -139,13 +139,14 @@ alle Auskünfte über die von ihnen gesetzten Maßnahmen zu erteilen.
 einschließlich diagnostischer und therapeutischer Verrichtungen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40097367","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 9","id":"NOR40221518","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Rettungssanitäter**
 § 9. (1) Der Tätigkeitsbereich des Rettungssanitäters umfasst:
 - 1. die selbständige und eigenverantwortliche Versorgung und Betreuung kranker, verletzter und sonstiger hilfsbedürftiger Personen, die medizinisch indizierter Betreuung bedürfen, vor und während des Transports, einschließlich der fachgerechten Aufrechterhaltung und Beendigung liegender Infusionen nach ärztlicher Anordnung sowie der Blutentnahme aus der Kapillare zur Notfalldiagnostik,
 - 2. die Übernahme sowie die Übergabe des Patienten oder der betreuten Person im Zusammenhang mit einem Transport,
 - 3. Hilfestellung bei auftretenden Akutsituationen einschließlich der Verabreichung von Sauerstoff,
+- 3a. Durchführung von Abstrichen aus Nase und Rachen zu diagnostischen Zwecken im Kontext insbesondere einer Pandemie,
 - 4. eine qualifizierte Durchführung von lebensrettenden Sofortmaßnahmen sowie
 - 5. die sanitätsdienstliche Durchführung von Sondertransporten.
 (2) Lebensrettende Sofortmaßnahmen im Sinne des Abs. 1 Z 4 sind insbesondere
@@ -200,7 +201,7 @@ Die Berechtigung ist vom erfolgreichen Abschluss der Ausbildung an mit zwei Jahr
 § 13. Der Bundesminister für soziale Sicherheit und Generationen kann entsprechend dem Stand der medizinischen Wissenschaft weitere Notfallkompetenzen sowie Zusatzbezeichnungen (§ 22 Abs. 2) festlegen und bestimmen, welche Ausbildung für die jeweilige Anwendung erforderlich ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40027455","since":"2002-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR40221519","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **4. Abschnitt**
 **Berufs- und Tätigkeitsberechtigung**
@@ -214,6 +215,7 @@ ausgeübt werden.
 - 1. der Absolvierung von Fortbildungen gemäß § 50 sowie
 - 2. einer Rezertifizierung gemäß § 51.
 (3) Die berufsmäßige Ausübung von Tätigkeiten des Sanitäters gemäß Abs. 1 Z 2 setzt die erfolgreiche Absolvierung der Ausbildung zum Rettungssanitäter gemäß §§ 32 bis 34 bzw. zum Notfallsanitäter gemäß §§ 35 bis 37 und des Berufsmoduls gemäß §§ 43 und 44 voraus.
+(4) Bei einer Pandemie ist die erfolgreiche Absolvierung des Berufsmoduls nicht Voraussetzung für die berufsmäßige Ausübung von Tätigkeiten des Sanitäters.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40027456","since":"2002-07-01"} -->
@@ -406,7 +408,7 @@ die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde zu verständigen.
 für einen Berufsangehörigen zu verständigen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40078486","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 26","id":"NOR40221520","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Ruhen und Erlöschen der Berufs- bzw. Tätigkeitsberechtigung**
 § 26. (1) Die Berechtigung zur Ausübung des Berufs und von Tätigkeiten des Sanitäters ruht, wenn
@@ -418,6 +420,7 @@ für einen Berufsangehörigen zu verständigen.
 - 2. eine Rezertifizierung (§ 51 Abs. 1) erfolgreich bestanden wurde und
 - 3. die arbeitsplatzbezogene gesundheitliche Eignung wieder gegeben ist.
 (3) Die Berechtigung zur Ausübung des Berufs bzw. von Tätigkeiten des Sanitäters erlischt, wenn das Gesamtausmaß der nachzuholenden Fortbildungsstunden gemäß Abs. 1 Z 1 die Dauer von 100 Stunden übersteigt.
+(4) Abs. 1 Z 1 und 2 und Abs. 3 gelten nicht für den Einsatz von Sanitätern bei einer Pandemie.
 
 ## § 26a
 <!-- {"label":"§ 26a","id":"NOR40097371","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -636,7 +639,7 @@ erfolgreich abgeschlossen haben, sind berechtigt, eine verkürzte Ausbildung zum
 (2) Die erfolgreiche Teilnahme am Intensivpraktikum gemäß Abs. 1 Z 2 ist durch eine Bestätigung nachzuweisen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40027484","since":"2002-07-01"} -->
+<!-- {"label":"§ 43","id":"NOR40221521","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **6. Abschnitt**
 **Berufsausbildung**
@@ -646,6 +649,7 @@ erfolgreich abgeschlossen haben, sind berechtigt, eine verkürzte Ausbildung zum
 - 1. Sanitäts-, Arbeits- und Sozialversicherungsrecht,
 - 2. Berufe und Einrichtungen des Gesundheitswesens,
 - 3. Dokumentation.
+(3) Bei einer Pandemie ist die erfolgreiche Absolvierung des Berufsmoduls nicht Voraussetzung für die berufsmäßige Ausübung von Tätigkeiten des Sanitäters.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40027485","since":"2002-07-01"} -->
