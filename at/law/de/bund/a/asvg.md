@@ -11540,7 +11540,7 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 § 727. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2019 in Kraft:
 - 1. mit 1. Jänner 2020 die §§ 236 Abs. 4b, 292 Abs. 4 lit. s und t sowie 293 Abs. 1 lit. a sublit. aa;
 - 2. rückwirkend mit 1. September 2019 § 689 Abs. 9.
-(2) Der Richtsatz nach § 293 Abs. 1 lit. a sublit. aa in der Fassung des Pensionsanpassungsgesetzes 2020 – PAG 2020, BGBl. I Nr. 105/2019, ist abweichend von den §§ 108 Abs. 6, 293 Abs. 2 und 728 Abs. 5 für das Kalenderjahr 2020 nicht zu vervielfachen.
+(2) Der Richtsatz nach § 293 Abs. 1 lit. a sublit. aa in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2019 ist abweichend von § 293 Abs. 2 für das Kalenderjahr 2020 (rückwirkend) mit dem Faktor 1,036 zu vervielfachen.
 
 ## § 728
 <!-- {"label":"§ 728","id":"NOR40218692","since":"2019-10-23","amended_by":"BGBl. I Nr. 98/2019"} -->
