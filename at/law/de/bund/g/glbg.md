@@ -688,6 +688,12 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 **Verweisungen**
 § 59. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
+## § 60
+<!-- {"label":"§ 60","id":"NOR40221511","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+
+**Bestimmungen in Zusammenhang mit COVID-19**
+§ 60. Der Fortlauf einer am 16. März 2020 laufenden oder nach diesem Tag zu laufen beginnenden 14-tägigen Frist nach §§ 15 Abs. 1a oder 29 Abs. 1a wird bis 30. April 2020 gehemmt. Dies gilt sinngemäß auch für Arbeitnehmer, die den Landarbeitsordnungen der Bundesländer und in Vorarlberg dem Land- und Forstarbeitsgesetz sowie dem Land- und Forstarbeiter-Dienstrechtsgesetz BGBl. Nr. 280/1980 unterliegen, die zum Zeitpunkt des Gesetzes in Kraft sind.
+
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40052941","since":"2004-07-01"} -->
 
@@ -707,7 +713,7 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 § 62a. Der Bundeskanzler/die Bundeskanzlerin führt mindestens ein Mal pro Jahr einen Dialog mit Nichtregierungsorganisationen, deren Zielsetzung es ist, Diskriminierungen im Sinne dieses Gesetzes zu bekämpfen und die Einhaltung des Gleichbehandlungsgrundsatzes zu fördern.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40192227","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 63","id":"NOR40221512","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Inkrafttreten**
 § 63. (1) Dieses Bundesgesetz tritt mit 1. Juli 2004 in Kraft.
@@ -720,6 +726,7 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 (8) Das Inhaltsverzeichnis, § 1 Abs. 1 Z 2 und 4, § 3, § 4, § 9 Abs. 2, § 10, § 12 Abs. 14, § 15 Abs. 1 und 2, § 16 Abs. 1 Z 2 und 4, § 18 Z 1 und 3, § 23 Abs. 2, § 24 Abs. 1 bis 4, § 26 Abs. 14, § 31 Abs. 1, § 37, § 38 Abs. 4, 6 und 7, § 43 Abs. 1, § 49 Abs. 4 letzter Satz, § 51 Abs. 11, § 62, § 62a sowie § 64 Abs. 1 Z 1 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2013 treten mit 1. August 2013 in Kraft. Die Ausführungsgesetze zu § 43 Abs. 1, § 49 Abs. 4 letzter Satz und § 51 Abs. 11 sind binnen sechs Monaten ab dem der Kundmachung folgenden Tag zu erlassen.
 (9) § 30 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 (10) Das Inhaltsverzeichnis in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, tritt mit 1. Juli 2017 in Kraft. § 60 samt Überschrift tritt mit Ablauf des 30. Juni 2017 außer Kraft.
+(11) § 60 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft. Dauert die COVID-19 Krisensituation über den 30. April 2020 hinaus an, so hat die Bundesministerin für Arbeit, Familie und Jugend durch Verordnung den in § 60 festgesetzten Endtermin 30. April 2020 zu verlängern, nicht jedoch über den 31. Dezember 2020 hinaus.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40151391","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
