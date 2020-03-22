@@ -258,7 +258,7 @@ Hiezu gehört insbesondere die Erlassung von Vorschriften darüber, welche Artik
 Bei der Erlassung der Arzneitaxe ist auf die Anordnung entsprechender Nachlässe für den Bedarf der öffentlichen Armenversorgung, für den Bedarf von Kranken- und Humanitätsanstalten und Krankenkassen sowie für Personen, deren Armut durch ein behördliches Zeugnis bestätigt ist, Bedacht zu nehmen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40196091","since":"2018-01-01","amended_by":"BGBl. I Nr. 127/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40221535","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Betriebszeiten und Bereitschaftsdienst**
 § 8. (1) Die Zeiten, während derer die öffentlichen Apotheken für den Kundenverkehr an Werktagen offen zu halten haben (Betriebszeiten), sind von der Bezirksverwaltungsbehörde unter Bedachtnahme auf die örtlichen Verhältnisse so festzusetzen, daß die wöchentliche Betriebszeit 48 Stunden nicht überschreitet und eine tägliche Mittagssperre von ungefähr zwei Stunden eingehalten wird. Befinden sich in einem Ort mehrere öffentliche Apotheken, so sind für sie gleiche Betriebszeiten festzulegen.
@@ -270,6 +270,7 @@ Bei der Erlassung der Arzneitaxe ist auf die Anordnung entsprechender Nachlässe
 (6) Während der Dauer eines gesteigerten Bedarfes an Arzneimitteln hat die Bezirksverwaltungsbehörde abweichende Regelungen über die Sperrzeit, den Bereitschaftsdienst und die Sonn- und Feiertagsruhe in öffentlichen Apotheken zu treffen.
 (7) Vor Erlassung von Verordnungen nach den Abs. 1 bis 5 ist die Landesgeschäftsstelle der Österreichischen Apothekerkammer und die zuständige Arbeiterkammer zu hören. Auf Grund des Abs. 6 erlassene Verordnungen sind ohne Verzug dem Landeshauptmann, der Österreichischen Apothekerkammer und der zuständigen Arbeiterkammer mitzuteilen.
 (8) Waren, deren Verkauf den Apotheken nicht ausschließlich vorbehalten ist, ausgenommen Mittel zur Leistung Erster Hilfe und Verbandstoffe, dürfen während der Ladenschlußzeiten der zu ihrem Verkauf gleichfalls berechtigten Handelsgewerbetreibenden in Apotheken nicht abgegeben werden.
+(9) Wenn es aufgrund von Krisensituationen erforderlich ist, kann die Bezirksverwaltungsbehörde durch Verordnung oder auf Antrag für einen begrenzten Zeitraum abweichende Regelungen über Betriebszeiten und Notfallbereitschaften vorsehen.
 
 ## § 8a
 <!-- {"label":"§ 8a","id":"NOR40150102","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
