@@ -946,12 +946,12 @@ Artikel 68. (1) Der Bundespräsident ist für die Ausübung seiner Funktionen de
 (4) Auf das Verfahren gemäß Art. 141 Abs. 1 lit. d sind die Abs. 2 und 3 sinngemäß anzuwenden.
 
 ## Art. 69
-<!-- {"label":"Art. 69","id":"NOR40086393","since":"2007-02-23","amended_by":"BGBl. I Nr. 5/2007"} -->
+<!-- {"label":"Art. 69","id":"NOR40221572","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **2. Bundesregierung**
 Artikel 69. (1) Mit den obersten Verwaltungsgeschäften des Bundes sind, soweit diese nicht dem Bundespräsidenten übertragen sind, der Bundeskanzler, der Vizekanzler und die übrigen Bundesminister betraut. Sie bilden in ihrer Gesamtheit die Bundesregierung unter dem Vorsitz des Bundeskanzlers.
 (2) Der Vizekanzler ist zur Vertretung des Bundeskanzlers in dessen gesamtem Wirkungsbereich berufen. Sind der Bundeskanzler und der Vizekanzler gleichzeitig verhindert, so wird der Bundeskanzler durch das dienstälteste, bei gleichem Dienstalter durch das an Jahren älteste, nicht verhinderte Mitglied der Bundesregierung vertreten.
-(3) Die Bundesregierung ist beschlussfähig, wenn mehr als die Hälfte ihrer Mitglieder anwesend ist.
+(3) Die Bundesregierung fasst ihre Beschlüsse einstimmig. Eine Beschlussfassung im Umlaufweg oder in einer Videokonferenz ist zulässig. Tritt die Bundesregierung in persönlicher Anwesenheit ihrer Mitglieder zusammen, ist sie beschlussfähig, wenn mehr als die Hälfte ihrer Mitglieder anwesend ist.
 
 ## Art. 70
 <!-- {"label":"Art. 70","id":"NOR40180896","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
@@ -1919,7 +1919,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40215560","since":"2019-07-09","amended_by":"BGBl. I Nr. 57/2019"} -->
+<!-- {"label":"Art. 151","id":"NOR40221574","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 Artikel 151. (1) Die Art. 78d und 118 Abs. 8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Jänner 1992 in Kraft. Am 1. Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1. Jänner 1992 in Kraft.
 (2) Die Art. 10 Abs. 1 Z 7, 52a, 78a bis 78c, Art. 102 Abs. 2, die Bezeichnungsänderungen im dritten Hauptstück und in Art. 102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Mai 1993 in Kraft.
@@ -2056,6 +2056,7 @@ Art. 51a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2003 ist bis zum Abla
 (64) Art. 30b in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft. Für den Übergang zur neuen Rechtslage gilt:
 - 1. Die bei den Disziplinarkommissionen im Bereich der Parlamentsdirektion, des Rechnungshofes und der Volksanwaltschaft bis zum 30. Juni 2020 anhängig gemachten Disziplinarverfahren sind nach den Bestimmungen des Beamten-Dienstrechtsgesetzes 1979 in der Fassung BGBl. I Nr. 32/2019 fortzuführen.
 - 2. Ab dem 1. Juli 2020 geht die Zuständigkeit zur Durchführung von Disziplinarverfahren hinsichtlich der Beamten der Parlamentsdirektion, des Rechnungshofes und der Volksanwaltschaft auf die Disziplinarkommission gemäß Art. 30b in der Fassung dieses Bundesgesetzes BGBl. I Nr. 57/2019 über.
+(65) Art. 69 Abs. 3 in der Fassung der Z 1 des Bundesgesetzes BGBl. I Nr. 16/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft. Art. 69 Abs. 3 in der Fassung der Z 2 des genannten Bundesgesetzes tritt mit 1. Jänner 2021 in Kraft.
 (____________________
 Anm. 1: Die Vereinbarung tritt mit 1.1.2020 in Kraft, vgl. BGBl. I Nr. 106/2019.)
 
