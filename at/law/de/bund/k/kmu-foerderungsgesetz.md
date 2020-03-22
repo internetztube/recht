@@ -13,10 +13,10 @@ language_status: "official"
 # KMU-Förderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12087861","since":"1996-08-21"} -->
+<!-- {"label":"§ 1","id":"NOR40221489","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Zielsetzung**
-§ 1. (1) Aufgabe des Bundes nach diesem Bundesgesetz ist es, kleine und mittlere Unternehmen (KMU) durch die im Abs. 2 umschriebenen Förderungsmaßnahmen des Bundesministers für wirtschaftliche Angelegenheiten zu unterstützen.
+§ 1. (1) Aufgabe des Bundes nach diesem Bundesgesetz ist es, kleine und mittlere Unternehmen (KMU) durch die im Abs. 2 umschriebenen Förderungsmaßnahmen der Bundesministerin für Digitalisierung und Wirtschaftsstandort bzw. der Bundesministerin für Landwirtschaft, Regionen und Tourismus zu unterstützen.
 (2) Die Förderungsmaßnahmen haben mit dem Ziel, durch eine verstärkte Förderung der KMU das Beschäftigungsvolumen, die Innovationskraft und die Dynamik der Wirtschaft zu erhöhen der Sicherung oder Hebung der Ertragsfähigkeit (Strukturverbesserung) von bestehenden KMU durch Erleichterung von Marktanpassungsmaßnahmen und von Maßnahmen zur Verbesserung der Wettbewerbsfähigkeit sowie der Gründung von wettbewerbsfähigen KMU zu dienen.
 
 ## § 2
@@ -33,10 +33,10 @@ language_status: "official"
 (4) Ein Rechtsanspruch des Förderungswerbers auf Gewährung einer Förderung wird durch dieses Bundesgesetz unmittelbar nicht begründet.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12087863","since":"1996-08-21"} -->
+<!-- {"label":"§ 3","id":"NOR40221490","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Abwicklung**
-§ 3. (1) Mit der Durchführung von Förderungsmaßnahmen ist mittels Vertrages eine Abwicklungsstelle zu betrauen. In besonders gelagerten Einzelfällen kann sich der Bundesminister für wirtschaftliche Angelegenheiten die unmittelbare Durchführung der Förderungsmaßnahmen vorbehalten.
+§ 3. (1) Mit der Durchführung von Förderungsmaßnahmen ist mittels Vertrages eine Abwicklungsstelle zu betrauen. In besonders gelagerten Einzelfällen kann sich die jeweils zuständige Bundesministerin die unmittelbare Durchführung der Förderungsmaßnahmen vorbehalten.
 (2) Ein solcher Vertrag hat jedenfalls zu regeln:
 - 1. die Verpflichtung der Abwicklungsstelle, die ihr übertragenen Aufgaben nach den Bestimmungen dieses Bundesgesetzes und den gemäß § 4 zu erlassenden Richtlinien durchzuführen;
 - 2. die Verpflichtung der Abwicklungsstelle, ihr zur Verfügung gestellte Förderungsmittel gesondert zu verwalten;
@@ -70,10 +70,10 @@ language_status: "official"
 (3) Diese Richtlinien sind im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Aus besonderen in der Eigenart der betreffenden Förderung gelegenen Gründen, insbesondere wegen des Umfanges solcher Richtlinien, kann die Kundmachung auf den Hinweis beschränkt werden, daß Richtlinien erlassen wurden und wo in diese Einsicht genommen werden kann oder wo solche erhältlich sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40162725","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40221491","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Förderungsentscheidung**
-§ 5. (1) Die Entscheidungsbefugnis steht dem Bundesminister für Wissenschaft, Forschung und Wirtschaft zu, der diese Befugnis in Fällen geringer finanzieller oder sachlicher Bedeutung an die jeweilige Abwicklungsstelle delegieren kann. In diesem Fall entscheidet die Abwicklungsstelle im Namen und auf Rechnung des Bundes. Die Förderungsentscheidung ist vom Bundesminister für Wissenschaft, Forschung und Wirtschaft oder im Beauftragungsfall von der jeweiligen Abwicklungsstelle dem Förderungswerber in Form eines schriftlichen Förderungsanbotes zu übermitteln. Bietet die AWS eine Haftungsübernahme oder die ÖHT eine Haftungsübernahme und/oder eine Darlehenseinräumung an, so erfolgt dies im eigenen Namen und auf eigene Rechnung.
+§ 5. (1) Die Entscheidungsbefugnis steht der Bundesministerin für Digitalisierung und Wirtschaftsstandort – in Angelegenheiten der KMU der Tourismus- und Freizeitwirtschaft der Bundesministerin für Landwirtschaft, Regionen und Tourismus – zu, die diese Befugnis in Fällen geringer finanzieller oder sachlicher Bedeutung an die jeweilige Abwicklungsstelle delegieren kann. In diesem Fall entscheidet die Abwicklungsstelle im Namen und auf Rechnung des Bundes. Die Förderungsentscheidung ist von der jeweils zuständigen Bundesministerin oder im Beauftragungsfall von der jeweiligen Abwicklungsstelle dem Förderungswerber in Form eines schriftlichen Förderungsanbotes zu übermitteln. Bietet die AWS eine Haftungsübernahme oder die ÖHT eine Haftungsübernahme und/oder eine Darlehenseinräumung an, so erfolgt dies im eigenen Namen und auf eigene Rechnung.
 (2) Zur Sicherung des durch die Förderungsmaßnahme angestrebten Erfolges sind die erforderlichen Auflagen und Bedingungen in das Förderungsanbot aufzunehmen.
 
 ## § 6
@@ -83,11 +83,12 @@ language_status: "official"
 § 6. Die Mittel für Förderungen nach diesem Bundesgesetz werden nach Maßgabe der jeweiligen bundesfinanzgesetzlichen Ermächtigung aufgebracht.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40194178","since":"2017-07-15","amended_by":"BGBl. I Nr. 87/2017"} -->
+<!-- {"label":"§ 7","id":"NOR40221492","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Haftungen**
 § 7. (1) Der Bundesminister für Finanzen wird ermächtigt, sich namens des Bundes vertraglich zu verpflichten, die AWS und die ÖHT schadlos zu halten, wenn diese auf Grund von Förderungsmaßnahmen gemäß § 2 Abs. 2 entweder Ausfälle wegen Uneinbringlichkeit von durch sie selbst eingeräumten Darlehen erleiden oder Zahlungen aus von ihnen übernommenen Haftungen zu leisten haben, soweit diese Ausfälle und Zahlungen nicht im Rahmen jener Mittel Bedeckung finden, die der AWS und der ÖHT für die Abdeckung derartiger Ausfälle oder für die Zahlungen zur Erfüllung von Leistungen aus übernommenen Haftungen zur Verfügung stehen. In dem jeweiligen Vertrag ist jedenfalls auf die Abs. 2 bis 7 Bedacht zu nehmen sowie Aufbau und Verwendung einer Rücklage für Schadensfälle (in der AWS sind dies die Rücklagen gemäß § 1 Abs. 9 des Austria Wirtschaftsservice-Gesetzes, BGBl. I Nr. 130/2002,) zu regeln.
 (2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtobligo von 750 Millionen Euro, an Kapital zuzüglich Zinsen und Kosten einerseits für die AWS und 375 Millionen Euro an Kapital zuzüglich Zinsen und Kosten andererseits für die ÖHT übernehmen.
+(2a) Als Maßnahme im Zusammenhang mit der Bewältigung der COVID-19 Krisensituation wird der Bundesminister für Finanzen in Abweichung von § 7 Abs. 2 für den Zeitraum von drei Monaten ermächtigt durch Verordnung das Gesamtobligo anzupassen. Dies hat im Falle der AWS im Einvernehmen mit der Bundesministerin für Wirtschaft und Digitalisierung und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und zu erfolgen; im Falle der ÖHT im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus zu erfolgen.
 (3) Weiters darf der Bundesminister für Finanzen für die AWS Verpflichtungen gemäß Abs. 1 im Einzelfall nur bis zu einem Obligo von 2 Millionen Euro, an Kapital zuzüglich Zinsen und Kosten und für eine maximale Laufzeit von 20 Jahren übernehmen.
 (3a) Der Bundesminister für Finanzen darf für die ÖHT Verpflichtungen gemäß Abs. 1 im Einzelfall bis zu einem Obligo von 4 Millionen Euro an Kapital zuzüglich Zinsen und Kosten und für eine maximale Laufzeit von 20 Jahren übernehmen.
 (4) Der Bundesminister für Finanzen hat zur Wahrung der Rechte und Interessen des Bundes je Abwicklungsstelle einen Beauftragten und einen Stellvertreter des Beauftragten zu bestellen, wobei der Beauftragte (Stellvertreter) gemäß § 5 des Garantiegesetzes 1977, BGBl. Nr. 296/1977, jeweils der Beauftragte (Stellvertreter) des KMU-Förderungsgesetzes hinsichtlich der AWS ist. § 76 Abs. 9 des Bankwesengesetzes (BWG), BGBl. Nr. 532/1993, ist auf den Beauftragten (Stellvertreter) sinngemäß anzuwenden.
@@ -95,11 +96,6 @@ language_status: "official"
 (6) Die Gesellschaft hat die Zustimmung des Beauftragten (Stellvertreters) zu beantragen und anzugeben, ob die gesetzlichen, satzungsmäßigen und sonstigen Voraussetzungen für die Übernahme der Verpflichtung des Bundes vorliegen. Der Beauftragte (Stellvertreter) hat die Plausibilität der Angaben der Gesellschaft zu prüfen und kann sich hiebei, sofern dies auf Grund der Vielzahl oder des Umfanges der Fälle erforderlich ist, auf die Vornahme von Stichproben beschränken. Verweigert der Beauftragte (Stellvertreter) die Zustimmung, so kann die Abwicklungsstelle binnen acht Tagen, gerechnet vom Zeitpunkt der Verweigerung der Zustimmung an, beim Bundesminister für Finanzen die Erteilung der Zustimmung beantragen. Wird ein solcher Antrag nicht fristgerecht gestellt oder bestätigt der Bundesminister für Finanzen die Verweigerung der Zustimmung, so darf die Abwicklungsstelle eine solche Haftung nicht übernehmen. Die Zustimmung gilt als erteilt, wenn der Bundesminister für Finanzen nicht binnen zwei Wochen nach Einlangen des Antrages der Gesellschaft eine Entscheidung trifft.
 (7) Dem Beauftragten und seinem Stellvertreter steht das Recht zu, in die Schriftstücke und Datenträger der Gesellschaft Einsicht zu nehmen, soweit es für die Erfüllung ihrer Aufgaben gemäß Abs. 5 und 6 erforderlich ist.
 (8) Auf Haftungen gemäß Abs. 1 ist § 82 Abs. 2 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009, nicht anzuwenden.
-
-## § 7a
-<!-- {"label":"§ 7a","id":"NOR40162730","since":"2014-07-01"} -->
-
-§ 7a. Der Bundesminister für Finanzen darf nach Maßgabe der im jeweiligen Bundesfinanzgesetz oder in einem besonderen Bundesgesetz gemäß Art. 42 Abs. 5 BVG vorgesehenen Ermächtigung für Kreditoperationen der ÖHT gemäß § 2 Abs. 2a namens des Bundes Haftungen gemäß § 82 BHG 2013 übernehmen. Der Bundesminister für Finanzen darf von dieser Ermächtigung nur Gebrauch machen, wenn der jeweils ausstehende Gesamtbetrag (Gegenwert) dieser Haftungen 250 Millionen Euro an Kapital zuzüglich Zinsen und Kosten nicht übersteigt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40162727","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
@@ -114,11 +110,11 @@ language_status: "official"
 § 9. Die Verpflichtung zur Schadloshaltung gemäß § 7 Abs. 1 gilt im Rahmen des in § 7 Abs. 2 vorgesehenen Gesamtobligos für Haftungen, die die AWS vor dem Inkrafttreten dieses Bundesgesetzes übernommen hat, kraft Gesetzes als übernommen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40194179","since":"2017-07-18","amended_by":"BGBl. I Nr. 87/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40221493","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Schlußbestimmungen**
-§ 10. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister für Wissenschaft, Forschung und Wirtschaft, hinsichtlich der Verträge gemäß § 3 und der Richtlinien gemäß § 4 dieser im Einvernehmen mit dem Bundesminister für Finanzen betraut.
-(2) Mit der Vollziehung des § 2 Abs. 2, § 7, § 7a, des § 8 Abs. 1 und des § 9 ist der Bundesminister für Finanzen, mit der Vollziehung des § 8 Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+§ 10. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern Abs. 2 nicht anderes bestimmt, die Bundesministerin für Digitalisierung und Wirtschaftsstandort – in Angelegenheiten der KMU der Tourismus- und Freizeitwirtschaft die Bundesministerin für Landwirtschaft, Regionen und Tourismus –, hinsichtlich der Verträge gemäß § 3 und der Richtlinien gemäß § 4 diese im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+(2) Mit der Vollziehung des § 2 Abs. 2, § 7, des § 8 Abs. 1 und des § 9 ist der Bundesminister für Finanzen, mit der Vollziehung des § 8 Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 (2a) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nicht ausdrücklich etwas anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
 (3) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag, § 9 dieses Bundesgesetzes jedoch mit 1. Jänner 1995 in Kraft.
 (4) Der § 2 Abs. 2, der § 5 Abs. 1, der § 7 Abs. 1, 2, 3, 4 und 5 sowie der § 8 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/1999 treten mit 1. Jänner 1999 in Kraft.
@@ -129,3 +125,4 @@ language_status: "official"
 (9) § 7 Abs. 2, Abs. 3 und Abs. 3a in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (10) § 2 Abs. 2a und Abs. 3, § 7 Abs. 2, § 7a und § 10 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit 1. Juli 2014 in Kraft.
 (11) § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2017 tritt mit 15. Juli 2017 in Kraft.
+(12) § 1 Abs. 1, § 3 Abs. 1, § 5 Abs. 1, § 7 Abs. 2a und § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. § 7a tritt mit dem Ablauf des Tags der Kundmachung außer Kraft. Bestehende aufgrund des § 7a übernommene Bundeshaftungen bleiben unberührt.
