@@ -50,12 +50,12 @@ language_status: "official"
 (2) Die Verpflichtung zur Anzeige obliegt den unter Z 2 bis 8 bezeichneten Personen nur dann, wenn ein in der obigen Aufzählung unter Z 1 bis 7 früher genannter Verpflichteter nicht vorhanden ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40203864","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40221498","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Register der anzeigepflichtigen Krankheiten**
-§ 4. (1) Der für das Gesundheitswesen zuständige Bundesminister hat ein elektronisches Register betreffend die Anzeigen nach § 1 Abs. 1 und 2 und § 2 Abs. 2 sowie die Anzeigen nach §§ 5 und 11 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, zu betreiben. Der für das Gesundheitswesen zuständige Bundesminister ist Verantwortlicher. Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
+§ 4. (1) Der für das Gesundheitswesen zuständige Bundesminister hat ein elektronisches Register betreffend die Anzeigen nach § 1 Abs. 1 und 2 und § 2 Abs. 2 § 28c, (Anm. 1) sowie die Anzeigen nach §§ 5 und 11 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, zu betreiben. Der für das Gesundheitswesen zuständige Bundesminister ist Verantwortlicher. Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
 (2) Das Anzeigenregister dient der Erfüllung der Aufgaben der Bezirksverwaltungsbehörden zur Durchführung von Erhebungen über das Auftreten anzeigepflichtiger Krankheiten (§ 5 dieses Bundesgesetzes und § 6 Tuberkulosegesetz) sowie zur Verhütung der Weiterverbreitung und Bekämpfung anzeigepflichtiger Krankheiten (§§ 6 bis 26a dieses Bundesgesetzes und §§ 7 bis 14 und 23 Tuberkulosegesetz) und der Erfüllung der Aufgaben der Landeshauptmänner im Rahmen ihrer Koordinierungsfunktion gemäß § 43 Abs. 6 und 7.
-(3) Die Bezirksverwaltungsbehörden sind verpflichtet, die Daten aus Anzeigen nach § 1 Abs. 1 und 2 und § 2 Abs. 2, die Daten, die im Rahmen von Erhebungen über das Auftreten anzeigepflichtiger Krankheiten gesammelt werden, und die Daten, die im Zusammenhang mit getroffenen Maßnahmen stehen, im Register zu verarbeiten. Die Bezirksverwaltungsbehörden sind weiters verpflichtet, die Daten aus Anzeigen nach §§ 5, 10 und 11 Tuberkulosegesetz, die Daten, die im Rahmen von Erhebungen über das Auftreten von Tuberkulose gesammelt werden, und die Daten, die im Zusammenhang mit getroffenen Maßnahmen stehen, im Register zu verarbeiten.
+(3) Die Bezirksverwaltungsbehörden sind verpflichtet, die Daten aus Anzeigen nach § 1 Abs. 1 und 2 und § 2 Abs. 2, § 28c, die Daten, die im Rahmen von Erhebungen über das Auftreten anzeigepflichtiger Krankheiten gesammelt werden, und die Daten, die im Zusammenhang mit getroffenen Maßnahmen stehen, im Register zu verarbeiten. Die Bezirksverwaltungsbehörden sind weiters verpflichtet, die Daten aus Anzeigen nach §§ 5, 10 und 11 Tuberkulosegesetz, die Daten, die im Rahmen von Erhebungen über das Auftreten von Tuberkulose gesammelt werden, und die Daten, die im Zusammenhang mit getroffenen Maßnahmen stehen, im Register zu verarbeiten.
 (4) Im Register werden folgende Datenkategorien verarbeitet:
 - 1. Daten zur Identifikation von Erkrankten, einer Erkrankung Verdächtigen, Gebissenen, Verstorbenen oder Ausscheidern (Name, Geschlecht, Geburtsdatum, Sozialversicherungsnummer und bereichsspezifisches Personenkennzeichen (§ 9 E-GovG, BGBl. I Nr. 10/2004)),
 - 2. gegebenenfalls Sterbedaten (Datum, Todesursache, Autopsiestatus),
@@ -75,6 +75,8 @@ language_status: "official"
 (15) Labors haben ihrer Meldeverpflichtung (§ 1 in Verbindung mit § 3 Abs. 1 Z 1a dieses Bundegesetzes und § 5 Abs. 2 des Tuberkulosegesetzes) elektronisch durch Eingabe der Meldung in das Register nachzukommen. Der für das Gesundheitswesen zuständige Bundesminister hat durch Verordnung Details dieser Meldungen festzulegen.
 (16) Die Österreichische Agentur für Gesundheit und Ernährungssicherheit als nationale Referenzzentrale und Referenzlabor für Tuberkulose hat ihrer Meldeverpflichtung nach § 1 in Verbindung mit § 3 Abs. 1 Z 1a (Laborbefunde) elektronisch durch Eingabe der Meldung in das Register nachzukommen. Weiters sind die Ergebnisse der Resistenzprüfung und Typisierung elektronisch in das Register einzugeben.
 (17) Der für das Gesundheitswesen zuständige Bundesminister kann durch Verordnung nach Maßgabe der technischen Möglichkeiten vorsehen, dass Meldepflichtige nach § 3 Abs. 1 Z 1 ihrer Meldeverpflichtung nach § 1 auch elektronisch durch Eingabe der Meldung in das Register nachkommen können. Dabei sind von den Meldepflichtigen sinngemäß die in den Abs. 12 bis 14 vorgesehenen Datensicherheitsmaßnahmen zu ergreifen.
+(_____________
+Anm. 1: Art. 33 Z 1 der Novelle BGBl. I Nr. 16/2020 lautet: „In § 4 Abs. 1 wird nach der Wortfolge „und § 2 Abs. 2,“ die Wortfolge „§ 28c,“ eingefügt.“. Richtig wäre: „In § 4 Abs. 1 wird nach der Wortfolge „und § 2 Abs. 2“ die Wortfolge „§ 28c,“ eingefügt.“.)
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR40203867","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
@@ -288,6 +290,23 @@ language_status: "official"
 **Mitwirkung von Organen des öffentlichen Sicherheitsdienstes**
 § 28a. (1) Die Organe des öffentlichen Sicherheitsdienstes haben die nach diesem Bundesgesetz zuständigen Behörden und Organe über deren Ersuchen bei der Ausübung ihrer gemäß den §§ 5, 6, 7, 15, 17, 22 und 24 beschriebenen Aufgaben bzw. zur Durchsetzung der vorgesehenen Maßnahmen erforderlichenfalls unter Anwendung von Zwangsmitteln zu unterstützen.
 (2) Sofern nach der fachlichen Beurteilung der nach diesem Bundesgesetz zuständigen Behörden im Rahmen der nach Abs. 1 vorgesehenen Unterstützung für die Organe des öffentlichen Sicherheitsdienstes nach der Art der übertragbaren Krankheit und deren Übertragungsmöglichkeiten eine Gefährdung verbunden ist, der nur durch besondere Schutzmaßnahmen begegnet werden kann, so sind die nach diesem Bundesgesetz zuständigen Behörden verpflichtet, adäquate Schutzmaßnahmen zu treffen.
+
+## § 28b
+<!-- {"label":"§ 28b","id":"NOR40221499","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+
+**Maßnahmen im Rahmen einer Pandemie**
+§ 28b. (1) Nationale IGV-Anlaufstelle im Sinne der Internationalen Gesundheitsvorschriften, BGBl. III Nr. 98/2008, ist das für das Gesundheitswesen zuständige Bundesministerium (Art. 4 Abs. 1 und 2 IGV).
+(2) Die Entscheidung, welche Informationen die nationale IGV-Anlaufstelle an die Weltgesundheitsorganisation (im Folgenden: WHO) weiterleitet und an welche Behörden Informationen weitergeleitet werden, die von der WHO an die nationale IGV-Anlaufstelle übermittelt werden, trifft der für das Gesundheitswesen zuständige Bundesminister.
+(3) Die Bezirksverwaltungsbehörden und Landeshauptmänner stellen dem für das Gesundheitswesen zuständigen Bundesministerium umgehend alle ihnen vorliegenden Informationen zur Verfügung, die für Mitteilungen an die WHO im Sinne der Art. 6 bis 12 und 19 Buchstabe c IGV erforderlich sind.
+(4) Soweit dies zur Erfüllung der Verpflichtungen aus den IGV erforderlich ist, sind Bezirksverwaltungsbehörden und Landeshauptmänner berechtigt, im Rahmen des Abs. 3 auch personenbezogene Informationen zu übermitteln und ist der für das Gesundheitswesen zuständige Bundesminister berechtigt, personenbezogene Informationen an Bezirksverwaltungsbehörden, Landeshauptmänner, die WHO und zuständige Behörden im Ausland zu übermitteln.
+
+## § 28c
+<!-- {"label":"§ 28c","id":"NOR40221501","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+
+**Naturwissenschaftliche, insbesondere veterinärmedizinische Einrichtungen nach § 2 Abs. 2 Z 1 Ärztegesetz 1998**
+§ 28c. (1) Die Einrichtungen sind verpflichtet, vor Aufnahme ihrer Tätigkeit für den Menschen dies dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz zu melden. Diese Meldungen sind den Bezirksverwaltungsbehörden zur Kenntnis zu bringen.
+(2) Die Einrichtungen unterliegen der Meldepflicht nach §§ 2 und 3 dieses Bundesgesetzes.
+(3) Die Meldung hat gemäß der Verordnung des Bundesministers für Gesundheit betreffend elektronische Labormeldung in das Register anzeigepflichtiger Krankheiten, BGBl. II Nr. 184/2013, zu erfolgen. Solange dies technisch nicht möglich ist, kann die Meldung auch schriftlich, mündlich oder telefonisch erfolgen, wobei sie nach mündlicher oder telefonischer Meldung schriftlich zu wiederholen ist.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12130013","since":"1947-08-22"} -->
