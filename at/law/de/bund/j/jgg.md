@@ -264,9 +264,9 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (4) Jugendliche Häftlinge sind zu beschäftigen und, soweit es möglich und tunlich ist, zu unterrichten.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40177405","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
+<!-- {"label":"§ 37","id":"NOR40221687","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
-**Beiziehung einer Person des Vertrauens**
+**Beiziehung eines Verteidigers oder einer Person des Vertrauens**
 § 37. (1) Der Vernehmung eines Jugendlichen (§§ 164 und 165 StPO) ist, soweit er nicht durch einen Verteidiger vertreten ist, auf Verlangen des Jugendlichen eine Person seines Vertrauens beizuziehen. Über dieses Recht ist der Jugendliche in der Rechtsbelehrung (§ 50 StPO) und in der Ladung (§ 153 Abs. 2 StPO), spätestens jedoch vor Beginn der Vernehmung (§ 164 Abs. 1 und 2 StPO) zu informieren. Erforderlichenfalls ist die Vernehmung bis zum Eintreffen des Verteidigers oder der Vertrauensperson aufzuschieben, so lange das mit dem Zweck der Vernehmung vereinbar ist, es sei denn, dass damit eine unangemessene Verlängerung einer Anhaltung verbunden wäre. § 164 Abs. 2 dritter Satz StPO gilt nicht.
 (2) Als Vertrauensperson des Jugendlichen kommen sein gesetzlicher Vertreter, ein Erziehungsberechtigter, ein Angehöriger, ein Lehrer, ein Erzieher oder ein Vertreter des Kinder- und Jugendhilfeträgers, der Jugendgerichtshilfe oder der Bewährungshilfe in Betracht.
 (3) § 160 Abs. 2 dritter und vierter Satz StPO gilt sinngemäß.
@@ -485,7 +485,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (8) Im Strafregister sind Verurteilungen nach den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen bis zum 31. Dezember 1989 unter den Bezeichnungen der §§ 12 und 13 des Jugendgerichtsgesetzes 1961 ersichtlich zu machen. Mit 1. Jänner 1990 sind alle Verurteilungen nach den §§ 12 und 13 des Jugendgerichtsgesetzes 1961 und den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen unter den neuen Bezeichnungen der §§ 12 und 13 dieses Bundesgesetzes ersichtlich zu machen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40217786","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 63","id":"NOR40221700","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen zu Novellen ab dem Jahr 2004**
 § 63. (1) § 24 und seine Überschrift treten mit Ablauf des 31. Dezember 2004 außer Kraft.
@@ -500,12 +500,19 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (10) §§ 55 Abs. 5, 56 Abs. 1 und 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2015 treten mit 1. Juli 2015 in Kraft.
 (11) § 46 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2015 tritt mit 1. Juli 2012, die §§ 1 Z 5, 5 Z 6a und 11, § 7 Abs. 3, § 8 Abs. 1, 2 und 4, § 15 Abs. 1, die §§ 17a, 19, 27 Abs. 1, 28 Abs. 1, 33 Abs. 1, 2 und 3, § 35 Abs. 1a, 1b, 3a und 4, die §§ 35a, 37 Abs. 2, 42 Abs. 2, 43 Abs. 1, 44 Abs. 2, 46a Abs. 1 und 2, 47 Abs. 3 und 4, § 48 Z 1, 3 und 4, die §§ 49, 50 Abs. 1 und 2, § 52 und § 58 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2015 treten mit 1. Jänner 2016 in Kraft.
 (12) § 19 Abs. 4 in der Fassung des Gewaltschutzgesetzes 2019, BGBl. I Nr. 105/2019, tritt mit 01.01.2020 in Kraft.
+(12) § 1 Abs. 2, § 5 Z 12, §§ 30, 31a, 32a, die Überschrift zu § 36, § 36a samt Überschrift, § 37 Abs. 1, §§37a, 38 Abs. 1a, 2, 3 und 5 Z 1 und 2, Abs. 6, §§ 39, 43, 48 Z 1, 4 und 5, § 50 Abs. 3, §§ 54 und 55 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2020 treten mit 1. Juni 2020 in Kraft.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40177424","since":"2015-12-29","amended_by":"BGBl. I Nr. 154/2015"} -->
 
 **Übergangsbestimmungen zu Änderungen der sachlichen Zuständigkeit und der Gerichtszusammensetzung**
 § 64. Änderungen der sachlichen Zuständigkeit und der Zusammensetzung der Gerichte durch dieses Bundesgesetz haben auf anhängige Strafverfahren keinen Einfluß. Ist jedoch im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Anklageschrift oder ein Strafantrag noch nicht eingebracht worden, so sind diese beim nunmehr zuständigen Gericht einzubringen. Dieses Gericht ist auch zuständig, wenn nach Inkrafttreten dieses Bundesgesetzes ein Urteil infolge einer Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens aufgehoben wird.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR40221686","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
+
+**Umsetzung von Richtlinien der Europäischen Union**
+§ 65. Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2016/800 über Verfahrensgarantien in Strafverfahren für Kinder, die Verdächtige oder beschuldigte Personen in Strafverfahren sind, ABl. Nr. L 132 vom 21.5.2016 S. 1.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40177425","since":"2015-12-29","amended_by":"BGBl. I Nr. 154/2015"} -->
