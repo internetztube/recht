@@ -24,6 +24,13 @@ language_status: "official"
 - 3. den durch die Resolution 1966 (2010) des Sicherheitsrates der Vereinten Nationen vom 22. Dezember 2010 geschaffenen Residualmechanismus für die in Z 1 und 2 genannten Gerichte,
 einschließlich der jeweils nach dem Statut eingerichteten Kammern und Anklagebehörden und der Mitglieder dieser Kammern und Anklagebehörden.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40221834","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
+
+**Rechtshilfe für Einrichtungen der Vereinten Nationen zur Ermittlung oder Beweissicherung**
+§ 1a. (1) Soweit einer Einrichtung, die von einem Organ der Vereinten Nationen gegründet wurde und die mit der Ermittlung oder Beweissicherung in Bezug auf schwere Straftaten betraut ist (Abs. 2), Rechtshilfe zu leisten ist, ist nach den §§ 2, 6, 7, 10 und 12 vorzugehen, wobei die Einrichtung insoweit einem „Internationalen Gericht“ gleichzuhalten ist.
+(2) Die Bundesministerin für Justiz hat im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Inneres durch Verordnung jene Einrichtungen kundzumachen, für die Rechtshilfe nach Abs. 1 zu leisten ist.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12038485","since":"1996-06-01"} -->
 
@@ -41,16 +48,18 @@ einschließlich der jeweils nach dem Statut eingerichteten Kammern und Anklagebe
 (4) Als schwere Verstöße gegen das humanitäre Völkerrecht, die vom Internationalen Gericht nach § 1 Z 2 zu verfolgen sind, gelten die in den Artikeln 3 und 4 des Statuts dieses Gerichtes umschriebenen Verbrechen gegen die Menschlichkeit und Verletzungen nach Artikel 3 des Genfer Abkommens vom 12. August 1949 über den Schutz der Opfer des Krieges, BGBl. Nr. 155/1953, in der Fassung des Zusatzprotokolls II vom 8. Juni 1977, BGBl. Nr. 527/1982.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12038487","since":"1996-06-01"} -->
+<!-- {"label":"§ 4","id":"NOR40221839","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Österreichische Gerichtsbarkeit**
 § 4. (1) Die Zuständigkeit der österreichischen Gerichte wird durch die Zuständigkeit des Internationalen Gerichtes nicht ausgeschlossen.
 (2) Die österreichische Gerichtsbarkeit entfällt jedoch für Handlungen, derentwegen der Verdächtige vom Internationalen Gericht rechtskräftig verurteilt oder freigesprochen wurde.
-(3) Liegt ein förmliches Ersuchen des Internationalen Gerichtes um Überlassung der Strafverfolgung wegen strafbarer Handlungen vor, die in seine Zuständigkeit fallen, so hat das österreichische Gericht alle zur Sicherung der Person und der Beweise erforderlichen Veranlassungen zu treffen und sodann das Verfahren vorläufig einzustellen und dem Bundesministerium für Justiz eine vollständige Aktenablichtung zum Zweck der Weiterleitung an das Internationale Gericht vorzulegen. Werden Beweisgegenstände angeschlossen, so ist anzuführen, ob auf deren Rückgabe verzichtet wird.
-(4) Das österreichische Strafverfahren ist nach endgültiger Entscheidung durch das Internationale Gericht einzustellen. Das Verfahren ist jedoch auf Antrag der Staatsanwaltschaft mit Beschluß fortzusetzen, wenn
+(3) Liegt ein förmliches Ersuchen des Internationalen Gerichtes um Überlassung der Strafverfolgung wegen strafbarer Handlungen vor, die in seine Zuständigkeit fallen, so hat die Staatsanwaltschaft alle zur Sicherung der Person und der Beweise erforderlichen Veranlassungen zu treffen und sodann das Verfahren abzubrechen und dem Bundesministerium für Justiz eine vollständige Aktenablichtung zum Zweck der Weiterleitung an das Internationale Gericht vorzulegen. Werden Beweisgegenstände angeschlossen, so ist anzuführen, ob auf deren Rückgabe verzichtet wird.
+(4) Das österreichische Strafverfahren ist nach endgültiger Entscheidung durch das Internationale Gericht einzustellen. Das Verfahren ist jedoch von der Staatsanwaltschaft mit Beschluß (Anm. 1) fortzusetzen, wenn
 - 1. der Ankläger beim Internationalen Gericht beschließt, keine Anklage zu erheben, oder von der Anklage zurücktritt,
 - 2. das Internationale Gericht die Anklage nach Prüfung zurückweist oder
 - 3. das Internationale Gericht seine Unzuständigkeit feststellt.
+(___________________
+Anm. 1: Art. 7 Z 4 der Novelle BGBl. I Nr. 20/2020 lautet: „In § 4 Abs. 4 wird … ersetzt, und es entfällt die Wendung „durch Beschluß“.“. Der Entfall der Wendung konnte nicht durchgeführt werden.)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12038488","since":"1996-06-01"} -->
@@ -120,52 +129,52 @@ einschließlich der jeweils nach dem Statut eingerichteten Kammern und Anklagebe
 (3) Der Bundesminister für auswärtige Angelegenheiten hat im Einvernehmen mit der zuständigen obersten Verwaltungsbehörde zu prüfen, ob die gegebene Zusicherung für die Wahrung der Geheimhaltungsinteressen als ausreichend zu betrachten ist. Die Akteneinsicht oder die Übermittlung von Aktenabschriften ist abzulehnen, wenn die Geheimhaltung nicht gewährleistet werden kann und für den Fall der Offenbarung zu besorgen ist, daß die Sicherheit des Staates oder andere durch besondere Geheimhaltungsvorschriften geschützte Interessen verletzt werden könnten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12038496","since":"1996-06-01"} -->
+<!-- {"label":"§ 13","id":"NOR40221840","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **DRITTER ABSCHNITT**
 **Fahndung**
-§ 13. (1) Ersucht das Internationale Gericht um Fahndung zur Festnahme oder erlangen die österreichischen Behörden sonst Kenntnis von einer Haftanordnung dieses Gerichtes, so hat das Bundesministerium für Inneres die gesuchte Person zur Verhaftung im Inland zum Zweck der Überstellung an das Internationale Gericht auszuschreiben, wenn das Ersuchen oder die Haftanordnung die notwendigen Angaben über die gesuchte Person und die ihr zur Last gelegte Tat enthält. Eine Befassung des nach § 26 Abs. 1 ARHG zuständigen Gerichtes kann unterbleiben, wenn die gesuchte Person weder österreichischer Staatsbürger ist noch Grund zur Annahme besteht, daß sie sich in Österreich aufhält.
+§ 13. (1) Ersucht das Internationale Gericht um Fahndung zur Festnahme oder erlangen die österreichischen Behörden sonst Kenntnis von einer Haftanordnung dieses Gerichtes, so hat das Bundesministerium für Inneres die gesuchte Person zur Verhaftung im Inland zum Zweck der Überstellung an das Internationale Gericht auszuschreiben, wenn das Ersuchen oder die Haftanordnung die notwendigen Angaben über die gesuchte Person und die ihr zur Last gelegte Tat enthält. Eine Befassung des nach § 26 Abs. 2 ARHG zuständigen Gerichtes kann unterbleiben, wenn die gesuchte Person weder österreichischer Staatsbürger ist noch Grund zur Annahme besteht, daß sie sich in Österreich aufhält.
 (2) Wird eine vom Internationalen Gericht gesuchte Person in Österreich ausgeforscht oder festgenommen, so hat das Bundesministerium für Inneres dies im Weg der Internationalen Kriminalpolizeilichen Organisation INTERPOL dem Internationalen Gericht mitzuteilen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12038497","since":"1996-06-01"} -->
+<!-- {"label":"§ 14","id":"NOR40221841","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **VIERTER ABSCHNITT**
 **Überstellungshaft, Überstellung und Durchbeförderung**
 **Anbot der Überstellung**
-§ 14. (1) Liegen hinreichende Gründe für die Annahme vor, daß eine im Inland betretene Person eine in die Zuständigkeit des Internationalen Gerichtes fallende strafbare Handlung begangen habe, so hat die Staatsanwaltschaft nach Vernehmung der Person durch den Untersuchungsrichter bei diesem die Vorlage einer Sachverhaltsdarstellung an das Bundesministerium für Justiz zu beantragen.
+§ 14. (1) Liegen hinreichende Gründe für die Annahme vor, dass eine im Inland betretene Person eine in die Zuständigkeit des Internationalen Gerichts fallende strafbare Handlung begangen habe, so hat die Staatsanwaltschaft bei Gericht die Vernehmung der Person und die Vorlage einer Sachverhaltsdarstellung an die Bundesministerin für Justiz zu beantragen.
 (2) Der Bundesminister für Justiz hat das Internationale Gericht zu befragen, ob die Übertragung der Strafverfolgung und die Überstellung begehrt werden.
 (3) Die Vorschriften über das Anbot der Auslieferung nach § 28 Abs. 1 ARHG an den Staat, in dem die strafbare Handlung begangen worden ist, bleiben unberührt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12038498","since":"1996-06-01"} -->
+<!-- {"label":"§ 15","id":"NOR40221842","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Vorläufige Überstellungshaft**
-§ 15. (1) Liegt ein Ersuchen des Internationalen Gerichtes um vorläufige Festnahme vor, so hat der Untersuchungsrichter auf Antrag der Staatsanwaltschaft die vorläufige Überstellungshaft zu verhängen, wenn auf Grund der vom Internationalen Gericht mitgeteilten Tatsachen hinreichende Gründe für die Annahme vorliegen, daß eine im Inland betretene Person eine in die Zuständigkeit des Internationalen Gerichtes fallende strafbare Handlung begangen habe, welche die Verhängung der Untersuchungshaft (§ 180 StPO) rechtfertigen würde, wenn die strafbare Handlung im Inland begangen worden wäre.
-(2) Die vorläufige Überstellungshaft darf nicht verhängt oder aufrechterhalten werden, wenn die Haftzwecke durch eine gleichzeitige Strafhaft, Untersuchungshaft oder Auslieferungshaft erreicht werden können. In diesem Fall hat der Untersuchungsrichter die Abweichungen vom Haftvollzug zu verfügen, die für die Zwecke der vorläufigen Überstellungshaft für das Internationale Gericht unentbehrlich sind. Im übrigen sind auf die vorläufige Überstellungshaft die Bestimmungen der StPO über die Untersuchungshaft anzuwenden.
-(3) Der Untersuchungsrichter hat der Sicherheitsbehörde zum Zweck der Unterrichtung des Internationalen Gerichtes im Weg der Internationalen kriminalpolizeilichen Organisation INTERPOL und dem Bundesminister für Justiz unverzüglich Ausfertigungen der Beschlüsse über die Verhängung, Fortsetzung oder Aufhebung der vorläufigen Überstellungshaft zu übersenden.
+§ 15. (1) Liegt ein Ersuchen des Internationalen Gerichtes um vorläufige Festnahme vor, so hat das Gericht auf Antrag der Staatsanwaltschaft die Anordnung der Festnahme zu bewilligen und die vorläufige Überstellungshaft zu verhängen, wenn auf Grund der vom Internationalen Gericht mitgeteilten Tatsachen hinreichende Gründe für die Annahme vorliegen, dass eine im Inland betretene Person eine in die Zuständigkeit des Internationalen Gerichts fallende strafbare Handlung begangen habe, welche die Verhängung der Untersuchungshaft (§ 173 StPO) rechtfertigen würde, wenn die strafbare Handlung im Inland begangen worden wäre.
+(2) Die vorläufige Überstellungshaft darf nicht verhängt oder aufrechterhalten werden, wenn die Haftzwecke durch eine gleichzeitige Strafhaft, Untersuchungshaft oder Auslieferungshaft erreicht werden können. In diesem Fall hat das Gericht die Abweichungen vom Haftvollzug zu verfügen, die für die Zwecke der vorläufigen Überstellungshaft für das Internationale Gericht unentbehrlich sind. Im übrigen sind auf die vorläufige Überstellungshaft die Bestimmungen der StPO über die Untersuchungshaft anzuwenden.
+(3) Das Gericht hat der Sicherheitsbehörde zum Zweck der Unterrichtung des Internationalen Gerichtes im Weg der Internationalen kriminalpolizeilichen Organisation INTERPOL und dem Bundesminister für Justiz unverzüglich Ausfertigungen der Beschlüsse über die Verhängung, Fortsetzung oder Aufhebung der vorläufigen Überstellungshaft zu übersenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12038499","since":"1996-06-01"} -->
+<!-- {"label":"§ 16","id":"NOR40221843","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Überstellungshaft und Anordnung der Überstellung**
-§ 16. (1) Liegt eine Haftanordnung des Internationalen Gerichtes auf Grund einer bereits erhobenen Anklage oder ein Ersuchen dieses Gerichtes um Festnahme und Überstellung des Beschuldigten vor, so hat der Untersuchungsrichter auf Antrag der Staatsanwaltschaft ein Überstellungsverfahren einzuleiten sowie, wenn sich die gesuchte Person noch nicht in Haft befindet, deren Festnahme zu veranlassen, über sie die Überstellungshaft zu verhängen und ihre Überstellung anzuordnen. Im übrigen sind auf die Überstellungshaft von den Bestimmungen der StPO über die Untersuchungshaft die §§ 176, 178, 179 Abs. 1 bis 4 und 183 bis 189 sinngemäß anzuwenden.
-(2) Vor der Entscheidung hat der Untersuchungsrichter die festgenommene Person unverzüglich von der vor dem Internationalen Gericht erhobenen Anklage oder den erhobenen Anschuldigungen zu unterrichten. Ergeben sich erhebliche Zweifel an der Identität der festgenommenen mit der gesuchten Person, so sind geeignete Erhebungen zu veranlassen oder ist das Internationale Gericht um die Vorlage zusätzlicher Unterlagen zu ersuchen.
+§ 16. (1) Liegt eine Haftanordnung des Internationalen Gerichts auf Grund einer bereits erhobenen Anklage oder ein Ersuchen dieses Gerichts um Festnahme und Überstellung des Beschuldigten vor, so hat die Staatsanwaltschaft bei Gericht die Bewilligung der Festnahme des Beschuldigten, die Verhängung der Überstellungshaft und die Überstellung der Person zu beantragen, wenn sich die gesuchte Person noch nicht in Haft befindet. Im Übrigen sind auf die Überstellungshaft die Bestimmungen der StPO über die Untersuchungshaft sinngemäß anzuwenden.
+(2) Vor der Entscheidung hat das Gericht die festgenommene Person unverzüglich von der vor dem Internationalen Gericht erhobenen Anklage oder den erhobenen Anschuldigungen zu unterrichten. Ergeben sich erhebliche Zweifel an der Identität der festgenommenen mit der gesuchten Person, so sind geeignete Erhebungen zu veranlassen oder ist das Internationale Gericht um die Vorlage zusätzlicher Unterlagen zu ersuchen.
 (3) Gegen Beschlüsse auf Verhängung der Überstellungshaft und auf Anordnung der Überstellung steht nur die Beschwerde nach § 1 Abs. 1 des Grundrechtsbeschwerdegesetzes, BGBl. Nr. 864/1992, zu. Gegen den Beschluß, mit dem die Einleitung des Überstellungsverfahrens oder die Verhängung der Überstellungshaft und die Überstellung abgelehnt werden, steht der Staatsanwaltschaft die binnen drei Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz zu.
 (4) Die Übergabe der festgenommenen Person an das Internationale Gericht hat innerhalb von 14 Tagen ab Verhängung der Überstellungshaft zu erfolgen. Ein inländisches Straf- oder Auslieferungsverfahren steht der Übergabe nicht entgegen. Die Vorlage urschriftlicher Überstellungsunterlagen durch das Internationale Gericht ist nicht erforderlich.
-(5) Der Untersuchungsrichter hat unverzüglich die Überstellungshaft aufzuheben und die Anordnung der Überstellung zu widerrufen,
+(5) Das Gericht hat unverzüglich die Überstellungshaft aufzuheben und die Anordnung der Überstellung zu widerrufen,
 - 1. wenn das Internationale Gericht darum ersucht oder sein Ersuchen sonst widerruft,
 - 2. wenn festgestellt wird, daß die festgenommene Person allem Anschein nach mit der gesuchten Person nicht ident ist, oder
 - 3. nach Ablauf von 14 Tagen ab Verhängung der Überstellungshaft, wenn innerhalb dieser Frist keine Übergabe der festgenommenen Person an das Internationale Gericht erfolgt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12038500","since":"1996-06-01"} -->
+<!-- {"label":"§ 17","id":"NOR40221844","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Übergabe an das Internationale Gericht**
-§ 17. (1) Der Untersuchungsrichter hat die Sicherheitsbehörde zu beauftragen, die zu überstellende Person unverzüglich dem Internationalen Gericht zu übergeben. Sofern keine schwerwiegenden Sicherheitsbedenken entgegenstehen oder das Internationale Gericht nicht eine andere Art der Übergabe begehrt, ist die zu überstellende Person im Luftweg unter Eskorte österreichischer Beamter zu befördern.
+§ 17. (1) Das Gericht hat die Sicherheitsbehörde zu beauftragen, die zu überstellende Person unverzüglich dem Internationalen Gericht zu übergeben. Sofern keine schwerwiegenden Sicherheitsbedenken entgegenstehen oder das Internationale Gericht nicht eine andere Art der Übergabe begehrt, ist die zu überstellende Person im Luftweg unter Eskorte österreichischer Beamter zu befördern.
 (2) Den Zeitpunkt der Überstellung hat die Sicherheitsbehörde unter Hinweis auf die Haftfrist nach § 16 Abs. 4 dem Internationalen Gericht und den niederländischen Behörden rechtzeitig anzukündigen.
-(3) Der Untersuchungsrichter hat eine Ausfertigung des Beschlusses, mit dem die Überstellung angeordnet wird, dem Bundesministerium für Justiz vorzulegen und diesem auch den Zeitpunkt der Übergabe mitzuteilen.
-(4) Der Bundesminister für Justiz teilt die Entscheidung des Untersuchungsrichters auf Überstellung dem Bundesminister für auswärtige Angelegenheiten zur Unterrichtung des Internationalen Gerichtes mit.
+(3) Das Gericht hat eine Ausfertigung des Beschlusses, mit dem die Überstellung angeordnet wird, dem Bundesministerium für Justiz vorzulegen und diesem auch den Zeitpunkt der Übergabe mitzuteilen.
+(4) Der Bundesminister für Justiz teilt die Entscheidung des Gerichts auf Überstellung dem Bundesminister für auswärtige Angelegenheiten zur Unterrichtung des Internationalen Gerichtes mit.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12038501","since":"1996-06-01"} -->
@@ -184,13 +193,13 @@ einschließlich der jeweils nach dem Statut eingerichteten Kammern und Anklagebe
 (2) Die vom Internationalen Gericht verhängten Freiheitsstrafen werden unmittelbar vollzogen. Auf den Vollzug sind nach Maßgabe der Anordnungen des Internationalen Gerichtes die für den Strafvollzug geltenden Bestimmungen des österreichischen Rechts anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12038503","since":"1996-06-01"} -->
+<!-- {"label":"§ 20","id":"NOR40221845","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Verfahren zur Übernahme der Strafvollstreckung**
 § 20. (1) Hat das Internationale Gericht bestimmt, daß ein Verurteilter die über ihn verhängte Freiheitsstrafe in Österreich zu verbüßen hat, und ersucht es, den Verurteilten zum Strafvollzug zu übernehmen, so ist diese Mitteilung dem Bundesminister für Justiz zuzuleiten.
 (2) Der Bundesminister für Justiz darf die Übernahme einer Vollstreckung, die der Erklärung nach § 19 Abs. 1 entspricht, nur ablehnen, wenn sie unvertretbare Nachteile für die Sicherheit und die öffentliche Ordnung der Republik Österreich nach sich ziehen würde. Bei österreichischen Staatsbürgern darf die Übernahme der Vollstreckung nicht abgelehnt werden. Gegen die Entscheidung des Bundesministers für Justiz ist ein Rechtsmittel nicht zulässig.
 (3) Die Entscheidung des Bundesministers für Justiz ist dem Internationalen Gericht mit dem Ersuchen zu übermitteln, Ort und Zeitpunkt der Übergabe des Verurteilten den österreichischen Behörden vorzuschlagen. Die mit der Durchführung der Übernahme des Verurteilten befaßten österreichischen Behörden haben das Einvernehmen mit den Organen des Internationalen Gerichtes und den ausländischen Behörden zu pflegen.
-(4) Flieht die verurteilte Person vor Abschluß der Vollstreckung der Freiheitsstrafe aus der Haft, so hat das Vollzugsgericht (§ 16 des Strafvollzugsgesetzes) einen Haftbefehl zu erlassen und die Fahndung einzuleiten. Wird die gesuchte Person in der Folge im Ausland festgenommen, so hat das Gericht auch ohne Antrag der Staatsanwaltschaft die Verhängung der Auslieferungshaft nach § 69 ARHG zu erwirken und dem Bundesminister für Justiz die nach § 68 ARHG erforderlichen Unterlagen zu übermitteln. Der Bundesminister für Justiz hat die Auslieferung zu erwirken, sofern das Internationale Gericht keine andere Entscheidung trifft.
+(4) Flieht die verurteilte Person vor Abschluß der Vollstreckung der Freiheitsstrafe aus der Haft, so hat das Vollzugsgericht (§ 16 Abs. 1 des Strafvollzugsgesetzes) eine Anordnung der Festnahme zu erlassen und die Fahndung einzuleiten. Wird die gesuchte Person in der Folge im Ausland festgenommen, so hat das Gericht auch ohne Antrag der Staatsanwaltschaft die Verhängung der Auslieferungshaft nach § 69 ARHG zu erwirken und dem Bundesminister für Justiz die nach § 68 ARHG erforderlichen Unterlagen zu übermitteln. Der Bundesminister für Justiz hat die Auslieferung zu erwirken, sofern das Internationale Gericht keine andere Entscheidung trifft.
 (5) Werden in Österreich Personen festgenommen, die aus dem Vollzug einer vom Internationalen Gericht verhängten Freiheitsstrafe geflohen sind, so ist bei der Überstellung dieser Personen in den Staat, der die Vollstreckung übernommen hat, nach den Bestimmungen über die Überstellung von Personen an das Internationale Gericht vorzugehen.
 
 ## § 21
@@ -246,10 +255,25 @@ einschließlich der jeweils nach dem Statut eingerichteten Kammern und Anklagebe
 § 27. Rechtskräftige Entscheidungen des Internationalen Gerichtes auf Rückstellung von Eigentum oder Erträgen aus strafbaren Handlungen gelten als Erkenntnisse auswärtiger Gerichte, die die Bedingung des § 79 Abs. 2 der Exekutionsordnung erfüllen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40134659","since":"2011-12-28","amended_by":"BGBl. I Nr. 134/2011"} -->
+<!-- {"label":"§ 28","id":"NOR40221846","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
-**Inkrafttreten und Schlußbestimmungen**
+**3. TEIL**
+**Schlussbestimmungen**
+**Inkrafttreten der Stammfassung, Verweise**
 § 28. (1) Dieses Bundesgesetz tritt mit 1. Juni 1996 in Kraft.
-(1a) § 1 in der Fassung des Bundesgesetzes BGBl I Nr. 134/2011 tritt am 1. Juli 2012 in Kraft.
+(Anm.: Abs. 1a jetzt § 29 Abs. 1)
 (2) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisung auf die jeweils geltende Fassung zu verstehen.
-(3) Mit der Vollziehung dieses Bundesgesetzes sind die Bundesminister für auswärtige Angelegenheiten, für Justiz und für Inneres je nach ihrem Wirkungsbereich betraut.
+(Anm.: Abs. 3 jetzt § 30)
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40221832","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
+
+**Inkrafttreten von Novellen**
+§ 29. (1) § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2011 tritt am 1. Juli 2012 in Kraft.
+(2) Der Titel, § 1a samt Überschrift, § 4 Abs. 3 und 4, § 13 Abs. 1, § 14 Abs. 1, § 15 Abs. 1, 2 und 3, § 16 Abs. 1, 2 und 5, § 17 Abs. 1, 3 und 4, § 20 Abs. 4, die Bezeichnung und Überschrift des 3. Teils sowie §§ 28 bis 30 samt deren Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2020 treten mit dem der Kundmachung des bezeichneten Bundesgesetzes folgenden Tag in Kraft.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40221833","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
+
+**Vollziehung**
+§ 30. Mit der Vollziehung dieses Bundesgesetzes sind die Bundesminister für auswärtige Angelegenheiten, für Justiz und für Inneres je nach ihrem Wirkungsbereich betraut.
