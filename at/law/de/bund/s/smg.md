@@ -96,7 +96,7 @@ language_status: "official"
 § 8. Suchtmittelhaltige Arzneimittel dürfen nur nach den Erkenntnissen und Erfahrungen der medizinischen, zahnmedizinischen oder veterinärmedizinischen Wissenschaft, insbesondere auch für Schmerz- sowie für Entzugs- und Substitutionsbehandlungen, verschrieben, abgegeben oder im Rahmen einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung am oder im menschlichen oder tierischen Körper unmittelbar zur Anwendung gebracht werden.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40203910","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 8a","id":"NOR40221552","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Opioid-Substitutionsbehandlung**
 § 8a. (1) Ärzte haben den Beginn und, sofern es ihnen bekannt ist, das Ende einer Substitutionsbehandlung (§ 11 Abs. 2 Z 2) unter Bekanntgabe der Daten gemäß § 24b Abs. 1 Z 1 und 2 unverzüglich der Bezirksverwaltungsbehörde als Gesundheitsbehörde zu melden. Soweit nach Maßgabe der zu diesem Bundesgesetz erlassenen Durchführungsbestimmungen die Verschreibung oder Abgabe des Substitutionsmittels nicht unter Verwendung einer Substitutions-Dauerverschreibung erfolgt, ist bei Meldung des Behandlungsbeginns das Substitutionsmittel bekannt zu geben. Ferner hat die/der behandelnde Ärztin/Arzt den ihr/ihm zur Kenntnis gelangten Verlust einer für die Patientin/den Patienten ausgestellten Substitutionsverschreibung oder eines an die Patientin/den Patienten abgegebenen Substitutionsmedikamentes der Bezirksverwaltungsbehörde als Gesundheitsbehörde zur Kenntnis zu bringen.
@@ -106,6 +106,7 @@ language_status: "official"
 - 2. Meldungen an das bundesweite Substitutionsregister gemäß §§ 24b und § 26 Abs. 4 letzter Satz,
 - 3. Mitteilungen aus Apotheken gemäß Abs. 4,
 - 4. Mitteilungen gemäß §§ 13, 14 Abs. 2.
+(1c) Dauerverschreibungen nach Abs. 1a gelten, zur Entlastung des amtsärztlichen Dienstes unter Bezugnahme auf die Umsetzung des COVID-19-Maßnahmengesetzes, BGBl. I Nr. 12/2020, zur Verhinderung der Verbreitung von COVID-19 und zur Sicherstellung der Opioid-Substitutionsbehandlung, als vidiert, wenn die substituierende Ärztin/der substituierende Arzt den Vermerk „Vidierung nicht erforderlich“ auf der Dauerverschreibung anbringt. Der Vermerk ist von der substituierenden Ärztin/dem substituierenden Arzt zu unterfertigen und mit der Stampiglie der Ärztin/des Arztes zu versehen. Voraussetzung ist, dass der behandelnden Ärztin/dem behandelnden Arzt keine Hinweise auf eine Mehrfachbehandlung der Patientin/des Patienten mit Substitutionsmitteln vorliegen.
 (2) Die an der Beratung, Behandlung oder Betreuung eines Patienten, der sich einer Substitutionsbehandlung unterzieht, beteiligten Ärzte, Amtsärzte, Apotheker, Bewährungshelfer, klinischen Psychologen, Psychotherapeuten oder Personen, die in einer Einrichtung gemäß § 15 gesundheitsbezogene Maßnahmen (§ 11 Abs. 2) bei diesem Patienten durchführen, dürfen Wahrnehmungen aus dieser Tätigkeit gegenseitig nur insoweit mitteilen, als
 - 1. der Patient in eine solche Mitteilung ausdrücklich eingewilligt hat, oder
 - 2. die Mitteilung zum Schutz der Gesundheit des Patienten dringend erforderlich ist und seine ausdrückliche Einwilligung nicht rechtzeitig eingeholt werden kann.
@@ -127,7 +128,7 @@ und diese Wahrnehmung oder Wahrnehmungen eine erhebliche Gefährdung der Patient
 (3) Die Anordnung von Sicherungsmaßnahmen betreffend die Sanitätseinrichtungen des Bundesheeres (§ 6 Abs. 4) obliegt dem Bundesminister oder der Bundesministerin für Landesverteidigung und Sport.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40176819","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40221553","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Verordnung**
 § 10. (1) Soweit dies zur Abwehr der durch den Missbrauch von Suchtmitteln für das Leben oder die Gesundheit von Menschen drohenden Gefahren und zur Überwachung des geordneten Verkehrs und der Gebarung mit Suchtmitteln geboten ist, hat der Bundesminister oder die Bundesministerin für Gesundheit mit Verordnung nähere Vorschriften zu erlassen über
@@ -139,6 +140,7 @@ und diese Wahrnehmung oder Wahrnehmungen eine erhebliche Gefährdung der Patient
 - 6. den sonstigen Verkehr und die Gebarung mit Suchtmitteln,
 - 7. die Kontrolle des Anbaus von Pflanzen der Gattung Cannabis zwecks Gewinnung von Suchtgift für die Herstellung von Arzneimitteln.
 (2) Der Bundesminister oder die Bundesministerin für Gesundheit hat durch Verordnung Regelungen über die Ausstellung sowie über die behördliche Beglaubigung von Bescheinigungen im Sinne des Artikels 75 des Schengener Durchführungsübereinkommens von 1990 zu treffen. Sie kann die Gesundheitsbehörden ermächtigen, Ärzte, soweit sie zur Verschreibung suchtmittelhaltiger Arzneimittel befugt sind, mit der Berechtigung zur behördlichen Beglaubigung solcher Bescheinigungen zu beleihen.
+(3) Während der Geltung des COVID-19-Maßnahmengesetzes, BGBl. I Nr. 12/2020, kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz mit Verordnung Regelungen treffen, die die Aufrechterhaltung der Opioid-Substitutionstherapie sicherstellen und dabei das Risiko einer Ansteckung der Patientinnen und Patienten, substituierenden Ärztinnen und Ärzten, Amtsärztinnen und Amtsärzten sowie des Apothekenpersonals mit dem Virus minimieren.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12141020","since":"1998-01-01"} -->
@@ -728,7 +730,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 46. Wird in anderen Bundesgesetzen auf eine Bestimmung des Suchtgiftgesetzes 1951 verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes eine neue Bestimmung wirksam wird, so ist dieser Verweis auf die entsprechende neue Bestimmung zu beziehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40203916","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 47","id":"NOR40221554","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 47. (1) Dieses Bundesgesetz tritt, sofern Abs. 2 nicht anderes bestimmt, mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 2 tritt mit 1. Jänner 1998 oder, sofern Artikel 75 des Schengener Durchführungsübereinkommens von 1990 am 1. Jänner 1998 noch nicht in Kraft gesetzt ist, gleichzeitig mit dessen Inkraftsetzung in Kraft.
@@ -749,6 +751,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (17) Das Inhaltsverzeichnis, die Überschrift vor § 8a, § 8a Abs. 1, 1a, 1b sowie 4 und 5, § 14 Abs. 3, § 24c Abs. 4, § 24d, § 44 Abs. 1 Z 1 und Abs. 5, § 44a sowie § 47 Abs. 18 in der Fassung des Bundesgesetzes BGBl I Nr. 116/2017 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (18) § 24d Abs. 2 in der Fassung des Bundesgesetzes BGBl I Nr. 116/2017 darf auf Personen angewendet werden, die im Jahr 2002 oder später verstorben sind.
 (19) Das Inhaltsverzeichnis, § 8a Abs. 1a dritter Satz, Abs. 2 Z 1 und 2 und Abs. 3, 5 und 6, § 12 Abs. 4, die Überschrift zum 4. Hauptstück, die Überschrift zu § 24 und § 24d, § 24d Abs. 1 und 3 sowie § 25 Abs. 1 erster Satz, Abs. 2, Abs. 3 Abs. 5 Z 1 bis 3, Abs. 7 Z 1 und Z 3, Abs. 10 Z 1 und 2, Abs. 11, Abs. 12 und Abs. 14 erster, vierter und fünfter Satz in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(20) Die §§ 8a Abs. 1c und 10 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12141057","since":"1998-01-01"} -->
