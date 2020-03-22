@@ -925,8 +925,16 @@ zu übermitteln.
 - 1. Das Bauarbeiter-Urlaubsgesetz 1957, BGBl. Nr. 128, in der Fassung der Bundesgesetze BGBl. Nr. 108/1958, 270/1961, 311/1964, 68/1966, 408/1968 und 317/1971.
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
 
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR40232205","since":"2020-03-22"} -->
+
+**Bestimmungen in Zusammenhang mit COVID-19**
+§ 39a. (1) Abweichend von § 21a Abs. 2 sind für Zeiträume mit einer Wochenarbeitszeit von null Stunden im Rahmen einer COVID-19-Kurzarbeit von 1. April 2020 bis 30. Juni 2020 keine Zuschläge für den Sachbereich der Urlaubsregelung zu entrichten.
+(2) Abweichend von den §§ 13k Abs. 1, 13o und 21 Abs. 2 sind im Zeitraum von 16. März 2020 bis 15. Mai 2020 keine Zuschläge zu entrichten.
+(3) Abweichend von § 7 Abs. 6 verfallen Urlaubsansprüche, die in den Jahren 2017 und 2018 erworben wurden, wenn der Arbeitnehmer den Urlaub nicht bis zum 31. Mai des drittfolgenden Jahres nach dem Kalenderjahr, in dem der Urlaubsanspruch entstanden ist, verbraucht hat. Urlaubsansprüche, die in den Jahren 2019 und 2020 erworben werden, verfallen bis zum 30. April des drittfolgenden Jahres nach dem Kalenderjahr, in dem der Urlaubsanspruch entstanden ist.
+
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40217511","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 40","id":"NOR40221576","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Wirksamkeitsbeginn**
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -982,6 +990,7 @@ zu übermitteln.
 (36) § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 tritt mit 1. Juli 2018 in Kraft.
 (37) Die §§ 8 Abs. 8, 31 Abs. 1, 2 und 4 sowie § 31a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
 (38) § 8 Abs. 8, § 9 Abs. 6, § 13l Abs. 8, § 31 Abs. 4 sowie § 31a Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
+(39) § 39a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->

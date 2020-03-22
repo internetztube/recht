@@ -30,7 +30,7 @@ bestimmt sind.
 (2) Ferner sind als Krankenanstalten auch Einrichtungen anzusehen, die zur ärztlichen Betreuung und besonderen Pflege von chronisch Kranken bestimmt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40179616","since":"2016-02-24","amended_by":"BGBl. I Nr. 3/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40221527","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 2. (1) Krankenanstalten im Sinne des § 1 sind:
 - 1. Allgemeine Krankenanstalten, das sind Krankenanstalten für Personen ohne Unterschied des Geschlechts, des Alters oder der Art der ärztlichen Betreuung (§ 1);
@@ -45,7 +45,8 @@ bestimmt sind.
 - c) Einrichtungen zur Anwendung von medizinischen Behandlungsarten, die sich aus einem ortsgebundenen Heilvorkommen oder dessen Produkten ergeben, einschließlich der Anwendung von solchen Zusatztherapien, die zur Ergänzung der Kurbehandlung nach ärztlicher Anordnung angewendet werden und bei denen nach dem Stand der Wissenschaft davon auszugehen ist, daß die ärztliche Aufsicht über den Betrieb ausreicht, um schädliche Wirkungen auf das Leben oder die Gesundheit von Menschen auszuschließen;
 - d) die Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH im Sinne des Bundesgesetzes BGBl. I Nr. 63/2002 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2009;
 - e) Gruppenpraxen;
-- f) medizinische Versorgungseinrichtungen in Betreuungseinrichtungen gemäß § 1 Z 5 des Grundversorgungsgesetzes-Bund 2005, BGBl. Nr. 405/1991, für Asylwerber.
+- f) medizinische Versorgungseinrichtungen in Betreuungseinrichtungen gemäß § 1 Z 5 des Grundversorgungsgesetzes-Bund 2005, BGBl. Nr. 405/1991, für Asylwerber,
+- g) medizinische Versorgungseinrichtungen für an COVID-19 Erkrankte und Krankheitsverdächtige für die Dauer der Pandemie.
 (3) Einrichtungen, die eine gleichzeitige Behandlung von mehreren Personen ermöglichen und durch die Anstellung insbesondere von Angehörigen von Gesundheitsberufen eine Organisationdichte und -struktur aufweisen, die insbesondere im Hinblick auf das arbeitsteilige Zusammenwirken und das Leistungsvolumen eine Anstaltsordnung erfordern, sind nicht als Ordinationsstätten von Ärzten oder Zahnärzten anzusehen. Sie unterliegen den krankenanstaltenrechtlichen Vorschriften.
 (4) Soweit in diesem Bundesgesetz die Begriffe „Medizinische Universität“ oder „Universität, an der eine medizinische Fakultät eingerichtet ist“ verwendet werden, sind darunter die gemäß § 6 des Universitätsgesetzes 2002, BGBl. I Nr. 120/2002, errichteten Universitäten zu verstehen.
 
