@@ -88,7 +88,7 @@ nicht berührt.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 57/2008)
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40192701","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 3a","id":"NOR40221515","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Unterstützung bei der Basisversorgung**
 § 3a. (1) Angehörige von Sozialbetreuungsberufen nach der Vereinbarung gemäß Artikel 15a Bundes-Verfassungsgesetz (B-VG) zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, BGBl. I Nr. 55/2005, die
@@ -106,6 +106,7 @@ sind zur Durchführung unterstützender Tätigkeiten bei der Basisversorgung gem
 (6) Personen gemäß Abs. 3 sind verpflichtet,
 - 1. die Durchführung der angeordneten Tätigkeiten ausreichend und regelmäßig zu dokumentieren und die Dokumentation den Angehörigen der Gesundheitsberufe, die die betreute Person pflegen und behandeln, zugänglich zu machen, sowie
 - 2. der anordnenden Person unverzüglich alle Informationen zu erteilen, die für die Anordnung von Bedeutung sein könnten, insbesondere Veränderung des Zustandsbilds der betreuten Person oder Unterbrechung oder Beendigung der Betreuungstätigkeit.
+(7) Für die Dauer einer Pandemie dürfen für unterstützende Tätigkeiten bei der Basisversorgung auch Personen herangezogen werden, die weder zur Ausübung eines Gesundheits- und Krankenpflegeberufs noch das Ausbildungsmodul gemäß Abs. 1 Z 1 absolviert haben. Abs. 6 ist auch für diese Fälle anzuwenden.
 
 ## § 3b
 <!-- {"label":"§ 3b","id":"NOR40204885","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
@@ -561,7 +562,7 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 - 4. Zusammenarbeit mit anderen Einrichtungen, Organisationseinheiten und Berufsgruppen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40204887","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 27","id":"NOR40221516","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **3. Abschnitt**
 **Berufsberechtigung**
@@ -574,6 +575,9 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 (2) Nicht vertrauenswürdig ist jedenfalls,
 - 1. wer wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe verurteilt wurde, solange die Verurteilung nicht getilgt ist und
 - 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege zu befürchten ist.
+(3) Für die Dauer einer Pandemie dürfen für Tätigkeiten des gehobenen Dienstes für Gesundheits- und Krankenpflege auch Personen, die nicht in das Gesundheitsberuferegister eingetragen sind, herangezogen werden, wenn diese
+- 1. einen Qualifikationsnachweis gemäß § 28 erbringen oder
+- 2. ihr im Ausland erworbener Qualifikationsnachweis gemäß §§ 28a ff anerkannt bzw. nostrifiziert wurde, auch wenn allfällig vorgeschriebene Ausgleichsmaßnahmen oder Ergänzungsausbildungen noch nicht absolviert worden sind.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40192707","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
@@ -1397,16 +1401,19 @@ Im Rahmen der Mitwirkung bei Diagnostik und Therapie hat die Durchführung der T
 ist verboten.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40204890","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 85","id":"NOR40221517","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **2. Abschnitt**
 **Berufsberechtigung**
-§ 85. Zur Ausübung der Pflegeassistenz bzw. der Pflegefachassistenz sind Personen berechtigt, die
+§ 85. (1) Zur Ausübung der Pflegeassistenz bzw. der Pflegefachassistenz sind Personen berechtigt, die
 - 1. handlungsfähig in allen Belangen im Hinblick auf die Berufsausübung sind,
 - 2. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit (§ 27 Abs. 2) besitzen,
 - 3. über die für die Berufsausübung notwendigen Kenntnisse der deutschen Sprache verfügen,
 - 4. einen Qualifikationsnachweis in dem entsprechenden Pflegeassistenzberuf (§§ 86 bis 88) erbringen und
 - 5. in das Gesundheitsberuferegister gemäß Gesundheitsberuferegister-Gesetz eingetragen sind.
+(2) Für die Dauer einer Pandemie dürfen für Tätigkeiten der Pflegeassistenzberufe auch Personen, die nicht in das Gesundheitsberuferegister eingetragen sind, herangezogen werden, wenn diese
+- 1. einen Qualifikationsnachweis gemäß § 86 erbringen oder
+- 2. ihr im Ausland erworbener Qualifikationsnachweis gemäß §§ 87 ff anerkannt bzw. nostrifiziert wurde, auch wenn allfällig vorgeschriebene Ausgleichsmaßnahmen oder Ergänzungsausbildungen noch nicht absolviert worden sind.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40185045","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
