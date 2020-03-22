@@ -2129,7 +2129,7 @@ für 2026: 233,60 €)
 (2) Der den einzelnen Trägern der Pensionsversicherung nach Abs. 1 gebührende Beitrag des Bundes ist monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 
 ## § 80a
-<!-- {"label":"§ 80a","id":"NOR40211052","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 80a","id":"NOR40221555","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 80a. (1) Die Allgemeine Unfallversicherungsanstalt hat an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g) 1,5 Milliarden Schilling am 20. November 1992 zu überweisen.
 (2) Abweichend von § 80 Abs. 1 leistet der Bund für das Geschäftsjahr 1992 einen Beitrag, der sich gegenüber dem nach § 80 Abs. 1 zu ermittelnden Betrag vermindert:
@@ -2147,6 +2147,7 @@ zu überweisen.
 (6) Die Allgemeine Unfallversicherungsanstalt hat am 16. Oktober 2000 an den beim Dachverband eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung (§ 447g) 1 000 Millionen Schilling zu überweisen.
 (7) Die Allgemeine Unfallversicherungsanstalt hat an den Ausgleichsfonds der Krankenversicherungsträger (§ 447a) 100 Millionen Euro am 15. September 2005 zu überweisen.
 (8) Der Bund leistet am 1. Juli 2009 für das Geschäftsjahr 2009 dem Dachverband einen Betrag von 45 Millionen Euro, den dieser auf die Gebietskrankenkassen entsprechend deren negativem Reinvermögen zum 31. Dezember 2008 unverzüglich aufzuteilen hat.
+(9) Der Bund leistet aus Mitteln des COVID-19-Krisenbewältigungsfonds für das Geschäftsjahr 2020 der Österreichischen Gesundheitskasse einen Betrag von 60 Millionen Euro.
 
 ## § 80b
 <!-- {"label":"§ 80b","id":"NOR12093541","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -11533,7 +11534,7 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 (4) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat in Ergänzung der in § 700 Abs. 6 dieses Bundesgesetzes, in § 365 Abs. 3 GSVG und in § 357 Abs. 3 BSVG vorgesehenen Evaluierung auch die sozialen Auswirkungen und die finanziellen Auswirkungen, die sich durch die Einführung des Ausgleichszulagenbonus nach § 299a dieses Bundesgesetzes, nach § 156a GSVG und nach § 147a BSVG ergeben, bis 31. Dezember 2021 zu evaluieren.
 
 ## § 727
-<!-- {"label":"§ 727","id":"NOR40264381","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 727","id":"NOR40264380","since":"2020-03-22","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 98/2019**
 § 727. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2019 in Kraft:
@@ -11595,6 +11596,20 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 (5) Jene Personen, die am 31.12.2019 die Funktion eines Obmanns der Betriebskrankenkasse ausüben, sind bis 31.12.2020 berechtigt, vom Stiftungsvorstand der jeweiligen Privatstiftung in allen Belangen, die die Auflösung der Betriebskrankenkasse sowie den Übergang von Aufgaben der Betriebskrankenkasse auf die Privatstiftung betreffen, insbesondere zur Schlussbilanz und gegebenenfalls zu Kooperationsverträgen, die die Stiftung mit der Österreichischen Gesundheitskasse abschließt, Auskünfte zu verlangen, die unverzüglich zu erteilen und über Ersuchen der ehemaligen Obmänner mit diesen zu beraten sind. Sie haben für ihre Tätigkeit, durch die kein Dienstverhältnis begründet wird, Anspruch auf Unterstützung durch die Stiftung sowie gegenüber der Stiftung Anspruch auf Funktionsgebühren und Auslagenersätze entsprechend den am 31. Dezember 2019 für sie geltenden Regelungen.
 (6) Wenn eine Privatstiftung gemäß Abs. 3 errichtet wird, gehen die im Eigentum der jeweiligen Betriebskrankenkasse befindlichen Immobilien sowie 90% des, im Jahresabschluss der jeweiligen Betriebskrankenkasse für das Jahr 2018 abzüglich des Werts der Immobilien ausgewiesenen, Reinvermögens der Betriebskrankenkasse mit Ablauf des 31. Dezember 2019 auf die Stiftung über. Die Österreichische Gesundheitskasse hat von dem mit Ablauf des 31. Dezember 2019 übergehenden Reinvermögens der jeweiligen Betriebskrankenkasse am 31. März 2020 einen Teil an die Stiftung zu übertragen, der als Prozentsatz des in der Schlussbilanz der Betriebskrankenkasse ausgewiesenen Reinvermögens durch Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz festzulegen ist. Der Prozentsatz ist in Abhängigkeit von der Summe der bisher vom Betriebsunternehmer getragenen Verwaltungskosten und unter Bedachtnahme auf das Alter der Anspruchsberechtigten festzusetzen. Die Verordnung ist spätestens am 30. November 2019 kundzumachen.
 (7) Die Österreichische Gesundheitskasse und die jeweilige Stiftung sind berechtigt und verpflichtet, im Wege einer Kooperationsvereinbarung das Service für die Begünstigten der Stiftung sowie die Versicherten der Österreichischen Gesundheitskasse kostengünstig und versichertenfreundlich sicherzustellen.
+
+## § 733
+<!-- {"label":"§ 733","id":"NOR40221556","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+
+**Beitragsrechtliche Erleichterungen für Dienstgeber/innen auf Grund der Coronavirus-Pandemie**
+§ 733. (1) Für die mit Betretungsverbot belegten Unternehmungen nach der Verordnung BGBl. II Nr. 96/2020 in der jeweils geltenden Fassung und für die nach § 20 des Epidemiegesetzes 1950, BGBl. Nr. 186/1950, in Verbindung mit der Verordnung BGBl. II Nr. 74/2020 von Betriebsbeschränkungen oder Schließungen betroffenen Unternehmen sind die Beiträge für die Beitragszeiträume Februar, März und April 2020 verzugszinsenfrei zu stunden.
+(2) Für nicht von Abs. 1 erfasste Unternehmungen können die Beiträge für die Beitragszeiträume Februar, März und April 2020 auf Antrag verzugszinsenfrei gestundet werden, wenn glaubhaft gemacht wird, dass diese Beiträge wegen der Coronavirus-Pandemie aus Gründen der Unternehmensliquidität nicht entrichtet werden können.
+(3) In den Kalendermonaten März, April und Mai 2020 sind
+- 1. bereits fällige Beiträge abweichend von § 64 nicht einzutreiben;
+- 2. keine Insolvenzanträge nach der Insolvenzordnung (§ 65) wegen der Nichtentrichtung bereits fälliger Beiträge zu stellen.
+(4) In den Kalendermonaten März, April und Mai 2020 sind abweichend von § 114 Abs. 1 Z 2 bis 6 keine Säumniszuschläge vorzuschreiben.
+(5) Für Unternehmungen nach Abs. 1 sind für die Beitragszeiträume Februar, März und April 2020 die von den Dienstgeber/inne/n zu entrichtenden Beiträge nach dem Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz (BMSVG), BGBl. I Nr. 100/2002, oder nach den Landarbeitsordnungen, in Vorarlberg nach dem Land- und Forstarbeitsgesetz, verzugszinsenfrei zu stunden. Für nicht von Abs. 1 erfasste Unternehmungen können die von den Dienstgeber/inne/n zu entrichtenden Beiträge im Sinne des ersten Satzes verzugszinsenfrei gestundet werden, wenn glaubhaft gemacht wird, dass diese Beiträge wegen der Coronavirus-Pandemie aus Gründen der Unternehmensliquidität nicht entrichtet werden können. § 27 Abs. 8 BMSVG ist hinsichtlich dieser Beitragszeiträume nicht anzuwenden.
+(6) Die Abs. 1 bis 5 sind auch auf den von § 30a B-KUVG erfassten Personenkreis anzuwenden.
+(7) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz kann bei Fortdauer der Coronavirus-Pandemie die in den Abs. 1 bis 5 genannten Zeiträume durch Verordnung um bis zu drei Kalendermonate (Beitragszeiträume) verlängern.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->

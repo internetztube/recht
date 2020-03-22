@@ -82,10 +82,14 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 § 9a. Die §§ 1 bis 14 und 16 des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896, gelten sinngemäß mit der Maßgabe, dass die darin vorgesehenen Befugnisse der Gerichtspräsidenten bzw. der Dienststellenleitung dem Präsidenten zukommen, und dass die Hausordnung durch Auflage zur öffentlichen Einsicht im Amtsgebäude und Bereitstellung im Internet kundzumachen ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40148115","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40221561","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Vollversammlung**
 § 10. (1) Der Präsident, der Vizepräsident und die sonstigen Mitglieder des Gerichtshofes bilden die Vollversammlung. Zur Beschlussfähigkeit ist die Anwesenheit von wenigstens zwei Dritteln der Mitglieder erforderlich.
+(1a) Der Präsident/Die Präsidentin kann abweichend von § 15 die Beratung und Beschlussfassung der Vollversammlung durch Einholung einer Erklärung der Mitglieder im Umlaufweg ersetzen.
+(1b) Betrifft der Beschluss im Umlaufweg die Geschäftsverteilung, die Geschäftsordnung oder den Tätigkeitsbericht, so hat der Präsident/die Präsidentin als Grundlage einen Beschlussentwurf an die Mitglieder der Vollversammlung zu übermitteln.
+(1c) Betrifft der Beschluss im Umlaufweg Dreiervorschläge für die Ernennung von Mitgliedern, so hat der Präsident/die Präsidentin den Bericht der zur Vorbereitung der Beratung bestellten Berichter/Berichterinnen und der Mitberichter/Mitberichterinnen (§ 10 Abs. 2 erster Satz der Geschäftsordnung des Verwaltungsgerichtshofes, BGBl. II Nr. 1/2014, in der Fassung der Änderung der Geschäftsordnung des Verwaltungsgerichtshofes, BGBl. II Nr. 43/2018) an die Mitglieder der Vollversammlung zu übermitteln.
+(1d) Die Abgabe der Erklärung nach Abs. 1a hat schriftlich oder mit E-Mail an eine vom Präsidenten/von der Präsidentin bestimmte E-Mail-Adresse bis zu einem vom Präsidenten/von der Präsidentin zu bestimmenden Zeitpunkt zu erfolgen, wobei eine Erklärung gültig ist, wenn sie bis zu diesem Zeitpunkt einlangt. Der Beschlussentwurf, der Bericht und die Mitberichte sollen nach Möglichkeit zwei Wochen vor diesem Zeitpunkt an alle Mitglieder des Gerichtshofes übermittelt werden. Diese können schriftliche Berichte und Anträge verfassen und verteilen lassen. Ein Antrag gilt im Umlaufweg als beschlossen, wenn sich mehr als zwei Drittel der Mitglieder an der Beschlussfassung im Umlaufweg beteiligt haben und der Antrag mehr als die Hälfte der Stimmen auf sich vereinigt.
 (2) Der Vollversammlung obliegt, abgesehen von ihrer Tätigkeit als Disziplinargericht (§ 7 Abs. 2), die Beschlussfassung über
 - 1. die Dreiervorschläge für die Ernennung von Mitgliedern (Art. 134 Abs. 4 B-VG);
 - 2. die Geschäftsverteilung (§ 11);
@@ -134,13 +138,14 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (4) Dem Berichter (Mitberichter) darf eine Rechtssache nur im Fall seiner Verhinderung oder dann abgenommen werden, wenn er wegen des Umfangs seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40189076","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 15","id":"NOR40221562","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Beratung und Abstimmung**
 § 15. (1) Die Beratungen und Abstimmungen der Vollversammlung und der Senate sind nicht öffentlich.
 (2) Der Vorsitzende leitet die Beratung und die Abstimmung. Der Berichter gibt seine Stimme zuerst ab, die Mitberichter unmittelbar danach in der Reihenfolge, in der sie Bericht erstattet haben, der Vorsitzende, der sich an der Abstimmung gleich jedem anderen Mitglied zu beteiligen hat, zuletzt. Außerdem stimmen die dem Dienstrang nach älteren Mitglieder vor den jüngeren. Kein Mitglied darf die Abstimmung über die zur Beschlussfassung gestellte Frage verweigern, und zwar auch dann nicht, wenn es bei der Abstimmung über eine Vorfrage in der Minderheit geblieben ist.
 (3) Hat ein Antrag im Senat oder in der Vollversammlung mehr als die Hälfte der Stimmen auf sich vereinigt, so gilt er, soweit das Gesetz nicht anderes vorschreibt, als beschlossen. Hat sich für keine Meinung die erforderliche Mehrheit ergeben, so ist die Umfrage zu wiederholen. Ergibt sich auch hiebei nicht die erforderliche Stimmenanzahl, so ist eine neuerliche Abstimmung vorzunehmen, bei der die Anträge nötigenfalls in mehrere Fragepunkte zu zerlegen sind. In der Vollversammlung gibt bei Stimmengleichheit die Stimme des Vorsitzenden den Ausschlag.
 (4) Der Vorsitzende kann die Beratung und Beschlussfassung in Rechtssachen, in denen ein Strafsenat (§ 11 Abs. 1) oder ein Dreiersenat (§ 12 Abs. 1) entscheidet, durch Einholung der Zustimmung der anderen Mitglieder des Strafsenates bzw. des Dreiersenates im Umlaufweg ersetzen, wenn keines dieser Mitglieder widerspricht. Die Zustimmung kann nur schriftlich erteilt werden.
+(5) Der Vorsitzende kann die Beratung und Beschlussfassung auch in Rechtssachen, in denen der Fünfersenat (§ 11 Abs. 1) entscheidet, durch Einholung der Zustimmung der anderen Mitglieder des Fünfersenates im Umlaufweg ersetzen, wenn keines dieser Mitglieder widerspricht.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40148054","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -664,23 +669,23 @@ Alle Anträge sind schriftlich zu stellen und zu begründen.
 (2) In einem Erkenntnis, mit dem der Verwaltungsgerichtshof in der Sache selbst entscheidet, hat er auch das Gericht oder die Verwaltungsbehörde zu bestimmen, das bzw. die das Erkenntnis zu vollstrecken hat. Das Vollstreckungsverfahren richtet sich nach den für dieses Gericht bzw. diese Verwaltungsbehörde sonst geltenden Vorschriften.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40148146","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 64","id":"NOR40221565","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **2. Unterabschnitt**
 **Besondere Bestimmungen über Feststellungsanträge in Amts- und Organhaftungssachen, in Rechtssachen betreffend die Verpflichtungen des Fernsehveranstalters nach dem Fernseh-Exklusivrechtegesetz und in Rechtssachen in den Angelegenheiten der Nachprüfung im Rahmen der Vergabe von Aufträgen**
 **Parteien**
-§ 64. Parteien im Verfahren nach diesem Unterabschnitt sind das antragstellende Gericht, die Behörde, die den Bescheid bzw. das Verwaltungsgericht, das das Erkenntnis oder den Beschluss erlassen hat, und die Parteien des Rechtsstreites vor dem antragstellenden Gericht (§ 11 des Amtshaftungsgesetzes – AHG, BGBl. Nr. 20/1949; § 9 des Organhaftpflichtgesetzes – OrgHG, BGBl. Nr. 181/1967; § 3 Abs. 9 des Fernseh-Exklusivrechtegesetzes – FERG, BGBl. I Nr. 85/2001; § 341 Abs. 4 des Bundesvergabegesetzes 2006 – BVergG 2006, BGBl. I Nr. 17/2006; § 142 Abs. 4 des Bundesvergabegesetzes Verteidigung und Sicherheit 2012 – BVergGVS 2012, BGBl. I Nr. 10/2012).
+§ 64. Parteien im Verfahren nach diesem Unterabschnitt sind das antragstellende Gericht, die Behörde, die den Bescheid bzw. das Verwaltungsgericht, das das Erkenntnis oder den Beschluss erlassen hat, und die Parteien des Rechtsstreites vor dem antragstellenden Gericht (§ 11 des Amtshaftungsgesetzes – AHG, BGBl. Nr. 20/1949; § 9 des Organhaftpflichtgesetzes – OrgHG, BGBl. Nr. 181/1967; § 3 Abs. 9 des Fernseh-Exklusivrechtegesetzes – FERG, BGBl. I Nr. 85/2001; § 373 Abs. 5 des Bundesvergabegesetzes 2018 – BVergG 2018, BGBl. I Nr. 65/2018; § 142 Abs. 4 des Bundesvergabegesetzes Verteidigung und Sicherheit 2012 – BVergGVS 2012, BGBl. I Nr. 10/2012; § 116 Abs. 5 des Bundesvergabegesetzes Konzessionen 2018 – BVergGKonz 2018, BGBl. I Nr. 65/2018).
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40153303","since":"2014-01-01","amended_by":"BGBl. I Nr. 122/2013"} -->
+<!-- {"label":"§ 65","id":"NOR40221566","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Einleitung des Verfahrens**
-§ 65. (1) Sobald der Beschluss auf Unterbrechung des Verfahrens (§ 11 des Amtshaftungsgesetzes – AHG, BGBl. Nr. 20/1949; § 9 des Organhaftpflichtgesetzes – OrgHG, BGBl. Nr. 181/1967; § 3 Abs. 9 des Fernseh-Exklusivrechtegesetzes – FERG, BGBl. I Nr. 85/2001; § 341 Abs. 4 des Bundesvergabegesetzes 2006 – BVergG 2006, BGBl. I Nr. 17/2006; § 142 Abs. 4 des Bundesvergabegesetzes Verteidigung und Sicherheit 2012 – BVergGVS 2012, BGBl. I Nr. 10/2012) rechtskräftig geworden ist, hat das Gericht beim Verwaltungsgerichtshof den Antrag auf Überprüfung des Bescheides bzw. des Erkenntnisses oder des Beschlusses zu stellen. Den übrigen Parteien steht es frei, binnen zwei Wochen nach Rechtskraft des Unterbrechungsbeschlusses ergänzende Ausführungen zur Frage der Rechtswidrigkeit des Bescheides bzw. des Erkenntnisses oder des Beschlusses zu machen.
+§ 65. (1) Sobald der Beschluss auf Unterbrechung des Verfahrens (§ 11 des Amtshaftungsgesetzes – AHG, BGBl. Nr. 20/1949; § 9 des Organhaftpflichtgesetzes – OrgHG, BGBl. Nr. 181/1967; § 3 Abs. 9 des Fernseh-Exklusivrechtegesetzes – FERG, BGBl. I Nr. 85/2001; § 373 Abs. 5 des Bundesvergabegesetzes 2018 – BVergG 2018, BGBl. I Nr. 65/2018; § 142 Abs. 4 des Bundesvergabegesetzes Verteidigung und Sicherheit 2012 – BVergGVS 2012, BGBl. I Nr. 10/2012; § 116 Abs. 5 des Bundesvergabegesetzes Konzessionen 2018 – BVergGKonz 2018, BGBl. I Nr. 65/2018) rechtskräftig geworden ist, hat das Gericht beim Verwaltungsgerichtshof den Antrag auf Überprüfung des Bescheides bzw. des Erkenntnisses oder des Beschlusses zu stellen. Den übrigen Parteien steht es frei, binnen zwei Wochen nach Rechtskraft des Unterbrechungsbeschlusses ergänzende Ausführungen zur Frage der Rechtswidrigkeit des Bescheides bzw. des Erkenntnisses oder des Beschlusses zu machen.
 (2) Der Antrag (Abs. 1) hat den Bescheid bzw. das Erkenntnis oder den Beschluss und allenfalls die Punkte zu bezeichnen, deren Überprüfung das Gericht verlangt. Dem Antrag sind die Akten des Rechtsstreites anzuschließen.
 (3) Der Verwaltungsgerichtshof hat die Behörde, die den Bescheid bzw. das Verwaltungsgericht, das das Erkenntnis oder den Beschluss erlassen hat, aufzufordern, die Akten des Verwaltungsverfahrens bzw. des Gerichtsverfahrens, soweit sie nicht bereits dem Akt des antragstellenden Gerichtes beiliegen, binnen zwei Wochen vorzulegen. Kommt die Behörde dieser Aufforderung nicht nach, kann der Verwaltungsgerichtshof seinen Beschluss
 - 1. wenn es sich um ein gemäß § 11 AHG eingeleitetes Verfahren handelt, auf Grund der ihm vorliegenden Akten und der Behauptungen des Klägers,
 - 2. wenn es sich um ein gemäß § 9 OrgHG eingeleitetes Verfahren handelt, auf Grund der ihm vorliegenden Akten und der Behauptungen des Beklagten,
-- 3. wenn es sich um ein gemäß § 3 Abs. 9 FERG, § 341 Abs. 4 BVergG 2006 oder § 142 Abs. 4 BVergGVS 2012 eingeleitetes Verfahren handelt, auf Grund der ihm vorliegenden Akten und der Behauptungen der Parteien des Rechtsstreites vor dem antragstellenden Gericht
+- 3. wenn es sich um ein gemäß § 3 Abs. 9 FERG, § 373 Abs. 5 BVergG 2018, § 142 Abs. 4 BVergGVS 2012 oder § 116 Abs. 5 BVergGKonz 2018 eingeleitetes Verfahren handelt, auf Grund der ihm vorliegenden Akten und der Behauptungen der Parteien des Rechtsstreites vor dem antragstellenden Gericht
 fassen.
 
 ## § 66
@@ -776,7 +781,7 @@ fassen.
 § 78. Mit der Vollziehung des § 24a ist, soweit darin nicht anderes bestimmt ist, der Bundesminister für Finanzen betraut, mit der Vollziehung der sonstigen Bestimmungen dieses Bundesgesetzes, soweit in den §§ 49 und 54 bis 56 nicht anderes bestimmt ist, die Bundesregierung.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40217887","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 79","id":"NOR40221567","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Inkrafttreten**
 § 79. (1) § 24 Abs. 1 und Abs. 2 bis 4, § 34 Abs. 2 und 4, § 36 Abs. 2 dritter Satz, § 39 Abs. 2 Z 6, § 43 Abs. 8 sowie die Absatzbezeichnung des Abs. 9, § 48 Abs. 1 Z 1, § 49 Abs. 1, die Änderung in § 55 Abs. 1, § 55 Abs. 4, die Absatzänderung in § 58 und § 58 Abs. 2 und § 72 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 treten mit 1. September 1997 in Kraft. § 33a samt Überschrift in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 1998 in Kraft.
@@ -809,6 +814,7 @@ Soweit durch das Verwaltungsgerichtsbarkeits-Übergangsgesetz – VwGbk-ÜG, BGB
 (17) § 31 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, tritt mit 1. August 2018 in Kraft.
 (18) § 1 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2019, tritt mit Ablauf des Monats der Kundmachung des genannten Bundesgesetzes in Kraft.
 (19) § 24a Z 4 und 6, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
+(20) § 10 Abs. 1a bis 1d und § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft. § 64 und § 65 Abs. 1 erster Satz und Abs. 3 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40148113","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->

@@ -120,13 +120,14 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (2) Im Fall der Verhinderung eines Mitgliedes ist ein Ersatzmitglied zu laden. Dabei ist tunlichst darauf Rücksicht zu nehmen, ob das verhinderte Mitglied auf Vorschlag der Bundesregierung, auf Vorschlag des Nationalrates oder auf Vorschlag des Bundesrates ernannt worden ist. Das Gleiche gilt, falls die Stelle eines Mitgliedes frei geworden ist, bis zu ihrer Besetzung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40166677","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+<!-- {"label":"§ 7","id":"NOR40221570","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 7. (1) Der Verfassungsgerichtshof ist beschlussfähig, wenn der Vorsitzende und wenigstens acht Stimmführer anwesend sind.
 (2) Zur Beschlussfähigkeit genügt die Anwesenheit des Vorsitzenden und von vier Stimmführern:
 - 1. bei der Beratung von Rechtssachen, in denen die Rechtsfrage durch die bisherige Rechtsprechung des Verfassungsgerichtshofes bereits genügend klargestellt ist;
 - 2. bei der Beratung von Anträgen gemäß Abschnitt E des 2. Teiles betreffend die Einsetzung und die Tätigkeit von Untersuchungsausschüssen des Nationalrates und bei Anfechtung von Entscheidungen des Präsidenten des Nationalrates und des Vorsitzenden des Bundesrates betreffend die Klassifizierung von Informationen, die dem Nationalrat bzw. dem Bundesrat zur Verfügung stehen.
 Auf Verlangen jedes Mitgliedes hat die (weitere) Beratung nur in Anwesenheit wenigstens der in Abs. 1 genannten Anzahl von Stimmführern stattzufinden.
+(3) Sofern der Verfassungsgerichtshof im Fall außergewöhnlicher Verhältnisse nicht in angemessener Frist zusammentreten kann, kann der Vorsitzende die Beratung und Beschlussfassung im Umlaufweg oder mit Mitteln der Telekommunikation durchführen. Die Durchführung der Beratung und Beschlussfassung im Umlaufweg oder mit Mitteln der Telekommunikation bedarf der Zustimmung von neun Stimmführern, in den Fällen des Abs. 2 der Zustimmung von vier Stimmführern. Der Vorsitzende hat die Durchführung des Verfahrens der Beratung und Beschlussfassung im Umlaufweg spätestens eine Woche vor ihrem Beginn unter Angabe der zu beratenden Rechtssachen allen Mitgliedern mitzuteilen. Die näheren Bestimmungen sind in der Geschäftsordnung (§ 14) zu treffen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40095746","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
@@ -741,6 +742,11 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 § 59. (1) Das Erkenntnis des Verfassungsgerichtshofes hat auszusprechen, ob der ganze Inhalt der Verordnung oder bestimmte Stellen derselben als gesetzwidrig aufgehoben werden.
 (2) Das Erkenntnis ist auch der Verwaltungsbehörde, die die Verordnung erlassen hat, und der zuständigen obersten Verwaltungsbehörde des Bundes oder des Landes zuzustellen. Lautet es auf Aufhebung, so muss in der gemäß Art. 139 Abs. 5 B-VG zu erlassenden Kundmachung zum Ausdruck gebracht werden, dass die Verordnung oder bestimmte Stellen derselben durch das genau zu bezeichnende Erkenntnis des Verfassungsgerichtshofes aufgehoben worden ist bzw. sind.
 
+## § 60
+<!-- {"label":"§ 60","id":"NOR40221568","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+
+§ 60. Auf Antrag der zuständigen obersten Verwaltungsbehörde des Bundes bzw. des Landes kann der Verfassungsgerichtshof die in einem aufhebenden Erkenntnis bestimmte Frist gemäß Art. 139 Abs. 5 BVG erstrecken, wenn im Fall außergewöhnlicher Verhältnisse aus rechtlichen oder tatsächlichen Gründen nicht rechtzeitig eine neue Verordnung erlassen werden kann. Die nach Art. 139 Abs. 5 BVG im Falle, dass gesetzliche Vorkehrungen erforderlich sind, zulässige Frist darf dadurch nicht überschritten werden. Der Verfassungsgerichtshof entscheidet in nichtöffentlicher Sitzung durch Beschluss.
+
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40147888","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
@@ -802,6 +808,11 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 
 § 64. (1) Das Erkenntnis des Verfassungsgerichtshofes hat auszusprechen, ob der ganze Inhalt des Gesetzes oder bestimmte Stellen desselben als verfassungswidrig aufgehoben werden.
 (2) Das Erkenntnis ist auch dem Bundeskanzler oder dem zuständigen Landeshauptmann zuzustellen. Lautet es auf Aufhebung, so muss in der gemäß Art. 140 Abs. 5 B-VG zu erlassenden Kundmachung zum Ausdruck gebracht werden, dass das Gesetz oder bestimmte Stellen desselben durch das genau zu bezeichnende Erkenntnis des Verfassungsgerichtshofes aufgehoben worden ist bzw. sind.
+
+## § 64a
+<!-- {"label":"§ 64a","id":"NOR40221569","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+
+§ 64a. Auf Antrag der Bundesregierung bzw. der Landesregierung kann der Verfassungsgerichtshof die in einem aufhebenden Erkenntnis bestimmte Frist gemäß Art. 140 Abs. 5 BVG erstrecken, wenn im Fall außergewöhnlicher Verhältnisse ein neues Gesetz aus rechtlichen oder tatsächlichen Gründen nicht rechtzeitig erlassen werden kann. Die nach Art. 140 Abs. 5 BVG zulässige Frist darf dadurch nicht überschritten werden. Der Verfassungsgerichtshof entscheidet in nichtöffentlicher Sitzung durch Beschluss.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40147892","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -1055,7 +1066,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 - 2. zwischen einem Landesvolksanwalt und der Landesregierung oder einem Mitglied der Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Landesvolksanwalts regeln (Art. 148i Abs. 2 B-VG).
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40218007","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 94","id":"NOR40221571","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **3. Teil**
 **Schlussbestimmungen**
@@ -1107,6 +1118,7 @@ Art. 1 Z 1, Z 1e und Z 4a dieses Bundesgesetzes entfallen, § 7 Abs. 2, § 17 Ab
 - 3. § 3a, § 71a Abs. 5 und § 82 Abs. 2, 3a, 3b und 5 letzter Satz mit 1. Jänner 2017.
 (33) § 14a Abs. 6, der Abschnitt M samt Überschrift und die Abschnittsbezeichnung des Abschnitts N in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2018 treten mit 25. Mai 2018 in Kraft.
 (34) § 17a Z 4 und 6, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
+(35) § 7 Abs. 3, § 60 und § 64a in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40139463","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->

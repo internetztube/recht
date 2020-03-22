@@ -2012,10 +2012,10 @@ Ist die schriftliche Belehrung in einer Sprache, die der Beschuldigten versteht,
 (5) Wird der Hausarrest nicht nach Abs. 4 widerrufen, so gilt für den Fall der Rechtskraft des Urteils § 3 Abs. 2 StVG sinngemäß.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR40221361","since":"2020-03-16","amended_by":"BGBl. I Nr. 14/2020"} -->
+<!-- {"label":"§ 174","id":"NOR40221594","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Verhängung der Untersuchungshaft**
-§ 174. (1) Jeder festgenommene Beschuldigte ist vom Gericht unverzüglich nach seiner Einlieferung in die Justizanstalt zu den Voraussetzungen der Untersuchungshaft zu vernehmen. In Fällen einer Pandemie oder wenn es zur Verhütung und Bekämpfung anzeigepflichtiger Krankheiten nach dem Epidemiegesetz 1950, BGBl. Nr. 186/1959, nach Maßgabe einer Verordnung der Bundesministerin für Justiz notwendig erscheint kann gemäß § 153 Abs. 4 vorgegangen werden. Dem Verteidiger und der Staatsanwaltschaft ist die Möglichkeit zur Teilnahme an dieser Vernehmung einzuräumen. Das Gericht kann aber vor seiner Entscheidung sofortige Ermittlungen vornehmen oder durch die Kriminalpolizei vornehmen lassen, wenn deren Ergebnis maßgebenden Einfluss auf die Beurteilung von Tatverdacht oder Haftgrund erwarten lässt. In jedem Fall hat das Gericht längstens binnen 48 Stunden nach der Einlieferung zu entscheiden, ob der Beschuldigte, allenfalls unter Anwendung gelinderer Mittel (§ 173 Abs. 5), freigelassen oder ob die Untersuchungshaft verhängt wird.
+§ 174. (1) Jeder festgenommene Beschuldigte ist vom Gericht unverzüglich nach seiner Einlieferung in die Justizanstalt zu den Voraussetzungen der Untersuchungshaft zu vernehmen. In Fällen einer Pandemie oder wenn es zur Verhütung und Bekämpfung anzeigepflichtiger Krankheiten nach dem Epidemiegesetz 1950, BGBl. Nr. 186/1959, nach Maßgabe einer Verordnung der Bundesministerin für Justiz notwendig erscheint, kann gemäß § 153 Abs. 4 vorgegangen werden. Dem Verteidiger und der Staatsanwaltschaft ist die Möglichkeit zur Teilnahme an dieser Vernehmung einzuräumen. Das Gericht kann aber vor seiner Entscheidung sofortige Ermittlungen vornehmen oder durch die Kriminalpolizei vornehmen lassen, wenn deren Ergebnis maßgebenden Einfluss auf die Beurteilung von Tatverdacht oder Haftgrund erwarten lässt. In jedem Fall hat das Gericht längstens binnen 48 Stunden nach der Einlieferung zu entscheiden, ob der Beschuldigte, allenfalls unter Anwendung gelinderer Mittel (§ 173 Abs. 5), freigelassen oder ob die Untersuchungshaft verhängt wird.
 (2) Der Beschluss nach Abs. 1 ist dem Beschuldigten sofort mündlich zu verkünden. Ein Beschluss auf Freilassung ist der Staatsanwaltschaft binnen 24 Stunden zuzustellen und der Kriminalpolizei zur Kenntnis zu bringen. Wird die Untersuchungshaft verhängt, so ist die Zustellung an den Beschuldigten binnen 24 Stunden zu veranlassen und unverzüglich eine Ausfertigung der Staatsanwaltschaft, dem Verteidiger, der Justizanstalt und einem gegebenenfalls bestellten Bewährungshelfer zu übermitteln. Der Beschuldigte kann auf die Zustellung nicht wirksam verzichten.
 (3) Ein Beschluss, mit dem die Untersuchungshaft verhängt wird, hat zu enthalten:
 - 1. den Namen des Beschuldigten sowie weitere Angaben zur Person,
@@ -2604,10 +2604,10 @@ kann die nach Abs. 4 vorbehaltene Verfolgung wieder aufgenommen werden, es sei d
 (3) Der Beschluss ist samt seinen Entscheidungsgründen sofort, jedenfalls jedoch vor Schluss der Verhandlung mündlich zu verkünden. Den Beteiligten steht ein selbständiges, die weitere Verhandlung hemmendes Rechtsmittel gegen ihn nicht zu (§ 86 Abs. 3).
 
 ## § 239
-<!-- {"label":"§ 239","id":"NOR40221363","since":"2020-03-16","amended_by":"BGBl. I Nr. 14/2020"} -->
+<!-- {"label":"§ 239","id":"NOR40221595","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **3. Beginn der Hauptverhandlung**
-§ 239. Die Hauptverhandlung beginnt mit dem Aufruf der Sache. Der Angeklagte erscheint ungefesselt, jedoch, wenn er in Untersuchungshaft ist, in Begleitung einer Wache. In den in § 174 Abs. 1 geregelten Fällen kann bei Angeklagten, die in Untersuchungshaft angehalten werden gemäß § 153 Abs. 4 vorgegangen werden. Die zur Beweisführung etwa erforderlichen Gegenstände, die dem Angeklagten oder den Zeugen zur Anerkennung vorzulegen sind, müssen vor dem Beginn der Verhandlung in den Gerichtssaal gebracht werden.
+§ 239. Die Hauptverhandlung beginnt mit dem Aufruf der Sache. Der Angeklagte erscheint ungefesselt, jedoch, wenn er in Untersuchungshaft ist, in Begleitung einer Wache. In den in § 174 Abs. 1 geregelten Fällen kann bei Angeklagten, die in Untersuchungshaft angehalten werden, gemäß § 153 Abs. 4 vorgegangen werden. Die zur Beweisführung etwa erforderlichen Gegenstände, die dem Angeklagten oder den Zeugen zur Anerkennung vorzulegen sind, müssen vor dem Beginn der Verhandlung in den Gerichtssaal gebracht werden.
 
 ## § 240
 <!-- {"label":"§ 240","id":"NOR12030546","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -3069,9 +3069,10 @@ ein Gesetz verletzt oder unrichtig angewendet wurde;
 § 285j. Im Fall einer Verständigung des Verfassungsgerichtshofes gemäß §§ 57a Abs. 5 erster Satz oder 62a Abs. 5 erster Satz VfGG hat das Landesgericht nach § 285a vorzugehen und eine Ausfertigung seines Beschlusses oder eines nach § 285b gefassten Beschlusses dem Verfassungsgerichtshof zu übermitteln und im Fall einer verbundenen Berufung die Verständigung des Verfassungsgerichtshofes dem Oberlandesgericht vorzulegen oder mitzuteilen, dass kein Grund für ein Vorgehen nach § 285a vorliegt.
 
 ## § 286
-<!-- {"label":"§ 286","id":"NOR40093281","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 286","id":"NOR40221596","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 286. (1) Vom Termin des Gerichtstags zur öffentlichen Verhandlung sind die Beteiligten des Verfahrens zu verständigen. Der Angeklagte, ist er jedoch bereits durch einen Verteidiger vertreten, nur sein Verteidiger sowie der allenfalls einschreitende Privatbeteiligte oder Privatankläger sind so rechtzeitig zu laden, dass ihnen eine Vorbereitungszeit von acht Tagen verbleibt. In der Ladung sind sie darauf aufmerksam zu machen, dass im Fall ihres Ausbleibens ihre Ausführungen und Beschwerden vorgetragen und der Entscheidung zu Grunde gelegt werden würden.
+(1a) In den in § 174 Abs. 1 geregelten Fällen kann bei Angeklagten, die in Untersuchungshaft angehalten werden, gemäß § 153 Abs. 4 vorgegangen werden.
 (2) Ist der Angeklagte verhaftet, so wird er vom Gerichtstage mit dem Beisatz in Kenntnis gesetzt, daß er nur durch einen Verteidiger erscheinen könne.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 93/2007)
 (4) Hat er noch keinen Verteidiger, so ist ihm von Amts wegen ein Rechtsanwalt als Verteidiger beizugeben (§ 61 Abs. 3). Liegen die Voraussetzungen des § 61 Abs. 2 vor, so ist dem Angeklagten nach dieser Gesetzesstelle ein Rechtsanwalt als Verteidiger beizugeben.
@@ -4264,9 +4265,11 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 - 3. wenn schon vor der öffentlichen Verhandlung über die Berufung feststeht, daß das Urteil aufzuheben und die Verhandlung in erster Instanz zu wiederholen oder nach dem 11. Hauptstück oder § 37 SMG vorzugehen ist, der Berufung stattgeben, das Urteil, soweit es angefochten wird, aufheben und die Sache an das Bezirksgericht, das das Urteil gefällt hat, oder an ein anderes Bezirksgericht seines Sprengels, wenn aber das Urteil wegen örtlicher Unzuständigkeit des Gerichtes aufgehoben wird, an das örtlich zuständige Bezirksgericht zurückweisen.
 
 ## § 471
-<!-- {"label":"§ 471","id":"NOR40189477","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
+<!-- {"label":"§ 471","id":"NOR40221599","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
-§ 471. Für die Anberaumung und Durchführung des Gerichtstags zur öffentlichen Verhandlung sowie für die Entscheidung über die Berufung gelten §§ 233 bis 237, 286 Abs. 1, 287, 288 Abs. 2 Z 3 erster Satz, 289, 290, 293 Abs. 4, 294, 295 sowie 296a sinngemäß, soweit im Folgenden nicht anderes bestimmt wird.
+§ 471. Für die Anberaumung und Durchführung des Gerichtstags zur öffentlichen Verhandlung sowie für die Entscheidung über die Berufung gelten §§ 233 bis 237, 286 Abs. 1 und 1a (Anm. 1), 287, 288 Abs. 2 Z 3 erster Satz, 289, 290, 293 Abs. 4, 294, 295 sowie 296a sinngemäß, soweit im Folgenden nicht anderes bestimmt wird.
+(___________
+Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird das Zitat „§ 286 Abs. 1 und 1a“ durch das Zitat „§ 286 Abs. 1 und 2 zweiter Satz“ ersetzt“.“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## § 473
 <!-- {"label":"§ 473","id":"NOR40093577","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
@@ -4556,7 +4559,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40221364","since":"2020-03-16","amended_by":"BGBl. I Nr. 14/2020"} -->
+<!-- {"label":"§ 514","id":"NOR40221675","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4644,7 +4647,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (10) Die Bestimmungen der § 32 Abs. 1 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 sind in Strafverfahren nicht anzuwenden, in denen vor ihrem Inkrafttreten Anklage eingebracht wurde. Die Bestimmung des § 108a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 ist in jenen Strafverfahren anzuwenden, die nach ihrem Inkrafttreten beginnen (§ 1 Abs. 2).
 
 ## § 516a
-<!-- {"label":"§ 516a","id":"NOR40208404","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
+<!-- {"label":"§ 516a","id":"NOR40221676","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Umsetzung von Richtlinien der Europäischen Union**
 § 516a. (1) §§ 50, 171 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 dienen der Umsetzung der Richtlinie 2012/13/EU über das Recht auf Belehrung und Unterrichtung in Strafverfahren ABl. Nr. L 142 vom 01. 06. 2012 S 1.

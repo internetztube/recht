@@ -1901,10 +1901,10 @@ Außer den sonst in diesem Gesetze bezeichneten Fällen ist das Versteigerungsve
 § 200a. Die Aufschiebung der Exekution wegen einer Zahlungsvereinbarung nach § 45a ist bis zum Beginn der Versteigerung möglich.
 
 ## § 200b
-<!-- {"label":"§ 200b","id":"NOR40041570","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 200b","id":"NOR40221591","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Aufschiebung der Exekution bei einer Naturkatastrophe**
-§ 200b. (1) Die Exekution ist auf Antrag des Verpflichteten ohne Auferlegung einer Sicherheitsleistung aufzuschieben, wenn dieser von einer Naturkatastrophe (Hochwasser, Lawine, Schneedruck, Erdrutsch, Bergsturz, Orkan, Erdbeben oder ähnliche Katastrophe vergleichbarer Tragweite) betroffen worden ist, er dadurch in wirtschaftliche Schwierigkeiten geraten ist, die zur Einleitung der Exekution geführt haben, und diese Exekution seine wirtschaftliche Existenz vernichten würde sowie nicht die Gefahr besteht, dass durch sie der betreibende Gläubiger schwer geschädigt, insbesondere seine Forderung ganz oder teilweise uneinbringlich werden könnte. Vor der Entscheidung über die Aufschiebung ist der betreibende Gläubiger zu vernehmen.
+§ 200b. (1) Die Exekution ist auf Antrag des Verpflichteten ohne Auferlegung einer Sicherheitsleistung aufzuschieben, wenn dieser von einer Naturkatastrophe (Hochwasser, Lawine, Schneedruck, Erdrutsch, Bergsturz, Orkan, Erdbeben Epidemie, Pandemie oder ähnliche Katastrophe vergleichbarer Tragweite) betroffen worden ist, er dadurch in wirtschaftliche Schwierigkeiten geraten ist, die zur Einleitung der Exekution geführt haben, und diese Exekution seine wirtschaftliche Existenz vernichten würde sowie nicht die Gefahr besteht, dass durch sie der betreibende Gläubiger schwer geschädigt, insbesondere seine Forderung ganz oder teilweise uneinbringlich werden könnte. Vor der Entscheidung über die Aufschiebung ist der betreibende Gläubiger zu vernehmen.
 (2) Das Verfahren ist auf Antrag des betreibenden Gläubigers nach Ablauf eines Jahres ab Einlangen des Aufschiebungsantrags oder dann, wenn die Voraussetzungen des Abs. 1 nicht mehr gegeben sind, fortzusetzen.
 (3) Es gibt keinen Kostenersatz zwischen den Parteien.
 
