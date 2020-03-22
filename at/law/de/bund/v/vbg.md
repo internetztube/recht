@@ -720,10 +720,11 @@ so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in 
 (4) Ergeben sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs. 1 bis 3 Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
 
 ## § 27e
-<!-- {"label":"§ 27e","id":"NOR40213832","since":"2019-04-25","amended_by":"BGBl. I Nr. 32/2019"} -->
+<!-- {"label":"§ 27e","id":"NOR40221638","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Verbrauch des Erholungsurlaubes**
 § 27e. (1) Über den Verbrauch des Erholungsurlaubes ist rechtzeitig vor jedem Urlaubsantritt unter Berücksichtigung der dienstlichen Interessen eine Vereinbarung zu treffen, wobei auf die persönlichen Verhältnisse des Vertragsbediensteten angemessen Rücksicht zu nehmen ist. Der Vertragsbedienstete hat Anspruch, soweit nicht zwingende dienstliche Gründe entgegenstehen, die Hälfte des Erholungsurlaubes ungeteilt zu verbrauchen.
+(1a) Abweichend von Abs. 1 kann zur Verfolgung öffentlicher Interessen für den nicht verfallenen Erholungsurlaub aus vorangegangenen Kalenderjahren im Umfang von maximal zwei Wochen der Verbrauch durch kalendermäßige Festsetzung angeordnet werden, sofern die oder der Vertragsbedienstete dienstfähig ist und der Dienstbetrieb für einen mindestens sechs Werktage andauernden Zeitraum erheblich eingeschränkt ist. Für Vertragsbedienstete, denen in einem Kalenderjahr aufgrund von angeordneten Urlaubssperren oder aus anderen gerechtfertigten Gründen der Verbrauch des Erholungsurlaubes nicht möglich war, ist diese dienstgeberseitige Anordnungsmöglichkeit unzulässig.
 (2) In den ersten sechs Monaten des Dienstverhältnisses darf der Verbrauch des Erholungsurlaubes ein Zwölftel des jährlichen Ausmaßes für jeden begonnenen Monat des Dienstverhältnisses nicht übersteigen.
 (3) Abweichend von Abs. 1 kann die oder der Vertragsbedienstete an einem Tag pro Kalenderjahr Erholungsurlaub einseitig in Anspruch nehmen („persönlicher Feiertag“). Die oder der Vertragsbedienstete hat das Datum der Inanspruchnahme spätestens drei Monate im Vorhinein bekannt zu geben.
 (4) Die Personalstelle kann die Vertragsbedienstete oder den Vertragsbediensteten an dem von ihr oder ihm gemäß Abs. 3 bekannt gegebenen „persönlichen Feiertag“ in den Angelegenheiten der Dienstbereiche gemäß § 48f Abs. 2 Z 3 bis 7 und Abs. 4 Z 2 BDG 1979 sowie in Fällen, in denen ein besonderes öffentliches Interesse besteht, zum Dienst heranziehen, wenn dies zur Aufrechterhaltung des Dienstbetriebes zwingend geboten ist. Im Fall einer derartigen Heranziehung ändert sich das der Vertragsbediensteten oder dem Vertragsbediensteten zustehende Urlaubsausmaß nicht. Das Recht auf einseitige Festlegung gemäß Abs. 3 bleibt jedoch konsumiert.
@@ -4200,7 +4201,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40220596","since":"2019-12-31","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 100","id":"NOR40221639","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4545,6 +4546,7 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 7. die den Abschnitt IVa betreffenden Einträge des Inhaltsverzeichnisses, § 5b Abs. 1 und 1a, § 27h samt Überschrift, § 36a Abs. 3, § 36b Abs. 7 bis 11, § 40 Abs. 4, § 43a Abs. 5, § 48h Abs. 9, § 48t Abs. 3, § 48v Abs. 4 und Abschnitt IVa mit dem der Kundmachung folgenden Tag,
 - 8. § 94b Abs. 2 mit dem der Kundmachung folgenden Tag; über bereits eingebrachte Anträge hat die nach dem Inkrafttreten zuständige Personalstelle zu entscheiden;
 - 9. der Entfall der den 6. Unterabschnitt betreffenden Einträge des Inhaltsverzeichnisses und der Entfall des 6. Unterabschnittes in der Fassung des Brexit-Begleitgesetzes 2019 – BreBeG 2019, BGBl. I Nr. 25/2019, mit dem Ablauf des Tages der Kundmachung der 3. Dienstrechts-Novelle 2019, BGBl. I Nr. 112/2019.
+(91) § 27e Abs. 1a in der Fassung BGBl. I Nr. 16/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2020 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
