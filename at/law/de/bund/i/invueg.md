@@ -1,0 +1,80 @@
+---
+title: "Island-Norwegen-Vereinigtes Königreich-Übergabegesetz"
+short: "INVÜG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 20/2020"
+source_id: "20011091"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Island-Norwegen-Vereinigtes Königreich-Übergabegesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40221654","since":"2020-03-22"} -->
+
+**Gegenstand**
+§ 1. Dieses Bundesgesetz regelt das Übergabeverfahren mit Island und Norwegen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40221655","since":"2020-03-22"} -->
+
+**Auslieferung nach Island und Norwegen (Übergabe)**
+§ 2. (1) Auf die Auslieferung (Übergabe) an Island oder Norwegen sind § 1 Abs. 2 sowie der Erste, Zweite und Dritte Abschnitt des II. Hauptstücks des Bundesgesetzes über die Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union (EU-JZG), BGBl. I Nr. 36/2004, nach Maßgabe der folgenden Bestimmungen anzuwenden.
+(2) § 5a EU-JZG ist nicht anzuwenden. Die Auslieferung (Übergabe) österreichischer Staatsbürger richtet sich nach § 12 ARHG.
+(3) § 11 EU-JZG ist nicht anzuwenden; auf Grund eines Haftbefehls ist die Übergabe zur Vollstreckung einer in Abwesenheit verhängten Freiheitsstrafe oder zur Vollziehung einer in Abwesenheit angeordneten vorbeugenden Maßnahme, die mit Freiheitsentziehung verbunden ist, nur zulässig, wenn
+- 1. die gesuchte Person persönlich und unter Androhung der Folgen ihres ungerechtfertigten Fernbleibens vor das Gericht des Ausstellungsstaats vorgeladen worden ist,
+- 2. die gesuchte Person im Einklang mit Art. 6 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, auf andere Weise vom Zeitpunkt und Ort der Verhandlung, die zum Abwesenheitsurteil geführt hat, unterrichtet worden ist, oder
+- 3. die ausstellende Justizbehörde unwiderruflich zusichert, dass einem Antrag der gesuchten Person auf Wiederaufnahme des Verfahrens und persönliche Anwesenheit bei der erneuten Verhandlung und Entscheidung im Ausstellungsstaat ohne Anführung weiterer Gründe stattgegeben werden wird.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40221656","since":"2020-03-22"} -->
+
+**Durchlieferung nach Island und Norwegen**
+§ 3. Die Durchlieferung einer Person durch das Gebiet der Republik Österreich an Island und Norwegen richtet sich nach §§ 32, 34, 35 und 37 EU-JZG.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40221657","since":"2020-03-22"} -->
+
+**Auslieferung aus Island und Norwegen (Übergabe)**
+§ 4. (1) Soll eine Auslieferung (Übergabe) durch Island oder Norwegen erwirkt werden, so sind § 1 Abs. 2 sowie der Erste und Vierte Abschnitt des II. Hauptstücks des EU-JZG nach Maßgabe der folgenden Bestimmungen anzuwenden.
+(2) Der Haftbefehl ist unter Verwendung des Formblatts im Anhang zum Übereinkommen zwischen der Europäischen Union und der Republik Island und dem Königreich Norwegen über das Übergabeverfahren zwischen den Mitgliedstaaten der Europäischen Union und Island und Norwegen, ABl. Nr. L 292 vom 21.10.2006, S. 2, auszufertigen und hat die darin angeführten Angaben zu enthalten.
+(3) Der Haftbefehl ist im Verhältnis zu Island in die isländische oder englische Sprache, im Verhältnis zu Norwegen in die norwegische, schwedische, dänische oder englische Sprache zu übersetzen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40221658","since":"2020-03-22"} -->
+
+**Erwirkung der Durchlieferung durch Island und Norwegen**
+§ 5. Besteht Anlass zur Durchlieferung durch Island oder Norwegen, so ist nach § 36 EU-JZG vorzugehen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40221659","since":"2020-03-22"} -->
+
+**Begriffe und Verweisungen**
+§ 6. (1) Soweit in diesem Bundesgesetz auf Bestimmungen des EU-JZG verwiesen wird, gelten diese mit der Maßgabe, dass der Begriff „Mitgliedstaat“ auch Island und Norwegen und der Begriff „Europäischer Haftbefehl“ auch einen Haftbefehl nach dem Übereinkommen zwischen der Europäischen Union und der Republik Island und dem Königreich Norwegen über das Übergabeverfahren zwischen den Mitgliedstaaten der Europäischen Union und Island und Norwegen erfasst.
+(2) In diesem Bundesgesetz enthaltene Verweisungen auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
+(3) Bestimmungen über die Auslieferung in anderen Bundesgesetzen beziehen sich auch auf die in diesem Bundesgesetz geregelte Auslieferung (Übergabe) an oder durch Island oder Norwegen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40221660","since":"2020-03-22"} -->
+
+**Inkrafttreten und Schlussbestimmungen**
+§ 7. (1) Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Tag in Kraft und ersetzt im Verhältnis zu Island und Norwegen folgende völkerrechtliche Übereinkommen:
+- 1. das Europäische Auslieferungsübereinkommen vom 13. Dezember 1957, BGBl. Nr. 320/1969, das Zweite Zusatzprotokoll zu diesem Übereinkommen vom 17. März 1978, BGBl. Nr. 297/1983, und das Europäische Übereinkommen zur Bekämpfung des Terrorismus vom 27. Jänner 1977, BGBl. Nr. 446/1978, soweit es sich auf die Auslieferung bezieht;
+- 2. Titel III Kapitel 4 des Übereinkommens vom 19. Juni 1990 zur Durchführung des Übereinkommens vom Schengen vom 14. Juni 1985 betreffend den schrittweisen Abbau der Kontrollen an den gemeinsamen Grenzen, BGBl. III Nr. 90/1997; und
+- 3. das Übereinkommen vom 10. März 1995 über das vereinfachte Auslieferungsverfahren zwischen den Mitgliedstaaten der Europäischen Union, BGBl. III Nr. 169/2000, und Artikel 2, 6, 8, 9 und 13 sowie Artikel 1, soweit er für die anderen Artikel relevant ist, des Übereinkommens vom 27. September 1996 über die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union, BGBl. III Nr. 143/2001.
+(2) §§ 1 und 2 sind jedoch auf die Vollstreckung eines Haftbefehls nicht anzuwenden, dem Taten zugrunde liegen, die zumindest teilweise vor dem 7. August 2002 begangen worden sind. Auf solche Haftbefehle sind das Auslieferungs- und Rechtshilfegesetz (ARHG), BGBl. Nr. 529/1979, und zwischenstaatliche Vereinbarungen anzuwenden, die am 31. Oktober 2019 in Geltung standen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40221661","since":"2020-03-22"} -->
+
+**Umsetzung von Unionsrecht**
+§ 8. Dieses Bundesgesetz dient der Umsetzung des Übereinkommens zwischen der Europäischen Union und der Republik Island und dem Königreich Norwegen über das Übergabeverfahren zwischen den Mitgliedstaaten der Europäischen Union und Island und Norwegen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40221662","since":"2020-03-22"} -->
+
+**Vollziehung**
+§ 9. Mit der Vollziehung dieses Bundesgesetzes sind die Bundesministerin für Justiz und der Bundesminister für Inneres – je nach ihrem Wirkungsbereich – betraut.
