@@ -781,23 +781,31 @@ erwirkt werden, so hat das im inländischen Verfahren zuständige Gericht auf An
 (2) Eine Beteiligung österreichischer Justizbehörden an einer in einem anderen Staat gebildeten gemeinsamen Ermittlungsgruppe kann stattfinden, wenn die zugrunde liegenden Straftaten auch nach österreichischem Recht mit gerichtlicher Strafe bedroht sind und die Teilnahme auch der Aufklärung einer unter den Geltungsbereich der österreichischen Strafgesetze fallenden Straftat dient. § 62 Abs. 2 und 3 EU-JZG ist sinngemäß anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40202945","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 77","id":"NOR40221813","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **VIII. HAUPTSTÜCK**
 **Schlußbestimmungen**
-**Inkrafttreten und Übergangsbestimmungen**
+**Inkrafttretens- und Übergangsbestimmungen zur Stammfassung**
 § 77. (1) Dieses Bundesgesetz tritt mit 1. Juli 1980 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes dürfen bereits von dem seiner Kundmachung folgenden Tag an erlassen, aber frühestens mit 1. Juli 1980 in Kraft gesetzt werden.
 (3) Mit Ablauf des 30. Juni 1980 verlieren ihre Wirksamkeit:
 - 1. die §§ 59, 157 und 421 Abs. 3 der Strafprozeßordnung 1975, § 59 Abs. 1 der Strafprozeßordnung 1975 jedoch mit der Maßgabe, daß er auf Auslieferungsverfahren, die beim inländischen Gericht vor dem Inkrafttreten dieses Bundesgesetzes anhängig geworden sind, weiterhin anzuwenden ist;
 - 2. die Verordnung des Justizministeriums vom 2. September 1891 betreffend die Durchlieferung von Verbrechern durch Österreich, JMVBl. Nr. 34/1891.
-(4) § 9a samt Überschrift, § 58a samt Überschrift, § 59a, § 71a samt Überschrift sowie Artikel XXV in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(Anm.: Abs. 4 jetzt § 78 Abs. 1)
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12031621","since":"1980-07-01"} -->
+<!-- {"label":"§ 78","id":"NOR40221814","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
-**Vollziehungsklausel**
-§ 78. (1) Mit der Vollziehung dieses Bundesgesetzes, mit Ausnahme des § 6, ist der Bundesminister für Justiz, hinsichtlich der §§ 2 und 42 bis 49 im Einvernehmen mit dem Bundesminister für Inneres, hinsichtlich des § 6 die Bundesregierung betraut.
+**Inkrafttretens- und Übergangsbestimmungen zu Novellen ab dem Jahr 2018**
+§ 78. (1) § 9a samt Überschrift, § 58a samt Überschrift, § 59a und § 71a treten mit 25. Mai 2018 in Kraft.
+(2) § 9a findet keine Anwendung auf vor dem 6. Mai 2016 abgeschlossene und mit dem Unionsrecht vor diesem Zeitpunkt vereinbare völkerrechtliche Übereinkommen mit Drittstaaten oder internationalen Organisationen, die die Übermittlung personenbezogener Daten zum Gegenstand haben.
+(3) § 9 Abs. 2, § 9a Abs. 1, 2 und 4 Z 3, § 29 Abs. 1, Abs. 3 und 4, § 31 Abs. 1 und 1a, §§ 40 und 55 Abs. 4, § 58a, § 76 Abs. 1 und § 79 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I. Nr. 20/2020 treten mit 1. Juni 2020 in Kraft.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR40221800","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
+
+**Vollziehung**
+§ 80. (1) Mit der Vollziehung dieses Bundesgesetzes, mit Ausnahme des § 6, ist der Bundesminister für Justiz, hinsichtlich der §§ 2 und 42 bis 49 im Einvernehmen mit dem Bundesminister für Inneres, hinsichtlich des § 6 die Bundesregierung betraut.
 (2) Der Bundesminister für Justiz hat die zur Vollziehung dieses Bundesgesetzes erforderlichen Vorschriften, insbesondere über den im Verkehr mit ausländischen Behörden einzuhaltenden Geschäftsweg, über die geschäftsordnungsmäßige Behandlung, über Form und Inhalt von Ersuchen, Mitteilungen und Unterlagen im Auslieferungs- und Rechtshilfeverkehr und in Angelegenheiten der Übernahme der Strafverfolgung, der Überwachung und der Vollstreckung, über den Anschluß von Übersetzungen sowie über die Erledigung von Ersuchen ausländischer Behörden und die Durchführung einer Auslieferung oder Ausfolgung durch Verordnung zu erlassen.
 
 ## Art. 7
@@ -828,11 +836,3 @@ Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen 
 **Übergangsbestimmung**
 **(Anm.: aus BGBl. I Nr. 112/2007, zu den §§ 9, 26 32, 34 37, 39, 40, 48, 49, 51, 54, 55, 56, 58, 59, 60, 63, 66 70 und 73 76, BGBl. Nr. 529/1979)**
 Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
-
-## Art. 25
-<!-- {"label":"Art. 25","id":"NOR40202949","since":"2018-05-18"} -->
-
-**Artikel XXV**
-**Übergangsbestimmung**
-**(Anm.: aus BGBl. I Nr. 32/2018 zu § 9a, BGBl. Nr. 529/1979)**
-§ 9a findet keine Anwendung auf vor dem 6. Mai 2016 abgeschlossene und mit dem Unionsrecht vor diesem Zeitpunkt vereinbare völkerrechtliche Übereinkommen mit Drittstaaten oder internationalen Organisationen, die die Übermittlung personenbezogener Daten zum Gegenstand haben.
