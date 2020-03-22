@@ -5039,13 +5039,13 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (3) Pensionsbeziehern, die Anspruch auf eine Leistung nach § 150 Abs. 1 lit. a sublit. cc bis zum 31. Dezember 2019 gehabt haben oder hätten, gebührt der Bonus nach § 156a in der Höhe, die sich aus § 150 Abs. 1 lit. a sublit. cc ergibt, wenn dies günstiger ist und spätestens im Jahr 2020 beantragt wird.
 
 ## § 376
-<!-- {"label":"§ 376","id":"NOR40218741","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 376","id":"NOR40221238","since":"2020-03-22","amended_by":"BGBl. I Nr. 21/2020"} -->
 
 **Schlussbestimmung zu Art. 22 des Bundesgesetzes BGBl. I Nr. 103/2019**
 § 376. Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 in Kraft:
 - 1. mit 1. Jänner 2020 die §§ 14f Abs. 1 und Abs. 2 in der Fassung der Z 1 und Z 3, 27 Abs. 1a in der Fassung der Z 5, 120 Abs. 7, 149 Abs. 4 lit. s und t sowie 150 Abs. 1 lit. a sublit. aa;
 - 2. mit dem nach § 675 Abs. 3 ASVG durch Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz festgestellten Zeitpunkt, jedoch jedenfalls nicht vor 1. Jänner 2016 die §§ 14f Abs. 1 und Abs. 2 in der Fassung der Z 2 und Z 4 sowie 27 Abs. 1a in der Fassung der Z 6.
-- 3. Der Richtsatz nach § 150 Abs. 1 lit. a sublit. aa in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 ist abweichend von § 150 Abs. 2 in Verbindung mit § 51 für das Kalenderjahr 2020 nicht zu vervielfachen.
+- 3. Der Richtsatz nach § 150 Abs. 1 lit. a sublit. aa in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 ist abweichend von § 150 Abs. 2 für das Kalenderjahr 2020 (rückwirkend) mit dem Faktor 1,036 zu vervielfachen.
 
 ## § 377
 <!-- {"label":"§ 377","id":"NOR40218742","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
