@@ -2185,7 +2185,7 @@ ist, wenn die in Abs. 2 genannten Umstände eingetreten sind, mit Freiheitsstraf
 - 4. nicht unter Z 1 bis 3 fallen, deren Kurs oder Wert jedoch von dem Kurs oder Wert eines dieser Finanzinstrumente abhängt oder sich darauf auswirkt.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40195686","since":"2018-01-03"} -->
+<!-- {"label":"§ 164","id":"NOR40221850","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Gerichtlich strafbare Marktmanipulation**
 § 164. (1) Wer unrechtmäßig um mehr als 1 Million Euro Geschäfte tätigt oder Handelsaufträge erteilt und dadurch
@@ -2195,6 +2195,7 @@ ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer unter Vorspiegelung falscher Tatsachen oder unter Verwendung sonstiger Kunstgriffe oder Formen der Täuschung um mehr als 1 Million Euro Geschäfte tätigt oder Handelsaufträge erteilt, wenn diese geeignet sind, den Preis eines Finanzinstruments, eines damit verbundenen Waren-Spot-Kontrakts oder eines auf Emissionszertifikaten beruhenden Auktionsobjekts zu beeinflussen.
 (3) Finanzinstrumente (Art. 4 Abs. 1 Z 15 der Richtlinie 2014/65/EU) im Sinn dieser Bestimmung sind jene nach § 163 Abs. 8 sowie überdies solche, darunter Derivatekontrakte und derivative Finanzinstrumente für die Übertragung von Kreditrisiken, bei denen das Geschäft oder der Handelsauftrag eine Auswirkung auf den Kurs oder Wert eines Waren-Spot-Kontrakts hat, dessen Kurs oder Wert vom Kurs oder Wert dieser Finanzinstrumente abhängen.
 (4) Waren-Spot-Kontrakte (Art. 3 Abs. 1 Z 15 der Verordnung (EU) Nr. 596/2014) im Sinn dieser Bestimmung sind solche, die keine Energiegroßhandelsprodukte sind und bei denen das Geschäft oder der Handelsauftrag eine Auswirkung auf den Kurs oder den Wert eines Finanzinstruments nach § 163 Abs. 8 hat.
+(5) Wer falsche oder irreführende Informationen übermittelt oder falsche oder irreführende Ausgangsdaten bereitstellt und dadurch die Berechnung eines kritischen Referenzwerts im Sinne von Art. 20 Abs. 1 der Verordnung (EU) 1011/2016 und der nach dieser Bestimmung erlassenen Durchführungsverordnung in der geltenden Fassung manipuliert, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 165
 <!-- {"label":"§ 165","id":"NOR40195687","since":"2018-01-03"} -->
@@ -2509,7 +2510,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 § 193. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40216695","since":"2019-07-23","amended_by":"BGBl. I Nr. 64/2019"} -->
+<!-- {"label":"§ 194","id":"NOR40221851","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Inkrafttreten**
 § 194. (1) Dieses Bundesgesetz tritt am 3. Jänner 2018 in Kraft. § 94 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2017 beginnen.
@@ -2518,6 +2519,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von
 (4) Das Inhaltsverzeichnis, § 20 Abs. 4 Z 3, §§ 177 und 178, §§ 182 bis 188 sowie §§ 190 bis 195 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2019 treten mit 10. Juni 2019 in Kraft.
 (5) §§ 179 bis 181 und § 189 Z 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2019 treten mit 3. September 2020 in Kraft
 (6) § 39 Abs. 5 Z 3, § 40 Abs. 1 Z 8, § 42 Abs. 3 Z 7, § 46, § 82 Abs. 2 Z 3, § 129 Abs. 1 und § 177 Abs. 5 Z 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 treten mit 21. Juli 2017 (Anm.: offensichtliches Redaktionsversehen: gemeint 21.7.2019) in Kraft. § 47 und § 175 Z 1 treten mit Ablauf des 20. Juli 2019 außer Kraft.
+(7) § 164 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2020 tritt mit dem der Kundmachung des bezeichneten Bundesgesetzes folgenden Tag in Kraft.
 
 ## § 195
 <!-- {"label":"§ 195","id":"NOR40216693","since":"2019-06-10","amended_by":"BGBl. I Nr. 64/2019"} -->
