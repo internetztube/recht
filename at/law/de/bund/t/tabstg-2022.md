@@ -731,6 +731,11 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 § 44s. (1) § 4 Abs. 1 Z 1, 3 und 5 und § 4 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019, treten mit 1. April 2020 in Kraft.
 (2) § 4 Abs. 1 Z 1, 3 und 5 und § 4 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2019, sind weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. April 2020 entstanden ist.
 
+## § 44t
+<!-- {"label":"§ 44t","id":"NOR40221533","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+
+§ 44t. § 4 Abs. 1 Z 1, 3 und 5 und § 4 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020, treten mit 1. April 2020 in Kraft.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12053490","since":"1995-01-01"} -->
 
