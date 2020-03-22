@@ -18,6 +18,16 @@ language_status: "official"
 § 1. (1) Zur Verhinderung der Verbreitung von COVID-19 können Versammlungen von Gesellschaftern und Organmitgliedern einer Kapitalgesellschaft, einer Personengesellschaft, einer Genossenschaft, einer Privatstiftung, eines Vereins, eines Versicherungsvereins auf Gegenseitigkeit, eines kleinen Versicherungsvereins oder einer Sparkasse nach Maßgabe der Verordnung gemäß Abs. 2 auch ohne physische Anwesenheit der Teilnehmer durchgeführt und Beschlüsse auch auf andere Weise gefasst werden.
 (2) Die Bundesministerin für Justiz wird ermächtigt, durch Verordnung nähere Regelungen betreffend die Durchführung der in Abs. 1 genannten Versammlungen und Beschlussfassungen zu treffen, die im Rahmen der jeweils eingesetzten Kommunikationswege eine möglichst hohe Qualität der Rechtssicherheit bei der Willensbildung gewährleisten.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40222999","since":"2020-03-22","amended_by":"BGBl. I Nr. 30/2020"} -->
+
+§ 2. (1) Abweichend von § 104 Abs. 1 AktG muss die ordentliche Hauptversammlung einer Aktiengesellschaft innerhalb der ersten zwölf Monate des Geschäftsjahrs der betreffenden Gesellschaft stattfinden.
+(2) Abweichend von § 27a GenG muss die Generalversammlung einer Genossenschaft zur Beschlussfassung über die dort genannten Gegenstände innerhalb der ersten zwölf Monate des Geschäftsjahrs der betreffenden Genossenschaft stattfinden.
+(3) Abweichend von § 35 Abs. 1 Z 1 GmbHG muss in einer Gesellschaft mit beschränkter Haftung die Beschlussfassung über die dort genannten Gegenstände innerhalb der ersten zwölf Monate des Geschäftsjahrs der betreffenden Gesellschaft stattfinden.
+(3a) Abweichend von § 5 Abs. 2 erster Satz VerG kann eine Versammlung, an der mehr als 50 Personen teilnahmeberechtigt sind, bis zum Jahresende 2021 verschoben werden.
+(4) Soweit in Gesellschaftsverträgen (Satzungen, Statuten, Stiftungsurkunden) der in § 1 Abs. 1 genannten Rechtsformen Fristen oder Termine für bestimmte Versammlungen festgelegt sind, können diese auch zu einem späteren Zeitpunkt im Jahr 2020 stattfinden.
+(5) Wenn aufgrund von COVID-19 die Durchführung von Aufsichtsratssitzungen bis zum 30. April 2020 nicht möglich ist, stellt dies keine Verletzung von § 94 Abs. 3 AktG, § 30i Abs. 3 GmbHG oder § 24d Abs. 3 GenG dar.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40221472","since":"2020-03-22"} -->
 
