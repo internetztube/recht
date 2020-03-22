@@ -75,13 +75,13 @@ wenn er zu einer mehr als dreijährigen Freiheitsstrafe verurteilt oder seine Un
 (2) Verurteilungen wegen einer im 10. Abschnitt des Besonderen Teils des StGB bezeichneten strafbaren Handlung zu einer Freiheitsstrafe von mehr als fünf Jahren werden nicht getilgt. Das erkennende Gericht hat auf Antrag des Verurteilten zu prüfen, ob unter Berücksichtigung der gesamten Umstände, insbesondere der Persönlichkeit des Täters und seiner Entwicklung die Tilgbarkeit auszusprechen ist. Ein solcher Antrag ist frühestens fünfzehn Jahre nach dem Beginn der Tilgungsfrist (§ 2) zulässig. Wird der Antrag abgewiesen, so ist eine erneute Antragstellung erst nach Ablauf von fünf Jahren ab Rechtskraft der Entscheidung zulässig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40217840","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 6","id":"NOR40221852","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Beschränkung der Auskunft**
 § 6. (1) Schon vor der Tilgung darf über Verurteilungen aus dem Strafregister bei Vorliegen der in den Abs. 2 und 3 genannten Voraussetzungen lediglich Auskunft erteilt werden
 - 1. den Gerichten, Staatsanwaltschaften, Sicherheitsbehörden und Sicherheitsdienststellen zum Zwecke eines gerichtlichen Straf- oder Unterbringungsverfahrens gegen den Verurteilten oder gegen jemand, der verdächtig ist, an derselben strafbaren Handlung beteiligt zu sein,
 - 1a. den Finanzstrafbehörden zum Zwecke eines verwaltungsbehördlichen Finanzstrafverfahrens gegen den Verurteilten oder gegen jemand, der verdächtig ist, an derselben strafbaren Handlung beteiligt zu sein,
-- 1b. den Gerichten zum Zwecke eines gerichtlichen Verfahrens, das dem Wohl von Personen dient, die unter dem besonderen Schutz der Gesetze stehen, hinsichtlich der Parteien, ihrer gesetzlichen Vertreter, Vorsorgebevollmächtigten und Personen, die zum gesetzlichen Vertreter bestellt werden sollen, sowie jeweils deren engen familiären Umfelds,
+- 1b. den Gerichten zum Zweck eines gerichtlichen Verfahrens, das dem Wohl von schutzberechtigten Personen dient, hinsichtlich der Parteien, ihrer gesetzlichen Vertreter und der Personen, die zum gesetzlichen Vertreter bestellt werden sollen, sowie jeweils deren engen familiären Umfelds,
 - 2. in einem Gnadenverfahren des Verurteilten, das ein gerichtliches Strafverfahren oder eine Verurteilung durch die Strafgerichte betrifft, den damit befaßten Behörden,
 - 2a. den zur Einleitung und Durchführung des Strafvollzuges zuständigen Anstalten zum Zweck der Vorbereitung der Klassifizierung (§§ 134, 161 des Strafvollzugsgesetzes),
 - 3. den Behörden nach § 18 Abs. 2 des Waffengesetzes 1996 zum Zwecke der Vollziehung dieser Bestimmung sowie den Sicherheitsbehörden zum Zwecke der Überprüfung der in den waffenrechtlichen und sprengmittelrechtlichen Vorschriften geforderten Verläßlichkeit,
@@ -120,7 +120,7 @@ Bei Geldstrafen ist die Ersatzfreiheitsstrafe maßgebend, bei Verhängung einer 
 (3) Auf Verurteilungen, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nach den durch § 9 Abs. 2 Z 1 aufgehobenen bundesgesetzlichen Bestimmungen tilgbar sind, sind die dort genannten Bestimmungen weiterhin anzuwenden, falls im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits ein Tilgungsantrag gestellt war oder ein solcher Antrag binnen einem Jahr nach diesem Zeitpunkt gestellt wird und die Verurteilung nach diesem Bundesgesetz noch nicht getilgt ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40217841","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40221853","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Inkrafttreten und Aufhebung von Rechtsvorschriften**
 § 9. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1974 in Kraft.
@@ -135,6 +135,7 @@ Bei Geldstrafen ist die Ersatzfreiheitsstrafe maßgebend, bei Verhängung einer 
 (1i) Der § 6 Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2009 tritt mit 1. Jänner 2010 in Kraft.
 (1j) Die §§ 1 Abs. 5, 6 Abs. 1 Z 8, 7 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2012, treten mit 27. April 2012 in Kraft.
 (1k) § 6 Abs. 1 Z 8 und Z 9 in der Fassung des Gewaltschutzgesetz 2019, BGBl. I Nr. 105/2019, tritt mit 01.01.2020 in Kraft.
+(1l) § 6 Abs. 1 Z 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2020 tritt mit dem der Kundmachung des bezeichneten Bundesgesetzes folgenden Tag in Kraft.
 (2) Mit Ablauf des 31. Dezember 1973 verlieren die folgenden bundesgesetzlichen Bestimmungen ihre Wirksamkeit:
 - 1. nach Maßgabe der Bestimmungen des § 8 das Tilgungsgesetz 1951, BGBl. Nr. 155, sowie alle Bestimmungen über die Tilgung von Verurteilungen durch Richterspruch in anderen Bundesgesetzen,
 - 2. der letzte Satz im § 45 Abs. 6 und § 48 des Jugendgerichtsgesetzes 1961, BGBl. Nr. 278.
