@@ -5463,13 +5463,13 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 § 368. Die §§ 2 Abs. 2, 3 Abs. 2, 20 Abs. 1 und 3, 23 Abs. 5, 30 Abs. 4, 33 Abs. 1, 108 und 182 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 treten mit 1. Juli 2020 in Kraft.
 
 ## § 369
-<!-- {"label":"§ 369","id":"NOR40219070","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 369","id":"NOR40221239","since":"2020-03-22","amended_by":"BGBl. I Nr. 21/2020"} -->
 
 **Schlussbestimmung zu Art. 23 des Bundesgesetzes BGBl. I Nr. 103/2019**
 § 369. Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 in Kraft:
 - 1. mit 1. Jänner 2020 die §§ 24 Abs. 1 in der Fassung der Z1a sowie Abs. 3 und 4, 111 Abs. 8, 140 Abs. 4 lit. s und t sowie 141 Abs. 1 lit. a sublit. aa;
 - 2. mit dem nach § 675 Abs. 3 ASVG durch Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz festgestellten Zeitpunkt, jedoch jedenfalls nicht vor 1. Jänner 2016 der § 24 Abs. 1 in der Fassung der Z 2.
-- 3. Der Richtsatz nach § 141 Abs. 1 lit. a sublit. aa in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 ist abweichend von § 141 Abs. 2 in Verbindung mit § 47 für das Kalenderjahr 2020 nicht zu vervielfachen.
+- 3. Der Richtsatz nach § 141 Abs. 1 lit. a sublit. aa in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 ist abweichend von § 141 Abs. 2 für das Kalenderjahr 2020 (rückwirkend) mit dem Faktor 1,036 zu vervielfachen.
 
 ## § 370
 <!-- {"label":"§ 370","id":"NOR40219071","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
