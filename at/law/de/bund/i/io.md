@@ -700,13 +700,13 @@ Soll gleichzeitig mit der Eröffnung des Insolvenzverfahrens über das Vermögen
 (2) Wird ein Insolvenzverfahren über das Vermögen einer aufgelösten juristischen Person oder eingetragenen Personengesellschaft nicht eröffnet, weil das Vermögen bereits verteilt wurde, so sind dieser Beschluss und der Eintritt der Rechtskraft dieses Beschlusses öffentlich bekanntzumachen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40152096","since":"2013-07-01","amended_by":"BGBl. I Nr. 109/2013"} -->
+<!-- {"label":"§ 69","id":"NOR40221590","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Antrag des Schuldners**
 **§ 69.**
 (1) Auf Antrag des Schuldners ist das Insolvenzverfahren sofort zu eröffnen. Die vom Schuldner an das Gericht erstattete Anzeige von der Zahlungseinstellung gilt als Antrag. Im Beschluss auf Eröffnung des Insolvenzverfahrens ist jedenfalls das Vorliegen der Voraussetzungen für die örtliche Zuständigkeit zu begründen.
 (2) Liegen die Voraussetzungen für die Eröffnung des Insolvenzverfahrens (§§ 66 und 67) vor, so ist diese ohne schuldhaftes Zögern, spätestens aber sechzig Tage nach dem Eintritt der Zahlungsunfähigkeit zu beantragen. Schuldhaft verzögert ist der Antrag nicht, wenn die Eröffnung eines Sanierungsverfahrens mit Eigenverwaltung sorgfältig betrieben worden ist.
-(2a) Bei einer durch eine Naturkatastrophe (Hochwasser, Lawine, Schneedruck, Erdrutsch, Bergsturz, Orkan, Erdbeben oder ähnliche Katastrophe vergleichbarer Tragweite) eingetretenen Zahlungsunfähigkeit verlängert sich die Frist des Abs. 2 auf 120 Tage.
+(2a) Bei einer durch eine Naturkatastrophe (Hochwasser, Lawine, Schneedruck, Erdrutsch, Bergsturz, Orkan, Erdbeben Epidemie, Pandemie oder ähnliche Katastrophe vergleichbarer Tragweite) eingetretenen Zahlungsunfähigkeit verlängert sich die Frist des Abs. 2 auf 120 Tage.
 (3) Die Verpflichtung nach Abs. 2 trifft natürliche Personen, die unbeschränkt haftenden Gesellschafter und Liquidatoren einer eingetragenen Personengesellschaft und die organschaftlichen Vertreter juristischer Personen. Ist eine solche Person nicht voll handlungsfähig, so trifft diese Verpflichtung ihre gesetzlichen Vertreter. Ist ein zur Vertretung Berufener seinerseits eingetragene Personengesellschaft oder juristische Person oder setzt sich die Verbindung in dieser Art fort, so gilt der erste Satz entsprechend.
 (3a) Hat eine inländische oder ausländische Kapitalgesellschaft keine organschaftlichen Vertreter, so trifft die Verpflichtung nach Abs. 2 den Gesellschafter, der mit einem Anteil von mehr als der Hälfte am Stammkapital beteiligt ist. Abs. 3 letzter Satz gilt sinngemäß.
 (4) Geht der Antrag nicht von allen natürlichen Personen aus, deren Antragspflicht sich aus Abs. 3 ergibt, so sind die übrigen über den Antrag zu vernehmen. Ist ein Einverständnis über den Antrag nicht zu erzielen oder die rechtzeitige Vernehmung nicht möglich, so ist das Insolvenzverfahren nur dann zu eröffnen, wenn die Zahlungsunfähigkeit glaubhaft gemacht wird. Gleiches gilt, wenn die Eröffnung des Insolvenzverfahrens über eine Verlassenschaft nicht von allen Erben beantragt wird.
