@@ -92,7 +92,7 @@ unter Einhaltung der DSGVO und des DSG zu übermitteln.
 (7) Der orthoptische Dienst umfaßt die eigenverantwortliche Ausführung von vorbeugenden Maßnahmen sowie die Untersuchung, Befunderhebung und Behandlung von Sehstörungen, Schielen, Schwachsichtigkeit und Bewegungsstörungen der Augen nach ärztlicher Anordnung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40204900","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40221522","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Berufsberechtigung**
 § 3. (1) Zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes ist berechtigt, wer
@@ -120,14 +120,18 @@ unter Einhaltung der DSGVO und des DSG zu übermitteln.
 - 3. eine Abschrift der Entscheidung über die Akkreditierung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung in den gehobenen medizinisch-technischen Diensten dem (der) Bundesminister (Bundesministerin) für Gesundheit zu übermitteln und
 - 4. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen in den gehobenen medizinisch-technischen Diensten im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres dem (der) Bundesminister (Bundesministerin) für Gesundheit zu erstatten.
 Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssicherung und Akkreditierung Austria im Rahmen der kontinuierlichen begleitenden Aufsicht über akkreditierte Fachhochschul-Bachelorstudiengänge mit der Evaluierung der Einhaltung der in der Verordnung gemäß Abs. 5 festgelegten Anforderungen zu beauftragen (§ 3 Abs. 3 Z 5 und 8 Hochschul-Qualitätssicherungsgesetz-HS-QSG, BGBl. I Nr. 74/2011). Bei der Evaluierung sind zwei vom (von der) Bundesminister (Bundesministerin) für Gesundheit nominierte Sachverständige beizuziehen.
+(7) Für die Dauer einer Pandemie dürfen für Tätigkeiten eines gehobenen medizinisch-technischen Dienstes auch Personen, die nicht in das Gesundheitsberuferegister eingetragen sind, herangezogen werden, wenn diese
+- 1. einen im Inland erworbenen Qualifikationsnachweis gemäß Abs. 1 Z 3, Abs. 3 Z 1 oder Abs. 4 erbringen oder
+- 2. ihr im Ausland erworbener Qualifikationsnachweis gemäß Abs. 3 Z 2, 2a oder 3 anerkannt bzw. nostrifiziert wurde, auch wenn allfällig vorgeschriebene Ausgleichsmaßnahmen oder Ergänzungsausbildungen noch nicht absolviert worden sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40141369","since":"2013-01-01","amended_by":"BGBl. I Nr. 89/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40221523","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 § 4. (1) Eine Tätigkeit in den gehobenen medizinisch-technischen Diensten darf für den Bereich der Humanmedizin berufsmäßig nur von Personen ausgeübt werden, die nach den Bestimmungen dieses Gesetzes hiezu berechtigt sind. Die Gewerbeordnung 1994, BGBl. Nr. 194, findet auf die berufsmäßige Ausübung der gehobenen medizinischtechnischen Dienste keine Anwendung.
 (2) Personen, die zur Ausübung des medizinisch-technischen Laboratoriumsdienstes oder des radiologisch-technischen Dienstes berechtigt sind, sind befugt, nach ärztlicher Anordnung Blut aus der Vene abzunehmen, wenn sie der (die) verantwortliche Arzt (Ärztin) hiezu ermächtigt hat.
 (3) Personen, die zur Ausübung des medizinisch-technischen Laboratoriumsdienstes berechtigt sind, sind befugt, nach Maßgabe der ärztlichen Anordnung die angeordneten Tätigkeiten an Angehörige der Laborassistenz oder in Ausbildung zur Laborassistenz stehende Personen gemäß Medizinische Assistenzberufe-Gesetz weiterdelegieren und die Aufsicht über deren Durchführung wahrnehmen.
 (4) Personen, die zur Ausübung des radiologisch-technischen Dienstes berechtigt sind, sind befugt, nach Maßgabe der ärztlichen Anordnung die angeordneten Tätigkeiten an Angehörige der Röntgenassistenz oder in Ausbildung zur Röntgenassistenz stehende Personen gemäß Medizinische Assistenzberufe-Gesetz weiterdelegieren und die Aufsicht über deren Durchführung wahrnehmen.
+(5) Für die Dauer einer Pandemie dürfen Personen, die zur Ausübung des medizinisch-technischen Laboratoriumsdienstes berechtigt sind, die im Zusammenhang mit der Pandemie anfallenden Laboratoriumsmethoden auch ohne ärztliche Anordnung durchführen. Weiters dürfen für die Dauer einer Pandemie Personen, die ein naturwissenschaftliches oder ein veterinärmedizinisches Studium erfolgreich abgeschlossen haben, für diese Tätigkeiten herangezogen werden.
 
 ## § 6b
 <!-- {"label":"§ 6b","id":"NOR40192698","since":"2018-07-01"} -->
