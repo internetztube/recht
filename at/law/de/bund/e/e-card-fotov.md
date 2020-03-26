@@ -40,13 +40,13 @@ Die Befreiung nach diesem Absatz gilt für die Dauer des jeweiligen Zustandes ei
 (3) Von der verpflichtenden Beibringung eines Lichtbildes sind Personen ausgenommen, die bis 31. Dezember 2031 im Jahr der Ausgabe einer ecard das 70. Lebensjahr vollenden oder bereits vollendet haben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40216941","since":"2019-08-02"} -->
+<!-- {"label":"§ 3","id":"NOR40221652","since":"2020-03-26","amended_by":"BGBl. II Nr. 116/2020"} -->
 
 **Verwendung des Lichtbildes**
 § 3. (1) Für die Herstellung einer ecard wird aus dem, entsprechend der festgelegten Reihenfolge, nach § 31a Abs. 8 Z 1 bis 4 ASVG heranzuziehenden Register das jüngste zur Verfügung stehende Lichtbild (§§ 1 und 2) verwendet. Die Verfügbarkeit eines neueren Lichtbildes während der Gültigkeit der ecard stellt keinen Grund für einen Kartentausch dar.
 (2) Der Hauptverband bzw. Dachverband hat im Rahmen seiner Zuständigkeit zur Errichtung und zum Betrieb des elektronischen Verwaltungssystems ELSY (§§ 31a ff. ASVG) Vorsorge dafür zu treffen, dass
 - 1. bei ecards, die kein Lichtbild aufweisen, die Anspruchsberechtigung durch zusätzliche Abläufe überprüft wird,
-- 2. Übergangsfristen (Toleranzfristen) von höchstens drei Monaten bestehen, um das Nachbringen von Lichtbildern oder die entsprechenden Antragstellungen bei den zuständigen Behörden zu ermöglichen,
+- 2. Übergangsfristen (Toleranzfristen) von höchstens fünf Monaten bestehen, um das Nachbringen von Lichtbildern oder die entsprechenden Antragstellungen bei den zuständigen Behörden zu ermöglichen,
 - 3. Gesundheitsdiensteanbieter/innen, die einen Vertrag mit einem oder mehreren Sozialversicherungsträgern über die Erbringung von Leistungen abgeschlossen haben, ihre Patienten/Patientinnen über das Auslaufen von Fristen nach Z 2 informieren können.
 
 ## § 4
@@ -108,7 +108,7 @@ Der Hauptverband bzw. Dachverband ist des Weiteren ermächtigt, den Sozialversic
 (4) Die sich aus der Heranziehung des Führerscheinregisters nach § 31a Abs. 8 Z 3 ASVG ergebenden laufenden Aufwendungen sind vom Bundesministerium für Verkehr, Innovation und Technologie zu tragen. Diese Kosten sind im Jahr 2019 mit 75 000 Euro, in den Jahren 2020 bis 2023 mit 138 000 Euro und ab dem Jahr 2024 mit 126 000 Euro begrenzt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40216947","since":"2019-08-02"} -->
+<!-- {"label":"§ 9","id":"NOR40221653","since":"2020-03-26","amended_by":"BGBl. II Nr. 116/2020"} -->
 
 **Schlussbestimmungen und Inkrafttreten**
 § 9. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft, wobei die erstmalige Beistellung von Lichtbildern bereits vor dem 1. Jänner 2020 erfolgen darf. Die Ermittlung und Verarbeitung von Daten nach § 7 Abs. 2 darf zu Zwecken der Produktionsplanung und den in § 5 genannten Zwecken bereits ab Kundmachung dieser Verordnung erfolgen.
@@ -117,3 +117,4 @@ Der Hauptverband bzw. Dachverband ist des Weiteren ermächtigt, den Sozialversic
 - 1. für die Karteninhaber/innen kein Ausnahmetatbestand zur Beibringung eines Lichtbildes gemeldet ist und
 - 2. innerhalb der letzten zwölf Monate kein Leistungsanspruch in der gesetzlichen Krankenversicherung bestanden hat.
 Eine Information nach § 5 ist in diesen Fällen nicht notwendig.
+(4) § 3 Abs. 2 Z 2 in der Fassung der Verordnung BGBl. II Nr. 116/2020 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
