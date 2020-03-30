@@ -246,7 +246,7 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 /Dokumente/Bundesnormen/NOR12159187/image001.png
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40170302","since":"2015-07-01","amended_by":"BGBl. II Nr. 101/2015"} -->
+<!-- {"label":"Anl. 3","id":"NOR40221231","since":"2020-03-30","amended_by":"BGBl. II Nr. 77/2020"} -->
 
 **Anlage 3 (§ 12 Abs. 1)**
 **Antrag auf Zulassung/Bewilligung**
@@ -299,7 +299,7 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 (Anm.: Anlage 5 als PDF dokumentiert)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40170305","since":"2015-05-08","amended_by":"BGBl. II Nr. 101/2015"} -->
+<!-- {"label":"Anl. 6","id":"NOR40221234","since":"2020-03-30","amended_by":"BGBl. II Nr. 77/2020"} -->
 
 **Anlage 6 (§ 13)**
 **Zulassungsbescheinigung**
@@ -314,10 +314,8 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 /Dokumente/Bundesnormen/NOR40122656/hauptdokument.img2is.png
 
 ## Anl. 7a
-<!-- {"label":"Anl. 7a","id":"NOR40122658","since":"2010-12-01","amended_by":"BGBl. II Nr. 350/2010"} -->
+<!-- {"label":"Anl. 7a","id":"NOR40221235","since":"2020-03-30","amended_by":"BGBl. II Nr. 77/2020"} -->
 
 **Anlage 7a (§ 13 Abs. 1a)**
-Seite 1
-/Dokumente/Bundesnormen/NOR40122658/image001.png
-**Seite 2**
-/Dokumente/Bundesnormen/NOR40122658/image002.png
+**Felddefinitionen für die Zulassungsbescheinigung Teil I im Chipkartenformat**
+(Anm.: Anlage 7a als PDF dokumentiert)
