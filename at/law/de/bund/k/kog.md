@@ -687,7 +687,7 @@ entfallen.
 (22) § 30, § 31, § 42 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2019 treten mit 1. Juni 2019 in Kraft. Abweichend von § 30 Abs. 1 sind der RTR-GmbH für das Jahr 2019 zusätzlich zu der bereits per 30. Jänner 2019 erfolgten Überweisung weitere 9 Millionen Euro per 15. Juli sowie per 30. Dezember 3,5 Millionen Euro zu überweisen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40214452","since":"2019-06-01","amended_by":"BGBl. I Nr. 47/2019"} -->
+<!-- {"label":"§ 45","id":"NOR40229958","since":"2020-04-01","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 **Übergangsbestimmung**
 § 45. (1) Für den Zeitraum vom 20. August 2003 bis zum 31. Dezember 2004 sind der durch die Erfüllung von in § 5a Abs. 1 Z 1 und 2 und in § 5a Abs. 6 in Verbindung mit § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 genannten Aufgaben entstandene Aufwand der RTR-GmbH für den Fachbereich Rundfunk sowie der in diesem Zeitraum durch die Erfüllung von in § 2 Abs. 1 Z 1, 2 und Z 4 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 genannten Aufgaben entstandene Aufwand der KommAustria (§ 10a Abs. 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005) einerseits durch Finanzierungsbeiträge von in Österreich niedergelassenen Rundfunkveranstaltern (Beitragspflichtige) und andererseits durch Mittel aus dem Bundeshaushalt im Verhältnis 75:25 mit der Maßgabe zu bestreiten, dass Unternehmen, deren Umsatz im Jahr 2004 den Betrag von 45000 Euro unterschritten hat, nicht zur Leistung des Finanzierungsbeitrages heranzuziehen und ihre Umsätze im Jahr 2004 nicht bei der Berechnung des branchenspezifischen Gesamtumsatzes zu berücksichtigen sind.
@@ -704,6 +704,8 @@ entfallen.
 (12) § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2015 ist nur auf jene Verfahren anzuwenden, die nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 86/2015 bei der KommAustria anhängig werden.
 (13) Abweichend von § 34 Abs. 1 ist der RTR-GmbH im Kalenderjahr 2016 per 30. Jänner ein zusätzlicher Betrag in der Höhe von 1 288 780 Euro aus Mitteln aus dem Bundeshaushalt zu überweisen.
 (14) Für den Tätigkeitsbericht gemäß § 19 über das Jahr 2021 hat die RTR-GmbH in dem dem Fonds zur Förderung des privaten Rundfunks gewidmeten Kapitel das Ergebnis der von ihr veranlassten Evaluierung über die Maßnahmen zur Förderung der Medienkompetenz im Bereich des Fernsehens darzustellen und die Evaluierung der Öffentlichkeit zur Verfügung zu stellen.
+(Anm.: Abs. 15 und 16 treten mit 5.4.2020 in Kraft)
+(17) Das in § 27 Abs. 4 normierte Verbot, Förderungen zu kumulieren, findet im Zusammenhang mit aus Anlass und zur Abmilderung der Auswirkungen der COVID-19 Krise für das Jahr 2020 und das Jahr 2021 gewährten anderen Förderungen keine Anwendung.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40119412","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
