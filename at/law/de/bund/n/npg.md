@@ -89,9 +89,9 @@ jeweils mit abgaben- und tarifrechtlicher Beurteilung und allfälligen zur Durch
 (3) Anstelle der in Abs. 2 Z 2 genannten Aufgabe kann dem Prüfungswerber auch die Aufgabe gestellt werden, an Hand eines Gerichtsakts aus dem österreichischen Firmenbuchrecht eine Rechtsmittelschrift auszuarbeiten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12034197","since":"1988-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40221886","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
-§ 14. Der Prüfungswerber hat in den schriftlichen Arbeiten anzuführen, welche Hilfsmittel (§ 16 zweiter Satz) er bei deren Ausarbeitung benützt hat.
+§ 14. Der Prüfungswerber hat in den schriftlichen Arbeiten sämtliche von ihm bei der Ausarbeitung benützte Hilfsmittel (§ 16 Abs. 1 zweiter Satz) anzuführen und zu bestätigen, dass er ausschließlich diese verwendet hat.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12034198","since":"1988-01-01"} -->
@@ -99,9 +99,10 @@ jeweils mit abgaben- und tarifrechtlicher Beurteilung und allfälligen zur Durch
 § 15. Die schriftlichen Aufgaben sind derart auszuwählen, daß sie bei durchschnittlicher Fähigkeit jeweils innerhalb von acht Stunden gelöst werden können.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12034199","since":"1988-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40221887","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
-§ 16. Die schriftlichen Prüfungen können mehrere Prüfungswerber gleichzeitig ablegen; sie sind jedoch durch eine Aufsichtsperson so zu überwachen, daß jede Besprechung untereinander und mit außenstehenden Personen verhindert wird. Für jede Ausarbeitung sind die erforderlichen Hilfsmittel (Gesetzesausgaben, Entscheidungssammlungen, Literatur, jedoch keine Formbücher und Mustersammlungen) zur Verfügung zu stellen. Dem Prüfungswerber ist für die Reinschrift eine Schreibkraft beizustellen.
+§ 16. (1) Die schriftlichen Prüfungen können mehrere Prüfungswerber gleichzeitig ablegen; sie sind jedoch durch eine Aufsichtsperson so zu überwachen, daß jede Besprechung untereinander und mit außenstehenden Personen verhindert wird. Für jede Ausarbeitung sind die erforderlichen Hilfsmittel (Gesetzesausgaben, Entscheidungssammlungen, Literatur, jedoch keine Formbücher und Mustersammlungen) zur Verfügung zu stellen. Dem Prüfungswerber ist für die Reinschrift eine Schreibkraft beizustellen.
+(2) Verwendet ein Prüfungswerber unerlaubte Hilfsmittel, bedient er sich bei der Ablegung der Prüfung unzulässigerweise einer anderen Person oder liegt aus sonstigen Gründen eine vorgetäuschte Leistung vor, so ist die Prüfung nicht zu beurteilen oder deren bereits erfolgte Beurteilung im Nachhinein für ungültig zu erklären. Die nicht beurteilte oder in ihrer Beurteilung für ungültig erklärte Prüfung ist auf die Gesamtzahl der Prüfungsantritte (§ 25 Abs. 2) anzurechnen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12034200","since":"1988-01-01"} -->
