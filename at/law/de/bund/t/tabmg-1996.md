@@ -493,7 +493,7 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ erse
 (5) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten Abweichungen von den Absätzen 1 bis 4 zulassen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40211332","since":"2019-04-01","amended_by":"BGBl. I Nr. 5/2019"} -->
+<!-- {"label":"§ 38","id":"NOR40218569","since":"2020-04-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Handelsspanne**
 § 38. (1) Den Tabaktrafikanten steht eine Handelsspanne zu, deren Höhe sich nach Abs. 2 bis 5 bestimmt.
@@ -516,7 +516,17 @@ des Nettopreises.
 des Nettopreises.
 (5) Die Handelsspanne bei Zigaretten darf nicht niedriger sein als 95% jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 4 des Tabaksteuergesetzes 1995 ergibt. Die Handelsspanne bei Feinschnitt darf nicht niedriger sein als 95% jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 5 des Tabaksteuergesetzes 1995 ergibt. Die Handelsspanne bei Tabak zum Erhitzen darf nicht niedriger sein als 95 % jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 6 des Tabaksteuergesetzes 1995 ergibt.
 (6) Folgt aus der erstmaligen Ermittlung oder einer Änderung des gewichteten Durchschnittspreises nach § 4 Abs. 7 des Tabaksteuergesetzes 1995 eine Änderung der Mindesthandelsspanne, so gilt die neue Mindesthandelsspanne jeweils ab dem 1. April des laufenden Kalenderjahres.
-(7) Abweichend von Abs. 5 darf für Zigaretten die Handelsspanne je Stück ab dem 1. August 2017 nicht niedriger sein als 0,026 € für Inhaber von Tabakfachgeschäften und 0,014 € für Inhaber von Tabakverkaufsstellen. Für Feinschnitt darf die Handelsspanne je Gramm ab dem 1. August 2017 nicht niedriger sein als 0,01998 € für Inhaber von Tabakfachgeschäften und 0,012 € für Inhaber von Tabakverkaufsstellen.
+(7) Abweichend von Abs. 5 darf
+- 1. für Zigaretten die Handelsspanne je Stück
+  - a) ab dem 1. August 2017 nicht niedriger sein als 0,026 € für Inhaber von Tabakfachgeschäften und 0,014 € für Inhaber von Tabakverkaufsstellen;
+  - b) ab dem 1. April 2020 nicht niedriger sein als 0,0291 € für Inhaber von Tabakfachgeschäften und 0,0158 € für Inhaber von Tabakverkaufsstellen;
+  - c) ab dem 1. April 2021 nicht niedriger sein als 0,0303 € für Inhaber von Tabakfachgeschäften und 0,0164 € für Inhaber von Tabakverkaufsstellen;
+  - d) ab dem 1. April 2022 nicht niedriger sein als 0,0315 € für Inhaber von Tabakfachgeschäften und 0,0171 € für Inhaber von Tabakverkaufsstellen;
+- 2. für Feinschnitt die Handelsspanne je Gramm
+  - a) ab dem 1. August 2017 nicht niedriger sein als 0,01998 € für Inhaber von Tabakfachgeschäften und 0,012 € für Inhaber von Tabakverkaufsstellen;
+  - b) ab dem 1. April 2020 nicht niedriger sein als 0,02183 € für Inhaber von Tabakfachgeschäften und 0,01311 € für Inhaber von Tabakverkaufsstellen;
+  - c) ab dem 1. April 2021 nicht niedriger sein als 0,02249 € für Inhaber von Tabakfachgeschäften und 0,01351 € für Inhaber von Tabakverkaufsstellen;
+  - d) ab dem 1. April 2022 nicht niedriger sein als 0,02316 € für Inhaber von Tabakfachgeschäften und 0,01391 € für Inhaber von Tabakverkaufsstellen.
 
 ## § 38a
 <!-- {"label":"§ 38a","id":"NOR40166815","since":"2015-01-01"} -->
