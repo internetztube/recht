@@ -24,11 +24,9 @@ language_status: "official"
 (2) Voraussetzung für die Ablegung der Rechtsanwaltsprüfung ist überdies die Teilnahme an den für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40190435","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40221890","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
-§ 3. Die Rechtsanwaltsprüfung ist vor einem Senat der Rechtsanwaltsprüfungskommission abzulegen. Die Rechtsanwaltsprüfungskommissionen bestehen bei den Oberlandesgerichten für den jeweiligen Oberlandesgerichtssprengel. Ihr gehören an der Präsident des Oberlandesgerichts als Präses, der Vizepräsident des Oberlandesgerichts als sein Stellvertreter und als weitere Mitglieder (Prüfungskommissäre) die erforderliche, durch den Präses im Einvernehmen mit den beteiligten Rechtsanwaltskammern zu bestimmende Anzahl von zum Richteramt befähigten (§ 26 RStDG) und dem Aktivstand angehörenden Personen (Anm. 1) und die gleiche Anzahl von Rechtsanwälten.
-__________________
-(Anm. 1: Art. 6 Z 1 der Novelle BGBl. I Nr. 10/2017 lautet: „In § 3 zweiter Satz wird das Wort „Richter“ durch die Wendung „zum Richteramt befähigten (§ 26 RStDG) und dem Aktivstand angehörenden Personen“ ersetzt.“. Richtig wäre: „In § 3 dritter Satz wird das Wort „Richtern“ durch die Wendung „zum Richteramt befähigten (§ 26 RStDG) und dem Aktivstand angehörenden Personen“ ersetzt.“. Vgl. Textgegenüberstellung der Parlamentarischen Materialien S. 56.)
+§ 3. Die Rechtsanwaltsprüfung ist vor einem Senat der Rechtsanwaltsprüfungskommission abzulegen. Die Rechtsanwaltsprüfungskommissionen bestehen bei den Oberlandesgerichten für den jeweiligen Oberlandesgerichtssprengel. Ihr gehören der Präsident des Oberlandesgerichts als Präses, der Vizepräsident des Oberlandesgerichts als sein Stellvertreter und als weitere Mitglieder (Prüfungskommissäre) die erforderliche, durch den Präses im Einvernehmen mit den beteiligten Rechtsanwaltskammern zu bestimmende Anzahl von zum Richteramt befähigten (§ 26 RStDG) und dem Aktivstand angehörenden Personen sowie die gleiche Anzahl von Rechtsanwälten an.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40190335","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
@@ -79,17 +77,17 @@ __________________
 (3) Bei den mündlichen Prüfungen sind die Mitglieder des Prüfungssenats berechtigt, Fragen auch aus den von ihnen nicht übernommenen Prüfungsgegenständen zu stellen, sofern sie mit ihrem Prüfungsgegenstand in Zusammenhang stehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40190337","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40221891","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
 § 13. Bei der schriftlichen Prüfung hat der Prüfungswerber auszuarbeiten:
 - 1. im Zivilrecht auf Grund einer schriftlichen Information Klage, Klagebeantwortung und Entscheidung oder Antrag, allfällige Gegenäußerung und Entscheidung im außerstreitigen Verfahren oder an Hand von Gerichtsakten eine Rechtsmittelschrift gegen eine Entscheidung erster Instanz,
-- 2. Im Verwaltungsrecht (einschließlich des Abgabenrechts) eine Rechtsmittelschrift aufgrund eines Bescheides, eine Revision gegen eine Entscheidung eines Verwaltungsgerichts, eine Beschwerde nach Art. 144 B-VG oder einen Parteiantrag nach Art. 139 Abs. 1 Z 4, Art. 139a, Art. 140 Abs. 1 Z 1 lit. d und Art. 140a B-VG.
+- 2. Im Verwaltungsrecht (einschließlich des Abgabenrechts) eine Rechtsmittelschrift aufgrund eines Bescheides, eine Revision gegen eine Entscheidung eines Verwaltungsgerichts, eine Beschwerde nach Art. 144 B-VG oder einen Antrag nach Art. 139 Abs. 1 Z 3 oder 4, Art. 139a, Art. 140 Abs. 1 Z 1 lit. c oder d und Art. 140a B-VG.
 - 3. im Strafrecht an Hand von Gerichtsakten eine Rechtsmittelschrift gegen eine Entscheidung erster Instanz.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12033867","since":"1986-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR40221892","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
-§ 14. Der Prüfungswerber hat in den schriftlichen Arbeiten anzuführen, welche Hilfsmittel (§ 16 zweiter Satz) er bei deren Ausarbeitung benützt hat.
+§ 14. Der Prüfungswerber hat in den schriftlichen Arbeiten sämtliche von ihm bei der Ausarbeitung benützte Hilfsmittel (§ 16 Abs. 1 zweiter Satz) anzuführen und zu bestätigen, dass er ausschließlich diese verwendet hat.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12036534","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
@@ -97,9 +95,10 @@ __________________
 § 15. Die schriftlichen Aufgaben sind derart auszuwählen, daß sie bei durchschnittlicher Fähigkeit jeweils innerhalb von acht Stunden gelöst werden können. Bezüglich der Aufgabe gemäß § 13 Z 2 ist dem Prüfungswerber zugleich mit der Verständigung über den Zeitpunkt (§ 9) das besondere Rechtsgebiet, dem die Aufgabe entnommen ist, bekanntzugeben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12033869","since":"1986-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR40221893","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
-§ 16. Die schriftlichen Prüfungen können mehrere Prüfungswerber gleichzeitig ablegen; sie sind jedoch durch eine Aufsichtsperson so zu überwachen, daß jede Besprechung untereinander und mit außenstehenden Personen verhindert wird. Für jede Ausarbeitung sind die erforderlichen Hilfsmittel (Gesetzesausgaben, Entscheidungssammlungen, Literatur) zur Verfügung zu stellen. Dem Prüfungswerber ist für die Reinschrift eine Schreibkraft beizustellen.
+§ 16. (1) Die schriftlichen Prüfungen können mehrere Prüfungswerber gleichzeitig ablegen; sie sind jedoch durch eine Aufsichtsperson so zu überwachen, daß jede Besprechung untereinander und mit außenstehenden Personen verhindert wird. Für jede Ausarbeitung sind die erforderlichen Hilfsmittel (Gesetzesausgaben, Entscheidungssammlungen, Literatur) zur Verfügung zu stellen. Dem Prüfungswerber ist für die Reinschrift eine Schreibkraft beizustellen.
+(2) Verwendet ein Prüfungswerber unerlaubte Hilfsmittel, bedient er sich bei der Ablegung der Prüfung unzulässigerweise einer anderen Person oder liegt aus sonstigen Gründen eine vorgetäuschte Leistung vor, so ist die Prüfung nicht zu beurteilen oder deren bereits erfolgte Beurteilung im Nachhinein für ungültig zu erklären. Die nicht beurteilte oder in ihrer Beurteilung für ungültig erklärte Prüfung ist auf die Gesamtzahl der Prüfungsantritte (§ 25 Abs. 2) anzurechnen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12033870","since":"1986-07-01"} -->
@@ -107,9 +106,9 @@ __________________
 § 17. Der Prüfungswerber hat seine Arbeit vor dem Verlassen des Prüfungsraumes der Aufsichtsperson zu übergeben, die sie gegenzuzeichnen und unverzüglich dem Vorsitzenden des Prüfungssenats zu übergeben hat. Der Vorsitzende hat die Prüfungsarbeiten vor Abhaltung der mündlichen Prüfungen den anderen Mitgliedern des Prüfungssenats zur Durchsicht zur Verfügung zu stellen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12033871","since":"1986-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40221894","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
-§ 18. Die mündlichen Prüfungen finden nicht vor Ablauf einer Frist von zwei Wochen nach den jeweiligen schriftlichen Prüfungen vor dem Prüfungssenat statt. Die mündlichen Prüfungen dürfen für höchstens zwei Prüfungswerber gemeinsam abgehalten werden. Die mündlichen Prüfungen sollen für jeden Kandidaten jeweils etwa zwei Stunden dauern.
+§ 18. Die mündlichen Prüfungen finden nicht vor Ablauf einer Frist von drei Wochen nach den jeweiligen schriftlichen Prüfungen vor dem Prüfungssenat statt. Die mündlichen Prüfungen dürfen für höchstens zwei Prüfungswerber gemeinsam abgehalten werden. Die mündlichen Prüfungen sollen für jeden Kandidaten jeweils etwa zwei Stunden dauern.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12033872","since":"1986-07-01"} -->
@@ -143,15 +142,14 @@ __________________
 § 23. Das gemäß § 1 zu beurteilende Prüfungsergebnis lautet „bestanden“ oder „nicht bestanden“. Zeigt der Prüfungswerber Kenntnisse und Fähigkeiten, die den Zweck der Ausbildung beträchtlich oder außergewöhnlich übersteigen, so ist das Ergebnis mit „sehr gut“ beziehungsweise mit „ausgezeichnet“ zu bewerten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40190456","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 24","id":"NOR40221895","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
-§ 24. Der Prüfungssenat entscheidet mit Stimmenmehrheit. Die Rechtsanwälte stimmen (der Jüngere vor dem Älteren) vor den richterlichen Prüfungskommissären (Anm.: 1); der Vorsitzende stimmt als letzter ab. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
-(Anm.: 1 Art. 6 Z 7 der Novelle BGBl. I Nr. 10/2017 lautet: „In § 24 zweiter Satz wird das Wort „Richter“ durch die Wortfolge „richterlichen Prüfungskommissären“ ersetzt.“. Richtig wäre: „In § 3 zweiter Satz wird das Wort „Richtern“ durch die Wortfolge „richterlichen Prüfungskommissären“ ersetzt.“. Vgl. Textgegenüberstellung der Parlamentarischen Materialien S. 56.)
+§ 24. Der Prüfungssenat entscheidet mit Stimmenmehrheit. Die Rechtsanwälte stimmen (der Jüngere vor dem Älteren) vor den richterlichen Prüfungskommissären, der Vorsitzende stimmt als letzter ab. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40058261","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 25","id":"NOR40221896","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
-§ 25. (1) Hat der Prüfungswerber die Prüfung nicht bestanden, so hat der Prüfungssenat einen Zeitraum von wenigstens drei und höchstens zwölf Monaten zu bestimmen, vor dessen Ablauf der Prüfungswerber nicht erneut die Zulassung zur Prüfung beantragen kann.
+§ 25. (1) Hat der Prüfungswerber die Prüfung nicht bestanden, so hat der Prüfungssenat einen Zeitraum von wenigstens drei und höchstens zwölf Monaten zu bestimmen, vor dessen Ablauf der Prüfungswerber nicht erneut zur Prüfung antreten kann.
 (2) Die Rechtsanwaltsprüfung darf zweimal wiederholt werden.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 128/2004)
 
