@@ -458,12 +458,6 @@ Der Rektor oder die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle d
 (3) In die Satzung können Bestimmungen betreffend Maßnahmen bei Plagiaten oder anderem Vortäuschen von wissenschaftlichen oder künstlerischen Leistungen im Rahmen von schriftlichen Seminar- und Prüfungsarbeiten, Bachelorarbeiten sowie wissenschaftlichen und künstlerischen Arbeiten aufgenommen werden. Darüber hinaus kann das Rektorat über einen allfälligen Ausschluss vom Studium in der Dauer von höchstens zwei Semestern bei schwerwiegendem und vorsätzlichem Plagiieren oder schwerwiegendem und vorsätzlichem anderen Vortäuschen von wissenschaftlichen oder künstlerischen Leistungen im Rahmen von Abschlussarbeiten (Bachelorarbeiten sowie wissenschaftliche und künstlerische Arbeiten) mit Bescheid entscheiden.
 (4) In die Satzung können Bestimmungen über die Verwendung von Fremdsprachen bei der Abhaltung von Lehrveranstaltungen und Prüfungen und bei der Abfassung von wissenschaftlichen Arbeiten aufgenommen werden.
 
-## § 29
-<!-- {"label":"§ 29","id":"NOR40168231","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
-
-**Organisationsplan**
-§ 29. Das Rektorat hat einen Entwurf des Organisationsplanes zu erstellen, der dem Hochschulkollegium zur Stellungnahme vorzulegen ist und vom Hochschulrat zu beschließen ist. Der Entwurf des Organisationsplanes ist dem zuständigen Regierungsmitglied gemeinsam mit einer allfälligen Stellungnahme des Hochschulkollegiums zur Genehmigung vorzulegen. Die Gliederung der Pädagogischen Hochschule in Organisationseinheiten hat unter Berücksichtigung organisatorischer und wirtschaftlicher Gesichtspunkte der bestmöglichen Erfüllung der ihr übertragenen Aufgaben zu dienen. Dabei können Institute vorgesehen werden.
-
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40196568","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
 
