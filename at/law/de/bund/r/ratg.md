@@ -70,48 +70,48 @@ language_status: "official"
 (3) Ansprüche auf Leistung von Ehegattenunterhalt oder Kindesunterhalt einschließlich der Ansprüche auf Leistung des einstweiligen Unterhalts sind mit dem Einfachen der Jahresleistung zu bewerten. Abs. 1 letzter Satz und Abs. 2 gelten sinngemäß.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40190341","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40221900","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
 § 10. Der Gegenstand ist zu bewerten:
-- 1. in Streitigkeiten über Besitzstörungsklagen mit 580 Euro;
+- 1. in Streitigkeiten über Besitzstörungsklagen mit 800 Euro;
 - 2. in Streitigkeiten aus dem Bestandvertrag und in Streitigkeiten über Räumungsklagen
-- a) bei Geschäftsräumlichkeiten, bei Wohnungen, deren Nutzfläche 90 m2 übersteigt, und bei sonstigen Gegenständen mit dem sich aus den letzten 12 Monaten vor Einbringung der Aufkündigung oder der Klage ergebenden Jahresmietzins, mindestens aber, sowie in den Fällen, in denen diese Bemessungsgrundlage in der Aufkündigung oder Klage nicht ziffernmäßig geltend gemacht wird, mit 2 000 Euro,
-- b) bei Wohnungen, deren Nutzfläche 60 m2 übersteigt und die nicht unter lit. a fallen, mit 1 500 Euro,
-- c) bei kleineren Wohnungen mit 1 000 Euro;
+  - a) bei Geschäftsräumlichkeiten, bei Wohnungen, deren Nutzfläche 90 m2 übersteigt, und bei sonstigen Gegenständen mit dem sich aus den letzten 12 Monaten vor Einbringung der Aufkündigung oder der Klage ergebenden Jahresmietzins, mindestens aber, sowie in den Fällen, in denen diese Bemessungsgrundlage in der Aufkündigung oder Klage nicht ziffernmäßig geltend gemacht wird, mit 2 000 Euro,
+  - b) bei Wohnungen, deren Nutzfläche 60 m2 übersteigt und die nicht unter lit. a fallen, mit 1 500 Euro,
+  - c) bei kleineren Wohnungen mit 1 000 Euro;
 - 3. in Verfahren außer Streitsachen nach § 37 Abs. 1 MRG, § 52 Abs. 1 WEG 2002, § 22 Abs. 1 WGG, § 25 HeizKG und dem Kleingartengesetz
   - a) bei objektbezogenen Ansprüchen
-- aa) bei Geschäftsräumlichkeiten, bei Wohnungen, deren Nutzfläche 90 m2 übersteigt, und bei Garagen mit mehr als zwei Parkplätzen, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 2 000 Euro,
-- ansonsten höchstens mit 6 000 Euro,
-- bb) bei Wohnungen mit einer Nutzfläche von mehr als 60 m2 und bis zu 90 m2, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 1 500 Euro, ansonsten höchstens mit 4 500 Euro,
-- cc) bei anderen Objekten, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 1 000 Euro,
-- ansonsten höchstens mit 3 000 Euro,
+    - aa) bei Geschäftsräumlichkeiten, bei Wohnungen, deren Nutzfläche 90 m2 übersteigt, und bei Garagen mit mehr als zwei Parkplätzen, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 2 000 Euro,
+    - ansonsten höchstens mit 6 000 Euro,
+    - bb) bei Wohnungen mit einer Nutzfläche von mehr als 60 m2 und bis zu 90 m2, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 1 500 Euro, ansonsten höchstens mit 4 500 Euro,
+    - cc) bei anderen Objekten, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 1 000 Euro,
+    - ansonsten höchstens mit 3 000 Euro,
   - b) bei liegenschaftsbezogenen Ansprüchen
     - aa) bei Liegenschaften mit mehr als fünfzig Mietgegenständen beziehungsweise wohnungseigentumstauglichen Objekten (§ 2 Abs. 2 WEG 2002),
-- wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 4 000 Euro,
-- ansonsten höchstens mit 12 000 Euro,
-- bb) bei anderen Liegenschaften, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 2 500 Euro,
-- ansonsten höchstens mit 7 500 Euro,
-- 4. a) in Ehesachen mit 4 360 Euro,
-- b) in Streitigkeiten über die eheliche Abstammung und in Streitigkeiten über die Vaterschaft zu einem unehelichen Kind mit 1 740 Euro;
+    - wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 4 000 Euro,
+    - ansonsten höchstens mit 12 000 Euro,
+    - bb) bei anderen Liegenschaften, wenn der Gegenstand nicht aus einem Geldbetrag besteht, mit 2 500 Euro,
+    - ansonsten höchstens mit 7 500 Euro,
+  - 4. a) in Ehesachen mit 6 000 Euro,
+  - b) in Streitigkeiten über die eheliche Abstammung und in Streitigkeiten über die Vaterschaft zu einem unehelichen Kind mit 2 400 Euro;
 der Streitwert der mit Streitigkeiten nach lit. a und b verbundenen vermögensrechtlichen Ansprüche ist hinzuzurechnen;
 - 5. in Sachen des Firmenbuchs, falls aus dem Antrag kein anderer Wert hervorgeht, mit dem Geschäftskapital, mindestens aber mit folgenden Beträgen:
-- a) bei Einzelfirmen mit 2 180 Euro,
-- b) bei Aktiengesellschaften mit 70 000 Euro,
-- c) bei Gesellschaften mit beschränkter Haftung. mit 35 000 Euro,
-- d) bei anderen Gesellschaften und bei Genossenschaften mit 14 530 Euro;
+  - a) bei Einzelfirmen mit 3 000 Euro,
+  - b) bei Aktiengesellschaften mit 70 000 Euro,
+  - c) bei Gesellschaften mit beschränkter Haftung. mit 35 000 Euro,
+  - d) bei anderen Gesellschaften und bei Genossenschaften mit 15 000 Euro;
 bei Anträgen auf Eintragung einer Gesellschaft mit beschränkter Haftung auf der Grundlage einer die Voraussetzungen des § 5 Abs. 8 dritter Satz NTG erfüllenden Erklärung ist der Gegenstand mit 1 000 Euro zu bewerten.
 - 6. in Streitigkeiten über Klagen nach § 1330 ABGB, soweit der Gegenstand nicht aus einem Geldbetrag besteht,
-- a) wenn die Behauptung in einem Medium (§ 1 Z 1 Mediengesetz) verbreitet wurde, höchstens mit 19 620 Euro,
-- b) ansonsten höchstens mit 8 720 Euro;
-- 6a. in Arbeitsrechtssachen nach § 54 Abs. 1 ASGG höchstens mit 21 800 Euro;
+  - a) wenn die Behauptung in einem Medium (§ 1 Z 1 Mediengesetz) verbreitet wurde, höchstens mit 21 000 Euro,
+  - b) ansonsten höchstens mit 11 000 Euro;
+- 6a. in Arbeitsrechtssachen nach § 54 Abs. 1 ASGG höchstens mit 24 000 Euro;
 - 6b. in Streitigkeiten nach § 502 Abs. 5 Z 3 ZPO mindestens mit 4.500 Euro;
 - 7. in Strafsachen über eine Privatanklage
-- a) wegen Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen mit 4 360 Euro,
-- b) wegen sonstiger Vergehen mit 8 720 Euro;
-- 8. in strafgerichtlichen Verfahren über Anträge nach dem Mediengesetz (Tarifpost 4 Abschnitt I Z 2) mit 8 720 Euro;
+  - a) wegen Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen mit 6 000 Euro,
+  - b) wegen sonstiger Vergehen mit 11 000 Euro;
+- 8. in strafgerichtlichen Verfahren über Anträge nach dem Mediengesetz (Tarifpost 4 Abschnitt I Z 2) mit 11 000 Euro;
 - 9. in Strafsachen für die Vertretung von Privatbeteiligten:
-- a) wegen Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen mit 2 180 Euro,
-- b) wegen anderer Vergehen und wegen Verbrechen mit 4 360 Euro.
+  - a) wegen Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen mit 3 000 Euro,
+  - b) wegen anderer Vergehen und wegen Verbrechen mit 6 000 Euro.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40095124","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -120,20 +120,20 @@ bei Anträgen auf Eintragung einer Gesellschaft mit beschränkter Haftung auf de
 (2) Übersteigt in den Fällen des Abs. 1 der begehrte Betrag nicht 100 Euro, so besteht nur ein Anspruch auf Ersatz der Barauslagen im Verhältnis des Obsiegens.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40047120","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
+<!-- {"label":"§ 12","id":"NOR40221901","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
 § 12. (1) Bei Geltendmachung mehrerer Ansprüche in derselben Klage sind die Werte der Streitgegenstände zusammenzurechnen. Dasselbe gilt für die Dauer der Verbindung mehrerer Rechtsstreite und für die Verbindung von Klage und Widerklage zur gemeinsamen Verhandlung.
 (2) Wird über mehrere in derselben Klage erhobene Ansprüche getrennt verhandelt, so ist während der Dauer der Trennung für jede der getrennten Verhandlungen der entsprechende Teilwert maßgebend.
 (2a) Abs. 1 und 2 sind auch auf die Geltendmachung mehrerer Ansprüche in demselben außerstreitigen Verfahren und auf die Verbindung mehrerer außerstreitiger Verfahren sinngemäß anzuwenden.
 (3) Eine Änderung in dem Wert des Streitgegenstandes infolge einer Änderung einer Klage, infolge einer Einschränkung des Klagebegehrens oder infolge einer teilweisen Erledigung des Streites ist für die der Wertänderung nachfolgenden Leistungen und, sofern die Änderung durch eine Parteierklärung bewirkt wird, auch schon für den betreffenden Schriftsatz zu berücksichtigen. Wird der Streitwert während einer Tagsatzung geändert, so ist die Änderung bereits für jene Stunde der Tagsatzung, in der die Änderung eintritt, zu berücksichtigen. Gleiches gilt in sinngemäßer Anwendung auch für Änderungen des Verfahrensgegenstandes im außerstreitigen Verfahren.
 (4) Wird das Begehren auf Nebengebühren eingeschränkt, so sind folgende Streitwerte oder Verfahrenswerte, jedoch nie mehr als die Hälfte des ursprünglichen Wertes, anzunehmen:
-- a) in Rechtssachen vor dem Gerichtshof, die vom Senat zu entscheiden sind, 1 450 Euro,
-- b) in Rechtssachen vor dem Gerichtshof, die vom Einzelrichter zu entscheiden sind, 730 Euro,
-- c) in Rechtssachen vor dem Bezirksgericht 150 Euro.
+  - a) in Rechtssachen vor dem Gerichtshof, die vom Senat zu entscheiden sind, 2 000 Euro,
+  - b) in Rechtssachen vor dem Gerichtshof, die vom Einzelrichter zu entscheiden sind, 1 000 Euro,
+  - c) in Rechtssachen vor dem Bezirksgericht 200 Euro.
 Das Gleiche gilt, wenn das Begehren
-- a) in Rechtssachen vor dem Gerichtshof, die vom Senat zu entscheiden sind, auf weniger als 1 450 Euro,
-- b) in Rechtssachen vor dem Gerichtshof, die vom Einzelrichter zu entscheiden sind, auf weniger als 730 Euro,
-- c) in Rechtssachen vor dem Bezirksgericht auf weniger als 150 Euro
+  - a) in Rechtssachen vor dem Gerichtshof, die vom Senat zu entscheiden sind, auf weniger als 2 000 Euro,
+  - b) in Rechtssachen vor dem Gerichtshof, die vom Einzelrichter zu entscheiden sind, auf weniger als 1 000 Euro,
+  - c) in Rechtssachen vor dem Bezirksgericht auf weniger als 200 Euro
 eingeschränkt wird.
 
 ## § 13
@@ -147,12 +147,12 @@ eingeschränkt wird.
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 519/1995)
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40023520","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
+<!-- {"label":"§ 14","id":"NOR40221902","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
 § 14. Läßt sich die Bemessungsgrundlage nicht nach den vorhergehenden Bestimmungen ermitteln, so sind folgende Werte zugrunde zu legen:
-- a) in Rechtssachen vor dem Gerichtshof, die vom Senat zu entscheiden sind, 21 800 Euro,
-- b) in Rechtssachen vor dem Gerichtshof, die vom Einzelrichter zu entscheiden sind, 7 270 Euro,
-- c) in Rechtssachen vor dem Bezirksgericht 730 Euro.
+- a) in Rechtssachen vor dem Gerichtshof, die vom Senat zu entscheiden sind, 24 000 Euro,
+- b) in Rechtssachen vor dem Gerichtshof, die vom Einzelrichter zu entscheiden sind, 10 000 Euro,
+- c) in Rechtssachen vor dem Bezirksgericht 1 000 Euro.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40016654","since":"1969-07-01"} -->
@@ -351,42 +351,42 @@ Durch dieses Bundesgesetz werden
 (Anm.: Z 27 bis 30 betrifft andere Rechtsvorschriften)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40190343","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40221904","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
 **Tarif**
 **Tarifpost 1**
 I. In allen Verfahren für folgende Schriftsätze:
-  - a) bloße Anzeigen, Urkundenvorlagen und Mitteilungen an das Gericht;
-  - b) Ansuchen bei Gericht und bei anderen Behörden um Erteilung von Auskünften, Bestätigungen, Zeugnissen, Abschriften oder Ausfertigungen, um Akteneinsicht oder um Rückstellung von Beilagen;
-  - c) Ansuchen und Erklärungen, die Fristen, Tagsatzungen, Zustellungen und ähnliche Vorgänge des Verfahrens betreffen;
-  - d) Anträge auf Kostenbestimmung;
-  - e) Widerruf oder Kündigung von Vollmachten;
-  - f) Zurücknahme von Anträgen oder Rechtsmitteln, Verzichtserklärungen;
-  - g) Nachweis des Einvernehmens und Mitteilung dessen Widerrufs nach § 5 Abs. 2 EIRAG;
+- a) bloße Anzeigen, Urkundenvorlagen und Mitteilungen an das Gericht;
+- b) Ansuchen bei Gericht und bei anderen Behörden um Erteilung von Auskünften, Bestätigungen, Zeugnissen, Abschriften oder Ausfertigungen, um Akteneinsicht oder um Rückstellung von Beilagen;
+- c) Ansuchen und Erklärungen, die Fristen, Tagsatzungen, Zustellungen und ähnliche Vorgänge des Verfahrens betreffen;
+- d) Anträge auf Kostenbestimmung;
+- e) Widerruf oder Kündigung von Vollmachten;
+- f) Zurücknahme von Anträgen oder Rechtsmitteln, Verzichtserklärungen;
+- g) Nachweis des Einvernehmens und Mitteilung dessen Widerrufs nach § 5 Abs. 2 EIRAG;
 II. im Zivilprozeß:
-  - a) Anträge auf Bestellung eines Kurators für den Prozeßgegner;
-  - b) Beitrittserklärungen des Nebenintervenienten;
-  - c) Anträge auf Änderung der Bemessungsgrundlage nach den §§ 7 und 8 und Äußerungen hiezu;
-  - d) Zurücknahme von Klagen;
-  - e) Einsprüche gegen den Zahlungsbefehl, die sich bloß auf die Erhebung des Einspruchs beschränken;
-  - f) Anträge auf Aufnahme eines ruhenden oder unterbrochenen Verfahrens, Anträge auf Anberaumung einer Tagsatzung zur mündlichen Streitverhandlung nach § 398 Abs. 2 der Zivilprozeßordnung;
-  - g) Anträge auf Berichtigung von Urteilen oder Beschlüssen;
-  - h) schriftliche Berufungsanmeldungen;
-  - i) Berufungsbeantwortungen, die bloß den Antrag auf Anberaumung einer mündlichen Berufungsverhandlung ohne weitere Ausführungen zum Gegenstand enthalten;
+- a) Anträge auf Bestellung eines Kurators für den Prozeßgegner;
+- b) Beitrittserklärungen des Nebenintervenienten;
+- c) Anträge auf Änderung der Bemessungsgrundlage nach den §§ 7 und 8 und Äußerungen hiezu;
+- d) Zurücknahme von Klagen;
+- e) Einsprüche gegen den Zahlungsbefehl, die sich bloß auf die Erhebung des Einspruchs beschränken;
+- f) Anträge auf Aufnahme eines ruhenden oder unterbrochenen Verfahrens, Anträge auf Anberaumung einer Tagsatzung zur mündlichen Streitverhandlung nach § 398 Abs. 2 der Zivilprozeßordnung;
+- g) Anträge auf Berichtigung von Urteilen oder Beschlüssen;
+- h) schriftliche Berufungsanmeldungen;
+- i) Berufungsbeantwortungen, die bloß den Antrag auf Anberaumung einer mündlichen Berufungsverhandlung ohne weitere Ausführungen zum Gegenstand enthalten;
 IIa. im außerstreitigen Verfahren:
-  - a) Anträge auf Bestellung eines Kurators;
-  - b) Anträge auf Änderung der Bemessungsgrundlage nach den §§ 7 und 8 und Äußerungen hiezu;
-  - c) Anträge auf Aufnahme eines ruhenden oder unterbrochenen Verfahrens sowie nach Ablauf der Zeit des Innehaltens;
-  - d) Anträge auf Berichtigung von Beschlüssen;
+- a) Anträge auf Bestellung eines Kurators;
+- b) Anträge auf Änderung der Bemessungsgrundlage nach den §§ 7 und 8 und Äußerungen hiezu;
+- c) Anträge auf Aufnahme eines ruhenden oder unterbrochenen Verfahrens sowie nach Ablauf der Zeit des Innehaltens;
+- d) Anträge auf Berichtigung von Beschlüssen;
 III. im Exekutionsverfahren:
-  - a) Anträge auf Vollzug der Exekution auf bewegliche körperliche Sachen nach § 14 Abs. 2 EO;
-  - b) Anträge auf neuerlichen Exekutionsvollzug oder auf Anberaumung einer neuerlichen Versteigerung;
-  - c) Erklärungen betreffend die Übernahme der Schuld nach § 170a Z 2 EO und § 223 Abs. 1 EO;
-  - d) Angabe des Entschädigungsbetrags nach § 211 EO;
-  - e) Einsprüche nach § 54c EO und Titelvorlagen nach § 54d EO;
-  - f) Einstellungsanträge und Einschränkungsanträge nach § 39 Abs. 1 Z 6 oder § 200 Z 3 der Exekutionsordnung;
-  - g) Anträge nach §§ 47 oder 48 EO einschließlich der Anträge auf Ergänzung oder Klarstellung des Vermögensverzeichnisses sowie der Anregungen nach § 47 Abs. 4 EO;
-  - h) Forderungsanmeldungen;
+- a) Anträge auf Vollzug der Exekution auf bewegliche körperliche Sachen nach § 14 Abs. 2 EO;
+- b) Anträge auf neuerlichen Exekutionsvollzug oder auf Anberaumung einer neuerlichen Versteigerung;
+- c) Erklärungen betreffend die Übernahme der Schuld nach § 170a Z 2 EO und § 223 Abs. 1 EO;
+- d) Angabe des Entschädigungsbetrags nach § 211 EO;
+- e) Einsprüche nach § 54c EO und Titelvorlagen nach § 54d EO;
+- f) Einstellungsanträge und Einschränkungsanträge nach § 39 Abs. 1 Z 6 oder § 200 Z 3 der Exekutionsordnung;
+- g) Anträge nach §§ 47 oder 48 EO einschließlich der Anträge auf Ergänzung oder Klarstellung des Vermögensverzeichnisses sowie der Anregungen nach § 47 Abs. 4 EO;
+- h) Forderungsanmeldungen;
 IV. im Insolvenzverfahren:
 Anträge auf Eröffnung eines Insolvenzverfahrens, sofern sie nicht unter Tarifpost 3 fallen:
 bei einer Bemessungsgrundlage
@@ -606,7 +606,7 @@ um 29,10 Euro (Anm. 1) mehr,
 überdies vom Mehrbetrag
 über 363 360 Euro 0,625 vT,
 jedoch nie mehr als 17 325,30 Euro; (Anm. 13)
-Ia. für Schriftsätze nach § 473a ZPO die Hälfte der in der Abschnitt I festgesetzten Entlohnung;
+Ia. für Schriftsätze nach § 473a ZPO die Hälfte der in Abschnitt I festgesetzten Entlohnung;
 II. für mündliche Verhandlungen über eine Berufung oder einen Rekurs:
 für die erste Stunde einer jeden Verhandlung die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 17 325,30 Euro, (Anm. 13)
 für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte dieser Entlohnung, jedoch nie mehr als 8 662,70 Euro (Anm. 14).
@@ -646,7 +646,7 @@ für je angefangene weitere 1 450 Euro um 34,90 Euro (Anm. 1) mehr,
 über 34 820 Euro bis einschließlich 36 340 Euro
 um 34,90 Euro (Anm. 1) mehr,
 über 36 340 Euro bis einschließlich 363 360 Euro
-überdies vom Mehrbetrag
+über dies vom Mehrbetrag
 über 36 340 Euro 1,5 vT,
 über 363 360 Euro
 überdies vom Mehrbetrag
@@ -702,9 +702,9 @@ für die erste halbe Stunde die für Anklagen (Anträge nach Z 2) festgesetzte E
 - 6. für Verhandlungen zweiter Instanz:
 für die erste halbe Stunde das Eineinhalbfache der für Anklagen (Anträge nach Z 2) festgesetzten Entlohnung, für jede weitere, wenn auch nur begonnene halbe Stunde die Hälfte dieser Entlohnung;
 II.) für die Vertretung von Privatbeteiligten:
-  - a) bei Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen:
+- a) bei Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen:
 die Hälfte der im Abschnitt I Z 1 lit. a und Z 3 bis 6 festgesetzten Entlohnung;
-  - b) bei anderen Vergehen und bei Verbrechen:
+- b) bei anderen Vergehen und bei Verbrechen:
 die Hälfte der im Abschnitt 1 Z 1 lit. b und Z 3 bis 6 festgesetzten Entlohnung;
 für Kostenbeschwerden gilt Abschnitt 1 Z 4 lit. d sinngemäß.
 Anmerkungen zu Tarifpost 4:
@@ -728,7 +728,7 @@ bis einschließlich 70 Euro 2,70 Euro, (Anm. 1)
 über 730 Euro bis einschließlich 1 820 Euro 6,00 Euro, (Anm. 5)
 über 1 820 Euro bis einschließlich 2 910 Euro 7,10 Euro, (Anm. 6)
 über 2 910 Euro
-für je angefangene weitere 1 450 Euro um 2,10 Euro (Anm. 7 )mehr,
+für je angefangene weitere 1 450 Euro um 2,10 Euro (Anm. 7) mehr,
 jedoch nie mehr als 69,60 Euro. (Anm. 8)
 (___________
 gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
@@ -766,7 +766,7 @@ bis einschließlich 70 Euro 9,70 Euro, (Anm. 1)
 über 1 820 Euro bis einschließlich 20 670 Euro
 für je angefangene weitere 1 450 Euro um 7,30 Euro (Anm. 6) mehr,
 über 20 670 Euro bis einschließlich 21 800 Euro
-um 7,30 Euro (Anm. 6) mehr,
+um 7,30 Euro (Anm. 6 )mehr,
 über 21 800 Euro
 für je angefangene weitere 1 450 Euro um 3,80 Euro (Anm. 7) mehr,
 jedoch nie mehr als 462,30Euro (Anm. 8) für die halbe Stunde.
