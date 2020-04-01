@@ -13,13 +13,13 @@ language_status: "official"
 # Vergütungen und Gebühren für die Rechtsanwaltsprüfung, die Notariatsprüfung und die Prüfung der Gleichwertigkeit nach dem ABAG
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40160427","since":"2014-01-01","amended_by":"BGBl. II Nr. 507/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40221755","since":"2020-04-01","amended_by":"BGBl. II Nr. 119/2020"} -->
 
 § 1. Die Mitglieder der Ausbildungsprüfungskommission erhalten für ihre Tätigkeit je Bewerber folgende Vergütungen:
-- 1. Für die Erstattung eines Gutachtens nach § 3 Abs. 3 ABAG jeweils 132 Euro;
+- 1. Für die Erstattung eines Gutachtens nach § 3 Abs. 3 ABAG jeweils 146 Euro;
 - 2. für ihre Tätigkeit bei der Ergänzungsprüfung nach § 5 ABAG
-- a) als Vorsitzender 110 Euro;
-- b) als sonstiges Mitglied 99 Euro.
+  - a) als Vorsitzender 121 Euro;
+  - b) als sonstiges Mitglied 109 Euro.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40182120","since":"2016-07-01","amended_by":"BGBl. II Nr. 155/2016"} -->
@@ -40,25 +40,27 @@ language_status: "official"
 - b) sonstige Mitglieder 34 Euro.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40182121","since":"2016-07-01","amended_by":"BGBl. II Nr. 155/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40221756","since":"2020-04-01","amended_by":"BGBl. II Nr. 119/2020"} -->
 
-§ 3. (1) Die Aufsichtspersonen erhalten für jede begonnene Stunde ihrer Tätigkeit bei den in § 1 Z 2 und § 2 Z 1 und 2 genannten Prüfungen eine Vergütung von 11 Euro.
+§ 3. (1) Die Aufsichtspersonen erhalten für jede begonnene Stunde ihrer Tätigkeit
+- 1. bei der in § 1 Z 2 genannten Prüfung eine Vergütung von 12 Euro;
+- 2. bei den in § 2 Z 1 und 2 genannten Prüfungen eine Vergütung von 11 Euro.
 (2) Die Schreibkräfte erhalten für ihre Tätigkeit je Prüfungswerber, dem sie im Rahmen einer Prüfung beigestellt werden, und je schriftlicher Prüfungsarbeit
-- 1. bei der in § 1 Z 2 genannten Prüfung eine Vergütung von 26 Euro;
+- 1. bei der in § 1 Z 2 genannten Prüfung eine Vergütung von 29 Euro;
 - 2. bei den in § 2 Z 1 und 2 genannten Prüfungen eine Vergütung von 27 Euro.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40182122","since":"2016-07-01","amended_by":"BGBl. II Nr. 155/2016"} -->
+<!-- {"label":"§ 4","id":"NOR40221757","since":"2020-04-01","amended_by":"BGBl. II Nr. 119/2020"} -->
 
 § 4. (1) Die Prüfungswerber haben folgende Gebühr (Justizverwaltungsgebühr) an das zuständige Oberlandesgericht zu entrichten:
-- 1. Vor Einbringung eines Antrags auf Prüfung der Gleichwertigkeit 154 Euro;
-- 2. vor Einholung eines Gutachtens eines oder mehrerer Prüfungskommissäre aus dem Kreis der Universitätsprofessoren (§ 3 Abs. 3 ABAG) über entsprechende Vorschreibung je Gutachten 132 Euro;
+- 1. Vor Einbringung eines Antrags auf Prüfung der Gleichwertigkeit 170 Euro;
+- 2. vor Einholung eines Gutachtens eines oder mehrerer Prüfungskommissäre aus dem Kreis der Universitätsprofessoren (§ 3 Abs. 3 ABAG) über entsprechende Vorschreibung je Gutachten 146 Euro;
 - 3. vor Einbringung eines Antrags auf Zulassung
-- a) zur Ergänzungsprüfung nach § 5 ABAG 408 Euro;
-- b) zu einer Teilprüfung der Notariatsprüfung 480 Euro;
-- c) zur Rechtsanwaltsprüfung, zur Eignungsprüfung nach dem EIRAG oder einer Prüfung nach § 13 ABAG 695 Euro;
-- d) zur Rechtsanwaltsprüfung nach Art. V Z 5 des Bundesgesetzes BGBl. Nr. 21/1993 380 Euro;
-- e) zur Ergänzungsprüfung nach § 12 Z 1, 2, 4 oder 5 ABAG 138 Euro.
+  - a) zur Ergänzungsprüfung nach § 5 ABAG 451 Euro;
+  - b) zu einer Teilprüfung der Notariatsprüfung 480 Euro;
+  - c) zur Rechtsanwaltsprüfung, zur Eignungsprüfung nach dem EIRAG oder einer Prüfung nach § 13 ABAG 695 Euro;
+  - d) zur Rechtsanwaltsprüfung nach Art. V Z 5 des Bundesgesetzes BGBl. Nr. 21/1993 380 Euro;
+  - e) zur Ergänzungsprüfung nach § 12 Z 1, 2, 4 oder 5 ABAG 138 Euro.
 (2) Im Fall der Wiederholung einer der in Abs. 1 Z 3 angeführten Prüfungen ist die Prüfungsgebühr neuerlich zu entrichten.
 (3) Bei Nichtzulassung zur Prüfung oder im Fall eines spätestens vor Beginn der schriftlichen oder – in Fällen, in denen kein schriftlicher Prüfungsteil vorgesehen ist – mündlichen Prüfung bzw. der Ergänzungsprüfung erklärten Rücktritts des Prüfungswerbers ist die Prüfungsgebühr zurückzuzahlen.
 
