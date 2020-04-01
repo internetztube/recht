@@ -1564,7 +1564,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (5) Von der Verfolgung eines Beschuldigten wegen der strafbaren Handlung, zu deren Begehung er nach § 5 Abs. 3 verleitet wurde, hat die Staatsanwaltschaft abzusehen. § 191 Abs. 2 gilt sinngemäß.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40202493","since":"2018-06-01","amended_by":"BGBl. I Nr. 27/2018"} -->
+<!-- {"label":"§ 134","id":"NOR40220071","since":"2020-04-01","amended_by":"BGBl. I Nr. 113/2019"} -->
 
 **5. Abschnitt**
 **Beschlagnahme von Briefen, Auskunft über Daten einer Nachrichtenübermittlung, Lokalisierung einer technischen Einrichtung, Anlassdatenspeicherung und Überwachung von Nachrichten und von Personen**
@@ -1615,7 +1615,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (4) Eine Überwachung ist nur zulässig, soweit die Verhältnismäßigkeit (§ 5) gewahrt wird. Eine Überwachung nach Abs. 1 Z 3 zur Verhinderung von im Rahmen einer terroristischen Vereinigung oder einer kriminellen Organisation (§§ 278a und 278b StGB) begangenen oder geplanten Verbrechen (§ 17 Abs. 1 StGB) ist überdies nur dann zulässig, wenn bestimmte Tatsachen auf eine schwere Gefahr für die öffentliche Sicherheit schließen lassen.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40202496","since":"2018-06-01","amended_by":"BGBl. I Nr. 27/2018"} -->
+<!-- {"label":"§ 137","id":"NOR40202515","since":"2020-04-01","amended_by":"BGBl. I Nr. 27/2018"} -->
 
 **Gemeinsame Bestimmungen**
 § 137. (1) Eine Überwachung nach § 136 Abs. 1 Z 1 kann die Kriminalpolizei von sich aus durchführen. Eine Anlassdatenspeicherung nach § 135 Abs. 2b ist von der Staatsanwaltschaft anzuordnen (§ 102). Die übrigen Ermittlungsmaßnahmen nach den §§ 135 bis 136 sind von der Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung anzuordnen, wobei das Eindringen in Räume nach § 136 Abs. 2 jeweils im Einzelnen einer gerichtlichen Bewilligung bedarf.
@@ -1623,7 +1623,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (3) Eine Anlassdatenspeicherung nach § 135 Abs. 2b darf nur für jenen Zeitraum angeordnet werden, der zur Erreichung ihres Zwecks voraussichtlich erforderlich ist, längstens jedoch für zwölf Monate; eine neuerliche Anordnung ist nicht zulässig. Sonstige Ermittlungsmaßnahmen nach §§ 135 bis 136 dürfen nur für einen solchen künftigen, in den Fällen des § 135 Abs. 2 auch vergangenen, Zeitraum angeordnet werden, der zur Erreichung ihres Zwecks voraussichtlich erforderlich ist. Eine neuerliche Anordnung ist jeweils zulässig, soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass die weitere Durchführung der Ermittlungsmaßnahme Erfolg haben werde. Im Übrigen ist die Ermittlungsmaßnahme zu beenden, sobald ihre Voraussetzungen wegfallen.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40202497","since":"2018-06-01","amended_by":"BGBl. I Nr. 27/2018"} -->
+<!-- {"label":"§ 138","id":"NOR40202517","since":"2020-04-01","amended_by":"BGBl. I Nr. 27/2018"} -->
 
 § 138. (1) Anordnung und gerichtliche Bewilligung einer Beschlagnahme von Briefen nach § 135 Abs. 1 haben die Bezeichnung des Verfahrens, den Namen des Beschuldigten, die Tat, deren der Beschuldigte verdächtig ist, und ihre gesetzliche Bezeichnung sowie die Tatsachen, aus denen sich ergibt, dass die Anordnung oder Genehmigung zur Aufklärung der Tat erforderlich und verhältnismäßig ist, anzuführen und über die Rechte des von der Anordnung oder Bewilligung Betroffenen zu informieren; Anordnung nach § 135 Abs. 2b und Anordnung und Bewilligung nach den § 135 Abs. 2, 2a und 3 und § 136 haben überdies zu enthalten:
 - 1. die Namen oder sonstigen Identifizierungsmerkmale des Inhabers der technischen Einrichtung, die Ursprung oder Ziel einer Übertragung von Nachrichten war oder sein wird, oder der Person, deren Überwachung angeordnet wird,
@@ -1646,7 +1646,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (4) Auf Antrag des Beschuldigten oder von Amts wegen sind Ergebnisse der Ermittlungsmaßnahme zu vernichten, wenn diese für ein Strafverfahren nicht von Bedeutung sein können oder als Beweismittel nicht verwendet werden dürfen. Dieses Antragsrecht steht auch den von der Ermittlungsmaßnahme Betroffenen zu, insoweit für sie bestimmte oder von ihnen ausgehende Nachrichten oder Bilder, auf denen sie dargestellt sind, oder von ihnen geführte Gespräche betroffen sind.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40202498","since":"2018-06-01","amended_by":"BGBl. I Nr. 27/2018"} -->
+<!-- {"label":"§ 140","id":"NOR40202519","since":"2020-04-01","amended_by":"BGBl. I Nr. 27/2018"} -->
 
 § 140. (1) Als Beweismittel dürfen Ergebnisse (§ 134 Z 5), bei sonstiger Nichtigkeit nur verwendet werden,
 - 1. wenn die Voraussetzungen für die Ermittlungsmaßnahme nach § 136 Abs. 1 Z 1 vorlagen,
@@ -1688,7 +1688,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (2) Die Verpflichtung nach Abs. 1 hat die Staatsanwaltschaft dem Verantwortlichen mit gesonderter Anordnung aufzutragen; diese Anordnung hat die entsprechende gerichtliche Bewilligung anzuführen. Die §§ 93 Abs. 2 und 112 sowie die Bestimmungen über die Durchsuchung gelten sinngemäß.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR40202502","since":"2018-06-01","amended_by":"BGBl. I Nr. 27/2018"} -->
+<!-- {"label":"§ 144","id":"NOR40202521","since":"2020-04-01","amended_by":"BGBl. I Nr. 27/2018"} -->
 
 **7. Abschnitt**
 **Geistliche Amtsverschwiegenheit und Berufsgeheimnisse**
@@ -1698,7 +1698,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (3) Ein Umgehungsverbot nach Abs. 1 erster Satz oder Abs. 2 besteht insoweit nicht, als die betreffende Person selbst der Tat dringend verdächtig ist. In einem solchen Fall ist für die Anordnung und Durchführung einer Ermittlungsmaßnahme in den Fällen der § 135 Abs. 1, 2, 2a und 3 sowie § 136 Abs. 1 Z 2 und 3 eine Ermächtigung des Rechtsschutzbeauftragten (§ 147 Abs. 2) Voraussetzung.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40202503","since":"2018-06-01","amended_by":"BGBl. I Nr. 27/2018"} -->
+<!-- {"label":"§ 145","id":"NOR40202523","since":"2020-04-01","amended_by":"BGBl. I Nr. 27/2018"} -->
 
 **8. Abschnitt**
 **Besondere Durchführungsbestimmungen, Rechtsschutz und Schadenersatz**
@@ -1708,7 +1708,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (3) Solange in Bild- oder Schriftform übertragene Ergebnisse einer Ermittlungsmaßnahme in den Fällen der § 135 Abs. 2, 2a und 3 sowie § 136 Abs. 1 Z 2 und 3 nicht zum Akt genommen werden, sind sie samt den zugehörigen Anordnungen, gerichtlichen Bewilligungen und sonstigen Aktenstücken unter Verschluss aufzubewahren. Näheres hat der Bundesminister für Justiz durch Verordnung zu bestimmen.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR40202504","since":"2018-06-01","amended_by":"BGBl. I Nr. 27/2018"} -->
+<!-- {"label":"§ 147","id":"NOR40202525","since":"2020-04-01","amended_by":"BGBl. I Nr. 27/2018"} -->
 
 § 147. (1) Dem Rechtsschutzbeauftragten obliegt die Prüfung und Kontrolle der Anordnung, Genehmigung, Bewilligung und Durchführung
 - 1. einer verdeckten Ermittlung nach § 131 Abs. 2,
@@ -1725,10 +1725,10 @@ _________________
 (Anm. 1: Die Wendung „oder nach § 135a“ tritt mit 1. April 2020 in Kraft und mit Ablauf des 31. März 2025 wieder außer Kraft (vgl. § 514 Abs. 37 Z 3).
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40050607","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 148","id":"NOR40202505","since":"2020-04-01","amended_by":"BGBl. I Nr. 27/2018"} -->
 
 **Schadenersatz**
-§ 148. Der Bund haftet für vermögensrechtliche Nachteile, die durch die Durchführung einer Überwachung von Personen nach § 136 Abs. 1 Z 3 oder eines Datenabgleichs nach § 141 entstanden sind. Der Ersatzanspruch ist ausgeschlossen, wenn der Geschädigte die Anordnung vorsätzlich herbeigeführt hat. Weitergehende Ansprüche bleiben unberührt. Auf das Verfahren ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
+§ 148. Der Bund haftet für vermögensrechtliche Nachteile, die durch die Durchführung einer Überwachung verschlüsselter Nachrichten nach § 135a, einer Überwachung von Personen nach § 136 Abs. 1 Z 3 oder eines Datenabgleichs nach § 141 entstanden sind. Der Ersatzanspruch ist ausgeschlossen, wenn der Geschädigte die Anordnung vorsätzlich herbeigeführt hat. Weitergehende Ansprüche bleiben unberührt. Auf das Verfahren ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
 
 ## § 149
 <!-- {"label":"§ 149","id":"NOR40050608","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
