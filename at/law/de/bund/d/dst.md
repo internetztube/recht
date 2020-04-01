@@ -62,13 +62,13 @@ language_status: "official"
 (3) Ist ein gemeinsamer Disziplinarrat errichtet, so sind die Beitragsleistungen der beteiligten Rechtsanwaltskammern zu den Kosten des Disziplinarrats, sofern zwischen ihnen nichts anderes vereinbart wird, nach dem Verhältnis der Anzahl der in die Liste dieser Kammern eingetragenen Rechtsanwälte zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40190463","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 7","id":"NOR40221835","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
 § 7. (1) In der Vollversammlung werden
 - 1. der Präsident, der Kammeranwalt und dessen Stellvertreter durch alle Kammermitglieder,
 - 2. die übrigen Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwälte durch die in die Liste eingetragenen Rechtsanwälte und
 - 3. die Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwaltsanwärter durch die in die Liste eingetragenen Rechtsanwaltsanwärter
-gewählt (§ 24 RAO), wobei die Amtsdauer bei den in Z 1 und 2 genannten Funktionen vier Jahre, bei der in Z 3 genannten Funktion zwei Jahre beträgt. Im Fall eines gemeinsamen Disziplinarrats (§ 6) ist die Wahl in einer gemeinsamen Vollversammlung der beteiligten Rechtsanwaltskammern vorzunehmen. Diese Vollversammlung ist von der Rechtsanwaltskammer einzuberufen, an deren Sitz der gemeinsame Disziplinarrat zu errichten ist.
+gewählt, wobei die Amtsdauer bei den in Z 1 und 2 genannten Funktionen vier Jahre, bei der in Z 3 genannten Funktion zwei Jahre beträgt; §§ 24, 24a und 24b RAO sind sinngemäß anzuwenden. Im Fall eines gemeinsamen Disziplinarrats (§ 6) ist die Wahl in einer gemeinsamen Vollversammlung der beteiligten Rechtsanwaltskammern vorzunehmen. Diese Vollversammlung ist von der Rechtsanwaltskammer einzuberufen, an deren Sitz der gemeinsame Disziplinarrat zu errichten ist.
 (2) Ein Rechtsanwalt oder Rechtsanwaltsanwärter, gegen den rechtskräftig eine Disziplinarstrafe verhängt worden ist, kann vor deren Tilgung nicht zu einem der im Abs. 1 genannten Ämter gewählt werden.
 (3) Ein Mitglied des Ausschusses darf nicht zugleich Mitglied des Disziplinarrats sein.
 (4) Der Disziplinarrat hat aus seiner Mitte einen, bei 21 Mitgliedern zwei, bei 35 Mitgliedern vier und bei 42 Mitgliedern fünf Vizepräsidenten aus dem Kreis der Rechtsanwälte zu wählen.
@@ -102,9 +102,9 @@ gewählt (§ 24 RAO), wobei die Amtsdauer bei den in Z 1 und 2 genannten Funktio
 § 12. Mitglieder des Disziplinarrats, Kammeranwälte und deren Stellvertreter, gegen die ein Strafverfahren nach der StPO oder ein Disziplinarverfahren anhängig ist, dürfen bis zur Beendigung des Verfahrens ihr Amt nicht ausüben. Der Disziplinarrat kann jedoch nach Anhörung des Kammeranwalts und des Betroffenen unter Bedachtnahme auf Art und Gewicht des Verdachts beschließen, daß der Betroffene sein Amt weiter ausüben kann, solange im Disziplinarverfahren ein Einleitungsbeschluß nicht gefaßt wird. Gegen einen solchen Beschluß ist ein Rechtsmittel nicht zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40114655","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 13","id":"NOR40221837","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
-§ 13. Das Amt der Mitglieder des Disziplinarrats sowie des Kammeranwalts und dessen Stellvertreter erlischt mit dem Ablauf ihrer Amtsdauer, mit Zurücklegung des Amtes nach § 11 Abs. 1, mit dem Eintritt der Rechtskraft des Erkenntnisses, mit dem über den Betroffenen eine Disziplinarstrafe verhängt wird, mit dem Erlöschen der Berechtigung zur Ausübung der Rechtsanwaltschaft oder mit der Streichung aus der Liste der Rechtsanwaltsanwärter. Das Amt ist durch Neuwahl in der nächsten Vollversammlung neu zu besetzen.
+§ 13. Das Amt der Mitglieder des Disziplinarrats sowie des Kammeranwalts und dessen Stellvertreter erlischt mit dem Ablauf ihrer Amtsdauer, mit Zurücklegung des Amtes nach § 11 Abs. 1, mit dem Eintritt der Rechtskraft des Erkenntnisses, mit dem über den Betroffenen eine Disziplinarstrafe verhängt wird, mit dem Erlöschen der Berechtigung zur Ausübung der Rechtsanwaltschaft oder mit der Streichung aus der Liste der Rechtsanwaltsanwärter. Das Amt ist durch Neuwahl in der nächsten Vollversammlung neu zu besetzen. Erlischt das Amt durch Ablauf der Amtsdauer, so hat der betreffende Funktionsträger das Amt bis zu dessen Neubesetzung weiter auszuüben.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12035255","since":"1991-01-01"} -->
@@ -113,9 +113,9 @@ gewählt (§ 24 RAO), wobei die Amtsdauer bei den in Z 1 und 2 genannten Funktio
 (2) Die Mitglieder des Disziplinarrats, der Kammeranwalt und dessen Stellvertreter üben ihre Tätigkeit als Ehrenamt aus. Barauslagen sind ihnen nach Maßgabe der Geschäftsordnung aus der Kammerkasse zu ersetzen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40190464","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 15","id":"NOR40221838","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
-§ 15. (1) Der Disziplinarrat verhandelt und entscheidet in Senaten, die aus einem Vorsitzenden und aus zwei weiteren Mitgliedern aus dem Kreis der Rechtsanwälte bestehen. Jedem Senat gehört ferner eines der beiden Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwaltsanwärter an. Diese haben an den Verhandlungen und Entscheidungen des Senats nur unter der Voraussetzung mitzuwirken, dass ein Rechtsanwaltsanwärter Beschuldigter ist, wobei das betreffende Senatsmitglied entsprechend einer im Vorhinein in der Geschäftsverteilung (Abs. 2) zu treffenden Regelung an die Stelle eines der Mitglieder aus dem Kreis der Rechtsanwälte tritt; in dieser Zusammensetzung hat der Senat auch dann zu verhandeln und zu entscheiden, wenn die gegen einen Rechtsanwalt und einen Rechtsanwaltsanwärter wegen Beteiligung an demselben Disziplinarvergehen anhängigen Disziplinarverfahren gemeinsam geführt werden. Den Vorsitz führt der Präsident oder ein Vizepräsident, bei deren Verhinderung das Mitglied des Senats mit der längsten Amtsdauer; bei gleicher Amtsdauer ist das Lebensalter maßgeblich. Jedes Mitglied des Disziplinarrats darf mehreren Senaten angehören.
+§ 15. (1) Der Disziplinarrat verhandelt und entscheidet in Senaten, die aus einem Vorsitzenden und aus zwei weiteren Mitgliedern aus dem Kreis der Rechtsanwälte bestehen. Jedem Senat gehört ferner eines der beiden Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwaltsanwärter an. Diese haben an den Verhandlungen und Entscheidungen des Senats nur unter der Voraussetzung mitzuwirken, dass ein Rechtsanwaltsanwärter Beschuldigter ist, wobei das betreffende Senatsmitglied entsprechend einer im Vorhinein in der Geschäftsverteilung (Abs. 4) zu treffenden Regelung an die Stelle eines der Mitglieder aus dem Kreis der Rechtsanwälte tritt; in dieser Zusammensetzung hat der Senat auch dann zu verhandeln und zu entscheiden, wenn die gegen einen Rechtsanwalt und einen Rechtsanwaltsanwärter wegen Beteiligung an demselben Disziplinarvergehen anhängigen Disziplinarverfahren gemeinsam geführt werden. Den Vorsitz führt der Präsident oder ein Vizepräsident, bei deren Verhinderung das Mitglied des Senats mit der längsten Amtsdauer; bei gleicher Amtsdauer ist das Lebensalter maßgeblich. Jedes Mitglied des Disziplinarrats darf mehreren Senaten angehören.
 (2) Wird ein Einleitungsbeschluss gefasst (§ 28 Abs. 2), so haben dem Senat zwei weitere Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwälte anzugehören (erweiteter Senat), wenn dies der Beschuldigte oder der Kammeranwalt innerhalb von sieben Tagen ab Zustellung des Einleitungsbeschlusses schriftlich beantragt.
 (3) Eine Entscheidung im erweiterten Senat hat ferner bei Beschlussfassungen über die Verhängung einstweiliger Maßnahmen zu ergehen, wenn
 - 1. dies vom Kammeranwalt zugleich mit seinem Antrag gemäß § 19 oder vom Rechtsanwalt innerhalb der ihm gemäß § 19 Abs. 2 erster Satz gesetzten Stellungnahmefrist beantragt oder
@@ -126,7 +126,7 @@ Die erweiterte Senatsbesetzung gilt diesfalls auch für Beschlussfassungen des D
 (6) Die Entscheidungen des Disziplinarrats (Erkenntnisse, Beschlüsse) werden mit einfacher Stimmenmehrheit gefaßt. Die Disziplinarstrafen der Streichung von der Liste und der Untersagung der Ausübung der Rechtsanwaltschaft darf der Disziplinarrat nur verhängen, die einstweilige Maßnahme der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft nur beschließen, wenn alle oder wenn im Fall der Entscheidung im erweiterten Senat mindestens vier Senatsmitglieder dafür stimmen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40190465","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 16","id":"NOR40221847","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
 **Dritter Abschnitt**
 **Disziplinarstrafen**
@@ -135,8 +135,8 @@ Die erweiterte Senatsbesetzung gilt diesfalls auch für Beschlussfassungen des D
 - 2. Geldbuße bis zum Betrag von 45 000 Euro; handelt es sich um einen schwerwiegenden, wiederholten oder systematischen Verstoß gegen die Bestimmungen der Rechtsanwaltsordnung, die der Verhinderung oder Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen, Geldbuße bis zum Betrag von 1 000 000 Euro;
 - 3. Untersagung der Ausübung der Rechtsanwaltschaft bis zur Dauer eines Jahres oder bei Rechtsanwaltsanwärtern Verlängerung der Dauer der praktischen Verwendung um höchstens ein Jahr;
 - 4. Streichung von der Liste.
-(2) Die Disziplinarstrafe der Untersagung der Ausübung der Rechtsanwaltschaft kann unter Bestimmung einer Probezeit von mindestens einem und höchstens drei Jahren ganz oder teilweise bedingt nachgesehen werden, soweit anzunehmen ist, daß ihre Androhung genügen werde, um den Beschuldigten von weiteren Disziplinarvergehen abzuhalten.
-(3) Neben der unbedingt ausgesprochenen oder zur Gänze bedingt nachgesehenen Disziplinarstrafe der Untersagung der Ausübung der Rechtsanwaltschaft kann auch eine Geldbuße verhängt werden.
+(2) Die Disziplinarstrafe der Untersagung der Ausübung der Rechtsanwaltschaft kann unter Bestimmung einer Probezeit von mindestens einem und höchstens drei Jahren ganz oder teilweise bedingt nachgesehen werden, soweit anzunehmen ist, daß ihre Androhung genügen werde, um den Beschuldigten von weiteren Disziplinarvergehen abzuhalten. In gleicher Weise kann unter den im ersten Satz genannten Voraussetzungen auch die Disziplinarstrafe der Geldbuße zur Gänze oder zum Teil bedingt nachgesehen werden.
+(3) Neben der unbedingt ausgesprochenen oder zur Gänze bedingt nachgesehenen Disziplinarstrafe der Untersagung der Ausübung der Rechtsanwaltschaft kann auch eine Geldbuße verhängt werden, die unter den Voraussetzungen des Abs. 2 erster Satz auch ganz oder teilweise bedingt nachgesehen werden kann.
 (4) Als Nebenstrafe kann unter Bedachtnahme auf die Art des Disziplinarvergehens das Verbot der Aufnahme von Rechtsanwaltsanwärtern zur praktischen Verwendung verhängt werden. Das Verbot ist nur für Zeiträume, in denen die Rechtsanwaltschaft tatsächlich ausgeübt wird, und höchstens für die Dauer eines Jahres auszusprechen.
 (5) Liegen einem Beschuldigten mehrere Disziplinarvergehen zur Last, so ist außer in den Fällen der Abs. 3 und 4 nur eine Disziplinarstrafe zu verhängen. Die §§ 31 und 40 StGB gelten sinngemäß.
 (6) Bei Verhängung der Strafe ist insbesondere auf die Größe des Verschuldens und der daraus entstandenen Nachteile, vor allem für die rechtsuchende Bevölkerung, bei Bemessung der Geldbuße auch auf die Einkommens- und Vermögensverhältnisse Bedacht zu nehmen.
@@ -155,27 +155,27 @@ Die erweiterte Senatsbesetzung gilt diesfalls auch für Beschlussfassungen des D
 § 18. Nach Verhängung der Disziplinarstrafe der Streichung von der Liste kann ein Rechtsanwalt erst dann erneut in die Liste einer Rechtsanwaltskammer eingetragen werden, wenn er seit der Streichung die Rechtsanwaltschaft insgesamt drei Jahre nicht ausgeübt hat. Wegen Vertrauensunwürdigkeit kann die erneute Eintragung auch nach Ablauf dieses Zeitraums von jeder Rechtsanwaltskammer verweigert werden (§ 5 Abs. 2 der Rechtsanwaltsordnung).
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40190466","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 19","id":"NOR40221848","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
 **Vierter Abschnitt**
 **Einstweilige Maßnahmen**
 § 19. (1) Der Disziplinarrat kann gegen einen Rechtsanwalt einstweilige Maßnahmen beschließen, wenn
-- 1. gegen den Rechtsanwalt als Beschuldigten oder Angeklagten (§ 48 Abs. 1 Z 1 und Z 2 StPO) ein Strafverfahren nach der StPO geführt wird oder
+- 1. gegen den Rechtsanwalt als Beschuldigten oder Angeklagten (§ 48 Abs. 1 Z 2 und 3 StPO) ein Strafverfahren nach der StPO geführt wird oder
 - 2. der Rechtsanwalt wegen einer strafbaren Handlung vom Gericht rechtskräftig verurteilt oder
 - 3. die Disziplinarstrafe der Streichung von der Liste ausgesprochen worden ist oder
 - 4. gegen den Rechtsanwalt ein Antrag auf Eröffnung eines Insolvenzverfahrens gestellt wird
 und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des dem Rechtsanwalt zur Last gelegten Disziplinarvergehens wegen zu besorgender schwerer Nachteile, besonders für die Interessen der rechtsuchenden Bevölkerung oder das Ansehen des Standes, erforderlich ist.
-(1a) Der Disziplinarrat kann weiters gegen einen Rechtsanwalt die einstweiligen Maßnahmen der Überwachung der Kanzleiführung durch den Ausschuß oder der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft beschließen, wenn vom Ausschuß unter Vorlage der betreffenden Unterlagen bestimmte Tatsachen angezeigt werden, auf Grund derer der Verdacht eines Disziplinarvergehens und die dringende Besorgnis besteht, daß die weitere Berufsausübung zu einer erheblichen Beeinträchtigung anvertrauten fremden Vermögens, insbesondere im Zusammenhang mit der Fremdgeldgebarung des Rechtsanwalts, führen könnte.
+(1a) Der Disziplinarrat kann weiters gegen einen Rechtsanwalt die einstweiligen Maßnahmen der Kontrolle der Kanzleiführung durch den Ausschuß oder der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft beschließen, wenn vom Ausschuß unter Vorlage der betreffenden Unterlagen bestimmte Tatsachen angezeigt werden, auf Grund derer der Verdacht eines Disziplinarvergehens und die dringende Besorgnis besteht, daß die weitere Berufsausübung zu einer erheblichen Beeinträchtigung anvertrauten fremden Vermögens, insbesondere im Zusammenhang mit der Fremdgeldgebarung des Rechtsanwalts, führen könnte.
 (2) Vor der Beschlußfassung über eine einstweilige Maßnahme muß der Rechtsanwalt Gelegenheit zur Stellungnahme zu den gegen ihn erhobenen Anschuldigungen sowie zu den Voraussetzungen für die Anordnung einer einstweiligen Maßnahme gehabt haben; eine mündliche Verhandlung hat dann stattzufinden, wenn dies der Disziplinarrat für erforderlich erachtet oder der Rechtsanwalt beantragt. Hievon kann bei Gefahr im Verzug abgesehen werden, doch ist in diesem Fall dem Rechtsanwalt nach der Beschlußfassung unverzüglich Gelegenheit zur Stellungnahme zu geben.
 (3) Einstweilige Maßnahmen sind:
 - 1. bei Rechtsanwälten
-  - a) die Überwachung der Kanzleiführung durch den Ausschuß der Rechtsanwaltskammer;
+  - a) die Kontrolle der Kanzleiführung durch den Ausschuß der Rechtsanwaltskammer;
   - b) die Entziehung des Vertretungsrechts vor bestimmten oder allen Gerichten, Staatsanwaltschaften oder Verwaltungsbehörden;
   - c) das vorläufige Verbot der Aufnahme von Rechtsanwaltsanwärtern zur praktischen Verwendung;
   - d) die vorläufige Untersagung der Ausübung der Rechtsanwaltschaft;
 - 2. bei Rechtsanwaltsanwärtern die Entziehung des Rechts, einen Rechtsanwalt vor bestimmten oder allen Gerichten, Staatsanwaltschaften oder Verwaltungsbehörden zu vertreten.
 (4) Einstweilige Maßnahmen sind aufzuheben, zu ändern oder durch eine andere zu ersetzen, wenn sich ergibt, daß die Voraussetzungen für die Anordnung nicht oder nicht mehr vorliegen oder sich die Umstände wesentlich geändert haben. Die nach Abs. 1 Z 1, 4 oder Abs. 1a beschlossene einstweilige Maßnahme der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft tritt spätestens nach sechs Monaten außer Kraft. Sie kann aber mit Beschluß des Disziplinarrats verlängert werden, wenn dies zur Vermeidung von schweren Nachteilen für die Interessen der rechtsuchenden Bevölkerung unbedingt erforderlich ist, und tritt auch in diesem Fall jeweils spätestens nach weiteren sechs Monaten außer Kraft.
-(5) Mit der rechtskräftigen Beendigung des Disziplinarverfahrens treten einstweilige Maßnahmen unbeschadet des § 72 Abs. 3 jedenfalls außer Kraft.
+(5) Mit der rechtskräftigen Beendigung des Disziplinarverfahrens treten einstweilige Maßnahmen jedenfalls außer Kraft.
 (6) Beschlüsse über einstweilige Maßnahmen sind dem Rechtsanwalt, dem Kammeranwalt sowie der Oberstaatsanwaltschaft zuzustellen und dem Ausschuß der Rechtsanwaltskammer mitzuteilen.
 (7) Einstweilige Maßnahmen sind bei der Verhängung von Disziplinarstrafen angemessen zu berücksichtigen. Die Zeit, während der die Ausübung der Rechtsanwaltschaft vorläufig untersagt war, ist auf die Disziplinarstrafe der Untersagung der Ausübung der Rechtsanwaltschaft, die Zeit, während der die Aufnahme von Rechtsanwaltsanwärtern zur praktischen Verwendung vorläufig verboten war, auf das mit einer Disziplinarstrafe verbundene Verbot der Aufnahme von Rechtsanwaltsanwärtern anzurechnen.
 
@@ -321,21 +321,16 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 38. (1) Mit dem Erkenntnis ist der Beschuldigte freizusprechen oder des ihm zur Last gelegten Disziplinarvergehens schuldig zu erkennen.
 (2) Wird der Beschuldigte eines Disziplinarvergehens schuldig erkannt, so ist im Erkenntnis ausdrücklich auszusprechen, welche Pflichten seines Berufes er verletzt oder welche Beeinträchtigung der Ehre oder des Ansehens des Standes er durch sein Verhalten begangen hat. Außerdem hat ein solches Erkenntnis auszusprechen, welche Disziplinarstrafe verhängt wird und daß der Beschuldigte die Kosten des Disziplinarverfahrens ganz oder zum Teil zu ersetzen hat.
 
-## § 39
-<!-- {"label":"§ 39","id":"NOR12035280","since":"1991-01-01"} -->
-
-§ 39. Im Fall eines Schuldspruchs kann auch von der Verhängung einer Disziplinarstrafe abgesehen werden, wenn nach den Umständen des Falles und nach der Persönlichkeit des Beschuldigten angenommen werden kann, daß ein Schuldspruch allein genügen werde, den Beschuldigten von weiteren Disziplinarvergehen abzuhalten.
-
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12035281","since":"1991-01-01"} -->
 
 § 40. Das Erkenntnis ist samt dessen wesentlichen Gründen sogleich zu verkünden; je eine Ausfertigung samt Entscheidungsgründen sowie je eine Abschrift des Verhandlungsprotokolls sind ehestens dem Beschuldigten, dem Kammeranwalt und der Oberstaatsanwaltschaft zuzustellen. Eine Ausfertigung des Erkenntnisses ist dem Ausschuß der Rechtsanwaltskammer zu übermitteln. Der Anzeiger ist nach Rechtskraft des Erkenntnisses zu verständigen, hinsichtlich welcher der von ihm angezeigten Tathandlungen und aus welchen, in gedrängter Form darzulegenden Gründen der Rechtsanwalt freigesprochen oder schuldig erkannt wurde.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12035282","since":"1991-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40221858","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
 § 41. (1) Nach Rechtskraft des Disziplinarerkenntnisses ist die Höhe der vom Beschuldigten zu ersetzenden Kosten (Pauschalkosten und Barauslagen) vom Vorsitzenden des Senats mit Beschluß festzusetzen.
-(2) Die Pauschalkosten sind nach Maßgabe des Umfangs und des Ausgangs des Verfahrens unter Vermeidung unbilliger Härten zu bemessen; sie dürfen 5 vH des im § 16 Abs. 1 Z 2 genannten Betrags nicht übersteigen.
+(2) Die Pauschalkosten sind nach Maßgabe des Umfangs und des Ausgangs des Verfahrens unter Vermeidung unbilliger Härten zu bemessen; sie dürfen 5 vH des im § 16 Abs. 1 Z 2 erster Fall genannten Betrags nicht übersteigen.
 (3) Die Barauslagen des Disziplinarverfahrens erster und zweiter Instanz hat die Rechtsanwaltskammer am Sitz des Disziplinarrats vorläufig zu tragen.
 (4) Wird der Beschuldigte freigesprochen oder sind die Verfahrenskosten uneinbringlich, so hat die Rechtsanwaltskammer, die die Barauslagen vorläufig getragen hat, diese endgültig zu tragen, in den Fällen der §§ 6 und 25 jedoch diejenige, in deren Liste der Rechtsanwalt eingetragen ist.
 
@@ -498,14 +493,14 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 68. Sind Geldbußen oder die vom Beschuldigten zu ersetzenden Kosten zwangsweise einzubringen, so ist vom Ausschuß der Rechtsanwaltskammer ein Rückstandsausweis auszufertigen, der einen Exekutionstitel im Sinn des § 1 der Exekutionsordnung bildet. Sind sie uneinbringlich, so hat dies der Ausschuß festzustellen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12035310","since":"1991-01-01"} -->
+<!-- {"label":"§ 69","id":"NOR40221859","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
-§ 69. Ist eine Entscheidung, mit der die Streichung von der Liste oder die Untersagung der Ausübung der Rechtsanwaltschaft ausgesprochen wurde, zu vollziehen, so hat der Ausschuß für den Rechtsanwalt unverzüglich und tunlichst nach dessen Anhörung einen mittlerweiligen Stellvertreter zu bestellen.
+§ 69. Ist eine Entscheidung, mit der die Streichung von der Liste oder die Untersagung der Ausübung der Rechtsanwaltschaft ausgesprochen wurde, zu vollziehen, so hat der Ausschuß für den Rechtsanwalt unverzüglich und tunlichst nach dessen Anhörung einen Kammerkommissär zu bestellen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40190469","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 70","id":"NOR40221860","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
-§ 70. (1) In den Fällen des § 69 hat der Ausschuß dem Bundesministerium für Justiz und den Präsidenten des Obersten Gerichtshofs, des Verfassungsgerichtshofs, des Verwaltungsgerichtshofs sowie der Oberlandesgerichte die über den Rechtsanwalt verhängte Disziplinarstrafe sowie die Bestellung des mittlerweiligen Stellvertreters mitzuteilen. Außerdem sind diese Umstände im Internet auf der Website des Österreichischen Rechtsanwaltskammertags (http://www.rechtsanwaelte.at) und im „Österreichischen Anwaltsblatt“ bekanntzumachen.
+§ 70. (1) In den Fällen des § 69 hat der Ausschuß dem Bundesministerium für Justiz und den Präsidenten des Obersten Gerichtshofs, des Verfassungsgerichtshofs, des Verwaltungsgerichtshofs sowie der Oberlandesgerichte die über den Rechtsanwalt verhängte Disziplinarstrafe sowie die Bestellung des Kammerkommissärs mitzuteilen. Außerdem sind diese Umstände im Internet auf der Website des Österreichischen Rechtsanwaltskammertags (http://www.rechtsanwaelte.at) und im „Österreichischen Anwaltsblatt“ bekanntzumachen.
 (2) In den Fällen der Entziehung des Vertretungsrechts vor bestimmten oder allen Gerichten, Staatsanwaltschaften oder Verwaltungsbehörden und der Entziehung des Rechts, einen Rechtsanwalt vor bestimmten oder allen Gerichten, Staatsanwaltschaften oder Verwaltungsbehörden zu vertreten, sind die betreffenden Gerichte, Staatsanwaltschaften oder Verwaltungsbehörden, soweit dies erforderlich ist, zu verständigen.
 (3) In den Fällen einer rechtskräftigen Verurteilung wegen eines Verstoßes gegen eine Bestimmung, die der Verhinderung oder Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dient, hat der Ausschuss Art und Wesen des Verstoßes, die Identität des Rechtsanwalts und die über diesen verhängte Disziplinarstrafe unverzüglich und allgemein zugänglich auf der Website der Rechtsanwaltskammer bekanntzumachen und diese Veröffentlichung für einen Zeitraum von zumindest fünf Jahren bereitzustellen. Die Bekanntmachung der Identität des Rechtsanwalts hat zu unterbleiben, wenn der Ausschuss nach einer fallbezogenen Prüfung zum Ergebnis gelangt, dass eine solche Veröffentlichung unverhältnismäßig wäre. Diesfalls hat eine Bekanntmachung in anonymisierter Form unter sinngemäßer Anwendung des § 15 Abs. 4 OGH-Gesetz zu erfolgen, soweit sich nicht auch eine solche anonymisierte Veröffentlichung wegen der Geringfügigkeit der verhängten Disziplinarstrafe als unverhältnismäßig erweisen würde.
 
