@@ -111,14 +111,15 @@ language_status: "official"
 (2) Niedergelassene europäische Rechtsanwälte haben der Rechtsanwaltskammer unverzüglich das Ruhen oder Erlöschen der Berechtigung zur Ausübung der Rechtsanwaltschaft im Herkunftsstaat, den Wechsel der Berufsorganisation, der sie im Herkunftsstaat angehören, sowie jede Änderung ihrer Berufsbezeichnung im Herkunftsstaat mitzuteilen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40153070","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40221881","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
 **Berufliche Stellung**
-§ 13. Niedergelassene europäische Rechtsanwälte haben die Stellung eines in die Liste der Rechtsanwälte eingetragenen Rechtsanwalts. Sie sind jedoch nicht befugt,
+§ 13. (1) Niedergelassene europäische Rechtsanwälte haben die Stellung eines in die Liste der Rechtsanwälte eingetragenen Rechtsanwalts. Sie sind jedoch nicht befugt,
 - 1. zu einem Organ der Rechtsanwaltskammer, des Österreichischen Rechtsanwaltskammertags, des Disziplinarrats sowie zum Anwaltsrichter oder Kammeranwalt gewählt zu werden;
 - 2. Rechtsanwaltsanwärter auszubilden;
-- 3. zum Verfahrenshilfe-Rechtsanwalt, Verfahrenshilfe-Verteidiger oder Amtsverteidiger bestellt zu werden; niedergelassene europäische Rechtsanwälte haben daher auch keinen Anspruch auf Verwendung der Pauschalvergütung für ihre Alters-, Berufsunfähigkeits- und Hinterbliebenenversorgung;
-- 4. als Organ des Österreichischen Rechtsanwaltskammertags Urkunden in das anwaltliche Urkundenarchiv (§ 91c und § 91d GOG) einzustellen.
+- 3. zum Verfahrenshilfe-Rechtsanwalt, Verfahrenshilfe-Verteidiger oder Amtsverteidiger bestellt zu werden; niedergelassene europäische Rechtsanwälte haben daher auch keinen Anspruch auf Verwendung der Pauschalvergütung für ihre Alters-, Berufsunfähigkeits- und Hinterbliebenenversorgung.
+(Anm.: Z 4 aufgehoben durch Art 4 Z 1, BGBl. I Nr. 19/2020)
+(2) Soweit dies im Interesse des betroffenen niedergelassenen Rechtsanwalts oder seiner Mandanten notwendig erscheint, sind im Fall einer vorübergehenden Verhinderung des niedergelassenen europäischen Rechtsanwalts an der Berufsausübung aufgrund einer Erkrankung oder einer Abwesenheit sowie bei Erlöschen oder Ruhen der Berechtigung zur Ausübung der Rechtsanwaltschaft im Herkunftsstaat die §§ 34a und 34b RAO sinngemäß anzuwenden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40007631","since":"2000-05-24"} -->
@@ -302,12 +303,12 @@ language_status: "official"
 § 36. Bei dem nach § 7 der Rechtsanwaltsordnung vor Eintragung in die Liste der Rechtsanwälte abzulegenden Gelöbnis entfallen für Personen ohne österreichische Staatsangehörigkeit der Hinweis auf die staatsbürgerliche Ehre sowie das Treuegelöbnis auf die Republik Österreich. Dies gilt auch für die Eintragung in die Liste der niedergelassenen europäischen Rechtsanwälte.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40177150","since":"2016-01-01","amended_by":"BGBl. I Nr. 156/2015"} -->
+<!-- {"label":"§ 37","id":"NOR40221882","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
 **4. Teil**
 **Zusammenarbeit, Verkehr mit zuständigen Stellen, Bezeichnungen**
 **Zusammenarbeit mit den zuständigen Stellen in anderen Staaten**
-§ 37. (1) Die Rechtsanwaltskammern haben Amtshilfe zu leisten, wenn die zuständige Stelle des Herkunftsstaats hierum unter Berufung auf die Richtlinie 98/5/EG, auf die Richtlinie 77/249/EWG, auf die Richtlinie 2005/36/EG, auf die Richtlinie 2005/60/EG oder auf die Richtlinie 2006/123/EG ersucht.
+§ 37. (1) Die Rechtsanwaltskammern haben Amtshilfe zu leisten, wenn die zuständige Stelle des Herkunftsstaats hierum unter Berufung auf die Richtlinie 98/5/EG, auf die Richtlinie 77/249/EWG, auf die Richtlinie 2005/36/EG, auf die Richtlinie (EU) 2015/849 oder auf die Richtlinie 2006/123/EG ersucht.
 (2) Im Fall eines von der zuständigen Stelle des Herkunftsstaats im Weg des Internal Market Information Systems (§ 2 Z 1 IMI-Gesetz) an die Rechtsanwaltsprüfungskommission gestellten Ersuchens um Verwaltungszusammenarbeit hat das Bundesministerium für Justiz die Rechtsanwaltsprüfungskommission bei der technischen Abwicklung zu unterstützen.
 
 ## § 37a
@@ -341,9 +342,10 @@ elektronisch zugänglich sind und in regelmäßigen Abständen aktualisiert werd
 § 40. International tätige Rechtsanwälte dürfen in Österreich gewerbsmäßig Rechtsdienstleistungen nur in Form der Erteilung von Rechtsberatung über das nationale Recht ihres Heimatstaats und internationales Recht, ausgenommen das Recht des Europäischen Wirtschaftsraums und der Europäischen Union, wie ein in die Liste der Rechtsanwälte einer österreichischen Rechtsanwaltskammer eingetragener Rechtsanwalt erbringen, wobei sie den sich aus den Bestimmungen dieses Teils ergebenden Beschränkungen unterliegen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40094958","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 41","id":"NOR40221883","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
 
-§ 41. Zur Erbringung einer Rechtsdienstleistung nach § 40 dürfen sich international tätige Rechtsanwälte nur auf Ersuchen eines Klienten zeitlich beschränkt zur Erbringung einer genau umgrenzten Dienstleistung in Österreich aufhalten. § 8 ist sinngemäß anzuwenden.
+§ 41. (1) Zur Erbringung einer Rechtsdienstleistung nach § 40 dürfen sich international tätige Rechtsanwälte nur auf Ersuchen eines Klienten zeitlich beschränkt zur Erbringung einer genau umgrenzten Dienstleistung in Österreich aufhalten. § 8 ist sinngemäß anzuwenden.
+(2) Die Zulässigkeit sowie das mögliche Ausmaß einer Beteiligung eines international tätigen Rechtsanwalts an einer in die Liste der Rechtsanwalts-Gesellschaften einer Rechtsanwaltskammer eingetragenen Rechtsanwalts-Gesellschaft richten sich nach den dazu von der Republik Österreich in internationalen Handelsabkommen oder gleichartigen völkerrechtlichen Verträgen eingegangenen Verpflichtungen; die Anteile und Stimmrechte der international tätigen Rechtsanwälte dürfen dabei das Ausmaß von insgesamt 25 vH jedenfalls nicht übersteigen. Eine Erweiterung der inhaltlichen Befugnisse des international tätigen Rechtsanwalts in Österreich (§ 40) ist mit einer solchen Beteiligung nicht verbunden.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40094959","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
