@@ -121,14 +121,15 @@ language_status: "official"
 § 8. Der Verpflegungsbeitrag gemäß § 2 Z 3 hat die Kosten der Verpflegung einschließlich der Verabreichung zu umfassen. Der Verpflegungsbeitrag ist vom Leiter des Schülerheimes oder vom Leiter der Schule festzusetzen, wobei dieser Beitrag höchstens kostendeckend sein darf.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40021602","since":"2001-09-01","amended_by":"BGBl. II Nr. 301/2001"} -->
+<!-- {"label":"§ 8a","id":"NOR40221913","since":"2020-04-02","amended_by":"BGBl. II Nr. 128/2020"} -->
 
 **Übergangsbestimmungen**
 § 8a. (1) Sofern die Beiträge gemäß § 5 Abs. 1 oder § 7a Abs. 1 Z 4 auf Grund dieser Verordnung den vorgeschriebenen Beitrag für bereits im Schuljahr 2000/2001 angemeldete Schüler um mehr als 10 vH übersteigen, ist für das Schuljahr 2001/2002 ein gegenüber dem Schuljahr 2000/2001 um 10 vH erhöhter Beitrag zu entrichten.
 (2) Sofern die Beiträge gemäß § 7a Abs. 1 Z 1 bis 3 auf Grund dieser Verordnung den vorgeschriebenen Beitrag für bereits im Schuljahr 2000/2001 angemeldete Schüler um mehr als 10 vH übersteigen, ist für das Schuljahr 2001/2002 ein gegenüber dem Schuljahr 2000/2001 um 10 vH erhöhter und für das Schuljahr 2002/2003 ein gegenüber dem Schuljahr 2001/2002 um 10 vH erhöhter Beitrag zu entrichten.
+(3) Für Schülerinnen und Schüler, die aufgrund der Einschränkung des Unterrichts in Schulgebäuden wegen der Corona/COVID-19-Pandemie im Schuljahr 2019/20 Leistungen, für welche Beiträge nach dieser Verordnung zu zahlen sind, nicht in Anspruch nehmen konnten, sind ab dem Beitragsmonat April 2020 bis zu jenem Monatsersten, an welchem der Unterricht wieder uneingeschränkt stattfindet, keine Beiträge zu entrichten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40164231","since":"2014-07-31","amended_by":"BGBl. II Nr. 190/2014"} -->
+<!-- {"label":"§ 9","id":"NOR40221914","since":"2020-04-02","amended_by":"BGBl. II Nr. 128/2020"} -->
 
 **4. ABSCHNITT**
 **Schlussbestimmungen**
@@ -143,3 +144,4 @@ language_status: "official"
 - 1. § 1 Abs. 1 Z 2 hinsichtlich der Beiträge an den genannten Einrichtungen mit Ausnahme der in öffentliche Pädagogische Hochschulen eingegliederten Praxisschulen, § 1 Abs. 2, § 5 Abs. 1 Z 1, 2, 3 und 4, § 5 Abs. 2, § 6 Abs. 2 sowie § 7a Abs. 1 Z 1, 2, 3 und 4 treten mit 1. September 2007 in Kraft,
 - 2. § 1 Abs. 1 Z 2 hinsichtlich der Beiträge an den in öffentliche Pädagogische Hochschulen eingegliederten Praxisschulen tritt mit 1. Oktober 2007 in Kraft.
 (5) § 6 Abs. 2 sowie § 7a Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 190/2014 treten mit 1. August 2014 in Kraft.
+(6) § 8a Abs. 3 dieser Verordnung in der Fassung BGBl. II Nr. 128/2020 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
