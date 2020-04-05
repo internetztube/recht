@@ -790,6 +790,14 @@ begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstraf
 (4) Bis zur Erlassung einer Verordnung gemäß § 49 Abs. 4 sind die Bestimmungen der Seilbahnüberprüfungs-Verordnung (SeilbÜV 1995) vom 7. April 1995, BGBl. Nr. 253, anzuwenden.
 (5) Für Baugenehmigungsverfahren, die bereits am Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 79/2018 anhängig sind, können bis zur Betriebsbewilligung, längstens jedoch bis zum 30. Juni 2019, die Bestimmungen über den Sicherheitsbericht in der Fassung BGBl. I Nr. 40/2012 angewendet werden.
 
+## § 121
+<!-- {"label":"§ 121","id":"NOR40222681","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+
+**Bestimmungen in Zusammenhang mit der COVID-19-Krise**
+§ 121. (1) Der Ablauf der in den §§ 26 Z 2, 27 Z 2, 28 Abs. 1 und 3, 43 Abs. 2, 49 Abs. 1 und 51 Abs. 1 sowie in der Seilbahnüberprüfungs-Verordnung 2013, BGBl. II Nr. 375/2013, geregelten Fristen, welche nach dem 13. März 2020 ablaufen würden, wird bis zum 30. April 2020 gehemmt.
+(2) Der Ablauf von Fristen zur Erfüllung von Nebenbestimmungen bzw. Vorschreibungen, welche mit Bescheiden gemäß der §§ 48 Abs. 1, 99 oder 105 festgesetzt worden sind und nach dem 13. März 2020 ablaufen würden, wird bis zum 30. April 2020 gehemmt.
+(3) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie wird ermächtigt, durch Verordnung den in Abs. 1 und 2 genannten Zeitpunkt bis längstens 31. Dezember 2020 zu verlängern, soweit dies aufgrund von Maßnahmen zur Verhinderung der Verbreitung von COVID-19 erforderlich ist. Es können dabei auch Ausnahmen von der Fristenhemmung für bestimmte Fälle vorgesehen werden, soweit dies im Hinblick auf die Sicherheit und Ordnung des Seilbahnbetriebes erforderlich ist.
+
 ## § 122
 <!-- {"label":"§ 122","id":"NOR40209267","since":"2018-12-01","amended_by":"BGBl. I Nr. 79/2018"} -->
 
