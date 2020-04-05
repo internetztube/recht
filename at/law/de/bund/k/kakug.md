@@ -957,6 +957,15 @@ Diese Dokumentation muss jedenfalls auch statistische Auswertungen ermöglichen.
 
 § 42e. Im Falle eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a bis d des Wehrgesetzes 2001, BGBl. I Nr. 146/2001, kann von krankenanstaltenrechtlichen Bestimmungen zum Zweck der Aufrechterhaltung der Sanitätsversorgung aus zwingenden Notwendigkeiten abgewichen werden.
 
+## § 42f
+<!-- {"label":"§ 42f","id":"NOR40222429","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+
+**Hauptstück H**
+**Sonderbestimmungen für Krisensituationen**
+§ 42f. (1) Die Landesgesetzgebung kann für den Fall einer Epidemie, Pandemie, terroristischen Bedrohung, kriegerischen Auseinandersetzung oder sonstigen Krisensituation vorsehen, dass durch Verordnung der Landesregierung Ausnahmen von den Anforderungen der in Umsetzung der §§ 2a bis 5, 6a bis 7b, 8 Abs. 1, 8a und 8b, 8d, 8f und 8g, 10a, 11a bis 11 d, 12, 19a, 21 und 26 ergangenen Ausführungsbestimmungen zulässig sind, wenn und solange dies auf Grund der besonderen Situation erforderlich ist und der Schutz des Lebens und der Gesundheit von Menschen gewahrt bleibt.
+(2) Die Landesgesetzgebung hat vorzusehen, dass derartige Verordnungen für höchstens sechs Monate gelten.
+(3) Diese Bestimmung tritt sechs Monate nach ihrem Inkrafttreten außer Kraft.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40179635","since":"2016-02-24","amended_by":"BGBl. I Nr. 3/2016"} -->
 
