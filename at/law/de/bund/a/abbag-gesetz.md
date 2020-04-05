@@ -47,11 +47,11 @@ language_status: "official"
 (7) § 66, § 67 und § 69 Insolvenzordnung – IO, RGBl. Nr. 337/1914, und die Bestimmungen des Unternehmensreorganisationsgesetzes – URG, BGBl. I Nr 114/1997, sind auf die ABBAG nicht anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40175656","since":"2015-07-01","amended_by":"BGBl. I Nr. 127/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40222325","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Bestellung der Organe**
-§ 3. (1) Die Geschäftsführung der Gesellschaft obliegt dem von der Generalversammlung auf Vorschlag des Bundesministers für Finanzen im Einvernehmen mit dem Bundeskanzler zu bestellenden Geschäftsführer. Die Bestimmungen des Stellenbesetzungsgesetzes, BGBl. I Nr. 26/1998, finden Anwendung. Erster Geschäftsführer ist für die vertraglich mit der Gesellschaft vereinbarte Funktionsdauer der bei Umwandlung gemäß § 1 bestellte Vorstand.
-(2) Bei der Gesellschaft ist ein Aufsichtsrat einzurichten. Die näheren Regelungen sind in der Satzung der Gesellschaft festzulegen. Der nicht auf Arbeitnehmer entfallende Teil der Mitglieder des Aufsichtsrates ist auf Vorschlag des Bundesministers für Finanzen im Einvernehmen mit dem Bundeskanzler zu bestellen.
+§ 3. (1) Die Geschäftsführung der Gesellschaft obliegt dem von der Generalversammlung auf Vorschlag des Bundesministers für Finanzen im Einvernehmen mit dem Vizekanzler zu bestellenden Geschäftsführer. Die Bestimmungen des Stellenbesetzungsgesetzes, BGBl. I Nr. 26/1998, finden Anwendung. Erster Geschäftsführer ist für die vertraglich mit der Gesellschaft vereinbarte Funktionsdauer der bei Umwandlung gemäß § 1 bestellte Vorstand.
+(2) Bei der Gesellschaft ist ein Aufsichtsrat einzurichten. Die näheren Regelungen sind in der Satzung der Gesellschaft festzulegen. Der nicht auf Arbeitnehmer entfallende Teil der Mitglieder des Aufsichtsrates ist auf Vorschlag des Bundesministers für Finanzen im Einvernehmen mit dem Vizekanzler zu bestellen.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40221426","since":"2020-03-16"} -->
@@ -61,12 +61,12 @@ language_status: "official"
 (2) Die Bevollmächtigung ist zwischen Vollmachtgeber und Bevollmächtigtem im Einzelnen vertraglich zu regeln.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40221427","since":"2020-03-16","amended_by":"BGBl. I Nr. 12/2020"} -->
+<!-- {"label":"§ 3b","id":"NOR40222326","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Richtlinien zur Gewährung von finanziellen Maßnahmen**
 § 3b. (1) Finanzielle Maßnahmen gemäß § 2 Abs. 2 Z 7 dürfen nur zu Gunsten von Unternehmen gesetzt werden, die ihren Sitz oder eine Betriebsstätte in Österreich haben und ihre wesentliche operative Tätigkeit in Österreich ausüben.
 (2) Auf die Gewährung von finanziellen Maßnahmen besteht kein Rechtsanspruch.
-(3) Der Bundesminister für Finanzen hat unter Beachtung der geltenden Vorgaben des EU-Beihilfenrechtes per Verordnung Richtlinien zu erlassen, die insbesondere nachstehende Regelungen zu enthalten haben:
+(3) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Vizekanzler unter Beachtung der geltenden Vorgaben des EU-Beihilfenrechtes per Verordnung Richtlinien zu erlassen, die insbesondere nachstehende Regelungen zu enthalten haben:
 - 1. Festlegung des Kreises der begünstigten Unternehmen,
 - 2. Ausgestaltung und Verwendungszweck der finanziellen Maßnahmen,
 - 3. Höhe der finanziellen Maßnahmen,
@@ -100,10 +100,11 @@ language_status: "official"
 § 6. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der Befreiung von Gebühren nach dem GGG 1984 gemäß § 5 der Bundesminister für Justiz, hinsichtlich des § 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40221428","since":"2020-03-16","amended_by":"BGBl. I Nr. 12/2020"} -->
+<!-- {"label":"§ 6a","id":"NOR40222327","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Tochtergesellschaften**
-§ 6a. Auf Tochtergesellschaften, die von der Gesellschaft gemäß § 2a gegründet werden, sind die Bestimmungen dieses Gesetzes sinngemäß anzuwenden.
+§ 6a. (1) Auf Tochtergesellschaften, die von der Gesellschaft gemäß § 2 Abs. 2a gegründet werden, sind die Bestimmungen dieses Gesetzes sinngemäß anzuwenden.
+(2) Über Auftrag des Bundesministers für Finanzen wurde gemäß § 2 Abs. 2a die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG) gegründet und dieser die Erbringung der Dienstleistungen und finanziellen Maßnahmen gemäß § 2 Abs. 2 Z 7 übertragen. Der Bund stattet die COFAG so aus, dass diese in der Lage ist, kapital- und liquiditätsstützende Maßnahmen, die ihr gemäß § 2 Abs. 2 Z 7 übertragen wurden, bis zu einem Höchstbetrag von 15 Milliarden Euro zu erbringen und ihre finanziellen Verpflichtungen zu erfüllen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40175658","since":"2015-11-07","amended_by":"BGBl. I Nr. 127/2015"} -->
