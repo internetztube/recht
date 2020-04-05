@@ -453,7 +453,7 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (2) Am Tag des Inkrafttretens dieses Bundesgesetzes, in der Fassung BGBl. Nr. 129/1993, anhängige Verfahren sind nach der bis zum Inkrafttreten des Bundesgesetzes BGBl. Nr. 129/1993 geltenden Rechtslage zu Ende zu führen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40216010","since":"2019-08-01","amended_by":"BGBl. I Nr. 83/2019"} -->
+<!-- {"label":"§ 21","id":"NOR40222680","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Wirksamkeitsbeginn und Vollziehung**
 § 21. (1) Mit der Vollziehung, ausgenommen § 1 Abs. 3, ist der Bundesminister für Verkehr, Innovation und Technologie betraut.
@@ -463,7 +463,7 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (5) Der Entfall des § 16 Abs. 6 und §16 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 treten mit 1. Jänner 2014 in Kraft.
 (6) § 3 Abs. 1 Z 3 und § 15 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2014 treten mit 1. September 2014 in Kraft.
 (7) § 18a Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
-(8) Die §§ 3 Abs. 1 Z 2 und 3, 5 Abs. 2b, 2c, 4, 5a, 7 und 8 Z 1, 5 und 7, 6 Abs. 1 und 2, 10 Abs. 4 und 6, 13 Abs. 3 und 4, 14 Abs. 4, 16 Abs. 2 und 19 Abs. 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2019 treten mit 1. September 2020 in Kraft. §§ 14 Abs. 1a und 1b treten mit 1. Jänner 2020 in Kraft. 19 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2019 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(8) Die §§ 3 Abs. 1 Z 2 und 3, 5 Abs. 2b, 2c, 4, 5a, 7 und 8 Z 1, 5 und 7, 6 Abs. 1 und 2, 10 Abs. 4 und 6, 13 Abs. 3 und 4, 14 Abs. 4, 16 Abs. 2 und 19 Abs. 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2019 treten mit 1. Jänner 2021 in Kraft. §§ 14 Abs. 1a und 1b treten mit 1. Jänner 2020 in Kraft. 19 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2019 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40147518","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->

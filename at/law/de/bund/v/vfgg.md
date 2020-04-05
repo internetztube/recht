@@ -743,9 +743,9 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 (2) Das Erkenntnis ist auch der Verwaltungsbehörde, die die Verordnung erlassen hat, und der zuständigen obersten Verwaltungsbehörde des Bundes oder des Landes zuzustellen. Lautet es auf Aufhebung, so muss in der gemäß Art. 139 Abs. 5 B-VG zu erlassenden Kundmachung zum Ausdruck gebracht werden, dass die Verordnung oder bestimmte Stellen derselben durch das genau zu bezeichnende Erkenntnis des Verfassungsgerichtshofes aufgehoben worden ist bzw. sind.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40221568","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 60","id":"NOR40222465","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
-§ 60. Auf Antrag der zuständigen obersten Verwaltungsbehörde des Bundes bzw. des Landes kann der Verfassungsgerichtshof die in einem aufhebenden Erkenntnis bestimmte Frist gemäß Art. 139 Abs. 5 BVG erstrecken, wenn im Fall außergewöhnlicher Verhältnisse aus rechtlichen oder tatsächlichen Gründen nicht rechtzeitig eine neue Verordnung erlassen werden kann. Die nach Art. 139 Abs. 5 BVG im Falle, dass gesetzliche Vorkehrungen erforderlich sind, zulässige Frist darf dadurch nicht überschritten werden. Der Verfassungsgerichtshof entscheidet in nichtöffentlicher Sitzung durch Beschluss.
+§ 60. Im Fall außergewöhnlicher Verhältnisse kann der Verfassungsgerichtshof auf Antrag der zuständigen obersten Verwaltungsbehörde des Bundes oder des Landes die in einem aufhebenden Erkenntnis für das Außerkrafttreten bestimmte Frist gemäß Art. 139 Abs. 5 BVG erstrecken, wenn die erforderlichen rechtlichen Vorkehrungen aus rechtlichen oder tatsächlichen Gründen nicht innerhalb dieser Frist getroffen werden können. Die Höchstdauer der Fristen gemäß Art. 139 Abs. 5 BVG darf dadurch nicht überschritten werden. Der Verfassungsgerichtshof entscheidet in nichtöffentlicher Sitzung durch Beschluss. Ein Beschluss des Verfassungsgerichtshofes, mit dem die im aufhebenden Erkenntnis bestimmte Frist gemäß Art. 139 Abs. 5 BVG erstreckt wird, verpflichtet die zuständige oberste Behörde des Bundes oder des Landes zur unverzüglichen Kundmachung dieses Ausspruches.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40147888","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -810,9 +810,9 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 (2) Das Erkenntnis ist auch dem Bundeskanzler oder dem zuständigen Landeshauptmann zuzustellen. Lautet es auf Aufhebung, so muss in der gemäß Art. 140 Abs. 5 B-VG zu erlassenden Kundmachung zum Ausdruck gebracht werden, dass das Gesetz oder bestimmte Stellen desselben durch das genau zu bezeichnende Erkenntnis des Verfassungsgerichtshofes aufgehoben worden ist bzw. sind.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40221569","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 64a","id":"NOR40222466","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
-§ 64a. Auf Antrag der Bundesregierung bzw. der Landesregierung kann der Verfassungsgerichtshof die in einem aufhebenden Erkenntnis bestimmte Frist gemäß Art. 140 Abs. 5 BVG erstrecken, wenn im Fall außergewöhnlicher Verhältnisse ein neues Gesetz aus rechtlichen oder tatsächlichen Gründen nicht rechtzeitig erlassen werden kann. Die nach Art. 140 Abs. 5 BVG zulässige Frist darf dadurch nicht überschritten werden. Der Verfassungsgerichtshof entscheidet in nichtöffentlicher Sitzung durch Beschluss.
+§ 64a. Im Fall außergewöhnlicher Verhältnisse kann der Verfassungsgerichtshof auf Antrag der Bundesregierung oder der Landesregierung die in einem aufhebenden Erkenntnis für das Außerkrafttreten bestimmte Frist gemäß Art. 140 Abs. 5 BVG erstrecken, wenn die erforderlichen gesetzlichen Vorkehrungen aus rechtlichen oder tatsächlichen Gründen nicht innerhalb dieser Frist getroffen werden können. Die Höchstdauer der Frist gemäß Art. 140 Abs. 5 BVG darf dadurch nicht überschritten werden. Der Verfassungsgerichtshof entscheidet in nichtöffentlicher Sitzung durch Beschluss. Ein Beschluss des Verfassungsgerichtshofes, mit dem die im aufhebenden Erkenntnis für das Außerkrafttreten bestimmte Frist gemäß Art. 140 Abs. 5 BVG erstreckt wird, verpflichtet den Bundeskanzler oder den zuständigen Landeshauptmann zur unverzüglichen Kundmachung dieses Ausspruches.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40147892","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -1066,7 +1066,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 - 2. zwischen einem Landesvolksanwalt und der Landesregierung oder einem Mitglied der Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Landesvolksanwalts regeln (Art. 148i Abs. 2 B-VG).
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40221571","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 94","id":"NOR40222467","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **3. Teil**
 **Schlussbestimmungen**
@@ -1119,6 +1119,7 @@ Art. 1 Z 1, Z 1e und Z 4a dieses Bundesgesetzes entfallen, § 7 Abs. 2, § 17 Ab
 (33) § 14a Abs. 6, der Abschnitt M samt Überschrift und die Abschnittsbezeichnung des Abschnitts N in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2018 treten mit 25. Mai 2018 in Kraft.
 (34) § 17a Z 4 und 6, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 (35) § 7 Abs. 3, § 60 und § 64a in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
+(36) Die §§ 60 und 64a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40139463","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->

@@ -1815,7 +1815,7 @@ Schiffsführerschulen
 § 148a. Die nach den Bestimmungen der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerschulenverordnung, BGBl. Nr. 353/1936, des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989 in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995, sowie des 8. Teils in der bis zum Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 geltenden Fassung erteilten Bewilligungen ersetzen die Anzeige gemäß § 76 Abs. 3a.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40208860","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
+<!-- {"label":"§ 149","id":"NOR40222670","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1835,13 +1835,15 @@ Schiffsführerschulen
 (12a) § 71a samt Überschrift und Eintrag im Inhaltsverzeichnis, § 72 Abs. 2, § 85 Abs. 2 Z 2, § 87a samt Überschrift und Eintrag im Inhaltsverzeichnis sowie § 88 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2015 treten mit 28. Mai 2015 in Kraft.
 (13) § 24 Abs. 17 und 19 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
 (14) Das Inhaltsverzeichnis, § 1 Abs. 4, § 2 Z 1, 46 und 47, § 6, § 18 Abs. 5, § 20 Abs. 1, § 21 Abs. 1, § 23 Abs. 2 und 5, § 29 Abs. 3, § 31 Abs. 1, 3a und 5, § 37 Abs. 4, § 38 Abs. 4 und Abs. 8 Z 2, § 40 Abs. 3 Z 2 und 4, § 42 Abs. 2 Z 2a und 21a, § 78 Abs. 1 Z 1, § 100 Abs. 2, § 101 Abs. 1 Z 3, 4, 5 und 6, § 102 Abs.2, 3 sowie 7 bis 9, § 103 Abs. 3 und Abs. 7 Z 1, § 105 Abs. 2 bis 5, § 106 Abs. 1 Z 6 und Abs. 2 Z 4, § 108, § 109 Abs. 1, 2, 2a, 3, 4, 6, 7 und 10, § 110, § 111 Abs. 3 und 4, § 112 Abs. 2, 2a bis 2c und 4, § 113 Abs. 1 lit. e, § 121 Abs. 1, § 124 Abs. 3 und 4, § 129 Abs. 1 Z 4 und 5, § 149 und § 153 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2018 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(15) § 152b. samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt rückwirkend am 14. März 2020 in Kraft.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40155169","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 150","id":"NOR40222671","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Außerkrafttreten bestehender Rechtsvorschriften**
 § 150. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Schiffahrtsgesetz 1990, BGBl. Nr. 87/1989, in der zu diesem Zeitpunkt geltenden Fassung, außer Kraft.
 (2) § 78 Abs. 2 Z 3 und 4, § 101 Abs. 4 sowie § 140 bis § 148 treten mit Ablauf des Tages der Kundmachung von BGBl. I Nr. 180/2013 außer Kraft.
+(3) § 152b. samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit 31. Dezember 2020 außer Kraft.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR12158507","since":"1997-07-01"} -->

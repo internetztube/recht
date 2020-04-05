@@ -28,6 +28,11 @@ language_status: "official"
 
 § 2. Die Mitglieder des Verwaltungsgerichtshofes sind Berufsrichter und in Ausübung ihres richterlichen Amtes unabhängig. Sie geloben vor Antritt ihres Amtes die unverbrüchliche Beobachtung der Gesetze der Republik Österreich und die gewissenhafte Erfüllung ihrer Amtspflichten. Der Präsident und der Vizepräsident leisten die Angelobung vor dem Bundespräsidenten, die sonstigen Mitglieder vor der Vollversammlung.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40222450","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+
+§ 2a. Wenn ein Zusammentritt der Vollversammlung nicht möglich oder nicht zweckmäßig ist, insbesondere um die Verbreitung von COVID-19 zu verhindern, hat die in § 2 vorgesehene Angelobung der Mitglieder des Verwaltungsgerichtshofes – mit Ausnahme der Angelobung des Präsidenten/der Präsidentin und der des Vizepräsidenten/der Vizepräsidentin – vor dem Präsidenten/vor der Präsidentin des Verwaltungsgerichtshofes zu erfolgen.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40148114","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
@@ -781,7 +786,7 @@ fassen.
 § 78. Mit der Vollziehung des § 24a ist, soweit darin nicht anderes bestimmt ist, der Bundesminister für Finanzen betraut, mit der Vollziehung der sonstigen Bestimmungen dieses Bundesgesetzes, soweit in den §§ 49 und 54 bis 56 nicht anderes bestimmt ist, die Bundesregierung.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40221567","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 79","id":"NOR40222448","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Inkrafttreten**
 § 79. (1) § 24 Abs. 1 und Abs. 2 bis 4, § 34 Abs. 2 und 4, § 36 Abs. 2 dritter Satz, § 39 Abs. 2 Z 6, § 43 Abs. 8 sowie die Absatzbezeichnung des Abs. 9, § 48 Abs. 1 Z 1, § 49 Abs. 1, die Änderung in § 55 Abs. 1, § 55 Abs. 4, die Absatzänderung in § 58 und § 58 Abs. 2 und § 72 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 treten mit 1. September 1997 in Kraft. § 33a samt Überschrift in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 1998 in Kraft.
@@ -815,6 +820,7 @@ Soweit durch das Verwaltungsgerichtsbarkeits-Übergangsgesetz – VwGbk-ÜG, BGB
 (18) § 1 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2019, tritt mit Ablauf des Monats der Kundmachung des genannten Bundesgesetzes in Kraft.
 (19) § 24a Z 4 und 6, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 (20) § 10 Abs. 1a bis 1d und § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft. § 64 und § 65 Abs. 1 erster Satz und Abs. 3 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
+(21) § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020, tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40148113","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->

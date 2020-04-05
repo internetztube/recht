@@ -1253,7 +1253,7 @@ zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin au
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40216170","since":"2019-08-01","amended_by":"BGBl. I Nr. 76/2019"} -->
+<!-- {"label":"§ 43","id":"NOR40222673","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Inkrafttreten und Aufhebung**
 § 43. (1) Dieses Bundesgesetz tritt mit 1. November 1997 in Kraft, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
@@ -1286,6 +1286,7 @@ zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin au
 (25) § 2 Abs. 1a, § 6 Abs. 2 und § 18 Abs. 1, 4 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2017 treten am 1. März 2017 in Kraft. § 4 Abs. 1 bis 3 und 6, § 18a Abs. 5, § 19 Abs. 2 und § 41 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2017 treten am 1. Juli 2017 in Kraft. § 26 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2017 tritt am 1. September 2017 in Kraft. § 2 Abs. 1a tritt am 1. März 2022 außer Kraft. Verordnungen auf Grund des § 26 Abs. 6 in der Fassung BGBl. I Nr. 15/2017 können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft treten.
 (26) § 16 Abs. 1 und 4, die Überschrift zu § 16b, § 16b Abs. 4a, 4b, 6 und 8 sowie § 36 Abs. 2 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (27) § 4 Abs. 6, § 5 Abs. 1, § 11a samt Überschrift, § 14 Abs. 7, § 16b Abs. 6, § 18a Abs. 5, § 33 Abs. 1 und § 34b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2019 treten am Tag nach der Kundmachung in Kraft. § 7 Abs. 7 und 8, § 11 Abs. 6, § 14 Abs. 1a, § 30 Abs. 2, § 30a Abs. 2 und § 38 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2019 treten am 1. September 2019 in Kraft.
+(28) § 41b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020, tritt rückwirkend am 14. März 2020 in Kraft und mit 31. Dezember 2020 außer Kraft.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40172263","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
