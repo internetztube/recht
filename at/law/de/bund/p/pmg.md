@@ -450,12 +450,13 @@ Die Schlusszeiten sind in geeigneter Weise kundzumachen.
 (3) Die Mitglieder der Post-Control-Kommission haben Anspruch auf Ersatz der angemessenen Reisekosten nach den Bestimmungen der Reisegebührenvorschrift und Barauslagen sowie auf ein Sitzungsgeld, das von der Bundesministerin für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung unter Bedachtnahme auf die Bedeutung und den Umfang der von der Post-Control-Kommission zu besorgenden Aufgaben festzusetzen ist.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40112397","since":"2011-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40222435","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Vorsitz, Geschäftsordnung der Post-Control-Kommission**
 § 42. (1) Das richterliche Mitglied führt den Vorsitz in der Post-Control-Kommission.
 (2) Die Post-Control-Kommission gibt sich eine Geschäftsordnung, in der eines ihrer Mitglieder mit der Führung der laufenden Geschäfte zu betrauen ist.
 (3) Für einen gültigen Beschluss der Post-Control-Kommission ist Einstimmigkeit notwendig. Stimmenthaltung ist unzulässig.
+(4) Beratung und Beschlussfassung im Umlaufweg oder mit Mitteln der Telekommunikation sind zulässig.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40112398","since":"2009-12-05"} -->
@@ -668,7 +669,7 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 (6) Die Verordnung des Bundesministers für Verkehr, Innovation und Technologie über den Universaldienst für Postdienstleistungen (Post-Universaldienstverordnung) BGBl. II Nr. 100/2002 in der Fassung BGBl. II Nr. 446/2008, tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40208878","since":"2018-12-01","amended_by":"BGBl. I Nr. 78/2018"} -->
+<!-- {"label":"§ 64","id":"NOR40222436","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Inkrafttreten**
 § 64. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
@@ -678,3 +679,4 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 (4) Das Inhaltsverzeichnis und § 37 Abs. 4 sowie § 44 Abs. 3 und § 44a in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 treten am 1. Jänner 2014 in Kraft.
 (5) § 47 Abs. 1, § 62 Abs. 2 sowie die Absatzbezeichnung „(4)“ des bisherigen § 64 Abs. 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (6) § 37 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2018 tritt mit 1. Jänner 2020 in Kraft.
+(7) § 42 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
