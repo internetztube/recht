@@ -1148,6 +1148,12 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 - 3. § 10 und § 47 BMSVG sind nicht anzuwenden.
 (2) Abs. 1 ist abweichend von den Bestimmungen des § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
+## § 35a
+<!-- {"label":"§ 35a","id":"NOR40222661","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+
+**Begleitmaßnahmen zu COVID-19**
+§ 35a. § 18b Abs. 2 erster Satz des Arbeitsvertragsrechts-Anpassungsgesetzes – AVRAG, BGBl. Nr. 459/1993, in der Fassung des 2. COVID-19-Gesetzes, BGBl. I Nr. 16/2020, ist auf Dienstverhältnisse nach diesem Bundesgesetz anwendbar.
+
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40230178","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
@@ -3508,7 +3514,7 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 (6) § 20c ist auf Vertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf. Weiters steht im Rahmen des Anwendungsbereiches des § 213 Abs. 7 BDG 1979 hinsichtlich der Heranziehung der Lehrperson zu einer wöchentlichen Supplierstunde und der anteiligen Supplierverpflichtung (gemäß § 61 Abs. 8 GehG) § 20c Abs. 3 nicht entgegen.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40197784","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 90a","id":"NOR40222659","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Ausschreibung und Besetzung freier Planstellen für Vertragslehrer**
 § 90a. (1) Der Besetzung einer freien Planstelle (einschließlich Leiterstellen) eines Vertragslehrers des Entlohnungsschemas I L oder II L hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die §§ 203 bis 203f, 203h und die §§ 207 bis 207q BDG 1979 nach Maßgabe der folgenden Absätze sinngemäß anzuwenden.
@@ -3518,6 +3524,7 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 - 1. zunächst jene mit einer mindestens zweijährigen erfolgreichen Verwendung als Lehrer,
 - 2. sodann jene, die die höchst- und bestmögliche einschlägige Qualifikation für die vorgesehene Verwendung besitzen.
 (5) Abs. 1 bis 4 ist auf Vertragslehrer an Pädagogischen Hochschulen und auf Vertragslehrer im Bereich der Justizanstalten nicht anzuwenden.
+(6) Kann die Verpflichtung zur Absolvierung des Schulmanagementkurses – Berufsbegleitender Weiterbildungslehrgang gemäß Abs. 1 in Verbindung mit § 207h Abs. 2 BDG 1979 aufgrund von Maßnahmen zu COVID-19 nicht rechtzeitig erfüllt werden, hat die Zentralstelle auf Antrag der Inhaberin oder des Inhabers der Leitungsfunktion die für die Absolvierung vorgesehene Frist um ein Jahr zu erstrecken. Diese Erstreckung bewirkt eine Verlängerung der Funktionsdauer im Sinne des § 207h Abs. 1 BDG 1979 um ein Jahr.
 
 ## § 90b
 <!-- {"label":"§ 90b","id":"NOR40160551","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -4201,7 +4208,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40221639","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 100","id":"NOR40222660","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4547,6 +4554,9 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 8. § 94b Abs. 2 mit dem der Kundmachung folgenden Tag; über bereits eingebrachte Anträge hat die nach dem Inkrafttreten zuständige Personalstelle zu entscheiden;
 - 9. der Entfall der den 6. Unterabschnitt betreffenden Einträge des Inhaltsverzeichnisses und der Entfall des 6. Unterabschnittes in der Fassung des Brexit-Begleitgesetzes 2019 – BreBeG 2019, BGBl. I Nr. 25/2019, mit dem Ablauf des Tages der Kundmachung der 3. Dienstrechts-Novelle 2019, BGBl. I Nr. 112/2019.
 (91) § 27e Abs. 1a in der Fassung BGBl. I Nr. 16/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2020 außer Kraft.
+(92) In der Fassung des 3. COVID-19-Gesetzes, BGBl. I Nr. 24/2020, treten in Kraft:
+- 1. der den § 35a betreffende Eintrag im Inhaltsverzeichnis und § 35a samt Überschrift mit dem der Kundmachung folgenden Tag. Sie treten mit Ablauf des 31. Dezember 2020 außer Kraft. Dauert die COVID-19 Krisensituation über den 30. April 2020 hinaus an, so hat die Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport durch Verordnung den in § 35a festgesetzten Endtermin 30. April 2020 zu verlängern, nicht jedoch über den 31. Dezember 2020 hinaus.
+- 2. § 90a Abs. 6 mit dem der Kundmachung folgenden Tag. § 90a Abs. 6 tritt mit Ablauf des 30. Juni 2021 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
