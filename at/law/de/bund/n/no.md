@@ -1029,6 +1029,12 @@ zu enthalten hat. Die Anschrift der Partei ist nach deren Angaben beizufügen. I
 § 90. (1) Notare oder deren Substituten, die befugt sind, in einer fremden Sprache einen Notariatsakt aufzunehmen, können in dieser Sprache auch Beurkundungen erteilen.
 (2) Auf Verlangen der Partei kann eine Beurkundung in Form eines Vermerkes (§ 76 Abs. 1 lit. a bis e, j und k) zusätzlich auch in einer fremden Sprache erfolgen, sofern der Notar oder sein Substitut die sprachliche Richtigkeit gewährleisten kann.
 
+## § 90a
+<!-- {"label":"§ 90a","id":"NOR40222719","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+
+**Besondere Maßnahmen aufgrund von COVID-19**
+§ 90a. Bedarf ein Rechtsgeschäft, eine Erklärung oder eine rechtserhebliche Tatsache zur Wirksamkeit der Form eines Notariatsakts oder einer sonstigen öffentlichen oder öffentlich beglaubigten Urkunde, so können zur Verhinderung der Verbreitung von COVID-19 die für die Errichtung der Urkunde erforderlichen notariellen Amtshandlungen unter sinngemäßer Anwendung von § 69b Abs. 2 und 3 sowie § 79 Abs. 9 auch unter Nutzung einer elektronischen Kommunikationsmöglichkeit (§ 69b) vorgenommen werden.
+
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40097921","since":"2008-07-01","amended_by":"BGBl. I Nr. 68/2008"} -->
 
@@ -1400,6 +1406,12 @@ Das Tagebuch und das Kassabuch können auch in Karteiform geführt werden.
 zu enthalten.
 (3) Die Beitragsordnung ist in sinngemäßer Anwendung des § 140j kundzumachen.
 
+## § 125b
+<!-- {"label":"§ 125b","id":"NOR40222720","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+
+§ 125b. (1) Beschlussfassungen der Notariatskollegien in dringlichen Angelegenheiten nach § 125 Abs. 4 Z 1 bis 4 und 7 sowie § 125a NO können über Anordnung des Präsidenten der Notariatskammer auch durch schriftliche Abstimmung erfolgen. Zu einem in schriftlicher Abstimmung herbeigeführten Beschluss ist die Beteiligung zumindest der Hälfte aller Stimmberechtigten und die einfache Mehrheit aller gültigen Stimmen erforderlich.
+(2) Kann auch durch ein Vorgehen nach Abs. 1 eine Beschlussfassung der Notariatskollegien in angemessener Zeit nicht bewerkstelligt werden, so kann der Präsident der Notariatskammer eine Beschlussfassung durch die Notariatskammer anordnen. Die Mitglieder des Notariatskollegiums sind davon und dem Ergebnis der Beschlussfassung umgehend zu informieren.
+
 ## § 126
 <!-- {"label":"§ 126","id":"NOR40015786","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
 
@@ -1516,13 +1528,14 @@ zu enthalten.
 (3) Der Notar hat der Notariatskammer jährlich – jeweils am Stichtag seiner erstmaligen Eintragung in der Liste – die Anzahl der von ihm ausgeübten Vorsorgevollmachten und Erwachsenenvertretungen bekanntzugeben.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40072221","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 135","id":"NOR40222717","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **§ 135.**
 (1) Die Kammer versammelt sich auf Einladung des Präsidenten in der Regel einmal im Monate, sonst nach Bedarf. Den Vorsitz führt der Präsident.
 (2) Zu Beschlüssen über Anträge und Gutachten in Angelegenheiten der Gesetzgebung und der Organisation (§ 134, Absatz 2, Z 7) sowie zur Wahl der Notarenrichter (§ 134, Absatz 2, Z 11) ist die Anwesenheit von zwei Dritteln, zu anderen Beschlüssen die Anwesenheit der Hälfte sämtlicher Kammermitglieder nebst dem Vorsitzenden erforderlich. Ist die Mitgliederzahl durch zwei oder drei nicht teilbar, so gilt die nächst höhere Zahl.
 (3) Die Kammer faßt ihre Beschlüsse mit der Mehrheit der Stimmen. Der Vorsitzende ist stimmberechtigt; bei Stimmengleichheit gibt seine Stimme den Ausschlag. Jedes Kammermitglied kann sich bei der Beratung und Abstimmung durch ein anderes Kammermitglied, das hiezu einer schriftlichen Vollmacht bedarf, vertreten lassen. Ein Kammermitglied darf nicht mehr als ein anderes Kammermitglied vertreten.
 (4) Die Vorschriften des § 127, Absatz 3 und 4, finden Anwendung.
+(5) Beschlussfassungen der Notariatskammer können über Anordnung des Präsidenten der Notariatskammer auch durch schriftliche Abstimmung erfolgen. Zu einem in schriftlicher Abstimmung herbeigeführten Beschluss bedarf es der einfachen Mehrheit der Kammermitglieder.
 
 ## § 136
 <!-- {"label":"§ 136","id":"NOR40015796","since":"1983-01-01","amended_by":"BGBl. Nr. 651/1982"} -->
@@ -2107,7 +2120,7 @@ begeht eine Standespflichtverletzung.
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40221802","since":"2020-03-22","amended_by":"BGBl. I Nr. 19/2020"} -->
+<!-- {"label":"§ 189","id":"NOR40222718","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **XIII. Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 2015**
@@ -2123,6 +2136,7 @@ begeht eine Standespflichtverletzung.
 (10) § 36a Abs. 3, § 36b Abs. 7, 8 und 9 sowie § 36c Abs. 5 in der Fassung des Elektronische Notariatsform-Gründungsgesetzes, BGBl. I Nr. 71/2018, treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft. § 69b, § 79 Abs. 1, 2, 2a, 5, 6 und 9 sowie § 140a Abs. 2 Z 8 in der Fassung dieses Bundesgesetzes treten mit 1. Jänner 2019 in Kraft.
 (11) § 36a Abs. 2, § 36b Abs. 12, § 36c Abs. 1a und 4 Z 2, § 37 Abs. 3a bis 9, § 140a Abs. 2 Z 12 und 13, § 154 Abs. 1 und 2 sowie § 161 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2019 treten mit 1. August 2019 in Kraft.
 (12) § 6 Abs. 2, § 7 Abs. 1, § 19 Abs. 1, § 79 Abs. 2, 2a und 5, § 119 Abs. 1, § 125a Abs. 2 Z 3 und 6 sowie § 140a Abs. 2 Z 5, 8, 13 und 14 in der Fassung des Berufsrechts-Änderungsgesetzes 2020, BGBl. I Nr. 19/2020, treten mit 1. April 2020 in Kraft. § 36b Abs. 2 bis 8, 10 und 11, § 36d, § 37 Abs. 5 bis 7, § 49 Abs. 3, § 55 Abs. 1 Z 1 und 2, § 69b Abs. 2 Z 1 und § 154 Abs. 3 bis 8 in der Fassung des Berufsrechts-Änderungsgesetzes 2020 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(13) §§ 90a, 125b und 135 Abs. 5 treten mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 24/2020 in Kraft. § 90a tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40196785","since":"2017-09-16"} -->
