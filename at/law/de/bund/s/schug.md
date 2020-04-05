@@ -1694,7 +1694,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40221375","since":"2020-03-16","amended_by":"BGBl. I Nr. 13/2020"} -->
+<!-- {"label":"§ 82","id":"NOR40222285","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1830,6 +1830,7 @@ Anwendung.
 - 2. § 36a Abs. 2 letzter Satz und Abs. 3 sowie § 37 Abs. 3a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und sind abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2020 anzuwenden,
 - 3. § 82e Abs. 2 und 5 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (15) § 82l samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2020 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(16) § 82m samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 1. März 2020 in Kraft.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40185164","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
