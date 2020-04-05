@@ -372,6 +372,12 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 **Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 38/2017 (15. Novelle)**
 § 31. § 14 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2017 tritt rückwirkend mit 1. Jänner 2017 in Kraft.
 
+## § 32
+<!-- {"label":"§ 32","id":"NOR40222440","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+
+**Ausnahme vom Wegfall der Alterspension infolge der Coronavirus-Pandemie**
+§ 32. § 9 Abs. 1 ist auf Antrag der pensionsbeziehenden Person oder aufgrund einer entsprechenden Mitteilung des Dienstgebers nicht auf Zeiträume im Jahr 2020 anzuwenden, in denen eine ab dem 11. März 2020 neu aufgenommene gesundheitsberufliche Erwerbstätigkeit ausschließlich zum Zweck der Bewältigung der Coronavirus-Pandemie aufgenommen und ausgeübt wird.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
