@@ -870,14 +870,13 @@ Das Insolvenzgericht hat zu veranlassen, daß die Eröffnung des Insolvenzverfah
 (2) Ändern sich die in Abs. 1 Z 3 bis 5 angeführten Tatsachen oder wird das Insolvenzverfahren nach § 79 aufgehoben, so hat das Insolvenzgericht die Löschung dieser Eintragungen im Firmenbuch zu veranlassen. Nach Ablauf von fünf Jahren ab Aufhebung des Insolvenzverfahrens oder nach einem beschlussmäßigen Ausschluss der Einsicht in die Insolvenzdatei wegen Erfüllung des Sanierungsplans oder des Zahlungsplans hat das Firmenbuchgericht sämtliche Eintragungen nach Abs. 1 Z 1 bis 5 auf Antrag des Schuldners zu löschen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40117936","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 78","id":"NOR40222709","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Sicherungsmaßnahmen und Benachrichtigungen von der Eröffnung des Insolvenzverfahrens**
 § 78. (1) Zugleich mit der Eröffnung des Insolvenzverfahrens hat das Insolvenzgericht alle Maßnahmen zu treffen, die zur Sicherung der Masse und zur Fortführung eines Unternehmens dienlich sind. Vor dessen Schließung hat es den Insolvenzverwalter und den Gläubigerausschuß sowie, wenn es rechtzeitig möglich ist, den Schuldner und sonstige Auskunftspersonen (§ 254 Abs. 5) zu vernehmen.
-(2) Das Gericht hat zugleich mit der Eröffnung des Insolvenzverfahrens die Post- und Telegraphendienststellen, die Flugplätze, Bahnhöfe und Schiffsstationen, die nach Lage der Wohnung und der Betriebsstätte in Betracht kommen, von der Eröffnung des Insolvenzverfahrens zu benachrichtigen. Solange es keinen gegenteiligen Beschluß faßt, haben diese Stellen dem Insolvenzverwalter alle Sendungen auszuhändigen, die sonst dem Schuldner auszufolgen wären. Das gilt nicht für die mit der Post beförderten gerichtlichen oder sonstigen amtlichen Briefsendungen, sofern sie mit einem auf die Zulässigkeit der Zustellung trotz der Postsperre hinweisenden amtlichen Vermerk versehen sind.
+(2) Das Gericht hat zugleich mit der Eröffnung des Insolvenzverfahrens die Post- und Telegraphendienststellen, die nach Lage der Wohnung und der Betriebsstätte in Betracht kommen, von der Eröffnung des Insolvenzverfahrens zu benachrichtigen. Solange es keinen gegenteiligen Beschluß faßt, haben diese Stellen dem Insolvenzverwalter alle Sendungen auszuhändigen, die sonst dem Schuldner auszufolgen wären. Das gilt nicht für die mit der Post beförderten gerichtlichen oder sonstigen amtlichen Briefsendungen, sofern sie mit einem auf die Zulässigkeit der Zustellung trotz der Postsperre hinweisenden amtlichen Vermerk versehen sind.
 (3) Der Insolvenzverwalter darf die ihm ausgehändigten Sendungen öffnen. Er hat gerichtliche und sonstige amtliche Schriftstücke, die die Masse nicht berühren, mit einem auf die Anhängigkeit des Insolvenzverfahrens hinweisenden Vermerk zurückzusenden. Ansonsten hat der Insolvenzverwalter dem Schuldner Einsicht in die an diesen gerichteten Mitteilungen zu gewähren und ihm die Sendungen, die die Masse nicht berühren, unverzüglich auszufolgen.
-(4) Kreditinstitute und Verwahrungsanstalten, bei denen der Schuldner allein oder gemeinsam mit anderen ein Depot, ein Guthaben, ein Konto oder ein Schrankfach hat, sind von der Eröffnung des Insolvenzverfahrens mit dem Auftrag zu benachrichtigen, Verfügungen hierüber nur mit Zustimmung des Gerichtes zu vollziehen.
-(5) Steht der Schuldner im öffentlichen Dienst, so ist dessen vorgesetzte Dienstbehörde von der Eröffnung des Insolvenzverfahrens zu benachrichtigen.
+(Anm.: Abs. 4 und 5 aufgehoben durch Art. 33 Z 2, BGBl. I Nr. 24/2020)
 
 ## § 78a
 <!-- {"label":"§ 78a","id":"NOR40118459","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -894,7 +893,7 @@ Das Insolvenzgericht hat zu veranlassen, daß die Eröffnung des Insolvenzverfah
 (3) Gleichzeitig ist zu veranlassen, daß die gemäß § 77 vollzogenen Anmerkungen der Eröffnung des Insolvenzverfahrens und die Eintragung in die Insolvenzdatei gelöscht und alle die freie Verfügung des Schuldners beschränkenden Maßnahmen aufgehoben werden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40214126","since":"2019-05-23","amended_by":"BGBl. I Nr. 38/2019"} -->
+<!-- {"label":"§ 80","id":"NOR40222710","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Dritter Abschnitt.**
 **Organe des Insolvenzverfahrens.**
@@ -902,7 +901,7 @@ Das Insolvenzgericht hat zu veranlassen, daß die Eröffnung des Insolvenzverfah
 § 80. (1) Das Insolvenzgericht hat bei der Eröffnung des Verfahrens von Amts wegen einen Insolvenzverwalter zu bestellen. Lehnt der Bestellte die Übernahme der Tätigkeit ab, wird er seines Amtes enthoben oder fällt er sonst weg, so hat das Gericht von Amts wegen eine andere Person zum Insolvenzverwalter zu bestellen; die Bestellung eines anderen Insolvenzverwalters ist öffentlich bekanntzumachen.
 (2) Zum Insolvenzverwalter ist eine unbescholtene, verlässliche und geschäftskundige Person zu bestellen, die Kenntnisse im Insolvenzwesen hat.
 (3) Die in Aussicht genommene Person muss in Insolvenzverfahren, die Unternehmen betreffen, ausreichende Fachkenntnisse des Wirtschaftsrechts oder der Betriebswirtschaft haben oder eine erfahrene Persönlichkeit des Wirtschaftslebens sein. Wenn das Insolvenzverfahren ein Unternehmen betrifft, das im Hinblick auf seine Größe, seinen Standort, seine wirtschaftlichen Verflechtungen oder aus anderen gleich wichtigen Gründen von wirtschaftlicher Bedeutung ist, ist eine im Insolvenzwesen besonders erfahrene Person heranzuziehen. Erforderliche Anfragen des Gerichts über diese Eigenschaften sind von den Behörden und den zuständigen gesetzlichen Interessenvertretungen umgehend zu beantworten.
-(4) Der Insolvenzverwalter erhält eine Bestellungsurkunde.
+(4) Dem Insolvenzverwalter ist auf dessen Antrag eine Bestellungsurkunde auszufertigen.
 (5) Zum Insolvenzverwalter kann auch eine juristische Person oder eine eingetragene Personengesellschaft bestellt werden. Sie hat dem Gericht bekanntzugeben, wer sie bei Ausübung der Insolvenzverwaltung vertritt.
 
 ## § 80a
