@@ -13,7 +13,7 @@ language_status: "official"
 # Garantiegesetz 1977
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40124174","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40222245","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Abschnitt I**
 § 1. (1) Der Bundesminister für Finanzen ist ermächtigt, sich namens des Bundes zu verpflichten, die Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung (im folgenden Gesellschaft genannt) nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten im Zusammenhang mit der Finanzierung von Unternehmen mit Sitz oder Betriebsstätte im Inland auf Grund dieses Bundesgesetzes Zahlungen zu leisten hat, die nicht aus hiefür gewidmeten Mitteln der Gesellschaft gedeckt werden können. Finanzierungen von Unternehmen im Sinne dieses Bundesgesetzes können in Form von Eigenkapital oder von Fremdkapital erfolgen.
@@ -25,6 +25,8 @@ language_status: "official"
 dienen,
 - 2. auf Grund der von der Gesellschaft zu beurteilenden Vorschauen die wirtschaftlichen Verhältnisse des Unternehmens, zu dessen Finanzierung die Garantie übernommen wird, erwarten lassen, daß das garantierte Eigenkapital werthaltig bleibt oder die garantierten Verbindlichkeiten während der Laufzeit der Garantie vereinbarungsgemäß erfüllt werden können, und
 - 3. die Gesamtlaufzeit der Garantie 20 Jahre nicht übersteigt.
+(2a) Der Bundesminister für Finanzen darf zwecks Erhaltung der Geschäftstätigkeit und Überbrückung eines vorübergehenden Liquiditätsengpasses von Unternehmen mit Sitz oder Betriebsstätte im Inland im Zusammenhang mit der COVID-19-Krisensituation auch Verpflichtungen gemäß Abs. 1 übernehmen. Diese Verpflichtungen dürfen nur für Garantien, Ausfallsbürgschaften oder sonstige Sicherungsgeschäfte der Gesellschaft übernommen werden, die der Finanzierung eines Betriebsmittelbedarfes dienen, welcher aufgrund der negativen wirtschaftlichen Auswirkungen der COVID-19-Krisensituation erforderlich ist. Abs. 2 Z 2 ist nicht anzuwenden. Der Bundesminister für Finanzen wird für den Zeitraum von drei Monaten ermächtigt durch Verordnung den jeweils ausstehenden Gesamtbetrag an Kapital zuzüglich Zinsen und Kosten für die Übernahme von Verpflichtungen gemäß diesem Absatz festzulegen. Diese Verpflichtungen sind auf den Gesamtbetrag gemäß § 4 nicht anzurechnen.
+(2b) Im Zusammenhang mit Maßnahmen des Bundes gemäß Abs. 2a ist § 3 nicht anzuwenden.
 (3) Für die Übernahme der Garantien hat der Bundesminister für Finanzen unter Beachtung der verfahrensmäßigen und inhaltlichen Vorschriften des europäischen Beihilfenkontrollrechtes Richtlinien zu erlassen, die insbesondere nachstehende Regelungen enthalten müssen:
 - 1. Festlegung des Kreises der begünstigten Unternehmen.
 - 2. Ausmaß und Ausgestaltung der von der Gesellschaft zu übernehmenden Garantien.
@@ -125,9 +127,9 @@ dienen,
 - 4. Grundsätze der Festlegung von Garantie- und Bearbeitungsentgelten.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40088323","since":"2007-06-01","amended_by":"BGBl. I Nr. 36/2007"} -->
+<!-- {"label":"§ 14a","id":"NOR40222246","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
-§ 14a. Der Bundesminister für Finanzen hat vor Erlassung der Richtlinien gemäß § 1 Abs. 3, § 11 Abs. 4 und § 14 Abs. 3 die mit der Eigentümervertretung der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung betrauten Bundesminister anzuhören. Die Richtlinien gemäß § 1 Abs. 3, § 11 Abs. 4 und § 14 Abs. 3 sind im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Aus besonderen in der Eigenart der betreffenden Garantien gelegenen Gründen, insbesondere wegen des Umfanges solcher Richtlinien, kann die Kundmachung auf den Hinweis beschränkt werden, dass Richtlinien erlassen wurden und wo in diese Einsicht genommen werden kann oder wo diese erhältlich sind. Die Gesellschaft hat die Richtlinien auch im Internet zur Abfrage bereit zu halten.
+§ 14a. Der Bundesminister für Finanzen hat vor Erlassung der Richtlinien gemäß § 1 Abs. 3, § 11 Abs. 4 und § 14 Abs. 3 die mit der Eigentümervertretung der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung betrauten Bundesminister anzuhören. Die Richtlinien gemäß § 1 Abs. 3, § 11 Abs. 4 und § 14 Abs. 3 sind auf der Homepage des Bundesministeriums für Finanzen kundzumachen. Die Gesellschaft hat die Richtlinien auch im Internet zur Abfrage bereit zu halten.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40088324","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
