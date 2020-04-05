@@ -164,21 +164,22 @@ werden wie folgt bestellt:
 (3) Die Verschwiegenheitspflicht besteht für den Geschäftsführer auch nach Ende seines Anstellungsvertrages, für Bedienstete des Fonds nach Ende des Dienstverhältnisses und für Mitglieder eines Organs nach Ausscheiden aus der Organfunktion.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40220744","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40222707","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Elektronische Datenverarbeitung, Datenübermittlungen**
 § 13. (1) Der Fonds darf zum Zwecke der Wahrnehmung der Aufgaben nach diesem Gesetz folgende personenbezogenen Daten der Zuschusswerber und -berechtigten sowie Beihilfenwerber und berechtigten automationsunterstützt verarbeiten:
 - 1. die Personalien,
 - 2. die Ausbildungsdaten,
 - 3. die Sozialversicherungsdaten,
-- 4. die Daten über die Einkünfte und Einnahmen,
+- 4. die Daten über die Einkünfte, Einnahmen und das Einkommen,
 - 5. die Daten der beruflichen Tätigkeit,
 - 6. Angaben über den Anspruch auf Zuschuss nach diesem Gesetz,
 - 7. Angaben über Sorge- und Unterhaltspflichten, Vermögensverhältnisse und Aufwendungen sowie
 - 8. Gesundheitsdaten gemäß Art. 9 der Verordnung (EU) Nr. 679/2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 27.04.2016 S. 1, soweit sie für die Gewährung der Beihilfe gemäß § 25c und zur Kontrolle von deren widmungsgemäßer Verwendung erforderlich ist.
+- 9. Die Bankkontodaten
 (2) Der Fonds hat im Zusammenhang mit der Auszahlung der Zuschüsse der Sozialversicherungsanstalt der Selbständigen die personenbezogenen Daten gemäß Abs. 1 Z 1 und Z 6 sowie die Sozialversicherungsnummer des Zuschussberechtigten zu übermitteln.
-(3) Nach Bekanntgabe der Personalien der Zuschusswerber und -berechtigten durch den Fonds hat die Sozialversicherungsanstalt der Selbständigen dem Fonds zum Zwecke der Feststellung des Bestehens eines Anspruches auf Zuschuss die personenbezogenen Daten gemäß Abs. 1 Z 3 zu übermitteln.
-(4) Nach Bekanntgabe der Personalien der Zuschusswerber und -berechtigten und der Sozialversicherungsnummer durch den Fonds haben die Abgabenbehörden des Bundes zum Zwecke der Feststellung des Bestehens eines Anspruches auf Zuschuss die personenbezogenen Daten gemäß Abs. 1 Z 4 zu übermitteln.
+(3) Nach Bekanntgabe der Personalien der Zuschusswerber und -berechtigten durch den Fonds hat die Sozialversicherungsanstalt der Selbständigen dem Fonds zum Zwecke der Feststellung des Bestehens eines Anspruches auf Zuschuss und auf Beihilfe die personenbezogenen Daten gemäß Abs. 1 Z 3 zu übermitteln.
+(4) Nach Bekanntgabe der Personalien der Zuschusswerber und -berechtigten und der Sozialversicherungsnummer durch den Fonds haben die Abgabenbehörden des Bundes zum Zwecke der Feststellung des Bestehens eines Anspruches auf Zuschuss und auf Beihilfe die personenbezogenen Daten gemäß Abs. 1 Z 4 zu übermitteln.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40168057","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
@@ -416,7 +417,7 @@ Im Vertrag mit der Verwertungsgesellschaft sind die näheren Regelungen über di
 § 29. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40201902","since":"2018-01-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 30","id":"NOR40222708","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 30. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
@@ -428,6 +429,7 @@ Im Vertrag mit der Verwertungsgesellschaft sind die näheren Regelungen über di
 (7) § 20 Abs. 1, § 22a Abs. 2 und § 23 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2013 treten mit 1. Jänner 2014 in Kraft.
 (8) § 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2015 tritt mit 1. Jänner 2014 in Kraft und gilt für die Kalenderjahre ab 2014. Abweichend davon gilt § 17 Abs. 8 in dieser Fassung für Zeiträume vor dem 1. Jänner 2014, in denen die Mindesteinkünfte gemäß § 17 Abs. 1 Z 2 in der Fassung zum 31. Dezember 2013 nicht erreicht und die hiefür erhaltenen Zuschüsse dem Fonds noch nicht zurückgezahlt wurden, wobei § 23 Abs. 4 Z 2 in der Fassung zum 31. Dezember 2013 auf diese Fälle anzuwenden ist. Diese Zeiträume und die Zeiträume, für die der Fonds auf Rückzahlung des Zuschusses wegen Nichterreichen der Mindesteinkünfte verzichtet hat, sind den fünf Kalenderjahren gemäß § 17 Abs. 8 anzurechnen.
 (9) § 13 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
+(10) § 13 Abs. 1 Z 4 und 9, Abs. 3 und Abs. 4 in der Fassung BGBl. I Nr. 24/2020 treten mit Ablauf der Kundmachung in Kraft. § 13 Abs. 1 Z 4 und Z 9, Abs. 3 und Abs. 4 in der Fassung BGBl. I Nr. 24/2020 treten mit 31.12.2021 außer Kraft, mit der Maßgabe, dass die zuvor in Kraft stehenden Bestimmungen wieder an ihre Stelle treten.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40168068","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
