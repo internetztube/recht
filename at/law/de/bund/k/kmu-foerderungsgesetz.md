@@ -83,7 +83,7 @@ language_status: "official"
 § 6. Die Mittel für Förderungen nach diesem Bundesgesetz werden nach Maßgabe der jeweiligen bundesfinanzgesetzlichen Ermächtigung aufgebracht.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40221492","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 7","id":"NOR40222262","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Haftungen**
 § 7. (1) Der Bundesminister für Finanzen wird ermächtigt, sich namens des Bundes vertraglich zu verpflichten, die AWS und die ÖHT schadlos zu halten, wenn diese auf Grund von Förderungsmaßnahmen gemäß § 2 Abs. 2 entweder Ausfälle wegen Uneinbringlichkeit von durch sie selbst eingeräumten Darlehen erleiden oder Zahlungen aus von ihnen übernommenen Haftungen zu leisten haben, soweit diese Ausfälle und Zahlungen nicht im Rahmen jener Mittel Bedeckung finden, die der AWS und der ÖHT für die Abdeckung derartiger Ausfälle oder für die Zahlungen zur Erfüllung von Leistungen aus übernommenen Haftungen zur Verfügung stehen. In dem jeweiligen Vertrag ist jedenfalls auf die Abs. 2 bis 7 Bedacht zu nehmen sowie Aufbau und Verwendung einer Rücklage für Schadensfälle (in der AWS sind dies die Rücklagen gemäß § 1 Abs. 9 des Austria Wirtschaftsservice-Gesetzes, BGBl. I Nr. 130/2002,) zu regeln.
@@ -96,6 +96,7 @@ language_status: "official"
 (6) Die Gesellschaft hat die Zustimmung des Beauftragten (Stellvertreters) zu beantragen und anzugeben, ob die gesetzlichen, satzungsmäßigen und sonstigen Voraussetzungen für die Übernahme der Verpflichtung des Bundes vorliegen. Der Beauftragte (Stellvertreter) hat die Plausibilität der Angaben der Gesellschaft zu prüfen und kann sich hiebei, sofern dies auf Grund der Vielzahl oder des Umfanges der Fälle erforderlich ist, auf die Vornahme von Stichproben beschränken. Verweigert der Beauftragte (Stellvertreter) die Zustimmung, so kann die Abwicklungsstelle binnen acht Tagen, gerechnet vom Zeitpunkt der Verweigerung der Zustimmung an, beim Bundesminister für Finanzen die Erteilung der Zustimmung beantragen. Wird ein solcher Antrag nicht fristgerecht gestellt oder bestätigt der Bundesminister für Finanzen die Verweigerung der Zustimmung, so darf die Abwicklungsstelle eine solche Haftung nicht übernehmen. Die Zustimmung gilt als erteilt, wenn der Bundesminister für Finanzen nicht binnen zwei Wochen nach Einlangen des Antrages der Gesellschaft eine Entscheidung trifft.
 (7) Dem Beauftragten und seinem Stellvertreter steht das Recht zu, in die Schriftstücke und Datenträger der Gesellschaft Einsicht zu nehmen, soweit es für die Erfüllung ihrer Aufgaben gemäß Abs. 5 und 6 erforderlich ist.
 (8) Auf Haftungen gemäß Abs. 1 ist § 82 Abs. 2 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009, nicht anzuwenden.
+(9) Die Abwicklungsstelle kann im Rahmen eines beschleunigten Verfahrens für Überbrückungsgarantien den Vertrag über ihre Haftung (Garantieerklärung) dem Förderungsnehmer auch elektronisch übermitteln. Die Unterzeichnung dieser Garantieerklärung durch die Abwicklungsstelle kann in diesem Fall durch eine Nachbildung der eigenhändigen Unterschrift (Faksimile) erfolgen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40162727","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
