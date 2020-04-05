@@ -2558,10 +2558,10 @@ es sei denn, es wird vor Ablauf der entsprechenden Frist ein Antrag auf Zulassun
 (15) Homöopathische Arzneispezialitäten, die vor dem In-Kraft-Treten dieses Bundesgesetzes in der Fassung BGBl. I Nr. 153/2005 registriert wurden, dürfen, sofern § 3 dem nicht entgegen steht, weiterhin in Verkehr gebracht werden.
 
 ## § 94d
-<!-- {"label":"§ 94d","id":"NOR40114386","since":"2009-12-31","amended_by":"BGBl. I Nr. 143/2009"} -->
+<!-- {"label":"§ 94d","id":"NOR40222428","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Sonderbestimmungen im Zusammenhang mit Krisensituationen**
-§ 94d. (1) Im Falle einer Katastrophe, Epidemie, Pandemie, terroristischen Bedrohung, kriegerischen Auseinandersetzung oder sonstigen Krisensituation hat der Bundesminister für Gesundheit und Frauen, wenn die notwendige Versorgung der Bevölkerung sonst ernstlich und erheblich gefährdet wäre, durch Verordnung Ausnahmen von § 4, den Bestimmungen des II., VI. und VII. Abschnitts dieses Bundesgesetzes und der entsprechenden auf Grund dieses Bundesgesetzes erlassenen Verordnungen zu treffen, soweit und solange dies auf Grund der besonderen Situation erforderlich ist und der Schutz des Lebens und der Gesundheit von Mensch und Tier gewahrt bleibt.
+§ 94d. (1) Im Falle einer Katastrophe, Epidemie, Pandemie, terroristischen Bedrohung, kriegerischen Auseinandersetzung oder sonstigen Krisensituation hat der Bundesminister für Gesundheit und Frauen, wenn die notwendige Versorgung der Bevölkerung sonst ernstlich und erheblich gefährdet wäre, durch Verordnung Ausnahmen von § 4, den Bestimmungen des II., III., VI. und VII. Abschnitts dieses Bundesgesetzes und der entsprechenden auf Grund dieses Bundesgesetzes erlassenen Verordnungen zu treffen, soweit und solange dies auf Grund der besonderen Situation erforderlich ist und der Schutz des Lebens und der Gesundheit von Mensch und Tier gewahrt bleibt.
 (2) Im Falle einer Katastrophe, Epidemie, Pandemie, terroristischen Bedrohung, kriegerischen Auseinandersetzung oder sonstigen Krisensituation kann der Bundesminister für Gesundheit und Frauen, wenn die notwendige Versorgung der Bevölkerung sonst ernstlich und erheblich gefährdet wäre, durch Verordnung Regelungen über Versorgungs- und Bereitstellungsverpflichtungen für Zulassungsinhaber, Depositeure, Hersteller, Arzneimittel-Vollgroßhändler, Arzneimittel-Großhändler und öffentliche Apotheken erlassen, wenn und solange dies auf Grund der besonderen Situation erforderlich ist.
 (3) Eine Verordnung gemäß Abs. 1 oder Abs. 2 gilt höchstens für sechs Monate.
 
