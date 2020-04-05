@@ -194,7 +194,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 gelten bezüglich der öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) als Grundsatzbestimmungen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40214464","since":"2019-06-13","amended_by":"BGBl. I Nr. 49/2019"} -->
+<!-- {"label":"§ 16a","id":"NOR40222287","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 § 16a. (1) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 516/1993 treten wie folgt in Kraft:
 - 1. § 2 Abs. 5 und 7 bis 10, § 5 Abs. 1, 2 und 3, § 6, § 13 Abs. 3, § 15 Abs. 2 und § 17 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
@@ -242,6 +242,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 - 3. § 2 Abs. 4 bis 5a tritt mit 1. September 2020 in Kraft;
 - 4. (Grundsatzbestimmung) § 8 Abs. 4, 5 letzter Satz, 7 und 8 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze können mit 1. September 2019 in Kraft gesetzt werden;
 - 5. im Schuljahr 2019/20 kann die zuständige Schulbehörde für die Schulen gemäß § 1 Abs. 1 durch Verordnung die Tage vom 28. Oktober bis einschließlich 31. Oktober für schulfrei erklären (Herbstferien), wobei dies auch nur für einzelne Schulen oder Schularten erfolgen kann. Wird dies festgelegt, sind der Dienstag nach Ostern und der Dienstag nach Pfingsten Schultage und beträgt die Zahl der schulfrei erklärbaren Tage gemäß § 2 Abs. 5 Z 2 drei.
+(15) § 16e samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 1. März 2020 in Kraft.
 
 ## § 16b
 <!-- {"label":"§ 16b","id":"NOR40197099","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
