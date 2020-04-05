@@ -49,6 +49,16 @@ language_status: "official"
 - 10. der Totenbeschauer.
 (2) Die Verpflichtung zur Anzeige obliegt den unter Z 2 bis 8 bezeichneten Personen nur dann, wenn ein in der obigen Aufzählung unter Z 1 bis 7 früher genannter Verpflichteter nicht vorhanden ist.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40222481","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+
+**Datenübermittlung im Interesse des Gesundheitsschutzes**
+§ 3a. (1) Die Bezirksverwaltungsbehörde ist ermächtigt, dem Bürgermeister den Namen und die erforderlichen Kontaktdaten einer von einer Absonderungsmaßnahme nach Epidemiegesetz 1950 wegen COVID-19 betroffenen Person, die in seinem Gemeindegebiet wohnhaft ist, mitzuteilen, wenn und soweit es zur Versorgung dieser Person mit notwendigen Gesundheitsdienstleitungen oder mit Waren oder Dienstleistungen des täglichen Bedarfs unbedingt notwendig ist.
+(2) Eine Verarbeitung dieser Daten zu anderen Zwecken ist nicht zulässig.
+(3) Der Bürgermeister hat die Daten umgehend unumkehrbar zu löschen, wenn diese für die in Abs. 1 genannten Zwecke nicht mehr erforderlich sind.
+(4) Der Bürgermeister hat geeignete Datensicherheitsmaßnahmen zu ergreifen.
+(5) § 30 Abs. 5 Datenschutzgesetz, BGBl. I Nr. 165/1999 zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 24/2018, ist im Rahmen dieser Bestimmung nicht anwendbar.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40221498","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
@@ -157,14 +167,14 @@ Anm. 1: Art. 33 Z 1 der Novelle BGBl. I Nr. 16/2020 lautet: „In § 4 Abs. 1 wi
 (2) Durch Verordnung kann bestimmt werden, daß dasselbe Verbot auch beim Auftreten einer anderen anzeigepflichtigen Krankheit Platz zu greifen hat.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12129997","since":"1947-08-22"} -->
+<!-- {"label":"§ 13","id":"NOR40222477","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Maßnahmen in Bezug auf Leichen.**
 § 13. (1) Leichen von mit Flecktyphus, Blattern, Asiatischer Cholera, Pest behafteten Personen sind mit tunlichster Beschleunigung in eine Leichenkammer zu überführen.
 (2) Beim Auftreten von Scharlach, Diphtherie, Milzbrand oder Rotz kann gleichfalls die Überführung der Leichen von mit einer dieser Krankheiten behafteten Personen in eine Leichenkammer angeordnet werden.
 (3) Kann die Überführung in eine Leichenkammer nicht erfolgen, so ist die Leiche bis zur Beerdigung in der Weise abgesondert zu verwahren, daß unberufene Personen nicht Zutritt zur Leiche erhalten.
 (4) Die Überführung oder Absonderung der Leiche ist erforderlichenfalls zwangsweise vorzunehmen.
-(5) Nähere Vorschriften über die Einsargung, Überführung und Bestattung solcher Leichen sowie über Einrichtung von Leichenkammern werden durch Verordnung erlassen.
+(5) Nähere Vorschriften über die Einsargung, Überführung und Bestattung von Leichen mit anzeigepflichtigen Krankheiten behafteter Personen sowie über Einrichtung von Leichenkammern werden durch Verordnung erlassen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12129998","since":"1947-08-22"} -->
@@ -285,10 +295,14 @@ Anm. 1: Art. 33 Z 1 der Novelle BGBl. I Nr. 16/2020 lautet: „In § 4 Abs. 1 wi
 § 28. Für die Ausführung von Untersuchungen und Arbeiten mit Krankheitserregern sowie für deren Aufbewahrung und den Verkehr mit denselben können besondere Anordnungen durch Verordnung erlassen werden.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40098520","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
+<!-- {"label":"§ 28a","id":"NOR40222478","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Mitwirkung von Organen des öffentlichen Sicherheitsdienstes**
 § 28a. (1) Die Organe des öffentlichen Sicherheitsdienstes haben die nach diesem Bundesgesetz zuständigen Behörden und Organe über deren Ersuchen bei der Ausübung ihrer gemäß den §§ 5, 6, 7, 15, 17, 22 und 24 beschriebenen Aufgaben bzw. zur Durchsetzung der vorgesehenen Maßnahmen erforderlichenfalls unter Anwendung von Zwangsmitteln zu unterstützen.
+(1a) Darüber hinaus haben die Organe des öffentlichen Sicherheitsdienstes an der Vollziehung dieses Bundesgesetzes und der auf Grund dieses Bundesgesetzes erlassenen Verordnungen mitzuwirken durch
+- 1. Maßnahmen zur Vorbeugung gegen drohende Verwaltungsübertretungen,
+- 2. Maßnahmen zur Einleitung und Sicherung eines Verwaltungsstrafverfahrens und
+- 3. die Ahndung von Verwaltungsübertretungen durch Organstrafverfügungen (§ 50 VStG).
 (2) Sofern nach der fachlichen Beurteilung der nach diesem Bundesgesetz zuständigen Behörden im Rahmen der nach Abs. 1 vorgesehenen Unterstützung für die Organe des öffentlichen Sicherheitsdienstes nach der Art der übertragbaren Krankheit und deren Übertragungsmöglichkeiten eine Gefährdung verbunden ist, der nur durch besondere Schutzmaßnahmen begegnet werden kann, so sind die nach diesem Bundesgesetz zuständigen Behörden verpflichtet, adäquate Schutzmaßnahmen zu treffen.
 
 ## § 28b
@@ -444,7 +458,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 § 42. Die Geldstrafen sowie der Erlös für die in Verfall erklärten Gegenstände fließen jenen Gemeinden zu, in deren Gebiet die strafbare Handlung begangen oder der in Verfall erklärte Gegenstand betreten wurde, und sind für Zwecke der öffentlichen Sanitätspflege zu verwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40185450","since":"2016-07-31","amended_by":"BGBl. I Nr. 63/2016"} -->
+<!-- {"label":"§ 43","id":"NOR40222479","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **V. HAUPTSTÜCK.**
 **Allgemeine Bestimmungen.**
@@ -453,6 +467,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 63/2016)
 (3) Beim Auftreten von Scharlach, Diphtherie, Abdominaltyphus, Paratyphus, Flecktyphus, Blattern, Asiatischer Cholera, Pest, Ägyptischer Augenentzündung, Wutkrankheit, Bißverletzungen durch wutkranke oder wutverdächtige Tiere sowie in sonstigen Fällen dringender Gefahr sind die im § 5 Abs. 1 bezeichneten Erhebungen und die in den §§ 7 bis 14 bezeichneten Vorkehrungen auch sofort an Ort und Stelle von den zuständigen, im öffentlichen Sanitätsdienste stehenden Ärzten zu treffen.
 (4) Die Einleitung, Durchführung und Sicherstellung sämtlicher in diesem Gesetze vorgeschriebener Erhebungen und Vorkehrungen zur Verhütung und Bekämpfung anzeigepflichtiger Krankheiten beziehungsweise die Überwachung und Förderung der in erster Linie von den zuständigen Sanitätsorganen getroffenen Vorkehrungen sind Aufgabe der Bezirksverwaltungsbehörde.
+(4a) Soweit in diesem Bundesgesetz eine Zuständigkeit zur Erlassung von Verordnungen durch die Bezirksverwaltungsbehörde vorgesehen ist, sind Verordnungen, deren Anwendungsbereich sich auf mehrere politische Bezirke oder das gesamte Landesgebiet erstreckt, vom Landeshauptmann zu erlassen. Einer Verordnung des Landeshauptmanns entgegenstehende Verordnungen der Bezirksverwaltungsbehörde treten mit Rechtswirksamkeit der Verordnung des Landeshauptmanns außer Kraft, sofern darin nicht anderes angeordnet ist.
 (5) Dem Landeshauptmann obliegt im Rahmen seines örtlichen Wirkungsbereichs die Koordinierung und Kontrolle der Maßnahmen der Bezirksverwaltungsbehörden gemäß Abs. 4. Besteht der Verdacht oder die Kenntnis über einen bundesländerübergreifenden Ausbruch einer Erkrankung gemäß § 1 Abs. 1 und 2, so haben die Landeshauptmänner der betroffenen Bundesländer zusammenzuarbeiten und ihre Tätigkeiten zu koordinieren.
 (6) Das Bundesministerium für Gesundheit, Familie und Jugend ist im Fall von Krankheitsausbrüchen vom Landeshauptmann unverzüglich zu verständigen.
 
@@ -469,6 +484,12 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 
 **Vorkehrungen im Bereiche der Militärverwaltung.**
 § 45. Die Durchführung der nach Maßgabe dieses Gesetzes im Bereiche der Militärverwaltung zu treffenden Vorkehrungen obliegt den Militärbehörden. Zu den gedachten Zwecken ist zwischen den Militärbehörden und den Sanitätsbehörden das Einvernehmen zu pflegen.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40222482","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+
+**Militärapotheken**
+§ 46. Der Bund betreibt im Vollzugsbereich des Bundesministeriums für Landesverteidigung in unmittelbarem und überwiegendem Zusammenhang mit der Erfüllung der Aufgaben des Bundesheeres gemäß § 2 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, Militärapotheken. Die Festlegung der Zahl und der konkreten Orte, an denen Militärapotheken eingerichtet werden, hat durch die Bundesministerin oder den Bundesminister für Landesverteidigung auf Grund militärischer Notwendigkeiten zu erfolgen. Auf Errichtung und Betrieb von Militärapotheken sind die Bestimmungen der §§ 3a Abs. 1, 3b, § 3c, 3d, 3e, 3f, 5, 45a, 66 und 67 des Apothekengesetzes, RGBl. Nr. 5/1907, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 16/2020, anwendbar. Im Falle eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a bis d WG 2001 kann von den Bestimmungen dieses Bundesgesetzes zum Zwecke der Aufrechterhaltung der Sanitätsversorgung aus zwingenden Notwendigkeiten abgewichen werden.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12130032","since":"1947-08-22"} -->
@@ -488,7 +509,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (4) Die Verordnungen vom 17. Dezember 1917, RGBl. Nr. 490, betreffend die Bekämpfung der Malaria (Wechselfieber), vom 16. Juni 1923, BGBl. Nr. 329, betreffend die Anzeigepflicht bei Varicellen (Windpocken) und vom 11. Jänner 1927, BGBl. Nr. 38, betreffend die Anzeigepflicht bei Poliomyelitis anterior acuta und Encephalitis lethargica epidemica, sind mit Wirksamkeitsbeginn des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, aufgehoben worden. (BGBl. Nr. 151/1947, Artikel IV Abs. 4.)
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40203866","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 50","id":"NOR40222480","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 am 22. August 1947 wieder in Kraft getreten.
@@ -497,6 +518,8 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (4) § 43 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 tritt mit 1. Jänner 2014 in Kraft.
 (5) §§ 1 Abs. 1 Z 1 und 2, 4 Abs. 7, 7 Abs. 1 und 1a, 26b samt Überschrift, 36 Abs. 3, 43 Abs. 4, und 51 sowie der Entfall des § 2 Abs. 3 und 43 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 4 Abs. 1 bis 5, 7 bis 9, 11, 12, 15 und 17, § 4a samt Übersschrift und § 5 Abs. 3 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(7) § 6 Abs. 2 tritt mit 1. Februar 2020 in Kraft.
+(8) § 3a, § 13 Abs. 5, § 28a Abs. 1a und § 43 Abs. 4a und § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. § 3a tritt mit Ablauf des 31.12.2020 außer Kraft.
 
 ## § 50a
 <!-- {"label":"§ 50a","id":"NOR40098523","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
