@@ -321,7 +321,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40212012","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 35","id":"NOR40222300","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Inkrafttreten**
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
@@ -384,6 +384,8 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 - 1. § 2 Abs. 1a sowie § 17 Abs. 3 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 41 samt Überschrift tritt mit 1. September 2019 in Kraft.
 - 3. § 12 samt Überschrift tritt mit 1. September 2020 in Kraft.
+(Anm.: Abs. 13 und 14 wurden nicht vergeben)
+(15) § 42 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 1. März 2020 in Kraft.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40203756","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
