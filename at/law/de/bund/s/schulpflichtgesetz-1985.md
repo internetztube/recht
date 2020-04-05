@@ -322,7 +322,7 @@ Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung je
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40216863","since":"2019-08-01","amended_by":"BGBl. I Nr. 86/2019"} -->
+<!-- {"label":"§ 30","id":"NOR40222302","since":"2020-04-05"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -396,6 +396,7 @@ Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung je
 - 3. § 18 (in der Fassung der Z 9) tritt mit 1. September 2020 in Kraft,
 - 4. sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 (25) § 6 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2019 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(26) § 28b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 1. März 2020 in Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40203806","since":"2019-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
