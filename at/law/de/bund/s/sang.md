@@ -874,7 +874,7 @@ vor In-Kraft-Treten dieses Bundesgesetzes erfolgreich absolviert wurden, sind au
 § 63. Von Einrichtungen gemäß § 23 Abs. 1 an Sanitäter im Sinne dieses Bundesgesetzes ausgestellte Ausweise gelten als Berufs- bzw. Tätigkeitsausweis im Sinne des § 24 bis zum Ablauf des 31. Dezember 2010.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40204914","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 64","id":"NOR40222421","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **5. Hauptstück**
 **In-Kraft-Treten und Vollziehung**
@@ -887,6 +887,7 @@ vor In-Kraft-Treten dieses Bundesgesetzes erfolgreich absolviert wurden, sind au
 (6) Das Inhaltsverzeichnis und § 2b samt Überschrift in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (7) § 25 Abs. 6 und 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 1. Juli 2018 in Kraft.
 (8) Mit 1. Juli 2018 treten § 16 Abs. 1 Z 1 und § 25 Abs. 7 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
+(9) § 9 Abs. 1 Z 3a, § 14 Abs. 4, § 26 Abs. 4 und § 43 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 gelten nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19); Berechtigungen auf Grund dieser Bestimmungen bestehen noch weiter, längstens bis zum Ablauf des 31. März 2021. In die Fristen zur Aufrechterhaltung der Berufs- und Tätigkeitsberechtigungen wird der Zeitraum von 22. März 2020 bis 21. März 2021 nicht eingerechnet.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40027506","since":"2002-07-01"} -->
