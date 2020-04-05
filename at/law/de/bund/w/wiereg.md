@@ -376,14 +376,18 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 (5) Der Bundesminister für Finanzen kann mit Verordnung die technischen Vorkehrungen für die gemäß der Richtlinie (EU) 2015/849 vorgesehene Vernetzung der Register auf europäischer Ebene treffen und zusätzliche technische Möglichkeiten für die Einsicht in das Register vorsehen und hiefür ein gesondertes Nutzungsentgelt festlegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40197282","since":"2018-01-15"} -->
+<!-- {"label":"§ 18","id":"NOR40222250","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Übergangsvorschriften**
 § 18. (1) Die Rechtsträger haben die Meldungen gemäß § 5 Abs. 1 erstmalig bis zum 1. Juni 2018 zu erstatten.
 (2) Die Möglichkeiten zur Einsicht gemäß § 9, § 10 und § 12 sind ab dem 2. Mai 2018 bereitzustellen.
+(3) Die Fristen zur Meldung der Daten gemäß § 5 Abs. 1 sowie die Frist zur Androhung und Verhängung einer Zwangsstrafe gemäß § 16 Abs. 1 werden jeweils unterbrochen, wenn die Fristen mit Ablauf des 16. März 2020 noch nicht abgelaufen waren oder der Beginn des Fristenlaufs in die Zeit von 16. März 2020 bis zum Ablauf des 30. April 2020 fällt. Die genannten Fristen beginnen mit 1. Mai 2020 neu zu laufen.
+(4) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung bis längstens 31. Dezember 2020
+- 1. die in Abs. 3 angeordnete allgemeine Unterbrechung von Fristen zu verlängern oder weitere allgemeine Ausnahmen von der Unterbrechung vorzusehen, soweit dies zur Verhütung und Bekämpfung der Verbreitung von COVID-19 erforderlich ist;
+- 2. weitere Bestimmungen vorzusehen, die den Einfluss der Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 getroffen werden, auf den Lauf von Fristen und die Einhaltung von Terminen für anhängige oder noch anhängig zu machende ordentliche Rechtsmittelverfahren regeln. Er kann betreffend das ordentliche Rechtsmittelverfahren insbesondere die Unterbrechung, die Hemmung, die Verlängerung oder die Verkürzung von Fristen anordnen, Säumnisfolgen bei Nichteinhaltung von Terminen ausschließen sowie bestimmen, ob und auf welche Weise verfahrensrechtliche Rechtsnachteile, die durch die Versäumung von Fristen oder Terminen eintreten können, hintangehalten und bereits eingetretene wieder beseitigt werden. Dabei sind die Interessen an der Fortsetzung dieser Verfahren, insbesondere die Abwehr eines erheblichen und unwiederbringlichen Schadens von den Verfahrensparteien, einerseits und das Interesse der Allgemeinheit an der Verhütung und Bekämpfung der Verbreitung von COVID-19 sowie am Schutz der Aufrechterhaltung eines geordneten Verwaltungsbetriebes andererseits gegeneinander abzuwägen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40217892","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 19","id":"NOR40222251","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Inkrafttreten**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme der § 1 und § 2 am 15. Jänner 2018 in Kraft. § 1 und § 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
@@ -392,6 +396,7 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 (4) Die §§ 9 Abs. 2, 10a, 15 Abs. 4 und 20 Abs. 1 sowie die Änderung des Inhaltsverzeichnisses in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 treten mit 1. Oktober 2018 in Kraft.
 (5) § 1 Abs. 2 Z 17 und 18 und Abs. 4, § 2 Z 2 lit. a und c, § 3 Abs. 3 bis 5, § 4, § 5 Abs. 1 Z 3 lit. a und b sowie Abs. 1 Schlussteil, § 5 Abs. 5, § 7 Abs. 3, § 9 Abs. 1 Z 15 und 16, Abs. 2, 3, 5 Z 2 und Abs. 9, § 10, § 11 Abs. 1, 3, 5 und 8, § 12 Abs. 3 bis 5 und 7, § 13 Abs. 1 bis 4, § 14, § 15 Abs. 1, 2, 4, 6 bis 8, § 16 Abs. 1, § 17 Abs. 1 Z 1 und § 20 Abs. 2 Z 2 sowie die Änderungen des Inhaltsverzeichnis zu § 10 treten in der Fassung des BGBl. Nr. 62/2019 mit 10. Jänner 2020 in Kraft. § 3 Abs. 2, § 5 Abs. 1 Z 4 und Abs. 7, § 5a samt Überschrift, § 9 Abs. 4 Z 7a bis 7c, § 9 Abs. 5a und 5b, § 11 Abs. 2a, § 12 Abs. 6, § 15 Abs. 3 und 5, § 17 Abs. 1 Z 3a und 4 sowie die Änderung des Inhaltsverzeichnis zu § 5a in der Fassung des BGBl. I Nr. 62/2019 treten mit 10. November 2020 in Kraft. § 5 Abs. 6 tritt mit 10. März 2021 in Kraft. Die Änderungen in § 5 Abs. 1 Z 3 lit. a und b sind auf Meldungen anzuwenden, die nach dem 10. Jänner 2020 übermittelt werden.
 (6) § 14 Abs. 6 und § 16 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
+(4) (Anm.: richtig: Abs. 7) § 18 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40216604","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
