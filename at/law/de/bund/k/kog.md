@@ -711,7 +711,8 @@ entfallen.
 (12) § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2015 ist nur auf jene Verfahren anzuwenden, die nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 86/2015 bei der KommAustria anhängig werden.
 (13) Abweichend von § 34 Abs. 1 ist der RTR-GmbH im Kalenderjahr 2016 per 30. Jänner ein zusätzlicher Betrag in der Höhe von 1 288 780 Euro aus Mitteln aus dem Bundeshaushalt zu überweisen.
 (14) Für den Tätigkeitsbericht gemäß § 19 über das Jahr 2021 hat die RTR-GmbH in dem dem Fonds zur Förderung des privaten Rundfunks gewidmeten Kapitel das Ergebnis der von ihr veranlassten Evaluierung über die Maßnahmen zur Förderung der Medienkompetenz im Bereich des Fernsehens darzustellen und die Evaluierung der Öffentlichkeit zur Verfügung zu stellen.
-(Anm.: Abs. 15 und 16 treten mit 5.4.2020 in Kraft)
+(15) Abweichend von § 29 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2019 sind der RTR-GmbH im Jahr 2020 zusätzliche zwei Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu überweisen, wobei jeweils die Hälfte dieses zusätzlichen Betrags per 30. Juni und per 30. September zu überweisen ist.
+(16) Abweichend von § 30 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2019 sind der RTR-GmbH im Jahr 2020 zusätzlich weitere 15 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu überweisen, wobei jeweils die Hälfte dieses zusätzlichen Betrags per 30. Juni und per 30. September zu überweisen ist.
 (17) Das in § 27 Abs. 4 normierte Verbot, Förderungen zu kumulieren, findet im Zusammenhang mit aus Anlass und zur Abmilderung der Auswirkungen der COVID-19 Krise für das Jahr 2020 und das Jahr 2021 gewährten anderen Förderungen keine Anwendung.
 
 ## § 46
