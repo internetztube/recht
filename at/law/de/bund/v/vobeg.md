@@ -221,10 +221,11 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,44 Euro)
 § 23. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweiligen Fassung anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40201528","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40222620","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
-**Übergangsbestimmung**
-§ 24. Für die Durchführung des nach dem Volksbegehrengesetz 1973 vollzogenen Volksbegehrens, für das der Eintragungszeitraum von 23. Jänner bis 30. Jänner 2017 festgelegt war, hat der Bund an die Gemeinden eine Pauschalentschädigung in der Höhe von 0,38 Euro pro stimmberechtigt gewesener Person zu leisten. Die Pauschalentschädigungen sind innerhalb von zwei Jahren nach dem letzten Tag des Eintragungszeitraums an die Landeshauptmänner anzuweisen. Die Landeshauptmänner haben die Pauschalentschädigungen unverzüglich an die Gemeinden weiterzuleiten. Die Pauschalentschädigung für die Stadt Wien ist ebenfalls bis zu diesem Zeitpunkt vom Bundesminister für Inneres anzuweisen.
+**Sonderbestimmungen in Zusammenhang mit COVID-19**
+§ 24. (1) Werden durch Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 getroffen werden, die Bewegungsfreiheit oder der zwischenmenschliche Kontakt eingeschränkt, so werden die in § 4 Abs. 1 und § 6 Abs. 1 festgelegten Fristen für diesen Zeitraum gehemmt. In einem solchen Fall werden auch die Fristen für die spätestmögliche Abgabe von Unterstützungserklärungen sowie für die Einbringung von Einleitungsanträgen entsprechend gehemmt. Weiters kann in einem solchen Fall der Mindestzeitraum zwischen dem Tag der Verlautbarung und dem ersten Tag des Eintragungszeitraums eines Volksbegehrens verkürzt werden, wenn bereits für ein anderes Volksbegehren ein Eintragungszeitraum festgelegt worden ist.
+(2) Für die Dauer der Maßnahmen (Abs. 1) ist ein gemäß § 6 Abs. 2 bereits festgelegter Eintragungszeitraum abzuberaumen und nach Wegfall der Maßnahmen neu festzusetzen. Die diesbezügliche Entscheidung hat auch einen neuen Stichtag zu enthalten. Zwischen dem Tag der Verlautbarung und dem ersten Tag des Eintragungszeitraums muss ein Zeitraum von mindestens acht Wochen liegen. Beide Entscheidungen sind auf der Amtstafel des Bundesministeriums für Inneres sowie im Internet zu verlautbaren.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40188268","since":"2018-01-01"} -->
@@ -233,12 +234,13 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,44 Euro)
 § 25. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 20 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40202851","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 26","id":"NOR40222621","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2018 in Kraft. Gleichzeitig tritt das Volksbegehrengesetz 1973, BGBl. Nr. 344/1973, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 12/2012, außer Kraft.
 (2) § 24 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (2) § 4 Abs. 4, § 5 Abs. 1, 2, 3 und 4, § 6 Abs. 1 und 5, § 11 Abs. 1, 2 und 5 sowie § 13 Abs. 1 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 26 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(3) § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 30. September 2022 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188270","since":"2018-01-01"} -->
