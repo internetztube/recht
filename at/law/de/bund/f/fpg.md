@@ -308,7 +308,7 @@ den Vertretungsbehörden.
 (4) Sofern die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie unter der Voraussetzung, dass Gegenseitigkeit gewährt wird, vereinbaren, dass Personen, die vom Bundesgebiet aus unerlaubt in das Gebiet eines anderen Staates eingereist sind oder die dort die Voraussetzungen für die Einreise oder zum Aufenthalt nicht oder nicht mehr erfüllen, zur Wiedereinreise in das Bundesgebiet zugelassen werden (Rückübernahmeabkommen).
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40205422","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40222625","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **3. Abschnitt**
 **Bestimmungen zur Visumpflicht**
@@ -324,7 +324,7 @@ den Vertretungsbehörden.
 - 8. Visum aus besonders berücksichtigungswürdigen Gründen;
 - 9. Visum für Saisoniers;
 - 10. Visum für Praktikanten.
-(2) Die Ausübung einer Erwerbstätigkeit ist nur in den Fällen des § 24 zulässig. Visa D werden für die ein- oder mehrmalige Einreise ausgestellt und berechtigen zu einem Aufenthalt im Bundesgebiet von mehr als 90 Tagen, und zwar von längstens
+(2) Die Ausübung einer Erwerbstätigkeit ist nur in den Fällen des § 24 zulässig. Solange aufgrund von Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 getroffen werden, die Bewegungsfreiheit oder der zwischenmenschliche Kontakt eingeschränkt oder die Beantragung eines Visums bei der zuständigen Vertretungsbehörde im Ausland aus faktischen, nicht vom Fremden zu vertretenden Gründen nicht möglich oder nicht zumutbar ist, ist die Ausübung einer unselbständigen Erwerbstätigkeit überdies als Inhaber eines Visums gemäß § 22a Z 2 oder 3 zulässig, sofern diesem die dafür erforderliche Berechtigung oder sonstige Bestätigung nach dem AuslBG erteilt wurde. § 21 Abs. 2 Z 10 steht der Erteilung eines Visums gemäß § 22a Z 2 oder 3 diesfalls nicht entgegen.Visa D werden für die ein- oder mehrmalige Einreise ausgestellt und berechtigen zu einem Aufenthalt im Bundesgebiet von mehr als 90 Tagen, und zwar von längstens
 - 1. sechs Monaten bei Ausstellung von Visa gemäß Abs. 1 Z 1 bis 8 und 10;
 - 2. neun Monaten innerhalb eines Zeitraumes von zwölf Monaten bei Ausstellung von Visa gemäß Abs. 1 Z 9;
 - 3. zwölf Monaten bei Ausstellung von Visa gemäß Abs. 1 Z 1, sofern dies aus Gründen des nationalen Interesses oder auf Grund internationaler Verpflichtungen notwendig ist; oder
@@ -334,6 +334,7 @@ den Vertretungsbehörden.
 (4) Das Visum ist im Reisedokument des Fremden durch Anbringen ersichtlich zu machen.
 (5) Die nähere Gestaltung sowie die Form der Anbringung der Visa D im Reisedokument wird durch Verordnung des Bundesministers für Inneres festgelegt.
 (6) Visa gemäß Abs. 1 Z 1 sowie gemäß des Visakodex können unter den Voraussetzungen, unter denen für österreichische Staatsbürger österreichische Dienstpässe ausgestellt werden, als Dienstvisa gekennzeichnet werden.
+(7) Solange aufgrund von Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 getroffen werden, die Bewegungsfreiheit oder der zwischenmenschliche Kontakt eingeschränkt ist, gelten abweichend von Abs. 2 Z 1 und 2 Visa nach Abs. 1 Z 8 und 9 über ihre ursprüngliche Gültigkeitsdauer hinaus, solange eine gemäß § 5 AuslBG iVm § 32c Abs. 1 AuslBG erteilte Beschäftigungsbewilligung gültig ist.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40205423","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
@@ -1663,7 +1664,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 25
 (2) Soweit in anderen Bundesgesetzen auf Bestimmungen des Fremdengesetzes 1997 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40219953","since":"2019-12-28","amended_by":"BGBl. I Nr. 110/2019"} -->
+<!-- {"label":"§ 125","id":"NOR40222626","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Übergangsbestimmungen**
 § 125. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 38/2011)
@@ -1713,9 +1714,10 @@ Die Z 1 bis 4 sind auf Drittstaatsangehörige, die straffällig geworden sind (�
 je nachdem, welcher dieser Zeitpunkte früher eintritt. § 55a Abs. 5 und 6 gilt mit der Maßgabe, dass an die Stelle der Hemmung der Frist für die freiwillige Ausreise der Aufschub der Abschiebung gemäß Abs. 31 tritt.
 (33) Die Mitteilung gemäß Abs. 31 Z 4 ist rechtzeitig, wenn sie dem Bundesamt spätestens bis zum Ablauf von drei Wochen ab Zuerkennung der aufschiebenden Wirkung gemäß § 30 Abs. 2 VwGG oder § 85 Abs. 2 VfGG zugeht. Wurde die aufschiebende Wirkung bereits vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 110/2019 zuerkannt, so ist die Mitteilung rechtzeitig, wenn sie dem Bundesamt bis zum Ablauf von drei Wochen nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 110/2019 zugeht. § 55a Abs. 4 erster und zweiter Satz ist sinngemäß anzuwenden.
 (34) Eine rechtzeitige und wirksame Mitteilung gemäß Abs. 33 hat bei Vorliegen der sonstigen Voraussetzungen des Abs. 31 neben dem Aufschub der Abschiebung zur Folge, dass die dem Drittstaatsangehörigen für das frühere Lehrverhältnis erteilte Beschäftigungsbewilligung abweichend von § 7 Abs. 6 Z 1 AuslBG nicht als erloschen gilt.
+(35) Visa gemäß § 20 Abs. 1 Z 8 und 9, die vor Ablauf des 31. Dezember 2020 gemäß § 20 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 weitergelten, behalten ihre Gültigkeit bis zu dem Ablauf der Gültigkeitsdauer, dem Widerruf oder dem Erlöschen der zugrundeliegenden Beschäftigungsbewilligung gemäß § 5 AuslBG.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40219954","since":"2019-12-28","amended_by":"BGBl. I Nr. 110/2019"} -->
+<!-- {"label":"§ 126","id":"NOR40222627","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **In-Kraft-Treten**
 § 126. (1) Dieses Bundesgesetz mit Ausnahme des § 9 Abs. 1 tritt mit 1. Jänner 2006 in Kraft.
@@ -1741,6 +1743,7 @@ je nachdem, welcher dieser Zeitpunkte früher eintritt. § 55a Abs. 5 und 6 gilt
 (21) § 2 Abs. 4 Z 23 und 24, die Überschrift zu § 98 samt Eintrag im Inhaltsverzeichnis, § 98, die Überschrift zu § 99 samt Eintrag im Inhaltsverzeichnis, § 99 Abs. 1, 2a und 5, § 100 Abs. 1 und 4, § 104 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 105 Abs. 1, die Überschrift zu § 107 samt Eintrag im Inhaltsverzeichnis sowie § 108 Abs. 1 und 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 102 samt Überschrift und Eintrag im Inhaltsverzeichnis sowie § 108 Abs. 4 in der Fassung vor Inkrafttreten des Materien-Datenschutz-Anpassungsgesetzes 2018 treten mit Ablauf des 24. Mai 2018 außer Kraft.
 (22) Die §§ 2 Abs. 4 Z 13a, 22a, 24 und 25, 5 Abs. 1 Z 2 lit. e, 8 Abs. 1, 11 Abs. 9, 11b Abs. 3, 15 Abs. 4 Z 5 bis 7, 20 Abs. 1 Z 9 und 10, Abs. 2 Z 1, 21 Abs. 1 und 2 Z 4, 24 Abs. 1, 2 und 4, 31 Abs. 1, 32 Abs. 4, 34 Abs. 2, 35b samt Überschrift, 38 Abs. 2, 38a samt Überschrift sowie die Einträge im Inhaltsverzeichnis zu §§ 35b und 38a, die §§40 Abs. 1, 46 Abs. 7, 52a Abs. 1, Abs. 2 Z 1 und Abs. 3, 53 Abs. 3 Z 5 und 7, 57 Abs. 5, 76 Abs. 2, 3 und 5, 80 Abs. 5a, 119 und 120 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit 1. September 2018 in Kraft. § 12 Abs. 3 und 4, die Überschrift zu § 118, § 118 Abs. 1 und 2 sowie der Eintrag zu § 118 im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit dem Ablauf des Tages der Kundmachung in Kraft.
 (23) Die §§ 52 Abs. 8 zweiter Satz, 55a, 120 Abs. 5, 125 Abs. 31 bis 34 und 127 sowie der Eintrag im Inhaltsverzeichnis zu § 55a in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2019 treten mit Ablauf des Tages der Kundmachung in Kraft und nach Ablauf von vier Jahren nach ihrem Inkrafttreten außer Kraft. Eine bis dahin gemäß § 55a Abs. 1 eingetretene und nicht gemäß § 55a Abs. 6 erloschene Hemmung des Laufs der Frist für die freiwillige Ausreise dauert über diesen Zeitpunkt hinaus bis zu dem nach § 55a Abs. 1 oder Abs. 6 maßgeblichen Zeitpunkt fort. Ein bis dahin gemäß § 125 Abs. 31 eingetretener und nicht gemäß § 125 Abs. 32 zweiter Satz erloschener Aufschub der Abschiebung dauert über diesen Zeitpunkt hinaus bis zu dem nach § 125 Abs. 32 maßgeblichen Zeitpunkt fort.
+(24) § 20 Abs. 2 und 7 sowie § 125 Abs. 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 treten mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40219955","since":"2019-12-28","amended_by":"BGBl. I Nr. 110/2019"} -->
