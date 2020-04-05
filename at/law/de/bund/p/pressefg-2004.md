@@ -51,7 +51,7 @@ language_status: "official"
 (2) Die administrative Unterstützung der KommAustria in Angelegenheiten dieses Bundesgesetzes obliegt der RTR-GmbH unter der Verantwortung des Geschäftsführers für den Fachbereich Rundfunk.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40048051","since":"2004-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40222594","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Presseförderungskommission**
 § 4. (1) Zur Beratung der KommAustria in Fragen, die dieses Bundesgesetz betreffen, wird die Presseförderungskommission eingerichtet.
@@ -66,6 +66,7 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 - 2. Diese sechs Mitglieder haben sich binnen zweier Wochen nach Konstituierung auf einen nicht aus ihrem Kreis stammenden Vorsitzenden zu einigen, widrigenfalls ist diese Person vom Präsidentenrat des Österreichischen Rechtsanwaltskammertages binnen weiterer zwei Wochen zu bestimmen. Bis zur Wahl bzw. Bestimmung wird der Vorsitz durch eines der vom Bundeskanzler bestellten Mitglieder geführt. Die Funktionsperiode des Vorsitzenden beträgt zwei Jahre. Scheidet der Vorsitzende vorzeitig aus, hat für den Rest der Funktionsperiode eine Neuwahl stattzufinden. Wiederwahl ist möglich.
 - 3. Der Vorsitzende und die anderen Presseförderungskommissionsmitglieder dürfen in keinem Arbeits- oder Gesellschaftsverhältnis zu einer Tages- oder Wochenzeitung oder zu einem sonstigen Ansuchenden um Presseförderung stehen.
 - 4. Die Presseförderungskommission ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder und der Vorsitzende anwesend sind. Sie fasst ihre Beschlüsse, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, mit einfacher Mehrheit der abgegebenen Stimmen. Der Vorsitzende ist stimmberechtigt.
+- 4a. Eine Beschlussfassung im Umlaufweg ist zulässig.
 - 5. Die Presseförderungskommission hat sich eine Geschäftsordnung zu geben, deren Zustandekommen einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen bedarf.
 - 6. Die Presseförderungskommission kann zu ihren Beratungen Auskunftspersonen beiziehen.
 (4) Der Presseförderungskommission obliegt es,
@@ -166,6 +167,15 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 (3) Nicht durch Zahlungen in Anspruch genommene sowie durch Förderungszusage gebundene aber noch nicht ausbezahlte Mittel des Fonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen.
 (4) Das Prüfungsrecht des Rechnungshofes bestimmt sich nach § 13 Abs. 3 Rechnungshofgesetz.
 
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR40222597","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+
+**Abschnitt IVa**
+**Außerordentliche Fördermaßnahme**
+**Druckkostenbeitrag**
+§ 12b. (1) Zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19 Krisensituation auf die Einnahmensituation im Bereich der Printmedien werden im Jahr 2020 Medieninhaber von Tageszeitungen mit einem einmaligen Betrag von 3,25 Euro pro Exemplar der anhand des Jahres 2019 ermittelten durchschnittlichen Druckauflage finanziell unterstützt.
+(2) Ansuchen sind innerhalb von 4 Wochen ab Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 24/2020 bei der KommAustria einzubringen und haben geeignete Nachweise über die Höhe der Druckauflage zu enthalten.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40201954","since":"2014-05-01"} -->
 
@@ -189,7 +199,7 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 § 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut. Die Vollziehung des § 12a Abs. 1 erster Satz obliegt dem Bundesminister für Finanzen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40201919","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 17","id":"NOR40222595","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Übergangsbestimmungen und In-Kraft-Treten**
 § 17. (1) Die Förderungsrichtlinien gemäß § 4 Abs. 6 für den Beobachtungszeitraum des Jahres 2003 sind spätestens bis 15. März 2004 zu veröffentlichen.
@@ -200,3 +210,5 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 (6) § 3 und § 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2010 treten mit 1. Jänner 2010 in Kraft.
 (7) § 2 Abs. 8 und 9 sowie § 8 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit 1. Mai 2014 in Kraft. Gleichzeitig tritt § 13 samt Überschrift außer Kraft.
 (8) § 2 Abs. 5 dritter Satz in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
+(8a) Die für die auf das Jahr 2019 bezogenen Ansuchen (§ 3 und § 14) vom Bund für die Vertriebsförderung von Tageszeitungen (§ 6) bereitzustellenden Mittel betragen insgesamt 5 244 750 Euro und die für die auf das Jahr 2019 bezogenen Ansuchen für Vertriebsförderung von Wochenzeitungen (§ 7) bereitzustellenden Mittel betragen insgesamt 4 467 750 Euro.
+(9) § 4 Abs. 3 Z 4a und Abschnitt IVa in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
