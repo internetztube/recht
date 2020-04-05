@@ -88,7 +88,7 @@ nicht berührt.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 57/2008)
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40221515","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 3a","id":"NOR40222365","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Unterstützung bei der Basisversorgung**
 § 3a. (1) Angehörige von Sozialbetreuungsberufen nach der Vereinbarung gemäß Artikel 15a Bundes-Verfassungsgesetz (B-VG) zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, BGBl. I Nr. 55/2005, die
@@ -106,7 +106,7 @@ sind zur Durchführung unterstützender Tätigkeiten bei der Basisversorgung gem
 (6) Personen gemäß Abs. 3 sind verpflichtet,
 - 1. die Durchführung der angeordneten Tätigkeiten ausreichend und regelmäßig zu dokumentieren und die Dokumentation den Angehörigen der Gesundheitsberufe, die die betreute Person pflegen und behandeln, zugänglich zu machen, sowie
 - 2. der anordnenden Person unverzüglich alle Informationen zu erteilen, die für die Anordnung von Bedeutung sein könnten, insbesondere Veränderung des Zustandsbilds der betreuten Person oder Unterbrechung oder Beendigung der Betreuungstätigkeit.
-(7) Für die Dauer einer Pandemie dürfen für unterstützende Tätigkeiten bei der Basisversorgung auch Personen herangezogen werden, die weder zur Ausübung eines Gesundheits- und Krankenpflegeberufs noch das Ausbildungsmodul gemäß Abs. 1 Z 1 absolviert haben. Abs. 6 ist auch für diese Fälle anzuwenden.
+(7) Für die Dauer einer Pandemie dürfen für unterstützende Tätigkeiten bei der Basisversorgung auch Personen herangezogen werden, die weder zur Ausübung eines Gesundheits- und Krankenpflegeberufs noch das Ausbildungsmodul gemäß Abs. 1 Z 2 absolviert haben. Abs. 6 ist auch für diese Fälle anzuwenden.
 
 ## § 3b
 <!-- {"label":"§ 3b","id":"NOR40204885","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
@@ -373,7 +373,7 @@ einzelne ärztliche Tätigkeiten weiter zu übertragen, sofern und soweit diese 
 - 9. der Förderung der Gesundheitskompetenz.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40185064","since":"2017-01-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 17","id":"NOR40222366","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Spezialisierungen**
 § 17. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege können
@@ -392,6 +392,7 @@ erwerben.
 - 9. Hospiz- und Palliativversorgung
 - 10. Psychogeriatrische Pflege.
 (3) Voraussetzung für die Ausübung von Spezialisierungen gemäß Abs. 2, die über die Kompetenzen gemäß §§ 14 bis 16 hinausgehen, ist die erfolgreiche Absolvierung der entsprechenden Sonderausbildung oder Spezialisierung, Niveau 2 (Befugniserweiterung), innerhalb von fünf Jahren ab Aufnahme der Tätigkeit.
+(3a) Für die Dauer einer Pandemie wird die Frist von fünf Jahren gemäß Abs. 3 gehemmt. Weiters sind Berufsangehörige, die bereits bis zu fünf Jahre Tätigkeiten einer Spezialisierung gemäß Abs. 2 ausgeübt und nicht die entsprechende Sonderausbildung bzw. Spezialisierung erfolgreich absolviert haben, für die Dauer einer Pandemie berechtigt, über die Kompetenzen gemäß §§ 14 bis 16 hinausgehende Tätigkeiten dieser Spezialisierung auszuüben.
 (4) Personen, die eine spezielle Grundausbildung in der Kinder- und Jugendlichenpflege bzw. in der psychiatrischen Gesundheits- und Krankenpflege nach den Bestimmungen des 6. Abschnitts in der Fassung vor der Novelle BGBl. I Nr. 75/2016 erfolgreich absolviert haben, sind
 - 1. zur Ausübung der Spezialisierungen gemäß § 18 bzw. § 19 und
 - 2. zur Ausübung der allgemeinen Gesundheits- und Krankenpflege, sofern und soweit sie über die erforderlichen Kenntnisse und Fertigkeiten verfügen,
@@ -1809,7 +1810,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 (2) Berufsausweise gemäß § 10, die Angehörigen der Gesundheits- und Krankenpflegeberufe vor dem 1. Juli 2018 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. Dezember 2019, ihre Gültigkeit.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40204892","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 117","id":"NOR40222367","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1882,6 +1883,7 @@ Die zum Ablauf des 31. Dezember 2019 anhängigen Verfahren gemäß § 32 sind na
 (30) Das Inhaltsverzeichnis und § 2b samt Überschrift in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (31) § 40 Abs. 5 und 6 und § 91 Abs. 5 und 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 1. Juli 2018 in Kraft.
 (32) Mit 1. Juli 2018 treten § 3b Abs. 3 Z 2, § 3c Abs. 2 Z 1, § 27 Abs. 1 Z 1, § 40 Abs. 6 Z 1, § 67 Abs. 2 Z 16, § 85 Z 1 und § 91 Abs. 6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
+(33) § 3a Abs. 7 und § 17 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 sowie § 27 Abs. 3 und § 85 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 gelten nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19); Berechtigungen auf Grund dieser Bestimmungen bestehen noch weiter, längstens bis zum Ablauf des 31. März 2021.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
