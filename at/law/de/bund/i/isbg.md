@@ -409,6 +409,26 @@ verpflichtet.
 - 2. wenn die Voraussetzungen des § 21 Abs. 2 erfüllt sind,
 aufgelöst werden.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40222307","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+
+**Maßnahmen zur Bekämpfung von COVID-19**
+§ 18a. (1) Projekte dürfen auch gefördert werden, wenn
+- 1. die Förderung nicht kompetitiv erfolgt (§ 2) oder
+- 2. die zu fördernden Projekte nicht innovativ sind (§ 2) oder
+- 3. die zu fördernden Projekte nicht den Aktionslinien gemäß § 3 Abs. 2 entsprechen.
+(2) Projekte gemäß Abs. 1 haben insbesondere die Kriterien
+- 1. der Qualität und Relevanz,
+- 2. der Praxisorientierung sowie
+- 3. der Inklusionsorientierung erfüllen.
+(3) Als Fördermittel für Projekte gemäß Abs. 1 können
+- 1. Mittel, deren Verwendung noch nicht gemäß § 10 Abs. 10 Z 1 genehmigt wurde, oder
+- 2. Mittel, die gemäß § 4 Abs. 1 für Projekte gemäß Abs. 1 zur Verfügung gestellt werden,
+ausgeschüttet werden.
+(4) Abweichend von § 10 Abs. 10 Z 1 lit. a und § 13 Abs. 4 Z 3 lit. c entscheidet der Stiftungsrat auf begründeten Vorschlag des Stiftungsvorstands.
+(5) Abweichend von § 10 Abs. 10 Z 6 dürfen Ausschreibungen für Projekte gemäß Abs. 1 auch außerhalb von Aktionslinien und Dreijahresprogrammen erfolgen.
+(6) Abweichend von § 10 Abs. 13 sind Umlaufbeschlüsse jedenfalls zulässig.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40190553","since":"2017-01-01"} -->
 
@@ -422,7 +442,7 @@ aufgelöst werden.
 § 20. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40202259","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40222306","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 21. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Jänner 2017 in Kraft.
@@ -431,6 +451,8 @@ aufgelöst werden.
 - 2. keine Substiftungen gemäß § 4 Abs. 5 gegründet worden sind oder das Vermögen aller Substiftungen gemäß § 4 Abs. 5 vollständig aufgebraucht ist.
 (3) § 1 Abs. 1, § 3 Abs. 2 Z 2 lit. d, Z 3, 4 und 5 sowie Abs. 4 und 6, § 4 Abs. 1, 2 sowie 6 Z 1a und 2 (Anm.: richtig: 2a), § 9 Abs. 3 Z 1a und Z 4 lit. a, § 10 Abs. 10 Z 1,1a, 5 und 6, § 11 Abs. 4 Z 1, 2 lit. b und Z 3 sowie § 22 Z 1 in der Fassung des Budgetbegleitgesetzes 2018-2019, BGBl. I Nr. 30/2018, treten mit 1. Jänner 2018 in Kraft.
 (4) § 1 Abs. 4, § 9 Abs. 3 Z 4 lit. f und § 14 Abs. 1a und 2 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
+(5) § 18a in der Fassung des 3. COVID-19-Gesetzes, BGBl. I Nr. 23/2020, tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(6) § 18a tritt mit Ablauf des 30. September 2020 außer Kraft.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40202260","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
