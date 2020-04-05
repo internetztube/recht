@@ -408,7 +408,7 @@ berechtigt und verpflichtet.
 (2) Insofern die FMA eine Empfehlung, eine Aufforderung oder einen Beschluss der Europäischen Aufsichtsbehörde oder der Europäischen Kommission gemäß Art. 17, 18 oder 19 der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 oder (EU) Nr. 1095/2010 befolgt, kann sie den Bescheid abweichend von § 68 Abs. 3 AVG unter den in Art. 17, 18 oder 19 vorgesehenen Voraussetzungen auch zum Nachteil der Partei oder von Beteiligten abändern.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40201028","since":"2019-09-01","amended_by":"BGBl. I Nr. 11/2018"} -->
+<!-- {"label":"§ 22","id":"NOR40222247","since":"2020-04-05"} -->
 
 **Verfahrensbestimmungen**
 § 22. (1) Die FMA ist zur Vollstreckung der von ihr erlassenen Bescheide, mit Ausnahme der Verwaltungsstrafbescheide, zuständig. Weiters ist die FMA zur Vollstreckung sämtlicher Entscheidungen, ausgenommen Verwaltungsstrafen, der Teilnehmer des ESFS im Rahmen jeweils des Art. 28 der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 oder (EU) Nr. 1095/2010 befugt. Das Verwaltungsvollstreckungsgesetz 1991 – VVG, BGBl. Nr. 53, ist, soweit sich aus Abs. 2 und Abs. 11 nichts anderes ergibt, anzuwenden. An die Stelle der Behörde in § 53 Abs. 1 erster Satz VStG und § 53a erster Satz VStG tritt die gemäß dem VVG zuständige Vollstreckungsbehörde.
@@ -432,6 +432,11 @@ berechtigt und verpflichtet.
 (10) Ein Erschwerungsgrund für die Zumessung der Strafe ist es, wenn mehrere Verwaltungsübertretungen derselben oder verschiedener Art begangen worden sind.
 (11) Für die Vollstreckung eines Bescheides nach den in § 2 genannten Bundesgesetzen tritt an die Stelle des in § 5 Abs. 3 VVG vorgesehenen Betrags der Betrag von 30 000 Euro, sofern in diesen Gesetzen nichts anderes bestimmt ist.
 (12) Die FMA hat dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank Beobachtungen grundsätzlicher Art oder besonderer Bedeutung in ihren Aufsichtsbereichen mitzuteilen. Darüber hinaus hat sie der Oesterreichischen Nationalbank jene Bescheide zu übermitteln, deren Kenntnis zur Erfüllung der gesetzlichen Aufgaben der Oesterreichischen Nationalbank erforderlich ist.
+(13) Soweit in den in § 2 Abs. 1 bis 4 genannten Gesetzen oder in einer aufgrund der genannten Gesetze erlassenen Verordnung Fristen für
+- 1. Anzeige-, Melde-, Vorlage- und sonstige Einbringungspflichten,
+- 2. Veröffentlichungen oder
+- 3. sonstige Informationspflichten
+geregelt sind, können diese auf begründeten Antrag durch die FMA verlängert werden. Soweit es dem Antragsteller zumutbar ist, ist der Antrag im Wege des elektronischen Verkehrs zu stellen. Sofern dies im Interesse der Finanzmarktstabilität oder der Verwaltungsökonomie zweckmäßig ist, kann die FMA auch ohne Antrag durch Verordnung bestimmte Fristen verlängern und nähere Bestimmungen zur Antragstellung vorsehen. Soweit in Unionsrechtsakten, für die die FMA gemäß den in § 2 Abs. 1 bis 4 genannten Gesetzen die zuständige Behörde ist, Fristen im Sinne des ersten Satzes geregelt sind, kann die FMA diese Fristen unter denselben Bedingungen durch Verordnung verlängern.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR40195831","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
@@ -627,7 +632,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40217566","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 28","id":"NOR40222248","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -669,6 +674,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (38) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2018 tritt mit 1. Jänner 2019 in Kraft.
 (39) § 2 Abs. 3 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 tritt mit 21. Juli 2019 in Kraft.
 (40) § 21 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, tritt mit 1. Juli 2020 in Kraft.
+(41) § 22 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit dem auf die Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
