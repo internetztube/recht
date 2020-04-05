@@ -314,9 +314,9 @@ die Staatsbürgerschaft verliehen wird.
 „Ich gelobe, dass ich der Republik Österreich als getreuer Staatsbürger angehören, ihre Gesetze stets gewissenhaft beachten und alles unterlassen werde, was den Interessen und dem Ansehen der Republik abträglich sein könnte und bekenne mich zu den Grundwerten eines europäischen demokratischen Staates und seiner Gesellschaft.“
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12064733","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 22","id":"NOR40222656","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
-§ 22. (1) Hat der Fremde seinen Hauptwohnsitz im Gebiet der Republik, so ist das Gelöbnis mündlich vor der nach § 39 zuständigen Behörde abzulegen. Diese kann jedoch die Bezirksverwaltungsbehörde, in deren Bereich der Fremde seinen Hauptwohnsitz hat, zur Entgegennahme des Gelöbnisses ermächtigen.
+§ 22. (1) Hat der Fremde seinen Hauptwohnsitz im Gebiet der Republik, so ist das Gelöbnis mündlich vor der nach § 39 zuständigen Behörde abzulegen. Diese kann jedoch die Bezirksverwaltungsbehörde, in deren Bereich der Fremde seinen Hauptwohnsitz hat, zur Entgegennahme des Gelöbnisses ermächtigen. Solange aufgrund von Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 getroffen werden, die Bewegungsfreiheit oder der zwischenmenschliche Kontakt eingeschränkt ist, hat der Fremde das Gelöbnis nach Aufforderung durch die nach § 39 zuständige Behörde schriftlich an diese zu übermitteln.
 (2) Hat der Fremde seinen Hauptwohnsitz im Ausland, so ist das Gelöbnis mündlich vor der österreichischen Vertretungsbehörde abzulegen, die von der nach § 39 zuständigen Behörde um die Entgegennahme des Gelöbnisses ersucht worden ist. Dies gilt nicht, wenn es dem Fremden wegen der Entfernung seines Wohnsitzes oder aus anderen wichtigen Gründen nicht zugemutet werden kann, sich zur Ablegung des Gelöbnisses bei der österreichischen Vertretungsbehörde einzufinden.
 (3) Hat der Fremde überhaupt keinen Hauptwohnsitz oder ist auf ihn Abs. 2 zweiter Satz anzuwenden, so ist das Gelöbnis schriftlich der nach § 39 zuständigen Behörde zu übermitteln, sofern sich der Fremde nicht selbst zur mündlichen Ablegung des Gelöbnisses bei dieser Behörde einfindet.
 (4) Wird das Gelöbnis mündlich abgelegt, so ist hierüber eine Niederschrift aufzunehmen.
@@ -728,7 +728,7 @@ gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Da
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40217459","since":"2019-10-23","amended_by":"BGBl. I Nr. 96/2019"} -->
+<!-- {"label":"§ 64a","id":"NOR40222657","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -765,6 +765,7 @@ Die Anzeige ist binnen neun Monaten ab Inkrafttreten dieser Bestimmung schriftli
 (28) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 56/2018 anhängige Verfahren sind nach den Bestimmungen in der Fassung vor dem Bundesgesetz BGBl. I Nr. 56/2018 zu Ende zu führen.
 (29) Die §§ 11a Abs. 7, 15 Abs. 1 Z 4 und 64a Abs. 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit 1. September 2018 in Kraft. Die §§ 7a Abs. 3, 12 Abs. 1 Z 2, 21 Abs. 2, 27 Abs. 2, 28 Abs. 4 und 30 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit dem Ablauf des Tages der Kundmachung in Kraft. § 11a Abs. 4 Z 1 tritt mit Ablauf des 31. August 2018 außer Kraft.
 (30) Der § 58c Abs. 1a und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2019 tritt mit 1. September 2020 in Kraft.
+(31) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40202999","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
