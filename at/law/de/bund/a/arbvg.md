@@ -1883,10 +1883,10 @@ in der bis zum Inkrafttreten dieses Bundesgesetzes geltenden Fassung ihre Wirksa
 § 169. Für die Berechnung und den Lauf der in diesem Bundesgesetz festgesetzten Fristen gelten die Bestimmungen der §§ 32 und 33 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40221509","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 170","id":"NOR40222272","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Bestimmungen in Zusammenhang mit COVID-19**
-§ 170. (1) Die Tätigkeitsdauer von Organen der betrieblichen Interessenvertretung nach diesem Gesetz sowie der Behindertenvertrauenspersonen nach § 22a BEinstG, die im Zeitraum von 16. März 2020 bis 30. April 2020 endet, verlängert sich bis zur Konstituierung eines entsprechenden Organs der betrieblichen Interessenvertretung, das nach dem 30. April 2020 unter Einhaltung der dafür vorgesehenen Fristen gewählt worden ist.
+§ 170. (1) Die Tätigkeitsdauer von Organen der betrieblichen Interessenvertretung nach diesem Gesetz sowie der Behindertenvertrauenspersonen nach § 22a BEinstG, die im Zeitraum von 16. März 2020 bis 31. Oktober 2020 endet, verlängert sich bis zur Konstituierung eines entsprechenden Organs der betrieblichen Interessenvertretung, das nach dem 31. Oktober 2020 unter Einhaltung der dafür vorgesehenen Fristen gewählt worden ist.
 (2) Der Fortlauf einer am 16. März 2020 laufenden oder nach diesem Tag zu laufen beginnenden Frist nach §§ 105 Abs. 4 oder 107 wird bis 30. April 2020 gehemmt.
 (3) Betriebsvereinbarungen nach § 97 Abs. 1 Z 13 in Zusammenhang mit der Corona-Kurzarbeit können auch Regelungen zum Verbrauch des Urlaubs, ausgenommen Urlaub aus dem laufenden Urlaubsjahr, und von Zeitguthaben treffen.
 (4) Die Regelungen der Abs. 1 bis 3 gelten sinngemäß für Arbeitnehmer, die den Landarbeitsordnungen der Bundesländer und in Vorarlberg dem Land- und Forstarbeitsgesetz sowie dem Land- und Forstarbeiter-Dienstrechtsgesetz BGBl. Nr. 280/1980 unterliegen, die zum Zeitpunkt des Gesetzes in Kraft sind.
@@ -2842,7 +2842,7 @@ zu erfolgen hat.
 § 263. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40221510","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 264","id":"NOR40222273","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **IX. Teil**
 **Wirksamkeitsbeginn und Vollziehung**
@@ -2891,7 +2891,8 @@ zu erfolgen hat.
 (30) Die §§ 61 Abs. 1 erster Satz und Abs. 2a, 75 Abs. 2, 82 Abs. 1 erster Satz, 88 Abs. 2, 88b Abs. 5 erster Satz, 118 Abs. 1, 196 Abs. 1 erster Satz, 201 Abs. 1, 237 Abs. 1 erster Satz und 243 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2017 treten mit 1. Jänner 2017 in Kraft und gelten für Organe der Arbeitnehmerschaft, deren Konstituierung nach dem 31. Dezember 2016 erfolgt.
 (31) § 105 Abs. 3b letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2017 gilt für Arbeitnehmer, die nach dem 30. Juni 2017 eingestellt werden.
 (32) §§ 110 Abs. 1, 2a bis 2d, 6 und 6b sowie § 247 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2017 treten mit 1. Jänner 2018 in Kraft und gelten für die Entsendungen von Arbeitnehmervertretern durch Organe der Arbeitnehmerschaft, deren Wahl nach dem 31. Dezember 2017 erfolgt.
-(33) § 170 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft. Dauert die COVID-19 Krisensituation über den 30. April 2020 hinaus an, so hat die Bundesministerin für Arbeit, Familie und Jugend durch Verordnung den in § 170 Abs. 1 und 2 festgesetzten Endtermin 30. April 2020 zu verlängern, nicht jedoch über den 31. Dezember 2020 hinaus.
+(33) § 170 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft. Dauert die COVID-19 Krisensituation über den 30. April 2020 hinaus an, so hat die Bundesministerin für Arbeit, Familie und Jugend durch Verordnung den in § 170 Abs. 2 festgesetzten Endtermin 30. April 2020 zu verlängern, nicht jedoch über den 31. Dezember 2020 hinaus.
+(34) § 170 Abs. 1 und § 264 Abs. 33 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. Dauert die COVID-19 Krisensituation über den 31. Oktober 2020 hinaus an, so hat die Bundesministerin für Arbeit, Familie und Jugend durch Verordnung den in § 170 Abs. 1 festgesetzten Endtermin 31. Oktober 2020 zu verlängern, nicht jedoch über den 31. Dezember 2020 hinaus.
 _________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen
 

@@ -3055,7 +3055,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40219017","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 323","id":"NOR40222344","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -3129,8 +3129,8 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 - 1. § 98 Abs. 1, § 100 und § 102, jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 104/2018, in Kraft;
 - 2. § 48b Abs. 3 Z 2 und § 99 außer Kraft (Anm. 1).
 (62) § 48, § 118 Abs. 9, § 205a Abs. 2a, § 212a Abs. 2a, 5a, 7 und 9, § 230 Abs. 6, § 271 Abs. 3, § 271a, § 295 Abs. 2a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019, treten mit 1. September 2019 in Kraft.
-(63) § 1 Abs. 3, §§ 49 bis 63, § 95, § 121a Abs. 1 und 7, §§ 146a und 146b, §§ 153a bis 153g sowie § 240 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft. § 70 tritt mit Ablauf des 30. Juni 2020 außer Kraft.
-(64) Das Finanzamt Österreich und das Finanzamt für Großbetriebe treten für ihren jeweiligen Zuständigkeitsbereich am 1. Juli 2020 an die Stelle des am 30. Juni 2020 zuständig gewesenen Finanzamtes. Das Zollamt Österreich tritt an die Stelle der am 30. Juni 2020 zuständig gewesenen Zollämter. Die am 30. Juni 2020 bei einem Finanzamt oder Zollamt anhängigen Verfahren werden von der jeweils am 1. Juli 2020 zuständigen Abgabenbehörde in dem zu diesem Zeitpunkt befindlichen Verfahrensstand fortgeführt. Alle gemäß § 71 in der Fassung vor dem BGBl. I Nr. 9/2010 oder gemäß § 3 AVOG 2010 erlassenen Delegierungsbescheide sind mit Ablauf des 29. Juni 2020 aufgehoben.
+(63) § 1 Abs. 3, §§ 49 bis 63, § 95, § 121a Abs. 1 und 7, §§ 146a und 146b, §§ 153a bis 153g sowie § 240 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Jänner 2021 in Kraft. § 70 tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
+(Anm.: Abs. 64 aufgehoben durch BGBl. I Nr. 23/2020)
 (65) § 48f Abs. 2, § 90a und § 90b, jeweils in der Fassung des BGBl. I Nr. 103/2019, treten mit 1. Jänner 2020 in Kraft. Alle gemäß § 90a Abs. 2 in der Fassung vor dem BGBl. I Nr. 103/2019 erlassenen Bewilligungsbescheide sind mit Ablauf des 31. Dezember 2019 aufgehoben.
 (66) § 158 Abs. 4f ist auf Auszahlungen anzuwenden, die nach dem 31. Dezember 2019 erfolgen. Die in § 158 Abs. 4f Z 1 bis 9 angeführten Daten, die Auszahlungen betreffen, die nach dem 31. Dezember 2018 und vor dem 31. Dezember 2019 erfolgen, sind bis spätestens 30. Juni 2020 zu übermitteln. Angeforderte Verrechnungsunterlagen, die Auszahlungen betreffen, die nach dem 31. Dezember 2018 und vor dem 31. Dezember 2019 erfolgen, sind bis spätestens 30. Juni 2020 zur Verfügung zu stellen.
 (______________
@@ -3177,6 +3177,18 @@ Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit B
 
 **Unterbrechung von Verfahren**
 § 323d. Für Landes- und Gemeindeabgaben gilt Folgendes: Hört infolge des Auftretens und der Verbreitung von COVID-19 die Tätigkeit einer Behörde auf, hat die sachlich in Betracht kommende Oberbehörde auf Antrag eines Beteiligten eine andere sachlich zuständige Behörde desselben Landes zur Entscheidung der Sache zu bestimmen, wenn während der Unterbrechung gemäß § 323c Verfahrenshandlungen vorzunehmen sind, die zur Abwehr eines erheblichen und unwiederbringlichen Schadens eines Beteiligten dringend geboten sind.
+
+## § 323e
+<!-- {"label":"§ 323e","id":"NOR40222345","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+
+**Übergangsbestimmungen im Zusammenhang mit der Verschiebung der Finanz-Organisationsreform 2020**
+§ 323e. (1) Wird in einer Rechtsvorschrift des Bundes, eines Landes oder einer Gemeinde die Bezeichnung „Finanzamt Österreich“, „Finanzamt für Großbetriebe“, „Zollamt Österreich“ oder „Amt für Betrugsbekämpfung“ verwendet, ist darunter bis zum Ablauf des 31. Dezember 2020 jene Einrichtung zu verstehen, die aufgrund
+- – dieses Bundesgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 104/2019 oder
+- – des Abgabenverwaltungsorganisationsgesetzes 2010, BGBl. I Nr. 9/2010, in der Fassung vor dem Bundesgesetz BGBl. I Nr. 104/2019 oder
+- – der Verordnung des Bundesministers für Finanzen zur Durchführung des Abgabenverwaltungsorganisationsgesetzes 2010, BGBl. II Nr. 165/2010, in der Fassung vor dem Bundesgesetz BGBl. I Nr. 104/2019 oder
+- – eines anderen durch das Bundesgesetz BGBl. I Nr. 104/2019 geänderten Bundesgesetzes in dessen Fassung vor dem Bundesgesetz BGBl. I Nr. 104/2019
+zuständig gewesen ist.
+(2) Anbringen, für deren Behandlung ein Finanzamt zuständig ist, können auch unter Verwendung der Bezeichnung „Finanzamt Österreich“ oder „Finanzamt für Großbetriebe“ wirksam eingebracht werden. Anbringen, für deren Behandlung ein Zollamt zuständig ist, können auch unter Verwendung der Bezeichnung „Zollamt Österreich“ wirksam eingebracht werden.
 
 ## § 324
 <!-- {"label":"§ 324","id":"NOR40032057","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->

@@ -695,6 +695,12 @@ beschäftigt.
 (11a) Für Ausländer, die von einem Arbeitgeber mit Betriebssitz in der Republik Kroatien nach Österreich überlassen werden, ist ein Antrag auf Beschäftigungsbewilligung bei der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice einzubringen. Die Ausländer werden zur Beschäftigung zugelassen, wenn die Voraussetzungen des § 4 Abs. 1 und 3 Z 1 erfüllt sind.
 (12) Die Abs. 1 bis 9 sind auf Staatsangehörige der Republik Bulgarien und Rumäniens und auf Arbeitgeber mit Betriebssitz in diesen Mitgliedstaaten ab 1. Jänner 2014 nicht mehr anzuwenden. Ihnen nach diesem Bundesgesetz erteilte Berechtigungen oder Bestätigungen zur Arbeitsaufnahme verlieren mit Ablauf des 31. Dezember 2013 ihre Gültigkeit.
 
+## § 32c
+<!-- {"label":"§ 32c","id":"NOR40222271","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+
+**Übergangsbestimmung zur COVID-19-Krisensituation**
+§ 32c. (1) Entgegen § 5 Abs. 3 letzter Satz dürfen für die Dauer der COVID-19-Krisensituation im Wirtschaftszweig Land- und Forstwirtschaft Beschäftigungsbewilligungen für ein und dieselbe Saisonarbeitskraft, die bereits in Österreich aufhältig ist, für eine Gesamtdauer von mehr als neun Monaten innerhalb eines Zeitraumes von 12 Monaten erteilt oder verlängert werden.
+
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12097780","since":"1976-01-01"} -->
 
@@ -715,7 +721,7 @@ beschäftigt.
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40217650","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 34","id":"NOR40222270","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -768,6 +774,7 @@ beschäftigt.
 (Anm.: Abs. 47 wurde nicht vergeben)
 (48) § 32b samt Überschrift in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, tritt mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 (49) § 3 Abs. 5, § 18 Abs. 12, § 26, § 27 Abs. 1 und 5, § 27a Abs. 1 und 2, § 28a, § 28b, § 30 Abs. 1, § 30a, § 32a Abs. 8 und § 35 Z 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
+(50) § 32c in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 30. Juni 2020 außer Kraft. Dauert die COVID-19-Krisensituation über diesen Zeitpunkt hinaus an, so ist die Bundesministerin für Arbeit, Familie und Jugend ermächtigt, das Außerkrafttreten durch Verordnung um jeweils zwei Monate, nicht jedoch über den 31. Dezember 2020 hinaus, zu verschieben.
 ________________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
