@@ -56,24 +56,27 @@ erbringen. Als freiwilliges Engagement gelten auch Maßnahmen zur persönlichen 
 (2) Als zentrales Informations- und Vernetzungsmedium über und für das freiwillige Engagement in Österreich ist ein Internetportal beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz einzurichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40137436","since":"2012-06-01"} -->
+<!-- {"label":"§ 5","id":"NOR40222452","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Abschnitt 2**
 **Freiwilliges Sozialjahr**
 **Regelungsgegenstand**
-§ 5. Dieser Abschnitt regelt zivilrechtliche Aspekte des Freiwilligen Sozialjahres und dessen sonstige Rahmenbedingungen, soweit dies in die Gesetzgebungs- und Vollziehungskompetenz des Bundes fällt, insbesondere für die Zwecke der Sozialversicherung und der Familienbeihilfe.
+§ 5. Dieser Abschnitt regelt zivilrechtliche Aspekte des ordentlichen und des außerordentlichen Freiwilligen Sozialjahres und dessen sonstige Rahmenbedingungen, soweit dies in die Gesetzgebungs- und Vollziehungskompetenz des Bundes fällt, insbesondere für die Zwecke der Sozialversicherung und der Familienbeihilfe.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40137437","since":"2012-06-01"} -->
+<!-- {"label":"§ 6","id":"NOR40222453","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Freiwilliges Sozialjahr**
-§ 6. Das Freiwillige Sozialjahr gehört zu den besonderen Formen des freiwilligen Engagements, ist im Interesse des Gemeinwohls und kann nicht im Rahmen eines Arbeitsverhältnisses absolviert werden. Ziele des Freiwilligen Sozialjahrs sind insbesondere die Vertiefung von schulischer Vorbildung, das Kennenlernen der Arbeit in der Einsatzstelle, die Persönlichkeitsentwicklung, die Erweiterung und Anwendung von Kenntnissen zum Erwerb von Fertigkeiten für soziale Berufsfelder, die Berufsorientierung, die Stärkung sozialer Kompetenzen und die Förderung des freiwilligen sozialen Engagements der Teilnehmer/innen.
+§ 6. (1) Das Freiwillige Sozialjahr gehört zu den besonderen Formen des freiwilligen Engagements, ist im Interesse des Gemeinwohls und kann nicht im Rahmen eines Arbeitsverhältnisses absolviert werden. Ziele des ordentlichen Freiwilligen Sozialjahrs sind insbesondere die Vertiefung von schulischer Vorbildung, das Kennenlernen der Arbeit in der Einsatzstelle, die Persönlichkeitsentwicklung, die Erweiterung und Anwendung von Kenntnissen zum Erwerb von Fertigkeiten für soziale Berufsfelder, die Berufsorientierung, die Stärkung sozialer Kompetenzen und die Förderung des freiwilligen sozialen Engagements der Teilnehmer/innen.
+(2) Sofern im Zusammenhang mit Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen ein Einsatz über die Dauer des ordentlichen Freiwilligen Sozialjahres (§ 7 Abs. 1) hinaus erforderlich ist, kann die bestehende Einsatzvereinbarung verlängert werden oder eine Vereinbarung über ein außerordentliches Freiwilliges Sozialjahr getroffen werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40137438","since":"2012-06-01"} -->
+<!-- {"label":"§ 7","id":"NOR40222454","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Teilnehmer/innen**
-§ 7. Die Teilnehmer/innen des Freiwilligen Sozialjahres sind Personen ohne einschlägige abgeschlossene Berufsausbildung nach Vollendung des 17. Lebensjahres – bei besonderer Eignung nach Vollendung des 16. Lebensjahres – die einmalig eine freiwillige praktische Hilfstätigkeit in der Dauer von sechs bis zwölf Monaten bei einer von einem anerkannten Träger (§ 8) zugewiesenen Einsatzstelle im Inland gemäß § 9 zur Erreichung der in § 6 genannten Ziele ausüben (Ausbildungsverhältnis). Der Einsatz hat sich an Lernzielen zu orientieren und erfolgt unter pädagogischer Begleitung und fachlicher Anleitung, Beaufsichtigung und Verantwortung der jeweiligen Einsatzstelle. Der/die Teilnehmer/in darf nicht mehr als 34 Wochenstunden tätig sein.
+§ 7. (1) Die Teilnehmer/innen des ordentlichen Freiwilligen Sozialjahres sind Personen ohne einschlägige abgeschlossene Berufsausbildung nach Vollendung des 17. Lebensjahres – bei besonderer Eignung nach Vollendung des 16. Lebensjahres – die einmalig eine freiwillige praktische Hilfstätigkeit in der Dauer von sechs bis zwölf Monaten bei einer von einem anerkannten Träger (§ 8) zugewiesenen Einsatzstelle im Inland gemäß § 9 zur Erreichung der in § 6 genannten Ziele ausüben (Ausbildungsverhältnis). Der Einsatz hat sich an Lernzielen zu orientieren und erfolgt unter pädagogischer Begleitung und fachlicher Anleitung, Beaufsichtigung und Verantwortung der jeweiligen Einsatzstelle. Der/die Teilnehmer/in darf nicht mehr als 34 Wochenstunden tätig sein.
+(2) Teilnehmer/innen mit aufrechter Einsatzvereinbarung können bei Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen über den in Abs. 1 genannten Zeitraum hinaus verlängert werden. Eine entsprechende Verlängerung des ordentlichen Freiwilligen Sozialjahres ist unabhängig von der vereinbarten Dauer gem. § 12 Abs. 1 Ziff. 3 nur einmalig um maximal weitere sechs Monate möglich und gesondert zu vereinbaren.
+(3) Teilnehmer/innen eines außerordentlichen Freiwilligen Sozialjahres können bei Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen im Inland eingesetzt werden, sofern bereits ein freiwilliger Dienst gemäß Abschnitte 2, 3 oder 4 absolviert wurde. Sie können einmalig aufgrund einer Vereinbarung für die Dauer von maximal neun Monaten bei einer von einem anerkannten Träger (§ 8) zugewiesenen Einsatzstelle tätig werden. Der/die Teilnehmer/in darf nicht mehr als 34 Wochenstunden tätig sein. Verpflichtungen gemäß § 8 Abs. 4 Z 2 entfallen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40137439","since":"2012-06-01"} -->
@@ -134,10 +137,10 @@ erbringen. Als freiwilliges Engagement gelten auch Maßnahmen zur persönlichen 
 (3) Für die Zwecke der Evaluierung des Freiwilligen Sozialjahres und der Überprüfung der Anerkennungsvoraussetzungen der Träger ist der Dachverband der Sozialversicherungsträger verpflichtet, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesministerium für Wirtschaft, Familie und Jugend auf Anfrage, mindestens jedoch einmal jährlich Anzahl, Alter, Geschlecht und Dauer des Einsatzes der Teilnehmer/innen am Freiwilligen Sozialjahr und deren Einsatzstelle im jeweiligen Bundesland, gegliedert nach Trägern, sowie die Gesamtanzahl der in der jeweiligen Einsatzstelle beschäftigten Arbeitnehmer/innen bekannt zu geben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40215142","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40222455","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Vereinbarung, Zertifikat**
-§ 12. (1) Der nach § 8 anerkannte Träger und der/die Teilnehmer/in am Freiwilligen Sozialjahr schließen vor Beginn des Einsatzes eine schriftliche Vereinbarung ab. Sie muss enthalten:
+§ 12. (1) Der nach § 8 anerkannte Träger und der/die Teilnehmer/in am ordentlichen Freiwilligen Sozialjahr schließen vor Beginn des Einsatzes eine schriftliche Vereinbarung ab. Sie muss enthalten:
 - 1. Vor- und Familienname, Geburtsdatum und Anschrift des Teilnehmers/der Teilnehmerin,
 - 2. die Bezeichnung des Trägers des Freiwilligen Sozialjahres und der Einsatzstelle,
 - 3. die Dauer des Freiwilligen Sozialjahres sowie Regelungen für den Fall der vorzeitigen Beendigung des Einsatzes, wobei die Rückerstattung von Ausbildungskosten nicht vereinbart werden darf,
@@ -151,8 +154,11 @@ erbringen. Als freiwilliges Engagement gelten auch Maßnahmen zur persönlichen 
   - b) an den Dachverband der Sozialversicherungsträger für die Zwecke der Überprüfung der Anerkennungsvoraussetzungen der Träger und der Evaluierung und
   - c) an die Träger der Sozialversicherung für die Zwecke der Sozialversicherung, sowie
   - d) an Abgabenbehörden für Zwecke der Familienbeihilfe
+- 10. Einsatzvereinbarungen gemäß § 7 Abs. 2 sind gesondert zu vereinbaren.
 übermittelt werden.
 (2) Der anerkannte Träger stellt unter Beteiligung der jeweiligen Einsatzstelle dem/der Teilnehmer/in nach Abschluss des Einsatzes ein Zertifikat aus. Das Zertifikat muss die Angabe des Anerkennungsbescheides des Trägers, den Zeitraum und Angaben zu den im Rahmen des Freiwilligen Sozialjahres erworbenen Fähigkeiten und Kompetenzen enthalten.
+(3) § 12 Abs. 1 Z 8 ist bei Einsatzvereinbarungen gemäß § 7 Abs. 3 nicht anzuwenden.
+(4) Einsatzvereinbarungen von Teilnehmer/innen gemäß § 27, die aufgrund von Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen den Dienst im Inland fortsetzen, sind abzuändern.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40137444","since":"2012-06-01"} -->
@@ -260,12 +266,12 @@ zu bestrafen ist, sofern die Tat nicht nach anderen Vorschriften einer strengere
 § 26. Der Gedenkdienst, sowie der Friedens- und Sozialdienst gehören zu den besonderen Formen des freiwilligen Engagements, sind im Interesse des Gemeinwohls und können nicht im Rahmen eines Arbeitsverhältnisses absolviert werden. Ziele sind die Vertiefung von schulischer Vorbildung, das Kennenlernen der Arbeit in der Einsatzstelle, die Persönlichkeitsentwicklung, die Erweiterung und Anwendung von Kenntnissen zum Erwerb von Fertigkeiten für soziale Berufsfelder, die Berufsorientierung, die Stärkung sozialer und interkultureller Kompetenzen und die Förderung des sozialen Engagements der Teilnehmer/innen. Spezielles Ziel des Gedenkdienstes ist die Förderung des Gedenkens an die Opfer des Nationalsozialismus und die damit zusammenhängende Bewusstseinsbildungs- und Aufklärungsarbeit. Spezielle Ziele des Friedens- und Sozialdienstes im Ausland sind Beiträge zur Sicherung des Friedens im Zusammenhang mit bewaffneten Konflikten oder zur wirtschaftlichen und sozialen Entwicklung eines Landes.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40176580","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 27","id":"NOR40222456","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Anzuwendende Regelungen**
 § 27. Die Regelungen des Abschnittes 2 gelten sinngemäß mit folgenden Abweichungen:
-- 1. der Gedenkdienst findet an Einsatzstellen im In- und Ausland statt;
-- 2. der Friedens- und Sozialdienst findet ausschließlich an Einsatzstellen im Ausland statt;
+- 1. der Gedenk,- Friedens- und Sozialdienst findet an Einsatzstellen im Aus- und Inland statt;
+- 2. bei Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen sind Teilnehmer/innen, die den Dienst im Inland fortsetzen, bei Einsatzstellen gemäß § 9 FreiwG oder bei Einsatzstellen gemäß § 4 ZDG einzusetzen.
 - 3. geeignete Einsatzstellen des Gedenkdienstes im Inland sind vom jeweiligen Landeshauptmann/ von der jeweiligen Landeshauptfrau gemäß § 4 des Zivildienstgesetzes 1986, BGBl. Nr. 679/1986, anerkannte inländische Gedenkstätten für Opfer des Nationalsozialismus aus einem der folgenden Bereiche: Bildungs- und Aufklärungsarbeit, wissenschaftliche Aufarbeitung, Arbeit mit überlebenden Opfern, Arbeit mit Opferverbänden und deren Nachfolgeorganisationen, Altenbetreuung und Jugendarbeit;
 - 4. geeignete Einsatzstellen des Gedenkdienstes im Ausland zum Gedenken der Opfer des Nationalsozialismus werden vom/von der Bundesminister/in für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem/der Bundesminister/in für Europa, Integration und Äußeres auf Antrag des jeweiligen Trägers unter Bedachtnahme auf die außenpolitischen Interessen der Republik Österreich aus den Bereichen Bildungs- und Aufklärungsarbeit, wissenschaftliche Aufarbeitung, Arbeit mit überlebenden Opfern, Arbeit mit Opferverbänden und deren Nachfolgeorganisationen, Altenbetreuung und Jugendarbeit anerkannt;
 - 5. geeignete Einsatzstellen des Friedens- und Sozialdienstes im Ausland, und zwar Einrichtungen zur Erreichung oder Sicherung des Friedens im Zusammenhang mit bewaffneten Konflikten (Friedensdienst) oder der wirtschaftlichen und sozialen Entwicklung eines Landes (Sozialdienst) werden vom/von der Bundesminister/in für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem/der Bundesminister/in für Europa, Integration und Äußeres auf Antrag des jeweiligen Trägers unter Bedachtnahme auf die außenpolitischen Interessen der Republik Österreich aus einem der folgenden Bereiche mit ihrer voraussichtlichen Dauer befristet anerkannt: Bildungs- und Aufklärungsarbeit, wissenschaftliche Aufarbeitung und Hintergrundanalysen, Kinder- und Jugendbetreuung, Sozial- und Behindertenhilfe, Betreuung von von Gewalt betroffenen Menschen, Betreuung von Flüchtlingen und Vertriebenen, Betreuung von Obdachlosen, Betreuung von alten Menschen, Krankenanstalten, Mitwirkung bei der Einrichtung bzw. Wiederherstellung von Infrastruktur, Mitwirkung bei der Sozialarbeit mit betroffenen Bevölkerungsschichten, Mitwirkung beim Unterricht in Schulen und Ausbildungswerkstätten und in der Erwachsenenbildung;
@@ -277,10 +283,10 @@ zu bestrafen ist, sofern die Tat nicht nach anderen Vorschriften einer strengere
 - 8. für die Anerkennung als Träger nach diesem Abschnitt ist abweichend von § 8 Abs. 1 Z 2 das Vorhandensein von mindestens acht im Hinblick auf die Ziele des Gedenkdienstes, Friedens- und Sozialdienstes im Ausland geeigneten Einsatzstellen Voraussetzung.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40198301","since":"2018-01-01","amended_by":"BGBl. I Nr. 156/2017"} -->
+<!-- {"label":"§ 27a","id":"NOR40222457","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Förderung**
-§ 27a. (1) Zur Unterstützung der Durchführung eines Gedenk-, Friedens- und Sozialdienstes im Ausland durch die nach diesem Abschnitt zugelassenen Träger stellt der Bund jährliche Zuwendungen in der Höhe von 1.200.000 € zur Verfügung. Diese Zuwendungen sind insbesondere für die Kosten aufgrund des Auslandsaufenthaltes wie Reisekosten oder Versicherungen der Teilnehmer/innen zu verwenden.
+§ 27a. (1) Zur Unterstützung der Durchführung eines Gedenk-, Friedens- und Sozialdienstes im Ausland durch die nach diesem Abschnitt zugelassenen Träger stellt der Bund jährliche Zuwendungen in der Höhe von 1.200.000 € zur Verfügung. Diese Zuwendungen sind insbesondere für die Kosten aufgrund des Auslandsaufenthaltes wie Reisekosten oder Versicherungen der Teilnehmer/innen zu verwenden. Im Falle einer vorzeitigen Rückkehr aufgrund von Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen und der Fortführung des Einsatzes im Inland, können Zuwendungen auch für die Weiterführung im Inland verwendet werden.
 (2) Der/die Bundesminister/in für Arbeit, Soziales und Konsumentenschutz kann jährlich zusätzlich Mittel in der Höhe von maximal 100.000 € an anerkannte Träger für Aufwendungen für Informationsarbeit und für Bewusstseins- und Aufklärungsarbeit zur Aufarbeitung der Verbrechen des Nationalsozialismus gewähren. Ein Rechtsanspruch auf die Gewährung von Förderungen besteht nicht.
 (3) Nach diesem Abschnitt zugelassene Träger haben die für Teilnehmer/innen an einem Auslandsfreiwilligendienst vorgesehenen Zuwendungen mit deren Verpflichtung zur schriftlichen Berichterstattung an den/die Bundesminister/in für Europa, Integration und Äußeres zu verbinden.
 (4) Die österreichischen Vertretungsbehörden im Ausland haben ihre Wahrnehmungen über den Dienst an Einsatzstellen im Ausland dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz mitzuteilen.
@@ -465,13 +471,19 @@ sein.
 § 45. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40198303","since":"2018-01-01","amended_by":"BGBl. I Nr. 156/2017"} -->
+<!-- {"label":"§ 46","id":"NOR40222458","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 § 46. (1) Dieses Bundesgesetz tritt mit 1. Juni 2012 in Kraft.
 (2) § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 tritt mit 1. Oktober 2013 in Kraft; der Ausdruck „Rettungswesen,“ in § 9 Abs. 1 tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
 (3) Das Inhaltsverzeichnis, § 1 Abs. 2 Z 2, § 2 Abs. 2 letzter Satz, § 25, § 26, § 27 Z 3 bis 8, § 27a samt Überschrift und Abschnitt 4a in der Fassung des Budgetbegleitgesetzes 2016,BGBl. I Nr. 144/2015, treten mit 1. Jänner 2016 in Kraft.
 (4) Die am 31. Dezember 2015 gemäß § 12b Abs. 4 und 5 ZDG 1986 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 anerkannten Träger gelten bis zum 31. Dezember 2018 als Träger nach Abschnitt 4.
 (5) Das Inhaltsverzeichnis, § 9 Abs. 1, § 27a, § 31 Z 3 und 4 und § 46 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 156/2017 treten mit 1. Jänner 2018 in Kraft.
+(6) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft. Der Passus „ordentlichen und des außerordentlichen“ in § 5 tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
+(7) § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 6 Abs. 2 sowie das Wort „ordentlichen“ in § 6 Abs. 1 treten mit Ablauf des 31. Dezember 2020 außer Kraft.
+(8) § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 7 Abs. 2 und Abs. 3 sowie das Wort „ordentlichen“ in § 7 Abs. 1 treten mit Ablauf des 31. Dezember 2020 außer Kraft.
+(9) § 12 Abs. 1, Abs. 3 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. § 12 Abs. 3 und Abs. 4, das Wort „ordentlichen“ in Abs. 1 sowie Z 10 treten mit Ablauf des 31. Dezember 2020 außer Kraft.
+(10) § 27 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft; § 27 Z 2 tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
+(11) § 27a Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft; § 27a Abs. 1 letzter Satz tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40137478","since":"2012-06-01"} -->
