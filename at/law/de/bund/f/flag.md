@@ -92,7 +92,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (7) Der Anspruch auf die Ausgleichszahlung geht auf die Kinder, für die sie zu gewähren ist, über, wenn der Anspruchsberechtigte vor rechtzeitiger Geltendmachung des Anspruches gestorben ist. Sind mehrere anspruchsberechtigte Kinder vorhanden, ist die Ausgleichszahlung durch die Anzahl der anspruchsberechtigten Kinder zu teilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40226740","since":"2020-01-01","amended_by":"BGBl. I Nr. 109/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40226741","since":"2020-04-05","amended_by":"BGBl. I Nr. 109/2020"} -->
 
 § 5. (1) Ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) eines Kindes führt bis zu einem Betrag von 15.000 € in einem Kalenderjahr nicht zum Wegfall der Familienbeihilfe. Übersteigt das zu versteuernde Einkommen (§ 33 Abs. 1 EStG 1988) eines Kindes in einem Kalenderjahr, das nach dem Kalenderjahr liegt, in dem das Kind das 19. Lebensjahr vollendet hat, den Betrag von 15.000 €, so verringert sich die Familienbeihilfe, die für dieses Kind nach § 8 Abs. 2 einschließlich § 8 Abs. 4 gewährt wird, für dieses Kalenderjahr um den 15.000 € übersteigenden Betrag. § 10 Abs. 2 ist nicht anzuwenden. Bei der Ermittlung des zu versteuernden Einkommens (§ 33 Abs. 1 EStG 1988) des Kindes bleiben außer Betracht:
 - a) das zu versteuernde Einkommen, das vor oder nach Zeiträumen erzielt wird, für die Anspruch auf Familienbeihilfe besteht,
@@ -104,7 +104,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (4) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40223699","since":"2020-03-01","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40226739","since":"2020-04-05","amended_by":"BGBl. I Nr. 109/2020"} -->
 
 § 6. (1) Anspruch auf Familienbeihilfe haben auch minderjährige Vollwaisen, wenn
 - a) sie im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
@@ -576,14 +576,24 @@ bezieht.
 (2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1991) beträgt zwei Jahre.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40059684","since":"2004-05-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 38a","id":"NOR40222333","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **ABSCHNITT IIa**
 **Familienhärteausgleich**
 § 38a. (1) Der Bundesminister für Umwelt, Jugend und Familie kann Familien sowie werdenden Müttern, die durch ein besonderes Ereignis unverschuldet in Not geraten sind, finanzielle Zuwendungen zur Milderung oder Beseitigung der Notsituation gewähren.
 (2) Als Familien sind Eltern (Großeltern, Adoptiveltern, Pflegeeltern) oder Elternteile mit Kindern zu verstehen, für die ihnen Familienbeihilfe gewährt wird. Leben beide Elternteile mit den Kindern im gemeinsamen Haushalt, kann die Zuwendung ihnen gemeinsam gewährt werden. Zuwendungen können auch Kindern gewährt werden, die für sich selbst Anspruch auf Familienbeihilfe haben.
-(3) Empfänger von Zuwendungen können nur österreichische Staatsbürger, Staatenlose mit ausschließlichem Wohnsitz im Bundesgebiet und Personen, denen Asyl nach dem Asylgesetz 1997 gewährt wurde, sein.
+(3) Empfänger von Zuwendungen können nur österreichische Staatsbürger, Personen mit Staatsangehörigkeit zu einem EU-Mitgliedsland, Staatenlose mit ausschließlichem Wohnsitz im Bundesgebiet, Flüchtlinge gemäß Asylgesetz 2005 in der geltenden Fassung, die voraussichtlich dauerhaft im Bundesgebiet bleiben werden, sowie Drittstaatsangehörige sein.
 (4) Auf die Gewährung von Zuwendungen besteht kein Rechtsanspruch.
+(5) Dem Familienhärteausgleich werden aus dem Familienlastenausgleichsfonds einmalig 30 Mio. Euro bereitgestellt. Mit diesen Mitteln sollen Familien mit Kindern rasch und unbürokratisch eine finanzielle Unterstützung zur Bewältigung von Mehraufwendungen aufgrund der Pandemiefolgen erhalten können.
+(6) Die Bundesministerin für Arbeit, Jugend und Familie hat im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz per Richtlinie näher zu bestimmen, unter welchen Voraussetzungen diese Bundesmittel eingesetzt werden können. Die Richtlinie hat insbesondere folgende Punkte zu enthalten:
+- 1. Rechtsgrundlagen, Ziele,
+- 2. den Gegenstand der finanziellen Zuwendung,
+- 3. die persönlichen und sachlichen Voraussetzungen für das Erlangen einer finanziellen Zuwendung,
+- 4. das Ausmaß und die Art der Sach- oder Geldleistung,
+- 5. das Verfahren,
+- 6. die Geltungsdauer.
+(7) Abweichend von Abs. 3 sollen aufgrund des außerordentlichen COVID-19 Krisengeschehens auch Subsidiär Schutzberechtigte gemäß § 8 Asylgesetz 2005 in der geltenden Fassung eine finanzielle Zuwendung auf Basis der zu erlassenden Richtlinie erhalten können.
+(8) Zur effektiven Umsetzung der Ziele dieser finanziellen Zuwendungen können auch die Länder unter entsprechender Abgeltung ihrer administrativen Aufwendungen betraut werden. Dabei sind insbesondere auch datenschutzrechtliche Regelungen beachtlich.
 
 ## § 38b
 <!-- {"label":"§ 38b","id":"NOR12095431","since":"1988-01-01","amended_by":"BGBl. Nr. 604/1987"} -->
@@ -1149,7 +1159,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40217824","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 55","id":"NOR40222334","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1224,6 +1234,10 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (39) § 6 Abs. 2 lit. d, Abs. 5 und Abs. 6 in der Fassung des BGBl. I Nr. 77/2018 tritt mit 1. Jänner 2016 in Kraft.
 (40) § 2 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2019 tritt mit 1. Juli 2018 in Kraft.
 (41) §§ 10a Abs. 1, 11 Abs. 1, 12 Abs. 1, 13, 14 Abs. 1, 25, 26 Abs. 4, 30e Abs. 1 und 2, 30f Abs. 2, 4 und 7, 30h Abs. 2 und 3, 30j Abs. 2, 30p Abs. 1 und 3, 31c Abs. 2, 3 und 4, 31d Abs. 4, 31e, 43 Abs. 1, 44 Abs. 2 sowie 46a Abs. 1, Abs. 2 Z 3 und 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
+(Anm.: Abs. 42 wurde nicht vergeben)
+(43) §§ 5 Abs. 1 und 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 sind nur in Bezug auf das Kalenderjahr 2020 anzuwenden.
+(Anm.: Abs. 44 wurde nicht vergeben)
+(45) § 38a Abs. 3 sowie 5 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Veröffentlichung dieses Bundesgesetzes folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
