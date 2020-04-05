@@ -376,7 +376,7 @@ vorgelegt haben.
 (5) Die Zivildienstleistenden sind von den Bestimmungen des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, und der Landesgesetze auf dem Gebiete des Personalvertretungsrechtes ausgenommen.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40122088","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
+<!-- {"label":"§ 23a","id":"NOR40222253","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 § 23a. (1) Zivildienstleistende haben Anspruch auf Dienstfreistellung.
 (2) Das Ausmaß der Freistellung beträgt zwei Wochen oder zwölf Arbeitstage, bei einer Fünftagewoche zehn Arbeitstage. Im Falle einer Dienstzeit von acht Monaten (§ 1 Abs. 5 Z 3) gebührt die Freistellung im halben Ausmaß.
@@ -384,6 +384,7 @@ vorgelegt haben.
 (4) Kommt eine Vereinbarung gemäß Abs. 3 nicht zustande, so gebührt dem Zivildienstleistenden die Hälfte der Dienstfreistellung zu Beginn des siebenten Monats und der Rest am Ende des letzten Monats seiner Dienstleistung.
 (4a) Aus beruflichen Gründen oder aus Gründen der Ausbildung ist dem Zivildienstleistenden unbeschadet des Anspruches nach Abs. 1 eine Dienstfreistellung im Ausmaß von bis zu zwei Tagen, die auch getrennt verbraucht werden kann, zu gewähren. Der Zivildienstleistende hat den Vorgesetzten zumindest eine Woche vor dem Termin darüber zu informieren und eine entsprechende Bestätigung vorzulegen.
 (5) Erkrankt der Zivildienstleistende während der Dienstfreistellung, so sind die Tage der Erkrankung nicht auf den Gesamtanspruch anzurechnen, wenn die Erkrankung länger als drei Kalendertage gedauert hat und den Bestimmungen dieses Bundesgesetzes über die Meldung und den Nachweis der Erkrankung entsprochen worden ist.
+(6) Der Zivildienstpflichtige, der einen außerordentlichen Zivildienst gemäß § 8a Abs. 6 im Anschluss an einen ordentlichen Zivildienst leistet, hat Anspruch auf zusätzliche Dienstfreistellung im Ausmaß von einem Arbeitstag pro Monat. Kommt eine Vereinbarung gemäß Abs. 3 nicht zustande, so gebührt dem Zivildienstleistenden die Dienstfreistellung am Ende des letzten Monats seiner Dienstleistung.
 
 ## § 23b
 <!-- {"label":"§ 23b","id":"NOR40122089","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
@@ -509,7 +510,7 @@ Zuschlag: € 144,00)
 (3) Dienstort im Sinne dieses Bundesgesetzes ist jene Ortsgemeinde, in der der Zivildienstleistende seinen Dienst regelmäßig beginnt und beendet.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40221545","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 28","id":"NOR40222255","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 § 28. (1) Die Rechtsträger der Einrichtungen haben dafür Sorge zu tragen, dass die Zivildienstleistenden angemessen verpflegt werden, sie die für die Leistung des Zivildienstes erforderliche Ausbildung, Bekleidung samt deren Reinigung erhalten, die Beiträge für Kranken- und Unfallversicherung im Umfang der nach dem Allgemeinen Sozialversicherungsgesetz – ASVG, BGBl. Nr. 189/1955, vorgesehenen Leistungen entrichtet werden und ihnen die Pauschalvergütung gemäß § 25a geleistet wird.
 (2) Die Rechtsträger der Einrichtungen haben dem Bund eine monatliche Vergütung von 130 Euro je Zivildienstleistendem zu leisten.
@@ -518,12 +519,12 @@ Zuschlag: € 144,00)
 - 1. im Rettungswesen und in der Katastrophenhilfe 600 Euro und
 - 2. in der Sozial- und Behindertenhilfe, in der Altenbetreuung, in der Krankenbetreuung, in der Betreuung von Drogenabhängigen, von Vertriebenen, Asylwerbern und Flüchtlingen sowie von Menschen in Schubhaft 410 Euro.
 (5) Wird der Zivildienst nur während Bruchteilen eines Monats geleistet, so gebührt für jeden Kalendertag ein Dreißigstel der in Abs. 2 und 4 genannten Beträge. Keine Verpflichtungen bestehen für Zeiten, die in den Zivildienst nicht eingerechnet werden. Vom Bund gemäß Abs. 4 geleistete Beträge sind entsprechend zurückzuzahlen.
-(6) Für die Dauer des außerordentlichen Zivildienstes sind anstelle der in den Absätzen 1 bis 5 sowie der in § 8a und § 21 Abs. 4 festgelegten Regelungen die in den Absätzen 7 bis 11 festgelegten Regelungen anzuwenden.
-(7) Die Zivildienstserviceagentur kann sich für die administrative Abwicklung der Zuweisung von Zivildienstleistenden gemäß § 21 eines anerkannten Rechtsträgers oder, falls es besondere Umstände notwendig machen, auch mehrerer anerkannter Rechtsträger bedienen. Die Zivildienstserviceagentur hat Zivildienstleistende gemäß § 21 einem solchen anerkannten Rechtsträger zuzuweisen.
-(8) Ein mit der administrativen Abwicklung betrauter Rechtsträger, dem Zivildienstleistende gemäß § 21 zugewiesen worden sind, hat den Bedarf für eine weitere Zuweisung zu erheben und entsprechend dem gemeldeten Bedarf Zivildienstleistende an andere anerkannte Rechtsträger zuzuweisen, um deren Bedarf zu decken. Die weitere Dienstleistung bei einer Einrichtung des mit der administrativen Abwicklung betrauten Rechtsträgers ist zulässig.
+(6) Für die Dauer des außerordentlichen Zivildienstes sind anstelle der in den Absätzen 1 bis 5 sowie der in § 21 Abs. 4 festgelegten Regelungen die in den Absätzen 7 bis 11 festgelegten Regelungen anzuwenden.
+(7) Die Zivildienstserviceagentur kann sich gegen angemessene Entschädigung für die administrative Abwicklung der Zuweisung von Zivildienstleistenden gemäß § 21 eines anerkannten Rechtsträgers oder, falls es besondere Umstände notwendig machen, auch mehrerer anerkannter Rechtsträger bedienen. Die Zivildienstserviceagentur hat Zivildienstleistende gemäß § 21 einem solchen anerkannten Rechtsträger zuzuweisen. Anerkannte Rechtsträger sind Rechtsträger, die zumindest eine gemäß § 4 anerkannte Einrichtung aufweisen.
+(8) Ein mit der administrativen Abwicklung betrauter Rechtsträger, dem Zivildienstleistende gemäß § 21 zugewiesen worden sind, hat den Bedarf für eine weitere Zuweisung zu erheben und entsprechend dem gemeldeten Bedarf Zivildienstleistende anderen anerkannten Rechtsträgern oder deren Einrichtungen zuzuweisen, um deren Bedarf zu decken. Die weitere Dienstleistung bei einer Einrichtung des mit der administrativen Abwicklung betrauten Rechtsträgers ist zulässig.
 (9) Mit der Zuweisung an einen anderen anerkannten Rechtsträger, der zugewiesene Zivildienstleistende gemäß § 21 nur in eigenen anerkannten Einrichtungen zur Dienstleistung heranziehen darf, gehen alle Pflichten und Rechte betreffend die Zivildienstleistenden gemäß § 21 auf den anderen anerkannten Rechtsträger über.
 (10) Die Zivildienstserviceagentur hat dem Zivildienstleistenden gemäß § 21 die Pauschalvergütung gemäß § 25a (bestehend aus der Grundvergütung sowie dem Zuschlag zur Grundvergütung) sowie die Entschädigung oder Fortzahlung der Dienstbezüge gemäß § 34b Abs. 1 auszuzahlen.
-(11) Die Beiträge für Kranken- und Unfallversicherung im Umfang der nach dem Allgemeinen Sozialversicherungsgesetz-ASVG, BGBl. Nr. 189/1955, vorgesehenen Leistungen sind von dem mit der administrativen Abwicklung betrauten Rechtsträger zu entrichten. Der mit der administrativen Abwicklung betraute Rechtsträger gilt diesbezüglich als Dienstgeber im Sinne des § 33 ASVG und hat die An- und Abmeldungen der Zivildienstleistenden gemäß § 21 vorzunehmen.
+(11) Die Beiträge für Kranken- und Unfallversicherung im Umfang der nach dem Allgemeinen Sozialversicherungsgesetz – ASVG, BGBl. Nr. 189/1955, vorgesehenen Leistungen sind von dem mit der administrativen Abwicklung betrauten Rechtsträger zu entrichten und diesem vom Bund zu ersetzen. Der mit der administrativen Abwicklung betraute Rechtsträger gilt diesbezüglich als Dienstgeber im Sinne des § 33 ASVG.
 
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR40154849","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
@@ -997,9 +998,10 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (2) Anträge auf Aufschub des Antritts des ordentlichen Zivildienstes, die vor dem 1. Jänner 1997 eingebracht wurden, sind nach den Bestimmungen dieses Bundesgesetzes zu behandeln. Als für den Anspruch auf Aufschub maßgeblicher Zeitpunkt gilt das Datum der Einbringung des Antrages.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40221539","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 76a","id":"NOR40222256","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
-§ 76a. § 4 Abs. 1, § 8a Abs. 3, § 21 Abs. 1 letzter Satz und die Abs. 5 bis 8, § 28 Abs. 6 bis 11 und § 34b Abs. 2 in der Fassung BGBl. I Nr. 16/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2020 außer Kraft.
+§ 76a. (1) § 4 Abs. 1, § 8a Abs. 3, § 21 Abs. 1 letzter Satz und die Abs. 5 bis 8, § 28 Abs. 6 bis 11 und § 34b Abs. 2 in der Fassung BGBl. I Nr. 16/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2020 außer Kraft.
+(2) § 23a Abs. 6 und § 28 Abs. 6, Abs. 7 erster und dritter Satz, Abs. 8 erster Satz und Abs. 11 in der Fassung BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2020 außer Kraft.
 
 ## § 76b
 <!-- {"label":"§ 76b","id":"NOR40211695","since":"2019-07-01","amended_by":"BGBl. I Nr. 107/2018"} -->
