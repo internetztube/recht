@@ -709,7 +709,7 @@ zu erwerben.
   - c) die Ausstellung des Diploms für Leitende Notärztinnen/Notärzte (§ 40a Abs. 2).
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40190740","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
+<!-- {"label":"§ 41","id":"NOR40222424","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Amtsärzte, Polizeiärzte, Militärärzte**
 § 41. (1) Amtsärzte sind die bei den Sanitätsbehörden tätigen Ärzte, die behördliche Aufgaben zu vollziehen haben. Als Amtsärzte gelten auch die Arbeitsinspektionsärzte gemäß § 17 Abs. 1 des Arbeitsinspektionsgesetzes 1993, BGBl. Nr. 27.
@@ -719,6 +719,7 @@ zu erwerben.
 (5) Übt ein Amtsarzt neben seinem amtsärztlichen Beruf eine ärztliche Tätigkeit als Arzt für Allgemeinmedizin, approbierter Arzt oder Facharzt aus, so unterliegt er hinsichtlich dieser Tätigkeit diesem Bundesgesetz.
 (6) Die Dienstbehörde ist verpflichtet, die Namen sämtlicher in ihrem Bereich tätigen Amtsärzte sowie auch jede nicht nur vorübergehende Änderung des Dienstortes von Amtsärzten der Ärztekammer mitzuteilen.
 (7) Militärärzte sind hinsichtlich der Anwendung dieses Bundesgesetzes den Amtsärzten insoweit gleichgestellt, als sie als Amtssachverständige der Militärbehörden tätig sind; Abs. 6 ist jedoch auf Militärärzte im Falle eines Einsatzes des Bundesheeres gemäß § 2 des Wehrgesetzes 1990, BGBl. Nr. 305, nicht anzuwenden.
+(8) Epidemieärztinnen/Epidemieärzte gemäß § 27 Abs. 1 Epidemiegesetz 1950, BGBl. Nr. 186/1950, sind Amtsärztinnen/Amtsärzten gleichgestellt.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40022857","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -3308,6 +3309,12 @@ in Lehrpraxen oder Lehrgruppenpraxen niedergelassener Ärzte sowie in Lehrambula
 (2) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 20/2019 bestehende Berechtigungen zur notärztlichen Tätigkeit im Rahmen organisierter Rettungsdienste bleiben unberührt.
 (3) Abs. 2, § 2 Abs. 2, § 13b, § 15 Abs. 1 und 5, § 31 Abs. 3, § 40b samt Überschrift, § 47a samt Überschrift, § 49a samt Überschrift, § 52a Abs. 3, § 117c Abs. 1 und 2 sowie § 199 Abs. 3 treten mit dem auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 20/2019 folgenden Tag in Kraft.
 (4) § 3 Abs. 3, § 40 samt Überschrift und § 40a samt Überschrift treten mit 1. Juli 2019 in Kraft.
+
+## § 242
+<!-- {"label":"§ 242","id":"NOR40222425","since":"2020-04-05"} -->
+
+**Schlussbestimmung zu Art. 41 des Bundesgesetzes BGBl. I Nr. 23/2020**
+§ 242. Für die Dauer einer Pandemie können Beschlüsse in den Organen der Österreichischen Ärztekammer sowie in den Organen der Ärztekammern in den Bundesländern auch durch schriftliche Abstimmung gefasst werden (Umlaufbeschluss).
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40094009","since":"2007-12-29"} -->
