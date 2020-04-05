@@ -139,7 +139,7 @@ language_status: "official"
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40221496","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 10","id":"NOR40222258","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
@@ -215,6 +215,7 @@ language_status: "official"
 (70) § 13 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2019 tritt rückwirkend mit 1. Juli 2019 in Kraft.
 (71) § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2020 tritt mit 15. März 2020 in Kraft.
 (72) § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 tritt mit 20. März 2020 in Kraft.
+(73) § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit 21. März 2020 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40210724","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
