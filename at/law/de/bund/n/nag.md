@@ -255,12 +255,13 @@ in dem Kalenderjahr, für das die Verordnung erlassen wird (Quotenjahr), höchst
 (8) Sofern eine wesentliche Änderung der Umstände dies notwendig macht, hat die Bundesregierung die Niederlassungsverordnung auch während ihrer Geltungsdauer unter Beachtung der Abs. 2 und 6 abzuändern.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40205357","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40222616","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **6. Hauptstück**
 **Verfahren**
 **Allgemeine Verfahrensbestimmungen**
 § 19. (1) Anträge auf Erteilung eines Aufenthaltstitels oder auf Ausstellung einer Dokumentation des unionsrechtlichen Aufenthaltsrechts sind persönlich bei der Behörde zu stellen. Soweit der Antragsteller nicht selbst handlungsfähig ist, hat den Antrag sein gesetzlicher Vertreter persönlich einzubringen.
+(1a) Solange aufgrund von Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 getroffen werden, die Bewegungsfreiheit oder der zwischenmenschliche Kontakt eingeschränkt ist, sind Verlängerungsanträge und Zweckänderungsanträge abweichend von Abs. 1 nicht persönlich, sondern postalisch oder auf elektronischem Wege bei der Behörde einzubringen.
 (2) Im Antrag ist der Grund des Aufenthalts bekannt zu geben; dieser ist genau zu bezeichnen. Nicht zulässig ist ein Antrag, aus dem sich verschiedene Aufenthaltszwecke ergeben, das gleichzeitige Stellen mehrerer Anträge und das Stellen weiterer Anträge während eines anhängigen Verfahrens nach diesem Bundesgesetz einschließlich jener bei den Gerichtshöfen des öffentlichen Rechts. Die für einen bestimmten Aufenthaltszweck erforderlichen Berechtigungen sind vor der Erteilung nachzuweisen. Besteht der Aufenthaltszweck in der Ausübung eines Gewerbes, so gilt die von der Gewerbebehörde ausgestellte Bescheinigung, dass die Voraussetzungen für die Gewerbeausübung mit Ausnahme des entsprechenden Aufenthaltstitels vorliegen, als Nachweis der erforderlichen Berechtigung. Der Fremde hat der Behörde die für die zweifelsfreie Feststellung seiner Identität und des Sachverhaltes erforderlichen Urkunden und Beweismittel vorzulegen.
 (3) Der Bundesminister für Inneres ist ermächtigt, durch Verordnung festzulegen, welche Urkunden und Nachweise für den jeweiligen Aufenthaltszweck (Abs. 2) dem Antrag jedenfalls anzuschließen sind. Diese Verordnung kann auch Form und Art einer Antragstellung, einschließlich bestimmter, ausschließlich zu verwendender Antragsformulare, enthalten.
 (4) Bei der Antragstellung hat der Fremde die erforderlichen erkennungsdienstlichen Daten zur Verfügung zu stellen und gegebenenfalls an der Ermittlung und Überprüfung dieser nach Maßgabe des § 35 Abs. 3 mitzuwirken; andernfalls ist sein Antrag zurückzuweisen. Bei Verlängerungsanträgen sind erkennungsdienstliche Daten nur mehr insoweit zu ermitteln, als diese bei der Behörde nicht vorliegen oder zur Feststellung der Identität des Betroffenen erforderlich sind.
@@ -1215,7 +1216,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (47) Vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 56/2018, anhängige Verfahren zur Erteilung einer „Niederlassungsbewilligung – Forscher“ oder einer Aufenthaltsbewilligung „Studierender“ sind ehestmöglich, längstens jedoch binnen acht Wochen nach Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 56/2018, oder binnen sechs Monaten nach Antragstellung, je nachdem welcher Zeitpunkt früher Eintritt, zu Ende zu führen.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40217653","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 82","id":"NOR40222617","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **In-Kraft-Treten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1249,6 +1250,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (28) (Verfassungsbestimmung) § 13 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2019 tritt mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft.
 (29) Die §§ 21 Abs. 2 und 6, 21a Abs. 4, 41a Abs. 12 und 13, 45 Abs. 2a und 56 Abs. 4 in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 (30) § 60 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
+(31) § 19 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40193329","since":"2017-10-01","amended_by":"BGBl. I Nr. 68/2017"} -->
