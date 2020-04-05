@@ -1185,7 +1185,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 130d. Sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40216784","since":"2019-08-01","amended_by":"BGBl. I Nr. 86/2019"} -->
+<!-- {"label":"§ 131","id":"NOR40222278","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1359,6 +1359,7 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 - 2. § 28 Abs. 2 und § 29 Abs. 1 treten mit 1. September 2020 in Kraft,
 - 3. (Grundsatzbestimmung) § 4 Abs. 4 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 4. (Grundsatzbestimmung) § 30 Abs. 3 erster Satz tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen eines Jahres zu erlassen und bis 1. September 2020 in Kraft zu setzen.
+(41) § 132c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 1. März 2020 in Kraft.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40216785","since":"2019-08-01"} -->

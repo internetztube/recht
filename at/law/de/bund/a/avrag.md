@@ -360,7 +360,7 @@ begründet ist.
 § 18a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 18b
-<!-- {"label":"§ 18b","id":"NOR40225235","since":"2020-03-22","amended_by":"BGBl. I Nr. 72/2020"} -->
+<!-- {"label":"§ 18b","id":"NOR40224667","since":"2020-04-05","amended_by":"BGBl. I Nr. 72/2020"} -->
 
 **Bestimmungen in Zusammenhang mit COVID-19**
 § 18b. (1) Werden Einrichtungen auf Grund behördlicher Maßnahmen teilweise oder vollständig geschlossen und hat ein Arbeitnehmer, dessen Arbeitsleistung nicht für die Aufrechterhaltung des Betriebes erforderlich ist, keinen Anspruch auf Dienstfreistellung zur Betreuung seines Kindes, kann der Arbeitgeber dem Arbeitnehmer eine Sonderbetreuungszeit im Ausmaß von bis zu drei Wochen, ab dem Zeitpunkt der behördlichen Schließung von Lehranstalten und Kinderbetreuungseinrichtungen, für die Betreuung von Kindern bis zum vollendeten 14. Lebensjahr, für die eine Betreuungspflicht besteht, gewähren. Dasselbe gilt, wenn eine Betreuungspflicht für Menschen mit Behinderungen besteht, die in einer Einrichtung der Behindertenhilfe oder einer Lehranstalt für Menschen mit Behinderungen bzw. einer höher bildenden Schule betreut oder unterrichtet werden, und diese Einrichtung oder Lehranstalt bzw. höher bildende Schule auf Grund behördlicher Maßnahmen teilweise oder vollständig geschlossen wird. Arbeitgeber haben Anspruch auf Vergütung von einem Drittel des in der Sonderbetreuungszeit an die Arbeitnehmer gezahlten Entgelts durch den Bund. Der Anspruch auf Vergütung nach dem ersten Satz ist mit der monatlichen Höchstbeitragsgrundlage nach dem Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 189/1955, gedeckelt und binnen sechs Wochen vom Tage der Aufhebung der behördlichen Maßnahmen bei der Buchhaltungsagentur gelten zu machen. Die Regelung gilt auch für Arbeitnehmer, die den Landarbeitsordnungen der Bundesländer und in Vorarlberg dem Land- und Forstarbeitsgesetz sowie dem Land- und Forstarbeiter-Dienstrechtsgesetz BGBl. Nr. 280/1980 unterliegen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes in Kraft sind.
@@ -368,7 +368,7 @@ begründet ist.
 (3) Abweichend von § 11 Abs. 1 und Abs. 1a und § 11a Abs. 1 verlängern sich Rahmenfrist und höchstmögliche Dauer der Bildungskarenz oder Bildungsteilzeit um jenen Zeitraum, um den sich die Dauer einer zu einem konkreten Ausbildungsziel führenden Ausbildung auf Grund der durch die Corona-Krise bedingten Einschränkungen verlängert. Dies gilt auch für Arbeitnehmer, die den Landarbeitsordnungen der Bundesländer und in Vorarlberg dem Land- und Forstarbeitsgesetz unterliegen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes in Kraft sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40221514","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 19","id":"NOR40222261","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
@@ -417,6 +417,7 @@ begründet ist.
 - 42. § 14c Abs. 4a und § 14d Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2019, treten mit 1. Jänner 2020 in Kraft und gelten für nach dem Inkrafttreten angetretene Pflegekarenzen und Zeiten einer Pflegeteilzeit.
 - 43. § 18b in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und gilt bis 31.05.2020.
 - 44. § 18b in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft. Dauert die COVID-19 Krisensituation über den 30. April 2020 hinaus an, so hat die Bundesministerin für Arbeit, Familie und Jugend durch Verordnung den in § 18b Abs. 2 festgesetzten Endtermin 30. April 2020 zu verlängern, nicht jedoch über den 31. Dezember 2020 hinaus.
+- 45. § 18b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und gilt bis 31. Mai 2020, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 30. Juni 2021.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6 sowie des § 7f der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
