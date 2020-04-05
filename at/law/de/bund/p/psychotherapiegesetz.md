@@ -333,6 +333,13 @@ betreffend einen Psychotherapeuten unverzüglich zu verständigen.
 (2) Der Psychotherapiebeirat kann zu den Vollsitzungen und den Sitzungen der Fachausschüsse Vertreter des Bundeskanzleramtes, der Bundesministerien sowie externe Auskunftspersonen beiziehen. Soweit der Psychotherapiebeirat in Fragen der Anerkennung einer psychotherapeutischen Ausbildungseinrichtung zusammentritt, ist ein Vertreter jener Einrichtung, die die Anerkennung beantragt hat, als externe Auskunftsperson jedenfalls in der entsprechenden Vollsitzung des Psychotherapiebeirates beizuziehen.
 (3) Die Geschäftsführung des Psychotherapiebeirates obliegt einer als „Büro des Psychotherapiebeirates“ zu bezeichnenden Organisationseinheit des Bundeskanzleramtes. Diese ist von einem rechtskundigen Beamten zu leiten und hat einen Schriftführer beizustellen.
 
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40222423","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+
+**Besondere Bestimmungen im Rahmen einer Pandemie**
+§ 22a. (1) Im Rahmen einer Pandemie darf der Bundesminister für Gesundheit, Soziales, Pflege und Konsumentenschutz die Vollsitzungen und Ausschusssitzungen des Psychotherapiebeirats aussetzen.
+(2) Die in den §§ 4, 5, 7, 8, 11, 12, 17 und 19 des Psychotherapiegesetzes vorgesehene verpflichtende Anhörung sowie die gemäß § 10 vorgesehene Begutachtung des Psychotherapiebeirats wird für die Dauer einer Pandemie ausgesetzt.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40161796","since":"2014-04-25"} -->
 
