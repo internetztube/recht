@@ -5796,7 +5796,7 @@ mit 1. Jänner 2020 um 2,25 v.H., mindestens jedoch um 50,0 € und werden sodan
 § 174a. Soweit dieses Bundesgesetz Mitwirkungsbefugnisse der Bundesregierung oder der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport bei Rechtsakten anderer Behörden vorsieht, beziehen sich diese nicht auf Rechtsakte der Bundespräsidentin oder des Bundespräsidenten, der Präsidentin oder des Präsidenten des Nationalrates, der Präsidentin oder des Präsidenten des Verfassungsgerichtshofes, der Präsidentin oder des Präsidenten des Verwaltungsgerichtshofes, der Präsidentin oder des Präsidenten des Rechnungshofes und der oder des Vorsitzenden der Volksanwaltschaft.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40220241","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 175","id":"NOR40222644","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -6262,6 +6262,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 4. § 28 Abs. 1 und 3, § 29 Abs. 2, § 30 Abs. 1, § 31 Abs. 2, § 34 Abs. 1 und 1a, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 49 Abs. 2 und 2a, § 50 Abs. 3 und 4, § 52 Abs. 1, § 53b Abs. 1, § 54c Abs. 1 und 3, § 54d Abs. 2, § 55 Abs. 1, § 56, § 57 Abs. 2, § 58 Abs. 4, 6 und 9, § 59 Abs. 2, § 59a Abs. 1 bis 3 und Abs. 5a Z 2, § 59b, § 60 Abs. 1a, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63 Abs. 2, § 63b Abs. 4 und 8, § 65 Abs. 1, § 66 Abs. 1, § 72, § 73 Abs. 2, § 74 Abs. 1, § 74a Abs. 1, § 75 Abs. 1 und 1a, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 86 Abs. 2, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 92 Abs. 1 und 1a, § 98 Abs. 2, § 101 Abs. 2, § 101a Abs. 5, § 109, § 110, § 111 Abs. 2, § 112 Abs. 1, § 115 Abs. 1, § 117a Abs. 2, § 117b Abs. 2, § 117c Abs. 1 und 3, § 117e Abs. 1 und 1a, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 138 Z 3, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 164 Abs. 1, § 170a samt Überschrift und § 174a samt Überschrift mit 1. Jänner 2020,
 - 5. § 12c Abs. 6, § 13e Abs. 1, 2, 4 und 8, § 61 Abs. 6, § 65 Abs. 4, Abschnitt VIa und § 175 Abs. 96 mit dem der Kundmachung folgenden Tag,
 - 6. § 169f Abs. 2 mit dem der Kundmachung folgenden Tag; über bereits eingebrachte Anträge hat die nach dem Inkrafttreten zuständige Dienstbehörde zu entscheiden, wobei die Frist nach § 73 Abs. 1 AVG mit dem Inkrafttreten unterbrochen wird.
+(100) § 61 Abs. 6 in der Fassung des 3. COVID-19-Gesetzes (Anm.: richtig 4. COVID-19-Gesetzes), BGBl. I Nr. 24/2020, tritt hinsichtlich der Wortfolge „am Dienstag nach Pfingsten sowie“ mit 28. Dezember 2019 in Kraft und mit Ablauf des 31. August 2020 außer Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
