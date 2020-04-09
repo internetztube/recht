@@ -49655,7 +49655,7 @@ Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufg
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3/4
-<!-- {"label":"Anl. 3/4","id":"NOR40219840","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 3/4","id":"NOR40222730","since":"2020-04-09","amended_by":"BGBl. II Nr. 136/2020"} -->
 
 **Anlage C4**
 **HÖHERE LEHRANSTALT FÜR MODEDESIGN UND PRODUKTGESTALTUNG**
@@ -50090,8 +50090,8 @@ Praktika können im Inland und auch im Ausland durchgeführt werden. Bei Ausland
 Es empfiehlt sich für die Schule, mit den Betrieben und Praxisstätten, an denen die Lernenden ihre Praxis ableisten, ebenso wie mit Arbeitgeberinnen- und Arbeitgeber- sowie Arbeitnehmerinnen- und Arbeitnehmervertretungen Kontakt zu halten.
 Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin und Direktor sowie die Lehrenden der Schule ist im Zusammenhang mit der Gestaltung des Pflichtpraktikums von entscheidender Bedeutung.
 **V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
-a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der jeweils geltenden Fassung.
+- a. Katholischer Religionsunterricht
+Siehe die Bekanntmachung BGBl. II Nr. 136/2020 in der geltenden Fassung.
 b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
@@ -51105,7 +51105,7 @@ Die Schülerinnen und Schüler können
 - – mit Variablen und mit Termen (Klammerterme, Binome, Brüche und Potenzen mit ganzzahligen Exponenten) ohne Technologieeinsatz operieren;
 - – die Regeln zum Auflösen von Klammern beschreiben;
 - – folgende binomische Formeln (a
-/Dokumente/Bundesnormen/NOR40219840/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40222730/hauptdokument.img1is.png
   b)² und a² – b² anwenden und damit Terme auflösen bzw. Terme faktorisieren;
 - – die Rechengesetze für das Rechnen mit Potenzen mit ganzzahligen Hochzahlen nennen;
 - – diese Rechengesetze argumentieren, sie in geeigneten Aufgaben anwenden und die Ergebnisse interpretieren und kommunizieren;
@@ -54215,7 +54215,7 @@ Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufg
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3/5
-<!-- {"label":"Anl. 3/5","id":"NOR40219834","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 3/5","id":"NOR40222731","since":"2020-04-09","amended_by":"BGBl. II Nr. 136/2020"} -->
 
 **Anlage C5**
 **KOLLEG FÜR MODE FACHRICHTUNG MODEMANAGEMENT UND DESIGN**
@@ -54416,8 +54416,8 @@ Praktika können im Inland und auch im Ausland durchgeführt werden. Bei Ausland
 Es empfiehlt sich für die Schule, mit den Betrieben und Praxisstätten, an denen die Lernenden ihre Praxis ableisten, ebenso wie mit Arbeitgeberinnen- und Arbeitgeber- sowie Arbeitnehmerinnen- und Arbeitnehmervertretungen, Kontakt zu halten.
 Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin und Direktor, Fachvorständin und Fachvorstand sowie die Lehrenden der Schule ist im Zusammenhang mit der Gestaltung des Pflichtpraktikums von entscheidender Bedeutung.
 **V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
-a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 416/1989 in der jeweils geltenden Fassung.
+- a. Katholischer Religionsunterricht
+Siehe die Bekanntmachung BGBl. II Nr. 136/2020 in der geltenden Fassung.
 b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
@@ -55138,7 +55138,7 @@ Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 ## Anl. 3/6
-<!-- {"label":"Anl. 3/6","id":"NOR40219835","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 3/6","id":"NOR40222732","since":"2020-04-09","amended_by":"BGBl. II Nr. 136/2020"} -->
 
 **Anlage C6**
 **KOLLEG FÜR MODE FACHRICHTUNG MODEDESIGN DAMEN/ FACHRICHTUNG MODEDESIGN HERREN**
@@ -55332,8 +55332,8 @@ Praktika können im Inland und auch im Ausland durchgeführt werden. Bei Ausland
 Es empfiehlt sich für die Schule, mit den Betrieben und Praxisstätten, an denen die Lernenden ihre Praxis ableisten, ebenso wie mit Arbeitgeberinnen- und Arbeitgeber- sowie Arbeitnehmerinnen- und Arbeitnehmervertretungen, Kontakt zu halten.
 Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin und Direktor, Fachvorständin und Fachvorstand sowie die Lehrenden der Schule ist im Zusammenhang mit der Gestaltung des Pflichtpraktikums von entscheidender Bedeutung.
 **V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
-a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 416/1989 in der jeweils geltenden Fassung.
+- a. Katholischer Religionsunterricht
+Siehe die Bekanntmachung BGBl. II Nr. 136/2020 in der geltenden Fassung.
 b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 c) Altkatholischer Religionsunterricht
