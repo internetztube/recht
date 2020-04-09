@@ -10810,7 +10810,7 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen sind sowohl die
 Für die Freigegenstände und unverbindliche Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/04
-<!-- {"label":"Anl. 1/04","id":"NOR40219857","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/201VI."} -->
+<!-- {"label":"Anl. 1/04","id":"NOR40222728","since":"2020-04-09","amended_by":"BGBl. II Nr. 136/2020"} -->
 
 **Anlage A4**
 **Lehrplan des Kollegs an Handelsakademien**
@@ -10824,7 +10824,7 @@ Wie im Lehrplan der Handelsakademie (siehe Anlage A1).
 Wie im Lehrplan der Handelsakademie (siehe Anlage A1).
 **IV. Stundentafel1**
 **(Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)**
-| A. | Pflichtgegenstände, Verbindliche Übungen | Wochenstunden Semester | Lehrver-pflich-tungs-gruppe |
+| A. | Pflichtgegenstände, Verbindliche Übungen | Wochenstunden Semester | Lehrverpflichtungsgruppe |
 | 1. | 2. | 3. | 4. | Summe |
 | A.1 | Stammbereich2 |
 | 1. | Persönlichkeit und Bildungskarriere | 6 |
@@ -10892,7 +10892,7 @@ Als fremdsprachlicher Schwerpunkt sind in einzelnen Pflichtgegenständen (ausgen
 **VI. Lehrpläne für den Religionsunterricht**
 (Bekanntmachungen gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949)
 - 1. Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung
+Siehe die Bekanntmachung BGBl. II Nr. 136/2020 in der geltenden Fassung
 - 2. Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung
 - 3. Altkatholischer Religionsunterricht
@@ -20285,7 +20285,7 @@ Für die weiteren Pflichtgegenstände sind sowohl die Bildungs- und Lehraufgabe 
 Für die Freigegenstände und unverbindliche Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/4B
-<!-- {"label":"Anl. 1/4B","id":"NOR40219860","since":"2019-12-11","amended_by":"BGBl. II Nr. 395/2019"} -->
+<!-- {"label":"Anl. 1/4B","id":"NOR40222729","since":"2020-04-09","amended_by":"BGBl. II Nr. 136/2020"} -->
 
 **Anlage A4B**
 **Lehrplan des Kollegs an Handelsakademien für Berufstätige**
@@ -20299,7 +20299,7 @@ Wie im Lehrplan der Handelsakademie (siehe Anlage A1) mit Ausnahme des Teils „
 Wie im Lehrplan der Handelsakademie (Anlage A 1).
 **IV. Stundentafel1**
 **(Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)**
-| A. | Pflichtgegenstände, Verbindliche Übungen | Wochenstunden Semester | Lehrver-pflich-tungs-gruppe |
+| A. | Pflichtgegenstände, Verbindliche Übungen | Wochenstunden Semester | Lehrverpflichtungsgruppe |
 | 1. | 2. | 3. | 4. | Summe |
 | A.1 | Stammbereich2 |
 | 1. | Persönlichkeit und Bildungskarriere | 6 |
@@ -20365,7 +20365,7 @@ Als fremdsprachlicher Schwerpunkt sind in einzelnen Pflichtgegenständen (ausgen
 **VI. Lehrpläne für den Religionsunterricht**
 (Bekanntmachungen gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949)
 - 1. Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung
+Siehe die Bekanntmachung BGBl. II Nr. 136/2020 in der geltenden Fassung
 - 2. Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung
 - 3. Altkatholischer Religionsunterricht
