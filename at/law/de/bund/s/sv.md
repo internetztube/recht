@@ -272,13 +272,14 @@ so darf der Apotheker diese nach eingeholter Weisung des Arztes oder, in den Fä
 - 5. Zubereitungen von Tramadol.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40164907","since":"2014-10-01","amended_by":"BGBl. II Nr. 242/2014"} -->
+<!-- {"label":"§ 21","id":"NOR40222579","since":"2020-04-10","amended_by":"BGBl. II Nr. 145/2020"} -->
 
 § 21. (1) Für Suchtkranke, die wegen ihres Gesundheitszustandes im Rahmen einer Substitutionsbehandlung Suchtgift, ausgenommen die im § 14 genannten Stoffe oder Cocain, fortlaufend benötigen, sind, außer in begründeten Einzelfällen, Dauerverschreibungen mit einer maximalen Geltungsdauer von einem Monat auszustellen. Die Verschreibung hat auf dem dafür von der sozialen Krankenversicherung aufgelegten Formular für die Substitutionsverschreibung zu erfolgen, das durch
 - 1. Markierung der Rubrik „Substitutions-Dauerverschreibung“ sowie
 - 2. Aufkleben der Suchtgiftvignette auf der Vorderseite des Formblattes
-als Substitutions-Dauerverschreibung zu kennzeichnen ist. Der Arzt hat den Beginn der Geltungsdauer, für den ein vor Ablauf des nächstfolgenden Monats liegender Tag vorzusehen ist, auf der Substitutions-Dauerverschreibung zu vermerken.
+als Substitutions-Dauerverschreibung zu kennzeichnen ist. Die Ärztin/Der Arzt hat den Beginn der Geltungsdauer, für den ein vor Ablauf des übernächsten Monats liegender Tag vorzusehen ist, auf der Substitutions-Dauerverschreibung zu vermerken.
 (2) Die Verschreibungsvorschriften des § 19 gelten auch für die Substitutions-Dauerverschreibung. Vor Übergabe an die Apotheke ist die Dauerverschreibung dem zuständigen Amtsarzt zur Überprüfung und Fertigung vorzulegen. Innerhalb der Geltungsdauer der Dauerverschreibung darf die Abgabe des verschriebenen Suchtgiftes entsprechend der ärztlichen Anordnung wiederholt werden.
+(2a) Macht die substituierende Ärztin/der substituierende Arzt von der Möglichkeit nach § 8a Abs. 1c Suchtmittelgesetz Gebrauch, so ist es nicht erforderlich, die Dauerverschreibung der Amtsärztin/dem Amtsarzt zur Überprüfung und Fertigung vor Übermittlung an die Apotheke vorzulegen. Eine Ablichtung der Dauerverschreibung gemäß § 8a Abs. 1c Suchtmittelgesetz ist jedoch von der substituierenden Ärztin/dem substituierenden Arzt unverzüglich, längstens innerhalb von drei Werktagen ab Ausstellung, der/dem nach dem Wohnsitz der Patientin/des Patienten zuständigen Amtsärztin/Amtsarztes zu übersenden. Ist eine Entlastung des amtsärztlichen Dienstes zur Verhinderung der Verbreitung von COVID-19 und zur Sicherstellung der Opioid-Substitutionsbehandlung nicht mehr erforderlich, sind Dauerverschreibungen nach § 8a Abs. 1c Suchtmittelgesetz durch die substituierende Ärztin/den substituierenden Arzt nicht mehr auszustellen.
 (3) Die Substitutions-Dauerverschreibung ist bei der ersten Abgabe in der Apotheke zurückzubehalten und mit dem Stempel der Apotheke sowie einem Vermerk über die erfolgte Abgabe zu versehen. Jede weitere Abgabe ist mit dem Tag der Abgabe und dem Kennzeichen des Expedierenden zu versehen. Nach Ablauf der Geltungsdauer ist die Verschreibung vom Apotheker oder hausapothekenführenden Arzt einzubehalten, soweit dies zu Verrechnungszwecken mit der sozialen Krankenversicherung oder der Krankenfürsorgeanstalt erforderlich ist.
 (4) Einzelverschreibungen dürfen im Rahmen von Substitutionsbehandlungen nur in begründeten Ausnahmefällen ausgestellt werden. Die Verschreibung hat, soweit Abs. 5 nicht anderes bestimmt, auf dem Formblatt für die Substitutionsverschreibung zu erfolgen, das durch
 - 1. Markierung der Rubrik „Substitutions-Einzelverschreibung“ sowie
@@ -343,7 +344,7 @@ als Substitutions-Einzelverschreibung zu kennzeichnen ist.
 (3) Dem Nachweis nach Abs. 1 ist die Kopie einer gültigen Substitutions-Dauerverschreibung (§ 21) gleichzuhalten. Soweit ein Substitutionsnachweis nicht ausgestellt wird, ist dem Patienten eine Kopie der Substitutions-Dauerverschreibung auszuhändigen.
 
 ## § 23e
-<!-- {"label":"§ 23e","id":"NOR40198767","since":"2018-01-01","amended_by":"BGBl. II Nr. 292/2017"} -->
+<!-- {"label":"§ 23e","id":"NOR40222580","since":"2020-04-10","amended_by":"BGBl. II Nr. 145/2020"} -->
 
 § 23e. (1) Bei Ausstellung der Substitutionsverschreibung hat der Arzt einen Abgabemodus anzuordnen, der die tägliche kontrollierte Einnahme des Substitutionsmittels unter Sicht in der Apotheke, Ordinationsstätte, Krankenanstalt oder in der den Patienten betreuenden Drogenhilfeeinrichtung sicherstellt. Ausnahmen von der täglichen kontrollierten Einnahme sind nur an Wochenenden und Feiertagen zulässig; dabei dürfen dem Patienten nicht mehr als eine Tagesdosis für den Sonntag bzw. eine Tagesdosis pro Feiertag ausgefolgt werden.
 (2) Zur Sicherstellung der Behandlungskontinuität sind weitere Ausnahmen von der täglich kontrollierten Einnahme zulässig, wenn der Patientin/dem Patienten nachweislich die tägliche Einnahme an der Abgabestelle
@@ -372,6 +373,7 @@ die nach ärztlicher Beurteilung geeignet ist, die für eine längerfristige Mit
     - aa) den Grund (Abs. 1 bis 3) oder den besonders berücksichtigungswürdigen Grund (Abs. 5) für die Mitgabe ausweist, oder
     - bb) im Falle einer Mitgabe gemäß Abs. 4 kenntlich macht, dass von der Erfüllung der Stabilitätskriterien gemäß Abs. 4 ausgegangen worden ist.
 (7) Die Änderung des auf einer bereits vidierten Suchtgift-Dauerverschreibung verordneten Abgabemodus ist nur dann zulässig, wenn dies kurzfristig aus unvorhersehbaren Gründen (zB Erkrankung des Patienten, unvorhergesehener Reisebedarf) unerlässlich ist; sie bedarf der schriftlichen Begründung und Fertigung des behandelnden Arztes sowie der Vidierung durch den zuständigen Amtsarzt. In allen anderen Fällen hat der Arzt die bereits gültige Dauerverschreibung nachweislich zu stornieren und durch eine neue Dauerverschreibung mit dem geänderten Abgabemodus zu ersetzen.
+(7a) Für Fälle des Abs. 7 erster Satz ist § 21 Abs. 2a sinngemäß anzuwenden.
 (8) Ist der Patient aus zwingenden Gründen (zB Erkrankung) an der auf der Verschreibung vermerkten täglich kontrollierten Einnahme gehindert, so hat der behandelnde Arzt durch geeignete Vorkehrungen, wie zB Mitgabe des Substitutionsmittels an eine vertrauenswürdige Person, welche sich durch einen amtlichen Lichtbildausweis auszuweisen hat, vorzusorgen. Der Arzt hat die abgebende Stelle (§ 23e Abs. 1), sofern er das Substitutionsmittel nicht selbst abgibt, rechtzeitig von der getroffenen Regelung in Kenntnis zu setzen. Die Mitgabe des Substitutionsmittels an eine vertrauenswürdige Person ist von der abgebenden Stelle zu dokumentieren.
 (9) Im Fall, dass die Laufzeit der Dauerverschreibung während einer urlaubsbedingten oder sonstigen vorhersehbaren Abwesenheit des verschreibenden Arztes endet, hat dieser seinen Vertreter hievon zeitgerecht in Kenntnis zu setzen.
 
@@ -599,7 +601,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (2) Erzeuger und Arzneimittelgroßhändler, denen für das Jahr 1997 eine Bewilligung gemäß § 2 der Suchtgiftverordnung, BGBl. Nr. 390/1979, erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis 31. Jänner 1998 in dreifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung oder Umwandlung von Suchtgift im Jahr 1997 gemäß § 6 der Verordnung BGBl. Nr. 390/1979 vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40215400","since":"2019-06-27","amended_by":"BGBl. II Nr. 167/2019"} -->
+<!-- {"label":"§ 35","id":"NOR40222581","since":"2020-04-10","amended_by":"BGBl. II Nr. 145/2020"} -->
 
 § 35. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 390/1979, zuletzt geändert durch die Verordnung BGBl. II Nr. 177/1997, außer Kraft.
@@ -614,6 +616,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (11) Das vom Bundesministerium für Gesundheit gemäß § 22 in der Fassung der Verordnung BGBl. II Nr. 357/2012 aufgelegte Formblatt für die Substitutionsverschreibung behält auch nach Inkrafttreten dieser Verordnung bis zum Ablauf des 31. März 2015 seine Gültigkeit und kann bis zu diesem Zeitpunkt für Verschreibung gemäß § 21 verwendet werden.
 (12) Die Überschrift des § 23a, § 23a Abs. 1 und 3, § 23b, § 23c, § 23e Abs. 2 bis 4 und 6, § 23f Abs. 2, § 23g Abs. 1, 1a, 1b, 1c und 3 in der Fassung der Verordnung BGBl. II Nr. 292/2017 treten mit 01. Jänner 2018 in Kraft. § 23a Abs. 4 bis 6, § 23e Abs. 1 letzter Satz, § 23f Abs. 2 und 4, § 23g Abs. 3 sowie Anhang VI in der Fassung der Verordnung BGBl. II Nr. 257/2015 treten mit Ablauf des 31. Dezember 2017 außer Kraft. § 8 Abs. 2a, § 23, § 23h Abs. 1, 2 und 3 sowie die Anhänge I, II und IV treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 292/2017 in Kraft. § 23 Abs. 2 und § 23h Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 257/2015 treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 292/2017 außer Kraft.
 (13) Die Anhänge I.1.b., I.2., IV.1., V.1. und V.2. in der Fassung der Verordnung BGBl. II Nr. 167/2019 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(14) § 21 Abs. 1 letzter Satz und Abs. 2a und § 23e Abs. 7a treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 145/2020 in Kraft und § 21 Abs. 2a und § 23e Abs. 7a mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40215401","since":"2019-06-27","amended_by":"BGBl. II Nr. 167/2019"} -->
