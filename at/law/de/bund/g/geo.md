@@ -4956,11 +4956,12 @@ betreffen, sind zu einem Akt zu vereinigen (Personalakt bzw. elektronischer Pers
 § 644. Die besonderen Bestimmungen, welche die Vorschriften über bedingte Verurteilung, bedingte Entlassung und bedingte Begnadigung sowie die zur Durchführung des Jugendgerichtsgesetzes erlassenen Vorschriften über Gegenstände dieser Geschäftsordnung enthalten, bleiben, soweit sie nicht schon früher außer Wirksamkeit getreten sind (Art. II B Z 3, 4, 5 der Einführungsbestimmungen zur Verordnung BGBl. Nr. 74/1930) oder hierüber in dieser Verordnung Vorschriften enthalten sind, unberührt.
 
 ## § 645
-<!-- {"label":"§ 645","id":"NOR40221326","since":"2020-03-14","amended_by":"BGBl. II Nr. 90/2020"} -->
+<!-- {"label":"§ 645","id":"NOR40222589","since":"2020-04-10","amended_by":"BGBl. II Nr. 146/2020"} -->
 
 **Inkrafttreten**
 § 645. (1) Die §§ 1, 2, 5, 7 und 31 in der Fassung der Verordnung BGBl. II Nr. 141/2018 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt § 30 außer Kraft.
-(2) § 24 samt Überschrift und § 54 Abs. 3a in der Fassung der Verordnung BGBl. II Nr. 90/2020 treten mit dem der Kundmachung folgenden Tag in Kraft; § 24 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 90/2020 tritt mit Ablauf des 13. April 2020 außer Kraft und in der Fassung der Verordnung BGBl. II Nr. 141/2018 mit 14. April 2020 wieder in Kraft.
+(2) § 24 samt Überschrift und § 54 Abs. 3a in der Fassung der Verordnung BGBl. II Nr. 90/2020 treten mit dem der Kundmachung folgenden Tag in Kraft; § 24 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 90/2020 tritt mit Ablauf des 30. April 2020 außer Kraft und in der Fassung der Verordnung BGBl. II Nr. 141/2018 mit 1. Mai 2020 wieder in Kraft.
+(3) § 645 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 146/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40141606","since":"2012-10-01"} -->
