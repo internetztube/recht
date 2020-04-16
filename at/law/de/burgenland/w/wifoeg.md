@@ -159,3 +159,9 @@ Die Landesregierung hat dem Landtag jährlich über die nach diesem Gesetz im La
 
 **Artikel V**
 Dieses Gesetz tritt am 1. Jänner 1994 in Kraft.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"LBG40022379","since":"2020-04-16","amended_by":"LGBl. Nr. 25/2020"} -->
+
+**Artikel VI**
+§ 7 Abs. 3, 4, 10 und 11 in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
