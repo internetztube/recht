@@ -851,6 +851,12 @@ tritt.
 **Verweisungen auf andere Bundesgesetze**
 § 46. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
+## § 46a
+<!-- {"label":"§ 46a","id":"NOR40222665","since":"2020-04-16"} -->
+
+**Bestimmungen in Zusammenhang mit COVID-19**
+§ 46a. Der Fortlauf einer am 16. März 2020 laufenden oder nach diesem Tag zu laufen beginnenden 14-tägigen Frist nach § 20 Abs. 1 oder 4 wird bis 30. April 2020 gehemmt.
+
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40229504","since":"2020-03-16","amended_by":"BGBl. I Nr. 153/2020"} -->
 
