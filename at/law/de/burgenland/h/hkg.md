@@ -506,7 +506,7 @@ Das Prüfergebnis ist in einem Anlagendatenblatt und je nach Art der Feuerungsan
 (5) Die Bestimmungen des § 25 Abs. 5 bis 8 sind sinngemäß anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40020916","since":"2019-07-01"} -->
+<!-- {"label":"§ 27","id":"LBG40022285","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 27**
 **Einfache Überprüfung**
@@ -517,13 +517,13 @@ Das Prüfergebnis ist in einem Anlagendatenblatt und je nach Art der Feuerungsan
   - a) Feuerungsanlagen mit einer Nennwärmeleistung unter 50 kW und Warmwasserbereitern mit einer Nennwärmeleistung ab 26 kW, soweit diese mit nicht standardisierten biogenen Brennstoffen betrieben werden,
   - b) bei Feuerungsanlagen mit einer Nennwärmeleistung ab 50 kW und
   - c) bei Blockheizkraftwerken.
-Die wiederkehrende Überprüfung kann auch jeweils innerhalb eines Monats vor oder nach dem sich aus diesem Absatz ergebenden Zeitpunkt erfolgen, ohne dass sich der Termin für die nächste Überprüfung dadurch verschiebt. Bestehende Anlagen, für die bisher noch keine Verpflichtung für eine derartige Überprüfung bestand, sind spätestens innerhalb einer Frist von längstens zwei Jahren nach Inkrafttreten dieses Gesetzes einer Überprüfung zu unterziehen.
+Die wiederkehrende Überprüfung kann auch jeweils innerhalb eines Monats vor oder innerhalb von drei Monaten nach dem sich aus diesem Absatz ergebenden Zeitpunkt erfolgen, ohne dass sich der Termin für die nächste Überprüfung dadurch verschiebt. Bestehende Anlagen, für die bisher noch keine Verpflichtung für eine derartige Überprüfung bestand, sind spätestens innerhalb einer Frist von längstens zwei Jahren nach Inkrafttreten dieses Gesetzes einer Überprüfung zu unterziehen.
 (2) Die Emissionsmessungen sind bei der einfachen Überprüfung in dem Betriebszustand durchzuführen, in dem die Anlage vorwiegend betrieben wird, wobei als Betriebszustand der Betrieb bei Nennlast über einen Zeitraum von mindestens zehn Minuten angesehen wird. Die Durchführung der Emissionsmessung hat entsprechend den Regeln der Technik zu erfolgen, wobei der CO-Gehalt, der CO2- oder O2-Gehalt, die Verbrennungsluft- und Abgastemperaturen, die Kesseltemperatur, der Förderdruck im Fang und der Abgasverlust zu messen sind. Bei Feuerungsanlagen für flüssige Brennstoffe ist zusätzlich die Rußzahl zu bestimmen, bei Blockheizkraftwerken der CO- und der NOx-Gehalt.
 (3) Die Anlage gilt hinsichtlich des Werts für den Abgasverlust für den weiteren Betrieb als geeignet, wenn das gerundete Messergebnis den Grenzwert nicht überschreitet. Der CO- und der NOx-Emissionsgrenzwert sind eingehalten, wenn der unter Berücksichtigung der Fehlergrenze des Messverfahrens ermittelte Beurteilungswert den Emissionsgrenzwert nicht überschreitet.
 (4) § 25 Abs. 5 bis 8 gelten sinngemäß.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40020917","since":"2019-07-01"} -->
+<!-- {"label":"§ 28","id":"LBG40022286","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 28**
 **Umfassende Überprüfung**
@@ -535,7 +535,7 @@ Die wiederkehrende Überprüfung kann auch jeweils innerhalb eines Monats vor od
 Die Betreiberinnen und Betreiber von Kleinfeuerungen, die mit nicht standardisierten Brennstoffen befeuert werden, müssen bei Überprüfungen nachweisen, dass mindestens die mit Verordnung gemäß § 4 Abs. 1 festgelegten Emissionsgrenzwerte und Abgasverluste eingehalten werden.
 - 2. alle drei Jahre bei Feuerungsanlagen und Blockheizkraftwerken mit einer Brennstoffwärmeleistung von 1 MW bis 20 MW;
 - 3. jährlich bei Feuerungsanlagen und Blockheizkraftwerken mit einer Brennstoffwärmeleistung über 20 MW.
-Die umfassende Überprüfung kann auch jeweils innerhalb eines Monats vor oder nach dem sich aus diesem Absatz ergebenden Zeitpunkt erfolgen, ohne dass sich der Termin für die nächste Überprüfung dadurch verschiebt.
+Die umfassende Überprüfung kann auch jeweils innerhalb eines Monats vor oder innerhalb von drei Monaten nach dem sich aus diesem Absatz ergebenden Zeitpunkt erfolgen, ohne dass sich der Termin für die nächste Überprüfung dadurch verschiebt.
 (2) In den Jahren, in denen eine umfassende Überprüfung durchgeführt wird, entfällt eine einfache Überprüfung nach § 27.
 (3) Die Emissionsmessungen bei der umfassenden Überprüfung sind nach den Regeln der Technik durchzuführen, wobei jeweils sämtliche in Frage kommenden Parameter zu überprüfen sind. Bei der erstmaligen Überprüfung hat die Messung in zwei Laststufen, nämlich im Bereich der kleinsten Leistung und im Bereich der Nennwärmeleistung, zu erfolgen. Bei der wiederkehrenden Überprüfung sind die Messungen in dem Betriebszustand durchzuführen, in dem die Anlage vorwiegend betrieben wird. Die Emissionsmessungen sind an einer repräsentativen Entnahmestelle im Abgaskanal vorzunehmen. Innerhalb eines Zeitraums von drei Stunden sind drei Messwerte als Halbstundenmittelwerte zu bilden. Bei mittelgroßen Feuerungsanlagen, in denen mehrere Brennstoffe verwendet werden, sind die Emissionen während der Verfeuerung des Brennstoffs oder Brennstoffgemischs, bei dem die höchste Emissionsmenge zu erwarten ist, zu überwachen.
 (4) Der Emissionsgrenzwert gilt als eingehalten, wenn unter Berücksichtigung der Fehlergrenze des Messverfahrens keiner der Halbstundenmittelwerte den maßgeblichen Emissionsgrenzwert überschreitet. Hinsichtlich des Werts für den Abgasverlust gilt die Anlage für den weiteren Betrieb als geeignet, wenn das gerundete Messergebnis den Grenzwert nicht überschreitet.
@@ -626,13 +626,13 @@ einzurichten.
 (6) Der unabhängigen Kontrollstelle ist zur Wahrnehmung der ihr übertragenen Aufgaben ein darauf beschränkter Online-Zugriff auf die Anlagendatenbank (§ 48) einzuräumen. Die Verarbeitung der Daten darf nur unter Einhaltung der datenschutzrechtlichen Bestimmungen erfolgen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40020924","since":"2019-07-01"} -->
+<!-- {"label":"§ 35","id":"LBG40022287","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **6. Abschnitt**
 **Überprüfung von Klimaanlagen**
 **§ 35**
 **Erstmalige und wiederkehrende Überprüfung von Klimaanlagen**
-(1) Klimaanlagen mit einer Nennleistung von mehr als 12 kW sind von der Betreiberin oder dem Betreiber spätestens vier Wochen nach Inbetriebnahme einer erstmaligen Überprüfung und danach alle drei Jahre einer wiederkehrenden Überprüfung durch Prüfberechtigte gemäß § 37 unterziehen zu lassen. Die wiederkehrende Überprüfung kann auch jeweils innerhalb eines Monats vor oder nach dem sich aus diesem Absatz ergebenden Zeitpunkt erfolgen, ohne dass sich der Termin für die nächste Überprüfung dadurch verschiebt.
+(1) Klimaanlagen mit einer Nennleistung von mehr als 12 kW sind von der Betreiberin oder dem Betreiber spätestens vier Wochen nach Inbetriebnahme einer erstmaligen Überprüfung und danach alle drei Jahre einer wiederkehrenden Überprüfung durch Prüfberechtigte gemäß § 37 unterziehen zu lassen. Die wiederkehrende Überprüfung kann auch jeweils innerhalb eines Monats vor oder innerhalb von drei Monaten nach dem sich aus diesem Absatz ergebenden Zeitpunkt erfolgen, ohne dass sich der Termin für die nächste Überprüfung dadurch verschiebt.
 (2) Die wiederkehrende Überprüfung hat zumindest folgende Punkte zu umfassen:
 - 1. Funktionsprüfung und Einstellung der verschiedenen Regeleinrichtungen,
 - 2. Kontrolle der Kälteanlage auf Dichtheit entsprechend den gesetzlichen Vorgaben,
@@ -973,7 +973,7 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt
 - 12. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
 
 ## § 54
-<!-- {"label":"§ 54","id":"LBG40020943","since":"2019-07-01"} -->
+<!-- {"label":"§ 54","id":"LBG40022288","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 54**
 **Übergangsbestimmungen**
@@ -985,9 +985,10 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt
 (6) Bis zur Festlegung von Entgelten für die Tätigkeit der Überwachungsstelle für Heizungsanlagen gemäß § 34 durch Verordnung gemäß § 4 Abs. 2 gelten die Entgelte gemäß § 38 Abs. 2 LHG-VO 2000 für die Einsichtnahme in die Prüfbücher von Heizungsanlagen.
 (7) Bis zur Festlegung von Entgelten für die erstmalige und wiederkehrende Überprüfung von Klimaanlagen und für Überprüfungen von Dimensionierungen von Klimaanlagen gemäß § 36 durch Verordnung gemäß § 4 Abs. 2 gilt § 38 Abs. 1 LHG-VO 2000. Es dürfen 18,20 Euro pro angefangener halben Stunde verrechnet werden. Das Entgelt ist nach Feststellung der Gesamtdauer aller durchgeführten Überprüfungen (zB wiederkehrende Überprüfung und Prüfung der Dimensionierung) zu berechnen.
 (8) Das Inverkehrbringen und die Inbetriebnahme von Festbrennstoff-Einzelraumheizgeräten/Festbrennstoffkesseln ist zulässig, wenn die bis 1. Jänner 2020 in Bezug auf Festbrennstoffkessel geltenden nationalen Vorschriften hinsichtlich des Raumheizungs-Jahresnutzungsgrades sowie der Emissionen von Staub, gasförmigen organischen Verbindungen, Kohlenmonoxid und Stickoxiden eingehalten werden. Nach diesen Übergangsfristen und in Bezug auf alle anderen Produkte im Geltungsbereich der Verordnung (EU) Nr. 813/2013 darf das Inverkehrbringen und/oder die Inbetriebnahme der einschlägigen Produkte gemäß der Bestimmung des Artikel 6 der Richtlinie 2009/125/EG nicht untersagt, beschränkt oder behindert werden.
+(9) Die Zeit vom 16. März 2020 bis zum Ablauf des 30. April 2020 wird in die Zeit der Fristen nach § 23 Abs. 2, § 25 Abs. 1, § 32 Abs. 1, § 35 Abs. 1 zweiter Satz, § 36 Abs. 1 oder § 45 Abs. 1 für die Abgabe von Meldungen, die Durchführung von Überprüfungen, die Sanierung von Mängeln oder die Registrierung von mittelgroßen Feuerungsanlagen nicht eingerechnet.
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG40020944","since":"2019-07-01"} -->
+<!-- {"label":"§ 55","id":"LBG40022289","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 55**
 **Inkrafttreten, Außerkrafttreten und Notifikation**
@@ -996,3 +997,4 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt
 (3) Die LHG-VO 2000 gilt bis zur Erlassung von Verordnungen auf Grund dieses Gesetzes weiter, sofern in diesem Gesetz nicht abweichende Regelungen getroffen worden sind.
 (4) Durchführungsverordnungen auf Grund dieses Gesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit 1. Juli 2019 in Kraft gesetzt werden.
 (5) Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, und der Verordnung (EU) Nr. 1025/2012 zur europäischen Normung, ABl. Nr. L 316 vom 14.11.2012 S. 12, sowie der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36, notifiziert (Notifikationsnummer 2018/519/A).
+(6) § 27 Abs. 1, § 28 Abs. 1, § 35 Abs. 1 in der Fassung der Z 1 des Gesetzes LGBl. Nr. 25/2020 sowie § 54 Abs. 9 in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft. § 27 Abs. 1 in der Fassung der Z 2 des Gesetzes LGBl. Nr. 25/2020, § 28 Abs. 1 in der Fassung der Z 3 des Gesetzes LGBl. Nr. 25/2020 und § 35 Abs. 1 in der Fassung der Z 4 des Gesetzes LGBl. Nr. 25/2020 treten mit 1. Jänner 2021 in Kraft.

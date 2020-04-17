@@ -353,6 +353,31 @@ Bei Gefahr im Verzug haben, wenn die Vertretung durch ein anderes Organ nicht so
 (1) Dienstort ist das Gebiet der Dienstgebergemeinde. Innerhalb des Gemeindegebietes können die Gemeindebediensteten im Rahmen der dienstvertraglich vereinbarten Verwendung jederzeit auch ohne ihre Zustimmung einer anderen Dienststelle oder mehreren anderen Dienststellen der Gemeinde vorübergehend (Dienstzuteilung) oder dauernd (Versetzung) zur Dienstleistung zugewiesen werden.
 (2) Auf die Versetzung und Dienstzuteilung von Bediensteten der Gemeindeverbände und Verwaltungsgemeinschaften sind die §§ 15 und 16 des Burgenländischen Landesvertragsbedienstetengesetzes 2013 - Bgld. LVBG 2013, LGBl. Nr. 57/2013, anzuwenden.
 
+## § 29a
+<!-- {"label":"§ 29a","id":"LBG40022420","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+
+**§ 29a**
+**Telearbeit**
+(1) Soweit nicht dienstliche oder sonstige öffentliche Interessen entgegenstehen, kann mit Bediensteten vereinbart werden, regelmäßig bestimmte dienstliche Aufgaben in einer von ihr oder ihm gewählten, nicht zur Dienststelle gehörigen Örtlichkeit unter Einsatz von Informations- und Kommunikationstechnik zu verrichten (Telearbeit), wenn
+- 1. sich die oder der Bedienstete hinsichtlich Arbeitserfolg, Einsatzbereitschaft und der Fähigkeit zum selbständigen Arbeiten bewährt hat,
+- 2. die Erreichung des von der oder dem Bediensteten zu erwartenden Arbeitserfolges durch ergebnisorientierte Kontrollen festgestellt werden kann und
+- 3. die oder der Bedienstete sich verpflichtet, die für die Wahrung der Datensicherheit, Amtsverschwiegenheit und anderer Geheimhaltungspflichten erforderlichen Vorkehrungen zu treffen.
+(2) In der Vereinbarung nach Abs. 1 sind insbesondere zu regeln:
+- 1. Art, Umfang und Qualität der in Telearbeit zu erledigenden dienstlichen Aufgaben,
+- 2. die dienstlichen Abläufe und die Art der Kommunikation zwischen Vorgesetzten und Bediensteten der Dienststelle und den Telearbeit verrichtenden Bediensteten,
+- 3. die Zeiten der dienstlichen Erreichbarkeit während der Telearbeit und
+- 4. die Anlassfälle und Zeiten der Anwesenheitspflicht an der Dienststelle.
+(3) Telearbeit kann höchstens für die Dauer eines Jahres vereinbart werden. Verlängerungen um jeweils höchstens ein Jahr sind zulässig.
+(4) Die Vereinbarung von Telearbeit endet
+- 1. durch Erklärung des Dienstgebers, wenn
+  - a) eine der Voraussetzungen nach Abs. 1 entfällt oder
+  - b) die oder der Bedienstete wiederholt einer Verpflichtung gemäß Abs. 1 Z 3 oder Abs. 2 Z 2 bis 4 nicht nachkommt oder
+  - c) die oder der Bedienstete wiederholt den zu erwartenden Arbeitserfolg nicht erbringt oder
+  - d) strukturelle Veränderungen des Arbeitsablaufs oder eine Organisationsänderung es erfordern, oder
+- 2. durch Erklärung der oder des Bediensteten.
+(5) Vom Dienstgeber sind den Bediensteten die zur Verrichtung von Telearbeit erforderliche technische Ausstattung sowie die dafür notwendigen Arbeitsmittel zur Verfügung zu stellen.
+(6) Zur Verfolgung öffentlicher Interessen darf Telearbeit durch den Dienstgeber zeitlich befristet angeordnet werden, wenn dies aus zwingenden dienstlichen Gründen erforderlich ist und die erforderliche technische Ausstattung vorhanden ist.
+
 ## § 30
 <!-- {"label":"§ 30","id":"LBG40016389","since":"2015-01-01"} -->
 
@@ -392,7 +417,7 @@ Im Sinne dieses Abschnittes ist:
 - 4. Wochendienstzeit: die Dienstzeit innerhalb eines Zeitraums von Montag bis einschließlich Sonntag.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40016392","since":"2015-01-01"} -->
+<!-- {"label":"§ 33","id":"LBG40022417","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 33**
 **Dienstplan**
@@ -403,6 +428,7 @@ Im Sinne dieses Abschnittes ist:
 - 1. die zeitliche Lage und Dauer der Blockzeit, des Gleitzeitrahmens und des fiktiven Normaldienstplans sowie
 - 2. eine Obergrenze für die jeweils in den Folgemonat übertragbaren Zeitguthaben oder Zeitschulden
 festzulegen.
+(4a) Abweichend von Abs. 4 darf zur Verfolgung öffentlicher Interessen der Verbrauch von Zeitguthaben aus der gleitenden Arbeitszeit vom Dienstgeber durch kalendermäßige Festsetzung angeordnet werden, wenn dies aus zwingenden dienstlichen Interessen erforderlich ist, der Bedienstete dienstfähig ist und der Dienstbetrieb für einen mindestens sechs Werktage andauernden Zeitraum erheblich eingeschränkt ist.
 (5) Bei Schicht- oder Wechseldienst ist ein Schicht- oder Wechseldienstplan zu erstellen. Dabei darf die regelmäßige Wochendienstzeit im Durchschnitt der Wochen des Kalenderjahres nicht über- oder unterschritten werden. Schichtdienst ist jene Form der Dienstzeit, bei der aus organisatorischen Gründen an einer Arbeitsstätte der Dienstbetrieb über die Zeit des Normaldienstplans hinaus aufrechterhalten werden muss und Gemeindebedienstete einander ohne wesentliche zeitmäßige Überschneidung an der Arbeitsstätte ablösen. Bei wesentlichen zeitmäßigen Überschneidungen liegt Wechseldienst vor.
 (6) Ist im Rahmen eines Dienstplans regelmäßig an Sonn- und Feiertagen Dienst zu leisten und werden Gemeindebedienstete zu solchen Sonn- und Feiertagsdiensten eingeteilt, so ist eine entsprechende Ersatzruhezeit festzusetzen. Der Dienst an Sonn- oder Feiertagen gilt als Werktagsdienst. Werden Gemeindebedienstete während der Ersatzruhezeit zur Dienstleistung herangezogen, so gilt dieser Dienst als Sonntagsdienst.
 (7) Für Gemeindebedienstete, in deren Dienstzeit auf Grund der Eigenart des Dienstes regelmäßig oder in erheblichem Umfang Dienstbereitschaft beziehungsweise Wartezeiten fallen und diese durch organisatorische Maßnahmen nicht vermieden werden können, kann der Gemeinderat durch Verordnung bestimmen, dass der Dienstplan eine längere als die in den Abs. 2 und 5 vorgesehene Wochendienstzeit umfasst (verlängerter Dienstplan). Soweit die Wochendienstzeit nach dem verlängerten Dienstplan die in den Abs. 2 oder 5 vorgesehene Wochendienstzeit übersteigt, gilt diese Zeit nicht als Dienstzeit im Sinne dieses Abschnittes.
@@ -1249,12 +1275,13 @@ Anlässlich jeder Verfügung einer Änderung des Beschäftigungsausmaßes im Sin
 (5) Bei Wegfall der Voraussetzungen für die Umrechnung des Erholungsurlaubs gemäß Abs. 1 ist ein noch ausstehender Urlaubsrest von Stunden auf Arbeitstage umzurechnen. Ergeben sich bei dieser Umrechnung Bruchteile eines Arbeitstags, so ist dieser Teil des Erholungsurlaubs weiterhin nach Stunden zu verbrauchen.
 
 ## § 95
-<!-- {"label":"§ 95","id":"LBG40016454","since":"2015-01-01"} -->
+<!-- {"label":"§ 95","id":"LBG40022418","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 95**
 **Verbrauch des Erholungsurlaubs**
 (1) Über den Verbrauch des Erholungsurlaubs ist rechtzeitig vor jedem Urlaubsantritt unter Berücksichtigung der dienstlichen Interessen eine Vereinbarung zu treffen, wobei auf die persönlichen Verhältnisse der Gemeindebediensteten angemessen Rücksicht zu nehmen ist. Die Gemeindebediensteten haben Anspruch, soweit nicht zwingende dienstliche Gründe entgegenstehen, die Hälfte des Erholungsurlaubs ungeteilt zu verbrauchen.
 (2) In den ersten sechs Monaten des Dienstverhältnisses darf der Verbrauch des Erholungsurlaubs ein Zwölftel des jährlichen Ausmaßes für jeden begonnenen Monat des Dienstverhältnisses nicht übersteigen.
+(3) Abweichend von Abs. 1 darf zur Verfolgung öffentlicher Interessen der Verbrauch von Erholungsurlaub vom Dienstgeber durch kalendermäßige Festsetzung angeordnet werden, wenn dies aus zwingenden dienstlichen Interessen erforderlich ist, der Bedienstete dienstfähig ist und der Dienstbetrieb für einen mindestens sechs Werktage andauernden Zeitraum erheblich eingeschränkt ist. Diese Anordnung ist auch für den nicht verfallenen Erholungsurlaub aus vorangegangenen Kalenderjahren zulässig, wobei insgesamt maximal zwei Wochen verbraucht werden müssen. Eine Woche an Urlaubsguthaben ist auf das Ausmaß der auf eine Woche entfallenden dienstplanmäßigen Dienstzeit des Bediensteten gemäß § 33 zu beziehen. Für Bedienstete, denen in einem Kalenderjahr auf Grund von angeordneten Urlaubssperren oder aus anderen gerechtfertigten Gründen der Verbrauch des Erholungsurlaubes nicht möglich war, ist diese dienstgeberseitige Anordnung unzulässig. Bei der Anordnung ist auf die persönlichen Verhältnisse der oder des Bediensteten Rücksicht zu nehmen.
 
 ## § 96
 <!-- {"label":"§ 96","id":"LBG40016455","since":"2015-01-01"} -->
@@ -2492,11 +2519,14 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 157a Abs. 6 oder 8 erhöhen sich bei übergeleiteten Gemeindebediensteten mit 1. Jänner 2019 um 2,33% und danach um einen Fixbetrag in der Höhe von 19,50 Euro und werden sodann kaufmännisch auf ganze Cent gerundet. Die bereits erfolgte Überleitung bleibt davon unberührt.
 
 ## § 157o
-<!-- {"label":"§ 157o","id":"LBG40022979","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
+<!-- {"label":"§ 157o","id":"LBG40022421","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
+**IXa. HAUPTSTÜCK**
+**Fristenhemmung durch COVID-19**
 **§ 157o**
-**Anpassung der Wahrungszulagen für das Jahr 2020**
-Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 157a Abs. 6 oder 8 erhöhen sich bei übergeleiteten Gemeindebediensteten mit 1. Jänner 2020 um 2,25%, mindestens jedoch um 50,00 Euro und werden sodann kaufmännisch auf ganze Cent gerundet. Die bereits erfolgte Überleitung bleibt davon unberührt.
+**Fristenhemmung**
+(1) Der Fortlauf von laufenden gesetzlichen Verjährungs- und Verfallfristen betreffend Ansprüche aus dem Dienstverhältnis, der am 16. März 2020 läuft oder nach diesem Tag zu laufen beginnt, wird bis 30. April 2020 gehemmt.
+(2) Abweichend von § 98 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus den Gründen des § 95 bis 31. Dezember 2020 zulässig war, und der aus dienstlichen Gründen im Zusammenhang mit der COVID-19-Krisensituation nicht verbraucht werden konnte, erst mit 31. Dezember 2021 ein.
 
 ## § 158
 <!-- {"label":"§ 158","id":"LBG40022976","since":"2020-01-01","amended_by":"LGBl. Nr. 65/2020"} -->
@@ -2580,7 +2610,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40020976","since":"2019-01-01","amended_by":"LGBl. Nr. 40/2019"} -->
+<!-- {"label":"§ 162","id":"LBG40022419","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -2635,6 +2665,7 @@ zum Gegenstand haben.
 - 4. § 67 Abs. 2 Z 3, § 114 Abs. 4, §§ 124, 143 Abs. 2 Z 2 und Abs. 3 Z 2, § 158 Abs. 2 mit dem auf die Kundmachung folgenden Tag; gleichzeitig tritt § 1 Abs. 4 außer Kraft,
 - 5. § 11 Abs. 5 mit 1. Jänner 2019.
 (15) Das Inhaltsverzeichnis, §§ 57, 58 Abs. 1, § 62 Abs. 1, § 88 Abs. 2, § 150c Abs. 1, §§ 151, 151c Abs. 1a, § 151e Abs. 1, 3 und 6 sowie § 157n in der Fassung des Gesetzes LGBl. Nr. 40/2019 treten mit 1. Jänner 2019 in Kraft.
+(16) Das Inhaltsverzeichnis, §§ 29a, 33 Abs. 4a und § 95 Abs. 3 sowie das IXa. Hauptstück in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. § 29a und das IXa. Hauptstück treten mit Ablauf des 31. Dezember 2020 außer Kraft. § 33 Abs. 4a und § 95 Abs. 3 in der Fassung des Gesetzes LGBl.Nr. 25/2020 treten mit Ablauf des 30.April 2021 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->

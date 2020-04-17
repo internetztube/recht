@@ -1457,13 +1457,15 @@ Der Arbeitsschutzausschuss hat sämtliche Anliegen des Gesundheitsschutzes, der 
 (11) (Verfassungsbestimmung) Die Mitglieder der Bedienstetenschutzkommission sind bei der Besorgung der ihnen aufgrund dieses Gesetzes zukommenden Aufgaben an keine Weisungen gebunden.
 
 ## § 87
-<!-- {"label":"§ 87","id":"LBG40001843","since":"2001-10-02"} -->
+<!-- {"label":"§ 87","id":"LBG40022381","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 87**
 **Geschäftsführung**
 (1) Die Sitzungen der Bedienstetenschutzkommision sind vom Vorsitzenden vorzubereiten, einzuberufen und zu leiten.
 (2) Die Mitglieder (Ersatzmitglieder) sind verpflichtet, an den Sitzungen der Bedienstetenschutzkommission teilzunehmen, wenn sie nicht verhindert sind.
 (3) Die Bedienstetenschutzkommission ist nur bei Anwesenheit aller Mitglieder (Ersatzmitglieder) beschlussfähig. Sie fasst ihre Beschlüsse mit Stimmenmehrheit; der Vorsitzende gibt seine Stimme zuletzt ab. Eine Stimmenthaltung ist unzulässig.
+(3a) Sitzungen der Bedienstetenschutzkommission können auch in Form einer Video- oder Telefonkonferenz durchgeführt werden. Dabei gelten die Bestimmungen über die Präsenzsitzungen sinngemäß.
+(3b) In dringenden Fällen kann die oder der Vorsitzende die Beratung und Beschlussfassung der Bedienstetenschutzkommission durch Einholung einer Erklärung der Mitglieder im Umlaufweg ersetzen. Betrifft der Beschluss im Umlaufweg den Tätigkeitsbericht (§ 92 Abs. 1), hat die oder der Vorsitzende als Grundlage einen Berichtsentwurf an die Mitglieder zu übermitteln. Im Übrigen gelten für die Beschlussfassung im Umlaufweg die Bestimmungen über die Präsenzsitzungen sinngemäß. Die oder der Vorsitzende hat das Ergebnis der Beschlussfassung schriftlich festzuhalten und darüber in der nächsten Sitzung der Bedienstetenschutzkommission zu berichten.
 (4) Die Mitglieder der Bedienstetenschutzkommission haben die ihnen nach diesem Gesetz obliegenden Aufgaben im Rahmen ihrer Dienstpflichten zu erfüllen.
 
 ## § 88
@@ -1675,7 +1677,7 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Bezeichnungen gelten f�
 (Anm.: entfallen mit LGBl. Nr. 11/2017)
 
 ## § 106
-<!-- {"label":"§ 106","id":"LBG40018790","since":"2017-03-23","amended_by":"LGBl. Nr. 11/2017"} -->
+<!-- {"label":"§ 106","id":"LBG40022382","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **3. Abschnitt**
 **Geltungsbeginn**
@@ -1683,4 +1685,5 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Bezeichnungen gelten f�
 **Inkrafttreten; Außerkrafttreten**
 (1) (Verfassungsbestimmung) Dieses Gesetz tritt mit dem seiner Verlautbarung im Landesgesetzblatt folgenden Tag in Kraft.
 (2) (Verfassungsbestimmung) Mit Inkrafttreten dieses Gesetzes tritt das Burgenländische Landesbedienstetenschutzgesetz, LGBl. Nr. 21/1987, in der Fassung des Gesetzes LGBl. Nr. 50/1991, außer Kraft.
-(3) Die die §§ 74, 79, 92, 93a bis 93c, 102 bis 105 sowie die Überschriften zum 2. und 3. Abschnitt des 7. Hauptstückes und zum 3. Abschnitt des 8. Hauptstückes betreffenden Änderungen des Inhaltsverzeichnisses, § 2 Abs. 15, § 3 Abs. 1, 4 und 5, § 4 Abs. 2, § 5 Z 4a und 7, § 10 Abs. 4 bis 6, § 11 Abs. 1, 2, 5 und 6, § 13 Abs. 3 bis 5, § 14 Abs. 2 und 3, § 23 Abs. 4, § 24 Abs. 3, § 33 Abs. 1, 2, 4 und 5, § 35 Abs. 5, § 38, § 39 Abs. 2 und 3, § 40 Abs. 1 und 5, § 41 Abs. 1, § 42 Abs. 2 bis 4, § 45 Abs. 1, § 46 Abs. 1, § 57 Abs. 2, § 59 Abs. 5 und 7, § 73 erster Satz und Z 1, die Überschrift zu § 74, § 74 Abs. 1 bis 4, die Überschrift zum 2. Abschnitt des 7. Hauptstückes, § 78 erster Satz, die Überschrift zu § 79, § 79 Abs. 1 bis 4, die Überschrift zum 3. Abschnitt des 7. Hauptstückes, § 80 Abs. 6, § 81 Abs. 1 bis 3, § 86 Abs. 2, 4 und 8, § 89 Abs. 1 und 3, § 92, der 3. Abschnitt des 8. Hauptstückes, § 95 Abs. 1, § 96 erster Satz, § 99 Abs. 1 und 2 sowie § 102 in der Fassung des Gesetzes LGBl. Nr. 11/2017 treten mit dem der Kundmachung im Landesgesetzblatt folgenden Tag in Kraft; gleichzeitig entfallen § 39 Abs. 4 sowie §§ 103 bis 105
+(3) Die die §§ 74, 79, 92, 93a bis 93c, 102 bis 105 sowie die Überschriften zum 2. und 3. Abschnitt des 7. Hauptstückes und zum 3. Abschnitt des 8. Hauptstückes betreffenden Änderungen des Inhaltsverzeichnisses, § 2 Abs. 15, § 3 Abs. 1, 4 und 5, § 4 Abs. 2, § 5 Z 4a und 7, § 10 Abs. 4 bis 6, § 11 Abs. 1, 2, 5 und 6, § 13 Abs. 3 bis 5, § 14 Abs. 2 und 3, § 23 Abs. 4, § 24 Abs. 3, § 33 Abs. 1, 2, 4 und 5, § 35 Abs. 5, § 38, § 39 Abs. 2 und 3, § 40 Abs. 1 und 5, § 41 Abs. 1, § 42 Abs. 2 bis 4, § 45 Abs. 1, § 46 Abs. 1, § 57 Abs. 2, § 59 Abs. 5 und 7, § 73 erster Satz und Z 1, die Überschrift zu § 74, § 74 Abs. 1 bis 4, die Überschrift zum 2. Abschnitt des 7. Hauptstückes, § 78 erster Satz, die Überschrift zu § 79, § 79 Abs. 1 bis 4, die Überschrift zum 3. Abschnitt des 7. Hauptstückes, § 80 Abs. 6, § 81 Abs. 1 bis 3, § 86 Abs. 2, 4 und 8, § 89 Abs. 1 und 3, § 92, der 3. Abschnitt des 8. Hauptstückes, § 95 Abs. 1, § 96 erster Satz, § 99 Abs. 1 und 2 sowie § 102 in der Fassung des Gesetzes LGBl. Nr. 11/2017 treten mit dem der Kundmachung im Landesgesetzblatt folgenden Tag in Kraft; gleichzeitig entfallen § 39 Abs. 4 sowie §§ 103 bis 105.
+(4) § 87 Abs. 3a und 3b in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.

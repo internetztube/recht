@@ -377,13 +377,14 @@ ist der für Zwecke der Grundsteuer ermittelte Messbetrag bzw. jener besondere M
 (2) Das nicht anderweitig gedeckte und von der Landesregierung im Rahmen eines Fördervertrages anerkannte Regieerfordernis sowie das anerkannte Erfordernis für die sachlichen Ausgaben zur Durchführung des im § 6 festgelegten Aufgabenkreises der Landwirtschaftskammer wird aus Landesmitteln bestritten, sofern dafür nicht ausreichend Bundesmittel zufließen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40005403","since":"2002-07-16"} -->
+<!-- {"label":"§ 28","id":"LBG40022302","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 28**
 **Jahresvoranschlag, Rechnungsabschluss**
 (1) Die Vollversammlung hat den Jahresvoranschlag auf Grund eines vom Hauptausschuss unter Berücksichtigung der Kammerausgaben und der zu erwartenden Einnahmen erstellten Entwurfes zu beschließen. Der Entwurf ist den Mitgliedern der Vollversammlung gleichzeitig mit der Einladung zur Sitzung der Vollversammlung, in welcher der Voranschlag beschlossen werden soll, mitzuteilen.
 (2) Die Landwirtschaftskammer hat ihren Voranschlag der Landesregierung bis spätestens 20. Dezember eines jeden Jahres für das kommende Jahr vorzulegen.
 (3) Die Landwirtschaftskammer hat alljährlich auf Grund eines Entwurfes des Hauptausschusses den Rechnungsabschluss zu erstellen. Der Entwurf ist den Mitgliedern der Vollversammlung gleichzeitig mit der Einladung zur Sitzung der Vollversammlung, in welcher der Rechnungsabschluss beschlossen werden soll, zuzumitteln. Der beschlossene Rechnungsabschluss ist der Landesregierung bis 31. Juli des nachfolgenden Kalenderjahres zur Kenntnis vorzulegen.
+(4) Die Landesregierung kann bei Vorliegen eines wichtigen Grundes die Fristen des Abs. 2 und 3 auf begründetes Ersuchen der Landwirtschaftskammer in angemessener Weise verlängern. Ein wichtiger Grund liegt insbesondere dann vor, wenn die Ausbreitung einer Epidemie oder vergleichbare Ereignisse die Wahrnehmung der regulären Geschäfte der Kammerorgane maßgeblich erschweren und diese Ereignisse von ihnen weder vorsätzlich noch grob fahrlässig herbeigeführt worden sind. Wird dem Ersuchen nicht entsprochen, ist darüber bescheidmäßig zu entscheiden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"LBG40005404","since":"2002-07-16"} -->
@@ -1282,7 +1283,7 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (6) § 21 Abs. 7 und § 23 Abs. 6 gelten sinngemäß auch für solche Personen, die im Zeitpunkt des Inkrafttretens dieser Bestimmung bereits einen Anspruch auf Leistungen, etwa auch aufgrund einer Vereinbarung gemäß § 23 Abs. 5 oder § 110 Abs. 5, erworben oder solche Leistungen bereits bezogen haben oder daraus eine entsprechende Anwartschaft auf eine künftige Ruhegenussleistung erworben haben.
 
 ## § 111
-<!-- {"label":"§ 111","id":"LBG40020359","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
+<!-- {"label":"§ 111","id":"LBG40022303","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 111**
 **Inkrafttreten, Außerkrafttreten**
@@ -1293,6 +1294,7 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (5) § 21 Abs. 2 und 7 sowie § 23 Abs. 6 und § 110 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 68/2014 treten mit 1. Jänner 2015 in Kraft.
 (6) Die Änderung des Inhaltsverzeichnisses, § 50 Abs. 3, § 51 Abs. 2 und 5 sowie § 53 in der Fassung des Gesetzes LGBl. Nr. 58/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (7) Die Änderung des Inhaltsverzeichnisses, die Überschrift des § 10 sowie § 10 Abs. 1 und 3 in der Fassung des Gesetzes LGBl. Nr. 63/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(8) § 28 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40005486","since":"2002-07-16"} -->

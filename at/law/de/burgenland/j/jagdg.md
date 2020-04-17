@@ -584,7 +584,7 @@ Die Pächterin oder der Pächter hat der Jagdgenossenschaft binnen zwei Wochen n
 (2) Sofern es zu keinem einstimmigen Beschluss des Jagdausschusses über eine andere Verwendung des Pachtbetrages im Sinne des § 50 Abs. 6 und 7 kommt, sind die auf die einzelnen vereinigten Genossenschaftsjagdgebiete entfallenden Teilbeträge von der Bezirksverwaltungsbehörde nach dem Schlüssel festzulegen, der gemäß § 50 Abs. 1 für die Verteilung des Pachtbetrages unter die Eigentümerinnen und Eigentümer der das Genossenschaftsjagdgebiet bildenden Grundstücke anzuwenden ist.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40018938","since":"2017-05-01"} -->
+<!-- {"label":"§ 50","id":"LBG40022313","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 50**
 **Verwendung des Pachtbetrages**
@@ -593,6 +593,7 @@ Die Pächterin oder der Pächter hat der Jagdgenossenschaft binnen zwei Wochen n
 (3) Der auf einen Jagdeinschluss (§ 16 Abs. 3) entfallende Pachtbetrag ist nur unter die Eigentümerinnen und Eigentümer jener Grundstücke, die den Jagdeinschluss bilden, zu verteilen.
 (4) Innerhalb von vier Wochen nach dem jeweiligen Erlag des jährlichen Pachtbetrages hat der Jagdausschuss ein Verzeichnis der auf die einzelnen Grundbesitzerinnen und Grundbesitzer nach dem zugrundegelegten Maßstab (Abs. 1) entfallenden Anteile durch zwei Wochen im Gemeindeamt zur öffentlichen Einsicht aufzulegen. Die Auflage ist mit dem Beifügen kundzumachen, dass Beschwerden gegen die Feststellung der Anteile innerhalb zweier Wochen, von dem Anschlag der Kundmachung an gerechnet, schriftlich bei der Obfrau oder dem Obmann des Jagdausschusses einzubringen sind. Eingebrachte Beschwerden sind von der Obfrau oder dem Obmann des Jagdausschusses ohne Verzug der Bezirksverwaltungsbehörde vorzulegen, die hierüber entscheidet. Die Gemeinde hat dem Jagdausschuss in die zur Berechnung der Pachtbetragsanteile erforderlichen Unterlagen Einsicht zu gewähren.
 (5) Nach rechtskräftiger Bestimmung der Anteile hat die Obfrau oder der Obmann des Jagdausschusses in ortsüblicher Weise kundzumachen, dass die Grundbesitzerinnen und Grundbesitzer ihre Anteile binnen einer kalendermäßig festzusetzenden Frist von sechs Monaten beheben können. Anteilsbeträge, die binnen dieser Frist nicht behoben werden, verfallen zu Gunsten der Jagdgenossenschaft.
+Die Bezirksverwaltungsbehörde kann die Frist nach Abs. 5 auf Antrag der Grundbesitzerin oder des Grundbesitzers bei Vorliegen eines wichtigen Grundes um bis zu drei Monate verlängern. Ein wichtiger Grund liegt insbesondere dann vor, wenn die Ausbreitung einer Epidemie oder vergleichbare Ereignisse die rechtzeitige Behebung der Anteile maßgeblich erschweren und diese Ereignisse weder vorsätzlich noch grob fahrlässig von den Beteiligten herbeigeführt worden sind.
 (6) Entgegen der vorstehenden Bestimmungen kann der Jagdausschuss eine andere Verwendung des Pachtbetrages beschließen, wenn die vorgesehene Verwendung im allgemeinen Interesse der Land- und Forstwirtschaft liegt, der Bewirtschaftung der land- und forstwirtschaftlichen Grundstücke dienlich ist, zur Bestreitung der Kosten, die für die im Genossenschaftsjagdgebiet liegenden Grundstücke anfallen erforderlich ist, oder der Lebensraumverbesserung dient. Ein solcher Beschluss ist innerhalb von vier Wochen nach Erlag des jährlichen Pachtbetrages zu fassen und bedarf der Zustimmung von mindestens zwei Dritteln sämtlicher Mitglieder des Jagdausschusses. Der Beschluss ist unverzüglich zwei Wochen hindurch zur allgemeinen Einsicht aufzulegen und an der Amtstafel der Gemeinde anzuschlagen. Er tritt nur dann in Kraft, wenn nicht mehr als 35% der sonst Bezugsberechtigten - nach der Fläche gerechnet - dagegen Widerspruch erhebt. Darauf ist in der Verlautbarung hinzuweisen.
 (7) Bei einem gemeinschaftlichen Genossenschaftsjagdgebiet hat der Jagdausschuss einen Beschluss im Sinne des Abs. 6 für jeden zu einer Gemeinde gehörenden Teil des gemeinschaftlichen Genossenschaftsjagdgebietes gesondert zu fassen, falls nicht sämtliche Mitglieder des Jagdausschusses der anderen als der im Abs. 1 genannten Verwendung des Pachtbetrages zustimmen.
 (8) Die Aufteilung oder andere Verwendung des Pachtbetrages darf erst nach Eintritt der Rechtswirksamkeit der Verpachtung bzw. nach Ablauf des Jagdjahres erfolgen.
@@ -2116,7 +2117,7 @@ zu verwenden.
 (4) Die bis zum Ende der Jagdperiode nicht verbrauchten Mittel sind dem Land abzuführen.
 
 ## § 170
-<!-- {"label":"§ 170","id":"LBG40021681","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
+<!-- {"label":"§ 170","id":"LBG40022314","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **XVI. Hauptstück**
 **Schlussbestimmungen**
@@ -2132,6 +2133,7 @@ zu verwenden.
 (8) Die Änderung des Inhaltsverzeichnisses, § 85 Abs. 3 und 4, § 158 sowie § 171 Abs. 4 und 9 in der Fassung des Gesetzes LGBl. Nr. 63/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (9) Das Inhaltsverzeichnis und § 162 Abs. 2 Z 18 in der Fassung des Gesetzes LGBl. Nr. 74/2019 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten §§ 157 und 162 Abs. 2 Z 19 außer Kraft.
 (10) § 78 Abs. 8 bis 10, § 95 Abs. 1 und 3, § 123 Abs. 4 und § 171 Abs. 10 in der Fassung des Gesetzes LGBl. Nr. 89/2019 treten mit dem der Kundmachung folgenden Monatsersten in Kraft. Gleichzeitig treten die §§ 1 bis 10, 13 Abs. 2, §§ 14 bis 29, 31 bis 54, 56 bis 75, 77 bis 110, 122 bis 178 und 180 bis 193 des Bgld. Jagdgesetzes 2004, LGBl. Nr. 11/2005, in der Fassung des Gesetzes LGBl. Nr. 17/2016, außer Kraft.
+(11) § 50 Abs. 5a in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## § 171
 <!-- {"label":"§ 171","id":"LBG40021682","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->

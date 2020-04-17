@@ -111,7 +111,7 @@ Förderungsanträge sind beim Amt der Landesregierung unter Anschluß der Unterl
 (5) Für jedes Mitglied ist ein Ersatzmitglied vorzuschlagen, das das Mitglied bei dessen Verhinderung zu vertreten hat. Scheidet ein Mitglied (Ersatzmitglied) vor Ablauf der Amtszeit aus dem Amte, so ist binnen zwei Wochen ein neues Mitglied (Ersatzmitglied) vorzuschlagen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12003145","since":"1988-01-01"} -->
+<!-- {"label":"§ 9","id":"LBG40022429","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 9**
 **Sitzungen**
@@ -120,14 +120,17 @@ Förderungsanträge sind beim Amt der Landesregierung unter Anschluß der Unterl
 (3) Die Mitglieder des Beirates haben ihr Amt gewissenhaft und unparteiisch auszuüben. Für sie gelten die Bestimmungen des Art. 20 Abs. 3 B-VG über die Amtsverschwiegenheit.
 (4) Der Beirat ist vom Obmann nach Bedarf - mindestens aber einmal im Jahr - schriftlich unter Bekanntgabe der Tagesordnung zu den Sitzungen einzuberufen. Der Beirat ist weiters einzuberufen, wenn es die Landesregierung oder mindestens ein Drittel seiner Mitglieder unter Vorschlag einer Tagesordnung verlangen. Er ist beschlußfähig, wenn der Obmann oder einer seiner Stellvertreter und wenigstens 3 weitere Mitglieder anwesend sind. Zu einem Beschluß ist die einfache Stimmenmehrheit erforderlich. Der Vorsitzführende stimmt zuletzt ab und gibt bei Stimmengleichheit mit seiner Stimme den Ausschlag.
 (5) Der Obmann hat - unbeschadet des Abs. 1 - den Vorsitz in den Sitzungen des Beirates zu führen.
+(5a) Sitzungen des Beirates können in dringenden Fällen auch in Form einer Telefon- oder Videokonferenz durchgeführt werden. Dabei gelten die Bestimmungen über Präsenzsitzungen sinngemäß.
 (6) Der Beirat kann weiters beschließen, daß den Sitzungen ein Vertreter des Landesarbeitsamtes und weitere Sachverständige mit beratender Stimme beigezogen werden.
+(6a) In dringenden Fällen kann der Obmann eine Beschlussfassung auf schriftlichem Weg veranlassen (Umlaufbeschluss). Zur Beschlussfassung bedarf es der nachweislichen Verständigung sämtlicher Mitglieder. Die Zustimmung hat durch Beisetzung der Unterschrift auf dem Geschäftsstück oder auf geeignete elektronische Weise zu erfolgen. Im Übrigen gelten für die Beschlussfassung im Umlaufweg die Bestimmungen über Präsenzsitzungen sinngemäß. Der Obmann hat das Ergebnis der Beschlussfassung schriftlich festzuhalten und darüber in der nächsten Sitzung des Arbeitnehmerförderungsbeirates zu berichten.
 (7) Nähere Bestimmungen über die Tätigkeit des Beirates werden in eine Geschäftsordnung, die sich der Beirat selbst gibt, aufgenommen. Die Geschäftsordnung ist von der Landesregierung zu genehmigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12003146","since":"1988-01-01"} -->
+<!-- {"label":"§ 10","id":"LBG40022430","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **III. Abschnitt**
 **§ 10**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit 1. Jänner 1988 in Kraft.
 (2) Die erstmalige Bestellung des Beirates (§ 7) hat binnen einem Monat nach Inkrafttreten dieses Gesetzes zu erfolgen.
+(3) § 9 Abs. 5a und 6a in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.

@@ -100,10 +100,10 @@ Die Objektivierungskommission kann bei Bedarf Sachverständige oder Auskunftsper
 (3) Die Aufnahmeempfehlung und der Reihungsvorschlags sind zu begründen. Im Reihungsvorschlag ist insbesondere anzugeben, ob für die Reihung fachliche, persönliche oder soziale Kriterien oder Kriterien der Frauenförderung maßgeben waren.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40008367","since":"2008-03-01","amended_by":"LGBl. Nr. 28/2008"} -->
+<!-- {"label":"§ 9","id":"LBG40022396","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 9**
-(1) Die Sitzungen der Kommission sind von der oder dem Vorsitzenden vorzubereiten, rechtzeitig einzuberufen und zu leiten; den Vorsitz führt die entsendete Richterin oder der entsendete Richter.
+(1) Die Sitzungen der Kommission sind von der oder dem Vorsitzenden vorzubereiten, rechtzeitig einzuberufen und zu leiten; den Vorsitz führt die entsendete Richterin oder der entsendete Richter. Die Abhaltung von Sitzungen in Form von Videokonferenzen ist zulässig.
 (2) Zur Beschlußfähigkeit der Kommission ist die Anwesenheit von mehr als der Hälfte der Mitglieder erforderlich.
 (3) Die Objektivierungskommission hat ihre Beschlüsse einstimmig zu fassen; die oder der Vorsitzende gibt seine Stimme zuletzt ab. Eine Stimmenthaltung ist unzulässig. Kommt ein einstimmiger Beschluß nicht zustande, ist die Stellungnahme des Managements- und Personalberatungsunternehmens oder der Beurteilungskommission an die Landesregierung weiterzuleiten. Den Mitgliedern der Objektivierungskommission steht es frei, eine gesonderte Aufnahmeempfehlung (§ 8) abzugeben.
 (4) Die Aufnahmeempfehlung ist innerhalb von sechs Wochen ab dem Zeitpunkt, in dem die Bewerbungsunterlagen bei der Kommission eingelangt sind, zu erstatten.
@@ -161,11 +161,12 @@ Die Objektivierungskommission kann bei Bedarf Sachverständige oder Auskunftsper
 Die Landesregierung hat dem Landtag jährlich über die auf Grund dieses Gesetzes unter Befassung der Objektivierungskommission getätigten Erstaufnahmen, über Erstaufnahmen gemäß § 1 Abs. 2 Z 2 und über Bestellungen und Weiterbestellungen gemäß §§ 12 und 13 zu berichten. Insbesonders sind in diesem Bericht, im Fall der Abweichung von der durch die Objektivierungskommission vorgenommenen Reihung (§ 8), oder im Falle der Abweichung von dem von der Objektivierungskommission erstatteten Gutachten (§ 13a Abs. 2) die hiefür maßgebenden Gründe anzuführen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40017518","since":"2015-11-01","amended_by":"LGBl. Nr. 52/2015"} -->
+<!-- {"label":"§ 15","id":"LBG40022397","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 15**
 (1) § 1 Abs. 1 und Abs. 2 Z 2, 3 und 4, § 2 Abs. 1 Z 2 und 3, Abs. 2 und Abs. 3, § 3 Abs. 1 Z 3 und 4 und Abs. 2, § 4 Abs. 1, 2, 3 und 7a, § 5 Abs. 1, § 7 Abs. 1, 4, 5 und 6, § 8 Abs. 1, § 9 Abs. 1, 3 und 5, § 10 Abs. 1, §§ 11 und 12 Abs. 1 und 3 und §§ 13, 13a, 13b und 14 in der Fassung des Gesetzes LGBl. Nr. 28/2008 treten mit 1. März 2008 in Kraft.
 (2) § 1 Abs. 1, § 1 Abs. 2 und § 3 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 52/2015 treten mit 1. November 2015 in Kraft.
+(3) § 9 Abs. 1 in der Fassung der Z 1 des Gesetzes LGBl. Nr. 25/2020, tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft. § 9 Abs. 1 in der Fassung der Z 2 des Gesetzes LGBl. Nr. 25/2020 tritt mit 1. Jänner 2021 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40007967","since":"1997-10-01","amended_by":"LGBl. Nr. 57/1997"} -->

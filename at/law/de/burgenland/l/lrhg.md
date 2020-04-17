@@ -124,16 +124,17 @@ erfassen. Initiativprüfungen können, soweit dies ein verlässliches Bild der j
 (7) Der Landes-Rechnungshof hat bei Ausübung seiner Prüfungsbefugnisse die sachlich in Betracht kommenden Prüfungsergebnisse anderer Kontrolleinrichtungen (insbesondere des Rechnungshofs) - ohne Bindung an diese - in Erwägung zu ziehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40016844","since":"2016-01-01","amended_by":"LGBl. Nr. 64/2014"} -->
+<!-- {"label":"§ 7","id":"LBG40022267","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 7**
 **Vorläufige Prüfungsergebnisse**
 (1) Der Landes-Rechnungshof hat das vorläufige Ergebnis einer durchgeführten Prüfung aus dem Bereich des Landes (§ 2 Abs. 1 Z 1 bis 5) der geprüften Dienststelle, Unternehmung oder einem sonstigen Rechtsträger, deren Gebarung Gegenstand der Prüfung war, schriftlich mitzuteilen. Gleichzeitig ist das vorläufige Ergebnis einer durchgeführten Prüfung gemäß § 2 Abs. 1 Z 2 lit. b und Z 3 bis 5 der Landesregierung zur Kenntnis zu bringen.
 (2) Eine Übermittlung gemäß Abs. 1 ist mit der Aufforderung zu verbinden, zum vorläufigen Prüfungsbericht innerhalb einer angemessenen, zehn Wochen nicht überschreitenden Frist eine schriftliche Äußerung abzugeben. Werden Mängel, die der Landes-Rechnungshof bereits in früheren Berichten gerügt hat, neuerlich festgestellt, so hat der Landes-Rechnungshof in dieser Aufforderung um eine Begründung zu ersuchen, warum diese Unzulänglichkeiten nicht behoben wurden. Der Landes-Rechnungshof kann erforderlichenfalls zu einer gemäß dem ersten Satz erstatteten Äußerung eine schriftliche Gegenäußerung abgeben.
 (3) Der Landes-Rechnungshof hat das vorläufige Ergebnis einer durchgeführten Überprüfung aus dem Bereich einer Gemeinde (§ 2 Abs. 1 Z 9 bis 16) dem Bürgermeister sowie der geprüften Stelle zu übersenden und die Möglichkeit zur Abgabe einer schriftlichen Äußerung einzuräumen. Der Bürgermeister hat zum vorläufigen Ergebnis der durchgeführten Überprüfung Stellung zu nehmen und dem Landes-Rechnungshof die auf Grund des Prüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten mitzuteilen. Hat der Bürgermeister fristgerecht eine Äußerung abgegeben, so hat der Landes-Rechnungshof diese in seine Erwägungen miteinzubeziehen und in seinen Prüfungsbericht einzuarbeiten. Die Äußerung des Bürgermeisters ist überdies dem Bericht als Beilage anzuschließen.
+(4) In Ausnahmefällen kann die Frist gemäß Abs. 2 und 3 über begründetes Ersuchen der zur Stellungnahme aufgeforderten Stelle einmalig verlängert werden. Ein Ausnahmefall liegt insbesondere dann vor, wenn ein Katastrophenfall oder vergleichbare Ereignisse bestehen, die die Aufrechterhaltung des regulären Dienstbetriebes der geprüften Stelle maßgeblich erschweren und die von der geprüften Stelle weder vorsätzlich noch grob fahrlässig herbeigeführt wurden. Ein Antrag auf Fristverlängerung auf Grund eines solchen Ausnahmefalls hat innerhalb der ursprünglich gewährten Frist zur Abgabe einer Stellungnahme gemäß Abs. 2 und 3 zu erfolgen. Liegt der Ausnahmefall nicht mehr vor, kann ein Antrag auf Fristverlängerung nicht mehr gestellt werden. Der Direktor des Landes-Rechnungshofes entscheidet über die Verlängerung der Frist. Auch eine solcherart verlängerte Frist hat angemessen zu sein. Der Lauf der verlängerten Frist beginnt mit jenem Tag, der auf das Ende der Frist gemäß Abs. 2 und 3 folgt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40016845","since":"2016-01-01","amended_by":"LGBl. Nr. 64/2014"} -->
+<!-- {"label":"§ 8","id":"LBG40022268","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 8**
 **Prüfungsberichte**
@@ -149,6 +150,7 @@ zur Kenntnis zu bringen. Der Landes-Rechnungshof hat derartige Berichte in geeig
 (5) Der Landes-Rechnungshof hat seine Berichte - unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit - wahrheitsgemäß, objektiv, genau und umfassend zu erstellen. Er hat in Berichten die Darstellung des Sachverhalts von dessen Bewertungen durch den Landes-Rechnungshof deutlich zu trennen. Auf rechtzeitig erstattete Äußerungen der geprüften Stellen (§ 7) ist in der Sache einzugehen; davon abweichende Auffassungen des Landes-Rechnungshofs sind zu begründen. Sind erhebliche Rechtsfragen strittig, so sind die unterschiedlichen Auffassungen darzulegen. Der Landes-Rechnungshof hat in seinen Berichten auch auf die Ursachen festgestellter Mängel einzugehen und erforderlichenfalls Verbesserungsvorschläge (insbesondere hinsichtlich der Möglichkeit der Vermeidung oder Senkung von Ausgaben und der Schaffung oder Erhöhung von Einnahmen) zu erstatten. Wenn dies für die vom Landes-Rechnungshof dargelegte Bewertung der Sachverhalte, die Gegenstand der jeweiligen Prüfung sind, von besonderer Bedeutung ist, sind nach Tunlichkeit die für das Verständnis der erörterten Vorgänge maßgeblichen Rahmenbedingungen und Begleitumstände ergänzend darzustellen. Stellungnahmen, Gutachten oder sonstige Äußerungen des Landes-Rechnungshofs an den Landtag, die keine Berichte über eine abgeschlossene Prüfung gemäß § 2 Abs. 1 darstellen, sind ohne Befassung des Landtags an die Landtagsklubs, alle Abgeordneten, die keinem Landtagsklub angehören, den Obmann des Landes-Rechnungshofausschusses und die Landtagsdirektion zu übermitteln.
 (6) Der Direktor des Landes-Rechnungshofs hat an den Beratungen des Landes-Rechnungshofausschusses über die dem Landtag gemäß Abs. 1, 2 und 4 übermittelten Berichte des Landes-Rechnungshofs teilzunehmen. Er hat das Recht, in den Beratungen der Ausschüsse bei Behandlung dieser Berichte gehört zu werden und deren Inhalt kurz darzustellen.
 (7) Enthält ein Bericht des Landes-Rechnungshofs Beanstandungen oder Vorschläge für die Beseitigung von Mängeln, die die Landesregierung zu vertreten hat, so hat die Landesregierung dem Landtag innerhalb von zwölf Monaten nach der Behandlung des Berichts im Landes-Rechnungshofausschuss die aufgrund der im Bericht enthaltenen Prüfungsergebnisse getroffenen Maßnahmen schriftlich mitzuteilen. Dabei hat die Landesregierung gegebenenfalls zu begründen, warum den Beanstandungen oder Vorschlägen zur Beseitigung von Mängeln nicht entsprochen wurde.
+(8) Fristen nach Abs. 7 werden mit 16. März 2020 für die Dauer von drei Monaten gehemmt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG40015270","since":"2013-12-18","amended_by":"LGBl. Nr. 77/2013"} -->
@@ -259,7 +261,7 @@ Die in diesem Gesetz enthaltenen geschlechtsspezifischen Bezeichnungen gelten f�
 (4) Maßnahmen, die erforderlich sind, damit der Landes-Rechnungshof mit dem Inkrafttreten dieses Gesetzes die ihm zugewiesenen Aufgaben wahrnehmen kann, dürfen im Übrigen bereits ab dem der Verlautbarung dieses Gesetzes folgenden Tag gesetzt werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40016846","since":"2014-12-18","amended_by":"LGBl. Nr. 64/2014"} -->
+<!-- {"label":"§ 18","id":"LBG40022269","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **5. Abschnitt**
 **§ 18**
@@ -267,3 +269,4 @@ Die in diesem Gesetz enthaltenen geschlechtsspezifischen Bezeichnungen gelten f�
 (1) (Verfassungsbestimmung) § 9 Abs. 2 letzter Satz sowie § 9 Abs. 3 zweiter und dritter Satz in der Fassung des Gesetzes LGBl. Nr. 77/2013 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Das Inhaltsverzeichnis, § 1 Abs. 2, § 2 Abs. 2, § 5 Abs. 2, 3, 4 und 6, § 6 Abs. 1 und 3, § 7 Abs. 1 und 2, § 8 Abs. 1, 2, 4, 5, 6 und 7, § 9 Abs. 3 erster Satz, § 10 Abs. 1 und 2, § 13 Abs. 2, § 14 sowie die Gliederungsbezeichnung 5. Abschnitt in der Fassung des Gesetzes LGBl. Nr. 77/2013 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) § 2 Abs. 1 Z 8 bis 16, § 2 Abs. 2a, § 5 Abs. 1a, 1b, 2 und 4, § 7 Abs. 1 und 3 und § 8 Abs. 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 64/2014 treten mit 1. Jänner 2016 in Kraft.
+(4) § 7 Abs. 4 und § 8 Abs. 8 in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. § 7 Abs. 4 ist auf alle Prüfungen anzuwenden, deren Ergebnis bis zum 1. April 2020 noch nicht dem Landtag übermittelt wurde. § 7 Abs. 4 und § 8 Abs. 8 in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit Ablauf des 31. Dezember 2020 außer Kraft.

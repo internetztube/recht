@@ -76,7 +76,7 @@ Dienstrechtliche Angelegenheiten betreffend die Präsidentin oder den Präsident
 (9) Die Verfügung über die im Landesvoranschlag veranschlagten Einnahmen und Ausgaben für den Sachaufwand des Landesverwaltungsgerichtes steht der Präsidentin oder dem Präsidenten zu (Verfassungsbestimmung). Soweit die Präsidentin oder der Präsident aus Gründen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit nicht gemäß erster Satz vorgehen kann, hat die Landesregierung dem Landesverwaltungsgericht auch die erforderlichen Sachmittel gemäß dem Landesvoranschlag zur Verfügung zu stellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40021643","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
+<!-- {"label":"§ 7","id":"LBG40022270","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 7**
 **Vollversammlung**
@@ -91,6 +91,7 @@ Dienstrechtliche Angelegenheiten betreffend die Präsidentin oder den Präsident
 (3) Die Vollversammlung ist beschlussfähig, wenn alle Mitglieder des Landesverwaltungsgerichtes, soweit sie nicht von der Entscheidung ausgeschlossen sind, ordnungsgemäß eingeladen worden und wenigstens zwei Drittel der nicht von der Entscheidung ausgeschlossenen Mitglieder anwesend sind. Sie beschließt mit Stimmenmehrheit der abgegebenen Stimmen. Bei Stimmengleichheit gibt die Stimme der Präsidentin oder des Präsidenten den Ausschlag. Eine Stimmenthaltung ist unzulässig.
 (4) Die Vollversammlung ist von der Präsidentin bzw. dem Präsidenten nach Bedarf einzuberufen. Eine Einberufung hat auch binnen drei Wochen zu erfolgen, wenn dies von mindestens einem Viertel der Mitglieder unter gleichzeitiger Vorlage eines begründeten, beschlussfähigen Antrags schriftlich verlangt wird. Wenn nicht sämtliche Mitglieder darauf verzichten, sind sie spätestens eine Woche vor der Sitzung unter Bekanntgabe der Tagesordnung schriftlich zu der Vollversammlung einzuladen. Die Mitwirkung in der Vollversammlung ist für die jeweiligen Mitglieder eine Dienstpflicht.
 (5) Die Beratungen und Abstimmungen der Vollversammlung sind nicht öffentlich. Über die Sitzungen der Vollversammlung ist ein Protokoll zu führen. In diesem sind jedenfalls die begründeten Anträge und die gefassten Beschlüsse festzuhalten.
+(6) Eine Beratung und Beschlussfassung im Umlaufweg oder in einer Videokonferenz ist zulässig. Die Präsidentin oder der Präsident hat als Grundlage für die Beschlussfassung einen Beschlussentwurf an die Mitglieder der Vollversammlung zu übermitteln.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40021644","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
@@ -483,7 +484,7 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der in § 197 Abs. 3 LBDG 1997 zitierten Fassung anzuwenden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40021654","since":"2019-11-20","amended_by":"LGBl. Nr. 85/2019"} -->
+<!-- {"label":"§ 39","id":"LBG40022271","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 39**
 **Inkrafttreten, Außerkrafttreten**
@@ -503,3 +504,4 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (8) § 24 Abs. 4, 7, 8 und 9 in der Fassung des Gesetzes LGBl. Nr. 73/2018 treten mit 1. Jänner 2018 in Kraft.
 (9) § 24 Abs. 4, 7, 8 und 9 in der Fassung des Gesetzes LGBl. Nr. 39/2019 treten mit 1. Jänner 2019 in Kraft.
 (10) Die Änderungen im Inhaltsverzeichnis sowie in §§ 7 und 8, § 9 Abs. 1, § 16, § 17 Abs. 6, § 20, § 21 Abs. 2 und 3, § 22 Abs. 1, § 32 Abs. 2, § 33 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 85/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. § 24 Abs. 7 und 8 in der Fassung des Gesetzes LGBl. Nr. 85/2019 treten mit 1. Jänner 2020 in Kraft.
+(11) § 7 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.

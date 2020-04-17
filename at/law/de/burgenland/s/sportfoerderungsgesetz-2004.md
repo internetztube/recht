@@ -153,10 +153,11 @@ einen handelsüblichen Radhelm oder einen für die jeweilige Radsportart entwick
 Der zum Zeitpunkt des In-Kraft-Tretens dieses Gesetzes bestehende Landessportbeirat behält bis zur Einrichtung eines Landessportbeirates gemäß § 6 seine Funktion.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40017237","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
+<!-- {"label":"§ 13","id":"LBG40022367","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 13**
 **In-Kraft-Treten**
 (1) Dieses Gesetz tritt mit 1. Jänner 2004 in Kraft.
 (2) Mit In-Kraft-Treten dieses Gesetzes tritt das Bgld. Sportförderungsgesetz, LGBl. Nr. 33/1985, außer Kraft.
 (3) § 6 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 38/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(4) § 7 Abs. 4a und 4b in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit 16. März 2020 in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.

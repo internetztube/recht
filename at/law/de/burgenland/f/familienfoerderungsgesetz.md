@@ -288,8 +288,16 @@ zu beraten.
 (2) Das Sitzungsprotokoll ist von der oder dem Vorsitzenden und der Schriftführerin oder dem Schriftführer zu unterfertigen.
 (3) Jedem Mitglied und Ersatzmitglied des Familienbeirats ist eine Ausfertigung des Sitzungsprotokolls zu übermitteln.
 
+## § 19a
+<!-- {"label":"§ 19a","id":"LBG40022394","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+
+**§ 19a**
+**Video- oder Telefonkonferenzsitzungen, Umlaufbeschlüsse**
+(1) Sitzungen des Familienbeirats können auch in Form einer Video- oder Telefonkonferenz durchgeführt werden. Dabei gelten die Bestimmungen über die Präsenzsitzungen sinngemäß.
+(2) In dringenden Fällen kann die oder der Vorsitzende eine Beschlussfassung auf schriftlichem Weg veranlassen (Umlaufbeschluss). Zur Beschlussfassung bedarf es der nachweislichen Verständigung sämtlicher Mitglieder. Die Zustimmung hat durch Beisetzung der Unterschrift auf dem Geschäftsstück oder auf geeignete elektronische Weise zu erfolgen. Im Übrigen gelten für die Beschlussfassung im Umlaufweg die Bestimmungen über die Präsenzsitzungen sinngemäß. Die oder der Vorsitzende hat das Ergebnis der Beschlussfassung schriftlich festzuhalten und darüber in der nächsten Sitzung des Familienbeirats zu berichten.
+
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40019985","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+<!-- {"label":"§ 20","id":"LBG40022395","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **4. Abschnitt**
 **Schlußbestimmungen**
@@ -302,7 +310,8 @@ zu beraten.
 (5) Die Neufassung des § 2 Abs. 1 Z 5, der §§ 6, 7, 8d, 9 Abs. 5 bis 7 und des § 20 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 44/2009 tritt am 1. September 2009 in Kraft.
 (6) § 14 Abs. 1 Z 3 in der Fassung des Gesetzes LGBl. Nr. 38/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (7) §§ 6, 8d Abs. 1, 2, 4 und 5, § 9 Abs. 1, § 11 Abs. 1 und § 17 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 21/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
-(7) § 11 Abs. 3 und 4 in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
+(8) § 11 Abs. 3 und 4 in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
+(9) § 19a in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG40007768","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->

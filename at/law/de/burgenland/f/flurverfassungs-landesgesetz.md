@@ -95,7 +95,7 @@ Die gesonderte Erlassung eines Besitzstandsausweises und Bewertungsplanes (§§ 
 (2) Die Zusammenlegungsgemeinschaft hat die gemeinschaftlichen Interessen ihrer Mitglieder wahrzunehmen, die Agrarbehörde bei der Erstellung der Grundzüge für die Neuordnung des Zusammenlegungsgebietes und in wirtschaftlichen Fragen zu beraten sowie im Auftrag und unter Aufsicht der Agrarbehörde die Maßnahmen durchzuführen, die sich aus der Zusammenlegung ergeben. Sie hat insbesondere die hiefür erforderlichen Sach-, Arbeits- und Geldaufwendungen zu leisten und auf ihre Mitglieder im Verhältnis der Werte ihrer Grundabfindungen umzulegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40009632","since":"1979-09-08","amended_by":"LGBl. Nr. 55/1979"} -->
+<!-- {"label":"§ 8","id":"LBG40022304","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **Organe der Zusammenlegungsgemeinschaft; die Vollversammlung**
 **§ 8**
@@ -110,7 +110,7 @@ Ihr obliegt
 - b) die Beschlußfassung über die Satzungen;
 - c) die Beschlußfassung in den Angelegenheiten, die gemäß Abs. 3 an sie herangetragen werden.
 Sie ist zur Wahl des Ausschusses und der Rechnungsprüfer von der Agrarbehörde, ansonsten vom Obmann einzuberufen.
-(3) Der Obmann hat die Vollversammlung innerhalb von zwei Wochen einzuberufen, wenn dies mindestens ein Zehntel der Mitglieder der Zusammenlegungsgemeinschaft oder der Ausschuß oder die bei einer Beschlußfassung in der Minderheit gebliebenen Mitglieder des Ausschusses verlangen, sofern ihre Meinung von mindestens einem Drittel der Mitglieder vertreten wurde. Mit dem Verlangen auf Einberufung der Vollversammlung muß mindestens ein Tagesordnungspunkt bekanntgegeben werden.
+(3) Der Obmann hat die Vollversammlung innerhalb von zwei Wochen einzuberufen, wenn dies mindestens ein Zehntel der Mitglieder der Zusammenlegungsgemeinschaft oder der Ausschuß oder die bei einer Beschlußfassung in der Minderheit gebliebenen Mitglieder des Ausschusses verlangen, sofern ihre Meinung von mindestens einem Drittel der Mitglieder vertreten wurde, sofern nicht andere gesetzliche Bestimmungen die Einberufung untersagen. Mit dem Verlangen auf Einberufung der Vollversammlung muß mindestens ein Tagesordnungspunkt bekanntgegeben werden.
 (4) Die Einberufung der Vollversammlung durch den Obmann hat durch Anschlag an den Amtstafeln der Gemeinden und Ortsteile, in denen der Zusammenlegung unterzogene Grundstücke liegen, unter Bekanntgabe der Zeit, des Ortes und der Tagesordnung zu erfolgen. Die Einberufung ist nach Möglichkeit zusätzlich zu verlautbaren. Der Anschlag ist spätestens am achten Tag vor der Sitzung vorzunehmen. Die Agrarbehörde ist von der Einberufung zu verständigen; sie kann zur Vollversammlung einen Vertreter entsenden.
 (5) Den Vorsitz in der Vollversammlung, ausgenommen in Versammlungen gemäß § 8 a (4) c, führt der Obmann. Der Vorsitzende eröffnet und schließt die Sitzung, stellt ihre Beschlußfähigkeit fest, leitet die Verhandlungen und sorgt für die Aufrechterhaltung von Ruhe und Ordnung.
 (6) Die Vollversammlung ist beschlußfähig, wenn die Einberufung zur Sitzung ordnungsgemäß verlautbart wurde und der Vorsitzende sowie mindestens ein Zehntel der Mitglieder der Zusammenlegungsgemeinschaft anwesend sind. Nach Ablauf einer Stunde ab dem festgesetzten Beginn der Sitzung ist die Vollversammlung jedenfalls beschlußfähig.
@@ -667,7 +667,7 @@ Im Flurbereinigungsverfahren sind die Bestimmungen für die Zusammenlegung mit n
 (2) Soweit die Kosten, die der Agrargemeinschaft aus der Erfüllung ihrer Aufgaben erwachsen, nicht anderweitig gedeckt werden können, sind sie durch Beiträge der Mitglieder im Verhältnis der Anteilsrechte aufzubringen. Die Beiträge können in Geld-, Dienst- und Sachleistungen bestehen. Rückständige Beiträge sind auf Antrag der Agrargemeinschaft durch Bescheid der Agrarbehörde vorzuschreiben.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40009661","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
+<!-- {"label":"§ 49","id":"LBG40022305","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **Organe der Agrargemeinschaft; die Vollversammlung**
 **§ 49**
@@ -687,19 +687,19 @@ Im Flurbereinigungsverfahren sind die Bestimmungen für die Zusammenlegung mit n
 - i) die Festsetzung einer etwaigen Vergütung für die Leistungen der Ausschußmitglieder und des nicht aus dem Mitgliederstande entnommenen Schriftführers;
 - j) die Auflösung von Anteilen, die von der Agrargemeinschaft selbst erworben wurden.
 (3) Die Vollversammlung wird zu einer Sitzung durch den Obmann oder bei seiner Verhinderung durch den Stellvertreter einberufen.
-(4) Der Obmann hat die Vollversammlung innerhalb von 8 Tagen einzuberufen, wenn es wenigstens eine Anzahl von Mitgliedern, die mindestens ein Viertel der Anteile innehat, oder die Agrarbehörde unter Bekanntgabe wenigstens eines Tagesordnungspunktes verlangt. Die Sitzung ist spätestens innerhalb weiterer 8 Tage abzuhalten.
+(4) Der Obmann hat die Vollversammlung innerhalb von 8 Tagen einzuberufen, wenn es wenigstens eine Anzahl von Mitgliedern, die mindestens ein Viertel der Anteile innehat, oder die Agrarbehörde unter Bekanntgabe wenigstens eines Tagesordnungspunktes verlangt, sofern nicht andere gesetzliche Bestimmungen die Einberufung untersagen. Die Sitzung ist spätestens innerhalb weiterer 8 Tage abzuhalten.
 (5) Die Einberufung hat durch Anschlag an der Amtstafel der Gemeinde unter Bekanntgabe der Tagesordnung zu erfolgen und ist nach Möglichkeit ortsüblich zu verlautbaren. Der Anschlag ist spätestens am 8. Tag vor der Sitzung vorzunehmen.
 (6) Die Vollversammlung ist beschlußfähig, wenn die Einladung zur Sitzung ordnungsgemäß verlautbart worden und der Vorsitzende sowie eine Anzahl von stimmberechtigten Mitgliedern, welche mindestens die Hälfte der Anteile vertritt, anwesend ist. Ist zur festgesetzten Zeit die zur Beschlußfassung erforderliche Anzahl der Mitglieder nicht anwesend, ist die Vollversammlung nach Ablauf einer halben Stunde ohne Rücksicht auf die Zahl der anwesenden Mitglieder beschlußfähig. Sie beschließt mit einfacher, nach Anteilen berechneter Stimmenmehrheit. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 (7) Die Abänderung der Satzung, die Veräußerung und Belastung des gemeinschaftlichen Besitzes, die Überlassung von Teilen des Gemeinschaftsbesitzes von wirtschaftlich wesentlicher Bedeutung zur Nutzung durch Mitglieder der Agrargemeinschaft, die Verpachtung von Teilen des Gemeinschaftsbesitzes zu nichtlandwirtschaftlichen Zwecken, die Verpachtung von Teilen des Gemeinschaftsbesitzes für landwirtschaftliche Zwecke auf länger als 10 Jahre und die Verfügung über das Stammvermögen bedürfen einer nach Anteilen zu berechnenden Zweidrittelmehrheit.
 (8) Die Beschlüsse der Vollversammlung sind vom Obmann zwei Wochen hindurch zur allgemeinen Einsichtnahme aufzulegen. Den überstimmten Mitgliedern steht innerhalb dieser Frist das Recht zu, die Aufhebung nach § 53 Abs. 9 zu beantragen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG12001447","since":"1970-10-22"} -->
+<!-- {"label":"§ 50","id":"LBG40022306","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **Verwaltungsausschuß und Obmann**
 **§ 50**
 (1) Der Verwaltungsausschuß beschließt in allen jenen Angelegenheiten, die nicht der Vollversammlung vorbehalten sind und über die der Obmann nicht selbständig verfügen kann oder will.
-(2) Der Ausschuß besteht bei nicht mehr als 50 Mitgliedern der Agrargemeinschaft aus 5 Mitgliedern, bei 51 bis 100 Mitgliedern der Agrargemeinschaft aus 7 Mitgliedern, bei 101 bis 150 Mitgliedern der Agrargemeinschaft aus 9 Mitgliedern und bei mehr als 150 Mitgliedern der Agrargemeinschaft aus 11 Mitgliedern. Die Mitglieder des Ausschusses werden von der Vollversammlung aus ihrer Mitte für die Dauer von 5 Jahren gewählt. Als gewählt gelten der Reihe nach jene Mitglieder (Ersatzmänner), die die meisten Stimmen, die nach den von den Stimmberechtigten vertretenen Anteilsrechten zu werten sind, auf sich vereinen. Eine Wahl durch Zuruf (§ 51 Abs. 2) ist zulässig. Eine Neuwahl ist durchzuführen, wenn es mindestens die Hälfte der Ausschußmitglieder verlangt oder die Zahl der Ausschußmitglieder trotz Einberufung der Ersatzmänner unter die Hälfte absinkt.
+(2) Der Ausschuß besteht bei nicht mehr als 50 Mitgliedern der Agrargemeinschaft aus 5 Mitgliedern, bei 51 bis 100 Mitgliedern der Agrargemeinschaft aus 7 Mitgliedern, bei 101 bis 150 Mitgliedern der Agrargemeinschaft aus 9 Mitgliedern und bei mehr als 150 Mitgliedern der Agrargemeinschaft aus 11 Mitgliedern. Die Mitglieder des Ausschusses werden von der Vollversammlung aus ihrer Mitte für die Dauer von 5 Jahren gewählt. Als gewählt gelten der Reihe nach jene Mitglieder (Ersatzmänner), die die meisten Stimmen, die nach den von den Stimmberechtigten vertretenen Anteilsrechten zu werten sind, auf sich vereinen. Eine Wahl durch Zuruf (§ 51 Abs. 2) ist zulässig. Eine Neuwahl ist durchzuführen, wenn es mindestens die Hälfte der Ausschußmitglieder verlangt oder die Zahl der Ausschußmitglieder trotz Einberufung der Ersatzmänner unter die Hälfte absinkt. Die gewählten Mitglieder haben jedoch ihre Funktion bis zur durchgeführten Neuwahl wahrzunehmen.
 (3) Der Ausschuß ist beschlußfähig, wenn sämtliche Mitglieder vom Obmann oder vom Obmannstellvertreter (§ 51 Abs. 3 und 5) gegen Nachweis schriftlich unter Bekanntgabe der Tagesordnung mindestens drei Tage vor der Sitzung eingeladen wurden. Bei Verhinderung von Mitgliedern sind Ersatzmänner einzuberufen. Der Ausschuß beschließt mit einfacher Stimmenmehrheit; bei Stimmengleichheit entscheidet die Stimme des Obmannes.
 (4) Von der Wahl des Ausschusses kann abgesehen werden, wenn die Agrargemeinschaft weniger als 15 Mitglieder umfaßt; in diesem Fall nimmt der Obmann auch die Aufgabe des Ausschusses wahr.
 
@@ -782,11 +782,11 @@ Hauptwohnsitz entweder in der Sitzgemeinde oder in der Gemeinde, in der im Eigen
 (3) Anteilsrechte, die bisher nicht an eine Liegenschaft gebunden waren, sind anläßlich der Übertragung an das Eigentum des Übernehmers zu binden. Die Bindung ist grundbücherlich einzutragen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40003799","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
+<!-- {"label":"§ 57","id":"LBG40022307","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **Anzeigepflicht bei Übertragung eines Anteilsrechtes**
 **§ 57**
-(1) Eine beabsichtigte Übertragung auf Grund § 56 Abs. 2 lit. a und lit. b ist der Agrargemeinschaft schriftlich anzuzeigen. Erklärt die Agrargemeinschaft nicht innerhalb von 6 Wochen vom Tage der Anzeige der beabsichtigten Übertragung an gerechnet, das Anteilsrecht selbst erwerben zu wollen, kann die Übertragung durchgeführt werden. Die Anzeigepflicht besteht jedoch nicht, wenn die Übertragung an Personen erfolgen soll, die zur gesetzlichen Erbfolge nach dem Verfügenden berufen wären.
+(1) Eine beabsichtigte Übertragung auf Grund § 56 Abs. 2 lit. a und lit. b ist der Agrargemeinschaft schriftlich anzuzeigen. Erklärt die Agrargemeinschaft nicht innerhalb von 6 Wochen vom Tage der Anzeige der beabsichtigten Übertragung an gerechnet, das Anteilsrecht selbst erwerben zu wollen, kann die Übertragung durchgeführt werden. Die Anzeigepflicht besteht jedoch nicht, wenn die Übertragung an Personen erfolgen soll, die zur gesetzlichen Erbfolge nach dem Verfügenden berufen wären. Die Frist von sechs Wochen kann auf Antrag von der Agrarbehörde aus wichtigem Grund in angemessener Weise verlängert werden. Ein wichtiger Grund liegt insbesondere dann vor, wenn die Ausbreitung einer Epidemie oder vergleichbare Ereignisse die Wahrnehmung der Angelegenheiten der Agrargemeinschaft maßgeblich erschweren und diese Ereignisse von ihr weder vorsätzlich noch grob fahrlässig herbeigeführt worden sind.
 (2) Die Genehmigung zur Übertragung des Anteilsrechtes kann mit der Begründung des Erwerbs durch die Agrargemeinschaft nur dann versagt werden, wenn der von der Agrargemeinschaft angebotene Übernahmepreis mindestens so hoch wie das Gebot des Dritten ist.
 
 ## § 58
@@ -1294,10 +1294,11 @@ Alle Amtshandlungen und schriftlichen Ausfertigungen in Angelegenheiten dieses G
 (2) Die Agrarbehörde hat innerhalb von drei Monaten nach Inkrafttreten dieses Gesetzes für sämtliche Agrargemeinschaften Satzungen zu erlassen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"LBG40020348","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
+<!-- {"label":"§ 109","id":"LBG40022308","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 **§ 109**
 (1) § 14 Abs. 3, § 16b Abs. 8 bis 10, § 20 Abs. 5, § 26 Abs. 1, § 27b Abs. 1, § 88 Abs. 2 bis 4, §§ 88a, 95 Abs. 3, § 98 Abs. 1 und 2, §§ 99 und 100 Abs. 1, 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 30 Abs. 2.
 (2) § 88a in der Fassung des Gesetzes LGBl. Nr. 1/2014 tritt mit 1. Jänner 2014 in Kraft.
 (3) § 107a in der Fassung des Gesetzes LGBl. Nr. 63/2018 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(4) § 8 Abs. 3 in der Fassung der Z 1 des Gesetzes LGBl. Nr. 25/2020 , § 49 Abs. 4 in der Fassung der Z 3 des Gesetzes LGBl. Nr. 25/2020, § 50 Abs. 2 in der Fassung der Z 5 des Gesetzes LGBl. Nr. 25/2020 und § 57 Abs. 1 in der Fassung der Z 7 des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft. § 8 Abs. 3 in der Fassung der Z 2 des Gesetzes LGBl. Nr. 25/2020, § 49 Abs. 4 in der Fassung der Z 4 des Gesetzes LGBl. Nr. 25/2020, § 50 Abs. 2 in der Fassung der Z 6 des Gesetzes LGBl. Nr. 25/2020 und § 57 Abs. 1 in der Fassung der Z 8 des Gesetzes LGBl. Nr. 25/2020 treten mit 1. Jänner 2021 in Kraft.

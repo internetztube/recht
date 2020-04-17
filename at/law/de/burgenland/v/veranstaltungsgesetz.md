@@ -147,7 +147,7 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 - 9. Einzelaufstellung: Aufstellung und der Betrieb von bis zu drei Glücksspielautomaten in derselben Betriebsräumlichkeit.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"LBG40019355","since":"2017-06-20","amended_by":"LGBl. Nr. 38/2017"} -->
+<!-- {"label":"§ 8b","id":"LBG40022282","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 8b**
 **Ausspielbewilligung**
@@ -174,7 +174,7 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 (4) Bei der Anzahl der zulässigen Glücksspielautomaten gemäß Abs. 3 Z 4 darf ein höchstzulässiges Verhältnis von einem Glücksspielautomaten pro 1 200 Einwohnerinnen und Einwohner im gesamten Bundesland Burgenland nicht überschritten werden. Die Zahl der Einwohnerinnen und Einwohner des gesamten Bundeslandes Burgenland bestimmt sich nach dem für den jeweiligen Finanzausgleich von der Bundesanstalt Statistik Österreich zuletzt festgestellten und kundgemachten Ergebnis der Statistik des Bevölkerungsstandes oder der Volkszählung zum Stichtag 31. Oktober, wobei das zuletzt kundgemachte Ergebnis zum Zeitpunkt der Erteilung der Bewilligung maßgeblich ist.
 (5) Treten mehrere Bewilligungswerberinnen, welche die Voraussetzungen nach Abs. 2 erfüllen, gleichzeitig auf, so hat die Landesregierung derjenigen Bewilligungswerberin den Vorzug zu geben, welche die Voraussetzungen nach Abs. 2 Z 4, 5, 7, 8 und 9 am besten erfüllt. Hiefür ist von der Landesregierung eine Bewertungskommission einzurichten, wobei alle Mitglieder derselben von der Landesregierung durch kollegiale Beschlußfassung im Sinne des § 2 der Geschäftsordnung der Burgenländischen Landesregierung zu bestellen sind. Die Bewertungskommission besteht aus fünf Mitgliedern, wobei zwei Mitglieder der nach der Geschäftseinteilung des Amtes der Burgenländischen Landesregierung für Angelegenheiten des Veranstaltungswesens zuständigen Fachabteilung des Amtes, ein Mitglied der für Finanzen zuständigen Fachabteilung des Amtes und ein Mitglied der Landesamtsdirektion angehören müssen. Als weiteres Mitglied ist ein Experte aus dem Bereich des Vergaberechts zu bestellen.
 (5a) Die Bewertungskommission beschließt bei Anwesenheit aller Mitglieder mit einfacher Mehrheit ihre Geschäftsordnung. Änderungen der Geschäftsordnung bedürfen ebenso der Anwesenheit aller Mitglieder und der einfachen Mehrheit der Stimmen.
-(6) Die Bewilligungsinhaberin ist verpflichtet, die bewilligten Ausspielungen gemäß § 2 Abs. 3 GSpG ununterbrochen und unter vollständiger Aufstellung aller bewilligten Glücksspielautomaten durchzuführen. Bei Verzicht auf die erteilte Bewilligung oder Zurücklegung der Bewilligung nach Beginn der Betriebsaufnahme hat die Bewilligungsinhaberin die Ausspielung mit Glückspielautomaten während einer von der Landesregierung mit längstens einem Jahr festzusetzenden Frist weiter zu betreiben. Die Frist ist so zu bestimmen, dass mit ihrem Ablauf eine neue Bewilligungsinhaberin die Ausspielung mit Glückspielautomaten durchführen kann.
+(6) Die Bewilligungsinhaberin ist verpflichtet, die bewilligten Ausspielungen gemäß § 2 Abs. 3 GSpG ununterbrochen und unter vollständiger Aufstellung aller bewilligten Glücksspielautomaten durchzuführen. Bei Verzicht auf die erteilte Bewilligung oder Zurücklegung der Bewilligung nach Beginn der Betriebsaufnahme hat die Bewilligungsinhaberin die Ausspielung mit Glückspielautomaten während einer von der Landesregierung mit längstens einem Jahr festzusetzenden Frist weiter zu betreiben. Die Frist ist so zu bestimmen, dass mit ihrem Ablauf eine neue Bewilligungsinhaberin die Ausspielung mit Glückspielautomaten durchführen kann. Zur Verhütung und Bekämpfung der Verbreitung von COVID-19 kann diese Betriebspflicht aufgrund des geltenden behördlichen Betretungsverbots von Automatensalons oder gewerblich genehmigten Betriebsräumlichkeiten von Gastgewerbebetrieben, bis zur Aufhebung des behördlichen Betretungsverbots, entfallen.
 (7) Die Bewilligungsinhaberin hat bei ihren Werbeauftritten einen verantwortungsvollen Maßstab zu wahren. Die Einhaltung dieses verantwortungsvollen Maßstabes ist in Zusammenarbeit der Landesbehörden mit dem Bundesministerium für Finanzen ausschließlich im Aufsichtswege zu überwachen und nicht dem Klagswege nach §§ 1 ff UWG zugänglich. Abs. 1 Satz 1 stellt kein Schutzgesetz im Sinne des § 1311 ABGB dar.
 (8) Die Landesregierung hat die Bundesministerin oder den Bundesminister für Finanzen von jedem Verfahren über die Vergabe einer Ausspielbewilligung bei Abschluss des Verfahrens unverzüglich zu verständigen.
 
@@ -789,7 +789,7 @@ zu bestrafen.
 - 3. Veranstaltungen mit historischem oder traditionellem Charakter.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40021661","since":"2019-11-22","amended_by":"LGBl. Nr. 86/2019"} -->
+<!-- {"label":"§ 26","id":"LBG40022283","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **XI. Abschnitt**
 **§ 26**
@@ -818,6 +818,7 @@ zu bestrafen.
 (12) §§ 8m bis 8y, § 25 Abs. 1 Z 9 und 24, § 27 und § 29 in der Fassung des Gesetzes LGBl. Nr. 56/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (13) § 1 Abs. 1, § 1 Abs. 4 Z 15 und 16, § 3 Z 7, § 14 Abs. 2, § 23 Abs. 1 und § 25 Abs. 1 Z 1 in der Fassung des Gesetzes LGBl. Nr. 86/2019 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 8j Abs. 6 zweiter Satz außer Kraft.
 (14) Die im Zeitpunkt des Inkrafttretens dieses Gesetzes LGBl. Nr. 86/2019 bestehenden Lichtspielbetriebe können auf Grund der bis dahin erteilten Bewilligungen weitergeführt werden.
+(15) § 8b Abs. 6 in der Fassung der Z 1 des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft; § 8b Abs. 6 in der Fassung der Z 2 des Gesetzes LGBl. Nr. 25/2020 tritt mit 1. Jänner 2021 in Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40021197","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->

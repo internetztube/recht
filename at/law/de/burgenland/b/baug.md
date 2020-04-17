@@ -513,6 +513,14 @@ Eine Nichtigerklärung ist nur zulässig:
 - 1. im Falle des § 20 Abs. 1 des Burgenländischen Raumplanungsgesetzes, LGBl. Nr. 18/1969 in der jeweils geltenden Fassung, innerhalb von zwei Jahren nach Rechtskraft der Baubewilligung,
 - 2. in allen übrigen Fällen innerhalb von vier Wochen nach Baubeginn.
 
+## § 33a
+<!-- {"label":"§ 33a","id":"LBG40022275","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+
+**§ 33a**
+**Sonderregelungen zur Bekämpfung von COVID-19**
+(1) In anhängigen behördlichen Verfahren der Baubehörden wird der Fortlauf aller materiell-rechtlichen Fristen, deren fristauslösendes Ereignis in die Zeit nach Inkrafttreten dieser Novelle fällt, sowie Fristen, die bis zum Inkrafttreten dieser Novelle noch nicht abgelaufen sind, bis zum Ablauf des 31. Mai 2020 gehemmt.
+(2) Die Burgenländische Landesregierung wird ermächtigt, durch Verordnung bis längstens 31. Dezember 2020 den angesetzten Endtermin 31. Mai 2020 zu verlängern oder weitere allgemeine Ausnahmen von der Hemmung vorzusehen, soweit dies zur Verhütung und Bekämpfung der Verbreitung von COVID-19 erforderlich ist.
+
 ## § 34
 <!-- {"label":"§ 34","id":"LBG40020744","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
 
@@ -528,7 +536,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (6) Die Strafgelder fließen der Gemeinde zu, in der die Übertretung begangen wurde.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40020745","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
+<!-- {"label":"§ 35","id":"LBG40022273","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 35**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -545,6 +553,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (8) Die Bestimmungen der Burgenländischen Baugesetz-Novelle 2012, LGBl. Nr. 11/2013, treten am 1. Jänner 2013 in Kraft und sind auf Verfahren, die im Zeitpunkt ihres Inkrafttretens bereits anhängig sind, nicht anzuwenden. Verordnungen auf Grund dieses Gesetzes können ab dem der Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit dem Tag des Inkrafttreten dieses Gesetzes in Kraft gesetzt werden.
 (9) § 21 Abs. 3, § 30 Abs. 3, § 34 Abs. 1, 2, 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 17 Abs. 5 dritter Satz und § 30 Abs. 2.
 (10) Das Inhaltsverzeichnis, § 1 Abs. 2 Z 7 bis 22, § 2 Abs. 6 und 8 bis 13, § 3 Z 4, § 4 Abs. 4, § 5 Abs. 1 und 2, § 11 Abs. 5, §§ 13, 14 Abs. 3, §§ 15, 16 Abs. 1, 2 und 3, die Überschrift zu § 17, § 17 Abs. 1, 2, 2a, 4 und 5, §§ 18, 20, 21 Abs. 6, §§ 23a, 24 Abs. 2 und 4, § 24a Abs. 2, § 26 Abs. 2 und 3, die Überschrift zu § 27, § 27 Abs. 2 und 5, §§ 33, 34 Abs. 1 und Anlage 1 in der Fassung des Gesetzes LGBl. Nr. 29/2019 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 17 Abs. 6, § 27 Abs. 6.
+(11) Die Änderung im Inhaltsverzeichnis und § 33a in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## § 36
 <!-- {"label":"§ 36","id":"LBG40020746","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->

@@ -106,7 +106,7 @@ Der Inhaber einer Bewilligung zur Errichtung einer elektrischen Leitungsanlage h
 (4) Der Inhaber der Bewilligung zum Betrieb hat die dauernde Außerbetriebnahme einer bewilligten elektrischen Leitungsanlage der Behörde anzuzeigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12001603","since":"1971-03-16"} -->
+<!-- {"label":"§ 10","id":"LBG40022356","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 10**
 **Erlöschen der Bewilligung**
@@ -120,6 +120,8 @@ Der Inhaber einer Bewilligung zur Errichtung einer elektrischen Leitungsanlage h
 (3) Die Fristen nach Abs. 1 und Abs. 2 lit. a können von der Behörde verlängert werden, wenn die Planungs- oder Bauarbeiten dies erfordern und darum vor Fristablauf angesucht wird.
 (4) Den Fall des Erlöschens der Bewilligung zur Errichtung oder zum Betrieb hat die Behörde bescheidmäßig festzustellen.
 (5) Nach Erlöschen der Bewilligung zur Errichtung oder zum Betrieb hat der letzte Inhaber der Bewilligung die elektrische Leitungsanlage über nachweisliche Aufforderung des Grundstückseigentümers umgehend abzutragen und den früheren Zustand nach Möglichkeit wiederherzustellen, es sei denn, daß dies durch privatrechtliche Vereinbarungen über das Belassen der elektrischen Anlagen ausgeschlossen wurde. Hiebei ist mit tunlichster Schonung und Ermöglichung des bestimmungsgemäßen Gebrauches der betroffenen Grundstücke vorzugehen.
+(6) In anhängigen behördlichen Verfahren wird der Fortlauf aller materiell-rechtlichen Fristen, deren fristauslösendes Ereignis in die Zeit nach Inkrafttreten dieser Novelle fällt, sowie Fristen, die bis zum Inkrafttreten dieser Novelle noch nicht abgelaufen sind, bis zum Ablauf des 31. Mai 2020 gehemmt.
+(7) Die Burgenländische Landesregierung wird ermächtigt, durch Verordnung bis längstens 31. Dezember 2020 den angesetzten Endtermin 31. Mai 2020 zu verlängern oder weitere allgemeine Ausnahmen von der Hemmung vorzusehen, soweit dies zur Verhütung und Bekämpfung der Verbreitung von COVID-19 erforderlich ist.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG12001604","since":"1971-03-16"} -->
@@ -274,9 +276,10 @@ Unabhängig von Bestrafung und Schadenersatzpflicht ist derjenige, der die Besti
 Mit dem Inkrafttreten dieses Gesetzes verlieren - unbeschadet des § 25 - nachstehende Bestimmungen des vorläufigen Elektrizitätslandesgesetzes 1961, LGBl. Nr. 4/1962, soweit sie elektrische Leitungsanlagen betreffen, ihre Wirksamkeit: § 1 Abs. 1, § 3, § 9, § 10 Z 2, §§ 11 - 17 sowie §§ 19 - 20.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40020482","since":"2018-12-22","amended_by":"LGBl. Nr. 79/2018"} -->
+<!-- {"label":"§ 27","id":"LBG40022357","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
 
 **§ 27**
 **Inkrafttreten**
 (1) §§ 20, 22 und 23 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (2) § 7 Abs. 3 und 4 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) § 10 Abs. 6 und 7 in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
