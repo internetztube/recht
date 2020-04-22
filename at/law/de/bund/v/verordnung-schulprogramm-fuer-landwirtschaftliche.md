@@ -119,11 +119,12 @@ besuchen.
 (2) Bei Aussetzung oder Entzug der Zulassung ist für Lieferungen, die während der Aussetzung oder nach dem Entzug der Zulassung durchgeführt werden, keine Beihilfe zu gewähren.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40196525","since":"2017-09-04"} -->
+<!-- {"label":"§ 9","id":"NOR40222820","since":"2020-04-22","amended_by":"BGBl. II Nr. 165/2020"} -->
 
 **Zuteilung der Budgetmittel für die Abgabe von Erzeugnissen**
 § 9. (1) Der Antrag auf Genehmigung der maximalen Beihilfezahlung für die Abgabe von Erzeugnissen gemäß den §§ 4 und 5 für das laufende Schuljahr ist zwischen 15. September und 15. Oktober bei der AMA einzureichen.
 (2) Vorbehaltlich vorhandener, verfügbarer Budgetmittel kann in den Zeiträumen 1. Februar bis Ende Februar, 1. April bis 30. April und 1. Mai bis 31. Mai des jeweiligen Schuljahres eine weitere Antragstellung erfolgen.
+(2a) Vorbehaltlich vorhandener, verfügbarer Budgetmittel kann für das Schuljahr 2019/2020 ergänzend zu den in Abs. 2 genannten Zeiträumen im Zeitraum 1. Juni bis 30. Juni 2020 eine weitere Antragstellung erfolgen.
 (3) Anträge gemäß Abs. 1 und 2 haben zumindest folgende Angaben zu enthalten:
 - 1. Namen und Schulkennzahl der Einrichtung gemäß Art. 22 der Verordnung (EU) Nr. 1308/2013, die im laufenden Schuljahr beliefert wird,
 - 2. Anzahl der Begünstigten gemäß § 3 je Einrichtung gemäß Art. 22 der Verordnung (EU) Nr. 1308/2013,
@@ -188,10 +189,11 @@ _________________
 (3) Bei Veranstaltungen gemäß Abs. 2 sind zwingend Erzeugnisse gemäß Anlage 2 Z 1 lit. a oder Konsummilch ohne Zusätze oder laktosefreie Konsummilch ohne Zusätze anzubieten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40205506","since":"2018-07-25","amended_by":"BGBl. II Nr. 186/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40222821","since":"2020-04-22","amended_by":"BGBl. II Nr. 165/2020"} -->
 
 **Genehmigung für sonstige Maßnahmen gemäß § 11**
 § 13. (1) Für Maßnahmen gemäß § 11 Abs. 1 ist nach erfolgter Zulassung gemäß § 8 bis spätestens 30. April des jeweiligen Schuljahres ein Antrag auf Genehmigung einer Maßnahme gemäß § 11 zuzüglich einer detaillierten Projektbeschreibung einzureichen. Für Maßnahmen gemäß § 11 Abs. 1 Z 1, 2 und 3 lit. c sowie für die Durchführung einer Verkostung durch einen Diätologen bzw. eine Diätologin oder einen Ernährungswissenschaftler bzw. eine Ernährungwissenschaftlerin ist zusätzlich ein diesbezüglicher Kostenvoranschlag bei der AMA einzureichen. Zur Plausibilisierung des veranschlagten Preises ist für Maßnahmen gemäß § 11 Abs. 1 Z 2 und Z 3 lit. c und für die Kosten eines Diätologen bzw. einer Diätologin oder eines Ernährungswissenschaftlers bzw. einer Ernährungwissenschaftlerin gemäß § 12 Abs. 2 Z 1 lit. c bei Leistungserbringung durch Dritte auf Verlangen der AMA ein Vergleichsangebot vorzulegen.
+(1a) Abweichend von Abs. 1 ist für das Schuljahr 2019/2020 der Antrag auf Genehmigung einer Maßnahme gemäß § 11 bis spätestens 31. Mai 2020 einzureichen.
 (2) Die Genehmigung der beantragten Projekte gemäß § 11 Abs. 1 Z 2 und 3 hat in der Reihenfolge des Einlangens in der AMA bis zur Ausschöpfung des für jedes Schuljahr für diesbezügliche Maßnahmen zur Verfügung stehenden Finanzrahmens zu erfolgen.
 (3) Ein Projekt gemäß § 11 Abs. 1 ist dann förderfähig, wenn die Leistungen der geplanten Maßnahme dem in der Projektbeschreibung veranschlagten Preis entsprechen. Gleichartige Projekte gemäß § 11 Abs. 1 Z 2 und 3 lit. c können nicht gefördert werden. Es kann maximal ein Projekt gemäß § 11 Abs. 1 Z 1 pro Jahr genehmigt werden.
 (4) Mit der Umsetzung der Maßnahmen gemäß § 11 Abs. 1 darf erst nach Genehmigung durch die AMA begonnen werden. In begründeten Ausnahmefällen kann der Antragsteller bereits vor Genehmigung auf eigenes Risiko mit der Umsetzung beginnen.
