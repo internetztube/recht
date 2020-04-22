@@ -33,7 +33,7 @@ language_status: "official"
 - 3. Auftragsverarbeiter: ein Auftragsverarbeiter gemäß Art. 4 Nr. 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 127 vom 23.05.2018 S. 2, auf den die Bestimmungen bezüglich Dritten gemäß dem 4. Abschnitt des FM-GwG anwendbar sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40189875","since":"2017-01-03"} -->
+<!-- {"label":"§ 3","id":"NOR40222811","since":"2020-04-22","amended_by":"BGBl. II Nr. 169/2020"} -->
 
 **2. Teil**
 **Sicherungsmaßnahmen**
@@ -41,6 +41,7 @@ language_status: "official"
 § 3. (1) Der Verpflichtete darf für die Online-Identifikation nur Mitarbeiter einsetzen, die für die Durchführung der Online-Identifikation hinreichend geschult und zuverlässig sind. Diese Schulung hat zumindest den rechtlichen Rahmen, die technischen Voraussetzungen sowie die praktische Sicherstellung der Überprüfung zu umfassen.
 (2) Der Verpflichtete hat sicherzustellen, dass die im Rahmen der Online-Identifikation herangezogenen Anwendungen sowie die übertragenen Daten zu keinem Konflikt mit anderen Prozessen des Verpflichteten führen, eine Beeinflussung ausgeschlossen ist und die Anwendungen sowie die Daten vor einem unbefugten Zugriff geschützt sind.
 (3) Mitarbeiter des Verpflichteten dürfen die Online-Identifikation nur in einem abgetrennten, mit einer Zugangskontrolle ausgestatteten Raum durchführen.
+(4) Abweichend von Abs. 3 dürfen Mitarbeiter des Verpflichteten die Online-Identifikation an ihrem Wohnsitz in einem abgetrennten, geschlossenen Raum durchführen (Online-Identifikation im Home-Office). Es ist sicherzustellen, dass sich der Mitarbeiter während der gesamten Dauer der Online-Identifikation alleine und ungestört in diesem Raum aufhält. Wenn die Online-Identifikation durch einen Mitarbeiter im Home-Office stattfindet, ist der potentielle Kunde vorab über diesen Umstand zu informieren und auf den Umstand hinzuweisen, dass alternative Identifikationsmöglichkeiten bestehen. Die übrigen Bestimmungen dieser Verordnung bleiben hievon unberührt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40205750","since":"2018-08-01","amended_by":"BGBl. II Nr. 199/2018"} -->
@@ -97,3 +98,9 @@ Die Bildschirmkopien haben dabei jedenfalls von einer solchen Qualität zu sein,
 
 **Personenbezogene Bezeichnungen**
 § 8. Soweit sich die in dieser Verordnung verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40222813","since":"2020-04-22","amended_by":"BGBl. II Nr. 169/2020"} -->
+
+**In- und Außerkrafttreten**
+§ 9. § 3 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 169/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 30. September 2020 außer Kraft.
