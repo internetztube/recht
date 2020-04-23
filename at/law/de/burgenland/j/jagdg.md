@@ -764,7 +764,7 @@ mit sich zu führen und diese auf Verlangen dem Jagdschutzorgan oder den Organen
 (10) Die Landesregierung hat durch Verordnung die näheren Bestimmungen über Kosten und Gebühren, die einem Ansuchen um Zulassung zur Prüfung anzuschließenden Unterlagen, den Prüfungsstoff, den Vorgang bei der Abnahme der Prüfung und die zu verwendenden Drucksorten zu erlassen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"LBG40018952","since":"2017-05-01"} -->
+<!-- {"label":"§ 64","id":"LBG40022465","since":"2020-04-23","amended_by":"LGBl. Nr. 27/2020"} -->
 
 **§ 64**
 **Verweigerung der Jagdkarte**
@@ -773,7 +773,7 @@ mit sich zu führen und diese auf Verlangen dem Jagdschutzorgan oder den Organen
 - 2. denen der Besitz von Waffen nach den waffenrechtlichen Vorschriften verboten wurde;
 - 3. die das 16. Lebensjahr noch nicht vollendet haben;
 - 4. die nach Vollendung des 16. und vor Vollendung des 18. Lebensjahres die Zustimmung der gesetzlichen Vertretung nicht nachweisen;
-- 5. die durch ein körperliches Gebrechen unfähig sind, mit Jagdwaffen sachgemäß umzugehen;
+- 5. die durch eine körperliche Behinderung unfähig sind, mit Jagdwaffen sachgemäß umzugehen;
 - 6. die dem Missbrauch eines berauschenden Mittels oder Suchtmittels ergeben sind;
 - 7. die an einer psychischen Krankheit leiden oder geistig behindert sind;
 - 8. die wegen eines Verbrechens oder Vergehens gegen Leib und Leben, begangen durch unvorsichtigen Umgang mit Waffen, Munition und Sprengstoffen, gegen die Sittlichkeit oder wegen eines Verbrechens oder Vergehens mit Bereicherungsvorsatz gegen fremdes Vermögen im Zusammenhang mit der Jagdausübung rechtskräftig verurteilt worden sind, für längstens drei Jahre, gerechnet von dem Tag, an dem die Tilgungsfrist beginnt;
@@ -1020,7 +1020,7 @@ Die Ausnahmebewilligung ist unter der Voraussetzung zu erteilen, dass die Popula
 (6) Für die in Verkehr gesetzten Eier ist der von der Landesregierung im Verordnungsweg näher zu regelnde Nachweis der Herkunft und des Aufzuchtzweckes erforderlich. Der Nachweis der Herkunft und des Aufzuchtzweckes hat zu enthalten: Name und Wohnort der Eigentümerin oder des Eigentümers des Federwildes, Standort des Betriebes, in dem das Federwild gehalten wird, Art des Federwildes, Tag, an dem die Eier in Verkehr gesetzt wurden, Name und Wohnort der Empfängerin oder des Empfängers, Ort und Zweck der Aufzucht.
 
 ## § 82
-<!-- {"label":"§ 82","id":"LBG40018970","since":"2017-05-01"} -->
+<!-- {"label":"§ 82","id":"LBG40022466","since":"2020-04-23","amended_by":"LGBl. Nr. 27/2020"} -->
 
 **IX. Hauptstück**
 **Vorschriften für die Jagdbetriebsführung**
@@ -1047,8 +1047,8 @@ Die Ausnahmebewilligung ist unter der Voraussetzung zu erteilen, dass die Popula
 (11) Bei bezirksübergreifenden Jagdgebieten ist zur Abschussplanung jene Bezirksverwaltungsbehörde zuständig, auf die der größte Flächenanteil des betreffenden Jagdgebietes entfällt.
 (12) Die Landesregierung hat durch Verordnung nähere Vorschriften über den Abschussplan, insbesondere über dessen Erstellung, Vorlage, Genehmigung und Durchführung zu erlassen. Sie hat dabei darauf abzustellen, dass eine volkswirtschaftlich untragbare Vermehrung des Wildstandes, wie auch eine die Erhaltung des Wildstandes gefährdende Verminderung vermieden wird.
 (13) Die Bezirksverwaltungsbehörde kann mit Bescheid Auflagen und Bedingungen vorschreiben, die geeignet sind,
-- 1. eine vollständige und zeitgerechte Abschussplanerfüllung sicherzustellen,
-- 2. ein ausgeglichenes Geschlechterverhältnis zu gewährleisten,
+- 1. eine vollständige und zeitgerechte Abschussplanerfüllung sicherzustellen oder
+- 2. ein ausgeglichenes Geschlechterverhältnis zu gewährleisten oder
 - 3. eine ausgeglichene Altersstruktur bei Schalenwild, ausgenommen Schwarzwild, zu sichern.
 (14) Die Bezirksverwaltungsbehörde hat auf Antrag der oder des Jagdausübungsberechtigten, der Verpächterin oder des Verpächters oder von Amts wegen den von ihr verfügten oder genehmigten Abschuss abzuändern, wenn dies in Folge Gefährdung einer Wildart durch Naturkatastrophen oder Seuchen, auf Grund der Wildschadensituation oder aus wildbiologischen oder jagdwirtschaftlichen Gründen erforderlich erscheint.
 
@@ -1087,11 +1087,11 @@ beauftragen. Die Beauftragung hat auch die Verpflichtung zur Führung von Aufzei
 (3) Kümmerndes, offensichtlich krankes oder sichtbar verletztes Wild darf unbeschadet der Bestimmungen des Tierseuchengesetzes - TSG, RGBl. Nr. 177/1909, in der Fassung des Gesetzes BGBl. I Nr. 163/2015 über den genehmigten Abschussplan selbst während der Schonzeit erlegt werden, wenn dies zur Gesunderhaltung des Bestandes oder zur Behebung von Qualen des Wildes unerlässlich ist. Die Erlegung ist unverzüglich nach dem Abschuss unter Darlegung der hiefür maßgebenden Gründe der Hegeringleiterin oder dem Hegeringleiter bekannt zu geben und ihr oder ihm auf Verlangen vorzulegen. Für verletzte Stücke ist ein tierärztliches Gutachten über die Art und Ursache der Verletzung der Anzeige anzuschließen.
 
 ## § 85
-<!-- {"label":"§ 85","id":"LBG40020349","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
+<!-- {"label":"§ 85","id":"LBG40022467","since":"2020-04-23","amended_by":"LGBl. Nr. 27/2020"} -->
 
 **§ 85**
 **Abschussliste**
-(1) Die oder der Jagdausübungsberechtigte ist verpflichtet, das während des Jagdjahres in ihrem oder seinem Jagdgebiet erlegte, verendete oder gefallene Wild aller Art in einer für jedes Jagdgebiet gesondert geführten Abschussliste unverzüglich zu verzeichnen. Angeschossenes Wild, das in einem fremden Jagdgebiet zur Strecke gekommen ist, ist in der Abschussliste für jenes Jagdgebiet zu verzeichnen, dessen Jagdausübungsberechtigten das Wildstück, bei Trophäenträgern die Trophäe, zufällt. Bei jedem abschussplanpflichtigen Wildstück ist ferner der Tag der Erlegung, das Gewicht, - davon ausgenommen sind das Auer- und Trappwild - bei Trophäenträgern die Altersklasse, Name und Anschrift der Erlegerin oder des Erlegers sowie Art der Verwertung bzw. die Unverwertbarkeit des Wildstückes zu vermerken. Die Landesregierung hat durch Verordnung die Art und den näheren Inhalt der zu führenden Abschusslisten festzulegen.
+(1) Die oder der Jagdausübungsberechtigte ist verpflichtet, das während des Jagdjahres in ihrem oder seinem Jagdgebiet erlegte, verendete, verendet aufgefundene oder gefallene Wild aller Art in einer für jedes Jagdgebiet gesondert geführten Abschussliste unverzüglich zu verzeichnen. Angeschossenes Wild, das in einem fremden Jagdgebiet zur Strecke gekommen ist, ist in der Abschussliste für jenes Jagdgebiet zu verzeichnen, dessen Jagdausübungsberechtigten das Wildstück, bei Trophäenträgern die Trophäe, zufällt. Bei jedem abschussplanpflichtigen Wildstück ist ferner der Tag der Erlegung, das Gewicht, - davon ausgenommen sind das Auer- und Trappwild - bei Trophäenträgern die Altersklasse, Name und Anschrift der Erlegerin oder des Erlegers sowie Art der Verwertung bzw. die Unverwertbarkeit des Wildstückes zu vermerken. Die Landesregierung hat durch Verordnung die Art und den näheren Inhalt der zu führenden Abschusslisten festzulegen.
 (2) Zur Führung der Abschussliste ist ausschließlich die durch Verordnung festgelegte Form zu verwenden und vollständig auszufüllen.
 (3) Die Abschussliste ist während des Jagdjahres von der Jagdleiterin oder dem Jagdleiter in der von der Landesregierung bereit gestellten Form gemäß § 158 Abs. 4 zu führen. Die Eintragungen gemäß Abs. 1 sind unverzüglich vorzunehmen, können aber binnen 14 Tagen noch von der Jagdleiterin oder dem Jagdleiter verändert werden, nach Ablauf dieser 14 Tage nur mehr von der Bezirksverwaltungsbehörde auf Grund einer Mitteilung der Jagdleiterin oder des Jagdleiters. Danach können Änderungen nur mehr von Amts wegen durch die Bezirksverwaltungsbehörde erfolgen. Die Bezirksverwaltungsbehörde ist berechtigt, durch ihre Amtsorgane jederzeit in die Abschussliste Einsicht zu nehmen. Zur Einsichtnahme in die Abschussliste während des jeweilig laufenden Jagdjahres sind ferner die Bezirksjägermeisterin oder der Bezirksjägermeister, die Hegeringleiterin oder der Hegeringleiter und die Vertrauenspersonen in ihrem jeweiligen Zuständigkeitsbereich berechtigt.
 (4) Die Abschussliste ist mit Ablauf des Jagdjahres abzuschließen und bis spätestens 1. Februar jeden Jahres der Bezirksverwaltungsbehörde im Wege der Datenbank gemäß § 158 Abs. 4 zu übermitteln.
@@ -1194,16 +1194,16 @@ Wenn die oder der Jagdausübungsberechtigte und die von ihr oder ihm im Jagdbetr
 (6) Die Landesregierung hat mit Verordnung Bestimmungen über die Dauer, die Lehrinhalte und die Prüfung der vom Burgenländischen Landesjagdverband abzuhaltenden Kurse für Fallenstellerinnen und Fallensteller sowie über die Art und die Prüfung der Fallen und ihre Kennzeichnung mit Prüfnummern zu erlassen.
 
 ## § 94
-<!-- {"label":"§ 94","id":"LBG40018982","since":"2017-05-01"} -->
+<!-- {"label":"§ 94","id":"LBG40022468","since":"2020-04-23","amended_by":"LGBl. Nr. 27/2020"} -->
 
 **§ 94**
 **Vorkehrungen gegen Wildkrankheiten**
 (1) Wahrnehmungen über das Auftreten einer Wildkrankheit sind vom Jagdschutzorgan sowie von der oder dem Jagdausübungsberechtigten und von allen in ihrem oder seinem Jagdgebiet verwendeten oder zugelassenen Personen unbeschadet der Bestimmungen des Tierseuchengesetzes - TSG, RGBl. Nr. 177/1909, in der Fassung des Gesetzes BGBl. I Nr. 163/2015, unverzüglich der Bezirksverwaltungsbehörde anzuzeigen.
-(2) Die Landesregierung kann durch Verordnung Maßnahmen zur Vorbeugung und Bekämpfung von ansteckenden Tierkrankheiten festlegen.
-(3) Soweit dies zur Durchsetzung der Maßnahmen nach Abs. 2 erforderlich ist, hat die Behörde die Maßnahmen mit Bescheid vorzuschreiben. Abschussaufträge im Sinne des Abs. 2 kann sie auch ohne entsprechende Verordnungsregelung nach Abs. 2 mit Bescheid erteilen, wenn dies zur Vorbeugung und Bekämpfung von ansteckenden Tierkrankheiten bzw. zur Erhaltung eines gesunden Wildbestandes erforderlich ist. Vor Erteilung eines solchen Abschussauftrages ist jedenfalls eine veterinärmedizinische und eine wildbiologische Stellungnahme einzuholen. Der Abschussauftrag hat auf die notwendige Anzahl von Tieren zu lauten und eine angemessene Frist für den Abschuss zu enthalten.
+(2) Die Landesregierung kann, sofern es keine andere zufriedenstellende Lösung gibt, durch Verordnung Maßnahmen zur Vorbeugung oder Bekämpfung von ansteckenden Wildkrankheiten festlegen; insbesondere können Ausnahmen von den Bestimmungen der §§ 88, 89 Abs. 3, § 91 Abs. 1, § 95 Abs. 1 und § 100 Abs. 1 angeordnet werden.
+(3) Soweit dies zur Durchsetzung der Maßnahmen nach Abs. 2 erforderlich ist, hat die Behörde die Maßnahmen mit Bescheid vorzuschreiben. Abschussaufträge im Sinne des Abs. 2 kann sie auch ohne entsprechende Verordnungsregelung nach Abs. 2 mit Bescheid erteilen, wenn dies zur Vorbeugung und Bekämpfung von ansteckenden Wildkrankheiten bzw. zur Erhaltung eines gesunden Wildbestandes erforderlich ist. Vor Erteilung eines solchen Abschussauftrages ist jedenfalls eine veterinärmedizinische und eine wildbiologische Stellungnahme einzuholen. Der Abschussauftrag hat auf die notwendige Anzahl von Tieren zu lauten und eine angemessene Frist für den Abschuss zu enthalten.
 
 ## § 95
-<!-- {"label":"§ 95","id":"LBG40021679","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
+<!-- {"label":"§ 95","id":"LBG40022469","since":"2020-04-23","amended_by":"LGBl. Nr. 27/2020"} -->
 
 **§ 95**
 **Verbote sachlicher Art**
@@ -1229,11 +1229,11 @@ Wenn die oder der Jagdausübungsberechtigte und die von ihr oder ihm im Jagdbetr
 - 11. Hochstände und Ansitze in einer geringeren Entfernung als 100 m von der Jagdgebietsgrenze ohne Zustimmung der oder des benachbarten Jagdausübungsberechtigten zu errichten und zu unterhalten, sofern es sich nicht um eine Grenze zu einem anderen Bundesland handelt, in dem keine gleichlautende Bestimmung besteht und keine Gegenseitigkeit vereinbart ist. Mobile, temporäre Hochstände und Ansitze dürfen in der Vegetationszeit von 1. März bis 1. November bis längstens 14 Tage nach der Ernte der Hauptfrucht auch an der Reviergrenze errichtet werden, sofern die Errichtung bei Feldern erfolgt, an die unmittelbar, also innerhalb von zehn Metern, Wald eines anderen Jagdgebietes angrenzt, die Errichtung zur Abwehr von Wildschäden erforderlich ist und diese Hochstände und Ansitze in der Zeit von 2. November bis Ende Februar entfernt werden;
 - 12. Wild aus Kraftfahrzeugen oder Luftfahrzeugen zu beschießen;
 - 13. Federwild aus fahrenden Booten zu beschießen;
-- 14. eingefangenes oder aufgezogenes Federwild später als acht Wochen vor Beginn der gesetzlichen Schusszeit auszuwildern. Erfolgt das Auswildern im Rahmen offener Gehegehaltung gemäß § 3 Abs. 8 ist als Zeitpunkt für die fristgerechte Auswilderung das erstmalige Verbringen des eingefangenen oder aufgezogenen Federwildes in die offene Gehegehaltung maßgeblich. In dem Jahr, in dem das Auswildern erfolgt, dürfen weibliche Tiere nicht erlegt werden, ausgenommen die Auswilderung erfolgte im Rahmen offener Gehegehaltung;
+- 14. eingefangenes oder aufgezogenes Wild zu jagdlichen Zwecken auszuwildern. § 10 Abs. 6 bleibt von diesem Verbot unberührt;
 - 15. bei Treib-, Drück-, Streif- und Lappjagden auf Niederwild, Schalenwild, ausgenommen Schwarzwild, zu beschießen;
 - 16. den Abschuss von Niederwild und die Überlassung von Ansitzen und Ständen gegen Entgelt zu vergeben, ausgenommen bei Treib-, Drück- und Riegeljagden - bei diesen darf auch Niederwild bejagt werden - sowie bei Schalenwild in umfriedeten Eigenjagdgebieten.
 (2) Die Landesregierung kann im Verordnungswege die für die Bejagung erforderlichen Mindestwerte der Auftreffenergie der Jagdmunition bestimmen und die Verwendung von Narkosewaffen oder Narkosemitteln in Wildgehegen oder sonst im Interesse der Jagdwirtschaft oder für Zwecke der Wissenschaft zulassen.
-(3) Die Landesregierung kann auf Antrag mit Bescheid und allenfalls unter Setzung von Auflagen im Einzelfall Ausnahmen von den Verboten gemäß Abs. 1 genehmigen, wenn diese Ausnahmen der Wildschadensverhütung, zu Forschungszwecken oder der Tierseuchenprävention oder -bekämpfung dienen, oder sofern eine Ausnahmebewilligung gemäß § 17 Abs. 3 Waffengesetz - WaffG, BGBl. I Nr. 12/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2018, erteilt wurde. Die oder der Jagdausübungsberechtigte und der Jagdausschuss des Jagdgebietes, für das die Ausnahme erwirkt werden soll, sind vor Genehmigung zu hören.
+(3) Die Landesregierung kann auf Antrag mit Bescheid und allenfalls unter Setzung von Auflagen im Einzelfall Ausnahmen von den Verboten gemäß Abs. 1 genehmigen, wenn diese Ausnahmen der Wildschadensverhütung, Forschungszwecken, der Bestandsstützung, der Tierseuchenprävention oder -bekämpfung oder der Wiedereinbürgerung dienen, oder sofern eine Ausnahmebewilligung gemäß § 17 Abs. 3 Waffengesetz - WaffG, BGBl. I Nr. 12/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2018, erteilt wurde. Die oder der Jagdausübungsberechtigte und der Jagdausschuss des Jagdgebietes, für das die Ausnahme erwirkt werden soll, sind vor Genehmigung zu hören. Erfolgt eine Beantragung zur Erlangung einer Ausnahme von Abs. 1 Z 14, sind von der Landesregierung ein jagdfachliches und ein naturschutzfachliches Gutachten einzuholen. In der Bewilligung ist die Anzahl der auszuwildernden Wildart, die Form der Auswilderung und der früheste Zeitpunkt der Erlegung der auszuwildernden Wildart festzulegen. Der Zeitpunkt und der Ort der Auswilderung sind der Behörde vor der Durchführung anzuzeigen.
 
 ## § 96
 <!-- {"label":"§ 96","id":"LBG40018984","since":"2017-05-01"} -->
@@ -1320,14 +1320,13 @@ Für jeden Hegering sind nach Maßgabe der Bestimmungen des § 129 eine Hegering
 (9) Die Bezirksverwaltungsbehörde hat über Antrag der oder des Jagdausübungsberechtigten nach Anhören des Bezirksjagdbeirates die Grundbesitzerin oder den Grundbesitzer zu verhalten, die Anbringung der in Abs. 8 bezeichneten Vorkehrungen zu dulden. Die Bearbeitung der Kulturen darf dadurch nicht beeinträchtigt werden.
 
 ## § 103
-<!-- {"label":"§ 103","id":"LBG40018991","since":"2017-05-01"} -->
+<!-- {"label":"§ 103","id":"LBG40022470","since":"2020-04-23","amended_by":"LGBl. Nr. 27/2020"} -->
 
 **§ 103**
 **Jagdliche Beschränkung**
 (1) Vom Beginn des Frühjahres bis nach beendeter Ernte dürfen, vorbehaltlich einer besonderen Erlaubnis der Grundbesitzerin oder des Grundbesitzers, auf bebauten Feldern Treib- oder Drückjagden nicht durchgeführt werden.
 (2) Ausgenommen von diesem Verbot sind Felder, welche mit Kartoffeln oder mit Reihensaaten von Mais, Rüben, Kraut oder mit anderen in weiten Abständen gedrillten Feldfrüchten bestellt sind.
 (3) Auf Grundstücken, welche mit Weidevieh betrieben sind, darf während der Zeit der Weideausübung mit Hunden nur insoweit gejagt werden, als das Weidevieh hiedurch nicht gefährdet wird.
-(4) Das Auswildern zu jagdlichen Zwecken darf nur gemäß § 95 Abs. 1 Z 14 erfolgen.
 
 ## § 104
 <!-- {"label":"§ 104","id":"LBG40018992","since":"2017-05-01"} -->
@@ -2117,7 +2116,7 @@ zu verwenden.
 (4) Die bis zum Ende der Jagdperiode nicht verbrauchten Mittel sind dem Land abzuführen.
 
 ## § 170
-<!-- {"label":"§ 170","id":"LBG40022314","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 170","id":"LBG40022471","since":"2020-04-23","amended_by":"LGBl. Nr. 27/2020"} -->
 
 **XVI. Hauptstück**
 **Schlussbestimmungen**
@@ -2134,15 +2133,16 @@ zu verwenden.
 (9) Das Inhaltsverzeichnis und § 162 Abs. 2 Z 18 in der Fassung des Gesetzes LGBl. Nr. 74/2019 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten §§ 157 und 162 Abs. 2 Z 19 außer Kraft.
 (10) § 78 Abs. 8 bis 10, § 95 Abs. 1 und 3, § 123 Abs. 4 und § 171 Abs. 10 in der Fassung des Gesetzes LGBl. Nr. 89/2019 treten mit dem der Kundmachung folgenden Monatsersten in Kraft. Gleichzeitig treten die §§ 1 bis 10, 13 Abs. 2, §§ 14 bis 29, 31 bis 54, 56 bis 75, 77 bis 110, 122 bis 178 und 180 bis 193 des Bgld. Jagdgesetzes 2004, LGBl. Nr. 11/2005, in der Fassung des Gesetzes LGBl. Nr. 17/2016, außer Kraft.
 (11) § 50 Abs. 5a in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(12) Die Änderung im Inhaltsverzeichnis und § 64 Abs. 1, § 82 Abs. 13, § 85 Abs. 1, § 94 Abs. 2 und 3, § 95 Abs. 1 und 3 sowie § 171 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 27/2020 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 103 Abs. 4 außer Kraft.
 
 ## § 171
-<!-- {"label":"§ 171","id":"LBG40021682","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
+<!-- {"label":"§ 171","id":"LBG40022472","since":"2020-04-23","amended_by":"LGBl. Nr. 27/2020"} -->
 
 **§ 171**
 **Funktionsperioden, Bescheide, Verfahren**
 (1) Die mit Inkrafttreten des Gesetzes laufenden Funktionsperioden der Jagdausschüsse und der Organe des Burgenländischen Landesjagdverbandes werden durch dieses Gesetz nicht berührt.
 (2) Bescheide nach dem Bgld. Jagdgesetz 2004, LGBl. Nr. 11/2005, in der Fassung des Gesetzes LGBl. Nr. 17/2016, nach dem Bgld. Jagdgesetz 1988, LGBl. Nr. 8/1989, in der Fassung des Gesetzes LGBl. Nr. 94/2002, und Prüfungen nach dem Bgld. Jagdgesetz 2004, LGBl. Nr. 11/2005, in der Fassung des Gesetzes LGBl. Nr. 17/2016, nach dem Bgld. Jagdgesetz 1988, LGBl. Nr. 8/1989, in der Fassung des Gesetzes LGBl. Nr. 94/2002, nach dem Jagdgesetz, LGBl. Nr. 30/1970, in der Fassung des Gesetzes LGBl. Nr. 27/1988 oder nach dem Jagdgesetz, LGBl. Nr. 2/1951, werden durch dieses Gesetz nicht berührt.
-(3) Die zum Zeitpunkt des Inkrafttretens dieses Gesetzes bei den Bezirksschiedskommissionen anhängigen Verfahren sind nach den Bestimmungen des Bgld. Jagdgesetzes 2004, LGBl. Nr. 11/2005, fortzuführen.
+(3) Die zum Zeitpunkt des Inkrafttretens dieses Gesetzes bei den Bezirksschiedskommissionen anhängigen Verfahren sind nach den Bestimmungen des Bgld. Jagdgesetzes 2004, LGBl. Nr. 11/2005, fortzuführen. Auch ist das Bgld. Jagdgesetz 2004, LGBl. Nr. 11/2005, auf jene Fälle anzuwenden, in denen der Wildschaden vor Kundmachung des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, entstanden ist und bereits der oder dem Jagdausübungsberechtigten gemeldet wurde.
 (4) Dieses Gesetz ist auf die im Zeitpunkt seines Inkrafttretens anhängige Verfahren, ausgenommen Verfahren gemäß Abs. 3 und 6, anzuwenden.
 (5) Vor dem Inkrafttreten dieses Gesetzes auf Grund des Bgld. Jagdgesetzes 2004, LGBl. Nr. 11/2005, ausgegebene und noch nicht gebrauchte Jagdgastkarten können bis 31. Jänner 2018 weiter verwendet werden.
 (6) Ab Inkrafttreten dieses Gesetzes bei einem Landesverwaltungsgericht anhängigen Entschädigungsverfahren sind nach den Vorschriften des Bgld. Jagdgesetzes 2004, LGBl. Nr. 11/2005, fortzuführen.
