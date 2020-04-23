@@ -303,6 +303,21 @@ Auf Feuerungsanlagen sind die Bestimmungen des Kapitel III und des Anhangs V der
 (3a) Werden von der Inhaberin oder vom Inhaber der Anlage bei der Auflassung oder endgültigen Schließung der Anlage oder eines Anlagenteiles die gemäß Abs. 2 Z 2 erforderliche Bewertung und allenfalls die Darstellung notwendiger Maßnahmen nicht vorgelegt oder die Maßnahmen nicht durchgeführt, so hat die zuständige Behörde bei einer durch die Tätigkeiten verursachten erheblichen Gefährdung der menschlichen Gesundheit oder der Umwelt die erforderlichen Maßnahmen zur Beseitigung, Verhütung, Eindämmung oder Verringerung relevanter gefährlicher Stoffe mit Bescheid aufzutragen, damit das Gelände unter Berücksichtigung seiner derzeitigen oder genehmigten künftigen Nutzung keine solche Gefährdung mehr darstellt. Der Bescheid ist sofort vollstreckbar.
 (4) Durch einen Wechsel in der Person der auflassenden Anlageninhaberin oder des auflassenden Anlageninhabers wird die Wirksamkeit des bescheidmäßigen Auftrags gemäß Abs. 3 oder 3a nicht berührt.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"LBG40022477","since":"2020-04-23","amended_by":"LGBl. Nr. 28/2020"} -->
+
+**2a. Abschnitt Energieeffizienz**
+**§ 12a**
+**Industrieanlagen, Fernwärme- und Fernkältenetze; Kosten-Nutzen-Analyse**
+(1) Die Errichtung und der Betrieb neuer sowie die erhebliche Modernisierung bestehender Anlagen im Sinn des Art. 14 Abs. 5 lit. c und d der Richtlinie 2012/27/EU bedarf hinsichtlich des Zieles einer effizienten Verwendung von Energie einer Bewilligung der Bezirksverwaltungsbehörde. Zu diesem Zweck ist eine Kosten-Nutzen-Analyse nach Maßgabe des Anhangs IX Teil 2 der Richtlinie 2012/27/EU durchzuführen. Dabei sind zu bewerten:
+- a) im Fall der Errichtung und des Betriebes einer neuen sowie der erheblichen Modernisierung einer bestehenden Industrieanlage mit einer thermischen Gesamtnennleistung von mehr als 20 MW, bei der Abwärme mit einem nutzbaren Temperaturniveau entsteht, die Kosten und der Nutzen der Verwendung der Abwärme zur Deckung eines wirtschaftlich vertretbaren Bedarfs, auch durch Kraft-Wärme-Kopplung, und der Anbindung dieser Anlage an ein Fernwärme- und Fernkältenetz;
+- b) im Fall der Errichtung eines neuen Fernwärme- oder Fernkältenetzes oder der Errichtung einer neuen Energieerzeugungsanlage mit einer thermischen Gesamtnennleistung von mehr als 20 MW in einem bestehenden Fernwärme- oder Fernkältenetz oder der erheblichen Modernisierung einer bestehenden derartigen Anlage die Kosten und der Nutzen der Verwendung der Abwärme von nahe gelegenen Industrieanlagen.
+Die Landesregierung kann durch Verordnung geeignete Schwellenwerte für die verfügbare Nutzabwärme, für die Wärmenachfrage oder für die Entfernungen zwischen den Industrieanlagen und den Fernwärmenetzen festlegen, um einzelne Anlagen von der Anwendung des Absatzes 5 Buchstaben c und d der Richtlinie 2012/27/EU freizustellen. Die Europäische Kommission ist diesfalls über die gewährte Freistellung zu unterrichten. Die Landesregierung kann überdies mit Verordnung Grundsätze erlassen, um die Methodik der Kosten-Nutzen-Analyse nach Maßgabe des Anhangs IX Teil 2 der Richtlinie 2012/27/EU näher zu regeln.
+(2) Eine erhebliche Modernisierung im Sinn des Abs. 1 ist eine Modernisierung, deren Kosten mehr als 50 v.H. der Investitionskosten für eine neue vergleichbare Anlage betragen.
+(3) Vom Erfordernis der Berücksichtigung der Ergebnisse der Kosten-Nutzen-Analyse kann abgesehen werden, wenn zwingende Gründe vorliegen, dass aufgrund von Rechtsvorschriften, von Eigentumsverhältnissen oder der Finanzlage des Betreibers die Errichtung und der Betrieb einer hocheffizienten KWK-Anlage nicht möglich ist. Die Europäische Kommission ist diesfalls über die Entscheidung innerhalb von drei Monaten nach Erteilung der Bewilligung unter Angabe der Gründe zu unterrichten.
+(4) Um die Bewilligung nach Abs. 1 ist bei der Bezirksverwaltungsbehörde schriftlich anzusuchen. Dem Ansuchen ist neben einer technischen Beschreibung des Vorhabens und den sonst zur Beurteilung seiner Energieeffizienz erforderlichen Pläne, Beschreibungen und Unterlagen die Kosten-Nutzen-Analyse im Sinn des Abs. 1 anzuschließen.
+(5) Die Bezirksverwaltungsbehörde hat das Verfahren mit den nach den einschlägigen gesetzlichen Vorschriften für die Genehmigung des Vorhabens zuständigen Behörden unbeschadet des § 39 Abs. 2b AVG zu koordinieren. Die Bewilligung ist erforderlichenfalls unter Vorschreibung von Auflagen und Bedingungen zu erteilen, wenn eine Kosten-Nutzen-Analyse nach Abs. 1 durchgeführt wurde und ihr beim Vorhaben entsprechend Rechnung getragen wird.
+
 ## § 13
 <!-- {"label":"§ 13","id":"LBG40017904","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
 
@@ -584,7 +599,7 @@ Die Umweltinformationen nach diesem Landesgesetz sind soweit im eigenen Wirkungs
 (3) Die Inhaberin oder der Inhaber einer Anlage im Sinne des § 3 Abs. 2 Z 3 oder eines Betriebs im Sinne des § 3 Abs. 3 Z 1 hat der Behörde unverzüglich alle Störungen und Unfälle mit erheblichen Umweltauswirkungen zu melden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40017910","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
+<!-- {"label":"§ 29","id":"LBG40022474","since":"2020-04-23","amended_by":"LGBl. Nr. 28/2020"} -->
 
 **§ 29**
 **Strafbestimmungen**
@@ -594,6 +609,7 @@ Die Umweltinformationen nach diesem Landesgesetz sind soweit im eigenen Wirkungs
 - 3. Vorhaben abweichend von Bewilligungen gemäß § 7 Abs. 1 oder behördlichen Kenntnisnahmen gemäß § 7 Abs. 4, die auf Grund dieses Gesetzes erteilt worden sind, ausführt;
 - 4. die in Entscheidungen, die auf Grund des 2. Abschnitts dieses Gesetzes ergangen sind, enthaltenen Aufträge nicht befolgt;
 - 5. entgegen § 12 Abs. 2 der Behörde die Auflassung einer Anlage nicht entsprechend anzeigt;
+- 5a. entgegen § 12a ohne die dafür erforderliche Bewilligung eine neue Anlage errichtet oder betreibt sowie eine bestehende Anlage erheblich modernisiert oder betreibt;
 - 6. gegen die Pflichten aus § 9 Abs. 1, 5 und 7 und § 28 Abs. 1 und 3 verstößt;
 - 7. entgegen § 13 Abs. 1 nicht alle nach dem Stand der Technik notwendigen Maßnahmen ergreift, um schwere Unfälle zu verhüten und deren Folgen für Mensch und Umwelt zu begrenzen;
 - 8. entgegen § 13 Abs. 2 der Behörde nicht fristgerecht Mitteilung macht;
@@ -634,7 +650,7 @@ Die Umweltinformationen nach diesem Landesgesetz sind soweit im eigenen Wirkungs
 (6) Bis zum Inkrafttreten einer Verordnung auf Grund des § 14 Abs. 9 Z 2 hat der Sicherheitsbericht (§ 14 Abs. 3) aus einem Sicherheitskonzept im Sinne des § 14 Abs. 2 sowie einer Beschreibung der wichtigsten Tätigkeiten und Produktionen, der sicherheitsrelevanten Betriebsteile, der Ursachen möglicher schwerer Unfälle sowie der Voraussetzungen, unter denen ein schwerer Unfall eintreten kann, sowie der zur Verhütung eines schweren Unfalls vorgesehenen Maßnahmen zu bestehen. Diese Unterlagen hat die Inhaberin oder der Inhaber eines vom ersten Satz erfassten Betriebs gemäß § 2 Abs. 2 Z 2 innerhalb eines Jahres nach Inkrafttreten der Verordnung auf Grund des § 14 Abs. 9 Z 2 um jene Angaben zu ergänzen, die nach dieser Verordnung für den Sicherheitsbericht notwendig sind, aber von der Darstellung im Sinne des ersten Satzes nicht erfasst sind.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40017911","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
+<!-- {"label":"§ 32","id":"LBG40022475","since":"2020-04-23","amended_by":"LGBl. Nr. 28/2020"} -->
 
 **§ 32**
 **Umsetzungshinweise**
@@ -646,11 +662,11 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 - 5. Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18. 07. 2002 S. 12;
 - 6. Richtlinie 2001/42/EG über die Prüfung der Umweltauswirkungen bestimmter Pläne und Programme, ABl. Nr. L 197 vom 21. 07. 2001 S. 30;
 - 7. Richtlinie 2003/105/EG zur Änderung der Richtlinie 96/82/EG des Rates zur Beherrschung der Gefahren bei schweren Unfällen mit gefährlichen Stoffen, ABl. Nr. L 345 vom 31. 12. 2003 S. 97;
-- 8. Richtlinie 2003/4/EG über den Zugang der Öffentlichkeit zu Umweltinformationen und zur Aufhebung der Richtlinie 90/313/EWG des Rates, ABl. Nr. L 041 vom 14. 02. 2003
-S. 26.
+- 8. Richtlinie 2003/4/EG über den Zugang der Öffentlichkeit zu Umweltinformationen und zur Aufhebung der Richtlinie 90/313/EWG des Rates, ABl. Nr. L 041 vom 14. 02. 2003 S. 26;
+- 9. Richtlinie 2012/27/EU zur Energieeffizienz, zur Änderung der Richtlinien 2009/125/EG und 2010/30/EU und zur Aufhebung der Richtlinien 2004/8/EG und 2006/32/EG, ABl. Nr. L 315 vom 14.11.2012 S. 1.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40020055","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+<!-- {"label":"§ 33","id":"LBG40022476","since":"2020-04-23","amended_by":"LGBl. Nr. 28/2020"} -->
 
 **§ 33**
 **Inkrafttreten, Außerkrafttreten**
@@ -662,6 +678,7 @@ S. 26.
 (4) Das Inhaltsverzeichnis, §§ 2, 2a, 3 Abs. 1 und 2, § 4 Abs. 2, § 7 Abs. 1, 2 und 3, § 8 Abs. 2a, 2b und 4, §§ 8a, 9 Abs. 10, §§ 9a, 9b, 12 Abs. 2 bis 4, § 27 Abs. 1, § 29 Abs. 1, § 30 Abs. 1 und 4 bis 6, §§ 31, 32, die Überschrift zu § 33, § 33 Abs. 2 sowie die Anhänge 1, 2 und 3 in der Fassung des Gesetzes LGBl. Nr. 41/2014 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 2 Abs. 5 und § 3 Abs. 2 Z 4.
 (5) Der Kurztitel, das Inhaltsverzeichnis, § 3 Abs. 3, die Überschrift zum 3. Abschnitt, § 13 Abs. 2, 3 und 5, § 14 Abs. 1 und 1a, 2, 6, 6a, 7 und 8, §§ 14a, 15 Abs. 1 und 2, § 19 Abs. 1, § 20 Abs. 2 Z 1 und 3, § 22 Abs. 1, § 29 Abs. 1, § 32 Z 2 sowie Anhang 2 in der Fassung des Gesetzes LGBl. Nr. 25/2016 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 15 Abs. 3 und § 19 Abs. 7.
 (6) § 20 Abs. 2 Z 3 in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
+Das Inhaltsverzeichnis, die Überschrift zu 2a. Abschnitt Energieeffizienz sowie § 12a, § 29 Abs.1 Z 5a sowie § 32 Z 9 in der Fassung des Gesetzes LGBl. Nr. 28/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40016357","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->
