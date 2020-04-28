@@ -325,7 +325,7 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 - 7. soweit auf Bestimmungen der Verordnung (EU) 2016/1011, in der Verordnung BMR genannt, verwiesen wird, so ist die Verordnung (EU) 2016/1011 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EG sowie der Verordnung (EU) Nr. 596/2014, ABl. Nr. L 171 vom 29.06.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 306 vom 15.11.2016 S. 43, anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40217125","since":"2019-08-17","amended_by":"BGBl. II Nr. 241/2019"} -->
+<!-- {"label":"§ 23","id":"NOR40222936","since":"2020-04-28","amended_by":"BGBl. II Nr. 181/2020"} -->
 
 **Inkrafttreten, Außerkrafttreten und Übergangsbestimmungen**
 § 23. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
@@ -336,3 +336,8 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 (6) (zu § 3 Abs. 1 Z 1 lit. c): Bis zur Einrichtung einer einheitlichen Sicherungseinrichtung ist § 3 Abs. 1 Z 1 lit. c mit der Maßgabe anzuwenden, dass die bei den Fachverbänden gemäß § 59 Z 3 ESAEG eingerichteten Sicherungseinrichtungen kostenpflichtig sind. Die Vorschreibungen der Ist-Kosten für das Geschäftsjahr 2017 sowie der Vorauszahlungen für das Geschäftsjahr 2019 haben bis zum 31. März 2019 zu erfolgen.
 (7) § 3 Abs. 1 Z 1 lit. a sublit. cc und Abs. 1 Z 3 lit. c, § 6 Abs. 1 Z 1 lit. b, § 7 Abs. 4 Z 2 und 3, § 17 Abs. 4 und § 22 in der Fassung der Verordnung BGBl. II Nr. 218/2018 treten mit 1. September 2018 in Kraft.
 (8) § 3 Abs. 1 Z 3 lit. a, § 6 Abs. 1 Z 1 lit. c, § 17 Abs. 1 und § 22 in der Fassung der Verordnung BGBl. II Nr. 241/2019 treten mit 1. September 2019 in Kraft.
+(9) Zur Begleitung der FMA-Fristenverlängerungsverordnung 2020 – FMA-FriVerV 2020, BGBl. II Nr. 181/2020, gilt Folgendes:
+- 1. Darf eine der in § 6 Abs. 1 Z 1 genannten Meldungen unter Ausnutzung einer Fristverlängerung gemäß § 2 Abs. 1 FMA-FriVerV 2020 bis zu vier Monate später gemeldet werden, so verlängert sich die Frist für Korrekturmeldungen betreffend die Kostengrundlage gemäß § 6 Abs. 4 dementsprechend;
+- 2. darf die in § 6 Abs. 1 Z 2 lit. a genannte Meldung unter Ausnutzung einer Fristverlängerung gemäß § 3 Abs. 2 Z 1 FMA-FriVerV 2020 mehr als einen Monat und bis zu zwei Monate später gemeldet werden, so verlängert sich die Frist für die Datenmeldung betreffend die Kostengrundlage gemäß § 6 Abs. 2 um den über einen Monat hinausgehenden Zeitraum entsprechend;
+- 3. darf die in § 6 Abs. 1 Z 2 lit. b genannte Meldung unter Ausnutzung einer Fristverlängerung gemäß § 3 Abs. 4 Z 2 FMA-FriVerV 2020 bis spätestens zum 31. Juli 2020 gemeldet werden, so verlängert sich die Frist für die Datenmeldung betreffend die Kostengrundlage gemäß § 6 Abs. 2 entsprechend;
+- 4. darf die in § 6 Abs. 1 Z 4 genannte Meldung unter Ausnutzung einer Fristverlängerung gemäß § 4 Abs. 2 FMA-FriVerV 2020 bis zu einen Monat später gemeldet werden, so verlängert sich die Frist für die Datenmeldung betreffend die Kostengrundlage gemäß § 6 Abs. 2 dementsprechend.
