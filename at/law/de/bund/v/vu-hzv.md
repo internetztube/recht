@@ -25,10 +25,10 @@ language_status: "official"
 - 5. Kapitalmarktsituation.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40186874","since":"2017-01-01","amended_by":"BGBl. II Nr. 266/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40222968","since":"2020-04-30","amended_by":"BGBl. II Nr. 186/2020"} -->
 
 **Höchstzulässiger Rechnungszins**
-§ 2. (1) Der Zinssatz für die Berechnung der versicherungstechnischen Rückstellungen nach dem 7. Hauptstück des VAG 2016 darf für Lebensversicherungsverträge höchstens 0,50% betragen. Für Verträge der prämienbegünstigten Zukunftsvorsorge gemäß den §§ 108g bis 108i des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 (PZV), darf dieser Zinssatz höchstens 0,50% betragen.
+§ 2. (1) Der Zinssatz für die Berechnung der versicherungstechnischen Rückstellungen nach dem 7. Hauptstück des VAG 2016 darf für Lebensversicherungsverträge höchstens 0,50% betragen. Für Verträge der prämienbegünstigten Zukunftsvorsorge gemäß den §§ 108g bis 108i des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 23/2020 (PZV), darf dieser Zinssatz höchstens 0,50% betragen.
 (2) Der Zinssatz für die Berechnung der versicherungstechnischen Rückstellungen darf für Lebensversicherungsverträge, die auf ausländische Währung lauten, höchstens 60% des durchschnittlichen Zinssatzes der letzten zehn Jahre der Anleihen des Staates der betreffenden Währung betragen.
 (3) Die Zinssätze gemäß Abs. 1 gelten jedenfalls auch für die nachträglich vereinbarten Verlängerungen der Versicherungsdauer oder Erhöhungen der Prämie, sofern die Prämie um mehr als 25% der Prämie bei Vertragsabschluss erhöht wird und diese Erhöhung nicht schon bei Vertragsschluss vereinbart worden ist.
 (4) Im Fall der nachträglichen Aufnahme einer Rentenoption in bestehende Verträge gelten für den Zeitraum der Verrentung die Zinssätze gemäß Abs. 1.
@@ -40,26 +40,23 @@ language_status: "official"
 Der für Verträge gemäß Z 1 bis 3 verwendete Zinssatz hat um einen angemessenen Wert niedriger zu sein als die durchschnittliche Nettorendite der Kapitalanlagen in der Lebensversicherung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40175132","since":"2016-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40222969","since":"2020-04-30","amended_by":"BGBl. II Nr. 186/2020"} -->
 
 **Zinszusatzrückstellung**
 § 3. (1) Versicherungsunternehmen haben eine Zinszusatzrückstellung für die gegenüber den Versicherten bestehenden Zinsverpflichtungen zu bilden, soweit die derzeitigen oder zu erwartenden Erträge aus der Finanzgebarung nicht zur Deckung dieser Verpflichtungen ausreichen. Die Zinszusatzrückstellung ist gemäß Abs. 2 zu berechnen und zu bilden, wenn die Berechnung einen Wert größer als 0 ergibt.
 (2) Die Zinszusatzrückstellung (ZZR) ist mindestens in folgender Höhe zu bilden:
-/Dokumente/Bundesnormen/NOR40175132/image001.png
-Der Wert der Zinszusatzrückstellung im Jahre t ergibt sich als Produkt aus der Deckungsrückstellung der Bilanzabteilung Lebensversicherung zum Zeitpunkt t-1 (§ 144 Abs. 3 Posten D.II. VAG 2016) und dem durchschnittlichen Garantiezinssatz des Lebensversicherungsportfolios des Versicherungsunternehmens, wobei t das Geschäftsjahr,
-/Dokumente/Bundesnormen/NOR40175132/image002.png
-die Deckungsrückstellung im Jahre t, ZZRt die ZZR im Jahre t,
-/Dokumente/Bundesnormen/NOR40175132/image003.png
-den durchschnittlichen Garantiezinssatz eines Versicherungsunternehmens im Jahre t und
-/Dokumente/Bundesnormen/NOR40175132/image004.png
-den Referenzzinssatz im Jahre t bezeichnet. Als Referenzzinssatz ist der Jahreswert der Umlaufgewichteten Durchschnittsrendite für Bundesanleihen (UDRB) oder eines an seine Stelle tretenden Indexes heranzuziehen.
-Der durchschnittliche Garantiezinssatz im Jahre t,
-/Dokumente/Bundesnormen/NOR40175132/image003.png
-entspricht dem Quotienten aus dem gesamten garantierten Zinsertrag des Jahres t und der Deckungsrückstellung der Bilanzabteilung Lebensversicherung gemäß § 144 Abs. 3 Posten D.II. VAG 2016 zum Zeitpunkt t-1.
+/Dokumente/Bundesnormen/NOR40222969/hauptdokument.img1is.png
+Der Wert der Zinszusatzrückstellung im Jahre t ergibt sich als Produkt aus der Deckungsrückstellung der Bilanzabteilung Lebensversicherung zum Zeitpunkt t1 (§ 144 Abs. 3 Posten D.II. VAG 2016) und dem durchschnittlichen Garantiezinssatz des Lebensversicherungsportfolios des Versicherungsunternehmens, wobei t das Geschäftsjahr,
+/Dokumente/Bundesnormen/NOR40222969/hauptdokument.img2is.png
+die Deckungsrückstellung im Jahre t, ZZRt die ZZR im Jahre t und
+/Dokumente/Bundesnormen/NOR40222969/hauptdokument.img3is.png
+den durchschnittlichen Garantiezinssatz eines Versicherungsunternehmens im Jahre t bezeichnet. Der Referenzzinssatz RZSt-1 zum Zeitpunkt t1 entspricht dem Durchschnitt der Jahreswerte der Umlaufgewichteten Durchschnittsrendite für Bundesanleihen (UDRB) oder eines an seine Stelle tretenden Indexes der Geschäftsjahre t5 bis t1. Der durchschnittliche Garantiezinssatz im Jahre t,
+/Dokumente/Bundesnormen/NOR40222969/hauptdokument.img4is.png
+, entspricht dem Quotienten aus dem gesamten garantierten Zinsertrag des Jahres t und der Deckungsrückstellung der Bilanzabteilung Lebensversicherung gemäß § 144 Abs. 3 Posten D.II. VAG 2016 zum Zeitpunkt t1.
 (3) Die Zinszusatzrückstellung ist eine Pauschalrückstellung, die als Deckungsrückstellung auszuweisen und nicht den Deckungskapitalien der einzelnen Versicherungsverträge zuzurechnen ist.
 (4) Für Versicherungsverträge gemäß §§ 108g bis 108i EStG 1988 (prämienbegünstigte Zukunftsvorsorge), für die eine Zusatzrückstellung gemäß der Prämienbegünstigte Zukunftsvorsorge Zusatzrückstellungs-Verordnung, BGBl. II Nr. 297/2015, in der jeweils geltenden Fassung, gebildet wird, ist insoweit keine Zinszusatzrückstellung zu bilden.
 (5) Ist die Summe der Posten gemäß § 4 Abs. 1 Z 1 bis 14 der Lebensversicherung-Gewinnbeteiligungsverordnung – LV-GBV, BGBl. II. Nr. 292/2015, in der jeweils geltenden Fassung, negativ, kann die Zinszusatzrückstellung maximal im Unterschiedsbetrag aufgelöst werden. Der Auflösungsbetrag ist der Zinszusatzrückstellung gleichmäßig binnen längstens fünf Jahren nach der Auflösung wieder zuzuführen, solange der Wert gemäß Abs. 2 nicht erreicht ist.
-(6) Ist das Rückstellungserfordernis gemäß Abs. 2 des Geschäftsjahres geringer als das des Vorjahres, kann die Zinszusatzrückstellung in diesem Ausmaß aufgelöst werden. Der Ertrag aus einer solchen Auflösung ist bei der Ermittlung der Bemessungsgrundlage gemäß § 4 Abs. 1 Z 16 LV-GBV, in der jeweils geltenden Fassung solange zu berücksichtigen, bis die Summe der jährlichen Auflösungsbeträge die Summe der Aufwendungen für die Dotierung der Zinszusatzrückstellung gemäß § 4 Abs. 1 Z 15 LV-GBV, in der jeweils geltenden Fassung, erreicht.
+(6) Ist das Rückstellungserfordernis gemäß Abs. 2 des Geschäftsjahres geringer als der im Vorjahr rückgestellte Betrag, kann die Zinszusatzrückstellung maximal im Ausmaß der Differenz aufgelöst werden. Der Ertrag aus einer solchen Auflösung ist bei der Ermittlung der Bemessungsgrundlage gemäß § 4 Abs. 1 Z 16 LV-GBV, in der jeweils geltenden Fassung solange zu berücksichtigen, bis die Summe der jährlichen Auflösungsbeträge die Summe der Aufwendungen für die Dotierung der Zinszusatzrückstellung gemäß § 4 Abs. 1 Z 15 LV-GBV, in der jeweils geltenden Fassung, erreicht.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40175133","since":"2016-01-01"} -->
