@@ -65,8 +65,15 @@ Unter einer Bildschirmkopie im Sinn dieser Verordnung ist dabei eine mittels ele
 **Ausführung des elektronisch unterstützten Identifikationsverfahrens durch Dienstleister**
 § 5. Der Notar kann sich für die Ausführung des elektronisch unterstützten Identifikationsverfahrens gemäß dieser Verordnung eines Dienstleisters (Auftragsverarbeiter gemäß Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1) bedienen, wenn er dafür Sorge trägt, dass der Dienstleister Sicherungsmaßnahmen ergreift, die sowohl hinsichtlich des Umfangs als auch der Qualität den Anforderungen nach dieser Verordnung entsprechen. Die endgültige Verantwortung für die Erfüllung dieser Anforderungen verbleibt jedoch beim Notar, der auf den Dienstleister zurückgreift. Bei Abschluss, Durchführung und Kündigung der Vereinbarung mit einem Dienstleister ist mit der gebotenen Professionalität und Sorgfalt zu verfahren und namentlich eine klare Aufteilung der Rechte und Pflichten schriftlich zu vereinbaren.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40222972","since":"2020-04-30","amended_by":"BGBl. II Nr. 185/2020"} -->
+
+**Notarielle Amtshandlungen unter Nutzung einer elektronischen Kommunikationsmöglichkeit gemäß § 90a NO**
+§ 5a. Nimmt der Notar eine notarielle Amtshandlung unter Nutzung einer elektronischen Kommunikationsmöglichkeit gemäß § 90a NO vor, so kann die Identitätsfeststellung und -prüfung einer dem Notar persönlich und namentlich bekannten, von ihm schon bei einer früheren Amtshandlung anhand eines amtlichen Lichtbildausweises identifizierten Partei in der Form erfolgen, dass die Partei dem Notar ihren amtlichen Lichtbildausweis während laufender Videoübertragung vorweist und der Notar im Zuge dessen bei geeigneten Lichtverhältnissen Bildschirmkopien (§ 3 Abs. 1 letzter Satz) mit den in § 3 Abs. 1 Z 1 bis 3 genannten Inhalten anfertigt; diesfalls finden §§ 2 und 3 keine Anwendung. § 12 Abs. 4 DSG ist anzuwenden. Der Notar hat die von ihm solcherart erhobenen Ausweisdaten anhand bei ihm vorhandener Ausweis- und Urkundendaten der Partei auf ihre Richtigkeit hin zu überprüfen. Im Übrigen sind die für die jeweilige notarielle Amtshandlung maßgeblichen Anforderungen einzuhalten. Die den Notar insbesondere nach den §§ 36a ff. NO treffenden Verpflichtungen zur Verhinderung der Geldwäscherei (§ 165 StGB) und Terrorismusfinanzierung (§ 278d StGB) bleiben unberührt.
+
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40211352","since":"2019-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40222971","since":"2020-04-30","amended_by":"BGBl. II Nr. 185/2020"} -->
 
 **Inkrafttreten**
-§ 6. Diese Verordnung tritt mit 1. Jänner 2019 in Kraft.
+§ 6. (1) Diese Verordnung tritt mit 1. Jänner 2019 in Kraft.
+(2) Die Änderung des Verordnungstitels und § 5a treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 185/2020 in Kraft. § 5a tritt mit Ablauf des 30. Juni 2020 außer Kraft.
