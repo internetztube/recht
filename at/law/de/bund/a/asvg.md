@@ -5692,15 +5692,21 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 305. Die zu rehabilitierende Person ist vom Versicherungsträger unter Berücksichtigung der Ergebnisse eines Berufsfindungsverfahrens über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Sie hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
 
 ## § 306
-<!-- {"label":"§ 306","id":"NOR40206231","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2018"} -->
+<!-- {"label":"§ 306","id":"NOR40229981","since":"2020-05-01","amended_by":"BGBl. I Nr. 158/2020"} -->
 
 **Übergangsgeld**
 § 306. (1) Der Pensionsversicherungsträger hat dem Versicherten für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation oder einer Ausbildung gemäß § 198 Abs. 2 Z. 1 ein Übergangsgeld zu leisten, wenn kein Anspruch auf Rehabilitationsgeld (§ 143a) oder Umschulungsgeld (§ 39b AlVG) besteht. Übergangsgeld für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation gebührt ab Beginn der 27. Woche nach dem letztmaligen Eintritt des Versicherungsfalles der Arbeitsunfähigkeit infolge Krankheit, der mit der Gewährung dieser Maßnahmen der Rehabilitation in Zusammenhang steht.
 (2) Das Übergangsgeld gebührt monatlich im Ausmaß der Berechnungsgrundlage; Berechnungsgrundlage ist die Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit, die zu diesem Zeitpunkt gebührt hätte. Die Berechnungsgrundlage ist für die Angehörigen des Versicherten (§ 123) zu erhöhen, und zwar für den Ehegatten/die Ehegattin oder den/die eingetragene PartnerIn um 10 vH und für jeden sonstigen Angehörigen um 5 vH. Das Übergangsgeld ist unter Bedachtnahme auf § 108 Abs. 6 mit Wirksamkeit ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor zu vervielfachen.
 (3) Das Übergangsgeld nach Abs. 2 gebührt mindestens im Ausmaß des jeweils in Betracht kommenden Richtsatzes für die Ausgleichszulage; ist das sonst gebührende Krankengeld höher, gebührt das Übergangsgeld mindestens im Ausmaß dieses Betrages.
-(4) Auf das Übergangsgeld sind ein dem Versicherten gebührendes Erwerbseinkommen, ein Wiedereingliederungsgeld bzw. Geldleistungen nach dem AlVG, ausgenommen die Notstandshilfe, oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 292 Abs. 5 und 7 entsprechend anzuwenden.
+(4) Auf das Übergangsgeld sind ein dem Versicherten gebührendes Erwerbseinkommen, ein Wiedereingliederungsgeld bzw. Geldleistungen nach dem AlVG oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 292 Abs. 5 und 7 entsprechend anzuwenden.
 (5) Während der Dauer einer Ausbildung gemäß § 198 Abs. 2 Z. 1 kann der Pensionsversicherungsträger dem Versicherten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen (§ 123) leisten, soweit billigerweise anzunehmen ist, daß der Versicherte die Kosten der bisherigen Lebensführung aus einem anderen Einkommen nicht decken kann.
 (6) Der Pensionsversicherungsträger kann für die Dauer der Gewährung der im § 301 Abs. 2 bezeichneten medizinischen Maßnahmen der Rehabilitation an Angehörige (§ 123) dem Versicherten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen gewähren, wenn der Versicherte im Zusammenhang mit der Inanspruchnahme der Rehabilitation durch den Angehörigen in dieser Zeit eine erhebliche finanzielle Mehrbelastung zu tragen hat.
+
+## § 306a
+<!-- {"label":"§ 306a","id":"NOR40229987","since":"2020-05-01","amended_by":"BGBl. I Nr. 158/2020"} -->
+
+**Nichtanrechnung von Übergangsgeld**
+§ 306a. Übergangsgeld, das für die Dauer einer beruflichen Ausbildung gewährt wird, ist auf die Notstandshilfe nach § 36a Abs. 3 Z 1 AlVG nicht anzurechnen.
 
 ## § 307
 <!-- {"label":"§ 307","id":"NOR12093832","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
