@@ -57,7 +57,7 @@ language_status: "official"
 § 3. Die Unterrichtsgegenstände der in den Anlagen zu dieser Verordnung enthaltenen Lehrpläne werden, soweit sie nicht schon in den Anlagen 1 bis 6 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 244/1965, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 96/2007, erfasst sind, in die in den schulautonomen Lehrplanbestimmungen sowie in den Rubriken „Lehrverpflichtungsgruppe“ der Stundentafeln der Lehrpläne angeführten Lehrverpflichtungsgruppen eingereiht. Hinsichtlich jener Unterrichtsgegenstände, die bereits in den Anlagen 1 bis 6 des genannten Bundesgesetzes erfasst sind, wird in den Stundentafeln die Lehrverpflichtungsgruppe in Klammern gesetzt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40175005","since":"2015-09-29","amended_by":"BGBl. II Nr. 284/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40223123","since":"2020-05-01","amended_by":"BGBl. II Nr. 190/2020"} -->
 
 § 4. Diese Verordnung tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) wie folgt in Kraft:
 (1)
@@ -65,6 +65,9 @@ language_status: "official"
 - 2. § 1 Abs. 1 Z 7 und 8, § 1 Abs. 3, die Anlagen A.2.1, A.2.2 und C treten jeweils hinsichtlich der 1. Klasse mit 1. September 2008 sowie hinsichtlich der weiteren Klassen klassenweise aufsteigend in Kraft;
 - 3. § 1 Abs. 2 Z 1 bis 18, die Anlagen B, B.1, B.2, B.3, B.4, B.5, B.6, B.7, B.8, B.9, B.10, B.11, B.12, B.13, B.14, B.15, B.16, B.17 und B.18 treten hinsichtlich des 1. Semesters mit 1. September 2008, hinsichtlich des 2. Semesters mit 1. Februar 2009 und hinsichtlich der weiteren Semester jeweils semesterweise aufsteigend in Kraft.
 (2) § 1 Abs. 2 Z 2a sowie Anlage B.2a in der Fassung der Verordnung BGBl. II Nr. 284/2015 treten hinsichtlich des 1. Semesters mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, hinsichtlich des 2. Semesters mit 1. Februar 2016, hinsichtlich des 3. Semesters mit 1. September 2016 und hinsichtlich des 4. Semesters mit 1. Februar 2017 in Kraft.
+(3) Für das Inkrafttreten der durch die Verordnung BGBl. II Nr. 190/2020 geänderten oder eingefügten Bestimmungen gilt Folgendes:
+- 1. § 1 Abs. 1 Z 9 und 11 sowie die Anlagen A1 und A2 treten mit 1. September 2020 in Kraft;
+- 2. Der Titel der Verordnung, der Einleitungsteil des § 1 Abs. 1, § 1 Abs. 1 Z 10 und 12 sowie die Anlagen A1B und A2B treten hinsichtlich des 1. Semesters mit 1. September 2020, hinsichtlich des 2. Semesters mit 1. Februar 2021 und hinsichtlich der weiteren Semester jeweils semesterweise aufsteigend in Kraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40100405","since":"2008-07-17"} -->
