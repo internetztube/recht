@@ -365,3 +365,12 @@ Der Reisebüroassistent/Die Reisebüroassistentin wählt im Rahmen der rechtlich
 | 9.3.1 einfache Kennzahlen ermitteln. |
 | 9.3.2 Statistiken aufbereiten (zB Umsatzstatistiken). |
 (7) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, in der geltenden Fassung, und der KJBG-VO, BGBl. II Nr. 436/1998, in der geltenden Fassung, zu entsprechen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40221140","since":"2020-05-01","amended_by":"BGBl. II Nr. 135/2025"} -->
+
+**Inkrafttreten und Schlussbestimmungen**
+§ 4. (1) Diese Verordnung tritt mit 1. Mai 2020 in Kraft.
+(2) Die Ausbildungsvorschriften für den Lehrberuf Reisebüroassistent/Reisebüroassistentin, BGBl. II Nr. 13/2004, in der Fassung der Verordnung BGBl. II Nr. 177/2005, treten mit Ablauf des 30. April 2020 außer Kraft.
+(3) Lehrlinge, die am 30. April 2020 im Lehrberuf Reisebüroassistent/Reisebüroassistentin ausgebildet werden, können gemäß der in Abs. 2 angeführten Ausbildungsordnung weiter ausgebildet werden.
+(4) Die Lehrzeiten, die im Lehrberuf Reisebüroassistent/Reisebüroassistentin gemäß den in Abs. 2 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Reisebüroassistent/Reisebüroassistentin gemäß dieser Verordnung voll anzurechnen.
