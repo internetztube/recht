@@ -3152,15 +3152,21 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 155. Die zu rehabilitierende Person ist vom Versicherungsträger unter Berücksichtigung der Ergebnisse eines Berufsfindungsverfahrens über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Sie hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR40134383","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 156","id":"NOR40230077","since":"2020-05-01","amended_by":"BGBl. I Nr. 158/2021"} -->
 
 **Übergangsgeld**
 § 156. (1) Der Versicherungsträger hat dem Versicherten für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation oder einer Ausbildung gemäß § 153 Abs. 2 Z. 1 ein Übergangsgeld zu leisten. Übergangsgeld für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation gebührt ab Beginn der neunten Woche ab Gewährung dieser Maßnahmen. Werden berufliche Maßnahmen der Rehabilitation nach § 122 gewährt, so gebührt Übergangsgeld ab dem Stichtag für die Leistungsfeststellung (§ 104 Abs. 2).
 (2) Das Übergangsgeld gebührt monatlich im Ausmaß der Berechnungsgrundlage; Berechnungsgrundlage ist die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit, die zu diesem Zeitpunkt gebührt hätte. Die Berechnungsgrundlage ist für die Angehörigen des Versicherten (§ 78) zu erhöhen, und zwar für den Ehegatten/die Ehegattin oder den/die eingetragene PartnerIn um 10 vH und für jeden sonstigen Angehörigen um 5 vH. Das Übergangsgeld ist unter Bedachtnahme auf § 45 mit Wirksamkeit ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor zu vervielfachen.
 (3) Das Übergangsgeld gemäß Abs. 2 ist mindestens im Ausmaß des jeweils in Betracht kommenden Richtsatzes für die Ausgleichszulage festzusetzen.
-(4) Auf das Übergangsgeld sind ein dem Versicherten gebührendes Erwerbseinkommen bzw. Geldleistungen nach dem AlVG, ausgenommen die Notstandshilfe, oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 140 Abs. 5 und 6 entsprechend anzuwenden.
+(4) Auf das Übergangsgeld sind ein dem Versicherten gebührendes Erwerbseinkommen bzw. Geldleistungen nach dem AlVG oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 140 Abs. 5 und 6 entsprechend anzuwenden.
 (5) Während der Dauer einer Ausbildung gemäß § 153 Abs. 2 Z. 1 kann der Versicherungsträger dem Versicherten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen (§ 151) leisten, soweit billigerweise anzunehmen ist, daß der Versicherte die Kosten der bisherigen Lebensführung aus einem anderen Einkommen nicht decken kann.
 (6) Der Versicherungsträger kann für die Dauer der Gewährung der im § 150a Abs. 2 bezeichneten medizinischen Maßnahmen der Rehabilitation an Angehörige (§ 151) dem Versicherten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen gewähren, wenn der Versicherte im Zusammenhang mit der Inanspruchnahme der Rehabilitation durch den Angehörigen in dieser Zeit eine erhebliche finanzielle Mehrbelastung zu tragen hat.
+
+## § 156a
+<!-- {"label":"§ 156a","id":"NOR40230079","since":"2020-05-01","amended_by":"BGBl. I Nr. 158/2021"} -->
+
+**Nichtanrechnung von Übergangsgeld**
+§ 156a. Übergangsgeld, das für die Dauer einer beruflichen Ausbildung gewährt wird, ist auf die Notstandshilfe nach § 36a Abs. 3 Z 1 AlVG nicht anzurechnen.
 
 ## § 157
 <!-- {"label":"§ 157","id":"NOR40006254","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
