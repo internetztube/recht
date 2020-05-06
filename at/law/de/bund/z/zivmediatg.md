@@ -288,7 +288,7 @@ language_status: "official"
 - 2. wer den Bestimmungen der §§ 15 Abs. 2, 16, 17, 19, 21 und 27 zuwiderhandelt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40041438","since":"2004-05-01"} -->
+<!-- {"label":"§ 33","id":"NOR40223003","since":"2020-05-06","amended_by":"BGBl. I Nr. 30/2020"} -->
 
 **IX. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -297,6 +297,7 @@ language_status: "official"
 (3) Der VI. Abschnitt tritt mit 1. Jänner 2004 in Kraft.
 (4) Anträge nach § 11 können ab 1. März 2004 gestellt und bewilligt werden; die Eintragung in die Liste wird erst ab 1. Mai 2004 wirksam.
 (5) Verordnungen auf Grund dieses Bundesgesetzes können ab dem Tag der Kundmachung erlassen werden; sie treten frühestens ab dem Tag des In-Kraft-Tretens der jeweils maßgebenden Bestimmung in Kraft.
+(6) § 20 in der Fassung BGBl. I Nr. 30/2020 tritt mit 16. März 2020 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft. Er ist in dieser Fassung auf Fristen anzuwenden, die bis zum Inkrafttreten dieser Bestimmung noch nicht abgelaufen sind.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40041439","since":"2004-05-01"} -->
