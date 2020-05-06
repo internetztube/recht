@@ -129,12 +129,13 @@ richten sich die Erhaltungspflichten betreffend die gemeinsame Wärmeversorgungs
 (2) Sieht der Wärmelieferungsvertrag in den Fällen der Versorgung nach § 4 Abs. 2 eine Trennung des Preises in einen verbrauchsabhängigen Anteil (Arbeitspreis) und einen verbrauchsunabhängigen Anteil (Grundpreis, Meßpreis) vor, so ist der verbrauchsabhängige Anteil (Arbeitspreis) zu mindestens 55 vH nach den Verbrauchsanteilen, ein allenfalls verbleibender Rest nach der beheizbaren Nutzfläche aufzuteilen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12078883","since":"1992-10-01"} -->
+<!-- {"label":"§ 11","id":"NOR40222982","since":"2020-05-06","amended_by":"BGBl. I Nr. 35/2020"} -->
 
 **Ermittlung der Verbrauchsanteile**
 § 11. (1) Der Wärmeabgeber hat die Verbrauchsanteile auf der Grundlage des Ergebnisses der Erfassung (Messung) durch geeignete Vorrichtungen nach einem dem Stand der Technik entsprechenden Verfahren zu ermitteln.
 (2) Jeder Wärmeabnehmer hat die Erfassung (Messung) der Verbrauchsanteile sowie die Feststellung der beheizbaren Nutzfläche in seinem Nutzungsobjekt zu dulden.
 (3) Konnten trotz zumutbarer Bemühungen Verbrauchsanteile nicht erfaßt werden, so sind sie durch eine Hochrechnung zu ermitteln, sofern dies nach einem dem Stand der Technik entsprechenden Verfahren möglich ist. Die beheizbare Nutzfläche, für die auf diese Weise die Verbrauchsanteile ermittelt werden, darf 25 vH nicht übersteigen.
+(4) Der letzte Satz des Absatz 3 gilt nicht, soweit die Verbrauchsanteile als Folge der Covid-19-Pandemie auch im Wege einer Selbstablesung nicht erfasst werden konnten.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12078884","since":"1992-10-01"} -->
@@ -309,7 +310,7 @@ festzustellen.
 § 28. (Anm.: Änderung des Mietrechtsgesetzes, BGBl. Nr. 520/1981)
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40030019","since":"2002-07-01","amended_by":"BGBl. I Nr. 71/2002"} -->
+<!-- {"label":"§ 29","id":"NOR40222983","since":"2020-05-06","amended_by":"BGBl. I Nr. 35/2020"} -->
 
 **VIII. Abschnitt**
 **Schluß- und Übergangsbestimmungen**
@@ -317,6 +318,7 @@ festzustellen.
 (1a) § 2 Z 5 und 6, § 4 Abs. 2, § 6 Abs. 2, § 25 Abs. 3 zweiter Satz und § 29 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 800/1993 treten mit 1. Jänner 1994 in Kraft.
 (1b) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 (1c) § 2 Z 5 und Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2002 sind erst auf jene Abrechnungsperioden anzuwenden, die nach dem 30. Juni 2002 beginnen.
+(1d) § 11 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31. Dezember 2020 außer Kraft.
 (2) Auf die Heiz- und Warmwasserkosten, die einer Abrechnungsperiode zugeordnet werden (§ 17), die vor dem 1. Oktober 1992 begonnen hat, findet dieses Bundesgesetz nur Anwendung, wenn die folgenden Absätze dies anordnen.
 (3) Für Abrechnungsperioden, die vor dem 1. Jänner 1994 enden, gelten die in der letzten vor dem 1. Jänner 1993 gelegten Abrechnung angewendeten Aufteilungsgrundsätze als im Sinn des § 13 Abs. 1 vereinbart; gerichtliche Entscheidungen über die Aufteilungsgrundsätze werden aber hievon nicht berührt. Anmerkungen nach § 19 Abs. 3 WEG 1975 bleiben so lange wirksam.
 (4) Mangels einstimmiger anderer Vereinbarung nach § 13 Abs. 1 Z 3 ist für Abrechnungsperioden, die nach dem 31. Dezember 1993 enden, jener Teil der Energiekosten, der nicht nach Verbrauchsanteilen zu tragen ist, nach den beheizbaren Nutzflächen aufzuteilen. Ebenso sind die sonstigen Kosten des Betriebs nach den beheizbaren Nutzflächen aufzuteilen.
