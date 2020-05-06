@@ -3091,7 +3091,7 @@ Hinsichtlich der Z 1 bis 3 gilt dies nur insofern, als Personen aus dem Kreis de
 § 257. § 90 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 11. März 2020 in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft. Die Regelung ist auf jene Versicherungsfälle anzuwenden, die ab dem 11.März 2020 eingetreten sind.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR40222443","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 258","id":"NOR40223611","since":"2020-05-06","amended_by":"BGBl. I Nr. 52/2020"} -->
 
 § 258. (1) Die Versicherungsanstalt hat einen Dienstnehmer oder Lehrling (im Folgenden: Betroffener) über seine Zuordnung zur COVID-19-Risikogruppe zu informieren. Für die Definition dieser allgemeinen Risikogruppe gilt § 735 Abs. 1 des ASVG BGBl. Nr. 198/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020.
 (2) Der den Betroffenen behandelnde Arzt hat infolge dieser allgemeinen Information der Versicherungsanstalt dessen individuelle Risikosituation zu beurteilen und gegebenenfalls ein Attest über die Zuordnung des Betroffenen zurCOVID-19-Risikogruppe auszustellen (COVID-19-Risiko-Attest).
@@ -3102,6 +3102,18 @@ Die Freistellung kann bis längstens 30. April 2020 dauern. Dauert die COVID-19 
 (4) Abs. 3 gilt nicht für Betroffene, die in Bereichen der kritischen Infrastruktur beschäftigt sind.
 (5) Der Dienstgeber mit Ausnahme des Dienstgebers Bund hat Anspruch auf Erstattung des an den Dienstnehmer bzw. Lehrling geleisteten Entgelts sowie der Dienstgeberanteile am Sozialversicherungsbeitrag, Arbeitslosenversicherungsbeitrag und sonstigen Beiträgen durch die Versicherungsanstalt. Der Antrag auf Ersatz ist spätestens sechs Wochen nach dem Ende der Freistellung bei der Versicherungsanstalt einzubringen. Der Bund hat der Versicherungsanstalt die daraus resultierenden Aufwendungen zu ersetzen.
 (6) Mit der Vollziehung dieser Bestimmung ist in Bezug auf Abs. 3 und 4 die Bundesministerin für Arbeit, Familie und Jugend, soweit für Arbeitnehmer nach Art. 11 B-VG die Vollziehung dem Land zukommt, die Landesregierung, jeweils im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, im Übrigen der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz alleine betraut. Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen dieser obersten Organe tätig.
+
+## § 259
+<!-- {"label":"§ 259","id":"NOR40223079","since":"2020-05-06","amended_by":"BGBl. I Nr. 31/2020"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 31/2020**
+§ 259. (1) Kann ein Antrag auf Leistungen aus dem Versicherungsfall der geminderten Arbeitsfähigkeit nach den Bestimmungen des ASVG mangels Begutachtung auf Grund bestehender Einschränkungen im Zusammenhang mit der COVID-19-Pandemie seitens des Pensionsversicherungsträgers bzw. ein entsprechendes Verfahren vor den Arbeits- und Sozialgerichten derzeit nicht entschieden werden, ist dem Leistungsbezieher/der Leistungsbezieherin die zuletzt bezogene, zeitlich befristete Leistung aus der Kranken- oder Pensionsversicherung weiter zu gewähren. Dasselbe gilt für die Weitergewährung von Rehabilitationsgeld. Der Weiterbezug der bisherigen Leistung kann für die Dauer der COVID-19-Pandemie bis längstens 31. Mai 2020 erfolgen. Dauert die COVID-19-Krisensituation über den 31. Mai 2020 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum bis längstens 31. Dezember 2020 verlängern. (Anm. 1)
+(2) Die ausgewiesenen tatsächlichen Kosten für das Krankengeld nach Abs. 1, das nach der bis zur Kundmachung dieses Bundesgesetzes geltenden Rechtslage von der Versicherungsanstalt nicht zu gewähren wäre, sind der Versicherungsanstalt vom Bund aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 31. Dezember 2020 hinaus ist ausgeschlossen.
+(3) Über die Bestimmung des § 55 hinaus sind Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung auch zu gewähren, wenn die Erkrankung bis längstens 31. Mai 2020 eintritt. Dauert die COVID-19-Krisensituation über den 31. Mai 2020 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum bis längstens 31. Dezember 2020 verlängern. (Anm. 1)
+(4) Die auf Grund des Abs. 3 ausgewiesenen tatsächlichen Kosten sind dem Krankenversicherungsträger vom Bund aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 31. Dezember 2020 hinaus ist ausgeschlossen.
+(5) Abweichend von § 56 Abs. 3 Z 1 besteht rückwirkend ab dem 11. März 2020 für die Dauer der COVID-19-Pandemie, längstens jedoch bis zum 31. Dezember 2020, die Anspruchsberechtigung für Kinder und Enkel längstens bis zum 27. Lebensjahr und sechs Monaten.
+(___________
+Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
