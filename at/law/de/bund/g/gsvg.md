@@ -5070,6 +5070,18 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (5) Abweichend von § 150 Abs. 2 sind die Ausgleichszulagenrichtsätze einschließlich der Richtsatzerhöhung für Kinder für das Kalenderjahr 2020 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,036 zu vervielfachen.
 (6) Rechtsträger, die Leistungen nach Abs. 2 dritter Satz auszahlen, haben die Höhe dieser Leistungen dem Versicherungsträger mitzuteilen, wenn dieser für die gesetzliche Pension leistungszuständig ist. Der Versicherungsträger hat sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
 
+## § 378
+<!-- {"label":"§ 378","id":"NOR40223072","since":"2020-05-06","amended_by":"BGBl. I Nr. 31/2020"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 31/2020**
+§ 378. (1) Kann ein Antrag auf Leistungen aus dem Versicherungsfall der Erwerbsunfähigkeit mangels Begutachtung auf Grund bestehender Einschränkungen im Zusammenhang mit der COVID-19-Pandemie seitens des Pensionsversicherungsträgers bzw. ein entsprechendes Verfahren vor den Arbeits- und Sozialgerichten derzeit nicht entschieden werden, ist dem Leistungsbezieher/der Leistungsbezieherin die zuletzt bezogene, zeitlich befristete Leistung aus der Kranken- oder Pensionsversicherung weiter zu gewähren. Der Weiterbezug der bisherigen Leistung kann für die Dauer der COVID-19-Pandemie bis längstens 31. Mai 2020 erfolgen. Dauert die COVID-19-Krisensituation über den 31. Mai 2020 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum des Weiterbezuges bis längstens 31. Dezember 2020 verlängern. (Anm. 1)
+(2) Die ausgewiesenen tatsächlichen Kosten für die Unterstützungsleistung bei lang andauernder Krankheit bzw. im Fall einer Zusatzversicherung für das Krankengeld nach Abs. 1, die/das nach der bis zur Kundmachung dieses Bundesgesetzes geltenden Rechtslage vom Krankenversicherungsträger nicht zu gewähren wäre, sind dem Krankenversicherungsträger vom Bund aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 31. Dezember 2020 hinaus ist ausgeschlossen.
+(3) Über die Bestimmung des § 82 hinaus sind Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung auch zu gewähren, wenn die Erkrankung bis längstens 31. Mai 2020 eintritt. Dauert die COVID-19-Krisensituation über den 31. Mai 2020 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum bis längstens 31. Dezember 2020 verlängern. (Anm. 1)
+(4) Die auf Grund des Abs. 3 ausgewiesenen tatsächlichen Kosten sind dem Krankenversicherungsträger vom Bund aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 31. Dezember 2020 hinaus ist ausgeschlossen.
+(5) Abweichend von den §§ 83 Abs. 4 Z 1 und 128 Abs. 2 Z 1 besteht rückwirkend ab dem 11. März 2020 für die Dauer der COVID-19-Pandemie, längstens jedoch bis zum 31. Dezember 2020, die Anspruchsberechtigung für Kinder und Enkel längstens bis zum 27. Lebensjahr und sechs Monaten.
+(___________
+Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
