@@ -1010,7 +1010,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40221494","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40223009","since":"2020-05-06","amended_by":"BGBl. I Nr. 28/2020"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1178,6 +1178,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (163) §§ 3 Abs. 8, 14 Abs. 3, 15 Abs. 6, 16 Abs. 5, 42 Abs. 4, 43a Abs. 1, 46 Abs. 4, 54, 66a Abs. 4, 5 und 6 zweiter Satz, 69 Abs. 1 zweiter Satz (hinsichtlich der Änderung durch Z 13) und Abs. 4, 78 sowie 80 Abs. 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 8. Jänner 2018 in Kraft.
 (164) §§ 3 Abs. 2, Abs. 3, Abs. 5 bis 7 und Abs. 8 letzter Satz, 23 Abs. 7, 29 Abs. 5, 31 Abs. 3, 32 Abs. 5, 36 Abs. 3, 40 Abs. 1 und Abs. 2, 44 Abs. 2, 51 Abs. 4, 66a Abs. 6 erster Satz sowie § 69 Abs. 1 zweiter Satz (hinsichtlich der Änderung durch Z 6) und letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
 (165) § 82 Abs. 5 in der Fassung des BGBl. I Nr. 16/2020 tritt mit 15. März 2020 in Kraft.
+(166) § 7 Abs. 5, § 12 Abs. 2a, § 16 Abs. 1 lit. c, § 81 Abs. 15 und § 82 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2020 treten rückwirkend mit 16. März 2020 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40210716","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
