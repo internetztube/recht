@@ -1453,13 +1453,17 @@ begeht eine Verwaltungsübertretung und ist von der FMA in den Fällen nach Z 1 
 (9) Bei Verletzung einer Verpflichtung gemäß § 13 Abs. 4, § 14 Abs. 1 Z 1 hinsichtlich Satzungsänderungen, Z 4, Z 7 und Z 10 sowie § 14 Abs. 2 hinsichtlich § 20 Abs. 3 BWG hat die FMA von der Einleitung und Durchführung eines Verwaltungsstrafverfahrens abzusehen, wenn die nicht ordnungsgemäß erstattete Anzeige nachgeholt wurde, bevor die FMA oder die Oesterreichische Nationalbank Kenntnis von dieser Übertretung erlangt hat.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40201244","since":"2018-06-01"} -->
+<!-- {"label":"§ 101","id":"NOR40223073","since":"2020-05-06","amended_by":"BGBl. I Nr. 39/2020"} -->
 
 **Strafbestimmungen für Zahlungsdienstleister im Zusammenhang mit grenzüberschreitenden Zahlungen**
 § 101. (1) Wer als Zahlungsdienstleister entgegen Art. 3 oder Art. 4 Abs. 1 der Verordnung (EG) Nr. 924/2009
-- 1. für grenzüberschreitende Zahlungen innerhalb des Europäischen Wirtschaftsraumes in Euro Zahlungsdienstnutzern höhere Entgelte verrechnet als für entsprechende Inlandszahlungen in gleicher Höhe und in gleicher Währung oder
+- 1. für grenzüberschreitende Zahlungen innerhalb des Europäischen Wirtschaftsraumes in Euro Zahlungsdienstnutzern höhere Entgelte verrechnet als für entsprechende Inlandszahlungen in gleicher Höhe in Euro oder
 - 2. einem Zahlungsdienstnutzer für die Bereitstellung von Informationen über seinen IBAN und des BIC ein Entgelt verrechnet,
 begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(1a) Wer gegen die Bestimmungen der Verordnung (EG) Nr. 924/2009 verstößt, indem er
+- 1. als Zahlungsdienstleister oder Partei, die Währungsumrechnungen an einem Geldautomaten oder an der Verkaufsstelle erbringt, die Informationspflichten und Anforderungen im Zusammenhang mit kartengebundenen Zahlungsvorgängen gemäß Art. 3a nicht einhält,
+- 2. als Zahlungsdienstleister die Informationspflichten betreffend Entgelte für Zahlungsvorgänge und Währungsumrechnungen im Zusammenhang mit Überweisungen gemäß Art. 3b nicht einhält,
+begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
 (2) Wer es als Lieferant von Waren oder als Dienstleister, der Zahlungen innerhalb des Europäischen Wirtschaftsraumes akzeptiert, bei der Rechnungsstellung für Waren oder Dienstleistungen im Europäischen Wirtschaftsraum entgegen Art. 4 Abs. 4 der Verordnung (EG) Nr. 924/2009 unterlässt, seinen Kunden seine IBAN und den BIC seines Zahlungsdienstleisters mitzuteilen, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
 (3) Wer es entgegen Art. 4 Abs. 1 oder Abs. 3 der Verordnung (EG) Nr. 924/2009 unterlässt,
 - 1. auf den Kontoauszügen seines Zahlungsdienstnutzers oder auf einer Anlage dazu den IBAN und den BIC bekannt zu geben,
@@ -1624,7 +1628,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 § 116. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40203347","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 117","id":"NOR40223074","since":"2020-05-06","amended_by":"BGBl. I Nr. 39/2020"} -->
 
 **Verweise**
 § 117. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -1641,7 +1645,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 - 9. Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, in der Fassung der Berichtigung, ABl. Nr. L 169 vom 28.06.2016 S. 18;
 (4) Soweit in diesem Bundesgesetz auf Verordnungen der Europäischen Union Bezug genommen wird, sind diese, sofern nichts Anderes angeordnet ist, in der nachfolgend genannten Fassung maßgeblich:
 - 1. Verordnung (EU) Nr. 45/2001 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die Organe und Einrichtungen der Gemeinschaft und zum freien Datenverkehr, ABl. Nr. L 8 vom 12.01.2001 S. 1;
-- 2. Verordnung (EG) Nr. 924/2009 über grenzüberschreitende Zahlungen in der Gemeinschaft und zur Aufhebung der Verordnung (EG) Nr. 2560/2001, ABl. Nr. L 266 vom 09.10.2009 S. 11, zuletzt geändert durch die Verordnung (EU) 260/2012, ABl. Nr. L 94 vom 30.03.2012 S. 22.
+- 2. Verordnung (EG) Nr. 924/2009 über grenzüberschreitende Zahlungen in der Gemeinschaft, ABl. Nr. L 266 vom 09.10.2009, zuletzt geändert durch die Verordnung (EU) 2019/518, ABl. Nr. L 91 vom 29.03.2019 S. 36;
 - 3. Verordnung (EU) Nr. 1092/2010 über die Finanzaufsicht der Europäischen Union auf Makroebene und zur Errichtung eines Europäischen Ausschusses für Systemrisiken, ABl. Nr. L 331 vom 15.12.2010 S 1;
 - 4. Verordnung (EU) Nr. 1093/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/EG der Kommission, ABl. Nr. L 331 vom 15.12.2010 S. 12;
 - 5. Verordnung (EU) Nr. 260/2012 zur Festlegung der technischen Vorschriften und der Geschäftsanforderungen für Überweisungen und Lastschriften in Euro und zur Änderung der Verordnung (EG) Nr. 924/2009, ABl. Nr. L 94 vom 30.03.2012 S. 22;
@@ -1652,6 +1656,13 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 - 10. Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1;
 - 11. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
 (5) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
+
+## § 117a
+<!-- {"label":"§ 117a","id":"NOR40223075","since":"2020-05-06","amended_by":"BGBl. I Nr. 39/2020"} -->
+
+**Umsetzungshinweis**
+§ 117a. (1) Mit dem Bundesgesetz BGBl. I Nr. 17/2018 wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
+(2) Das Bundesgesetz BGBl. I Nr. 39/2020 dient dem Wirksamwerden der Verordnung (EU) 2019/518 zur Änderung der Verordnung (EG) Nr. 924/2009 in Bezug auf Entgelte für grenzüberschreitende Zahlungen in der Union und Entgelte für Währungsumrechnungen, ABl. Nr. L 91 vom 29.03.2019 S. 36.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR40201261","since":"2018-06-01"} -->
