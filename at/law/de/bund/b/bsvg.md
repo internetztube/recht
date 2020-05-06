@@ -5462,12 +5462,6 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 7/2019**
 § 367. § 152 Abs. 1 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2019 tritt mit 1. Jänner 2019 in Kraft.
 
-## § 368
-<!-- {"label":"§ 368","id":"NOR40217523","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
-
-**Schlussbestimmung zu Art. 16 des Bundesgesetzes BGBl. I Nr. 104/2019**
-§ 368. Die §§ 2 Abs. 2, 3 Abs. 2, 20 Abs. 1 und 3, 23 Abs. 5, 30 Abs. 4, 33 Abs. 1, 108 und 182 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 treten mit 1. Juli 2020 in Kraft.
-
 ## § 369
 <!-- {"label":"§ 369","id":"NOR40221239","since":"2020-03-22","amended_by":"BGBl. I Nr. 21/2020"} -->
 
@@ -5493,6 +5487,23 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (4) Bei Hinterbliebenenpensionen, für die sich am 31. Dezember 2019 durch die Anwendung des § 136 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, ist abweichend von den Abs. 1 und 2 die mit dem Hundertsatz von 60 bemessene Pension mit dem Anpassungsfaktor für das Kalenderjahr 2020 zu vervielfachen.
 (5) Abweichend von § 141 Abs. 2 sind die Ausgleichszulagenrichtsätze einschließlich der Richtsatzerhöhung für Kinder für das Kalenderjahr 2020 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,036 zu vervielfachen.
 (6) Rechtsträger, die Leistungen nach Abs. 2 dritter Satz auszahlen, haben die Höhe dieser Leistungen dem Versicherungsträger mitzuteilen, wenn dieser für die gesetzliche Pension leistungszuständig ist. Der Versicherungsträger hat sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
+
+## § 371
+<!-- {"label":"§ 371","id":"NOR40223076","since":"2020-05-06","amended_by":"BGBl. I Nr. 31/2020"} -->
+
+**Schlussbestimmung zu Art. 16 des Bundesgesetzes BGBl. I Nr. 104/2019**
+§ 371. Die §§ 2 Abs. 2, 3 Abs. 2, 20 Abs. 1 und 3, 23 Abs. 5, 30 Abs. 4, 33 Abs. 1, 108 und 182 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 treten mit 1. Juli 2020 in Kraft.
+
+## § 372
+<!-- {"label":"§ 372","id":"NOR40223077","since":"2020-05-06","amended_by":"BGBl. I Nr. 31/2020"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 31/2020**
+§ 372. (1) Kann ein Antrag auf Leistungen aus dem Versicherungsfall der Erwerbsunfähigkeit mangels Begutachtung auf Grund bestehender Einschränkungen im Zusammenhang mit der COVID-19-Pandemie seitens des Pensionsversicherungsträgers bzw. ein entsprechendes Verfahren vor den Arbeits- und Sozialgerichten derzeit nicht entschieden werden, ist dem Leistungsbezieher/der Leistungsbezieherin die zuletzt bezogene, zeitlich befristete Leistung aus der Kranken- oder Pensionsversicherung weiter zu gewähren. Der Weiterbezug der bisherigen Leistung kann für die Dauer der COVID-19-Pandemie bis längstens 31. Mai 2020 erfolgen. Dauert die COVID-19-Krisensituation über den 31. Mai 2020 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum längstens bis zum 31. Dezember 2020 verlängern. (Anm. 1)
+(2) Über die Bestimmung des § 77 hinaus sind Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung auch zu gewähren, wenn die Erkrankung bis längstens 31. Mai 2020 eintritt. Dauert die COVID-19-Krisensituation über den 31. Mai 2020 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum längstens bis zum 31. Dezember 2020 verlängern. (Anm. 1)
+(3) Die auf Grund des Abs. 2 ausgewiesenen tatsächlichen Kosten sind dem Krankenversicherungsträger vom Bund aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 31. Dezember 2020 hinaus ist ausgeschlossen.
+(4) Abweichend von den §§ 78 Abs. 4 Z 1 und 119 Abs. 2 Z 1 besteht rückwirkend ab dem 11. März 2020 für die Dauer der COVID-19-Pandemie, längstens jedoch bis zum 31. Dezember 2020, die Anspruchsberechtigung für Kinder und Enkel längstens bis zum 27. Lebensjahr und sechs Monaten.
+(___________
+Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
