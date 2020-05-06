@@ -139,7 +139,7 @@ alle Auskünfte über die von ihnen gesetzten Maßnahmen zu erteilen.
 einschließlich diagnostischer und therapeutischer Verrichtungen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40221518","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40222980","since":"2020-05-06","amended_by":"BGBl. I Nr. 33/2020"} -->
 
 **Rettungssanitäter**
 § 9. (1) Der Tätigkeitsbereich des Rettungssanitäters umfasst:
@@ -147,6 +147,7 @@ einschließlich diagnostischer und therapeutischer Verrichtungen.
 - 2. die Übernahme sowie die Übergabe des Patienten oder der betreuten Person im Zusammenhang mit einem Transport,
 - 3. Hilfestellung bei auftretenden Akutsituationen einschließlich der Verabreichung von Sauerstoff,
 - 3a. Durchführung von Abstrichen aus Nase und Rachen zu diagnostischen Zwecken im Kontext insbesondere einer Pandemie,
+- 3b. Blutentnahme aus der Kapillare zur Bestimmung von Antikörpern im Kontext einer Pandemie,
 - 4. eine qualifizierte Durchführung von lebensrettenden Sofortmaßnahmen sowie
 - 5. die sanitätsdienstliche Durchführung von Sondertransporten.
 (2) Lebensrettende Sofortmaßnahmen im Sinne des Abs. 1 Z 4 sind insbesondere
@@ -874,7 +875,7 @@ vor In-Kraft-Treten dieses Bundesgesetzes erfolgreich absolviert wurden, sind au
 § 63. Von Einrichtungen gemäß § 23 Abs. 1 an Sanitäter im Sinne dieses Bundesgesetzes ausgestellte Ausweise gelten als Berufs- bzw. Tätigkeitsausweis im Sinne des § 24 bis zum Ablauf des 31. Dezember 2010.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40222421","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 64","id":"NOR40222981","since":"2020-05-06","amended_by":"BGBl. I Nr. 33/2020"} -->
 
 **5. Hauptstück**
 **In-Kraft-Treten und Vollziehung**
@@ -887,7 +888,7 @@ vor In-Kraft-Treten dieses Bundesgesetzes erfolgreich absolviert wurden, sind au
 (6) Das Inhaltsverzeichnis und § 2b samt Überschrift in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (7) § 25 Abs. 6 und 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 1. Juli 2018 in Kraft.
 (8) Mit 1. Juli 2018 treten § 16 Abs. 1 Z 1 und § 25 Abs. 7 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
-(9) § 9 Abs. 1 Z 3a, § 14 Abs. 4, § 26 Abs. 4 und § 43 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 gelten nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19); Berechtigungen auf Grund dieser Bestimmungen bestehen noch weiter, längstens bis zum Ablauf des 31. März 2021. In die Fristen zur Aufrechterhaltung der Berufs- und Tätigkeitsberechtigungen wird der Zeitraum von 22. März 2020 bis 21. März 2021 nicht eingerechnet.
+(9) § 9 Abs. 1 Z 3a, § 14 Abs. 4, § 26 Abs. 4 und § 43 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 sowie § 9 Abs. 1 Z 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2020 gelten nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19); Berechtigungen auf Grund dieser Bestimmungen bestehen noch weiter, längstens bis zum Ablauf des 31. März 2021. In die Fristen zur Aufrechterhaltung der Berufs- und Tätigkeitsberechtigungen wird der Zeitraum von 22. März 2020 bis 21. März 2021 nicht eingerechnet.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40027506","since":"2002-07-01"} -->
