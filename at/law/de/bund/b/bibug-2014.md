@@ -974,10 +974,11 @@ language_status: "official"
 § 67d. § 43 Abs. 2 Z 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 tritt mit 1. Juli 2019 in Kraft.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40155985","since":"2014-01-01"} -->
+<!-- {"label":"§ 68","id":"NOR40223092","since":"2020-05-06","amended_by":"BGBl. I Nr. 32/2020"} -->
 
 **Außer-Kraft-Treten**
-§ 68. Das Bilanzbuchhaltungsgesetz, BGBl. I Nr. 161/2006, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 32/2012, tritt mit 31. Dezember 2013 außer Kraft.
+§ 68. (1) Das Bilanzbuchhaltungsgesetz, BGBl. I Nr. 161/2006, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 32/2012, tritt mit 31. Dezember 2013 außer Kraft.
+(2) § 75 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2020 tritt mit 31. Dezember 2020 außer Kraft.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40194375","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
@@ -1079,6 +1080,23 @@ language_status: "official"
 § 74. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft betraut.
 (2) Mit der Vollziehung des § 49 Abs. 5, 3. und 4. Satz ist der Bundesminister für Inneres betraut.
 (3) (Verfassungsbestimmung) Mit der Vollziehung des § 52j Abs. 1 und § 52k Abs. 1 und 3 ist die Bundesregierung betraut.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR40223093","since":"2020-05-06","amended_by":"BGBl. I Nr. 32/2020"} -->
+
+**Sonderregelungen – COVID-19**
+§ 75. (1) Nachfolgende gesetzliche Fristen werden im Zeitraum von 16. März 2020 bis zum Ablauf des 31. Mai 2020 gehemmt und laufen ab dem 1. Juni 2020 oder, im Falle einer Verlängerung gemäß Abs. 4, ab diesem Zeitpunkt, weiter, wenn die Frist mit Ablauf des 16. März 2020 noch nicht abgelaufen war oder der Beginn des Fristenlaufs in die Zeit von 16. März 2020 bis zum Ablauf des 31. Mai 2020 fällt:
+- 1. Die Frist gemäß § 7 Abs. 3 betreffend den Zeitraum, der seit der Ablegung der Fachprüfung vergangen ist,
+- 2. die Frist betreffend die Abhängigkeit der Bestellung von der neuerlichen Ablegung der mündlichen Fachprüfung gemäß § 25 Abs. 3,
+- 3. die Frist betreffend die Neubestellung des Geschäftsführers gemäß § 28 Abs. 4,
+- 4. die Frist für die Dauer einer Vertretung gemäß § 40 Abs. 4,
+- 5. die Frist für die persönliche Wiederaufnahme der Berufstätigkeit gemäß § 40 Abs. 9,
+- 6. die Frist für die persönliche Wiederaufnahme einer Berufstätigkeit gemäß § 41 Abs. 6 Z 3 und § 41 Abs. 8,
+- 7. die Frist betreffend die Bekanntgabe von Änderungen gemäß § 42 und
+- 8. die Frist von sechs Monaten betreffend die Beseitigung eines den Widerruf begründenden Umstands gemäß § 58 Abs. 2.
+(2) Der Ablauf der Befristungen der Bescheide, mit denen Ausbildungsinstitute durch die Behörde eine Anerkennung ihrer Prüfungen als erfolgreich abgelegte Fachprüfungen im Sinne dieses Bundesgesetzes nach § 13 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 erhalten haben und die im Zeitpunkt des Inkrafttretens dieser Bestimmung noch nicht abgelaufen sind, wird bis 31. Dezember 2020 gehemmt.
+(3) Die jährliche Fortbildungsverpflichtung gemäß § 33 Abs. 3 wird für das Kalenderjahr 2020 um die Hälfte reduziert.
+(4) Der Bundesminister für Digitalisierung und Wirtschaftsstandort wird ermächtig, durch Verordnung die in Abs. 1 und 2 angeordnete Hemmung von Fristen zu verlängern, zu verkürzen oder weitere allgemeine Ausnahmen von der Hemmung vorzusehen, soweit dies erforderlich ist, Nachteilen aufgrund der COVID-19-Pandemie entgegenzuwirken.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195156","since":"2017-07-27"} -->
