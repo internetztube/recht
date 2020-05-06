@@ -625,7 +625,7 @@ in der Arbeiterkammer Burgenland neun Mitglieder an.
 (8) Der Kontrollausschuß kann durch Beschluß eine Geschäftsaufteilung zum Zweck der Vorbereitung von Prüfungsberichten in einzelnen Sachbereichen festlegen. Dieser Beschluß bedarf der Mehrheit von vier Fünftel aller Mitglieder des Kontrollausschusses.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12105832","since":"1992-01-01"} -->
+<!-- {"label":"§ 60","id":"NOR40223018","since":"2020-05-06","amended_by":"BGBl. I Nr. 28/2020"} -->
 
 **Geschäftsordnung**
 § 60. (1) Die Organe der Arbeiterkammer führen ihre Geschäfte gemäß der von der Vollversammlung zu erlassenden Geschäftsordnung. Der Inhalt der Geschäftsordnung darf der von der Bundesarbeitskammer zu erlassenden Rahmengeschäftsordnung für die Arbeiterkammern nicht widersprechen. Die Geschäftsordnung und ihre Abänderungen bedürfen zur Rechtswirksamkeit der Genehmigung der Bundesarbeitskammer.
@@ -633,7 +633,8 @@ in der Arbeiterkammer Burgenland neun Mitglieder an.
 - 1. die Übertragung von Aufgaben an das Kammerbüro zur eigenständigen Besorgung durch Beschluß des jeweiligen Organs,
 - 2. die Beiziehung von Auskunftspersonen, Kammerangestellten und sonstigen Personen zu Sitzungen von Organen zum Zwecke der Beratung oder Auskunftserteilung, sofern in diesem Bundesgesetz nicht eine andere Vorgangsweise vorgesehen ist,
 - 3. die Aufgaben der Personalkommission (§ 79),
-- 4. Ordnungsvorschriften betreffend die Einbringung von Wahlvorschlägen gemäß §§ 48 bis 50.
+- 4. Ordnungsvorschriften betreffend die Einbringung von Wahlvorschlägen gemäß §§ 48 bis 50,
+- 5. die Beschlussfassung von Organen im Umlaufweg und das dabei einzuhaltende Verfahren, wobei die Beschlussfassung im Umlaufweg der Zustimmung aller Mitglieder bedarf.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40114698","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
@@ -1033,8 +1034,15 @@ Z 1 gilt nicht, wenn der (ehemalige) Arbeitnehmer infolge der Einführung von Pe
 **Gebührenfreiheit**
 § 99. Der gesamte Schriftverkehr der Arbeiterkammern und der Bundesarbeitskammer mit den in § 93 genannten Behörden, Ämtern und Körperschaften, ausgenommen im gerichtlichen Verfahren, ist von Stempel- und Rechtsgebühren des Bundes befreit.
 
+## § 99a
+<!-- {"label":"§ 99a","id":"NOR40223020","since":"2020-05-06","amended_by":"BGBl. I Nr. 28/2020"} -->
+
+**Sonderbestimmung in Zusammenhang mit COVID-19**
+§ 99a. (1) Abweichend von §§ 54 Abs. 4 dritter Satz und 85 Abs. 3 erster Satz können Beschlüsse im Umlaufweg gefasst werden, wobei die Beschlussfassung im Umlaufweg der Zustimmung aller Mitglieder bedarf.
+(2) Abweichend von §§ 52 Abs. 1 und 82 Abs. 1 kann die im ersten Halbjahr 2020 abzuhaltende Vollversammlung bzw. Hauptversammlung im 2. Halbjahr 2020 stattfinden oder mit der im 2. Halbjahr abzuhaltenden Vollversammlung bzw. Hauptversammlung zusammengelegt werden. Abweichend von § 66 Abs. 2 ist der beschlossene Rechnungsabschluss für das Haushaltsjahr 2019 der Aufsichtsbehörde unverzüglich nach Beschlussfassung vorzulegen. In diesem Zusammenhang hat der Vorstand den Rechnungsabschluss jedenfalls bis spätestens 30. September 2020 zu beschließen und unverzüglich der Aufsichtsbehörde zur Kenntnis zu übermitteln.
+
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40202554","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 100","id":"NOR40223019","since":"2020-05-06","amended_by":"BGBl. I Nr. 28/2020"} -->
 
 **Abschnitt 13**
 **Inkrafttreten, Übergangsbestimmungen und Vollziehung**
@@ -1055,6 +1063,7 @@ Z 1 gilt nicht, wenn der (ehemalige) Arbeitnehmer infolge der Einführung von Pe
 (14) § 61 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 tritt mit 1. Jänner 2010 in Kraft.
 (15) §§ 78 Abs. 6 und 102 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 treten mit 1. Jänner 2015 in Kraft.
 (16) § 17a Abs. 4 und 5, § 33 Abs. 3 und 4, § 34 Abs. 2 und 4, § 45 sowie § 92 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 18 Abs. 5 tritt mit Ablauf des Tages der Kundmachung außer Kraft.
+(17) §§ 60 Abs. 2 und 99a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. § 99a tritt mit 31. Dezember 2020 außer Kraft.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12105873","since":"1992-01-01"} -->
