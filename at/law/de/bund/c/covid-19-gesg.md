@@ -40,8 +40,9 @@ language_status: "official"
 (2) Abweichend von § 277 Abs. 1 UGB sind die dort genannten sowie sämtliche gleichzeitig offenzulegenden Unterlagen spätestens zwölf Monate nach dem Bilanzstichtag einzureichen. Abweichend von § 277 Abs. 2 UGB hat die Veröffentlichung spätestens zwölf Monate nach dem Bilanzstichtag zu erfolgen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40222714","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40223000","since":"2020-05-06","amended_by":"BGBl. I Nr. 30/2020"} -->
 
 § 4. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (2) § 1 und § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 treten mit 22. März 2020 in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (3) § 3a tritt mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 24/2020 in Kraft und ist auf Unterlagen der Rechnungslegung anzuwenden, bei denen die Frist für die Aufstellung nach § 222 Abs. 1 UGB am 16. März 2020 noch nicht abgelaufen ist. Die Bestimmung tritt mit Ablauf des 31. Dezember 2020 außer Kraft und ist auf Unterlagen der Rechnungslegung für Bilanzstichtage letztmalig anzuwenden, die vor dem 1. August 2020 liegen.
+(4) § 2 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2020 tritt mit 22. März 2020 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
