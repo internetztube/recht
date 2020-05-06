@@ -1011,6 +1011,15 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (6) Die Zeit des Frühkarenzurlaubs ist in dienst- und besoldungsrechtlicher Hinsicht wie eine Karenz nach dem VKG zu behandeln.
 (7) Die Inanspruchnahme eines Frühkarenzurlaubs durch eine Person für dasselbe Kind (dieselben Kinder) ist nur einmal zulässig.
 
+## § 29p
+<!-- {"label":"§ 29p","id":"NOR40223085","since":"2020-05-06","amended_by":"BGBl. I Nr. 31/2020"} -->
+
+**Dienstfreistellung wegen Zugehörigkeit zur COVID-19-Risikogruppe**
+§ 29p. (1) Auf die Vertragsbedienstete oder den Vertragsbediensteten ist § 258 Abs. 1 bis 3 des Beamten-Kranken-und Unfallversicherungsgesetzes – B-KUVG, BGBl. Nr. 200/1967, sinngemäß anzuwenden.
+(2) Soweit ein Dritter, dem die oder der Vertragsbedienstete zur Dienstleistung zugewiesen ist, gegenüber dem Dienstgeber zum Ersatz oder zur Übernahme des Personalaufwands verpflichtet ist, ruht diese Verpflichtung für die Dauer einer Dienstfreistellung nach Abs. 1.
+(3) Die Verpflichtung zur Bemessung, Berechnung und Zahlbarstellung der Bezüge und von sonstigen Geldleistungen bleibt von Abs. 2 unberührt.
+(4) Abweichend von § 1 ist Abs. 1 auch auf andere Personen in einem vertraglichen Dienst- oder Ausbildungsverhältnis zum Bund anzuwenden.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40212494","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
@@ -4208,7 +4217,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40222660","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 100","id":"NOR40223084","since":"2020-05-06","amended_by":"BGBl. I Nr. 31/2020"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4557,6 +4566,7 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 (92) In der Fassung des 3. COVID-19-Gesetzes, BGBl. I Nr. 24/2020, treten in Kraft:
 - 1. der den § 35a betreffende Eintrag im Inhaltsverzeichnis und § 35a samt Überschrift mit dem der Kundmachung folgenden Tag. Sie treten mit Ablauf des 31. Dezember 2020 außer Kraft. Dauert die COVID-19 Krisensituation über den 30. April 2020 hinaus an, so hat die Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport durch Verordnung den in § 35a festgesetzten Endtermin 30. April 2020 zu verlängern, nicht jedoch über den 31. Dezember 2020 hinaus.
 - 2. § 90a Abs. 6 mit dem der Kundmachung folgenden Tag. § 90a Abs. 6 tritt mit Ablauf des 30. Juni 2021 außer Kraft.
+(93) Der den § 29p betreffende Eintrag im Inhaltsverzeichnis und § 29p samt Überschrift treten mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 31/2020 folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
