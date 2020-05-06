@@ -316,6 +316,15 @@ Spätere Vorrückungen sind sowohl beim Monatsbezug gemäß Z 1 als auch bei dem
 **Bezüge während einer Wiedereingliederungsteilzeit**
 § 12j. Einer Beamtin oder einem Beamten, der oder dem eine Herabsetzung der regelmäßigen Wochendienstzeit nach § 50f BDG 1979 (Wiedereingliederungsteilzeit) gewährt wurde, gebührt der Monatsbezug in jenem Ausmaß, das der Beamtin oder dem Beamten bei Anwendung des § 13c gebühren würde, mindestens jedoch im tatsächlichen Beschäftigungsausmaß.
 
+## § 12k
+<!-- {"label":"§ 12k","id":"NOR40223081","since":"2020-05-06","amended_by":"BGBl. I Nr. 31/2020"} -->
+
+**Dienstfreistellung wegen Zugehörigkeit zur COVID-19-Risikogruppe**
+§ 12k. (1) Auf die Beamtin oder den Beamten ist § 258 Abs. 1 bis 3 des Beamten-Kranken-und Unfallversicherungsgesetzes – B-KUVG, BGBl. Nr. 200/1967, sinngemäß anzuwenden.
+(2) Soweit ein Dritter, dem die Beamtin oder der Beamte zur Dienstleistung zugewiesen ist, gegenüber dem Dienstgeber zum Ersatz oder zur Übernahme des Personalaufwands verpflichtet ist, ruht diese Verpflichtung für die Dauer einer Dienstfreistellung nach Abs. 1.
+(3) Die Verpflichtung zur Bemessung, Berechnung und Zahlbarstellung der Bezüge und von sonstigen Geldleistungen bleibt von Abs. 2 unberührt.
+(4) Abweichend von § 1 ist Abs. 1 auch auf andere Personen in einem öffentlich-rechtlichen Dienst- oder Ausbildungsverhältnis zum Bund anzuwenden.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40031043","since":"2013-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
@@ -5796,7 +5805,7 @@ mit 1. Jänner 2020 um 2,25 v.H., mindestens jedoch um 50,0 € und werden sodan
 § 174a. Soweit dieses Bundesgesetz Mitwirkungsbefugnisse der Bundesregierung oder der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport bei Rechtsakten anderer Behörden vorsieht, beziehen sich diese nicht auf Rechtsakte der Bundespräsidentin oder des Bundespräsidenten, der Präsidentin oder des Präsidenten des Nationalrates, der Präsidentin oder des Präsidenten des Verfassungsgerichtshofes, der Präsidentin oder des Präsidenten des Verwaltungsgerichtshofes, der Präsidentin oder des Präsidenten des Rechnungshofes und der oder des Vorsitzenden der Volksanwaltschaft.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40222644","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 175","id":"NOR40223080","since":"2020-05-06","amended_by":"BGBl. I Nr. 31/2020"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -6263,6 +6272,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 5. § 12c Abs. 6, § 13e Abs. 1, 2, 4 und 8, § 61 Abs. 6, § 65 Abs. 4, Abschnitt VIa und § 175 Abs. 96 mit dem der Kundmachung folgenden Tag,
 - 6. § 169f Abs. 2 mit dem der Kundmachung folgenden Tag; über bereits eingebrachte Anträge hat die nach dem Inkrafttreten zuständige Dienstbehörde zu entscheiden, wobei die Frist nach § 73 Abs. 1 AVG mit dem Inkrafttreten unterbrochen wird.
 (100) § 61 Abs. 6 in der Fassung des 3. COVID-19-Gesetzes (Anm.: richtig 4. COVID-19-Gesetzes), BGBl. I Nr. 24/2020, tritt hinsichtlich der Wortfolge „am Dienstag nach Pfingsten sowie“ mit 28. Dezember 2019 in Kraft und mit Ablauf des 31. August 2020 außer Kraft.
+(101) § 12k samt Überschrift tritt mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 31/2020 folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
