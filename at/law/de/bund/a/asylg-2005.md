@@ -713,7 +713,7 @@ Gegen den Entzug ist ein Rechtsmittel nicht zulässig.
 (4) Ein Antrag gemäß Abs. 1 Z 3 ist als unzulässig zurückzuweisen, wenn eine einstweilige Verfügung nach §§ 382b oder 382e EO nicht vorliegt oder nicht erlassen hätte werden können.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40198446","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 58","id":"NOR40222988","since":"2020-05-06","amended_by":"BGBl. I Nr. 29/2020"} -->
 
 **2. Abschnitt:**
 **Verfahren zur Erteilung von Aufenthaltstiteln**
@@ -728,6 +728,7 @@ Gegen den Entzug ist ein Rechtsmittel nicht zulässig.
 (3) Das Bundesamt hat über das Ergebnis der von Amts wegen erfolgten Prüfung der Erteilung eines Aufenthaltstitels gemäß §§ 55 und 57 im verfahrensabschließenden Bescheid abzusprechen.
 (4) Das Bundesamt hat den von Amts wegen erteilten Aufenthaltstitel gemäß §§ 55 oder 57 auszufolgen, wenn der Spruchpunkt (Abs. 3) im verfahrensabschließenden Bescheid in Rechtskraft erwachsen ist. Abs. 11 gilt.
 (5) Anträge auf Erteilung eines Aufenthaltstitels gemäß §§ 55 bis 57 sowie auf Verlängerung eines Aufenthaltstitels gemäß § 57 sind persönlich beim Bundesamt zu stellen. Soweit der Antragsteller nicht selbst handlungsfähig ist, hat den Antrag sein gesetzlicher Vertreter einzubringen.
+(5a) Solange aufgrund von Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 getroffen werden, die Bewegungsfreiheit oder der zwischenmenschliche Kontakt eingeschränkt ist, sind Anträge auf Verlängerung eines Aufenthaltstitels gemäß § 57 abweichend von Abs. 5 nicht persönlich, sondern postalisch oder auf elektronischem Wege beim Bundesamt einzubringen. Bei Stattgebung des Antrags kann der Aufenthaltstitel abweichend von Abs. 12 auch zu eigenen Handen zugestellt werden.
 (6) Im Antrag ist der angestrebte Aufenthaltstitel gemäß §§ 55 bis 57 genau zu bezeichnen. Ergibt sich auf Grund des Antrages oder im Ermittlungsverfahren, dass der Drittstaatsangehörige für seinen beabsichtigten Aufenthaltszweck einen anderen Aufenthaltstitel benötigt, so ist er über diesen Umstand zu belehren; § 13 Abs. 3 AVG gilt.
 (7) Wird einem Antrag auf Erteilung eines Aufenthaltstitels gemäß §§ 55, 56 oder 57 stattgegeben, so ist dem Fremden der Aufenthaltstitel auszufolgen. Abs. 11 gilt.
 (8) Wird ein Antrag auf Erteilung eines Aufenthaltstitels gemäß §§ 55, 56 oder 57 zurück- oder abgewiesen, so hat das Bundesamt darüber im verfahrensabschließenden Bescheid abzusprechen.
@@ -880,11 +881,11 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40214625","since":"2019-06-20","amended_by":"BGBl. I Nr. 53/2019"} -->
+<!-- {"label":"§ 73","id":"NOR40222989","since":"2020-05-06","amended_by":"BGBl. I Nr. 29/2020"} -->
 
 **Zeitlicher Geltungsbereich**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
-(2) Das Bundesgesetz über die Gewährung von Asyl (Asylgesetz 1997 AsylG), BGBl. I Nr. 76/1997 tritt mit Ausnahme des § 42 Abs. 1 mit Ablauf des 31. Dezember 2005 außer Kraft.
+(2) Das Bundesgesetz über die Gewährung von Asyl (Asylgesetz 1997 – AsylG), BGBl. I Nr. 76/1997 tritt mit Ausnahme des § 42 Abs. 1 mit Ablauf des 31. Dezember 2005 außer Kraft.
 (Anm.: Abs. 3 durch Art. 2 § 2 Abs. 1 Z 31, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (4) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit In-Kraft-Treten dieses Bundesgesetzes in Kraft gesetzt werden.
 (5) § 2 Abs. 1 Z 24, § 4 Abs. 5, § 5 Abs. 1 letzter Satz und 3, § 7 Abs. 2, § 14 Abs. 1 und 4, § 15, § 17 Abs. 6 bis 8, § 18 Abs. 1, § 19 Abs. 5 und 6, § 20 Abs. 2 bis 4, § 22, § 23 Abs. 3, § 24 Abs. 1 und Abs. 3, § 25 Abs. 2, § 26 Abs. 3 Z 2, § 27, § 28 Abs. 3, § 29 Abs. 3 und 4, § 32 Abs. 3, § 33, § 34 Abs. 3 und 5, die Überschrift zum 5. Abschnitt des 4. Hauptstücks, § 36 samt Überschrift, § 37 samt Überschrift, § 38 samt Überschrift, § 39, die Überschrift zum 6. Abschnitt des 4. Hauptstücks, § 40 samt Überschrift, § 41 samt Überschrift, § 42 samt Überschrift, § 47 Abs. 1, § 54, § 55 Abs. 6, § 56 Abs. 1 und 2, § 57 Abs. 6 und 8, die Überschrift zum 1. Abschnitt des 8. Hauptstücks, § 58 Abs. 1, § 60 Abs. 3 und 5, § 61 samt Überschrift, § 62 samt Überschrift, § 72 samt Überschrift und § 75 Abs. 1 und 7 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 treten mit 1. Juli 2008 in Kraft.
@@ -904,6 +905,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (19) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 145/2017 sind so zu verstehen, dass sie sich auf jene Fassung der Bestimmungen dieses Bundesgesetzes beziehen, die sie durch das Bundesgesetz, mit dem ein Integrationsgesetz und ein Anti-Gesichtsverhüllungsgesetz erlassen sowie das Niederlassungs- und Aufenthaltsgesetz, das Asylgesetz 2005, das Fremdenpolizeigesetz 2005, das Staatsbürgerschaftsgesetz 1985 und die Straßenverkehrsordnung 1960 geändert werden, BGBl. I Nr. 68/2017, erhalten.
 (20) Die §§ 2 Abs. 1 Z 22, 2 Abs. 4, 4a, 7 Abs. 2 und 2a, 15b Abs. 1, 3 und 4, 15c Abs. 1, 17 Abs. 3, 17a, 28 Abs. 2, 35 Abs. 1, 55 Abs. 1 Z 2, 68 Abs. 1, 72 Z 4, 75 Abs. 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit 1. September 2018 in Kraft. § 70 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 tritt rückwirkend mit 1. Jänner 2018 in Kraft. Die §§ 50 Abs. 2 und 3, 51 Abs. 3, 51a Abs. 2 und 52 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit 1. Jänner 2019 in Kraft.
 (21) § 29 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2019 tritt mit 1. Jänner 2021 in Kraft. Wird der in § 2 Abs. 3 Z 2 BBU-Errichtungsgesetz, BGBl. I Nr. 53/2019, festgelegte Zeitpunkt mit einer Verordnung gemäß § 2 Abs. 4 BBU-Errichtungsgesetz verschoben, gilt § 29 Abs. 4 und 5 bis zu dem in dieser Verordnung festgelegten Zeitpunkt in der Fassung vor dem Bundesgesetz BGBl. I Nr. 53/2019 weiter.
+(22) § 58 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40067776","since":"2006-01-01"} -->
