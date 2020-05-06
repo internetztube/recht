@@ -578,7 +578,7 @@ bezieht.
 (2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1991) beträgt zwei Jahre.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40222333","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 38a","id":"NOR40223014","since":"2020-05-06","amended_by":"BGBl. I Nr. 28/2020"} -->
 
 **ABSCHNITT IIa**
 **Familienhärteausgleich**
@@ -596,6 +596,24 @@ bezieht.
 - 6. die Geltungsdauer.
 (7) Abweichend von Abs. 3 sollen aufgrund des außerordentlichen COVID-19 Krisengeschehens auch Subsidiär Schutzberechtigte gemäß § 8 Asylgesetz 2005 in der geltenden Fassung eine finanzielle Zuwendung auf Basis der zu erlassenden Richtlinie erhalten können.
 (8) Zur effektiven Umsetzung der Ziele dieser finanziellen Zuwendungen können auch die Länder unter entsprechender Abgeltung ihrer administrativen Aufwendungen betraut werden. Dabei sind insbesondere auch datenschutzrechtliche Regelungen beachtlich.
+(9) Dem Familienhärteausgleich werden zusätzlich zu den Mitteln gem. Abs.5 einmalig aus dem COVID-19-Krisenbewältigungsfonds 30 Mio. Euro bereitgestellt. Mit diesen Mitteln sollen Eltern, die mit Stichtag 28. Februar arbeitslos gemäß § 12 AlVG waren und Arbeitslosengeld oder Notstandshilfe bezogen haben, für ihre Kinder eine finanzielle Unterstützung zur Bewältigung von Mehraufwendungen aufgrund der Pandemiefolgen erhalten können. Anspruchsberechtigt sind Eltern mit Hauptwohnsitz in Österreich, wenn zumindest für ein Kind im Haushalt Familienbeihilfe bezogen wird. Ausgenommen sind Eltern, die Sozialhilfe oder Mindestsicherung beziehen. Als Zuwendung werden gewährt: 50 Euro pro Kind und Monat für maximal drei Monate. Die Zuwendung wird einmalig ausbezahlt und ist nicht rückzahlbar.
+(10) Die Bundesministerin für Arbeit, Familie und Jugend hat im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz per Richtlinie näher zu bestimmen, unter welchen Voraussetzungen diese Bundesmittel eingesetzt werden können. Die Richtlinie hat insbesondere folgende Punkte zu enthalten:
+- 1. Rechtsgrundlagen, Ziele,
+- 2. den Gegenstand der finanziellen Zuwendung,
+- 3. die persönlichen und sachlichen Voraussetzungen für das Erlangen einer finanziellen Zuwendung,
+- 4. das Ausmaß und die Art der Sach- oder Geldleistung,
+- 5. das Verfahren,
+- 6. die Geltungsdauer.
+(11) Verbleibende Mittel aus dem Familienhärteausgleich gemäß Abs. 9 werden dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zur Verfügung gestellt. Aus diesen Mitteln sollen Eltern, die Bezieherinnen oder Bezieher von Leistungen der Sozialhilfe oder Mindestsicherung sind, für ihre Kinder eine Unterstützung zur Bewältigung von Mehraufwendungen aufgrund der Pandemiefolgen erhalten können.
+(12) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat im Einvernehmen mit der Bundesministerin für Arbeit, Familie und Jugend per Richtlinie näher zu bestimmen, unter welchen Voraussetzungen diese Bundesmittel eingesetzt werden können. Die Richtlinie hat insbesondere folgende Punkte zu enthalten:
+- 1. Rechtsgrundlagen, Ziele,
+- 2. den Gegenstand der finanziellen Zuwendung,
+- 3. die persönlichen und sachlichen Voraussetzungen für das Erlangen einer finanziellen Zuwendung,
+- 4. das Ausmaß und die Art der Sach- oder Geldleistung,
+- 5. das Verfahren,
+- 6. die Geltungsdauer.
+(13) Mit der Umsetzung der Ziele dieser finanziellen Zuwendungen gem. Abs. 11 können auch die Länder betraut werden. Dabei sind insbesondere auch datenschutzrechtliche Regelungen beachtlich und ist sicherzustellen, dass auf Grund der Abs. 11 bzw. 12 ausbezahlte Mittel nicht auf andere Leistungen der Sozialhilfe oder Mindestsicherung angerechnet werden.
+(14) Zuwendungen gemäß Abs. 9 und 11 können nicht an Personen gewährt werden, die eine Zuwendung aus dem Fonds gemäß Abs. 5 erhalten haben.
 
 ## § 38b
 <!-- {"label":"§ 38b","id":"NOR12095431","since":"1988-01-01","amended_by":"BGBl. Nr. 604/1987"} -->
@@ -1161,7 +1179,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40222334","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 55","id":"NOR40223015","since":"2020-05-06","amended_by":"BGBl. I Nr. 28/2020"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1238,8 +1256,9 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (41) §§ 10a Abs. 1, 11 Abs. 1, 12 Abs. 1, 13, 14 Abs. 1, 25, 26 Abs. 4, 30e Abs. 1 und 2, 30f Abs. 2, 4 und 7, 30h Abs. 2 und 3, 30j Abs. 2, 30p Abs. 1 und 3, 31c Abs. 2, 3 und 4, 31d Abs. 4, 31e, 43 Abs. 1, 44 Abs. 2 sowie 46a Abs. 1, Abs. 2 Z 3 und 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 (Anm.: Abs. 42 wurde nicht vergeben)
 (43) §§ 5 Abs. 1 und 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 sind nur in Bezug auf das Kalenderjahr 2020 anzuwenden.
-(Anm.: Abs. 44 wurde nicht vergeben)
-(45) § 38a Abs. 3 sowie 5 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Veröffentlichung dieses Bundesgesetzes folgenden Tag in Kraft.
+(44) § 38a Abs. 3 sowie 5 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Veröffentlichung dieses Bundesgesetzes folgenden Tag in Kraft.
+(45) §§ 2 Abs. 9 und 6 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2020 treten mit 1. März 2020 in Kraft.
+(46) § 38a Abs. 9 bis 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2020 treten mit dem der Veröffentlichung dieses Bundesgesetzes folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
