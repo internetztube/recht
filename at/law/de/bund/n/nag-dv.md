@@ -65,13 +65,14 @@ language_status: "official"
 (6) Soweit dies der Entwicklungsstand der Person oder körperliche Gegebenheiten indizieren, sind Abweichungen von Abs. 4 zulässig.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40129629","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"§ 2b","id":"NOR40223234","since":"2020-05-09","amended_by":"BGBl. II Nr. 206/2020"} -->
 
 **Papillarlinienabdrücke**
 § 2b. (1) Fremde, die einen Aufenthaltstitel beantragen, haben bei der Abnahme der Papillarlinienabdrücke mitzuwirken.
 (2) Es sind die flachen Abdrücke aller Finger der rechten und linken Hand abzunehmen, soweit nicht die Abs. 3 bis 5 zur Anwendung gelangen.
 (3) Stehen der Erfassung der Papillarlinienabdrücke aller Finger beider Hände nicht bloß für einen kurzen Zeitraum oder dauerhaft Hinderungsgründe entgegen, ist der Aufenthaltstitel ohne dieses biometrische Merkmal auszustellen.
 (4) Ist ein Hinderungsgrund gemäß Abs. 3 für die zuständige Behörde nicht offenkundig, hat der Antragsteller diesen auf Verlangen der Behörde durch amtsärztliches Gutachten glaubhaft zu machen.
+(4a) Solange auf Grund von Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 getroffen werden, die Bewegungsfreiheit oder der zwischenmenschliche Kontakt eingeschränkt ist, kann die Behörde bei Verlängerungs- und Zweckänderungsanträgen von der Abnahme der Papillarlinienabdrücke absehen und den Aufenthaltstitel ohne dieses biometrische Merkmal ausstellen, sofern kein begründeter Zweifel an der Identität des Fremden besteht.
 (5) Bei Minderjährigen, die das sechste Lebensjahr noch nicht vollendet haben, ist von der Abnahme der Papillarlinien Abstand zu nehmen.
 
 ## § 3
@@ -98,13 +99,14 @@ language_status: "official"
 (2) Daueraufenthaltskarten (§ 54a NAG) sind als Karten nach Maßgabe der Verordnung (EU) 2019/1157 zur Erhöhung der Sicherheit der Personalausweise von Unionsbürgern und der Aufenthaltsdokumente, die Unionsbürgern und deren Familienangehörigen ausgestellt werden, die ihr Recht auf Freizügigkeit ausüben, ABl. Nr. L 188 vom 12.7.2019 S. 67, nach dem Muster der Anlage F auszustellen. §§ 2a und 2b gelten sinngemäß.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40115152","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40223235","since":"2020-05-09","amended_by":"BGBl. II Nr. 206/2020"} -->
 
 **3. Abschnitt**
 **Zu § 19 Abs. 3 NAG**
 **Form der Urkunden und Nachweise für Aufenthaltstitel**
-§ 6. (1) Die nach den §§ 7 bis 9 sowie nach § 56 NAG bei der Antragstellung erforderlichen Urkunden und Nachweise sind der Behörde oder Berufsvertretungsbehörde jeweils im Original und in Kopie vorzulegen.
+§ 6. (1) Die nach den §§ 7 bis 9b sowie nach § 56 NAG bei der Antragstellung erforderlichen Urkunden und Nachweise sind der Behörde oder Berufsvertretungsbehörde jeweils im Original und in Kopie vorzulegen.
 (2) Die Behörde oder Berufsvertretungsbehörde prüft die vorgelegten, dem Antrag anzuschließenden Kopien auf ihre vollständige Übereinstimmung mit dem Original und bestätigt dies mit einem Vermerk auf der Kopie.
+(2a) Solange auf Grund von Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 getroffen werden, die Bewegungsfreiheit oder der zwischenmenschliche Kontakt eingeschränkt ist, kann die Behörde bei Verlängerungs- und Zweckänderungsanträgen von der Vorlage von Urkunden und Nachweisen im Original absehen, sofern kein begründeter Zweifel an deren Echtheit und Richtigkeit besteht.
 (3) Urkunden und Nachweise, die nicht in deutscher Sprache verfasst sind, sind auf Verlangen der Behörde oder Berufsvertretungsbehörde zusätzlich in einer Übersetzung ins Deutsche vorzulegen.
 (4) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
 
@@ -426,7 +428,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (9) Bis zum Ablauf des 2. August 2026 können Aufenthaltskarten gemäß § 5 Abs. 1 auch nach dem Muster der Anlage E und Daueraufenthaltskarten gemäß § 5 Abs. 2 auch nach dem Muster der Anlage F, jeweils in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 40/2020, ausgestellt werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40221006","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
+<!-- {"label":"§ 13","id":"NOR40223236","since":"2020-05-09","amended_by":"BGBl. II Nr. 206/2020"} -->
 
 **Inkrafttreten**
 § 13. (1) Diese Verordnung tritt am 1. Jänner 2006 in Kraft.
@@ -441,6 +443,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (10) Die Promulgationsklausel, die §§ 2 Abs. 2, 5 und 6, 8 Z 5 bis 11, 9 Abs. 7, 9a Z 6, 12 Abs. 6 sowie die Anlage G in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 229/2018, treten mit 1. September 2018 in Kraft.
 (11) Die Promulgationsklausel, der 3b. Abschnitt sowie die Anlage L in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 81/2019, treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 (12) Die §§ 1, 2a Abs. 1, 3 bis 5, §§ 10a Abs. 2, 12 Abs. 7 bis 9 und 14 sowie die Anlagen A und D bis F in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 40/2020, treten mit Ablauf des Tages der Kundmachung in Kraft.
+(13) §§ 2b Abs. 4a und 6 Abs. 2a in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 206/2020, treten mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40221007","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
