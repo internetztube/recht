@@ -22,7 +22,7 @@ language_status: "official"
 wird der Bundesminister für Finanzen ermächtigt, Darlehen an diese Staaten zu marktüblichen Konditionen zu vergeben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40118377","since":"2010-06-12","amended_by":"BGBl. I Nr. 31/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40223161","since":"2020-05-15","amended_by":"BGBl. I Nr. 44/2020"} -->
 
 § 2. (1) Der Bundesminister für Finanzen darf von einer Ermächtigung gemäß § 1 nur Gebrauch machen, wenn die Darlehen gemäß § 1 den Gesamtbetrag von fünf Milliarden Euro für Kapital und fünf Milliarden Euro für Zinsen und Kosten und die Darlehen für ein Land den Betrag von zwei Milliarden 300 Millionen Euro für Kapital nicht übersteigen.
 (2) Die Vergabe von Darlehen gemäß § 1 darf nur bei
@@ -31,7 +31,7 @@ wird der Bundesminister für Finanzen ermächtigt, Darlehen an diese Staaten zu 
 - 3. der Beteiligung anderer Staaten als Haftungs- oder Darlehensgeber
 erfolgen.
 (3) Bei Abschluss von Verträgen gemäß § 1 ist zu vereinbaren, dass sämtliche Kosten dieser Maßnahmen vom begünstigten Staat oder dessen Bevollmächtigten zu tragen sind.
-(4) Der Bundesminister für Finanzen wird ermächtigt, bei Vergabe von Darlehen nach diesem Bundesgesetz Vorbelastungen gemäß § 45 des Bundeshaushaltsgesetzes einzugehen.
+(4) Der Bundesminister für Finanzen wird ermächtigt, bei Vergabe von Darlehen nach diesem Bundesgesetz Vorbelastungen gemäß § 60 des Bundesgesetzes über die Führung des Bundeshaushaltes (Bundeshaushaltsgesetz 2013 – BHG 2013), BGBl. I Nr. 139/2009 einzugehen.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40151304","since":"2013-06-18","amended_by":"BGBl. I Nr. 89/2013"} -->
@@ -47,10 +47,24 @@ erfolgen.
 - 2. bis zu einem Gesamtbetrag von 281 Millionen 200 Tausend Euro, wobei jährlich ein Betrag von 61 Millionen Euro nicht überstiegen werden darf.
 (2) Abs. 1 tritt mit Ablauf des 31. Dezember 2025 außer Kraft.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40118378","since":"2010-06-12","amended_by":"BGBl. I Nr. 31/2010"} -->
+## § 2c
+<!-- {"label":"§ 2c","id":"NOR40223163","since":"2020-05-15","amended_by":"BGBl. I Nr. 44/2020"} -->
 
-§ 3. Bei der Vergabe der Darlehen gemäß § 1 und bei der Übernahme der Haftungen gemäß § 2a ist jeweils das Einvernehmen zwischen dem Bundesminister für Finanzen und dem Bundeskanzler herzustellen.
+§ 2c. (1) Der Bundesminister für Finanzen wird ermächtigt, in Abstimmung mit anderen Mitgliedstaaten der Europäischen Union namens des Bundes Beiträge zum im Zusammenhang mit der COVID-19.Krise geschaffenen europaweiten Garantiefonds der Europäischen Investitionsbank zu leisten.
+(2) Die Ermächtigung gemäß Abs. 1 umfasst Beiträge bis zu einem Gesamtbetrag von 650 Millionen Euro zuzüglich allfälliger Verwaltungskosten. In Vereinbarungen gemäß Abs. 1 können Beiträge des Bundes durch Gewährung von Haftungen erfolgen.
+(3) In Vereinbarungen gemäß Abs. 1 sind von § 82 des BHG 2013 abweichende Regelungen zulässig.
+
+## § 2d
+<!-- {"label":"§ 2d","id":"NOR40223164","since":"2020-05-15","amended_by":"BGBl. I Nr. 44/2020"} -->
+
+§ 2d. (1) Der Bundesminister für Finanzen wird ermächtigt, namens des Bundes Haftungen in Form von Garantien bis zu einem Betrag von 720 Millionen Euro zuzüglich Zinsen und allfälliger Kosten zu übernehmen, mit denen Darlehen aus dem Unionshaushalt für das im Zusammenhang mit der COVID19Krise geschaffene Europäische Instrument für temporäre Hilfe zur Abmilderung der Arbeitslosigkeitsrisiken (SURE) abgesichert werden.
+(2) In Vereinbarungen gemäß Abs. 1 sind von § 82 des BHG 2013 abweichende Regelungen zulässig.
+(3) Die Ermächtigung gemäß Abs. 1 gilt ab dem Zeitpunkt der Veröffentlichung der entsprechenden Verordnung im EU-Amtsblatt und endet spätestens mit der letzten Rückzahlung von Darlehen, die nach dieser Verordnung vergeben werden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40223162","since":"2020-05-15","amended_by":"BGBl. I Nr. 44/2020"} -->
+
+§ 3. Bei der Vergabe von Darlehen gemäß § 1 und bei der Übernahme von Haftungen und Garantien gemäß § 2a, § 2c sowie § 2d ist jeweils das Einvernehmen zwischen dem Bundesminister für Finanzen und dem Vizekanzler herzustellen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40106279","since":"2009-06-18"} -->
