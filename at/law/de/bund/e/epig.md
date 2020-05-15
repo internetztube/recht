@@ -60,7 +60,7 @@ language_status: "official"
 (5) § 30 Abs. 5 Datenschutzgesetz, BGBl. I Nr. 165/1999 zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 24/2018, ist im Rahmen dieser Bestimmung nicht anwendbar.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40221498","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40223134","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
 
 **Register der anzeigepflichtigen Krankheiten**
 § 4. (1) Der für das Gesundheitswesen zuständige Bundesminister hat ein elektronisches Register betreffend die Anzeigen nach § 1 Abs. 1 und 2 und § 2 Abs. 2 § 28c, (Anm. 1) sowie die Anzeigen nach §§ 5 und 11 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, zu betreiben. Der für das Gesundheitswesen zuständige Bundesminister ist Verantwortlicher. Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
@@ -74,7 +74,7 @@ language_status: "official"
 - 5. Daten zu den getroffenen Vorkehrungsmaßnahmen.
 (5) Bei der Datenverarbeitung gemäß Abs. 2 bis 4 ist die Verwendung des Namens und des bereichsspezifischen Personenkennzeichens GH zulässig.
 (6) Jede Verwendung der im Register verarbeiteten Daten darf nur in Vollziehung dieses Bundesgesetzes, in Vollziehung des Tuberkulosegesetzes oder in Vollziehung des Zoonosengesetzes, BGBl. I Nr. 128/2005, erfolgen.
-(7) Die Bezirksverwaltungsbehörde darf im Rahmen ihrer Zuständigkeit für Zwecke der Erhebungen über das Auftreten und der Verhütung und Bekämpfung einer anzeigepflichtigen Krankheit nach diesem Bundesgesetz und nach dem Tuberkulosegesetz alle Daten einer Person im Register, die im Zusammenhang mit einem bestimmten Verdachts-, Erkrankungs- oder Todesfall stehen, personenbezogen verarbeiten. Der Landeshauptmann darf im Rahmen seiner Koordinierungsfunktion gemäß § 43 Abs. 5 und 6 alle Daten einer Person im Register, die im Zusammenhang mit einem bestimmten Verdachts-, Erkrankungs- oder Todesfall stehen, personenbezogen verarbeiten. Sofern vom für das Veterinärwesen zuständigen Bundesminister gemäß § 3 Abs. 7 des Zoonosengesetzes ein Experte zur Abklärung bundesländerübergreifender Zoonosenausbrüche bestellt wurde, darf dieser alle Daten von Personen im Register, die im Zusammenhang mit einem Zoonosenausbruch stehen können, personenbezogen verarbeiten, soweit dies zur Abklärung eines Ausbruchs erforderlich ist. Der für das Gesundheitswesen zuständig Bundesminister darf zur Erfüllung der Verpflichtungen nach Art. 15 und 16 Datenschutz-Grundverordnung die Daten einer Person im Register personenbezogen verarbeiten.
+(7) Die Bezirksverwaltungsbehörde darf im Rahmen ihrer Zuständigkeit für Zwecke der Erhebungen über das Auftreten und der Verhütung und Bekämpfung einer anzeigepflichtigen Krankheit nach diesem Bundesgesetz und nach dem Tuberkulosegesetz alle Daten einer Person im Register, die im Zusammenhang mit einem bestimmten Verdachts-, Erkrankungs- oder Todesfall stehen, personenbezogen verarbeiten. Der Landeshauptmann darf im Rahmen seiner Koordinierungsfunktion gemäß § 43 Abs. 5 und 6 alle Daten einer Person im Register, die im Zusammenhang mit einem bestimmten Verdachts-, Erkrankungs- oder Todesfall stehen, personenbezogen verarbeiten. Sofern vom für das Veterinärwesen zuständigen Bundesminister gemäß § 3 Abs. 7 des Zoonosengesetzes bzw. vom für das Gesundheitswesen zuständigen Bundesminister gemäß § 5 Abs. 4 dieses Bundesgesetzes ein Sachverständiger zur Abklärung bundesländerübergreifender Zoonosenausbrüche bzw. Ausbruchscluster bestellt wurde, darf dieser alle Daten von Personen im Register, die im Zusammenhang mit diesem Zoonosenausbruch oder Ausbruchscluster stehen können, personenbezogen verarbeiten, soweit dies zur Abklärung dieses Zoonosenausbruchs oder Ausbruchsclusters erforderlich ist. Eine Übermittlung der personenbezogenen Daten an Dritte und eine Datenweiterverarbeitung der personenbezogenen Daten zu anderen Zwecken ist nicht zulässig. Der für das Gesundheitswesen zuständig Bundesminister darf zur Erfüllung der Verpflichtungen nach Art. 15 und 16 Datenschutz-Grundverordnung die Daten einer Person im Register personenbezogen verarbeiten.
 (8) Der für das Gesundheitswesen zuständige Bundesminister darf für Zwecke der epidemiologischen Überwachung, Qualitätssicherung und zur Erfüllung von sich aus EU-Recht ergebenden Meldeverpflichtungen die Daten im Register in pseudonymisierter Form verarbeiten. Der für das Gesundheitswesen zuständige Bundesminister kann dazu Dritte als Auftragsverarbeiter heranziehen. Die Bezirksverwaltungsbehörde und der Landeshauptmann dürfen für Zwecke der epidemiologischen Überwachung die Daten im Register in pseudonymisierter Form verarbeiten.
 (9) Der für das Gesundheitswesen zuständige Bundesminister, Familie und Jugend hat sicherzustellen, dass jeder Zugriff auf das Register nur unter Nachweis der eindeutigen Identität (§ 2 Z 2 E-GovG) und der Authentizität (§ 2 Z 5 E-GovG) möglich ist. Er muss sicherstellen, dass geeignete, dem jeweiligen Stand der Technik entsprechende Vorkehrungen getroffen werden, um eine Vernichtung, Veränderung oder Abfrage der Daten des Registers durch unberechtigte Benutzer oder Systeme zu verhindern, und dass alle durchgeführten Verwendungsvorgänge, wie insbesondere Eintragungen, Änderungen, Abfragen und Übermittlungen, im notwendigen Ausmaß protokolliert werden.
 (10) Die Vertraulichkeit der Datenübermittlung ist durch dem Stand der Technik entsprechende verschlüsselte Übermittlungsverfahren zu gewährleisten.
@@ -89,31 +89,68 @@ language_status: "official"
 Anm. 1: Art. 33 Z 1 der Novelle BGBl. I Nr. 16/2020 lautet: „In § 4 Abs. 1 wird nach der Wortfolge „und § 2 Abs. 2,“ die Wortfolge „§ 28c,“ eingefügt.“. Richtig wäre: „In § 4 Abs. 1 wird nach der Wortfolge „und § 2 Abs. 2“ die Wortfolge „§ 28c,“ eingefügt.“.)
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40203867","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 4a","id":"NOR40223135","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
 
 **Statistik-Register**
 § 4a. (1) Die Daten (§ 4 Abs. 3 und 14 bis 17) sind unmittelbar nach erfolgter Meldung auch in ein vom für das Gesundheitswesen zuständigen Bundesminister zu betreibendes Statistik-Register überzuführen. Dieses dient der Statistik und wissenschaftlichen Forschung.
 (2) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, bereits im Register (§ 4) enthaltene Daten sind mit diesem Zeitpunkt in das Statistik-Register überzuführen.
 (3) In das Statistik-Register sind die Daten nach der Ersetzung der Daten zur Personenidentifikation durch ein nicht rückführbar verschlüsseltes eindeutiges Personenkennzeichen zu überführen. Nicht der Pseudonymisierung unterliegen das Geschlecht und das Geburtsjahr.
 (4) Gemäß Art. 5 Abs. 1 lit. e Datenschutz-Grundverordnung dürfen die Daten im Statistik-Register gemäß Art. 89 Abs. 1 der Datenschutz-Grundverordnung unbeschränkt gespeichert und gegebenenfalls sonst verarbeitet werden.
-(5) Der für das Gesundheitswesen zuständige Bundesminister, die Landeshauptmänner und Bezirksverwaltungsbehörden und die Österreichische Agentur für Gesundheit und Ernährungssicherheit sind berechtigt, die Daten im Register für die in Abs. 1 genannten Zwecke zu verarbeiten.
+(5) Der für das Gesundheitswesen zuständige Bundesminister, die Landeshauptmänner und Bezirksverwaltungsbehörden, die Österreichische Agentur für Gesundheit und Ernährungssicherheit und die Gesundheit Österreich GmbH sind berechtigt, die Daten im Register für die in Abs. 1 genannten Zwecke zu verarbeiten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40203865","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40223136","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
 
 **Erhebungen über das Auftreten einer Krankheit.**
 § 5. (1) Über jede Anzeige sowie über jeden Verdacht des Auftretens einer anzeigepflichtigen Krankheit haben die zuständigen Behörden durch die ihnen zur Verfügung stehenden Ärzte unverzüglich die zur Feststellung der Krankheit und der Infektionsquelle erforderlichen Erhebungen und Untersuchungen einzuleiten. Kranke, Krankheitsverdächtige und Ansteckungsverdächtige sind verpflichtet, den zuständigen Behörden die erforderlichen Auskünfte zu erteilen und sich den notwendigen ärztlichen Untersuchungen sowie der Entnahme von Untersuchungsmaterial zu unterziehen. Zum Zwecke der Feststellung von Krankheitskeimen sind hiebei nach Möglichkeit fachliche Untersuchungsanstalten in Anspruch zu nehmen.
 (2) Unter welchen Voraussetzungen und von welchen Organen bei diesen Erhebungen die Öffnung von Leichen und die Untersuchung von Leichenteilen vorgenommen werden kann, wird durch Verordnung bestimmt.
 (3) Auf Verlangen der Bezirksverwaltungsbehörde sind alle Personen, wie insbesondere behandelnde Ärzte, Labors, Arbeitgeber, Familienangehörige und Personal von Gemeinschaftseinrichtungen, die zu den Erhebungen einen Beitrag leisten könnten, zur Auskunftserteilung verpflichtet.
+(4) Der für das Gesundheitswesen zuständige Bundesminister kann Mitarbeiter der Österreichischen Agentur für Gesundheit und Ernährungssicherheit als Sachverständige für die Abklärung von Ausbruchsclustern bestellen, wenn diese mehrere Bundesländer betreffen. Diese sind berechtigt, unter Wahrung der Amtsverschwiegenheit und aller Erfordernisse des Datenschutzes Einsicht in alle Unterlagen zu nehmen, davon Kopien anzufertigen sowie mit den betroffenen Personen einschließlich Kontaktpersonen direkt Kontakt aufzunehmen, soweit dies zur Abklärung des Ausbruchsclusters unbedingt erforderlich ist. Die nach diesem Bundesgesetz zuständigen Behörden der Länder sind verpflichtet, diesen Experten auf Verlangen die zur Besorgung ihrer Aufgaben unbedingt erforderlichen Auskünfte zu erteilen.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40223146","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
+
+**Durchführung von Screeningprogrammen im Rahmen der Bekämpfung von COVID-19**
+§ 5a. (1) Der für das Gesundheitswesen zuständige Bundesminister kann, soweit dies zur Beurteilung der bereits gesetzten Bekämpfungsmaßnahmen, zur Planung der weiteren Bekämpfungsstrategie, zum Schutz bestimmter von der Pandemie besonders betroffener Personengruppen oder zur Sicherung der Funktionsfähigkeit des Gesundheitssystems notwendig ist, Screeningprogramme
+- 1. zur Feststellung von Prävalenz des Vorkommens der Krankheit in der Bevölkerung oder einzelnen Bevölkerungsgruppen;
+- 2. zur Feststellung von besonders betroffenen Gebieten oder Einrichtungen;
+- 3. zum Screening von bestimmten Bevölkerungsgruppen, bei denen aufgrund des bisherigen Krankheitsverlaufes mit einer Infektion gerechnet werden kann;
+- 4. zum Screening von Berufsgruppen, die auf Grund ihrer Tätigkeit einem erhöhten Risiko einer COVID-19_Infektion ausgesetzt sind;
+durchführen. Dazu werden Labortests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV-2 oder Antikörpertests zur Bestätigung einer durchgemachten Infektion oder zum Nachweis einer erworbenen Immunität verwendet. Soweit derartige Programme nur ein Bundesland betreffen, kann der Landeshauptmann mit Zustimmung des Bundesministers entsprechende Screeningprogramme innerhalb des jeweiligen Bundeslandes durchführen.
+(2) Im Rahmen der Screeningprogramme dürfen folgende Datenkategorien verarbeitet werden:
+- 1. Daten zur Identifikation der an einem Screeningprogramm teilnehmenden Person (Name, Geschlecht, Geburtsdatum),
+- 2. Kontaktdaten (Wohnsitz, Telefonnummer, E-Mail-Adresse),
+- 3. Daten zur epidemiologischen Auswertung je nach Ziel des Programms nach § 5a (Region des Aufenthalts, Art der Berufsausübung, Ort der Berufsausübung),
+- 4. eine Probematerialkennung (Proben ID), die eine eindeutige Zuordnung ermöglicht, und
+- 5. Testergebnis.
+(3) Screeningprogramme gemäß Abs. 1 sind unter größtmöglicher Schonung der Privatsphäre der betroffenen Person durchzuführen. Die Teilnahme ist nur mit ausdrücklicher Einwilligung der betroffenen Personen gemäß Art. 9 Abs. 2 lit. a DSGVO zulässig.
+(4) Die inhaltliche Ausgestaltung sowie die Vorgaben für die organisatorische Abwicklung der Programme und die mit deren Durchführung beauftragten Organisationen, sind vom Bundesminister in geeigneter Weise zu veröffentlichen.
+
+## § 5b
+<!-- {"label":"§ 5b","id":"NOR40223147","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
+
+**Register für Screeningprogramme**
+§ 5b. (1) Der für das Gesundheitswesen zuständige Bundesminister hat als Verantwortlicher (Art. 4 Z 7 DSGVO) ein elektronisches Register zum Zweck der Durchführung von Screeningprogrammen nach § 5a und zum Zweck der Datenübertragung von bestätigten Infektionen mit SARS-CoV-2 in das Register anzeigepflichtiger Krankheiten zu betreiben.
+(2) Bei der Durchführung von Screeningprogrammen nach § 5a ist dafür Sorge zu tragen, dass die daraus gewonnenen Daten im Register für Screeningprogramme verarbeitet werden.
+(3) Im Register werden folgende Datenkategorien verarbeitet:
+- 1. Daten zur Identifikation der an einem Screeningprogramm teilnehmenden Personen (Name, Geschlecht, Geburtsdatum, bereichsspezifisches Personenkennzeichen (§ 9 E-GovG, BGBl. I Nr. 10/2004),
+- 2. Kontaktdaten (Wohnsitz, Telefonnummer, E-Mail-Adresse),
+- 3. Daten zur epidemiologischen Auswertung je nach Ziel des Programms nach § 5a (Region des Aufenthalts, Art der Berufsausübung, Ort der Berufsausübung),
+- 3. eine Probematerialkennung (Proben ID), die eine eindeutige Zuordnung ermöglicht,
+- 4. Testergebnis.
+(4) Bei der Datenverarbeitung gemäß Abs. 1 ist zur Identifikation die Verwendung des Namens und des bereichsspezifischen Personenkennzeichens GH und AS (§ 10 Abs. 2 EGovernment-Gesetz) zulässig. Das bereichsspezifische Personenkennzeichen AS darf nur in verschlüsselter Form verwendet und gespeichert werden. Der direkte Personenbezug (Name und Kontaktdaten) ist vom Verantwortlichen unverzüglich unumkehrbar zu löschen, sobald das Testergebnis vorliegt und im Fall einer bestätigten Infektion mit SARS-CoV-2 die Datenübertragung in das Register anzeigepflichtiger Krankheiten erfolgt ist.
+(5) Die im Register verarbeiteten Daten dürfen ausschließlich zu den in Abs. 1 genannten Zwecken verarbeitet werden. Die Datenarten Namen und Kontaktdaten dürfen im Register ausschließlich zur Gewinnung von Probenmaterial, zur Information der betroffenen Person über das Testergebnis und im Fall einer bestätigten Infektion mit SARS-CoV-2 zur Datenübertragung in das Register anzeigepflichtiger Krankheiten verarbeitet werden.
+(6) Die bereichsspezifischen Personenkennzeichen sind zu löschen, sobald sie für die Zwecke nach Abs. 1 nicht mehr erforderlich sind.
+(7) § 4 Abs. 9, 10 und 12 bis 14 gilt sinngemäß.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40222476","since":"2020-02-01","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40223137","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
 
 **II. HAUPTSTÜCK.**
 **Vorkehrungen zur Verhütung und Bekämpfung anzeigepflichtiger Krankheiten.**
 **Einleitung von Vorkehrungen bei Auftreten anzeigepflichtiger Krankheiten.**
 § 6. (1) Über jeden Fall einer anzeigepflichtigen Krankheit sowie über jeden Verdachtsfall einer solchen Krankheit sind, neben den nach § 5 etwa erforderlichen Erhebungen, ohne Verzug die zur Verhütung der Weiterverbreitung der betreffenden Krankheit notwendigen Vorkehrungen im Sinne der folgenden Bestimmungen für die Dauer der Ansteckungsgefahr zu treffen.
-(2) Verordnungen der Bezirksverwaltungsbehörden sind in elektronischer Form auf der Internetseite der Behörde kundzumachen; sie können ohne Auswirkung auf die Kundmachung auch in anderer Form veröffentlicht werden, insbesondere durch Anschlag an der Amtstafel der Behörde oder an der Amtstafel der Gemeinden des betroffenen Gebiets.
+(2) Verordnungen der Bezirksverwaltungsbehörden sind in elektronischer Form auf der Internetseite der Behörde, sofern aber landesgesetzliche Vorschriften betreffend die Kundmachung von Verordnungen der Behörde bestehen, nach diesen Vorschriften kundzumachen; sie können ohne Auswirkung auf die Kundmachung auch in anderer Form bekannt gemacht werden, insbesondere durch Anschlag an der Amtstafel der Behörde oder an der Amtstafel der Gemeinden des betroffenen Gebiets.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40185448","since":"2016-07-31","amended_by":"BGBl. I Nr. 63/2016"} -->
@@ -184,10 +221,20 @@ Anm. 1: Art. 33 Z 1 der Novelle BGBl. I Nr. 16/2020 lautet: „In § 4 Abs. 1 wi
 (BGBl. Nr. 151/1947, Artikel II Z 5 lit. e.)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40079908","since":"2006-07-25","amended_by":"BGBl. I Nr. 114/2006"} -->
+<!-- {"label":"§ 15","id":"NOR40223138","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
 
 **Maßnahmen gegen das Zusammenströmen größerer Menschenmengen.**
-§ 15. Die Bezirksverwaltungsbehörde hat Veranstaltungen, die ein Zusammenströmen größerer Menschenmengen mit sich bringen, zu untersagen, sofern und solange dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist.
+§ 15. (1) Sofern und solange dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist, sind Veranstaltungen, die ein Zusammenströmen größerer Menschenmengen mit sich bringen,
+- 1. zu untersagen, oder
+- 2. an die Einhaltung bestimmter Voraussetzungen oder Auflagen zu binden, oder
+- 3. ist deren Abhaltung auf bestimmte Personen- oder Berufsgruppen einzuschränken.
+(2) Voraussetzungen oder Auflagen gemäß Abs. 1 können je nach epidemiologischen Erfordernissen insbesondere sein:
+- 1. Vorgaben zu Abstandsregeln,
+- 2. Verpflichtungen zum Tragen einer mechanischen Mund-Nasen-Schutzvorrichtung,
+- 3. Beschränkung der Teilnehmerzahl,
+- 4. Anforderungen an das Vorhandensein und die Nutzung von Sanitäreinrichtungen sowie Desinfektionsmitteln.
+(3) Voraussetzungen oder Auflagen im Sinne des Abs. 1 dürfen nicht die Verwendung von Contact -Tracing-Technologien umfassen.
+(4) Beschränkungen auf Personen- oder Berufsgruppen gemäß Abs. 1 Z 3 dürfen nicht auf Geschlecht, ethnische Zugehörigkeit, Alter, Religion, Weltanschauung, sexuelle Orientierung oder auf das Bestehen einer Zuordnung zur COVID-19-Risikogruppe nach § 735 Abs. 1 ASVG abstellen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12130000","since":"1947-08-22"} -->
@@ -288,6 +335,11 @@ Anm. 1: Art. 33 Z 1 der Novelle BGBl. I Nr. 16/2020 lautet: „In § 4 Abs. 1 wi
 § 27. (1) Falls bei Auftreten einer anzeigepflichtigen Krankheit die in den betroffenen Gebieten zur Verfügung stehenden Ärzte, in erster Linie die Gemeinde- und Distriktärzte, zur wirksamen Bekämpfung der Krankheit nicht ausreichen, können für die Dauer des Bedarfes Epidemieärzte bestellt werden.
 (2) Bei der Bestellung der Epidemieärzte werden ihre Bezüge durch Vertrag mit der Maßgabe geregelt, daß sie im Falle ihrer Erkrankung auch dann, wenn sie nicht die Berufsunfähigkeit begründet, ihren vollen Gehalt fortbeziehen.
 
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR40223148","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
+
+§ 27a. Sofern es bei Maßnahmen nach diesem Bundesgesetz im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 erforderlich ist, kann der Landeshauptmann – soweit es sich nicht um Ärzten vorbehaltene Tätigkeiten handelt – auch andere geeignete Personen zur Unterstützung bei Maßnahmen gemäß diesem Bundesgesetz unter Wahrung der Amtsverschwiegenheit und aller Erfordernisse des Datenschutzes bestellen. Deren Handeln ist der Bezirksverwaltungsbehörde zuzurechnen. Jedenfalls als geeignet gelten Personen, die ihren Beruf bzw. die Tätigkeiten des Sanitäters in Einrichtungen gemäß § 23 Sanitätergesetz, BGBl. I Nr. 30/2002, ausüben.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12130012","since":"1947-08-22"} -->
 
@@ -315,12 +367,14 @@ Anm. 1: Art. 33 Z 1 der Novelle BGBl. I Nr. 16/2020 lautet: „In § 4 Abs. 1 wi
 (4) Soweit dies zur Erfüllung der Verpflichtungen aus den IGV erforderlich ist, sind Bezirksverwaltungsbehörden und Landeshauptmänner berechtigt, im Rahmen des Abs. 3 auch personenbezogene Informationen zu übermitteln und ist der für das Gesundheitswesen zuständige Bundesminister berechtigt, personenbezogene Informationen an Bezirksverwaltungsbehörden, Landeshauptmänner, die WHO und zuständige Behörden im Ausland zu übermitteln.
 
 ## § 28c
-<!-- {"label":"§ 28c","id":"NOR40221501","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 28c","id":"NOR40223139","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
 
 **Naturwissenschaftliche, insbesondere veterinärmedizinische Einrichtungen nach § 2 Abs. 2 Z 1 Ärztegesetz 1998**
-§ 28c. (1) Die Einrichtungen sind verpflichtet, vor Aufnahme ihrer Tätigkeit für den Menschen dies dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz zu melden. Diese Meldungen sind den Bezirksverwaltungsbehörden zur Kenntnis zu bringen.
+§ 28c. (1) Die Einrichtungen sind verpflichtet, vor Aufnahme ihrer Tätigkeit für den Menschen dies dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz unter Nachweis ihrer fachlichen Eignung zu melden. Diese Meldungen sind den Bezirksverwaltungsbehörden zur Kenntnis zu bringen.
 (2) Die Einrichtungen unterliegen der Meldepflicht nach §§ 2 und 3 dieses Bundesgesetzes.
-(3) Die Meldung hat gemäß der Verordnung des Bundesministers für Gesundheit betreffend elektronische Labormeldung in das Register anzeigepflichtiger Krankheiten, BGBl. II Nr. 184/2013, zu erfolgen. Solange dies technisch nicht möglich ist, kann die Meldung auch schriftlich, mündlich oder telefonisch erfolgen, wobei sie nach mündlicher oder telefonischer Meldung schriftlich zu wiederholen ist.
+(3) Die Meldung hat gemäß der Verordnung des Bundesministers für Gesundheit betreffend elektronische Labormeldung in das Register anzeigepflichtiger Krankheiten, BGBl. II Nr. 184/2013, zu erfolgen.
+(4) Die Einrichtungen sind verpflichtet, bei ihrer Tätigkeit für den Menschen den Stand der Wissenschaft sowie die Vorgaben des Medizinproduktegesetzes und der darauf basierenden Verordnungen einzuhalten.
+(5) Besteht der begründete Verdacht, dass durch eine Einrichtung gegen Abs. 4 verstoßen wird, hat der für das Gesundheitswesen zuständige Bundesminister einer Einrichtung die Tätigkeit für den Menschen zu untersagen, wenn gegen Abs. 4 verstoßen wird und dadurch eine Gefährdung von Menschen zu besorgen ist.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12130013","since":"1947-08-22"} -->
@@ -347,7 +401,7 @@ Anm. 1: Art. 33 Z 1 der Novelle BGBl. I Nr. 16/2020 lautet: „In § 4 Abs. 1 wi
 (2) Die Abschätzung entfällt, wenn der Eigentümer oder Besitzer des Gegenstandes einen Entschädigungsanspruch nicht geltend zu machen erklärt.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12130016","since":"1974-11-29","amended_by":"BGBl. Nr. 702/1974"} -->
+<!-- {"label":"§ 32","id":"NOR40223140","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
 
 **Vergütung für den Verdienstentgang.**
 § 32. (1) Natürlichen und juristischen Personen sowie Personengesellschaften des Handelsrechtes ist wegen der durch die Behinderung ihres Erwerbes entstandenen Vermögensnachteile dann eine Vergütung zu leisten, wenn und soweit
@@ -363,6 +417,7 @@ und dadurch ein Verdienstentgang eingetreten ist.
 (3) Die Vergütung für Personen, die in einem Arbeitsverhältnis stehen, ist nach dem regelmäßigen Entgelt im Sinne des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/1974, zu bemessen. Die Arbeitgeber haben ihnen den gebührenden Vergütungsbetrag an den für die Zahlung des Entgelts im Betrieb üblichen Terminen auszuzahlen. Der Anspruch auf Vergütung gegenüber dem Bund geht mit dem Zeitpunkt der Auszahlung auf den Arbeitgeber über. Der für die Zeit der Erwerbsbehinderung vom Arbeitgeber zu entrichtende Dienstgeberanteil in der gesetzlichen Sozialversicherung und der Zuschlag gemäß § 21 des Bauarbeiterurlaubsgesetzes 1972, BGBl. Nr. 414, ist vom Bund zu ersetzen.
 (4) Für selbständig erwerbstätige Personen und Unternehmungen ist die Entschädigung nach dem vergleichbaren fortgeschriebenen wirtschaftlichen Einkommen zu bemessen.
 (5) Auf den gebührenden Vergütungsbetrag sind Beträge anzurechnen, die dem Vergütungsberechtigten wegen einer solchen Erwerbsbehinderung nach sonstigen Vorschriften oder Vereinbarungen sowie aus einer anderweitigen während der Zeit der Erwerbsbehinderung aufgenommenen Erwerbstätigkeit zukommen.
+(6) Der für das Gesundheitswesen zuständige Bundesminister kann, wenn und soweit dies zur Gewährleistung einer einheitlichen Verwaltungsführung erforderlich ist, durch Verordnung nähere Vorgaben zur Berechnung der Höhe der Entschädigung oder Vergütung des Verdienstentgangs erlassen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12130017","since":"1974-11-29","amended_by":"BGBl. Nr. 702/1974"} -->
@@ -397,11 +452,11 @@ und dadurch ein Verdienstentgang eingetreten ist.
 (5) Dieser Paragraph findet auch auf die beim Krankentransport und bei der Desinfektion nach § 8 beschäftigten Personen Anwendung.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40185449","since":"2016-07-31","amended_by":"BGBl. I Nr. 63/2016"} -->
+<!-- {"label":"§ 36","id":"NOR40223141","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
 
 **Kostenbestreitung aus dem Bundesschatz.**
 § 36. (1) Aus dem Bundesschatz sind zu bestreiten:
-(Anm.: lit. a aufgehoben durch BGBl. Nr. 151/1947, Artikel II Z 5 lit. j.)
+- a) die Kosten von Screeningprogrammen nach § 5a;
 - b) die Kosten der in staatlichen Untersuchungsanstalten nach § 5 vorgenommenen Untersuchungen;
 - c) die Kosten der Vertilgung von Tieren, durch die Krankheitskeime verbreitet werden können (§ 14);
 - d) die Kosten der Überwachung und Absonderung ansteckungsverdächtiger Personen (§ 17);
@@ -412,7 +467,8 @@ und dadurch ein Verdienstentgang eingetreten ist.
 - i) die Vergütungen für den Verdienstentgang (§ 32) und die Behandlungskosten gemäß § 33a Abs. 2;
 - k) die Ruhe- und Versorgungsgenüsse für Ärzte und ihre Hinterbliebenen (§ 34);
 - l) die Ruhe- und Versorgungsgenüsse für Pflegepersonen und ihre Hinterbliebenen (§ 35);
-- m) die Kosten der von den staatlichen Behörden und Organen aus Anlaß der Durchführung dieses Gesetzes zu pflegenden Amtshandlungen.
+- m) die Kosten der von den staatlichen Behörden und Organen aus Anlaß der Durchführung dieses Gesetzes zu pflegenden Amtshandlungen;
+- n) die Kosten für die Beauftragungen nach § 5 Abs. 4 und § 27a.
 (2) Über Ansprüche, die nach Abs. 1 erhoben werden, entscheidet die Bezirksverwaltungsbehörde.
 (3) Die Kosten des gerichtlichen Verfahrens trägt der Bund.
 
@@ -458,7 +514,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 § 42. Die Geldstrafen sowie der Erlös für die in Verfall erklärten Gegenstände fließen jenen Gemeinden zu, in deren Gebiet die strafbare Handlung begangen oder der in Verfall erklärte Gegenstand betreten wurde, und sind für Zwecke der öffentlichen Sanitätspflege zu verwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40222479","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 43","id":"NOR40223142","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
 
 **V. HAUPTSTÜCK.**
 **Allgemeine Bestimmungen.**
@@ -467,7 +523,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 63/2016)
 (3) Beim Auftreten von Scharlach, Diphtherie, Abdominaltyphus, Paratyphus, Flecktyphus, Blattern, Asiatischer Cholera, Pest, Ägyptischer Augenentzündung, Wutkrankheit, Bißverletzungen durch wutkranke oder wutverdächtige Tiere sowie in sonstigen Fällen dringender Gefahr sind die im § 5 Abs. 1 bezeichneten Erhebungen und die in den §§ 7 bis 14 bezeichneten Vorkehrungen auch sofort an Ort und Stelle von den zuständigen, im öffentlichen Sanitätsdienste stehenden Ärzten zu treffen.
 (4) Die Einleitung, Durchführung und Sicherstellung sämtlicher in diesem Gesetze vorgeschriebener Erhebungen und Vorkehrungen zur Verhütung und Bekämpfung anzeigepflichtiger Krankheiten beziehungsweise die Überwachung und Förderung der in erster Linie von den zuständigen Sanitätsorganen getroffenen Vorkehrungen sind Aufgabe der Bezirksverwaltungsbehörde.
-(4a) Soweit in diesem Bundesgesetz eine Zuständigkeit zur Erlassung von Verordnungen durch die Bezirksverwaltungsbehörde vorgesehen ist, sind Verordnungen, deren Anwendungsbereich sich auf mehrere politische Bezirke oder das gesamte Landesgebiet erstreckt, vom Landeshauptmann zu erlassen. Einer Verordnung des Landeshauptmanns entgegenstehende Verordnungen der Bezirksverwaltungsbehörde treten mit Rechtswirksamkeit der Verordnung des Landeshauptmanns außer Kraft, sofern darin nicht anderes angeordnet ist.
+(4a) Soweit in diesem Bundesgesetz eine Zuständigkeit zur Erlassung von Verordnungen durch die Bezirksverwaltungsbehörde vorgesehen ist, sind Verordnungen, deren Anwendungsbereich sich auf mehrere politische Bezirke oder das gesamte Landesgebiet erstreckt, vom Landeshauptmann zu erlassen. Einer Verordnung des Landeshauptmanns entgegenstehende Verordnungen der Bezirksverwaltungsbehörde treten mit Rechtswirksamkeit der Verordnung des Landeshauptmanns außer Kraft, sofern darin nicht anderes angeordnet ist. Erstreckt sich der Anwendungsbereich auf das gesamte Bundesgebiet, so sind Verordnungen vom für das Gesundheitswesen zuständigen Bundesminister zu erlassen. Eine entgegenstehende Verordnung des Landeshauptmanns oder einer Bezirksverwaltungsbehörde tritt mit Rechtswirksamkeit der Verordnung des Bundesministers außer Kraft, sofern darin nicht anderes angeordnet ist.
 (5) Dem Landeshauptmann obliegt im Rahmen seines örtlichen Wirkungsbereichs die Koordinierung und Kontrolle der Maßnahmen der Bezirksverwaltungsbehörden gemäß Abs. 4. Besteht der Verdacht oder die Kenntnis über einen bundesländerübergreifenden Ausbruch einer Erkrankung gemäß § 1 Abs. 1 und 2, so haben die Landeshauptmänner der betroffenen Bundesländer zusammenzuarbeiten und ihre Tätigkeiten zu koordinieren.
 (6) Das Bundesministerium für Gesundheit, Familie und Jugend ist im Fall von Krankheitsausbrüchen vom Landeshauptmann unverzüglich zu verständigen.
 
@@ -480,16 +536,18 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (3) Ergibt sich der Verdacht, daß eine anzeigepflichtige Krankheit verheimlicht wird oder daß ansteckungsverdächtige Gegenstände verborgen werden, so kann durch die Bezirksverwaltungsbehörde nach den Vorschriften der §§ 3 und 5 des Gesetzes vom 27. Oktober 1862, RGBl. Nr. 88, eine Hausdurchsuchung vorgenommen werden. (StGBl. Nr. 94/1945 in der Fassung BGBl. Nr. 142/1946, Abschnitt II C § 15 Abs. 2.)
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12130030","since":"1947-08-22"} -->
+<!-- {"label":"§ 45","id":"NOR40223143","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
 
-**Vorkehrungen im Bereiche der Militärverwaltung.**
-§ 45. Die Durchführung der nach Maßgabe dieses Gesetzes im Bereiche der Militärverwaltung zu treffenden Vorkehrungen obliegt den Militärbehörden. Zu den gedachten Zwecken ist zwischen den Militärbehörden und den Sanitätsbehörden das Einvernehmen zu pflegen.
+**Vorkehrungen im militärischen Bereich**
+§ 45. Die Durchführung der nach Maßgabe dieses Gesetzes im Bereiche des Bundesheeres und der Heeresverwaltung zu treffenden Vorkehrungen obliegt dem Bundesminister oder der Bundesministerin für Landesverteidigung sowie den zuständigen militärischen Dienststellen. Zu den gedachten Zwecken ist zwischen diesen Stellen und den jeweils zuständigen Gesundheitsbehörden das Einvernehmen zu pflegen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40222482","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 46","id":"NOR40223144","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
 
 **Militärapotheken**
-§ 46. Der Bund betreibt im Vollzugsbereich des Bundesministeriums für Landesverteidigung in unmittelbarem und überwiegendem Zusammenhang mit der Erfüllung der Aufgaben des Bundesheeres gemäß § 2 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, Militärapotheken. Die Festlegung der Zahl und der konkreten Orte, an denen Militärapotheken eingerichtet werden, hat durch die Bundesministerin oder den Bundesminister für Landesverteidigung auf Grund militärischer Notwendigkeiten zu erfolgen. Auf Errichtung und Betrieb von Militärapotheken sind die Bestimmungen der §§ 3a Abs. 1, 3b, § 3c, 3d, 3e, 3f, 5, 45a, 66 und 67 des Apothekengesetzes, RGBl. Nr. 5/1907, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 16/2020, anwendbar. Im Falle eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a bis d WG 2001 kann von den Bestimmungen dieses Bundesgesetzes zum Zwecke der Aufrechterhaltung der Sanitätsversorgung aus zwingenden Notwendigkeiten abgewichen werden.
+§ 46. (1) Bescheide gemäß § 7 oder § 17 dieses Bundesgesetzes können für die Dauer der Pandemie mit COVID-19 abweichend von § 62 Abs. 1 Allgemeines Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51/1991 in der geltenden Fassung, aufgrund eines Verdachts mit der Infektion von SARS-CoV-2 auch telefonisch erlassen werden.
+(2) Die Absonderung endet, wenn die Behörde nicht innerhalb von 48 Stunden einen Bescheid über die Absonderung gemäß § 7 dieses Bundesgesetzes wegen einer Infektion mit SARS-CoV-2 erlässt.
+(3) Der Inhalt und die Verkündung eines telefonischen Bescheides ist zu beurkunden und der Partei zuzustellen.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12130032","since":"1947-08-22"} -->
@@ -509,7 +567,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (4) Die Verordnungen vom 17. Dezember 1917, RGBl. Nr. 490, betreffend die Bekämpfung der Malaria (Wechselfieber), vom 16. Juni 1923, BGBl. Nr. 329, betreffend die Anzeigepflicht bei Varicellen (Windpocken) und vom 11. Jänner 1927, BGBl. Nr. 38, betreffend die Anzeigepflicht bei Poliomyelitis anterior acuta und Encephalitis lethargica epidemica, sind mit Wirksamkeitsbeginn des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, aufgehoben worden. (BGBl. Nr. 151/1947, Artikel IV Abs. 4.)
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40222480","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 50","id":"NOR40223145","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 am 22. August 1947 wieder in Kraft getreten.
@@ -518,8 +576,11 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (4) § 43 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 tritt mit 1. Jänner 2014 in Kraft.
 (5) §§ 1 Abs. 1 Z 1 und 2, 4 Abs. 7, 7 Abs. 1 und 1a, 26b samt Überschrift, 36 Abs. 3, 43 Abs. 4, und 51 sowie der Entfall des § 2 Abs. 3 und 43 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 4 Abs. 1 bis 5, 7 bis 9, 11, 12, 15 und 17, § 4a samt Übersschrift und § 5 Abs. 3 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
-(7) § 6 Abs. 2 tritt mit 1. Februar 2020 in Kraft.
+(7) § 6 Abs. 2 in der Fassung des 3. COVID-19-Gesetzes, BGBl. I Nr. 23/2020, tritt mit 1. Februar 2020 in Kraft, jedoch ohne Auswirkung auf Verordnungen, die entsprechend seiner früheren Fassung bis zum Ablauf des 4. April 2020 kundgemacht wurden.
 (8) § 3a, § 13 Abs. 5, § 28a Abs. 1a und § 43 Abs. 4a und § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. § 3a tritt mit Ablauf des 31.12.2020 außer Kraft.
+(9) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft. Verordnungen, die vor dem 5. April entgegen den Bestimmungen dieses Bundesgesetzes kundgemacht wurden, gelten als den Bestimmungen dieses Bundesgesetzes entsprechend kundgemacht, wenn durch die Kundmachung ein zumindest den Bestimmungen dieses Bundesgesetzes entsprechendes Maß an Publizität erreicht wurde. Dies gilt jedenfalls dann, wenn die Verordnung in einem Gesetzblatt oder in einem Amtsblatt eines Landes kundgemacht wurde.
+(10) Die Änderungen in § 4 Abs. 7, § 4a Abs. 5, § 5 Abs. 4, §§ 5a und § 5b samt Überschriften, § 15, § 27a, die Änderungen in § 28c, § 32 Abs. 6, die Änderungen in § 36, § 43 Abs. 4a, § 45 samt Überschrift, § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(11) Die §§ 5a, 5b und 46 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2020 treten mit Ablauf des 31. Dezember 2021 außer Kraft.
 
 ## § 50a
 <!-- {"label":"§ 50a","id":"NOR40098523","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
