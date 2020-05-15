@@ -808,6 +808,12 @@ Die auf Grund der früheren Vorschriften erworbenen Rechte zum Betriebe von Apot
 Die für den Bedarf der bewaffneten Macht hinsichtlich des Arzneiwesens erlassenen Vorschriften sowie die Vorschriften über die an Bord der Seehandelsschiffe zu führenden Arzneikasten werden durch dieses Gesetz nicht berührt; ebenso bleiben die Bestimmungen des allgemeinen Strafgesetzes, insoweit sie nicht durch die Anordnung des § 67 eine Änderung erfahren, ferner die Bestimmungen der Exekutionsordnung sowie des Gesetzes vom 30. April 1870, R. G. Bl. Nr. 68, betreffend die Organisation des öffentlichen Sanitätsdienstes, in Kraft.
 (Anm.: Abs. 2 aufgehoben durch Art. I Z 42, BGBl. Nr. 502/1984)
 
+## § 66a
+<!-- {"label":"§ 66a","id":"NOR40223149","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
+
+**Militärapotheken**
+§ 66a. Der Bund betreibt im Vollzugsbereich des Bundesministeriums für Landesverteidigung in unmittelbarem und überwiegendem Zusammenhang mit der Erfüllung der Aufgaben des Bundesheeres gemäß § 2 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, Militärapotheken. Die Festlegung der Zahl und der konkreten Orte, an denen Militärapotheken eingerichtet werden, hat durch die Bundesministerin oder den Bundesminister für Landesverteidigung auf Grund militärischer Notwendigkeiten zu erfolgen. Auf Errichtung und Betrieb von Militärapotheken sind die Bestimmungen der §§ 3a Abs. 1, 3b, § 3c, 3d, 3e, 3f, 5, 45a, 66 und 67 dieses Bundesgesetzes anwendbar. Im Falle eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a bis d WG 2001 kann von den Bestimmungen dieses Bundesgesetzes zum Zwecke der Aufrechterhaltung der Sanitätsversorgung aus zwingenden Notwendigkeiten abgewichen werden.
+
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40049860","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
 
