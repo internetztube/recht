@@ -3161,7 +3161,7 @@ Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit B
 (4) Abweichend von Abs. 3 Z 1 bis 5, 7 und 8 ist § 239a in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2009 erstmals auf Landes- und Gemeindeabgaben anzuwenden, für die der Abgabenanspruch nach dem 31. Dezember 1994 entstanden ist.
 
 ## § 323c
-<!-- {"label":"§ 323c","id":"NOR40221537","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 323c","id":"NOR40223160","since":"2020-05-15","amended_by":"BGBl. I Nr. 44/2020"} -->
 
 **Sonderregelungen aufgrund der Maßnahmen zur Bekämpfung von COVID-19**
 § 323c. (1) In anhängigen behördlichen Verfahren der Abgabenbehörden werden alle im ordentlichen Rechtsmittelverfahren (7. Abschnitt Unterabschnitt A) vorgesehenen Fristen, deren fristauslösendes Ereignis in die Zeit nach dem 16. März 2020 fällt, sowie Fristen, die bis zum 16. März noch nicht abgelaufen sind, bis zum Ablauf des 30. April 2020 unterbrochen. Sie beginnen mit 1. Mai 2020 neu zu laufen.
@@ -3171,6 +3171,13 @@ Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit B
 (5) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung bis längstens 31. Dezember 2020
 - 1. die in Abs. 1 angeordnete allgemeine Unterbrechung von Fristen zu verlängern oder weitere allgemeine Ausnahmen von der Unterbrechung vorzusehen, soweit dies zur Verhütung und Bekämpfung der Verbreitung von COVID-19 erforderlich ist;
 - 2. weitere Bestimmungen vorzusehen, die den Einfluss der Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 getroffen werden, auf den Lauf von Fristen und die Einhaltung von Terminen für anhängige oder noch anhängig zu machende ordentliche Rechtsmittelverfahren regeln. Er kann betreffend das ordentliche Rechtsmittelverfahren insbesondere die Unterbrechung, die Hemmung, die Verlängerung oder die Verkürzung von Fristen anordnen, Säumnisfolgen bei Nichteinhaltung von Terminen ausschließen sowie bestimmen, ob und auf welche Weise verfahrensrechtliche Rechtsnachteile, die durch die Versäumung von Fristen oder Terminen eintreten können, hintangehalten und bereits eingetretene wieder beseitigt werden. Dabei sind die Interessen an der Fortsetzung dieser Verfahren, insbesondere die Abwehr eines erheblichen und unwiederbringlichen Schadens von den Verfahrensparteien, einerseits und das Interesse der Allgemeinheit an der Verhütung und Bekämpfung der Verbreitung von COVID-19 sowie am Schutz der Aufrechterhaltung eines geordneten Verwaltungsbetriebes andererseits gegeneinander abzuwägen.
+(6) Bis 30. September 2020 erfüllt eine sonstige Gutschrift oder ein Teil einer sonstigen Gutschrift keinen Tilgungstatbestand gemäß § 211 BAO, wenn diese Gutschrift auf einem Abgabenkonto zu verbuchen ist, auf dem
+- 1. ein Abgabenrückstand besteht, für den ein Ansuchen nach § 212 BAO im Verfahren FinanzOnline eingebracht oder eine Zahlungserleichterung mit Bescheid zuerkannt und
+- 2. innerhalb eines Monats ab Bekanntgabe des die sonstige Gutschrift auslösenden Bescheides oder Erkenntnisses, bei Selbstberechnung einer Abgabe gleichzeitig mit der Selbstberechnung und Bekanntgabe des negativen Abgabenzahlungsanspruches oder im Zusammenhang mit Prämien, Vergütungen oder Erstattungen gleichzeitig mit deren Beantragung ein Antrag auf Rückzahlung gemäß Abs. 9 im Verfahren FinanzOnline eingebracht wurde.
+(7) Abs. 6 kommt nicht zur Anwendung, wenn die sonstige Gutschrift gemäß § 214 Abs. 8 zu verrechnen oder eine Abschreibung von Abgaben (§§ 235, 236) erfolgt. In den Fällen des § 26 Abs. 3 und 5 UStG 1994 kommt Abs. 6 insoweit nicht zur Anwendung, als eine Einfuhrumsatzsteuer auf dem Abgabenkonto verbucht ist.
+(8) Für sonstige Gutschriften im Sinne des Abs. 6 ist § 215 Abs. 1 bis 3 BAO sinngemäß anzuwenden, es sei denn, dass dadurch eine Tilgung von Abgaben erfolgen würde, für die ein Ansuchen nach § 212 BAO im Verfahren FinanzOnline eingebracht oder eine Zahlungserleichterung mit Bescheid zuerkannt wurde.
+(9) Für Anträge auf Rückzahlung sonstiger Gutschriften im Sinne des Abs. 6 ist § 239 BAO sinngemäß anzuwenden. Die Anwendung des § 239a BAO bleibt unberührt.
+(10) Die Abs. 6 bis 9 finden auf sonstige Gutschriften Anwendung, die aus Bescheiden oder Erkenntnissen resultieren, welche nach dem 10. Mai 2020 bekanntgegeben werden oder im Zusammenhang mit einer Selbstberechnung nach dem 10. Mai 2020 bekanntgegeben werden.
 
 ## § 323d
 <!-- {"label":"§ 323d","id":"NOR40221538","since":"2020-03-22"} -->
