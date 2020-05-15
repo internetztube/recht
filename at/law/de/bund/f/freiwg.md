@@ -398,12 +398,13 @@ auf ihr jeweiliges Vorschlagsrecht aufmerksam zu machen.
 (2) Nähere Regelungen betreffend die Aufgaben des Vorsitzes, die Führung der Geschäfte, die Vorbereitung und Einberufung der Sitzungen, die Vorgangsweise bei den Beratungen und die Einsetzung von Arbeitsgruppen trifft der Österreichische Freiwilligenrat in einer Geschäftsordnung, die durch den/die Bundesminister/in für Arbeit, Soziales und Konsumentenschutz zu genehmigen ist.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40137467","since":"2012-06-01"} -->
+<!-- {"label":"§ 36","id":"NOR40222975","since":"2020-05-15","amended_by":"BGBl. I Nr. 41/2020"} -->
 
 **Abschnitt 6**
 **Anerkennungsfonds für Freiwilliges Engagement**
 **Fonds, Begünstigte**
 § 36. (1) Zur besonderen Anerkennung und Aufwertung von Freiwilligenengagement wird ein Fonds errichtet. Dieser Fonds trägt die Bezeichnung „Anerkennungsfonds für Freiwilligenengagement“. Zuwendungen aus dem Fonds können natürlichen und juristischen Personen gewährt werden, die zur Entwicklung oder tatsächlichen Durchführung von innovativen Maßnahmen, besonderen Aktivitäten oder Initiativen zur nachhaltigen Sicherung des freiwilligen Engagements in Österreich beitragen.
+(1a) Zuwendungen aus dem „Anerkennungsfonds für Freiwilligenengagement“ können auch im Zusammenhang mit Elementarereignissen, Unglücksfällen außergewöhnlichen Umfanges und außerordentlichen Notständen an anerkannte Träger oder Freiwilligenorganisationen gemäß Freiwilligengesetz gewährt werden.
 (2) Empfänger/innen von Zuwendungen aus dem Fonds können
 - 1. österreichische Staatsbürger/innen oder Menschen, die ihren ständigen Aufenthalt im Bundesgebiet haben, oder
 - 2. inländische juristische Personen
@@ -439,12 +440,13 @@ sein.
 § 40. Ansuchen um Gewährung von Zuwendungen sind unter Anschluss der Nachweise für das Vorliegen der Voraussetzungen beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz einzubringen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40137472","since":"2012-06-01"} -->
+<!-- {"label":"§ 41","id":"NOR40222976","since":"2020-05-15","amended_by":"BGBl. I Nr. 41/2020"} -->
 
 **Mittel**
 § 41. Die Mittel des Fonds werden insbesondere aufgebracht durch:
 - 1. Zuwendungen, Schenkungen, Erbschaften und Vermächtnisse;
-- 2. Zinsen und sonstige Erträgnisse des Fondsvermögens.
+- 2. Zinsen und sonstige Erträgnisse des Fondsvermögens;
+- 3. Einmalige Zuwendungen für COVID-19 bedingte Ausgaben in Höhe von EUR 600.000 aus Mitteln des COVID-19-Krisenbewältigungsfonds.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40137473","since":"2012-06-01"} -->
@@ -471,7 +473,7 @@ sein.
 § 45. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40222458","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 46","id":"NOR40222977","since":"2020-05-15","amended_by":"BGBl. I Nr. 41/2020"} -->
 
 § 46. (1) Dieses Bundesgesetz tritt mit 1. Juni 2012 in Kraft.
 (2) § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 tritt mit 1. Oktober 2013 in Kraft; der Ausdruck „Rettungswesen,“ in § 9 Abs. 1 tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
@@ -484,6 +486,7 @@ sein.
 (9) § 12 Abs. 1, Abs. 3 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. § 12 Abs. 3 und Abs. 4, das Wort „ordentlichen“ in Abs. 1 sowie Z 10 treten mit Ablauf des 31. Dezember 2020 außer Kraft.
 (10) § 27 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft; § 27 Z 2 tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
 (11) § 27a Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft; § 27a Abs. 1 letzter Satz tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
+(12) § 36 Abs. 1a sowie § 41 Z 2 und Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40137478","since":"2012-06-01"} -->
