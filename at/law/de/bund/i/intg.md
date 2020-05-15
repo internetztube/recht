@@ -87,11 +87,12 @@ language_status: "official"
 (2) Über Beschwerden gegen Entscheidungen der Behörde gemäß Abs. 1 entscheidet das nach dem Niederlassungs- und Aufenthaltsgesetz örtlich zuständige Verwaltungsgericht des Landes (§ 3 Abs. 2 NAG iVm. § 4 Abs. 2 NAG). Eine schriftliche Ausfertigung des Erkenntnisses oder des Beschlusses ist auch der Bundesministerin für Europa, Integration und Äußeres zuzustellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40214332","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40223172","since":"2020-05-15","amended_by":"BGBl. I Nr. 42/2020"} -->
 
 **Modul 1 der Integrationsvereinbarung**
 § 9. (1) Drittstaatsangehörige (§ 2 Abs. 1 Z 6 NAG) sind mit erstmaliger Erteilung eines Aufenthaltstitels gemäß § 8 Abs. 1 Z 1, 2, 4, 5, 6, 8, 9 oder 10 NAG zur Erfüllung des Moduls 1 der Integrationsvereinbarung verpflichtet. Diese Pflicht ist dem Drittstaatsangehörigen nachweislich zur Kenntnis zu bringen.
 (2) Der Erfüllungspflicht gemäß Abs. 1 haben Drittstaatsangehörige binnen zwei Jahren ab erstmaliger Erteilung des Aufenthaltstitels gemäß § 8 Abs. 1 Z 1, 2, 4, 5, 6, 8, 9 oder 10 NAG nachzukommen. Unter Bedachtnahme auf die persönlichen Lebensumstände des Drittstaatsangehörigen kann der Zeitraum der Erfüllungspflicht auf Antrag mit Bescheid verlängert werden. Diese Verlängerung darf die Dauer von jeweils zwölf Monaten nicht überschreiten; sie hemmt den Lauf der Fristen nach § 14.
+(2a) Fällt das Ende der Erfüllungspflicht gemäß Abs. 1 in die Zeit von 22. März 2020 bis 30. Juni 2020, verlängert sich der Zeitraum der Erfüllungspflicht nach Abs. 2 bis zum 31. Oktober 2020; diese Verlängerung hemmt den Lauf der Fristen nach § 14.
 (3) Für die Dauer von fünf Jahren ab Ablauf der Gültigkeit des zuletzt erteilten Aufenthaltstitels gemäß § 8 Abs. 1 Z 1, 2, 4, 5, 6, 8, 9 oder 10 NAG werden bereits konsumierte Zeiten der Erfüllungspflicht auf den Zeitraum der Erfüllungspflicht gemäß Abs. 2 angerechnet.
 (4) Das Modul 1 der Integrationsvereinbarung ist erfüllt, wenn der Drittstaatsangehörige
 - 1. einen Nachweis des Österreichischen Integrationsfonds über die erfolgreiche Absolvierung der Integrationsprüfung gemäß § 11 vorlegt,
@@ -311,12 +312,12 @@ zu übermitteln.
 (3) Ein wechselseitiger Informationsaustausch mit jenen Akteuren, die mit Integrationsangelegenheiten befasst sind, insbesondere mit dem Bundesministerium für Bildung, dem Bundeskanzleramt und dem Bundesministerium für Wissenschaft, Forschung und Wirtschaft sowie mit den Mitgliedern des Integrationsbeirats, ist sicherzustellen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40214343","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 23","id":"NOR40223173","since":"2020-05-15","amended_by":"BGBl. I Nr. 42/2020"} -->
 
 **4. TEIL**
 **STRAF- UND SCHLUSSBESTIMMUNGEN**
 **Strafbestimmungen**
-§ 23. (1) Wer zur Erfüllung des Moduls 1 der Integrationsvereinbarung verpflichtet ist und den Nachweis zwei Jahre nach Erteilung des Aufenthaltstitels nach dem Niederlassungs- und Aufenthaltsgesetz bzw. im Falle, dass eine Verlängerung gemäß § 9 Abs. 2 gewährt wurde, nach Ablauf dieses Zeitraums, aus Gründen, die ausschließlich ihm zuzurechnen sind, nicht erbringt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen, zu bestrafen.
+§ 23. (1) Wer zur Erfüllung des Moduls 1 der Integrationsvereinbarung verpflichtet ist und den Nachweis zwei Jahre nach Erteilung des Aufenthaltstitels nach dem Niederlassungs- und Aufenthaltsgesetz bzw. im Falle, dass eine Verlängerung gemäß § 9 Abs. 2 oder Abs. 2a gewährt wurde, nach Ablauf dieses Zeitraums, aus Gründen, die ausschließlich ihm zuzurechnen sind, nicht erbringt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen, zu bestrafen.
 (2) Wer
 - 1. eine andere Person in seinem Namen die Integrationsprüfung ablegen lässt oder
 - 2. für eine andere Person in deren Namen die Integrationsprüfung ablegt,
