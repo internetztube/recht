@@ -106,11 +106,28 @@ language_status: "official"
 § 6a. (1) Auf Tochtergesellschaften, die von der Gesellschaft gemäß § 2 Abs. 2a gegründet werden, sind die Bestimmungen dieses Gesetzes sinngemäß anzuwenden.
 (2) Über Auftrag des Bundesministers für Finanzen wurde gemäß § 2 Abs. 2a die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG) gegründet und dieser die Erbringung der Dienstleistungen und finanziellen Maßnahmen gemäß § 2 Abs. 2 Z 7 übertragen. Der Bund stattet die COFAG so aus, dass diese in der Lage ist, kapital- und liquiditätsstützende Maßnahmen, die ihr gemäß § 2 Abs. 2 Z 7 übertragen wurden, bis zu einem Höchstbetrag von 15 Milliarden Euro zu erbringen und ihre finanziellen Verpflichtungen zu erfüllen.
 
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40223168","since":"2020-05-15"} -->
+
+**Bürgerlich-rechtliche Sonderbestimmungen**
+§ 6b. Die Bestimmungen des § 1396a Abs. 1 und 2 ABGB gelten nicht für im Zusammenhang mit einer finanziellen Maßnahme gemäß § 2 Abs. 2 Z 7 vereinbarte Zessionsverbote.
+
+## § 6c
+<!-- {"label":"§ 6c","id":"NOR40223169","since":"2020-05-15"} -->
+
+§ 6c. Abweichend von § 1346 Abs. 2 ABGB bedarf es für eine finanzielle Maßnahme gemäß § 2 Abs. 2 Z 7, mit der eine Haftung von der Gesellschaft oder einer Tochtergesellschaft nach § 2 Abs. 2a übernommen wird, zu ihrer Wirksamkeit nur einer elektronischen Übermittlung. Die Unterzeichnung einer Garantieerklärung durch die Bevollmächtigte kann in diesem Fall durch eine Nachbildung der eigenhändigen Unterschrift (Faksimile) erfolgen.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40175658","since":"2015-11-07","amended_by":"BGBl. I Nr. 127/2015"} -->
 
 **Inkrafttreten**
 § 7. §§ 1, 2, 3 und 5 treten mit 1. Juli 2015 in Kraft.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40223170","since":"2020-05-15","amended_by":"BGBl. I Nr. 44/2020"} -->
+
+**Verweisung auf andere Rechtsvorschriften**
+§ 8. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195139","since":"2017-07-27"} -->
