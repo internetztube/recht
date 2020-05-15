@@ -148,24 +148,24 @@ language_status: "official"
 (2) Die Ersatzmitglieder sind ehrenamtlich tätig und haben Anspruch auf Reise- und Aufenthaltsgebühren sowie allfällige Sitzungsgelder, die durch die Geschäftsordnung festzulegen sind, wobei für Reise- und Aufenthaltsgebühren höchstens die für die Gebührenstufe 3 der Reisegebührenvorschrift 1955, BGBl. Nr. 133, in der jeweils geltenden Fassung vorgesehenen Sätze festgelegt werden können.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40153592","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40223178","since":"2020-05-15","amended_by":"BGBl. I Nr. 42/2020"} -->
 
 **Sitzungen des Verwaltungsrats**
 § 14. (1) Der Vorsitzende hat die Sitzungen des Verwaltungsrats durch rechtzeitige Einladung aller Mitglieder einzuberufen. Gleichzeitig hat er die vorläufige Tagesordnung bekanntzugeben.
-(2) Der Verwaltungsrat ist beschlußfähig, wenn mindestens drei Viertel der Mitglieder, unter denen sich der Vorsitzende oder ein Stellvertreter befinden muß, anwesend sind. Ist die Mitgliedschaft eines Mitglieds erloschen und wurde ein Nachfolger noch nicht bestellt, verringert sich bis zur Neubestellung die Gesamtzahl der Mitglieder entsprechend.
+(2) Der Verwaltungsrat ist beschlussfähig, wenn mindestens drei Viertel der Mitglieder, unter denen sich der Vorsitzende oder ein Stellvertreter befinden muss, anwesend sind. Eine Beschlussfassung im Umlaufweg oder in einer Videokonferenz ist zulässig. Ist die Mitgliedschaft eines Mitglieds erloschen und wurde ein Nachfolger noch nicht bestellt, verringert sich bis zur Neubestellung die Gesamtzahl der Mitglieder entsprechend.
 (3) Der Verwaltungsrat faßt gültige Beschlüsse mit einer Mehrheit von vier Fünfteln der abgegebenen Stimmen.
 (4) Beschlüsse des Verwaltungsrats sind vom Vorsitzenden oder im Verhinderungsfall von dessen Stellvertreter zu unterzeichnen.
 (5) Zu den Sitzungen des Verwaltungsrats sind der Vorsitzende des Zentralbetriebsrats, oder wenn nur ein Betriebsrat besteht, der Vorsitzende des Betriebsrats sowie ein weiteres vom Zentralbetriebsrat bzw. Betriebsrat namhaft gemachtes Mitglied einzuladen. Ebenso sind ihnen die Sitzungsprotokolle und sonstigen Sitzungsunterlagen zur Verfügung zu stellen. Über vertrauliche Angaben haben sie Stillschweigen zu bewahren.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40089452","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 17","id":"NOR40223179","since":"2020-05-15","amended_by":"BGBl. I Nr. 42/2020"} -->
 
 **Kontrollausschuß**
 § 17. (1) Der Kontrollausschuß besteht aus je zwei Mitgliedern und Ersatzmitgliedern der in § 11 Abs. 1 genannten Stellen. Hiebei ist § 11 Abs. 3 und 4 mit der Maßgabe anzuwenden, daß an die Stelle des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft der Verwaltungsrat tritt. Ferner ist § 11 Abs. 5 und 6 anzuwenden.
 (2) Den Vorsitz im Kontrollausschuß führt jeweils ein von der Bundesarbeitskammer namhaft gemachtes Mitglied. Hinsichtlich dessen Stellvertreter legt die Geschäftsordnung die gemäß § 11 Abs. 1 entsendungsberechtigte Stelle fest, von der dieser Stellvertreter namhaft zu machen ist.
 (3) Die Ersatzmitglieder sind wahlweise zur Vertretung der Mitglieder berufen. Im Falle der Verhinderung des Vorsitzenden oder dessen Stellvertreters hat das für ihn eintretende Ersatzmitglied nur die Befugnisse eines einfachen Mitglieds.
 (4) Der Vorsitzende und dessen Stellvertreter haben Anspruch auf eine angemessene Entschädigung. § 13 Abs. 1 ist dabei anzuwenden. Die übrigen Mitglieder und Ersatzmitglieder des Kontrollausschusses sind ehrenamtlich tätig. § 13 Abs. 2 ist für die übrigen Mitglieder und Ersatzmitglieder anzuwenden.
-(5) Der Kontrollausschuß ist beschlußfähig, wenn mindestens drei Viertel der Mitglieder, unter denen sich der Vorsitzende oder dessen Stellvertreter befinden muß, anwesend sind. Gültige Beschlüsse sind mit einfacher Stimmenmehrheit zu fassen. Mitglieder des Kontrollausschusses, deren Anträge nicht die erforderliche Mehrheit erreicht haben, können die Aufnahme eines Minderheitsberichts in den Bericht gemäß Abs. 6 verlangen.
+(5) Der Kontrollausschuss ist beschlussfähig, wenn mindestens drei Viertel der Mitglieder, unter denen sich der Vorsitzende oder dessen Stellvertreter befinden muss, anwesend sind. Eine Beschlussfassung im Umlaufweg oder in einer Videokonferenz ist zulässig. Gültige Beschlüsse sind mit einfacher Stimmenmehrheit zu fassen. Mitglieder des Kontrollausschusses, deren Anträge nicht die erforderliche Mehrheit erreicht haben, können die Aufnahme eines Minderheitsberichts in den Bericht gemäß Abs. 6 verlangen.
 (6) Der Kontrollausschuß hat die Gebarung und den Jahresabschluß zu prüfen und darüber dem Verwaltungsrat einen Bericht zu erstatten.
 (7) Mitglieder (Ersatzmitglieder) des Kontrollausschusses dürfen nicht Mitglied des Vorstands oder des Verwaltungsrats sein.
 
@@ -670,7 +670,7 @@ zu bedecken.
 (3) Die AMA ist nach Maßgabe ihrer Zuständigkeit von den Verwaltungsbehörden und Gerichten über den Ausgang der bei ihnen auf Grund dieser Bestimmung anhängigen Strafverfahren zu verständigen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40163080","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
+<!-- {"label":"§ 43","id":"NOR40223180","since":"2020-05-15","amended_by":"BGBl. I Nr. 42/2020"} -->
 
 **Inkrafttreten**
 § 43. (1) Dieses Bundesgesetz tritt
@@ -697,6 +697,7 @@ zu bedecken.
 - 21. hinsichtlich der § 21b Z 8, § 21d Abs. 2 Z 7, 9 und 10, § 21f Abs. 1 Z 4, § 21i Abs. 2 und 3 und § 29 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 mit 1. Jänner 2014 in Kraft,
 - 22. hinsichtlich § 22 Abs. 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 mit 1. Jänner 2015 in Kraft.
 in Kraft.
+(1a) § 14 Abs. 2 und § 17 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (2) Die für die Errichtung erforderlichen Maßnahmen können bereits ab der Verlautbarung dieses Bundesgesetzes getroffen werden. Die für die ordnungsgemäße Abwicklung der Aufgaben der AMA notwendigen Verordnungen können ab der Verlautbarung dieses Bundesgesetzes erlassen werden, sie treten jedoch mit Ausnahme der Geschäftsordnung frühestens mit 1. Juli 1993 in Kraft. Die Geschäftsordnung kann bereits ab 1. Oktober 1992 in Kraft treten.
 (3) Verordnungen gemäß § 21d können ab dem Tag der Verlautbarung dieses Bundesgesetzes erlassen werden. Sie treten jedoch frühestens mit 1. November 1994 in Kraft.
 (4) Verordnungen gemäß § 21d in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 können ab dem Tag der Verlautbarung dieses Bundesgesetzes erlassen werden. Sie treten jedoch frühestens mit 1. Jänner 2002 in Kraft.
