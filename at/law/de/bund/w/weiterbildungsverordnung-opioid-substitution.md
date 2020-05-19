@@ -122,7 +122,7 @@ Die Liste ist auf einer vom Bundesministerium für Arbeit, Soziales, Gesundheit 
 (2) Der Arzt oder die Ärztin hat der Bezirksverwaltungsbehörde unverzüglich jede Änderung von Umständen, die seine/ihre Eintragung in die jeweilige Liste betreffen, mitzuteilen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40211667","since":"2019-01-10","amended_by":"BGBl. II Nr. 11/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40223379","since":"2020-05-19","amended_by":"BGBl. II Nr. 216/2020"} -->
 
 **Übergangs- und In-Kraft-Tretensbestimmungen**
 § 9. (1) Diese Verordnung tritt mit 1. März 2007 in Kraft.
@@ -137,3 +137,4 @@ Die Liste ist auf einer vom Bundesministerium für Arbeit, Soziales, Gesundheit 
 (10) Die Einräumung des Zugangs gemäß § 5 Abs. 3a Z 1 lit. g in der Fassung der Novelle BGBl. II Nr. 179/2011 wird für die in die Ärzteliste eingetragenen Ärzte und Ärztinnen und für die Krankenanstalten mit der in Betriebnahme des eHealth-Verzeichnisdienstes (eHVD) durch den Bundesminister für Gesundheit wirksam.
 (11) § 4 Abs. 2a, § 5 Abs. 3 und Abs. 3a (neu) sowie § 7a in der Fassung der Verordnung BGBl. II Nr. 293/2017 treten mit 01. Jänner 2018 in Kraft. § 5 Abs. 3a bis 3c in der Fassung der Verordung BGBl. II Nr. 179/2011 tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
 (12) § 5 Abs. 3, 3a, 3b und 3c treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 11/2019 in Kraft.
+(13) Der Titel tritt mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 216/2020 in Kraft
