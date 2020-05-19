@@ -238,14 +238,14 @@ erteilt werden.
 (3) Die Verordnung des Suchtgiftes ist vom verschreibenden Arzt, Zahnarzt oder Tierarzt, die Abgabe des Suchtgiftes von der Apotheke zu dokumentieren. Die Dokumentation hat in geeigneter Form zu erfolgen und hat die fortlaufende Alphanummerierung der auf der Verordnung aufgebrachten Suchtgiftvignette sowie die im § 19 Abs. 1 Z 1 bis 6 angeführten Angaben zu enthalten. Die Dokumentation ist drei Jahre, nach dem Ausstellungsdatum des Rezeptes geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40143095","since":"2012-10-31","amended_by":"BGBl. II Nr. 357/2012"} -->
+<!-- {"label":"§ 19","id":"NOR40223368","since":"2020-05-19","amended_by":"BGBl. II Nr. 215/2020"} -->
 
 § 19. (1) Die Suchtgiftverschreibung ist, sofern sie nicht automationsunterstützt ausgefertigt wird, mit Kugelschreiber auszufertigen, und hat folgende Angaben zu enthalten:
 - 1. den Namen und Berufssitz – bei Wohnsitzärzten den Wohnsitz – des Arztes, Zahnarztes oder Tierarztes (Stampiglie);
 - 2. den Namen und die Anschrift des Patienten, des Tierhalters oder der Krankenanstalt, für die das Arzneimittel bestimmt ist; bei Verschreibung für einen Patienten auch dessen Geburtsjahr; bei Verschreibung für den Praxisbedarf den Vermerk „pro ordinatione“;
 - 3. die Bezeichnung des verordneten Arzneimittels;
 - 4. die Darreichungsform, Menge und Stärke des verordneten Arzneimittels; die Menge des enthaltenen Suchtgiftes ist ziffernmäßig und wörtlich so anzugeben, dass die verschriebene Suchtgiftmenge eindeutig ersichtlich ist; bei Arzneispezialitäten ist deren Handelsbezeichnung, die Packungsgröße und die Anzahl der verschriebenen Packungen wörtlich anzugeben; in Verschreibungen von Zubereitungen des Anhanges III dieser Verordnung sowie bei automationsunterstützt ausgefertigten Suchtgiftverschreibungen sind die wörtlichen Angaben nicht erforderlich;
-- 5. bei Verschreibungen für einen Patienten oder ein krankes Tier eine genaue Gebrauchsanweisung;
+- 5. bei Verschreibungen für eine Patientin/einen Patienten oder ein krankes Tier eine genaue Gebrauchsanweisung; im Falle der Verschreibung einer Depotformulierung gegebenenfalls den Vermerk „ad manus medici“;
 - 6. das Ausstellungsdatum;
 - 7. die eigenhändige Unterschrift (Vorname sowie Familien- oder Nachname) des Verschreibenden; bei Verschreibungen von Zubereitungen des Anhanges III ist die Angabe des Vornamens nicht erforderlich.
 (2) Die im Abs. 1 Z 1 bis 6 angeführten Angaben können auch mit Schreibmaschine oder automationsunterstützt erfolgen.
@@ -272,7 +272,7 @@ so darf der Apotheker diese nach eingeholter Weisung des Arztes oder, in den Fä
 - 5. Zubereitungen von Tramadol.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40222579","since":"2020-04-10","amended_by":"BGBl. II Nr. 145/2020"} -->
+<!-- {"label":"§ 21","id":"NOR40223373","since":"2020-05-19","amended_by":"BGBl. II Nr. 215/2020"} -->
 
 § 21. (1) Für Suchtkranke, die wegen ihres Gesundheitszustandes im Rahmen einer Substitutionsbehandlung Suchtgift, ausgenommen die im § 14 genannten Stoffe oder Cocain, fortlaufend benötigen, sind, außer in begründeten Einzelfällen, Dauerverschreibungen mit einer maximalen Geltungsdauer von einem Monat auszustellen. Die Verschreibung hat auf dem dafür von der sozialen Krankenversicherung aufgelegten Formular für die Substitutionsverschreibung zu erfolgen, das durch
 - 1. Markierung der Rubrik „Substitutions-Dauerverschreibung“ sowie
@@ -286,7 +286,7 @@ als Substitutions-Dauerverschreibung zu kennzeichnen ist. Die Ärztin/Der Arzt h
 - 2. Aufkleben der Suchtgiftvignette auf der Vorderseite des Formblattes
 als Substitutions-Einzelverschreibung zu kennzeichnen ist.
 (5) Wahlweise kann von Ärzten, die zur Ausfertigung von Arzneimittelverordnungen auf Kosten eines sozialen Krankenversicherungsträgers oder einer Krankenfürsorgeanstalt berechtigt sind, für Einzelverschreibungen im Rahmen der Substitutionsbehandlung an Stelle des Formblattes für die Substitutionsverschreibung auch das Rezeptformular der sozialen Krankenversicherung oder der Krankenfürsorgeanstalt verwendet werden. In diesem Fall hat die Verschreibung als Überschrift die Kennzeichnung „zur Substitutionsbehandlung“ zu enthalten; sie ist ferner durch Aufbringen der Suchtgiftvignette auf der Vorderseite des Formblattes als Suchtgiftverschreibung zu kennzeichnen.
-(6) Der Arzt hat auf der Substitutions-Einzelverschreibung (Abs. 4 und 5) eine die Ausstellung der Einzelverschreibung im betreffenden Einzelfall rechtfertigende Begründung anzubringen. Er darf pro Einzelverschreibung höchstens den Bedarf für drei Tage, den der Suchtkranke hinsichtlich des Substitutionsmittels hat, verordnen.
+(6) Die Ärztin/Der Arzt hat auf der Substitutions-Einzelverschreibung (Abs. 4 und 5) eine die Ausstellung der Einzelverschreibung im betreffenden Einzelfall rechtfertigende Begründung anzubringen. Sie/Er darf pro Einzelverschreibung bei oraler Applikationsform höchstens den Bedarf für drei Tage, den die/der Suchtkranke hinsichtlich des Substitutionsmittels hat, verordnen. Im Falle einer Depotformulierung darf sie/er nur das Substitutionsmittel mit der kürzesten Anwendungsdauer verordnen.
 (7) Eine Ablichtung der Substitutions-Einzelverschreibung ist von der Apotheke unmittelbar nach Abgabe des Substitutionsmittels, längstens am darauf folgenden Werktag, dem nach dem Wohnsitz des Patienten zuständigen Amtsarzt zu übersenden. Stellt der Amtsarzt fest, dass die Einzelverschreibung mit den Verschreibungsvorschriften des Abs. 6 nicht im Einklang steht, so hat er eine Ablichtung dieser Verschreibung dem Bundesministerium für Gesundheit zu übersenden.
 (8) Die Verordnung des Substitutionsmittels ist vom verschreibenden Arzt, die Vidierung der Substitutions-Dauerverschreibung vom Amtsarzt, die Abgabe des Suchtgiftes von der Apotheke zu dokumentieren. Die Dokumentation hat in geeigneter Form zu erfolgen und hat die fortlaufende Nummer der auf der Verordnung aufgebrachten Suchtgiftvignette sowie die im § 19 Abs. 1 Z 1 bis 6 angeführten Angaben und den Abgabemodus zu enthalten. Bei Substitutions-Dauerverschreibungen ist ferner der Beginn und das Ende der Geltungsdauer zu dokumentieren, bei Substitutions-Einzelverschreibungen die die Ausstellung der Einzelverschreibung im betreffenden Einzelfall rechtfertigende Begründung sowie die Anzahl der Tage, für die das Substitutionsmittel verordnet wurde. Die Dokumentation ist drei Jahre, nach dem Ausstellungsdatum des Rezeptes geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen.
 
@@ -305,10 +305,10 @@ als Substitutions-Einzelverschreibung zu kennzeichnen ist.
 § 23. Die Abgabe eines suchtgifthaltigen Arzneimittels auf Grund eines Rezeptes, das nicht den Vorschriften der §§ 18 bis 22 entspricht oder dessen Gültigkeit abgelaufen ist, ist verboten.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40198764","since":"2018-01-01","amended_by":"BGBl. II Nr. 292/2017"} -->
+<!-- {"label":"§ 23a","id":"NOR40223369","since":"2020-05-19","amended_by":"BGBl. II Nr. 215/2020"} -->
 
 **Opioid-Substitutionsbehandlung**
-§ 23a. (1) Opioid-Substitutionsbehandlung im Sinne dieser Verordnung ist die ärztliche Behandlung der Opioidabhängigkeit mit oral zu verabreichenden opioidhaltigen Arzneimitteln nach Maßgabe der ärztlichen Wissenschaft und Erfahrung.
+§ 23a. (1) Opioid-Substitutionsbehandlung im Sinne dieser Verordnung ist die ärztliche Behandlung der Opioidabhängigkeit mit opioidhaltigen Arzneimitteln nach Maßgabe der ärztlichen Wissenschaft und Erfahrung.
 (2) Die Substitutionsbehandlung kann als Überbrückungs-, Reduktions- oder Erhaltungstherapie zum Einsatz kommen.
 (3) Wenn es aus Gründen der Qualitätssicherung der Behandlung oder der Behandlungssicherheit erforderlich ist, hat die Bundesministerin/der Bundesminister für Gesundheit und Frauen unter Bedachtnahme auf den Stand der medizinischen Wissenschaft und ärztlichen Erfahrung Leitlinien zur Durchführung der Substitutionsbehandlung zu erlassen. Die Bundesministerin/Der Bundesminister für Gesundheit und Frauen kann stattdessen auf geeignete Leitlinien medizinischer Fachgesellschaften referenzieren, sofern diese Standards einschließen, die geeignet sind, im Interesse des öffentlichen Gesundheitsschutzes den unkontrollierten Umgang mit den verschriebenen Substitutionsmedikamenten möglichst gering zu halten. Die Leitlinien müssen
 - 1. für die bei der Verschreibung zur Opioid-Substitution zum Einsatz kommenden Wirkstoffe Tages-Dosismengen festlegen, bei deren Überschreiten besondere Anforderungen an die ärztliche Sorgfalts- und Dokumentationspflicht zu stellen sind (§ 23c), sowie
@@ -329,11 +329,11 @@ als Substitutions-Einzelverschreibung zu kennzeichnen ist.
 § 23c. Die Ärztin/Der Arzt hat das Überschreiten der gemäß § 23a Abs. 3 Z 1 festgelegten Dosismenge, wenn sie/er dies aus fachlichen Gründen bei der Behandlung einer Patientin/eines Patienten im Einzelfall für erforderlich hält, unter Anführung der Gründe, die sie/ihn zur Beurteilung des Dosisbedarfs bewogen haben, nachvollziehbar zu dokumentieren und der Amtsärztin/dem Amtsarzt nach Aufforderung darüber Auskunft zu erteilen, auf Verlangen auch schriftlich.
 
 ## § 23d
-<!-- {"label":"§ 23d","id":"NOR40085086","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+<!-- {"label":"§ 23d","id":"NOR40223370","since":"2020-05-19","amended_by":"BGBl. II Nr. 215/2020"} -->
 
 § 23d. (1) Die Weiterbehandlung nach Einstellung des Patienten auf das Substitutionsmittel ist vom einstellenden Arzt sicherzustellen, wenn er sie nicht selbst durchführt. Im Befund für den weiterbehandelnden Arzt hat der einstellende Arzt eine genaue Dosisempfehlung und eine Empfehlung des Modus der Abgabe des Arzneimittels an den Patienten (§ 23e) darzulegen. Ferner hat der einstellende Arzt dem Patienten einen Nachweis nach Anhang VII darüber, dass sich der Patient einer Substitutionsbehandlung unterzieht, auszustellen, welcher den Patienten während der gesamten Behandlung begleitet. Der Nachweis hat zu enthalten
 - 1. den Namen, Vornamen, das Geburtsdatum, die Anschrift sowie die Sozialversicherungsnummer des Patienten,
-- 2. das Substitutionsmittel samt Tagesdosis, auf die der Patient eingestellt ist,
+- 2. das Substitutionsmittel samt Tagesdosis oder Dosis der Depotformulierung, auf die die Patientin/der Patient eingestellt ist,
 - 3. den Namen und die Anschrift (Telefonnummer) jener Drogenhilfeeinrichtung, die gegebenenfalls die psychosoziale Begleitbetreuung des Patienten durchführt,
 - 4. den Namen, die Berufsbezeichnung und Anschrift (Telefonnummer) des einstellenden Arztes,
 - 5. das Datum und die Unterschrift des einstellenden Arztes,
@@ -344,10 +344,10 @@ als Substitutions-Einzelverschreibung zu kennzeichnen ist.
 (3) Dem Nachweis nach Abs. 1 ist die Kopie einer gültigen Substitutions-Dauerverschreibung (§ 21) gleichzuhalten. Soweit ein Substitutionsnachweis nicht ausgestellt wird, ist dem Patienten eine Kopie der Substitutions-Dauerverschreibung auszuhändigen.
 
 ## § 23e
-<!-- {"label":"§ 23e","id":"NOR40222580","since":"2020-04-10","amended_by":"BGBl. II Nr. 145/2020"} -->
+<!-- {"label":"§ 23e","id":"NOR40223375","since":"2020-05-19","amended_by":"BGBl. II Nr. 215/2020"} -->
 
 § 23e. (1) Bei Ausstellung der Substitutionsverschreibung hat der Arzt einen Abgabemodus anzuordnen, der die tägliche kontrollierte Einnahme des Substitutionsmittels unter Sicht in der Apotheke, Ordinationsstätte, Krankenanstalt oder in der den Patienten betreuenden Drogenhilfeeinrichtung sicherstellt. Ausnahmen von der täglichen kontrollierten Einnahme sind nur an Wochenenden und Feiertagen zulässig; dabei dürfen dem Patienten nicht mehr als eine Tagesdosis für den Sonntag bzw. eine Tagesdosis pro Feiertag ausgefolgt werden.
-(2) Zur Sicherstellung der Behandlungskontinuität sind weitere Ausnahmen von der täglich kontrollierten Einnahme zulässig, wenn der Patientin/dem Patienten nachweislich die tägliche Einnahme an der Abgabestelle
+(2) Zur Sicherstellung der Behandlungskontinuität sind weitere Ausnahmen von der täglich kontrollierten Einnahme bei oraler Applikation zulässig, wenn der Patientin/dem Patienten nachweislich die tägliche Einnahme an der Abgabestelle
 - 1. auf Grund des zeitlichen Umfanges einer beruflichen Tätigkeit oder einer vom Arbeitsmarktservice geförderten Aus- oder Weiterbildungsmaßnahme, oder
 - 2. aus anderen zeitlich begrenzten (wie insbesondere vorübergehende Erkrankung, Urlaub, vorübergehender Aufenthaltswechsel) oder zeitlich unbegrenzten, besonders berücksichtigungswürdigen Gründen
 nicht möglich ist oder nicht zugemutet werden kann. In diesen Fällen ist die Mitgabe nach Maßgabe des Abs. 3 zeitlich zu begrenzen. Im Einzelfall ist bei der Festlegung der Dauer der Mitgabe auf die Stabilität der Patientin/des Patienten im Hinblick auf einen potenziell selbst- oder fremdschädigenden Umgang mit dem Substitutionsmedikament Bedacht zu nehmen. Die Ärztin/Der Arzt hat die Gründe für die Anordnung und die Dauer der Mitgabe sowie die Gründe, die sie/ihn zur Annahme der Stabilität bewogen haben, nachvollziehbar zu dokumentieren. Der Amtsärztin/Dem Amtsarzt ist nach Aufforderung darüber Auskunft zu erteilen, auf Verlangen auch schriftlich.
@@ -364,9 +364,9 @@ Als Tagesdosis gilt die Dosis für einen Kalendertag, unabhängig davon, ob es s
     - bb) der Kriminalpolizei (§ 8a Abs. 5 SMG)
 die nach ärztlicher Beurteilung geeignet ist, die für eine längerfristige Mitgabe des Substitutionsmedikamentes vorauszusetzende Stabilität der Patientin/des Patienten in Frage zu stellen,
   - b) kein Verlust der für die Patientin/den Patienten ausgestellten Substitutionsverschreibung, von abgegebenen Tagesdosen des Substitutionsmedikamentes und kein sonstiges Vorkommnis, das den Ersatz der Substitutionsverschreibung oder abgegebener Substitutionsmedikamente notwendig macht, jedenfalls aber nicht mehrmalige diesbezügliche Vorkommnisse.
-(5) Andere Ausnahmen von der täglich kontrollierten Einnahme sind nur zulässig, wenn dies im Einzelfall aus besonders berücksichtigungswürdigen, insbesondere auch aus therapeutischen Gründen, geboten ist und hierüber das Einvernehmen zwischen dem behandelnden Arzt und dem Amtsarzt hergestellt worden ist. Der besonders berücksichtigungswürdige Grund und das hergestellte Einvernehmen sind zu dokumentieren. Der besonders berücksichtigungswürdige Grund ist durch einen Vermerk auf der Verschreibung kenntlich zu machen.
+(5) Andere Ausnahmen von der täglich kontrollierten Einnahme bei oraler Applikation sind nur zulässig, wenn dies im Einzelfall aus besonders berücksichtigungswürdigen, insbesondere auch aus therapeutischen Gründen, geboten ist und hierüber das Einvernehmen zwischen dem behandelnden Arzt und dem Amtsarzt hergestellt worden ist. Der besonders berücksichtigungswürdige Grund und das hergestellte Einvernehmen sind zu dokumentieren. Der besonders berücksichtigungswürdige Grund ist durch einen Vermerk auf der Verschreibung kenntlich zu machen.
 (6) Die Ärztin/Der Arzt hat
-- 1. vor Anordnung einer Mitgabe gemäß Abs. 4 zu prüfen, ob die Patientin/der Patient die Stabilitätskriterien gemäß Abs. 4 Z 1 erfüllt. Liegen ihr/ihm Informationen zur Beurteilung der Kriterien gemäß Abs. 4 Z 2 und 3 vor, so sind auch diese in die Beurteilung des Vorliegens der Stabilitätskriterien einzubeziehen. Die Ärztin/Der Arzt hat unter Einbeziehung der Kriterien gemäß Abs. 4 die Gründe, die sie/ihn zu der Annahme bewogen haben, dass die Patientin/der Patient die für die Mitgabe des Arzneimittels vorauszusetzende Stabilität erfüllt, nachvollziehbar zu dokumentieren. Der Amtsärztin/Dem Amtsarzt ist nach Aufforderung darüber Auskunft zu erteilen, auf Verlangen auch schriftlich;
+- 1. vor Anordnung einer Mitgabe gemäß Abs. 4 oder vor Verordnung einer die Wochendosis überschreitenden Depotformulierung zu prüfen, ob die Patientin/der Patient die Stabilitätskriterien gemäß Abs. 4 Z 1 erfüllt. Liegen ihr/ihm Informationen zur Beurteilung der Kriterien gemäß Abs. 4 Z 2 und 3 vor, so sind auch diese in die Beurteilung des Vorliegens der Stabilitätskriterien einzubeziehen. Die Ärztin/Der Arzt hat unter Einbeziehung der Kriterien gemäß Abs. 4 die Gründe, die sie/ihn zu der Annahme bewogen haben, dass die Patientin/der Patient die für die Mitgabe des Arzneimittels oder der Verordnung einer die Wochendosis überschreitenden Depotformulierung vorauszusetzende Stabilität erfüllt, nachvollziehbar zu dokumentieren. Der Amtsärztin/Dem Amtsarzt ist nach Aufforderung darüber Auskunft zu erteilen, auf Verlangen auch schriftlich;
 - 2. auf der Substitutionsverschreibung
   - a) die Anordnung der Mitgabe und die Tage/den Zeitraum, für die/den das Substitutionsmedikament mitgegeben werden soll, zu vermerken,
   - b) zur Information für die Amtsärztin/den Amtsarzt einen Hinweis anzubringen, der
@@ -601,7 +601,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (2) Erzeuger und Arzneimittelgroßhändler, denen für das Jahr 1997 eine Bewilligung gemäß § 2 der Suchtgiftverordnung, BGBl. Nr. 390/1979, erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis 31. Jänner 1998 in dreifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung oder Umwandlung von Suchtgift im Jahr 1997 gemäß § 6 der Verordnung BGBl. Nr. 390/1979 vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40222581","since":"2020-04-10","amended_by":"BGBl. II Nr. 145/2020"} -->
+<!-- {"label":"§ 35","id":"NOR40223377","since":"2020-05-19","amended_by":"BGBl. II Nr. 215/2020"} -->
 
 § 35. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 390/1979, zuletzt geändert durch die Verordnung BGBl. II Nr. 177/1997, außer Kraft.
@@ -617,9 +617,10 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (12) Die Überschrift des § 23a, § 23a Abs. 1 und 3, § 23b, § 23c, § 23e Abs. 2 bis 4 und 6, § 23f Abs. 2, § 23g Abs. 1, 1a, 1b, 1c und 3 in der Fassung der Verordnung BGBl. II Nr. 292/2017 treten mit 01. Jänner 2018 in Kraft. § 23a Abs. 4 bis 6, § 23e Abs. 1 letzter Satz, § 23f Abs. 2 und 4, § 23g Abs. 3 sowie Anhang VI in der Fassung der Verordnung BGBl. II Nr. 257/2015 treten mit Ablauf des 31. Dezember 2017 außer Kraft. § 8 Abs. 2a, § 23, § 23h Abs. 1, 2 und 3 sowie die Anhänge I, II und IV treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 292/2017 in Kraft. § 23 Abs. 2 und § 23h Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 257/2015 treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 292/2017 außer Kraft.
 (13) Die Anhänge I.1.b., I.2., IV.1., V.1. und V.2. in der Fassung der Verordnung BGBl. II Nr. 167/2019 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (14) § 21 Abs. 1 letzter Satz und Abs. 2a und § 23e Abs. 7a treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 145/2020 in Kraft und § 21 Abs. 2a und § 23e Abs. 7a mit Ablauf des 31. Dezember 2020 außer Kraft.
+(15) § 19 Abs. 1 Z 5, § 21 Abs. 6, § 23a Abs. 1, § 23d Abs. 1 Z 2, § 23e Abs. 2 und 5 sowie Abs. 6 Z 1 und die Anhänge I.1.b. und IV.1. treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 215/2020 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40215401","since":"2019-06-27","amended_by":"BGBl. II Nr. 167/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40223371","since":"2020-05-19","amended_by":"BGBl. II Nr. 215/2020"} -->
 
 **Anhang I**
 **I.1. Stoffe und Zubereitungen gemäß § 2 Abs. 1 Suchtmittelgesetz:**
@@ -733,9 +734,11 @@ Normorphin
 Norpipanon
 Ocfentanil
 Oripavin
+Orthofluorofentanyl
 Oxycodon
 Oxymorphon
 Para-fluorofentanyl
+Parafluorobutyrylfentanyl
 PEPAP
 Pethidin
 Pethidin-Zwischenprodukt A
@@ -820,12 +823,13 @@ Zubereitungen von Difenoxin, wenn diese je Einzeldosis nicht mehr als 0,5 mg Dif
 Zubereitungen von Diphenoxylat, wenn diese je Einzeldosis nicht mehr als 2,5 mg Diphenoxylat (berechnet als Base) und mindestens 1 Prozent dieser Menge Atropinsulfat enthalten
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40215402","since":"2019-06-27","amended_by":"BGBl. II Nr. 167/2019"} -->
+<!-- {"label":"Anl. 4","id":"NOR40223372","since":"2020-05-19","amended_by":"BGBl. II Nr. 215/2020"} -->
 
 **Anhang IV**
 **IV.1. Stoffe und Zubereitungen des Anhangs II des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):**
 AB-CHMINACA
 AB-PINACA
+ADB-FUBINACA
 AM-2201
 Amphetamin
 Dexamphetamin
@@ -837,6 +841,7 @@ Fenetyllin
 4-Fluoroamphetamin, 4-FA
 5F-MDMB-PINACA, 5F-ADB
 5F-PB-22
+FUB-AMB, MMB-FUBINACA, AMB-FUBINACA
 Gamma-Hydroxybuttersäure (GHB), ausgenommen in Zubereitungen, wenn sie kein weiteres Suchtmittel enthalten und, ohne am menschlichen oder tierischen Körper angewendet zu werden, nicht mehr als 1 Prozent Gamma-Hydroxybuttersäure (GHB) enthalten
 JWH-018
 Levamfetamin
@@ -852,6 +857,7 @@ Methoxetamin, MXE
 4-Methylethcathinon, 4-MEC
 Methylon, beta-keto-MDMA
 Methylphenidat
+N-Ethylnorpentylon, Ephylon
 Paramethyl-4-methylaminorex, 4,4‘-DMAR
 Pentedron
 Phencyclidin
