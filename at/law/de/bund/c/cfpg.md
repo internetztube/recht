@@ -25,6 +25,11 @@ language_status: "official"
 - 2. Zuschüsse aus dem Härtefallfonds gemäß Härtefallfondsgesetz, BGBl. I Nr. 16/2020;
 - 3. Kurzarbeitsbeihilfen gemäß § 37b Abs. 7 des Arbeitsmarktservicegesetzes – AMSG, BGBl. Nr. 313/1994.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40223576","since":"2020-05-20","amended_by":"BGBl. I Nr. 49/2020"} -->
+
+§ 1a. Gegenstand einer Plausibilisierung nach diesem Bundesgesetz sind in strukturierter Form im Wege von FinanzOnline übermittelte Anträge auf einen Zuschuss gemäß § 1 Z 1 lit. a.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40223302","since":"2020-05-15"} -->
 
@@ -77,6 +82,21 @@ die Richtigkeit der vom begünstigten Unternehmen zum Zwecke der Erlangung eines
 - 1. im Fall des § 1 Z 1 lit. a der COFAG sowie dem Bundesminister für Finanzen
 - 2. im Fall des § 1 Z 1 lit. b der AWS bzw. der ÖHT und dem Bundesminister für Finanzen
 zu übermitteln.
+
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40223577","since":"2020-05-20","amended_by":"BGBl. I Nr. 49/2020"} -->
+
+**Plausibilisierung**
+§ 8a. (1) Wird ein Antrag betreffend einen Zuschuss (§ 1 Z 1 lit. a) in strukturierter Form im Wege von FinanzOnline gestellt, hat der Bundesminister für Finanzen eine automatisierte Plausibilisierung der im Zuge der Antragstellung übermittelten Daten durchzuführen und das Ergebnis in einem Bericht darzustellen. Der Bericht ist der COFAG zum Zweck der Entscheidung über die Gewährung eines Zuschusses elektronisch zu übermitteln.
+(2) Für die Durchführung der automatisierten Plausibilisierung ist der Bundesminister für Finanzen berechtigt, zusätzlich zu den vom Antragsteller für Zwecke der Zuschussgewährung übermittelten personenbezogenen Daten auch für Zwecke der Abgabenerhebung vorhandene personenbezogene Daten zu verarbeiten. Er ist weiters berechtigt, eine Transparenzportalabfrage durchzuführen. Der zu übermittelnde Bericht darf ausschließlich personenbezogene Daten des Antragstellers oder dessen Bevollmächtigten enthalten.
+(3) Der Bundesminister für Finanzen wird ermächtigt, mit Verordnung im Einvernehmen mit der Bundesministerin für Arbeit, Familie und Jugend die Übermittlung von Daten betreffend die Kurzarbeitsbeihilfen gemäß § 37b Abs. 7 AMSG zu regeln, soweit diese für die Plausibilisierung erforderlich sind.
+(4) Der Bundesminister für Finanzen wird ermächtigt, mit Verordnung im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz die Übermittlung von sozialversicherungsrechtlichen Daten zu regeln, soweit sie für diese Plausibilisierung erforderlich sind.
+
+## § 8b
+<!-- {"label":"§ 8b","id":"NOR40223578","since":"2020-05-20","amended_by":"BGBl. I Nr. 49/2020"} -->
+
+**Ergänzungsgutachten**
+§ 8b. Hat die COFAG auf Grund des übermittelten Berichts (§ 8a) begründete Zweifel am Ergebnis der automationsunterstützten Risikoanalyse kann sie vom Bundesminister für Finanzen im Einzelfall eine ergänzende Analyse (Ergänzungsgutachten) anfordern. In der Anforderung ist der Grund für den Zweifel anzugeben. Für die Erstellung des Ergänzungsgutachtens kann eine Förderungsprüfung gemäß § 7 beauftragt werden. Der Bundesminister für Finanzen wird ermächtigt, die Erstellung des Ergänzungsgutachtens mit Verordnung näher zu regeln.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40223309","since":"2020-05-15"} -->
