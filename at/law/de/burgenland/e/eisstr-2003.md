@@ -442,7 +442,7 @@ Zur Prüfung der Gebarung der Stadt einschließlich der Gebarung der wirtschaftl
 (4) Die Ausschüsse werden für die Funktionsdauer des Gemeinderats bestellt, sofern sich nicht aus der gestellten Aufgabe eine kürzere Funktionsdauer ergibt. Die Ausschüsse können vom Gemeinderat vorzeitig abberufen werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40018563","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 32","id":"LBG40022508","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
 
 **6. Abschnitt**
 **Geschäftsführung der Kollegialorgane**
@@ -451,6 +451,8 @@ Zur Prüfung der Gebarung der Stadt einschließlich der Gebarung der wirtschaftl
 (1) Der Gemeinderat, der Stadtsenat und die Ausschüsse fassen ihre Beschlüsse in Sitzungen.
 (2) Die Bestimmungen über die Geschäftsführung des Gemeinderats gelten, soweit nicht anderes bestimmt ist, sinngemäß auch für den Stadtsenat und die Ausschüsse.
 (3) Die Bestimmungen über die Geschäftsführung des Gemeinderats gelten in sinngemäßer Anwendung für die Ersatzmitglieder nach § 7a.
+(4) Bei außergewöhnlichen Ereignissen (zB Katastrophen, sanitätsbehördlichen Einschränkungen des täglichen Lebens und dergleichen) ist bei Zustimmung aller Gemeinderatsparteien die Abhaltung einer Sitzung des Gemeinderats und des Stadtsenats im Rahmen von Videokonferenzen möglich. Darauf ist in der Einberufung hinzuweisen. Die Bestimmungen dieses Absatzes sind auf Sitzungen von Ausschüssen nicht anzuwenden.
+(5) Bei außergewöhnlichen Ereignissen (zB Katastrophen, sanitätsbehördlichen Einschränkungen des täglichen Lebens und dergleichen) können Anträge zu Angelegenheiten des Stadtsenats oder des Gemeinderats auch schriftlich im Umlaufweg der Beschlussfassung durch den Stadtsenat oder Gemeinderat zugeführt werden. Beschlüsse im Umlaufweg kommen nur dann gültig zustande, wenn sämtliche Mitglieder auf schriftlichem Weg um ihre Stimmabgabe ersucht werden und kein Mitglied diesem Verfahren widerspricht. Die Mitglieder des Stadtsenats oder Gemeinderats haben bei schriftlicher Beschlussfassung binnen sieben Tagen ihre Stimme abzugeben. Stimmen, die innerhalb dieser Frist nicht einlangen, gelten als Ablehnung. Ein Beschluss im Umlaufweg ist dann rechtsgültig zustande gekommen, wenn dem Beschlussantrag mehr als die Hälfte aller Mitglieder zugestimmt haben. Der Beschlussantrag kann hierbei den Mitgliedern des Stadtsenats oder Gemeinderats in jeder technisch möglichen Weise übermittelt werden. Das einzelne Mitglied des Kollegialorgans stimmt dem Beschluss durch Anbringen seiner Unterschrift auf dem Beschlussantrag und nachweislicher Rückübersendung zu. Über diese Beschlussfassung ist bei der nächstfolgenden Sitzung des Stadtsenats oder Gemeinderats zu berichten und der Beschluss in das Protokoll dieser Sitzung aufzunehmen. Die Bestimmungen dieses Absatzes sind auf die Tätigkeit von Ausschüssen nicht anzuwenden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"LBG40018564","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
@@ -900,7 +902,7 @@ Das gesamte Vermögen der Stadt, ihre Rechte und Verpflichtungen sowie ihre Bete
 (4) Wenn in Fällen äußerster Dringlichkeit bei Gefahr im Verzug die rechtzeitige Einholung eines Gemeinderatsbeschlusses ohne großen Schaden nicht möglich ist, darf der Bürgermeister nach Anhörung sämtlicher zur Verfügung stehender Mitglieder des Gemeinderats die dringend notwendigen Aufwendungen und Auszahlungen gemäß § 68 unter eigener Verantwortlichkeit anordnen, muss jedoch unverzüglich die nachträgliche Genehmigung des Gemeinderats erwirken.
 
 ## § 70
-<!-- {"label":"§ 70","id":"LBG40021547","since":"2020-01-01","amended_by":"LGBl. Nr. 72/2019"} -->
+<!-- {"label":"§ 70","id":"LBG40022509","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
 
 **§ 70**
 **Aufnahme von Darlehen**
@@ -910,6 +912,7 @@ Das gesamte Vermögen der Stadt, ihre Rechte und Verpflichtungen sowie ihre Bete
 - 2. die Prüfung aller anderen Finanzierungsmöglichkeiten sie unumgänglich erscheinen lässt.
 (3) Darlehen, die für Zwecke einer wirtschaftlichen Unternehmung aufgenommen werden sollen, die in Form eines marktbestimmten Betriebs geführt werden könnte, dürfen unbeschadet anderer gesetzlicher Bestimmungen nur aufgenommen werden, wenn die Stadt für diesen Zweck einen marktbestimmten Betrieb einrichtet.
 (4) Wenn Darlehen aufgenommen werden, die mit dem Gesamtbetrag auf einmal zur Rückzahlung fällig werden, sind die Mittel zur Tilgung in einer Tilgungsrücklage anzusammeln.
+(5) Zur Sicherung der Liquidität der Gemeinde können ausnahmsweise auch Darlehen für Ausgaben der laufenden Verwaltung bei bereits vor Beginn der COVID-19-Pandemie bestehenden oder eingegangenen Verbindlichkeiten aufgenommen werden. Vor Aufnahme solcher Darlehen ist der Aufsichtsbehörde eine schriftliche Darstellung der finanziellen Situation der Gemeinde und der Notwendigkeit der Darlehensaufnahme sowie der geplanten Verwendung des Darlehens vorzulegen. Genehmigungsvorbehalte gemäß § 85 bleiben von dieser Bestimmung unberührt. Die Landesregierung kann durch Verordnung nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit Richtlinien über die Aufnahme, Verwendung und Rückzahlung von Darlehen nach diesem Absatz festlegen.
 
 ## § 71
 <!-- {"label":"§ 71","id":"LBG40021548","since":"2020-01-01","amended_by":"LGBl. Nr. 72/2019"} -->
@@ -920,16 +923,17 @@ Das gesamte Vermögen der Stadt, ihre Rechte und Verpflichtungen sowie ihre Bete
 (2) Die Stadt darf Haftungen nur übernehmen, wenn sie befristet sind und der Betrag für den gehaftet wird, ziffernmäßig bestimmt ist. Sie hat sicherzustellen, dass Ausgliederungen, die dem Sektor Staat zuzuordnen sind und im Verantwortungsbereich der Stadt liegen, nur unter denselben Voraussetzungen Haftungen übernehmen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"LBG40021549","since":"2020-01-01","amended_by":"LGBl. Nr. 72/2019"} -->
+<!-- {"label":"§ 72","id":"LBG40022510","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
 
 **§ 72**
 **Kassenkredite**
 (1) Zur rechtzeitigen Leistung von Auszahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres, ausgenommen sind die im Nachweis der Investitionstätigkeit dargestellten Projekte, kann die Stadt Kassenkredite (Kassenstärker) aufnehmen.
 (2) Kassenkredite sind aus Einzahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres innerhalb des Haushaltsjahres zurückzuzahlen. Einzahlungen für die im Nachweis der Investitionstätigkeit dargestellten Projekte sind dafür nicht zu verwenden.
 (3) Die Gesamtsumme der Kassenkredite darf ein Sechstel der veranschlagten Einzahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres nicht überschreiten. Einzahlungen für die im Nachweis der Investitionstätigkeit dargestellten Projekte sind bei der Berechnung der Höhe der Kassenkredite nicht zu berücksichtigen.
+(4) Abweichend von Abs. 3 darf die Gesamtsumme der Kassenkredite in den Haushaltsjahren 2020 und 2021 ein Viertel der veranschlagten Einzahlungen des Finanzierungshaushalts des laufenden Haushaltsjahres nicht überschreiten.
 
 ## § 73
-<!-- {"label":"§ 73","id":"LBG40021550","since":"2020-01-01","amended_by":"LGBl. Nr. 72/2019"} -->
+<!-- {"label":"§ 73","id":"LBG40022511","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
 
 **§ 73**
 **Erstellung des Rechnungsabschlusses**
@@ -939,6 +943,7 @@ Das gesamte Vermögen der Stadt, ihre Rechte und Verpflichtungen sowie ihre Bete
 (4) Falls sich bei der Beratung des Rechnungsabschlusses durch den Gemeinderat keine Anstände ergeben oder die Anstände behoben wurden, hat der Gemeinderat über den Rechnungsabschluss zu beschließen.
 (5) Der Gemeinderat hat den Rechnungsabschluss so zeitgerecht zu genehmigen, dass dieser spätestens vier Monate nach Ablauf des Haushaltsjahres der Aufsichtsbehörde vorgelegt werden kann.
 (6) Der Bürgermeister hat den Rechnungsabschluss (Abs. 5) der Aufsichtsbehörde im Wege der Datenfernverarbeitung zu übermitteln. Der Aufsichtsbehörde ist auf Verlangen eine Ausfertigung des Rechnungsabschlusses auch in Papierform zu übermitteln.
+(7) Sollte durch außergewöhnliche Ereignisse (zB Katastrophen, sanitätsbehördliche Einschränkungen des täglichen Lebens und dergleichen) der Dienstbetrieb in der Gemeinde erheblich beeinträchtigt sein, kann ausnahmsweise von dem im Abs. 5 festgelegten Termin abgewichen werden. In diesem Fall hat der Bürgermeister der Aufsichtsbehörde einen provisorischen Rechnungsabschluss vorzulegen, sobald dieser in aussagekräftiger Form vorliegt. Liegt zu dem im Abs. 5 genannten Termin noch kein aussagekräftiger provisorischer Rechnungsabschluss vor, hat der Bürgermeister die Aufsichtsbehörde darüber unverzüglich zu informieren. Die Beschlussfassung des Gemeinderats über den Rechnungsabschluss hat in der Folge unter Einhaltung der Bestimmungen der Abs. 1 bis 4 so bald wie möglich zu erfolgen. Der vom Gemeinderat beschlossene Rechnungsabschluss ist unverzüglich der Aufsichtsbehörde vorzulegen. In der Niederschrift über die Sitzung des Gemeinderats, in welcher der Rechnungsabschluss beschlossen wurde, ist gesondert darauf hinzuweisen, ob sich gegenüber dem bereits übermittelten provisorischen Rechnungsabschluss noch Veränderungen ergeben haben. Die Niederschrift ist der Aufsichtsbehörde unverzüglich vorzulegen.
 
 ## § 74
 <!-- {"label":"§ 74","id":"LBG40021551","since":"2020-01-01","amended_by":"LGBl. Nr. 72/2019"} -->
@@ -1209,7 +1214,7 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 (4) Auf alle Maßnahmen, die das Haushaltsjahr 2019 betreffen, sind die Bestimmungen des Landesverfassungsgesetzes in der Fassung LGBl. Nr. 83/2016 anzuwenden.
 
 ## § 96
-<!-- {"label":"§ 96","id":"LBG40021557","since":"2020-01-01","amended_by":"LGBl. Nr. 72/2019"} -->
+<!-- {"label":"§ 96","id":"LBG40022512","since":"2020-05-20","amended_by":"LGBl. Nr. 34/2020"} -->
 
 **§ 96**
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**
@@ -1219,6 +1224,8 @@ Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnun
 (4) Die Änderungen des Inhaltsverzeichnisses, § 3 Abs. 4 bis 6, §§ 5a bis 5d, 6 Abs. 1, §§ 7a, 9 Abs. 2 und 3, § 10 Abs. 1 und 3, §§ 11, 13 Abs. 3, § 15 Abs. 1, § 16 Abs. 4, § 21 Abs. 1, § 24 Abs. 1 und 2, § 25 Abs. 3, §§ 25a, 26 Abs. 4, § 31 Abs. 3, § 32 Abs. 3, § 33 Abs. 1, 3, 3a, 4 und 6, § 35 Abs. 1a und 4, § 37 Abs. 2, 4 und 5, § 43 Abs. 1 und 3, § 44 Abs. 2, 4, 5 und 7, § 45 Abs. 1, § 47 Abs. 1 und 7, §§ 49, 51 Abs. 4, § 59 Abs. 2 bis 5, § 61 Abs. 1 bis 5, §§ 64, 64a Abs. 2, § 66 Abs. 2 bis 5, § 69 Abs. 1, § 70 Abs. 2 bis 4, § 71 Abs. 3, § 73 Abs. 5 und 6, § 74 Abs. 1, § 76 Abs. 1, 2, 2a, 3a, 4a und 6, §§ 77 bis 79, 80 Abs. 4, §§ 84a, 85 Abs. 2, § 88 Abs. 2, §§ 90, 90a, 92 und 93 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 83/2016 treten mit Ablauf des in der nächsten, im Landesgesetzblatt kundgemachten Verordnung der Landesregierung über die Ausschreibung der allgemeinen Wahlen des Gemeinderats und des Bürgermeisters im Land Burgenland festgelegten Wahltags in Kraft.
 (5) § 95 Abs. 3 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 72/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (6) Die Änderungen des Inhaltsverzeichnisses, § 12 Abs. 2 Z 10 und 15, § 13 Abs. 3 Z 7 und 8, § 20 Abs. 2, § 26 Abs. 4 Z 2 und 3, § 58a, die Überschrift zu § 64, §§ 64a, 65, 66 Abs. 2 Z 2 bis 4, Abs. 3 und 5, §§ 68, 69 Abs. 2 bis 4, § 70 Abs. 1 und 2, §§ 72, 73 Abs. 1 und 6, § 74 Abs. 3, §§ 75, 76 Abs. 4, § 85 Abs. 2 Z 4, § 90a Abs. 1 Z 9 und § 95 Abs. 4 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 72/2019 treten am 1. Jänner 2020 in Kraft; gleichzeitig entfällt § 71 Abs. 3.
+(7) § 70 Abs. 5, § 72 Abs. 4 und § 73 Abs. 7 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 34/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 30. Juni 2021 außer Kraft.
+(8) § 32 Abs. 4 und 5 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 34/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004203","since":"2003-08-14"} -->
