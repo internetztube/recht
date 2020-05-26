@@ -13,14 +13,15 @@ language_status: "official"
 # Gebühren von Totalisateur- und Buchmacherwetten sowie Maßnahmen zur Unterdrückung des Winkelwettwesens
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40005325","since":"1919-09-01"} -->
+<!-- {"label":"§ 1","id":"LBG40022528","since":"2020-05-26","amended_by":"LGBl. Nr. 36/2020"} -->
 
 **I. Verwaltungsrechtliche Bestimmungen**
 **§ 1**
 (1) Die gewerbemäßige Vermittlung und der gewerbemäßige Abschluss von Wetten aus Anlass sportlicher Veranstaltungen (Rennen, Regatten usw.) ist nur mit Bewilligung der Landesregierung zulässig.
 (2) Zur gewerbemäßigen Vermittlung von Wetten der im ersten Absatze bezeichneten Art dürfen nur die im Anschlusse an sportliche Veranstaltungen bestehenden besonderen Unternehmungen (Totalisateur) zugelassen werden.
 (3) Die Bewilligung zum gewerbemäßigen Abschlusse der im ersten Absatze angeführten Wetten darf nur Personen erteilt werden, welche die Gewähr voller Vertrauenswürdigkeit bieten. Personen, denen diese Bewilligung erteilt wurde, werden in diesem Gesetze als Buchmacher bezeichnet.
-(4) Die Landesregierung kann die Beiwilligung (Absatz 1) jederzeit von Bedingungen abhängig machen, sie einschränken oder zurücknehmen, letzteres für den Fall, dass die Voraussetzung der vollen Vertrauenswürdigkeit nicht mehr zutrifft oder eine vorgeschriebene Bedingung nicht eingehalten wird.
+(4) Die Landesregierung kann die Beiwilligung (Absatz 1) jederzeit von Bedingungen abhängig machen oder sie einschränken.
+(4a) Die Bewilligung ist von der Landesregierung zu entziehen, wenn eine Voraussetzung für ihre Erteilung weggefallen ist, insbesondere wenn die Voraussetzung der vollen Vertrauenswürdigkeit nicht mehr zutrifft oder eine vorgeschriebene Bedingung nicht eingehalten wird.
 (5) Die Unternehmungen für sportliche Veranstaltungen dürfen nur mit Zustimmung des Staatsamtes für Inneres und Unterricht im Einvernehmen mit dem Staatsamte für Finanzen Abzüge von den Wetteinsätzen beim Totalisateur vornehmen oder den Wettenden und den an ihrem Sitze wettenabschließenden Buchmachern sonstige Leistungen auferlegen; die Höhe dieser Abzüge oder Leistungen wird vom Staatsamte für Inneres und Unterricht im Einvernehmen mit dem Staatsamte für Finanzen festgesetzt.
 
 ## § 2
@@ -119,7 +120,7 @@ Der Bewilligungsinhaber hat die Landesregierung über solche Transaktionen und d
 Wenn eine politisch exponierte Person nicht mehr mit einem wichtigen öffentlichen Amt betraut ist, so hat der Bewilligungsinhaber für mindestens zwölf Monate das von dieser Person weiterhin ausgehende Risiko zu berücksichtigen und so lange angemessene und risikoorientierte Maßnahmen zu treffen, bis davon auszugehen ist, dass diese Person kein Risiko mehr darstellt, das spezifisch für politisch exponierte Personen ist. Die in diesem Absatz genannten Maßnahmen gelten auch für Familienmitglieder oder Personen, die politisch exponierten Personen bekanntermaßen nahestehen.
 
 ## § 2h
-<!-- {"label":"§ 2h","id":"LBG40021191","since":"2019-08-03","amended_by":"LGBl. Nr. 55/2019"} -->
+<!-- {"label":"§ 2h","id":"LBG40022529","since":"2020-05-26","amended_by":"LGBl. Nr. 36/2020"} -->
 
 **§ 2h**
 (1) Wenn der Bewilligungsinhaber Kenntnis davon erhält oder den Verdacht oder berechtigten Grund zur Annahme hat, dass eine versuchte, bevorstehende, laufende oder bereits erfolgte Transaktion der Geldwäsche oder Terrorismusfinanzierung dient, hat er die Geldwäschemeldestelle des Bundes unverzüglich in Kenntnis zu setzen, bis zur Klärung des Sachverhaltes jede weitere Abwicklung der diesbezüglichen Transaktion zu unterlassen und allen weiteren besonderen Anweisungen der Geldwäschemeldestelle des Bundes Folge zu leisten. Falls eine Unterlassung der Abwicklung der Transaktion nicht möglich ist oder die Unterlassung oder Verzögerung die Verfolgung der Nutznießer einer verdächtigen Transaktion behindern könnte, hat der Bewilligungsinhaber die Verdachtsmeldung umgehend im Anschluss daran abzugeben. Im Zweifel dürfen Geldeingänge durchgeführt werden und sind Geldausgänge zu unterlassen. Der Bewilligungsinhaber ist berechtigt, von der Geldwäschemeldestelle des Bundes die Äußerung zu verlangen, ob gegen die unverzügliche Abwicklung einer Transaktion Bedenken bestehen. Äußert sich die Geldwäschemeldestelle des Bundes bis zum Ende des folgenden Arbeitstages nicht, so darf die Transaktion fortgesetzt werden. Der § 16 Abs. 4 des Finanzmarkt-Geldwäschegesetzes gilt sinngemäß.
@@ -127,16 +128,17 @@ Wenn eine politisch exponierte Person nicht mehr mit einem wichtigen öffentlich
 (3) Die Geldwäschemeldestelle des Bundes ist ermächtigt anzuordnen, dass eine laufende oder bevorstehende Transaktion, die gemäß Abs. 1 meldepflichtig ist, unterbleibt oder vorläufig aufgeschoben wird und dass Aufträge des Wettkunden über Geldausgänge nur mit ihrer Zustimmung durchgeführt werden dürfen. Der § 17 Abs. 4 und 5 des Finanzmarkt-Geldwäschegesetzes gilt sinngemäß.
 (4) Der Bewilligungsinhaber hat sicherzustellen, dass Einzelpersonen, einschließlich seine Beschäftigten und Vertreter, die intern oder der Geldwäschemeldestelle des Bundes einen Verdacht auf Geldwäsche oder Terrorismusfinanzierung melden, vor Bedrohungen oder Anfeindungen und insbesondere vor nachteiligen oder diskriminierenden Maßnahmen im Beschäftigungsverhältnis geschützt werden.
 (5) Der Bewilligungsinhaber und dessen Beschäftigte haben alle Vorgänge, die der Wahrnehmung seiner Pflichten nach Abs. 1 und 2 dienen, gegenüber Kunden und Dritten geheim zu halten. Dies gilt nicht für die Weitergabe von Informationen an die zuständigen Behörden, einschließlich der Weitergabe von Informationen zu Strafverfolgungszwecken.
-(6) Der Bewilligungsinhaber hat unter sinngemäßer Anwendung von § 21 des Finanzmarkt-Geldwäschegesetzes aufzubewahren:
-- 1. Kopien der erhaltenen Dokumente und Informationen, die für die Erfüllung der Sorgfaltspflichten gegenüber Wettkunden erforderlich sind, für die Dauer von fünf Jahren nach Beendigung der Geschäftsbeziehung mit dem Wettkunden oder nach dem Zeitpunkt einer gelegentlichen Transaktion;
+(6) Der Bewilligungsinhaber hat aufzubewahren:
+- 1. Kopien der erhaltenen Dokumente und Informationen, die für die Erfüllung der Sorgfaltspflichten gegenüber Wettkunden erforderlich sind, einschließlich elektronischer Mittel für die Identitätsfeststellung und einschlägiger Vertrauensdienste gemäß der Verordnung (EU) Nr. 910/2014 sowie anderer sicherer Verfahren zur Identifizierung aus der Ferne oder auf elektronischem Weg für die Dauer von fünf Jahren nach Beendigung der Geschäftsbeziehung mit dem Wettkunden oder nach dem Zeitpunkt einer gelegentlichen Transaktion;
 - 2. die Transaktionsbelege und -aufzeichnungen, die für die Ermittlung von Transaktionen erforderlich sind, für die Dauer von fünf Jahren nach Beendigung der Geschäftsbeziehung mit dem Wettkunden oder nach einer gelegentlichen Transaktion.
+§ 21 Abs. 2, 4, 5 und 6 des Finanzmarkt-Geldwäschegesetzes gilt sinngemäß.
 (7) Ein Bewilligungsinhaber, der Teil einer Gruppe ist, hat gruppenweit anzuwendende Strategien und Verfahren für die Zwecke der Bekämpfung von Geldwäsche und Terrorismusfinanzierung, darunter Datenschutzstrategien sowie Strategien und Verfahren für den Informationsaustausch innerhalb der Gruppe, einzurichten, in schriftlicher Form festzulegen und laufend anzuwenden. Diese Strategien und Verfahren sind auf Ebene der Zweigstellen bzw. Zweigniederlassungen und Tochterunternehmen in Mitgliedstaaten und Drittländern wirksam umzusetzen. Der § 24 des Finanzmarkt-Geldwäschegesetzes gilt sinngemäß.
 (8) Der Bewilligungsinhaber hat durch Maßnahmen, die in angemessenem Verhältnis zu seinen Risiken, seiner Art und seiner Größe stehen, sicherzustellen, dass seine Beschäftigten die Bestimmungen, die der Verhinderung oder der Bekämpfung der Geldwäsche oder der Terrorismusfinanzierung dienen, in dem Ausmaß kennen, das für die Erfüllung ihrer Aufgaben erforderlich ist. Diese Maßnahmen haben unter anderem die Teilnahme der zuständigen Beschäftigten an besonderen fortlaufenden Fortbildungsprogrammen einzuschließen, bei denen sie lernen, möglicherweise mit Geldwäsche oder Terrorismusfinanzierung zusammenhängende Transaktionen zu erkennen und sich in solchen Fällen richtig zu verhalten.
 (9) Der Bewilligungsinhaber hat ein Mitglied des Leitungsorgans zu bestimmen, das für die Einhaltung der Bestimmungen, die der Verhinderung oder der Bekämpfung der Geldwäsche oder der Terrorismusfinanzierung dienen, zuständig ist, sofern dies angesichts des Umfangs und der Art der Geschäftstätigkeit angemessen ist.
 (10) Der Bewilligungsinhaber hat über angemessene Verfahren zu verfügen, die es seinen Beschäftigten unter Wahrung der Vertraulichkeit ihrer Identität ermöglichen, betriebsinterne Verstöße gegen diesen Abschnitt an eine geeignete Stelle zu melden. Der § 40 Abs. 1 des Finanzmarkt-Geldwäschegesetzes gilt sinngemäß.
 
 ## § 2i
-<!-- {"label":"§ 2i","id":"LBG40021193","since":"2019-08-03","amended_by":"LGBl. Nr. 55/2019"} -->
+<!-- {"label":"§ 2i","id":"LBG40022530","since":"2020-05-26","amended_by":"LGBl. Nr. 36/2020"} -->
 
 **§ 2i**
 (1) Die Landesregierung hat bei der Ausübung ihrer Aufgaben und Aufsichtsbefugnisse nach einem risikobasierten Ansatz vorzugehen. Sie hat
@@ -148,9 +150,16 @@ Die Landesregierung kann, wenn dies im Interesse der Zweckmäßigkeit, Raschheit
 (2) Die Landesregierung hat der Geldwäschemeldestelle des Bundes Rückmeldung über die Verwendung der von dieser bereitgestellten Informationen und der Ergebnisse der auf Grundlage derselben durchgeführten Ermittlungen und Prüfungen zu erstatten.
 (3) Hat die Landesregierung den Verdacht, dass eine Transaktion der Geldwäsche oder der Terrorismusfinanzierung dient, so hat sie die Geldwäschemeldestelle des Bundes hiervon unverzüglich in Kenntnis zu setzen.
 (4) Die Landesregierung hat sicherzustellen, dass sie die Wirksamkeit ihrer Systeme zur Bekämpfung von Geldwäsche oder Terrorismusfinanzierung überprüfen kann, indem sie umfassende Statistiken über Faktoren, die für die Wirksamkeit der Systeme relevant sind, führt. Diese Statistiken haben insbesondere die in Art. 44 Abs. 2 der Richtlinie (EU) 2015/849 in der Fassung der Änderungsrichtlinie (EU) 2018/843 genannten Informationen zu umfassen. Eine konsolidierte Zusammenfassung der Statistiken ist jährlich zu veröffentlichen.
-(5) Die Landesregierung kann mit Behörden in Mitgliedstaaten der Europäischen Union oder des Europäischen Wirtschaftsraumes und Drittländern, die den Aufgaben der Landesregierung entsprechende Aufgaben wahrnehmen, wechselseitig zusammenarbeiten, um eine wirksame Aufsicht in Bezug auf die Verpflichtungen nach diesem Abschnitt zu gewährleisten und um zu gewährleisten, dass die verwaltungsrechtlichen Sanktionen und Maßnahmen die gewünschten Ergebnisse erzielen.
+(5) Die Landesregierung hat mit Behörden in Mitgliedstaaten der Europäischen Union oder des Europäischen Wirtschaftsraumes und Drittländern, die den Aufgaben der Landesregierung entsprechende Aufgaben wahrnehmen, wechselseitig zusammenarbeiten, um eine wirksame Aufsicht in Bezug auf die Verpflichtungen nach diesem Abschnitt zu gewährleisten und um zu gewährleisten, dass die verwaltungsrechtlichen Sanktionen und Maßnahmen die gewünschten Ergebnisse erzielen.
 (6) Die Landesregierung hat mit den anderen inländischen, an der Bekämpfung von Geldwäsche und Terrorismusfinanzierung beteiligten Behörden zusammenzuarbeiten, um eine wirksame Entwicklung und Umsetzung von Strategien und Maßnahmen zur Bekämpfung der Geldwäsche und Terrorismusfinanzierung zu ermöglichen und um zu gewährleisten, dass die verwaltungsrechtlichen Sanktionen und Maßnahmen die gewünschten Ergebnisse erzielen.
 (7) Die Landesregierung hat über wirksame Mechanismen zu verfügen, die dazu ermutigen, Verstöße oder den Verdacht eines Verstoßes gegen die Bestimmungen dieses Abschnitts anzuzeigen. Zu diesem Zweck wird insbesondere ein sicherer Kommunikationskanal zur Verfügung gestellt, durch den sichergestellt ist, dass die Identität der Person, die Informationen zur Verfügung stellt, nur der Landesregierung bekannt ist. Der § 40 Abs. 3 des Finanzmarkt-Geldwäschegesetzes gilt sinngemäß.
+(8) Die Landesregierung hat sicherzustellen, dass die zur Vorbeugung von Geldwäscherei und Terrorismusfinanzierung eingesetzten Bediensteten - auch in Fragen der Vertraulichkeit, des Datenschutzes und der Standards im Umgang mit Interessenskonflikten - in Bezug auf ihre Integrität hohen Maßstäben genügen und entsprechend qualifiziert sind und mit hohem professionellen Standard arbeiten.
+(9) Die Landesregierung hat alle Anordnungen zu treffen, die erforderlich und geeignet sind, um den Geschäftsbetrieb des Bewilligungsinhabers mit den Bestimmungen zur Geldwäscherei- und Terrorismusbekämpfung im Einklang zu halten, insbesondere auch, dass eine natürliche oder juristische Person ihre Verhaltensweise einzustellen und von einer Wiederholung abzusehen hat. Diese Anordnungen können, wenn ihr Ziel es verlangt, außer an den Bewilligungsinhaber selbst auch gerichtet werden an:
+- 1. die Mitglieder des Leitungsorgans des Bewilligungsinhabers sowie an Personen, die den Bewilligungsinhaber kontrollieren, oder
+- 2. Dienstleister, auf die Funktionen oder Geschäftstätigkeiten ausgelagert wurden, und zwar unabhängig davon, ob die Auslagerung einer Genehmigung bedarf.
+(10) Die Landesregierung hat bei Übertretungen gemäß § 11 Abs. 1 iVm. § 11 Abs. 2:
+- 1. jeder für Übertretung dieser Bestimmung verantwortlich gemachten Person, unabhängig davon, ob sie Leitungsaufgaben bei dem Verpflichteten bereits wahrgenommen hat, durch eine Anordnung vorübergehend zu untersagen, bei Bewilligungsinhabern Leitungsaufgaben wahrzunehmen;
+- 2. die Bewilligung nach § 1 Abs. 4a zu entziehen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40010419","since":"1920-05-04","amended_by":"RGBl.Nr. 193/1920"} -->
@@ -222,10 +231,31 @@ Zunächst ist die Gesamtsumme der in dem betreffenden Kalenderjahre auf Grund vo
 (3) Für die von der Totalisateurunternehmung einzuhebenden Gebührenerhöhungen haften auch die Veranstalter jener sportlichen Unternehmung, an welche der Totalisateur angeschlossen ist, zur ungeteilten Hand mit dem Totalisateur.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40021183","since":"2019-08-03","amended_by":"LGBl. Nr. 55/2019"} -->
+<!-- {"label":"§ 11","id":"LBG40022531","since":"2020-05-26","amended_by":"LGBl. Nr. 36/2020"} -->
 
 **§ 11**
-Jede Übertretung der in den §§ 2a bis 9 enthaltenen Vorschriften oder der zur Durchführung dieser Vorschriften erlassenen Anordnungen und behördlichen Aufträge kann mit Ordnungsstrafen bis 2 180 Euro geahndet werden. Für jeden Wiederholungsfall und bei fortgesetzter Außerachtlassung, für jede fruchtlose Mahnung kann eine weitere Ordnungsstrafe bis zum genannten Höchstbetrage verhängt werden.
+(1) Jede Übertretung der in den §§ 2a bis 9 enthaltenen Vorschriften oder der zur Durchführung dieser Vorschriften erlassenen Anordnungen und behördlichen Aufträge kann mit Ordnungsstrafen bis 2 180 Euro geahndet werden. Für jeden Wiederholungsfall und bei fortgesetzter Außerachtlassung, für jede fruchtlose Mahnung kann eine weitere Ordnungsstrafe bis zum genannten Höchstbetrage verhängt werden.
+(2) Wenn es sich bei Übertretungen der in den §§ 2a bis 2h enthaltenen Vorschriften um schwerwiegende, wiederholte oder systematische Übertretungen oder eine Kombination davon handelt, beträgt die Geldstrafe bis zum Zweifachen der infolge der Übertretung erzielten Gewinne, soweit sich diese beziffern lassen, oder bis zu einer Million Euro.
+(3) Die Behörde hat gegen eine juristische Person eine Geldstrafe gemäß Abs. 1 und 2 zu verhängen, wenn die Übertretungen der in den §§ 2a bis 2h enthaltenen Vorschriften zu ihren Gunsten von einer Person begangen wurden, die allein oder als Teil eines Organes der juristischen Person gehandelt hat und die aufgrund der folgenden Befugnisse eine Führungsposition innerhalb der juristischen Person innehat:
+- 1. Befugnis zur Vertretung der juristischen Person,
+- 2. Befugnis, Entscheidungen im Namen der juristischen Person zu treffen, oder
+- 3. Kontrollbefugnis innerhalb der juristischen Person.
+Juristische Personen sind wegen Übertretungen der in §§ 2a bis 2h enthaltenen Vorschriften auch dann verantwortlich zu machen, wenn mangelnde Überwachung oder Kontrolle durch eine der in Z 1 bis 3 genannten Personen die Begehung der Übertretung zu Gunsten der juristischen Person durch eine für sie tätige Person ermöglicht hat.
+(4) Die Landesregierung hat jede rechtskräftige Bestrafung und sonstige Maßnahme wegen einer Übertretung der in den §§ 2a bis 2h enthaltenen Vorschriften mitsamt der Identität der sanktionierten Person und den Informationen zu Art und Wesen der zu Grunde liegenden Übertretung unverzüglich, nachdem die betroffene Person von der Rechtskraft der Strafe oder sonstigen Maßnahme informiert wurde, auf ihrer Internetseite zu veröffentlichen. Wenn die Landesregierung nach einer fallbezogenen Prüfung der Verhältnismäßigkeit die Veröffentlichung dieser personenbezogenen Daten für unverhältnismäßig hält oder die Veröffentlichung dieser Daten die Stabilität der Finanzmärkte oder die Durchführung laufender Ermittlungen gefährden würde, so hat die Landesregierung
+- 1. die Veröffentlichung erst dann durchzuführen, wenn die Gründe für die Nichtveröffentlichung weggefallen sind,
+- 2. die Veröffentlichung auf anonymer Basis durchzuführen, wenn diese anonymisierte Veröffentlichung einen wirksamen Schutz der betreffenden personenbezogenen Daten gewährleistet; wird die Veröffentlichung auf anonymer Basis beschlossen, so kann die Landesregierung die Veröffentlichung der diesbezüglichen Daten um einen angemessenen Zeitraum verschieben, wenn davon auszugehen ist, dass die Gründe für eine anonymisierte Veröffentlichung innerhalb dieses Zeitraums wegfallen werden, oder
+- 3. die Veröffentlichung nicht durchzuführen, wenn die Möglichkeiten nach Z 1 und 2 nicht ausreichen, um zu gewährleisten, dass die Stabilität von Finanzmärkten nicht gefährdet wird oder dass bei geringfügigen Geldstrafen bei der Bekanntmachung der Entscheidung die Verhältnismäßigkeit gewahrt ist.
+(5) Für die Überprüfung der Rechtmäßigkeit der Veröffentlichung sind § 37 Abs. 4 bis 6 des Finanzmarkt-Geldwäschegesetzes sinngemäß mit der Maßgabe anzuwenden, dass an die Stelle der Finanzmarktaufsicht die Landesregierung tritt. Über Beschwerden von betroffenen Personen, die behaupten, durch eine Veröffentlichung nach Abs. 4 in ihren Rechten verletzt worden zu sein, erkennt das Landesverwaltungsgericht.
+(6) Bei der Festsetzung von Aufsichtsmaßnahmen gemäß § 2i hat die Landesregierung und bei der Verhängung von Geldstrafen wegen Übertretungen der in den §§ 2a bis 2h enthaltenen Vorschriften hat die zuständige Behörde alle maßgeblichen Umstände zu berücksichtigen, darunter gegebenenfalls:
+- 1. die Schwere und Dauer der Übertretung;
+- 2. den Verschuldensgrad der verantwortlich gemachten natürlichen oder juristischen Person;
+- 3. die Finanzkraft der verantwortlich gemachten natürlichen oder juristischen Person, wie sie sich beispielsweise aus Gesamtumsatz oder Jahreseinkünften ableiten lässt;
+- 4. die von der verantwortlich gemachten natürlichen oder juristischen Person durch die Übertretung erzielten Gewinne, sofern sich diese beziffern lassen;
+- 5. die Verluste, die Dritten durch die Übertretung entstanden sind, sofern sich diese beziffern lassen;
+- 6. die Bereitwilligkeit der verantwortlich gemachten natürlichen oder juristischen Person, mit der Behörde zusammenzuarbeiten;
+- 7. frühere Übertretungen von Pflichten zur Vorbeugung von Geldwäscherei und Terrorismusfinanzierung sowie Verurteilungen im Zusammenhang mit Geldwäscherei und Terrorismusfinanzierung.
+(7) Die Bestimmungen des Verwaltungsstrafgesetzes 1991 - VStG, BGBl. Nr. 52/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, bleiben durch Abs. 6 unberührt.
+(8) Zum Zweck des Abs. 6 Z 7 hat die Behörde vor Verhängung einer Geldstrafe eine Strafregisterauskunft von der beschuldigten Person oder von der natürlichen Person gemäß Abs. 3 einzuholen. Bestehen Anhaltspunkte, die einen Eintrag in einem Strafregister eines anderen Mitgliedstaats nahelegen, hat sie die Landespolizeidirektion Wien um Einholung von Strafregisterauskünften aus dem oder den betreffenden Mitgliedstaaten zu ersuchen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40013178","since":"1994-01-01","amended_by":"LGBl. Nr. 13/1993"} -->
@@ -282,19 +312,20 @@ Mit diesem Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
 - 2. Richtlinie (EU) 2018/843 zur Änderung der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung und zur Änderung der Richtlinien 2009/138/EG und 2013/36/EU, ABl. Nr. L 156 vom 19.06.2018 S. 43.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40021185","since":"2019-08-03","amended_by":"LGBl. Nr. 55/2019"} -->
+<!-- {"label":"§ 19","id":"LBG40022532","since":"2020-05-26","amended_by":"LGBl. Nr. 36/2020"} -->
 
 **§ 19**
 (1) §§ 2, 2a, 2b, 5 Abs. 5, 11 und 18 in der Fassung des Gesetzes LGBl. Nr. 49/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
-(2) §§ 2c bis 2i, §§ 11, 18 und 20 in der Fassung des Gesetzes LGBl. Nr. 55/2019 treten mit dem der Kundmachung folgenden Tag in Kraft
+(2) §§ 2c bis 2i, §§ 11, 18 und 20 in der Fassung des Gesetzes LGBl. Nr. 55/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) § 1 Abs. 4 und 4a, § 2h Abs. 6, § 2i Abs. 5, 8 bis 10, § 11 und § 20 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 36/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40021192","since":"2019-08-03","amended_by":"LGBl. Nr. 55/2019"} -->
+<!-- {"label":"§ 20","id":"LBG40022533","since":"2020-05-26","amended_by":"LGBl. Nr. 36/2020"} -->
 
 **§ 20**
 (1) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Bundesgesetz über die Einrichtung eines Registers der wirtschaftlichen Eigentümer von Gesellschaften, anderen juristischen Personen und Trusts (Wirtschaftliche Eigentümer Registergesetz - WiEReG), BGBl. I Nr. 136/2017, in der Fassung des Bundesgesetzes, BGBl. I Nr. 62/2018;
-- 2. Bundesgesetz zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung im Finanzmarkt (Finanzmarkt-Geldwäschegesetz - FM-GwG), BGBl. I Nr. 118/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018.
+- 1. Bundesgesetz über die Einrichtung eines Registers der wirtschaftlichen Eigentümer von Gesellschaften, anderen juristischen Personen und Trusts (Wirtschaftliche Eigentümer Registergesetz - WiEReG), BGBl. I Nr. 136/2017, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019;
+- 2. Bundesgesetz zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung im Finanzmarkt (Finanzmarkt-Geldwäschegesetz - FM-GwG), BGBl. I Nr. 118/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019.
 (2) Soweit in diesem Gesetz auf Rechtsakte der Europäischen Union verwiesen wird, sind diese in der nachstehend angeführten Fassung anzuwenden:
 - 1. Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73;
 - 2. Richtlinie (EU) 2018/843 zur Änderung der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung und zur Änderung der Richtlinien 2009/138/EG und 2013/36/EU, ABl. Nr. L 156 vom 19.06.2018 S. 43.
