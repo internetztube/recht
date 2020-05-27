@@ -263,7 +263,7 @@ zu informieren.
 (3) Wird das Informationsblatt zu Lebensversicherungsprodukten in Schwarz und Weiß ausgedruckt oder fotokopiert, können die in den Absätzen 1 und 2 genannten Bildzeichen auch in Schwarz und Weiß dargestellt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40219363","since":"2019-11-28","amended_by":"BGBl. II Nr. 353/2019"} -->
+<!-- {"label":"§ 26","id":"NOR40223457","since":"2020-05-27","amended_by":"BGBl. II Nr. 227/2020"} -->
 
 **8. Abschnitt**
 **Schlussbestimmungen**
@@ -271,6 +271,7 @@ zu informieren.
 § 26. (1) Diese Verordnung tritt mit 1. Oktober 2018 in Kraft. Die Lebensversicherung Informationspflichtenverordnung (LV-InfoV), BGBl. II Nr. 294/2015, tritt mit Ablauf des 30. September 2018 außer Kraft.
 (2) Die Anlage 1 in der Fassung des Artikels 2 der Verordnung BGBl. II Nr. 247/2018 tritt mit 1. Jänner 2020 in Kraft.
 (3) § 14 sowie Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 353/2019 treten mit 1. Juni 2020 in Kraft.
+(4) § 14 in der Fassung der Verordnung BGBl. II Nr. 227/2020 tritt mit 1. Juni 2020 in Kraft und mit Ablauf des 31. Juli 2020 außer Kraft. § 14 in der Fassung der Verordnung BGBl. II Nr. 353/2019 tritt abweichend von Abs. 3 mit 1. August 2020 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40207679","since":"2020-01-01"} -->
