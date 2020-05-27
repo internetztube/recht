@@ -25,3 +25,8 @@ language_status: "official"
 <!-- {"label":"§ 2","id":"NOR12115758","since":"1998-07-30"} -->
 
 § 2. Die Übermittlung der im § 1 genannten Daten hat unverzüglich nach dem Beginn des jeweiligen Präsenz- oder Ausbildungsdienstes zu erfolgen. Änderungen dieser Daten sind unverzüglich nach deren Bekanntwerden zu übermitteln.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40223459","since":"2020-05-27","amended_by":"BGBl. II Nr. 228/2020"} -->
+
+§ 3. § 1 in der Fassung der Verordnung BGBl. II Nr. 228/2020 tritt rückwirkend mit 1. Jänner 2020 in Kraft.
