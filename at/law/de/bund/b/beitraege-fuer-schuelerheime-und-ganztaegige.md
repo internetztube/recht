@@ -121,15 +121,15 @@ language_status: "official"
 § 8. Der Verpflegungsbeitrag gemäß § 2 Z 3 hat die Kosten der Verpflegung einschließlich der Verabreichung zu umfassen. Der Verpflegungsbeitrag ist vom Leiter des Schülerheimes oder vom Leiter der Schule festzusetzen, wobei dieser Beitrag höchstens kostendeckend sein darf.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40221913","since":"2020-04-02","amended_by":"BGBl. II Nr. 128/2020"} -->
+<!-- {"label":"§ 8a","id":"NOR40223460","since":"2020-05-28","amended_by":"BGBl. II Nr. 229/2020"} -->
 
 **Übergangsbestimmungen**
 § 8a. (1) Sofern die Beiträge gemäß § 5 Abs. 1 oder § 7a Abs. 1 Z 4 auf Grund dieser Verordnung den vorgeschriebenen Beitrag für bereits im Schuljahr 2000/2001 angemeldete Schüler um mehr als 10 vH übersteigen, ist für das Schuljahr 2001/2002 ein gegenüber dem Schuljahr 2000/2001 um 10 vH erhöhter Beitrag zu entrichten.
 (2) Sofern die Beiträge gemäß § 7a Abs. 1 Z 1 bis 3 auf Grund dieser Verordnung den vorgeschriebenen Beitrag für bereits im Schuljahr 2000/2001 angemeldete Schüler um mehr als 10 vH übersteigen, ist für das Schuljahr 2001/2002 ein gegenüber dem Schuljahr 2000/2001 um 10 vH erhöhter und für das Schuljahr 2002/2003 ein gegenüber dem Schuljahr 2001/2002 um 10 vH erhöhter Beitrag zu entrichten.
-(3) Für Schülerinnen und Schüler, die aufgrund der Einschränkung des Unterrichts in Schulgebäuden wegen der Corona/COVID-19-Pandemie im Schuljahr 2019/20 Leistungen, für welche Beiträge nach dieser Verordnung zu zahlen sind, nicht in Anspruch nehmen konnten, sind ab dem Beitragsmonat April 2020 bis zu jenem Monatsersten, an welchem der Unterricht wieder uneingeschränkt stattfindet, keine Beiträge zu entrichten.
+(3) Für Schülerinnen und Schüler, die aufgrund der Einschränkung des Unterrichts in Schulgebäuden wegen der Corona/COVID-19-Pandemie im Schuljahr 2019/20 Leistungen, für welche Beiträge nach dieser Verordnung zu zahlen sind, überwiegend nicht in Anspruch genommen haben, sind für die Beitragsmonate April 2020 und Mai 2020 keine Beiträge zu entrichten. Der Berechnung der Beiträge für den Monat Juni 2020 sind jene Tage zugrunde zu legen, an welchen eine Schülerin oder ein Schüler bis 29. Mai 2020 zur Inanspruchnahme von Leistungen für den Monat Juni angemeldet ist. Der Beitragsberechnung kann eine monatliche Durchschnittsbetrachtung zugrunde gelegt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40221914","since":"2020-04-02","amended_by":"BGBl. II Nr. 128/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40223461","since":"2020-05-28","amended_by":"BGBl. II Nr. 229/2020"} -->
 
 **4. ABSCHNITT**
 **Schlussbestimmungen**
@@ -145,3 +145,4 @@ language_status: "official"
 - 2. § 1 Abs. 1 Z 2 hinsichtlich der Beiträge an den in öffentliche Pädagogische Hochschulen eingegliederten Praxisschulen tritt mit 1. Oktober 2007 in Kraft.
 (5) § 6 Abs. 2 sowie § 7a Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 190/2014 treten mit 1. August 2014 in Kraft.
 (6) § 8a Abs. 3 dieser Verordnung in der Fassung BGBl. II Nr. 128/2020 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(7) § 8a Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 229/2020 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
