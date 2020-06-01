@@ -595,11 +595,11 @@ aufzuheben.
 (3) Dem Verfahrenshilfeverteidiger sind unverzüglich Kopien des Aktes von Amts wegen, im Haftfall durch das Gericht zuzustellen. Gleiches gilt für die Fälle des Abs. 2 Z 2 und 3. Der Verteidiger des in Haft befindlichen Beschuldigten kann beantragen, dass ihm durch die Staatsanwaltschaft Kopien der in Abs. 2 Z 2 und 3 angeführten Aktenstücke auch in weiterer Folge von Amts wegen übermittelt werden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40217873","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 53","id":"NOR40221667","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Verfahren bei Akteneinsicht**
 § 53. (1) Einsicht in den jeweiligen Akt kann im Ermittlungsverfahren bei der Staatsanwaltschaft und bis zur Erstattung des Abschlussberichts (§ 100 Abs. 2 Z 4) auch bei der Kriminalpolizei begehrt werden, im Hauptverfahren bei Gericht. Solange der Beschuldigte in Untersuchungshaft angehalten wird, hat ihm auf Antrag auch das Gericht Akteneinsicht in die im § 52 Abs. 2 Z 2 angeführten Aktenstücke zu gewähren.
-(2) Soweit Akteneinsicht zusteht, ist sie grundsätzlich während der Amtsstunden in den jeweiligen Amtsräumen zu ermöglichen. Im Rahmen der technischen Möglichkeiten kann sie auch über Bildschirm oder im Wege elektronischer Datenübertragung gewährt werden. Es ist unzulässig, dem Beschuldigten oder seinem Vertreter Akten oder Teile davon zur Herstellung von Kopien [außerhalb des Amtsgebäudes] mitzugeben.
+(2) Soweit Akteneinsicht zusteht, ist sie grundsätzlich während der Amtsstunden in den jeweiligen Amtsräumen zu ermöglichen. Im Rahmen der technischen Möglichkeiten kann sie auch über Bildschirm oder im Wege elektronischer Datenübertragung gewährt werden. Es ist unzulässig, dem Beschuldigten oder seinem Vertreter Akten oder Teile davon zur Herstellung von Kopien außerhalb des Amtsgebäudes mitzugeben.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40202483","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -641,21 +641,25 @@ aufzuheben.
 (2) Der Verteidiger übt, soweit in diesem Gesetz nichts anderes bestimmt ist, die Verfahrensrechte aus, die dem Beschuldigten zustehen. Der Beschuldigte kann aber immer selbst Erklärungen abgeben; im Fall einander widersprechender Erklärungen gilt seine. Ein Verzicht auf Rechtsmittel gegen das Urteil, den der Beschuldigte nicht im Beisein seines Verteidigers und nach Beratung mit diesem abgibt, ist jedoch ohne Wirkung.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40050517","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 58","id":"NOR40221668","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Bevollmächtigung des Verteidigers**
 § 58. (1) Der Beschuldigte hat das Recht, mit einem Verteidiger Kontakt aufzunehmen, ihn zu bevollmächtigen und sich mit ihm zu besprechen.
 (2) Die Vollmacht des Verteidigers ist schriftlich oder, wenn der Beschuldigte anwesend ist, durch dessen mündliche Erklärung nachzuweisen. In Abwesenheit des Beschuldigten kann sich der Verteidiger auch auf eine ihm erteilte Vollmacht berufen. Zur Vornahme einzelner Prozesshandlungen bedarf der Verteidiger keiner besonderen Vollmacht.
 (3) Der Beschuldigte kann die Verteidigung vom gewählten Verteidiger jederzeit auf einen anderen übertragen, doch darf das Verfahren durch diesen Wechsel nicht unangemessen verzögert werden. Wenn der Beschuldigte mehrere Verteidiger bevollmächtigt, wird das Fragerecht und das Recht vorzutragen dadurch nicht erweitert. In diesem Fall gelten Zustellungen an ihn als bewirkt, sobald auch nur einem der Verteidiger zugestellt wurde.
-(4) Für einen Minderjährigen und eine Person, der ein Sachwalter bestellt wurde, kann der gesetzliche Vertreter selbst gegen ihren Willen einen Verteidiger bevollmächtigen.
+(4) Für einen Minderjährigen und eine volljährige Person, die einen gesetzlichen Vertreter nach § 1034 Abs. 1 Z 2 oder 3 ABGB hat, kann der gesetzliche Vertreter selbst gegen ihren Willen einen Verteidiger bevollmächtigen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40189435","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
+<!-- {"label":"§ 59","id":"NOR40221669","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 § 59. (1) Wird ein Beschuldigter, der noch keinen Verteidiger hat, festgenommen oder zur sofortigen Vernehmung vorgeführt (§ 153 Abs. 3), so ist ihm vor seiner Vernehmung zu ermöglichen, einen Verteidiger zu verständigen, beizuziehen und zu bevollmächtigen, es sei denn, der Beschuldigte erklärt ausdrücklich, auf diese Beiziehung während der Dauer der Anhaltung durch die Kriminalpolizei (§ 50 Abs. 3) zu verzichten. In diesem Fall ist der Beschuldigte auf die jederzeitige Möglichkeit des Widerrufs dieses Verzichts hinzuweisen. Nach seiner Einlieferung in die Justizanstalt ist dem Beschuldigten die unverzügliche Verständigung und Beiziehung eines Verteidigers zu ermöglichen.
 (2) Der Kontakt mit dem Verteidiger darf bis zur Einlieferung des Beschuldigten in die Justizanstalt auf das für die Erteilung der Vollmacht und eine allgemeine Rechtsauskunft notwendige Ausmaß beschränkt werden, soweit aufgrund besonderer Umstände eine sofortige Vernehmung oder andere unverzügliche Ermittlungen unbedingt notwendig erscheinen, um eine erhebliche Beeinträchtigung der Ermittlungen oder von Beweismitteln abzuwenden. In diesem Fall ist dem Beschuldigten sogleich oder innerhalb von 24 Stunden eine schriftliche Begründung der Kriminalpolizei für diese Beschränkung zuzustellen.
 (3) Der Beschuldigte kann sich mit seinem Verteidiger verständigen, ohne dabei überwacht zu werden.
 (4) Sofern der Beschuldigte in den in Abs. 1 genannten Fällen nicht einen frei gewählten Verteidiger (§ 58 Abs. 2) beizieht, so ist ihm bis zur Entscheidung über die Verhängung der Untersuchungshaft auf Verlangen die Kontaktaufnahme mit einem „Verteidiger in Bereitschaft“ zu ermöglichen, der sich zur Übernahme einer solchen Verteidigung bereit erklärt hat. Die Rechtsanwaltskammern haben Listen der Verteidiger, die sich zur Übernahme solcher Verteidigungen in Bereitschaft bereit erklärt haben, zu führen und deren jederzeitige Erreichbarkeit sicherzustellen. Der Bundesminister für Justiz ist ermächtigt, den Österreichischen Rechtsanwaltskammertag vertraglich mit der Einrichtung eines solchen rechtsanwaltlichen Bereitschaftsdienstes zu beauftragen.
+(5) Die Kosten für die Beiziehung eines „Verteidigers in Bereitschaft“ (Abs. 4) hat der Beschuldigte nicht zu tragen, wenn er erklärt, dazu aus den in § 61 Abs. 2 erster Satz genannten Gründen außer Stande zu sein:
+- 1. für die Beiziehung zu der nach § 174 Abs. 1 durchzuführenden Vernehmung;
+- 2. wenn es sich um einen schutzbedürftigen Beschuldigten handelt (§ 61 Abs. 2 Z 2).
+Ergibt sich im weiteren Verfahren, dass die Erklärung des Beschuldigten falsch war, so ist er vom Gericht nachträglich zum Ersatz dieser Kosten zu verpflichten.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40050519","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -666,7 +670,7 @@ aufzuheben.
 (3) Der Ausschluss ist aufzuheben, sobald seine Voraussetzungen weggefallen sind.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40181025","since":"2016-11-01","amended_by":"BGBl. I Nr. 26/2016"} -->
+<!-- {"label":"§ 61","id":"NOR40221670","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Beigebung eines Verteidigers**
 § 61. (1) In folgenden Fällen muss der Beschuldigte durch einen Verteidiger vertreten sein (notwendige Verteidigung):
@@ -678,20 +682,24 @@ aufzuheben.
 - 5a. in der kontradiktorischen Vernehmung (§ 165), soweit in der Hauptverhandlung nach den Z 3 bis 5 notwendige Verteidigung bestünde,
 - 6. im Rechtsmittelverfahren auf Grund einer Anmeldung einer Nichtigkeitsbeschwerde oder einer Berufung gegen ein Urteil des Schöffen- oder des Geschworenengerichts,
 - 7. bei der Ausführung eines Antrags auf Erneuerung des Strafverfahrens und beim Gerichtstag zur öffentlichen Verhandlung über einen solchen (§§ 363a Abs. 2 und 363c).
-(2) Ist der Beschuldigte außerstande, ohne Beeinträchtigung des für ihn und seine Familie, für deren Unterhalt er zu sorgen hat, zu einer einfachen Lebensführung notwendigen Unterhaltes die gesamten Kosten der Verteidigung zu tragen, so hat das Gericht auf Antrag des Beschuldigten zu beschließen, dass diesem ein Verteidiger beigegeben wird, dessen Kosten er nicht oder nur zum Teil (§ 393 Abs. 1a) zu tragen hat, wenn und soweit dies im Interesse der Rechtspflege, vor allem im Interesse einer zweckentsprechenden Verteidigung, erforderlich ist (Verfahrenshilfeverteidiger). Die Beigebung eines Verteidigers ist in diesem Sinn jedenfalls erforderlich:
+(2) Ist der Beschuldigte außerstande, ohne Beeinträchtigung des für ihn und seine Familie, für deren Unterhalt er zu sorgen hat, zu einer einfachen Lebensführung notwendigen Unterhaltes die gesamten Kosten der Verteidigung zu tragen, so hat das Gericht auf Antrag des Beschuldigten, in den Fällen der Z 2 auch nach Ermessen des Gerichts von Amts wegen, zu beschließen, dass diesem ein Verteidiger beigegeben wird, dessen Kosten er nicht oder nur zum Teil (§ 393 Abs. 1a) zu tragen hat, wenn und soweit dies im Interesse der Rechtspflege, vor allem im Interesse einer zweckentsprechenden Verteidigung, erforderlich ist (Verfahrenshilfeverteidiger). Die Beigebung eines Verteidigers ist in diesem Sinn jedenfalls erforderlich:
 - 1. in den Fällen des Abs. 1,
-- 2. wenn der Beschuldigte blind, gehörlos, stumm, auf andere Weise behindert oder der Gerichtssprache nicht hinreichend kundig und deshalb nicht in der Lage ist, sich selbst zu verteidigen,
+- 2. wenn der Beschuldigte schutzbedürftig ist, weil er
+  - a. blind, gehörlos, stumm oder in vergleichbarer Weise behindert ist oder
+  - b. an einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung seiner Entscheidungsfähigkeit leidet,
+und er deshalb nicht in der Lage ist, sich selbst zu verteidigen,
 - 3. für das Rechtsmittelverfahren auf Grund einer Anmeldung einer Berufung,
 - 4. bei schwieriger Sach- oder Rechtslage.
 (3) In den Fällen des Abs. 1 sind der Beschuldigte und sein gesetzlicher Vertreter aufzufordern, einen Verteidiger zu bevollmächtigen oder die Beigebung eines Verfahrenshilfeverteidigers nach Abs. 2 zu beantragen. Bevollmächtigt weder der Beschuldigte noch sein gesetzlicher Vertreter für ihn einen Verteidiger, so hat ihm das Gericht von Amts wegen einen Verteidiger beizugeben, dessen Kosten er zu tragen hat (Amtsverteidiger), soweit nicht die Voraussetzungen des Abs. 2 erster Satz vorliegen.
 (4) Die Beigebung eines Verfahrenshilfeverteidigers gilt, wenn das Gericht nicht im Einzelnen etwas anderes anordnet, für das gesamte weitere Verfahren bis zu dessen rechtskräftigem Abschluss sowie für ein allfälliges Verfahren auf Grund einer zur Wahrung des Gesetzes ergriffenen Nichtigkeitsbeschwerde oder eines Antrages auf Erneuerung des Strafverfahrens.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40050521","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 62","id":"NOR40221671","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Bestellung eines Verteidigers**
 § 62. (1) Hat das Gericht die Beigebung eines Verteidigers beschlossen, so hat es den Ausschuss der nach seinem Sitz zuständigen Rechtsanwaltskammer zu benachrichtigen, damit dieser einen Rechtsanwalt zum Verteidiger bestelle. Dabei hat der Ausschuss Wünschen des Beschuldigten zur Auswahl der Person dieses Verteidigers im Einvernehmen mit dem namhaft gemachten Rechtsanwalt nach Möglichkeit zu entsprechen.
 (2) In dringenden Fällen kann der Vorsteher des Gerichts auch bei Gericht tätige, zum Richteramt befähigte Personen mit ihrer Zustimmung zu Verteidigern bestellen.
+(2a) Die Beigebung und Bestellung eines Verfahrenshilfeverteidigers hat unverzüglich, jedenfalls aber vor der nächstfolgenden Vernehmung des Beschuldigten, Tatrekonstruktion (§ 149 Abs. 1 Z 2, § 150) oder Gegenüberstellung (§ 163 StPO), zu der der Beschuldigte beigezogen wird, zu erfolgen. Vor deren Durchführung ist dem Verteidiger eine angemessene Vorbereitungsfrist zu gewähren, soweit nicht besondere Umstände befürchten lassen, dass weiteres Zuwarten den Zweck der Ermittlungen gefährden würde.
 (3) Mehreren Beschuldigten kann ein gemeinsamer Verteidiger beigegeben und bestellt werden, es sei denn, dass ein Interessenskonflikt besteht oder einer der Beschuldigten oder der Verteidiger gesonderte Vertretung verlangt.
 (4) Beigebung und Bestellung eines Verteidigers erlöschen jedenfalls mit dem Einschreiten eines bevollmächtigten Verteidigers (§ 58 Abs. 2).
 
@@ -1787,14 +1795,14 @@ _________________
 (2) Zeugen sind verpflichtet, richtig und vollständig auszusagen.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR40208402","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
+<!-- {"label":"§ 155","id":"NOR40221672","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Verbot der Vernehmung als Zeuge**
 § 155. (1) Als Zeugen dürfen bei sonstiger Nichtigkeit nicht vernommen werden:
 - 1. Geistliche über das, was ihnen in der Beichte oder sonst unter dem Siegel geistlicher Amtsverschwiegenheit anvertraut wurde,
 - 2. Beamte (§ 74 Abs. 1 Z 4 bis 4c StGB) über Umstände, die der Amtsverschwiegenheit unterliegen, soweit sie nicht von der Verschwiegenheitspflicht entbunden wurden,
 - 3. Personen, denen Zugang zu klassifizierten Informationen des Nationalrates oder des Bundesrates gewährt wurde, soweit sie gemäß § 18 Abs. 1 des Bundesgesetzes über die Informationsordnung des Nationalrates und des Bundesrates, BGBl. I Nr. 102/2014, zur Verschwiegenheit verpflichtet sind,
-- 4. Personen, die wegen einer psychischen Krankheit, wegen einer geistigen Behinderung oder aus einem anderen Grund unfähig sind, die Wahrheit anzugeben.
+- 4. Personen, die wegen einer psychischen Krankheit, wegen einer vergleichbaren Beeinträchtigung ihrer Entscheidungsfähigkeit oder aus einem anderen Grund unfähig sind, die Wahrheit anzugeben.
 (2) Eine Verpflichtung zur Verschwiegenheit nach Abs. 1 Z 2 besteht jedenfalls nicht, soweit der Zeuge im Dienste der Strafrechtspflege Wahrnehmungen zum Gegenstand des Verfahrens gemacht hat oder Anzeigepflicht (§ 78) besteht.
 
 ## § 156
@@ -1839,12 +1847,12 @@ Anm. 1: Art. 1 Z 57 der Novelle BGBl. I Nr. 157/2024 lautet: „§ 157 Abs. 2 wi
 (3) Hat ein Zeuge auf seine Befreiung von der Aussagepflicht nach § 156 Abs. 1 Z 1 nicht ausdrücklich verzichtet, so ist seine gesamte Aussage nichtig. Wurde ein Zeuge, der ein Recht auf Verweigerung der Aussage nach § 157 Abs. 1 Z 2 bis 5 hat, darüber nicht rechtzeitig informiert, so ist jener Teil seiner Aussage nichtig, auf den sich das Verweigerungsrecht bezieht. Das aufgenommene Protokoll ist insoweit zu vernichten.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR40050619","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 160","id":"NOR40221673","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Durchführung der Vernehmung**
 § 160. (1) In der Regel ist jeder Zeuge einzeln und in Abwesenheit der Verfahrensbeteiligten und anderer Zeugen zu vernehmen. Personen, die durch Krankheit oder Gebrechlichkeit oder aus anderen berücksichtigungswürdigen Umständen verhindert sind, eine Ladung zu befolgen, können in ihrer Wohnung oder an ihrem sonstigen Aufenthaltsort gehört werden.
 (2) Auf Verlangen des Zeugen ist einer Person seines Vertrauens die Anwesenheit bei der Vernehmung zu gestatten. Auf dieses Recht ist in der Ladung hinzuweisen. Als Vertrauensperson kann ausgeschlossen werden, wer der Mitwirkung an der Straftat verdächtig ist, wer als Zeuge vernommen wurde oder werden soll und wer sonst am Verfahren beteiligt ist oder besorgen lässt, dass seine Anwesenheit den Zeugen an einer freien und vollständigen Aussage beeinflussen könnte. Vertrauenspersonen sind zur Verschwiegenheit über ihre Wahrnehmungen im Zuge der Vernehmung verpflichtet (§ 301 Abs. 2 StGB).
-(3) Der Vernehmung einer Person, die psychisch krank oder geistig behindert ist oder die das vierzehnte Lebensjahr noch nicht zurückgelegt hat, ist jedenfalls eine Person ihres Vertrauens beizuziehen.
+(3) Der Vernehmung einer Person, die psychisch krank oder vergleichbar in ihrer Entscheidungsfähigkeit beschränkt ist oder die das vierzehnte Lebensjahr noch nicht zurückgelegt hat, ist jedenfalls eine Person ihres Vertrauens beizuziehen.
 
 ## § 161
 <!-- {"label":"§ 161","id":"NOR40173767","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
@@ -1940,7 +1948,7 @@ Anm. 1: Art. 1 Z 57 der Novelle BGBl. I Nr. 157/2024 lautet: „§ 157 Abs. 2 wi
 (3) Festnahme und Anhaltung sind nicht zulässig, soweit sie zur Bedeutung der Sache außer Verhältnis stehen (§ 5).
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR40189437","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
+<!-- {"label":"§ 171","id":"NOR40221674","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Anordnung**
 § 171. (1) Die Festnahme ist durch die Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung anzuordnen und von der Kriminalpolizei durchzuführen.
@@ -1951,7 +1959,7 @@ Anm. 1: Art. 1 Z 57 der Novelle BGBl. I Nr. 157/2024 lautet: „§ 157 Abs. 2 wi
 (4) Dem Beschuldigten ist sogleich oder unmittelbar nach seiner Festnahme schriftlich in einer für ihn verständlichen Art und Weise sowie in einer Sprache, die er versteht, Rechtsbelehrung (§ 50) zu erteilen, die ihn darüber hinaus zu informieren hat, dass er
 - 1. soweit er nicht freizulassen ist (§ 172 Abs. 2), ohne unnötigen Aufschub in die Justizanstalt eingeliefert und dem Gericht zur Entscheidung über die Haft vorgeführt werden wird (§§ 172 Abs. 1 und 3 und 174 Abs. 1), sowie
 - 2. berechtigt ist,
-  - a. einen Angehörigen oder eine andere Vertrauensperson und einen Verteidiger unverzüglich von seiner Festnahme zu verständigen oder verständigen zu lassen (Art. 4 Abs. 7 BVG über den Schutz der persönlichen Freiheit),
+  - a. einen Angehörigen oder eine andere Vertrauensperson und einen Verteidiger unverzüglich von seiner Festnahme zu verständigen oder verständigen zu lassen (Art. 4 Abs. 7 BVG über den Schutz der persönlichen Freiheit),wobei ihm auf Verlangen die Kontaktaufnahme mit einem „Verteidiger in Bereitschaft“ (§ 59 Abs. 4) zu ermöglichen ist, dessen Kosten er unter den Voraussetzungen des § 59 Abs. 5 nicht zu tragen hat,
   - b. Beschwerde gegen die gerichtliche Bewilligung der Festnahme zu erheben und im Übrigen jederzeit seine Freilassung zu beantragen,
   - c. seine konsularische Vertretung unverzüglich verständigen zu lassen (Art. 36 des Wiener Übereinkommens über konsularische Beziehungen, BGBl. Nr. 318/1969),
   - d. Zugang zu ärztlicher Betreuung zu erhalten (§§ 66 bis 74 StVG).
