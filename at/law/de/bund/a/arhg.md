@@ -66,28 +66,28 @@ language_status: "official"
 § 8. Eine vorbeugende Maßnahme im Sinne dieses Bundesgesetzes ist eine mit Freiheitsentziehung verbundene Maßnahme, die durch eine in den Strafgesetzen vorgesehene gerichtliche Entscheidung neben oder an Stelle einer Strafe ausgesprochen wird. Ist die Dauer einer noch zu vollziehenden Maßnahme unbestimmt, so ist von dem gesetzlich zulässigen Höchstmaß auszugehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40095024","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 9","id":"NOR40221804","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Anwendung der Strafprozeßordnung**
 § 9. (1) Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, ist die Strafprozessordnung 1975, BGBl. Nr. 631/1975 (StPO) sinngemäß anzuwenden.
-(2) Auf das Verfahren zur Auslieferung von Personen sind die §§ 64, 71 bis 73 und 381 bis 392 StPO nicht, die §§ 51 bis 53 und § 59 Abs. 2 StPO aber nur mit der Maßgabe anzuwenden, daß an die Stelle des Einbringens der Anklage der Zeitpunkt der Vernehmung der betroffenen Person zum Auslieferungsersuchen (§ 31 Abs. 1) tritt.
+(2) Auf das Verfahren zur Auslieferung von Personen aus Österreich sind die §§ 64 bis 73 und 381 bis 391 StPO nicht, die §§ 51 bis 53 und § 59 Abs. 2 und 3 StPO aber nur mit der Maßgabe anzuwenden, daß an die Stelle des Einbringens der Anklage der Zeitpunkt der Vernehmung der betroffenen Person zum Auslieferungsersuchen (§ 31 Abs. 1) tritt.
 (3) Von der Verfolgung einer Straftat kann die Staatsanwaltschaft absehen und das Ermittlungsverfahren insoweit einstellen, wenn sich die österreichische Strafgerichtsbarkeit nur auf § 65 Abs. 1 Z 2 des Strafgesetzbuches gründet und öffentliche Interessen dem Absehen von der Verfolgung nicht entgegenstehen, insbesondere eine Bestrafung nicht geboten ist, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
 (4) Soll die Überwachung eines von einem ausländischen Gericht Verurteilten übernommen oder die Entscheidung eines ausländischen Gerichtes vollstreckt werden, so kann die Staatsanwaltschaft von der Verfolgung der der ausländischen Verurteilung zu Grunde liegenden Straftat absehen und das Ermittlungsverfahren insoweit einstellen, wenn anzunehmen ist, daß das inländische Gericht keine erheblich strengere Strafe oder vorbeugende Maßnahme als die vom ausländischen Gericht ausgesprochene verhängen würde.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40202946","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 9a","id":"NOR40221805","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Datenschutz**
-§ 9a. (1) Die Übermittlung personenbezogener Daten aus einem anderen Mitgliedstaat, die bereits verarbeitet wurden oder nach ihrer Übermittlung verarbeitet werden sollen, an einen Drittstaat oder eine internationale Organisation sowie deren Weiterübermittlung an einen anderen Drittstaat oder eine andere internationale Organisation ist zulässig, wenn
+§ 9a. (1) Die Übermittlung personenbezogener Daten, die bereits verarbeitet wurden oder nach ihrer Übermittlung verarbeitet werden sollen, an einen Drittstaat oder eine internationale Organisation sowie deren Weiterübermittlung an einen anderen Drittstaat oder eine andere internationale Organisation ist zulässig, wenn
 - 1. die Übermittlung zur Verhinderung, Untersuchung, Aufdeckung oder Verfolgung von Straftaten oder zur Strafvollstreckung erforderlich ist und an eine Behörde erfolgt, die für einen oder mehrere dieser Zwecke zuständig ist;
-- 2. die Behörde, die die personenbezogenen Daten übermittelt hat, der Weiterleitung zugestimmt hat; und
-- 3. die Europäische Kommission eine Entscheidung getroffen hat, wonach der betreffende Drittstaat oder die internationale Organisation ein angemessenes Datenschutzniveau bietet, oder, in Ermangelung einer solchen Entscheidung, angemessene Garantien für den Schutz personenbezogener Daten im betreffenden Drittstaat oder der internationalen Organisation bestehen;
-(2) Die Zustimmung nach Abs. 1 Z 2 ist nicht erforderlich, wenn die Datenübermittlung zur Abwendung einer unmittelbaren und ernsthaften Gefahr für die öffentliche Sicherheit eines Mitgliedstaats oder eines Drittstaats oder für die wesentlichen Interessen eines Mitgliedstaats erforderlich ist und die Zustimmung nicht rechtzeitig eingeholt werden kann. In einem solchen Fall ist die für die Zustimmungserteilung zuständige Behörde unverzüglich in Kenntnis zu setzen.
+- 2. in Fällen, in denen personenbezogene Daten aus einem anderen Mitgliedstaat der Europäischen Union übermittelt oder zur Verfügung gestellt wurden, der Mitgliedstaat der Europäischen Union, der die personenbezogenen Daten übermittelt oder zur Verfügung gestellt hat, der Weiterleitung zugestimmt hat; und
+- 3. die Europäische Kommission eine Entscheidung auf Grundlage von Art. 36 Abs. 3 der Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, ABl. Nr. L 119 vom 4.5.2016 S. 89 getroffen hat, wonach der betreffende Drittstaat oder die internationale Organisation ein angemessenes Datenschutzniveau bietet, oder, in Ermangelung einer solchen Entscheidung, angemessene Garantien für den Schutz personenbezogener Daten im betreffenden Drittstaat oder der internationalen Organisation bestehen;
+(2) Die Zustimmung nach Abs. 1 Z 2 ist nicht erforderlich, wenn die Datenübermittlung zur Abwendung einer unmittelbaren und ernsthaften Gefahr für die öffentliche Sicherheit eines Mitgliedstaats der Europäischen Union oder eines Drittstaats oder für die wesentlichen Interessen eines Mitgliedstaats der Europäischen Union erforderlich ist und die Zustimmung nicht rechtzeitig eingeholt werden kann. In einem solchen Fall ist die für die Zustimmungserteilung zuständige Behörde unverzüglich in Kenntnis zu setzen.
 (3) Die Aufsichtsbehörde ist von Datenübermittlungen nach Abs. 1 Z 3, zweiter Fall in Kenntnis zu setzen.
 (4) Liegen die Voraussetzungen nach Abs. 1 Z 3 nicht vor, so ist die Datenübermittlung unter folgenden Voraussetzungen dennoch zulässig:
 - 1. zum Schutz lebenswichtiger Interessen des Betroffenen oder einer anderen Person;
 - 2. zur Wahrung berechtigter, gesetzlich vorgesehener Interessen des Betroffenen;
-- 3. zur Abwehr einer unmittelbaren und ernsthaften Gefahr für die öffentliche Sicherheit eines Mitgliedstaats oder eines Drittstaats;
+- 3. zur Abwehr einer unmittelbaren und ernsthaften Gefahr für die öffentliche Sicherheit eines Mitgliedstaats der Europäischen Union oder eines Drittstaats;
 - 4. im Einzelfall zu den in Abs. 1 Z 1 angeführten Zwecken, es sei denn, dass die Grundrechte des Betroffenen das öffentliche Interesse an der Datenübermittlung überwiegen; oder
 - 5. im Einzelfall zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen im Zusammenhang mit den in Abs. 1 Z 1 angeführten Zwecken, es sei denn, dass die Grundrechte des Betroffenen das öffentliche Interesse an der Datenübermittlung überwiegen.
 (5) Datenübermittlungen nach Abs. 4, einschließlich Datum und Uhrzeit der Übermittlung, Bezeichnung der empfangenden Behörde, Anführung der übermittelten personenbezogenen Daten und Begründung der Übermittlung, sind zu dokumentieren.
@@ -258,13 +258,13 @@ ist unzulässig.
 (2) Auf Grund der Mitteilung, daß von einer Befragung nach Abs. 1 abgesehen wird oder daß ein Auslieferungsersuchen nicht rechtzeitig eingelangt ist, hat das Gericht die in Auslieferungshaft befindliche Person unverzüglich zu enthaften, sofern nicht die Staatsanwaltschaft sogleich die Verhängung der Untersuchungshaft beantragt. Die Auslieferungshaft ist im Falle der Verurteilung durch ein inländisches Gericht nach § 38 des Strafgesetzbuches anzurechnen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40189481","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
+<!-- {"label":"§ 29","id":"NOR40221806","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Auslieferungshaft**
-§ 29. (1) Die Auslieferungshaft darf nur verhängt oder fortgesetzt werden, wenn hinreichende Gründe für die Annahme vorliegen, daß eine im Inland betretene Person eine der Auslieferung unterliegende strafbare Handlung begangen habe. Auf die Auslieferungshaft sind, soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, die Bestimmungen über die Untersuchungshaft sinngemäß anzuwenden.
+§ 29. (1) Die Auslieferungshaft darf nur verhängt oder fortgesetzt werden, wenn hinreichende Gründe für die Annahme vorliegen, daß eine im Inland betretene Person eine der Auslieferung unterliegende strafbare Handlung begangen habe. Auf die Auslieferungshaft sind, soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, die Bestimmungen über die Untersuchungshaft, bei Jugendlichen auch jene des Jugendgerichtsgesetzes 1988, sinngemäß anzuwenden.
 (2) Die Auslieferungshaft darf nicht verhängt oder aufrechterhalten werden, wenn die Haftzwecke durch eine gleichzeitige gerichtliche Untersuchungshaft oder Strafhaft erreicht werden können. Die Staatsanwaltschaft hat die Abweichungen vom Vollzug der Untersuchungshaft oder der Strafhaft zu verfügen, die für die Zwecke des Auslieferungsverfahrens unentbehrlich sind. Können die Haftzwecke durch eine gleichzeitige Strafhaft nicht erreicht werden oder würde das Auslieferungsverfahren durch die Aufrechterhaltung der Strafhaft wesentlich erschwert, so ist vom Gericht die Auslieferungshaft zu verhängen; damit tritt eine Unterbrechung des Strafvollzuges ein. Die Auslieferungshaft ist auf die durch sie unterbrochene Strafhaft anzurechnen.
-(3) Vor der Entscheidung über die Verhängung der Auslieferungshaft ist die betroffene Person über die gegen sie erhobenen Anschuldigungen zu unterrichten und darauf hinzuweisen, daß es ihr freistehe, sich zu äußern oder nicht zur Sache auszusagen und sich zuvor mit einem Verteidiger zu verständigen. Sie ist auch über ihr Recht zu belehren, die Durchführung einer Verhandlung über die Zulässigkeit der Auslieferung zu beantragen. Wurde die Person festgenommen und hat sie noch keinen Verteidiger, so ist nach § 59 StPO vorzugehen.
-(4) Wird über eine Person, die nicht durch einen Verteidiger vertreten ist, die Auslieferungshaft verhängt, so ist ihr sogleich ein Verteidiger (§ 61 Abs. 1 Z 1 StPO) beizugeben. § 61 Abs. 2 bis 4 und § 62 der StPO sind sinngemäß anzuwenden.
+(3) Vor der Entscheidung über die Verhängung der Auslieferungshaft ist die betroffene Person über die gegen sie erhobenen Anschuldigungen zu unterrichten und darauf hinzuweisen, daß es ihr freistehe, sich zu äußern oder nicht zur Sache auszusagen und sich zuvor mit einem Verteidiger zu verständigen. Sie ist auch über ihr Recht zu belehren, die Durchführung einer Verhandlung über die Zulässigkeit der Auslieferung zu beantragen. Wurde die Person festgenommen und hat sie noch keinen Verteidiger, so ist nach § 59 StPO vorzugehen; auch die Freistellung von der Tragung der Kosten eines Verteidigers in Bereitschaft (§ 59 Abs. 5 StPO) kommt der festgenommenen Person zugute.
+(4) Wird über eine Person, die nicht durch einen Verteidiger vertreten ist, die Auslieferungshaft verhängt, oder ist die Person jugendlich, so ist ihr sogleich ein Verteidiger (§ 61 Abs. 1 Z 1 StPO) beizugeben. § 61 Abs. 2 bis 4 und § 62 der StPO sind sinngemäß anzuwenden.
 (5) Die Wirksamkeit des zuletzt ergangenen Beschlusses auf Verhängung oder Fortsetzung der Auslieferungshaft ist durch die Haftfrist nicht mehr begrenzt, wenn und sobald sich die betroffene Person mit der vereinfachten Auslieferung einverstanden erklärt (§ 32) oder das Gericht beschließt, dass die Auslieferung zulässig sei (§ 31); Haftverhandlungen von Amts wegen finden danach nicht mehr statt.
 (6) Die betroffene Person ist jedenfalls zu enthaften, wenn sie sich schon ein Jahr in Auslieferungshaft befindet, ohne dass der Bundesminister für Justiz die Auslieferung bewilligt oder abgelehnt hat (§ 34). Über sechs Monate hinaus darf die Auslieferungshaft nur dann aufrechterhalten werden, wenn dies wegen besonderer Schwierigkeiten oder besonderen Umfangs des Verfahrens unvermeidbar ist und es sich bei der der Auslieferung unterliegenden strafbaren Handlung um ein Verbrechen (§ 17 des Strafgesetzbuches) handelt.
 
@@ -275,10 +275,11 @@ ist unzulässig.
 § 30. Auslieferungsersuchen sind vom Bundesministerium für Justiz unmittelbar der zuständigen Staatsanwaltschaft unter gleichzeitiger Unterrichtung der Oberstaatsanwaltschaft zur weiteren Verfügung zuzuleiten. Liegen Umstände zutage, die einer Auslieferung aus einem der in den §§ 2 und 3 Abs. 1 angeführten Gründe entgegenstehen, oder ist das Ersuchen zur gesetzmäßigen Behandlung ungeeignet, so hat der Bundesminister für Justiz das Ersuchen sogleich abzulehnen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40166661","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+<!-- {"label":"§ 31","id":"NOR40221807","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Verfahren über die Zulässigkeit der Auslieferung**
-§ 31. (1) Das Gericht hat die betroffene Person zum Auslieferungsersuchen zu vernehmen; § 29 Abs. 3 gilt sinngemäß. Über die Zulässigkeit der Auslieferung entscheidet das Gericht nach Maßgabe des § 33 mit Beschluss.
+§ 31. (1) Das Gericht hat die betroffene Person zum Auslieferungsersuchen zu vernehmen; § 29 Abs. 3 gilt sinngemäß. Ist die betroffene Person jugendlich, so ist dem gesetzlichen Vertreter (§ 38 Jugendgerichtsgesetz 1988) Gelegenheit zur Teilnahme an der Vernehmung und der Verhandlung zu geben, und es steht ihm das Recht der Äußerung zu. Über die Zulässigkeit der Auslieferung entscheidet das Gericht nach Maßgabe des § 33 mit Beschluss.
+(1a) Für den Fall, dass es sich bei der betroffenen Person um einen Unionsbürger handelt und sie der vereinfachten Auslieferung nicht zustimmt, hat das Gericht ihren Heimatmitgliedstaat über das Auslieferungsverfahren zu verständigen und diesem die ermittelnde Justizbehörde und das Aktenzeichen bekannt zu geben, zu dem das Strafverfahren geführt wird. Der Heimatmitgliedstaat ist um Mitteilung zu ersuchen, ob gegen die betroffene Person ein Europäischer Haftbefehl erlassen wird. Für die Erlassung eines solchen Haftbefehls ist eine angemessene Frist zu setzen.
 (2) Der Beschluss hat auf Grund öffentlicher mündlicher Verhandlung zu ergehen, wenn die betroffene Person oder die Staatsanwaltschaft eine solche beantragt oder das Gericht sie zur Prüfung der Zulässigkeit der Auslieferung für notwendig erachtet. Befindet sich die betroffene Person in Auslieferungshaft, so hat die Verhandlung über die Zulässigkeit der Auslieferung im Rahmen einer Haftverhandlung nach Maßgabe der Bestimmungen des Abs. 3 stattzufinden. Ungeachtet eines Antrags auf Durchführung einer Verhandlung kann das Gericht die Auslieferung stets ohne eine solche für unzulässig erklären. Entscheidet das Gericht ohne Verhandlung, so muss in jedem Fall der betroffenen Person und ihrem Verteidiger sowie der Staatsanwaltschaft Gelegenheit geboten worden sein, zum Auslieferungsersuchen Stellung zu nehmen.
 (3) Die betroffene Person muss in der Verhandlung durch einen Verteidiger vertreten sein (§ 61 Abs. 1 StPO). Ist die betroffene Person verhaftet, so ist ihre Vorführung zu veranlassen, es sei denn, sie hätte durch ihren Verteidiger auf die Anwesenheit ausdrücklich verzichtet. § 172 StPO ist sinngemäß anzuwenden.
 (4) Die Öffentlichkeit der Verhandlung kann außer in den in § 229 StPO angeführten Fällen ausgeschlossen werden, wenn zwischenstaatliche Beziehungen beeinträchtigt werden könnten. In der Verhandlung hat der Einzelrichter zunächst den Inhalt der bei Gericht eingelangten Unterlagen und den bisherigen Gang des Verfahrens zusammen zu fassen. Hierauf erhält der Staatsanwalt das Wort. Danach ist der betroffenen Person und ihrem Verteidiger Gelegenheit zu geben, zum Auslieferungsersuchen und zu den Ausführungen des Staatsanwaltes Stellung zu nehmen. Der betroffenen Person und ihrem Verteidiger gebührt jedenfalls das Recht der letzten Äußerung.
@@ -350,10 +351,10 @@ ist unzulässig.
 § 39. Das Auslieferungsverfahren ist auf Antrag der betroffenen Person oder der Staatsanwaltschaft oder von Amts wegen wiederaufzunehmen, wenn sich neue Tatsachen oder Beweismittel ergeben, die geeignet erscheinen, erhebliche Bedenken gegen die Richtigkeit des Beschlusses zu bewirken. Über die Wiederaufnahme entscheidet das Gericht (§ 43 Abs. 4 StPO) in sinngemäßer Anwendung der Bestimmungen des § 357 Abs. 2 zweiter bis fünfter Satz und Abs. 3 StPO. Für das weitere Verfahren nach einem Beschluss, durch den das Auslieferungsverfahren wiederaufgenommen wird, gelten die Bestimmungen des §§ 31, 33 und 34; § 43 Abs. 2 StPO ist sinngemäß anzuwenden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40095037","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 40","id":"NOR40221808","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Nachträgliches Auslieferungsverfahren**
-§ 40. Auf das Verfahren über Ersuchen nach § 23 Abs. 2 sind, wenn die ausgelieferte Person nicht im Weg der vereinfachten Auslieferung Übergeben worden ist, die §§ 31, 33 und 34 mit der Maßgabe anzuwenden, dass das Gericht stets ohne Verhandlung entscheidet. Vor der Entscheidung muß der ausgelieferten Person Gelegenheit geboten worden sein, sich zu dem Ersuchen zu äußern.
+§ 40. Auf das Verfahren über Ersuchen nach § 23 Abs. 2 sind, wenn die betroffene Person nicht im Weg der vereinfachten Auslieferung Übergeben worden ist, die §§ 31, 33 und 34 mit der Maßgabe anzuwenden, dass das Gericht ohne Verhandlung entscheidet, wenn die betroffene Person bereits übergeben wurde. Vor der Entscheidung muß der ausgelieferten Person Gelegenheit geboten worden sein, sich zu dem Ersuchen zu äußern.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12031585","since":"1980-07-01"} -->
@@ -482,7 +483,7 @@ ist unzulässig.
 (2) Die Überstellung unterbricht den Vollzug der Untersuchungs- oder Strafhaft oder der vorbeugenden Maßnahme nicht.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40095042","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 55","id":"NOR40221809","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **ZWEITER ABSCHNITT**
 **Zuständigkeit und Verfahren**
@@ -491,6 +492,7 @@ ist unzulässig.
 (1a) Auskünfte über ein Hauptverfahren sowie über die Vollstreckung einer Freiheitsstrafe oder vorbeugenden Maßnahme hat das erkennende Gericht zu erteilen; gleiches gilt für die Vernehmung von Personen und für die Überlassung von Akten, soweit im inländischen Verfahren bereits Anklage eingebracht worden ist und das Thema der Rechtshilfe mit dem inländischen Verfahren im Zusammenhang steht. Die Durchführung der Vernehmung obliegt in diesem Fall dem Einzelrichter (§ 31 Abs. 1 Z 1 StPO).
 (2) Befindet sich eine zu überstellende Person in Strafhaft oder im Maßnahmenvollzug, so entscheidet über das Ersuchen um Überstellung das im § 16 des Strafvollzugsgesetzes bezeichnete Gericht durch einen Einzelrichter, ansonsten das Gericht, auf dessen Anordnung die Haft beruht. Die Entscheidung ist dem Bundesministerium für Justiz mitzuteilen. Der Bundesminister für Justiz hat die Überstellung abzulehnen, wenn einer der in den §§ 2 und 3 Abs. 1 angeführten Umstände vorliegt. Die Überstellung zu dem in Betracht kommenden Grenzübergang oder zu dem sonst vereinbarten Übergabeort hat durch Justizwachebeamte zu erfolgen.
 (3) Soll eine in einem anderen Staat in Haft befindliche Person zur Vornahme wichtiger Ermittlungsmaßnahmen oder Beweisaufnahmen, insbesondere zum Zweck ihrer Vernehmung oder Gegenüberstellung, durch das Gebiet der Republik Österreich in einen dritten Staat überstellt werden, so sind die §§ 44, 47 und 49 sinngemäß anzuwenden.
+(4) Liegt einem Rechtshilfeersuchen eine Handlung zugrunde, die nach innerstaatlichen Rechtsvorschriften als eine in die Zuständigkeit der Verwaltungsbehörden fallende Verwaltungsübertretung oder als ein in die Zuständigkeit der Finanzstrafbehörden fallendes Finanzvergehen zu beurteilen ist, so ist das Verfahren der nach den innerstaatlichen Rechtsvorschriften zuständigen Behörde abzutreten. Die ersuchende Behörde ist davon zu verständigen.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40095043","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -513,10 +515,10 @@ ist unzulässig.
 § 58. Einem Rechtshilfeersuchen, das ein vom österreichischen Strafverfahrensrecht abweichendes Vorgehen erfordert, ist zu entsprechen, wenn dies mit dem Strafverfahren und seinen Grundsätzen gemäß den Bestimmungen des 1. Hauptstückes der StPO vereinbar ist. Wird Rechtshilfe durch Beschlagnahme, Auskünfte über Bankkonten und Bankgeschäfte oder eine im 4. oder 5. Abschnitt des 8. Hauptstückes der StPO geregelte Ermittlungsmaßnahme geleistet, so ist diese zu befristen, wovon die ersuchende ausländische Behörde auf dem vorgesehen Weg zu benachrichtigen ist.
 
 ## § 58a
-<!-- {"label":"§ 58a","id":"NOR40202947","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 58a","id":"NOR40221810","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Zustimmung zur Datenweiterleitung**
-§ 58a. Einem Ersuchen der zuständigen Behörde des ersuchenden Staates um Zustimmung zur Weiterleitung der in Erledigung eines Rechtshilfeersuchens übermittelten personenbezogenen Daten (§ 9a Abs. 1 Z 2) ist unter Berücksichtigung sämtlicher maßgeblicher Umstände, einschließlich der Schwere der strafbaren Handlung, des Zwecks der ursprünglichen Datenübermittlung und des Datenschutzniveaus im betreffenden Drittstaat zu entsprechen.
+§ 58a. Einem Ersuchen der zuständigen Behörde des ersuchenden Staates um Zustimmung zur Weiterleitung der in Erledigung eines Rechtshilfeersuchens übermittelten personenbezogenen Daten ist unter Berücksichtigung sämtlicher maßgeblicher Umstände, einschließlich der Schwere der strafbaren Handlung, des Zwecks der ursprünglichen Datenübermittlung und des Datenschutzniveaus im betreffenden Drittstaat zu entsprechen. Betrifft das Ersuchen personenbezogene Daten, die ursprünglich von einem anderen Mitgliedstaat der Europäischen Union übermittelt oder zur Verfügung gestellt wurden, gilt § 9a Abs. 1 Z 2 sinngemäß.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40095047","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -743,10 +745,10 @@ erwirkt werden, so hat das im inländischen Verfahren zuständige Gericht auf An
 § 75. (1) Besteht Anlaß, einen anderen Staat um die Überwachung einer Person zu ersuchen, für die auf Grund der Entscheidung eines inländischen Gerichtes nach den §§ 43, 43a, 45, 46 oder 47 des Strafgesetzbuches oder § 13 des Jugendgerichtsgesetzes 1988 eine Probezeit bestimmt worden ist, so hat der Vorsitzende (Einzelrichter) des Gerichtes, das in erster Instanz diese Entscheidung gefällt hat, dem Bundesministerium für Justiz die zur Erwirkung der Überwachung erforderlichen Unterlagen zu übermitteln. Vor einem Ersuchen um Überwachung ist eine Äußerung der Staatsanwaltschaft einzuholen und der Verurteilte zu hören, wenn er sich im Inland befindet.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40154772","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 76","id":"NOR40221811","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Erwirkung der Vollstreckung**
-§ 76. (1) Besteht Anlaß, einen anderen Staat um die Übernahme der Vollstreckung einer rechtskräftigen Entscheidung zu ersuchen, mit der eine Strafe oder mit Freiheitsentziehung verbundene vorbeugende Maßnahme ausgesprochen oder widerrufen oder eine vermögensrechtliche Anordnung angeordnet wurde, so hat der Vorsitzende (Einzelrichter) des Gerichtes, das zuletzt in erster Instanz erkannt hat, dem Bundesministerium für Justiz die zur Erwirkung der Übernahme der Vollstreckung erforderlichen Unterlagen zu übermitteln. Der Bundesminister für Justiz hat von der Stellung des Ersuchens abzusehen, wenn anzunehmen ist, daß die Übernahme der Vollstreckung aus Gründen der in den §§ 2, 3 Abs. 1 oder in Abs. 3 Z. 2 und 3 genannten Art abgelehnt werden wird.
+§ 76. (1) Besteht Anlaß, einen anderen Staat um die Übernahme der Vollstreckung einer rechtskräftigen Entscheidung zu ersuchen, mit der eine Strafe oder mit Freiheitsentziehung verbundene vorbeugende Maßnahme ausgesprochen oder widerrufen oder eine vermögensrechtliche Anordnung angeordnet wurde, so hat der Vorsitzende (Einzelrichter) des Gerichtes, dessen Strafe gerade vollstreckt wird, dem Bundesministerium für Justiz die zur Erwirkung der Übernahme der Vollstreckung erforderlichen Unterlagen zu übermitteln. Der Bundesminister für Justiz hat von der Stellung des Ersuchens abzusehen, wenn anzunehmen ist, daß die Übernahme der Vollstreckung aus Gründen der in den §§ 2, 3 Abs. 1 oder in Abs. 3 Z. 2 und 3 genannten Art abgelehnt werden wird.
 (2) Ein Ersuchen um Übernahme der Vollstreckung einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme ist zulässig, wenn
 - 1. sich der Verurteilte im ersuchten Staat befindet und seine Auslieferung nicht erwirkt werden kam oder von der Erwirkung der Auslieferung aus einem anderen Grund abgesehen wird, oder
 - 2. die Vollzugszwecke durch die Vollstreckung oder weitere Vollstreckung im ersuchten Staat besser erreicht werden könnten.
@@ -800,6 +802,14 @@ erwirkt werden, so hat das im inländischen Verfahren zuständige Gericht auf An
 § 78. (1) § 9a samt Überschrift, § 58a samt Überschrift, § 59a und § 71a treten mit 25. Mai 2018 in Kraft.
 (2) § 9a findet keine Anwendung auf vor dem 6. Mai 2016 abgeschlossene und mit dem Unionsrecht vor diesem Zeitpunkt vereinbare völkerrechtliche Übereinkommen mit Drittstaaten oder internationalen Organisationen, die die Übermittlung personenbezogener Daten zum Gegenstand haben.
 (3) § 9 Abs. 2, § 9a Abs. 1, 2 und 4 Z 3, § 29 Abs. 1, Abs. 3 und 4, § 31 Abs. 1 und 1a, §§ 40 und 55 Abs. 4, § 58a, § 76 Abs. 1 und § 79 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I. Nr. 20/2020 treten mit 1. Juni 2020 in Kraft.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR40221812","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
+
+**Umsetzung von Richtlinien der Europäischen Union**
+§ 79. (1) Die §§ 9a, 58a, 71a und 78 Abs. 1 und 2 dienen der Umsetzung der Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, ABl. Nr. L 119 vom 4.5.2016 S. 89.
+(2) Die §§ 10 bis 41 dienen der Umsetzung der Richtlinie (EU) 2016/800 über Verfahrensgarantien in Strafverfahren für Kinder, die Verdächtige oder beschuldigte Personen in Strafverfahren sind, ABl. Nr. L 132 vom 21.5.2016 S. 1.
+(3) § 29 Abs. 3 dient der Umsetzung der Richtlinie (EU) 2016/1919 über Prozesskostenhilfe für Verdächtige und beschuldigte Personen in Strafverfahren sowie für gesuchte Personen in Verfahren zur Vollstreckung eines Europäischen Haftbefehls, ABl. Nr. L 297 vom 4.11.2016 S. 1.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40221800","since":"2020-03-22","amended_by":"BGBl. I Nr. 20/2020"} -->
