@@ -33,7 +33,7 @@ language_status: "official"
 (2) Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, gilt das Auslieferungs- und Rechtshilfegesetz (ARHG), BGBl. Nr. 529/1979, sinngemäß.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40202760","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40221759","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetz bedeutet
@@ -65,15 +65,15 @@ language_status: "official"
   - h) dem eine Europäische Schutzanordnung zum Zwecke der Anerkennung und Erteilung nationaler Anordnungen übermittelt wurde;
 - 8. „Mitgliedstaat“ ein Staat, der Mitglied der Europäischen Union ist;
 - 9. „Drittstaat“ ein Staat, der kein Mitglied der Europäischen Union ist;
-- 10. „Eurojust“ die durch Beschluss des Rates der Europäischen Union vom 28. Februar 2002 zur Verstärkung der Bekämpfung der schweren Kriminalität eingerichtete Stelle mit eigener Rechtspersönlichkeit;
-- 11. „Vermögensrechtliche Anordnung“ Konfiskation (§ 19a StGB), Verfall (§§ 20, 20b StGB), Einziehung (§ 26 StGB) und jede andere im Entzug eines Vermögenswertes oder Gegenstandes bestehende Strafe, vorbeugende Maßnahme oder Rechtsfolge, die nach Durchführung eines strafgerichtlichen Verfahrens im In- oder Ausland ausgesprochen wird, mit Ausnahme von Geldstrafen, Geldbußen, Opferentschädigungen und Verfahrenskosten;
+- 10. „Eurojust“ die durch Art. 1 der Verordnung (EU) 2018/1727 betreffend die Agentur der Europäischen Union für justizielle Zusammenarbeit in Strafsachen (Eurojust) und zur Ersetzung und Aufhebung des Beschlusses 2002/187/JI des Rats, ABl. Nr. L 295 vom 21.11.2018, S. 138, eingerichtete Agentur;
+- 11. „Vermögensrechtliche Anordnung“ Konfiskation (§ 19a Strafgesetzbuch – StGB, BGBl. Nr. 60/1974), Verfall (§§ 20, 20b StGB), Einziehung (§ 26 StGB) und jede andere im Entzug eines Vermögenswertes oder Gegenstandes bestehende Strafe, vorbeugende Maßnahme oder Rechtsfolge, die nach Durchführung eines strafgerichtlichen Verfahrens im In- oder Ausland ausgesprochen wird, mit Ausnahme von Geldstrafen, Geldbußen, Opferentschädigungen und Verfahrenskosten;
 - 12. „Europäische Schutzanordnung“ eine von einer Justizbehörde oder sonstigen zuständigen Behörde eines Mitgliedstaats im Zusammenhang mit einer Schutzmaßnahme (Z 13) erteilte Anordnung, auf deren Grundlage die zuständige Behörde eines anderen Mitgliedstaats nach nationalem Recht Anordnungen zur Fortsetzung des Schutzes der geschützten Person in diesem Mitgliedstaat erteilt;
 - 13. „Schutzmaßnahme“ eine im anordnenden Staat in einem Strafverfahren ergangene Entscheidung, mit der einer natürlichen Person („gefährdende Person“) eine oder mehrere Anordnungen erteilt werden, um eine andere Person („geschützte Person“) vor einer strafbaren Handlung gegen ihr Leben, ihre körperliche oder seelische Integrität, ihre Würde, ihre persönliche Freiheit oder ihre sexuelle Integrität zu schützen;
 - 14. „Europäische Ermittlungsanordnung“ eine Entscheidung der ausstellenden Behörde (Z 4a), die auf die Durchführung einer Ermittlungsmaßnahme oder die Aufnahme von Beweisen in einem anderen Mitgliedstaat, Übermittlung von Ermittlungsergebnissen oder der Beweismitteln oder die Überstellung inhaftierter Personen gerichtet ist;
 - 15. „Rechtshilfe“ jede nicht von § 1 Abs. 1 erfasste Unterstützung, die für ein ausländisches Verfahren in einer strafrechtlichen Angelegenheit gewährt wird; sie umfasst auch die Genehmigung von Tätigkeiten im Rahmen von grenzüberschreitenden Observationen auf Grund zwischenstaatlicher Vereinbarungen, von gemeinsamen Ermittlungsgruppen und von verdeckten Ermittlungen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40095336","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40221760","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **II. Hauptstück**
 **Europäischer Haftbefehl und Übergabeverfahren zwischen den Mitgliedstaaten**
@@ -83,6 +83,7 @@ language_status: "official"
 § 3. (1) Die Übergabe von Personen zwischen den Mitgliedstaaten erfolgt nach dem Grundsatz der gegenseitigen Anerkennung justizieller Entscheidungen in Strafsachen durch Festnahme und Übergabe der gesuchten Person nach Maßgabe der Bestimmungen dieses Hauptstücks durch die vollstreckende Justizbehörde.
 (2) Die im Geltungsbereich dieses Hauptstücks unmittelbar anwendbaren völkerrechtlichen Vereinbarungen sind nur insoweit anzuwenden, als in diesem Bundesgesetz nichts anderes angeordnet wird.
 (3) Bestimmungen über die Auslieferung in anderen Bundesgesetzen beziehen sich auch auf die in diesem Bundesgesetz geregelte Übergabe zwischen den Mitgliedstaaten.
+(4) Die Verpflichtungen der Republik Österreich aus dem Römischen Statut des Internationalen Strafgerichtshofs, BGBl. III Nr. 180/2002, sowie die Bestimmungen der Bundesgesetze über die Zusammenarbeit mit den internationalen Gerichten, BGBl. Nr. 263/1996, und über die Zusammenarbeit mit dem Internationalen Strafgerichtshof, BGBl. III Nr. 135/2002, bleiben unberührt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40095337","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -95,7 +96,7 @@ language_status: "official"
 (5) Ist nach Abs. 1 oder 2 die Vollstreckung eines Europäischen Haftbefehls zulässig, so erfolgt die Übergabe auf Grund dieses Europäischen Haftbefehls zusätzlich auch zur Verfolgung wegen anderer Straftaten oder zur Vollstreckung anderer Freiheitsstrafen oder anderer mit Freiheitsentziehung verbundener vorbeugender Maßnahmen, wenn die Vollstreckung sonst wegen der Höhe der Strafdrohung (Abs. 1) oder des Ausmaßes der Strafe oder Maßnahme (Abs. 2) unzulässig wäre.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40095338","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40221761","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Zweiter Abschnitt**
 **Vollstreckung eines Europäischen Haftbefehls**
@@ -105,9 +106,9 @@ language_status: "official"
 (3) Die Vollstreckung eines Europäischen Haftbefehls gegen einen österreichischen Staatsbürger ist unzulässig, wenn
 - 1. der Betroffene keine Taten im Hoheitsgebiets des Ausstellungsstaats begangen hat, und
 - 2. nach österreichischem Recht außerhalb des Bundesgebiets begangene Taten gleicher Art nicht dem Geltungsbereich der österreichischen Strafgesetze unterlägen.
-(4) Die Vollstreckung eines Europäischen Haftbefehls gegen einen österreichischen Staatsbürger zum Vollzug einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme ist unzulässig. Wird eine österreichische Justizbehörde um die Vollstreckung eines solchen Haftbefehls ersucht, so ist die im Ausstellungsstaat verhängte Strafe oder Maßnahme nach den §§ 39 bis 44 auch ohne gesonderten Antrag der ausstellenden Justizbehörde in Österreich zu vollziehen, wenn sonst die Vollstreckung dieses Europäischen Haftbefehls zulässig wäre.
+(4) Die Vollstreckung eines Europäischen Haftbefehls gegen einen österreichischen Staatsbürger zum Vollzug einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme ist unzulässig. Wird eine österreichische Justizbehörde um die Vollstreckung eines solchen Haftbefehls ersucht, so ist die im Ausstellungsstaat verhängte Strafe oder Maßnahme nach § 41j Z 1 auch ohne gesonderten Antrag der ausstellenden Justizbehörde in Österreich zu vollziehen, wenn sonst die Vollstreckung dieses Europäischen Haftbefehls zulässig wäre.
 (5) Die Vollstreckung eines Europäischen Haftbefehls durch Übergabe eines österreichischen Staatsbürgers zur Strafverfolgung ist stets nur unter der Bedingung zulässig, dass der von der Übergabe Betroffene nach Gewährung des rechtlichen Gehörs zum Vollzug der vom Gericht des Ausstellungsstaats verhängten Freiheitsstrafe oder der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme nach Österreich rücküberstellt wird.
-(6) Befindet sich der betroffene österreichische Staatsbürger in Untersuchungs- oder Übergabehaft, so kann er auf Ablehnungsgründe und Bedingungen nach diesem Bundesgesetz nur ausdrücklich und frühestens in der in § 20 Abs. 1 (§§ 32 Abs. 1 ARHG, 175 Abs. 2 Z 1 StPO) bezeichneten Haftverhandlung verzichten. Ein solcher Verzicht wird jedenfalls nur dann wirksam, wenn er gerichtlich zu Protokoll gegeben wird.
+(6) Befindet sich der betroffene österreichische Staatsbürger in Untersuchungs- oder Übergabehaft, so kann er auf Ablehnungsgründe und Bedingungen nach diesem Bundesgesetz nur ausdrücklich und frühestens in der in § 20 Abs. 1 (§§ 32 Abs. 1 ARHG, 175 Abs. 2 Z 1 Strafprozessordnung 1975 – StPO, BGBl. Nr. 631/1975) bezeichneten Haftverhandlung verzichten. Ein solcher Verzicht wird jedenfalls nur dann wirksam, wenn er gerichtlich zu Protokoll gegeben wird.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40166628","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
@@ -210,16 +211,17 @@ language_status: "official"
 (2) In allen anderen Fällen hat das Bundesministerium für Inneres zu prüfen, ob im Weg eines automationsunterstützt geführten Fahndungssystems, im Weg der Internationalen Kriminalpolizeilichen Organisation – INTERPOL oder sonst im Weg der kriminalpolizeilichen Amtshilfe eingelangte Ersuchen anderer Mitgliedstaaten um Übergabe einer Person Anlass für deren Ausschreibung in den Fahndungsbehelfen zur Ausforschung zum Zwecke der Festnahme und Einlieferung in die Justizanstalt des zuständigen Gerichts geben.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40189584","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
+<!-- {"label":"§ 16a","id":"NOR40221768","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
-**Rechtsbelehrung nach Festnahme**
+**Rechtsbelehrung**
 § 16a. (1) Wer aufgrund eines Europäischen Haftbefehls festgenommen wurde, ist sogleich schriftlich in einer für ihn verständlichen Sprache über seine Rechte zu informieren (§ 171 Abs. 4 StPO). Die Belehrung hat jedenfalls zu umfassen:
 - 1. Das Recht, anlässlich der Vernehmung durch das Gericht über den Inhalt des Europäischen Haftbefehls informiert zu werden (§ 18, § 29 Abs. 3 ARHG);
 - 2. das Recht, eine schriftliche Übersetzung des Europäischen Haftbefehls zu erhalten (§ 56 StPO);
-- 3. das Recht, im Fall der Festnahme einen Verteidiger beizuziehen (§ 18, § 29 Abs. 3 ARHG, § 59 StPO), sowie das Recht, im Fall der Verhängung der Übergabehaft durch einen Verteidiger vertreten zu werden (notwendige Verteidigung; § 18, § 29 Abs. 4 ARHG, § 61 Abs. 1 StPO);
+- 3. das Recht, im Fall der Festnahme einen Verteidiger beizuziehen, einschließlich des Rechts auf Kontaktaufnahme mit einem Verteidiger in Bereitschaft, (§ 18, § 29 Abs. 3 ARHG, § 59 StPO), sowie das Recht, im Fall der Verhängung der Übergabehaft durch einen Verteidiger vertreten zu werden (notwendige Verteidigung; § 18, § 29 Abs. 4 ARHG, § 61 Abs. 1 StPO);
 - 4. die Möglichkeit, sich mit der Übergabe nach Beratung mit einem Verteidiger frühestens in der ersten Haftverhandlung einverstanden zu erklären, und die Rechtsfolgen einer derartigen Erklärung (vereinfachte Übergabe; § 20, § 32 Abs. 1 bis 3 ARHG);
 - 5. das Recht, im Ausstellungsstaat durch einen Verteidiger vertreten zu werden, dessen Aufgabe darin besteht, den inländischen Verteidiger durch Information und Beratung zu unterstützen.
-(2) Die Staatsanwaltschaft hat die ausstellende Justizbehörde unverzüglich in Kenntnis zu setzen, wenn die betroffene Person von dem in § 16a Abs. 1 Z 5 erwähnten Recht Gebrauch machen will und im Ausstellungsstaat noch nicht durch einen Verteidiger vertreten ist.
+(2) Die Staatsanwaltschaft hat die ausstellende Justizbehörde unverzüglich in Kenntnis zu setzen, wenn die betroffene Person von dem in Abs. 1 Z 5 erwähnten Recht Gebrauch machen will und im Ausstellungsstaat noch nicht durch einen Verteidiger vertreten ist.
+(3) Ist die Person, gegen die der Europäische Haftbefehl erlassen wurde, jugendlich, so ist sie über ihre Rechte in sinngemäßer Anwendung des § 32a des Jugendgerichtsgesetzes 1988, BGBl. Nr. 599/1988, zu belehren. Die Belehrung ist so bald wie möglich auch dem gesetzlichen Vertreter zur Kenntnis zu bringen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40095342","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -237,13 +239,13 @@ language_status: "official"
 (2) Für die Übergabehaft gelten die Bestimmungen über die Auslieferungshaft nach § 29 ARHG sinngemäß.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40095343","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 19","id":"NOR40221769","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Prüfung des Europäischen Haftbefehls**
 § 19. (1) Die Voraussetzungen für eine Übergabe sind an Hand des Inhalts des Europäischen Haftbefehls zu prüfen. Eine Verdachtsprüfung ist nur im Umfang des § 33 Abs. 2 ARHG vorzunehmen.
 (2) Ist das Gericht der Ansicht, dass der Inhalt des Europäischen Haftbefehls und die sonst von der ausstellenden Justizbehörde zur Verfügung gestellten Angaben nicht ausreichen, um über die Übergabe entscheiden zu können, so hat es von der ausstellenden Justizbehörde unverzüglich die erforderlichen zusätzlichen Angaben zu verlangen. Für das Einlangen der zusätzlichen Angaben ist eine angemessene Frist zu bestimmen. Die Entscheidungsfristen nach den §§ 20 und 21 bleiben dadurch unverändert.
 (3) Ist die rechtliche Würdigung als Straftat nach Anhang I, Teil A, offensichtlich fehlerhaft oder hat die betroffene Person dagegen begründete Einwände erhoben, so hat das Gericht nach Abs. 2 vorzugehen, wenn sonst die Übergabe unzulässig wäre.
-(4) Die Vollstreckung des Europäischen Haftbefehls ist auf Grund von Einwänden der betroffenen Person abzulehnen, wenn ihre Übergabe die in Art. 6 des Vertrags über die Europäische Union anerkannten Grundsätze verletzen würde oder objektive Anhaltspunkte dafür vorliegen, dass der Haftbefehl zum Zweck der Verfolgung oder Bestrafung der betroffenen Person aus Gründen ihres Geschlechts, ihrer Rasse, Religion, ethnischen Herkunft, Staatsangehörigkeit, Sprache oder politischen Überzeugung oder sexuellen Ausrichtung erlassen worden ist oder die Stellung dieser Person aus einem dieser Gründe sonst beeinträchtigt würde. Eine Prüfung der Einwände kann unterbleiben, wenn die betroffene Person die Einwände vor den zuständigen Justizbehörden des Ausstellungsstaats, vor dem Europäischen Gerichtshof für Menschenrechte oder vor dem Gerichtshof der Europäischen Gemeinschaften hätte geltend machen können.
+(4) Die Vollstreckung des Europäischen Haftbefehls ist auf Grund von Einwänden der betroffenen Person abzulehnen, wenn ihre Übergabe die in Art. 6 des Vertrags über die Europäische Union anerkannten Grundsätze verletzen würde oder objektive Anhaltspunkte dafür vorliegen, dass der Haftbefehl zum Zweck der Verfolgung oder Bestrafung der betroffenen Person aus Gründen ihres Geschlechts, ihrer Rasse, Religion, ethnischen Herkunft, Staatsangehörigkeit, Sprache oder politischen Überzeugung oder sexuellen Ausrichtung erlassen worden ist oder die Stellung dieser Person aus einem dieser Gründe sonst beeinträchtigt würde. Eine Prüfung der Einwände kann unterbleiben, wenn die betroffene Person die Einwände vor den zuständigen Justizbehörden des Ausstellungsstaats, vor dem Europäischen Gerichtshof für Menschenrechte oder vor dem Gerichtshof der Europäischen Union hätte geltend machen können.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40095344","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -323,6 +325,15 @@ language_status: "official"
 § 27. (1) Das Übergabeverfahren ist auf Antrag der betroffenen Person oder der Staatsanwaltschaft oder von Amts wegen wiederaufzunehmen, wenn sich neue Tatsachen oder Beweismittel ergeben, die geeignet erscheinen, erhebliche Bedenken gegen die Richtigkeit des Beschlusses zu bewirken. Über die Wiederaufnahme entscheidet das Gericht (§ 43 Abs. 4 StPO) in sinngemäßer Anwendung der Bestimmungen des § 357 Abs. 2 zweiter bis fünfter Satz und Abs. 3 StPO. Für das weitere Verfahren nach einem Beschluss, durch den das Übergabeverfahren wiederaufgenommen wird, gelten die Bestimmungen der §§ 19 und 21.
 (2) Wurde die betroffene Person bereits dem Ausstellungsstaat übergeben und wird im wiederaufgenommenen Verfahren eine zunächst bewilligte Übergabe abgelehnt, so sind die Akten dem Bundesministerium für Justiz vorzulegen. Der Bundesminister für Justiz hat den Ausstellungsstaat um die Rücküberstellung der betroffenen Person zu ersuchen.
 
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR40221763","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
+
+**Nachträgliches Übergabeverfahren**
+§ 27a. (1) Ersucht nach rechtskräftiger Bewilligung der Übergabe (§ 21) derselbe Mitgliedstaat um Zustimmung zur Verfolgung wegen anderer, vor der Übergabe begangener strafbarer Handlungen oder zur Vollstreckung einer wegen derartiger Handlungen verhängten Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme, oder wird von diesem Mitgliedstaat ein Europäischer Haftbefehl eines anderen Mitgliedstaats mit dem Ersuchen um Zustimmung zur weiteren Übergabe an den anderen Mitgliedstaat übermittelt, so hat das Gericht, das über die Vollstreckung des Europäischen Haftbefehls entschieden hat, auf Antrag der Staatsanwaltschaft die Zustimmung zur weiteren Verfolgung oder weiteren Übergabe zu erteilen, wenn die Voraussetzungen für eine Übergabe nach dem Zweiten Abschnitt des II. Hauptstücks dieses Bundesgesetzes vorliegen. Die Staatsanwaltschaft hat die ausstellende Justizbehörde zur Übermittlung eines Protokolls über die Erklärung der betroffenen Person zum Ersuchen oder zum Europäischen Haftbefehl aufzufordern, wenn dieses nicht übermittelt und die betroffene Person bereits übergeben wurde.
+(2) Die Verfahrensvorschriften über die Zulässigkeit der Auslieferung nach § 31 Abs. 1 erster Satz, Abs. 2 bis 5 und Abs. 6 erster und dritter Satz ARHG gelten sinngemäß; eine Verhandlung findet jedoch nicht statt, wenn die betroffene Person bereits übergeben wurde.
+(3) Die in § 21 Abs. 1 und 2 angeführten Fristen gelten sinngemäß.
+(4) Wird nach rechtskräftiger Bewilligung der Übergabe (§ 21) aus demselben Mitgliedstaat ein Auslieferungsersuchen eines Drittstaats mit dem Ersuchen um Zustimmung zur Weiterlieferung der betroffenen Person übermittelt, ist § 40 ARHG anzuwenden. Die Staatsanwaltschaft hat die Justizbehörde des anderen Mitgliedstaats zur Übermittlung eines Protokolls über die Erklärung der betroffenen Person zum Ersuchen um Weiterlieferung aufzufordern, wenn dieses nicht übermittelt und die betroffene Person bereits übergeben wurde.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40052003","since":"2004-05-01"} -->
 
@@ -349,14 +360,15 @@ language_status: "official"
 (3) Wenn Mitgliedstaaten den Europäischen Haftbefehl auch in anderen als ihren eigenen Amtssprachen akzeptieren, hat der Bundesminister für Justiz dies durch Verordnung zu verlautbaren.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40189588","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
+<!-- {"label":"§ 30a","id":"NOR40221772","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Recht auf einen Verteidiger**
 § 30a. (1) Eine Person, die aufgrund eines von einer österreichischen Justizbehörde erlassenen Europäischen Haftbefehls festgenommen wurde, hat das Recht, einen Verteidiger zu bevollmächtigen.
-(2) Teilt die vollstreckende Justizbehörde mit, dass die betroffene Person von diesem Recht Gebrauch machen will, hat die Staatsanwaltschaft unverzüglich die betroffene Person über die Möglichkeit der Kontaktaufnahme mit einem „Verteidiger in Bereitschaft“ (§ 59 Abs. 3 StPO) und Möglichkeiten zur Bevollmächtigung eines Verteidigers zu informieren.
+(2) Teilt die vollstreckende Justizbehörde mit, dass die betroffene Person von diesem Recht Gebrauch machen will, hat die Staatsanwaltschaft unverzüglich die betroffene Person über die Möglichkeit der Beiziehung eines Verteidigers in Bereitschaft (§ 59 Abs. 4 StPO) und Möglichkeiten zur Bevollmächtigung eines Verteidigers sowie die Voraussetzungen, unter denen ein Verfahrenshilfeverteidiger beigegeben werden kann (§ 61 Abs. 2 StPO), zu informieren.
+(3) Ist der Person ein Verfahrenshilfeverteidiger nach § 61 Abs. 2 StPO beigegeben, so umfasst dessen Tätigkeit erforderlichenfalls auch die Unterstützung ihres Verteidigers im Vollstreckungsstaat.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40095352","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 31","id":"NOR40221773","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Spezialität und weitere Übergabe oder Weiterlieferung**
 § 31. (1) Eine Person, die auf Grund eines von einer österreichischen Justizbehörde erlassenen Europäischen Haftbefehls an Österreich übergeben wurde, darf ohne die Zustimmung des Vollstreckungsstaats wegen einer vor ihrer Übergabe begangenen anderen Handlung, auf die sich der Europäische Haftbefehl nicht erstreckt hat, weder verfolgt noch verurteilt noch einer Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme unterworfen noch auf Grund eines weiteren Europäischen Haftbefehls an einen anderen Mitgliedstaat übergeben werden. Eine Weiterlieferung an einen Drittstaat bedarf immer der Zustimmung des Vollstreckungsstaats.
@@ -373,6 +385,7 @@ language_status: "official"
 (5) Liegen Ausnahmen nach Abs. 2 nicht vor und ersucht ein anderer Mitgliedstaat um die Vollstreckung eines Europäischen Haftbefehls, so ist dieser Haftbefehl der vollstreckenden Justizbehörde mit dem Ersuchen um Erteilung der Zustimmung zur weiteren Übergabe zu übermitteln. Das Ersuchen kann mit dem Hinweis versehen werden, dass eine Zustimmung als erteilt angenommen wird, wenn die vollstreckende Justizbehörde nicht binnen 30 Tagen nach Eingang des Ersuchens eine Entscheidung oder sonstige Antwort übermittelt.
 (6) Ersucht ein Drittstaat um die Auslieferung der übergebenen Person, so hat das Gericht auf Antrag der Staatsanwaltschaft die vollstreckende Justizbehörde immer um ihre Zustimmung zu dieser Weiterlieferung zu ersuchen, sofern die Zustimmung des Vollstreckungsstaats nicht nach Abs. 7 als erteilt gilt. Dieses Ersuchen hat das Gericht vor der Vorlage der Akten an den Bundesminister für Justiz nach § 32 Abs. 4 ARHG oder vor seiner Entscheidung nach § 31 ARHG zu stellen. Dem Ersuchen sind Ausfertigungen der Auslieferungsunterlagen des Drittstaats sowie ein mit der betroffenen Person aufgenommenes gerichtliches Protokoll über ihre Erklärungen zum Auslieferungsersuchen anzuschließen.
 (7) Der Bundesminister für Justiz hat durch Verordnung eine Liste jener Mitgliedstaaten zu verlautbaren, die dem Generalsekretär des Rates der Europäischen Union mitgeteilt haben, dass in ihren Beziehungen zu anderen Mitgliedstaaten, die eine gleiche Mitteilung gemacht haben, die Zustimmung zur weiteren Verfolgung, Verurteilung oder Vollstreckung einer Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme oder zur Übergabe an einen anderen Mitgliedstaat als erteilt gilt, sofern die vollstreckende Justizbehörde im Einzelfall in ihrer Übergabeentscheidung keine anders lautende Erklärung abgibt.
+(8) Wurde die betroffene Person zuvor von einem Drittstaat nach Österreich ausgeliefert und stehen der weiteren Übergabe die Bestimmungen der Spezialität oder Bedingungen entgegen, die der Drittstaat anlässlich der Auslieferung gestellt hat und die die Republik Österreich übernommen hat, so hat die Staatsanwaltschaft unverzüglich die ausstellende Justizbehörde unter Hinweis auf das der Übergabe entgegenstehende Hindernis um die Übermittlung der für die Erwirkung der Auslieferung erforderlichen Unterlagen unter Anschluss einer Übersetzung in eine vom Drittstaat akzeptierte Sprache zu ersuchen. Nach deren Einlangen sind diese der Bundesministerin für Justiz zur Erwirkung der Zustimmung des Drittstaats zur Übergabe vorzulegen. Die in den §§ 20 und 21 vorgesehenen Fristen beginnen erst an dem Tag zu laufen, an dem die Spezialität oder die gestellten Bedingungen der Übergabe nicht mehr entgegenstehen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40134700","since":"2012-01-01","amended_by":"BGBl. I Nr. 134/2011"} -->
@@ -412,24 +425,17 @@ language_status: "official"
 § 35. Über die Durchlieferung entscheidet der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Inneres. Er hat seine Entscheidung unmittelbar der ersuchenden Behörde zu übermitteln.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40052011","since":"2004-05-01"} -->
+<!-- {"label":"§ 36","id":"NOR40221774","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Erwirkung der Durchlieferung**
-§ 36. (1) Besteht auf Grund eines von einem inländischen Gericht erlassenen Europäischen Haftbefehls Anlass zur Durchlieferung durch einen Mitgliedstaat, so hat das Gericht die in § 34 bezeichneten Unterlagen der zuständigen Behörde dieses Mitgliedstaats mit dem Ersuchen um Bewilligung zu übermitteln. Der Bundesminister für Justiz hat durch Verordnung eine Liste der für die Entgegennahme von Ersuchen um Durchlieferung zuständigen Behörden der Mitgliedstaaten zu verlautbaren.
-(2) Besteht Anlass, einen Mitgliedstaat auf Grund eines Auslieferungsersuchens um die Durchlieferung einer Person aus einem Drittstaat zu ersuchen, so hat das Gericht dem Bundesministerium für Justiz die in § 34 bezeichneten Unterlagen zur Erwirkung der Durchlieferung vorzulegen.
+§ 36. (1) Besteht auf Grund eines inländischen Europäischen Haftbefehls Anlass zur Durchlieferung durch einen Mitgliedstaat, so hat das Gericht oder die Staatsanwaltschaft die in § 34 bezeichneten Unterlagen der zuständigen Behörde dieses Mitgliedstaats mit dem Ersuchen um Bewilligung zu übermitteln. Der Bundesminister für Justiz hat durch Verordnung eine Liste der für die Entgegennahme von Ersuchen um Durchlieferung zuständigen Behörden der Mitgliedstaaten zu verlautbaren.
+(2) Besteht Anlass, einen Mitgliedstaat auf Grund eines Auslieferungsersuchens um die Durchlieferung einer Person aus einem Drittstaat zu ersuchen, so sind dem Bundesministerium für Justiz die in § 34 bezeichneten Unterlagen zur Erwirkung der Durchlieferung vorzulegen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40052012","since":"2004-05-01"} -->
 
 **Kosten der Durchlieferung**
 § 37. Ein Ersatz für die Kosten einer Durchlieferung durch das Gebiet der Republik Österreich ist vom ersuchenden Mitgliedstaat nur zu verlangen, wenn dieser nicht die Kosten eines gleichartigen österreichischen Ersuchens selbst tragen würde. Über die Gegenseitigkeit ist im Zweifelsfall eine Auskunft des Bundesministers für Justiz einzuholen.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR40052013","since":"2004-05-01"} -->
-
-**Verhältnis zu sonstigen internationalen Verpflichtungen**
-§ 38. (1) Die Verpflichtungen der Republik Österreich aus dem Römischen Statut des Internationalen Strafgerichtshofs, BGBl. III Nr. 180/2002, sowie die Bestimmungen der Bundesgesetze über die Zusammenarbeit mit den internationalen Gerichten, BGBl. Nr. 263/1996, und über die Zusammenarbeit mit dem Internationalen Strafgerichtshof, BGBl. III Nr. 135/2002, bleiben unberührt.
-(2) Die Verpflichtungen der Republik Österreich zur Beachtung des Grundsatzes der Spezialität sowie anderer völkerrechtlicher Bedingungen, die ein Drittstaat anlässlich der Auslieferung der betroffenen Person an Österreich gestellt hat, bleiben unberührt. Stehen solche Gründe der Vollstreckung eines Europäischen Haftbefehls entgegen, so hat der Untersuchungsrichter unverzüglich dem Bundesministerium für Justiz jene Unterlagen vorzulegen, die zur Erwirkung der Zustimmung des Drittstaats zur Übergabe erforderlich sind. Die in den §§ 20 und 21 vorgesehenen Fristen beginnen erst an dem Tag zu laufen, an dem der Grundsatz der Spezialität oder andere völkerrechtliche Bedingungen der Übergabe nicht mehr entgegen stehen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40166629","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
@@ -451,12 +457,12 @@ language_status: "official"
 (2) Die Bundesministerin für Justiz hat durch Verordnung zu verlautbaren, welche Mitgliedstaaten eine Erklärung nach Abs. 1 Z 2 abgegeben haben.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40134702","since":"2012-01-01","amended_by":"BGBl. I Nr. 134/2011"} -->
+<!-- {"label":"§ 40","id":"NOR40221775","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Unzulässigkeit der Vollstreckung**
 § 40. Die Vollstreckung einer von einem Gericht eines anderen Mitgliedstaats rechtskräftig verhängten Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme ist auch bei Vorliegen der Voraussetzungen nach § 39 Abs. 1 unzulässig,
 - 1. wenn die dem Urteil zugrunde liegende Tat nach österreichischem Recht nicht gerichtlich strafbar ist; für fiskalische strafbare Handlungen ist § 12 sinngemäß anzuwenden;
-- 2. wenn zum Zeitpunkt des Einlangens der in § 41a Abs. 1 angeführten Unterlagen beim zuständigen Gericht weniger als sechs Monate der verhängten Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme zu vollstrecken sind;
+- 2. wenn zum Zeitpunkt des Einlangens der in § 41a Abs. 1 angeführten Unterlagen beim zuständigen Gericht weniger als sechs Monate der verhängten Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme zu vollstrecken sind , wobei mehrere Freiheitsstrafen oder ihre zu vollstreckenden Reste zusammenzurechnen sind;
 - 3. wenn die dem Urteil zugrunde liegende Tat zur Gänze oder zu einem großen oder wesentlichen Teil im Inland oder an Bord eines österreichischen Schiffs oder Luftfahrzeugs begangen wurde und die Staatsanwaltschaft entschieden hat, das Verfahren wegen derselben Tat einzustellen oder die Person sonst außer Verfolgung zu setzen;
 - 4. wenn gegen den Verurteilten wegen der dem Urteil zugrunde liegenden Tat ein rechtskräftiges Urteil im Inland oder ein rechtskräftiges, bereits vollstrecktes Urteil in einem anderen Staat ergangen ist;
 - 5. wenn die dem Urteil zugrunde liegende Tat von einer Person begangen wurde, die nach österreichischem Recht zur Zeit der Tat strafunmündig war;
@@ -624,7 +630,7 @@ ist die zuständige Behörde des Ausstellungsstaats um Nachreichung, Vervollstä
 § 42a. Der Anstaltsleiter hat mit einem Verurteilten, bei dem die Voraussetzungen nach § 42 vorliegen oder voraussichtlich vorliegen werden, ohne unnötigen Aufschub nach seiner Einlieferung eine Niederschrift über dessen Erklärung zur Erwirkung der Vollstreckung der verhängten Freiheitsstrafe oder der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme im Vollstreckungsstaat aufzunehmen. In der Niederschrift ist der genaue Wohnsitz oder der ständige Aufenthalt des Verurteilten im Vollstreckungsstaat festzuhalten und gegebenenfalls anzugeben, ob gegen den Verurteilten aufgrund des inländischen Urteils bereits ein Ausweisungsbescheid oder eine Abschiebungsanordnung erlassen oder ein Aufenthaltsverbot verhängt wurde. Die Niederschrift ist dem Bundesministerium für Justiz zwecks Prüfung der Erwirkung der Vollstreckung vorzulegen.
 
 ## § 42b
-<!-- {"label":"§ 42b","id":"NOR40166633","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+<!-- {"label":"§ 42b","id":"NOR40221776","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Befassung eines anderen Mitgliedstaats**
 § 42b. (1) Nach Vorlage der in § 42a angeführten Unterlage durch den Anstaltsleiter hat das Bundesministerium für Justiz zu prüfen, ob die Voraussetzungen nach § 42 vorliegen oder voraussichtlich vorliegen werden. Gegebenenfalls ist die Veranlassung der Vollstreckung der verhängten Freiheitsstrafe oder der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme durch die zuständige Behörde des Vollstreckungsstaats zu erwirken.
@@ -639,7 +645,7 @@ zu übermitteln.
 (5) Wenn die zuständige Behörde des Vollstreckungsstaats die Bescheinigung nicht als ausreichend für die Entscheidung über die Vollstreckung erachtet, so ist ihr über entsprechendes Ersuchen eine Übersetzung des Urteils oder der wesentlichen Teile desselben in die Amtssprache oder eine der Amtssprachen des Vollstreckungsstaats oder in eine andere von diesem akzeptierte Amtssprache der Organe der Europäischen Union zu übermitteln; die gegebenenfalls zu übersetzenden wesentlichen Teile des Urteils werden dabei im Rahmen von Konsultationen durch die zuständige Behörde des Vollstreckungsstaats bekannt gegeben. Ein Ersuchen um Übersetzung des Urteils oder der wesentlichen Teile desselben kommt nur in Betracht, wenn vom Vollstreckungsstaat eine entsprechende Erklärung abgegeben wurde.
 (6) Ein Ersuchen der zuständigen Behörde des Vollstreckungsstaats oder des Verurteilten um Übermittlung der in Abs. 4 angeführten Unterlagen begründet keine Verpflichtung zu deren Übermittlung.
 (7) Wenn die zuständige Behörde des Vollstreckungsstaats nach Übermittlung der in Abs. 4 angeführten Unterlagen eine begründete Stellungnahme übermittelt, wonach die Vollstreckung der verhängten Freiheitsstrafe oder der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme im Vollstreckungsstaat in den Fällen nach § 42 Abs. 1 Z 1 und 2 nicht der Erleichterung der Resozialisierung und der Wiedereingliederung des Verurteilten in die Gesellschaft dient, so hat das Bundesministerium für Justiz zu prüfen, ob Anlass zur Zurückziehung der Bescheinigung (Anhang VII) besteht. Vom Ergebnis der Prüfung ist die zuständige Behörde des Vollstreckungsstaats unter Angabe der Gründe in Kenntnis zu setzen.
-(7a) Wurde die Freiheitsstrafe oder die mit Freiheitsentziehung verbundene vorbeugende Maßnahme wegen mehrerer Straftaten verhängt und teilt die zuständige Behörde des Vollstreckungsstaats mit, dass die Vollstreckung im Hinblick auf einzelne Taten nicht übernommen werden kann, so hat das Gericht, das zuletzt in erster Instanz erkannt hat, auf Antrag der Staatsanwaltschaft mit Beschluss festzustellen, welcher Teil der verhängten Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme auf diejenigen Straftaten entfällt, hinsichtlich derer die Vollstreckung übernommen wird. Wurde eine Freiheitsstrafe oder mit Freiheitsentziehung verbundene vorbeugende Maßnahme von mindestens fünf Jahren verhängt, so entscheidet das Landesgericht als Senat von drei Richtern (§ 31 Abs. 6 StPO). Gegen den Beschluss steht der Staatsanwaltschaft und dem Verurteilten die binnen 14 Tagen einzubringende Beschwerde an das Oberlandesgericht offen. Nach Rechtskraft des Beschlusses hat das Bundesministerium für Justiz diesen der zuständigen Behörde des Vollstreckungsstaats zu übermitteln.
+(7a) Wurde die Freiheitsstrafe oder die mit Freiheitsentziehung verbundene vorbeugende Maßnahme wegen mehrerer Straftaten verhängt und teilt die zuständige Behörde des Vollstreckungsstaats mit, dass die Vollstreckung im Hinblick auf eine bestimmte Tat nicht übernommen werden kann, so hat das Gericht, das in erster Instanz erkannt hat, auf Antrag der Staatsanwaltschaft mit Beschluss festzustellen, welcher Teil der verhängten Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme auf diejenige Straftat entfällt, hinsichtlich derer die Vollstreckung übernommen wird. Wurde eine Freiheitsstrafe oder mit Freiheitsentziehung verbundene vorbeugende Maßnahme von mindestens fünf Jahren verhängt, so entscheidet das Landesgericht als Senat von drei Richtern (§ 31 Abs. 6 StPO). Gegen den Beschluss steht der Staatsanwaltschaft und dem Verurteilten die binnen 14 Tagen einzubringende Beschwerde an das Oberlandesgericht offen. Nach Rechtskraft des Beschlusses hat das Bundesministerium für Justiz diesen der zuständigen Behörde des Vollstreckungsstaats zu übermitteln.
 (8) Auf den Geschäftsverkehr ist § 14 Abs. 1 bis 5 sinngemäß anzuwenden. Sind das Urteil und die Bescheinigung nicht auf dem Postweg übermittelt worden, so sind der zuständigen Behörde des Vollstreckungsstaats auf deren Ersuchen eine Ausfertigung oder beglaubigte Abschrift des Urteils sowie das Original der Bescheinigung auf dem Postweg nachzureichen.
 (9) Die gleichzeitige Befassung eines weiteren Mitgliedstaats mit der Vollstreckung ist unzulässig.
 (10) Von der Entscheidung über die Erwirkung der Vollstreckung im Vollstreckungsstaat ist der im Inland aufhältige Verurteilte in einer ihm verständlichen Sprache unter Verwendung des ausgefüllten Formblattes nach Anhang VIII in Kenntnis zu setzen.
@@ -664,18 +670,18 @@ zu übermitteln.
 - 3. wenn die Sanktion im Vollstreckungsstaat nicht vollstreckt werden konnte, weil der Verurteilte in diesem nicht aufgefunden werden konnte.
 
 ## § 42e
-<!-- {"label":"§ 42e","id":"NOR40154868","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 42e","id":"NOR40221777","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Durchführung der Überstellung**
 § 42e. (1) Befindet sich die verurteilte Person in Österreich, so ist sie an einem mit der zuständigen Behörde des Vollstreckungsstaats zu vereinbarenden Zeitpunkt, jedoch spätestens 30 Tage nach Rechtskraft der Entscheidung über die Vollstreckung, in den Vollstreckungsstaat zu überstellen. In den in § 42b Abs. 7a angeführten Fällen darf die Überstellung der verurteilten Person erst zu dem Zeitpunkt erfolgen, zu dem sie jenen Teil der verhängten Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme, hinsichtlich dessen die Vollstreckung nicht übernommen wird, im Inland verbüßt hat.
 (2) Ist die Überstellung innerhalb der in Abs. 1 genannten Frist aufgrund unvorhergesehener Umstände nicht möglich, so ist die zuständige Behörde des Vollstreckungsstaats unverzüglich in Kenntnis zu setzen. In einem solchen Fall erfolgt die Überstellung binnen 10 Tagen nach dem mit der zuständigen Behörde des Vollstreckungsstaats nach Wegfall des Hindernisses vereinbarten neuen Zeitpunkt.
-(3) Die Übergabe der verurteilten Person an die zuständige Behörde des Vollstreckungsstaats hat das Gericht in sinngemäßer Anwendung des § 24 zu veranlassen.
+(3) Die Übergabe der verurteilten Person an die zuständige Behörde des Vollstreckungsstaats hat das Gericht , dessen Strafe gerade vollstreckt wird, in sinngemäßer Anwendung des § 24 zu veranlassen.
 
 ## § 42f
-<!-- {"label":"§ 42f","id":"NOR40154869","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 42f","id":"NOR40221778","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Zustimmung zur Verfolgung, Verurteilung oder Strafvollstreckung wegen weiterer Straftaten**
-§ 42f. (1) Die Verfolgung oder Verurteilung des Verurteilten wegen einer vor der Übergabe begangenen anderen Handlung als derjenigen, die der Überstellung zugrunde liegt, sowie die Vollstreckung einer wegen einer derartigen Handlung verhängten Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme ist von dem Gericht, das zuletzt in erster Instanz erkannt hat, über entsprechendes Ersuchen der zuständigen Behörde des Vollstreckungsstaats, gegebenenfalls nach Maßgabe der Bestimmungen der §§ 5 Abs. 5 und 11 Z 3, zu bewilligen, wenn die Voraussetzungen für eine Übergabe nach dem II. Hauptstück dieses Bundesgesetzes vorliegen. Die Entscheidung ist spätestens 30 Tage nach Einlangen des Ersuchens zu treffen.
+§ 42f. (1) Die Verfolgung oder Verurteilung des Verurteilten wegen einer vor der Übergabe begangenen anderen Handlung als derjenigen, die der Überstellung zugrunde liegt, sowie die Vollstreckung einer wegen einer derartigen Handlung verhängten Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme ist von dem Gericht, dessen Strafe bei Einlangen eines Ersuchens vollstreckt wird oder zuletzt vollstreckt wurde, über entsprechendes Ersuchen der zuständigen Behörde des Vollstreckungsstaats, gegebenenfalls nach Maßgabe der Bestimmung des § 11 Z 3, zu bewilligen, wenn die Voraussetzungen für eine Übergabe nach dem II. Hauptstück dieses Bundesgesetzes vorliegen. Die Entscheidung ist spätestens 30 Tage nach Einlangen des Ersuchens zu treffen.
 (2) Das Ersuchen hat die in Betracht kommenden Angaben eines Europäischen Haftbefehls nach Anhang II zu enthalten und ist vorbehaltlich der Bestimmung des § 30 Abs. 3 mit einer Übersetzung in die deutsche Sprache zu versehen.
 
 ## § 42g
@@ -752,7 +758,7 @@ zu übermitteln.
 § 52. Eine von einem Gericht eines anderen Mitgliedstaates rechtskräftig ausgesprochene vermögensrechtliche Anordnung (§ 2 Z 11) wird nach den Bestimmungen dieses Abschnitts vollstreckt.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40154873","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 52a","id":"NOR40221770","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Unzulässigkeit der Vollstreckung**
 § 52a. (1) Die Vollstreckung der vermögensrechtlichen Anordnung eines anderen Mitgliedstaates durch ein österreichisches Gericht ist unzulässig,
@@ -773,7 +779,7 @@ vermögensrechtliche Anordnung im Inland oder eine endgültige, bereits vollstre
   - aa) ausdrücklich erklärt hat, keine Neudurchführung der Verhandlung zu beantragen oder kein Rechtmittel zu ergreifen; oder
   - bb) innerhalb der bestehenden Fristen keine Neudurchführung der Verhandlung beantragt oder kein Rechtsmittel ergriffen hat.
 - 9. soweit die vermögensrechtliche Anordnung einen erweiterten Verfall umfasst, der nach § 20b StGB nicht ausgesprochen werden könnte;
-- 10. wenn objektive Anhaltspunkte dafür vorliegen, dass die Entscheidung unter Verletzung von Grundrechten oder wesentlicher Rechtsgrundsätze im Sinne von Art. 6 des Vertrags über die Europäische Union zustande gekommen ist, insbesondere die vermögensrechtliche Anordnung zum Zwecke der Bestrafung des Betroffenen aus Gründen seines Geschlechts, seiner Rasse, Religion, ethnischen Herkunft, Staatsangehörigkeit, Sprache, politischen Überzeugung oder sexuellen Ausrichtung getroffen wurde und der Betroffene keine Möglichkeit hatte, diesen Umstand vor dem Europäischen Gerichtshof für Menschenrechte oder vor dem Gerichtshof der Europäischen Gemeinschaften geltend zu machen.
+- 10. wenn objektive Anhaltspunkte dafür vorliegen, dass die Entscheidung unter Verletzung von Grundrechten oder wesentlicher Rechtsgrundsätze im Sinne von Art. 6 des Vertrags über die Europäische Union zustande gekommen ist, insbesondere die vermögensrechtliche Anordnung zum Zwecke der Bestrafung des Betroffenen aus Gründen seines Geschlechts, seiner Rasse, Religion, ethnischen Herkunft, Staatsangehörigkeit, Sprache, politischen Überzeugung oder sexuellen Ausrichtung getroffen wurde und der Betroffene keine Möglichkeit hatte, diesen Umstand vor dem Europäischen Gerichtshof für Menschenrechte oder vor dem Gerichtshof der Europäischen Union geltend zu machen.
 (2) In Abgaben-, Steuer-, Zoll- und Währungsangelegenheiten darf die Vollstreckung der vermögensrechtlichen Anordnung nicht mit der Begründung abgelehnt werden, dass das österreichische Recht keine gleichartigen Abgaben oder Steuern vorschreibt oder keine gleichartigen Abgaben-, Steuer-, Zoll- und Währungsbestimmungen enthält wie das Recht des Entscheidungsstaates.
 
 ## § 52b
@@ -926,7 +932,7 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 Keine Geldsanktionen sind vermögensrechtliche Anordnungen (§ 2 Z 11) sowie Erkenntnisse über privatrechtliche Ansprüche.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40134709","since":"2012-01-01","amended_by":"BGBl. I Nr. 134/2011"} -->
+<!-- {"label":"§ 53a","id":"NOR40221771","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Unzulässigkeit der Vollstreckung**
 § 53a. Die Vollstreckung der Entscheidung eines anderen Mitgliedstaates, mit der eine Geldsanktion ausgesprochen worden ist, durch ein österreichisches Gericht ist unzulässig,
@@ -948,7 +954,7 @@ Keine Geldsanktionen sind vermögensrechtliche Anordnungen (§ 2 Z 11) sowie Erk
   - aa) ausdrücklich erklärt hat, keine Neudurchführung der Verhandlung zu beantragen oder kein Rechtsmittel zu ergreifen; oder
   - bb) innerhalb der bestehenden Fristen keine Neudurchführung der Verhandlung beantragt oder kein Rechtsmittel ergriffen hat.
 - 10a. wenn die Entscheidung in Abwesenheit des Betroffenen ergangen ist, es sei denn, dass dieser nach ausdrücklicher Unterrichtung über das Verfahren und die Möglichkeit, zu der Verhandlung persönlich zu erscheinen, ausdrücklich erklärt hat, auf das Recht auf mündliche Anhörung zu verzichten und kein Rechtsmittel gegen die Entscheidung zu ergreifen.
-- 11. wenn objektive Anhaltspunkte dafür vorliegen, dass die Entscheidung unter Verletzung von Grundrechten oder wesentlicher Rechtsgrundsätze im Sinne von Art. 6 des Vertrags über die Europäische Union zustande gekommen ist, insbesondere die Geldsanktion zum Zwecke der Bestrafung des Betroffenen aus Gründen seines Geschlechts, seiner Rasse, Religion, ethnischen Herkunft, Staatsangehörigkeit, Sprache, politischen Überzeugung oder sexuellen Ausrichtung verhängt worden ist, und der Betroffene keine Möglichkeit hatte, diese Umstände vor dem Europäischen Gerichtshof für Menschenrechte oder vor dem Gerichtshof der Europäischen Gemeinschaften geltend zu machen.
+- 11. wenn objektive Anhaltspunkte dafür vorliegen, dass die Entscheidung unter Verletzung von Grundrechten oder wesentlicher Rechtsgrundsätze im Sinne von Art. 6 des Vertrags über die Europäische Union zustande gekommen ist, insbesondere die Geldsanktion zum Zwecke der Bestrafung des Betroffenen aus Gründen seines Geschlechts, seiner Rasse, Religion, ethnischen Herkunft, Staatsangehörigkeit, Sprache, politischen Überzeugung oder sexuellen Ausrichtung verhängt worden ist, und der Betroffene keine Möglichkeit hatte, diese Umstände vor dem Europäischen Gerichtshof für Menschenrechte oder vor dem Gerichtshof der Europäischen Union geltend zu machen.
 
 ## § 53b
 <!-- {"label":"§ 53b","id":"NOR40138714","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
@@ -1124,14 +1130,14 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 (3) Gibt es im Fall des Abs. 1 Z 1 keine Maßnahme, mit der das gleiche Ergebnis erzielt werden kann wie mit der Durchführung der in der Europäischen Ermittlungsanordnung genannten Maßnahme, so ist der ausstellenden Behörde mitzuteilen, dass es nicht möglich war, die Europäische Ermittlungsanordnung zu vollstrecken.
 
 ## § 55c
-<!-- {"label":"§ 55c","id":"NOR40202784","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 55c","id":"NOR40221785","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Zuständigkeit**
 § 55c. (1) Für das Verfahren zur Vollstreckung einer Europäischen Ermittlungsanordnung ist jene Staatsanwaltschaft zuständig, in deren Sprengel die begehrte Maßnahme durchzuführen ist.
 (2) Handelt es sich um eine Europäische Ermittlungsanordnung, die auf die Durchführung einer grenzüberschreitenden Observation oder einer kontrollierten Lieferung gerichtet ist, so ist jene Staatsanwaltschaft zuständig, in deren Sprengel voraussichtlich die Grenze überschritten werden wird oder von deren Sprengel aus die Observation oder kontrollierte Lieferung ausgehen soll; im Fall einer Observation in einem nach Österreich fliegenden Luftfahrzeug aber die Staatsanwaltschaft, in deren Sprengel der Ort der Landung liegt. Für Unterrichtungen (Anhang XIX) ist jene Staatsanwaltschaft zuständig, in deren Sprengel sich die überwachte Person zum Zeitpunkt der Überwachung aufgehalten hat, aufhält oder aufhalten wird. Ist eine Zuständigkeit danach nicht feststellbar, so ist die Staatsanwaltschaft Wien zuständig.
-(3) Richtet sich die Europäische Ermittlungsanordnungen auf die Übermittlung von Auskünften über das Hauptverfahren oder über die Vollstreckung der ausgesprochenen Strafe oder einer vorbeugenden Maßnahme, so ist das erkennende Gericht zuständig. Gleiches gilt für die Überlassung von Akten oder die Durchführung von Vernehmungen, soweit im inländischen Verfahren bereits Anklage eingebracht worden ist und die Vollstreckung der Europäischen Ermittlungsanordnung mit dem inländischen Verfahren im Zusammenhang steht. Über die Vollstreckung hat in diesem Fall der Einzelrichter (§ 31 Abs. 1 Z 1 StPO) zu entscheiden.
+(3) Richtet sich die Europäische Ermittlungsanordnungen auf die Übermittlung von Auskünften über das Hauptverfahren oder über die Vollstreckung der ausgesprochenen Strafe oder einer vorbeugenden Maßnahme, so ist das erkennende Gericht zuständig. Gleiches gilt für die Überlassung von Akten oder die Durchführung von Vernehmungen, soweit im inländischen Verfahren bereits Anklage eingebracht worden ist und die Vollstreckung der Europäischen Ermittlungsanordnung mit dem inländischen Verfahren im Zusammenhang steht. Im Fall der Vernehmung ist der Einzelrichter (§ 31 Abs. 1 Z 1 StPO) zuständig.
 (4) Für die Entscheidung über die Vollstreckung einer in § 55g Abs. 1 genannten Europäischen Ermittlungsanordnung ist der Einzelrichter des in § 16 StVG bezeichneten Gerichts, ansonsten das Gericht, auf dessen Anordnung die Haft beruht, zuständig.
-(5) Liegt der Europäischen Ermittlungsanordnung eine Handlung zu Grunde, die nach innerstaatlichen Rechtsvorschriften als ein in die Zuständigkeit der Verwaltungsbehörden fallendes Verwaltungsvergehen oder als ein in die Zuständigkeit der Finanzstrafbehörden fallendes Finanzvergehen zu beurteilen ist, so ist das Verfahren der nach den innerstaatlichen Rechtsvorschriften zuständigen Behörde abzutreten.
+(5) Liegt der Europäischen Ermittlungsanordnung eine Handlung zu Grunde, die nach innerstaatlichen Rechtsvorschriften als eine in die Zuständigkeit der Verwaltungsbehörden fallende Verwaltungsübertretung oder als ein in die Zuständigkeit der Finanzstrafbehörden fallendes Finanzvergehen zu beurteilen ist, so ist das Verfahren der nach den innerstaatlichen Rechtsvorschriften zuständigen Behörde abzutreten.
 
 ## § 55d
 <!-- {"label":"§ 55d","id":"NOR40202785","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
@@ -1301,12 +1307,10 @@ ist die ausstellende Behörde um Nachreichung, Vervollständigung oder ergänzen
 (4) §§ 55c, 55e Abs. 1 bis 4 und 55k gelten sinngemäß.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR40202765","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 57a","id":"NOR40221786","since":"2020-06-01"} -->
 
 **Zustimmung zur Übermittlung von Daten und Ergebnissen einer Ermittlung durch die Sicherheitsbehörden oder Finanzstrafbehörden**
-§ 57a. (1) Die Staatsanwaltschaft (Abs. 5) hat einer inländischen Sicherheitsbehörde oder Finanzstrafbehörde über deren Ersuchen zu genehmigen, der zuständigen Sicherheitsbehörde oder Finanzstrafbehörde eines anderen Mitgliedstaats auf deren Ersuchen Daten und sonstige Ergebnisse aus einem inländischen Strafverfahren, die ihr berichtet (§ 100 StPO) wurden, ohne Vorliegen eines Rechtshilfeersuchens einer Justizbehörde oder einer Europäischen Ermittlungsanordnung zu übermitteln,
-- 1. wenn sich das Ersuchen auf eine Straftat bezieht, die nach österreichischem Recht mit einer Freiheitsstrafe oder mit einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme im Höchstmaß von mehr als einem Jahr bedroht ist, und
-- 2. wenn dadurch weder der Zweck laufender Ermittlungen noch die Sicherheit von Personen gefährdet erscheint.
+§ 57a. (1) Die Staatsanwaltschaft (Abs. 5) hat einer inländischen Sicherheitsbehörde oder Finanzstrafbehörde über deren Ersuchen zu genehmigen, der zuständigen Sicherheitsbehörde oder Finanzstrafbehörde eines anderen Mitgliedstaats auf deren Ersuchen Daten und sonstige Ergebnisse aus einem inländischen Strafverfahren, die ihr berichtet (§ 100 StPO) wurden, ohne Vorliegen eines Rechtshilfeersuchens einer Justizbehörde oder einer Europäischen Ermittlungsanordnung zu übermitteln, wenn dies nach § 76 Abs. 4 StPO zulässig ist.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 175/2013)
 (3) Die Übermittlung ist auch ohne Vorliegen eines Ersuchens einer Sicherheitsbehörde oder Finanzstrafbehörde eines anderen Mitgliedstaats zu genehmigen, wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass dadurch die Verfolgung einer Straftat von erheblicher Bedeutung, die einer der in Anhang I.A genannten Kategorien von Straftaten zuzuordnen ist, gefördert oder die Begehung einer solchen Straftat verhindert werden kann.
 (4) Zugleich mit der Genehmigung hat die Staatsanwaltschaft die Zustimmung zur Verwendung der übermittelten Daten und Ergebnisse einer Ermittlung als Beweismittel in einem Strafverfahren im ersuchenden Mitgliedstaat zu erteilen. Bei Daten oder sonstigen Ergebnissen aus einem inländischen Strafverfahren, die durch Ermittlungshandlungen und Beweisaufnahmen erlangt wurden, die einer gerichtlichen Bewilligung bedürfen oder vom Gericht angeordnet und durchgeführt werden, kann diese Zustimmung nur aufgrund eines Rechtshilfeersuchens einer Justizbehörde oder einer Europäischen Ermittlungsanordnung erteilt werden.
@@ -1375,44 +1379,28 @@ Kann eine unverzügliche oder fristgerechte Antwort nicht erteilt werden, so sin
 (3) Zur Verwendung der von einem österreichischen Mitglied im Ausland erlangten Informationen zu anderen als in Abs. 2 genannten Zwecken und Verfahren ist die vorherige Zustimmung jenes Mitgliedstaats einzuholen, in dem die Informationen erlangt worden sind.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40202770","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 63","id":"NOR40221787","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Vierter Unterabschnitt**
 **Eurojust**
-**Aufgaben und Ziele**
-§ 63. (1) Die Ziele, Zuständigkeiten, Aufgaben, innere Organisation und Arbeitsweise von Eurojust ergeben sich aus dem Beschluss 2002/187/JI über die Errichtung von Eurojust zur Verstärkung der Bekämpfung der schweren Kriminalität, ABl. L 2002/63, 1, in der Fassung des Beschlusses 2009/426/JI zur Stärkung von Eurojust und zur Änderung des Beschlusses 2002/187/JI über die Errichtung von Eurojust zur Verstärkung der Bekämpfung der schweren Kriminalität, ABl. L 2009/138, 14. Eurojust handelt durch seine nationalen Mitglieder oder das Kollegium.
-(2) Eurojust kann, wenn mindestens zwei Mitgliedstaaten oder ein Mitgliedstaat und ein Drittstaat von Ermittlungen oder Strafverfolgungsmaßnahmen betroffen sind,
-- 1. die Koordinierung zwischen den zuständigen Behörden fördern,
-- 2. die Zusammenarbeit zwischen den zuständigen Behörden im Rahmen der justiziellen Zusammenarbeit insbesondere nach diesem Bundesgesetz verbessern und
-- 3. durch andere Unterstützung die Wirksamkeit der Ermittlungen und Strafverfolgungsmaßnahmen erhöhen.
-(3) In Fällen der Zusammenarbeit mit einem Drittstaat, in denen
-- 1. Ersuchen des Drittstaates an die österreichischen und an die Justizbehörden eines anderen Mitgliedstaates oder
-- 2. Ersuchen einer österreichischen und einer Justizbehörde eines anderen Mitgliedstaates an den Drittstaat
-gerichtet sind, setzt die Koordinierung der Zusammenarbeit durch Eurojust die Zustimmung der Bundesministerin für Justiz voraus.
+**Durchführung der Verordnung (EU) 2018/1727**
+§ 63. Dieser Unterabschnitt dient der Durchführung der Verordnung (EU) 2018/1727.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40154885","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 64","id":"NOR40221788","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Nationales Mitglied**
-§ 64. (1) Die Bundesministerin für Justiz hat ein nationales Mitglied und einen Stellvertreter zu Eurojust zu entsenden (§ 39a des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333/1979). Diese müssen Richter oder Staatsanwälte des Dienststandes sein. Die Funktionsdauer des nationalen Mitglieds beträgt zumindest vier Jahre. Neuerliche Entsendungen sind zulässig. Wird das nationale Mitglied zum Präsidenten oder Vizepräsidenten von Eurojust gewählt, währt die Funktionsdauer zumindest solange, als es die Amtszeit erfordert. Eine vorzeitige Beendigung der Entsendung ist nur nach begründeter Mitteilung an den Rat der Europäischen Union zulässig.
-(2) Das nationale Mitglied und sein Stellvertreter unterliegen bei der Erfüllung ihrer Aufgaben den fachlichen Weisungen der Bundesministerin für Justiz und der Oberstaatsanwaltschaften; der Stellvertreter darüber hinaus auch jenen des nationalen Mitgliedes.
-(3) Das nationale Mitglied ist berechtigt,
-- 1. im unmittelbaren Geschäftsverkehr mit österreichischen Behörden, insbesondere mit den Staatsanwaltschaften und Gerichten sowie den Sicherheitsbehörden, jene Informationen einzuholen, die zur Erfüllung der Aufgaben von Eurojust beitragen können;
-- 2. innerhalb Eurojusts, insbesondere mit anderen nationalen Mitgliedern, und mit Einrichtungen der Europäischen Union, internationalen Organisationen und Strafverfolgungsbehörden der Mitgliedstaaten solche Informationen auszutauschen;
-- 3 die justizielle Zusammenarbeit insbesondere nach diesem Bundesgesetz zu erleichtern und diesbezügliche Ersuchen zu empfangen, zu übermitteln, zu überwachen oder zusätzliche Informationen zu diesen zu erteilen.
-(4) Das nationale Mitglied kann die zuständige österreichische Justizbehörde ersuchen, ein Ermittlungsverfahren einzuleiten, Ermittlungsmaßnahmen durchzuführen, andere prozessuale Verfügungen zu treffen, die Strafverfolgung zu übernehmen oder die Übernahme der Strafverfolgung zu erwirken, eine Koordinierung mit der zuständigen Behörden eines anderen Mitgliedstaates vorzunehmen, an einem Koordinierungstreffen teilzunehmen, eine gemeinsame Ermittlungsgruppe zu bilden oder bestimmte Informationen zu übermitteln; das Ersuchen ist zu begründen.
-(5) Das nationale Mitglied ist im Rahmen der Befugnisse der Staatsanwaltschaften in Abstimmung mit der zuständigen Staatsanwaltschaft berechtigt, für diese
-- 1. Ersuchen um justizielle Zusammenarbeit insbesondere nach diesem Bundesgesetz zu stellen, zu ergänzen oder zu erledigen;
-- 2. Ermittlungsmaßnahmen anzuordnen, soweit sie im Rahmen eines von Eurojust einberufenen Koordinierungstreffens, zu dem die zuständige Justizbehörde eingeladen war, erforderlich erachtet wurden.
-(6) Bei Gefahr im Verzug ist das nationale Mitglied weiters berechtigt, eine kontrollierte Lieferung (§§ 71 f) anzuordnen und im Rahmen der Befugnisse der Staatsanwaltschaften Ersuchen eines anderen Mitgliedstaates zu erledigen. Die zuständige Staatsanwaltschaft ist unverzüglich von der Anordnung oder Erledigung in Kenntnis zu setzen.
-(7) Das nationale Mitglied kann im Namen von Eurojust an der Bildung und der Tätigkeit einer Gemeinsamen Ermittlungsgruppe (§§ 60 ff) teilnehmen.
+§ 64. (1) Die Bundesministerin für Justiz hat ein nationales Mitglied, einen Stellvertreter und einen Assistenten zu Eurojust zu entsenden (§ 39a des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333/1979).
+(2) Das nationale Mitglied, sein Stellvertreter und der Assistent unterliegen bei der Erfüllung ihrer Aufgaben den fachlichen Weisungen der Bundesministerin für Justiz und der Oberstaatsanwaltschaften; der Stellvertreter und der Assistent darüber hinaus auch jenen des nationalen Mitgliedes.
+(3) Das nationale Mitglied übt seine Befugnisse nach Artikel 8 Abs. 1, 3 und 4 der Verordnung (EU) 2018/1727 im Rahmen der Zuständigkeit und Aufgaben der Staatsanwaltschaft, wie sie in der StPO vorgesehen sind, aus. Erstattet das nationale Mitglied nach Artikel 8 Abs. 5 der Verordnung (EU) 2018/1727 einen Vorschlag, so hat das Gericht oder die Staatsanwaltschaft diesen unverzüglich zu behandeln.
+(4) Das nationale Mitglied hat im Umfang der Aufgaben der Staatsanwaltschaft Zugang zu den innerstaatlichen automationsunterstützten Datenverarbeitungen; in diesem Umfang dürfen verarbeitete Daten an das nationale Mitglied übermittelt oder von diesem abgefragt werden.
+(Anm.: Abs. 5 bis 7 aufgehoben durch Art. 4 Z 36, BGBl. I Nr. 20/2020)
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40154886","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 65","id":"NOR40221789","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
-**Mitglied der gemeinsamen Kontrollinstanz**
-§ 65. (1) Der Bundesminister für Justiz hat ein aus dem Kreis der Richter des Dienststandes auszuwählendes Mitglied für die gemeinsame Kontrollinstanz zur Überwachung der Tätigkeiten von Eurojust bei der Verarbeitung personenbezogener Daten namhaft zu machen. Das Mitglied ist in der Ausübung seines Amtes unabhängig.
-(2) Die Funktionsdauer beträgt drei Jahre, gerechnet vom Tag der Namhaftmachung beim Generalsekretariat des Rates und bei Eurojust. Eine abermalige Namhaftmachung ist zulässig. Ist das Mitglied am Ende seiner Funktionsdauer ständiges Mitglied der gemeinsamen Kontrollinstanz, verlängert sich seine Funktionsdauer bis zu seinem Ausscheiden als ständiges Mitglied. Nach dem Ende der Funktionsdauer bleibt das Mitglied für die Behandlung jener Beschwerden zuständig, an deren Überprüfung es zuvor teilgenommen hat. Vor Ablauf der Funktionsdauer kann das Mitglied gegen seinen Willen nur unter den Voraussetzungen für eine Versetzung, eine Suspendierung oder einen Amtsverlust nach dem Richterdienstgesetz und nach dem darin vorgesehenen Verfahren abberufen werden.
+**Weiterübermittlung von personenbezogenen Daten durch Eurojust**
+§ 65. Die Erteilung der Zustimmung zu einer Weiterübermittlung von personenbezogenen Daten (Art. 47 Abs. 5 der Verordnung (EU) 2018/1727), die zuvor von einer österreichischen Justizbehörde übermittelt wurden, obliegt der zuständigen Justizbehörde.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40052041","since":"2004-05-01"} -->
@@ -1421,52 +1409,25 @@ gerichtet sind, setzt die Koordinierung der Zusammenarbeit durch Eurojust die Zu
 § 66. Eine österreichische Justizbehörde kann sich im Rahmen eines inländischen Strafverfahrens im unmittelbaren Geschäftsverkehr an das nationale Mitglied wenden und Ersuchen um Unterstützung nach Maßgabe der Zuständigkeit von Eurojust stellen. Sicherheitsbehörden haben Ersuchen im Wege der zuständigen Justizbehörde zu stellen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40154887","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 67","id":"NOR40221790","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Verständigungspflichten**
-§ 67. (1) Während der Dauer des Ermittlungsverfahrens hat die Staatsanwaltschaft, nach Einbringung der Anklage das Gericht, das nationale Mitglied schriftlich und ohne unnötige Verzögerung zu verständigen:
-- 1. von der Bildung einer Gemeinsamen Ermittlungsgruppe und über deren Ergebnis;
-- 2. wenn Ersuchen um justizielle Zusammenarbeit an mindestens zwei Mitgliedstaaten gerichtet wurden und:
-  - a) die zugrundeliegende Tat im ersuchenden Mitgliedstaat bzw. Ausstellungsstaat mit einer Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme im Höchstmaß von mindestens fünf Jahren bedroht ist und folgende Taten betrifft:
-    - aa) Menschenhandel,
-    - bb) sexuelle Ausbeutung von Kindern und Kinderpornographie,
-    - cc) Handel mit Suchtgiften oder neuen psychoaktiven Substanzen,
-    - dd) Handel mit Feuerwaffen oder Teilen davon oder Munition,
-    - ee) Korruption,
-    - ff) Betrug zum Nachteil der finanziellen Interessen der Europäischen Union,
-    - gg) Geldfälschung,
-    - hh) Geldwäsche,
-    - ii) Angriffe auf Informationssysteme;
-  - b) der Verdacht besteht, dass die Tat unter Beteiligung einer kriminellen Vereinigung erfolgte oder
-  - c) der Verdacht besteht, dass die Tat gravierende länderübergreifende Ausmaße oder Auswirkungen auf Ebene der Europäischen Union hat oder von der Tat weitere Mitgliedstaaten betroffen sind;
-- 3. vom Auftreten oder wahrscheinlichen Auftreten von parallelen Verfahren (§ 59a Abs. 1);
-- 4. von der Anordnung einer kontrollierten Lieferung, die mindestens drei Staaten, davon mindestens zwei Mitgliedstaaten, betrifft;
-- 5. von wiederholten Weigerungen, bestimmte Ersuchen zu erledigen, oder sonst vermehrt auftretenden Schwierigkeiten in der justiziellen Zusammenarbeit mit einem bestimmten Mitgliedstaat.
-(2) Die Pflicht zur Verständigung entfällt, soweit dadurch österreichische Sicherheitsinteressen beeinträchtigt oder die Sicherheit von Personen gefährdet würden.
-(3) Die Verständigungen enthalten zumindest den in Anhang XIV vorgesehenen Mindestinhalt. Von Eurojust zu diesem Zweck erstellte Formblätter sind von den Gerichten und Staatsanwaltschaften zu verwenden.
-
-## § 68
-<!-- {"label":"§ 68","id":"NOR40154888","since":"2013-08-01"} -->
-
-**Behandlung von Ersuchen und Stellungnahmen von Eurojust**
-§ 68. (1) Ersuchen des nationalen Mitgliedes (§ 64 Abs. 4) oder des Kollegiums von Eurojust sowie Stellungnahmen des Kollegiums von Eurojust sind ohne unnötige Verzögerung zu behandeln. Beabsichtigt die Staatsanwaltschaft, einem Ersuchen oder einer Stellungnahme nicht stattzugeben, so ist nach § 8 Abs. 1 des Staatsanwaltschaftsgesetzes (StAG), BGBl. Nr. 164/1986, vorzugehen. Das Gericht hat auf Antrag der Staatsanwaltschaft eine solche Ablehnung mit Beschluss auszusprechen. Eine rechtskräftige Ablehnung ist dem Bundesministerium für Justiz mitzuteilen.
-(2) Die Ablehnung eines Ersuchens oder einer Stellungnahme ist zu begründen. Würden jedoch durch die Begründung österreichische Sicherheitsinteressen beeinträchtigt oder die Sicherheit von Personen gefährdet, so ist anstelle einer inhaltlichen Begründung der Hinweis zu geben, dass operative Gründe für die Ablehnung vorliegen.
+§ 67. (1) Die in Artikel 21 der Verordnung (EU) 2018/1727 vorgesehenen Verständigungspflichten sind für die Dauer des Ermittlungsverfahrens von der Staatsanwaltschaft und nach Einbringung der Anklage vom Gericht wahrzunehmen.
+(2) Die Eurojust-Anlaufstelle in Terrorismusfragen (§ 68a Abs. 1 Z 3) hat Eurojust von der Einleitung und der Art der Beendigung eines Strafverfahrens sowie von der Einbringung einer Anklage wegen Taten nach §§ 278b bis 278g und 282a StGB zu informieren, wenn zumindest ein weiterer Mitgliedstaat betroffen ist oder betroffen sein könnte. Die Information an Eurojust hat zumindest Daten zur Identifizierung des Beschuldigten, des Verbandes und der terroristischen Organisation, Angaben zur Straftat und zum Sachverhalt und gegebenenfalls Angaben zu Europäischen Ermittlungsanordnungen oder Rechtshilfeersuchen, die an einen oder von einem anderen Mitgliedstaat übermittelt wurden, und das jeweilige Ergebnis zu enthalten.
+(3) Können die in § 20 Abs. 4 und § 21 Abs. 2 vorgesehenen Fristen aufgrund außergewöhnlicher Umstände nicht eingehalten werden, so hat die Staatsanwaltschaft das nationale Mitglied unter Angabe dieser Umstände zu verständigen.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40154904","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 68a","id":"NOR40221791","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Nationales Eurojust-Koordinierungssystem**
-§ 68a. (1) Am nationalen Eurojust-Koordinierungssystem nehmen folgende Anlauf- und Kontaktstellen teil:
+§ 68a. Am nationalen Eurojust-Koordinierungssystem nehmen folgende Anlauf- und Kontaktstellen teil:
 - 1. die im Bundesministerium für Justiz eingerichtete nationale Eurojust-Anlaufstelle,
 - 2. die im Bundesministerium für Justiz eingerichtete nationale Anlaufstelle für das EJN und die in den Sprengeln der Oberstaatsanwaltschaften eingerichteten weiteren Kontaktstellen des EJN (§ 70),
-- 3. die im Sprengel der Oberstaatsanwaltschaft Wien eingerichtete nationale Eurojust-Anlaufstelle in Terrorismusfragen,
+- 3. die im Bundesministerium für Justiz eingerichtete nationale Eurojust-Anlaufstelle in Terrorismusfragen,
 - 4. die im Bundesministerium für Justiz eingerichtete Kontaktstelle des Netzes Gemeinsamer Ermittlungsgruppen,
 - 5. die im Bundesministerium für Justiz eingerichtete Anlaufstelle nach dem Beschluss 2002/494/JI zur Einrichtung eines Europäischen Netzes von Anlaufstellen betreffend Personen, die für Völkermord, Verbrechen gegen die Menschlichkeit und Kriegsverbrechen verantwortlich sind, ABl. L 2002/167, 1,
 - 6. die im Bundeskriminalamt eingerichtete Kontaktstelle nach dem Beschluss 2007/845/JI über die Zusammenarbeit zwischen den Vermögensabschöpfungsstellen der Mitgliedstaaten auf dem Gebiet des Aufspürens und der Ermittlung von Erträgen aus Straftaten oder anderen Vermögensgegenständen im Zusammenhang mit Straftaten, ABl. L 2008/301, 3 und
 - 7. die in der Zentralen Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (§ 20a StPO) und im Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung eingerichteten Kontaktstellen nach dem Beschluss 2008/852/JI über ein Kontaktstellennetz zur Korruptionsbekämpfung, ABl. L 2008/301, 38.
-(2) Das nationale Eurojust-Koordinierungssystem unterstützt Eurojust bei der Wahrnehmung seiner Aufgaben, insbesondere durch Förderung einer Form der Verständigung (§ 67), die sicher ist und die Aufnahme in das bei Eurojust eingerichtete Fallbearbeitungssystem ermöglicht, oder durch Mitwirkung an der Abgrenzung der Zuständigkeiten zwischen Eurojust und dem EJN.
-(3) Die Tätigkeit des nationalen Eurojust-Koordinierungssystems wird von der nationalen Eurojust-Anlaufstelle im Bundesministerium für Justiz sichergestellt.
-(4) Den justiziellen Anlauf- und Kontaktstellen ist Zugang zu dem bei Eurojust eingerichteten Fallbearbeitungssystem zu verschaffen.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40202771","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
@@ -1781,6 +1742,12 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 **Wirkung der Übernahme der Überwachung**
 § 97. Nach erfolgter Übernahme der Überwachung durch den Vollstreckungsstaat richten sich die weiteren Maßnahmen vorbehaltlich der Regelung des § 98 nach dem Recht des Vollstreckungsstaats.
 
+## § 97a
+<!-- {"label":"§ 97a","id":"NOR40221764","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
+
+**Verständigung nach Übernahme der Überwachung durch den Vollstreckungsstaat**
+§ 97a. Das Gericht hat die zuständige Behörde des Vollstreckungsstaats auf die in § 14 Abs. 3 vorgesehene Weise unverzüglich in den in § 91 Abs. 2 angeführten Fällen zu verständigen.
+
 ## § 98
 <!-- {"label":"§ 98","id":"NOR40154922","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
 
@@ -1992,7 +1959,7 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 § 119. Nach Übernahme der Überwachung durch den Vollstreckungsstaat richten sich die weiteren Maßnahmen vorbehaltlich der Regelung des § 120 nach dem Recht des Vollstreckungsstaats.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40154944","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 120","id":"NOR40221792","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **Fortsetzung der Überwachung im Inland**
 § 120. (1) Die Fortsetzung der Überwachung im Inland ist in folgenden Fällen zulässig:
@@ -2001,7 +1968,7 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 - 3. in den Fällen entsprechend § 109 Abs. 2 Z 2;
 - 4. nach Ablauf des von der zuständigen Behörde des Vollstreckungsstaats mitgeteilten höchstzulässigen Zeitraums für die Überwachung, sofern dem Ersuchen um Fortsetzung der Überwachung von dieser nicht entsprochen wird;
 - 5. nach Beendigung der Überwachung gemäß § 112 Abs. 2, 3, oder 4.
-(2) In den in Abs. 1 angeführten Fällen ist die zuständige Behörde des Anordnungsstaats zu konsultieren, um jede Unterbrechung der Überwachung nach Möglichkeit zu vermeiden.
+(2) In den in Abs. 1 angeführten Fällen ist die zuständige Behörde des Vollstreckungsstaats zu konsultieren, um jede Unterbrechung der Überwachung nach Möglichkeit zu vermeiden.
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR40154945","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
@@ -2305,102 +2272,11 @@ Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen 
 (Anm.: Anhang III ist als PDF dokumentiert.)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40052056","since":"2004-05-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40221795","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
 
 **ANHANG IV**
-**VEREINBARUNG ÜBER DIE BILDUNG EINER GEMEINSAMEN ERMITTLUNGSGRUPPE**
-Gemäß Artikel 13 des Übereinkommens vom 29. Mai 2000 über die Rechtshilfe in Strafsachen zwischen den Mitgliedstaaten der Europäischen Union, nachstehend „Übereinkommen“ genannt, und dem Rahmenbeschluss des Rates vom 13. Juni 2002 über gemeinsame Ermittlungsgruppen, nachstehend „Rahmenbeschluss“ genannt.
-- 1. Parteien der Vereinbarung
-Die folgenden Parteien haben eine Vereinbarung über die Bildung einer gemeinsamen Ermittlungsgruppe (nachfolgend GEG) geschlossen:
-| 1. [Name der ersten Behörde/Verwaltung eines Mitgliedstaats als Partei der Vereinbarung] |
-und
-| [Name der zweiten Behörde/Verwaltung eines Mitgliedstaats als Partei der Vereinbarung] |
-(...)
-| [Name der letzten Behörde/Verwaltung eines Mitgliedstaats als Partei der Vereinbarung] |
-Die Parteien der Vereinbarung können gemeinsam vereinbaren, andere Behörden/ Verwaltungen der Mitgliedstaaten zu ersuchen, Partei dieser Vereinbarung zu werden. Für etwaige Regelungen mit Drittländern, mit Einrichtungen, die gemäß den im Rahmen der Verträge angenommenen Bestimmungen zuständig sind und mit internationalen Einrichtungen, die an den Tätigkeiten der GEG beteiligt sind, siehe die Anlage.
-- 2. Ziel der GEG
-Die Vereinbarung betrifft die Bildung einer GEG zu folgendem Zweck:
-| [Beschreibung des spezifischen Zwecks der GEG] Die Parteien können vereinbaren, den spezifischen Zweck der GEG neu zu definieren. |
-- 3. Geltungsdauer der Vereinbarung
-Gemäß Artikel 13 Absatz 1 des Übereinkommens und Artikel 1 Absatz 1 des Rahmenbeschlusses werden GEG für einen begrenzten Zeitraum gebildet. Im Sinne dieser Vereinbarung kann die GEG im nachstehenden Zeitraum zum Einsatz kommen:
-vom
-| [Datum einsetzen] |
-bis
-| [Datum einsetzen] |
-Das in dieser Vereinbarung genannte Ablaufdatum kann im gegenseitigen Einverständnis der Parteien verlängert werden. In diesem Fall wird die Vereinbarung aktualisiert.
-- 4. Mitgliedstaat(en), in dem/denen die GEG zum Einsatz kommen soll
-Die GEG kommt in dem/den nachstehenden Mitgliedstaat/en zum Einsatz:
-| [Mitgliedstaat oder Mitgliedstaaten nennen, in denen die GEG zum Einsatz kommen soll.] |
-Gemäß Artikel 13 Absatz 3 Buchstabe b des Übereinkommens und Artikel 1 Absatz 3 Buchstabe b des Rahmenbeschlusses führt die Gruppe ihren Einsatz in voller Übereinstimmung mit den Rechtsvorschriften des Mitgliedstaats durch, in dem ihr Einsatz erfolgt. Verlegt die GEG ihren Einsatzstützpunkt in einen anderen Mitgliedstaat, so gelten die Rechtsvorschriften dieses anderen Mitgliedstaats.
-- 5. Der/die Leiter der GEG 1
-Die Parteien haben folgenden Vertreter der zuständigen Behörden des Mitgliedstaats/der Mitgliedstaaten, in dem/denen der Einsatz der Gruppe erfolgt, zum Leiter der GEG ernannt, unter dessen Leitung die Mitglieder der GEG ihre Aufgaben in dem Mitgliedstaat, dem er angehört, wahrzunehmen haben:
-| MITGLIEDSTAAT | NAME | DIENSTGRAD | ENTSANDT VON [NAME DER BEHÖRDE] |
-Ist eine der vorstehend genannten Personen an der Wahrnehmung ihrer Aufgaben verhindert, so teilt ihr Vorgesetzter den anderen Parteien den Namen der Ersatzperson schriftlich mit.
-- 6. Mitglieder der GEG
-Folgende Personen werden Mitglieder der GEG sein:
-6.1. Justizbehörden
-| MITGLIEDSTAAT | NAME | DIENSTGRAD | ENTSANDT VON [NAME DER BEHÖRDE] |
-Ist eine der vorstehend genannten Personen an der Wahrnehmung ihrer Aufgaben verhindert, so teilt ihr Vorgesetzter den anderen Parteien den Namen der Ersatzperson schriftlich mit.
-6.2. Polizeibehörden 2
-| MITGLIEDSTAAT | NAME | DIENSTGRAD | ENTSANDT VON [NAME DER BEHÖRDE] |
-Ist eine der vorstehend genannten Personen an der Wahrnehmung ihrer Aufgaben verhindert, so teilt ihr Vorgesetzter den anderen Parteien den Namen der Ersatzperson schriftlich mit.
-6.3. Nationale Mitglieder von Eurojust, die auf der Grundlage ihrer nationalen Rechtsvorschriften handeln 3
-| NAME | AUFGABE: OPERATIV ODER UNTERSTÜTZEND | MITGLIEDSTAAT |
-Ist eine der vorstehend genannten Personen an der Wahrnehmung ihrer Aufgaben verhindert, so teilt ihr Vorgesetzter den anderen Parteien den Namen der Ersatzperson schriftlich mit.
-7. Beteiligung von Bediensteten von Europol/Eurojust/der Kommission (OLAF) oder anderen nach dem EU-Vertrag eingesetzten Einrichtungen sowie von Bediensteten aus Drittländern
-Die Parteien dieser Vereinbarung kommen überein, Europol/Eurojust/die Kommission (OLAF) um Teilnahme gemäß den in der Anlage enthaltenen Regelungen zu ersuchen, den von Europol/Eurojust/der Kommission (OLAF) unterbreiteten Vorschlag zur Teilnahme gemäß den in der Anlage dieser Vereinbarung enthaltenen Regelungen anzunehmen 4 5.
-[Beteiligen sich Bedienstete von Europol/Eurojust/der Kommission (OLAF) an der GEG, so könnte dies in diesem Kapitel erwähnt werden. In Bezug auf Eurojust betrifft es die Beteiligung in der Form, dass Eurojust als Kollegium und nicht über die nationalen Mitglieder handelt. Die Parteien vereinbaren, dass die genauen Regelungen, nach denen Bedienstete von Europol/Eurojust/der Kommission (OLAF) an der GEG teilnehmen, in einer gesonderten Regelung 6 mit Europol/Eurojust/der Kommission (OLAF) festgelegt werden, die dieser Vereinbarung beigefügt wird.]
-- 8. Allgemeine Bedingungen der Vereinbarung
-Im Allgemeinen gelten die in Artikel 13 des Übereinkommens und im Rahmenbeschluss vorgesehenen Bedingungen, wie sie von den einzelnen Mitgliedstaaten, in denen der Einsatz der GEG erfolgt, umgesetzt wurden.
-- 9. Besondere Regelungen der Vereinbarung
-Im Rahmen dieser Vereinbarung können die folgenden besonderen Regelungen angewandt werden (es sei darauf hingewiesen, dass einige dieser Aspekte auch in dem Übereinkommen und im Rahmenbeschluss geregelt sind).
-(Gegebenenfalls einzufügen. Die folgenden Unterkapitel sollen auf mögliche Bereiche hinweisen, die einer spezifischen Beschreibung bedürfen.)
-9.1. Bedingungen, unter denen entsandte Mitglieder der GEG von der Vornahme von Ermittlungsmaßnahmen ausgeschlossen werden können
-9.2. Besondere Bedingungen, unter denen entsandte Mitglieder Ermittlungen im Einsatzmitgliedstaat durchführen können
-9.3. Besondere Bedingungen, unter denen ein entsandtes Mitglied einer GEG seine eigenen nationalen Behörden ersuchen kann, von der Gruppe erbetene Maßnahmen zu ergreifen, ohne dass die Vorlage eines Rechtshilfeersuchens erforderlich ist
-9.4. Bedingungen, unter denen Unterstützung, um die gemäß dem Übereinkommen und anderen Vereinbarungen ersucht wird, gewährt werden kann
-9.5. Bedingungen, unter denen entsandte Mitglieder Informationen, die von entsendenden Behörden stammen, gemeinsam nutzen können
-9.6. Spezifische Datenschutzbestimmungen
-9.7. Bedingungen, unter denen entsandte Mitglieder Waffen mit sich führen/benutzen dürfen
-9.8. Bezugnahme auf etwaige andere bereits geltende Bestimmungen oder Vereinbarungen über die Bildung oder den Einsatz von GEGs
-10. Organisatorische Vorkehrungen
-Die zuständigen Behörden von .......... [Mitgliedstaat einfügen] ergreifen die erforderlichen organisatorischen Vorkehrungen, um es der GEG zu ermöglichen, ihre Arbeit auszuführen.
-Die Bereiche, für die .......... [Mitgliedstaat einfügen] oder die anderen Parteien ausschließlich zuständig sind oder für die eine Lastenverteilung zwischen den zuständigen Behörden von .......... [Mitgliedstaat einfügen] und den anderen Parteien besteht, werden im Folgenden beschrieben.
-(Die folgende Liste enthält lediglich Beispiele für Bereiche, für die eine Beschreibung erforderlich sein kann)
-| 10.1. | Kosten für die GEG während ihres Einsatzes |
-| 10.2. | Büroräume |
-| 10.3. | Fahrzeuge |
-| 10.4. | Sonstige technische Ausrüstung |
-| 10.5. | Vergütung der entsandten GEG-Mitglieder |
-| 10.6. | Versicherung für entsandte GEG-Mitglieder |
-| 10.7. | Einsatz von Verbindungsbeamten |
-| 10.8. | Nutzung des Europäischen Justiziellen Netzes |
-| 10.9. | Vereinbarte Arbeitssprache |
-Geschehen zu ........ [Ort der Unterzeichnung] am ........ [Datum]
-[Unterschriften aller Parteien]
-_________________________
-**ANLAGE ZUR VEREINBARUNG ÜBER DIE BILDUNG EINER GEMEINSAMEN ERMITTLUNGSGRUPPE**
-Regelung mit Europol/Eurojust/der Kommission (OLAF)/, mit Einrichtungen, die gemäß den im Rahmen der Verträge angenommenen Bestimmungen zuständig sind, mit anderen internationalen Einrichtungen oder mit Drittländern
-- 1. Parteien der Regelung
-Europol/Eurojust/die Kommission (OLAF) ........... und .......... [Name der ersten Behörde/Verwaltung eines Mitgliedstaats als Partei des Übereinkommens], .......... [Name der zweiten Behörde/Verwaltung eines Mitgliedstaats als Partei des Übereinkommens] und .......... [Name der Behörde/Verwaltung eines Mitgliedstaats als Partei des Übereinkommens] sind übereingekommen, dass die Bediensteten von [Europol]/[Eurojust]/[der Kommission (OLAF)] 7 an der gemeinsamen Ermittlungsgruppe, die sie durch die Vereinbarung vom .......... [Datum und Ort der Vereinbarung, der diese Regelung beigefügt wird] gebildet haben, teilnehmen. Für diese Teilnahme gelten die nachstehenden Bedingungen.
-- 2. Teilnehmende Bedienstete
-Die nachstehenden Bediensteten von Europol/Eurojust/der Kommission (OLAF)/ werden an der gemeinsamen Ermittlungsgruppe teilnehmen:
-| NAME | DIENSTGRAD | AMT | ENTSANDT VON [NAME DER BEHÖRDE] |
-Ist eine der oben genannten Personen an der Wahrnehmung ihrer Aufgaben verhindert, so teilt ihr Vorgesetzter den anderen Parteien den Namen der Ersatzperson schriftlich mit.
-- 3. Spezifische Regelungen
-3.1. Art der Unterstützung
-3.2. Zur Verfügung gestellte technische Ausrüstung
-- 4. Rechte der Bediensteten von Eurojust/Europol/der Kommission (OLAF)/, von Einrichtungen, die gemäß den im Rahmen der Verträge angenommenen Bestimmungen zuständig sind, von anderen internationalen Einrichtungen oder von Drittländern, die an der gemeinsamen Ermittlungsgruppe teilnehmen
-- 5. Regelungen für die Teilnahme von Drittländern an der GEG
-Datum/Unterschriften
-___________________
-1 Gemäß Artikel 1 Absatz 3 Buchstabe a des Rahmenbeschlusses soll die Gruppe von einem Vertreter der an den strafrechtlichen Ermittlungen beteiligten zuständigen Behörde des Mitgliedstaats, in dem der Einsatz der Gruppe erfolgt, geleitet werden.
-2 Diese Polizeibehörden können auch Mitglieder der nationalen Europol-Stellen der Mitgliedstaaten umfassen. Diese nationalen Stellen haben ihren Standort in den Mitgliedstaaten und sind nationale Polizeibehörden. Auch die Verbindungsbeamten der Mitgliedstaaten bei Europol können grundsätzlich weiterhin als nationale Polizeibeamte auftreten.
-3 Aus Artikel 9 Absatz 3 des Beschlusses des Rates vom 28. Februar 2002 über die Errichtung von Eurojust zur Verstärkung der Bekämpfung der schweren Kriminalität (ABl. L 63 vom 6.3.2002, S. 1) ergibt sich, dass die nationalen Mitglieder von Eurojust gemäß den von den einzelnen Mitgliedstaaten festgelegten Bestimmungen das Recht haben, in den Beziehungen zu ausländischen Justizbehörden tätig zu werden (d.h., dass sie auch an GEG teilnehmen können).
-4 Gemäß Artikel 7 Buchstabe a des Beschlusses über die Errichtung von Eurojust kann Eurojust von sich aus eine GEG einsetzen. Ferner kann Europol aufgrund des künftigen Artikels 3 b des Europol-Übereinkommens, der ab Inkrafttreten des durch den Rechtsakt des Rates vom 28. November 2002 (ABl. C 312 vom 16.12.2002, S. 3) erstellten Protokolls zur Änderung des Europol-Übereinkommens eingefügt wird, die Mitgliedstaaten um Einleitung oder Koordinierung von Ermittlungen ersuchen.
-5 Es sei darauf hingewiesen, dass eine derartige Beteiligung nicht obligatorisch ist, sondern von den Umständen der Ermittlungen und der Zuständigkeit der einzelnen Einrichtungen im Bereich der Beteiligung an der GEG abhängen.
-6 In dieser gesonderten Regelung muss unter anderem festgelegt werden, ob die Rechte, die den Mitgliedern oder den entsandten Mitgliedern gemäß dem Rahmenbeschluss oder gemäß Artikel 13 des Übereinkommens verliehen werden, auch für die Bediensteten dieser Einrichtung gelten, die an der GEG teilnehmen.
-7 Unzutreffendes bitte streichen.
+**Vereinbarung über die Bildung einer gemeinsamen Ermittlungsgruppe samt Anlagen**
+(Anm.: Anhang IV als PDF dokumentiert)
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40134717","since":"2012-01-01","amended_by":"BGBl. I Nr. 134/2011"} -->
@@ -2469,42 +2345,6 @@ Formblatt nach Artikel 10 des Rahmenbeschlusses 2009/829/JI des Rates über die 
 **Anhang XIII**
 Formblatt nach Artikel 19 des Rahmenbeschlusses 2009/829/JI des Rates über die Anwendung – zwischen den Mitgliedstaaten der Europäischen Union – des Grundsatzes der gegenseitigen Anerkennung auf Entscheidungen über Überwachungsmaßnahmen als Alternative zur Untersuchungshaft
 (Anm.: Anhang XIII ist als PDF dokumentiert.)
-
-## Anl. 14
-<!-- {"label":"Anl. 14","id":"NOR40154950","since":"2013-08-07"} -->
-
-**Anhang XIV**
-Liste des Mindestinhalts der Verständigungen Eurojusts (§ 67 Abs. 3)
-- 1. Für Verständigungen gemäß § 67 Abs. 1 Z 1 (Gemeinsame Ermittlungsgruppen):
-  - a) Teilnehmende Mitgliedstaaten,
-  - b) Art der betreffenden Straftaten,
-  - c) Datum der Vereinbarung über die Einsetzung der Gruppe,
-  - d) voraussichtliche Dauer der Arbeit der Gruppe, einschließlich Änderung dieser Dauer,
-  - e) Angaben über den Leiter der Gruppe für jeden teilnehmenden Mitgliedstaat,
-  - f) kurze Zusammenfassung der Ergebnisse der gemeinsamen Ermittlungsgruppen.
-- 2. Für Verständigungen gemäß § 67 Abs. 1 Z 2:
-  - a) Angaben zur Identifizierung der Person, Vereinigung oder Körperschaft, die Gegenstand strafrechtlicher Ermittlungen oder strafrechtlicher Verfolgung ist,
-  - b) betroffene Mitgliedstaaten,
-  - c) die betreffende Straftat und ihre Tatumstände,
-  - d) Angaben über gestellte Ersuchen um justizielle Zusammenarbeit insbesondere nach diesem Bundesgesetz, einschließlich:
-    - i) Datum des Ersuchens,
-    - ii) ersuchende oder ausstellende Behörde,
-    - iii) ersuchte oder erledigende Behörde,
-    - iv) Art des Ersuchens (geforderte Maßnahmen),
-    - v) ob das Ersuchen erledigt wurde oder nicht, wenn nicht, aus welchen Gründen.
-- 3. Für Verständigungen gemäß § 67 Abs. 1 Z 3 (parallele Verfahren):
-  - a) betroffene Mitgliedstaaten und zuständige Behörden,
-  - b) Angaben zur Identifizierung der Person, Vereinigung oder Körperschaft, die Gegenstand strafrechtlicher Ermittlungen oder strafrechtlicher Verfolgung ist,
-  - c) die betreffende Straftat und ihre Tatumstände.
-- 4. Für Verständigungen gemäß § 67 Abs. 1 Z 4 (kontrollierte Lieferung):
-  - a) betroffene Mitgliedstaaten und zuständige Behörden,
-  - b) Angaben zur Identifizierung der Person, Vereinigung oder Körperschaft, die Gegenstand strafrechtlicher Ermittlungen oder strafrechtlicher Verfolgung ist,
-  - c) Art der Lieferung,
-  - d) Art der Straftat, in deren Zusammenhang die kontrollierte Lieferung durchgeführt wird.
-- 5. Für Verständigungen gemäß § 67 Abs. 1 Z 5 (Weigerungen und Schwierigkeiten):
-  - a) ersuchender oder ausstellender Staat,
-  - b) ersuchter oder erledigender Staat,
-  - c) Beschreibung der Schwierigkeiten.
 
 ## Anl. 15
 <!-- {"label":"Anl. 15","id":"NOR40166659","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
