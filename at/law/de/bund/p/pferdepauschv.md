@@ -29,9 +29,9 @@ language_status: "official"
 (2) Vorsteuerbeträge aus der Lieferung von ertragsteuerlich als Anschaffungs- oder Herstellungskosten zu qualifizierendem unbeweglichen Anlagevermögen, insoweit dieses der Pensionshaltung von Pferden dient, sind bei Vorliegen der Voraussetzungen des § 12 Umsatzsteuergesetz 1994 gesondert abziehbar.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40161452","since":"2014-03-11"} -->
+<!-- {"label":"§ 3","id":"NOR40223535","since":"2020-06-01","amended_by":"BGBl. II Nr. 247/2020"} -->
 
-§ 3. Der Durchschnittssatz pro eingestelltem Pferd und Monat beträgt 24 Euro. Ist das Pferd nicht den ganzen Monat eingestellt, ist der Durchschnittssatz aliquot zu kürzen.
+§ 3. Der Durchschnittssatz pro eingestelltem Pferd und Monat beträgt 27 Euro. Ist das Pferd nicht den ganzen Monat eingestellt, ist der Durchschnittssatz aliquot zu kürzen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40161453","since":"2014-03-11"} -->
@@ -39,7 +39,8 @@ language_status: "official"
 § 4. Soweit die abziehbaren Vorsteuerbeträge nach dem Durchschnittssatz berechnet werden, ist der Unternehmer von der Aufzeichnungspflicht gemäß § 18 Abs. 2 Z 5 und 6 Umsatzsteuergesetz 1994 befreit.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40163165","since":"2014-06-27","amended_by":"BGBl. II Nr. 159/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40223536","since":"2020-06-01","amended_by":"BGBl. II Nr. 247/2020"} -->
 
 § 5. (1) Diese Verordnung ist erstmals bei der Veranlagung für das Kalenderjahr 2014 anzuwenden.
 (2) § 1a in der Fassung der Verordnung BGBl. II Nr. 159/2014 ist erstmals bei der Veranlagung für das Kalenderjahr 2015 anzuwenden.
+(3) § 3 in der Fassung der Verordnung BGBl. II Nr. 247/2020 ist erstmals auf Voranmeldungszeiträume anzuwenden, die nach dem 31. März 2020 beginnen.
