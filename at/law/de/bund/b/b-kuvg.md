@@ -3091,12 +3091,12 @@ Hinsichtlich der Z 1 bis 3 gilt dies nur insofern, als Personen aus dem Kreis de
 § 257. § 90 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 11. März 2020 in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft. Die Regelung ist auf jene Versicherungsfälle anzuwenden, die ab dem 11.März 2020 eingetreten sind.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR40223611","since":"2020-05-06","amended_by":"BGBl. I Nr. 52/2020"} -->
+<!-- {"label":"§ 258","id":"NOR40223613","since":"2020-06-01","amended_by":"BGBl. I Nr. 52/2020"} -->
 
 **COVID-19-Risiko-Attest**
 § 258. (1) Der Dachverband hat einen Dienstnehmer, eine geringfügig beschäftigte Person oder einen Lehrling (im Folgenden: betroffene Person) über seine Zuordnung zur COVID-19-Risikogruppe zu informieren. Für die Definition dieser allgemeinen Risikogruppe gilt § 735 Abs. 1 ASVG.
-(2) Der die betroffene Person behandelnde Arzt hat nach Vorlage des Informationsschreibens auf der Grundlage der Definition der COVID-19-Risikogruppe nach Abs. 1 die individuelle Risikosituation der betroffenen Person zu beurteilen und gegebenenfalls ein Attest ohne Angabe von Diagnosen über die Zugehörigkeit zur Risikogruppe auszustellen (COVID-19-Risiko-Attest). Die Beurteilung der individuellen Risikosituation auf der Grundlage der Definition der COVID-19-Risikogruppe nach Abs. 1 und die damit zusammenhängende Ausstellung eines COVID-19-Risiko-Attests ist auch unabhängig davon zulässig, dass die betroffene Person ein Informationsschreiben durch den Dachverband nach Abs. 1 erhalten hat.
-(2a) Die Versicherungsanstalt hat jedem behandelnden Arzt für die Beurteilung der individuellen Risikosituation nach Abs. 2 ein pauschales Honorar in Höhe von 50,00 € zu bezahlen, und zwar unabhängig davon, ob in der Folge ein COVID-19-Risiko-Attest ausgestellt wird. Zuzahlungen der betroffenen Person sind unzulässig. Hat die betroffene Person allerdings mehr als einen Arzt aufgesucht, so ist der Krankenversicherungsträger berechtigt, den 50,00 € über steigenden Betrag des ausbezahlten Honorars von der betroffenen Person zurückzufordern. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 31. Dezember 2020 hinaus ist ausgeschlossen.
+(2) Der die betroffene Person behandelnde Arzt hat nach Vorlage des Informationsschreibens auf der Grundlage der Definition der COVID-19-Risikogruppe nach Abs. 1 die individuelle Risikosituation der betroffenen Person zu beurteilen und ein Attest ohne Angabe von Diagnosen über die Zugehörigkeit oder Nichtzugehörigkeit zur Risikogruppe auszustellen (COVID-19-Risiko-Attest). Die Beurteilung der individuellen Risikosituation auf der Grundlage der Definition der COVID-19-Risikogruppe nach Abs. 1 und die damit zusammenhängende Ausstellung eines COVID-19-Risiko-Attests ist auch unabhängig davon zulässig, dass die betroffene Person ein Informationsschreiben durch den Dachverband nach Abs. 1 erhalten hat.
+(2a) Die Versicherungsanstalt hat jedem behandelnden Arzt für die Ausstellung des COVID-19-Risiko-Attests nach Abs. 2 ein pauschales Honorar in Höhe von 50,00 € zu bezahlen. Zuzahlungen der betroffenen Person sind unzulässig. Hat die betroffene Person allerdings mehr als einen Arzt aufgesucht, so ist der Krankenversicherungsträger berechtigt, den 50,00 € übersteigenden Betrag des ausbezahlten Honorars von der betroffenen Person zurückzufordern. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 31. Dezember 2020 hinaus ist ausgeschlossen.
 (3) Legt eine betroffene Person ihrem Dienstgeber dieses COVID-19-Risiko-Attest vor, so hat sie Anspruch auf Freistellung von der Arbeitsleistung und Fortzahlung des Entgelts, außer
 - 1. die betroffene Person kann ihre Arbeitsleistung in der Wohnung erbringen (Homeoffice) oder
 - 2. die Bedingungen für die Erbringung ihrer Arbeitsleistung in der Arbeitsstätte können durch geeignete Maßnahmen so gestaltet werden, dass eine Ansteckung mit COVID-19 mit größtmöglicher Sicherheit ausgeschlossen ist; dabei sind auch Maßnahmen für den Arbeitsweg mit einzubeziehen.
@@ -3105,7 +3105,12 @@ Die Freistellung kann bis längstens 31. Mai 2020 dauern. Dauert die COVID-19 Kr
 (5) Die Abs. 1 bis 4 finden keine Anwendung auf Bedienstete der Länder, Gemeindeverbände und Gemeinden sowie auf Bedienstete, auf deren Dienstverhältnis § 29p VBG oder § 12k des Gehaltsgesetzes 1956, BGBl Nr. 54/1956, anzuwenden ist.
 (6) Mit der Vollziehung dieser Bestimmung ist in Bezug auf Abs. 3 die Bundesministerin für Arbeit, Familie und Jugend im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, im Übrigen der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz alleine betraut. Der Dachverband und die Versicherungsanstalt sind im übertragenen Wirkungsbereich unter Bindung an die Weisungen dieser obersten Organe tätig.
 (____________
-Anm. 1: gemäß BGBl. II Nr. 230/2020 Freistellung verlängert bis 30.6.2020)
+Anm. 1: Freistellung verlängert
+gemäß BGBl. II Nr. 230/2020 bis zum Ablauf des 30.6.2020
+gemäß BGBl. II Nr. 284/2020 bis zum Ablauf des 31.7.2020
+gemäß BGBl. II Nr. 345/2020 bis zum Ablauf des 31.8.2020
+gemäß BGBl. II Nr. 375/2020 bis zum Ablauf des 31.12.2020
+gemäß BGBl. II Nr. 609/2020 bis zum Ablauf des 31.3.2021)
 
 ## § 259
 <!-- {"label":"§ 259","id":"NOR40223079","since":"2020-05-06","amended_by":"BGBl. I Nr. 31/2020"} -->
