@@ -432,7 +432,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (5) Die Multiplikatoren gemäß § 3 Abs. 9 Z 3 und Z 4 sind erstmals für day-ahead-Kapazitäten sowie für Rest of the Day- und Within Day-Produkte mit einem Laufzeitbeginn ab 1. Oktober 2017, 6 Uhr, anwendbar; bis zu diesem Zeitpunkt gilt der Multiplikator 1.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40220065","since":"2020-01-01","amended_by":"BGBl. II Nr. 423/2019"} -->
+<!-- {"label":"§ 21","id":"NOR40223691","since":"2020-06-05","amended_by":"BGBl. II Nr. 254/2020"} -->
 
 **Inkrafttreten**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
@@ -451,6 +451,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (14) Die Bestimmungen der GSNE-VO 2013 – 2. Novelle 2018, BGBl. II Nr. 85/2018, treten mit dem der Kundmachung folgenden Gastag in Kraft.
 (15) § 2 Abs. 1 Z 1 und Z 13 zweiter Satz, § 10 Abs. 6c letzter Satz, § 10 Abs. 8 Z 1 und 2, § 11 Abs. 3 Z 6, § 12 Abs. 2, § 13 Abs. 2 Z 2 und 3, § 14 Abs. 7 Z 1, § 14 Abs. 7 Z 2 lit. a und b, § 14 Abs. 7 Z 3, § 15 Abs. 3, § 17 Abs. 2 bis Abs. 6 und § 19 Z 1 bis Z 3, jeweils in der Fassung der GSNE-VO 2013 – Novelle 2019, BGBl. II Nr. 355/2018, treten mit Beginn des Gastages 1. Jänner 2019 in Kraft.
 (16) Die Bestimmungen der GSNE-VO 2013 – Novelle 2020, BGBl. II Nr. 423/2019, treten mit Beginn des Gastages 1. Jänner 2020 in Kraft.
+(17) § 3 Abs. 1 bis Abs. 7a sowie Abs. 9 bis Abs. 10, § 4 Abs. 1 und Abs. 2, Abs. 5 bis Abs. 7, § 7 Abs. 2, § 8 Abs. 3, § 12 Abs. 4 und Abs. 5 sowie Anlage 1 und Anlage 3, in der Fassung der GSNE-VO 2013 – 2. Novelle 2020, BGBl. II Nr. 254/2020, treten mit Beginn des Gastages 1. Jänner 2021 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40142408","since":"2013-01-01"} -->
@@ -467,14 +468,14 @@ wobei:
   - qdiffR = die Differenz zwischen angebotener Stundenrate und der zur Verfügung gestellten Stundenrate je unterbrochener Stunde
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40142409","since":"2013-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40223693","since":"2020-06-05","amended_by":"BGBl. II Nr. 254/2020"} -->
 
 **Anlage 2 (zu § 3 Abs. 10 und § 4 Abs. 5)**
-/Dokumente/Bundesnormen/NOR40142409/image001.jpg
+/Dokumente/Bundesnormen/NOR40223693/image001.jpg
 wobei:
-  - EKm = die Entgeltkürzung pro Monat;
-  - Em = das Entgelt pro Monat;
-  - hm = die Gesamtanzahl der Stunden des Monats, in dem die Einschränkung der Transportdienstleistung auftritt;
-  - Q = die vertraglich vereinbarte Stundenrate am Entnahmepunkt;
-  - qdiffK =die Differenz zwischen vertraglich vereinbarter Stundenrate am Entnahmepunkt und der am Entnahmepunkt zur Verfügung gestellten Stundenrate je eingeschränkter Stunde;
-  - hK = die Anzahl der Stunden innerhalb des Leistungsmonats, für deren Dauer die Transportdienstleistung eingeschränkt wird.
+EKm = die Entgeltkürzung pro Monat;
+Em = das Entgelt pro Monat;
+hm = die Gesamtanzahl der Stunden des Monats, in dem die Einschränkung der Transportdienstleistung auftritt;
+q = die vertraglich vereinbarte Stundenrate am Ein- bzw. Ausspeisepunkt;
+qdiffK = die Differenz zwischen nominierter Stundenrate am Ein- bzw. Ausspeisepunkt und der am selben Punkt zur Verfügung gestellten Stundenrate je eingeschränkter Stunde, sofern diese Differenz positiv ist;
+hK = die Anzahl der Stunden innerhalb des Leistungsmonats, für deren Dauer die Transportdienstleistung eingeschränkt wird.
