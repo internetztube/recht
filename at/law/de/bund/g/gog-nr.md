@@ -1475,9 +1475,9 @@ Die deutsche Sprache ist die ausschließliche Verhandlungssprache des Nationalra
 § 106. Verlangen eines Drittels der Mitglieder des Immunitätsausschusses auf Einholung einer Entscheidung des Nationalrates im Sinne des § 10 Abs. 3, Verlangen auf Einberufung einer außerordentlichen Tagung gemäß § 46 Abs. 2, Verlangen auf Durchführung einer Volksabstimmung gemäß §§ 84 Abs. 1 oder 85 sowie Anträge und Anfechtungen in Verfahren vor dem Verfassungsgerichtshof nach den Bestimmungen dieser Geschäftsordnung sind schriftlich mit den eigenhändigen Unterschriften der Abgeordneten an den Präsidenten zur weiteren verfassungsmäßigen Behandlung zu richten.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40166741","since":"2015-01-01","amended_by":"BGBl. I Nr. 99/2014"} -->
+<!-- {"label":"§ 107","id":"NOR40223639","since":"2020-06-09","amended_by":"BGBl. I Nr. 45/2020"} -->
 
-§ 107. In den Fällen der §§ 2 Abs. 1 Z 2, 10 Abs. 4, 24 Abs. 2, 26 Abs. 7, 28b Abs. 1, 32e Abs. 4, 69 Abs. 4, 79 Abs. 3 und 92 Abs. 2 wird der Lauf der jeweiligen Frist durch die tagungsfreie Zeit gehemmt. Dasselbe gilt für den Fall des § 7 Abs. 1 des Unvereinbarkeits- und Transparenz-Gesetzes.
+§ 107. In den Fällen der §§ 2 Abs. 1 Z 2, 10 Abs. 4, 24 Abs. 2, 26 Abs. 7, 28b Abs. 1, 32e Abs. 4, 69 Abs. 4, 79 Abs. 3 und 92 Abs. 2 wird der Lauf der jeweiligen Frist durch die tagungsfreie Zeit gehemmt. Dasselbe gilt für den Fall des § 7 Abs. 1 des Unvereinbarkeits- und Transparenz-Gesetzes. Bei einem vor dem 15. März 2020 eingesetzten Untersuchungsausschuss, der seine Beweiserhebung noch nicht beendet hat, werden die Monate März bis Mai 2020 nicht in die Fristen gemäß § 53 VO-UA eingerechnet.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12008381","since":"1975-10-01"} -->
@@ -1492,7 +1492,7 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 § 108a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40180908","since":"2016-06-09","amended_by":"BGBl. I Nr. 41/2016"} -->
+<!-- {"label":"§ 109","id":"NOR40223640","since":"2020-06-09","amended_by":"BGBl. I Nr. 45/2020"} -->
 
 **§ 109**
 (1) Dieses Bundesgesetz tritt — mit Ausnahme des § 86 — mit 1. Oktober 1975 in Kraft; § 86 tritt mit 1. Juli 1976 in Kraft.
@@ -1504,6 +1504,7 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 (7) § 2 Abs. 1 Z 4 und Abs. 4, § 8 Abs. 3 und 4, § 10 Abs. 1, § 13 Abs. 8, § 21 Abs. 1, 2 und 5, § 23a, § 26 Abs. 2, § 26a Abs. 2, § 28b Abs. 2, § 31b Abs. 2 bis 6, § 31c Abs. 6, 7, 12 und 13, § 31f Abs. 2 und 4, § 32a Abs. 1, 2 und 4, § 32d Abs. 4, 32f Abs. 2, 32j Abs. 4, § 33, § 35 Abs. 7, §§ 37 und 37a, § 42 Abs. 1 und 2 (Anm.: richtig: § 42 Abs. 1 und 1a), § 43 Abs. 1, § 51 Abs. 4, § 57a Abs. 1 lit. c, § 67 Abs. 3, § 74g Abs. 2, § 76 Abs. 3, § 79 Abs. 3, § 82 Abs. 2 Z 2a, § 91 Abs. 1 und 4, § 97 Abs. 2, § 98 Abs. 5, § 102 Abs. 1, § 106, § 107, § 108a, die Anlage 1 zum Geschäftsordnungsgesetz 1975: „Verfahrensordnung für parlamentarische Untersuchungsausschüsse (VO-UA)“ und die Bezeichnung der Anlage 2 zum Geschäftsordnungsgesetz 1975 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2014, treten mit 1. Jänner 2015 in Kraft. Gleichzeitig treten § 75 Abs. 4 sowie die Anlage 2 zum Geschäftsordnungsgesetz 1975: „Bestimmungen für den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union (Verteilungsordnung-EU – VO-EU)“, BGBl. I Nr. 114/2011, außer Kraft.
 (8) § 11 Abs. 4, die Überschrift und Bezeichnung des Abschnitts IV., § 19a, § 21 Abs. 1, § 31d Abs. 5a, § 37 Abs. 2a, § 41 Abs. 6a, § 74b Abs. 3 und § 76 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2015 treten mit 1. August 2015 in Kraft.
 (9) § 2 Abs. 2 bis 2c und 8 bis 10 sowie § 8 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2016 treten mit 1. Jänner 2017 in Kraft.
+(10) Der letzte Satz des § 107 idF BGBl. I Nr. 45/2020 tritt mit dem auf die Kundmachung folgenden Tag in Kraft und mit 31. Dezember 2021 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40166743","since":"2015-01-01","amended_by":"BGBl. I Nr. 99/2014"} -->
