@@ -13,12 +13,12 @@ language_status: "official"
 # Aufnahms- und Eignungsprüfungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40192733","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40223813","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **1. ABSCHNITT**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
-§ 1. Diese Verordnung gilt für die an öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten berufsbildenden mittleren und höheren Schulen, allgemeinbildenden höheren Schulen, Schulen für Berufstätige sowie an den Sonderformen der Hauptschule, der Neuen Mittelschule und der allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen oder sportlichen Ausbildung durchzuführenden Aufnahms- und Eignungsprüfungen.
+§ 1. Diese Verordnung gilt für die an öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten berufsbildenden mittleren und höheren Schulen, allgemeinbildenden höheren Schulen, Schulen für Berufstätige sowie an den Sonderformen der Neuen Mittelschule und der allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen oder sportlichen Ausbildung durchzuführenden Aufnahms- und Eignungsprüfungen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40192734","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
@@ -329,10 +329,10 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 § 40. Die erfolgreiche Ablegung einer Aufnahmsprüfung gemäß § 30 und § 31 Abs. 1 gilt als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren (einschließlich der Forstfachschule) und höheren Schulen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40140171","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
+<!-- {"label":"§ 41","id":"NOR40223816","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **7. ABSCHNITT**
-**Eignungsprüfung an allgemeinbildenden höheren Schulen, Neuen Mittelschulen und Hauptschulen unter besonderer Berücksichtigung der musischen Ausbildung**
+**Eignungsprüfung an allgemeinbildenden höheren Schulen, Neuen Mittelschulen unter besonderer Berücksichtigung der musischen Ausbildung**
 **Zweck der Eignungsprüfung**
 § 41. (1) Die Eignungsprüfung dient der Feststellung, ob der Aufnahmsbewerber die erforderliche Eignung im Hinblick auf die besonderen Aufgaben der Sonderform mit musischer Ausbildung besitzt.
 (2) Die Eignungsprüfung für die Aufnahme in eine Sonderform der allgemeinbildenden höheren Schule für Studierende der Musik wird durch den Nachweis der bestandenen Aufnahmsprüfung an der Hochschule für Musik und darstellende Kunst oder an dem Konservatorium mit Öffentlichkeitsrecht ersetzt, an der/dem der Aufnahmsbewerber einen Vorbereitungs- oder Ausbildungslehrgang besucht.
@@ -372,10 +372,10 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 (2) Das Zeugnisformular für das Zeugnis über die Eignungsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 1 zu gestalten.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40140172","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
+<!-- {"label":"§ 46","id":"NOR40223817","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **8. ABSCHNITT**
-**Eignungsprüfung an allgemeinbildenden höheren Schulen, Neuen Mittelschulen und Hauptschulen unter besonderer Berücksichtigung der sportlichen Ausbildung (einschließlich der Neuen Skimittelschulen und Skihauptschulen)**
+**Eignungsprüfung an allgemeinbildenden höheren Schulen, Neuen Mittelschulen unter besonderer Berücksichtigung der sportlichen Ausbildung (einschließlich der Neuen Skimittelschulen)**
 **Zweck der Eignungsprüfung**
 § 46. Die Eignungsprüfung dient der Feststellung, ob der Aufnahmsbewerber die erforderliche körperliche Eignung im Hinblick auf die besonderen Aufgaben der Sonderform mit sportlicher Ausbildung besitzt.
 
@@ -452,7 +452,7 @@ Thorax (Cor und Pulmo)
 (2) Soweit in dieser Verordnung auf Bestimmungen anderer Verordnungen verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40217217","since":"2019-08-28","amended_by":"BGBl. II Nr. 257/2019"} -->
+<!-- {"label":"§ 55","id":"NOR40223818","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Inkrafttreten**
 § 55. (1) Diese Verordnung tritt mit dem dem Tag ihrer Kundmachung folgenden Tag in Kraft.
@@ -463,6 +463,9 @@ Thorax (Cor und Pulmo)
 (6) § 1, § 5 Abs. 3, § 15, die Überschriften des 7. und des 8. Abschnitts sowie § 53 Abs. 2 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 185/2012 treten mit 1. September 2012 in Kraft.
 (7) § 1, die Überschrift des 2. Abschnitts, § 2, §§ 4 und 5 jeweils samt Überschrift, die Überschrift des § 10, § 10 Abs. 2 und 6, § 12 Abs. 1, § 13 Abs. 2 und 3, § 14a Abs. 1, § 17 samt Überschrift, § 17a, § 18a, § 19 Abs. 2, § 20, § 24, § 27 Abs. 1, § 28 samt Überschrift, die Überschrift des 6. Abschnitts, § 30, § 33 samt Überschrift, § 37 Abs. 1, § 38 samt Überschrift, § 40, § 43 Abs. 4, § 44 Abs. 1, § 49 Abs. 1, § 54a und die Anlagen 1 und 3 in der Fassung der Verordnung BGBl. II Nr. 114/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Gleichzeitig treten die §§ 6 und 9 jeweils samt Überschrift, § 10 Abs. 3, § 11, § 12 Abs. 3, § 13 Abs. 1, § 14b samt Überschrift und der 9. Abschnitt außer Kraft.
 (8) Die Überschrift des 2. Abschnitts, § 4 sowie § 5 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 257/2019 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(9) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 264/2020 treten wie folgt in Kraft:
+- 1. § 1 (in der Fassung der Z 1), die Überschrift des 7. Abschnitts (in der Fassung der Z 6), die Überschrift des 8. Abschnitts (in der Fassung der Z 8) sowie der Klammerausdruck in der Überschrift des 8. Abschnitts (in der Fassung der Z 10) treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 1 (in der Fassung der Z 2), § 16 Abs. 2, § 31 Abs. 3, die Überschrift des 7. Abschnitts (in der Fassung der Z 5), die Überschrift des 8. Abschnitts (in der Fassung der Z 7) sowie der Klammerausdruck in der Überschrift des 8. Abschnitts (in der Fassung der Z 9) treten mit 1. September 2020 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40192756","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
