@@ -23,10 +23,10 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 142/1997)
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40140195","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
+<!-- {"label":"§ 1a","id":"NOR40223875","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Vertreter der Klassensprecher**
-§ 1a. (1) Für Volksschuloberstufen, für Hauptschulen, für Neue Mittelschulen, für die 5. bis 8. Schulstufen der nach dem Lehrplan der Hauptschulen oder der Neuen Mittelschulen geführten Sonderschulen und für die Unterstufen der allgemein bildenden höheren Schulen sind je ein Vertreter der Klassensprecher und ein Stellvertreter zu wählen.
+§ 1a. (1) Für Volksschuloberstufen, für Neue Mittelschulen, für die 5. bis 8. Schulstufen der nach dem Lehrplan der Neuen Mittelschulen geführten Sonderschulen und für die Unterstufen der allgemein bildenden höheren Schulen sind je ein Vertreter der Klassensprecher und ein Stellvertreter zu wählen.
 (2) Aktiv und passiv wahlberechtigt sind die Klassensprecher der betreffenden Schule, an allgemeinbildenden höheren Schulen die Klassensprecher der Unterstufe.
 
 ## § 2
@@ -45,10 +45,10 @@ language_status: "official"
 (2) Aktiv und passiv wahlberechtigt sind die Schüler des betreffenden Schultages.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12124906","since":"1993-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40223876","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Schulsprecher**
-§ 4. (1) Für jede Schule sind ein Schulsprecher und zwei Stellvertreter zu wählen. An allgemeinbildenden Pflichtschulen (mit Ausnahme der Polytechnischen Lehrgänge sowie der nach dem Lehrplan des Polytechnischen Lehrganges geführten Sonderschulen) werden keine Schulsprecher gewählt.
+§ 4. (1) Für jede Schule sind ein Schulsprecher und zwei Stellvertreter zu wählen. An allgemeinbildenden Pflichtschulen (mit Ausnahme der Polytechnischen Schule sowie der nach dem Lehrplan der Polytechnischen Schule geführten Sonderschulen) werden keine Schulsprecher gewählt.
 (2) Aktiv wahlberechtigt sind
 - 1. an allgemeinbildenden höheren Schulen die Schüler der Oberstufe,
 - 2. an ganzjährigen Berufsschulen die Tagessprecher und
@@ -206,7 +206,7 @@ language_status: "official"
 § 21. Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40140196","since":"2012-05-31","amended_by":"BGBl. II Nr. 185/2012"} -->
+<!-- {"label":"§ 22","id":"NOR40223877","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **6. Abschnitt**
 **Inkrafttreten und Außerkrafttreten**
@@ -215,6 +215,9 @@ language_status: "official"
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung über die Durchführung der Wahl der Schülervertreter, BGBl. Nr. 374/1974, in der Fassung der Verordnungen BGBl. Nr. 440/1977 und 445/1986, außer Kraft.
 (3) Der Entfall des § 1 Abs. 3, § 1a samt Überschrift, § 12 Abs. 8, § 14 Abs. 1 und 2 sowie Anlage 1 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 142/1997 treten mit 1. September 1997 in Kraft.
 (4) § 1a Abs. 1 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 185/2012 tritt mit 1. September 2012 in Kraft.
+(5) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 264/2020 treten wie folgt in Kraft:
+- 1. § 1a Abs. 1 (in der Fassung der Z 1) und § 4 Abs. 1 treten mit Ablauf des Tages der Kundmachung in Kraft;
+- 2. § 1a Abs. 1 (in der Fassung der Z 2) tritt mit 1. September 2020 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12127296","since":"1997-09-01","amended_by":"BGBl. II Nr. 142/1997"} -->
