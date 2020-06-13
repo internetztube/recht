@@ -22,11 +22,12 @@ language_status: "official"
 (2) Durch die Verordnung werden auf Grund besonderer Vorschriften in das Zeugnis aufzunehmende Vermerke (zB Überbeglaubigungen) nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40217225","since":"2019-09-01","amended_by":"BGBl. II Nr. 260/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40223866","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
-§ 2. (1) Die Formulare für Jahreszeugnisse, Lehrgangszeugnisse, Abschlusszeugnisse, Semesterzeugnisse, Beiblätter zum Semesterzeugnis, Zeugnisse über Semesterprüfungen sowie über den Besuch von Unterrichtsgegenständen, Reifeprüfungszeugnisse, Reife- und Diplomprüfungszeugnisse, Diplomprüfungszeugnisse, Zeugnisse über Vorprüfungen, Zeugnisse über Zusatzprüfungen zur Reifeprüfung und Abschlussprüfungszeugnisse sowie für Schulbesuchsbestätigungen sind entsprechend den folgenden Bestimmungen und den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 16 zu gestalten.
+§ 2. (1) Die Formulare für Jahreszeugnisse, Lehrgangszeugnisse, Abschlusszeugnisse, Semesterzeugnisse, Beiblätter zum Semesterzeugnis, Zeugnisse über Semesterprüfungen sowie über den Besuch von Unterrichtsgegenständen, Reifeprüfungszeugnisse, Reife- und Diplomprüfungszeugnisse, Diplomprüfungszeugnisse, Zeugnisse über Vorprüfungen, Zeugnisse über Zusatzprüfungen zur Reifeprüfung und Abschlussprüfungszeugnisse sowie für Schulbesuchsbestätigungen und Semester- und Jahresinformationen sind entsprechend den folgenden Bestimmungen und den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 17 zu gestalten.
 (2) Insoweit Zeugnisse für bestimmte Schularten, Schulformen oder Fachrichtungen hergestellt werden, können jene Textstellen der Anlagen 2 bis 14 entfallen, die für die betreffende Schulart, Schulform bzw. Fachrichtung nicht in Betracht kommen.
 (3) In dem für die Bezeichnung der Schule und des Standortes vorgesehenen Raum ist bei Privatschulen mit Öffentlichkeitsrecht ein Hinweis auf die Verleihung dieses Rechtes aufzunehmen.
+(3a) In dem für die Bezeichnung der Schule vorgesehenen Raum kann bei an Schulen angeschlossenen Klassen, die jeweilige Schulart der angeschlossenen Klasse vorangestellt werden.
 (4) In dem für die Bezeichnung der Pflichtgegenstände, der Freigegenstände, der verbindlichen Übungen und der unverbindlichen Übungen vorgesehenen Raum sind die betreffenden Unterrichtsgegenstände bzw. Übungen in der Reihenfolge ihrer Nennung in dem in Betracht kommenden Lehrplan anzuführen. Ferner ist in diesem Zusammenhang die Teilnahme an etwaigen lehrplanmäßig vorgesehenen therapeutischen und funktionellen Übungen zu vermerken.
 (5) Bei den lebenden Fremdsprachen ist die Bezeichnung der Fremdsprache sowie erforderlichenfalls der Vermerk „(Erste lebende Fremdsprache)“, „(Zweite lebende Fremdsprache)“ bzw. „(Dritte lebende Fremdsprache)“ anzuführen.
 (5a) Bei Instrumentalmusik und Gesang ist nach der Bezeichnung des Unterrichtsgegenstandes gegebenenfalls ein Vermerk über das gewählte Instrument anzuführen.
@@ -34,11 +35,11 @@ language_status: "official"
 (7) Sofern ein Pflichtgegenstand oder ein Freigegenstand besucht wurde, jedoch nicht beurteilt werden konnte, ist statt der Beurteilung der Vermerk „nicht beurteilt“ aufzunehmen; trifft die Voraussetzung bei mehreren im Zeugnisformular nacheinander stehenden Pflichtgegenständen oder Freigegenständen zu, kann ein Vermerk für diese gemeinsam gesetzt werden.
 (8) Die in den §§ 3 bis 8 vorgesehenen Zeugnisvermerke sind unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür kein Platz zur Verfügung, können sie auch nach den Unterschriften gesetzt werden, sind jedoch ebenfalls mit Datum, Unterschriften und Rundsiegel zu fertigen. Vermerke können auf den Zeugnisformularen vorgedruckt werden, sind jedoch in diesem Falle bei Nichtzutreffen zu streichen.
 (9) Freie Stellen der Zeugnisformulare in dem für die Leistungsbeurteilung, für Teilnahmevermerke und sonstige Vermerke vorgesehenen Raum sind durchzustreichen.
-(10) Für Jahres- und Semesterzeugnisse (Anlagen 2 bis 5), für das Beiblatt zum Semesterzeugnis gemäß Anlage 7 sowie für Zeugnisse über abschließende Prüfungen (Anlage 11) und über Zusatzprüfungen zur Reifeprüfung (Anlage 12) ist Papier mit hellgrünem Unterdruck gemäß Anlage 1 zu verwenden. Das gilt auch für Zeugnisse über abschließende Prüfungen, einschließlich der Vorprüfungen und der Zusatzprüfungen (Anlagen 5, 5a, 6, 7, 8, 10, 11 und 12 in der Fassung vor der Verordnung BGBl. II Nr. 77/2015), die gemäß § 82b des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2010, nach den vor dem genannten Bundesgesetz geltenden Bestimmungen abgelegt wurden. Sofern wegen zusätzlich in das Zeugnis aufzunehmender Vermerke bzw. wegen Hinzufügen einer Leistungsbeschreibung (Abs. 6 zweiter Satz) mit dem Zeugnisformular das Auslangen nicht gefunden werden kann, ist mit diesem ein aus dem gleichen Unterdruckpapier hergestellter Anhang so zu verbinden, dass ein nachträgliches Austauschen des Anhanges nicht möglich ist.
+(10) Für Jahres- und Semesterzeugnisse (Anlagen 2 bis 5), für das Beiblatt zum Semesterzeugnis gemäß Anlage 7 sowie für Zeugnisse über abschließende Prüfungen (Anlage 11) und über Zusatzprüfungen zur Reifeprüfung (Anlage 12) ist Papier mit hellgrünem Unterdruck gemäß Anlage 1 zu verwenden. Sofern wegen zusätzlich in das Zeugnis aufzunehmender Vermerke mit dem Zeugnisformular das Auslangen nicht gefunden werden kann, ist ein Anhang aus dem gleichen Unterdruckpapier herzustellen. Wird dem Zeugnis eine schriftliche Erläuterung (Abs. 6 zweiter Satz) hinzugefügt, sind jedenfalls die Bezeichnung und der Standort der Schule anzuführen sowie die Unterschriften der Schulclusterleitung und der Klassenvorständin oder des Klassenvorstandes bzw. der Klassenlehrerin oder des Klassenlehrers sowie ein Rundsiegel beizufügen. Jeder Anhang sowie jede schriftliche Erläuterung sind so mit dem Zeugnis zu verbinden, dass nachträgliches Austauschen des Anhanges bzw. der Erläuterung nicht möglich ist.
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40201458","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40223867","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **2. Abschnitt**
 **Zeugnisse, Schulbesuchsbestätigungen**
@@ -48,7 +49,7 @@ language_status: "official"
 „Er/Sie hat gemäß § 22 Abs. 2 lit. g/§ 22a Abs. 2 Z 8 des Schulunterrichtsgesetzes die/den ... Klasse/Jahrgang (... Schulstufe)/das ... Semester der/des ... Klasse/Jahrganges (... Schulstufe) mit ausgezeichnetem Erfolg abgeschlossen.“;
 - 1a. wenn der Schüler die betreffende Schulstufe oder das betreffende Semester gemäß § 22 Abs. 2 lit. h bzw. § 22a Abs. 2 Z 9 des Schulunterrichtsgesetzes mit gutem Erfolg abgeschlossen hat:
 „Er/Sie hat gemäß § 22 Abs. 2 lit. h/§ 22a Abs. 2 Z 9 des Schulunterrichtsgesetzes die/den ... Klasse/Jahrgang (... Schulstufe)/das ... Semester der/des ... Klasse/Jahrganges (... Schulstufe) mit gutem Erfolg abgeschlossen.“;
-- 1b. wenn der Schüler nach erfolgreichem Abschluß der 7. Schulstufe der Volksschule oder der 3. Klasse der Hauptschule, der 3. Klasse der Neuen Mittelschule oder der 3. Klasse der allgemeinbildenden höheren Schule die Polytechnische Schule erfolgreich abgeschlossen hat:
+- 1b. wenn der Schüler nach erfolgreichem Abschluß der 7. Schulstufe der Volksschule oder der 3. Klasse der Neuen Mittelschule oder der 3. Klasse der allgemeinbildenden höheren Schule die Polytechnische Schule erfolgreich abgeschlossen hat:
 „Er/Sie hat die 8. Schulstufe gemäß § 28 Abs. 3 des Schulunterrichtsgesetzes erfolgreich abgeschlossen.“;
 - 2. wenn der Schüler gemäß § 25 des Schulunterrichtsgesetzes zum Aufsteigen in die nächsthöhere Schulstufe
   - a) berechtigt ist:
@@ -133,8 +134,7 @@ language_status: "official"
 „Er/Sie wurde gemäß § 8b Abs. 1/§ 8b Abs. 2/§ 8c in Verbindung mit § 8b Abs. 1/§ 8c in Verbindung mit § 8b Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unter Anwendung des § 3a der Verordnung über die Lehrpläne für Berufsschulen, BGBl. Nr. 430/1976 in der jeweils geltenden Fassung, unterrichtet.“;
 - 22b. wenn ein Schüler an einer Berufsschule unter Anwendung des § 4 der Verordnung über die Lehrpläne für Berufsschulen (Lehrplan 2016), BGBl. II Nr. 211/2016, gemäß § 8b Abs. 1 oder Abs. 2 oder gemäß § 8c in Verbindung mit § 8b Abs. 1 oder Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unterrichtet wurde:
 „Er/Sie wurde gemäß § 8b Abs. 1/§ 8b Abs. 2/§ 8c in Verbindung mit § 8b Abs. 1/§ 8c in Verbindung mit § 8b Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unter Anwendung des § 4 der Verordnung über die Lehrpläne für Berufsschulen (Lehrplan 2016), BGBl. Nr. 211/2016 in der jeweils geltenden Fassung, unterrichtet.“;
-- 23. an der Hauptschule (ausgenommen in der 4. Klasse):
-„Er/Sie hat gemäß § 31c des Schulunterrichtsgesetzes im nächsten Unterrichtsjahr den Pflichtgegenstand Deutsch in der . . . Leistungsgruppe, den Pflichtgegenstand Mathematik in der ... Leistungsgruppe und den Pflichtgegenstand Lebende Fremdsprache in der ... Leistungsgruppe zu besuchen.“;
+(Anm.: Z 23 aufgehoben durch Art. 4 Z 10, BGBl. II N. 264/2020)
 - 24. an berufsbildenden mittleren und höheren Schulen die Angabe des Lehrplans, nach dem im abgelaufenen Schuljahr unterrichtet worden ist, unter Zitierung der Bundesgesetzblattnummer(n):
 „Er/Sie ist im Schuljahr ........ nach dem Lehrplan .................................... BGBl. II Nr. .../.............. unterrichtet worden.“.
 (2) Beim Religionsbekenntnis ist von Amts wegen die Zugehörigkeit zu einer gesetzlich anerkannten Kirche oder Religionsgesellschaft bzw. die Zugehörigkeit zu einer staatlich eingetragenen religiösen Bekenntnisgemeinschaft zu vermerken.
@@ -290,7 +290,7 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 § 11b. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40217228","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
+<!-- {"label":"§ 12","id":"NOR40223868","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **In- und Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -326,6 +326,9 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 (20) Für das Inkrafttreten der durch die Verordnung BGBl. II Nr. 260/2019 geänderten oder eingefügten Bestimmungen gilt Folgendes:
 - 1. § 5 Abs. 2a sowie die Anlagen 2, 3, 4, 5, 7, 9, 10, 11, 12, 13, 14, 15, 16 und 17 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 2 Abs. 5a und § 11a Abs. 1 und 3 treten mit 1. September 2019 in Kraft.
+(21) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 264/2020 treten wie folgt in bzw. außer Kraft:
+- 1. § 2 Abs. 1, 3a und Abs. 10, § 3 Abs. 1 Z 1b (in der Fassung der Z 5) sowie die Anlage 16 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 3 Abs. 1 Z 23 außer Kraft;
+- 2. § 2 Abs. 6, § 3 Abs. 1 Z 1b (in der Fassung der Z 6), § 3 Abs. 1 Z 19 und 20, § 5 Abs. 2 sowie die Anlagen 2 und 15 treten mit 1. September 2020 in Kraft; gleichzeitig tritt § 3 Abs. 1 Z 8a, 8b, 8d, 8e und 8f außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
@@ -444,11 +447,12 @@ Z 8 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und laut
 (Anm.: Schulbesuchsbestätigung als PDF dokumentiert)
 
 ## Anl. 16
-<!-- {"label":"Anl. 16","id":"NOR40217241","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
+<!-- {"label":"Anl. 16","id":"NOR40223879","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Anlage 16**
 (Anm.: Schulbesuchsbestätigung als PDF dokumentiert
-Z 7 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 3, 4 und 16 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ ersetzt.“.)
+Z 7 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 3, 4 und 16 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ ersetzt.“
+Art. 4 Z 13 der Novelle BGBl. II Nr. 264/2020 konnte nicht eingearbeitet werden und lautet: „In der Anlage 16 wird das Wort „Jahrganges“ durch das Wort „Jahrgang“ ersetzt.“.)
 
 ## Anl. 17
 <!-- {"label":"Anl. 17","id":"NOR40217242","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
