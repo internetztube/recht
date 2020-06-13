@@ -60,11 +60,12 @@ language_status: "official"
 § 2a. Soweit in dieser Verordnung auf Bestimmungen anderer Verordnungen verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40191973","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40223864","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Inkrafttreten**
 § 3. (1) Diese Verordnung tritt mit 1. September 2012 in Kraft.
 (2) § 1 Abs. 2, § 2, § 2a samt Überschrift, § 3 Abs. 1 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(3) § 1 Abs. 2 und 3 sowie die Anlage treten mit 1. September 2020 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40191974","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
