@@ -13,11 +13,11 @@ language_status: "official"
 # Wahl der Klassenelternvertreter
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40140197","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40223860","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Allgemeine Bestimmung**
 § 1. Die Wahl des Klassenelternvertreters (Stellvertreters) ist als erster Tagesordnungspunkt der ersten Sitzung der Klassenforen zu Beginn des Schuljahres durchzuführen
-- 1. in der Vorschulstufe, der 1. Schulstufe der Volksschulen und der Sonderschule sowie der 1. Klasse der Hauptschule und der Neuen Mittelschule;
+- 1. in der Vorschulstufe, der 1. Schulstufe der Volksschulen und der Sonderschule sowie der 1. Klasse der Neuen Mittelschule;
 - 2. in höheren Stufen der in Z 1 genannten Schularten, wenn vor Eingehen in die Tagesordnung ein Wahlvorschlag erstattet wird, der Klassenelternvertreter (Stellvertreter) von seiner Funktion gemäß § 63a Abs. 5 des Schulunterrichtsgesetzes zurücktritt oder sein Kind aus dem Klassenverband ausscheidet;
 - 3. bei Zusammenlegung oder Teilung von Klassen; werden Klassen während des Unterrichtsjahres zusammengelegt oder geteilt, hat die Wahl in der gemäß § 63a Abs. 4 des Schulunterrichtsgesetzes einzuberufenden Sitzung des Klassenforums stattzufinden.
 
@@ -85,8 +85,11 @@ language_status: "official"
 § 10. Die Wahlakten (Wahlvorschläge, Stimmzettel, schriftlicher Vermerk über das Wahlergebnis) sind vom Klassenlehrer oder Klassenvorstand in einem Umschlag unter Verschluß bis zur nächsten Wahl aufzubewahren und sodann zu vernichten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40140198","since":"2012-05-31","amended_by":"BGBl. II Nr. 185/2012"} -->
+<!-- {"label":"§ 11","id":"NOR40223861","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 § 11. (1) Diese Verordnung tritt mit 1. September 1988 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Unterricht, Kunst und Sport über die Wahl der Klassenelternvertreter, BGBl. Nr. 446/1986, außer Kraft.
 (3) § 1 Z 1 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 185/2012 tritt mit 1. September 2012 in Kraft.
+(4) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 264/2020 treten wie folgt in Kraft:
+- 1. § 1 Z 1 (in der Fassung der Z 1) tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 1 Z 1 (in der Fassung der Z 2) tritt mit 1. September 2020 in Kraft.
