@@ -70,7 +70,7 @@ Bei der Mitarbeit sind Leistungen zu berücksichtigen, die der Schüler in Allei
 (3) Aufzeichnungen über diese Leistungen sind so oft und so eingehend vorzunehmen, wie dies für die Leistungsbeurteilung erforderlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40189086","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40223846","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Mündliche Prüfungen**
 § 5. (1) Mündliche Prüfungen bestehen aus mindestens zwei voneinander möglichst unabhängigen an einen bestimmten Schüler gerichteten Fragen, die dem Schüler die Möglichkeit bieten, seine Kenntnisse auf einem oder mehreren Stoffgebieten darzulegen oder anzuwenden.
@@ -87,7 +87,7 @@ Bei der Mitarbeit sind Leistungen zu berücksichtigen, die der Schüler in Allei
 - a) in der Volksschule
   - aa) in der 1. bis 4. Schulstufe in allen Unterrichtsgegenständen,
   - bb) in der 5. bis 8. Schulstufe in Bildnerischer Erziehung, Bewegung und Sport, Werkerziehung (Technisches Werken, Textiles Werken) und Geometrischem Zeichnen,
-- b) in der Hauptschule und in der Neuen Mittelschule in Bildnerischer Erziehung, Geometrischem Zeichnen, Bewegung und Sport, Werkerziehung (Technisches Werken, Textiles Werken), Maschinschreiben und Kurzschrift,
+- b) in der Neuen Mittelschule in Bildnerischer Erziehung, Geometrischem Zeichnen, Bewegung und Sport, Werkerziehung (Technisches Werken, Textiles Werken), Maschinschreiben und Kurzschrift,
 - c) in der Polytechnischen Schule in Bewegung und Sport, Technischem Zeichnen, Werkerziehung, Stenotypie, Maschinschreiben und Kurzschrift,
 - d) in den allgemeinbildenden höheren Schulen in Geometrischem Zeichnen, Bewegung und Sport und Werkerziehung (Technisches Werken, Textiles Werken) sowie in der Unterstufe in Bildnerischer Erziehung (ausgenommen in allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen Ausbildung, soweit Bildnerische Erziehung schwerpunktbildend ist), Kurzschrift, Maschinschreiben, Bildnerisches Gestalten und Werkerziehung (ausgenommen in allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen Ausbildung, soweit Bildnerische Erziehung schwerpunktbildend ist),
 - e) in den berufsbildenden Schulen in Bewegung und Sport und
@@ -126,7 +126,7 @@ vorgesehen sind. Der Schulleiter kann in den Fällen der lit. a und d aus besond
 (11) Wenn die Leistungen von mehr als der Hälfte der Schüler bei einer Schularbeit mit „Nicht genügend“ zu beurteilen sind, so ist die Schularbeit mit neuer Aufgabenstellung aus demselben Lehrstoffgebiet einmal zu wiederholen. Als Grundlage für die Beurteilung ist in diesem Fall jene Schularbeit heranzuziehen, bei der der Schüler die bessere Leistung erbracht hat. Die Wiederholung der Schularbeit ist innerhalb von zwei Wochen, in lehrgangsmäßigen Berufsschulen innerhalb einer Woche, nach Rückgabe der Schularbeit durch den Lehrer durchzuführen; diese Frist verlängert sich um die in diese Frist fallenden unmittelbar aufeinanderfolgenden schulfreien Tage. Der Termin der neuerlichen Schularbeit ist bei der Rückgabe der zu wiederholenden Schularbeit bekanntzugeben und im Klassenbuch zu vermerken.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40189088","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
+<!-- {"label":"§ 8","id":"NOR40223848","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Schriftliche Überprüfungen**
 § 8. (1) Schriftliche Überprüfungen umfassen ein in sich abgeschlossenes kleineres Stoffgebiet. Folgende Formen schriftlicher Überprüfungen sind zulässig:
@@ -148,8 +148,8 @@ vorgesehen sind. Der Schulleiter kann in den Fällen der lit. a und d aus besond
 (9) Die Aufgabenstellungen nach Abs. 1 lit. a sind jedem Schüler in vervielfältigter Form vorzulegen.
 (10) Die schriftlichen Überprüfungen sind den Schülern innerhalb einer Woche korrigiert und beurteilt zurückzugeben. Den Erziehungsberechtigten ist Gelegenheit zur Einsichtnahme zu geben, sofern nicht die Wohnorte der Erziehungsberechtigten einerseits und des Schülers andererseits getrennt sind oder es sich nicht bereits um eigenberechtigte Schüler handelt.
 (11) Schriftliche Überprüfungen sind unzulässig:
-- a) in der Volksschule in Bildnerischer Erziehung, Bewegung und Sport, Werkerziehung (Technisches Werken, Textiles Werken) und Geometrischem Zeichnen,
-- b) in der Hauptschule und in der Neuen Mittelschule in Bildnerischer Erziehung, Geometrischem Zeichnen, Bewegung und Sport und Werkerziehung (Technisches Werken, Textiles Werken),
+- a) in der Volksschule in Bildnerischer Erziehung, Bewegung und Sport, Werkerziehung (Technisches und textiles Werken) und Geometrischem Zeichnen,
+- b) in der Neuen Mittelschule in Bildnerischer Erziehung, Geometrischem Zeichnen, Bewegung und Sport und Werkerziehung (Technisches und textiles Werken),
 - c) in der Polytechnischen Schule in Bewegung und Sport, Technischem Zeichnen und Werkerziehung,
 - d) in den allgemeinbildenden höheren Schulen in Darstellender Geometrie, Fremdsprachlicher Konversation, Geometrischem Zeichnen, Bewegung und Sport und Werkerziehung (Technisches Werken, Textiles Werken) sowie in der 1. bis 5. Klasse in Bildnerischer Erziehung,
 - e) in Berufsschulen in Bewegung und Sport und Praktischer Arbeit und
@@ -197,7 +197,7 @@ vorgesehen sind. Der Schulleiter kann in den Fällen der lit. a und d aus besond
 (12) Die Leistungsbeurteilung in den Praktika während des Unterrichtsjahres, aber außerhalb des Unterrichtes obliegt dem praxisbetreuenden Lehrer; dieser hat dazu die Stellungnahme der betreffenden Praxiseinrichtung einzuholen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40189090","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
+<!-- {"label":"§ 12","id":"NOR40223852","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Äußere Form der Arbeit als Bestandteil der Leistung**
 § 12. (1) Die äußere Form der Arbeit ist als ein wesentlicher Bestandteil der Leistung bei der Leistungsbeurteilung für die nachstehenden Unterrichtsgegenstände mit zu berücksichtigen, soweit Abs. 2 nicht anderes bestimmt, und zwar
@@ -209,7 +209,7 @@ vorgesehen sind. Der Schulleiter kann in den Fällen der lit. a und d aus besond
   - e) Schreiben,
   - f) Werkerziehung (Technisches Werken, Textiles Werken),
   - g) Geometrischem Zeichnen;
-- 2. in der Hauptschule, in der Neuen Mittelschule und in der Polytechnischen Schule in
+- 2. in der Neuen Mittelschule und in der Polytechnischen Schule in
   - a) Geometrischem Zeichnen bzw. Technischem Zeichnen,
   - b) Ernährung und Haushalt, Hauswirtschaft und Kinderpflege,
   - c) Kurzschrift,
@@ -232,12 +232,12 @@ vorgesehen sind. Der Schulleiter kann in den Fällen der lit. a und d aus besond
 (2) Für Sonderschulen finden die Bestimmungen des Abs. 1 Z 1 und 2 sinngemäß Anwendung. In Sonderschulen für blinde und körperbehinderte Kinder entfällt die Berücksichtigung der äußeren Form der Arbeit bei der Leistungsbeurteilung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40189091","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
+<!-- {"label":"§ 13","id":"NOR40223853","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Schularten, für deren Aufgabe Bildnerische Erziehung, Werkerziehung (Technisches Werken, Textiles Werken), Bewegung und Sport sowie Musikerziehung von besonderer Bedeutung sind**
 § 13. Bei der Beurteilung der Leistungen in Bildnerischer Erziehung, Bewegung und Sport, Musikerziehung und Werkerziehung (Technisches Werken, Textiles Werken) ist § 11 Abs. 9 in folgenden Fällen nicht anzuwenden:
-- a) in den Hauptschulen und in den Neuen Mittelschulen unter besonderer Berücksichtigung der musischen Ausbildung in Musikerziehung,
-- b) in den Hauptschulen und in den Neuen Mittelschulen unter besonderer Berücksichtigung der sportlichen Ausbildung in Bewegung und Sport,
+- a) in den Neuen Mittelschulen unter besonderer Berücksichtigung der musischen Ausbildung in Musikerziehung,
+- b) in den Neuen Mittelschulen unter besonderer Berücksichtigung der sportlichen Ausbildung in Bewegung und Sport,
 - c) im Wirtschaftskundlichen Realgymnasium in Werkerziehung (Technisches Werken, Textiles Werken),
 - d) im Oberstufenrealgymnasium mit Instrumentalmusik in Musikerziehung und Instrumentalunterricht,
 - e) im Oberstufenrealgymnasium mit Bildnerischem Gestalten und Werkerziehung in Bildnerischer Erziehung und Werkerziehung,
@@ -456,7 +456,7 @@ liegen darf.
 (4) § 11 Abs. 2 bis 3a und 4 bis 10, § 12 Abs. 1, § 15 Abs. 1, 3 und 4 sowie § 20 sind sinngemäß anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40217224","since":"2019-08-28","amended_by":"BGBl. II Nr. 259/2019"} -->
+<!-- {"label":"§ 24","id":"NOR40223856","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **6. ABSCHNITT**
 **SCHLUSSBESTIMMUNGEN**
@@ -474,3 +474,6 @@ liegen darf.
 - 2. § 5 Abs. 7, § 11 Abs. 4, § 18 Abs. 1, die Überschrift des 5. Abschnitts, § 20 samt Überschrift, § 21 Abs. 12 sowie § 23 samt Überschrift treten hinsichtlich der 10. Schulstufen von zumindest dreijährigen mittleren und höheren Schulen mit 1. September 2017 und hinsichtlich der weiteren Schulstufen dieser Schularten mit 1. September des jeweiligen Folgejahres in Kraft.
 (7) § 5 Abs. 11 lit. f, § 7 Abs. 7 lit. d, Abs. 8a und Abs. 9, § 8 Abs. 5 lit. d, § 11 Abs. 11, § 12 Abs. 1 Z 4, § 13 lit. i,§ 15 Abs. 1, § 17 samt Überschrift, § 18 Abs. 1 lit. b und § 22 Abs. 5 lit. b sowie der 5a. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 424/2016 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (8) Die Überschrift des § 23a und § 23a Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 259/2019 treten mit 1. September 2019 in Kraft.
+(9) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 264/2020 treten wie folgt in Kraft:
+- 1. § 5 Abs. 11 lit. b (in der Fassung der Z 1), § 8 Abs. 11 lit. b (in der Fassung der Z 1), § 8 Abs. 11 lit. a und b (in der Fassung der Z 3), § 12 Abs. 1 Z 2 (in der Fassung der Z 5), § 13 lit. a und b (in der Fassung der Z 6) treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 5 Abs. 11 lit. b (in der Fassung der Z 2), § 8 Abs. 11 lit. b (in der Fassung der Z 2), § 12 Abs. 1 Z 2 (in der Fassung der Z 2), § 13 lit. a und b (in der Fassung der Z 2) sowie § 14 Abs. 7 treten mit 1. September 2020 in Kraft; gleichzeitig treten § 11 Abs. 3b sowie § 14a samt Überschrift außer Kraft.
