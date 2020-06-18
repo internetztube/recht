@@ -935,7 +935,7 @@ zu übermitteln.
 (3) Abweichend von § 7 Abs. 6 verfallen Urlaubsansprüche, die in den Jahren 2017 und 2018 erworben wurden, wenn der Arbeitnehmer den Urlaub nicht bis zum 31. Mai des drittfolgenden Jahres nach dem Kalenderjahr, in dem der Urlaubsanspruch entstanden ist, verbraucht hat. Urlaubsansprüche, die in den Jahren 2019 und 2020 erworben werden, verfallen bis zum 30. April des drittfolgenden Jahres nach dem Kalenderjahr, in dem der Urlaubsanspruch entstanden ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40221576","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 40","id":"NOR40223627","since":"2020-06-18","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Wirksamkeitsbeginn**
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -992,6 +992,7 @@ zu übermitteln.
 (37) Die §§ 8 Abs. 8, 31 Abs. 1, 2 und 4 sowie § 31a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
 (38) § 8 Abs. 8, § 9 Abs. 6, § 13l Abs. 8, § 31 Abs. 4 sowie § 31a Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 (39) § 39a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(40) § 31 Abs. 4 sowie § 31a Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2020 treten mit 1. Juli 2020 in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
