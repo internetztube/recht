@@ -650,7 +650,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 29,25 €)
 § 30. Für die Befreiung von Abgaben gelten die Bestimmungen der §§ 109 und 110 des Allgemeinen Sozialversicherungsgesetzes entsprechend.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40211587","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 30a","id":"NOR40223609","since":"2020-06-18","amended_by":"BGBl. I Nr. 52/2020"} -->
 
 **Abschnitt VI**
 **Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 19, 21 bis 30 und 31 bis 33, 37 und 38 sowie Abs. 6**
@@ -668,6 +668,7 @@ Abfuhr der Beiträge an die Träger der Pensionsversicherung nach § 63,
 Abfuhr der Zusatzbeiträge an den Ausgleichsfonds der Pensionsversicherungsträger nach § 63a,
 Erstattung der Pensionsversicherungsbeiträge nach § 70 Abs. 2 bis 4 sowie
 Vergütung für die Mitwirkung an fremden Aufgaben nach § 82.
+(1a) Für Versicherungsverhältnisse nach § 1 Abs. 1 Z 25 bis 28, 31 bis 33, 34 lit. a und b, 35 sowie 37 ist § 41a ASVG so anzuwenden, dass an die Stelle der Österreichischen Gesundheitskasse die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau tritt. Dies gilt auch für Versicherungsverhältnisse von Personen nach § 1 Abs. 1 Z 38 und Abs. 6, sofern diese als DienstnehmerInnen einem im ersten Satz genannten Pflichtversicherungstatbestand unterliegen würden.
 (2) Für die nach § 1 Abs. 1 Z 25 bis 28 und 31 bis 33 und 37 Versicherten sind darüber hinaus die Bestimmung über die Haftung für Beitragsschuldigkeiten nach§ 67 ASVG sowie der Abschnitt VIII des Ersten Teiles des ASVG anzuwenden. Dies gilt auch für die nach § 1 Abs. 1 Z 38 und Abs. 6 Versicherten, sofern sie als Dienstnehmer der Pflichtversicherung nach § 1 Abs. 1 Z 25 bis 28 und 31 bis 33 und 37 unterliegen würden.
 
 ## § 30b
@@ -1960,14 +1961,14 @@ Vor der Enthebung des Versicherungsvertreters/der Versicherungsvertreterin nach 
 § 137. Die Amtsdauer der Verwaltungskörper währt jeweils fünf Jahre. Nach Ablauf der Amtsdauer hat der alte Verwaltungskörper die Geschäfte so lange weiterzuführen, bis der neue Verwaltungskörper zusammentritt. Die Zeit der Weiterführung der Geschäfte durch den alten Verwaltungskörper zählt auf die fünfjährige Amtsdauer des neuen Verwaltungskörpers.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40211607","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 138","id":"NOR40223610","since":"2020-06-18","amended_by":"BGBl. I Nr. 52/2020"} -->
 
 **Zusammensetzung der Verwaltungskörper**
 § 138. (1) Der Verwaltungsrat besteht aus sieben Vertreter/inne/n der Dienstnehmer/innen und aus drei Vertreter/inne/n der Dienstgeber/innen.
 (2) Die Hauptversammlung setzt sich zusammen aus
 - 1. 14 Versicherungsvertreter/inne/n aus der Gruppe der Dienstnehmer/innen und sechs Versicherungsvertreter/inne/n aus der Gruppe der Dienstgeber/innen, wobei die ersten sieben Mitglieder der Gruppe der Dienstnehmer/innen bzw. drei Mitglieder der Gruppe der Dienstgeber/innen Mitglieder des Verwaltungsrates sind,
 - 2. den Vorsitzenden der Landesstellenausschüsse samt ihren Stellvertreter/inne/n,
-- 3. drei Senior/inn/envertreter/inne/n, die vom Bundesseniorenbeirat zu entsenden sind,
+- 3. drei Senior/inn/envertreter/inne/n, die vom Österreichischen Seniorenrat zu entsenden sind,
 - 4. drei Behindertenvertreter/inne/n, von denen je einer/eine vom ÖZIV Bundesverband, vom Österreichischen Behindertenrat und vom Kriegsopfer- und Behindertenverband Österreich zu entsenden ist.
 (3) Der Landesstellenausschuss für Wien, Niederösterreich und Burgenland besteht aus sechs Vertreter/inne/n der Dienstnehmer/innen und aus zwei Vertreter/inne/n der Dienstgeber/innen, die übrigen Landesstellenausschüsse bestehen jeweils aus drei Vertreter/inne/n der Dienstnehmer/innen und aus einem Vertreter/einer Vertreterin der Dienstgeber/innen.
 
@@ -3123,6 +3124,15 @@ gemäß BGBl. II Nr. 609/2020 bis zum Ablauf des 31.3.2021)
 (5) Abweichend von § 56 Abs. 3 Z 1 besteht rückwirkend ab dem 11. März 2020 für die Dauer der COVID-19-Pandemie, längstens jedoch bis zum 31. Dezember 2020, die Anspruchsberechtigung für Kinder und Enkel längstens bis zum 27. Lebensjahr und sechs Monaten.
 (___________
 Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
+
+## § 260
+<!-- {"label":"§ 260","id":"NOR40223612","since":"2020-06-18","amended_by":"BGBl. I Nr. 52/2020"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 52/2020**
+§ 260. (1) § 258 Abs. 2a in der Fassung der Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2020 tritt rückwirkend mit 6. Mai 2020 in Kraft und mit Ablauf des 31. Mai 2020 außer Kraft. § 258 Abs. 2a in der Fassung der Z 5 ist auf Beurteilungen der individuellen Risikosituation bzw. COVID-19-Risiko-Atteste anzuwenden, die ab 6. Mai 2020 bis zum Ablauf des 31. Mai 2020 durchgeführt bzw. ausgestellt werden.
+(2) § 258 Abs. 1 erster Satz und 4 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2020 tritt rückwirkend mit 6. Mai 2020 in Kraft.
+(3) § 258 Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2020 tritt mit 1. Juni 2020 in Kraft.
+(4) § 258 Abs. 2a in der Fassung der Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2020 tritt mit 1. Juni 2020 in Kraft und ist auf COVID-19-Risiko-Atteste anzuwenden, die ab diesem Zeitpunkt ausgestellt werden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
