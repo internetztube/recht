@@ -11669,6 +11669,17 @@ gemäß BGBl. II Nr. 609/2020 bis zum Ablauf des 31.3.2021)
 (___________
 Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 
+## § 737
+<!-- {"label":"§ 737","id":"NOR40223705","since":"2020-06-18","amended_by":"BGBl. I Nr. 54/2020"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 54/2020**
+§ 737. (1) § 41a Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt nicht in Kraft.
+(2) Die §§ 41a und 49 Abs. 3 Z 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2020 treten mit 1. Juli 2020 in Kraft.
+(3) § 735 Abs. 2a in der Fassung der Z 1c in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2020 tritt rückwirkend mit 6. Mai 2020 in Kraft und mit Ablauf des 31. Mai 2020 außer Kraft. § 735 Abs. 2a in der Fassung der Z 1c ist auf Beurteilungen der individuellen Risikosituation bzw. COVID-19-Risiko-Atteste anzuwenden, die ab 6. Mai 2020 bis längstens 31. Mai 2020 durchgeführt bzw. ausgestellt werden.
+(4) § 735 Abs. 4 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2020 tritt rückwirkend mit 6. Mai 2020 in Kraft.
+(5) § 735 Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2020 tritt mit 1. Juni 2020 in Kraft.
+(6) § 735 Abs. 2a in der Fassung der Z 1d in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2020 tritt mit 1. Juni 2020 in Kraft und ist auf COVID-19-Risiko-Atteste anzuwenden, die ab diesem Zeitpunkt ausgestellt werden.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
