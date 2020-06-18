@@ -160,7 +160,7 @@ Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung 
 (2) Der Bundesminister für Finanzen kann in den Angelegenheiten dieses Bundesgesetzes gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte der Länder wegen Rechtswidrigkeit Revision an den Verwaltungsgerichtshof erheben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40217635","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 16","id":"NOR40223707","since":"2020-06-18","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Inkrafttreten**
 § 16. (1) Die Bestimmungen dieses Bundesgesetzes sind erstmals für den Monat Jänner 1994 anzuwenden.
@@ -178,6 +178,8 @@ Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung 
 (13) § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2018, tritt mit 1. Jänner 2020 in Kraft.
 (Anm.: Abs. 14 und 15 wurden nicht vergeben)
 (16) § 13 und § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 treten mit 1. Juli 2020 in Kraft.
+(17) § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt nicht in Kraft.
+(18) § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2020 tritt mit 1. Juli 2020 in Kraft.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12052713","since":"1993-12-01"} -->
