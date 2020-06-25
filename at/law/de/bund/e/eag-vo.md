@@ -44,7 +44,7 @@ handelt. Auf elektrische Glühlampen und In-vitro-Diagnostika sind ab 15. August
 (3) Geräte, Waffen, Munition und Kriegsmaterial, die eigens für militärische Zwecke bestimmt sind und denen Bedeutung für die Wahrung der wesentlichen Sicherheitsinteressen Österreichs zukommt, sind von dieser Verordnung ausgenommen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40215436","since":"2019-06-28","amended_by":"BGBl. II Nr. 173/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40224131","since":"2020-06-25","amended_by":"BGBl. II Nr. 272/2020"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieser Verordnung ist oder sind
@@ -79,11 +79,11 @@ eingerichtete Stellen, bei denen Elektro- und Elektronik-Altgeräte aus privaten
 - 16. „ortsfeste industrielle Großwerkzeuge“ eine groß angelegte Anordnung mehrerer Maschinen, Geräte oder Bauteile, die für eine bestimmte Anwendung gemeinsam eine Funktion erfüllen, die von Fachpersonal dauerhaft an einem bestimmten Ort installiert und abgebaut werden und die von Fachpersonal in einer industriellen Fertigungsanlage oder einer Forschungs- und Entwicklungsanlage eingesetzt und instand gehalten werden,
 - 17. „ortsfeste Großanlage“ eine groß angelegte Kombination von Geräten unterschiedlicher Art und gegebenenfalls weiteren Einrichtungen, die von Fachpersonal montiert und installiert werden und dazu bestimmt sind, auf Dauer an einem vorbestimmten Ort, wie insbesondere als Teil eines Gebäudes oder Bauwerks, betrieben und von Fachpersonal abgebaut zu werden, und nur durch die gleichen speziell konstruierten Geräte ersetzt werden können,
 - 18. „Kabel“ alle ummantelten elektrischen Leitungen mit einer Nennspannung von weniger als 250 Volt, die als Verbindung oder Verlängerung zum Anschluss von Elektro- oder Elektronikgeräten an eine Steckdose oder zur Verbindung von zwei oder mehr Elektro- oder Elektronikgeräten dienen,
-- 19. „Vertreiber“ jede natürliche oder juristische Person in der Lieferkette außer dem Hersteller, die ein Elektro- oder Elektronikgerät in der Europäischen Union in Verkehr setzt,
+- 19. „Vertreiber“ jede natürliche oder juristische Person in der Lieferkette, die ein Elektro- oder Elektronikgerät in der Europäischen Union in Verkehr setzt,
 - 20. „Wirtschaftsakteure“ die Hersteller, die beauftragten Personen gemäß § 4a Abs. 2 und die Vertreiber,
 - 21. „homogener Werkstoff“ ein Werkstoff von durchgehend gleichförmiger Zusammensetzung oder ein aus verschiedenen Werkstoffen bestehender Werkstoff, der nicht durch mechanische Vorgänge wie Abschrauben, Schneiden, Zerkleinern, Mahlen und Schleifen in einzelne Werkstoffe zerlegt oder getrennt werden kann,
-- 22. „medizinisches Gerät“ ein Medizinprodukt im Sinne von Artikel 1 Absatz 2 Buchstabe a der Richtlinie 93/42/EWG über Medizinprodukte, ABl. Nr. L 169 vom 12.07.1993 S. 1, zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. Nr. L 247 vom 21.09.2007 S. 21, das ein Elektro- oder Elektronikgerät ist,
-- 23. „In-vitro-Diagnostikum“ ein Elektro- oder Elektronikgerät im Sinne von Artikel 1 Absatz 2 Buchstabe b der Richtlinie 98/79/EG über In-vitro-Diagnostika, ABl. Nr. L 331 vom 07.12.1998 S. 1, zuletzt geändert durch die Richtlinie 2011/100/EU, ABl. Nr. L 341 vom 22.12.2011 S. 50,
+- 22. „medizinisches Gerät“ ein Medizinprodukt im Sinne von Artikel 1 Absatz 2 Buchstabe a und b der Richtlinie 93/42/EWG über Medizinprodukte, ABl. Nr. L 169 vom 12.07.1993 S. 1, zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. Nr. L 247 vom 21.09.2007 S. 21, das ein Elektro- oder Elektronikgerät ist,
+- 23. „In-vitro-Diagnostikum“ ein Elektro- oder Elektronikgerät im Sinne von Artikel 1 Absatz 2 Buchstabe b und c der Richtlinie 98/79/EG über In-vitro-Diagnostika, ABl. Nr. L 331 vom 07.12.1998 S. 1, zuletzt geändert durch die Richtlinie 2011/100/EU, ABl. Nr. L 341 vom 22.12.2011 S. 50,
 - 24. „aktives implantierbares medizinisches Gerät“ jedes aktive medizinische Gerät, das dafür ausgelegt ist, ganz oder teilweise durch einen chirurgischen oder medizinischen Eingriff in den menschlichen Körper oder durch einen medizinischen Eingriff in eine natürliche Körperöffnung eingeführt zu werden, und dazu bestimmt ist, nach dem Eingriff dort zu verbleiben,
 - 25. „industrielle Überwachungs- und Kontrollinstrumente“ Überwachungs- und Kontrollinstrumente, die ausschließlich für industrielle und gewerbliche Zwecke bestimmt sind,
 - 26. „Ersatzteil“ ein Einzelteil eines Elektro- oder Elektronikgeräts, das einen Bestandteil eines Elektro- oder Elektronikgeräts ersetzen kann. Das Elektro- oder Elektronikgerät kann ohne diesen Bestandteil nicht ordnungsgemäß funktionieren. Die Funktionstüchtigkeit des Elektro- oder Elektronikgeräts kann wiederhergestellt oder verbessert werden, wenn der Bestandteil durch einen Ersatzteil ersetzt wird.
@@ -91,7 +91,7 @@ eingerichtete Stellen, bei denen Elektro- und Elektronik-Altgeräte aus privaten
 - 28. „Masse an Elektro- und Elektronikgeräten“ das Bruttogewicht (Versandgewicht) eines Elektro- und Elektronikgeräts, einschließlich aller elektrischen und elektronischen Zubehörteile, jedoch ausschließlich Verpackung, Batterien, Akkumulatoren, Gebrauchsanweisungen, Handbüchern, nichtelektrischen und nichtelektronischen Zubehörteilen sowie Verbrauchsmaterialien.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40205495","since":"2018-07-24","amended_by":"BGBl. II Nr. 185/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40224132","since":"2020-06-25","amended_by":"BGBl. II Nr. 272/2020"} -->
 
 **Stoffverbote und Vermeidung**
 § 4. (1) Es ist verboten, Elektro- und Elektronikgeräte – einschließlich Kabel und Ersatzteile für die Reparatur, die Wiederverwendung, die Aktualisierung von Funktionen oder die Erweiterung des Leistungsvermögens – in Verkehr zu setzen, die mehr als jeweils 0,1 Gewichtsprozent Blei, Quecksilber, sechswertiges Chrom, polybromiertes Biphenyl (PBB), polybromierten Diphenylether (PBDE), Di(2-ethylhexyl)phthalat (DEHP), Butylbenzylphthalat (BBP), Dibutylphthalat (DBP) oder Diisobutylphthalat (DIBP) je homogenem Werkstoff oder mehr als 0,01 Gewichtsprozent Cadmium je homogenem Werkstoff enthalten.
@@ -121,7 +121,7 @@ und
   - d) die aus industriellen Überwachungs- und Kontrollinstrumenten ausgebaut werden, die vor dem 22. Juli 2017 in der Europäischen Union in Verkehr gebracht wurden, und in Elektro- und Elektronikgeräten verwendet werden, die vor dem 22. Juli 2027 in der Europäischen Union in Verkehr gebracht werden und
   - e) die aus jedweden anderen Elektro- und Elektronikgeräten ausgebaut werden, die keiner der in Anhang 1 genannten Kategorien zuzuordnen sind, sofern diese vor dem 22. Juli 2019 in der Europäischen Union neu in Verkehr gesetzt wurden und in Elektro- und Elektronikgeräten verwendet werden, die vor dem 22. Juli 2029 in der Europäischen Union in Verkehr gebracht werden,
 sofern die Wiederverwendung in einem überprüfbaren geschlossenen zwischenbetrieblichen System erfolgt und den Verbrauchern mitgeteilt wird, dass Ersatzteile wiederverwendet wurden.
-(2a) Abs. 1 gilt nicht für die in Anhang 2 und Anhang 2a genannten Verwendungen.
+(2a) Abs. 1 gilt nicht in den Fällen und unter den genannten Bedingungen, die in Anhang III und Anhang IV der Richtlinie 2011/65/EG zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. Nr. L 174 vom 01.07.2011 S 88, in der jeweils geltenden Fassung festgelegt werden.
 (2b) Abs. 1 und die §§ 4a und 4b gelten nicht für
 - 1. Ausrüstungsgegenstände für einen Einsatz im Weltraum,
 - 2. ortsfeste industrielle Großwerkzeuge,
@@ -273,13 +273,14 @@ haben diese Geräte zumindest unentgeltlich zurückzunehmen.
 (3) Hersteller können hinsichtlich der Elektro- und Elektronik-Altgeräte aus gewerblichen Zwecken mit den Nutzern der Geräte, ausgenommen mit privaten Haushalten, abweichend zu Abs. 1 und 2 andere Vereinbarungen über die Finanzierung der Sammlung oder Behandlung treffen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40164248","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
+<!-- {"label":"§ 11","id":"NOR40224133","since":"2020-06-25","amended_by":"BGBl. II Nr. 272/2020"} -->
 
 **Behandlung**
 § 11. (1) Hersteller haben für jene Elektro- und Elektronik-Altgeräte, die sie gemäß den §§ 7 oder 10 zurückgenommen haben, nachweislich sicherzustellen, dass
 - 1. ganze Elektro- und Elektronik-Altgeräte einer Vorbereitung zur Wiederverwendung zugeführt werden, sofern die Geräte aufgrund ihres technischen Zustandes dafür geeignet sind, dies ökologisch sinnvoll und wirtschaftlich zumutbar ist;
 - 2. nicht einer Vorbereitung zur Wiederverwendung zugeführte Elektro- und Elektronik-Altgeräte entsprechend dem Stand der Technik behandelt werden;
 - 3. die Anforderungen gemäß der Abfallbehandlungspflichtenverordnung, BGBl. II Nr. 459/2004, in der jeweils geltenden Fassung eingehalten werden;
+- 3a. die getrennt gesammelten Elektro- und Elektronik-Altgeräte nicht beseitigt werden, bevor sie einer Behandlung nach dem Stand der Technik unterzogen wurden;
 - 4. für Elektro- und Elektronik-Altgeräte gemäß Z 1 die in Anhang 3 genannten Verwertungsziele entsprechend dem darin vorgegebenen Zeitplan erreicht werden und
 - 5. im Hinblick auf die Berechnung der Zielvorgaben gemäß Z 2 Aufzeichnungen über die Masse der Elektro und Elektronik-Altgeräte, ihre Bauteile, Werkstoffe und Substanzen geführt werden, wenn diese
   - a) einer Vorbereitung zur Wiederverwendung zugeführt werden oder
@@ -291,6 +292,7 @@ Für die Aufzeichnungen gemäß Z 4 gilt § 17 Abs. 5 erster bis dritter Satz AW
 - 2. die Ausfuhr entsprechend den unionsrechtlichen Vorschriften über die Abfallverbringung ordnungsgemäß erfolgt.
 (3) Wer ganze Elektro- und Elektronik-Altgeräte zur Wiederverwendung vorbereitet (Re-use-Betrieb), hat für die Überprüfung, Reparatur und Instandsetzung von Elektro- und Elektronikgeräten über qualifiziertes Personal, wie insbesondere einen ausgebildeten Mechatroniker, zu verfügen um eine gewissenhafte Durchführung der Vorbereitung zur Wiederverwendung zu gewährleisten.
 (4) Jeder Abfallsammler (insbesondere Gemeinden oder Gemeindeverbände), der Elektro- und Elektronik-Altgeräte von einem Letztverbraucher übernimmt und diese Geräte nicht dem Hersteller zurückgibt, hat die Bestimmungen gemäß Abs. 1 bis 3 einzuhalten.
+(5) Abfallsammler und Abfallbehandler von Elektro- und Elektronik-Altgeräten haben sicherzustellen, dass die Sammlung und Beförderung von getrennt gesammelten Elektro- und Elektronik-Altgeräten so durchgeführt wird, dass die Vorbereitung zur Wiederverwendung, das Recycling und die Schadstoffentfrachtung unter optimalen Bedingungen erfolgt. Die Vorbereitung zur Wiederverwendung, das Recycling und die Schadstoffentfrachtung erfolgen unter optimalen Bedingungen, wenn die Vorgaben der §§ 4 bis 16 der Verordnung über Abfallbehandlungspflichten, BGBl. II Nr. 102/2017, eingehalten werden.
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR40164264","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
@@ -545,7 +547,7 @@ und
 § 26. Für Meldungen nach dieser Verordnung an das Register gemäß § 22 AWG 2002 ist das in der ON-Regel 192150 „Datenstrukturen für den elektronischen Datenaustausch in der Abfallwirtschaft“, ausgegeben am 1. November 2007, definierte Datenmodell (die Datenstruktur, die Datentypdefinitionen und die Feldlängen) zu verwenden. Die daraus abgeleiteten XML-Datenformatstrukturen für einzelne Aufzeichnungsinhalte, Auszüge, Zusammenfassungen und Meldungen, einschließlich Buchungsarten und Prüfregeln, werden auf dem EDM-Portal, edm.gv.at, veröffentlicht. Für die Identifikation von Personen, Standorten, Anlagen und Anlagenteilen sind die im Register gemäß § 22 AWG 2002 enthaltenen Identifikationsnummern zu verwenden. Die auf dem EDM-Portal veröffentlichten Referenztabellen mit Identifikationsnummern und standardisierten Zuordnungen sind zu verwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40215441","since":"2019-06-28","amended_by":"BGBl. II Nr. 173/2019"} -->
+<!-- {"label":"§ 27","id":"NOR40224134","since":"2020-06-25","amended_by":"BGBl. II Nr. 272/2020"} -->
 
 **Umsetzung von Gemeinschaftsrecht**
 § 27. Mit dieser Verordnung werden
@@ -617,8 +619,15 @@ S. 65,
 - 66. die delegierte Richtlinie (EU) 2019/176 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs III der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für Blei in der Beschichtung bestimmter Dioden, ABl. Nr. L 33 vom 5. Februar 2019 S 26,
 - 67. die delegierte Richtlinie (EU) 2019/178 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs III der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für Blei in Lagern und Lagerbuchsen für gewisse nicht für den Straßenverkehr bestimmte gewerblich genutzte Maschinen und Geräte, ABl. Nr. L 33 vom 5. Februar 2019 S 32,
 - 68. die delegierte Richtlinie (EU) 2019/174 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs III der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für gebundenes Blei in Kristallglas gemäß der Richtlinie 69/493/EWG, ABl. Nr. L 33 vom 5. Februar 2019 S 20,
-- 69. die delegierte Richtlinie (EU) 2019/173 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs III der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für Blei und Cadmium in Druckfarben zum Aufbringen von Emails auf Glas wie Borosilicatglas und Kalk-Natron-Glas, ABl. Nr. L 33 vom 5. Februar 2019 S 17 und
+- 69. die delegierte Richtlinie (EU) 2019/173 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs III der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für Blei und Cadmium in Druckfarben zum Aufbringen von Emails auf Glas wie Borosilicatglas und Kalk-Natron-Glas, ABl. Nr. L 33 vom 5. Februar 2019 S 17,
 - 70. die Durchführungsverordnung (EU) 2019/290 zur Festlegung eines Formats für die Registrierung und für die Berichterstattung der Hersteller von Elektro- und Elektronikgeräten und über die Häufigkeit der Berichterstattung an das Register, ABl. Nr. L 48, vom 20. Februar 2019 S 6,
+- 71. die delegierte Richtlinie (EU) 2019/1845 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs III der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für Di(2-ethylhexyl)phthalat (DEHP) in bestimmten in Motorsystemen verwendeten Gummibauteilen, ABl. Nr. L 283 vom 05.11.2019 S 38 und
+- 72. die delegierte Richtlinie (EU) 2019/1846 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs III der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für Blei in Loten zur Verwendung in bestimmten Verbrennungsmotoren, ABl. Nr. L 283 vom 05.11.2019 S 41,
+- 73. die delegierte Richtlinie (EU) 2020/360 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für Blei in platinierten Platinelektroden zur Verwendung für Leitfähigkeitsmessungen, ABl. Nr. L 67 vom 05.03.2020 S 109,
+- 74. die delegierte Richtlinie (EU) 2020/361 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs III der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für sechswertiges Chrom als Korrosionsschutzmittel des Kohlenstoffstahl-Kühlsystems in Absorptionskältemaschinen, ABl. Nr. L 67 vom 05.03.2020 S 112,
+- 75. die delegierte Richtlinie (EU) 2020/364 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für Cadmium in bestimmten strahlungstoleranten Bildaufnahmeröhren, ABl. Nr. L 67 vom 05.03.2020 S 122,
+- 76. die delegierte Richtlinie (EU) 2020/365 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs III der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für Blei in Loten und Anschlussbeschichtungen zur Verwendung in bestimmten handgeführten Verbrennungsmotoren, ABl. Nr. L 67 vom 05.03.2020 S 125 und
+- 77. die delegierte Richtlinie (EU) 2020/366 zur Änderung – zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates hinsichtlich einer Ausnahme für Blei als thermischer Stabilisator in Polyvinylchlorid, das in bestimmten medizinischen In-vitro-Diagnostika für die Analyse von Blut, anderen Körperflüssigkeiten und Körpergasen verwendet wird, ABl. Nr. L 67 vom 05.03.2020 S 129,
 umgesetzt.
 
 ## § 27a
@@ -629,7 +638,7 @@ umgesetzt.
 (2) Abweichend zu § 23 Abs. 4 und § 24 Abs. 1 entfallen die Meldepflichten betreffend Elektro- und Elektronikgeräte der Sammel- und Behandlungskategorie Photovoltaikmodule für die Kalenderjahre 2014 und 2015.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40215442","since":"2019-06-28","amended_by":"BGBl. II Nr. 173/2019"} -->
+<!-- {"label":"§ 28","id":"NOR40224135","since":"2020-06-25","amended_by":"BGBl. II Nr. 272/2020"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten**
 § 28. (1) Diese Verordnung tritt, sofern Abs. 2 nicht anderes bestimmt, mit dem der Kundmachung folgenden Tag in Kraft.
@@ -651,6 +660,7 @@ umgesetzt.
 (17) Anhang 2 Z 39a in der in der Fassung der Verordnung BGBl. II Nr. 185/2018 tritt mit 21. November 2018 in Kraft. Zugleich tritt Anhang 2 Z 39 in der zu diesem Zeitpunkt geltenden Fassung außer Kraft.
 (18) Die §§ 3, 26 und 27 sowie die Anhänge 1a und 2 in der Fassung der Verordnung BGBl. II Nr. 173/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (19) Die §§ 18 Abs. 1, 21 Abs. 1 und 3 und 23 Abs. 1, 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 173/2019 treten mit 1. Jänner 2020 in Kraft
+(20) § 3 Z 19, 22 und 23, § 4 Abs. 2a, § 11 Abs. 1 Z 3a und 5 sowie § 27 Z 69 und 71 bis 77 in der Fassung der Verordnung BGBl. II Nr. 272/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. Zugleich treten die Anhänge 2 und 2a außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40164270","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
@@ -706,202 +716,6 @@ zB Staubsauger, Teppichkehrmaschinen, Geräte zum Nähen, Leuchten, Mikrowelleng
 6. Kleine IT- und Telekommunikationsgeräte (keine äußere Abmessung beträgt mehr als 50 cm)
 zB Mobiltelefone, GPS-Geräte, Taschenrechner, Router, PCs, Drucker, Telefone.
 7. Photovoltaikmodule.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40215444","since":"2019-06-28"} -->
-
-**Anhang 2**
-**Von der Beschränkung des § 4 Abs. 1 ausgenommene Verwendungen**
-| Ausnahme | Anwendungsbereich und Gültigkeitsdaten |
-| 1. | Quecksilber in einseitig gesockelten (Kompakt-) Leuchtstofflampen, die folgende Werte (je Brennstelle) nicht übersteigen: |
-| 1a. | Für allgemeine Beleuchtungszwecke 30 W: 2,5 mg |
-| 1b. | Für allgemeine Beleuchtungszwecke ≥ 30 W und 50 W: 3,5 mg |
-| 1c. | Für allgemeine Beleuchtungszwecke ≥ 50 W und 150 W: 5 mg |
-| 1d. | Für allgemeine Beleuchtungszwecke ≥ 150 W: 15 mg |
-| 1e. | Für allgemeine Beleuchtungszwecke mit runder oder quadratischer Bauform und einem Röhrendurchmesser von ≤ 17 mm: 7 mg |
-| 1f. | Für besondere Verwendungszwecke: 5 mg |
-| 1g. | Für allgemeine Beleuchtungszwecke 30W mit einer Lebensdauer von 20 000 Stunden oder mehr: 3,5 mg | Läuft am 31. Dezember 2017 ab. |
-| 2a. | Quecksilber in beidseitig gesockelten linearen Leuchtstofflampen für allgemeine Beleuchtungszwecke, die folgende Werte (je Lampe) nicht übersteigen: |
-| 2a. I | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von 9 mm (zB T2): 4 mg |
-| 2a. II | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von ≥ 9 mm und ≤ 17 mm (zB T5): 3 mg |
-| 2a. III | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von 17 mm und ≤ 28 mm (zB T8): 3,5 mg |
-| 2a. IV | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von 28 mm (zB T12): 3,5 mg |
-| 2a. V | Tri-Phosphor-Lampen mit langer Lebensdauer (≥ 25 000 Std.): 5 mg |
-| 2b. | Quecksilber in anderen Leuchtstofflampen, die folgende Werte (je Lampe) nicht übersteigen: |
-| 2b. I | Lineare Halophosphatlampen mit Röhrendurchmesser von 28 mm (zB T10 und T12): 10 mg | Am 13. April 2012 abgelaufen. |
-| 2b. II | Nichtlineare Halophosphatlampen (alle Durchmesser): 15 mg | Läuft am 13. April 2016 ab. |
-| 2b. III | Nichtlineare Tri-Phosphor-Lampen mit einem Röhrendurchmesser von 17 mm (zB T9): 15 mg |
-| 2b. IV | Lampen für andere allgemeine Beleuchtungszwecke und für besondere Verwendungszwecke (zB Induktionslampen): 15 mg |
-| 3. | Quecksilber in CCFL- (cold cathode fluorescent lamps) und EEFL-Lampen (external electrode fluorescent lamps) für besondere Verwendungszwecke, die folgende Werte (je Lampe) nicht übersteigen |
-| 3a. | Kurze Lampen (≤ 500 mm): 3,5 mg |
-| 3b. | Mittellange Lampen ( 500 mm und ≤ 1 500 mm): 5 mg |
-| 3c. | Lange Lampen ( 1 500 mm): 13 mg |
-| 4a. | Quecksilber in anderen Niederdruckentladungslampen (je Lampe): 15 mg |
-| 4b. | Quecksilber in Hochdrucknatrium(dampf)lampen für allgemeine Beleuchtungszwecke, die bei Lampen mit verbessertem Farbwiedergabeindex Ra 60 folgende Werte (je Brennstelle) nicht übersteigen: |
-| 4b. I | P ≤ 155 W: 30 mg |
-| 4b. II | 155 W P ≤ 405 W: 40 mg |
-| 4b. III | P 405 W: 40 mg |
-| 4c. | Quecksilber in anderen Hochdrucknatrium(dampf)lampen für allgemeine Beleuchtungszwecke, die folgende Werte (je Brennstelle) nicht übersteigen: |
-| 4c. I | P ≤ 155 W: 25 mg |
-| 4c. II | 155 W P ≤ 405 W: 30 mg |
-| 4c. III | P 405 W: 40 mg |
-| 4d. | Quecksilber in Hochdruckquecksilber(dampf)lampen (HPMV) | Läuft am 13. April 2015 ab. |
-| 4e. | Quecksilber in Metallhalidlampen (MH) |
-| 4f. | Quecksilber in anderen Entladungslampen für besondere Verwendungszwecke, die in diesem Anhang nicht gesondert aufgeführt sind |
-| 4g. | Quecksilber in handgefertigten Leuchtstoffentladungsröhren zur Verwendung in Anzeigen, Dekorations-, Architektur- und Spezialbeleuchtungen und in Lichtkunstwerken, wobei der Quecksilbergehalt folgende Mengen nicht überschreiten darf: a) 20 mg je Elektrodenpaar + 0,3 mg je cm Röhrenlänge, jedoch nicht mehr als 80 mg, für Anwendungen im Freien sowie für Anwendungen in Innenräumen bei Temperaturen unter 20°C; b) 15 mg je Elektrodenpaar + 0,24 mg je cm Röhrenlänge, jedoch nicht mehr als 80 mg, für alle anderen Anwendungen in Innenräumen | Läuft am 31. Dezember 2018 ab. |
-| 5a. | Blei im Glas von Kathodenstrahlröhren |
-| 5b. | Blei im Glas von Leuchtstoffröhren mit einem Massenanteil von höchstens 0,2% Blei |
-| 6a. | Blei als Legierungselement in Stahl für Bearbeitungszwecke und in verzinktem Stahl mit einem Massenanteil von höchstens 0,35 % Blei | Läuft ab am – 21. Juli 2021 für die Kategorien 8 und 9, ausgenommen medizinische In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumente in der Industrie; – 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; – 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11. |
-| 6a. I | Blei als Legierungselement in Stahl für Bearbeitungszwecke mit einem Massenanteil von höchstens 0,35 % Blei und in Bauteilen aus stückfeuerverzinktem Stahl mit einem Massenanteil von höchstens 0,2 % Blei. | Läuft am 21. Juli 2021 für die Kategorien 1 bis 7 und 10 ab. |
-| 6b. | Blei als Legierungselement in Aluminium mit einem Massenanteil von höchstens 0,4 % Blei | Läuft ab am –21. Juli 2021 für die Kategorien 8 und 9, ausgenommen medizinische In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumente in der Industrie; – 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; – 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11. |
-| 6b. I | Blei als Legierungselement in Aluminium mit einem Massenanteil von bis zu 0,4 % Blei, sofern es aus recyceltem bleihaltigem Aluminiumschrott stammt | Läuft am 21. Juli 2021 für die Kategorien 1 bis 7 und 10 ab. |
-| 6b. II | Blei als Legierungselement in Aluminium für Zerspanungszwecke mit einem Massenanteil von bis zu 0,4 % Blei | Läuft am 18. Mai 2021 für die Kategorien 1 bis 7 und 10 ab. |
-| 6c. | Kupferlegierung mit einem Massenanteil von bis zu 4 % Blei | Läuft ab am – 21. Juli 2021 für die Kategorien 1 bis 7 und 10; – 21. Juli 2021 für die Kategorien 8 und 9, ausgenommen medizinische In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumente in der Industrie; – 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; – 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11. |
-| 7a. | Blei in hochschmelzenden Loten (d. h. Lötlegierungen auf Bleibasis mit einem Massenanteil von mindestens 85 % Blei) | Gilt für die Kategorien 1 bis 7 und 10 (ausgenommen unter Ausnahme 24 fallende Anwendungen) und läuft am 21. Juli 2021 ab. Läuft für die Kategorien 8 und 9, ausgenommen medizinische In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumente in der Industrie am 21. Juli 2021 ab. Läuft für die Kategorie 8 Medizinische In-vitro-Diagnostika am 21. Juli 2023 ab. Läuft für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11 am 21. Juli 2024 ab. |
-| 7b. | Blei in Loten für Server, Speichersysteme und Speicherarrays sowie Netzinfrastrukturausrüstungen für Vermittlung, Signalweiterleitung, Übertragung und Netzmanagement im Telekommunikationsbereich |
-| 7c. I | Blei enthaltende elektrische und elektronische Bauteile in Glas oder Keramikwerkstoffen außer dielektrischer Keramik in Kondensatoren, z. B. piezoelektronische Geräte, oder in einer Glas- oder Keramikmatrixverbindung | Gilt für die Kategorien 1 bis 7 und 10 (ausgenommen unter Ausnahme 34 fallende Anwendungen) und läuft am 21. Juli 2021 ab. Läuft für die Kategorien 8 und 9, ausgenommen medizinische In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumente in der Industrie am 21. Juli 2021 ab. Läuft für die Kategorie 8 Medizinische In-vitro-Diagnostika am 21. Juli 2023 ab. Läuft für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11 am 21. Juli 2024 ab. |
-| 7c. II | Blei in dielektrischer Keramik in Kondensatoren für eine Nennspannung von 125 V AC oder 250 V DC oder darüber | Gilt nicht für unter die Einträge 7c. I und 7c. IV dieses Anhangs fallende Verwendungen. Läuft ab am – 21. Juli 2021 für die Kategorien 1 bis 7 und 10; – 21. Juli 2021 für die Kategorien 8 und 9, ausgenommen medizinische In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumente in der Industrie; – 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; – 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11. |
-| 7c. III | Blei in dielektrischer Keramik in Kondensatoren für eine Nennspannung von weniger als 125 V AC oder 250 V DC | Am 1. Jänner 2013 abgelaufen. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Jänner 2013 in Verkehr gebracht wurden. |
-| 7c. IV | Blei in PZT-basierten dielektrischen Keramikwerkstoffen für Kondensatoren, die Teil integrierter Schaltkreise oder diskreter Halbleiter sind | Läuft ab am – 21. Juli 2021 für die Kategorien 1 bis 7 und 10; – 21. Juli 2021 für die Kategorien 8 und 9, ausgenommen medizinische In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumente in der Industrie; – 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; – 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11. |
-| 8a. | Cadmium und Cadmiumverbindungen in Thermosicherungen vom Typ ‚one shot pellet‘ | Am 1. Jänner 2012 abgelaufen. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Jänner 2012 in Verkehr gebracht wurden. |
-| 8b. | Cadmium und Cadmiumverbindungen in elektrischen Kontakten | Gilt für die Kategorien 8, 9 und 11 und läuft ab am – 21. Juli 2021 für die Kategorien 8 und 9, ausgenommen medizinische In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumente in der Industrie; – 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; – 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11. |
-| 8b. I | Cadmium und Cadmiumverbindungen in elektrischen Kontakten für den Einsatz in – Sicherungen, – Temperaturfühlern, – thermischem Motorschutz (ausgenommen hermetischer thermischer Motorschutz) – Schalter Wechselstrom für – 6 A und darüber bei 250 V AC oder darüber oder – 12 A und darüber bei 125 V AC oder darüber, – Schalter Gleichstrom für 20 A und darüber bei 18 V DC oder darüber, und – Schalter für den Einsatz bei einer Netzfrequenz von ≥ 200 Hz. | Gilt für die Kategorien 1 bis 7 und 10 und läuft ab am 21. Juli 2021. |
-| 9. | Sechswertiges Chrom als Korrosionsschutzmittel des Kohlenstoffstahl-Kühlsystems in Absorptionskühlschränken bis zu einem Massenanteil von 0,75% in der Kühllösung |
-| 9b. | Blei in Lagerschalen und -buchsen für Kältemittel enthaltende Kompressoren für Heiz-, Belüftungs-, Klima- und Kühlanwendungen (HVACR) | Gilt für die Kategorien 8, 9 und 11; läuft ab am – 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; – 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie11; – 21. Juli 2021 für andere Unterkategorien der Kategorien 8 und 9. |
-| 9b. I | Blei in Lagerschalen und -buchsen für Kältemittel enthaltende hermetische Scrollkompressoren mit einer Nennleistungsaufnahme von 9 kW oder weniger für Heiz-, Belüftungs-, Klima- und Kühlanwendungen (HVACR) | Gilt für die Kategorie 1; läuft am 21. Juli 2019 ab. |
-| 11a. | Blei in ‚C-Press‘-Einpresssteckverbindern mit flexibler Zone | Darf in Ersatzteilen für Elektro- und Elektronikgeräte verwendet werden, die vor dem 24. September 2010 in Verkehr gebracht wurden |
-| 11b. | Blei in anderen als ‚C-Press‘-Einpresssteckverbindern mit flexibler Zone | Am 1. Jänner 2013 abgelaufen. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Jänner 2013 in Verkehr gebracht wurden. |
-| 12. | Blei als Beschichtungsmaterial für ein wärmeleitendes C-Ring-Modul. | Darf in Ersatzteilen für Elektro- und Elektronikgeräte verwendet werden, die vor dem 24. September 2010 in Verkehr gebracht wurden. |
-| 13a. | Blei in Weißglas für optische Anwendungen | Gilt für alle Kategorien; läuft ab am – 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; – 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11; – 21. Juli 2021 für alle anderen Kategorien und Unterkategorien |
-| 13b. | Cadmium und Blei in Filterglas und Glas für Reflexionsstandards | Gilt für die Kategorien 8, 9 und 11; läuft ab am – 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; – 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für die Kategorie 11; – 21. Juli 2021 für andere Unterkategorien der Kategorien 8 und 9. |
-| 13b. I | Blei in ionengefärbten optischen Filterglasarten | Gilt für die Kategorien 1 bis 7 und 10; läuft am 21. Juli 2021 für die Kategorien 1 bis 7 und 10 ab. |
-| 13b. II | Cadmium in optischen Filtern aus Anlaufglas ausgenommen Cadmium in farbkonvertierenden II–VI-basierten LEDs ( 10 μg Cd je mm2 Licht emittierende Fläche) zur Verwendung in Halbleiter-Beleuchtungen oder Display-Systemen |
-| 13b. III | Cadmium und Blei in Glas für Reflexionsstandards |
-| 14. | Blei in Loten aus mehr als zwei Elementen zur Verbindung zwischen den Anschlussstiften und der Mikroprozessor-Baugruppe mit einem Massenanteil von mehr als 80% und weniger als 85% Blei | Am 1. Jänner 2011 abgelaufen. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Jänner 2011 in Verkehr gebracht wurden. |
-| 15. | Blei in Loten zum Herstellen einer stabilen elektrischen Verbindung zwischen dem Halbleiterchip und dem Schaltungsträger in integrierten Flip-Chip-Baugruppen | Gilt für die Kategorien 8, 9 und 11 und läuft ab am – 21. Juli 2021 für die Kategorien 8 und 9, ausgenommen medizinische In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumente in der Industrie; – 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; – 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11. |
-| 15a. | Blei in Loten zum Herstellen einer stabilen elektrischen Verbindung zwischen dem Halbleiterchip und dem Schaltungsträger in integrierten Flip-Chip-Baugruppen, wenn mindestens eine der folgenden Bedingungen erfüllt ist: – ein Halbleiter-Technologieknoten von 90 nm oder mehr; – ein einzelner Chip mit einer Größe von 300 mm2 oder mehr in jeglichem Halbleiter-Technologieknoten; – gestapelte Chipbaugruppen mit einer Chipgröße von 300 mm2 oder mehr oder Silizium-Interposer mit einer Größe von 300 mm2 oder mehr. | Gilt für die Kategorien 1 bis 7 und 10 und läuft ab am 21. Juli 2021. |
-| 16. | Blei in stabförmigen Glühlampen mit eingeschmolzener Innenbeschichtung des Kolbens | Am 1. September 2013 abgelaufen. |
-| 17. | Bleihalogenide als Strahlungszusatz in Hochdruck-Gasentladungslampen (HID-Lampen) für professionelle Reprografieanwendungen |
-| 18a. | Blei als Aktivator im Leuchtstoffpulver (davon Massenanteil Blei von 1% oder weniger) von Gasentladungslampen bei Verwendung als Speziallampen für Reprografie auf Basis des Lichtpausverfahrens, Lithografie, Insektenfallen, fotochemische und Belichtungsprozesse mit Leuchtstoffen wie Magnesiumsilikat ((Sr,Ba)2MgSi2O7:Pb) | Am 1. Jänner 2011 abgelaufen. |
-| 18b. | Blei als Aktivator im Leuchtstoffpulver (davon Massenanteil Blei von 1 % oder weniger) von Gasentladungslampen bei Verwendung als Bräunungslampen mit Leuchtstoffen wie Bariumsilikat (BaSi2O5:Pb) | Läuft ab am – 21. Juli 2021 für die Kategorien 1 bis 7 und 10; – 21. Juli 2021 für die Kategorien 8 und 9, ausgenommen medizinische In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumente in der Industrie; – 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; – 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11. |
-| 18b I. | Blei als Aktivator im Leuchtstoffpulver (davon Massenanteil Blei von 1 % oder weniger) von Gasentladungslampen mit Leuchtstoffen wie Bariumsilikat (BaSi2O5:Pb) bei Verwendung in medizinischen Lichttherapiegeräten | Gilt für die Kategorien 5 und 8 (ausgenommen unter Anhang IV Eintrag 34 fallende Anwendungen) und läuft am 21. Juli 2021 ab. |
-| 19. | Blei mit PbBiSn-Hg und PbInSn-Hg in speziellen Verbindungen als Hauptamalgam und mit PbSn-Hg als Zusatzamalgam in superkompakten Energiesparlampen | Am 1. Juni 2011 abgelaufen. |
-| 20. | Bleioxid in Glasloten zur Verbindung der vorderen und hinteren Glasscheibe von flachen Leuchtstofflampen für Flüssigkristallanzeigen (LCD) | Am 1. Juni 2011 abgelaufen. |
-| 21. | Blei und Cadmium in Druckfarben zum Aufbringen von Emails auf Glas wie Borosilicatglas und Kalk-Natron-Glas | Gilt für die Kategorien 8, 9 und 11 und läuft ab am ‒ 21. Juli 2021 für die Kategorien 8 und 9, ausgenommen medizinische In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumente in der Industrie; ‒ 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; ‒ 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11. |
-| 21a. | Cadmium für Filterfunktionen in farbig bedrucktem Glas, das als Bauteil in Beleuchtungsanwendungen in Displays und Schalttafeln von Elektro- und Elektronikgeräten eingesetzt wird | Gilt für die Kategorien 1 bis 7 und 10, mit Ausnahme der Verwendungen, die unter Eintrag 21b oder Eintrag 39 fallen, und läuft ab am 21. Juli 2021. |
-| 21b. | Cadmium in Druckfarben zum Aufbringen von Emails auf Glas wie Borosilicatglas und Kalk-Natron-Glas | Gilt für die Kategorien 1 bis 7 und 10, mit Ausnahme der Verwendungen, die unter Eintrag 21a oder Eintrag 39 fallen, und läuft ab am 21. Juli 2021. |
-| 21c. | Blei in Druckfarben zum Aufbringen von Email auf anderes Glas als Borosilicatglas | Gilt für die Kategorien 1 bis 7 und 10 und läuft ab am 21. Juli 2021. |
-| 23. | Blei in der Beschichtung von Fine-Pitch-Komponenten – anderen als Steckverbindern – mit einem Pitch von 0,65 mm oder weniger | Darf in Ersatzteilen für Elektro- und Elektronikgeräte verwendet werden, die vor dem 24. September 2010 in Verkehr gebracht wurden. |
-| 24. | Blei in Loten für discoidale und Planar-Array-Vielschicht-Keramikkondensatoren mit metallisierten Löchern | Läuft ab am – 21. Juli 2021 für die Kategorien 1 bis 7 und 10; –21.Juli 2021 für die Kategorien 8 und 9, ausgenommen medizinische In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumente in der Industrie; – 21. Juli 2023 für die Kategorie 8 Medizinische In- vitro-Diagnostika; – 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11. |
-| 25. | Bleioxid in Strukturelementen von SED-Displays (surface conduction electron emitter displays (SED), insbesondere in der Glasfritte für die Befestigung (seal frit) und dem Glasfrittering (frit ring) |
-| 26. | Bleioxid im Glasmantel von BLB-Lampen (Schwarzlichtlampen) | Am 1. Juni 2011 abgelaufen. |
-| 27. | Bleilegierungen als Lote für Wandler in leistungsstarken Lautsprechern (für mehrstündigen Betrieb bei einem Schalldruck von 125 dB/SPL und darüber) | Am 24. September 2010 abgelaufen. |
-| 29. | Gebundenes Blei in Kristallglas gemäß Anhang I (Kristallglasarten 1, 2, 3 und 4) der Richtlinie 69/493/EWG des Rates vom 15. Dezember 1969 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für Kristallglas (ABl. Nr. L 326 vom 29.12.1969 S 36). | Läuft ab am ‒ 21. Juli 2021 für die Kategorien 1 bis 7 und 10; ‒ 21. Juli 2021 für die Kategorien 8 und 9, ausgenommen medizinische In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumente in der Industrie; ‒ 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; ‒ 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11. |
-| 30. | Cadmiumlegierungen als elektrische/mechanische Lötmittel für elektrische Leiter, die direkt auf der Schwingspule in Wandlern in leistungsstarken Lautsprechern mit Schalldruck von 100 dB (A) und darüber verwendet werden |
-| 31. | Blei in Lötmitteln in quecksilberfreien flachen Leuchtstofflampen (zB für Flüssigkristallanzeigen, Design- oder Industriebeleuchtung) |
-| 32. | Bleioxid in Glasfritten zur Befestigung von Glasscheiben für Argon- und Krypton-Laserröhren | Läuft ab am ‒ 21. Juli 2021 für die Kategorien 1 bis 7 und 10; ‒ 21. Juli 2021 für die Kategorien 8 und 9, ausgenommen medizinische In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumente in der Industrie; ‒ 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; ‒ 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11. |
-| 33. | Blei in Loten für das Löten von dünnen Kupferdrähten mit höchstens 100 μm Durchmesser in Leistungstransformatoren |
-| 34. | Blei in Trimmpotentiometern auf Cermet- Basis | gilt für alle Kategorien; läuft ab am – 21. Juli 2021 für die Kategorien 1 bis 7 und 10; – 21. Juli 2021 für die Kategorien 8 und 9, ausgenommen medizinische In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumente in der Industrie; – 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; – 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11. |
-| 36. | Quecksilber als Inhibitor zur Vermeidung von Kathodensputtering bei DC-Plasmadisplays mit einem Gehalt von bis zu 30 mg pro Display | Am 1. Juli 2010 abgelaufen. |
-| 37. | Blei in der Beschichtung von Hochspannungsdioden auf der Grundlage eines Zinkborat- Glasgehäuses | Läuft ab am ‒ 21. Juli 2021 für die Kategorien 1 bis 7 und 10; ‒ 21. Juli 2021 für die Kategorien 8 und 9, ausgenommen medizinische In-vitro-Diagnostika und Überwachungs- und Kontrollinstrumente in der Industrie; ‒ 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; ‒ 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11. |
-| 38. | Cadmium und Cadmiumoxid in Dickschichtpasten, die auf Aluminium-gebundenem Berylliumoxid eingesetzt werden |
-| 39a. | Cadmiumselenid in cadmiumhaltigen Halbleiter-Nanokristall-Quantenpunkten zur Wellenlängenwandlung in Anwendungen in Display-Beleuchtungen ( 0,2 μg Cd je mm2 Bildschirmfläche) | Läuft für alle Kategorien ab am 31. Oktober 2019. |
-| 40. | Cadmium in Fotowiderständen für analoge Optokoppler in professionellen Audioanlagen | Am 31. Dezember 2013 abgelaufen. |
-| 41. | Blei in Loten und Anschlussbeschichtungen von elektrischen und elektronischen Bauteilen und Beschichtungen von Leiterplatten zur Verwendung in Zündungsmodulen und anderen elektrischen und elektronischen Motorsteuerungssystemen, die aus technischen Gründen direkt auf dem oder im Kurbelgehäuse oder Zylinder von handgeführten Verbrennungsmotoren (Klassen SH:1, SH:2, SH:3 der Richtlinie 97/68/EG des Europäischen Parlaments und des Rates) angebracht werden müssen | Läuft am 31. Dezember 2018 ab.“ |
-| 42. | Blei in Lagern und Lagerbuchsen von mit Dieselkraftstoff oder gasförmigen Brennstoffen betriebenen Verbrennungsmotoren in nicht für den Straßenverkehr bestimmten gewerblich genutzten Maschinen und Geräten ‒ mit einem Gesamthubraum von ≥ 15 Litern oder ‒ mit einem Gesamthubraum von 15 Litern, wenn der Motor für den Betrieb in Verwendungen ausgelegt ist, bei denen der Zeitraum zwischen dem Startsignal und der Volllast weniger als 10 Sekunden betragen muss, oder bei denen die regelmäßige Wartung üblicherweise in einer schwierigen und schmutzigen Außenumgebung durchgeführt wird, wie etwa bei Verwendungen im Bergbau, im Baugewerbe und in der Landwirtschaft. | Gilt für die Kategorie 11, ausgenommen Verwendungen, die unter Eintrag 6c dieses Anhangs fallen. Läuft ab am 21. Juli 2024. |
-Die in diesem Anhang genannten Kategorien 1 bis 10 entsprechen den in Anhang 1 genannten Gerätekategorien. Kategorie 11 beinhaltet sonstige Elektro- und Elektronikgeräte, die keiner der Kategorien 1 bis 10 zuzuordnen sind.
-
-## Anl. 2a
-<!-- {"label":"Anl. 2a","id":"NOR40191670","since":"2017-11-06"} -->
-
-**Anhang 2a**
-**Von der Beschränkung gemäß § 4 Abs. 1 ausgenommene Verwendungen in Bezug auf medizinische Geräte und Überwachungs- und Kontrollinstrumente**
-**Geräte, die ionisierende Strahlung verwenden bzw. nachweisen**
-- 1. Blei, Cadmium und Quecksilber in Detektoren für ionisierende Strahlung
-- 2. Bleilager in Röntgenröhren
-- 3. Blei in Verstärkern von elektromagnetischer Strahlung: Mikrokanalplatte und Kapillarplatte
-- 4. Blei in Glasfritten von Röntgenröhren und Bildverstärkern und Blei in Glasfritten-Bindern zur Befestigung von Gaslasern und für Vakuumröhren, die elektromagnetische Strahlung in Elektronen umwandeln
-- 5. Blei in Abschirmungen gegen ionisierende Strahlung
-- 6. Blei in Testobjekten im Röntgenbereich
-- 7. Bleistearat-Kristalle zur Beugung von Röntgenstrahlen
-- 8. Quelle von radioaktiven Cadmiumisotopen für tragbare Röntgenfluoreszenz-Spektrometer
-**Sensoren, Detektoren und Elektroden**
-- 1a. Blei und Cadmium in ionenselektiven Elektroden, einschließlich Glas von pH-Elektroden
-- 1b. Bleianoden in elektrochemischen Sauerstoffsensoren
-- 1c. Blei, Cadmium und Quecksilber in Infrarotdetektoren
-- 1d. Quecksilber in Referenzelektroden: Quecksilberchlorid mit niedrigem Chloridgehalt, Quecksilbersulfat und Quecksilberoxid
-**Andere**
-- 9. Cadmium in Helium-Cadmium-Lasern
-- 10. Blei und Cadmium in Atomabsorptionsspektroskopielampen
-- 11. Blei in Legierungen als Supraleiter und Wärmeleiter in der MRI
-- 12. Blei und Cadmium in metallischen Bindungen zur Herstellung von supraleitenden magnetischen Kreisen in MRI-Detektoren, SQUID-Detektoren, NMR-Detektoren (Kernspinnresonanz) oder FTMS-Detektoren (Fourier-Transform-Massenspektrometer). Läuft am 30. Juni 2021 ab.
-- 13. Blei in Gegengewichten
-- 14. Blei in piezoelektrischen Einkristallen für Ultraschallwandler
-- 15. Blei in Verbindungsloten für Ultraschallwandler
-- 16. Quecksilber in Höchstpräzisions-Kapazitäts- und Verlustfaktor-Messbrücken und in Hochfrequenz-RF-Schaltern und -Relais in Überwachungs- und Kontrollinstrumenten mit höchstens 20 mg Quecksilber je Schalter bzw. Relais
-- 17. Blei in Loten für tragbare Notfalldefibrillatoren
-- 18. Blei in Loten für Hochleistungs-Infrarot-Bildgebungsmodule zur Detektion im Bereich 8-14 μm
-- 19. Blei in LCoS-Displays (Flüssigkristall auf Silizium)
-- 20. Cadmium in Messfiltern für Röntgenstrahlen
-- 21. Cadmium in Leuchtstoffbeschichtungen in Bildverstärkern für Röntgenbilder bis zum 31. Dezember 2019 sowie in Ersatzteilen für vor dem 1. Januar 2020 in der EU in den Verkehr gebrachte Röntgenanlagen.
-- 22. Bleiacetatmarker zur Verwendung in sterotaktischen Kopfrahmen bei der Computertomographie und der Magnetresonanztomographie sowie in Positionierungssystemen für Gammastrahlen- und Partikeltherapiegeräte. Läuft am 30. Juni 2021 ab.
-- 23. Blei als Legierungselement für ionisierender Strahlung ausgesetzte Lager und Verschleißflächen in medizinischen Geräten. Läuft am 30. Juni 2021 ab.
-- 24. Blei zur Herstellung vakuumdichter Verbindungen zwischen Aluminium und Stahl in Röntgenbildverstärkern. Läuft am 31. Dezember 2019 ab.
-- 25. Blei in Oberflächenbeschichtungen von Einsteckpressverbindern, die nicht magnetische Verbinder erfordern und dauerhaft bei einer Temparatur von unter 20°C unter normalen Betriebs- und Lagerbedingungen verwendet werden. Läuft am 30. Juni 2021 ab.
-- 26. Blei bei folgenden Verwendungen, die dauerhaft bei einer Temperatur von unter –20 °C unter normalen Betriebs- und Lagerbedingungen erfolgen:
-  - a) in Loten auf Leiterplatten,
-  - b) in der Beschichtung von Anschlüssen von elektrischen und elektronischen Komponenten und in Beschichtungen von Leiterplatten,
-  - c) in Loten zur Verbindung von Drähten und Kabeln,
-  - d) in Loten zur Verbindung von Wandlern und Sensoren.
-Blei in Loten elektrischer Verbindungen mit Sensoren zur Temperaturmessung in Geräten, die für den regelmäßigen Einsatz bei Temperaturen von unter –150 °C konzipiert sind.
-Diese Ausnahmen laufen am 30. Juni 2021 ab.
-- 27. Blei
-  - – in Loten,
-  - – in der Beschichtung von Anschlüssen von elektrischen und elektronischen Komponenten und von Leiterplatten,
-  - – in Verbindungen von elektrischen Kabeln, in Abschirmungen und ummantelten Steckverbindern
-zur Verwendung
-- a) in Magnetfeldern innerhalb eines Radius von 1 Meter um das Isozentrum des Magneten von medizinischen Geräten für die Magnetresonanztomographie, einschließlich der für den Einsatz innerhalb dieses Bereichs konzipierten Patienmonitore, oder
-- b) in Magnetfeldern mit höchstens 1 Meter Abstand von den Außenflächen von Zyklotron-Magneten oder von Magneten für den Strahlentransport und die Strahlenlenkung in der Partikeltherapie.
-Läuft am 30. Juni 2020 ab.
-- 28. Blei in Loten zur Befestigung digitaler Cadmiumtellurid- und Cadmiumzinktellurid-Arraydetektoren auf Leiterplatten. Läuft am 31. Dezember 2017 ab.
-- 29. Blei in Legierungen als Supraleiter und Wärmeleiter zur Verwendung in Kühlköpfen von Kryokühlern und/oder in kryogen gekühlten Kältesonden und/oder in kryogengekühlten Potentialausgleichssystemen, in medizinischen Geräten (Kategorie 8) und/oder in Überwachungs- und kontrollinstrumenten in der Industrie. Läuft am 30. Juni 2021 ab.
-- 30. sechswertiges Chrom in Alkali-Dispensern zur Verwendung von der Herstellung von Fotokatoden in Röntgenbildverstärkern bis zum 31. Dezember 2019 und in Ersatzteilen für vor dem 1. Januar 2020 in der EU in den Verkehr gebrachte Röntgenanlagen.
-(Anm.: Z 31 mit Ablauf des 5.11.2017 außer Kraft getreten, vgl. BGBl. II Nr. 81/2017))
-- 31a. Blei, Cadmium, sechswertiges Chrom und polybromierte Diphenylether (PBDE) in Ersatzteilen, die aus medizinischen Geräten ausgebaut und zur Reparatur oder Wiederinstandsetzung von medizinischen Geräten, einschließlich In-vitro-Diagnostika, oder von Elektronenmikroskopen und deren Zubehör, verwendet werden, sofern die Wiederverwendung im Rahmen eines überprüfbaren, in sich geschlossenen zwischenbetrieblichen Systems erfolgt und der Kunde über jede Wiederverwendung von Teilen informiert wird. Die Ausnahme läuft ab am:
-  - a) 21. Juli 2021 im Falle der Verwendung in anderen medizinischen Geräten als In-vitro-Diagnostika;
-  - b) 21. Juli 2023 im Falle der Verwendung in In-vitro-Diagnostika;
-  - c) 21. Juli 2024 im Falle der Verwendung in Elektronenmikroskopen und deren Zubehör.
-- 32. Blei in Loten und Leiterplatten von Detektoren und Datenerfassungseinheiten für in Magnetresonanztomographen integrierte Poitronenemissionstomographen. Läuft am 31. Dezember 2019 ab.
-- 33. Blei in Loten auf bestückten Leiterplatten zur Verwendung in mobilen Medizinprodukten der Klassen IIa und IIb der Richtlinie 93/43/EWG mit Ausnahme von tragbaren Notfalldefibrillatoren. Läuft für Klasse IIa am 30. Juni 2016 und für Klasse IIb am 31. Dezember 2020 ab.
-- 34. Blei als Aktivator in Leuchtstoffpulver von Gasentladungslampen, die als Bariumsilikat-Leuchtstoffe (BaSi2O5Pb) enthaltende Lampen zur extrakorporalen Photopherese verwendet werden. Läuft am 22. Juli 2021 ab.
-- 35. Quecksilber in Kaltkathoden-Fluoreszenz-Lampen für hintergrundbeleuchtete Flüssigkristallanzeigen mit nicht mehr als 5 mg je Lampe zur Verwendung in vor dem 22. Juli 2017 in Verkehr gebrachten industriellen Überwachungs- und Kontrollinstrumenten. Läuft am 21. Juli 2024 ab.
-- 36. Blei zur Verwendung in Einpresssteckverbindern in flexibler Zone (andere als solche des Typs „C-Press“) für industrielle Überwachungs- und Kontrollinstrumente. Läuft am 31. Dezember 2020 ab. Verwendung nach diesem Zeitpunkt gestattet in Ersatzteilen für vor dem 1. Jänner 2021 in Verkehr gebrachte industrielle Überwachungs- und Kontrollinstrumente.
-- 37. Blei in platinierten Platinelektroden zur Verwendung von Leitfähigkeitsmessungen, sofern mindestens eine der folgenden Bedingungen erfüllt ist:
-- a) Messungen in einem weiten Messbereich mit einem Leitfähigkeitsbereich von mehr als einer Größenordnung (z. B. Bereich zwischen 0,1 mS/m und 5 mS/m) in Laboranwendungen für unbekannte Konzentrationen;
-- b) Messungen von Lösungen, bei denen eine Genauigkeit von +/- 1 % des Probenbereichs sowie eine hohe Korrisionsbeständigkeit der Elektrode in Bezug auf folgende Lösungen erforderlich sind:
-  - i) Lösungen mit einer Azidität pH 1;
-  - ii) Lösungen mit einer Alkalität pH 13;
-  - iii) korrosive, halogengashaltige Lösungen;
-- c) Messungen von Leitfähigkeiten oberhalb 100 mS/m, die mit tragbaren Instrumenten durchgeführt werden müssen.
-Läuft am 31. Dezember 2018 ab.
-- 38. Blei in Loten in einer Schnittstelle von großflächigen Staked-Die-Elementen mit mehr als 500 Kontaktelementen je Schnittstelle zur Verwendung in Röntgendetektoren von Computertomographie- und Röntgensystemen. Läuft am 31. Dezember 2019 ab. Verwendung nach diesem Zeitpunkt gestattet in Ersatzteilen für vor dem 1. Jänner 2020 in Verkehr gebrachte Computertomographie- und Röntgensysteme.
-- 39. Blei in Mikrokanalplatten (MCPs) zur Verwendung in Geräten, die mindestens eine der folgenden Eigenschaften aufweisen:
-- a) eine kompakte Größe des Elektronen- oder Ionendetektors, sofern der Raum für den Detektor auf höchstens 3mm/MCP (Detektordicke + Raum für den Einbau der MCP) und insgesamt 6mm begrenzt ist und eine alternative Gestaltung, bei der mehr Raum für den Detektor bliebe, wissenschaftlich und technisch nicht praktikabel ist;
-- b) eine zweidimensionale räumliche Auflösung für die Detektion von Elektronen oder Ionen, sofern mindestens eine der folgenden Eigenschaften gegeben ist:
-  - i) eine Ansprechzeit von weniger als 25 ns,
-  - ii) ein Probenerfassungsbereich von mehr als 149 mm²,
-  - iii) ein Vervielfachungsfaktor von mehr als 1,3 x 10³,
-- c) eine Ansprechzeit von weniger als 5 ns für die Detektion von Elektronen oder Ionen;
-- d) ein Probenerfassungsbereich von mehr als 314 mm² für die Detektion von Elektronen oder Ionen;
-- e) ein Verfielfältigungsfaktor von mehr als 4,0 x 107.
-Die Ausnahme läuft ab am
-- a) 21. Juli 2021 für medizinische Geräte und Überwachungs- und Kontrollinstrumente;
-- b) 21. Juli 2023 für medizinische In-vitro-Diagnostika;
-- c) 21. Juli 2024 für industrielle Überwachungs- und Kontrollinstrumente.
-- 40. Blei in dielektrischer Keramik in Kondensatoren für eine Nennspannung von weniger als 125 V AC oder 250 V DC für industrielle Überwachungs- und Kontrollinstrumente. Läuft am 31. Dezember 2020 ab. Verwendung nach diesem Zeitpunkt gestattet in Ersatzteilen für vor dem 1. Jänner 2021 in Verkehr gebrachte industrielle Überwachungs- und Kontrollinstrumente.
-- 41. Blei als thermischer Stabilisator in Polyvinylchlorid (PVC), das als Grundwerkstoff für amperometrische, potentiometrische und konduktometrische elektrochemische Sensoren dient, die in medizinischen In-vitro-Diagnostika für die Analyse von Blut, anderen Körperflüssigkeiten und Körpergasen verwendet werden. Die Ausnahme läuft am 31. Dezember 2018 ab.
-- 42. Quecksilber in Drehübertragern in intravaskulären Ultraschallbildgebungssystemen, die für Betriebsarten mit hoher Betriebsfrequenz ( 50 MHz) geeignet sind. Die Ausnahme läuft am 30. Juni 2019 ab.
-- 43. Cadmium-Anoden in Hersch-Zellen für Sauerstoffsensoren in industriellen Überwachungs- und Kontrollinstrumenten, wenn eine Empfindlichkeit von unter 10 ppm gegeben sein muss. Die Ausnahme läuft am 15. Juli 2023 ab.
 
 ## Anl. 2b
 <!-- {"label":"Anl. 2b","id":"NOR40143963","since":"2013-01-01","amended_by":"BGBl. II Nr. 397/2012"} -->
