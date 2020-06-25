@@ -13,7 +13,7 @@ language_status: "official"
 # Kraftfahrzeugtechnik-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40151336","since":"2015-01-01","amended_by":"BGBl. II Nr. 141/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40224159","since":"2020-06-25"} -->
 
 **Lehrberuf Kraftfahrzeugtechnik**
 § 1. (1) Der Lehrberuf Kraftfahrzeugtechnik ist als Modullehrberuf eingerichtet.
@@ -24,7 +24,7 @@ language_status: "official"
 (3) Zur Vertiefung und Spezialisierung der Ausbildung kann folgendes Spezialmodul gewählt werden:
 - 1. Systemelektronik (S1)
 - 2. Hochvolt-Antriebe (S2)
-(3a) Das Spezialmodul Hochvolt-Antriebe ist als Ausbildungsversuch eingerichtet. Dieses Spezialmodul kann nur bis zum Ablauf des 30. Juni 2020 absolviert werden.
+(Anm.: § 3a aufgehoben durch BGBl. II Nr. 276/2020.)
 (4) Folgende Kombinationen von Haupt- und Spezialmodulen sind möglich:
 | Hauptmodule | können kombiniert werden mit |
 | H1 | H2 | H3 | S1 | S2 |
@@ -77,7 +77,7 @@ language_status: "official"
 - 4. Durchführen von Prüf-, Ausbau-, Montage-, Instandsetzungs- und Wartungsarbeiten an Hochvolt-Komponente unter Anwendung der Sicherheitskonzepte.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40151338","since":"2015-01-01","amended_by":"BGBl. II Nr. 141/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40224160","since":"2020-06-25"} -->
 
 **Berufsbild**
 § 3. (1) Zum Erwerb der Kompetenzen im Sinne des Berufsprofils ist der Lehrling bis zum Ende des Grundmoduls in folgenden Kenntnissen und Fertigkeiten auszubilden:
@@ -229,7 +229,7 @@ language_status: "official"
 | 10. | Mitarbeiten bei Prüf-, Ausbau-, Montage-, Instandsetzungs- und Wartungsarbeiten an Hochvolt-Komponenten unter Anwendung der Sicherheitskonzepte |
 | 11. | Kenntnis der einschlägigen Normen sowie der berufsspezifischen technischen und rechtlichen Bestimmungen |
 | 12. | Kenntnis der einschlägigen Sicherheitsvorschriften |
-(6) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes, BGBl. Nr. 599/1987, (KJBG) zu entsprechen.
+(4) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, und der KJBG-VO, BGBl. II Nr. 436/1998, jeweils in der geltenden Fassung, zu entsprechen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40102720","since":"2011-01-01"} -->
@@ -354,16 +354,10 @@ Einen betrieblichen Arbeitsauftrag, welcher Kenntnisse und Fertigkeiten umfasst,
 (9) Die Prüfung gemäß Abs. 2 kann anlässlich der Lehrabschlussprüfung nicht wiederholt werden. Bei Nichtbestehen erfolgt die Zulassung zur Berufsreifeprüfung nach den Bestimmungen des Bundesgesetzes über die Berufsreifeprüfung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40151353","since":"2015-01-01","amended_by":"BGBl. II Nr. 141/2013"} -->
-
-**Evaluierung**
-§ 16. Die Zweckmäßigkeit der Ausbildung im Spezialmodul Hochvolt-Antriebe ist unter Heranziehung eines Berufsforschungsinstitutes zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 30. Juni 2019 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Spezialmoduls Hochvolt-Antriebe in die Regelausbildung an den Bundesminister für Wirtschaft, Familie und Jugend zu erstatten. Sofern bei der Erarbeitung eines Gutachtens keine Stimmeneinhelligkeit zustande kommt, ist gemäß § 31 Abs. 7 BAG vorzugehen.
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR40151352","since":"2013-05-28","amended_by":"BGBl. II Nr. 141/2013"} -->
+<!-- {"label":"§ 16","id":"NOR40224162","since":"2020-06-25"} -->
 
 **Inkrafttreten**
-§ 17. (1) Die Bestimmungen der 1 bis 3 betreffend die Ausbildungsordnung für den Lehrberuf Kraftfahrzeugtechnik treten mit 1. Mai 2009 in Kraft.
+§ 16. (1) Die Bestimmungen der 1 bis 3 betreffend die Ausbildungsordnung für den Lehrberuf Kraftfahrzeugtechnik treten mit 1. Mai 2009 in Kraft.
 (2) Die Bestimmungen der 4 bis 15 betreffend die Lehrabschlussprüfung und die Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung für den Lehrberuf Kraftfahrzeugtechnik treten mit 1. Jänner 2011 in Kraft.
 (3) Die Ausbildungsordnung für den Lehrberufe Kraftfahrzeugtechnik, BGBl. II Nr. 191/2000, zuletzt geändert durch die Verordnung BGBl. II Nr. 273/2005, tritt mit Ablauf des 1. September 2014 außer Kraft. In diesen Lehrberuf kann unbeschadet Abs. 6 ab 1. Mai 2009 nicht mehr eingetreten werden.
 (4) Die Ausbildungsvorschriften für den Lehrberuf Kraftfahrzeugelektriker, BGBl. Nr. 75/1972, zuletzt geändert durch die Verordnung, BGBl. II Nr. 177/2005, treten mit Ablauf des 1. September 2013 außer Kraft. In diesen Lehrberuf kann unbeschadet Abs. 6 ab 1. Mai 2009 nicht mehr eingetreten werden.
