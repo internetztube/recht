@@ -1,0 +1,23 @@
+---
+title: "Fahrverbot auf der A12 Inntalautobahn im Bereich Anschlussstelle Wattens auf den Abfahrtsrampen"
+short: "Fahrverbot auf der A12 Inntalautobahn im Bereich Anschlussstelle Wattens auf den Abfahrtsrampen"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 289/2020"
+source_id: "20011207"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Fahrverbot auf der A12 Inntalautobahn im Bereich Anschlussstelle Wattens auf den Abfahrtsrampen
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40224238","since":"2020-07-01"} -->
+
+§ 1. Zur Vermeidung von Verkehrsbeeinträchtigungen und zur Erhöhung der Leichtigkeit und Flüssigkeit des Verkehrs ist das Befahren der Abfahrtsrampen beider Richtungsfahrbahnen der Anschlussstelle Wattens auf der A12 Inntalautobahn von Montag bis Samstag, jeweils in der Zeit von 6 bis 10 Uhr verboten, wenn die Länge des Lastkraftfahrzeuges oder die Länge eines mitgeführten Anhängers oder die Länge des Lastkraftfahrzeuges samt Anhänger 12 Meter überschreitet.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40224239","since":"2020-07-01"} -->
+
+§ 2. Ausgenommen vom Verbot gemäß § 1 ist der Ziel- oder Quellverkehr in den Gemeindegebieten von Baumkirchen, Fritzens, Kolsass, Kolsassberg, Volders, Wattens, Wattenberg und Weer.
