@@ -755,7 +755,7 @@ Der zweite Satz gilt auch, wenn die Mineralöle auf Rechnung der natürlichen Pe
 - 2. im Mineralöllager verbraucht wurde;
 - 3. aus dem Mineralöllager weggebracht wurde.
 (2) Die Aufzeichnungen müssen den Bestimmungen des § 52 Abs. 2 Z 2 bis 5 entsprechen. § 52 Abs. 3 gilt sinngemäß.
-(3) Der Inhaber eines Mineralöllagers kann in den Fällen des § 52 Abs. 2 Z 4 lit. d seine Aufzeichnungspflichten auf Dritte übertragen, denen die für die Erfüllung der Aufzeichnungspflichten erforderlichen Informationen und Nachweise vorliegen. Dies setzt voraus, dass diese Dritten sich nachweislich bereit erklären, gegenüber dem Zollamt alle von diesem angeforderten Auskünfte zu erteilen und Nachweise beizubringen. Kommt es zur Entstehung einer Steuerschuld nach § 21 Abs. 1 Z 2 lit. b oder Z 3, ist der Dritte gemeinsam mit dem Lieferer Steuerschuldner nach § 22 Abs. 1 Z 2.
+(3) Der Inhaber eines Mineralöllagers kann in den Fällen des § 52 Abs. 2 Z 4 lit. d seine Aufzeichnungspflichten auf Dritte übertragen, denen die für die Erfüllung der Aufzeichnungspflichten erforderlichen Informationen und Nachweise vorliegen. Dies setzt voraus, dass diese Dritten sich nachweislich bereit erklären, gegenüber dem Zollamt Österreich alle von diesem angeforderten Auskünfte zu erteilen und Nachweise beizubringen. Kommt es zur Entstehung einer Steuerschuld nach § 21 Abs. 1 Z 2 lit. b oder Z 3, ist der Dritte gemeinsam mit dem Lieferer Steuerschuldner nach § 22 Abs. 1 Z 2.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40190046","since":"2017-10-01","amended_by":"BGBl. I Nr. 117/2016"} -->
