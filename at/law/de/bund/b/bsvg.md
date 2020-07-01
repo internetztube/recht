@@ -46,7 +46,7 @@ language_status: "official"
 - 5. die anderen im § 3b ASVG genannten Richtlinien, sofern sie auch auf den Geltungsbereich dieses Bundesgesetzes anwendbar sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40200487","since":"2017-07-18","amended_by":"BGBl. I Nr. 7/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40217515","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **ABSCHNITT II**
 **Umfang der Versicherung**
@@ -99,7 +99,7 @@ Für die Dauer einer Schul- oder Berufsausbildung – mit Ausnahme einer land(fo
 (2) Sind beide Ehegatten oder eingetragene Partner/Partnerinnen als Kind bzw. Schwiegerkind im selben land(forst)wirtschaftlichen Betrieb hauptberuflich beschäftigt, so sind beide nach § 2 Abs. 1 Z 2 in der Krankenversicherung pflichtversichert.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40120827","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40217516","since":"2020-07-01","amended_by":"BGBl. I Nr. 140/1998"} -->
 
 **Pflichtversicherung in der Unfallversicherung**
 § 3. (1) In der Unfallversicherung sind auf Grund dieses Bundesgesetzes, soweit es sich um natürliche Personen handelt, pflichtversichert:
@@ -110,7 +110,7 @@ Für die Dauer einer Schul- oder Berufsausbildung – mit Ausnahme einer land(fo
 - b) bei Zupachtung einer land(forst)wirtschaftlichen Fläche in den Fällen des § 23 Abs. 3 dritter Satz ein um den anteiligen Ertragswert der gepachteten Fläche erhöhter Einheitswert, in allen übrigen Fällen ein um zwei Drittel des anteiligen Ertragswertes der gepachteten Flächen erhöhter Einheitswert;
 - c) bei Erwerb oder Veräußerung einer land(forst)wirtschaftlichen Fläche (Übertragung von Eigentumsanteilen an einer solchen), wenn gemäß § 21 Abs. 1 Z 1 lit. a des Bewertungsgesetzes der Einheitswert nicht neu festgestellt wird, ein um den anteilsmäßigen Ertragswert dieser Flächen (des Eigentumsanteiles) erhöhter bzw. verminderter Einheitswert;
 - d) im Falle der gesetzlichen Vermutung gemäß § 2 Abs. 1 Z 1 der anteilsmäßige Ertragswert der Waldfläche.
-Änderungen des Einheitswertes gemäß lit. a, b und c sowie durch sonstige Flächenänderungen werden mit dem ersten Tag des Kalendermonates wirksam, der der Änderung folgt. Sonstige Änderungen des Einheitswertes werden mit dem ersten Tag des Kalendervierteljahres wirksam, das der Zustellung des Bescheides der Finanzbehörde erster Instanz folgt.
+Änderungen des Einheitswertes gemäß lit. a, b und c sowie durch sonstige Flächenänderungen werden mit dem ersten Tag des Kalendermonates wirksam, der der Änderung folgt. Sonstige Änderungen des Einheitswertes werden mit dem ersten Tag des Kalendervierteljahres wirksam, das der Zustellung des Bescheides des Finanzamtes Österreich folgt.
 (3) Die im Zeitpunkt des Todes eines im Abs. 1 Z. 1 bezeichneten Betriebsführers in der Unfallversicherung pflichtversicherten Angehörigen gelten für die Dauer des Verlassenschaftsverfahrens weiter als nach dieser Bestimmung pflichtversichert; dies gilt auch für Personen, bei denen die Voraussetzungen für die Pflichtversicherung erst während des Verlassenschaftsverfahrens eintreten.
 
 ## § 4
@@ -330,7 +330,7 @@ sowie Personen, die aus der Versicherung gemäß lit. a einen bescheidmäßig zu
 (2) Der Versicherungsträger hat das Einlangen der Meldung auf Verlangen des Meldepflichtigen zu bestätigen, wenn der Vordruck für die Meldebestätigung vom Meldepflichtigen ordnungsgemäß ausgefüllt und freigemacht vorgelegt wird.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40178510","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 20","id":"NOR40217517","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Auskunftspflicht der Versicherten und der Leistungs(Zahlungs)empfängerInnen sowie sonstiger Personen**
 § 20. (1) Die im § 2 Abs. 1 Z 1 und 1a genannten Personen sowie die Leistungsempfänger bzw. Zahlungsempfänger (§ 71), im Falle einer Bevollmächtigung gemäß § 16 Abs. 3 die Bevollmächtigten, haben dem Versicherungsträger auf Anfrage über alle Umstände, die für das Versicherungsverhältnis, die Anspruchsberechtigung sowie die Prüfung und Durchsetzung von Ansprüchen nach den §§ 178 ff. maßgeblich sind, längstens binnen zwei Wochen wahrheitsgemäß Auskunft zu erteilen. Sie haben innerhalb derselben Frist auf Verlangen des Versicherungsträgers auch alle Belege und Aufzeichnungen zur Einsicht vorzulegen oder den gehörig ausgewiesenen Bediensteten des Versicherungsträgers während dessen Amtsstunden Einsicht in alle Geschäftsbücher, Belege und sonstige Aufzeichnungen an ihrem Betriebssitz oder an einem gemeinsam vereinbarten Ort zu gewähren, sofern diese Unterlagen für das Versicherungsverhältnis von Bedeutung sind. Insbesondere haben sie alle für die Feststellung der Beiträge erforderlichen Auskünfte zu erteilen und die darauf bezüglichen Bescheide der Finanzbehörde und sonstige Einkommensnachweise zur Einsicht vorzulegen.
@@ -386,7 +386,7 @@ sowie Personen, die aus der Versicherung gemäß lit. a einen bescheidmäßig zu
 aufzubringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40225039","since":"2020-01-01","amended_by":"BGBl. I Nr. 73/2020"} -->
+<!-- {"label":"§ 23","id":"NOR40225019","since":"2020-07-01","amended_by":"BGBl. I Nr. 73/2020"} -->
 
 **Beitragsgrundlage**
 § 23. (1) Grundlage für die Bemessung der Beiträge in der Kranken- und Pensionsversicherung ist für die gemäß § 2 Abs. 1 Z 1 und 1a Pflichtversicherten nach Maßgabe der folgenden Bestimmungen
@@ -660,7 +660,7 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 (2) Die Beiträge zur Höherversicherung sind spätestens am 31. Dezember des Jahres einzuzahlen, für das sie gelten.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40137705","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 30","id":"NOR40217519","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Beiträge zur Unfallversicherung**
 § 30. (1) Die Beitragsgrundlage für den Betriebsbeitrag gemäß § 22 Abs. 2 lit. a ist in entsprechender Anwendung der für die Pensionsversicherung geltenden Bestimmungen des § 23 mit der Maßgabe festzustellen, dass im Falle der Option nach § 23 Abs. 1a die Mindestbeitragsgrundlage in der Krankenversicherung nach § 23 Abs. 10 lit. a erster Satz zweiter Halbsatz heranzuziehen ist. Die gemäß § 3 Abs. 1 Z 1 pflichtversicherten Betriebsführer haben als Beitrag 1,9 vH der Beitragsgrundlage zu leisten. Der Beitrag ist auf Cent zu runden. Wenn mehrere Personen ein und denselben land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr führen, ist der Betriebsbeitrag nur von einer Person zu leisten, jedoch haften alle Beteiligten für den Betriebsbeitrag zur ungeteilten Hand.
@@ -708,7 +708,7 @@ gemäß BGBl. II Nr. 348/2019 für 2020: 19,08 €)
 (4) Die Verlängerung der Beitragspflicht gemäß Abs. 3 bewirkt keine Formalversicherung.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40123270","since":"2011-07-01","amended_by":"BGBl. I Nr. 102/2010"} -->
+<!-- {"label":"§ 33","id":"NOR40217520","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Fälligkeit und Einzahlung der Beiträge**
 § 33. (1) Die Beiträge der gemäß 2 Abs. 1 Z 1 und 1a und § 3 Abs. 1 Z. 1 Pflichtversicherten und die Beiträge für die gemäß § 2 Abs. 1 Z 2 bis 4 Pflichtversicherten sind vierteljährlich im nachhinein vorzuschreiben (Vorschreibezeitraum). Sie sind mit dem Ablauf des Monates fällig, das dem Ende des Vorschreibezeitraumes folgt. Durch die Satzung des Versicherungsträgers kann auch eine halbjährliche oder jährliche Vorschreibung der Beiträge für die gemäß § 3 Abs. 1 Z. 1 Pflichtversicherten vorgesehen werden, wenn dies der Verwaltungsvereinfachung dient und mit den wirtschaftlichen Interessen der Versicherten vereinbar ist. Werden Beiträge auf Grund einer nachträglichen Feststellung der Einkünfte des Versicherten durch die Finanzbehörden (§ 23 Abs. 4) vorgeschrieben, sind sie mit Ablauf des Monates fällig, das der Vorschreibung folgt. Beiträge für Einnahmen auf Grund von betrieblichen Tätigkeiten nach § 2 Abs. 1 Z 1 letzter Satz sind am Ende des Kalendermonates, in dem die Vorschreibung erfolgt, fällig. Die Vorschreibung der Beiträge hat spätestens mit der dritten Quartalsvorschreibung in dem dem jeweiligen Beitragsjahr folgenden Jahr zu erfolgen.
@@ -1746,7 +1746,7 @@ die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten
 § 107c. Ersatzzeiten gemäß § 107 Abs. 7, für die ein Beitrag gemäß § 107 Abs. 9 und 10 entrichtet wurde, gelten als Beitragszeiten der freiwilligen Versicherung.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40071178","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 108","id":"NOR40217521","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Erwerbung von Versicherungszeiten bei Gewährung von strafrechtlichen Entschädigungen**
 § 108. Zeiten einer Anhaltung,
@@ -3447,7 +3447,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 § 180. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 182
-<!-- {"label":"§ 182","id":"NOR40167820","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 182","id":"NOR40217522","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **ABSCHNITT V**
 **Verfahren**
