@@ -139,7 +139,7 @@ Die Haftung des Auftraggebers wird zum Zeitpunkt des Zugangs der schriftlichen I
 (3) Die Haftung des Auftraggebers erstreckt sich auf den Arbeitnehmer jedes weiteren Auftragnehmers, wenn die Auftragserteilung als Rechtsgeschäft anzusehen ist, das darauf abzielt, die Haftung zu umgehen (Umgehungsgeschäft), und der Auftraggeber dies wusste oder auf Grund offensichtlicher Hinweise ernsthaft für möglich halten musste und sich damit abfand.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40210085","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40224126","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **3. Abschnitt**
 **Behörden**
@@ -147,7 +147,7 @@ Die Haftung des Auftraggebers wird zum Zeitpunkt des Zugangs der schriftlichen I
 § 11. (1) Folgende Behörden und Stellen sind im Rahmen der Vollziehung des LSD-BG tätig:
 - 1. die Abgabenbehörden mit Sachverhaltsermittlungen in Bezug auf Arbeitnehmer mit gewöhnlichem Arbeitsort außerhalb Österreichs, die nicht dem ASVG unterliegen;
 - 2. die Österreichische Gesundheitskasse als Kompetenzzentrum Lohn- und Sozialdumpingbekämpfung (Kompetenzzentrum LSDB) mit der Wahrnehmung der nach § 13 übertragenen Aufgaben, insbesondere der Lohnkontrolle in Bezug auf Arbeitnehmer, die nicht dem ASVG unterliegen;
-- 3. der Prüfdienst für lohnabhängige Abgaben und Beiträge nach den §§ 1 und 6 des Bundesgesetzes über die Prüfung lohnabhängiger Abgaben und Beiträge – PLABG, BGBl. I Nr. 98/2018 mit der Wahrnehmung der nach § 14 übertragenen Aufgaben in Bezug:
+- 3. die Österreichische Gesundheitskasse mit der Wahrnehmung der nach § 14 übertragenen Aufgaben in Bezug:
   - a) auf Arbeitnehmer, die dem ASVG unterliegen,
   - b) auf Arbeitnehmer mit gewöhnlichem Arbeitsort in Österreich, die nicht dem ASVG unterliegen, sowie
   - c) auf dem ASVG unterliegende Heimarbeiter im Sinne des Heimarbeitsgesetzes;
@@ -191,16 +191,18 @@ hat es von einer Anzeige an die zuständige Bezirksverwaltungsbehörde abzusehen
 (7) Das Kompetenzzentrum LSDB ist berechtigt, gegen Kostenersatz die Landesstellen der Österreichischen Gesundheitskasse mit der Vertretung im Namen des Kompetenzzentrums LSDB vor der Bezirksverwaltungsbehörde und dem Verwaltungsgericht zu beauftragen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40210087","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 14","id":"NOR40223780","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
-**Feststellung von Übertretungen durch die Abgabenbehörden**
-§ 14. (1) Stellt der Prüfdienst für lohnabhängige Abgaben und Beiträge im Rahmen seiner Tätigkeit fest, dass
+**Feststellungen von Übertretungen durch die Österreichische Gesundheitskasse**
+§ 14. (1) Stellt die Österreichische Gesundheitskasse im Rahmen seiner Tätigkeit fest, dass
 - 1. der Arbeitgeber einem dem ASVG unterliegenden Arbeitnehmer oder
 - 2. der Arbeitgeber dem Arbeitnehmer, der seinen gewöhnlichen Arbeitsort in Österreich hat, ohne dem ASVG zu unterliegen, oder
 - 3. der Auftraggeber nach dem Heimarbeitsgesetz 1960 dem nach § 4 Abs. 1 Z 7 ASVG versicherten Heimarbeiter
-nicht zumindest das ihm nach Gesetz, Verordnung oder Kollektivvertrag in Österreich unter Beachtung der jeweiligen Einstufungskriterien zustehende Entgelt im Sinne des § 29 Abs. 1 leistet, so gilt § 13 Abs. 4 bis 6 mit der Maßgabe, dass an die Stelle des Kompetenzzentrums LSDB der Prüfdienst für lohnabhängige Abgaben und Beiträge tritt.
-(2) Der Prüfdienst für lohnabhängige Abgaben und Beiträge ist berechtigt, in die für die Tätigkeit nach Abs. 1 erforderlichen Unterlagen Einsicht zu nehmen und Ablichtungen dieser Unterlagen anzufertigen. Auf Verlangen haben Arbeitgeber die erforderlichen Unterlagen oder Ablichtungen zu übermitteln, wobei die Unterlagen oder Ablichtungen bis zum Ablauf des der Aufforderung zweitfolgenden Werktages abzusenden sind. Für die Übermittlung gebührt kein Ersatz der Aufwendungen.
-(3) Der Prüfdienst für lohnabhängige Abgaben und Beiträge hat den Arbeitnehmer über eine sein Arbeitsverhältnis betreffende Anzeige in Verfahren nach § 29 Abs. 1 zu informieren.
+nicht zumindest das ihm nach Gesetz, Verordnung oder Kollektivvertrag in Österreich unter Beachtung der jeweiligen Einstufungskriterien zustehende Entgelt im Sinne des § 29 Abs. 1 leistet, so gilt § 13 Abs. 4 bis 6 mit der Maßgabe, dass an die Stelle des Kompetenzzentrums LSDB die Österreichische Gesundheitskasse tritt.
+(2) Die Österreichische Gesundheitskasse (Anm. 1) ist berechtigt, in die für die Tätigkeit nach Abs. 1 erforderlichen Unterlagen Einsicht zu nehmen und Ablichtungen dieser Unterlagen anzufertigen. Auf Verlangen haben Arbeitgeber die erforderlichen Unterlagen oder Ablichtungen zu übermitteln, wobei die Unterlagen oder Ablichtungen bis zum Ablauf des der Aufforderung zweitfolgenden Werktages abzusenden sind. Für die Übermittlung gebührt kein Ersatz der Aufwendungen.
+(3) Die Österreichische Gesundheitskasse (Anm. 1) hat den Arbeitnehmer über eine sein Arbeitsverhältnis betreffende Anzeige in Verfahren nach § 29 Abs. 1 zu informieren.
+(__________________
+Anm. 1: Art. 6 Z 3 der Novelle BGBl. I Nr. 54/2020 lautet: „In § 14 wird jeweils die Wortfolge „der Prüfdienst für lohnabhängige Abgaben und Beiträge“ durch die Wortfolge „die Österreichische Gesundheitskasse“ ersetzt.“. Richtig wäre in den Absätzen 2 und 3: „In § 14 wird jeweils die Wortfolge „Der Prüfdienst für lohnabhängige Abgaben und Beiträge“ durch die Wortfolge „Die Österreichische Gesundheitskasse“ ersetzt.“.)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40181702","since":"2017-01-01"} -->
@@ -297,10 +299,10 @@ notwendig sind. Die gegenseitige Amtshilfe und Zusammenarbeit schließt die Zust
 - 9. sofern die entsandten Arbeitnehmer im Sitzstaat des Arbeitgebers eine Aufenthaltsgenehmigung benötigen, jeweils die ausstellende Behörde sowie die Geschäftszahl, das Ausstellungsdatum und die Geltungsdauer oder eine Abschrift der Genehmigung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40210088","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40223781","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Information der Behörden**
-§ 20. (1) Die Zentrale Koordinationsstelle hat die Meldung einer Entsendung nach § 19 Abs. 3, 5 und 6 an den Prüfdienst für lohnabhängige Abgaben und Beiträge und sofern es sich um Bautätigkeiten handelt, der Bauarbeiter-Urlaubs- und Abfertigungskasse elektronisch zu übermitteln.
+§ 20. (1) Die Zentrale Koordinationsstelle hat die Meldung einer Entsendung nach § 19 Abs. 3, 5 und 6 an die Österreichische Gesundheitskasse und sofern es sich um Bautätigkeiten handelt, der Bauarbeiter-Urlaubs- und Abfertigungskasse elektronisch zu übermitteln.
 (2) Die Zentrale Koordinationsstelle hat die Meldung einer Überlassung nach § 19 Abs. 4 an:
 - 1. den zuständigen Krankenversicherungsträger (§§ 26 und 30 ASVG),
 - 2. die Bauarbeiter-Urlaubs- und Abfertigungskasse, und
@@ -428,12 +430,12 @@ rechtskräftig bestraft wurde oder ihm eine solche Bestrafung zuzurechnen ist. E
 (5) § 18 AÜG oder vergleichbare österreichische Rechtsvorschriften bleiben unberührt.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40210089","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 32","id":"NOR40224127","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Parteistellung in Verwaltungs(straf)verfahren**
 § 32. (1) Parteistellung in Verwaltungs(straf)verfahren hat:
 - 1. nach den §§ 26, 27 Abs. 1, 2 oder 3, 28 die Abgabenbehörde, in den Fällen des § 29 Abs. 1 in Verbindung mit § 13 das Kompetenzzentrum LSDB,
-- 2. nach den § 29 Abs. 1 in Verbindung mit § 14 und in den Fällen des § 27 Abs. 1 zweiter Satz und § 27 Abs. 4 der Prüfdienst für lohnabhängige Abgaben und Beiträge,
+- 2. nach den § 29 Abs. 1 in Verbindung mit § 14 und in den Fällen des § 27 Abs. 1 zweiter Satz und § 27 Abs. 4 die Österreichische Gesundheitskasse,
 - 3. nach den §§ 26, 27 Abs. 1 zweiter Satz, § 27 Abs. 2 und 27 Abs. 3, 28 und 29 Abs. 1 in Verbindung mit § 15 die Bauarbeiter-Urlaubs- und Abfertigungskasse,
 auch wenn die Anzeige nicht durch die in den Z 1 bis 3 genannten Einrichtungen erfolgt. Diese können gegen den Bescheid einer Verwaltungsbehörde Beschwerde beim Verwaltungsgericht und gegen das Erkenntnis oder den Beschluss eines Verwaltungsgerichts Revision beim Verwaltungsgerichtshof erheben.
 (2) In Verwaltungs(straf)verfahren nach § 31 Abs. 1 und 4 haben das Kompetenzzentrum LSDB, Abgabenbehörden und die Bauarbeiter-Urlaubs- und Abfertigungskasse im Baubereich (Abschnitt I oder § 33d des BUAG) Parteistellung; diese können gegen den Bescheid einer Verwaltungsbehörde Beschwerde beim Verwaltungsgericht und gegen das Erkenntnis oder den Beschluss eines Verwaltungsgerichts Revision beim Verwaltungsgerichtshof erheben.
@@ -461,13 +463,13 @@ auch wenn die Anzeige nicht durch die in den Z 1 bis 3 genannten Einrichtungen e
 (11) Für die Verwertung verfallener Sicherheiten gilt § 37 Abs. 6 VStG sinngemäß, wobei ein allfälliger Restbetrag an den Auftraggeber oder den Beschäftiger auszuzahlen ist.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40210090","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 35","id":"NOR40224129","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Evidenz über Verwaltungs(straf)verfahren nach den §§ 26, 27, 28, 29 Abs. 1, 31 und 34**
 § 35. (1) Für Zwecke der Beantragung eines Strafausmaßes, der Strafbemessung, der Untersagung der Dienstleistung nach § 31 Abs. 1 und der Feststellung der Ausübung einer Dienstleistung trotz Untersagung sowie für die Zwecke der Evaluierung der Strafverfolgung oder des Strafvollzugs sowie für die Zwecke der Beauskunftung öffentlicher Auftraggeber und Sektorenauftraggeber hat das Kompetenzzentrum LSDB eine Evidenz über rechtskräftige Bescheide und Erkenntnisse in Verwaltungs(straf)verfahren nach den §§ 26, 27, 28, 29 Abs. 1, 31 und 34 zu führen. Diese kann automationsunterstützt geführt werden.
 (2) Die Bezirksverwaltungsbehörden und die Verwaltungsgerichte der Länder haben Ausfertigungen rechtskräftiger Bescheide und Erkenntnisse, die sie oder der Verwaltungsgerichtshof in Strafverfahren oder Verfahren gemäß den §§ 26, 27, 28, 29 Abs. 1, 31 und 34 erlassen haben, in automationsunterstützter Form unverzüglich dem Kompetenzzentrum LSDB zu übermitteln. Desgleichen haben sie Ausfertigungen rechtskräftiger Bescheide und Erkenntnisse, mit denen eine Strafe gemäß den §§ 26, 27, 28 oder 29 Abs. 1 gegen verantwortliche Beauftragte im Sinne von § 9 Abs. 2 letzter Satz und Abs. 3 VStG verhängt wurde, jenem Unternehmen zuzustellen, dem diese Bestrafung gemäß Abs. 4 zweiter Satz zuzurechnen ist. Im Bescheid oder im Erkenntnis ist ein Hinweis darauf aufzunehmen, dass mit der rechtskräftigen Bestrafung die Eintragung des/der Beschuldigten und jenes Unternehmens, dem die Bestrafung zuzurechnen ist, in die Evidenz verbunden ist.
 (3) Das Kompetenzzentrum LSDB hat Daten eines Strafverfahrens fünf Jahre nach Eintritt der Rechtskraft des jeweiligen Bescheides oder Erkenntnisses zu löschen. Das Kompetenzzentrum LSDB hat Daten eines Verfahrens über die Untersagung einer Dienstleistung drei Jahre nach Ablauf des Zeitraums der Untersagung zu löschen.
-(4) Das Kompetenzzentrum LSDB hat der Bezirksverwaltungsbehörde, dem Verwaltungsgericht des Landes, den Abgabenbehörden oder der Bauarbeiter-Urlaubs- und Abfertigungskasse auf Verlangen binnen zwei Wochen zur Beantragung des Strafausmaßes, zur Strafbemessung, zur Untersagung der Dienstleistung oder zur Feststellung, dass trotz Untersagung eine Dienstleistung ausgeübt wird, Auskunft darüber zu geben, ob hinsichtlich des im Auskunftsersuchen genannten Arbeitgebers eine rechtskräftige Bestrafung oder Entscheidung gemäß den §§ 26, 27, 28, 29 Abs. 1 oder 31 vorliegt oder ihm eine solche Bestrafung zuzurechnen ist. Zuzurechnen ist dem Arbeitgeber eine Bestrafung dann, wenn diese Bestrafung gegen den Arbeitgeber selbst oder gegen den zur Vertretung nach außen Berufenen (§ 9 Abs. 1 VStG) oder gegen den verantwortlichen Beauftragten (§ 9 Abs. 2 oder 3 VStG) rechtskräftig verhängt wurde. In der Auskunft sind die Anzahl der Bestrafungen und gegebenenfalls die maßgeblichen Daten der Strafbescheide und Straferkenntnisse, der Bescheide, mit denen eine Ermahnung erteilt wurde, sowie der Bescheide und Erkenntnisse in Verfahren nach § 31 (Behörde, Aktenzahl, Bescheid-, Erkenntnis- und Rechtskraftdatum, Name und Geburtsdatum der Person, auf die sich der Bescheid oder das Erkenntnis bezieht und der es zuzurechnen ist, verhängte Geldstrafen, Dauer/Zeitraum der Untersagung der Dienstleistung) anzugeben oder festzustellen, dass keine Bestrafung, keine Untersagung der Dienstleistung oder Daten für eine Auskunft vorliegen. Fünf Jahre nach Eintritt der Rechtskraft des jeweiligen Strafbescheides oder Straferkenntnisses sowie drei Jahre nach Ablauf des Zeitraums der Untersagung der Dienstleistung darf in Bezug auf diesen Bescheid oder dieses Erkenntnis eine Auskunft nicht mehr erteilt werden.
+(4) Das Kompetenzzentrum LSDB hat der Bezirksverwaltungsbehörde, dem Verwaltungsgericht des Landes, der Österreichischen Gesundheitskasse, den Abgabenbehörden oder der Bauarbeiter-Urlaubs- und Abfertigungskasse auf Verlangen binnen zwei Wochen zur Beantragung des Strafausmaßes, zur Strafbemessung, zur Untersagung der Dienstleistung oder zur Feststellung, dass trotz Untersagung eine Dienstleistung ausgeübt wird, Auskunft darüber zu geben, ob hinsichtlich des im Auskunftsersuchen genannten Arbeitgebers eine rechtskräftige Bestrafung oder Entscheidung gemäß den §§ 26, 27, 28, 29 Abs. 1 oder 31 vorliegt oder ihm eine solche Bestrafung zuzurechnen ist. Zuzurechnen ist dem Arbeitgeber eine Bestrafung dann, wenn diese Bestrafung gegen den Arbeitgeber selbst oder gegen den zur Vertretung nach außen Berufenen (§ 9 Abs. 1 VStG) oder gegen den verantwortlichen Beauftragten (§ 9 Abs. 2 oder 3 VStG) rechtskräftig verhängt wurde. In der Auskunft sind die Anzahl der Bestrafungen und gegebenenfalls die maßgeblichen Daten der Strafbescheide und Straferkenntnisse, der Bescheide, mit denen eine Ermahnung erteilt wurde, sowie der Bescheide und Erkenntnisse in Verfahren nach § 31 (Behörde, Aktenzahl, Bescheid-, Erkenntnis- und Rechtskraftdatum, Name und Geburtsdatum der Person, auf die sich der Bescheid oder das Erkenntnis bezieht und der es zuzurechnen ist, verhängte Geldstrafen, Dauer/Zeitraum der Untersagung der Dienstleistung) anzugeben oder festzustellen, dass keine Bestrafung, keine Untersagung der Dienstleistung oder Daten für eine Auskunft vorliegen. Fünf Jahre nach Eintritt der Rechtskraft des jeweiligen Strafbescheides oder Straferkenntnisses sowie drei Jahre nach Ablauf des Zeitraums der Untersagung der Dienstleistung darf in Bezug auf diesen Bescheid oder dieses Erkenntnis eine Auskunft nicht mehr erteilt werden.
 (5) Weiters hat das Kompetenzzentrum LSDB dem öffentlichen Auftraggeber oder Sektorenauftraggeber auf Verlangen binnen zwei Wochen Auskunft darüber zu geben, ob hinsichtlich des im Auskunftsersuchen genannten Arbeitgebers eine rechtskräftige Bestrafung oder Entscheidung gemäß den §§ 28, 29 Abs. 1 oder 31 Abs. 1 vorliegt oder ihm eine solche Bestrafung oder Entscheidung zuzurechnen ist. Abs. 4 vorletzter Satz ist sinngemäß anzuwenden. Für Auskünfte an öffentliche Auftraggeber und Sektorenauftraggeber gilt § 28b Abs. 2 zweiter und dritter Satz AuslBG mit der Maßgabe, dass an die Stelle des Begriffs „Bestrafung“ der Begriff „Bestrafung oder Entscheidung“ tritt. Für Auskünfte an öffentliche Auftraggeber und Sektorenauftraggeber zählen rechtskräftige Bestrafungen oder Entscheidungen gemäß den §§ 28, 29 Abs. 1 oder 31 Abs. 1, deren Spruch sich auf mehrere Arbeitnehmer bezieht oder verschiedene Verwaltungsübertretungen erfasst, als eine Bestrafung oder Entscheidung.
 (6) Die Bezirksverwaltungsbehörden haben dem Kompetenzzentrum LSDB auf Jahresbasis über die Einbringung der in Verfahren nach § 34 erlegten Sicherheiten zu berichten.
 
