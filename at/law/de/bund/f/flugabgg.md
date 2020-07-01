@@ -72,17 +72,17 @@ befasst sind.
 § 6. Abgabenschuldner ist der Luftfahrzeughalter, der den Abflug durchführt. Der Flugplatzhalter des inländischen Flughafens, von dem aus der Abflug erfolgt, haftet für die Abgabe.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40143661","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40217603","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Abgabenschuld und Abgabenerhebung**
 § 7. (1) Die Abgabenschuld entsteht mit Ablauf des Kalendermonats, in dem der Abflug erfolgt ist.
-(2) Der Abgabenschuldner hat die Abgabe selbst zu berechnen und spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Abgabenschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Kalendermonats eine Anmeldung beim Finanzamt einzureichen. Die Einreichung der Anmeldung hat elektronisch zu erfolgen.
+(2) Der Abgabenschuldner hat die Abgabe selbst zu berechnen und spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Abgabenschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Kalendermonats eine Anmeldung beim Finanzamt Österreich einzureichen. Die Einreichung der Anmeldung hat elektronisch zu erfolgen.
 (3) Der Abgabenschuldner hat die Flugabgabe spätestens am Fälligkeitstag (Abs. 2) zu entrichten.
-(4) Der Abgabenschuldner hat bis zum 31. März jeden Kalenderjahres eine Abgabenerklärung für das vorangegangene Kalenderjahr dem Finanzamt elektronisch zu übermitteln.
+(4) Der Abgabenschuldner hat bis zum 31. März jeden Kalenderjahres eine Abgabenerklärung für das vorangegangene Kalenderjahr dem Finanzamt Österreich elektronisch zu übermitteln.
 (5) Eine gemäß § 201 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, festgesetzte Abgabe hat den in Abs. 2 genannten Fälligkeitstag.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40161362","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 8","id":"NOR40217604","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Fiskalvertreter**
 - § 8. (1) 1. Ein Luftfahrzeughalter, der in einem Mitgliedstaat der Europäischen Union außerhalb Österreichs Wohnsitz, Sitz oder Betriebsstätte hat, darf einen nach Abs. 3 zugelassenen Fiskalvertreter beauftragen.
@@ -92,31 +92,31 @@ befasst sind.
 - 1. Wirtschaftstreuhänder, Rechtsanwälte, Notare oder Unternehmer im Sinne des § 2 Abs. 1 des Umsatzsteuergesetzes 1994 (UStG 1994), BGBl. 663/1994, jeweils mit Sitz oder Wohnsitz im Inland oder
 - 2. internationale Verbände von Flugunternehmen, die mit einer inländischen Zweigniederlassung im Firmenbuch eingetragen sind,
 bestellt werden, wenn sie in der Lage sind, den abgabenrechtlichen Pflichten nachzukommen.
-(4) Der Luftfahrzeughalter hat dem für die Erhebung der Abgabe zuständigen Finanzamt mitzuteilen:
+(4) Der Luftfahrzeughalter hat dem Finanzamt Österreich mitzuteilen:
 - 1. den von ihm beauftragten Fiskalvertreter,
 - 2. den Sitz oder Wohnsitz des Fiskalvertreters,
 - 3. die Steuernummer und die Umsatzsteuer-Identifikationsnummer gemäß Art. 28 UStG 1994 des Fiskalvertreters.
 Luftfahrzeughalter gemäß Abs. 1 Z 2 müssen dieser Mitteilungsverpflichtung vor der Durchführung des ersten Abfluges von einem inländischen Flughafen, durch den eine Abgabenschuld entsteht, nachkommen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40130641","since":"2011-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 9","id":"NOR40217605","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Registrierung der Luftfahrzeughalter**
-§ 9. (1) Der Luftfahrzeughalter hat spätestens bis zur Durchführung des ersten Abfluges von einem inländischen Flughafen, durch den eine Abgabenschuld entsteht, beim Finanzamt einen Antrag auf Registrierung zu stellen. Im Antrag auf Registrierung ist anzugeben:
+§ 9. (1) Der Luftfahrzeughalter hat spätestens bis zur Durchführung des ersten Abfluges von einem inländischen Flughafen, durch den eine Abgabenschuld entsteht, beim Finanzamt Österreich einen Antrag auf Registrierung zu stellen. Im Antrag auf Registrierung ist anzugeben:
 - 1. die Bezeichnung des Luftfahrzeughalters,
 - 2. der Sitz oder Wohnsitz des Luftfahrzeughalters,
 - 3. ein Verzeichnis der inländischen Flughäfen, von denen ein Abflug beabsichtigt ist.
 (2) Hat ein Luftfahrzeughalter im Inland weder Wohnsitz noch Sitz oder Betriebsstätte, ist im Antrag auf Registrierung zusätzlich die Bezeichnung und der Sitz oder Wohnsitz des Fiskalvertreters (§ 8) anzugeben.
-(3) Der Luftfahrzeughalter hat dem Finanzamt unverzüglich mitzuteilen:
+(3) Der Luftfahrzeughalter hat dem Finanzamt Österreich unverzüglich mitzuteilen:
 - 1. Änderungen von Angaben im Sinne der Abs. 1 oder 2,
 - 2. die Einstellung der Durchführung von Abflügen von einem bestimmten inländischen Flughafen,
 - 3. die beabsichtigte Durchführung von Abflügen von noch nicht im Verzeichnis erfassten inländischen Flughäfen,
 - 4. die Zahlungseinstellung, die drohende oder eingetretene Zahlungsunfähigkeit oder Überschuldung oder die Stellung eines Antrags auf Eröffnung eines Insolvenzverfahrens.
-(4) Das Finanzamt hat dem registrierten Luftfahrzeughalter eine Steuernummer zu erteilen und bekannt zu geben.
-(5) Das Registrierungsverfahren ist von dem für die Erhebung der Abgabe zuständigen Finanzamt durchzuführen.
+(4) Das Finanzamt Österreich hat dem registrierten Luftfahrzeughalter eine Steuernummer zu erteilen und bekannt zu geben.
+(5) Das Registrierungsverfahren ist vom Finanzamt Österreich durchzuführen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40130642","since":"2011-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 10","id":"NOR40217606","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Pflichten der Luftfahrzeughalter**
 § 10. (1) Der Luftfahrzeughalter ist verpflichtet, elektronische Aufzeichnungen in deutscher oder englischer Sprache zu führen, aus denen sich taggenau ergibt:
@@ -126,7 +126,7 @@ Luftfahrzeughalter gemäß Abs. 1 Z 2 müssen dieser Mitteilungsverpflichtung vo
 - 4. das Datum und der Zeitpunkt des Abfluges,
 - 5. die Bezeichnung des inländischen Flughafens, von dem der Abflug erfolgt ist.
 (2) Die Aufzeichnungspflicht umfasst auch Daten von Personen, deren Abflug gemäß § 3 Z 1 bis 5 befreit ist. Diese sind gesondert auszuweisen. Abweichend von Abs. 1 entfällt die Aufzeichnungspflicht, wenn durch einen Abflug (§ 2 Abs. 4) keine Abgabenschuld entsteht.
-(3) Der Luftfahrzeughalter ist verpflichtet, spätestens am 15. Tag des auf den Kalendermonat, in dem die Abgabenschuld entstanden ist, zweitfolgenden Kalendermonats unter Angabe seiner Steuernummer (§ 9 Abs. 4) dem Finanzamt folgende Daten für ein Kalendermonat zusammengefasst nach inländischen Flughäfen zu übermitteln:
+(3) Der Luftfahrzeughalter ist verpflichtet, spätestens am 15. Tag des auf den Kalendermonat, in dem die Abgabenschuld entstanden ist, zweitfolgenden Kalendermonats unter Angabe seiner Steuernummer (§ 9 Abs. 4) dem Finanzamt Österreich folgende Daten für ein Kalendermonat zusammengefasst nach inländischen Flughäfen zu übermitteln:
 - 1. ICAO-Code und Steuernummer des Luftfahrzeughalters,
 - 2. in Ermangelung des ICAO-Codes die Bezeichnung des Luftfahrzeughalters,
 - 3. Bezeichnung des inländischen Flughafens, von dem der Abflug erfolgt ist,
@@ -142,7 +142,7 @@ Die Übermittlung der Daten hat elektronisch zu erfolgen.
 (4) Der Luftfahrzeughalter ist verpflichtet, spätestens am 15. Tag des auf den Kalendermonat, in dem die Abgabenschuld entstanden ist, folgenden Kalendermonats dem Halter des inländischen Flugplatzes, von dem aus er im betreffenden Zeitraum abgabepflichtige Abflüge durchgeführt hat, für ein Kalendermonat zusammengefasst die in Abs. 3 Z 1 bis 7 angeführten Daten zu übermitteln.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40130643","since":"2011-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 11","id":"NOR40217607","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Pflichten der Flugplatzhalter**
 § 11. (1) Der Halter des inländischen Flughafens, von dem der Abflug erfolgt, ist verpflichtet, elektronische Aufzeichnungen zu führen, aus denen sich taggenau ergibt:
@@ -153,7 +153,7 @@ Die Übermittlung der Daten hat elektronisch zu erfolgen.
 - 5. das Datum und der Zeitpunkt der Abflüge.
 (2) Die Aufzeichnungspflicht umfasst auch Daten von Personen, deren Abflug gemäß § 3 Z 1 bis 5 befreit ist. Diese sind gesondert auszuweisen. Abweichend von Abs. 1 entfällt die Aufzeichnungspflicht, wenn für einen Abflug (§ 2 Abs. 4) keine Abgabenschuld entsteht.
 (3) Der Flugplatzhalter ist verpflichtet, die ihm von den Luftfahrzeughaltern übermittelten Daten (§ 10 Abs. 4) zu überprüfen und mit den eigenen Daten abzugleichen.
-(4) Der Flugplatzhalter ist verpflichtet, eine Zusammenstellung der abgeglichenen Daten spätestens am 15. Tag des auf den Kalendermonat, in dem der Abflug erfolgt ist, zweitfolgenden Kalendermonats dem für die Erhebung der Flugabgabe zuständigen Finanzamt zu übermitteln. Die Übermittlung der Aufzeichnungen hat elektronisch zu erfolgen.
+(4) Der Flugplatzhalter ist verpflichtet, eine Zusammenstellung der abgeglichenen Daten spätestens am 15. Tag des auf den Kalendermonat, in dem der Abflug erfolgt ist, zweitfolgenden Kalendermonats dem Finanzamt Österreich zu übermitteln. Die Übermittlung der Aufzeichnungen hat elektronisch zu erfolgen.
 (5) Die Übermittlung gemäß Abs. 4 hat – zusammengefasst nach Luftfahrzeughaltern – folgende Daten zu enthalten:
 - 1. ICAO-Code des Luftfahrzeughalters,
 - 2. in Ermangelung des ICAO-Codes die Bezeichnung, Adresse, sowie Postleitzahl und Land des Luftfahrzeughalters,
