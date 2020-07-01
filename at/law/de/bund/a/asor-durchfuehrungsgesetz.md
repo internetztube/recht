@@ -94,20 +94,20 @@ In diesem Fall ist lediglich die Zahl der Fahrgäste anzugeben.
 (3) Die Frist für die Aufbewahrung beginnt für das Original des Fahrtenblattes mit der Beendigung der darin angegebenen Fahrt und für das Fahrtenheft und die Durchschriften der Fahrtenblätter mit der letzten Fahrt, für die das Fahrtenblatt gilt. Die Bestimmungen für die Aufbewahrungsfrist gelten sinngemäß auch für verschriebene oder sonstige unbrauchbar gewordene Fahrtenblätter.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12150980","since":"1988-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40217636","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Abschnitt 4**
 **Verfahren der Kontrolle**
-§ 8. (1) Die Kontrolle kann auf dem Amtsplatz des Grenzzollamtes sowie im gesamten übrigen Bundesgebiet erfolgen. Die Kontrolle ist im Interesse der Fahrgäste möglichst rasch und ohne unnötige Verzögerungen durchzuführen.
+§ 8. (1) Die Kontrolle kann auf dem Amtsplatz der Grenzzollstelle sowie im gesamten übrigen Bundesgebiet erfolgen. Die Kontrolle ist im Interesse der Fahrgäste möglichst rasch und ohne unnötige Verzögerungen durchzuführen.
 (2) Das Original des Fahrtenblattes nach § 5 Abs. 1 und das in § 5 Abs. 4 genannte Muster aus grünem Karton sind während der gesamten Dauer der jeweiligen Fahrt im Fahrzeug mitzuführen und den Kontrollberechtigten auf Verlangen vorzuweisen und zur Prüfung auszuhändigen. Die Kontrollberechtigten können auf den Fahrtenblättern Ein- und Ausreisestempel sowie sonstige Vermerke oder Bemerkungen über Beanstandungen anbringen.
-(3) Zur statistischen Erfassung des unter dieses Bundesgesetz fallenden Gelegenheitsverkehrs österreichischer Verkehrsunternehmer haben diese oder deren Lenker bei der Ausreise den Zollorganen des Grenzzollamtes eine Durchschrift des Fahrtenblattes auszuhändigen. Sofern es die technischen Gegebenheiten sowie die Verkehrsverhältnisse erlauben, haben die Organe auch bei der statistischen Erfassung der Verkehrsunternehmer aus den übrigen Mitgliedsstaaten des Übereinkommens auf geeignete Weise mitzuwirken. Die Zollämter haben die Daten bis spätestens 15. des auf die Abgabe folgenden Monats gesammelt dem Österreichischen Statistischen Zentralamt, dem die weitere Aufbereitung obliegt, zu übersenden.
+(3) Zur statistischen Erfassung des unter dieses Bundesgesetz fallenden Gelegenheitsverkehrs österreichischer Verkehrsunternehmer haben diese oder deren Lenker bei der Ausreise den Zollorganen der Grenzzollstelle eine Durchschrift des Fahrtenblattes auszuhändigen. Sofern es die technischen Gegebenheiten sowie die Verkehrsverhältnisse erlauben, haben die Organe auch bei der statistischen Erfassung der Verkehrsunternehmer aus den übrigen Mitgliedsstaaten des Übereinkommens auf geeignete Weise mitzuwirken. Das Zollamt Österreich hat die Daten bis spätestens 15. des auf die Abgabe folgenden Monats gesammelt dem Österreichischen Statistischen Zentralamt, dem die weitere Aufbereitung obliegt, zu übersenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12150981","since":"1988-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40217637","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Abschnitt 5**
 **Kontrollberechtigte**
-§ 9. Kontrollberechtigte sind die Organe der Zollämter und der Zollwache sowie die Organe der Straßenaufsicht (§ 97 Abs. 1 StVO).
+§ 9. Kontrollberechtigte sind die Organe des Zollamtes Österreich sowie die Organe der Straßenaufsicht (§ 97 Abs. 1 StVO).
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12150982","since":"1988-01-01"} -->
@@ -141,7 +141,7 @@ In diesem Fall ist lediglich die Zahl der Fahrgäste anzugeben.
 § 12. Die Kontrollorgane haben Zuwiderhandlungen, die auf dem Gebiet der Republik Österreich von einem Verkehrsunternehmer mit Niederlassung im Gebiet einer anderen Vertragspartei oder dessen Lenker begangen werden, der zuständigen österreichischen Behörde bekanntzugeben. Der Bundesminister für öffentliche Wirtschaft und Verkehr hat die zuständigen Stellen der betreffenden Vertragspartei hievon sowie gegebenenfalls auch über die getroffenen Maßnahmen zu unterrichten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40138700","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 13","id":"NOR40217638","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Abschnitt 8**
 **Behördenzuständigkeit**
@@ -150,7 +150,7 @@ In diesem Fall ist lediglich die Zahl der Fahrgäste anzugeben.
   - a) die Bezirksverwaltungsbehörde,
   - b) im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion,
 - 2. in zweiter Instanz der Landeshauptmann zuständig.
-(2) An der Vollziehung dieses Bundesgesetzes durch die Bezirksverwaltungsbehörde und den Landeshauptmann haben die Organe der Zollämter und der Zollwache sowie die Organe der Straßenaufsicht (§ 97 Abs. 1 StVO 1960) mitzuwirken. Diese Organe haben
+(2) An der Vollziehung dieses Bundesgesetzes durch die Bezirksverwaltungsbehörde und den Landeshauptmann haben die Organe des Zollamtes Österreich sowie die Organe der Straßenaufsicht (§ 97 Abs. 1 StVO 1960) mitzuwirken. Diese Organe haben
 - 1. die Einhaltung der Vorschriften dieses Bundesgesetzes sowie des ASOR nach Maßgabe dieses Bundesgesetzes auf Straßen mit öffentlichem Verkehr zu überwachen und
 - 2. Maßnahmen, die für die Einleitung oder Durchführung von Verwaltungsstrafverfahren erforderlich sind, zu treffen.
 
