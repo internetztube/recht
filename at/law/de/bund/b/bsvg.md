@@ -398,7 +398,7 @@ Treffen mehrere dieser Beitragsgrundlagen zusammen, so ist deren Summe – unter
 (1a) Wird bei einem land(forst)wirtschaftlichen Betrieb ein Einheitswert des land(forst)wirtschaftlichen Vermögens nach den §§ 29 bis 50 BewG 1955 festgestellt, so kann der Betriebsführer (§ 2 Abs. 1 Z 1) beantragen, dass an Stelle des Versicherungswertes (Abs. 2) als Beitragsgrundlage die im Einkommensteuerbescheid ausgewiesenen Einkünfte heranzuziehen sind (Beitragsgrundlagenoption). Der Antrag ist bis zum 30. April des dem Beitragsjahr folgenden Jahres zu stellen, ab dem die Beitragsgrundlagenoption wirksam werden soll. Ein solcher Antrag kann nur widerrufen werden, wenn eine Änderung in der Führung des land(forst)wirtschaftlichen Betriebes eintritt. Der Widerruf ist bis längstens 30. April des der Änderung folgenden Beitragsjahres zu stellen. Führen mehrere Personen ein und denselben land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr, bedarf der Optionsantrag der Zustimmung aller Betriebsführer.
 (1b) Werden Einkünfte auf Grund von betrieblichen Tätigkeiten nach § 2 Abs. 1 Z 1 letzter Satz erzielt, so sind auf Antrag des Betriebsführers (§ 2 Abs. 1 Z 1) für mindestens ein Beitragsjahr an Stelle der Beitragsgrundlage nach Abs. 4b als Beitragsgrundlage die im Einkommensteuerbescheid enthaltenen Einkünfte heranzuziehen. Der Antrag ist bis zum 30. April des dem Beitragsjahr folgenden Jahres zu stellen, ab dem diese Beitragsgrundlage wirksam werden soll. Der Widerruf eines solchen Antrages ist bis zum 30. April des dem Beitragsjahr folgenden Jahres zu stellen, ab dem er wirksam werden soll. Führen mehrere Personen ein und denselben land(forst)land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr, bedürfen sowohl der Antrag als auch der Widerruf der Zustimmung aller Betriebsführer.
 (2) Der Versicherungswert ist ein Hundertsatz des Einheitswertes des land(forst)wirtschaftlichen Betriebes. Hiebei ist von dem zuletzt im Sinne des § 25 des Bewertungsgesetzes festgestellten Einheitswert des land(forst)wirtschaftlichen Betriebes auszugehen. Der Versicherungswert ist jeweils zum 1. Jänner eines jeden Kalenderjahres neu festzustellen und auf Cent zu runden.
-Der Hundertsatz beträgt:
+Der Hundertsatz (Anm. 1) beträgt:
 - 1. bei Einheitswerten bis zu 5 000 € 13,34110;
 - 2. für je weitere 100 € Einheitswert
 bei Einheitswerten
@@ -409,7 +409,7 @@ von 14 600 € bis 21 800 € 6,76321
 von 21 900 € bis 29 000 € 5,00291
 von 29 100 € bis 36 300 € 3,70588
 von 36 400 € bis 43 600 € 2,77940
-ab 43 700 € 2,13087. (Anm. 1)
+ab 43 700 € 2,13087.
 Diese Hundertsätze sind mit Wirksamkeit ab 1. Jänner eines jeden Jahres, mit Ausnahme der Jahre 2000 und 2001, unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) mit der Maßgabe zu vervielfachen, daß die sich ergebenden Hundertsätze auf fünf Dezimalstellen zu runden sind.
 (3) Bei Bildung des Versicherungswertes gemäß Abs. 2 sind in den nachstehenden Fällen unter Berücksichtigung des § 23c folgende Werte als Einheitswerte zugrunde zu legen:
 - a) wenn der Pflichtversicherte mehrere land(forst)wirtschaftliche Betriebe führt, die Summe der Einheitswerte aller Betriebe;
@@ -442,7 +442,7 @@ Im Falle einer Beitragsgrundlagenoption nach Abs. 1a ist dem Vorliegen eines Ein
 - b) bei Vorliegen eines rechtskräftigen Einkommensteuerbescheides für ein vorangegangenes Kalenderjahr jener Teil der Beitragsgrundlage nach Abs. 4, der sich auf diese Tätigkeit bezieht, mindestens jedoch die Beitragsgrundlage nach Abs. 10a.
 Die Mitteilung der Abgabenbehörde, dass kein Einkommensteuerbescheid ergangen ist, ist dem Vorliegen eines Einkommensteuerbescheides gleichzuhalten. Diesfalls gilt die vorläufige Beitragsgrundlage als endgültige.
 (4e) Im Falle einer Mitteilung der Abgabenbehörde im Sinne des Abs. 4d vorletzter Satz ist bei Antragstellung nach Abs. 1b bis zum Vorliegen eines neuerlichen Einkommensteuerbescheides die Beitragsgrundlage nach Abs. 10a maßgeblich.
-(5) Änderungen des Einheitswertes gemäß Abs. 3 lit. b, c, d und f sowie durch sonstige Flächenänderungen werden mit dem ersten Tag des Kalendermonates wirksam, der der Änderung folgt. Eine entgegen § 16 Abs. 2 nicht gemeldete Flächenänderung ist für die Dauer ihrer Nichtmeldung einer sonstigen Änderung gleichzuhalten. Im übrigen ist Abs. 3 entsprechend anzuwenden. Sonstige Änderungen des Einheitswertes werden mit dem ersten Tag des Kalendervierteljahres wirksam, das der Zustellung des Bescheides der Finanzbehörde erster Instanz folgt.
+(5) Änderungen des Einheitswertes gemäß Abs. 3 lit. b, c, d und f sowie durch sonstige Flächenänderungen werden mit dem ersten Tag des Kalendermonates wirksam, der der Änderung folgt. Eine entgegen § 16 Abs. 2 nicht gemeldete Flächenänderung ist für die Dauer ihrer Nichtmeldung einer sonstigen Änderung gleichzuhalten. Im übrigen ist Abs. 3 entsprechend anzuwenden. Sonstige Änderungen des Einheitswertes werden mit dem ersten Tag des Kalendervierteljahres wirksam, das der Zustellung des Bescheides des Finanzamtes Österreich folgt.
 (6) Beitragsgrundlage ist
 - 1. für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten ein Drittel der gemäß Abs. 1 ermittelten Beitragsgrundlage, die für den von den Eltern bzw. Groß-, Wahl-, Stief- oder Schwiegereltern des Pflichtversicherten geführten land(forst)wirtschaftlichen Betrieb, in dem diese Pflichtversicherten hauptberuflich beschäftigt sind, ermittelt wird, in der Pensionsversicherung jedoch die Hälfte dieser Beitragsgrundlage, wenn die nach § 2 Abs. 1 Z 2 pflichtversicherte Person das 27. Lebensjahr noch nicht vollendet hat,
 - 2. für Ehegatten oder eingetragene PartnerInnen, von denen beide nach § 2a Abs. 2 bzw. § 2b Abs. 2 als Kind bzw. Schwiegerkind auf Grund einer Beschäftigung im selben land(forst)wirtschaftlichen Betrieb pflichtversichert sind, jeweils ein Sechstel der Beitragsgrundlage, die für den land(forst)wirtschaftlichen Betrieb ermittelt wird, zuzüglich der Einkünfte nach Abs. 4, 4a und 4b,
@@ -459,10 +459,10 @@ Weist eine nach § 2 Abs. 1 Z 2 oder 3 pflichtversicherte Person auch Beitragsgr
 (10) Die Beitragsgrundlage beträgt mindestens
 - a) für die nach § 2 Abs. 1 Z 1 und 1a oder 3 Pflichtversicherten mit Ausnahme der in lit. c genannten Versicherten monatlich
   - aa) in der Kranken- und Pensionsversicherung den Betrag nach § 5 Abs. 2 ASVG (Mindestbeitragsgrundlage),
-  - ab) in der Unfallversicherung 824,51 € (Mindestbeitragsgrundlage);
+  - ab) in der Unfallversicherung 824,51 € (Anm. 2) (Mindestbeitragsgrundlage);
 im Fall der Option nach Abs. 1a für die Beitragsgrundlage nach Abs. 4
   - ba) in der Pensionsversicherung 694,33 € (Anm. 2) (Mindestbeitragsgrundlage),
-  - bb) in der Krankenversicherung den Betrag nach § 5 Abs. 2 ASVG (Mindestbeitragsgrundlage) und in der Unfallversicherung 1 549,35 € (Mindestbeitragsgrundlage).
+  - bb) in der Krankenversicherung den Betrag nach § 5 Abs. 2 ASVG (Mindestbeitragsgrundlage) und in der Unfallversicherung 1 549,35 € (Anm. 3) (Mindestbeitragsgrundlage).
 An die Stelle der in den sublit. aa und ba genannten Beträge treten ab 1. Jänner 2006 die mit den für die Jahre 2005 und 2006 geltenden Aufwertungszahlen (§ 45) vervielfachten Beträge sowie ab 1. Jänner eines jeden weiteren Jahres die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge. An die Stelle der in den sublit. ab und bb genannten Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge.
 - b) für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten mit Ausnahme der in lit. d genannten Versicherten den Betrag nach § 5 Abs. 2 ASVG (Mindestbeitragsgrundlage);
 - c) für die gemäß §§ 2a Abs. 1 und 2b Abs. 1 gemeinsam mit ihrem/ihrer Ehegatten/Ehegattin oder ihrem/ihrer eingetragene PartnerIn Pflichtversicherten in der Pensionsversicherung und Krankenversicherung jeweils die Hälfte des in lit. a genannten Betrages gerundet auf Cent;
@@ -473,8 +473,22 @@ Weist eine pflichtversicherte Person mit Beitragsgrundlagenoption nach Abs. 1a w
 (11) Als Beitragsmonat gilt jeweils der Kalendermonat, für den Beiträge zu entrichten sind.
 (12) Die vorläufigen Beitragsgrundlagen nach den Abs. 4a und 4d, die zum Stichtag (§ 104 Abs. 2) noch nicht nachbemessen sind, gelten als endgültig.
 (______________________
-Anm. 1: zu den Prozentsätzen vgl. BGBl. II Nr. 348/2019
-Anm. 2: gemäß BGBl. II Nr. 348/2019 für 2020: 850,07 €)
+Anm. 1: zu den Hundertsätzen vgl. BGBl. II Nr. 348/2019, BGBl. II Nr. 576/2020, BGBl. II Nr. 590/2021,
+BGBl. II Nr. 459/2022, BGBl. II Nr. 407/2023, BGBl. II Nr. 417/2024 und BGBl. II Nr. 263/2025
+Anm. 2: gemäß BGBl. II Nr. 348/2019 für 2020: 850,07 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 878,12 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 896,56 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 924,35 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 956,70 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 1 016,97 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 1 091,21 €
+Anm. 3: für 2020: 1 597,38 €
+für 2021: 1 650,09 €
+für 2022: 1 684,74 €
+für 2023: 1 736,97 €
+für 2024: 1 797,76 €
+für 2025: 1 911,02 €
+für 2026: 2 050,52 €)
 
 ## § 23a
 <!-- {"label":"§ 23a","id":"NOR40182394","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
