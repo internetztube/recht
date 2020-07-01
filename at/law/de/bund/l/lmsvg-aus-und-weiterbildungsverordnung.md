@@ -31,7 +31,7 @@ und legt die Grundsätze der Weiterbildung für diesen Personenkreis fest.
 § 2. Ziel dieser Verordnung ist es, die Aus- und Weiterbildung der in § 1 genannten Personen so zu regeln, dass ihre fachliche Befähigung durch eine standardisierte und hochqualifizierte Aus- und Weiterbildung in Übereinstimmung mit den Aus- und Weiterbildungserfordernissen für diese Berufsgruppen nach der Verordnung (EU) 2017/625 vom 15. März 2017 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, zur Änderung der Verordnungen (EG) Nr. 999/2001, (EG) Nr. 396/2005, (EG) Nr. 1069/2009, (EG) Nr. 1107/2009, (EU) Nr. 1151/2012, (EU) Nr. 652/2014, (EU) 2016/429 und (EU) 2016/2031 des Europäischen Parlaments und des Rates, der Verordnungen (EG) Nr. 1/2005 und (EG) Nr. 1099/2009 des Rates sowie der Richtlinien 98/58/EG, 1999/74/EG, 2007/43/EG, 2008/119/EG und 2008/120/EG des Rates und zur Aufhebung der Verordnungen (EG) Nr. 854/2004 und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates, der Richtlinien 89/ 608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EEG, 96/23/EG, 96/93/EG und 97/78/EG des Rates und des Beschlusses 92/438/EWG des Rates (Verordnung über amtliche Kontrollen) (ABl. Nr. L 95 vom 7. April 2017 S. 1) und der Delegierten Verordnung (EU) 2019/624 vom 8. Februar 2019 mit besonderen Bestimmungen für die Durchführung amtlicher Kontrollen der Fleischerzeugung sowie von Erzeugungs- und Umsetzgebieten für lebende Muscheln gemäß der Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates (ABl. Nr. L 131 vom 17. Mai 2019 S. 1) sichergestellt ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40153490","since":"2013-07-11","amended_by":"BGBl. II Nr. 205/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40219651","since":"2020-07-01","amended_by":"BGBl. II Nr. 402/2019"} -->
 
 **2. Abschnitt**
 **Ausbildung**
@@ -39,10 +39,10 @@ und legt die Grundsätze der Weiterbildung für diesen Personenkreis fest.
 § 3. (1) Die Zulassung zur Ausbildung als Aufsichtsorgan gemäß § 24 Abs. 3 bis 5 LMSVG ist unter folgenden Voraussetzungen gegeben:
 - 1. für die Zulassung zur Ausbildung als Aufsichtsorgan gemäß § 24 Abs. 3 LMSVG (Aufsichtsorgan):
   - a) eine Berufsvorbildung durch eine Reife- oder Diplomprüfung an einer
-  - – einschlägigen Höheren technischen und gewerblichen Lehranstalt,
+  - – einschlägigen höheren technischen und gewerblichen Lehranstalt,
   - – einschlägigen höheren land- und forstwirtschaftlichen Lehranstalt,
   - – höheren Lehranstalt für Tourismus oder
-  - – höheren Lehranstalt für wirtschaftliche Berufe, oder
+  - – einschlägigen höheren Lehranstalt für wirtschaftliche Berufe, oder
   - b) ein Kolleg-Abschluss an einer der unter lit. a genannten Lehranstalten oder ein Abschluss an einer Sonderform der unter lit.a genannten Lehranstalten, oder
   - c) eine Reifeprüfung an einer höheren Schule oder eine Berufsreifeprüfung jeweils in Verbindung mit einem einschlägigen Lehr- oder Facharbeiterabschluss (Abschlussprüfung); oder
   - d) der Abschluss eines Studiums an einer Universität, beispielsweise in den Studienrichtungen Chemie, Biologie, Pharmazie, Medizin, Veterinärmedizin, Lebensmittel- und Biotechnologie, Agrarwissenschaften oder Ernährungswissenschaften, oder ein abgeschlossenes, einschlägiges Studium an einer Fachhochschule, oder
