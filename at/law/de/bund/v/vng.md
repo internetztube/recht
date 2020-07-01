@@ -277,18 +277,18 @@ Sie haben den Verfügungsberechtigten auf die Rechtswidrigkeit seines Verhaltens
 (8) Wird von einer Anzeige gemäß Abs. 7 abgesehen, so hat der Verfügungsberechtigte jedenfalls die Kosten der Kontrolle und der allfälligen Probenahme und Untersuchung zu tragen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40178852","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 20","id":"NOR40218008","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Gebühren**
 § 20. (1) Das BAES hat im Rahmen seiner Zuständigkeit nach § 11 mit Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und des Bundesministers für Finanzen nach Maßgabe eines Tarifs gemäß § 6 Abs. 6 des Gesundheits- und Ernährungssicherheitsgesetzes (GESG), BGBl. I Nr. 63/2002, kostendeckende Gebühren festzusetzen, soweit Rechtsvorschriften der Europäischen Union dem nicht entgegenstehen.
 (2) Hinsichtlich der in Abs. 1 genannten Gebühren ist § 19 Abs. 15 GESG anzuwenden, soweit die Gebühren nicht nach Abs. 4 zweiter Satz dem Bundesminister für Finanzen für Tätigkeiten in diesem Bereich zufließen.
 (3) Die Gebühren gemäß Abs. 1 sind dem Gebührenschuldner
-- 1. von den Zollämtern nach Maßgabe der übertragenden Aufgaben gemäß § 9 Abs. 1 ZollR-DG oder
+- 1. vom Zollamt Österreich nach Maßgabe der übertragenden Aufgaben gemäß § 9 Abs. 1 ZollR-DG oder
 - 2. vom BAES hinsichtlich der sonstigen Aufgaben
 mittels Bescheid vorzuschreiben.
-(4) Die Gebühren anlässlich der Ein- und Ausfuhr sind bei den Zollämtern zu erlegen und von diesen zu vereinnahmen. Diese Gebühren sind anteilsmäßig nach Aufwand zugunsten der Österreichischen Agentur für Gesundheit- und Ernährungssicherheit (AGES) und des Bundesministers für Finanzen zu verrechnen. Alle anderen Gebühren sind beim BAES zu erlegen und sind ausschließliche Einnahmen der AGES.
+(4) Die Gebühren der Ein- und Ausfuhr sind beim Zollamt Österreich zu erlegen und von diesem zu vereinnahmen. Diese Gebühren sind anteilsmäßig nach Aufwand zugunsten der Österreichischen Agentur für Gesundheit- und Ernährungssicherheit (AGES) und des Bundesministers für Finanzen zu verrechnen. Alle anderen Gebühren sind beim BAES zu erlegen und sind ausschließliche Einnahmen der AGES.
 (5) Wenn die anlässlich der Ein- und Ausfuhrkontrolle zu entrichtende Gebühr nicht sogleich beim Zollamt erlegt wird, ist die Freigabe der Sendung durch das Kontrollorgan nur dann zulässig, wenn ein Zahlungsaufschub gemäß Art. 110 des Zollkodex bewilligt ist.
-(6) In den Fällen, in denen die Zollämter Gebühren nach Maßgabe des Tarifs gemäß Abs. 1 vorschreiben, haben diese das Zollrecht anzuwenden. Die durch die Zollämter zu erhebenden Gebühren gelten als Nebenansprüche im Sinne der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961.
+(6) In den Fällen, in denen das Zollamt Österreich Gebühren nach Maßgabe des Tarifs gemäß Abs. 1 vorschreibt, hat dieses das Zollrecht anzuwenden. Die durch das Zollamt Österreich zu erhebenden Gebühren gelten als Nebenansprüche im Sinne des Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961.
 (7) Für die Überprüfung gemäß § 10 Abs. 3 hat der Verfügungsberechtigte eine Kontrollgebühr zu entrichten.
 (8) Die Höhe der Gebühr nach Abs. 7 ist durch Verordnung gemäß § 4 Abs. 1 zu regeln.
 (9) Wird bei der Vornahme von Kontrollen und bei der Untersuchung von entnommenen Proben festgestellt, dass Bestimmungen dieses Bundesgesetzes nicht eingehalten wurden, können dem Beschuldigten die angefallenen Kosten im Rahmen des Verwaltungsstrafverfahrens im Straferkenntnis vorgeschrieben werden.
