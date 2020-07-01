@@ -976,7 +976,7 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 - 2. eine Sicherungsbescheinigung oder eine Beschäftigungsbewilligung als Betriebsentsandter oder ein Fall des § 18 Abs. 3 Z 2 oder 3, Abs. 3a oder Abs. 12 AuslBG vorliegt.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40078612","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
+<!-- {"label":"§ 60","id":"NOR40217652","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Selbständige**
 § 60. (1) Drittstaatsangehörigen kann eine Aufenthaltsbewilligung als Selbständiger ausgestellt werden, wenn
@@ -984,7 +984,7 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 - 2. sie sich zur Durchführung einer bestimmten selbständigen Tätigkeit vertraglich verpflichtet haben und diese Verpflichtung länger als sechs Monate bestehen wird und
 - 3. die zuständige Landesgeschäftsstelle des Arbeitsmarktservice bei begründeten Zweifeln der Behörde am Vorliegen einer selbständigen Tätigkeit auf deren Anfrage festgestellt hat, dass auf Grund der vorgelegten Unterlagen eine selbständige Tätigkeit im Sinne der Z 2 vorliegt, die Bestimmungen des Ausländerbeschäftigungsgesetzes nicht verletzt werden und die Ausübung dieser Tätigkeit unter wirtschaftlichen und arbeitsmarktpolitischen Gesichtspunkten im Interesse Österreichs liegt.
 § 2 Abs. 4 AuslBG bleibt unberührt.
-(2) Nach Erteilung einer Aufenthaltsbewilligung nach Abs. 1 hat die Behörde die Bewilligungen und jeweils eine Kopie des Vertrages und der Feststellung der regionalen Geschäftsstelle des Arbeitsmarktservice der für die Vollziehung des Ausländerbeschäftigungsgesetzes zuständigen Abgabenbehörde nach Maßgabe der Bestimmungen des Abgabenverwaltungsorganisationsgesetzes AVOG, BGBl. Nr. 18/1975, zu übermitteln, in deren örtlichen Zuständigkeitsbereich der Auftraggeber seinen Sitz hat. Hat der Auftraggeber keinen Sitz im Inland, sind diese der nach dem Wohnsitz des Drittstaatsangehörigen zuständigen Abgabenbehörde nach Maßgabe der Bestimmungen des AVOG zu übermitteln. Die Behörde hat den Drittstaatsangehörigen bei der Antragstellung von dieser Übermittlung nachweislich in Kenntnis zu setzen.
+(2) Nach Erteilung einer Aufenthaltsbewilligung nach Abs. 1 hat die Behörde dem Amt für Betrugsbekämpfung die Bewilligungen und jeweils eine Kopie des Vertrages und der Feststellung der regionalen Geschäftsstelle des Arbeitsmarktservice zu übermitteln. Die Behörde hat den Drittstaatsangehörigen bei der Antragstellung von dieser Übermittlung nachweislich in Kenntnis zu setzen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40205372","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
