@@ -564,7 +564,7 @@ unentgeltlich zu dulden und
 - 2. ab welchen Mengen und mit welchen Angaben das Verbringen und die Einfuhr dem Bundesamt für Ernährungssicherheit anzuzeigen ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40178714","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 37","id":"NOR40217667","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Überwachung**
 § 37. (1) Die Einfuhr einer Saatgutpartie aus Drittstaaten ist nur zulässig, wenn
@@ -581,8 +581,8 @@ unentgeltlich zu dulden und
 - 6. für den persönlichen Gebrauch bestimmt ist.
 (3) Die Einfuhrbescheinigung oder die mit einem Vermerk über den Bestimmungszweck versehenen Frachtpapiere bilden die bei der zollamtlichen Abfertigung erforderlichen Unterlagen zur Anmeldung gemäß Art. 163 der Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union (Zollkodex), ABl. Nr. L 269 vom 10.10.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 287 vom 29.10.2013 S. 90.
 (4) Saatgut unterliegt den Bestimmungen des Abs. 1 jedoch erst im Zeitpunkt, in dem
-- 1. es dem Zollamt zwecks Überführung in den zollrechtlich freien Verkehr gestellt wird,
-- 2. dem Zollamt im Fall des Anschreibeverfahrens eine Sammelanmeldung abzugeben ist,
+- 1. es dem Zollamt Österreich zwecks Überführung in den zollrechtlich freien Verkehr gestellt wird,
+- 2. dem Zollamt Österreich im Fall des Anschreibeverfahrens eine Sammelanmeldung abzugeben ist,
 - 3. über das Saatgut entgegen den Zollvorschriften verfügt wird, es sei denn, diese Verfehlungen haben sich nachweislich auf die ordnungsgemäße Abwicklung des betreffenden Zollverfahrens nicht wirklich ausgewirkt, oder
 - 4. im Falle der vorübergehenden Verwendung die Zollschuld auf andere als die in Art. 77 des Zollkodex beschriebene Art entsteht.
 
