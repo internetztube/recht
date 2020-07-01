@@ -348,6 +348,12 @@ Der Jahresbetrag der Steuer ist mit Steuerbescheid festzusetzen. Diese Festsetzu
 (2) Auf Unterschiedsbeträge für das laufende Jahr und Nachzahlungen für abgelaufene Jahre, die sich nach Bekanntgabe des Steuerbescheides durch Anrechnung der bis dahin zu entrichtenden Vorauszahlungen (Abs. 1) ergeben, ist § 29 Abs. 2 und 3 sinngemäß anzuwenden.
 (3) Wird der Hebesatz (§ 27) in jenem Kalenderjahr, in dem die im Anschluß an die Hauptfeststellung der Einheitswerte festzusetzenden Grundsteuermeßbeträge gemäß § 20 Abs. 3 wirksam werden, um mehr als 10 vH des zuletzt festgesetzten Hebesatzes geändert, so kann der Vorauszahlungsbetrag unter Zugrundelegung des zuletzt gültigen Grundsteuermeßbetrages und des geänderten Hebesatzes festgesetzt werden. Der festgesetzte Vorauszahlungsbetrag gilt auch für die folgenden Kalenderjahre bis zur Bekanntgabe des neuen Steuerbescheides.
 
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR40217839","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+
+**Zuständigkeit**
+§ 30a. Für die Zerlegung der Einheitswerte und für die Festsetzung und Zerlegung der Steuermessbeträge ist das Finanzamt Österreich zuständig.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40217838","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
 
