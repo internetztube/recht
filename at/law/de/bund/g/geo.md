@@ -298,13 +298,12 @@ language_status: "official"
 (3) Dauert eine Verhandlung vor dem erkennenden Gericht über die Amtszeit hinaus, so hat nach Weisung des Verhandlungsleiters eine in der Geschäftsabteilung verwendete Person bis zum Schlusse der Verhandlung im Gerichtshause zu bleiben.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40221324","since":"2020-03-14","amended_by":"BGBl. II Nr. 90/2020"} -->
+<!-- {"label":"§ 24","id":"NOR40221327","since":"2020-07-01","amended_by":"BGBl. II Nr. 469/2013"} -->
 
-**Parteienverkehr**
-§ 24. Für den Gerichtsbetrieb gelten folgende Regelungen:
-- 1. Der Parteienverkehr ist auf das zur Wahrung der Verfahrens- und Parteienrechte erforderliche Ausmaß zu beschränken. Damit diese Rechte in vollem Umfang wahrgenommen werden können, hat die Dienststellenleitung die erforderlichen organisatorischen Vorkehrungen zu treffen und diese in geeigneter Form kundzumachen.
-- 2. Die Einschränkung des Parteienverkehrs findet auf die Geschäfte der Einlaufstelle keine Anwendung.
-- 3. § 54 bleibt von diesen Regelungen unberührt.
+**Zeitliche Beschränkung des Parteienverkehrs**
+§ 24. (1) Der Verkehr nicht vorgeladener Parteien in den Amtsräumen des Gerichtes kann vom Gerichtsvorsteher auf bestimmte Stunden - mindestens vier im Tage - beschränkt werden. Diese Bestimmung findet auf die Geschäfte der Einlaufstelle keine Anwendung. Hinsichtlich des Grundbuches, des Handels-, Genossenschafts- und Schiffsregisters bedarf die Anordnung des Gerichtsvorstehers der Genehmigung durch den des übergeordneten Gerichtshofes.
+(2) Außerhalb der für den Parteienverkehr bestimmten Zeit werden nur in dringenden Fällen Anträge und Erklärungen zu Protokoll genommen, Akteneinsicht, Auskünfte und Beglaubigungen erteilt.
+(3) Wenn Personen, die wegen Entfernung ihres Wohnsitzes oder aus anderen Gründen den Gang zu Gericht nur schwer wiederholen können, bei Gericht erschienen sind, ist ihr Vorbringen als dringlich im Sinne des vorangehenden Abs. 2 und im Sinne des § 54 Abs. 1 anzusehen. Ganz kurze Auskünfte, deren Ablehnung nicht weniger Zeit erfordert als die Erteilung, sollen in der Regel nicht verweigert werden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40159490","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
