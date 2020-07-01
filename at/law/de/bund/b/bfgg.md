@@ -13,7 +13,7 @@ language_status: "official"
 # Bundesfinanzgerichtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40216035","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40217553","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **1. Teil**
 **Organisation des Bundesfinanzgerichtes**
@@ -21,13 +21,10 @@ language_status: "official"
 **Zuständigkeit, Sitz und Zusammensetzung des Bundesfinanzgerichtes**
 **Zuständigkeit des Bundesfinanzgerichtes**
 § 1. (1) Dem Verwaltungsgericht des Bundes für Finanzen (Bundesfinanzgericht – BFG) obliegen Entscheidungen über Beschwerden gemäß Art. 130 Abs. 1 Z 1 bis 3 B-VG in Rechtssachen in Angelegenheiten der öffentlichen Abgaben (mit Ausnahme der Verwaltungsabgaben des Bundes, der Länder und Gemeinden) und des Finanzstrafrechts sowie in sonstigen gesetzlich festgelegten Angelegenheiten, soweit die genannten Angelegenheiten unmittelbar von den Abgaben- oder Finanzstrafbehörden des Bundes besorgt werden.
-(2) Abgabenbehörden des Bundes sind ausschließlich:
-- 1. Bundesministerium für Finanzen,
-- 2. Finanzämter und
-- 3. Zollämter.
+(Anm.: Abs. 2 aufgehoben durch Art. 25 Z 1 lit. a, BGBl. I Nr. 104/2019)
 (3) Zu den sonstigen Angelegenheiten (Abs. 1) gehören
 - 1. Angelegenheiten der Beiträge an öffentliche Fonds oder an Körperschaften des öffentlichen Rechts, die nicht Gebietskörperschaften sind, soweit diese Beiträge durch Abgabenbehörden des Bundes (Abs. 2) zu erheben sind,
-- 2. Entscheidungen über Beschwerden gemäß Art. 130 Abs. 1 Z 2 B-VG gegen Abgabenbehörden des Bundes, soweit nicht Angelegenheiten der öffentlichen Abgaben (Abs. 1) oder der Beiträge (Z 1) betroffen sind,
+- 2. Entscheidungen über Beschwerden gemäß Art. 130 Abs. 1 Z 2 B-VG gegen Abgabenbehörden des Bundes oder das Amt für Betrugsbekämpfung, soweit nicht Angelegenheiten der öffentlichen Abgaben (Abs. 1) oder der Beiträge (Z 1) betroffen sind,
 - 3. Entscheidungen über Beschwerden gemäß Art. 130 Abs. 2a B-VG von Personen, die durch das Bundesfinanzgericht in Ausübung seiner gerichtlichen Zuständigkeiten in ihren Rechten gemäß der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1 (im Folgenden: DSGVO), verletzt zu sein behaupten,
 - 4. Entscheidungen über Beschwerden gemäß Art. 130 Abs. 2 Z 1 B-VG wegen Rechtswidrigkeit eines Verhaltens des Bundesministers für Finanzen oder dessen bevollmächtigten Vertreters in Vollziehung des EU-Besteuerungsstreitbeilegungsgesetzes – EU-BStbG, BGBl. I Nr. 62/2019,
 - 5. Benennungen einer unabhängigen Person und deren Stellvertreterin bzw. Stellvertreter gemäß § 42 EU-BStbG.
@@ -298,7 +295,7 @@ language_status: "official"
 (6) Die Bundesministerin oder der Bundesminister für Finanzen ist ermächtigt, durch Verordnung nähere Bestimmungen im Hinblick auf technische Standards der Entscheidungsdokumentation festzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40216036","since":"2019-12-01","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 24","id":"NOR40217554","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **2. Teil**
 **Verfahren und Vollstreckung**
@@ -309,7 +306,7 @@ language_status: "official"
 (4) Die Erkenntnisse sind im Namen der Republik zu verkünden und auszufertigen.
 (5) Nach Maßgabe der vorhandenen technischen und organisatorischen Voraussetzungen sind die Akten in elektronischer Form vorzulegen.
 (6) Die §§ 1 bis 14 GOG sind sinngemäß anzuwenden.
-(7) Nach Maßgabe der vorhandenen technischen und organisatorischen Voraussetzungen können Zustellungen elektronisch vorgenommen werden. Für elektronische Zustellungen an den Bundesminister für Finanzen, Finanzämter und Zollämter sind die Bestimmungen der BAO anzuwenden. Andere elektronische Zustellungen sind nach dem 3. Abschnitt des Zustellgesetzes (ZustG), BGBl. Nr. 200/1982, über ein Zustellsystem gemäß § 28 Abs. 3 ZustG vorzunehmen.
+(7) Nach Maßgabe der vorhandenen technischen und organisatorischen Voraussetzungen können Zustellungen elektronisch vorgenommen werden. Für elektronische Zustellungen an den Bundesminister für Finanzen, die Finanzämter, das Zollamt Österreich und das Amt für Betrugsbekämpfung sind die Bestimmungen der BAO anzuwenden. Andere elektronische Zustellungen sind nach dem 3. Abschnitt des Zustellgesetzes (ZustG), BGBl. Nr. 200/1982, über ein Zustellsystem gemäß § 28 Abs. 3 ZustG vorzunehmen.
 
 ## § 24a
 <!-- {"label":"§ 24a","id":"NOR40205414","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
