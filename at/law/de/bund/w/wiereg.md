@@ -312,7 +312,7 @@ Vgl. BGBl. I Nr. 164/2023)
 (4) Die Bundesanstalt Statistik Österreich als Auftragsverarbeiterin der Registerbehörde hat das Unternehmensserviceportal im elektronischen Wege von dem Umstand, dass ein Vermerk gesetzt wurde und über die standardisierten Gründe sowie bei Vermerken der Registerbehörde auch über die Gründe in Schriftform zu verständigen. Der Rechtsträger ist von der Registerbehörde über das Unternehmensserviceportal über den Umstand, dass ein Vermerk gesetzt wurde unter Angabe der standardisierten Gründe und der Gründe in Schriftform zu informieren. Wenn der Rechtsträger eine neuerliche Meldung gemäß § 5 vornimmt, dann ist der Vermerk von der Bundesanstalt Statistik Österreich zu beenden. Wenn die Setzung eines Vermerkes rechtswidrig war, dann ist dieser auf Antrag von der Registerbehörde zu löschen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40216599","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 14","id":"NOR40217890","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Behördliche Aufsicht**
 § 14. (1) Die Registerbehörde ist der Bundesminister für Finanzen.
@@ -324,7 +324,7 @@ Vgl. BGBl. I Nr. 164/2023)
 - 4. anlassfallbezogene und prospektive Durchführung von Analysen gemäß Abs. 2.
 (4) Die Registerbehörde kann von Rechtsträgern, und deren rechtlichen und wirtschaftlichen Eigentümern jederzeit Auskünfte über die für die Beurteilung des wirtschaftlichen Eigentums an dem betreffenden Rechtsträger erforderlichen Sachverhalte und die Vorlage entsprechender Urkunden und anderer schriftlicher Unterlagen verlangen.
 (5) Für die Vollstreckung eines Bescheides der Registerbehörde tritt an die Stelle des in § 5 Abs. 3 VVG angeführten Betrages bei juristischen Personen der Betrag von 30 000 Euro und bei natürlichen Personen der Betrag von 15 000 Euro.
-(6) Die Verhängung von Zwangsstrafen gemäß § 16 sowie deren Einhebung, Sicherung und Einbringung obliegt den Abgabenbehörden des Bundes. Zuständig für die Verhängung von Zwangsstrafen gemäß § 16 ist jenes Finanzamt, das zur Erhebung der Abgaben vom Einkommen des Rechtsträgers örtlich zuständig ist oder gemäß § 1 Abs. Z 3 KStG zuständig wäre.
+(6) Die Verhängung von Zwangsstrafen gemäß § 16 sowie deren Einhebung, Sicherung und Einbringung obliegt dem Finanzamt Österreich.
 (7) Wenn eine betroffene Person gemäß Art. 16 oder 17 Verordnung (EU) 2016/679 eine Berichtigung oder Löschung von personenbezogenen Daten verlangt, dann hat die Registerbehörde die personenbezogenen Daten bei Vorliegen der Voraussetzungen des Art. 16 zu berichtigen und bei Vorliegen der Voraussetzungen des Art. 17 zu löschen. Es ist ein Hinweis aufzunehmen, wenn Daten gemäß Art. 16 Verordnung (EU) 2016/679 berichtigt oder gemäß Art. 17 Verordnung (EU) 2016/679 gelöscht wurden. Wenn eine betroffene Person zusätzlich eine Einschränkung der Verarbeitung gemäß Art. 18 Verordnung (EU) 2016/679 verlangt, dann hat die Registerbehörde die Einschränkung der Verarbeitung im Register anzumerken, wenn die Voraussetzungen des Art. 18 Abs. 1 Verordnung (EU) 2016/679 vorliegen. Die Einschränkung der Verarbeitung bewirkt, dass in Auszügen aus dem Register die betroffenen personenbezogenen Daten nicht angezeigt werden und auf die Einschränkung der Verarbeitung gemäß Art. 18 Verordnung (EU) 2016/679 hingewiesen wird. Die Registerbehörde hat den betroffenen Rechtsträger über eine Berichtigung, Löschung und Einschränkung der Verarbeitung zu informieren und einen Vermerk gemäß § 13 Abs. 3 zu setzen.
 (8) Die Registerbehörde hat Meldungen, Vermerke und Logdateien, die Zugriffe auf das Register aufzeichnen für zehn Jahre in elektronischer Form aufzubewahren. Logdateien, die aus technischen Gründen geführt werden, sind für die Dauer von einem Jahr aufzubewahren.
 (9) Die Registerbehörde kann mit Bescheid feststellen, dass keine Berechtigung zur Einsicht gemäß § 9 besteht oder sie kann einen Verpflichteten mit Bescheid von der Einsicht gemäß § 9 auf bestimmte oder unbestimmte Dauer ausschließen, wenn dieser das Register unrechtmäßig oder missbräuchlich nützt oder genützt hat. Einem Rechtsmittel gegen solche Bescheide kommt keine aufschiebende Wirkung zu. Zwölf Monate nach Rechtskraft eines Bescheides, mit dem ein Verpflichteter von der Einsicht gemäß § 9 ausgeschlossen wurde, hat die Registerbehörde dem Verpflichteten auf Antrag wieder Einsicht in das Register zu gewähren, wenn zu erwarten ist, dass das unrechtmäßige oder missbräuchliche Verhalten nicht wiederholt werden wird. Über Beschwerden gegen Entscheidungen der Registerbehörde gemäß dieser Bestimmung erkennt das Bundesverwaltungsgericht.
@@ -350,10 +350,10 @@ und ist bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 200 000 Euro zu 
 (8) Ergibt sich innerhalb des dienstlichen Wirkungsbereiches der Registerbehörde der begründete Verdacht auf das Vorliegen eines Finanzvergehens oder einer Finanzordnungswidrigkeit nach Abs. 1 bis 6, hat die Registerbehörde die gemäß § 58 FinStrG zuständige Finanzstrafbehörde hiervon zu verständigen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40216601","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 16","id":"NOR40217891","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Zwangsstrafen**
-§ 16. (1) Wird die Meldung gemäß § 5 nicht erstattet, kann die Abgabenbehörde deren Vornahme durch Verhängung einer Zwangsstrafe gemäß § 111 BAO erzwingen. Die Androhung der Zwangsstrafe ist mit Setzung einer Frist von sechs Wochen vorzunehmen.
+§ 16. (1) Wird die Meldung gemäß § 5 nicht erstattet, kann das Finanzamt Österreich deren Vornahme durch Verhängung einer Zwangsstrafe gemäß § 111 BAO erzwingen. Die Androhung der Zwangsstrafe ist mit Setzung einer Frist von sechs Wochen vorzunehmen.
 (2) Zwangsstrafen gemäß Abs. 1 gelten als Abgaben im Sinne des § 213 Abs. 2 BAO.
 
 ## § 17

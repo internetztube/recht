@@ -34,11 +34,11 @@ im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sit
 - 5. Zuwendungen von Grundstücken im Sinne des § 2 des Grunderwerbsteuergesetzes 1987.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40148819","since":"2014-01-01","amended_by":"BGBl. I Nr. 62/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40217982","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 2. (1) Die Steuer beträgt 2,5 vH der Zuwendungen. Davon abweichend beträgt die Steuer 25 vH bei Zuwendungen, wenn
 - a) die Stiftung oder vergleichbare Vermögensmasse nicht mit einer Privatstiftung nach dem Privatstiftungsgesetz oder mit einer unter § 5 Z 6 des Körperschaftsteuergesetzes 1988 fallenden Stiftung vergleichbar ist oder
-- b) sämtliche Dokumente in der jeweils geltenden Fassung, die die innere Organisation der Stiftung oder vergleichbaren Vermögensmasse, die Vermögensverwaltung oder die Vermögensverwendung betreffen (wie insbesondere Stiftungsurkunde, Stiftungszusatzurkunden und damit vergleichbare Unterlagen), nicht spätestens im Zeitpunkt der Fälligkeit der Stiftungseingangssteuer dem zuständigen Finanzamt offen gelegt worden sind oder
+- b) sämtliche Dokumente in der jeweils geltenden Fassung, die die innere Organisation der Stiftung oder vergleichbaren Vermögensmasse, die Vermögensverwaltung oder die Vermögensverwendung betreffen (wie insbesondere Stiftungsurkunde, Stiftungszusatzurkunden und damit vergleichbare Unterlagen), nicht spätestens im Zeitpunkt der Fälligkeit der Stiftungseingangssteuer dem Finanzamt für Großbetriebe offen gelegt worden sind oder
 - c) die Stiftung oder vergleichbare Vermögensmasse nicht einer dem § 5 des Privatstiftungsgesetzes entsprechenden gesetzlichen Verpflichtung unterliegt, die Begünstigten mitzuteilen oder
 - d) die Stiftung oder vergleichbare Vermögensmasse nicht unter Vorlage der Stiftungsurkunde (Statut) in das Firmenbuch oder ein vergleichbares ausländisches öffentliches Register eingetragen ist oder
 - e) mit dem Ansässigkeitsstaat der Stiftung oder vergleichbaren Vermögensmasse keine umfassende Amts- und Vollstreckungshilfe besteht.
@@ -53,9 +53,9 @@ im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sit
 (Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 112/2011)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40099506","since":"2008-06-27"} -->
+<!-- {"label":"§ 4","id":"NOR40217983","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 4. Für die Erhebung der Steuer ist das Finanzamt mit erweitertem Aufgabenkreis (§ 8 AVOG) zuständig, in dessen Bereich der Erwerber seinen Sitz – oder bei Fehlen eines Sitzes im Inland – seinen Ort der Geschäftsleitung hat. Hat der Erwerber weder den Sitz noch den Ort der Geschäftsleitung im Inland, obliegt die Erhebung der Steuer dem Finanzamt Wien 1/23.
+§ 4. Für die Erhebung der Steuer ist das Finanzamt für Großbetriebe zuständig.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40218986","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
