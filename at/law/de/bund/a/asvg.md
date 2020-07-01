@@ -1133,21 +1133,18 @@ Für die Anmeldung nach § 33 Abs. 1a Z 1 ist in den Richtlinien auch die telefo
 (6) Die Meldung nach § 35 Abs. 4 lit. c wird bei Personen, die dem Dienstleistungsscheckgesetz unterliegen, durch die Übermittlung des Dienstleistungsschecks sowie eines allfälligen Beiblattes im Sinne des § 3 Abs. 3 DLSG erfüllt.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40210430","since":"2020-01-01","amended_by":"BGBl. I Nr. 98/2018"} -->
+<!-- {"label":"§ 41a","id":"NOR40223701","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Sozialversicherungsprüfung**
-§ 41a. (1) Die Prüfung der Einhaltung aller für das Versicherungsverhältnis maßgebenden Tatsachen (Sozialversicherungsprüfung) obliegt dem Finanzamt der Betriebsstätte (§ 81 EStG 1988). Es hat sich für die Durchführung der Prüfung des Prüfdienstes für lohnabhängige Abgaben und Beiträge gemäß dem Bundesgesetz über die Prüfung lohnabhängiger Abgaben und Beiträge zu bedienen. Zur Sozialversicherungsprüfung gehört insbesondere
-- – die Prüfung der Einhaltung der Meldeverpflichtungen in allen Versicherungs- und Beitragsangelegenheiten und der Beitragsabrechnung,
-- – die Prüfung der Grundlagen von Geldleistungen (Krankengeld, Wochengeld, Arbeitslosengeld usw.),
-- – die Beratung in Fragen von Melde-, Versicherungs- und Beitragsangelegenheiten. (Anm. 1)
-(2) Die Österreichische Gesundheitskasse hat den Finanzämtern der Betriebsstätte (§ 81 EStG 1988) und den Gemeinden alle für das Versicherungsverhältnis und die Beitragsentrichtung bedeutsamen Daten zur Verfügung zu stellen. Diese Daten dürfen nur in der Art und dem Umfang verarbeitet werden, als dies zur Wahrnehmung der gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Die Verarbeitung nicht notwendiger personenbezogener Daten (Ballastwissen, Überschusswissen) ist unzulässig. Personenbezogene Daten, die mit an Sicherheit grenzender Wahrscheinlichkeit nicht mehr benötigt werden, sind möglichst rasch zu löschen.
-(_______________
-Anm. 1: Der Verfassungsgerichtshof hat mit am 13. Dezember 2019 mündlich verkündetem Erkenntnis, G 78-81/201956 ua., der Bundeskanzlerin zugestellt am 30. Dezember 2019, zu Recht erkannt:
-- „I. § 41a Abs. 1 des Bundesgesetzes vom 9. September 1955 über die Allgemeine Sozialversicherung (Allgemeines Sozialversicherungsgesetz – ASVG), BGBl. I Nr. 189/1955 idF BGBl. I Nr. 98/2018, wird als verfassungswidrig aufgehoben.
-- II. und III. …
-- IV. Die Aufhebungen zu den Punkten I. und III. treten mit Ablauf des 30. Juni 2020 in Kraft.
-- V. Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.
-Vgl. BGBl. I Nr. 5/2020)
+§ 41a. (1) Die Österreichische Gesundheitskasse hat die Einhaltung aller für das Versicherungsverhältnis maßgebenden Tatsachen zu prüfen (Sozialversicherungsprüfung). Hierzu gehört insbesondere
+- 1. die Prüfung der Einhaltung der Meldeverpflichtungen in allen Versicherungs- und Beitragsangelegenheiten und der Beitragsabrechnung,
+- 2. die Prüfung der Grundlagen von Geldleistungen (Krankengeld, Wochengeld, Arbeitslosengeld usw.),
+- 3. die Beratung in Fragen von Melde-, Versicherungs- und Beitragsangelegenheiten.
+Für die Sozialversicherungsprüfung gelten die für Außenprüfungen maßgeblichen Vorschriften der Bundesabgabenordnung.
+(2) Gemeinsam mit der Sozialversicherungsprüfung ist von der Österreichischen Gesundheitskasse auch die Lohnsteuerprüfung (§ 86 EStG 1988) durchzuführen. Bei der Durchführung der Lohnsteuerprüfung ist das Prüfungsorgan der Österreichischen Gesundheitskasse als Organ des Finanzamtes tätig und unterliegt dessen fachlicher Weisung. Das für die Erhebung der Lohnsteuer zuständige Finanzamt ist von der Prüfung sowie auf Anfrage vom Stand des Prüfungsverfahrens zu unterrichten; nach Abschluss der Außenprüfung ist es vom Inhalt des Prüfungsberichtes oder der aufgenommenen Niederschrift zu verständigen. Das Finanzamt ist an das Prüfungsergebnis nicht gebunden.
+(3) Gemeinsam mit der Sozialversicherungsprüfung ist von der Österreichischen Gesundheitskasse auch die Kommunalsteuerprüfung (§ 14 des Kommunalsteuergesetzes 1993, BGBl. Nr. 819/1993) durchzuführen. Bei der Durchführung der Kommunalsteuerprüfung ist das Prüfungsorgan der Österreichischen Gesundheitskasse als Organ der erhebungsberechtigten Gemeinde tätig und unterliegt deren fachlicher Weisung. Die erhebungsberechtigte Gemeinde ist von der Prüfung sowie auf Anfrage vom Stand des Prüfungsverfahrens zu unterrichten; nach Abschluss der Außenprüfung ist sie vom Inhalt des Prüfungsberichtes oder der aufgenommenen Niederschrift zu verständigen. Die Gemeinde ist an das Prüfungsergebnis nicht gebunden.
+(4) Der Prüfungsauftrag ist von der Österreichischen Gesundheitskasse zu erteilen.
+(5) Die Österreichische Gesundheitskasse hat den Finanzämtern und den Gemeinden alle für das Versicherungsverhältnis und die Beitragsentrichtung bedeutsamen Daten zur Verfügung zu stellen. Diese Daten dürfen nur in der Art und dem Umfang verarbeitet werden, als dies zur Wahrnehmung der gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40174072","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
@@ -1317,7 +1314,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40222431","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 49","id":"NOR40223702","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -1338,7 +1335,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
   - b) Zuwendungen des Dienstgebers für zielgerichtete, wirkungsorientierte, vom Leistungsangebot der gesetzlichen Krankenversicherung erfasste Gesundheitsförderung (Salutogenese) und Prävention sowie Impfungen, soweit diese Zuwendungen an alle DienstnehmerInnen oder bestimmte Gruppen seiner DienstnehmerInnen gewährt werden,
   - c) Zuwendungen des Dienstgebers für das Begräbnis des Dienstnehmers/der Dienstnehmerin oder dessen/deren (Ehe-)Partners/(Ehe-)Partnerin oder dessen/deren Kinder im Sinne des § 106 EStG 1988,
   - d) Zuschüsse des Dienstgebers für die Betreuung von Kindern bis höchstens 1 000 € pro Kind und Kalenderjahr, die der Dienstgeber allen Dienstnehmer/inne/n oder bestimmten Gruppen seiner DienstnehmerInnen gewährt, wenn die weiteren Voraussetzungen nach Abs. 9 vorliegen;
-- 12. freie oder verbilligte Mahlzeiten, die der Dienstgeber an nicht in seinen Haushalt aufgenommene DienstnehmerInnen zur Verköstigung am Arbeitsplatz freiwillig gewährt; Gutscheine für Mahlzeiten gelten bis zu einem Wert von 4,40 Euro pro Arbeitstag nicht als Entgelt, wenn sie nur am Arbeitsplatz oder in einer Gaststätte zur dortigen Konsumation eingelöst werden; können die Gutscheine auch zur Bezahlung von Lebensmitteln verwendet werden, die nicht sofort konsumiert werden müssen, so gelten sie bis zu einem Betrag von 1,10 Euro pro Arbeitstag nicht als Entgelt;
+- 12. freie oder verbilligte Mahlzeiten, die der Dienstgeber an nicht in seinen Haushalt aufgenommene DienstnehmerInnen zur Verköstigung am Arbeitsplatz freiwillig gewährt; Gutscheine für Mahlzeiten gelten bis zu einem Wert von 8 Euro pro Arbeitstag nicht als Entgelt, wenn sie nur am Arbeitsplatz oder in einer Gaststätte zur dortigen Konsumation eingelöst werden; können die Gutscheine auch zur Bezahlung von Lebensmitteln verwendet werden, die nicht sofort konsumiert werden müssen, so gelten sie bis zu einem Betrag von 2 Euro pro Arbeitstag nicht als Entgelt;
 - 13. Getränke, die der Dienstgeber zum Verbrauch im Betrieb unentgeltlich oder verbilligt abgibt;
 (Anm.: Z 14 und 15 aufgehoben durch BGBl. I Nr. 118/2015)
 - 16. die Benützung von Einrichtungen und Anlagen, die der Dienstgeber allen Dienstnehmern oder bestimmten Gruppen seiner Dienstnehmer zur Verfügung stellt (zum Beispiel Erholungs- und Kurheime, Kindergärten, Betriebsbibliotheken, Sportanlagen, betriebsärztlicher Dienst);
