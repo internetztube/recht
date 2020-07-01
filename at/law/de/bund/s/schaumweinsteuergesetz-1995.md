@@ -54,8 +54,7 @@ language_status: "official"
 <!-- {"label":"§ 3","id":"NOR40223545","since":"2020-07-01","amended_by":"BGBl. I Nr. 48/2020"} -->
 
 **Steuersatz**
-§ 3. (1) Die Schaumweinsteuer beträgt 100 Euro je Hektoliter Schaumwein.
-(2) Der Berechnung der Steuer für Schaumwein, der sich in einer Umschließung befindet, die nach Handelsbrauch mit an den Verbraucher übergeht, ist die Menge zugrunde zu legen, welche dem Rauminhalt (Nenninhalt) der unmittelbaren Umschließung des Schaumweins entspricht.
+§ 3. Die Schaumweinsteuer beträgt 0 Euro je Hektoliter Schaumwein.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40178720","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
@@ -204,10 +203,10 @@ Anm. 1: Art. 68 Z 21 der Novelle BGBl. I Nr. 10472019 lautet: „In ... § 9 Abs
 - 2. in Betriebe, denen die steuerfreie Verwendung nach § 4 Abs. 1 bewilligt wurde, oder
 - 3. soweit die Voraussetzungen für die Steuerfreiheit nach den internationalen Übereinkommen und zwischenstaatlichen Verträgen vorliegen, zu diplomatischen Missionen, konsularischen Vertretungen oder zu den in internationalen Übereinkommen und Amtssitzabkommen vorgesehenen internationalen Einrichtungen
 im Steuergebiet.
-(2) Die Beförderungen nach Abs. 1 Z 2 sind von den in § 11a Abs. 1 und 2 genannten Verpflichtungen ausgenommen.
+(2) Die Beförderungen nach Abs. 1 sind von den in § 11a Abs. 1 und 2 genannten Verpflichtungen ausgenommen.
 (3) Der Schaumwein ist unverzüglich vom Inhaber des beziehenden Steuerlagers in sein Steuerlager oder vom Inhaber des Schaumweinverwendungsbetriebes in seinen Betrieb aufzunehmen oder von den im Abs. 1 Z 3 genannten Empfängern zu übernehmen.
 (4) In den Fällen des Abs. 1 beginnt die Beförderung unter Steueraussetzung, wenn der Schaumwein das Steuerlager verlässt oder am Ort der Einfuhr zum zollrechtlich freien Verkehr nach Art. 201 des Zollkodex überlassen worden ist und endet mit der Aufnahme oder Übernahme des Schaumweins.
-(5) Der Inhaber des abgebenden Steuerlagers oder der registrierte Versender hat Sicherheit für den Versand in Höhe der Steuer zu leisten, die bei einer Entnahme des Schaumweins in den freien Verkehr entstehen würde, wenn Anzeichen für eine Gefährdung der Einbringlichkeit der Schaumweinsteuer erkennbar sind. Besteht eine ausreichende Lagersicherheit, deckt diese auch den Versand ab. Das Zollamt kann auf Antrag zulassen, dass die Sicherheit durch den Beförderer oder den Empfänger des Schaumweins geleistet wird.
+(5) Der Inhaber des abgebenden Steuerlagers oder der registrierte Versender hat Sicherheit für den Versand in Höhe der Steuer zu leisten, die bei einer Entnahme des Schaumweins in den freien Verkehr entstehen würde, wenn Anzeichen für eine Gefährdung der Einbringlichkeit der Schaumweinsteuer erkennbar sind. Besteht eine ausreichende Lagersicherheit, deckt diese auch den Versand ab. Das Zollamt Österreich kann auf Antrag zulassen, dass die Sicherheit durch den Beförderer oder den Empfänger des Schaumweins geleistet wird.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40217734","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -509,16 +508,13 @@ Steuerschuldner ist der Bezieher und jede Person, in deren Gewahrsame sich der S
 **Steuergegenstand**
 § 40. (1) Zwischenerzeugnisse, die im Steuergebiet hergestellt oder in das Steuergebiet eingebracht werden, unterliegen einer Verbrauchsteuer (Zwischenerzeugnissteuer).
 (2) Zwischenerzeugnisse im Sinne dieses Bundesgesetzes sind die Erzeugnisse der Positionen 2204, 2205 und 2206 der Kombinierten Nomenklatur mit einem vorhandenen Alkoholgehalt von mehr als 1,2% vol bis 22% vol, die nicht von § 2 Abs. 1 oder § 43 erfaßt oder als Bier besteuert werden.
-(3) Auf Zwischenerzeugnisse sind vorbehaltlich des § 42 die Bestimmungen des § 1 Abs. 2, § 2 Abs. 2 und 3, § 2a sowie die §§ 4 bis 39 sinngemäß anzuwenden.
+(3) Auf Zwischenerzeugnisse sind vorbehaltlich des § 42 die Bestimmungen des § 1 Abs. 2, § 2 Abs. 2 und 3, § 2a sowie die §§ 4 bis 39, ausgenommen § 12 Abs. 2, sinngemäß anzuwenden.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40223548","since":"2020-07-01","amended_by":"BGBl. I Nr. 48/2020"} -->
 
-**Steuersätze**
-§ 41. (1) Die Zwischenerzeugnissteuer beträgt 80 Euro je Hektoliter.
-(2) Abweichend von Abs. 1 beträgt die Steuer 100 Euro je Hektoliter für Zwischenerzeugnisse
-- 1. in Flaschen mit Schaumweinstopfen, der durch eine besondere Haltevorrichtung befestigt ist, oder
-- 2. die bei + 20 C einen auf gelöstes Kohlendioxid zurückzuführenden Überdruck von 3 bar oder mehr aufweisen.
+**Steuersatz**
+§ 41. Die Zwischenerzeugnissteuer beträgt 80 Euro je Hektoliter.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40217748","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
