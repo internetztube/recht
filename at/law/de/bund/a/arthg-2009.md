@@ -113,10 +113,10 @@ Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 1 000 Euro geahnde
 (8) Die Anwendung des § 25 FinStrG ist ausgeschlossen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40116232","since":"2010-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40217621","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Vereinfachte Strafverfügung**
-§ 9. (1) Mit vereinfachter Strafverfügung können die Zollämter nach Maßgabe des § 146 FinStrG über
+§ 9. (1) Mit vereinfachter Strafverfügung kann das Zollamt Österreich nach Maßgabe des § 146 FinStrG über
 - 1. Finanzordnungswidrigkeiten gemäß § 8 Abs. 4 und
 - 2. Finanzvergehen nach § 8 Abs. 1 und 3, wenn
   - a) Exemplare einer dem Geltungsbereich des Art. 3 Abs. 1 (Anhang A) und 2 (Anhang B) der Verordnung (EG) Nr. 338/97 unterliegenden Art betroffen sind und der gemeine Wert 3 000 Euro nicht übersteigt oder
@@ -148,7 +148,7 @@ unbeschadet des Art. 16 Abs. 4 der Verordnung (EG) Nr. 338/97 gemäß § 29 Abs.
 § 12. Der Bundesminister für Finanzen hat mit Verordnung die Zollstellen gemäß Art. 12 Abs. 1 der Verordnung (EG) Nr. 338/97 zu benennen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40116236","since":"2010-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40217622","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Behörden, Zuständigkeiten**
 § 13. (1) Vollzugsbehörde im Sinne des Art. IX des Übereinkommens und des Art. 13 Abs. 1 lit. a der Verordnung (EG) Nr. 338/97 ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
@@ -158,8 +158,8 @@ unbeschadet des Art. 16 Abs. 4 der Verordnung (EG) Nr. 338/97 gemäß § 29 Abs.
 (5) In den Fällen des Abs. 4
 - 1. findet die Zollaufsicht nach Maßgabe des Abschnittes C des Zollrechts-Durchführungsgesetzes (ZollR-DG), BGBl. Nr. 659/1994, Anwendung, soweit in diesem Bundesgesetz oder in den § 1 Z 1 und 2 genannten Vorschriften nicht besondere Regelungen getroffen werden,
 - 2. unterliegen die Exemplare der zollamtlichen Überwachung gemäß § 17 ZollR-DG und
-- 3. haben die Zollämter und die Zollorgane das Zollrecht (§ 2 Abs. 1 ZollR-DG) anzuwenden.
-(6) Zur Durchführung des Finanzstrafverfahrens für die in § 8 genannten Finanzvergehen und Finanzordnungswidrigkeiten sind die in § 58 Abs. 1 lit. a FinStrG genannten Zollämter zuständig, wenn diese Finanzvergehen in ihrem Bereich begangen oder entdeckt worden sind.
+- 3. haben das Zollamt Österreich und die Zollorgane das Zollrecht (§ 2 Abs. 1 ZollR-DG) anzuwenden.
+(6) Zur Durchführung des Finanzstrafverfahrens für die in § 8 genannten Finanzvergehen und Finanzordnungswidrigkeiten ist das Zollamt Österreich als Finanzstrafbehörde zuständig.
 (7) Im Interesse einer zweckmäßigen, raschen, einfachen und kostensparenden Verwaltung sind den nach diesem Gesetz zuständigen Behörden, soweit dies zur Vollziehung im Rahmen dieses Gesetzes notwendig ist, von den Bezirksverwaltungsbehörden die gemäß § 25 Tierschutzgesetz, BGBl. I Nr. 118/2004 vorliegenden Meldungen über die Haltung von Wildtieren, die besondere Ansprüche an die Haltung stellen, zur Verfügung zu stellen.
 
 ## § 14
