@@ -226,10 +226,10 @@ bei eingetragenen Personengesellschaften außerdem:
 (5) Sonstige gesetzliche Zustellungsanordnungen bleiben unberührt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40220731","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 22","id":"NOR40217598","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Benachrichtigungen**
-§ 22. (1) Von allen Eintragungen ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zu benachrichtigen. Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit im Einvernehmen mit dem Bundesminister für Finanzen anzuordnen, daß diese Benachrichtigungen auf elektronischem Wege erfolgen; er kann hiebei zur Vereinfachung von Verwaltungsabläufen bestimmen, auf welche Daten die Benachrichtigungspflicht beschränkt wird und an welche Organisationseinheiten diese Daten zu übermitteln sind.
+§ 22. (1) Von allen Eintragungen ist das Finanzamt Österreich zu benachrichtigen. Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit im Einvernehmen mit dem Bundesminister für Finanzen anzuordnen, daß diese Benachrichtigungen auf elektronischem Wege erfolgen; er kann hiebei zur Vereinfachung von Verwaltungsabläufen bestimmen, auf welche Daten die Benachrichtigungspflicht beschränkt wird und an welche Organisationseinheiten diese Daten zu übermitteln sind.
 (2) Die Sozialversicherungsanstalt der Selbständigen ist zu benachrichtigen:
 - 1. Bei einer eingetragenen Personengesellschaft, in der zumindest eine natürliche Person unbeschränkt haftender Gesellschafter ist bzw. wird,
   - a) von der Eintragung oder Löschung einer solchen natürlichen Person als unbeschränkt haftender Gesellschafter, unter Anführung des Tages, an dem die Anmeldung bei Gericht eingelangt ist;
@@ -382,12 +382,12 @@ bei eingetragenen Personengesellschaften außerdem:
 (2) Die Auflösung ist von Amts wegen in das Firmenbuch einzutragen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40192670","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
+<!-- {"label":"§ 40","id":"NOR40217599","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Vermögenslosigkeit**
-§ 40. (1) Eine Kapitalgesellschaft, die kein Vermögen besitzt, kann auf Antrag der nach dem Sitz der Gesellschaft zuständigen gesetzlichen Interessenvertretung oder der Steuerbehörde oder von Amts wegen gelöscht werden; mit der Löschung gilt die Gesellschaft als aufgelöst. Eine Abwicklung findet nicht statt. Sofern das Vorhandensein von Vermögen nicht offenkundig ist, gilt eine Kapitalgesellschaft bis zum Beweis des Gegenteils auch dann als vermögenslos, wenn sie die Jahresabschlüsse und gegebenenfalls die Lageberichte (§§ 277 ff UGB) von zwei aufeinanderfolgenden Geschäftsjahren nicht vollzählig zum Firmenbuch eingereicht hat und seit dem Zeitpunkt, zu dem der Jahresabschluss für das zweite Geschäftsjahr einzureichen gewesen wäre, mindestens sechs Monate vergangen sind.
-(2) Vor der Löschung sind die nach dem Sitz der Gesellschaft zuständige gesetzliche Interessenvertretung und die Steuerbehörde zu hören, sofern diese nicht ohnehin selbst Antragsteller waren. Äußern sich diese Stellen binnen vier Wochen nicht, so gilt ihre Zustimmung als gegeben.
-(3) Gerichte und Steuerbehörden haben einander die erbetenen für die Vollziehung dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen.
+§ 40. (1) Eine Kapitalgesellschaft, die kein Vermögen besitzt, kann auf Antrag der nach dem Sitz der Gesellschaft zuständigen gesetzlichen Interessenvertretung oder eines Finanzamtes oder von Amts wegen gelöscht werden; mit der Löschung gilt die Gesellschaft als aufgelöst. Eine Abwicklung findet nicht statt. Sofern das Vorhandensein von Vermögen nicht offenkundig ist, gilt eine Kapitalgesellschaft bis zum Beweis des Gegenteils auch dann als vermögenslos, wenn sie die Jahresabschlüsse und gegebenenfalls die Lageberichte (§§ 277 ff UGB) von zwei aufeinanderfolgenden Geschäftsjahren nicht vollzählig zum Firmenbuch eingereicht hat und seit dem Zeitpunkt, zu dem der Jahresabschluss für das zweite Geschäftsjahr einzureichen gewesen wäre, mindestens sechs Monate vergangen sind.
+(2) Vor der Löschung sind die nach dem Sitz der Gesellschaft zuständige gesetzliche Interessenvertretung und das Finanzamt zu hören, sofern diese nicht ohnehin selbst Antragsteller waren. Äußern sich diese Stellen binnen vier Wochen nicht, so gilt ihre Zustimmung als gegeben.
+(3) Gerichte und Finanzämter haben einander die erbetenen für die Vollziehung dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen.
 (4) Stellt sich nach der Löschung das Vorhandensein von Vermögen heraus, das der Verteilung unterliegt, so findet die Abwicklung statt. Die Abwickler sind auf Antrag eines Beteiligten vom Gericht zu ernennen.
 
 ## § 41
