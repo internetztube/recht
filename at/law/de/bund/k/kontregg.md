@@ -25,7 +25,7 @@ language_status: "official"
 - 3. Zweigstellen von Wertpapierfirmen gemäß § 17 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, die berechtigt sind, im Inland Nebendienstleistungen gemäß Nr. 1 des Abschnitts B des Anhangs I der Richtlinie 2004/39/EG, über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG und der Richtlinie 2000/12/EG und zur Aufhebung der Richtlinie 93/22/EWG, ABl. Nr. L 145 vom 30.04.2004 S. 1, zuletzt geändert durch die Richtlinie 2010/78/EU, ABl. Nr. L 331 vom 15.12.2010 S. 120, in der Fassung der Berichtigung ABl. Nr. L 54 vom 22.02.2014 S. 23, zu erbringen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40205303","since":"2018-05-25","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40224196","since":"2020-07-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **Inhalt des Kontenregisters**
 § 2. (1) In das Kontenregister sind folgende Daten betreffend die in § 1 Abs. 1 angeführten Konten und Depots aufzunehmen:
@@ -39,7 +39,7 @@ language_status: "official"
 (3) Für Zwecke der Abgabenerhebung und im Zusammenhang mit dem Abgleich der Grunddatenverwaltung der Finanzverwaltung mit den im Kontenregister gespeicherten Daten sind die Abgabenbehörden berechtigt, auf automationsgestütztem Weg in das automationsgestützt geführte Ergänzungsregister für sonstige Betroffene (§ 6 Abs. 4 E-GovG) Einsicht zu nehmen.
 (4) Sofern bei natürlichen Personen das bPK SA übermittelt wurde, dürfen im Kontenregister auch folgende personenbezogene Daten gespeichert werden, und zwar Vorname, Zuname, Geburtsdatum, Geschlecht, Adresse und Ansässigkeitsstaat.
 (5) Sofern bei Rechtsträgern die Stammzahl des Unternehmens oder ein Ordnungsbegriff, mit dem diese Stammzahl ermittelt werden kann, übermittelt wurde, dürfen im Kontenregister auch folgende Daten gespeichert werden, und zwar Name, Adresse, Ansässigkeitsstaat sowie Ordnungsbegriffe für die Entität: Kennziffer des Unternehmensregisters (KUR), Firmenbuchnummer, Vereinsregisterzahl, Ordnungsnummer im Ergänzungsregister für sonstige Betroffene, Global Location Number (GLN).
-(6) Anlässlich der Abfrage einer natürlichen Person oder eines Rechtsträgers im Kontenregister durch eine Abgabenbehörde darf auch die Abgabenkontonummer dieser Person oder dieses Rechtsträgers verarbeitet werden.
+(6) Anlässlich der Abfrage einer natürlichen Person oder eines Rechtsträgers im Kontenregister durch eine Abgabenbehörde darf auch die Steuernummer dieser Person oder dieses Rechtsträgers verarbeitet werden.
 (7) Zu den konto- oder depotführenden Kreditinstituten dürfen auch der Bank Identifyer Code (BIC) sowie die International Bank Account Number (IBAN) gespeichert werden.
 (8) Bei vertretungsbefugten Personen darf auch die Art der Vertretungsbefugnis gespeichert werden. Dabei handelt es sich um folgende Kategorien: vertretungsbefugt, zeichnungsberechtigt, Masseverwalter, Erwachsenenvertreter, Vorsorgebevollmächtigter, Eltern für minderjährige Kinder.
 (9) Zu den Konten und Depots dürfen die Ordnungsbegriffe des Kreditinstituts gespeichert werden (Ordnungsnummer und die Art der Ordnungsnummer).
