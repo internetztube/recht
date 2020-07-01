@@ -18,9 +18,9 @@ language_status: "official"
 § 1. Die Übermittlung der im § 229a Abs. 1 bis 3 GSVG genannten Daten hat unbeschadet der Bestimmungen des § 5 in magnetisch gespeicherter Form zu erfolgen. Die Durchführung obliegt den Abgabenbehörden des Bundes. Diese haben sich der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung zu bedienen, die in Angelegenheiten des § 2 Abs. 3 Z 1 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996, in ihrer Eigenschaft als Auftragsverarbeiter im Sinne des Art. 4 Z 8 der Datenschutz-Grundverordnung, ABl. Nr. L 119 vom 04.05.2016, S. 1, tätig ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12115249","since":"1998-03-28"} -->
+<!-- {"label":"§ 2","id":"NOR40220971","since":"2020-07-01","amended_by":"BGBl. II Nr. 38/2020"} -->
 
-§ 2. Die Sozialversicherungsanstalt der gewerblichen Wirtschaft hat die Datenübermittlung gemäß § 229a Abs. 1 GSVG für den einzelnen Versicherten anzufordern. Die Anforderung hat die Finanzamts- und die Steuernummer, die Beitragsnummer, die ersten fünf Buchstaben des Familiennamens und den Zeitraum, für den Daten angefordert werden, zu enthalten. Die Anforderungen sind der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung in magnetisch gespeicherter Form zur Verfügung zu stellen.
+§ 2. Die Sozialversicherungsanstalt der Selbständigen hat die Datenübermittlung gemäß § 229a Abs. 1 GSVG für den einzelnen Versicherten anzufordern. Die Anforderung hat die Steuernummer, die Beitragsnummer, die ersten fünf Buchstaben des Familiennamens und den Zeitraum, für den Daten angefordert werden, zu enthalten. Die Anforderungen sind der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung in magnetisch gespeicherter Form zur Verfügung zu stellen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40220972","since":"2020-02-27","amended_by":"BGBl. II Nr. 38/2020"} -->
@@ -34,9 +34,9 @@ language_status: "official"
 § 4. Die Bundesrechenzentrum Gesellschaft mit beschränkter Haftung hat die benötigten Daten, sofern die zugrunde liegenden Einkommensteuerbescheide in Rechtskraft erwachsen sind, zu übermitteln oder einen Hinweis darauf zu geben, warum keine Daten übermittelt werden können. Die Daten oder die Hinweise sind der Sozialversicherungsanstalt der Selbständigen in magnetisch gespeicherter Form zur Verfügung zu stellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12115255","since":"1998-03-28"} -->
+<!-- {"label":"§ 5","id":"NOR40220974","since":"2020-07-01","amended_by":"BGBl. II Nr. 38/2020"} -->
 
-§ 5. In den Fällen, in denen eine Übermittlung der in § 229a Abs. 1 GSVG genannten Daten in magnetisch gespeicherter Form nicht möglich ist und Erhebungen beim Versicherten ergebnislos verlaufen sind, können die Daten durch die Sozialversicherungsanstalt der gewerblichen Wirtschaft bei der örtlich zuständigen Abgabenbehörde des Bundes angefordert werden.
+§ 5. In den Fällen, in denen eine Übermittlung der in § 229a Abs. 1 GSVG genannten Daten in magnetisch gespeicherter Form nicht möglich ist und Erhebungen beim Versicherten ergebnislos verlaufen sind, können die Daten durch die Sozialversicherungsanstalt der Selbständigen bei der zuständigen Abgabenbehörde des Bundes angefordert werden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12115257","since":"1998-03-28"} -->
