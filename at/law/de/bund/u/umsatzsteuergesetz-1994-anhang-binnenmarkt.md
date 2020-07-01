@@ -147,7 +147,7 @@ Art. 4. (1) Bei dem innergemeinschaftlichen Erwerb sind Verbrauchsteuern, die vo
 (3) § 4 Abs. 9 gilt auch für den innergemeinschaftlichen Erwerb.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40173899","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"Art. 6","id":"NOR40219097","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Steuerbefreiungen**
 Art. 6. (1) Steuerfrei sind die innergemeinschaftlichen Lieferungen (Art. 7). Dies gilt nicht, wenn der Unternehmer wusste oder wissen musste, dass die betreffende Lieferung im Zusammenhang mit Umsatzsteuerhinterziehungen oder sonstigen, die Umsatzsteuer betreffenden Finanzvergehen steht.
@@ -157,7 +157,7 @@ Art. 6. (1) Steuerfrei sind die innergemeinschaftlichen Lieferungen (Art. 7). Di
 - 3. der Gegenstände, deren Einfuhr (§ 1 Abs. 1 Z 3) nach den für die Einfuhrumsatzsteuer geltenden Vorschriften steuerfrei wäre,
 - 4. der Gegenstände, die zur Ausführung von steuerfreien Umsätzen verwendet werden, für die der Ausschluß vom Vorsteuerabzug nach § 12 Abs. 3 nicht eintritt.
 (3) Steuerfrei ist die Einfuhr der Gegenstände, die vom Anmelder im Anschluß an die Einfuhr unmittelbar zur Ausführung von innergemeinschaftlichen Lieferungen (Art. 7) verwendet werden; der Anmelder hat das Vorliegen der Voraussetzungen des Art. 7 buchmäßig nachzuweisen. Die Befreiung ist nur anzuwenden, wenn derjenige, für dessen Unternehmen der Gegenstand eingeführt worden ist, die anschließende innergemeinschaftliche Lieferung tätigt.
-Weiters ist Voraussetzung für die Anwendung der Steuerbefreiung, dass der Schuldner der Einfuhrumsatzsteuer zum Zeitpunkt der Einfuhr den Zollbehörden die unter lit. a und b genannten Angaben zukommen lässt und den unter lit. c genannten Nachweis erbringt:
+Weiters ist Voraussetzung für die Anwendung der Steuerbefreiung, dass der Schuldner der Einfuhrumsatzsteuer zum Zeitpunkt der Einfuhr dem Zollamt Österreich die unter lit. a und b genannten Angaben zukommen lässt und den unter lit. c genannten Nachweis erbringt:
   - a) seine im Inland erteilte Umsatzsteuer-Identifikationsnummer oder die Umsatzsteuer-Identifikationsnummer seines Steuervertreters;
   - b) die in einem anderen Mitgliedstaat erteilte Umsatzsteuer-Identifikationsnummer des Abnehmers im Falle der innergemeinschaftlichen Lieferung nach Art. 7 Abs. 1 oder seine eigene Umsatzsteuer-Identifikationsnummer im Falle des der Lieferung gleichgestellten Verbringens nach Art. 7 Abs. 2;
   - c) den Nachweis, aus dem hervorgeht, dass die eingeführten Gegenstände dazu bestimmt sind, vom Inland in einen anderen Mitgliedstaat befördert oder versendet zu werden.
