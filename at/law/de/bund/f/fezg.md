@@ -50,13 +50,13 @@ sofern das Haushalts-Nettoeinkommen gemäß § 2 Abs. 2 und § 2 Abs. 3 dieser P
 (3) Sofern die Voraussetzungen des Abs. 1 gegeben sind, haben über Antrag Heime für gehörlose und schwer hörbehinderte Personen Anspruch auf Zuschussleistungen zum Fernsprechentgelt, sofern die Zugänglichkeit und die technische Ausgestaltung des Zugangs zum öffentlichen Kommunikationsnetz zur Nutzung durch die im Heim aufhältigen gehörlosen und/oder schwer hörbehinderten Personen gegeben ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40125548","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40217561","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Verfahren**
 § 4. (1) Anträge auf Zuschussleistung zum Fernsprechentgelt sind unter Verwendung des hiefür aufgelegten Formulars bei der GIS Gebühren Info Service GmbH einzubringen. Darin hat der Antragsteller insbesondere den gemäß § 11 vertraglich verpflichteten Betreiber anzugeben, bei welchem er beabsichtigt, eine allenfalls zuerkannte Zuschussleistung einzulösen.
 (2) Das Vorliegen eines Zuschussgrundes im Sinne des § 3 Abs. 2 und 3 ist vom Antragsteller nachzuweisen. Dies hat für die Fälle des § 3 Abs. 2 durch den Nachweis des Bezuges einer der dort genannten Leistungen, in Fällen der Gehörlosigkeit oder schweren Hörbehinderung durch eine ärztliche Bescheinigung oder durch einen vergleichbaren Nachweis über den Verlust des Gehörvermögens zu erfolgen.
 (3) Der Antragsteller hat anlässlich des Antrages eine Bestätigung der örtlich zuständigen Meldebehörde über die in seinem Haushalt lebenden Personen einzuholen und dem Antrag beizulegen.
-(4) Die Einkommensverhältnisse des Antragstellers und aller mit ihm im gemeinsamen Haushalt lebenden Personen sind durch ein Zeugnis des örtlich zuständigen Finanzamtes nachzuweisen. Der Nachweis hat die Summe sämtlicher Einkünfte im Sinne des § 2 Abs. 2 und Abs. 3 zu umfassen.
+(4) Die Einkommensverhältnisse des Antragstellers und aller mit ihm im gemeinsamen Haushalt lebenden Personen sind durch ein Zeugnis des Finanzamtes nachzuweisen. Der Nachweis hat die Summe sämtlicher Einkünfte im Sinne des § 2 Abs. 2 und Abs. 3 zu umfassen.
 (5) Die GIS Gebühren Info Service GmbH ist berechtigt, den Antragsteller zur Vorlage sämtlicher für die Berechnung des HaushaltsNettoeinkommens erforderlichen Urkunden aufzufordern.
 (6) Die GIS Gebühren Info Service GmbH darf die ermittelten Daten ausschließlich zum Zweck der Vollziehung dieses Bundesgesetzes verwenden; sie hat dafür Sorge zu tragen, dass die Daten nur im zulässigen Umfang verwendet werden und hat Vorkehrungen gegen Missbrauch zu treffen.
 
