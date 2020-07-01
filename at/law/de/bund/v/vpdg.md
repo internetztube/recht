@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Mit diesem Bundesgesetz werden die Richtlinie (EU) 2016/881 zur Änderung der Richtlinie 2011/16/EU bezüglich der Verpflichtung zum automatischen Austausch von Informationen im Bereich der Besteuerung, ABl. Nr. L 146 vom 03.06.2016 S. 8, und das multilaterale Regierungsübereinkommen über den Austausch länderbezogener Berichte in österreichisches Recht umgesetzt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40186003","since":"2016-08-02"} -->
+<!-- {"label":"§ 2","id":"NOR40218010","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes bedeutet
@@ -36,7 +36,7 @@ language_status: "official"
 - 6. „Länderbezogener Bericht“ (Country-by-Country Report) ein Bericht, der Informationen zur weltweiten Verteilung der Erträge, der Steuern und der Geschäftstätigkeit einer multinationalen Unternehmensgruppe aufgeteilt auf die einzelnen Staaten oder Gebiete enthält.
 - 7. „Master File“ ein Bericht über die weltweite Geschäftstätigkeit und Verrechnungspreispolitik der multinationalen Unternehmensgruppe.
 - 8. „Local File“ ein Bericht über die spezifischen gruppeninternen Geschäftsvorfälle einer einzelnen Geschäftseinheit.
-- 9. „Zuständiges Finanzamt“ bei Körperschaften jenes Finanzamt, welches für die Erhebung der Körperschaftsteuer zuständig ist bzw. bei Personengesellschaften jenes Finanzamt, welches für die Feststellung von Einkünften gemäß § 21 des Abgabenverwaltungsorganisationsgesetzes 2010 – AVOG 2010, BGBl. I Nr. 9/2010, zuständig ist. Bei einer Betriebsstätte ergibt sich die Zuständigkeit des Finanzamtes aus § 23 AVOG 2010.
+- 9. „Zuständiges Finanzamt“ bei Körperschaften jenes Finanzamt, welches für die Erhebung der Körperschaftsteuer zuständig ist bzw. bei Personengesellschaften jenes Finanzamt, welches für die Feststellung von Einkünften zuständig ist.
 - 10. „Qualifizierte Vereinbarung“ eine Vereinbarung mit den bevollmächtigten Vertretern eines Staates oder Gebietes, der bzw. das Vertragspartei eines internationalen Übereinkommens über die gegenseitige Amtshilfe in Steuersachen ist und welche die beteiligten Staaten oder Gebiete zum automatischen Austausch der länderbezogenen Berichte verpflichtet.
 - 11. „Vertretende Muttergesellschaft“ eine Geschäftseinheit einer multinationalen Unternehmensgruppe, die von dieser als alleinige Vertreterin der obersten Muttergesellschaft benannt wurde, um den länderbezogenen Bericht im Ansässigkeitsstaat dieser Geschäftseinheit im Namen der multinationalen Unternehmensgruppe vorzulegen, sofern zumindest eine der in § 5 Abs. 1 genannten Voraussetzungen erfüllt ist und diese Geschäftseinheit alle Informationen erhalten oder einholen kann, die für die Vorlage des länderbezogenen Berichts im Sinne des § 4 erforderlich sind.
 
