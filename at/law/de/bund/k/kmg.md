@@ -129,7 +129,7 @@ handelt.
 (3) Bei Transitflügen mit Zwischenlandung ist Kriegsmaterial, auch wenn keine Entladung erfolgt, dem Zollamt zu stellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40154681","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40217686","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Gerichtliche Strafbestimmungen**
 § 7. (1) Wer
@@ -140,7 +140,7 @@ handelt.
 ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, vom ordentlichen Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Wer die Tat gewerbsmäßig oder durch Täuschung über Tatsachen unter Benützung einer falschen oder verfälschten Urkunde, falscher oder verfälschter Daten oder eines anderen solchen Beweismittels begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer Kriegsmaterial entgegen unmittelbar anwendbarem Recht der Europäischen Union ein-, aus- oder durchführt oder vermittelt.
 (2a) Wer fahrlässig eine der in Abs. 1 Z 1, 3 oder 4 oder Abs. 2 bezeichneten Handlungen begeht, ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, vom ordentlichen Gericht mit Freiheitsstrafe bis zu zwei Jahren oder Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(3) Wird Kriegsmaterial entsprechend den zollrechtlichen Vorschriften zum Grenzzollamt verbracht und diesem ordnungsgemäß gestellt und erklärt, so tritt die Strafbarkeit nach Abs. 1 oder 2 erst ein, wenn das Kriegsmaterial trotz Fehlens der erforderlichen Bewilligung in einer für die Ein-, Aus- oder Durchfuhr vorgesehenen Art des Zollverfahrens abgefertigt worden ist.
+(3) Wird Kriegsmaterial entsprechend den zollrechtlichen Vorschriften zur Grenzzollstelle verbracht und diesem ordnungsgemäß gestellt und erklärt, so tritt die Strafbarkeit nach Abs. 1 oder 2 erst ein, wenn das Kriegsmaterial trotz Fehlens der erforderlichen Bewilligung in einer für die Ein-, Aus- oder Durchfuhr vorgesehenen Art des Zollverfahrens abgefertigt worden ist.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40138774","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
