@@ -302,15 +302,15 @@ des Betriebes zulässig ist;
 (2) Über diese Anträge sowie über den Widerruf der Bewilligung und über die Untersagung der Überlassung von Arbeitskräften entscheidet die zuständige Gewerbebehörde nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer sowie im Falle der Untersagung der Überlassung von Arbeitskräften überdies des zuständigen Arbeitsinspektorates oder der sonst zur Wahrnehmung des Arbeitnehmerschutzes zuständigen Behörde.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40142958","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 20","id":"NOR40217617","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Überwachung und Auskunftspflicht**
-§ 20. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz, die Zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung, die Abgabenbehörden und die Gewerbebehörden sowie hinsichtlich der dem Arbeitnehmerschutz dienenden Bestimmungen die Arbeitsinspektorate und die sonst zur Wahrnehmung des Arbeitnehmerschutzes berufenen Behörden und hinsichtlich der sozialversicherungsrechtlichen Bestimmungen die Träger der Sozialversicherung sind zuständig, die Einhaltung der Vorschriften dieses Bundesgesetzes zu überwachen.
+§ 20. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz, die Zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung, das Amt für Betrugsbekämpfung und die Gewerbebehörden sowie hinsichtlich der dem Arbeitnehmerschutz dienenden Bestimmungen die Arbeitsinspektorate und die sonst zur Wahrnehmung des Arbeitnehmerschutzes berufenen Behörden und hinsichtlich der sozialversicherungsrechtlichen Bestimmungen die Träger der Sozialversicherung sind zuständig, die Einhaltung der Vorschriften dieses Bundesgesetzes zu überwachen.
 (2) Die Überlasser und die Beschäftiger von Arbeitskräften haben den im Abs. 1 genannten zuständigen Behörden und Sozialversicherungsträgern auf deren Verlangen
 - 1. alle für eine Überprüfung erforderlichen Auskünfte zu erteilen,
 - 2. die hiefür benötigten Unterlagen zur Einsicht vorzulegen und
 - 3. die Anfertigung vollständiger oder auszugsweiser Abschriften oder Ablichtungen der Unterlagen zu gestatten.
-(3) Die Überlasser und die Beschäftiger haben den im Abs. 1 genannten zuständigen Behörden und Sozialversicherungsträgern Zutritt zum Betrieb und Einsicht in alle die Arbeitskräfteüberlassung betreffenden Unterlagen zu gewähren.
+(3) Die Überlasser und die Beschäftiger haben den Organen der im Abs. 1 genannten zuständigen Behörden und Sozialversicherungsträgern Zutritt zum Betrieb und Einsicht in alle die Arbeitskräfteüberlassung betreffenden Unterlagen zu gewähren.
 (4) Die Verpflichtungen gemäß Abs. 2 und 3 bestehen auch gegenüber vom Bundesminister für Arbeit, Soziales und Konsumentenschutz gemäß § 13 Abs. 6 beauftragten Unternehmen und Einrichtungen.
 
 ## § 21
@@ -325,7 +325,7 @@ des Betriebes zulässig ist;
 übermitteln.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40181290","since":"2017-01-01","amended_by":"BGBl. I Nr. 44/2016"} -->
+<!-- {"label":"§ 22","id":"NOR40217618","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Strafbestimmungen**
 § 22. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
@@ -348,7 +348,7 @@ des Betriebes zulässig ist;
 (2) Bei der Bemessung der Höhe der Geldstrafe nach Abs. 1 ist insbesondere auf den durch die Überlassung erzielten Ertrag oder sonstigen wirtschaftlichen Vorteil Bedacht zu nehmen.
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 (4) Bei grenzüberschreitender Arbeitskräfteüberlassung gilt die Verwaltungsübertretung als in jenem Sprengel der Bezirksverwaltungsbehörde begangen, in dem der Arbeits(Einsatz)ort der nach Österreich überlassenen Arbeitnehmer/innen liegt, bei wechselnden Arbeits(Einsatz)orten am Ort der Kontrolle.
-(5) Die Abgabenbehörden und deren Prüforgane (Finanzpolizei) haben Parteistellung in Verwaltungsstrafverfahren nach Abs. 1 und können gegen den Bescheid einer Verwaltungsbehörde Beschwerde beim Verwaltungsgericht und gegen das Erkenntnis oder den Beschluss eines Verwaltungsgerichts Revision beim Verwaltungsgerichtshof erheben.
+(5) Das Amt für Betrugsbekämpfung und dessen Organe haben Parteistellung in Verwaltungsstrafverfahren nach Abs. 1 und können gegen den Bescheid einer Verwaltungsbehörde Beschwerde beim Verwaltungsgericht und gegen das Erkenntnis oder den Beschluss eines Verwaltungsgerichts Revision beim Verwaltungsgerichtshof erheben.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR40166386","since":"2014-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
@@ -374,7 +374,7 @@ des Betriebes zulässig ist;
 (9) Vorstand und Kontrollausschuss fassen ihre Beschlüsse mit einfacher Mehrheit der Stimmen. Bei Stimmengleichheit entscheidet der Vorsitzende. Für die Beschlussfassung der Geschäftsordnung ist eine Zweidrittel-Mehrheit erforderlich. In der Geschäftsordnung können weitere Angelegenheiten festgelegt werden, in denen eine Zweidrittel-Mehrheit erforderlich ist.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"NOR40210601","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 22c","id":"NOR40217619","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Aufgaben**
 § 22c. (1) Aufgabe des Fonds ist es, (ehemalige) Arbeitnehmer von Überlassungsbetrieben bei der Verstetigung ihrer Arbeitsverhältnisse, (Zusatz-)Qualifizierung und Verbesserung ihrer Chancen am Arbeitsmarkt sowie auch während Zeiten der Arbeitslosigkeit im Sinne des § 12 des Arbeitslosenversicherungsgesetzes 1977 (AlVG) zu unterstützen.
@@ -392,7 +392,7 @@ des Betriebes zulässig ist;
 - 4. Dauer der Vormerkung als arbeitslos;
 - 5. Höhe der von den jeweiligen Überlassern gemäß § 22d geleisteten Beiträge zum Fonds und allenfalls bestehende Beitragsrückstände.
 (7) Dem Dachverband sind die aus der Datenbereitstellung entstehenden Aufwendungen aus Mitteln des Fonds zu erstatten. Der Fonds oder ein von diesem beauftragter Dienstleister darf die vom Hauptverband bereitgestellten Daten nur insoweit verwenden, als diese für die Prüfung, ob die Voraussetzungen für die Gewährung eines Zuschusses vorliegen, erforderlich sind.
-(8) Die Zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach dem Ausländerbeschäftigungsgesetz und dem Arbeitsvertragsrechts-Anpassungsgesetz des Bundesministeriums für Finanzen hat dem Fonds oder einem von diesem beauftragten Dienstleister für die Einhebung von Beiträgen nach § 22d Abs. 2 und 4 und für die Erbringung von Leistungen für vom Ausland überlassene Arbeitnehmer die Daten gemäß § 17 Abs. 3 zur Verfügung zu stellen.
+(8) Die Zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach dem Ausländerbeschäftigungsgesetz und dem Lohn- und Sozialdumping-Bekämpfungsgesetz des Amtes für Betrugsbekämpfung (Zentrale Koordinationsstelle) hat dem Fonds oder einem von diesem beauftragten Dienstleister für die Einhebung von Beiträgen nach § 22d Abs. 2 und 4 und für die Erbringung von Leistungen für vom Ausland überlassene Arbeitnehmer die Daten gemäß § 17 Abs. 3 zur Verfügung zu stellen.
 
 ## § 22d
 <!-- {"label":"§ 22d","id":"NOR40213382","since":"2019-04-01","amended_by":"BGBl. I Nr. 21/2019"} -->
