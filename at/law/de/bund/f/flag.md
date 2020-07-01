@@ -217,22 +217,22 @@ gemäß BGBl. II Nr. 314/2024 für 2025: 24,4 €)
 (5) Minderjährige, die das 16. Lebensjahr vollendet haben, bedürfen zur Geltendmachung des Anspruches auf die Familienbeihilfe und zur Empfangnahme der Familienbeihilfe nicht der Einwilligung des gesetzlichen Vertreters.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40169868","since":"2015-05-01","amended_by":"BGBl. I Nr. 50/2015"} -->
+<!-- {"label":"§ 10a","id":"NOR40217806","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 10a. (1) Anlässlich der Geburt eines Kindes kann das Finanzamt die Familienbeihilfe automationsunterstützt ohne Antrag gewähren, wenn die Anspruchsvoraussetzungen für die Gewährung der Familienbeihilfe sowie die maßgeblichen Personenstandsdaten gemäß § 48 Abs. 2 des Personenstandsgesetzes 2013 (PStG 2013), BGBl. I Nr. 16/2013, vorliegen.
+§ 10a. (1) Anlässlich der Geburt eines Kindes kann das Finanzamt Österreich die Familienbeihilfe automationsunterstützt ohne Antrag gewähren, wenn die Anspruchsvoraussetzungen für die Gewährung der Familienbeihilfe sowie die maßgeblichen Personenstandsdaten gemäß § 48 Abs. 2 des Personenstandsgesetzes 2013 (PStG 2013), BGBl. I Nr. 16/2013, vorliegen.
 (2) Zur Feststellung des Vorliegens der Anspruchsvoraussetzungen wird der nach § 46a vorgesehene automationsunterstützte Datenverkehr unter Berücksichtigung der Bestimmungen der Bundesabgabenordnung herangezogen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40162503","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 11","id":"NOR40217807","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 11. (1) Die Familienbeihilfe wird, abgesehen von den Fällen des § 4, monatlich durch das Wohnsitzfinanzamt automationsunterstützt ausgezahlt.
+§ 11. (1) Die Familienbeihilfe wird, abgesehen von den Fällen des § 4, monatlich durch das Finanzamt Österreich automationsunterstützt ausgezahlt.
 (2) Die Auszahlung erfolgt durch Überweisung auf ein Girokonto bei einer inländischen oder ausländischen Kreditunternehmung. Bei berücksichtigungswürdigen Umständen erfolgt die Auszahlung mit Baranweisung.
 (3) Die Gebühren für die Auszahlung der Familienbeihilfe im Inland sind aus allgemeinen Haushaltsmitteln zu tragen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40093955","since":"2008-06-01","amended_by":"BGBl. I Nr. 103/2007"} -->
+<!-- {"label":"§ 12","id":"NOR40217808","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 12. (1) Das Wohnsitzfinanzamt hat bei Entstehen oder Wegfall eines Anspruches auf Familienbeihilfe eine Mitteilung auszustellen. Eine Mitteilung über den Bezug der Familienbeihilfe ist auch über begründetes Ersuchen der die Familienbeihilfe beziehenden Person auszustellen.
+§ 12. (1) Das Finanzamt Österreich hat bei Entstehen oder Wegfall eines Anspruches auf Familienbeihilfe eine Mitteilung auszustellen. Eine Mitteilung über den Bezug der Familienbeihilfe ist auch über begründetes Ersuchen der die Familienbeihilfe beziehenden Person auszustellen.
 (2) Wird die Auszahlung der Familienbeihilfe eingestellt, ist die Person, die bislang die Familienbeihilfe bezogen hat, zu verständigen.
 
 ## § 12a
@@ -241,30 +241,30 @@ gemäß BGBl. II Nr. 314/2024 für 2025: 24,4 €)
 § 12a. Die Familienbeihilfe gilt nicht als eigenes Einkommen des Kindes.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40192179","since":"2018-01-01","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40217809","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 13. Über Anträge auf Gewährung der Familienbeihilfe hat das Wohnsitzfinanzamt der antragstellenden Person zu entscheiden. Insoweit einem Antrag nicht oder nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
+§ 13. Über Anträge auf Gewährung der Familienbeihilfe hat das Finanzamt Österreich zu entscheiden. Insoweit einem Antrag nicht oder nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40148906","since":"2013-09-01","amended_by":"BGBl. I Nr. 60/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40217810","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 14. (1) Ein volljähriges Kind, für das Anspruch auf die Familienbeihilfe besteht, kann beim zuständigen Finanzamt beantragen, dass die Überweisung der Familienbeihilfe auf sein Girokonto erfolgt. Der Antrag kann sich nur auf Zeiträume beziehen, für die noch keine Familienbeihilfe ausgezahlt wurde.
+§ 14. (1) Ein volljähriges Kind, für das Anspruch auf die Familienbeihilfe besteht, kann beim Finanzamt Österreich beantragen, dass die Überweisung der Familienbeihilfe auf sein Girokonto erfolgt. Der Antrag kann sich nur auf Zeiträume beziehen, für die noch keine Familienbeihilfe ausgezahlt wurde.
 (2) Eine Überweisung nach Abs. 1 bedarf der Zustimmung der Person, die Anspruch auf die Familienbeihilfe hat. Diese Zustimmung kann jederzeit widerrufen werden, allerdings nur für Zeiträume, für die noch keine Familienbeihilfe ausgezahlt wurde.
 (3) Es kann auch die Person, die Anspruch auf die Familienbeihilfe für ein Kind hat, beantragen, dass die Überweisung der Familienbeihilfe auf ein Girokonto dieses Kindes erfolgt. Der Antrag kann sich nur auf Zeiträume beziehen, für die noch keine Familienbeihilfe ausgezahlt wurde. Dieser Antrag kann jederzeit widerrufen werden, allerdings nur für Zeiträume, für die noch keine Familienbeihilfe ausgezahlt wurde.
 (4) Der Betrag an Familienbeihilfe für ein Kind, der nach Abs. 1 oder 3 zur Überweisung gelangt, richtet sich nach § 8 Abs. 2 bis 4.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12111646","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 25","id":"NOR40217811","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 25. Personen, denen Familienbeihilfe gewährt oder an Stelle der anspruchsberechtigten Person ausgezahlt (§ 12) wird, sind verpflichtet, Tatsachen, die bewirken, daß der Anspruch auf Familienbeihilfe erlischt, sowie Änderungen des Namens oder der Anschrift ihrer Person oder der Kinder, für die ihnen Familienbeihilfe gewährt wird, zu melden. Die Meldung hat innerhalb eines Monats, gerechnet vom Tag des Bekanntwerdens der zu meldenden Tatsache, bei dem nach § 13 zuständigen Finanzamt zu erfolgen.
+§ 25. Personen, denen Familienbeihilfe gewährt oder an Stelle der anspruchsberechtigten Person ausgezahlt (§ 12) wird, sind verpflichtet, Tatsachen, die bewirken, daß der Anspruch auf Familienbeihilfe erlischt, sowie Änderungen des Namens oder der Anschrift ihrer Person oder der Kinder, für die ihnen Familienbeihilfe gewährt wird, zu melden. Die Meldung hat innerhalb eines Monats, gerechnet vom Tag des Bekanntwerdens der zu meldenden Tatsache, beim Finanzamt Österreich zu erfolgen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40093956","since":"2008-06-01","amended_by":"BGBl. I Nr. 103/2007"} -->
+<!-- {"label":"§ 26","id":"NOR40217812","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 26. (1) Wer Familienbeihilfe zu Unrecht bezogen hat, hat die entsprechenden Beträge zurückzuzahlen.
 (2) Zurückzuzahlende Beträge nach Abs. 1 können auf fällige oder fällig werdende Familienbeihilfen angerechnet werden.
 (3) Für die Rückzahlung eines zu Unrecht bezogenen Betrages an Familienbeihilfe haftet auch derjenige Elternteil des Kindes, der mit dem Rückzahlungspflichtigen in der Zeit, in der die Familienbeihilfe für das Kind zu Unrecht bezogen worden ist, im gemeinsamen Haushalt gelebt hat.
-(4) Die Oberbehörden sind ermächtigt, in Ausübung des Aufsichtsrechtes die nachgeordneten Abgabenbehörden anzuweisen, von der Rückforderung des unrechtmäßigen Bezuges abzusehen, wenn die Rückforderung unbillig wäre.
+(4) Die Oberbehörde ist ermächtigt, in Ausübung des Aufsichtsrechtes das zuständige Finanzamt anzuweisen, von der Rückforderung des unrechtmäßigen Bezuges abzusehen, wenn die Rückforderung unbillig wäre.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 142/2000)
 
 ## § 27
@@ -340,25 +340,25 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 (4) Die mögliche Inanspruchnahme einer Beförderung im Linienverkehr zum Pauschalpreis schließt den Anspruch auf eine Schulfahrtbeihilfe nach § 30c auf dieser Strecke aus. Für einen allfälligen Restschulweg über 2 km pro Richtung wird die nach Abs. 3 ermittelte Schulfahrtbeihilfe um die zustehende monatliche Pauschalabgeltung nach § 30c Abs. 1 bis 3 aufgestockt. Für Familienheimfahrten auf Reststrecken über 2 km pro Richtung wird die nach Abs. 3 ermittelte Schulfahrtbeihilfe bis zu einer Weglänge von 10 km um monatlich 5 Euro aufgestockt. Übersteigt die Reststrecke 10 km, wird der Auszahlungsbetrag nach Abs. 3 um die zustehende monatliche Pauschalabgeltung nach § 30c Abs. 4 aufgestockt.
 
 ## § 30e
-<!-- {"label":"§ 30e","id":"NOR40162504","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 30e","id":"NOR40217813","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 30e. (1) Die Schulfahrtbeihilfe ist nur auf Antrag zu gewähren. Der Antrag ist bei dem nach Abs. 2 zuständigen Finanzamt bis 30. Juni des Kalenderjahres einzubringen, das dem Kalenderjahr folgt, in dem das Schuljahr endet, für welches die Schulfahrtbeihilfe begehrt wird. Auf gesonderten Antrag kann die Schulfahrtbeihilfe nach § 30c Abs. 3 erster Satz monatlich, frühestens beginnend mit Beginn des Schuljahres, für das die Schulfahrtbeihilfe begehrt wird, ausgezahlt werden. § 10 Abs. 5 ist sinngemäß anzuwenden.
-(2) Zur Entscheidung über einen Antrag auf Gewährung der Schulfahrtbeihilfe ist das Finanzamt zuständig, das für die Gewährung der Familienbeihilfe zuständig ist (§ 13). Insoweit einem Antrag nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
+§ 30e. (1) Die Schulfahrtbeihilfe ist nur auf Antrag zu gewähren. Der Antrag ist beim Finanzamt Österreich bis 30. Juni des Kalenderjahres einzubringen, das dem Kalenderjahr folgt, in dem das Schuljahr endet, für welches die Schulfahrtbeihilfe begehrt wird. Auf gesonderten Antrag kann die Schulfahrtbeihilfe nach § 30c Abs. 3 erster Satz monatlich, frühestens beginnend mit Beginn des Schuljahres, für das die Schulfahrtbeihilfe begehrt wird, ausgezahlt werden. § 10 Abs. 5 ist sinngemäß anzuwenden.
+(2) Zur Entscheidung über einen Antrag auf Gewährung der Schulfahrtbeihilfe ist das Finanzamt Österreich zuständig. Insoweit einem Antrag nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
 (3) Die Schulfahrtbeihilfe ist nur zu gewähren, wenn der Antragsteller eine Bestätigung der Schule vorlegt, aus der die Staatsbürgerschaft des Schülers, der Schulbesuch und der Wohnort des Schülers, von dem aus die Schule besucht wird, hervorgehen.
 (4) Die Schulfahrtbeihilfe wird für ein Schuljahr nur einmal, nach Ablauf des Unterrichtsjahres gewährt.
 
 ## § 30f
-<!-- {"label":"§ 30f","id":"NOR40143523","since":"2012-09-01","amended_by":"BGBl. I Nr. 19/2013"} -->
+<!-- {"label":"§ 30f","id":"NOR40217814","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 30f. (1) Der Bundesminister für Jugend und Familie ist ermächtigt, mit Verkehrsunternehmen des öffentlichen Verkehrs Verträge abzuschließen, wonach der Bund den Verkehrsunternehmen die im Tarif jeweils vorgesehenen Fahrpreise für die Beförderung der Schüler zur und von der Schule ersetzt, wenn sich die Verkehrsunternehmen verpflichten, einen Fahrausweis zur freien Beförderung der Schüler gegen Nachweis eines geleisteten Eigenanteiles des Schülers am Fahrpreis in Höhe von 19,6 € für jedes Schuljahr an den Schüler auszugeben, wobei der nach Abs. 3 vom Schüler geleistete Eigenanteil für dieses Schuljahr anzurechnen ist. Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen zu ermitteln; eine Pauschalierung des Fahrpreisersatzes ist zulässig. Soweit der Fahrpreisersatz nicht der Umsatzsteuer nach dem Umsatzsteuergesetz unterliegt, vermindert er sich um den entsprechenden Betrag.
-(2) Der Fahrpreisersatz darf nur für Fahrten zwischen der Wohnung im Inland und der Schule sowie nur für Schüler/innen geleistet werden, für die eine Schulbestätigung im Sinne des § 30e Abs. 3 beigebracht wird, und für die, sofern sie volljährig sind, weiterhin Familienbeihilfe bezogen wird. Die Leistung des Fahrpreisersatzes ist bei Schüler/innen, die weder die österreichische Staatsbürgerschaft noch die Staatsbürgerschaft einer EWR-Vertragspartei oder der Schweiz besitzen, überdies davon abhängig zu machen, dass eine Bestätigung des Finanzamtes beigebracht wird, wonach für den Schüler/die Schülerin Familienbeihilfe bezogen wird. Für die Erlangung der Schülerfreifahrt ist überdies ein Antrag des Erziehungsberechtigten erforderlich, wenn der Schüler/die Schülerin minderjährig ist.
+(2) Der Fahrpreisersatz darf nur für Fahrten zwischen der Wohnung im Inland und der Schule sowie nur für Schüler/innen geleistet werden, für die eine Schulbestätigung im Sinne des § 30e Abs. 3 beigebracht wird, und für die, sofern sie volljährig sind, weiterhin Familienbeihilfe bezogen wird. Die Leistung des Fahrpreisersatzes ist bei Schüler/innen, die weder die österreichische Staatsbürgerschaft noch die Staatsbürgerschaft einer EWR-Vertragspartei oder der Schweiz besitzen, überdies davon abhängig zu machen, dass eine Bestätigung des Finanzamtes Österreich beigebracht wird, wonach für den Schüler/die Schülerin Familienbeihilfe bezogen wird. Für die Erlangung der Schülerfreifahrt ist überdies ein Antrag des Erziehungsberechtigten erforderlich, wenn der Schüler/die Schülerin minderjährig ist.
 (3) Der Bundesminister für Jugend und Familie ist weiters ermächtigt,
 - a) mit Verkehrsunternehmen, die Schüler im Gelegenheitsverkehr zur und von der Schule befördern, Verträge abzuschließen, wonach der Bund die Kosten für die Schülerbeförderung unter Beachtung des Umsatzsteuergesetzes übernimmt, wenn für die Schülerbeförderung kein geeignetes öffentliches Verkehrsmittel zur Verfügung steht und sich der Erziehungsberechtigte des zu befördernden Schülers dazu verpflichtet, für diese Beförderung einen Pauschalbetrag von 19,6 € als Eigenanteil für jedes Schuljahr an das jeweilige Verkehrsunternehmen zu leisten, wodurch sich die vom Bund zu leistende Gesamtvergütung entsprechend verringert,
 - b) den Gemeinden oder Schulerhaltern die Kosten, die ihnen für die Schülerbeförderung entstehen, zu ersetzen. Der Kostenersatz darf die Höhe der Kosten nicht übersteigen, die bei Abschluß eines Vertrages gemäß lit. a nach Abzug des vom Erziehungsberechtigten an das Verkehrsunternehmen zu leistenden Eigenanteiles für den Bund entstehen würden.
-(4) Eine Teilnahme des Schülers/der Schülerin an einer Schülerfreifahrt nach Abs. 1 und Abs. 3 ist nur auf jenen Strecken zulässig, auf denen der Schüler/die Schülerin keine andere Beförderung unentgeltlich in Anspruch nehmen kann. In Verträgen nach den Abs. 1 und 3 lit. a dürfen Schüler/innen nur für den Schulweg zu Schulen im Sinne des § 30a Abs. 1 lit. a bis c begünstigt werden; desgleichen darf ein Kostenersatz nach Abs. 3 lit. b nur für den Schulweg zu Schulen im Sinne des § 30a Abs. 1 lit. a bis c geleistet werden. Eine Kostenübernahme nach Abs. 3 ist nur für Fahrten der Schüler/innen zwischen der Wohnung im Inland und der Schule zulässig; für Schüler/innen, die weder die österreichische Staatsbürgerschaft noch die Staatsbürgerschaft einer EWR-Vertragspartei oder der Schweiz besitzen, ist eine Kostenübernahme nach Abs. 3 überdies davon abhängig zu machen, dass eine Bestätigung des Finanzamtes beigebracht wird, wonach für den Schüler/die Schülerin Familienbeihilfe bezogen wird.
+(4) Eine Teilnahme des Schülers/der Schülerin an einer Schülerfreifahrt nach Abs. 1 und Abs. 3 ist nur auf jenen Strecken zulässig, auf denen der Schüler/die Schülerin keine andere Beförderung unentgeltlich in Anspruch nehmen kann. In Verträgen nach den Abs. 1 und 3 lit. a dürfen Schüler/innen nur für den Schulweg zu Schulen im Sinne des § 30a Abs. 1 lit. a bis c begünstigt werden; desgleichen darf ein Kostenersatz nach Abs. 3 lit. b nur für den Schulweg zu Schulen im Sinne des § 30a Abs. 1 lit. a bis c geleistet werden. Eine Kostenübernahme nach Abs. 3 ist nur für Fahrten der Schüler/innen zwischen der Wohnung im Inland und der Schule zulässig; für Schüler/innen, die weder die österreichische Staatsbürgerschaft noch die Staatsbürgerschaft einer EWR-Vertragspartei oder der Schweiz besitzen, ist eine Kostenübernahme nach Abs. 3 überdies davon abhängig zu machen, dass eine Bestätigung des Finanzamtes Österreich beigebracht wird, wonach für den Schüler/die Schülerin Familienbeihilfe bezogen wird.
 (5) In Verträgen nach den Abs. 1 und 3 hat sich der Bundesminister für Wirtschaft, Familie und Jugend auszubedingen, dass sich die Verkehrsunternehmen zur Rechnungslegung und Auskunftserteilung verpflichten und den Organen des Bundes die Überprüfung der Unterlagen gestatten, auf die sich der Fahrpreis oder Fahrpreisersatz gründet. Der Vertrag nach Abs. 3 kann als Rechnung im Sinne des Umsatzsteuergesetzes 1994 angesehen werden, sofern dieser die erforderlichen Rechnungsmerkmale gemäß § 11 Abs. 1 des Umsatzsteuergesetzes 1994 aufweist. Der Abschluss eines Vertrages nach Abs. 3 lit. a kann überdies davon abhängig gemacht werden, dass der Schulerhalter die Notwendigkeit der Schülerbeförderung bestätigt und die Namen, die Staatsbürgerschaft und die Anschriften der zu befördernden Schüler/innen sowie das in Frage kommende Verkehrsunternehmen bekannt gibt.
 (6) Der Bundesminister für Wirtschaft, Familie und Jugend ist ermächtigt, mit Verkehrsverbundorganisationsgesellschaften Verträge abzuschließen, wonach der Bund für die Beförderung fahrberechtigter Schüler/innen gemäß § 30f Abs. 1 und 2 in Verbindung mit § 30a im öffentlichen Verkehr an die jeweilige Verkehrsverbundorganisationsgesellschaft für jedes Schuljahr eine Pauschalabgeltung abzüglich der darauf entfallenden Eigenanteile leistet. Die um die Eigenanteile reduzierte Pauschalabgeltung ist im Einvernehmen zwischen dem Bundesminister für Wirtschaft, Familie und Jugend und der jeweiligen Verkehrsverbundorganisationsgesellschaft festzulegen. Die Basis für die Pauschalabgeltung errechnet sich erstmalig nach der Anzahl fahrberechtigter Schüler/innen und den dafür geleisteten Fahrpreisersätzen in einem zwischen dem Bundesminister für Wirtschaft, Familie und Jugend und der jeweiligen Verkehrsverbundorganisationsgesellschaft einvernehmlich zu bestimmenden Beobachtungszeitraum. In Abweichung von § 30f Abs. 2 ist für die Erlangung der Schülerfreifahrt in Gebieten, in denen ein Pauschalvertrag gem. § 30f Abs. 6 abgeschlossen wurde, ein Antrag für fahrtberechtigte SchülerInnen nicht erforderlich. Die Bestimmung bezüglich der weitestgehenden Ermäßigung (§ 30f Abs. 1) ist nicht auf die Pauschalabgeltung anzuwenden.
-(7) Der Bundesminister für Wirtschaft, Familie und Jugend kann mit der Besorgung der ihm nach den vorstehenden Absätzen obliegenden Geschäften das zuständige Finanzamt beauftragen.
+(7) Der Bundesminister für Wirtschaft, Familie und Jugend kann mit der Besorgung der ihm nach den vorstehenden Absätzen obliegenden Geschäften das Finanzamt Österreich beauftragen.
 
 ## § 30g
 <!-- {"label":"§ 30g","id":"NOR40124758","since":"2011-09-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -368,11 +368,11 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 (3) Insoweit dem Bund für die Anschaffung der Erlagscheine für den Selbstbehalt, für Vordrucke, Richtlinien, eine EDV-unterstützte Vollziehung der Fahrpreisersätze und Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
 ## § 30h
-<!-- {"label":"§ 30h","id":"NOR40148900","since":"2014-01-01","amended_by":"BGBl. I Nr. 60/2013"} -->
+<!-- {"label":"§ 30h","id":"NOR40217815","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 30h. (1) Zu Unrecht bezogene Schulfahrtbeihilfe ist zurückzuzahlen.
-(2) Der Schüler hat den von der Republik Österreich für eine Schülerfreifahrt geleisteten Fahrpreis (§ 30f Abs. 1 und 2) zu ersetzen, wenn er die Schülerfreifahrt durch unwahre Angaben erlangt hat oder weiter in Anspruch genommen hat, obwohl die Voraussetzungen weggefallen sind. Für diese Ersatzpflicht des Schülers haftet der Erziehungsberechtigte, wenn der Schüler noch minderjährig ist. Über die Verpflichtung zum Ersatz entscheidet das nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Schülers zuständige Finanzamt, wobei von der Festsetzung eines Ersatzes ganz oder teilweise Abstand genommen werden kann, wenn der Ersatz im Einzelfall den Betrag von 100 € nicht übersteigt. Gegen die Entscheidung des Finanzamtes ist die Beschwerde an das Verwaltungsgericht des Bundes für Finanzen zulässig. Die Bestimmungen der Bundesabgabenordnung sind sinngemäß anzuwenden.
-(3) Die Oberbehörden sind ermächtigt, in Ausübung des Aufsichtsrechtes die nachgeordneten Abgabenbehörden anzuweisen, von der Rückforderung der zu Unrecht bezogenen Schulfahrtbeihilfe (Abs. 1) sowie vom Ersatz des für eine Schülerfreifahrt geleisteten Fahrpreises (Abs. 2) abzusehen, wenn die Rückforderung bzw. die Geltendmachung des Ersatzanspruches unbillig wäre.
+(2) Der Schüler hat den von der Republik Österreich für eine Schülerfreifahrt geleisteten Fahrpreis (§ 30f Abs. 1 und 2) zu ersetzen, wenn er die Schülerfreifahrt durch unwahre Angaben erlangt hat oder weiter in Anspruch genommen hat, obwohl die Voraussetzungen weggefallen sind. Für diese Ersatzpflicht des Schülers haftet der Erziehungsberechtigte, wenn der Schüler noch minderjährig ist. Über die Verpflichtung zum Ersatz entscheidet das Finanzamt Österreich, wobei von der Festsetzung eines Ersatzes ganz oder teilweise Abstand genommen werden kann, wenn der Ersatz im Einzelfall den Betrag von 100 € nicht übersteigt. Gegen die Entscheidung des Finanzamtes Österreich ist die Beschwerde an das Verwaltungsgericht des Bundes für Finanzen zulässig. Die Bestimmungen der Bundesabgabenordnung sind sinngemäß anzuwenden.
+(3) Die Oberbehörde ist ermächtigt, in Ausübung des Aufsichtsrechtes das Finanzamt Österreich anzuweisen, von der Rückforderung der zu Unrecht bezogenen Schulfahrtbeihilfe (Abs. 1) sowie vom Ersatz des für eine Schülerfreifahrt geleisteten Fahrpreises (Abs. 2) abzusehen, wenn die Rückforderung bzw. die Geltendmachung des Ersatzanspruches unbillig wäre.
 (4) Wer vorsätzlich oder grob fahrlässig Schulfahrtbeihilfe zu Unrecht bezieht oder durch unwahre Angaben einen Schülerfreifahrausweis zu Unrecht erlangt hat oder weiter in Anspruch genommen hat, obwohl die Voraussetzungen weggefallen sind, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür mit einer Geldstrafe bis zu 360 € zu bestrafen. Der Versuch ist strafbar. Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
 
 ## § 30i
@@ -382,7 +382,7 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 (2) Die zur Durchführung von Verfahren nach den Bestimmungen dieses Abschnittes erforderlichen Schriften sowie die Schulbestätigungen gemäß § 30e Abs. 3 sind von den Stempelgebühren befreit.
 
 ## § 30j
-<!-- {"label":"§ 30j","id":"NOR40143524","since":"2012-09-01","amended_by":"BGBl. I Nr. 19/2013"} -->
+<!-- {"label":"§ 30j","id":"NOR40217816","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Abschnitt Ib**
 **Freifahrten und Fahrtenbeihilfe für Lehrlinge**
@@ -390,7 +390,7 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 - a) die am 1. Mai 1992 geltenden Lehrlingstarife prozentuell nur in dem Verhältnis geändert werden, wie der Preis für den Einzelfahrschein geändert wird, höchstens jedoch im Ausmaß der prozentuellen Fahrpreisänderung für die Schülerzeitkarte, und
 - b) ein Fahrausweis zur freien Beförderung des Lehrlings gegen Nachweis eines geleisteten Eigenanteiles des Lehrlings am Fahrpreis in Höhe von 19,6 € für jedes Lehrjahr an den Lehrling ausgegeben wird.
 Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen zu ermitteln; eine Pauschalierung des Fahrpreisersatzes ist zulässig. Soweit der Fahrpreisersatz nicht der Umsatzsteuer nach dem Umsatzsteuergesetz unterliegt, vermindert er sich um den entsprechenden Betrag.
-(2) Der Fahrpreisersatz darf nur für Lehrlinge in einem anerkannten Lehrverhältnis geleistet werden, die eine betriebliche Ausbildungsstätte im Bundesgebiet oder im grenznahen Gebiet im Ausland besuchen und für die Familienbeihilfe bezogen wird. Die Leistung des Fahrpreisersatzes ist bei Lehrlingen, die weder die österreichische Staatsbürgerschaft noch die Staatsbürgerschaft einer EWR-Vertragspartei oder der Schweiz besitzen, überdies davon abhängig zu machen, dass eine Bestätigung des Finanzamtes beigebracht wird, wonach für den Lehrling Familienbeihilfe bezogen wird.
+(2) Der Fahrpreisersatz darf nur für Lehrlinge in einem anerkannten Lehrverhältnis geleistet werden, die eine betriebliche Ausbildungsstätte im Bundesgebiet oder im grenznahen Gebiet im Ausland besuchen und für die Familienbeihilfe bezogen wird. Die Leistung des Fahrpreisersatzes ist bei Lehrlingen, die weder die österreichische Staatsbürgerschaft noch die Staatsbürgerschaft einer EWR-Vertragspartei oder der Schweiz besitzen, überdies davon abhängig zu machen, dass eine Bestätigung des Finanzamtes Österreich beigebracht wird, wonach für den Lehrling Familienbeihilfe bezogen wird.
 (3) Der Bundesminister für Wirtschaft, Familie und Jugend ist ermächtigt, mit Verkehrsverbundorganisationsgesellschaften Verträge abzuschließen, wonach der Bund für die Beförderung fahrberechtigter Lehrlinge gemäß § 30j Abs. 1 und 2 im öffentlichen Verkehr an die jeweilige Verkehrsverbundorganisationsgesellschaft für jedes Schuljahr eine Pauschalabgeltung abzüglich der darauf entfallenden Eigenanteile leistet. Die um die Eigenanteile reduzierte Pauschalabgeltung ist im Einvernehmen zwischen dem Bundesminister für Wirtschaft, Familie und Jugend und der jeweiligen Verkehrsverbundorganisationsgesellschaft festzulegen. Die Basis für die Pauschalabgeltung errechnet sich erstmalig nach der Anzahl fahrberechtigter Lehrlinge und den dafür geleisteten Fahrpreisersätzen in einem zwischen dem Bundesminister für Wirtschaft, Familie und Jugend und der jeweiligen Verkehrsverbundorganisationsgesellschaft einvernehmlich zu bestimmenden Beobachtungszeitraum. Die Bestimmung bezüglich der weitestgehenden Ermäßigung (§ 30j Abs. 1) ist nicht auf die Pauschalabgeltung anzuwenden.
 
 ## § 30k
@@ -440,11 +440,11 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 (5) Die mögliche Inanspruchnahme einer Beförderung im Linienverkehr zum Pauschalpreis schließt den Anspruch auf eine Fahrtenbeihilfe nach § 30n auf dieser Strecke aus. Für einen allfälligen Restweg zwischen der Wohnung und der betrieblichen Ausbildungsstätte über 2 km pro Richtung wird die nach Abs. 4 ermittelte Fahrtenbeihilfe um die zustehende monatliche Pauschalabgeltung nach § 30n Abs. 1 aufgestockt. Für Familienheimfahrten auf Reststrecken über 2 km pro Richtung wird die nach Abs. 4 ermittelte Fahrtenbeihilfe bis zu einer Weglänge von 10 km um monatlich 5 Euro aufgestockt. Übersteigt die Reststrecke 10 km, wird der Auszahlungsbetrag nach Abs. 4 um die zustehende monatliche Pauschalabgeltung nach § 30n Abs. 2 aufgestockt.
 
 ## § 30p
-<!-- {"label":"§ 30p","id":"NOR12110421","since":"1995-09-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 30p","id":"NOR40217817","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 30p. (1) Die Fahrtenbeihilfe für Lehrlinge ist nur auf Antrag zu gewähren. § 10 Abs. 5 ist sinngemäß anzuwenden. Der Antrag ist bei dem nach § 30e Abs. 2 zuständigen Finanzamt für jedes Kalenderjahr nach Ablauf dieses Kalenderjahres, längstens bis zum Ablauf des nachfolgenden Kalenderjahres einzubringen.
+§ 30p. (1) Die Fahrtenbeihilfe für Lehrlinge ist nur auf Antrag zu gewähren. § 10 Abs. 5 ist sinngemäß anzuwenden. Der Antrag ist beim Finanzamt Österreich für jedes Kalenderjahr nach Ablauf dieses Kalenderjahres, längstens bis zum Ablauf des nachfolgenden Kalenderjahres einzubringen.
 (2) Die Fahrtenbeihilfe für Lehrlinge ist nur zu gewähren, wenn der Antragsteller eine Bestätigung des Lehrberechtigten des Lehrlings vorlegt, aus der hervorgeht, an welcher Ausbildungsstätte und über welchen Zeitraum der Lehrling ausgebildet wurde.
-(3) Zur Entscheidung über einen Antrag auf Gewährung der Fahrtenbeihilfe für Lehrlinge ist das Finanzamt zuständig, das für die Gewährung der Familienbeihilfe zuständig ist (§ 13). Insoweit einem Antrag nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
+(3) Zur Entscheidung über einen Antrag auf Gewährung der Fahrtenbeihilfe für Lehrlinge ist das Finanzamt Österreich zuständig. Insoweit einem Antrag nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
 (4) Die Fahrtenbeihilfe wird für ein Kalenderjahr nur einmal, nach Ablauf des Kalenderjahres, gewährt. § 30h ist sinngemäß anzuwenden.
 
 ## § 30q
@@ -489,25 +489,27 @@ wenn diese von der Schule als für den Unterricht erforderlich bestimmt wurden.
 (2) Die Bestellung der für den Unterricht notwendigen Schulbücher (§ 31a) durch die Schulen und die Weitergabe der Bestelldaten erfolgt durch eine auf Internet basierende EDV-Anwendung. Die Verrechnung der Schulbuch-Bestellungen mit den von den Schulen ausgewählten Unternehmen gemäß Abs. 1 erfolgt durch einen in diesem Programm implementierten elektronischen Zahlungsverkehr. Die zu diesen Zwecken zwischen Schulen und Schulbuchhandel erforderliche Vorgehensweise wird in den jährlich zu erlassenden Durchführungsrichtlinien näher geregelt.
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40124781","since":"2009-08-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 31c","id":"NOR40217818","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 31c. (1) Die Schulbücher sind den Schulerhaltern der im § 31 genannten Schulen über Anforderung durch die von den Schulen gewählten Unternehmen (§ 31b Abs. 1) zur Verfügung zu stellen. Zur Ausgabe der Schulbücher an die Schüler/innen sind die Schulerhalter verpflichtet.
-(2) Insoweit die für den Unterricht erforderlichen Schulbücher nicht bzw. nicht mehr über das Programm bestellt werden können, sind diese Schulbücher über das für die jeweilige Schule zuständige Finanzamt zu verrechnen.
-(3) Die Schulen haben Aufzeichnungen zu führen, aus denen die Empfänger der Schulbücher hervorgehen. Die Schulen sind dem das FLAG vollziehenden Bundesministerium und den zuständigen Finanzämtern gegenüber zur Auskunftserteilung verpflichtet und haben diesen Einsicht in die Aufzeichnungen zu geben.
-(4) Über strittige Ansprüche eines Schülers/einer Schülerin auf ein Schulbuch sowie über die Verpflichtung eines Schulerhalters zur Ausgabe eines Schulbuches entscheidet das für die Schule, die der Schüler/die Schülerin besucht, zuständige Finanzamt nach Anhörung der Schulbehörde erster Instanz. Die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind sinngemäß anzuwenden.
+(2) Insoweit die für den Unterricht erforderlichen Schulbücher nicht bzw. nicht mehr über das Programm bestellt werden können, sind diese Schulbücher über das Finanzamt Österreich zu verrechnen.
+(3) Die Schulen haben Aufzeichnungen zu führen, aus denen die Empfänger der Schulbücher hervorgehen. Die Schulen sind dem das FLAG vollziehenden Bundesministerium und dem Finanzamt Österreich gegenüber zur Auskunftserteilung verpflichtet und haben diesen Einsicht in die Aufzeichnungen zu geben.
+(4) Über strittige Ansprüche eines Schülers/einer Schülerin auf ein Schulbuch sowie über die Verpflichtung eines Schulerhalters zur Ausgabe eines Schulbuches entscheidet das Finanzamt Österreich nach Anhörung der Schulbehörde erster Instanz. Die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind sinngemäß anzuwenden.
 
 ## § 31d
-<!-- {"label":"§ 31d","id":"NOR40148901","since":"2014-01-01","amended_by":"BGBl. I Nr. 60/2013"} -->
+<!-- {"label":"§ 31d","id":"NOR40217819","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 31d. (1) Die den Schülern zur Verfügung gestellten Schulbücher gehen in das Eigentum der Schüler über.
 (2) Die Schüler (die Erziehungsberechtigten) können der Schule freiwillig Schulbücher für die Wiederverwendung zur Verfügung stellen. Dies erfolgt nach Richtlinien, die vom Schulforum bzw. vom Schulgemeinschaftsausschuß gemäß dem Schulunterrichtsgesetz festzulegen sind. Die Schüler haben bis spätestens zum Ende des Kalenderjahres der Schule mitzuteilen, welche Schulbücher sie der Wiederverwendung zur Verfügung stellen werden.
 (3) Die für die Wiederverwendung zur Verfügung gestellten Schulbücher stehen ab der Überlassung nicht mehr im Eigentum der Schüler. Die Richtlinien des Schulforums bzw. des Schulgemeinschaftsausschusses sind Aufzeichnungen im Sinne des § 31c Abs. 3 FLAG.
-(4) Zu Unrecht erhaltene Schulbücher hat der Schüler zurückzugeben. Für die Rückgabe haftet der Erziehungsberechtigte. Insoweit eine Rückgabe nicht mehr möglich ist, ist der seinerzeitige Anschaffungswert des Schulbuches zu ersetzen. Über die Verpflichtung zur Rückgabe eines Schulbuches oder über die Verpflichtung zum Ersatz des Anschaffungswertes entscheidet das für die Schule, die der Schüler besucht oder besucht hat, zuständige Finanzamt, gegen deren Entscheidung die Beschwerde an das Verwaltungsgericht des Bundes für Finanzen zulässig ist. Die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind sinngemäß anzuwenden.
+(4) Zu Unrecht erhaltene Schulbücher hat der Schüler zurückzugeben. Für die Rückgabe haftet der Erziehungsberechtigte. Insoweit eine Rückgabe nicht mehr möglich ist, ist der seinerzeitige Anschaffungswert des Schulbuches zu ersetzen. Über die Verpflichtung zur Rückgabe eines Schulbuches oder über die Verpflichtung zum Ersatz des Anschaffungswertes entscheidet das Finanzamt Österreich. Gegen dessen Entscheidung ist eine Beschwerde an das Verwaltungsgericht des Bundes für Finanzen zulässig. (Anm. 1) Die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind sinngemäß anzuwenden.
+(________________
+Anm. 1: Art. 32 Z 14 der Novelle BGBl. I Nr. 104/2019 lautet: „In § 31d Abs. 4 wird der dritte Satz durch folgende Sätze ersetzt: „Über die Verpflichtung zur Rückgabe eines Schulbuches oder über die Verpflichtung zum Ersatz des Anschaffungswertes entscheidet das Finanzamt Österreich. Gegen dessen Entscheidung ist eine Beschwerde an das Verwaltungsgericht des Bundes für Finanzen zulässig.“. Offensichtlich gemeint: „In § 31d Abs. 4 wird der vierte Satz durch folgende Sätze ersetzt: „...“.)
 
 ## § 31e
-<!-- {"label":"§ 31e","id":"NOR40148902","since":"2014-01-01","amended_by":"BGBl. I Nr. 60/2013"} -->
+<!-- {"label":"§ 31e","id":"NOR40217820","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 31e. Die Schulerhalter haften dem Bund für eine korrekte Bekanntgabe der an der Schulbuchaktion teilnehmenden Schüleranzahl und die richtige Ausgabe der Schulbücher an die Schüler/innen. Sie sind zum Ersatz von angeschafften Schulbüchern, die weder an Schüler/innen ausgefolgt noch den Unternehmen gem. § 31b Abs. 1 zurückgegeben wurden, und für zu Unrecht ausgegebene Schulbücher verpflichtet. Über die Ersatzansprüche entscheidet das für die jeweilige Schule zuständige Finanzamt. Von der Festsetzung eines Ersatzes kann ganz oder teilweise Abstand genommen werden, wenn der Ersatz pro Schule und Schuljahr 3 % des maßgeblichen Schulbuchbudgets, höchstens aber 100 Euro, nicht übersteigt. Gegen diese Entscheidung ist das Rechtsmittel der Beschwerde zulässig, über welches das Verwaltungsgericht des Bundes für Finanzen entscheidet. Die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind sinngemäß anzuwenden.
+§ 31e. Die Schulerhalter haften dem Bund für eine korrekte Bekanntgabe der an der Schulbuchaktion teilnehmenden Schüleranzahl und die richtige Ausgabe der Schulbücher an die Schüler/innen. Sie sind zum Ersatz von angeschafften Schulbüchern, die weder an Schüler/innen ausgefolgt noch den Unternehmen gem. § 31b Abs. 1 zurückgegeben wurden, und für zu Unrecht ausgegebene Schulbücher verpflichtet. Über die Ersatzansprüche entscheidet das Finanzamt Österreich. Von der Festsetzung eines Ersatzes kann ganz oder teilweise Abstand genommen werden, wenn der Ersatz pro Schule und Schuljahr 3 % des maßgeblichen Schulbuchbudgets, höchstens aber 100 Euro, nicht übersteigt. Gegen diese Entscheidung ist das Rechtsmittel der Beschwerde zulässig, über welches das Verwaltungsgericht des Bundes für Finanzen entscheidet. Die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind sinngemäß anzuwenden.
 
 ## § 31f
 <!-- {"label":"§ 31f","id":"NOR12095414","since":"1972-07-28","amended_by":"BGBl. Nr. 284/1972"} -->
@@ -874,26 +876,26 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (2) Über Beschwerden gegen Bescheide nach Abs. 1 entscheidet das Verwaltungsgericht des Bundes für Finanzen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40115693","since":"2010-07-01","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 43","id":"NOR40217821","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 43. (1) Der Dienstgeberbeitrag ist für jeden Monat bis spätestens zum 15. Tag des nachfolgenden Monats an das Finanzamt zu entrichten. Arbeitslöhne, die regelmäßig wiederkehrend bis zum 15. Tag eines Kalendermonats für das vorangegangene Kalendermonat gewährt werden, sind dem vorangegangenen Kalendermonat zuzurechnen. Werden Arbeitslöhne für das Vorjahr nach dem 15. Jänner bis zum 15. Februar ausgezahlt, ist der Dienstgeberbeitrag bis zum 15. Februar abzuführen. Die sachliche Zuständigkeit richtet sich nach den für die Abfuhr der Lohnsteuer maßgebenden Vorschriften. Für die Erhebung des Dienstgeberbeitrages ist örtlich das Wohnsitz-, Betriebs- oder Lagefinanzamt zuständig, wobei der Dienstgeberbeitrag in den Fällen, in denen der Dienstgeber im Bundesgebiet keine Betriebsstätte (§ 81 des Einkommensteuergesetzes 1988) hat, an das Finanzamt zu leisten ist, in dessen Bereich der Dienstnehmer überwiegend beschäftigt ist.
+§ 43. (1Der Dienstgeberbeitrag ist für jeden Monat bis spätestens zum 15. Tag des nachfolgenden Monats an das für die Erhebung der Lohnsteuer zuständige Finanzamt zu entrichten. Arbeitslöhne, die regelmäßig wiederkehrend bis zum 15. Tag eines Kalendermonats für das vorangegangene Kalendermonat gewährt werden, sind dem vorangegangenen Kalendermonat zuzurechnen. Werden Arbeitslöhne für das Vorjahr nach dem 15. Jänner bis zum 15. Februar ausgezahlt, ist der Dienstgeberbeitrag bis zum 15. Februar abzuführen.
 (2) Die Bestimmungen über den Steuerabzug vom Arbeitslohn (Lohnsteuer) finden sinngemäß Anwendung.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12095444","since":"1968-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40217822","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 44. (1) Der Beitrag von land- und forstwirtschaftlichen Betrieben ist
 - a) von allen land- und forstwirtschaftlichen Betrieben im Sinne des § 1 Abs. 2 Z. 1 des Grundsteuergesetzes 1955, BGBl. Nr. 149,
 - b) von Grundstücken im Sinne des § 1 Abs. 2 Z. 2 des Grundsteuergesetzes 1955, soweit es sich um unbebaute Grundstücke handelt, die nachhaltig land- und forstwirtschaftlich genutzt werden,
 im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundlage hinsichtlich der in lit. a angeführten Betriebe ist der für Zwecke der Grundsteuer ermittelte Meßbetrag. Hinsichtlich der in lit. b angeführten Grundstücke bildet die Beitragsgrundlage ein besonderer Meßbetrag, der sich nach den Vorschriften des Grundsteuergesetzes 1955 ergeben würde, wenn das Grundstück als land- und forstwirtschaftliches Vermögen im Sinne des Bewertungsgesetzes bewertet worden wäre.
-(2) Für die Erhebung des Beitrages gemäß Abs. 1 ist das Finanzamt zuständig, das für Zwecke der Grundsteuer den Meßbetrag festzusetzen hat; die Bestimmungen des Grundsteuergesetzes 1955 finden sinngemäß Anwendung. Die Beiträge sind von dem Grundstückeigentümer zu entrichten.
+(2) Für die Erhebung des Beitrages gemäß Abs. 1 ist das Finanzamt Österreich zuständig; die Bestimmungen des Grundsteuergesetzes 1955 finden sinngemäß Anwendung. Die Beiträge sind von dem Grundstückeigentümer zu entrichten.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40215164","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 46a","id":"NOR40217823","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Abschnitt IIIa**
 **IT-Verfahren**
-§ 46a. (1) Im Verfahren zur Gewährung von Beihilfen nach diesem Bundesgesetz sind die Abgabenbehörden des Bundes berechtigt, die hiefür notwendigen personenbezogenen Daten der antragstellenden Personen (des Zahlungsempfängers), der im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten und der Kinder automatisiert zu verarbeiten; das sind folgende personenbezogene Daten:
+§ 46a. (1) Im Verfahren zur Gewährung von Beihilfen nach diesem Bundesgesetz ist das Finanzamt Österreich berechtigt, die hiefür notwendigen personenbezogenen Daten der antragstellenden Personen (des Zahlungsempfängers), der im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten und der Kinder automatisiert zu verarbeiten; das sind folgende personenbezogene Daten:
 - 1. Namen, Titel, Anschrift und Telefonnummer,
 - 2. Geburtsdatum und Versicherungsnummer gemäß § 31 des Allgemeinen Sozialversicherungsgesetzes,
 - 3. Staatsbürgerschaft,
@@ -919,9 +921,9 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
   - c) in späterer Folge eine Meldung zur oder eine Abmeldung von der Sozialversicherung erfolgt,
   - d) und seit wann Krankengeld und Wochengeld bezogen werden, die für die Gewährung von Beihilfen Voraussetzung sind;
 - 2. eine Verknüpfung der in Abs. 1 genannten personenbezogenen Daten mit den Einkommensteuer- und Lohnsteuerdaten (Art, Umfang und Stand der Verfahren, Berechnungs- und Bemessungsgrundlagen sowie sonstige Bescheiddaten) der anspruchsberechtigten Person, des im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten und der Kinder zulässig;
-- 3. auf Anfragen der Abgabenbehörden durch die Arbeitsmarktverwaltung mitzuteilen, ob die anspruchsberechtigte Person, der im gemeinsamen Haushalt lebende Ehegatte oder Lebensgefährte oder die Kinder Leistungen aus der Arbeitslosenversicherung beziehen oder bezogen haben, und in späterer Folge, ob eine Leistung zuerkannt wird; die Anfrage hat mit der Angabe der Versicherungsnummer und des Namens zu erfolgen;
-- 4. mit den Bildungseinrichtungen gemäß § 7a Abs. 1 des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, über den Datenverbund der Universitäten und Hochschulen (§ 7a des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002) eine automatisierte Datenübermittlung mit den Abgabenbehörden als Datenempfänger einzurichten. In dessen Rahmen sind dem Datenverbund der Universitäten und Hochschulen von den Abgabenbehörden die Versicherungsnummern und die Namen der Kinder, für die die Familienbeihilfe beantragt wurde oder gewährt wurde bzw. wird, zu übermitteln. Zu diesen Angaben hat der Datenverbund der Universitäten und Hochschulen den Abgabenbehörden zu übermitteln:
-- a) Bezeichnung, Beginndatum, Beendigungsdatum, Meldungen der Fortsetzung und Zulassungsstatus des Studiums bzw. der Studien,
+- 3. auf Anfragen des Finanzamtes Österreich durch die Arbeitsmarktverwaltung mitzuteilen, ob die anspruchsberechtigte Person, der im gemeinsamen Haushalt lebende Ehegatte oder Lebensgefährte oder die Kinder Leistungen aus der Arbeitslosenversicherung beziehen oder bezogen haben, und in späterer Folge, ob eine Leistung zuerkannt wird; die Anfrage hat mit der Angabe der Versicherungsnummer und des Namens zu erfolgen;
+- 4. mit den Bildungseinrichtungen gemäß § 7a Abs. 1 des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, über den Datenverbund der Universitäten und Hochschulen (§ 7a des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002) eine automatisierte Datenübermittlung mit dem Finanzamt Österreich als Datenempfänger einzurichten. In dessen Rahmen sind dem Datenverbund der Universitäten und Hochschulen vom Finanzamt Österreich die Versicherungsnummern und die Namen der Kinder, für die die Familienbeihilfe beantragt wurde oder gewährt wurde bzw. wird, zu übermitteln. Zu diesen Angaben hat der Datenverbund der Universitäten und Hochschulen dem Finanzamt Österreich zu übermitteln:
+  - a) Bezeichnung, Beginndatum, Beendigungsdatum, Meldungen der Fortsetzung und Zulassungsstatus des Studiums bzw. der Studien,
   - b) Art und Datum von Prüfungen, die ein Studium oder einen Studienabschnitt eines Diplomstudiums abschließen,
   - c) Stundenvolumen bzw. ECTS-Anrechnungspunkte abgelegter Prüfungen eines Semesters oder Studienjahres.
 (3) Der Beginn und die Durchführung des automationsunterstützten Datenverkehrs gemäß Abs. 2 Z 1 und 3 sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Anhörung des Dachverbandes der Sozialversicherungsträger nach Maßgabe der technisch-organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
