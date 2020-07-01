@@ -28,7 +28,7 @@ language_status: "official"
 (9) Obdachlos ist, wer nirgends Unterkunft genommen hat.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40169871","since":"2015-05-01","amended_by":"BGBl. I Nr. 52/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40217688","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Meldepflicht und Ausnahmen von der Meldepflicht**
 § 2. (1) Wer in einer Wohnung oder in einem Beherbergungsbetrieb Unterkunft nimmt oder eine solche Unterkunft aufgibt, ist zu melden.
@@ -42,7 +42,7 @@ language_status: "official"
 - 1. denen in einer Wohnung nicht länger als zwei Monate unentgeltlich Unterkunft gewährt wird;
 - 2. die als Pfleglinge in einer Krankenanstalt aufgenommen sind;
 - 3. die als Minderjährige in Kinder-, Schüler-, Studenten-, Jugend- oder Sportheimen untergebracht sind;
-- 4. die als Angehörige des Bundesheeres, der Bundespolizei, der Zoll- oder Justizwache oder die im Rahmen eines Katastrophenhilfsdienstes in einer Gemeinschaftsunterkunft untergebracht sind.
+- 4. die als Angehörige des Bundesheeres, der Bundespolizei, der Justizwache oder die im Rahmen eines Katastrophenhilfsdienstes in einer Gemeinschaftsunterkunft untergebracht sind.
 (4) Wer zum Schutz vor Gefährdung seiner körperlichen Unversehrtheit, Freiheit oder sexuellen Selbstbestimmung in einer Wohnung einer Betreuungseinrichtung, die mit einer Gebietskörperschaft eine dem Schutzzweck entsprechende Kooperationsvereinbarung abgeschlossen hat, Unterkunft nimmt, kann an Stelle der Adresse dieser Unterkunft, an der Adresse der Betreuungseinrichtung angemeldet werden, wenn die Betreuungseinrichtung der Meldebehörde das Bestehen einer Kooperationsvereinbarung glaubhaft macht und die Unterkunftnahme des betroffenen Menschen durch die Unterschrift als Unterkunftgeber auf dem Meldezettel bestätigt. Diese Adresse gilt als Abgabestelle im Sinne des Zustellgesetzes, BGBl. Nr. 200/1982; für den betroffenen Menschen ist von Amts wegen eine Auskunftssperre zu verfügen oder zu verlängern.
 
 ## § 3

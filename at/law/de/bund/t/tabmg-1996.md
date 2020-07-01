@@ -214,12 +214,12 @@ zu leisten.
 an.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40190200","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 20","id":"NOR40218565","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Besetzungskommission**
 § 20. (1) Die Monopolverwaltung GmbH hat für die Mitwirkung bei der Bestellung von Tabaktrafikanten für jedes Bundesland eine Besetzungskommission zu bilden.
 (2) Dieser Besetzungskommission gehören je ein Vertreter
-- 1. des zuständigen Zollamtes, der rechtskundig sein muß,
+- 1. des Zollamts Österreich, der rechtskundig sein muss,
 - 2. der Monopolverwaltung GmbH,
 - 3. des Sozialministeriumservice,
 - 4. des Landesgremiums der Tabaktrafikanten und
@@ -241,13 +241,13 @@ an.
 - 5. einer im § 20 Abs. 1 Z 5 bezeichneten Organisation an.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40115338","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 22","id":"NOR40218566","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Gemeinsame Bestimmungen für Neuerrichtungsbeirat, Besetzungskommission und Besetzungsoberkommission**
 § 22. (1) Die Stellen, die zur Namhaftmachung von Mitgliedern des Neuerrichtungsbeirates, der Besetzungskommission und der Besetzungsoberkommission berufen sind, haben der Monopolverwaltung GmbH die ständigen Mitglieder und Ersatzmitglieder bekanntzugeben.
 (2) Die Mitglieder sind zur Verschwiegenheit über die Beratungen und Abstimmungen sowie über alle Umstände verpflichtet, die ihnen bei Ausübung ihrer Funktion zur Kenntnis gelangen und deren Geheimhaltung im Monopolinteresse oder im Interesse eines Bewerbers um eine Tabaktrafik oder eines Tabaktrafikanten gelegen ist. Der Vorsitzende kann einem Mitglied, das die Verschwiegenheitspflicht verletzt, das Stimmrecht aberkennen.
 (3) Die Sitzungen finden nach Bedarf statt. Sie sind nicht öffentlich. Die Monopolverwaltung GmbH hat die Sitzungen anzuberaumen und die ihr namhaft gemachten, in Betracht kommenden ständigen Mitglieder mindestens acht Tage vor jeder Sitzung unter Bekanntgabe der Tagesordnung schriftlich zu verständigen.
-(4) Den Vorsitz führt im Neuerrichtungsbeirat der Vertreter der Monopolverwaltung GmbH, in der Besetzungskommission das vom zuständigen Zollamt und in der Besetzungsoberkommission das vom Bundesministerium für Finanzen namhaft gemachte Mitglied. Beschlußfähigkeit ist gegeben, wenn mindestens der Vorsitzende und ein weiteres Mitglied anwesend sind. Die Beschlüsse werden mit Stimmenmehrheit gefaßt. Bei Stimmengleichheit entscheidet der Vorsitzende.
+(4) Den Vorsitz führt im Neuerrichtungsbeirat der Vertreter der Monopolverwaltung GmbH, in der Besetzungskommission das vom Zollamt Österreich und in der Besetzungsoberkommission das vom Bundesministerium für Finanzen namhaft gemachte Mitglied. Beschlußfähigkeit ist gegeben, wenn mindestens der Vorsitzende und ein weiteres Mitglied anwesend sind. Die Beschlüsse werden mit Stimmenmehrheit gefaßt. Bei Stimmengleichheit entscheidet der Vorsitzende.
 (5) Über jede Sitzung der Besetzungskommission und der Besetzungsoberkommission ist eine Niederschrift aufzunehmen. Hiezu kann als Schriftführer ein Mitarbeiter der Monopolverwaltung GmbH beigezogen werden. Für ihn gilt die Verschwiegenheitspflicht gemäß Abs. 2. Die Niederschrift hat jedenfalls die Namen der Teilnehmer, die Beratungsgegenstände, die Beschlüsse und Abstimmungsergebnisse sowie die wesentlichen Beschlußgründe zu enthalten. Sie ist vom Vorsitzenden und vom Schriftführer zu unterfertigen und bei der Monopolverwaltung GmbH aufzubewahren.
 (6) Personen, die Mitglieder der Besetzungskommission sind, dürfen der Besetzungsoberkommission nicht angehören. Dies gilt auch in Fällen, in denen eine Person als Mitglied der Besetzungskommission an einer Entscheidung mitgewirkt hat.
 (7) Die Mitglieder üben ihre Tätigkeit ehrenamtlich aus. Ein Aufwandsersatz gebührt nur nach Maßgabe der Vorschriften, die das Rechtsverhältnis zwischen dem Mitglied und der Stelle, von der es namhaft gemacht wurde, regeln. Die Mitglieder sind in ihrer Tätigkeit weisungsfrei.
@@ -557,10 +557,10 @@ Dieser Zuschlag ist jeweils dem Solidaritäts- und Strukturfonds für Tabaktrafi
 (3) Die im Abs. 1 bezeichneten Personen dürfen die Tabakerzeugnisse nur zu Preisen verkaufen, die um mindestens zehn Prozent über den Kleinverkaufspreisen liegen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40190061","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 41","id":"NOR40218570","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Befugnisse der Behörden**
-§ 41. (1) Die Zollbehörden sind befugt, bei Personen, von denen mit Grund anzunehmen ist, dass sie einer der Bestimmungen der §§ 5, 8 und 11 zuwidergehandelt haben, Nachschau zu halten; § 144 Abs. 2, § 145 Abs. 1 und § 146 der Bundesabgabenordnung, BGBl. Nr. 194/1961, gelten.
+§ 41. (1) Das Zollamt Österreich ist befugt, bei Personen, von denen mit Grund anzunehmen ist, dass sie einer der Bestimmungen der §§ 5, 8 und 11 zuwidergehandelt haben, Nachschau zu halten; § 144 Abs. 2, § 145 Abs. 1 und § 146 der Bundesabgabenordnung, BGBl. Nr. 194/1961, gelten.
 (2) Der Bundesminister für Finanzen kann in Angelegenheiten des Tabakmonopols, die in seine Zuständigkeit fallen, erforderliche Ermittlungen auch durch die ihm unterstellten Abgabenbehörden vornehmen lassen.
 
 ## § 42
