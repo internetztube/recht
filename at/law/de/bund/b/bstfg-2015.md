@@ -135,12 +135,12 @@ für jedes Mitglied des Aufsichtsorgans (§ 21),
 (2) Bei Sacheinlagen ist durch Vorlage einer Bestätigung eines Wirtschaftsprüfers, einer Wirtschaftsprüfungsgesellschaft oder eines Revisors im Sinne des § 13 des Genossenschaftsrevisionsgesetzes 1997, BGBl. I Nr. 127/1997, nachzuweisen, dass den Anforderungen des Abs. 1 Z 3 entsprochen wird.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40178246","since":"2016-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40217556","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Anzeige der Errichtung**
-§ 9. (1) Die Errichtung einer Stiftung oder eines Fonds ist vom Gründer dem Finanzamt Wien 1/23 durch Vorlage einer dem § 7 entsprechenden Gründungserklärung sowie der Bestätigung gemäß § 8 Abs. 2 anzuzeigen.
-(2) Das Finanzamt Wien 1/23 hat die Gründungserklärung dahingehend zu prüfen, ob diese den Anforderungen des § 41 BAO entspricht. Dies ist vom Finanzamt Wien 1/23 innerhalb von sechs Wochen nach Erfüllung aller durch das Finanzamt aufgetragenen Verbesserungsaufträge durch den Gründer bescheidmäßig festzustellen. Der Stiftungs- und Fondsbehörde ist eine Abschrift des stattgebenden Feststellungsbescheides samt Gründungserklärung und Bestätigung gemäß § 8 Abs. 2 zu übermitteln.
-(3) Entspricht die Gründungserklärung nicht den Anforderungen des § 41 BAO, hat das Finanzamt Wien 1/23 dies mit Bescheid festzustellen. Der Bescheid ist der Stiftungs- und Fondsbehörde zur Kenntnis zu bringen.
+§ 9. (1) Die Errichtung einer Stiftung oder eines Fonds ist vom Gründer dem Finanzamt für Großbetriebe durch Vorlage einer dem § 7 entsprechenden Gründungserklärung sowie der Bestätigung gemäß § 8 Abs. 2 anzuzeigen.
+(2) Das Finanzamt für Großbetriebe hat die Gründungserklärung dahingehend zu prüfen, ob diese den Anforderungen des § 41 BAO entspricht. Dies ist vom Finanzamt für Großbetriebe innerhalb von sechs Wochen nach Erfüllung aller durch das Finanzamt aufgetragenen Verbesserungsaufträge durch den Gründer bescheidmäßig festzustellen. Der Stiftungs- und Fondsbehörde ist eine Abschrift des stattgebenden Feststellungsbescheides samt Gründungserklärung und Bestätigung gemäß § 8 Abs. 2 zu übermitteln.
+(3) Entspricht die Gründungserklärung nicht den Anforderungen des § 41 BAO, hat das Finanzamt für Großbetriebe dies mit Bescheid festzustellen. Der Bescheid ist der Stiftungs- und Fondsbehörde zur Kenntnis zu bringen.
 (4) Für das Feststellungsverfahren gemäß Abs. 2 und 3 sind die Bestimmungen der BAO anzuwenden.
 
 ## § 10
