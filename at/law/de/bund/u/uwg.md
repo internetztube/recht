@@ -521,24 +521,24 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (3) Wer den Vorschriften nach §§ 27, 28a, 29, 31 und den Verordnungen nach § 32 zuwiderhandelt, kann unbeschadet der Strafverfolgung auf Unterlassung und bei Verschulden auf Schadenersatz in Anspruch genommen werden. Der Anspruch kann nur im ordentlichen Rechtsweg geltend gemacht werden. Die §§ 14 bis 18 und 20 bis 26 sind entsprechend anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12033608","since":"1984-11-23"} -->
+<!-- {"label":"§ 35","id":"NOR40218110","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-**6. Zurückbehaltung von Waren durch die Zollämter**
-§ 35. Die Zollämter können nach Maßgabe näherer, mit Verordnung zu erlassender Bestimmungen Waren, die einer auf Grund des § 32 erlassenen Verordnung nicht entsprechen, bei der Einfuhr oder Ausfuhr bis zur Verfügung der Bezirksverwaltungsbehörde zurückbehalten. (BGBl. Nr. 74/1971, Art. I Z 9)
+**6. Zurückbehaltung von Waren durch das Zollamt Österreich**
+§ 35. Das Zollamt Österreich kann nach Maßgabe näherer, mit Verordnung zu erlassender Bestimmungen Waren, die einer auf Grund des § 32 erlassenen Verordnung nicht entsprechen, bei der Einfuhr oder Ausfuhr bis zur Verfügung der Bezirksverwaltungsbehörde zurückbehalten.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12033609","since":"1984-11-23"} -->
+<!-- {"label":"§ 36","id":"NOR40218111","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 36. (1) Die Zollämter können nach Maßgabe näherer, mit Verordnung zu erlassender Bestimmungen Waren, die auf sich selbst oder auf ihrer Verpackung oder Umhüllung Bezeichnungen oder Aufschriften tragen, die falsche Angaben über die örtliche Herkunft oder die Beschaffenheit der Ware darstellen, auch wenn für sie eine auf Grund des § 32 erlassene Bezeichnungsvorschrift nicht besteht, bei der Einfuhr oder Ausfuhr zum Zwecke der Beseitigung der falschen Bezeichnung oder der Aufschrift bis zur Verfügung der Bezirksverwaltungsbehörde (Abs. 2) zurückbehalten. (BGBl. Nr. Nr. 74/1971, Art. I Z 9)
-(2) Die Beseitigung der Bezeichnung oder der Aufschrift wird von der Bezirksverwaltungsbehörde, in deren Bezirk die Ware zurückbehalten wurde, angeordnet und vollzogen. § 33 Abs. 3 bis 6 ist entsprechend anzuwenden. Die näheren Vorschriften über den von der Bezirksverwaltungsbehörde zu beobachtenden Vorgang werden mit Verordnung erlassen. (BGBl. Nr. 74/1971, Art. I Z 9)
+§ 36. (1) Das Zollamt Österreich kann nach Maßgabe näherer, mit Verordnung zu erlassender Bestimmungen Waren, die auf sich selbst oder auf ihrer Verpackung oder Umhüllung Bezeichnungen oder Aufschriften tragen, die falsche Angaben über die örtliche Herkunft oder die Beschaffenheit der Ware darstellen, auch wenn für sie eine auf Grund des § 32 erlassene Bezeichnungsvorschrift nicht besteht, bei der Einfuhr oder Ausfuhr zum Zwecke der Beseitigung der falschen Bezeichnung oder der Aufschrift bis zur Verfügung der Bezirksverwaltungsbehörde (Abs. 2) zurückbehalten.
+(2) Die Beseitigung der Bezeichnung oder der Aufschrift wird von der Bezirksverwaltungsbehörde, in deren Bezirk die Ware zurückbehalten wurde, angeordnet und vollzogen. § 33 Abs. 3 bis 6 ist entsprechend anzuwenden. Die näheren Vorschriften über den von der Bezirksverwaltungsbehörde zu beobachtenden Vorgang werden mit Verordnung erlassen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12033610","since":"1984-11-23"} -->
+<!-- {"label":"§ 37","id":"NOR40218112","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 37. (1) Das Zollamt hat dem über die Ware Verfügungsberechtigten die Gelegenheit zu geben, innerhalb angemessener Frist den für die Zurückbehaltung auf Grund der §§ 35 und 36 ursächlichen Mangel zu beheben. (BGBl. Nr. 120/1980, Art. I Z 16)
-(2) Wird der Mangel rechtzeitig behoben, so ist die Ware freizugeben. Anderenfalls ist die Zurückbehaltung unverzüglich der Bezirksverwaltungsbehörde, in deren Bezirk die Ware zurückbehalten wurde, unter Mitteilung des Sachverhaltes anzuzeigen. (BGBl. Nr. 120/1980, Art. I Z 16)
-(3) Die Bezirksverwaltungsbehörde hat von den über eine solche Anzeige getroffenen Verfügungen das Zollamt, das die Ware zurückbehalten hat, sofort in Kenntnis zu setzen. (BGBl. Nr. 74/1971, Art. I Z 9; BGBl. Nr. 120/1980, Art. I Z 17)
-(4) Die Anwendung der Bestimmungen über die Bestrafung der Zollzuwiderhandlungen bleibt unberührt. (BGBl. Nr. 120/1980, Art. I Z 17)
+§ 37. (1) Das Zollamt Österreich hat dem über die Ware Verfügungsberechtigten die Gelegenheit zu geben, innerhalb angemessener Frist den für die Zurückbehaltung auf Grund der §§ 35 und 36 ursächlichen Mangel zu beheben.
+(2) Wird der Mangel rechtzeitig behoben, so ist die Ware freizugeben. Anderenfalls ist die Zurückbehaltung unverzüglich der Bezirksverwaltungsbehörde, in deren Bezirk die Ware zurückbehalten wurde, unter Mitteilung des Sachverhaltes anzuzeigen.
+(3) Die Bezirksverwaltungsbehörde hat von den über eine solche Anzeige getroffenen Verfügungen das Zollamt Österreich, das die Ware zurückbehalten hat, sofort in Kenntnis zu setzen.
+(4) Die Anwendung der Bestimmungen über die Bestrafung der Zollzuwiderhandlungen bleibt unberührt.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12033611","since":"1984-11-23"} -->
