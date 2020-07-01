@@ -368,7 +368,7 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
 (4) Im Finanzplan ist die Rücklage und deren Dotierung entsprechend vorzusehen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40212700","since":"2018-12-29","amended_by":"BGBl. I Nr. 112/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40217565","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Amtshilfe**
 § 21. (1) Alle Organe des Bundes, der Länder und der Gemeinden sind im Rahmen ihres gesetzlichen Wirkungsbereiches zur Hilfeleistung an die FMA verpflichtet. Dies gilt auch für den Hauptverband der Sozialversicherungsträger (Anm. 1), soweit die von diesem erteilten Auskünfte für die von der FMA zu führenden Verwaltungsverfahren und Verwaltungsstrafverfahren erforderlich sind.
@@ -381,7 +381,7 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
 - 6. die E-Control GmbH,
 - 7. die Bundeswettbewerbsbehörde,
 - 8. das zuständige Börseunternehmen nach dem BörseG 2018.
-(3) Eine Amtshilfeleistung der FMA an Organe der Finanzverwaltung, insbesondere gemäß § 158 Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, findet nicht statt.
+(3) Eine Amtshilfeleistung der FMA gegenüber der Finanzverwaltung erfolgt unbeschadet des Abs. 2 Z 2 nur im Zusammenhang mit Finanzstrafverfahren.
 (4) Die Organe des öffentlichen Sicherheitsdienstes haben der FMA über deren Ersuchen zur Sicherung der Aufsichtsbefugnisse gemäß § 2 im Rahmen ihres gesetzlichen Wirkungsbereiches Hilfe zu leisten, wenn ansonsten die Vereitelung der angeordneten Maßnahmen droht.
 (5) Die Finanzprokuratur kann die FMA über deren Ersuchen entgeltlich vertreten.
 (6) Die Oesterreichische Nationalbank kann sich zur Vornahme der ihr gemeinschaftsrechtlich übertragenen, in den Aufgabenbereich des Europäischen Systems der Zentralbanken (ESZB) fallenden Überprüfungen im Einvernehmen mit der FMA auch der Prüforgane der FMA bedienen, wenn hierdurch das Verfahren wesentlich vereinfacht oder beschleunigt wird oder wenn dies im Interesse der Zweckmäßigkeit, Einfachheit, Raschheit oder Kostenersparnis gelegen ist.
