@@ -1720,7 +1720,7 @@ abgegeben werden.
 (3) Bei der Abgabe nach Abs. 1 Z 3 und 4 ist dem Verbraucher oder Anwender ein Begleitpapier zu übergeben, das den Text der Kennzeichnung (§§ 17 und 17a) und der Gebrauchsinformation (§§ 16 und 16a) enthalten muss.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40148016","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+<!-- {"label":"§ 62","id":"NOR40217631","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **VII. ABSCHNITT**
 **Betriebsvorschriften**
@@ -1758,7 +1758,7 @@ Das Bundesamt für Sicherheit im Gesundheitswesen hat unter Bedachtnahme auf die
 - 10. Dienstbereitschaft für Arzneimittel-Großhändler und Arzneimittel-Vollgroßhändler,
 - 11. Lager- und Vorratshaltung sowie Transport,
 - 12. Rücknahme, Kennzeichnung, Aussonderung oder Vernichtung von nicht verkehrsfähigen Arzneimitteln.
-(3a) In der Verordnung gemäß Abs. 1 kann der Bundesminister für Gesundheit im Einvernehmen mit dem Bundesminister für Finanzen zur Umsetzung unionsrechtlicher Vorschriften zollamtliche Überwachungsmaßnahmen bei der Einfuhr und Ausfuhr von Wirkstoffen erlassen, um sicherzustellen, dass diese der Guten Herstellungs- und Vertriebspraxis für Wirkstoffe entsprechen. Dabei kann auch vorgesehen werden, welche Wirkstoffe im Sinne der Verordnung (EWG) Nr. 2658/87 über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif, ABl. Nr. L 256 vom 07. 09. 1987 S 1, zuletzt geändert durch die Durchführungsverordnung (EU) Nr. 155/2012, ABl. Nr. L 50 vom 23.02.2012 S. 1, für die Überwachung durch die Zollämter in Frage kommen.
+(3a) In der Verordnung gemäß Abs. 1 kann der Bundesminister für Gesundheit im Einvernehmen mit dem Bundesminister für Finanzen zur Umsetzung unionsrechtlicher Vorschriften zollamtliche Überwachungsmaßnahmen bei der Einfuhr und Ausfuhr von Wirkstoffen erlassen, um sicherzustellen, dass diese der Guten Herstellungs- und Vertriebspraxis für Wirkstoffe entsprechen. Dabei kann auch vorgesehen werden, welche Wirkstoffe im Sinne der Verordnung (EWG) Nr. 2658/87 über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif, ABl. Nr. L 256 vom 07. 09. 1987 S 1, zuletzt geändert durch die Durchführungsverordnung (EU) Nr. 155/2012, ABl. Nr. L 50 vom 23.02.2012 S. 1, für die Überwachung durch das Zollamt Österreich in Frage kommen.
 (4) Der Bundesminister für Gesundheit und Frauen kann weiters durch Verordnung nähere Bestimmungen hinsichtlich der Anforderungen an Arzneimittel-Vollgroßhändler erlassen, insbesondere hinsichtlich der ausreichenden Lagerhaltung, Sortimentgestaltung, Versorgungsbereitschaft, Versorgungsintensität, Versorgungsregelmäßigkeit und Betriebspflichten unter Berücksichtigung des zu versorgenden Gebietes. Dabei kann auch ein Verfahren zu deren Anerkennung vorgesehen werden.
 
 ## § 62a
