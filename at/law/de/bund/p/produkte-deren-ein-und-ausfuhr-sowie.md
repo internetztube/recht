@@ -64,22 +64,22 @@ begeht ein Finanzvergehen und ist von der Finanzstrafbehörde mit Geldstrafe bis
 (6) Auf die Finanzvergehen nach Abs. 1 und 2 sind die Bestimmungen über Strafschärfung bei Rückfall gemäß § 41 FinStrG mit der Maßgabe anzuwenden, dass sich der Rückfall nur auf diese Tatbestände bezieht.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40116587","since":"2010-03-27"} -->
+<!-- {"label":"§ 6","id":"NOR40217656","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Vereinfachte Strafverfügung**
-§ 6. (1) Mit vereinfachter Strafverfügung können die Zollämter nach Maßgabe des § 146 FinStrG über Finanzvergehen nach § 5 Abs. 1 und 3, wenn der gemeine Wert der Produkte 3 000 Euro nicht übersteigt, erkennen und mit Geldstrafe bis zu der in § 146 Abs. 1 FinStrG genannten Höhe bestrafen. Neben der genannten Strafe ist auf Verfall zu erkennen.
+§ 6. (1) Mit vereinfachter Strafverfügung kann das Zollamt Österreich nach Maßgabe des § 146 FinStrG über Finanzvergehen nach § 5 Abs. 1 und 3, wenn der gemeine Wert der Produkte 3 000 Euro nicht übersteigt, erkennen und mit Geldstrafe bis zu der in § 146 Abs. 1 FinStrG genannten Höhe bestrafen. Neben der genannten Strafe ist auf Verfall zu erkennen.
 (2) Hat jemand durch dieselbe Tat Finanzvergehen im Sinne des Abs. 1 und geringfügige Finanzvergehen im Sinne des § 146 FinStrG begangen, so kann mit Zustimmung des Beschuldigten über alle Finanzvergehen mit vereinfachter Strafverfügung gemäß § 146 FinStrG erkannt werden. Das im § 146 Abs. 1 FinStrG vorgesehene Höchstausmaß der Geldstrafe kann dabei um die Hälfte überschritten werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40116588","since":"2010-03-27"} -->
+<!-- {"label":"§ 7","id":"NOR40217657","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Behörden und Zuständigkeiten**
 § 7. (1) Die Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes und der in § 1 genannten Verordnungen und die Ermittlung bei Verstößen sind unbeschadet des § 6 Abs. 1 des Zollrecht-Durchführungsgesetzes Aufgaben der Zollverwaltung, sofern sich aus den Bestimmungen dieses Bundesgesetzes nicht anderes ergibt.
 (2) In den Fällen des Abs. 1
 - 1. findet die Zollaufsicht nach Maßgabe des Abschnittes C des Zollrechts-Durchführungsgesetzes (ZollR-DG), BGBl. Nr. 659/1994 Anwendung, soweit in diesem Bundesgesetz oder in den § 1 Z 1 und 2 genannten Vorschriften nicht besondere Regelungen getroffen werden,
 - 2. unterliegen die Produkte der zollamtlichen Überwachung gemäß § 17 ZollR-DG und
-- 3. haben die Zollämter und die Zollorgane das Zollrecht (§ 2 Abs. 1 ZollR-DG) anzuwenden.
-(3) Zur Durchführung des Finanzstrafverfahrens für die in § 5 genannten Finanzvergehen sind die in § 58 Abs. 1 lit. a FinStrG genannten Zollämter zuständig, wenn diese Finanzvergehen in ihrem Bereich begangen oder entdeckt worden sind.
+- 3. haben das Zollamt Österreich und die Zollorgane das Zollrecht (§ 2 Abs. 1 ZollR-DG) anzuwenden.
+(3) Zur Durchführung des Finanzstrafverfahrens für die in § 5 genannten Finanzvergehen ist das Zollamt Österreich als Finanzstrafbehörde zuständig.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40116589","since":"2010-03-27"} -->

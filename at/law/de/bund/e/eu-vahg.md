@@ -13,13 +13,13 @@ language_status: "official"
 # EU-Vollstreckungsamtshilfegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40133609","since":"2012-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40217595","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Anwendungsbereich und anzuwendendes Recht**
 § 1. (1) Dieses Bundesgesetz regelt die Durchführung der Amtshilfe zwischen Österreich und den anderen Mitgliedstaaten der Europäischen Union (Mitgliedstaaten) bei der Vollstreckung der in den Mitgliedstaaten entstandenen Abgabenansprüche auf Grund der Richtlinie 2010/24/EU über die Amtshilfe bei der Beitreibung von Forderungen in Bezug auf bestimmte Steuern, Abgaben und sonstige Maßnahmen, ABl. Nr. L 84 vom 31.03.2010 S. 1 (im Folgenden: Beitreibungsrichtlinie).
-(2) Abgabenansprüche im Sinne dieses Bundesgesetzes sind Steuern und Abgaben aller Art, die von einem Mitgliedstaat oder dessen gebiets- oder verwaltungsmäßigen Gliederungseinheiten, einschließlich der lokalen Behörden, oder für diesen oder diese oder für die Europäische Union erhoben werden, ausgenommen Einfuhr- und Ausfuhrabgaben sowie die Einfuhrumsatzsteuer, soweit diese von den Zollämtern erhoben wird.
+(2) Abgabenansprüche im Sinne dieses Bundesgesetzes sind Steuern und Abgaben aller Art, die von einem Mitgliedstaat oder dessen gebiets- oder verwaltungsmäßigen Gliederungseinheiten, einschließlich der lokalen Behörden, oder für diesen oder diese oder für die Europäische Union erhoben werden, ausgenommen Einfuhr- und Ausfuhrabgaben sowie die Einfuhrumsatzsteuer, soweit diese vom Zollamt Österreich erhoben wird.
 (3) Der Anwendungsbereich dieses Bundesgesetzes umfasst auch:
 - 1. Geldstrafen, Geldbußen, Gebühren und Zuschläge in Bezug auf Abgabenansprüche, für deren Vollstreckung gemäß Abs. 1 um Amtshilfe ersucht werden kann und die von den für die Erhebung der betreffenden Steuern oder Abgaben oder die Durchführung der dafür erforderlichen behördlichen Ermittlungen zuständigen Behörden verhängt oder von Verwaltungsorganen oder Gerichten auf Antrag dieser Behörden bestätigt wurden;
 - 2. Gebühren für Bescheinigungen und ähnliche Dokumente, die in Zusammenhang mit Verwaltungsverfahren in Bezug auf Steuern oder Abgaben ausgestellt werden;
@@ -57,20 +57,19 @@ language_status: "official"
 (3) Der Bund leistet auf Ersuchen eines Landes oder einer Gemeinde Amtshilfe nach Maßgabe dieses Bundesgesetzes bei der Vollstreckung von Landes- und Gemeindeabgaben. Amtshilfeersuchen im Sinne der §§ 5, 9, 11 und 13 der Landes- oder Gemeindebehörden sind an das zentrale Verbindungsbüro zu übermitteln.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40133612","since":"2012-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40217596","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Vollstreckungsbehörden**
 § 4. Vollstreckungsbehörden im Sinne dieses Bundesgesetzes sind:
 - 1. die Finanzämter in Bezug auf Abgabenansprüche betreffend
   - a) Steuern vom Einkommen, Ertrag oder Vermögen,
-  - b) Umsatzsteuern, ausgenommen die Einfuhrumsatzsteuer, soweit diese von den Zollämtern erhoben wird,
-  - c) sonstige Steuern und Abgaben im Sinne des § 1 Abs. 2, soweit nicht die Zollämter zuständig sind,
+  - b) Umsatzsteuern, ausgenommen die Einfuhrumsatzsteuer, soweit diese vom Zollamt Österreich erhoben wird,
+  - c) sonstige Steuern und Abgaben im Sinne des § 1 Abs. 2, soweit nicht das Zollamt Österreich zuständig ist,
   - d) sonstige Ansprüche im Sinne des § 1 Abs. 3, soweit sie mit den in lit. a bis c genannten Abgabenansprüchen zusammenhängen;
-- 2. die Zollämter in Bezug auf folgende Abgabenansprüche:
+- 2. das Zollamt Österreich in Bezug auf folgende Abgabenansprüche:
   - a) Verbrauchsteuern, soweit sie nicht auf Ebene der gebiets- oder verwaltungsmäßigen Gliederungseinheiten eines Mitgliedstaates erhoben werden,
   - b) sonstige Steuern, deren Festsetzung, Erhebung oder Vollstreckung in die Zuständigkeit der Zollverwaltung fallen,
   - c) sonstige Ansprüche im Sinne des § 1 Abs. 3, soweit sie mit den in lit. a und b genannten Abgabenansprüchen zusammenhängen.
-Die örtliche Zuständigkeit richtet sich sinngemäß nach dem 2. und 3. Hauptstück des 3. Teils des Abgabenverwaltungsorganisationsgesetzes 2010 (AVOG 2010), BGBl. I Nr. 9/2010 in der jeweils geltenden Fassung.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40133613","since":"2012-01-01"} -->
