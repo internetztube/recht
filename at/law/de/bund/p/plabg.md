@@ -170,36 +170,3 @@ soweit ihnen dessen Tätigkeit gemäß Abs. 1 zuzurechnen ist.
 (4) § 3 Z 1, § 4 Z 1, § 5, § 6 Z 1, § 10, § 11 und § 12, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 (5) § 3 Z 1, § 5, § 6 Z 1, § 10, § 11 und § 12, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten nicht in Kraft.
 (6) Das Inhaltsverzeichnis, die Überschriften zu Abschnitt 1 und Abschnitt 5 und die §§ 1 bis 16 samt Überschriften, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2020, treten mit 1. Juli 2020 in Kraft. § 5, § 11, § 13 und § 22 samt Überschriften treten mit Ablauf des 30. Juni 2020 außer Kraft.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR40210424","since":"2020-01-01"} -->
-
-**Begriffsbestimmung**
-§ 22. Unter Erhebung im Sinne dieses Bundesgesetzes sind alle der Durchführung der Abgabenvorschriften und der sozialversicherungsrechtlichen Vorschriften dienenden behördlichen Maßnahmen zu verstehen.
-
-## § 23
-<!-- {"label":"§ 23","id":"NOR40210425","since":"2020-01-01"} -->
-
-**Geschlechtsneutrale Bezeichnung**
-§ 23. Die in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen sind geschlechtsneutral zu verstehen.
-
-## § 24
-<!-- {"label":"§ 24","id":"NOR40210426","since":"2020-01-01"} -->
-
-**Verweise auf andere Bundesgesetze**
-§ 24. Wenn in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-
-## § 25
-<!-- {"label":"§ 25","id":"NOR40210427","since":"2020-01-01"} -->
-
-**Vollziehung**
-§ 25. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR40217666","since":"2020-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
-
-**Inkrafttreten**
-§ 26. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2020 in Kraft; dies gilt nicht für die §§ 7 bis 9, die mit dem der Kundmachung folgenden Tag in Kraft treten.
-(2) Zum 31. Dezember 2019 noch nicht abgeschlossene gemeinsame Prüfungen lohnabhängiger Abgaben, die vom Finanzamt der Betriebsstätte (§ 81 EStG 1988) oder einer Gebietskrankenkasse beauftragt wurden, sind vom Prüfdienst für lohnabhängige Abgaben und Beiträge fortzuführen. Die Wirksamkeit des bereits erteilten Prüfungsauftrages bleibt unberührt.
-(3) Für zum 31. Dezember 2019 noch nicht abgeschlossene gemeinsame Prüfungen lohnabhängiger Abgaben, die von der Versicherungsanstalt für Eisenbahnen und Bergbau beauftragt wurden, sind die vor Inkrafttreten dieses Bundesgesetzes für gemeinsame Prüfungen lohnabhängiger Abgaben geltenden Bestimmungen weiterhin anzuwenden.
-(4) § 3 Z 1, § 4 Z 1, § 5, § 6 Z 1, § 10, § 11 und § 12, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
