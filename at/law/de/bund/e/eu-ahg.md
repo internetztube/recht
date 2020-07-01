@@ -13,12 +13,12 @@ language_status: "official"
 # EU-Amtshilfegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40205408","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40218392","since":"2020-07-01","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Anwendungsbereich und anzuwendendes Recht**
-§ 1. (1) Dieses Bundesgesetz regelt die Durchführung der Amtshilfe zwischen Österreich und den anderen Mitgliedstaaten der Europäischen Union (Mitgliedstaaten) beim Austausch von Informationen, die für die Anwendung und Durchsetzung des innerstaatlichen Rechts der Mitgliedstaaten über die in Abs. 2 genannten Steuern auf Grund der Richtlinie 2011/16/EU über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung und zur Aufhebung der Richtlinie 77/799/EWG, ABl. Nr. L 64 vom 11.03.2011 S. 1, zuletzt geändert durch die Richtlinie (EU) 2016/2258, ABl. Nr. L 342 vom 16.12.2016 S. 1 (im Folgenden: Amtshilferichtlinie), voraussichtlich erheblich sind. Soweit in diesem Bundesgesetz, ausgenommen in § 4 Abs. 6, auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+§ 1. (1) Dieses Bundesgesetz regelt die Durchführung der Amtshilfe zwischen Österreich und den anderen Mitgliedstaaten der Europäischen Union (Mitgliedstaaten) beim Austausch von Informationen, die für die Anwendung und Durchsetzung des innerstaatlichen Rechts der Mitgliedstaaten über die in Abs. 2 genannten Steuern auf Grund der Richtlinie 2011/16/EU über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung und zur Aufhebung der Richtlinie 77/799/EWG, ABl. Nr. L 64 vom 11.03.2011 S. 1, zuletzt geändert durch die Richtlinie (EU) 2018/822, ABl. Nr. L 139 vom 05.06.2018 S. 1 (im Folgenden: Amtshilferichtlinie), voraussichtlich erheblich sind. Soweit in diesem Bundesgesetz, ausgenommen in § 4 Abs. 6, auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Steuern im Sinne dieses Bundesgesetzes sind Steuern aller Art, die von einem oder für einen Mitgliedstaat oder dessen gebiets- oder verwaltungsmäßigen Gliederungseinheiten, einschließlich der lokalen Behörden, erhoben werden.
 (3) Ungeachtet des Abs. 2 gilt dieses Bundesgesetz nicht für
 - 1. die Umsatzsteuer;
@@ -123,7 +123,7 @@ Die grenzüberschreitende Transaktion kann unter anderem Investitionen, die Bere
 (2) Das zentrale Verbindungsbüro stellt ein Ersuchen gemäß Abs. 1 nur unter der Voraussetzung, dass die zuständigen Abgabenbehörden die üblichen Informationsquellen ausgeschöpft haben, die ihnen zur Erlangung der erbetenen Informationen zur Verfügung stehen, ohne dabei die Erreichung des Ziels zu gefährden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40185982","since":"2016-08-02","amended_by":"BGBl. I Nr. 77/2016"} -->
+<!-- {"label":"§ 7","id":"NOR40218393","since":"2020-07-01","amended_by":"BGBl. I Nr. 91/2019"} -->
 
 **3. Abschnitt**
 **Weiterer Informationsaustausch**
@@ -138,6 +138,7 @@ Die grenzüberschreitende Transaktion kann unter anderem Investitionen, die Bere
 (3) Die näheren Einzelheiten des in Abs. 1 vorgesehenen verpflichtenden automatischen Informationsaustausches werden durch Verordnung des Bundesministers für Finanzen bestimmt.
 (4) Die Durchführung des durch die Richtlinie 2014/107/EU zur Änderung der Richtlinie 2011/16/EU bezüglich der Verpflichtung zum automatischen Austausch von Informationen im Bereich der Besteuerung, ABl. Nr. L 359 vom 16.12.2014 S. 1, eingeführten verpflichtenden automatischen Informationsaustausches zur Umsetzung des globalen Standards für den automatischen Informationsaustausch über Finanzkonten in Steuersachen richtet sich nach den Bestimmungen des Gemeinsamer Meldestandard-Gesetzes – GMSG, BGBl. I Nr. 116/2015.
 (5) Die Durchführung des durch die Richtlinie (EU) 2016/881 zur Änderung der Richtlinie 2011/16/EU bezüglich der Verpflichtung zum automatischen Austausch von Information im Bereich der Besteuerung, ABl. Nr. L 146 vom 03.06.2016 S. 8, eingeführten verpflichtenden automatischen Austauschs der länderbezogenen Berichte richtet sich nach den Bestimmungen des Verrechnungspreisdokumentationsgesetzes – VPDG, BGBl. I Nr. 77/2016.
+(6) Die Durchführung des durch die Richtlinie (EU) 2018/822 zur Änderung der Richtlinie 2011/16/EU bezüglich der Verpflichtung zum automatischen Austausch von Informationen im Bereich der Besteuerung, ABl. Nr. L 139 vom 05.06.2018, eingeführten verpflichtenden automatischen Informationsaustauschs im Bereich der Besteuerung über meldepflichtige grenzüberschreitende Gestaltungen richtet sich nach den Bestimmungen des EU-Meldepflichtgesetzes – EU-MPfG, BGBl. I Nr. 91/2019.
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR40185984","since":"2016-08-02","amended_by":"BGBl. I Nr. 77/2016"} -->
