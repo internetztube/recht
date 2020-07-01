@@ -13,7 +13,7 @@ language_status: "official"
 # Prüfung lohnabhängiger Abgaben und Beiträge
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40210403","since":"2020-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40223752","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **1. Abschnitt**
 **Prüfdienst für lohnabhängige Abgaben und Beiträge**
@@ -21,14 +21,14 @@ language_status: "official"
 § 1. Der Bundesminister für Finanzen hat einen Prüfdienst für lohnabhängige Abgaben und Beiträge (PLAB) einzurichten. Der Wirkungsbereich des Prüfdienstes für lohnabhängige Abgaben und Beiträge erstreckt sich auf das gesamte Bundesgebiet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40210404","since":"2020-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40223753","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Organisation**
 § 2. (1) Die Leitung des Prüfdienstes für lohnabhängige Abgaben und Beiträge erfolgt durch den Vorstand. Ihm obliegt insbesondere die organisatorische, personelle, wirtschaftliche und finanzielle Leitung.
 (2) Dem Vorstand können für die fachliche Leitung Fachvorstände zur Seite gestellt werden. Einer der Fachvorstände hat im Fall der Verhinderung des Vorstandes dessen Aufgaben als sein Stellvertreter wahrzunehmen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40210405","since":"2020-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40223754","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Aufgaben**
 § 3. Dem Prüfdienst für lohnabhängige Abgaben und Beiträge obliegt
@@ -36,7 +36,7 @@ language_status: "official"
 - 2. die Durchführung von allgemeinen Aufsichts- und Erhebungsmaßnahmen nach Maßgabe des § 5 Abs. 1 und 2.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40210406","since":"2020-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40224509","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Prüfung lohnabhängiger Abgaben und Beiträge**
 § 4. Die Prüfung lohnabhängiger Abgaben und Beiträge stellt eine Außenprüfung gemäß § 147 der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, dar und umfasst
@@ -45,7 +45,7 @@ language_status: "official"
 - 3. die Kommunalsteuerprüfung gemäß § 14 des Kommunalsteuergesetzes 1993, BGBl. Nr. 819/1993.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40210407","since":"2020-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40223756","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Allgemeine Aufsichts- und Erhebungsmaßnahmen**
 § 5. (1) Die Organe des Prüfdienstes für lohnabhängige Abgaben und Beiträge sind berechtigt, für Zwecke der Erhebung von lohnabhängigen Abgaben und Beiträgen die allgemeinen Aufsichts- und Erhebungsmaßnahmen gemäß § 143 bis § 146 BAO und gemäß § 42 und § 43 ASVG durchzuführen.
@@ -57,7 +57,7 @@ durchzuführen.
 (3) Die Organe des Prüfdienstes für lohnabhängige Abgaben und Beiträge sind berechtigt, für die Erfüllung ihrer Aufgaben (§ 3) die Befugnisse gemäß § 12 des Abgabenverwaltungsorganisationsgesetzes 2010, BGBl. I Nr. 9/2010, wahrzunehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40210408","since":"2020-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40223757","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Zurechnung**
 § 6. Das Organ des Prüfdienstes für lohnabhängige Abgaben und Beiträge wird
@@ -68,7 +68,7 @@ durchzuführen.
 - 2. bei der Durchführung von allgemeinen Aufsichts- und Erhebungsmaßnahmen als Organ der mit der Einhebung der betreffenden Abgaben oder Beiträge betrauten Stelle tätig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40210409","since":"2018-12-23"} -->
+<!-- {"label":"§ 7","id":"NOR40223758","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **2. Abschnitt**
 **Prüfungsbeirat beim Bundesminister für Finanzen**
@@ -86,7 +86,7 @@ durchzuführen.
 (5) Der Vorsitzende und der Stellvertreter des Vorsitzenden werden für die Dauer von fünf Jahren bestellt. Eine Wiederbestellung ist nur einmal zulässig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40210410","since":"2018-12-23"} -->
+<!-- {"label":"§ 8","id":"NOR40223759","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Aufgaben des Prüfungsbeirats**
 § 8. (1) Dem Prüfungsbeirat obliegen
@@ -97,7 +97,7 @@ durchzuführen.
 (2) Für den Zeitraum ab 1. April 2019 bis 31. Dezember 2019 obliegt dem Prüfungsbeirat die unterstützende Mitwirkung im Zusammenhang mit der Planung und Vorbereitung der Zuweisung der von § 15 Abs. 1 erfassten Bediensteten. Für diesen Zeitraum gilt § 7 mit der Maßgabe, dass an die Stelle der Vertreter der Österreichischen Gesundheitskasse die Vertreter des Hauptverbandes der Österreichischen Sozialversicherungsträger treten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40210411","since":"2018-12-23"} -->
+<!-- {"label":"§ 9","id":"NOR40223760","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Sitzungen des Prüfungsbeirats**
 § 9. (1) Der Prüfungsbeirat tritt mindestens zweimal jährlich zusammen. Der Vorsitzende beruft die Sitzungen ein. Im Fall der Verhinderung des Vorsitzenden obliegt die Einberufung dem Stellvertreter des Vorsitzenden.
@@ -108,7 +108,7 @@ durchzuführen.
 (6) Die Tätigkeit der Mitglieder des Prüfungsbeirats ist ehrenamtlich. Die Mitglieder haben gegenüber der sie entsendenden Institution Anspruch auf Ersatz der ihnen aus ihrer Tätigkeit im Prüfungsbeirat erwachsenden Barauslagen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40210412","since":"2020-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40223761","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **3. Abschnitt**
 **Verfahren**
@@ -118,7 +118,7 @@ durchzuführen.
 (3) Das Finanzamt der Betriebsstätte (§ 81 EStG 1988), die Österreichische Gesundheitskasse und die Gemeinden sind an das Prüfungsergebnis nicht gebunden. Soll in einer Erledigung von den Sachverhaltsfeststellungen des Prüfdienstes für lohnabhängige Abgaben und Beiträge abgewichen werden, ist dies dem Prüfdienst für lohnabhängige Abgaben und Beiträge vor der Erledigung mitzuteilen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40210413","since":"2020-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40223762","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Anforderungsrecht**
 § 11. Der Prüfdienst für lohnabhängige Abgaben und Beiträge hat auf Anforderung der Österreichischen Gesundheitskasse eine Sozialversicherungsprüfung oder auf Anforderung einer Gemeinde eine Kommunalsteuerprüfung durchzuführen (Anm. 1).
@@ -135,7 +135,7 @@ Der Verfassungsgerichtshof hat mit am 13. Dezember 2019 mündlich verkündetem E
 Vgl. BGBl. I Nr. 5/2020)
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40210414","since":"2020-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40223764","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Informationsaustausch**
 § 12. (1) Der Prüfdienst für lohnabhängige Abgaben und Beiträge hat das Finanzamt der Betriebsstätte (§ 81 EStG 1988) hinsichtlich der Lohnsteuerprüfung, die Österreichische Gesundheitskasse hinsichtlich der Sozialversicherungsprüfung und die jeweils einhebungsberechtigte Gemeinde hinsichtlich der Kommunalsteuerprüfung elektronisch
@@ -146,13 +146,13 @@ Vgl. BGBl. I Nr. 5/2020)
 (3) Dem Prüfdienst für lohnabhängige Abgaben und Beiträge sind für Zwecke der Erfüllung der Aufgaben gemäß § 3 vom Finanzamt der Betriebsstätte (§ 81 EStG 1988) alle für die Erhebung von lohnabhängigen Abgaben, von der Österreichischen Gesundheitskasse alle für das Versicherungsverhältnis und die Beitragsentrichtung und von den Gemeinden alle für die Erhebung der Kommunalsteuer bedeutsamen Daten elektronisch zur Verfügung zu stellen. Daten, die mit an Sicherheit grenzender Wahrscheinlichkeit nicht mehr benötigt werden, sind möglichst rasch zu löschen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40210415","since":"2020-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40223765","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Revision**
 § 13. Der Bundesminister für Finanzen ist berechtigt, gegen Entscheidungen des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide, denen eine Prüfung lohnabhängiger Abgaben und Beiträge vorausgegangen ist, Revision an den Verwaltungsgerichtshof zu erheben. Das Bundesverwaltungsgericht hat Ausfertigungen solcher Entscheidungen unverzüglich dem Bundesminister für Finanzen zu übermitteln.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40210416","since":"2020-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40223766","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **4. Abschnitt**
 **Datenschutz**
@@ -160,7 +160,7 @@ Vgl. BGBl. I Nr. 5/2020)
 § 14. Die Verarbeitung personenbezogener Daten (insbesondere die gemäß § 12 Abs. 3 erlangten personenbezogenen Daten sowie die Versicherungsnummer gemäß § 31 Abs. 4 Z 1 ASVG) durch den Prüfdienst für lohnabhängige Abgaben und Beiträge ist zulässig, wenn sie für Zwecke der Erfüllung der Aufgaben gemäß § 3, für den Informationsaustausch gemäß § 12 Abs. 1 oder sonst zur Erfüllung seiner Aufgaben oder in Ausübung öffentlicher Gewalt, die ihm übertragen wurde, erforderlich ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40210417","since":"2020-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40223763","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **5. Abschnitt**
 **Personal**
@@ -181,43 +181,11 @@ werden von der Österreichischen Gesundheitskasse nach Maßgabe der Abs. 3 bis 8
 (8) Auf Schäden, die von einem zugewiesenen Bediensteten verursacht werden, kommen die Bestimmungen des Dienstnehmerhaftpflichtgesetzes, BGBl. Nr. 80/1965, des Organhaftpflichtgesetzes – OrgHG, BGBl. Nr. 181/1967, und des Amtshaftungsgesetzes – AHG, BGBl. Nr. 20/1949, zur Anwendung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40210418","since":"2020-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40223767","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
 
 **Personalaufwand**
 § 16. (1) Die Anzahl und Qualifikation der gemäß § 15 Abs. 1 dem Bund zugewiesenen Bediensteten richtet sich nach der Anzahl und Qualifikation der Bediensteten der Österreichischen Gesundheitskasse, die zum Stichtag 1. Oktober 2018 als Bedienstete einer Gebietskrankenkasse im Bereich der Gemeinsamen Prüfung aller lohnabhängigen Abgaben – GPLA sowie im Competence Center GPLA (CCGPLA) tätig sind.
 (2) Zu der Anzahl nach Abs. 1 zum Stichtag 1. Oktober 2018 sind auch Bedienstete einzurechnen, die im Zeitpunkt dieses Stichtages dem Bereich der Gemeinsamen Prüfung aller lohnabhängigen Abgaben – GPLA sowie dem Competence Center GPLA (CCGPLA) angehörten und insbesondere karenziert sind oder gemäß den §§ 3 und 5 des Mutterschutzgesetzes 1979 nicht beschäftigt werden dürfen oder Präsenzdienst bzw. Zivildienst leisten oder vorübergehend zur Dienstleistung in einen anderen Bereich der Krankenversicherungsträger zugewiesen wurden.
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR40210419","since":"2020-01-01"} -->
-
-**Refundierung**
-§ 17. Für die im § 15 Abs. 1 zugewiesenen Bediensteten hat der Bund der Österreichischen Gesundheitskasse den Aufwand der Dienstbezüge einschließlich einer Abgeltung für Abfertigungs- oder Pensionsansprüche bzw. Beiträge zu einer Pensionskasse nach der Dienstordnung A für Verwaltungsangestellte bei den Sozialversicherungsträgern zu ersetzen. Der konkrete Ersatz der Kosten, die diesbezügliche Refundierungsobergrenze und die näheren Modalitäten, insbesondere die Aufschlüsselung der Kosten, sind durch gesonderte Vereinbarung zu regeln. Dienstbezüge sind sämtliche den zugewiesenen Bediensteten gemäß der Dienstordnung A für Verwaltungsangestellte bei den Sozialversicherungsträgern gezahlten wiederkehrenden oder einmaligen Geldleistungen (ständige Bezüge und nichtständige Bezüge). Die Art und die Höhe der ersatzfähigen Dienstbezüge richten sich nach dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes und erhöhen sich gemäß der Dienstordnung A für Verwaltungsangestellte bei den Sozialversicherungsträgern unbeschadet der in Arbeitsverträgen, Kollektivverträgen oder Betriebsvereinbarungen getroffenen günstigeren Regelungen, sofern keine andere Art der Valorisierung vorgesehen ist.
-
-## § 18
-<!-- {"label":"§ 18","id":"NOR40210420","since":"2020-01-01"} -->
-
-**Individuelle Beendigung**
-§ 18. Die individuelle Beendigung eines gemäß § 15 Abs. 1 zugewiesenen Bediensteten bewirkt für den Bund keine Reduktion des zum Stichtag 1. Oktober 2018 nach Anzahl und Qualifikation festgelegten Kontingents gemäß § 16. Der Ersatz des Aufwandes der Dienstbezüge durch den Bund gemäß § 17 reduziert sich aber diesfalls im entsprechenden Ausmaß.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR40210421","since":"2020-01-01"} -->
-
-**Übermittlung personenbezogener Daten**
-§ 19. Die jeweiligen Gebietskrankenkassen bzw. die Österreichische Gesundheitskasse sind zur Wahrnehmung der in den §§ 15 bis 17 enthaltenen Bestimmungen verpflichtet, die erforderlichen personenbezogenen Daten bezüglich der in § 15 Abs. 1 zugewiesenen Bediensteten dem Bundesminister für Finanzen zur Verfügung zu stellen. Die von den jeweiligen Gebietskrankenkassen bzw. der Österreichischen Gesundheitskasse übermittelten personenbezogenen Daten werden vom Bundesministerium für Finanzen gemäß den datenschutzrechtlichen Bestimmungen zweckentsprechend verarbeitet.
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR40210422","since":"2020-01-01"} -->
-
-**Sonstige Bestimmungen**
-§ 20. Die Sozialversicherungsanstalten in Form der Gebietskrankenkassen bzw. die Österreichische Gesundheitskasse sind verpflichtet, bis 31. Dezember 2021 für eine einheitliche Anwendung ihrer Dienstordnungen zu sorgen.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR40210423","since":"2020-01-01"} -->
-
-**6. Abschnitt**
-**Kostentragung und Schlussbestimmungen**
-**Entgelt für die Dienstleistungserbringung an die Österreichische Gesundheitskasse**
-§ 21. Für die Durchführung der Sozialversicherungsprüfung hat die Österreichische Gesundheitskasse dem Bundesministerium für Finanzen bis längstens 31. März des Folgejahres ein Entgelt zu leisten. Das konkrete Entgelt und die näheren Modalitäten, insbesondere die Aufschlüsselung des Entgelts, sind durch gesonderte Vereinbarung zu regeln.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40210424","since":"2020-01-01"} -->
