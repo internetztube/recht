@@ -843,10 +843,10 @@ zuzustimmen, sofern sie nicht geeignet sind, die Gefahr gemäß Abs. 1 zu vergr�
 § 35a. Die Landesregierung hat von der Entziehung der Anerkennung der Gemeinnützigkeit abzusehen, wenn die Eigentümer der Bauvereinigung sich binnen angemessener Frist rechtsgeschäftlich verpflichten, ihre Anteile am Unternehmen gegen Ersatz ihrer eingezahlten Einlagen und ihres Anteils am verteilbaren Gewinn dem Land abzutreten.
 
 ## Art. 1 § 36
-<!-- {"label":"Art. 1 § 36","id":"NOR40216893","since":"2019-08-01","amended_by":"BGBl. I Nr. 85/2019"} -->
+<!-- {"label":"Art. 1 § 36","id":"NOR40218116","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Rechtswirkung der Entziehung**
-§ 36. (1) Bei Entziehung der Anerkennung hat die Landesregierung, nach Anhörung der nach dem Sitz der Bauvereinigung zuständigen Finanzbehörde, der Bauvereinigung eine gemäß den Grundsätzen des Abs. 3 zu bemessende, zunächst vorläufige Geldleistung aufzuerlegen.
+§ 36. (1) Bei Entziehung der Anerkennung hat die Landesregierung, nach Anhörung des zuständigen Finanzamtes, der Bauvereinigung eine gemäß den Grundsätzen des Abs. 3 zu bemessende, zunächst vorläufige Geldleistung aufzuerlegen.
 (2) Die endgültige Geldleistung ist, nach Anhörung der nach dem Sitz der Bauvereinigung zuständigen Finanzbehörde, unter Berücksichtigung der vorläufigen Geldleistung so zu bemessen, dass den Mitgliedern (Genossenschaftern, Gesellschaftern) kein höherer vermögensrechtlicher Vorteil als im Falle ihres Ausscheidens (§ 10 Abs. 2) oder der Auflösung der Bauvereinigung (§ 11 Abs. 1) zukommt.
 (3) Die vorläufige Geldleistung gemäß Abs. 1 und die endgültige Geldleistung gemäß Abs. 2 sind auf Grundlage des letzten Jahresabschlusses zu bemessen, für den ein uneingeschränkter Bestätigungsvermerk und ein uneingeschränkter Gebarungsvermerk eines Revisionsverbandes erteilt wurden. Dabei sind, bei der Bemessung der vorläufigen Geldleistung die in diesem Jahresabschluss ausgewiesenen Aktiv- und Passivwerte zugrunde zu legen und bei der Bemessung der endgültigen Geldleistung die im gewöhnlichen Geschäftsverkehr erzielbaren Werte (Verkehrswerte) für die in diesem Jahresabschluss ausgewiesenen Vermögensgegenstände und Schulden zum Zeitpunkt der Rechtskraft eines Bescheides nach § 35 Abs. 1.
 (4) Die Erfüllung der in den Abs. 1 bis 3 genannten Leistungen kann im Verwaltungswege erzwungen werden.
