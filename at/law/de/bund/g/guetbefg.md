@@ -373,11 +373,11 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 (8) Zuständige Behörde für den Informationsaustausch gemäß den in § 22 genannten Bestimmungen ist jene Behörde, die das zugrundeliegende Verfahren geführt hat.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40193099","since":"2017-05-23","amended_by":"BGBl. I Nr. 62/2017"} -->
+<!-- {"label":"§ 21","id":"NOR40217615","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 21. An der Vollziehung dieses Bundesgesetzes, von unmittelbar anwendbaren Vorschriften der Europäischen Union über den Güterverkehr auf der Straße sowie von Abkommen mit Staatengemeinschaften über den grenzüberschreitenden Güterverkehr mit Kraftfahrzeugen durch die Bezirksverwaltungsbehörde, den Landeshauptmann sowie den Bundesminister für Verkehr, Innovation und Technologie haben die Aufsichtsorgane mitzuwirken; es sind dies
 - 1. die Organe der Straßenaufsicht (§ 97 StVO), ausgenommen die Organe der Bundespolizei, sowie
-- 2. in Wahrnehmung der ihnen sonst obliegenden Aufgaben die Organe der Bundespolizei, die Zollorgane sowie die Organe der Abgabenbehörden.
+- 2. in Wahrnehmung der ihnen sonst obliegenden Aufgaben die Organe der Bundespolizei, die Zollorgane sowie die Organe des Amtes für Betrugsbekämpfung.
 Die Aufsichtsorgane unterstehen dabei in fachlicher Hinsicht der jeweils zuständigen Behörde.
 
 ## § 21a

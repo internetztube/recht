@@ -652,13 +652,15 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62, 63 und 66 sind sinngemäß an
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 98/2004)
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40204437","since":"2018-07-13","amended_by":"BGBl. I Nr. 44/2018"} -->
+<!-- {"label":"§ 58","id":"NOR40217558","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 58. (1) Die Organe des Landeshauptmanns und des Bundesministers für Nachhaltigkeit und Tourismus sowie die von diesen herangezogenen Sachverständigen sind befugt, überall, wo durch dieses Bundesgesetz oder durch die einschlägigen, die Sachbereiche dieses Bundesgesetzes betreffenden Rechtsvorschriften der Europäischen Union erfasste Stoffe, Gemische oder Erzeugnisse hergestellt, in Verkehr gebracht oder verwendet werden, Nachschau zu halten.
 (2) Die Nachschau ist, außer bei Gefahr im Verzug, während der üblichen Geschäfts- oder Betriebsstunden und unter Beiziehung eines informierten Betriebsangehörigen vorzunehmen.
-(3) Betrifft die Nachschau Stoffe, Gemische oder Erzeugnisse, die unter zollamtlicher Überwachung stehen, so darf die Nachschau nur bei einem Zollamt oder anlässlich einer den Stoff, das Gemisch oder das Erzeugnis betreffenden Zollamtshandlung vorgenommen werden; in Zolllagern, Freizonen oder Freilagern ist, während sie für Zollamtshandlungen geöffnet sind, die Nachschau jederzeit statthaft.
+(3) Betrifft die Nachschau Stoffe, Gemische oder Erzeugnisse, die unter zollamtlicher Überwachung stehen, so darf die Nachschau nur bei einer Zollstelle (Anm. 1) oder anlässlich einer den Stoff, das Gemisch oder das Erzeugnis betreffenden Zollamtshandlung vorgenommen werden; in Zolllagern, Freizonen oder Freilagern ist, während sie für Zollamtshandlungen geöffnet sind, die Nachschau jederzeit statthaft.
 (4) Bei der Nachschau ist darauf Bedacht zu nehmen, daß jede nicht unbedingt erforderliche Störung oder Behinderung des Betriebes vermieden wird.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 105/2000)
+(________________
+Anm. 1: Art. 27 Z 1 der Novelle BGBl. I Nr. 104/2019 lautet: „In § 58 Abs. 3 wird die Wortfolge „bei dem Zollamt“ durch die Wortfolge „bei einer Zollstelle“ ersetzt.“. Richtig wäre: „In § 58 Abs. 3 wird die Wortfolge „bei einem Zollamt“ durch die Wortfolge „bei einer Zollstelle“ ersetzt.“.)
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12141726","since":"1997-03-01"} -->
