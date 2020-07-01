@@ -58,7 +58,7 @@ language_status: "official"
 - 5. Wird ein Kreditinstitut neu gegründet und ist § 2 Abs. 5 nicht anzuwenden, sind die Z 1 bis 3 für die Berechnung der Stabilitätsabgabe für das Jahr der Neugründung nicht anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40190069","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40217976","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Sonderzahlung**
 § 5. (1) Zusätzlich zur Abgabenschuld der Stabilitätsabgabe hat das Kreditinstitut (§ 1) eine Sonderzahlung zu entrichten. Die Sonderzahlung wird nach Maßgabe folgender Bestimmungen errechnet:
@@ -67,8 +67,8 @@ language_status: "official"
   - a) die einen Betrag von 300 Millionen Euro überschreiten und 20 Milliarden Euro nicht überschreiten 0,211%,
   - b) die einen Betrag von 20 Milliarden Euro überschreiten 0,258%.
 § 4 ist für die Berechnung der Sonderzahlung nicht anzuwenden. § 2 Abs. 5 ist sinngemäß anzuwenden.
-- 3. Die Abgabenschuld für die Sonderzahlung entsteht jeweils zu einem Viertel am 1. Jänner der Jahre 2017 bis 2020 und ist jeweils bis zum 31. März in den Jahren 2017 bis 2020 selbst zu berechnen und zu entrichten. Bis zum 31. März der Jahre 2017 bis 2020 hat das Kreditinstitut jeweils eine Voranmeldung bei dem für die Einhebung der Sonderzahlung zuständigen Finanzamt einzureichen, in der die Bemessungsgrundlage und die Abgabenschuld für den Voranmeldungszeitraum selbst berechnet werden. Die Voranmeldung gilt als Steuererklärung.
-- 4. Die Abgabenschuld für die Sonderzahlung entsteht mit Beginn des letzten Kalendervierteljahres 2016, wenn ein Kreditinstitut die Sonderzahlung bis zum 31. Jänner 2017 selbst berechnet, mit einer Verrechnungsweisung (§ 214 Abs. 4 der Bundesabgabenordnung, BGBl. Nr. 194/1961) „Sonderzahlung Stabilitätsabgabe 2016“ auf das Abgabenkonto entrichtet und dies dem für die Einhebung der Sonderzahlung zuständigen Finanzamt unter Bekanntgabe der Bemessungsgrundlage und der Abgabenschuld mitteilt. Diese Mitteilung gilt als Steuererklärung.
+- 3. Die Abgabenschuld für die Sonderzahlung entsteht jeweils zu einem Viertel am 1. Jänner der Jahre 2017 bis 2020 und ist jeweils bis zum 31. März in den Jahren 2017 bis 2020 selbst zu berechnen und zu entrichten. Bis zum 31. März der Jahre 2017 bis 2020 hat das Kreditinstitut jeweils eine Voranmeldung beim Finanzamt für Großbetriebe einzureichen, in der die Bemessungsgrundlage und die Abgabenschuld für den Voranmeldungszeitraum selbst berechnet werden. Die Voranmeldung gilt als Steuererklärung.
+- 4. Die Abgabenschuld für die Sonderzahlung entsteht mit Beginn des letzten Kalendervierteljahres 2016, wenn ein Kreditinstitut die Sonderzahlung bis zum 31. Jänner 2017 selbst berechnet, mit einer Verrechnungsweisung (§ 214 Abs. 4 der Bundesabgabenordnung, BGBl. Nr. 194/1961) „Sonderzahlung Stabilitätsabgabe 2016“ auf das Abgabenkonto entrichtet und dies dem Finanzamt für Großbetriebe unter Bekanntgabe der Bemessungsgrundlage und der Abgabenschuld mitteilt. Diese Mitteilung gilt als Steuererklärung.
 (2) Die Sonderzahlung ist eine ausschließliche Bundesabgabe.
 
 ## § 6
@@ -110,10 +110,10 @@ Auf den Sonderbeitrag zur Stabilitätsabgabe sind die §§ 6, 7 und 8 sinngemä�
 - 3. Die errechnete Steuer gemäß Z 1 ist mit der errechneten Steuer gemäß Z 2 zu addieren und bildet die Abgabenschuld für das Jahr 2014.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40124213","since":"2011-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40217977","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Zuständigkeit**
-§ 8. Die Erhebung der Stabilitätsabgabe obliegt dem für die Erhebung der Körperschaftsteuer des Kreditinstitutes oder der Zweigstelle zuständigen Finanzamt.
+§ 8. Die Erhebung der Stabilitätsabgabe obliegt dem Finanzamt für Großbetriebe.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40217978","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->

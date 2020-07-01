@@ -28,7 +28,7 @@ language_status: "official"
 § 2. Die Bestimmungen dieses Bundesgesetzes betreffend die Identifikation von meldepflichtigen Konten und die Meldung der entsprechenden Finanzinformationen sind ungeachtet anderer gesetzlicher Bestimmungen anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40218549","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40218768","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Allgemeine Meldepflichten**
 § 3. (1) Vorbehaltlich des § 6 meldet jedes meldende Finanzinstitut für jedes meldepflichtige Konto dieses meldenden Finanzinstitutes dem zuständigen Finanzamt die folgenden Informationen:
@@ -49,6 +49,7 @@ language_status: "official"
     - cc) Ansässigkeitsstaat(en)
     - dd) ausländische Steueridentifikationsnummer(n), sowie
     - ee) Geburtsdatum und Geburtsort.
+(1a) Das zuständige Finanzamt ist das Finanzamt für Großbetriebe.
 (2) Weiters sind die folgenden Informationen zu melden:
 - 1. die Kontonummer oder deren funktionale Entsprechung, wenn keine Kontonummer vorhanden ist;
 - 2. der Name und die österreichische Steueridentifikationsnummer des meldenden Finanzinstituts;
