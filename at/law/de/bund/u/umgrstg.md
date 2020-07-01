@@ -205,13 +205,13 @@ Zum Begriff des Kapitalanteiles zählt bei vertraglicher Einbeziehung auch der a
 (4) Auf Einbringungen sind die §§ 13 bis 22 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40115656","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40218437","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Einbringungsstichtag**
 § 13. (1) Einbringungsstichtag ist der Tag, zu dem das Vermögen mit steuerlicher Wirkung auf die übernehmende Körperschaft übergehen soll. Der Stichtag kann auch auf einen Zeitpunkt vor Unterfertigung des Einbringungsvertrages rückbezogen werden. In jedem Fall ist innerhalb einer Frist von neun Monaten nach Ablauf des Einbringungsstichtages (§ 108 der Bundesabgabenordnung)
 - – die Anmeldung der Einbringung im Wege der Sachgründung bzw. einer Kapitalerhöhung zur Eintragung in das Firmenbuch und
 - – in den übrigen Fällen die Meldung der Einbringung bei dem für die Erhebung der Körperschaftsteuer der übernehmenden Körperschaft zuständigen Finanzamt
-vorzunehmen. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt als Einbringungsstichtag der Tag des Abschlusses des Einbringungsvertrages, wenn dies innerhalb einer Frist von neun Monaten nach Ablauf des Ersatzstichtages (§ 108 BAO) dem für die Erhebung der Körperschaftsteuer der übernehmenden Körperschaft zuständigen Finanzamt gemeldet wird und die in § 12 Abs. 1 genannten Voraussetzungen auf den Ersatzstichtag vorliegen. Erfolgt die Einbringung in eine im Ausland ansässige übernehmende Körperschaft, für die bis zur Einbringung kein inländisches Finanzamt zuständig ist, tritt an die Stelle der vorgenannten Behörden das für den Einbringenden zuständige Wohnsitz-, Sitz- oder Lagefinanzamt.
+vorzunehmen. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt als Einbringungsstichtag der Tag des Abschlusses des Einbringungsvertrages, wenn dies innerhalb einer Frist von neun Monaten nach Ablauf des Ersatzstichtages (§ 108 BAO) dem für die Erhebung der Körperschaftsteuer der übernehmenden Körperschaft zuständigen Finanzamt gemeldet wird und die in § 12 Abs. 1 genannten Voraussetzungen auf den Ersatzstichtag vorliegen. Erfolgt die Einbringung in eine im Ausland ansässige übernehmende Körperschaft, für die bis zur Einbringung kein inländisches Finanzamt zuständig ist, tritt an die Stelle der vorgenannten Behörden das für die Erhebung der Einkommen- oder Körperschaftsteuer des Einbringenden zuständige Finanzamt.
 (2) Einbringungsstichtag kann nur ein Tag sein, zu dem das einzubringende Vermögen dem Einbringenden zuzurechnen war. Im Falle der Einbringung durch eine Gesellschaft, bei der die Gesellschafter als Mitunternehmer anzusehen sind, gelten für die Frage der Zurechnung auch die Mitunternehmer als Einbringende. Erfolgt eine Einbringung auf einen Stichtag, zu dem das einzubringende Vermögen dem Einbringenden nicht zuzurechnen war, gilt als Einbringungsstichtag der Tag des Abschlusses des Einbringungsvertrages, wenn dies innerhalb einer Frist von neun Monaten nach Ablauf des Ersatzstichtages (§ 108 BAO) dem für die Erhebung der Körperschaftsteuer der übernehmenden Körperschaft zuständigen Finanzamt gemeldet wird und die in § 12 Abs. 1 genannten Voraussetzungen auf den Ersatzstichtag vorliegen. Die vorstehenden Sätze kommen nicht zur Anwendung, wenn das Vermögen im Erbwege erworben wurde und eine Buchwerteinbringung (§§ 16 und 17) erfolgt.
 
 ## § 14
@@ -648,10 +648,10 @@ Die spaltende Körperschaft bringt Vermögen (§ 12 Abs. 2) in zwei oder mehrere
 § 42. Rechtsgeschäfte, mit denen anläßlich eines gebührenbegünstigten Vorganges nach Artikel III bis VI des ersten Hauptstückes eine Vertragsstellung übertragen wird (Vertragsübernahme), sind von den Stempel- und Rechtsgebühren befreit.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12055781","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 43","id":"NOR40218438","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Anzeige- und Evidenzpflicht**
-§ 43. (1) Wer Vermögen durch eine Umgründung überträgt oder übernimmt und nicht schon nach dem ersten Hauptstück zu einer Meldung verpflichtet ist, hat die Umgründung abweichend von der Frist des § 121 der Bundesabgabenordnung innerhalb der im ersten Hauptstück genannten Frist unter Nachweis der Rechtsgrundlage dem Betriebsfinanzamt oder dem für die Erhebung der Abgaben vom Einkommen und Vermögen zuständigen Finanzamt anzuzeigen.
+§ 43. (1) Wer Vermögen durch eine Umgründung überträgt oder übernimmt und nicht schon nach dem ersten Hauptstück zu einer Meldung verpflichtet ist, hat die Umgründung abweichend von der Frist des § 121 der Bundesabgabenordnung innerhalb der im ersten Hauptstück genannten Frist unter Nachweis der Rechtsgrundlage dem für die Erhebung der Einkommen- oder Körperschaftsteuer zuständigen Finanzamt anzuzeigen.
 (2) Die sich auf Grund einer Umgründung ergebenden oder die zu übernehmenden Buchwerte oder Anschaffungskosten von Anteilen sind von den davon Betroffenen und im Falle eines unentgeltlichen Erwerbes von ihren Rechtsnachfolgern aufzuzeichnen und evident zu halten.
 
 ## § 44
