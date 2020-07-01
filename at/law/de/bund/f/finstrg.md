@@ -558,6 +558,18 @@ und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 (2) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit Geldstrafe bis zu 25 000 Euro zu bestrafen. Die fahrlässige Übermittlung unrichtiger Daten ist nach dieser Bestimmung nicht strafbar.
 (3) § 29 ist nicht anzuwenden.
 
+## Art. 1 § 49c
+<!-- {"label":"Art. 1 § 49c","id":"NOR40218699","since":"2020-07-01","amended_by":"BGBl. I Nr. 91/2019"} -->
+
+§ 49c. (1) Einer Finanzordnungswidrigkeit macht sich schuldig, wer vorsätzlich eine Pflicht nach den Bestimmungen des 2. Teils des EU-Meldepflichtgesetzes (EU-MPfG), BGBl. Nr. 91/2019, dadurch verletzt, dass
+- 1. eine Meldung nicht oder nicht vollständig erstattet wird, oder
+- 2. die Meldepflicht nicht fristgerecht erfüllt wird, oder
+- 3. unrichtige Informationen (§§ 16 und 17 EU-MPfG) gemeldet werden, oder
+- 4. den Pflichten nach § 11 EU-MPfG nicht oder nicht vollständig nachgekommen wird.
+(2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50 000 Euro geahndet.
+(3) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit Geldstrafe bis zu 25 000 Euro zu bestrafen.
+(4) § 29 ist nicht anzuwenden.
+
 ## Art. 1 § 49d
 <!-- {"label":"Art. 1 § 49d","id":"NOR40218700","since":"2020-01-01","amended_by":"BGBl. I Nr. 91/2019"} -->
 
