@@ -74,9 +74,9 @@ grundbücherlich sichergestellt sind, haben als Beitrag 5 v. H. der nach diesem 
 (6) Die Bestimmungen des Abs. 1 und Abs. 2 sind nicht auf Forderungen anzuwenden, die auf Kreditgeschäften beruhen und die durch eine Höchstbetragshypothek (§ 14 Abs. 2 Allgemeines Grundbuchsgesetz 1955, BGBl. Nr. 39) grundbücherlich sichergestellt sind.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40124264","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 8a","id":"NOR40218114","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
-§ 8a. Die Erhebung der Beiträge nach § 8 obliegt dem Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel.
+§ 8a. Die Erhebung der Beiträge nach § 8 obliegt dem Finanzamt Österreich.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12145130","since":"1952-07-02","amended_by":"BGBl. Nr. 106/1952"} -->
