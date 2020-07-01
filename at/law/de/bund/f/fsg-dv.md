@@ -206,10 +206,10 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 (5) Besitzern einer Lenkberechtigung der Klasse B ist auf Antrag ein neuer Führerschein, der den Zahlencode 111 beinhaltet, auszustellen, wenn die Voraussetzungen des § 2 Abs. 1 Z 5 lit. c FSG und des § 7 erfüllt sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40216787","since":"2019-09-01","amended_by":"BGBl. II Nr. 227/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40223502","since":"2020-07-01","amended_by":"BGBl. II Nr. 237/2020"} -->
 
 **Kostenbeitrag**
-§ 4. Im Fall der Verlängerung der Lenkberechtigung für die Klassen C(C1), CE(C1E), D(D1) und DE (D1E) gemäß § 17a Abs. 2 FSG hat der Führerscheinbesitzer einen Kostenbeitrag in der Höhe von 13,40 Euro an die Behörde zu leisten.
+§ 4. Im Fall der Verlängerung der Lenkberechtigung für die Klassen C(C1), CE(C1E), D(D1) und DE (D1E) gemäß § 17a Abs. 2 FSG hat der Führerscheinbesitzer einen Kostenbeitrag in der Höhe von 12,40 Euro an die Behörde zu leisten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40146655","since":"2012-12-22","amended_by":"BGBl. II Nr. 472/2012"} -->
@@ -329,12 +329,12 @@ Die in Z 1 und 2 genannten Voraussetzungen sind von der in Abs. 2 genannten jewe
 (4) Wurde einer Person mit Wohnsitz (§ 5 Abs. 1 Z 1 FSG) in Österreich vor In-Kraft-Treten des FSG auf Grund einer im EWR erteilten Lenkberechtigung ein österreichischer Führerschein ausgestellt, der jedoch nicht alle Klassen der ausländischen Lenkberechtigung umfasst, so kann diese Person beantragen, dass ihr ein neuer Führerschein ausgestellt wird, der auch diese im alten österreichischen Führerschein nicht eingetragenen Klassen des ausländischen Führerscheines umfasst, sofern die Gültigkeit dieser ausländischen Lenkberechtigung nicht bereits abgelaufen ist. Die Fristberechnung gemäß § 15 Abs. 3 zweiter Satz FSG ist zu beachten. Lenkberechtigungen der Klassen C(C1), CE(C1E), D(D1) und DE(D1E) sind jedoch auf fünf Jahre, ab dem vollendeten 60. Lebensjahr nur mehr auf zwei Jahre, gerechnet ab dem Datum der Erteilung, zu befristen. Für diese Neuausstellung eines Führerscheines sind sowohl der bisherige österreichische Führerschein als auch der nationale Führerschein, sofern er dem Antragsteller überlassen wurde, der Behörde abzuliefern.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40216791","since":"2019-09-01","amended_by":"BGBl. II Nr. 227/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40223503","since":"2020-07-01","amended_by":"BGBl. II Nr. 237/2020"} -->
 
 **Gleichwertigkeit von Nicht-EWR-Führerscheinen**
 § 9. (1) Die Lenkberechtigung folgender Nicht-EWR-Staaten gilt gemäß § 23 Abs. 3 Z 5 FSG als unter den gleichen Voraussetzungen erteilt wie in Österreich:
 - 1. für alle Klassen: Andorra, Guernsey, Insel Man, Japan, Jersey, Monaco, Montenegro, San Marino, Schweiz, Serbien;
-- 2. für die Klasse B: Australien, Bosnien-Herzegowina, Hong Kong, Israel, Kanada, Makedonien, Neuseeland, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Vereinigte Arabische Emirate, Vereinigte Staaten von Amerika.
+- 2. für die Klasse B: Australien, Bosnien-Herzegowina, Hong Kong, Israel, Kanada, Neuseeland, Nordmazedonien, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Vereinigte Arabische Emirate, Vereinigte Staaten von Amerika.
 (2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. In besonders berücksichtigungswürdigen Fällen kann von der Übermittlung der Führerscheine abgesehen werden. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk „gilt nicht in Österreich“ anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Wohnsitzes (§ 5 Abs. 1 Z 1 FSG) diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
 
 ## § 11
