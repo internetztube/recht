@@ -20,7 +20,7 @@ language_status: "official"
 (3) Die bei einer Altlast angeführten Grundstücksnummern stellen die im Grundbuch eingetragenen Grundstücksnummern zum Zeitpunkt der Ausweisung der Altlast oder zum angegebenen Datum der Prioritätenklassifizierung dar.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40217338","since":"2019-09-05","amended_by":"BGBl. II Nr. 272/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40224265","since":"2020-07-02","amended_by":"BGBl. II Nr. 295/2020"} -->
 
 § 2. (1) Die Verordnung tritt mit 1. Juli 2004 in Kraft.
 (2) Die Anhänge 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 341/2004 treten mit 15. September 2004 in Kraft.
@@ -49,6 +49,7 @@ language_status: "official"
 (25) Die Anhänge 2, 3, 4, 5, 6, 8 und 9 in der Fassung der Verordnung BGBl. II Nr. 132/2018 treten mit 1.7.2018 in Kraft.
 (26) Die Anhänge 3, 4, 6 und 8 in der Fassung der Verordnung BGBl. II Nr. 25/2019 treten mit 15.02.2019 in Kraft.
 (27) Die Anhänge 3, 4, 5, 6 und 9 in der Fassung der Verordnung BGBl. II Nr. 272/2019 treten mit 01.09.2019 in Kraft.
+(28) Die Anhänge 2, 3, 4, 5 und 9 in der Fassung der Verordnung BGBl. II Nr. 295/2020 treten mit 15.07.2020 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40143192","since":"2012-11-01","amended_by":"BGBl. II Nr. 360/2012"} -->
