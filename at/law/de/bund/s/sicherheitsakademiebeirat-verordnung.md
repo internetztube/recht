@@ -13,18 +13,18 @@ language_status: "official"
 # Sicherheitsakademiebeirat-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40150364","since":"2013-05-08","amended_by":"BGBl. II Nr. 121/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40224317","since":"2020-07-03","amended_by":"BGBl. II Nr. 297/2020"} -->
 
 **Aufgaben**
 § 1. (1) Dem Sicherheitsakademiebeirat (im folgenden ,,Beirat”) obliegt die Beratung des Direktors der Sicherheitsakademie (im folgenden ,,Direktor”).
-(2) Der Beirat kann Empfehlungen insbesondere hinsichtlich folgender Gegenstände erstatten:
-- 1. der methodischen, inhaltlichen und zeitlichen Gestaltung von Lehrgängen;
+(2) Der Beirat kann Empfehlungen hinsichtlich folgender Gegenstände erstatten:
+- 1. der methodischen und inhaltlichen Gestaltung von Lehrgängen;
 - 2. der Einführung neuer Lehrgänge;
-- 3. Maßnahmen zur Sicherstellung der einheitlichen Beurteilung von Prüfungsleistungen;
-- 4. der Förderung der Kooperation mit anderen Bildungs- und Forschungseinrichtungen.
+- 3. der Abstimmung von Lehrgängen auf einen längeren Zeitraum;
+- 4. Maßnahmen zur Sicherstellung der einheitlichen Beurteilung von Prüfungsleistungen.
 (3) Der Bundesminister für Inneres hat den Beirat in folgenden Angelegenheiten zu hören:
 - 1. bei der Bestellung und Abberufung des Direktors und dessen Vertreters sowie der Leitung einer Untergliederung der Sicherheitsakademie;
-- 2. bei der Erlassung von Verordnungen, die den Zugang zur Ausbildung und die Durchführung einzelner Lehrgänge, Seminare und Schulungen regeln.
+- 2. bei der Erlassung von Verordnungen nach § 11 Abs. 2 und 4 SPG.
 (4) Der Direktor hat den Beirat in folgenden Angelegenheiten zu hören:
 - 1. bei der Gestaltung und Einführung von Lehrangeboten;
 - 2. in grundsätzlichen Fragen der Kooperation mit anderen Bildungs- und Forschungseinrichtungen;
@@ -62,10 +62,10 @@ language_status: "official"
 § 5. Der Beirat kann zur Vorbereitung seiner Beschlüsse Arbeitsgruppen einsetzen und zur Erfüllung seiner Aufgaben Experten beiziehen. Ihre Reisekosten sind gemäß § 4 Abs. 2 zu ersetzen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40016406","since":"2001-02-07"} -->
+<!-- {"label":"§ 6","id":"NOR40224318","since":"2020-07-03","amended_by":"BGBl. II Nr. 297/2020"} -->
 
 **Sitzungen**
-§ 6. (1) Der Beirat ist vom Vorsitzenden mindestens einmal im Kalenderhalbjahr einzuberufen. Die Ladung hat mindestens zwei Wochen vorher schriftlich mit dem Entwurf einer Tagesordnung zu erfolgen.
+§ 6. (1) Der Beirat ist vom Vorsitzenden mindestens einmal im Kalenderjahr einzuberufen. Die Ladung hat mindestens zwei Wochen vorher schriftlich mit dem Entwurf einer Tagesordnung zu erfolgen.
 (2) Der Vorsitzende hat den Beirat binnen eines Monats einzuberufen, wenn dies schriftlich mit dem Entwurf einer Tagesordnung von einem Drittel seiner Mitglieder, vom Bundesminister für Inneres oder vom Direktor verlangt wird.
 (3) Die Mitglieder sind zur Teilnahme an den Sitzungen verpflichtet.
 (4) Dem Direktor sind die Ladungen zu Sitzungen entsprechend Abs. 1 zuzustellen. Er oder sein Vertreter ist zur Teilnahme an den Sitzungen ohne Stimmrecht berechtigt.
@@ -94,11 +94,12 @@ language_status: "official"
 § 9. Der Vorsitzende führt die Geschäfte des Beirats. Hiezu sind ihm vom Bundesminister für Inneres das erforderliche Personal und die Sachmittel zur Verfügung zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40202302","since":"2018-05-18","amended_by":"BGBl. II Nr. 103/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40224319","since":"2020-07-03","amended_by":"BGBl. II Nr. 297/2020"} -->
 
 **Inkrafttreten**
 § 10. (1) § 1 Abs. 3 und 4 in der Fassung BGBl. II Nr. 121/2013 tritt mit Ablauf des Tages seiner Kundmachung in Kraft.
 (2) Die Promulgationsklausel sowie die §§ 11 und 12 in der Fassung BGBl. II Nr. 103/2018 treten mit Ablauf des Tages der Kundmachung in Kraft. Die §§ 2 Abs. 1 und 3 Abs. 1 in der Fassung BGBl. II Nr. 103/2018 treten mit 1. Juni 2018 in Kraft.
+(3) § 1 Abs. 2 und 3 sowie § 6 Abs. 1 in der Fassung BGBl. II Nr. 297/2020 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40202303","since":"2018-05-18","amended_by":"BGBl. II Nr. 103/2018"} -->
