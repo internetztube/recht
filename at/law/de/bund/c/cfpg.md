@@ -13,7 +13,7 @@ language_status: "official"
 # COVID-19-Förderungsprüfungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40223575","since":"2020-06-18","amended_by":"BGBl. I Nr. 49/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40224077","since":"2020-07-08","amended_by":"BGBl. I Nr. 64/2020"} -->
 
 **1. Abschnitt**
 **Allgemeines**
@@ -24,7 +24,8 @@ language_status: "official"
   - b) Haftungen betreffend Finanzierungen, für die die Austria Wirtschaftsservice GmbH (AWS) oder die Österreichischen Hotel- und Tourismusbank GmbH (ÖHT) das Kreditrisiko vollständig übernommen haben, wofür der Bundesminister für Finanzen die Verpflichtung zur Schadloshaltung der AWS bzw. der ÖHT gemäß § 7 Abs. 1 in Verbindung mit § 7 Abs. 2a des KMU-Förderungsgesetzes, BGBl. Nr. 432/1996 eingegangen ist („Garantieübernahmen“);
 - 2. Zuschüsse aus dem Härtefallfonds gemäß Härtefallfondsgesetz, BGBl. I Nr. 16/2020;
 - 3. Kurzarbeitsbeihilfen gemäß § 37b Abs. 7 des Arbeitsmarktservicegesetzes – AMSG, BGBl. Nr. 313/1994;
-- 4. Förderungen nach dem Bundesgesetz über die Errichtung eines Non-Profit-Organisationen Unterstützungsfonds.
+- 4. Förderungen nach dem Bundesgesetz über die Errichtung eines Non-Profit-Organisationen Unterstützungsfonds;
+- 5. Förderungen nach dem Bundesgesetz über die Errichtung einer „Überbrückungsfinanzierung für Künstlerinnen und Künstler“.
 
 ## § 1a
 <!-- {"label":"§ 1a","id":"NOR40223576","since":"2020-05-20","amended_by":"BGBl. I Nr. 49/2020"} -->
@@ -168,6 +169,30 @@ die Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Fö
 
 **Übermittlung des Prüfungsergebnisses**
 § 14c. Bestehen Zweifel an der Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Förderung erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. an der Plausibilität der zur Ermittlung der Höhe der Förderung angegebenen Daten, ist ein gesonderter Prüfungsbericht zu erstellen und der AWS, dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport sowie dem Bundesminister für Finanzen zu übermitteln.
+
+## § 14d
+<!-- {"label":"§ 14d","id":"NOR40224078","since":"2020-07-08"} -->
+
+**4b. Abschnitt**
+**Prüfung von Förderungen nach der Überbrückungsfinanzierung für Künstlerinnen und Künstler**
+**Prüfung im Rahmen von abgabenbehördlichen Maßnahmen**
+§ 14d. (1) Zuständig für die Prüfung von Förderungen aus der Überbrückungsfinanzierung für Künstlerinnen und Künstler ist das für die Erhebung der Umsatzsteuer des Förderungsempfängers zuständige Finanzamt bzw. das Finanzamt, das zuständig wäre, wenn der Förderungsempfänger Unternehmer wäre.
+(2) Das zuständige Finanzamt ist berechtigt, anlässlich der Durchführung
+- 1. einer Außenprüfung gemäß § 147 Abs. 1 BAO oder
+- 2. einer Nachschau gemäß § 144 BAO
+die Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Förderung aus dem Fonds für eine Überbrückungsfinanzierung für selbständige Künstlerinnen und Künstler (§ 1 Z 5) erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. die Plausibilität der zur Ermittlung der Höhe der Förderung angegebenen Daten zu überprüfen.
+
+## § 14e
+<!-- {"label":"§ 14e","id":"NOR40224079","since":"2020-07-08"} -->
+
+**Beauftragte Förderungsprüfung**
+§ 14e. Auf Weisung des Bundesministers für Finanzen hat das zuständige Finanzamt die Prüfung einer Förderung aus dem Fonds für eine Überbrückungsfinanzierung für selbständige Künstlerinnen und Künstler (§ 1 Z 5) auch dann vorzunehmen, wenn keine abgabenrechtliche Prüfung oder Nachschau durchgeführt werden soll.
+
+## § 14f
+<!-- {"label":"§ 14f","id":"NOR40224080","since":"2020-07-08"} -->
+
+**Übermittlung des Prüfungsergebnisses**
+§ 14f. Bestehen Zweifel an der Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Förderung erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. an der Plausibilität der zur Ermittlung der Höhe der Förderung angegebenen Daten, ist ein gesonderter Prüfungsbericht zu erstellen und der SVS, dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport sowie dem Bundesminister für Finanzen zu übermitteln.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40223315","since":"2020-05-15"} -->
