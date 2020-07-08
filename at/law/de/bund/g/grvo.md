@@ -13,10 +13,10 @@ language_status: "official"
 # Gebarungsrichtlinienverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40222879","since":"2020-04-24","amended_by":"BGBl. II Nr. 175/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40224427","since":"2020-07-08","amended_by":"BGBl. II Nr. 306/2020"} -->
 
 § 1. (1) Die Geschäftsführung und Verwaltung einer gemeinnützigen Bauvereinigung hat unter eigener Verantwortung der Organe (Vorstand, Geschäftsführer) auf der Grundlage der Bestimmungen des Wohnungsgemeinnützigkeitsgesetzes und der nach diesem Bundesgesetz erlassenen Verordnungen den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu entsprechen.
-(Anm.: Abs. 1a aufgehoben durch BGBl. II Nr. 175/2020)
+(1a) Sämtliche sich aus den Maßnahmen zur Eindämmung der COVID-19-Pandemie ergebende Änderungen der allgemeinen rechtlichen Rahmenbedingungen sowie die daraus im Geschäftsjahr 2020 resultierenden wirtschaftlichen und sozialen Begleitumstände sind entsprechend zu berücksichtigen. Kommen die Geschäftsführung und Verwaltung einer Bauvereinigung ihrer besonderen gesellschaftlichen Verantwortung gegenüber den Bewohnern, Geschäftspartnern und Mitarbeitern nach, im Gefolge der Corona-Krise auftretende Problemlagen sozial adäquat zu lösen, ist davon auszugehen, dass keine Beeinflussung durch sachfremde Interessen im Sinne der Business Judgement Rule (§ 84 Abs. 1a AktG und § 25 Abs. 1a GmbHG) vorliegt.
 (2) Bei der Gestaltung oder bei der Abänderung der Genossenschaftsverträge (Gesellschaftsverträge, Satzungen) gemeinnütziger Bauvereinigungen ist darauf Bedacht zu nehmen, daß die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit bei der Geschäftsgebarung und Verwaltung gewährleistet erscheinen.
 
 ## § 1a
@@ -141,7 +141,7 @@ von einem Gericht rechtskräftig verurteilt worden ist.
 (2) Ein Fixpreis gemäß Abs. 1 gilt jedenfalls als angemessen im Sinne des § 23 Abs. 4c WGG, wenn sich die Bauvereinigung aus Anlass der erstmaligen Überlassung der Baulichkeit zu einer Fixpreisermittlung gemäß § 15d WGG unter Bedachtnahme auf die Grundsätze des § 15a WGG (in Verbindung mit § 14 Abs. 1a WGG) und § 18a Abs. 1 Entgeltrichtlinienverordnung 1994 verpflichtet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40222880","since":"2020-04-24","amended_by":"BGBl. II Nr. 175/2020"} -->
+<!-- {"label":"§ 8","id":"NOR40224428","since":"2020-07-08","amended_by":"BGBl. II Nr. 306/2020"} -->
 
 § 8. (1) Diese Verordnung tritt mit 1. Jänner 1980 in Kraft.
 (2) § 5 Abs. 3 in der Fassung der Verordnung BGBl. Nr. 549/1991 tritt mit 1. Jänner 1992 in Kraft; er ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1991 beginnen.
@@ -153,6 +153,7 @@ von einem Gericht rechtskräftig verurteilt worden ist.
 (8) §§ 1a und 1b sowie § 6 in der Fassung der Verordnung BGBl. II Nr. 109/2007 treten mit 1. Mai 2007 in Kraft.
 (9) Die §§ 2 Abs. 3, 2a, 2b – ausgenommen Abs. 1 dritter Satz, 3 Abs. 1 erster Satz und 3a in der Fassung der Verordnung BGBl. II Nr. 366/2018 treten mit dem auf die Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft, wobei sich der zeitliche Anwendungsbereich des § 2a sowie des § 3a Abs. 1 gemäß § 8 ABGB bestimmt. § 2b Abs. 1 dritter Satz in der Fassung der Verordnung BGBl. II Nr. 366/2018 tritt mit 01.07.2020 in Kraft. Ein vollständiger Corporate Governance-Bericht gemäß § 2b Abs. 1 ist für Geschäftsjahre aufzustellen, die nach dem 31.12.2020 beginnen.
 (10) § 1 und § 8 in der Fassung der Verordnung BGBl. II Nr. 175/2020 treten mit dem auf die Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft.
+(11) § 1 Abs. 1a in der Fassung der Verordnung BGBl. II Nr. 306/2020 tritt mit dem auf die Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft und mit 30. Juni 2022 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12148753","since":"1992-01-01","amended_by":"BGBl. Nr. 549/1991"} -->
