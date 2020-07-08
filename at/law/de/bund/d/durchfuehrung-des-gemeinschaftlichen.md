@@ -34,7 +34,7 @@ language_status: "official"
 (6) Gem. Art. 10 der Durchführungsverordnung kann der Weingarten in hinreichend begründeten Fällen auch auf einer anderen Fläche des Betriebs gepflanzt werden als der, für die die Genehmigung erteilt wurde.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40205559","since":"2018-07-24","amended_by":"BGBl. II Nr. 184/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40224656","since":"2020-07-08","amended_by":"BGBl. II Nr. 304/2020"} -->
 
 **Einschränkungen für Genehmigungen für Neuanpflanzungen**
 § 3. (1) Die Ausstellung von Genehmigungen für Neuanpflanzungen wird gemäß § 26 Abs. 1 Weingesetz 2009 in Verbindung mit Art. 63 Abs. 2 lit. b der VO (EU) Nr. 1308/2013 wie folgt eingeschränkt:
@@ -42,7 +42,7 @@ Für die geschützte Ursprungsbezeichnung „Niederösterreich“ auf höchstens
 für die geschützte Ursprungsbezeichnung „Burgenland“ auf höchstens 150 ha pro Jahr,
 für die geschützte Ursprungsbezeichnung „Steiermark“ auf höchstens 50 ha pro Jahr,
 für die geschützte Ursprungsbezeichnung „Wien“ auf höchstens 10 ha pro Jahr,
-für die geschützte Ursprungsbezeichnung „Kärnten“ auf höchstens 10 ha pro Jahr,
+für die geschützte Ursprungsbezeichnung „Kärnten“ auf höchstens 25 ha pro Jahr
 für die geschützte Ursprungsbezeichnung „Oberösterreich“ auf höchstens 15 ha pro Jahr und
 für die geschützten Ursprungsbezeichnungen „Salzburg“, „Tirol“ und „Vorarlberg“ in Summe auf höchstens 5 ha pro Jahr.
 (2) Wenn die zulässigen Anträge auf Neuauspflanzungen die gemäß Abs. 1 zur Verfügung gestellten Flächen und/oder 1% der tatsächlich mit Reben bepflanzten Gesamtfläche Österreichs überschreiten, wird gemäß § 26 Abs. 2 Weingesetz 2009 in Verbindung mit Art. 64 Abs. 2 lit. h der VO (EU) Nr. 1308/2013 das Prioritätskriterium „Vergrößerung kleiner und mittlerer Betriebe“ angewendet. Die Schwellenwerte gemäß Anhang II lit. H der Delegierten Verordnung betragen mindesten 0,5 ha und höchstens 50 ha. Der Antragsteller muss zum Zeitpunkt der Antragstellung bereits über eine Rebfläche verfügen. Die Reihung erfolgt gemäß der Größe der bereits vorhandenen Rebfläche, wobei Antragsteller mit kleinerer vorhandener Rebfläche denen mit größerer vorhandener Rebfläche vorgereiht werden.
