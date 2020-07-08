@@ -542,9 +542,9 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 § 45. Die Durchführung der nach Maßgabe dieses Gesetzes im Bereiche des Bundesheeres und der Heeresverwaltung zu treffenden Vorkehrungen obliegt dem Bundesminister oder der Bundesministerin für Landesverteidigung sowie den zuständigen militärischen Dienststellen. Zu den gedachten Zwecken ist zwischen diesen Stellen und den jeweils zuständigen Gesundheitsbehörden das Einvernehmen zu pflegen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40223144","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
+<!-- {"label":"§ 46","id":"NOR40224092","since":"2020-07-08","amended_by":"BGBl. I Nr. 62/2020"} -->
 
-**Militärapotheken**
+**Telefonischer Bescheid**
 § 46. (1) Bescheide gemäß § 7 oder § 17 dieses Bundesgesetzes können für die Dauer der Pandemie mit COVID-19 abweichend von § 62 Abs. 1 Allgemeines Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51/1991 in der geltenden Fassung, aufgrund eines Verdachts mit der Infektion von SARS-CoV-2 auch telefonisch erlassen werden.
 (2) Die Absonderung endet, wenn die Behörde nicht innerhalb von 48 Stunden einen Bescheid über die Absonderung gemäß § 7 dieses Bundesgesetzes wegen einer Infektion mit SARS-CoV-2 erlässt.
 (3) Der Inhalt und die Verkündung eines telefonischen Bescheides ist zu beurkunden und der Partei zuzustellen.
@@ -566,11 +566,18 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (3) Das Patent vom 21. Mai 1805, JGS. Nr. 731, ist mit dem Inkrafttreten dieses Gesetzes in seiner ursprünglichen Fassung außer Wirksamkeit getreten (die Worte „Die §§ 393 bis einschließlich 397 des Strafgesetzes vom 27. Mai 1852, RGBl. Nr. 117 und“ entfallen im Hinblick auf das österreichische Strafgesetz 1945, ASlg. Nr. 2).
 (4) Die Verordnungen vom 17. Dezember 1917, RGBl. Nr. 490, betreffend die Bekämpfung der Malaria (Wechselfieber), vom 16. Juni 1923, BGBl. Nr. 329, betreffend die Anzeigepflicht bei Varicellen (Windpocken) und vom 11. Jänner 1927, BGBl. Nr. 38, betreffend die Anzeigepflicht bei Poliomyelitis anterior acuta und Encephalitis lethargica epidemica, sind mit Wirksamkeitsbeginn des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, aufgehoben worden. (BGBl. Nr. 151/1947, Artikel IV Abs. 4.)
 
+## § 49
+<!-- {"label":"§ 49","id":"NOR40224094","since":"2020-07-08","amended_by":"BGBl. I Nr. 62/2020"} -->
+
+**Sonderbestimmung für die Dauer der Pandemie mit SARS-CoV-2**
+§ 49. (1) Abweichend von § 33 ist der Anspruch auf Vergütung des Verdienstentganges, der aufgrund einer wegen des Auftretens von SARS-CoV-2 ergangenen behördlichen Maßnahme besteht, binnen drei Monaten vom Tag der Aufhebung der behördlichen Maßnahmen bei der Bezirksverwaltungsbehörde, in deren Bereich diese Maßnahmen getroffen wurden, geltend zu machen.
+(2) Bereits vor Inkrafttreten dieser Bestimmung laufende und abgelaufene Fristen beginnen mit Inkrafttreten des Bundesgesetzes BGBl. I Nr. 62/2020 neu zu laufen.
+
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40223145","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
+<!-- {"label":"§ 50","id":"NOR40224093","since":"2020-07-08","amended_by":"BGBl. I Nr. 62/2020"} -->
 
 **Wirksamkeit des Gesetzes.**
-§ 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 am 22. August 1947 wieder in Kraft getreten.
+§ 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 – nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 – am 22. August 1947 wieder in Kraft getreten.
 (2) Die Änderungen im § 36 Abs. 2 und § 43 Abs. 4 sowie § 43 Abs. 5 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft.
 (3) Zum in Abs. 2 bestimmten In-Kraft-Tretens-Zeitpunkt anhängige Verfahren sind nach der vor diesem Zeitpunkt in Kraft gestandenen Rechtslage durchzuführen.
 (4) § 43 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 tritt mit 1. Jänner 2014 in Kraft.
@@ -581,6 +588,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (9) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft. Verordnungen, die vor dem 5. April entgegen den Bestimmungen dieses Bundesgesetzes kundgemacht wurden, gelten als den Bestimmungen dieses Bundesgesetzes entsprechend kundgemacht, wenn durch die Kundmachung ein zumindest den Bestimmungen dieses Bundesgesetzes entsprechendes Maß an Publizität erreicht wurde. Dies gilt jedenfalls dann, wenn die Verordnung in einem Gesetzblatt oder in einem Amtsblatt eines Landes kundgemacht wurde.
 (10) Die Änderungen in § 4 Abs. 7, § 4a Abs. 5, § 5 Abs. 4, §§ 5a und § 5b samt Überschriften, § 15, § 27a, die Änderungen in § 28c, § 32 Abs. 6, die Änderungen in § 36, § 43 Abs. 4a, § 45 samt Überschrift, § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (11) Die §§ 5a, 5b und 46 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2020 treten mit Ablauf des 31. Dezember 2021 außer Kraft.
+(12) Die Überschrift von § 46 und § 49 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 50a
 <!-- {"label":"§ 50a","id":"NOR40098523","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
