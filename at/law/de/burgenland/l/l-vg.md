@@ -89,7 +89,7 @@ Die deutsche Sprache ist, unbeschadet der den sprachlichen Minderheiten bundesge
 Der Landtag übt die Gesetzgebung des Landes aus.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"LBG40008211","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
+<!-- {"label":"Art. 10","id":"LBG40022582","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **Artikel 10**
 **Zusammensetzung und Wahl des Landtages**
@@ -97,7 +97,7 @@ Der Landtag übt die Gesetzgebung des Landes aus.
 (2) Die Mitglieder des Landtages werden auf Grund des gleichen, unmittelbaren, freien, geheimen und persönlichen Verhältniswahlrechtes gewählt.
 (3) Wahlberechtigt sind alle Landesbürgerinnen und Landesbürger, die am Wahltag das 16. Lebensjahr vollendet haben und vom Wahlrecht nicht ausgeschlossen sind.
 (4) Wählbar sind alle Wahlberechtigten, die am Wahltag das 18. Lebensjahr vollendet haben.
-(5) Die Ausschließung vom Wahlrecht und von der Wählbarkeit kann nur die Folge einer gerichtlichen Verurteilung oder Verfügung sein.
+(5) Die Ausschließung vom Wahlrecht und von der Wählbarkeit kann in der Landtagswahlordnung, auch in jeweils unterschiedlichem Umfang, nur als Folge rechtskräftiger gerichtlicher Verurteilung vorgesehen werden.
 (6) Der Wahltag muß ein Sonntag oder ein anderer öffentlicher Ruhetag sein.
 
 ## Art. 11
@@ -187,13 +187,13 @@ Mitglieder des Landtages derselben wahlwerbenden Partei haben das Recht, sich in
 (5) Die so gewählten Vorsitzenden bleiben im Amt, bis mindestens eine oder einer der an der Ausübung ihrer Funktionen verhinderten Präsidentinnen oder Präsidenten ihr bzw. sein Amt wieder ausüben kann.
 
 ## Art. 19
-<!-- {"label":"Art. 19","id":"LBG40008219","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
+<!-- {"label":"Art. 19","id":"LBG40022585","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **Artikel 19**
 **Landtagsdirektion**
 (1) Die Landtagsdirektion ist die Geschäftsstelle des Landtages. Diese besteht aus der Landtagsdirektorin oder dem Landtagsdirektor, deren oder dessen Stellvertreterin oder Stellvertreter und den übrigen Bediensteten.
 (2) Die Präsidentin oder der Präsident bestellt nach Maßgabe der Bestimmungen der Geschäftsordnung des Landtages die Landtagsdirektorin oder den Landtagsdirektor, deren oder dessen Stellvertreterin oder Stellvertreter und die Bediensteten der Landtagsdirektion.
-(3) Der Landtagsdirektorin oder dem Landtagsdirektor obliegt die Leitung des inneren Dienstes der Landtagsdirektion. Die Landtagsdirektorin oder der Landtagsdirektor und deren oder dessen Stellvertreterin oder Stellvertreter müssen rechtskundige Verwaltungsbeamtinnen oder Verwaltungsbeamte sein.
+(3) Der Landtagsdirektorin oder dem Landtagsdirektor obliegt die Leitung des inneren Dienstes der Landtagsdirektion. Die Landtagsdirektorin oder der Landtagsdirektor und deren oder dessen Stellvertreterin oder Stellvertreter müssen rechtskundige Verwaltungsbedienstete sein.
 
 ## Art. 20
 <!-- {"label":"Art. 20","id":"LBG40008220","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
@@ -233,11 +233,11 @@ Mitglieder des Landtages derselben wahlwerbenden Partei haben das Recht, sich in
 (2) Später eintretende Landtagsabgeordnete leisten über Aufforderung der Präsidentin oder des Präsidenten des Landtages die Angelobung bei ihrem Eintritt.
 
 ## Art. 24
-<!-- {"label":"Art. 24","id":"LBG40005494","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
+<!-- {"label":"Art. 24","id":"LBG40022586","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **Artikel 24**
 **Persönliche Immunität**
-(1) Die Mitglieder des Landtages dürfen wegen der in Ausübung ihres Berufes geschehenen Abstimmungen niemals, wegen der in diesem Beruf gemachten mündlichen oder schriftlichen Äußerungen nur vom Landtag verantwortlich gemacht werden.
+(1) Die Mitglieder des Landtages dürfen wegen der in Ausübung ihres Berufes geschehenen Abstimmungen niemals, wegen der in diesem Beruf gemachten mündlichen oder schriftlichen Äußerungen nur vom Landtag verantwortlich gemacht werden; dies gilt nicht bei behördlicher Verfolgung wegen Verleumdung.
 (2) Die Mitglieder des Landtages dürfen wegen einer strafbaren Handlung - den Fall der Ergreifung auf frischer Tat bei Verübung eines Verbrechens ausgenommen - nur mit Zustimmung des Landtages verhaftet werden. Desgleichen bedürfen Hausdurchsuchungen bei Mitgliedern des Landtages der Zustimmung des Landtages.
 (3) Ansonsten dürfen Mitglieder des Landtages ohne Zustimmung des Landtages wegen einer strafbaren Handlung nur dann behördlich verfolgt werden, wenn diese offensichtlich in keinem Zusammenhang mit der politischen Tätigkeit der oder des betreffenden Landtagsabgeordneten steht. Die Behörde hat jedoch eine Entscheidung des Landtages über das Vorliegen eines solchen Zusammenhanges einzuholen, wenn dies die oder der betreffende Landtagsabgeordnete oder mindestens ein Drittel der Mitglieder des mit diesen Angelegenheiten betrauten ständigen Ausschusses verlangt. Im Falle eines solchen Verlangens hat jede behördliche Verfolgungshandlung sofort zu unterbleiben oder ist eine solche abzubrechen.
 (4) Die Zustimmung des Landtages gilt in allen diesen Fällen als erteilt, wenn der Landtag über ein entsprechendes Ersuchen der zur Verfolgung berufenen Behörde nicht innerhalb von acht Wochen entschieden hat; zum Zwecke der rechtzeitigen Beschlußfassung des Landtages hat die Präsidentin oder der Präsident des Landtages ein solches Ersuchen spätestens am vorletzten Tag dieser Frist zur Abstimmung zu stellen. Die tagungsfreie Zeit wird in diese Frist nicht eingerechnet.
@@ -317,11 +317,11 @@ gestelltes Verlangen auf Erlassung, Änderung oder Aufhebung von Gesetzen (Volks
 (2) Landesverfassungsgesetze oder in einfachen Landesgesetzen enthaltene Verfassungsbestimmungen können nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen beschlossen oder geändert werden; sie sind als solche („Landesverfassungsgesetz“, „Verfassungsbestimmung“) ausdrücklich zu bezeichnen.
 
 ## Art. 32
-<!-- {"label":"Art. 32","id":"LBG40015242","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
+<!-- {"label":"Art. 32","id":"LBG40022587","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **Artikel 32**
 **Mitwirkung von Bundesorganen, Zustimmung der Bundesregierung**
-Insoweit ein Landesgesetz bei der Vollziehung die Mitwirkung von Bundesorganen vorsieht, muss zu dieser Mitwirkung die Zustimmung der Bundesregierung eingeholt werden. Solche Gesetzesbeschlüsse sind unmittelbar nach der Beschlussfassung des Landtages von der Landeshauptfrau oder dem Landeshauptmann dem Bundeskanzleramt bekanntzugeben. Die Zustimmung gilt als erteilt, wenn die Bundesregierung nicht innerhalb von acht Wochen nach dem Tag, an dem der Gesetzesbeschluss beim Bundeskanzleramt eingelangt ist, der Landeshauptfrau oder dem Landeshauptmann mitgeteilt hat, dass die Mitwirkung der Bundesorgane verweigert wird. Vor Ablauf dieser Frist darf die Kundmachung des Gesetzesbeschlusses nur erfolgen, wenn die Bundesregierung ausdrücklich zugestimmt hat.
+Insoweit ein Landesgesetz bei der Vollziehung die Mitwirkung von Bundesorganen vorsieht, muss zu dieser Mitwirkung die Zustimmung der Bundesregierung eingeholt werden. Solche Gesetzesbeschlüsse sind unmittelbar nach der Beschlussfassung des Landtages von der Landeshauptfrau oder dem Landeshauptmann dem Bundeskanzleramt bekanntzugeben. Die Zustimmung gilt als erteilt, wenn die Bundesregierung nicht innerhalb von acht Wochen nach dem Tag, an dem der Gesetzesbeschluss beim Bundeskanzleramt eingelangt ist, der Landeshauptfrau oder dem Landeshauptmann mitgeteilt hat, dass die Mitwirkung der Bundesorgane verweigert wird. Vor Ablauf dieser Frist darf die Kundmachung des Gesetzesbeschlusses nur erfolgen, wenn die Bundesregierung die ausdrückliche Zustimmung mitgeteilt hat.
 
 ## Art. 33
 <!-- {"label":"Art. 33","id":"LBG40005499","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
@@ -365,17 +365,18 @@ Insoweit ein Landesgesetz bei der Vollziehung die Mitwirkung von Bundesorganen v
 (2) Die Mitglieder des Landtages, die einen Antrag im Sinne des Absatz 1 gestellt haben, haben außerdem eine Bevollmächtigte oder einen Bevollmächtigten oder mehrere Bevollmächtigte für ihre Vertretung im Verfahren vor dem Verfassungsgerichtshof zu bezeichnen.
 
 ## Art. 37
-<!-- {"label":"Art. 37","id":"LBG40015244","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
+<!-- {"label":"Art. 37","id":"LBG40022588","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **D. MITWIRKUNG AN DER VOLLZIEHUNG**
 **Artikel 37**
 **Landesvoranschlag, Grundsätze der Finanzgebarung**
-(1) Dem Landtag ist spätestens einen Monat vor Ablauf des Finanzjahres von der Landesregierung ein Voranschlag der Einnahmen und Ausgaben des Landes für das folgende Finanzjahr vorzulegen (Landesvoranschlag).
+(1) Der Landeshaushalt besteht aus dem Ergebnis-, dem Finanzierungs- und dem Vermögenshaushalt. Finanzjahr ist das Kalenderjahr.
+(1a) Dem Landtag ist spätestens einen Monat vor Ablauf des Finanzjahres von der Landesregierung ein Voranschlag der Einzahlungen und Erträge sowie der Auszahlungen und Aufwendungen des Landes für das folgende Finanzjahr vorzulegen (Landesvoranschlag). Der Landesvoranschlag hat den Ergebnisvoranschlag, den Finanzierungsvoranschlag und den Stellenplan sowie gegebenenfalls weitere für die Haushaltsführung wesentliche Grundlagen zu enthalten.
 (2) Der Landtag beschließt den Landesvoranschlag vor Beginn des Finanzjahres.
 (3) Der vom Landtag beschlossene Landesvoranschlag ist die Grundlage für die Gebarung des Landes.
 (4) Die Landesregierung ist bei der Vollziehung des Landesvoranschlages an die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit gebunden.
 (5) Die Landesregierung kann dem Landtag im Laufe eines Finanzjahres Nachträge zum Landesvoranschlag vorlegen.
-(6) Die Finanzgebarungen des Landes und sonstiger Rechtsträger (ausgenommen Gemeinden und Gemeindeverbände), die im Sinne des Europäischen Systems volkswirtschaftlicher Gesamtrechnungen 1995 (ESVG 1995) dem Sektor Staat zugerechnet werden und deren Organisationsrecht in die Gesetzgebungskompetenz des Landes fällt, sind risikoavers auszurichten. Insbesondere sind bei der Finanzgebarung keine vermeidbaren Risiken einzugehen und volle Transparenz zu gewährleisten.
+(6) Die Finanzgebarungen des Landes und sonstiger Rechtsträger (ausgenommen Gemeinden und Gemeindeverbände), die im Sinne des Europäischen Systems volkswirtschaftlicher Gesamtrechnungen 2010 (ESVG 2010) dem Sektor Staat zugerechnet werden und deren Organisationsrecht in die Gesetzgebungskompetenz des Landes fällt, sind risikoavers auszurichten. Insbesondere sind bei der Finanzgebarung keine vermeidbaren Risiken einzugehen und volle Transparenz zu gewährleisten.
 (7) Die näheren Bestimmungen über die risikoaverse Ausrichtung der Finanzgebarung sind durch Landesgesetz zu treffen.
 
 ## Art. 37a
@@ -394,38 +395,38 @@ Für Bürgschaften zu Lasten des Landes, Leasingfinanzierungen, zur Veräußerun
 (2) Die Versorgung der Gemeindebürger mit einwandfreiem Trinkwasser ist eine Pflichtaufgabe der Gemeinde oder eines hiefür gebildeten Gemeindeverbandes. Für die vom Benützer zu entrichtende Gebühr kann die Gemeinde oder der Gemeindeverband unter Bedachtnahme auf die Leistungsfähigkeit der Bevölkerung Höchstbeträge festsetzen.
 
 ## Art. 38
-<!-- {"label":"Art. 38","id":"LBG12002377","since":"1982-10-04"} -->
+<!-- {"label":"Art. 38","id":"LBG40022589","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **Artikel 38**
 **Voranschlagsprovisorium**
-Wird der Landesvoranschlag nicht vor Beginn des folgenden Finanzjahres beschlossen, so ist die Landesregierung ermächtigt, den Landeshaushalt für die ersten drei Monate des folgenden Finanzjahres unter sinngemäßer Anwendung des Landesvoranschlages für das vorhergegangene Finanzjahr zu führen. Dabei dürfen Ausgaben, sofern ihre Höhe nicht durch Gesetz oder sonstige generelle Norm zwingend vorgeschrieben ist, für einen Monat ein Zwölftel der veranschlagten entsprechenden Ausgabenbeträge des vorhergegangenen Jahres nicht übersteigen. Die zur Erfüllung bereits vor Eintreten des Provisoriums bestehender rechtsverbindlicher Verpflichtungen erforderlichen Ausgaben sind nach Maßgabe ihrer Fälligkeit zu bestreiten. Nach Ablauf der drei Monate hat der Landtag durch Beschluß Vorkehrungen für die Haushaltsführung zu treffen.
+Wird der Landesvoranschlag nicht vor Beginn des folgenden Finanzjahres beschlossen, so ist die Landesregierung ermächtigt, den Landeshaushalt für die ersten drei Monate des folgenden Finanzjahres unter sinngemäßer Anwendung des Landesvoranschlages für das vorhergegangene Finanzjahr zu führen. Dabei dürfen Auszahlungen und Aufwendungen, sofern ihre Höhe nicht durch Gesetz oder sonstige generelle Norm zwingend vorgeschrieben ist, für einen Monat ein Zwölftel der veranschlagten entsprechenden Auszahlungen und Aufwendungen des vorhergegangenen Jahres nicht übersteigen. Die zur Erfüllung bereits vor Eintreten des Provisoriums bestehender rechtsverbindlicher Verpflichtungen erforderlichen Auszahlungen und Aufwendungen sind nach Maßgabe ihrer Fälligkeit zu bestreiten. Nach Ablauf der drei Monate hat der Landtag durch Beschluß Vorkehrungen für die Haushaltsführung zu treffen.
 
 ## Art. 39
-<!-- {"label":"Art. 39","id":"LBG12002748","since":"1983-03-16","amended_by":"LGBl. Nr. 6/1983"} -->
+<!-- {"label":"Art. 39","id":"LBG40022590","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **Artikel 39**
 **Finanzplan**
 (1) Die Landesregierung hat anläßlich der Vorlage des ersten Budgets ihrer Funktionsperiode dem Landtag einen Finanzplan über die Grundlagen der Veranschlagungen für den Zeitraum der nächsten fünf Jahre vorzulegen.
 (2) Der Finanzplan hat insbesonders zu enthalten:
-- 1. Umfang und Zusammensetzung der voraussichtlichen Ausgaben in dem Zeitraum der nächsten fünf Jahre, gegliedert nach Jahresbeträgen und Aufgabenbereichen;
+- 1. Umfang und Zusammensetzung der voraussichtlichen Auszahlungen und Aufwendungen in dem Zeitraum der nächsten fünf Jahre, gegliedert nach Jahresbeträgen und Aufgabenbereichen;
 - 2. die Bedeckungsmaßnahmen, die hiefür in Aussicht genommen werden;
 - 3. die Annahmen über die wirtschaftliche Entwicklung;
 - 4. die dazu erforderlichen Erläuterungen.
 (3) Bei der Beschlußfassung des Landesvoranschlages sind allfällige Abweichungen vom Finanzplan festzustellen. Der Finanzplan ist dieser Feststellung entsprechend fortzuführen.
 
 ## Art. 40
-<!-- {"label":"Art. 40","id":"LBG12002379","since":"1982-10-04"} -->
+<!-- {"label":"Art. 40","id":"LBG40022591","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **Artikel 40**
 **Finanzielle Auswirkungen neuer rechtsetzender Maßnahmen**
-Jedem Entwurf eines Landesgesetzes, einer Verordnung oder einer sonstigen Maßnahme, der mit Mehrausgaben verbunden sein könnte, ist eine Berechnung anzuschließen, aus der die Gesamtbelastung des Landes sowie die in den einzelnen Finanzjahren anfallenden Anteile hervorgehen. Die Notwendigkeit der Ausgabe ist zu begründen, und für ihre Bedeckung sind entsprechende Vorschläge zu erstatten.
+Jedem Entwurf eines Landesgesetzes, einer Verordnung oder einer sonstigen Maßnahme, der mit zusätzlichen finanziellen Auswirkungen verbunden sein könnte, ist eine Berechnung anzuschließen, aus der die Gesamtbelastung des Landes sowie die in den einzelnen Finanzjahren anfallenden Anteile hervorgehen. Die Notwendigkeit der Auszahlungen und Aufwendungen ist zu begründen, und für ihre Bedeckung sind entsprechende Vorschläge zu erstatten.
 
 ## Art. 41
-<!-- {"label":"Art. 41","id":"LBG12002380","since":"1982-10-04"} -->
+<!-- {"label":"Art. 41","id":"LBG40022592","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **Artikel 41**
-**Rechnungsabschluß**
-Die Landesregierung hat dem Landtag ehestens, jedenfalls aber vor der Vorlage des Landesvoranschlages für das folgende Finanzjahr, den Rechnungsabschluß über das vergangene Finanzjahr vorzulegen.
+**Rechnungsabschluss**
+Die Landesregierung hat dem Landtag ehestens, jedenfalls aber vor der Vorlage des Landesvoranschlages für das folgende Finanzjahr, den Rechnungsabschluss über das vergangene Finanzjahr vorzulegen. Der Rechnungsabschluss hat die Ergebnisrechnung, die Finanzierungsrechnung, die Vermögensrechnung und die Nettoveränderung sowie gegebenenfalls weitere Nachweise zu enthalten.
 
 ## Art. 42
 <!-- {"label":"Art. 42","id":"LBG40005503","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
@@ -460,12 +461,12 @@ Die Landesregierung hat dem Landtag ehestens, jedenfalls aber vor der Vorlage de
 (4) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
 ## Art. 43
-<!-- {"label":"Art. 43","id":"LBG40015246","since":"2014-01-01","amended_by":"LGBl. Nr. 75/2013"} -->
+<!-- {"label":"Art. 43","id":"LBG40022593","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **Artikel 43**
 **Überprüfung der Geschäftsführung der Landesregierung Fragerecht des Landtages**
 (1) Der Landtag ist befugt, die Geschäftsführung der Landesregierung zu überprüfen und deren Mitglieder über alle Gegenstände der Vollziehung, soweit es sich nicht um die Verwaltungsgerichtsbarkeit handelt, zu befragen und alle einschlägigen Auskünfte zu verlangen.
-(2) Dem Fragerecht unterliegen insbesondere Regierungsakte sowie Angelegenheiten der behördlichen Verwaltung oder der Verwaltung des Landes als Träger von Privatrechten.
+(2) Dem Fragerecht unterliegen insbesondere Regierungsakte, Angelegenheiten der behördlichen Verwaltung, der Verwaltung des Landes als Träger von Privatrechten sowie der gesellschaftsrechtlichen Beteiligungen des Landes. Hiervon ausgenommen sind Bereiche, die der Wahrung berechtigter Geheimhaltungsinteressen, insbesondere im Hinblick auf Datenschutz sowie auf Geschäfts- und Betriebsgeheimnisse, unterliegen.
 (3) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
 ## Art. 44
@@ -509,11 +510,11 @@ Jedes Mitglied des Landtages hat das Recht, an die Mitglieder der Landesregierun
 Der Landtag hat auf Beschluß oder auf Verlangen von mindestens einem Drittel seiner Mitglieder eine parlamentarische Enquete über Angelegenheiten seines Wirkungsbereiches abzuhalten. Hiebei sind, soweit dies einer umfassenden Information dient, schriftliche Äußerungen einzuholen sowie Sachverständige und andere Auskunftspersonen beizuziehen. Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
 ## Art. 48
-<!-- {"label":"Art. 48","id":"LBG12002387","since":"1982-10-04"} -->
+<!-- {"label":"Art. 48","id":"LBG40022594","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **Artikel 48**
 **Auskunftsrecht und Akteneinsicht**
-(1) Jedes Mitglied des Landtages hat das Recht, von den Mitgliedern der Landesregierung Auskünfte über Angelegenheiten einzuholen, die Gegenstand einer Verhandlung des Landtages sind. Hiebei ist die erforderliche Akteneinsicht zu gewähren.
+(1) Jedes Mitglied des Landtages hat das Recht, von den Mitgliedern der Landesregierung Auskünfte über Angelegenheiten einzuholen, die Gegenstand einer Verhandlung des Landtages sind. Hiebei ist im Amt der Burgenländischen Landesregierung die erforderliche Akteneinsicht zu gewähren. Von der Akteneinsicht ausgenommen sind Akten oder Aktenbestandteile, die der Wahrung berechtigter Geheimhaltungsinteressen, insbesondere im Hinblick auf Datenschutz sowie auf Geschäfts- und Betriebsgeheimnisse, unterliegen.
 (2) Wird dem Begehren des Mitgliedes des Landtages nicht entsprochen, so hat auf dessen Verlangen das Mitglied der Landesregierung dies im Landtag zu begründen.
 
 ## Art. 49
@@ -748,21 +749,21 @@ Die Zuständigkeit der bundesgesetzlich eingerichteten Volksanwaltschaft erstrec
 (2) Das Amt der Landesregierung gliedert sich in Abteilungen, auf die die Geschäfte nach ihrem Gegenstand und ihrem sachlichen Zusammenhang aufgeteilt werden. Nach Bedarf können die Abteilungen zu Gruppen zusammengefaßt werden.
 
 ## Art. 72
-<!-- {"label":"Art. 72","id":"LBG12002405","since":"1982-10-04"} -->
+<!-- {"label":"Art. 72","id":"LBG40022595","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **Artikel 72**
 **Geschäftseinteilung und Geschäftsordnung des Amtes der Landesregierung**
-(1) Die Zahl der Abteilungen und die Aufteilung der Geschäfte auf sie, im Bedarfsfall auch die Zusammenfassung der Abteilungen zu Gruppen, wird in der Geschäftseinteilung des Amtes der Landesregierung festgesetzt. Die Geschäftseinteilung wird vom Landeshauptmann mit Zustimmung der Landesregierung (Artikel 60 Absatz 2) und - soweit hiebei Geschäfte der mittelbaren Bundesverwaltung in Betracht kommen - mit Zustimmung der Bundesregierung erlassen.
-(2) Die Abteilungen des Amtes der Landesregierung besorgen die ihnen nach der Geschäftseinteilung zukommenden Geschäfte unter der Leitung und Verantwortung der Landesregierung oder einzelner Mitglieder derselben und, soweit es sich um solche der mittelbaren Bundesverwaltung handelt, unter der Leitung des Landeshauptmannes nach den Bestimmungen der vom Landeshauptmann mit Zustimmung der Landesregierung (Artikel 60 Absatz 2) und, soweit die Geschäfte der mittelbaren Bundesverwaltung in Betracht kommen, mit Zustimmung der Bundesregierung zu erlassenden Geschäftsordnung des Amtes der Landesregierung.
+(1) Die Zahl der Abteilungen und die Aufteilung der Geschäfte auf sie, im Bedarfsfall auch die Zusammenfassung der Abteilungen zu Gruppen, wird in der Geschäftseinteilung des Amtes der Landesregierung festgesetzt. Die Geschäftseinteilung wird vom Landeshauptmann mit Zustimmung der Landesregierung (Artikel 60 Absatz 2) erlassen.
+(2) Die Abteilungen des Amtes der Landesregierung besorgen die ihnen nach der Geschäftseinteilung zukommenden Geschäfte unter der Leitung und Verantwortung der Landesregierung oder einzelner Mitglieder derselben und, soweit es sich um solche der mittelbaren Bundesverwaltung handelt, unter der Leitung des Landeshauptmannes nach den Bestimmungen der vom Landeshauptmann mit Zustimmung der Landesregierung (Artikel 60 Absatz 2) zu erlassenden Geschäftsordnung des Amtes der Landesregierung.
 
 ## Art. 73
-<!-- {"label":"Art. 73","id":"LBG12002406","since":"1982-10-04"} -->
+<!-- {"label":"Art. 73","id":"LBG40022596","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **Artikel 73**
 **Landesamtsdirektor**
 (1) Die Leitung des inneren Dienstes des Amtes der Landesregierung obliegt unter der unmittelbaren Aufsicht des Landeshauptmannes (Landeshauptmann-Stellvertreters) dem Landesamtsdirektor.
-(2) Zum Landesamtsdirektor ist von der Landesregierung mit Zustimmung der Bundesregierung ein rechtskundiger Verwaltungsbeamter zu bestellen.
-(3) In Verhinderung des Landesamtsdirektors kommen dessen Obliegenheiten dem in der gleichen Weise wie der Landesamtsdirektor zu bestellenden rechtskundigen Verwaltungsbeamten zu (Landesamtsdirektor-Stellvertreter).
+(2) Zum Landesamtsdirektor ist von der Landesregierung ein rechtskundiger Bediensteter des Amtes der Landesregierung zu bestellen.
+(3) In Verhinderung des Landesamtsdirektors kommen dessen Obliegenheiten dem in der gleichen Weise wie der Landesamtsdirektor zu bestellenden rechtskundigen Bediensteten des Amtes der Landesregierung zu (Landesamtsdirektor-Stellvertreter).
 (4) Der Landesamtsdirektor hat für einen gesetzmäßigen, einheitlichen und geregelten Geschäftsgang in sämtlichen Geschäften des Amtes der Landesregierung zu sorgen. Er ist auch in den Angelegenheiten der mittelbaren Bundesverwaltung das Hilfsorgan des Landeshauptmannes.
 
 ## Art. 74
@@ -987,7 +988,7 @@ Akte der Vollziehung und sonstige Rechtsakte auf Grund des Landes-Verfassungsges
 Die zur Durchführung eines Volksbegehrens, einer Volksabstimmung, einer Volksbefragung oder Bürgerinitiative und Bürgerbegutachtung erforderlichen Eingaben, Bestätigungen und sonstigen Schriften sind von Landes- und Gemeindeverwaltungsabgaben befreit.
 
 ## Art. 90
-<!-- {"label":"Art. 90","id":"LBG40016840","since":"2014-12-18","amended_by":"LGBl. Nr. 64/2014"} -->
+<!-- {"label":"Art. 90","id":"LBG40022597","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **Artikel 90**
 **Inkrafttreten, Außerkrafttreten**
@@ -1003,3 +1004,6 @@ Die zur Durchführung eines Volksbegehrens, einer Volksabstimmung, einer Volksbe
 - 3. Art. 53 tritt mit Ablauf des Tages der Wahl des Landtages für die XXI. Gesetzgebungsperiode in Kraft und ist erstmals bei der Wahl der Landesregierung für die XXI. Gesetzgebungsperiode anzuwenden. Die Wahl der Mitglieder der Landesregierung in der XX. Gesetzgebungsperiode ist nach den bis zum Inkrafttreten der Novelle LGBl. Nr. 64/2014 geltenden Bestimmungen durchzuführen.
 - 4. Art. 51 Abs. 1 in der Fassung der Z 9 tritt mit Beginn der XXII. Gesetzgebungsperiode des Landtages in Kraft. Zugleich tritt Art. 51 Abs. 1 in der Fassung der Z 8 außer Kraft.
 - 5. Art. 74 Abs. 1, Art. 74 Abs. 2 Z 8 bis 16, Art. 74a Abs. 1a, 1b, 2 und 3 treten mit 1. Jänner 2016 in Kraft.
+(6) Für das Inkrafttreten des Landesverfassungsgesetzes LGBl. Nr. 43/2020 gilt Folgendes:
+- 1. die Änderungen des Art. 15 und Art. 16 Abs. 2 treten mit Ablauf des Tages der Wahl des Landtages für die XXIII. Gesetzgebungsperiode des Landtages in Kraft und sind erstmals bei der Wahl der Präsidenten für die XXIII. Gesetzgebungsperiode des Landtages anzuwenden.
+- 2. die Änderung im Inhaltsverzeichnis, Art. 10 Abs. 5, Art. 19 Abs. 3, Art. 24 Abs. 1, Art. 32, Art. 37 Abs. 1, 1a und 6, Art. 38, Art. 39 Abs. 2 Z 1, Art. 40, Art. 41, Art. 43 Abs. 2, Art. 48 Abs. 1, Art. 72 Abs. 1 und 2 sowie Art. 73 Abs. 2 und 3 treten mit dem der Kundmachung folgenden Tag in Kraft.

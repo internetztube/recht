@@ -103,16 +103,21 @@ Die deutsche Sprache ist die Verhandlungssprache des Landtages und seiner Aussch
 (3) Die Bestellungsurkunden des Landeshauptmannes und der übrigen Mitglieder der Landesregierung sind vom Präsidenten des Landtages mit dem Tag der Angelobung gemäß Absatz 1 und 2 auszufertigen und, soweit es sich um die übrigen Mitglieder der Landesregierung handelt, vom Landeshauptmann gegenzuzeichnen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40016937","since":"2015-07-09","amended_by":"LGBl. Nr. 5/2015"} -->
+<!-- {"label":"§ 10","id":"LBG40022600","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **§ 10**
 **Landtagsklubs**
 (1) Mitglieder des Landtages derselben wahlwerbenden Partei haben zu Beginn einer Gesetzgebungsperiode, spätestens jedoch einen Monat vom Tag des ersten Zusammentrittes des Landtages an gerechnet, das Recht, sich in einem - einzigen - Klub zusammenzuschließen. Wird von Landtagsabgeordneten einer wahlwerbenden Partei dem Präsidenten mehr als ein Zusammenschluss mitgeteilt, so ist die zahlenmäßig größere Gruppe von Landtagsabgeordneten als Klub anzuerkennen. Bei gleicher Personenzahl ist jene Gruppe von Landtagsabgeordneten als Klub anzuerkennen, der der Listenerste des jeweiligen Landeswahlvorschlages angehört.
 (2) Landtagsabgeordnete, die nicht derselben wahlwerbenden Partei angehören, können sich zu Beginn einer Gesetzgebungsperiode, spätestens jedoch einen Monat vom Tag des ersten Zusammentrittes des Landtages an gerechnet, nur mit Zustimmung des Landtages in einem Klub zusammenschließen.
-(3) Für den Zusammenschluss zu einem Klub und den Bestand eines Klubs ist die Zahl von mindestens drei Mitgliedern erforderlich.
+(3) Für den Zusammenschluss zu einem Klub und den Bestand eines Klubs ist die Zahl von mindestens zwei Mitgliedern erforderlich.
 (4) Die Konstituierung eines Klubs sowie jede Neubestellung der Obmänner und ihrer Stellvertreter sowie der geschäftsführenden Obmänner sind dem Präsidenten des Landtages schriftlich mitzuteilen.
 (5) Ist ein geschäftsführender Obmann bestellt worden, so übt dieser alle nach diesem Gesetz dem Obmann des Klubs zukommenden Rechte und Pflichten aus.
-(6) Den Klubs sind zur Erfüllung ihrer parlamentarischen Aufgaben das erforderliche Personal und die notwendigen Sacheinrichtungen zur Verfügung zu stellen. Den Klubs der nicht in der Landesregierung vertretenen wahlwerbenden Parteien sind bei einer Mitgliederzahl von mindestens sechs zwei, bei einer Mitgliederzahl von mindestens zehn vier, und bei einer Mitgliederzahl von mindestens 15 sechs zusätzliche Referenten zur Verfügung zu stellen.
+(6) Den Klubs sind zur Erfüllung ihrer parlamentarischen Aufgaben das erforderliche Personal und die notwendigen Sacheinrichtungen zur Verfügung zu stellen. Die personelle Grundausstattung eines Klubs umfasst einen Klubdirektor und eine Sekretariatskraft. Zudem sind jedem Klub
+- 1. bei einer Mitgliederzahl ab vier: ein Referent,
+- 2. bei einer Mitgliederzahl ab sechs: ein Referent und ein Sachbearbeiter,
+- 3. bei einer Mitgliederzahl ab zehn: zwei Referenten, zwei Sachbearbeiter sowie ein halbes Vollzeitäquivalent einer Sekretariatskraft,
+- 4. bei einer Mitgliederzahl ab fünfzehn: drei Referenten, drei Sachbearbeiter sowie ein halbes Vollzeitäquivalent einer Sekretariatskraft,
+zur Verfügung zu stellen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG40015065","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
@@ -125,7 +130,7 @@ Die deutsche Sprache ist die Verhandlungssprache des Landtages und seiner Aussch
 (4) Die drei Präsidenten bilden das Präsidium des Burgenländischen Landtages; dieses entscheidet einvernehmlich.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG12002430","since":"1982-10-04"} -->
+<!-- {"label":"§ 12","id":"LBG40022601","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **II. Geschäftsführung der Präsidenten des Landtages und Landtagsdirektion**
 **§ 12**
@@ -135,9 +140,10 @@ Die deutsche Sprache ist die Verhandlungssprache des Landtages und seiner Aussch
 (3) Er handhabt die Geschäftsordnung und achtet auf deren Einhaltung, erteilt das Wort, stellt die Fragen zur Abstimmung und spricht das Ergebnis aus.
 (4) Der Präsident führt die erforderlichen Zuweisungen der im § 20 Abs. 1 aufgezählten Verhandlungsgegenstände in der auf ihr Einlangen folgenden Sitzung des Landtages an die Ausschüsse durch.
 (5) Er hat das Recht der Entgegennahme und der Zuteilung aller an den Landtag gelangenden Schriftstücke.
-(6) Wahlen auf die Tagesordnung zu stellen, ist der Präsident jederzeit berechtigt.
+(6) Wahlen und Bestellungen auf die Tagesordnung zu stellen, ist der Präsident jederzeit berechtigt.
 (7) Er handhabt die Hausordnung und hat für die Aufrechterhaltung der Ruhe und Ordnung im Sitzungssaal und in den Räumen des Landtages zu sorgen. Er ist jederzeit, insbesondere im Falle einer Störung, berechtigt, die Sitzung auf längstens 48 Stunden zu unterbrechen oder zu schließen; er kann die Entfernung einzelner Ruhestörer und die Räumung der Galerie verfügen.
 (8) Dem Präsidenten obliegt die Vertretung des Landtages und seiner Ausschüsse nach außen. Er unterzeichnet schriftliche Ausfertigungen, die vom Landtag ausgehen.
+(9) Zur Wahrnehmung seiner Aufgaben ist dem Präsidenten und dem Zweiten Präsidenten das erforderliche Personal zur Verfügung zu stellen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG40015066","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
@@ -149,13 +155,13 @@ Die deutsche Sprache ist die Verhandlungssprache des Landtages und seiner Aussch
 (3) Das Präsidium kann Änderungen im Text eines Gesetzesbeschlusses zur Behebung von Formfehlern, stilistischen oder sinnstörenden Fehlern vornehmen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40015067","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
+<!-- {"label":"§ 14","id":"LBG40022602","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **§ 14**
 **Landtagsdirektion**
 (1) Zur Besorgung der parlamentarischen Dienste und der Verwaltungsangelegenheiten im Bereich des Landtages ist die Landtagsdirektion berufen, die dem Präsidenten des Landtages untersteht. Sie ist die ständige Geschäftsstelle des Landtages, seiner Ausschüsse, der Präsidenten und der Präsidialkonferenz.
 (2) Der Präsident des Landtages bestellt im Einvernehmen mit der Landesregierung den Landtagsdirektor, den Landtagsdirektor-Stellvertreter und die übrigen Bediensteten der Landtagsdirektion und weist das Personal den Landtagklubs zu. Bei der Bestellung der den Landtagsklubs zuzuweisenden Bediensteten kommt den jeweiligen Klubobmännern ein Vorschlagsrecht zu und ist darüber hinaus das Einvernehmen mit ihnen herzustellen.
-(3) Die Leitung der Landtagsdirektion obliegt, unbeschadet des Weisungsrechtes des Präsidenten des Landtages, dem Landtagsdirektor. Der Landtagsdirektor und sein Stellvertreter müssen rechtskundige Verwaltungsbeamte sein.
+(3) Die Leitung der Landtagsdirektion obliegt, unbeschadet des Weisungsrechtes des Präsidenten des Landtages, dem Landtagsdirektor. Der Landtagsdirektor und sein Stellvertreter müssen rechtskundige Verwaltungsbedienstete sein.
 (4) Die Bediensteten des Landtages sind hinsichtlich ihrer Stellung, Pflichten und Rechte den Landesbediensteten gleichgestellt.
 (5) Soweit es zur Besorgung der Aufgaben der Landtagsdirektion und der Landtagsklubs erforderlich ist, kann der Präsident des Landtages im Einvernehmen mit der Landesregierung fallweise auch andere Bedienstete des Amtes der Landesregierung verwenden und Einrichtungen des Amtes der Landesregierung benützen.
 
@@ -340,25 +346,25 @@ Nahe Angehörige im Sinne der Z 2 sind Ehegatten oder eingetragene Partner und P
 (5) Der Präsident und der Vizepräsident des Rechnungshofes sind berechtigt, an den Verhandlungen des Landtages sowie seiner Ausschüsse und deren Unterausschüsse über die Berichte des Rechnungshofes teilzunehmen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG12002439","since":"1982-10-04"} -->
+<!-- {"label":"§ 28","id":"LBG40022603","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **§ 28**
 **Überprüfung der Geschäftsführung der Landesregierung, Auskunftsrecht und Akteneinsicht**
 (1) Der Landtag ist befugt, die Geschäftsführung der Landesregierung zu überprüfen und deren Mitglieder über alle Gegenstände der Vollziehung zu befragen und alle einschlägigen Auskünfte zu verlangen.
-(2) Dem Fragerecht unterliegen insbesondere Regierungsakte sowie Angelegenheiten der behördlichen Verwaltung oder der Verwaltung des Landes als Träger von Privatrechten.
-(3) Jeder Landtagsabgeordnete hat das Recht, von den Mitgliedern der Landesregierung Auskünfte über Angelegenheiten einzuholen, die Gegenstand einer Verhandlung des Landtages sind. Hiebei ist die erforderliche Akteneinsicht zu gewähren.
+(2) Dem Fragerecht unterliegen insbesondere Regierungsakte, Angelegenheiten der behördlichen Verwaltung, der Verwaltung des Landes als Träger von Privatrechten sowie der gesellschaftsrechtlichen Beteiligungen des Landes. Hiervon ausgenommen sind Bereiche, die der Wahrung berechtigter Geheimhaltungsinteressen, insbesondere im Hinblick auf Datenschutz sowie auf Geschäfts- und Betriebsgeheimnisse, unterliegen.
+(3) Jeder Landtagsabgeordnete hat das Recht, von den Mitgliedern der Landesregierung Auskünfte über Angelegenheiten einzuholen, die Gegenstand einer Verhandlung des Landtages sind. Hiebei ist im Amt der Burgenländischen Landesregierung die erforderliche Akteneinsicht zu gewähren. Von der Akteneinsicht ausgenommen sind Akten oder Aktenbestandteile, die der Wahrung berechtigter Geheimhaltungsinteressen, insbesondere im Hinblick auf Datenschutz sowie auf Geschäfts- und Betriebsgeheimnisse, unterliegen.
 (4) Wird dem Begehren des Landtagsabgeordneten nicht entsprochen, so hat auf dessen Verlangen das Mitglied der Landesregierung dies im Landtag zu begründen.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"LBG40015072","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
+<!-- {"label":"§ 28a","id":"LBG40022604","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **§ 28a**
 **Wahrung des Datenschutzes**
-(1) Im Rahmen der Tätigkeit des Landtages ist bei der Weitergabe von Informationen, selbst wenn sie im Zuge von Beratungen in nicht öffentlichen Sitzungen bekannt werden, das Grundrecht auf Datenschutz gemäß § 1 des Datenschutzgesetzes 2000 - DSG 2000, BGBl. I Nr. 165/1999, in der Fassung des Gesetzes BGBl. I Nr. 57/2013, im Einklang mit dem Grundsatz der Öffentlichkeit parlamentarischer Tätigkeit zu wahren.
+(1) Im Rahmen der Tätigkeit des Landtages ist bei der Weitergabe von Informationen, selbst wenn sie im Zuge von Beratungen in nicht öffentlichen Sitzungen bekannt werden, das Grundrecht auf Datenschutz gemäß § 1 des des Datenschutzgesetzes - DSG, BGBl. I Nr. 165/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2019, im Einklang mit dem Grundsatz der Öffentlichkeit parlamentarischer Tätigkeit zu wahren.
 (2) Hat das zuständige Organ bzw. ein Mitglied des Landtages gegen die Weitergabe von Informationen Bedenken, so darf es die Informationen nur in einer den Erfordernissen des Absatz 1 entsprechenden Weise weitergeben.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40015073","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
+<!-- {"label":"§ 29","id":"LBG40022605","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **§ 29**
 **Schriftliche Anfragen**
@@ -366,7 +372,7 @@ Nahe Angehörige im Sinne der Z 2 sind Ehegatten oder eingetragene Partner und P
 (2) Die Anfrage muß begründet und mit der eigenhändigen Unterschrift des Fragestellers versehen sein. Sie ist beim Präsidenten des Landtages schriftlich einzubringen. Der Präsident des Landtages hat die Anfrage ohne unnötigen Aufschub zu prüfen, ob sie den formellen Erfordernissen entspricht und ob die Landesregierung oder das befragte Mitglied nicht offenbar unzuständig ist. Stellt er dabei einen Mangel fest, so hat er die Anfrage, allenfalls nach Anhörung der Landesregierung oder des befragten Regierungsmitgliedes, zurückzustellen.
 (3) Eine den formellen Erfordernissen entsprechende Anfrage an die Landesregierung hat der Präsident des Landtages unverzüglich an deren Vorsitzenden, sonstige Anfragen an das befragte Mitglied der Landesregierung weiterzuleiten, wobei dies auch auf elektronischem Weg erfolgen kann. Fragesteller können ihre Anfrage schriftlich bis zum Einlangen der Beantwortung beim Präsidenten des Landtages zurückziehen. Der Präsident des Landtages veranlaßt die unverzügliche Verständigung des Befragten und teilt die Zurückziehung in der nächstfolgenden Sitzung dem Landtag mit.
 (4) Der Befragte hat innerhalb von sechs Wochen von dem der Zustellung nachfolgenden Tag an gerechnet mündlich oder schriftlich zu antworten. Ist dem Befragten eine Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen. Auf Debatten über eine mündliche Beantwortung finden die Bestimmungen des § 64 Anwendung.
-(5) Die Anfrage und ihre Beantwortung sind in der amtlichen Verhandlungsschrift und im Sitzungsbericht (Wortprotokoll) aufzunehmen.
+(5) Die Anfrage und ihre Beantwortung sind in der amtlichen Verhandlungsschrift und im Sitzungsbericht (Wortprotokoll) aufzunehmen. Unbeschadet der Landtagsanhängigkeit kann innerhalb von zwei Wochen ab Einlangen der Beantwortung Akteneinsicht nach § 28 beantragt werden.
 (6) Der Landtag kann ohne Debatte beschließen oder jeder Landtagsklub kann höchstens zwei Mal jährlich verlangen, dass über die schriftliche Beantwortung einer Anfrage in der Sitzung, in welcher der Präsident des Landtages das Einlangen der Anfragebeantwortung bekannt gegeben hat, nach Erledigung der Tagesordnung, spätestens jedoch um 15 Uhr, frühestens aber drei Stunden nach Eingang in die Tagesordnung, eine Debatte stattfindet. Ein derartiges Verlangen ist spätestens eine Stunde vor Sitzungsbeginn schriftlich beim Präsidenten des Landtages einzubringen.
 (6a) Darüber hinaus kann ein Verlangen im Sinne des Abs. 6 von einem Drittel der Landtagsabgeordneten eingebracht werden.
 (7) Werden in derselben Sitzung ein oder mehrere Dringlichkeitsanträge oder dringliche Anfragen behandelt, so ist diese Debatte erst danach durchzuführen.
@@ -386,23 +392,19 @@ Nahe Angehörige im Sinne der Z 2 sind Ehegatten oder eingetragene Partner und P
 (6) Langen mehrere Anfragen gemäß Absatz 1 vor einer Sitzung des Landtages ein, so ist für die Reihenfolge deren Behandlung die Reihenfolge des Einlangens in der Landtagsdirektion maßgeblich, wobei mit der ersten Anfrage - abgesehen von der Regelung im letzten Satz - spätestens um 15 Uhr zu beginnen ist. Über den genauen Zeitpunkt des Beginns der Behandlung der dringlichen Anfrage entscheidet der Präsident des Landtages. Sollten in derselben Sitzung des Landtages sowohl Dringlichkeitsanträge gemäß § 24 als auch dringliche Anfragen eingelangt sein, sind zuerst die Dringlichkeitsanträge zu behandeln und erst danach die dringlichen Anfragen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40015075","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
+<!-- {"label":"§ 31","id":"LBG40022606","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **§ 31**
 **Kurze mündliche Anfragen**
 (1) Jeder Landtagsabgeordnete kann in den Sitzungen des Landtages kurze mündliche Anfragen an die Mitglieder der Landesregierung richten.
-(2) Das befragte Mitglied der Landesregierung ist verpflichtet, die Anfragen mündlich in derselben Sitzung, in der sie aufgerufen werden, zu beantworten. Ist dem Befragten die Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen.
-(3) Fragesteller können ihre Anfragen bis zum Aufruf in der Fragestunde zurückziehen.
-(4) Am Beginn der Tagesordnung (§ 56 Absatz 5) jeder Sitzung des Landtages steht eine Fragestunde; Ausnahmen bestimmt der Präsident des Landtages nach Beratung in der Präsidialkonferenz. Die Fragestunde darf 60 Minuten nicht überschreiten; eine zur Beantwortung aufgerufene Anfrage ist jedoch abschließend zu behandeln. Nicht beantwortete Anfragen sind in der nächsten Sitzung des Landtages in der vorgesehenen Reihenfolge vor den für diese Sitzung eingebrachten Anfragen aufzurufen.
-(5) Zulässig sind kurze Fragen im Sinne des § 28. Jede Anfrage darf nur eine konkrete Frage enthalten und nicht in mehrere Unterfragen geteilt sein.
-(6) Die Anfragen sind im Wege der Landtagsdirektion spätestens am vierten Tag vor der Sitzung des Landtages, in der die Frage aufgerufen werden soll, bis 12 Uhr einzubringen. In diese Frist werden Samstage, Sonntage und anerkannte Feiertage nicht eingerechnet.
-(7) Der Präsident des Landtages hat die Anfrage ohne unnötigen Aufschub dahingehend zu prüfen, ob das befragte Mitglied der Landesregierung zu ihrer Beantwortung nicht offenbar unzuständig ist und ob sie den formellen Erfordernissen des Abs. 5 entspricht. In Zweifelsfällen betreffend die Zuständigkeit zur Beantwortung hat der Präsident dem befragten Mitglied der Landesregierung die Möglichkeit einzuräumen, hiezu binnen 48 Stunden Stellung zu nehmen. Stellt der Präsident fest, daß die Anfrage den im ersten Satz genannten Bedingungen nicht entspricht, so hat er die Anfrage dem Fragesteller zurückzustellen. Andernfalls hat die Landtagsdirektion die eingebrachten Anfragen dem befragten Mitglied der Landesregierung unverzüglich mitzuteilen.
-(8) Der Präsident des Landtages reiht die für die nächste Sitzung des Landtages eingelangten Anfragen nach Beratung in der Präsidialkonferenz, wobei er auf die Abwechslung der Fragesteller verschiedener Klubs Bedacht zu nehmen hat, und ruft diese Anfragen entsprechend ihrer Reihung auf. Beim Aufruf wird die Anfrage durch den anfragenden Landtagsabgeordneten verlesen.
-(9) Der Aufruf unterbleibt, wenn der anfragende Landtagsabgeordnete nicht anwesend ist oder das befragte Mitglied der Landesregierung für die Sitzung entschuldigt ist. Wenn der anfragende Landtagsabgeordnete nicht anwesend ist, gilt die Anfrage damit als erledigt.
-(10) Die Beantwortung hat so kurz und konkret zu erfolgen, wie es die Anfrage zuläßt und darf höchstens fünf Minuten dauern.
-(11) Nach Beantwortung der Anfrage ist der Fragesteller berechtigt, bis zu zwei Zusatzfragen zu stellen. Diese Zusatzfragen können nur unmittelbar nach der Beantwortung der Anfrage gestellt werden. Danach können auch andere Landtagsabgeordnete, jedoch höchstens einer je Landtagsklub, je eine weitere Zusatzfrage stellen. Jede Zusatzfrage muss in unmittelbarem Zusammenhang mit der Hauptfrage stehen und die Fragestellung darf höchstens eine Minute dauern. Die Beantwortung einer Zusatzfrage darf höchstens zwei Minuten dauern.
-(12) Melden sich mehrere Landtagsabgeordnete gleichzeitig zu einer weiteren Zusatzfrage zum Wort, so bestimmt der Präsident des Landtages die Reihenfolge, in der die weiteren Zusatzfragen zu stellen sind.
-(13) Sofern Anfragen nicht innerhalb von acht Wochen nach ihrem Einlangen beim Präsidenten des Landtages aufgerufen wurden, weil während dieser Zeit keine Landtagssitzung stattfindet oder das befragte Mitglied der Landesregierung entschuldigt war kann der Fragesteller binnen weiterer acht Tage erklären, daß er eine schriftliche Beantwortung wünscht. Die schriftliche Beantwortung hat binnen zwei Wochen nach dieser Erklärung des Fragestellers zu erfolgen. Ist die Erteilung der gewünschten Auskunft nicht möglich, so ist dies in der schriftlichen Beantwortung zu begründen. Der Präsident des Landtages gibt das Einlangen der schriftlichen Beantwortung in der nächstfolgenden Sitzung des Landtages bekannt.
+(2) Das befragte Mitglied der Landesregierung ist verpflichtet, die Anfragen mündlich in derselben Sitzung, in der sie gestellt werden, zu beantworten. Ist dem Befragten die Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen.
+(3) Am Beginn der Tagesordnung (§ 56 Absatz 5) jeder Sitzung des Landtages steht eine Fragestunde; Ausnahmen bestimmt der Präsident des Landtages nach Beratung in der Präsidialkonferenz. Die Fragestunde darf 60 Minuten nicht überschreiten; eine zur Beantwortung aufgerufene Anfrage ist jedoch abschließend zu behandeln.
+(4) Zulässig sind kurze Fragen im Sinne des § 28. Jede Anfrage darf nur eine konkrete Frage enthalten und nicht in mehrere Unterfragen geteilt sein. Die Fragestellung darf höchsten zwei Minuten dauern.
+(5) Der Präsident des Landtages hat die Anfrage dahingehend zu prüfen, ob das befragte Mitglied der Landesregierung zu ihrer Beantwortung nicht offenbar unzuständig ist und ob sie den formellen Erfordernissen des Absatz 4 entspricht. Stellt der Präsident fest, dass die Anfrage den im ersten Satz genannten Bedingungen nicht entspricht, so hat er die Anfrage zurückzuweisen.
+(6) In jeder Fragestunde kann lediglich ein Mitglied der Landesregierung befragt werden. Der Präsident des Landtages legt nach Beratung in der Präsidialkonferenz die Reihenfolge der Befragung der Mitglieder der Landesregierung in den Fragestunden wie auch die Reihung der Fragesteller fest. Bei der Reihung der Fragesteller ist auf die Abwechslung der Fragesteller verschiedener Klubs Bedacht zu nehmen.
+(7) Die Beantwortung hat so kurz und konkret zu erfolgen, wie es die Anfrage zulässt und darf höchstens fünf Minuten dauern.
+(8) Nach Beantwortung der Anfrage ist der Fragesteller berechtigt, bis zu zwei Zusatzfragen zu stellen. Diese Zusatzfragen können nur unmittelbar nach der Beantwortung der Anfrage gestellt werden. Danach können auch andere Landtagsabgeordnete, jedoch höchstens einer je Landtagsklub, je eine weitere Zusatzfrage stellen. Jede Zusatzfrage muss in unmittelbarem Zusammenhang mit der Hauptfrage stehen und die Fragestellung darf höchstens eine Minute dauern. Die Beantwortung einer Zusatzfrage darf höchstens zwei Minuten dauern.
+(9) Melden sich mehrere Landtagsabgeordnete gleichzeitig zu einer weiteren Zusatzfrage zu Wort, so bestimmt der Präsident des Landtages die Reihenfolge, in der die weiteren Zusatzfragen zu stellen sind.
 
 ## § 31a
 <!-- {"label":"§ 31a","id":"LBG40015076","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
@@ -447,7 +449,7 @@ Nahe Angehörige im Sinne der Z 2 sind Ehegatten oder eingetragene Partner und P
 (5) Der Petitionsausschuß hat - auf Grund seiner Beratungen und allfälliger Erörterungen mit dem Einschreiter gemäß Abs. 4 - die Petitionen schriftlich zu beantworten oder hierüber dem Landtag zu berichten. Der Präsident des Landtages hat alle Abgeordneten über die Behandlung der eingelangten Petitionen in geeigneter Weise zu informieren.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40005700","since":"2005-10-25","amended_by":"LGBl. Nr. 74/2005"} -->
+<!-- {"label":"§ 35","id":"LBG40022607","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **§ 35**
 **Entschließungen und Abhaltung von Enqueten**
@@ -456,7 +458,7 @@ Nahe Angehörige im Sinne der Z 2 sind Ehegatten oder eingetragene Partner und P
 (3) Der Antrag auf Abhaltung einer Enquete ist beim Präsidenten des Landtages schriftlich einzubringen und hat jedenfalls Gegenstand, Teilnehmer und einen Vorschlag über den Tag der Enquete zu enthalten.
 Der Präsident des Landtages hat die Enquete so einzuberufen, daß sie innerhalb von vier Wochen ab dem vorgeschlagenen Tag abgehalten werden kann.
 (4) Die näheren Regelungen über den Ablauf einer Enquete - insbesondere hinsichtlich des Teilnehmerkreises - trifft der Hauptausschuß.
-(5) Den Vorsitz in der Enquete führt der Präsident des Landtages, sofern der Hauptausschuß nicht anderes beschließt. Für die Vorsitzführung bei einer Enquete gelten die Bestimmungen des § 12 Absatz 7.
+(5) Den Vorsitz in der Enquete führt der Präsident des Landtages. Für die Vorsitzführung bei einer Enquete gelten die Bestimmungen des § 12 Absatz 7.
 (6) Die Enqueten sind für Medienvertreter zugänglich, sofern der Hauptausschuß (Absatz 4) nicht anderes beschließt. Personen, die berechtigt sind, den Sitzungen der Ausschüsse des Landtages beizuwohnen, dürfen jedenfalls als Zuhörer anwesend sein. Über die Zutrittsmöglichkeit der Medienvertreter entscheidet der Präsident des Landtages nach Maßgabe der räumlichen Möglichkeiten.
 (7) Über die Verhandlungen in einer Enquete werden, sofern die dem Teilnehmerkreis der Enquete angehörenden Abgeordneten für Teile derselben nicht anderes beschließen, Wortprotokolle verfaßt und vervielfältigt herausgegeben.
 
@@ -506,11 +508,11 @@ Wahrheitsgetreue Berichte über die Verhandlung in den öffentlichen Sitzungen d
 (4) In der Landtagsdirektion ist ein Terminplan mit Angabe der Tagesordnung über die Sitzungen der Ausschüsse und Unterausschüsse aufzulegen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40015081","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
+<!-- {"label":"§ 41","id":"LBG40022608","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **§ 41**
 **Zutritt zu den Ausschußsitzungen**
-(1) Die Ausschußsitzungen sind nicht öffentlich. Die Mitglieder des Landtages, der Landesregierung, der Landesamtsdirektor und der Landtagsdirektor können mit beratender Stimme teilnehmen. Mitarbeiter der Landtagsklubs können als Zuhörer teilnehmen.
+(1) Die Ausschußsitzungen sind nicht öffentlich. Die Mitglieder des Landtages, der Landesregierung, der Landesamtsdirektor und der Landtagsdirektor sowie sein Stellvertreter können mit beratender Stimme teilnehmen. Mitarbeiter der Landtagsklubs können als Zuhörer teilnehmen.
 (2) Landesbedienstete, die von dem Regierungsmitglied, in dessen Geschäftsbereich der vom Ausschuß zu behandelnde Gegenstand fällt, beigezogen werden, können mit Zustimmung des Ausschusses an der betreffenden Sitzung mit beratender Stimme teilnehmen. § 42 Absatz 5 gilt sinngemäß.
 (3) Über die Veröffentlichung von Berichten über die beratenden Verhandlungsgegenstände hat der Obmann unter Bedachtnahme auf die Bestimmungen des § 43 zu entscheiden.
 (4) Ausnahmsweise kann ein Ausschuß Sitzungen oder Abschnitte einer Sitzung mit Ausschluß aller Personen abhalten, die weder dem Landtag angehören noch gemäß § 19 Absatz 1 und 3 bzw. § 27 Absatz 5 zur Teilnahme an den Verhandlungen berechtigt sind.
@@ -618,12 +620,14 @@ Sollte der Bericht des Ausschusses von einer Vorfrage abhängen, so kann der Aus
 Der Landtag hat einen Ausschuß für europäische Integration und grenzüberschreitende Zusammenarbeit zu bilden, dem insbesondere die Besorgung von Aufgaben obliegt, die der Landtag gemäß Artikel 83 L-VG in Angelegenheiten der europäischen Integration wahrzunehmen hat. Dieser besteht aus dem Obmann, dem Obmann-Stellvertreter und der vom Landtag zu bestimmenden Zahl von weiteren Mitgliedern. Sie werden aus seiner Mitte nach dem Grundsatz der Verhältniswahl gewählt, wobei jedoch unter Bedachtnahme auf diesen Grundsatz dem Ausschuß mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muß. § 38 ist dabei sinngemäß anzuwenden. Für jedes Mitglied ist ein Ersatzmitglied zu wählen. Der Ausschuß wählt aus seiner Mitte einen Ersten und Zweiten Schriftführer.
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG12002455","since":"1982-10-04"} -->
+<!-- {"label":"§ 51","id":"LBG40022609","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **§ 51**
 **Immunitätsausschuß**
 (1) Ersuchen um Zustimmung zur behördlichen Verfolgung eines Landtagsabgeordneten gemäß Artikel 24 Absatz 2 und 3 erster Satz L-VG, Ersuchen um Entscheidung über das Vorliegen eines Zusammenhanges im Sinne des Artikels 24 Absatz 3 L-VG, Mitteilungen von Behörden gemäß Artikel 24 Absatz 5 L-VG sowie Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Landtages weist der Präsident des Landtages dem mit diesen Angelegenheiten betrauten ständigen Ausschuß (Immunitätsausschuß) sofort nach dem Einlangen zu.
 (2) Über Auslieferungsbegehren hat der Ausschuß dem Landtag so rechtzeitig Bericht zu erstatten, daß dieser spätestens am vorletzten Tag der gemäß Artikel 24 Absatz 4 L-VG vorgesehenen achtwöchigen Frist hierüber abstimmen kann.
+(2a) Bei den Sitzungen des Immunitätsausschusses ist lediglich die Anwesenheit der Ausschussmitglieder, des Landtagsdirektors und seines Stellvertreters zulässig.
+(2b) Die Mitglieder der Landesregierung und die Präsidenten des Landtages sind verpflichtet, über Einladung des Obmannes (Obmann-Stellvertreters) des Immunitätsausschusses an den Sitzungen des Immunitätsausschusses zur Erteilung von Auskünften und Aufklärungen teilzunehmen. Der Immunitätsausschuss hat das Recht, Landesbedienstete zur Erteilung von Auskünften und Aufklärungen der Sitzungen des Immunitätsausschusses beizuziehen.
 (3) Für den Fall, daß der Ausschuß nicht rechtzeitig Bericht erstattet, hat der Präsident des Landtages das Auslieferungsbegehren spätestens am vorletzten Tag der achtwöchigen Frist zur Abstimmung zu stellen.
 
 ## § 52
@@ -683,22 +687,23 @@ zum Zweck der Unterstützung der Mitglieder des Untersuchungsausschusses bei der
 (4) Zeit und Tagesordnung der Sitzungen sind vom Präsidenten des Landtages schriftlich, wobei dies auch auf elektronischem Weg erfolgen kann, mindestens 24 Stunden vor der Sitzung den Landtagsabgeordneten und den Landtagsklubs mitzuteilen, es sei denn, daß außerordentliche Verhältnisse die Einhaltung der Frist nicht zulassen. Die Festsetzung der Tagesordnung entfällt in den Fällen des § 54 Abs. 2 letzter Satz.
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG12002457","since":"1982-10-04"} -->
+<!-- {"label":"§ 55","id":"LBG40022610","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **§ 55**
 **Öffentlichkeit**
-(1) Die Sitzungen des Landtages sind öffentlich.
+(1) Die Sitzungen des Landtages sind öffentlich. Die Sitzungen sind via Livestream im Internet zu übertragen.
 (2) Die Öffentlichkeit wird ausgeschlossen, wenn es vom Präsidenten des Landtages oder von mindestens einem Sechstel der anwesenden Landtagsabgeordneten verlangt und vom Landtag nach Entfernung der Zuhörer beschlossen wird.
 (3) Die Vornahme von Ton- und Bildaufnahmen bedarf der Bewilligung des Präsidenten des Landtages.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40015085","since":"2013-12-18","amended_by":"LGBl. Nr. 76/2013"} -->
+<!-- {"label":"§ 56","id":"LBG40022611","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **§ 56**
 **Verlauf**
 (1) Der Präsident des Landtages eröffnet die Sitzung zur anberaumten Stunde ohne Rücksicht auf die Anzahl der anwesenden Landtagsabgeordneten.
 (2) Der Präsident des Landtages stellt fest, ob die Landtagsabgeordneten in beschlußfähiger Anzahl anwesend sind. Ist die Beschlußfähigkeit nicht gegeben, so hat der Präsident des Landtages die Sitzung zu unterbrechen oder zu schließen.
 (3) Er bringt den Einlauf zur Kenntnis und macht die ihm sonst notwendig erscheinenden Mitteilungen. Insbesondere gibt er die Namen der entschuldigten Landtagsabgeordneten bekannt. Weitere Mitteilungen kann der Präsident des Landtages während der ganzen Sitzung vorbringen.
+(3a) Die Bekanntgabe des Einlaufs sowie der Zuweisungen können an Stelle einer Verlesung zu Beginn einer Sitzung auch durch Aushang, digitalen Versand und Veröffentlichung im Internet erfolgen.
 (4) Wenn gegen die Verhandlungsschrift der letzten Sitzung keine Einwendung erhoben wurde, erklärt sie der Präsident des Landtages als genehmigt.
 (5) Der Präsident des Landtages gibt bekannt, dass die Tagesordnung versendet wurde und ob sie unverändert geblieben ist. Gegen diese Tagesordnung können nur sogleich nach Aufforderung des Präsidenten von jedem Landtagsabgeordneten Einwendungen erhoben oder Gegenanträge gestellt werden. Werden Gegenanträge gestellt, so sind diese schriftlich beim Präsidenten abzugeben. Wahlen und Bestellungen kann der Präsident des Landtages aus Eigenem auf die Tagesordnung setzen.
 (6) Der Präsident des Landtages kann vor Verlesung der Tagesordnung eine Umstellung der Verhandlungsgegenstände vornehmen. Wird Einspruch erhoben, so entscheidet der Landtag ohne Debatte.
@@ -867,11 +872,11 @@ Wortmeldungen werden ab Beginn der Sitzung entgegengenommen.
 (11) Zu einem Beschluß auf Auflösung des Landtages ist die Anwesenheit von mindestens der Hälfte der Landtagsabgeordneten erforderlich.
 
 ## § 72
-<!-- {"label":"§ 72","id":"LBG40005712","since":"2005-10-25","amended_by":"LGBl. Nr. 74/2005"} -->
+<!-- {"label":"§ 72","id":"LBG40022612","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **§ 72**
 **Ausübung des Stimmrechtes**
-(1) Alle Landtagsabgeordneten haben ihr Stimmrecht auf den ihnen zugewiesenen Sitzplatz persönlich auszuüben.
+(1) Alle Landtagsabgeordneten haben ihr Stimmrecht auf dem ihnen zugewiesenen Sitzplatz persönlich auszuüben.
 (2) Die Abgabe der Stimme darf nur durch Bejahung oder Verneinung der Anträge ohne Begründung stattfinden.
 (3) Keinem in der Sitzung anwesenden Landtagsabgeordneten ist es gestattet, sich der Abstimmung zu enthalten.
 (4) Wer bei einer Abstimmung nicht anwesend ist, darf nachträglich seine Stimme nicht abgeben.
@@ -931,7 +936,7 @@ Wortmeldungen werden ab Beginn der Sitzung entgegengenommen.
 (5) Die Wortprotokolle und ihre Beilagen sind den Landtagsabgeordneten zuzumitteln.
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG40016945","since":"2015-07-09","amended_by":"LGBl. Nr. 5/2015"} -->
+<!-- {"label":"§ 78","id":"LBG40022614","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **IX. Gebarungskontrolle des Landes**
 **§ 78**
@@ -946,6 +951,7 @@ Wortmeldungen werden ab Beginn der Sitzung entgegengenommen.
 (2) Erstattet eine Partei, der gemäß Absatz 1 Mitglieder im Landes-Rechnungshofausschuss zukommen, keinen oder nur einen ungültigen Wahlvorschlag, dann werden die betreffenden Mitglieder des Landes-Rechnungshofausschusses auf Vorschlag der übrigen anspruchsberechtigten Parteien in der Reihenfolge absteigender Stimmenstärke mit einfacher Stimmenmehrheit gewählt. Für den Fall, dass es keine stimmenschwächere Partei gibt oder erstattet auch diese keinen oder nur einen ungültigen Wahlvorschlag so geht das Wahlvorschlagsrecht auf die Parteien in aufsteigender Stimmenstärke über. In beiden Fällen werden die so gewählten Mitglieder denjenigen Parteien zugerechnet, denen nach dem Grundsatz der Verhältniswahl das Wahlvorschlagsrecht zugekommen wäre.
 (3) Die Stellung eines Mitgliedes der Landesregierung ist mit der Stellung eines Mitgliedes oder eines Ersatzmitgliedes des Landes-Rechnungshofausschusses unvereinbar.
 (4) Der Landes-Rechnungshofausschuss ist nur dem Landtag verantwortlich. Seine Mitglieder sind zur Verschwiegenheit über alle ihnen ausschließlich aufgrund ihrer Tätigkeit im Landes-Rechnungshofausschuss bekanntgewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten ist, wenn sie davon nicht vom Landes-Rechnungshofausschuss selbst entbunden sind.
+(4a) Bei den Sitzungen des Landes-Rechnungshofausschusses ist lediglich die Anwesenheit der Ausschussmitglieder, des Landtagsdirektors und seines Stellvertreters sowie des Landesamtsdirektors zulässig.
 (5) Die Mitglieder des Landes-Rechnungshofausschuss behalten ihre Funktion, bis ein neugewählter Landtag den Landes-Rechnungshofausschuss gewählt hat. Der Landes-Rechnungshofausschuss ist in der ersten Sitzung des Landtages zu wählen.
 (6) Die Sitzungen des Landes-Rechnungshofausschusses sind vertraulich. Der Landes-Rechnungshofausschuss kann durch einen mit einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen gefaßten Beschluß die Vertraulichkeit aufheben.
 (7) Die Mitglieder der Landesregierung und die Präsidenten des Landtages sind verpflichtet, über Einladung des Obmannes (Obmann-Stellvertreters) des Landes-Rechnungshofausschusses an den Sitzungen des Landes-Rechnungshofausschusses zur Erteilung von Auskünften und Aufklärungen teilzunehmen. Der Direktor des Landes-Rechnungshofs hat an den Beratungen des Landes-Rechnungshofausschusses über die dem Landtag übermittelten Berichte des Landes-Rechnungshofs teilzunehmen; er hat das Recht, in den Beratungen des Ausschusses bei Behandlung dieser Berichte gehört zu werden und deren Inhalt kurz darstellen. Der Landes-Rechnungshofausschuss hat das Recht, Landesbedienstete zur Erteilung von Auskünften und Aufklärungen den Sitzungen des Landes-Rechnungshofausschusses beizuziehen.
@@ -997,7 +1003,7 @@ Dieses Gesetz kann nur auf Grund von selbständigen Anträgen von Landtagsabgeor
 Personenbezogene Bezeichnungen, die in diesem Gesetz nur in der männlichen Form verwendet werden, gelten für Frauen in ihrer jeweiligen weiblichen Form.
 
 ## § 84
-<!-- {"label":"§ 84","id":"LBG40016946","since":"2015-02-13","amended_by":"LGBl. Nr. 5/2015"} -->
+<!-- {"label":"§ 84","id":"LBG40022615","since":"2020-07-09","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **§ 84**
 **Inkrafttreten, Außerkrafttreten**
@@ -1010,3 +1016,7 @@ Personenbezogene Bezeichnungen, die in diesem Gesetz nur in der männlichen Form
 - 1. § 3 Abs. 1 und § 5 Abs. 7 treten mit 1. Jänner 2015 in Kraft.
 - 2. § 8 tritt mit Ablauf des Tages der Wahl des Landtages für die XXI. Gesetzgebungsperiode in Kraft und ist erstmals bei der Wahl der Landesregierung für die XXI. Gesetzgebungsperiode anzuwenden. Die Wahl der Mitglieder der Landesregierung in der XX. Gesetzgebungsperiode ist nach den bis zum Inkrafttreten der Novelle LGBl. Nr. 5/2015 geltenden Bestimmungen durchzuführen.
 - 3. § 10 Abs. 3 und 6, § 17 Abs. 4 bis 6, § 20 Abs. 1, § 36, § 42 Abs. 6, § 53, § 71 Abs. 8, 9 und 10, § 74 Abs 1 und 4 sowie § 78 Abs. 1 Z 1 lit. a und lit. b treten mit Beginn der XXI. Gesetzgebungsperiode des Landtages in Kraft.
+(7) Für das Inkrafttreten des Gesetzes LGBl. Nr. 43/2020 gilt Folgendes:
+- 1. die Änderungen des § 5, § 6 Abs. 2 und § 74 Abs. 4 treten mit Ablauf des Tages der Wahl des Landtages für die XXIII. Gesetzgebungsperiode des Landtages in Kraft und sind erstmals bei der Wahl der Präsidenten für die XXIII. Gesetzgebungsperiode des Landtages anzuwenden.
+- 2. § 10 Abs. 3 tritt mit dem der Kundmachung folgenden Tag in Kraft. Abweichend von § 10 Abs. 1 ist die Konstituierung eines Klubs für die XXII. Gesetzgebungsperiode des Landtages nicht nur spätestens einen Monat vom Tag des ersten Zusammentritts des Landtages an gerechnet möglich, sondern zugleich auch binnen eines Monats ab der Kundmachung dieses Gesetzes LGBl. Nr. 43/2020.
+- 3. § 10 Abs. 6, § 12 Abs. 6 und 9, § 14 Abs. 3, § 28 Abs. 2 und 3, § 28a, § 29 Abs. 5, § 31, § 35 Abs. 5, § 41 Abs. 1, § 51 Abs. 2a und 2b, § 55 Abs. 1, § 56 Abs. 3a, § 72 Abs. 1 und § 78 Abs. 4a treten mit dem der Kundmachung folgenden Tag in Kraft.
