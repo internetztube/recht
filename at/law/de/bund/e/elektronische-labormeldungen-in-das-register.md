@@ -13,7 +13,7 @@ language_status: "official"
 # Elektronische Labormeldungen in das Register anzeigepflichtiger Krankheiten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40152678","since":"2013-06-27"} -->
+<!-- {"label":"§ 1","id":"NOR40224773","since":"2020-07-18","amended_by":"BGBl. II Nr. 323/2020"} -->
 
 § 1. (1) Labors im Sinne dieser Verordnung sind Einrichtungen, die Erreger anzeigepflichtiger Krankheiten beim Menschen direkt oder indirekt diagnostizieren.
 (2) Labors sind verpflichtet, ihrer Meldeverpflichtung nach § 3 Abs. 1 Z 1a des Epidemiegesetzes 1950, BGBl. Nr. 186/1950, in der jeweils geltenden Fassung, elektronisch in das Register anzeigepflichtiger Krankheiten nachzukommen.
@@ -21,14 +21,15 @@ language_status: "official"
 - 1. Daten zur Identifikation von Erkrankten, Verstorbenen oder Ausscheidern (Name, Geschlecht, Geburtsdatum, Sozialversicherungsnummer),
 - 2. Art des Erregers,
 - 3. untersuchtes Material,
-- 4. Untersuchungsmethode und
-- 5. Details zum Analysenergebnis.
+- 4. Details zur Untersuchungsmethode,
+- 5. Details zum Analysenergebnis, jedenfalls im Falle einer Pandemie mit COVID-19 auch alle negativen und ungültigen Ergebnisse und.
+- 6. Kategorie der Probe.
 (4) Im Falle eines technischen Ausfalls des Registers hat die Meldung innerhalb von 24 Stunden auf andere geeignete Weise (z.B. telefonisch) zu erfolgen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40152679","since":"2013-06-27"} -->
+<!-- {"label":"§ 2","id":"NOR40224774","since":"2020-07-18","amended_by":"BGBl. II Nr. 323/2020"} -->
 
-§ 2. (1) Die elektronische Übermittlung hat entweder online durch Eingabe der Daten in das Register im Wege der vorgesehenen Anwendungssoftware oder über eine vom Bundesministerium für Gesundheit zur Verfügung gestellte Schnittstelle für Laborinformationssysteme zu erfolgen.
+§ 2. (1) Die elektronische Übermittlung hat ausschließlich über eine vom Bundesministerium für Gesundheit zur Verfügung gestellte Schnittstelle für Laborinformationssysteme zu erfolgen.
 (2) Labors sind verpflichtet, die jeweils gültige Version der Laborschnittstellenbeschreibung, die vom Bundesministerium für Gesundheit zur Verfügung gestellt wird, zur Übermittlung der Daten zu nutzen.
 
 ## § 3
@@ -46,8 +47,9 @@ language_status: "official"
 (5) Die Weitergabe des Zertifikats ist unzulässig. Der Verlust des Zertifikats ist unverzüglich dem Bundesministerium für Gesundheit bekannt zu geben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40222559","since":"2020-04-09","amended_by":"BGBl. II Nr. 144/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40224775","since":"2020-07-18","amended_by":"BGBl. II Nr. 323/2020"} -->
 
 § 4. (1) Die Verpflichtung zur elektronischen Meldung tritt mit 1. Jänner 2014 in Kraft.
 (2) Labors, die ihre Tätigkeit nach dem 1. Jänner 2014 aufnehmen, haben sicherzustellen, dass sie mit Aufnahme ihrer Tätigkeit der Verpflichtung zur elektronischen Meldung entsprechen können.
 (3) Die Änderungen in § 3 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 117/2020 treten mit Ablauf des Tages der Kundmachung in Kraft und mit 31. Dezember 2020 außer Kraft.
+(4) Die Änderungen in § 1 Abs. 3 und § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 323/2020 treten mit Ablauf des Tages der Kundmachung in Kraft. Labors haben sicherzustellen, dass sie spätestens innerhalb eines Monats nach dem Inkrafttreten den Vorgaben entsprechen können.
