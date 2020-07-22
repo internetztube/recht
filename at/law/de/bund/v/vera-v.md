@@ -102,6 +102,12 @@ CRR-Kreditinstitute, die ein übergeordnetes Kreditinstitut gemäß § 30 BWG od
 (3) Bei der Angabe des Kreditvolumens sowie bei der Berechnung der jeweiligen Kennzahlen und Indikatoren sind für die Abschnitte A bis C der Anlage H die Werte zum Zeitpunkt der Vergabe der privaten Wohnimmobilienfinanzierung heranzuziehen und für Abschnitt D der Anlage H die Werte zum Meldestichtag gemäß Abs. 4.
 (4) Meldestichtage für Meldungen gemäß Abs. 1 sind der 30. Juni für den Berichtszeitraum 1. Jänner bis 30. Juni und der 31. Dezember für den Berichtszeitraum 1. Juli bis 31. Dezember. Meldungen zu den Abschnitten A bis C der Anlage H sind anhand der im jeweiligen Berichtszeitraum neu vergebenen privaten Wohnimmobilienfinanzierungen zu erstatten. Meldungen zu Abschnitt D der Anlage H sind anhand der am jeweiligen Meldestichtag bestehenden privaten Wohnimmobilienfinanzierungen zu erstatten. Die Meldungen sind unverzüglich, spätestens aber bis zum 45. Bankarbeitstag nach dem Meldestichtag zu übermitteln.
 
+## § 6c
+<!-- {"label":"§ 6c","id":"NOR40224939","since":"2020-07-22"} -->
+
+**Meldungen von COVID-19-bezogenen Informationen auf unkonsolidierter Ebene**
+§ 6c. Weniger bedeutende Kreditinstitute gemäß Art. 6 Abs. 4 der Verordnung (EU) Nr. 1024/2013, die nicht Teil einer Kreditinstitutsgruppe gemäß § 30 BWG sind, haben Meldungen gemäß der Anlage J2 unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber für das erste Kalendervierteljahr bis zum 12. Mai, für das zweite Kalendervierteljahr bis zum 11. August, für das dritte Kalendervierteljahr bis zum 11. November und für das vierte Kalendervierteljahr bis zum 11. Februar des Folgejahres zu übermitteln.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40162784","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
 
@@ -139,6 +145,14 @@ CRR-Kreditinstitute, die ein übergeordnetes Kreditinstitut gemäß § 30 BWG od
 - 1. es sich bei dem übergeordneten Kreditinstitut um ein CRR-Kreditinstitut gemäß § 1a Abs. 1 Z 1 BWG handelt und
 - 2. die konsolidierte Bilanzsumme zum 31. Dezember 2016 5 Milliarden Euro überstieg.
 (2) Abschnitt 2D der Anlage G1 ist nur zu übermitteln, wenn eine substanzielle Bilanzrestrukturierung geplant ist. Soweit der Oesterreichischen Nationalbank bereits Meldeinhalte gemäß Abschnitt 3 der Anlage G1 vorliegen und diese Daten in den Meldesystemen der Oesterreichischen Nationalbank als vorliegend gekennzeichnet sind, kann von der Übermittlung dieser Daten abgesehen werden.
+
+## § 10d
+<!-- {"label":"§ 10d","id":"NOR40224941","since":"2020-07-22","amended_by":"BGBl. II Nr. 328/2020"} -->
+
+**Meldungen von COVID-19-bezogenen Informationen auf konsolidierter Ebene**
+§ 10d. Übergeordnete Kreditinstitute, die innerhalb weniger bedeutenden Kreditinstitutsgruppen gemäß Art. 6 Abs. 4 der Verordnung (EU) Nr. 1024/2013 übergeordnet sind, haben unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber für das erste Kalendervierteljahr bis zum 12. Mai, für das zweite Kalendervierteljahr bis zum 11. August, für das dritte Kalendervierteljahr bis zum 11. November und für das vierte Kalendervierteljahr bis zum 11. Februar des Folgejahres auf konsolidierter Ebene folgende COVID-19-bezogene Informationen zu übermitteln:
+- 1. sofern ihre konsolidierte Bilanzsumme zum 31. Dezember 2019 5 Milliarden Euro überstieg, Meldungen gemäß der Anlage J1;
+- 2. sofern ihre konsolidierte Bilanzsumme zum 31. Dezember 2019 5 Milliarden Euro nicht überstieg, Meldungen gemäß der Anlage J2.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40198569","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
@@ -202,7 +216,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 § 16. Die Meldungen sind in standardisierter Form mittels elektronischer Übermittlung an die Oesterreichische Nationalbank zu erstatten. Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt gegebenen Mindestanforderungen entsprechen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40211876","since":"2019-01-15","amended_by":"BGBl. II Nr. 14/2018"} -->
+<!-- {"label":"§ 17","id":"NOR40224937","since":"2020-07-22","amended_by":"BGBl. II Nr. 328/2020"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 17. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft. § 5 Abs. 1 Z 1 sowie die §§ 7 bis 14, ausgenommen § 9 Abs. 1 Z 4 in Verbindung mit § 10, und § 13 Abs. 1 Z 3 sind erstmalig auf Meldungen zum Stichtag 31. März 2008 anzuwenden.
@@ -223,6 +237,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (16) § 2, § 4, § 5 Abs. 1 Z 5, § 6, § 10b und § 11 Abs. 3 sowie die Anlage A1a und die Anlage G1 in der Fassung der Verordnung BGBl. II Nr. 277/2017 treten mit 31. Dezember 2017 in Kraft und sind erstmalig auf Meldungen zum Meldestichtag 31. Dezember 2017 anzuwenden.
 (17) Die Anlagen A1a, A3f und F3f in der Fassung der Verordnung BGBl. II Nr. 111/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (18) § 6a samt Überschrift sowie die Anlage H in der Fassung der Verordnung BGBl. II Nr. 14/2019 treten mit 1. Jänner 2020 in Kraft. Meldungen gemäß § 6a Abs. 1 sind erstmals zum Meldestichtag 30. Juni 2020 zu erstatten.
+(19) § 5 Abs. 1 Z 4 und die Anlage A3g in der Fassung der Verordnung BGBl. II Nr. 328/2020 treten mit 31. Dezember 2020 in Kraft und sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2021 anzuwenden. § 6a Abs. 2 Z 1 lit. a, § 6b samt Überschrift, § 10b, § 10c samt Überschrift, § 11, § 15 Abs. 1 sowie die Anlagen A1a, A3b, B1, B3b und C3b, D1, D3b und E3b, G1, I1a, I1b, I2a, I2b und I3 in der Fassung der Verordnung BGBl. II Nr. 328/2020 treten mit 31. Dezember 2020 in Kraft und sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2020 anzuwenden. § 5 Abs. 1 Z 5 und § 6 Abs. 5 treten mit Ablauf des 30. Dezember 2020 außer Kraft und sind letztmalig auf Meldungen zum Meldestichtag 30. Dezember 2020 anzuwenden. § 6c samt Überschrift und § 10d samt Überschrift sowie die Anlagen J1 und J2 in der Fassung der Verordnung BGBl. II Nr. 328/2020 treten mit dem auf die Kundmachung folgenden Tag in Kraft, mit Ablauf des 11. Februar 2022 außer Kraft und sind erstmals auf Meldungen anzuwenden, die spätestens bis zum 11. August 2020 zu übermitteln sind sowie letztmalig auf Meldungen anzuwenden, die spätestens bis zum 11. Februar 2022 zu übermitteln sind. Die Übermittlung der Meldungen gemäß §§ 6c und 10d für den Übermittlungstermin 11. August 2020 kann bis zum 18. August 2020 erfolgen.
 
 ## Anl. 1/1a
 <!-- {"label":"Anl. 1/1a","id":"NOR40202900","since":"2018-06-05","amended_by":"BGBl. II Nr. 111/2018"} -->
@@ -379,3 +394,21 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 **unkonsolidiert**
 **gemäß § 6a VERA-V**
 (Anm.: Anlage H als PDF dokumentiert)
+
+## Anl. 10/1
+<!-- {"label":"Anl. 10/1","id":"NOR40224955","since":"2020-07-22"} -->
+
+**Anlage J1**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
+**Ausweis COVID-19-bezogener Informationen**
+**gemäß § 10d Z 1 VERA-V**
+(Anm.: Anlage J1 als PDF dokumentiert)
+
+## Anl. 10/2
+<!-- {"label":"Anl. 10/2","id":"NOR40224956","since":"2020-07-22"} -->
+
+**Anlage J2**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
+**Ausweis COVID-19-bezogener Informationen**
+**gemäß § 6c sowie § 10d Z 2 VERA-V**
+(Anm.: Anlage J2 als PDF dokumentiert)
