@@ -53,7 +53,7 @@ language_status: "official"
 (2) Eine Übermittlung der Meldungen gemäß den §§ 1 bis 4 an die FMA ist nur auf deren ausdrückliches Verlangen erforderlich.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40207712","since":"2018-09-21","amended_by":"BGBl. II Nr. 253/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40224927","since":"2020-07-22","amended_by":"BGBl. II Nr. 328/2020"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 7. (1) Diese Verordnung tritt mit 1. November 2009 in Kraft.
@@ -62,6 +62,7 @@ language_status: "official"
 (4) § 1 Abs. 1a und 2a sowie die Anlage A1a in der Fassung der Verordnung BGBl. II Nr. 459/2013 treten mit Ablauf des 30. September 2014 außer Kraft; sie sind letztmalig auf Meldungen zum Meldestichtag 30. September 2014 anzuwenden.
 (5) Die Anlage A1 in der Fassung der Verordnung BGBl. II Nr. 393/2016 ist erstmalig auf Meldungen zum Meldestichtag 31. Dezember 2016 anzuwenden.
 (6) Die Anlagen A1, A2 und A3 in der Fassung der Verordnung BGBl. II Nr. 253/2018 sind erstmalig auf Meldungen zum Meldestichtag 1. Oktober 2018 anzuwenden.
+(7) § 5 und die Anlage A1 in der Fassung der Verordnung BGBl. II Nr. 328/2020 treten mit 31. Dezember 2020 in Kraft und sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2020 anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40207713","since":"2018-09-21","amended_by":"BGBl. II Nr. 253/2018"} -->
