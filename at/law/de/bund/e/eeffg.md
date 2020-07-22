@@ -218,7 +218,7 @@ einzuführen, das auch ein regelmäßiges internes oder externes Energieaudit ge
 (7) Die Energieberater des Bundes sind befugt, Energieausweise im Sinne des Energieausweis-Vorlage-Gesetzes 2012, BGBl. I Nr. 27/2012, für die im Eigentum des Bundes stehenden und von ihm genutzten Gebäude und Räumlichkeiten zu erstellen und die Energieausweisdaten, die den Anforderungen gemäß Abschnitt H der Anlage zum Gebäude- und Wohnungsregistergesetz (GWR-Gesetz), BGBl. I Nr. 125/2009, zu entsprechen haben, der Bundesanstalt Statistik Österreich für die elektronische Registrierung von Energieausweisen im Gebäude- und Wohnungsregister (Energieausweisdatenbank) unmittelbar und unentgeltlich zur Verfügung zu stellen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40164318","since":"2014-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40224660","since":"2020-07-22"} -->
 
 **Pflichten des Bundes bei Erwerb und Miete von unbeweglichem Vermögen**
 § 15. (1) Der Bund, vertreten durch das jeweils zuständige Bundesorgan gemäß Anhang II, hat als Träger von Privatrechten beim Erwerb oder der Miete von unbeweglichem Vermögen in Österreich mögliche Auswirkungen auf die Energieeffizienz zu beachten. Insbesondere ist, sofern keine budgetären oder technischen Gründe entgegenstehen, beim Erwerb und der Anmietung von Gebäuden oder Gebäudeteilen jenen Objekten der Vorzug zu geben, die über geringere Energieverbrauchswerte oder effiziente Energieerzeugungs- oder -umwandlungsanlagen verfügen.
@@ -522,6 +522,12 @@ Die Unternehmen, die die Dokumentation vornehmen, haften für die Richtigkeit ih
 § 33. (Verfassungsbestimmung) (1) § 1 bis § 8, § 11, § 19 bis § 34 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (2) § 12 bis § 16 treten mit 1. Jänner 2014 in Kraft.
 (3) § 9, § 10, § 17 und § 18 treten mit 1. Jänner 2015 in Kraft.
+
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR40224661","since":"2020-07-22","amended_by":"BGBl. I Nr. 68/2020"} -->
+
+**Inkrafttreten einfachgesetzlicher Bestimmungen**
+§ 33a. § 15 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40164337","since":"2014-08-12"} -->
