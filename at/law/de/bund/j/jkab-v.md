@@ -51,7 +51,7 @@ language_status: "official"
 (2) Fremdwährungspositionen sind unter Zugrundelegung des EuroReferenzkurses der Europäischen Zentralbank (EZB) zum Meldestichtag in Euro umzurechnen. Ist für eine Währung kein EuroReferenzkurs der EZB verfügbar, so sind die Devisenmittelkurse zum Meldestichtag heranzuziehen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40205729","since":"2018-08-01","amended_by":"BGBl. II Nr. 194/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40224930","since":"2020-07-22","amended_by":"BGBl. II Nr. 328/2020"} -->
 
 § 8. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft und ist auf Meldungen zu einem nach dem 31. Dezember 2007 endenden Geschäftsjahr anzuwenden.
 (2) Die Anlagen in der Fassung der Verordnung BGBl. II Nr. 88/2010 treten mit dem der Kundmachung folgenden Tag in Kraft und sind erstmals auf die Meldungen zu einem nach dem 31. Dezember 2009 endenden Geschäftsjahr anzuwenden.
@@ -60,6 +60,7 @@ language_status: "official"
 (5) § 6a in der Fassung der Verordnung BGBl. II Nr. 302/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (6) Die Anlagen A1, A3 und B1 in der Fassung der Verordnung BGBl. II Nr. 392/2016 sind erstmalig auf Meldungen zu einem nach dem 30. Dezember 2016 endenden Geschäftsjahr anzuwenden.
 (7) § 5a tritt mit Ablauf des Tages der Kundmachung außer Kraft. Die Anlage A3 in der Fassung der Verordnung BGBl. II Nr. 194/2018 ist erstmalig auf Meldungen zu einem nach dem 30. Dezember 2018 endenden Geschäftsjahr anzuwenden.
+(8) § 7 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 328/2020 tritt mit 31. Dezember 2020 in Kraft und ist erstmals auf Meldungen zum Meldestichtag 31. Dezember 2020 anzuwenden.
 
 ## Anl. 1/1
 <!-- {"label":"Anl. 1/1","id":"NOR40188661","since":"2016-12-17","amended_by":"BGBl. II Nr. 392/2016"} -->
