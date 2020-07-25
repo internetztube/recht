@@ -279,7 +279,7 @@ ausgesprochen werden.
 (4) § 51 tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40149385","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 53","id":"NOR40225010","since":"2020-07-25","amended_by":"BGBl. I Nr. 71/2020"} -->
 
 **Inkrafttreten und Vollziehung**
 § 53. (1) Dieses Bundesgesetz tritt am 1. Jänner 1969 in Kraft. Ausführungsbestimmungen können bereits vor diesem Zeitpunkt erlassen werden, sie treten jedoch nicht vor Wirksamkeitsbeginn dieses Bundesgesetzes in Kraft.
@@ -303,6 +303,7 @@ ausgesprochen werden.
 (19) § 27 Abs. 1, § 34 und § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2009 sowie der Entfall der §§ 29 bis 33 treten mit 1. Februar 2009 in Kraft. Diese Bestimmungen sind jedoch auf vor diesem Zeitpunkt vereinbarte Kurzarbeitsbeihilfen in der davor geltenden Fassung weiterhin anzuwenden.
 (20) § 1 Abs. 1 bis 3, § 4 Abs. 2 bis 5, § 26 Abs. 4, § 27a Abs. 3, § 34 Abs. 1, § 35a Abs. 3, § 39 Abs. 1, § 51a Abs. 3 und § 53 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2009 treten mit 1. Februar 2009 in Kraft.
 (21) § 45a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 tritt mit 1. Jänner 2014 in Kraft.
+(22) Abschnitt 3a samt Überschrift, § 47 und § 48 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2020 treten mit 1. September 2020 in Kraft.
 _______________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
