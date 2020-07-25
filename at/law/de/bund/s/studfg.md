@@ -777,10 +777,10 @@ Studierende haben
 (2) Sprachstipendien werden von der zuständigen Bundesministerin oder vom zuständigen Bundesminister im Rahmen der Privatwirtschaftsverwaltung in pauschalierter Form zuerkannt.
 
 ## § 56d
-<!-- {"label":"§ 56d","id":"NOR40202036","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 56d","id":"NOR40224591","since":"2020-07-25","amended_by":"BGBl. I Nr. 78/2020"} -->
 
 **Mobilitätsstipendien**
-§ 56d. (1) Mobilitätsstipendien dienen der Unterstützung von Studien, die zur Gänze an anerkannten Universitäten, Fachhochschulen und Pädagogischen Hochschulen außerhalb Österreichs in Ländern des Europäischen Wirtschaftsraumes oder in der Schweiz betrieben werden.
+§ 56d. (1) Mobilitätsstipendien dienen der Unterstützung von Studien, die zur Gänze an anerkannten Universitäten, Fachhochschulen und Pädagogischen Hochschulen außerhalb Österreichs in Ländern des Europäischen Wirtschaftsraumes, im Vereinigten Königreich Großbritannien und Nordirland oder in der Schweiz betrieben werden.
 (2) Mobilitätsstipendien werden von der Studienbeihilfenbehörde nach Richtlinien der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zuerkannt.
 (3) Voraussetzung für die Gewährung ist, dass die Studierenden, die ein Mobilitätsstipendium beantragen,
 - 1. den Wohnsitz und den Mittelpunkt der Lebensinteressen mindestens fünf Jahre vor Aufnahme des Studiums, für das ein Mobilitätsstipendium beantragt wird, in Österreich hatten und
@@ -969,7 +969,7 @@ Studienunterstützungen (Kostenzuschüsse, Sachzuwendungen) gewähren. Für zwei
 (7) Für Schüler, die Ausbildungen in den gehobenen medizinisch-technischen Diensten nach dem Krankenpflegegesetz, BGBl. Nr. 102/1961, absolvieren, gelten hinsichtlich der Zuerkennung von Studienförderungsmaßnahmen die Bestimmungen für Studierende an medizinisch-technischen Akademien.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40197835","since":"2017-09-01","amended_by":"BGBl. I Nr. 142/2017"} -->
+<!-- {"label":"§ 75","id":"NOR40224592","since":"2020-07-25","amended_by":"BGBl. I Nr. 78/2020"} -->
 
 **Übergangsbestimmungen**
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
@@ -1014,6 +1014,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (37) Vereinbarungen über Studienabschluss-Stipendien, die vor dem 1. September 2017 abgeschlossen werden, bleiben auch nach Inkrafttreten des § 52b in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2016 aufrecht.
 (38) Studierende, denen eine Studienbeihilfe für das Sommersemester 2017 und das Wintersemester 2017/18 bewilligt wurde, erhalten ab 1. September 2017 eine Studienbeihilfe in der nach den §§ 26 bis 32 in der Fassung BGBl. I Nr. 77/2017 zu berechnenden Höhe, ohne dass es einen eigenen Antrags bedarf.
 (39) Im Studienjahr 2017/18 gelten für den Nachweis des Selbsterhalts die Voraussetzungen gemäß § 27 in der am 31. August 2017 geltenden Fassung.
+(40) Auf Staatsangehörige des Vereinigten Königreichs Großbritannien und Nordirland, die einen Anspruch auf Gleichbehandlung gemäß Art. 23 Abs. 1 oder Art. 127 Abs. 1 und 6 des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft, ABl. L Nr. 29 vom 31.01.2020, S. 7, haben, ist § 4 Abs. 1a anzuwenden.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40202542","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
