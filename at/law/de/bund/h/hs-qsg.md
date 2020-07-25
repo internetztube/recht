@@ -13,13 +13,13 @@ language_status: "official"
 # Hochschul-Qualitätssicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40201941","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40225332","since":"2020-07-25","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **1. Abschnitt**
 **Allgemeiner Teil**
 **Regelungsgegenstand**
 § 1. (1) Dieses Bundesgesetz regelt die externe Qualitätssicherung an folgenden hochschulischen postsekundären Bildungseinrichtungen:
-- 1. Universitäten nach Universitätsgesetz 2002 (UG), BGBl. I Nr. 120/2002,
+- 1. Universitäten gemäß § 6 Abs. 1 Universitätsgesetz 2002 (UG), BGBl. I Nr. 120/2002, (Anm. 1)
 - 2. Universität für Weiterbildung Krems nach DUK-Gesetz 2004, BGBl. I Nr. 22/2004,
 - 3. Erhalter von Fachhochschul-Studiengängen nach Fachhochschul-Studiengesetz (FHStG), BGBl. Nr. 340/1993,
 - 4. Privatuniversitäten nach Universitäts-Akkreditierungsgesetz (UniAkkG), BGBl. I Nr. 168/1999, und nach Privatuniversitätengesetz (PUG), BGBl. I Nr. 74/2011.
@@ -30,6 +30,8 @@ language_status: "official"
 - 4. Aufsicht über die nach diesem Bundesgesetz akkreditierten Bildungseinrichtungen und die nach diesem Bundesgesetz akkreditierten Studien.
 (3) Die externe Qualitätssicherung soll im Zusammenspiel mit den internen Qualitätsmanagementsystemen der in Abs. 1 genannten Bildungseinrichtungen gewährleisten, dass diese hohen Anforderungen entsprechen und ihre Qualität laufend weiterentwickeln.
 (4) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
+(______________
+Anm. 1: Art. 1 Z 2 der Novelle BGBl. I Nr. 77/2020 lautet: „In § 1 Abs. 1 werden die Z 1 bis 4 durch folgende Z 1 bis 4 ersetzt: …“. § 37 Abs. 8 lautet: „… § 1 Abs. 1 Z 2 bis 5, … treten mit 1. Jänner2021 in Kraft.“. Abs. 1 Z 1 ist daher formell mit 25.7.2020 in Kraft getreten.)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40130524","since":"2012-03-01"} -->
@@ -42,7 +44,7 @@ language_status: "official"
 - 4. Zertifizierung ist die formelle Bescheinigung der Konformität des Qualitätsmanagementsystems einer Bildungseinrichtung mit definierten Kriterien und Standards.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40210447","since":"2019-01-01","amended_by":"BGBl. I Nr. 95/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40225401","since":"2020-07-25","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **2. Abschnitt**
 **Einrichtung der Agentur und Organe**
@@ -60,7 +62,7 @@ language_status: "official"
 - 8. Durchführung von Studien und Systemanalysen, Evaluierungen und Projekten;
 - 9. Information und Beratung zu Fragen der Qualitätssicherung und Qualitätsentwicklung;
 - 10. Internationale Zusammenarbeit im Bereich der Qualitätssicherung;
-- 11. Durchführung der Meldeverfahren für Studien ausländischer Bildungseinrichtungen.
+- 11. Durchführung der Meldeverfahren für Studien ausländischer Bildungseinrichtungen;
 (4) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat sich regelmäßig einer externen Evaluierung nach internationalen Standards zu unterziehen.
 
 ## § 4
@@ -390,13 +392,13 @@ language_status: "official"
 - 3. die Bundesministerin oder der Bundesminister ist nicht sachlich in Betracht kommende Oberbehörde nach § 73 Abs. 2 AVG.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40130548","since":"2012-03-01"} -->
+<!-- {"label":"§ 26","id":"NOR40225402","since":"2020-07-25","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **Erlöschen und Widerruf der Akkreditierung**
 § 26. (1) Die Akkreditierung erlischt:
 - 1. im Falle einer befristeten Akkreditierung durch Zeitablauf, wenn nicht spätestens neun Monate vor Ablauf der Akkreditierung ein Antrag auf Verlängerung gestellt wurde. Ist das Verfahren zur Verlängerung der Akkreditierung nicht binnen neun Monaten abgeschlossen, so verlängert sich die Akkreditierung bis zum Abschluss des Verfahrens. Das Erlöschen ist mit Bescheid festzustellen;
 - 2. im Falle der Auflösung der juristischen Person, die als Rechtsträger der Bildungseinrichtung fungierte, mit dem Zeitpunkt ihrer Auflösung;
-- 3. durch Widerruf aller Programmakkreditierungen oder der institutionellen Akkreditierung der Bildungseinrichtung.
+- 3. durch Widerruf aller Programmakkreditierungen oder der institutionellen Akkreditierung der Bildungseinrichtung;
 (2) Die Akkreditierung ist durch das Board mit Bescheid zu widerrufen:
 - 1. bei Wegfall der gesetzlichen Voraussetzungen gemäß FHStG oder PUG für die ununterbrochene Dauer von mindestens sechs Monaten;
 - 2. bei Verweigerung der Berichts- und Informationspflichten und der Mitwirkung an statistischen Erhebungen gemäß Bildungsdokumentationsgesetz, BGBl. I Nr. 12/2002 und FHStG;
@@ -464,11 +466,11 @@ Bei der Durchführung der Evaluierung sind vorhandene Ergebnisse von Verfahren d
 (4) Die Meldestelle hat die vorgelegten Unterlagen zu überprüfen. Sind die Nachweise vollständig, echt und richtig und wird das Evaluierungsverfahren positiv entschieden, sind die Bildungseinrichtung und ihre Studien in das Verzeichnis gemäß § 27 Abs. 6 aufzunehmen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40201947","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 28","id":"NOR40225355","since":"2020-07-25","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **6. Abschnitt**
 **Berichtswesen**
-**Tätigkeitsbericht und Bericht zur Entwicklung der Qualitätssicherung**
+**Tätigkeitsbericht und Bericht der Agentur für Qualitätssicherung und Akkreditierung Austria zur Entwicklung der Qualitätssicherung**
 § 28. (1) Das Board hat jährlich einen Tätigkeitsbericht zu erstellen und diesen der zuständigen Bundesministerin oder dem zuständigen Bundesminister zu übermitteln. In diesem Bericht sind insbesondere die durchgeführten Qualitätssicherungsverfahren, die Personalentwicklung und die aufgewendeten Finanzmittel darzustellen. Der Bericht ist von der zuständigen Bundesministerin oder dem zuständigen Bundesminister dem Nationalrat vorzulegen und darüber hinaus durch das Board in geeigneter Weise zu veröffentlichen.
 (2) Auf Basis der jährlichen Berichte der Erhalter von Fachhochschul-Studiengängen und von Privatuniversitäten an die Agentur für Qualitätssicherung und Akkreditierung Austria sowie des Berichtswesens der Universitäten gemäß UG und der Universität für Weiterbildung Krems gemäß DUK-Gesetz 2004 hat die Agentur für Qualitätssicherung und Akkreditierung Austria mindestens alle drei Jahre einen Bericht zur Entwicklung der Qualitätssicherung an hochschulischen Bildungseinrichtungen zu erstellen und zu veröffentlichen.
 (3) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat die ihr zur Verfügung stehenden statistischen Informationen aus dem Fachhochschulbereich der zuständigen Bundesministerin oder dem zuständigen Bundesminister zu übermitteln.
@@ -629,7 +631,7 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 (8) Für Melde- und Bestätigungsverfahren gemäß § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2014, die vor dem 31. Dezember 2018 begonnen wurden und am 31. Dezember 2018 nicht abgeschlossen sind, sind die §§ 27, 27a und 27b in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2018 anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40210452","since":"2018-12-23","amended_by":"BGBl. I Nr. 95/2018"} -->
+<!-- {"label":"§ 37","id":"NOR40225359","since":"2020-07-25","amended_by":"BGBl. I Nr. 77/2020"} -->
 
 **Inkrafttreten**
 § 37. (1) Die §§ 4 bis 13 und § 36 Abs. 1 dieses Bundesgesetzes treten mit Ablauf des Tages der Freigabe zur Abfrage im Rechtsinformationssystem des Bundes in Kraft.
@@ -639,6 +641,7 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 (5) § 23 Abs. 4a und § 24 Abs. 5a und die Anlage zu § 30a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2017 treten mit 1. Oktober 2017 in Kraft. Die Anlage zu § 30 Abs. 1 Z 4 tritt mit Ablauf des 30. Septembers 2017 außer Kraft.
 (6) § 1 Abs. 4, § 18 Abs. 4 sowie die §§ 31 und 35a in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 (7) § 3 Abs. 3 Z 10 und 11, § 9 Abs. 1 Z 14 und 15, §§ 27 bis 27b sowie § 36 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2018 treten mit 1. Jänner 2019 in Kraft.
+(8) Das Inhaltsverzeichnis, § 1 Abs. 1 Z 2 bis 5, § 2 Z 1, § 3 Abs. 3 Z 6 und 12, § 4 Abs. 2 und 3, § 5 Abs. 2 Z 1 lit. e, § 6 Abs. 1 Z 1 und Abs. 2, § 8 Abs. 2, § 9 Abs. 1 Z 10 und 13, § 10 Abs. 1, § 11 Abs. 1 und 2, § 12 Abs. 2, 3, 5 und 7, § 15 Abs. 2, § 18 Abs. 1 bis 3, § 19 Abs. 1 und 1a, § 20 Abs. 2, § 22 Abs. 2, 3 und 5; § 23 samt Überschrift, § 24 samt Überschrift, § 25 Abs. 4 und 6, § 26 Abs. 1 Z 4 und 5, Abs. 2 Z 1 und 2, Abs. 3, § 27 Abs. 8, § 27a Abs. 5, § 27b Abs. 5, § 28 Abs. 1 und 2, § 29 samt Überschrift, § 29 Abs. 1, § 31 Abs. 2 Z 1 bis 3 und Abs. 7 und § 36 Abs. 9 bis 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2020 treten mit 1. Jänner 2021 in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40201952","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
