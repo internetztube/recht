@@ -934,8 +934,17 @@ zu übermitteln.
 (2) Abweichend von den §§ 13k Abs. 1, 13o und 21 Abs. 2 sind im Zeitraum von 16. März 2020 bis 15. Mai 2020 keine Zuschläge zu entrichten.
 (3) Abweichend von § 7 Abs. 6 verfallen Urlaubsansprüche, die in den Jahren 2017 und 2018 erworben wurden, wenn der Arbeitnehmer den Urlaub nicht bis zum 31. Mai des drittfolgenden Jahres nach dem Kalenderjahr, in dem der Urlaubsanspruch entstanden ist, verbraucht hat. Urlaubsansprüche, die in den Jahren 2019 und 2020 erworben werden, verfallen bis zum 30. April des drittfolgenden Jahres nach dem Kalenderjahr, in dem der Urlaubsanspruch entstanden ist.
 
+## § 39b
+<!-- {"label":"§ 39b","id":"NOR40225167","since":"2020-07-25"} -->
+
+**Vorzeitige Auszahlung der Abfertigung gemäß Abschnitt III**
+§ 39b. (1) Arbeitnehmer haben bei Erfüllung der Voraussetzungen gemäß §§ 13b und 13c Anspruch auf vorzeitige Auszahlung der Abfertigung, wenn sie unmittelbar vor Antragstellung mindestens zwei Monate in keinem Arbeitsverhältnis mehr stehen, auf das die Abfertigungsbestimmungen dieses Bundesgesetzes anzuwenden sind, in diesem Zeitraum kein Überbrückungsgeld gemäß § 13l beziehen und zum Zeitpunkt der Antragstellung arbeitslos sind.
+(2) Der Antrag auf Auszahlung der Abfertigung ist bis spätestens 30. September 2020 vom Arbeitnehmer an die Urlaubs- und Abfertigungskasse zu richten. Im Antrag hat der Arbeitnehmer zu erklären, dass er unmittelbar vor Antragstellung mindestens zwei Monate in keinem Arbeitsverhältnis mehr steht, auf das die Abfertigungsbestimmungen dieses Bundesgesetzes anzuwenden sind, und dass er zum Zeitpunkt der Antragstellung arbeitslos ist.
+(3) Übersteigen im Zeitpunkt der Antragstellung die für die Abgeltung des Abfertigungsanspruchs erworbenen anrechenbaren Beschäftigungszeiten die Zahl der für diesen Abfertigungsanspruch erforderlichen Beschäftigungswochen nach § 13d Abs. 1, sind diese übersteigenden Beschäftigungszeiten von der Urlaubs- und Abfertigungskasse als restlicher Abfertigungsbetrag bis spätestens 15. Februar 2021 entweder Betrieblichne Vorsorgekasse nach § 33b zu überweisen oder an den Arbeitnehmer auszuzahlen. Der Arbeitnehmer hat im Antrag nach Abs. 2 bekanntzugeben, ob der restliche Abfertigungsbetrag der Betrieblichen Vorsorgekasse nach § 33b zu überweisen oder ihm auszuzahlen ist. Der restliche Abfertigungsbetrag berechnet sich unter sinngemäßer Anwendung des § 21 Abs. 3 Z 1 lit. a, wobei die Grundlage für die Berechnung des Abfertigungsanspruchs der kollektivvertragliche Stundenlohn nach § 13d Abs. 2 ist. Der restliche Abfertigungsbetrag gebührt nicht, sofern der Arbeitnehmer bereits zwölf Monatsentgelte an Abfertigung erhalten hat.
+(4) Der Anspruch auf Abfertigung nach Abs. 1 ist für die Berechnung der Verfallsfrist nach § 13g nicht zu berücksichtigen.
+
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40223627","since":"2020-06-18","amended_by":"BGBl. I Nr. 54/2020"} -->
+<!-- {"label":"§ 40","id":"NOR40225168","since":"2020-07-25","amended_by":"BGBl. I Nr. 74/2020"} -->
 
 **Wirksamkeitsbeginn**
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -993,6 +1002,7 @@ zu übermitteln.
 (38) § 8 Abs. 8, § 9 Abs. 6, § 13l Abs. 8, § 31 Abs. 4 sowie § 31a Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 (39) § 39a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (40) § 31 Abs. 4 sowie § 31a Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2020 treten mit 1. Juli 2020 in Kraft.
+(xx) Die §§ 4 Abs. 1 sowie 13o Abs. 1 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2020 treten mit 1. Jänner 2021 in Kraft. Die §§ 13i Abs. 4 und 13k Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2020 treten mit 1. Dezember 2020 in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
