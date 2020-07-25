@@ -823,7 +823,7 @@ Förderungsbeiträge gemäß Abs. 2 gewährt werden.
 (9) Zivilrechtliche Vertragsverhältnisse zwischen der Universität Wien und dem Institut für Österreichische Geschichtsforschung gemäß § 26 erlöschen mit Ablauf des 31. Dezember 2015. Dies gilt auch für die Vereinbarung zwischen der Universität Wien, dem Institut für Österreichische Geschichtsforschung und dem Bundesminister für Wissenschaft und Forschung vom 24. Februar 2011 über die Sicherung der bestehenden Zusammenarbeit zwischen der Universität Wien und dem Institut für Österreichische Geschichtsforschung.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40201767","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 38","id":"NOR40225172","since":"2020-07-25","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 38. (1) § 30a und § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/1997 treten mit 1. Februar 1997 in Kraft.
@@ -842,6 +842,7 @@ außer Kraft.
 außer Kraft.
 (7) Die Artikelbezeichnung „ARTIKEL I“ sowie die Art. II und III, soweit sie noch gelten, treten mit Ablauf des 24. Mai 2018 außer Kraft.
 (8) Der 2. Abschnitt samt Überschrift, die §§ 38a und 38b sowie § 39 Z 5 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, tritt mit 25. Mai 2018 in Kraft.
+(9) § 2c Abs. 2, 4 und 7, § 2d Abs. 2 Z 2 lit. c, § 2f Abs. 7, § 2e Abs. 3 Z 2 und Abs. 4, die Überschrift zu § 2g, § 2g Abs. 1, 4, 6 und 7, § 2h Abs. 2, § 2k Abs. 4, § 8 Abs. 1, § 38 Abs. 8 und § 39 Z 1 und 2 in der Fassung der Forschungsfinanzierungsnovelle 2020, BGBl. I Nr. 75/2020, treten mit 1. Jänner 2021 in Kraft.
 
 ## § 38a
 <!-- {"label":"§ 38a","id":"NOR40201783","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
