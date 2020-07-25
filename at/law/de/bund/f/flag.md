@@ -151,7 +151,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40163693","since":"2018-01-01","amended_by":"BGBl. I Nr. 53/2014"} -->
+<!-- {"label":"§ 8","id":"NOR40225004","since":"2020-07-25","amended_by":"BGBl. I Nr. 71/2020"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
 (2) Die Familienbeihilfe beträgt monatlich
@@ -181,6 +181,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (6a) Für eine Person, bei der eine dauernde Erwerbsunfähigkeit nach § 2 Abs. 1 lit. c festgestellt wurde, besteht kein Anspruch auf die erhöhte Familienbeihilfe, wenn sie in einem Kalenderjahr ein Einkommen bezieht, das die in § 5 Abs. 1 festgelegte Grenze übersteigt. Wenn das Einkommen in einem nachfolgenden Kalenderjahr unter der in § 5 Abs. 1 festgelegten Grenze liegt, lebt der Anspruch auf die erhöhte Familienbeihilfe wieder auf. Wenn die Erwerbsunfähigkeit nach § 2 Abs. 1 lit. c als Dauerzustand festgestellt wurde, ist kein weiteres Sachverständigengutachten erforderlich.
 (7) Die Abs. 4 bis 6 gelten sinngemäß für Vollwaisen, die gemäß § 6 Anspruch auf Familienbeihilfe haben.
 (8) Für jedes Kind, das in einem Kalenderjahr das 6. Lebensjahr bereits vollendet hat oder vollendet und das 16. Lebensjahr noch nicht vollendet hat, erhöht sich die Familienbeihilfe für den September dieses Kalenderjahres um 100 €.
+(9) Die Familienbeihilfe erhöht sich für den September 2020 um eine Einmalzahlung von 360 € für jedes Kind. Der Aufwand für die Auszahlung dieser Einmalzahlung im September 2020 ist aus Mitteln des COVID-19-Krisenbewältigungsfonds zu tragen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40124755","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -246,12 +247,12 @@ gemäß BGBl. II Nr. 314/2024 für 2025: 24,4 €)
 § 13. Über Anträge auf Gewährung der Familienbeihilfe hat das Finanzamt Österreich zu entscheiden. Insoweit einem Antrag nicht oder nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40217810","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 14","id":"NOR40225005","since":"2020-07-25","amended_by":"BGBl. I Nr. 71/2020"} -->
 
 § 14. (1) Ein volljähriges Kind, für das Anspruch auf die Familienbeihilfe besteht, kann beim Finanzamt Österreich beantragen, dass die Überweisung der Familienbeihilfe auf sein Girokonto erfolgt. Der Antrag kann sich nur auf Zeiträume beziehen, für die noch keine Familienbeihilfe ausgezahlt wurde.
 (2) Eine Überweisung nach Abs. 1 bedarf der Zustimmung der Person, die Anspruch auf die Familienbeihilfe hat. Diese Zustimmung kann jederzeit widerrufen werden, allerdings nur für Zeiträume, für die noch keine Familienbeihilfe ausgezahlt wurde.
 (3) Es kann auch die Person, die Anspruch auf die Familienbeihilfe für ein Kind hat, beantragen, dass die Überweisung der Familienbeihilfe auf ein Girokonto dieses Kindes erfolgt. Der Antrag kann sich nur auf Zeiträume beziehen, für die noch keine Familienbeihilfe ausgezahlt wurde. Dieser Antrag kann jederzeit widerrufen werden, allerdings nur für Zeiträume, für die noch keine Familienbeihilfe ausgezahlt wurde.
-(4) Der Betrag an Familienbeihilfe für ein Kind, der nach Abs. 1 oder 3 zur Überweisung gelangt, richtet sich nach § 8 Abs. 2 bis 4.
+(4) Der Betrag an Familienbeihilfe für ein Kind, der nach Abs. 1 oder 3 zur Überweisung gelangt, richtet sich nach § 8 und § 8a.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40217811","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -580,7 +581,7 @@ bezieht.
 (2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1991) beträgt zwei Jahre.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40223014","since":"2020-05-06","amended_by":"BGBl. I Nr. 28/2020"} -->
+<!-- {"label":"§ 38a","id":"NOR40225006","since":"2020-07-25","amended_by":"BGBl. I Nr. 71/2020"} -->
 
 **ABSCHNITT IIa**
 **Familienhärteausgleich**
@@ -588,7 +589,7 @@ bezieht.
 (2) Als Familien sind Eltern (Großeltern, Adoptiveltern, Pflegeeltern) oder Elternteile mit Kindern zu verstehen, für die ihnen Familienbeihilfe gewährt wird. Leben beide Elternteile mit den Kindern im gemeinsamen Haushalt, kann die Zuwendung ihnen gemeinsam gewährt werden. Zuwendungen können auch Kindern gewährt werden, die für sich selbst Anspruch auf Familienbeihilfe haben.
 (3) Empfänger von Zuwendungen können nur österreichische Staatsbürger, Personen mit Staatsangehörigkeit zu einem EU-Mitgliedsland, Staatenlose mit ausschließlichem Wohnsitz im Bundesgebiet, Flüchtlinge gemäß Asylgesetz 2005 in der geltenden Fassung, die voraussichtlich dauerhaft im Bundesgebiet bleiben werden, sowie Drittstaatsangehörige sein.
 (4) Auf die Gewährung von Zuwendungen besteht kein Rechtsanspruch.
-(5) Dem Familienhärteausgleich werden aus dem Familienlastenausgleichsfonds einmalig 30 Mio. Euro bereitgestellt. Mit diesen Mitteln sollen Familien mit Kindern rasch und unbürokratisch eine finanzielle Unterstützung zur Bewältigung von Mehraufwendungen aufgrund der Pandemiefolgen erhalten können.
+(5) Dem Familienhärteausgleich werden aus dem Familienlastenausgleichsfonds einmalig 60 Mio. Euro bereitgestellt. Mit diesen Mitteln sollen Familien mit Kindern rasch und unbürokratisch eine finanzielle Unterstützung zur Bewältigung von Mehraufwendungen aufgrund der Pandemiefolgen erhalten können.
 (6) Die Bundesministerin für Arbeit, Jugend und Familie hat im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz per Richtlinie näher zu bestimmen, unter welchen Voraussetzungen diese Bundesmittel eingesetzt werden können. Die Richtlinie hat insbesondere folgende Punkte zu enthalten:
 - 1. Rechtsgrundlagen, Ziele,
 - 2. den Gegenstand der finanziellen Zuwendung,
@@ -1181,7 +1182,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40223015","since":"2020-05-06","amended_by":"BGBl. I Nr. 28/2020"} -->
+<!-- {"label":"§ 55","id":"NOR40225007","since":"2020-07-25","amended_by":"BGBl. I Nr. 71/2020"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1261,6 +1262,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (44) § 38a Abs. 3 sowie 5 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Veröffentlichung dieses Bundesgesetzes folgenden Tag in Kraft.
 (45) §§ 2 Abs. 9 und 6 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2020 treten mit 1. März 2020 in Kraft.
 (46) § 38a Abs. 9 bis 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2020 treten mit dem der Veröffentlichung dieses Bundesgesetzes folgenden Tag in Kraft.
+(47) §§ 8 Abs. 9, 14 Abs. 4 und 38a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2020 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
