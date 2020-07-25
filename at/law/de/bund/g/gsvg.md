@@ -5082,6 +5082,13 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (___________
 Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 
+## § 379
+<!-- {"label":"§ 379","id":"NOR40225018","since":"2020-07-25","amended_by":"BGBl. I Nr. 73/2020"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 73/2020**
+§ 379. (1) § 149 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2020 tritt rückwirkend mit 1. Jänner 2020 in Kraft.
+(2) In Fällen, in denen durch die Absenkung des Prozentsatzes nach § 149 Abs. 7 von 13% auf 10% durch das Bundesgesetz BGBl. I Nr. 73/2020 ein Anspruch auf Ausgleichszulage entsteht, gebührt diese abweichend von § 153 Abs. 2 mit Erfüllung der Voraussetzungen, frühestens ab 1. Jänner 2020, wenn der Antrag auf Ausgleichszulage im Jahr 2020 gestellt wird.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
