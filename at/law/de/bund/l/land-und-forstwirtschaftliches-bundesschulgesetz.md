@@ -43,15 +43,15 @@ language_status: "official"
 (2) Die Aufnahme eines Schülers in eine öffentliche Schule oder ein öffentliches Schülerheim darf nur wegen Nichterfüllung der schulrechtlichen Aufnahmsbedingungen durch den Schüler oder wegen Überfüllung der Schule oder des Schülerheimes abgelehnt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40203746","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40225189","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **§ 4. Unentgeltlichkeit des Unterrichtes**
 (1) Der Besuch der im § 1 genannten öffentlichen Schulen ist unentgeltlich.
 (2) Die durch gesonderte Vorschriften geregelte Einhebung von Prüfungstaxen und Unfallversicherungsprämien wird hiedurch nicht berührt.
-(3) Der Bundesminister für Nachhaltigkeit und Tourismus hat im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung die Höhe
+(3) Die Bundesministerin oder der Bundesminister für Landwirtschaft, Regionen und Tourismus hat im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung die Höhe
 - a) des jeweiligen Schülerheimbeitrages so, daß die laufenden Ausgaben für Unterbringung, Verpflegung, Betreuung und Heimbetrieb gedeckt sind, und
 - b) der Lern- und Arbeitsmittelbeiträge so, daß sie kostendeckend sind, festzusetzen. Die Beiträge sind Einnahmen des Bundes.
-(4) Der Bundesminister für Nachhaltigkeit und Tourismus kann den Schülerheimbeitrag bei Bedürftigkeit im Einzelfalle ermäßigen oder nachlassen.
+(4) Die Bundesministerin oder der Bundesminister für Landwirtschaft, Regionen und Tourismus kann den Schülerheimbeitrag bei Bedürftigkeit im Einzelfalle ermäßigen oder nachlassen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40203747","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
@@ -72,14 +72,14 @@ Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den
 (5) Bei der Erlassung der Lehrpläne für den Religionsunterricht ist auf das Religionsunterrichtsgesetz, BGBl. Nr. 190/1949, Bedacht zu nehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40203748","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40225190","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **Schulversuche**
 § 6. (1) Die zuständige Bundesministerin oder der zuständige Bundesminister kann zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen an bestimmten öffentlichen Schulen Schulversuche durchführen. In Angelegenheiten, die in den schulautonomen Entscheidungsbereich fallen, dürfen keine Schulversuche durchgeführt werden.
 (2) An Privatschulen mit Öffentlichkeitsrecht bedarf die Durchführung eines Schulversuches des Einvernehmens mit dem Schulerhalter, der die Genehmigung eines Schulversuches bei der zuständigen Bundesministerin oder dem zuständigen Bundesminister auch beantragen kann.
 (3) Jedem Schulversuch hat ein Schulversuchsplan zu Grunde zu liegen, der das Ziel des Schulversuches, die Einzelheiten der Durchführung und seine Dauer festlegt. Die Dauer eines Schulversuches darf die Zahl der Schulstufen der Schule, an dem der Schulversuch durchgeführt wird, zuzüglich zwei Schuljahre nicht übersteigen. Eine einmalige Verlängerung um zwei weitere Schuljahre ist zulässig.
 (4) Nach Ablauf der im Schulversuchsplan festgelegten Dauer ist der Schulversuch nach Maßgabe der Zielerreichung in das Regelschulwesen überzuführen. Im Fall der Überführung in das Regelschulwesen mittels Gesetzesvorlage durch die Bundesregierung ist die Abschlussevaluierung (Abs. 8) der Regierungsvorlage beizulegen.
-(5) Soweit die Durchführung von Schulversuchen an öffentlichen Schulen Angelegenheiten der Schulerhaltung sowie Dienstrechtsangelegenheiten der Lehrerinnen und Lehrer betrifft, ist vor der Durchführung der Schulversuche das Einvernehmen mit der Bundesministerin oder dem Bundesminister für Nachhaltigkeit und Tourismus herzustellen.
+(5) Soweit die Durchführung von Schulversuchen an öffentlichen Schulen Angelegenheiten der Schulerhaltung sowie Dienstrechtsangelegenheiten der Lehrerinnen und Lehrer betrifft, ist vor der Durchführung der Schulversuche das Einvernehmen mit der Bundesministerin oder dem Bundesminister für Landwirtschaft, Regionen und Tourismus herzustellen.
 (6) Vor der Einführung eines Schulversuches an einer höheren Lehranstalt ist der Schulgemeinschaftsausschuss zu hören.
 (7) Die Anzahl der Klassen, an denen Schulversuche durchgeführt werden, darf 5 vH der Anzahl der Klassen im Bundesgebiet nicht übersteigen.
 (8) Jeder Schulversuch ist vom Bundesministerium für Bildung, Wissenschaft und Forschung zu betreuen, zu beaufsichtigen und zu evaluieren, wobei die Hochschule für Agrar- und Umweltpädagogik Wien herangezogen werden kann. Zum Zeitpunkt der Beendigung eines Schulversuches hat eine Abschlussevaluierung auch im Hinblick auf eine allfällige Überführung des Schulversuches in das Regelschulwesen zu erfolgen.
@@ -113,7 +113,7 @@ Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den
 (6) Den im § 1 genannten öffentlichen Schulen sind bei Bedarf vom gesetzlichen Schulerhalter Schülerheime anzuschließen; diese gelten hinsichtlich der Errichtung und Erhaltung als Bestandteil der Schule. Mit der Aufnahme in die Schule ist in der Regel die internatsmäßige Unterbringung im Schülerheim verbunden.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40203749","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 8a","id":"NOR40225191","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes sowie Bildung von Schülergruppen**
 § 8a. (1) Der Schulleiter oder die Schulleiterin hat für die öffentlichen höheren land- und forstwirtschaftlichen Lehranstalten unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten, auf die mögliche Belastung der Lehrpersonen sowie auf die gemäß Abs. 3 der Schule zugeteilten Personalressourcen festzulegen,
@@ -123,7 +123,7 @@ Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den
 - 4. unter welchen Voraussetzungen Klassen und Schülergruppen zu bilden sind und
 - 5. bei welcher Mindestzahl von Schülerinnen und Schülern mit mangelnder Kenntnis der Unterrichtssprache Sprachstartgruppen und Sprachförderkurse zu führen sind.
 Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefasst werden.
-(2) Die Festlegungen gemäß Abs. 1 sind dem Schulgemeinschaftsausschuss spätestens sechs Wochen vor dem Ende des Unterrichtsjahres, das dem betreffenden Schuljahr vorangeht, zur Kenntnis zu bringen. Wenn der Schulgemeinschaftsausschuss mit der Festlegung des Schulleiters oder der Schulleiterin nicht einverstanden ist, so hat dieser oder diese das Einvernehmen mit dem Schulgemeinschaftsausschuss anzustreben. Kann ein Einvernehmen nicht hergestellt werden, so kann der Schulgemeinschaftsausschuss mit einer Anwesenheit und einer Mehrheit von zumindest zwei Dritteln der stimmberechtigten Mitglieder die Entscheidung des Schulleiters oder der Schulleiterin bis spätestens vier Wochen vor dem Ende des dem betreffenden Schuljahr vorangehenden Unterrichtsjahres der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Prüfung und Entscheidung vorlegen. Dieser Vorlage kommt keine aufschiebende Wirkung zu. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Nachhaltigkeit und Tourismus sowie weiters im Einvernehmen mit dem zuständigen Zentralausschuss bis zum Ende des genannten Unterrichtsjahres zu entscheiden. Die Entscheidung ist ohne Aufschub dem Schulleiter oder der Schulleiterin bekannt zu geben sowie dem Schulgemeinschaftsausschuss zur Kenntnis zu bringen.
+(2) Die Festlegungen gemäß Abs. 1 sind dem Schulgemeinschaftsausschuss spätestens sechs Wochen vor dem Ende des Unterrichtsjahres, das dem betreffenden Schuljahr vorangeht, zur Kenntnis zu bringen. Wenn der Schulgemeinschaftsausschuss mit der Festlegung des Schulleiters oder der Schulleiterin nicht einverstanden ist, so hat dieser oder diese das Einvernehmen mit dem Schulgemeinschaftsausschuss anzustreben. Kann ein Einvernehmen nicht hergestellt werden, so kann der Schulgemeinschaftsausschuss mit einer Anwesenheit und einer Mehrheit von zumindest zwei Dritteln der stimmberechtigten Mitglieder die Entscheidung des Schulleiters oder der Schulleiterin bis spätestens vier Wochen vor dem Ende des dem betreffenden Schuljahr vorangehenden Unterrichtsjahres der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Prüfung und Entscheidung vorlegen. Dieser Vorlage kommt keine aufschiebende Wirkung zu. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Landwirtschaft, Regionen und Tourismus sowie weiters im Einvernehmen mit dem zuständigen Zentralausschuss bis zum Ende des genannten Unterrichtsjahres zu entscheiden. Die Entscheidung ist ohne Aufschub dem Schulleiter oder der Schulleiterin bekannt zu geben sowie dem Schulgemeinschaftsausschuss zur Kenntnis zu bringen.
 (3) Den einzelnen Schulen ist ein Rahmen für die einsetzbaren Lehrpersonenwochenstunden zuzuteilen, der sich jedenfalls an der Zahl der Schülerinnen und Schüler, am Bildungsangebot, am sozio-ökonomischen Hintergrund und am Förderbedarf der Schülerinnen und Schüler sowie an deren im Alltag gebrauchten Sprache und an den regionalen Bedürfnissen zu orientieren hat. Für die Bemessung des zur Verfügung zu stellenden Kontingents an Lehrpersonenwochenstunden sind die bestehenden gesetzlichen Grundlagen zu berücksichtigen. Die mit BGBl. I Nr. 138/2017 eingeführten schulautonomen Gestaltungsmöglichkeiten bei der Unterrichtsorganisation, insbesondere die Festlegung der Klassenschüler-, Eröffnungs- und Teilungszahlen, dürfen jedoch zu keiner Änderung dieser Bemessung führen. § 15 in der am 31. August 2018 geltenden Fassung gilt als Grundlage für die Berechnung und Zuweisung der Lehrpersonalressourcen an die Schulen.
 (4) Für Privatschulen steht die Festlegung der Mindestzahlen nach Abs. 1 dem Schulerhalter zu. Wenn der Bund verpflichtet ist, den Lehrer-Personalaufwand in einem Ausmaß von mindestens der Hälfte zu tragen und durch Maßnahmen des Schulerhalters ein höherer Lehrer-Personalaufwand entsteht, verkürzt sich diese Verpflichtung, und zwar im Verhältnis zu dem an vergleichbaren öffentlichen Schulen erforderlichen Lehrer-Personalaufwand.
 
@@ -276,13 +276,13 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 § 31b. Andere als durch Schulraumüberlassung (§ 31a) oder für die Unterbringung und Betreuung in Schülerheimen (§ 4 Abs. 3 lit. a) vereinnahmte Drittmittel sind durch die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, im Sinne des § 36 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule oder des Schülerheimes zu verausgaben.
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40203753","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 31c","id":"NOR40225195","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **Teilrechtsfähigkeit**
 § 31c. (1) An den Schulen des Bundes können im Rahmen der Teilrechtsfähigkeit Einrichtungen mit eigener Rechtspersönlichkeit geschaffen werden. Diese Einrichtungen haben eine Bezeichnung zu führen, der die eigene Rechtspersönlichkeit zu entnehmen ist und die einen Hinweis auf die Schule zu enthalten hat, an der sie eingerichtet ist.
 (2) Die Einrichtung mit Rechtspersönlichkeit wird durch den Schulleiter oder im Einvernehmen mit diesem durch eine andere geeignete Person als Geschäftsführer nach außen vertreten.
 (3) Der Schulleiter hat nach Beratung mit dem Schulgemeinschaftsausschuß bei der zuständigen Schulbehörde die Kundmachung der beabsichtigten Gründung bzw. Auflassung einer Einrichtung mit Rechtspersönlichkeit im Verordnungsblatt zu beantragen.
-(4) Der Bundesminister oder die Bundesministerin für Bildung, Wissenschaft und Forschung hat im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Nachhaltigkeit und Tourismus im Verordnungsblatt für den Dienstbereich des Bundesministeriums für Bildung, Wissenschaft und Forschung
+(4) Der Bundesminister oder die Bundesministerin für Bildung, Wissenschaft und Forschung hat im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Landwirtschaft, Regionen und Tourismus im Verordnungsblatt für den Dienstbereich des Bundesministeriums für Bildung, Wissenschaft und Forschung
 - 1. die Schulen, an denen Einrichtungen mit Rechtspersönlichkeit bestehen,
 - 2. die Namen der Geschäftsführer und
 - 3. die Zeitpunkte des Wirksamwerdens (frühestens mit der Kundmachung im Verordnungsblatt)
@@ -302,11 +302,11 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (11) Die Einrichtungen mit Rechtspersönlichkeit unterliegen der Aufsicht der Schulbehörden (§ 32 Abs. 1 und 2) und der Kontrolle durch den Rechnungshof.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40203754","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 32","id":"NOR40225196","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **Behörden**
-§ 32. (1) Sachlich zuständige Schulbehörde für die Schulen und Schülerheime gemäß § 1 ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister für Bildung, Wissenschaft und Forschung.
-(2) Sachlich zuständige Schulbehörde für die Angelegenheiten der Schulerrichtung, erhaltung und auflassung sowie sachlich zuständige Behörde für das Lehrerdienstrecht ist der Bundesminister für Nachhaltigkeit und Tourismus.
+§ 32. (1) Sachlich zuständige Schulbehörde für die Schulen und Schülerheime gemäß § 1 ist, sofern Abs. 2 nicht anderes bestimmt, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
+(2) Sachlich zuständige Schulbehörde für die Angelegenheiten der Schulerrichtung, erhaltung und auflassung sowie sachlich zuständige Behörde für das Lehrerdienstrecht ist die Bundesministerin oder der Bundesminister für Landwirtschaft, Regionen und Tourismus.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40136167","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
@@ -321,7 +321,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40222300","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 35","id":"NOR40225197","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **Inkrafttreten**
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
@@ -386,20 +386,22 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 - 3. § 12 samt Überschrift tritt mit 1. September 2020 in Kraft.
 (Anm.: Abs. 13 und 14 wurden nicht vergeben)
 (15) § 42 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 1. März 2020 in Kraft.
+(16) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 80/2020 geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmungen gilt Folgendes:
+- 1. § 8a Abs. 1 Z 3, 4 und 5, § 11 Abs. 1 Z 8b und 9, § 18 Abs. 1 sowie § 19 Abs. 1 Z 3 und 4 treten mit 1. September 2020 in Kraft, gleichzeitig tritt § 8c samt Überschrift außer Kraft;
+- 2. § 4 Abs. 3 und 4, § 6 Abs. 5, § 8a Abs. 2, § 31c Abs. 4, § 32 Abs. 1 und 2, § 36 sowie § 41 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40203756","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 36","id":"NOR40225198","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **Vollziehung**
 § 36. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
-- 1. hinsichtlich § 4 Abs. 1, 2 und 4, § 5 Abs. 3 vorletzter Satz, § 7 Z 8 und 9, § 8, § 11 Abs. 2 letzter Satz, § 14, § 16 Abs. 2, § 31b und § 32 Abs. 2 der Bundesminister für Nachhaltigkeit und Tourismus;
-- 1a. hinsichtlich § 31a und § 31c Abs. 5, 8 und 11 der gemäß § 32 jeweils sachlich zuständige Bundesminister;
-- 2. hinsichtlich § 6 Abs. 5, § 8a, § 8b Abs. 2 und 3, § 8c, § 15 und § 31c Abs. 4 der Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Nachhaltigkeit und Tourismus;
-(Anm.: Z 3 aufgehoben durch Art. 2 Z 8, BGBl. I Nr. 35/2018)
-- 4. hinsichtlich § 4 Abs. 3, § 19 Abs. 1 und 2 sowie § 20 der Bundesminister für Nachhaltigkeit und Tourismus im Einvernehmen mit dem Bundesminister für Finanzen;
-- 5. hinsichtlich § 19 Abs. 3 der Bundesminister für Nachhaltigkeit und Tourismus im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Forschung und dem Bundesminister für Finanzen;
-- 5a. hinsichtlich § 6 Abs. 4 die Bundesregierung;
-- 6. hinsichtlich der übrigen Bestimmungen der Bundesminister für Bildung, Wissenschaft und Forschung.
+- 1. hinsichtlich § 4 Abs. 1, 2 und 4, § 5 Abs. 3 vorletzter Satz, § 7 Z 8 und 9, § 8, § 11 Abs. 2 letzter Satz, § 14, § 16 Abs. 2, § 31b und § 32 Abs. 2 die Bundesministerin oder der Bundesminister für Landwirtschaft, Regionen und Tourismus;
+- 2. hinsichtlich § 4 Abs. 3, § 19 Abs. 1 und 2 sowie § 20 die Bundesministerin oder der Bundesminister für Landwirtschaft, Regionen und Tourismus im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen;
+- 3. hinsichtlich § 19 Abs. 2 die Bundesministerin oder der Bundesminister für Landwirtschaft, Regionen und Tourismus im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung und der Bundesministerin oder dem Bundesminister für Finanzen;
+- 4. hinsichtlich § 6 Abs. 5, § 8a, § 8b Abs. 2 und 3, § 15 und § 31c Abs. 4 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Landwirtschaft, Regionen und Tourismus;
+- 5. hinsichtlich § 6 Abs. 4 die Bundesregierung;
+- 6. hinsichtlich § 31a und § 31c Abs. 5, 8 und 11 die gemäß § 32 jeweils sachlich zuständige Bundesministerin oder der jeweils sachlich zuständige Bundesminister;
+- 7. hinsichtlich der übrigen Bestimmungen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40136168","since":"2013-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
@@ -414,10 +416,10 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 § 40. Schulversuche auf der Grundlage des § 6 in der Fassung vor dem Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, enden zu dem in der Bewilligung des Schulversuches vorgesehenen Zeitpunkt, spätestens jedoch mit Ablauf des 31. August 2025. § 6 Abs. 4 ist anzuwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40212013","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 41","id":"NOR40225199","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **Übergangsbestimmung betreffend die Einführung der Mittelschule**
-§ 41. Für Aufnahmsbewerberinnen und Aufnahmsbewerber an land- und forstwirtschaftlichen Lehranstalten, die die Hauptschule bis Ablauf des Schuljahres 2018/19 oder die Neue Mittelschule bis Ablauf des Schuljahres 2020/21 oder die Pflichtschulabschluss-Prüfung nach dem Pflichtschulabschluss-Prüfungs-Gesetz, BGBl. I Nr. 72/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 oder einer früheren Fassung, bis Ablauf des Schuljahres 2022/23 abgeschlossen haben, gilt der § 12 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018.
+§ 41. Für Aufnahmsbewerberinnen und Aufnahmsbewerber an land- und forstwirtschaftlichen Lehranstalten, die die Hauptschule bis Ablauf des Schuljahres 2018/19 oder die Neue Mittelschule bis Ablauf des Schuljahres 2019/20 oder die Pflichtschulabschluss-Prüfung nach dem Pflichtschulabschluss-Prüfungs-Gesetz, BGBl. I Nr. 72/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 oder einer früheren Fassung, bis Ablauf des Schuljahres 2022/23 abgeschlossen haben, gilt der § 12 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40222301","since":"2020-03-01","amended_by":"BGBl. I Nr. 23/2020"} -->
