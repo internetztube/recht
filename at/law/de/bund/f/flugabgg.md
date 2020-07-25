@@ -208,7 +208,7 @@ mit Verordnung festzulegen. In der Verordnung kann vorgesehen werden, dass sich 
 § 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut. Der Bundesminister für Finanzen hat gemeinsam mit dem Bundesminister für Verkehr, Innovation und Technologie die Auswirkungen der Einführung des Flugabgabegesetzes auf den Luftverkehrssektor und die Entwicklung der Einnahmen aus der Flugabgabe bis 30. September 2012 zu evaluieren. Eine weitere Evaluierung hat bis 30. September 2014 zu erfolgen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40217608","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 16","id":"NOR40225648","since":"2020-07-25","amended_by":"BGBl. I Nr. 96/2020"} -->
 
 **Inkrafttreten**
 § 16. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
@@ -217,14 +217,15 @@ mit Verordnung festzulegen. In der Verordnung kann vorgesehen werden, dass sich 
 (4) § 5 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012 tritt mit 1. Jänner 2013 in Kraft.
 (5) § 5 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2017 tritt mit 1. Jänner 2018 in Kraft.
 (6) § 7 Abs. 2 und Abs. 4, § 8 Abs. 4, § 9 Abs. 1, Abs. 3, Abs. 4 und Abs. 5, § 10 Abs. 3, § 11 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
+(7) § 5 Abs. 1 und 2 und § 10 Abs. 3 Z 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2020, treten mit 1. September 2020 in Kraft. Sie sind auf Abflüge von Passagieren von einem inländischen Flughafen nach dem 31. August 2020 anzuwenden. Auf Abflüge bis zu diesem Zeitpunkt sind § 5 und § 10 Abs. 3 Z 5 Flugabgabegesetz, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, weiter anzuwenden. Letzteres gilt zudem in Fällen, in denen einem Abflug nach dem 31. August 2020 ein Rechtsgeschäft zu Grunde liegt, das vor dem 1. September 2020 abgeschlossen worden ist.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40143664","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40225649","since":"2020-07-25","amended_by":"BGBl. I Nr. 96/2020"} -->
 
 **Anlage 1**
 **Zielflugplätze innerhalb der Kurzstrecke**
 Zielflugplätze innerhalb der Kurzstrecke sind Flugplätze in folgenden Staaten und Gebieten:
-| Arabische Republik Ägypten | Republik Mazedonien |
+| Arabische Republik Ägypten | Republik Nordmazedonien |
 | Republik Armenien | Republik Moldau |
 | Republik Albanien | Montenegro |
 | Demokratische Volksrepublik Algerien | Fürstentum Monaco |
@@ -235,7 +236,7 @@ Zielflugplätze innerhalb der Kurzstrecke sind Flugplätze in folgenden Staaten 
 | Königreich Dänemark | Republik Polen |
 | Bundesrepublik Deutschland | Portugiesische Republik |
 | Republik Estland | Rumänien |
-| Republik Finnland | Russische Förderation |
+| Republik Finnland | Russische Föderation |
 | Französische Republik | Republik San Marino |
 | Georgien | Königreich Schweden |
 | Hellenische Republik (Griechenland) | Schweizerische Eidgenossenschaft (Schweiz) |
