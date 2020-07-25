@@ -141,10 +141,11 @@ nicht oder nicht in voller Höhe benötigt, ist der verbleibende Rest ebenfalls 
 - 3. die zur Durchführung der Aufgaben des Fonds erforderlichen Rechtsgeschäfte von den Rechtsgebühren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40197858","since":"2017-10-19","amended_by":"BGBl. I Nr. 143/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40224663","since":"2020-07-25","amended_by":"BGBl. I Nr. 94/2020"} -->
 
 § 8. (1) Dieses Bundesgesetz tritt am 27. April 1995 in Kraft.
 (2) (Verfassungsbestimmung) § 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2001 tritt in Kraft, sobald die Regierung der Vereinigten Staaten von Amerika und die Österreichische Bundesregierung vereinbart haben, dass die in § 2b dieses Bundesgesetzes geregelten finanziellen Leistungen als „entsprechende rechtliche Möglichkeit“ im Sinne des Abkommens zwischen der Österreichischen Bundesregierung und der Regierung der Vereinigten Staaten von Amerika über den Österreichischen Fonds „Versöhnung, Frieden und Zusammenarbeit (Versöhnungsfonds)“ für auf Grund von oder im Zusammenhang mit Vorgängen zwischen dem 13. März 1938 und dem 9. Mai 1945 im Gebiet der heutigen Republik Österreich erlittene Vermögensverluste der Leistungsberechtigten in den in Abs. 2 genannten Kategorien anzusehen sind. Die Bundesregierung gibt den Tag des Inkrafttretens dieses Bundesgesetzes im Bundesgesetzblatt I bekannt.
 (3) § 2a Abs. 1 Z 5, § 2c und § 2d, in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2011, treten am 1.1.2012 in Kraft.
 (4) § 2b Abs. 6 und § 2b Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2013 treten am 1. Jänner 2013 in Kraft.
 (5) § 2a Abs. 1 Z 5, § 2a Abs. 1 Z 6 und 7 und § 2c in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2017 treten am 15. Oktober 2017 in Kraft.
+(6) § 2a Abs. 1, § 2e, § 2f und § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2020 treten am 1. September 2020 in Kraft.
