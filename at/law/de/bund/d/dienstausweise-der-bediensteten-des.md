@@ -19,52 +19,70 @@ language_status: "official"
 § 1. Diese Verordnung enthält nähere Bestimmungen über die Dienstausweise der Bediensteten (Mitglieder und sonstige Bedienstete) des Verwaltungsgerichtshofes.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40189161","since":"2016-12-28","amended_by":"BGBl. II Nr. 433/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40224990","since":"2020-07-25","amended_by":"BGBl. II Nr. 334/2020"} -->
 
 **Dienstausweis**
-§ 2. (1) Aktiven Bediensteten des Verwaltungsgerichtshofes ist zum Nachweis ihrer dienstlichen Verwendung nach Maßgabe der nachfolgenden Bestimmungen ein Dienstausweis (Anlage) auszustellen. Der Dienstausweis ist eine beidseitig bedruckte Kunststoffkarte, die auf der Vorderseite die Merkmale eines Dienstabzeichens enthält.
-(2) Nach Maßgabe der technischen und organisatorischen Vorkehrungen ist der Dienstausweis auch zur Identifikation bei der Anmeldung in Verfahren der elektronischen Datenverarbeitung zu verwenden.
-(3) Der Dienstausweis ist mit einem qualifizierten Zertifikat für elektronische Signaturen gemäß Art. 3 Z 15 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.08.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 155 vom 14.06.2016 S. 44, und mit einem vom qualifizierten Zertifikat für elektronische Signaturen unabhängigen einfachen Zertifikat mit Geheimhaltungsschlüsselpaar zu versehen. Bei der Ausgabe ist auf dem Dienstausweis die Personenbindung gemäß § 4 EGovernment-Gesetz, BGBl. I Nr. 10/2004 in der Fassung BGBl. I Nr. 50/2016, einzutragen.
-(4) Nach Maßgabe der technischen und organisatorischen Voraussetzungen kann auf dem Dienstausweis die Funktion als Bürgerkarte aktiviert werden.
+§ 2. (1) Aktiven Bediensteten des Verwaltungsgerichtshofes ist zum Nachweis ihrer dienstlichen Verwendung im Bereich der Hoheitsverwaltung oder der Privatwirtschaftsverwaltung des Verwaltungsgerichtshofes, insbesondere bei der Ausfolgung oder Entgegennahme von Schriftstücken, bei der Durchführung von sitzungspolizeilichen Maßnahmen oder im Rahmen des Parteienverkehrs, nach Maßgabe der nachfolgenden Bestimmungen ein Dienstausweis (Anlage 2) auszustellen.
+(2) Der Dienstausweis ist auch zur Identifikation der/des Bediensteten des Verwaltungsgerichtshofes im Bereich des Verwaltungsgerichtshofes zu verwenden.
+(3) Nach Maßgabe der technischen und organisatorischen Vorkehrungen ist der Dienstausweis auch zur Identifikation bei der Anmeldung in Verfahren der elektronischen Datenverarbeitung zu verwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40102170","since":"2008-11-01"} -->
+<!-- {"label":"§ 3","id":"NOR40224991","since":"2020-07-25","amended_by":"BGBl. II Nr. 334/2020"} -->
 
-**Inhalt**
-§ 3. Der Dienstausweis hat folgende Daten zu enthalten:
+§ 3. (1) Der Dienstausweis ist eine beidseitig bedruckte Kunststoffkarte, die auf der Vorderseite die Merkmale eines Dienstabzeichens enthält.
+(2) Der Dienstausweis hat folgende Daten zu enthalten:
 - 1. Vorderseite (Bildseite)
-  - a) Schriftzug „Dienstausweis Republik Österreich“,
-  - b) Bundeswappen,
-  - c) Sicherheitsmerkmale,
-  - d) Lichtbild,
-  - e) Schriftzug „Verwaltungsgerichtshof“,
-  - f) Personalnummer,
+  - a) Schriftzug „Republik Österreich“ samt stilisierter rot-weiß-roter Flagge,
+  - b) Schriftzug „Dienstausweis“,
+  - c) Bundeswappen,
+  - d) Sicherheitsmerkmale,
+  - e) Lichtbild,
+  - f) Schriftzug „Verwaltungsgerichtshof“,
+  - g) Schriftzug „Personalnummer“ und die Nummer,
+  - h) Schriftzug „Ausstellungsdatum“ und das Datum,
+  - i) Schriftzug „Gültig bis“ und das Datum,
 - 2. Rückseite (Chipseite)
   - a) kontaktgebundener Chip,
-  - b) Amtstitel, Akademische Grade, Vor- und Familienname,
-  - c) Schriftzug „Geburtsdatum“ und das betreffende Datum,
-  - d) Schriftzug „Ausstellungsdatum“ und das Datum,
-  - e) Schriftzug „Dienststelle“ und der Schriftzug „Verwaltungsgerichtshof“,
+  - b) Amtstitel,
+  - c) Akademische Titel,
+  - d) Familienname und Vorname,
+  - e) Schriftzug „Geburtsdatum“ und das Datum,
   - f) aufgedruckte Unterschrift des Inhabers,
-  - g) Schriftzug „a.sign premium“ und Kartennummer des Dienstausweises,
-  - h) Schriftzug „Gebührenbefr. § 2 GebG“.
+  - g) Schriftzug „Verwaltungsgerichtshof“,
+  - h) quergestellter Schriftzug „A-Trust a.sign premium“,
+  - i) quergestellt Kartennummer des Dienstausweises,
+  - j) Schriftzug „CE“,
+  - k) Abbildung einer durchgestrichenen Mülltonne,
+  - l) Schriftzug „Gebührenbefr. § 2 GebG“,
+  - m) Schriftzug „AUSTRIACARD“.
+(3) Der Dienstausweis ist mit einem qualifizierten Zertifikat für elektronische Signaturen gemäß Art. 3 Z 15 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.08.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 155 vom 14.06.2016 S. 44, und mit einem vom qualifizierten Zertifikat für elektronische Signaturen unabhängigen einfachen Zertifikat mit Geheimhaltungsschlüsselpaar zu versehen. Bei der Ausgabe ist auf dem Dienstausweis die Personenbindung gemäß § 4 EGovernment-Gesetz, BGBl. I Nr. 10/2004 in der Fassung BGBl. I Nr. 104/2018, einzutragen.
+(4) Nach Maßgabe der technischen und organisatorischen Voraussetzungen kann auf dem Dienstausweis die Funktion als Bürgerkarte aktiviert werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40189162","since":"2016-12-28","amended_by":"BGBl. II Nr. 433/2016"} -->
+<!-- {"label":"§ 4","id":"NOR40224992","since":"2020-07-25","amended_by":"BGBl. II Nr. 334/2020"} -->
 
 § 4. (1) Treten Umstände ein, die eine Änderung der auf dem Dienstausweis aufgedruckten Daten erforderlich machen, sowie nach Ablauf der Gültigkeit des/der Signaturzertifikate/s ist der Dienstausweis durch das Präsidium des Verwaltungsgerichtshofes einzuziehen und nach Maßgabe der §§ 2 und 3 ein neuer Dienstausweis auszustellen.
 (2) Im Falle des Abhandenkommens des Dienstausweises hat die/der Bedienstete umgehend die Sperre des Dienstausweises zu veranlassen und bei einer Sicherheitsdienststelle (Verlust)Anzeige zu erstatten. Eine Bestätigung der Anzeige ist dem Präsidium des Verwaltungsgerichtshofes unverzüglich vorzulegen.
-(4) Scheidet eine öffentlich-rechtlich Bedienstete/ein öffentlich-rechtlich Bediensteter aus dem Dienststand oder eine Bedienstete/ein Bediensteter aus dem privatrechtlichen Dienstverhältnis aus, ist der Dienstausweis vom Präsidium des Verwaltungsgerichtshofes einzuziehen.
+(3) Scheidet eine öffentlich-rechtlich Bedienstete/ein öffentlich-rechtlich Bediensteter aus dem Dienststand oder eine Bedienstete/ein Bediensteter aus dem privatrechtlichen Dienstverhältnis aus, ist der Dienstausweis vom Präsidium des Verwaltungsgerichtshofes einzuziehen.
 
-## § 8
-<!-- {"label":"§ 8","id":"NOR40102172","since":"2008-11-01"} -->
+## § 5
+<!-- {"label":"§ 5","id":"NOR40224993","since":"2020-07-25","amended_by":"BGBl. II Nr. 334/2020"} -->
 
 **Inkrafttreten und Übergangsbestimmung**
-§ 8. (1) Diese Verordnung tritt am 1. November 2008 in Kraft.
-(2) Die nicht den Bestimmungen dieser Verordnung entsprechenden Dienstausweise (graues Formular) verlieren mit Ablauf des 31. Dezember 2008 ihre Gültigkeit. Bei Ausgabe eines Dienstausweises nach Maßgabe dieser Verordnung sind früher für die/den betreffende/n Bedienstete/n ausgestellte Dienstausweise einzuziehen.
+§ 5. (1) Diese Verordnung tritt am 1. November 2008 in Kraft.
+(2) Dienstausweise, die aufgrund der Rechtslage vor der Novelle BGBl. II Nr. 334/2020 ausgestellt wurden (Anlage 1), behalten längstens bis 31. Dezember 2025 ihre Gültigkeit.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40102173","since":"2008-11-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40224994","since":"2020-07-25","amended_by":"BGBl. II Nr. 334/2020"} -->
 
-**Anlage**
-(Anm.: Anlage ist als PDF dokumentiert.)
+**Anlage 1**
+(Anm.: Anlage 1 als PDF dokumentiert)
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40224995","since":"2020-07-25","amended_by":"BGBl. II Nr. 334/2020"} -->
+
+**Anlage 2**
+Vorderseite (Bildseite):
+/Dokumente/Bundesnormen/NOR40224995/image001.jpg
+Rückseite (Chipseite):
+/Dokumente/Bundesnormen/NOR40224995/image002.jpg
