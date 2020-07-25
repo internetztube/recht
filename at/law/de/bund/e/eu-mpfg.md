@@ -112,7 +112,7 @@ Für Zwecke dieser Ziffer wird eine Person, die in Bezug auf die Stimmrechte ode
 - 9. Verrechnungspreisgestaltungen, bei denen eine konzerninterne grenzüberschreitende Übertragung von Funktionen, Risiken oder Vermögenswerten stattfindet, wenn der erwartete jährliche Gewinn vor Zinsen und Steuern (EBIT) des bzw. der Übertragenden über einen Zeitraum von drei Jahren nach der Übertragung weniger als 50 % des jährlichen EBIT des bzw. der Übertragenden beträgt, der erwartet worden wäre, wenn die Übertragung nicht stattgefunden hätte.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40218654","since":"2020-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40225609","since":"2020-07-25","amended_by":"BGBl. I Nr. 96/2020"} -->
 
 **Bedingt meldepflichtige Gestaltungen**
 § 6. Sofern der Hauptvorteil oder einer der Hauptvorteile, den eine Person unter Berücksichtigung aller relevanten Fakten und Umstände vernünftigerweise von der Gestaltung erwarten kann, die Erlangung eines Steuervorteils ist (Bedingung), sind nach Maßgabe des § 4 folgende Gestaltungen meldepflichtig:
@@ -121,7 +121,7 @@ Für Zwecke dieser Ziffer wird eine Person, die in Bezug auf die Stimmrechte ode
   - a) Der Betrag des aufgrund der Gestaltung erlangten Steuervorteils oder
   - b) ob durch die Gestaltung tatsächlich ein Steuervorteil erlangt wird; dies wäre mit der Verpflichtung des Intermediärs verbunden, die Vergütung ganz oder teilweise zurückzuerstatten, falls der mit der Gestaltung beabsichtigte Steuervorteil nicht oder nur teilweise erzielt wird;
 - 3. Gestaltungen, deren Dokumentation oder Struktur im Wesentlichen standardisiert und für mehr als einen relevanten Steuerpflichtigen verfügbar ist, ohne dass sie für die Umsetzung wesentlich individuell angepasst werden muss;
-- 4. Gestaltungen, bei denen eine an der Gestaltung beteiligte Person Schritte unternimmt, um ein verlustbringendes Unternehmen zu erwerben, die Haupttätigkeit dieses Unternehmens zu beenden und dessen Verluste dafür zu nutzen, seine Steuerbelastung zu verringern, wobei dies auch die Übertragung dieser Verluste in ein anderes Hoheitsgebiet oder die raschere Nutzung dieser Verluste beinhalten kann;
+- 4. Gestaltungen, bei denen eine an der Gestaltung beteiligte Person Schritte unternimmt, um ein verlustbringendes Unternehmen zu erwerben, die Haupttätigkeit dieses Unternehmens zu beenden und dessen Verluste dafür zu nutzen, ihre Steuerbelastung zu verringern, wobei dies auch die Übertragung dieser Verluste in ein anderes Hoheitsgebiet oder die raschere Nutzung dieser Verluste beinhalten kann;
 - 5. Gestaltungen, bei denen Einkünfte in Vermögen, Schenkungen oder andere niedriger besteuerte oder steuerbefreite Arten von Einnahmen umgewandelt werden;
 - 6. Gestaltungen, bei denen mithilfe von zwischengeschalteten Unternehmen ohne primäre wirtschaftliche Funktion oder von Transaktionen, die sich gegenseitig aufheben oder ausgleichen oder die ähnliche Merkmale aufweisen, zirkuläre Vermögensverschiebungen vorgenommen werden;
 - 7. Gestaltungen, die abzugsfähige grenzüberschreitende Zahlungen zwischen zwei oder mehreren verbundenen Unternehmen umfassen und mindestens eine der folgenden Voraussetzungen in lit. a bis c erfüllen, wobei aus der bloßen Tatsache, dass eine der nachfolgenden Gestaltungen gewählt worden ist, nicht auf die Erfüllung der Bedingung geschlossen werden kann:
@@ -251,11 +251,11 @@ zu melden, wobei der frühest mögliche Zeitpunkt maßgebend ist.
 (2) Die gemäß § 7 Abs. 2 zu übermittelnde Folgemeldung hat eine periodische Aktualisierung der Informationen gemäß § 16 Abs. 1 Z 1 bis 2, Z 7 und Z 10 bis 12 und die Angabe einer bei der Erstmeldung (Abs. 1) von der zuständigen Behörde vergebenen Referenznummer zu enthalten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40218666","since":"2020-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40225610","since":"2020-07-25","amended_by":"BGBl. I Nr. 96/2020"} -->
 
 **Form der Meldung**
 § 18. (1) Die Übermittlung der Meldung einer meldepflichtigen Gestaltung hat elektronisch über FinanzOnline zu erfolgen. Ist die elektronische Übermittlung über FinanzOnline mangels technischer Voraussetzungen oder mangels Teilnahmeberechtigung unzumutbar, hat die Übermittlung unter Verwendung des amtlichen Formulars zu erfolgen.
-(2) Die Übermittlung des Nachweises über eine bereits erfolgte Meldung im Sinne des § 9 Abs. 2, § 10 Abs. 2, § 14 Abs. 2 oder § 15 Abs. 4 hat elektronisch über FinanzOnline zu erfolgen. Ist die elektronische Übermittlung über FinanzOnline mangels technischer Voraussetzungen oder mangels Teilnahmeberechtigung unzumutbar, hat die Übermittlung gemäß §§ 85 ff BAO zu erfolgen.
+(2) Die Übermittlung des Nachweises über eine bereits erfolgte Meldung im Sinne des § 9 Abs. 2, § 10 Abs. 2, § 14 Abs. 2 oder § 15 Abs. 3 hat elektronisch über FinanzOnline zu erfolgen. Ist die elektronische Übermittlung über FinanzOnline mangels technischer Voraussetzungen oder mangels Teilnahmeberechtigung unzumutbar, hat die Übermittlung gemäß §§ 85 ff BAO zu erfolgen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40218667","since":"2020-07-01"} -->
