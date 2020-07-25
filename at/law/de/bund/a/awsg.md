@@ -37,7 +37,7 @@ anzuwenden.
 (11) Die Gesellschaft hat zum Zwecke der Durchführung der Aufgaben gemäß § 2 Abs. 2 lit. h Rücklagen zu bilden. Diese sind getrennt von den Rücklagen nach Abs. 9 zu führen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40201596","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40225053","since":"2020-07-25","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Aufgaben der Gesellschaft**
 § 2. (1) Aufgabe der Gesellschaft ist die Vergabe und die Abwicklung von unternehmensbezogenen Wirtschaftsförderungen des Bundes sowie die Erbringung sonstiger, im öffentlichen Interesse liegender Finanzierungs- und Beratungsleistungen zur Unterstützung der Wirtschaft. Die Gesellschaft übt ihre Tätigkeit unter Beachtung der Vorschriften des europäischen Beihilfenkontrollrechtes mit dem Ziel der Stärkung der Wettbewerbsfähigkeit von Unternehmen mit Sitz oder Betriebsstätte in Österreich unter Berücksichtigung der besonderen Bedeutung der Technologie- und Innovationsförderung für die Wirtschaftsentwicklung und Wertschöpfung sowie der Standortsicherung und der Sicherung und Schaffung von Arbeitsplätzen aus. Die Gesellschaft hat das unternehmensbezogene Förderungswesen des Bundes effizient und serviceorientiert zu gestalten.
@@ -46,7 +46,7 @@ anzuwenden.
 - 2. die Innovationsvermittlung und die Innovationsberatung zum Nutzen der österreichischen Wirtschaft, die Förderung von und Mitwirkung an der Erlangung, Verwertung und Durchsetzung geistiger Schutzrechte sowie die Fortführung sonstiger Aufgaben der Innovationsagentur;
 - 3. die Abwicklung von Beihilfen im Sinne der §§ 27 Abs. 1 lit. a, 35 Abs. 1 lit. a und 51a Abs. 3 des Arbeitsmarktförderungsgesetzes (AMFG), BGBl. Nr. 31/1969;
 - 4. die Besorgung der Aufgaben und Geschäfte des ERP-Fonds nach dem ERP-Fonds-Gesetz, BGBl. Nr. 207/1962;
-- 5. die Vergabe und Abwicklung von Förderungen und sonstigen Finanzierungen sowie die Übernahme von Geschäftsbesorgungen, die der Gesellschaft durch Gesetz oder Abwicklungsvertrag übertragen werden; der Abschluss von Abwicklungsverträgen mit Dritten oder mit dem Bund, sofern dieser dabei nicht durch einen der Eigentümervertreter gemäß § 1 Abs. 8 selbst vertreten wird, bedürfen der einvernehmlichen Zustimmung der Bundesministerin oder des Bundesministers für Digitalisierung und Wirtschaftsstandort sowie der Bundesministerin oder des Bundesministers für Verkehr, Innovation und Technologie;
+- 5. die Durchführung und Abwicklung von Förderungen und sonstigen Finanzierungen sowie die Übernahme von Geschäftsbesorgungen, die der Gesellschaft durch Gesetz oder Vertrag, insbesondere Abwicklungsvertrag oder Finanzierungsvereinbarung gemäß des §§ 5 ff Forschungsfinanzierungsgesetzes (FoFinaG), BGBl. I Nr. 75/2020, übertragen werden; der Abschluss von Abwicklungsverträgen mit Dritten oder mit dem Bund, sofern dieser dabei nicht durch einen der Eigentümervertreter gemäß § 1 Abs. 8 selbst vertreten wird, bedürfen der einvernehmlichen Zustimmung der Bundesministerin oder des Bundesministers für Digitalisierung und Wirtschaftsstandort sowie der Bundesministerin oder des Bundesministers für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie;
 - 6. die Erbringung von Beratungsleistungen, insbesondere gegenüber dem Bund;
 - 7. die Erstellung von Vorschlägen für die Mehrjahresprogramme und die Umsetzung der gemäß § 5 genehmigten Mehrjahresprogramme;
 - 8. die direkte Beteiligung vornehmlich an kleinen und mittleren Unternehmen;
@@ -232,16 +232,6 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 § 12. (1) (zu § 3) Die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort hat bis spätestens zwei Wochen nach der Kundmachung dieses Bundesgesetzes vier Mitglieder des ersten Aufsichtsrates zu entsenden.
 (2) (zu § 4) Die Bundesministerin oder der Bundesminister für Finanzen sowie die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort haben gemeinsam ehestmöglich die für die Bestellung der ersten Geschäftsführung der Gesellschaft erforderlichen Veranlassungen zu treffen, insbesondere die Stellenausschreibung gemeinsam vorzunehmen und die Bestellungs- und Entsendungsakte zu setzen.
 (3) Mit dem In-Kraft-Treten dieses Bundesgesetzes BGBl. I Nr. 36/2007 ist unverzüglich eine Neubestellung des Aufsichtsrates gem. § 3 Abs. 1 Austria Wirtschaftsservice-Gesetz vorzunehmen, wobei die Mitglieder des bestehenden Aufsichtsrates gleichzeitig aus ihrem Amt scheiden.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR40201603","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
-
-**Inkrafttreten**
-§ 13. (1) Dieses Bundesgesetz tritt mit dem Tag nach seiner Kundmachung in Kraft.
-(2) § 1 Abs. 11, § 2 Abs. 2 lit. g bis j und § 9 Abs. 2 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2008 treten mit 31. Oktober 2008 in Kraft.
-(3) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
-(4) Die §§ 10b bis 10g in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2017 treten mit 1. Juli 2017 in Kraft und mit 31. Dezember 2023 außer Kraft.
-(5) § 1 Abs. 7 und § 8a samt Überschrift in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40201604","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
