@@ -48,8 +48,9 @@ Die Österreichische Akademie der Wissenschaften übt ihre Tätigkeit auf Grund 
 § 5. Mit dem Vollzug dieses Gesetzes ist die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung betraut.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40201618","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40225169","since":"2020-07-25","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 6. (1) Die §§ 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten mit 1. Jänner 2004 in Kraft.
 (2) § 1 und § 4 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
+(3) Die §§ 2a und 2b in der Fassung der Forschungsfinanzierungsnovelle 2020, BGBl. I Nr. 75/2020, treten mit 1. Jänner 2021 in Kraft.
