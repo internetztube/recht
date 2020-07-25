@@ -155,10 +155,11 @@ Die konkreten Beiträge von Bund und Land Niederösterreich sind in der Art. 15a
 § 13. Das Institute of Science and Technology Austria unterliegt der Aufsicht des Bundes. Diese umfasst die Einhaltung der Gesetze und Verordnungen (Rechtsaufsicht).
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40201611","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 13a","id":"NOR40225129","since":"2020-07-25","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **Inkraft- und Außerkrafttreten**
-§ 13a. § 1 Abs. 3 und § 10 Abs. 3 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
+§ 13a. (1) § 1 Abs. 3 und § 10 Abs. 3 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
+(2) Das Inhaltsverzeichnis, § 3 Abs. 2 Z 1 und Abs. 2a, § 3a samt Überschrift, § 5 Abs. 2, § 6 Abs. 1 Z 8, § 9 Abs. 2, sowie § 11 in der Fassung der Forschungsfinanzierungsnovelle 2020, BGBl. I Nr. 75/2020, treten mit 1. Jänner 2021 in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40201610","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
