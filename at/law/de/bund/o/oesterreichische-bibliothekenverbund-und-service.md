@@ -134,9 +134,10 @@ Die Anlage hat darüber hinaus alle nicht aus der Bilanz ersichtlichen Vermögen
 § 13. Für die Gesellschaft gelten die bundesgesetzlich vorgeschriebenen Befähigungen, Berechtigungen und Nachweise des Bundes als die der Gesellschaft ab dem Zeitpunkt des In-Kraft-Tretens dieses Gesetzes weiter. Soweit jedoch derartige Befähigungen, Berechtigungen und Nachweise der Gesellschaft zur Durchführung der Aufgaben fehlen und nach den anderen bundesgesetzlichen Vorschriften erforderlich sind, sind diese von der Gesellschaft erst nach Ablauf von drei Jahren ab dem Zeitpunkt des In-Kraft-Tretens dieses Gesetzes zu erbringen. Dies gilt insbesondere für fehlende Gewerbeberechtigungen und Genehmigungen von Betriebsanlagen nach der Gewerbeordnung 1994, BGBl. Nr. 194/1994, und für die Berechtigung zur Ausbildung von Lehrlingen nach dem Berufsausbildungsgesetz, BGBl. Nr. 142/1969.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40027286","since":"2002-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40225219","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
 
-§ 14. Dieses Bundesgesetz tritt mit 1. Jänner 2002 in Kraft.
+§ 14. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2002 in Kraft.
+(2) § 1 Abs. 3, § 2 Abs. 3 und 4, § 2a, § 3 Abs. 1, Abs. 2 lit. h bis l und Abs. 3, § 4, § 5 Abs. 1 bis 4 und 6, § 5a samt Überschrift, § 6, § 7, § 8 Abs. 1 Z 1 bis 4, Abs. 2, Abs. 2 Z 3 und 4, Abs. 3 und Abs. 4, §8a, § 9 und § 12 sowie Anlage A in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2020 treten mit 1. Jänner 2021 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40027287","since":"2002-01-01"} -->
