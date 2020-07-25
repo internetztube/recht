@@ -33,11 +33,12 @@ language_status: "official"
 § 1a. Gegenstand einer Plausibilisierung nach diesem Bundesgesetz sind in strukturierter Form im Wege von FinanzOnline übermittelte Anträge auf einen Zuschuss gemäß § 1 Z 1 lit. a.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40223302","since":"2020-05-15"} -->
+<!-- {"label":"§ 2","id":"NOR40225650","since":"2020-07-25","amended_by":"BGBl. I Nr. 96/2020"} -->
 
 **Rechtsrahmen der Prüfung**
 § 2. (1) Bei der Erfüllung der Aufgaben, die durch dieses Bundesgesetz übertragen werden, handeln die Finanzämter als Gutachter und nicht in ihrer Funktion als Abgabenbehörde des Bundes.
 (2) Auf die Prüfung von Förderungen gemäß § 1 sind § 143, § 144, § 146, § 146a, § 148 Abs. 1, 2, 4 und 5, § 149, § 150 sowie § 153f Abs. 1 und 3 der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, sinngemäß anzuwenden.
+(3) Soweit durch einen Bediensteten der Republik Österreich im Rahmen der in diesem Gesetz geregelten Tätigkeit ein Schaden verursacht wird, haftet dieser einem Dritten nicht unmittelbar. Der Bund kann den Bediensteten nach den Bestimmungen des Dienstnehmerhaftpflichtgesetzes (DHG), BGBl. Nr. 80/1965, wie ein Versicherer in Anspruch nehmen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40223303","since":"2020-05-15"} -->
