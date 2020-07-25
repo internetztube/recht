@@ -313,7 +313,7 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 § 29. Innerhalb von sechs Monaten nach der Eröffnung des umgestellten Grundbuchs sind unbeglaubigte Grundbuchsabschriften von den Gerichtsgebühren befreit.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40202965","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 30","id":"NOR40225242","since":"2020-07-25","amended_by":"BGBl. I Nr. 81/2020"} -->
 
 **Inkrafttreten**
 § 30. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1981 in Kraft.
@@ -326,6 +326,7 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (8) § 8a, § 18c und § 24c Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2012 sind nur anzuwenden, soweit das Grundbuch nach § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 elektronisch umgeschrieben ist.
 (9) Entspricht die zum Zeitpunkt der elektronischen Umschreibung nach § 2a im Grundbuch eingetragene Schreibweise des Namens oder der Firma einer natürlichen oder juristischen Person mangels Verwendung diakritischer Zeichen nicht der tatsächlichen Schreibweise dieses Namens oder dieser Firma, so ist die Schreibweise auf Antrag zu berichtigen. Eine solche Eingabe ist von Gerichtsgebühren befreit, wenn sie keine anderen Anträge enthält und auf die Inanspruchnahme der Gebührenbefreiung nach dieser Bestimmung hingewiesen wird.
 (10) § 6a samt Überschrift in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft und ist auf Abfragen anzuwenden, die nach dem 24. Mai 2018 durchgeführt wurden.
+(11) § 10 Abs. 2 und 3 in der Fassung der Grundbuchs-Novelle 2020, BGBl. I Nr. 81/2020, tritt mit 1. Oktober 2020 in Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40099954","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
