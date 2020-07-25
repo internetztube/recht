@@ -73,7 +73,7 @@ language_status: "official"
 (4) Die Mitglieder des Kuratoriums üben ihr Amt ehrenamtlich aus. Zur Ausübung ihrer Funktion erforderliche Auslagen, wie etwa Reisekosten, werden ihnen aus Fondsmitteln unter sinngemäßer Anwendung der Reisegebührenvorschrift des Bundes ersetzt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40077608","since":"2007-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40224707","since":"2020-07-25","amended_by":"BGBl. I Nr. 83/2020"} -->
 
 **Aufgaben des Kuratoriums**
 § 8. (1) Dem Kuratorium obliegen folgende Aufgaben:
@@ -86,7 +86,7 @@ language_status: "official"
 - 7. Erstellung eines Geschäftsberichts gemäß Abs. 6.
 (2) Die Richtlinien gemäß Abs. 1 Z 4 für die Zuwendungen haben auf die Bedürftigkeit von die Unterstützung aus dem AÖF begehrenden Staatsbürger und deren im selben Haushalt lebenden Familienmitgliedern Bedacht zu nehmen. Die Richtlinien sind in geeigneter Weise zu veröffentlichen.
 (3) Bei Genehmigung von Zuwendungen hat der AÖF die Bedürftigkeit des Einreichers unter Berücksichtigung aller diesem zur Verfügung stehenden Vermögenschaften und Einkunftsquellen zu überprüfen.
-(4) Das Kuratorium kann die Genehmigung von Zuwendungen gemäß Abs. 1 Z 5, die den Betrag von jährlich 1.000,- € insgesamt pro Begünstigten nicht übersteigen, je zwei Kuratoriumsmitgliedern gemeinsam über Vorschlag des Geschäftsführers im betreffenden Zuwendungsfall übertragen. Kommt kein einstimmiger Beschluss der beiden Kuratoriumsmitglieder zustande, so hat das Kuratorium über das betreffende Ersuchen zu entscheiden.
+(4) Das Kuratorium kann die Genehmigung von Zuwendungen gemäß Abs. 1 Z 5, die den Betrag von jährlich 1 500 € insgesamt pro Begünstigten nicht übersteigen, je zwei Kuratoriumsmitgliedern gemeinsam - über Vorschlag des Geschäftsführers im betreffenden Zuwendungsfall - übertragen. Kommt kein einstimmiger Beschluss der beiden Kuratoriumsmitglieder zustande, so hat das Kuratorium über das betreffende Ersuchen zu entscheiden.
 (5) Das Kuratorium hat jährlich einen Finanzplan zu erstellen, der sich an den voraussichtlich zur Verfügung stehenden Mitteln zu orientieren hat und dem Bundesminister für auswärtige Angelegenheiten bis zum 15. Dezember des vorangehenden Jahres zur Genehmigung vorzulegen ist.
 (6) Das Kuratorium hat für jedes abgelaufene Kalenderjahr einen Geschäftsbericht samt Rechnungsabschluss zu erstellen und dem Bundesminister für auswärtige Angelegenheiten bis zum 31. März des Folgejahres vorzulegen. Dieser hat eine Information über die Finanzgebarung (Reinvermögen, Bestands- und Erfolgsrechnung) zu enthalten.
 
@@ -133,13 +133,14 @@ language_status: "official"
 § 13. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sich diese auf Frauen und Männer in gleicher Weise.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40203308","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 14","id":"NOR40224708","since":"2020-07-25","amended_by":"BGBl. I Nr. 83/2020"} -->
 
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2007 in Kraft.
 (2) Zugleich tritt das Bundesgesetz vom 16. November 1967, mit dem ein Fonds zur Unterstützung österreichischer Staatsbürger im Ausland errichtet wird, BGBl. Nr. 381/1967 in der Fassung des Bundesgesetzes BGBl. Nr. 294/1981, außer Kraft.
 (3) Der AÖF im Sinne dieses Bundesgesetzes ist der mit § 1 Abs. 1 des Bundesgesetzes BGBl. Nr. 381/1967 errichtete Fonds.
 (4) Die von der Bundesregierung vor In-Kraft-Treten dieses Gesetzes bestellten Mitglieder und Ersatzmitglieder des Kuratoriums üben ihre Funktion bis zu deren vorgesehenem Ende aus.
 (5) § 5 Abs. 4 sowie die Überschrift zu § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 treten mit 25. Mai 2018 in Kraft.
+(6) § 8 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40077615","since":"2007-01-01"} -->
