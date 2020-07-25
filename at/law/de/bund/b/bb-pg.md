@@ -313,7 +313,7 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (3) Wird ein Kind nachgeboren, so ist der Übergangsbeitrag auf den gebührenden Witwenversorgungsbezug, ansonsten auf die gebührende Abfertigung anzurechnen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40205762","since":"2016-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40224605","since":"2020-07-25","amended_by":"BGBl. I Nr. 85/2020"} -->
 
 **Anspruch auf Waisenversorgungsgenuss**
 § 16. (1) Dem Kind eines verstorbenen Beamten, das das 18. Lebensjahr noch nicht vollendet hat, gebührt ein monatlicher Waisenversorgungsgenuss, wenn der Beamte am Sterbetag Anspruch auf Ruhegenuss gehabt hat oder im Fall der mit Ablauf dieses Tages erfolgten Versetzung in den Ruhestand gehabt hätte. Ein Stiefkind hat nur dann Anspruch auf Waisenversorgungsgenuss, wenn es am Sterbetag des Beamten bei der Bemessung der Kinderzulage zu berücksichtigen gewesen ist.
@@ -333,6 +333,7 @@ Eine Studienbehinderung von jeweils drei Monaten bewirkt dabei eine Verlängerun
 - 2. eine andere Person für ein solches Kind gemäß § 2 Abs. 1 lit. b
 des Familienlastenausgleichsgesetzes, BGBl. Nr. 376/1967, Anspruch auf Familienbeihilfe, so gelten die Voraussetzungen des Abs. 2 als erfüllt. Abs. 1 letzter Satz wird dadurch nicht berührt.
 (8a) Dem Kind einer verstorbenen Beamtin oder eines verstorbenen Beamten, das das 18. Lebensjahr vollendet hat, gebührt auf Antrag ein monatlicher Waisenversorgungsgenuss, wenn und solange das Kind als Teilnehmer/in des Freiwilligen Sozialjahres, des Freiwilligen Umweltschutzjahres, des Gedenkdienstes oder des Friedens- und Sozialdienstes im Ausland tätig ist, längstens bis zur Vollendung des 27. Lebensjahres.
+(8b) Abweichend von Abs. 2 gebührt der Anspruch auf Waisenversorgungsgenuss – bei Vorliegen der weiteren Voraussetzungen – rückwirkend ab dem 11. März 2020 für die Dauer der COVID19Pandemie, längstens jedoch bis zum 31. Dezember 2020, längstens bis zur Vollendung des 27. Lebensjahres und sechs Monaten. Der Nachweiszeitraum nach den Abs. 3 und 4 verlängert sich im Zusammenhang mit der COVID19Krise, unabhängig von der Dauer der Beeinträchtigung durch diese Krise, um ein Semester oder ein Ausbildungsjahr, bei einem vor Erreichen der Altersgrenze begonnenen Studium.
 (9) Dem Kind eines verstorbenen Beamten, das das 18. Lebensjahr vollendet hat, gebührt auf Antrag ein monatlicher Waisenversorgungsgenuss, wenn es seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des im Abs. 2 genannten Zeitraumes infolge Krankheit oder Behinderung erwerbsunfähig ist.
 (10) Der Anspruch auf Waisenversorgungsgenuss nach den Abs. 2 und 9 ruht, wenn das Kind
 - a) Einkünfte bezieht, die zur Bestreitung seines angemessenen Lebensunterhaltes ausreichen,
@@ -1027,7 +1028,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40220092","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 62","id":"NOR40224606","since":"2020-07-25","amended_by":"BGBl. I Nr. 85/2020"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1109,6 +1110,7 @@ der Vollpension nicht überschreiten.
 - 3. § 32 Abs. 1, 3 und 4 mit 1. Juli 2018. § 32 Abs. 4 ist auch auf vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 60/2018 bestehende Konten oder Zeichnungs- und Verfügungsberechtigungen anzuwenden.
 (37) § 2b Abs. 3 in der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (38) § 1 Abs. 5 in der Fassung der 3. Dienstrechts-Novelle 2019, BGBl. I Nr. 112/2019, tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(39) § 16 Abs. 8b in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40172018","since":"2016-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
