@@ -599,7 +599,7 @@ hat die Aufsichtsbehörde eine angemessene Nachfrist zu setzen. Verstreicht dies
 § 28. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird und nichts anderes bestimmt ist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40201706","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 29","id":"NOR40225173","since":"2020-07-25","amended_by":"BGBl. I Nr. 75/2020"} -->
 
 **In- und Außer-Kraft-Treten**
 § 29. (1) § 11 Abs. 1 lit. c letzter Halbsatz, § 17 Abs. 4 lit. b, § 25 Abs. 1 erster Satz, § 25 Abs. 4 sowie § 28 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
@@ -609,6 +609,8 @@ hat die Aufsichtsbehörde eine angemessene Nachfrist zu setzen. Verstreicht dies
 (5) Die §§ 1 bis 10, §§ 18 bis 25 sowie § 27 samt Überschrift in der Fassung des Budgetbegleitgesetzes 2009, BGBl. I Nr. 52/2009, treten mit Ablauf des 30. September 2015 außer Kraft.
 (6) Die §§ 1 bis 9c, die Überschrift des § 26, § 30 sowie § 31 in der Fassung der Wissenschaftsfonds-Novelle 2015, BGBl. I Nr. 110/2015, treten mit 1. Oktober 2015 in Kraft.
 (7) § 1, § 2d Abs. 3, § 3d Abs. 2 und § 8 Abs. 3 Z 5 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
+(8) § 3e samt Überschrift, § 5 Abs. 1 Z 2, § 5a Abs. 1 Z 4 und § 8 Abs. 3 Z 2 treten mit Ablauf des 31. Dezember 2020 außer Kraft.
+(9) Das Inhaltsverzeichnis, § 2 Abs. 1, die §§ 2a und 2b, § 2d Abs. 1 bis 3, § 3 samt Überschrift, § 5 Abs. 2, § 5a Abs. 1 Z 10, Abs. 2 Z 2 und Abs. 3, § 6, § 6a Abs. 3, § 7 Abs. 1 Z 6, 7 und 7a, § 8 Abs. 1 Z 2 und 4 bis 7 sowie Abs. 3 Z 1, § 9 Abs. 1 Z 2 und 3 lit. i bis l, § 9b Abs. 1 Z 3, § 12a samt Überschrift, § 13 Abs. 2, § 15, § 16 Abs. 4, § 17 Abs. 6, § 17a Abs. 1 bis 3, § 17c Z 5, § 17g Abs. 1 und 3, § 17h Abs. 1, die Überschrift zu § 29, § 30a samt Überschrift sowie § 31 in der Fassung der Forschungsfinanzierungsnovelle 2020, BGBl. I Nr. 75/2020, treten mit 1. Jänner 2021 in Kraft.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40173541","since":"2015-10-01","amended_by":"BGBl. I Nr. 110/2015"} -->
