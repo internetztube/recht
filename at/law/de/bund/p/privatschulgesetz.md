@@ -236,14 +236,15 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 (2) Die Aufsicht über private Schülerheime erstreckt sich auf die im § 10 Abs. 2 vorgesehenen Maßnahmen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40197042","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 23","id":"NOR40225183","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **§ 23. Behördenzuständigkeit.**
 (1) Zuständige Schulbehörde im Sinne dieses Bundesgesetzes ist, soweit Abs. 2 nicht anderes bestimmt, die örtlich zuständige Bildungsdirektion. Sachlich in Betracht kommende Oberbehörde ist der zuständige Bundesminister.
 (2) Der zuständige Bundesminister ist zuständig
 - a) für die Angelegenheiten der in private Pädagogische Hochschulen eingegliederten Praxisschulen,
 - b) für die Verleihung und den Entzug des Öffentlichkeitsrechtes,
-- c) für die Subventionierung von Privatschulen gemäß § 21 mit Ausnahme der nach Abs. 5 zu beurteilenden Zuständigkeiten für die einzelne Zuweisung von Lehrern.
+- c) für die Subventionierung von Privatschulen gemäß § 21 mit Ausnahme der nach Abs. 5 zu beurteilenden Zuständigkeiten für die einzelne Zuweisung von Lehrern,
+- d) für die Genehmigung der Errichtung, des Statutes, von Änderungen des Statutes und die Aufhebung einer Bildungsanstalt für Leistungssport oder einer Bildungsanstalt für darstellende Kunst gemäß § 128d SchOG.
 (3) Anzeigen und Ansuchen im Sinne dieses Bundesgesetzes sind, soweit nachstehend nicht anderes angeordnet wird, bei der örtlich zuständigen Bildungsdirektion einzubringen und im Falle der Zuständigkeit des Bundesministers gemäß Abs. 2 unter Anschluss einer Stellungnahme der Bildungsdirektion dem zuständigen Bundesminister vorzulegen. Ansuchen und Anträge in Angelegenheiten der in Abs. 2 lit. a genannten Schulen sind unmittelbar beim zuständigen Bundesminister einzubringen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 48/2014)
 (5) Die Zuständigkeit für die im Rahmen der gewährten Subventionen zum Personalaufwand zu erfolgende Zuweisung der einzelnen Lehrer (§ 19 Abs. 1) richtet sich nach den für die Zuweisung von Lehrern an gleichartigen öffentlichen Schulen geltenden Zuständigkeitsbestimmungen.
@@ -317,7 +318,7 @@ ist vom Fortbestand der Schule auszugehen. Für diese privaten Schulen bestehend
 - c) die §§ 187 bis 203 der Verordnung des Ministeriums für Kultus und Unterricht vom 29. September 1905, RGBl. Nr. 159 (Schul- und Unterrichtsordnung für allgemeine Volksschulen und für Bürgerschulen).
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40213820","since":"2019-04-25","amended_by":"BGBl. I Nr. 35/2019"} -->
+<!-- {"label":"§ 29","id":"NOR40225185","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **§ 29.**
 (1) Dieses Bundesgesetz tritt am 1. November 1962 in Kraft.
@@ -342,6 +343,9 @@ ist vom Fortbestand der Schule auszugehen. Für diese privaten Schulen bestehend
 - 2. § 27 Abs. 3 letzter Satz tritt mit 1. September 2020 in Kraft;
 - 3. sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 (12) § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2019 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(13) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2020 treten wie folgt in Kraft:
+- 1. § 23 Abs. 2 lit. d tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 27 Abs. 6 tritt mit 1. September 2020 in Kraft.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40204186","since":"2018-09-01","amended_by":"BGBl. I Nr. 43/2018"} -->
