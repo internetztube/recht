@@ -11677,6 +11677,13 @@ Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (5) § 735 Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2020 tritt mit 1. Juni 2020 in Kraft.
 (6) § 735 Abs. 2a in der Fassung der Z 1d in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2020 tritt mit 1. Juni 2020 in Kraft und ist auf COVID-19-Risiko-Atteste anzuwenden, die ab diesem Zeitpunkt ausgestellt werden.
 
+## § 739
+<!-- {"label":"§ 739","id":"NOR40225016","since":"2020-07-25","amended_by":"BGBl. I Nr. 73/2020"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 73/2020**
+§ 739. (1) § 292 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2020 tritt rückwirkend mit 1. Jänner 2020 in Kraft.
+(2) In Fällen, in denen durch die Absenkung des Prozentsatzes nach § 292 Abs. 8 von 13% auf 10% durch das Bundesgesetz BGBl. I Nr. 73/2020 ein Anspruch auf Ausgleichszulage entsteht, gebührt diese abweichend von § 296 Abs. 2 mit Erfüllung der Voraussetzungen, frühestens ab 1. Jänner 2020, wenn der Antrag auf Ausgleichszulage im Jahr 2020 gestellt wird.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
