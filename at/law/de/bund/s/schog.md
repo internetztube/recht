@@ -1141,6 +1141,44 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (10) Im Falle der Auflösung einer Einrichtung mit Rechtspersönlichkeit geht ihr Vermögen auf den Bund über. Der Bund hat als Träger von Privatrechten Verpflichtungen aus noch offenen Verbindlichkeiten der Einrichtung mit Rechtspersönlichkeit bis zur Höhe des übernommenen Vermögens zu erfüllen.
 (11) Die Einrichtungen mit Rechtspersönlichkeit unterliegen der Aufsicht der Schulbehörden und der Kontrolle durch den Rechnungshof.
 
+## § 128d
+<!-- {"label":"§ 128d","id":"NOR40225177","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
+
+**„Bildungsanstalt für Leistungssport“ und „Bildungsanstalt für darstellende Kunst“**
+§ 128d. (1) Eine Schule gemäß § 3 Abs. 4 Z 6 und 7 kann ganz oder teilweise als Bildungsanstalt für Leistungssport, im Fall der Z 2 lit. b als Bildungsanstalt für darstellende Kunst (im Folgenden Bildungsanstalt) geführt werden, wenn
+- 1. ein Statut der Bildungsanstalt,
+- 2. ein Kooperationsvertrag mit zumindest
+  - a) einer Organisation des Nachwuchsleistungssportes im Sinne des § 5 Abs. 3 Z 4 des Bundes-Sportförderungsgesetzes BSFG 2017, BGBl. I Nr. 100/2017, oder
+  - b) einer Einrichtung nach dem Bundestheaterorganisationsgesetz, BGBl. I Nr. 108/1998, und
+- 3. eine gesamthafte Darstellung der mittelfristigen Planungen für die folgenden sechs Schuljahre
+vorliegen.
+(2) Das Statut gemäß Abs. 1 Z 1 hat jedenfalls zu enthalten:
+- 1. eine Darstellung der schulautonomen Regelungen gemäß Abs. 4, einschließlich der Lehrpläne sowie der dazugehörigen Stundentafeln,
+- 2. Schulkooperationen gemäß § 65a des Schulunterrichtsgesetzes über den Übertritt in eine andere Schule gleicher Schulart für den Fall des Ausscheidens aus dem Leistungssport oder der künstlerischen Ausbildung, falls ein Wechsel in eine andere Klasse der Schule nicht möglich ist, und
+- 3. wenn die Schule nicht durch einen Kooperationsvertrag in eine Institution von gesamtösterreichischer Bedeutung im Nachwuchs-Leistungssport (Nachwuchskompetenzzentrum) eingebunden ist, zusätzlich
+  - a) Regelungen über die Zusammensetzung, Funktionsdauer und Wahl, Abwahl und Verteilung der Zuständigkeiten eines Kuratoriums der Bildungsanstalt, dem mindestens 40 vH Frauen angehören sollen, wobei als Mitglieder zumindest drei Vertreter der Schule, je ein Vertreter jedes Kooperationspartners und der zuständigen Schulbehörde vorzusehen sind, und
+  - b) Regelungen über die Mitwirkungs- und Mitbestimmungsrechte des Kuratoriums, wobei vor Entscheidung über die mittelfristige Planung sowie Lehrpläne dieses jedenfalls zu hören ist.
+(3) Die Errichtung der Bildungsanstalt sowie das Statut gemäß Abs. 1 Z 1 und dessen Änderung bedürfen der Genehmigung der Bundesministerin oder des Bundesministers. Die Vorlage der beabsichtigten Errichtung durch den Schulleiter, im Falle einer Privatschule, den Schulerhalter, hat zumindest folgende Angaben zu enthalten:
+- 1. ein Statut der Bildungsanstalt,
+- 2. einen Kooperationsvertrag gemäß Abs. 1 Z 2, dessen Vertragsdauer frühestens mit dem Tag der Genehmigung durch die Bundesministerin oder den Bundesminister beginnen darf, sowie
+- 3. eine gesamthafte Darstellung der mittelfristigen Planung für die kommenden sechs Schuljahre.
+(4) Die Bildungsanstalt ist berechtigt, ab der 9. Schulstufe schulautonome, von schulunterrichts-, schulorganisations- und schulzeitrechtlichen Regelungen abweichende, Regelungen in folgenden Bereichen und im jeweils angeführten Ausmaß zu treffen:
+- 1. Aufnahmsverfahren und Eignungsprüfungsvoraussetzungen und -verfahren unter Einbindung von Kooperationspartnern,
+- 2. Unterrichtsorganisation, wobei jedenfalls Klassen (Jahrgänge) vorzusehen sind und der Beginn des Schuljahres um höchstens drei Wochen vorverlegt werden kann,
+- 3. Führung des Unterrichtsgegenstandes „Bewegung und Sport“, wobei dieser durch einen Unterrichtsgegenstand, der sich mit den theoretischen Grundlagen des Sportes oder vergleichbaren theoretischen künstlerischen Leistungen auseinandersetzt, oder ein durch den Kooperationspartner durchgeführtes, durch die Schule anerkanntes „Basistraining“ ganz oder teilweise ersetzt werden kann,
+- 4. Aufnahme, Übertritt und Beendigung des Schulbesuches im Zusammenhang mit der Ausübung von Leistungssport oder darstellender Kunst,
+- 5. Organisation von abschließenden Prüfungen, insbesondere im Hinblick auf vorgezogene Teilprüfungen,
+- 6. Einrichtung von Ausbildungskoordinatoren für die Kooperation mit außerschulischen Partnern,
+- 7. Erhöhung der Anzahl der Schulstufen um eine und Aufteilung der lehrplanmäßigen Gesamtstundenanzahl auf diese Schulstufen,
+- 8. Regelungen über Struktur und Dauer des Schultages, einschließlich der Unterrichtseinheiten und Pausen, wobei die Dauer der Unterrichtseinheiten im Durchschnitt eines Unterrichtsjahres 50 (fünfzig) Minuten betragen muss,
+- 9. Dauer und Struktur des Unterrichtsjahres (ausgenommen § 2 Abs. 4 Z 2 des Schulzeitgesetzes), wobei die Zahl der Unterrichtseinheiten der einzelnen Gegenstände am Ende des Unterrichtsjahres die Zahl der lehrplanmäßig vorgesehenen Wochenstunden multipliziert mit 36 (sechsunddreißig) ergeben muss.
+Private Bildungsanstalten können vom Höchstmaß der Schulveranstaltungen, die im Zusammenhang mit der künstlerischen Ausbildung stattfinden, abweichen.
+(5) Die Bildungsanstalt hat folgende Pflichten:
+- 1. Kundmachungspflicht: Das Statut gemäß Abs. 1 Z 1 ist in der Schule in der in § 6 Abs. 3 festgelegten Art und Weise und auf der Webseite der Schule kund zu machen,
+- 2. Berichtspflicht: Die Bildungsanstalt hat der Bildungsdirektion jährlich einen Bericht gemäß § 5 Abs. 2 Z 4 des Bildungsdirektionen-Einrichtungsgesetzes, BGBl. I Nr. 138/2017, in der jeweils geltenden Fassung, und eine mittelfristige Planung für die kommenden sechs Schuljahre vorzulegen,
+- 3. Informationspflicht: Die Schulleitung, im Falle einer Privatschule der Schulerhalter, hat die zuständige Schulbehörde über jede Änderung in Bezug auf das Kuratorium oder die Schülerzahlen unverzüglich zu informieren.
+(6) Die Genehmigung der Errichtung der Bildungsanstalt ist durch die Bundesministerin oder den Bundesminister aufzuheben, wenn Voraussetzungen für die Errichtung nicht mehr gegeben sind oder die Bildungsanstalt ihre Pflichten trotz Aufforderung verletzt.
+
 ## § 129
 <!-- {"label":"§ 129","id":"NOR40136131","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
@@ -1185,7 +1223,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 130d. Sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40222278","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 131","id":"NOR40225176","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1360,6 +1398,9 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 - 3. (Grundsatzbestimmung) § 4 Abs. 4 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 4. (Grundsatzbestimmung) § 30 Abs. 3 erster Satz tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen eines Jahres zu erlassen und bis 1. September 2020 in Kraft zu setzen.
 (41) § 132c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 1. März 2020 in Kraft.
+(42) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2020 treten wie folgt in Kraft:
+- 1. § 128d samt Überschrift tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 79 Abs. 1 Z 1a tritt mit 1. September 2021 in Kraft.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40216785","since":"2019-08-01"} -->
