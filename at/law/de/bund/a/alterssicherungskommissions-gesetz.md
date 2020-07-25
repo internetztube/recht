@@ -131,8 +131,9 @@ language_status: "official"
 § 13. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40215957","since":"2019-07-24","amended_by":"BGBl. I Nr. 67/2019"} -->
+<!-- {"label":"§ 14","id":"NOR40224658","since":"2020-07-25","amended_by":"BGBl. I Nr. 84/2020"} -->
 
 **Wirksamkeitsbeginn**
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2017 in Kraft.
 (2) Die §§ 3 Abs. 1 Z 1 Einleitung und lit. f, 5 Abs. 1 zweiter und letzter Satz, 10 Abs. 4 zweiter Halbsatz und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2019 treten mit 1. Juli 2019 in Kraft; § 3 Abs. 1 Z 2 und Z 3 lit. a sowie Abs. 3 tritt mit Ablauf des 30. Juni 2019 außer Kraft.
+(3) Abweichend von § 2 Abs. 1 Z 2 ist der nächste Bericht über die langfristige Entwicklung und Finanzierbarkeit der gesetzlichen Pensionsversicherung sowie der Pensionen der Beamten und Beamtinnen des Bundes, der Länder und der Gemeinden längstens bis zum 31. März 2021 zu erstatten.
