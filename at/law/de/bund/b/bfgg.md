@@ -133,7 +133,7 @@ language_status: "official"
 (10) In Wahrnehmung ihrer sich nach §§ 8 bis 10 ergebenden Aufgaben sind die Richterinnen und Richter an keine Weisungen gebunden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40218514","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40225605","since":"2020-07-25","amended_by":"BGBl. I Nr. 96/2020"} -->
 
 **Geschäftsverteilungsausschuss**
 § 9. (1) Dem Geschäftsverteilungsausschuss obliegt die Beschlussfassung der Geschäftsverteilung, die Vorbereitung der Beschlussfassung der Geschäftsordnung und des Tätigkeitsberichts in der Vollversammlung sowie die Vorbereitung anderer Tagesordnungspunkte, insbesondere die Vorbereitung von Wahlen durch die Vollversammlung (§ 8 Abs. 2 Z 3 bis 5). Dem Geschäftsverteilungsausschuss obliegt auch die Beratung über die Ergebnisse des Controllings der Controllingstelle, die ihm zeitnahe vor der Beschlussfassung der Geschäftsverteilung gesammelt von der Präsidentin oder vom Präsidenten vorzulegen sind.
@@ -143,6 +143,7 @@ language_status: "official"
 (5) Für die Wahlmitglieder sind von der Vollversammlung aus ihrer Mitte 15 Ersatzmitglieder zu wählen.
 (6) Die gewählten Mitglieder und Ersatzmitglieder des Ausschusses bleiben bis zur Bestellung der neuen Mitglieder im Amt. Ihre Mitgliedschaft kann nur aus wichtigen dienstlichen Gründen durch Beschluss der Vollversammlung, der einer Mehrheit von zwei Dritteln der abgegebenen Stimmen bedarf, vorzeitig beendet werden. Im Fall einer vorzeitigen Beendigung der Mitgliedschaft ist eine Nachwahl vorzunehmen; bis zu diesem Zeitpunkt tritt das erstgereihte Ersatzmitglied an die Stelle des ausgeschiedenen Mitglieds.
 (7) Die Sitzungen sind von der Präsidentin oder vom Präsidenten, im Falle ihrer oder seiner Verhinderung von ihrem oder seinem Vertreter (§ 5 Abs. 3) unter Anschluss einer Tagesordnung einzuberufen und zu leiten. Für das Verfahren im Ausschuss gelten die Bestimmungen des § 8 Abs. 3 bis 8 sinngemäß. Das Protokoll über die Sitzungen ist allen Richterinnen und Richtern (§ 3 Abs. 1) zugänglich zu machen.
+(7a) Bis zum Ablauf des 31. Dezember 2020 kann die Leiterin oder der Leiter der Sitzung die Beratung und Abstimmung im Umlaufweg unter Verwendung geeigneter technischer Kommunikationsmittel anordnen, wenn dies zur Verfahrensbeschleunigung zweckmäßig ist, die Sache eine Sitzung nicht erfordert und kein Mitglied die Anberaumung einer Sitzung beantragt. Das Protokoll über die solcherart erfolgte Beratung und Abstimmung ist allen Richterinnen und Richtern (§ 3 Abs. 1) zugänglich zu machen.
 (8) Jede Richterin und jeder Richter (§ 3 Abs. 1) ist berechtigt, an den Geschäftsverteilungsausschuss Anträge zu stellen. Den anderen Richterinnen und Richtern steht es frei, zu diesen Anträgen Gegenanträge oder Abänderungsanträge zu stellen. Alle Anträge sind zu begründen. Der Geschäftsverteilungsausschuss kann beschließen, dass zu Sitzungen weitere Richterinnen und Richter beratend beigezogen werden.
 (9) Der Geschäftsverteilungsausschuss kann einer Einzelrichterin oder einem Einzelrichter oder Senat eine ihr oder ihm zufallende Rechtssache durch Verfügung abnehmen, wenn die Einzelrichterin oder der Einzelrichter oder Senat verhindert oder wegen des Umfangs ihrer oder seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
 
@@ -352,7 +353,7 @@ language_status: "official"
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht.)
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40149222","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 28","id":"NOR40225606","since":"2020-07-25","amended_by":"BGBl. I Nr. 96/2020"} -->
 
 **Übergangsbestimmungen**
 § 28. (1) Die Bundesministerin oder der Bundesminister für Finanzen hat die für eine unverzügliche Aufnahme der Tätigkeit des Bundesfinanzgerichtes erforderlichen organisatorischen und personellen Maßnahmen gemäß Art. 151 Abs. 51 B-VG bereits ab Ablauf des Tages der Kundmachung dieses Bundesgesetzes zu treffen.
@@ -360,6 +361,7 @@ Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit B
 (3) Der unabhängige Finanzsenat hat für das Jahr 2013 keinen Tätigkeitsbericht mehr zu erstellen.
 (4) Beim unabhängigen Finanzsenat am 31. Dezember 2013 im Geschäftsbereich Steuern und Beihilfen sowie Zoll (§ 1 Abs. 2 UFSG) anhängig gewesene Rechtssachen sollen, soweit gemäß § 270 Abs. 3 BAO eine Referentin oder ein Referent bestellt wurde, tunlichst auf diesen als Einzelrichterin oder Einzelrichter oder Berichterstatterin oder Berichterstatter im Senat übergehen, sofern diese oder dieser als Richterin oder Richter übergeleitet wurde.
 (5) Die §§ 4 bis 6 und 8 bis 10 des Verwaltungsgerichtsbarkeits-Übergangsgesetzes, BGBl. I Nr. 33/2013, gelten sinngemäß für jene Angelegenheiten, die in die Zuständigkeit des Bundesfinanzgerichtes fallen. Werden Revisionen ungeachtet des § 4 Abs. 5 erster Satz des Verwaltungsgerichtsbarkeits-Übergangsgesetzes beim Bundesfinanzgericht rechtzeitig eingebracht, gelten sie auch gegenüber dem Verwaltungsgerichtshof als rechtzeitig eingebracht; sie sind vom Bundesfinanzgericht unverzüglich an den Verwaltungsgerichtshof weiterzuleiten.
+(6) Bis zum Ablauf des 31. Dezember 2020 ist § 323c Abs. 4 BAO auf Verfahren über Datenschutzbeschwerden sinngemäß anzuwenden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40146325","since":"2013-01-12"} -->
