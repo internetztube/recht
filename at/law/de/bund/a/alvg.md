@@ -88,7 +88,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit und Soziales betraut.
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR40198281","since":"2018-07-01","amended_by":"BGBl. I Nr. 157/2017"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR40224996","since":"2020-07-25","amended_by":"BGBl. I Nr. 71/2020"} -->
 
 **ARTIKEL II**
 **Leistungen**
@@ -102,7 +102,8 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 - 6a. Teilpension – erweiterte Altersteilzeit;
 - 7. Übergangsgeld nach Altersteilzeit;
 - 8. Übergangsgeld;
-- 9. Umschulungsgeld.
+- 9. Umschulungsgeld;
+- 10. Einmalzahlung.
 (2) Als Versicherungen aus der Arbeitslosenversicherung werden gewährt:
 - 1. Krankenversicherung für Bezieher der Leistungen nach Abs. 1 Z 1 bis 5 sowie 7 bis 9;
 - 2. Unfallversicherung für Bezieher der Leistungen nach Abs. 1 Z 1, 2, 4, 5 und 9 nach Maßgabe des § 40a;
@@ -1013,7 +1014,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40223009","since":"2020-05-06","amended_by":"BGBl. I Nr. 28/2020"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40224997","since":"2020-07-25","amended_by":"BGBl. I Nr. 71/2020"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1182,6 +1183,8 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (164) §§ 3 Abs. 2, Abs. 3, Abs. 5 bis 7 und Abs. 8 letzter Satz, 23 Abs. 7, 29 Abs. 5, 31 Abs. 3, 32 Abs. 5, 36 Abs. 3, 40 Abs. 1 und Abs. 2, 44 Abs. 2, 51 Abs. 4, 66a Abs. 6 erster Satz sowie § 69 Abs. 1 zweiter Satz (hinsichtlich der Änderung durch Z 6) und letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
 (165) § 82 Abs. 5 in der Fassung des BGBl. I Nr. 16/2020 tritt mit 15. März 2020 in Kraft.
 (166) § 7 Abs. 5, § 12 Abs. 2a, § 16 Abs. 1 lit. c, § 81 Abs. 15 und § 82 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2020 treten rückwirkend mit 16. März 2020 in Kraft.
+(167) Artikel IV und § 66 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2020 treten mit 1. September 2020 in Kraft.
+(168) § 81 Abs. 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2020 tritt rückwirkend mit 16. März 2020 in Kraft und mit 31. Dezember 2024 außer Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40210716","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
