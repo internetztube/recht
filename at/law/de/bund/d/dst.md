@@ -80,9 +80,9 @@ gewählt, wobei die Amtsdauer bei den in Z 1 und 2 genannten Funktionen vier Jah
 § 8. Bei Verhinderung des Präsidenten üben dessen Amt die Vizepräsidenten in der Reihenfolge ihrer Amtsdauer aus, bei deren Verhinderung das Mitglied des Disziplinarrats mit der längsten Amtsdauer; bei gleicher Amtsdauer ist das Lebensalter maßgeblich.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40224113","since":"2020-07-03","amended_by":"BGBl. I Nr. 58/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40224112","since":"2020-07-30","amended_by":"BGBl. I Nr. 58/2020"} -->
 
-§ 9. (1) Zur Festsetzung einer Geschäftsordnung des Disziplinarrats ist die Vollversammlung der Rechtsanwaltskammer zuständig. Die Bestimmungen des § 27 Abs. 4 zweiter Satz, Abs. 5, 5a und 6 RAO sind sinngemäß anzuwenden.
+§ 9. (1) Zur Festsetzung einer Geschäftsordnung des Disziplinarrats ist die Vollversammlung der Rechtsanwaltskammer zuständig. Die Bestimmungen des § 27 Abs. 4 zweiter Satz, Abs. 5, 5a und 6 sowie § 27a RAO sind sinngemäß anzuwenden.
 (2) Die Geschäftsordnung kann bestimmen, dass im Fall der Neuwahl des gesamten Disziplinarrats die Vizepräsidenten und ein Teil der Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwälte, der im Jahr nicht mehr als ein Drittel betragen darf und durch Los zu bestimmen ist, schon vor Ablauf der Amtsdauer von vier Jahren ausscheiden, um eine möglichst gleichmäßige Führung der Geschäfte des Disziplinarrats zu gewährleisten.
 
 ## § 10
