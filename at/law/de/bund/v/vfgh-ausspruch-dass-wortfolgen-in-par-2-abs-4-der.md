@@ -1,0 +1,20 @@
+---
+title: "VfGH-Ausspruch, dass Wortfolgen in § 2 Abs. 4 der Verordnung betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gesetzwidrig waren"
+short: "VfGH-Ausspruch, dass Wortfolgen in § 2 Abs. 4 der Verordnung betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gesetzwidrig waren"
+type: "kundmachungen"
+first_published: "BGBl. II Nr. 340/2020"
+source_id: "20011246"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# VfGH-Ausspruch, dass Wortfolgen in § 2 Abs. 4 der Verordnung betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gesetzwidrig waren
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40225303","since":"2020-07-30"} -->
+
+Der Verfassungsgerichtshof hat mit Erkenntnis vom 14. Juli 2020, V 411/2020-17, dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zugestellt am 22. Juli 2020, zu Recht erkannt:
+- I. Die Wortfolge „, wenn der Kundenbereich im Inneren maximal 400 m2 beträgt“ sowie der vierte Satz – „Veränderungen der Größe des Kundenbereichs, die nach dem 7. April 2020 vorgenommen wurden, haben bei der Ermittlung der Größe des Kundenbereichs außer Betracht zu bleiben.“ – in § 2 Abs. 4 der Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19, BGBl. II Nr. 96/2020, idF BGBl. II Nr. 151/2020 waren gesetzwidrig.
+II. Die als gesetzwidrig festgestellten Bestimmungen sind nicht mehr anzuwenden.
