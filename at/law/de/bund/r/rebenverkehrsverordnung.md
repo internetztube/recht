@@ -62,11 +62,12 @@ language_status: "official"
 (9) Die Höhe des Beitrages zur Förderung der Pflanzengesundheit beträgt 0,8 Cent pro bewilligter Rebe.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40026995","since":"2002-01-19","amended_by":"BGBl. II Nr. 27/2002"} -->
+<!-- {"label":"§ 7","id":"NOR40225704","since":"2020-07-31","amended_by":"BGBl. II Nr. 347/2020"} -->
 
 § 7. (1) § 6 Abs. 4 in der Fassung der Verordnung BGBl. Nr. 706/1996 tritt mit 1. Jänner 1997 in Kraft.
 (2) § 6 Abs. 8 in der Fassung der Verordnung BGBl. II Nr. 29/1997 tritt mit 1. Jänner 1997 in Kraft.
 (3) § 6 Abs. 4 und 7 in der Fassung der Verordnung BGBl. II Nr. 27/2002 tritt mit 1. Jänner 2002 in Kraft.
+(4) Die Anlagen 4, 5 und 7 in der Fassung der Verordnung BGBl. II Nr. 347/2020 treten mit 1. Juni 2020 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12139830","since":"1996-09-06"} -->
