@@ -27,7 +27,7 @@ language_status: "official"
 (2) Durch diese Verordnung wird Kapitel VII (Medizinische Expositionen) sowie Artikel 83 (Medizinphysik-Experte) der Richtlinie 2013/59/Euratom zur Festlegung grundlegender Sicherheitsnormen für den Schutz vor den Gefahren einer Exposition gegenüber ionisierender Strahlung und zur Aufhebung der Richtlinien 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom und 2003/122/Euratom, ABl. Nr. L 13 vom 17.01.2014 S. 1, in österreichisches Recht umgesetzt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40199581","since":"2018-02-06"} -->
+<!-- {"label":"§ 2","id":"NOR40225755","since":"2020-08-01","amended_by":"BGBl. II Nr. 353/2020"} -->
 
 **Begriffsbestimmungen**
 § 2. Für diese Verordnung gelten folgende Begriffsbestimmungen:
@@ -36,7 +36,7 @@ language_status: "official"
 - 3. Aufzeichnungen über Qualitätsprüfungen: Aufzeichnungen über alle Ergebnisse der Qualitätsprüfungen, einschließlich der Rohdaten (Aufzeichnungen über ursprüngliche Beobachtungen), sowie Prüfberichte und Prüfkörperaufnahmen.
 - 4. Bestrahlungsvorrichtung: ein Gerät mit Abschirmung, das umschlossene radioaktive Stoffe enthält und das durch Öffnen der Abschirmung oder Ausfahren der radioaktiven Stoffe die Anwendung der ionisierenden Strahlung dieser Stoffe ermöglicht.
 - 5. Betreuungs- und Begleitpersonen: Personen, die sich wissentlich und willentlich ionisierender Strahlung aussetzen, indem sie außerhalb ihrer beruflichen Tätigkeit bei der Unterstützung und Betreuung von Personen helfen, die sich medizinischen Expositionen unterziehen oder unterzogen haben.
-- 6. Bewilligungsinhaberin/Bewilligungsinhaber: die Inhaberin/der Inhaber einer gemäß §§ 6 oder 7 des Strahlenschutzgesetzes erteilten Betriebsbewilligung, die Inhaberin/der Inhaber einer gemäß § 10 des Strahlenschutzgesetzes erteilten Umgangsbewilligung sowie die Verwenderin/der Verwender einer gemäß §§ 19 oder 20 des Strahlenschutzgesetzes zugelassenen Bauart.
+- 6. Bewilligungsinhaberin/Bewilligungsinhaber: jede natürliche oder juristische Person, die Inhaberin/Inhaber einer Bewilligung gemäß den §§ 16 oder 17 des Strahlenschutzgesetzes 2020 ist.
 - 7. Brachytherapie: die Anwendung umschlossener radioaktiver Stoffe zu therapeutischen Zwecken im Körper, an der Körperoberfläche oder bis zu einem Abstand von wenigen Zentimetern von dieser.
 - 8. diagnostische Referenzwerte: Dosiswerte bei strahlendiagnostischen oder interventionsradiologischen Verfahren oder, im Falle von Radiopharmaka, Aktivitätswerte für typische Untersuchungen an einer Gruppe von Patientinnen/Patienten mit Standardmaßen beziehungsweise bestimmten Alters oder an Standardphantomen für allgemein definierte Gerätearten.
 - 9. Elektronenbeschleuniger: ein Teilchenbeschleuniger gemäß Z 29, bei dem Elektronen beschleunigt werden.
@@ -57,8 +57,8 @@ language_status: "official"
 - 24. Reihenuntersuchung: ein Untersuchungsprogramm, bei dem medizinisch-radiologische Verfahren zur Früherkennung bei Risikogruppen in der Bevölkerung eingesetzt werden.
 - 25. strahlendiagnostisch: ein Bezug auf nuklearmedizinische In-vivo-Diagnostik, medizinische diagnostische Radiologie, bei der ionisierende Strahlung eingesetzt wird, und zahnmedizinische Radiologie.
 - 26. Strahlengenerator: eine Strahlenquelle, die ionisierende Strahlung wie Röntgenstrahlung, Neutronen, Elektronen oder andere geladene Teilchen erzeugen kann, wobei die Strahlung nicht von radioaktiven Stoffen ausgeht.
-- 27. strahlentherapeutisch: ein Bezug auf Strahlentherapie, einschließlich Nuklearmedizin, zu therapeutischen Zwecken.
-- 28. Teilabnahmeprüfung: eine auf die Komponenten eines radiologischen Gerätes eingeschränkte Abnahmeprüfung, die durch Reparatur, Austausch oder Neueinstellungen verändert wurden;
+- 27. strahlentherapeutisch: ein Bezug auf Strahlentherapie, einschließlich Nuklearmedizin zu therapeutischen Zwecken.
+- 28. Teilabnahmeprüfung: eine auf die Komponenten eines radiologischen Gerätes eingeschränkte Abnahmeprüfung, die durch Reparatur, Austausch oder Neueinstellungen verändert wurden.
 - 29. Teilchenbeschleuniger: eine Einrichtung zur Erzeugung mittel- und hochenergetischer Strahlung für medizinische Expositionen durch Beschleunigen von Teilchen auf Energien von mehr als einem Megaelektronenvolt.
 - 30. Teleradiologie: die Untersuchung einer Person mit Röntgenstrahlung unter der klinischen Verantwortung einer anwendenden Fachkraft, die sich nicht am Ort der konkreten Durchführung der Exposition befindet. Die anwendende Fachkraft steht jedoch mit Hilfe elektronischer Datenübertragung und Telekommunikation, insbesondere zur Rechtfertigung der vorgesehenen medizinischen Exposition und zur Befundung, unmittelbar mit den Personen am Ort der konkreten Durchführung der Exposition in Verbindung.
 - 31. Teletherapie: die Anwendung ionisierender Strahlung von Strahlengeneratoren oder von Gammastrahlung umschlossener radioaktiver Stoffe, bei der der Abstand der Patientin/des Patienten von der Strahlenquelle groß gegenüber der Tiefenwirkung der Strahlung ist, zu therapeutischen Zwecken.
@@ -122,23 +122,13 @@ language_status: "official"
 (2) Insbesondere ist nach den Erfordernissen der medizinischen Wissenschaften bei nuklearmedizinischen Therapien die zu verabreichende Aktivität, bei sonstigen Therapien die Dosis im Zielvolumen individuell festzulegen und ihre Verabreichung in geeigneter Weise zu überprüfen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40199588","since":"2018-02-06"} -->
+<!-- {"label":"§ 9","id":"NOR40225756","since":"2020-08-01","amended_by":"BGBl. II Nr. 353/2020"} -->
 
 **Aus- und Fortbildung**
 § 9. (1) Anwendende Fachkräfte und die an den praktischen Aspekten medizinisch-radiologischer Verfahren beteiligten Personen haben über eine anerkannte Ausbildung in den betreffenden Anwendungen und über anwendungsspezifische Kenntnisse im Strahlenschutz zu verfügen.
-(2) Sofern die in Abs. 1 genannten Personen nicht bereits im Rahmen ihrer Ausbildung gemäß Abs. 1 ausreichende anwendungsspezifische Kenntnisse im Strahlenschutz erworben haben, haben sie über eine Strahlenschutzausbildung gemäß Anlage 2 oder über eine Ausbildung zur/zum Strahlenschutzbeauftragten im betreffenden Bereich gemäß § 41 Abs. 1 Z 2 der Allgemeinen Strahlenschutzverordnung, BGBl. II Nr. 191/2006, in der jeweils geltenden Fassung, zu verfügen.
-(3) Die in Abs. 1 genannten Personen haben an Fortbildungsveranstaltungen zu den in Anlage 2 angeführten Themen oder an Fortbildungsveranstaltungen für Strahlenschutzbeauftragte des betreffenden Bereiches gemäß § 41 Abs. 4 der Allgemeinen Strahlenschutzverordnung jeweils im Ausmaß von mindestens vier Stunden in Intervallen von fünf Jahren teilzunehmen. Das erste Intervall beginnt mit dem der Aufnahme der Tätigkeit folgenden Jahr zu laufen.
+(2) Sofern die in Abs. 1 genannten Personen nicht bereits im Rahmen ihrer Ausbildung gemäß Abs. 1 ausreichende anwendungsspezifische Kenntnisse im Strahlenschutz erworben haben, haben sie über eine Strahlenschutzausbildung gemäß Anlage 2 oder über eine Ausbildung zur/zum Strahlenschutzbeauftragten im betreffenden Bereich gemäß § 79 Abs. 1 Z 2 der Allgemeinen Strahlenschutzverordnung 2020, BGBl. II Nr. 339/2020, in der jeweils geltenden Fassung, zu verfügen.
+(3) Die in Abs. 1 genannten Personen haben an Fortbildungsveranstaltungen zu den in Anlage 2 angeführten Themen oder an Fortbildungsveranstaltungen für Strahlenschutzbeauftragte des betreffenden Bereiches gemäß § 82 Abs. 1 Z 1 der Allgemeinen Strahlenschutzverordnung 2020 jeweils im Ausmaß von mindestens vier Stunden in Intervallen von fünf Jahren teilzunehmen. Das erste Intervall beginnt mit dem der Aufnahme der Tätigkeit folgenden Jahr zu laufen.
 (4) In Abs. 1 genannte Personen, die zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits tätig waren, benötigen keine Ausbildung gemäß Abs. 2. Die Verpflichtung zur Fortbildung gemäß Abs. 3 besteht jedoch auch für diese Personen, wobei das erste Fortbildungsintervall mit dem dem Inkrafttreten dieser Verordnung folgenden Jahr zu laufen beginnt.
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR40199589","since":"2018-02-06"} -->
-
-**Anerkennung von Ausbildungen**
-§ 10. (1) Wer die Abhaltung von Kursen zur Strahlenschutzausbildung gemäß Anlage 2 beabsichtigt, bedarf der vorherigen Anerkennung der Ausbildung durch die Bundesministerin für Gesundheit und Frauen.
-(2) Zu diesem Zweck sind Unterlagen, aus denen Inhalt und Umfang der Ausbildung, die vorgesehenen Vortragenden sowie die Art der Feststellung des erfolgreichen Abschlusses der Ausbildung hervorgehen, an das Bundesministerium für Gesundheit und Frauen zu übermitteln.
-(3) Bei ausreichender Qualität der Ausbildung hat die Bundesministerin für Gesundheit und Frauen per Bescheid die Anerkennung auszusprechen. Die Anerkennung ist auf längstens zehn Jahre zu befristen.
-(4) Die Unterlagen sind unter Berücksichtigung der Entwicklungen im Strahlenschutz bei Bedarf zu aktualisieren. Zwecks Überprüfung dieser Aktualisierungspflicht kann das Bundesministerium für Gesundheit und Frauen jederzeit die Übermittlung der aktuellen Unterlagen verlangen.
-(5) Die Bundesministerin für Gesundheit und Frauen hat die Anerkennung zu widerrufen, wenn die Qualität der Ausbildung nicht mehr gegeben ist.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40199590","since":"2018-02-06"} -->
@@ -190,13 +180,13 @@ sind radiologische Geräte, Zusatzausrüstungen und Verfahren zu verwenden, die 
 (3) Für den sicheren Betrieb von radiologischen Geräten und die regelmäßigen Qualitätsprüfungen müssen geeignete Prüfmittel, wie Messgeräte, Prüfkörper und Phantome, in ausreichender Anzahl zur Verfügung stehen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40199595","since":"2018-02-06"} -->
+<!-- {"label":"§ 16","id":"NOR40225757","since":"2020-08-01","amended_by":"BGBl. II Nr. 353/2020"} -->
 
 **Unfallbedingte medizinische Expositionen und unbeabsichtigte Expositionen**
 § 16. (1) Es sind alle vertretbaren Maßnahmen zu ergreifen, um die Wahrscheinlichkeit und das Ausmaß unfallbedingter medizinischer Expositionen und unbeabsichtigter Expositionen so gering wie möglich zu halten.
 (2) Es ist ein geeignetes, dem radiologischen Risiko der medizinisch-radiologischen Verfahren entsprechendes System zur Aufzeichnung und Analyse von Ereignissen mit tatsächlicher oder potenzieller unfallbedingter medizinischer Exposition oder unbeabsichtigter Exposition zu verwenden.
 (3) Im Fall von klinisch signifikanten unfallbedingten medizinischen Expositionen oder unbeabsichtigten Expositionen sind die Patientin/der Patient, die anwendende Fachkraft und die überweisende Person darüber und über die Ergebnisse der Analyse gemäß Abs. 2 zu informieren.
-(4) Die zuständige Behörde ist unverzüglich über Ereignisse mit tatsächlicher oder potenzieller unfallbedingter medizinischer Exposition oder unbeabsichtigter Exposition zu unterrichten. Weiters sind ihr die Ergebnisse der Untersuchung solcher Ereignisse und die vorgesehenen Maßnahmen zur künftigen Vermeidung solcher Ereignisse unverzüglich nach Vorliegen zu melden.
+(4) Die zuständige Behörde ist unverzüglich über bedeutsame Ereignisse mit tatsächlicher oder potenzieller unfallbedingter medizinischer Exposition oder unbeabsichtigter Exposition zu unterrichten. Jedenfalls zu melden sind die in Anlage 3 angeführten Ereignisse. Weiters sind ihr die Ergebnisse der Untersuchung solcher Ereignisse und die vorgesehenen Maßnahmen zur künftigen Vermeidung solcher Ereignisse unverzüglich nach Vorliegen zu melden.
 (5) Die zuständige Behörde hat Meldungen gemäß Abs. 4 unverzüglich dem Bundesministerium für Gesundheit und Frauen zur Kenntnis zu bringen.
 
 ## § 17
@@ -216,13 +206,13 @@ sind radiologische Geräte, Zusatzausrüstungen und Verfahren zu verwenden, die 
 (5) Klinische Kontrollen können nach den Bestimmungen der §§ 118a bis 118c des Ärztegesetzes 1998, BGBl. I Nr. 169/1998, über Qualitätssicherung in der Medizin durchgeführt werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40199597","since":"2018-02-06"} -->
+<!-- {"label":"§ 18","id":"NOR40225758","since":"2020-08-01","amended_by":"BGBl. II Nr. 353/2020"} -->
 
 **Qualitätsprüfungen**
 § 18. (1) An radiologischen Geräten sind Qualitätsprüfungen (Abnahme-, Teilabnahme- und Konstanzprüfungen) durchzuführen. Über diese Prüfungen sind Aufzeichnungen zu führen.
 (2) Abnahmeprüfungen sind vor der ersten Verwendung von radiologischen Geräten für medizinische Zwecke, Konstanzprüfungen in der Folge in festgelegten Zeitabständen durchzuführen. Nach einer Betriebsunterbrechung von mehr als zwei Jahren hat vor der Wiederinbetriebnahme erneut eine Abnahmeprüfung zu erfolgen.
 (3) Teilabnahmeprüfungen sind dann durchzuführen, wenn sich durch Reparatur, Austausch oder Neueinstellungen von Gerätekomponenten Auswirkungen auf den Strahlenschutz oder auf die angewandten medizinisch-radiologischen Verfahren ergeben können.
-(4) Aufzeichnungen über Abnahme- und Teilabnahmeprüfungen sind über die gesamte Betriebsdauer eines radiologischen Gerätes aufzubewahren, mindestens aber zehn Jahre lang, falls die Betriebsdauer früher endet. Aufzeichnungen über Konstanzprüfungen sind bis zur übernächsten Überprüfung nach § 17 des Strahlenschutzgesetzes aufzubewahren, mindestens aber drei Jahre lang, falls diese Überprüfung früher stattfindet.
+(4) Aufzeichnungen über Abnahme- und Teilabnahmeprüfungen sind über die gesamte Betriebsdauer eines radiologischen Gerätes aufzubewahren, mindestens aber zehn Jahre lang, falls die Betriebsdauer früher endet. Aufzeichnungen über Konstanzprüfungen sind bis zur übernächsten Überprüfung nach § 61 des Strahlenschutzgesetzes 2020 aufzubewahren, mindestens aber drei Jahre lang, falls diese Überprüfung früher stattfindet.
 (5) Die zuständige Behörde kann für die Durchführung der Qualitätsprüfungen die Anwendung entsprechender technischer Normen oder von Teilen solcher Normen vorschreiben.
 (6) Bei radiologischen Geräten, die für in § 22 Abs. 1 Z 1 oder 2 genannte Verfahren verwendet werden, sind Abnahme- und Teilabnahmeprüfungen unter Beiziehung der Medizinphysikerinnen/Medizinphysiker durchzuführen. In die Konstanzprüfungen an solchen Geräten sind die Medizinphysikerinnen/Medizinphysiker einzubeziehen.
 
@@ -307,14 +297,14 @@ Bei nicht in § 22 Abs. 1 Z 1 oder 2 genannten medizinisch-radiologischen Verfah
 (4) Für Patientinnen/Patienten, bei denen davon ausgegangen wird, dass sie einen diagnostischen oder therapeutischen Nutzen aus Expositionen gemäß Abs. 1 ziehen, sind die jeweiligen Dosiswerte vor der Exposition auf individueller Basis zu prüfen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40199605","since":"2018-02-06"} -->
+<!-- {"label":"§ 26","id":"NOR40225759","since":"2020-08-01","amended_by":"BGBl. II Nr. 353/2020"} -->
 
 **8. Abschnitt**
 **Strahlenanwendungsräume für medizinische Expositionen**
 § 26. (1) Für die in dieser Verordnung genannten Strahlenanwendungsräume und den Betrieb von Strahlengeneratoren oder Bestrahlungsvorrichtungen in diesen Räumen gilt:
 - 1. mit Ausnahme von Räumen für die Röntgendiagnostik, bei denen labyrinthartige Zugänge zulässig sind, müssen Strahlenanwendungsräume baulich abgeschlossen sein;
-- 2. der Betrieb von Strahlengeneratoren oder Bestrahlungsvorrichtungen und die Abschirmungen des Raumes müssen so aufeinander abgestimmt sein, dass außerhalb des Strahlenanwendungsraumes die in Anlage 3 angeführten Ortsdosiswerte nicht überschritten werden;
-- 3. befindet sich die Bedienungseinrichtung im Strahlenanwendungsraum, muss dort die Einhaltung des in Anlage 3 für Orte, an denen sich längere Zeit nur strahlenexponierte Arbeitskräfte aufhalten können, angeführten Ortsdosiswertes durch entsprechende Abschirmungen oder ausreichenden Abstand sichergestellt sein;
+- 2. Strahlenanwendungsräume müssen die erforderliche Abschirmung aufweisen;
+- 3. befindet sich die Bedienungseinrichtung im Strahlenanwendungsraum, muss auch dort die erforderliche Abschirmung vorhanden sein, sofern nicht das medizinisch-radiologische Verfahren dagegensteht;
 - 4. von der Bedienungseinrichtung aus muss eine Beobachtung der Patientin/des Patienten möglich sein.
 (2) Für Strahlenanwendungsräume, in denen Strahlengeneratoren oder Bestrahlungsvorrichtungen zu therapeutischen Zwecken betrieben werden, gilt zusätzlich zu Abs. 1:
 - 1. die Bedienungseinrichtung muss in einem Nebenraum sein;
@@ -322,6 +312,7 @@ Bei nicht in § 22 Abs. 1 Z 1 oder 2 genannten medizinisch-radiologischen Verfah
 - 3. der Betrieb des Strahlengenerators oder der Bestrahlungsvorrichtung muss durch ein deutlich wahrnehmbares, optisches oder akustisches Signal im Strahlenanwendungsraum, an dessen Zugängen und an der Bedienungseinrichtung angezeigt werden;
 - 4. es muss eine gegenseitige Sprechverbindung zwischen der Patientin/dem Patienten und dem Bedienungspersonal gegeben sein.
 (3) Ausgenommen von den Anforderungen des Abs. 2 sind jedoch Räume für den Betrieb von therapeutischen Röntgeneinrichtungen mit Nennspannungen bis 100 Kilovolt.
+(4) Der Berechnung der erforderlichen Abschirmung von Strahlenanwendungsräumen gemäß Abs. 1 Z 2 sowie von Bedienungseinrichtungen in Strahlenanwendungsräumen gemäß Abs. 1 Z 3 sind der vorgesehene Betrieb von Strahlengeneratoren oder Bestrahlungsvorrichtungen und die in Anlage 7 Abschnitt B der Allgemeinen Strahlenschutzverordnung 2020 angeführten Ortsdosisleistungswerte zugrunde zu legen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40199606","since":"2018-02-06"} -->
@@ -417,14 +408,14 @@ wobei jedoch in allen Fällen der Strahlenschutz für Dritte durch geeignete Ma�
 (8) Die zuständige Behörde kann zulassen, dass einige der vorzuschreibenden Medizinphysikerinnen/Medizinphysiker noch in Ausbildung stehende Medizinphysikerinnen/Medizinphysiker sind.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40199615","since":"2018-02-06"} -->
+<!-- {"label":"§ 36","id":"NOR40225760","since":"2020-08-01","amended_by":"BGBl. II Nr. 353/2020"} -->
 
 **13. Abschnitt**
 **Anwendung umschlossener radioaktiver Stoffe in der Medizin**
 **Allgemeine Bestimmungen für die Brachytherapie**
 § 36. (1) Durch geeignete Maßnahmen ist die Exposition von Personen durch die von Brachytherapie-Patientinnen/-Patienten ausgehende Strahlung zu verringern. Solche Maßnahmen sind insbesondere die Unterbringung solcher Patientinnen/Patienten in eigenen Räumen, Abschirmungen zwischen den Betten und Beschränkung des Aufenthaltes von Personal bei solchen Patientinnen/Patienten auf das zu deren Betreuung unumgängliche Ausmaß.
 (2) Werden mehrere Brachytherapie-Patientinnen/-Patienten in einem Raum untergebracht, so darf an jedem einzelnen Bett die von Patientinnen/Patienten in den anderen Betten bewirkte Ortsdosisleistung, gemittelt über 168 Stunden, einen Wert von 25 Mikrosievert pro Stunde nicht überschreiten.
-(3) Außerhalb von Räumen, in denen Brachytherapie-Patientinnen/-Patienten untergebracht sind oder in denen zwecks Vorbereitung für die Durchführung von Brachytherapien mit radioaktiven Stoffen umgegangen wird, dürfen die in Anlage 3 angeführten Ortsdosiswerte nicht überschritten werden.
+(3) Räume, in denen Brachytherapie-Patientinnen/-Patienten untergebracht sind oder in denen zwecks Vorbereitung für die Durchführung von Brachytherapien Tätigkeiten mit radioaktiven Quellen ausgeübt werden, müssen die erforderliche Abschirmung aufweisen. Der Berechnung der erforderlichen Abschirmung sind die in Anlage 7 Abschnitt B der Allgemeinen Strahlenschutzverordnung 2020 angeführten Ortsdosisleistungswerte zugrunde zu legen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40199616","since":"2018-02-06"} -->
@@ -456,16 +447,16 @@ nicht überschreitet.
 (9) Die zuständige Behörde kann zulassen, dass einige der vorzuschreibenden Medizinphysikerinnen/Medizinphysiker noch in Ausbildung stehende Medizinphysikerinnen/Medizinphysiker sind.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40199618","since":"2018-02-06"} -->
+<!-- {"label":"§ 39","id":"NOR40225761","since":"2020-08-01","amended_by":"BGBl. II Nr. 353/2020"} -->
 
 **14. Abschnitt**
 **Anwendung offener radioaktiver Stoffe in der Medizin**
 **Bestimmungen für nuklearmedizinische Betriebe**
-§ 39. (1) Die Räume eines nuklearmedizinischen Betriebes, in denen mit radioaktiven Stoffen umgegangen wird, müssen so abgeschirmt sein, dass außerhalb dieser Räume die in Anlage 3 angeführten Ortsdosiswerte nicht überschritten werden.
-(2) Befindet sich die Bedienungseinrichtung für ein Messgerät im Patientenmessraum, muss die Einhaltung des in Anlage 3 für Orte, an denen sich längere Zeit nur strahlenexponierte Arbeitskräfte aufhalten können, angeführten Ortsdosiswertes durch entsprechende Abschirmungen oder ausreichenden Abstand sichergestellt sein.
+§ 39. (1) Räume und Funktionseinheiten eines nuklearmedizinischen Betriebes, in denen Tätigkeiten mit radioaktiven Stoffen ausgeübt werden, müssen die erforderliche Abschirmung aufweisen. Der Berechnung der erforderlichen Abschirmung sind die in Anlage 7 Abschnitt A der Allgemeinen Strahlenschutzverordnung 2020 angeführten Ortsdosisleistungswerte zugrunde zu legen.
+(2) Befindet sich die Bedienungseinrichtung für ein Messgerät im Patientenmessraum, muss auch dort die erforderliche Abschirmung vorhanden sein. Der Berechnung der erforderlichen Abschirmung ist der in Anlage 7 Abschnitt A der Allgemeinen Strahlenschutzverordnung 2020 für Orte innerhalb der Funktionseinheit, an denen sich längere Zeit nur strahlenexponierte Arbeitskräfte aufhalten können, angeführte Ortsdosisleistungswert zugrunde zu legen.
 (3) Die Verabreichung offener radioaktiver Stoffe hat in eigens dafür vorgesehenen Räumen zu erfolgen, sofern nicht aus methodischen Gründen andere Erfordernisse vorliegen.
 (4) Werden offene radioaktive Stoffe einer Patientin/einem Patienten zur Therapie verabreicht, sind die Bestimmungen des § 36 entsprechend anzuwenden. Zusätzlich gilt Folgendes:
-- 1. Bis zu der nach Z 4 möglichen Entlassung ist die Patientin/der Patient in einem eigens dafür vorgesehenen Raum stationär unterzubringen, wobei die Bestimmungen des § 36 entsprechend anzuwenden sind.
+- 1. Bis zu der nach Z 4 möglichen Entlassung ist die Patientin/der Patient in einem eigens dafür vorgesehenen Raum stationär unterzubringen, wobei die Bestimmungen des § 36 Abs. 1 und 2 entsprechend anzuwenden sind.
 - 2. Ausscheidungen von stationären Patientinnen/Patienten sind wie radioaktive Ableitungen oder, sofern das nicht möglich ist, wie radioaktive Abfälle zu behandeln.
 - 3. Ist eine Verlegung der Patientin/des Patienten auf eine andere Abteilung aus medizinischen Gründen zwingend notwendig, so hat die Bewilligungsinhaberin/der Bewilligungsinhaber dafür zu sorgen, dass den Erfordernissen des Strahlenschutzes auch auf dieser Abteilung entsprochen wird.
 - 4. Die Patientin/der Patient darf erst entlassen werden, wenn die durch die verabreichte Aktivität, unter Einhaltung der gemäß § 13 Abs. 6 zu gebenden Verhaltensregeln, verursachte effektive Dosis pro Jahr für:
@@ -474,7 +465,7 @@ nicht überschreitet.
     - c) Betreuungs- und Begleitpersonen drei Millisievert
 nicht überschreitet.
 - 5. Der Patientin/dem Patienten ist bei ihrer/seiner Entlassung eine Hinweiskarte auszufolgen, in der mindestens das verabreichte Radionuklid und dessen Aktivität samt Bezugszeitpunkt eingetragen ist. Diese Karte ist während mindestens zehn effektiver Halbwertszeiten des verabreichten radioaktiven Stoffes stets mitzuführen.
-(5) Ist es aufgrund hoher, zu diagnostischen Zwecken verabreichter Aktivitäten erforderlich, sind die Bestimmungen des § 36 entsprechend anzuwenden.
+(5) Ist es aufgrund hoher, zu diagnostischen Zwecken verabreichter Aktivitäten erforderlich, sind die Bestimmungen des § 36 Abs. 1 und 2 entsprechend anzuwenden.
 (6) Die ambulante Verabreichung offener radioaktiver Stoffe zu diagnostischen Zwecken ist nur dann zulässig, wenn die in Abs. 4 Z 4 angeführten Dosisbeschränkungen eingehalten werden.
 (7) Ist im Einzelfall die Einhaltung der gemäß § 13 Abs. 6 zu gebenden Verhaltensregeln nicht zu erwarten, und ist somit eine Gefährdung anderer Personen nicht auszuschließen, dürfen der Patientin/dem Patienten keine radioaktiven Stoffe verabreicht werden.
 (8) Geräte zur Messung der zu verabreichenden Aktivitäten sind in die Qualitätssicherungs- und Qualitätskontrollprogramme einzubeziehen.
@@ -505,31 +496,25 @@ nicht überschreitet.
 (2) Keine Anwendung im Bereich der Veterinärmedizin finden insbesondere die §§ 3 bis 5 sowie die §§ 17 bis 23.
 (3) Die Durchlassstrahlung von Röntgenstrahlern für die Veterinärmedizin darf die für Röntgenstrahler für die Humanmedizin zulässigen Werte nicht überschreiten.
 
-## § 43
-<!-- {"label":"§ 43","id":"NOR40199622","since":"2018-02-06"} -->
+## § 44
+<!-- {"label":"§ 44","id":"NOR40225762","since":"2020-08-01","amended_by":"BGBl. II Nr. 353/2020"} -->
 
 **17. Abschnitt**
-**Vorschreibung besonderer Maßnahmen, Übergangsbestimmungen, Inkrafttreten und Außerkrafttreten**
-**Vorschreibung besonderer Maßnahmen**
-§ 43. (1) Ist es aus Gründen des Strahlenschutzes erforderlich, kann die zuständige Behörde über die Vorschriften dieser Verordnung hinausgehende Maßnahmen vorschreiben.
-(2) Die zuständige Behörde kann andere als in dieser Verordnung vorgeschriebene Vorkehrungen oder Abweichungen von den Vorschriften dieser Verordnung zulassen, sofern dies aus Gründen der Optimierung zweckmäßig ist.
-
-## § 44
-<!-- {"label":"§ 44","id":"NOR40199623","since":"2018-02-06"} -->
-
+**Übergangsbestimmungen, Inkrafttreten und Außerkrafttreten**
 **Übergangsbestimmungen**
 § 44. (1) Der vor Inkrafttreten dieser Verordnung bewilligte Betrieb von radiologischen Geräten und Umgang mit radioaktiven Stoffen darf in Räumen, die den Bestimmungen dieser Verordnung hinsichtlich der Ortsdosiswerte außerhalb dieser Räume gemäß Anlage 3 nicht entsprechen, weitergeführt werden. Dabei sind jedoch die vor Inkrafttreten dieser Verordnung geltenden Beschränkungen hinsichtlich der erwähnten Ortsdosiswerte einzuhalten.
 (2) Zum Zeitpunkt des Inkrafttretens dieser Verordnung anhängige Bewilligungsverfahren sind nach den zum Zeitpunkt der Antragstellung geltenden Bestimmungen abzuhandeln.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40199624","since":"2018-02-06"} -->
+<!-- {"label":"§ 45","id":"NOR40225763","since":"2020-08-01","amended_by":"BGBl. II Nr. 353/2020"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 45. (1) Diese Verordnung tritt mit 6. Februar 2018 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Medizinische Strahlenschutzverordnung, BGBl. II Nr. 409/2004, zuletzt geändert durch die Verordnung BGBl. II Nr. 197/2010, außer Kraft.
+(3) Die §§ 2 Z 6, 27 und 28, 9 Abs. 2 und 3, der Entfall des § 10 samt Überschrift, die §§ 16 Abs. 4, 18 Abs. 4, 26 Abs. 1 Z 2 und 3 sowie Abs. 4, die §§ 36 Abs. 3, 39 Abs. 1, 2, 4 Z 1 und Abs. 5, die Überschrift zum 17. Abschnitt, der Entfall des § 43 samt Überschrift, Anlage 1, Anlage 2 und Anlage 3 in der Fassung der Verordnung BGBl. II Nr. 353/2020 treten mit 1. August 2020 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40199626","since":"2018-02-06"} -->
+<!-- {"label":"Anl. 1","id":"NOR40225764","since":"2020-08-01","amended_by":"BGBl. II Nr. 353/2020"} -->
 
 **Anlage 1**
 **Diagnostische Referenzwerte**
@@ -537,8 +522,7 @@ Diagnostische Referenzwerte sind keine Grenzwerte für die Patientendosis und ge
 **Diagnostische Referenzwerte für Röntgenuntersuchungen und interventionelle Eingriffe**
 Diagnostische Referenzwerte für Röntgenuntersuchungen und interventionsradiologische Eingriffe sind obere Dosiswerte, die im Mittel nicht beständig überschritten werden dürfen.
 Zur Kontrolle der Einhaltung der diagnostischen Referenzwerte sind – ausgenommen Mammografie – die Mittelwerte der Dosis von mindestens zehn nicht selektierten Personen heranzuziehen.
-Bei Erwachsenen kann die Auswahl auf Personen mit einer Masse von etwa 50 bis 90 kg eingeschränkt werden. Bei Kindern können auch Dosiswerte von Kindern herangezogen werden, deren Alter nicht einem der in den Tabellen 7 bis 9 angeführten Alter entspricht. Diese Werte sind dann jeweils zur Kontrolle der Einhaltung des für das nächsthöhere Alter festgelegten diagnostischen Referenzwertes heranzuziehen.
-Bei selten durchgeführten Untersuchungen oder Eingriffen ist zur Kontrolle der Einhaltung auch eine geringere Personenanzahl ausreichend, wobei bei Erwachsenen Personen mit einer Masse von etwa 75 kg auszuwählen sind. Bei Kindern ist in solchen Fällen anstatt des Alters die Masse als Zuordnungskriterium heranzuziehen. Dabei ist bei Kindern mit Massen, die zwischen den durchschnittlichen Massen für bestimmte Alter gemäß Tabelle 10 liegen, als diagnostischer Referenzwert jener für das nächsthöhere Alter heranzuziehen.
+Bei Erwachsenen kann die Auswahl auf Personen mit einer Masse von etwa 50 bis 90 kg eingeschränkt werden. Bei Kindern können auch Dosiswerte von Kindern herangezogen werden, deren Alter nicht einem der in den Tabellen 7 bis 9 angeführten Alter entspricht. Diese Werte sind dann jeweils zur Kontrolle der Einhaltung des für das nächsthöhere Alter festgelegten diagnostischen Referenzwertes heranzuziehen. Bei selten durchgeführten Untersuchungen oder Eingriffen ist zur Kontrolle der Einhaltung auch eine geringere Personenanzahl ausreichend, wobei bei Erwachsenen Personen mit einer Masse von etwa 75 kg auszuwählen sind. Bei Kindern ist in solchen Fällen anstatt des Alters die Masse als Zuordnungskriterium heranzuziehen. Dabei ist bei Kindern mit Massen, die zwischen den durchschnittlichen Massen für bestimmte Alter gemäß Tabelle 10 liegen, als diagnostischer Referenzwert jener für das nächsthöhere Alter heranzuziehen.
 Für die Mammografie hat die Kontrolle der Einhaltung unter Verwendung eines Schwächungskörpers (45 mm oder 50 mm PMMA) mit den routinemäßigen Aufnahmeparametern für eine auf 53 mm bzw. 60 mm komprimierte Brust zu erfolgen.
 Die Dosiswerte sind entweder direkt bei den Untersuchungen oder Eingriffen beziehungsweise Expositionen des Schwächungskörpers zu messen oder anhand von Gerätedaten und den jeweils verwendeten Expositionsparametern zu berechnen. In der Mammografie sind der Ermittlung der mittleren Parenchymdosis aus der gemessenen beziehungsweise berechneten Eingangsdosis die in Tabelle 6 angeführten Prozentsätze zugrunde zu legen. Werden in Tabelle 6 nicht angeführte Anoden-Filter-Kombinationen verwendet, sind die entsprechenden Prozentsätze zu ermitteln und zur Berechnung der mittleren Parenchymdosis zu verwenden.
 Für Röntgenaufnahmen ist die Kontrolle der Einhaltung für eine der beiden in den Tabellen 1 und 7 angeführten Dosisgrößen ausreichend.
@@ -560,13 +544,15 @@ Die Kontrollen der Einhaltung der diagnostischen Referenzwerte sind für alle ve
 | Videoschluckakt | 940 |
 **Tabelle 3: Diagnostische Referenzwerte für CT-Untersuchungen bei Erwachsenen**
 | CT-Untersuchung | Dosis-Längen-Produkt [mGy·cm] |
-| Hirnschädel (pro Scanserie) | 1100 |
+| Hirnschädel (Blutung, Ischämie, Tumor; pro Scanserie) | 930 |
 | NNH (Sinusitis) | 90 |
-| Thorax (Entzündung, Raumforderung, Pulmonalembolie; eine Kontrastmittelserie) | 400 |
-| Abdomen (Raumforderung Leber/Niere; pro Scanserie) | 400 |
-| Becken (pro Scanserie) | 500 |
-| Abdomen und Becken (Staging/Metastasen, akutes Abdomen; pro Scanserie) | 650 |
-| Thorax, Abdomen und Becken (Staging/Metastasen; pro Scanserie) | 800 |
+| Thorax (Entzündung, Raumforderung, Pulmonalembolie; eine Kontrastmittelserie) | 350 |
+| Kalzium-Scoring | 100 |
+| Koronarangiografie prospektiv exkl. Kalzium-Scoring | 540 |
+| Abdomen mit Becken (Staging/Metastasen, akutes Abdomen; pro Scanserie) | 580 |
+| Abdomen (Raumforderungen in Leber/Niere/Pankreas; pro Scanserie) | 400 |
+| Retroperitoneum mit Becken (Urolithiasis) | 280 |
+| Thorax, Abdomen mit Becken (Staging/Metastasen; eine durchgängige Scanserie) | 800 |
 **Tabelle 4: Diagnostische Referenzwerte für angiografische Untersuchungen und interventionsradiologische Eingriffe bei Erwachsenen**
 | Angiografie / interventionsradiologischer Eingriff | Dosis-Flächen-Produkt [cGy·cm² bzw. µGy·m²] |
 | Mechanische Thrombektomie nach Schlaganfall | 19000 |
@@ -651,26 +637,27 @@ Die Kontrollen der Einhaltung der diagnostischen Referenzwerte sind für alle ve
 | 180 | 58 |
 **Diagnostische Referenzwerte für nuklearmedizinische Untersuchungen**
 Diagnostische Referenzwerte für nuklearmedizinische Untersuchungen sind als an erwachsene Personen mit Standardmaßen zu verabreichende Aktivitäten festgelegt. Die für pädiatrische Untersuchungen zu verabreichenden Aktivitäten sind nach dem unten angeführten Dosierungsschema zu ermitteln.
-**Tabelle 11: Diagnostische Referenzwerte für nuklearmedizinische Untersuchungen bei Erwachsenen**
-| Organ / Verfahren | Radiopharmakon | Aktivität [MBq] |
-| Schilddrüse | Tc-99m-Pertechnetat I-123-Natriumiodid I-131-Natriumiodid | 110 20 370*) |
-| Skelett | Tc-99m-DPD, -MDP, -HDP | 740 |
-| Nieren | Tc-99m-MAG3, -DMSA Tc-99m-DTPA | 110 185 |
-| Herz RNV | Tl-201-Chlorid Tc-99m-Isonitrile (Zweitagesprotokoll) Tc-99m-Isonitrile (Eintagesprotokoll) Tc-99m-Erythrozyten | 110 740 1200 740 |
-| Lunge | Tc-99m-MAA, -HAS | 150 |
-| Gehirn | Tc-99m-HMPAO Tc-99m-DTPA, -Pertechnetat I-123-Benzamid, - /Dokumente/Bundesnormen/NOR40199626/image001.png -CIT | 740 740 185 |
-| Entzündungen, Tumordiagnostik | Tc-99m-HIG, -MAK, -Granulozyten Tc-99m-Nanokoll Tc-99m-Isonitrile Ga-67-Citrat | 740 500 740 185 |
-| Nebennieren | I-123-MIBG I-131-Norcholesterol | 200 40 |
-| Nebenschilddrüse | Tc-99m-Isonitrile | 740 |
+**Tabelle 11: Diagnostische Referenzwerte für nuklearmedizinische Untersuchungen bei Erwachsenen (Planare Aufnahmen und SPECT)**
+| Körperregion/Indikation | Radiopharmakon | Aktivität [MBq] |
+| Hirn | I-123-Ioflupan | 185 |
 | Speicheldrüsen | Tc-99m-Pertechnetat | 110 |
-| Lymphabfluss | Tc-99m-Nanokoll | 2 x 60 |
-| Leber | Tc-99m-markierte Tracer (IDA, ...) | 200 |
-| Magen | Tc-99m markierter Brei | 110 |
-| Blutung, Blutpool | Tc-99m-markierte Erythrozyten | 740 |
-| Rezeptoren | In-111-Octreotide | 200 |
-| PET | F-18-FDG | 400 |
-________________
-*) Für Patientinnen/Patienten mit Thyrogen-Stimulation; für andere Patientinnen/Patienten sind niedrigere Aktivitäten ausreichend
+| Schilddrüse | Tc-99m-Pertechnetat | 75 |
+| Schilddrüse Ganzkörper | I-131-Natriumiodid | 1851) |
+| Nebenschilddrüse | Tc-99m-Isonitrile | 460 |
+| Herz Perfusion | Tc-99m-Isonitrile (Eintageprotokoll) | total: 1100 |
+| Herz Perfusion/Vitalität | Tl-201-Chlorid | 100 |
+| Lunge Perfusion | Tc-99m Makroaggregate | 1302) |
+| Nieren | Tc-99m-MAG3/EC, -DMSA | 110 |
+| Nebennieren | I-123-MIBG | 200 |
+| Blutungsquelle | Tc-99m-Pertechnetat, -Erythrozyten | 740 |
+| Skelett | Tc-99m-Bisphosphonate | 650 |
+1) 370 MBq bei Patientinnen/Patienten mit Thyrogen-Stimulation
+2) bei vorangegangener Inhalation
+**Tabelle 11a: Diagnostische Referenzwerte für nuklearmedizinische Untersuchungen bei Erwachsenen (PET)**
+| Körperregion/Indikation | Radiopharmakon | Aktivität [MBq] |
+| Hirn | F-18-FDG F-18-Tyrosin | 180 250 |
+| Herz | F-18-FDG | 300 |
+| Tumor | F-18-FDG F-18-Cholin Ga-68 Somatostatinrezeptorantagonist Ga-68-PSMA | 280 250 150 150 |
 **Dosierungsschema für pädiatrische Untersuchungen**
 Grundsätzlich ergibt sich die für eine pädiatrische Untersuchung zu verabreichende Aktivität als Produkt einer Grundaktivität und eines Multiplikators.
 Für die Ermittlung sind der dem Gewicht des Kindes und der Klasse des verwendeten Radiopharmakons entsprechende Multiplikator der Tabelle 12, die Klasse und die Grundaktivität für das verwendete Radiopharmakon sowie die betreffende Untersuchung der Tabelle 13 zu entnehmen.
@@ -687,10 +674,10 @@ Ist die so ermittelte Aktivität geringer als die in Tabelle 13 angeführte Mind
 | 16 | 2,53 | 4,00 | 6,33 | 46 | 4,65 | 10,00 | 21,00 |
 | 18 | 2,71 | 4,43 | 7,33 | 48 | 4,77 | 10,29 | 22,00 |
 | 20 | 2,88 | 4,86 | 8,33 | 50 | 4,88 | 10,71 | 23,00 |
-| 22 | 3,06 | 5,29 | 9,33 | 52 - 54 | 5,00 | 11,29 | 24,67 |
-| 24 | 3,18 | 5,71 | 10,00 | 56 - 58 | 5,24 | 12,00 | 26,67 |
-| 26 | 3,35 | 6,14 | 11,00 | 60 - 62 | 5,47 | 12,71 | 28,67 |
-| 28 | 3,47 | 6,43 | 12,00 | 64 - 66 | 5,65 | 13,43 | 31,00 |
+| 22 | 3,06 | 5,29 | 9,33 | 52 – 54 | 5,00 | 11,29 | 24,67 |
+| 24 | 3,18 | 5,71 | 10,00 | 56 – 58 | 5,24 | 12,00 | 26,67 |
+| 26 | 3,35 | 6,14 | 11,00 | 60 – 62 | 5,47 | 12,71 | 28,67 |
+| 28 | 3,47 | 6,43 | 12,00 | 64 – 66 | 5,65 | 13,43 | 31,00 |
 | 30 | 3,65 | 6,86 | 13,00 | 68 | 5,77 | 14,00 | 32,33 |
 **Tabelle 13: Grund- und Mindestaktivität sowie Klassenzuteilung für verschiedene Radiopharmaka und Untersuchungen**
 | Radiopharmakon | Klasse | Grundaktivität [MBq] (nur für Berechnungszwecke) | Mindestaktivität [MBq] |
@@ -735,7 +722,7 @@ Ist die so ermittelte Aktivität geringer als die in Tabelle 13 angeführte Mind
 | Tc-99m TECHNEGAS (Lungenventilation) | B | 49,0 | 100 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40199627","since":"2018-02-06"} -->
+<!-- {"label":"Anl. 2","id":"NOR40225765","since":"2020-08-01","amended_by":"BGBl. II Nr. 353/2020"} -->
 
 **Anlage 2**
 **Strahlenschutzausbildung für anwendende Fachkräfte und die an den praktischen Aspekten medizinisch-radiologischer Verfahren beteiligten Personen gemäß § 9 Abs. 2**
@@ -784,17 +771,43 @@ Die Grundausbildung ist Voraussetzung für eine spezielle Ausbildung nach Z 2, 3
   - – Optimierung von Bildqualität und Dosis
   - – Qualitätssicherung
   - – Demonstration der Abhängigkeit der Bildqualität von der Dosis
+**7. Ausbildung für die Nuklearmedizin in der Dauer von mindestens acht Stunden**
+- – Offene radioaktive Stoffe
+- – Strahlenbiologie und Strahlenrisiko
+- – Rechtliche Grundlagen
+- – Überweisungsleitlinien für die medizinische Bildgebung
+- – Klinische Kontrollen
+- – Grundlagen der Nuklearmedizin-Geräte
+- – Bildqualität
+- – Dosisgrößen
+- – Qualitätssicherung
+- – Diagnostische Referenzwerte für nuklearmedizinische Untersuchungen
+- – Schutzmaßnahmen für Personal und Patientinnen/Patienten unter Berücksichtigung von Kindern, Erwachsenen und Schwangeren
+- – Nachweis einer Kontamination, Dekontaminierung
+**8. Ausbildung für die Strahlentherapie in der Dauer von mindestens acht Stunden**
+- – Strahlenbiologie und Strahlenrisiko
+- – Rechtliche Grundlagen
+- – Klinische Kontrollen
+- – Umschlossene radioaktive Quellen für Therapie
+- – Grundlagen der Strahlentherapie-Geräte
+- – Dosisgrößen
+- – Qualitätssicherung
+- – Schutzmaßnahmen für Personal und Patientinnen/Patienten unter Berücksichtigung von Kindern, Erwachsenen und Schwangeren
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40199628","since":"2018-02-06"} -->
+<!-- {"label":"Anl. 3","id":"NOR40225766","since":"2020-08-01","amended_by":"BGBl. II Nr. 353/2020"} -->
 
 **Anlage 3**
-**Höchstzulässige Ortsdosis außerhalb von Strahlenanwendungsräumen und Räumen, in denen mit radioaktiven Stoffen umgegangen wird**
-| Ort | Höchstzulässige Ortsdosis |
-| Orte, an denen sich längere Zeit nur strahlenexponierte Arbeitskräfte aufhalten können | 20 µSv pro Woche 1, 2 |
-| Orte, an denen sich nicht strahlenexponierte Arbeitskräfte im Rahmen ihrer Arbeit und durch die Bewilligungsinhaberin/den Bewilligungsinhaber kontrollierbar aufhalten können | 20 µSv pro Woche 2 |
-| Orte, an denen sich Einzelpersonen der Bevölkerung dauernd oder durch die Bewilligungsinhaberin/den Bewilligungsinhaber nicht kontrollierbar aufhalten können | 20 µSv pro Woche |
-_____________
-1) Die zuständige Behörde kann im Einzelfall unter Berücksichtigung des Optimierungsprinzips Ausnahmen davon zulassen.
-2) Bei Mehrschichtbetrieb sind entsprechend höhere Ortsdosen zulässig, sofern die Arbeitskräfte sich im Jahresmittel jeweils nur während einer Schicht am betreffenden Ort aufhalten.
-Für die Ermittlung der erforderlichen Abschirmungen können entsprechende technische Normen verwendet werden.
+**Meldepflichtige Ereignisse gemäß § 16 Abs. 4**
+Folgende Ereignisse unterliegen jedenfalls der Meldepflicht gemäß § 16 Abs. 4:
+- – jede Personen- oder Körperteilverwechslung, sofern durch die Verwechslung eine zusätzliche effektive Dosis von mehr als 20 Millisievert verursacht wurde
+- – jede Wiederholung einer Untersuchung, sofern sie nicht medizinisch begründet war und die dadurch verursachte effektive Dosis mehr als 20 Millisievert betragen hat
+- – jedes Auftreten einer deterministischen Wirkung, die für die betreffende Untersuchung oder Behandlung nicht zu erwarten war
+- – jede nicht ärztlich verordnete Abweichung der Gesamtdosis im Zielvolumen oder am Referenzpunkt um mehr als zehn Prozent von der im Bestrahlungsplan festgelegten Dosis, sofern die Abweichung mehr als vier Gray beträgt
+- – jede Abweichung der mittleren Gesamtdosis um mehr als zehn Prozent von der festgelegten mittleren Dosis im Zielvolumen
+- – jede Abweichung von der im Bestrahlungsplan festgelegten Gesamtbehandlungszeit um mehr als eine Woche, sofern die Abweichung nicht durch die behandelte Person bedingt ist
+- – jede Personen- oder Bestrahlungsplanverwechslung mit klinisch signifikanten Auswirkungen
+- – jede durch die Verabreichung radioaktiver Stoffe zu diagnostischen Zwecken verursachte Überschreitung der vorgesehenen effektiven Dosis um mehr als 20 Millisievert oder einer OrganÄquivalentdosis um mehr als 100 Millisievert
+- – jede Abweichung der zu therapeutischen Zwecken verabreichten Gesamtaktivität von der vorgesehenen Aktivität um mehr als 15 Prozent
+- – jede Verabreichung eines nicht für die betreffende Person vorgesehenen Radiopharmakons
+- – jede Kontamination einer Patientin/eines Patienten, einer Betreuungs- oder Begleitperson oder einer Probandin/eines Probanden durch einen radioaktiven Stoff sowie jede sonstige unfallbedingte medizinische Exposition solcher Personen, sofern dadurch eine effektive Dosis von mehr als 20 Millisievert oder eine Organ-Äquivalentdosis von mehr als 100 Millisievert verursacht wurde
