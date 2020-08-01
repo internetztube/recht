@@ -154,11 +154,10 @@ zu informieren.
 (3) Sofern vorhanden, ist die bisherige Wertentwicklung des Kapitalanlagefonds in der fondsgebundenen Lebensversicherung oder des Referenzwerts in der indexgebundenen Lebensversicherung grafisch zumindest über einen Zeitraum von fünf Jahren darzustellen. Hierbei hat ein deutlicher Hinweis auf die Unverbindlichkeit zu erfolgen und darauf, dass die Wertenwicklung der Vergangenheit keine verlässlichen Rückschlüsse auf die zukünftige Entwicklung zulässt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40223455","since":"2020-06-01","amended_by":"BGBl. II Nr. 227/2020"} -->
+<!-- {"label":"§ 14","id":"NOR40219362","since":"2020-08-01","amended_by":"BGBl. II Nr. 353/2019"} -->
 
 **Modellrechnung**
-§ 14. (1) Die Darstellung der Leistungen des Versicherungsunternehmens im Rahmen der Modellrechnung gemäß § 135c Abs. 2 VAG 2016 hat auf Basis einer angenommenen Wertentwicklung von 3 %, 0 % und -3 % sowie optional wählbarer Prozentsätze zu erfolgen. Den zusätzlich gewählten Prozentsätzen dürfen keine irreführenden Annahmen zugrunde gelegt werden.
-(2) Soweit das Versicherungsunternehmen glaubhaft machen kann, dass dies auf Grund der COVID-19-Krisensituation erforderlich ist, kann abweichend von Abs. 1 die Darstellung der Leistungen des Versicherungsunternehmens im Rahmen der Modellrechnung gemäß § 135c Abs. 2 VAG 2016 auf Basis einer angenommenen Wertentwicklung von 2 %, 0% und -2 % sowie optional frei wählbarer Prozentsätze erfolgen. Die zusätzlich gewählten Prozentsätze dürfen die durchschnittliche Performance der zugrundeliegenden Kapitalanlagefonds oder des zugrundeliegenden Referenzwerts der letzten fünf Jahre nicht übersteigen. Liegt die Auflage des Fonds weniger als fünf Jahre zurück, ist ein vergleichbarer Kapitalanlagefonds oder Referenzwert heranzuziehen. Die Information gemäß § 135c Abs. 1 Z 6 VAG 2016 hat in diesem Fall abweichend von § 2 Abs. 5 gemäß Anlage 1 in der Fassung des Art. 2 der Verordnung BGBl. II Nr. 247/2018 zu erfolgen; im Übrigen bleibt § 2 Abs. 5 anwendbar.
+§ 14. Die Darstellung der Leistungen des Versicherungsunternehmens im Rahmen der Modellrechnung gemäß § 135c Abs. 2 VAG 2016 hat auf Basis einer angenommenen Wertentwicklung von 3 %, 0 % und -3 % sowie optional wählbarer Prozentsätze zu erfolgen. Den zusätzlich gewählten Prozentsätzen dürfen keine irreführenden Annahmen zugrunde gelegt werden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40207663","since":"2018-10-01"} -->
