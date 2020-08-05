@@ -23,13 +23,13 @@ language_status: "official"
 (2) Auf Stiftungen und Fonds für Zwecke einer gesetzlich anerkannten Kirche oder Religionsgesellschaft finden die Bestimmungen dieses Gesetzes nur dann Anwendung, wenn diese Stiftungen oder Fonds zu ihrer Errichtung, Abänderung, Auflösung oder Verwaltung nach den für diese gesetzlich anerkannte Kirche oder Religionsgesellschaft geltenden Bestimmungen der staatlichen Genehmigung bedürfen oder der staatlichen Aufsicht unterliegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40019900","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
+<!-- {"label":"§ 2","id":"LBG40022674","since":"2020-08-05","amended_by":"LGBl. Nr. 52/2020"} -->
 
 **Begriffsbestimmungen**
 **§ 2**
 **Stiftungen**
 (1) Stiftungen im Sinne dieses Gesetzes sind durch Willenserklärung des Stifters dauernd gewidmete Vermögen mit Rechtspersönlichkeit, deren Erträgnisse der Erfüllung gemeinnütziger oder mildtätiger Zwecke dienen.
-(3) Gemeinnützig im Sinne dieses Gesetzes sind solche Zwecke, durch deren Erfüllung die Allgemeinheit im Sinne des § 35 Abs. 2 der Bundesabgabenordnung - BAO, BGBl. Nr. 194/1961, in der Fassung des Gesetzes BGBl. I Nr. 136/2017, gefördert wird.
+(2) Gemeinnützig im Sinne dieses Gesetzes sind solche Zwecke, durch deren Erfüllung die Allgemeinheit im Sinne des § 35 Abs. 2 der Bundesabgabenordnung - BAO, BGBl. Nr. 194/1961, in der Fassung des Gesetzes BGBl. I Nr. 23/2020, gefördert wird.
 (3) Mildtätig (humanitär, wohltätig) im Sinne dieses Gesetzes sind solche Zwecke, die darauf gerichtet sind, hilfsbedürftige Personen zu unterstützen.
 
 ## § 3
@@ -100,13 +100,13 @@ das Fondsvermögen zur Erfüllung des Fondszwecks hinreichend ist.
 (4) Mit dem Eintritt der Rechtskraft dieses Bescheides erlangt die Stiftung Rechtspersönlichkeit.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12005418","since":"1995-06-27"} -->
+<!-- {"label":"§ 9","id":"LBG40022675","since":"2020-08-05","amended_by":"LGBl. Nr. 52/2020"} -->
 
 **§ 9**
 **Stiftungskurator**
 (1) Für Stiftungen, deren Errichtung als zulässig erklärt wurde, hat die Behörde einen Stiftungskurator zu bestellen. Die Bestellung bedarf des ausdrücklichen Einverständnisses der hiefür vorgesehenen Person.
 (2) Zum Stiftungskurator ist die in der Stiftungserklärung vorgeschlagene Person zu bestellen. Liegt ein solcher Vorschlag nicht vor oder stimmt die vorgeschlagene Person der Bestellung nicht zu, so ist der Stiftungskurator aus dem Kreis der allenfalls vom Stifter für eine erstmalige Bestellung der Stiftungsorgane namhaft gemachten Personen unter Bedachtnahme auf die Reihenfolge ihrer Nennung und ihrer Eignung zu bestellen.
-(3) Liegen auch Vorschläge für die Bestellung der Stiftungsorgane nicht vor oder stimmen die vorgeschlagenen Personen der Bestellung zum Stiftungskurator nicht zu, so kann die Behörde auch andere eigenberechtigte und geeignete Personen zum Stiftungskurator bestellen.
+(3) Liegen auch Vorschläge für die Bestellung der Stiftungsorgane nicht vor oder stimmen die vorgeschlagenen Personen der Bestellung zum Stiftungskurator nicht zu, so kann die Behörde auch andere entscheidungsfähige und geeignete Personen zum Stiftungskurator bestellen.
 (4) Dem Stiftungskurator obliegen:
 - 1. die vorläufige Verwaltung der Stiftung, insbesondere die Erhaltung des Stiftungsvermögens;
 - 2. die vorläufige Vertretung der Stiftung;
@@ -160,23 +160,23 @@ des Stiftungsvermögens, den durch die Stiftung begünstigten Personenkreis sowi
 (8) Mit der Genehmigung der Stiftungssatzung darf die Stiftung für die Erfüllung des Stiftungszwecks tätig werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12005422","since":"1995-06-27"} -->
+<!-- {"label":"§ 13","id":"LBG40022676","since":"2020-08-05","amended_by":"LGBl. Nr. 52/2020"} -->
 
 **§ 13**
 **Stiftungsorgane**
 (1) Den Stiftungsorganen obliegt die Verwaltung der Stiftung, insbesondere die Erhaltung des Stammvermögens und die Erfüllung des Stiftungszwecks, sowie die Vertretung der Stiftung. Die Stiftungsorgane sind verpflichtet, ihre Aufgaben unter Beachtung dieses Gesetzes und der Stiftungssatzung ordentlich und gewissenhaft zu besorgen.
-(2) Zu Stiftungsorganen dürfen nur Personen bestellt werden, die eigenberechtigt und geeignet sind und sich mit ihrer Bestellung ausdrücklich als einverstanden erklärt haben. Dies gilt bei Bestellung einer juristischen Person zum Stiftungsorgan auch für die zur Vertretung dieser juristischen Person berufenen physischen Personen. Behördenorgane, die mit der Aufsicht über eine Stiftung betraut sind, dürfen nicht zu Stiftungsorganen dieser Stiftung bestellt werden.
+(2) Zu Stiftungsorganen dürfen nur Personen bestellt werden, die entscheidungsfähig und geeignet sind und sich mit ihrer Bestellung ausdrücklich als einverstanden erklärt haben. Dies gilt bei Bestellung einer juristischen Person zum Stiftungsorgan auch für die zur Vertretung dieser juristischen Person berufenen physischen Personen. Behördenorgane, die mit der Aufsicht über eine Stiftung betraut sind, dürfen nicht zu Stiftungsorganen dieser Stiftung bestellt werden.
 (3) Die erstmalige Bestellung der Stiftungsorgane obliegt der Behörde. Sie hat die vom Stiftungskurator (§ 9 Abs. 4 Z 4) oder vom Stifter (§ 9 Abs. 7) vorgeschlagenen Personen zu bestellen, wenn diese die Voraussetzungen gemäß Abs. 2 erfüllen. Anderenfalls hat die Behörde dem Stiftungskurator, im Falle des § 9 Abs. 7 dem Stifter, aufzutragen, innerhalb einer von der Behörde festzusetzenden angemessenen, drei Monate nicht überschreitenden Frist andere geeignete Personen vorzuschlagen.
 (4) Jede weitere Bestellung oder Abberufung von Stiftungsorganen ist der Behörde innerhalb von zwei Wochen unter Angabe des Namens und der Adresse des Stiftungsorganes bekanntzugeben.
 (5) Die Stiftungsorgane haben Anspruch auf Ersatz der notwendigen Barauslagen. Anspruch auf eine angemessene Vergütung für ihre Tätigkeit haben die Stiftungsorgane nur aus den Erträgnissen des Stiftungsvermögens und nur insoweit, als die Vergütung in der Stiftungssatzung ausdrücklich vorgesehen ist. Die satzungsgemäße Verwendung der Erträgnisse des Stiftungsvermögens und die Zuerkennung von Stiftungsgenüssen dürfen durch die Vergütung nicht wesentlich beeinträchtigt werden. Über die Höhe der Vergütung entscheidet die Behörde.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40019904","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
+<!-- {"label":"§ 14","id":"LBG40022677","since":"2020-08-05","amended_by":"LGBl. Nr. 52/2020"} -->
 
 **§ 14**
 **Aufsicht**
 (1) Die Stiftungen unterliegen der Aufsicht der Behörde. Die Behörde hat die ordnungsgemäße Verwaltung der Stiftung, insbesondere die Verwendung des Stiftungsvermögens sowie die Erfüllung des Stiftungszwecks zu überwachen.
-(2) Das Stiftungsvermögen ist in einer dem § 446 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der Fassung des Gesetzes BGBl. I Nr. 151/2017, entsprechenden Art und Weise anzulegen, sofern die Stiftungserklärung nichts anderes bestimmt. Die Anlage ist der Behörde über Verlangen nachzuweisen.
+(2) Das Stiftungsvermögen ist in einer dem § 446 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der Fassung des Gesetzes BGBl. I Nr. 23/2020, entsprechenden Art und Weise anzulegen, sofern die Stiftungserklärung nichts anderes bestimmt. Die Anlage ist der Behörde über Verlangen nachzuweisen.
 (3) Rechtsgeschäfte über die Belastung oder über die Veräußerung von unbeweglichem Stiftungsvermögen bedürfen zu ihrer Rechtswirksamkeit der Genehmigung der Behörde. Die Genehmigung ist nur zu erteilen, wenn die Erfüllung des Stiftungszwecks dadurch nicht gefährdet wird.
 (4) Die Stiftung hat der Behörde bis zum 30. Juni eines jeden Jahres einen Rechnungsabschluß über das abgelaufene Kalenderjahr vorzulegen. Dieser hat mindestens die Einnahmen und Ausgaben der Stiftung sowie deren Vermögensstand zum 31. Dezember des abgelaufenen Kalenderjahres zu enthalten. Dem Rechnungsabschluß ist ein Bericht über die im abgelaufenen Kalenderjahr zur Erfüllung des Stiftungszwecks erbrachten Leistungen anzuschließen.
 (5) Den Organen der Behörde ist jederzeit Einsicht in die die Verwaltung der Stiftung betreffenden Unterlagen zu gewähren.
@@ -283,21 +283,23 @@ Satzungsänderungen, die Umwandlung oder Auflösung.
 (3) Das Register ist dauernd aufzubewahren.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40019909","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
+<!-- {"label":"§ 24","id":"LBG40022678","since":"2020-08-05","amended_by":"LGBl. Nr. 52/2020"} -->
 
 **§ 24**
 **Wirtschaftliche Eigentümer**
-(1) Wirtschaftliche Eigentümer der diesem Gesetz unterliegenden Stiftungen und Fonds sind die in § 2 Z 3 lit. b des Wirtschaftliche Eigentümer Registergesetzes, BGBl. I Nr. 136/2017, genannten Personen.
+(1) Wirtschaftliche Eigentümer der diesem Gesetz unterliegenden Stiftungen und Fonds sind die in § 2 Z 3 lit. b des Wirtschaftliche Eigentümer Registergesetzes, BGBl. I Nr. 136/2017, in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020, genannten Personen. Die nachstehenden Verweise auf das Wirtschaftliche Eigentümer Registergesetz beziehen sich auf die im ersten Satz genannte Fassung.
 (2) Die diesem Gesetz unterliegenden Stiftungen und Fonds haben die Daten über ihre wirtschaftlichen Eigentümer nach Maßgabe des § 5 des Wirtschaftliche Eigentümer Registergesetzes an die Bundesanstalt Statistik Austria zu melden.
-(3) Im Übrigen sind die §§ 1 Abs. 2 Z 16, 3, 4, 7, 12, 14, 15, 16 und 18 des Wirtschaftliche Eigentümer Registergesetzes anzuwenden. Dabei gilt § 7 Abs. 5 des Wirtschaftliche Eigentümer Registergesetzes mit der Maßgabe, dass datenschutzrechtlicher Verantwortlicher auch das Amt der Burgenländischen Landesregierung ist.
+(3) Im Übrigen sind die § 1 Abs. 2 Z 16, §§ 3, 4, 5a, 7, 12, 14, 15, 16 und 18 des Wirtschaftliche Eigentümer Registergesetzes anzuwenden. Dabei gilt § 7 Abs. 5 des Wirtschaftliche Eigentümer Registergesetzes mit der Maßgabe, dass datenschutzrechtlicher Verantwortlicher die Burgenländische Landesregierung ist.
 (4) Über Beschwerden gegen Bescheide, die nach diesem Gesetz in Verbindung mit dem Wirtschaftliche Eigentümer Registergesetz erlassen werden, entscheidet das Bundesfinanzgericht.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"LBG40019911","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
+<!-- {"label":"§ 24a","id":"LBG40022679","since":"2020-08-05","amended_by":"LGBl. Nr. 52/2020"} -->
 
 **§ 24a**
 **Umsetzung von Unionsrecht**
-Mit diesem Gesetz wird die Richtlinie 2015/849/EU des Europäischen Parlaments und des Rates zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. 2015 Nr. L 141, S. 73, umgesetzt.
+Mit diesem Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. Richtlinie 2015/849/EU zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73;
+- 2. Richtlinie 2018/843/EU zur Änderung der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung und zur Änderung der Richtlinien 2009/138/EG und 2013/36/EU, ABl. Nr. L 156 vom 19.06.2018 S. 43.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG12005434","since":"1995-06-27"} -->
@@ -319,9 +321,10 @@ Mit Inkrafttreten dieses Gesetzes treten außer Kraft:
 - 2. das Burgenländische Stiftungs-Reorganisationsgesetz, LGBl. Nr. 21/1955.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40019910","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
+<!-- {"label":"§ 27","id":"LBG40022680","since":"2020-08-05","amended_by":"LGBl. Nr. 52/2020"} -->
 
 **§ 27**
 **Inkrafttreten**
 (1) § 6 Abs. 4 und § 20 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (2) § 1 Abs. 1, § 2, § 3, § 6 Abs. 1 Z 2, § 7 Abs. 1 Z 2, § 14 Abs. 2, § 18 Abs. 3, § 20 Abs. 1 Z 3, § 21 Abs. 2, § 23 Abs. 3, § 24, § 24a in der Fassung des Gesetzes LGBl. Nr. 29/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) § 2 Abs. 3, § 9 Abs. 3, § 13 Abs. 2, § 14 Abs. 2, § 24 Abs. 1 und 3 sowie § 24a in der Fassung des Gesetzes LGBl. Nr. 52/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
