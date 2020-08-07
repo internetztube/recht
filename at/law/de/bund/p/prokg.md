@@ -110,12 +110,12 @@ language_status: "official"
 (2) Unbeschadet dessen kann die Finanzprokuratur auf Verlangen zweier oder mehrerer Mandanten an einer einvernehmlichen Lösung mitwirken oder ein Schiedsgutachten erstatten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40100755","since":"2009-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40224263","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **3. Abschnitt**
 **Aufbau der Finanzprokuratur**
 § 10. (1) Die Finanzprokuratur wird von ihrem Präsidenten geleitet, der zumindest jene Voraussetzungen zu erfüllen hat, die für die Bestellung zum Prokuraturanwalt erforderlich sind.
-(2) Im Fall seiner Verhinderung obliegt die Vertretung dem an Lebensjahren ältesten Leitenden Prokuraturanwalt.
+(2) Im Fall seiner Verhinderung obliegt die Vertretung dem an Lebensjahren ältesten Leitenden Prokuraturanwalt sofern der Präsident nicht einen anderen geeigneten Prokuraturanwalt mit seiner Vertretung betraut hat.
 (3) Die Organisation der Finanzprokuratur hat jedenfalls ein Präsidium, die notwendige Anzahl von nach sachlichen Kriterien gegliederten Geschäftsfeldern, denen jeweils ein Leitender Prokuraturanwalt vorsteht, eine für das Rechnungswesen verantwortliche Organisationseinheit sowie einen entsprechenden Sekretariats- und Hilfsdienst vorzusehen, wobei die nähere innere Organisation in einer Geschäftsverteilung durch den Präsidenten festzulegen ist.
 (4) Die Prokuraturanwälte sind vom Präsidenten den Geschäftsfeldern und dem Präsidium zuzuteilen.
 (5) Die Zuteilung der Prokuraturanwälte zu den einzelnen Geschäftsfeldern ist vom Leiter der Finanzprokuratur so vorzunehmen, dass eine möglichst gleichmäßige Auslastung aller Prokuraturanwälte erreicht werden kann.
@@ -269,7 +269,7 @@ Dem Präsidenten der Finanzprokuratur gebührt ein Fixgehalt der Funktionsgruppe
 § 24. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40179137","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 25","id":"NOR40224264","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **Inkrafttreten**
 § 25. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 23 am 1. Jänner 2009 in Kraft.
@@ -277,3 +277,4 @@ Dem Präsidenten der Finanzprokuratur gebührt ein Fixgehalt der Funktionsgruppe
 (3) § 2 Abs. 1 Z 8 bis 10 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (4) Die Tabelle in § 16 Abs. 2 und § 16 Abs. 3 treten mit dem der Kundmachung folgenden Tag in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 in Kraft.
 (5) § 16 Abs. 2 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 tritt mit 1. Jänner 2016 in Kraft.
+(6) § 6 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, tritt mit 1. Jänner 2021 in Kraft.
