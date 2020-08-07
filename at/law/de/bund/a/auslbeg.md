@@ -694,7 +694,7 @@ beschäftigt.
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40222270","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 34","id":"NOR40223616","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -743,11 +743,11 @@ beschäftigt.
 (44) § 2 Abs. 3, 11 und 13, § 3 Abs. 1, 2 und 3, § 4 Abs. 1, Abs. 3 Z 6 und Abs. 7 Z 2 und Z 6, § 4b Abs. 3, § 5 samt Überschrift, § 9 Abs. 1, § 11 Abs. 1, die Anlage B, § 12b Z 2, die Überschrift des § 18, § 18 Abs. 3, 3a, 12 und 13, § 18a samt Überschrift, § 20 Abs. 2, § 20b Abs. 4, § 20d Abs. 1, § 20e Abs. 1 und 3, § 20f samt Überschrift, § 20g, § 24 samt Überschrift sowie Anlage D, § 27 Abs. 4, § 27a Abs. 3 Z 1, § 28 Abs. 1 und 8, § 32a Abs. 11a und § 35 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2017 treten mit 1. Oktober 2017 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 30. September 2017 ereignen. § 2 Abs. 10 und § 4 Abs. 3 Z 8, Abs. 7 Z 1 und die Überschrift des Abschnitts IV treten mit Ablauf des 30. September 2017 außer Kraft. Verordnungen gemäß § 5 Abs. 1 können bereits ab dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit 1. Oktober 2017 in Kraft gesetzt werden.
 (45) § 1 Abs. 2 lit. h, § 2 Abs. 14 bis 17, § 3 Abs. 5 sowie § 4 Abs. 3 Z 6 und Abs. 7 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit 1. September 2018 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. August 2018 ereignen.
 (46) § 12b Z 1, § 13 Abs. 1,3 und 4, § 20d Abs. 5, § 27a Abs. 3 Z 1 und die Anlagen A, B, C und D in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2018 treten mit 1. Jänner 2019 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2018 ereignen.
-(46) § 27 Abs. 1 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 tritt mit 1. Jänner 2020 in Kraft.
-(Anm.: Abs. 47 wurde nicht vergeben)
+(47) § 27 Abs. 1 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 tritt mit 1. Jänner 2020 in Kraft.
 (48) § 32b samt Überschrift in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, tritt mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 (49) § 3 Abs. 5, § 18 Abs. 12, § 26, § 27 Abs. 1 und 5, § 27a Abs. 1 und 2, § 28a, § 28b, § 30 Abs. 1, § 30a, § 32a Abs. 8 und § 35 Z 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 (50) § 32c in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 30. Juni 2020 außer Kraft. Dauert die COVID-19-Krisensituation über diesen Zeitpunkt hinaus an, so ist die Bundesministerin für Arbeit, Familie und Jugend ermächtigt, das Außerkrafttreten durch Verordnung um jeweils zwei Monate, nicht jedoch über den 31. Dezember 2020 hinaus, zu verschieben.
+(51) Die §§ 5 Abs. 4, 28 Abs. 1 Z 1 lit. b und Z 4 sowie 35 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2020 treten mit 1. Juli 2020 in Kraft. Die §§ 28 Abs. 1 Z 1 lit. c und Z 5 sowie 32a samt Überschrift treten mit Ablauf des 30. Juni 2020 außer Kraft. Die für Staatsangehörige der Republik Kroatien und für Arbeitgeber mit Betriebssitz in diesem Mitgliedstaat nach diesem Bundesgesetz erteilten Berechtigungen oder Bestätigungen zur Arbeitsaufnahme verlieren mit Ablauf des 30. Juni 2020 ihre Gültigkeit.
 ________________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
