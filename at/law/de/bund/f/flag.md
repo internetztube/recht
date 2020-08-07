@@ -1182,7 +1182,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40225007","since":"2020-07-25","amended_by":"BGBl. I Nr. 71/2020"} -->
+<!-- {"label":"§ 55","id":"NOR40225712","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1257,7 +1257,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (39) § 6 Abs. 2 lit. d, Abs. 5 und Abs. 6 in der Fassung des BGBl. I Nr. 77/2018 tritt mit 1. Jänner 2016 in Kraft.
 (40) § 2 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2019 tritt mit 1. Juli 2018 in Kraft.
 (41) §§ 10a Abs. 1, 11 Abs. 1, 12 Abs. 1, 13, 14 Abs. 1, 25, 26 Abs. 4, 30e Abs. 1 und 2, 30f Abs. 2, 4 und 7, 30h Abs. 2 und 3, 30j Abs. 2, 30p Abs. 1 und 3, 31c Abs. 2, 3 und 4, 31d Abs. 4, 31e, 43 Abs. 1, 44 Abs. 2 sowie 46a Abs. 1, Abs. 2 Z 3 und 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
-(Anm.: Abs. 42 wurde nicht vergeben)
+(42) §§ 5 Abs. 1 und 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2020 treten mit 1. Jänner 2020 in Kraft und sind erstmals in Bezug auf das Kalenderjahr 2020 anzuwenden.
 (43) §§ 5 Abs. 1 und 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 sind nur in Bezug auf das Kalenderjahr 2020 anzuwenden.
 (44) § 38a Abs. 3 sowie 5 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Veröffentlichung dieses Bundesgesetzes folgenden Tag in Kraft.
 (45) §§ 2 Abs. 9 und 6 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2020 treten mit 1. März 2020 in Kraft.
