@@ -11565,10 +11565,10 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 (7) (Verfassungsbestimmung) Die Anpassung für das Kalenderjahr 2020 von Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, darf die Erhöhung nach Abs. 1 unter Heranziehung des Gesamtpensionseinkommens (Abs. 2) nicht überschreiten.
 
 ## § 729
-<!-- {"label":"§ 729","id":"NOR40219001","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 729","id":"NOR40223711","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **Schlussbestimmung zu Art. 9 des Bundesgesetzes BGBl. I Nr. 104/2019**
-§ 729. Die §§ 41a Abs. 1 und 2, 67a Abs. 4 Z 2 lit. a, 111a Abs. 1, 351j Abs. 2, 360 Abs. 7 und 412c Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 treten mit 1. Juli 2020 in Kraft.
+§ 729. Die §§ 67a Abs. 4 Z 2 lit. a, 111a Abs. 1, 351j Abs. 2, 360 Abs. 7 und 412c Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 treten mit 1. Jänner 2021 in Kraft.
 
 ## § 730
 <!-- {"label":"§ 730","id":"NOR40219003","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
@@ -11676,6 +11676,12 @@ Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (4) § 735 Abs. 4 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2020 tritt rückwirkend mit 6. Mai 2020 in Kraft.
 (5) § 735 Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2020 tritt mit 1. Juni 2020 in Kraft.
 (6) § 735 Abs. 2a in der Fassung der Z 1d in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2020 tritt mit 1. Juni 2020 in Kraft und ist auf COVID-19-Risiko-Atteste anzuwenden, die ab diesem Zeitpunkt ausgestellt werden.
+
+## § 738
+<!-- {"label":"§ 738","id":"NOR40223713","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
+
+**Schlussbestimmung zu Art. 20 des Bundesgesetzes BGBl. I Nr. 99/2020**
+§ 738. § 111 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit 1. Jänner 2021 in Kraft. § 733 Abs. 7 bis 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit 1. Juni 2020 in Kraft.
 
 ## § 739
 <!-- {"label":"§ 739","id":"NOR40225016","since":"2020-07-25","amended_by":"BGBl. I Nr. 73/2020"} -->

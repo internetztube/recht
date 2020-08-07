@@ -456,15 +456,16 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 - d) soweit sie nach § 48b Abs. 3 befugt ist.
 
 ## § 48b
-<!-- {"label":"§ 48b","id":"NOR40218797","since":"2019-12-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 48b","id":"NOR40224282","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
 
-§ 48b. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter § 4 Abs. 4 ASVG fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens den örtlich zuständigen Gebietskrankenkassen mitzuteilen.
+§ 48b. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter § 4 Abs. 4 ASVG fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens der Österreichischen Gesundheitskasse mitzuteilen.
 (2) Die Abgabenbehörden sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu einem begründeten Verdacht gelangen, dass eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher oder berufsrechtlicher Vorschriften oder eine Übertretung der vorgeschriebenen Auflagen für die Zulassung oder Bewilligung einer Probe- oder Überstellungsfahrt oder eine widerrechtliche Verwendung von Kraftfahrzeugen und Anhängern mit ausländischem Kennzeichen vorliegt.
 (2a) Die Abgabenbehörden, an die aufgrund von § 18 Abs. 11 und 12 UStG 1994 Aufzeichnungen übermittelt worden sind, dürfen diese den Abgabenbehörden der Länder und Gemeinden, die mit der Erhebung von Abgaben auf die Nächtigung betraut sind, in jenem Umfang übermitteln, der für den Vollzug der jeweiligen Abgabe erforderlich ist. Voraussetzung ist, dass die jeweilige Abgabenbehörde
 - 1. eine entsprechende Anfrage gestellt hat,
 - 2. bestätigt hat, dass die zu übermittelnden Daten für Zwecke der Abgabenerhebung erforderlich sind und
 - 3. sich verpflichtet hat, die Kosten für die Datenaufbereitung und –übermittlung anteilig zu tragen.
 Der Bundesminister für Finanzen hat mit Verordnung den Ablauf sowie den ersten Einsatzzeitpunkt der Anfragestellung und der Datenübermittlung, sowie die Berechnung und Entrichtung der zu tragenden Kosten zu bestimmen.
+(2b) Die Abgabenbehörden sind berechtigt, den Finanzstrafbehörden für Zwecke der Sicherung, Einhebung und Einbringung der Geldstrafen und Wertersätze sowie im Finanzstrafverfahren angefallener sonstiger Geldansprüche Daten zu übermitteln.
   - (3) 1. Der Bundesminister für Finanzen ist zur Übermittlung des bei der Stammzahlenregisterbehörde gemäß § 10 Abs. 2 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016, angeforderten verschlüsselten bereichsspezifischen Personenkennzeichens Zustellungen (vbPK-ZU) an
     - a) einen Verantwortlichen des öffentlichen Bereichs (§ 26 Abs. 1 des Datenschutzgesetzes, BGBl. I Nr. 165/1999 – DSG),
     - b) einen zugelassenen Zustelldienst (§ 30 des Zustellgesetzes – ZustG),
@@ -473,10 +474,10 @@ Der Bundesminister für Finanzen hat mit Verordnung den Ablauf sowie den ersten 
 berechtigt. Voraussetzung dafür ist, dass der Bundesminister für Finanzen zur Anforderung und Übermittlung des vbPK-ZU unter Verwendung der einem Teilnehmer an FinanzOnline von den Abgabenbehörden gemäß § 1 der FinanzOnline-Verordnung 2006 – FOnV 2006, BGBl. II Nr. 97/2006, in der Fassung der Verordnung BGBl. II Nr. 46/2016, erteilten Teilnehmeridentifikation, Benutzeridentifikation und des persönlichen Passworts in der dafür vorgesehenen Weise elektronisch aufgefordert wurde.
 (Anm.: Z 2 aufgehoben durch Art. 7 Z 1 lit. a, BGBl. I Nr. 104/2018)
   - 3. Im Zug einer elektronischen Zustellung kann der Bundesminister für Finanzen dem Betreiber eines Anzeigemoduls die in den Datenbeständen der Finanzverwaltung aktuell erfassten elektronischen Verständigungsadressen des Empfängers übermitteln.
-- 4. Wird ein Dokument über FinanzOnline elektronisch zugestellt, hat der Bundesminister für Finanzen zum Zweck der Anzeige der das Dokument beschreibenden Daten und der Abholung des Dokuments im Anzeigemodul (§ 37b ZustG) nach Maßgabe der technischen Voraussetzungen dem Betreiber des Anzeigemoduls die das Dokument beschreibenden Daten sowie die elektronische Information für die technische Möglichkeit der elektronischen identifizierten und authentifizierten Abholung des Dokuments zu übermitteln und die Anzeige des Dokuments direkt an zur Abholung berechtigte Personen zuzulassen. In diesem Fall gilt Folgendes:
-  - a) Zur Abholung berechtigte Personen sind der Empfänger und, soweit dies nicht ausgeschlossen worden ist, eine zur Empfangnahme bevollmächtigte Person.
-  - b) Der Betreiber des Anzeigemoduls ist gesetzlicher Auftragsverarbeiter im Sinn des Art. 4 Z 8 DSGVO für den Bundesminister für Finanzen insbesondere zum Zweck der Identifikation und Authentifikation von zur Abholung berechtigten Personen.
-  - c) Das Anzeigemodul hat sämtliche Daten über die Abholung durch den Empfänger zu protokollieren und an den Bundesminister für Finanzen elektronisch zu übermitteln.
+  - 4. Wird ein Dokument über FinanzOnline elektronisch zugestellt, hat der Bundesminister für Finanzen zum Zweck der Anzeige der das Dokument beschreibenden Daten und der Abholung des Dokuments im Anzeigemodul (§ 37b ZustG) nach Maßgabe der technischen Voraussetzungen dem Betreiber des Anzeigemoduls die das Dokument beschreibenden Daten sowie die elektronische Information für die technische Möglichkeit der elektronischen identifizierten und authentifizierten Abholung des Dokuments zu übermitteln und die Anzeige des Dokuments direkt an zur Abholung berechtigte Personen zuzulassen. In diesem Fall gilt Folgendes:
+    - a) Zur Abholung berechtigte Personen sind der Empfänger und, soweit dies nicht ausgeschlossen worden ist, eine zur Empfangnahme bevollmächtigte Person.
+    - b) Der Betreiber des Anzeigemoduls ist gesetzlicher Auftragsverarbeiter im Sinn des Art. 4 Z 8 DSGVO für den Bundesminister für Finanzen insbesondere zum Zweck der Identifikation und Authentifikation von zur Abholung berechtigten Personen.
+    - c) Das Anzeigemodul hat sämtliche Daten über die Abholung durch den Empfänger zu protokollieren und an den Bundesminister für Finanzen elektronisch zu übermitteln.
 
 ## § 48c
 <!-- {"label":"§ 48c","id":"NOR40104633","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -3055,7 +3056,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40225603","since":"2020-07-25","amended_by":"BGBl. I Nr. 96/2020"} -->
+<!-- {"label":"§ 323","id":"NOR40225715","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -3130,10 +3131,10 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 - 2. § 48b Abs. 3 Z 2 und § 99 außer Kraft (Anm. 1).
 (62) § 48, § 118 Abs. 9, § 205a Abs. 2a, § 212a Abs. 2a, 5a, 7 und 9, § 230 Abs. 6, § 271 Abs. 3, § 271a, § 295 Abs. 2a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019, treten mit 1. September 2019 in Kraft.
 (63) § 1 Abs. 3, §§ 49 bis 63, § 95, § 121a Abs. 1 und 7, §§ 146a und 146b, §§ 153a bis 153g sowie § 240 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Jänner 2021 in Kraft. § 70 tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
-(Anm.: Abs. 64 aufgehoben durch BGBl. I Nr. 23/2020)
+(64) § 49 Z 2 bis 4, § 54 Abs. 3, § 60 Abs. 2, § 61 Abs. 4 und Abs. 7, § 62 Abs. 1, § 63 Abs. 1 Z 6 sowie die Unterabschnittsüberschrift vor § 76, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten nicht in Kraft.
 (65) § 48f Abs. 2, § 90a und § 90b, jeweils in der Fassung des BGBl. I Nr. 103/2019, treten mit 1. Jänner 2020 in Kraft. Alle gemäß § 90a Abs. 2 in der Fassung vor dem BGBl. I Nr. 103/2019 erlassenen Bewilligungsbescheide sind mit Ablauf des 31. Dezember 2019 aufgehoben.
 (66) § 158 Abs. 4f ist auf Auszahlungen anzuwenden, die nach dem 31. Dezember 2019 erfolgen. Die in § 158 Abs. 4f Z 1 bis 9 angeführten Daten, die Auszahlungen betreffen, die nach dem 31. Dezember 2018 und vor dem 31. Dezember 2019 erfolgen, sind bis spätestens 30. Juni 2020 zu übermitteln. Angeforderte Verrechnungsunterlagen, die Auszahlungen betreffen, die nach dem 31. Dezember 2018 und vor dem 31. Dezember 2019 erfolgen, sind bis spätestens 30. Juni 2020 zur Verfügung zu stellen.
-(Anm.: Abs. 67 wurde nicht vergeben)
+(67) § 49 Z 2 und Z 3, § 54 Abs. 3, § 54a, § 60 Abs. 2, § 61 Abs. 4, § 62 Abs. 1, § 63 Abs. 1 Z 6, § 64, die Unterabschnittsüberschrift vor § 76, sowie § 215 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft. § 61 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit 1. Oktober 2020 in Kraft.
 (68) § 125 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2020 tritt mit 1. Jänner 2020 in Kraft. Für die Anwendung des § 125 BAO ab dem Kalenderjahr 2020 ist hinsichtlich der in den Jahren 2018 und 2019 ausgeführten Umsätze bereits auf die erhöhte Umsatzgrenze abzustellen. Die auf Grund des § 125 Abs. 2 in der Fassung des Bundesgesetzes BGBl Nr. 194/1961 erlassene Verordnung gilt als auf Grund des § 125 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2020 erlassen.
 (______________
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht.)
@@ -3161,6 +3162,30 @@ Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit B
 - 8. § 106a Vorarlberger Abgabenverfahrensgesetz,
 - 9. § 185 Abs. 3 Wiener Abgabenordnung.
 (4) Abweichend von Abs. 3 Z 1 bis 5, 7 und 8 ist § 239a in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2009 erstmals auf Landes- und Gemeindeabgaben anzuwenden, für die der Abgabenanspruch nach dem 31. Dezember 1994 entstanden ist.
+
+## § 323b
+<!-- {"label":"§ 323b","id":"NOR40224294","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
+
+**Übergangsbestimmungen im Zusammenhang mit der Finanz-Organisationsreform 2020**
+§ 323b. (1) Das Finanzamt Österreich und das Finanzamt für Großbetriebe treten für ihren jeweiligen Zuständigkeitsbereich am 1. Jänner 2021 an die Stelle des jeweils am 31. Dezember 2020 zuständig gewesenen Finanzamtes. Das Zollamt Österreich tritt am 1. Jänner 2021 an die Stelle der am 31. Dezember 2020 zuständig gewesenen Zollämter.
+(2) Die am 31. Dezember 2020 bei einem Finanzamt oder Zollamt anhängigen Verfahren werden von der jeweils am 1. Jänner 2021 zuständigen Abgabenbehörde in dem zu diesem Zeitpunkt befindlichen Verfahrensstand fortgeführt.
+(3) Eine vor dem 1. Jänner 2021 von der zuständigen Abgabenbehörde des Bundes genehmigte Erledigung, die erst nach dem 31. Dezember 2020 wirksam wird, gilt als Erledigung der im Zeitpunkt des Wirksamwerdens für die jeweilige Angelegenheit zuständigen Abgabenbehörde.
+(4) Für Angelegenheiten, für die vor dem 1. Jänner 2021 der Bundesminister für Finanzen zuständig gewesen ist und nach dem 31. Dezember 2020 eine andere Einrichtung der Bundesfinanzverwaltung zuständig ist, gilt zusätzlich zu Abs. 3 Folgendes:
+- 1. Die ab dem 1. Jänner 2021 zuständige Einrichtung der Bundesfinanzverwaltung tritt an die Stelle des Bundesministers für Finanzen.
+- 2. Die am 31. Dezember 2020 beim Bundesminister für Finanzen anhängigen Verfahren werden von der jeweils am 1. Jänner 2021 zuständigen Einrichtung der Bundesfinanzverwaltung in dem zu diesem Zeitpunkt befindlichen Verfahrensstand fortgeführt.
+- 3. Abweichend von Z 2 bleibt der Bundesminister für Finanzen zuständig für alle Angelegenheiten im Zusammenhang mit Beschwerdeverfahren, die von ihm erlassene Bescheide gemäß § 103 EStG 1988 betreffen, wenn er die Bescheidbeschwerde bereits vor dem 1. Jänner 2021 dem Verwaltungsgericht vorgelegt hat.
+(5) Bis 31. Dezember 2021 können Anbringen, für deren Behandlung entweder das Finanzamt Österreich, das Finanzamt für Großbetriebe oder das Amt für Betrugsbekämpfung zuständig ist, innerhalb offener Frist auch unter Verwendung der falschen dieser drei Bezeichnungen wirksam eingebracht werden.
+(6) Bis 31. Dezember 2021 können Anbringen, für deren Behandlung entweder das Finanzamt Österreich, das Finanzamt für Großbetriebe oder das Amt für Betrugsbekämpfung zuständig ist, auch unter Verwendung der Bezeichnung der Finanzämter gemäß § 4 der Verordnung des Bundesministers für Finanzen zur Durchführung des Abgabenverwaltungsorganisationsgesetzes 2010 (AVOG 2010 – DV), BGBl. II Nr. 165/2010, in der Fassung der Verordnung BGBl. II Nr. 375/2016, sowie unter Verwendung der zum 31. Dezember 2020 kundgemachten Anschriften der Finanzämter wirksam eingebracht werden.
+(7) Bis 31. Dezember 2021 können Anbringen, für deren Behandlung das Zollamt Österreich zuständig ist, auch unter Verwendung der Bezeichnung der Zollämter gemäß § 11 AVOG 2010 – DV in der Fassung der Verordnung BGBl. II Nr. 375/2016, sowie unter Verwendung der zum 31. Dezember 2020 kundgemachten Anschriften der Zollämter wirksam eingebracht werden.
+(8) Alle gemäß § 71 in der Fassung vor dem BGBl. I Nr. 9/2010 oder gemäß § 3 AVOG 2010 erlassenen Delegierungsbescheide sind mit Ablauf des 30. Dezember 2020 aufgehoben.
+(9) Verliert eine Abgabenbehörde des Bundes nach dem 1. Jänner 2021 durch Änderungen von Abgabenvorschriften ihre Zuständigkeit in einer bestimmten Angelegenheit, so können diese Angelegenheit betreffende Anbringen dennoch innerhalb eines Jahres ab Inkrafttreten dieser Änderungen weiter bei dieser Abgabenbehörde eingebracht werden. Die Weiterleitung an die zuständige Abgabenbehörde hat diesfalls nicht auf Gefahr des Einschreiters zu erfolgen, sofern der Einschreiter nicht bereits vor der Einbringung seines Anbringens über die Änderung der Zuständigkeit seitens einer Abgabenbehörde in Kenntnis gesetzt worden ist.
+(10) Wird in einer Rechtsvorschrift des Bundes, eines Landes oder einer Gemeinde die Bezeichnung „Finanzamt Österreich“, „Finanzamt für Großbetriebe“, „Zollamt Österreich“ oder „Amt für Betrugsbekämpfung“ verwendet, ist darunter bis zum Ablauf des 31. Dezember 2020 jene Einrichtung zu verstehen, die aufgrund
+- – des Abgabenverwaltungsorganisationsgesetz 2010, BGBl. I Nr. 9/2010 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 104/2019 oder
+- – der Verordnung des Bundesministers für Finanzen zur Durchführung des Abgabenverwaltungsorganisationsgesetzes 2010, BGBl. II Nr. 165/2010, in der Fassung vor dem Bundesgesetz BGBl. I Nr. 104/2019 oder
+- – eines anderen durch das Bundesgesetz BGBl. I Nr. 104/2019 geänderten Bundesgesetzes in dessen Fassung vor dem Bundesgesetz BGBl. I Nr. 104/2019
+zuständig gewesen ist.
+(11) Bis zum 31. Dezember 2020 können Anbringen, für deren Behandlung ein Finanzamt zuständig ist, auch unter Verwendung der Bezeichnung „Finanzamt Österreich“ oder „Finanzamt für Großbetriebe“ wirksam eingebracht werden.
+(12) Bis zum 31. Dezember 2020 können Anbringen, für deren Behandlung ein Zollamt zuständig ist, auch unter Verwendung der Bezeichnung „Zollamt Österreich“ wirksam eingebracht werden.
 
 ## § 323c
 <!-- {"label":"§ 323c","id":"NOR40225604","since":"2020-07-25","amended_by":"BGBl. I Nr. 96/2020"} -->
