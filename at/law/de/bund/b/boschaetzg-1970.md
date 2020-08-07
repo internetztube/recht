@@ -171,7 +171,7 @@ getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3)
 (4) Unbeglaubigte amtliche Abschriften und Auszüge gemäß Abs. 1 und 2 sind von den Stempelgebühren befreit.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40217528","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 17","id":"NOR40224276","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 § 17. (1) Die Vorschriften des Bodenschätzungsgesetzes vom 16. Oktober 1934, Deutsches RGBl. I S. 1050, sowie die hiezu ergangenen Durchführungsvorschriften, insbesondere die Durchführungsbestimmungen zum Bodenschätzungsgesetz vom 12. Februar 1935, Deutsches RGBl. I S. 198, samt Berichtigung hiezu vom 22. Februar 1935, Deutsches RGBl. I S. 276, und die Verordnung über die Offenlegung der Ergebnisse der Bodenschätzung vom 31. Jänner 1936, Deutsches RGBl. I S. 120, werden unbeschadet der Bestimmungen der Absätze 2 bis 4 aufgehoben.
 (2) Die Bestimmungen der §§ 13 bis 16 dieses Bundesgesetzes finden auch für die nach den im Abs. 1 angeführten Rechtsvorschriften ermittelten Bodenschätzungsergebnisse Anwendung.
@@ -185,7 +185,9 @@ getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3)
 - 2. Die in den Schätzungsreinbüchern festgestellten Ergebnisse der Bodenschätzung (§ 15 Abs. 2) sind zumindest durch elektronisches Festhalten des Schriftbildes (Scannen) der Schätzungsreinbücher bis längstens 31. Dezember 2012 im Grenz- oder Grundsteuerkataster wiederzugeben. Dies gilt auch für Schätzungsbücher für Ackerland und Schätzungsbücher für Grünland (§ 1 Abs. 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 161/2005) rechtskräftiger Bodenschätzungsergebnisse.
 - 3. Die Wiedergabe der Daten der Bodenschätzung gemäß § 15 Abs. 1 bis 3 ist nach Maßgabe der technischen und personellen Möglichkeiten auf automationsunterstützte Datenverarbeitung umzustellen.
 - 4. Die gemäß § 15 Abs. 3 vorgesehene Wiedergabe der Ergebnisse der Schätzung von Musterstücken ist erstmals für Musterstücke anzuwenden, die nach dem 31. Dezember 1996 im Amtsblatt zur Wiener Zeitung kundgemacht wurden.
-(9) § 1 Abs. 4, § 4 Abs. 3, § 5 Abs. 4 und § 16a Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 treten am 1. Juli 2020 in Kraft.
+(9) § 1 Abs. 4, § 4 Abs. 3, § 5 Abs. 4 und § 16a Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 treten am 1. Jänner 2021 in Kraft.
+(10) § 1 Abs. 4, § 4 Abs. 3 Z 1 und § 5 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten nicht in Kraft.
+(11) § 1 Abs. 4, § 4 Abs. 3 Z 1 und § 5 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40143639","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
