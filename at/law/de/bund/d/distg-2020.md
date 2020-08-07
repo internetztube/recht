@@ -68,11 +68,12 @@ Der Ermittlung des Orts der Erbringung einer Onlinewerbeleistung anhand der IP-A
 (2) Aufzeichnungen von IP-Adressen oder anderen Informationen zur Geolokalisierung von Geräten sind für Zwecke dieses Bundesgesetzes in einer Form zu führen, die sich darauf beschränkt, Rückschlüsse darauf zuzulassen, ob eine Onlinewerbung im Inland erbracht worden ist. Auf Anforderung der Abgabenbehörde sind diese Daten zu übermitteln. Andere Aufzeichnungen und zu den Büchern und Aufzeichnungen gehörige Belege und sonstige Unterlagen, wie insbesondere Verträge über die Erbringung von Onlinewerbeleistungen, sind nach Maßgabe der Bundesabgabenordnung aufzubewahren und auf Anfrage der Abgabenbehörde zu übermitteln.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40218646","since":"2019-10-23"} -->
+<!-- {"label":"§ 7","id":"NOR40224235","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 7. (1) Dieses Bundesgesetz ist auf Onlinewerbeleistungen anzuwenden, die nach dem 31. Dezember 2019 erbracht werden. Abweichend von § 5 Abs. 3 ist für Wirtschaftsjahre, die vor dem 1. Juli 2020 enden, die Jahressteuererklärung bis 30. September 2020 zu übermitteln.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens zum 1. Jänner 2020 anzuwenden sein.
+(3) § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit 1. Jänner 2021 in Kraft.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40218647","since":"2019-10-23"} -->
