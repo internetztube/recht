@@ -594,6 +594,12 @@ Anm. 1: vgl. BGBl. II Nr. 216/2009)
 **Inkrafttreten der Novelle BGBl. I Nr. 104/2019**
 § 39. § 14 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 
+## § 40
+<!-- {"label":"§ 40","id":"NOR40223621","since":"2020-08-07"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 98/2020**
+§ 40. § 13e tritt mit Ablauf des 31. Dezember 2022 außer Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168777","since":"2015-02-21"} -->
 
