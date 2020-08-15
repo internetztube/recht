@@ -13,12 +13,12 @@ language_status: "official"
 # Feuerzeugverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40088895","since":"2008-03-11","amended_by":"BGBl. II Nr. 174/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40226032","since":"2020-08-15","amended_by":"BGBl. II Nr. 361/2020"} -->
 
 **Begriffsbestimmungen**
 § 1. Im Sinne dieser Verordnung gelten folgende Begriffsbestimmungen:
 - 1. „Feuerzeug“: ein handelsübliches Einweg- oder nachfüllbares Feuerzeug mit integraler Brennstoffversorgung, wie es vorwiegend zum Anzünden von Tabakwaren, aber auch von Gegenständen wie Papier, Dochten, Kerzen und Laternen verwendet wird.
-- 2. „Feuerzeug mit Unterhaltungseffekt“: Feuerzeug entsprechend der Definition in Punkt 3.2 der ÖNORM EN 13869:2002 (siehe Anlage 1).
+- 2. „Für Kinder ansprechendes Feuerzeug“: Feuerzeug entsprechend der Definition in Punkt 3.3 der ÖNORM EN 13869:2016-10-15 (siehe Anlage 1).
 - 3. „Kindergesichertes Feuerzeug“: ein Feuerzeug, das unter üblichen oder vernünftigerweise vorhersehbaren Verwendungsbedingungen, etwa aufgrund
   - – des erforderlichen Kraftaufwands oder
   - – seiner konstruktiven Beschaffenheit oder
@@ -26,7 +26,7 @@ language_status: "official"
 erforderlichen Handhabungsvorgänge
 nicht von Kindern unter 51 Monaten betätigt werden kann.
 Bei Feuerzeugen,
-  - a) die nationalen Normen zur Umsetzung der Europäischen Norm EN 13869:2002 mit Ausnahme der Ziffern 3.1, 3.4 und 5.2.3 genügen oder
+  - a) die nationalen Normen zur Umsetzung der Europäischen Norm EN 13869:2016 mit Ausnahme der Ziffer 5.3.3 genügen oder
   - b) den einschlägigen Bestimmungen von Drittländern, in denen mit dieser Verordnung gleichwertige Anforderungen für Kindersicherungen gelten, entsprechen,
 ist davon auszugehen, dass sie kindergesichert sind (Konformitätsvermutung).
 - 4. „Höherwertiges Feuerzeug“: ein nachfüllbares Feuerzeug, für das der Hersteller den zuständigen Behörden auf Anfrage belegen kann, dass es für eine Gesamtlebensdauer von mindestens fünf Jahren konzipiert, hergestellt und verkauft wird und insbesondere folgende Bedingungen erfüllt:
@@ -34,15 +34,15 @@ ist davon auszugehen, dass sie kindergesichert sind (Konformitätsvermutung).
   - b) Teile, die keine Verschleißteile sind, aber im Dauergebrauch unter Umständen verschleißen oder ausfallen, müssen auch nach Ablauf der Gewährleistungsfrist von einer zugelassenen oder spezialisierten Kundendiensteinrichtung mit Sitz in der Europäischen Union ersetzt oder repariert werden können.
   - c) Für das Feuerzeug gilt eine Herstellergarantie von mindestens zwei Jahren im Sinne des § 9b des Konsumentenschutzgesetzes, BGBl. Nr. 140/1979 in der jeweils geltenden Fassung.
 - 5. „Feuerzeug-Modell“: Feuerzeuge desselben Herstellers, die weder von der Formgebung her noch aufgrund anderer Merkmale so von einander abweichen, dass sich dies auf die Kindersicherheit auswirken könnte.
-- 6. „Kindersicherungsprüfung“: eine systematische Prüfung der kindergesicherten Beschaffenheit eines bestimmten Feuerzeug-Modells, insbesondere Prüfungen nach ÖNORM EN 13869:2002 mit Ausnahme der Ziffern 3.1, 3.4 und 5.2.3, oder nach den einschlägigen Bestimmungen von Drittländern, in denen dieser Verordnung gleichwertige Kindersicherheitsanforderungen gelten.
+- 6. „Kindersicherungsprüfung“: eine systematische Prüfung der kindergesicherten Beschaffenheit eines bestimmten Feuerzeug-Modells, insbesondere Prüfungen nach ÖNORM EN 13869:2016-10-15 mit Ausnahme der Ziffer 5.3.3, oder nach den einschlägigen Bestimmungen von Drittländern, in denen dieser Verordnung gleichwertige Kindersicherheitsanforderungen gelten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40088896","since":"2008-03-11","amended_by":"BGBl. II Nr. 174/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40226033","since":"2020-08-15","amended_by":"BGBl. II Nr. 361/2020"} -->
 
 **Beschränkungen des In-Verkehr-Bringens, Nachweispflichten**
 § 2. (1) Das In-Verkehr-Bringen von Feuerzeugen, die nicht kindergesichert sind, ist verboten.
 (2) Das In-Verkehr-Bringen von Feuerzeugen, für die die Nachweispflichten gemäß § 3 nicht erfüllt werden, ist verboten.
-(3) Das In-Verkehr-Bringen jeglicher Feuerzeuge mit Unterhaltungseffekt – auch wenn sie kindergesichert sind – ist verboten.
+(3) Das In-Verkehr-Bringen jeglicher für Kinder ansprechende Feuerzeuge – auch wenn sie kindergesichert sind – ist verboten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40082343","since":"2007-03-11"} -->
@@ -74,19 +74,18 @@ ist davon auszugehen, dass sie kindergesichert sind (Konformitätsvermutung).
 (2) § 1 Z 4 lit. c, § 2 und § 7 treten in der Fassung der Verordnung BGBl. II Nr. 174/2007 mit 11. März 2008 in Kraft.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40088898","since":"2008-03-11","amended_by":"BGBl. II Nr. 174/2007"} -->
+<!-- {"label":"§ 7","id":"NOR40226034","since":"2020-08-15","amended_by":"BGBl. II Nr. 361/2020"} -->
 
-§ 7. Durch diese Verordnung wird die Entscheidung der Kommission vom 11. Mai 2006 zur Verpflichtung der Mitgliedstaaten, Maßnahmen zu treffen, damit nur kindergesicherte Feuerzeuge in Verkehr gebracht werden und das In-Verkehr-Bringen von „Feuerzeugen mit Unterhaltungseffekten“ untersagt wird (2006/502/EG), ABl. L 198 vom 20. Juli 2006, geändert durch die Entscheidung der Kommission vom 12. April 2007 (2007/231/EG), ABl. L 099 vom 14. April 2007, umgesetzt.
+§ 7. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, unter der Notifikationsnummer 2019/647/A notifiziert.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40082352","since":"2007-03-11"} -->
+<!-- {"label":"Anl. 1","id":"NOR40226035","since":"2020-08-15","amended_by":"BGBl. II Nr. 361/2020"} -->
 
 **Anlage 1**
-**ÖNORM EN 13869:2002-11-01, Punkt 3.2:**
-Feuerzeug mit Unterhaltungseffekt: Gegenstand zur Erzeugung einer Flamme, der von den Anwendern normalerweise zum Anzünden von Zigaretten, Zigarren und Pfeifen benutzt wird, einschließlich jedes Halters, der später mit ihm verbunden werden kann oder jedes Zubehörgegenstandes, der später an ihm befestigt werden kann, der auf irgendeine Weise einem anderen Gegenstand ähnelt, der allgemein als Kinder im Alter von unter 51 Monaten ansprechend [gilt] oder für deren Benutzung vorgesehen ist oder von dem akustische Effekte oder Animationsbilder ausgehen.
-Ein Feuerzeug mit Unterhaltungseffekt kann mit jedem Brennstoff betrieben werden, einschließlich Butan oder eines Flüssigbrennstoffes.
-Dazu gehören, ohne auf diese Gegenstände begrenzt zu sein, Feuerzeuge oder Halter, die eindeutig zur Aufnahme von Feuerzeugen vorgesehen sind und die Cartoonfiguren, Spielzeugen, Schusswaffen, Uhren, Telefonen, Musikinstrumenten, Fahrzeugen, dem menschlichen Körper oder dessen Teilen, Tieren, Nahrungsmitteln oder Getränken ähneln oder die Melodien spielen oder die Lichteffekte, bewegte Gegenstände oder andere unterhaltende Züge aufweisen.
-Nicht in den Begriff eingeschlossen sind Feuerzeuge, die mit Firmenlogos, Etiketten, Abziehbildern oder künstlerischen Darstellungen bedruckt oder auf andere Weise versehen sind oder die mit Schrumpffolie umhüllt sind.
+**ÖNORM EN 13869:2016-10-15, Punkt 3.3:**
+Für Kinder ansprechendes Feuerzeug
+Feuerzeug, einschließlich jedes Halters, der später mit ihm verbunden werden kann, oder jedes Zubehörgegenstandes, der später an ihm befestigt werden kann, der auf irgendeine Weise einem anderen Gegenstand ähnelt, der allgemein für Kinder im Alter von unter 51 Monaten ansprechend oder für eine Nutzung durch diese vorgesehen ist oder von dem akustische Effekte oder Animationsbilder ausgehen
+Anmerkung 1 zum Begriff: Dazu gehören, ohne auf diese Gegenstände begrenzt zu sein, Feuerzeuge oder eindeutig zur Aufnahme von Feuerzeugen vorgesehene Halter, die Cartoonfiguren, Spielzeugen, Schusswaffen, Uhren, Telefonen, Musikinstrumenten, Fahrzeugen, dem menschlichen Körper oder dessen Teilen, Tieren, Nahrungsmitteln oder Getränken ähneln oder die Melodien spielen oder die Lichteffekte, bewegte Gegenstände oder andere unterhaltende Merkmale aufweisen. Nicht in den Begriff eingeschlossen sind Feuerzeuge, die mit Firmenlogos, Etiketten, Abziehbildern oder künstlerischen Darstellungen bedruckt oder auf andere Weise versehen sind oder die mit Schrumpffolie umhüllt sind.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40082354","since":"2007-03-11"} -->
