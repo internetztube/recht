@@ -240,7 +240,7 @@ language_status: "official"
 (2) Die gewerbsmäßige Ausübung einer Prüfungstätigkeit im Rahmen des Geltungsbereiches gemäß § 14 ist nicht zulässig.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40223206","since":"2020-05-09"} -->
+<!-- {"label":"§ 24","id":"NOR40226041","since":"2020-08-19","amended_by":"BGBl. II Nr. 365/2020"} -->
 
 **4. Hauptstück**
 **Prüfungszulassung und Erweiterung des Berechtigungsumfanges**
@@ -252,7 +252,7 @@ language_status: "official"
 (2) Bewerberinnen und Bewerber, die das 18. Lebensjahr noch nicht vollendet haben, bedürfen zur Ablegung der theoretischen Prüfung der schriftlichen Zustimmung des gesetzlichen Vertreters.
 (3) Die geistige und körperliche Eignung der Bewerberin bzw. des Bewerbers ist durch ein ärztliches Zeugnis nachzuweisen. Sie hat jener zum Lenken eines Kraftfahrzeugs der Klasse B gemäß § 2 des Führerscheingesetzes – FSG, BGBl. I Nr. 120/1997 in der jeweils geltenden Fassung, mit der Maßgabe zu entsprechen, dass darüber hinaus ein ausreichendes Farbunterscheidungsvermögen nachgewiesen sein muss.
 (4) Von der Beibringung eines ärztlichen Zeugnisses kann abgesehen werden, wenn die Bewerberin bzw. der Bewerber ein im Inland zu Recht bestehendes Befähigungszeugnis für die selbstständige Führung von Trieb-, Kraft- oder Luftfahrzeugen oder ein Kapitäns- oder Schiffsführerpatent für österreichische Binnengewässer vorlegt. Ist für ein solches der Nachweis des Farbunterscheidungsvermögens nicht erforderlich, ist dieser gesondert zu erbringen.
-(5) Die seemännische Praxis ist mittels Dokumenten gemäß § 20 Abs. 2 Z 1 wie folgt nachzuweisen:
+(5) Die seemännische Praxis ist mittels Dokumenten gemäß § 20 Abs. 2 wie folgt nachzuweisen:
 - 1. Für den Fahrtbereich 1 zur Führung einer Jacht mit Motorantrieb oder mit Motor- und Segelantrieb durch 50 Seemeilen und eine Nachtansteuerung;
 - 2. für den Fahrtbereich 2
   - a) zur Führung einer Jacht mit Motorantrieb durch 300 Seemeilen, darunter drei Nachtfahrten und drei Nachtansteuerungen;
@@ -274,17 +274,17 @@ Als Befähigungsnachweise im Sinne der Z 3 und 4 gelten auch Befähigungsnachwei
 Die in lit. b), c) und d) angeführten 200, 500 bzw. 1000 Praxis-Seemeilen dürfen auch auf Segeljachten ohne Antriebsmaschine absolviert, diesfalls jedoch nicht überschritten werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40223207","since":"2020-05-09"} -->
+<!-- {"label":"§ 25","id":"NOR40226042","since":"2020-08-19","amended_by":"BGBl. II Nr. 365/2020"} -->
 
 **Erweiterung des Berechtigungsumfanges**
 § 25. (1) Für die Erweiterung des Berechtigungsumfangs von Motorantrieb auf Motor- und Segelantrieb sind folgende Voraussetzungen zu erfüllen:
 - 1. Erfolgreiche Ablegung des Teiles „Modul Segelantrieb“ der theoretischen Prüfung des jeweiligen Fahrtbereichs (Anlage 7),
-- 2. erfolgreiche Ablegung der Teile „Fähigkeiten mit Segelantrieb“ der praktischen Prüfung des jeweiligen Fahrtbereichs (Anlage 12) und
+- 2. erfolgreiche Ablegung der Teile „Segelantrieb“ der praktischen Prüfung des jeweiligen Fahrtbereichs (Anlage 12) und
 - 3. Nachweis über die seemännische Praxis für den jeweiligen Fahrtbereich auf Segeljachten mit Antriebsmaschine im gemäß § 24 Abs. 6 Z 2 festgelegten Ausmaß.
 (2) Der Berechtigungsumfang von Befähigungsausweisen, die vor Inkrafttreten dieser Verordnung nach bisherigen Rechtsvorschriften ausgestellt wurden und nur zur Führung einer Jacht mit Motorantrieb berechtigen, kann bei Erfüllung der Voraussetzungen gemäß Abs. 1 auf Motor- und Segelantrieb nach dieser Verordnung erweitert werden.
 (3) Der Berechtigungsumfang von Befähigungsausweisen, die vor Inkrafttreten dieser Verordnung nach bisherigen Rechtsvorschriften ausgestellt wurden und nur zur Führung einer Jacht mit Segelantrieb berechtigen, kann bei Erfüllung folgender Voraussetzungen auf Motor- und Segelantrieb nach dieser Verordnung erweitert werden:
-- 1. Erfolgreiche Ablegung der theoretischen Prüfung des Teiles „Modul Motorantrieb“ im Umfang von 9 Fragen aus Spalte „FB 1“ für eine Berechtigung für den Fahrtbereich 1,
-- 2. erfolgreiche Ablegung der theoretischen Prüfung des Teiles „Modul Motorantrieb“ im Umfang von 10 Fragen aus Spalte „FB 2“ für eine Berechtigung für die Fahrtbereiche 2, 3 oder 4.
+- 1. Erfolgreiche Ablegung der theoretischen Prüfung des Teiles „Modul Motorantrieb“ im Umfang von 8 Fragen aus Spalte „FB 1“ für eine Berechtigung für den Fahrtbereich 1,
+- 2. erfolgreiche Ablegung der theoretischen Prüfung des Teiles „Modul Motorantrieb“ im Umfang von 12 Fragen aus Spalte „FB 2“ für eine Berechtigung für die Fahrtbereiche 2, 3 oder 4.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40223208","since":"2020-05-09"} -->
@@ -326,11 +326,11 @@ Die in lit. b), c) und d) angeführten 200, 500 bzw. 1000 Praxis-Seemeilen dürf
 (4) Wird die theoretische Prüfung für den Fahrtbereich 3 vor der praktischen Prüfung für den Fahrtbereich 2 abgelegt, muss der Nachweis der seemännischen Praxis als Ersatz für die praktische Prüfung für den Fahrtbereich 3 binnen drei Jahren nach erfolgreich absolvierter praktischer Prüfung für den Fahrtbereich 2 erfolgen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40223213","since":"2020-05-09"} -->
+<!-- {"label":"§ 31","id":"NOR40226043","since":"2020-08-19","amended_by":"BGBl. II Nr. 365/2020"} -->
 
 **Entgegennahme der Prüfungsberichte**
 § 31. (1) Die Prüfungsorganisationen haben die in § 22 vorgeschriebenen Prüfungsberichte samt Beilagen von den von ihnen eingeteilten Prüferinnen und Prüfern entgegenzunehmen und hinsichtlich ihrer Vollständigkeit, Vollzähligkeit und Übereinstimmung mit den Bestimmungen dieser Verordnung zu prüfen.
-(2) Die Prüfungsunterlagen gemäß Abs. 1 sind zumindest in Form einer Abschrift zu dokumentieren und für die Dauer von mindestens drei Jahren ab dem Zeitpunkt der absolvierten Praxisprüfung oder dem Ablauf der Dreijahresfrist für das Absolvieren der Praxixprüfung aufzubewahren. Die Speicherung der Nachweise in digitaler Form (Scan) ist ausreichend.
+(2) Die Prüfungsunterlagen gemäß Abs. 1 sind zumindest in Form einer Abschrift zu dokumentieren und für die Dauer von mindestens drei Jahren ab dem Zeitpunkt der absolvierten Praxisprüfung oder dem Ablauf der Dreijahresfrist für das Absolvieren der Praxisprüfung aufzubewahren. Die Speicherung der Nachweise in digitaler Form (Scan) ist ausreichend.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40223214","since":"2020-05-09"} -->
@@ -422,7 +422,7 @@ Die in lit. b), c) und d) angeführten 200, 500 bzw. 1000 Praxis-Seemeilen dürf
 (Anm.: Anlage 6 als PDF dokumentiert)
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40223225","since":"2020-05-09"} -->
+<!-- {"label":"Anl. 7","id":"NOR40226044","since":"2020-08-19","amended_by":"BGBl. II Nr. 365/2020"} -->
 
 **Anlage 7 zu § 22 Abs. 2**
 **LERNZIELKATALOG**
@@ -442,7 +442,7 @@ Die in lit. b), c) und d) angeführten 200, 500 bzw. 1000 Praxis-Seemeilen dürf
 (Anm.: Anlage 9 als PDF dokumentiert)
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40223228","since":"2020-05-09"} -->
+<!-- {"label":"Anl. 10","id":"NOR40226045","since":"2020-08-19","amended_by":"BGBl. II Nr. 365/2020"} -->
 
 **Anlage 10 zu § 29**
 **Anforderungen an die theoretische Prüfung**
@@ -456,7 +456,7 @@ Die in lit. b), c) und d) angeführten 200, 500 bzw. 1000 Praxis-Seemeilen dürf
 (Anm.: Anlage 11 als PDF dokumentiert)
 
 ## Anl. 12
-<!-- {"label":"Anl. 12","id":"NOR40223230","since":"2020-05-09"} -->
+<!-- {"label":"Anl. 12","id":"NOR40226046","since":"2020-08-19","amended_by":"BGBl. II Nr. 365/2020"} -->
 
 **Anlage 12 zu § 30 Abs. 1**
 **Prüfungsprotokolle**
