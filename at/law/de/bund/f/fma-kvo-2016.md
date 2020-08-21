@@ -26,13 +26,13 @@ language_status: "official"
 - 3. die Aufteilung der Kosten des Rechnungskreises 3 (Wertpapieraufsicht) auf die Kostenpflichtigen gemäß § 94 Abs. 2 BörseG 2018, § 89 Abs. 1 WAG 2018, § 5 Abs. 2 und 3 ZGVG, § 11 Abs. 2 ZvVG, § 144 Abs. 1 InvFG 2011, § 56 Abs. 5 AIFMG, § 2 Abs. 12 ImmoInvFG, § 45a Abs. 1 BMSVG und § 12 Abs. 1 RW-VG.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40176931","since":"2016-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40226099","since":"2020-08-21","amended_by":"BGBl. II Nr. 368/2020"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung sind:
 - 1. Ist-Kostenverrechnung: Die Verrechnung der auf Grund des gemäß § 18 FMABG zu erstellenden Jahresabschlusses der FMA auf die einzelnen Kostenpflichtigen entfallenden Kosten für das betreffende FMA-Geschäftsjahr.
 - 2. Verrechnung von Vorauszahlungen: Die Verrechnung der durch die Vorauszahlungspflichtigen für ein FMA-Geschäftsjahr jeweils im Voraus zu leistenden Zahlungen.
-- 3. Kostenpflichtige: Jene natürlichen oder juristischen Personen, die die Voraussetzungen des § 3 Abs. 1 Z 1 bis 4 erfüllen.
+- 3. Kostenpflichtige: Jene natürlichen oder juristischen Personen, die die Voraussetzungen des § 3 Abs. 1 Z 1 bis 5 erfüllen.
 - 4. Vorauszahlungspflichtige: Jene natürlichen oder juristischen Personen, die die Voraussetzungen des § 9 Abs. 1 erfüllen.
 
 ## § 3
@@ -325,7 +325,7 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 - 7. soweit auf Bestimmungen der Verordnung (EU) 2016/1011, in der Verordnung BMR genannt, verwiesen wird, so ist die Verordnung (EU) 2016/1011 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EG sowie der Verordnung (EU) Nr. 596/2014, ABl. Nr. L 171 vom 29.06.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 306 vom 15.11.2016 S. 43, anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40222936","since":"2020-04-28","amended_by":"BGBl. II Nr. 181/2020"} -->
+<!-- {"label":"§ 23","id":"NOR40226108","since":"2020-08-21","amended_by":"BGBl. II Nr. 368/2020"} -->
 
 **Inkrafttreten, Außerkrafttreten und Übergangsbestimmungen**
 § 23. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
@@ -341,3 +341,5 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 - 2. darf die in § 6 Abs. 1 Z 2 lit. a genannte Meldung unter Ausnutzung einer Fristverlängerung gemäß § 3 Abs. 2 Z 1 FMA-FriVerV 2020 mehr als einen Monat und bis zu zwei Monate später gemeldet werden, so verlängert sich die Frist für die Datenmeldung betreffend die Kostengrundlage gemäß § 6 Abs. 2 um den über einen Monat hinausgehenden Zeitraum entsprechend;
 - 3. darf die in § 6 Abs. 1 Z 2 lit. b genannte Meldung unter Ausnutzung einer Fristverlängerung gemäß § 3 Abs. 4 Z 2 FMA-FriVerV 2020 bis spätestens zum 31. Juli 2020 gemeldet werden, so verlängert sich die Frist für die Datenmeldung betreffend die Kostengrundlage gemäß § 6 Abs. 2 entsprechend;
 - 4. darf die in § 6 Abs. 1 Z 4 genannte Meldung unter Ausnutzung einer Fristverlängerung gemäß § 4 Abs. 2 FMA-FriVerV 2020 bis zu einen Monat später gemeldet werden, so verlängert sich die Frist für die Datenmeldung betreffend die Kostengrundlage gemäß § 6 Abs. 2 dementsprechend.
+(10) § 1 Z 2, § 3 Abs. 1 Z 3 lit. a sowie Z 4 und 5, § 4 Abs. 1 und 2, § 6 Abs. 1 Z 3 bis 5 und Abs. 2, § 7 Abs. 4 Z 11 und 12, § 9 Abs. 1, § 17 Abs. 1 und 4, § 20 Abs. 1, § 21a samt Überschriften und § 22 in der Fassung der Verordnung BGBl. II Nr. 368/2020 treten mit 30. September 2020 in Kraft. Unbeschadet bescheidmäßig aufgegebener Meldepflichten gemäß § 28 Abs. 6 letzter Satz FM-GwG sind Referenzdaten gemäß § 21a Abs. 2 erstmalig für den Zeitraum vom 2. Halbjahr 2020 bis zum 1. Halbjahr 2021 gemäß § 21a Abs. 1 bis zum 10. August 2021 zu melden.
+(11) (zu § 21a): Für das FMA-Geschäftsjahr 2020 haben Kostenpflichtige gemäß § 3 Abs. 1 Z 5 einheitlich einen pauschalen Kostenbeitrag in Höhe von 500 Euro und für das FMA-Geschäftsjahr 2021 eine pauschale Vorauszahlung in Höhe von 500 Euro zu leisten.
