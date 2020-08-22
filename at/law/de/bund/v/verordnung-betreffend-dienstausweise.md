@@ -103,7 +103,7 @@ language_status: "official"
 § 12. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40223574","since":"2020-06-03","amended_by":"BGBl. II Nr. 251/2020"} -->
+<!-- {"label":"§ 13","id":"NOR40226124","since":"2020-08-22","amended_by":"BGBl. II Nr. 371/2020"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 13. (1) Diese Verordnung tritt mit Wirksamkeit vom 1. Jänner 2006 in Kraft.
@@ -115,6 +115,7 @@ language_status: "official"
 (7) § 3 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 79/2017 tritt mit der Verlautbarung im Bundesgesetzblatt in Kraft. Gleichzeitig tritt § 8 außer Kraft.
 (8) § 7 Abs. 1 Z 3 in der Fassung der Verordnung BGBl. II Nr. 312/2019 tritt mit 1. Jänner 2020 in Kraft.
 (9) § 7 Abs. 1 Z 3 in der Fassung der Verordnung BGBl. II Nr. 82/2020 tritt mit 1. Jänner 2021 in Kraft.
+(10) § 7 Abs. 1 Z 3 in der Fassung der Verordnung BGBl. II Nr. 371/2020 tritt mit 1. Jänner 2021 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40073918","since":"2006-01-01"} -->
