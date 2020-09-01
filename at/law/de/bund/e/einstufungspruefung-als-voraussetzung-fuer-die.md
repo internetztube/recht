@@ -37,7 +37,7 @@ language_status: "official"
 § 3. Der Prüfungstermin oder die Termine der einzelnen Teilprüfungen sind vom Schulleiter unter Bedachtnahme auf die einem Aufnahmsbewerber hinsichtlich der angestrebten Schulstufe zumutbare Leistungsfähigkeit sowie unter Bedachtnahme auf eine allenfalls gemäß § 4 Abs. 7 vom unterrichtenden Lehrer zu treffende Feststellung festzusetzen. Bis zur erfolgreichen Ablegung der Einstufungsprüfung oder deren Entfall auf Grund von Feststellungen gemäß § 4 Abs. 7 ist eine Aufnahme nur als außerordentlicher Schüler zulässig; bei der allgemeinen Schulpflicht unterliegenden Aufnahmsbewerbern darf eine Aufnahme als außerordentlicher Schüler allein aus diesem Grund zwölf Monate nicht überschreiten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40223822","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40223826","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Umfang der Einstufungsprüfung**
 § 4. (1) Die Einstufungsprüfung ist in allen Pflichtgegenständen mündlich (mündliche Teilprüfungen), in den Pflichtgegenständen, in denen in den der angestrebten Schulstufe vorangegangenen Stufen Schularbeiten vorgesehen sind, sowohl schriftlich (schriftliche Teilprüfungen) als auch mündlich (mündliche Teilprüfungen), in den Pflichtgegenständen, in denen der praktische Unterricht überwiegt, sowohl praktisch (praktische Teilprüfungen) als auch mündlich (mündliche Teilprüfungen) abzulegen. In den zuletzt genannten Pflichtgegenständen ist hinsichtlich der Ablegung der mündlichen Teilprüfungen § 5 Abs. 11, ausgenommen lit. a sublit. aa, der Verordnung BGBl. Nr. 371/1974 über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen anzuwenden. Jeder Pflichtgegenstand bildet ein Prüfungsgebiet.
@@ -63,7 +63,7 @@ language_status: "official"
 § 6. Der Prüfungstermin oder die Termine der einzelnen Teilprüfungen sind vom Schulleiter unter Bedachtnahme auf eine allenfalls gemäß § 7 Abs. 7 vom unterrichtenden Lehrer zu treffende Feststellung festzusetzen. Die Aufnahmsprüfung oder einzelne Teilprüfungen derselben sind vom Schulleiter auf Ansuchen des Übertrittsbewerbers bei gleichzeitiger Aufnahme als außerordentlicher Schüler aufzuschieben, wenn in dessen Person rücksichtswürdige Gründe vorliegen. Die Frist zur Ablegung der Prüfung oder der Teilprüfung ist mit höchstens einem halben Unterrichtsjahr je nachzuholender Schulstufe zu bemessen; hiebei darf bei der allgemeinen Schulpflicht unterliegenden Übertrittsbewerbern eine Aufnahme als außerordentlicher Schüler allein aus diesem Grund zwölf Monate nicht überschreiten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40223823","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 7","id":"NOR40223827","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Umfang der Aufnahmsprüfung**
 § 7. (1) Die Aufnahmsprüfung ist in allen Pflichtgegenständen mündlich (mündliche Teilprüfungen), in den Pflichtgegenständen, in denen in den der angestrebten Schulstufe vorangegangenen Stufen Schularbeiten vorgesehen sind, sowohl schriftlich (schriftliche Teilprüfungen) als auch mündlich (mündliche Teilprüfungen), in den Pflichtgegenständen, in denen der praktische Unterricht überwiegt, sowohl praktisch (praktische Teilprüfungen) als auch mündlich (mündliche Teilprüfungen) abzulegen. In den zuletzt genannten Pflichtgegenständen ist hinsichtlich der Ablegung der mündlichen Teilprüfungen § 5 Abs. 11, ausgenommen lit. a sublit. aa, der Verordnung über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen anzuwenden. Jeder Pflichtgegenstand bildet ein Prüfungsgebiet.
@@ -146,6 +146,12 @@ language_status: "official"
 **Verhinderung und Rücktritt des Prüfungskandidaten**
 § 15. (1) Ist ein Prüfungskandidat an der Ablegung der Teilprüfung verhindert, so darf er diese mit neuer Aufgabenstellung zu einem vom Schulleiter festzusetzenden Prüfungstermin nachholen. Die Frist hiefür ist mit acht Unterrichtstagen, gerechnet vom Wegfall des Hinderungsgrundes, zu bemessen. Ist ein Prüfungskandidat jedoch nur vorübergehend verhindert, so ist ihm nach Möglichkeit Gelegenheit zur Fortsetzung der betreffenden Teilprüfung, erforderlichenfalls unter neuer Aufgabenstellung, zu geben.
 (2) Abs. 1 erster und zweiter Satz finden sinngemäß auf jene Fälle Anwendung, in denen der Prüfungskandidat von einer Teilprüfung zurücktritt. Nach Entgegennahme der Aufgabenstellung ist der Rücktritt nicht mehr zulässig; die betreffende Teilprüfung ist zu beurteilen.
+
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR40223828","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
+
+**Übergangsbestimmung zum Auslaufen der Hauptschule und der Einführung der Mittelschule**
+§ 15a. Für Übertrittsbewerberinnen und Übertrittsbewerber an allgemeinbildenden höheren Schulen, die die Hauptschule bis zum Ablauf des Schuljahres 2018/19 oder eine Neue Mittelschule bis zum Ablauf des Schuljahres 2019/20 erfolgreich abgeschlossen haben, gilt § 7 Abs. 3 in der Fassung vor der Verordnung BGBl. II Nr. 264/2020.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40223825","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
