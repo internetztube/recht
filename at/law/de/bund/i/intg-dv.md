@@ -242,10 +242,10 @@ verfügt. Fehlt eine solche Bestätigung, gilt der Nachweis über ausreichende D
 (2) Der ÖIF ist zum Zweck der Evaluierung oder Qualitätssicherung berechtigt, als Verantwortlicher im Sinne der DSGVO personenbezogene Daten der Lehrkräfte und Prüfenden zu verarbeiten. Die in Frage kommenden Kategorien personenbezogener Daten sind insbesondere: Namen, Geschlecht, Geburtsdatum und -ort, Wohnanschriften, Staatsangehörigkeit, Kontaktdaten, Qualifikationen, gegebenenfalls Absolvierung von Schulungen gemäß § 21 und Namen der Kursträger. Strafregisterauszüge sind nach ihrer Überprüfung gemäß § 2 Abs. 1 Z 2 sowie § 7 Abs. 5 bzw. § 21 Abs. 3 unverzüglich zu löschen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40217776","since":"2019-10-02"} -->
+<!-- {"label":"§ 23","id":"NOR40226158","since":"2020-09-01","amended_by":"BGBl. II Nr. 378/2020"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
-§ 23. (1) Diese Verordnung tritt am Tag nach deren Kundmachung in Kraft. Zugleich tritt die Verordnung des Bundesministers für Europa, Integration und Äußeres über die Integrationsvereinbarung (Integrationsvereinbarungs-Verordnung – IV-V 2017), BGBl. II Nr. 242/2017, außer Kraft.
+§ 23. (1) Diese Verordnung tritt am Tag nach deren Kundmachung in Kraft. Zugleich tritt die Verordnung des Bundesministers für Europa, Integration und Äußeres über die Integrationsvereinbarung (Integrationsvereinbarungs-Verordnung – IV-V 2017), BGBl. II Nr. 242/2017, außer Kraft. Der Titel dieser Verordnung sowie die Anlagen D, E und F in der Fassung des BGBl. II Nr. 378/2020 treten mit Ablauf des Tages seiner Kundmachung in Kraft.
 (2) Zertifizierungen von Kursträgern gemäß § 13 IntG in der Fassung vor BGBl. I Nr. 41/2019, die bis zum Tag des Inkrafttretens des genannten Bundesgesetzes erteilt wurden, gelten für den im jeweiligen Bescheid vorgesehenen Zeitraum als Zertifizierungen gemäß § 16b IntG in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2019 weiter. Die §§ 1 bis 6 IV-V 2017 in der Fassung BGBl. II Nr. 242/2017 sind auf diese zertifizierten Kursträger bis zum 31. Dezember 2019 anwendbar. Ab diesem Zeitpunkt sind, sofern nicht ausdrücklich anderes bestimmt ist, die im ersten Abschnitt festgelegten Standards einzuhalten, widrigenfalls die Zertifizierung gemäß § 16b Abs. 4 IntG entzogen werden kann.
 (3) Bis zum 31. Dezember 2019 angebotene Integrationskurse gemäß der IV-V 2017 in der Fassung BGBl. II Nr. 242/2017 gelten im Hinblick auf die Kostenbeteiligung des Bundes als Integrationskurse gemäß § 10.
 (4) Personen, die im Zeitpunkt des Inkrafttretens dieser Verordnung bereits vom ÖIF als Lehrkräfte elektronisch erfasst sind, gelten als Lehrkräfte gemäß § 6, welche die fachliche Eignung zur Durchführung von Deutschkursen aufweisen. Auf Verlangen haben diese Personen dem ÖIF zum Nachweis ihrer persönlichen Eignung einen aktuellen Strafregisterauszug gemäß § 7 Abs. 6 vorzulegen. § 6 gilt.
@@ -276,22 +276,22 @@ verfügt. Fehlt eine solche Bestätigung, gilt der Nachweis über ausreichende D
 (Anm.: Anlage C als PDF dokumentiert)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40217780","since":"2019-10-02"} -->
+<!-- {"label":"Anl. 4","id":"NOR40226159","since":"2020-09-01","amended_by":"BGBl. II Nr. 378/2020"} -->
 
 **Anlage D**
 **Zeugnis zur Integrationsprüfung Sprachniveau A2**
 (Anm.: Anlage D als PDF dokumentiert)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40217781","since":"2019-10-02"} -->
+<!-- {"label":"Anl. 5","id":"NOR40226160","since":"2020-09-01","amended_by":"BGBl. II Nr. 378/2020"} -->
 
 **Anlage E**
 **Zeugnis zur Integrationsprüfung Sprachniveau B1**
 (Anm.: Anlage E als PDF dokumentiert)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40217782","since":"2019-10-02"} -->
+<!-- {"label":"Anl. 6","id":"NOR40226161","since":"2020-09-01","amended_by":"BGBl. II Nr. 378/2020"} -->
 
 **Anlage F**
-**Zeugnis zur Deutschprüfung**
+**Zeugnis zur Deutschprüfung Sprachniveau A2/B1**
 (Anm.: Anlage F als PDF dokumentiert)
