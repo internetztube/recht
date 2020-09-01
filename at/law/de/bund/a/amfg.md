@@ -112,6 +112,51 @@ language_status: "official"
 **Verweisungen**
 § 9. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze ohne Bezugnahme auf eine bestimmte Fassung verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR40225011","since":"2020-09-01","amended_by":"BGBl. I Nr. 71/2020"} -->
+
+**Abschnitt 3a**
+**Zulassung als EURES-Mitglied oder EURES-Partner**
+**Zuständigkeit**
+§ 10. (1) Bei der Wirtschaftskammer Österreich (WKÖ) ist im übertragenen Wirkungsbereich eine Zulassungsstelle für die Zulassung von EURES-Mitgliedern oder EURES-Partnern gemäß Art. 11 der Verordnung (EU) Nr. 2016/589 über ein Europäisches Netz der Arbeitsvermittlungen (EURES), den Zugang von Arbeitnehmern zu mobilitätsfördernden Diensten und die weitere Integration der Arbeitsmärkte und zur Änderung der Verordnungen (EU) Nr. 492/2011 und (EU) Nr. 1296/2013, ABl. Nr. L 107 vom 22.04.2016, S 1 eingerichtet. Die Zulassungsstelle ist bei der Besorgung ihrer Aufgaben an die Weisungen der Bundesministerin für Arbeit, Familie und Jugend gebunden. Weisungen ergehen an den Leiter der Zulassungsstelle.
+(2) Die Wahrnehmung der Aufgaben der Zulassungsstelle erfolgt unentgeltlich. Ihr Leiter ist vom Präsidenten der WKÖ zu bestellen.
+(3) Die Zulassungsstelle hat der Bundesministerin für Arbeit, Familie und Jugend einen Jahresbericht über die Erfüllung ihrer Aufgaben entsprechend den rechtlichen Vorgaben zu übermitteln. Sie hat sämtliche die Amtsführung betreffenden Auskünfte zu erteilen sowie Einsicht in die Geschäftsunterlagen zu gewähren.
+(4) Die Zulassungsstelle hat dem Arbeitsmarktservice Österreich sämtliche Informationen und Daten über Zulassungen, deren Kriterien, Widerrufe oder Verweigerungen von Zulassungen zeitgerecht offen zu legen, die es für seine Tätigkeit als Nationales Koordinierungsbüro (Art. 9 der Verordnung (EU) Nr. 589/20216) benötigt.
+(5) Die Bundesministerin für Arbeit, Familie und Jugend hat die Einrichtung der Zulassungsstelle bei der WKÖ mit Verordnung zu widerrufen, wenn die Präsidentin oder der Präsident der WKÖ dies schriftlich beantragt oder wenn die Zulassungsstelle trotz Mahnung wiederholt gegen gesetzliche Vorschriften verstößt. Im Fall der Entziehung ist die Aufgabe der Zulassungsstelle dem Arbeitsmarktservice Österreich unter Setzung einer angemessenen Frist zu übertragen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40225012","since":"2020-09-01","amended_by":"BGBl. I Nr. 71/2020"} -->
+
+**Zulassungsverfahren**
+§ 11. (1) Als EURES-Mitglied oder -Partner können Einrichtungen zugelassen werden, die gemäß § 4 Abs. 1 Z 2 bis 4 die Tätigkeit der Arbeitsvermittlung ausüben oder Unterstützungsleistungen für Arbeitnehmer oder Arbeitgeber gemäß Art. 12 Abs. 2 lit. c der Verordnung (EU) Nr. 589/2016 erbringen.
+(2) Für die Zulassung als EURES-Mitglied oder EURES-Partner ist eine Anmeldung zur Zulassung unter Anschluss der erforderlichen Unterlagen (§ 12) bei der Zulassungsstelle einzubringen. Die Zulassung wird erteilt, wenn die Angaben der Anmeldung einschließlich der Unterlagen vollständig und richtig sind. Bei Erfüllung der Voraussetzungen ist von der Zulassungsstelle binnen einem Monat nach Eingang der Anmeldung eine Mitteilung über die Zulassung, andernfalls ein Verbesserungsauftrag oder ein Ablehnungsbescheid zu erlassen.
+(3) Die zugelassenen EURES-Mitglieder oder -Partner haben der Zulassungsstelle unverzüglich jede Änderung zu melden, die zum Verlust der Zulassung führen kann. Die Zulassungsstelle hat bei Wegfall der Voraussetzungen die Zulassung als EURES-Mitglied oder Partner zu widerrufen.
+(4) Gegen eine ablehnende Entscheidung oder einen Widerruf der Zulassung kann binnen vier Wochen Beschwerde beim Bundesverwaltungsgericht erhoben werden.
+(5) Die Zulassungsstelle hat Namen und Sitz der zugelassenen EURES-Mitglieder oder Partner auf ihrer Internetseite zu veröffentlichen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40225013","since":"2020-09-01","amended_by":"BGBl. I Nr. 71/2020"} -->
+
+**Zulassungsvoraussetzungen**
+§ 12. (1) Zugelassene EURES-Mitglieder oder -Partner haben die in Artikel 12 der Verordnung (EU) Nr. 589/2016 genannten Anforderungen und die in Anhang 1 der VO (EU) Nr. 589/2016 angeführten Mindestkriterien zu erfüllen.
+(2) Als Nachweis für die Erfüllung der Voraussetzungen dienen Urkunden über die rechtmäßige Ausübung der Tätigkeit, wie:
+- 1. Auszug aus dem Firmenbuch bei juristischen Personen oder eingetragenen Personengesellschaften,
+- 2. Auszug aus dem Vereinsregister und bei gewerbsmäßiger Ausübung aus dem Gewerbeinformationssystem Austria (GISA),
+- 3. Nachweise über die Identität der natürlichen Person einschließlich deren Wohn- und Kontaktadressen,
+- 4. Erklärungen über die Erfüllung der Mindestvoraussetzungen gemäß Abs. 1,
+- 5. Bestätigungen über die Entrichtung von Sozialversicherungsbeiträgen, Steuern und Abgaben oder Erklärungen, dass keine schweren Verfehlungen gegen Bestimmungen des Arbeits- oder Sozialrechtes im Rahmen der beruflichen Tätigkeit vorliegen.
+Die Zulassungsstelle hat die zu erbringenden Nachweise gemäß Z 4 und 5, insbesondere die erforderlichen technischen Voraussetzungen, genauer zu bezeichnen. Erfolgt eine solche Konkretisierung, ist diese auf der Internetseite der Zulassungsstelle allgemein kundzumachen.
+(3) Die Anmeldung und die der Anmeldung anzuschließenden Belege können mit Papier, Telefax oder im Wege automationsunterstützter Datenübertragung bei der Zulassungsstelle eingebracht werden. Hat die Zulassungsstelle Zweifel an der Echtheit der angeschlossenen Belege, kann sie die anmeldende Partei auffordern, die Urkunden im Original vorzulegen. Eine solche Urkunde gilt erst als eingelangt, wenn sie im Original vorliegt.
+(4) Der Zulassungsstelle obliegt die stichprobenmäßige Kontrolle der Einhaltung der Bestimmungen der Verordnung (EU) 2016/589 betreffend die Zulassung sowie deren Aufrechterhaltung. Die EURES-Mitglieder und -Partner sind verpflichtet, der Zulassungsstelle oder den von dieser beauftragten Personen alle für die Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen sowie Einsicht in ihre Geschäftsunterlagen zu gewähren.
+(5) Für die Stichprobenprüfung haben die Bezirksverwaltungsbehörden der Zulassungsstelle auf Ersuchen alle Bestrafungen mitzuteilen, die gegen die angefragten Unternehmen (juristischen Personen) wegen Verstößen gegen die Bestimmungen des Ausländerbeschäftigungsgesetzes, des Lohn- und Sozialdumping-Bekämpfungsgesetzes, BGBl. I Nr. 44/2016, des Arbeitskräfteüberlassungsgesetzes und dieses Bundesgesetzes innerhalb des letzten Jahres rechtskräftig verhängt wurden. Rechtskräftig verhängte Verwaltungsstrafen gegen ein verantwortliches Organ (§ 9 Abs. 1 VStG) oder einen verantwortlichen Beauftragten (§ 9 Abs. 2 oder 3 VStG) sind dabei dem Unternehmen zuzurechnen, für das diese Person tätig wurde. Die Zulassungsstelle hat diese Daten nach längstens drei Jahren zu löschen, sofern sie nicht in einem offenen Rechtsmittelverfahren benötigt werden.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40225014","since":"2020-09-01","amended_by":"BGBl. I Nr. 71/2020"} -->
+
+**Datenverarbeitung**
+§ 13. (1) Die Zulassungsstelle ist ermächtigt, sämtliche Daten zu verarbeiten, die für Zwecke der Zulassung der EURES-Mitglieder und -Partner (§ 12) nach der Verordnung (EU) Nr. 589/2016 von diesen offengelegt werden.
+(2) Das Arbeitsmarktservice ist im Rahmen seiner Tätigkeit als Nationales Koordinierungsbüro (Art. 9 der Verordnung (EU) Nr. 589/2016) berechtigt, die ihm von der Zulassungsstelle und den EURES-Mitgliedern oder -Partnern übermittelten Daten zu verarbeiten. Die EURES-Mitglieder und Partner sind hinsichtlich der von ihnen verarbeiteten und dem Arbeitsmarktservice übermittelten Daten Verantwortliche im Sinne der DSGVO. Das Arbeitsmarktservice ist in der Erfüllung dieser Aufgabe Auftragsverarbeiter hinsichtlich der von den EURES-Mitgliedern und -Partnern übermittelten Daten.
+
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR12108838","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
@@ -226,10 +271,10 @@ ausgesprochen werden.
 (2) Die Richtlinien gemäß § 41 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes über Form und Inhalt der An- und Abmeldungen von Dienstnehmern zur Sozialversicherung haben auf die dem Arbeitsmarktservice übertragenen Aufgaben Bedacht zu nehmen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40029982","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 47","id":"NOR40225008","since":"2020-09-01","amended_by":"BGBl. I Nr. 71/2020"} -->
 
 **Abgabenrechtliche Vorschriften**
-§ 47. Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben, Beilagen und Vollmachten sind von den Stempel- und Rechtsgebühren des Bundes befreit. Diese Befreiung gilt jedoch nicht für die Anzeige gemäß § 4 Abs. 3.
+§ 47. Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben, Beilagen und Vollmachten sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 47a
 <!-- {"label":"§ 47a","id":"NOR12108796","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -237,11 +282,12 @@ ausgesprochen werden.
 § 47a. Beihilfen, die auf Grund dieses Bundesgesetzes zum Zwecke der Arbeitsmarktförderung an Unternehmen gewährt werden, stellen kein Entgelt im Sinne des Umsatzsteuergesetzes 1972, BGBl. Nr. 223, dar.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40029983","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 48","id":"NOR40225009","since":"2020-09-01","amended_by":"BGBl. I Nr. 71/2020"} -->
 
 **Strafbestimmungen**
 § 48. (1) Wer eine auf Arbeitsmarktvermittlung gerichtete Tätigkeit ausübt, die gegen dieses Bundesgesetz oder andere gesetzliche Bestimmungen verstößt, begeht, sofern die Tat weder eine in die Zuständigkeit der Gerichte fallende noch eine nach dem Arbeitskräfteüberlassungsgesetz, BGBl. Nr. 196/1988, strafbare Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe von 726 € bis zu 3 600 €, im Wiederholungsfall von 1 450 € bis zu 7 260 € zu bestrafen.
-(2) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
+(2) Wer eine Änderungsmeldung gemäß § 11 Abs. 3 unterlässt oder Auskünfte oder Einsicht in Geschäftsunterlagen gemäß § 12 Abs. 4 verweigert, begeht, sofern die Tat nicht eine in die Zuständigkeit der Gerichte fallende strafbare Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 500 €, im Wiederholungsfall bis zu 5 000 €, zu bestrafen.
+(3) Die Eingänge aus den gemäß Abs. 1 und Abs. 2 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40029985","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
