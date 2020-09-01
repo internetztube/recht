@@ -25,9 +25,9 @@ language_status: "official"
 § 2. Zeitgerecht vor Ende der Anmeldefrist (§ 3 Abs. 1) sind in den Schulen auf geeignete Weise Informationen über die jeweilige Schule sowie über das Verfahren zur Aufnahme (insbesondere das Ende der Anmeldefrist) bereitzustellen und zugänglich zu machen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40211879","since":"2019-01-10","amended_by":"BGBl. II Nr. 12/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40211887","since":"2020-09-01","amended_by":"BGBl. II Nr. 12/2019"} -->
 
-**Verfahren zur Aufnahme in die 1. Klasse, der Neuen Mittelschule und der Allgemein bildenden höheren Schule**
+**Verfahren zur Aufnahme in die 1. Klasse, der Mittelschule und der Allgemein bildenden höheren Schule**
 § 3. (1) Der Antrag auf Aufnahme ist bei der Schule, deren Besuch in Aussicht genommen wird, so zeitgereicht zu stellen, dass er bis spätestens am 2. Freitag nach den Semesterferien bei der Schulleitung dieser Schule eingelangt ist. Nach diesem Zeitpunkt einlangende Anträge auf Aufnahme sind nach Maßgabe des Zeitpunktes des Einlangens sowie der organisatorischen Gegebenheiten nach Möglichkeit dennoch zu berücksichtigen oder, wenn dies nicht möglich ist, der Aufnahmsbewerberin oder dem Aufnahmsbewerber unverzüglich und nachweislich rückzuübermitteln.
 (2) Gleichzeitig mit dem Antrag auf Aufnahme
 - 1. sind die Bekanntgaben zu machen, die von der betreffenden Schule als für die Durchführung des Verfahrens erforderlich verlangt werden,
