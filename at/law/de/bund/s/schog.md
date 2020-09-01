@@ -494,7 +494,7 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 **4. Polytechnische Schule.**
 **Aufgabe der Polytechnischen Schule**
 § 28. (1) Die Polytechnische Schule schließt an die 8. Schulstufe an und umfaßt eine Schulstufe. Sie hat auf das weitere Leben insbesondere auf das Berufsleben dadurch vorzubereiten, als sie die Allgemeinbildung der Schüler in angemessener Weise zu erweitern und zu vertiefen, durch Berufsorientierung auf die Berufsentscheidung vorzubereiten und eine Berufsgrundbildung zu vermitteln hat. Die Schüler sind je nach Interesse, Neigung, Begabung und Fähigkeit für den Übertritt in Lehre und Berufsschule bestmöglich zu qualifizieren sowie für den Übertritt in weiterführende Schulen zu befähigen. Die Polytechnische Schule ist für Schüler, die die 8. Schulstufe erfolgreich abgeschlossen haben, die 9. Schulstufe.
-(2) Die Schüler können in den Pflichtgegenständen Deutsch, Lebende Fremdsprache und Mathematik durch Differenzierungsmaßnahmen (Leistungsgruppen, Interessensgruppen) sowie durch einen nach Wahl des Schülers erweiterten Unterricht im technischen Bereich oder wirtschaftlich/sozial/kommunikativen Bereich oder in einem sonstigen den Interessen der Schüler und der Wirtschaftsstruktur der Region entsprechenden Bereich in besonderer Weise gefördert werden.
+(2) Zur Förderung der Schülerinnen und Schüler können in den Pflichtgegenständen Deutsch und Kommunikation, Angewandte Mathematik und Lebende Fremdsprache Differenzierungsmaßnahmen (zwei Leistungsniveaus oder Interessensgruppen) vorgesehen werden. Nach Wahl der Schülerin oder des Schülers kann ein erweiterter Unterricht im Cluster Technik, im Cluster Dienstleistungen oder in einem sonstigen, den Interessen, Begabungen und Fähigkeiten der Schülerinnen und Schüler oder der Wirtschaftsstruktur der Region entsprechenden Bereich vorgesehen werden.
 (3) Schüler ohne erfolgreichen Abschluß der 8. Schulstufe sind hinsichtlich ihrer Befähigung für das Arbeits- und Berufsleben besonders zu fördern und zu einem bestmöglichen Bildungsabschluß zu führen.
 (4) Unter Beachtung des Prinzips der sozialen Integration ist Schülern mit sonderpädagogischem Förderbedarf eine der Aufgabe der Sonderschule entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen des Schülers die Unterrichtsziele der Polytechnischen Schule anzustreben sind.
 
@@ -503,10 +503,8 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 
 **Lehrplan der Polytechnischen Schule**
 § 29. (1) Im Lehrplan (§ 6) der Polytechnischen Schule sind vorzusehen:
-- a) als Pflichtgegenstände:
-Religion, Lebenskunde, Deutsch, eine lebende Fremdsprache, Mathematik, Politische Bildung, Wirtschaftskunde, Naturkunde und Ökologie, Gesundheitslehre, Berufsorientierung, Bewegung und Sport;
-- b) als alternative Pflichtgegenstände:
-die im Hinblick auf die Berufsgrundbildung sowie zur Erweiterung und Vertiefung der Allgemeinbildung erforderlichen Unterrichtsgegenstände; diese können in Fachbereiche zusammengefaßt werden, die Berufsfeldern entsprechen.
+- a) als Pflichtgegenstände: Religion, Berufs- und Lebenswelt, Deutsch und Kommunikation, eine lebende Fremdsprache, Angewandte Mathematik, Politische Bildung, Wirtschaft und Ökologie, Bewegung und Sport;
+- b) als alternative Pflichtgegenstände: die im Hinblick auf die Berufsgrundbildung sowie zur Erweiterung und Vertiefung der Allgemeinbildung erforderlichen Unterrichtsgegenstände; diese können in Fachbereiche zusammengefasst werden, die Berufsfeldern bzw. weiterführenden Ausbildungen entsprechen.
 (2) Für Schüler mit sonderpädagogischem Förderbedarf findet der Lehrplan der Polytechnischen Schule insoweit Anwendung, als erwartet werden kann, dass ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im Übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung. Für körperbehinderte und sinnesbehinderte Schüler hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der Polytechnischen Schule (§ 28) Abweichungen vom Lehrplan festzulegen.
 
 ## § 30
