@@ -13,7 +13,7 @@ language_status: "official"
 # Prüfungsgebiete der Pflichtschulabschluss-Prüfung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40191971","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40223863","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Umfang und Inhalt der Prüfungsgebiete**
 § 1. (1) Diese Verordnung legt in der Anlage den Umfang und den Inhalt der nachstehend genannten Prüfungsgebiete der Pflichtschulabschluss-Prüfung fest:
@@ -25,8 +25,8 @@ language_status: "official"
 - 6. Weitere Sprache,
 - 7. Natur und Technik sowie
 - 8. Berufsorientierung.
-(2) Den einzelnen in Abs. 1 genannten Prüfungsgebieten werden Bildungs- und Lehraufgaben sowie die Lehrstoffe von Unterrichtsgegenständen des Lehrplanes der Neuen Mittelschule gemäß Anlage 1 zur Verordnung über die Lehrpläne der Neuen Mittelschule, BGBl. II Nr. 185/2012, und des Lehrplanes der Polytechnischen Schule (auf der 8. Schulstufe) gemäß der Anlage zur Verordnung über den Lehrplan der Polytechnischen Schule, BGBl. II Nr. 236/1997, zugeordnet.
-(3) Die den Prüfungsgebieten zugeordneten Bildungs- und Lehraufgaben der Lehrpläne bilden insofern die Grundlage der Pflichtschulabschluss-Prüfung, als die dort beschriebenen, durch den Unterricht in der Neuen Mittelschule oder in der Polytechnischen Schule (auf der 8. Schulstufe) den Schülerinnen und Schülern zu vermittelnden Kompetenzen bei den Prüfungskandidatinnen und Prüfungskandidaten der Pflichtschulabschluss-Prüfung als gegeben anzunehmen sind.
+(2) Den einzelnen in Abs. 1 genannten Prüfungsgebieten werden Bildungs- und Lehraufgaben sowie die Lehrstoffe von Unterrichtsgegenständen des Lehrplanes der Mittelschule gemäß Anlage 1 zur Verordnung über die Lehrpläne der Mittelschule, BGBl. II Nr. 185/2012, und des Lehrplanes der Polytechnischen Schule (auf der 8. Schulstufe) gemäß der Anlage zur Verordnung über den Lehrplan der Polytechnischen Schule, BGBl. II Nr. 236/1997, zugeordnet.
+(3) Die den Prüfungsgebieten zugeordneten Bildungs- und Lehraufgaben der Lehrpläne bilden insofern die Grundlage der Pflichtschulabschluss-Prüfung, als die dort beschriebenen, durch den Unterricht in der Mittelschule oder in der Polytechnischen Schule (auf der 8. Schulstufe) den Schülerinnen und Schülern zu vermittelnden Kompetenzen bei den Prüfungskandidatinnen und Prüfungskandidaten der Pflichtschulabschluss-Prüfung als gegeben anzunehmen sind.
 (4) Die den Prüfungsgebieten zugeordneten Lehrstoffe des Lehrplanes bilden den Prüfungsstoff. Der Nachweis der Erfüllung der Kompetenzanforderungen bestätigt die Annahme des Vorliegens der vom betreffenden Prüfungsgebiet umfassten Kompetenzen gemäß Abs. 3.
 
 ## § 2
@@ -68,12 +68,12 @@ language_status: "official"
 (3) § 1 Abs. 2 und 3 sowie die Anlage treten mit 1. September 2020 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40191974","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40223865","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Anlage**
 **Umfang und Inhalt der Prüfungsgebiete der Pflichtschulabschluss-Prüfung**
-Die als „Kompetenzanforderungen“ den Prüfungsgebieten zugeordneten (Teile von) Bildungs- und Lehraufgaben der Lehrpläne der Neuen Mittelschule (Anlage 1 zur Verordnung BGBl. II Nr. 185/2012) und der Polytechnischen Schule auf der 8. Schulstufe (Anlage zur Verordnung BGBl. II Nr. 236/1997) sind im Sinne des § 1 Abs. 3 dieser Verordnung zu verstehen und der Prüfung zu Grunde zu legen. Der Kompetenznachweis erfolgt durch die positive Beurteilung des Prüfungsgebietes nach den Anforderungen der grundlegenden oder der vertieften Allgemeinbildung gemäß dem Lehrplan der Neuen Mittelschule.
-Als Prüfungsstoff sind den Prüfungsgebieten Lehrstoffe oder Teile von Lehrstoffen der Lehrpläne der Neuen Mittelschule und der Polytechnischen Schule (auf der 8. Schulstufe) zugeordnet.
+Die als „Kompetenzanforderungen“ den Prüfungsgebieten zugeordneten (Teile von) Bildungs- und Lehraufgaben der Lehrpläne der Mittelschule (Anlage 1 zur Verordnung BGBl. II Nr. 185/2012) und der Polytechnischen Schule auf der 8. Schulstufe (Anlage zur Verordnung BGBl. II Nr. 236/1997) sind im Sinne des § 1 Abs. 3 dieser Verordnung zu verstehen und der Prüfung zu Grunde zu legen. Der Kompetenznachweis erfolgt durch die positive Beurteilung des Prüfungsgebietes nach den Anforderungen der Leistungsniveaus „Standard“ sowie „Standard AHS gemäß dem Lehrplan der Mittelschule.
+Als Prüfungsstoff sind den Prüfungsgebieten Lehrstoffe oder Teile von Lehrstoffen der Lehrpläne der Mittelschule und der Polytechnischen Schule (auf der 8. Schulstufe) zugeordnet.
 Sofern sich die den genannten Lehrplänen (wortgetreu) entnommenen Passagen auf Unterricht und auf Schülerinnen und Schüler beziehen, gelten sie unter sinngemäßer Anwendung auf die Externistenprüfungssituation für Prüfungskandidatinnen und Prüfungskandidaten der Pflichtschulabschluss-Prüfung.
 **1. Deutsch – Kommunikation und Gesellschaft**
 **A. Kompetenzanforderungen:**
