@@ -1948,7 +1948,7 @@ endet, gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendu
 (13) Wird eine Leiterin oder ein Leiter mit der zusätzlichen Leitung einer weiteren Schule oder mehrerer weiterer Schulen betraut, so gebührt eine Dienstzulage. Diese Dienstzulage ist in der Weise zu bemessen, wie die Dienstzulage einer Schulleitung zu bemessen wäre, wenn die geleiteten Schulen eine einzelne Schule wären.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40220178","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 58","id":"NOR40230241","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 58. (1) Eine Dienstzulage gebührt
 - 1. den Direktorstellvertretern an Höheren Internatsschulen des Bundes,
@@ -1966,12 +1966,12 @@ endet, gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendu
 - 13. den Fachvorständen an selbständig geführten Hotelfachschulen und an Hotelfachschulen, die einer anderen Lehranstalt als einer höheren Lehranstalt für Tourismus (höheren Lehranstalt für Fremdenverkehrsberufe) eingegliedert sind.
 (2) Die Dienstzulage gemäß Abs. 1 beträgt zwei Drittel der Dienstzulage, die dem Inhaber der Funktion in seiner Verwendungsgruppe und in der Dienstzulagengruppe, in der die Schule (das Universitätsinstitut) eingereiht ist, nach § 57 Abs. 1 und 8 zustehen würde, wenn er Leiter wäre.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 165/2005)
-(4) Lehrern der Verwendungsgruppe L 2b 1, die an Neuen Mittelschulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 87,2 €. Lehrern der Verwendungsgruppe L 2b 1, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 159,0 €.
+(4) Lehrern der Verwendungsgruppe L 2b 1, die an Mittelschulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 87,2 €. Lehrern der Verwendungsgruppe L 2b 1, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 159,0 €.
 (5) Den nachstehend angeführten Lehrern der Verwendungsgruppe L 3 gebührt eine Dienstzulage:
-- 1. Fremdsprachlehrern an Neuen Mittelschulen und Polytechnischen Schulen,
+- 1. Fremdsprachlehrern an Mittelschulen und Polytechnischen Schulen,
 - 2. Musiklehrern an mittleren und höheren Schulen sowie an den den Akademien verwandten Lehranstalten mit der Lehrbefähigungsprüfung (Staatsprüfung) aus Gesang,
-- 3. Lehrern für Werkerziehung an Neuen Mittelschulen, Sonderschulen oder Polytechnischen Schulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Neuen Mittelschulen,
-- 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Übungsschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Neuen Mittelschulen.
+- 3. Lehrern für Werkerziehung an Mittelschulen, Sonderschulen oder Polytechnischen Schulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Mittelschulen,
+- 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Übungsschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Mittelschulen.
 Lehrern, die auf den in Z 3 und 4 angeführten Arbeitsplätzen verwendet werden und die auch die dort angeführte Befähigung aufweisen, gebührt eine Dienstzulage auch dann, wenn sie der Verwendungsgruppe L 2b 1 angehören.
 (6) Die im Abs. 5 angeführte Dienstzulage beträgt
 | in der Verwendungs-gruppe | in der Zulagenstufe |
@@ -1985,7 +1985,7 @@ Die Zulagenstufe 2 gebührt in der Verwendungsgruppe L 2b 1 ab der Gehaltsstufe 
 (9) Der Koordinatorin oder dem Koordinator im Fachbereich Inklusiv- und Sonderpädagogik an einer Bildungsdirektion gebührt eine Dienstzulage in der Höhe von 951,3 €.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40220179","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 59","id":"NOR40230242","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung eines Schulclusters oder einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
 (2) Lehrern, die mit der Leitung einer Praxisschule, die einer Pädagogischen Hochschule eingegliedert ist, betraut sind, gebührt eine Dienstzulage in der Höhe von 640,2 €.
@@ -1997,7 +1997,7 @@ Die Zulagenstufe 2 gebührt in der Verwendungsgruppe L 2b 1 ab der Gehaltsstufe 
 § 58 Abs. 7 ist anzuwenden.
 (5) Lehrern
 - 1. der Verwendungsgruppe L 2a 1, die die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 erfüllen und auf einem für Lehrer dieser Verwendungsgruppe vorgesehenen Arbeitsplatz oder an einer einer Pädagogischen Hochschule eingegliederten Praxisschule verwendet werden,
-- 2. der Verwendungsgruppe L 2b 1, die als Lehrer für Werkerziehung die weiterführende Ausbildung zum Hauptschullehrer erfolgreich abgeschlossen haben, die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 erfüllen und als Lehrperson an der Neuen Mittelschule in beiden ihrer Ausbildung entsprechenden Gegenständen verwendet werden,
+- 2. der Verwendungsgruppe L 2b 1, die als Lehrer für Werkerziehung die weiterführende Ausbildung zum Hauptschullehrer erfolgreich abgeschlossen haben, die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 erfüllen und als Lehrperson an der Mittelschule in beiden ihrer Ausbildung entsprechenden Gegenständen verwendet werden,
 gebührt für die Dauer dieser Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2a 2 jener Gehaltsstufe, der sie im Falle einer Überstellung in diese Verwendungsgruppe angehören würden; § 58 Abs. 7 gilt sinngemäß.
 (6) Lehrern der Verwendungsgruppe L 2b 1, die die bis zum 31. Dezember 1977 geltenden Erfordernisse für die Anstellung in der Verwendungsgruppe L 2b 2 oder L 2b 3 erfüllen und auf einem für Lehrer einer der beiden Verwendungsgruppen vorgesehenen Arbeitsplatz verwendet werden, gebührt für die Dauer dieser Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem
 Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das sie im Fall einer Überstellung in die Verwendungsgruppe L 2a 1 erhalten würden.
@@ -2050,7 +2050,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (Anm.: Abs. 13 aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40220180","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 59a","id":"NOR40230243","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 59a. (1) Klassenlehrern an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Klassenlehrer
 - 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 96,0 €,
@@ -2065,15 +2065,15 @@ Diese Dienstzulage gebührt nicht aus Anlaß des Unterrichtes eines oder mehrere
 L 2a 1 oder L 2a 2, die als Praxisschullehrer an Volksschulen ganzjährig mit der Erteilung praxisschulmäßigen Religionsunterrichts betraut sind,
 - 2. Klassenlehrern der Verwendungsgruppe L 2b 1 an Volksschulen, die mit der Führung einer ganzjährig praxisschulmäßig eingerichteten Praxisschulklasse betraut sind, sowie Religionslehrern der Verwendungsgruppe L 2b 1, die als Praxisschullehrer an Volksschulen ganzjährig mit der Erteilung praxisschulmäßigen Religionsunterrichts betraut sind,
 - 3. Lehrern der Verwendungsgruppe L 2a 2, die
-  - a) an Neuen Mittelschulen, Sonderschulen oder Polytechnischen Schulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts im Umfang des Unterrichts an Praxisschulen betraut sind,
+  - a) an Mittelschulen, Sonderschulen oder Polytechnischen Schulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts im Umfang des Unterrichts an Praxisschulen betraut sind,
   - b) als Praxisschullehrer an Pädagogischen Hochschulen oder als Religionslehrer an Praxisschulen der Pädagogischen Hochschulen verwendet werden,
   - c) an Berufsschulen mit der Führung einer lehrgangsmäßig oder ganzjährig praxisschulmäßig eingerichteten Berufsschulklasse sowie an berufsbildenden mittleren und höheren Schulen mit der Führung einer ganzjährig praxisschulmäßig eingerichteten Praxisschulklasse betraut sind,
-- 4. Lehrern der Verwendungsgruppe L 2b 1, die an Neuen Mittelschulen,, an Polytechnischen Schulen oder an Sonderschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in den im Rahmen der Ausbildung der Lehrpersonen an Neuen Mittelschulen oder Sonderschulen vorgesehenen Gegenständen „Textiles Werken“ und „Ernährung und Haushalt“ oder an Volksschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in dem im Rahmen der Volksschullehrer-Ausbildung vorgesehenen Gegenstand „Textiles Werken“ jeweils im Umfang des Unterrichts an Praxisschulen betraut sind,
+- 4. Lehrern der Verwendungsgruppe L 2b 1, die an Mittelschulen,, an Polytechnischen Schulen oder an Sonderschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in den im Rahmen der Ausbildung der Lehrpersonen an Mittelschulen oder Sonderschulen vorgesehenen Gegenständen „Textiles Werken“ und „Ernährung und Haushalt“ oder an Volksschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in dem im Rahmen der Volksschullehrer-Ausbildung vorgesehenen Gegenstand „Textiles Werken“ jeweils im Umfang des Unterrichts an Praxisschulen betraut sind,
 - 5. Lehrern der Verwendungsgruppen
   - a) L 3,
   - b) L 2b 1 und
   - c) L 2a 1,
-die an Volksschulen oder Neuen Mittelschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in einer Fremdsprache im Umfang des Unterrichts an Praxisschulen betraut sind oder
+die an Volksschulen oder Mittelschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in einer Fremdsprache im Umfang des Unterrichts an Praxisschulen betraut sind oder
 - 6. Lehrern der Verwendungsgruppen
   - a) L 3 und
   - b) L 2b 1,
@@ -2095,7 +2095,7 @@ Bei der Verwendung mehrerer Lehrer in derselben Klasse gebührt die Dienstzulage
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59b
-<!-- {"label":"§ 59b","id":"NOR40220181","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 59b","id":"NOR40230244","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 59b. (1) An Polytechnischen Schulen gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache
@@ -2113,18 +2113,18 @@ Schülergruppen zu koordinieren haben,
   - b) 86,1 €, wenn an der betreffenden Schule in mindestens 60 Schülergruppen
 leistungsdifferenzierter Unterricht erteilt wird,
 - 4. Leiter einer sonstigen allgemeinbildenden Pflichtschule mit angeschlossener Polytechnischer Schule und Lehrer, die mit der Leitung einer solchen Schule betraut sind, 35,3 €.
-Der Anspruch nach den Z 1 bis 4 besteht auch während des Beobachtungszeitraumes, der am Beginn des Schuljahres der Einstufung in die einzelnen Leistungsgruppen vorangeht.
-(1a) An Neuen Mittelschulen gebührt den Lehrpersonen der Verwendungsgruppen L 2a für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
+Der Anspruch nach den Z 1 bis 4 besteht auch während des Beobachtungszeitraumes, der am Beginn des Schuljahres der Einstufung in die einzelnen Leistungsniveaus vorangeht.
+(1a) An Mittelschulen gebührt den Lehrpersonen der Verwendungsgruppen L 2a für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrpersonen in den Pflichtgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache
   - a) 68,4 €, wenn sie einen dieser Gegenstände in einer Klasse im vollen oder überwiegenden Ausmaß der dafür in der Stundentafel des von der Bundesministerin oder vom Bundesminister verordneten Lehrplans vorgesehenen Anzahl an Wochenstunden unterrichten,
   - b) 86,1 €, wenn sie denselben Gegenstand in mehreren Klassen oder mehrere dieser Gegenstände in einer Klasse oder in mehreren Klassen jeweils im vollen oder überwiegenden Ausmaß der dafür in der Stundentafel des von der Bundesministerin oder vom Bundesminister verordneten Lehrplans vorgesehenen Anzahl an Wochenstunden unterrichten,
 - 2. Koordinatorinnen bzw. Koordinatoren
-  - a) 86,1 €, wenn die Neue Mittelschule bis zu zwölf Klassen aufweist,
-  - b) 102,6 €, wenn die Neue Mittelschule mehr als zwölf Klassen aufweist,
+  - a) 86,1 €, wenn die Mittelschule bis zu zwölf Klassen aufweist,
+  - b) 102,6 €, wenn die Mittelschule mehr als zwölf Klassen aufweist,
 - 3. Leiterinnen und Leitern
-  - a) 68,4 €, wenn die Neue Mittelschule bis zu acht Klassen aufweist,
-  - b) 86,1 €, wenn die Neue Mittelschule mehr als acht Klassen aufweist.
-Es dürfen bis zu drei Koordinatorinnen oder Koordinatoren gemäß Z 2 pro Schule bestellt werden; einer Lehrperson gebührt höchstens eine Dienstzulage gemäß Z 2. Für die an Neuen Mittelschulen für Kinder mit sonderpädagogischem Förderbedarf zusätzlich eingesetzten Lehrpersonen gilt Z 1 mit folgender Maßgabe: die Zulage gemäß lit. a gebührt auch dann, wenn sie in den Pflichtgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache insgesamt mindestens drei Wochenstunden unterrichten; die Zulage gemäß lit. b gebührt auch dann, wenn sie in den genannten Gegenständen mindestens insgesamt sechs Wochenstunden unterrichten. Z 1 findet ferner auf Lehrpersonen der Verwendungsgruppe L 2a an nach dem Lehrplan der Neuen Mittelschule geführten Sonderschulen Anwendung, soweit diese nach dem Lehrplan der Neuen Mittelschule unterrichten.
+  - a) 68,4 €, wenn die Mittelschule bis zu acht Klassen aufweist,
+  - b) 86,1 €, wenn die Mittelschule mehr als acht Klassen aufweist.
+Es dürfen bis zu drei Koordinatorinnen oder Koordinatoren gemäß Z 2 pro Schule bestellt werden; einer Lehrperson gebührt höchstens eine Dienstzulage gemäß Z 2. Für die an Mittelschulen für Kinder mit sonderpädagogischem Förderbedarf zusätzlich eingesetzten Lehrpersonen gilt Z 1 mit folgender Maßgabe: die Zulage gemäß lit. a gebührt auch dann, wenn sie in den Pflichtgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache insgesamt mindestens drei Wochenstunden unterrichten; die Zulage gemäß lit. b gebührt auch dann, wenn sie in den genannten Gegenständen mindestens insgesamt sechs Wochenstunden unterrichten. Z 1 findet ferner auf Lehrpersonen der Verwendungsgruppe L 2a an nach dem Lehrplan der Mittelschule geführten Sonderschulen Anwendung, soweit diese nach dem Lehrplan der Mittelschule unterrichten.
 (2) An Berufsschulen gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer für die leistungsdifferenzierten Pflichtgegenstände im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts
   - a) 68,4 €, wenn sie in einer oder zwei,
@@ -2142,12 +2142,12 @@ Schülergruppen zu koordinieren haben,
 Schülergruppen zu koordinieren haben,
 - 4. Leiter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 67,4 €,
 - 5. Direktorstellvertreter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 34,2 €.
-Der Anspruch nach den Z 1 bis 5 besteht auch während des Beobachtungszeitraumes, der am Beginn des Schuljahres der Einstufung in die einzelnen Leistungsgruppen vorangeht. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
+Der Anspruch nach den Z 1 bis 5 besteht auch während des Beobachtungszeitraumes, der am Beginn des Schuljahres der Einstufung in die einzelnen Leistungsniveaus vorangeht. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
 (3) An Schulen mit besonderer Berücksichtigung der musischen oder sportlichen Ausbildung gebührt den nach § 2 der Verordnung BGBl. Nr. 135/1985 bestellten Fachkoordinatoren für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Fachkoordinatoren, die den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 4 bis 8 Klassen zu koordinieren haben,
 - 1. 102,6 € in einer der Verwendungsgruppen L 2 oder L 3,
 - 2. 120,3 € in der Verwendungsgruppe L 1.
 Die Dienstzulage erhöht sich in der jeweiligen Verwendungsgruppe um 40 vH, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 9 bis 12 Klassen zu koordinieren hat. Sie erhöht sich in der jeweiligen Verwendungsgruppe um 80 vH, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 13 oder mehr Klassen zu koordinieren hat.
-(4) Dem Lehrer, der als Schülerberater an einer Neuen Mittelschule verwendet wird, gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt an Neuen Mittelschulen mit
+(4) Dem Lehrer, der als Schülerberater an einer Mittelschule verwendet wird, gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt an Mittelschulen mit
 - bis zu 4 Klassen 60%
 - 5 bis 7 Klassen 75%
 - 8 oder 9 Klassen 90%
@@ -2155,7 +2155,7 @@ Die Dienstzulage erhöht sich in der jeweiligen Verwendungsgruppe um 40 vH, wenn
 - 13 bis 15 Klassen 110%
 - 16 bis 18 Klassen 120%
 - mehr als 18 Klassen 130%
-von 134,6 €. Die Dienstzulage gebührt je Neuer Mittelschule nur einem Lehrer. Je Neuer Mittelschule darf nur ein Lehrer als Schülerberater verwendet werden.
+von 134,6 €. Die Dienstzulage gebührt je Mittelschule nur einem Lehrer. Je Mittelschule darf nur ein Lehrer als Schülerberater verwendet werden.
 (5) Dem Lehrer, der als Schülerberater an einer Sonderschule mit mindestens zwei Klassen der fünften bis neunten Schulstufe verwendet wird, gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt an Sonderschulen mit
 - 2 Klassen der 5. bis 9. Schulstufe 60%
 - 3 Klassen der 5. bis 9. Schulstufe 80%
@@ -2204,18 +2204,18 @@ der Dienstzulage, die dem Lehrer gemäß § 57 gebühren würde, wenn er Leiter 
 - 2. vier Jahre in allen anderen Fällen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40220182","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 60","id":"NOR40230246","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 60. (1) Lehrern
 - 1. der Verwendungsgruppe L 2a 1, die, ohne die Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2a 2 zu erfüllen, auf einem für
-  - a) Lehrpersonen an der Neuen Mittelschule Sonder- oder Berufsschullehrpersonen oder Lehrpersonen an Polytechnischen Schulen,
-  - b) Religionslehrpersonen an Neuen Mittelschulen Sonder- oder Berufsschulen oder an Polytechnischen Schulen oder
-  - c) Lehrpersonen für Fremdsprachen an Neuen Mittelschulen, Sonderschulen oder an Polytechnischen Schulen
+  - a) Lehrpersonen an der Mittelschule, Sonder- oder Berufsschullehrpersonen oder Lehrpersonen an Polytechnischen Schulen,
+  - b) Religionslehrpersonen an Mittelschulen, Sonder- oder Berufsschulen oder an Polytechnischen Schulen oder
+  - c) Lehrpersonen für Fremdsprachen an Mittelschulen, Sonderschulen oder an Polytechnischen Schulen
 der Verwendungsgruppe L 2a 2 vorgesehenen Arbeitsplatz verwendet werden,
 - 2. der Verwendungsgruppe L 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2b 2 zu erfüllen, auf einem für
-  - a) Lehrpersonen an der Neuen Mittelschule oder Sonderschullehrpersonen,
-  - b) Religionslehrpersonen an Neuen Mittelschulen oder Sonderschulen oder
-  - c) Lehrpersonen für Fremdsprachen an Neuen Mittelschulen, oder Sonderschulen oder an Polytechnischen Schulen
+  - a) Lehrpersonen an der Mittelschule oder Sonderschullehrpersonen,
+  - b) Religionslehrpersonen an Mittelschulen oder Sonderschulen oder
+  - c) Lehrpersonen für Fremdsprachen an Mittelschulen, Sonderschulen oder an Polytechnischen Schulen
 vorgesehenen Arbeitsplatz verwendet werden,
 - 3. der Verwendungsgruppe L 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2b 3 zu erfüllen, auf einem für
   - a) Berufsschullehrer oder Lehrer an Polytechnischen Schulen oder
@@ -2231,7 +2231,7 @@ gebührt für die Dauer dieser Verwendung eine Dienstzulage.
 Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
 (3) Für die Dauer der betreffenden Verwendung gebührt
 - 1. Lehrern der Verwendungsgruppe L 3, die – ohne die im § 58 Abs. 5 Z 3 oder 4 angeführten Befähigungen aufzuweisen – in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden und
-- 2. Religionslehrern der Verwendungsgruppe L 3, die an Neuen Mittelschulen, Sonderschulen oder Polytechnischen Schulen verwendet werden,
+- 2. Religionslehrern der Verwendungsgruppe L 3, die an Mittelschulen, Sonderschulen oder Polytechnischen Schulen verwendet werden,
 eine Dienstzulage von 57,4 €. Sie erhöht sich bei den an Polytechnischen Schulen verwendeten Lehrern um 48,7 €. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
 (4) Abs. 3 ist auf Lehrer der Verwendungsgruppe L 2b 1, die das Ernennungserfordernis für diese Verwendungsgruppe ausschließlich nach Z 26.2 lit. b oder Z 26.8 der Anlage 1 zum BDG 1979 in der gemäß § 248a Abs. 1 BDG 1979 anzuwendenden Fassung erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 17,7 € und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 14,4 € beträgt; Abs. 1 ist auf diese Lehrer nicht anzuwenden.
 (5) Erziehern der Verwendungsgruppe L 2b 1 mit der Befähigung und Verwendung als Sondererzieher, die nicht die Voraussetzungen des § 59a Abs. 3 erfüllen, gebührt eine Dienstzulage in halber Höhe der Dienstzulage nach § 59a Abs. 3.
@@ -2285,7 +2285,7 @@ als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichar
 (2) Der mit Leitungsaufgaben teilbetrauten Lehrperson (§ 213a Abs. 1 oder 2 BDG 1979) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 57 und dem Ausmaß der Teilbetrauung zu bemessen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40230538","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 61","id":"NOR40230248","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 61. (1) Überschreitet der Lehrer durch
@@ -2389,12 +2389,12 @@ Maßgebend für die Bestimmung ist die aus der Nebenleistung erwachsende zusätz
 (6) Bei Schularten mit einem gemäß Schulzeitgesetz abweichendem Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 oder auf Grund einer Verordnung gemäß Abs. 3 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 61c
-<!-- {"label":"§ 61c","id":"NOR40220187","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 61c","id":"NOR40230251","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Vergütung für die Klassenführung bei den Landeslehrern**
 § 61c. (1) Einem Lehrer
 - 1. an Volksschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 94,9 €,
-- 2. an Neuen Mittelschulen, Polytechnischen Schulen oder an Sonderschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 94,9 €,
+- 2. an Mittelschulen, Polytechnischen Schulen oder an Sonderschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 94,9 €,
 - 3. an Berufsschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 157,8 €, bei Führung der Klassenvorstandsgeschäfte für mehr als drei Klassen in der doppelten Höhe.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 119/2002)
 (3) Wird während eines Monats ein anderer Lehrer mit der Führung der Klassenvorstandsgeschäfte betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrern entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
@@ -2493,14 +2493,14 @@ pro Stunde. Auf die für die Höhe dieser Vergütung maßgebende Zahl der Studie
 des Gehalts der Gehaltsstufe 8 der Verwendungsgruppe L 1.
 
 ## § 63b
-<!-- {"label":"§ 63b","id":"NOR40220192","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 63b","id":"NOR40230256","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Abgeltungen im Zusammenhang mit abschließenden Prüfungen**
 § 63b. (1) Der Lehrperson gebührt für die kontinuierliche Betreuung einer abschließenden Arbeit im Verlauf der letzten Schulstufe (§ 37 Abs. 4 Schulunterrichtsgesetz – SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2010 und § 37 Abs. 4 in Verbindung mit § 69 Abs. 9 Z 2 Schulunterrichtsgesetz für Berufstätige, Kollegs und Vorbereitungslehrgänge – SchUG-BKV, BGBl. I Nr. 33/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2015) eine Abgeltung. Die Abgeltung beträgt im Fall einer
 - 1. Abschlussarbeit 7,73 von Hundert,
 - 2. vorwissenschaftlichen Arbeit und einer Diplomarbeit 9,82 von Hundert
 des Referenzbetrages gemäß § 3 Abs. 4 je betreuter Arbeit. Dabei ist der Gehaltsansatz für September des Jahres zugrunde zu legen, in dem das Schuljahr beginnt, in dessen Verlauf die Betreuung stattfindet. Wird eine abschließende Arbeit durch mehrere Lehrpersonen betreut, ist die Abgeltung durch die Anzahl der beteiligten Lehrpersonen zu teilen.
-(2) Die Abgeltung für die Betreuung der abschließenden Arbeiten gemäß Abs. 1 gebührt im Fall des Betreuungswechsels der zunächst betreuenden und der die Betreuung fortsetzenden Lehrperson in Abhängigkeit vom jeweiligen Zeitraum ihrer aufrechten Bestellung zur Betreuerin bzw. zum Betreuer (Bestellungszeitraum) in der Betreuungsphase. Als Betreuungsphase gelten die Kalendermonate September bis April des Schuljahres, in dessen Verlauf die Betreuung stattzufinden hat. Für jeden vom Bestellungszeitraum erfassten Kalendermonat in der Betreuungsphase gebührt je ein Achtel der Abgeltung gemäß Abs. 1. Im Falle des Wechsels während eines Monats gebührt der auf diesen Monat entfallende Betrag den beiden Lehrpersonen anteilig entsprechend der jeweiligen Betreuungsdauer. Einer Lehrperson, welche die Betreuung der abschließenden Arbeit deshalb nicht weiterführen kann, weil eine Schülerin oder ein Schüler diese abbricht, gebührt die anteilige Abgeltung für die Kalendermonate bis zum Abbruch der Arbeit; erfolgt der Abbruch während eines Kalendermonats gebührt der auf diesen Monat entfallende Betrag aliquot.
+(2) Die Abgeltung für die Betreuung der abschließenden Arbeiten gemäß Abs. 1 gebührt im Fall des Betreuungswechsels der zunächst betreuenden und der die Betreuung fortsetzenden Lehrperson in Abhängigkeit vom jeweiligen Zeitraum ihrer aufrechten Bestellung zur Betreuerin bzw. zum Betreuer (Bestellungszeitraum) in der Betreuungsphase. Als Betreuungsphase gelten die Kalendermonate September bis April des Schuljahres, in dessen Verlauf die Betreuung stattzufinden hat. Für jeden vom Bestellungszeitraum erfassten Kalendermonat in der Betreuungsphase gebührt je ein Achtel der Abgeltung gemäß Abs. 1. Beträgt der Betreuungszeitraum des letzten Schuljahres aufgrund der schulrechtlichen Vorschriften weniger als acht Monate, gebührt der die abschließende Arbeit (zuletzt) betreuenden Lehrperson die Abgeltung gemäß Abs. 1 auch für die restlichen Monate. Im Falle des Wechsels während eines Monats gebührt der auf diesen Monat entfallende Betrag den beiden Lehrpersonen anteilig entsprechend der jeweiligen Betreuungsdauer. Einer Lehrperson, welche die Betreuung der abschließenden Arbeit deshalb nicht weiterführen kann, weil eine Schülerin oder ein Schüler diese abbricht, gebührt die anteilige Abgeltung für die Kalendermonate bis zum Abbruch der Arbeit; erfolgt der Abbruch während eines Kalendermonats gebührt der auf diesen Monat entfallende Betrag aliquot.
 (3) Der Lehrperson, die gemäß den geltenden Prüfungsordnungen mit der Abhaltung von Unterrichtseinheiten im Rahmen von Arbeitsgruppen zur Vorbereitung auf die mündliche Prüfung im Rahmen der Abschlussprüfung, der Diplomprüfung, der teilzentralen Reifeprüfung oder der teilzentralen Reife- und Diplomprüfung betraut ist, gebührt für jede gehaltene Unterrichtseinheit eine Abgeltung in Höhe von 2,5 von Hundert des Referenzbetrages gemäß § 3 Abs. 4. Arbeitsgruppen dürfen pro Prüfungsgebiet der mündlichen Abschlussprüfung, Diplomprüfung, Reifeprüfung oder Reife- und Diplomprüfung zum jeweiligen Haupttermin in der Anzahl gebildet werden, die dem Ergebnis der Teilung der Gesamtzahl der im Prüfungsgebiet zu betreuenden Prüfungskandidatinnen und Prüfungskandidaten durch 20, gegebenenfalls aufgerundet auf die nächste ganze Zahl, entspricht. Die Arbeitsgruppen dürfen im Umfang von bis zu vier Unterrichtseinheiten geführt werden.
 (4) Für die Vorbereitung von Prüfungskandidatinnen und Prüfungskandidaten auf die mündliche Prüfung nach der Klausurprüfung im Rahmen einer Reifeprüfung (Reife- und Diplomprüfung) an Schulen für Berufstätige (Prüfungsordnung AHS-B, BGBl. II Nr. 400/1999, sowie Prüfungsordnung Kollegs und Sonderformen für Berufstätige an BMHS, BGBl. II Nr. 70/2000, in der Fassung der Verordnung BGBl. II Nr. 160/2015), einer Diplomprüfung an der Bildungsanstalt für Elementarpädagogik – Kolleg oder einer Diplomprüfung an der Bildungsanstalt für Sozialpädagogik – Kolleg (Prüfungsordnung Kollegs und Sonderformen für Berufstätige an Bildungsanstalten, BGBl. II Nr. 58/2000, in der Fassung der Verordnung BGBl. II Nr. 160/2015) gebührt
 - 1. Lehrpersonen der Verwendungsgruppen L PH oder L 1 eine Abgeltung von 230,8 € und
