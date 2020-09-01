@@ -18,7 +18,7 @@ language_status: "official"
 **1. ABSCHNITT**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
-§ 1. Diese Verordnung gilt für die an öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten berufsbildenden mittleren und höheren Schulen, allgemeinbildenden höheren Schulen, Schulen für Berufstätige sowie an den Sonderformen der Neuen Mittelschule und der allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen oder sportlichen Ausbildung durchzuführenden Aufnahms- und Eignungsprüfungen.
+§ 1. Diese Verordnung gilt für die an öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten berufsbildenden mittleren und höheren Schulen, allgemeinbildenden höheren Schulen, Schulen für Berufstätige sowie an den Sonderformen der Mittelschule und der allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen oder sportlichen Ausbildung durchzuführenden Aufnahms- und Eignungsprüfungen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40192734","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
@@ -332,7 +332,7 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 <!-- {"label":"§ 41","id":"NOR40223820","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **7. ABSCHNITT**
-**Eignungsprüfung an allgemeinbildenden höheren Schulen, Neuen Mittelschulen unter besonderer Berücksichtigung der musischen Ausbildung**
+**Eignungsprüfung an allgemeinbildenden höheren Schulen und Mittelschulen unter besonderer Berücksichtigung der musischen Ausbildung**
 **Zweck der Eignungsprüfung**
 § 41. (1) Die Eignungsprüfung dient der Feststellung, ob der Aufnahmsbewerber die erforderliche Eignung im Hinblick auf die besonderen Aufgaben der Sonderform mit musischer Ausbildung besitzt.
 (2) Die Eignungsprüfung für die Aufnahme in eine Sonderform der allgemeinbildenden höheren Schule für Studierende der Musik wird durch den Nachweis der bestandenen Aufnahmsprüfung an der Hochschule für Musik und darstellende Kunst oder an dem Konservatorium mit Öffentlichkeitsrecht ersetzt, an der/dem der Aufnahmsbewerber einen Vorbereitungs- oder Ausbildungslehrgang besucht.
@@ -375,7 +375,7 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 <!-- {"label":"§ 46","id":"NOR40223821","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **8. ABSCHNITT**
-**Eignungsprüfung an allgemeinbildenden höheren Schulen, Neuen Mittelschulen unter besonderer Berücksichtigung der sportlichen Ausbildung (einschließlich der Neuen Skimittelschulen)**
+**Eignungsprüfung an allgemeinbildenden höheren Schulen und Mittelschulen unter besonderer Berücksichtigung der sportlichen Ausbildung (einschließlich der Skimittelschulen)**
 **Zweck der Eignungsprüfung**
 § 46. Die Eignungsprüfung dient der Feststellung, ob der Aufnahmsbewerber die erforderliche körperliche Eignung im Hinblick auf die besonderen Aufgaben der Sonderform mit sportlicher Ausbildung besitzt.
 
