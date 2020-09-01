@@ -124,14 +124,14 @@ anzuerkennen. Z 2 gilt nur für Hochschullehrgänge, die an öffentlichen Pädag
 (6) Im Bereich der Fort- und Weiterbildung sind die zur Erfüllung dieser Aufgaben erforderlichen Subventionen zum Personalaufwand des Lehrpersonals unter sinngemäßer Anwendung der §§ 30 und 31 nach Maßgabe einer jährlich im Einvernehmen mit dem zuständigen Regierungsmitglied festzulegenden Planung zu gewähren. Dies gilt nicht für die religionspädagogische Fort- und Weiterbildung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40196550","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40212213","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **3. Abschnitt**
 **Aufgaben und leitende Grundsätze**
 **Aufgaben der Pädagogischen Hochschule**
 § 8. (1) Die Pädagogische Hochschule hat mit dem Fokus auf die pädagogische Profession und ihre Berufsfelder im Rahmen von Lehre und Forschung nach internationalen Standards sowohl Lehrerinnen und Lehrer sowie nach Maßgabe des Bedarfs Personen in allgemeinen pädagogischen Berufsfeldern aus-, fort- und weiterzubilden. Den Anforderungen des Berufs der Pädagoginnen und Pädagogen ist durch Angebote der bildungswissenschaftlichen, fachwissenschaftlichen, fachdidaktischen und pädagogisch-praktischen Ausbildung Rechnung zu tragen. In allen pädagogischen Berufsfeldern ist Forschung zu betreiben, um wissenschaftliche Erkenntnisse zur Weiterentwicklung der Lehre zu erlangen. Die Pädagogische Hochschule hat im Rahmen ihrer wissenschaftlich-berufsfeldbezogenen Lehre und Forschung an der Schulentwicklung mitzuwirken sowie durch die Begleitung und Beratung von Bildungsinstitutionen, vornehmlich Schulen, zu deren Qualitätsentwicklung beizutragen.
 (2) Die Pädagogische Hochschule hat weiters durch die Schul- und Berufspraxis sowie durch wissenschaftlich-berufsfeldbezogene Forschung und Lehre die Befähigung zur verantwortungsbewussten Ausübung von Berufen im Bereich pädagogischer Berufsfelder zu vermitteln.
-(3) Im Rahmen jeder Pädagogischen Hochschule ist eine Praxisschule für die Volksschule oder für die Neue Mittelschule gemäß § 22 zu führen. Es kann darüber hinaus bei Bedarf eine weitere Praxisschule für die jeweils andere Schulart gemäß § 22 geführt werden, wenn an der betreffenden Pädagogischen Hochschule Studierende in Lehramtsstudien für diesen Altersbereich ausgebildet werden. Ferner können bei Bedarf mit Zustimmung des Schulerhalters weitere Schulen als Praxisschulen herangezogen werden, sofern an diesen entsprechend ausgebildete Lehrerinnen und Lehrer (Praxislehrerinnen und -lehrer) zur Verfügung stehen.
+(3) Im Rahmen jeder Pädagogischen Hochschule ist eine Praxisschule für die Volksschule oder für die Mittelschule gemäß § 22 zu führen. Es kann darüber hinaus bei Bedarf eine weitere Praxisschule für die jeweils andere Schulart gemäß § 22 geführt werden, wenn an der betreffenden Pädagogischen Hochschule Studierende in Lehramtsstudien für diesen Altersbereich ausgebildet werden. Ferner können bei Bedarf mit Zustimmung des Schulerhalters weitere Schulen als Praxisschulen herangezogen werden, sofern an diesen entsprechend ausgebildete Lehrerinnen und Lehrer (Praxislehrerinnen und -lehrer) zur Verfügung stehen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40196551","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
