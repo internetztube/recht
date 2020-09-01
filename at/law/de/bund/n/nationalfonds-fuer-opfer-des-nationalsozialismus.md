@@ -34,7 +34,7 @@ language_status: "official"
 (4) Der Fonds erbringt einmalige oder wiederkehrende Geldleistungen. Nähere Vorschriften über die Leistungen können in Richtlinien des Fonds erlassen werden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40197856","since":"2017-10-15","amended_by":"BGBl. I Nr. 143/2017"} -->
+<!-- {"label":"§ 2a","id":"NOR40224662","since":"2020-09-01","amended_by":"BGBl. I Nr. 94/2020"} -->
 
 § 2a. (1) Der Fonds hat weiters folgende Aufgaben:
 - 1. Die Verwertung der gemäß § 2 Abs. 1 Z 2 des Bundesgesetzes über die Rückgabe von Kunstgegenständen aus den österreichischen Bundesmuseen und Sammlungen, BGBl. I Nr. 181/1998, übereigneten Kunstgegenstände;
@@ -48,7 +48,9 @@ language_status: "official"
   - b) die Sammlung, wissenschaftliche Erforschung und Dokumentation von lebensgeschichtlichen Zeugnissen von Opfern des Nationalsozialismus;
   - c) die Bereitstellung und Vermittlung von Informationen zu Nationalsozialismus und Entschädigungs- und Restitutionsmaßnahmen für die Öffentlichkeit und die Erleichterung des Zuganges zu den betreffenden Materialien;
   - d) die Beantwortung von Anfragen in Zusammenhang mit dem Nationalsozialismus und dessen Folgen in Österreich;
-  - e) die Zusammenarbeit mit nationalen und internationalen Organisationen, Gedenk- und Forschungseinrichtungen.
+  - e) die Zusammenarbeit mit nationalen und internationalen Organisationen, Gedenk- und Forschungseinrichtungen;
+- 8. die Verleihung des Simon-Wiesenthal-Preises (§ 2e);
+- 9. Tätigkeiten im Zuge der Instandhaltung der Shoah Namensmauern Gedenkstätte sowie damit zusammenhängende administrative Aufgaben, soweit sie nicht von der Stadt Wien wahrzunehmen sind.
 (2) Die Mittel gemäß Abs. 1 Z 1 bis 3 können auch für Projekte verwendet werden, die mit Hilfeleistungen und Unterstützungen an Opfer der nationalsozialistischen Verfolgung zusammenhängen, insbesondere solche Projekte, die der Hilfe an durch nationalsozialistische Verfolgung schwer betroffene Gemeinschaften dienen.
 (3) Die Mittel gemäß Abs. 1 Z 1 bis 3 sind nicht für Leistungen zu verwenden, die bereits gemäß § 2 erbracht werden.
 (4) Die Mittel gemäß Abs. 1 Z 4 sind im Rahmen eines eigenen Verrechnungskreises zu verwalten.
@@ -86,6 +88,31 @@ nicht oder nicht in voller Höhe benötigt, ist der verbleibende Rest ebenfalls 
 <!-- {"label":"§ 2d","id":"NOR40134546","since":"2012-01-01","amended_by":"BGBl. I Nr. 128/2011"} -->
 
 § 2d. Der Fonds kann von jedem Rechtsträger Zuwendungen zur Gewährung von Leistungen an Opfer des Nationalsozialismus und Unterstützung von Projekten entgegennehmen und zu diesem Zweck Verträge abschließen, in denen insbesondere die Art der Leistungen und Projekte zu regeln sind.
+
+## § 2e
+<!-- {"label":"§ 2e","id":"NOR40224664","since":"2020-09-01","amended_by":"BGBl. I Nr. 94/2020"} -->
+
+§ 2e. (1) Unbeschadet der Zuwendungen gemäß § 7 wendet der Bund dem Fonds für die Verleihung des Simon-Wiesenthal-Preises einen Betrag von jährlich 30 000 Euro zu. Der Simon-Wiesenthal-Preis wird einmal jährlich an bis zu drei Personen oder Personengruppen als Auszeichnung für ihr besonderes zivilgesellschaftliches Engagement gegen Antisemitismus und für die Aufklärung über den Holocaust verliehen.
+(2) Die Ausschreibung des Simon-Wiesenthal-Preises hat auf der Website des Fonds für die Dauer von mindestens vier Wochen zu erfolgen. Die Bewerbungen sind an die in der Ausschreibung genannte Stelle elektronisch zu übermitteln, wobei als Tag der Bewerbung jener Tag gilt, an dem die Bewerbung bei dieser Stelle einlangt. In der Bewerbung sind die Gründe anzuführen, die den Kandidaten als Preisträger geeignet erscheinen lassen. Zulässig sind sowohl Eigenbewerbungen als auch Einreichungen für andere Kandidaten.
+(3) Nach Ende der Ausschreibungsfrist sind die eingelangten Bewerbungen an die Mitglieder der Simon-Wiesenthal-Preis-Jury (§ 2f) zu übermitteln. Diese hat innerhalb von vier Wochen die Bewerbungen auszuwerten und dem Kuratorium einen schriftlichen Vorschlag für die Preisträger zu unterbreiten. Der Vorschlag kann bis zu fünf Kandidaten sowie eine Reihung derselben enthalten und ist zu begründen.
+(4) Nach Vorliegen des Vorschlags der Simon-Wiesenthal-Preis-Jury für die Preisträger können die Mitglieder des Kuratoriums Einsicht in die Bewerbungen nehmen. Das Kuratorium entscheidet auf Grundlage des Vorschlags der Simon-Wiesenthal-Preis-Jury über die Preisträger.
+(5) Die eingelangten Bewerbungsunterlagen sowie die Beratungen der Simon-Wiesenthal-Preis-Jury und des Kuratoriums sind vertraulich.
+(6) Die Verleihung des Simon-Wiesenthal-Preises und die Überreichung der Urkunden an die Preisträger sollen im Rahmen eines Festaktes im Parlament erfolgen. Der Simon-Wiesenthal-Preis ist jährlich mit 30 000 Euro dotiert, wobei 15 000 Euro auf den Jahrespreisträger und jeweils 7 500 Euro auf die weiteren Preisträger entfallen.
+(7) Der Fonds hat ein Verzeichnis aller Preisträger des Simon-Wiesenthal-Preises zu führen und dieses auf seiner Website zu veröffentlichen.
+
+## § 2f
+<!-- {"label":"§ 2f","id":"NOR40224665","since":"2020-09-01","amended_by":"BGBl. I Nr. 94/2020"} -->
+
+§ 2f. (1) Der Simon-Wiesenthal-Preis-Jury gehören an:
+- 1. ein Vorsitzender;
+- 2. fünf weitere Mitglieder, wobei eines dieser Mitglieder ein in gerader Linie Verwandter des Preisnamensgebers Simon Wiesenthal sein soll. Als andere Mitglieder bestellt werden müssen
+  - a) der Präsident der Israelitischen Religionsgesellschaft in Österreich, der im Verhinderungsfall einen Vertreter entsenden kann,
+  - b) anerkannte Persönlichkeiten des öffentlichen oder kulturellen Lebens im In- oder Ausland oder
+  - c) Personen mit wissenschaftlicher Reputation auf dem Gebiet der Zeitgeschichte oder in einem anderen einschlägigen Wissenschaftszweig.
+(2) Die Mitglieder der Simon-Wiesenthal-Preis-Jury sind vom Kuratorium für die Dauer einer Gesetzgebungsperiode zu bestellen. Sie bleiben bis zur Bestellung neuer Mitglieder im Amt. Wiederbestellungen sind zulässig. Scheidet ein Mitglied vorzeitig aus, ist die Simon-Wiesenthal-Preis-Jury für den Rest der Funktionsperiode durch ein neues Mitglied zu ergänzen.
+(3) Die Tätigkeit als Mitglied der Simon-Wiesenthal-Preis-Jury ist ehrenamtlich. Die Mitglieder haben Anspruch auf Reise- und Nächtigungskosten sowie Barauslagen unter sinngemäßer Anwendung der Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, in der jeweils geltenden Fassung.
+(4) Die Einberufung der Sitzungen und die Koordination der Arbeit der Simon-Wiesenthal-Preis-Jury obliegen dem Vorsitzenden. Die Simon-Wiesenthal-Preis-Jury fasst ihre Beschlüsse mit Zweidrittelmehrheit, wenngleich auf eine einstimmige Beschlussfassung hinzuwirken ist. Sie ist beschlussfähig, wenn der Vorsitzende und mindestens zwei weitere Mitglieder anwesend sind.
+(5) Das Kuratorium kann eine Geschäftsordnung für die Simon-Wiesenthal-Preis-Jury beschließen, in welcher durch nähere Regelungen sichergestellt wird, dass die Simon-Wiesenthal-Preis-Jury die ihr übertragene Aufgabe ordnungsgemäß erfüllen kann.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12054520","since":"1995-04-27"} -->
@@ -139,6 +166,12 @@ nicht oder nicht in voller Höhe benötigt, ist der verbleibende Rest ebenfalls 
 - 1. Leistungen des Fonds von der Einkommensteuer,
 - 2. unentgeltliche Zuwendungen an den Fonds von der Erbschafts- und Schenkungssteuer,
 - 3. die zur Durchführung der Aufgaben des Fonds erforderlichen Rechtsgeschäfte von den Rechtsgebühren.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40224666","since":"2020-09-01","amended_by":"BGBl. I Nr. 94/2020"} -->
+
+§ 7a. (1) Der Fonds ist berechtigt, von Behörden und anderen öffentlichen Einrichtungen Auskünfte einzuholen, die zur Erfüllung der ihm gesetzlich übertragenen Aufgaben erforderlich sind. Zu diesem Zweck dürfen dem Fonds auch personenbezogene Daten einschließlich besonderer Kategorien personenbezogener Daten übermittelt werden. Eine Auskunftserteilung darf nur unterbleiben, wenn besondere gesetzliche Bestimmungen dem entgegenstehen.
+(2) Der Fonds ist berechtigt, personenbezogene Daten einschließlich besonderer Kategorien personenbezogener Daten zum Zweck der Erfüllung der ihm gesetzlich übertragenen Aufgaben zu verarbeiten.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40224663","since":"2020-07-25","amended_by":"BGBl. I Nr. 94/2020"} -->
