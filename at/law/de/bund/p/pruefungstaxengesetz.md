@@ -108,7 +108,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 § 7. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung und Frauen, hinsichtlich der land- und forstwirtschaftlichen Schulen jedoch die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40225226","since":"2019-09-01","amended_by":"BGBl. I Nr. 80/2020"} -->
+<!-- {"label":"Anl. 1","id":"NOR40229932","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Anlage I**
 **Prüfungen für die Pflichtschulen sowie für die mittleren und höheren Schulen ab Einführung der neuen Reifeprüfung, der neuen Reife- und Diplomprüfung, der neuen Diplomprüfung und der neuen Abschlussprüfung (BGBl. I Nr. 52/2010 und BGBl. I Nr. 38/2015)**
@@ -118,7 +118,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | Vorsitzende/r (je Teilprüfung) | 0,3 |
 | Prüfer/in (je Teilprüfung) | 1,4 |
 | Schriftführer/in (je Teilprüfung) | 0,3 |
-| 2. Externistenprüfungen für die Neue Mittelschule und die Polytechnische Schule (§ 42 SchUG): |
+| 2. Externistenprüfungen für die Mittelschule und die Polytechnische Schule (§ 42 SchUG): |
 | Vorsitzende/r (je Teilprüfung) | 0,3 |
 | Prüfer/in: |
 | für den mündlichen oder praktischen Teil | 2,1 |
