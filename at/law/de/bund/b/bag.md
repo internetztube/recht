@@ -291,7 +291,7 @@ im Falle eines Lehrberufes, der gemäß § 5 Abs. 3a und § 8 Abs. 4 als modular
 (7) Durch die Nichteinhaltung der Schriftform und der Bestimmungen der Abs. 3 und 4 wird keine Nichtigkeit des Lehrvertrages bewirkt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40221641","since":"2020-03-22","amended_by":"BGBl. I Nr. 18/2020"} -->
+<!-- {"label":"§ 13","id":"NOR40226678","since":"2020-09-01","amended_by":"BGBl. I Nr. 112/2020"} -->
 
 **Dauer des Lehrverhältnisses**
 § 13. (1) Der Lehrvertrag ist für die für den Lehrberuf festgesetzte Dauer der Lehrzeit (§ 7 Abs. 1 lit. b), bei gleichzeitiger Ausbildung in zwei Lehrberufen für die sich aus § 6 Abs. 2 ergebende Zeit, abzuschließen. Eine kürzere als diese Zeit darf nur vereinbart werden, wenn
@@ -320,7 +320,7 @@ im Falle eines Lehrberufes, der gemäß § 5 Abs. 3a und § 8 Abs. 4 als modular
 - 1. wenn sich der Lehrling bzw. die Auszubildende/der Auszubildende der Betreuung ihres/seines Kindes widmet, bis zum 31. Dezember des Jahres des Eintritts in die Schulausbildung,
 - 2. bei Vorliegen gesundheitlicher Gründe des Lehrlings bzw. der Auszubildenden/des Auszubildenden sowie
 - 3. wenn dies zur Ermöglichung von Kurzarbeit im Lehrbetrieb gemäß § 37b des Arbeitsmarktservicegesetzes erforderlich ist.
-Bei der Erlernung eines Lehrberufes gemäß § 1 darf, mit Ausnahme bei Kurzarbeit (Ziffer 3), die für den Lehrberuf festgesetzte Dauer der Lehrzeit (§ 7 Abs. 1 lit. b) um bis zu zwei Jahre verlängert werden. Bei der Erlernung eines Lehrberufes gemäß § 8b Abs. 1 darf die in dieser Bestimmung festgelegte zulässige Gesamtdauer der verlängerten Lehrzeit zusätzlich um ein Jahr verlängert werden. Bei einer Ausbildung gemäß § 8b Abs. 2 darf die gesamte Ausbildungszeit vier Jahre nicht übersteigen. Im Falle gesundheitlicher Gründe (Ziffer 2) ist eine ärztliche Bestätigung beizubringen. Im Fall der Ziffer 3 kann die tägliche oder wöchentliche Ausbildungszeit für die Dauer der Beihilfengewährung bis zur Gänze, jedoch längstens bis zum 31. August 2020, reduziert werden.
+Bei der Erlernung eines Lehrberufes gemäß § 1 darf, mit Ausnahme bei Kurzarbeit (Ziffer 3), die für den Lehrberuf festgesetzte Dauer der Lehrzeit (§ 7 Abs. 1 lit. b) um bis zu zwei Jahre verlängert werden. Bei der Erlernung eines Lehrberufes gemäß § 8b Abs. 1 darf die in dieser Bestimmung festgelegte zulässige Gesamtdauer der verlängerten Lehrzeit zusätzlich um ein Jahr verlängert werden. Bei einer Ausbildung gemäß § 8b Abs. 2 darf die gesamte Ausbildungszeit vier Jahre nicht übersteigen. Im Falle gesundheitlicher Gründe (Ziffer 2) ist eine ärztliche Bestätigung beizubringen. Im Fall der Ziffer 3 kann die tägliche oder wöchentliche Ausbildungszeit für die Dauer der Beihilfengewährung bis zur Gänze, jedoch längstens bis zum 31. März 2021, reduziert werden.
 (8) Abs. 7 ist im Falle der Z 3 auch auf Lehrverträge bzw. Ausbildungsverträge anzuwenden, die unter die land- und forstwirtschaftlichen Berufsausbildungsordnungen bzw. land- und forstwirtschaftlichen Berufsausbildungsgesetze der Länder fallen. Abs. 7 letzter Satz ist anzuwenden.
 
 ## § 13a
