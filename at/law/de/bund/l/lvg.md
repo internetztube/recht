@@ -13,7 +13,7 @@ language_status: "official"
 # Landesvertragslehrpersonengesetz 1966
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40211712","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40230356","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **1. Abschnitt**
 **Anwendungsbereich**
@@ -161,7 +161,7 @@ zu absolvieren.
 (6) Die Zeit der Freistellungen ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40197213","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40220020","since":"2020-09-01","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Dienstpflichten**
 § 8. (1) Die Landesvertragslehrperson ist zur gewissenhaften und engagierten Wahrnehmung der pädagogischen Kernaufgaben und zur sorgfältigen Erfüllung der sonstigen sich aus der lehramtlichen Stellung ergebenden Aufgaben verpflichtet.
@@ -183,6 +183,7 @@ Bei der Ausübung der Funktion einer Klassenvorständin oder eines Klassenvorsta
 - 2. an lehrgangs-, kurs- oder seminarmäßig geführten Schulen und Klassen und
 - 3. mit aufgrund der Lehrfächerverteilung, von Blockungen und anderen autonomen Gestaltungsmöglichkeiten unregelmäßiger oder nicht ganzjähriger Unterrichtserteilung
 mit wöchentlich unterschiedlichem Beschäftigungsausmaß ist Abs. 3 zweiter Satz mit der Maßgabe anzuwenden, dass die Gesamtzahl der Jahresstunden jener einer vergleichbaren Landesvertragslehrperson in den von Z 1 bis 3 nicht erfassten Fällen entspricht. Als nicht ganzjährig geführte Schulen und Klassen gelten insbesondere Schulen und Klassen, deren Unterrichtsjahr aufgrund schulzeitrechtlicher Vorschriften verkürzt wird. Bei einer nicht im vollen Beschäftigungsausmaß verwendeten Landesvertragslehrperson ist in den Fällen der Z 1 bis 3 eine unterschiedliche Verwendung in der Höhe des sich ergebenden Mittelwertes abzugelten.
+(6a) Landesvertragslehrpersonen an Berufsschulen kann auf Antrag eine Freistellung von der Unterrichtsverpflichtung für die Dauer von höchstens einem halben Unterrichtsjahr gewährt werden.
 (7) Aus wichtigen Gründen kann die Landesvertragslehrperson verhalten werden, über das Ausmaß von 22 Wochenstunden (bei zweisprachigem Unterricht 20 Wochenstunden) hinaus regelmäßigen Unterrichts im Ausmaß von bis zu drei weiteren Wochenstunden (Mehrdienstleistungen) zu erteilen.
 (8) Die Landesvertragslehrperson hat vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderte Lehrkräfte zu vertreten. Landesvertragslehrpersonen mit einem geringeren Beschäftigungsausmaß sollen – wenn sie nicht selbst eine häufigere Heranziehung wünschen – nach Möglichkeit in einem geringeren Ausmaß zu Dienstleistungen über die für sie maßgebende Unterrichtsverpflichtung hinaus herangezogen werden als Landesvertragslehrpersonen mit einem höheren Beschäftigungsausmaß.
 (9) Sonstige sich aus der lehramtlichen Stellung ergebende Aufgaben gliedern sich in standortbezogene Tätigkeiten, die in örtlicher und zeitlicher Abstimmung mit der Schulleitung (Stellvertretenden Schulleitung) zu erbringen sind, und in individuell organisierte Tätigkeiten.
@@ -333,7 +334,7 @@ an Dienstleistung entfallen.
 (3) Soweit für den Bereich der Berufsschulen eine Stellvertretung für die Leiterin oder den Leiter bestellt ist, übt diese oder dieser die teilweise Vertretung gemäß Abs. 1 aus. Sofern durch die Maßnahme die Stellvertreterin oder der Stellvertreter mehr als eine volle Freistellung aufweisen würde, ist für die aus Anlass der Vertretung anfallenden zusätzlichen Abzugsstunden eine Landesvertragslehrperson mit der zusätzlichen Unterstützung zu betrauen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40220031","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 18","id":"NOR40220032","since":"2020-09-01","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Entgelt**
 § 18. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -359,7 +360,7 @@ an Dienstleistung entfallen.
 (5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 2 lit. d gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40220023","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 19","id":"NOR40230368","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 19. (1) Einer Landesvertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
@@ -478,7 +479,7 @@ betraut sind, gebührt eine Dienstzulage. In den Fällen des § 14a Abs. 1 gebü
 Auf die Fünfjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40211727","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 26","id":"NOR40230376","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **3. Abschnitt**
 **Übergangsbestimmungen**
@@ -647,7 +648,7 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV, so hat der Bundeskanzler den Zeitpunkt des Wirksamwerdens des Austritts im Bundesgesetzblatt kundzumachen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40197222","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40230381","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Anlage zu § 8**
 - 1. Verwaltung von Lehrmittelsammlungen im Sinne des § 52 SchUG
