@@ -40,7 +40,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (6) Zusatzprüfungen zur Reifeprüfung, die in der Form einer Externistenprüfung abgelegt werden, sind als Externistenprüfungen über den Lehrstoff eines Unterrichtsgegenstandes (Abs. 1 Z 1) abzulegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40202917","since":"2018-06-05","amended_by":"BGBl. II Nr. 112/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40214190","since":"2020-09-01","amended_by":"BGBl. II Nr. 107/2019"} -->
 
 **Ansuchen um Zulassung zur Externistenprüfung**
 § 2. (1) Der Prüfungskandidat hat das Ansuchen um Zulassung zu einer Externistenprüfung schriftlich bei der Schule, an der die Prüfungskommission ihren Sitz hat, einzubringen. An der Schule müssen die für die gewählte Externistenprüfung erforderlichen Fachprüfer zur Verfügung stehen. Das Ansuchen hat zu enthalten:
@@ -49,7 +49,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 - 3. den in Betracht kommenden Lehrplan und bei Externistenprüfungen gemäß § 1 Abs. 1 Z 4 die in Betracht kommende Prüfungsordnung;
 - 4. die gewählten Prüfungsgebiete
   - a) bei Externistenprüfungen gemäß § 1 Abs. 1 Z 1 bis 4, sofern der Lehrplan alternative Pflichtgegenstände (einschließlich Wahlpflichtgegenstände) oder die Wahl zwischen mehreren Fremdsprachen vorsieht,
-  - b. bei Externistenprüfungen gemäß § 1 Abs. 1 Z 1 bis 3 bei Pflichtgegenständen mit Leistungsdifferenzierung unter Angabe der gewählten Leistungsgruppe, sofern diese aus der Bezeichnung des Prüfungsgebietes nicht hervorgeht,
+  - b. bei Externistenprüfungen gemäß § 1 Abs. 1 Z 1 bis 3 bei Pflichtgegenständen mit Leistungsdifferenzierung unter Angabe des gewählten Leistungsniveaus, sofern dieses aus der Bezeichnung des Prüfungsgebietes nicht hervorgeht,
   - c) bei Vorprüfungen gemäß § 9 Abs. 4 im Rahmen von Externistenreifeprüfungen und Externistenreife- und Diplomprüfungen, sofern die entsprechende Vorprüfungsverordnung eine Wahlmöglichkeit vorsieht,
   - d) bei Hauptprüfungen im Rahmen von Externistenreifeprüfungen, Externistenreife- und Diplomprüfungen, Externistendiplomprüfungen und Externistenabschlußprüfungen, sofern die entsprechenden Reifeprüfungs-, Reife- und Diplomprüfungs-, Diplomprüfungs- und Abschlußprüfungsverordnungen eine Wahlmöglichkeit vorsehen;
 - 5. im Prüfungsgebiet „Lebende Fremdsprache (mit dem auf die Ausbildungsdauer hinweisenden Zusatz)“ bei Hauptprüfungen im Rahmen von Externistenreifeprüfung, Externistenreife- und Diplomprüfung, Externistendiplomprüfung oder Externistenabschlussprüfung die gewählte Sprache;
@@ -388,28 +388,25 @@ Zusatzprüfung(en): ................. Beurteilung: ...........”
 (Anm.: Anlage 1 ist als PDF dokumentiert)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40202927","since":"2018-06-05","amended_by":"BGBl. II Nr. 112/2018"} -->
+<!-- {"label":"Anl. 2","id":"NOR40214193","since":"2020-09-01","amended_by":"BGBl. II Nr. 107/2019"} -->
 
 **Anlage 2**
 **Externistenprüfungszeugnis über den Lehrstoff einzelner Unterrichtsgegenstände**
-(Anm.: Anlage 2 ist als PDF dokumentiert
-Z 14 der Novelle BGBl. II Nr. 112/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 3, 4, 5, 6, 7 und 8 wird die Wendung „Familien- oder Nachname und Vorname(n)“ jeweils durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
+(Anm.: Anlage 2 als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40202928","since":"2018-06-05","amended_by":"BGBl. II Nr. 112/2018"} -->
+<!-- {"label":"Anl. 3","id":"NOR40214194","since":"2020-09-01","amended_by":"BGBl. II Nr. 107/2019"} -->
 
 **Anlage 3**
 **Externistenprüfungszeugnis über einzelne Schulstufen**
-(Anm.: Anlage 3 ist als PDF dokumentiert
-Z 14 der Novelle BGBl. II Nr. 112/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 3, 4, 5, 6, 7 und 8 wird die Wendung „Familien- oder Nachname und Vorname(n)“ jeweils durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
+(Anm.: Anlage 3 als PDF dokumentiert)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40202929","since":"2018-06-05","amended_by":"BGBl. II Nr. 112/2018"} -->
+<!-- {"label":"Anl. 4","id":"NOR40214195","since":"2020-09-01","amended_by":"BGBl. II Nr. 107/2019"} -->
 
 **Anlage 4**
 **Externistenprüfungszeugnis über eine Schulart**
-(Anm.: Anlage 4 ist als PDF dokumentiert
-Z 14 der Novelle BGBl. II Nr. 112/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 3, 4, 5, 6, 7 und 8 wird die Wendung „Familien- oder Nachname und Vorname(n)“ jeweils durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
+(Anm.: Anlage 4 als PDF dokumentiert)
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40202930","since":"2018-06-05","amended_by":"BGBl. II Nr. 112/2018"} -->
