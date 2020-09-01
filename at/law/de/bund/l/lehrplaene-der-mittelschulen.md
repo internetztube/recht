@@ -13,22 +13,22 @@ language_status: "official"
 # Lehrpläne der Mittelschulen
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40140145","since":"2012-09-01"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40226178","since":"2020-09-01","amended_by":"BGBl. II Nr. 379/2020"} -->
 
 **Artikel 1**
-**Verordnung der Bundesministerin für Unterricht, Kunst und Kultur über die Lehrpläne der Neuen Mittelschulen**
-§ 1. Für die einzelnen Formen der Neuen Mittelschulen werden folgende Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
-- 1. Lehrplan der Neuen Mittelschule (Anlage 1),
-- 2. Lehrplan der Neuen Mittelschule unter besonderer Berücksichtigung der musischen Ausbildung (Neue Musikmittelschule) (Anlage 2),
-- 3. Lehrplan der Neuen Mittelschule unter besonderer Berücksichtigung der sportlichen Ausbildung (Neue Sportmittelschule) (Anlage 3),
-- 4. Lehrplan der Neuen Mittelschule unter besonderer Berücksichtigung der skisportlichen Ausbildung (Neue Skimittelschule) (Anlage 4),
-- 5. Lehrplan der Abteilungen für den Unterricht in slowenischer Sprache, die in Neuen Mittelschulen mit deutscher Unterrichtssprache eingerichtet sind (Anlage 5).
+**Verordnung der Bundesministerin für Unterricht, Kunst und Kultur über die Lehrpläne der Mittelschulen**
+§ 1. Für die einzelnen Formen der Mittelschulen werden folgende Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
+- 1. Lehrplan der Mittelschule (Anlage 1),
+- 2. Lehrplan der Mittelschule unter besonderer Berücksichtigung der musischen Ausbildung (Musikmittelschule) (Anlage 2),
+- 3. Lehrplan der Mittelschule unter besonderer Berücksichtigung der sportlichen Ausbildung (Sportmittelschule) (Anlage 3),
+- 4. Lehrplan der Mittelschule unter besonderer Berücksichtigung der skisportlichen Ausbildung (Skimittelschule) (Anlage 4),
+- 5. Lehrplan der Abteilungen für den Unterricht in slowenischer Sprache, die in Mittelschulen mit deutscher Unterrichtssprache eingerichtet sind (Anlage 5).
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40207227","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40226179","since":"2020-09-01","amended_by":"BGBl. II Nr. 379/2020"} -->
 
 § 2. (1) Diese Verordnung sowie die Anlagen zu dieser Verordnung (mit Ausnahme der Lehrpläne für den Religionsunterricht) treten mit 1. September 2012 in Kraft und finden auf
-- 1. die jeweils ersten Klassen der Hauptschulen, die gemäß § 130a Abs. 1 und 3 des Schulorganisationsgesetzes als Neue Mittelschulen geführt werden, schulstufenweise aufsteigend Anwendung,
+- 1. die jeweils ersten Klassen der Hauptschulen, die gemäß § 130a Abs. 1 und 3 des Schulorganisationsgesetzes als Mittelschulen geführt werden, schulstufenweise aufsteigend Anwendung,
 - 2. die Hauptschulklassen, die vor Beginn des Schuljahres 2012/13 als Modellversuchsklassen geführt wurden (§ 130a Abs. 2 des Schulorganisationsgesetzes), Anwendung.
 (2) Die Anlagen 1, 2 und 5 in der Fassung der Verordnung BGBl. II Nr. 174/2015 treten mit 1. September 2015 in Kraft.
 (3) Die nachstehenden Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 113/2016 treten wie folgt in Kraft:
@@ -40,6 +40,7 @@ language_status: "official"
 - 2. Anlage 1 Vierter Teil Z 1 und Z 2 hinsichtlich der Fußnote *9, Anlage 2 Vierter Teil Z 1, Anlage 3 Vierter Teil Z 1, Anlage 4 Vierter Teil Z 1 sowie Anlage 5 Vierter Teil Z 1 und Z 2 hinsichtlich der Fußnote *9 treten hinsichtlich der 1., 2. und 3. Klassen mit 1. September 2018 und hinsichtlich der 4. Klassen mit 1. September 2019 in Kraft;
 - 3. Anlage 1 Vierter Teil Z 2 hinsichtlich der Stundentafeln und der Fußnote *10, Anlage 2 Vierter Teil Z 2, Anlage 3 Vierter Teil Z 2, Anlage 4 Vierter Teil Z 2 sowie Anlage 5 Vierter Teil Z 2 hinsichtlich der Stundentafeln und der Fußnote *10 treten hinsichtlich der 1. und 2. Klassen mit 1. September 2018 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
 (6) Anlage 1, 2, 3 und 4, jeweils Vierter und Sechster Teil, in der Fassung der Verordnung BGBl. II Nr. 230/2018 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(7) Der Titel, die Überschrift des Artikel 1, § 1, die Überschrift der Anlage 1, Anlage 1 Erster Teil Z 2, Zweiter Teil Z 4 bis 6, Dritter Teil Z 2, Vierter Teil Z 2 und 3, Fünfter Teil lit. A und Sechster Teil lit. A, die Überschrift der Anlage 2, Anlage 2 Vierter Teil Z 1 bis 3 und Sechster Teil lit. A, die Überschrift der Anlage 3, Anlage 3 Vierter Teil Z 1 bis 3, die Überschrift der Anlage 4, Anlage 4 Vierter Teil Z 1 bis 3 und Sechster Teil lit. A, die Überschrift der Anlage 5 sowie Anlage 5 Vierter Teil Z 2 und Sechster Teil lit. A in der Fassung der Verordnung BGBl. II Nr. 379/2020 treten mit 1. September 2020 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40140153","since":"2012-05-31"} -->
@@ -49,10 +50,10 @@ language_status: "official"
 Die im Fünften Teil der Anlage 1 enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2012, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40207228","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
+<!-- {"label":"Anl. 1","id":"NOR40226180","since":"2020-09-01","amended_by":"BGBl. II Nr. 379/2020"} -->
 
 **Anlage 1**
-**LEHRPLAN DER NEUEN MITTELSCHULE**
+**LEHRPLAN DER MITTELSCHULE**
 **ERSTER TEIL**
 **ALLGEMEINES BILDUNGSZIEL**
 **1. Funktion und Gliederung des Lehrplans**
@@ -68,8 +69,9 @@ Das Allgemeine Bildungsziel definiert gemeinsam mit den Allgemeinen Didaktischen
 Die Stundentafeln nennen Unterrichtsgegenstände und geben das Stundenausmaß der Unterrichtsgegenstände an, definieren die Freiräume für schulautonome Maßnahmen und sind maßgebend für den zeitlichen Umfang des Kernbereiches (siehe dazu Z 2 des dritten Teiles).
 In den Lehrplänen der einzelnen Unterrichtsgegenstände wird die „Bildungs- und Lehraufgabe“ festgelegt, welche sich sowohl auf den Kern- als auch auf den Erweiterungsbereich bezieht. Außerdem werden Bezüge zum Allgemeinen Bildungsziel und insbesondere Beiträge zu den Bildungsbereichen angeführt. Im Abschnitt „Didaktische Grundsätze“ werden Anleitungen zur Gestaltung des Unterrichts gegeben und im Abschnitt „Lehrstoff“ werden die zu erreichenden Ziele bzw. Inhalte für den Kernbereich festgelegt.
 **2. Gesetzlicher Auftrag**
-Die Neue Mittelschule hat die Aufgabe, die Schülerinnen und Schüler je nach Interesse, Neigung, Begabung und Fähigkeit für den Übertritt in mittlere oder in höhere Schulen zu befähigen und auf das Berufsleben vorzubereiten (§ 21a des Schulorganisationsgesetzes).
-Die Neue Mittelschule hat im Sinne des § 2 des Schulorganisationsgesetzes an der Heranbildung der jungen Menschen mitzuwirken, nämlich beim Erwerb von Wissen, bei der Entwicklung von Kompetenzen und bei der Vermittlung von Werten. Dabei ist die Bereitschaft zum selbstständigen Denken und zur kritischen Reflexion besonders zu fördern. Die Schülerinnen und Schüler sind in ihrem Entwicklungsprozess zu einer sozial orientierten und positiven Lebensgestaltung zu unterstützen.
+Die Mittelschule hat die Aufgabe, der Schülerin oder dem Schüler je nach Interesse, Neigung, Begabung und Fähigkeit eine grundlegende Allgemeinbildung und eine vertiefte Allgemeinbildung zu vermitteln und sie oder ihn für den Übertritt in mittlere oder in höhere Schulen zu befähigen sowie auf die Polytechnische Schule oder das Berufsleben vorzubereiten.
+Zur Förderung der Schülerinnen und Schüler sind in den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache in der 6. bis 8. Schulstufe zwei Leistungsniveaus vorzusehen (§ 21a des Schulorganisationsgesetzes).
+Die Mittelschule hat im Sinne des § 2 des Schulorganisationsgesetzes an der Heranbildung der jungen Menschen mitzuwirken, nämlich beim Erwerb von Kompetenzen und bei der Vermittlung von Werten. Dabei ist die Fähigkeit und Bereitschaft zum selbstständigen Denken und zur kritischen Reflexion besonders zu fördern. Die Schülerinnen und Schüler sind in ihrem Entwicklungsprozess zu einer sozial orientierten und positiven Lebensgestaltung zu unterstützen.
 **3. Leitvorstellungen**
 Der Bildungs- und Erziehungsprozess erfolgt vor dem Hintergrund rascher gesellschaftlicher Veränderungen insbesondere in den Bereichen Kultur, Wissenschaft, Wirtschaft, Technik, Umwelt und Recht. Der partizipative Prozess in einem gemeinsamen Europa, in einer global vernetzten Gesellschaft mit internationalen Märkten führt zu Fragen der interkulturellen Begegnung und Herausforderungen im Bereich Chancengleichheit und Gleichstellung der Geschlechter. In diesem Zusammenhang kommt der Auseinandersetzung mit der regionalen, österreichischen und europäischen Identität unter dem Aspekt der Weltoffenheit besondere Bedeutung zu. Gegenseitige Achtung, Respekt und Anerkennung sind wichtige Erziehungsziele insbesondere im Kontext des gesellschaftlichen Umgangs mit Vielfalt, Differenz und Identität. In Klassengemeinschaften von Schülerinnen und Schülern mit unterschiedlichen Erstsprachen und unterschiedlichen kulturellen Hintergründen ist neben der sicheren Verwendung der Unterrichtssprache dem respektvollen Umgang mit Sprachenvielfalt und der Begegnung der Kulturen im Alltagsleben besonderes Augenmerk zu widmen. Schulen sind im Zuge von „Gender Mainstreaming“ und Gleichstellung der Geschlechter angehalten sich mit der Relevanz der Kategorie Geschlecht auf allen Ebenen des Lehrens und Lernens auseinanderzusetzen.
 Die Wahrnehmung von demokratischen Mitsprache- und Mitgestaltungsmöglichkeiten in den unterschiedlichen Lebens- und Gesellschaftsbereichen erfordert die Befähigung zur sach- und wertbezogenen Urteilsbildung und zur Übernahme sozialer Verantwortung. Zur Entwicklung dieser Fähigkeiten sind in hohem Maße Selbstwirksamkeit sowie selbstbestimmtes und selbst organisiertes Lernen und eigenständiges Handeln zu fördern.
@@ -178,7 +180,7 @@ Reflexive Koedukation und gendersensible Pädagogik
 Koedukation beschränkt sich nicht auf gleichzeitiges Unterrichten von Schülerinnen und Schülern. Vielmehr ist eine forschungsgestützte Auseinandersetzung mit geschlechtsspezifischen Stereotypisierungen zu führen, um die Handlungsspielräume und Potenziale von Mädchen und Buben möglichst breit zu entfalten. Es ist wesentlich, die Lerninhalte und Unterrichtsmethoden so auszuwählen, dass sie beide Geschlechter gleichermaßen ansprechen und den Unterricht so zu gestalten, dass er sozialisationsbedingt unterschiedlichen Vorerfahrungen entgegenzusteuern in der Lage ist. Lehrerinnen und Lehrer sind angehalten, ein (Lern)Klima der gegenseitigen Achtung zu schaffen und eigene Erwartungshaltungen, Geschlechterrollenbilder und Interaktionsmuster zu reflektieren. Lehrerinnen und Lehrer sollen sich ein Grundwissen über die Ergebnisse der Geschlechterforschung aneignen, sowohl gegenstandsbezogen als auch in Bezug auf allgemeinpädagogische, psychologische, soziologische und didaktische Fragestellungen.
 Unterricht in geschlechtshomogenen Gruppen kann auf Basis eines reflektierten Konzepts genderkompetenter Lehrerinnen und Lehrer zu einer Erweiterung des Verhaltens- und Interessensspektrums von Mädchen und Burschen beitragen. Im Zusammenhang mit speziellen Themen oder Situationen kann es sinnvoll sein, unter Beachtung der im § 8a des Schulorganisationsgesetzes sowie der auf Grund dieser Bestimmung ergangenen Verordnung festgelegten Voraussetzungen den Unterricht temporär nach Geschlechtern getrennt durchzuführen.
 Integration von Schülerinnen und Schülern mit sonderpädagogischem Förderbedarf
-Unter Beachtung des Prinzips der inklusiven Pädagogik ist gemäß § 21a Abs. 2 des Schulorganisationsgesetzes Schülerinnen und Schülern mit sonderpädagogischem Förderbedarf, die in die Neue Mittelschule aufgenommen wurden, eine der Aufgabe der Sonderschule entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen der einzelnen Schülerinnen und Schüler die Unterrichtsziele der Neuen Mittelschule anzustreben sind.
+Unter Beachtung des Prinzips der inklusiven Pädagogik ist gemäß § 21a Abs. 2 des Schulorganisationsgesetzes Schülerinnen und Schülern mit sonderpädagogischem Förderbedarf, die in die Mittelschule aufgenommen wurden, eine der Aufgabe der Sonderschule entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen der einzelnen Schülerinnen und Schüler die Unterrichtsziele der Mittelschule anzustreben sind.
 Sofern für diese Schülergruppe ein der Behinderung entsprechender Lehrplan der Sonderschule zur Anwendung kommt, gelten die hier angeführten Allgemeinen Didaktischen Grundsätze sinngemäß in Ergänzung der didaktischen Grundsätze des Lehrplanes der Sonderschule.
 **5. Förderung durch Differenzierung und Individualisierung**
 Lernen ist ein zutiefst persönlicher, aktiver Aneignungsprozess, auf eigenen, vielfältigen Wegen, die nicht linear verlaufen. Die Schülerinnen und Schüler bringen unterschiedliches Vorwissen, vielfältige und unterschiedliche Vorerfahrungen, Interessen und Lernpräferenzen mit. Diese Unterschiede sind zu würdigen und für die Stärkung der individuellen Lernmotivation und Leistungsfähigkeit nutzbar zu machen.
@@ -198,23 +200,22 @@ Für den Unterricht ergeben sich jedenfalls folgende Aufgabenstellungen bzw. pä
 Die methodisch-didaktische Gestaltung soll die Berücksichtigung der jeweils aktuellen Bedürfnisse und Interessen der Schülerinnen und Schüler gestatten, aber auch bisher unerkannte vorhandene Potenziale und Interessen aktivieren. Einzelarbeit, Partnerarbeit und die zahlreichen Formen der Gruppenarbeit sind von besonderer Bedeutung, weil sie auch Raum und Zeit für individuelle Begleitung eröffnen. Auch fächerverbindende, fächerübergreifende, projektorientierte und offene Lern- und Lehrformen mit Wahlmöglichkeiten für die Schülerinnen und Schüler haben große Bedeutung.
 **Differenzierung in Deutsch, Mathematik und Lebende Fremdsprache:**
 Die für alle Unterrichtsgegenstände formulierten Aussagen zur Differenzierung und Individualisierung gelten selbstverständlich auch für die differenzierten Unterrichtsgegenstände Deutsch, Mathematik und Lebende Fremdsprache. Diesen Unterrichtsgegenständen kommt im Hinblick auf den weiteren Bildungs- bzw. Ausbildungsweg besondere Bedeutung zu, als Kulturtechniken vermittelt werden, die Kommunikationsfähigkeit erweitert wird und die Übertrittsmöglichkeiten in mittlere und höhere Schulen in besonderem Maße auf die Leistungen in diesen Unterrichtsgegenständen abzielen.
-In den differenzierten Pflichtgegenständen Deutsch, Mathematik und lebende Fremdsprache erfolgt ab der 7. Schulstufe im Kernbereich eine Unterscheidung nach grundlegender und vertiefter Allgemeinbildung, wobei die Inhalte der vertieften Allgemeinbildung eine Auseinandersetzung mit den grundlegenden Bildungsinhalten in einer über die Grundanforderungen hinausgehenden Art auf einem höheren Komplexitätsgrad vorzusehen haben. Die Anforderungen der Vertiefung haben jenen der Unterstufe der allgemein bildenden höheren Schule zu entsprechen.
-Die Anforderungen sind den Schülerinnen und Schülern einsichtig zu machen, vor allem über transparente Beurteilungskriterien mit Bezug zu den jeweiligen Kompetenzen. Ihre Einschätzung des eigenen Leistungsstandes ist zu fördern und es sind ihnen Wege zur Verbesserung ihrer Leistungsfähigkeit zu eröffnen.
-In der 7. und 8. Schulstufe ist die Zuordnung der Leistungen in grundlegende und vertiefte Allgemeinbildung im Rahmen der Benotung auszuweisen.
-Schülergruppen können zur Förderung, wie in § 31a Abs. 2 Schulunterrichtsgesetz vorgesehen, temporär gebildet werden. Dies entspricht den Grundsätzen der Individualisierung und inneren Differenzierung. Dies gilt sinngemäß auch in Bezug auf alle Formen der Schwerpunktbildung. Auf Leistungsänderungen ist unmittelbar zu reagieren, und zwar im Falle eines Leistungsabfalls durch fördernde Angebote, im Fall einer Leistungssteigerung durch geeignete zusätzliche und komplexere Lernangebote.
-Ein differenziertes Angebot an grundlegenden und vertiefenden Aufgaben ist grundsätzlich vorzusehen und dient einerseits dem Zugang und der Herausforderung für alle sowie andererseits der Sicherstellung der Durchlässigkeit im Schulwesen. Pädagogische Bemühungen sollen möglichst viele Schülerinnen und Schüler zum Bildungsziel der vertieften Allgemeinbildung führen.
-Die organisatorische Umsetzung hat sich nach Maßgabe der ausführungsgesetzlichen Bestimmungen ausschließlich an diesen pädagogischen Zielstellungen zu orientieren. Grundlage ist dabei der von den Prinzipien der Individualisierung/Personalisierung getragene Unterricht im Klassenverband. Das Lernen der Schülerinnen und Schüler rückt (gegenüber dem Lehren) in den Mittelpunkt des Unterrichts. Dieses didaktische Grundschema wird entscheidend unterstützt, wenn Lehrerinnen und Lehrer im Team unterrichten (Teamteaching). Beim Einsatz von mehreren Lehrerinnen bzw. Lehrern ist auch eine temporäre räumliche Trennung in Schülergruppen oder die temporäre Bildung von Förder- oder Leistungskursen möglich, wenn dies aus Gründen der Förderung nötig erscheint. Diese Gruppen und Kurse sind dem jeweiligen Bedarf der Schülerinnen und Schüler entsprechend ihrem Leistungsstand und ihrer Leistungsentwicklung laufend anzupassen.
-Die Lehrerinnen und Lehrer haben ihre Einschätzung in Bezug auf den Leistungsstand der Schülerinnen und Schüler regelmäßig durch genaue Beobachtung zu aktualisieren und die Differenzierungsmaßnahmen darauf abzustimmen. Einschätzungen und Prognosen über die Leistungsfähigkeit dürfen nicht bewirken, dass einzelnen Schülerinnen und Schülern Teile des Bildungsangebots vorenthalten werden. Über den aktuellen Stand ihrer Leistungen sind die Schülerinnen und Schüler und deren Erziehungsberechtigte regelmäßig zu informieren (unter anderem durch Kinder-Eltern-Lehrer-Gespräche).
+In den differenzierten Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache erfolgt ab der 6. Schulstufe im Kernbereich eine Unterscheidung nach den beiden Leistungsniveaus „Standard“ und „Standard AHS“, wobei das Leistungsniveau „Standard AHS“ dem Leistungsniveau der Unterstufe der allgemein bildenden höheren Schule entspricht. Die Auseinandersetzung mit den grundlegenden Bildungsinhalten im Leistungsniveau „Standard AHS“ ist auf einem höheren Komplexitätsgrad vorzusehen. Der Komplexitätsgrad einer Aufgabenstellung zeigt sich darin, welche Art der Denkleistungen die Aufgabenstellung von Schülerinnen und Schülern fordert und welche Wege der Auseinandersetzung mit der Aufgabenstellung Schülerinnen und Schüler beschreiten, um zu einer Lösung zu kommen. Einen Plan entwickeln, Daten und Belege verwenden, Lösungswege argumentieren sind komplexe Anforderungen und stellen somit einen höheren kognitiven Anspruch dar, als das Wiedergeben von Informationen und Fakten oder das Anwenden von einfachen Verfahren. Da komplexe Aufgabenstellungen das strategische und problemlösungsorientierte Denken fördern, sind im Unterricht auch Schülerinnen und Schüler, die dem Leistungsniveau „Standard“ zugeordnet sind, mit komplexen Aufgabenstellungen zu konfrontieren und bei deren Bearbeitung und Bewältigung zu unterstützen.
+Ein differenziertes Angebot an grundlegenden und vertiefenden Aufgaben ist grundsätzlich vorzusehen und dient einerseits dem Zugang und der Herausforderung für alle sowie andererseits der Sicherstellung der Durchlässigkeit im Schulwesen. Pädagogische Bemühungen sollen möglichst viele Schülerinnen und Schüler zum Bildungsziel des Leistungsniveaus „Standard AHS“ führen.
+Die Anforderungen der beiden Leistungsniveaus sind den Schülerinnen und Schülern einsichtig zu machen, vor allem über transparente Beurteilungskriterien mit Bezug zu den zu erwerbenden Kompetenzen. Die Reflexion und Einschätzung des eigenen Leistungsstandes sind zu fördern und es sind den Schülerinnen und Schülern Wege zur Verbesserung ihrer Leistungsfähigkeit zu eröffnen.
+Ab der 6. Schulstufe ist die Zuordnung der Leistungen der Schülerin oder des Schülers zu den beiden Leistungsniveaus „Standard“ und „Standard AHS“ im Rahmen der Benotung auszuweisen. Die Zuordnung zu den Leistungsniveaus in den einzelnen Pflichtgegenständen erfolgt gemäß den Bestimmungen des § 31b SchUG.
+Die Lehrerinnen und Lehrer haben ihre Einschätzung in Bezug auf den Leistungsstand der Schülerinnen und Schüler regelmäßig durch genaue Beobachtung zu aktualisieren, die Differenzierungsmaßnahmen darauf abzustimmen und bei Bedarf eine Neuzuordnung zu einem Leistungsniveau vorzunehmen. Einschätzungen und Prognosen über die Leistungsfähigkeit dürfen nicht bewirken, dass einzelnen Schülerinnen und Schülern Teile des Bildungsangebots vorenthalten werden. Über den aktuellen Stand ihrer Leistungen sind die Schülerinnen und Schüler und deren Erziehungsberechtigte regelmäßig zu informieren (§ 19 Abs. 1a SchUG).
+Die organisatorische Umsetzung hat sich nach Maßgabe der ausführungsgesetzlichen Bestimmungen ausschließlich an diesen pädagogischen Zielstellungen zu orientieren. Grundlage ist dabei der von den Prinzipien der Individualisierung/Personalisierung getragene Unterricht im Klassenverband. Das Lernen der Schülerinnen und Schüler rückt (gegenüber dem Lehren) in den Mittelpunkt des Unterrichts. Dieses didaktische Grundschema wird entscheidend unterstützt, wenn Lehrerinnen und Lehrer im Team unterrichten bzw. zusammenarbeiten.
 **6. Förderunterricht**
-Förderunterricht stellt eine der grundlegenden Maßnahmen im Sinne des § 19 Abs. 4 des Schulunterrichtsgesetzes („Frühwarnsystem“) dar, welche der Zielsetzung folgt, Schülerinnen und Schüler, die von einem Leistungsabfall betroffen oder bedroht sind, vor Schulversagen zu bewahren. Darüber hinaus stellt der Förderunterricht für Schülerinnen und Schüler, die in der Anfangsstufe des betreffenden Pflichtgegenstandes auf Schwierigkeiten stoßen, ein zusätzliches Lernangebot dar.
+Förderunterricht stellt eine der grundlegenden Maßnahmen im Sinne des § 19 Abs. 3a des Schulunterrichtsgesetzes („Frühwarnsystem“) dar, welche der Zielsetzung folgt, Schülerinnen und Schüler, die von einem Leistungsabfall betroffen oder bedroht sind, vor Schulversagen zu bewahren. Darüber hinaus stellt der Förderunterricht für Schülerinnen und Schüler, die in der Anfangsstufe des betreffenden Pflichtgegenstandes auf Schwierigkeiten stoßen, ein zusätzliches Lernangebot dar.
 In die zeitgemäße Förderdidaktik fließen die neuesten Erkenntnisse der Lern- und Motivationsforschung ein. Insbesondere geht es darum, eine individuell passende und andere als die im Unterricht verwendete Herangehensweise zu eröffnen, wenn alle Bemühungen im Rahmen von Differenzierung und Individualisierung/Personalisierung nicht ausreichend waren.
 Für die Planung und Umsetzung pädagogischer Fördermaßnahmen sind die in der Schule wirkenden Beziehungen (Schüler/in-Schüler/in, Schüler/in-Lehrer/in, Schüler/in-Eltern etc.), die soziale Situation, lernhinderliche Bedingungen oder mögliche Nebenwirkungen zu beachten. Eine gezielte Förderung setzt eine genaue und sensible Beobachtung, am besten durch das gesamte Lehrerteam, voraus. Aus dieser Beobachtung werden Hypothesen über Entwicklungsmöglichkeiten gebildet.
 Förderung baut auf den Stärken und Ressourcen und nicht auf Schwächen oder Defiziten auf. Eine Defizitorientierung ermöglicht es nicht, die jeweiligen Schülerinnen und Schüler in ihrer gesamten Situation zu sehen.
 Analog zur Arbeit im differenzierten, individualisierten Regelunterricht im heterogenen Gruppen- oder Klassenverband wird die Arbeit im Förderunterricht ständig beobachtet und reflektiert, um die Fördermaßnahmen gegebenenfalls flexibel weiter zu entwickeln oder neu zu konzipieren.
-In Deutsch, Mathematik und Lebende Fremdsprache ist jedenfalls ein Förderunterricht für jene Schülerinnen und Schüler vorzusehen, die eines zusätzlichen Lernangebots bedürfen, um mit dem gesteigerten Grad an Komplexität in Aufgabenstellungen im Bereich der vertieften Allgemeinbildung entsprechend umzugehen. Ein Förderunterricht kann im Rahmen der der Schule zur Verfügung stehenden Lehrerwochenstunden in allen Pflichtgegenständen angeboten werden.
+In Deutsch, Mathematik und Lebende Fremdsprache ist jedenfalls ein Förderunterricht für jene Schülerinnen und Schüler vorzusehen, die eines zusätzlichen Lernangebots bedürfen, um mit dem gesteigerten Grad an Komplexität in Aufgabenstellungen des Leistungsniveaus „Standard AHS“ entsprechend umzugehen. Schülerinnen und Schüler, die nach dem Leistungsniveau „Standard AHS“ unterrichtet werden, dürfen erst nach nachweislicher Ausschöpfung aller möglichen Fördermaßnahmen dem Leistungsniveau „Standard“ zugeordnet werden (§ 31b Abs. 5 SchUG). Analog sind für Schülerinnen und Schüler, die nach dem Leistungsniveau „Standard“ unterrichtet werden, jedenfalls geeignete Fördermaßnahmen zu ergreifen, wenn sich abzeichnet, dass sie durch eine zusätzliche Förderung die Anforderungen des Leistungsniveaus „Standard AHS“ erfüllen können. Dies entspricht der Aufgabe der Mittelschule, Schülerinnen und Schüler nach Möglichkeit zum Bildungsziel des Leistungsniveaus „Standard AHS“ zu führen (§ 21b Abs. 2 SchOG). Ein Förderunterricht kann im Rahmen der der Schule zur Verfügung stehenden Lehrerwochenstunden in allen Pflichtgegenständen angeboten werden.
 Der Förderunterricht kann als Klassen-, Mehrklassen- oder Mehranstaltenkurs geführt werden und ist einem bestimmten Pflichtgegenstand zuzuordnen. Er kann in allen Pflichtgegenständen in Kursform, geblockt oder in den Unterricht des jeweiligen Pflichtgegenstandes integriert durchgeführt werden.
-Für Förderunterricht dürfen in jeder Klasse pro Schuljahr insgesamt 72 Unterrichtsstunden und für jede/n Schüler/in 48 Unterrichtsstunden vorgesehen werden.
-Für Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch wird auf Z 3 und 4 der Bemerkungen zu den Stundentafeln verwiesen.
+Für Förderunterricht dürfen in jeder Klasse pro Schuljahr insgesamt 72 Unterrichtsstunden und für jede Schülerin und jeden Schüler 48 Unterrichtsstunden vorgesehen werden.
+Für Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch wird auf Z 3 der Bemerkungen zu den Stundentafeln verwiesen.
 **7. Sicherung des Unterrichtsertrages und Rückmeldungen; neue Prüfungskultur und Leistungsbeurteilung**
 Für die Sicherstellung des Unterrichtsertrages sind im Unterricht Selbsttätigkeit sowie ausreichende und gezielte Wiederholungen und Übungen vorzusehen, sodass eine außerschulische Lernunterstützung nicht nötig ist. Zur Festigung des Gelernten ist beizutragen, indem Zusammenhänge zwischen neu Gelerntem und bereits Bekanntem hergestellt werden und indem – soweit möglich – Neues in bekannte Systeme und Strukturen eingeordnet wird.
 Zur Ergänzung der Unterrichtsarbeit können Hausübungen gegeben werden. Sie sollen besondere Intentionen verfolgen, wie zB Sammeln von Materialien und Informationen, Erkundungen, oder – sofern nötig – zusätzliche Übung und Festigung. Dabei ist auf die Belastbarkeit der Schülerinnen und Schüler zu achten, und die Hausübungen sind so vorzubereiten, dass sie von den Schülerinnen und Schülern ohne Hilfe anderer durchgeführt werden können (siehe auch § 17 Abs. 2 des Schulunterrichtsgesetzes).
@@ -229,17 +230,17 @@ Den Schülerinnen und Schülern ist für jede erfolgreich absolvierte Schulstufe
 **SCHUL- UND UNTERRICHTSPLANUNG**
 Für die Qualität des Unterrichts ist wesentlich, dass standortspezifische Faktoren wie die regionalen Bedingungen und Bedürfnisse, spezielle Fähigkeiten von Lehrerinnen und Lehrern, Schülerinnen und Schülern oder besondere Formen der Ausstattung konstruktiv in die Unterrichtsarbeit eingebracht werden. Die Konkretisierung und Realisierung der Vorgaben des Lehrplans hat gemäß § 17 des Schulunterrichtsgesetzes nach Maßgabe der nachfolgenden Bestimmungen standortbezogen zu erfolgen. Dabei sind im Sinne des Lerndesigns ausgehend von den Lernzielen deduktiv Inhalte, Aufgaben und Prozesse zur Erreichung der Lernziele im Rahmen der Unterrichtsgestaltung sowie Kriterien für die Leistungsfeststellung vorzubereiten.
 Planungsvorgänge beziehen sich insbesondere auf:
-  - – Konkretisierung der Kernbereiche (5. bis 8. Schulstufe) durch die einzelnen Lehrerinnen und Lehrer,
-  - – Gestaltung der Erweiterungsbereiche (5. bis 8. Schulstufe) durch die einzelnen Lehrerinnen und Lehrer,
-  - – fächerverbindende und fächerübergreifende Maßnahmen,
-  - – Abstimmung der Leistungsfeststellungen auf die Unterrichtsarbeit durch die Lehrerin bzw- den Lehrer als Grundlage für die Beurteilung der Schülerleistungen,
-  - – Ergänzung des Unterrichts durch Schulveranstaltungen,
-  - – Gestaltung des Angebots an Wahlpflichtgegenständen, Freigegenständen und unverbindlichen Übungen,
-  - – schulautonome Lehrplanbestimmungen,
-  - – Festlegung des Schwerpunktbereichs.
+- – Konkretisierung der Kernbereiche (5. bis 8. Schulstufe) durch die einzelnen Lehrerinnen und Lehrer,
+- – Gestaltung der Erweiterungsbereiche (5. bis 8. Schulstufe) durch die einzelnen Lehrerinnen und Lehrer,
+- – fächerverbindende und fächerübergreifende Maßnahmen,
+- – Abstimmung der Leistungsfeststellungen auf die Unterrichtsarbeit durch die Lehrerin bzw- den Lehrer als Grundlage für die Beurteilung der Schülerleistungen,
+- – Ergänzung des Unterrichts durch Schulveranstaltungen,
+- – Gestaltung des Angebots an Wahlpflichtgegenständen, Freigegenständen und unverbindlichen Übungen,
+- – schulautonome Lehrplanbestimmungen,
+- – Festlegung des Schwerpunktbereichs.
 Nach Maßgabe der verfügbaren Ressourcen können auch mehrere Schwerpunkte angeboten werden, um so den Schülerinnen und Schülern interessensbezogene Wahlmöglichkeiten zu eröffnen. Die Schwerpunktsetzungen (siehe Teil 4, Ziffer 2, Stundentafeln a bis d) gelten für den Bildungsgang (siehe § 21b Abs. 1 Z 1 lit. a bis d Schulorganisationsgesetz). Das heißt, eine derartige Schwerpunktentscheidung umfasst in der Regel die gesamte Schule. Die Kombination mit einem oder mehreren schulautonomen Schwerpunkten ist möglich.
-Der Bund finanziert weiterhin sechs zusätzliche Wochenstunden je NMS-Klasse. Diese zusätzlichen sechs Lehrerwochenstunden stehen jeder NMS-Klasse zweckgewidmet für Individualisierungsmaßnahmen in den differenzierten Pflichtgegenständen (Deutsch, Mathematik und Lebende Fremdsprache) sowie bei Bedarf in den Pflichtgegenständen eines (schulautonomen) Schwerpunktbereiches im Sinne der Lehr- und Lerninhalte der Neuen Mittelschule zur Verfügung.
-Parallel dazu sind auch jene Ressourcen an Unterrichtsleistung, die durch den Wegfall der äußeren Differenzierung (Leistungsgruppen in der Hauptschule) generiert werden, in den differenzierten Pflichtgegenständen ebenfalls dafür einzusetzen. In Ausnahmefällen kann die Schulleiterin oder der Schulleiter den Einsatz dieser Mittel in einem anderen Pflichtgegenstand der Klasse anordnen. Auf diesen Umstand wäre im Schulentwicklungsplan gem. § 18 Abs. 2 Z 2 Bundes-Schulaufsichtsgesetz Rücksicht zu nehmen.
+Der Bund finanziert weiterhin sechs zusätzliche Wochenstunden je MS-Klasse. Diese zusätzlichen sechs Lehrpersonenwochenstunden stehen jeder MS-Klasse zweckgewidmet für Individualisierungsmaßnahmen in den differenzierten Pflichtgegenständen (Deutsch, Mathematik und Lebende Fremdsprache) sowie bei Bedarf in den Pflichtgegenständen eines (schulautonomen) Schwerpunktbereiches im Sinne der Lehr- und Lerninhalte der Mittelschule zur Verfügung.
+Parallel dazu sind auch jene Ressourcen an Unterrichtsleistung, die durch den Wegfall der äußeren Differenzierung (Leistungsgruppen in der Hauptschule) generiert werden, in den differenzierten Pflichtgegenständen ebenfalls dafür einzusetzen. In Ausnahmefällen kann die Schulleiterin oder der Schulleiter den Einsatz dieser Mittel in einem anderen Pflichtgegenstand der Klasse anordnen. Auf diesen Umstand wäre im Schulentwicklungsplan im Rahmen des Schulqualitätsmanagements Rücksicht zu nehmen.
 Für den Einsatz der Lehrerinnen und Lehrer bzw. für deren Unterrichtstätigkeit in den differenzierten Pflichtgegenständen sind die in § 31a Abs. 2 SchUG genannten Prinzipien maßgeblich.
 Die zusätzlichen sechs Wochenstunden sowie die aus den wegfallenden Leistungsgruppen frei werdenden Ressourcen dürfen keinesfalls für Koordinations- und Planungstätigkeiten eingesetzt werden.
 Aspekte des Lehrens und Lernens wie Unterrichtsgestaltung, Erziehungsstil und individuelle Förderung sowie Rückmeldungen über das Unterrichts- und Schulgeschehen sind wichtige Bereiche von Qualität in der Schule. Schulqualität umfasst weiters Elemente wie Schulklima, Schulmanagement, Außenbeziehungen und Professionalität sowie Personalentwicklung. Die Entwicklung von Schulqualität wird auch durch geeignete Maßnahmen der Selbstevaluation gefördert.
@@ -250,7 +251,6 @@ Die standortbezogene Gestaltung der Erweiterungsbereiche (5. bis 8. Schulstufe) 
 Die Unterrichtsplanung umfasst die zeitliche Verteilung sowie die Gewichtung der Ziele und Inhalte. Sie bezieht sich auch auf die Methoden, die zur Bearbeitung der Inhalte und zur Erreichung der Ziele angewendet werden sowie auf die Lehrmittel und Medien, die eingesetzt werden. Die Planung erfolgt in mehreren Schritten, als Jahresplanung sowie als ergänzende mittel- und kurzfristige Planung während des Schuljahres. In die Planung mit einbezogen werden sollen zB projektorientierte, fächerübergreifende und offene Lernformen, Planen im Team /Teamteaching.
 **2. Kern- und Erweiterungsbereich**
 Der Lehrplan unterscheidet in den Pflichtgegenständen und verbindlichen Übungen zwischen einem Kern- und einem Erweiterungsbereich. Für den Kernbereich sind zwei Drittel der in der subsidiären Stundentafel (siehe Z 2 im Vierten Teil – Stundentafeln) angegebenen Wochenstundenanzahlen vorzusehen. Neben dieser zeitlichen Begrenzung ist der Kernbereich auch inhaltlich definiert.
-Bei den differenzierten Pflichtgegenständen Mathematik, Deutsch und Lebende Fremdsprache erfolgt ab der 7. Schulstufe sowohl innerhalb des Kernbereichs als auch im Erweiterungsbereich eine Unterscheidung nach grundlegender und vertiefter Allgemeinbildung. Die Bildungsinhalte der vertieften Allgemeinbildung zeichnen sich dadurch aus, dass eine Auseinandersetzung mit den grundlegenden Bildungsinhalten in einer über die Grundanforderungen hinausgehenden Art auf einem höheren Komplexitätsgrad erfolgt. Die Anforderungen der Vertiefung haben jenen der Unterstufe der allgemeinbildenden höheren Schule zu entsprechen.
 Das Allgemeine Bildungsziel und die Allgemeinen Didaktischen Grundsätze sowie die Bildungs- und Lehraufgaben und die didaktischen Grundsätze der einzelnen Pflichtgegenstände und verbindlichen Übungen gelten für Kern- und Erweiterungsbereich. Der Abschnitt „Lehrstoff“ legt zur Gewährleistung der Vergleichbarkeit und Durchlässigkeit den verbindlichen Kernbereich fest. Die Umsetzung der knapp und abstrakt formulierten Kernanliegen ist verbindliche Aufgabe der jeweiligen Lehrerinnen und Lehrer. Die zeitliche Gewichtung sowie die konkrete Umsetzung obliegen den jeweiligen Lehrerinnen und Lehrern.
 Der Erweiterungsbereich ist standortbezogen durch die jeweilige Lehrerin bzw. den jeweiligen Lehrer allein oder fachübergreifend im Team zu planen, allenfalls nach Maßgabe schulautonomer Lehrplanbestimmungen.
 **Bei der Gestaltung des Erweiterungsbereiches sind insbesondere folgende Gesichtspunkte zu berücksichtigen:**
@@ -365,7 +365,8 @@ An ganztägigen Schulformen hat die Angebotspalette insbesondere folgende Bereic
 **Unterrichtsgegenstände)**
 - 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 **Pflichtgegenstände und verbindliche Übungen:**
-| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
+| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) | Summe |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Deutsch | 11 – 22 |
 | Lebende Fremdsprache | 10 – 20 |
@@ -395,20 +396,20 @@ Wie in Ziffer 2.
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Deutsch | 4 | 4 | 4 | 4 | 16 |
 | Erste lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
-| Zweite lebende Fremdsprache oder Latein *5) | - | - | 3 | 3 | 6 |
-| Geschichte und Sozialkunde/Politische Bildung | - | 2 | 2 | 2 | 6 |
+| Zweite lebende Fremdsprache oder Latein *5) | – | – | 3 | 3 | 6 |
+| Geschichte und Sozialkunde/Politische Bildung | – | 2 | 2 | 2 | 6 |
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 | Biologie und Umweltkunde | 2 | 2 | 2 | 1 | 7 |
-| Chemie | - | - | - | 2 | 2 |
-| Physik | - | 1 | 2 | 1 | 4 |
+| Chemie | – | – | – | 2 | 2 |
+| Physik | – | 1 | 2 | 1 | 4 |
 | Musikerziehung | 2 | 2 | 1 | 1 | 6 |
 | Bildnerische Erziehung | 2 | 2 | 1 | 2 | 7 |
 | Technisches und textiles Werken | 2 | 2 | 1 | 2 | 7 |
 | Bewegung und Sport | 4 | 3 | 3 | 3 | 13 |
-| Ernährung und Haushalt | - | 1 | - | - | 1 |
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1x *6) |
+| Verbindliche Übung Digitale Grundbildung | – | X | x | – | x*10) |
 | Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
   - b) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem naturwissenschaftlichen und mathematischen Schwerpunktbereich zuzuordnen ist:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
@@ -416,20 +417,20 @@ Wie in Ziffer 2.
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Deutsch | 4 | 4 | 4 | 4 | 16 |
 | Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
-| Geschichte und Sozialkunde/Politische Bildung | - | 2 | 2 | 2 | 6 |
+| Geschichte und Sozialkunde/Politische Bildung | – | 2 | 2 | 2 | 6 |
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
-| Geometrisches Zeichnen | - | - | - | 2 | 2 |
+| Geometrisches Zeichnen | – | – | – | 2 | 2 |
 | Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 |
-| Chemie | - | - | 1 | 2 | 3 |
-| Physik | - | 1 | 2 | 2 | 5 |
+| Chemie | – | – | 1 | 2 | 3 |
+| Physik | – | 1 | 2 | 2 | 5 |
 | Musikerziehung | 2 | 2 | 1 | 1 | 6 |
 | Bildnerische Erziehung | 2 | 2 | 2 | 1 | 7 |
 | Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 |
 | Bewegung und Sport | 4 | 3 | 3 | 3 | 13 |
-| Ernährung und Haushalt | - | 1 | - | - | 1 |
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1x *6) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
 | Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
   - c) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem ökonomischen und lebenskundlichen (einschließlich praxisbezogenen) Schwerpunktbereich zuzuordnen ist:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
@@ -437,19 +438,19 @@ Wie in Ziffer 2.
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Deutsch | 4 | 4 | 4 | 4 | 16 |
 | Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
-| Geschichte und Sozialkunde/Politische Bildung | - | 2 | 2 | 2 | 6 |
+| Geschichte und Sozialkunde/Politische Bildung | – | 2 | 2 | 2 | 6 |
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 3 | 8 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 | Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 |
-| Chemie | - | - | - | 2 | 2 |
-| Physik | - | 1 | 2 | 2 | 5 |
+| Chemie | – | – | – | 2 | 2 |
+| Physik | – | 1 | 2 | 2 | 5 |
 | Musikerziehung | 2 | 2 | 1 | 1 | 6 |
 | Bildnerische Erziehung | 2 | 2 | 2 | 1 | 7 |
 | Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 |
 | Bewegung und Sport | 4 | 3 | 3 | 4 | 14 |
-| Ernährung und Haushalt | - | 1 | 2 | - | 3 |
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+| Ernährung und Haushalt | – | 1 | 2 | – | 3 |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
 | Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
   - d) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem musisch-kreativen Schwerpunktbereich zuzuordnen ist:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
@@ -457,19 +458,19 @@ Wie in Ziffer 2.
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Deutsch | 4 | 4 | 4 | 4 | 16 |
 | Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
-| Geschichte und Sozialkunde/Politische Bildung | - | 2 | 2 | 2 | 6 |
+| Geschichte und Sozialkunde/Politische Bildung | – | 2 | 2 | 2 | 6 |
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 | Biologie und Umweltkunde | 2 | 2 | 1 | 1 | 6 |
-| Chemie | - | - | - | 2 | 2 |
-| Physik | - | 1 | 2 | 2 | 5 |
+| Chemie | – | – | – | 2 | 2 |
+| Physik | – | 1 | 2 | 2 | 5 |
 | Musikerziehung | 2 | 2 | 2 | 2 | 8 |
 | Bildnerische Erziehung | 2 | 2 | 3 | 3 | 10 |
 | Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 |
 | Bewegung und Sport | 4 | 3 | 3 | 3 | 13 |
-| Ernährung und Haushalt | - | 1 | - | - | 1 |
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1x *6) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
 | Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
   - e) Pflichtgegenstände und verbindliche Übungen ohne Führung eines Schwerpunktes:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
@@ -477,19 +478,19 @@ Wie in Ziffer 2.
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Deutsch | 4 | 4 | 4 | 4 | 16 |
 | Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
-| Geschichte und Sozialkunde/Politische Bildung | - | 2 | 2 | 2 | 6 |
+| Geschichte und Sozialkunde/Politische Bildung | – | 2 | 2 | 2 | 6 |
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 | Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 |
-| Chemie | - | - | - | 2 | 2 |
-| Physik | - | 1 | 2 | 2 | 5 |
+| Chemie | – | – | – | 2 | 2 |
+| Physik | – | 1 | 2 | 2 | 5 |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 |
 | Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 |
 | Bewegung und Sport | 4 | 3 | 3 | 4 | 14 |
-| Ernährung und Haushalt | - | 1 | - | - | 1 |
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
 | Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
   - f) Freigegenstände und unverbindliche Übungen:
 Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Schüler eine Auswahl insbesondere aus dem naturwissenschaftlich-technischen, musisch-kreativen, sprachlichen, sportlichen und spielerisch-forschenden Bereich vorfinden. Auf die Schwerpunktsetzung ist jedenfalls Bedacht zu nehmen. Wird ein Unterrichtsgegenstand mit entsprechenden Anforderungen für besonders begabte, interessierte bzw. vorgebildete Schülerinnen und Schüler geführt, kann dies in einem entsprechenden Zusatz zur Gegenstandsbezeichnung ausgewiesen werden.
@@ -539,10 +540,10 @@ Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt „För
 - *8) Für Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch
 - *9) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
 - *10) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
-i) Bemerkungen zu den Stundentafeln:
+  - i) Bemerkungen zu den Stundentafeln:
 - 1) Unterrichtsgegenstände mit weniger als 2 Wochenstunden können in größeren Einheiten geblockt geführt werden.
 - 2) Für Schülerinnen und Schüler, die die allgemeine Schulpflicht in der 2. oder 3. Klasse vollenden, kann in der 1. und 2. Klasse bzw. in der 2. Klasse ein bestimmtes Angebot an zusätzlichen Freigegenständen vorgesehen werden (z. B. Ernährung und Haushalt, Berufsorientierung).
-- 3) Für außerordentliche Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch kann zum Erwerb der Unterrichtssprache zusätzlich zum Förderunterrichtsangebot ein besonderer Förderunterricht im Ausmaß von bis zu zwölf Wochenstunden angeboten werden, der bei besonderen Lernproblemen bis auf achtzehn Wochenstunden erweitert werden kann. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Sofern die Organisation des besonderen Förderunterrichts nur zusätzlich zum Unterricht in den Pflichtgegenständen möglich ist, ist – allenfalls auch durch entsprechende Kürzungen in anderen Unterrichtsgegenständen – dafür Sorge zu tragen, dass die zusätzliche Belastung höchstens sechs Wochenstunden beträgt. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig.
+(Anm.: Z 3 aufgehoben durch Art. 2 Z 10, BGBl. II Nr. 379/2020)
 - 4) Für ordentliche Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch kann zusätzlich zum Förderunterrichtsangebot ein besonderer Förderunterricht im Ausmaß von bis zu sechs Wochenstunden angeboten werden. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig. Sofern dieser Unterricht mehr als zwei Wochenstunden umfasst, kann für die teilnehmenden Schülerinnen und Schüler die Gesamtwochenstundenanzahl der Pflichtgegenstände um bis zu drei Wochenstunden gekürzt werden.
 - 3. Stundentafel der Deutschförderklassen
 Pflichtgegenstände und verbindliche Übungen
@@ -552,15 +553,15 @@ Pflichtgegenstände und verbindliche Übungen
 | Weitere Pflichtgegenstände und verbindliche Übungen*1) | x*2) |
 | Gesamtwochenstundenzahl | x*3) |
 Freigegenstände und unverbindliche Übungen:
-Wie Stundentafel der Neuen Mittelschule (Ziffer 2 Abschnitt f)
+Wie Stundentafel der Mittelschule (Ziffer 2 Abschnitt f)
 ___________________________
-*1) Wie Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen der Stundentafeln der Neuen Mittelschule entsprechend dem jeweiligen Schwerpunkt; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+*1) Wie Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen der Stundentafeln der Mittelschule entsprechend dem jeweiligen Schwerpunkt; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
 *2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
-*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe des jeweiligen Schwerpunkts gemäß der Stundentafel der Neuen Mittelschule.
+*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe des jeweiligen Schwerpunkts gemäß der Stundentafel der Mittelschule.
 **FÜNFTER TEIL**
 **LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 **(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)**
-**Folgende Lehrpläne sind sinngemäß mit der Maßgabe anzuwenden, dass die jeweiligen Bestimmungen für die Hauptschulen und die Unterstufe der allgemein bildenden höheren Schule bzw. die 5. bis 8. Schulstufe zur Anwendung kommen:**
+**Folgende Lehrpläne sind sinngemäß mit der Maßgabe anzuwenden, dass die jeweiligen Bestimmungen für die Mittelschulen und die Unterstufe der allgemein bildenden höheren Schule bzw. die 5. bis 8. Schulstufe zur Anwendung kommen:**
 - 1. Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung.
 - 2. Evangelischer Religionsunterricht
@@ -582,7 +583,7 @@ Siehe die Bekanntmachung BGBl. II Nr. 243/2010.
 - 10. Buddhistischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 241/2008.
 **SECHSTER TEIL**
-LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
+**LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE**
 **A. PFLICHTGEGENSTÄNDE**
 **DEUTSCH**
 **Bildungs- und Lehraufgabe:**
@@ -669,7 +670,7 @@ Sprachbetrachtung
 Erlernt man eine Sprache als Zweitsprache, bedient man sich der Erzeugungsgrammatik, die das bestehende Regelsystem einer Sprache als gegeben annimmt. Dafür bieten Satzmuster oder nach kommunikativem Bedarf erworbene Teile der Formenlehre rasch die Möglichkeit, mit relativ einfachen Strukturen sprachrichtig zu kommunizieren.
 Erst nach Erarbeitung, Reflexion und Einsicht in die Funktion grammatischer Phänomene können diese im Bedarfsfall auch benannt werden. Dabei ist zu bedenken, dass viele Funktionen grammatischer Phänomene des Deutschen in den verschiedenen Muttersprachen der betroffenen Schülerinnen und Schüler oft keine direkte Entsprechung haben (zB die Funktion des Artikels).
 Bei der Einschätzung der tatsächlichen Leistungsfähigkeit der Schülerinnen und Schüler ist zu berücksichtigen, dass diese nur einen kleinen Ausschnitt ihrer tatsächlichen Erfahrungs- und Erlebniswelt in der für sie fremden Sprache wiedergeben können. Schularbeiten sind so zu erstellen, dass sie dem individuellen Sprachstand der Schülerinnen und Schüler entsprechen. Die Verwendung von zweisprachigen Wörterbüchern ist zu ermöglichen.
-Mangelnde Sprachkompetenz in de r Zweitsprache Deutsch legitimiert nicht, dass nur nach der grundlegenden Allgemeinbildung unterrichtet wird. Ziel ist es, zur vertieften Allgemeinbildung zu führen.
+Mangelnde Sprachkompetenz in der Zweitsprache Deutsch legitimiert nicht, dass nur nach dem Leistungsniveau „Standard“ unterrichtet wird. Ziel ist es, zum Leistungsniveau „Standard AHS“ zu führen.
 **Lehrstoff:**
 **Kernbereich:**
 - 1. Klasse:
@@ -778,9 +779,7 @@ Fremdsprache ist Ausdruck von Kultur- und Lebensformen. Der Erwerb einer Fremdsp
 **Natur und Technik:**
 Fremdsprachenkenntnisse erleichtern den Zugang zur internationalisierten Präsentation von Fachinformationen. Deshalb sind auch im Fremdsprachenunterricht gelegentlich gezielt ausgewählte und dem Lernniveau entsprechende fachsprachliche Texte zu bearbeiten.
 **Kreativität und Gestaltung:**
-Der Fremdsprachenunterricht soll zu kreativen Aktivitäten, wie zB
-zu Rollenspielen, fremdsprachlichen Theateraufführungen und
-kreativem Schreiben, anregen.
+Der Fremdsprachenunterricht soll zu kreativen Aktivitäten, wie Zb zu Rollenspielen, fremdsprachlichen Theateraufführungen und kreativem Schreiben, anregen.
 **Gesundheit und Bewegung:**
 Kommunikative Anlässe über gesunde Lebensführung und den harmonischen Umgang mit dem gesellschaftlichen Umfeld bzw. der natürlichen Umwelt sind auch im Fremdsprachenunterricht zu nutzen bzw. herzustellen. Die Auseinandersetzung mit landestypischen Sportarten und gegebenenfalls auch deren Ausübung können hierbei einen wertvollen Beitrag leisten.
 **Didaktische Grundsätze:**
@@ -853,8 +852,7 @@ Wird verschiedenen Lernjahren das gleiche Kompetenzniveau zugeordnet, so sind di
 **(Erste) Lebende Fremdsprache**
 - 1. bis 4. Lernjahr
 Nach dem 1. Lernjahr (1. Klasse) der ersten lebenden Fremdsprache
-Hören, Lesen, An Gesprächen teilnehmen, Zusammenhängendes
-Sprechen, Schreiben: A1
+Hören, Lesen, An Gesprächen teilnehmen, Zusammenhängendes Sprechen, Schreiben: A1
 Nach dem 2. Lernjahr (2. Klasse) der ersten lebenden Fremdsprache
 An Gesprächen teilnehmen, Zusammenhängendes Sprechen: A1
 Hören, Lesen, Schreiben: A2
@@ -868,8 +866,7 @@ Die Inhalte des Erweiterungsbereichs werden unter Berücksichtung der Bildungs- 
 **(Zweite) Lebende Fremdsprache**
 - 1. bis 2. Lernjahr
 Nach dem 1. Lernjahr der zweiten lebenden Fremdsprache
-Hören, Lesen, An Gesprächen teilnehmen, Zusammenhängendes
-Sprechen, Schreiben: A1
+Hören, Lesen, An Gesprächen teilnehmen, Zusammenhängendes Sprechen, Schreiben: A1
 Nach dem 2. Lernjahr der zweiten lebenden Fremdsprache
 An Gesprächen teilnehmen: A1
 Hören, Lesen, Zusammenhängendes Sprechen, Schreiben: A2
@@ -3085,26 +3082,26 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweili
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40207229","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
+<!-- {"label":"Anl. 2","id":"NOR40226181","since":"2020-09-01","amended_by":"BGBl. II Nr. 379/2020"} -->
 
 **Anlage 2**
-**LEHRPLAN DER NEUEN MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER**
-**MUSISCHEN AUSBILDUNG**
-**(NEUE MUSIKMITTELSCHULE)**
-ERSTER TEIL
-ALLGEMEINES BILDUNGSZIEL
+**LEHRPLAN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
+**(MUSIKMITTELSCHULE)**
+**ERSTER TEIL**
+**ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
-ZWEITER TEIL
-ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+**ZWEITER TEIL**
+**ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE**
 Siehe Anlage 1.
-DRITTER TEIL
-SCHUL- UND UNTERRICHTSPLANUNG
+**DRITTER TEIL**
+**SCHUL- UND UNTERRICHTSPLANUNG**
 Siehe Anlage 1.
 **VIERTER TEIL**
 **STUNDENTAFELN**
 - 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 Pflichtgegenstände und verbindliche Übungen:
-| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
+| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) | Summe |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Deutsch | 11-22 |
 | Lebende Fremdsprache | 10-20 |
@@ -3126,18 +3123,19 @@ Pflichtgegenstände und verbindliche Übungen:
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
 __________________________
 - *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache“ sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache“ ist als „Erste lebende Fremdsprache“ zu bezeichnen.
-- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Musikerziehung die Wochenstundenanzahl aus Z 2 der Anlage 2 zu Grunde zu legen.
+- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Musikerziehung die Wochenstundenanzahl aus Z 2 der Anlage 2 zu Grunde zu legen.
 - *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden
 (Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *10) Pro Schulstufe einschließlich einer Wochenstunde Instrumentalunterricht sowie einer Wochenstunde instrumentales oder vokales Musizieren im Ensemble.
 - *11) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 Pflichtgegenstände und verbindliche Übungen:
-| Pflichtgegenstände | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
+| Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Deutsch | 4 | 4 | 4 | 4 | 16 |
 | Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
-| Geschichte und Sozialkunde/Politische Bildung | - | 2 | 2 | 2 | 6 |
+| Geschichte und Sozialkunde/Politische Bildung | – | 2 | 2 | 2 | 6 |
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 | Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 |
@@ -3147,13 +3145,13 @@ Pflichtgegenstände und verbindliche Übungen:
 | Bildnerische Erziehung | 2 | 1 | 2 | 2 | 7 |
 | Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 |
 | Bewegung und Sport | 3 | 3 | 3 | 2 | 11 |
-| Ernährung und Haushalt | - | 1 | - | - | 1 |
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*11) |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*11) |
 | Gesamtwochenstundenzahl | 32 | 33 | 32-33 | 33-34 | 131 |
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
 _______________________
-- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Musikerziehung die Wochenstundenanzahl aus Z 2 der Anlage 2 zu Grunde zu legen.
+- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Musikerziehung die Wochenstundenanzahl aus Z 2 der Anlage 2 zu Grunde zu legen.
 (Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
 - *10) Pro Schulstufe einschließlich einer Wochenstunde Instrumentalunterricht sowie einer Wochenstunde instrumentales oder vokales Musizieren im Ensemble.
@@ -3167,11 +3165,11 @@ Pflichtgegenstände und verbindliche Übungen:
 | Weitere Pflichtgegenstände und verbindliche Übungen*1) | x*2) |
 | Gesamtwochenstundenzahl | x*3) |
 Freigegenstände und unverbindliche Übungen:
-Wie Stundentafel der Neuen Mittelschule (Ziffer 2 Abschnitt f)
+Wie Stundentafel der Mittelschule (Ziffer 2 Abschnitt f)
 __________________________
-*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Neuen Musikmittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Musikmittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
 *2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
-*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Neuen Musikmittelschule.
+*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Musikmittelschule.
 **FÜNFTER TEIL**
 **LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 Siehe Anlage 1.
@@ -3182,11 +3180,11 @@ Siehe Anlage 1 (ausgenommen den Pflichtgegenstand Musikerziehung).
 Der Lehrplan für den Pflichtgegenstand Musikerziehung lautet:
 **MUSIKERZIEHUNG**
 Bildungs- und Lehraufgabe:
-Der Musikunterricht an der Neuen Musikmittelschule soll durch den Klassen-, Instrumental- und Ensembleunterricht einen selbstständigen, weiterführenden Umgang mit Musik vermitteln. Dieser soll unter Beachtung altersspezifischer Voraussetzungen auf der Basis von Handlungsorientiertheit, Aktualität, kultureller Tradition und Lebensnähe durchgeführt werden. Wichtig ist dabei die aktive Auseinandersetzung mit möglichst vielen musikalischen Bereichen, Epochen und Ausdrucksformen unter Einbeziehung der Medien.
+Der Musikunterricht an der Musikmittelschule soll durch den Klassen-, Instrumental- und Ensembleunterricht einen selbstständigen, weiterführenden Umgang mit Musik vermitteln. Dieser soll unter Beachtung altersspezifischer Voraussetzungen auf der Basis von Handlungsorientiertheit, Aktualität, kultureller Tradition und Lebensnähe durchgeführt werden. Wichtig ist dabei die aktive Auseinandersetzung mit möglichst vielen musikalischen Bereichen, Epochen und Ausdrucksformen unter Einbeziehung der Medien.
 Ästhetische Wahrnehmungs- und Ausdrucksfähigkeit sowie Fantasie der Schülerinnen und Schüler sollen eine Erweiterung und Differenzierung erfahren.
 Ausgehend von den Vorkenntnissen der Schülerinnen und Schüler sind deren individuellen Fähigkeiten und Fertigkeiten kontinuierlich weiterzuentwickeln. Durch die verstärkte Beschäftigung mit Musik sollen Konzentrationsfähigkeit, Leistungsbereitschaft und -fähigkeit, Selbstdisziplin, Gemeinschaftssinn, Kommunikationsfähigkeit, Rücksichtnahme und Toleranz gefördert werden. Die Kreativität und die Entwicklung der Gesamtpersönlichkeit soll besondere Beachtung finden. Kritikfähigkeit und Bewertung musikalischen Geschehens und künstlerische Leistungen sind zu schulen.
 Die Vernetzung von Musik und Lebenswelt und die gesellschaftliche Bedeutung von Musik sollen – auch mit Hilfe von fächerübergreifendem Unterricht – erkannt werden. Dazu gehört auch das Erfahren und das Wissen um die psychischen, physischen, sozialen, manipulierenden und therapeutischen Wirkungen von Musik und deren Nutzung.
-Musik soll als Faktor individueller Lebensgestaltung sowie als Möglichkeit für die eigene Berufswahl erkannt werden. Die Neue Musikmittelschule soll dazu beitragen, das kulturelle Leben des Ortes und der Region zu bereichern und dadurch die spätere Integration der Schülerinnen und Schüler in den örtlichen und regionalen Kulturbetrieb zu ermöglichen. Konzert – und Theaterbesuche sind vorzubereiten und anzubieten, die regionale und überregionale Begegnung mit Künstlerinnen und Künstlern sowie mit Fachleuten ist zu ermöglichen. Das Erlernte soll so oft wie möglich, auch auswendig, in der Klasse, im Rahmen der Schulgemeinschaft und darüber hinaus präsentiert werden.
+Musik soll als Faktor individueller Lebensgestaltung sowie als Möglichkeit für die eigene Berufswahl erkannt werden. Die Musikmittelschule soll dazu beitragen, das kulturelle Leben des Ortes und der Region zu bereichern und dadurch die spätere Integration der Schülerinnen und Schüler in den örtlichen und regionalen Kulturbetrieb zu ermöglichen. Konzert – und Theaterbesuche sind vorzubereiten und anzubieten, die regionale und überregionale Begegnung mit Künstlerinnen und Künstlern sowie mit Fachleuten ist zu ermöglichen. Das Erlernte soll so oft wie möglich, auch auswendig, in der Klasse, im Rahmen der Schulgemeinschaft und darüber hinaus präsentiert werden.
 Der Instrumentalunterricht ist in den jeweils dem Instrument entsprechenden Gruppen ein wesentlicher Bestandteil des Musikunterrichtes. Dabei sind den Schülerinnen und Schülern vielfältige Möglichkeiten des Musizierens im Solo- und Ensemblespiel zu eröffnen, die sie zur aktiven Teilnahme am Musikleben befähigen und zu ihrer Persönlichkeitsbildung beitragen. Das im Instrumentalunterricht erworbene Können der Schülerinnen und Schüler ist beim instrumentalen und vokal-instrumentalen Musizieren im Ensemble anzuwenden.
 Beitrag zu den Aufgabenbereichen der Schule:
 - – Musik als wesentlicher Bestandteil in Kult und Religion.
@@ -3268,12 +3266,11 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweili
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40207230","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
+<!-- {"label":"Anl. 3","id":"NOR40226182","since":"2020-09-01","amended_by":"BGBl. II Nr. 379/2020"} -->
 
 **Anlage 3**
-**LEHRPLAN DER NEUEN MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER**
-**SPORTLICHEN AUSBILDUNG**
-**(NEUE SPORTMITTELSCHULE)**
+**LEHRPLAN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG**
+**(SPORTMITTELSCHULE)**
 **ERSTER TEIL**
 **ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
@@ -3287,7 +3284,8 @@ Siehe Anlage 1.
 **STUNDENTAFELN**
 - 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 Pflichtgegenstände und verbindliche Übungen:
-| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
+| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) | Summe |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Deutsch | 11-22 |
 | Lebende Fremdsprache | 10-20 |
@@ -3309,13 +3307,14 @@ Pflichtgegenstände und verbindliche Übungen:
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
 _________________________
 - *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache“ sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache“ ist als „Erste lebende Fremdsprache“ zu bezeichnen.
-- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 3 zu Grunde zu legen.
+- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 3 zu Grunde zu legen.
 - *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden
 (Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *5) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 Pflichtgegenstände und verbindliche Übungen:
-| Pflichtgegenstände | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
+| Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Deutsch | 4 | 4 | 4 | 4 | 16 |
 | Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
@@ -3335,7 +3334,7 @@ Pflichtgegenstände und verbindliche Übungen:
 | Gesamtwochenstundenzahl | 32 | 33 | 33 | 33 | 131 |
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
 ___________________________
-- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 3 zu Grunde zu legen.
+- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 3 zu Grunde zu legen.
 (Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
 - *7) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
@@ -3348,11 +3347,11 @@ Pflichtgegenstände und verbindliche Übungen:
 | Weitere Pflichtgegenstände und verbindliche Übungen*1) | x*2) |
 | Gesamtwochenstundenzahl | x*3) |
 Freigegenstände und unverbindliche Übungen:
-Wie Stundentafel der Neuen Mittelschule (Ziffer 2 Abschnitt f )
+Wie Stundentafel der Mittelschule (Ziffer 2 Abschnitt f )
 _________________________
-*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Neuen Sportmittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Sportmittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
 *2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
-*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Neuen Sportmittelschule.
+*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Sportmittelschule.
 **FÜNFTER TEIL**
 **LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 Siehe Anlage 1.
@@ -3443,12 +3442,11 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweili
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40207231","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
+<!-- {"label":"Anl. 4","id":"NOR40226183","since":"2020-09-01","amended_by":"BGBl. II Nr. 379/2020"} -->
 
 **Anlage 4**
-**LEHRPLAN DER NEUEN MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER**
-**SKISPORTLICHEN AUSBILDUNG**
-**(NEUE SKIMITTELSCHULE)**
+**LEHRPLAN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER SKISPORTLICHEN AUSBILDUNG**
+**(SKIMITTELSCHULE)**
 **ERSTER TEIL**
 **ALLGEMEINES BILDUNGSZIEL**
 Siehe Anlage 1.
@@ -3462,7 +3460,8 @@ Siehe Anlage 1.
 **STUNDENTAFELN**
 - 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 Pflichtgegenstände und verbindliche Übungen:
-| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
+| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) | Summe |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Deutsch | 11-22 |
 | Lebende Fremdsprache | 10-20 |
@@ -3485,42 +3484,43 @@ Freigegenstände und unverbindliche Übungen wie Anlage 1.
 Förderunterricht und Bemerkungen zu den Stundentafeln siehe Ziffer 2.
 _________________________
 - *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache“ sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache“ ist als „Erste lebende Fremdsprache“ zu bezeichnen.
-- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 4 zu Grunde zu legen.
+- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 4 zu Grunde zu legen.
 - *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden
 (Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *10) Dem unterschiedlichen Stundenerfordernis in der Vorbereitungs- (September bis November), Wettkampf- (Dezember bis März) und Übergangsperiode (April bis Juni) kann durch eine Anpassung der Wochenstundenanzahl in diesen Abschnitten nachgekommen werden. Übers ganze Jahr betrachtet ist die vorgegebene Wochenstundenanzahl jedoch einzuhalten. Die Jahresplanung hat darauf Bedacht zu nehmen und ist der Schulbehörde 1. Instanz verbindliche vorzulegen.
 - *11) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 Pflichtgegenstände und verbindliche Übungen:
-| Pflichtgegenstände | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
+| Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Deutsch | 4 | 4 | 4 | 4 | 16 |
 | Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
-| Geschichte und Sozialkunde/Politische Bildung | - | 1 | 2 | 2 | 5 |
+| Geschichte und Sozialkunde/Politische Bildung | – | 1 | 2 | 2 | 5 |
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 1 | 6 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 | Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 |
-| Chemie | - | - | - | 2 | 2 |
-| Physik | - | 1 | 2 | 2 | 5 |
-| Musikerziehung | 1 | - | 1 | 1 | 3 |
-| Bildnerische Erziehung | - | 1 | - | 1 | 2 |
+| Chemie | – | – | – | 2 | 2 |
+| Physik | – | 1 | 2 | 2 | 5 |
+| Musikerziehung | 1 | – | 1 | 1 | 3 |
+| Bildnerische Erziehung | – | 1 | – | 1 | 2 |
 | Technisches und textiles Werken | 1 | 1 | 1 | 1 | 4 |
 | Bewegung und Sport (einschließlich speziellem Konditions- und Skitraining) *10) | 12 | 12 | 11 | 12 | 47 |
-| Ernährung und Haushalt | - | 1 | - | - | 1 |
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*11) |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*11) |
 | Gesamtwochenstundenzahl | 32 | 34 | 34-35 | 36-37 | 137 |
 Freigegenstände und unverbindliche Übungen wie Anlage 1.
 Förderunterricht: Siehe den Abschnitt Förderunterricht im zweiten Teil der Anlage 1. Im Hinblick auf die saisonalen Schwankungen der Wochenstundenanzahl in Bewegung und Sport kann das Ausmaß des Förderunterrichts auf maximal das Doppelte des angegebenen Stundenausmaßes erhöht werden, um die Schülerinnen und Schüler beim Nachholen des versäumten Lehrstoffes zu unterstützen.
 ___________________________
-- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 4 zu Grunde zu legen.
+- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 4 zu Grunde zu legen.
 (Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
 - *10) Dem unterschiedlichen Stundenerfordernis in der Vorbereitungs- (September bis November), Wettkampf- (Dezember bis März) und Übergangsperiode (April bis Juni) kann durch eine Anpassung der Wochenstundenanzahl in diesen Abschnitten nachgekommen werden. Übers ganze Jahr betrachtet ist die vorgegebene Wochenstundenanzahl jedoch einzuhalten. Die Jahresplanung hat darauf Bedacht zu nehmen und ist der Schulbehörde 1. Instanz verbindlich vorzulegen.
 - *11) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
 _______________________________________________________________
 Bemerkungen zu den Stundentafeln: Wie in Anlage 1, mit dem Zusatz:
-- 5) Die Schülerinnen und Schüler von Neuen Skimittelschulen können in die Regelklassen der Neuen Mittelschule voll oder teilweise integriert sein oder in eigenen Skiklassen zusammengefasst werden.
+- 5) Die Schülerinnen und Schüler von Skimittelschulen können in die Regelklassen der Mittelschule voll oder teilweise integriert sein oder in eigenen Skiklassen zusammengefasst werden.
 - 3. Stundentafel der Deutschförderklassen
 Pflichtgegenstände und verbindliche Übungen:
 | Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester |
@@ -3529,11 +3529,11 @@ Pflichtgegenstände und verbindliche Übungen:
 | Weitere Pflichtgegenstände und verbindliche Übungen*1) | x*2) |
 | Gesamtwochenstundenzahl | x*3) |
 Freigegenstände und unverbindliche Übungen:
-Wie Stundentafel der Neuen Mittelschule (Ziffer 2 Abschnitt f)
+Wie Stundentafel der Mittelschule (Ziffer 2 Abschnitt f)
 ____________________
-*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Neuen Skimittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Skimittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
 *2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
-*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Neuen Skimittelschule.
+*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Skimittelschule.
 **FÜNFTER TEIL**
 **LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 Siehe Anlage 1.
@@ -3582,13 +3582,13 @@ Im Spitzensport gewinnt die Verantwortung für Körper und Gesundheit sowohl der
 Kreativität und Gestaltung:
 Zu den wesentlichen Anliegen des Unterrichtsgegenstands Bewegung und Sport zählen sowohl für Mädchen als auch für Knaben traditionelle und zeitgenössische Formen der Bewegung und ihre Entwicklung in Tanz, Gymnastik und Bewegungstheater. Freie Gestaltung von Bewegungen und Bewegungserfindung.
 Didaktische Grundsätze:
-Die Bildungs- und Lehraufgabe ist in jeder der vier Schulstufen unter Beachtung der Interessen- und Leistungsentwicklung in Abstimmung auf die skisportlichen Zielsetzungen zu erfüllen. Über die skisportliche Spezialisierung hinaus muss jedenfalls auch die allgemeinsportliche Ausbildung in möglichst großer Vielfalt gegeben sein. In Schulen, in welchen die Schülerinnen und -schüler der Neuen Skimittelschule im normalen Klassenverband der Neuen Mittelschule integriert sind, soll zumindest eine Wochenstunde Bewegung und Sport zur Hebung der Gemeinschaft im Klassenverband absolviert werden. Werden im Erweiterungsbereich Inhalte vorgesehen, die nicht an den Kernbereich anschießen, so sind entsprechend der Vorerfahrung der Schülerinnen und Schüler ausreichende Grundlagen zu schaffen.
+Die Bildungs- und Lehraufgabe ist in jeder der vier Schulstufen unter Beachtung der Interessen- und Leistungsentwicklung in Abstimmung auf die skisportlichen Zielsetzungen zu erfüllen. Über die skisportliche Spezialisierung hinaus muss jedenfalls auch die allgemeinsportliche Ausbildung in möglichst großer Vielfalt gegeben sein. In Schulen, in welchen die Schülerinnen und -schüler der Skimittelschule im normalen Klassenverband der Mittelschule integriert sind, soll zumindest eine Wochenstunde Bewegung und Sport zur Hebung der Gemeinschaft im Klassenverband absolviert werden. Werden im Erweiterungsbereich Inhalte vorgesehen, die nicht an den Kernbereich anschießen, so sind entsprechend der Vorerfahrung der Schülerinnen und Schüler ausreichende Grundlagen zu schaffen.
 Bei der Wahl der Lehrwege (Gestaltung von Üben und Trainieren) ist das motorische Entwicklungs- bzw. Leistungsniveau durch wiederholtes Einholen von Informationen und Erhebungen über den Leistungsstand zu berücksichtigen. Leistungskontrollen können einen Lern- und Übungsanreiz für die Schülerinnen und Schüler darstellen und auch als Rückmeldungen für die Unterrichtsplanung und -durchführung herangezogen werden. Es ist sinnvoll, im Training die Schülergruppen gemäß der Leistungsfähigkeit zusammenzusetzen (auch klassen- und schulstufenübergreifend). Trainingsprogramme sind so zu erstellen, dass die Trainingsabsicht für die Schülerinnen und Schüler verständlich wird und die Programme auch möglichst selbstständig absolviert werden können.
 Die angestrebte möglichst hohe individuelle Leistungssteigerung hat sich an von den Schülerinnen und Schülern eigen- und mitbestimmten, aber auch an fremdbestimmten Leistungsmaßstäben zu orientieren; die individuellen Voraussetzungen und gesundheitsorientierte Gesichtspunkte sind dabei zu beachten.
 Die Teilnahme an jugendgemäßen Vorführungen und Wettkämpfen (Schulvorführungen und -wettkämpfe, Wettkämpfe von Vereinen und Verbänden auch im Rahmen des Unterrichtes) auch über den Skisport hinaus ist anzustreben. Das Erwerben von Leistungsabzeichen (ÖGA, ÖJSTA, ÖSA, ÖLTA, Helferschein, ...) und die Einbeziehung der Bewegungswelt der Schülerinnen und Schüler und entsprechender Trends im freizeitlichen Bewegungshandeln wird empfohlen.
 Die Zusammenarbeit mit Vereinen und Verbänden des Breiten- und Spitzensportes ist zu berücksichtigen. Im Rahmen dieser Erfahrungen sollen Schülerinnen und Schüler längerfristig auch kennen lernen, wie sie später als Skilehrer/in, Lehrwart/in, Trainer/in oder Funktionär/in für den Sport tätig werden können.
 Auf eine sinnvolle Verteilung (zB Vielfalt, Ergänzung, Kontrast) der Lehrinhalte über die vier Schulstufen hinweg ist zu achten. Die enge Verbindung mit dem Rennsport und die Ausrichtung der Ausbildung auf die rennsportlichen Erfordernisse machen eine Einteilung des Schuljahres in drei Perioden (Vorbereitungsperiode, Wettkampfperiode und Übergangsperiode) erforderlich.
-Eine Teilnahme an Wettkämpfen, bei welchen die Schülerinnen und Schüler als Vereinsangehörige starten, aber von Lehrerinnen und Lehrern (Trainerinnen und Trainern) der Neuen Skimittelschule betreut werden, ist in einer verantwortbaren Anzahl vorzusehen.
+Eine Teilnahme an Wettkämpfen, bei welchen die Schülerinnen und Schüler als Vereinsangehörige starten, aber von Lehrerinnen und Lehrern (Trainerinnen und Trainern) der Skimittelschule betreut werden, ist in einer verantwortbaren Anzahl vorzusehen.
 In den Bereichen „spezielle konditionelle Grundlagen“ und „spezielle gesundheitsorientierte Bewegungshandlungen“ sind die spezifischen Anliegen des Skisports zu berücksichtigen.
 Allgemeinsportliche Inhalte des Unterrichts sollen nicht nur von den Rahmenbedingungen am jeweiligen Schulstandort abhängen, sondern auch von den Möglichkeiten bei Schulveranstaltungen und Schulwettkämpfen, sowie von einer Kooperation mit außerschulischen Partnern. Für wesentliche Inhalte (zB das Erlernen und Verbessern des Schwimmkönnens, leichtathletischer Bewegungsabläufe, technischer und taktischer Zusammenhänge bei Ballsportarten, ...) ist auch die Abwicklung des Unterrichts in Kurs- oder Blockform an geeigneten Übungsstätten vorzusehen, um so den Unterrichtsertrag zu sichern. In die Planung und Auswertung des Unterrichtes sollen auch die Schülerinnen und Schüler einbezogen werden. Auf Schulveranstaltungen mit bewegungserziehlichen Inhalten sind die Schülerinnen und Schüler im Unterricht ausreichend vorzubereiten.
 Theoriegeleitete Inhalte (Zusammenhänge, Begründungen, Sinninhalte) sind ausgehend vom Bewegungshandeln (Erleben und Erfahren) zu vermitteln und möglichst in fächerübergreifenden Lehr- und Lernverfahren zu vertiefen.
@@ -3639,10 +3639,10 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweili
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40201124","since":"2018-09-01","amended_by":"BGBl. II Nr. 71/2018"} -->
+<!-- {"label":"Anl. 5","id":"NOR40226184","since":"2020-09-01","amended_by":"BGBl. II Nr. 379/2020"} -->
 
 **Anlage 5**
-**LEHRPLAN DER ABTEILUNGEN FÜR DEN UNTERRICHT IN SLOWENISCHER SPRACHE, DIE IN NEUEN MITTELSCHULEN MIT DEUTSCHER UNTERRICHTSSPRACHE EINGERICHTET SIND**
+**LEHRPLAN DER ABTEILUNGEN FÜR DEN UNTERRICHT IN SLOWENISCHER SPRACHE, DIE IN MITTELSCHULEN MIT DEUTSCHER UNTERRICHTSSPRACHE EINGERICHTET SIND**
 (im Sinne des § 12 lit. c des Minderheiten-Schulgesetzes für Kärnten)
 **ERSTER TEIL**
 **ALLGEMEINES BILDUNGSZIEL**
@@ -3657,7 +3657,8 @@ Siehe Anlage 1.
 **STUNDENTAFELN**
 - 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 **Pflichtgegenstände und verbindliche Übungen:**
-| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
+| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) | Summe |
+| 1.Kl. | 2.Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
 | Deutsch | 11-22 |
 | Slowenisch | 3-5 | 3-5 | 3-5 | 3-5 | 15-17 |
@@ -3732,19 +3733,19 @@ Wie in Ziffer 2.
 | Deutsch | 4 | 4 | 4 | 4 | 16 |
 | Slowenisch | 4 | 4 | 4 | 4 | 16 |
 | Lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 |
-| Geschichte und Sozialkunde/Politische Bildung | - | 1 | 1 | 2 | 4 |
+| Geschichte und Sozialkunde/Politische Bildung | – | 1 | 1 | 2 | 4 |
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 3 | 8 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 | Biologie und Umweltkunde | 2 | 1 | 1 | 1 | 5 |
-| Chemie | - | - | - | 2 | 2 |
+| Chemie | – | – | – | 2 | 2 |
 | Physik | 1 | 2 | 1 | 4 |
 | Musikerziehung | 1 | 1 | 1 | 1 | 4 |
 | Bildnerische Erziehung | 1 | 1 | 1 | 1 | 4 |
 | Technisches und textiles Werken | 2 | 1 | 1 | 2 | 6 |
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 |
-| Ernährung und Haushalt | - | 1 | 2 | - | 3 |
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+| Ernährung und Haushalt | – | 1 | 2 | – | 3 |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
 | Gesamtwochenstundenzahl | 28 | 28 | 31-32 | 32-33 | 120 |
   - d) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem musisch-kreativen Schwerpunktbereich zuzuordnen ist:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
@@ -3757,15 +3758,15 @@ Wie in Ziffer 2.
 | Geographie und Wirtschaftskunde | 1 | 1 | 1 | 2 | 5 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 | Biologie und Umweltkunde | 2 | 1 | 1 | 1 | 5 |
-| Chemie | - | - | - | 2 | 2 |
-| Physik | - | 1 | 2 | 1 | 4 |
+| Chemie | – | – | – | 2 | 2 |
+| Physik | – | 1 | 2 | 1 | 4 |
 | Musikerziehung | 2 | 2 | 2 | 2 | 8 |
 | Bildnerische Erziehung | 2 | 1 | 2 | 2 | 7 |
 | Technisches und textiles Werken | 1 | 2 | 2 | 2 | 7 |
 | Bewegung und Sport | 3 | 3 | 2 | 2 | 10 |
-| Ernährung und Haushalt | - | 1 | - | - | 1 |
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1x *6) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
 | Gesamtwochenstundenzahl | 29 | 30 | 29-30 | 31-32 | 120 |
   - e) Pflichtgegenstände und verbindliche Übungen ohne Führung eines Schwerpunktes:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
@@ -3778,15 +3779,15 @@ Wie in Ziffer 2.
 | Geographie und Wirtschaftskunde | 1 | 1 | 2 | 2 | 6 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 | Biologie und Umweltkunde | 2 | 1 | 2 | 1 | 6 |
-| Chemie | - | - | - | 2 | 2 |
-| Physik | - | 1 | 2 | 1 | 4 |
+| Chemie | – | – | – | 2 | 2 |
+| Physik | – | 1 | 2 | 1 | 4 |
 | Musikerziehung | 1 | 1 | 1 | 1 | 4 |
 | Bildnerische Erziehung | 2 | 1 | 1 | 2 | 6 |
 | Technisches und textiles Werken | 2 | 2 | 1 | 1 | 6 |
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 |
-| Ernährung und Haushalt | - | 1 | - | - | 1 |
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+| Ernährung und Haushalt | – | 1 | - | - | 1 |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
 | Gesamtwochenstundenzahl | 29 | 29 | 30-31 | 31-32 | 120 |
 Beim Erlernen einer Volksgruppensprache können — anders als beim Erlernen einer Fremdsprache — besonders die lokalen Ressourcen genützt werden. Dies gelingt insbesondere im Rahmen von Projekten und Kooperationen mit außerschulischen Bereichen (zB Großeltern, Eltern, Vereine, Dorf, Stadtviertel, Wirtschaft …). Die dafür notwendigen Voraussetzungen schafft eine moderne, als „Community Education“ bezeichnete Pädagogik.
   - f) Freigegenstände und unverbindliche Übungen:
@@ -3839,7 +3840,7 @@ Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt „För
 - i) Bemerkungen zu den Stundentafeln:
 - 1) Unterrichtsgegenstände mit weniger als 2 Wochenstunden können in größeren Einheiten geblockt geführt werden.
 - 2) Für Schülerinnen und Schüler, die die allgemeine Schulpflicht in der 2. oder 3. Klasse vollenden, kann in der 1. und 2. Klasse bzw. in der 2. Klasse ein bestimmtes Angebot an zusätzlichen Freigegenständen vorgesehen werden (z. B. Ernährung und Haushalt, Berufsorientierung).
-- 3) Für außerordentliche Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch kann zum Erwerb der Unterrichtssprache zusätzlich zum Förderunterrichtsangebot ein besonderer Förderunterricht im Ausmaß von bis zu zwölf Wochenstunden angeboten werden, der bei besonderen Lernproblemen bis auf achtzehn Wochenstunden erweitert werden kann. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Sofern die Organisation des besonderen Förderunterrichts nur zusätzlich zum Unterricht in den Pflichtgegenständen möglich ist, ist – allenfalls auch durch entsprechende Kürzungen in anderen Unterrichtsgegenständen – dafür Sorge zu tragen, dass die zusätzliche Belastung höchstens sechs Wochenstunden beträgt. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig.
+(Anm.: Z 3 aufgehoben durch Art. 2 Z 13, BGBl. II Nr. 379/2020)
 - 4) Für ordentliche Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch kann zusätzlich zum Förderunterrichtsangebot ein besonderer Förderunterricht im Ausmaß von bis zu sechs Wochenstunden angeboten werden. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig. Sofern dieser Unterricht mehr als zwei Wochenstunden umfasst, kann für die teilnehmenden Schülerinnen und Schüler die Gesamtwochenstundenanzahl der Pflichtgegenstände um bis zu drei Wochenstunden gekürzt werden.
 **FÜNFTER TEIL**
 **LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
@@ -3931,7 +3932,7 @@ Sprachbetrachtung
 **Grundsätzlich ist zwischen Erkennungsgrammatik für den muttersprachlichen Slowenischunterricht und Erzeugungsgrammatik für den Zweit- und/oder Fremdsprachunterricht zu unterscheiden:**
 Erlernt man eine Sprache als Zweitsprache, bedient man sich der Erzeugungsgrammatik, die das bestehende Regelsystem einer Sprache als gegeben annimmt. Dafür bieten Satzmuster oder nach kommunikativem Bedarf erworbene Teile der Formenlehre rasch die Möglichkeit, mit relativ einfachen Strukturen sprachrichtig zu kommunizieren.
 Bei der Einschätzung der tatsächlichen Leistungsfähigkeit der Schülerinnen und Schüler ist zu berücksichtigen, dass diese nur einen kleinen Ausschnitt ihrer tatsächlichen Erfahrungs- und Erlebniswelt in der für sie fremden Sprache wiedergeben können. Schularbeiten sind so zu erstellen, dass sie dem individuellen Sprachstand der Schülerinnen und Schüler entsprechen. Die Verwendung von zweisprachigen Wörterbüchern ist zu ermöglichen.
-Mangelnde Sprachkompetenz in Slowenisch legitimiert nicht, dass nur nach der grundlegenden Allgemeinbildung unterrichtet wird. Ziel ist es, zur vertieften Allgemeinbildung zu führen.
+Mangelnde Sprachkompetenz in Slowenisch legitimiert nicht, dass nur nach dem Leistungsniveau „Standard“ unterrichtet wird. Ziel ist es, zum Leistungsniveau „Standard AHS“ zu führen.
 **Lehrstoff:**
 **Kernbereich:**
 - 1. Klasse:
