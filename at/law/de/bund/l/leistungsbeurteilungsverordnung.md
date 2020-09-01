@@ -70,7 +70,7 @@ Bei der Mitarbeit sind Leistungen zu berücksichtigen, die der Schüler in Allei
 (3) Aufzeichnungen über diese Leistungen sind so oft und so eingehend vorzunehmen, wie dies für die Leistungsbeurteilung erforderlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40223846","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40223847","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Mündliche Prüfungen**
 § 5. (1) Mündliche Prüfungen bestehen aus mindestens zwei voneinander möglichst unabhängigen an einen bestimmten Schüler gerichteten Fragen, die dem Schüler die Möglichkeit bieten, seine Kenntnisse auf einem oder mehreren Stoffgebieten darzulegen oder anzuwenden.
@@ -126,7 +126,7 @@ vorgesehen sind. Der Schulleiter kann in den Fällen der lit. a und d aus besond
 (11) Wenn die Leistungen von mehr als der Hälfte der Schüler bei einer Schularbeit mit „Nicht genügend“ zu beurteilen sind, so ist die Schularbeit mit neuer Aufgabenstellung aus demselben Lehrstoffgebiet einmal zu wiederholen. Als Grundlage für die Beurteilung ist in diesem Fall jene Schularbeit heranzuziehen, bei der der Schüler die bessere Leistung erbracht hat. Die Wiederholung der Schularbeit ist innerhalb von zwei Wochen, in lehrgangsmäßigen Berufsschulen innerhalb einer Woche, nach Rückgabe der Schularbeit durch den Lehrer durchzuführen; diese Frist verlängert sich um die in diese Frist fallenden unmittelbar aufeinanderfolgenden schulfreien Tage. Der Termin der neuerlichen Schularbeit ist bei der Rückgabe der zu wiederholenden Schularbeit bekanntzugeben und im Klassenbuch zu vermerken.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40223848","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 8","id":"NOR40223849","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Schriftliche Überprüfungen**
 § 8. (1) Schriftliche Überprüfungen umfassen ein in sich abgeschlossenes kleineres Stoffgebiet. Folgende Formen schriftlicher Überprüfungen sind zulässig:
@@ -176,7 +176,7 @@ vorgesehen sind. Der Schulleiter kann in den Fällen der lit. a und d aus besond
 § 10. Graphische Leistungsfeststellungen in mathematischen, naturwissenschaftlichen und technisch-fachtheoretischen Unterrichtsgegenständen sind wie schriftliche Leistungsfeststellungen, graphische Leistungsfeststellungen in den übrigen Unterrichtsgegenständen sind wie praktische Leistungsfeststellungen zu behandeln. § 8 Abs. 14 ist sinngemäß anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40189089","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
+<!-- {"label":"§ 11","id":"NOR40223850","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **3. ABSCHNITT**
 **LEISTUNGSBEURTEILUNG**
@@ -185,7 +185,7 @@ vorgesehen sind. Der Schulleiter kann in den Fällen der lit. a und d aus besond
 (2) Der Lehrer hat die Leistungen der Schüler sachlich und gerecht zu beurteilen, dabei die verschiedenen fachlichen Aspekte und Beurteilungskriterien der Leistung zu berücksichtigen und so eine größtmögliche Objektivierung der Leistungsbeurteilung anzustreben.
 (3) Bei Leistungsfeststellungen gemäß § 3 Abs. 1 lit. c ist dem Schüler die Beurteilung spätestens bei der Rückgabe der Arbeit, bei Leistungsfeststellungen gemäß § 3 Abs. 1 lit. b ist dem Schüler die Beurteilung spätestens am Ende der Unterrichtsstunde, in der diese Leistungsfeststellung stattfindet, bei Leistungsfeststellungen gemäß § 3 Abs. 1 lit. d ist dem Schüler die Beurteilung am nächsten Unterrichtstag, an dem der betreffende Unterrichtsgegenstand wieder unterrichtet wird, bekanntzugeben. Die für die Beurteilung maßgeblichen Vorzüge und Mängel seiner Leistung sind dem Schüler mit der Beurteilung bekanntzugeben, ohne ihn jedoch zu entmutigen oder seine Selbstachtung zu beeinträchtigen.
 (3a) Eine Information über den Leistungsstand des Schülers hat auf Wunsch des Schülers oder seiner Erziehungsberechtigten zu erfolgen.
-(3b) An der Neuen Mittelschule sind darüber hinaus regelmäßige Gespräche zwischen Lehrer, Erziehungsberechtigten und Schüler vorzusehen, in denen die Leistungsstärken und der Leistungsstand des Schülers, auf der 7. und 8. Schulstufe insbesondere auch in Hinblick auf das Bildungsziel der vertieften Allgemeinbildung, gemeinsam zu erörtern sind. Wenn die Leistungen eines Schülers in der 7. und 8. Schulstufe in der Vertiefung eines differenzierten Pflichtgegenstandes in dem Ausmaß nachlassen, dass er am Ende des Jahres nur mehr nach den Anforderungen der grundlegenden Allgemeinbildung zu beurteilen wäre, ist dies den Erziehungsberechtigten unverzüglich mitzuteilen und dem Schüler sowie den Erziehungsberechtigten vom Klassenvorstand oder vom unterrichtenden Lehrer Gelegenheit zu einem beratenden Gespräch über die Fördermöglichkeiten im Sinne des § 19 Abs. 3a des Schulunterrichtsgesetzes zu geben.
+(Anm.: Abs. 3b aufgehoben durch Art. 3 Z 4, BGBl. II Nr. 264/2020)
 (4) Vorgetäuschte Leistungen sind nicht zu beurteilen. Wenn infolge vorgetäuschter Leistungen die Beurteilung eines Schülers für ein Semester, in lehrgangsmäßigen und saisonmäßigen Berufsschulen für die gesamte Schulstufe in einem Unterrichtsgegenstand nicht möglich ist, hat der Lehrer eine Prüfung über den Lehrstoff dieses Semesters durchzuführen, von der der Schüler eine Woche vorher, in lehrgangsmäßigen und saisonmäßigen Berufsschulen spätestens zwei Unterrichtstage vorher, zu verständigen ist. Versäumt der Schüler eine solche Prüfung, gilt er als „nicht beurteilt“, sofern nicht § 20 Abs. 2 oder 3 des Schulunterrichtsgesetzes in Betracht kommt. Schularbeiten, die zufolge einer vorgetäuschten Leistung nicht beurteilt werden, sind wie versäumte Schularbeiten (§ 7 Abs. 9) zu behandeln. Unerlaubte Hilfsmittel, deren sich der Schüler bedienen könnte, sind ihm abzunehmen und nach durchgeführter Leistungsfeststellung zurückzugeben.
 (5) Das Verhalten des Schülers in der Schule und in der Öffentlichkeit darf in die Leistungsbeurteilung nicht einbezogen werden.
 (6) Die äußere Form der Arbeit ist nur in den im § 12 geregelten Fällen bei der Leistungsbeurteilung mit zu berücksichtigen.
@@ -197,7 +197,7 @@ vorgesehen sind. Der Schulleiter kann in den Fällen der lit. a und d aus besond
 (12) Die Leistungsbeurteilung in den Praktika während des Unterrichtsjahres, aber außerhalb des Unterrichtes obliegt dem praxisbetreuenden Lehrer; dieser hat dazu die Stellungnahme der betreffenden Praxiseinrichtung einzuholen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40223852","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 12","id":"NOR40223854","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Äußere Form der Arbeit als Bestandteil der Leistung**
 § 12. (1) Die äußere Form der Arbeit ist als ein wesentlicher Bestandteil der Leistung bei der Leistungsbeurteilung für die nachstehenden Unterrichtsgegenstände mit zu berücksichtigen, soweit Abs. 2 nicht anderes bestimmt, und zwar
@@ -232,7 +232,7 @@ vorgesehen sind. Der Schulleiter kann in den Fällen der lit. a und d aus besond
 (2) Für Sonderschulen finden die Bestimmungen des Abs. 1 Z 1 und 2 sinngemäß Anwendung. In Sonderschulen für blinde und körperbehinderte Kinder entfällt die Berücksichtigung der äußeren Form der Arbeit bei der Leistungsbeurteilung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40223853","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 13","id":"NOR40223855","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Schularten, für deren Aufgabe Bildnerische Erziehung, Werkerziehung (Technisches Werken, Textiles Werken), Bewegung und Sport sowie Musikerziehung von besonderer Bedeutung sind**
 § 13. Bei der Beurteilung der Leistungen in Bildnerischer Erziehung, Bewegung und Sport, Musikerziehung und Werkerziehung (Technisches Werken, Textiles Werken) ist § 11 Abs. 9 in folgenden Fällen nicht anzuwenden:
@@ -247,7 +247,7 @@ vorgesehen sind. Der Schulleiter kann in den Fällen der lit. a und d aus besond
 - i) in den Bildungsanstalten für Elementarpädagogik und in den Bildungsanstalten für Sozialpädagogik in Bildnerischer Erziehung, Bewegung und Sport, Musikerziehung sowie Werkerziehung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40140159","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
+<!-- {"label":"§ 14","id":"NOR40223851","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Beurteilungsstufen (Noten)**
 § 14. (1) Für die Beurteilung der Leistungen der Schüler bestehen folgende Beurteilungsstufen (Noten):
@@ -261,15 +261,7 @@ vorgesehen sind. Der Schulleiter kann in den Fällen der lit. a und d aus besond
 (4) Mit „Befriedigend“ sind Leistungen zu beurteilen, mit denen der Schüler die nach Maßgabe des Lehrplanes gestellten Anforderungen in der Erfassung und in der Anwendung des Lehrstoffes sowie in der Durchführung der Aufgaben in den wesentlichen Bereichen zur Gänze erfüllt; dabei werden Mängel in der Durchführung durch merkliche Ansätze zur Eigenständigkeit ausgeglichen.
 (5) Mit „Genügend“ sind Leistungen zu beurteilen, mit denen der Schüler die nach Maßgabe des Lehrplanes gestellten Anforderungen in der Erfassung und in der Anwendung des Lehrstoffes sowie in der Durchführung der Aufgaben in den wesentlichen Bereichen überwiegend erfüllt.
 (6) Mit „Nicht genügend“ sind Leistungen zu beurteilen, mit denen der Schüler nicht einmal alle Erfordernisse für die Beurteilung mit „Genügend“ (Abs. 5) erfüllt.
-(7) In der Volksschule, der Sonderschule und an der Neuen Mittelschule kann das Klassenforum oder das Schulforum beschließen, dass der Beurteilung der Leistungen durch Noten eine schriftliche Erläuterung hinzuzufügen ist.
-
-## § 14a
-<!-- {"label":"§ 14a","id":"NOR40140162","since":"2012-09-01"} -->
-
-**Besondere Bestimmungen über die Leistungsfeststellung und -beurteilung in der Neuen Mittelschule**
-§ 14a. (1) In der 7. und 8. Schulstufe der Neuen Mittelschule haben Leistungsfeststellungen und beurteilungen in den differenzierten Pflichtgegenständen nach den Anforderungen des Lehrplans nach grundlegenden und vertieften Gesichtspunkten zu erfolgen. Leistungsfeststellungen haben die Beurteilung nach den Anforderungen der grundlegenden oder der vertieften Allgemeinbildung auszuweisen.
-(2) Wenn die Erfüllung der Anforderungen im Bereich der grundlegenden Allgemeinbildung mindestens mit „Gut“ zu beurteilen wäre, so hat eine Beurteilung nach den Anforderungen der vertieften Allgemeinbildung zu erfolgen, wobei je nach Erfüllung der Anforderungen die Beurteilungsstufen „Sehr gut“ bis „Genügend“ erreicht werden können.
-(3) Werden die Anforderungen gemäß Abs. 2 nicht erfüllt, so hat lediglich eine Beurteilung nach den Anforderungen der grundlegenden Allgemeinbildung zu erfolgen.
+(7) In der Volksschule, der Sonderschule und an der Mittelschule kann das Klassenforum oder das Schulforum beschließen, dass der Beurteilung der Leistungen durch Noten eine schriftliche Erläuterung hinzuzufügen ist.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40189092","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
