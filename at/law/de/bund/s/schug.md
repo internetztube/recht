@@ -152,7 +152,7 @@ geben.
 (3) Der Stundenplan ist derart zu erstellen, dass am Ende des Unterrichtsjahres die Erfüllung der lehrplanmäßig vorgesehenen Unterrichtszeiten durch jeden Schüler und jede Schülerin rechnerisch nachvollziehbar ist. Dies hat mit der Maßgabe zu erfolgen, dass sich in den einzelnen Unterrichtsgegenständen durch die Festlegung von Unterrichtsstunden als Unterrichtseinheiten mit weniger oder mehr als 50 Minuten gemäß den Bestimmungen des Schulzeitgesetzes 1985, BGBl. Nr. 77/1985, die Anzahl der Unterrichtseinheiten je Unterrichtswoche für Schülerinnen und Schüler sowie für Lehrpersonen nicht erhöht; über die Unterrichtswoche hinausgehende Blockungen bleiben davon unberührt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40196981","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40216848","since":"2020-09-01","amended_by":"BGBl. I Nr. 86/2019"} -->
 
 **Pflichtgegenstände und verbindliche Übungen**
 § 11. (1) Soweit alternative Pflichtgegenstände vorgesehen sind, haben die Schüler zwischen diesen zu wählen. Die Wahl hat anlässlich der Aufnahme in die Schule oder innerhalb einer vom Schulleiter zu Beginn des 2. Semesters der vorangehenden Schulstufe vorzusehenden Frist von mindestens drei Tagen und längstens einer Woche zu erfolgen. Erfolgt innerhalb dieser Fristen keine Wahl, so hat der Schulleiter dem Schüler nach dessen Anhörung einen der alternativen Pflichtgegenstände zuzuweisen. Die Wahl bzw. die Zuweisung gilt für alle Schulstufen, in welchen der Pflichtgegenstand lehrplanmäßig geführt wird. An der Polytechnischen Schule ist die Frist für die Wahl alternativer Pflichtgegenstände innerhalb der ersten zehn Wochen des Unterrichtsjahres festzulegen und kann der Wahl eine Orientierungsphase von längstens acht Wochen vorgelagert werden.
@@ -282,7 +282,7 @@ Im Fall der Feststellung der Nichteignung eines Unterrichtsmittels im abgekürzt
 (3) Darüber hinaus kann die zuständige Schulbehörde auf Antrag des Schulleiters, bei Privatschulen auf Antrag des Schulerhalters, die Verwendung einer lebenden Fremdsprache als Unterrichtssprache (Arbeitssprache) anordnen, wenn dies wegen der Zahl von fremdsprachigen Personen, die sich in Österreich aufhalten, oder zur besseren Ausbildung in Fremdsprachen zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit der einzelnen Formen und Fachrichtungen der Schularten nicht beeinträchtigt wird. Diese Anordnung kann sich auch auf einzelne Klassen oder einzelne Unterrichtsgegenstände beziehen. Zwischenstaatliche Vereinbarungen bleiben davon unberührt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40212046","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 17","id":"NOR40216849","since":"2020-09-01","amended_by":"BGBl. I Nr. 86/2019"} -->
 
 **5. ABSCHNITT**
 **UNTERRICHTSARBEIT UND SCHÜLERBEURTEILUNG**
@@ -296,7 +296,7 @@ Im Fall der Feststellung der Nichteignung eines Unterrichtsmittels im abgekürzt
 (5) Innerhalb der Vorschulstufe und der ersten drei Schulstufen der Volksschule und der Sonderschule sind die Schüler berechtigt, während des Unterrichtsjahres in die nächsthöhere oder nächstniedrigere Schulstufe zu wechseln, wenn dadurch der Lernsituation des Schülers eher entsprochen wird und eine Unter- oder Überforderung in körperlicher oder geistiger Hinsicht nicht zu befürchten ist. Über den Wechsel von Schulstufen während des Unterrichtsjahres hat die Schulkonferenz auf Antrag der Erziehungsberechtigten oder des Klassenlehrers zu entscheiden. Diese Entscheidung ist den Erziehungsberechtigten unverzüglich unter Angabe der Gründe und einer Belehrung über die Widerspruchsmöglichkeit bekanntzugeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40213811","since":"2019-09-01","amended_by":"BGBl. I Nr. 35/2019"} -->
+<!-- {"label":"§ 18","id":"NOR40213810","since":"2020-09-01","amended_by":"BGBl. I Nr. 35/2019"} -->
 
 **Leistungsbeurteilung**
 § 18. (1) Die Beurteilung der Leistungen der Schüler in den einzelnen Unterrichtsgegenständen hat der Lehrer durch Feststellung der Mitarbeit der Schüler im Unterricht sowie durch besondere in die Unterrichtsarbeit eingeordnete mündliche, schriftliche und praktische oder nach anderen Arbeitsformen ausgerichtete Leistungsfeststellungen zu gewinnen. Maßstab für die Leistungsbeurteilung sind die Forderungen des Lehrplanes unter Bedachtnahme auf den jeweiligen Stand des Unterrichtes.
@@ -333,7 +333,7 @@ geben.
 (7) Das zuständige Regierungsmitglied hat durch Verordnung die näheren Bestimmungen über Form, Inhalt und Durchführung der Bewertungsgespräche sowie über die Gestaltung der Semester- und Jahresinformationen zu erlassen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40212049","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40212056","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Information der Schülerinnen und Schüler, deren Erziehungsberechtigten und der Lehrberechtigten**
 § 19. (1) Die Erziehungsberechtigten von Schülerinnen und Schülern sind von der Beurteilung der Leistungen der Schülerin oder des Schülers durch Schulnachrichten im Sinne der folgenden Bestimmungen in Kenntnis zu setzen. Darüber hinaus ist den Erziehungsberechtigten dieser Schülerinnen und Schüler an allgemeinbildenden Pflichtschulen durch zwei Sprechtage im Unterrichtsjahr, an allen anderen Schularten – ausgenommen an Berufsschulen – durch die wöchentliche Sprechstunde des einzelnen Lehrers sowie bei Bedarf durch Sprechtage Gelegenheit zu Einzelaussprachen zu geben. An allgemeinbildenden Pflichtschulen haben die Lehrerinnen und Lehrer den Erziehungsberechtigten, an Berufsschulen den Erziehungsberechtigten und den Lehrberechtigten auf deren Verlangen zu Einzelaussprachen zur Verfügung zu stehen.
@@ -358,7 +358,7 @@ geben.
 (3) Im Rahmen der individuellen Lernbegleitung sind methodisch-didaktische Anleitungen und Beratungen zu geben sowie Unterstützung zur Bewältigung der Lehrplananforderungen bereitzustellen. Bei der Planung von Lernsequenzen und der Sicherstellung einer geeigneten individuellen Lernorganisation ist im Besonderen auch auf die Festlegung von lernökonomisch sinnvoll abgestimmten Prüfungsterminen (insbesondere von Semesterprüfungen) zu achten. Der Lernprozess des Schülers ist laufend zu beobachten und durch didaktische Hinweise zu unterstützen. In periodischen Abständen sind Beratungsgespräche in der erforderlichen Zahl, allenfalls unter Hinzuziehung anderer Lehrer, der Erziehungsberechtigten oder sonstiger Personen zu führen und Lernüberprüfungen durchzuführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40212050","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40212057","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Leistungsbeurteilung für eine Schulstufe**
 § 20. (1) Der Beurteilung der Leistungen eines Schülers in einem Unterrichtsgegenstand auf einer ganzen Schulstufe hat der Lehrer alle in dem betreffenden Unterrichtsjahr erbrachten Leistungen (§ 18) zugrunde zu legen, wobei dem zuletzt erreichten Leistungsstand das größere Gewicht zuzumessen ist. In der 2. Schulstufe der Volks- und Sonderschulen sind von dieser Beurteilung die im 1. Semester erbrachten Leistungen (§ 18a) mitumfasst. Dabei sind die fachliche Eigenart des Unterrichtsgegenstandes und der Aufbau des Lehrstoffes zu berücksichtigen.
@@ -388,7 +388,7 @@ geben.
 (4) Die Beurteilung ist durch die Klassenkonferenz auf Antrag des Klassenvorstandes zu beschließen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40212051","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 22","id":"NOR40212058","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Jahreszeugnis, Abschlußzeugnis, Schulbesuchsbestätigung**
 § 22. (1) Am Ende des Unterrichtsjahres, bei lehrgangs- und saisonmäßigen Berufsschulen am Ende des Lehrganges, ist für jede Schülerin und jeden Schüler ein Jahreszeugnis über die betreffende Schulstufe auszustellen. Dies gilt nicht, wenn gemäß § 18a eine Information über die Lern- und Entwicklungssituation zu erfolgen hat und eine schriftliche Jahresinformation auszustellen ist, sofern nicht gemäß § 18a Abs. 6 die Ausstellung eines Jahreszeugnisses verlangt wird. Dies gilt weiters nicht für die 10. bis 13. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen, hinsichtlich derer am Ende der betreffenden Schulstufe nach Maßgabe der Bestimmungen des § 22a ein Semesterzeugnis über das betreffende Sommersemester auszustellen ist.
@@ -462,7 +462,7 @@ zu enthalten. Z 1 gilt nicht in den Fällen des § 4 Abs. 2 lit. a, wenn und ins
 (7) Wenn ein Schüler aus einer Schule zu einem Zeitpunkt ausscheidet, in dem über das Ergebnis des Schulbesuches ein Semesterzeugnis noch nicht ausgestellt werden kann, ist auf sein Verlangen eine Schulbesuchsbestätigung auszustellen, wobei sich die Beurteilung auf die bis zu diesem Zeitpunkt vom Schüler erbrachten Leistungen zu beziehen hat.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40212052","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 23","id":"NOR40212059","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Wiederholungsprüfung**
 § 23. (1) Ein Schüler darf – ausgenommen in der Grundschule sowie in Sonderschulen mit Klassenlehrersystem sowie in der 10. bis 13. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen – in einem Pflichtgegenstand oder in zwei Pflichtgegenständen eine Wiederholungsprüfung ablegen, wenn im Jahreszeugnis
@@ -525,7 +525,7 @@ abzuhalten. Ein fremdsprachiger Schulbesuch im Ausland gemäß § 25 Abs. 9 verl
 (2) Wenn nicht schulpflichtige außerordentliche Schülerinnen oder Schüler innerhalb der ersten beiden Monate beantragen, dass ihre Leistungen in den von ihnen besuchten Unterrichtsgegenständen beurteilt werden oder dass, falls eine entsprechende Festlegung gemäß § 18a Abs. 1 erster Satz getroffen wurde, eine Information über die Lern- und Entwicklungssituation zu erfolgen hat, sind die §§ 17 bis 21 und § 23 anzuwenden. In diesem Fall hat die Schulbesuchsbestätigung auch die Beurteilung der Leistungen in den Unterrichtsgegenständen bzw. die Information über die Lern- und Entwicklungssituation zu enthalten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40212060","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 25","id":"NOR40212061","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **6. ABSCHNITT**
 **AUFSTEIGEN, WIEDERHOLEN VON SCHULSTUFEN**
@@ -549,11 +549,11 @@ abzuhalten. Ein fremdsprachiger Schulbesuch im Ausland gemäß § 25 Abs. 9 verl
 (10) Die vorstehenden Abs. 1 bis 7 gelten nicht für Schüler von zumindest dreijährigen mittleren und höheren Schulen ab der 10. Schulstufe. Diese Schüler sind ab der 10. Schulstufe dann zum Aufsteigen in die nächsthöhere Schulstufe berechtigt, wenn die Semesterzeugnisse über das Winter- und das Sommersemester der betreffenden Schulstufe in den Pflichtgegenständen insgesamt höchstens zwei Nichtbeurteilungen oder Beurteilungen mit „Nicht genügend“ aufweisen. Bei insgesamt drei Nichtbeurteilungen oder Beurteilungen mit „Nicht genügend“ in Pflichtgegenständen kann die Klassenkonferenz unter sinngemäßer Anwendung des Abs. 2 lit. c die Berechtigung zum Aufsteigen in die nächsthöhere Schulstufe erteilen. Ein Aufsteigen mit insgesamt drei Nichtbeurteilungen oder Beurteilungen mit „Nicht genügend“ ist ab der 10. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen höchstens einmal zulässig. Entscheidungen der Klassenkonferenz über die Erteilung der Berechtigung zum Aufsteigen sind den Erziehungsberechtigten unter ausdrücklichem Hinweis auf die einmalige Möglichkeit des Aufsteigens mit insgesamt drei Nichtbeurteilungen oder Beurteilungen mit „Nicht genügend“ nachweislich zur Kenntnis zu bringen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40185135","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 26","id":"NOR40212063","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Begabungsförderung – Überspringen von Schulstufen**
 § 26. (1) Ein Schüler, der auf Grund seiner außergewöhnlichen Leistungen und Begabungen die geistige Reife besitzt, am Unterricht der übernächsten Schulstufe teilzunehmen, ist auf sein Ansuchen in die übernächste Stufe der betreffenden Schulart aufzunehmen. Die Aufnahme in die übernächste Schulstufe ist nur zulässig, wenn eine Überforderung in körperlicher und geistiger Hinsicht nicht zu befürchten ist. Im Zweifel ist der Schüler einer Einstufungsprüfung und allenfalls auch einer schulpsychologischen und (oder) schulärztlichen Untersuchung zu unterziehen. Schüler der Grundschule dürfen nur dann in die übernächste Schulstufe aufgenommen werden, wenn dadurch die Gesamtdauer des Grundschulbesuches nicht weniger als drei Schuljahre beträgt.
-(2) An Schularten mit Leistungsgruppen muß der Schüler in allen leistungsdifferenzierten Pflichtgegenständen die höchste Leistungsgruppe besuchen und muß die erfolgreiche Teilnahme am Unterricht der jeweils höchsten Leistungsgruppe in der übernächsten Stufe zu erwarten sein.
+(2) In allen leistungsdifferenzierten Pflichtgegenständen muss die Schülerin oder der Schüler gemäß dem höheren Leistungsniveau unterrichtet werden und muss die erfolgreiche Teilnahme am Unterricht gemäß dem jeweils höheren Leistungsniveau in der übernächsten Stufe zu erwarten sein.
 (3) Zur Entscheidung gemäß Abs. 1 ist die Schulkonferenz, an Schulen mit Abteilungsgliederung die Abteilungskonferenz zuständig. Ein derartiges Überspringen ist je ein Mal in der Grundschule, nach der Grundschule bis einschließlich der 8. Schulstufe und nach der 8. Schulstufe zulässig.
 (4) Stellt sich nach der Aufnahme in die übernächste Schulstufe (Abs. 1) heraus, daß die Voraussetzungen für den Besuch der betreffenden Schulstufe doch nicht gegeben sind, so hat der Schulleiter mit Zustimmung des Schülers dessen Aufnahme in die übernächste Schulstufe zu widerrufen und gleichzeitig seine Aufnahme in die nächste Schulstufe auszusprechen. Der Widerruf bzw. die Aufnahme in die nächste Schulstufe ist jedoch nur bis zum Ende des Kalenderjahres der Aufnahme in die übernächste Schulstufe zulässig.
 
@@ -613,7 +613,7 @@ Im Zweifel ist der Schüler einer Einstufungsprüfung und allenfalls auch einer 
 (4) Erfolgreich abgeschlossene Pflichtgegenstände, die Prüfungsgebiet einer verpflichtend vorgesehenen Vorprüfung waren, sind im Rahmen einer allfälligen Wiederholung der Schulstufe grundsätzlich nicht zu besuchen. Im Ausmaß der dadurch entfallenen Unterrichtsstunden ist der Schüler mit Zustimmung des Schulleiters jedoch berechtigt, den Unterricht im betreffenden Unterrichtsgegenstand oder in anderen Unterrichtsgegenständen der betreffenden Schulstufe zu besuchen, sofern dadurch keine Klassenteilung erforderlich ist. Die im Rahmen des Unterrichtes im Sinne des zweiten Satzes erbrachten Leistungen sind nicht zu beurteilen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40212065","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 28","id":"NOR40212068","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Aufnahme in die 1. Stufe einer Neuen Mittelschule, einer mittleren oder einer höheren Schule**
 § 28. (1) Der erfolgreiche Abschluß der 4. Stufe der Volksschule als Voraussetzung für die Aufnahme in die 1. Stufe einer Mittelschule oder einer allgemeinbildenden höheren Schule ist gegeben, wenn das Zeugnis über die 4. Stufe der Volksschule in allen Pflichtgegenständen eine Beurteilung aufweist und in keinem Pflichtgegenstand die Note „Nicht genügend“ enthält. Darüber hinaus gilt für die Aufnahme in die erste Klasse einer allgemeinbildenden höheren Schule § 40 Abs. 1 des Schulorganisationsgesetzes. Die vorstehenden Bestimmungen finden keine Anwendung bei Aufnahme eines Schülers mit sonderpädagogischem Förderbedarf in eine Mittelschule oder die Unterstufe einer allgemeinbildenden höheren Schule auf Grund des § 8a Abs. 1 des Schulpflichtgesetzes 1985.
@@ -627,7 +627,7 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (6) Für die Aufnahme in die erste Stufe einer Mittelschule, einer mittleren oder einer höheren Schule findet § 25 Abs. 1 letzter Satz Anwendung.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40212066","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 29","id":"NOR40212069","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Übertritt in eine andere Schulart oder eine andere Form oder Fachrichtung einer Schulart**
 § 29. (1) Für den Übertritt in eine höhere, gleiche oder niedrigere Schulstufe einer anderen Schulart oder eine andere Form, Fachrichtung oder einen anderen Schwerpunktbereich einer Schulart gelten, soweit es sich nicht um die ersten vier Schulstufen der Volks- und der Sonderschule, um die Polytechnische Schule oder um die 1. Stufe einer Neuen Mittelschule, einer mittleren oder einer höheren Schule oder um den Übertritt von Schülerinnen und Schülern der Neuen Mittelschule in allgemein bildende höhere Schulen im Sinne des § 30b handelt, die folgenden Absätze.
@@ -647,13 +647,6 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 **Übertritt von Schülern allgemeinbildender höherer Schulen in eine andere Form**
 § 30a. Für den Übertritt von Schülern allgemeinbildender höherer Schulen in die nächsthöhere Stufe einer anderen Form gilt § 29 mit der Maßgabe, daß bei der Anwendung des Abs. 5 Freigegenstände Pflichtgegenständen gleichgestellt sind und eine Aufnahmsprüfung in Werkerziehung (einschließlich Technisches Werken und Textiles Werken) dann entfällt, wenn keiner dieser Pflichtgegenstände in einer höheren Stufe der angestrebten Form als Pflichtgegenstand zu besuchen ist.
 
-## § 30b
-<!-- {"label":"§ 30b","id":"NOR40138383","since":"2012-09-01"} -->
-
-**Übertritt von Schülern der Neuen Mittelschule in einen anderen Schwerpunktbereich oder in allgemein bildende höhere Schulen**
-§ 30b. (1) Für den Übertritt von Schülern Neuer Mittelschulen in die nächsthöhere Stufe eines anderen Schwerpunktbereiches gilt § 29 mit der Maßgabe, dass bei der Anwendung des Abs. 5 Freigegenstände Pflichtgegenständen gleichgestellt sind.
-(2) Auf den Übertritt von Schülern der Neuen Mittelschule in eine allgemein bildende höhere Schule ist § 40 Abs. 2a und 3a des Schulorganisationsgesetzes anzuwenden, wobei für die allenfalls abzulegende Aufnahmsprüfung § 29 Abs. 5, 5a und 6 gilt.
-
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40067435","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
 
@@ -662,7 +655,7 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (2) Der Übertritt von einer mittleren berufsbildenden Schule in eine höhere berufsbildende Schule vergleichbarer Schulart (Fachrichtung) kann auch nach Abschluß des 1. Semesters der 1. Stufe der berufsbildenden mittleren Schule erfolgen, wenn die Schulnachricht in den allgemeinbildenden Pflichtgegenständen (ausgenommen Bewegung und Sport) und in den fachtheoretischen Pflichtgegenständen keine schlechtere Beurteilung als „Befriedigend“ enthält und die Pflichtgegenstände hinsichtlich des Umfanges annähernd dem Umfang der in der höheren Lehranstalt vorgesehenen Pflichtgegenstände entsprechen. Sofern Pflichtgegenstände des I. Jahrganges der höheren berufsbildenden Schule in der 1. Klasse der berufsbildenden mittleren Schule nicht geführt werden, sind einschlägige Freigegenstände, die der Schüler besucht hat, Pflichtgegenständen gleichgestellt.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40170518","since":"2015-09-01","amended_by":"BGBl. I Nr. 67/2015"} -->
+<!-- {"label":"§ 31a","id":"NOR40216850","since":"2020-09-01","amended_by":"BGBl. I Nr. 86/2019"} -->
 
 **Differenzierung an der Neuen Mittelschule**
 § 31a. (1) In der 7. und 8. Schulstufe der Neuen Mittelschule hat der den betreffenden differenzierten Pflichtgegenstand unterrichtende Lehrer in Hinblick auf die Anforderungen des Lehrplans jeden Schüler bei grundsätzlicher Orientierung am Bildungsziel der Vertiefung nach Maßgabe seiner individuellen Lern- und Leistungsfähigkeit zu fördern.
@@ -677,25 +670,26 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (3) Der Schulleiter hat die durchgeführten Maßnahmen am Ende des Unterrichtsjahres dem zuständigen Beamten des Qualitätsmanagements (gemäß § 18 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr. 240/1962) zu melden.
 
 ## § 31b
-<!-- {"label":"§ 31b","id":"NOR40067437","since":"2005-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 31b","id":"NOR40212095","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
-**Einstufung in die Leistungsgruppen**
-§ 31b. (1) Sofern der Unterricht in Pflichtgegenständen in Leistungsgruppen zu erfolgen hat, ist der Schüler nach einem Beobachtungszeitraum in eine der Leistungsgruppen einzustufen. Dies gilt nicht für Schüler der Hauptschule, die die Aufnahmsvoraussetzungen gemäß § 40 Abs. 1 erster Satz des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, erfüllen oder die Aufnahmsprüfung erfolgreich abgelegt haben; diese Schüler haben mit Beginn des Schuljahres die höchste Leistungsgruppe zu besuchen. Der Beobachtungszeitraum dient der Feststellung der individuellen Leistungs- und Lernfähigkeit des Schülers im Hinblick auf die Anforderungen der einzelnen Leistungsgruppen auf der Grundlage der Feststellung der Mitarbeit des Schülers im Unterricht, im Falle des Besuches eines vergleichbaren Unterrichtgegenstandes in einer unmittelbar vorhergehenden Schulstufe auch unter Berücksichtigung der Beurteilung in diesem Unterrichtsgegenstand, sowie allenfalls unter Verwendung von mündlichen und schriftlichen Leistungsfeststellungen.
-(1a) An Berufsschulen entfällt der Beobachtungszeitraum für die Leistungsgruppen im betriebswirtschaftlichen und fachtheoretischen Unterricht. Schüler, die den entsprechenden Fachbereich in einer anderen berufsbildenden Schule oder in der Polytechnischen Schule erfolgreich abgeschlossen haben, sind in die höhere Leistungsgruppe einzustufen, in welcher der Unterricht auf dem bisher erlernten Lehrstoff aufzubauen hat.
-(2) Der zuständige Bundesminister hat durch Verordnung unter Bedachtnahme auf die Bildungs- und Lehraufgaben der leistungsdifferenzierten Pflichtgegenstände den Beobachtungszeitraum festzusetzen, der ab Beginn des Unterrichtsjahres mindestens zwei Wochen an lehrgangs- und saisonmäßigen Berufsschulen mindestens eine Woche zu umfassen und spätestens mit dem Ende des ersten Semesters, an lehrgangs- und saisonmäßigen Berufsschulen spätestens vier Wochen vor Ende des Unterrichtsjahres zu enden hat. Sofern der zuständige Bundesminister das Ende des Beobachtungszeitraumes vor dem Ende des ersten Semesters festlegt, kann er in der Verordnung die Schulleiter ermächtigen, in begründeten Fällen (wie bei einer besonderen Lernsituation, besonderen Klassenzusammensetzungen, regionalen Erfordernissen) den Einstufungstermin zu einem späteren Zeitpunkt, spätestens jedoch mit Ende des ersten Semesters, festzusetzen. An der Polytechnischen Schule kann der Beobachtungszeitraum entfallen, wenn die Einstufung in Leistungsgruppen ausschließlich auf Grund der Leistungen im vorangegangenen Schuljahr erfolgt.
-(3) Die Einstufung hat eine Konferenz der Lehrer vorzunehmen, die in den Leistungsgruppen des betreffenden Pflichtgegenstandes unterrichten werden. Der Lehrer, der den Schüler während des Beobachtungszeitraumes unterrichtet hat, hat einen begründeten Antrag zu stellen. Maßstab für die Einstufung sind die in der jeweiligen Leistungsgruppe auf Grund des Lehrplans an den Schüler hinsichtlich seiner Leistungs- und Lernfähigkeit gestellten Anforderungen; der Schüler ist in jene Leistungsgruppe einzustufen, die ihm demnach am ehesten entspricht. Sofern nur ein Lehrer in den Leistungsgruppen des betreffenden Pflichtgegenstandes unterrichten wird, hat dieser die Einstufung vorzunehmen.
-(4) Die Einstufung in die Leistungsgruppe ist dem Schüler innerhalb von drei Tagen, an ganzjährigen Berufsschulen innerhalb von acht Tagen schriftlich bekanntzugeben. Der Schüler ist berechtigt, sich beim Schulleiter für die Ablegung der Aufnahmsprüfung in eine höhere Leistungsgruppe innerhalb von fünf Tagen, an ganzjährigen Berufsschulen innerhalb von acht Tagen, anzumelden. Diese Aufnahmsprüfung ist vor einer Prüfungskommission abzulegen, der als Prüfer ein vom Schulleiter zu bestimmender, den Pflichtgegenstand unterrichtender Lehrer und als Beisitzer der Lehrer, der den Schüler im Beobachtungszeitraum unterrichtet hat, angehören. Die Beurteilung ist von beiden Lehrern gemeinsam vorzunehmen; kommt ein Einvernehmen nicht zustande, so hat der Schulleiter zu entscheiden. Bis zum Vorliegen des Prüfungsergebnisses hat der Schüler jene Leistungsgruppe zu besuchen, die er mit der Ablegung der Aufnahmsprüfung anstrebt. Die erfolgreiche Ablegung der Aufnahmsprüfung ersetzt die Einstufung in die angestrebte Leistungsgruppe; besteht der Schüler die Aufnahmsprüfung nicht, hat er die Leistungsgruppe zu besuchen, in die er ursprünglich eingestuft wurde (Abs. 3).
+**Zuordnung zu Leistungsniveaus in Pflichtgegenständen mit Leistungsdifferenzierung**
+§ 31b. (1) In leistungsdifferenzierten Pflichtgegenständen ist nach einem Beobachtungszeitraum für die Schülerin oder den Schüler festzulegen, nach welchem Leistungsniveau sie bzw. er zu unterrichten ist. Der Beobachtungszeitraum umfasst höchstens zwei Wochen und wird von der Schulleiterin oder dem Schulleiter unter Beachtung pädagogischer Aspekte für die einzelnen Klassen und Pflichtgegenstände festgelegt. Der Beobachtungszeitraum dient der Feststellung der individuellen Leistungs- und Lernfähigkeit der Schülerin oder des Schülers im Hinblick auf die Anforderungen der einzelnen Leistungsniveaus auf der Grundlage der Feststellung der Mitarbeit im Unterricht sowie allenfalls unter Verwendung von mündlichen und schriftlichen Leistungsfeststellungen. Schülerinnen und Schüler an Berufsschulen, die den entsprechenden Fachbereich in einer anderen berufsbildenden Schule oder in der Polytechnischen Schule erfolgreich abgeschlossen haben, sind dem höheren Leistungsniveau zuzuordnen, in welchem der Unterricht auf dem bisher erlernten Lehrstoff aufzubauen hat.
+(2) Die Zuordnung zu den Leistungsniveaus hat eine Konferenz der Lehrerinnen und Lehrer vorzunehmen, die den betreffenden Pflichtgegenstand unterrichten werden. Sofern nur eine Lehrerin oder ein Lehrer den betreffenden Pflichtgegenstand unterrichten wird, hat diese bzw. dieser die Zuordnung vorzunehmen. Die Zuordnung zu einem Leistungsniveau ist der Schülerin oder dem Schüler innerhalb von drei Tagen, an ganzjährigen Berufsschulen innerhalb von acht Tagen schriftlich bekanntzugeben.
+(3) Ab Bekanntgabe der Zuordnung ist die Schülerin oder der Schüler berechtigt, sich bei der Schulleiterin oder beim Schulleiter innerhalb von fünf Tagen, an ganzjährigen Berufsschulen innerhalb von acht Tagen, für die Ablegung der Aufnahmsprüfung in das höhere Leistungsniveau anzumelden. Diese Aufnahmsprüfung ist vor einer Prüfungskommission abzulegen, der
+- 1. als Prüferin oder Prüfer eine von der Schulleiterin oder vom Schulleiter zu bestimmende den Pflichtgegenstand unterrichtende Lehrerin oder ein von der Schulleiterin oder vom Schulleiter zu bestimmender den Pflichtgegenstand unterrichtender Lehrer und
+- 2. als Beisitzerin oder Beisitzer die Lehrerin oder der Lehrer, die bzw. der die Schülerin oder den Schüler im Beobachtungszeitraum unterrichtet hat, angehören.
+Wird der betreffende Unterrichtsgegenstand nur von einer Lehrerin oder einem Lehrer unterrichtet, ist von der Schulleiterin oder vom Schulleiter eine andere geeignete Lehrerin oder ein anderer geeigneter Lehrer als Prüferin oder als Prüfer zu bestellen. Die Beurteilung ist von beiden Lehrerinnen oder Lehrern gemeinsam vorzunehmen; kommt ein Einvernehmen nicht zustande, so hat die Schulleiterin oder der Schulleiter zu entscheiden. Bis zum Vorliegen des Prüfungsergebnisses ist die Schülerin oder der Schüler gemäß dem höheren Leistungsniveau zu unterrichten. Besteht die Schülerin oder der Schüler die Aufnahmsprüfung, ist sie oder er nach dem höheren Leistungsniveau zu unterrichten, ansonsten nach dem Leistungsniveau, zu dem sie oder er ursprünglich zugeordnet wurde.
+(4) Eine Schülerin oder ein Schüler ist unverzüglich gemäß dem höheren Leistungsniveau zu unterrichten, wenn auf Grund der bisherigen Leistungen zu erwarten ist, dass sie oder er den erhöhten Anforderungen gemäß dem höheren Leistungsniveau voraussichtlich entsprechen wird.
+(5) Wäre eine Schülerin oder ein Schüler während des Unterrichtsjahres nach Ausschöpfung aller möglichen Fördermaßnahmen mit „Nicht genügend“ zu beurteilen, ist sie oder er unverzüglich gemäß dem niedrigeren Leistungsniveau des betreffenden Pflichtgegenstandes zu unterrichten. Ferner ist die Schülerin oder der Schüler gemäß dem niedrigeren Leistungsniveau zu unterrichten, wenn die Leistungsbeurteilung für die Schulstufe in dem leistungsdifferenzierten Pflichtgegenstand mit „Nicht genügend“ erfolgt. An Berufsschulen kann eine Zuordnung zum niedrigeren Leistungsniveau auch bei einer Leistungsbeurteilung mit „Genügend“ erfolgen, wenn die Schülerin oder der Schüler zustimmt.
+(6) Über die Änderung der Zuordnung während des Unterrichtsjahres gemäß den Abs. 4 und 5 entscheidet die unterrichtende Lehrerin oder der unterrichtende Lehrer; sofern mit der Zuordnung ein Wechsel zu einer anderen Schülergruppe verbunden ist, entscheidet die Schulleiterin oder der Schulleiter auf Antrag der unterrichtenden Lehrerin oder des unterrichtenden Lehrers.
+(7) Über die Änderung der Zuordnung für die nächste Schulstufe gemäß den Abs. 4 und 5 entscheidet die Klassenkonferenz gemäß § 20 Abs. 6 und zwar auf Antrag der unterrichtenden Lehrerin oder des unterrichtenden Lehrers oder im Falle des Abs. 4 auch auf einen spätestens vier Wochen vor Ende des Unterrichtsjahres gestellten Antrag der Schülerin oder des Schülers. Die Entscheidungen der Klassenkonferenz sind spätestens am folgenden Schultag unter Angabe der Gründe und Beifügung einer Belehrung über die Widerspruchsmöglichkeit der Schülerin oder dem Schüler bekanntzugeben.
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40150909","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 31c","id":"NOR40212099","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
-**Umstufung in höhere und niedrigere Leistungsgruppen**
-§ 31c. (1) Ein Schüler ist in die nächsthöhere Leistungsgruppe eines leistungsdifferenzierten Pflichtgegenstandes umzustufen, wenn auf Grund der bisherigen Leistungen zu erwarten ist, daß er den erhöhten Anforderungen in der nächsthöheren Leistungsgruppe voraussichtlich entsprechen wird.
-(2) Wäre ein Schüler während des Unterrichtsjahres mit „Nicht genügend“ zu beurteilen, ist er in die nächstniedrigere Leistungsgruppe des betreffenden Pflichtgegenstandes umzustufen. Ferner ist der Schüler in die nächstniedrigere Leistungsgruppe umzustufen, wenn die Leistungsbeurteilung für die Schulstufe in dem leistungsdifferenzierten Pflichtgegenstand mit „Nicht genügend“ erfolgt. An Berufsschulen kann eine Umstufung in die niedrigere Leistungsgruppe auch bei einer Leistungsbeurteilung mit „Genügend“ erfolgen, wenn der Schüler zustimmt.
-(3) Eine Konferenz der Lehrer, die an der betreffenden Schule den leistungsdifferenzierten Pflichtgegenstand unterrichten, kann Umstufungstermine festsetzen, sofern dies am betreffenden Standort vom pädagogischen Standpunkt aus zweckmäßig erscheint.
-(4) Der Schüler ist spätestens sechs Wochen vor Ende des Unterrichtsjahres über die Zuordnung zur Leistungsgruppe schriftlich zu informieren, sofern eine Änderung seit der letzten schriftlichen Information eingetreten ist. Er kann spätestens vier Wochen vor Ende des Unterrichtsjahres eine Umstufung in die nächsthöhere Leistungsgruppe für die nächste Schulstufe beantragen.
-(5) Über die Umstufung während des Unterrichtsjahres gemäß den Abs. 1 und 2 entscheidet der unterrichtende Lehrer, sofern mit der Umstufung jedoch die Zuordnung zu einer anderen Schülergruppe verbunden ist, der Schulleiter auf Antrag des unterrichtenden Lehrers.
-(6) Über die Umstufung für die nächste Schulstufe gemäß den Abs. 1, 2 und 4 entscheidet die Klassenkonferenz gemäß § 20 Abs. 6, und zwar in den Fällen der Abs. 1 und 2 auf Antrag des unterrichtenden Lehrers oder im Falle des Abs. 1 auch auf Antrag des Schülers (Abs. 4). Die Entscheidung der Klassenkonferenz über die Umstufung in eine niedrigere Leistungsgruppe und die Ablehnung eines Antrages gemäß Abs. 4 sind spätestens am folgenden Schultag unter Angabe der Gründe und Beifügung einer Belehrung über die Widerspruchsmöglichkeit dem Schüler bekanntzugeben.
+**Teilnahme am Unterricht in einer anderen Schulstufe an Sonderschulen**
+§ 31c. Sofern ein Schüler einer Allgemeinen Sonderschule auf der betreffenden Schulstufe in den Unterrichtsgegenständen Deutsch und (oder) Mathematik nicht entsprechend gefördert werden kann, ist ihm die Teilnahme am Unterricht der nächstniedrigeren oder nächsthöheren Schulstufe zu ermöglichen. Die Erziehungsberechtigten können den Schüler zur Teilnahme am Unterricht in Deutsch und (oder) Mathematik der nächstniedrigeren oder nächsthöheren Schulstufe anmelden, wenn die Schulkonferenz auf Antrag der Erziehungsberechtigten oder von Amts wegen feststellt, daß hiedurch eine bessere Förderungsmöglichkeit gegeben ist. Die Teilnahme am Unterricht in der nächstniedrigeren Schulstufe ist nur zu ermöglichen, wenn im betreffenden Unterrichtsgegenstand eine Beurteilung für die Schulstufe mit „Nicht genügend“ zu erwarten ist.
+(BGBl. Nr. 367/1982, Art. I Z 31)
 
 ## § 31d
 <!-- {"label":"§ 31d","id":"NOR12121775","since":"1986-09-06"} -->
@@ -1053,15 +1047,15 @@ Die Bestimmungen des § 36 Abs. 2 Z 1 und 1a sowie Abs. 3 bleiben unberührt.
 (4) An den berufsbildenden höheren Schulen tritt an die Stelle der Bezeichnung Klassenvorstand die Bezeichnung Jahrgangsvorstand.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR40019422","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 54a","id":"NOR40212105","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Fachkoordinator**
 § 54a. (1) Der Schulleiter hat Fachkoordinatoren zu bestellen:
-- a) an Schulen mit Leistungsgruppen für die einzelnen leistungsdifferenzierten Pflichtgegenstände je einen den betreffenden Pflichtgegenstand unterrichtenden Lehrer;
+- a) an Polytechnischen Schulen und Berufsschulen für die einzelnen leistungsdifferenzierten Pflichtgegenstände je einen den betreffenden Pflichtgegenstand unterrichtenden Lehrer;
 - b) an Schulen unter besonderer Berücksichtigung der musischen oder sportlichen Ausbildung je einen Lehrer.
 Vor der Bestellung der Fachkoordinatoren ist die Schulkonferenz anzuhören.
 (2) Den Fachkoordinatoren obliegen:
-- a) an Schulen mit Leistungsgruppen die Koordination der Unterrichtstätigkeit der den betreffenden Pflichtgegenstand unterrichtenden Lehrer im Hinblick auf die Erleichterung der Umstufung in andere Leistungsgruppen und die Durchführung des Förderunterrichtes in Unterordnung unter den Schulleiter;
+- a) Polytechnischen Schulen und Berufsschulen die Koordination der Unterrichtstätigkeit der den betreffenden Pflichtgegenstand unterrichtenden Lehrer im Hinblick auf die Erleichterung der Zuordnung zu einem anderen Leistungsniveau und die Durchführung des Förderunterrichtes in Unterordnung unter den Schulleiter;
 - b) an Schulen unter besonderer Berücksichtigung der musischen oder sportlichen Ausbildung die Koordinierung der Unterrichtstätigkeit jener Lehrer, die im musischen bzw. sportlichen Bereich unterrichten.
 Die den Fachkoordinatoren im einzelnen obliegenden Pflichten sind durch Dienstanweisung des zuständigen Bundesministers festzulegen.
 (3) Der zuständige Bundesminister hat durch Verordnung festzulegen, ab welcher Zahl von Klassen bzw. Schülergruppen die Bestellung eines Fachkoordinators im Hinblick auf den Lernstoff des betreffenden Pflichtgegenstandes erforderlich ist.
@@ -1154,7 +1148,7 @@ Die den Fachkoordinatoren im einzelnen obliegenden Pflichten sind durch Dienstan
 (Anm.: Abs. 3 aufgehoben durch Art. 51 Z 3, BGBl. I Nr. 32/2018)
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40019426","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 58","id":"NOR40212107","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Schülermitverwaltung**
 § 58. (1) Die Schüler einer Schule haben das Recht der Schülermitverwaltung in Form der Vertretung ihrer Interessen und der Mitgestaltung des Schullebens. Die Schüler haben sich bei dieser Tätigkeit von der Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) leiten zu lassen.
@@ -1163,7 +1157,7 @@ Die den Fachkoordinatoren im einzelnen obliegenden Pflichten sind durch Dienstan
   - a) das Recht auf Anhörung,
   - b) das Recht auf Information über alle Angelegenheiten, die die Schüler allgemein betreffen,
   - c) das Recht auf Abgabe von Vorschlägen und Stellungnahmen,
-  - d) das Recht auf Teilnahme an Lehrerkonferenzen, ausgenommen Beratungen und Beschlußfassungen über Angelegenheiten der Leistungsbeurteilung einzelner Schüler und des § 20 Abs. 6, § 25, § 31b und des § 31c sowie über dienstrechtliche Angelegenheiten der Lehrer und ausgenommen die Teilnahme an Lehrerkonferenzen zur Wahl von Lehrervertretern,
+  - d) das Recht auf Teilnahme an Lehrerkonferenzen, ausgenommen Beratungen und Beschlußfassungen über Angelegenheiten der Leistungsbeurteilung einzelner Schüler und des § 20 Abs. 6, § 25 und § 31b sowie über dienstrechtliche Angelegenheiten der Lehrer und ausgenommen die Teilnahme an Lehrerkonferenzen zur Wahl von Lehrervertretern,
   - e) das Recht auf Mitsprache bei der Gestaltung des Unterrichtes im Rahmen des Lehrplanes,
   - f) das Recht auf Beteiligung an der Wahl der Unterrichtsmittel;
 - 2. Mitbestimmungsrechte:
@@ -1239,7 +1233,7 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 (2) Steht das Erziehungsrecht hinsichtlich eines Schülers mehr als einer Person zu, so ist jeder von ihnen mit Wirkung auch für den anderen handlungsbefugt.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40136240","since":"2017-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 61","id":"NOR40212109","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Rechte und Pflichten der Erziehungsberechtigten**
 § 61. (1) Die Erziehungsberechtigten haben das Recht und die Pflicht, die Unterrichts- und Erziehungsarbeit der Schule zu unterstützen. Sie haben das Recht auf Anhörung sowie auf Abgabe von Vorschlägen und Stellungnahmen. Sie sind verpflichtet, die Schüler mit den erforderlichen Unterrichtsmitteln auszustatten und auf die gewissenhafte Erfüllung der sich aus dem Schulbesuch ergebenden Pflichten des Schülers hinzuwirken sowie zur Förderung der Schulgemeinschaft (§ 2) beizutragen. Weiters haben sie die Schüler bei der Befolgung von Anordnungen und Aufträgen im Rahmen der individuellen Lernbegleitung bestmöglich zu unterstützen und sie selbst betreffende Vereinbarungen, die gemäß § 19 Abs. 3a im Rahmen des Frühwarnsystems mit ihnen getroffen wurden, zu erfüllen.
@@ -1248,7 +1242,7 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
   - a) das Recht auf Anhörung,
   - b) das Recht auf Information über alle Angelegenheiten, die die Eltern und Schüler allgemein betreffen,
   - c) das Recht auf Abgabe von Vorschlägen und Stellungnahmen,
-  - d) das Recht auf Teilnahme an Lehrerkonferenzen, ausgenommen Beratungen und Beschlußfassungen über Angelegenheiten der Leistungsbeurteilung einzelner Schüler und des § 20 Abs. 6, § 25, § 31b und des § 31c sowie über dienstrechtliche Angelegenheiten der Lehrer und ausgenommen die Teilnahme an Lehrerkonferenzen zur Wahl von Lehrervertretern; dieses Recht besteht nicht an Schulen, an denen Klassenforen einzurichten sind (§ 63a Abs. 1),
+  - d) das Recht auf Teilnahme an Lehrerkonferenzen, ausgenommen Beratungen und Beschlußfassungen über Angelegenheiten der Leistungsbeurteilung einzelner Schüler und des § 20 Abs. 6, § 25 und § 31b sowie über dienstrechtliche Angelegenheiten der Lehrer und ausgenommen die Teilnahme an Lehrerkonferenzen zur Wahl von Lehrervertretern; dieses Recht besteht nicht an Schulen, an denen Klassenforen einzurichten sind (§ 63a Abs. 1),
   - e) das Recht auf Stellungnahme bei der Wahl von Unterrichtsmitteln;
 - 2. Mitbestimmungsrechte:
   - a) das Recht auf Mitentscheidung bei der Androhung des Antrages auf Ausschluß,
@@ -1274,7 +1268,7 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 (4) Die Rechte gemäß den Abs. 1 und 2 stehen nur zu, wenn an einer Schule nur ein Elternverein errichtet werden soll oder besteht und sich dessen Wirkungsbereich nur auf diese Schule bezieht; sie stehen ferner zu, wenn sich der Wirkungsbereich des Elternvereines auf mehrere in einem engen örtlichen Zusammenhang stehende Schulen oder der Wirkungsbereich des Elternvereines einer Volksschule, Mittelschule oder Sonderschule auch auf eine Polytechnische Schule bezieht.
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"NOR40212111","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 63a","id":"NOR40212112","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **13. ABSCHNITT**
 **LEHRER, SCHÜLER UND ERZIEHUNGSBERECHTIGTE**
@@ -1449,7 +1443,7 @@ Maßnahmen gemäß Z 1 und 3 bedürfen der Zustimmung der einsichts- und urteils
 § 67. In den Angelegenheiten dieses Bundesgesetzes werden Schüler (Prüfungskandidaten), die nicht volljährig sind, soweit im folgenden nicht anderes bestimmt ist, von den Erziehungsberechtigten vertreten.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40212123","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 68","id":"NOR40212124","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Handlungsfähigkeit des minderjährigen Schülers**
 § 68. Ab der 9. Schulstufe ist der minderjährige Schüler (Prüfungskandidat) zum selbständigen Handeln in nachstehenden Angelegenheiten befugt, sofern er entscheidungsfähig ist und die Kenntnisnahme durch die Erziehungsberechtigten nachgewiesen wird. Die Kenntnisnahme hat an lehrgangsmäßigen Berufsschulen zu entfallen. Die Erziehungsberechtigten können durch Erklärung dem Klassenvorstand gegenüber auf die Kenntnisnahme in allen oder einzelnen in lit. a bis w genannten Angelegenheiten schriftlich verzichten, diesen Verzicht jedoch jederzeit schriftlich widerrufen.
@@ -1512,16 +1506,16 @@ Maßnahmen gemäß Z 1 und 3 bedürfen der Zustimmung der einsichts- und urteils
 - f) die Belehrung über die Widerspruchsmöglichkeit, wenn dem Ansuchen nicht vollinhaltlich stattgegeben wird.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40196966","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 71","id":"NOR40212117","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Provisorialverfahren (Widerspruch)**
 § 71. (1) Gegen Entscheidungen in den Angelegenheiten des § 70 Abs. 1 ist Widerspruch an die zuständige Schulbehörde zulässig. Der Widerspruch ist schriftlich (in jeder technisch möglichen Form, nicht jedoch mit E-Mail) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen.
 (2) Gegen die Entscheidung,
 - a) daß die Einstufungs-, Aufnahms- oder Eignungsprüfung nicht bestanden worden ist (§§ 3, 8, 28 bis 31),
 - b) betreffend den Wechsel von Schulstufen (§ 17 Abs. 5),
-- c) dass der Schüler zum Aufsteigen nicht berechtigt ist oder die letzte Stufe der besuchten Schulart nicht erfolgreich abgeschlossen hat (Entscheidung gemäß § 20 Abs. 6, 8 und 10, Entscheidung nach Ablegung von einer oder zwei Wiederholungsprüfungen, jeweils in Verbindung mit § 25) oder zum Übertritt in eine mindestens dreijährige mittlere oder in eine höhere Schule nicht berechtigt ist (Entscheidung gemäß § 20 Abs. 6a),
-- d) daß die Aufnahmsprüfung gemäß § 31b Abs. 4 nicht bestanden worden ist,
-- e) daß der Schüler auf der nächsten Schulstufe eine niedrigere Leistungsgruppe zu besuchen hat oder daß sein Antrag auf Umstufung in die höhere Leistungsgruppe für die nächste Schulstufe abgelehnt wird (§ 31c Abs. 6),
+- c) dass der Schüler zum Aufsteigen nicht berechtigt ist oder die letzte Stufe der besuchten Schulart nicht erfolgreich abgeschlossen hat (Entscheidung gemäß § 20 Abs. 6, 8 und 10, Entscheidung nach Ablegung von einer oder zwei Wiederholungsprüfungen, jeweils in Verbindung mit § 25),
+- d) daß die Aufnahmsprüfung gemäß § 31b Abs. 3 nicht bestanden worden ist,
+- e) dass der Schüler auf der nächsten Schulstufe gemäß einem anderen Leistungsniveau unterrichtet wird (§ 31b Abs. 7),
 - f) daß eine Reifeprüfung, eine Reife- und Diplomprüfung, eine Diplomprüfung, eine Abschlußprüfung, eine Zusatzprüfung oder eine Externistenprüfung nicht bestanden worden ist (§§ 38, 41, 42),
 - g) dass dem Ansuchen gemäß § 26a nicht vollinhaltlich stattgegeben wurde,
 - h) dass die letztmögliche Wiederholung einer Semesterprüfung (§ 23a) nicht bestanden worden ist,
@@ -1620,7 +1614,7 @@ Besondere Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 der Vero
 (6) Nach Ablauf der Aufbewahrungsfrist gemäß Abs. 4 sind physische Aufzeichnungen zu vernichten und elektronisch gespeicherte Aufzeichnungen zu löschen.
 
 ## § 77a
-<!-- {"label":"§ 77a","id":"NOR40185169","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 77a","id":"NOR40212119","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Formblätter und Datenmuster; Aufbewahrung von Protokollen und Aufzeichnungen**
 § 77a. (1) Die Landesschulräte und, soweit Bedarf nach einer einheitlichen Regelung besteht, das zuständige Regierungsmitglied haben durch Verordnung nach den Erfordernissen der einzelnen Schularten Bestimmungen über Form, Inhalt, Führung und Aufbewahrung der in den Schulen zu führenden Aufzeichnungen und über die sonstigen bei der Vollziehung dieses Bundesgesetzes zu verwendenden Formblätter oder Datenmuster zu erlassen. Das gilt insbesondere für Klassenbücher, Gesundheitsblätter und Prüfungsprotokolle.
@@ -1635,7 +1629,7 @@ Besondere Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 der Vero
 - 8. Semesterprüfungen über noch nicht besuchte Unterrichtsgegenstände (§ 23b),
 - 9. Einstufungsprüfungen (§ 26 Abs. 1 und 3),
 - 10. Einstufungsprüfungen (§ 26a Abs. 1 und 2),
-- 11. Aufnahmsprüfungen (§ 29 Abs. 5 und 5a, § 31b Abs. 4 sowie weiters: § 40 Abs. 1, 2, 2a, 3, 3a und 4, § 55, § 68, § 97 und § 105 des Schulorganisationsgesetzes, § 12 des Land- und forstwirtschaftlichen Bundesschulgesetzes),
+- 11. Aufnahmsprüfungen (§ 29 Abs. 5 und 5a, § 31b Abs. 3 sowie weiters: § 40 Abs. 1, 2, 2a, 3, 3a und 4, § 55, § 68, § 97 und § 105 des Schulorganisationsgesetzes, § 12 des Land- und forstwirtschaftlichen Bundesschulgesetzes),
 - 12. Reifeprüfungen (einschließlich Zusatzprüfungen zur Reifeprüfung), Reife- und Diplomprüfungen, Diplomprüfungen und Abschlussprüfungen (§§ 34 bis 41),
 - 13. Externistenprüfungen (§ 42) und
 - 14. Prüfungen im Widerspruchs- und Beschwerdeverfahren (§ 71 Abs. 4 und 5).
