@@ -22,7 +22,7 @@ language_status: "official"
 (2) Durch die Verordnung werden auf Grund besonderer Vorschriften in das Zeugnis aufzunehmende Vermerke (zB Überbeglaubigungen) nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40223866","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40223869","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 § 2. (1) Die Formulare für Jahreszeugnisse, Lehrgangszeugnisse, Abschlusszeugnisse, Semesterzeugnisse, Beiblätter zum Semesterzeugnis, Zeugnisse über Semesterprüfungen sowie über den Besuch von Unterrichtsgegenständen, Reifeprüfungszeugnisse, Reife- und Diplomprüfungszeugnisse, Diplomprüfungszeugnisse, Zeugnisse über Vorprüfungen, Zeugnisse über Zusatzprüfungen zur Reifeprüfung und Abschlussprüfungszeugnisse sowie für Schulbesuchsbestätigungen und Semester- und Jahresinformationen sind entsprechend den folgenden Bestimmungen und den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 17 zu gestalten.
 (2) Insoweit Zeugnisse für bestimmte Schularten, Schulformen oder Fachrichtungen hergestellt werden, können jene Textstellen der Anlagen 2 bis 14 entfallen, die für die betreffende Schulart, Schulform bzw. Fachrichtung nicht in Betracht kommen.
@@ -39,7 +39,7 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40223867","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40223870","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **2. Abschnitt**
 **Zeugnisse, Schulbesuchsbestätigungen**
@@ -163,11 +163,11 @@ language_status: "official"
 § 4. Für die Lehrgangszeugnisse sind die Bestimmungen über die Jahres- und Semesterzeugnisse sinngemäß anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40217226","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40223871","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Abschlußzeugnis**
 § 5. (1) Das Abschlußzeugnis ist jeweils mit dem Jahreszeugnis über die letzte Schulstufe zu verbinden.
-(2) In das Abschlusszeugnis an Neuen Mittelschulen ist zutreffendenfalls der Vermerk über die Berechtigung zum Übertritt in eine mittlere und/oder höhere Schule nach der 8. Schulstufe aufzunehmen.
+(2) In das Abschlusszeugnis an Mittelschulen ist zutreffendenfalls der Vermerk über die Berechtigung zum Übertritt in eine mittlere und/oder höhere Schule nach der 8. Schulstufe aufzunehmen.
 (2a) In das Abschlusszeugnis der Forstfachschule ist zutreffendenfalls ein Vermerk über die durch den Schulbesuch erworbenen Berechtigungen auf Grund des § 105 des Forstgesetzes 1975, BGBl. Nr. 440/1975, aufzunehmen.
 (3) In das Abschlußzeugnis an Berufsschulen sind mit der erforderlichen Ergänzung folgende Vermerke aufzunehmen:
 - 1. wenn ein Lehrling die letzte Schulstufe der Berufsschule vor Beendigung des Lehrverhältnisses erfolgreich abgeschlossen hat:
@@ -337,12 +337,10 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 (Anm.: Anlage 1 ist als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40217229","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
+<!-- {"label":"Anl. 2","id":"NOR40223873","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Anlage 2**
-(Anm.: Jahreszeugnis als PDF dokumentiert
-Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.
-Z 6 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7 und 17 wird die das Unterschriftsfeld betreffende Wendung „Schulleiter/Schulleiterin“ jeweils durch die Wendung „Schul(cluster)leiter/Schul(cluster)leiterin“ ersetzt.“.)
+(Anm.: Jahreszeugnis als PDF dokumentiert)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40217230","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
@@ -441,7 +439,7 @@ Z 9 und Z 11 der Novelle BGBl. II Nr. 78/2018 konnten nicht eingearbeitet werden
 Z 8 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 9, 10, 11, 12, 13 und 14 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ und das das Unterschriftsfeld betreffende Wort „Schulleiterin“ jeweils durch das Wort „Schul(cluster)leiterin“ ersetzt.“.)
 
 ## Anl. 15
-<!-- {"label":"Anl. 15","id":"NOR40217240","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
+<!-- {"label":"Anl. 15","id":"NOR40223874","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Anlage 15**
 (Anm.: Schulbesuchsbestätigung als PDF dokumentiert)
