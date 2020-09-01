@@ -692,13 +692,6 @@ Wird der betreffende Unterrichtsgegenstand nur von einer Lehrerin oder einem Leh
 § 31c. Sofern ein Schüler einer Allgemeinen Sonderschule auf der betreffenden Schulstufe in den Unterrichtsgegenständen Deutsch und (oder) Mathematik nicht entsprechend gefördert werden kann, ist ihm die Teilnahme am Unterricht der nächstniedrigeren oder nächsthöheren Schulstufe zu ermöglichen. Die Erziehungsberechtigten können den Schüler zur Teilnahme am Unterricht in Deutsch und (oder) Mathematik der nächstniedrigeren oder nächsthöheren Schulstufe anmelden, wenn die Schulkonferenz auf Antrag der Erziehungsberechtigten oder von Amts wegen feststellt, daß hiedurch eine bessere Förderungsmöglichkeit gegeben ist. Die Teilnahme am Unterricht in der nächstniedrigeren Schulstufe ist nur zu ermöglichen, wenn im betreffenden Unterrichtsgegenstand eine Beurteilung für die Schulstufe mit „Nicht genügend“ zu erwarten ist.
 (BGBl. Nr. 367/1982, Art. I Z 31)
 
-## § 31d
-<!-- {"label":"§ 31d","id":"NOR12121775","since":"1986-09-06"} -->
-
-**Teilnahme am Unterricht in einer anderen Schulstufe an Sonderschulen**
-§ 31d. Sofern ein Schüler einer Allgemeinen Sonderschule auf der betreffenden Schulstufe in den Unterrichtsgegenständen Deutsch und (oder) Mathematik nicht entsprechend gefördert werden kann, ist ihm die Teilnahme am Unterricht der nächstniedrigeren oder nächsthöheren Schulstufe zu ermöglichen. Die Erziehungsberechtigten können den Schüler zur Teilnahme am Unterricht in Deutsch und (oder) Mathematik der nächstniedrigeren oder nächsthöheren Schulstufe anmelden, wenn die Schulkonferenz auf Antrag der Erziehungsberechtigten oder von Amts wegen feststellt, daß hiedurch eine bessere Förderungsmöglichkeit gegeben ist. Die Teilnahme am Unterricht in der nächstniedrigeren Schulstufe ist nur zu ermöglichen, wenn im betreffenden Unterrichtsgegenstand eine Beurteilung für die Schulstufe mit „Nicht genügend“ zu erwarten ist.
-(BGBl. Nr. 367/1982, Art. I Z 31)
-
 ## § 31e
 <!-- {"label":"§ 31e","id":"NOR40212101","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
