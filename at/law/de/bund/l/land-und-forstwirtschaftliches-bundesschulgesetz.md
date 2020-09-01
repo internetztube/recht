@@ -113,7 +113,7 @@ Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den
 (6) Den im § 1 genannten öffentlichen Schulen sind bei Bedarf vom gesetzlichen Schulerhalter Schülerheime anzuschließen; diese gelten hinsichtlich der Errichtung und Erhaltung als Bestandteil der Schule. Mit der Aufnahme in die Schule ist in der Regel die internatsmäßige Unterbringung im Schülerheim verbunden.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40225191","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
+<!-- {"label":"§ 8a","id":"NOR40225200","since":"2020-09-01","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes sowie Bildung von Schülergruppen**
 § 8a. (1) Der Schulleiter oder die Schulleiterin hat für die öffentlichen höheren land- und forstwirtschaftlichen Lehranstalten unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten, auf die mögliche Belastung der Lehrpersonen sowie auf die gemäß Abs. 3 der Schule zugeteilten Personalressourcen festzulegen,
@@ -136,7 +136,7 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 (3) Die Festlegungen gemäß Abs. 1 und 2 sind vom Schulleiter oder von der Schulleiterin zu treffen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 8c
-<!-- {"label":"§ 8c","id":"NOR40197248","since":"2018-09-01"} -->
+<!-- {"label":"§ 8c","id":"NOR12118759","since":"1994-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
 
 **Sprachstartgruppen und Sprachförderkurse**
 § 8c. (1) Schülerinnen und Schülern von höheren land- und forstwirtschaftlichen Lehranstalten, die gemäß § 4 Abs. 2 lit. a oder Abs. 5 des Schulunterrichtsgesetzes wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schülerinnen oder Schüler aufgenommen wurden, sind in den Schuljahren 2016/17, 2017/18 und 2018/19 in Sprachstartgruppen und Sprachförderkursen jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen.
@@ -162,7 +162,7 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 (3) Die Bestimmung des Abs. 1 gilt nicht für die Sonderformen (§ 18) der höheren land- und forstwirtschaftlichen Lehranstalten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40182223","since":"2017-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 11","id":"NOR40225192","since":"2020-09-01","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **Organisationsformen**
 § 11. (1) Die höheren land- und forstwirtschaftlichen Lehranstalten sind berufsbildende höhere Lehranstalten. Sie gliedern sich in
@@ -181,16 +181,15 @@ Neben den in Z 1 bis 9 genannten Arten können entsprechend dem Bedarf der Land-
 (2) Höhere land- und forstwirtschaftliche Lehranstalten für mehrere Fachrichtungen sind in Fachabteilungen zu gliedern. Soweit erforderlich, sind für die einzelnen Fachabteilungen Abteilungsvorstände zu bestellen, die der gemeinsamen Schulleitung unterstellt sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40138427","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 12","id":"NOR40212010","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Aufnahmsvoraussetzungen**
 § 12. Voraussetzung für die Aufnahme in eine höhere land- und forstwirtschaftliche Lehranstalt ist soweit für Sonderformen nicht anderes bestimmt ist
-- 1. der erfolgreiche Abschluß der 4. Klasse der Hauptschule, wobei das Jahreszeugnis für diese Klasse in den leistungsdifferenzierten Pflichtgegenständen in der höchsten Leistungsgruppe eine positive Beurteilung oder in der mittleren Leistungsgruppe keine schlechtere Beurteilung als „Gut“ enthält; die Beurteilung eines leistungsdifferenzierten Pflichtgegenstandes in der mittleren Leistungsgruppe mit „Befriedigend“ steht der Aufnahme nicht entgegen, sofern die Klassenkonferenz feststellt, daß der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der höheren land- und forstwirtschaftlichen Lehranstalt genügen wird, oder
-- 1a. der erfolgreiche Abschluss der 4. Klasse der Neuen Mittelschule und die Berechtigung zum Übertritt in eine höhere Schule; diese liegt vor, wenn das Jahreszeugnis ausweist, dass der Schüler in allen differenzierten Pflichtgegenständen das Bildungsziel der Vertiefung erreicht hat, oder – sofern dies auf (nur) einen differenzierten Pflichtgegenstand nicht zutrifft – die Klassenkonferenz der Neuen Mittelschule feststellt, dass der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen einer höheren Schule genügen wird; dabei hat die Klassenkonferenz die Beurteilungen in den übrigen Unterrichtsgegenständen sowie die ergänzende differenzierende Leistungsbeschreibung (gem. § 22 Abs. 1a des Schulunterrichtsgesetzes) zu berücksichtigen, oder
-- 2. der erfolgreiche Abschluß der Polytechnischen Schule auf der 9. Schulstufe oder
-- 3. der erfolgreiche Abschluß der 1. Klasse einer mittleren Schule oder
-- 4. der erfolgreiche Abschluß der 4. oder einer höheren Klasse der allgemein bildenden höheren Schule.
-Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, die die vorstehenden Voraussetzungen in den leistungsdifferenzierten Pflichtgegenständen nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Aufnahmsvoraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Aufnahmsbewerber der Neuen Mittelschule, die die Berechtigung zum Übertritt in eine höhere Schule nicht aufweisen, haben aus jenen differenzierten Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Aufnahmsbewerber mit dem erfolgreichen Abschluß der 8. Stufe der Volksschule haben in Deutsch, Mathematik und Lebender Fremdsprache eine Aufnahmsprüfung abzulegen.
+- 1. der erfolgreiche Abschluss der 4. Klasse der Mittelschule und in allen leistungsdifferenzierten Pflichtgegenständen eine Beurteilung gemäß dem Leistungsniveau „Standard AHS“ oder eine Beurteilung gemäß dem Leistungsniveau „Standard“ nicht schlechter als „Gut“ oder
+- 2. der erfolgreiche Abschluss der Polytechnischen Schule auf der 9. Schulstufe oder
+- 3. der erfolgreiche Abschluss der 1. Klasse einer berufsbildenden mittleren Schule oder
+- 4. der erfolgreiche Abschluss der 4. oder einer höheren Klasse der allgemeinbildenden höheren Schule.
+Aufnahmsbewerberinnen und Aufnahmsbewerber der Mittelschule haben aus jenen leistungsdifferenzierten Pflichtgegenständen, in denen die Voraussetzungen gemäß Z 1 nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Aufnahmsbewerberinnen und Aufnahmsbewerber mit dem erfolgreichen Abschluss der 8. Stufe der Volksschule haben in Deutsch, Mathematik und Lebender Fremdsprache eine Aufnahmsprüfung abzulegen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40203751","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
@@ -231,14 +230,14 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 (3) Für körperbehinderte und sinnesbehinderte Schülerinnen und Schüler hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der betreffenden Art und Fachrichtung der höheren land- und forstwirtschaftlichen Lehranstalt Abweichungen vom Lehrplan festzulegen, sofern nicht mit der Befreiung von Pflichtgegenständen gemäß § 11 Abs. 6 SchUG das Auslangen gefunden wird.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40019458","since":"2001-09-01","amended_by":"BGBl. I Nr. 79/2001"} -->
+<!-- {"label":"§ 18","id":"NOR40225193","since":"2020-09-01","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **§ 18. Sonderformen**
 (1) Als Sonderformen der höheren land- und forstwirtschaftlichen Lehranstalten können für Schüler, die nach Erfüllung der allgemeinen Schulpflicht eine mindestens zweijährige praktische Verwendung in der Land- und Forstwirtschaft mit Berufsschulbesuch zurückgelegt haben oder die mindestens zwei Stufen einer mehrjährigen land- oder forstwirtschaftlichen Fachschule erfolgreich besucht haben, Aufbaulehrgänge geführt werden. Diese Aufbaulehrgänge haben die Aufgabe, in einem vierjährigen Bildungsgang zum Bildungsziel der höheren land- und forstwirtschaftlichen Lehranstalten einer bestimmten Fachrichtung zu führen. Für Absolventen von mindestens dreijährigen land- und forstwirtschaftlichen Fachschulen können dreijährige Aufbaulehrgänge eingerichtet werden.
 (2) Für die Lehrpläne gelten die Bestimmungen des § 17 entsprechend.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40203752","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40225194","since":"2020-09-01","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **Bundesämter für Landwirtschaft und landwirtschaftliche Bundesanstalten in Verbindung mit höheren land- und forstwirtschaftlichen Lehranstalten**
 § 19. (1) Zur Gewährleistung von lehrplanmäßig vorgesehenen Übungen und praktischem Unterricht werden organisatorisch verbunden
