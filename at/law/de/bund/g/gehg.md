@@ -2310,7 +2310,7 @@ das Ausmaß der wöchentlichen Lehrverpflichtung, so gebührt ihm hiefür an Ste
   - c) nicht zu einem anderen Zeitpunkt möglich ist,
 abwesend ist,
 zur Gänze unterbleibt.
-(6) Die Vergütung für dauernde Mehrdienstleistungen nach Abs. 1 und 2 ist abweichend von Abs. 5 Z 1 am Allerseelentag, am jeweiligen Festtag des Landespatrons und am Dienstag nach Pfingsten sowie in Ferialzeiten einzustellen, die mindestens eine Woche dauern.
+(6) Die Vergütung für dauernde Mehrdienstleistungen nach Abs. 1 und 2 ist abweichend von Abs. 5 Z 1 am Allerseelentag, am jeweiligen Festtag des Landespatrons und in Ferialzeiten einzustellen, die mindestens eine Woche dauern.
 (7) In Fällen der Abs. 5 und 6 sind einzustellen pro Tag
 - 1. bei einem Lehrer, der auf Grund der Diensteinteilung an bis zu fünf Tagen der Woche Unterricht zu erteilen hat, ein Fünftel,
 - 2. bei einem Lehrer, der auf Grund der Diensteinteilung an sechs Tagen der Woche Unterricht zu erteilen hat, ein Sechstel
