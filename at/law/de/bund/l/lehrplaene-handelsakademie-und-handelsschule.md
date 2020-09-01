@@ -13,13 +13,17 @@ language_status: "official"
 # Lehrpläne – Handelsakademie und Handelsschule
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40202462","since":"2018-09-01","amended_by":"BGBl. II Nr. 105/2018"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40223128","since":"2020-09-01","amended_by":"BGBl. II Nr. 191/2020"} -->
 
 **Artikel I**
 § 1. Für die Handelsakademien sowie deren Sonderformen werden die in den jeweils angeführten Anlagen enthaltenen Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
 - 1. Handelsakademie (Anlage A1)
 - 2. Handelsakademie für Berufstätige (Anlage A1B)
 - 2a. Handelsakademie Digital Business (Anlage A1DB)
+- 2b. Handelsakademie – European and International Business (Anlage A1EIB)
+- 2c. Handelsakademie – Kommunikation und Medieninformatik (Anlage A1KM)
+- 2d. Handelsakademie – Industrial Business (Anlage A1IB)
+- 2e. Handelsakademie – Wirtschaft und Recht (Anlage A1WR)
 - 3. Zweisprachige Handelsakademie (Anlage A2)
 - 4. Aufbaulehrgang an Handelsakademien (Anlage A3)
 - 5. Kolleg an Handelsakademien (Anlage A4)
@@ -20284,6 +20288,34 @@ Wie Abschnitt VI
 Für die weiteren Pflichtgegenstände sind sowohl die Bildungs- und Lehraufgabe als auch der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A.1 und A.2 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 **Freigegenstände und unverbindliche Übungen**
 Für die Freigegenstände und unverbindliche Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+## Anl. 1/1EIB
+<!-- {"label":"Anl. 1/1EIB","id":"NOR40223130","since":"2020-09-01","amended_by":"BGBl. II Nr. 191/2020"} -->
+
+**Anlage A1EIB**
+**Lehrplan der Handelsakademie – European and International Business**
+(Anm.: Anlage A1EIB als PDF dokumentiert)
+
+## Anl. 1/1IB
+<!-- {"label":"Anl. 1/1IB","id":"NOR40223132","since":"2020-09-01","amended_by":"BGBl. II Nr. 191/2020"} -->
+
+**Anlage A1IB**
+**Lehrplan der Handelsakademie – Industrial Business**
+(Anm.: Anlage A1IB als PDF dokumentiert)
+
+## Anl. 1/1KM
+<!-- {"label":"Anl. 1/1KM","id":"NOR40223131","since":"2020-09-01","amended_by":"BGBl. II Nr. 191/2020"} -->
+
+**Anlage A1KM**
+**Lehrplan der Handelsakademie – Kommunikation und Medieninformatik**
+(Anm.: Anlage A1KM als PDF dokumentiert)
+
+## Anl. 1/1WR
+<!-- {"label":"Anl. 1/1WR","id":"NOR40223133","since":"2020-09-01","amended_by":"BGBl. II Nr. 191/2020"} -->
+
+**Anlage A1WR**
+**Lehrplan der Handelsakademie – Wirtschaft und Recht**
+(Anm.: Anlage A1WR als PDF dokumentiert)
 
 ## Anl. 1/4B
 <!-- {"label":"Anl. 1/4B","id":"NOR40222729","since":"2020-04-09","amended_by":"BGBl. II Nr. 136/2020"} -->
