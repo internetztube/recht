@@ -55,14 +55,11 @@ befasst sind.
 § 4. Die Flugabgabe bemisst sich nach der Lage des Zielflugplatzes und der Anzahl der beförderten Passagiere.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40191827","since":"2018-01-01","amended_by":"BGBl. I Nr. 44/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40225646","since":"2020-09-01","amended_by":"BGBl. I Nr. 96/2020"} -->
 
 **Tarif**
-§ 5. (1) Die Flugabgabe beträgt je Passagier für Abflüge mit einem Zielflugplatz innerhalb der
-| Kurzstrecke gemäß Anlage 1 | 3,50 Euro |
-| Mittelstrecke gemäß Anlage 2 | 7,50 Euro |
-| Langstrecke | 17,50 Euro. |
-(2) Ein Zielflugplatz liegt innerhalb der Langstrecke, wenn er in einem Staatsgebiet oder Gebiet liegt, das weder in der Anlage 1 noch in der Anlage 2 angeführt ist.
+§ 5. (1) Die Flugabgabe beträgt 12 Euro je Passagier.
+(2) Abweichend von Abs. 1 beträgt die Flugabgabe 30 Euro je Passagier, wenn die Entfernung zwischen dem inländischen Flughafen, von dem aus der Abflug erfolgt, und dem Zielflugplatz weniger als 350 km beträgt. Die genannte Entfernung wird nach der Methode der Großkreisentfernung ermittelt.
 (3) Die Abgabe für Kurzstreckenflüge versteht sich einschließlich einer allenfalls anfallenden Umsatzsteuer.
 
 ## § 6
@@ -116,7 +113,7 @@ Luftfahrzeughalter gemäß Abs. 1 Z 2 müssen dieser Mitteilungsverpflichtung vo
 (5) Das Registrierungsverfahren ist vom Finanzamt Österreich durchzuführen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40217606","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 10","id":"NOR40225647","since":"2020-09-01","amended_by":"BGBl. I Nr. 96/2020"} -->
 
 **Pflichten der Luftfahrzeughalter**
 § 10. (1) Der Luftfahrzeughalter ist verpflichtet, elektronische Aufzeichnungen in deutscher oder englischer Sprache zu führen, aus denen sich taggenau ergibt:
@@ -131,7 +128,10 @@ Luftfahrzeughalter gemäß Abs. 1 Z 2 müssen dieser Mitteilungsverpflichtung vo
 - 2. in Ermangelung des ICAO-Codes die Bezeichnung des Luftfahrzeughalters,
 - 3. Bezeichnung des inländischen Flughafens, von dem der Abflug erfolgt ist,
 - 4. Monat und Jahr, für das die Meldung übermittelt wird,
-- 5. Anzahl der abgeflogenen Passagiere ohne Mitglieder der Flugbesatzung (§ 2 Abs. 6) und ohne Passagiere, die das zweite Lebensjahr noch nicht vollendet haben und über keinen eigenen Sitzplatz verfügen (§ 3 Z 1), jeweils unter zahlenmäßiger Zuordnung zu den einzelnen Tarifgruppen im Sinn des § 5 Abs. 1 unter Berücksichtigung des § 5 Abs. 3,
+- 5. Anzahl der abgeflogenen Passagiere ohne Mitglieder der Flugbesatzung (§ 2 Abs. 6) und ohne Passagiere, die das zweite Lebensjahr noch nicht vollendet haben und über keinen eigenen Sitzplatz verfügen (§ 3 Z 1), jeweils unter zahlenmäßiger Zuordnung zu den einzelnen Abflügen unter Berücksichtigung des § 5 Abs. 3
+  - a) mit einem Zielflugplatz innerhalb der Kurzstrecke gemäß Anlage 1, wobei Passagiere nach § 5 Abs. 2 gesondert anzugeben sind,
+  - b) mit einem Zielflugplatz innerhalb der Mittelstrecke gemäß Anlage 2,
+  - c) mit einem Zielflugplatz, der in einem Staatsgebiet oder Gebiet liegt, das weder in der Anlage 1 noch in der Anlage 2 angeführt ist, samt einer Angabe des Zielflugplatzes,
 - 6. Abgabenbetrag,
 - 7. Anzahl der
   - a) Passagiere, die das zweite Lebensjahr noch nicht vollendet haben und über keinen eigenen Sitzplatz verfügen,
