@@ -37,7 +37,7 @@ Die jungen Menschen sollen zu gesunden und gesundheitsbewussten, arbeitstüchtig
 § 2a. Personenbezogene Bezeichnungen in diesem Bundesgesetz sowie in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen, wie zB „Schüler“, „Lehrer“, umfassen Knaben und Mädchen bzw. Männer und Frauen gleichermaßen, außer es ist ausdrücklich anderes angeordnet.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40212147","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40212184","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **§ 3. Gliederung der österreichischen Schulen.**
 (1) Das österreichische Schulwesen stellt in seinem Aufbau eine Einheit dar. Seine Gliederung wird durch die Alters- und Reifestufen, die verschiedenen Begabungen und durch die Lebensaufgaben und Berufsziele bestimmt. Der Erwerb höherer Bildung und der Übertritt von einer Schulart in eine andere ist allen hiefür geeigneten Schülern zu ermöglichen. Schüler und Eltern sind über die Aufgaben und Voraussetzungen der verschiedenen Schularten zu informieren und insbesondere in der 4. und 8. Schulstufe sowie vor dem Abschluß einer Schulart über den nach den Interessen und Leistungen des Schülers empfehlenswerten weiteren Bildungsweg zu beraten.
@@ -135,7 +135,7 @@ An zumindest dreijährigen mittleren und höheren Schulen haben die Lehrpläne d
 (6) Die Anzahl der Klassen an Unterstufen von allgemein bildenden höheren Schulen, an denen Modellversuche durchgeführt werden, darf 10 vH der Anzahl der Klassen an Unterstufen von allgemein bildenden höheren Schulen im Bundesgebiet nicht übersteigen. Dieser Absatz gilt sinngemäß für private allgemein bildende höhere Schulen mit Öffentlichkeitsrecht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40212148","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40212185","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **§ 8. Begriffsbestimmungen**
 Im Sinne dieses Bundesgesetzes sind zu verstehen:
@@ -164,7 +164,7 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - q) unter Schulleiter der Leiter des Schulclusters, wenn mehrere Schulen im organisatorischen Verbund mit anderen Schulen geführt werden. Dieser kann bestimmte Angelegenheiten im Einzelfall allenfalls bestellten Bereichsleitern der am Schulcluster beteiligten Schulen übertragen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40203717","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 8a","id":"NOR40212149","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes sowie Bildung von Schülergruppen**
 § 8a. (1) Der Schulleiter oder die Schulleiterin hat für die öffentlichen Schulen unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten, auf die mögliche Belastung der Lehrpersonen sowie auf die gemäß Abs. 3 der Schule zugeteilten Personalressourcen festzulegen,
@@ -172,7 +172,7 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - 2. bei welcher Mindestzahl von Anmeldungen ein Freigegenstand oder eine unverbindliche Übung zu führen und beim Unterschreiten welcher Mindestzahl von teilnehmenden Schülerinnen und Schülern ein solcher Unterrichtsgegenstand ab dem Ende des laufenden Beurteilungsabschnittes nicht mehr weiterzuführen ist,
 - 3. bei welcher Mindestzahl von Schülerinnen und Schülern ein Förderunterricht abzuhalten ist,
 - 4. unter welchen Voraussetzungen Klassen und Schülergruppen zu bilden sind,
-- 5. unter welchen Voraussetzungen in leistungsdifferenzierten Pflichtgegenständen an Berufsschulen und Polytechnischen Schulen Schülergruppen im Hinblick auf die Leistungsgruppen zu führen sind,
+- 5. unter welchen Voraussetzungen in leistungsdifferenzierten Pflichtgegenständen an Mittelschulen, Berufsschulen und Polytechnischen Schulen Schülergruppen im Hinblick auf die Leistungsniveaus zu führen sind,
 - 6. bei welcher Mindestzahl von zum Betreuungsteil angemeldeten Schülerinnen und Schülern an ganztägigen Schulformen Gruppen zu bilden sind und
 - 7. bei welcher Mindestzahl von Schülerinnen und Schülern mit mangelnder Kenntnis der Unterrichtssprache Sprachstartgruppen und Sprachförderkurse zu führen sind.
 Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefasst werden.
@@ -358,18 +358,19 @@ zu führen.
 § 14. Die Zahl der Schülerinnen und Schüler in einer Volksschulklasse ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40197626","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 21a","id":"NOR40212152","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
-**2a. Neue Mittelschulen**
-**Aufgabe der Neuen Mittelschule**
-§ 21a. (1) Die Neue Mittelschule schließt als vierjähriger Bildungsgang an die 4. Stufe der Volksschule an. Sie hat die Aufgabe, die Schüler je nach Interesse, Neigung, Begabung und Fähigkeit für den Übertritt in mittlere oder in höhere Schulen zu befähigen und auf das Berufsleben vorzubereiten.
-(2) Unter Beachtung des Prinzips der inklusiven Pädagogik ist Schülern mit sonderpädagogischem Förderbedarf, die in eine Neue Mittelschule aufgenommen wurden, eine der Aufgabe der Sonderschule (§ 22) entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen des Schülers die Unterrichtsziele der Neuen Mittelschule anzustreben sind.
+**2a. Mittelschulen**
+**Aufgabe der Mittelschule**
+§ 21a. (1) Die Mittelschule schließt als vierjähriger Bildungsgang an die 4. Schulstufe der Volksschule an. Sie hat die Aufgabe, der Schülerin oder dem Schüler je nach Interesse, Neigung, Begabung und Fähigkeit eine grundlegende Allgemeinbildung und eine vertiefte Allgemeinbildung zu vermitteln und sie oder ihn für den Übertritt in mittlere oder in höhere Schulen zu befähigen sowie auf die Polytechnische Schule oder das Berufsleben vorzubereiten.
+(2) Zur Förderung der Schülerinnen und Schüler sind in den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache in der 6. bis 8. Schulstufe zwei Leistungsniveaus vorzusehen.
+(3) Unter Beachtung des Prinzips der inklusiven Pädagogik ist Schülerinnen und Schülern mit sonderpädagogischem Förderbedarf, die in eine Mittelschule aufgenommen wurden, eine der Aufgabe der Sonderschule (§ 22) entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen der Schülerin und des Schülers die Unterrichtsziele der Mittelschule anzustreben sind.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40197667","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 21b","id":"NOR40212153","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
-**Lehrplan der Neuen Mittelschule**
-§ 21b. (1) Im Lehrplan (§ 6) der Neuen Mittelschule sind vorzusehen:
+**Lehrplan der Mittelschule**
+§ 21b. (1) Im Lehrplan (§ 6) der Mittelschule sind vorzusehen:
 - 1. als Pflichtgegenstände: Religion, Deutsch, eine Lebende Fremdsprache, Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Biologie und Umweltkunde, Chemie, Physik, Musikerziehung, Bildnerische Erziehung, Technisches und textiles Werken, Bewegung und Sport, Ernährung und Haushalt sowie die für (allfällige) einzelne Schwerpunktbereiche erforderlichen Pflichtgegenstände (wie insbesondere Latein, eine weitere lebende Fremdsprache oder Geometrisches Zeichnen). Die Festlegung des Schwerpunktbereichs für den Bildungsgang erfolgt durch den Schulleiter mit Zustimmung der Bildungsdirektion und nach Anhörung des Schulforums. Als Schwerpunktbereiche kommen in Betracht:
   - a) Sprachlicher, humanistischer und geisteswissenschaftlicher Schwerpunktbereich,
   - b) naturwissenschaftlicher und mathematischer Schwerpunktbereich,
@@ -377,9 +378,9 @@ zu führen.
   - d) musisch-kreativer Schwerpunktbereich;
 - 2. als verbindliche Übungen: Digitale Grundbildung sowie in der 3. und 4. Klasse Berufsorientierung;
 - 3. als unverbindliche Übung: Informatik.
-(2) Im Lehrplan ist für die 7. und 8. Schulstufe in den differenzierten Pflichtgegenständen eine Unterscheidung nach grundlegender und vertiefter Allgemeinbildung vorzusehen. Die Anforderungen der Vertiefung haben jenen der Unterstufe der allgemein bildenden höheren Schule zu entsprechen. Der Lehrplan hat weiters förderdidaktische Maßnahmen vorzusehen, um die Schüler nach Möglichkeit zum Bildungsziel der vertieften Allgemeinbildung zu führen.
-(3) Im Lehrplan für Sonderformen der Neuen Mittelschule (§ 21f) ist auf den Schwerpunkt der Ausbildung Bedacht zu nehmen.
-(4) Für Schüler mit sonderpädagogischem Förderbedarf findet der Lehrplan der Neuen Mittelschule insoweit Anwendung, als erwartet werden kann, dass ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im Übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung. Für körperbehinderte und sinnesbehinderte Schüler, die nach erfolgreichem Abschluss der 4. Schulstufe einer Volksschule oder einer nach dem Lehrplan der Volksschule geführten Sonderschule in die Neue Mittelschule aufgenommen werden, hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Aufgabe der Neuen Mittelschule (§ 21a) Abweichungen vom Lehrplan festzulegen.
+(2) Im Lehrplan sind für die 6. bis 8. Schulstufe in den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache die Leistungsniveaus „Standard“ und „Standard AHS“ vorzusehen. Die Anforderungen des Leistungsniveaus „Standard AHS“ haben jenen der Unterstufe der allgemeinbildenden höheren Schule zu entsprechen. Der Lehrplan hat weiters förderdidaktische Maßnahmen vorzusehen, um die Schülerinnen und Schüler nach Möglichkeit zum Bildungsziel des Leistungsniveaus „Standard AHS“ zu führen.
+(3) Im Lehrplan für Sonderformen der Mittelschule (§ 21f) ist auf den Schwerpunkt der Ausbildung Bedacht zu nehmen.
+(4) Für Schüler mit sonderpädagogischem Förderbedarf findet der Lehrplan der Mittelschule insoweit Anwendung, als erwartet werden kann, dass ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im Übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung. Für körperbehinderte und sinnesbehinderte Schüler, die nach erfolgreichem Abschluss der 4. Schulstufe einer Volksschule oder einer nach dem Lehrplan der Volksschule geführten Sonderschule in die Mittelschule aufgenommen werden, hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Aufgabe der Mittelschule (§ 21a) Abweichungen vom Lehrplan festzulegen.
 
 ## § 21c
 <!-- {"label":"§ 21c","id":"NOR40212154","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
@@ -399,34 +400,34 @@ zu führen.
 (4) Mittelschulen können als ganztägige Schulen geführt werden.
 
 ## § 21e
-<!-- {"label":"§ 21e","id":"NOR40197668","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 21e","id":"NOR40212156","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
-**Organisationsformen der Neuen Mittelschule**
-§ 21e. (Grundsatzbestimmung) Neue Mittelschulen sind je nach den örtlichen Erfordernissen zu führen
-- 1. als selbstständige Neue Mittelschulen oder
-- 2. als Klassen einer Neuen Mittelschule, die einer Volksschule, einer Sonderschule oder einer Polytechnischen Schule angeschlossen sind, oder
-- 3. als Expositurklassen einer selbstständigen Neuen Mittelschule.
+**Organisationsformen der Mittelschule**
+§ 21e. (Grundsatzbestimmung) Mittelschulen sind je nach den örtlichen Erfordernissen zu führen
+- 1. als selbstständige Mittelschulen oder
+- 2. als Klassen einer Mittelschule, die einer Volksschule, einer Sonderschule oder einer Polytechnischen Schule angeschlossen sind, oder
+- 3. als Expositurklassen einer selbstständigen Mittelschule.
 Hierüber hat die Bildungsdirektion nach Anhörung des Schulforums und des Schulerhalters zu entscheiden.
 
 ## § 21f
-<!-- {"label":"§ 21f","id":"NOR40197630","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 21f","id":"NOR40212157","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
-**Sonderformen der Neuen Mittelschule**
-§ 21f. (Grundsatzbestimmung) Als Sonderformen können Neue Mittelschulen oder einzelne ihrer Klassen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung geführt werden.
+**Sonderformen der Mittelschule**
+§ 21f. (Grundsatzbestimmung) Als Sonderformen können Mittelschulen oder einzelne ihrer Klassen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung geführt werden.
 
 ## § 21g
-<!-- {"label":"§ 21g","id":"NOR40197631","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 21g","id":"NOR40212158","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Lehrer**
-§ 21g. (Grundsatzbestimmung) (1) Der Unterricht in den Neuen Mittelschulen ist durch Fachlehrer zu erteilen. Für den Unterricht von Schülern mit sonderpädagogischem Förderbedarf sind entsprechend ausgebildete Lehrer zusätzlich einzusetzen. Weiters können in den Pflichtgegenständen Deutsch, Lebende Fremdsprache und Mathematik sowie bei Bedarf in Pflichtgegenständen eines (schulautonomen) Schwerpunktbereiches entsprechend ausgebildete Lehrer zusätzlich eingesetzt werden.
-(2) Für jede Neue Mittelschule sind ein Leiter und die erforderlichen weiteren Lehrer zu bestellen.
+§ 21g. (Grundsatzbestimmung) (1) Der Unterricht in den Mittelschulen ist durch Fachlehrer zu erteilen. Für den Unterricht von Schülern mit sonderpädagogischem Förderbedarf sind entsprechend ausgebildete Lehrer zusätzlich einzusetzen. Weiters können in den Pflichtgegenständen Deutsch, Lebende Fremdsprache und Mathematik sowie bei Bedarf in Pflichtgegenständen eines (schulautonomen) Schwerpunktbereiches entsprechend ausgebildete Lehrer zusätzlich eingesetzt werden.
+(2) Für jede Mittelschule sind ein Leiter und die erforderlichen weiteren Lehrer zu bestellen.
 (3) § 13 Abs. 2a und 3 ist anzuwenden.
 
 ## § 21h
-<!-- {"label":"§ 21h","id":"NOR40197669","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 21h","id":"NOR40212159","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Klassenschülerzahl**
-§ 21h. Die Zahl der Schülerinnen und Schüler in einer Klasse einer Neuen Mittelschule ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
+§ 21h. Die Zahl der Schülerinnen und Schüler in einer Klasse einer Mittelschule ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40212160","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
@@ -436,7 +437,7 @@ Hierüber hat die Bildungsdirektion nach Anhörung des Schulforums und des Schul
 § 22. Die Sonderschule in ihren verschiedenen Arten hat physisch oder psychisch behinderte Kinder in einer ihrer Behinderungsart entsprechenden Weise zu fördern, ihnen nach Möglichkeit eine den Volksschulen oder Mittelschulen oder Polytechnischen Schulen entsprechende Bildung zu vermitteln und ihre Eingliederung in das Arbeits- und Berufsleben vorzubereiten. Sonderschulen, die unter Bedachtnahme auf den Lehrplan der Mittelschule geführt werden, haben den Schüler je nach Interesse, Neigung, Begabung und Fähigkeit auch zum Übertritt in mittlere oder in höhere Schulen zu befähigen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40212691","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 23","id":"NOR40212161","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Lehrplan der Sonderschule**
 § 23. (1) Die Lehrpläne (§ 6) der einzelnen Arten der Sonderschule sind unter Bedachtnahme auf die Bildungsfähigkeit der Schüler und unter Anwendung der Vorschriften über den Lehrplan der Volksschule oder der Neuen Mittelschule oder der Polytechnischen Schule zu erlassen. An Sonderschulen für körperbehinderte Kinder ist der Unterricht in Bewegung und Sport als verbindliche oder unverbindliche Übung vorzusehen. Zusätzlich sind der Behinderung der Schüler entsprechende Unterrichtsgegenstände sowie therapeutische und funktionelle Übungen vorzusehen.
@@ -488,7 +489,7 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 § 27. Die Zahl der Schülerinnen und Schüler in einer Klasse einer Sonderschule ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40197639","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 28","id":"NOR40216781","since":"2020-09-01","amended_by":"BGBl. I Nr. 86/2019"} -->
 
 **4. Polytechnische Schule.**
 **Aufgabe der Polytechnischen Schule**
@@ -498,7 +499,7 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 (4) Unter Beachtung des Prinzips der sozialen Integration ist Schülern mit sonderpädagogischem Förderbedarf eine der Aufgabe der Sonderschule entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen des Schülers die Unterrichtsziele der Polytechnischen Schule anzustreben sind.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40150844","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 29","id":"NOR40216782","since":"2020-09-01","amended_by":"BGBl. I Nr. 86/2019"} -->
 
 **Lehrplan der Polytechnischen Schule**
 § 29. (1) Im Lehrplan (§ 6) der Polytechnischen Schule sind vorzusehen:
@@ -611,17 +612,18 @@ Digitale Grundbildung sowie in der 3. und 4. Klasse Berufsorientierung.
 (5) Der Lehrplan des Werkschulheims hat sich nach dem Lehrplan einer der in den § 36 genannten Formen zu richten, wobei zur Erfüllung der Aufgaben des Werkschulheims im Sinne des § 37 Abs. 6 in einem ergänzenden Lehrplan die schulmäßige Ausbildung in einem Handwerk vorzusehen ist; dabei sind die Vorschriften über den Lehrplan der entsprechenden berufsbildenden mittleren Schulen (Teil B Abschnitt II) sinngemäß anzuwenden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40163193","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 40","id":"NOR40212170","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Aufnahmsvoraussetzungen**
 § 40. (1) Die Aufnahme in die 1. Klasse einer allgemeinbildenden höheren Schule setzt voraus, daß die vierte Stufe der Volksschule erfolgreich abgeschlossen wurde und die Beurteilung in Deutsch, Lesen, Schreiben sowie Mathematik für die vierte Schulstufe mit „Sehr gut“ oder „Gut“ erfolgte; die Beurteilung mit „Befriedigend“ in diesen Pflichtgegenständen steht der Aufnahme nicht entgegen, sofern die Schulkonferenz der Volksschule feststellt, daß der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der allgemeinbildenden höheren Schule genügen wird. Aufnahmsbewerber, die diese Voraussetzung nicht erfüllen, haben eine Aufnahmsprüfung abzulegen. Abweichend von den vorstehenden Bestimmungen setzt die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf den Besuch der 4. Stufe der Volksschule oder der entsprechenden Stufe der Sonderschule für die Aufnahme in die 1. Klasse einer allgemeinbildenden höheren Schule voraus.
-(2) Schüler der Hauptschule, deren Jahreszeugnis für die 1., 2. oder 3. Klasse den Vermerk enthält, daß sie im nächsten Unterrichtsjahr in den leistungsdifferenzierten Pflichtgegenständen die höchste Leistungsgruppe zu besuchen haben, und in den übrigen Pflichtgegenständen eine Beurteilung aufweist, die nicht schlechter als „Befriedigend“ ist, sind berechtigt, zu Beginn des folgenden Schuljahres in die 2., 3. bzw. 4. Klasse einer allgemeinbildenden höheren Schule überzutreten. Aufnahmsbewerber, die diese Voraussetzung nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen; eine Aufnahmsprüfung entfällt, sofern das Jahreszeugnis die Feststellung enthält, daß die Schulstufe „mit ausgezeichnetem Erfolg“ abgeschlossen wurde (§ 22 Abs. 2 lit. g des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986). Eine Aufnahmsprüfung ist jedenfalls in der Fremdsprache abzulegen, die der Schüler bisher nicht besucht hat, wenn diese in der angestrebten Klasse der allgemeinbildenden höheren Schule weiterführend unterrichtet wird. Abweichend von den vorstehenden Bestimmungen setzt die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf in die 2., 3. oder 4. Klasse einer allgemeinbildenden höheren Schule den Besuch der vorhergehenden Stufe der Haupt- oder Sonderschule voraus.
-(2a) Schüler der Neuen Mittelschule sind berechtigt, bei erfolgreichem Abschluss der 1., 2. und 3. Klasse unter den folgenden Voraussetzungen zu Beginn des folgenden Schuljahres in die jeweils nächsthöhere Klasse einer allgemein bildenden höheren Schule überzutreten:
-- 1. Nach erfolgreichem Abschluss der 1. und 2. Klasse, sofern das Jahreszeugnis in den Gegenständen Deutsch, Mathematik und Lebende Fremdsprache ein „Sehr gut“ oder ein „Gut“ aufweist. Aufnahmsbewerber, die diese Voraussetzungen nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen.
-- 2. Nach erfolgreichem Abschluss der 3. Klasse, sofern das Jahreszeugnis ausweist, dass der Schüler in allen differenzierten Pflichtgegenständen nach den Anforderungen der Vertiefung beurteilt wurde oder – sofern dieser in (nur) einem differenzierten Pflichtgegenstand nach den Anforderungen der grundlegenden Allgemeinbildung beurteilt wurde – die Klassenkonferenz der Neuen Mittelschule feststellt, dass der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der allgemein bildenden höheren Schule genügen wird. Dabei hat die Klassenkonferenz die Beurteilungen in den übrigen Unterrichtsgegenständen sowie die ergänzende differenzierende Leistungsbeschreibung (gemäß § 22 Abs. 1a des Schulunterrichtsgesetzes) zu berücksichtigen. Anderenfalls ist aus jenen differenzierten Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen.
-Haben Aufnahmsbewerber einen Gegenstand, der in der angestrebten Klasse der allgemein bildenden höheren Schule weiterführend unterrichtet wird, bisher nicht besucht, ist in diesem Gegenstand eine Aufnahmsprüfung abzulegen. Abweichend von den vorstehenden Bestimmungen setzt die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf in die 2., 3. oder 4. Klasse einer allgemein bildenden höheren Schule den Besuch der vorhergehenden Stufe der Neuen Mittelschule oder der Sonderschule voraus.
-(3) Schüler der 4. Klasse der Hauptschule und Schüler der Polytechnischen Schule auf der 9. Schulstufe, deren Jahreszeugnis in den leistungsdifferenzierten Pflichtgegenständen in der höchsten Leistungsgruppe eine positive Beurteilung oder in der mittleren Leistungsgruppe keine schlechtere Beurteilung als „Gut“ und in den übrigen Pflichtgegenständen eine Beurteilung aufweist, die nicht schlechter als „Befriedigend“ ist, sind berechtigt, am Beginn des folgenden Schuljahres in die 5. Klasse einer allgemein bildenden höheren Schule überzutreten; die Beurteilung eines leistungsdifferenzierten Pflichtgegenstandes in der mittleren Leistungsgruppe mit „Befriedigend“ steht der Aufnahme nicht entgegen, sofern die Klassenkonferenz feststellt, dass der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der Oberstufe der allgemein bildenden höheren Schule genügen wird. Aufnahmsbewerber, die diese Voraussetzungen nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen; eine Aufnahmsprüfung entfällt, sofern das Jahreszeugnis die Feststellung enthält, daß die Schulstufe „mit ausgezeichnetem Erfolg“ abgeschlossen wurde (§ 22 Abs. 2 lit. g des Schulunterrichtsgesetzes). Eine Aufnahmsprüfung ist jedenfalls in der Fremdsprache abzulegen, die der Schüler bisher nicht besucht hat, wenn diese in der angestrebten Klasse der allgemeinbildenden höheren Schule weiterführend unterrichtet wird.
-(3a) Schüler der Neuen Mittelschule sind berechtigt, bei erfolgreichem Abschluss der 4. Klasse zu Beginn des folgenden Schuljahres in eine höhere Klasse einer allgemein bildenden höheren Schule überzutreten, sofern die Berechtigung zum Übertritt in eine höhere Schule vorliegt. Diese liegt vor, wenn der Schüler in allen differenzierten Pflichtgegenständen das Bildungsziel der Vertiefung erreicht hat, oder – sofern dies auf (nur) einen differenzierten Pflichtgegenstand nicht zutrifft – die Klassenkonferenz der Neuen Mittelschule feststellt, dass der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen einer höheren Schule genügen wird. Dabei hat die Klassenkonferenz die Beurteilungen in den übrigen Unterrichtsgegenständen sowie die ergänzende differenzierende Leistungsbeschreibung (gemäß § 22 Abs. 1a des Schulunterrichtsgesetzes) zu berücksichtigen. Liegt die Berechtigung zum Übertritt in eine höhere Schule nicht vor, ist aus jenen differenzierten Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Eine Aufnahmsprüfung ist jedenfalls in der Fremdsprache abzulegen, die der Schüler bisher nicht besucht hat, wenn diese in der angestrebten Klasse der allgemein bildenden höheren Schule weiterführend unterrichtet wird.
+(2) Eine Schülerin oder ein Schüler der Mittelschule, die oder der
+- 1. die 1. Klasse erfolgreich abgeschlossen hat und in den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache nicht schlechter als mit „Gut“ beurteilt wird oder
+- 2. die 2. oder 3. Klasse erfolgreich abgeschlossen hat und in allen leistungsdifferenzierten Pflichtgegenständen gemäß dem höheren Leistungsniveau oder gemäß dem niedrigeren Leistungsniveau nicht schlechter als mit „Gut“ beurteilt wird,
+ist berechtigt, zu Beginn des folgenden Schuljahres in die nächsthöhere Klasse einer allgemeinbildenden höheren Schule überzutreten. Aus jenen Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, ist eine Aufnahmsprüfung abzulegen. Haben Aufnahmsbewerberinnen und Aufnahmsbewerber einen Pflichtgegenstand, der in der angestrebten Klasse der allgemeinbildenden höheren Schule weiterführend unterrichtet wird, bisher nicht besucht, ist in diesem Pflichtgegenstand eine Aufnahmsprüfung abzulegen. Abweichend von den vorstehenden Bestimmungen setzt die Aufnahme von Schülerinnen und Schülern mit sonderpädagogischem Förderbedarf in die 2., 3. oder 4. Klasse einer allgemeinbildenden höheren Schule den Besuch der vorhergehenden Stufe der Mittelschule oder der Sonderschule voraus.
+(3) Eine Schülerin oder ein Schüler, die oder der
+- 1. die 4. Klasse der Mittelschule erfolgreich abgeschlossen hat und in allen leistungsdifferenzierten Pflichtgegenständen gemäß dem höheren Leistungsniveau oder gemäß dem niedrigeren Leistungsniveau nicht schlechter als mit „Gut“ beurteilt wird oder
+- 2. die Polytechnische Schule auf der 9. Schulstufe erfolgreich abgeschlossen hat und in allen leistungsdifferenzierten Pflichtgegenständen gemäß dem höheren Leistungsniveau oder gemäß dem niedrigeren Leistungsniveau nicht schlechter als mit „Gut“ und in den übrigen Pflichtgegenständen nicht schlechter als mit „Befriedigend“ beurteilt wird,
+ist berechtigt, in die 5. Klasse einer allgemeinbildenden höheren Schule überzutreten. Aufnahmsbewerberinnen und Aufnahmsbewerber, die diese Voraussetzungen nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Eine Aufnahmsprüfung ist jedenfalls in der Fremdsprache abzulegen, die die Schülerin oder der Schüler bisher nicht besucht hat, wenn diese in der angestrebten Klasse der allgemeinbildenden höheren Schule weiterführend unterrichtet wird.
 (4) Schüler der Volksschuloberstufe haben vor Aufnahme in die allgemeinbildende höhere Schule eine Aufnahmsprüfung abzulegen.
 (5) Die Aufnahme in die Übergangsstufe eines Oberstufenrealgymnasiums setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht voraus. Bei erfolgreichem Abschluß der Übergangsstufe entfällt die Ablegung einer Aufnahmsprüfung in die 5. Klasse des Oberstufenrealgymnasiums.
 (6) Die Aufnahme in das Aufbaugymnasium oder Aufbaurealgymnasium erfordert die Erfüllung der in den Abs. 3 und 4 und im § 37 Abs. 2 genannten Voraussetzungen; die Ablegung einer Aufnahmsprüfung entfällt bei erfolgreichem Abschluß der Übergangsstufe. Die Aufnahme in ein Gymnasium für Berufstätige oder Realgymnasium für Berufstätige oder Wirtschaftskundliches Realgymnasium für Berufstätige gemäß § 37 Abs. 3 erfordert die Erfüllung der dort genannten Voraussetzungen. Für die Aufnahme in eine Sonderform gemäß § 37 Abs. 1 Z 3 und 4 gelten die Bestimmungen der Abs. 1 bis 4 sinngemäß, wobei die Aufnahme in Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung die im Hinblick auf die besondere Aufgabe der Sonderform erforderliche Eignung, welche durch eine Eignungsprüfung festzustellen ist, voraussetzt.
@@ -667,7 +669,7 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 327/1988)
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40197648","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 46","id":"NOR40212171","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **TEIL B.**
 **Berufsbildende Schulen.**
@@ -675,18 +677,18 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 **Berufsbildende Pflichtschulen (Berufsschulen)**
 **§ 46. Aufgabe der Berufsschule**
 (1) (1) Die Berufsschule hat die Aufgabe, berufsschulpflichtigen Personen in Lehr- und Ausbildungsverhältnissen sowie Personen in Ausbildungsverhältnissen, die zum Besuch der Berufsschule berechtigt sind, in einem fachlich einschlägigen Unterricht grundlegende theoretische Kenntnisse zu vermitteln, ihre betriebliche oder berufspraktische Ausbildung zu fördern und zu ergänzen sowie ihre Allgemeinbildung zu erweitern.
-(2) Die Schüler sind im betriebswirtschaftlichen und fachtheoretischen Unterricht durch die Einrichtung von Leistungsgruppen zu fördern, sofern hiefür eigene Schülergruppen gemäß den auf Grund des § 8a Abs. 3 erlassenen Ausführungsgesetzen einzurichten sind.
+(2) Zur Förderung der Schülerinnen und Schüler sind diese im betriebswirtschaftlichen und fachtheoretischen Unterricht in einem, zwei oder drei Pflichtgegenständen entsprechend ihrem Leistungsniveau unter Anwendung des § 8a nach Möglichkeit in Schülergruppen zusammenzufassen.
 (3) Zur Vorbereitung auf die Berufsreifeprüfung sind interessierte Schüler nach Möglichkeit durch Differenzierungsmaßnahmen im Unterricht und durch Freigegenstände zu fördern.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40150833","since":"2013-09-01","amended_by":"BGBl. I Nr. 74/2013"} -->
+<!-- {"label":"§ 47","id":"NOR40212172","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **§ 47. Lehrplan der Berufsschulen.**
 (1) Im Lehrplan (§ 6) der Berufsschulen sind als Pflichtgegenstände vorzusehen:
 - a) Religion (nach Maßgabe der Bestimmungen des Religionsunterrichtsgesetzes), Deutsch und Kommunikation, Berufsbezogene Fremdsprache, Politische Bildung;
 - b) betriebswirtschaftliche und die für den betreffenden Lehrberuf erforderlichen theoretischen und praktischen Unterrichtsgegenstände.
 (2) An jenen Berufsschulen, an denen Religion nach den Bestimmungen des Religionsunterrichtsgesetzes nicht als Pflichtgegenstand gelehrt wird, ist Religion als Freigegenstand vorzusehen.
-(3) In einem, zwei oder drei Pflichtgegenständen in den Bereichen des betriebswirtschaftlichen und des fachtheoretischen Unterrichts sind zwei Leistungsgruppen vorzusehen. In den Lehrplänen kann vorgesehen werden, dass der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst wird; in diesem Fall sind jene Teile des Pflichtgegenstandes, die in zwei Leistungsgruppen zu unterrichten sind, auszuweisen. Jeweils eine Leistungsgruppe hat die zur Erfüllung der Aufgabe der Berufsschule notwendigen Erfordernisse, die andere ein erweitertes oder vertieftes Bildungsangebot zu vermitteln.
+(3) In den Bereichen des betriebswirtschaftlichen und des fachtheoretischen Unterrichts sind in einem, zwei oder drei Pflichtgegenständen zwei Leistungsniveaus vorzusehen. In den Lehrplänen kann vorgesehen werden, dass der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst wird; in diesem Fall sind jene Teile des Pflichtgegenstandes, die in zwei Leistungsniveaus zu unterrichten sind, auszuweisen. Jeweils ein Leistungsniveau hat die zur Erfüllung der Aufgabe der Berufsschule notwendigen Erfordernisse, das andere ein erweitertes oder vertieftes Bildungsangebot zu vermitteln.
 (4) Ferner sind im Lehrplan Bewegung und Sport als unverbindliche Übung und eine lebende Fremdsprache als Freigegenstand vorzusehen.
 
 ## § 48
@@ -756,11 +758,11 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (2) Berufsbildende mittlere Schulen können aus dem Grunde der fachlichen Zusammengehörigkeit berufsbildenden höheren Schulen eingegliedert werden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40182168","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 55","id":"NOR40212173","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Aufnahmsvoraussetzungen**
-§ 55. (1) Voraussetzung für die Aufnahme in eine berufsbildende mittlere Schule ist der erfolgreiche Abschluß der 8. Schulstufe. Sofern der Aufnahmsbewerber in eine mindestens dreijährige berufsbildende mittlere Schule in einem leistungsdifferenzierten Pflichtgegenstand der Hauptschule zum Abschluß der 4. Klasse in der niedrigsten Leistungsgruppe war, hat er im betreffenden Pflichtgegenstand eine Aufnahmsprüfung abzulegen; eine derartige Aufnahmsprüfung entfällt nach erfolgreichem Abschluß einer 1. Klasse einer berufsbildenden mittleren Schule oder der Polytechnischen Schule in der 9. Schulstufe. Abweichend von den vorstehenden Bestimmungen setzt die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf in die einjährige Fachschule für wirtschaftliche Berufe den Besuch der 8. Schulstufe der Volksschule, der Hauptschule oder der Sonderschule voraus.
-(1a) Schüler der Neuen Mittelschule, die die Aufnahme in eine mindestens dreijährige berufsbildende mittlere Schule anstreben, haben zusätzlich zum erfolgreichen Abschluss der 8. Schulstufe die Berechtigung zum Übertritt in eine mittlere Schule vorzuweisen. Diese liegt vor, wenn das Jahreszeugnis ausweist, dass der Schüler das Bildungsziel der grundlegenden Allgemeinbildung in allen differenzierten Pflichtgegenständen zumindest mit der Beurteilung „Befriedigend“ erreicht hat, wobei (nur) eine Beurteilung mit „Genügend“ der Aufnahme nicht entgegensteht, sofern die Klassenkonferenz der Neuen Mittelschule feststellt, dass der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der berufsbildenden mittleren Schule genügen wird; dabei hat die Klassenkonferenz die Beurteilungen in den übrigen Unterrichtsgegenständen sowie die ergänzende differenzierende Leistungsbeschreibung (gemäß § 22 Abs. 1a des Schulunterrichtsgesetzes) zu berücksichtigen. Liegt die Berechtigung zum Übertritt in eine mittlere Schule nicht vor, ist aus jenen differenzierten Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Eine derartige Aufnahmsprüfung entfällt nach erfolgreichem Abschluss einer 1. Klasse einer berufsbildenden mittleren Schule oder der Polytechnischen Schule in der 9. Schulstufe.
+§ 55. (1) Voraussetzung für die Aufnahme in eine berufsbildende mittlere Schule ist der erfolgreiche Abschluss der 8. Schulstufe. Abweichend davon setzt die Aufnahme in die einjährige Fachschule für wirtschaftliche Berufe für Schülerinnen und Schüler mit sonderpädagogischem Förderbedarf den Besuch der 8. Schulstufe der Volksschule oder der Sonderschule oder der Mittelschule voraus.
+(1a) Zusätzlich zum erfolgreichen Abschluss der 8. Schulstufe setzt die Aufnahme in eine mindestens dreijährige berufsbildende mittlere Schule von Schülerinnen und Schülern der Mittelschule eine Beurteilung gemäß dem Leistungsniveau „Standard AHS“ oder eine Beurteilung gemäß dem Leistungsniveau „Standard“ nicht schlechter als mit „Befriedigend“ voraus. Aufnahmsbewerberinnen und Aufnahmsbewerber der Mittelschule haben aus jenen leistungsdifferenzierten Pflichtgegenständen, in denen die vorstehenden Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Ebenso haben Aufnahmsbewerberinnen und Aufnahmsbewerber der 8. Stufe der Volksschule eine Aufnahmsprüfung abzulegen. Eine Aufnahmsprüfung entfällt nach erfolgreichem Abschluss der 1. Klasse einer berufsbildenden mittleren Schule oder der Polytechnischen Schule auf der 9. Schulstufe.
 (2) Soweit im folgenden die erfolgreiche Ablegung der Lehrabschlußprüfung vorgeschrieben ist, ist dieser der Abschluß einer Schule gleichzusetzen, der gemäß § 28 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, die Lehrabschlußprüfung ersetzt.
 
 ## § 55a
@@ -934,16 +936,15 @@ Berufsbildende höhere Schulen sind:
 - f) Sonderformen der in lit. a bis e genannten Arten.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40182178","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 68","id":"NOR40212174","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Aufnahmsvoraussetzungen**
 § 68. (1) Voraussetzung für die Aufnahme in eine berufsbildende höhere Schule ist
-- 1. der erfolgreiche Abschluß der 4. Klasse der Hauptschule, wobei das Jahreszeugnis für diese Klasse in den leistungsdifferenzierten Pflichtgegenständen in der höchsten Leistungsgruppe eine positive Beurteilung oder in der mittleren Leistungsgruppe keine schlechtere Beurteilung als „Gut“ enthält; die Beurteilung eines leistungsdifferenzierten Pflichtgegenstandes in der mittleren Leistungsgruppe mit „Befriedigend“ steht der Aufnahme nicht entgegen, sofern die Klassenkonferenz feststellt, daß der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der berufsbildenden höheren Schule genügen wird, oder
-- 2. der erfolgreiche Abschluß der Polytechnischen Schule auf der 9. Schulstufe oder
-- 2a. der erfolgreiche Abschluss der 1. Klasse einer mittleren Schule oder
-- 3. der erfolgreiche Abschluß der vierten oder einer höheren Klasse der allgemeinbildenden höheren Schule oder
-- 4. der erfolgreiche Abschluss der 4. Klasse der Neuen Mittelschule und die Berechtigung zum Übertritt in eine höhere Schule; diese liegt vor, wenn das Jahreszeugnis ausweist, dass der Schüler in allen differenzierten Pflichtgegenständen das Bildungsziel der Vertiefung erreicht hat, oder – sofern dies auf (nur) einen differenzierten Pflichtgegenstand nicht zutrifft – die Klassenkonferenz der Neuen Mittelschule feststellt, dass der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen einer höheren Schule genügen wird; dabei hat die Klassenkonferenz die Beurteilungen in den übrigen Unterrichtsgegenständen sowie die ergänzende differenzierende Leistungsbeschreibung (gemäß § 22 Abs. 1a des Schulunterrichtsgesetzes) zu berücksichtigen.
-Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, die die vorstehenden Voraussetzungen in den leistungsdifferenzierten Pflichtgegenständen nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Aufnahmsvoraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Aufnahmsbewerber mit dem erfolgreichen Abschluß der 8. Stufe der Volksschule haben in Deutsch, Mathematik und Lebender Fremdsprache eine Aufnahmsprüfung abzulegen. Aufnahmsbewerber der Neuen Mittelschule, die die Berechtigung zum Übertritt in eine höhere Schule nicht aufweisen, haben aus jenen differenzierten Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Eine Aufnahmsprüfung entfällt bei den Sonderformen für Berufstätige, Kollegs und Aufbaulehrgängen.
+- 1. der erfolgreiche Abschluss der 4. Klasse der Mittelschule und in allen leistungsdifferenzierten Pflichtgegenständen eine Beurteilung gemäß dem Leistungsniveau „Standard AHS“ oder eine Beurteilung gemäß dem Leistungsniveau „Standard“ nicht schlechter als „Gut“ oder
+- 2. der erfolgreiche Abschluss der Polytechnischen Schule auf der 9. Schulstufe oder
+- 3. der erfolgreiche Abschluss der 1. Klasse einer berufsbildenden mittleren Schule oder
+- 4. der erfolgreiche Abschluss der 4. oder einer höheren Klasse der allgemeinbildenden höheren Schule.
+Aufnahmsbewerberinnen und Aufnahmsbewerber der Mittelschule haben aus jenen leistungsdifferenzierten Pflichtgegenständen, in denen die Voraussetzungen gemäß Z 1 nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Aufnahmsbewerberinnen und Aufnahmsbewerber mit dem erfolgreichen Abschluss der 8. Stufe der Volksschule haben in Deutsch, Mathematik und Lebender Fremdsprache eine Aufnahmsprüfung abzulegen. Eine Aufnahmsprüfung entfällt bei den Sonderformen für Berufstätige, Kollegs und Aufbaulehrgängen.
 (2) An berufsbildenden höheren Schulen mit besonderen Anforderungen in künstlerischer oder pädagogischer Hinsicht ist durch eine Eignungsprüfung festzustellen, ob die Aufnahmsbewerberin oder der Aufnahmsbewerber den Anforderungen der zu vermittelnden Berufsausbildung in künstlerischer bzw. pädagogischer Hinsicht entspricht.
 
 ## § 68a
@@ -1402,6 +1403,19 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 - 1. § 128d samt Überschrift tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 79 Abs. 1 Z 1a tritt mit 1. September 2021 in Kraft.
 
+## § 131a
+<!-- {"label":"§ 131a","id":"NOR40212199","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+
+**Einrichtung von Modellregionen**
+§ 131a. (1) Zum Zweck der Erprobung von Maßnahmen, möglichst alle in einer Region (Modellregion) wohnhaften schulpflichtigen Kinder, unabhängig von deren sozioökonomischen/soziodemografischen Hintergründen unter denselben organisatorischen und pädagogischen Rahmenbedingungen bestmöglich zu fördern, können in den Bundesländern Modellregionen unter Beteiligung öffentlicher Mittelschulen, Unterstufen allgemein bildender höherer Schulen sowie Sonderschulen eingerichtet werden. In Modellregionen dürfen höchstens 15 Prozent aller Schülerinnen und Schüler der 5. bis 8. Schulstufe und höchstens 15 Prozent aller Standorte der jeweils oben genannten Schularten des Bundesgebietes erfasst sein. Weiters dürfen je Bundesland höchstens 5 000 Schülerinnen und Schüler der als Unterstufe der allgemein bildenden höheren Schule geführten Schulen in Modellregionen erfasst sein.
+(2) Der Modellregion hat ein Bildungsplan zu Grunde zu liegen, der ein Lehrpersonalressourcenkonzept, ein organisatorisches Konzept, ein pädagogisches Konzept, ein umfassendes wissenschaftliches Begleitkonzept, ein Sprachförderkonzept, ein Schulpartnerschaftskonzept sowie, unter Einbeziehung einer Vergleichsregion im Regelschulwesen, ein Evaluationskonzept zu enthalten hat. Das Lehrpersonalressourcenkonzept der Schulen der Modellregion hat sich an den für die jeweilige an der Modellregion beteiligten Schularten geltenden Grundsätzen und Parametern sowie den Maßgaben des § 8a Schulorganisationsgesetz zu orientieren. Der Bildungsplan ist durch die Bildungsdirektion zu erstellen. Die näheren Bestimmungen zur Erstellung des Bildungsplanes sind durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung mit Verordnung zu erlassen. Der Bildungsplan ist in den Schulen der Modellregion durch Anschlag während eines Monats kundzumachen und anschließend bei den betreffenden Schulleitungen zu hinterlegen; auf Verlangen ist Schülerinnen und Schülern sowie Erziehungsberechtigten Einsicht zu gewähren.
+(3) Soweit bei der Einrichtung von Modellregionen die äußere Organisation von öffentlichen Pflichtschulen, die in die Zuständigkeit der Länder fällt, berührt wird, bedarf es einer vorherigen Vereinbarung zwischen dem Bund und dem betreffenden Bundesland. Vor der Einrichtung der Modellregion sind die Schulforen bzw. Schulgemeinschaftsausschüsse bzw. Schulclusterbeiräte zu hören.
+(4) Die Erziehungsberechtigten aller Schülerinnen und Schüler sowie die Lehrerinnen und Lehrer der für die Einbeziehung in eine Modellregion geplanten Schulen sind durch die zuständige Bildungsdirektion über die beabsichtigte Einrichtung einer Modellregion schriftlich zu informieren.
+(5) Eine Schule darf nur dann in eine Modellregion einbezogen werden, wenn die Erziehungsberechtigten der Schülerinnen und Schüler sowie die Lehrerinnen und Lehrer der betreffenden Schule der Einbeziehung jeweils mit der einfachen Mehrheit der abgegebenen gültigen Stimmen zustimmen. Damit der Beschluss Gültigkeit hat, müssen die Erziehungsberechtigten von mehr als einem Drittel der Schülerinnen und Schüler zugestimmt haben sowie mindestens zwei Drittel der Lehrerinnen und Lehrer an der Beschlussfassung teilgenommen haben. Die Beschlussfassung der Lehrerinnen und Lehrer hat im Rahmen einer Lehrerkonferenz (Schulkonferenz) gemäß § 57 des Schulunterrichtsgesetzes zu erfolgen.
+(6) Die Einrichtung erfolgt durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung auf Antrag der Bildungsdirektion und hat alle Klassen der 5. bis 8. Schulstufe der Schulen in der Modellregion zu umfassen. Die Einführung erfolgt in der jeweiligen Modellregion jahrgangsmäßig aufsteigend, beginnend mit der 5. Schulstufe.
+(7) Die Einbeziehung von Privatschulen mit gesetzlich geregelter Schulartbezeichnung in eine Modellregion ist auf Antrag des Schulerhalters möglich.
+(8) Eine Evaluierung der jeweiligen Modellregion hat laufend, jedenfalls aber im siebten des auf die Einrichtung der Modellregion folgenden Schuljahres durch eine vom zuständigen Regierungsmitglied einzurichtende Evaluierungskommission zu erfolgen. Die Evaluierungskommission ist in Ausübung ihrer Tätigkeit selbständig, unabhängig und an keine Weisungen gebunden. Als Mitglieder der Evaluierungskommission sind je zwei Expertinnen bzw. Experten aus den Verwaltungsbereichen „Bildung“ sowie „Wissenschaft und Forschung“ des Bundesministeriums für Bildung, Wissenschaft und Forschung durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung zu bestellen. Die Evaluierungskommission hat einen Evaluierungsbericht zu erstellen, der sodann vom zuständigen Regierungsmitglied als Bericht dem Nationalrat vorzulegen ist.
+
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40216785","since":"2019-08-01"} -->
 
@@ -1448,7 +1462,7 @@ Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung je
 Am Öffentlichen Gymnasium der Stiftung Theresianische Akademie in Wien darf in der 6. bis 8. Klasse eine dritte lebende Fremdsprache als Pflichtgegenstand geführt werden.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40212015","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"Art. 5","id":"NOR40212016","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Artikel V**
 **(Anm.: aus BGBl. Nr. 323/1975, zu BGBl. Nr. 242/1962)**
