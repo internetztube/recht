@@ -285,12 +285,12 @@ Im Zeitpunkte des Inkrafttretens dieses Bundesgesetzes bestehende Privatschulen,
 (2) Die im Abs. 1 genannten Schulen gelten als mit dem Öffentlichkeitsrecht im Sinne dieses Bundesgesetzes ausgestattet.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40204184","since":"2018-09-01","amended_by":"BGBl. I Nr. 43/2018"} -->
+<!-- {"label":"§ 27","id":"NOR40225184","since":"2020-09-01","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **§ 27.**
 (1) Bereits vor Inkrafttreten dieses Bundesgesetzes vom Bund an Privatschulen gewährte Subventionen zum Personalaufwand, die in diesem Zeitpunkt noch aufrecht sind, sowie im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Verträge über die Subventionierung von Privatschulen werden durch dieses Bundesgesetz nicht berührt. Diese Subventionen sind jedoch auf Subventionen nach diesem Bundesgesetz anzurechnen.
 (2) Für das Öffentliche Gymnasium der Stiftung „Theresianische Akademie“ in Wien hat der Bund als Subvention weiterhin den gesamten Personalaufwand für Lehrer einschließlich des Direktors durch Zuweisung von Bundeslehrern oder Bundesvertragslehrern an diese Schule unter Bedachtnahme auf die Bestimmung des § 21 Abs. 3 zweiter Satz zu gewähren.
-(3) Bei Führung einer privaten Hauptschule als private Neue Mittelschule ist vom Fortbestand der Schule auszugehen. Für diese private Hauptschule bestehende Bescheide und Bewilligungen erstrecken sich auf die private Neue Mittelschule.
+(3) Bei Führung einer privaten Hauptschule als private Neue Mittelschule ist vom Fortbestand der Schule auszugehen. Für diese private Hauptschule bestehende Bescheide und Bewilligungen erstrecken sich auf die private Neue Mittelschule. Gleiches gilt für die Überleitung der privaten Hauptschule oder der privaten Neuen Mittelschule in eine private Mittelschule.
 (4) Bei Führung
 - 1. einer privaten Haushaltungsschule als private einjährige Fachschule für wirtschaftliche Berufe,
 - 2. einer privaten Hauswirtschaftsschule als private zweijährige Fachschule für wirtschaftliche Berufe,
@@ -300,6 +300,7 @@ Im Zeitpunkte des Inkrafttretens dieses Bundesgesetzes bestehende Privatschulen,
 - 6. eines privaten Lehrgangs zur Ausbildung von Erziehern zu Sondererziehern als privaten Lehrgang für Inklusive Sozialpädagogik
 ist vom Fortbestand der Schule auszugehen. Für diese privaten Schulen bestehende Bescheide und Bewilligungen erstrecken sich auf die private Schule gemäß der gesetzlichen Neubezeichnung.
 (5) Bei der Errichtung von Schulclustern durch die Schulerhalter bleibt der Bestand der einzelnen Schulen schulrechtlich unberührt. § 11 Abs. 2 lit. b gilt für die Leiterin oder den Leiter eines Schulclusters mit der Maßgabe, dass sie bzw. er die Lehrbefähigung für die Schulart einer der am Schulcluster beteiligten Schulen besitzt.
+(6) § 128d SchOG ist sinngemäß auf die vom Verein „Wiener Sängerknaben“ erhaltene Privatschule ab der 5. Schulstufe anwendbar. § 128d Abs. 1 Z 2 sowie Abs. 2 Z 3 SchOG sind keine zwingenden Errichtungsvoraussetzungen.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR40204187","since":"2018-09-01","amended_by":"BGBl. I Nr. 43/2018"} -->
