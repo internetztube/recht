@@ -1603,22 +1603,22 @@ an Dienstleistung entfallen.
 (6) Während der Dauer einer Ausbildungsphase gemäß § 40 Abs. 2 Z 2 lit. d gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40220546","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 46a","id":"NOR40230352","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 46a. (1) Einer Vertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
 - 1. Mentoring (§ 39a),
 - 2. Bildungsberatung (Abs. 2),
 - 3. Berufsorientierungskoordination (Abs. 3),
-- 4. Lerndesign Neue Mittelschule (Abs. 4),
+- 4. Lerndesign Mittelschule (Abs. 4),
 - 5. Sonder- und Heilpädagogik (Abs. 5),
 - 6. Praxisschulunterricht (Abs. 6).
 (2) Die mit der Funktion Bildungsberatung beauftragte Vertragslehrperson hat über Bildungswege und Weiterbildungsmöglichkeiten zu informieren und bei Lern- und Verhaltensschwierigkeiten zu beraten und Hilfe zu vermitteln.
 (3) Die mit der Funktion Berufsorientierungskoordination beauftragte Vertragslehrperson hat die Erstellung eines Maßnahmenkataloges zu Information, Beratung und Orientierung für Bildung und Beruf (7. und 8. Schulstufe) und dessen standortbezogene Umsetzung, insbesondere hinsichtlich der Realbegegnungen, zu koordinieren.
-(4) Die mit der Funktion Lerndesign Neue Mittelschule beauftragte Vertragslehrperson hat in Abstimmung mit der Schulleitung die Umsetzung der neuen Lernkultur in Bezug auf die Differenzierungselemente (§ 31a Abs. 2 Z 1 bis 7 SchUG), die Individualisierung des Unterrichts zu koordinieren und die Team- und Kooperationskultur zu fördern.
+(4) Die mit der Funktion Lerndesign Mittelschule beauftragte Vertragslehrperson hat in Abstimmung mit der Schulleitung die Umsetzung der neuen Lernkultur in Bezug auf die Differenzierungselemente (§ 31a Abs. 2 Z 1 bis 7 SchUG), die Individualisierung des Unterrichts zu koordinieren und die Team- und Kooperationskultur zu fördern.
 (5) Eine Betrauung mit der Funktion Sonder- und Heilpädagogik liegt vor, wenn die Vertragslehrperson zu Unterrichtstätigkeiten in Bezug auf Schülerinnen und Schüler mit sonderpädagogischem Förderbedarf oder von körper- und sinnesbehinderten Schülerinnen und Schülern herangezogen wird.
 (6) Eine Betrauung mit der Funktion Praxisschulunterricht liegt vor, wenn die Vertragslehrperson an einer der Pädagogischen Hochschule eingegliederten Praxisschule zur Erteilung praxisschulmäßigen Unterrichts herangezogen wird.
-(7) Die Anzahl der Vertragslehrpersonen, die an der Schule mit der Funktion Bildungsberatung (Abs. 2), Berufsorientierungskoordination (Abs. 3) und Lerndesign Neue Mittelschule (Abs. 4) betraut werden dürfen, ist unter Bedachtnahme auf die Zahl der zu betreuenden Schülerinnen und Schüler und auf mit entsprechenden Aufgaben betraute Lehrkräfte, die den Bestimmungen dieses Abschnittes nicht unterliegen, durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
+(7) Die Anzahl der Vertragslehrpersonen, die an der Schule mit der Funktion Bildungsberatung (Abs. 2), Berufsorientierungskoordination (Abs. 3) und Lerndesign Mittelschule (Abs. 4) betraut werden dürfen, ist unter Bedachtnahme auf die Zahl der zu betreuenden Schülerinnen und Schüler und auf mit entsprechenden Aufgaben betraute Lehrkräfte, die den Bestimmungen dieses Abschnittes nicht unterliegen, durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
 (8) Die Dienstzulage gemäß Abs. 1 Z 1 beträgt für die Betreuung
 - 1. einer Vertragslehrperson in der Induktionsphase 103,6 €,
 - 2. von zwei Vertragslehrpersonen in der Induktionsphase 137,9 € und
@@ -3692,10 +3692,10 @@ bei der Anwendung des § 15 als Vertragsbedienstete, die eine Hochschulbildung g
 § 90g. § 64a des Gehaltsgesetzes ist auf Lehrer an Volksschulen und Religionslehrer an Volksschulen des Entlohnungsschemas I L der Entlohnungsgruppe l 2a 2 mit der Maßgabe anzuwenden, daß an die Stelle der angeführten Verwendungsgruppen die gemäß § 90d Abs. 2 entsprechenden Entlohnungsgruppen treten.
 
 ## § 90h
-<!-- {"label":"§ 90h","id":"NOR40212532","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 90h","id":"NOR40230537","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Einreihung in das Entlohnungsschema II L**
-§ 90h. (1) Eine Einreihung in das Entlohnungsschema II L ist für Vertragslehrer vorgesehen, die ausschließlich in nicht gesicherter Verwendung stehen. Ebenso sind Vertragslehrer an Volksschulen, Neuen Mittelschulen, Sonderschulen, an Polytechnischen Schulen und an Berufsschulen, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
+§ 90h. (1) Eine Einreihung in das Entlohnungsschema II L ist für Vertragslehrer vorgesehen, die ausschließlich in nicht gesicherter Verwendung stehen. Ebenso sind Vertragslehrer an Volksschulen, Mittelschulen, Sonderschulen, an Polytechnischen Schulen und an Berufsschulen, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
 (2) Als nicht gesicherte Verwendung gelten
 - 1. Verwendung zur Vertretung einer konkret bestellten Person (konkret bestellter Personen),
 - 2. Verwendung im Rahmen eines Schulversuches, wenn dessen Änderung oder Wegfall zu einem Entfall von Werteinheiten oder zum Entfall von Stunden eines bestimmten Unterrichtsgegenstandes führen kann,
@@ -3780,27 +3780,27 @@ bei der Anwendung des § 15 als Vertragsbedienstete, die eine Hochschulbildung g
 | l 3 | 990,0 |
 
 ## § 90p
-<!-- {"label":"§ 90p","id":"NOR40220585","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 90p","id":"NOR40230539","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 § 90p. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
-- 1. Fremdsprachlehrern an Neuen Mittelschulen und Polytechnischen Schulen,
+- 1. Fremdsprachlehrern an Mittelschulen und Polytechnischen Schulen,
 - 2. Musiklehrern an mittleren und höheren Schulen sowie an den Akademien mit der Lehrbefähigungsprüfung (Staatsprüfung) aus Gesang,
-- 3. Lehrern für Werkerziehung an Neuen Mittelschulen, Sonderschulen oder Polytechnischen Schulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
+- 3. Lehrern für Werkerziehung an Mittelschulen, Sonderschulen oder Polytechnischen Schulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
 - 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Übungsschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen.
 (2) Vertragslehrern des Entlohnungsschemas II L, die auf den in Abs. 1 Z 3 und 4 angeführten Arbeitsplätzen verwendet werden und die auch die dort angeführte Befähigung aufweisen, gebührt eine Dienstzulage auch dann, wenn sie der Entlohnungsgruppe l 2b 1 angehören. Die Dienstzulage beträgt für jede Jahreswochenstunde
 in der Entlohnungsgruppe l 3 ..................... 68,4 €,
 in der Entlohnungsgruppe l 2b 1 .................. 20,9 €.
 In der Entlohnungsgruppe l 3 erhöht sich diese Dienstzulage bei den in Abs. 1 Z 1 genannten Fremdsprachlehrern an Polytechnischen Schulen und bei den in Abs. 1 Z 3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 25,4 € jährlich. In der Entlohnungsgruppe l 2b 1 erhöht sich die im zweiten Satz angeführte Dienstzulage bei den in Abs. 1 Z 3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 7,8 € jährlich.
-(3) Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Neuen Mittelschulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 46,3 € jährlich. Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 83,9 € jährlich.
+(3) Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Mittelschulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 46,3 € jährlich. Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 83,9 € jährlich.
 (4) Vertragslehrern des Entlohnungsschemas II L
-- 1. der Entlohnungsgruppe l 2a 1, die, ohne die Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2a 2 zu erfüllen, an Neuen Mittelschulen, Sonderschulen, Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 46,3 € jährlich;
-- 2. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 2 zu erfüllen, an Neuen Mittelschulen oder Sonderschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 46,3 € jährlich;
+- 1. der Entlohnungsgruppe l 2a 1, die, ohne die Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2a 2 zu erfüllen, an Mittelschulen, Sonderschulen, Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 46,3 € jährlich;
+- 2. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 2 zu erfüllen, an Mittelschulen oder Sonderschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 46,3 € jährlich;
 - 3. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 83,9 € jährlich.
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 119/2002)
 (5) Für jede Jahreswochenstunde gebührt eine Dienstzulage von 31,0 € jährlich:
 - 1. Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die, ohne die im Abs. 1 Z 3 oder 4 angeführten Befähigungen aufzuweisen, in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden, und
-- 2. Religionslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die an Neuen Mittelschulen, Sonderschulen oder Polytechnischen Schulen verwendet werden;
+- 2. Religionslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die an Mittelschulen, Sonderschulen oder Polytechnischen Schulen verwendet werden;
 die Dienstzulage erhöht sich bei den an Polytechnischen Schulen verwendeten Vertragslehrern um 25,4 €. Der erste Satz ist auf Vertragslehrer der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die die gemäß § 90m Abs. 2 auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG 1979 ausschließlich nach Z 26.2 lit. b oder Z 26.8 in der gemäß § 248a Abs. 1 BDG 1979 anzuwendenden Fassung dieser Anlage erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 9,9 € und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 7,8 € beträgt; Abs. 4 ist auf diese Lehrer nicht anzuwenden.
 (6) Vertragslehrern des Entlohnungsschemas II L an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt, wenn sie den Unterricht tatsächlich in beiden Sprachen zu erteilen haben, für die Dauer dieser Verwendung für jede Jahreswochenstunde eine Dienstzulage von 51,9 € jährlich.
 (7) Vertragslehrern des Entlohnungsschemas II L im Sinne des § 16a Z 3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs. 6 auf sie nicht anzuwenden ist, für jede Jahreswochenstunde eine Dienstzulage von 10,9 € jährlich.
@@ -3811,7 +3811,7 @@ jährlich.
 (9) Vertragslehrern des Entlohnungsschemas II L an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung für jede Jahreswochenstunde eine Dienstzulage von 88,3 € jährlich.
 
 ## § 90q
-<!-- {"label":"§ 90q","id":"NOR40220586","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 90q","id":"NOR40230541","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 90q. (1) An Polytechnischen Schulen gebührt Vertragslehrern des Entlohnungsschemas II L, die in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache leistungsdifferenzierten Unterricht erteilen, für die Dauer dieser Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
 - 1. 818,0 €, wenn sie in einer Schülergruppe oder Klasse,
@@ -3819,10 +3819,10 @@ jährlich.
 im selben Unterrichtsgegenstand,
 - 3. 1 227,5 €, wenn sie in zwei oder mehr Schülergruppen oder Klassen in verschiedenen Unterrichtsgegenständen
 leistungsdifferenzierten Unterricht erteilen.
-(1a) An Neuen Mittelschulen gebührt Vertragslehrpersonen der Entlohnungsgruppen l 2a des Entlohnungsschemas II L, die in den Pflichtgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache Unterricht erteilen, für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt jährlich
+(1a) An Mittelschulen gebührt Vertragslehrpersonen der Entlohnungsgruppen l 2a des Entlohnungsschemas II L, die in den Pflichtgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache Unterricht erteilen, für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt jährlich
 - 1. 818,0 €, wenn sie einen dieser Gegenstände in einer Klasse im vollen oder überwiegenden Ausmaß der dafür in der Stundentafel des von der Bundesministerin oder vom Bundesminister verordneten Lehrplans vorgesehenen Anzahl an Wochenstunden unterrichten,
 - 2. 1 022,1 €, wenn sie denselben Gegenstand in mehreren Klassen oder mehrere dieser Gegenstände in einer Klasse oder in mehreren Klassen jeweils im vollen oder überwiegenden Ausmaß der dafür in der Stundentafel des von der Bundesministerin oder vom Bundesminister verordneten Lehrplans vorgesehenen Anzahl an Wochenstunden unterrichten.
-Für die an Neuen Mittelschulen für Kinder mit sonderpädagogischem Förderbedarf zusätzlich eingesetzten Lehrpersonen gelten Z 1 und 2 mit folgender Maßgabe: die Zulage gemäß Z 1 gebührt auch dann, wenn sie in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache insgesamt mindestens drei Wochenstunden unterrichten; die Zulage gemäß Z 2 gebührt auch dann, wenn sie in den genannten Gegenständen mindestens insgesamt sechs Wochenstunden unterrichten. Abs. 1a findet ferner auf Vertragslehrpersonen der Entlohnungsgruppen l 2a an nach dem Lehrplan der Neuen Mittelschule geführten Sonderschulen Anwendung, soweit diese nach dem Lehrplan der Neuen Mittelschule unterrichten.
+Für die an Mittelschulen für Kinder mit sonderpädagogischem Förderbedarf zusätzlich eingesetzten Lehrpersonen gelten Z 1 und 2 mit folgender Maßgabe: die Zulage gemäß Z 1 gebührt auch dann, wenn sie in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache insgesamt mindestens drei Wochenstunden unterrichten; die Zulage gemäß Z 2 gebührt auch dann, wenn sie in den genannten Gegenständen mindestens insgesamt sechs Wochenstunden unterrichten. Abs. 1a findet ferner auf Vertragslehrpersonen der Entlohnungsgruppen l 2a an nach dem Lehrplan der Mittelschule geführten Sonderschulen Anwendung, soweit diese nach dem Lehrplan der Mittelschule unterrichten.
 (2) Vertragslehrern des Entlohnungsschemas II L, die an Berufsschulen in den leistungsdifferenzierten Pflichtgegenständen im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts unterrichten, gebührt für die Dauer der Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
 - 1. 818,0 €, wenn sie in einer oder zwei,
 - 2. 1 022,1 €, wenn sie in drei oder vier,
