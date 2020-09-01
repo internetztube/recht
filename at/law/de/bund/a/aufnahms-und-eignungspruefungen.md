@@ -13,7 +13,7 @@ language_status: "official"
 # Aufnahms- und Eignungsprüfungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40223813","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40223819","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **1. ABSCHNITT**
 **Allgemeine Bestimmungen**
@@ -107,7 +107,7 @@ geeignet ist. Die Arbeitszeit darf insgesamt vier Stunden nicht überschreiten.
 - 2. mündliche Prüfungen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12127025","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+<!-- {"label":"§ 16","id":"NOR40223814","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Prüfungsgebiete der Aufnahmsprüfung**
 § 16. (1) Im Rahmen der Aufnahmsprüfung ist eine schriftliche Prüfung abzulegen:
@@ -115,7 +115,7 @@ geeignet ist. Die Arbeitszeit darf insgesamt vier Stunden nicht überschreiten.
 - 2. in Lebender Fremdsprache,
 - 3. in Mathematik.
 Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist im jeweiligen Prüfungsgebiet eine mündliche Prüfung abzulegen.
-(2) Die Aufgaben für die schriftliche und die mündliche Prüfung gemäß Abs. 1 sind für die berufsbildenden mittleren Schulen dem Bereich des Lehrstoffes der II. Leistungsgruppe der 4. Klasse der Hauptschule, für die berufsbildenden höheren Schulen dem Bereich des Lehrstoffes der I. Leistungsgruppe der 4. Klasse der Hauptschule zu entnehmen.
+(2) Die Aufgaben für die schriftliche und die mündliche Prüfung gemäß Abs. 1 sind für die berufsbildenden mittleren Schulen sowie berufsbildenden höheren Schulen dem Lehrstoff der 4. Klasse der Mittelschule zu entnehmen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40192741","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
@@ -255,7 +255,7 @@ Die Arbeitszeit hat 15 bis 30 Minuten zu betragen.
 - 2. mündliche Prüfungen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12127033","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+<!-- {"label":"§ 31","id":"NOR40223815","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Prüfungsgebiete der Aufnahmsprüfung**
 § 31. (1) Im Rahmen der Aufnahmsprüfung ist eine schriftliche Prüfung abzulegen:
@@ -264,7 +264,7 @@ Die Arbeitszeit hat 15 bis 30 Minuten zu betragen.
 - 3. in Mathematik.
 Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist im jeweiligen Prüfungsgebiet eine mündliche Prüfung abzulegen.
 (2) Im Rahmen der Aufnahmsprüfung ist jeweils eine mündliche Prüfung in den nicht in Abs. 1 genannten Unterrichtsgegenständen, ausgenommen Leibesübungen und Werkerziehung, abzulegen.
-(3) Die Aufgaben für die schriftliche und die mündliche Prüfung gemäß Abs. 1 sind dem Bereich des Lehrstoffes der I. Leistungsgruppe der 4. Klasse der Hauptschule zu entnehmen. Die Aufgaben für die mündliche Prüfung gemäß Abs. 2 sind dem Lehrstoff der 4. Klasse der Hauptschule zu entnehmen, wobei Aufgabenstellungen mit gehobenem Schwierigkeitsgrad zu wählen sind.
+(3) Die Aufgaben für die schriftliche und die mündliche Prüfung gemäß Abs. 1 sowie die Aufgaben der mündlichen Prüfung gemäß Abs. 2 sind dem Lehrstoff der 4. Klasse der Mittelschule zu entnehmen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12119920","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
@@ -329,7 +329,7 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 § 40. Die erfolgreiche Ablegung einer Aufnahmsprüfung gemäß § 30 und § 31 Abs. 1 gilt als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren (einschließlich der Forstfachschule) und höheren Schulen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40223816","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 41","id":"NOR40223820","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **7. ABSCHNITT**
 **Eignungsprüfung an allgemeinbildenden höheren Schulen, Neuen Mittelschulen unter besonderer Berücksichtigung der musischen Ausbildung**
@@ -372,7 +372,7 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 (2) Das Zeugnisformular für das Zeugnis über die Eignungsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 1 zu gestalten.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40223817","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 46","id":"NOR40223821","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **8. ABSCHNITT**
 **Eignungsprüfung an allgemeinbildenden höheren Schulen, Neuen Mittelschulen unter besonderer Berücksichtigung der sportlichen Ausbildung (einschließlich der Neuen Skimittelschulen)**
