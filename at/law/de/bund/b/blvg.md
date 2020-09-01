@@ -21,7 +21,7 @@ language_status: "official"
 (3) Dieses Bundesgesetz findet überdies auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer (Bundeslehrer), die an Schulen im Ausland mit Ausnahme der Universitäten sowie an Schülerheimen im Ausland verwendet werden, Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40139750","since":"2013-09-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40229433","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Ausmaß der Lehrverpflichtung**
 § 2. (1) Das Ausmaß der Lehrverpflichtung der Lehrer (Erzieher) beträgt 20 Wochenstunden. Die Unterrichtsstunden in den einzelnen Unterrichtsgegenständen sind auf die Lehrverpflichtung mit folgenden Werteinheiten je Wochenstunde anzurechnen:
@@ -43,15 +43,15 @@ language_status: "official"
 (8) Die Lehrer sind nach Möglichkeit im vollen Ausmaß ihrer Lehrverpflichtung zur Unterrichtserteilung heranzuziehen.
 (9) Im Rahmen der Supplierreserve einer Praxisschule tätige Lehrer haben abwesende Lehrer der Praxisschule zu vertreten, soweit nicht der Leiter gemäß § 3 Abs. 7 zweiter Satz zur Vertretung verpflichtet ist. Wird der Lehrer nicht in dem Ausmaß zur Vertretung herangezogen, das dem Prozentsatz seiner Lehrverpflichtung entspricht, mit dem er der Supplierreserve zugewiesen ist, hat er in dem auf diesen Prozentsatz fehlenden Ausmaß seiner Arbeitszeit im Rahmen der Ausbildungsorganisation, primär an der Organisation der schulpraktischen Ausbildung, mitzuarbeiten. Diese Mitarbeit ist dabei für je zwei tatsächlich aufgewendete Arbeitsstunden mit einer Werteinheit auf die Lehrverpflichtung anzurechnen.
 (10) Die Bildung einer Supplierreserve an Praxisschulen im Sinne des Abs. 9 ist, soweit es die Aufrechterhaltung des praxisschulmäßigen Unterrichtes zwingend erfordert, bis zu jener Zahl von Werteinheiten zulässig, die sich ergibt aus
-- 1. 7% der an der Praxisvolksschule oder 6% der an der Praxishauptschule für die Unterrichtserteilung vorgesehenen Werteinheiten und
-- 2. - sofern nicht ein eigener Abteilungsleiter für die schulpraktische Ausbildung bestellt ist
+- 1. 7% der an der Praxisvolksschule oder 6% der an der Praxismittelschule für die Unterrichtserteilung vorgesehenen Werteinheiten und
+- 2. – sofern nicht ein eigener Abteilungsleiter für die schulpraktische Ausbildung bestellt ist –
 2,00 Werteinheiten bei bis zu 50 Studierenden,
 2,75 Werteinheiten bei 51 bis 100 Studierenden,
 3,50 Werteinheiten bei 101 bis 150 Studierenden,
 4,25 Werteinheiten bei 151 bis 200 Studierenden,
 5,00 Werteinheiten bei 201 bis 250 Studierenden,
-5,75 Werteinheiten bei 251 bis 300 Studierenden und
-6,50 Werteinheiten bei über 300 Studierenden des betreffenden Diplomstudiums, die im jeweiligen Studienjahr schulpraktische Studien absolvieren.
+5,75 Werteinheiten bei 251 bis 300 Studierenden und6
+,50 Werteinheiten bei über 300 Studierenden des betreffenden Diplomstudiums, die im jeweiligen Studienjahr schulpraktische Studien absolvieren.
 (11) Die Bildung der Supplierreserve an Praxisschulen hat in der Weise zu erfolgen, daß jeweils ein Prozentsatz der Lehrverpflichtung eines Lehrers oder mehrerer Lehrer der Supplierreserve zugewiesen wird. Werteinheiten gemäß Abs. 10 Z 1 sind, sofern nicht § 3 Abs. 7 zweiter Satz anzuwenden ist, vorrangig für Supplierungen an der Praxisschule zu verwenden.
 (12) Im Rahmen der Zuweisung zur Mitverwendung an einer (privaten) Pädagogischen Hochschule außerhalb der Praxisschule, an einem privaten Studiengang, Hochschullehrgang oder Lehrgang ist für 32 Lehrveranstaltungsstunden, die an der Pädagogischen Hochschule im Zeitraum 1. September bis 31. August des Folgejahres zu erbringen sind, eine Wochenstunde der Lehrverpflichtungsgruppe I für das jeweilige Schuljahr auf die Erfüllung der Lehrverpflichtung anzurechnen. Aus Anlass der Abhaltung und des Unterbleibens der Abhaltung solcher Lehrveranstaltungsstunden ist § 61 Abs. 5 und 8 GehG nicht anzuwenden.
 (13) Soweit im Rahmen der Zuweisung zur Mitverwendung an einer Pädagogischen Hochschule aus besonderen Gründen die Wahrnehmung von Aufgaben gemäß § 200d Abs. 2 Z 2 bis 6 BDG 1979 oder § 48g Abs. 2 Z 2 bis 6 VBG vorgesehen ist, sind je Werteinheit 80 Arbeitsstunden für die Diensteinteilung zu berücksichtigen.
@@ -62,7 +62,7 @@ language_status: "official"
 § 2a. Das Ausmaß der Lehrverpflichtung der Schulcluster-Leitung vermindert sich nach Maßgabe der Zuweisung gemäß § 207n Abs. 5 Z 1 BDG 1979.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40211739","since":"2019-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40229434","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 3. (1) Das Ausmaß der Lehrverpflichtung der Leiter der unter § 1 Abs. 1 fallenden Schulen und der Leiter der Bundeskonvikte vermindert sich je nach der Zuweisung dieser Schulen und Bundeskonvikte zu den Dienstzulagengruppen im Sinne des § 57 des Gehaltsgesetzes 1956, BGBl. Nr. 54. Das Ausmaß der Verminderung der Lehrverpflichtung des Leiters beträgt bei Zuweisung der Schule zur
 - a) Dienstzulagengruppe V 8 Wochenstunden,
@@ -81,7 +81,7 @@ language_status: "official"
 - 3. der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundeshandelsschule Wien III
 vermindert sich um je eine Wochenstunde der Lehrverpflichtungsgruppe I für jede ihnen unterstehende Klasse, höchstens jedoch um 14 Wochenstunden der Lehrverpflichtungsgruppe I.
 (6) Das Ausmaß der Lehrverpflichtung der Abteilungsvorstände, die nicht unter Abs. 5 fallen, und der Fachvorstände gemäß § 58 Abs. 1 Z 11 bis 13 des Gehaltsgesetzes 1956 vermindert sich um zwei Wochenstunden der Lehrverpflichtungsgruppe V und zusätzlich um je eine Wochenstunde der Lehrverpflichtungsgruppe V für jede ihnen unterstehende Klasse, höchstens jedoch um 18 Wochenstunden der Lehrverpflichtungsgruppe V.
-(7) Leiter von Pädagogischen Hochschulen eingegliederten Praxisschulen mit mehr als sieben Klassen sind von der Unterrichtserteilung befreit. Sie sind jedoch verpflichtet, an einer Praxisschule mit acht oder neun Klassen abwesende Praxisschullehrer bis zum Ausmaß von zwei Unterrichtsstunden sowie an einer Praxisschule mit zehn bis zwölf Klassen abwesende Praxisschullehrer bis zum Ausmaß von einer Unterrichtsstunde pro Woche zu vertreten. Hiefür gebührt ihnen abweichend von § 61 des Gehaltsgesetzes 1956 keine Vergütung. Die Unterrichtsverpflichtung des Leiters einer Praxisschule mit weniger als acht Klassen vermindert sich beim Leiter einer als Praxisschule eingerichteten Volksschule um eine Wochenstunde für die Leitung der Schule sowie um jeweils eine weitere Wochenstunde für jede an der Schule geführte Klasse sowie beim Leiter einer als Praxisschule eingerichteten Neuen Mittelschule um zwei Wochenstunden für die Leitung der Schule sowie um jeweils 1,5 weitere Wochenstunden für jede an der Schule geführte Klasse.
+(7) Leiter von Pädagogischen Hochschulen eingegliederten Praxisschulen mit mehr als sieben Klassen sind von der Unterrichtserteilung befreit. Sie sind jedoch verpflichtet, an einer Praxisschule mit acht oder neun Klassen abwesende Praxisschullehrer bis zum Ausmaß von zwei Unterrichtsstunden sowie an einer Praxisschule mit zehn bis zwölf Klassen abwesende Praxisschullehrer bis zum Ausmaß von einer Unterrichtsstunde pro Woche zu vertreten. Hiefür gebührt ihnen abweichend von § 61 des Gehaltsgesetzes 1956 keine Vergütung. Die Unterrichtsverpflichtung des Leiters einer Praxisschule mit weniger als acht Klassen vermindert sich beim Leiter einer als Praxisschule eingerichteten Volksschule um eine Wochenstunde für die Leitung der Schule sowie um jeweils eine weitere Wochenstunde für jede an der Schule geführte Klasse sowie beim Leiter einer als Praxisschule eingerichteten Mittelschule um zwei Wochenstunden für die Leitung der Schule sowie um jeweils 1,5 weitere Wochenstunden für jede an der Schule geführte Klasse.
 (8) Das Ausmaß der Lehrverpflichtung der Abteilungsvorstände an den Bildungsanstalten für Elementarpädagogik, an den Bildungsanstalten für Sozialpädagogik und an den Instituten für Sozialpädagogik beträgt die nachstehend angeführte Anzahl von Wochenstunden der Lehrverpflichtungsgruppe III:
 | Gruppenanzahl des Übungskindergartens (-horts) | Klassenanzahl der Bildungsanstalt |
 | bis 6 Klassen | 7 bis 10 Klassen | ab 11 Klassen |
