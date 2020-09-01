@@ -23,10 +23,10 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 142/1997)
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40223875","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 1a","id":"NOR40223878","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
 
 **Vertreter der Klassensprecher**
-§ 1a. (1) Für Volksschuloberstufen, für Neue Mittelschulen, für die 5. bis 8. Schulstufen der nach dem Lehrplan der Neuen Mittelschulen geführten Sonderschulen und für die Unterstufen der allgemein bildenden höheren Schulen sind je ein Vertreter der Klassensprecher und ein Stellvertreter zu wählen.
+§ 1a. (1) Für Volksschuloberstufen, für Mittelschulen, für die 5. bis 8. Schulstufen der nach dem Lehrplan der Mittelschulen geführten Sonderschulen und für die Unterstufen der allgemein bildenden höheren Schulen sind je ein Vertreter der Klassensprecher und ein Stellvertreter zu wählen.
 (2) Aktiv und passiv wahlberechtigt sind die Klassensprecher der betreffenden Schule, an allgemeinbildenden höheren Schulen die Klassensprecher der Unterstufe.
 
 ## § 2
