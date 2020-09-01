@@ -101,7 +101,7 @@ Wer im Sinne dieses Bundesgesetzes als Leiterin oder Leiter der zusammengefasste
 (4) Bundesbedienstete (ausgenommen Lehrlinge des Bundes) gehören im Sinne dieses Bundesgesetzes jener Dienststelle an, der sie zur dauernden Dienstleistung zugewiesen sind. Vom Dienst befreite, enthobene, vorübergehend einer anderen Dienststelle zur Dienstleistung zugewiesene oder sonst abwesende Bundesbedienstete bleiben Angehörige dieser Dienststelle. Ein Lehrling gehört jener Dienststelle an, in der er überwiegend ausgebildet wird.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40216066","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40241234","since":"2020-09-01","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 § 9. (1) Der Dienststellenausschuss ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung gemäß § 10 rechtzeitig und eingehend mit dem Dienststellenausschuss zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuss insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -123,7 +123,7 @@ bei der Anordnung von mehr als zwölf Überstunden für eine Bedienstete oder ei
 - m) bei der Feststellung der Verpflichtung zum Ersatz von Übergenüssen und der Verpflichtung zum Schadenersatz;
 - n) bei der Auswahl von Bediensteten für eine nicht bloß vorübergehende Verwendung an Bildschirmarbeitsplätzen;
 - o) bei der Errichtung und beim Umbau von Amtsgebäuden bereits im Planungsstadium;
-- p) bei Entwicklungsplänen und Zielvereinbarungen gemäß § 6 Bildungsdirektionen-Einrichtungsgesetz – BD-EG, BGBl. I Nr. 138/2017;
+- p) bei Entwicklungsplänen und Zielvereinbarungen gemäß § 5 Bildungsdirektionen-Einrichtungsgesetz – BDEG, BGBl. I Nr. 138/2017;
 - q) bei der Gewährung der Wiedereingliederungsteilzeit.
 (2) Mit dem Dienststellenausschuss ist im Sinne des § 10 das Einvernehmen herzustellen:
 - a) in allgemeinen Personalangelegenheiten, die nach ihrer Bedeutung nicht über den Wirkungsbereich des Dienststellenausschusses hinausgehen;
