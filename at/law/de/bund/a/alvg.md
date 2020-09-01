@@ -893,6 +893,14 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 **Verfahren in Angelegenheiten der Notstandshilfe**
 § 58. Auf das Verfahren in Angelegenheiten der Notstandshilfe ist dieser Artikel mit der Maßgabe anzuwenden, daß an die Stelle des Arbeitslosengeldes die Notstandshilfe tritt.
 
+## Art. 4 § 66
+<!-- {"label":"Art. 4 § 66","id":"NOR40224999","since":"2020-09-01","amended_by":"BGBl. I Nr. 71/2020"} -->
+
+**Artikel IV**
+**Besondere Regelungen**
+**Einmalzahlung**
+§ 66. Personen, die in den Monaten Mai bis August 2020 mindestens 60 Tage Arbeitslosengeld oder Notstandshilfe bezogen haben, erhalten zur Abdeckung des Sonderbedarfs aufgrund der COVID-19-Krise eine Einmalzahlung in Höhe von 450 Euro. Die Einmalzahlung führt nicht zu einer Teilversicherung in der Pensionsversicherung gemäß § 8 Abs. 1 Z 2 lit. b ASVG. Ebenso gilt die Einmalzahlung nicht als steuerbares Einkommen und ist bei der Prüfung von Ansprüchen, Beiträgen oder Befreiungen auf Grund anderer Regelungen nicht zu berücksichtigen. Sie gilt als nicht anrechenbare Leistung gemäß § 7 Abs. 5 des Sozialhilfe-Grundsatzgesetzes.
+
 ## Art. 5 § 66a
 <!-- {"label":"Art. 5 § 66a","id":"NOR40210717","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
