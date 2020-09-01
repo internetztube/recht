@@ -87,7 +87,7 @@ Bei der Mitarbeit sind Leistungen zu berücksichtigen, die der Schüler in Allei
 - a) in der Volksschule
   - aa) in der 1. bis 4. Schulstufe in allen Unterrichtsgegenständen,
   - bb) in der 5. bis 8. Schulstufe in Bildnerischer Erziehung, Bewegung und Sport, Werkerziehung (Technisches Werken, Textiles Werken) und Geometrischem Zeichnen,
-- b) in der Neuen Mittelschule in Bildnerischer Erziehung, Geometrischem Zeichnen, Bewegung und Sport, Werkerziehung (Technisches Werken, Textiles Werken), Maschinschreiben und Kurzschrift,
+- b) in der Mittelschule in Bildnerischer Erziehung, Geometrischem Zeichnen, Bewegung und Sport, Werkerziehung (Technisches Werken, Textiles Werken), Maschinschreiben und Kurzschrift,
 - c) in der Polytechnischen Schule in Bewegung und Sport, Technischem Zeichnen, Werkerziehung, Stenotypie, Maschinschreiben und Kurzschrift,
 - d) in den allgemeinbildenden höheren Schulen in Geometrischem Zeichnen, Bewegung und Sport und Werkerziehung (Technisches Werken, Textiles Werken) sowie in der Unterstufe in Bildnerischer Erziehung (ausgenommen in allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen Ausbildung, soweit Bildnerische Erziehung schwerpunktbildend ist), Kurzschrift, Maschinschreiben, Bildnerisches Gestalten und Werkerziehung (ausgenommen in allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen Ausbildung, soweit Bildnerische Erziehung schwerpunktbildend ist),
 - e) in den berufsbildenden Schulen in Bewegung und Sport und
@@ -149,7 +149,7 @@ vorgesehen sind. Der Schulleiter kann in den Fällen der lit. a und d aus besond
 (10) Die schriftlichen Überprüfungen sind den Schülern innerhalb einer Woche korrigiert und beurteilt zurückzugeben. Den Erziehungsberechtigten ist Gelegenheit zur Einsichtnahme zu geben, sofern nicht die Wohnorte der Erziehungsberechtigten einerseits und des Schülers andererseits getrennt sind oder es sich nicht bereits um eigenberechtigte Schüler handelt.
 (11) Schriftliche Überprüfungen sind unzulässig:
 - a) in der Volksschule in Bildnerischer Erziehung, Bewegung und Sport, Werkerziehung (Technisches und textiles Werken) und Geometrischem Zeichnen,
-- b) in der Neuen Mittelschule in Bildnerischer Erziehung, Geometrischem Zeichnen, Bewegung und Sport und Werkerziehung (Technisches und textiles Werken),
+- b) in der Mittelschule in Bildnerischer Erziehung, Geometrischem Zeichnen, Bewegung und Sport und Werkerziehung (Technisches und textiles Werken),
 - c) in der Polytechnischen Schule in Bewegung und Sport, Technischem Zeichnen und Werkerziehung,
 - d) in den allgemeinbildenden höheren Schulen in Darstellender Geometrie, Fremdsprachlicher Konversation, Geometrischem Zeichnen, Bewegung und Sport und Werkerziehung (Technisches Werken, Textiles Werken) sowie in der 1. bis 5. Klasse in Bildnerischer Erziehung,
 - e) in Berufsschulen in Bewegung und Sport und Praktischer Arbeit und
@@ -209,7 +209,7 @@ vorgesehen sind. Der Schulleiter kann in den Fällen der lit. a und d aus besond
   - e) Schreiben,
   - f) Werkerziehung (Technisches Werken, Textiles Werken),
   - g) Geometrischem Zeichnen;
-- 2. in der Neuen Mittelschule und in der Polytechnischen Schule in
+- 2. in der Mittelschule und in der Polytechnischen Schule in
   - a) Geometrischem Zeichnen bzw. Technischem Zeichnen,
   - b) Ernährung und Haushalt, Hauswirtschaft und Kinderpflege,
   - c) Kurzschrift,
@@ -236,8 +236,8 @@ vorgesehen sind. Der Schulleiter kann in den Fällen der lit. a und d aus besond
 
 **Schularten, für deren Aufgabe Bildnerische Erziehung, Werkerziehung (Technisches Werken, Textiles Werken), Bewegung und Sport sowie Musikerziehung von besonderer Bedeutung sind**
 § 13. Bei der Beurteilung der Leistungen in Bildnerischer Erziehung, Bewegung und Sport, Musikerziehung und Werkerziehung (Technisches Werken, Textiles Werken) ist § 11 Abs. 9 in folgenden Fällen nicht anzuwenden:
-- a) in den Neuen Mittelschulen unter besonderer Berücksichtigung der musischen Ausbildung in Musikerziehung,
-- b) in den Neuen Mittelschulen unter besonderer Berücksichtigung der sportlichen Ausbildung in Bewegung und Sport,
+- a) in den Mittelschulen unter besonderer Berücksichtigung der musischen Ausbildung in Musikerziehung,
+- b) in den Mittelschulen unter besonderer Berücksichtigung der sportlichen Ausbildung in Bewegung und Sport,
 - c) im Wirtschaftskundlichen Realgymnasium in Werkerziehung (Technisches Werken, Textiles Werken),
 - d) im Oberstufenrealgymnasium mit Instrumentalmusik in Musikerziehung und Instrumentalunterricht,
 - e) im Oberstufenrealgymnasium mit Bildnerischem Gestalten und Werkerziehung in Bildnerischer Erziehung und Werkerziehung,
