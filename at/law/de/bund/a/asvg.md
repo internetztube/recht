@@ -6593,7 +6593,7 @@ sind beendet, wenn der Dachverband innerhalb von sechs Monaten ab der Übernahme
 (4) Zur Abgeltung der Ersatzansprüche nach Abs. 3 kann unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der medizinischen Gutachten die Zahlung von Pauschalbeträgen vereinbart werden.
 
 ## § 351c
-<!-- {"label":"§ 351c","id":"NOR40211125","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 351c","id":"NOR40225989","since":"2020-09-01","amended_by":"BGBl. I Nr. 100/2020"} -->
 
 **Abschnitt V**
 **Erstattungskodex**
@@ -6638,6 +6638,7 @@ liegt.
 (11) Sind für eine Arzneispezialität im grünen Bereich wirkstoffgleiche Arzneispezialitäten (auf der 5. Ebene des ATC-Codes) im Erstattungskodex angeführt, so hat der Dachverband für Arzneispezialitäten, die die im § 351c Abs. 10 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 vorgesehenen Preisreduktionen bereits durchlaufen haben, ein Preisband festzulegen, wobei der Höchstpreis der wirkstoffgleichen Arzneispezialitäten 30% über dem Preis der günstigsten Arzneispezialität desselben Wirkstoffs liegen darf. Der günstigste Preis ist, abgestellt auf die gleiche oder praktisch gleiche Darreichungsform und Wirkstoffstärke, mit Stichtag 1. Februar 2017 zu ermitteln. Das Preisband ist vom Dachverband bis 30. Juni 2017 nach vorheriger Anhörung der Wirtschaftskammer im Internet zu veröffentlichen. Die vertriebsberechtigten Unternehmen haben die Preise für wirkstoffgleiche Arzneispezialitäten längstens bis 1. Oktober 2017 innerhalb des Preisbandes entsprechend zu senken. Nimmt das vertriebsberechtigte Unternehmen diese Preissenkung nicht fristgerecht vor, sind die Arzneispezialitäten vom Dachverband mit schriftlicher Entscheidung aus dem Erstattungskodex zu streichen, wobei einer Beschwerde abweichend vom § 351h Abs. 3 aufschiebende Wirkung im Ausmaß von 90 Tagen ab Einbringung der Beschwerde zukommt. Das Preisband berechtigt nicht zu einer Preiserhöhung nach § 351e Abs. 2.
 (12) Abs. 11 ist auch auf jene Arzneispezialitäten anzuwenden, die nach § 609 Abs. 13 aus dem Heilmittelverzeichnis in den Erstattungskodex überführt wurden. Dies gilt auch dann, wenn die im § 351c Abs. 10 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 vorgesehenen Preisreduktionen nicht durchgeführt wurden.
 (13) Im Jahr 2019 ist das in Abs. 11 und 12 vorgesehene Verfahren zu den Stichtagen 1. Februar 2019, 30. Juni 2019 und 1. Oktober 2019 erneut durchzuführen.
+(14) Im Jahr 2021 ist das in Abs. 11 und 12 vorgesehene Verfahren zu den Stichtagen 1. Februar 2021, 30. Juni 2021 und 1. Oktober 2021 erneut durchzuführen.
 
 ## § 351d
 <!-- {"label":"§ 351d","id":"NOR40211126","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
