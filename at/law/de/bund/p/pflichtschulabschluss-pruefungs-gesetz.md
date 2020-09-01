@@ -26,11 +26,11 @@ verbundenen Berechtigungen erlangt, wobei nach den Erfordernissen der verschiede
 (5) Nach erfolgreicher Absolvierung der Pflichtschulabschluss-Prüfung können zusätzliche Teilprüfungen über jene Prüfungsgebiete gemäß § 3 Abs. 1 Z 4 abgelegt werden, deren erfolgreiche Absolvierung gemäß der auf Grund des Abs. 4 ergangenen Verordnung im Hinblick auf den beabsichtigten weiterführenden Schulbesuch erforderlich ist. Auf zusätzliche Teilprüfungen zur Pflichtschulabschluss-Prüfung finden die nachstehenden Bestimmungen über die Pflichtschulabschluss-Prüfung bzw. über Teilprüfungen derselben sinngemäß Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40141534","since":"2012-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40212138","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Zulassung zur Pflichtschulabschluss-Prüfung**
-§ 2. (1) Zur Pflichtschulabschluss-Prüfung sind Personen auf Antrag zuzulassen, die am Tag des Antretens zur Pflichtschulabschluss-Prüfung oder zur ersten Teilprüfung derselben das 16. Lebensjahr vollendet und die 8. Schulstufe nach dem Lehrplan der Hauptschule, der Neuen Mittelschule, der Polytechnischen Schule oder der 4. oder einer höheren Klasse der allgemein bildenden höheren Schule nicht oder nicht erfolgreich abgeschlossen haben.
-(2) Der Antrag auf Zulassung ist bei der öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Neuen Mittelschule einzubringen, vor deren Prüfungskommission die Ablegung der Pflichtschulabschluss-Prüfung beabsichtigt wird.
+§ 2. (1) Zur Pflichtschulabschluss-Prüfung sind Personen auf Antrag zuzulassen, die am Tag des Antretens zur Pflichtschulabschluss-Prüfung oder zur ersten Teilprüfung derselben das 16. Lebensjahr vollendet und die 8. Schulstufe nach dem Lehrplan der Hauptschule, der Neuen Mittelschule, der Mittelschule, der Polytechnischen Schule oder der 4. oder einer höheren Klasse der allgemein bildenden höheren Schule nicht oder nicht erfolgreich abgeschlossen haben.
+(2) Der Antrag auf Zulassung ist bei der öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Mittelschule einzubringen, vor deren Prüfungskommission die Ablegung der Pflichtschulabschluss-Prüfung beabsichtigt wird.
 (3) Der Antrag hat neben den in § 3 Abs. 1 und Abs. 2 Z 2 des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, genannten Angaben zu enthalten:
 - 1. die Angabe der zuletzt besuchten Schule,
 - 2. Angaben über die gewählte Prüfungsform, sofern gemäß § 3 eine Wahlmöglichkeit besteht,
@@ -43,7 +43,7 @@ verbundenen Berechtigungen erlangt, wobei nach den Erfordernissen der verschiede
 (5) Nach der Zulassung zur Pflichtschulabschluss-Prüfung ist ein Wechsel der Prüfungskommission nicht mehr zulässig.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40141535","since":"2012-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40212139","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Prüfungsgebiete der Pflichtschulabschluss-Prüfung**
 § 3. (1) Die Pflichtschulabschluss-Prüfung umfasst thematisch und didaktisch erwachsenengerecht abgefasste Aufgabenstellungen in folgenden Prüfungsgebieten:
@@ -57,7 +57,7 @@ verbundenen Berechtigungen erlangt, wobei nach den Erfordernissen der verschiede
   - d) „Natur und Technik“.
 Die Prüfungsgebiete gemäß lit. a bis d können nach Wahl des Prüfungskandidaten oder der Prüfungskandidatin in Form einer einstündigen schriftlichen Klausurarbeit, in Form einer mündlichen Prüfung oder in Form einer Projektarbeit (einschließlich deren Präsentation und Diskussion unter Einbeziehung des fachlichen Umfeldes) abgelegt werden.
 - 5. „Berufsorientierung“: Die mündliche Präsentation eines der Prüfungskommission vorgelegten Portfolios.
-(2) Die Prüfungsanforderungen in den Prüfungsgebieten gemäß Abs. 1 Z 1 bis 4 sind jene der Neuen Mittelschule (in den Prüfungsgebieten gemäß Abs. 1 Z 1 bis 3 in der grundlegenden und vertieften Allgemeinbildung). Die Prüfungsanforderungen im Prüfungsgebiet gemäß Abs. 1 Z 5 sind eine schriftliche Dokumentation von Projekten und Arbeiten in einem Portfolio sowie eine mündliche Auseinandersetzung mit allgemein bildenden Aspekten der Berufsorientierung.
+(2) Die Prüfungsanforderungen in den Prüfungsgebieten gemäß Abs. 1 Z 1 bis 4 sind jene der Mittelschule (in den Prüfungsgebieten gemäß Abs. 1 Z 1 bis 3 gemäß Leistungsniveau „Standard“ und Leistungsniveau „Standard AHS“). Die Prüfungsanforderungen im Prüfungsgebiet gemäß Abs. 1 Z 5 sind eine schriftliche Dokumentation von Projekten und Arbeiten in einem Portfolio sowie eine mündliche Auseinandersetzung mit allgemein bildenden Aspekten der Berufsorientierung.
 (3) Das zuständige Regierungsmitglied hat auf der Grundlage der für die 5. bis 8. Schulstufe verordneten Lehrpläne durch Verordnung zu bestimmen, welche Unterrichtsgegenstände oder Teile von Unterrichtsgegenständen (Bildungs- und Lehraufgaben sowie Lehrstoffe von Unterrichtsgegenständen) den Prüfungsgebieten gemäß Abs. 1 zuzuordnen sind.
 (4) Ein Prüfungsgebiet gemäß Abs. 1 Z 1 bis 4 entfällt auf Antrag, wenn der Prüfungskandidat oder die Prüfungskandidatin
 - 1. den erfolgreichen Abschluss des Unterrichtsgegenstandes oder der Unterrichtsgegenstände nachweist, der bzw. die (allenfalls auch nur zum Teil) durch die Verordnung gemäß Abs. 3 dem jeweiligen Prüfungsgebiet zugeordnet wurde bzw. wurden, oder
@@ -84,18 +84,17 @@ Die Prüfungsgebiete gemäß lit. a bis d können nach Wahl des Prüfungskandida
 (6) Der Schulleiter oder die Schulleiterin oder bei Schulen, die an einem Schulcluster beteiligt sind, der Leiter oder die Leiterin des Schulclusters hat einen Schriftführer oder eine Schriftführerin mit der Protokollführung zu beauftragen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40141538","since":"2012-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR40212140","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Beurteilung von Teilprüfungen sowie Gesamtbeurteilung der Pflichtschulabschluss-Prüfung**
 § 6. (1) Die Beurteilung der bei den einzelnen Teilprüfungen gemäß § 3 Abs. 1 Z 1 bis 4 erbrachten Leistungen hat durch den Vorsitzenden oder die Vorsitzende nach Einholen eines Beurteilungsvorschlages des Prüfers oder der Prüferin zu erfolgen. Die bei der Teilprüfung gemäß § 3 Abs. 1 Z 5 erbrachten Leistungen sind in Form einer Leistungsbeschreibung zu bewerten.
-(2) Maßstab für die Beurteilung bzw. Bewertung sind die Anforderungen der Neuen Mittelschule (§ 3 Abs. 2). Grundlage für die Beurteilung bzw. Bewertung sind die vom Prüfungskandidaten oder von der Prüfungskandidatin bei der Lösung der Aufgaben erwiesene Kenntnis des Prüfungsgebietes, die dabei gezeigte Einsicht in die Zusammenhänge zwischen verschiedenen Sachgebieten des Prüfungsgebietes, die Eigenständigkeit im Denken und in der Anwendung des Inhaltes des Prüfungsgebietes, die Erreichung der Bildungs- und Lehraufgabe sowie der Lernziele des betreffenden Prüfungsgebietes und die im Rahmen der Präsentation (§ 3 Abs. 1 Z 4 und 5) nachgewiesenen Kompetenzen in der Ausdrucks- und Diskursfähigkeit in der deutschen Sprache.
-(3) Die Beurteilungsstufen für die Beurteilung der bei den Teilprüfungen gemäß § 3 Abs. 1 Z 1 bis 4 erbrachten Leistungen sind: „Sehr gut“, „Gut“, „Befriedigend“, „Genügend“ und „Nicht genügend“. In den Prüfungsgebieten gemäß § 3 Abs. 1 Z 1 bis 3 ist mit der Beurteilung das Erlangen der grundlegenden oder der vertieften Allgemeinbildung auszuweisen, wobei die Leistungen in der grundlegenden Allgemeinbildung mit „Befriedigend“, „Genügend“ oder „Nicht genügend“ und die Leistungen in der vertieften Allgemeinbildung mit „Sehr gut“, „Gut“, „Befriedigend“ oder „Genügend“ zu beurteilen sind.
+(2) Maßstab für die Beurteilung bzw. Bewertung sind die Anforderungen der Mittelschule (§ 3 Abs. 2). Grundlage für die Beurteilung bzw. Bewertung sind die vom Prüfungskandidaten oder von der Prüfungskandidatin bei der Lösung der Aufgaben erwiesene Kenntnis des Prüfungsgebietes, die dabei gezeigte Einsicht in die Zusammenhänge zwischen verschiedenen Sachgebieten des Prüfungsgebietes, die Eigenständigkeit im Denken und in der Anwendung des Inhaltes des Prüfungsgebietes, die Erreichung der Bildungs- und Lehraufgabe sowie der Lernziele des betreffenden Prüfungsgebietes und die im Rahmen der Präsentation (§ 3 Abs. 1 Z 4 und 5) nachgewiesenen Kompetenzen in der Ausdrucks- und Diskursfähigkeit in der deutschen Sprache.
+(3) Die Beurteilungsstufen für die Beurteilung der bei den Teilprüfungen gemäß § 3 Abs. 1 Z 1 bis 4 erbrachten Leistungen sind: „Sehr gut“, „Gut“, „Befriedigend“, „Genügend“ und „Nicht genügend“. In den Prüfungsgebieten gemäß § 3 Abs. 1 Z 1 bis 3 ist mit der Beurteilung das Leistungsniveau „Standard“ oder das Leistungsniveau „Standard AHS“ auszuweisen, wobei die Anforderungen des Leistungsniveaus „Standard AHS“ jenen der Unterstufe der allgemeinbildenden höheren Schule zu entsprechen haben.
 (4) Nach Entgegennahme der Aufgabenstellung ist ein Rücktritt nicht mehr zulässig. Die betreffende Teilprüfung ist zu beurteilen.
 (5) Vorgetäuschte Leistungen sind nicht zu beurteilen.
 (6) Die Gesamtbeurteilung der Pflichtschulabschluss-Prüfung hat auf „Bestanden“ zu lauten, wenn – unter Außerachtlassung allenfalls entfallener Prüfungsgebiete und gemäß § 9 Abs. 6 anerkannter Teilprüfungen
 - 1. alle Teilprüfungen gemäß § 3 Abs. 1 Z 1 bis 4 beurteilt wurden und keine Beurteilung auf „Nicht genügend“ lautet und
 - 2. im Rahmen des Prüfungsgebietes gemäß § 3 Abs. 1 Z 5 ein Portfolio vorgelegt und präsentiert wurde.
-Andernfalls hat die Gesamtbeurteilung auf „Nicht bestanden“ zu lauten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40141539","since":"2012-09-01"} -->
@@ -150,6 +149,12 @@ gebührt eine Abgeltung gemäß dem Prüfungstaxengesetz – Schulen/Pädagogisc
 **Geltung und Wirksamkeit anderer Rechtsvorschriften**
 § 12. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40212144","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+
+**Übergangsbestimmung**
+§ 12a. Schülerinnen und Schüler, die bis zum 1. September 2020 zur Pflichtschulabschluss-Prüfung zugelassen wurden, sind berechtigt, diese nach Maßgabe dieses Bundesgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018 bis Ablauf des Schuljahres 2022/23 abzuschließen.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40212142","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
@@ -173,14 +178,14 @@ gebührt eine Abgeltung gemäß dem Prüfungstaxengesetz – Schulen/Pädagogisc
 § 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister oder die Bundesministerin für Bildung, Wissenschaft und Forschung betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40141547","since":"2012-09-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40212145","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Anlage 1**
 **Teilprüfungszeugnis**
 (Anm.: Anlage 1 als PDF dokumentiert)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40141548","since":"2012-09-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40212146","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Anlage 2**
 **Zeugnis über die Pflichtschulabschluss-Prüfung**
