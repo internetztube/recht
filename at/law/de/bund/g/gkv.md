@@ -104,12 +104,13 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (5) Bei Kontrollmessungen kann anstatt der Erfassung aller Stoffe eines Stoffgemisches entsprechend Abs. 2 Z 1 eine auf Leitkomponenten reduzierte Erfassung vorgenommen werden, wenn die Konzentrationsverhältnisse der Komponenten in der Luft untereinander gleich bleibend sind. Voraussetzung ist ausreichendes Vorwissen auf der Grundlage von Arbeitsbereichsanalysen, das sich auf Messungen der Konzentration der Komponenten gefährlicher Stoffe in der Luft am Arbeitsplatz stützt. Die Festlegung der Leitkomponenten hat unter Mitwirkung aller im Betrieb für den Arbeitnehmerschutz verantwortlichen Stellen zu erfolgen. Kriterien für die Auswahl einer oder mehrerer Leitkomponenten sind die Toxizität der bei der Arbeitsbereichsanalyse ermittelten Einzelstoffe, ihre Konzentrationsanteile in der Luft sowie ihre analytische Erfassbarkeit. Der Grenzwert für den aus einer bzw. mehreren Leitkomponenten ermittelten Bewertungsindex berechnet sich aus den Ergebnissen der bei der Arbeitsbereichsanalyse gewonnenen Erkenntnisse entsprechend den Anteilen der Leitkomponenten des Stoffgemisches in der Luft.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40090998","since":"2007-10-01","amended_by":"BGBl. II Nr. 243/2007"} -->
+<!-- {"label":"§ 8","id":"NOR40226244","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
 
 **Information der ArbeitnehmerInnen**
 § 8. (1) ArbeitnehmerInnen, die einen Arbeitstoff verwenden, für den ein Grenzwert besteht, sind über diese Tatsache zu informieren.
 (2) ArbeitnehmerInnen, die einen Arbeitstoff verwenden, der in Anhang I (Spalte 12) mit dem Hinweis „S“ versehen ist, sind darüber zu informieren, dass der Arbeitsstoff in weit überdurchschnittlichem Maß Überempfindlichkeitsreaktionen allergischer Art auslöst.
 (3) ArbeitnehmerInnen, die einen Arbeitstoff verwenden, der in Anhang I (Spalte 12) mit dem Hinweis „H“ versehen ist, sind darüber zu informieren, dass hinsichtlich des Arbeitsstoffes eine besondere Gefahr der Aufnahme durch die Haut besteht.
+(4) Arbeitnehmerinnen und Arbeitnehmer, die einen krebserzeugenden Arbeitsstoff verwenden, können darauf hingewiesen werden, dass sie sich nach Beendigung der Exposition fachärztlichen Gesundheitsuntersuchungen so lange unterziehen sollen, wie dies zur Sicherung ihrer Gesundheit nach Ansicht der untersuchenden Fachärztinnen oder Fachärzte jeweils erforderlich ist.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40135097","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
@@ -206,7 +207,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (2) ArbeitgeberInnen müssen dafür sorgen, dass persönliche Schutzausrüstung nach jedem Gebrauch, erforderlichenfalls auch vor jedem Gebrauch, überprüft und gereinigt wird.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40198635","since":"2017-10-25","amended_by":"BGBl. II Nr. 288/2017"} -->
+<!-- {"label":"§ 15","id":"NOR40226245","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
 
 **Luftrückführung**
 § 15. (1) Bei Verwendung von eindeutig krebserzeugenden Arbeitsstoffen (Gasen, Dämpfen, Schwebstoffen) ist die Rückführung der Abluft von Klimaanlagen, Lüftungsanlagen oder Absaugeinrichtungen (Absauganlagen oder Absauggeräten), auch wenn diese gereinigt ist, in Räume verboten (Umluftverbot).
@@ -217,10 +218,10 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
   - b) die Konzentration des krebserzeugenden Schwebstoffes in der rückgeführten Luft darf ein Zehntel des TRK-Wertes nicht überschreiten und
   - c) die gesamte Staubbeladung in der rückgeführten Luft darf insgesamt 1 mg/m3 nicht überschreiten.
 (3) Für Absauganlagen und Absauggeräte ist die Luftrückführung bei Verwendung von eindeutig krebserzeugenden Schwebstoffen erlaubt, wenn die Voraussetzungen nach Abs. 2 Z 1 oder 2 erfüllt sind. Abweichend von Abs. 2 Z 1 und 2 können Industriestaubsauger zum Zwecke der Abreinigung oder zur Absaugung von Holzbearbeitungsmaschinen gemäß § 16a Abs. 5 eingesetzt werden, wenn die Konzentration des Schwebstoffes in der rückgeführten Luft ein Zehntel des TRK-Wertes nicht überschreitet.
-(4) Bei Verwendung von Formaldehyd gilt Abs. 1 nicht, wenn sichergestellt ist, dass die in Anhang 1 festgelegten Grenzwerte dauerhaft nicht überschritten werden. Dies ist insbesondere dann der Fall, wenn gemäß § 28 Abs. 5 keine Grenzwert-Vergleichsmessungen erforderlich sind, oder wenn gemäß § 29 Abs. 2 letzter Satz Kontrollmessungen entfallen können, oder wenn die Einhaltung des Grenzwertes durch eine kontinuierlich messende Einrichtung überwacht wird.
+(4) Bei Verwendung von Formaldehyd und Quarzfeinstaub gilt Abs. 1 nicht, wenn sichergestellt ist, dass die in Anhang 1 festgelegten Grenzwerte dauerhaft nicht überschritten werden. Dies ist insbesondere dann der Fall, wenn gemäß § 28 Abs. 5 keine Grenzwert-Vergleichsmessungen erforderlich sind, oder wenn gemäß § 29 Abs. 2 letzter Satz Kontrollmessungen entfallen können, oder wenn die Einhaltung des Grenzwertes durch eine kontinuierlich messende Einrichtung überwacht wird.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40135115","since":"2015-01-01","amended_by":"BGBl. II Nr. 429/2011"} -->
+<!-- {"label":"§ 16","id":"NOR40226246","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
 
 **3. Abschnitt**
 **Sonderbestimmungen für Holzstaub**
@@ -229,7 +230,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (2) Wenn die Ermittlung und Beurteilung der Gefahren ergibt, dass an einem Arbeitsplatz wegen Verwendung einer der in Abs. 3 angeführten Holzbearbeitungsmaschinen der Grenzwert von 2 mg/m³ nicht eingehalten werden kann, gilt Folgendes:
 - 1. Es sind alle technisch und organisatorisch möglichen Maßnahmen so auszuschöpfen, dass dieser Grenzwert im Einzelfall so wenig wie möglich überschritten wird,
 - 2. Arbeitgeber/innen müssen dafür sorgen, dass Arbeitnehmer/innen Atemschutz tragen und
-- 3. abweichend von § 3 Abs. 1 gilt an diesem Arbeitsplatz ein TRK-Wert von 5 mg/m³.
+- 3. abweichend von § 3 Abs. 1 gilt an diesem Arbeitsplatz ein TRK-Wert von 5 mg/m³, wenn es sich ausschließlich um Weichholzstaub (Stäube von Nadelhölzern) handelt. Für Hartholzstaub (Stäube von Laubhölzern) gilt ein TRK-Wert von 3 mg/m³ bis 17. Jänner 2023.
 (3) Abs. 2 gilt bei Verwendung folgender Holzbearbeitungsmaschinen:
 - 1. Doppelabkürzkreissägemaschinen, sofern sie keine Ausrückeinrichtung haben,
 - 2. Tischbandsägemaschinen,
@@ -461,7 +462,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (6) Abs. 1 bis Abs. 5 gilt nicht für Industriestaubsauger, die nur für die Abreinigung verwendet werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40208133","since":"2018-09-25","amended_by":"BGBl. II Nr. 254/2018"} -->
+<!-- {"label":"§ 33","id":"NOR40226247","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
 
 **6. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
@@ -477,9 +478,12 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 - 3. Kohlenstoffmonoxid:
   - a) als Tagesmittelwert 30 ppm (33mg/m³),
   - b) als Kurzzeitwert 60 ppm (66mg/m³), 15 Min (Miw) und 4x pro Schicht.
+(5) Abweichend von Anhang I (Stoffliste) beträgt der TRK-Wert für Chrom (VI)-Verbindungen bis zum 17. Jänner 2025
+- 1. für alle Arbeiten als Tagesmittelwert 0,02 mg/m³ einatembare Fraktion,
+- 2. für Schweiß- oder Plasmaschneidearbeiten oder ähnliche raucherzeugende Arbeitsverfahren als Tagesmittelwert 0,05 mg/m³ einatembare Fraktion.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40207640","since":"2018-09-18","amended_by":"BGBl. II Nr. 246/2018"} -->
+<!-- {"label":"§ 34","id":"NOR40226248","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
 
 **Schlussbestimmungen**
 § 34. (1) Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass mit In-Kraft-Treten dieser Verordnung außer Kraft treten:
@@ -499,18 +503,20 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (13) § 5 Abs. 1 in der Fassung BGBl. II Nr. 186/2015 tritt mit dem seiner Kundmachung folgenden Tag in Kraft.
 (14) Mit dem ihrer Kundmachung folgenden Tag treten in Kraft: § 10 Abs. 1 Z 2, § 10a Abs. 1 Z 2, § 15 Abs. 4, weiters der Eintrag zu Formaldehyd in Anhang I/2011 sowie der Eintrag Formaldehyd im Abschnitt „A2 Stoffe“ des Anhangs III/2011, jeweils in der Fassung BGBl. II Nr. 288/2017. Gleichzeitig tritt der Eintrag Formaldehyd im Abschnitt „B-Stoffe“ des Anhangs III/2011, außer Kraft.
 (15) Die Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz, mit der die Grenzwerteverordnung 2011 (GKV 2011) und die Verordnung über die Gesundheitsüberwachung am Arbeitsplatz 2017 (VGÜ 2017) geändert werden, BGBl. II Nr. 238/2018, ist nicht in Kraft getreten.
+(16) Der Titel der Verordnung, das Inhaltsverzeichnis, § 8 Abs. 4, § 15 Abs. 4, § 16 Abs. 2 Z 3, § 33 Abs. 5, die Anhänge I, III, V, VI, in der Fassung der Verordnung BGBl. II Nr. 382/2020, treten mit dem der Kundmachung folgenden Tag in Kraft. Mit Ablauf des 17. Jänner 2023 tritt § 16 Abs. 2 Z 3 letzter Satz außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40208134","since":"2018-09-25","amended_by":"BGBl. II Nr. 254/2018"} -->
+<!-- {"label":"Anl. 1","id":"NOR40226249","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
 
-**Anhang I/2018**
-**STOFFLISTE (MAK-Werte und TRK-Werte)**
-(Anm.: Anhang I/2018 als PDF dokumentiert)
+**Anhang I/2020**
+**STOFFLISTE**
+**(MAK-Werte und TRK-Werte)**
+(Anm.: Anhang I/2020 als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40208135","since":"2018-09-25","amended_by":"BGBl. II Nr. 254/2018"} -->
+<!-- {"label":"Anl. 3","id":"NOR40226250","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
 
-**Anhang III/2018**
+**Anhang III/2020**
 **LISTE KREBSERZEUGENDER ARBEITSSTOFFE**
 **A Eindeutig als krebserzeugend ausgewiesene Arbeitsstoffe**
 **A1 Stoffe, die beim Menschen erfahrungsgemäß bösartige Geschwülste zu verursachen vermögen:**
@@ -892,14 +898,15 @@ Vinylacetat
   - b) Mit einem kurzfristigen Intratrachealbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 μm weniger als 40 Tage beträgt.
   - c) Ein geeigneter Intraperitonealtest hat keine Anzeichen von übermäßiger Karzinogenität zum Ausdruck gebracht.
   - d) Abwesenheit von relevanter Pathogenität oder von neoplastischen Veränderungen bei einem geeigneten Langzeitinhalationstest. Die Einstufung als krebserzeugend ist nicht zwingend für Fasern, bei denen der längengewichtete mittlere geometrische Durchmesser abzüglich der zweifachen Standardabweichung größer ist als 6 μm. Abweichend vom ersten Satz gelten künstliche Mineralfasern, die gemäß der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der Fassung der Berichtigung ABl. Nr. L 16 vom 20.01.2011 S. 1 als krebserzeugend einzustufen sind, als eindeutig krebserzeugend.
-- 12) o-Tolidin basierte Farbstoffe
+- 12) o-Tolidin basierte Farbstoffe.
+- 13) Alveolengängige Stäube von kristallinem Siliziumdioxid (Quarzfeinstaub), die bei Arbeiten entstehen, bei denen aufgrund eines Arbeitsverfahrens eine Exposition gegenüber Quarzfeinstaub besteht, gelten als eindeutig krebserzeugend.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40208136","since":"2018-09-25","amended_by":"BGBl. II Nr. 254/2018"} -->
+<!-- {"label":"Anl. 5","id":"NOR40226251","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
 
-**Anhang V/2018**
-| Liste von Hölzern, deren Stäube als eindeutig krebserzeugend gelten |
-| (Hölzer gemäß IARC-Monographie, Vol 62, Wood Dust and Formaldehyd, Lyon 1995) |
+**Anhang V/2020**
+**(LISTE VON HÖLZERN DEREN STÄUBE ALS EINDEUTIG KREBSERZEUGEND GELTEN)**
+**(Hölzer gemäß IARC-Monographie, Vol 62, Wood Dust and Formaldehyd, Lyon 1995), eindeutig krebserzeugend sind insbesondere:**
 Afrikanisches Mahagony (Khaya)
 Afrormosioa (Pericopis Elata)
 Ahorn (Acer)
@@ -933,10 +940,10 @@ Weide (Salix)
 Weißbuche (Carpinus)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40208137","since":"2018-09-25","amended_by":"BGBl. II Nr. 254/2018"} -->
+<!-- {"label":"Anl. 6","id":"NOR40226252","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
 
-**Anhang VI/2018**
-**LISTE FORTPFLANZUNGSGEFÄHRDENDER (REPRODUKTIONSTOXISCHER) ARBEITSSTOFFE**
+**Anhang VI/2020**
+**(LISTE FORTPFLANZUNGSGEFÄHRDENDER (REPRODUKTIONSTOXISCHER) ARBEITSSTOFFE)**
 **Eindeutig als fortpflanzungsgefährdend ausgewiesene Arbeitsstoffe**
 **Liste F: Kann die Fruchtbarkeit beeinträchtigen**
 Ammoniumdichromat
