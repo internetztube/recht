@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die Beschäftigung von Arbeitnehmern/Arbeitnehmerinnen, für die Untersuchungen im Sinne des 5. Abschnitts des ArbeitnehmerInnenschutzgesetzes vorgesehen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40161229","since":"2014-03-01","amended_by":"BGBl. II Nr. 26/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40226241","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
 
 **Eignungs- und Folgeuntersuchungen gemäß § 49 Abs. 1 ASchG**
 § 2. (1) Arbeitnehmer/innen dürfen mit Tätigkeiten, bei denen sie einer der nachstehenden Einwirkungen ausgesetzt sind, nur beschäftigt werden, wenn vor Aufnahme der Tätigkeit Eignungsuntersuchungen durchgeführt wurden und bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen Folgeuntersuchungen durchgeführt werden:
@@ -50,10 +50,13 @@ language_status: "official"
 (2) Ergibt die Ermittlung und Beurteilung der Gefahren gemäß §§ 4 und 41 ASchG, daß diese Arbeitsstoffe in einer Apparatur so verwendet werden, daß während des normalen Arbeitsvorganges kein Entweichen in den Arbeitsraum möglich ist, so ist Abs. 1 nicht anzuwenden.
 (3) Abs. 1 ist nicht anzuwenden, wenn die Ermittlung und Beurteilung der Gefahren (§§ 4 und 41 ASchG) hinsichtlich des Arbeitsbereiches/des Arbeitsplatzes oder des Arbeitsvorganges, für den die Eignungs- und Folgeuntersuchungen durchzuführen sind, ergibt, dass
 - 1. Arbeitnehmer/innen mit Tätigkeiten, bei denen sie einer Einwirkung nach Abs. 1 ausgesetzt sind, im Durchschnitt einer Arbeitswoche nicht länger als eine Stunde pro Arbeitstag beschäftigt werden, ausgenommen die Einwirkung eindeutig krebserzeugender Arbeitsstoffe, oder
-- 2. das durchschnittliche tägliche Expositionsausmaß maximal der Hälfte des MAK-Werts (als Tagesmittelwert) entspricht, wobei dies durch eine repräsentative Messung im Sinne des 5. Abschnittes der Grenzwerteverordnung 2011 (GKV 2011), BGBl. II Nr. 429/2011, zu belegen ist. Dies gilt nicht für Arbeitsstoffe, die gemäß Anhang I (Stoffliste) der GKV 2011 in Spalte 12 mit „H“ gekennzeichnet sind.
+- 2. das durchschnittliche tägliche Expositionsausmaß maximal der Hälfte des MAK-Werts (als Tagesmittelwert) entspricht, wobei dies durch eine repräsentative Messung im Sinne des 5. Abschnittes der Grenzwerteverordnung 2020 (GKV), BGBl. II 253/2001, in der jeweils geltenden Fassung, zu belegen ist. Dies gilt nicht für Arbeitsstoffe, die gemäß Anhang I (Stoffliste) der GKV in Spalte 12 mit „H“ gekennzeichnet sind.
+(3a) Ungeachtet der Einstufung als eindeutig krebserzeugend gilt für Quarzfeinstaub Abs. 3 Z 1. Abs. 1 ist auf Quarzfeinstaub nicht anzuwenden, wenn
+- 1. die Einhaltung des MAK-Wertes durch eine repräsentative Messung im Sinne des 5. Abschnitts der GKV oder durch Vergleichsdaten im Sinn des Abs. 6 nachgewiesen wird und
+- 2. die Exposition der Arbeitnehmerinnen und Arbeitnehmer durch die zu setzenden Schutzmaßnahmen möglichst niedrig gehalten wird.
 (4) Abs. 1 ist für eindeutig krebserzeugende Arbeitsstoffe nicht anzuwenden, wenn die Ermittlung und Beurteilung (§§ 4 und 41 ASchG) hinsichtlich des Arbeitsbereiches/des Arbeitsplatzes oder des Arbeitsvorganges, für den die Eignungs- und Folgeuntersuchungen durchzuführen sind, ergibt, dass
 - 1. die Arbeitsstoffbelastung im Organismus der untersuchten Arbeitnehmer/innen in drei aufeinander folgenden Untersuchungen die Referenzwerte der jeweiligen Arbeitsstoffe für Erwachsene (www.arbeitsinspektion.gv.at) nicht überschreitet oder
-- 2. das durchschnittliche tägliche Expositionsausmaß maximal 1/20 des TRK-Werts (als Tagesmittelwert) entspricht, wobei dies durch eine repräsentative Messung im Sinne des 5. Abschnittes der GKV 2011 zu belegen ist. Dies gilt nicht für Arbeitsstoffe, die gemäß Anhang I (Stoffliste) der GKV 2011 in Spalte 12 mit „H“ gekennzeichnet sind.
+- 2. das durchschnittliche tägliche Expositionsausmaß maximal 1/20 des TRK-Werts (als Tagesmittelwert) entspricht, wobei dies durch eine repräsentative Messung im Sinne des 5. Abschnittes der GKV zu belegen ist. Dies gilt nicht für Arbeitsstoffe, die gemäß Anhang I (Stoffliste) der GKV in Spalte 12 mit „H“ gekennzeichnet sind.
 (5) Abs. 1 ist weiters nicht anzuwenden, wenn durch eine Bewertung nach dem Stand der Technik unter Berücksichtigung von Vergleichsdaten (insbesondere Angaben von Hersteller/innen und Inverkehrbringer/innen, Berechnungsverfahren sowie Messergebnisse vergleichbarer Arbeitsplätze) repräsentativ für den jeweiligen Arbeitsplatz nachgewiesen wird, dass das durchschnittliche tägliche Expositionsausmaß maximal die Hälfte des MAK-Werts bzw. 1/20 des TRK-Werts beträgt.
 
 ## § 3
@@ -94,11 +97,11 @@ language_status: "official"
 - 2. ppeak = 112 Pa (entspricht: LC,peak = 135 dB).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40184875","since":"2016-08-01","amended_by":"BGBl. II Nr. 179/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40226242","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
 
 **Sonstige besondere Untersuchungen gemäß § 51 ASchG**
 § 5. (1) Arbeitgeber/innen müssen dafür sorgen, daß Arbeitnehmer/innen, die eine Tätigkeit ausüben, bei der sie einer der nachstehenden Einwirkungen ausgesetzt sind, sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer ärztlichen Untersuchung unterziehen können:
-- 1. eindeutig krebserzeugende Arbeitsstoffe im Sinne der Verordnung über Grenzwerte für Arbeitsstoffe sowie über krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe (Grenzwerteverordnung 2011 – GKV 2011),
+- 1. eindeutig krebserzeugende Arbeitsstoffe im Sinne der Verordnung über Grenzwerte für Arbeitsstoffe sowie über krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe (Grenzwerteverordnung – GKV),
 - 2. biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 gemäß § 40 Abs. 5 ASchG
 - 3. Vibrationen, die einen Auslösewert (Hand-Arm-Vibrationen:ahw,8h = 2,5 m/s2 und Ganzkörper-Vibrationen) aw,8h = 0,5 m/s2) überschreiten,
 - 4. inkohärente künstliche optische Strahlung oder kohärente optische Strahlung (LASER), durch die Expositionsgrenzwerte nach § 3 der Verordnung optische Strahlung – VOPST, BGBl. II Nr. 221/2010 überschritten werden,
@@ -182,7 +185,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher Lärmeinwirkung verbunden sind, auch beschäftigt werden, wenn Tonschwellenaudiogramme im Rahmen der Untersuchungen gemäß § 50 Abs. 2 ASchG von qualifizierten Bediensteten der Träger der Unfallversicherung unter der Verantwortung eines Arztes durchgeführt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40207638","since":"2018-09-18","amended_by":"BGBl. II Nr. 246/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40226243","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
 
 **Schlußbestimmungen**
 § 11. (1) § 5 Abs. 3 dieser Verordnung tritt mit 1. Februar 1997 in Kraft.
@@ -205,6 +208,7 @@ Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher L�
 (15) § 5 Abs. 1 Z 4 u. 5, § 8 Abs. 2 und § 11 Abs. 14 in der Fassung der Verordnung BGBl. II Nr. 179/2016, in Anlage 1 die Ergänzung der Tabelle III „Sonstige besondere Untersuchungen (§ 5)“ um elektromagnetische Felder, in Anlage 2 die Ergänzung des Inhaltsverzeichnisses zu Teil IV um „6. Elektromagnetische Felder“ sowie die Ergänzung in Teil IV um die Untersuchungsrichtlinien „6. Einwirkung durch elektromagnetische Felder“ treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (15) Der Titel der Verordnung und § 6 Abs. 7a bis 7c in der Fassung BGBl. II Nr. 253/2017 treten mit dem der Kundmachung folgenden Monatsersten in Kraft. Gleichzeitig tritt § 6 Abs. 9 außer Kraft.
 (16) Die Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz, mit der die Grenzwerteverordnung 2011 (GKV 2011) und die Verordnung über die Gesundheitsüberwachung am Arbeitsplatz 2017 (VGÜ 2017) geändert werden, BGBl. II Nr. 238/2018, ist nicht in Kraft getreten.
+(17) § 2 Abs. 3 bis 4 und § 5 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 382/2020 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40228277","since":"2020-03-15","amended_by":"BGBl. II Nr. 550/2020"} -->
