@@ -342,7 +342,7 @@ language_status: "official"
 | vorhanden sein. |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12115755","since":"1998-11-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40226238","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
 
 **Anhang 2**
 **ORGANISMENLISTEN**
@@ -545,7 +545,10 @@ language_status: "official"
 | Hepatitis-E-Virus | 3 (**) |
 | Norwalk-Virus | 2 |
 | Sonstige Caliciviridae | 2 |
-| Coronaviridae | 2 |
+| Coronaviridae |
+| Severe-Acute-Respiratory-Syndrome-Related-Coronavirus-2 (SARS-CoV-2)(1) | 3 |
+| Sonstige Coronaviridae | 2 |
+| (1) Nichtproliferative diagnostische Laborarbeiten an SARS-CoV-2 sind in einer Einrichtung unter Anwendung von Verfahren durchzuführen, bei denen mindestens die Schutzmaßnahmen nach Anhang 1.RG2 getroffen werden. Proliferative Arbeiten an SARS-CoV-2 sind in einem Hochsicherheitslabor, in dem mindestens die Schutzmaßnahmen nach Anhang 1.RG3 getroffen werden, mit Unterdruck zur Atmosphäre durchzuführen. |
 | Filoviridae |
 | Ebola-Virus | 4 |
 | Marburg-Virus | 4 |
