@@ -2350,6 +2350,27 @@ betraut.
   - b) die Anzahl der gehaltenen Aktien und,
   - c) nur soweit dies von der Gesellschaft angefordert wird, eine oder mehrere der folgenden Angaben: die Kategorien oder Gattungen der gehaltenen Aktien oder das Datum, ab dem die Aktien gehalten werden.
 
+## § 180
+<!-- {"label":"§ 180","id":"NOR40216699","since":"2020-09-03","amended_by":"BGBl. I Nr. 64/2019"} -->
+
+**Übermittlung von Informationen**
+§ 180. (1) Die Intermediäre haben unverzüglich die folgenden Informationen seitens der Gesellschaft an den Aktionär oder an einen vom Aktionär benannten Dritten zu übermitteln:
+- 1. die Informationen, die die Gesellschaft dem Aktionär erteilen muss, damit der Aktionär aus seinen Aktien erwachsende Rechte ausüben kann, und die für alle Aktionäre bestimmt sind, die Aktien der betreffenden Gattung halten, oder
+- 2. wenn die Informationen gemäß Z 1 den Aktionären auf der Website der Gesellschaft zur Verfügung stehen, eine Mitteilung, in der angegeben wird, wo diese Informationen auf der Website der Gesellschaft gefunden werden können.
+(2) Die Gesellschaften haben den Intermediären die Informationen gemäß Abs. 1 Z 1 oder die Mitteilung gemäß Abs. 1 Z 2 rechtzeitig und in standardisierter Form zu liefern.
+(3) Die Informationen gemäß Abs. 1 Z 1 oder die Mitteilung gemäß Abs. 1 Z 2 müssen nicht übermittelt oder weitergeleitet werden, wenn die Gesellschaften diese Informationen oder diese Mitteilung direkt allen ihren Aktionären oder einem vom Aktionär benannten Dritten übermitteln.
+(4) Die Intermediäre haben den Gesellschaften unverzüglich die von den Aktionären erhaltenen Informationen im Zusammenhang mit der Ausübung der mit den Aktien verbundenen Rechte zu übermitteln, im Einklang mit den Anweisungen der Aktionäre.
+(5) Gibt es in einer Kette von Intermediären mehr als einen Intermediär, haben diese die Informationen gemäß den Abs. 1 und 4 unverzüglich von einem Intermediär zum nächsten weiterzuleiten, es sei denn, die Informationen können vom Intermediär direkt der Gesellschaft oder dem Aktionär oder einem vom Aktionär benannten Dritten übermittelt werden.
+
+## § 181
+<!-- {"label":"§ 181","id":"NOR40216700","since":"2020-09-03","amended_by":"BGBl. I Nr. 64/2019"} -->
+
+**Erleichterung der Ausübung von Aktionärsrechten**
+§ 181. (1) Die Intermediäre haben die Ausübung der Rechte durch den Aktionär, einschließlich des Rechts auf Teilnahme an und Stimmabgabe in Hauptversammlungen, durch mindestens eine der folgenden Maßnahmen zu erleichtern:
+- 1. Der Intermediär trifft die erforderlichen Vorkehrungen, damit der Aktionär oder ein vom Aktionär benannter Dritter die Rechte selbst ausüben kann;
+- 2. der Intermediär übt die mit den Aktien verbundenen Rechte mit ausdrücklicher Genehmigung und gemäß den Anweisungen des Aktionärs zu dessen Gunsten aus.
+(2) Erhält der Intermediär eine Bestätigung gemäß § 126 Abs. 2 oder § 128 Abs. 4 Aktiengesetz, BGBl. Nr. 98/1965 in der Fassung BGBl. Nr. 63/2019, hat er sie unverzüglich dem Aktionär oder einem vom Aktionär benannten Dritten zu übermitteln. Gibt es in einer Kette von Intermediären mehr als einen Intermediär, haben diese die erhaltene Bestätigung unverzüglich von einem Intermediär zum nächsten weiterzuleiten, es sei denn, die Bestätigung kann direkt dem Aktionär oder einem vom Aktionär benannten Dritten übermittelt werden.
+
 ## § 182
 <!-- {"label":"§ 182","id":"NOR40216701","since":"2019-06-10","amended_by":"BGBl. I Nr. 64/2019"} -->
 
@@ -2431,7 +2452,7 @@ Die Informationen nach diesem Absatz haben auf den Websites der Stimmrechtsberat
 (4) Diese Bestimmung gilt auch für Stimmrechtsberater, die weder ihren Sitz noch ihre Hauptverwaltung im Inland haben und ihre Tätigkeiten über eine Niederlassung im Inland ausüben.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40216709","since":"2019-07-24","amended_by":"BGBl. I Nr. 64/2019"} -->
+<!-- {"label":"§ 189","id":"NOR40216708","since":"2020-09-03","amended_by":"BGBl. I Nr. 64/2019"} -->
 
 **4. Abschnitt**
 **Strafbestimmungen**
