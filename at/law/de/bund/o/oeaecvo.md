@@ -96,7 +96,7 @@ Für diese Aufgaben besteht Betriebspflicht. Die luftfahrtüblichen Kundmachunge
 § 8a. Soweit sich die in dieser Verordnung verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40176879","since":"2015-12-12","amended_by":"BGBl. II Nr. 409/2015"} -->
+<!-- {"label":"§ 9","id":"NOR40226322","since":"2020-09-05","amended_by":"BGBl. II Nr. 388/2020"} -->
 
 **Inkrafttreten**
 § 9. (1) § 1 tritt hinsichtlich der Regelungen für Fallschirme, Segelflieger und Freiballone am 1. Juli 1994 in Kraft.
@@ -109,3 +109,4 @@ Für diese Aufgaben besteht Betriebspflicht. Die luftfahrtüblichen Kundmachunge
 (8) § 1 und § 2 in der Fassung der Verordnung BGBl. II Nr. 145/2010 treten mit 25. Mai 2010 in Kraft.
 (9) § 1 Abs. 1 Z 2, Z 4 und Z 10 in der Fassung der Verordnung BGBl. II Nr. 261/2012 tritt mit 15. September 2012 in Kraft.
 (10) § 1, § 2 Abs. 2, die Überschrift zu § 3, § 3 sowie § 8a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 209/2015 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
+(11) § 1 Abs. 1 und Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 388/2020 tritt mit 15. September 2020 in Kraft
