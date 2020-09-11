@@ -572,6 +572,12 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 **Einteilung des Studienjahres**
 § 36. Das Studienjahr beginnt am 1. Oktober und endet am 30. September des Folgejahres. Es besteht aus dem Wintersemester und dem Sommersemester, jeweils einschließlich der lehrveranstaltungsfreien Zeit. Das Hochschulkollegium hat nähere Bestimmungen über Beginn und Ende der Semester und der lehrveranstaltungsfreien Zeit zu erlassen.
 
+## § 37
+<!-- {"label":"§ 37","id":"NOR40224771","since":"2020-09-11","amended_by":"BGBl. I Nr. 101/2020"} -->
+
+**Umfang der Studien im Sinne des Europäischen Systems zur Anrechnung von Studienleistungen**
+§ 37. Der Umfang der Studien ist im Sinne des Europäischen Systems zur Anrechnung von Studienleistungen (European Credit Transfer System – ECTS, 253/2000/EG, Amtsblatt Nr. L 28 vom 3. Februar 2000) in ECTS-Anrechnungspunkten anzugeben. Mit diesen Anrechnungspunkten ist der relative Anteil des mit den einzelnen Studienleistungen verbundenen Arbeitspensums zu bestimmen, wobei das Arbeitspensum eines Jahres 1 500 Echtstunden zu betragen hat und diesem Arbeitspensum 60 Anrechnungspunkte zugeteilt werden.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40196641","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
 
@@ -1208,7 +1214,7 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 (6) Die Taxe für die Nostrifizierung eines ausländischen Studienabschlusses beträgt 150 Euro. Die Taxe ist im Voraus zu entrichten. Sie verfällt, wenn der Antrag auf Nostrifizierung abgewiesen oder zurückgezogen wird.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40202612","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 69","id":"NOR40224763","since":"2020-09-11","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **6. Abschnitt**
 **Studienbeiträge**
@@ -1223,7 +1229,7 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 (3) Außerordentliche Studierende, die ausschließlich zum Besuch einzelner Lehrveranstaltungen aus wissenschaftlichen Fächern zugelassen sind, haben unabhängig von ihrer Staatsangehörigkeit einen Studienbeitrag von 363,36 Euro für jedes Semester zu entrichten.
 (4) Studierende, die zu mehreren Studien, auch an mehreren Pädagogischen Hochschulen und Universitäten, zugelassen sind, haben den Studienbeitrag nur einmal zu entrichten. Dies gilt auch für Studierende, die zu einem gemeinsam mit einer Universität eingerichteten Studium zugelassen sind, wobei die Einhebung des Studienbeitrages durch die zulassende Bildungseinrichtung erfolgt.
 (5) Der Studienbeitrag ist für jedes Semester im Voraus zu entrichten. Die Studienbeiträge verbleiben der jeweiligen Pädagogischen Hochschule als Drittmittel gemäß § 77. Der Studienbeitrag von Studierenden, die ein von mehreren Pädagogischen Hochschulen und bzw. oder Universitäten gemeinsam eingerichtetes Studium betreiben oder die zu mehreren Studien verschiedener Pädagogischen Hochschulen und bzw. oder Universitäten zugelassen sind, ist unter den beteiligten Pädagogischen Hochschulen und Universitäten gemäß einer abzuschließenden Vereinbarung aufzuteilen.
-(6) Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung festzulegen (Studienbeitragsverordnung).
+(6) Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen (Studienbeitragsverordnung).
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40196610","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -1269,10 +1275,10 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 § 73. Hochschulangehörige dürfen nicht gegen ihr Gewissen zur Mitwirkung bei einzelnen wissenschaftlichen oder künstlerischen Arbeiten verhalten werden. Aus einer Weigerung zur Mitwirkung darf ihnen kein Nachteil erwachsen. Vorgesetzten gegenüber ist die Verweigerung der Mitwirkung jedoch schriftlich bekannt zu geben.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40196614","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 74","id":"NOR40224764","since":"2020-09-11","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **Veröffentlichungen**
-§ 74. Hochschulangehörige haben das Recht, eigene wissenschaftliche oder künstlerische Arbeiten selbstständig zu veröffentlichen. Bei der Veröffentlichung der Ergebnisse der Forschung sind Hochschulangehörige, die einen eigenen wissenschaftlichen Beitrag zu dieser Arbeit geleistet haben, dem geleisteten Beitrag entsprechend zu nennen.
+§ 74. Jede und jeder Angehörige der Pädagogischen Hochschule hat das Recht, eigene wissenschaftlich-berufsfeldbezogene oder künstlerische Arbeiten selbstständig zu veröffentlichen. Bei der Veröffentlichung der Ergebnisse der Forschung und der Entwicklung und Erschließung der Künste sind Angehörige der Pädagogischen Hochschule, die einen eigenen wissenschaftlichen oder künstlerischen Beitrag zu dieser Arbeit geleistet haben, als Mitautorinnen oder Mitautoren zu nennen.
 
 ## § 74a
 <!-- {"label":"§ 74a","id":"NOR40202614","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -1341,7 +1347,7 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 - 3. im Übrigen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40212214","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 80","id":"NOR40224765","since":"2020-09-11","amended_by":"BGBl. I Nr. 101/2020"} -->
 
 **In-Kraft-Treten**
 § 80. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -1385,6 +1391,12 @@ Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 129/2017 können bereits a
 - 2. § 1 Abs. 3, § 21 Abs. 5 sowie § 33 Abs. 3 treten mit 25. Mai 2018 in Kraft.
 (15) Die §§ 50 Abs. 11, 52 Abs. 1 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 sind auf Anträge für die Zulassung zu Studien ab dem Sommersemester 2019 anzuwenden.
 (16) § 8 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 tritt mit 1. September 2020 in Kraft.
+(17) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 101/2020 geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmungen gilt Folgendes:
+- 1. Das Inhaltsverzeichnis hinsichtlich der den § 37, den § 82e sowie den § 82f betreffenden Zeilen sowie § 37 samt Überschrift, § 69 Abs. 6, § 74 und § 82f samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. das Inhaltsverzeichnis hinsichtlich der den § 33 betreffenden Zeile sowie § 7 Abs. 2, § 15 Abs. 3 Z 4a, 5 und 10, § 17 Abs. 1 Z 5, § 18 Abs. 2a und 4, § 20 Abs. 1, § 22 Abs. 3, § 28 Abs. 2 Z 7 und 8, § 30 Abs. 2 Z 1, § 33 samt Überschrift sowie § 34 Abs. 2 treten mit 1. Jänner 2021 in Kraft,
+- 3. § 12 Abs. 1 bis 2a, § 12 Abs. 9 Z 1, 1a, 1b, 2, 4, 6 und 7, § 13 Abs. 2 Z 1, § 13 Abs. 3, § 13 Abs. 4, § 14 Abs. 1 bis 4, § 15 Abs. 3 Z 3, 12 und 13, § 17 Abs. 1 Z 2, 2a, 2b, 2c, § 28 Abs. 2 Z 1, § 29, § 30 Abs. 1 und Abs. 3 sowie § 31 Abs. 1 und 3 treten mit 1. April 2021 in Kraft,
+- 4. das Inhaltsverzeichnis hinsichtlich der den § 47 betreffenden Zeile, § 17 Abs. 1 Z 7 und § 47 samt Überschrift treten am 31. Dezember 2020 außer Kraft,
+- 5. § 20 Abs. 2 Z 4 tritt mit Ablauf des 31. März 2021 außer Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40075852","since":"2007-10-01"} -->
@@ -1426,6 +1438,15 @@ Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 129/2017 können bereits a
 
 **Übergangsrecht betreffend Studienberechtigungsprüfungen gemäß Hochschul-Studienberechtigungsgesetz**
 § 82e. Erfolgreich abgelegte Studienberechtigungsprüfungen gemäß Hochschul-Studienberechtigungsgesetz, BGBl. I Nr. 71/2008, gelten als Studienberechtigungsprüfungen im Sinne des § 52c.
+
+## § 82f
+<!-- {"label":"§ 82f","id":"NOR40224772","since":"2020-09-11","amended_by":"BGBl. I Nr. 101/2020"} -->
+
+**Übergangsrecht zum Bundesgesetz BGBl. I Nr. 101/2020**
+§ 82f. (1) Für am 31. März 2021 amtierende Rektorinnen und Rektoren gilt bis zum Ende ihrer jeweils laufenden Funktionsperiode § 13 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2020. Sie üben ihr Amt bis zum Ende ihrer jeweiligen Funktionsperiode aus.
+(2) Die am 31. März 2021 amtierenden Vizerektorinnen und Vizerektoren üben ihr Amt bis zum Zeitpunkt des Amtsantritts der auf Vorschlag der neuen Rektorin oder des neuen Rektors bestellten Vizerektorinnen und Vizerektoren aus.
+(3) Für am 31. März 2021 laufende Ausschreibungs- und Auswahlverfahren gemäß den §§ 13 und 14 gelten bis zum Abschluss dieser Verfahren und Bestellung durch die zuständige Bundesministerin oder den zuständigen Bundesminister die Regelungen in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2020.
+(4) Wahlordnungen für die Wahl des Mitglieds im Hochschulrat gemäß § 28 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2020 können bereits ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag erlassen werden sowie in Kraft treten. Sie sind bis spätestens 31. Dezember 2020 zu erlassen und haben spätestens am 1. Jänner 2021 in Kraft zu treten. Vorbereitungshandlungen für die Wahl des Mitglieds im Hochschulrat, die Wahl des Mitglieds im Hochschulrat hinsichtlich der Funktionsperiode ab 1. April 2021 sowie die Mitteilung an die zuständige Bundesministerin oder den zuständigen Bundesminister gemäß § 17 Abs. 1 Z 2c in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2020 können bereits ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag durchgeführt werden und sind bis spätestens 31. März 2021 durchzuführen.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40075854","since":"2006-04-01"} -->
