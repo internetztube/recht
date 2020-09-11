@@ -11691,6 +11691,14 @@ Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 § 739. (1) § 292 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2020 tritt rückwirkend mit 1. Jänner 2020 in Kraft.
 (2) In Fällen, in denen durch die Absenkung des Prozentsatzes nach § 292 Abs. 8 von 13% auf 10% durch das Bundesgesetz BGBl. I Nr. 73/2020 ein Anspruch auf Ausgleichszulage entsteht, gebührt diese abweichend von § 296 Abs. 2 mit Erfüllung der Voraussetzungen, frühestens ab 1. Jänner 2020, wenn der Antrag auf Ausgleichszulage im Jahr 2020 gestellt wird.
 
+## § 740
+<!-- {"label":"§ 740","id":"NOR40225991","since":"2020-09-11","amended_by":"BGBl. I Nr. 100/2020"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 100/2020**
+§ 740. (1) § 733 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2020 tritt rückwirkend mit 1. Juni 2020 in Kraft.
+(2) § 351c Abs. 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2020 tritt mit 1. September 2020 in Kraft.
+(3) Sofern die Preise für die vom § 351c Abs. 14 erfassten Arzneispezialitäten bis 1. Oktober 2021 innerhalb des Preisbandes gesenkt werden, sind Streichungen für diese Arzneispezialitäten nach § 351f Abs. 1 aus gesundheitsökonomischen Gründen bis 1. April 2022 ausgeschlossen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
