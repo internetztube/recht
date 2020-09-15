@@ -13,7 +13,7 @@ language_status: "official"
 # ÖAeC-Zuständigkeitsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40176876","since":"2015-12-12","amended_by":"BGBl. II Nr. 409/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40226321","since":"2020-09-15","amended_by":"BGBl. II Nr. 388/2020"} -->
 
 § 1. (1) Die Zuständigkeit für folgende Amtshandlungen wird dem Österreichischen Aero Club übertragen:
 - 1. Ausstellung von Scheinen (einschließlich Erteilung von mit solchen Scheinen verbundenen Berechtigungen sowie Durchführung von Beurkundungen) für Ultraleichtpiloten, Segelflieger, Fallschirmspringer, Freiballonfahrer, Piloten von Hänge- beziehungsweise Paragleitern und Piloten von motorisierten Hänge- beziehungsweise Paragleitern (§ 1 Zivilluftfahrt-Personalverordnung 2006, BGBl. II Nr. 205/2006 – ZLPV 2006) sowie Widerrufe und Untersagungen in Bezug auf diese Scheine (§ 43 Luftfahrtgesetz – LFG),
@@ -29,7 +29,7 @@ language_status: "official"
 - 11. Nachprüfung von motorisierten Hänge- und Paragleitern und Festlegung von kürzeren Abständen für die periodische Nachprüfung (§ 69 ZLLV 2010),
 - 12. Anerkennung ausländischer Bestätigungen der zulässigen Verwendung im Fluge, Widerruf dieser Anerkennung (§§ 18 Abs. 2 und 19 Abs. 2 LFG) sowie Bewilligung der Fristverlängerung gemäß § 15 Abs. 4 LFG für motorisierte Hänge- und Paragleiter,
 - 13. Feststellung der mangelnden Voraussetzung für die Verwendung im Fluge (§ 70 ZLLV 2010) für motorisierte Hänge- und Paragleiter,
-- 14. Nachprüfung von Segelflugzeugen gemäß Anhang II der Verordnung (EG) Nr. 216/2008 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, zur Aufhebung der Richtlinie 91/670/EWG des Rates, der Verordnung (EG) Nr. 1592/2002 und der Richtlinie 2004/36/EG, ABl. Nr. L 79 vom 19.3.2008 S.1, in der jeweils geltenden Fassung (§ 40 Abs. 1 Z 1, 2, 3, 4, 5 und 7 ZLLV 2010),
+- 14. Nachprüfung von Segelflugzeugen gemäß Anhang I der Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates vom 4. Juli 2018 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, sowie zur Änderung der Verordnungen (EG) Nr. 2111/2005, (EG) Nr. 1008/2008, (EU) Nr. 996/2010, (EU) Nr. 376/2014 und der Richtlinien 2014/30/EU und 2014/53/EU des Europäischen Parlaments und des Rates, und zur Aufhebung der Verordnungen (EG) Nr. 552/2004 und (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates und der Verordnung (EWG) Nr. 3922/91 des Rates, ABl. Nr. L 212/1 vom 22.8.2018, in der jeweils geltenden Fassung (§ 40 Abs. 1 Z 1, 2, 3, 4, 5 und 7 ZLLV 2010),
 - 15. Nachprüfung von Ultraleichtflugzeugen (§ 40 Abs. 1 Z 1, 2, 3, 4, 5 und 7 ZLLV 2010),
 - 16. Bewilligung von Instandhaltungs- und Instandhaltungshilfsbetrieben für motorisierte Hänge- und Paragleiter (§§ 72 ZLLV 2010) und deren Instandhaltungsbetriebshandbücher,
 - 17. Veröffentlichung von Lufttüchtigkeitshinweisen, Vorschreibung und luftfahrtübliche Kundmachung von Lufttüchtigkeitsanweisungen gemäß § 76 ZLLV 2010 sowie Durchführung der Aufgaben als Aufsichtsbehörde gemäß § 79 ZLLV 2010 für Fallschirme, Hänge- und Paragleiter sowie motorisierte Hänge- und Paragleiter,
@@ -39,7 +39,7 @@ language_status: "official"
 Für diese Aufgaben besteht Betriebspflicht. Die luftfahrtüblichen Kundmachungen haben im Internet auf der Homepage des Österreichischen Aero Clubs allgemein zugänglich und dauerhaft zu erfolgen.
 (2) Durch die Übertragung gemäß Abs. 1 Z 11, 14 und 15 werden die gemäß § 40 Abs. 4 bzw. § 69 Abs. 2 ZLLV 2010 übertragenen Zuständigkeiten nicht berührt.
 (3) Eine Durchschrift der Nachprüfungsbescheinigungen und gegebenenfalls der Verwendungsbescheinigungen nach Durchführung der Nachprüfungen gemäß Abs. 1 Z 14 und 15 sind der Austro Control GmbH spätestens bis zum Ende des Folgemonates zu übermitteln. Festgestellte Mängel, welche die Lufttüchtigkeit beeinträchtigen und vom Luftfahrzeughalter nicht fristgerecht behoben wurden, sind der Austro Control GmbH unverzüglich zu melden.
-(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 145/2010)
+(4) Von der Übertragung in Abs. 1 in Bezug auf Ultraleichtluftfahrzeuge oder Ultraleichtpiloten sind Hubschrauber und Luftschiffe samt den entsprechenden Berechtigungen für Piloten ausgenommen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40176877","since":"2015-12-12","amended_by":"BGBl. II Nr. 409/2015"} -->
