@@ -60,7 +60,7 @@ Jede Einrichtung hat in dem von ihr auszustellenden Sprachdiplom oder Kurszeugni
 § 5. Die Landesregierung hat die Personen, bei denen nach § 34 StbG eine Entziehung der Staatsbürgerschaft in Betracht kommen könnte, in Evidenz zu halten und hievon im Fall eines Wechsels in der örtlichen Zuständigkeit die nunmehr zuständige Landesregierung zu verständigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40157573","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40226421","since":"2020-09-15","amended_by":"BGBl. II Nr. 399/2020"} -->
 
 **Zu § 46 StbG**
 § 8. (1) Die angeführten staatsbürgerschaftsrechtlichen Urkunden sind nach den Mustern der folgenden Anlagen auszufertigen:
@@ -70,9 +70,9 @@ Jede Einrichtung hat in dem von ihr auszustellenden Sprachdiplom oder Kurszeugni
 - 4. Anlage 4: Bestätigung über das Ausscheiden aus dem österreichischen Staatsverband im Falle des Erwerbes einer fremden Staatsangehörigkeit (§ 30 Abs. 1 StbG);
 - 5. Anlage 5: Bescheid über den Verlust der Staatsbürgerschaft infolge Verzichtes (§ 38 Abs. 3 StbG);
 - 6. Anlage 6: Staatsbürgerschaftsnachweis (§ 44 StbG);
-- 7. Anlage 8: Bescheid über den Wiedererwerb der Staatsbürgerschaft durch Anzeige (§ 58c Abs. 2 StbG);
-- 8. Anlage 8a: Bescheid über den Erwerb der Staatsbürgerschaft durch Anzeige, sofern nicht ein anderes Bescheidmuster gemäß dieser Verordnung anwendbar ist;
-(2) Für die Ausfertigung der Urkunden nach dem Muster der Anlagen 1, 2, 3, 5, 7, 8 und 8a dürfen nur durch einen Dienstleister hergestellte Vordrucke auf Sicherheitspapier (Anlage 13) verwendet werden. Die Vordrucke sind von den Behörden streng zu verrechnen. Die Anlagen 4 und 6 sind auf weißem Papier mit Mindestgewicht 100g/m2 auszustellen.
+- 7. Anlage 7: Bescheid über den Erwerb der Staatsbürgerschaft durch Anzeige, sofern nicht ein anderes Bescheidmuster gemäß dieser Verordnung anwendbar ist.
+(Anm.: Z 8 aufgehoben durch BGBl. II Nr. 399/2020)
+(2) Für die Ausfertigung der Urkunden nach dem Muster der Anlage 1, 2, 3, 5 und 7 dürfen nur durch einen Dienstleister hergestellte Vordrucke auf Sicherheitspapier (Anlage 13) verwendet werden. Die Vordrucke sind von den Behörden streng zu verrechnen. Die Anlagen 4 und 6 sind auf weißem Papier mit Mindestgewicht 100g/m2 auszustellen.
 (3) Umfaßt die Ausfertigung auch den Text einer Anlage, so kann die Behörde bei Bescheiden über die Verleihung der Staatsbürgerschaft (mit Erstreckung der Verleihung) sowie bei Bestätigungen über das Ausscheiden aus dem Staatsverband abweichend von den Anlagen 2 und 4 wie folgt vorgehen:
 - 1. bei Erstreckung der Verleihung nur auf den Ehegatten oder eingetragenen Partner: Entfall der Wortfolge „und gemäß § 17 auf folgende(s) Kind(er):“ und der für die Kinder vorgesehenen Zeilen;
 - 2. bei Erstreckung der Verleihung auf den Ehegatten oder eingetragenen Partner und ein Kind:
@@ -107,7 +107,7 @@ Z ... auf das Kind:“ und Entfall der nachfolgenden Ziffer „1.“ sowie der f
 § 17. Tritt ein Wechsel in der Evidenzstelle ein (zB weil eine Gemeinde einem Gemeindeverband angeschlossen wird oder aus einem solchen ausscheidet), so sind die hievon betroffenen Karteiblätter samt den dazugehörenden Unterlagen der nunmehr nach § 49 Abs. 2 StbG zuständigen Evidenzstelle zu übergeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40157329","since":"2013-10-19","amended_by":"BGBl. II Nr. 307/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40226422","since":"2020-09-15","amended_by":"BGBl. II Nr. 399/2020"} -->
 
 **Zu § 51 StbG**
 § 18. (1) Die Evidenzstelle hat unbeschadet der Bestimmungen der §§ 20 und 21 in der Staatsbürgerschaftsevidenz festzuhalten, auf Grund welcher Gesetzesstelle die verzeichnete Person die Staatsbürgerschaft erworben hat. Überdies ist im einzelnen anzumerken:
@@ -229,7 +229,7 @@ der Tag des Staatsbürgerschaftserwerbes;
 - b) nach dem 31. Mai 1985 (§ 58c des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1985 und § 58c des Staatsbürgerschaftsgesetzes 1985):
 die Landesregierung, welche den Feststellungsbescheid über den Erwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl des Bescheides;
 der Tag des Staatsbürgerschaftserwerbes;
-24. Anzeige gem. § 58c Abs. 2 des Staatsbürgerschaftsgesetzes 1985 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1993: die Landesregierung, welche den Feststellungsbescheid über den Wiedererwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl des Bescheides; der Tag des Wiedererwerbes der Staatsbürgerschaft;
+- 24. Anzeige gemäß § 58c des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 96/2019: die Landesregierung, welche den Feststellungsbescheid über den Erwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl des Bescheides; der Tag des Erwerbes der Staatsbürgerschaft;
 25. Anzeige gemäß § 59 Abs. 1 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 135/2009:
 die Landesregierung, welche den Feststellungsbescheid über den rückwirkenden Erwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl;
 der Tag des rückwirkenden Erwerbes der Staatsbürgerschaft;
@@ -418,14 +418,45 @@ der Zeitpunkt der Wirksamkeit.
 (3) Die Eintragung ist durch Freigabe im ZSR abzuschließen.
 
 ## § 39b
-<!-- {"label":"§ 39b","id":"NOR40157588","since":"2014-11-01","amended_by":"BGBl. II Nr. 323/2013"} -->
+<!-- {"label":"§ 39b","id":"NOR40226426","since":"2020-09-15","amended_by":"BGBl. II Nr. 399/2020"} -->
+
+**Zu § 58c StbG**
+§ 39b. (1) Die bei der Anzeigelegung gemäß § 58c StbG erforderlichen Urkunden und Nachweise sind der Behörde oder der gemäß § 41 Abs. 2 StbG zuständigen Vertretungsbehörde jeweils im Original und in Kopie vorzulegen.
+(2) Die Behörde oder die gemäß § 41 Abs. 2 StbG zuständige Vertretungsbehörde prüft die vorgelegten, der Anzeige anzuschließenden Kopien auf ihre vollständige Übereinstimmung mit dem Original und bestätigt dies mit einem Vermerk auf der Kopie.
+(3) Urkunden und Nachweise, die nicht in deutscher Sprache verfasst sind, sind auf Verlangen der Behörde zusätzlich in einer Übersetzung ins Deutsche vorzulegen.
+(4) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
+
+## § 39c
+<!-- {"label":"§ 39c","id":"NOR40226427","since":"2020-09-15","amended_by":"BGBl. II Nr. 399/2020"} -->
+
+§ 39c. (1) Der Anzeige gemäß § 58c Abs. 1 StbG sind insbesondere folgende Urkunden und Nachweise anzuschließen:
+- 1. gültiges Reisedokument (§ 2 Abs. 4 Z 4 und 5 FPG);
+- 2. Geburtsurkunde des Anzeigelegers oder ein dieser gleichzuhaltendes Dokument;
+- 3. aktuelles Lichtbild des Anzeigelegers (von 3,5 x 4,5 cm bis 4,0 x 5,0 cm);
+- 4. Urkunden und sonstige Bescheinigungsmittel zum Vorliegen der Voraussetzungen des § 58c Abs. 1 StbG.
+(2) Der Anzeige gemäß § 58c Abs. 1a StbG sind insbesondere folgende Urkunden und Nachweise anzuschließen:
+- 1. gültiges Reisedokument (§ 2 Abs. 4 Z 4 und 5 FPG);
+- 2. Geburtsurkunde des Anzeigelegers oder ein dieser gleichzuhaltendes Dokument;
+- 3. aktuelles Lichtbild des Anzeigelegers (von 3,5 x 4,5 cm bis 4,0 x 5,0 cm);
+- 4. Urkunden oder sonstige Bescheinigungsmittel im Sinne des § 58c Abs. 1a StbG, die geeignet sind, das behauptete Verwandtschaftsverhältnis nachzuweisen, insbesondere Geburtsurkunden, Heiratsurkunden, Urkunden über die Ehescheidung, Partnerschaftsurkunden, Urkunden über die Auflösung der eingetragenen Partnerschaft, Nachweise über die Anerkennung oder gerichtliche Feststellung der Vaterschaft, Urkunden über die Annahme an Kindesstatt, Sterbeurkunden, Nachweise über Namensänderungen, Meldeunterlagen, Unterlagen über Begünstigungen, Fürsorgemaßnahmen oder Entschädigungsmaßnahmen nach dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, Unterlagen über die Rückstellung von entzogenen Vermögenswerten nach dem Staatsvertragsdurchführungsgesetz, BGBl. Nr. 165/1956, Unterlagen über den Bezug der Leistungen aus dem Fonds nach dem Hilfsfondsgesetz, BGBl. Nr. 25/1956;
+- 5. Urkunden, Unterlagen oder sonstige Bescheinigungsmittel im Sinne des § 58c Abs. 1a StbG, die geeignet sind nachzuweisen, dass der Vorfahre die Staatsbürgerschaft gemäß § 58c Abs. 1 StbG erworben hat oder erwerben hätte können.
+(3) Von der Vorlage von Urkunden und Nachweisen gemäß Abs. 1 Z 1 und 2 sowie Abs. 2 Z 1 und 2 kann abgesehen werden, wenn glaubhaft gemacht wird, dass deren Beschaffung nicht möglich ist und die Identität des Anzeigelegers anhand anderer unbedenklicher Dokumente festgestellt werden kann, wobei zur Beurteilung der Unbedenklichkeit insbesondere Verfahren gemäß § 5 StbG herangezogen werden können.
+(4) Eine Pflicht zur Vorlage von Urkunden nach Abs. 1 und 2 besteht nicht, wenn die zu beweisenden Tatsachen oder Rechtsverhältnisse durch Einsicht in das Zentrale Staatsbürgerschaftsregister (ZSR, § 56a StbG), oder in andere den Behörden insbesondere aus anderen Registern zur Verfügung stehende Unterlagen festgestellt werden können.
+
+## § 39d
+<!-- {"label":"§ 39d","id":"NOR40226428","since":"2020-09-15","amended_by":"BGBl. II Nr. 399/2020"} -->
+
+§ 39d. Anzeigen gemäß § 58c StbG sind schriftlich oder niederschriftlich, insbesondere mittels von den Behörden oder den gemäß § 41 Abs. 2 StbG zuständigen Vertretungsbehörden aufgelegten Anzeigeformularen, zu stellen.
+
+## § 39e
+<!-- {"label":"§ 39e","id":"NOR40226423","since":"2020-09-15","amended_by":"BGBl. II Nr. 399/2020"} -->
 
 **Zu § 64a Abs. 16 StbG**
-§ 39b. (1) Sofern die Person im ZPR erfasst ist, sind Daten gemäß § 39a Abs. 1 in das ZSR zu übernehmen und sind der Erwerbs- und Verlustgrund sowie früher ausgestellte Staatsbürgerschaftsnachweise zu ergänzen. Ist die Person nicht im ZPR erfasst, sind die in § 39a Abs. 1 genannten Daten im ZSR nachzuerfassen.
+§ 39e. (1) Sofern die Person im ZPR erfasst ist, sind Daten gemäß § 39a Abs. 1 in das ZSR zu übernehmen und sind der Erwerbs- und Verlustgrund sowie früher ausgestellte Staatsbürgerschaftsnachweise zu ergänzen. Ist die Person nicht im ZPR erfasst, sind die in § 39a Abs. 1 genannten Daten im ZSR nachzuerfassen.
 (2) Nachzuerfassen ist jedenfalls anlässlich des Erwerbs und Verlusts der Staatsbürgerschaft, sowie der Ausstellung von Staatsbürgerschaftsnachweisen und staatsbürgerschaftsrechtlichen Bestätigungen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40192049","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+<!-- {"label":"§ 40","id":"NOR40226424","since":"2020-09-15","amended_by":"BGBl. II Nr. 399/2020"} -->
 
 **Schlußbestimmung**
 § 40. (1) Die Staatsbürgerschaftsverordnung 1983, BGBl. Nr. 432, tritt außer Kraft.
@@ -434,12 +465,13 @@ der Zeitpunkt der Wirksamkeit.
 (4) § 2 Abs. 1 Z 4, 5, 7 und 8 sowie Abs. 3, §§ 4, 8 Abs. 1, 18 Abs. 1 und 2, die Überschriften zu den §§ 25, 28, 29, 30 und 32 und § 25 Abs. 1 Z 6 und 7 sowie die Anlage 8b in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 307/2013 treten mit Ablauf des Tages der Kundmachung dieser Verordnung in Kraft. Die §§ 4 Abs. 2 und 33 samt Überschrift sowie die Anlagen 7 und 11 in der Fassung vor der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 307/2013 treten mit Ablauf des Tages der Kundmachung dieser Verordnung außer Kraft. Die Anlagen 1 bis 3, 5, 8 und 8a in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 307/2013 treten mit 1. Jänner 2014 in Kraft. § 8 Abs. 1 Z 9 und die Anlage 8b in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 307/2013 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
 (5) Die Staatsbürgerschaftsevidenzen sind gemäß § 64a Abs. 16 StbG zwischen dem 1. November 2013 und dem 1. November 2014 weiterzuführen. Die §§ 8 Abs. 2, 14, 16, 19, 24, 25 Abs. 1 und 3, 34, 36 samt Überschrift, 37 und 38 samt Überschriften, 39a und 39b samt Überschriften sowie die Anlagen 4 und 6 in der Fassung der Verordnung BGBl. II Nr. 323/2013 treten mit 1. November 2014 in Kraft; gleichzeitig treten die §§ 6 und 7 samt Überschrift, 9, 11, 12, 13, 15, 31, 32 Abs. 3 und die Anlagen 9 und 10 außer Kraft.
 (6) Die Anlagen 4 und 6 in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft. Gleichzeitig tritt § 40 Abs. 3 außer Kraft.
+(7) Die §§ 8 Abs. 1 Z 7 und Abs. 2, 18 Abs. 1 Z 24, 39b samt Überschrift, 39c, 39d, 39e samt Überschrift und 41 sowie die Anlage 7 in der Fassung der Verordnung des Bundesministers für Inneres BGBl. II Nr. 399/2020 treten mit Ablauf des Tages der Kundmachung in Kraft. § 8 Abs. 1 Z 8 sowie die Anlagen 8 und 8a treten mit Ablauf des Tages der Kundmachung außer Kraft.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40116179","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 41","id":"NOR40226425","since":"2020-09-15","amended_by":"BGBl. II Nr. 399/2020"} -->
 
 **Sprachliche Gleichbehandlung**
-§ 41. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+§ 41. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160776","since":"1993-09-29"} -->
@@ -490,19 +522,12 @@ Restbestände an Drucksorten, die auf Grund der Bestimmungen der Verordnung BGBl
 **Staatsbürgerschaftsnachweis**
 (Anm.: Anlage 6 als PDF dokumentiert)
 
-## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40157345","since":"2014-01-01"} -->
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR40226429","since":"2020-09-15","amended_by":"BGBl. II Nr. 399/2020"} -->
 
-**Anlage 8**
-**Bescheid über den Wiedererwerb der Staatsbürgerschaft durch Anzeige**
-(Anm.: Anlage 8 als PDF dokumentiert.)
-
-## Anl. 8a
-<!-- {"label":"Anl. 8a","id":"NOR40157346","since":"2014-01-01"} -->
-
-**Anlage 8a**
-**Bescheid über den Erwerb der Staatsbürgerschaft durch Anzeige gemäß dem Staatsbürgerschaftsgesetz 1985**
-(Anm.: Anlage 8a als PDF dokumentiert.)
+**Anlage 7**
+**Bescheid über den Erwerb der Staatsbürgerschaft**
+(Anm.: Anlage 7 als PDF dokumentiert)
 
 ## Anl. 12
 <!-- {"label":"Anl. 12","id":"NOR12061542","since":"1985-08-10"} -->
