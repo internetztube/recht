@@ -60,7 +60,7 @@ language_status: "official"
 (5) § 30 Abs. 5 Datenschutzgesetz, BGBl. I Nr. 165/1999 zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 24/2018, ist im Rahmen dieser Bestimmung nicht anwendbar.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40223134","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40226523","since":"2020-09-17","amended_by":"BGBl. I Nr. 103/2020"} -->
 
 **Register der anzeigepflichtigen Krankheiten**
 § 4. (1) Der für das Gesundheitswesen zuständige Bundesminister hat ein elektronisches Register betreffend die Anzeigen nach § 1 Abs. 1 und 2 und § 2 Abs. 2 § 28c, (Anm. 1) sowie die Anzeigen nach §§ 5 und 11 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, zu betreiben. Der für das Gesundheitswesen zuständige Bundesminister ist Verantwortlicher. Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
@@ -70,7 +70,7 @@ language_status: "official"
 - 1. Daten zur Identifikation von Erkrankten, einer Erkrankung Verdächtigen, Gebissenen, Verstorbenen oder Ausscheidern (Name, Geschlecht, Geburtsdatum, Sozialversicherungsnummer und bereichsspezifisches Personenkennzeichen (§ 9 E-GovG, BGBl. I Nr. 10/2004)),
 - 2. gegebenenfalls Sterbedaten (Datum, Todesursache, Autopsiestatus),
 - 3. die für die anzeigepflichtige Krankheit relevanten klinischen Daten (Vorgeschichte und Krankheitsverlauf) und Labordaten,
-- 4. Daten zum Umfeld des Erkrankten, einer Erkrankung Verdächtigen, Gebissenen, Verstorbenen oder Ausscheiders, soweit sie in Bezug zur anzeigepflichtigen Erkrankung stehen, und
+- 4. Daten zum Umfeld des Erkrankten, einer Erkrankung Verdächtigen, Gebissenen, Verstorbenen oder Ausscheiders, soweit sie in Bezug zur anzeigepflichtigen Erkrankung stehen, sowie Daten zur Identifikation von Kontaktpersonen (Name, Telefonnummer, E-Mail-Adresse, Wohnsitz) und
 - 5. Daten zu den getroffenen Vorkehrungsmaßnahmen.
 (5) Bei der Datenverarbeitung gemäß Abs. 2 bis 4 ist die Verwendung des Namens und des bereichsspezifischen Personenkennzeichens GH zulässig.
 (6) Jede Verwendung der im Register verarbeiteten Daten darf nur in Vollziehung dieses Bundesgesetzes, in Vollziehung des Tuberkulosegesetzes oder in Vollziehung des Zoonosengesetzes, BGBl. I Nr. 128/2005, erfolgen.
@@ -336,9 +336,9 @@ durchführen. Dazu werden Labortests für den Nachweis des Vorliegens einer Infe
 (2) Bei der Bestellung der Epidemieärzte werden ihre Bezüge durch Vertrag mit der Maßgabe geregelt, daß sie im Falle ihrer Erkrankung auch dann, wenn sie nicht die Berufsunfähigkeit begründet, ihren vollen Gehalt fortbeziehen.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40223148","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
+<!-- {"label":"§ 27a","id":"NOR40226524","since":"2020-09-17"} -->
 
-§ 27a. Sofern es bei Maßnahmen nach diesem Bundesgesetz im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 erforderlich ist, kann der Landeshauptmann – soweit es sich nicht um Ärzten vorbehaltene Tätigkeiten handelt – auch andere geeignete Personen zur Unterstützung bei Maßnahmen gemäß diesem Bundesgesetz unter Wahrung der Amtsverschwiegenheit und aller Erfordernisse des Datenschutzes bestellen. Deren Handeln ist der Bezirksverwaltungsbehörde zuzurechnen. Jedenfalls als geeignet gelten Personen, die ihren Beruf bzw. die Tätigkeiten des Sanitäters in Einrichtungen gemäß § 23 Sanitätergesetz, BGBl. I Nr. 30/2002, ausüben.
+§ 27a. Sofern es bei Maßnahmen nach diesem Bundesgesetz im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 erforderlich ist, kann der Landeshauptmann, wenn sich die Tätigkeit auf das gesamte Landesgebiet erstrecken können soll, oder der für das Gesundheitswesen zuständige Bundesminister, wenn sich die Tätigkeit auf das gesamte Bundesgebiet erstrecken können soll, – soweit es sich nicht um Ärzten vorbehaltene Tätigkeiten handelt – auch andere geeignete Personen zur Unterstützung bei Maßnahmen gemäß diesem Bundesgesetz unter Wahrung der Amtsverschwiegenheit und aller Erfordernisse des Datenschutzes bestellen. Deren Handeln ist der Bezirksverwaltungsbehörde zuzurechnen. Jedenfalls als geeignet gelten Personen, die ihren Beruf bzw. die Tätigkeiten des Sanitäters in Einrichtungen gemäß § 23 Sanitätergesetz, BGBl. I Nr. 30/2002, ausüben.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12130012","since":"1947-08-22"} -->
@@ -347,7 +347,7 @@ durchführen. Dazu werden Labortests für den Nachweis des Vorliegens einer Infe
 § 28. Für die Ausführung von Untersuchungen und Arbeiten mit Krankheitserregern sowie für deren Aufbewahrung und den Verkehr mit denselben können besondere Anordnungen durch Verordnung erlassen werden.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40222478","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 28a","id":"NOR40226525","since":"2020-09-17","amended_by":"BGBl. I Nr. 103/2020"} -->
 
 **Mitwirkung von Organen des öffentlichen Sicherheitsdienstes**
 § 28a. (1) Die Organe des öffentlichen Sicherheitsdienstes haben die nach diesem Bundesgesetz zuständigen Behörden und Organe über deren Ersuchen bei der Ausübung ihrer gemäß den §§ 5, 6, 7, 15, 17, 22 und 24 beschriebenen Aufgaben bzw. zur Durchsetzung der vorgesehenen Maßnahmen erforderlichenfalls unter Anwendung von Zwangsmitteln zu unterstützen.
@@ -355,6 +355,11 @@ durchführen. Dazu werden Labortests für den Nachweis des Vorliegens einer Infe
 - 1. Maßnahmen zur Vorbeugung gegen drohende Verwaltungsübertretungen,
 - 2. Maßnahmen zur Einleitung und Sicherung eines Verwaltungsstrafverfahrens und
 - 3. die Ahndung von Verwaltungsübertretungen durch Organstrafverfügungen (§ 50 VStG).
+(1b) Die Organe des öffentlichen Sicherheitsdienstes haben nach Maßgabe der ihnen zur Verfügung stehenden Ressourcen auf Ersuchen der nach diesem Bundesgesetz zuständigen Behörden – sofern dringend erforderlich – an Maßnahmen gemäß § 5 mitzuwirken. Die Mitwirkungspflicht umfasst
+- 1. die Erhebung von Identitätsdaten (Name, Wohnsitz),
+- 2. die Erfragung allfälliger Krankheitssymptome und
+- 3. die Erhebung von Kontaktdaten (Telefonnummer, E-Mail-Adresse)
+von kranken, krankheitsverdächtigen oder ansteckungsverdächtigen Personen als Auftragsverarbeiter (Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 127 vom 23.5.2018 S. 2) für die nach diesem Bundesgesetz zuständigen Behörden. Zu diesem Zweck dürfen die Organe des öffentlichen Sicherheitsdienstes Abfragen aus dem Zentralen Melderegister durchführen. Diese Daten sind den nach diesem Bundesgesetz zuständigen Behörden in elektronischer Form über eine gesicherte Leitung unverzüglich nach der Erhebung zu übermitteln. Die von den Organen des öffentlichen Sicherheitsdienstes erhobenen Daten dürfen ausschließlich zum Zweck der Kontaktierung der betroffenen Person verarbeitet werden und sind nach Übermittlung an die nach diesem Bundesgesetz zuständigen Behörden unverzüglich zu löschen. Eine Verarbeitung der Daten zu anderen Zwecken ist nicht zulässig.
 (2) Sofern nach der fachlichen Beurteilung der nach diesem Bundesgesetz zuständigen Behörden im Rahmen der nach Abs. 1 vorgesehenen Unterstützung für die Organe des öffentlichen Sicherheitsdienstes nach der Art der übertragbaren Krankheit und deren Übertragungsmöglichkeiten eine Gefährdung verbunden ist, der nur durch besondere Schutzmaßnahmen begegnet werden kann, so sind die nach diesem Bundesgesetz zuständigen Behörden verpflichtet, adäquate Schutzmaßnahmen zu treffen.
 
 ## § 28b
@@ -574,7 +579,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (2) Bereits vor Inkrafttreten dieser Bestimmung laufende und abgelaufene Fristen beginnen mit Inkrafttreten des Bundesgesetzes BGBl. I Nr. 62/2020 neu zu laufen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40224093","since":"2020-07-08","amended_by":"BGBl. I Nr. 62/2020"} -->
+<!-- {"label":"§ 50","id":"NOR40226526","since":"2020-09-17","amended_by":"BGBl. I Nr. 103/2020"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 – nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 – am 22. August 1947 wieder in Kraft getreten.
@@ -589,6 +594,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (10) Die Änderungen in § 4 Abs. 7, § 4a Abs. 5, § 5 Abs. 4, §§ 5a und § 5b samt Überschriften, § 15, § 27a, die Änderungen in § 28c, § 32 Abs. 6, die Änderungen in § 36, § 43 Abs. 4a, § 45 samt Überschrift, § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (11) Die §§ 5a, 5b und 46 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2020 treten mit Ablauf des 31. Dezember 2021 außer Kraft.
 (12) Die Überschrift von § 46 und § 49 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(13) § 28 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft.
 
 ## § 50a
 <!-- {"label":"§ 50a","id":"NOR40098523","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
