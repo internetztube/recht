@@ -852,7 +852,7 @@ Diese Forderungen sind ausschließlich zur Aufrechnung gegen Abgänge des Ausgle
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40188452","since":"2015-12-15","amended_by":"BGBl. I Nr. 109/2016"} -->
+<!-- {"label":"§ 41","id":"NOR40226521","since":"2020-09-17","amended_by":"BGBl. I Nr. 103/2020"} -->
 
 § 41. (1) Den Dienstgeberbeitrag haben alle Dienstgeber zu leisten, die im Bundesgebiet Dienstnehmer beschäftigen; als im Bundesgebiet beschäftigt gilt ein Dienstnehmer auch dann, wenn er zur Dienstleistung ins Ausland entsendet ist.
 (2) Dienstnehmer sind Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, freie Dienstnehmer im Sinne des § 4 Abs. 4 ASVG, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
@@ -863,7 +863,8 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 - c) die in § 3 Abs. 1 Z 11 und Z 13 bis 21 des Einkommensteuergesetzes 1988 genannten Bezüge sowie 60% der in § 3 Abs. 1 Z 10 des Einkommensteuergesetzes 1988 genannten laufenden Bezüge;
 - d) Gehälter und sonstige Vergütungen jeder Art, die für eine ehemalige Tätigkeit im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988 gewährt werden.
 - e) Arbeitslöhne, die an Dienstnehmer gewährt werden, die als begünstigte Personen gemäß den Vorschriften des Behinderteneinstellungsgesetzes beschäftigt werden,
-- f) Arbeitslöhne von Personen, die ab dem Kalendermonat gewährt werden, der dem Monat folgt, in dem sie das 60. Lebensjahr vollendet haben.
+- f) Arbeitslöhne von Personen, die ab dem Kalendermonat gewährt werden, der dem Monat folgt, in dem sie das 60. Lebensjahr vollendet haben,
+- g) die in § 124b Z 350 lit. a des Einkommensteuergesetzes 1988 genannten Zulagen und Bonuszahlungen, die aufgrund der COVID-19-Krise zusätzlich geleistet werden.
 Übersteigt die Beitragsgrundlage in einem Kalendermonat nicht den Betrag von 1 460 €, so verringert sie sich um 1 095 €.
 (5) Der Beitrag beträgt 4,5 v.H. der Beitragsgrundlage. Im Kalenderjahr 2017 beträgt der Beitrag 4,1 v.H. und ab dem Kalenderjahr 2018 3,9 v.H. der Beitragsgrundlage.
 (5a) Bei Unterschreitung eines oder mehrerer Zielwerte gemäß § 1a Abs. 3 des Arbeitsmarktpolitik-Finanzierungsgesetzes – AMPFG, BGBl. Nr. 315/1994, beträgt der Beitrag für Dienstgeber, die durchschnittlich mindestens 25 vollversicherte (freie) Dienstnehmer/innen, ausgenommen Rehabilitationsgeldbezieher/innen und Lehrlinge, beschäftigen und deren Dienstgeberquote gemäß § 31 Abs. 14 Z 3 ASVG die für das davor liegende Jahr festgestellte Branchenquote gemäß § 31 Abs. 14 Z 2 ASVG erreicht oder überschreitet, in Bezug auf das der Feststellung der Dienstgeberquote nachfolgende Kalenderjahr 3,8 v.H. der Beitragsgrundlage.
