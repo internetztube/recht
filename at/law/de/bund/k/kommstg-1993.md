@@ -160,7 +160,7 @@ Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung 
 (2) Der Bundesminister für Finanzen kann in den Angelegenheiten dieses Bundesgesetzes gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte der Länder wegen Rechtswidrigkeit Revision an den Verwaltungsgerichtshof erheben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40223709","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 16","id":"NOR40226522","since":"2020-09-17","amended_by":"BGBl. I Nr. 103/2020"} -->
 
 **Inkrafttreten**
 § 16. (1) Die Bestimmungen dieses Bundesgesetzes sind erstmals für den Monat Jänner 1994 anzuwenden.
@@ -176,7 +176,8 @@ Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung 
 (11) § 5 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011 tritt mit 1. Jänner 2012 in Kraft. § 5 Abs. 2 lit. c in der Fassung vor dem Bundesgesetz BGBl. I Nr. 76/2011 ist weiterhin anzuwenden, wenn die Bestimmung des § 124b Z 195 des Einkommensteuergesetzes 1988 für Bezüge nach § 3 Abs. 1 Z 10 des Einkommensteuergesetzes 1988 zur Anwendung kommt.
 (12) § 4 Abs. 3 und § 7 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016 treten mit 1. Jänner 2017 in Kraft.
 (13) § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2018, tritt mit 1. Jänner 2020 in Kraft.
-(Anm.: Abs. 14 und 15 wurden nicht vergeben)
+(14) Steuerfreie Zulagen und Bonuszahlungen gemäß § 124b Z 350 lit. a EStG 1988 sind von der Kommunalsteuer befreit.
+(Anm.: Abs. 15 wurden nicht vergeben)
 (16) § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, tritt mit 1. Jänner 2021 in Kraft.
 (17) § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt nicht in Kraft.
 (18) § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit 1. Juli 2020 in Kraft.
