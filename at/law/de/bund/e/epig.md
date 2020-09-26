@@ -60,10 +60,10 @@ language_status: "official"
 (5) § 30 Abs. 5 Datenschutzgesetz, BGBl. I Nr. 165/1999 zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 24/2018, ist im Rahmen dieser Bestimmung nicht anwendbar.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40226523","since":"2020-09-17","amended_by":"BGBl. I Nr. 103/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40226630","since":"2020-09-26","amended_by":"BGBl. I Nr. 104/2020"} -->
 
 **Register der anzeigepflichtigen Krankheiten**
-§ 4. (1) Der für das Gesundheitswesen zuständige Bundesminister hat ein elektronisches Register betreffend die Anzeigen nach § 1 Abs. 1 und 2 und § 2 Abs. 2 § 28c, (Anm. 1) sowie die Anzeigen nach §§ 5 und 11 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, zu betreiben. Der für das Gesundheitswesen zuständige Bundesminister ist Verantwortlicher. Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
+§ 4. (1) Der für das Gesundheitswesen zuständige Bundesminister hat ein elektronisches Register betreffend die Anzeigen nach § 1 Abs. 1 und 2, § 2 Abs. 2, § 28c und die Anzeigen nach §§ 5 und 11 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, zu betreiben. Der für das Gesundheitswesen zuständige Bundesminister ist Verantwortlicher. Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
 (2) Das Anzeigenregister dient der Erfüllung der Aufgaben der Bezirksverwaltungsbehörden zur Durchführung von Erhebungen über das Auftreten anzeigepflichtiger Krankheiten (§ 5 dieses Bundesgesetzes und § 6 Tuberkulosegesetz) sowie zur Verhütung der Weiterverbreitung und Bekämpfung anzeigepflichtiger Krankheiten (§§ 6 bis 26a dieses Bundesgesetzes und §§ 7 bis 14 und 23 Tuberkulosegesetz) und der Erfüllung der Aufgaben der Landeshauptmänner im Rahmen ihrer Koordinierungsfunktion gemäß § 43 Abs. 6 und 7.
 (3) Die Bezirksverwaltungsbehörden sind verpflichtet, die Daten aus Anzeigen nach § 1 Abs. 1 und 2 und § 2 Abs. 2, § 28c, die Daten, die im Rahmen von Erhebungen über das Auftreten anzeigepflichtiger Krankheiten gesammelt werden, und die Daten, die im Zusammenhang mit getroffenen Maßnahmen stehen, im Register zu verarbeiten. Die Bezirksverwaltungsbehörden sind weiters verpflichtet, die Daten aus Anzeigen nach §§ 5, 10 und 11 Tuberkulosegesetz, die Daten, die im Rahmen von Erhebungen über das Auftreten von Tuberkulose gesammelt werden, und die Daten, die im Zusammenhang mit getroffenen Maßnahmen stehen, im Register zu verarbeiten.
 (4) Im Register werden folgende Datenkategorien verarbeitet:
@@ -85,8 +85,6 @@ language_status: "official"
 (15) Labors haben ihrer Meldeverpflichtung (§ 1 in Verbindung mit § 3 Abs. 1 Z 1a dieses Bundegesetzes und § 5 Abs. 2 des Tuberkulosegesetzes) elektronisch durch Eingabe der Meldung in das Register nachzukommen. Der für das Gesundheitswesen zuständige Bundesminister hat durch Verordnung Details dieser Meldungen festzulegen.
 (16) Die Österreichische Agentur für Gesundheit und Ernährungssicherheit als nationale Referenzzentrale und Referenzlabor für Tuberkulose hat ihrer Meldeverpflichtung nach § 1 in Verbindung mit § 3 Abs. 1 Z 1a (Laborbefunde) elektronisch durch Eingabe der Meldung in das Register nachzukommen. Weiters sind die Ergebnisse der Resistenzprüfung und Typisierung elektronisch in das Register einzugeben.
 (17) Der für das Gesundheitswesen zuständige Bundesminister kann durch Verordnung nach Maßgabe der technischen Möglichkeiten vorsehen, dass Meldepflichtige nach § 3 Abs. 1 Z 1 ihrer Meldeverpflichtung nach § 1 auch elektronisch durch Eingabe der Meldung in das Register nachkommen können. Dabei sind von den Meldepflichtigen sinngemäß die in den Abs. 12 bis 14 vorgesehenen Datensicherheitsmaßnahmen zu ergreifen.
-(_____________
-Anm. 1: Art. 33 Z 1 der Novelle BGBl. I Nr. 16/2020 lautet: „In § 4 Abs. 1 wird nach der Wortfolge „und § 2 Abs. 2,“ die Wortfolge „§ 28c,“ eingefügt.“. Richtig wäre: „In § 4 Abs. 1 wird nach der Wortfolge „und § 2 Abs. 2“ die Wortfolge „§ 28c,“ eingefügt.“.)
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR40223135","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
@@ -99,16 +97,16 @@ Anm. 1: Art. 33 Z 1 der Novelle BGBl. I Nr. 16/2020 lautet: „In § 4 Abs. 1 wi
 (5) Der für das Gesundheitswesen zuständige Bundesminister, die Landeshauptmänner und Bezirksverwaltungsbehörden, die Österreichische Agentur für Gesundheit und Ernährungssicherheit und die Gesundheit Österreich GmbH sind berechtigt, die Daten im Register für die in Abs. 1 genannten Zwecke zu verarbeiten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40223136","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40226631","since":"2020-09-26","amended_by":"BGBl. I Nr. 104/2020"} -->
 
 **Erhebungen über das Auftreten einer Krankheit.**
 § 5. (1) Über jede Anzeige sowie über jeden Verdacht des Auftretens einer anzeigepflichtigen Krankheit haben die zuständigen Behörden durch die ihnen zur Verfügung stehenden Ärzte unverzüglich die zur Feststellung der Krankheit und der Infektionsquelle erforderlichen Erhebungen und Untersuchungen einzuleiten. Kranke, Krankheitsverdächtige und Ansteckungsverdächtige sind verpflichtet, den zuständigen Behörden die erforderlichen Auskünfte zu erteilen und sich den notwendigen ärztlichen Untersuchungen sowie der Entnahme von Untersuchungsmaterial zu unterziehen. Zum Zwecke der Feststellung von Krankheitskeimen sind hiebei nach Möglichkeit fachliche Untersuchungsanstalten in Anspruch zu nehmen.
 (2) Unter welchen Voraussetzungen und von welchen Organen bei diesen Erhebungen die Öffnung von Leichen und die Untersuchung von Leichenteilen vorgenommen werden kann, wird durch Verordnung bestimmt.
 (3) Auf Verlangen der Bezirksverwaltungsbehörde sind alle Personen, wie insbesondere behandelnde Ärzte, Labors, Arbeitgeber, Familienangehörige und Personal von Gemeinschaftseinrichtungen, die zu den Erhebungen einen Beitrag leisten könnten, zur Auskunftserteilung verpflichtet.
-(4) Der für das Gesundheitswesen zuständige Bundesminister kann Mitarbeiter der Österreichischen Agentur für Gesundheit und Ernährungssicherheit als Sachverständige für die Abklärung von Ausbruchsclustern bestellen, wenn diese mehrere Bundesländer betreffen. Diese sind berechtigt, unter Wahrung der Amtsverschwiegenheit und aller Erfordernisse des Datenschutzes Einsicht in alle Unterlagen zu nehmen, davon Kopien anzufertigen sowie mit den betroffenen Personen einschließlich Kontaktpersonen direkt Kontakt aufzunehmen, soweit dies zur Abklärung des Ausbruchsclusters unbedingt erforderlich ist. Die nach diesem Bundesgesetz zuständigen Behörden der Länder sind verpflichtet, diesen Experten auf Verlangen die zur Besorgung ihrer Aufgaben unbedingt erforderlichen Auskünfte zu erteilen.
+(4) Im Zusammenhang mit der Ermittlung von Kontaktpersonen im Rahmen des Beschlusses Nr. 1082/2013/EU zu schwerwiegenden grenzüberschreitenden Gesundheitsgefahren und zur Aufhebung der Entscheidung Nr. 2119/98/EG, ABl. L 293 vom 5.11.2013 S 1, sind alle natürlichen und juristischen Personen, die über sachdienliche Informationen zur Ermittlung von Kontaktpersonen in grenzüberschreitenden Fällen verfügen, wie Personenbeförderungsunternehmen oder Beherbergungsbetriebe, auf Verlangen dem für das Gesundheitswesen zuständigen Bundesminister zur Auskunftserteilung verpflichtet, soweit dies im Einzelfall erforderlich ist. Diese Informationen umfassen jedenfalls den Namen und – sofern bekannt – das Geburtsdatum, die Telefonnummer sowie die E-Mail-Adresse und können etwa Angaben zur Reiseroute, zu den Mitreisenden oder zu beherbergten Gästen umfassen. Die Daten sind von den Gesundheitsbehörden unverzüglich zu löschen, wenn sie zur Kontaktpersonennachverfolgung nicht mehr erforderlich sind.(5) Der für das Gesundheitswesen zuständige Bundesminister kann Mitarbeiter der Österreichischen Agentur für Gesundheit und Ernährungssicherheit als Sachverständige für die Abklärung von Ausbruchsclustern bestellen, wenn diese mehrere Bundesländer betreffen. Diese sind berechtigt, unter Wahrung der Amtsverschwiegenheit und aller Erfordernisse des Datenschutzes Einsicht in alle Unterlagen zu nehmen, davon Kopien anzufertigen sowie mit den betroffenen Personen einschließlich Kontaktpersonen direkt Kontakt aufzunehmen, soweit dies zur Abklärung des Ausbruchsclusters unbedingt erforderlich ist. Die nach diesem Bundesgesetz zuständigen Behörden der Länder sind verpflichtet, diesen Experten auf Verlangen die zur Besorgung ihrer Aufgaben unbedingt erforderlichen Auskünfte zu erteilen.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40223146","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
+<!-- {"label":"§ 5a","id":"NOR40226632","since":"2020-09-26","amended_by":"BGBl. I Nr. 104/2020"} -->
 
 **Durchführung von Screeningprogrammen im Rahmen der Bekämpfung von COVID-19**
 § 5a. (1) Der für das Gesundheitswesen zuständige Bundesminister kann, soweit dies zur Beurteilung der bereits gesetzten Bekämpfungsmaßnahmen, zur Planung der weiteren Bekämpfungsstrategie, zum Schutz bestimmter von der Pandemie besonders betroffener Personengruppen oder zur Sicherung der Funktionsfähigkeit des Gesundheitssystems notwendig ist, Screeningprogramme
@@ -125,6 +123,7 @@ durchführen. Dazu werden Labortests für den Nachweis des Vorliegens einer Infe
 - 5. Testergebnis.
 (3) Screeningprogramme gemäß Abs. 1 sind unter größtmöglicher Schonung der Privatsphäre der betroffenen Person durchzuführen. Die Teilnahme ist nur mit ausdrücklicher Einwilligung der betroffenen Personen gemäß Art. 9 Abs. 2 lit. a DSGVO zulässig.
 (4) Die inhaltliche Ausgestaltung sowie die Vorgaben für die organisatorische Abwicklung der Programme und die mit deren Durchführung beauftragten Organisationen, sind vom Bundesminister in geeigneter Weise zu veröffentlichen.
+(5) Im Schulbereich können Screeningprogramme gemäß Abs. 1 durch den Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit dem für das Gesundheitswesen zuständigen Bundesminister durchgeführt werden. Der Bundesminister für Bildung, Wissenschaft und Forschung kann Hochschulen oder hochschulische Forschungseinrichtungen mit der Durchführung der Laboruntersuchungen und Schulärzte mit der Durchführung der Untersuchungen an den Schulen beauftragen.
 
 ## § 5b
 <!-- {"label":"§ 5b","id":"NOR40223147","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
@@ -153,11 +152,11 @@ durchführen. Dazu werden Labortests für den Nachweis des Vorliegens einer Infe
 (2) Verordnungen der Bezirksverwaltungsbehörden sind in elektronischer Form auf der Internetseite der Behörde, sofern aber landesgesetzliche Vorschriften betreffend die Kundmachung von Verordnungen der Behörde bestehen, nach diesen Vorschriften kundzumachen; sie können ohne Auswirkung auf die Kundmachung auch in anderer Form bekannt gemacht werden, insbesondere durch Anschlag an der Amtstafel der Behörde oder an der Amtstafel der Gemeinden des betroffenen Gebiets.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40185448","since":"2016-07-31","amended_by":"BGBl. I Nr. 63/2016"} -->
+<!-- {"label":"§ 7","id":"NOR40226633","since":"2020-09-26","amended_by":"BGBl. I Nr. 104/2020"} -->
 
 **Absonderung Kranker.**
 § 7. (1) Durch Verordnung werden jene anzeigepflichtigen Krankheiten bezeichnet, bei denen für kranke, krankheitsverdächtige oder ansteckungsverdächtige Personen Absonderungsmaßnahmen verfügt werden können.
-(1a) Zur Verhütung der Weiterverbreitung einer in einer Verordnung nach Abs. 1 angeführten anzeigepflichtigen Krankheit können kranke, krankheitsverdächtige oder ansteckungsverdächtige Personen angehalten oder im Verkehr mit der Außenwelt beschränkt werden, sofern nach der Art der Krankheit und des Verhaltens des Betroffenen eine ernstliche und erhebliche Gefahr für die Gesundheit anderer Personen besteht, die nicht durch gelindere Maßnahmen beseitigt werden kann. Die angehaltene Person kann bei dem Bezirksgericht, in dessen Sprengel der Anhaltungsort liegt, die Überprüfung der Zulässigkeit und Aufhebung der Freiheitsbeschränkung nach Maßgabe des 2. Abschnitts des Tuberkulosegesetzes beantragen. Jede Anhaltung ist dem Bezirksgericht von der Bezirksverwaltungsbehörde anzuzeigen, die sie verfügt hat. Das Bezirksgericht hat von Amts wegen in längstens dreimonatigen Abständen ab der Anhaltung oder der letzten Überprüfung die Zulässigkeit der Anhaltung in sinngemäßer Anwendung des § 17 des Tuberkulosegesetzes zu überprüfen, sofern die Anhaltung nicht vorher aufgehoben wurde.
+(1a) Zur Verhütung der Weiterverbreitung einer in einer Verordnung nach Abs. 1 angeführten anzeigepflichtigen Krankheit können kranke, krankheitsverdächtige oder ansteckungsverdächtige Personen angehalten oder im Verkehr mit der Außenwelt beschränkt werden, sofern nach der Art der Krankheit und des Verhaltens des Betroffenen eine ernstliche und erhebliche Gefahr für die Gesundheit anderer Personen besteht, die nicht durch gelindere Maßnahmen beseitigt werden kann. Die angehaltene Person kann bei dem Bezirksgericht, in dessen Sprengel der Anhaltungsort liegt, die Überprüfung der Zulässigkeit und Aufhebung der Freiheitsbeschränkung nach Maßgabe des 2. Abschnitts des Tuberkulosegesetzes beantragen. Jede Anhaltung, die länger als zehn Tage aufrecht ist, ist dem Bezirksgericht von der Bezirksverwaltungsbehörde anzuzeigen, die sie verfügt hat. Das Bezirksgericht hat von Amts wegen in längstens dreimonatigen Abständen ab der Anhaltung oder der letzten Überprüfung die Zulässigkeit der Anhaltung in sinngemäßer Anwendung des § 17 des Tuberkulosegesetzes zu überprüfen, sofern die Anhaltung nicht vorher aufgehoben wurde.
 (2) Kann eine zweckentsprechende Absonderung im Sinne der getroffenen Anordnungen in der Wohnung des Kranken nicht erfolgen oder wird die Absonderung unterlassen, so ist die Unterbringung des Kranken in einer Krankenanstalt oder einem anderen geeigneten Raume durchzuführen, falls die Überführung ohne Gefährdung des Kranken erfolgen kann.
 (3) Zum Zwecke der Absonderung sind, wo es mit Rücksicht auf die örtlichen Verhältnisse geboten erscheint, geeignete Räume und zulässig erkannte Transportmittel rechtzeitig bereitzustellen, beziehungsweise transportable, mit den nötigen Einrichtungen und Personal ausgestattete Barackenspitäler einzurichten.
 (4) Abgesehen von den Fällen der Absonderung eines Kranken im Sinne des Abs. 2 kann die Überführung aus der Wohnung, in der er sich befindet, nur mit behördlicher Genehmigung und unter genauer Beobachtung der hiebei von der Behörde anzuordnenden Vorsichtsmaßregeln erfolgen.
@@ -221,20 +220,26 @@ durchführen. Dazu werden Labortests für den Nachweis des Vorliegens einer Infe
 (BGBl. Nr. 151/1947, Artikel II Z 5 lit. e.)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40223138","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
+<!-- {"label":"§ 15","id":"NOR40226634","since":"2020-09-26","amended_by":"BGBl. I Nr. 104/2020"} -->
 
 **Maßnahmen gegen das Zusammenströmen größerer Menschenmengen.**
 § 15. (1) Sofern und solange dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist, sind Veranstaltungen, die ein Zusammenströmen größerer Menschenmengen mit sich bringen,
-- 1. zu untersagen, oder
-- 2. an die Einhaltung bestimmter Voraussetzungen oder Auflagen zu binden, oder
-- 3. ist deren Abhaltung auf bestimmte Personen- oder Berufsgruppen einzuschränken.
+- 1. einer Bewilligungspflicht zu unterwerfen,
+- 2. an die Einhaltung bestimmter Voraussetzungen oder Auflagen zu binden oder
+- 3. auf bestimmte Personen- oder Berufsgruppen einzuschränken.
+Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergreifen. Reichen die in Z 1 bis 3 genannten Maßnahmen nicht aus, sind Veranstaltungen zu untersagen.
 (2) Voraussetzungen oder Auflagen gemäß Abs. 1 können je nach epidemiologischen Erfordernissen insbesondere sein:
 - 1. Vorgaben zu Abstandsregeln,
 - 2. Verpflichtungen zum Tragen einer mechanischen Mund-Nasen-Schutzvorrichtung,
 - 3. Beschränkung der Teilnehmerzahl,
-- 4. Anforderungen an das Vorhandensein und die Nutzung von Sanitäreinrichtungen sowie Desinfektionsmitteln.
+- 4. Anforderungen an das Vorhandensein und die Nutzung von Sanitäreinrichtungen sowie Desinfektionsmitteln,
+- 5. ein Präventionskonzept zur Minimierung des Infektions- sowie des Ausbreitungsrisikos. Ein Präventionskonzept ist eine programmhafte Darstellung von Regelungen zur Verhinderung der Weiterverbreitung einer näher bezeichneten meldepflichtigen Erkrankung im Sinne dieses Bundesgesetzes.
 (3) Voraussetzungen oder Auflagen im Sinne des Abs. 1 dürfen nicht die Verwendung von Contact -Tracing-Technologien umfassen.
 (4) Beschränkungen auf Personen- oder Berufsgruppen gemäß Abs. 1 Z 3 dürfen nicht auf Geschlecht, ethnische Zugehörigkeit, Alter, Religion, Weltanschauung, sexuelle Orientierung oder auf das Bestehen einer Zuordnung zur COVID-19-Risikogruppe nach § 735 Abs. 1 ASVG abstellen.
+(5) Die Bezirksverwaltungsbehörde kann die Einhaltung von Voraussetzungen und Auflagen – auch durch Überprüfung vor Ort – kontrollieren. Dazu sind die Organe der Bezirksverwaltungsbehörde und die von ihnen herangezogenen Sachverständigen berechtigt, Veranstaltungsorte zu betreten und zu besichtigen, sowie in alle Unterlagen, die mit der Einhaltung von Voraussetzungen und Auflagen nach diesem Bundesgesetz im Zusammenhang stehen, Einsicht zu nehmen und Beweismittel zu sichern. Der Veranstalter hat den Organen der Bezirksverwaltungsbehörde und den von diesen herangezogenen Sachverständigen das Betreten und die Besichtigung des Veranstaltungsortes zu ermöglichen, diesen die notwendigen Auskünfte zu erteilen und die erforderlichen Unterlagen vorzulegen.
+(6) Wird aufgrund des Abs. 1 eine Verordnung erlassen oder geändert und hat dies zur Folge, dass eine Veranstaltung nicht mehr bewilligt werden könnte, darf eine bereits erteilte Bewilligung für die Dauer der Geltung dieser Rechtslage nicht ausgeübt werden. Die Verordnung hat Übergangsbestimmungen für bereits bewilligte Veranstaltungen zu enthalten. Diese können bei Gefahr in Verzug entfallen. In dieser Verordnung kann abweichend vom ersten Satz angeordnet werden, dass bestehende Bewilligungen unter Einhaltung der Anordnungen dieser Verordnung, die im Zeitpunkt der Erteilung der Bewilligung nicht gegolten haben und hinreichend bestimmt sind, ausgeübt werden dürfen. In einem solchen Fall gelten die Bewilligungen für die Dauer der Geltung der neuen Rechtslage als entsprechend der Verordnung geändert. § 68 Abs. 3 AVG bleibt unberührt.
+(7) Wird auf Grund des Abs. 1 eine Verordnung erlassen oder geändert und hat dies zur Folge, dass eine allfällige Bewilligung in einer für den Veranstalter günstigeren Weise erteilt werden könnte, so kann die Behörde einen neuen Antrag auf Bewilligung nicht wegen entschiedener Sache zurückweisen.
+(8) Die Bewilligung einer Veranstaltung kann ab dem Zeitpunkt der Kundmachung einer Verordnung gemäß Abs. 1 erteilt werden, wenn der Zeitpunkt der Abhaltung der Veranstaltung nach dem Zeitpunkt des Inkrafttretens der Verordnung liegt. Die Bewilligung wird in diesem Fall mit Inkraftreten der Verordnung wirksam.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12130000","since":"1947-08-22"} -->
@@ -406,7 +411,7 @@ von kranken, krankheitsverdächtigen oder ansteckungsverdächtigen Personen als 
 (2) Die Abschätzung entfällt, wenn der Eigentümer oder Besitzer des Gegenstandes einen Entschädigungsanspruch nicht geltend zu machen erklärt.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40223140","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
+<!-- {"label":"§ 32","id":"NOR40226635","since":"2020-09-26","amended_by":"BGBl. I Nr. 104/2020"} -->
 
 **Vergütung für den Verdienstentgang.**
 § 32. (1) Natürlichen und juristischen Personen sowie Personengesellschaften des Handelsrechtes ist wegen der durch die Behinderung ihres Erwerbes entstandenen Vermögensnachteile dann eine Vergütung zu leisten, wenn und soweit
@@ -423,6 +428,7 @@ und dadurch ein Verdienstentgang eingetreten ist.
 (4) Für selbständig erwerbstätige Personen und Unternehmungen ist die Entschädigung nach dem vergleichbaren fortgeschriebenen wirtschaftlichen Einkommen zu bemessen.
 (5) Auf den gebührenden Vergütungsbetrag sind Beträge anzurechnen, die dem Vergütungsberechtigten wegen einer solchen Erwerbsbehinderung nach sonstigen Vorschriften oder Vereinbarungen sowie aus einer anderweitigen während der Zeit der Erwerbsbehinderung aufgenommenen Erwerbstätigkeit zukommen.
 (6) Der für das Gesundheitswesen zuständige Bundesminister kann, wenn und soweit dies zur Gewährleistung einer einheitlichen Verwaltungsführung erforderlich ist, durch Verordnung nähere Vorgaben zur Berechnung der Höhe der Entschädigung oder Vergütung des Verdienstentgangs erlassen.
+(7) Auf Grund dieser Bestimmung erlassene Bescheide, denen unrichtige Angaben eines Antragstellers über anspruchsbegründende Tatsachen zugrunde liegen, leiden an einem mit Nichtigkeit bedrohten Fehler im Sinne des § 68 Abs. 4 Z 4 AVG.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12130017","since":"1974-11-29","amended_by":"BGBl. Nr. 702/1974"} -->
@@ -532,6 +538,17 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (5) Dem Landeshauptmann obliegt im Rahmen seines örtlichen Wirkungsbereichs die Koordinierung und Kontrolle der Maßnahmen der Bezirksverwaltungsbehörden gemäß Abs. 4. Besteht der Verdacht oder die Kenntnis über einen bundesländerübergreifenden Ausbruch einer Erkrankung gemäß § 1 Abs. 1 und 2, so haben die Landeshauptmänner der betroffenen Bundesländer zusammenzuarbeiten und ihre Tätigkeiten zu koordinieren.
 (6) Das Bundesministerium für Gesundheit, Familie und Jugend ist im Fall von Krankheitsausbrüchen vom Landeshauptmann unverzüglich zu verständigen.
 
+## § 43a
+<!-- {"label":"§ 43a","id":"NOR40226639","since":"2020-09-26"} -->
+
+**Zuständigkeiten betreffend COVID-19**
+§ 43a. (1) Verordnungen nach diesem Bundesgesetz betreffend COVID-19 sind vom für das Gesundheitswesen zuständigen Bundesminister zu erlassen.
+(2) Verordnungen nach diesem Bundesgesetz betreffend COVID-19 können vom Landeshauptmann erlassen werden, wenn keine Verordnung gemäß Abs. 1 erlassen wurde oder zusätzliche Maßnahmen zu einer Verordnung gemäß Abs. 1 festgelegt werden.
+(3) Verordnungen nach diesem Bundesgesetz betreffend COVID-19 können von der Bezirksverwaltungsbehörde erlassen werden, wenn keine Verordnungen gemäß Abs. 1 oder 2 erlassen wurden oder zusätzliche Maßnahmen zu Verordnungen nach Abs. 1 oder 2 festgelegt werden.
+(4) In einer Verordnung gemäß Abs. 1 bis 3 kann entsprechend der jeweiligen epidemiologischen Situation regional differenziert werden.
+(5) Durch Verordnung gemäß Abs. 1 können Verordnungen gemäß Abs. 2 und 3 oder Teile davon aufgehoben werden. Durch Verordnung gemäß Abs. 2 können Verordnungen gemäß Abs. 3 oder Teile davon aufgehoben werden.
+(6) Verordnungen gemäß Abs. 2 und 3 sind vor deren Inkrafttreten dem für das Gesundheitswesen zuständigen Bundesminister mitzuteilen.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12130029","since":"1947-08-22"} -->
 
@@ -579,7 +596,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (2) Bereits vor Inkrafttreten dieser Bestimmung laufende und abgelaufene Fristen beginnen mit Inkrafttreten des Bundesgesetzes BGBl. I Nr. 62/2020 neu zu laufen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40226526","since":"2020-09-17","amended_by":"BGBl. I Nr. 103/2020"} -->
+<!-- {"label":"§ 50","id":"NOR40226636","since":"2020-09-26","amended_by":"BGBl. I Nr. 104/2020"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 – nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 – am 22. August 1947 wieder in Kraft getreten.
@@ -595,6 +612,11 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (11) Die §§ 5a, 5b und 46 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2020 treten mit Ablauf des 31. Dezember 2021 außer Kraft.
 (12) Die Überschrift von § 46 und § 49 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (13) § 28 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft.
+(14) Der Titel, § 4 Abs. 1, § 5 Abs. 4 und 5, § 5a Abs. 5, § 15 Abs. 1 und Abs. 2 Z 4 und 5, § 15 Abs. 5 bis 8, § 32 Abs. 7, § 43a und § 51 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(15) § 7 Abs. 1a dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und ist auch auf alle bei Inkrafttreten aufrechten Anhaltungen nach § 7 Abs. 1a anzuwenden. § 7 Abs. 1a dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2020 tritt mit 31. Dezember 2021 außer Kraft. Mit 1. Jänner 2022 tritt § 7 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I 103/2020 wieder in Kraft.
+(16) § 25a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2020 tritt zu dem Zeitpunkt in Kraft, in dem der für das Gesundheitswesen zuständige Bundesminister durch Verordnung feststellt, dass die technischen Voraussetzungen für die Vollziehung gegeben sind, und tritt mit Ablauf des 31. Dezember 2021 außer Kraft (Anm. 1).
+(____________________
+Anm. 1: Die technischen Voraussetzungen für die Vollziehung des § 25a EpiG sind ab 14. Jänner 2021 gegeben (vgl. § 13 der COVID-19-Einreiseverordnung, BGBl. II Nr. 445/2020).)
 
 ## § 50a
 <!-- {"label":"§ 50a","id":"NOR40098523","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
@@ -608,11 +630,13 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2016 tritt die Verordnung der Bundesministerin für Gesundheit betreffend anzeigepflichtige übertragbare Krankheiten 2015, BGBl. II Nr. 224/2015, außer Kraft.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40185453","since":"2016-07-31","amended_by":"BGBl. I Nr. 63/2016"} -->
+<!-- {"label":"§ 51","id":"NOR40226637","since":"2020-09-26","amended_by":"BGBl. I Nr. 104/2020"} -->
 
-**Vollziehung.**
+**Vollziehung**
 § 51. Mit der Vollziehung dieses Bundesgesetzes ist
-- 1. hinsichtlich § 7 Abs. 1a – soweit er das gerichtliche Verfahren betrifft – und § 36 Abs. 3 der Bundesminister für Justiz,
-- 2. hinsichtlich § 28a der Bundesminister für Gesundheit im Einvernehmen mit dem Bundesminister für Inneres und
-- 3. im Übrigen der Bundesminister für Gesundheit
+- 1. hinsichtlich § 5a Abs. 5 erster Satz der Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit dem für das Gesundheitswesen zuständigen Bundesminister,
+- 2. hinsichtlich § 5a Abs. 5 zweiter Satz der Bundesminister für Bildung, Wissenschaft und Forschung,
+- 3. hinsichtlich § 7 Abs. 1a – soweit er das gerichtliche Verfahren betrifft – und § 36 Abs. 3 der Bundesminister für Justiz,
+- 4. hinsichtlich § 28a der für das Gesundheitswesen zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Inneres und
+- 5. im Übrigen der für das Gesundheitswesen zuständige Bundesminister
 betraut.
