@@ -90,7 +90,7 @@ haben dies der Bezirksverwaltungsbehörde zu melden.
 (3) Erweisen sich Maßnahmen gemäß den Abs. 1 und 2 infolge der geringen Zahl der kranken, krankheitsverdächtigen oder krankheitsgefährdeten Personen als nicht erforderlich, sind die betroffenen Personen der nächsten entsprechend ausgestatteten Bezirksverwaltungsbehörde zur Untersuchung, Überwachung und Betreuung zu überweisen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40185415","since":"2016-07-31","amended_by":"BGBl. I Nr. 63/2016"} -->
+<!-- {"label":"§ 9","id":"NOR40226612","since":"2020-09-26","amended_by":"BGBl. I Nr. 104/2020"} -->
 
 **Pflichten der Bezirksverwaltungsbehörde**
 § 9. (1) Die Bezirksverwaltungsbehörde hat insbesondere folgende Aufgaben zu erfüllen:
@@ -107,7 +107,7 @@ haben dies der Bezirksverwaltungsbehörde zu melden.
   - c) Behandlungs- und Verhaltenspflichten nach §§ 2, 6 Abs. 3 und 4 sowie 7 Abs. 1 und 3;
   - d) die mögliche Rechtsfolge der gerichtlichen Anhaltung nach den §§ 14 ff. und das mögliche Ausmaß der damit jeweils verbundenen Einschränkungen der persönlichen Freiheit bei Gefährdung anderer Personen und Verletzung der in lit. b und c angeführten Pflichten;
 - 9. die ehestmögliche Belehrung der gemeldeten krankheitsverdächtigen Person (§ 3 Z 2) in einer ihr verständlichen Sprache über
-  - a) ihre Verhaltenspflichten nach §§ 6 Abs. 3 und 4 und 7 Abs. 1 und 3,
+  - a) ihre Verhaltenspflichten nach §§ 6 Abs. 3 und 4 und 7 Abs. 1 und 3;
   - b) die genauen Anweisungen für ihr Verhalten, um eine potentielle Gefährdung anderer Personen verlässlich auszuschließen;
   - c) die mögliche Rechtsfolge der gerichtlichen Anhaltung nach den §§ 14 ff. und das mögliche Ausmaß der damit jeweils verbundenen Einschränkungen der persönlichen Freiheit bei Gefährdung anderer Personen und Verletzung der in lit. a und b angeführten Pflichten.
 (2) Die Bezirksverwaltungsbehörde hat die Erfüllung ihrer Aufgaben zu dokumentieren. Die Dokumentationspflicht umfasst insbesondere die Aufbewahrung der Anamnese, der Laborergebnisse einschließlich der für die Therapie relevanten Labordaten, der Histologie, des Therapieverlaufs, sonstiger für die Erfüllung ihrer Aufgaben wichtiger Mitteilungen und Unterlagen sowie von Röntgenbefunden und -bildern und bildgebender Diagnostik. Die Dokumentation ist mindestens 30 Jahre, Röntgenbilder sind jedoch nur zehn Jahre aufzubewahren.
@@ -186,13 +186,13 @@ haben dies der Bezirksverwaltungsbehörde zu melden.
 (2) Der ärztliche Leiter der Krankenanstalt hat die Bezirksverwaltungsbehörde und das Gericht unverzüglich zu verständigen, wenn sich die Person in der Krankenanstalt eingefunden hat, wenn sie entlassen worden ist oder wenn sie die Krankenanstalt eigenmächtig verlassen hat.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40185422","since":"2016-07-31","amended_by":"BGBl. I Nr. 63/2016"} -->
+<!-- {"label":"§ 17","id":"NOR40226613","since":"2020-09-26","amended_by":"BGBl. I Nr. 104/2020"} -->
 
 **Beendigung der Anhaltung**
 § 17. (1) Ist auf Grund des Verhaltens der angehaltenen Person oder anderer Umstände zu erwarten, dass durch die Erkrankung keine ernstliche und erhebliche Gefahr für die Gesundheit anderer Personen mehr besteht, so hat die Bezirksverwaltungsbehörde sogleich die Anhaltung zu beenden.
 (2) Ist der ärztliche Leiter der Krankenanstalt der Ansicht, dass die angehaltene Person zu entlassen ist, hat er davon sogleich die Bezirksverwaltungsbehörde zu verständigen. Vertritt die Bezirksverwaltungsbehörde entgegen dem ärztlichen Leiter die Ansicht, dass die Anhaltung nicht zu beenden ist, hat sie das Gericht zu befassen, das darüber zu entscheiden hat.
 (3) Das Gericht hat von Amts wegen in längstens dreimonatigen Abständen ab dem Datum des Beschlusses über die Zulässigerklärung einer Anhaltung oder der letzten Überprüfung über das weitere Vorliegen der Voraussetzungen zu entscheiden; sind die Voraussetzungen weggefallen, hat es die Unzulässigkeit der weiteren Anhaltung auszusprechen. Anlässlich der Überprüfung hat das Gericht jedenfalls eine Stellungnahme des ärztlichen Leiters einzuholen. Der Beschluss ist noch innerhalb der dreimonatigen Frist schriftlich auszufertigen.
-(4) Die angehaltene Person kann jederzeit bei Gericht beantragen, die Unzulässigkeit der Anhaltung auszusprechen.
+(4) Die angehaltene Person kann jederzeit bei Gericht beantragen, die Unzulässigkeit der Anhaltung auszusprechen. Anträge auf Überprüfung der Rechtmäßigkeit einer aufrechten Freiheitsbeschränkung können von einer angehaltenen Person, die nicht anwaltlich vertreten ist, nach vorheriger telefonischer Kontaktaufnahme mit dem Gericht auch mit E-Mail an die vom Gericht bekanntgegebene E-Mail-Adresse eingebracht werden. Dem Antrag ist eine Abbildung eines Identitätsnachweises sowie des die Anhaltung aussprechenden Bescheides anzuschließen.
 (5) Das Gericht hat über die Zulässigkeit der Anhaltung nach Abs. 2 bis 4 in mündlicher Verhandlung, im Fall des Abs. 2 und 4 innerhalb einer Woche ab Antragstellung, zu entscheiden. Die § 15 Abs. 2 bis 5 sind anzuwenden.
 (6) Anlässlich der Beendigung der Anhaltung nach Abs. 1 bis 4 hat die Bezirksverwaltungsbehörde die angehaltene Person in einer ihr verständlichen Sprache über ihren gesundheitlichen Zustand und die zur Abwendung der von der Erkrankung ausgehenden ernstlichen und erheblichen Gefahr für die Gesundheit anderer Personen und die zu deren Abwendung notwendigen Maßnahmen aufzuklären und insbesondere darüber zu belehren, dass bei Verstoß gegen die ihr auferlegten Verhaltenspflichten ein neuer Antrag auf Anhaltung gestellt werden kann.
 
@@ -360,7 +360,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 5 000 Euro, im
 § 53a. Soweit dieses Bundesgesetz auf andere Bundesgesetze verweist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40185440","since":"2016-07-31","amended_by":"BGBl. I Nr. 63/2016"} -->
+<!-- {"label":"§ 54","id":"NOR40226614","since":"2020-09-26","amended_by":"BGBl. I Nr. 104/2020"} -->
 
 § 54. (1) Dieses Bundesgesetz tritt mit 1. Juli 1968 in Kraft. Die Durchführungsverordnungen können bereits von dem seiner Kundmachung nachfolgenden Tag an erlassen werden; sie treten frühestens zugleich mit diesem Bundesgesetz in Kraft.
 (2) § 45 Abs. 3 und § 47 Abs. 2 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft.
@@ -368,6 +368,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 5 000 Euro, im
 (4) § 45 Abs. 3 und § 47 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 treten mit 1. Jänner 2014 in Kraft.
 (5) §§ 13 bis 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2016 sind auf Verfahren anzuwenden, in denen der Antrag der Bezirksverwaltungsbehörde (§§ 14 und 20) nach dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2016 bei Gericht eingelangt ist. Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige gerichtliche Verfahren sind nach den bisher geltenden Vorschriften durchzuführen und zu beenden.
 (6) Die §§ 1, 2, 3, 4, 5 Abs. 1 bis 2, 6, 7 Abs. 2, 8 Abs. 1 bis 3, 9, 10, 11, 11a, 12a, der 2. Abschnitt, 23 Abs. 5, 24, 25, 28, 35, 37, 38, 39 Abs. 1 und 2, 45 Abs. 2 und 3, 47 Abs. 1 und 2, 48, 49, 50 samt Überschrift, 51 Abs. 2, 54 Abs. 5 und 6 und 56 sowie der Entfall der §§ 26, 27, 29 bis 34, 40, 52, 53 und der Anlage in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(7) § 9 Abs. 1 Z 9 lit. a und § 17 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. § 17 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2020 ist auf nach dem Inkrafttreten bei Gericht eingebrachte Anträge anzuwenden.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12131325","since":"1968-07-01"} -->
