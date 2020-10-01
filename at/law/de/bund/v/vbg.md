@@ -2698,7 +2698,7 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 (3) Soweit nicht Abs. 2 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den in § 84 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens drei Jahre gedauert hat.
 
 ## § 58d
-<!-- {"label":"§ 58d","id":"NOR40220577","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 58d","id":"NOR40230502","since":"2020-10-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Abschnitt IVa**
 **Sonderbestimmungen für Vertragsbedienstete in der Schulevaluation**
@@ -2710,7 +2710,7 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 (6) Vertragsbedienstete in der Schulevaluation sind verpflichtet, Veranstaltungen zur Weiterbildung zu absolvieren. Die zuständige Bundesministerin oder der zuständige Bundesminister kann unter Bedachtnahme auf die Aufgaben in der Schulevaluation den Umfang und die Inhalte der Weiterbildung durch Verordnung festlegen.
 (7) Die Bestimmungen betreffend Dienstverhältnisse auf Probe sind auf Vertragsbedienstete in der Schulevaluation nicht anzuwenden. § 20 Abs. 1 Z 1 iVm § 50a BDG 1979 und § 29g sind auf die Dienstzeit der Vertragsbediensteten in der Schulevaluation nicht anzuwenden.
 (8) Die oder der Vertragsbedienstete in der Schulevaluation führt die Verwendungsbezeichnung „Schulevaluatorin“ oder „Schulevaluator“.
-(9) Die Voraussetzungen für die Verwendung in der Schulevaluation richten sich nach § 48r Abs. 4 mit der Maßgabe, dass an die Stelle der mindestens fünfjährigen erfolgreichen Lehr- und/oder Schulleitungspraxis eine mindestens zehnjährige entsprechende Praxis tritt und auch Zeiten in der Entlohnungsgruppe sqm anzurechnen sind.
+(9) Die Voraussetzungen für die Verwendung in der Schulevaluation richten sich nach § 48r Abs. 4 mit der Maßgabe, dass an die Stelle der mindestens fünfjährigen erfolgreichen Lehr- und/oder Schulleitungspraxis eine mindestens zehnjährige entsprechende Praxis tritt und auch Zeiten in der Entlohnungsgruppe sqm anzurechnen sind. Zeiten der Aufsichtsführung über die dem Bundesministerium für Bildung, Wissenschaft und Forschung direkt unterstehenden Schulen (Zentrallehranstalten) sind Zeiten in der Entlohnungsgruppe sqm gleichgestellt.
 
 ## § 58e
 <!-- {"label":"§ 58e","id":"NOR40220578","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
