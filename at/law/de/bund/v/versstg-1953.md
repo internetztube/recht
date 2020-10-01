@@ -63,10 +63,10 @@ language_status: "official"
 - 1. Kraftfahrzeuge, die für eine Gebietskörperschaft zugelassen und zur Verwendung im Bereich des öffentlichen Sicherheitsdienstes oder der Justizwache bestimmt sind, sowie Heeresfahrzeuge;
 - 2. Kraftfahrzeuge, die ausschließlich oder vorwiegend für die Feuerwehr, für den Rettungsdienst oder als Krankenwagen bestimmt sind;
 - 3. Kraftfahrzeuge, die mit Probefahrtkennzeichen oder mit Überstellungskennzeichen benützt werden;
-- 4. Omnibusse sowie Kraftfahrzeuge, die ausschließlich oder vorwiegend im Mietwagen- oder Taxigewerbe verwendet werden;
+- 4. Kraftfahrzeuge der Klassen M2 und M3 (Omnibusse) sowie Kraftfahrzeuge, die ausschließlich oder vorwiegend im Mietwagen- oder Taxigewerbe verwendet werden;
 - 5. Invalidenkraftfahrzeuge;
 - 6. Kraftfahrzeuge, die ausschließlich elektrisch angetrieben werden;
-- 7. Krafträder, deren Hubraum 100 Kubikzentimeter nicht übersteigt;
+- 7. Kraftfahrzeuge der Klassen L1e, L2e, L3e, L4e und L5e (Krafträder), deren Hubraum 100 Kubikzentimeter nicht übersteigt;
 - 8. Kraftfahrzeuge, für die die Zulassungsbescheinigung und die Kennzeichentafeln bei der zuständigen Behörde für einen Zeitraum von mindestens 45 Tagen hinterlegt werden; der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werden nicht in die Frist einbezogen;
 - 9. Kraftfahrzeuge, die von Menschen mit Behinderungen zur persönlichen Fortbewegung verwendet werden müssen, ab Stellung eines Befreiungsansuchens gemäß lit. f in einer für die Zulassung des Kraftfahrzeuges örtlich zuständigen Zulassungsstelle. Folgende Voraussetzungen müssen erfüllt sein:
   - a) Das Kraftfahrzeug ist ausschließlich auf den Menschen mit Behinderung zugelassen. In einer Verordnung des Bundesministers für Finanzen gemeinsam mit dem Bundesminister für Verkehr, Innovation und Technologie sowie der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz kann jener Personenkreis, auf den ein Kraftfahrzeug zusätzlich zu dem Menschen mit Behinderung zugelassen sein darf, durch Verordnung erweitert werden. Eine Erweiterung ist zulässig, wenn die Rechtmäßigkeit der Inanspruchnahme der Befreiung durch geeignete administrative und technische Maßnahmen sichergestellt werden kann.
@@ -154,23 +154,46 @@ Prämienherabsetzungen sind wie Prämienfreistellungen zu beurteilen, wenn sie m
 Im Übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehenden Versicherungsvertrages, der dem Steuersatz des Abs. 1 Z 1 lit. b unterliegt, auf insgesamt mehr als das Zweifache der ursprünglichen Versicherungssumme gegen eine nicht laufende, im Wesentlichen gleichbleibende Prämienzahlung für die Frage der Versicherungssteuerpflicht gemäß Abs. 1 Z 1 lit. a als selbständiger Abschluss eines neuen Versicherungsvertrages. Wird das Zweifache der Versicherungssumme erst nach mehrmaligen Aufstockungen überschritten, so unterliegt das gezahlte Versicherungsentgelt für die vorangegangenen Aufstockungen nachträglich einer weiteren Versicherungssteuer von 7 v. H.
 (2) Bei Pflanzenversicherungen gegen Elementarschäden (Hagel, Frost und andere ungünstige Witterungsverhältnisse) in der Land- und Forstwirtschaft, einschließlich der Einrichtungen, die dem Schutz dieser Kulturen dienen, und bei Versicherungen von landwirtschaftlichen Nutztieren gegen Krankheiten, Seuchen und Unfälle beträgt die Steuer für jedes Versicherungsjahr 0,2 ‰ der Versicherungssumme.
 - (3) 1. Bei der Kraftfahrzeug-Haftpflichtversicherung für im Inland zum Verkehr zugelassene Kraftfahrzeuge erhöht sich die nach § 5 Abs. 1 Z 1 ergebende Steuer für jeden Monat des Bestehens eines Versicherungsvertrages über die Kraftfahrzeug-Haftpflichtversicherung gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung (motorbezogene Versicherungssteuer), wenn das Versicherungsentgelt jährlich zu entrichten ist, bei
-  - a) Krafträdern um 0,025 Euro je Kubikzentimeter Hubraum;
-  - b) anderen Kraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen bei Zugmaschinen und Motorkarren, je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors
+  - a) Kraftfahrzeugen der Klassen L1e, L2e, L3e, L4e und L5e
+    - aa) gemäß § 5 Abs. 1 Z 3 lit. a sublit. aa um 0,025 Euro je Kubikzentimeter Hubraum
+    - bb) gemäß § 5 Abs. 1 Z 3 lit. a sublit. bb um 0,014 Euro je Kubikzentimeter des um 52 Kubikzentimeter verringerten Hubraums sowie 0,20 Euro je Gramm des um 52 verringerten Wertes der CO2-Emissionen in Gramm pro Kilometer, mindestens aber 10 Gramm pro Kilometer;
+  - b) Kraftfahrzeugen der Klasse M1 mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen,
+    - aa) gemäß § 5 Abs. 1 Z 3 lit. b sublit. aa je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors
+      - – für die ersten 66 Kilowatt um 0,62 Euro,
+      - – für die weiteren 20 Kilowatt um 0,66 Euro
+      - – und für die darüber hinausgehenden Kilowatt um 0,75 Euro,
+mindestens um 6,20 Euro. Für mit einem Fremdzündungsmotor ausgestattete Kraftfahrzeuge, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich die motorbezogene Versicherungssteuer um 20%, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399/1967, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält;
+    - bb) gemäß § 5 Abs. 1 Z 3 lit. b sublit. bb, um 0,72 Euro je Kilowatt der um 65 Kilowatt verringerten Leistung des Verbrennungsmotors sowie 0,72 Euro je Gramm des um 115 Gramm pro Kilometer verringerten Wertes der CO2-Emissionen in Gramm pro Kilometer; es sind aber mindestens 5 Kilowatt und mindestens 5 Gramm pro Kilometer anzusetzen;
+    - cc) gemäß § 5 Abs. 1 Z 3 lit. b sublit. cc, je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors
+    - – für die ersten 66 Kilowatt um 0,65 Euro,
+    - – für die weiteren 20 Kilowatt um 0,70 Euro,
+    - – und für die darüber hinausgehenden Kilowatt um 0,79 Euro,
+mindestens um 6,50 Euro;
+  - c) allen übrigen Kraftfahrzeugen gemäß § 5 Abs. 1 Z 3 lit. c je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors
+    - aa) die vor dem 1. Oktober 2020 erstmalig zugelassen wurden,
     - – für die ersten 66 Kilowatt um 0,62 Euro,
-    - – für die weiteren 20 Kilowatt um 0,66 Euro
+    - – für die weiteren 20 Kilowatt um 0,66 Euro,
     - – und für die darüber hinausgehenden Kilowatt um 0,75 Euro,
-mindestens um 6,20 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen und Kombinationskraftwagen höchstens aber um 72 Euro. Für mit einem Fremdzündungsmotor ausgestattete Personenkraftwagen und Kombinationskraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich die motorbezogene Versicherungssteuer um 20%, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399/1967, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält.
-- 2. Die motorbezogene Versicherungssteuer gemäß Z 1 erhöht sich, wenn das Versicherungsentgelt
-  - – halbjährlich zu entrichten ist, um 6%;
-  - – vierteljährlich zu entrichten ist, um 8%;
-  - – monatlich zu entrichten ist, um 10%.
+mindestens um 6,20 Euro, höchstens aber um 72 Euro;
+    - bb) die nach dem 30. September 2020 erstmalig zugelassen werden,
+    - – für die ersten 66 Kilowatt um 0,65 Euro,
+    - – für die weiteren 20 Kilowatt um 0,70 Euro,
+    - – und für die darüber hinausgehenden Kilowatt um 0,79 Euro,
+mindestens um 6,50 Euro, höchstens aber um 76 Euro.
+- 2. Die motorbezogene Versicherungssteuer für Kraftfahrzeuge gemäß Z 1 lit. a sublit. aa, lit. b sublit. aa und lit. c sublit. aa erhöht sich, wenn das Versicherungsentgelt
+- – halbjährlich zu entrichten ist, um 6%;
+- – vierteljährlich zu entrichten ist, um 8%;
+- – monatlich zu entrichten ist, um 10%.
 (Anm.: Z 2a aufgehoben durch BGBl. I Nr. 59/2001)
 - 3. Für Zeiträume, die kürzer sind als ein Monat, ist die motorbezogene Versicherungssteuer für den von einem vollen Monat abweichenden Zeitraum anteilig zu entrichten. Hiebei ist der Monat mit 30 Tagen anzusetzen.
 - 4. Wird zwei oder drei Kraftfahrzeugen ein Wechselkennzeichen gemäß § 48 Abs. 2 des Kraftfahrgesetzes 1967 zugewiesen, so ist die Steuer gemäß Z 1 bis 3 nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt; dabei bleiben Kraftfahrzeuge, die gemäß § 4 Abs. 3 steuerbefreit sind oder gemäß Z 1 der motorbezogenen Versicherungssteuer nicht unterliegen, unberücksichtigt.
 - 5. Im Versicherungsschein sind die Bemessungsgrundlage und die Steuer gesondert auszuweisen.
 - 6. Der Versicherungsnehmer hat dem Versicherer alle für den Bestand und Umfang der Abgabepflicht bedeutsamen Umstände vollständig und wahrheitsgemäß darzulegen.
 - 7. Der Versicherer hat unrichtige Berechnungen der motorbezogenen Versicherungssteuer zu berichtigen. Berichtigungen können nur für das laufende und die zwei vorangegangenen Kalenderjahre erfolgen. Nachforderungen auf Grund von Berichtigungen sind vom Versicherungsnehmer ab Aufforderung zu entrichten. Die §§ 38 und 39 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung, gelten entsprechend. Lehnt der Versicherer eine vom Versicherungsnehmer verlangte Berichtigung ab, hat er dem Versicherungsnehmer eine Bescheinigung über die von ihm entrichtete motorbezogene Versicherungssteuer auszustellen. Der Versicherungsnehmer kann vom Finanzamt Österreich die Rückzahlung einer zu Unrecht entrichteten motorbezogenen Versicherungssteuer beantragen. Anträge können bis zum Ablauf des zweiten Jahres gestellt werden, in welchem das Verlangen auf Richtigstellung schriftlich gestellt wurde.
-- 8. Für die motorbezogene Versicherungssteuer gelten, sofern sich nichts anderes ergibt, die Bestimmungen über die vom Versicherungsentgelt zu berechnende Steuer.
+- 8. Für die motorbezogene Versicherungssteuer gelten, sofern sich nichts anderes ergibt, die Bestimmungen über die vom Versicherungsentgelt zu berechnende Steuer. Die Einteilung der Kraftfahrzeuge in Klassen richtet sich nach § 3 des Kraftfahrgesetzes 1967, BGBl. Nr. 267/1967, in der jeweils geltenden Fassung.
+  - 9. a) Beginnend mit 1. Jänner 2021 werden jährlich der Wert 115 Gramm pro Kilometer in Z 1 lit. b sublit. bb um den Wert 3 und der Wert 65 Kilowatt in Z 1 lit. b sublit. bb um den Wert 1 abgesenkt.
+  - b) Abweichend von lit. a wird der Bundesminister für Finanzen ermächtigt, einmal jährlich zum 1. Jänner des Folgejahres durch Verordnung die Steuersätze und die Abzugsbeträge gemäß Z 1 anzupassen, um die Änderung der durchschnittlichen CO2-Emissionen auf Grund der technischen Entwicklung und der regulatorischen Vorgaben zu berücksichtigen; dabei ist auf ökologische und soziale Zielsetzungen Bedacht zu nehmen.
+  - c) Die gemäß lit. a oder b angepassten Werte sind für jene Kraftfahrzeuge anzuwenden, die ab dem Wirksamwerden der Änderungen bis zum Wirksamwerden der Änderungen des Folgejahres erstmalig zugelassen werden.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 33/2003)
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 33/2003)
 
