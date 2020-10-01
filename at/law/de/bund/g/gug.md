@@ -128,11 +128,12 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (2) Der Antrag kann für alle Liegenschaften oder Liegenschaftsanteile der Liegenschaftsgruppe bei einem der Grundbuchsgerichte gestellt werden, in deren Sprengel eine Liegenschaft oder ein Liegenschaftsanteil liegt. Dieses Gericht entscheidet auch über die Ersichtlichmachung der Zugehörigkeit von im Sprengel anderer Grundbuchsgerichte liegender Liegenschaften oder Liegenschaftsanteile zu der Liegenschaftsgruppe.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40138288","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40225241","since":"2020-10-01","amended_by":"BGBl. I Nr. 81/2020"} -->
 
 **Anträge**
 § 10. (1) Der Bundesminister für Justiz kann für die Einbringung von Grundbuchsanträgen mit Verordnung die Verwendung von amtlichen Formularen anordnen, um deren zweckmäßigere Behandlung zu ermöglichen.
-(2) Der für das Einlangen einer elektronischen Eingabe beim Grundbuchsgericht maßgebliche Zeitpunkt ist der Zeitpunkt, in dem die Daten der Eingabe zur Gänze beim Gericht eingelangt sind. Werden zeitlich unmittelbar anschließend mehrere Eingaben eingebracht, die keine Anträge nach § 18a bis § 18c enthalten, so kann der Einbringer erklären, dass diese Eingaben gleichzeitig oder in einer bestimmten Reihenfolge bei Gericht als eingelangt anzusehen sind. Die Erklärung wird wirksam, wenn und sobald die Daten aller Eingaben bei Gericht eingelangt sind.
+(2) Der für das Einlangen einer elektronischen Eingabe beim Grundbuchsgericht maßgebliche Zeitpunkt ist der Zeitpunkt, in dem die Daten der Eingabe zur Gänze beim Gericht eingelangt sind. Werden zeitlich unmittelbar anschließend mehrere Eingaben eingebracht, so kann der Einbringer erklären, dass diese Eingaben gleichzeitig oder in einer bestimmten Reihenfolge bei Gericht als eingelangt anzusehen sind. Die Erklärung wird wirksam, wenn und sobald die Daten aller Eingaben bei Gericht eingelangt sind.
+(3) Die Vorlage einer Originalurkunde kann unterbleiben, wenn auf den Originaldatensatz eines inländischen öffentlichen und digital geführten Registers verwiesen wird.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12032136","since":"1981-01-01"} -->
