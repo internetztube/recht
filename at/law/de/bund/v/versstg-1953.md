@@ -41,7 +41,7 @@ language_status: "official"
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40218884","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40218883","since":"2020-10-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Ausnahmen von der Besteuerung**
 § 4. (1) Von der Besteuerung ausgenommen ist die Zahlung des Versicherungsentgeltes
@@ -95,24 +95,34 @@ jene Daten, die für den Vollzug der Befreiung gemäß Z 9 und der Bestimmungen 
 (4) Bei Wegfall der Voraussetzungen für die Ausnahme von der Besteuerung gemäß Abs. 3 tritt Steuerpflicht ein; hievon hat der Versicherungsnehmer den Versicherer unverzüglich in Kenntnis zu setzen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40205270","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40218877","since":"2020-10-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Steuerberechnung**
 § 5. (1) Die Steuer wird für jede einzelne Versicherung berechnet. Die Bemessungsgrundlage ist
 - 1. regelmäßig das Versicherungsentgelt;
 - 2. bei Pflanzenversicherungen gegen Elementarschäden (Hagel, Frost und andere ungünstige Witterungsverhältnisse) in der Land- und Forstwirtschaft, einschließlich der Einrichtungen, die dem Schutz dieser Kulturen dienen, und bei Versicherungen von landwirtschaftlichen Nutztieren gegen Krankheiten, Seuchen und Unfälle für jedes Versicherungsjahr die Versicherungssumme;
-- 3. bei Versicherungsverträgen, die gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung abgeschlossen werden, neben dem Versicherungsentgelt
-  - a) der Hubraum bei Krafträdern,
-  - b) die Leistung des Verbrennungsmotors (in Kilowatt) bei allen übrigen Kraftfahrzeugen.
+- 3. bei Versicherungsverträgen, die gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267/1967, in der jeweils geltenden Fassung abgeschlossen werden, neben dem Versicherungsentgelt
+  - a) bei Kraftfahrzeugen der Klassen L1e, L2e, L3e, L4e und L5e,
+    - aa) die vor dem 1. Oktober 2020 erstmalig zugelassen wurden, der Hubraum in Kubikzentimetern,
+    - bb) die nach dem 30. September 2020 erstmalig zugelassen werden, der Hubraum in Kubikzentimetern und die kombinierten CO2-Emissionen in Gramm pro Kilometer, die nach dem World Motorcycle Test Cycle (WMTC) gemäß der Verordnung (EU) Nr. 168/2013 über die Genehmigung und Marktüberwachung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen, ABl. Nr. L 60 vom 2. März 2013, Seite 52 zuletzt geändert durch Verordnung (EU) Nr. 129/2019 zur Änderung der Verordnung (EU) Nr. 168/2013 hinsichtlich der Anwendung der Stufe Euro 5 auf die Typgenehmigung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen, ABl. Nr. L 30 vom 16. Januar 2019, Seite 106, ermittelt wurden;
+  - b) bei Kraftfahrzeugen der Klasse M1 mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen,
+    - aa) die vor dem 1. Oktober 2020 erstmalig zugelassen wurden, die Leistung des Verbrennungsmotors in Kilowatt,
+    - bb) die nach dem 30. September 2020 erstmalig zugelassen werden und für welche die CO2-Emissionen gemäß der Verordnung (EU) 2017/1151 zur Ergänzung der Verordnung (EG) Nr. 715/2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Richtlinie 2007/46/EG, der Verordnung (EG) Nr. 692/2008 sowie der Verordnung (EU) Nr. 1230/2012 und zur Aufhebung der Verordnung (EG) Nr. 692/2008 (im Folgenden: Verordnung (EU) 2017/1151), ABl. Nr. L 175 vom 7. Juli 2017, Seite 1, nach dem weltweit harmonisierten Prüfverfahren für leichte Nutzfahrzeuge (WLTP) ermittelt wurden, die Leistung des Verbrennungsmotors in Kilowatt und der kombinierte WLTP-Wert der CO2-Emissionen in Gramm pro Kilometer, bei extern aufladbaren Hybridelektrofahrzeugen jedoch der gewichtet kombinierte WLTP-Wert der CO2-Emissionen in Gramm pro Kilometer,
+    - cc) die nach dem 30. September 2020 erstmalig zugelassen werden und für welche die CO2-Emissionen nicht gemäß der Verordnung (EU) 2017/1151 ermittelt wurden, die Leistung des Verbrennungsmotors in Kilowatt;
+  - c) bei allen übrigen Kraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen bei Zugmaschinen und Motorkarren, die Leistung des Verbrennungsmotors in Kilowatt.
 (2) Bei Versicherungen, für die die Steuer vom Versicherungsentgelt und nach dem gleichen Steuersatz zu berechnen ist, darf der Versicherer die Steuer vom Gesamtbetrag der an ihn gezahlten Versicherungsentgelte berechnen, wenn er die Steuer in das Versicherungsentgelt eingerechnet hat. Hat der Versicherer die Steuer in das Versicherungsentgelt nicht eingerechnet, aber in den Geschäftsbüchern das Versicherungsentgelt und die Steuer in einer Summe gebucht, so darf er die Steuer von dem Gesamtbetrag dieser Summen berechnen.
 (3) Für Pflanzenversicherungen gegen Elementarschäden (Hagel, Frost und andere ungünstige Witterungsverhältnisse) in der Land- und Forstwirtschaft, einschließlich der Einrichtungen, die dem Schutz dieser Kulturen dienen, und für Versicherungen von landwirtschaftlichen Nutztieren gegen Krankheiten, Seuchen und Unfälle darf das Finanzamt dem Versicherer gestatten, die Steuer von der Gesamtversicherungssumme aller von ihm übernommenen Versicherungen zu berechnen.
 (4) In Fällen, in denen die Feststellung der Unterlagen für die Steuerfestsetzung unverhältnismäßig schwierig sein würde, kann die Berechnung und Entrichtung der Steuer im Pauschverfahren zugelassen werden.
-(5) Für die Steuerberechnung gemäß Abs. 1 Z 3 sind die in der Zulassungsbescheinigung eingetragenen Werte maßgebend. Bei unterschiedlichen Angaben über die Leistung des Verbrennungsmotors ist die kleinere Zahl maßgebend. Ist die Leistung des Verbrennungsmotors nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung des Bundesgesetzes BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilowatt sind auf volle Kilowatt aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Krafträdern ein Hubraum von 350 Kubikzentimeter, bei allen übrigen Kraftfahrzeugen eine Leistung des Verbrennungsmotors von 50 Kilowatt anzusetzen.
+(5) Für die Steuerberechnung gemäß Abs. 1 Z 3 sind die in der Zulassungsbescheinigung eingetragenen Werte maßgebend. Ist die Leistung des Verbrennungsmotors nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung des Bundesgesetzes BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilowatt oder Gramm pro Kilometer sind auf volle Kilowatt oder Gramm pro Kilometer aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Kraftfahrzeugen
+- – gemäß § 5 Abs. 1 Z 3 lit. a sublit. aa ein Hubraum von 350 Kubikzentimeter,
+- – gemäß § 5 Abs. 1 Z 3 lit. a sublit. bb ein Hubraum von 350 Kubikzentimeter oder ein CO2-Ausstoß von 85 Gramm pro Kilometer,
+- – gemäß § 5 Abs. 1 Z 3 lit. b sublit. aa und cc sowie lit. c eine Leistung des Verbrennungsmotors von 50 Kilowatt,
+- – gemäß § 5 Abs. 1 Z 3 lit. b sublit. bb eine Leistung des Verbrennungsmotors von 85 Kilowatt oder ein CO2-Ausstoß von 125 Gramm pro Kilometer anzusetzen.
 (6) Werte in fremder Währung sind zur Berechnung der Steuer nach den für die Umsatzsteuer geltenden Vorschriften umzurechnen.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 59/2001)
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 59/2001)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40218886","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 6","id":"NOR40218885","since":"2020-10-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Steuersatz**
 § 6. (1) Die Steuer beträgt:
