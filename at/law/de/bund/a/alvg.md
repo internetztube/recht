@@ -178,7 +178,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (2) Der Ausschluss vom Bezug des Arbeitslosengeldes ist in berücksichtigungswürdigen Fällen, wie zB wegen Aufnahme einer anderen Beschäftigung, freiwilliger Beendigung eines Dienstverhältnisses oder einer Erwerbstätigkeit aus zwingenden gesundheitlichen Gründen oder Einstellung der Erwerbstätigkeit wegen drohender Überschuldung oder Zahlungsunfähigkeit oder bei Saisonabhängigkeit wegen Saisonende, nach Anhörung des Regionalbeirates ganz oder teilweise nachzusehen.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40223007","since":"2020-03-16","amended_by":"BGBl. I Nr. 28/2020"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40227778","since":"2020-10-01","amended_by":"BGBl. I Nr. 130/2020"} -->
 
 **Arbeitslosigkeit**
 § 12. (1) Arbeitslos ist, wer
@@ -351,7 +351,7 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 (3) Durch den Bezug von Karenzgeld ist ein allfälliger Anspruch auf Fortbezug von Arbeitslosengeld nicht mehr gegeben, es sei denn, daß das Kind, dessen Geburt Anlaß für die Gewährung des Karenzgeldes war, während des Bezuges des Karenzgeldes gestorben ist.
 
 ## Art. 2 § 20
-<!-- {"label":"Art. 2 § 20","id":"NOR40144547","since":"2013-01-11","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"Art. 2 § 20","id":"NOR40226653","since":"2020-10-01","amended_by":"BGBl. I Nr. 108/2020"} -->
 
 **Ausmaß des Arbeitslosengeldes**
 § 20. (1) Das Arbeitslosengeld besteht aus dem Grundbetrag und den Familienzuschlägen sowie einem allfälligen Ergänzungsbetrag.
@@ -360,6 +360,7 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 (4) Der Familienzuschlag beträgt für jede zuschlagsberechtigte Person täglich ein Dreißigstel des Kinderzuschusses gemäß § 262 Abs. 2 ASVG, kaufmännisch gerundet auf einen Cent.
 (5) Abs. 3 ist auf eingetragene Partner(innen) ebenso wie auf Lebensgefährtinnen sinngemäß anzuwenden.
 (6) Für die Dauer der Teilnahme an Maßnahmen der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt im Auftrag des Arbeitsmarktservice gebührt zusätzlich zum täglichen Arbeitslosengeld zur Abgeltung der mit der Teilnahme an solchen Maßnahmen verbundenen Mehraufwendungen ein Zusatzbetrag in der Höhe von 1,86 € täglich. Wenn die mit der Teilnahme an Maßnahmen verbundenen Mehrkosten durch eine Zuschussleistung vom Träger der Einrichtung (§ 18 Abs. 6 lit. e) gedeckt werden, gebührt kein Zusatzbetrag. Der Zusatzbetrag ist jährlich, erstmals für das Jahr 2014, mit dem Anpassungsfaktor gemäß § 108f ASVG zu vervielfachen und kaufmännisch auf einen Cent zu runden.
+(7) Für die Dauer der Teilnahme an Maßnahmen der Nach- und Umschulung im Auftrag des Arbeitsmarktservice, die im Zeitraum ab 1. Oktober 2020 bis spätestens 31. Dezember 2021 begonnen haben und mindestens vier Monate dauern, gebührt zusätzlich zum täglichen Arbeitslosengeld und zum Zusatzbetrag gemäß Abs. 6 ein Bildungsbonus in der Höhe von 4 € täglich. Gebührt kein Zusatzbetrag gemäß Abs. 6, so gebührt auch kein Bildungsbonus.
 
 ## Art. 2 § 21
 <!-- {"label":"Art. 2 § 21","id":"NOR40210699","since":"2020-07-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -732,7 +733,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 40a. Während der Teilnahme an einer Maßnahme der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt im Auftrag des Arbeitsmarktservice und während einer Bezugsdauer gemäß § 18 Abs. 5 infolge Teilnahme an einer vom Arbeitsmarktservice anerkannten Maßnahme sowie während der Teilnahme an einer beruflichen Maßnahme der Rehabilitation gelten Personen, die Arbeitslosengeld, Notstandshilfe oder Umschulungsgeld beziehen, als Teilnehmer von Ausbildungslehrgängen im Sinne des § 8 Abs. 1 Z 3 lit. c ASVG. Dies gilt ebenso für Personen, die Weiterbildungsgeld oder Bildungsteilzeitgeld beziehen. Abweichend von § 74 Abs. 2 ASVG gilt als Beitragsgrundlage die jeweils bezogene Leistung nach diesem Bundesgesetz. Abweichend von § 74 Abs. 3 Z 2 ASVG werden die Beiträge aus Mitteln der Arbeitslosenversicherung bestritten. Dem Dienstgeber obliegende Meldungen hat jeweils die regionale Geschäftsstelle zu erstatten.
 
 ## Art. 2 § 41
-<!-- {"label":"Art. 2 § 41","id":"NOR40149272","since":"2014-01-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"Art. 2 § 41","id":"NOR40227779","since":"2020-10-01","amended_by":"BGBl. I Nr. 130/2020"} -->
 
 **Leistungen der Krankenversicherung**
 § 41. (1) Das Krankengeld gebührt in der Höhe der zuletzt bezogenen Leistung (gemäß § 6 Abs. 1 Z 1, 2, 3 soweit eine Leistung gemäß § 23 Abs. 1 Z 2 beantragt wurde, 4, 5, 7, 8 und 9) nach diesem Bundesgesetz, ohne Berücksichtigung eines allfälligen Zusatzbetrages gemäß § 20 Abs. 6. Als Wochengeld gebührt ein Betrag in der Höhe des um 80 vH erhöhten Leistungsbezuges nach diesem Bundesgesetz, bei Beziehern von Weiterbildungsgeld oder Bildungsteilzeitgeld jedoch in der Höhe, die sich gemäß § 162 Abs. 3 und 4 ASVG aus dem Arbeitsverdienst ergibt, der dem Bezug von Weiterbildungsgeld oder Bildungsteilzeitgeld vorangeht. Wenn es für die Bezieherinnen einer Notstandshilfe günstiger ist, ist das Wochengeld mit der Maßgabe nach § 162 Abs. 3 ASVG zu berechnen, dass für Zeiten des Bezuges von Kinderbetreuungsgeld das bezogene Kinderbetreuungsgeld, höchstens jedoch der nach § 162 Abs. 3a Z 2 ASVG maßgebliche Betrag, und für Zeiten des Bezuges einer Leistung nach diesem Bundesgesetz die jeweils bezogene Leistung, ohne Berücksichtigung eines allfälligen Zusatzbetrages gemäß § 20 Abs. 6, als Arbeitsverdienst heranzuziehen ist. Die §§ 126 Abs. 1 und 139 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes gelten sinngemäß.
@@ -894,7 +895,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 58. Auf das Verfahren in Angelegenheiten der Notstandshilfe ist dieser Artikel mit der Maßgabe anzuwenden, daß an die Stelle des Arbeitslosengeldes die Notstandshilfe tritt.
 
 ## Art. 4 § 66
-<!-- {"label":"Art. 4 § 66","id":"NOR40224999","since":"2020-09-01","amended_by":"BGBl. I Nr. 71/2020"} -->
+<!-- {"label":"Art. 4 § 66","id":"NOR40227780","since":"2020-10-01","amended_by":"BGBl. I Nr. 130/2020"} -->
 
 **Artikel IV**
 **Besondere Regelungen**
@@ -1022,7 +1023,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40224997","since":"2020-07-25","amended_by":"BGBl. I Nr. 71/2020"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40226655","since":"2020-10-01","amended_by":"BGBl. I Nr. 108/2020"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1193,6 +1194,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (166) § 7 Abs. 5, § 12 Abs. 2a, § 16 Abs. 1 lit. c, § 81 Abs. 15 und § 82 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2020 treten rückwirkend mit 16. März 2020 in Kraft.
 (167) Artikel IV und § 66 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2020 treten mit 1. September 2020 in Kraft.
 (168) § 81 Abs. 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2020 tritt rückwirkend mit 16. März 2020 in Kraft und mit 31. Dezember 2024 außer Kraft.
+(169) § 20 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2020 tritt mit 1. Oktober 2020 in Kraft und mit 31. Dezember 2023 außer Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40210716","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -1243,7 +1245,7 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 (16) Abweichend von § 26 Abs. 1 Z 3 und § 26a Abs. 1 Z 2 verlängern sich Rahmenfrist und höchstmögliche Dauer des Weiterbildungsgeldes oder Bildungsteilzeitgeldes um jenen Zeitraum, um den sich die Dauer einer zu einem konkreten Ausbildungsziel führenden Ausbildung auf Grund der durch die COVID-19-Krise bedingten Einschränkungen verlängert. Abweichend von § 26 Abs. 1 Z 1 und § 26a Abs. 1 Z 1 kann das vorgesehene wöchentliche Ausmaß an Weiterbildungsmaßnahmen wegen Einschränkungen infolge der COVID-19-Krise unterschritten werden. Gleiches gilt für den Nachweis der Ablegung von Prüfungen Studierender (§ 26 Abs. 1 Z 5 und § 26a Abs. 1 Z 4). Unterbrechungen der Bildungskarenz oder Bildungsteilzeit während der Maßnahmen zur Bekämpfung der COVID-19-Krise schaden dem späteren Wiederbeginn nicht.
 
 ## Art. 7 § 82
-<!-- {"label":"Art. 7 § 82","id":"NOR40223011","since":"2020-03-16","amended_by":"BGBl. I Nr. 28/2020"} -->
+<!-- {"label":"Art. 7 § 82","id":"NOR40227782","since":"2020-10-01","amended_by":"BGBl. I Nr. 130/2020"} -->
 
 **Übergangsregelungen für Altersteilzeitvereinbarungen**
 § 82. (1) Einem Arbeitgeber, der auf Grund einer Altersteilzeitvereinbarung, die nach dem 31. März 2003 und vor dem 1. Jänner 2004 wirksam geworden ist, Anspruch auf Altersteilzeitgeld gemäß § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 hat, gebührt Altersteilzeitgeld für Personen, die auf Grund der Erhöhung des für einen Anspruch auf Alterspension erforderlichen Mindestalters nicht mit dem Ende der ursprünglichen Altersteilzeitvereinbarung in Pension gehen können, bei Verlängerung der Altersteilzeitvereinbarung und Erfüllung der übrigen Voraussetzungen nach der bisherigen Rechtslage längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters.
