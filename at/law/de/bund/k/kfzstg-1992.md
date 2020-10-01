@@ -35,9 +35,9 @@ Anhänger, die von einem Kraftfahrzeug eines anderen Steuerschuldners gezogen we
 - 1. Kraftfahrzeuge, die für den Bund oder eine andere Gebietskörperschaft zugelassen und zur Verwendung im Bereich des öffentlichen Sicherheitsdienstes oder der Justizwache bestimmt sind, sowie Heeresfahrzeuge;
 - 2. Kraftfahrzeuge, die ausschließlich oder vorwiegend für die Feuerwehr, für den Rettungsdienst oder als Krankenwagen bestimmt sind;
 - 3. Kraftfahrzeuge, die mit Probefahrtkennzeichen oder mit Überstellungskennzeichen benützt werden;
-- 4. Omnibusse sowie Kraftfahrzeuge, die ausschließlich oder vorwiegend im Mietwagen oder Taxigewerbe verwendet werden;
+- 4. Kraftfahrzeuge der Klassen M2 und M3 (Omnibusse) sowie Kraftfahrzeuge, die ausschließlich oder vorwiegend im Mietwagen- oder Taxigewerbe verwendet werden;
 - 5. Invalidenkraftfahrzeuge;
-- 6. Krafträder, deren Hubraum 100 Kubikzentimeter nicht übersteigt;
+- 6. Kraftfahrzeuge der Klassen L1e, L2e, L3e, L4e und L5e (Krafträder), deren Hubraum 100 Kubikzentimeter nicht übersteigt;
 - 7. Zugmaschinen und Motorkarren, die ausschließlich oder vorwiegend in land- und forstwirtschaftlichen Betrieben verwendet werden und ausschließlich von jenen gezogene Anhänger;
 - 8. kraftfahrrechtlich als selbstfahrende Arbeitsmaschine und als Anhänger-Arbeitsmaschine genehmigte Fahrzeuge;
 - 9. Kraftfahrzeuge, die ausschließlich elektrisch angetrieben werden;
