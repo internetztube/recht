@@ -28,7 +28,7 @@ language_status: "official"
 Anhänger, die von einem Kraftfahrzeug eines anderen Steuerschuldners gezogen werden, sind bei der Feststellung, ob überzählige Anhänger vorhanden sind, nicht zu berücksichtigen; für sie ist die Steuer für den Kalendermonat, in dem die Verwendung erfolgt, zu erheben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40218267","since":"2019-12-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40218268","since":"2020-10-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Steuerbefreiungen**
 § 2. (1) Von der Steuer sind befreit:
@@ -79,31 +79,52 @@ der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werde
 (3) Kommt es zu einer Änderung der für die Steuerbemessung maßgeblichen Verhältnisse, so ist dies ab dem Tag der Änderung zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40161359","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40218264","since":"2020-10-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Steuersatz**
 § 5. (1) Die Steuer beträgt je Monat bei
-- 1. Krafträdern je Kubikzentimeter Hubraum 0,0275 Euro;
-- 2. allen anderen Kraftfahrzeugen
-  - a) mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors
-    - – für die ersten 66 Kilowatt 0,682 Euro,
-    - – für die weiteren 20 Kilowatt 0,726 Euro und
-    - – für die darüber hinausgehenden Kilowatt 0,825 Euro,
-mindestens 6,82 Euro. Bei anderen Kraftfahrzeugen als Personenkraftwagen und Kombinationskraftwagen beträgt die Steuer höchstens 80 Euro.
-Für mit einem Fremdzündungsmotor ausgestattete Personenkraftwagen und Kombinationskraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich ab dem 1. Jänner 1995 die Steuer um 20%, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399/1967, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält;
-  - b) mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen für jede angefangene Tonne höchstes zulässiges Gesamtgewicht
-    - – bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis zu 12 Tonnen 1,55 Euro, mindestens 15 Euro;
-    - – bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 12 Tonnen bis zu 18 Tonnen 1,70 Euro;
-    - – bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 18 Tonnen 1,90 Euro, höchstens 80 Euro, bei Anhängern höchstens 66 Euro.
+- 1. Kraftfahrzeugen der Klassen L1e, L2e, L3e, L4e und L5e,
+  - a) die vor dem 1. Oktober 2020 erstmalig zugelassen wurden, je Kubikzentimeter Hubraum 0,0275 Euro,
+  - b) die nach dem 30. September 2020 erstmalig zugelassen werden, 0,014 Euro je Kubikzentimeter des um 52 Kubikzentimeter verringerten Hubraums sowie 0,20 Euro je Gramm des um 52 verringerten Wertes der CO2-Emissionen in Gramm pro Kilometer, die nach dem World Motorcycle Test Cycle (WMTC) gemäß der Verordnung (EU) Nr. 168/2013 über die Genehmigung und Marktüberwachung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen, ABl. Nr. L 60 vom 2. März 2013, Seite 52 zuletzt geändert durch Verordnung (EU) Nr. 129/2019 zur Änderung der Verordnung (EU) Nr. 168/2013 hinsichtlich der Anwendung der Stufe Euro 5 auf die Typgenehmigung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen, ABl. Nr. L 30 vom 16. Januar 2019, Seite 106, ermittelt wurden, mindestens aber 10 Gramm pro Kilometer.
+- 2. Kraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen
+  - a) der Klasse M1,
+    - aa) die vor dem 1. Oktober 2020 erstmalig zugelassen wurden, je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors
+      - – für die ersten 66 Kilowatt 0,682 Euro,
+      - – für die weiteren 20 Kilowatt 0,726 Euro
+      - – und für die darüber hinausgehenden Kilowatt 0,825 Euro,
+mindestens 6,82 Euro. Für mit einem Fremdzündungsmotor ausgestattete Kraftfahrzeuge, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich die Kraftfahrzeugsteuer um 20%, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399/1967, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält;
+    - bb) die nach dem 30. September 2020 erstmalig zugelassen werden und für welche die CO2-Emissionen gemäß der Verordnung (EU) 2017/1151 zur Ergänzung der Verordnung (EG) Nr. 715/2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Richtlinie 2007/46/EG, der Verordnung (EG) Nr. 692/2008 sowie der Verordnung (EU) Nr. 1230/2012 und zur Aufhebung der Verordnung (EG) Nr. 692/2008 (im Folgenden: Verordnung (EU) 2017/1151), ABl. Nr. L 175 vom 7. Juli 2017, Seite 1, gemäß dem weltweit harmonisierten Prüfverfahrens für leichte Nutzfahrzeuge (WLTP) ermittelt wurden, 0,72 Euro je Kilowatt der um 65 Kilowatt verringerten Leistung des Verbrennungsmotors sowie 0,72 Euro je Gramm des um 115 Gramm pro Kilometer verringerten Wertes der CO2-Emissionen in Gramm pro Kilometer; es sind aber mindestens 5 Kilowatt und mindestens 5 Gramm pro Kilometer anzusetzen. Es gilt der kombinierte WLTP-Wert der CO2-Emissionen in Gramm pro Kilometer, bei extern aufladbaren Hybridelektrofahrzeugen jedoch der gewichtet kombinierte WLTP-Wert der CO2-Emissionen in Gramm pro Kilometer;
+    - cc) die nach dem 30. September 2020 erstmalig zugelassen werden und für welche die CO2-Emissionen nicht gemäß der Verordnung (EU) 2017/1151 ermittelt wurden, je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors
+      - – für die ersten 66 Kilowatt 0,682 Euro,
+      - – für die weiteren 20 Kilowatt 0,726 Euro,
+      - – und für die darüber hinausgehenden Kilowatt 0,825 Euro,
+mindestens 6,82 Euro;
+    - b) allen übrigen Kraftfahrzeugen je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors
+      - – für die ersten 66 Kilowatt 0,682 Euro,
+      - – für die weiteren 20 Kilowatt 0,726 Euro
+      - – und für die darüber hinausgehenden Kilowatt 0,825 Euro,
+mindestens 6,82 Euro höchstens aber 80 Euro;
+- 3. Kraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen für jede angefangene Tonne höchstes zulässiges Gesamtgewicht
+  - – bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis zu 12 Tonnen 1,55 Euro, mindestens 15 Euro;
+  - – bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 12 Tonnen bis zu 18 Tonnen 1,70 Euro;
+  - – bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 18 Tonnen 1,90 Euro, höchstens 80 Euro, bei Anhängern höchstens 66 Euro.
 Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewicht um die Sattellast zu verringern.
-(2) Für die Steuerberechnung gemäß Abs. 1 sind die in der Zulassungsbescheinigung eingetragenen Werte maßgebend. Bei unterschiedlichen Angaben über die Leistung des Verbrennungsmotors ist die kleinere Zahl maßgebend. Ist die Leistung des Verbrennungsmotors nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung des Bundesgesetzes BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilowatt sind auf volle Kilowatt aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Krafträdern ein Hubraum von 350 cm3, bei Personenkraftwagen und Kombinationskraftwagen eine Leistung des Verbrennungsmotors von 50 Kilowatt, im übrigen ein höchstes zulässiges Gesamtgewicht von 8 Tonnen anzusetzen.
+(2) Für die Steuerberechnung gemäß Abs. 1 sind die in der Zulassungsbescheinigung eingetragenen Werte maßgebend. Ist die Leistung des Verbrennungsmotors nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung des Bundesgesetzes BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilowatt oder Gramm pro Kilometer sind auf volle Kilowatt oder Gramm pro Kilometer aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Kraftfahrzeugen
+- – gemäß Abs. 1 Z 1 lit. a ein Hubraum von 350 Kubikzentimeter,
+- – gemäß Abs. 1 Z 1 lit. b ein Hubraum von 350 Kubikzentimeter oder ein CO2-Ausstoß von 85 Gramm pro Kilometer,
+- – gemäß Abs. 1 Z 2 lit. a sublit. aa und cc sowie lit. b eine Leistung des Verbrennungsmotors von 50 Kilowatt,
+- – gemäß Abs. 1 Z 2 lit. b sublit. bb eine Leistung des Verbrennungsmotors von 85 Kilowatt oder ein CO2-Ausstoß von 125 Gramm pro Kilometer,
+- – gemäß Abs. 1 Z 3 ein höchstes zulässiges Gesamtgewicht von 8 Tonnen anzusetzen.
 (3) Zur Berechnung der Steuer ist der Monat mit 30 Tagen anzusetzen. Angefangene Tage zählen als volle Tage.
 (4) Für ein in einem ausländischen Zulassungsverfahren zugelassenes Kraftfahrzeug, das vorübergehend im Inland benützt wird, beträgt der Tagessteuersatz für:
 - 1. Krafträder 1,10 Euro;
 - 2. Personenkraftwagen und Kombinationskraftwagen 2,20 Euro;
 - 3. alle übrigen Kraftfahrzeuge 13 Euro.
 (5) Der Bundesminister für Finanzen ist ermächtigt, für bestimmte Gruppen von Kraftfahrzeugen mit ausländischem Kennzeichen die gemäß Abs. 4 anzuwendenden Steuersätze mit Verordnung zu erhöhen, um diese Kraftfahrzeuge einer Steuerbelastung zu unterwerfen, die der Belastung entspricht, welcher Kraftfahrzeuge mit inländischem Kennzeichen im Heimatstaat der Kraftfahrzeuge mit ausländischem Kennzeichen unterliegen. Hiebei ist auf alle Abgaben Bedacht zu nehmen, die in dem betreffenden Staat für die Benützung oder das Halten von Kraftfahrzeugen erhoben werden.
-(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 13/2014)
+(6)
+- 1. Beginnend mit 1. Jänner 2021 werden jährlich der Wert 115 Gramm pro Kilometer in Abs. 1 Z 2 lit. a sublit. bb um den Wert 3 und der Wert 65 Kilowatt in Abs. 1 Z 2 lit. a sublit. bb um den Wert 1 abgesenkt.
+- 2. Abweichend von lit. a wird der Bundesminister für Finanzen ermächtigt, einmal jährlich zum 1. Jänner des Folgejahres, durch Verordnung die Steuersätze und die Abzugsbeträge gemäß Abs. 1 anzupassen, um die Änderung der durchschnittlichen CO2-Emissionen auf Grund der technischen Entwicklung und der regulatorischen Vorgaben zu berücksichtigen; dabei ist auf ökologische und soziale Zielsetzungen Bedacht zu nehmen.
+- 3. Die gemäß Z 1 oder 2 angepassten Werte sind für jene Kraftfahrzeuge anzuwenden, die ab dem Wirksamwerden der Änderungen bis zum Wirksamwerden der Änderungen des Folgejahres erstmalig zugelassen werden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40205273","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
@@ -131,11 +152,11 @@ Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewich
 § 8. Die Nicht- oder nicht vollständige Entrichtung der Kraftfahrzeugsteuer ist ein Grund zur Aufhebung der Zulassung, den das Finanzamt bei der Behörde, die das Kraftfahrzeug zum Verkehr zugelassen hat, durch Anzeige geltend machen kann.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12051648","since":"1992-07-31"} -->
+<!-- {"label":"§ 9","id":"NOR40218265","since":"2020-10-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Verweisungen**
 § 9. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze hingewiesen wird, sind diese Bestimmungen, wenn nichts anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Die in diesem Bundesgesetz verwendeten Begriffe des Kraftfahrrechtes richten sich nach den jeweils geltenden kraftfahrrechtlichen Vorschriften.
+(2) Die in diesem Bundesgesetz verwendeten Begriffe des Kraftfahrrechtes richten sich nach den jeweils geltenden kraftfahrrechtlichen Vorschriften. Die Einteilung der Kraftfahrzeuge in Klassen richtet sich nach § 3 des Kraftfahrgesetzes 1967, BGBl. Nr. 267/1967, in der jeweils geltenden Fassung.
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen des Kraftfahrzeugsteuergesetzes 1952, BGBl. Nr. 110, verwiesen, bezieht sich diese Verweisung auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 11
