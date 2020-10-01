@@ -65,7 +65,7 @@ language_status: "official"
   - b) beim Eingang aus Drittgebieten der Ort, an dem die Tabakwaren in sinngemäßer Anwendung von Art. 139 des Zollkodex zu gestellen sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40221534","since":"2020-04-01","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40221536","since":"2020-10-01","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Steuersätze**
 § 4. (1) Die Tabaksteuer beträgt:
@@ -87,7 +87,7 @@ language_status: "official"
   - c) wenn die Tabaksteuerschuld nach dem 31. März 2021 und vor dem 1. April 2022 entsteht, 136 Euro je Kilogramm Tabak;
   - d) wenn die Tabaksteuerschuld nach dem 31. März 2022 entsteht, 149 Euro je Kilogramm Tabak.
 (2) Für Zigaretten wird der stückbezogene Steueranteil für zwei Zigaretten erhoben, wenn der Tabakstrang, Filter und Mundstück nicht inbegriffen, eine Länge von mehr als 8 cm, jedoch höchstens 11 cm hat. Wenn der Tabakstrang, Filter und Mundstück nicht inbegriffen, eine Länge von mehr als 11 cm hat, wird darüber hinaus der stückbezogene Steueranteil je weitere begonnene 3 cm Länge erhoben.
-(3) Liegt die Tabaksteuerbelastung je 1 000 Stück Zigaretten einer Preisklasse unter 98% der gesamten Tabaksteuerbelastung der Zigaretten des gewichteten Durchschnittspreises (Abs. 4) oder unter 123 Euro je 1 000 Stück Zigaretten, so beträgt die Tabaksteuer für diese Preisklasse 98% der gesamten Tabaksteuerbelastung der Zigaretten des gewichteten Durchschnittspreises, mindestens jedoch 123 Euro je 1 000 Stück. Abs. 7 letzter Satz ist anzuwenden.
+(3) Liegt die Tabaksteuerbelastung je 1 000 Stück Zigaretten einer Preisklasse unter 98% der gesamten Tabaksteuerbelastung der Zigaretten des gewichteten Durchschnittspreises (Abs. 4) oder unter 150 Euro je 1 000 Stück Zigaretten, so beträgt die Tabaksteuer für diese Preisklasse 98% der gesamten Tabaksteuerbelastung der Zigaretten des gewichteten Durchschnittspreises, mindestens jedoch 150 Euro je 1 000 Stück. Abs. 7 letzter Satz ist anzuwenden.
 (4) Der gewichtete durchschnittliche Kleinverkaufspreis von Zigaretten wird aus dem Gesamtwert aller in den steuerrechtlich freien Verkehr überführten Zigaretten auf der Grundlage der Kleinverkaufspreise einschließlich sämtlicher Steuern, geteilt durch die Gesamtmenge der in den steuerrechtlich freien Verkehr überführten Zigaretten, berechnet.
 (5) Der gewichtete durchschnittliche Kleinverkaufspreis von Feinschnitt wird aus dem Gesamtwert des in den steuerrechtlich freien Verkehr überführten Feinschnitttabaks auf der Grundlage der Kleinverkaufspreise einschließlich sämtlicher Steuern, geteilt durch die Gesamtmenge des in den steuerrechtlich freien Verkehr überführten Feinschnitttabaks, berechnet.
 (6) Der gewichtete durchschnittliche Kleinverkaufspreis von Tabak zum Erhitzen wird aus dem Gesamtwert des in den steuerrechtlich freien Verkehr überführten Tabaks zum Erhitzen auf der Grundlage der Kleinverkaufspreise einschließlich sämtlicher Steuern, geteilt durch die Gesamtmenge des in den steuerrechtlich freien Verkehr überführten Tabaks zum Erhitzen in Kilogramm, berechnet.
