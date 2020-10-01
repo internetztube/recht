@@ -5089,6 +5089,20 @@ Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 § 379. (1) § 149 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2020 tritt rückwirkend mit 1. Jänner 2020 in Kraft.
 (2) In Fällen, in denen durch die Absenkung des Prozentsatzes nach § 149 Abs. 7 von 13% auf 10% durch das Bundesgesetz BGBl. I Nr. 73/2020 ein Anspruch auf Ausgleichszulage entsteht, gebührt diese abweichend von § 153 Abs. 2 mit Erfüllung der Voraussetzungen, frühestens ab 1. Jänner 2020, wenn der Antrag auf Ausgleichszulage im Jahr 2020 gestellt wird.
 
+## § 380
+<!-- {"label":"§ 380","id":"NOR40226691","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
+
+**COVID-19-Test**
+§ 380. (1) Die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte bzw. Vertragsgruppenpraxen sowie die selbständigen Vertragsambulatorien für Labormedizin sind für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie unter den in der Verordnung nach Abs. 3 genannten Voraussetzungen berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV-2 (COVID-19-Test) durchzuführen.
+(2) Die Versicherungsanstalt hat für die Durchführung eines COVID-19-Tests nach Abs. 1 für die Probenentnahme samt Material bzw. für die Auswertung der Probe sowie für die jeweilige Dokumentation jeweils ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für diese Honorare aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+(3) Nähere Bestimmungen über die Durchführung von COVID-19-Tests im genannten Bereich, insbesondere über die konkreten Voraussetzungen, die Art der Tests, sowie die Höhe der Honorare für die erbrachten Leistungen nach Abs. 2 sind durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festzulegen.
+
+## § 381
+<!-- {"label":"§ 381","id":"NOR40226692","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 105/2020**
+§ 381. § 380 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2020 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
