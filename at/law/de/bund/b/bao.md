@@ -561,6 +561,12 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 **2. Zuständigkeit der Abgabenbehörden des Bundes**
 § 52. Soweit nicht anderes bestimmt wird, sind für die Zuständigkeit der Abgabenbehörden des Bundes die Vorschriften des Abgabenverwaltungsorganisationsgesetzes 2010 – AVOG 2010 maßgeblich.
 
+## § 61
+<!-- {"label":"§ 61","id":"NOR40224281","since":"2020-10-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+
+(Anm.: § 61 Abs. 1 bis 6 treten mit 1.1.2021 in Kraft)
+(7) Für die Wahrnehmung der Zuständigkeit gemäß Abs. 1 Z 8 hat ein Revisionsverband im Sinne des § 5 Abs. 1 WGG die Liste der ihm am 1. Oktober 2020 angehörenden Bauvereinigungen bis zum 30. Oktober 2020 sowie alle nach dem 1. Oktober 2020 erfolgenden Änderungen innerhalb einer Woche ab der Änderung elektronisch zu übermitteln. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung mit Verordnung festzulegen.
+
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40115709","since":"2010-01-14"} -->
 
