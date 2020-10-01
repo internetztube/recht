@@ -581,7 +581,7 @@ bezieht.
 (2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1991) beträgt zwei Jahre.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40225006","since":"2020-07-25","amended_by":"BGBl. I Nr. 71/2020"} -->
+<!-- {"label":"§ 38a","id":"NOR40226737","since":"2020-10-01","amended_by":"BGBl. I Nr. 109/2020"} -->
 
 **ABSCHNITT IIa**
 **Familienhärteausgleich**
@@ -589,7 +589,7 @@ bezieht.
 (2) Als Familien sind Eltern (Großeltern, Adoptiveltern, Pflegeeltern) oder Elternteile mit Kindern zu verstehen, für die ihnen Familienbeihilfe gewährt wird. Leben beide Elternteile mit den Kindern im gemeinsamen Haushalt, kann die Zuwendung ihnen gemeinsam gewährt werden. Zuwendungen können auch Kindern gewährt werden, die für sich selbst Anspruch auf Familienbeihilfe haben.
 (3) Empfänger von Zuwendungen können nur österreichische Staatsbürger, Personen mit Staatsangehörigkeit zu einem EU-Mitgliedsland, Staatenlose mit ausschließlichem Wohnsitz im Bundesgebiet, Flüchtlinge gemäß Asylgesetz 2005 in der geltenden Fassung, die voraussichtlich dauerhaft im Bundesgebiet bleiben werden, sowie Drittstaatsangehörige sein.
 (4) Auf die Gewährung von Zuwendungen besteht kein Rechtsanspruch.
-(5) Dem Familienhärteausgleich werden aus dem Familienlastenausgleichsfonds einmalig 60 Mio. Euro bereitgestellt. Mit diesen Mitteln sollen Familien mit Kindern rasch und unbürokratisch eine finanzielle Unterstützung zur Bewältigung von Mehraufwendungen aufgrund der Pandemiefolgen erhalten können.
+(5) Dem Familienhärteausgleich werden aus dem Familienlastenausgleichsfonds einmalig 100 Mio. Euro Euro bereitgestellt. Mit diesen Mitteln sollen Familien mit Kindern rasch und unbürokratisch eine finanzielle Unterstützung zur Bewältigung von Mehraufwendungen aufgrund der Pandemiefolgen erhalten können.
 (6) Die Bundesministerin für Arbeit, Jugend und Familie hat im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz per Richtlinie näher zu bestimmen, unter welchen Voraussetzungen diese Bundesmittel eingesetzt werden können. Die Richtlinie hat insbesondere folgende Punkte zu enthalten:
 - 1. Rechtsgrundlagen, Ziele,
 - 2. den Gegenstand der finanziellen Zuwendung,
@@ -1183,7 +1183,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40225712","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 55","id":"NOR40226738","since":"2020-10-01","amended_by":"BGBl. I Nr. 109/2020"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1264,6 +1264,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (45) §§ 2 Abs. 9 und 6 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2020 treten mit 1. März 2020 in Kraft.
 (46) § 38a Abs. 9 bis 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2020 treten mit dem der Veröffentlichung dieses Bundesgesetzes folgenden Tag in Kraft.
 (47) §§ 8 Abs. 9, 14 Abs. 4 und 38a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2020 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
+(48) §§ 5 Abs. 1 und 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2020 treten mit 1. Jänner 2020 in Kraft und sind erstmals in Bezug auf das Kalenderjahr 2020 anzuwenden. § 38a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2020 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
