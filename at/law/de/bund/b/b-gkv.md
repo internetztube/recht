@@ -13,10 +13,10 @@ language_status: "official"
 # Bundes-Grenzwerteverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40131489","since":"2011-09-02","amended_by":"BGBl. II Nr. 291/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40226766","since":"2020-10-02","amended_by":"BGBl. II Nr. 424/2020"} -->
 
 **Anwendung von Bestimmungen der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe**
-§ 1. (1) Die Bestimmungen des § 1 Abs. 2 bis 5, der Abschnitte 1 bis 5 sowie der Anhänge der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe, BGBl. II Nr. 253/2001 in der jeweiligen Fassung, sind in den Dienststellen des Bundes mit Ausnahme von Betrieben des Bundes mit der Maßgabe anzuwenden, dass
+§ 1. (1) Die Bestimmungen des § 1 Abs. 2 bis 6, der Abschnitte 1 bis 5 sowie der Anhänge der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe, BGBl. II Nr. 253/2001 in der jeweiligen Fassung, sind in den Dienststellen des Bundes mit Ausnahme von Betrieben des Bundes mit der Maßgabe anzuwenden, dass
 - 1. in allen Zitaten an die Stelle des Ausdruckes „ASchG“ der Ausdruck „B-BSG“,
 - 2. an die Stelle der Begriffe „Arbeitnehmerin“ oder „Arbeitnehmer“ der Begriff „Bedienstete“ oder „Bediensteter“ und
 - 3. an die Stelle des Begriffes „Arbeitgeber“ oder „Arbeitgeberin“ der Begriff „Dienstgeber“
@@ -25,7 +25,7 @@ im jeweils richtigen grammatikalischen Zusammenhang tritt.
 (3) § 22 Abs. 4 der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe ist mit der Maßgabe anzuwenden, dass an die Stelle des Zitates „§ 95 Abs. 2“ das Zitat „§ 87 Abs. 2“ tritt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40131490","since":"2011-09-02","amended_by":"BGBl. II Nr. 291/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40226767","since":"2020-10-02","amended_by":"BGBl. II Nr. 424/2020"} -->
 
 **Übergangsbestimmungen**
 § 2. (1) Gemäß § 104 Abs. 4 B-BSG wird festgestellt, dass mit dem In-Kraft-Treten dieser Verordnung außer Kraft treten:
@@ -41,3 +41,4 @@ im jeweils richtigen grammatikalischen Zusammenhang tritt.
 (9) Für die mit In-Kraft-Treten der Verordnung der Bundesregierung über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe, in der Fassung BGBl. II Nr. 77/2007, bereits bestehenden Arbeitsstätten und auswärtigen Arbeitsstellen müssen die Bestimmungen des 5. Abschnittes der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe, ausgenommen bei Verwendung von Asbest, erst 12 Monate nach dem in § 34 Abs. 10 der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe genannten Zeitpunkt erfüllt sein.
 (10) Messungen, die bereits vor In-Kraft-Treten der Verordnung der Bundesregierung über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe, in der Fassung BGBl. II Nr. 77/2007, durchgeführt wurden, gelten als Grenzwert-Vergleichsmessungen, sofern sie die Voraussetzungen nach § 28 Abs. 2 oder § 31 Abs. 1 der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe erfüllen.
 (11) Bescheidmäßige Vorschreibungen über Messungen bleiben unberührt.
+(12) § 33 Abs. 5 der Verordnung der Bundesministerin für Arbeit, Familie und Jugend über Grenzwerte für Arbeitsstoffe sowie über krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe (Grenzwerteverordnung 2020 – GKV), in der Fassung der Verordnung BGBl. II Nr. 382/2020, gilt sinngemäß auch für die Beschäftigung von Bediensteten in Dienststellen des Bundes.
