@@ -13,10 +13,10 @@ language_status: "official"
 # Bundes-Verordnung biologische Arbeitsstoffe
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40180675","since":"2016-04-27","amended_by":"BGBl. II Nr. 94/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40226762","since":"2020-10-02","amended_by":"BGBl. II Nr. 424/2020"} -->
 
 **Anwendung von Bestimmungen der VbA**
-§ 1. (1) Die §§ 1 bis 13 sowie die Anhänge 1 und 2 der Verordnung der Bundesministerin für Arbeit, Gesundheit und Soziales über den Schutz der Arbeitnehmer/innen gegen Gefährdung durch biologische Arbeitsstoffe (Verordnung biologische Arbeitsstoffe – VbA), BGBl. II Nr. 237/1998, in der Fassung der Verordnung BGBl. II Nr. 186/2015, sind im Geltungsbereich des B-BSG mit der Maßgabe anzuwenden, dass
+§ 1. (1) Die §§ 1 bis 13 sowie die Anhänge 1 und 2 der Verordnung der Bundesministerin für Arbeit, Gesundheit und Soziales über den Schutz der Arbeitnehmer/innen gegen Gefährdung durch biologische Arbeitsstoffe (Verordnung biologische Arbeitsstoffe – VbA), BGBl. II Nr. 237/1998, in der jeweils geltenden Fassung, sind im Geltungsbereich des B-BSG mit der Maßgabe anzuwenden, dass
 - 1. jeweils an die Stelle des Zitates „§ 2 Abs. 6 ASchG“ das Zitat „§ 2 Abs. 10 B-BSG“ tritt,
 - 2. in den übrigen Zitaten anstelle des Ausdruckes „ASchG“ der Ausdruck „B-BSG“ tritt,
 - 3. an die Stelle der Begriffe „Arbeitnehmer/innen“ und „Arbeitgeber/innen“ die Begriffe „Bedienstete“ und „der Dienstgeber“ im jeweils richtigen grammatikalischen Zusammenhang treten und
@@ -30,7 +30,7 @@ language_status: "official"
 § 2. Gemäß § 87 Abs. 1 B-BSG wird festgelegt, dass der zuständige Leiter der Zentralstelle von den gemäß § 1 anzuwendenden Bestimungen der VbA keine Ausnahme zulassen darf. Dies gilt nicht für § 9 Abs. 1 VbA.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40180676","since":"2016-04-27","amended_by":"BGBl. II Nr. 94/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40226763","since":"2020-10-02","amended_by":"BGBl. II Nr. 424/2020"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 3. (1) Diese Verordnung tritt mit 1. Jänner 2000 in Kraft.
@@ -42,3 +42,4 @@ language_status: "official"
 - 1. bei beabsichtigter Verwendung: die in § 3, § 5 Abs. 4, § 7 Abs. 3, § 9 Abs. 4 und 5, § 11 Abs. 1 Z 4 und 5 und § 12 Abs. 2 Z 1 der VbA vorgesehenen Verpflichtungen;
 - 2. bei unbeabsichtigter Verwendung: die in § 4, § 5 Abs. 4, § 7 Abs. 3, § 10 und § 12 Abs. 2 Z 1 der VbA vorgesehenen Verpflichtungen.
 (5) § 1 in der Fassung der Verordnung BGBl. II Nr. 94/2016 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(6) Der Titel der Verordnung und § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 382/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
