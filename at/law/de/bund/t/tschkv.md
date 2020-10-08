@@ -19,25 +19,26 @@ language_status: "official"
 § 1. Diese Verordnung regelt die näheren Vorschriften über die Kontrolle der Einhaltung der tierschutzrechtlichen Bestimmungen sowie die Anforderungen an die fachliche Qualifikation der Kontrollorgane.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40059955","since":"2005-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40226830","since":"2020-10-08","amended_by":"BGBl. II Nr. 430/2020"} -->
 
 **Kontrolle von Tierhaltungen**
-§ 2. Unbeschadet der Kontrollanforderungen des § 35 Abs. 2 und 4 TSchG sind bei Wahrnehmung von Verstößen gegen Tierschutzrechtsvorschriften bei den betreffenden Tierhaltern in den darauffolgenden drei Jahren Nachkontrollen durchzuführen.
+§ 2. (1) Unbeschadet der Kontrollanforderungen des § 35 Abs. 2 und 4 TSchG ist bei Wahrnehmung eines Verstoßes gegen Tierschutzrechtsvorschriften bei dem betreffenden Tierhalter eine Nachkontrolle zwecks Überprüfung der Behebung des festgestellten Verstoßes nach Ablauf einer festzusetzenden Frist, jedenfalls innerhalb eines Jahres, durchzuführen.
+(2) Bei einer Nachkontrolle gemäß Abs. 1 ist § 7 nicht anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40121473","since":"2010-08-01","amended_by":"BGBl. II Nr. 220/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40226831","since":"2020-10-08","amended_by":"BGBl. II Nr. 430/2020"} -->
 
 **Kontrolle von landwirtschaftlichen Betrieben**
-§ 3. (1) Die Behörde gemäß § 33 Abs. 1 TSchG hat mindestens 2% der landwirtschaftlichen tierhaltenden Betriebe auf die Einhaltung der Tierschutzrechtsvorschriften zu kontrollieren. Bei Wahrnehmung von Verstößen gegen Tierschutzvorschriften ist bei den betreffenden Tierhaltern nach Herstellung des gesetzlichen Zustandes eine Nachkontrolle im darauffolgenden Jahr durchzuführen.
+§ 3. (1) Die Behörde gemäß § 33 Abs. 1 TSchG hat mindestens 2 % der landwirtschafltichen tierhaltenden Betriebe auf die Einhaltung der Tierschutzrechtsvorschriften hinsichtlich der Haltung von landwirtschaftlichen Nutztieren zu kontrollieren. Bei Wahrnehmung von Verstößen gegen Tierschutzvorschriften ist bei den betreffenden Tierhaltern nach Herstellung des gesetzlichen Zustandes eine Nachkontrolle im darauffolgenden Jahr durchzuführen. Bei dieser Nachkontrolle ist § 7 nicht anzuwenden.
 (2) Kontrollen, die im Rahmen von Qualitätsprogrammen auf Grund anderer Rechtsvorschriften durchgeführt werden, sowie Verdachts- und Nachkontrollen sind in die Mindestquote gemäß Abs. 1 nicht einzurechnen.
 (3) Die Auswahl der zu kontrollierenden Betriebe hat auf Grund einer Risikoanalyse zu erfolgen. Dabei sind insbesondere die Anzahl und Art der gehaltenen Tiere, die Produktionsweisen und Haltungsformen, die Teilnahme an Eigenkontrollsystemen, Meldungen gemäß § 2 Abs. 2 Z 4 der 1. Tierhaltungsverordnung, die Ergebnisse bereits erfolgter behördlicher und anderer Kontrollen sowie sonstige von den Betrieben zur Verfügung zu stellende Informationen über die Tierhaltung und auf Grund der Vollziehung anderer Bundesgesetze oder Landesgesetze verfügbare Informationen, die Aufschluss über die Einhaltung der Tierschutzrechtsvorschriften geben können, zu berücksichtigen.
 (4) Landwirtschaftliche Tierhaltungsbetriebe haben der Behörde auf Aufforderung zur Ermöglichung einer Risikoanalyse die gemäß § 3 Abs. 3 erforderlichen Informationen über den Haltungsbetrieb zu übermitteln, sofern diese nicht von anderen Einrichtungen zur Verfügung gestellt werden können.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40059957","since":"2005-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40226832","since":"2020-10-08","amended_by":"BGBl. II Nr. 430/2020"} -->
 
 **Kontrolle von bewilligungspflichtigen Tierhaltungen**
-§ 4. (1) Die Behörde hat alle gemäß § 23 TSchG bewilligten Zoos, Tierheime und Betriebsstätten, in denen Tiere im Rahmen einer gewerblichen Tätigkeit gehalten werden, mindestens einmal jährlich auf die Einhaltung der Tierschutzrechtsvorschriften zu kontrollieren.
+§ 4. (1) Die Behörde hat alle gemäß § 23 TSchG bewilligten Zoos, Tierheime, Tierpensionen, Tierasyle und Gnadenhöfe sowie Betriebsstätten, in denen Tiere im Rahmen einer gewerblichen oder sonstigen wirtschaftlichen Tätigkeit iSd § 31 Abs. 1 TSchG gehalten werden, mindestens einmal jährlich auf die Einhaltung der Tierschutzrechtsvorschriften zu kontrollieren.
 (2) Zirkusse, Varietés und ähnliche Einrichtungen sind mindestens einmal je Veranstaltungsreihe an einem der Veranstaltungsorte auf die Einhaltung der Tierschutzrechtsvorschriften zu kontrollieren.
 (3) Die Behörde hat bei Veranstaltungen gemäß § 28 TSchG stichprobenartige Kontrollen durchzuführen.
 
@@ -48,11 +49,11 @@ language_status: "official"
 § 5. Alle Schlachtanlagen sind mindestens einmal jährlich auf die Einhaltung der Tierschutzrechtsvorschriften zu kontrollieren.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40094448","since":"2008-01-01","amended_by":"BGBl. II Nr. 5/2008"} -->
+<!-- {"label":"§ 6","id":"NOR40226833","since":"2020-10-08","amended_by":"BGBl. II Nr. 430/2020"} -->
 
 **Kontrollorgane**
 § 6. (1) Zur Durchführung der Kontrollen hat sich die Behörde der Amtstierärzte oder weiterer von der Landesregierung amtlich beauftragter Tierärzte als Kontrollorgane zu bedienen. Bei der Kontrolle der Einhaltung der Bestimmungen des § 32 TSchG und der Tierschutz-Schlachtverordnung, BGBl. II Nr. 488/2004, kann sich die Behörde der zur Schlachttier- und Fleischuntersuchung bestellten oder mit der Schlachttier- und Fleischuntersuchung beauftragten amtlichen Tierärzte gemäß § 24 Abs. 1 und Abs. 3 LMSVG, BGBl. I Nr. 13/2006, bedienen. Die Kontrollen gemäß § 4 Abs. 1 bleiben davon unberührt. Darüber hinaus kann sich die Behörde auch solcher von der Landesregierung bestellten Personen bedienen, die über eine ausreichende fachliche Qualifikation gemäß Anhang 1 Punkt A verfügen.
-(2) Amtstierärzte gemäß § 2 Abs. 2 Tierärztgesetz haben entsprechend der Art und Ausrichtung der von ihnen durchzuführenden Kontrollen den gesamten Lehrgang gemäß Anhang 1 Punkt B oder die für sie daraus relevanten Teile als Weiterbildung zu absolvieren. Alle übrigen Personen, die zur Durchführung von Kontrollen eingesetzt werden, ausgenommen die zur Kontrolle der Einhaltung der Bestimmungen des § 32 TSchG und der Tierschutz-Schlachtverordnung zur Schlachttier- und Fleischuntersuchung bestellten oder mit der Schlachttier- und Fleischuntersuchung beauftragten amtlichen Tierärzte gemäß § 24 Abs. 1 und Abs. 3 LMSVG, müssen ab 1. Jänner 2008 den in Anhang 1 Punkt B vorgesehenen Lehrgang nachweislich absolviert haben.
+(2) Amtstierärzte gemäß § 2 Abs. 2 Tierärztegesetz haben entsprechend der Art und Ausrichtung der von ihnen durchzuführenden Kontrollen den Nachweis der Kenntnisse der in Anhang 1 Punkt B genannten Inhalte bzw. über die für sie daraus relevanten Teile oder die Absolvierung des Moduls Tierschutz des Universitätslehrgangs Tierärztliches Physikat zu erbringen. Alle übrigen Personen, die zur Durchführung von Kontrollen eingesetzt werden, ausgenommen die zur Kontrolle der Einhaltung der Bestimmungen des § 32 TSchG und der Tierschutz-Schlachtverordnung zur Schlachttier- und Fleischuntersuchung bestellten oder mit der Schlachttier- und Fleischuntersuchung beauftragten amtlichen Tierärzte gemäß § 24 Abs. 1 und Abs. 3 LMSVG, müssen ab 1. April 2020 einen Nachweis der Kenntnisse über die in Anhang 1 Punkt B genannten Inhalte oder die Absolvierung des Moduls Tierschutz des Universitätslehrgangs Tierärztliches Physikat erbringen. Sonstige Institutionen, die Ausbildungen oder Prüfungen über die in Anhang 1 Punkt B genannte Ausbildungen anbieten, müssen für die Abhaltung von Kursen und Prüfungen durch den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz als geeignet anerkannt und durch Kundmachung in den Amtlichen Veterinärnachrichten (AVN) veröffentlicht werden.
 (3) Für die Kontrollorgane gilt im Rahmen ihrer Tätigkeit die Verschwiegenheitspflicht.
 (4) Die Kontrollorgane sind mit einem Lichtbildausweis auszustatten. Im Ausweis sind einzutragen:
 - 1. der Name,
@@ -82,12 +83,14 @@ language_status: "official"
 § 9. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40121474","since":"2010-07-09","amended_by":"BGBl. II Nr. 220/2010"} -->
+<!-- {"label":"§ 10","id":"NOR40226834","since":"2020-10-08","amended_by":"BGBl. II Nr. 430/2020"} -->
 
 **In-Kraft-Treten und Übergangsbestimmung**
 § 10. (1) Diese Verordnung tritt mit 1. Jänner 2005, jedoch nicht vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
 (2) § 6 Abs. 1 und 2 in der Fassung des BGBl. II Nr. 5/2008 tritt mit 1. Jänner 2008 in Kraft.
 (3) § 3 Abs. 3 in der Fassung des BGBl. II Nr. 220/2010 tritt mit 1. August 2010 in Kraft.
+(4) Die §§ 2, 3 Abs. 1, 4 Abs. 1 und 6 Abs. 2 sowie Anhang 1 Punkt B in der Fassung des BGBl. II Nr. 430/2020 treten mit Ablauf des Tages der Kundmachung dieser Verordnung in Kraft.
+(5) Kontrollorgane nach § 6 Abs. 2, die am 1. April 2020 nach den bis dahin geltenden Bestimmungen berechtigt waren Kontrollen vorzunehmen, verfügen über die nach dieser Verordnung erforderlichen Berechtigungen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40059964","since":"2005-01-01"} -->
@@ -96,7 +99,7 @@ language_status: "official"
 § 11. Durch diese Verordnung wird die Richtlinie 98/58/EG über den Schutz landwirtschaftlicher Nutztiere, Abl. Nr. L 221 vom 8. August 1998 S. 23, in österreichisches Recht umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40074595","since":"2006-01-28","amended_by":"BGBl. II Nr. 28/2006"} -->
+<!-- {"label":"Anl. 1","id":"NOR40226835","since":"2020-10-08","amended_by":"BGBl. II Nr. 430/2020"} -->
 
 **Anhang 1**
 **Qualifikation und Lehrgang für Tierschutzkontrollorgane**
@@ -108,18 +111,12 @@ language_status: "official"
 - 5. Lehrberuf Tierpfleger;
 - 6. Höhere Lehranstalt für Landwirtschaft, Höhere Lehranstalt für allgemeine Landwirtschaft oder Höhere Lehranstalt für Landwirtschaft für alpenländische Landwirtschaft;
 - 7. aufgrund eines Staatsvertrages im Rahmen der Europäischen Integration als gleichwertig anerkannte oder zu geltende Ausbildung.
-**B. Qualifizierte Personen gemäß Punkt A haben vor Aufnahme der Kontrolltätigkeit einen Lehrgang im Stundenausmaß von 60 Stunden zu belegen, der folgende Inhalte umfasst:**
-- 1. Nationale Rechtsvorschriften und Rechtsvorschriften der Gemeinschaft zum Tierschutz;
-- 2. Verfahrensrecht;
-- 3. Internationale Kontrollen und die Zusammenarbeit mit Behörden anderer Mitgliedstaaten;
-- 4. Tiergerechtheit und deren Beurteilung anhand von Indikatoren;
-- 5. Einführung in die Tierschutzethik;
-- 6. Verhalten und Ansprüche an die Haltung von landwirtschaftlichen Nutztieren, Heim- und Wildtieren;
-- 7. Verhalten und Ansprüche an die Haltung von Exoten;
-- 8. Eingriffe: ethische Grundsätze, gesetzliche Situationen, fachgerechte Durchführung;
-- 9. Grundsätze über den Transport von Tieren und Transportkontrollen;
-- 10. Grundsätzliche Kenntnisse über die Landwirtschaft:
-Organisation, Produktionsmethoden und internationaler Handel.
+**B. Qualifizierte Personen gemäß Punkt A haben vor Aufnahme der Kontrolltätigkeit Kenntnisse über folgende Inhalte nachzuweisen:**
+- 1. Rechtliche Grundlagen des Tierschutz- und Tiertransportgesetzes einschließlich der dazugehörigen Verfahrensrechte;
+- 2. Tierschutz bei Heim- und Hobbytieren: allgemeine Haltungsanforderungen, Tierzucht (unter besonderer Berücksichtigung von Qualzucht), spezielle Anforderungen an die gewerbliche Haltung von Tieren sowie an die Haltung von Tieren in Tierheimen und Zoos;
+- 3. Tierschutz bei landwirtschaftlichen Nutztieren: grundsätzliche Kenntnisse über die Organisation und Produktionsmethoden der Landwirtschaft;
+- 4. Schutz der Tiere bei der Schlachtung und Tötung: ethische Grundsätze, Betäubungsmethoden, Tötungsmethoden;
+- 5. Konfliktmanagement unter besonderer Berücksichtigung tierschutzrelevanter Aspekte.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40059966","since":"2005-01-01"} -->
