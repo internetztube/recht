@@ -1044,7 +1044,7 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 - 4. Dem Bundes-Berufsausbildungsbeirat gemäß § 31 gehören zwei vom Bundesminister für Gesundheit zu bestellende Mitglieder mit beratender Stimme an.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40202716","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 36","id":"NOR40226679","since":"2020-10-10","amended_by":"BGBl. I Nr. 112/2020"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt hinsichtlich seiner Stammfassung, BGBl. Nr. 142/1969, und der Fassungen durch die Novellen durch die Bundesgesetze BGBl. Nr. 22/1974 (§ 162 Abs. 1 Z 5), 399/1974 (Art. IV), 475/1974, 232/1978, 381/1986, 536/1986 (Art. VII), 617/1987 (Art. I), 23/1993, 256/1993 (Art. 17), BGBl. I Nr. 67/1997 und BGBl. I Nr. 100/1998 zu den sich aus diesen Bundesgesetzen ergebenden Zeitpunkten in Kraft. § 8b, § 13 Abs. 2 lit. j und Abs. 6, § 15 Abs. 1 und 2, § 18 Abs. 1, § 27 Abs. 4 und § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2000 treten mit 1. September 2000 in Kraft. § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft. § 2 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2002 tritt mit dem auf die Kundmachung dieses Gesetzes folgenden Monatsersten in Kraft.
@@ -1061,6 +1061,7 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 (11) § 17a Abs. 1 in der Fassung des Bundesgesetzes BGBI. I Nr. 153/2017 (Anm.: richtig: BGBl. I Nr. 153/2017) tritt mit 1. Juli 2018 in Kraft und ist auf Arbeitsverhinderungen anzuwenden, die in nach dem 30. Juni 2018 begonnenen Lehrjahren eingetreten sind.
 (11) § 9 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 tritt mit 1. Jänner 2018 in Kraft.
 (12) § 19c Abs. 7, § 19e Abs. 1, § 19f, § 19g Abs. 1, 2 und 3, § 20 Abs. 7 sowie § 31d Abs. 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(13) § 13 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2020 tritt rückwirkend mit 1. September 2020 in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160797","since":"1978-08-01"} -->
