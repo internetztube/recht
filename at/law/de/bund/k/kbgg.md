@@ -571,7 +571,7 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 - 2. hinsichtlich der übrigen Bestimmungen die Bundesministerin für Familien und Jugend.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40111584","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 49","id":"NOR40226652","since":"2020-10-10","amended_by":"BGBl. I Nr. 111/2020"} -->
 
 **In-Kraft-Treten**
 § 49. (1) Dieses Bundesgesetz tritt – mit Ausnahme der §§ 24 Abs. 4 und 38 Abs. 3 – am 1. Jänner 2002 in Kraft und ist für Geburten nach dem 31. Dezember 2001 anzuwenden.
@@ -597,7 +597,7 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (20) Die §§ 36 Abs. 2 Z 1, 4 bis 6 und 38 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 treten mit 1. Jänner 2010 in Kraft und sind für Zeiträume ab 1. Oktober 2009 anzuwenden.
 (21) Abschnitt 3 samt Überschrift und § 31 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 treten mit 1. Jänner 2010 in Kraft und sind auf Geburten nach dem 31. Dezember 2009 anzuwenden.
 (22) § 1, die Überschrift des Abschnitts 2, §§ 3a Abs. 3, §§ 5 Abs. 4a und b, 5c, 7 Abs. 3 und 4, Abschnitt 5 samt Überschrift, die Überschrift des Abschnitts 5a, §§ 25 und 25a, § 26a und 33 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 treten mit 1. Jänner 2010 in Kraft und sind auf Geburten nach dem 30. September 2009 anzuwenden, sofern 2009 kein Antrag auf Kinderbetreuungsgeld für Zeiträume nach dem 30. September 2009 und vor dem 1. Jänner 2010 gestellt worden ist; wird 2010 rückwirkend Kinderbetreuungsgeld für Zeiträume zwischen 1. Oktober 2009 und 31. Dezember 2009 beantragt, so besteht kein Anspruch auf Auszahlung von Kinderbetreuungsgeld für diese Zeiträume.
-(23) Die §§ 1, 8 Abs. 2, 8a, Abschnitt 3 und 4, §§ 24 und 25 jeweils in der Fassung BGBl. I Nr. 24/2009 treten mit Ablauf des 31. Dezember 2009 außer Kraft, sind jedoch auf Geburten bis 31. Dezember 2009 weiter anzuwenden. Letzteres gilt nur, sofern kein Anwendungsfall des Abs. 22 vorliegt.
+(23) Die §§ 1, 8 Abs. 2, 8a, Abschnitt 3 und 4, §§ 24 und 25 jeweils in der Fassung BGBl. I Nr. 24/2009 treten mit Ablauf des 31. Dezember 2009 außer Kraft, sind jedoch auf Geburten bis 31. Dezember 2009 weiter anzuwenden. Letzteres gilt nur, sofern kein Anwendungsfall des Abs. 22 vorliegt. Abgaben im Sinne des § 18 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 116/2009, für die der Abgabenanspruch gemäß § 21 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 116/2009 mit Ablauf des Kalenderjahres 2015 oder 2016 entstanden ist, sind nicht festzusetzen; im Fall der bereits erfolgten Festsetzung ist von Amts wegen der Festsetzungsbescheid aufzuheben und der festgesetzte Betrag zurückzuzahlen.
 (24) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 tritt mit 1. Jänner 2010 in Kraft und ist auf Geburten nach dem 30. September 2009 anzuwenden.
 
 ## § 50
