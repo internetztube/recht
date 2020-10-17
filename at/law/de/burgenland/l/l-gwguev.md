@@ -20,16 +20,16 @@ language_status: "official"
 Diese Verordnung gilt für den Anwendungsbereich des Burgenländischen Bedienstetenschutzgesetzes 2001 (Bgld. BSchG 2001).
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40020262","since":"2018-11-15","amended_by":"LGBl. Nr. 56/2018"} -->
+<!-- {"label":"§ 2","id":"LBG40022899","since":"2020-10-17","amended_by":"LGBl. Nr. 57/2020"} -->
 
 **§ 2**
-**Anwendung von Bestimmungen der GKV 2018**
-(1) Die Bestimmungen des § 1 Abs. 2 bis 6, der Abschnitte 1 bis 5, des § 33 Abs. 1 bis 3, des § 34 Abs. 12 sowie der Anhänge I, III, V und VI der Verordnung über Grenzwerte für Arbeitsstoffe sowie über krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe (Grenzwerteverordnung 2018 - GKV 2018), BGBl. II Nr. 253/2001, in der Fassung der Verordnung BGBl. II Nr. 254/2018, sind in den Dienststellen des Landes, der Gemeinden und der Gemeindeverbände mit der Maßgabe anzuwenden, dass
+**Anwendung von Bestimmungen der GKV**
+(1) Die Bestimmungen des § 1 Abs. 2 bis 6, der Abschnitte 1 bis 5, des § 33 Abs. 1 bis 3, des § 34 Abs. 12 sowie der Anhänge I, III, V und VI der Verordnung über Grenzwerte für Arbeitsstoffe sowie über krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe (Grenzwerteverordnung 2020 - GKV), BGBl. II Nr. 253/2001, in der Fassung der Verordnung BGBl. II Nr. 382/2020, sind in den Dienststellen des Landes, der Gemeinden und der Gemeindeverbände mit der Maßgabe anzuwenden, dass
 - 1. an die Stelle der Begriffe „Arbeitnehmerin“ oder „Arbeitnehmer/innen“ der Begriff „Bedienstete“ sowie an die Stelle der Begriffe „Arbeitnehmer“ der Begriff „Bediensteter“,
 - 2. an die Stelle der Begriffe „Arbeitgeber“, „Arbeitgeberin“, „ArbeitgeberInnen“ oder „Arbeitgeber/innen“ der Begriff „Dienstgeber“, und
 - 3. an die Stelle des in der jeweils angebrachten grammatikalischen Form verwendeten Begriffs „zuständiges Arbeitsinspektorat“ hinsichtlich der Dienststellen des Landes der Begriff „Bedienstetenschutzkommission“ und hinsichtlich der Dienststellen der Gemeinden und Gemeindeverbände der Begriff „Gemeinderat im Wege des Bürgermeisters (der Verbandsversammlung, dem Gemeindeverbandsausschuss im Wege des Obmannes des Gemeindeverbandes)“
 in der jeweils grammatikalisch entsprechenden Form tritt.
-(2) Gemäß § 95 Abs. 1 und 2 Bgld. BSchG 2001 darf die Landesregierung (der Gemeinderat, die Verbandsversammlung, der Gemeindeverbandsausschuss) von den Bestimmungen des 4. Abschnitts der GKV 2018 keine Ausnahmen zulassen.
+(2) Gemäß § 95 Abs. 1 und 2 Bgld. BSchG 2001 darf die Landesregierung (der Gemeinderat, die Verbandsversammlung, der Gemeindeverbandsausschuss) von den Bestimmungen des 4. Abschnitts der GKV keine Ausnahmen zulassen.
 (3)
 | Soweit im | auf Bestimmungen der | sind diese Verweisungen als solche auf die jeweils ent-sprechenden Bestimmungen der |
 | § 2 Abs. 1 | § 45 Abs. 1 | § 43 Abs. 1 |
@@ -60,16 +60,16 @@ in der jeweils grammatikalisch entsprechenden Form tritt.
 | §§ 26, 27 und 28 | § 43 | § 41 |
 | § 29 Abs. 1 | § 46 Abs. 6 | § 44 Abs. 6 |
 | § 31 Abs. 3 und § 32 Abs. 4 | § 5 | § 12 |
-| GKV 2018 | ASchG verwiesen wird, | Bgld. BSchG 2001 zu verstehen. |
-(4) Soweit in § 10 Abs. 1 und § 10a Abs. 1 GKV 2018
+| GKV | ASchG verwiesen wird, | Bgld. BSchG 2001 zu verstehen. |
+(4) Soweit in § 10 Abs. 1 und § 10a Abs. 1 GKV
 - 1. auf Bestimmungen des 4. Abschnitts des ASchG verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen des 4. Hauptstückes des Bgld. BSchG 2001 und
-- 2. auf das Chemikaliengesetz 1996 verwiesen wird, tritt an dessen Stelle das Chemikaliengesetz 1996, BGBl. I Nr. 53/1997, in der Fassung des Gesetzes BGBl. I Nr. 44/2018, und
-- 3. auf das Pflanzenschutzmittelgesetz 2011 verwiesen wird, tritt an dessen Stelle das Pflanzenschutzmittelgesetz 2011, BGBl. I Nr. 10/2011, in der Fassung des Gesetzes BGBl. I Nr. 163/2015.
-(5) Soweit § 22 Abs. 1 GKV 2018 das Zitat „Bauarbeiten im Sinne der BauV“ enthält, tritt an dessen Stelle das Zitat „Bauarbeiten im Sinne der BauV, BGBl. Nr. 340/1994, in der Fassung der Verordnung BGBl. II Nr. 241/2017“.
-(6) Verweise auf die GKV 2018 beziehen sich auf die in Abs. 1 angeführte Fassung.
+- 2. auf das Chemikaliengesetz 1996 verwiesen wird, tritt an dessen Stelle das Chemikaliengesetz 1996, BGBl. I Nr. 53/1997, in der Fassung des Gesetzes BGBl. I Nr. 104/2019, und
+- 3. auf das Pflanzenschutzmittelgesetz 2011 verwiesen wird, tritt an dessen Stelle das Pflanzenschutzmittelgesetz 2011, BGBl. I Nr. 10/2011, in der Fassung des Gesetzes BGBl. I Nr. 79/2019.
+(5) Soweit § 22 Abs. 1 GKV das Zitat „Bauarbeiten im Sinne der BauV“ enthält, tritt an dessen Stelle das Zitat „Bauarbeiten im Sinne der BauV, BGBl. Nr. 340/1994, in der Fassung der Verordnung BGBl. II Nr. 241/2017“.
+(6) Verweise auf die GKV beziehen sich auf die in Abs. 1 angeführte Fassung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40020263","since":"2018-11-15","amended_by":"LGBl. Nr. 56/2018"} -->
+<!-- {"label":"§ 3","id":"LBG40022900","since":"2020-10-17","amended_by":"LGBl. Nr. 57/2020"} -->
 
 **§ 3**
 **Umsetzungshinweise**
@@ -82,12 +82,14 @@ Durch diese Verordnung werden folgende Rechtsakte der Europäischen Union umgese
 - 6. Richtlinie 2004/37/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Karzinogene oder Mutagene bei der Arbeit (Sechste Einzelrichtlinie im Sinne von Artikel 16 Absatz 1 der Richtlinie 89/391/EWG), ABl. Nr. L 229 vom 29.06.2004 S. 23;
 - 7. Richtlinie 2006/15/EG zur Festlegung einer zweiten Liste von Arbeitsplatz-Richtgrenzwerten in Durchführung der Richtlinie 98/24/EG und zur Änderung der Richtlinien 91/322/EWG und 2000/39/EG, ABl. Nr. L 38 vom 09.02.2006 S. 36;
 - 8. Richtlinie 2009/161/EU zur Festlegung einer dritten Liste von Arbeitsplatz-Richtgrenzwerten in Durchführung der Richtlinie 98/24/EG und zur Änderung der Richtlinie 2000/39/EG, ABl. Nr. L 338 vom 19.12.2009 S. 87;
-- 9. Richtlinie 2017/164/EU zur Festlegung einer vierten Liste von Arbeitsplatz-Richtgrenzwerten in Durchführung der Richtlinie 98/24/EG des Rates und zur Änderung der Richtlinie 91/322/EWG, 2000/39/EG und 2009/161/EU der Kommission, ABl. Nr. L 27 vom 01.02.2017 S. 115.
+- 9. Richtlinie 2017/164/EU zur Festlegung einer vierten Liste von Arbeitsplatz-Richtgrenzwerten in Durchführung der Richtlinie 98/24/EG des Rates und zur Änderung der Richtlinie 91/322/EWG, 2000/39/EG und 2009/161/EU der Kommission, ABl. Nr. L 27 vom 01.02.2017 S. 115;
+- 10. Richtlinie 2017/2398/EU zur Änderung der Richtlinie 2004/37/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Karzinogene oder Mutagene bei der Arbeit, ABl. Nr. L 345 vom 27.12.2017 S. 87.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40020264","since":"2018-11-15","amended_by":"LGBl. Nr. 56/2018"} -->
+<!-- {"label":"§ 4","id":"LBG40022901","since":"2020-10-17","amended_by":"LGBl. Nr. 57/2020"} -->
 
 **§ 4**
 **Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft; gleichzeitig tritt die Landes-Grenzwerteverordnung, LGBl. Nr. 67/2007, außer Kraft.
 (2) Die Änderungen der §§ 2 und 3 in der Fassung der Verordnung LGBl. Nr. 56/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) Die Änderungen der §§ 2 und 3 in der Fassung der Verordnung LGBl. Nr. 57/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
