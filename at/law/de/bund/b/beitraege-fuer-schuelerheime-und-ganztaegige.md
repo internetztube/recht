@@ -13,14 +13,14 @@ language_status: "official"
 # Beiträge für Schülerheime und ganztägige Schulformen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40090823","since":"2007-09-01","amended_by":"BGBl. II Nr. 218/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40226980","since":"2020-10-20","amended_by":"BGBl. II Nr. 451/2020"} -->
 
 **1. ABSCHNITT**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. (1) Diese Verordnung regelt die Beiträge von Schülern, die
 - 1. in vom Bund erhaltenen Schülerheimen (ausgenommen in Schülerheimen, die ausschließlich oder vorwiegend für Schüler an land- und forstwirtschaftlichen Schulen bestimmt sind) und
-- 2. in vom Bund erhaltenen ganztägig geführten öffentlichen allgemeinbildenden Pflichtschulen (einschließlich der in öffentliche Pädagogische Hochschulen eingegliederten Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) und allgemeinbildenden höheren Schulen (Unterstufe) zum Betreuungsteil angemeldet sind.
+- 2. in vom Bund erhaltenen ganztägig geführten öffentlichen allgemeinbildenden Pflichtschulen (einschließlich der in öffentliche Pädagogische Hochschulen eingegliederten Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) und allgemeinbildenden höheren Schulen (Unterstufe) zum Betreuungsteil angemeldet sind sowie von Kindern, die für gemäß § 78 Abs. 3 SchOG an Bildungsanstalten für Elementarpädagogik angeschlossene Praxiskindergärten und Praxishorte.
 (2) Zu den Schülerheimen im Sinne des Abs. 1 Z 1 zählen insbesondere Bundeskonvikte, Tagesschulheime und offene Studiersäle (letztere jedoch nur, wenn die Betreuung der Schüler durch Bundeslehrer oder Bundeserzieher erfolgt).
 
 ## § 2
@@ -39,18 +39,20 @@ language_status: "official"
 § 3. Die gemäß den folgenden Bestimmungen festgelegten Beiträge sind durch Anschlag in der Schule (Schülerheim) bekannt zu machen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40021596","since":"2001-09-01","amended_by":"BGBl. II Nr. 301/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40226981","since":"2020-10-20","amended_by":"BGBl. II Nr. 451/2020"} -->
 
 **Entrichtung der Beiträge**
-§ 4. (1) Die Beiträge sind je Unterrichtsjahr zehnmal, und zwar jeweils innerhalb der ersten zehn Tage des Monats zu entrichten.
+§ 4. (1) Die Beiträge sind je Unterrichtsjahr zehnmal, und zwar jeweils innerhalb der ersten zehn Tage des Folgemonats (Anm. 1) zu entrichten. Der Beitragsberechnung kann eine monatliche Durchschnittsbetrachtung zugrunde gelegt werden.
 (2) Abweichend von Abs. 1 sind die Beiträge im ersten Monat des Schuljahres innerhalb der ersten zehn Tage nach Beginn des Schuljahres zu entrichten.
 (3) Sofern das Unterrichtsjahr weniger als neun volle Monate umfaßt, sind die Beiträge je Unterrichtsjahr statt zehnmal nur in der entsprechend verringerten Anzahl zu entrichten.
 (4) Im Falle einer Anmeldung während des Unterrichtsjahres sind die Beiträge nur für den verbleibenden Rest des Unterrichtsjahres zu entrichten.
 (5) Im Falle einer Abmeldung vom Betreuungsteil ganztägiger Schulformen gemäß § 12a des Schulunterrrichtsgesetzes, BGBl. Nr. 472/1986, in seiner jeweils geltenden Fassung entfällt der Beitrag für die noch nicht begonnenen Monate.
 (6) Für Verpflegungsbeiträge können aus Gründen der Zweckmäßigkeit von Abs. 1 bis 5 abweichende Entrichtungstermine vorgesehen werden.
+(________________
+Anm. 1: Z 2 der Novelle BGBl. II Nr. 451/2020 lautet: „In § 4 Abs. 1 wird das Wort „Monat“ durch das Wort „Folgemonats“ ersetzt.“ Richtig wäre: „In § 4 Abs. 1 wird das Wort „Monats“ durch das Wort „Folgemonats“ ersetzt.“)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40090824","since":"2007-09-01","amended_by":"BGBl. II Nr. 218/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40226982","since":"2020-10-20","amended_by":"BGBl. II Nr. 451/2020"} -->
 
 **2. ABSCHNITT**
 **Betreuungsbeitrag**
@@ -72,6 +74,7 @@ language_status: "official"
 | von 17 677 bis 18 378,99 | 30 |
 | von 18 379 bis 18 986,99 | 20 |
 | von 18 987 bis 19 500 | 10 |
+(3) Für die in einem Praxiskindergarten oder einem Praxishort des Bundes aufgenommenen Kinder sind als Elternbeiträge die für öffentliche Kindergärten bzw. Horte ortsüblichen Beiträge einzuheben, wobei auch ortsübliche Ermäßigungen gewährt werden können. Diese Elternbeiträge sollen, im Falle dass im Einzugsgebiet der Praxisstätte Beiträge für Kindergärten oder Horte eingehoben werden, nicht niedriger sein als monatlich € 65,--.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40164229","since":"2014-08-01","amended_by":"BGBl. II Nr. 190/2014"} -->
@@ -129,7 +132,7 @@ language_status: "official"
 (3) Für Schülerinnen und Schüler, die aufgrund der Einschränkung des Unterrichts in Schulgebäuden wegen der Corona/COVID-19-Pandemie im Schuljahr 2019/20 Leistungen, für welche Beiträge nach dieser Verordnung zu zahlen sind, überwiegend nicht in Anspruch genommen haben, sind für die Beitragsmonate April 2020 und Mai 2020 keine Beiträge zu entrichten. Der Berechnung der Beiträge für den Monat Juni 2020 sind jene Tage zugrunde zu legen, an welchen eine Schülerin oder ein Schüler bis 29. Mai 2020 zur Inanspruchnahme von Leistungen für den Monat Juni angemeldet ist. Der Beitragsberechnung kann eine monatliche Durchschnittsbetrachtung zugrunde gelegt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40223461","since":"2020-05-28","amended_by":"BGBl. II Nr. 229/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40226983","since":"2020-10-20","amended_by":"BGBl. II Nr. 451/2020"} -->
 
 **4. ABSCHNITT**
 **Schlussbestimmungen**
@@ -146,3 +149,4 @@ language_status: "official"
 (5) § 6 Abs. 2 sowie § 7a Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 190/2014 treten mit 1. August 2014 in Kraft.
 (6) § 8a Abs. 3 dieser Verordnung in der Fassung BGBl. II Nr. 128/2020 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (7) § 8a Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 229/2020 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(8) § 1 Abs. 1 Z 2, § 4 Abs. 1 und § 5 Abs. 3 dieser Verordnung in der Fassung BGBl. II Nr. 451/2020 treten mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
