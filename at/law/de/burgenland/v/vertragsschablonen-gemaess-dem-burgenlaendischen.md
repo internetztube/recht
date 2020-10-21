@@ -38,7 +38,7 @@ Bei Ausgestaltung der Anstellungsverträge sind ferner die jeweils branchenübli
 (4) Bei der Beurteilung, ob diese Verpflichtungen eingehalten sind, ist nicht das äußere Erscheinungsbild, sondern der wahre wirtschaftliche Gehalt der Vereinbarungen maßgeblich.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40022197","since":"2020-02-06"} -->
+<!-- {"label":"§ 3","id":"LBG40022906","since":"2020-10-21","amended_by":"LGBl. Nr. 59/2020"} -->
 
 **§ 3**
 **Vertragsschablonen**
@@ -52,7 +52,7 @@ Der Inhalt der Tätigkeit (zB Vorstandsmitglied/Geschäftsführer), wenn möglic
 - 3. Arbeitszeit:
 Das Leitungsorgan ist zu verpflichten, Mehrarbeit und Überstunden im erforderlichen Ausmaß zu leisten und in Ausübung seiner Tätigkeit erforderliche Reisen zu verrichten.
 - 4. Entgelt:
-Das Gesamtjahresentgelt setzt sich aus dem Grundgehalt und allfälligen leistungs- und erfolgsorientierten Komponenten (variable Bezugsbestandteile) zusammen und darf monatlich insgesamt den im Burgenländischen Landesbezügegesetz, LGBl. Nr. 12/1998, in der Fassung LGBl. Nr. 14/2018, geregelten Monatshöchstbezug nicht übersteigen. Eine Indexierung ist unzulässig. Es ist ein Grundgehalt zu vereinbaren; mit dem vereinbarten Entgelt sind sämtliche Tätigkeiten einschließlich Mehrarbeit und Überstunden abgegolten. Die Auszahlung des Gesamtjahresbezuges erfolgt in 14 gleichen Teilbeträgen, wobei jeweils ein Teilbetrag am Monatsersten im Voraus und zusätzlich je ein Teilbetrag für das erste Kalenderhalbjahr des Anstellungsverhältnisses am 1. Juni und ein Teilbetrag am 1. Dezember für das zweite Kalenderhalbjahr ausbezahlt wird. Bestand das Anstellungsverhältnis nicht über das gesamte Kalenderhalbjahr, ist der betreffende 13. oder 14. Teilbetrag entsprechend zu aliquotieren. Bei der Festlegung des Gesamtjahresentgelts ist auf
+Das Gesamtjahresentgelt setzt sich aus dem Grundgehalt und allfälligen leistungs- und erfolgsorientierten Komponenten (variable Bezugsbestandteile) zusammen, wobei das Grundgehalt monatlich insgesamt den § 1 Abs. 1 Z 1 Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre - BezBegrBVG, BGBl. I Nr. 64/1997, in der Fassung des Bundesgesetzes BGBl. I. Nr. 166/2017, geregelten Monatshöchstbezug nicht übersteigen darf. Eine Indexierung ist unzulässig. Mit dem unbedingt zu vereinbarenden Grundgehalt sind sämtliche Tätigkeiten einschließlich Mehrarbeit und Überstunden abgegolten. Die Auszahlung des Gesamtjahresbezuges erfolgt in 14 gleichen Teilbeträgen, wobei jeweils ein Teilbetrag am Monatsersten im Voraus und zusätzlich je ein Teilbetrag für das erste Kalenderhalbjahr des Anstellungsverhältnisses am 1. Juni und ein Teilbetrag am 1. Dezember für das zweite Kalenderhalbjahr ausbezahlt wird. Bestand das Anstellungsverhältnis nicht über das gesamte Kalenderhalbjahr, ist der betreffende 13. oder 14. Teilbetrag entsprechend zu aliquotieren. Bei der Festlegung des Gesamtjahresentgelts ist auf
   - a) die Größe der Unternehmung,
   - b) die Ertragslage der Unternehmung,
   - c) die Marktstellung der Unternehmung,
@@ -61,11 +61,11 @@ Das Gesamtjahresentgelt setzt sich aus dem Grundgehalt und allfälligen leistung
   - f) die Branchenentwicklung im maßgeblichen Bereich sowie
   - g) die Nachfragesituation im maßgeblichen Managermarkt
 Bedacht zu nehmen.
-Variable Bezugsbestandteile dürfen nur leistungs- und erfolgsorientiert festgelegt werden und sind mit einem Prozentsatz des Gesamtjahresbezugs zu begrenzen; die entsprechenden Kriterien sind durch die Organe gemäß Abs. 1 festzulegen und zu begründen. Sonstige geldwerte Sachzuwendungen sind taxativ anzuführen. Eine monatliche Akontierung des variablen Bezugsbestandteiles ist unzulässig.
+Variable Bezugsbestandteile dürfen nur leistungs- und erfolgsorientiert festgelegt werden und sind mit einem Prozentsatz des Gesamtjahresbezugs zu begrenzen; die entsprechenden Kriterien sind durch die bestellenden Organe gemäß § 2 Abs. 1 festzulegen und zu begründen. Sonstige geldwerte Sachzuwendungen sind taxativ anzuführen. Eine monatliche Akontierung des variablen Bezugsbestandteiles ist unzulässig.
 - 5. Dienstkraftwagen:
 Dienstkraftwagen dürfen nur nach Betriebsnotwendigkeiten und nach branchenüblichen Vereinbarungen beigestellt werden. Für die Zuverfügungstellung und Nutzung von Dienstkraftwagen sind entsprechende Richtlinien zu erstellen.
 - 6. Unfallversicherung:
-Für das Leitungsorgan darf unter Anrechnung der jährlichen Prämie auf den Gesamtjahresbezug eine Unfallversicherung abgeschlossen werden, aus der für den Versicherungsfall des Todes in der Höhe maximal eines Jahresbruttogehalts (ohne allfällige erfolgsabhängige Prämien und geldwerte Sachzuwendungen) und für den Versicherungsfall der dauernden Invalidität in der Höhe maximal zweier Jahresbruttogehälter (ohne allfällige erfolgsabhängige Prämien und geldwerte Sachzuwendungen) vereinbart werden.
+Es darf eine Unfallversicherung für das Leitungsorgan für den Versicherungsfall des Todes in der Höhe maximal eines Jahresbruttogehaltes (ohne allfällige erfolgsabhängige Prämien und geldwerte Sachzuwendungen) und für den Versicherungsfall der dauernden Invalidität in der Höhe maximal zweier Jahresbruttogehälter (ohne allfällige erfolgsabhängige Prämien und geldwerte Sachzuwendungen) vereinbart werden.
 - 7. Aufwandersatz bei Dienstreisen und sonstigen Spesenvergütungen:
 Derartige Regelungen haben sich an den branchenüblichen Vereinbarungen zu orientieren.
 - 8. Dienstort:
@@ -116,9 +116,10 @@ Auf Leistungen aus anderen Pensionszusagen gemäß § 2 des Betriebspensionsgese
 - 2. die Summe der Leistungen auf Grund der bis zur Wiederbestellung erworbenen Anwartschaften und der Leistungen gemäß der Pensionsneuregelung nach Z 1 mit dem vor der Wiederbestellung vereinbarten Höchstausmaß an Pensionsleistungen begrenzt ist und die übersteigenden Beträge der Unternehmung gutzubringen sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40022199","since":"2020-02-06"} -->
+<!-- {"label":"§ 5","id":"LBG40022907","since":"2020-10-21","amended_by":"LGBl. Nr. 59/2020"} -->
 
 **§ 5**
 **Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung betreffend die Vertragsschablonen gemäß dem Burgenländischen Stellenbesetzungsgesetz, LGBl. Nr. 24/1999, außer Kraft.
+(3) § 3 Abs. 1 Z 4 und 6 in der Fassung der Verordnung LGBl. Nr. 59/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
