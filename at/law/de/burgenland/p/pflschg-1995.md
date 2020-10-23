@@ -50,6 +50,13 @@ language_status: "official"
 - c) wenn für die Schule kein Schulsprengel vorgesehen ist, wegen Überfüllung der Schule.
 (3) Über die Geschlechtertrennung nach Abs. 1 entscheidet die Bildungsdirektion. Sie hat vor Festlegung der Geschlechtertrennung den Schulerhalter und das Schulforum bzw. den Schulgemeinschaftsausschuss zu hören.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"LBG40022936","since":"2020-10-23","amended_by":"LGBl. Nr. 60/2020"} -->
+
+**§ 3a**
+**Versorgungsauftrag**
+Die gesetzlichen Schulerhalter und die gesetzlichen Heimerhalter haben dafür Sorge zu tragen, dass sämtliche angebotenen Lebensmittel aus biologisch hergestellten Lebensmitteln im Sinne der Verordnung (EG) Nr. 834/2007 und der Verordnung (EG) Nr. 889/2008 stammen. Die Bio-Quote der angebotenen Lebensmittel hat bis 2021 zumindest 50% und bis Ende 2024 100% zu betragen. Von den Eltern ist für das Mittagessen ein höchstens kostendeckender Beitrag einzuheben.
+
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40007430","since":"2006-09-01","amended_by":"LGBl. Nr. 65/2006"} -->
 
@@ -447,13 +454,15 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 (5) Neben den in Abs. 4 genannten Schulen kommen jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht, bei denen ein nachhaltiger Bedarf zum Gebrauch der kroatischen oder ungarischen Sprache als Unterrichtssprache oder zu deren Erlernen als Pflichtgegenstand besteht. Hiebei genügt ein Bedarf an einer Klasse für Schulen gemäß § 23 Abs. 2 Z 1 und der Bedarf einer Abteilung für Schulen gemäß § 23 Abs. 2 Z 2. Ab neun Anmeldungen darf eine Klasse und ab fünf Anmeldungen eine Abteilung geführt werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG12005271","since":"1995-06-23"} -->
+<!-- {"label":"§ 36","id":"LBG40022926","since":"2020-10-23","amended_by":"LGBl. Nr. 60/2020"} -->
 
 **§ 36**
 **Errichtung öffentlicher Berufsschulen**
-(1) Öffentliche Berufsschulen haben unter Bedachtnahme auf die für die Schulführung erforderliche Mindestzahl von 360 Schülern in solcher Zahl und an solchen Orten zu bestehen, daß alle der Berufsschulpflicht unterliegenden Personen eine ihrem Lehrberuf entsprechende Berufsschule bei einem ihnen zumutbaren Schulweg besuchen können.
-(2) Nach Maßgabe des Bedarfes haben öffentliche Berufsschulen (Abs. 1) als lehrgangsmäßige Berufsschulen, erforderlichenfalls unter Angliederung eines Schülerheimes (37), zu bestehen.
-(3) Wenn die Voraussetzungen für das Bestehen einer öffentlichen Berufsschule für einen Lehrberuf (eine Lehrberufsgruppe) nicht gegeben sind, können unter Bedachtnahme auf die für die Schulführung erforderliche Mindestschülerzahl von 30 Schülern Berufsschulklassen für bestimmte Lehrberufe oder Lehrberufsgruppen einer anderen öffentlichen Berufsschule angeschlossen werden.
+(1) Öffentliche Berufsschulen haben in solcher Zahl und an solchen Orten zu bestehen, daß alle der Berufsschulpflicht unterliegenden Personen eine ihrem Lehrberuf entsprechende Berufsschule bei einem ihnen zumutbaren Schulweg besuchen können.
+(2) Nach Maßgabe des Bedarfes sind öffentliche Berufsschulen (Abs. 1) lehrgangsmäßig, erforderlichenfalls unter Angliederung eines Schülerheimes (§ 37), zu führen als
+- 1. selbständige Berufsschulen oder
+- 2. Expositurklassen einer selbständigen Berufsschule.
+(3) Wenn die Voraussetzungen für das Bestehen einer öffentlichen Berufsschule für einen Lehrberuf (eine Lehrberufsgruppe) nicht gegeben sind, können Berufsschulklassen für bestimmte Lehrberufe oder Lehrberufsgruppen einer anderen öffentlichen Berufsschule angeschlossen werden.
 
 ## § 37
 <!-- {"label":"§ 37","id":"LBG12005272","since":"1995-06-23"} -->
@@ -812,18 +821,18 @@ hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 - 2. § 3a, § 19 Abs. 5, § 36 Abs. 1, 2 und 3, § 59 mit dem der Kundmachung folgenden Tag.
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40020190","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 59","id":"LBG40022934","since":"2020-10-23","amended_by":"LGBl. Nr. 60/2020"} -->
 
 **§ 59**
 **Verweisungen**
 Soweit in diesem Landesgesetz auf Bundesgesetze verwiesen wird, sind diese, wenn nicht eine bestimmte Fassung angeführt ist, in folgender Fassung anzuwenden:
-- 1. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017;
-- 2. Pflichtschulerhaltungs-Grundsatzgesetz, BGBl. Nr. 163/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017;
-- 3. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017;
-- 4. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017;
-- 5. Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017;
-- 6. Schulunterrichtsgesetz - SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017;
-- 7. Minderheiten-Schulgesetz für das Burgenland, BGBl. Nr. 641/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017.
+- 1. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2020;
+- 2. Pflichtschulerhaltungs-Grundsatzgesetz, BGBl. Nr. 163/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018;
+- 3. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020;
+- 4. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020;
+- 5. Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020;
+- 6. Schulunterrichtsgesetz - SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2020;
+- 7. Minderheiten-Schulgesetz für das Burgenland, BGBl. Nr. 641/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40016090","since":"1999-09-28","amended_by":"LGBl. Nr. 46/1996"} -->
