@@ -1,0 +1,33 @@
+---
+title: "Aufteilungsschlüssel in der Krankenversicherung der Pensionist/inn/en (Kalenderjahr 2019)"
+short: "Aufteilungsschlüssel in der Krankenversicherung der Pensionist/inn/en (Kalenderjahr 2019)"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 458/2020"
+source_id: "20011315"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Aufteilungsschlüssel in der Krankenversicherung der Pensionist/inn/en (Kalenderjahr 2019)
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40227107","since":"2020-10-30"} -->
+
+Für das Kalenderjahr 2019 wird für die Aufteilung der Beiträge in der Krankenversicherung der Pensionist/inn/en (Rentner/innen) auf die Krankenversicherungsträger folgender endgültiger Aufteilungsschlüssel festgesetzt:
+| Wiener Gebietskrankenkasse | 19,09956 |
+| Niederösterreichische Gebietskrankenkasse | 22,08457 |
+| Burgenländische Gebietskrankenkasse | 4,32590 |
+| Oberösterreichische Gebietskrankenkasse | 16,76627 |
+| Steiermärkische Gebietskrankenkasse | 13,48747 |
+| Kärntner Gebietskrankenkasse | 6,76970 |
+| Salzburger Gebietskrankenkasse | 5,81917 |
+| Tiroler Gebietskrankenkasse | 6,64603 |
+| Vorarlberger Gebietskrankenkasse | 4,02759 |
+| Betriebskrankenkasse der Wiener Verkehrsbetriebe | 0,00457 |
+| Betriebskrankenkasse Mondi | 0,07449 |
+| Betriebskrankenkasse voestalpine Bahnsysteme | 0,40815 |
+| Betriebskrankenkasse Zeltweg | 0,11841 |
+| Betriebskrankenkasse Kapfenberg | 0,31717 |
+| Versicherungsanstalt für Eisenbahnen und Bergbau | 0,05095 |
