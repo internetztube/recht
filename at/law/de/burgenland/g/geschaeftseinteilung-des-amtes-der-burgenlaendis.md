@@ -25,14 +25,15 @@ Die Geschäftseinteilung des Amtes der Burgenländischen Landesregierung wird in
 Die in dieser Verordnung verwendeten geschlechtsspezifischen Begriffe und Bezeichnungen schließen jeweils die männliche und weibliche Form gleichermaßen ein.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40021379","since":"2019-10-10","amended_by":"LGBl. Nr. 66/2019"} -->
+<!-- {"label":"§ 3","id":"LBG40022983","since":"2020-10-30","amended_by":"LGBl. Nr. 69/2020"} -->
 
 **§ 3**
 (1) Die Verordnung in der Fassung LGBl. Nr. 35/2016 tritt mit 1. Juli 2016 in Kraft.
 (2) Mit dem Inkrafttreten der Verordnung LGBl. Nr. 35/2016 tritt die Verordnung des Landeshauptmannes von Burgenland vom 20. November 2001, mit der eine Geschäftseinteilung für das Amt der Burgenländischen Landesregierung erlassen wird, LGBl. Nr. 30/2002, in der Fassung der Verordnung LGBl. Nr. 38/2014, außer Kraft.
 (3) Die Anlage in der Fassung der Verordnung LGBl. Nr. 66/2019 tritt mit 1. Jänner 2020 in Kraft.
+(4) Die Anlage in der Fassung der Verordnung LGBl. Nr. 69/2020 tritt mit 1. Jänner 2021 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40017978","since":"2016-07-01"} -->
+<!-- {"label":"Anl. 1","id":"LBG40021380","since":"2020-01-01","amended_by":"LGBl. Nr. 66/2019"} -->
 
 **Anlage**
