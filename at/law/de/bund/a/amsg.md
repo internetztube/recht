@@ -642,7 +642,7 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 (3) Die Richtlinien bedürfen der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 37b
-<!-- {"label":"§ 37b","id":"NOR40227951","since":"2020-03-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 37b","id":"NOR40227952","since":"2020-11-01","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Beihilfen bei Kurzarbeit**
 § 37b. (1) Kurzarbeitsbeihilfen können Arbeitgebern gewährt werden, die zur Vermeidung von Arbeitslosigkeit Kurzarbeit für Arbeitnehmer durchführen, wenn
@@ -656,6 +656,7 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 (6) Soweit in der Vereinbarung gemäß Abs. 1 Z 3 ein Mindestnettoentgelt entsprechend einer in der Richtlinie gemäß Abs. 4 gewährleisteten Nettoersatzrate zugesagt wird, erfüllt der Arbeitgeber Vereinbarung und Richtlinie jedenfalls dann, wenn den betroffenen Arbeitnehmern während der Kurzarbeit das verminderte Bruttoentgelt geleistet wird, das für das jeweils vor Kurzarbeit gebührende Bruttoentgelt analog zu den Pauschalsätzen des AMS – auch oberhalb der Höchstbeitragsgrundlage – zu ermitteln ist. Die zu gewährleistende Mindestentgeltgarantie kann sich entweder auf das Gesamtentgelt oder auf die durch die Kurzarbeitsbeihilfe unterstützten Ausfallsstunden beziehen. Sie kann sich auf einzelne Monate oder eine Durchschnittsbetrachtung während des Kurzarbeitszeitraums beziehen. Monatlich ist jedenfalls jenes Mindestbruttoentgelt zu leisten, das sich aus der Kurzarbeits-Mindestbruttoentgelt-Tabelle ergibt. Die Kurzarbeits-Mindestbruttoentgelt-Tabelle hat eine Abstufung der Beträge in Schritten von jeweils fünf Euro zu enthalten. Die Kurzarbeits-Mindestbruttoentgelt-Tabelle ist von der Bundesministerin für Arbeit, Familie und Jugend auf der Homepage des Bundesministeriums für Arbeit, Familie und Jugend kundzumachen.
 (7) Wirtschaftliche Schwierigkeiten als Auswirkungen im Zusammenhang mit dem Coronavirus (COVID-19) sind vorübergehende nicht saisonbedingte wirtschaftliche Schwierigkeiten im Sinne des Abs. 1 Z 1. Die Richtlinie gemäß Abs. 4 kann für diese Fälle abweichend von Abs. 3 höhere Pauschalsätze vorsehen. Abweichend von Abs. 3 sind durch die Beihilfe auch die auf Grund der besonderen Beitragsgrundlage erhöhten Aufwendungen des Dienstgebers für die Beiträge zur Sozialversicherung abzugelten.
 (8) Die Nichterfüllung der Voraussetzung eines vollentlohnten Kalendermonats vor Beginn der Kurzarbeit ist kein Rückforderungstatbestand, soweit die Kurzarbeit im Zeitraum vom 1. März bis 31. Mai 2020 begonnen hat.
+(9) Abweichend von Abs. 4 kann der maximale Arbeitszeitausfall in Betrieben, die im November 2020 oder darüber hinaus unmittelbar von behördlichen Betretungsverboten infolge der COVID-19-Krise betroffen sind, während deren Dauer hundert Prozent betragen. Dadurch sind im Zeitraum, für den die Beihilfe oder deren Verlängerung bewilligt wurde, Überschreitungen des maximalen Arbeitszeitausfalls von 90 Prozent zulässig.
 
 ## § 37c
 <!-- {"label":"§ 37c","id":"NOR40190631","since":"2017-01-01","amended_by":"BGBl. I Nr. 31/2017"} -->
