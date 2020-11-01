@@ -11748,6 +11748,14 @@ Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 **Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 105/2020**
 § 743. Die §§ 741 samt Überschrift sowie 742 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2020 treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
+## § 746
+<!-- {"label":"§ 746","id":"NOR40230040","since":"2020-11-01","amended_by":"BGBl. I Nr. 158/2020"} -->
+
+**(Anm.: Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 158/2020)**
+§ 746. (Anm.: Abs. 1 bis 2 treten mit 24.12.2020 in Kraft)
+(3) Wird der vom Entgelt ausgenommene Betrag für die Teilnahme an Betriebsveranstaltungen nach § 49 Abs. 3 Z 17 im Kalenderjahr 2020 nicht oder nicht zur Gänze ausgeschöpft, so ist für Dienstnehmer/innen von 1. November 2020 bis 31. Jänner 2021 der Empfang von Gutscheinen im Wert von bis zu 365 € beitragsfrei.
+(Anm.: Abs. 4 bis 7 treten mit 24.12.2020 in Kraft)
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
