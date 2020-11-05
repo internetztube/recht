@@ -39,7 +39,7 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40223870","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40227230","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
 
 **2. Abschnitt**
 **Zeugnisse, Schulbesuchsbestätigungen**
@@ -116,17 +116,20 @@ language_status: "official"
 „Die Beurteilung in den Pflichtgegenständen ............................................ ist die Beurteilung auf Grund des der Wiederholung der Schulstufe vorangegangenen Schulbesuches.“;
 - 19. wenn der Schüler einer Allgemeinen Sonderschule gemäß § 31c des Schulunterrichtsgesetzes in den Unterrichtsgegenständen Deutsch und (oder) Mathematik am Unterricht in der nächstniedrigeren oder nächsthöheren Schulstufe teilgenommen hat:
 „Er/Sie hat gemäß § 31c des Schulunterrichtsgesetzes im/in den Pflichtgegenstand/Pflichtgegenständen ............................................................... am Unterricht der ... Schulstufe teilgenommen.“;
+- 19a. wenn ein Schüler an einer Polytechnischen Schule in einer Schwerpunktphase gemäß § 11 Abs. 1 des Schulunterrichtsgesetzes unterrichtet wurde:
+„Er/Sie hat den Unterricht im Ergänzungsbereich ...................................................... im Gesamtausmaß von …………… Unterrichtstunden besucht.“;
 - 20. wenn ein Schüler an einer Berufsschule in einem Pflichtgegenstand mit vertieftem Bildungsangebot dem höheren Leistungsniveau mit vertieftem Bildungsangebot zugeordnet war:
 „Er/Sie hat den Unterricht im/in den folgenden Pflichtgegenstand/Pflichtgegenständen mit vertieftem Bildungsangebot besucht: ......................................................“;
-- 21. wenn ein Schüler an einer Berufsschule (ausgenommen in der letzten Schulstufe) für das nächste Unterrichtsjahr in eine höhere Leistungsgruppe umgestuft wurde (§ 31c des Schulunterrichtsgesetzes):
-„Er/Sie hat im nächsten Unterrichtsjahr gemäß § 31c des Schulunterrichtsgesetzes den Unterricht im/in den folgenden Pflichtgegenstand/Pflichtgegenständen mit vertieftem Bildungsangebot zu besuchen: .........................................................“;
+- 21. wenn ein Schüler an einer Berufsschule (ausgenommen in der letzten Schulstufe) für das nächste Unterrichtsjahr in einem Pflichtgegenstand mit vertieftem Bildungsangebot dem höheren Leistungsniveau mit vertieftem Bildungsangebot zugeordnet wurde (§ 31b des Schulunterrichtsgesetzes):
+„Er/Sie hat im nächsten Unterrichtsjahr gemäß § 31b des Schulunterrichtsgesetzes den Unterricht im/in den folgenden Pflichtgegenstand/Pflichtgegenständen mit vertieftem Bildungsangebot zu besuchen: .........................................................“;
 - 22. wenn in der vom Schüler besuchten Berufsschulklasse wegen zu geringer Schülerzahl kein leistungsdifferenzierter Unterricht angeboten wird:
 „Er/Sie besuchte eine Klasse, in der aus schulorganisatorischen Gründen kein Unterricht mit erweitertem oder vertieftem Bildungsangebot erfolgte.“;
 - 22a. wenn ein Schüler an einer Berufsschule unter Anwendung des § 3a der Verordnung über die Lehrpläne für Berufsschulen, BGBl. Nr. 430/1976, gemäß § 8b Abs. 1 oder Abs. 2 oder gemäß § 8c in Verbindung mit § 8b Abs. 1 oder Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unterrichtet wurde:
 „Er/Sie wurde gemäß § 8b Abs. 1/§ 8b Abs. 2/§ 8c in Verbindung mit § 8b Abs. 1/§ 8c in Verbindung mit § 8b Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unter Anwendung des § 3a der Verordnung über die Lehrpläne für Berufsschulen, BGBl. Nr. 430/1976 in der jeweils geltenden Fassung, unterrichtet.“;
 - 22b. wenn ein Schüler an einer Berufsschule unter Anwendung des § 4 der Verordnung über die Lehrpläne für Berufsschulen (Lehrplan 2016), BGBl. II Nr. 211/2016, gemäß § 8b Abs. 1 oder Abs. 2 oder gemäß § 8c in Verbindung mit § 8b Abs. 1 oder Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unterrichtet wurde:
 „Er/Sie wurde gemäß § 8b Abs. 1/§ 8b Abs. 2/§ 8c in Verbindung mit § 8b Abs. 1/§ 8c in Verbindung mit § 8b Abs. 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, unter Anwendung des § 4 der Verordnung über die Lehrpläne für Berufsschulen (Lehrplan 2016), BGBl. Nr. 211/2016 in der jeweils geltenden Fassung, unterrichtet.“;
-(Anm.: Z 23 aufgehoben durch Art. 4 Z 10, BGBl. II N. 264/2020)
+- 23. An der Mittelschule (6. und 7 .Schulstufe):
+„Er/Sie ist gemäß § 31b des Schulunterrichtsgesetzes im nächsten Unterrichtsjahr im Pflichtgegenstand Deutsch nach dem Leistungsniveau ……………, im Pflichtgegenstand Mathematik nach dem Leistungsniveau …………… und im Pflichtgegenstand Lebende Fremdsprache nach dem Leistungsniveau …………… zu unterrichten.“;
 - 24. an berufsbildenden mittleren und höheren Schulen die Angabe des Lehrplans, nach dem im abgelaufenen Schuljahr unterrichtet worden ist, unter Zitierung der Bundesgesetzblattnummer(n):
 „Er/Sie ist im Schuljahr ........ nach dem Lehrplan .................................... BGBl. II Nr. .../.............. unterrichtet worden.“.
 (2) Beim Religionsbekenntnis ist von Amts wegen die Zugehörigkeit zu einer gesetzlich anerkannten Kirche oder Religionsgesellschaft bzw. die Zugehörigkeit zu einer staatlich eingetragenen religiösen Bekenntnisgemeinschaft zu vermerken.
@@ -141,7 +144,7 @@ language_status: "official"
 „Er/Sie hat im Hinblick auf den Schulwechsel die Wiederholungsprüfung aus dem Pflichtgegenstand/den Pflichtgegenständen .................................................... gemäß § 23 Abs. 3 des Schulunterrichtsgesetzes mit der Beurteilung ..................... abgelegt.“.
 (5) In das Jahreszeugnis der Vorschulstufe (Anlage 3) ist bei Vorliegen der in Abs. 1 Z 16 genannten Voraussetzungen der dort angeführte Vermerk mit der erforderlichen Ergänzung aufzunehmen.
 (6) In das Jahreszeugnis der Sonderschule für mehrfach behinderte Kinder und der Sonderschule für Kinder mit erhöhtem Förderbedarf (Anlage 4) sind bei Vorliegen der in Abs. 1 Z 7, 9, 10, 12 oder 16 genannten Voraussetzungen die entsprechenden dort angeführten Vermerke mit der erforderlichen Ergänzung aufzunehmen.
-(6a) In das Jahreszeugnis der Polytechnischen Schule oder in einem Anhang zu diesem ist zu vermerken, ob und in welchem Ausmaß der Schüler in den Fachbereichen nach dem Lehrplan des Erweiterungsbereichs unterrichtet wurde.
+(Anm.: Abs. 6a aufgehoben durch Art. 6 Z 4, BGBl. II Nr. 465/2020)
 (7) Auf einem gemäß der Anlage 6 zu gestaltenden Beiblatt zum Semesterzeugnis sind dann, wenn ein Unterrichtsgegenstand oder mehrere Unterrichtsgegenstände nicht oder mit „Nicht genügend“ beurteilt wurden, derjenige Teilbereich oder diejenigen Teilbereiche der Bildungs- und Lehraufgabe sowie des Lehrstoffs des betreffenden Unterrichtsgegenstandes und Semesters gemäß dem Lehrplan vollständig zu benennen, der oder die für die Nichtbeurteilung oder die Beurteilung mit „Nicht genügend“ maßgeblich waren.
 (7a) Auf einem gemäß der Anlage 7 zu gestaltenden Beiblatt zum Semesterzeugnis sind hinsichtlich des letzten Semesters von berufsbildenden Schulen die mit dem Abschluss der Schule verbundenen gewerblichen Berechtigungen anzuführen.
 (8) Im Falle schulautonomer Lehrplanbestimmungen sowie an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung kann im Zeugnisformular oder im Anhang zu diesem die jeweilige Stundentafel oder in anderer geeigneter Weise ein Hinweis auf die schulautonome Lehrplanbestimmung vermerkt werden.
@@ -282,7 +285,7 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 § 11b. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40223868","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 12","id":"NOR40227231","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
 
 **In- und Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -321,6 +324,7 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 (21) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 264/2020 treten wie folgt in bzw. außer Kraft:
 - 1. § 2 Abs. 1, 3a und Abs. 10, § 3 Abs. 1 Z 1b (in der Fassung der Z 5) sowie die Anlage 16 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 3 Abs. 1 Z 23 außer Kraft;
 - 2. § 2 Abs. 6, § 3 Abs. 1 Z 1b (in der Fassung der Z 6), § 3 Abs. 1 Z 19 und 20, § 5 Abs. 2 sowie die Anlagen 2 und 15 treten mit 1. September 2020 in Kraft; gleichzeitig tritt § 3 Abs. 1 Z 8a, 8b, 8d, 8e und 8f außer Kraft.
+(22) § 3 Abs. 1 Z 19, 21 und 23 sowie die Anlagen 2 und 15 in der Fassung der Verordnung BGBl. II Nr. 465/2020 treten mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 3 Abs. 6a außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
@@ -329,10 +333,11 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 (Anm.: Anlage 1 ist als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40223873","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"Anl. 2","id":"NOR40227232","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
 
 **Anlage 2**
-(Anm.: Jahreszeugnis als PDF dokumentiert)
+(Anm.: Jahreszeugnis als PDF dokumentiert
+Art. 6 Z 6 der Novelle BGBl. II Nr. 465/2020 lautet: „In den Anlagen 2 und 15 wird in der die Polytechnische Schule betreffenden Zeile jeweils die Wendung „Deutsch, Lebende Fremdsprache und Mathematik“ durch die Wendung „Deutsch und Kommunikation, Lebende Fremdsprache und Angewandte Mathematik“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40217230","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
@@ -431,10 +436,11 @@ Z 9 und Z 11 der Novelle BGBl. II Nr. 78/2018 konnten nicht eingearbeitet werden
 Z 8 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 9, 10, 11, 12, 13 und 14 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ und das das Unterschriftsfeld betreffende Wort „Schulleiterin“ jeweils durch das Wort „Schul(cluster)leiterin“ ersetzt.“.)
 
 ## Anl. 15
-<!-- {"label":"Anl. 15","id":"NOR40223874","since":"2020-09-01","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"Anl. 15","id":"NOR40227233","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
 
 **Anlage 15**
-(Anm.: Schulbesuchsbestätigung als PDF dokumentiert)
+(Anm.: Schulbesuchsbestätigung als PDF dokumentiert
+Art. 6 Z 6 der Novelle BGBl. II Nr. 465/2020 lautet: „In den Anlagen 2 und 15 wird in der die Polytechnische Schule betreffenden Zeile jeweils die Wendung „Deutsch, Lebende Fremdsprache und Mathematik“ durch die Wendung „Deutsch und Kommunikation, Lebende Fremdsprache und Angewandte Mathematik“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## Anl. 16
 <!-- {"label":"Anl. 16","id":"NOR40223879","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
