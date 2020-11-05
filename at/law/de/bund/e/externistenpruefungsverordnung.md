@@ -282,14 +282,14 @@ festzusetzen. Der oder die Vorsitzende der Prüfungskommission hat weiters die k
 (2) Mit der Führung des Prüfungsprotokolles hat der Vorsitzende ein Mitglied der Prüfungskommission zu beauftragen, sofern er nicht selbst das Prüfungsprotokoll führt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40202923","since":"2018-09-01","amended_by":"BGBl. II Nr. 112/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40227228","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
 
 **Sonderbestimmungen bei körperlicher Behinderung**
 § 19. (1) Kann ein Prüfungskandidat zufolge einer schweren körperlichen Behinderung eine entsprechende Leistung nicht erbringen, oder ist er durch die Leistungsfeststellung gesundheitlich gefährdet, so sind seine Leistungen entsprechend den Forderungen des Lehrplanes unter Bedachtnahme auf den wegen der körperlichen Behinderung bzw. auf die gesundheitliche Gefährdung erreichbaren Stand zu beurteilen, soweit die Bildungs- und Lehraufgabe des betreffenden Prüfungsgebietes grundsätzlich erreicht wird.
 (2) Kann ein Prüfungskandidat zufolge einer schweren körperlichen Behinderung die Klausurarbeit nicht in entsprechendem Ausmaß durchführen, so ist ihm nach Möglichkeit bei der mündlichen Prüfung Gelegenheit zu geben, die bei der Klausurarbeit für ihn nicht erbringbaren Leistungen in der mündlichen Prüfung, allenfalls auch in schriftlicher Form, nachzuweisen.
 (3) Kann ein Prüfungskandidat zufolge einer schweren körperlichen Behinderung die mündliche Prüfung nicht in entsprechendem Ausmaß durchzuführen, so ist ihm nach Möglichkeit im Rahmen einer schriftlichen Klausurarbeit Gelegenheit zu geben, die bei der mündlichen Prüfung für ihn nicht erbringbaren Leistungen schriftlich nachzuweisen.
 (3a) Bei Externistenprüfungen gemäß § 1 Abs. 1 Z 4 sind im Falle einer Beeinträchtigung durch eine Körper- oder Sinnesbehinderung, die geeignet ist, das Prüfungsergebnis zu beeinflussen, durch den Vorsitzenden oder die Vorsitzende Vorkehrungen im organisatorischen Ablauf und in der Durchführung der Prüfung festzulegen, die ohne Änderung des Anforderungsniveaus eine nach Möglichkeit barrierefreie Ablegung der Prüfung durch den betreffenden Prüfungskandidaten oder die betreffende Prüfungskandidatin ermöglichen.
-(4) Wenn mit den Maßnahmen nach Abs. 1 bis 3a nicht das Auslangen gefunden werden kann, hat der oder die Vorsitzende der Prüfungskommission auf Ansuchen des Prüfungskandidaten oder der Prüfungskandidatin diesen oder diese von der Ablegung der Externistenprüfung in einzelnen Prüfungsgebieten zu befreien, sofern er oder sie die entsprechende Prüfung wegen eines nicht nur vorübergehenden körperlichen Gebrechens oder einer gesundheitlichen Gefährdung nicht ablegen kann und sofern sichergestellt ist, dass die Bildungs- und Lehraufgabe der entsprechenden Schulform grundsätzlich erfüllt wird. Der oder die Vorsitzende kann im Zweifelsfall hiefür die Vorlage eines ärztlichen Zeugnisses verlangen.
+(4) Wenn mit den Maßnahmen nach Abs. 1 bis 3a nicht das Auslangen gefunden werden kann, hat der oder die Vorsitzende der Prüfungskommission auf Ansuchen des Prüfungskandidaten oder der Prüfungskandidatin diesen oder diese von der Ablegung der Externistenprüfung in einzelnen Prüfungsgebieten der Prüfungen gemäß § 1 Abs. 1 Z 1 bis 3 zu befreien, sofern er oder sie die entsprechende Prüfung wegen eines nicht nur vorübergehenden körperlichen Gebrechens oder einer gesundheitlichen Gefährdung nicht ablegen kann und sofern sichergestellt ist, dass die Bildungs- und Lehraufgabe der entsprechenden Schulform grundsätzlich erfüllt wird. Der oder die Vorsitzende kann im Zweifelsfall hiefür die Vorlage eines ärztlichen Zeugnisses verlangen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40202924","since":"2018-06-05","amended_by":"BGBl. II Nr. 112/2018"} -->
@@ -360,7 +360,7 @@ Zusatzprüfung(en): ................. Beurteilung: ...........”
 § 25. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40214192","since":"2019-04-30","amended_by":"BGBl. II Nr. 107/2019"} -->
+<!-- {"label":"§ 26","id":"NOR40227229","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
 
 § 26. (1) § 1 Abs. 2 Z 8, § 2 Abs. 1 Z 5, § 3 Abs. 1 bis 10, § 6 Abs. 3 lit. b und c, § 9 Abs. 2, 3 und 4, § 20 Abs. 1 Z 3 und Abs. 14 sowie § 24 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 643/1992 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (2) § 1 Abs. 2 und 5a, § 2 Abs. 1a und 2, § 2a, § 3 Abs. 6, 7, 9 und 9a, § 4 Abs. 1a, § 6 Abs. 1, 3, 4 und 6, § 7 Abs. 1, § 8 Abs. 1, § 9 Abs. 3, § 12 Abs. 1, § 16 Abs. 2, 5 und 6, § 20 Abs. 1, 3, 5, 9, 12, 18 und 19, § 23a sowie die Anlagen 1, 3, 4, 8, 11 und 12 dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 671/1993 treten mit 1. September 1993 in Kraft.
@@ -379,6 +379,7 @@ Zusatzprüfung(en): ................. Beurteilung: ...........”
 (7) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 107/2019 treten wie folgt in Kraft:
 - 1. § 2 Abs. 1 Z 4 lit. b sowie die Anlagen 2, 3 und 4 treten mit 1. September 2020 in Kraft;
 - 2. § 5 Abs. 3 Z 1 lit. a tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(8) § 19 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 465/2020 tritt mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12120578","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
