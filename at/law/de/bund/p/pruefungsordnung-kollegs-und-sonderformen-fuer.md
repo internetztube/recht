@@ -137,20 +137,22 @@ An den höheren Schulen gemäß § 1 Z 2 und 5 sind nach Wahl der Prüfungskandi
 (3) Die Verwendung eines (elektronischen) Wörterbuches ist zulässig. Der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40191025","since":"2016-09-01"} -->
+<!-- {"label":"§ 13","id":"NOR40227222","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
 
 **Inhalt und Umfang der Klausurarbeit im Prüfungsgebiet „Lebende Fremdsprache“ an höheren Schulen gemäß § 1 Z 2 und 5**
 § 13. (1) Im Rahmen der Klausurarbeit im Prüfungsgebiet „Lebende Fremdsprache“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit drei voneinander unabhängigen Aufgabenbereichen in der betreffenden Sprache schriftlich vorzulegen, wobei Hörtexte zwei Mal abzuspielen sind. Die Aufgabenbereiche, die in voneinander unabhängige Aufgaben gegliedert sein können, haben die rezeptiven Kompetenzen „Lese- und Hörverstehen“ sowie die produktive Kompetenz „Schreiben“ zu betreffen. Der Aufgabenbereich „Schreiben“ ist in mindestens zwei voneinander unabhängige schriftlich zu bearbeitende Teilaufgaben zu unterteilen. Die Aufgabenbereiche sind in der genannten Reihenfolge in zeitlicher Abfolge voneinander getrennt vorzulegen und zu bearbeiten.
 (2) Die Aufgabenstellungen sind gemäß den lehrplanmäßigen Anforderungen zu erstellen. Die Arbeitszeit hat 300 Minuten zu betragen, wobei 60 Minuten auf den Aufgabenbereich „Leseverstehen“, 40 bis 45 Minuten auf den Aufgabenbereich „Hörverstehen“ und 195 bis 200 Minuten auf den Aufgabenbereich „Schreibkompetenz“ zu entfallen haben.
 (3) In den Aufgabenbereichen „Leseverstehen“ und „Hörverstehen“ ist die Verwendung von Hilfsmitteln nicht zulässig. Im Aufgabenbereich „Schreibkompetenz“ (berufsspezifischer Teil) ist die Verwendung eines (elektronischen) Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
+(4) Für Prüfungskandidatinnen und Prüfungskandidaten mit Hörbeeinträchtigung oder Gehörlosigkeit, die geeignet ist, das Prüfungsergebnis im Aufgabenbereich „Hörverstehen“ zu beeinflussen, kann die oder der Vorsitzende festlegen, dass dieser Aufgabenbereich entfällt, wenn Vorkehrungen im organisatorischen Ablauf und in der Durchführung der Reife- und Diplomprüfung gemäß § 3 Abs. 4 nicht ausreichen, um eine barrierefreie Ablegung der Prüfung zu ermöglichen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40213777","since":"2019-09-01","amended_by":"BGBl. II Nr. 86/2019"} -->
+<!-- {"label":"§ 14","id":"NOR40227223","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
 
 **Inhalt und Umfang der Klausurarbeit im Prüfungsgebiet „Angewandte Mathematik“ an höheren Schulen gemäß § 1 Z 2und 5**
 § 14. (1) Im Rahmen der Klausurarbeit im Prüfungsgebiet „Angewandte Mathematik“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit zwei voneinander unabhängigen Aufgabenbereichen schriftlich vorzulegen. Ein Aufgabenbereich hat mehrere voneinander unabhängige Aufgaben in den wesentlichen Lehrplanbereichen „Modellbilden“, „Operieren“, „Interpretieren“ und „Argumentieren“ zu betreffen (Grundkompetenzen). Der zweite Aufgabenbereich hat voneinander unabhängige Aufgaben, die in Teilaufgaben gegliedert sein können, mit kontextbezogenen Problemstellungen der Schulart, der Fachrichtung oder des Ausbildungszweiges und deren weitergehenden Reflexionen zu beinhalten (fachliche Vertiefung).
 (2) Die Arbeitszeit für die Aufgabenbereiche „Grundkompetenzen“ und „fachliche Vertiefung“ hat 270 Minuten zu betragen.
 (3) Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von einer Formelsammlung, die vom zuständigen Regierungsmitglied für die Klausurarbeit freigegeben wird und elektronischen Hilfsmitteln zulässig. Die Minimalanforderungen an elektronische Hilfsmittel sind grundlegende Funktionen zur Darstellung von Funktionsgrafen, zum numerischen Lösen von Gleichungen und Gleichungssystemen, zur Matrizenrechnung, zur numerischen Integration sowie zur Unterstützung bei Methoden und Verfahren in der Stochastik.
+(4) Die zuständige Bundesministerin oder der zuständige Bundesminister kann bei standardisierten Klausurprüfungen für Prüfungskandidatinnen und Prüfungskandidaten mit Sehbeeinträchtigung oder Blindheit, die geeignet ist, das Prüfungsergebnis zu beeinflussen, Aufgabenstellungen ohne Änderung des Anforderungsniveaus abändern oder tauschen oder diese mit zusätzlichen Informationen aufbereiten. Die oder der Vorsitzende kann festlegen, dass diese geänderten, getauschten bzw. mit zusätzlichen Informationen aufbereiteten Aufgabenstellungen Prüfungskandidatinnen und Prüfungskandidaten mit Sehbeeinträchtigung oder Blindheit vorgelegt werden, wenn Vorkehrungen im organisatorischen Ablauf und in der Durchführung der Reife- und Diplomprüfung gemäß § 3 Abs. 4 nicht ausreichen, um eine barrierefreie Ablegung der Prüfung zu ermöglichen. Die Schulleiterin oder der Schulleiter hat die erforderlichen Veranlassungen zu treffen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40213778","since":"2019-04-03","amended_by":"BGBl. II Nr. 86/2019"} -->
@@ -247,6 +249,27 @@ An den höheren Schulen gemäß § 1 Z 2 und 5 sind nach Wahl der Prüfungskandi
 - 3. „Unternehmensführung und Wirtschaftsrecht“ oder
 - 4. „Betriebswirtschaft und Projektmanagement“ oder
 - 5. ein fachtheoretischer Unterrichtsgegenstand oder höchstens zwei fachtheoretische Unterrichtsgegenstände, der bzw. die im Gesamtausmaß von mindestens acht Semesterwochenstunden in den letzten vier Semestern vorgesehen ist bzw. sind (ausgenommen Zuteilungsgegenstände gemäß Abs. 2 und § 23 Abs. 2).
+
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR40227225","since":"2020-11-05"} -->
+
+**1a. Unterabschnitt**
+**Abschlussprüfung an den Meisterschulen für Berufstätige für Damenkleidermacher/innen und Herrenkleidermacher/innen**
+**Abschlussarbeit**
+§ 24a. Das Prüfungsgebiet „Abschlussarbeit“ umfasst den Lehrstoff der fachtheoretischen und fachpraktischen Pflichtgegenstände.
+
+## § 24b
+<!-- {"label":"§ 24b","id":"NOR40227226","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+
+**Klausurprüfung**
+§ 24b. Die Klausurprüfung umfasst eine Klausurarbeit im Prüfungsgebiet „Projekt – Werkstätte und Fertigungstechnik“ (1500 Minuten, praktisch).
+
+## § 24c
+<!-- {"label":"§ 24c","id":"NOR40227227","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+
+**Mündliche Prüfung**
+§ 24c. (1) Die mündliche Prüfung umfasst eine mündliche Teilprüfung im Prüfungsgebiet „Angewandte Mode- und Fachtheorie“.
+(2) Das Prüfungsgebiet „Angewandte Mode- und Fachtheorie“ gemäß Abs. 1 umfasst die Pflichtgegenstände „Textiltechnologie“, „Kund/innenberatung“, „Schnittkonstruktion, Modellgestaltung und Schnittoptimierung“ sowie „Werkstätte und Fertigungstechnik“.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40191037","since":"2016-09-01"} -->
@@ -823,7 +846,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 (2) Wenn gemäß § 69 Abs. 9 Z 2 lit. b SchUG-BKV durch Verordnung des Bundesministers oder der Bundesministerin für Bildung das Wirksamwerden der §§ 33 bis 41 SchUG-BKV für einzelne Schulen für abschließende Prüfungen mit späterem Haupttermin als 2017 festgelegt wurde, ist die in Abs. 1 genannte Verordnung an den betreffenden Standorten bis zum festgelegten Zeitpunkt des Wirksamwerdens weiterhin anzuwenden.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40213786","since":"2019-04-03","amended_by":"BGBl. II Nr. 86/2019"} -->
+<!-- {"label":"§ 65","id":"NOR40227224","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
 
 **Inkrafttreten**
 § 65. (1) Diese Verordnung tritt
@@ -832,6 +855,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 (2) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 86/2019 treten wie folgt in Kraft:
 - 1. Das Inhaltsverzeichnis zum 11a. Unterabschnitt, § 15 Abs. 3 zweiter Satz sowie § 21 Abs. 1 und 5, der 11. Unterabschnitt, der 11a. Unterabschnitt sowie der 13. Unterabschnitt treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 5 Abs. 1 bis 3 sowie § 14 Abs. 3 treten mit 1. September 2019 in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit dem Haupttermin ab dem Schuljahr 2019/20 Anwendung.
+(3) Das Inhaltsverzeichnis sowie der 1a. Unterabschnitt des 4. Abschnittes, § 13 Abs. 4 und § 14 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 465/2020 treten mit Ablauf des Tages der Kundmachung der Verordnung im Bundesgesetzblatt in Kraft.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40191078","since":"2016-09-01"} -->
