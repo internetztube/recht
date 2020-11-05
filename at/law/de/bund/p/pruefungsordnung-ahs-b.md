@@ -123,13 +123,14 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
 (3) Die Verwendung eines (elektronischen) Wörterbuches ist zulässig. Der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40214174","since":"2019-04-30","amended_by":"BGBl. II Nr. 107/2019"} -->
+<!-- {"label":"§ 13","id":"NOR40227218","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
 
 **Inhalt und Umfang der Klausurarbeit in den Prüfungsgebieten „Erste lebende Fremdsprache“ und „Zweite lebende Fremdsprache“**
 § 13. (1) Im Rahmen der Klausurarbeit in den Prüfungsgebieten „Erste lebende Fremdsprache“ und „Zweite lebende Fremdsprache“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit vier voneinander unabhängigen Aufgabenbereichen in der betreffenden Sprache schriftlich vorzulegen, wobei Hörtexte zwei Mal abzuspielen sind. Die Aufgabenbereiche, die in voneinander unabhängige Aufgaben gegliedert sein können, haben die rezeptiven Kompetenzen „Lese- und Hörverstehen“ sowie die produktiven Kompetenzen „Sprachverwendung im Kontext und Schreiben“ zu betreffen. Der Aufgabenbereich „Schreiben“ ist in mindestens zwei voneinander unabhängige schriftlich zu bearbeitende Teilaufgaben zu unterteilen. Die Vorlage und Bearbeitung der Aufgabenbereiche hat in der genannten Reihenfolge und in zeitlicher Abfolge voneinander getrennt zu erfolgen.
 (2) Gemäß den lehrplanmäßigen Anforderungen haben im Prüfungsgebiet „Erste lebende Fremdsprache“ der Arbeitsumfang des Aufgabenbereiches „Schreibkompetenz“ zirka 650 Wörter (in den nicht standardisierten Fremdsprachen zirka 550 Wörter) und die Arbeitszeit 270 Minuten zu betragen, wobei 60 Minuten auf den Aufgabenbereich „Leseverstehen“, maximal 45 Minuten auf den Aufgabenbereich „Hörverstehen“, 45 Minuten auf den Aufgabenbereich „Sprachverwendung im Kontext“ und 120 Minuten auf den Aufgabenbereich „Schreibkompetenz“ zu entfallen haben. Sofern für den Aufgabenbereich „Hörverstehen“ weniger als 45 Minuten vorgesehen werden, wird die die Dauer von 45 Minuten unterschreitende Zeit von der Gesamtarbeitszeit von 270 Minuten in Abzug gebracht.
 (3) Gemäß den lehrplanmäßigen Anforderungen haben im Prüfungsgebiet „Zweite lebende Fremdsprache“ der Arbeitsumfang des Aufgabenbereiches „Schreibkompetenz“ zirka 400 Wörter (in den nicht standardisierten Fremdsprachen zirka 350 Wörter) und die Arbeitszeit 270 Minuten zu betragen, wobei 60 Minuten auf den Aufgabenbereich „Leseverstehen“, maximal 40 Minuten auf den Aufgabenbereich „Hörverstehen“, 45 Minuten auf den Aufgabenbereich „Sprachverwendung im Kontext“ und 125 Minuten auf den Aufgabenbereich „Schreibkompetenz“ zu entfallen haben. Sofern für den Aufgabenbereich „Hörverstehen“ weniger als 40 Minuten vorgesehen werden, wird die die Dauer von 40 Minuten unterschreitende Zeit von der Gesamtarbeitszeit von 270 Minuten in Abzug gebracht.
 (4) Die Verwendung von Hilfsmitteln (Wörterbücher, Lexika, elektronische Informationsmedien) ist nicht zulässig; lediglich in nicht standardisierten Fremdsprachen ist im Aufgabenbereich „Schreiben“ die Verwendung eines (elektronischen) Wörterbuches zulässig.
+(5) Für Prüfungskandidatinnen und Prüfungskandidaten mit Hörbeeinträchtigung oder Gehörlosigkeit, die geeignet ist, das Prüfungsergebnis im Aufgabenbereich „Hörverstehen“ zu beeinflussen, kann die oder der Vorsitzende festlegen, dass dieser Aufgabenbereich entfällt, wenn Vorkehrungen im organisatorischen Ablauf und in der Durchführung der Reifeprüfung gemäß § 3 Abs. 3 nicht ausreichen, um eine barrierefreie Ablegung der Prüfung zu ermöglichen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40191434","since":"2017-03-02"} -->
@@ -140,12 +141,13 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
 (3) Die Verwendung eines (elektronischen) Wörterbuches ist zulässig. Der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40214175","since":"2019-04-30","amended_by":"BGBl. II Nr. 107/2019"} -->
+<!-- {"label":"§ 15","id":"NOR40227219","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
 
 **Inhalt und Umfang der Klausurarbeit im Prüfungsgebiet „Mathematik“**
 § 15. (1) Im Rahmen der Klausurarbeit im Prüfungsgebiet „Mathematik“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit zwei voneinander unabhängigen Aufgabenbereichen schriftlich vorzulegen. Ein Aufgabenbereich hat mehrere voneinander unabhängige Aufgaben in grundlegenden Kompetenzbereichen zu betreffen (Grundkompetenzen). Der zweite Aufgabenbereich hat voneinander unabhängige Aufgaben, die in Teilaufgaben gegliedert sein können, in vertieften Kompetenzbereichen mit kontextbezogenen oder innermathematischen Problemstellungen zur Vernetzung und eigenständigen Anwendung von Grundkompetenzen sowie deren weitergehenden Reflexionen zu beinhalten (Vernetzung von Grundkompetenzen).
 (2) Die Arbeitszeit für die Aufgabenbereiche „Grundkompetenzen“ und „Vernetzung von Grundkompetenzen“ hat 270 Minuten zu betragen.
 (3) Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von einer Formelsammlung, die vom zuständigen Regierungsmitglied für die Klausurarbeit freigegeben wird, und elektronischen Hilfsmitteln zulässig. Die Minimalanforderungen an elektronische Hilfsmittel sind grundlegende Funktionen zur Darstellung von Funktionsgraphen, zum numerischen Lösen von Gleichungen und Gleichungssystemen, zur Ermittlung von Ableitungs- bzw. Stammfunktionen, zur numerischen Integration sowie zur Unterstützung bei Methoden und Verfahren in der Stochastik.
+(4) Die zuständige Bundesministerin oder der zuständige Bundesminister kann bei standardisierten Klausurprüfungen für Prüfungskandidatinnen und Prüfungskandidaten mit Sehbeeinträchtigung oder Blindheit, die geeignet ist, das Prüfungsergebnis zu beeinflussen, Aufgabenstellungen ohne Änderung des Anforderungsniveaus abändern oder tauschen oder diese mit zusätzlichen Informationen aufbereiten. Die oder der Vorsitzende kann festlegen, dass diese geänderten, getauschten bzw. mit zusätzlichen Informationen aufbereiteten Aufgabenstellungen Prüfungskandidatinnen und Prüfungskandidaten mit Sehbeeinträchtigung oder Blindheit vorgelegt werden, wenn Vorkehrungen im organisatorischen Ablauf und in der Durchführung der Reifeprüfung gemäß § 3 Abs. 3 nicht ausreichen, um eine barrierefreie Ablegung der Prüfung zu ermöglichen. Die Schulleiterin oder der Schulleiter hat die erforderlichen Veranlassungen zu treffen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40191436","since":"2017-03-02"} -->
@@ -235,7 +237,7 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
 (3) § 15 Abs. 3 zweiter Satz ist bis einschließlich zum Haupttermin 2017 sowie bei allfälligen Wiederholungen der Klausurarbeit im Prüfungsgebiet „Mathematik“ über diesen Termin hinaus nicht anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40214178","since":"2019-04-30","amended_by":"BGBl. II Nr. 107/2019"} -->
+<!-- {"label":"§ 24","id":"NOR40227220","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 24. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab 2017 anzuwenden.
@@ -244,3 +246,4 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
 - 1. § 5 Abs. 2 und 3 tritt mit 1. September 2019 in Kraft und findet abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab 2021 Anwendung;
 - 2. § 15 Abs. 1 und 2 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab 2019 Anwendung;
 - 3. § 13 Abs. 2 und 3, § 15 Abs. 3, § 17 Abs. 3, § 22 Abs. 1 und 5 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(4) § 13 Abs. 5 und § 15 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 465/2020 treten mit Ablauf des Tages der Kundmachung der Verordnung im Bundesgesetzblatt in Kraft.
