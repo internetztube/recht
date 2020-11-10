@@ -80,7 +80,7 @@ Kontrolle liegt bei einem Aktienanteil von 50 vH zuzüglich einer Aktie oder ein
     - dd) sowie jede sonstige natürliche Person, die die Stiftung oder den Fonds auf andere Weise letztlich kontrolliert.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40216590","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40216605","since":"2020-11-10","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Sorgfaltspflichten der Rechtsträger in Bezug auf ihre wirtschaftlichen Eigentümer**
 § 3. (1) Die Rechtsträger haben die Identität ihres wirtschaftlichen Eigentümers festzustellen und angemessene Maßnahmen zur Überprüfung seiner Identität zu ergreifen, so dass sie davon überzeugt sind zu wissen, wer ihr wirtschaftlicher Eigentümer ist; dies schließt die Ergreifung angemessener Maßnahmen mit ein, um die Eigentums- und Kontrollstruktur zu verstehen. Zudem haben sie den Verpflichteten (§ 9 Abs. 1), wenn diese Sorgfaltspflichten gegenüber Kunden anwenden, zusätzlich zu den Informationen über ihren rechtlichen Eigentümer auch beweiskräftige Unterlagen zu ihren wirtschaftlichen Eigentümern vorzulegen.
@@ -100,7 +100,7 @@ Kontrolle liegt bei einem Aktienanteil von 50 vH zuzüglich einer Aktie oder ein
 § 4. Eigentümer und wirtschaftliche Eigentümer von Rechtsträgern (einschließlich wirtschaftliche Eigentümer aufgrund von Anteilen an Aktien und Inhaberaktien, Stimmrechten, Beteiligungen oder anderen Formen von Kontrolle) haben diesen alle für die Erfüllung der Sorgfaltspflichten (§ 3) erforderlichen Dokumente und Informationen zur Verfügung zu stellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40216592","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40216606","since":"2020-11-10","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Meldung der Daten durch die Rechtsträger**
 § 5. (1) Die Rechtsträger haben die folgenden Daten über ihre wirtschaftlichen Eigentümer an die Bundesanstalt Statistik Österreich als Auftragsverarbeiterin der Registerbehörde zu melden:
@@ -127,6 +127,43 @@ Der Rechtsträger hat die Daten binnen vier Wochen nach der erstmaligen Eintragu
 (3) Zum Zwecke der eindeutigen Identifikation von wirtschaftlichen Eigentümern, von jenen natürlichen Personen, die für die Zwecke der automatisationsunterstützt erstellten Darstellung gemäß § 9 Abs. 5 Z 1 benötigt werden, und von vertretungsbefugten natürlichen Personen der Rechtsträger hat die Bundesanstalt Statistik Österreich über das Stammzahlenregister automatisationsunterstützt das bereichsspezifische Personenkennzeichen des Bereichs „Steuern und Abgaben – SA“ zu ermitteln. Die Registerbehörde und die Bundesanstalt Statistik Österreich haben die im Zentralen Melderegister verarbeiteten Daten abzufragen, um die Daten über die wirtschaftlichen Eigentümer zu übernehmen, zu ergänzen und aktuell zu halten und können zu diesem Zweck auch das Ergänzungsregister für natürliche Personen abfragen. Der Bundesminister für Inneres ist ermächtigt, der Bundesanstalt Statistik Österreich auf deren Verlangen zum Zweck der Ergänzung und der Überprüfung der Daten der wirtschaftlichen Eigentümer eine Abfrage gemäß § 16a Abs. 4 MeldeG auf das Zentrale Melderegister zu eröffnen. Danach ist der Änderungsdienst gemäß § 16c MeldeG zu verwenden. Zum Zwecke der eindeutigen Identifikation von obersten Rechtsträgern mit Sitz im Inland hat die Bundesanstalt Statistik Österreich deren Daten mit dem Stammzahlenregister automationsunterstützt abzugleichen. Wenn kein automationsunterstützter Abgleich im Hinblick auf die vorgenannten Rechtsträger möglich ist, dann dürfen diese nicht gemeldet werden. Insoweit einzelne, der in Abs. 1 genannten Daten durch die Bundesanstalt Statistik Österreich automatisationsunterstützt ergänzt werden, ist keine Meldung der betreffenden Daten durch den Rechtsträger erforderlich.
 (4) Jeder Rechtsträger ist berechtigt über das Unternehmensserviceportal Einsicht in die über ihn im Register erfassten Daten zu nehmen. Die Einsicht ist im Wege einer Information über den Registerstand zu gewähren, die alle Elemente des Auszuges gemäß § 9 Abs. 4 enthält.
 (5) Wenn bei Rechtsträgern gemäß § 1 Abs. 2 Z 1, 2, 3, 4, 9, 10, 11 und 13 die wirtschaftlichen Eigentümer gemäß § 2 Z 1 lit. b festgestellt wurden, ist nur zu melden, dass die natürlichen Personen, die der obersten Führungsebene des Rechtsträgers angehören, als wirtschaftliche Eigentümer festgestellt wurden. Die Bundesanstalt Statistik Österreich hat diese aus dem Firmenbuch zu übernehmen und laufend aktuell zu halten. Wenn die natürlichen Personen, die der obersten Führungsebene angehören nicht mehr im Firmenbuch eingetragen sind, so hat die Bundesanstalt Statistik Österreich die Meldung gemäß § 5 Abs. 5 WiEReG zu beenden.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40216612","since":"2020-11-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+
+**Übermittlung der Dokumentation über die Anwendung der Sorgfaltspflichten zur Feststellung und Überprüfung der Identität von wirtschaftlichen Eigentümern (Compliance-Package)**
+§ 5a. (1) Ein berufsmäßiger Parteienvertreter kann, wenn er die wirtschaftlichen Eigentümer eines Rechtsträgers gemäß den Anforderungen dieses Bundesgesetzes festgestellt und überprüft hat, alle für die Feststellung und Überprüfung der Identität der wirtschaftlichen Eigentümer erforderlichen Informationen, Daten und Dokumente im elektronischen Wege über das Unternehmensserviceportal an die Registerbehörde übermitteln (Compliance-Package). Hiebei sind jedenfalls die folgenden Informationen, Daten und Dokumente im elektronischen Wege über das Unternehmensserviceportal an die Registerbehörde zu übermitteln:
+- 1. ein Organigramm, aus dem sich die relevante Eigentums- und Kontrollstruktur ergibt, bei Rechtsträgern gemäß § 1 Abs. 2 Z 1 bis 4, 9 und 10;
+- 2. für den meldenden Rechtsträger selbst,
+  - a) bei offenen Gesellschaften, Kommanditgesellschaften und Europäischen wirtschaftlichen Interessensvereinigungen der Gesellschaftsvertrag bzw. das Gründungsdokument oder ein anderer Nachweis über die Beteiligungsverhältnisse;
+  - b) bei Aktiengesellschaften und Europäischen Gesellschaften (SE) ein Nachweis über für das wirtschaftliche Eigentum relevante Anteilsrechte und Aktien sowie die Satzung, soweit sich aus dieser abweichende Stimmrechte oder Kontrollverhältnisse ergeben;
+  - c) bei Gesellschaften mit beschränkter Haftung der Gesellschaftsvertrag, soweit sich aus diesem von den Beteiligungsverhältnissen abweichende Stimmrechte oder Kontrollverhältnisse ergeben;
+  - d) bei Privatstiftungen gemäß § 1 PSG die Stiftungsurkunde sowie die Stiftungszusatzurkunde und alle weiteren Nachweise, die für die Feststellung und Überprüfung aller Begünstigten der Privatstiftung gemäß diesem Bundesgesetz notwendig sind;
+  - e) bei Stiftungen und Fonds gemäß § 1 BStFG 2015 und bei aufgrund eines Landesgesetzes eingerichteten Stiftungen und Fonds die Stiftungsurkunde, Gründungserklärung oder ein vergleichbarer Nachweis;
+  - f) bei Trusts und trustähnlichen Vereinbarungen die Trusturkunde, sonstige Dokumente, aus denen sich Begünstigte des Trusts ergeben, und alle weiteren Nachweise, die für die Feststellung und Überprüfung aller Begünstigten des Trusts oder der trustähnlichen Vereinbarung gemäß diesem Bundesgesetz notwendig sind;
+  - g) Nachweise und Erklärungen, aufgrund derer sich allfällige, für die Stellung als wirtschaftlicher Eigentümer gemäß diesem Bundesgesetz relevante Treuhandschaften ergeben;
+  - h) sonstige Nachweise und Dokumente, die für die Feststellung und Überprüfung der wirtschaftlichen Eigentümer des Rechtsträgers erforderlich sind; solche sind insbesondere dann erforderlich, wenn relevante Stimmrechte vorliegen, die von der jeweiligen Beteiligung oder dem Anteil von Aktien abweichen oder wenn andere Kontrollverhältnisse vorliegen, die für die Feststellung und Überprüfung der wirtschaftlichen Eigentümer relevant sind und diese nicht bereits von lit. a bis g erfasst sind.
+- 3. für relevante inländische übergeordnete Rechtsträger sind die in Z 2 lit. a bis h genannten Dokumente zu übermitteln. Sofern Dokumente zu übermitteln sind, ist die Stammzahl des übergeordneten inländischen Rechtsträgers anzugeben. Wenn für einen obersten Rechtsträger mit Sitz im Inland ein gültiges Compliance-Package im Register im Zeitpunkt der Meldung gespeichert ist, entfällt die Verpflichtung zur Übermittlung der Dokumente für diesen obersten Rechtsträger gemäß dieser Ziffer, wenn die Stammzahl dieses obersten Rechtsträgers und der Umstand gemeldet wird, dass auf dieses Compliance-Package verwiesen wird. In diesem Fall ist nur der Umstand, dass auf dieses Compliance-Package verwiesen wird, Bestandteil der Meldung.
+- 4. für ausländische übergeordnete Rechtsträger, die für das wirtschaftliche Eigentum am Rechtsträger relevant sind, die Angabe des Namens, der Stammzahl, der Rechtsform und des Sitzlandes sowie jene am Sitz des übergeordneten Rechtsträgers gemäß dem landesüblichen Rechtsstandard verfügbaren
+  - a) Nachweise, die für die Überprüfung der Existenz einer juristischen Person im Sitzland vorgesehen sind;
+  - b) Nachweise, die zum Zwecke der Überprüfung der Eigentumsverhältnisse im Sitzland vorgesehen sind;
+  - c) Gesellschaftsverträge, Statuten und dergleichen, soweit sich von lit. b abweichende Stimmrechte oder Kontrollverhältnisse ergeben;
+  - d) Nachweise und Erklärungen, aufgrund derer sich allfällige, für die Stellung als wirtschaftlicher Eigentümer gemäß diesem Bundesgesetz relevante Treuhandschaften ergeben und die für die Feststellung und Überprüfung dieser wirtschaftlichen Eigentümer notwendig sind; dies unabhängig von den aufgrund der landesüblichen Rechtsstandards verfügbaren Nachweisen;
+  - e) sonstige Nachweise und Dokumente, die für die Feststellung und Überprüfung der wirtschaftlichen Eigentümer des Rechtsträgers erforderlich sind; solche Nachweise sind insbesondere dann erforderlich, wenn relevante Stimmrechte vorliegen, die von der jeweiligen Beteiligung oder dem Anteil an Aktien abweichen oder wenn andere Kontrollverhältnisse vorliegen, die für die Feststellung und Überprüfung der wirtschaftlichen Eigentümer relevant sind und nicht bereits gemäß lit. a bis d übermittelt werden.
+Wenn für einen Rechtsträger mit Sitz im Inland, der sich auf der letzten inländischen Ebene einer Eigentums- oder Kontrollkette befindet, ein gültiges Compliance-Package gespeichert wurde, entfällt die Verpflichtung zur Übermittlung der Dokumente gemäß dieser Ziffer für jene relevanten Rechtsträger mit Sitz im Ausland, deren Dokumente in diesem Compliance-Package enthalten sind, wenn die Stammzahl dieses Rechtsträgers und der Umstand gemeldet wird, dass auf dieses Compliance-Package verwiesen wird. In diesem Fall ist nur der Umstand, dass auf dieses Compliance-Package verwiesen wird, Bestandteil der Meldung.
+(2) Soweit es sich bei den Dokumenten um Urkunden handelt, muss es sich um beweiskräftige Urkunden handeln, die gemäß dem am Sitz der juristischen Personen landesüblichen Rechtsstandard verfügbar sind. Befindet sich der Sitz eines relevanten übergeordneten ausländischen Rechtsträgers im Zeitpunkt der Übermittlung des Compliance-Packages in einem Drittland mit hohem Risiko (§ 2 Z 16 FM-GwG) oder bestehen Zweifel an der Echtheit einer Urkunde, dann müssen die betreffenden Urkunden dem berufsmäßigen Parteienvertreter im Original oder in einer beglaubigten Kopie vorliegen. Nach erfolgter Prüfung sind Kopien der vorgelegten Originaldokumente anzufertigen, mit dem Vermerk „Original vorgelegt am:“ unter Angabe des Datums und einem Hinweis auf einen nachvollziehbar erkennbaren Vermerkersteller zu erstellen und an das Register zu übermitteln. Originaldokumente können an den Rechtsträger retourniert werden. Sofern Dokumente nicht in deutscher oder englischer Sprache abgefasst sind, so sind zusätzlich zum Originaldokument beglaubigte Übersetzungen des Dokuments oder jedenfalls der relevanten Teile in deutscher oder englischer Sprache zu übermitteln.
+(3) Bestehen berechtigte Gründe gegen eine Übermittlung einer Urkunde an das Register, so kann anstelle der Übermittlung der Urkunde, ein vollständiger Aktenvermerk an das Register übermittelt werden, wenn der berufsmäßige Parteienvertreter, der die wirtschaftlichen Eigentümer des Rechtsträgers festgestellt und überprüft hat oder ein Dritter gemäß Art. 2 Abs. 1 Z 3 lit. a und b der Richtlinie (EU) 2015/849 mit Sitz im Inland oder einem Mitgliedstaat oder nach Maßgabe des § 13 Abs. 4 FM-GwG mit Sitz in einem Drittland, Einsicht in die Urkunde genommen und diesen Aktenvermerk angefertigt hat. Ein vollständiger Aktenvermerk hat Folgendes zu enthalten:
+- 1. Datum und Ort der Einsichtnahme,
+- 2. Vorname, Nachname, Geburtsdatum und Unterschrift der die Einsicht vornehmenden Person,
+- 3. genaue Bezeichnung des eingesehenen Dokumentes und von wem das Dokument in welcher Funktion errichtet oder ausgestellt und unterzeichnet wurde,
+- 4. eine Beschreibung des Inhalts des Dokumentes und eine Zusammenfassung aller für das wirtschaftliche Eigentum am Rechtsträger relevanten Teile des Dokumentes.
+Die Übermittlung von Aktenvermerken anstelle von Dokumenten ist nicht zulässig, wenn sich der Sitz des Ausstellers des Dokumentes, der Sitz einer der Vertragsparteien, die das Dokument errichtet haben, oder der Sitz des Rechtsträges, den das Dokument betrifft, in einem Drittland mit hohem Risiko (§ 2 Z 16 FM-GwG) befindet.
+(4) Die Dokumente müssen im Zeitpunkt der Übermittlung an das Register aktuell sein. Auszüge aus ausländischen Handels-, Gesellschafts- oder Trustregistern und die Bestätigung der Geschäftsführung des Rechtsträgers gemäß Abs. 1 Z 2 lit. i dürfen bei Meldungen und Änderungsmeldungen nicht älter als 6 Wochen sein. Ältere Dokumente dürfen nur in begründeten Ausnahmefällen gemeinsam mit den Gründen dafür übermittelt werden.
+(5) Vor der Übermittlung, Änderung oder Ergänzung eines Compliance-Packages hat der berufsmäßige Parteienvertreter eine firmenmäßig gezeichnete Bestätigung der Geschäftsführung des Rechtsträgers einzuholen, in der diese bestätigt, dass alle zur Feststellung und Überprüfung der wirtschaftlichen Eigentümer erforderlichen Dokumente dem berufsmäßigen Parteienvertreter vorliegen, aktuell sind und in dem zu übermittelnden Compliance-Package enthalten sind und keine von der Meldung abweichenden Stimmrechte, Kontroll- oder Treuhandschaftsbeziehungen bestehen. Der berufsmäßige Parteienvertreter hat in der Meldung den Erhalt dieser Bestätigung zu bestätigen.
+(6) Die übermittelten Informationen, Daten und Dokumente sind für die Zwecke der Verhinderung der Geldwäscherei und der Terrorismusfinanzierung zu speichern und sind fünf Jahre nach dem Zeitpunkt, bei dem diese mit einem Compliance-Package übermittelt wurden, zu löschen. Das Compliance-Package ist für die Dauer von zwölf Monaten nach der letzten Meldung, bei der ein Compliance-Package gemäß Abs. 1 oder Abs. 7 übermittelt wurde, gültig.
+(7) Der gemäß § 5 Abs. 6 berechtigte berufsmäßige Parteienvertreter kann eine Änderungsmeldung zu einem bestehenden Compliance-Package übermitteln, durch die die Gültigkeit des Compliance-Package um weitere zwölf Monate verlängert wird. Bei dieser Meldung hat der berufsmäßige Parteienvertreter die Vollständigkeit des Compliance-Packages gemäß Abs. 1 und die Aktualität aller Dokumente gemäß Abs. 4 zu überprüfen und zu bestätigen.
+(8) Der gemäß § 5 Abs. 6 berechtigte berufsmäßige Parteienvertreter kann eine Ergänzung zu einem bestehenden gültigen Compliance-Package übermitteln, bei der zusätzliche Dokumente übermittelt oder bereits übermittelte Dokumente gelöscht werden können, das Compliance-Package eingeschränkt oder die Einschränkung aufgehoben werden kann, die E-Mailadresse des berufsmäßigen Parteienvertreters und des Rechtsträgers geändert werden können, festgelegt werden kann, ob der berufsmäßige Parteienvertreter und/oder der Rechtsträger Freigaben erteilen oder Rückfragen beantworten können und festgelegt werden kann, welchen Verpflichteten in ein eingeschränktes Compliance-Package Einsicht gewährt werden soll, ohne dass jedoch Änderungen bei den gemeldeten wirtschaftlichen Eigentümern vorgenommen werden können. Bei jeder Ergänzung hat der berufsmäßige Parteienvertreter die Aktualität der zusätzlich übermittelten Dokumente zu prüfen und zu bestätigen. Die Dauer der Gültigkeit des Compliance-Package gemäß Abs. 6 ändert sich durch die Übermittlung einer Ergänzung nicht.
+(9) Der berufsmäßige Parteienvertreter hat bei der Übermittlung der Dokumente im Rahmen des Compliance-Packages an das Register zu erklären, dass der Rechtsträger gegenüber ihm bestätigt hat, dass die erforderlichen Einwilligungserklärungen, die den Anforderungen des Art. 7 der Verordnung (EU) 2016/679 entsprechen, und die Freigabe zur Übermittlung des Compliance-Packages vorliegen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40203326","since":"2018-08-01","amended_by":"BGBl. I Nr. 37/2018"} -->
@@ -162,7 +199,7 @@ von den jeweils zuständigen Behörden in den Fällen gemäß Z 1 bis 3 unverzü
 § 8. Der Bundesminister für Finanzen hat die Bundesanstalt Statistik Österreich und die Bundesrechenzentrum GmbH mit der Errichtung, inklusive der Herstellung der erforderlichen Anbindungen, dem Betrieb und der Weiterentwicklung des Registers zu beauftragen. Die Kooperation zwischen Bundesanstalt Statistik Österreich und der Bundesrechenzentrum GmbH hat in Abstimmung mit dem Bundesminister für Finanzen zu erfolgen. Die Leistungen der Bundesanstalt Statistik Österreich sind gemäß § 32 des Bundesstatistikgesetzes 2000 und die Leistungen der Bundesrechenzentrum GmbH sind gemäß § 5 BRZ GmbH zu erbringen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40216594","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40216607","since":"2020-11-10","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Einsicht der Verpflichteten in das Register**
 § 9. (1) Die nachfolgend Genannten gelten als Verpflichtete im Sinne dieses Bundesgesetzes und sind nach Maßgabe des Abs. 2 zur Einsicht in das Register berechtigt:
@@ -260,7 +297,7 @@ Vgl. BGBl. I Nr. 164/2023)
 (7) Die Registerbehörde hat auf der Homepage des Bundesministeriums für Finanzen jährlich statistische Daten über die Anzahl der gewährten Ausnahmen und in genereller Form deren Begründungen zu veröffentlichen und diese der Europäischen Kommission vorzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40216596","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 11","id":"NOR40216608","since":"2020-11-10","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Sorgfaltspflichten der Verpflichteten gegenüber Kunden**
 § 11. (1) Verpflichtete dürfen sich bei der Anwendung ihrer Sorgfaltspflichten gegenüber Kunden nicht ausschließlich auf die im Register enthaltenen Angaben über die wirtschaftlichen Eigentümer eines Rechtsträgers verlassen, sondern haben bei der Erfüllung ihrer Sorgfaltspflichten nach einem risikobasierten Ansatz vorzugehen. Der Auszug aus dem Register gemäß § 9 Abs. 4 und gemäß § 10 kann zur Feststellung der wirtschaftlichen Eigentümer, nicht aber zur Überprüfung der wirtschaftlichen Eigentümer herangezogen werden. Vor Begründung einer Geschäftsbeziehung mit einem Trust oder einer trustähnlichen Vereinbarung und im Zuge der Anwendung der Sorgfaltspflichten gegenüber bestehenden Kunden auf risikoorientierter Grundlage haben sich die Verpflichteten nachweislich zu vergewissern, dass der Trust bzw. die trustähnliche Vereinbarung im Register eingetragen ist.
@@ -273,7 +310,7 @@ Vgl. BGBl. I Nr. 164/2023)
 (8) Abs. 1 bis 7 sind ist nicht auf Bewilligte für Glücksspielautomaten und Wettunternehmer, die aufgrund einer landesgesetzlichen Bewilligung eingerichtet sind, anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40216597","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 12","id":"NOR40216609","since":"2020-11-10","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Behördliche Einsicht in das Register**
 § 12. (1) Die folgenden Behörden sind zu einer Einsicht in das Register berechtigt:
@@ -331,7 +368,7 @@ Vgl. BGBl. I Nr. 164/2023)
 (10) Die Registerbehörde hat Statistiken über die Nutzung des Registers, die Effektivität des Registers und über die angedrohten und festgesetzten Zwangsstrafen gemäß § 16 und die verhängten Strafen wegen Finanzvergehen gemäß § 15 zu führen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40216600","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 15","id":"NOR40216610","since":"2020-11-10","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Strafbestimmungen**
 § 15. (1) Eines Finanzvergehens macht sich schuldig, wer
@@ -357,7 +394,7 @@ und ist bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 200 000 Euro zu 
 (2) Zwangsstrafen gemäß Abs. 1 gelten als Abgaben im Sinne des § 213 Abs. 2 BAO.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40216602","since":"2020-01-10","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 17","id":"NOR40216611","since":"2020-11-10","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Nutzungsentgelte**
 § 17. (1) Der Bundesminister für Finanzen hat für die Nutzung des Registers mit Verordnung ein Nutzungsentgelt für die folgenden Nutzungsarten des Registers vorzusehen:
