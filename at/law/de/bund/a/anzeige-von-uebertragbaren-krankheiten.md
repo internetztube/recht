@@ -39,21 +39,20 @@ language_status: "official"
 § 5. Die Anzeigenformulare werden von den Bezirksverwaltungsbehörden (Gesundheitsämtern) ausgegeben und stehen auf der Internetseite des Bundesministeriums für Gesundheit zur Verfügung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12129786","since":"1948-09-18"} -->
+<!-- {"label":"§ 6","id":"NOR40227243","since":"2020-11-10","amended_by":"BGBl. II Nr. 471/2020"} -->
 
-§ 6. Mit Wirksamkeitsbeginn dieser Verordnung treten außer Kraft:
+§ 6. (1) Mit Wirksamkeitsbeginn dieser Verordnung treten außer Kraft:
 1. Die Verordnung des Ministers des Innern im Einvernehmen mit dem Handelsminister vom 5. Mai 1914, R. G. Bl. Nr. 103, betreffend die Anzeige von übertragbaren Krankheiten,
 2. der Runderlaß des Reichsministers des Innern vom 12. Dezember 1938, IV g 2554/38-5507, RMBliV. S. 2158, betreffend die Bekämpfung übertragbarer Krankheiten,
 3. der Runderlaß des Reichsministers des Innern vom 28. November 1939, IV g 4088/39-5507, RMBliV. S 2427, betreffend die Bekämpfung übertragbarer Krankheiten.
+(2) Die Anlage I in der Fassung der Verordnung BGBl. II Nr. 471/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40131967","since":"2011-09-27","amended_by":"BGBl. II Nr. 313/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40227244","since":"2020-11-10","amended_by":"BGBl. II Nr. 471/2020"} -->
 
 **Anlage I**
 **ANZEIGE gemäß § 2 Abs. 1 des EPIDEMIEGESETZES 1950**
-**INNERHALB VON 24 STUNDEN**
-**DER ZUSTÄNDIGEN BEZIRKSVERWALTUNGSBEHÖRDE ANZUZEIGEN**
-(Anm.: Anlage I ist als PDF dokumentiert.)
+(Anm.: Anlage I als PDF dokumentiert.)
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40131968","since":"2011-09-27","amended_by":"BGBl. II Nr. 313/2011"} -->
