@@ -13,22 +13,22 @@ language_status: "official"
 # Saatgutverordnung 2006
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40200205","since":"2018-01-19","amended_by":"BGBl. II Nr. 15/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40227278","since":"2020-11-11","amended_by":"BGBl. II Nr. 473/2020"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Gegenstand**
 § 1. (1) Mit dieser Verordnung werden Durchführungsbestimmungen zum SaatG 1997 erlassen.
 (2) Neben den Bestimmungen dieser Verordnung und anderer auf Grund des SaatG 1997 erlassener Verordnungen sind im Rahmen der Vollziehung des SaatG 1997 folgende Rechtsvorschriften anzuwenden:
-- 1. Richtlinie 66/401/EWG über den Verkehr mit Futterpflanzensaatgut, ABl. Nr. 125 vom 11.7.1966 S. 2298, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2016/2109, ABl. Nr. L 327 vom 2.12.2016 S. 59;
-- 2. Richtlinie 66/402/EWG über den Verkehr mit Getreidesaatgut, ABl. Nr. 125 vom 11.7.1966 S. 2309, zuletzt geändert durch die Richtlinie 2015/1955/EU, ABl. Nr. L 284 vom 30.10.2015 S. 142 und durch die Durchführungsrichtlinie (EU) 2016/317, ABl. Nr. L 60 vom 5.3.2016 S. 72;
+- 1. Richtlinie 66/401/EWG über den Verkehr mit Futterpflanzensaatgut, ABl. Nr. 125 vom 11.7.1966 S. 2298, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2020/177, ABl. Nr. L 41 vom 13.02.2020 S. 1;
+- 2. Richtlinie 66/402/EWG über den Verkehr mit Getreidesaatgut, ABl. Nr. 125 vom 11.7.1966 S. 2309, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2020/177, ABl. Nr. L 41 vom 13.02.2020 S. 1;
 - 3. Richtlinie 2002/53/EG über einen gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten, ABl. Nr. L vom 20.7.2002 S. 1, zuletzt geändert durch die Verordnung 2003/1829, ABl. Nr. L 268 vom 18.10.2003 S.1;
 - 4. Richtlinie 2002/54/EG über den Verkehr mit Betarübensaat, ABl. Nr. L 193 vom 20.7.2002 S. 7, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2016/317, ABl. Nr. L 60 vom 5.3.2016 S. 72;
-- 5. Richtlinie 2002/55/EG über den Verkehr mit Gemüsesaatgut, ABl. Nr. L 193 vom 20.7.2002 S. 33, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2016/317, ABl. Nr. L 60 vom 5.3.2016 S. 72;
-- 6. Richtlinie 2002/56/EG über den Verkehr mit Pflanzkartoffeln, ABl. Nr. L 193 vom 20.7.2002 S. 60, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2016/11, ABl. Nr. L 3 vom 6.1.2016 S. 48 und durch die Durchführungsrichtlinie (EU) 2016/317, ABl. Nr. L 60 vom 5.3.2016 S. 72;
-- 7. Richtlinie 2002/57/EG über den Verkehr mit Saatgut von Öl- und Faserpflanzen, ABl. Nr. L 193 vom 20.7.2002 S. 74, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2016/317, ABl. Nr. L 60 vom 5.3.2016 S. 72;
-- 8. Richtlinie 2003/90/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/53/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten landwirtschaftlicher Pflanzenarten, ABl. Nr. L 254 vom 8.10.2003 S. 7, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2016/1914, ABl. Nr. L 296 vom 1.11.2016 S. 7;
-- 9. Richtlinie 2003/91/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/55/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten von Gemüsearten, ABl. Nr. L 254 vom 8.10.2003 S. 11, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2016/1914, ABl. Nr. L 296 vom 1.11.2016 S. 7;
+- 5. Richtlinie 2002/55/EG über den Verkehr mit Gemüsesaatgut, ABl. Nr. L 193 vom 20.7.2002 S. 33, in der Fassung der Durchführungsrichtlinie (EU) 2020/432, ABl. Nr. L 88 vom 24.03.2020 S. 3;
+- 6. Richtlinie 2002/56/EG über den Verkehr mit Pflanzkartoffeln, ABl. Nr. L 193 vom 20.7.2002 S. 60, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2020/177, ABl. Nr. L 41 vom 13.02.2020 S. 1;
+- 7. Richtlinie 2002/57/EG über den Verkehr mit Saatgut von Öl- und Faserpflanzen, ABl. Nr. L 193 vom 20.7.2002 S. 74, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2020/177, ABl. Nr. L 41 vom 13.02.2020 S. 1;
+- 8. Richtlinie 2003/90/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/53/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten landwirtschaftlicher Pflanzenarten, ABl. Nr. L 254 vom 8.10.2003 S. 7, in der Fassung der Durchführungsrichtlinie (EU) 2019/1985, ABl. Nr. L 308 vom 29.11.2019 S. 86;
+- 9. Richtlinie 2003/91/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/55/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten von Gemüsearten, ABl. Nr. L 254 vom 8.10.2003 S. 11, in der Fassung der Durchführungsrichtlinie (EU) 2019/1985, ABl. Nr. L 308 vom 29.11.2019 S. 86;
 - 10. Entscheidung 2004/371/EG der Kommission über die Bedingungen für das Inverkehrbringen von Saatgutmischungen für Futterpflanzen, ABl. Nr. L 116 vom 22.4.2004 S. 39;
 - 11. Entscheidung 2004/842/EG der Kommission über Durchführungsbestimmungen, nach denen die Mitgliedstaaten das Inverkehrbringen von Saatgut der Sorten genehmigen können, für die die Aufnahme in den einzelstaatlichen Sortenkatalog für landwirtschaftliche Pflanzenarten oder für Gemüsearten beantragt wurde, ABl. Nr. L 362 vom 9.12.2004 S. 21, zuletzt geändert durch den Durchführungsbeschluss (EU) 2016/320, ABl. Nr. L 60 vom 5.3.2016 S. 88;
 - 12. Verordnung 2006/217/EG mit Regeln für die Anwendung der Richtlinien 66/401/EWG, 66/402/EG, 2002/55/EG und 2002/57/EG des Rates hinsichtlich der Ermächtigung der Mitgliedstaaten, den Anforderungen in Bezug auf die Mindestkeimfähigkeit nicht entsprechendes Saatgut vorübergehend zum Verkehr zuzulassen, ABl. Nr. L 38 vom 9.2.2006 S. 17;
@@ -37,7 +37,11 @@ language_status: "official"
 - 15. Richtlinie 2009/145/EG mit Ausnahmeregelungen für die Zulassung von Gemüselandsorten und anderen Sorten, die traditionell an besonderen Orten und in besonderen Regionen angebaut werden und von genetischer Erosion bedroht sind, sowie von Gemüsesorten, die an sich ohne Wert für den Anbau zu kommerziellen Zwecken sind, aber für den Anbau unter besonderen Bedingungen gezüchtet werden, sowie für das Inverkehrbringen von Saatgut dieser Landsorten und anderer Sorten, ABl. Nr. L 312 vom 27.11.2009 S. 44, geändert durch die Richtlinie 2013/45/EU, ABl. Nr. L 213 vom 8.8.2013 S. 20;
 - 16. Richtlinie 2010/60/EU mit Ausnahmeregelungen für das Inverkehrbringen von Futterpflanzensaatgutmischungen zur Erhaltung der natürlichen Umwelt, ABl. Nr. L 228 vom 31.8.2010 S. 10;
 - 17. Durchführungsrichtlinie 2014/20/EU mit den EU-Klassen für Basispflanzgut und zertifiziertes Pflanzgut von Kartoffeln sowie den für diese Klassen geltenden Anforderungen und Bezeichnungen, ABl. Nr. L 38 vom 07.02.2014 S. 32;
-- 18. Durchführungsrichtlinie 2014/21/EU mit Mindestanforderungen an Vorstufenpflanzgut von Kartoffeln und mit den EU-Klassen für dieses Vorstufenpflanzgut, ABl. Nr. L 38 vom 07.02.2014 S. 39, in der Fassung der Berichtigung ABl. Nr. L 219 vom 25.07.2014 S. 67.
+- 18. Durchführungsrichtlinie 2014/21/EU mit Mindestanforderungen an Vorstufenpflanzgut von Kartoffeln und mit den EU-Klassen für dieses Vorstufenpflanzgut, ABl. Nr. L 38 vom 07.02.2014 S. 39, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2020/177, ABl. Nr. L 41 vom 13.02.2020 S. 1;
+- 19. Verordnung (EG) Nr. 1107/2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates, ABl. Nr. L 309 vom 24.11.2009 S. 1, soweit sie das Inverkehrbringen von Saatgut betrifft;
+- 20. Verordnung (EU) 2018/848 über die ökologische/biologische Produktion und die Kennzeichnung von ökologisch/biologischen Erzeugnissen und zur Aufhebung der Verordnung (EG) Nr. 834/2007, ABl. Nr. L 150 vom 14.06.2018 S. 1, soweit sie das Inverkehrbringen von Saatgut betrifft;
+- 21. Durchführungsrichtlinie (EU) 2019/990 zur Änderung der Liste der Gattungen und Arten in Artikel 2 Absatz 1 Buchstabe b der Richtlinie 2002/55/EG, in Anhang II der Richtlinie 2008/72/EG und im Anhang der Richtlinie 93/61/EWG, ABl. Nr. L 160 vom 18.06.2019 S. 14;
+- 22. Durchführungsrichtlinie (EU) 2020/177 zur Änderung der Richtlinien 66/401/EWG, 66/402/EWG, 68/193/EWG, 2002/55/EG, 2002/56/EG und 2002/57/EG, der Richtlinien 93/49/EWG und 93/61/EWG sowie der Durchführungsrichtlinien 2014/21/EU und 2014/98/EU in Bezug auf Pflanzenschädlinge an Saatgut und anderem Pflanzenvermehrungsmaterial, ABl. Nr. L 41 vom 13.02.2020 S. 1.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40084308","since":"2006-11-15"} -->
@@ -110,6 +114,14 @@ language_status: "official"
 (3) Bei landwirtschaftlichen Arten wird die für das Inverkehrbringen zulässige Gesamtmenge des zertifizierten Saatgutes aller Erhaltungssorten einer Art nicht unter die für 100 Hektar erforderliche Aussaatmenge der betreffenden Art gekürzt.
 (4) Das Bundesamt für Ernährungssicherheit hat im Sorten- und Saatgutblatt die pro Art und Vegetationsperiode für das Inverkehrbringen zulässigen Mengen von Saatgut von Erhaltungssorten zu veröffentlichen. Durchführungsbestimmungen zur Richtlinie 2010/60/EU sind in den Methoden für Saatgut und Sorten festzulegen.
 (5) Das Bundesamt für Ernährungssicherheit hat Mitteilungen an die Europäische Kommission und an die anderen Mitgliedstaaten im Sinne von Art. 8 Abs. 2, Art. 11 Abs. 2, Art. 13 Abs. 2, Art. 20 zweiter Satz und Art. 21 der Richtlinie 2008/62/EG sowie im Sinne von Art. 13 Abs. 2, Art. 33 und Art. 34 der Richtlinie 2009/145/EG zu erstatten.
+
+## § 4b
+<!-- {"label":"§ 4b","id":"NOR40227280","since":"2020-11-11","amended_by":"BGBl. II Nr. 473/2020"} -->
+
+**Pflanzenvermehrungsmaterial aus ökologischem/biologischem heterogenem Material**
+§ 4b. (1) Die Informationen gemäß Art. 13 Abs. 2 der Verordnung (EU) 2018/848 sind vom verantwortlichen Inverkehrbringer vor dem erstmaligen Inverkehrbringen an das Bundesamt für Ernährungssicherheit zu notifizieren. Entspricht das Pflanzenvermehrungsmaterial aus ökologischem/biologischem heterogenem Material den Anforderungen und ist das Inverkehrbringen zulässig, hat das Bundesamt für Ernährungssicherheit dieses in die amtliche Liste einzutragen. Die Eintragung in die amtliche Liste ist gebührenfrei.
+(2) Die Inverkehrbringer haben die Anforderungen an Pflanzenvermehrungsmaterial aus ökologischem/biologischem heterogenem Material gemäß den einschlägigen EU-Rechtsakten, insbesondere bezüglich der Pflanzengesundheit, Kennzeichnung, Verpackung, Aufzeichnung von vorgeschriebenen Informationen und Rückverfolgbarkeit sowie der Erhaltung des Pflanzenvermehrungsmaterials, einzuhalten.
+(3) Die amtliche Kontrolle hinsichtlich des Inverkehrbringens obliegt dem Bundesamt für Ernährungssicherheit.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40084311","since":"2006-11-15"} -->
@@ -296,7 +308,7 @@ Das Bundesamt für Ernährungssicherheit hat den Verfügungsberechtigten auf die
 (7) § 1 Abs. 2 Z 1, Z 4, Z 5, Z 7 und Z 11 in der Fassung der Verordnung BGBl. II Nr. 174/2016 treten am 1. April 2017 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40200206","since":"2018-01-19","amended_by":"BGBl. II Nr. 15/2018"} -->
+<!-- {"label":"Anl. 1","id":"NOR40227279","since":"2020-11-11","amended_by":"BGBl. II Nr. 473/2020"} -->
 
 **Anlage zu § 2 und § 4**
 | 1. | Landwirtschaftliche Arten |
@@ -326,12 +338,12 @@ Das Bundesamt für Ernährungssicherheit hat den Verfügungsberechtigten auf die
 | 1.1.6. | Rispenhirse | Panicum miliaceum L., Panicum miliaceum | Vm, Z1, Z2, H | 15,0 | 0,15 |
 | 1.1.7. | Kanariengras | Phalaris canariensis L., Phalaris canariensis | Vm, Z | 15,0 | 0,15 |
 | 1.1.8. | Roggen | Secale cereale L., Secale cereale | Vm, Z | 200 | 2,00 |
-| 1.1.9. | Sorghum, Mohrenhirse | Sorghum bicolor (L.) Moench, Sorghum bicolor | Vm, Z | 15,0 | 0,15 |
+| 1.1.9. | Sorghum, Mohrenhirse | Sorghum bicolor (L.) Moench subsp. bicolor, Sorghum bicolor ssp. bicolor | Vm, Z | 15,0 | 0,15 |
 | 1.1.10. | Sorghum x Sudangras | Sorghum bicolor (L.) Moench x Sorghum sudanense (Piper) Stapf, Sorghum bicolor x Sorghum sudanense | Vm, Z | 15,0 | 0,15 |
-| 1.1.11. | Sudangras | Sorghum sudanense (Piper) Stapf, Sorghum sudanense | Vm, Z | 15,0 | 0,15 |
-| 1.1.12. | Weizen, Weichweizen | Triticum aestivum L., Triticum aestivum | Vm, Z1, Z2 | 200 | 2,00 |
-| 1.1.13. | Durumweizen, Hartweizen | Triticum durum Desf., Triticum durum | Vm, Z1, Z2 | 100 | 2,00 |
-| 1.1.14. | Dinkel, Spelz | Triticum spelta L., Triticum spelta | Vm, Z1, Z2 | 200 | 2,00 |
+| 1.1.11. | Sudangras | Sorghum bicolor (L.) Moench subsp. drummondii, Sorghum bicolor ssp. drummondii | Vm, Z | 15,0 | 0,15 |
+| 1.1.12. | Weizen, Weichweizen | Triticum aestivum L. subsp. aestivum, Triticum aestivum ssp. aestivum | Vm, Z1, Z2 | 200 | 2,00 |
+| 1.1.13. | Durumweizen, Hartweizen | Triticum turgidum L. subsp. durum (Desf.) Husn., Triticum turgidum ssp. durum | Vm, Z1, Z2 | 100 | 2,00 |
+| 1.1.14. | Dinkel, Spelz | Triticum aestivum L. subsp. spelta (L.) Thell., Triticum aestivum ssp. spelta | Vm, Z1, Z2 | 200 | 2,00 |
 | 1.1.15. | Triticale | x Triticosecale Wittm. ex A. Camus, x Triticosecale | Vm, Z1, Z2 | 200 | 2,00 |
 | 1.1.16. | Mais (ausgenommen Perl-, Puff- [Popcorn], Zucker- und Ziermais) | Zea mays L., Zea mays | Vm, Z | 40 (20*) | 0,4 (0,2*) |
 | *= Erbkomponenten |
@@ -342,9 +354,9 @@ Das Bundesamt für Ernährungssicherheit hat den Verfügungsberechtigten auf die
 | 1.2.1.3. | Weißes Straußgras, Fioringras | Agrostis gigantea Roth, Agrostis gigantea | Vm, Z | 10,0 | 0,10 |
 | 1.2.1.4. | Flechtstraußgras | Agrostis stolonifera L., Agrostis stolonifera | Vm, Z | 10,0 | 0,10 |
 | 1.2.1.5. | Wiesenfuchsschwanz | Alopecurus pratensis L., Alopecurus pratensis | Vm, Z | 10,0 | 0,10 |
-| 1.2.1.6. | Glatthafer | Arrhenatherum elatius (L.) P. Beauv. ex J.Presl K. Presl, Arrhenatherum elatius | Vm, Z | 15,0 | 0,15 |
+| 1.2.1.6. | Glatthafer | Arrhenatherum elatius (L.) P. Beauv. ex J. Presl C. Presl, Arrhenatherum elatius | Vm, Z | 15,0 | 0,15 |
 | 1.2.1.7. | Horntrespe | Bromus catharticus Vahl., Bromus catharticus | Vm, Z | 10,0 | 0,10 |
-| 1.2.1.8. | Alaskatrespe | Bromus sitchensis, Bromus sitchensis | Vm, Z | 10,0 | 0,10 |
+| 1.2.1.8. | Alaskatrespe | Bromus sitchensis Trin., Bromus sitchensis | Vm, Z | 10,0 | 0,10 |
 | 1.2.1.9. | Hundszahngras, Bermudagras | Cynodon dactylon (L.) Pers., Cynodon dactylon | Vm, Z | 10,0 | 0,10 |
 | 1.2.1.10. | Knaulgras | Dactylis glomerata L., Dactylis glomerata | Vm, Z | 10,0 | 0,10 |
 | 1.2.1.11. | Rohrschwingel | Festuca arundinacea Schreber, Festuca arundinacea | Vm, Z | 15,0 | 0,15 |
@@ -356,12 +368,12 @@ Das Bundesamt für Ernährungssicherheit hat den Verfügungsberechtigten auf die
 | 1.2.1.15.1. | Horstrotschwingel | Festuca rubra ssp. commutata L. Festuca rubra ssp. commutata | Vm, Z | 15,0 | 0,15 |
 | 1.2.1.15.2. | Ausläuferrotschwingel | Festuca rubra ssp. genuina L., Festuca rubra ssp. genuina | Vm, Z | 15,0 | 0,15 |
 | 1.2.1.15.3. | Rotschwin-gel mit kurzen Ausläufern | Festuca rubra ssp. trichophylla L., Festuca rubra ssp. trichophylla | Vm, Z | 15,0 | 0,15 |
-| 1.2.1.16. | Raublättriger Schafschwingel | Festuca trachyphylla (Hack.) Krajina, Festuca trachyphylla | Vm, Z | 15,0 | 0,15 |
+| 1.2.1.16. | Raublättriger Schafschwingel | Festuca trachyphylla (Hack.) Hack., Festuca trachyphylla | Vm, Z | 15,0 | 0,15 |
 | 1.2.1.17. | Italienisches Raygras, Welsches Weidelgras | Lolium mulitflorum Lam. ssp. non alternativum, Lolium multiflorum ssp. non alternativum | Vm, Z | 15,0 | 0,15 |
 | 1.2.1.17.1. | Westerwoldisches Raygras, Einjähriges Weidelgras | Lolium multiflorum Lam. ssp. alternativum, Lolium multiflorum ssp. alternativum | Vm, Z | 15,0 | 0,15 |
 | 1.2.1.18. | Englisches Raygras, Deutsches Weidelgras | Lolium perenne L., Lolium perenne | Vm, Z | 15,0 | 0,15 |
 | 1.2.1.19. | Bastardraygras, Bastardweidelgras | Lolium x hybridum Hausskn., Lolium hybridum | Vm, Z | 15,0 | 0,15 |
-| 1.2.1.20. | Glanzgras, Knolliges Glanzgras | Phalaris stenoptera Hackel, included in Phalaris aquatica, Phalaris aquatica | Vm, Z | 10,0 | 0,10 |
+| 1.2.1.20. | Glanzgras, Knolliges Glanzgras | Phalaris aquatica L., Phalaris aquatica | Vm, Z | 10,0 | 0,10 |
 | 1.2.1.21. | Knollentimothe, Zwiebellieschgras | Phleum nodosum L., Phleum nodosum | Vm, Z | 10,0 | 0,10 |
 | 1.2.1.22. | Timothe, Wiesenlieschgras | Phleum pratense L., Phleum pratense | Vm, Z | 10,0 | 0,10 |
 | 1.2.1.23. | Einjährige Rispe | Poa annua L., Poa annua | Vm, Z | 10,0 | 0,10 |
@@ -438,7 +450,7 @@ Das Bundesamt für Ernährungssicherheit hat den Verfügungsberechtigten auf die
 | 1.3.8. | Kümmel | Carum carvi L., Carum carvi | Vm, Z | 10,0 | 0,15 |
 | 1.3.9. | Buchweizen | Fagopyrum esculentum Moench, Fagopyrum esculentum | Vm, Z1, Z2, H | 50,0 | 1,00 |
 | 1.3.10. | Sojabohne | Glycine max (L.) Merr., Glycine max | Vm, Z1, Z2 | 80,0 | 1,00 |
-| 1.3.11. | Baumwolle | Gossypium ssp., Gossypium | Vm, Z1, Z2 | 15,0 | 0,15 |
+| 1.3.11. | Baumwolle | Gossypium spp., Gossypium | Vm, Z1, Z2 | 15,0 | 0,15 |
 | 1.3.12. | Sonnenblume | Helianthus annuus L., Helianthus annuus | Vm, Z | 10,0 | 0,50 |
 | 1.3.13. | Lein | Linum usitatissimum L., Linum usitatissimum | Vm, Z1, Z2, Z3 | 50,0 | 1,00 |
 | 1.3.13.1. | Faserlein | Linum usitatissimum L., Linum usitatissimum | Vm, Z1, Z2, Z3 | 50,0 | 1,00 |
@@ -461,47 +473,60 @@ Das Bundesamt für Ernährungssicherheit hat den Verfügungsberechtigten auf die
 | 2.5. | Schnittlauch | Allium schoenoprasum L., Allium schoenoprasum | Vm, Z, S | 0,50 | 0,10 |
 | 2.6. | Kerbel | Anthriscus cerefolium (L.) Hoffm., Anthriscus cerefolium | Vm, Z, S | 1,50 | 0,20 |
 | 2.7. | Sellerie | Apium graveolens L., Apium graveolens | Vm, Z, S | 0,03 | 0,01 |
+| 2.7.1. | Sellerie | Apium graveolens L., Apium graveolens | Vm, Z, S | 0,03 | 0,01 |
+| 2.7.2. | Knollen-sellerie | Apium graveolens L., Apium graveolens | Vm, Z, S | 0,03 | 0,01 |
 | 2.8. | Spargel | Asparagus officinalis L., Asparagus officinalis | Vm, Z, S | 0,50 | 0,10 |
 | 2.9. | Rote Rübe, Mangold | Beta vulgaris L., Beta vulgaris | Vm, Z, S | 1,50 | 0,50 |
 | 2.9.1. | Rote Rübe | Beta vulgaris L., Beta vulgaris | Vm, Z, S | 1,50 | 0,50 |
-| 2.9.2. | Mangold | Beta vulgaris L., Beta vulgaris | Vm, Z, S | 1,50 | 0,50 |
+| 2.9.2. | Mangold, Blattmangold | Beta vulgaris L., Beta vulgaris | Vm, Z, S | 1,50 | 0,50 |
 | 2.10. | Kohlarten | Brassica oleracea L., Brassica oleracea | Vm, Z, S |
-| 2.10.1. | Karfiol, Blumen-kohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,04 |
+| 2.10.1. | Karfiol, Blumenkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,04 |
 | 2.10.2. | Kohlrabi | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,04 |
-| 2.10.3. | Kraus-kohl, Grünkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
+| 2.10.3. | Krauskohl, Grünkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
 | 2.10.4. | Brokkoli | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
-| 2.10.5. | Weiß-kraut, Weißkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
-| 2.10.6. | Rotkraut, Rotkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
-| 2.10.7. | Wirsing, Wirsing-kohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
+| 2.10.5. | Kraut, Capitata Gruppe | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
+| 2.10.5.1 | Weißkraut, Weißkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
+| 2.10.5.2. | Rotkraut, Rotkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
+| 2.10.6. | Palmkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
+| 2.10.7. | Wirsing, Wirsingkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
 | 2.10.8. | Sprossen-kohl, Rosenkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
-| 2.11. | China-kohl, Stoppel-rübe, Herbst-rübe, Mairübe | Brassica rapa L., Brassica rapa | Vm, Z, S |
+| 2.10.9. | Portugies-ischer Kohl, Tronchuda | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
+| 2.11. | Chinakohl, Stoppelrübe, Herbstrübe, Mairübe | Brassica rapa L., Brassica rapa | Vm, Z, S |
 | 2.11.1. | Chinakohl | Brassica rapa L., Brassica rapa | Vm, Z, S | 0,25 | 0,10 |
-| 2.11.2. | Stoppel-rübe, Herbst-rübe, Mairübe | Brassica rapa L., Brassica rapa | Vm, Z, S | 1,50 | 0,20 |
-| 2.12. | Paprika, Pfefferoni | Capsicum annuum L., Capsicum annuum | Vm, Z, S | 0,03 | 0,01 |
+| 2.11.2. | Stoppelrübe, Herbstrübe, Mairübe | Brassica rapa L., Brassica rapa | Vm, Z, S | 1,50 | 0,20 |
+| 2.12. | Chili, Paprika, Pfefferoni | Capsicum annuum L., Capsicum annuum | Vm, Z, S | 0,03 | 0,01 |
 | 2.13. | Endivie, Winter-endivie | Cichorium endivia L., Cichorium endivia | Vm, Z, S | 0,10 | 0,05 |
 | 2.14. | Zichorie | Cichorium intybus L., Cichorium intybus | Vm, Z, S | 0,10 | 0,05 |
-| 2.14.1. | Gemüse-, Blatt-zichorie | Cichorium intybus L., Cichorium intybus | Vm, Z, S | 0,10 | 0,05 |
-| 2.14.2. | Wurzel-, Industrie- zichorie | Cichorium intybus L., Cichorium intybus | Vm, Z | 0,10 | 0,05 |
+| 2.14.1. | Zichorie | Cichorium intybus L., Cichorium intybus | Vm, Z, S | 0,10 | 0,05 |
+| 2.14.2. | Gemüse-, Blatt-zichorie | Cichorium intybus L., Cichorium intybus | Vm, Z, S | 0,10 | 0,05 |
+| 2.14.3. | Wurzel-, Industrie- zichorie | Cichorium intybus L., Cichorium intybus | Vm, Z | 0,10 | 0,05 |
 | 2.15. | Wasser-melone | Citrullus lanatus (Thunb.) Matsum. et Nakai, Citrullus lanatus | Vm, Z, S | 0,30 | 0,10 |
 | 2.16. | Zuckerme-lone, Melone | Cucumis melo L., Cucumis melo | Vm, Z, S | 0,30 | 0,10 |
 | 2.17. | Gurke | Cucumis sativus L., Cucumis sativus | Vm, Z, S | 0,15 | 0,08 |
+| 2.17.1. | Gurke, Salatgurke | Cucumis sativus L., Cucumis sativus | Vm, Z, S | 0,15 | 0,08 |
+| 2.17.2. | Einlegegurke | Cucumis sativus L., Cucumis sativus | Vm, Z, S | 0,15 | 0,08 |
 | 2.18. | Riesen-kürbis | Cucurbita maxima Duchesne, Cucurbita maxima | Vm, Z, S | 0,30 | 0,10 |
-| 2.19. | Garten-kürbis, Zucchini | Cucurbita pepo L., Cucurbita pepo | Vm, Z, S | 0,30 | 0,10 |
-| 2.19.1. | Ölkürbis, Schalen-loser Kürbis | Cucurbita pepo L., Cucurbita pepo | Vm, Z | 1,00 | 0,10 |
-| 2.20. | Kardonen- Arti-schocke, Cardy, Kardonen-arti-schocke | Cynara cardunculus L., Cynara cardunculus | Vm, Z, S | 3,00 | 0,50 |
+| 2.19. | Garten-kürbis, Zucchini, Patisson | Cucurbita pepo L., Cucurbita pepo | Vm, Z, S | 0,30 | 0,10 |
+| 2.19.1. | Ölkürbis, Schalenloser Kürbis | Cucurbita pepo L., Cucurbita pepo | Vm, Z | 1,00 | 0,10 |
+| 2.20. | Cardy-artischocke, Kardonen-artischocke | Cynara cardunculus L., Cynara cardunculus | Vm, Z, S | 3,00 | 0,50 |
 | 2.21. | Karotte, Möhre | Daucus carota L., Daucus carota | Vm, Z, S | 1,00 | 0,50 |
 | 2.22. | Fenchel | Foeniculum vulgare Mill., Foeniculum vulgare | Vm, Z, S | 1,50 | 0,20 |
 | 2.23. | Salat | Lactuca sativa L., Lactuca sativa | Vm, Z, S | 0,10 | 0,03 |
 | 2.23.1. | Kopfsalat | Lactuca sativa L., Lactuca sativa | Vm, Z, S | 0,10 | 0,03 |
-| 2.23.2. | Schnitt-salat | Lactuca sativa L., Lactuca sativa | Vm, Z, S | 0,10 | 0,03 |
+| 2.23.2. | Schnittsalat | Lactuca sativa L., Lactuca sativa | Vm, Z, S | 0,10 | 0,03 |
 | 2.23.3. | Kochsalat | Lactuca sativa L., Lactuca sativa | Vm, Z, S | 0,10 | 0,03 |
 | 2.24. | Tomate | Solanum lycopersicum L. | Vm, Z, S | 0,03 | 0,01 |
-| 2.25. | Petersilie Hill, | Petroselinum crispum (Mill.) Nyman ex A. W. Petroselinum crispum | Vm, Z, S | 0,50 | 0,10 |
-| 2.26. | Feuer-bohne, Prunkbohne | Phaseolus coccineus L., Phaseolus coccineus | Vm, Z, S | 5,00 | 2,00 |
+| 2.25. | Petersilie | Petroselinum crispum (Mill.) Nyman ex A. W. Hill, Petroselinum crispum | Vm, Z, S | 0,50 | 0,10 |
+| 2.25.1. | Blatt-, Schnitt-petersilie | Petroselinum crispum (Mill.) Nyman ex A. W. Hill, Petroselinum crispum | Vm, Z, S | 0,50 | 0,10 |
+| 2.25.2. | Wurzel-petersilie | Petroselinum crispum (Mill.) Nyman ex A. W. Hill, Petroselinum crispum | Vm, Z, S | 0,50 | 0,10 |
+| 2.26. | Feuerbohne, Prunkbohne | Phaseolus coccineus L., Phaseolus coccineus | Vm, Z, S | 5,00 | 2,00 |
 | 2.27. | Gartenbohne | Phaseolus vulgaris L., Phaseolus vulgaris | Vm, Z, S |
 | 2.27.1. | Buschbohne | Phaseolus vulgaris L., Phaseolus vulgaris | Vm, Z, S | 10,0 | 2,00 |
 | 2.27.2. | Stangen-bohne | Phaseolus vulgaris L., Phaseolus vulgaris | Vm, Z, S | 5,00 | 2,00 |
-| 2.28. | Erbse, Markerbse, Schalerbse, Zuckererbse | Pisum sativum L. (partim), Pisum sativum | Vm, Z, S | 15,0 | 2,00 |
+| 2.28. | Erbse | Pisum sativum L. (partim), Pisum sativum | Vm, Z, S | 15,0 | 2,00 |
+| 2.28.1. | Schalerbse | Pisum sativum L. (partim), Pisum sativum | Vm, Z, S | 15,0 | 2,00 |
+| 2.28.2. | Markerbse | Pisum sativum L. (partim), Pisum sativum | Vm, Z, S | 15,0 | 2,00 |
+| 2.28.3 | Zuckererbse | Pisum sativum L. (partim), Pisum sativum | Vm, Z, S | 15,0 | 2,00 |
 | 2.29. | Radieschen, Rettich | Raphanus sativus L., Raphanus sativus | Vm, Z, S | 5,00 | 2,00 |
 | 2.29.1. | Rettich | Raphanus sativus L., Raphanus sativus | Vm, Z, S | 5,00 | 2,00 |
 | 2.29.2. | Radieschen | Raphanus sativus L., Raphanus sativus | Vm, Z, S | 5,00 | 2,00 |
@@ -511,7 +536,7 @@ Das Bundesamt für Ernährungssicherheit hat den Verfügungsberechtigten auf die
 | 2.33. | Spinat | Spinacia oleracea L., Spinacia oleracea | Vm, Z, S | 10,0 | 2,00 |
 | 2.34. | Feldsalat, Rapunzel | Valerianella locusta (L.) Laterr., Valerianella locusta | Vm, Z, S | 1,00 | 0,10 |
 | 2.35. | Puffbohne, Dicke Bohne | Vicia faba L. (partim), Vicia faba | Vm, Z, S | 15,0 | 2,00 |
-| 2.36. | Zuckermais, Puffmais | Zea mays L. partim), Zea mays | Vm, Z, S | 4 (2*) 0,4 (0,2*) |
-| 2.36.1. | Zuckermais | Zea mays L. (partim), Zea mays | Vm, Z, S | 4 (2*) 0,4 (0,2*) |
-| 2.36.2. | Puffmais | Zea mays L. (partim), Zea mays | Vm, Z, S | 4 (2*) 0,4 (0,2*) |
+| 2.36. | Zuckermais, Puffmais | Zea mays L. partim), Zea mays | Vm, Z, S | 4 (2*) | 0,4 (0,2*) |
+| 2.36.1. | Zuckermais | Zea mays L. (partim), Zea mays | Vm, Z, S | 4 (2*) | 0,4 (0,2*) |
+| 2.36.2. | Puffmais | Zea mays L. (partim), Zea mays | Vm, Z, S | 4 (2*) | 0,4 (0,2*) |
 | *= Erbkomponenten |
