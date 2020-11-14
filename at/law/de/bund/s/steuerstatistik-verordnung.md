@@ -73,9 +73,9 @@ Die Daten der bei den Finanzbehörden seit der Erhebung im Vormonat eingelangten
 - 5. Daten der Umsatzsteuervoranmeldungen: bis 18. des Monats.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40131112","since":"2011-08-10","amended_by":"BGBl. II Nr. 252/2011"} -->
+<!-- {"label":"§ 7","id":"NOR40227325","since":"2020-11-14","amended_by":"BGBl. II Nr. 477/2020"} -->
 
-§ 7. Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz und das Bundesministerium für Wirtschaft, Familie und Jugend haben im Wege des Bundesministeriums für Finanzen die Register- oder Verwaltungsdaten gemäß Anhang, Abschnitt E auf Verlangen der Bundesanstalt bis zum 1. Juli jeden Jahres zu übermitteln.
+§ 7. Das Bundesministerium für Arbeit Familie und Jugend hat im Wege des Bundesministeriums für Finanzen die Register- oder Verwaltungsdaten gemäß Anhang, Abschnitt E auf Verlangen der Bundesanstalt bis zum 1. Juli jeden Jahres zu übermitteln.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40040617","since":"2003-04-24"} -->
@@ -114,8 +114,15 @@ Die Daten der bei den Finanzbehörden seit der Erhebung im Vormonat eingelangten
 - 5. Meldegesetz 1991, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009;
 - 6. Registerzählungsgesetz, BGBl. I Nr. 33/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2009.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR40227327","since":"2020-11-14","amended_by":"BGBl. II Nr. 477/2020"} -->
+
+**Inkrafttreten und Übergangsbestimmungen**
+§ 12. (1) § 1 und § 11, jeweils in der Fassung BGBl. II Nr. 477/2020, treten mit 1. Jänner 2021 in Kraft.
+(2) Der Anhang in der Fassung BGBl. II Nr. 252/2011 ist für Datenübermittlungen vor dem 1. März 2021 anzuwenden.
+
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40131114","since":"2011-08-10","amended_by":"BGBl. II Nr. 252/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40227326","since":"2020-11-14","amended_by":"BGBl. II Nr. 477/2020"} -->
 
 **Anhang**
 **A. Zu erhebende Merkmale für Personen, für die ein Lohnzettel ausgestellt wurde:**
@@ -128,7 +135,7 @@ Person verfügbar ist
 Geschlecht
 Beschäftigungsausmaß
 Soziale Stellung
-Finanzamts- und Steuernummer des Lohnzettelausstellers
+Dienststellen- und Steuernummer des Lohnzettelausstellers
 Beginn und Ende des (Lohn)Zahlungszeitraums
 sowie alle sonstigen im Lohnzettel ausgewiesenen und EDV-mäßig gespeicherten Merkmale
 außer Name, Adresse und Sozialversicherungsnummer
@@ -143,7 +150,7 @@ Rechtsform
 Firmenbuchnummer (falls vorhanden)
 Umsatzsteuer-Identifikationsnummer (falls vorhanden)
 Subjektidentifikationsnummer des Bundesministeriums für Finanzen
-Finanzamts- und Steuernummer (mit Referatsnummer)
+Dienststellen- und Steuernummer (mit Referatsnummer)
 **C. Zu erhebende Merkmale für Personen, für die ein Einkommensteuerbescheid ausgestellt wurde:**
 Alle ausgewiesenen Beträge (Art und Höhe)
 Name
@@ -156,7 +163,7 @@ Familienstand
 Geburtsjahr
 Klassifizierung (d.h. zugehöriger Code) laut ÖNACE
 Subjektidentifikationsnummer des Bundesministeriums für Finanzen
-Finanzamts- und Steuernummer
+Dienststellen- und Steuernummer
 sowie alle sonstigen im Bescheid oder in der Erklärung ausgewiesenen und EDV-mäßig
 gespeicherten Merkmale außer Sozialversicherungsnummer und Branchenkennzeichnung
 **D. Zu erhebende Merkmale für Personen, für die ein Arbeitnehmerveranlagungs-Bescheid ausgestellt wurde:**
@@ -170,7 +177,7 @@ Subjektidentifikationsnummer des Bundesministeriums für Finanzen, falls kein bP
 Person verfügbar ist
 sowie alle sonstigen im Bescheid ausgewiesenen und EDV-mäßig gespeicherten Merkmale
 außer Name, Anrede wie z. B. Titel etc., Adresse, Sozialversicherungsnummer,
-Branchenkennzeichnung und Finanzamts- und Steuernummer
+Branchenkennzeichnung und Dienststellen- und Steuernummer
 **E. Zu erhebende Merkmale für Personen, die eine Transferzahlung bezogen haben:**
 Postleitzahl
 Staatencode (bei ausländischer Postleitzahl)
@@ -190,7 +197,7 @@ Klassifizierung (d.h. zugehöriger Code) laut ÖNACE
 Rechtsform
 Firmenbuchnummer (falls vorhanden)
 Umsatzsteuer-Identifikationsnummer (falls vorhanden)
-Finanzamts- und Steuernummer
+Dienststellen- und Steuernummer
 Subjektidentifikationsnummer des Bundesministeriums für Finanzen
 sowie alle sonstigen im Bescheid oder in der Erklärung ausgewiesenen und EDV-mäßig
 gespeicherten Merkmale außer Branchenkennzeichnung und Bezugskonto II
@@ -205,19 +212,11 @@ Klassifizierung (d.h. zugehöriger Code) laut ÖNACE
 Rechtsform
 Firmenbuchnummer (falls vorhanden)
 Umsatzsteuer-Identifikationsnummer (falls vorhanden)
-Finanzamts- und Steuernummer
+Dienststellen- und Steuernummer
 Subjektidentifikationsnummer des Bundesministeriums für Finanzen
 sowie alle sonstigen im Bescheid oder in der Erklärung ausgewiesenen und EDV-mäßig
 gespeicherten Merkmale außer Branchenkennzeichnung
-**H. Zu erhebende Merkmale für Steuerpflichtige, deren Finanzamts- oder/und Steuernummer sich seit der jeweils vorigen Datenlieferung an die Bundesanstalt Statistik Österreich geändert hat:**
-Nummer des früheren Finanzamts
-Frühere Steuernummer
-Nummer des neuen Finanzamts
-Neue Steuernummer
-Datum der Änderung der Steuernummer (Abtretung)
-Datum der Löschung der alten Steuernummer
-Indikation zur Änderung der Steuernummer
-UID-Nummer (falls vorhanden)
+(Anm.: Anhang H aufgehoben durch Z 6b, BGBl. II Nr. 477/2020)
 **I. Zu erhebende Merkmale für alle zur Abgabe einer Umsatzsteuervoranmeldung Verpflichteten:**
 Alle ausgewiesenen Beträge (Art und Höhe)
 Name
@@ -229,7 +228,7 @@ Klassifizierung (d.h. zugehöriger Code) laut ÖNACE
 Rechtsform
 Firmenbuchnummer (falls vorhanden)
 Umsatzsteuer-Identifikationsnummer
-Finanzamts- und Steuernummer
+Dienststellen- und Steuernummer
 Subjektidentifikationsnummer des Bundesministeriums für Finanzen
 sowie alle sonstigen in der Umsatzsteuervoranmeldung ausgewiesenen und EDV-mäßig
 gespeicherten Merkmale
