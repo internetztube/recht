@@ -13,11 +13,11 @@ language_status: "official"
 # KMU-Förderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40221489","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40227011","since":"2020-11-15","amended_by":"BGBl. I Nr. 116/2020"} -->
 
 **Zielsetzung**
-§ 1. (1) Aufgabe des Bundes nach diesem Bundesgesetz ist es, kleine und mittlere Unternehmen (KMU) durch die im Abs. 2 umschriebenen Förderungsmaßnahmen der Bundesministerin für Digitalisierung und Wirtschaftsstandort bzw. der Bundesministerin für Landwirtschaft, Regionen und Tourismus zu unterstützen.
-(2) Die Förderungsmaßnahmen haben mit dem Ziel, durch eine verstärkte Förderung der KMU das Beschäftigungsvolumen, die Innovationskraft und die Dynamik der Wirtschaft zu erhöhen der Sicherung oder Hebung der Ertragsfähigkeit (Strukturverbesserung) von bestehenden KMU durch Erleichterung von Marktanpassungsmaßnahmen und von Maßnahmen zur Verbesserung der Wettbewerbsfähigkeit sowie der Gründung von wettbewerbsfähigen KMU zu dienen.
+§ 1. (1) Aufgabe des Bundes nach diesem Bundesgesetz ist es, kleine und mittlere Unternehmen (KMU) durch die im Abs. 2 umschriebenen Förderungsmaßnahmen der Bundesministerin für Digitalisierung und Wirtschaftsstandort bzw. der Bundesministerin für Landwirtschaft, Regionen und Tourismus zu unterstützen. Eine weitere Aufgabe des Bundes ist es, die durch die COVID19Krisensituation zum Erliegen gekommene Planung und Durchführung von Veranstaltungen und Kongressen – unabhängig von der Unternehmensgröße des Veranstalters – wieder zu ermöglichen.
+(2) Die Förderungsmaßnahmen haben – mit dem Ziel, durch eine verstärkte Förderung der KMU das Beschäftigungsvolumen, die Innovationskraft und die Dynamik der Wirtschaft zu erhöhen – der Sicherung oder Hebung der Ertragsfähigkeit (Strukturverbesserung) von bestehenden KMU durch Erleichterung von Marktanpassungsmaßnahmen und von Maßnahmen zur Verbesserung der Wettbewerbsfähigkeit sowie der Gründung von wettbewerbsfähigen KMU zu dienen. Förderungsmaßnahmen zugunsten von Veranstaltungen und Kongressen dienen der Belebung der Tourismus- und Freizeitwirtschaft sowie des kulturellen Angebotes, insbesondere im von der COVID-19-Krisensituation besonders betroffenen urbanen Bereich.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40162724","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
@@ -70,17 +70,18 @@ language_status: "official"
 (3) Diese Richtlinien sind im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Aus besonderen in der Eigenart der betreffenden Förderung gelegenen Gründen, insbesondere wegen des Umfanges solcher Richtlinien, kann die Kundmachung auf den Hinweis beschränkt werden, daß Richtlinien erlassen wurden und wo in diese Einsicht genommen werden kann oder wo solche erhältlich sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40221491","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40227012","since":"2020-11-15","amended_by":"BGBl. I Nr. 116/2020"} -->
 
 **Förderungsentscheidung**
-§ 5. (1) Die Entscheidungsbefugnis steht der Bundesministerin für Digitalisierung und Wirtschaftsstandort – in Angelegenheiten der KMU der Tourismus- und Freizeitwirtschaft der Bundesministerin für Landwirtschaft, Regionen und Tourismus – zu, die diese Befugnis in Fällen geringer finanzieller oder sachlicher Bedeutung an die jeweilige Abwicklungsstelle delegieren kann. In diesem Fall entscheidet die Abwicklungsstelle im Namen und auf Rechnung des Bundes. Die Förderungsentscheidung ist von der jeweils zuständigen Bundesministerin oder im Beauftragungsfall von der jeweiligen Abwicklungsstelle dem Förderungswerber in Form eines schriftlichen Förderungsanbotes zu übermitteln. Bietet die AWS eine Haftungsübernahme oder die ÖHT eine Haftungsübernahme und/oder eine Darlehenseinräumung an, so erfolgt dies im eigenen Namen und auf eigene Rechnung.
+§ 5. (1) Die Entscheidungsbefugnis steht der Bundesministerin für Digitalisierung und Wirtschaftsstandort – in Angelegenheiten der KMU der Tourismus- und Freizeitwirtschaft sowie der Veranstaltungen und Kongresse der Bundesministerin für Landwirtschaft, Regionen und Tourismus – zu, die diese Befugnis in Fällen geringer finanzieller oder sachlicher Bedeutung an die jeweilige Abwicklungsstelle delegieren kann. In diesem Fall entscheidet die Abwicklungsstelle im Namen und auf Rechnung des Bundes. Die Förderungsentscheidung ist von der jeweils zuständigen Bundesministerin oder im Beauftragungsfall von der jeweiligen Abwicklungsstelle dem Förderungswerber in Form eines schriftlichen Förderungsanbotes zu übermitteln. Bietet die AWS eine Haftungsübernahme oder die ÖHT eine Haftungsübernahme und/oder eine Darlehenseinräumung an, so erfolgt dies im eigenen Namen und auf eigene Rechnung.
 (2) Zur Sicherung des durch die Förderungsmaßnahme angestrebten Erfolges sind die erforderlichen Auflagen und Bedingungen in das Förderungsanbot aufzunehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12087866","since":"1996-08-21"} -->
+<!-- {"label":"§ 6","id":"NOR40227013","since":"2020-11-15","amended_by":"BGBl. I Nr. 116/2020"} -->
 
 **Förderungsmittel**
-§ 6. Die Mittel für Förderungen nach diesem Bundesgesetz werden nach Maßgabe der jeweiligen bundesfinanzgesetzlichen Ermächtigung aufgebracht.
+§ 6. (1) Die Mittel für Förderungen nach diesem Bundesgesetz werden nach Maßgabe der jeweiligen bundesfinanzgesetzlichen Ermächtigung aufgebracht.
+(2) Förderungsmaßnahmen gemäß § 2 für Veranstaltungen und Kongresse dürfen einen Gesamtbetrag von 300 Millionen Euro nicht übersteigen
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40224099","since":"2020-07-03","amended_by":"BGBl. I Nr. 57/2020"} -->
@@ -111,10 +112,11 @@ language_status: "official"
 § 9. Die Verpflichtung zur Schadloshaltung gemäß § 7 Abs. 1 gilt im Rahmen des in § 7 Abs. 2 vorgesehenen Gesamtobligos für Haftungen, die die AWS vor dem Inkrafttreten dieses Bundesgesetzes übernommen hat, kraft Gesetzes als übernommen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40221493","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 10","id":"NOR40227014","since":"2020-11-15","amended_by":"BGBl. I Nr. 116/2020"} -->
 
 **Schlußbestimmungen**
-§ 10. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern Abs. 2 nicht anderes bestimmt, die Bundesministerin für Digitalisierung und Wirtschaftsstandort – in Angelegenheiten der KMU der Tourismus- und Freizeitwirtschaft die Bundesministerin für Landwirtschaft, Regionen und Tourismus –, hinsichtlich der Verträge gemäß § 3 und der Richtlinien gemäß § 4 diese im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+§ 10. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern Abs. 2 nicht anderes bestimmt, die Bundesministerin für Digitalisierung und Wirtschaftsstandort – in Angelegenheiten der KMU der Tourismus- und Freizeitwirtschaft sowie der Veranstaltungen und Kongresse die Bundesministerin für Landwirtschaft, Regionen und Tourismus –, hinsichtlich der Verträge gemäß § 3 und der Richtlinien gemäß § 4 diese im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+(1a) Die Erlassung von Richtlinien (§ 4) zur Durchführung von Förderungsmaßnahmen gemäß § 1 Abs. 1 letzter Satz und § 1 Abs. 2 letzter Satz in der Fassung des Bundesgesetzblattes BGBl. I Nr. 116/2020 bedarf darüber hinaus des Einvernehmens mit dem Bundesminister für Kunst und Kultur, öffentlichen Dienst und Sport.
 (2) Mit der Vollziehung des § 2 Abs. 2, § 7, des § 8 Abs. 1 und des § 9 ist der Bundesminister für Finanzen, mit der Vollziehung des § 8 Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 (2a) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nicht ausdrücklich etwas anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
 (3) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag, § 9 dieses Bundesgesetzes jedoch mit 1. Jänner 1995 in Kraft.
@@ -127,3 +129,6 @@ language_status: "official"
 (10) § 2 Abs. 2a und Abs. 3, § 7 Abs. 2, § 7a und § 10 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit 1. Juli 2014 in Kraft.
 (11) § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2017 tritt mit 15. Juli 2017 in Kraft.
 (12) § 1 Abs. 1, § 3 Abs. 1, § 5 Abs. 1, § 7 Abs. 2a und § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. § 7a tritt mit dem Ablauf des Tags der Kundmachung außer Kraft. Bestehende aufgrund des § 7a übernommene Bundeshaftungen bleiben unberührt.
+(13) § 1 Abs. 1 und Abs. 2, § 5 Abs. 1, § 6 Abs. 2 sowie § 10 Abs. 1 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2020 treten mit Ablauf des Tages der Kundmachung in Kraft und am 31. Dezember 2021 (Anm. 1) außer Kraft.
+(________________________
+Anm. 1: gemeint ist vermutlich mit Ablauf des 31. Dezember 2021)
