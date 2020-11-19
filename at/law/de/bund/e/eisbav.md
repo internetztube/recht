@@ -414,12 +414,12 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 - 7. den gesicherten Bereich der Gleise nur mit Zustimmung der Sicherungsaufsicht verlassen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40002150","since":"2000-01-01","amended_by":"BGBl. II Nr. 444/1999"} -->
+<!-- {"label":"§ 34","id":"NOR40227372","since":"2020-11-19","amended_by":"BGBl. II Nr. 483/2020"} -->
 
 **Lagerung von Arbeitsmitteln und Arbeitsstoffen**
 § 34. Arbeitgeber haben dafür zu sorgen, daß Arbeitsmittel und Arbeitsstoffe
 - 1. so aufgestellt und gelagert werden, daß sie von bewegten Schienenfahrzeugen oder durch den Fahrtwind nicht erfaßt werden können,
-- 2. in festgelegten sicheren Bereichen gemäß § 25 Abs. 1 Z 4 und in Bedienungsräumen nicht gelagert werden und
+- 2. in festgelegten sicheren Bereichen gemäß gemäß § 25 Z 4 und in Bedienungsräumen nicht gelagert werden und
 - 3. in Sicherheitsräumen nur so und in einem solchen Umfang gelagert werden, daß der Schutz der Arbeitnehmer nicht beeinträchtigt wird.
 
 ## § 35
@@ -429,10 +429,10 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 § 35. Arbeitgeber haben dafür zu sorgen, daß Arbeiten an Weichen erst dann durchgeführt werden, nachdem diese gegen Bewegungen gesichert wurden. Davon ausgenommen sind Arbeiten, die nur durch Umstellen der bewegbaren Teile ausgeführt werden können.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40215608","since":"2019-06-01","amended_by":"BGBl. II Nr. 184/2019"} -->
+<!-- {"label":"§ 36","id":"NOR40227373","since":"2020-11-19","amended_by":"BGBl. II Nr. 483/2020"} -->
 
 **Arbeiten in der Nähe des Gefahrenraumes von Gleisen**
-§ 36. Werden Bauarbeiten in der Nähe des Gefahrenraumes von Gleisen durchgeführt, bei denen Arbeitnehmer und Arbeitsmittel in den Gefahrenraum der Gleise geraten können, so sind die erforderlichen Maßnahmen gemäß §§ 25, 26, 26a, 26b und 32 durchzuführen.
+§ 36. Werden Bauarbeiten in der Nähe des Gefahrenraumes von Gleisen durchgeführt, bei denen Arbeitnehmer und Arbeitsmittel in den Gefahrenraum der Gleise geraten können, so sind die erforderlichen Maßnahmen gemäß §§ 25, 25a, 26, 26a, 26b und 32 durchzuführen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40215609","since":"2019-06-01","amended_by":"BGBl. II Nr. 184/2019"} -->
@@ -609,7 +609,7 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 § 51. Die Bestimmungen des § 14 der Fachkenntnisnachweis-Verordnung, BGBl. II Nr. 13/2007, gelten über die in § 14 Abs. 1 Z 1 der Fachkenntnisnachweis-Verordnung angeführten Ausbildungen hinaus auch für die in §§ 48 und 49 sowie Anhang 1 bis Anhang 3 dieser Verordnung angeführten Ausbildungen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40107228","since":"2009-07-02","amended_by":"BGBl. II Nr. 208/2009"} -->
+<!-- {"label":"§ 52","id":"NOR40227377","since":"2020-11-19","amended_by":"BGBl. II Nr. 483/2020"} -->
 
 **9. Abschnitt**
 **Schlußbestimmungen**
@@ -630,11 +630,11 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (8) Die Bestimmungen der Abs. 1 bis Abs. 7 gelten auch für tunnelähnliche Bauwerke, beispielsweise Kreuzungsbauwerke.
 (9) Die Bestimmungen der Abs. 5 bis Abs. 7 gelten nicht für Straßenbahnen.
 (10) Die Bestimmungen der §§ 43 Abs. 2, 44, 46 Abs. 2, Abs. 3, Abs. 7 und Abs. 11 sowie 47 Abs. 1 letzter Satz und Abs. 3 dieser Verordnung gelten nicht für Arbeitsmittel, für die vor dem 1. Juli 2005 die eisenbahnrechtliche Baugenehmigung gemäß § 36 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde.
-(11) Arbeitnehmer, die vor dem 1. Jänner 2008 nachweislich mit Arbeiten gemäß § 48 Z 1 und Z 2 in der Fassung der Verordnung BGBl. II Nr. 281/2007 beschäftigt wurden, dürfen mit diesen Arbeiten uneingeschränkt ohne Nachweis der Fachkenntnisse weiter beschäftigt werden. Dies gilt jeweils auch im Falle eines Wechsels des Arbeitgebers.
+(11) Arbeitnehmer, die vor dem 1. Jänner 2008 nachweislich mit Arbeiten gemäß § 48 Abs. 1 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 281/2007 beschäftigt wurden, dürfen mit diesen Arbeiten uneingeschränkt ohne Nachweis der Fachkenntnisse weiter beschäftigt werden. Dies gilt jeweils auch im Falle eines Wechsels des Arbeitgebers.
 (12) Bescheide zur Bestellung von Betriebsleitern von Anschlussbahnen gemäß § 48 Abs. 1 Z 3 in der Fassung der Verordnung BGBl. II Nr. 281/2007, die vor dem 1. Jänner 2008 erlassen wurden, bleiben unberührt und gelten als Nachweis der Fachkenntnisse im Sinn dieser Verordnung. Bescheide zur Bestellung von Betriebsleitern von Hauptbahnen, Nebenbahnen und Straßenbahnen gemäß § 48 Abs. 1 Z 3 in der Fassung der Verordnung BGBl. II Nr. 208/2009, die vor dem 1. Jänner 2010 erlassen wurden, bleiben unberührt und gelten als Nachweis der Fachkenntnisse im Sinn dieser Verordnung.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40215612","since":"2019-07-05","amended_by":"BGBl. II Nr. 184/2019"} -->
+<!-- {"label":"§ 53","id":"NOR40227378","since":"2020-11-19","amended_by":"BGBl. II Nr. 483/2020"} -->
 
 **Inkrafttreten**
 § 53. (1) Diese Verordnung tritt mit 1. Jänner 2000 in Kraft.
@@ -644,7 +644,8 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (5) Die Bestimmungen der §§ 26a Abs. 3 und 4, 38 Abs. 5, 39 Abs. 4, 40 Abs. 3, 41 Abs. 4, 41a samt Überschrift und 50 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 156/2011 treten mit Ablauf des Tages ihrer Kundmachung in Kraft, gleichzeitig treten die Bestimmungen der § 6 Abs. 2 zweiter Satz und §§ 7 Abs. 7 sowie 46 Abs. 4 zweiter Satz außer Kraft.
 (6) § 1 Abs. 1 bis 5 und Abs. 7 in der Fassung BGBl. II Nr. 215/2012 tritt mit 1. Juli 2012 in Kraft.
 (7) Die Bestimmungen der §§ 1 Abs. 6a und 9, 4 Abs. 3, 6 Abs. 2, 23 Abs. 3, 24 Abs. 2a, 25a samt Überschrift, 37 Abs. 1, 41a samt Überschrift sowie 46 Abs. 14 in der Fassung BGBl. II Nr. 184/2019 treten mit 1. Juni 2019 in Kraft, gleichzeitig treten die Bestimmungen des § 36 zweiter Satz außer Kraft.
-(8) Die Bestimmungen der §§ 26 und 26a in der Fassung BGBl. II Nr. 184/2019 treten mit 1. Jänner 2021 in Kraft.
+(8) Die Bestimmungen der §§ 26 und 26a in der Fassung BGBl. II Nr. 184/2019 treten mit 1. Jänner 2021 in Kraft. Die Umsetzung der Bestimmungen der §§ 26 und 26a in der Fassung BGBl. II Nr. 184/2019 für Bauarbeiten im Gefahrenraum von Gleisen hat bis spätestens 1. Juni 2021 zu erfolgen.
+(9) Die Bestimmungen der §§ 38 Abs. 1 Z 5, 39 Abs. 1 Z 6 und 41 Abs.1 Z 3 treten mit 1. Jänner 2021 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40091423","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
