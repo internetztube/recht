@@ -145,16 +145,17 @@ Weiters können in der Abfallinformation der Anfallsort angegeben sowie Fotos de
 (2) Ab dem 15. Mai 2013 ist diese Verordnung auf Recyclingholz anzuwenden, das vor dem 15. Mai 2012 als Produkt verwendet worden ist und weiterhin verwendet werden soll.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40205055","since":"2018-07-13","amended_by":"BGBl. II Nr. 178/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40227436","since":"2020-11-21","amended_by":"BGBl. II Nr. 495/2020"} -->
 
 **Inkrafttreten**
 § 10. (1) Diese Verordnung tritt mit 15. Mai 2012 in Kraft.
 (2) In der Fassung der Verordnung BGBl. II Nr. 178/2018 treten in Kraft:
 - 1. § 1 Z 4, § 3 Z 2 und 9, § 7 Abs. 1 und 2, Anhang 2 Kapitel 1.1 und 2.10 mit dem der Kundmachung folgenden Monatsersten,
 - 2. § 4 Abs. 1 bis 5 und § 7 Abs. 3 mit 1. Jänner 2019.
+(3) Der Titel sowie die Anhänge 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 495/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40139364","since":"2012-05-15"} -->
+<!-- {"label":"Anl. 1","id":"NOR40227437","since":"2020-11-21","amended_by":"BGBl. II Nr. 495/2020"} -->
 
 **Anhang 1**
 Es dürfen ausschließlich folgende Abfallarten für das Recycling verwendet werden:
@@ -171,10 +172,12 @@ Es dürfen ausschließlich folgende Abfallarten für das Recycling verwendet wer
 | 17201 | 01 | Holzemballagen und Holzabfälle, nicht verunreinigt | (aus) behandeltes(m) Holz | zB lackiertes oder beschichtetes Holz |
 | 17201 | 02 | Holzemballagen und Holzabfälle, nicht verunreinigt | (aus) nachweislich ausschließlich mechanisch behandeltes(m) Holz |
 | 17201 | 03 | Holzemballagen und Holzabfälle, nicht verunreinigt | (aus) behandeltes(m) Holz, schadstofffrei | zB mit schwermetallfreiem Leinöl behandelt |
+| 17201 | 04 | Holzemballagen und Holzabfälle, nicht verunreinigt | Altholz stofflich | Aus der Quellensortierung (z. B. bei Abfallsammelzentren) oder aus einer nachfolgenden dem Stand der Technik entsprechenden Sortierung stammende Holzabfälle, die für das Recycling geeignet sind. Diese Spezifizierung kann auch Gemische aller drei Spezifizierungen 01 bis 03 umfassen, sofern sie für das Recycling geeignet sind. |
 | 17202 | Bau- und Abbruchholz |
 | 17202 | 01 | Bau- und Abbruchholz | (aus) behandeltes(m) Holz | zB aus lackiertem oder beschichtetem Holz |
 | 17202 | 02 | Bau- und Abbruchholz | (aus) nachweislich ausschließlich mechanisch behandeltes(m) Holz |
 | 17202 | 03 | Bau- und Abbruchholz | (aus) behandeltes(m) Holz, schadstofffrei |
+| 17202 | 04 | Bau- und Abbruchholz | Altholz stofflich | Aus der Quellensortierung (z. B. bei Abfallsammelzentren oder Baustellen) oder aus einer nachfolgenden dem Stand der Technik entsprechenden Sortierung stammende Holzabfälle, die für das Recycling geeignet sind. Diese Gemische können auch alle drei Spezifizierungen 01 bis 03 umfassen, sofern sie für das Recycling geeignet sind. |
 | 17203 | Holzwolle, nicht verunreinigt | Holzwolle aus organisch behandeltem oder verunreinigtem Holz ohne gefahrenrelevante Eigenschaften ist der SN 17218 zuzuordnen; Holzwolle aus anorganisch behandeltem oder verunreinigtem Holz ohne gefahrenrelevante Eigenschaften ist der SN 17212 zuzuordnen |
 | 17218 | Holzabfälle, organisch behandelt (zB ausgehärtete Lacke, organische Beschichtungen) | zB nicht verunreinigte lackierte und organisch beschichtete Holzabfälle (zB Möbel) |
 | 17219 | Recyclingholz, qualitätsgesichert | SN darf nur mit gültigem Beurteilungsnachweis verwendet werden |
@@ -185,7 +188,7 @@ Es dürfen ausschließlich folgende Abfallarten für das Recycling verwendet wer
 | gn gefährlich, nicht ausstufbar |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40205056","since":"2018-08-01","amended_by":"BGBl. II Nr. 178/2018"} -->
+<!-- {"label":"Anl. 2","id":"NOR40227438","since":"2020-11-21","amended_by":"BGBl. II Nr. 495/2020"} -->
 
 **Anhang 2**
 **Vorgaben für Recyclingholz beim Recycling in der Holzwerkstoffindustrie**
@@ -213,24 +216,23 @@ Es dürfen ausschließlich folgende Abfallarten für das Recycling verwendet wer
 | Parameter | Grenzwerte [mg/kg TM] |
 | Median | 80-er Perzentil |
 | As | 1,2 | 1,8 |
-| Pb | 10 1) | 15 1) |
+| Pb | 15 | 23 |
 | Cd | 0,8 | 1,2 |
 | Cr | 10 | 15 |
 | Hg | 0,05 | 0,075 |
 | Zn | 140 | 210 |
-| Cl | 250 1) | 300 1) |
+| Cl | 250 | 300 |
 | F | 15 | 20 |
-| Summe PAK (EPA) | 2 1) | 3 1) |
-| 1) Die Grenzwerte für Pb, Cl und Summe PAK (EPA) sind unter Berücksichtigung der Revisionsklausel gemäß Kapitel 2.10 ab 1. September 2020 einzuhalten. |
 - 1.2 Einhaltung von Grenzwerten
 Die Einhaltung von Grenzwerten ist für jeden Abfall – ausgenommen Abfälle gemäß Kapitel 2.4 – getrennt nach Herkunft und Abfallart zu beurteilen.
 Zur Bestimmung des Medians und des 80-er Perzentils werden die zehn letzten Untersuchungsergebnisse herangezogen. Bei weniger als zehn Analysenergebnissen sind eventuell vorhandene Vorinformationen bis zum Vorliegen von maximal zehn Untersuchungsergebnissen zu berücksichtigen. Sind zu Beginn der Untersuchungen fünf bis neun Analysenergebnisse (inkl. eventuell vorhandener Vorinformationen) vorhanden, sind ebenfalls der Median und das 80-er Perzentil zu bestimmen. Sind weniger als fünf Analysenergebnisse vorhanden (zu Beginn der Untersuchungen), wird abweichend zu den obigen Ausführungen aus den Analysenergebnissen der arithmetische Mittelwert berechnet.
 Diese Werte – angegeben in der Einheit mg/kg TM – werden durch den Recyclingfaktor dividiert. Der Recyclingfaktor1 wird in Abhängigkeit von dem Recyclingholzanteil (gleitender Mittelwert der letzten zwölf Monate) bestimmt (siehe nachfolgende Abbildung). Abweichend dazu erfolgt bei der Berechnung der Beurteilungswerte keine Berücksichtigung des Recyclingfaktors, wenn die Untersuchungen an der Mischung aus Frischholz und Recyclingholz durchgeführt werden (siehe Kapitel 2).
-/Dokumente/Bundesnormen/NOR40205056/image001.png
+/Dokumente/Bundesnormen/NOR40227438/image001.png
 Die so erhaltenen Werte stellen die Beurteilungswerte dar. Der Grenzwert gilt als eingehalten, wenn der Beurteilungswert den Grenzwert nicht überschreitet. Sind weniger als fünf Analysenergebnisse vorhanden (zu Beginn der Untersuchungen), gilt der Grenzwert als eingehalten, wenn der Beurteilungswert den Grenzwert für den Median nicht überschreitet und kein Einzelmessergebnis den Grenzwert für das 80-er Perzentil überschreitet.
 Die Einhaltung der Grenzwerte ist nach jeder Untersuchung eines Loses (im Rahmen der Untersuchung des ersten Loses nach jeder untersuchten Teilmenge) zu überprüfen und die Dokumentation hat im Beurteilungsnachweis (siehe Kapitel 2.7) zu erfolgen. Der aktuelle Beurteilungsnachweis ist vom Übermittlungsdatum bis zum Vorliegen des nächsten Beurteilungsnachweises, längstens aber ein Jahr – ausgenommen Abfälle gemäß Kapitel 2.4 – gültig.
 Überschreitet ein Beurteilungswert den Grenzwert für den Median oder das 80-er Perzentil, so darf das Recyclingholz nicht in dem der Berechnung des Beurteilungswertes zugrunde gelegten Ausmaß zum Recycling in der Holzwerkstoffindustrie verwendet werden, und es ist mit den Untersuchungen des ersten Loses gemäß Kapitel 2.2.1 neu zu beginnen. Die Überschreitung ist der Behörde unverzüglich mitzuteilen.
 Wenn im Rahmen des Prozesses, bei dem der Abfall anfällt, wesentliche Änderungen auftreten, sodass ein Abfallstrom nicht mehr in gleich bleibender Qualität anfällt, ist mit einer Untersuchung entsprechend dem ersten Los gemäß Kapitel 2.2.1 neu zu beginnen.
+Vor einer Berechnung der Beurteilungswerte für den Parameter Chlor können die wasserlöslichen Chloranteile berücksichtigt werden. Dabei werden die wasserlöslichen Chloranteile gemäß Kapitel 2.6 lit. e bestimmt und von den Ergebnissen der Bestimmung von Chlor gemäß ÖNORM EN 15408 abgezogen. Alternativ dazu können auch die Ergebnisse der Bestimmung von Chlor gemäß ÖNORM EN 15408 mit dem Faktor 0,7 multipliziert werden.
 1.3 Berechnung des Medians und des 80-er Perzentils
 Der Median ist derjenige Wert, der die nach ihrer Größe geordnete Wertereihe in zwei gleich große Teile zerlegt. Dh. die Daten werden der Größe nach geordnet, und man betrachtet den Wert in der Mitte der Liste.
 Bei einer geraden Anzahl von Daten wird das arithmetische Mittel der beiden mittleren Werte gebildet. Die so erhaltene Zahl hat die Eigenschaft, dass die Hälfte der Werte darunter, die Hälfte darüber liegt.
@@ -280,6 +282,7 @@ Folgende Bestimmungsverfahren müssen angewendet werden:
 erfolgen.
 - c) Die Bestimmung von Chlor und Fluor muss entsprechend ÖNORM EN 15408 „Feste Sekundärbrennstoffe – Verfahren zur Bestimmung des Gehaltes an Schwefel (S), Chlor (Cl), Fluor (F) und Brom (Br)“, ausgegeben am 1. Mai 2011, erfolgen. Für den Probenaufschluss ist auch die Verbrennung nach Wickbold zulässig.
 - d) Die Bestimmung von PAK muss entsprechend ÖNORM EN 15527 „Charakterisierung von Abfällen – Bestimmung von polycyclischen aromatischen Kohlenwasserstoffen (PAK) in Abfall mittels Gaschromatographie – Massenspektrometrie (GC/MS)“, ausgegeben am 1. September 2008, erfolgen. Abweichend zu Kapitel 2.5 ist dabei zur Erlangung der Prüfprobe eine Verringerung der Korngröße auf 1 mm ausreichend und die Prüfmenge muss erhöht werden.
+- e) Zur Bestimmung der wasserlöslichen Chlorverbindungen werden mindestens 50 g der Prüfprobe (lufttrockene Probe 1 mm) im Verhältnis von 10 l/kg Trockenmasse mit dem Elutionsmittel Reinstwasser in einem vorgereinigten Glasgefäß gemischt. Dieses Gemisch ist anschließend mittels Ultraschallbad ( 20.000 Hz) bei Raumtemperatur für 20 Minuten zu behandeln. Nach dem Absetzen des Feststoffes werden aus der erhaltenen Elutionslösung 10 ml mit einer Spritze entnommen und über einen 0,45 μm Membranfilteraufsatz filtriert. In der so erhaltenen Lösung werden mittels Ionenchromatographie die wasserlöslichen Chlorverbindungen bestimmt.
 Zur Erhebung der Aufschluss- und Analysenqualität müssen bevorzugt zertifizierte Referenzmaterialien verwendet werden. Alternativ können geeignete eigene Kontrollproben verwendet werden, deren Zusammensetzung nach geeigneten Verfahren ermittelt wurden.
 Die Nachweis- und Bestimmungsgrenzen müssen gemäß DIN 32645 „Chemische Analytik – Nachweis-, Erfassungs- und Bestimmungsgrenze unter Wiederholbedingungen – Begriffe, Verfahren, Auswertung“ ermittelt werden. Kommt ein Untersuchungsergebnis unter der Bestimmungsgrenze zu liegen, so muss für die Berechnung der Beurteilungswerte der Wert der halben Bestimmungsgrenze verwendet werden. Kommt ein Untersuchungsergebnis unter der Nachweisgrenze zu liegen, so muss für die Berechnung der Beurteilungswerte der Wert Null verwendet werden.
 Messergebnisse sind auf zwei signifikante Stellen zu runden. Beim Vergleich mit den Grenzwerten darf nicht nochmals gerundet werden.
@@ -329,10 +332,7 @@ Die Einhaltung der Grenzwerte muss gemäß Kapitel 1.1 beurteilt werden.
 Ergeben sich bei den Überprüfungen Abweichungen vom konsensgemäßen Zustand der Anlage zur Erzeugung von Holzwerkstoffen im Sinne dieses Anhangs, so muss dies der Inhaber der Anlage zur Erzeugung von Holzwerkstoffen unverzüglich der Behörde melden.
 Werden die Untersuchungen gemäß Kapitel 2.1 bis 2.6 und 2.8 von einer für die überwiegende Anzahl der Prüfverfahren gemäß ÖVE/ÖNORM EN ISO/IEC 17025 „Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien“, ausgegeben am 1. Jänner 2007, akkreditierten Prüfstelle gemäß der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93, ABl. L 218 vom 13.08.2008 S. 30, durchgeführt, sind die zusätzliche Probenahme und die Analyse von Abfällen sowie die Analyse von Rückstellproben gemäß Kapitel 2.9 b) und c) nicht erforderlich.
 Werden die Untersuchungen gemäß Kapitel 2.1 bis 2.6 und 2.8 von einer externen befugten Fachperson oder Fachanstalt durchgeführt oder werden nur Abfälle gemäß Kapitel 2.4 dem Recycling zugeführt, ist keine externe Prüfung gemäß Kapitel 2.9 erforderlich.
-- 2.10 Revisionsklausel
-Zum Zweck der Revision haben Inhaber von Anlagen zur Erzeugung von Holzwerkstoffen dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bis spätestens 1. September 2019 alle Beurteilungsnachweise für Recyclingholz zu übermitteln. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft überprüft auf Grundlage der Beurteilungsnachweise die Grenzwerte für Pb, Cl und Summe PAK (EPA) gemäß Kapitel 1.1. Auf Basis der Ergebnisse und unter Berücksichtigung der Entwicklung der Quellensortierung, Aufbereitung von Altholz und des Recyclingholzanteiles wird eine allfällig notwendige Anpassung der Grenzwerte Pb, Cl und Summe PAK (EPA) sowie des Recyclinggebotes gemäß § 4 Abs. 1 geprüft und bei Bedarf umgesetzt.
-____________________________________
-1 Rechenformel für die Ermittlung des Recyclingfaktors: Recyclingfaktor = 4 – 3 x Recyclingholzanteil [kg/kg]
+(Anm.: Z 2.10 aufgehoben durch Z 10 BGBl. II Nr. 495/2020).
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40139366","since":"2012-05-15"} -->
