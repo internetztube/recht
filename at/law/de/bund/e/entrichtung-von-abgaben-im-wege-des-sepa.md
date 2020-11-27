@@ -78,7 +78,8 @@ language_status: "official"
 (2) Soweit sich die in dieser Verordnung verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40215537","since":"2019-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40227900","since":"2020-11-27","amended_by":"BGBl. II Nr. 531/2020"} -->
 
 **Inkrafttreten**
-§ 10. Die Verordnung tritt mit 1. Juli 2019 in Kraft.
+§ 10. (1) Die Verordnung tritt mit 1. Juli 2019 in Kraft.
+(2) § 5 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 531/2020 tritt am 1. Jänner 2021 in Kraft.
