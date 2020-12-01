@@ -45,12 +45,6 @@ der in der Anwartschaftsperiode geleisteten Zuschläge (§ 1).
 § 3a. (1) Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 2 BUAG zur Bestreitung des Aufwandes für die Zusatzurlaubsregelung für Schichtarbeit gemäß § 4b BUAG einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für eine Anwartschaftswoche das 2,80fache des um 20% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
 (2) Der Arbeitnehmer erwirbt als Anwartschaft 693,43/1000 der in der Anwartschaftsperiode geleisteten Zuschläge (§ 3a Abs. 1).
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR40123585","since":"2011-01-01"} -->
-
-**Zuschlag – Winterfeiertage**
-§ 4. Der Zuschlag zum Lohn, der gemäß § 13k zur Bestreitung des Aufwands für den Sachbereich der Winterfeiertagsregelung einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für eine Anwartschaftswoche das 1,2fache des um 20% erhöhten kollektivvertraglichen Stundenlohns gemäß § 21a Abs. 3 und 4 BUAG.
-
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40219564","since":"2020-01-01","amended_by":"BGBl. II Nr. 383/2019"} -->
 
