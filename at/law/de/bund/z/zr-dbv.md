@@ -1,0 +1,96 @@
+---
+title: "Zentrale Rufnummern-Datenbank Verordnung"
+short: "ZR-DBV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 535/2020"
+source_id: "20011375"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Zentrale Rufnummern-Datenbank Verordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40227977","since":"2020-12-01"} -->
+
+**1. Abschnitt**
+**Allgemeines**
+**Zweck**
+§ 1. (1) Mit dieser Verordnung wird die Erfassung und Zurverfügungstellung von Daten in Zusammenhang mit der Zuteilung und Nutzung von Rufnummern in einer zentralen Datenbank gemäß § 65 Abs. 9 TKG 2003 festgelegt.
+(2) Zweck dieser Datenbank ist die Sicherstellung einer effizienten Verwaltung von Nummerierungsressourcen und die Darstellung der Nutzungsverhältnisse an Rufnummern. Damit wird die Verbesserung und Vereinfachung des Routings sowie die Beauskunftung von Stamm- und Standortdaten im Sinne des § 98 TKG 2003 unterstützt.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40227978","since":"2020-12-01"} -->
+
+**Begriffsbestimmungen**
+§ 2. Im Sinne dieser Verordnung bedeutet
+- 1. „Rufnummer“: Eine Rufnummer nach der Kommunikationsparameter-, Entgelt- und Mehrwertdiensteverordnung 2009 (KEM-V 2009), BGBl. II Nr. 265/2009;
+- 2. „Kommunikationsnetzbetreiber“: Betreiber eines Kommunikationsnetzes iSd. § 3 Z 4 TKG 2003;
+- 3. „Kommunikationsdienstebetreiber“: Betreiber eines Kommunikationsdienstes iSd. § 3 Z 3 TKG 2003;
+- 4. „aufnehmender Kommunikationsnetzbetreiber“: Jener Kommunikationsnetzbetreiber, der im Falle der Rufnummernübertragung nach dieser als Kommunikationsnetzbetreiber fungiert;
+- 5. „abgebender Kommunikationsnetzbetreiber“: Jener Kommunikationsnetzbetreiber, der im Falle der Rufnummernübertragung vor dieser als Kommunikationsnetzbetreiber fungiert hat;
+- 6. „aufnehmender Kommunikationsdienstebetreiber“: Jener Kommunikationsdienstebetreiber, der im Falle der Rufnummernübertragung nach dieser als Kommunikationsdienstebetreiber fungiert;
+- 7. „abgebender Kommunikationsdienstebetreiber“: Jener Kommunikationsdienstebetreiber, der im Falle der Rufnummernübertragung vor dieser als Kommunikationsdienstebetreiber fungiert hat;
+- 8. „Bescheidinhaber“: Derjenige, dem eine Rufnummer, ein Rufnummernbereich oder ein Rufnummernblock per Bescheid nach § 65 Abs. 3 TKG 2003 zugeteilt wurde oder sein Rechtsnachfolger;
+- 9. „Datenbanknutzer“: Ein Kommunikationsnetz- oder -dienstebetreiber, der Rufnummern der KEM-V 2009 für die Adressierung von Kommunikationsdiensten nutzt oder beabsichtigt zu nutzen und daher Anzeigeverpflichtungen betreffend Rufnummern über die zentrale Datenbank abwickelt sowie ein Kommunikationsnetzbetreiber, der österreichische Rufnummern routet;
+- 10. „Datenbanktransaktion“: Jede Änderung eines Datensatzes aufgrund von Eintragungen durch Datenbanknutzer oder der RTR-GmbH;
+- 11. „Datenbankstand“: Eine aktuelle Darstellung der in der Datenbank erfassten Nutzungsverhältnisse je Rufnummer;
+- 12. „Ankerkommunikationsnetzbetreiber“: Jener Kommunikationsnetzbetreiber, der bei Nutzung der Rufweiterleitungsmethode bei der Zustellung von portierten Rufnummern die Zustellung an den aufnehmenden Kommunikationsnetzbetreiber durchführt;
+- 13. „Ankerkommunikationsdienstebetreiber“: Jener Kommunikationsdienstebetreiber, der im Falle einer Rückübertragung nach § 23 Abs. 1a TKG 2003 als aufnehmender Kommunikationsdienstebetreiber agiert;
+- 14. „Einzelabfragen“: Abfragen, bei denen auf Ebene der Schnittstelle eine technische Einschränkung der Abfragemöglichkeit auf den Datenbankstand zu einer einzelnen Rufnummer erfolgt;
+- 15. „Zusätzliche Routinginformation“: Information zu einer Rufnummer, die vom in der zentralen Datenbank zu dieser Rufnummer als Kommunikationsnetzbetreiber erfassten Betreiber eingetragen wird und die das Routingziel dieser Rufnummer genauer definiert,
+- 16. „Dienstleister“: ein Dienstleister gemäß § 3 Z 8 KEM-V 2009.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40227980","since":"2020-12-01"} -->
+
+**Schnittstelle**
+§ 4. (1) Zur automationsunterstützten Kommunikation mit der zentralen Datenbank und zur Authentifizierung hat die RTR-GmbH eine elektronische Schnittstelle sowie ein Webinterface (in Folge als Schnittstelle bezeichnet) bereitzustellen, die dem jeweiligen Stand der Technik zu entsprechen haben. Weiters hat die RTR-GmbH eine detaillierte Beschreibung der Schnittstelle, Hinweise zu deren Bedienung und der verwendeten Datenformate auf ihrer Webseite zu veröffentlichen.
+(2) Geplante Änderungen, bei denen eine Abwärtskompatibilität der Schnittstelle nicht sichergestellt werden kann, sind mindestens sechs Monate vor Aktivierung von der RTR-GmbH auf deren Webseite zu veröffentlichen. Ausgenommen davon sind notwendige sicherheitsrelevante Anpassungen.
+(3) Alle Änderungen sind über alle in der Datenbank hinterlegten E-Mail-Adressen bekanntzumachen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40227983","since":"2020-12-01"} -->
+
+**Verwendung von Daten durch die RTR-GmbH**
+§ 7. (1) Die RTR-GmbH ist zur Durchführung der ihr übertragenen Aufgaben berechtigt, die in der ZR-DB enthaltenen Daten zu nutzen.
+(2) Zur Hintanhaltung einer missbräuchlichen Verwendung der ZR-DB ist die RTR-GmbH berechtigt, Datenbanktransaktionen und Datenbankabfragen zu analysieren.
+(3) Im Falle einer missbräuchlichen Verwendung der ZR-DB kann die RTR-GmbH geeignete Maßnahmen ergreifen, um die missbräuchliche Verwendung abzustellen. Die RTR-GmbH ist in einem solchen Fall auch berechtigt, die öffentliche Abfragemöglichkeit gemäß § 5 Abs. 1 zu sperren.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40227984","since":"2020-12-01"} -->
+
+**Historische Daten**
+§ 8. (1) Historische Daten betreffend Datenbanktransaktionen stehen für Datenbanknutzer für die vergangenen sechs Monate zur Abfrage bereit.
+(2) Alle historischen Datenbanktransaktionen sind von der RTR-GmbH nach höchstens drei Jahren zu löschen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40227990","since":"2020-12-01"} -->
+
+**4. Abschnitt**
+**Schlussbestimmungen**
+**Einführungsphase**
+§ 14. Zu Testzwecken iSv. § 4 und zur Durchführung der Initialbefüllung kann die RTR-GmbH von den Datenbanknutzern die Übermittlung von Daten einfordern. Diese Datenanforderung einschließlich des zu verwendenden Formats und des konkreten Zeitpunktes der Datenlieferung hat per Bescheid zu erfolgen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40227991","since":"2020-12-01"} -->
+
+**Verweise**
+§ 15. Verweise in dieser Verordnung auf Bundesgesetze oder andere Verordnungen sind als Verweise auf die jeweils geltende Fassung zu verstehen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40227992","since":"2020-12-01"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 16. Sämtliche in dieser Verordnung verwendeten Funktionsbezeichnungen und personenbezogenen Ausdrücke sind geschlechtsneutral zu verstehen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40227993","since":"2020-12-01"} -->
+
+**Inkrafttreten**
+§ 17. (1) Diese Verordnung tritt mit 1. Dezember 2020 in Kraft, sofern im Folgenden nicht anderes bestimmt wird.
+(2) Die §§ 3, 5, 6 sowie 9 bis 11 treten mit 15. September 2021 in Kraft.
+(3) § 12 tritt mit 1. Februar 2022 in Kraft.
+(4) § 13 tritt mit 1. Juli 2022 in Kraft.
