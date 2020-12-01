@@ -13,10 +13,10 @@ language_status: "official"
 # KLRV Universitäten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40191594","since":"2017-03-01"} -->
+<!-- {"label":"§ 1","id":"NOR40227965","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
 
 **Geltungsbereich**
-§ 1. Diese Verordnung gilt für die Kosten- und Leistungsrechnung der Universitäten gemäß § 6 Abs. 1 Universitätsgesetz 2002 – UG, BGBl. I Nr. 120/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 131/2015 und der Universität für Weiterbildung Krems gemäß dem Bundesgesetz über die Universität für Weiterbildung Krems (DUK-Gesetz 2004), BGBl. I Nr. 22/2004, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 45/2014.
+§ 1. Diese Verordnung gilt für die Kosten- und Leistungsrechnung der Universitäten gemäß § 6 Abs. 1 des Universitätsgesetzes 2002 – UG, BGBl. I Nr. 120/2002, in der jeweils geltenden Fassung, und der Universität für Weiterbildung Krems gemäß dem Bundesgesetz über die Universität für Weiterbildung Krems (UWK-Gesetz – UWKG), BGBl. I Nr. 22/2004, in der jeweils geltenden Fassung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40191595","since":"2017-03-01"} -->
@@ -88,12 +88,12 @@ language_status: "official"
 § 8. Als laufende Sachkosten gemäß § 6 Abs. 1 Z 2 sind die zur Erstellung und Erbringung der Leistungen und zur Aufrechterhaltung der Leistungsbereitschaft erforderlichen Kosten anzusetzen, sofern sie nicht anderen Kostenartengruppen zuzuordnen sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40191602","since":"2017-03-01"} -->
+<!-- {"label":"§ 9","id":"NOR40227966","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
 
 § 9. Als Kosten für Mieten und Abschreibungen für Gebäude gemäß § 6 Abs. 1 Z 3 sind anzusetzen:
 - 1. die Aufwendungen gemäß § 11 Abs. 2 Z 12 Spiegelstrich 7 (Mieten Gebäude) Univ. RechnungsabschlussVO,
 - 2. die Aufwendungen gemäß § 3 Z 7 Univ. RechnungsabschlussVO mit den auf Gebäude, Einbauten auf fremdem Grund und geringwertige Wirtschaftsgüter für Gebäudeausstattung entfallenden Abschreibungen,
-- 3. die Aufwendungen gemäß § 11 Abs. 2 Z 12 Spiegelstrich 8 (sonstige Miet-, Leasing- und Lizenzgebühren) Univ. RechnungsabschlussVO, sofern sie durch die Nutzung von Gebäuden verursacht werden, sowie
+- 3. die Aufwendungen gemäß § 11 Abs. 2 Z 12 Spiegelstrich 8 (sonstige Miet-, Leasing- und Lizenzgebühren) Univ. RechnungsabschlussVO, sofern sie durch die langfristige Nutzung von Gebäuden verursacht werden, sowie
 - 4. Aufwendungen gemäß § 4 Abs. 3, sofern sie durch die Nutzung von Gebäuden verursacht werden.
 Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der Abrechnungsperiode, können entsprechende Zusatz- und Anderskosten angesetzt werden.
 
@@ -178,14 +178,14 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
   - c) § 7 Abs. 1 Z 1 (Professoren/innen).
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40216555","since":"2019-07-20","amended_by":"BGBl. II Nr. 216/2019"} -->
+<!-- {"label":"§ 18","id":"NOR40227967","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
 
 § 18. (1) Bei der Verrechnung von Kostenträgergemeinkosten sind die folgenden Mindeststandards einzuhalten:
 - 1. Die Personalkosten der Mitarbeiterinnen und Mitarbeiter, die eine Leistungszeitschätzung gemäß § 20 durchzuführen haben, sind anhand der mit Jahresvollzeitäquivalenten bewerteten Leistungszeitanteile auf die Kostenträger zu verteilen. Die Verteilung hat getrennt nach Personalkategorien gemäß § 7 Abs. 1 zu erfolgen.
 - 2. Die Kosten gemäß § 6 Abs. 1 Z 1, die nicht gemäß Z 1 zu verrechnen sind, die Kosten gemäß § 6 Abs. 1 Z 2 und 5 sowie die Kosten gemäß § 6 Abs. 2 sind anhand der Summe der mit Jahresvollzeitäquivalenten bewerteten Leistungszeitanteile der Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 5 umzulegen. Zur Ermittlung der Jahresvollzeitäquivalente sind sowohl die Ergebnisse der Leistungszeitschätzung gemäß § 20 als auch die direkt zuordenbaren Leistungszeitanteile zu berücksichtigen. Die Anwendung abweichender Methoden bzw. Umlageschlüssel bleibt den Universitäten unbenommen, sofern dadurch verursachungsgerechtere Ergebnisse erzielt werden können.
 - 3. Zur Ermittlung der Jahresvollzeitäquivalente gemäß Z 1 und 2 sind die Leistungszeitanteile mit dem Beschäftigungsausmaß pro Mitarbeiterin und Mitarbeiter in Prozent einer Vollzeitbeschäftigung gemäß Z 2.14 der Anlage 9 UHSBV zu gewichten. Die Jahresvollzeitäquivalente für die Leistungen gemäß § 16 Abs. 2 sind zumindest auf Ebene der Organisationseinheit gemäß § 20 Abs. 5 bzw. § 32 UG zu ermitteln. Ist eine Organisationseinheit mehreren KLR-Disziplinengruppen zuzuordnen, sind die Jahresvollzeitäquivalente je KLR-Disziplinengruppe zu ermitteln.
 (2) Bei der Verrechnung der Gebäudekosten gemäß § 6 Abs. 1 Z 3 und 4 sind die folgenden Standards einzuhalten:
-- 1. Die Kosten gemäß § 6 Abs. 1 Z 3 sind zumindest anhand der in Anlage 1 definierten Raumkategorien und Gewichtungsfaktoren unter Heranziehung der gemäß § 25 UHSBV gemeldeten Raumdaten des Rechnungsjahres zu verrechnen. Es steht den Universitäten jedoch frei, die Raumkategorien weiter zu untergliedern und/oder abweichende Gewichtungsfaktoren festzulegen, sofern dadurch eine verursachungsgerechtere Verteilung der Kosten erzielt werden kann. Die verwendeten Raumkategorien und Gewichtungsfaktoren sind in angemessener und nachvollziehbarer Form zu dokumentieren.
+- 1. Die Kosten gemäß § 6 Abs. 1 Z 3 sind zumindest anhand der in Anlage 1 definierten Raumkategorien und Gewichtungsfaktoren unter Heranziehung der gemäß § 25 UHSBV gemeldeten Jahresdurchschnittswerte der Raumdaten des Rechnungsjahres zu verrechnen. Es steht den Universitäten jedoch frei, die Raumkategorien weiter zu untergliedern und/oder abweichende Gewichtungsfaktoren festzulegen, sofern dadurch eine verursachungsgerechtere Verteilung der Kosten erzielt werden kann. Die verwendeten Raumkategorien und Gewichtungsfaktoren sind in angemessener und nachvollziehbarer Form zu dokumentieren.
 - 2. Die auf den Hauptkostenstellen ausgewiesenen Kosten gemäß § 6 Abs. 1 Z 3 sind nach den Regelungen gemäß Abs. 1 Z 2 und 3 auf die Kostenträger zu verrechnen. Die Kosten gemäß § 6 Abs. 1 Z 4 sind im Verhältnis der verrechneten Kosten gemäß § 6 Abs. 1 Z 3 auf die Kostenstellen und Kostenträger zu verrechnen. Es steht den Universitäten jedoch frei, eine abweichende Verrechnung durchzuführen, sofern dadurch eine verursachungsgerechtere Verteilung der Kosten erzielt werden kann.
 - 3. Die Kostenarten gemäß § 6 Abs. 1 Z 3 und 4 müssen bei der Verrechnung über die einzelnen Verrechnungsstufen erhalten bleiben.
 - 4. Auf den Kostenträgern gemäß § 16 Abs. 2 sind die Kosten gemäß § 6 Abs. 1 Z 3 auch als Normkosten gemäß Anlage 1 auf Ebene der Kostenträger auszuweisen. Die Umwertung zu Normkosten kann unmittelbar auf Ebene der Kostenträger erfolgen, sofern sichergestellt wird, dass dabei die gleichen Ergebnisse erzielt werden wie bei einer stufenweisen Verrechnung der Normkosten unter Anwendung der Raumkategorien und Gewichtungsfaktoren gemäß Anlage 1.
@@ -196,10 +196,10 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 § 19. Die auf dem Kostenträger gemäß § 16 Abs. 2 Z 11 ausgewiesenen Kosten sind gemäß den Regelungen der §§ 17 Abs. 1 und 2 sowie 18 auf die Kostenträger gemäß § 16 Abs. 2 Z 1 bis 9 zu verrechnen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40214061","since":"2019-03-01","amended_by":"BGBl. II Nr. 104/2019"} -->
+<!-- {"label":"§ 20","id":"NOR40227968","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
 
 § 20. (1) Leistungszeitanteile zur Erbringung der Leistungen gemäß § 16 Abs. 2 sind grundsätzlich zu schätzen, sofern die Kosten der einzelnen Mitarbeiterinnen und Mitarbeiter nicht direkt einer Leistung gemäß § 16 Abs. 2 zugeordnet werden können.
-(2) Eine Schätzung der Leistungszeitanteile ist grundsätzlich für die Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 4 durchzuführen. Ausgenommen davon sind Mitarbeiterinnen und Mitarbeiter der Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 4, die überwiegend in der Verwaltung tätig sind. Eine Schätzung der Leistungszeitanteile für einzelne Mitarbeiterinnen und Mitarbeiter des allgemeinen Personals (§ 7 Abs. 1 Z 5) ist nur dann vorzunehmen, wenn diese überwiegend direkt für die Erbringung von Leistungen gemäß § 16 Abs. 2 eingesetzt werden.
+(2) Eine Schätzung der Leistungszeitanteile ist grundsätzlich für die Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 4 durchzuführen. Ausgenommen davon sind Mitarbeiterinnen und Mitarbeiter der Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 4, die überwiegend in der Verwaltung tätig sind.
 (3) Zur Schätzung der Leistungszeitanteile für die Leistungen gemäß § 16 Abs. 2 ist die prozentuelle Aufteilung der effektiv bezahlten Gesamtarbeitszeit pro Mitarbeiterin und Mitarbeiter zumindest auf die Leistungen Forschung und Entwicklung, Lehre und Ausbildung, Verwaltung und sonstige Tätigkeiten entsprechend Anlage 2 Punkt 3.6. der Verordnung über Statistiken betreffend Forschung und experimentelle Entwicklung (FE-Statistik-Verordnung), BGBl. II Nr. 396/2003, in der jeweils geltenden Fassung zu erheben. Die auf Tätigkeiten der Entwicklung und Erschließung der Künste entfallenden Leistungszeitanteile sind für die Zwecke der Erhebung dem Leistungszeitanteil für Forschung und Entwicklung hinzuzuzählen. Die Medizinischen Universitäten bzw. die Universitäten, an denen eine Medizinische Fakultät eingerichtet ist, haben zusätzlich die prozentuellen Leistungszeitanteile für Patientinnen- und Patientenversorgung zu erheben. Die Erhebung der Leistungszeitanteile hat durch die Mitarbeiterinnen und Mitarbeiter oder die Leiterinnen und Leiter der Organisationseinheiten gemäß § 20 Abs. 5 bzw. § 32 UG zu erfolgen. Die prozentuellen Leistungszeitanteile sind jedes zweite Kalenderjahr in Übereinstimmung mit § 3 FE-Statistik-Verordnung als Jahresmittelwert auf Basis des Kalenderjahres zu erheben.
 (4) Die gemäß Abs. 3 erhobenen Leistungszeitanteile für Verwaltung sind sachgemäß – zumindest aliquot – auf die übrigen gemäß Abs. 3 erhobenen Leistungszeitanteile aufzuteilen.
 (5) Die gemäß Abs. 3 erhobenen Leistungszeitanteile für sonstige Tätigkeiten sind grundsätzlich dem Leistungszeitanteil für Forschung und Entwicklung/EEK zuzurechnen. Umfassen die sonstigen Tätigkeiten auch Leistungen gemäß § 16 Abs. 2 Z 8 (sonstige wirtschaftliche Leistungen) und 9 (sonstige nichtwirtschaftliche Leistungen), sind die Leistungszeitanteile entsprechend aufzuteilen.
@@ -215,11 +215,11 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 § 21. Die Kosten der Lehre sind zumindest auf jene KLR-Disziplinengruppen gemäß Anlage 2 zu verrechnen, für die sie abgehalten wird. Die Aufteilung der Kosten von Lehrveranstaltungen, die für mehrere KLR-Disziplinengruppen angeboten werden, erfolgt anhand der positiv und negativ abgelegten Prüfungen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40216556","since":"2019-07-20","amended_by":"BGBl. II Nr. 216/2019"} -->
+<!-- {"label":"§ 22","id":"NOR40227969","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
 
 **Drittinformationspflicht – Berichtswesen**
 § 22. (1) Die für die Kostenträger gemäß § 16 ermittelten Kosten und Erlöse des Rechnungsjahres sind von jeder Universität als Rohdaten jährlich bis zum 31. August des Folgejahres im Wege einer Schnittstelle an die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung zu übermitteln. Dies betrifft auch die Kosten und Erlöse des Kostenträgers gemäß § 16 Abs. 2 Z 11 vor der Verrechnung der Kosten gemäß § 19 auf die Kostenträger gemäß § 16 Abs. 2 Z 1 bis 9. Die Darstellung und Übermittlung der Daten hat den Vorgaben des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft zu entsprechen (Datenstruktur). Die Kostenarten sind dabei pro Kostenträger gemäß § 17 zu gliedern und zu berichten. Eine Ausnahme stellen die Kosten der Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 2 dar; sie sind zu einer Kostenart zusammenzufassen.
-(2) Die gemäß Abs. 1 übermittelten Rohdaten aller Universitäten werden vom Bundesministerium für Wissenschaft, Forschung und Wirtschaft den Universitäten über das hochschulstatistische Informationssystem unidata zur Verfügung gestellt.
+(2) Die gemäß Abs. 1 übermittelten Rohdaten aller Universitäten werden vom Bundesministerium für Bildung, Wissenschaft und Forschung den Universitäten über das hochschulstatistische Informationssystem unidata zur Verfügung gestellt.
 (3) Aus den Rohdaten gemäß Abs. 1 sind von der Universität folgende Kennzahlen zu generieren und als Datenbedarfskennzahlen „1.4 Kosten der Lehre in Euro“ und „1.5 Kosten der Forschung und Entwicklung/EEK in Euro“ gemäß § 14 Abs. 1 der Verordnung über die Wissensbilanz (Wissensbilanz-Verordnung 2016 – WBV 2016), BGBl. II Nr. 97/2016, in der jeweils geltenden Fassung im Wege der Schnittstelle gemäß § 9 WBV 2016 jährlich bis 31. August des Folgejahres zu übermitteln:
 | 1. | Kosten der Lehre in Euro [pro Universität, pro KLR-Disziplinengruppe] (nach Zählkategorie) |
 | 2. | Kosten der Forschung und Entwicklung/EEK in Euro [pro Universität, pro KLR-Disziplinengruppe] (nach Zählkategorie) |
@@ -234,26 +234,26 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 | Zählkategorie | – Kosten absolut – Kosten je prüfungsaktivem Studium – Kosten je Studienabschluss |
 | 2. Kosten der Forschung und Entwicklung/EEK in Euro [pro Universität, pro KLR-Disziplinengruppe] (nach Zählkategorie) |
 | Zeitraum | Rechnungsjahr (1. Jänner – 31. Dezember) |
-| Kosten | Die Gesamtsumme der Kosten gemäß § 4 für Leistungen gemäß § 16 Abs. 2 Z 2 bis Z 4. Für die Kosten gemäß § 6 Abs. 1 Z 3 sind Normkosten gemäß Anlage 1 anzusetzen. |
+| Kosten | Die Gesamtsumme der Kosten gemäß § 4 für Leistungen gemäß § 16 Abs. 2 Z 2 bis Z 5. Für die Kosten gemäß § 6 Abs. 1 Z 3 sind Normkosten gemäß Anlage 1 anzusetzen. |
 | KLR-Disziplinengruppen | an der Universität vorhandene KLR-Disziplinengruppen gemäß Anlage 2 |
 | Personalkategorie | Summe der Jahresvollzeitäquivalente der Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 2 (Professor/innen und Äquivalente) |
 | Zählkategorie | – Kosten absolut – Kosten je Professor/in und Äquivalent |
-Die Darstellung und Übermittlung der Kennzahlen hat den Vorgaben des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft zu entsprechen (Berichtsstruktur). Die Kennzahlen werden von der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft pro Universität über das hochschulstatistische Informationssystem unidata veröffentlicht.
-(5) Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann aggregierte Ergebnisse der Kostenträgerrechnung veröffentlichen. Darunter werden Ergebnisse verstanden, die zwar Aussagen über die Kostenstruktur der Universitäten insgesamt bzw. von Gruppen von Universitäten, nicht aber über die Kosten einzelner Universitäten zulassen.
-(6) Die Universitäten sind darüber hinaus verpflichtet, der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft gemäß § 16 Abs. 6 UG anlassbezogen weitere für die Planung und Steuerung relevante Daten aus der Kosten- und Leistungsrechnung zur Verfügung zu stellen. Für Daten zu den Personalkosten ist § 17 Abs. 4 anzuwenden.
+Die Darstellung und Übermittlung der Kennzahlen hat den Vorgaben des Bundesministeriums für Bildung, Wissenschaft und Forschung zu entsprechen (Berichtsstruktur). Die Kennzahlen werden von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung pro Universität über das hochschulstatistische Informationssystem unidata veröffentlicht.
+(5) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung kann aggregierte Ergebnisse der Kostenträgerrechnung veröffentlichen. Darunter werden Ergebnisse verstanden, die zwar Aussagen über die Kostenstruktur der Universitäten insgesamt bzw. von Gruppen von Universitäten, nicht aber über die Kosten einzelner Universitäten zulassen.
+(6) Die Universitäten sind darüber hinaus verpflichtet, der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung gemäß § 16 Abs. 6 UG anlassbezogen weitere für die Planung und Steuerung relevante Daten aus der Kosten- und Leistungsrechnung zur Verfügung zu stellen. Für Daten zu den Personalkosten ist § 17 Abs. 4 anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40191616","since":"2017-03-01"} -->
+<!-- {"label":"§ 23","id":"NOR40227970","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
 
 **Prüfung**
 § 23. Die Kosten- und Leistungsrechnung ist nach Maßgabe der folgenden Bestimmungen von einer unabhängigen beeideten Wirtschaftsprüferin oder einem Wirtschaftsprüfer oder einer Wirtschaftsprüfungsgesellschaft zu prüfen:
 - 1. Die Prüfung ist eine Überprüfung der Prozesse der Kosten- und Leistungsrechnung. Es ist zu prüfen, ob die methodischen und organisatorischen Voraussetzungen für eine funktionsfähige Kosten- und Leistungsrechnung im Sinne dieser Verordnung bestehen, insbesondere hinsichtlich der Erhebung und Zuordnung der Leistungszeitanteile gemäß § 20, der Mindeststandards zur Verrechnung der Kostenträgergemeinkosten gemäß § 18 Abs. 1 sowie der Regelungen zu den Gebäudekosten gemäß § 18 Abs. 2.
-- 2. Die Beauftragung der Wirtschaftsprüferin oder des Wirtschaftsprüfers oder der Wirtschaftsprüfungsgesellschaft erfolgt durch das Rektorat. Der Prüfbericht ist dem Rektorat vorzulegen und von diesem bis zum 31. August des dem Rechnungsjahr nachfolgenden Jahres der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft zu übermitteln.
+- 2. Die Beauftragung der Wirtschaftsprüferin oder des Wirtschaftsprüfers oder der Wirtschaftsprüfungsgesellschaft erfolgt durch das Rektorat. Der Prüfbericht ist dem Rektorat vorzulegen und von diesem bis zum 31. August des dem Rechnungsjahr nachfolgenden Jahres der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zu übermitteln.
 - 3. Insoweit die Prüfung der Kosten- und Leistungsrechnung auf Sachverhalten aufbaut, die im Rechnungsabschluss erfasst und somit Inhalt der Prüfung gemäß § 14 Univ. RechnungsabschlussVO sind, darf die oder der mit der Prüfung der Kosten- und Leistungsrechnung betraute Wirtschaftsprüferin oder Wirtschaftsprüfer bzw. die Wirtschaftsprüfungsgesellschaft auf die Richtigkeit dieser Information vertrauen, sofern ihr oder ihm keine abweichenden Informationen bekannt sind.
 - 4. Prüfungen gemäß dieser Bestimmung sind in einem Abstand von jeweils drei Jahren durchzuführen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40214063","since":"2019-04-27","amended_by":"BGBl. II Nr. 104/2019"} -->
+<!-- {"label":"§ 24","id":"NOR40227971","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 24. (1) Diese Verordnung tritt – mit Ausnahme des § 20 Abs. 8 – mit 1. März 2017 in Kraft.
@@ -264,9 +264,10 @@ Die Darstellung und Übermittlung der Kennzahlen hat den Vorgaben des Bundesmini
 (6) Die Lieferung der Rohdaten gemäß § 22 Abs. 1 sowie die Übermittlung der Kennzahlen gemäß § 22 Abs. 3 hat erstmals für das Rechnungsjahr 2020 zu erfolgen. Die Rohdaten gemäß § 22 Abs. 2 werden den Universitäten erstmalig für das Rechnungsjahr 2020 zur Verfügung gestellt. Die erstmalige Veröffentlichung der Kennzahlen über das hochschulstatistische Informationssystem unidata erfolgt für das Rechnungsjahr 2021.
 (7) Die ersten beiden Prüfungen gemäß § 23 haben für die Rechnungsjahre 2020 und 2021 zu erfolgen.
 (8) Die Normkosten pro Quadratmeter der Raumkategorien mit Gewichtungsfaktor 1 gemäß Anlage 1 werden für die Rechnungsjahre 2020 und 2021 auf Basis der gemäß § 15 Univ. RechnungsabschlussVO im Mitteilungsblatt kundgemachten Daten der Gewinn- und Verlustrechnung sowie der ergänzenden Angaben und Erläuterungen für die Rechnungsjahre 2018 und 2019 gemäß Anlage 1 berechnet.
+(9) § 1, § 9 Z 3, § 18 Abs. 2 Z 1 erster Satz, § 20 Abs. 2, § 22 Abs. 2, Abs. 4 Schlussteil, Abs. 5 und 6, § 23 Z 2 sowie Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 533/2020 treten mit 1. Dezember 2020 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40216557","since":"2019-07-20","amended_by":"BGBl. II Nr. 216/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40227972","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
 
 **Anlage 1**
 **zu § 18 Abs. 2**
@@ -282,144 +283,368 @@ Die Darstellung und Übermittlung der Kennzahlen hat den Vorgaben des Bundesmini
 | 7 | Sonstige Nutzung (Sanitär, Garderoben, Abstellräume) | 1 |
 Ein separater Ausweis der Kosten für Flächen der Raumkategorie 7 ist nur notwendig, sofern diese den Leistungen gemäß § 16 direkt zuordenbar sind. Andernfalls kann eine Aufteilung der Gesamtkosten gemäß § 6 Abs. 1 Z 3 auf die Raumkategorien 1 bis 6 erfolgen.
 **Berechnung der Normkosten**
-Die Normkosten pro Quadratmeter pro Jahr für das laufende Rechnungsjahr der Kategorien mit Gewichtungsfaktor 1 werden jährlich bis spätestens 15. November des vorangegangenen Jahres von der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft festgesetzt und über das hochschulstatistische Informationssystem unidata veröffentlicht.
+Die Normkosten pro Quadratmeter pro Jahr für das laufende Rechnungsjahr der Kategorien mit Gewichtungsfaktor 1 werden jährlich bis spätestens 15. November des vorangegangenen Jahres von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung festgesetzt und über das hochschulstatistische Informationssystem unidata veröffentlicht.
 Die veröffentlichten Normkosten ergeben sich aus der Summe der indexangepassten Kosten der österreichischen Universitäten gemäß § 6 Abs. 1 Z 3 des vorvorangegangenen Rechnungsjahres dividiert durch die Summe der gewichteten Nutzflächen der Raumkategorien 1 bis 6 des vorvorangegangenen Rechnungsjahres.
 Die Indexanpassung erfolgt unter Heranziehung der jährlich im September durch das Österreichische Wirtschaftsforschungsinstitut veröffentlichten VPI-Prognosewerte.
 Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß § 6 Abs. 1 Z 3 der Universität für Weiterbildung Krems und der Medizinischen Universitäten sowie der an Universitäten eingerichteten Medizinischen Fakultäten außer Ansatz.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40214064","since":"2019-03-01","amended_by":"BGBl. II Nr. 104/2019"} -->
+<!-- {"label":"Anl. 2","id":"NOR40227973","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
 
 **Anlage 2**
 **zu § 16 Abs. 2**
-| ISCED-F-2013 | KLR-Disziplinengruppe |
-| 0110 | Pädagogik nicht näher definiert | 1 | Erziehungswissenschaften |
-| 0111 | Erziehungswissenschaft | 1 | Erziehungswissenschaften |
-| 0112 | Ausbildung von Lehrkräften für den vorschulischen Bereich | 1 | Erziehungswissenschaften |
-| 0113 | Ausbildung von Lehrkräften ohne Fachspezialisierung | 1 | Erziehungswissenschaften |
-| 0114 | Ausbildung von Lehrkräften mit Fachspezialisierung | Zuordnung gemäß Fußnote**) |
-| 0119 | Pädagogik nicht andernorts definiert | 1 | Erziehungswissenschaften |
-| 0188 | Interdisziplinäre Programme mit Schwerpunkt Pädagogik | 1 | Erziehungswissenschaften |
-| 0200 | Geisteswissenschaften und Künste nicht näher definiert | 2 | Bildende Kunst, Design |
-| 0210 | Künste nicht näher definiert | 2 | Bildende Kunst, Design |
-| 0211 | Audiovisuelle Techniken und Medienproduktion | 2 | Bildende Kunst, Design |
-| 0212 | Mode, Innenarchitektur und industrielles Design | 2 | Bildende Kunst, Design |
-| 0213 | Bildende Kunst | 2 | Bildende Kunst, Design |
-| 0214 | Kunsthandwerk | 2 | Bildende Kunst, Design |
-| 0215 | Musik und darstellende Kunst | 3 | Darstellende Kunst, Musik |
-| 0219 | Künste nicht andernorts klassifiziert | 2 | Bildende Kunst, Design |
-| 0220 | Geisteswissenschaften (ohne Sprachen) nicht näher definiert | 4 | Geisteswissenschaften |
-| 0221 | Religion und Theologie | 4 | Geisteswissenschaften |
-| 0222 | Geschichte und Archäologie | 4 | Geisteswissenschaften |
-| 0223 | Philosophie und Ethik | 4 | Geisteswissenschaften |
-| 0229 | Geisteswissenschaften (ohne Sprachen) nicht andernorts klassifiziert | 4 | Geisteswissenschaften |
-| 0230 | Sprachen nicht näher definiert | 5 | Sprachwissenschaften |
-| 0231 | Spracherwerb | 5 | Sprachwissenschaften |
-| 0232 | Literatur und Linguistik | 4 | Geisteswissenschaften |
-| 0239 | Sprachen nicht andernorts klassifiziert | 5 | Sprachwissenschaften |
-| 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 4 | Geisteswissenschaften |
-| 0299 | Geisteswissenschaften und Künste nicht andernorts klassifiziert | 4 | Geisteswissenschaften |
-| 0300 | Sozialwissenschaften, Journalismus und Informationswesen nicht näher definiert | 6 | Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
-| 0310 | Sozial- und Verhaltenswissenschaften nicht näher definiert | 6 | Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
-| 0311 | Volkswirtschaftslehre | 8 | Wirtschaft und Verwaltung |
-| 0312 | Politikwissenschaft und politische Bildung | 6 | Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
-| 0313 | Psychologie | 7 | Psychologie |
-| 0314 | Soziologie und Kulturwissenschaften | 6 | Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
-| 0319 | Sozial- und Verhaltenswissenschaften nicht andernorts klassifiziert | 6 | Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
-| 0320 | Journalismus und Informationswesen nicht näher definiert | 6 | Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
-| 0321 | Journalismus und Berichterstattung | 6 | Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
-| 0322 | Bibliotheks-, Informations- und Archivwesen | 6 | Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
-| 0329 | Journalismus und Informationswesen nicht andernorts klassifiziert | 6 | Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
-| 0388 | Interdisziplinäre Programme mit Schwerpunkt Sozialwissenschaften, Journalismus und Informationswesen | 6 | Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
-| 0399 | Sozialwissenschaften, Journalismus und Informationswesen nicht andernorts klassifiziert | 6 | Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
-| 0400 | Wirtschaft, Verwaltung und Recht nicht näher definiert | 8 | Wirtschaft und Verwaltung |
-| 0410 | Wirtschaft und Verwaltung nicht näher definiert | 8 | Wirtschaft und Verwaltung |
-| 0411 | Steuer- und Rechnungswesen | 8 | Wirtschaft und Verwaltung |
-| 0412 | Finanz-, Bank- und Versicherungswesen | 8 | Wirtschaft und Verwaltung |
-| 0413 | Management und Verwaltung | 8 | Wirtschaft und Verwaltung |
-| 0414 | Marketing und Werbung | 8 | Wirtschaft und Verwaltung |
-| 0415 | Sekretariats- und Büroarbeit | 8 | Wirtschaft und Verwaltung |
-| 0416 | Groß- und Einzelhandel | 8 | Wirtschaft und Verwaltung |
-| 0417 | Arbeitswelt | 8 | Wirtschaft und Verwaltung |
-| 0419 | Wirtschaft und Verwaltung nicht andernorts klassifiziert | 8 | Wirtschaft und Verwaltung |
-| 0421 | Recht | 9 | Recht |
-| 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 8 | Wirtschaft und Verwaltung |
-| 0499 | Wirtschaft, Verwaltung und Recht nicht andernorts klassifiziert | 8 | Wirtschaft und Verwaltung |
-| 0500 | Naturwissenschaften, Mathematik und Statistik nicht näher definiert | 12 | Mathematik, Statistik |
-| 0510 | Biologie und verwandte Wissenschaften nicht näher definiert | 10 | Biowissenschaften und Umweltforschung |
-| 0511 | Biologie | 10 | Biowissenschaften und Umweltforschung |
-| 0512 | Biochemie | 10 | Biowissenschaften und Umweltforschung |
-| 0519 | Biologie und verwandte Wissenschaften nicht andernorts klassifiziert | 10 | Biowissenschaften und Umweltforschung |
-| 0520 | Umwelt nicht näher definiert | 10 | Biowissenschaften und Umweltforschung |
-| 0521 | Umweltwissenschaften | 10 | Biowissenschaften und Umweltforschung |
-| 0522 | Natürliche Lebensräume und Wildtiere | 10 | Biowissenschaften und Umweltforschung |
-| 0529 | Umwelt nicht andernorts klassifiziert | 10 | Biowissenschaften und Umweltforschung |
-| 0530 | Exakte Naturwissenschaften nicht näher definiert | 11 | Exakte Naturwissenschaften |
-| 0531 | Chemie | 11 | Exakte Naturwissenschaften |
-| 0532 | Geowissenschaften | 11 | Exakte Naturwissenschaften |
-| 0533 | Physik | 11 | Exakte Naturwissenschaften |
-| 0539 | Exakte Naturwissenschaften nicht andernorts klassifiziert | 11 | Exakte Naturwissenschaften |
-| 0540 | Mathematik und Statistik nicht näher definiert | 12 | Mathematik, Statistik |
-| 0541 | Mathematik | 12 | Mathematik, Statistik |
-| 0542 | Statistik | 12 | Mathematik, Statistik |
-| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 12 | Mathematik, Statistik |
-| 0599 | Naturwissenschaften, Mathematik und Statistik nicht andernorts klassifiziert | 12 | Mathematik, Statistik |
-| 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 13 | Informations- und Kommunikationstechnologie |
-| 0611 | Computeranwendung | 13 | Informations- und Kommunikationstechnologie |
-| 0612 | Datenbanken, Netzwerkdesign und -administration | 13 | Informations- und Kommunikationstechnologie |
-| 0613 | Software- und Applikationsentwicklung und -analyse | 13 | Informations- und Kommunikationstechnologie |
-| 0619 | Informatik und Kommunikationstechnologie nicht andernorts klassifiziert | 13 | Informations- und Kommunikationstechnologie |
-| 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 13 | Informations- und Kommunikationstechnologie |
-| 0700 | Ingenieurwesen, Produktion und Baugewerbe nicht näher definiert | 14 | Ingenieurwesen, technische Berufe |
-| 0710 | Ingenieurwesen und Technische Berufe nicht näher definiert | 14 | Ingenieurwesen, technische Berufe |
-| 0711 | Chemie und Verfahrenstechnik | 14 | Ingenieurwesen, technische Berufe |
-| 0712 | Umweltschutztechnologien | 14 | Ingenieurwesen, technische Berufe |
-| 0713 | Elektrizität und Energie | 14 | Ingenieurwesen, technische Berufe |
-| 0714 | Elektronik und Automation | 14 | Ingenieurwesen, technische Berufe |
-| 0715 | Maschinenbau und Metallverarbeitung | 14 | Ingenieurwesen, technische Berufe |
-| 0716 | Kraftfahrzeuge, Schiffe und Flugzeuge | 14 | Ingenieurwesen, technische Berufe |
-| 0719 | Ingenieurwesen und Technische Berufe nicht andernorts klassifiziert | 14 | Ingenieurwesen, technische Berufe |
-| 0720 | Produktion und Verarbeitung nicht näher definiert | 15 | Herstellung, Verarbeitung |
-| 0721 | Nahrungsmittel | 15 | Herstellung, Verarbeitung |
-| 0722 | Werkstoffe (Glas, Papier, Kunststoff und Holz) | 15 | Herstellung, Verarbeitung |
-| 0723 | Textilien (Kleidung, Schuhwerk und Leder) | 15 | Herstellung, Verarbeitung |
-| 0724 | Bergbau und Gewinnung von Steinen und Erden | 15 | Herstellung, Verarbeitung |
-| 0729 | Produktion und Verarbeitung nicht andernorts klassifiziert | 15 | Herstellung, Verarbeitung |
-| 0730 | Architektur und Baugewerbe nicht näher definiert | 16 | Architektur |
-| 0731 | Architektur und Stadtplanung | 16 | Architektur |
-| 0732 | Baugewerbe, Hoch- und Tiefbau | 14 | Ingenieurwesen, technische Berufe |
-| 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 14 | Ingenieurwesen, technische Berufe |
-| 0799 | Ingenieurwesen, Produktion und Baugewerbe nicht andernorts klassifiziert | 14 | Ingenieurwesen, technische Berufe |
-| 0800 | Landwirtschaft, Forstwirtschaft, Fischerei und Tiermedizin nicht näher definiert | 17 | Land- und Forstwirtschaft, Fischerei |
-| 0810 | Landwirtschaft nicht näher definiert | 17 | Land- und Forstwirtschaft, Fischerei |
-| 0811 | Pflanzenbau und Tierzucht | 17 | Land- und Forstwirtschaft, Fischerei |
-| 0812 | Gartenbau | 17 | Land- und Forstwirtschaft, Fischerei |
-| 0819 | Landwirtschaft nicht andernorts klassifiziert | 17 | Land- und Forstwirtschaft, Fischerei |
-| 0821 | Forstwirtschaft | 17 | Land- und Forstwirtschaft, Fischerei |
-| 0831 | Fischereiwirtschaft | 17 | Land- und Forstwirtschaft, Fischerei |
-| 0841 | Tiermedizin | 18 | Veterinärmedizin |
-| 0888 | Interdisziplinäre Programme mit Schwerpunkt Landwirtschaft, Forstwirtschaft, Fischerei und Tiermedizin | 17 | Land- und Forstwirtschaft, Fischerei |
-| 0899 | Landwirtschaft, Forstwirtschaft, Fischerei und Tiermedizin nicht andernorts klassifiziert | 17 | Land- und Forstwirtschaft, Fischerei |
-| 0900 | Gesundheit und Sozialwesen nicht näher definiert | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| 0910 | Gesundheit nicht näher definiert | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| 0911 | Zahnmedizin | 19 | Humanmedizin (mit Klinikbereich) |
-| 0912 | Humanmedizin | 19 | Humanmedizin (mit Klinikbereich) |
-| 0913 | Krankenpflege und Geburtshilfe | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| 0914 | Medizinische Diagnostik und Behandlungstechnik | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| 0915 | Therapie und Rehabilitation | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| 0916 | Pharmazie | 20 | Pharmazie |
-| 0917 | Traditionelle und alternative Heilmethoden und Therapie | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| 0919 | Gesundheit nicht andernorts klassifiziert | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| 0920 | Sozialwesen nicht näher definiert | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| 0921 | Pflege alter oder behinderter Personen | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| 0922 | Kinder- und Jugendarbeit | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| 0923 | Sozialarbeit und Beratung | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| 0929 | Sozialwesen nicht andernorts klassifiziert | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| 0988 | Interdisziplinäre Programme mit Schwerpunkt Gesundheit und Sozialwesen | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| 0999 | Gesundheit und Sozialwesen nicht andernorts klassifiziert | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| 10*) | Dienstleistungen (inklusive aller Subkategorien) | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| 9999 | Feld unbekannt | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
-| *) inklusive der darunterliegenden Detailkategorien (3- und 4-Steller) **) Für die Zuordnung des ISCED-Studienfeldes „Ausbildung von Lehrkräften mit Fachspezialisierung“ (ISCED 0114) zu den Disziplinengruppen gilt Folgendes: 1. Die Studien werden im Falle von Lehramtsstudien anhand der Unterrichtsfächer und deren zugrunde liegenden Fachbezeichnungen nach Stammfächern den einzelnen Fächergruppen zugeordnet. 2. Unterrichtsfächer ohne Stammstudienrichtung werden anhand inhaltlicher Kriterien zugeordnet, insbesondere aber wie folgt: a) Berufsgrundbildung zu „Erziehungswissenschaft“ (ISCED 0111), b) Berufsorientierung zu „Erziehungswissenschaft“ (ISCED 0111), c) Burgenlandkroatisch/Kroatisch zu „Spracherwerb“ (ISCED 0231), d) Darstellende Geometrie zu „Mathematik“ (ISCED 0541), e) Mediengestaltung zu „Audiovisuelle Techniken und Medienproduktion“ (ISCED 0211), f) Psychologie und Philosophie zu „Psychologie“ (ISCED 0313), g) Biologie und Umweltkunde zu „Biologie“ (ISCED 0511) und h) Informatik zu „Informatik und Kommunikationstechnologie nicht näher definiert“ (ISCED 0610). Spezialisierungen anstelle eines Unterrichtfachs sind der „Erziehungswissenschaft“ (ISCED 0111) zuzuordnen. 3. Die bildnerischen Unterrichtsfächer werden der „Bildenden Kunst“ (ISCED 0213) und die Unterrichtsfächer Musikerziehung sowie Instrumentalmusikerziehung der „Musik und darstellenden Kunst“ (ISCED 0215) zugeordnet. 4. Die weiteren ISCED 0114 zugeordneten Studien, die keine Lehramtsstudien sind, werden wie folgt zugerechnet: a) Islamische Religionspädagogik, Katholische Religionspädagogik und Religionspädagogik zu „Religion und Theologie“ (ISCED 0221), b) Instrumental(Gesangs)pädagogik, Kompositions- und Musiktheoriepädagogik, Musik- und Bewegungserziehung zu „Musik und darstellende Kunst“ (ISCED 0215), c) Informatikdidaktik zu „Informatik und Kommunikationstechnologie nicht näher definiert“ (ISCED 0610) und d) Wirtschaftspädagogik zu „Wirtschaft und Verwaltung nicht näher definiert“ (ISCED 0410). Das ISCED-Ausbildungsfeld „Ausbildung von Lehrkräften mit Fachspezialisierung“ (0114) entfällt in der Zuordnung nach Disziplinengruppen gänzlich. |
+**KLR-Disziplinengruppen**
+| Zuordnung ISCED-F-2013 zu Disziplinengruppen pro Universität |
+| ISCED* | Studienfeld* | Disziplinengruppe* |
+| Universität Wien |
+| 0111 | Erziehungswissenschaft | 1 – Erziehungswissenschaften |
+| 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
+| 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
+| 0221 | Religion und Theologie | 4 – Geisteswissenschaften |
+| 0222 | Geschichte und Archäologie | 4 – Geisteswissenschaften |
+| 0223 | Philosophie und Ethik | 4 – Geisteswissenschaften |
+| 0231 | Spracherwerb | 5 – Sprachwissenschaften |
+| 0232 | Literatur und Linguistik | 4 – Geisteswissenschaften |
+| 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 4 – Geisteswissenschaften |
+| 0311 | Volkswirtschaftslehre | 8 – Wirtschaft und Verwaltung |
+| 0312 | Politikwissenschaft und politische Bildung | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0313 | Psychologie | 7 – Psychologie |
+| 0314 | Soziologie und Kulturwissenschaften | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0321 | Journalismus und Berichterstattung | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0388 | Interdisziplinäre Programme mit Schwerpunkt Sozialwissenschaften, Journalismus und Informationswesen | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0412 | Finanz-, Bank- und Versicherungswesen | 8 – Wirtschaft und Verwaltung |
+| 0413 | Management und Verwaltung | 8 – Wirtschaft und Verwaltung |
+| 0421 | Recht | 9 – Recht |
+| 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 8 – Wirtschaft und Verwaltung |
+| 0511 | Biologie | 10 – Biowissenschaften und Umweltforschung |
+| 0512 | Biochemie | 10 – Biowissenschaften und Umweltforschung |
+| 0521 | Umweltwissenschaften | 10 – Biowissenschaften und Umweltforschung |
+| 0531 | Chemie | 11 – Exakte Naturwissenschaften |
+| 0532 | Geowissenschaften | 11 – Exakte Naturwissenschaften |
+| 0533 | Physik | 11 – Exakte Naturwissenschaften |
+| 0541 | Mathematik | 12 – Mathematik, Statistik |
+| 0542 | Statistik | 12 – Mathematik, Statistik |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 12 – Mathematik, Statistik |
+| 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 13 – Informations- und Kommunikationstechnologie |
+| 0612 | Datenbanken, Netzwerkdesign und -administration | 13 – Informations- und Kommunikationstechnologie |
+| 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 13 – Informations- und Kommunikationstechnologie |
+| 0711 | Chemie und Verfahrenstechnik | 14 – Ingenieurwesen, technische Berufe |
+| 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 14 – Ingenieurwesen, technische Berufe |
+| 0913 | Krankenpflege und Geburtshilfe | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
+| 0916 | Pharmazie | 20 – Pharmazie |
+| 0988 | Interdisziplinäre Programme mit Schwerpunkt Gesundheit und Sozialwesen | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
+| 1014 | Sport | 22 – Sportwissenschaft |
+| 1088 | Interdisziplinäre Programme mit Schwerpunkt Dienstleistungen | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
+| Universität Graz |
+| 0111 | Erziehungswissenschaft | 1 – Erziehungswissenschaften |
+| 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
+| 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
+| 0221 | Religion und Theologie | 4 – Geisteswissenschaften |
+| 0222 | Geschichte und Archäologie | 4 – Geisteswissenschaften |
+| 0223 | Philosophie und Ethik | 4 – Geisteswissenschaften |
+| 0231 | Spracherwerb | 5 – Sprachwissenschaften |
+| 0232 | Literatur und Linguistik | 4 – Geisteswissenschaften |
+| 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 4 – Geisteswissenschaften |
+| 0311 | Volkswirtschaftslehre | 8 – Wirtschaft und Verwaltung |
+| 0313 | Psychologie | 7 – Psychologie |
+| 0314 | Soziologie und Kulturwissenschaften | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0322 | Bibliothek, Informationswesen, Archiv | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0388 | Interdisziplinäre Programme mit Schwerpunkt Sozialwissenschaften, Journalismus und Informationswesen | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0410 | Wirtschaft und Verwaltung nicht näher definiert | 8 – Wirtschaft und Verwaltung |
+| 0413 | Management und Verwaltung | 8 – Wirtschaft und Verwaltung |
+| 0421 | Recht | 9 – Recht |
+| 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 8 – Wirtschaft und Verwaltung |
+| 0511 | Biologie | 10 – Biowissenschaften und Umweltforschung |
+| 0512 | Biochemie | 10 – Biowissenschaften und Umweltforschung |
+| 0521 | Umweltwissenschaften | 10 – Biowissenschaften und Umweltforschung |
+| 0531 | Chemie | 11 – Exakte Naturwissenschaften |
+| 0532 | Geowissenschaften | 11 – Exakte Naturwissenschaften |
+| 0533 | Physik | 11 – Exakte Naturwissenschaften |
+| 0541 | Mathematik | 12 – Mathematik, Statistik |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 11 – Exakte Naturwissenschaften |
+| 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 13 – Informations- und Kommunikationstechnologie |
+| 0612 | Datenbanken, Netzwerkdesign und –administration | 13 – Informations- und Kommunikationstechnologie |
+| 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 13 – Informations- und Kommunikationstechnologie |
+| 0711 | Chemie und Verfahrenstechnik | 14 – Ingenieurwesen, technische Berufe |
+| 0731 | Architektur und Städteplanung | 16 – Architektur |
+| 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 14 – Ingenieurwesen, technische Berufe |
+| 0916 | Pharmazie | 20 – Pharmazie |
+| 1014 | Sport | 22 – Sportwissenschaft |
+| Universität Innsbruck |
+| 0111 | Erziehungswissenschaft | 1 – Erziehungswissenschaften |
+| 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
+| 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
+| 0221 | Religion und Theologie | 4 – Geisteswissenschaften |
+| 0222 | Geschichte und Archäologie | 4 – Geisteswissenschaften |
+| 0223 | Philosophie und Ethik | 4 – Geisteswissenschaften |
+| 0231 | Spracherwerb | 5 – Sprachwissenschaften |
+| 0232 | Literatur und Linguistik | 4 – Geisteswissenschaften |
+| 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 4 – Geisteswissenschaften |
+| 0311 | Volkswirtschaftslehre | 8 – Wirtschaft und Verwaltung |
+| 0312 | Politikwissenschaft und politische Bildung | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0313 | Psychologie | 7 – Psychologie |
+| 0314 | Soziologie und Kulturwissenschaften | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0321 | Journalismus und Berichterstattung | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0388 | Interdisziplinäre Programme mit Schwerpunkt Sozialwissenschaften, Journalismus und Informationswesen | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0410 | Wirtschaft und Verwaltung nicht näher definiert | 8 – Wirtschaft und Verwaltung |
+| 0411 | Steuer- und Rechnungswesen | 8 – Wirtschaft und Verwaltung |
+| 0412 | Finanz-, Bank- und Versicherungswesen | 8 – Wirtschaft und Verwaltung |
+| 0413 | Management und Verwaltung | 8 – Wirtschaft und Verwaltung |
+| 0421 | Recht | 9 – Recht |
+| 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 8 – Wirtschaft und Verwaltung |
+| 0511 | Biologie | 10 – Biowissenschaften und Umweltforschung |
+| 0512 | Biochemie | 10 – Biowissenschaften und Umweltforschung |
+| 0521 | Umweltwissenschaften | 10 – Biowissenschaften und Umweltforschung |
+| 0531 | Chemie | 11 – Exakte Naturwissenschaften |
+| 0532 | Geowissenschaften | 11 – Exakte Naturwissenschaften |
+| 0533 | Physik | 11 – Exakte Naturwissenschaften |
+| 0541 | Mathematik | 12 – Mathematik, Statistik |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 11 – Exakte Naturwissenschaften |
+| 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 13 – Informations- und Kommunikationstechnologie |
+| 0612 | Datenbanken, Netzwerkdesign und -administration | 13 – Informations- und Kommunikationstechnologie |
+| 0613 | Software- und Applikationsentwicklung und -analyse | 13 – Informations- und Kommunikationstechnologie |
+| 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 13 – Informations- und Kommunikationstechnologie |
+| 0711 | Chemie und Verfahrenstechnik | 14 – Ingenieurwesen, technische Berufe |
+| 0713 | Elektrizität und Energie | 14 – Ingenieurwesen, technische Berufe |
+| 0714 | Elektronik und Automation | 14 – Ingenieurwesen, technische Berufe |
+| 0731 | Architektur und Städteplanung | 16 – Architektur |
+| 0732 | Baugewerbe, Hoch- und Tiefbau | 14 – Ingenieurwesen, technische Berufe |
+| 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 14 – Ingenieurwesen, technische Berufe |
+| 0916 | Pharmazie | 20 – Pharmazie |
+| 1014 | Sport | 22 – Sportwissenschaft |
+| 1015 | Reisebüros, Tourismus und Freizeitindustrie | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
+| 1088 | Interdisziplinäre Programme mit Schwerpunkt Dienstleistungen | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
+| Medizinische Universität Wien |
+| 0612 | Datenbanken, Netzwerkdesign und –administration | 13 – Informations- und Kommunikationstechnologie |
+| 0911 | Zahnmedizin | 19 – Humanmedizin (mit Klinikbereich) |
+| 0912 | Humanmedizin | 19 – Humanmedizin (mit Klinikbereich) |
+| Medizinische Universität Graz |
+| 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 13 – Informations- und Kommunikationstechnologie |
+| 0911 | Zahnmedizin | 19 – Humanmedizin (mit Klinikbereich) |
+| 0912 | Humanmedizin | 19 – Humanmedizin (mit Klinikbereich) |
+| 0913 | Krankenpflege und Geburtshilfe | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
+| 0988 | Interdisziplinäre Programme mit Schwerpunkt Gesundheit und Sozialwesen | 19 – Humanmedizin (mit Klinikbereich) |
+| Medizinische Universität Innsbruck |
+| 0911 | Zahnmedizin | 19 – Humanmedizin (mit Klinikbereich) |
+| 0912 | Humanmedizin | 19 – Humanmedizin (mit Klinikbereich) |
+| Universität Salzburg |
+| 0111 | Erziehungswissenschaft | 1 – Erziehungswissenschaften |
+| 0200 | Geisteswissenschaften und Künste nicht näher definiert | 2 – Bildende Kunst, Design |
+| 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
+| 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
+| 0221 | Religion und Theologie | 4 – Geisteswissenschaften |
+| 0222 | Geschichte und Archäologie | 4 – Geisteswissenschaften |
+| 0223 | Philosophie und Ethik | 4 – Geisteswissenschaften |
+| 0231 | Spracherwerb | 5 – Sprachwissenschaften |
+| 0232 | Literatur und Linguistik | 4 – Geisteswissenschaften |
+| 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 4 – Geisteswissenschaften |
+| 0312 | Politikwissenschaft und politische Bildung | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0313 | Psychologie | 7 – Psychologie |
+| 0314 | Soziologie und Kulturwissenschaften | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0321 | Journalismus und Berichterstattung | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0388 | Interdisziplinäre Programme mit Schwerpunkt Sozialwissenschaften, Journalismus und Informationswesen | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0413 | Management und Verwaltung | 8 – Wirtschaft und Verwaltung |
+| 0421 | Recht | 9 – Recht |
+| 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 8 – Wirtschaft und Verwaltung |
+| 0511 | Biologie | 10 – Biowissenschaften und Umweltforschung |
+| 0512 | Biochemie | 10 – Biowissenschaften und Umweltforschung |
+| 0531 | Chemie | 11 – Exakte Naturwissenschaften |
+| 0532 | Geowissenschaften | 11 – Exakte Naturwissenschaften |
+| 0533 | Physik | 11 – Exakte Naturwissenschaften |
+| 0541 | Mathematik | 12 – Mathematik, Statistik |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 12 – Mathematik, Statistik |
+| 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 13 – Informations- und Kommunikationstechnologie |
+| 0612 | Datenbanken, Netzwerkdesign und -administration | 13 – Informations- und Kommunikationstechnologie |
+| 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 13 – Informations- und Kommunikationstechnologie |
+| 0711 | Chemie und Verfahrenstechnik | 14 – Ingenieurwesen, technische Berufe |
+| 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 14 – Ingenieurwesen, technische Berufe |
+| 1014 | Sport | 22 – Sportwissenschaft |
+| 1088 | Interdisziplinäre Programme mit Schwerpunkt Dienstleistungen | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
+| Technische Universität Wien |
+| 0413 | Management und Verwaltung | 8 – Wirtschaft und Verwaltung |
+| 0531 | Chemie | 11 – Exakte Naturwissenschaften |
+| 0533 | Physik | 11 – Exakte Naturwissenschaften |
+| 0541 | Mathematik | 12 – Mathematik, Statistik |
+| 0542 | Statistik | 12 – Mathematik, Statistik |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 12 – Mathematik, Statistik |
+| 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 13 – Informations- und Kommunikationstechnologie |
+| 0612 | Datenbanken, Netzwerkdesign und -administration | 13 – Informations- und Kommunikationstechnologie |
+| 0613 | Software- und Applikationsentwicklung und -analyse | 13 – Informations- und Kommunikationstechnologie |
+| 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 13 – Informations- und Kommunikationstechnologie |
+| 0711 | Chemie und Verfahrenstechnik | 14 – Ingenieurwesen, technische Berufe |
+| 0712 | Umweltschutztechnologien | 14 – Ingenieurwesen, technische Berufe |
+| 0713 | Elektrizität und Energie | 14 – Ingenieurwesen, technische Berufe |
+| 0714 | Elektronik und Automation | 14 – Ingenieurwesen, technische Berufe |
+| 0715 | Maschinenbau und Metallverarbeitung | 14 – Ingenieurwesen, technische Berufe |
+| 0731 | Architektur und Städteplanung | 16 – Architektur |
+| 0732 | Baugewerbe, Hoch- und Tiefbau | 14 – Ingenieurwesen, technische Berufe |
+| 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 14 – Ingenieurwesen, technische Berufe |
+| Technische Universität Graz |
+| 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
+| 0231 | Spracherwerb | 5 – Sprachwissenschaften |
+| 0511 | Biologie | 10 – Biowissenschaften und Umweltforschung |
+| 0512 | Biochemie | 10 – Biowissenschaften und Umweltforschung |
+| 0521 | Umweltwissenschaften | 10 – Biowissenschaften und Umweltforschung |
+| 0531 | Chemie | 11 – Exakte Naturwissenschaften |
+| 0532 | Geowissenschaften | 11 – Exakte Naturwissenschaften |
+| 0533 | Physik | 11 – Exakte Naturwissenschaften |
+| 0541 | Mathematik | 12 – Mathematik, Statistik |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 11 – Exakte Naturwissenschaften |
+| 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 13 – Informations- und Kommunikationstechnologie |
+| 0612 | Datenbanken, Netzwerkdesign und -administration | 13 – Informations- und Kommunikationstechnologie |
+| 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 13 – Informations- und Kommunikationstechnologie |
+| 0711 | Chemie und Verfahrenstechnik | 14 – Ingenieurwesen, technische Berufe |
+| 0713 | Elektrizität und Energie | 14 – Ingenieurwesen, technische Berufe |
+| 0714 | Elektronik und Automation | 14 – Ingenieurwesen, technische Berufe |
+| 0715 | Maschinenbau und Metallverarbeitung | 14 – Ingenieurwesen, technische Berufe |
+| 0731 | Architektur und Städteplanung | 16 – Architektur |
+| 0732 | Baugewerbe, Hoch- und Tiefbau | 14 – Ingenieurwesen, technische Berufe |
+| 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 14 – Ingenieurwesen, technische Berufe |
+| Montanuniversität Leoben |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 11 – Exakte Naturwissenschaften |
+| 0711 | Chemie und Verfahrenstechnik | 14 – Ingenieurwesen, technische Berufe |
+| 0712 | Umweltschutztechnologien | 14 – Ingenieurwesen, technische Berufe |
+| 0713 | Elektrizität und Energie | 14 – Ingenieurwesen, technische Berufe |
+| 0714 | Elektronik und Automation | 14 – Ingenieurwesen, technische Berufe |
+| 0715 | Maschinenbau und Metallverarbeitung | 14 – Ingenieurwesen, technische Berufe |
+| 0724 | Bergbau und Gewinnung von Steinen und Erden | 15 – Herstellung, Verarbeitung |
+| 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 14 – Ingenieurwesen, technische Berufe |
+| Universität für Bodenkultur Wien |
+| 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 8 – Wirtschaft und Verwaltung |
+| 0511 | Biologie | 10 – Biowissenschaften und Umweltforschung |
+| 0522 | Natürliche Lebensräume und Wildtiere | 10 – Biowissenschaften und Umweltforschung |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 11 – Exakte Naturwissenschaften |
+| 0711 | Chemie und Verfahrenstechnik | 14 – Ingenieurwesen, technische Berufe |
+| 0712 | Umweltschutztechnologien | 14 – Ingenieurwesen, technische Berufe |
+| 0721 | Nahrungsmittel | 15 – Herstellung, Verarbeitung |
+| 0722 | Werkstoffe (Glas, Papier, Kunststoff und Holz) | 15 – Herstellung, Verarbeitung |
+| 0731 | Architektur und Städteplanung | 16 – Architektur |
+| 0732 | Baugewerbe, Hoch- und Tiefbau | 14 – Ingenieurwesen, technische Berufe |
+| 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 14 – Ingenieurwesen, technische Berufe |
+| 0811 | Pflanzenbau und Tierzucht | 17 – Land- und Forstwirtschaft, Fischerei |
+| 0812 | Gartenbau | 17 – Land- und Forstwirtschaft, Fischerei |
+| 0821 | Forstwirtschaft | 17 – Land- und Forstwirtschaft, Fischerei |
+| 0888 | Interdisziplinäre Programme mit Schwerpunkt Landwirtschaft, Forstwirtschaft, Fischerei und Tiermedizin | 17 – Land- und Forstwirtschaft, Fischerei |
+| Veterinärmedizinische Universität Wien |
+| 0511 | Biologie | 10 – Biowissenschaften und Umweltforschung |
+| 0512 | Biochemie | 10 – Biowissenschaften und Umweltforschung |
+| 0522 | Natürliche Lebensräume und Wildtiere | 10 – Biowissenschaften und Umweltforschung |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 11 – Exakte Naturwissenschaften |
+| 0811 | Pflanzenbau und Tierzucht | 17 – Land- und Forstwirtschaft, Fischerei |
+| 0841 | Tiermedizin | 18 – Veterinärmedizin |
+| Wirtschaftsuniversität Wien |
+| 0311 | Volkswirtschaftslehre | 8 – Wirtschaft und Verwaltung |
+| 0314 | Soziologie und Kulturwissenschaften | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0388 | Interdisziplinäre Programme mit Schwerpunkt Sozialwissenschaften, Journalismus und Informationswesen | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0410 | Wirtschaft und Verwaltung nicht näher definiert | 8 – Wirtschaft und Verwaltung |
+| 0411 | Steuer- und Rechnungswesen | 8 – Wirtschaft und Verwaltung |
+| 0412 | Finanz-, Bank- und Versicherungswesen | 8 – Wirtschaft und Verwaltung |
+| 0413 | Management und Verwaltung | 8 – Wirtschaft und Verwaltung |
+| 0414 | Marketing und Werbung | 8 – Wirtschaft und Verwaltung |
+| 0421 | Recht | 9 – Recht |
+| 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 8 – Wirtschaft und Verwaltung |
+| 0612 | Datenbanken, Netzwerkdesign und -administration | 13 – Informations- und Kommunikationstechnologie |
+| Universität Linz |
+| 0111 | Erziehungswissenschaft | 1 – Erziehungswissenschaften |
+| 0200 | Geisteswissenschaften und Künste nicht näher definiert | 2 – Bildende Kunst, Design |
+| 0211 | Audiovisuelle Techniken und Medienproduktion | 2 – Bildende Kunst, Design |
+| 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
+| 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
+| 0221 | Religion und Theologie | 4 – Geisteswissenschaften |
+| 0222 | Geschichte und Archäologie | 4 – Geisteswissenschaften |
+| 0231 | Spracherwerb | 5 – Sprachwissenschaften |
+| 0232 | Literatur und Linguistik | 4 – Geisteswissenschaften |
+| 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 4 – Geisteswissenschaften |
+| 0311 | Volkswirtschaftslehre | 8 – Wirtschaft und Verwaltung |
+| 0312 | Politikwissenschaft und politische Bildung | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0313 | Psychologie | 7 – Psychologie |
+| 0314 | Soziologie und Kulturwissenschaften | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0410 | Wirtschaft und Verwaltung nicht näher definiert | 8 – Wirtschaft und Verwaltung |
+| 0411 | Steuer- und Rechnungswesen | 8 – Wirtschaft und Verwaltung |
+| 0413 | Management und Verwaltung | 8 – Wirtschaft und Verwaltung |
+| 0421 | Recht | 9 – Recht |
+| 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 8 – Wirtschaft und Verwaltung |
+| 0511 | Biologie | 10 – Biowissenschaften und Umweltforschung |
+| 0512 | Biochemie | 10 – Biowissenschaften und Umweltforschung |
+| 0531 | Chemie | 11 – Exakte Naturwissenschaften |
+| 0532 | Geowissenschaften | 11 – Exakte Naturwissenschaften |
+| 0533 | Physik | 11 – Exakte Naturwissenschaften |
+| 0541 | Mathematik | 12 – Mathematik, Statistik |
+| 0542 | Statistik | 12 – Mathematik, Statistik |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 12 – Mathematik, Statistik |
+| 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 13 – Informations- und Kommunikationstechnologie |
+| 0612 | Datenbanken, Netzwerkdesign und -administration | 13 – Informations- und Kommunikationstechnologie |
+| 0613 | Software- und Applikationsentwicklung und -analyse | 13 – Informations- und Kommunikationstechnologie |
+| 0619 | Informatik und Kommunikationstechnologie nicht näher definiert | 13 – Informations- und Kommunikationstechnologie |
+| 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 13 – Informations- und Kommunikationstechnologie |
+| 0711 | Chemie und Verfahrenstechnik | 14 – Ingenieurwesen, technische Berufe |
+| 0714 | Elektronik und Automation | 14 – Ingenieurwesen, technische Berufe |
+| 0715 | Maschinenbau und Metallverarbeitung | 14 – Ingenieurwesen, technische Berufe |
+| 0788 | Interdisziplinäre Programme mit Schwerpunkt Ingenieurwesen, Produktion und Baugewerbe | 14 – Ingenieurwesen, technische Berufe |
+| 0912 | Humanmedizin | 19 – Humanmedizin (mit Klinikbereich) |
+| 1014 | Sport | 22 – Sportwissenschaft |
+| Universität Klagenfurt |
+| 0111 | Erziehungswissenschaft | 1 – Erziehungswissenschaften |
+| 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
+| 0222 | Geschichte und Archäologie | 4 – Geisteswissenschaften |
+| 0223 | Philosophie und Ethik | 4 – Geisteswissenschaften |
+| 0231 | Spracherwerb | 5 – Sprachwissenschaften |
+| 0232 | Literatur und Linguistik | 4 – Geisteswissenschaften |
+| 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 4 – Geisteswissenschaften |
+| 0312 | Politikwissenschaft und politische Bildung | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0313 | Psychologie | 7 – Psychologie |
+| 0314 | Soziologie und Kulturwissenschaften | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0321 | Journalismus und Berichterstattung | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0322 | Bibliothek, Informationswesen, Archiv | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0388 | Interdisziplinäre Programme mit Schwerpunkt Sozialwissenschaften, Journalismus und Informationswesen | 6 – Sozial- und Verhaltenswissenschaften, Journalismus und Informationswesen |
+| 0413 | Management und Verwaltung | 8 – Wirtschaft und Verwaltung |
+| 0421 | Recht | 9 – Recht |
+| 0488 | Interdisziplinäre Programme mit Schwerpunkt Wirtschaft, Verwaltung und Recht | 8 – Wirtschaft und Verwaltung |
+| 0532 | Geowissenschaften | 11 – Exakte Naturwissenschaften |
+| 0541 | Mathematik | 12 – Mathematik, Statistik |
+| 0588 | Interdisziplinäre Programme mit Schwerpunkt Naturwissenschaften, Mathematik und Statistik | 11 – Exakte Naturwissenschaften |
+| 0610 | Informatik und Kommunikationstechnologie nicht näher definiert | 13 – Informations- und Kommunikationstechnologie |
+| 0612 | Datenbanken, Netzwerkdesign und -administration | 13 – Informations- und Kommunikationstechnologie |
+| 0613 | Software- und Applikationsentwicklung und –analyse | 13 – Informations- und Kommunikationstechnologie |
+| 0688 | Interdisziplinäre Programme mit Schwerpunkt Informatik und Kommunikationstechnologie | 13 – Informations- und Kommunikationstechnologie |
+| 0714 | Elektronik und Automation | 14 – Ingenieurwesen, technische Berufe |
+| 1014 | Sport | 22 – Sportwissenschaft |
+| Universität für angewandte Kunst Wien |
+| 0211 | Audiovisuelle Techniken und Medienproduktion | 2 – Bildende Kunst, Design |
+| 0212 | Mode, Innenarchitektur und industrielles Design | 2 – Bildende Kunst, Design |
+| 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
+| 0222 | Geschichte und Archäologie | 4 – Geisteswissenschaften |
+| 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 4 – Geisteswissenschaften |
+| 0731 | Architektur und Städteplanung | 16 – Architektur |
+| Universität für Musik und darstellende Kunst Wien |
+| 0211 | Audiovisuelle Techniken und Medienproduktion | 3 – Darstellende Kunst, Musik |
+| 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
+| 0917 | Traditionelle und alternative Heilmethoden und Therapien | 21 – Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
+| Universität Mozarteum Salzburg |
+| 0111 | Erziehungswissenschaft | 1 – Erziehungswissenschaften |
+| 0212 | Mode, Innenarchitektur und industrielles Design | 2 – Bildende Kunst, Design |
+| 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
+| 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
+| Universität für Musik und darstellende Kunst Graz |
+| 0212 | Mode, Innenarchitektur und industrielles Design | 2 – Bildende Kunst, Design |
+| 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
+| 0215 | Musik und darstellende Kunst | 3 – Darstellende Kunst, Musik |
+| 0714 | Elektronik und Automation | 14 – Ingenieurwesen, technische Berufe |
+| Universität für künstlerische und industrielle Gestaltung Linz |
+| 0111 | Erziehungswissenschaft | 1 – Erziehungswissenschaften |
+| 0211 | Audiovisuelle Techniken und Medienproduktion | 2 – Bildende Kunst, Design |
+| 0212 | Mode, Innenarchitektur und industrielles Design | 2 – Bildende Kunst, Design |
+| 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
+| 0214 | Kunsthandwerk | 2 – Bildende Kunst, Design |
+| 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 4 – Geisteswissenschaften |
+| 0731 | Architektur und Städteplanung | 16 – Architektur |
+| Akademie der bildenden Künste Wien |
+| 0212 | Mode, Innenarchitektur und industrielles Design | 2 – Bildende Kunst, Design |
+| 0213 | Bildende Kunst | 2 – Bildende Kunst, Design |
+| 0222 | Geschichte und Archäologie | 4 – Geisteswissenschaften |
+| 0288 | Interdisziplinäre Programme mit Schwerpunkt Geisteswissenschaften und Künste | 4 – Geisteswissenschaften |
+| 0731 | Architektur und Städteplanung | 16 – Architektur |
+| *) Das ISCED-Ausbildungsfeld „Ausbildung von Lehrkräften mit Fachspezialisierung“ (0114) ist gemäß § 3 Abs. 2 Universitätsfinanzierungsverordnung – UniFinV, BGBl. II Nr. 202/2018, in der Fassung der Verordnung BGBl. II Nr. 216/2019, aufzuteilen. Ist für prüfungsaktiv betriebene Studien in einem ISCED-Studienfeld an einer Universität keine Disziplinengruppenzuordnung definiert, erfolgt die Zuordnung im Sinne von § 3 Abs. 3 UniFinV. |
 | ÖFOS 2012*) | KLR-Disziplinengruppe |
 | 101 | Mathematik | 12 | Mathematik, Statistik |
 | 102 | Informatik | 13 | Informations- und Kommunikationstechnologie |
@@ -454,6 +679,10 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 3012 | Pharmazie, Pharmakologie, Toxikologie | 20 | Pharmazie |
 | 302 | Klinische Medizin | 19 | Humanmedizin (mit Klinikbereich) |
 | 303 | Gesundheitswissenschaften | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
+| 303004 | Bewegungswissenschaft | 22 | Sportwissenschaft |
+| 303005 | Biomechanik des Sports | 22 | Sportwissenschaft |
+| 303028 | Sportwissenschaft | 22 | Sportwissenschaft |
+| 303030 | Trainingswissenschaft | 22 | Sportwissenschaft |
 | 304 | Medizinische Biotechnologie | 15 | Herstellung, Verarbeitung |
 | 3051 | Gerichtsmedizin | 19 | Humanmedizin (mit Klinikbereich) |
 | 3059 | sonstige Humanmedizin, Gesundheitswissenschaften | 19 | Humanmedizin (mit Klinikbereich) |
@@ -499,7 +728,7 @@ Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß §
 | 903 | Film und Fernsehen | 3 | Darstellende Kunst, Musik |
 | 904 | Tanz | 3 | Darstellende Kunst, Musik |
 | 905 | Pädagogik/Vermittlung | 3 | Darstellende Kunst, Musik |
-| *) Alle angegebenen Überkategorien (3- und 4-Steller) verstehen sich inklusive der darunterliegenden Detailkategorien (6-Steller). Die Aufteilung der Kategorien 701 bis 905 ist eine Erweiterung von ÖFOS 2012. |
+| *) Alle angegebenen Überkategorien (3- und 4-Steller) verstehen sich, sofern nicht anders definiert, inklusive der darunterliegenden Detailkategorien (6-Steller). Die Aufteilung der Kategorien 701 bis 905 ist eine Erweiterung von Öfos 2012. |
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40214065","since":"2019-03-01","amended_by":"BGBl. II Nr. 104/2019"} -->
