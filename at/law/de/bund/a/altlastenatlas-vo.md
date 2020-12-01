@@ -20,7 +20,7 @@ language_status: "official"
 (3) Die bei einer Altlast angeführten Grundstücksnummern stellen die im Grundbuch eingetragenen Grundstücksnummern zum Zeitpunkt der Ausweisung der Altlast oder zum angegebenen Datum der Prioritätenklassifizierung dar.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40224265","since":"2020-07-02","amended_by":"BGBl. II Nr. 295/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40227996","since":"2020-12-01","amended_by":"BGBl. II Nr. 534/2020"} -->
 
 § 2. (1) Die Verordnung tritt mit 1. Juli 2004 in Kraft.
 (2) Die Anhänge 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 341/2004 treten mit 15. September 2004 in Kraft.
@@ -50,12 +50,13 @@ language_status: "official"
 (26) Die Anhänge 3, 4, 6 und 8 in der Fassung der Verordnung BGBl. II Nr. 25/2019 treten mit 15.02.2019 in Kraft.
 (27) Die Anhänge 3, 4, 5, 6 und 9 in der Fassung der Verordnung BGBl. II Nr. 272/2019 treten mit 01.09.2019 in Kraft.
 (28) Die Anhänge 2, 3, 4, 5 und 9 in der Fassung der Verordnung BGBl. II Nr. 295/2020 treten mit 15.07.2020 in Kraft.
+(29) Die Anhänge 1, 3, 4, 5, 7 und 9 in der Fassung der Verordnung BGBl. II Nr. 534/2020 treten mit 1. Dezember 2020 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40143192","since":"2012-11-01","amended_by":"BGBl. II Nr. 360/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40227997","since":"2020-12-01","amended_by":"BGBl. II Nr. 534/2020"} -->
 
 **Anhang 1**
-**Burgenland**
+| Burgenland |
 | ALTLAST B1: Anschüttung Schilfbereich |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Rust Rust Rust (30018) 613/1, 613/135, 613/174, 618/3, 618/4, 618/7, 618/8, 618/9, 618/10, 626/11, 4078/2, 4078/4, 4078/13, 4078/14, 4079/6, 4080/1, 4080/2, 4080/3, 4080/4, 4080/5, 4080/6, 4080/7, 4080/8, 4080/9 |
 | Art der Altlast: | Altablagerung |
@@ -80,7 +81,7 @@ language_status: "official"
 | Datum der Altlastausweisung: | 22.3.1994 |
 | Prioritätenklasse: | saniert |
 | Datum der Prioritätenklassifizierung: | 18.8.1999 |
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 775/1 wurde gestrichen.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 775/1 wurde gestrichen. |
 | ALTLAST B5: Deponie Pamhagen |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Neusiedl am See Pamhagen Pamhagen (32019) 4608/1, 4608/2, 4609, 4610, 4611/1, 4611/2 |
 | Art der Altlast: | Altablagerung |
@@ -99,6 +100,15 @@ language_status: "official"
 | Datum der Altlastausweisung: | 3.7.2000 |
 | Prioritätenklasse: | saniert |
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| ALTLAST B8: Metallwarenfabrik Großpetersdorf |
+| Bezirk: | Oberwart |
+| Gemeinde: | Großpetersdorf |
+| Katastralgemeinde: | Großpetersdorf (34024) |
+| Grundstücksnummer: | 5181/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1.12.2020 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40224266","since":"2020-07-15","amended_by":"BGBl. II Nr. 295/2020"} -->
@@ -355,7 +365,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 15.07.2016 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40224267","since":"2020-07-15","amended_by":"BGBl. II Nr. 295/2020"} -->
+<!-- {"label":"Anl. 3","id":"NOR40227998","since":"2020-12-01","amended_by":"BGBl. II Nr. 534/2020"} -->
 
 **Anhang 3**
 | Niederösterreich |
@@ -528,11 +538,12 @@ language_status: "official"
 | Bezirk: | Lilienfeld |
 | Gemeinde: | Hainfeld |
 | Katastralgemeinde: | Landsthal (19022) |
-| Grundstücksnummern: | 4/1 |
+| Grundstücksnummern*): | .4/1, 34/3 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 7.10.1994 |
 | Prioritätenklasse: | gesichert |
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| *) Mit der Verordnung BGBl. II Nr. 534/2020 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 4/1 wurde gestrichen und die Grundstücksnummern .4/1 und 34/3 wurden ergänzt. |
 | ALTLAST N23: Mülldeponie Horn |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Horn Horn Horn (10027) 451/1, 2304 |
 | Art der Altlast: | Altablagerung |
@@ -902,11 +913,13 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 15.10.2009 |
 | *) Mit der Verordnung BGBl. II Nr. 295/2020 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 645/1, 646/1, 646/2, 646/3, 646/4, 647/4, 647/5, 650/2 und 654/2 wurden ergänzt. |
 | ALTLAST N66: Wienersdorfer Dachpappenfabrik |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Baden Traiskirchen Oeynhausen (04022) 17/4, 17/5, 17/8 Wienersdorf (04038) 1189, 1405, .163/2 |
+| Bezirk: | Baden |
+| Gemeinde: | Traiskirchen |
+| Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Oeynhausen (04022) 17/4, 345 Wienersdorf (04038) 862/7, 1189, 1405 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 15.4.2011 |
-| Prioritätenklasse: | 2 |
-| Datum der Prioritätenklassifizierung: | 15.4.2011 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 | ALTLAST N67: Fabrik elektrischer Apparate Schrems |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Gmünd Schrems Schrems (07226) 1483 |
 | Art der Altlast: | Altstandort |
@@ -1059,11 +1072,12 @@ language_status: "official"
 | Bezirk: | Mödling |
 | Gemeinde: | Brunn am Gebirge |
 | Katastralgemeinde: | Brunn am Gebirge (16105) |
-| Grundstücksnummern: | 346/9, 347/3, 355/1, 355/2, 355/3, 355/10, 364, 365/1, 365/2, 373, 376/7, 376/8, 377/3, 1409/1, 1409/15, 1409/17, 1410/12, 1410/13, 1410/24, 1410/25, 1410/26, 1410/34, 1410/42, 1410/45, 1410/49, 1410/50, 1410/51, 1410/56, 1410/58, 1410/61, 1411/1, 1412/17, 1412/67, 1412/68, 1485/4, 1487/1, 1487/54, 1487/63, 1487/64, 1487/69, 1487/73, 1487/74, 1487/76, 1487/77, 1488, 1490/3, 1490/6, 1490/7, 1490/8, 1490/9, 1490/10, 1490/15, 1490/17, 1490/18, 1491/2, 1493/4, 1494/2, 1497/1, .369, .432, .504/2, .921, .922, .935, .936, .937, .938, .940, .1154, .1162, .1289, .1302, .1579, .1640, .1641 |
+| Grundstücksnummern: | 346/9, 347/3, 355/1, 355/2, 355/3, 355/10, 364, 365/1, 365/2, 365/3, 373, 376/7, 376/8, 377/3, 1409/1, 1409/15, 1409/17, 1410/12, 1410/13, 1410/24, 1410/25, 1410/26, 1410/34, 1410/42, 1410/45, 1410/49, 1410/50, 1410/51, 1410/56, 1410/58, 1410/61, 1411/1, 1412/17, 1412/67, 1412/68, 1485/4, 1487/1, 1487/54, 1487/63, 1487/64, 1487/69, 1487/73, 1487/74, 1487/76, 1487/77, 1488, 1490/3, 1490/6, 1490/7, 1490/8, 1490/9, 1490/10, 1490/15, 1490/17, 1490/18, 1491/2, 1493/4, 1494/2, 1497/1, .369, .432, .504/2, .921, .922, .935, .936, .937, .938, .940, .1154, .1162, .1289, .1302, .1579, .1640, .1641 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 15.07.2020 |
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 15.07.2020 |
+| *) Mit der Verordnung BGBl. II Nr. 534/2020 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 365/3 wurde ergänzt. |
 | ALTLAST N88: Deponie Oberleitner |
 | Bezirk: | Amstetten |
 | Gemeinde: | Aschbach-Markt |
@@ -1082,9 +1096,17 @@ language_status: "official"
 | Datum der Altlastausweisung: | 15.07.2020 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 15.07.2020 |
+| ALTLAST N90: Galvanik Metallwarenfabrik Kromag |
+| Bezirk: | Baden |
+| Gemeinde: | Hirtenberg |
+| Katastralgemeinde: Grundstücksnummern: | Hirtenberg (04312) 200/2 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1.12.2020 |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40224268","since":"2020-07-15","amended_by":"BGBl. II Nr. 295/2020"} -->
+<!-- {"label":"Anl. 4","id":"NOR40227999","since":"2020-12-01","amended_by":"BGBl. II Nr. 534/2020"} -->
 
 **Anhang 4**
 | Oberösterreich |
@@ -1346,11 +1368,12 @@ language_status: "official"
 | Bezirk: | Linz |
 | Gemeinde: | Linz |
 | Katastralgemeinde: | Lustenau (45204) |
-| Grundstücksnummern: | 1238/1, 1238/14, 1238/18 |
+| Grundstücksnummern*): | 1238/14, 1238/18 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 17.7.1996 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 28.7.1997 |
+| *) Mit der Verordnung BGBl. II Nr. 534/2020 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1238/1 wurde gestrichen. |
 | ALTLAST O31: Fa. Kempl |
 | Bezirk: | Linz |
 | Gemeinde: | Linz |
@@ -1654,12 +1677,14 @@ language_status: "official"
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 15.9.2004 |
 | ALTLAST O68: Textilreinigung Britta |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Linz Linz Urfahr (45212) .155/19 |
+| Bezirk: | Linz |
+| Gemeinde: | Linz |
+| Katastralgemeinde: | Urfahr (45212) |
+| Grundstücksnummer: | 216/1 |
 | Art der Altlast: | Altstandort |
-| Datum der Altlastausweisung: | 1.6.2005 |
-| Prioritätenklasse: | 3 |
-| Datum der Prioritätenklassifizierung: | 1.6.2005 |
-| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 155/19 wurde gestrichen, die Grundstücksnummer .155/19 wurde ergänzt. |
+| Datum der Altlastausweisung: | 15.10.2009 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 | ALTLAST O69: Deponie Freistadt |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Freistadt Freistadt Freistadt (41002) 252/1, 252/3, 253, 262, 263/2, 263/3, 282/3 |
 | Art der Altlast: | Altablagerung |
@@ -1779,9 +1804,18 @@ language_status: "official"
 | Datum der Altlastausweisung: | 01.09.2019 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 01.09.2019 |
+| ALTLAST O84: Maurerschottergrube |
+| Bezirk: | Wels |
+| Gemeinde: | Wels |
+| Katastralgemeinde: | Obereisenfeld (51218) |
+| Grundstücksnummern: | 359/28, 359/29, 359/30, 359/35, 359/43, 359/53 |
+| Art der Altlast: | Altablagerungen |
+| Datum der Altlastausweisung: | 1.12.2020 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40224269","since":"2020-07-15","amended_by":"BGBl. II Nr. 295/2020"} -->
+<!-- {"label":"Anl. 5","id":"NOR40228000","since":"2020-12-01","amended_by":"BGBl. II Nr. 534/2020"} -->
 
 **Anhang 5**
 | Salzburg |
@@ -1893,11 +1927,14 @@ language_status: "official"
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 1.7.2018 |
 | ALTLAST S17: Chemische Reinigung Mirabell-Counde |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Liefering II (56528) 173/2 |
+| Bezirk: | Salzburg |
+| Gemeinde: | Salzburg |
+| Katastralgemeinde: | Liefering II (56528) |
+| Grundstücksnummern: | 173/2, 173/4 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 1.7.2018 |
-| Prioritätenklasse: | 2 |
-| Datum der Prioritätenklassifizierung: | 1.7.2018 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 | ALTLAST S18: Mineralölkontamination Köchlgrube |
 | Bezirk: | Salzburg-Umgebung |
 | Gemeinde: | Wals-Siezenheim |
@@ -1916,6 +1953,15 @@ language_status: "official"
 | Datum der Altlastausweisung: | 15.07.2020 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 15.07.2020 |
+| ALTLAST S20: Chemische Reinigung Eder |
+| Bezirk: | Salzburg-Umgebung |
+| Gemeinde: | Mattsee |
+| Katastralgemeinde: | Mattsee (56529) |
+| Grundstücksnummern: | 816, 2130/4 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1.12.2020 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR40217342","since":"2019-09-01","amended_by":"BGBl. II Nr. 272/2019"} -->
@@ -2158,7 +2204,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 01.09.2019 |
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40194505","since":"2017-07-01","amended_by":"BGBl. II Nr. 186/2017"} -->
+<!-- {"label":"Anl. 7","id":"NOR40228001","since":"2020-12-01","amended_by":"BGBl. II Nr. 534/2020"} -->
 
 **Anhang 7**
 | Tirol |
@@ -2202,11 +2248,14 @@ language_status: "official"
 | Prioritätenklasse: | saniert |
 | Datum der Prioritätenklassifizierung: | 9.8.2000 |
 | ALTLAST T7: Rotteballendeponie Pill |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Gemeinde: Katastralgemeinde: Grundstücksnummern: . | Schwaz Pill Pill (87006) 1612, 1614, 1616, 1617, 1618, 1621, 1623 Weer Weer (87012) 197, 1644, 1645, 1647, 1648, 1651, 1652, 1654, 1655, 1659, 1660, 1661, 1662, 1663, 1664, 1665, 1670/1, 1673 |
+| Bezirk: | Schwaz |
+| Gemeinde: | Pill |
+| Katastralgemeinde: | Pill (87006) |
+| Grundstücksnummern*): Gemeinde: Katastralgemeinde: Grundstücksnummern*): | 1612, 1614, 1616, 1617, 1618, 1621, 1623 Weer Weer (87012) 1644, 1645, 1647, 1648, 1649, 1650, 1651, 1652, 1654/1, 1655, 1657, 1658, 1659, 1660, 1661, 1662, 1663, 1664, 1665, 1670/1 |
 | Art der Altlast: | Altablagerung |
 | Datum der Altlastausweisung: | 25.3.1993 |
-| Prioritätenklasse: | 2 |
-| Datum der Prioritätenklassifizierung: | 27.12.1996 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 | ALTLAST T8: Mülldeponie Elferbauer |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Kufstein Langkampfen Langkampfen (83009) 252, 253, 257, 262/1, 2802 |
 | Art der Altlast: | Altablagerung |
@@ -2322,7 +2371,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.7.2018 |
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40224270","since":"2020-07-15","amended_by":"BGBl. II Nr. 295/2020"} -->
+<!-- {"label":"Anl. 9","id":"NOR40228002","since":"2020-12-01","amended_by":"BGBl. II Nr. 534/2020"} -->
 
 **Anhang 9**
 | Wien |
@@ -2424,12 +2473,14 @@ language_status: "official"
 | Prioritätenklasse: | gesichert |
 | Datum der Prioritätenklassifizierung: | 1.7.2017 |
 | ALTLAST W16: Rembrandtin Donaufelderstraße |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): Katastralgemeinde**): Grundstücksnummern**): | Floridsdorf Wien, Floridsdorf Leopoldau (1613) 2428/1 Donaufeld (01603) 1559/2 |
+| Bezirk: | Floridsdorf |
+| Gemeinde: | Wien, Floridsdorf |
+| Katastralgemeinde: | Leopoldau (1613) |
+| Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | 1150/54, 2428/1, 2428/4 Donaufeld (01603) 1166/2, 1559/2 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 15.6.1993 |
-| Prioritätenklasse: | 2 |
-| Datum der Prioritätenklassifizierung: | 26.7.1993 |
-| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1559/2 wurde gestrichen. **) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Katastralgemeinde und die Grundstücksnummern aktualisiert. Die Katastralgemeinde Donaufeld (01603) und die Grundstücksnummer 1559/2 wurden ergänzt. |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 | ALTLAST W17: VCF-Perstorp |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Floridsdorf Wien, Floridsdorf Donaufeld (01603) 1296/1, 1320/1, 1320/19, 1320/25, 1333/1 |
 | Art der Altlast: | Altstandort |
@@ -2472,11 +2523,14 @@ language_status: "official"
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 15.07.2020 |
 | ALTLAST W23: Borfabrik Gotramgasse – Teilbereich Ost |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Donaustadt Wien, Donaustadt Stadlau (01665) 504/2, 505/2, 505/7 |
+| Bezirk: | Donaustadt |
+| Gemeinde: | Wien, Donaustadt |
+| Katastralgemeinde: | Stadlau (01665) |
+| Grundstücksnummern: | 504/2, 505/2, 505/7 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 15.3.2007 |
-| Prioritätenklasse: | 3 |
-| Datum der Prioritätenklassifizierung: | 15.3.2007 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 | ALTLAST W24: Putzerei Counde |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Liesing Wien, Liesing Atzgersdorf (01801) 347 |
 | Art der Altlast: | Altstandort |
@@ -2490,11 +2544,14 @@ language_status: "official"
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 15.9.2007 |
 | ALTLAST W26: Frachtenbahnhof Praterstern – Bereich Werkstätte |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leopoldstadt Wien, Leopoldstadt Leopoldstadt (01657) 1502/3, 1502/54 |
+| Bezirk: | Leopoldstadt |
+| Gemeinde: | Wien, Leopoldstadt |
+| Katastralgemeinde: | Leopoldstadt (01657) |
+| Grundstücksnummern: | 1502/3, 1502/54 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 1.1.2012 |
-| Prioritätenklasse: | 3 |
-| Datum der Prioritätenklassifizierung: | 1.1.2012 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 | ALTLAST W27: Tankstelle Schlickplatz |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Alsergrund Wien, Alsergrund Alsergrund (01002) 1556/2, 1556/10 |
 | Art der Altlast: | Altstandort |
@@ -2535,3 +2592,9 @@ language_status: "official"
 | Datum der Altlastausweisung: | 01.09.2019 |
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 01.09.2019 |
+| ALTLAST W33: Frachtenbahnhof Praterstern – Bereich Petroleumhof |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leopoldstadt Wien, Leopoldstadt Leopoldstadt (01657) 1502/54 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1.12.2020 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
