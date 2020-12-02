@@ -13,10 +13,10 @@ language_status: "official"
 # Bundesschatzscheingesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40142970","since":"2012-10-31","amended_by":"BGBl. I Nr. 91/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40228027","since":"2020-12-02","amended_by":"BGBl. I Nr. 121/2020"} -->
 
-§ 1. (1) Die Bundesministerin für Finanzen wird ermächtigt, zum Zwecke des Erlages der österreichischen Quoten zum Kapital bei internationalen Finanzinstitutionen, bei denen Österreich Mitglied ist, namens der Republik Österreich Bundesschatzscheine zu begeben.
-(2) Der jeweilige Stand der gemäß Abs. 1 begebenen und noch nicht eingelösten Bundesschatzscheine darf den Betrag von 500 Millionen Euro nicht übersteigen.
+§ 1. (1) Die Bundesministerin oder der Bundesminister für Finanzen wird ermächtigt, zum Zwecke des Erlages der österreichischen Quoten zum Kapital bei internationalen Finanzinstitutionen, bei denen Österreich Mitglied ist, namens der Republik Österreich Bundesschatzscheine zu begeben.
+(2) Der jeweilige Stand der gemäß Abs. 1 begebenen und noch nicht eingelösten Bundesschatzscheine darf den Betrag von 800 000 000 EUR nicht übersteigen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40142971","since":"2012-10-31","amended_by":"BGBl. I Nr. 91/2012"} -->
@@ -31,6 +31,6 @@ language_status: "official"
 (2) Die auf Grund des 3. Schatzscheingesetzes 1948 begebenen und noch nicht eingelösten Bundesschatzscheine behalten ihre Gültigkeit.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12051066","since":"1991-04-10"} -->
+<!-- {"label":"§ 4","id":"NOR40228028","since":"2020-12-02","amended_by":"BGBl. I Nr. 121/2020"} -->
 
-§ 4. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+§ 4. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Finanzen betraut.
