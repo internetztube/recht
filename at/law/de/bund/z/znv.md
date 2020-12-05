@@ -13,36 +13,36 @@ language_status: "official"
 # Zivilluftfahrt-Vorfall- und Notfall-Maßnahmen-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40092134","since":"2007-12-01"} -->
+<!-- {"label":"§ 1","id":"NOR40228215","since":"2020-12-05","amended_by":"BGBl. II Nr. 545/2020"} -->
 
 **I. Abschnitt**
 **ALLGEMEINES**
 **Geltungsbereich**
 § 1. (1) Mit dieser Verordnung werden, unbeschadet anderer Vorschriften, jene Maßnahmen, die bei einem Vorfall, einem Flugnotfall oder einem Notfall in der Zivilluftfahrt zu treffen sind, geregelt.
 (2) Die für Zivilflugplätze geltenden Bestimmungen dieser Verordnung sind für Militärflugplätze insoweit anzuwenden, als der Bundesminister für Landesverteidigung die Benützung von Militärflugplätzen für Zwecke der Zivilluftfahrt bewilligt hat und im Rahmen dieser Bewilligung internationaler Luftverkehr mit den hiefür erforderlichen ständigen Einrichtungen betrieben wird (§ 62 Abs. 3 des Luftfahrtgesetzes, BGBl. Nr. 253/1957 in der jeweils geltenden Fassung). Diesfalls tritt an die Stelle des Zivilflugplatzhalters bzw. des Halters eines Flughafens der Inhaber der Bewilligung gemäß § 62 des Luftfahrtgesetzes und an die Stelle der für die Erteilung der Zivilflugplatz-Bewilligung zuständigen Behörde der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Landesverteidigung.
+(3) Auf Flugplätze im Sinne des Art. 2 Abs. 1 lit. e der Verordnung (EU) 2018/1139 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Agentur der Europäischen Union für Flugsicherheit sowie zur Änderung der Verordnungen (EG) Nr. 2111/2005, (EG) Nr. 1008/2008, (EU) Nr. 996/2010, (EU) Nr. 376/2014 und der Richtlinien 2014/30/EU und 2014/53/EU, und zur Aufhebung der Verordnungen (EG) Nr. 552/2004 und (EG) Nr. 216/2008 und der Verordnung (EWG) Nr. 3922/91, ABl. Nr. L 212 vom 22.8.2018 S.1, die nicht gemäß Art. 2 Abs. 7 der Verordnung (EU) 2018/1139 freigestellt wurden, sind die §§ 7, 10 und 11 nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40092135","since":"2007-12-01"} -->
+<!-- {"label":"§ 2","id":"NOR40228216","since":"2020-12-05","amended_by":"BGBl. II Nr. 545/2020"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung gilt, soweit sich aus einzelnen Bestimmungen nichts anderes ergibt, als:
-- 1. Störung: eine Störung oder eine schwere Störung gemäß § 2 Abs. 6 und 7 des Unfalluntersuchungsgesetzes, BGBl. I Nr. 123/2005;
-- 2. Flugunfall: ein Unfall im Bereich der Luftfahrt gemäß § 2 Abs. 3 des Unfalluntersuchungsgesetzes;
+- 1. Störung: eine Störung oder eine schwere Störung gemäß Art. 2 Z 7 und 16 der Verordnung (EU) Nr. 996/2010 über die Untersuchung und Verhütung von Unfällen und Störungen in der Zivilluftfahrt und zur Aufhebung der Richtlinie 94/56/EG, ABl. Nr. L 295 vom 12.11.2010 S. 35;
+- 2. Flugunfall: ein Unfall im Bereich der Luftfahrt gemäß Art. 2 Z 1 der Verordnung (EU) Nr. 996/2010;
 - 3. Vorfall: eine Störung oder ein Flugunfall;
-- 4. Flugnot: ein Ereignis, bei welchem ein Luftfahrzeug vermisst wird, einen Flugunfall erlitten hat oder auf andere Weise in Not geraten ist;
+- 4. Flugnot: ein Ereignis, bei welchem ein Luftfahrzeug einen Flugunfall erlitten hat oder auf andere Weise in Not geraten ist;
 - 5. Flugverkehrsdienststellen: jene Stellen der Austro Control GmbH, die den Flugverkehrskontrolldienst (ATC), den Fluginformationsdienst (FIS) sowie den Alarmdienst ausüben;
 - 6. Notfall: Ereignis innerhalb der Flugplatzgrenzen, welches zB durch Naturkatastrophen, Brände, Gefahrguttransporte udgl. hervorgerufen wird und die Sicherheit der Luftfahrt gefährden kann;
 - 7. Einsatzleiter: die zur Leitung von Such- und Rettungsmaßnahmen innerhalb der Flugplatzrettungsbereiche (§ 6 Abs. 1) von den Zivilflugplatzhaltern bestellte Personen;
 - 8. Notsender (ELT): Ein Gerät, welches nach einem Unfall automatisch oder manuell ausgelöst, charakteristische Signale auf den dafür vorgesehenen Frequenzen abstrahlt;
-- 9. Notsignal: Signale und Zeichen im Sinne des Anhanges A der Luftverkehrsregeln 1967 (LVR 1967), BGBl. Nr. 56/1967 in der jeweils geltenden Fassung;
+- 9. Notsignal: Signale und Zeichen im Sinne der Anlage 1 der Durchführungsverordnung (EU) Nr. 923/2012 zur Festlegung gemeinsamer Luftverkehrsregeln und Betriebsvorschriften für Dienste und Verfahren der Flugsicherung und zur Änderung der Durchführungsverordnung (EG) Nr. 1035/2011 sowie der Verordnungen (EG) Nr. 1265/2007, (EG) Nr. 1794/2006, (EG) Nr. 730/2006, (EG) Nr. 1033/2006 und (EU) Nr. 255/2010, ABl. Nr. L 281 vom 13.10.2012 S.1 in der jeweils geltenden Fassung;
 - 10. Einsatzübung:
   - a) umfassende Einsatzübung: Übung, die zur Überprüfung des Einsatzplanes, aller Einrichtungen und des Zusammenwirkens aller Stellen, die Such- und/oder Rettungs- bzw. Notarztdienst durchzuführen bzw. an deren Durchführung mitzuwirken haben, dient; die ausführliche Analyse dieser umfassenden Einsatzübung unter Beiziehung aller an der Übung beteiligten Stellen ist Bestandteil dieser Übung;
   - b) Teil-Einsatzübung: Übung, die zur Überprüfung der Behebung von Unzulänglichkeiten, die bei der Durchführung der umfassenden Einsatzübung aufgetreten sind, dient;
 - 11. Flugplatzbezugspunkt: der Flugplatzbezugspunkt im Sinne des § 1 der Zivilflugplatzverordnung (ZFV 1972), BGBl. Nr. 313/1972;
-- 12. Notlandungen: Notlandungen im Sinne des § 10 Abs. 1 lit. a des Luftfahrtgesetzes;
-- 13. verantwortlicher Pilot: verantwortlicher Pilot im Sinne des § 2 LVR 1967;
-- 14. Anhang 14: Anhang 14, Band 1, zum Abkommen über die Internationale Zivilluftfahrt (AIZ), BGBl. Nr. 97/1949 in der jeweils geltenden Fassung;
-- 15. ärztlicher Leiter: eine in Österreich zur selbständigen Ausübung des ärztlichen Berufes befugte Person, welche zusätzlich die Qualifikation eines Notarztes im Sinne des § 40 des Ärztegesetzes 1998 (ÄrzteG 1998), BGBl. I Nr. 169/1998 in der jeweils geltenden Fassung, aufzuweisen hat.
+- 12. Notlandungen: Notlandungen im Sinne des § 10 Abs. 1 Z 1 des Luftfahrtgesetzes;
+- 13. verantwortlicher Pilot: verantwortlicher Pilot im Sinne von Art. 2 Z 100 der Durchführungsverordnung (EU) Nr. 923/2012.
+(Anm.: Z 14 und 15 aufgehoben durch BGBl. II Nr. 545/2020)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40092136","since":"2007-12-01"} -->
@@ -81,26 +81,11 @@ language_status: "official"
 (3) Die Zivilflugplatzhalter sind während der Betriebszeiten im Falle eines Flugnotfalles innerhalb des Flugplatzrettungsbereiches oder eines Notfalles zur raschen und wirksamen Durchführung von Such- und/oder Rettungsmaßnahmen verpflichtet. Bei Vorliegen einer Katastrophe liegt die Durchführung der Rettungsmaßnahmen bis zum Eintreffen der nach den jeweiligen landesrechtlichen Bestimmungen über den Katastrophenschutz bzw. über die Katastrophenhilfe zuständigen Behörden und Stellen zunächst beim Zivilflugplatzhalter. Danach obliegt die Durchführung der Rettungsmaßnahmen den nach den jeweiligen landesrechtlichen Bestimmungen über den Katastrophenschutz bzw. über die Katastrophenhilfe zuständigen Behörden und Stellen, wobei der Einsatzleiter (Abs. 2) von diesen bezüglich der flugplatzspezifischen Gegebenheiten beizuziehen ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40092140","since":"2007-12-01"} -->
+<!-- {"label":"§ 7","id":"NOR40228217","since":"2020-12-05","amended_by":"BGBl. II Nr. 545/2020"} -->
 
 **Bereitstellung und Einsatz von Geräten und Hilfsmitteln durch die Zivilflugplatzhalter**
 § 7. (1) Die Zivilflugplatzhalter sind verpflichtet, während der Betriebszeit auf den Flugplätzen geeignete Rettungs- und Feuerlöschgeräte sowie sonstige Hilfsmittel (wie Sanitätsmaterial, Krankentragen, Decken und geeignete Nachrichtenmittel) im jeweils erforderlichen Ausmaß einsatzfähig bereitzuhalten und erforderlichenfalls einzusetzen.
-(2) Halter von Flughäfen sind außerdem verpflichtet, eine Flughafenfeuerwehr und eine Erste-Hilfe-Station einzurichten. Diese müssen über entsprechend geschultes Personal und über die geeignete Ausrüstung verfügen, insbesondere auch über geeignete Feuerlösch- und Rettungsfahrzeuge.
-(3) Halter von Flughäfen haben hinsichtlich der Flughafenfeuerwehr eine dokumentierte Darstellung der Aufbau- und Ablauforganisation einschließlich des Objektbrandschutzes in Form eines Feuerwehrbetriebshandbuches zu erstellen und jeweils auf dem letzten Stand zu halten. In diesem Feuerwehrbetriebshandbuch sind die Organisationsstruktur, die Verfahren und Ressourcen zur Verwirklichung der Aufgaben der Flughafenfeuerwehr und die Verantwortlichkeiten und Kompetenzen festzulegen. Es hat insbesondere zu enthalten:
-- 1. die relevanten Bestimmungen des Anhanges 14,
-- 2. Verfahren, welche sicherstellen, dass die gemäß Anhang 14 geforderte Reaktionszeit von drei Minuten (empfohlen zwei Minuten) eingehalten werden kann,
-- 3. den Namen des Feuerwehrkommandanten, seiner Stellvertreter sowie der übrigen Mitglieder,
-- 4. ein Ausbildungs- und Fortbildungsprogramm (entsprechend den diesbezüglichen Bestimmungen des Anhanges 14),
-- 5. den jeweils aktuellen Stand der Ausbildung der einzelnen Mitglieder,
-- 6. Angaben über die jeweilige Flughafenkategorie gemäß den entsprechenden Bestimmungen des Anhanges 14 sowie die entsprechend diesen Anforderungen vorhandenen Fahrzeuge, Löschmittel und Löschmittelreserven und
-- 7. ein Verzeichnis aller Feuerwehrfahrzeuge und der sonstigen Ausrüstung.
-(4) Das Verzeichnis gemäß Abs. 3 Z 6 ist der für die Erteilung der Zivilflugplatz-Bewilligung zuständigen Behörde zur Genehmigung vorzulegen. Die Genehmigung ist zu erteilen, wenn den Anforderungen des Anhanges 14 entsprochen wird. Die Genehmigung ist zu widerrufen, wenn die Anforderungen nicht mehr erfüllt werden.
-(5) Halter von Flughäfen haben hinsichtlich der Erste-Hilfe-Station im Einvernehmen mit dem ärztlichen Leiter eine dokumentierte Darstellung der Aufbau- und Ablauforganisation in Form eines Betriebshandbuches zu erstellen und jeweils auf dem letzten Stand zu halten. In diesem Betriebshandbuch sind die Organisationsstruktur, die Verfahren und Ressourcen zur Verwirklichung der Aufgaben der Erste-Hilfe-Station und die Verantwortlichkeiten und Kompetenzen festzulegen. Es hat insbesondere zu enthalten:
-- 1. den Namen des ärztlichen Leiters der Erste-Hilfe-Station und eventueller Stellvertreter sowie des sonstigen Personals,
-- 2. ein Ausbildungs- und Fortbildungsprogramm sowie den jeweils aktuellen Stand der Ausbildung des Personals,
-- 3. ein Verzeichnis der Hilfsmittel gemäß Abs. 1 sowie der Ausrüstung der jeweiligen Erste-Hilfe-Station und der Rettungsfahrzeuge und
-- 4. Regelungen hinsichtlich der Rufbereitschaft des ärztlichen Leiters und, sofern dieser während der Betriebszeiten nicht permanent anwesend ist, seiner Stellvertreter während der Betriebszeiten.
-(6) Die für die Erteilung der Zivilflugplatz-Bewilligung zuständige Behörde kann den Zivilflugplatzhaltern erforderlichenfalls zur Wahrung der Sicherheit der Luftfahrt geeignete zusätzliche Maßnahmen mit Bescheid vorschreiben.
+(2) Die für die Erteilung der Zivilflugplatz-Bewilligung zuständige Behörde kann den Zivilflugplatzhaltern erforderlichenfalls zur Wahrung der Sicherheit der Luftfahrt geeignete zusätzliche Maßnahmen mit Bescheid vorschreiben.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40092141","since":"2007-12-01"} -->
@@ -122,29 +107,28 @@ language_status: "official"
 (3) Die Änderungen der im Abs. 2 Z 1 bis 3 angeführten Angaben des Meldeplanes sind der Austro Control GmbH und den am Such- und Rettungsdienst mitwirkenden Stellen (§ 5) unverzüglich bekannt zu geben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40092143","since":"2007-12-01"} -->
+<!-- {"label":"§ 10","id":"NOR40228218","since":"2020-12-05","amended_by":"BGBl. II Nr. 545/2020"} -->
 
 **Einsatzpläne der Zivilflugplatzhalter**
 § 10. (1) Zur Sicherstellung eines raschen und wirksamen Einsatzes während der Betriebszeiten des Zivilflugplatzes bei Flugnotfällen innerhalb des Flugplatzrettungsbereiches sowie Notfällen sind von den Zivilflugplatzhaltern Einsatzpläne zu erstellen.
 (2) Die Einsatzpläne haben zu enthalten:
-- 1. die für die Auslösung von Rettungs- und Feuerlöschmaßnahmen vorgesehenen Alarmzeichen (zum Beispiel Sirenengeheul, Glockenzeichen oder Feuerwerkskörper);
-- 2. den Namen des Zivilflugplatzhalters, des Einsatzleiters und gegebenenfalls des ärztlichen Leiters sowie deren Stellvertreter;
+- 1. die für die Auslösung von Rettungs- und Feuerlöschmaßnahmen vorgesehenen Alarmzeichen;
+- 2. den Namen des Zivilflugplatzhalters und des Einsatzleiters sowie deren Stellvertreter;
 - 3. die Fernsprechnummer der in Z 2 genannten Personen;
-- 4. die Fernsprech- und Telefaxnummern sowie Anschriften der nächsten Polizeidienststelle, der nach den landesgesetzlichen Bestimmungen über den Katastrophenschutz bzw. die Katastrophenhilfe zuständigen Behörden, der nächstgelegenen Feuerwehr- und Rettungsstellen, Krankenanstalten und niedergelassenen Ärzte;
+- 4. die Fernsprech- und Telefaxnummern sowie Anschriften und Angaben zur Alarmierung der nächsten Polizeidienststelle, der nach den landesgesetzlichen Bestimmungen über den Katastrophenschutz bzw. die Katastrophenhilfe zuständigen Behörden, der nächstgelegenen Feuerwehr- und Rettungsstellen, Krankenanstalten und niedergelassenen Ärzte;
 - 5. die Anschrift, die Fernsprech- und Telefaxnummern, die E-Mail-Adressen, die Adressen des festen Flugfernmeldenetzes (AFTN) sowie die Funkfrequenz der Such- und Rettungszentrale;
 - 6. die Abgrenzung der Aufgaben der nach dem Einsatzplan Mitwirkenden;
-- 7. soweit es unter Bedachtnahme auf den Betriebsumfang des Zivilflugplatzes und die örtlichen Verhältnisse erforderlich erscheint, eine in Planquadrate unterteilte Karte des Flugplatzrettungsbereiches (Maßstab 1 : 25 000 oder 1 : 50 000), in welcher die vorhandenen Wasserentnahmestellen sowie alle Zufahrtswege und natürlichen Bodenerhebungen besonders gekennzeichnet sein müssen;
+- 7. soweit es unter Bedachtnahme auf den Betriebsumfang des Zivilflugplatzes und die örtlichen Verhältnisse erforderlich erscheint, eine in Planquadrate unterteilte Karte des Flugplatzrettungsbereiches, in welcher die vorhandenen Wasserentnahmestellen sowie alle Zufahrtswege und etwaige schwierige Geländeformen (z. B. Erhebungen, Vertiefungen, Gewässer, Sumpfgebiete etc.) besonders gekennzeichnet sein müssen;
 - 8. Anzahl, Art und Weise und Umfang der Einsatzübungen gemäß § 11.
 (3) Der Zivilflugplatzhalter hat den Einsatzplan der zur Erteilung der Zivilflugplatz-Bewilligung zuständigen Behörde zur Genehmigung vorzulegen. Diese Genehmigung ist zu erteilen, wenn auf Grund des Einsatzplanes unter Bedachtnahme auf den Betriebsumfang des betreffenden Zivilflugplatzes und die örtlichen Verhältnisse ein rascher und wirksamer Einsatz gewährleistet erscheint. Vor der Genehmigung des Einsatzplanes sind die Austro Control GmbH, die örtlichen Sicherheitsbehörden, die örtlich zuständige Landesregierung und der Landeskatastrophendienst zu hören. Die Genehmigung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die Sicherheit der Luftfahrt erforderlich ist. Die Genehmigung ist zu widerrufen, wenn eine der Genehmigungsvoraussetzungen nicht oder nicht mehr vorliegt oder gegen Auflagen verstoßen worden ist. Änderungen des Einsatzplanes sind nur dann zur Genehmigung vorzulegen, wenn dadurch der Ablauf des Einsatzes berührt wird.
 (4) Der Einsatzplan ist vom Zivilflugplatzhalter immer am letzten Stand zu halten und an einer allgemein zugänglichen, auffallenden Stelle am Zivilflugplatz aufzulegen. Der genehmigte Einsatzplan und jede Änderung des Einsatzplanes sind der Austro Control GmbH sowie allen für die Durchführung von Such- und Rettungsmaßnahmen im Flugplatzrettungsbereich in Betracht kommenden Stellen und den nach den jeweiligen landesgesetzlichen Bestimmungen über den Katastrophenschutz bzw. über die Katastrophenhilfe zuständigen Behörden unverzüglich zu übermitteln und von diesen zu beachten. Nicht genehmigungspflichtige Änderungen des Einsatzplanes sind außerdem der zur Erteilung der Zivilflugplatz-Bewilligung zuständigen Behörde vom Zivilflugplatzhalter unverzüglich bekannt zu geben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40092144","since":"2007-12-01"} -->
+<!-- {"label":"§ 11","id":"NOR40228219","since":"2020-12-05","amended_by":"BGBl. II Nr. 545/2020"} -->
 
 **Einsatzübungen**
-§ 11. (1) Alle Stellen, die gemäß den Bestimmungen dieser Verordnung einen Such- oder/und Rettungs- bzw. Notarztdienst durchzuführen haben bzw. an der Durchführung mitzuwirken haben (§ 5), müssen zur Sicherstellung eines raschen und wirksamen Einsatzes die im Interesse eines wirksamen Such- und Rettungsdienstes erforderlich erscheinenden Einsatzübungen durchführen. Zivilflugplatzhalter haben jedenfalls längstens alle zwei Jahre eine umfassende Einsatzübung und im Zeitraum zwischen zwei umfassenden Einsatzübungen eine Teil-Einsatzübung durchzuführen, wobei innerhalb von drei Monaten nach einer erfolgten Einsatzübung der für die Erteilung der Zivilflugplatz-Bewilligung zuständigen Behörde und der Austro Control GmbH darüber ein schriftlicher Bericht vorzulegen ist.
-(2) Für die Durchführung der Einsatzübungen innerhalb des Flugplatzrettungsbereiches von Flughäfen sind die diesbezüglichen Bestimmungen des Anhanges 14 anzuwenden.
-(3) Ist seit der letzten umfassenden Einsatzübung ein Notfall bzw. innerhalb des Flugplatzrettungsbereiches ein Flugnotfall eingetreten, welche umfassende Such- und Rettungsmaßnahmen erforderlich gemacht haben, kann die Frist gemäß Abs. 1 zur Durchführung der nächsten umfassenden Einsatzübung vom Zivilflugplatzhalter um zwei Jahre verlängert werden, sofern auf Grund der durchgeführten Such- und Rettungsmaßnahmen dem Zweck einer Einsatzübung entsprechende Erkenntnisse erlangt werden konnten. Der Zivilflugplatzhalter hat die für die Erteilung der Zivilflugplatz-Bewilligung zuständige Behörde und die Austro Control GmbH unter Darlegung der Gründe über diese Fristverlängerung zu benachrichtigen.
+§ 11. (1) Alle Stellen, die gemäß den Bestimmungen dieser Verordnung einen Such- oder/und Rettungs- bzw. Notarztdienst durchzuführen haben bzw. an der Durchführung mitzuwirken haben (§ 5), müssen zur Sicherstellung eines raschen und wirksamen Einsatzes die im Interesse eines wirksamen Such- und Rettungsdienstes erforderlich erscheinenden Einsatzübungen durchführen. Zivilflugplatzhalter haben jedenfalls längstens alle zwei Jahre eine umfassende Einsatzübung und im Zeitraum zwischen zwei umfassenden Einsatzübungen eine Teil-Einsatzübung durchzuführen, wobei innerhalb von 60 Tagen nach einer erfolgten Einsatzübung der für die Erteilung der Zivilflugplatz-Bewilligung zuständigen Behörde und der Austro Control GmbH darüber ein schriftlicher Bericht vorzulegen ist.
+(2) Ist seit der letzten umfassenden Einsatzübung ein Notfall bzw. innerhalb des Flugplatzrettungsbereiches ein Flugnotfall eingetreten, welche umfassende Such- und Rettungsmaßnahmen erforderlich gemacht haben, kann die Frist gemäß Abs. 1 zur Durchführung der nächsten umfassenden Einsatzübung vom Zivilflugplatzhalter um zwei Jahre verlängert werden, sofern auf Grund der durchgeführten Such- und Rettungsmaßnahmen dem Zweck einer Einsatzübung entsprechende Erkenntnisse erlangt werden konnten. Der Zivilflugplatzhalter hat die für die Erteilung der Zivilflugplatz-Bewilligung zuständige Behörde und die Austro Control GmbH unter Darlegung der Gründe über diese Fristverlängerung zu benachrichtigen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40092145","since":"2007-12-01"} -->
@@ -264,20 +248,19 @@ language_status: "official"
 § 23. Ob und inwieweit für die Kosten von Such- und Rettungsmaßnahmen Ersatz zu leisten ist, richtet sich nach den Bestimmungen des Sozialversicherungs- und Zivilrechts.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40092157","since":"2007-12-01"} -->
+<!-- {"label":"§ 24","id":"NOR40228220","since":"2020-12-05","amended_by":"BGBl. II Nr. 545/2020"} -->
 
 **Übergangsbestimmungen**
-§ 24. (1) Zum Zeitpunkt des Inkrafttretens dieser Verordnung bestehende Bescheide gemäß der Zivilluftfahrt- Such- und Rettungsdienstverordnung 1999 (ZSRV 1999), BGBl. II Nr. 376, gelten als auf Grund dieser Verordnung erlassen.
-(2) Die Halter von Flughäfen haben bis längstens 31. März 2008 die Betriebshandbücher gemäß § 7 Abs. 3 und 5 zu erstellen und die gemäß § 7 Abs. 4 erforderliche Genehmigung zu beantragen. Diese Betriebshandbücher und die gemäß § 7 Abs. 4 erteilte Genehmigung ersetzen die hinsichtlich der Flughafenfeuerwehr und Sanitätsstelle erteilten Genehmigungen gemäß der ZSRV 1999.
-(3) Die Zivilflugplatzhalter haben die Einsatzpläne bis längstens 31. März 2008 an die Anforderungen gemäß § 10 Abs. 2 anzupassen.
+§ 24. Zum Zeitpunkt des Inkrafttretens dieser Verordnung bestehende Bescheide gemäß der Zivilluftfahrt- Such- und Rettungsdienstverordnung 1999 (ZSRV 1999), BGBl. II Nr. 376, gelten als auf Grund dieser Verordnung erlassen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40216078","since":"2019-07-12","amended_by":"BGBl. II Nr. 209/2019"} -->
+<!-- {"label":"§ 25","id":"NOR40228221","since":"2020-12-05","amended_by":"BGBl. II Nr. 545/2020"} -->
 
 **In- und Außerkrafttreten**
 § 25. (1) Diese Verordnung tritt mit 1. Dezember 2007 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Zivilluftfahrt-Such- und Rettungsdienstverordnung 1999 (ZSRV 1999), BGBl. II Nr. 376, mit Ausnahme des § 27 Abs. 2, außer Kraft.
 (3) § 6 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 209/2019 tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
+(4) § 1 Abs. 3, § 2 Z 1, 2, 4, 9, 12 und 13, § 7, § 10 Abs. 2 Z 1, 2, 4 und 7, § 11 und § 24 in der Fassung der Verordnung BGBl. II Nr. 545/2020 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft, zugleich tritt § 2 Z 14 und 15 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40092159","since":"2007-12-01"} -->
