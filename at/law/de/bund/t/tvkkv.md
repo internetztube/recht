@@ -44,13 +44,14 @@ language_status: "official"
 § 5. Gemäß § 42 Abs. 7 TVG 2012 sind ausgefüllte Kriterienkataloge sechs Monate ab der Veröffentlichung gemäß § 31 Abs. 4 TVG 2012 Antragsvoraussetzung gemäß § 26 Abs. 2 Z 8 TVG 2012.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40178168","since":"2016-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40228239","since":"2020-12-05","amended_by":"BGBl. II Nr. 542/2020"} -->
 
 **Inkrafttreten**
-§ 6. Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
+§ 6. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
+(2) Der Titel, die Promulgationsklausel sowie die Kriterien 1.3, 3.1.2 bis 3.1.3.2, 3.2, 3.2.1 und 3.2.2 der Anlage in der Fassung der Tierversuchsrechtsänderungsverordnung 2020, BGBl. II Nr. 542/2020, treten mit dem Ablauf des Tages der Freigabe zur Abfrage im Rechtsinformationssystem des Bundes in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40178169","since":"2016-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40228240","since":"2020-12-05","amended_by":"BGBl. II Nr. 542/2020"} -->
 
 **Anlage**
 **Kriterienkatalog**
