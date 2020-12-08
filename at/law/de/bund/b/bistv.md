@@ -13,22 +13,24 @@ language_status: "official"
 # Bildungsstandardsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40140190","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40228260","since":"2020-12-08","amended_by":"BGBl. II Nr. 548/2020"} -->
 
 **Geltungsbereich**
-§ 1. (1) Diese Verordnung legt in der Anlage für die nachstehend genannten Pflichtgegenstände Bildungsstandards für die 4. Schulstufe der Volksschule sowie für die 8. Schulstufe der Volksschuloberstufe, der Hauptschule, der Neuen Mittelschule und der allgemein bildenden höheren Schule fest:
+§ 1. (1) Diese Verordnung legt in der Anlage für die nachstehend genannten Pflichtgegenstände Bildungsstandards für die 4. Schulstufe der Volksschule sowie für die 8. Schulstufe der Volksschuloberstufe, der Mittelschule und der allgemeinbildenden höheren Schule fest:
 - 1. Volksschule, 4. Schulstufe: Deutsch/Lesen/Schreiben, Mathematik;
-- 2. Volksschuloberstufe, Hauptschule, Neue Mittelschule und allgemein bildende höhere Schule, jeweils 8. Schulstufe: Deutsch, (Erste) Lebende Fremdsprache (Englisch), Mathematik.
-(2) § 3 Abs. 2 und 3 dieser Verordnung findet hinsichtlich
-- 1. Schülerinnen und Schülern mit Körper- oder Sinnesbehinderung oder mit sonderpädagogischem Förderbedarf sowie
+- 2. Volksschuloberstufe, Mittelschule und allgemeinbildende höhere Schule, jeweils 8. Schulstufe: Deutsch, (Erste) Lebende Fremdsprache (Englisch), Mathematik.
+(2) Die §§ 4 bis 6 legen die Art und Durchführung der Überprüfung von Bildungsstandards fest. Diese sind in der 3. und 4. sowie 7. und 8. Schulstufe durchzuführen.
+(3) § 3 Abs. 2 und 3 findet hinsichtlich
+- 1. Schülerinnen und Schülern mit einer körperlichen, psychischen oder geistigen Behinderung oder einer Sinnesbehinderung oder mit sonderpädagogischem Förderbedarf sowie
 - 2. außerordentlicher Schülerinnen und Schüler gemäß § 4 des Schulunterrichtsgesetzes
 unter besonderer Bedachtnahme auf die konkrete Behinderung sowie auf die außerordentliche Schülereigenschaft (insbesondere die Kenntnisse der Unterrichtssprache) Anwendung.
-(3) § 3 Abs. 4 und § 4 dieser Verordnung sind auf Schülerinnen und Schüler gemäß Abs. 2 Z 2 jedenfalls nicht anzuwenden. Auf Schülerinnen und Schüler gemäß Abs. 2 Z 1 sind die genannten Bestimmungen dann nicht anzuwenden, wenn sie im betreffenden Pflichtgegenstand
-- 1. in der 4. oder 8. Schulstufe nach dem Lehrplan der Sonderschule oder nach dem Lehrplan einer niedrigeren Schulstufe unterrichtet wurden oder
-- 2. selbst mit allenfalls im Unterricht zur Verfügung stehenden Unterrichts- oder Hilfsmittel unter den vorgegebenen Testbedingungen die gestellten Aufgaben voraussichtlich nicht lösen können.
+(4) Auf Schülerinnen und Schüler gemäß Abs. 3 Z 1 sind § 3 Abs. 4 und die §§ 4 bis 6 dann nicht anzuwenden, wenn sie im betreffenden Pflichtgegenstand
+- 1. in der 3. oder 4. oder 7. oder 8. Schulstufe nach dem Lehrplan der Sonderschule oder nach dem Lehrplan einer niedrigeren Schulstufe unterrichtet wurden oder
+- 2. selbst mit allenfalls im Unterricht zur Verfügung stehenden Unterrichts- oder Hilfsmitteln unter den vorgegebenen Testbedingungen die gestellten Aufgaben voraussichtlich nicht lösen können.
+(5) § 3 Abs. 4 und § 6 Abs. 2 Z 2 dieser Verordnung sind auf Schülerinnen und Schüler gemäß Abs. 3 Z 2 jedenfalls nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40103920","since":"2009-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40228261","since":"2020-12-08","amended_by":"BGBl. II Nr. 548/2020"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung sind
@@ -37,9 +39,10 @@ unter besonderer Bedachtnahme auf die konkrete Behinderung sowie auf die außero
 - 3. „grundlegende Kompetenzen“ solche, die wesentliche inhaltliche Bereiche eines Gegenstandes abdecken und somit für den Aufbau von Kompetenzen, deren nachhaltiger Erwerb für die weitere schulische und berufliche Bildung von zentraler Bedeutung ist, maßgeblich sind;
 - 4. „Kompetenzmodelle“ prozessorientierte Modellvorstellungen über den Erwerb von fachbezogenen oder fächerübergreifenden Kompetenzen. Sie strukturieren Bildungsstandards innerhalb eines Unterrichtsgegenstandes und stützen sich dabei auf fachdidaktische sowie fachsystematische Gesichtspunkte;
 - 5. „Kompetenzbereiche“ fertigkeitsbezogene Teilbereiche des Kompetenzmodells.
+- 6. „Kompetenzerhebungen“ gemäß § 4 IQS-G, BGBl. I Nr. 50/2019, und § 17 Abs. 1a SchUG standardisierte Testverfahren zur Überprüfung der durch die Bildungsstandards formulierten Lernergebnisse. Ziel ist die Feststellung des Lernstandes im Verhältnis zu den definierten Lernzielen. Dies dient der Förderplanung, Förderung, sowie der Unterrichtsplanung und Qualitätsentwicklung im österreichischen Schulwesen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40103921","since":"2009-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40228262","since":"2020-12-08","amended_by":"BGBl. II Nr. 548/2020"} -->
 
 **Funktionen der Bildungsstandards**
 § 3. (1) Bildungsstandards sollen Aufschlüsse über den Erfolg des Unterrichts und über Entwicklungspotentiale des österreichischen Schulwesens liefern. Darüber hinaus sollen sie
@@ -47,32 +50,49 @@ unter besonderer Bedachtnahme auf die konkrete Behinderung sowie auf die außero
 - 2. durch konkrete Vergleichsmaßstäbe die bestmögliche Diagnostik als Grundlage für individuelle Förderung sicher stellen und
 - 3. wesentlich zur Qualitätsentwicklung in der Schule beitragen.
 (2) Zum Zweck der nachhaltigen Ergebnisorientierung in der Planung und Durchführung von Unterricht haben die Lehrerinnen und Lehrer den systematischen Aufbau der zu vermittelnden Kompetenzen und die auf diese bezogenen Bildungsstandards bei der Planung und Gestaltung ihrer Unterrichtsarbeit zu berücksichtigen (Orientierungsfunktion gemäß Abs. 1 Z 1).
-(3) Die Leistungen der Schülerinnen und Schüler sind in allen Schulstufen unter Zugrundelegung der Bildungsstandards für die 4. bzw. für die 8. Schulstufe besonders zu beobachten und zu analysieren. Auf der Basis des diagnostischen Vergleiches von zu erlangenden und individuell erworbenen Kompetenzen ist eine bestmögliche individuelle Förderung der Schülerinnen und Schüler sicher zu stellen (Förderungsfunktion gemäß Abs. 1 Z 2).
-(4) Durch periodische Standardüberprüfungen sind die von den Schülerinnen und Schülern bis zur 4. bzw. zur 8. Schulstufe erworbenen Kompetenzen objektiv festzustellen und mit den angestrebten Lernergebnissen zu vergleichen. Standardüberprüfungen sind auf Anordnung der Schulbehörden für die 8. Schulstufe ab dem Schuljahr 2011/12 und für die 4. Schulstufe ab dem Schuljahr 2012/13 durchzuführen und deren Auswertungen sind den Schulen rückzumelden. Die Auswertungen der Standardüberprüfung und deren Rückmeldungen haben so zu erfolgen, dass sie für Zwecke der Qualitätsentwicklung an den Schulen herangezogen werden können. Maßnahmen der Qualitätsentwicklung sind zu dokumentieren und periodisch zu evaluieren (Evaluationsfunktion gemäß Abs. 1 Z 3).
+(3) Die Leistungen der Schülerinnen und Schüler sind in allen Schulstufen unter Zugrundelegung der Bildungsstandards für die 4. bzw. für die 8. Schulstufe besonders zu beobachten und zu analysieren. Zum Zweck der Feststellung des Lernniveaus im Verhältnis zu den definierten Lernzielen und mit dem Ziel der Förderplanung sind in der 3. und 4. sowie der 7. und 8. Schulstufe Kompetenzerhebungen durchzuführen. Auf der Basis des Vergleiches von zu erlangenden und individuell erworbenen Kompetenzen ist eine bestmögliche individuelle Förderung der Schülerinnen und Schüler sicherzustellen (Förderungsfunktion gemäß Abs. 1 Z 2). Eine gemeinsame Reflexion der Ergebnisse der Kompetenzerhebungen im Rahmen gemäß Schulunterrichtsgesetz bestehender Gesprächsformate unter Einbindung der Schülerinnen und Schüler sowie Erziehungsberechtigten ist vorzusehen.
+(4) Die basierend auf den Ergebnissen der Kompetenzerhebungen gesetzten Maßnahmen der Qualitätsentwicklung sindzu dokumentieren und periodisch zu evaluieren (Evaluationsfunktion gemäß Abs. 1 Z 3).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40103922","since":"2009-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40228263","since":"2020-12-08","amended_by":"BGBl. II Nr. 548/2020"} -->
 
-**Standardüberprüfungen**
-§ 4. (1) An öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten Schulen der in § 1 genannten Schularten sind hinsichtlich der in § 1 Z 1 und 2 genannten Pflichtgegenstände und Schulstufen im Abstand von drei Jahren Standardüberprüfungen durchzuführen.
-(2) Bei den Standardüberprüfungen ist durch validierte Aufgabenstellungen der Grad der Kompetenzerreichung durch die Schülerinnen und Schüler zu messen. Die gestellten Aufgaben müssen sich aus den Bildungsstandards ableiten lassen. Sie sind so zu wählen, dass die individuellen Testergebnisse, nachdem sie zu den Bildungsstandards in Relation gesetzt wurden, Aufschluss über den nachhaltigen Erwerb von Kompetenzen ermöglichen.
-(3) Als Verfahren der Standardüberprüfung kommen
+**Kompetenzerhebungen**
+§ 4. Es sind die von den Schülerinnen und Schülern an öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten Schulen bis zur 3. oder 4. oder 7. oder 8. Schulstufe erworbenen Kompetenzen durch periodische Kompetenzerhebungen objektiv festzustellen. Die so festgestellten Kompetenzen sind mit den angestrebten Lernergebnissen zu vergleichen. Die Bestimmungen über die Leistungsfeststellungen und -beurteilungen sowie über die Aufnahme an einer Schule bleiben von dieser Verordnung unberührt.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40228266","since":"2020-12-08","amended_by":"BGBl. II Nr. 548/2020"} -->
+
+**Aufgabenstellungen der Kompetenzerhebungen**
+§ 5. (1) Bei den Kompetenzerhebungen ist durch validierte Aufgabenstellungen der Grad der Kompetenzerreichung durch die Schülerinnen und Schüler festzustellen. Die gestellten Aufgaben müssen sich aus den Bildungsstandards und aus den Lehrplänen der jeweiligen Schulstufe ableiten lassen. Sie sind so zu wählen, dass die individuellen Testergebnisse, nachdem sie zu den Bildungsstandards in Relation gesetzt wurden, Aufschluss über den nachhaltigen Erwerb von Kompetenzen ermöglichen.
+(2) Als Verfahren der Kompetenzerhebung kommen
 - 1. Tests mit schriftlich zu lösenden Aufgaben in den sprachlichen und mathematischen Gegenständen sowie
 - 2. Befragungen mit mündlich zu lösenden Aufgaben in den sprachlichen Gegenständen
 in Betracht.
-(4) Die Auswertungen der Standardüberprüfungen haben so zu erfolgen, dass auf deren Basis Maßnahmen zur Qualitätsentwicklung bundesweit, landesweit und schulbezogen erfolgen können. Die individuellen Ergebnisse der Standardüberprüfung dürfen nicht auf eine bestimmte Schülerin oder auf einen bestimmten Schüler zurückgeführt werden können, außer durch diese oder diesen selbst.
-(5) Die Bestimmungen über die Leistungsfeststellungen und -beurteilungen bleiben von dieser Verordnung unberührt.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR40140191","since":"2012-05-31","amended_by":"BGBl. II Nr. 185/2012"} -->
+## § 6
+<!-- {"label":"§ 6","id":"NOR40228267","since":"2020-12-08","amended_by":"BGBl. II Nr. 548/2020"} -->
+
+**Auswertungen der Kompetenzerhebungen**
+§ 6. (1) Die Auswertungen der Kompetenzerhebungen und deren Rückmeldungen haben so zu erfolgen, dass sie für Zwecke der individuellen Förderplanung ebenso wie für Unterrichts- und Qualitätsentwicklung an den Schulen landesweit und bundesweit herangezogen werden können. Dabei ist auch darauf Bedacht zu nehmen, die Ergebnisse auf Standortebene in einen Kontext mit den aufgrund der sozioökonomischen Rahmenbedingungen erwartbaren Ergebnissen zu setzen.
+(2) Die Rückmeldungen haben
+- 1. für die Testungen auf der 3., 4., 7. und 8. Schulstufe jährlich in Form von Schülerinnen- und Schüler-, Klassen- sowie Schulergebnisberichten zur Einsicht und Verwendung durch die Schülerin oder den Schüler, ihre oder seine Erziehungsberechtigten, die zuständigen Lehrpersonen und die Schulleitung sowie
+- 2. für die Testungen auf der 4. und 8. Schulstufe zusätzlich alle drei Jahre in Form von aggregierten Ergebnisberichten für die Ebenen der Schulleitung, der Bildungsregion, der Bildungsdirektion und der zuständigen Bundesministerin bzw. des zuständigen Bundesministers
+zu erfolgen.
+(3) Die individuellen Ergebnisse der Kompetenzerhebungen dürfen zu keinem Zeitpunkt auf die betreffende Person rückführbar sein, ausgenommen für einen Zeitraum von 24 Monaten durch die betreffende Schülerin oder den betreffenden Schüler selbst und ihre oder seine Erziehungsberechtigten, sowie die zuständigen Lehrpersonen und die Schulleitung, sofern die Ergebnisse aus einer Kompetenzerhebung als Grundlage für Maßnahmen zur individuellen Förderung definiert sind.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40228264","since":"2020-12-08","amended_by":"BGBl. II Nr. 548/2020"} -->
 
 **Inkrafttreten**
-§ 5. (1) Diese Verordnung tritt mit 1. Jänner 2009 in Kraft.
+§ 7. (1) Diese Verordnung tritt mit 1. Jänner 2009 in Kraft.
 (2) § 1, die Paragraphenbezeichnung des § 5, die Absatzbezeichnung des § 5 Abs. 1 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 282/2011 treten mit 1. September 2011 in Kraft.
 (3) § 1 Abs. 1, § 1 Abs. 1 Z 2 sowie die Überschrift zum 2. Teil der Anlage dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 185/2012 treten mit 1. September 2012 in Kraft.
+(4) Für das Inkrafttreten der durch die Verordnung, BGBl. II Nr. 548/2020, geänderten oder eingefügten Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 1 samt Überschrift, § 2 Z 6, § 3 Abs. 3 und 4, die §§ 4 bis 6 jeweils samt Überschrift, § 7 sowie der Titel des 2. Teiles in Anlage 1 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+- 2. Nationale Kompetenzerhebungen sind für die 3. Schulstufe ab dem Schuljahr 2020/21, für die 7. Schulstufe ab dem Schuljahr 2021/22, für die 4. Schulstufe ab dem Schuljahr 2022/23, für die 8. Schulstufe ab dem Schuljahr 2023/24 jährlich durchzuführen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40140192","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40228265","since":"2020-12-08","amended_by":"BGBl. II Nr. 548/2020"} -->
 
 **Anlage**
 **Bildungsstandards und Kompetenzmodelle**
@@ -324,7 +344,7 @@ Kompetenzen: Die Schülerinnen und Schüler können
 - – den Flächeninhalt einer geometrischen Figur mittels Einheitsflächen messen,
 - – den Flächeninhalt von Rechteck und Quadrat berechnen.
 **2. Teil**
-**8. Schulstufe der Volksschuloberstufe, der Hauptschule, der Neuen Mittelschule und der allgemein bildenden höheren Schule**
+**8. Schulstufe der Volksschuloberstufe, der Mittelschule und der allgemeinbildenden höheren Schule**
 **1. Abschnitt**
 **Deutsch**
 **Kompetenzbereich: Zuhören und Sprechen**
