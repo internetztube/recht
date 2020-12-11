@@ -254,3 +254,8 @@ und örtlich für ganz Wien zuständig.
 <!-- {"label":"§ 21","id":"NOR40217677","since":"2019-10-01","amended_by":"BGBl. II Nr. 283/2019"} -->
 
 § 21. § 4 Abs. 2 Z 2 in der Fassung der Verordnung BGBl. II Nr. 283/2019 tritt mit 28. Oktober 2019 in Kraft.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40228307","since":"2020-12-11","amended_by":"BGBl. II Nr. 554/2020"} -->
+
+§ 22. § 4 Abs. 4 und 4a in der Fassung der Verordnung BGBl. II Nr. 554/2020 tritt mit 18. Jänner 2021 in Kraft.
