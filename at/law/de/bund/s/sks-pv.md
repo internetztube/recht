@@ -13,7 +13,7 @@ language_status: "official"
 # SKS-Prüfungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40210179","since":"2019-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40228328","since":"2020-12-12","amended_by":"BGBl. II Nr. 561/2020"} -->
 
 **1. Hauptstück**
 **Allgemeines**
@@ -24,11 +24,20 @@ language_status: "official"
 - 1. die Grundelemente und die Beschreibung des SKS,
 - 2. die Systematik, nach der bei der Erstellung des Gutachtens vorzugehen ist und
 - 3. den Aufbau und die erforderlichen Mindestinhalte des Gutachtens.
-(2) Das SKS kann für einen einzelnen Unternehmer oder für einen Kontrollverbund insgesamt eingerichtet sein. Bei einem Kontrollverbund hat das SKS die Erfordernisse der einzelnen Unternehmer des Kontrollverbunds zu berücksichtigen. Ist für einen Kontrollverbund kein einheitliches SKS eingerichtet, muss für jeden einzelnen Unternehmer des Kontrollverbunds ein eigenständiges SKS eingerichtet sein und ein dieser Verordnung entsprechendes Gutachten vorgelegt werden.
-(3) Gegenstand des Gutachtens ist eine sachverständige Beurteilung des SKS, das ein Unternehmer oder ein Kontrollverbund eingerichtet hat.
+(2) Das SKS kann eingerichtet sein
+- 1. für einen einzelnen Unternehmer,
+- 2. für einen oder mehrere einzelne Unternehmer innerhalb eines Kontrollverbunds,
+- 3. für eine Mehrzahl von Unternehmern innerhalb eines Kontrollverbunds (gemeinsam),
+- 4. für die Gesamtheit aller Unternehmer innerhalb eines Kontrollverbunds.
+Das gilt auch für eine antragstellende Privatstiftung. Jeder Unternehmer und gegebenenfalls die antragstellende Privatstiftung muss von einem SKS erfasst sein.
+(3) Gegenstand des Gutachtens ist eine sachverständige Beurteilung des SKS, das ein Unternehmer oder ein Kontrollverbund eingerichtet hat. Ein Gutachten gemäß § 153b Abs. 4 Z 4 BAO hat das einheitliche SKS für den gesamten Kontrollverbund oder aber sämtliche in einem Kontrollverbund eingerichtete SKS zu beurteilen.
+(4) Im Fall einer nachträglichen Einbeziehung eines weiteren Unternehmers in die begleitende Kontrolle ist mit Stellung des Ergänzungsantrages gemäß § 153d Abs. 3 BAO ein Ergänzungsgutachten zum bestehenden Gutachten gemäß § 153b Abs. 4 Z 4 BAO einzureichen. Gegenstand des Ergänzungsgutachtens ist
+- 1. die Berücksichtigung des einzubeziehenden Unternehmers in einem bereits innerhalb des Kontrollverbunds eingerichteten SKS oder
+- 2. das SKS des einzubeziehenden Unternehmers einschließlich einer Aussage über dessen Verhältnis zu dem oder den bereits bestehenden SKS des Kontrollverbunds.
+Das Ergänzungsgutachten verlängert die Frist gemäß § 153f Abs. 5 BAO nicht.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40210180","since":"2019-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40228329","since":"2020-12-12","amended_by":"BGBl. II Nr. 561/2020"} -->
 
 **Begriffsbestimmungen**
 § 2. In dieser Verordnung werden die folgenden Begriffe in der jeweils angeführten Bedeutung verwendet:
@@ -40,7 +49,7 @@ language_status: "official"
   - b) der Umsetzungsprüfung (§ 13 Abs. 2) und bei allen Folgeprüfungen des SKS auch aus
   - c) der Wirksamkeitsprüfung (§ 13 Abs. 3).
 - 5. Erstprüfung des SKS: Eine Erstprüfung des SKS ist die erste Prüfung des SKS. Das Gutachten, das während der Erstprüfung des SKS erstellt worden ist, muss gleichzeitig mit dem Antrag auf begleitende Kontrolle gemäß § 153b BAO vorgelegt werden.
-- 6. Folgeprüfung des SKS: Eine Folgeprüfung des SKS ist jede Prüfung des SKS, die nach Vorlage des Gutachtens über die Erstprüfung des SKS erfolgt (§ 153f Abs. 5 BAO).
+- 6. Folgeprüfung des SKS: Eine Folgeprüfung des SKS ist jede Prüfung des SKS, die nach Vorlage des Gutachtens über die Erstprüfung des SKS erfolgt (§ 153f Abs. 5 BAO). Die Erstellung eines Ergänzungsgutachtens im Sinn von § 1 Abs. 4 stellt keine Folgeprüfung des SKS dar.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40210181","since":"2019-01-01"} -->
