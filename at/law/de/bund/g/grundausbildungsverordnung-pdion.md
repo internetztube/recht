@@ -105,11 +105,11 @@ zu absolvieren. Zudem haben sie eine Projektarbeit zu verfassen, deren Thema von
 (8) Der Prüfungssenat besteht aus dem oder der Vorsitzenden der Dienstprüfungskommission oder einem Stellvertreter oder einer Stellvertreterin als Vorsitzendem oder Vorsitzender und zwei weiteren Mitgliedern. Die Zusammensetzung des Prüfungssenats bestimmt der oder die Vorsitzende der Dienstprüfungskommission; sie ist dem oder der Bediensteten vor dem Prüfungstermin bekannt zu geben.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40224456","since":"2020-08-01"} -->
+<!-- {"label":"§ 9","id":"NOR40228376","since":"2020-12-15","amended_by":"BGBl. II Nr. 562/2020"} -->
 
 **Dienstprüfung**
 § 9. (1) Die in der Grundausbildung erworbenen Kenntnisse und Fähigkeiten sind in einer Dienstprüfung nachzuweisen. Die Dienstprüfung besteht aus Teilprüfungen über den Inhalt jedes Ausbildungsmodules und aus einem abschließenden Fachgespräch einschließlich der Präsentation der allfälligen Projektarbeit vor einem Prüfungssenat der Dienstprüfungskommission.
-(2) Die Zuweisung zur Dienstprüfung erfolgt von Amts wegen durch die für Angelegenheiten der Grundausbildung] zuständige Organisationseinheit der Parlamentsdirektion.
+(2) Die Zuweisung zur Dienstprüfung erfolgt von Amts wegen durch die für Angelegenheiten der Grundausbildung zuständige Organisationseinheit der Parlamentsdirektion.
 (3) Eine Teilprüfung kann als Klausurarbeit oder als mündliche Prüfung stattfinden und ist vor einem Einzelprüfer oder einer Einzelprüferin abzulegen. Wenn der Ausbildungserfolg eines Ausbildungsmodules auch ohne Prüfung gewährleistet ist, kann im Ausbildungsplan festgelegt werden, dass die entsprechende Teilprüfung entfällt.
 (4) Eine nicht bestandene Teilprüfung kann zweimal wiederholt werden. Die Reprobationsfrist beträgt mindestens einen Monat. Die erste Wiederholung hat unter Mitwirkung eines zweiten Mitgliedes der Dienstprüfungskommission, die zweite Wiederholung vor einem Prüfungssenat (§ 8 Abs. 8) stattzufinden.
 (5) Die Dienstprüfung gilt als bestanden, wenn alle Teilprüfungen bestanden wurden und das abschließende Fachgespräch einschließlich der Präsentation der allfälligen Projektarbeit vor einem Prüfungssenat der Dienstprüfungskommission erfolgreich absolviert wurde.
@@ -126,13 +126,13 @@ zu absolvieren. Zudem haben sie eine Projektarbeit zu verfassen, deren Thema von
 (2) Anrechnungen sind im Prüfungszeugnis festzuhalten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40224458","since":"2020-08-01"} -->
+<!-- {"label":"§ 11","id":"NOR40228377","since":"2020-12-15","amended_by":"BGBl. II Nr. 562/2020"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 11. (1) Diese Verordnung tritt mit 1. August 2020 in Kraft. Mit Ablauf des 31. Juli 2020 tritt die Verordnung der Präsidentin des Nationalrates betreffend die Grundausbildungsverordnung der Parlamentsdirektion, BGBl. II. Nr. 224/2011, in der Fassung der Verordnung BGBl. II. Nr. 149/2013, außer Kraft.
 (2) Für Bedienstete, deren Ausbildungspläne vor dem Inkrafttreten dieser Verordnung erstellt wurden, gilt Folgendes:
-- 1. Bis zum Ablauf des 31. Dezember 2020 kann die Grundausbildung aufgrund des ursprünglichen Ausbildungsplans abgeschlossen werden. Dabei gelten die bis zum Inkrafttreten dieser Verordnung gültigen Bestimmungen.
-- 2. Ab 1. Jänner 2021 sind die ursprünglichen Ausbildungspläne entsprechend den Bestimmungen dieser Verordnung anzupassen. Bereits erfolgreich absolvierte Ausbildungsmodule sind gemäß § 10 anzurechnen.
+- 1. Bis zum Ablauf des 30. Juni 2021 kann die Grundausbildung aufgrund des ursprünglichen Ausbildungsplans abgeschlossen werden. Dabei gelten die bis zum Inkrafttreten dieser Verordnung gültigen Bestimmungen.
+- 2. Ab 1. Juli 2021 sind die ursprünglichen Ausbildungspläne entsprechend den Bestimmungen dieser Verordnung anzupassen. Bereits erfolgreich absolvierte Ausbildungsmodule sind gemäß § 10 anzurechnen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40224459","since":"2020-08-01"} -->
