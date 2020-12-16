@@ -1039,7 +1039,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (3) Maßnahmen nach Abs. 1 und 2 sind innerhalb von sechs Monaten ab dem Inkrafttreten dieser Bestimmung zulässig.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40214133","since":"2019-05-29","amended_by":"BGBl. I Nr. 44/2019"} -->
+<!-- {"label":"§ 98","id":"NOR40227473","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **§. 98.**
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
@@ -1080,6 +1080,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (25) § 16a, § 83 samt Überschrift, § 84, § 85 und § 85a samt Überschrift, § 89f samt Überschrift, die Überschriften vor den §§ 89g und 89i, § 89p samt Überschrift, § 89q, § 91b Abs. 4 und § 91d Abs. 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. Die §§ 84, 85 und 85a in der Fassung dieses Bundesgesetzes sind auf Anträge anzuwenden, die nach dem 24. Mai 2018 angebracht werden; auf Anträge, die vor dem 25. Mai 2018 angebracht werden, sind die §§ 84 und 85 in der bisher geltenden Fassung weiterhin anzuwenden.
 (26) § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, tritt mit 1. August 2018 in Kraft.
 (27) § 4 Abs. 1 und § 89c Abs. 5a und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2019 treten mit 1. Juli 2019 in Kraft.
+(28) § 86 samt Überschrift und § 89c Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 treten mit 1. Jänner 2021 in Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12016083","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
