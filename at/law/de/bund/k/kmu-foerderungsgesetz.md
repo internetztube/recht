@@ -33,10 +33,10 @@ language_status: "official"
 (4) Ein Rechtsanspruch des Förderungswerbers auf Gewährung einer Förderung wird durch dieses Bundesgesetz unmittelbar nicht begründet.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40221490","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40227460","since":"2020-12-16","amended_by":"BGBl. I Nr. 127/2020"} -->
 
 **Abwicklung**
-§ 3. (1) Mit der Durchführung von Förderungsmaßnahmen ist mittels Vertrages eine Abwicklungsstelle zu betrauen. In besonders gelagerten Einzelfällen kann sich die jeweils zuständige Bundesministerin die unmittelbare Durchführung der Förderungsmaßnahmen vorbehalten.
+§ 3. (1) Mit der Durchführung von Förderungsmaßnahmen ist mittels Vertrages eine Abwicklungsstelle zu betrauen. In besonders gelagerten Einzelfällen kann sich die Bundesministerin für Digitalisierung und Wirtschaftsstandort bzw. die Bundesministerin für Landwirtschaft, Regionen und Tourismus die unmittelbare Durchführung der Förderungsmaßnahmen vorbehalten.
 (2) Ein solcher Vertrag hat jedenfalls zu regeln:
 - 1. die Verpflichtung der Abwicklungsstelle, die ihr übertragenen Aufgaben nach den Bestimmungen dieses Bundesgesetzes und den gemäß § 4 zu erlassenden Richtlinien durchzuführen;
 - 2. die Verpflichtung der Abwicklungsstelle, ihr zur Verfügung gestellte Förderungsmittel gesondert zu verwalten;
@@ -84,11 +84,11 @@ language_status: "official"
 (2) Förderungsmaßnahmen gemäß § 2 für Veranstaltungen und Kongresse dürfen einen Gesamtbetrag von 300 Millionen Euro nicht übersteigen
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40224099","since":"2020-07-03","amended_by":"BGBl. I Nr. 57/2020"} -->
+<!-- {"label":"§ 7","id":"NOR40227461","since":"2020-12-16","amended_by":"BGBl. I Nr. 127/2020"} -->
 
 **Haftungen**
 § 7. (1) Der Bundesminister für Finanzen wird ermächtigt, sich namens des Bundes vertraglich zu verpflichten, die AWS und die ÖHT schadlos zu halten, wenn diese auf Grund von Förderungsmaßnahmen gemäß § 2 Abs. 2 entweder Ausfälle wegen Uneinbringlichkeit von durch sie selbst eingeräumten Darlehen erleiden oder Zahlungen aus von ihnen übernommenen Haftungen zu leisten haben, soweit diese Ausfälle und Zahlungen nicht im Rahmen jener Mittel Bedeckung finden, die der AWS und der ÖHT für die Abdeckung derartiger Ausfälle oder für die Zahlungen zur Erfüllung von Leistungen aus übernommenen Haftungen zur Verfügung stehen. In dem jeweiligen Vertrag ist jedenfalls auf die Abs. 2 bis 7 Bedacht zu nehmen sowie Aufbau und Verwendung einer Rücklage für Schadensfälle (in der AWS sind dies die Rücklagen gemäß § 1 Abs. 9 des Austria Wirtschaftsservice-Gesetzes, BGBl. I Nr. 130/2002,) zu regeln.
-(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtobligo von 750 Millionen Euro, an Kapital zuzüglich Zinsen und Kosten einerseits für die AWS und 375 Millionen Euro an Kapital zuzüglich Zinsen und Kosten andererseits für die ÖHT übernehmen.
+(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtobligo von 750 Millionen Euro, an Kapital zuzüglich Zinsen und Kosten einerseits für die AWS und 625 Millionen Euro an Kapital zuzüglich Zinsen und Kosten andererseits für die ÖHT übernehmen.
 (2a) Als Maßnahme im Zusammenhang mit der Bewältigung der COVID-19 Krisensituation wird der Bundesminister für Finanzen in Abweichung von § 7 Abs. 2 bis zum Ablauf des 31. Dezember 2020 ermächtigt durch Verordnung das Gesamtobligo anzupassen. Dies hat im Falle der AWS im Einvernehmen mit der Bundesministerin für Wirtschaft und Digitalisierung und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und zu erfolgen; im Falle der ÖHT im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus zu erfolgen. Die Verlängerung von Verpflichtungen gemäß Abs. 1, die auf einen der Haftungsrahmen der aufgrund dieses Absatzes erlassenen Verordnungen anzurechnen sind, über ihre ursprüngliche Laufzeit hinaus, ist auch nach dem Auslaufen der Befristung dieser Verordnungen zulässig, sofern die Stundungen der Finanzierungen zur Vermeidung von negativen wirtschaftlichen Auswirkungen auf die betroffenen Unternehmen erforderlich und zweckmäßig sind. Solche Ve rlängerungen sind auch nach Auslaufen der Haftungsrahmen gemäß diesem Absatz nicht auf den jeweiligen Haftungsrahmen gemäß Abs. 2 anzurechnen.
 (3) Weiters darf der Bundesminister für Finanzen für die AWS Verpflichtungen gemäß Abs. 1 im Einzelfall nur bis zu einem Obligo von 2 Millionen Euro, an Kapital zuzüglich Zinsen und Kosten und für eine maximale Laufzeit von 20 Jahren übernehmen.
 (3a) Der Bundesminister für Finanzen darf für die ÖHT Verpflichtungen gemäß Abs. 1 im Einzelfall bis zu einem Obligo von 4 Millionen Euro an Kapital zuzüglich Zinsen und Kosten und für eine maximale Laufzeit von 20 Jahren übernehmen.
@@ -112,7 +112,7 @@ language_status: "official"
 § 9. Die Verpflichtung zur Schadloshaltung gemäß § 7 Abs. 1 gilt im Rahmen des in § 7 Abs. 2 vorgesehenen Gesamtobligos für Haftungen, die die AWS vor dem Inkrafttreten dieses Bundesgesetzes übernommen hat, kraft Gesetzes als übernommen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40227014","since":"2020-11-15","amended_by":"BGBl. I Nr. 116/2020"} -->
+<!-- {"label":"§ 10","id":"NOR40227462","since":"2020-12-16","amended_by":"BGBl. I Nr. 127/2020"} -->
 
 **Schlußbestimmungen**
 § 10. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern Abs. 2 nicht anderes bestimmt, die Bundesministerin für Digitalisierung und Wirtschaftsstandort – in Angelegenheiten der KMU der Tourismus- und Freizeitwirtschaft sowie der Veranstaltungen und Kongresse die Bundesministerin für Landwirtschaft, Regionen und Tourismus –, hinsichtlich der Verträge gemäß § 3 und der Richtlinien gemäß § 4 diese im Einvernehmen mit dem Bundesminister für Finanzen betraut.
@@ -130,5 +130,6 @@ language_status: "official"
 (11) § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2017 tritt mit 15. Juli 2017 in Kraft.
 (12) § 1 Abs. 1, § 3 Abs. 1, § 5 Abs. 1, § 7 Abs. 2a und § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. § 7a tritt mit dem Ablauf des Tags der Kundmachung außer Kraft. Bestehende aufgrund des § 7a übernommene Bundeshaftungen bleiben unberührt.
 (13) § 1 Abs. 1 und Abs. 2, § 5 Abs. 1, § 6 Abs. 2 sowie § 10 Abs. 1 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2020 treten mit Ablauf des Tages der Kundmachung in Kraft und am 31. Dezember 2021 (Anm. 1) außer Kraft.
+(14) § 3 Abs. 1 und § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. 1 Nr. 127/2020 (Anm.: richtig: BGBl. I Nr. 127/2020) treten mit Ablauf des Tages der Kundmachung in Kraft.
 (________________________
 Anm. 1: gemeint ist vermutlich mit Ablauf des 31. Dezember 2021)
