@@ -979,11 +979,12 @@ fällt die Zuziehung in die Zeit von 20 Uhr bis 6 Uhr oder auf einen Samstag, So
 § 69. Dieses Bundesgesetz ist auf alle Gebühren für eine Tätigkeit anzuwenden, die nach seinem Inkrafttreten beendet worden ist.
 
 ## § 69a
-<!-- {"label":"§ 69a","id":"NOR40214137","since":"2019-05-29","amended_by":"BGBl. I Nr. 44/2019"} -->
+<!-- {"label":"§ 69a","id":"NOR40227470","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Inkrafttreten und Übergangsbestimmungen ab 1. Juli 2019**
 § 69a. (1) § 20 Abs. 1, § 31 Abs. 1 Z 3 und Abs. 1a sowie § 53 Abs. 1 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2019 treten mit 1. Juli 2019 in Kraft.
 (2) § 31 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2019 ist auf Gebühren für eine Tätigkeit anzuwenden, die nach dem 30. Juni 2019 beendet worden ist. § 31 Abs. 1a und § 53 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2019 sind auf Übermittlungen anzuwenden, die nach dem 30. Juni 2019 erfolgen.
+(3) § 43 Abs. 1 Z 1 lit. d und e und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 tritt mit 1. Jänner 2021 in Kraft und ist auf die Gebühren für alle Tätigkeiten anzuwenden, die nach dem 31. Dezember 2020 begonnen worden sind.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40095149","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
