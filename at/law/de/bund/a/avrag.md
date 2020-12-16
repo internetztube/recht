@@ -376,7 +376,7 @@ Arbeitgeber haben Anspruch auf Vergütung des in der Sonderbetreuungszeit an die
 (3) Abweichend von § 11 Abs. 1 und Abs. 1a und § 11a Abs. 1 verlängern sich Rahmenfrist und höchstmögliche Dauer der Bildungskarenz oder Bildungsteilzeit um jenen Zeitraum, um den sich die Dauer einer zu einem konkreten Ausbildungsziel führenden Ausbildung auf Grund der durch die Corona-Krise bedingten Einschränkungen verlängert. Dies gilt auch für Arbeitnehmer, die den Landarbeitsordnungen der Bundesländer und in Vorarlberg dem Land- und Forstarbeitsgesetz unterliegen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes in Kraft sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40226706","since":"2020-10-01","amended_by":"BGBl. I Nr. 107/2020"} -->
+<!-- {"label":"§ 19","id":"NOR40228007","since":"2020-12-16","amended_by":"BGBl. I Nr. 131/2020"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
@@ -427,7 +427,8 @@ Arbeitgeber haben Anspruch auf Vergütung des in der Sonderbetreuungszeit an die
 - 44. § 18b in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft. Dauert die COVID-19 Krisensituation über den 30. April 2020 hinaus an, so hat die Bundesministerin für Arbeit, Familie und Jugend durch Verordnung den in § 18b Abs. 2 festgesetzten Endtermin 30. April 2020 zu verlängern, nicht jedoch über den 31. Dezember 2020 hinaus.
 - 45. § 18b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und gilt bis 31. Mai 2020, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 30. Juni 2021.
 - 46. § 18b Abs. 1a in der Fassung des Bundesgesetzes BGBL. I Nr. 72/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 18b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2020 tritt rückwirkend mit 16. März 2020 in Kraft und mit 31. Dezember 2024 außer Kraft.
-- 47. § 18b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2020 tritt mit dem 1. Oktober 2020 in Kraft und gilt bis 28. Februar 2021, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 30. Juni 2022.
+- 47. § 18b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2020 tritt mit dem 1. Oktober 2020 in Kraft und gilt bis 31. Oktober 2020, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 30. Juni 2022.
+- 48. § 18b Abs. 1, Abs. 1b und Abs. 1c in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2020 tritt mit 1. November 2020 in Kraft und gilt bis 9. Juli 2021, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 31. Dezember 2022. Dem Arbeitnehmer ab 1. November 2020 bereits gewährte Sonderbetreuungszeit ist auf einen geltend gemachten Anspruch auf Sonderbetreuungszeit oder eine vereinbarte Sonderbetreuungszeit nach diesem Bundesgesetz anzurechnen; für die Vergütung dieser Zeiten gilt § 18b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2020.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6 sowie des § 7f der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
