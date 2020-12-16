@@ -301,7 +301,7 @@ des sich nach § 5a Abs. 2 ergebenden Betrages für je 5,7 Tage der gemäß § 7
 § 10a. Die Bestimmungen über den Beitrag gemäß § 13a und § 91 Abs. 5 und 6 des Pensionsgesetzes 1965, BGBl. Nr. 340, sind auf die nach diesem Bundesgesetz gebührenden monatlich wiederkehrenden Leistungen anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40218037","since":"2019-10-23","amended_by":"BGBl. I Nr. 98/2019"} -->
+<!-- {"label":"§ 11","id":"NOR40227597","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Anpassung der Ruhe(Versorgungs)genüsse**
 § 11. (1) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsbezüge sind zum selben Zeitpunkt und im selben Ausmaß wie die Pensionen in der gesetzlichen Pensionsversicherung anzupassen, wenn auf sie bereits
@@ -319,6 +319,12 @@ nach dem Bezügegesetz, BGBl. Nr. 273/1972, und
 nach dem Verfassungsgerichtshofgesetz 1953, BGBl. Nr. 85/1953,
 gebührenden und der Pensionsanpassung zum 1. Jänner 2019 unterliegenden Ruhe- und Versorgungsbezüge umfasst. Bei einer Erhöhung nach § 717a Abs. 1 Z 4 ASVG ist der gesamte Erhöhungsbetrag dem Ruhe- oder Versorgungsgenuss zuzurechnen. Bezieht eine Person zwei oder mehrere Ruhe- oder Versorgungsbezüge, so ist § 717a Abs. 3 ASVG entsprechend anzuwenden.
 (7) Die in § 728 ASVG für das Kalenderjahr 2020 festgelegte Vorgangsweise bei der Pensionsanpassung ist sinngemäß mit der Maßgabe anzuwenden, dass das Gesamtpensionseinkommen einer Person auch die Summe aller im Dezember 2019 nach diesem Bundesgesetz und nach dem Bundesbahn-Pensionsgesetz, BGBl. I Nr. 86/2001, gebührenden und der Pensionsanpassung zum 1. Jänner 2020 unterliegenden Ruhe- und Versorgungsbezüge umfasst. Bei einer Erhöhung nach § 728 Abs. 1 Z 4 ASVG ist der gesamte Erhöhungsbetrag dem Ruhe- oder Versorgungsgenuss zuzurechnen.
+(8) Die in § 744 Abs. 1 und 2 ASVG für das Kalenderjahr 2021 festgelegte Vorgangsweise bei der Pensionsanpassung ist sinngemäß mit der Maßgabe anzuwenden, dass das Gesamtpensionseinkommen einer Person die Summe aller im Dezember 2020
+- – nach diesem Bundesgesetz,
+- – nach dem PG 1965 aufgrund eines öffentlich-rechtlichen Dienstverhältnisses zum Bund,
+- – nach dem Bezügegesetz, BGBl. Nr. 273/1972, und
+- – nach dem Verfassungsgerichtshofgesetz 1953, BGBl. Nr. 85/1953,
+gebührenden und der Pensionsanpassung zum 1. Jänner 2021 unterliegenden Ruhe- und Versorgungsbezüge umfasst. Bei einer Erhöhung nach § 744 Abs. 1 Z 4 ASVG ist der gesamte Erhöhungsbetrag dem Ruhe- oder Versorgungsgenuss zuzurechnen. Bezieht eine Person zwei oder mehrere Ruhe- oder Versorgungsbezüge, so ist § 744 Abs. 3 ASVG entsprechend anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12094449","since":"1977-01-01","amended_by":"BGBl. Nr. 688/1976"} -->
