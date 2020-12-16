@@ -293,7 +293,7 @@ Die dreijährige Funktionsperiode des Publikumsforums beginnt, wenn zumindest 20
 - 10. im Übrigen der Bundeskanzler.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40201494","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 22","id":"NOR40227898","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 § 22. (1) Dieses Bundesgesetz sowie die Anlage A treten mit 1. Jänner 2002 in Kraft. Das Bundesmuseen-Gesetz, BGBl. I Nr. 115/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
 (2) Die §§ 5 Abs. 4 und 15 Abs. 1 sowie die Anlage A in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft.
@@ -309,6 +309,7 @@ Die dreijährige Funktionsperiode des Publikumsforums beginnt, wenn zumindest 20
 (11) § 5 Abs. 4, § 13 Abs. 1 und 6 sowie § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2016 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft. Ab diesem Zeitpunkt sind alle notwendigen Maßnahmen einschließlich der Vorstudie zu setzen, damit das Haus der Geschichte Österreich so rasch als möglich entsprechend der budgetären Bedeckung seine Tätigkeit aufnehmen kann.
 (12) § 5 Abs. 4 und die Anlage A in der Fassung des Budgetbegleitgesetzes 2017, BGBl. I Nr. 109/2016, treten mit 1. Jänner 2017 in Kraft.
 (13) § 5 Abs. 4 in der Fassung des Budgetbegleitgesetzes 2018/2019, BGBl. I Nr. 30/2018, tritt mit 1. Jänner 2018 in Kraft.
+(14) § 5 Abs. 4 in der Fassung des Budgetbegleitgesetzes 2021, BGBl. I Nr. 135/2020, tritt mit 1. Jänner 2021 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188459","since":"2017-01-01","amended_by":"BGBl. I Nr. 109/2016"} -->
