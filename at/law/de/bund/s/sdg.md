@@ -303,6 +303,11 @@ eingetragen werden.
 
 § 16i. § 6 Abs. 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2019 tritt mit 1. Juli 2019 in Kraft.
 
+## § 16j
+<!-- {"label":"§ 16j","id":"NOR40227476","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+
+§ 16j. § 6 Abs. 3 sowie § 14 Z 1, 5, 5a und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 treten mit 1. Jänner 2021 in Kraft.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40095163","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
