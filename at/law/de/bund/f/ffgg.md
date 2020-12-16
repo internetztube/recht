@@ -172,13 +172,14 @@ Dies gilt auch für Sonderzahlungen.
 § 16. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf beide Geschlechter in gleicher Weise.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40225101","since":"2020-07-25","amended_by":"BGBl. I Nr. 75/2020"} -->
+<!-- {"label":"§ 17","id":"NOR40227887","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 17. (1) Dieses Bundesgesetz tritt mit 1. September 2004 in Kraft.
 (2) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
 (3) § 1 Abs. 7 sowie § 9 Abs. 4 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
-(4) § 1 Abs. 1 bis 3, § 3 Abs. 2 Z 2, § 4 Abs. 2, § 5 Z 1, 2 und 5, § 6 Abs. 2, § 7 Abs. 1 und 3, § 8 samt Überschrift, § 10 Abs. 1, 3 und 3a, § 11 Abs. 1 und 5,§ 14 Abs. 2, 3 und 5 sowie § 18 Z 3, 4 und 5 in der Fassung der Forschungsfinanzierungsnovelle 2020, BGBl. I Nr. 75/2020, treten mit 1. Jänner 2021 in Kraft.
+(4) § 1 Abs. 1 bis 3, § 3 Abs. 2 Z 2, § 4 Abs. 2, § 5 Z 1, 2 und 5, § 6 Abs. 2, § 7 Abs. 1 und 3, § 8 samt Überschrift, § 10 Abs. 1, 3 und 3a, § 11 Abs. 1 und 5,§ 14 Abs. 2 und 3 sowie § 18 Z 3, 4 und 5 in der Fassung der Forschungsfinanzierungsnovelle 2020, BGBl. I Nr. 75/2020, treten mit 1. Jänner 2021 in Kraft. § 14 Abs. 5 in der Fassung des genannten Bundesgesetzes tritt nicht in Kraft.
+(5) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 tritt mit 1. Jänner 2021 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40201976","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
