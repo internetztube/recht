@@ -1033,7 +1033,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40226655","since":"2020-10-01","amended_by":"BGBl. I Nr. 108/2020"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40227781","since":"2020-12-16","amended_by":"BGBl. I Nr. 130/2020"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1205,6 +1205,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (167) Artikel IV und § 66 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2020 treten mit 1. September 2020 in Kraft.
 (168) § 81 Abs. 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2020 tritt rückwirkend mit 16. März 2020 in Kraft und mit 31. Dezember 2024 außer Kraft.
 (169) § 20 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2020 tritt mit 1. Oktober 2020 in Kraft und mit 31. Dezember 2023 außer Kraft.
+(170) § 12 Abs. 2a, § 41 Abs. 5, § 66 und § 82 Abs. 5 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 130/2020 treten mit 1. Oktober 2020 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40210716","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
