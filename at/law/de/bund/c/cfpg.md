@@ -13,7 +13,7 @@ language_status: "official"
 # COVID-19-Förderungsprüfungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40224077","since":"2020-07-08","amended_by":"BGBl. I Nr. 64/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40227483","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **1. Abschnitt**
 **Allgemeines**
@@ -26,6 +26,7 @@ language_status: "official"
 - 3. Kurzarbeitsbeihilfen gemäß § 37b Abs. 7 des Arbeitsmarktservicegesetzes – AMSG, BGBl. Nr. 313/1994;
 - 4. Förderungen nach dem Bundesgesetz über die Errichtung eines Non-Profit-Organisationen Unterstützungsfonds;
 - 5. Förderungen nach dem Bundesgesetz über die Errichtung einer „Überbrückungsfinanzierung für Künstlerinnen und Künstler“.
+- 6. Förderungen nach dem Bundesgesetz über eine COVID-19 Investitionsprämie für Unternehmen (Investitionsprämiengesetz – InvPrG), BGBl.I Nr. 88/2020.
 
 ## § 1a
 <!-- {"label":"§ 1a","id":"NOR40223576","since":"2020-05-20","amended_by":"BGBl. I Nr. 49/2020"} -->
@@ -148,22 +149,22 @@ die Richtigkeit der vom Zuschussempfänger zum Zwecke der Erlangung eines Zuschu
 § 14. Bestehen Zweifel an der Richtigkeit der vom Kurzarbeitsbeihilfenempfänger zum Zwecke der Erlangung einer Kurzarbeitsbeihilfe gemäß § 37b Abs. 7 AMSG erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. an der Plausibilität der zur Ermittlung der Höhe der Beihilfe angegebenen Daten, ist ein gesonderter Prüfungsbericht zu erstellen und dem Arbeitsmarktservice sowie dem Bundesminister für Finanzen zu übermitteln.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40223579","since":"2020-06-18","amended_by":"BGBl. I Nr. 49/2020"} -->
+<!-- {"label":"§ 14a","id":"NOR40227484","since":"2020-12-16"} -->
 
 **4a. Abschnitt**
-**Prüfung von Förderungen nach dem Non-Profit-Organisationen Unterstützungsfonds**
+**Prüfung von Förderungen nach dem Bundesgesetz über die Errichtung eines Non-Profit- Organisationen Unterstützungsfonds**
 **Prüfung im Rahmen von abgabenbehördlichen Maßnahmen**
-§ 14a. (1) Zuständig für die Prüfung von Förderungen aus dem Non-Profit-Organisationen Unterstützungsfonds ist das für die Erhebung der Umsatzsteuer des Förderungsempfängers zuständige Finanzamt bzw. das Finanzamt, das zuständig wäre, wenn der Förderungsempfänger Unternehmer wäre.
+§ 14a. (1) Zuständig für die Prüfung von Förderungen nach dem Bundesgesetz über die Errichtung eines Non-Profit-Organisationen Unterstützungsfonds ist das für die Erhebung der Umsatzsteuer des Förderungsempfängers zuständige Finanzamt bzw. das Finanzamt, das zuständig wäre, wenn der Förderungsempfänger Unternehmer wäre.
 (2) Das zuständige Finanzamt ist berechtigt, anlässlich der Durchführung
 - 1. einer Außenprüfung gemäß § 147 Abs. 1 BAO oder
 - 2. einer Nachschau gemäß § 144 BAO
-die Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Förderung aus dem Non-Profit-Organisationen Unterstützungsfonds (§ 1 Z 4) erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. die Plausibilität der zur Ermittlung der Höhe der Förderung angegebenen Daten zu überprüfen.
+die Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Förderung nach dem Bundesgesetz über die Errichtung eines Non-Profit-Organisationen Unterstützungsfonds (§ 1 Z 4) erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. die Plausibilität der zur Ermittlung der Höhe der Förderung angegebenen Daten zu überprüfen.
 
 ## § 14b
-<!-- {"label":"§ 14b","id":"NOR40223580","since":"2020-06-18","amended_by":"BGBl. I Nr. 49/2020"} -->
+<!-- {"label":"§ 14b","id":"NOR40227485","since":"2020-12-16"} -->
 
 **Beauftragte Förderungsprüfung**
-§ 14b. Auf Weisung des Bundesministers für Finanzen hat das zuständige Finanzamt die Prüfung einer Förderung aus dem Non-Profit-Organisationen Unterstützungsfonds (§ 1 Z 4) auch dann vorzunehmen, wenn keine abgabenrechtliche Prüfung oder Nachschau durchgeführt werden soll.
+§ 14b. Auf Weisung des Bundesministers für Finanzen hat das zuständige Finanzamt die Prüfung einer Förderung nach dem Bundesgesetz über die Errichtung eines Non-Profit-Organisationen Unterstützungsfonds (§ 1 Z 4) auch dann vorzunehmen, wenn keine abgabenrechtliche Prüfung oder Nachschau durchgeführt werden soll.
 
 ## § 14c
 <!-- {"label":"§ 14c","id":"NOR40223581","since":"2020-06-18"} -->
@@ -194,6 +195,31 @@ die Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Fö
 
 **Übermittlung des Prüfungsergebnisses**
 § 14f. Bestehen Zweifel an der Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Förderung erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. an der Plausibilität der zur Ermittlung der Höhe der Förderung angegebenen Daten, ist ein gesonderter Prüfungsbericht zu erstellen und der SVS, dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport sowie dem Bundesminister für Finanzen zu übermitteln.
+
+## § 14g
+<!-- {"label":"§ 14g","id":"NOR40227486","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+
+**4c. Abschnitt**
+**Prüfung von Förderungen nach dem Investitionsprämiengesetz**
+**Prüfung im Rahmen von Abgabenbehördlichen Maßnahmen**
+§ 14g. (1) Zuständig für die Prüfung von Förderungen nach dem Investitionsprämiengesetz ist das für die Erhebung der Umsatzsteuer des Förderungsempfängers zuständige Finanzamt bzw. das Finanzamt, das zuständig wäre, wenn der Förderungsempfänger Unternehmer wäre.
+(2) Das zuständige Finanzamt ist berechtigt, anlässlich der Durchführung
+- 1. einer Außenprüfung gemäß § 147 Abs. 1 BAO,
+- 2. einer Nachschau gemäß § 144 BAO oder
+- 3. einer begleitenden Kontrolle gemäß § 153a BAO,
+die Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Förderung nach dem Investitionsprämiengesetz erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. die Plausibilität der zur Ermittlung der Höhe der Förderung angegebenen Daten zu überprüfen.
+
+## § 14h
+<!-- {"label":"§ 14h","id":"NOR40227487","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+
+**Beauftragte Förderungsprüfung**
+§ 14h. Auf Weisung des Bundesministers für Finanzen hat das zuständige Finanzamt die Prüfung einer Förderung nach dem Investitionsprämiengesetz auch dann vorzunehmen, wenn keine abgabenrechtliche Prüfung oder Nachschau durchgeführt werden soll.
+
+## § 14i
+<!-- {"label":"§ 14i","id":"NOR40227488","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+
+**Übermittlung des Prüfungsergebnisses**
+§ 14i. Bestehen Zweifel an der Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Förderung erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. an der Plausibilität der zur Ermittlung der Höhe der Förderung angegebenen Daten, ist ein gesonderter Prüfungsbericht zu erstellen und der AWS, der Bundesministerin für Digitalisierung und Wirtschaftsstandort, der Bundesministerin für Klimaschutz sowie dem Bundesminister für Finanzen zu übermitteln.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40223315","since":"2020-05-15"} -->
