@@ -20,23 +20,23 @@ language_status: "official"
 (2) Das Projekt „Sanierung Parlament“ umfasst die Projektvorbereitung, Durchführung und Abwicklung der Sanierung, die Bereitstellung einer Interimslokation sowie die Vorbereitung und Durchführung der Übersiedlungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40164292","since":"2014-08-12"} -->
+<!-- {"label":"§ 2","id":"NOR40227465","since":"2020-12-16","amended_by":"BGBl. I Nr. 125/2020"} -->
 
 **Kosten Sanierung**
-§ 2. Die Kosten für die nachhaltige Sanierung dürfen € 352,2 Mio. nicht übersteigen.
+§ 2. Die Kosten für die nachhaltige Sanierung dürfen € 352,2 Mio. nicht übersteigen. Wenn dies infolge unabwendbarer bzw. unvorhergesehener Ereignisse oder zusätzlicher Erfordernisse notwendig ist, kann dieser Betrag um höchstens 20 Prozent überschritten werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40164293","since":"2014-08-12"} -->
+<!-- {"label":"§ 3","id":"NOR40227466","since":"2020-12-16","amended_by":"BGBl. I Nr. 125/2020"} -->
 
 **Kosten Interimslokation und Übersiedelung**
-§ 3. Die Kosten für die Interimslokation und Übersiedlung dürfen € 51,4 Mio. nicht übersteigen.
+§ 3. Die Kosten für die Interimslokation und Übersiedlung dürfen € 51,4 Mio. nicht übersteigen. Wenn dies infolge unabwendbarer bzw. unvorhergesehener Ereignisse oder zusätzlicher Erfordernisse notwendig ist, kann dieser Betrag um höchstens 20 Prozent überschritten werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40164294","since":"2014-08-12"} -->
+<!-- {"label":"§ 4","id":"NOR40227467","since":"2020-12-16","amended_by":"BGBl. I Nr. 125/2020"} -->
 
 **Parlamentarische Beratungs- und Kontrollgremien**
 § 4. (1) Die Präsidentin/der Präsident des Nationalrates hat die Präsidialkonferenz und die parlamentarischen Klubs im Zuge der Projektvorbereitung, Durchführung und Abwicklung des Projekts „Sanierung Parlament“ durch
-- 1. ein projektbegleitendes Kontrollgremium, dem auch der Präsident des Rechnungshofes angehört, sowie
+- 1. ein projektbegleitendes Kontrollgremium, dem auch die Präsidentin/der Präsident des Rechnungshofes in beratender Funktion angehört, sowie
 - 2. durch ein projektbegleitendes Gremium für Nutzerfragen
 einzubinden.
 
@@ -50,11 +50,11 @@ einzubinden.
 (4) Auf die Bestellung der Geschäftsführung der Projektgesellschaft ist das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998 idgF anzuwenden. Hiervon ausgenommen ist die Bestellung der ersten Geschäftsführung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40164296","since":"2014-08-12"} -->
+<!-- {"label":"§ 6","id":"NOR40227468","since":"2020-12-16","amended_by":"BGBl. I Nr. 125/2020"} -->
 
 **Finanzierung**
 § 6. (1) Die Bundesministerin/der Bundesminister für Finanzen ist ermächtigt, im Zusammenhang mit der Mittelaufbringung im Falle der Zwischenschaltung der Projektgesellschaft nach § 5 namens des Bundes gemäß § 82 Bundeshaushaltsgesetz 2013, BGBl. I Nr. 139/2009 idgF, für eine solche Projektgesellschaft die Haftung als Bürge oder als Bürge und Zahler oder in Form von Garantien bis zum Höchstbetrag der Summe der in den §§ 2 und 3 genannten Kosten zu übernehmen.
-(2) Die Präsidentin/der Präsident des Nationalrates wird ermächtigt, beim Detailbudget 02.01.04 (Parlamentsdirektion-Verwaltung) der Untergliederung 02 Vorbelastungen hinsichtlich künftiger Finanzjahre in Höhe der in den §§ 2 und 3 genannten Beträge zuzüglich damit verbundener Finanzierungs- und Nebenkosten einzugehen.
+(2) Die Präsidentin/der Präsident des Nationalrates wird ermächtigt, beim Detailbudget 02.01.06 (Parlamentssanierung) der Untergliederung 02 Vorbelastungen hinsichtlich künftiger Finanzjahre in Höhe der in den §§ 2 und 3 genannten Beträge zuzüglich damit verbundener Finanzierungs- und Nebenkosten einzugehen. Übersteigen die Kosten infolge von außergewöhnlichen Umständen, die auf die COVID19Pandemie zurückzuführen sind, die in §§ 2 oder 3 genannten Höchstgrenzen, kann vom Nationalrat eine haushaltsrechtliche Ermächtigung beschlossen werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40164297","since":"2014-08-12"} -->
