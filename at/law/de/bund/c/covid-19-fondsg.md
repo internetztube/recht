@@ -43,11 +43,12 @@ language_status: "official"
 (4) Der Bundesminister für Finanzen hat dem Budgetausschuss monatlich einen Bericht, in dem sämtliche Maßnahmen, die nach diesem Bundesgesetz ergriffen wurden, detailliert dargestellt sind, vorzulegen. Der Bericht hat insbesondere die finanziellen Auswirkungen der gesetzten Maßnahmen auszuweisen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40222348","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40227543","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Inkrafttreten**
-§ 4. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
-(2) § 2 und § 3 Abs. 1 Z 7 und 8, in der Fassung BGBl. I Nr. 23/2020, treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+§ 4. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 2 und § 3 Abs. 1 Z 7 und 8, in der Fassung BGBl. I Nr. 23/2020, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) § 3 Abs. 3, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020, tritt mit 1. Jänner 2021 in Kraft.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40221314","since":"2020-03-16"} -->
