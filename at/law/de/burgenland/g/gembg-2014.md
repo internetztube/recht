@@ -2610,7 +2610,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40022978","since":"2020-10-24","amended_by":"LGBl. Nr. 65/2020"} -->
+<!-- {"label":"§ 162","id":"LBG40023245","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -2669,6 +2669,7 @@ zum Gegenstand haben.
 (17) In der Fassung des Gesetzes LGBl. Nr. 65/2020 treten in Kraft:
 - 1. Das Inhaltsverzeichnis, §§ 57, 58 Abs. 1, § 62 Abs. 1, § 88 Abs. 2, § 150c Abs. 1, §§ 151, 151c Abs. 1a, § 151e Abs. 1, 3 und 6 sowie § 157o mit 1. Jänner 2020,
 - 2. § 1 Abs. 1, § 158 Abs. 2 und § 160 Abs. 1 Z 17 mit dem der Kundmachung folgenden Tag.
+(18) § 29a und das IXa. Hauptstück in der Fassung des Gesetzes LGBl. Nr. 83/2020 treten mit 1. Jänner 2021 in Kraft. § 29a Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit Ablauf des 30. September 2021 außer Kraft. Das IXa. Hauptstück in der Fassung des Gesetzes LGBl. Nr. 83/2020 sowie der entsprechende Eintrag im Inhaltsverzeichnis in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit Ablauf des 31. Dezember 2021 außer Kraft. § 33 Abs. 4a und § 95 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 83/2020 treten mit 1. Mai 2021 in Kraft und mit Ablauf des 30. September 2021 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->

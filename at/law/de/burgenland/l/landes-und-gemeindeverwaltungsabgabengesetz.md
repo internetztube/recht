@@ -104,10 +104,11 @@ Die Art der Entrichtung der Verwaltungsabgaben ist durch Verordnung der Landesre
 Das Gesetz vom 3. Juli 1929, betreffend die Einhebung der Verwaltungsabgaben in den Angelegenheiten der Landes- und Gemeindeverwaltung (Landes-Verwaltungsabgabengesetz), LGBl. Nr. 60, in der Fassung des Gesetzes vom 11. Oktober 1947, LGBl. Nr. 8, wird aufgehoben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40022384","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 14","id":"LBG40023210","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 14**
 (1) Dieses Gesetz tritt mit dem dritten der Verlautbarung folgenden Monatsersten in Kraft.
 (2) Die Änderung des § 7, in der Fassung des Gesetzes LGBl. Nr. 10/2010, tritt mit 1. Jänner 2010 in Kraft.
 (3) § 3 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 28/2012 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (4) § 2 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit 16. März 2020 in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(5) § 2 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.

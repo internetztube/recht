@@ -1974,12 +1974,13 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 13. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 018 vom 21.01.2012 S. 7.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40022403","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 144","id":"LBG40023227","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 144**
 **Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt mit 1. Jänner 2020 in Kraft.
 (2) Das Inhaltsverzeichnis, § 33 Abs. 6, § 38 Abs. 4a, § 61 Abs. 3 und der 17a. Abschnitt in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. § 33 Abs. 6 und der 17a. Abschnitt treten mit Ablauf des 31. Dezember 2020 außer Kraft. § 38 Abs. 4a und § 61 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit Ablauf des 30. April 2021 außer Kraft.
+(3) § 33 Abs. 6 und der 17a. Abschnitt in der Fassung des Gesetzes LGBl. Nr. 83/2020 treten mit 1. Jänner 2021 in Kraft. § 33 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit Ablauf des 30. September 2021 außer Kraft. Der 17a. Abschnitt in der Fassung des Gesetzes LGBl. Nr. 83/2020 sowie der entsprechende Eintrag im Inhaltsverzeichnis in der Fassung des Gesetzes LGBl. Nr. 25/2020 tretetn mit Ablauf des 31. Dezember 2021 außer Kraft. § 38 Abs. 4a und § 61 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 83/2020 treten mit 1. Mai 2021 in Kraft und mit Ablauf des 30. September 2021 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40022018","since":"2020-01-01"} -->

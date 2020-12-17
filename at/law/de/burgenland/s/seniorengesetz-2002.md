@@ -128,10 +128,11 @@ Burgenländische Seniorinnen und Senioren sind jene österreichischen Staatsbür
 (5) Den Gemeinde-Seniorenbeiräten sollen - nach Maßgabe einer einvernehmlichen Kostentragungsregelung hiefür - von der Gemeinde die zur Erfüllung ihrer Aufgaben erforderlichen Räumlichkeiten zur Verfügung gestellt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40022371","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 9","id":"LBG40022446","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 9**
 **Übergangsbestimmungen und Inkrafttreten**
 (1) Der Landes-Seniorenbeirat ist innerhalb von sechs Monaten nach Inkrafttreten dieses Gesetzes einzurichten; diese Frist ist nach Tunlichkeit auch im Falle der Einrichtung von Gemeinde-Seniorenbeiräten einzuhalten.
 (2) Der bestehende Burgenländische Seniorenbeirat hat bis zur Konstituierung des Landes-Seniorenbeirats gemäß § 6 die dem Landes-Seniorenbeirat nach § 7 obliegenden Aufgaben wahrzunehmen.
 (3) § 6 Abs. 6a und die Überschrift des § 9 in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(4) § 6 Abs. 6a und die Überschrift des § 9 in der Fassung des Gesetzes LGBl. Nr. 83/2020 treten mit 1. Jänner 2021 in Kraft; § 6 Abs. 6a tritt mit Ablauf des 31. Dezember 2021 außer Kraft.

@@ -126,7 +126,7 @@ Förderungsanträge sind beim Amt der Landesregierung unter Anschluß der Unterl
 (7) Nähere Bestimmungen über die Tätigkeit des Beirates werden in eine Geschäftsordnung, die sich der Beirat selbst gibt, aufgenommen. Die Geschäftsordnung ist von der Landesregierung zu genehmigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40022430","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 10","id":"LBG40023254","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **III. Abschnitt**
 **§ 10**
@@ -134,3 +134,4 @@ Förderungsanträge sind beim Amt der Landesregierung unter Anschluß der Unterl
 (1) Dieses Gesetz tritt mit 1. Jänner 1988 in Kraft.
 (2) Die erstmalige Bestellung des Beirates (§ 7) hat binnen einem Monat nach Inkrafttreten dieses Gesetzes zu erfolgen.
 (3) § 9 Abs. 5a und 6a in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(4) § 9 Abs. 5a und 6a in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft.

@@ -276,10 +276,11 @@ Unabhängig von Bestrafung und Schadenersatzpflicht ist derjenige, der die Besti
 Mit dem Inkrafttreten dieses Gesetzes verlieren - unbeschadet des § 25 - nachstehende Bestimmungen des vorläufigen Elektrizitätslandesgesetzes 1961, LGBl. Nr. 4/1962, soweit sie elektrische Leitungsanlagen betreffen, ihre Wirksamkeit: § 1 Abs. 1, § 3, § 9, § 10 Z 2, §§ 11 - 17 sowie §§ 19 - 20.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40022357","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 27","id":"LBG40023136","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 27**
 **Inkrafttreten**
 (1) §§ 20, 22 und 23 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (2) § 7 Abs. 3 und 4 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) § 10 Abs. 6 und 7 in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(4) § 10 Abs. 6 und 7 in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.

@@ -988,7 +988,7 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt
 (9) Die Zeit vom 16. März 2020 bis zum Ablauf des 30. April 2020 wird in die Zeit der Fristen nach § 23 Abs. 2, § 25 Abs. 1, § 32 Abs. 1, § 35 Abs. 1 zweiter Satz, § 36 Abs. 1 oder § 45 Abs. 1 für die Abgabe von Meldungen, die Durchführung von Überprüfungen, die Sanierung von Mängeln oder die Registrierung von mittelgroßen Feuerungsanlagen nicht eingerechnet.
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG40022289","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 55","id":"LBG40023130","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 55**
 **Inkrafttreten, Außerkrafttreten und Notifikation**
@@ -998,3 +998,4 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Union umgesetzt
 (4) Durchführungsverordnungen auf Grund dieses Gesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit 1. Juli 2019 in Kraft gesetzt werden.
 (5) Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, und der Verordnung (EU) Nr. 1025/2012 zur europäischen Normung, ABl. Nr. L 316 vom 14.11.2012 S. 12, sowie der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36, notifiziert (Notifikationsnummer 2018/519/A).
 (6) § 27 Abs. 1, § 28 Abs. 1, § 35 Abs. 1 in der Fassung der Z 1 des Gesetzes LGBl. Nr. 25/2020 sowie § 54 Abs. 9 in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft. § 27 Abs. 1 in der Fassung der Z 2 des Gesetzes LGBl. Nr. 25/2020, § 28 Abs. 1 in der Fassung der Z 3 des Gesetzes LGBl. Nr. 25/2020 und § 35 Abs. 1 in der Fassung der Z 4 des Gesetzes LGBl. Nr. 25/2020 treten mit 1. Jänner 2021 in Kraft.
+(7) § 27 Abs. 1, § 28 Abs. 1 sowie § 35 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 83/2020 treten mit 1. Jänner 2021 in Kraft.

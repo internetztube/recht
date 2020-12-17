@@ -816,7 +816,7 @@ Juristische Personen sind wegen Übertretungen nach Abs. 1 Z 24 auch dann verant
 - 3. Veranstaltungen mit historischem oder traditionellem Charakter.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40022526","since":"2020-05-26","amended_by":"LGBl. Nr. 35/2020"} -->
+<!-- {"label":"§ 26","id":"LBG40023128","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **XI. Abschnitt**
 **§ 26**
@@ -847,6 +847,7 @@ Juristische Personen sind wegen Übertretungen nach Abs. 1 Z 24 auch dann verant
 (14) Die im Zeitpunkt des Inkrafttretens dieses Gesetzes LGBl. Nr. 86/2019 bestehenden Lichtspielbetriebe können auf Grund der bis dahin erteilten Bewilligungen weitergeführt werden.
 (15) § 8b Abs. 6 in der Fassung der Z 1 des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft; § 8b Abs. 6 in der Fassung der Z 2 des Gesetzes LGBl. Nr. 25/2020 tritt mit 1. Jänner 2021 in Kraft.
 (16) Die Überschrift zu § 8c, § 8c Abs. 1 Z 3, § 8r Abs. 6, § 8s Abs. 5 und 8 bis 10, § 25 Abs. 1 Z 9, 24 und 25, § 25 Abs. 2 Z 5, § 25 Abs. 6 bis 11 und § 29 Abs. 1 Z 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 35/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(18) § 8b Abs. 6 in der Fassung der Z 1 des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft; § 8b Abs. 6 in der Fassung der Z 2 des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2022 in Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40021197","since":"2019-08-03","amended_by":"LGBl. Nr. 56/2019"} -->

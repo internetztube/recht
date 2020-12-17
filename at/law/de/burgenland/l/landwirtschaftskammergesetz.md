@@ -1283,7 +1283,7 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (6) § 21 Abs. 7 und § 23 Abs. 6 gelten sinngemäß auch für solche Personen, die im Zeitpunkt des Inkrafttretens dieser Bestimmung bereits einen Anspruch auf Leistungen, etwa auch aufgrund einer Vereinbarung gemäß § 23 Abs. 5 oder § 110 Abs. 5, erworben oder solche Leistungen bereits bezogen haben oder daraus eine entsprechende Anwartschaft auf eine künftige Ruhegenussleistung erworben haben.
 
 ## § 111
-<!-- {"label":"§ 111","id":"LBG40022303","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 111","id":"LBG40023132","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 111**
 **Inkrafttreten, Außerkrafttreten**
@@ -1295,6 +1295,7 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (6) Die Änderung des Inhaltsverzeichnisses, § 50 Abs. 3, § 51 Abs. 2 und 5 sowie § 53 in der Fassung des Gesetzes LGBl. Nr. 58/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (7) Die Änderung des Inhaltsverzeichnisses, die Überschrift des § 10 sowie § 10 Abs. 1 und 3 in der Fassung des Gesetzes LGBl. Nr. 63/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (8) § 28 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(9) § 28 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40005486","since":"2002-07-16"} -->

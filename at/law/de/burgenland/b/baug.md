@@ -536,7 +536,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (6) Die Strafgelder fließen der Gemeinde zu, in der die Übertretung begangen wurde.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40022273","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 35","id":"LBG40023124","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 35**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -554,6 +554,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (9) § 21 Abs. 3, § 30 Abs. 3, § 34 Abs. 1, 2, 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 17 Abs. 5 dritter Satz und § 30 Abs. 2.
 (10) Das Inhaltsverzeichnis, § 1 Abs. 2 Z 7 bis 22, § 2 Abs. 6 und 8 bis 13, § 3 Z 4, § 4 Abs. 4, § 5 Abs. 1 und 2, § 11 Abs. 5, §§ 13, 14 Abs. 3, §§ 15, 16 Abs. 1, 2 und 3, die Überschrift zu § 17, § 17 Abs. 1, 2, 2a, 4 und 5, §§ 18, 20, 21 Abs. 6, §§ 23a, 24 Abs. 2 und 4, § 24a Abs. 2, § 26 Abs. 2 und 3, die Überschrift zu § 27, § 27 Abs. 2 und 5, §§ 33, 34 Abs. 1 und Anlage 1 in der Fassung des Gesetzes LGBl. Nr. 29/2019 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 17 Abs. 6, § 27 Abs. 6.
 (11) Die Änderung im Inhaltsverzeichnis und § 33a in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(12) Die Änderung im Inhaltsverzeichnis und § 33a in der Fassung des Gesetzes LGBl. Nr. 83/2020 treten mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 
 ## § 36
 <!-- {"label":"§ 36","id":"LBG40020746","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->

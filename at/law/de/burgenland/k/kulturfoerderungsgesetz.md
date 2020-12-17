@@ -143,9 +143,10 @@ Der Verzicht ist dem Vorsitzenden schriftlich zu erklären. Er wird mit dem Einl
 Die Landesregierung hat jährlich einen Kulturbericht mit einer Darlegung der auf Grund dieses Gesetzes durchgeführten Förderungsmaßnahmen des vorangegangenen Kalenderjahres herauszugeben. Die Landesregierung hat diesen Bericht dem Landtag umgehend zur Kenntnis zu bringen. Dieser Bericht ist zudem den Kulturbeiräten zu übermitteln.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40022369","since":"2020-03-16","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 8","id":"LBG40023146","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 8**
 **Inkrafttreten**
 (1) § 1 Abs. 2, 2a und 4, §§ 2, 3 Abs. 1 und 2, § 4 Abs. 1, 2, 4, 5, 6, 7, 8 und 9, § 5 Abs. 1 und 2, § 6 Abs. 2, 4, 7, 8 und 11 und § 7 in der Fassung des Gesetzes LGBl. Nr. 81/2016 treten mit 1. Jänner 2017 in Kraft.
 (2) § 6 Abs. 10a in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit 16. März 2020 in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(3) § 6 Abs. 10a in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.

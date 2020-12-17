@@ -297,7 +297,7 @@ zu beraten.
 (2) In dringenden Fällen kann die oder der Vorsitzende eine Beschlussfassung auf schriftlichem Weg veranlassen (Umlaufbeschluss). Zur Beschlussfassung bedarf es der nachweislichen Verständigung sämtlicher Mitglieder. Die Zustimmung hat durch Beisetzung der Unterschrift auf dem Geschäftsstück oder auf geeignete elektronische Weise zu erfolgen. Im Übrigen gelten für die Beschlussfassung im Umlaufweg die Bestimmungen über die Präsenzsitzungen sinngemäß. Die oder der Vorsitzende hat das Ergebnis der Beschlussfassung schriftlich festzuhalten und darüber in der nächsten Sitzung des Familienbeirats zu berichten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40022395","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 20","id":"LBG40023220","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **4. Abschnitt**
 **Schlußbestimmungen**
@@ -312,6 +312,7 @@ zu beraten.
 (7) §§ 6, 8d Abs. 1, 2, 4 und 5, § 9 Abs. 1, § 11 Abs. 1 und § 17 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 21/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (8) § 11 Abs. 3 und 4 in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
 (9) § 19a in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(10) § 19a in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG40007768","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->

@@ -323,13 +323,14 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 1 und 5, 18 u
 (3) Die in § 24 Abs. 7 angeführten Aufstellungs- und Gestaltungsrichtlinien müssen binnen zwölf Monaten nach dem Inkrafttreten des Gesetzes LGBl. Nr. 38/2018 vorliegen. § 24 Abs. 7 zweiter und dritter Satz gelten nicht für zum Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 38/2018 bereits bestehende Mobilheime. Werden diese Mobilheime nach dem Inkrafttreten des Gesetzes LGBl. Nr. 38/2018 geändert, müssen die Änderungen den in § 24 Abs. 7 angeführten Aufstellungs- und Gestaltungsrichtlinien entsprechen. § 23 Abs. 2 sowie § 24 finden auf zum Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 38/2018 nach den bisher geltenden Rechtsvorschriften aufgestellte Mobilheime keine Anwendung, sofern nicht Brandschutzgründe dagegensprechen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40022277","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 32","id":"LBG40023126","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 32**
 **Inkrafttreten, Außerkrafttreten**
 (1) § 7 Abs. 5, § 8 Abs. 1, § 9 Abs. 1, §§ 10, 15 Abs. 1, §§ 27 und 29 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (2) § 1, § 11 Abs. 1 lit. a, § 20 Abs. 2, § 21 Abs. 2, § 23 Abs. 2, § 24, § 25 Abs. 2, § 27 Abs. 3 bis 7, § 29 Abs. 1 Z 7 und 8 und Abs. 2 sowie § 31 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 38/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) § 28 Abs. 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(4) § 28 Abs. 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 und mit Ablauf des 31. Dezember 2021 außer Kraft.
 
 ## § 33
 <!-- {"label":"§ 33","id":"LBG40019957","since":"2018-07-17","amended_by":"LGBl. Nr. 38/2018"} -->

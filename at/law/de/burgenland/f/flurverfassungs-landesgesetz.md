@@ -1294,7 +1294,7 @@ Alle Amtshandlungen und schriftlichen Ausfertigungen in Angelegenheiten dieses G
 (2) Die Agrarbehörde hat innerhalb von drei Monaten nach Inkrafttreten dieses Gesetzes für sämtliche Agrargemeinschaften Satzungen zu erlassen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"LBG40022308","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 109","id":"LBG40023133","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 **§ 109**
@@ -1302,3 +1302,4 @@ Alle Amtshandlungen und schriftlichen Ausfertigungen in Angelegenheiten dieses G
 (2) § 88a in der Fassung des Gesetzes LGBl. Nr. 1/2014 tritt mit 1. Jänner 2014 in Kraft.
 (3) § 107a in der Fassung des Gesetzes LGBl. Nr. 63/2018 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (4) § 8 Abs. 3 in der Fassung der Z 1 des Gesetzes LGBl. Nr. 25/2020 , § 49 Abs. 4 in der Fassung der Z 3 des Gesetzes LGBl. Nr. 25/2020, § 50 Abs. 2 in der Fassung der Z 5 des Gesetzes LGBl. Nr. 25/2020 und § 57 Abs. 1 in der Fassung der Z 7 des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft. § 8 Abs. 3 in der Fassung der Z 2 des Gesetzes LGBl. Nr. 25/2020, § 49 Abs. 4 in der Fassung der Z 4 des Gesetzes LGBl. Nr. 25/2020, § 50 Abs. 2 in der Fassung der Z 6 des Gesetzes LGBl. Nr. 25/2020 und § 57 Abs. 1 in der Fassung der Z 8 des Gesetzes LGBl. Nr. 25/2020 treten mit 1. Jänner 2021 in Kraft.
+(5) § 8 Abs. 3, § 49 Abs. 4, § 50 Abs. 2 und § 57 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 83/2020 treten mit 1. Jänner 2021 in Kraft; zugleich treten § 8 Abs. 3 in der Fassung der Z 2 des Gesetzes LGBl. Nr. 25/2020, § 49 Abs. 4 in der Fassung der Z 4 des Gesetzes LGBl. Nr. 25/2020, § 50 Abs. 2 in der Fassung der Z 6 des Gesetzes LGBl. Nr. 25/2020 und § 57 Abs. 1 in der Fassung der Z 8 des Gesetzes LGBl. Nr. 25/2020 außer Kraft.
