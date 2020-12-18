@@ -13,7 +13,7 @@ language_status: "official"
 # Zusätzliche technische Möglichkeiten für die Einsicht in das Register
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40219605","since":"2020-03-11"} -->
+<!-- {"label":"§ 1","id":"NOR40228857","since":"2020-12-18","amended_by":"BGBl. II Nr. 571/2020"} -->
 
 **Inhalt von XML-Dateien**
 § 1. (1) Bei Abruf eines erweiterten Auszuges durch einen Verpflichteten aus dem Register der wirtschaftlichen Eigentümer mit dem Webservice des Unternehmensserviceportals gemäß § 9 Abs. 3 WiEReG ist zusätzlich eine Datei im Extensible Markup Language Format (XML-Datei) zur Verfügung zu stellen.
@@ -22,6 +22,9 @@ language_status: "official"
   - a) die Angabe, ob ein vollständiger erweiterter Auszug vorliegt;
   - b) die Angabe, ob ein aufrechter Vermerk gemäß § 11 Abs. 4 oder § 13 Abs. 3 WiEReG vorliegt;
   - c) den Zeitpunkt der letzten Meldung und die Angabe, ob eine Befreiung von der Meldepflicht gemäß § 6 WiEReG zur Anwendung gelangt und ob auf diese verzichtet wurde;
+  - d) die Angabe, ob die wirtschaftlichen Eigentümer durch einen berufsmäßigen Parteienvertreter festgestellt und überprüft wurden;
+  - e) die Angabe, ob ein gültiges Compliance-Package für den Rechtsträger eingesehen werden kann;
+  - f) wenn die wirtschaftlichen Eigentümer gemäß § 2 Z 1 lit. b WiEReG festgestellt wurden, die Angabe, ob nach Ausschöpfung aller Möglichkeiten die wirtschaftlichen Eigentümer nicht festgestellt und überprüft werden konnten;
 - 2. Angaben zum Rechtsträger:
   - a) Name des Rechtsträgers und Adressmerkmale;
   - b) Rechtsform und eine Information über den Bestandszeitraum des Rechtsträgers;
@@ -31,8 +34,9 @@ language_status: "official"
   - a) die Daten über alle direkten wirtschaftlichen Eigentümer gemäß § 9 Abs. 4 Z 5 WiEReG;
   - b) die Daten über alle indirekten wirtschaftlichen Eigentümer gemäß § 9 Abs. 4 Z 6 lit. a bis e, g und h WiEReG und die Daten gemäß § 9 Abs. 4 Z 6 lit. f WiEReG über die jeweiligen obersten Rechtsträger, soweit diese verfügbar sind;
 - 4. die auf Basis der Eintragungen im Register automationsunterstützt generierte Darstellung aller bekannten Beteiligungsebenen gemäß § 9 Abs. 5 Z 1 WiEReG mit den Daten gemäß § 9 Abs. 4 Z 1 bis 4 WiEReG zu den errechneten Rechtsträgern und den Daten gemäß § 9 Abs. 4 Z 5 lit. a bis d und g WiEReG zu den errechneten natürlichen Personen, jeweils soweit diese verfügbar sind;
-- 5. Daten gemäß § 9 Abs. 4 Z 5 lit. a bis d und g WiEReG zu den vertretungsbefugten Personen des Rechtsträgers und
-- 6. sonstige Informationen:
+- 5. Daten gemäß § 9 Abs. 4 Z 5 lit. a bis d und g WiEReG zu den vertretungsbefugten Personen des Rechtsträgers;
+- 6. zum Compliance-Package die Informationen, Daten und Dokumente, die gemäß § 5a Abs. 1 Z 1 bis 4 und Abs. 3 WiEReG übermittelt wurden;
+- 7. sonstige Informationen:
   - a) die Angabe, ob bei einem wirtschaftlichen Eigentümer oder bei einer vertretungsbefugten Person die Daten mit dem Zentralen Melderegister abgeglichen und laufend aktuell gehalten werden;
   - b) die Angabe, ob bei einem Rechtsträger oder obersten Rechtsträger die Daten mit dem jeweiligen Stammregister abgeglichen und laufend aktuell gehalten werden;
   - c) die Angabe, ob Datensätze mit einer Auskunftssperre (§ 9 Abs. 4 WiEReG), einer Einschränkung der Einsicht (§ 10a WiEReG) oder einer Einschränkung der Verarbeitung (§ 14 Abs. 7 WiEReG) gekennzeichnet sind oder gelöscht wurden (§ 14 Abs. 7 WiEReG);
@@ -46,7 +50,8 @@ language_status: "official"
 § 2. § 1 Abs. 2 ist sinngemäß für die Übermittlung von Auszugsdaten in einer XML-Datei über das Webservice zur Einbindung der Geldwäschemeldestelle und des Bundesamtes für Verfassungsschutz und Terrorismusbekämpfung (§ 1 Abs. 3 Polizeiliches Staatsschutzgesetz (PStSG), BGBl. I Nr. 5/2016 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018) anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40219607","since":"2020-03-11"} -->
+<!-- {"label":"§ 3","id":"NOR40228858","since":"2020-12-18","amended_by":"BGBl. II Nr. 571/2020"} -->
 
 **Inkrafttreten**
-§ 3. Diese Verordnung tritt mit 11. März 2020 in Kraft.
+§ 3. (1) Diese Verordnung tritt mit 11. März 2020 in Kraft.
+(2) § 1 Abs. 2 Z 1 und 5 bis 7 in der Fassung der Verordnung BGB1. II Nr. 571/2020 tritt mit l8. Dezember 2020 in Kraft.
