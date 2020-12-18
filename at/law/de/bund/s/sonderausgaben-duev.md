@@ -114,3 +114,8 @@ language_status: "official"
   - b) Die sonstigen übermittelten Zuwendungen sind nach der in der Abgabenerklärung für derartige Betriebsausgaben vorgesehenen Gliederung und Bezeichnung in einer Gesamtsumme darzustellen.
 - 3. Die von übermittlungspflichtigen Organisationen durchgeführten Übermittlungen sind dem betroffenen Steuerpflichtigen in FinanzOnline einsehbar zu machen. Dabei sind die übermittelten Daten nach den übermittlungspflichtigen Organisationen zu gliedern und betragsmäßig anzuzeigen.
 - 4. In einem Abgabenbescheid dürfen betragsmäßig Informationen, die sich auf die übermittlungspflichtigen Organisationen beziehen, nur in einer Beilage ersichtlich gemacht werden. Im Rahmen der automatisationsunterstützten Datenverarbeitung darf diese Beilage für Organwalter nicht einsehbar gemacht werden.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40230699","since":"2020-12-18","amended_by":"BGBl. II Nr. 579/2020"} -->
+
+§ 15. § 10 Abs. 1 Z 2 in der Fassung der Verordnung BGBl. II Nr. 579/2020 tritt mit 1. Jänner 2021 in Kraft.
