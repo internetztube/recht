@@ -608,7 +608,7 @@ Die Kursbesuchsbestätigung hat Ort und Datum der Absolvierung des Verkehrscoach
 In diesen Preisen sind alle Zuschläge enthalten („Inklusivpreise“). Im Fall von fremdsprachigen Kursteilnehmern kann von der organisierenden Institution ein Dolmetscher beigezogen werden. Die Kosten dafür sind von dem oder den Kursteilnehmern zu tragen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40223504","since":"2020-05-29","amended_by":"BGBl. II Nr. 237/2020"} -->
+<!-- {"label":"§ 16","id":"NOR40228845","since":"2020-12-18","amended_by":"BGBl. II Nr. 570/2020"} -->
 
 **VIII. Abschnitt**
 **Inkrafttreten**
@@ -632,6 +632,7 @@ Führerscheine, die nicht dem § 1 und dem Muster der Anlage 1 in der Fassung BG
 (15) § 4, § 6 Abs. 1 und 2, § 6a Abs. 1, § 7 Abs. 1, § 9 Abs. 1, § 11 Abs. 2 und 4 und § 13f Abs. 1 in der Fassung BGBl. II Nr. 227/2019 treten am 1. September 2019 in Kraft. Bescheinigungen über die Unterweisungen in lebensrettenden Sofortmaßnahmen, die von der in § 6 Abs. 2 Z 7 genannten Institution vor dem 1. September 2019 ausgestellt wurden, sind weiterhin anzuerkennen.
 (16) § 9 Abs. 1 in der Fassung BGBl. II Nr. 88/2019 tritt mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 (17) § 4 und § 9 Abs. 1 in der Fassung BGBl. II Nr. 237/2020 treten am 1. Juli 2020 in Kraft.
+(18) § 6 Abs. 2, § 7 Abs. 1 und § 9 Abs. 1 in der Fassung BGBl. II Nr. 570/2020 treten am 1. Jänner 2021 in Kraft; zugleich tritt § 2 Abs. 4 Z 112 und 113 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40156576","since":"2013-11-01","amended_by":"BGBl. II Nr. 290/2013"} -->
