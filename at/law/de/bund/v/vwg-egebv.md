@@ -33,7 +33,8 @@ language_status: "official"
 § 3. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40167557","since":"2015-02-01"} -->
+<!-- {"label":"§ 4","id":"NOR40230701","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 § 4. (1) Diese Verordnung tritt mit 1. Februar 2015 in Kraft und ist auf jene Eingaben anzuwenden, die sich auf Bescheide beziehen, die ein Bescheiddatum nach dem 31. Jänner 2015 aufweisen; im Übrigen auf Eingaben, die nach dem 31. Jänner 2015 eingebracht werden.
 (2) Mit Inkrafttreten dieser Verordnung tritt die BVwG-Eingabengebührverordnung, BGBl. II Nr. 490/2013, außer Kraft.
+(3) § 1 Abs. 3 und 5, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft.
