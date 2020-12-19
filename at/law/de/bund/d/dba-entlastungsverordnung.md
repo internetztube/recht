@@ -59,7 +59,7 @@ language_status: "official"
 (3) Das Finanzamt Bruck Eisenstadt Oberwart kann über Antrag eines abkommens-berechtigten Arbeitskräfteüberlassungsunternehmens bei Vergütungen für die Gestellung von Arbeitskräften zur inländischen Arbeitsausübung zeitlich befristet durch Bescheid eine Entlastung an der Quelle zulassen, wenn sichergestellt ist, dass keine Umgehungsgestaltung vorliegt und das ausländische Arbeitskräfteüberlassungsunternehmen oder der inländische Gestellungsnehmer (Beschäftiger) für die überlassenen Arbeitskräfte die Pflichten des Arbeitgebers im Sinne der §§ 76, 78, 79, 80, 82, 84 und 87 EStG 1988 wahrnimmt. Gestellungsnehmer können die Arbeitskräftegestellungsvergütungen von der Besteuerung für jene Zeiträume entlasten, für die ihnen eine Kopie des Bescheides vorliegt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40065889","since":"2005-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40230707","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 § 6. (1) Die Verordnung tritt am 1. Juli 2005 in Kraft und ist auf Einkünfte anzuwenden, die ab diesem Zeitpunkt zufließen.
 (2) Ab dem Wirksamkeitsbeginn dieser Verordnung sind hinsichtlich der Steuerentlastung in Österreich nicht mehr anzuwenden:
@@ -80,3 +80,4 @@ language_status: "official"
 - – Durchführungsvereinbarung zum DBA-Luxemburg, BGBl. Nr. 143/1964
 - – Durchführungsvereinbarung zum DBA-Schweden, BGBl. Nr. 298/1972
 - – Durchführungsvereinbarung zum DBA-Schweiz, BGBl. Nr. 65/1975.
+(4) § 5 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 579/2020 tritt mit 1. Jänner 2021 in Kraft.
