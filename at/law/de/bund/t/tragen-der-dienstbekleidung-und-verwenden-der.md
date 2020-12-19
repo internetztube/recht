@@ -52,10 +52,11 @@ genehmigt werden.
 § 5. Diese Verordnung bezeichnet weiters die in der Anlage A dargestellte Dienstbekleidung und Dienstbekleidungsteile sowie in der Anlage B die Kokarde der Organe des Bundesministeriums für Finanzen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40100727","since":"2008-07-30"} -->
+<!-- {"label":"§ 9","id":"NOR40230727","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Inkrafttreten**
-§ 9. Diese Verordnung tritt mit Ablauf des Tages, an dem die Verordnung im Bundesgesetzblatt kundgemacht wurde, in Kraft.
+§ 9. (1) Diese Verordnung tritt mit Ablauf des Tages, an dem die Verordnung im Bundesgesetzblatt kundgemacht wurde, in Kraft.
+(2) § 1 Abs. 1 und § 4, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40100728","since":"2008-07-30"} -->
