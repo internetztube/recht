@@ -167,3 +167,9 @@ Dieses Gesetz tritt am 1. Jänner 1994 in Kraft.
 
 **Artikel VI**
 § 7 Abs. 3, 4, 10 und 11 in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"LBG40023190","since":"2020-12-19","amended_by":"LGBl. Nr. 87/2020"} -->
+
+**Artikel VII**
+§ 6 Abs. 1, 2, 3 und 4, § 7 Abs. 3, 4, 8, 10 und 11 sowie § 9 in der Fassung des Gesetzes LGBl. Nr. 87/2020 treten mit 1. Jänner 2021 in Kraft. § 7 Abs. 10 und 11 in der Fassung des Gesetzes LGBl. Nr. 87/2020 treten mit Ablauf des 31. Dezember 2021 außer Kraft.
