@@ -28,8 +28,9 @@ language_status: "official"
 § 3. Wird ein Anbringen gemäß § 1 unter Verwendung eines Telekopierers eingereicht, so ist der Einschreiter verpflichtet, das Original des Anbringens vor Einreichung zu unterschreiben und durch sieben Jahre zu Beweiszwecken aufzubewahren. Diese Frist läuft vom Schluß des Kalenderjahres, in dem das betreffende Anbringen unter Verwendung eines Telekopierers eingereicht worden ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40159086","since":"2013-12-17","amended_by":"BGBl. II Nr. 447/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40230723","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 § 4. (1) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Finanzen vom 29. Jänner 1990 über die Zulassung von Telekopierern zur Einreichung von Anbringen an das Bundesministerium für Finanzen und an die Finanzlandesdirektionen, BGBl. Nr. 102/1990, außer Kraft.
 (2) § 1 in der Fassung der Verordnung BGBl. II Nr. 395/2002 tritt am 1. Jänner 2003 in Kraft.
 (3) § 1 in der Fassung der Verordnung BGBl. II Nr. 447/2013 tritt mit 1. Jänner 2014 in Kraft.
+(4) § 1 in der Fassung der Verordnung BGBl. II Nr. 579/2020 tritt mit 1. Jänner 2021 in Kraft.
