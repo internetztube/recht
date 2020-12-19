@@ -116,9 +116,10 @@ language_status: "official"
 § 11. Diese Verordnung ist erstmals auf Abgabenerklärungen, die ab dem In-Kraft-Treten dieser Verordnung unterschrieben werden, anzuwenden; die §§ 8 bis 10 sind auch auf zu diesem Zeitpunkt bereits bestehende Bausparverträge anzuwenden. Die Erstattung der Einkommensteuer (Lohnsteuer) gemäß § 108 EStG 1988 kann bis 31. Dezember 2006 auch in der Form der im Anhang zur Verordnung des Bundesministers für Finanzen betreffend Bausparen gemäß § 108 EStG in der Fassung BGBl. II Nr. 515/1999 kundgemachten Abgabenerklärung beantragt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40118381","since":"2010-06-10","amended_by":"BGBl. II Nr. 164/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40230693","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 12. Die Verordnung des Bundesministers für Finanzen betreffend Bausparen gemäß § 108 EStG 1988, BGBl. II Nr. 515/1999, soweit sie noch in Anwendung ist, tritt mit 1. Juli 2010 außer Kraft.
+§ 12. (1) Die Verordnung des Bundesministers für Finanzen betreffend Bausparen gemäß § 108 EStG 1988, BGBl. II Nr. 515/1999, soweit sie noch in Anwendung ist, tritt mit 1. Juli 2010 außer Kraft.
+(2) § 3, § 5, § 7 und § 9, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40069307","since":"2005-09-10"} -->
