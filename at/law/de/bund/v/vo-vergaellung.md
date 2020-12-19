@@ -24,11 +24,11 @@ language_status: "official"
 (2) Für Vergällungen gemäß § 17 Abs. 5 und 6 des Alkoholsteuergesetzes sind Vergällungsmittel, die den Voraussetzungen des § 6 entsprechen, einzusetzen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12054336","since":"1995-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40228975","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 § 3. (1) Unbeschadet der in Abs. 2 getroffenen Regelung ist vor Durchführung der Vergällung die im Alkohol enthaltene Alkoholmenge durch das Zollamt (Alkoholfeststellung) oder durch den Inhaber des Betriebes, der berechtigt ist, die Vergällung selbst durchzuführen, festzustellen.
 (2) Die Feststellung der Alkoholmenge hat zu entfallen, für Alkohol
-- 1. im Kleinverkauf, wenn der Verkäufer einen Mindestalkohlgehalt garantiert (in diesem Fall gilt als Alkoholmenge 95 vH. der Raumlitermenge),
+- 1. im Kleinverkauf, wenn der Verkäufer einen Mindestalkoholgehalt garantiert (in diesem Fall gilt als Alkoholmenge 95 vH. der Raumlitermenge),
 - 2. der mit einem Begleitdokument geliefert wurde und der Empfänger die darin angegebene Alkoholmenge anerkennt.
 
 ## § 4
@@ -132,10 +132,11 @@ Essigsäure, entsprechend den lebensmittelrechtlichen Bestimmungen oder Speisees
 § 10. Über die Durchführung der Vergällungen sind unverzüglich Aufzeichnungen zu führen, die gemeinsam mit dem Betriebsbuch aufzubewahren sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40200508","since":"2018-03-09","amended_by":"BGBl. II Nr. 38/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40228977","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 § 11. (1) Diese Verordnung tritt gleichzeitig mit dem Inkrafttreten des Alkohol – Steuer und Monopolgesetzes 1995 in Kraft.
 (2) § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 38/2018 ist auf Vergällungen anzuwenden, die nach dem 31. Juli 2017 vorgenommen werden.
 (3) Alkohol, der nach § 2 Abs. 1 dieser Verordnung in der Fassung BGBl. II Nr. 326/2013 vollständig vergällt worden ist, kann bis Ablauf des 31. Juli 2018 entsprechend den vor dem 1. August 2017 anwendbaren Bestimmungen im Steuergebiet verwendet werden.
 (4) Auf Alkohol, der nach den vor dem 1. August 2017 anwendbaren Bestimmungen vollständig vergällt worden ist und der nach diesem Zeitpunkt unter Steueraussetzung aus dem Steuergebiet in andere Mitgliedstaaten versandt oder aus anderen Mitgliedstaaten im Steuergebiet empfangen werden soll, sind die Bestimmungen über den Verkehr unter Steueraussetzung mit anderen Mitgliedstaaten, insbesondere die §§ 37a und 39 Alkoholsteuergesetz anzuwenden.
 (5) Auf Alkohol, der nach den vor dem 1. August 2017 anwendbaren Bestimmungen vollständig vergällt, vor diesem Zeitpunkt aus anderen Mitgliedstaaten versandt worden ist und nach diesem Zeitpunkt im Steuergebiet in Empfang genommen wird, sind die vor dem 1. August 2017 anwendbaren Bestimmungen anzuwenden.
+(6) § 3 Abs. 1, § 7 Abs. 2 Z 3 und Abs. 5, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft.
