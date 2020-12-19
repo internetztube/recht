@@ -23,6 +23,7 @@ language_status: "official"
 § 2. Der Reisende ist verpflichtet, sich für die Abgabe der Steueranmeldung unverzüglich nach der Einreise zu dem nach § 29a Abs. 2 Tabaksteuergesetz 1995 zuständigen Zollamt zu begeben. Die Tabaksteuer ist durch das zuständige Zollamt unverzüglich bescheidmäßig festzusetzen und ist unverzüglich zu entrichten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40161518","since":"2014-03-14"} -->
+<!-- {"label":"§ 3","id":"NOR40228986","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 3. Die Verordnung des Bundesministers für Finanzen betreffend die Anmeldung verbrauchsteuerpflichtiger Tabakwaren im privaten Reiseverkehr während der Dauer der Übergangsfristen (Tabakwarenanmeldungsverordnung), BGBl. II Nr. 169/2004, tritt außer Kraft.
+§ 3. (1) Die Verordnung des Bundesministers für Finanzen betreffend die Anmeldung verbrauchsteuerpflichtiger Tabakwaren im privaten Reiseverkehr während der Dauer der Übergangsfristen (Tabakwarenanmeldungsverordnung), BGBl. II Nr. 169/2004, tritt außer Kraft.
+(2) § 2 in der Fassung der Verordnung BGBl. II Nr. 579/2020 tritt mit 1. Jänner 2021 in Kraft.
