@@ -13,14 +13,14 @@ language_status: "official"
 # Maßnahmen für die verschlusssichere Einrichtung im Rahmen des Alkoholsteuergesetzes
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12054318","since":"1995-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40229002","since":"2020-12-19"} -->
 
-§ 1. Sicherungsmaßnahmen sind solche, die die Entnahme von Alkohol aus Vorrichtungen, Geräten, Gefäßen, Rohren oder Räumen erschweren oder verhindern, daß die Entnahme von Alkohol verhehlt werden kann. Einfache Brenngeräte gemäß § 59 und Vorrichtungen gemäß § 85 des Alkohol - Steuer und Monopolgesetzes 1995 mit einem Rauminhalt von mehr als zwei Liter sind in einer nicht nur vorübergehend betriebslosen Zeit zu sichern.
+§ 1. Sicherungsmaßnahmen sind solche, die die Entnahme von Alkohol aus Vorrichtungen, Geräten, Gefäßen, Rohren oder Räumen erschweren oder verhindern, daß die Entnahme von Alkohol verhehlt werden kann. Einfache Brenngeräte gemäß § 59 und Vorrichtungen gemäß § 85 des Alkoholsteuergesetzes mit einem Rauminhalt von mehr als zwei Liter sind in einer nicht nur vorübergehend betriebslosen Zeit zu sichern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12054319","since":"1995-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40229003","since":"2020-12-19"} -->
 
-§ 2. (1) Eine Herstellungsanlage ist versschlußsicher (Anm.: richtig: verschlußsicher) einzurichten durch
+§ 2. (1) Eine Herstellungsanlage ist verschlusssicher einzurichten durch
 - 1. Anlegen von einfachen Verschlüssen (Plomben) an lösbaren Verbindungen,
 - 2. Anbringen von Siegelmasse mit Siegelabdruck an markanten Teilen,
 - 3. Anlegen von einfach gesicherten Kappen über lösbaren Verbindungen oder einzelnen Teilen,
@@ -106,6 +106,7 @@ language_status: "official"
 § 15. Angelegte Sicherungen dürfen nur durch das Zollamt entfernt werden. Ist zum Zeitpunkt des Beginns eines angemeldeten Brennverfahrens das Brenngerät gesichert, kann der Betriebsleiter nach Vermerk im Betriebsbuch die Sicherung, die die Inbetriebnahme des Gerätes verhindert, entfernen. Treten während eines Herstellungsverfahrens Gebrechen auf, so können im Einvernehmen mit dem Zollamt zur Durchführung von Reparaturen Plomben selbständig entfernt werden. Austretender Alkohol ist aufzufangen und zur Alkoholfeststellung vorzuführen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12054333","since":"1995-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40229006","since":"2020-12-19"} -->
 
-§ 16. Diese Verordnung tritt gleichzeitig mit dem Inkrafttreten des Alkohol - Steuer und Monopolgesetzes 1995 in Kraft.
+§ 16. (1) Diese Verordnung tritt gleichzeitig mit dem Inkrafttreten des Alkohol – Steuer und Monopolgesetzes 1995 in Kraft.
+(2) § 11 und § 15, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft.
