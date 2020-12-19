@@ -147,10 +147,11 @@ zu dokumentieren und die Dokumentation aktuell zu halten.
 § 13. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für alle Geschlechter.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40210258","since":"2019-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40230740","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Schlussbestimmungen**
-§ 14. Diese Verordnung tritt mit 1. Jänner 2019 in Kraft; gleichzeitig tritt die Zoll-Touristenexport-Informatikverordnung 2015, BGBl. II Nr. 53/2016, außer Kraft.
+§ 14. (1) Diese Verordnung tritt mit 1. Jänner 2019 in Kraft; gleichzeitig tritt die Zoll-Touristenexport-Informatikverordnung 2015, BGBl. II Nr. 53/2016, außer Kraft.
+(2) § 2 Abs. 1 und 4, § 3 Abs. 4, § 4 Abs. 1 und 2, § 5 Abs. 3, § 6, § 7 Abs. 1 und 2, § 11, § 12 Abs. 1 und Anlage 1 Z 3 und 5, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40210259","since":"2019-01-01"} -->

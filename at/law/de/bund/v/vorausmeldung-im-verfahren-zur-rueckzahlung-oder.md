@@ -26,7 +26,7 @@ language_status: "official"
 (2) Vorausmeldungen können in deutscher oder englischer Sprache erfolgen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40212443","since":"2019-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40230720","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Inhalt der Vorausmeldung**
 § 3. (1) Bei Vornahme einer Vorausmeldung betreffend die Rückzahlung oder Erstattung österreichischer Kapitalertragsteuer sind durch die beschränkt steuerpflichtige Person anzugeben:
@@ -54,7 +54,7 @@ language_status: "official"
 wobei lit. a bis f natürliche, lit. b bis j juristische Personen betreffen;
 - 9. die zur Ermittlung des Rückzahlungsanspruches erforderlichen Daten, insbesondere:
   - a) Bezeichnung des Wertpapiers, Fonds, der Kapitalgesellschaft, der Privatstiftung, der inländischen ausschüttenden Gesellschaft, des Derivats, des Zertifikats oder des Schuldners der Zinsen,
-  - b) in Zusammenhang mit ausschüttenden Gesellschaften oder Privatstiftungen die Firmenbuch- oder Abgabenkontonummer,
+  - b) in Zusammenhang mit ausschüttenden Gesellschaften oder Privatstiftungen die Firmenbuch- oder Steuernummer,
   - c) in Zusammenhang mit Schuldnern von Zinsen gemäß lit. a IBAN und BIC der Kontoverbindung, wo die Zinsen aus Geldeinlagen, nicht verbrieften Forderungen gegenüber Kreditinstituten oder nicht verbrieften Forderungen angefallen sind,
   - d) die internationale Wertpapiernummer oder die Sparbuchnummer,
   - e) Anzahl oder Nominale der Genussscheine, Gewinnanteile, Aktien, Derivate, Zertifikate,
@@ -89,7 +89,7 @@ wobei die Z 1 bis 4 natürliche, die Z 5 bis 8 juristische Personen betreffen,
 - 7. Beteiligungsverhältnisse an der antragstellenden Gesellschaft,
 wobei die Z 1 bis 3 natürliche, die Z 4 bis 7 juristische Personen betreffen,
 - 8. die zur Ermittlung des Rückzahlungsanspruches erforderlichen Daten:
-  - a) Bezeichnung des Schuldners und des Leistungsempfängers der Vergütungen mit Name, Adresse und Firmenbuch-, UID- oder Abgabenkontonummer,
+  - a) Bezeichnung des Schuldners und des Leistungsempfängers der Vergütungen mit Name, Adresse und Firmenbuch-, UID- oder Steuernummer,
   - b) die Art der Einkünfte,
   - c) den Tätigkeitszeitraum (Aufenthaltstage) in Österreich,
   - d) den Zeitpunkt der Zahlung,
@@ -120,8 +120,8 @@ wobei die Z 1 bis 3 natürliche, die Z 4 bis 7 juristische Personen betreffen,
 - 7. besondere Angaben juristischer Personen, insbesondere über die Ausübung einer Tätigkeit über die bloße Vermögensverwaltung hinaus, Beschäftigung von Arbeitskräften, Vorhandensein eigener Betriebsräumlichkeiten und Beteiligungsverhältnisse an der antragstellenden Gesellschaft;
 - 8. Informationen zur Ermittlung des Rückzahlungsanspruchs: Name, UID-Nummer und Adresse des Betriebssitzes im Inland sowie die Gesamtanzahl der Arbeitnehmer im Antragszeitraum;
 - 9. Vertragsdaten zur Abrechnung: Rechnungsdatum und –nummer, ZKO-Transaktionsnummer, Zeitpunkt der Zahlung, Bruttoleistungsentgelt, Abrechnungszeitraum und einbehaltene Abzugsteuer;
-- 10. Daten zu den Arbeitnehmern: Vor- und Familienname, Geburtsdatum, Staatsbürgerschaft, Adresse und Staat des Wohnsitzes, Art der Tätigkeit und Verwendung des Arbeitnehmers, Ansässigkeitsstaat, allenfalls Anschrift im Ansässigkeitsstaat, Angaben über das Vorhandensein einer Ansässigkeitsbescheinigung des eingesetzten Arbeitnehmers, über die Beilage des Lohnkontos des Arbeitsnehmers gemäß § 76 EStG 1988 und über den Zeitraum der Beschäftigung in Österreich (Kalendermonat, Anzahl der Arbeitstage in Österreich, Bruttobezug, abgeführte Lohnsteuer in Österreich und Steuer auf Lohn);
-(7) Zusätzlich zu den nach Abs. 1 bis 7 erforderlichen Angaben können weitere ergänzende Angaben sowie die Übermittlung ergänzender Unterlagen vorgesehen werden.
+- 10. Daten zu den Arbeitnehmern: Vor- und Familienname, Geburtsdatum, Staatsbürgerschaft, Adresse und Staat des Wohnsitzes, Art der Tätigkeit und Verwendung des Arbeitnehmers, Ansässigkeitsstaat, allenfalls Anschrift im Ansässigkeitsstaat, Angaben über das Vorhandensein einer Ansässigkeitsbescheinigung des eingesetzten Arbeitnehmers, über die Beilage des Lohnkontos des Arbeitnehmers gemäß § 76 EStG 1988, über den Zeitraum der Beschäftigung in Österreich (Kalendermonat, Anzahl der Arbeitstage in Österreich, Anzahl der Aufenthaltstage in Österreich, Anzahl der angefangenen und vollen Kalendermonate des Beschäftigungsverhältnisses, Bruttobezug, abgeführte Lohnsteuer in Österreich und Steuer auf Lohn) und über die Gesamtzahl der Arbeitstage im Ausland.
+(7) Zusätzlich zu den nach Abs. 1 bis 6 erforderlichen Angaben können weitere ergänzende Angaben sowie die Übermittlung ergänzender Unterlagen vorgesehen werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40212444","since":"2019-01-01"} -->
@@ -133,7 +133,7 @@ wobei die Z 1 bis 3 natürliche, die Z 4 bis 7 juristische Personen betreffen,
 (4) Das Dokument gemäß Abs. 2 ist bei der Stellung des Antrags im Sinne des § 240a Abs. 2 BAO zu verwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40212445","since":"2019-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40230721","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-**Schlussbestimmungen**
+**Inkrafttreten**
 § 5. Die Verordnung tritt mit 1. Jänner 2019 in Kraft.
