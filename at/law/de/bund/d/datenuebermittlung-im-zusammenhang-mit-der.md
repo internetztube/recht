@@ -34,7 +34,8 @@ language_status: "official"
 - – die Prüfungsfeststellungen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40220472","since":"2019-12-28","amended_by":"BGBl. II Nr. 438/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40230745","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 § 3. (1) Die Verordnung tritt mit 20. Jänner 2003 in Kraft.
 (2) § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 438/2019 tritt mit 1. Jänner 2020 in Kraft.
+(3) § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 579/2020 tritt mit 1. Jänner 2021 in Kraft.

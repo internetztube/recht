@@ -61,6 +61,11 @@ language_status: "official"
 
 § 8. Wird eine Erhöhung der Bemessungsgrundlage bei einem Rechtsträger beantragt, hat der Abgabepflichtige eine neue Abgabenerklärung beim Rechtsträger abzugeben, ausgenommen die Erhöhung bezieht sich auf die Höhe der prämienbegünstigten Bemessungsgrundlage oder auf eine Indexanpassung.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR40230705","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
+
+§ 9. § 3 Abs. 1, § 5 und § 7, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40046400","since":"2003-11-19"} -->
 
