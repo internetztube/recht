@@ -111,19 +111,17 @@ Die Zuweisung wird mit dem in der Zuweisungsverfügung bestimmten Tag, früheste
 (7) Für Abfertigungsansprüche, die nach dem Übergang des Dienstverhältnisses entstehen, haftet das Land fünf Jahre nach dem Betriebsübergang und nur mit jenem Betrag, der dem fiktiven Abfertigungsanspruch im Zeitpunkt des Überganges des Dienstverhältnisses entspricht. Eine Vereinbarung zwischen dem Land und der oder dem Landesvertragsbediensteten über die Ausbezahlung einer Zwischenabfertigung aus Anlass des Überganges des Dienstverhältnisses wird hiedurch nicht ausgeschlossen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40003922","since":"2004-03-01"} -->
+<!-- {"label":"§ 9","id":"LBG40023162","since":"2020-12-19","amended_by":"LGBl. Nr. 88/2020"} -->
 
 **§ 9**
 **Betriebsübergang auf das Land, eine Gemeinde oder einen Gemeindeverband**
-(1) Im Falle eines Betriebsüberganges auf das Land, eine Gemeinde oder einen Gemeindeverband gehen die Rechte und Pflichten des Veräußerers aus einem zum Zeitpunkt des Betriebsüberganges bestehenden Arbeits- oder Dienstverhältnis, aus dem er infolge des Betriebsüberganges ausscheidet, auf das Land, die Gemeinde oder den Gemeindeverband über. Die davon betroffenen Arbeit- oder Dienstnehmerinnen oder Arbeit- oder Dienstnehmer werden mit diesem Zeitpunkt Vertragsbedienstete nach dem Landesvertragsbedienstetengesetz 1985, LGBl. Nr. 49, in der jeweils geltenden Fassung, bzw. nach dem Gemeindebedienstetengesetz 1971, LGBl. Nr. 13/1972, in der jeweils geltenden Fassung.
+(1) Im Falle eines Betriebsüberganges auf das Land, eine Gemeinde oder einen Gemeindeverband gehen die Rechte und Pflichten des Veräußerers aus einem zum Zeitpunkt des Betriebsüberganges bestehenden Arbeits- oder Dienstverhältnis, aus dem er infolge des Betriebsüberganges ausscheidet, auf das Land, die Gemeinde oder den Gemeindeverband über. Die davon betroffenen Arbeit- oder Dienstnehmerinnen oder Arbeit- oder Dienstnehmer werden mit diesem Zeitpunkt Vertragsbedienstete nach dem Burgenländischen Landesbedienstetengesetz 2020 - Bgld. LBedG 2020, LGBl. Nr. 95/2019, in der jeweils geltenden Fassung, oder nach dem Burgenländischen Gemeindebedienstetengesetz 2014 - Bgld. GemBG 2014, LGBl. Nr. 42/2014, in der jeweils geltenden Fassung.
 (2) Abs. 1 gilt nicht für die Pflichten des Veräußerers gegenüber seinen Arbeit- oder Dienstnehmerinnen oder Arbeit- oder Dienstnehmern auf Leistungen bei Alter, Invalidität oder für Hinterbliebene aus betrieblichen oder überbetrieblichen Zusatzversorgungseinrichtungen außerhalb der gesetzlichen Systeme der sozialen Sicherheit.
 (3) Abs. 1 gilt nicht im Fall des Konkurses des Veräußerers. Im Fall eines nicht auf die Auflösung des Vermögens des Veräußerers abzielenden Insolvenzverfahrens gehen abweichend von Abs. 1 auf das Land, die Gemeinde oder den Gemeindeverband die Pflichten des Veräußerers nur insoweit über, als es sich nicht um
 - 1. bereits vor dem Betriebsübergang fällige Verbindlichkeiten aufgrund des Arbeits- oder Dienstverhältnisses oder
 - 2. Arbeitsbedingungen handelt, für die zwischen dem Land oder dem Veräußerer oder der seine Befugnisse ausübenden Person einerseits und den Vertretern Arbeit- oder Dienstnehmerinnen oder Arbeit- oder Dienstnehmer andererseits einvernehmlich solche Änderungen vereinbart wurden, die dem Fortbestand des Unternehmens, Betriebes, Unternehmens- oder Betriebsteiles des Veräußerers und dadurch der Erhaltung von Arbeitsplätzen dienen.
-(4) Soweit die gemäß Abs. 1 oder 3 übergegangenen Rechte
-und Pflichten von jenen dieses Gesetzes zum Vorteil des
-betroffenen Vertragsbediensteten abweichen, gelten sie als gemäß § 36 des Vertragsbedienstetengesetzes 1948, LGBl. Nr. 86, in der für die Landesvertragsbediensteten jeweils geltenden Fassung, getroffene Regelungen, die frühestens nach dem Ablauf eines Jahres ab dem Zeitpunkt des Betriebsüberganges einvernehmlich abgeändert werden können.
-(5) Ein Betriebsübergang gilt nicht als Kündigungsgrund gemäß § 32 Abs. 2 lit. g des Vertragsbedienstetengesetzes 1948, LGBl. Nr. 86, in der für die Landesvertragsbediensteten jeweils geltenden Fassung.
+(4) Soweit die gemäß Abs. 1 oder 3 übergegangenen Rechte und Pflichten zum Vorteil der oder des betroffenen Vertragsbediensteten abweichen, gelten sie als gemäß § 7 des Bgld. LBedG 2020 oder § 14 des Bgld. GemBG 2014 in der jeweils geltenden Fassung, getroffene Regelungen, die frühestens nach dem Ablauf eines Jahres ab dem Zeitpunkt des Betriebsüberganges einvernehmlich abgeändert werden können.
+(5) Ein Betriebsübergang gilt nicht als Kündigungsgrund gemäß § 107 Abs. 3 des Bgld. LBedG 2020 oder § 127 Abs. 3 des Bgld. GemBG 2014 in der jeweils geltenden Fassung.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40003923","since":"2004-03-01"} -->
@@ -133,10 +131,11 @@ betroffenen Vertragsbediensteten abweichen, gelten sie als gemäß § 36 des Ver
 Mit diesem Gesetz wird die Richtlinie 2001/23/EG des Rates vom 12. März 2001 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Wahrung von Ansprüchen der Arbeitnehmer beim Übergang von Unternehmen, Betrieben oder Unternehmens- oder Betriebsteilen, Abl. Nr. L 082 vom 22. März 2001, S. 16, umgesetzt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40003924","since":"2004-03-01"} -->
+<!-- {"label":"§ 11","id":"LBG40023163","since":"2020-12-19","amended_by":"LGBl. Nr. 88/2020"} -->
 
 **§ 11**
 **In-Kraft-Treten**
 (1) Dieses Gesetz tritt mit dem der Verlautbarung im Landesgesetzblatt für das Burgenland nachfolgenden Monatsersten in Kraft.
 (2) Dieses Gesetz ist auf Landesbedienstete, die vor dem im Abs. 1 genannten Wirksamkeitsbeginn einem vom Land verschiedenen Rechtsträger nach dienstrechtlichen Bestimmungen zur Dienstleistung zugewiesen wurden, nicht anzuwenden.
 (3) Durch dieses Gesetz werden das Gesetz über die Zuweisung von Landesbediensteten und die Übertragung von Aufgaben an die Krankenanstaltengesellschaft m.b.H. Burgenland, LGBl. Nr. 1/1993, sowie § 41 LBDG 1997 nicht berührt.
+(4) § 9 Abs. 1, 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 88/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft.
