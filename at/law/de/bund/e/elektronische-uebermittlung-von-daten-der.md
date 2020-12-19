@@ -13,7 +13,7 @@ language_status: "official"
 # Elektronische Übermittlung von Daten der Lohnzettel
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40213385","since":"2019-03-02","amended_by":"BGBl. II Nr. 60/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40230713","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 § 1. (1) Die elektronische Übermittlung der Daten von
 - – Meldungen gemäß § 3 Abs. 2 EStG 1988,
@@ -22,16 +22,16 @@ language_status: "official"
 - – Mitteilungen gemäß § 109b EStG 1988
 hat grundsätzlich über eine Übermittlungsstelle zu erfolgen.
 (2) Die elektronische Übermittlung von Daten gemäß Absatz 1 durch
-- – den Hauptverband der österreichischen Sozialversicherungsträger als Auftragsverarbeiter für Arbeitgeber, Auftraggeber, bezugs- oder pensionsauszahlende Stellen oder Dienstleister im Sinne der Verordnung (EU) Nr. 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie Nr. 95/46/EG, ABl. Nr. L 119 vom 04.05.2016 S. 1 (DSGVO),
+- – den Dachverband der Sozialversicherungsträger als Auftragsverarbeiter für Arbeitgeber, Auftraggeber, bezugs- oder pensionsauszahlende Stellen oder Dienstleister im Sinne der Verordnung (EU) Nr. 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie Nr. 95/46/EG, ABl. Nr. L 119 vom 04.05.2016 S. 1 (DSGVO),
 - – die Bundesbesoldung sowie
 - – das Arbeitsmarktservice
 kann auch ohne Übermittlungsstelle erfolgen. Die §§ 4, 5 und 8 gelten sinngemäß.
 (3) Die elektronische Übermittlung von Daten gemäß Absatz 1 hat an das Finanzamt oder den Krankenversicherungsträger der wirtschaftlich bedeutendsten Betriebsstätte (§ 81 EStG 1988) zu erfolgen. Die Bundesrechenzentrum GmbH ist dabei als Auftragsverarbeiter der Finanzämter und Krankenversicherungsträger tätig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40213386","since":"2019-03-02","amended_by":"BGBl. II Nr. 60/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40230714","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 2. Übermittlungsstelle ist das Datensammelsystem ELDA (Elektronischer Datenaustausch mit den Österreichischen Sozialversicherungsträgern), das durch den Hauptverband der österreichischen Sozialversicherungsträger als Auftragsverarbeiter der Finanzämter im Sinne des Art 28 DSGVO eingesetzt wird.
+§ 2. Übermittlungsstelle ist das Datensammelsystem ELDA (Elektronischer Datenaustausch mit den Österreichischen Sozialversicherungsträgern), das durch den Dachverband der Sozialversicherungsträger als Auftragsverarbeiter der Finanzämter im Sinne des Art 28 DSGVO eingesetzt wird.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40055066","since":"2004-09-02"} -->
@@ -40,9 +40,9 @@ kann auch ohne Übermittlungsstelle erfolgen. Die §§ 4, 5 und 8 gelten sinngem
 (2) Nach erfolgter Anmeldung zur Teilnahme am Übermittlungsverfahren sind die Daten sämtlicher auszustellender Meldungen, Lohnzettel und Mitteilungen elektronisch zu übermitteln.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40055067","since":"2004-09-02"} -->
+<!-- {"label":"§ 4","id":"NOR40230715","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 4. (1) Vom Bundesministerium für Finanzen sind im Einvernehmen mit dem Hauptverband der österreichischen Sozialversicherungsträger Richtlinien zu erstellen, die den Satzaufbau und die Regeln über die Feldinhalte der zu übermittelnden Datensätze enthalten.
+§ 4. (1) Vom Bundesministerium für Finanzen sind im Einvernehmen mit dem Dachverband der Sozialversicherungsträger Richtlinien zu erstellen, die den Satzaufbau und die Regeln über die Feldinhalte der zu übermittelnden Datensätze enthalten.
 (2) Die Übermittlung hat diesen Richtlinien zu entsprechen.
 
 ## § 5
@@ -84,3 +84,8 @@ kann auch ohne Übermittlungsstelle erfolgen. Die §§ 4, 5 und 8 gelten sinngem
 <!-- {"label":"§ 11","id":"NOR40213387","since":"2019-03-02","amended_by":"BGBl. II Nr. 60/2019"} -->
 
 § 11. § 1 und § 2 in der Fassung der Verordnung BGBl. II Nr. 60/2019, sind erstmalig bei elektronischen Übermittlungen von Daten gemäß § 1 Abs. 1 anzuwenden, die das Kalenderjahr 2019 betreffen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40230717","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
+
+§ 12. § 1 Abs. 3 und § 9, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft.
