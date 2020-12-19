@@ -46,6 +46,7 @@ Sämtliche Änderungen wie der Ausfall des Fluges oder auch allfällige zeitlich
 | Aigen | Graz |
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40109003","since":"2009-08-04"} -->
+<!-- {"label":"§ 4","id":"NOR40230731","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 4. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+§ 4. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 1 Abs. 1 und § 3, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft.
