@@ -27,13 +27,13 @@ language_status: "official"
 (2) Der Bundesminister für Finanzen kann im Einzelfall den Dienstleister ablehnen oder ihn bei sinngemäßer Anwendung des § 6 FonV 2006 ausschließen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40180627","since":"2016-04-27"} -->
+<!-- {"label":"§ 3","id":"NOR40230742","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Ermittlung und Übermittlung der Daten**
 § 3. (1) Die elektronisch zu übermittelnden Daten sind
 - 1. bei Kapitalabflüssen die im § 3 Abs. 3 des Kapitalabfluss-Meldegesetzes bezeichneten Daten einschließlich des Betrages,
 - 2. bei Kapitalzuflüssen die im § 6 Abs. 3 des Kapitalabfluss-Meldegesetzes bezeichneten Daten einschließlich des Betrages, sowie
-- 3. in den Fällen der Z 1 und 2 als Bezeichnung des Kreditinstituts, Zahlungsinstituts bzw. der ÖBFA sein bzw. ihr Bank Identifier Code („BIC“), sowie zum Zweck der Identifikation in FinanzOnline seine bzw. ihre Abgabenkontonummer,
+- 3. in den Fällen der Z 1 und 2 als Bezeichnung des Kreditinstituts, Zahlungsinstituts bzw. der ÖBFA sein bzw. ihr Bank Identifier Code („BIC“), sowie zum Zweck der Identifikation in FinanzOnline seine bzw. ihre Steuernummer,
 - 4. in den Fällen der Z 1 und 2 bei vermögensverwaltenden Personengesellschaften die Firmennamen.
 (2) Für die Ermittlung von Kapitalabflüssen und Kapitalzuflüssen gilt:
 - 1. Die Übertragung von Eigentum an Wertpapieren im Inland ist als Kapitalabfluss meldepflichtig, wenn eine Depotübertragung mittels freier Lieferung erfolgt und es sich nicht um bloße Eigenüberträge handelt.

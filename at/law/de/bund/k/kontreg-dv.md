@@ -27,12 +27,12 @@ language_status: "official"
 (2) Der Bundesminister für Finanzen kann im Einzelfall den Dienstleister ablehnen oder ihn bei sinngemäßer Anwendung des § 6 FonV 2006 ausschließen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40180631","since":"2016-04-27"} -->
+<!-- {"label":"§ 3","id":"NOR40230743","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Datenübermittlung**
 § 3. (1) Die elektronisch zu übermittelnden Daten sind:
 - 1. die im § 2 Abs. 1 in Verbindung mit § 3 Abs. 1 zweiter Satz KontRegG bezeichneten Daten, wobei als Bezeichnung des Kreditinstituts ihr Bank Identifier Code („BIC“) anzugeben ist, und
-- 2. zum Zweck der Identifikation des Kreditinstituts in FinanzOnline dessen Abgabenkontonummer.
+- 2. zum Zweck der Identifikation des Kreditinstituts in FinanzOnline dessen Steuernummer.
 (2) Bei Gemeinschaftskonten von Miteigentumsgemeinschaften und bei Konten von Wohnungseigentümergemeinschaften sind die wirtschaftlichen Eigentümer nur zu melden, wenn ihr jeweiliger Anteil mehr als 25 % beträgt. Dies gilt auch dann, wenn es sich um ein Anderkonto handelt.
 (3) Bei nach Inbetriebnahme (Abs. 6 Z 1) neu angelegten Anderkonten sind auch die Namen aller Treugeber zu übermitteln. Bis zum 31. Jänner 2017 hat das Kreditinstitut dem Bundesminister für Finanzen die Anzahl jener Anderkonten zu melden, die vor der Inbetriebnahme bereits bestanden haben und hinsichtlich derer dem Kreditinstitut kein Treugeber bekannt gegeben worden ist. Bei Sammelanderkonten der Rechtsanwälte, Notare und Wirtschaftstreuhänder sowie bei Verlassenschafts-, Pflegschafts- und Insolvenzanderkonten müssen Treugeber nicht gemeldet werden.
 (4) Bei Vorlage von Dispositionsscheinen für Verfügungen betreffend Wertpapierkonten und Geschäftsbeziehungen gemäß § 40 Abs. 5 erster Satz BWG müssen ab dem Datum der Inbetriebnahme des Kontenregisters (Abs. 6) die Identitäten der Vorleger im Rahmen bestehender elektronischer Systeme festgehalten werden.

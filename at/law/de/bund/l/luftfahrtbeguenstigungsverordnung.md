@@ -81,7 +81,8 @@ kann das Zollamt auf Antrag des Verwenders im Zuge der Ausstellung des Betankung
 (2) In besonders berücksichtigungswürdigen Einzelfällen, in denen eine unmittelbare Abgabe des Luftfahrtbetriebsstoffs in das Luftfahrzeug aus tatsächlichen und wirtschaftlichen Gründen nicht in Betracht kommt, die bestimmungsgemäße Verwendung aber insbesondere anhand von Aufzeichnungen lückenlos dargelegt und Missbrauch ausgeschlossen werden kann, kann das Zollamt auf Antrag des Verwenders von dem Erfordernis der unmittelbaren Abgabe der Luftfahrtbetriebsstoffe in das Luftfahrzeug aus einem Steuer- oder Zolllager absehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40194490","since":"2017-10-01"} -->
+<!-- {"label":"§ 6","id":"NOR40228984","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Inkrafttreten**
-§ 6. Diese Verordnung tritt mit 1. Oktober 2017 in Kraft und ist auf Mineralöle anzuwenden, die nach dem 30. September 2017 als Luftfahrtbetriebsstoffe nach § 4 Abs. 1 Z 1 MinStG abgegeben werden. Werden Freischeine Luftfahrt und gesonderte Betankungsscheine vor diesem Zeitpunkt ausgestellt, ist in diesen darauf hinzuweisen, dass diese erst ab 1. Oktober 2017 wirksam werden.
+§ 6. (1) Diese Verordnung tritt mit 1. Oktober 2017 in Kraft und ist auf Mineralöle anzuwenden, die nach dem 30. September 2017 als Luftfahrtbetriebsstoffe nach § 4 Abs. 1 Z 1 MinStG abgegeben werden. Werden Freischeine Luftfahrt und gesonderte Betankungsscheine vor diesem Zeitpunkt ausgestellt, ist in diesen darauf hinzuweisen, dass diese erst ab 1. Oktober 2017 wirksam werden.
+(2) § 2 Abs. 2 Z 2, § 4 Abs. 2 und 3 und § 5 Abs. 2, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft.

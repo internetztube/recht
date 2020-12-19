@@ -24,3 +24,8 @@ language_status: "official"
 <!-- {"label":"§ 2","id":"NOR40190904","since":"2017-01-26"} -->
 
 § 2. Das Finanzamt Wien 1/23 hat zur sachverständigen Beurteilung des Vorliegens der Voraussetzungen gemäß § 1 die in Angelegenheiten der Bundesmuseen zuständige Bundesministerin oder den dafür zuständigen Bundesminister beizuziehen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40230681","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
+
+§ 3. § 2 in der Fassung der Verordnung BGBl. II Nr. 579/2020 tritt mit 1. Jänner 2021 in Kraft.
