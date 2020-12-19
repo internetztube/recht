@@ -54,7 +54,7 @@ language_status: "official"
 (2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 7 GWG 2011, § 2 GMMO-VO 2012 und Artikel 2 der Verordnung (EG) Nr. 715/2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005, ABl. Nr. L 211 vom 14.08.2009.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40201455","since":"2018-04-28","amended_by":"BGBl. II Nr. 85/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40228946","since":"2020-12-19","amended_by":"BGBl. II Nr. 574/2020"} -->
 
 **2. Teil**
 **Systemnutzungsentgelte im Fernleitungsnetz**
@@ -110,7 +110,7 @@ language_status: "official"
 - 2. für Monatsprodukte: (E/365)* Tageszahl des jeweiligen Monats*1,15;
 - 3. für Tagesprodukte: (E/365)*1,3;
 - 4. für Rest of the Day- und Within Day-Produkte: (E/8760)*(Rest-)Stundenzahl des jeweiligen Tages*1,3.
-(10) Im Falle von Einschränkungen der Transportdienstleistung aufgrund von ungeplanten Wartungsarbeiten, die vom Fernleitungsnetzbetreiber nicht gemäß Punkt 3.3 Z 1 lit. g des Anhangs 1 zur Verordnung (EG) Nr. 715/2009 42 Tage im Voraus veröffentlicht wurden, ist dem Netzbenutzer für die Dauer und in dem Umfang der Transporteinschränkung eine Entgeltreduktion zu gewähren. Die Entgeltkürzung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Die vom Fernleitungsnetzbetreiber zu gewährende Entgeltkürzung (Ekm) errechnet sich anhand der Formel gemäß Anlage 2. Wird die vom Fernleitungsnetzbetreiber zur Verfügung gestellte Stundenrate vom Netzbenutzer nicht, oder nicht in vollem Umfang genutzt, ist für die Berechnung der Entgeltkürzung die zur Verfügung gestellte Stundenrate maßgeblich.
+(10) Im Falle von Einschränkungen der Transportdienstleistung aufgrund von ungeplanten Wartungsarbeiten, die vom Fernleitungsnetzbetreiber nicht gemäß Punkt 3.3 Z 1 lit. g des Anhangs 1 zur Verordnung (EG) Nr. 715/2009 42 Tage im Voraus veröffentlicht wurden, ist dem Netzbenutzer für die Dauer und in dem Umfang der Transporteinschränkung eine Entgeltreduktion zu gewähren. Die Entgeltkürzung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Die vom Fernleitungsnetzbetreiber zu gewährende Entgeltkürzung (Ekm) errechnet sich anhand der Formel gemäß Anlage 2. Wird die vom Fernleitungsnetzbetreiber zur Verfügung gestellte Stundenrate vom Netzbenutzer nicht oder nicht in vollem Umfang genutzt, ist für die Berechnung der Entgeltkürzung die zur Verfügung gestellte Stundenrate maßgeblich.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40199936","since":"2018-01-01","amended_by":"BGBl. II Nr. 399/2017"} -->
@@ -279,6 +279,17 @@ Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Minima 
 (5) Das Netznutzungsentgelt für die grenzüberschreitende Nutzung einer Speicheranlage im Verteilernetz gemäß § 4 Abs. 8 Z 2 wird in Cent/kWh/h pro Tag wie folgt bestimmt: 0,36
 Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Maxima der gemäß § 4 Abs. 8 Z 2 ermittelten Kontosaldi der Bilanzgruppen eines Gastages in kWh/h. § 4 Abs. 8 bis 11 gelten sinngemäß.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR40228950","since":"2020-12-19","amended_by":"BGBl. II Nr. 574/2020"} -->
+
+**Netznutzungsentgelt im Verteilernetz für Produktion und die Erzeugung von biogenen Gasen**
+§ 13. (1) Für das Netznutzungsentgelt für die Einspeisung in das Verteilernetz aus Produktion bzw. aus Erzeugung von biogenen Gasen werden gemäß § 73 Abs. 6 GWG 2011 Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Einspeisepunkt angegeben werden. Das Entgelt ist auch dann zu entrichten, wenn für gebuchte Kapazität nicht oder nur teilweise nominiert wird.
+(2) Das Netznutzungsentgelt für die Einspeisung in das Verteilernetz aus Produktion bzw. aus Erzeugung von biogenen Gasen wird für Verträge mit einer Laufzeit von einem Jahr, bezogen auf die vertraglich vereinbarte Leistung für Standardkapazitäten wie folgt bestimmt:
+- 1. Einspeisung aus Produktion im Netzbereich Niederösterreich: 0,64;
+- 2. Einspeisung aus Produktion im Netzbereich Oberösterreich: 0,63;
+- 3. Einspeisung aus Produktion im Netzbereich Salzburg: 2,15;
+- 4. Einspeisung aus Erzeugung von biogenen Gasen in allen Netzbereichen: 0,12.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40220060","since":"2020-01-01","amended_by":"BGBl. II Nr. 423/2019"} -->
 
@@ -432,7 +443,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (5) Die Multiplikatoren gemäß § 3 Abs. 9 Z 3 und Z 4 sind erstmals für day-ahead-Kapazitäten sowie für Rest of the Day- und Within Day-Produkte mit einem Laufzeitbeginn ab 1. Oktober 2017, 6 Uhr, anwendbar; bis zu diesem Zeitpunkt gilt der Multiplikator 1.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40223691","since":"2020-06-05","amended_by":"BGBl. II Nr. 254/2020"} -->
+<!-- {"label":"§ 21","id":"NOR40228954","since":"2020-12-19","amended_by":"BGBl. II Nr. 574/2020"} -->
 
 **Inkrafttreten**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
@@ -452,6 +463,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (15) § 2 Abs. 1 Z 1 und Z 13 zweiter Satz, § 10 Abs. 6c letzter Satz, § 10 Abs. 8 Z 1 und 2, § 11 Abs. 3 Z 6, § 12 Abs. 2, § 13 Abs. 2 Z 2 und 3, § 14 Abs. 7 Z 1, § 14 Abs. 7 Z 2 lit. a und b, § 14 Abs. 7 Z 3, § 15 Abs. 3, § 17 Abs. 2 bis Abs. 6 und § 19 Z 1 bis Z 3, jeweils in der Fassung der GSNE-VO 2013 – Novelle 2019, BGBl. II Nr. 355/2018, treten mit Beginn des Gastages 1. Jänner 2019 in Kraft.
 (16) Die Bestimmungen der GSNE-VO 2013 – Novelle 2020, BGBl. II Nr. 423/2019, treten mit Beginn des Gastages 1. Jänner 2020 in Kraft.
 (17) § 3 Abs. 1 bis Abs. 7a sowie Abs. 9 bis Abs. 10, § 4 Abs. 1 und Abs. 2, Abs. 5 bis Abs. 7, § 7 Abs. 2, § 8 Abs. 3, § 12 Abs. 4 und Abs. 5 sowie Anlage 1 und Anlage 3, in der Fassung der GSNE-VO 2013 – 2. Novelle 2020, BGBl. II Nr. 254/2020, treten mit Beginn des Gastages 1. Jänner 2021 in Kraft.
+(18) § 2 Abs. 1 Z 13, § 10 Abs. 8 Z 1 und 2, § 11 Abs. 2 Z 1 und 2, § 11 Abs. 3, § 12 Abs. 4 und 5, § 14 Abs. 7 Z 1 bis 3, § 17 Abs. 2 bis 6 sowie § 19 Z 1 bis 3, in der Fassung der GSNE-VO 2013 – Novelle 2021, BGBl. II Nr. 574/2020, treten mit Beginn des Gastages 1. Jänner 2021 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40142408","since":"2013-01-01"} -->
