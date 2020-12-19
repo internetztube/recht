@@ -30,6 +30,7 @@ language_status: "official"
 § 3. Die in § 2 genannten Daten sind laufend zu übermitteln.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12103687","since":"1988-04-27"} -->
+<!-- {"label":"§ 4","id":"NOR40230750","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
-§ 4. Die erste Übermittlung gemäß dieser Verordnung hat innerhalb eines Monats nach deren Kundmachung zu erfolgen und die Zeitpunkte vom 5. Jänner bis 31. März 1988 zu umfassen.
+§ 4. (1) Die erste Übermittlung gemäß dieser Verordnung hat innerhalb eines Monats nach deren Kundmachung zu erfolgen und die Zeitpunkte vom 5. Jänner bis 31. März 1988 zu umfassen.
+(2) § 1 und § 2 Z 2, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft.
