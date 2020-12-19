@@ -23,7 +23,7 @@ language_status: "official"
 (2) Für die in Abschnitt 2 dieser Verordnung genannten Lenkerinnen und Lenker kommen die Vorschriften für sonstige Fahrzeuge gemäß Abschnitt 4 des Arbeitszeitgesetzes zur Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40181774","since":"2016-06-15","amended_by":"BGBl. II Nr. 140/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40228893","since":"2020-12-19","amended_by":"BGBl. II Nr. 575/2020"} -->
 
 **ABSCHNITT 2**
 **Generelle Ausnahmen**
@@ -35,7 +35,9 @@ language_status: "official"
 - 4. Spezialfahrzeuge, die Ausrüstungen des Zirkus- oder Schaustellergewerbes transportieren;
 - 5. speziell ausgerüstete Projektfahrzeuge für mobile Projekte, die hauptsächlich im Stand zu Lehrzwecken dienen;
 - 6. Fahrzeuge, die ausschließlich auf Straßen in Güterverteilzentren wie Häfen, Umschlaganlagen des Kombinierten Verkehrs und Eisenbahnterminals benutzt werden;
-- 7. Fahrzeuge, die innerhalb eines Umkreises von bis zu 100 km für die Beförderung lebender Tiere von den landwirtschaftlichen Betrieben zu den lokalen Märkten und umgekehrt oder von den Märkten zu den lokalen Schlachthäusern verwendet werden.
+- 7. Fahrzeuge, die innerhalb eines Umkreises von bis zu 100 km für die Beförderung lebender Tiere von den landwirtschaftlichen Betrieben zu den lokalen Märkten und umgekehrt oder von den Märkten zu den lokalen Schlachthäusern verwendet werden;
+- 8. Fahrzeuge mit zehn bis 17 Sitzen, die ausschließlich zur nichtgewerblichen Personenbeförderung verwendet werden;
+- 9. Fahrzeuge mit Elektroantrieb mit einem höchsten zulässigen Gesamtgewicht von nicht mehr als 4 250 kg, die im Umkreis von 50 km vom Standort des Unternehmens zur Güterbeförderung verwendet werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40181775","since":"2016-06-15","amended_by":"BGBl. II Nr. 140/2016"} -->
@@ -72,16 +74,22 @@ language_status: "official"
 § 7. Abweichend von Art. 7 der Verordnung (EG) Nr. 561/2006 und § 15 AZG kann bei Lenkerinnen und Lenkern an Tagen, an denen sie ausschließlich und nachweislich von Straßenerhaltern oder von Unternehmen, die von Straßenerhaltern beauftragt wurden, für den Winterdienst eingesetzt werden, die Lenkpause entfallen.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40181778","since":"2016-06-15","amended_by":"BGBl. II Nr. 140/2016"} -->
+<!-- {"label":"§ 7a","id":"NOR40228894","since":"2020-12-19","amended_by":"BGBl. II Nr. 575/2020"} -->
 
 **Regionaler Kraftfahrlinienverkehr**
-§ 7a. Abweichend von § 17 Abs. 1 AZG kann bei der Verwendung des Kontrollgerätes im Ortslinienverkehr im Sinne des § 103 Abs. 3b erster Halbsatz KFG unter der Voraussetzung, dass die jeweiligen Aufzeichnungen in der Betriebsstätte aufliegen, von folgenden Bestimmungen des Arbeitszeitgesetzes und der Verordnung (EU) Nr. 165/2014 abgewichen werden:
-- 1. von der Verpflichtung zur Mitführung eines Nachweises über Zeiten während des laufenden Tages und der vergangenen 28 Tage, in denen sich die Lenkerin oder der Lenker in Krankenstand oder Urlaub befunden hat oder ein Fahrzeug gelenkt hat, für das keine Kontrollgerätepflicht besteht;
-- 2. bis zum Ablauf des 31. Dezember 2020 von der Verpflichtung zur Mitführung der Schaublätter gemäß § 17a Abs. 1 Z 2 AZG in Verbindung mit Art. 36 der Verordnung (EU) Nr. 165/2014, soweit es sich um Lenkzeiten für den selben Betrieb handelt;
-- 3. bis zum Ablauf des 31. Dezember 2020 von der Verpflichtung zur manuellen Eingabe gemäß § 17a Abs. 1 Z 1 AZG in Verbindung mit § 102a Abs. 6 und 8 KFG und Anhang I B Kapitel III Punkt 6.2. oder Anhang I C Punkt 3.6.2. der Verordnung (EU) Nr. 165/2014, wenn ein Lenkerwechsel erfolgt.
+§ 7a. Abweichend von § 17 Abs. 1 AZG kann bei der Verwendung des Kontrollgerätes im Ortslinienverkehr im Sinne des § 24 Abs. 2a KFG unter der Voraussetzung, dass die jeweiligen Aufzeichnungen in der Betriebsstätte aufliegen, von folgenden Bestimmungen des Arbeitszeitgesetzes und der Verordnung (EU) Nr. 165/2014 abgewichen werden:
+- 1. von der Verpflichtung zur Mitführung eines Nachweises über Zeiten während des laufenden Tages und der vergangenen 56 Tage, bis zum Ablauf des 31. Dezember 2024 28 Tage, in denen sich die Lenkerin oder der Lenker in Krankenstand oder Urlaub befunden hat oder ein Fahrzeug gelenkt hat, für das keine Kontrollgerätepflicht besteht;
+- 2. bis zum Ablauf des 31. Dezember 2024 von der Verpflichtung zur manuellen Eingabe gemäß § 17a Abs. 1 Z 1 AZG in Verbindung mit Art. 34 Abs. 3 der Verordnung (EU) Nr. 165/2014, wenn ein Lenkerwechsel erfolgt.
+
+## § 7b
+<!-- {"label":"§ 7b","id":"NOR40228896","since":"2020-12-19","amended_by":"BGBl. II Nr. 575/2020"} -->
+
+**Fahrzeuge für die Lieferung von Transportbeton**
+§ 7b. (1) Abweichend von Art. 7 der Verordnung (EG) Nr. 561/2006 und § 15 AZG kann bei Lenkerinnen und Lenkern an Tagen, an denen sie ausschließlich auf Fahrzeugen eingesetzt werden, die für die Lieferung von Transportbeton verwendet werden, die Lenkpause entfallen.
+(2) Fahrzeuge im Sinne des Abs. 1 sind Fahrzeuge, die für die Lieferung von Beton in frischem Zustand (Frischbeton) verwendet werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40181779","since":"2016-06-11","amended_by":"BGBl. II Nr. 140/2016"} -->
+<!-- {"label":"§ 8","id":"NOR40228895","since":"2020-12-19","amended_by":"BGBl. II Nr. 575/2020"} -->
 
 **ABSCHNITT 4**
 **Schlussbestimmungen**
@@ -90,3 +98,4 @@ language_status: "official"
 (3) § 7a in der Fassung der Verordnung BGBl. II Nr. 280/2014 tritt am 1. Jänner 2015 in Kraft.
 (4) Die §§ 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 280/2014 treten am 2. März 2015 in Kraft.
 (5) Der Titel der Verordnung sowie die §§ 2, 3, 6, 7 und 7a in der Fassung der Verordnung BGBl. II Nr. 140/2016 treten mit 15. Juni 2016 in Kraft.
+(6) § 2 Z 7 bis 9 sowie die §§ 7a und 7b in der Fassung der Verordnung BGBl. II Nr. 575/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
