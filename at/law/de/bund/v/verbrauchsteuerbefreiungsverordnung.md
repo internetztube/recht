@@ -72,9 +72,10 @@ sind von den Verbrauchsteuern befreit. Die Steuerbefreiung gilt auch für Waren,
 § 8. Die auf Grund anderer gesetzlicher Vorschriften und internationaler Abkommen bestehenden Befreiungen von den Verbrauchsteuern bleiben unberührt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40102708","since":"2008-11-25","amended_by":"BGBl. II Nr. 405/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40228999","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 § 10. (1) Diese Verordnung tritt gleichzeitig mit den Verbrauchsteuergesetzen, zu deren Durchführung sie erlassen wird, in Kraft.
 (2) § 3a tritt mit 1. Juli 1997 in Kraft.
 (3) § 7 in der Fassung der Verordnung BGBl. II Nr. 203/1999 tritt mit 1. Juli 1999 in Kraft.
 (4) Die §§ 1 Abs. 1a und 3a in der Fassung der Verordnung BGBl. II Nr. 405/2008 treten mit 1. Dezember 2008 in Kraft.
+(5) § 7 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 579/2020 tritt mit 1. Juli 2020 in Kraft. § 7 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 232/2020 ist weiterhin auf Schaumwein anzuwenden, für den die Steuerschuld vor dem 1. Juli 2020 entstanden ist.

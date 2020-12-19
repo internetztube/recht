@@ -104,16 +104,17 @@ Der Ausbeutesatz für zugekauftes Kernobst nach Z 18 findet bei jenen Abfindungs
 (4) Der in der Anmeldung zur Alkoholherstellung errechnete Steuerbetrag wird dem Abfindungsberechtigten bei unbarer Zahlung in Form eines Tagesauszuges bekanntgegeben. Der dem Tagesauszug angeschlossene Erlagschein ist zur Zahlung bestimmt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40081605","since":"2006-08-25","amended_by":"BGBl. II Nr. 319/2006"} -->
+<!-- {"label":"§ 12","id":"NOR40228973","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 § 12. (1) Diese Verordnung tritt gleichzeitig mit dem Inkrafttreten des Alkohol – Steuer und Monopolgesetzes 1995 in Kraft.
 (2) § 2, § 3, § 4, die Anlage zu § 6 und § 12 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 115/1996 treten mit 1. Mai 1996 in Kraft.
 (3) § 6 Abs. 3 und die Anlage zu § 6 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 77/1997 treten mit 1. Mai 1997 in Kraft.
 (4) § 2 Z 18, § 4 erster Satz und § 12 Abs. 4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 172/1998 treten mit 1. Juli 1998 in Kraft.
 (5) Die § 5, § 6 und § 11 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 319/2006 treten mit 1. Juli 2006 in Kraft.
+(6) § 5 in der Fassung der Verordnung BGBl. II Nr. 579/2020 tritt mit 1. Jänner 2021 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12056160","since":"1997-05-01","amended_by":"BGBl. II Nr. 77/1997"} -->
+<!-- {"label":"Anl. 1","id":"NOR40228974","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Anlage zu § 6 der VO-Abfindung**
 **Konstanten zur Ermittlung der Brenndauer**
@@ -137,4 +138,4 @@ Der Ausbeutesatz für zugekauftes Kernobst nach Z 18 findet bei jenen Abfindungs
 | 140 | 3,9 | 2,5 |
 | 150 | 3,7 | 2,3 |
 Bruchteile einer Stunde sind auf volle Stunden aufzurunden!
-Unabhängig von der Art des Brennverfahrens ist bei Brenngeräten mit Verstärkungsanlagen (§ 59 Abs. 5 Z 7 AStMG) die Konstante B anzuwenden.
+Unabhängig von der Art des Brennverfahrens ist bei Brenngeräten mit Verstärkungsanlagen (§ 59 Abs. 5 Z 7 AlkStG) die Konstante B anzuwenden.
