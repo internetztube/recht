@@ -957,6 +957,14 @@ Diese Dokumentation muss jedenfalls auch statistische Auswertungen ermöglichen.
 
 § 42e. Im Falle eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a bis d des Wehrgesetzes 2001, BGBl. I Nr. 146/2001, kann von krankenanstaltenrechtlichen Bestimmungen zum Zweck der Aufrechterhaltung der Sanitätsversorgung aus zwingenden Notwendigkeiten abgewichen werden.
 
+## § 42f
+<!-- {"label":"§ 42f","id":"NOR40228860","since":"2020-12-19"} -->
+
+**Hauptstück H**
+**Sonderbestimmungen für Krisensituationen**
+§ 42f. (1) Die Landesgesetzgebung kann für den Fall einer Pandemie oder sonstigen Krisensituation vorsehen, dass durch Verordnung der Landesregierung Ausnahmen von den Anforderungen der in Umsetzung der §§ 2a bis 5, 6a bis 7b, 8 Abs. 1, 8a und 8b, 8d, 8f und 8g, 10a, 11a bis 11 d, 12, 19a, 21 und 26 ergangenen Ausführungsbestimmungen zulässig sind, wenn und solange dies auf Grund der besonderen Situation erforderlich ist und der Schutz des Lebens und der Gesundheit von Menschen gewahrt bleibt.
+(2) Die Landesgesetzgebung hat vorzusehen, dass derartige Verordnungen für höchstens sechs Monate gelten
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40179635","since":"2016-02-24","amended_by":"BGBl. I Nr. 3/2016"} -->
 
@@ -1311,7 +1319,7 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 (4) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 2 Abs. 1 Z 6, § 2 Abs. 2 lit. f, § 2 Abs. 4, § 2a Abs. 2, § 2a Abs. 5 Z 1, § 2b Abs. 2 Z 1, § 3 Abs. 1 und 6, § 3a Abs. 1, 5 und 8, § 3b Abs. 2, § 3c, § 4 Abs. 2, § 5b Abs. 4, § 6 Abs. 1 lit. i und Abs. 4, § 6a Abs. 2, § 7 Abs. 4a, § 7b Abs. 2, § 8 Abs. 1 Z 2 und Z 8, § 8c Abs. 8, § 8g samt Überschrift, § 10 Abs. 1 Z 3, § 10a Abs. 4, § 19a Abs. 3 Z 4, § 26 Abs. 1 Z 5 sowie zum Hauptstück G in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2016 innerhalb von sechs Monaten zu erlassen.
 
 ## § 65b
-<!-- {"label":"§ 65b","id":"NOR40211934","since":"2019-01-16","amended_by":"BGBl. I Nr. 13/2019"} -->
+<!-- {"label":"§ 65b","id":"NOR40228859","since":"2020-12-19"} -->
 
 § 65b. (1) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den Änderungen in § 3 Abs. 2a, § 3a Abs. 4, § 5a Abs. 1 Z 2, § 5b Abs. 6, § 10a Abs. 1, § 19a Abs. 3 und § 27b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 innerhalb von sechs Monaten zu erlassen.
 (2) Die §§ 56a, 59, 59a, 59c, 59e, 59g und 59j in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten mit 1. Jänner 2013 in Kraft.
@@ -1326,6 +1334,7 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 (11) § 57 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 tritt mit 1. Jänner 2020 in Kraft.
 (10) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den Änderungen in § 2a Abs. 3 und 5, § 2b Abs. 2 bis 4, § 2c, § 3 Abs. 2d und 4, § 3a Abs. 5, § 3d Abs. 1, § 4 Abs. 1, § 5b Abs. 1, § 6 Abs. 1 und 7, § 8 Abs. 1, § 8a Abs. 6 bis 8, § 8e Abs. 8, § 15, § 18 Abs. 1, § 19 Abs. 1, § 24 Abs. 5, § 27b Abs. 3 und 5, § 29 Abs. 1a, § 38d sowie § 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2019 innerhalb von sechs Monaten zu erlassen.
 (11) Die Landesgesetzgebung hat vorzusehen, dass die vor dem 1. Jänner 2018 bestehenden Satellitendepartments für Unfallchirurgie sowie Departments für Plastische, Ästhetische und Rekonstruktive Chirurgie bis spätestens 1. Jänner 2021 in eine zulässige Organisationsform umzuwandeln sind.
+(12) § 42f in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und ein Jahr nach seinem Inkrafttreten außer Kraft. Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 42f innerhalb von sechs Monaten zu erlassen.
 
 ## § 65c
 <!-- {"label":"§ 65c","id":"NOR40161736","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
