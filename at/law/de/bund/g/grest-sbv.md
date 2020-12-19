@@ -19,7 +19,7 @@ language_status: "official"
 (2) Bei jedem im Zug einer Selbstberechnung über FinanzOnline erfassten Erwerbsvorgang ist pro Erwerber als Schlüssel für die betreffenden Daten nach Abs. 1 eine Vorgangsnummer zu generieren. Diese Vorgangsnummer ist dem Parteienvertreter ersichtlich zu machen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40171460","since":"2015-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40230709","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 § 2. (1) Die nach § 1 Abs. 1 zu übermittelnden Daten sind:
 - 1. Titel des Rechtsvorganges samt Datum;
@@ -33,7 +33,7 @@ language_status: "official"
 - 9. selbst berechnete Bemessungsgrundlage für die Grunderwerbsteuer in Summe pro Erwerber;
 - 10. Höhe der selbst berechneten Eintragungsgebühr in Summe pro Erwerber;
 - 11. Tatbestand einer Befreiung von der Eintragungsgebühr und Höhe der selbst berechneten Eintragungsgebühr in Summe pro Erwerber;
-- 12. Angaben zum Parteienvertreter (Abgabenkontonummer, Name und Adresse).
+- 12. Angaben zum Parteienvertreter (Steuernummer, Name und Adresse).
 (2) Werden vom Parteienvertreter Daten eines Rechtsvorganges, der auf Anmeldung wartet, nachträglich verändert, so hat eine vollständige Übermittlung der Daten nach Abs. 1 unter Berücksichtigung der Änderungen zu erfolgen.
 
 ## § 3
@@ -57,7 +57,8 @@ language_status: "official"
 § 6. Die Selbstberechnungserklärung nach § 12 GrEStG 1987 erfolgt im elektronischen Rechtsverkehr durch Bekanntgabe einer Vorgangsnummer (§ 1 Abs. 2) durch den Parteienvertreter. Wenn die Vorgangsnummer nicht durch den Parteienvertreter, der die Selbstberechnung vorgenommen hat, sondern durch einen anderen Parteienvertreter oder die Partei selbst dem Grundbuchsgericht bekannt gegeben wird, gilt auch das als wirksame Selbstberechnungserklärung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40171465","since":"2015-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40230712","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 § 7. (1) Diese Verordnung tritt mit 1. Juli 2015 in Kraft und ist auf alle Erwerbsvorgänge anzuwenden, für die die Selbstberechnung nach dem 30. Juni 2015 vorgenommen wird.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Finanzen betreffend die automatisationsunterstützte Übermittlung von Daten und das Erfassungsbuch gemäß §§ 13 und 14 Grunderwerbsteuergesetz 1987 in der Fassung BGBl. Nr. 682/1994, BGBl. Nr. 188/1995, außer Kraft.
+(3) § 1 Abs. 1, § 3 und § 5, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft.
