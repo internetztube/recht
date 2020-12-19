@@ -19,11 +19,6 @@ language_status: "official"
 **Kontrollbefugnisse (§ 9 Abs. 1 ZollR-DG)**
 § 1. Die Einfuhr- und Ausfuhrkontrollen nach den Bestimmungen des Vermarktungsnormengesetzes hinsichtlich von Obst, Gemüse, Hühnereiern, Bruteiern und Küken sowie Geflügelfleisch sind durch die in der Vermarktungsnormen-Kontrollverordnung, BGBl. II Nr. 281/2010 in der geltenden Fassung, festgelegten Zollstellen vorzunehmen.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40087935","since":"2006-07-01"} -->
-
-§ 3. Die Einfuhrkontrollen nach Art. 1 Abs. 3 Buchstabe b der Verordnung (EG) Nr. 1635/2006 zur Festlegung der Durchführungsbestimmungen der Verordnung (EWG) Nr. 737/90 über die Einfuhrbedingungen für landwirtschaftliche Erzeugnisse mit Ursprung in Drittländern nach dem Unfall im Kernkraftwerk Tschernobyl sind durch jene Zollstellen vorzunehmen, welche in der auf Grund der genannten Verordnung Nr. 1635/2006 im Amtsblatt der Europäischen Union für diesen Zweck veröffentlichten Liste enthalten sind.
-
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40185281","since":"2016-07-22","amended_by":"BGBl. II Nr. 197/2016"} -->
 
@@ -229,7 +224,7 @@ oder
 - 4. Abs. 1 Z 4 das Zweifache.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40185297","since":"2016-07-22","amended_by":"BGBl. II Nr. 197/2016"} -->
+<!-- {"label":"§ 31","id":"NOR40230758","since":"2020-12-19","amended_by":"BGBl. II Nr. 579/2020"} -->
 
 **Abschnitt J**
 **Schlussbestimmungen**
@@ -239,7 +234,9 @@ oder
 (4) § 25 Abs. 1 Z 1 und § 26 Abs. 4 Z 2 in der Fassung der Verordnung BGBl. II Nr. 333/2006 treten mit 1. September 2006 in Kraft.
 (5) Die §§ 1 bis 3, 3a, 3b, 15, 17, 19, 21 und 23 sowie der Titel zu Abschnitt B in der Fassung der Verordnung BGBl. II Nr. 144/2007 treten mit 1. Juli 2007 in Kraft. Die §§ 4 und 5 samt Überschriften werden mit Ablauf des 30. Juni 2007 aufgehoben.
 (6) Die Änderung des § 8 Z 1 Buchstabe d in der Fassung der Verordnung BGBl. II Nr. 368/2008 tritt mit 1. Dezember 2008 in Kraft.
-(Anm.: (7)) Die Aufhebung des § 2 durch die Verordnung BGBl. II Nr. 448/2013 tritt mit 1. Jänner 2014 in Kraft.
+(7) Die Aufhebung des § 2 durch die Verordnung BGBl. II Nr. 448/2013 tritt mit 1. Jänner 2014 in Kraft.
+(Anm.: Abs. 8 tritt mit 1.1.2021 in Kraft)
+(9) § 6, §13, § 15 Z 5, § 19, § 20, § 21, § 23, § 31 Abs. 8 und die Überschrift zu Abschnitt J, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft. § 17 tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40185298","since":"2016-07-22","amended_by":"BGBl. II Nr. 197/2016"} -->
