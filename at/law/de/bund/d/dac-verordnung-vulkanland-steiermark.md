@@ -59,25 +59,32 @@ language_status: "official"
 § 7. Weine mit der Bezeichnung „Vulkanland Steiermark“ bis einschließlich des Jahrgangs 2017 dürfen weiterhin unter Einhaltung der allgemeinen bezeichnungsrechtlichen Vorschriften in Verkehr gebracht werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40209758","since":"2018-11-30"} -->
+<!-- {"label":"§ 8","id":"NOR40230120","since":"2020-12-22","amended_by":"BGBl. II Nr. 578/2020"} -->
 
 § 8. Wein darf unter der Bezeichnung „DAC“ in Verbindung mit der Angabe des Weinbaugebietes Vulkanland Steiermark und der Angabe einer ortsübergreifenden Weinbaugemeinde gemäß Anhang 1 („Ortswein“) in Verkehr gebracht werden, wenn er den Anforderungen für Vulkanland Steiermark DAC sowie folgenden Anforderungen entspricht:
-- 1. Der Wein hat aus den ortsübergreifenden Weinbaugemeinden Klöch, Straden, St. Peter, Tieschen, St. Anna, Kapfenstein, Riegersburg und Oststeiermark zu stammen. Bei der ortsübergreifenden Herkunftsangabe Oststeiermark ist die politische Gemeinde voranzustellen. Die geographische Abgrenzung und Festlegung der zulässigen Leitsorten erfolgt im Anhang. Ein bezeichnungsunschädlicher Verschnitt (15 %) mit Vulkanland Steiermark DAC aus angrenzenden Gemeinden ist zulässig.
+- 1. Der Wein hat aus den ortsübergreifenden Weinbaugemeinden Klöch, Straden, St. Peter, Tieschen, St. Anna, Kapfenstein, Riegersburg, Gleichenberg und Oststeiermark zu stammen. Die geographische Abgrenzung und Festlegung der zulässigen Leitsorten erfolgt im Anhang. Ein bezeichnungsunschädlicher Verschnitt (15 %) mit Vulkanland Steiermark DAC aus angrenzenden Gemeinden ist zulässig.
 - 2. Die für den jeweiligen Ortswein definierten Leitsorten müssen vom Regionalen Weinkomitee Steiermark genehmigt werden.
 - 3. Der Antrag zur Erlangung der staatlichen Prüfnummer darf nicht vor dem 1. April des auf die Ernte folgenden Jahres erfolgen. Für Klöcher Traminer darf der Antrag zur Erlangung der staatlichen Prüfnummer in den ersten drei Jahren ab in Kraft treten dieser Verordnung nicht vor dem 1. März des auf die Ernte folgenden Jahres erfolgen.
 - 4. Der frühestmögliche Verkaufstermin ist der 1. Mai des auf die Ernte folgenden Jahres. Für Klöcher Traminer ist der frühestmögliche Verkaufstermin in den ersten drei Jahren ab in Kraft treten dieser Verordnung der 1. April des auf die Ernte folgenden Jahres.
 - 5. Der Gehalt an unvergorenem Zucker hat höchstens 4,0 g/l zu betragen, sowie für Weine der Rebsorte Riesling und Traminer der Bezeichnung „trocken“ zu entsprechen. Der Gehalt an unvergorenem Zucker hat bei Klöcher Traminer den Bezeichnung „trocken“ oder „halbtrocken“ zu entsprechen. „Vulkanland Steiermark DAC“ mit der Ortsangabe Klöch und aus der Rebsorte Traminer darf auch als Prädikatswein in Verkehr gesetzt werden; in diesem Fall besteht keine Grenze für den Gehalt an unvergorenem Zucker.
 - 6. Das Schriftgrößenverhältnis der Angabe der ortsübergreifenden Weinbaugemeinde zur Rebsorte hat mindestens 1,5 : 1 zu betragen.
 - 7. Die Bezeichnung „Vulkanland Steiermark DAC“ und die Ortsangabe sind auf dem Hauptetikett (Etikett mit sämtlichen verpflichteten Angaben) und dem Vorderetikett verpflichtend anzugeben; wobei die Bezeichnung „Vulkanland Steiermark DAC“ am Vorderetikett keiner Größenbeschränkung unterliegt, und die Rebsorte in größeren Schriftzeichen angegeben werden darf.
+- 8. Riedenweine, die nicht aus den abgegrenzten DAC-Ortsweingebieten stammen, dürfen ebenfalls Riedbezeichnungen tragen. Bei derartigen Riedenweinen ist die Angabe der politischen Gemeinde am Vorderetikett unzulässig. Der Riedenname darf unter Einhaltung der entsprechenden Vorschriften am Vorderetikett angegeben werden. Am Rückenetikett (Hauptetikett) ist die Gemeinde lediglich in Zusammenhang mit der Abfüllerangabe, oder, wenn rechtlich erforderlich, in Zusammenhang mit der Riedenangabe anzuführen.
+(Anm.: Art. 2 Z 2 der Novelle BGBl. II Nr. 250/2024 lautet: „§ 8 Abs. 8 entfällt“. Der Paragraph hat keine Absätze, daher konnte die Anweisung nicht durchgeführt werden.)
+
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40230123","since":"2020-12-22","amended_by":"BGBl. II Nr. 578/2020"} -->
+
+§ 8a. Der Begriff „Reserve“ darf verwendet werden, wenn der früheste Verkaufstermin um 18 Monate später als in § 2 Z 9, § 8 Z 4 oder § 9 Z 3 festgelegt ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40209759","since":"2018-11-30"} -->
+<!-- {"label":"§ 9","id":"NOR40230121","since":"2020-12-22","amended_by":"BGBl. II Nr. 578/2020"} -->
 
 § 9. Wein darf unter der Bezeichnung „DAC“ in Verbindung mit der Angabe des Weinbaugebietes Vulkanland Steiermark und der Angabe einer Ried („Riedenwein“) in Verkehr gebracht werden, wenn er den Anforderungen für Vulkanland Steiermark DAC sowie folgenden Anforderungen entspricht:
 - 1. Der Wein hat aus einer im Weinbaukataster eingetragenen Ried (mit Angabe der dazugehörigen Flächenbasis für die jeweilige Rebsorte) zu stammen. Ein Verschnitt von höchstens 15 % mit Vulkanland Steiermark DAC aus angrenzenden Gemeinden ist zulässig.
 - 2. Der Antrag zur Erlangung der staatlichen Prüfnummer darf nicht vor dem 1. April des auf die Ernte folgenden Jahres erfolgen.
 - 3. Der frühestmögliche Verkaufstermin ist der 1. Mai des auf die Ernte folgenden Jahres.
-- 4. Der Gehalt an unvergorenem Zucker hat höchstens 4 g/l zu betragen, sowie für Weine der Rebsorte Riesling, Gelber Muskateller und Traminer der Bezeichnung „trocken“ zu entsprechen.
+- 4. Der Gehalt an unvergorenem Zucker hat höchstens 4 g/l zu betragen, sowie für Weine der Rebsorte Riesling, und Traminer der Bezeichnung „trocken“ zu entsprechen.
 - 5. Das Schriftgrößenverhältnis der Angabe der Ried zur Rebsorte hat mindestens 1,5 : 1 zu betragen.
 - 6. Die Bezeichnung „Vulkanland Steiermark DAC“ und die Ried sind auf dem Hauptetikett (Etikett mit sämtlichen verpflichteten Angaben) verpflichtend anzugeben; wobei die Bezeichnung „Vulkanland Steiermark DAC“ am Vorderetikett keiner Größenbeschränkung unterliegt, und die Rebsorte in größeren Schriftzeichen angegeben werden darf.
 
@@ -89,7 +96,7 @@ language_status: "official"
 (3) Mit Inkrafttreten dieser Verordnung tritt § 1 Z 3 der Großlagenverordnung 2018, BGBl. II Nr. 184/2018, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40209761","since":"2018-11-30"} -->
+<!-- {"label":"Anl. 1","id":"NOR40230122","since":"2020-12-22","amended_by":"BGBl. II Nr. 578/2020"} -->
 
 **Anhang**
 **Ortsübergreifende Gemeinden im Weinbaugebiet Vulkanland Steiermark DAC**
@@ -104,7 +111,7 @@ Die Gemeide Kapfenstein und Fehring mit den Katastralgemeinden südlich der Raab
 Leitsorten: Sauvignon blanc, Weissburgunder
 **St. Anna:**
 Alle Katastralgemeinden der Gemeinde St. Anna / Aigen
-Leitsorten: Sauvignon blanc, Weissburgunder
+Leitsorten: Sauvignon blanc, Morillon
 **Tieschen:**
 Alle Katastralgemeinden der Gemeinde Tieschen
 Leitsorten: Sauvignon blanc, Burgundercuvée
@@ -119,3 +126,6 @@ Leitsorten: Sauvignon blanc, Grauburgunder
 Die Gemeinden: St. Peter am Ottersbach, Mureck, Mettersdorf, Schwarzautal, Jagerberg, St. Stefan im Rosental, Kirchbach-Zerlach, Pirching am Traubenberg zusätzlich die Katastralgemeinden
 Baumgarten, Unterauersbach, Raning, Aug-Radisch und Trössing westlich des Gnasbaches, Hofstätten, Schrötten (Gem. Deutsch Goritz), Weinburg, Siebing, St. Nikolai ob Draßling (Gem. St. Veit in der Südsteiermark)
 Leitsorten: Sauvignon blanc, Weissburgunder
+**Gleichenberg**
+Die Katastralgemeinden Gnas, Fischa, Maierdorf, Kohlberg II und Obergnas, die Gemeinde Gnas, die Katastralgemeinden Gossendorf, Mühldorf, Leitersdorf, Feldbach, Weißenbach und Oedt, die Gemeinde Feldbach, sowie die Katastralgemeinde Perlsdorf der Gemeinde Paldau.
+Leitsorten: Chardonnay und Sauvignon Blanc.

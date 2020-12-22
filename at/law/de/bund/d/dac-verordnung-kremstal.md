@@ -13,10 +13,10 @@ language_status: "official"
 # DAC-Verordnung „Kremstal“
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40198123","since":"2017-10-12"} -->
+<!-- {"label":"§ 1","id":"NOR40230129","since":"2020-12-22","amended_by":"BGBl. II Nr. 578/2020"} -->
 
 § 1. Wein kann unter der Bezeichnung „DAC“ oder „Districtus Austriae Controllatus“ in Verbindung mit der Angabe des Weinbaugebietes Kremstal in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein sowie folgenden Anforderungen entspricht:
-- 1. Der Wein muss ausschließlich aus Trauben bereitet worden sein, die im Weinbaugebiet Kremstal geerntet wurden.
+- 1. Der Wein muss aus Trauben bereitet worden sein, die im Weinbaugebiet Kremstal geerntet wurden.
 - 2. Der Wein muss aus den Qualitätsweinrebsorten „Grüner Veltliner“ oder „Riesling“ bereitet worden sein; ein darüber hinaus gehender bezeichnungsunschädlicher Verschnitt mit anderen Qualitätsweinrebsorten (15%) ist zu tolerieren.
 - 3. Der Gehalt an unvergorenem Zucker hat der Bezeichnung „trocken“ zu entsprechen.
 - 4. Weine mit der Verkehrsbezeichnung „Kremstal DAC“ haben folgende Gebietscharakteristik aufzuweisen: keine Botrytisdominanz, ausgewogen, und in der Dichte der Typizität des angegebenen Jahrgangs entsprechend.
