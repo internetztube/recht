@@ -13,12 +13,12 @@ language_status: "official"
 # DAC Verordnung „Weinviertel“
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40198097","since":"2017-10-12","amended_by":"BGBl. II Nr. 273/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40230115","since":"2020-12-22","amended_by":"BGBl. II Nr. 587/2020"} -->
 
 § 1. Wein darf unter der Bezeichnung „DAC“ oder „Districtus Austriae Controllatus“ in Verbindung mit der Angabe des Weinbaugebietes Weinviertel in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein sowie folgenden Anforderungen entspricht:
 - 1. Er muss ausschließlich aus Trauben bereitet worden sein, die im Weinbaugebiet Weinviertel geerntet wurden.
 - 2. Der Wein muss aus der Qualitätswein-Rebsorte „Grüner Veltliner“ bereitet worden sein; ein bezeichnungsunschädlicher Verschnitt ist zu tolerieren.
-- 3. Eine allfällige Angabe der Rebsorte oder einer kleineren geographischen Einheit als des Weinbaugebietes hat derart zu erfolgen, dass sie deutlich der Angabe des Weinbaugebietes Weinviertel untergeordnet ist.
+- 3. Die allfällige Angabe der Rebsorte darf maximal in gleicher Schriftgröße wie die Angabe der Herkunft Weinviertel erfolgen.
 - 4. Der Gehalt an unvergorenem Zucker beträgt höchstens 6 g je Liter.
 - 5. Der vorhandene Alkoholgehalt ist für Weine bis zum Jahrgang 2009 mit mindestens 12,0% vol. am Etikett anzugeben. Für Weine der Jahrgänge 2010, 2011 und 2012 ist der vorhandene Alkoholgehalt mit 12,0% vol. oder 12,5% vol. am Etikett anzugeben. Mit Beschluss des Regionalen Weinkomitees Weinviertel kann in Ausnahmejahren der vorhandene Alkoholgehalt am Etikett für diese Weine auch mit 13,0% vol. angegeben werden. Für Weine ab dem Jahrgang 2013 ist der vorhandene Alkoholgehalt mit 12,0% vol., 12,5% vol. oder 13,0% vol. am Etikett anzugeben.
 - 6. Er darf nur in Glasflaschen an den Verbraucher abgegeben werden, es sei denn, dass er am Ort der Verabreichung sofort genossen werden soll. Bei der Abgabe in Glasflaschen sind Nennvolumina von 1,0 l und 2,0 l sowie ein Verschluss mit Kronenkork nicht zulässig.
@@ -28,8 +28,8 @@ language_status: "official"
   - – Geruch: typisches Sortenbukett;
   - – Geschmack: fruchtig, würzig, pfeffrig; kein Holzton; nicht einseitig alkohollastig;
   - – keine Botrytisnote.
-- 9. Die Angabe der Weinbauregion, des bestimmten Anbaugebietes Niederösterreich und von Großlagen ist unzulässig. Als kleinere geografische Einheiten können lediglich eine Gemeinde und eine Riede angegeben werden.
-- 10. Die Angabe einer weiteren Verkehrsbezeichnung, außer „Qualitätswein“, ist unzulässig (insbesondere Verkehrsbezeichnungen wie „Kabinett“ oder „Spätlese“). Die Bezeichnungen „DAC“ oder „Districtus Austriae Controllatus“ sind auf dem Etikett in unmittelbarem Zusammenhang mit dem Weinbaugebiet Weinviertel und in Schriftzeichen anzugeben, die höchstens halb so groß sind wie die für die Angabe „Weinviertel“ verwendeten.
+- 9. Die Angabe der Weinbauregion und des bestimmten Anbaugebietes Niederösterreich ist unzulässig. Als kleinere geografische Einheiten können lediglich eine Gemeinde, eine Großlage und eine Riede angegeben werden.
+- 10. Die Angabe einer weiteren Verkehrsbezeichnung, außer „Qualitätswein“, ist unzulässig (insbesondere Verkehrsbezeichnungen wie „Kabinett“ oder „Spätlese“). Die Bezeichnungen „DAC“ oder „Districtus Austriae Controllatus“ sind auf dem Etikett in unmittelbarem Zusammenhang mit dem Weinbaugebiet Weinviertel und in Schriftzeichen anzugeben, die höchstens halb so groß sind wie die für die Angabe „Weinviertel“ verwendeten. 10. Die Bezeichnung „Weinviertel“ ist auch auf dem Etikett, das nicht sämtliche verpflichtenden Angaben enthalten muss (Vorderetikett, sofern ein Rückenetikett vorhanden ist) anzuführen, allenfalls auch ohne den Zusatz „DAC“
 - 11. Die Angabe des Erntejahres ist verpflichtend.
 (Anm.: Z 12 aufgehoben durch BGBl. II Nr. 47/2013)
 - 13. Die für einen Wein mit der Verkehrsbezeichnung „Weinviertel DAC“ erteilte staatliche Prüfnummer darf ausschließlich für das Inverkehrbringen des geprüften Weines unter der Bezeichnung „Weinviertel DAC“ verwendet werden.
@@ -38,7 +38,7 @@ language_status: "official"
 - 16. Wein mit der Verkehrsbezeichnung „Weinviertel DAC“ darf lediglich mit einer staatlichen Prüfnummer für „Weinviertel DAC“ transportiert werden. Das gleiche gilt für sämtliche Verschnittanteile eines Weines mit der Verkehrsbezeichnung „Weinviertel DAC“, der durch Verschneiden mehrerer Teilmengen hergestellt wird. Die Prüfnummer ist auf der Rechnung, dem Lieferschein oder sonstigen Geschäftspapieren anzugeben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40198098","since":"2017-10-12","amended_by":"BGBl. II Nr. 273/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40230116","since":"2020-12-22","amended_by":"BGBl. II Nr. 587/2020"} -->
 
 § 2. Bei Weinen mit der Verkehrsbezeichnung „Weinviertel DAC“ ist die Verwendung der Zusatzbezeichnung „Reserve“ unter folgenden zusätzlichen oder abweichenden Bedingungen möglich:
 - 1. Ein Antrag zur Erlangung der staatlichen Prüfnummer für Wein mit der Verkehrsbezeichnung „Weinviertel DAC Reserve“ darf nicht vor dem 15. März des auf die Ernte folgenden Jahres gestellt werden.
@@ -48,7 +48,7 @@ language_status: "official"
 - 5. Die für einen Wein mit der Verkehrsbezeichnung „Weinviertel DAC“ und der Zusatzbezeichnung „Reserve“ erteilte staatliche Prüfnummer darf ausschließlich für das Inverkehrbringen des geprüften Weines unter der Bezeichnung „Weinviertel DAC Reserve“ verwendet werden.
 - 6. „Weinviertel DAC Reserve“ hat folgender Weintypenbeschreibung zu entsprechen: dichte Weinstruktur und lang im Abgang; trocken; kräftige Stilistik, wobei ein zarter Botrytis- oder Holzton zulässig ist.
 - 7. Der vorhandene Alkoholgehalt muss mit mindestens 13,0% vol. am Etikett angegeben werden.
-(Anm.: Z 8 aufgehoben durch Art. 6 Z 2, BGBl. II Nr. 273/2017)
+- 8. Die Zusatzbezeichnung „Große Reserve“ kann verwendet werden, wenn sämtliche Bedingungen für die Verwendung der Zusatzbezeichnung „Reserve“ erfüllt werden und der Antrag auf Erteilung der staatlichen Prüfnummer nicht vor dem ersten November des auf die Ernte folgenden Jahres gestellt wird.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40115907","since":"2010-02-23"} -->
