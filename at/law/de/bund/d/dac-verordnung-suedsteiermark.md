@@ -59,7 +59,7 @@ language_status: "official"
 § 7. Weine mit der Bezeichnung „Südsteiermark“ bis einschließlich des Jahrgangs 2017 dürfen weiterhin unter Einhaltung der allgemeinen bezeichnungsrechtlichen Vorschriften in Verkehr gebracht werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40209746","since":"2018-11-30"} -->
+<!-- {"label":"§ 8","id":"NOR40230108","since":"2020-12-22","amended_by":"BGBl. II Nr. 587/2020"} -->
 
 § 8. Wein darf unter der Bezeichnung „DAC“ in Verbindung mit der Angabe des Weinbaugebietes Südsteiermark und der Angabe einer ortsübergreifenden Weinbaugemeinde gemäß Anhang 1 („Ortswein“) in Verkehr gebracht werden, wenn er den Anforderungen für Südsteiermark DAC sowie folgenden Anforderungen entspricht:
 - 1. Der Wein hat aus den ortsübergreifenden Weinbaugemeinden Kitzeck-Sausal, Eichberg, Leutschach, Gamlitz oder Ehrenhausen zu stammen. Die geographische Abgrenzung und Festlegung der zulässigen Leitsorten erfolgt im Anhang. Ein bezeichnungsunschädlicher Verschnitt (15 %) mit Südsteiermark DAC aus angrenzenden Gemeinden ist zulässig.
@@ -69,15 +69,22 @@ language_status: "official"
 - 5. Der Gehalt an unvergorenem Zucker hat höchstens 4,0 g/l zu betragen, sowie für Weine der Rebsorten Riesling und Traminer der Bezeichnung „trocken“ zu entsprechen.
 - 6. Das Schriftgrößenverhältnis der Angabe der ortsübergreifenden Weinbaugemeinde zur Rebsorte hat mindestens 1,5 : 1 zu betragen.
 - 7. Die Bezeichnung „Südsteiermark DAC“ und die Ortsangabe sind auf dem Hauptetikett (Etikett mit sämtlichen verpflichteten Angaben) und dem Vorderetikett verpflichtend anzugeben; wobei die Bezeichnung „Südsteiermark DAC“ am Vorderetikett keiner Größenbeschränkung unterliegt, und die Rebsorte in größeren Schriftzeichen angegeben werden darf.
+- 8. Riedenweine, die nicht aus den abgegrenzten DAC-Ortsweingebieten stammen, dürfen ebenfalls Riedbezeichnungen tragen. Bei derartigen Riedenweinen ist die Angabe der politischen Gemeinde am Vorderetikett unzulässig. Der Riedenname darf unter Einhaltung der entsprechenden Vorschriften am Vorderetikett angegeben werden. Am Rückenetikett (Hauptetikett) ist die Gemeinde lediglich in Zusammenhang mit der Abfüllerangabe, oder, wenn rechtlich erforderlich, in Zusammenhang mit der Riedenangabe anzuführen.
+(Anm.: Art. 4 Z 1 der Novelle BGBl. II Nr. 250/2024 lautet: „§ 8 Abs. 8 entfällt“. Der Paragraph hat keine Absätze, daher konnte die Anweisung nicht durchgeführt werden.)
+
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40230110","since":"2020-12-22","amended_by":"BGBl. II Nr. 587/2020"} -->
+
+§ 8a. Der Begriff „Reserve“ darf verwendet werden, wenn der früheste Verkaufstermin um 18 Monate später als in § 2 Z 9, § 8 Z 4 oder § 9 Z 3 festgelegt ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40209747","since":"2018-11-30"} -->
+<!-- {"label":"§ 9","id":"NOR40230109","since":"2020-12-22","amended_by":"BGBl. II Nr. 587/2020"} -->
 
 § 9. Wein darf unter der Bezeichnung „DAC“ in Verbindung mit der Angabe des Weinbaugebietes Südsteiermark und der Angabe einer Ried („Riedenwein“) in Verkehr gebracht werden, wenn er den Anforderungen für Südsteiermark DAC sowie folgenden Anforderungen entspricht:
 - 1. Der Wein hat aus einer im Weinbaukataster eingetragenen Ried (mit Angabe der dazugehörigen Flächenbasis für die jeweilige Rebsorte) zu stammen. Ein bezeichnungsunschädlicher Verschnitt (15 %) mit Südsteiermark DAC aus angrenzenden Gemeinden ist zulässig.
 - 2. Der Antrag zur Erlangung der staatlichen Prüfnummer darf nicht vor dem 1. April des auf die Ernte folgenden Jahres erfolgen.
 - 3. Der frühestmögliche Verkaufstermin ist der 1. Mai des auf die Ernte folgenden Jahres.
-- 4. Der Gehalt an unvergorenem Zucker hat höchstens 4 g/l zu betragen, sowie für Weine der Rebsorten Riesling, Gelber Muskateller und Traminer der Bezeichnung „trocken“ zu entsprechen.
+- 4. Der Gehalt an unvergorenem Zucker hat höchstens 4 g/l zu betragen, sowie für Weine der Rebsorten Riesling, und Traminer der Bezeichnung „trocken“ zu entsprechen.
 - 5. Das Schriftgrößenverhältnis der Angabe der Ried zur Rebsorte hat mindestens 1,5 : 1 zu betragen.
 - 6. Die Bezeichnung „Südsteiermark DAC“ und die Ried sind auf dem Hauptetikett (Etikett mit sämtlichen verpflichteten Angaben) und dem Vorderetikett verpflichtend anzugeben;wobei die Bezeichnung „Südsteiermark DAC“ am Vorderetikett keiner Größenbeschränkung unterliegt, und die Rebsorte in größeren Schriftzeichen angegeben werden darf.
 
