@@ -13,16 +13,16 @@ language_status: "official"
 # DAC-Verordnung „Leithaberg“
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40137519","since":"2012-03-29","amended_by":"BGBl. II Nr. 89/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40230104","since":"2020-12-22","amended_by":"BGBl. II Nr. 587/2020"} -->
 
-§ 1. Der politische Bezirk Eisenstadt Umgebung, die Freistadt Eisenstadt und die politischen Gemeinden Jois und Winden sowie in der Gemeinde Neusiedl am See die Rieden Marthalwald, Marthaläcker, Landstraße Hutweide, Zuckermantel I II, Lange Ohn, Übermassen, Stümpfl, Lange Neuberg, Fügler, Obere Untere Froschau, Kurze Neuberg, Untere Neuberg, Obere Wiesen, Untere Obere Gern, Obere Untere Blindberg, Zwergäcker und Lange Mittlere Sauerbrunn bilden das Weinbaugebiet Leithaberg.
+§ 1. Der politische Bezirk Eisenstadt Umgebung, die Freistädte Eisenstadt und Rust, die politischen Gemeinden Jois und Winden sowie in der Gemeinde Neusiedl am See die Rieden Hausberg, Neuberg, Marthalwald und Landstraße Hutweide bilden das Weinbaugebiet Leithaberg.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40205554","since":"2018-07-24","amended_by":"BGBl. II Nr. 184/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40230105","since":"2020-12-22","amended_by":"BGBl. II Nr. 587/2020"} -->
 
 § 2. Wein kann unter der Bezeichnung „DAC“ oder „Districtus Austriae Controllatus“ in Verbindung mit der Angabe der Bezeichnung „Leithaberg“ in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein gemäß § 10 des Weingesetzes 1999, sowie folgenden Anforderungen entspricht:
 - 1. Der Wein muss ausschließlich aus Trauben bereitet worden sein, die im Weinbaugebiet Leithaberg geerntet wurden.
-- 2. Rotwein muss aus der Qualitätswein-Rebsorte „Blaufränkisch“ bereitet worden sein; ein bezeichnungsunschädlicher Verschnitt ist zu tolerieren, wenn die Verschnittspartner „St. Laurent“, „Zweigelt“ oder „Pinot Noir“ sind.
+(2) Rotwein muss aus der Qualitätswein-Rebsorte „Blaufränkisch“ bereitet worden sein.
 - 3. Weißwein muss aus den Qualitätswein-Rebsorten „Pinot Blanc, „Weißer Burgunder“ („Weißburgunder“), „Chardonnay“, „Neuburger“, „Grüner Veltliner“ oder aus einem Verschnitt dieser Rebsorten bereitet worden sein.
 - 4. Die Angabe einer weiteren Verkehrsbezeichnung, außer „Qualitätswein“, ist unzulässig (insbesondere Verkehrsbezeichnungen wie „Kabinett“ oder „Spätlese“). Die Angabe des Weinbaugebietes Burgenland ist ohne Einschränkung der Größe zulässig. Als Verkehrsbezeichnung ist der Ausdruck „DAC“ oder „Districtus Austriae Controllatus“ in Verbindung mit der Bezeichnung „Leithaberg“ anzuführen, jedoch nicht zwingend auf dem Etikett, das nicht sämtliche verpflichtenden Angaben enthalten muss (Vorderetikett, sofern ein Rückenetikett vorhanden ist). Die Bezeichnung „Leithaberg“ ist dabei dem Ausdruck „DAC“ oder „Districtus Austriae Controllatus“ voranzustellen. Die Schriftzeichen für „DAC“ oder „Districtus Austriae Controllatus“ dürfen höchstens halb so groß sein, wie die für „Leithaberg“ verwendeten Schriftzeichen. Auf den Abfüllbetrieb hinweisende Marken oder Phantasiebezeichnungen unterliegen keinen Größenbeschränkungen. Für sämtliche weiteren Angaben, z. B. die Angabe einer Ried oder Rebsorte, sind auf dem Etikett, das zwingend sämtliche verpflichtenden Angaben enthalten muss (Hauptetikett, Rückenetikett, sofern ein Vorderetikett vorhanden ist) kleinere Schriftzeichen als für die Herkunftsangabe „Leithaberg“ zu verwenden. Dies gilt nicht für das Vorderetikett, sofern ein Rückenetikett vorhanden ist.
 - 5. Der Wein darf nur in Glasflaschen mit einem Nennvolumen von 0,75 Liter bzw. eines Vielfachen dessen abgefüllt werden. Nennvolumina von 1,0 l und 2,0 l sowie ein Verschluss mit Kronenkork sind nicht zulässig.
