@@ -82,8 +82,14 @@ Personen, die in den vorgenannten Verordnungen geregelte Tätigkeiten ausüben, 
 - 1. die im Rahmen ihrer zollamtlichen Tätigkeiten gewonnenen, auch personenbezogenen Informationen, die für die Durchführung des in § 1 genannten Rechtsaktes sowie für die Vollziehung dieses Bundesgesetzes erforderlich sind, den mit der Vollziehung dieses Bundesgesetzes befassten Behörden mitzuteilen, und
 - 2. hinsichtlich der teilfluorierten Kohlenwasserstoffe sowie der Erzeugnisse und Einrichtungen, die fluorierte Treibhausgase enthalten oder zu ihrem Funktionieren benötigen, Kontrollen nach Maßgabe des Art. 27 Abs. 1 der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, ABl. Nr. L 218 vom 13.08.2008 S. 30, durchzuführen und deren Freigabe zum freien Verkehr bei Vorliegen der Voraussetzungen des Art. 27 Abs. 3 der Verordnung (EG) Nr. 765/2008 auszusetzen.
 
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40228369","since":"2020-12-23","amended_by":"BGBl. I Nr. 140/2020"} -->
+
+**Anbieten und Verkauf von Erzeugnissen und Einrichtungen**
+§ 6b. Die in Anhang III der Verordnung (EU) Nr. 517/2014 angeführten Erzeugnisse dürfen nicht angeboten oder verkauft werden, wenn durch den Anbieter oder Verkäufer nicht nachgewiesen werden kann, dass sie vor dem jeweils festgelegten Datum des Verbots erstmals in Verkehr gebracht worden sind.
+
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40194107","since":"2017-08-01","amended_by":"BGBl. I Nr. 118/2017"} -->
+<!-- {"label":"§ 7","id":"NOR40228366","since":"2020-12-23","amended_by":"BGBl. I Nr. 140/2020"} -->
 
 **Strafbestimmungen**
 § 7. (1) Wer
@@ -95,7 +101,7 @@ Personen, die in den vorgenannten Verordnungen geregelte Tätigkeiten ausüben, 
   - e) entgegen den Bestimmungen des Art. 7 der Verordnung (EU) Nr. 517/2014 als Hersteller fluorierter Verbindungen nicht Vorkehrungen zur Begrenzung der Emissionen fluorierter Treibhausgase trifft (Art. 7 Abs. 1) oder der festgelegten Nachweispflicht betreffend des Nebenproduktes Trifluormethan nicht nachkommt (Art. 7 Abs. 2),
   - f) seiner Verantwortung gemäß Art. 8 der Verordnung (EU) Nr. 517/2014 nicht nachkommt, die fluorierten Treibhausgase zwecks Sicherstellung von Recycling, Aufarbeitung oder Zerstörung in der festgelegten Art und Weise (Art. 8) zurückgewinnen zu lassen,
   - g) mit der Durchführung von in Art. 10 Abs. 1 der Verordnung (EU) Nr. 517/2014 angeführten Tätigkeiten Personen oder Unternehmen beauftragt, die das erforderliche Zertifikat nicht besitzen,
-  - h) entgegen einer Beschränkung gemäß den Bestimmungen des Art. 11 Abs. 1 oder 5 oder des Art. 13 der Verordnung (EU) Nr. 517/2014 fluorierte Treibhausgase, oder Erzeugnisse oder Einrichtungen, die fluorierte Treibhausgase enthalten oder zu ihrem Funktionieren benötigen, in Verkehr bringt oder verwendet,
+  - h) entgegen einer Beschränkung gemäß den Bestimmungen des Art. 11 Abs. 1 oder 5 oder des Art. 13 der Verordnung (EU) Nr. 517/2014 fluorierte Treibhausgase, oder Erzeugnisse oder Einrichtungen, die fluorierte Treibhausgase enthalten oder zu ihrem Funktionieren benötigen, in Verkehr bringt oder verwendet oder § 6b zuwiderhandelt,
   - i) entgegen Art. 11 Abs. 4 der Verordnung (EU) Nr. 517/2014 fluorierte Treibhausgase verkauft oder kauft,
   - j) fluorierte Treibhausgase, Erzeugnisse und Einrichtungen, die fluorierte Treibhausgase enthalten oder zu ihrem Funktionieren benötigen, ohne die gemäß Art. 12 der Verordnung (EU) Nr. 517/2014 verlangte Kennzeichnung in Verkehr bringt,
   - k) entgegen den Bestimmungen des Art. 14 der Verordnung (EU) Nr. 517/2014 Kälteanlagen, Klimaanlagen und Wärmepumpen, die mit teilfluorierten Kohlenwasserstoffen befüllt sind, außerhalb des Rahmens des Quotensystems in Verkehr bringt oder nicht der Pflicht zur Erstellung, Vorlage und Aufbewahrung der Dokumentation und der Konformitätserklärung in der festgelegten Art und Weise nachkommt,
@@ -119,7 +125,8 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von mindestens 360 �
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat bei der Erlassung von Verordnungen gemäß § 4 Abs. 2 und 7 das Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft herzustellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40194110","since":"2017-08-01","amended_by":"BGBl. I Nr. 118/2017"} -->
+<!-- {"label":"§ 9","id":"NOR40228368","since":"2020-12-23","amended_by":"BGBl. I Nr. 140/2020"} -->
 
 **Inkrafttreten**
-§ 9. §§ 1 und 2 samt Überschriften, § 3, § 4 Abs. 1, 2, 5, 7 und 8, § 6, § 6a, § 7 und § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
+§ 9. (1) §§ 1 und 2 samt Überschriften, § 3, § 4 Abs. 1, 2, 5, 7 und 8, § 6, § 6a, § 7 und § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 6a samt Überschrift und § 8 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2020 treten mit 16. Juli 2021 in Kraft. § 6b samt Überschrift und § 7 Abs. 1 Z 1 lit. h in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
