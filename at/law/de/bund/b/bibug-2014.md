@@ -1013,13 +1013,19 @@ Anm. 1: Z 30 der Novelle BGBl. I Nr. 66/2020 lautet: „§ 63 Abs. 5 2. Satz wir
 
 § 67e. § 2 Abs. 2 Z 7a tritt mit 20. Mai 2020 in Kraft.
 
+## § 67f
+<!-- {"label":"§ 67f","id":"NOR40229076","since":"2020-12-23","amended_by":"BGBl. I Nr. 141/2020"} -->
+
+§ 67f. § 75 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2020 tritt mit 1. Jänner 2021 in Kraft.
+
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40223540","since":"2020-08-07","amended_by":"BGBl. I Nr. 97/2020"} -->
+<!-- {"label":"§ 68","id":"NOR40229074","since":"2020-12-23","amended_by":"BGBl. I Nr. 141/2020"} -->
 
 **Außer-Kraft-Treten**
 § 68. (1) Das Bilanzbuchhaltungsgesetz, BGBl. I Nr. 161/2006, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 32/2012, tritt mit 31. Dezember 2013 außer Kraft.
 (2) § 75 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2020 tritt mit 31. Dezember 2020 außer Kraft.
 (3) § 2 Abs. 2 Z 7a in der Fassung des Bundesgesetzes 97/2020 (Anm.: BGBl. I Nr. 97/2020) tritt mit 31. August 2021 außer Kraft.
+(4) § 75 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2020 tritt mit 31. Dezember 2021 außer Kraft.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40194375","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
