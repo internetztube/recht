@@ -48,13 +48,13 @@ zu vollziehen.
 § 4. Für die Zuständigkeiten und zur Erfüllung der Aufgaben gemäß § 1 gilt die Übertragung der Anordnungsbefugnisse nach § 7 Abs. 2 Z 5 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, vom jeweiligen Leiter der haushaltsführenden Stelle an den Obmann der Versicherungsanstalt als erteilt. Der Obmann kann diese Anordnungsbefugnisse im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung dem leitenden Angestellten gemäß § 159 BKUVG übertragen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40202188","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40229538","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Erbringung von Leistungen für die Versicherungsanstalt und Datenverarbeitung**
 § 5. (1) Im Rahmen der Befugnisse nach § 4 hat sich der Obmann der Versicherungsanstalt und im Falle der Delegation gemäß § 4 der leitende Angestellte der Buchhaltungsagentur des Bundes gegen Entgelt zu bedienen.
 (2) Die Versicherungsanstalt hat im Rahmen ihrer Zuständigkeiten gemäß § 1 sowie bei der Vollziehung weiterer ihr in entsprechender Anwendung dieses Bundesgesetzes übertragenen Aufgaben die IKT-Lösungen und IT-Verfahren für das Personalmanagement des Bundes, die zum Zeitpunkt des Inkrafttretens des BGBl I Nr. 65/2015 bei der Vollziehung der übertragenen Wirkungsbereiche von der BVA verwendet werden oder deren Verwendung danach mit der Bundesministerin oder dem Bundesminister für Finanzen vereinbart wurde, zu nutzen. § 44a des Bundesgesetzes über die Führung des Bundeshaushaltes (Bundeshaushaltsgesetz 2013 – BHG 2013), BGBl. I Nr. 139/2009, gilt mit der Maßgabe, dass eine Beendigung der Inanspruchnahme dieser IKT-Lösungen und IT-Systeme aus gewichtigen Gründen im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen unter Beachtung einer fünfjährigen Kündigungsfrist zum Ende eines Kalenderjahres möglich ist.
 (2a) Die Versicherungsanstalt ist berechtigt, über die IKT-Lösungen und IT-Systeme gemäß Abs. 2 hinaus IT-Systeme und Unterstützungseinrichtungen der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung gegen Entgelt in Anspruch zu nehmen.
-(3) Die Versicherungsanstalt und die Bundesministerin oder der Bundesminister für Finanzen sind als gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (im Folgenden: DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, im Umfang der der Versicherungsanstalt übertragenen Wirkungsbereiche ermächtigt, die dienstrechtlichen, arbeits- und sozialrechtlichen, haushaltsrechtlichen, besoldungsrechtlichen, pensionsrechtlichen, organisationsbezogenen, ausbildungsbezogenen und sonstigen mit dem Rechtsverhältnis in unmittelbarem Zusammenhang stehenden personenbezogenen Daten von Personen, die
+(3) Die Versicherungsanstalt und die Bundesministerin oder der Bundesminister für Finanzen sind als gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (im Folgenden: DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 127 vom 23.05.2018 S. 2, im Umfang der der Versicherungsanstalt übertragenen Wirkungsbereiche ermächtigt, die dienstrechtlichen, arbeits- und sozialrechtlichen, haushaltsrechtlichen, besoldungsrechtlichen, pensionsrechtlichen, organisationsbezogenen, ausbildungsbezogenen und sonstigen mit dem Rechtsverhältnis in unmittelbarem Zusammenhang stehenden personenbezogenen Daten von Personen, die
 - 1. in einem Dienstverhältnis zum Bund stehen oder gestanden sind oder
 - 2. einen öffentlich-rechtlichen Anspruch auf Leistungen vom Bund aufgrund
   - a) der in § 1 dieses Bundesgesetzes genannten Bestimmungen,
@@ -156,7 +156,7 @@ im Jahr 2011 in Höhe von 14 082 900 Euro.
 § 14. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40205767","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40229539","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **In-Kraft-Treten**
 § 15. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2007 in Kraft.
@@ -166,6 +166,9 @@ im Jahr 2011 in Höhe von 14 082 900 Euro.
 (5) § 5 Abs. 2 und der Entfall von § 5 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten mit 1. Jänner 2016 in Kraft.
 (6) Die Überschrift zu § 5 sowie § 5 Abs. 3 bis 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (7) § 2 Abs. 4 und § 16 Z 1 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten mit 8. Jänner 2018 in Kraft.
+(8) In der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, treten in Kraft:
+- 1. § 2 Abs. 4 und § 16 Z 1 mit 29. Jänner 2020,
+- 2. § 5 Abs. 3 mit dem der Kundmachung folgenden Tag.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40229540","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
