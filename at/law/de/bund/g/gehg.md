@@ -2105,11 +2105,11 @@ Bei der Verwendung mehrerer Lehrer in derselben Klasse gebührt die Dienstzulage
 <!-- {"label":"§ 59b","id":"NOR40230327","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 59b. (1) An Polytechnischen Schulen gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
-- 1. Lehrer in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache
+- 1. Lehrer in den Unterrichtsgegenständen Deutsch und Kommunikation, Angewandte Mathematik bzw. Lebende Fremdsprache
   - a) 68,4 €, wenn sie in einer Schülergruppe oder Klasse leistungsdifferenzierten Unterricht erteilen,
   - b) 86,1 €, wenn sie in zwei oder mehr Schülergruppen oder Klassen im selben Unterrichtsgegenstand leistungsdifferenzierten Unterricht erteilen,
   - c) 102,6 €, wenn sie in zwei oder mehr Schülergruppen oder Klassen in verschiedenen Unterrichtsgegenständen leistungsdifferenzierten Unterricht erteilen,
-- 2. Fachkoordinatoren für die Unterrichtsgegenstände Deutsch, Mathematik bzw. Lebende Fremdsprache
+- 2. Fachkoordinatoren für die Unterrichtsgegenstände Deutsch und Kommunikation, Angewandte Mathematik bzw. Lebende Fremdsprache
   - a) 68,4 €, wenn sie an der betreffenden Schule in weniger als vier Schulstufen die Unterrichtstätigkeit der Lehrer für insgesamt fünf bis elf,
   - b) 86,1 € wenn sie an der betreffenden Schule in vier Schulstufen die Unterrichtstätigkeit der Lehrer für insgesamt fünf bis elf,
   - c) 86,1 €, wenn sie an der betreffenden Schule in weniger als vier Schulstufen die Unterrichtstätigkeit der Lehrer insgesamt für mindestens zwölf,
@@ -2144,8 +2144,8 @@ Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen,
 Schülergruppen zu koordinieren haben,
 - 3. Fachkoordinatoren an lehrgangsmäßigen Berufsschulen für die leistungsdifferenzierten Pflichtgegenstände im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts
   - a) 68,4 €, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer während eines Lehrganges für mindestens fünf, aber – bezogen auf das ganze Schuljahr – für weniger als zwölf,
-  - b) 86,1 €, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer – bezogen auf das ganze Schuljahr – für zwölf bis 16,
-  - c) 94,9 €, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer – bezogen auf das ganze Schuljahr – für mehr als 16
+  - b) 86,1 €, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer – bezogen auf das ganze Schuljahr für zwölf bis 16,
+  - c) 94,9 €, wenn sie an der betreffenden Schule die Unterrichtstätigkeit der Lehrer bezogen auf das ganze Schuljahr für mehr als 16
 Schülergruppen zu koordinieren haben,
 - 4. Leiter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 67,4 €,
 - 5. Direktorstellvertreter einer Berufsschule, an der leistungsdifferenzierter Unterricht erteilt wird, 34,2 €.
@@ -5720,6 +5720,10 @@ Abweichend von § 13b hat für Beamtinnen und Beamte nach Abs. 1, auf die Abs. 3
 (6a) Wenn sich nach Abs. 6 für den Überleitungsmonat nach § 169c Abs. 2 rückwirkend eine höhere Einstufung ergibt, sind die Wahrungszulagen nach § 169c Abs. 6 und 9 entsprechend anzupassen. Die bereits erfolgte Festsetzung des Besoldungsdienstalters nach § 169c Abs. 3 bleibt davon unberührt.
 (6b) Gemeinsam mit der Feststellung nach Abs. 4 oder 5 ist auch das Datum bescheidmäßig festzustellen, ab dem ein allfälliger Anspruch auf Nachzahlung von Bezügen, der sich aus der rückwirkenden Anwendung von Abs. 6 ergibt, nicht verjährt ist.
 (7) Vor der Neufestsetzung nach Abs. 1 und 2 ist der Beamtin oder dem Beamten das vorläufige Ergebnis der Ermittlungen aufgrund der Aktenlage mit der Aufforderung schriftlich mitzuteilen, binnen sechs Monaten allfällige weitere Zeiten geltend zu machen und die erforderlichen Nachweise zu erbringen, widrigenfalls diese nicht zu berücksichtigen sind. Diese Frist kann mit Zustimmung der Beamtin oder des Beamten verkürzt werden.
+(8) Bei der Beamtin oder dem Beamten,
+- 1. deren oder dessen besoldungsrechtliche Stellung nach den Abs. 1, 2 oder 3 rechtskräftig neu festgesetzt wurde, und
+- 2. die oder der Zeiten nach § 169g Abs. 3 Z 3 zurückgelegt hat, die bei der Neufestsetzung nach Z 1 nicht zur Gänze bei der Ermittlung des Vergleichsstichtags berücksichtigt wurden,
+hat die Dienstbehörde auf spätestens bis zum Ablauf des 31. Dezember 2021 einzubringenden Antrag die Neufestsetzung unter Berücksichtigung der in Z 2 angeführten Zeiten bescheidmäßig abzuändern, wobei Abs. 7 nicht zur Anwendung gelangt. Wenn die Beamtin oder der Beamte Zeiten nach § 169g Abs. 3 Z 3 noch vor der Neufestsetzung nach Z 1 geltend macht, sind diese von der Dienstbehörde ungeachtet eines allfälligen Ablaufs der Frist nach Abs. 7 bei der Neufestsetzung zu berücksichtigen.
 
 ## § 169g
 <!-- {"label":"§ 169g","id":"NOR40230313","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
@@ -6437,6 +6441,7 @@ anzurechnen.
 - 2. Erschwerniszulage für Omnibuslenker.
 (Anm.: Abs. 2 zu § 12 PG 1965, BGBl. Nr. 340/1965)
 (3) Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 tritt mit 1. Mai 1996 in Kraft.
+(4) Abs. 1 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, tritt mit 1. Jänner 2020 in Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161523","since":"1990-07-01"} -->
