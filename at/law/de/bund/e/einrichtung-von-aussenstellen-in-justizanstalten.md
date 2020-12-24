@@ -23,6 +23,7 @@ language_status: "official"
 § 2. In der Justizanstalt Schwarzau ist eine Außenstelle der Justizanstalt Wien-Josefstadt eingerichtet.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40219717","since":"2020-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40230165","since":"2020-12-24","amended_by":"BGBl. II Nr. 607/2020"} -->
 
-§ 4. Diese Verordnung tritt mit 1. Jänner 2020 in Kraft.
+§ 4. (1) Diese Verordnung tritt mit 1. Jänner 2020 in Kraft.
+(2) § 3 in der Fassung der Verordnung BGBl. II Nr. 607/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
