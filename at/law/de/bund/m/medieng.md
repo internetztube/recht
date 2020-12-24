@@ -104,7 +104,7 @@ entweder besorgt oder veranlasst werden;
 - 5. es sich um die Abrufbarkeit auf einer Website handelt, ohne dass der Medieninhaber oder einer seiner Mitarbeiter oder Beauftragten die gebotene Sorgfalt außer Acht gelassen hat.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40166622","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+<!-- {"label":"§ 7a","id":"NOR40229341","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **Schutz vor Bekanntgabe der Identität in besonderen Fällen**
 § 7a. (1) Werden in einem Medium der Name, das Bild oder andere Angaben veröffentlicht, die geeignet sind, in einem nicht unmittelbar informierten größeren Personenkreis zum Bekanntwerden der Identität einer Person zu führen, die
@@ -668,7 +668,7 @@ in der gesamten Ausgabe gegen Vergütung des üblichen Einschaltungsentgeltes ve
 (8) Mit Inkrafttreten dieses Bundesgesetzes sind Strafverfahren, die nach dem § 19 Abs. 2 oder § 22 (im Hinblick auf eine Verletzung des § 20) des Bundesgesetzes vom 7. April 1922, BGBl. Nr. 218, über die Presse geführt werden, ohne Rücksicht auf den Stand des Verfahrens einzustellen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40201905","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 55","id":"NOR40229364","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **Inkrafttretensbestimmungen zu Novellen ab der Novelle BGBl. I Nr. 75/2000**
 § 55. (1) Art. I §§ 43a, 44 und 45 sowie Art. VII in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2000 treten mit 1. September 2000 in Kraft.
@@ -685,14 +685,14 @@ in der gesamten Ausgabe gegen Vergütung des üblichen Einschaltungsentgeltes ve
 (10) § 43b Abs. 9 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40104340","since":"2009-03-01","amended_by":"BGBl. I Nr. 8/2009"} -->
+<!-- {"label":"§ 56","id":"NOR40229365","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **Übergangsbestimmungen zu Novellen**
 § 56. (1) Die §§ 6, 7, 7a, 7b, 7c, 8a, 13, 18, 20, 33, 34, 36, 36a, 37, 38a, 39, 40, 41 und 51 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2005 sind nur auf Mitteilungen oder Darbietungen anzuwenden, die nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 49/2005 verbreitet wurden.
 (2) Verordnungen auf Grund des § 43b in der Fassung der Novelle BGBl. I Nr. 8/2009 können bereits von dem der Kundmachung der Novelle folgenden Tag an erlassen werden. Sie dürfen frühestens mit dem in § 55 Abs. 6 bezeichneten Tag in Kraft treten.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40104341","since":"2009-03-01","amended_by":"BGBl. I Nr. 8/2009"} -->
+<!-- {"label":"§ 57","id":"NOR40229370","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **Vollziehung**
 § 57. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -755,13 +755,12 @@ zuständig.
 (7) Ungeachtet des Art. X und des Abs. 1 Z 2 sind die bisher zuständigen Gerichtshöfe erster Instanz zur Entscheidung in zweiter Instanz weiter zuständig, wenn das Datum einer angefochtenen Entscheidung erster Instanz vor dem 1. Jänner 1997 liegt.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR40023738","since":"2002-01-01"} -->
+<!-- {"label":"Art. 12","id":"NOR40229322","since":"2020-12-24"} -->
 
-**Artikel XII**
-**Übergangsbestimmung**
-**(Anm.: aus BGBl. I Nr. 130/2001, zu den §§ 6, 7 7c, 18 und 20, BGBl. Nr. 314/1981)**
-(1) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
-(Anm.: Abs. 2 betrifft das Strafgesetzbuch)
+**Artikel 12**
+**Notifikation**
+**(Anm.: aus BGBl. I Nr. 148/2020, zu den §§ 6, 7, 7a, 7b, 7c, 8, 8a, 9, 10, 11, 13, 14, 15, 16, 20, 22, 23, 30, 32, 33, 33a, 34, 36, 36b, 41, 42 und 50, BGBl. Nr. 314/1981)**
+Der Inhalt dieser Vorschrift wurde nach den Bestimmungen der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft zu den Notifizierungsnummern 2020/547/A und 2020/548/A notifiziert.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095095","since":"2007-12-29"} -->
