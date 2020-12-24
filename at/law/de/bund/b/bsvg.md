@@ -35,12 +35,12 @@ language_status: "official"
 § 1b. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 1c
-<!-- {"label":"§ 1c","id":"NOR40178506","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 1c","id":"NOR40230076","since":"2020-12-24","amended_by":"BGBl. I Nr. 158/2021"} -->
 
 **Umsetzung von Unionsrecht**
 § 1c. Durch dieses Bundesgesetz werden umgesetzt:
 - 1. die Richtlinie 89/105/EWG betreffend die Transparenz von Maßnahmen zur Regelung der Preisfestsetzung bei Arzneimitteln für den menschlichen Gebrauch und ihre Einbeziehung in die staatlichen Krankenversicherungssysteme, ABl. Nr. L 40 vom 11.02.1989 S. 8;
-- 2. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.06.2013 S. 368;
+- 2. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132;
 - 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45;
 - 4. die Richtlinie 2010/41/EU zur Verwirklichung des Grundsatzes der Gleichbehandlung von Männern und Frauen, die eine selbständige Erwerbstätigkeit ausüben, und zur Aufhebung der Richtlinie 86/613/EWG, ABl. Nr. L 180 vom 15.07.2010 S. 1;
 - 5. die anderen im § 3b ASVG genannten Richtlinien, sofern sie auch auf den Geltungsbereich dieses Bundesgesetzes anwendbar sind.
@@ -5558,6 +5558,14 @@ Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (6) Abweichend von § 147a Abs. 9 sind für das Kalenderjahr 2021
 - 1. die Beträge nach § 147a Abs. 1 Z 2 und Abs. 2 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,031 zu vervielfachen;
 - 2. die Beträge nach § 147a Abs. 3 Z 2 und Abs. 4 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,019 zu vervielfachen.
+
+## § 379
+<!-- {"label":"§ 379","id":"NOR40230081","since":"2020-12-24","amended_by":"BGBl. I Nr. 158/2021"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 158/2020**
+§ 379. Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2020 in Kraft:
+- 1. mit 1. Jänner 2021 die §§ 372 Abs. 2 bis 4 und 378 samt Überschrift;
+- 2. rückwirkend mit 1. Mai 2020 die §§ 156 Abs. 4 und 156a samt Überschrift.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
