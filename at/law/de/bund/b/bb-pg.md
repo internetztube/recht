@@ -305,15 +305,15 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (3) Zu Unrecht empfangene Vorschüsse sind den Österreichischen Bundesbahnen höchstens für einen Zeitraum von drei Jahren zu ersetzen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40020583","since":"2000-10-01"} -->
+<!-- {"label":"§ 15","id":"NOR40229513","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Übergangsbeitrag**
-§ 15. (1) Ist die Witwe im Zeitpunkt des Todes des Beamten schwanger und hat sie nach § 13 Abs. 2 oder 3 keinen Anspruch auf Witwenversorgungsgenuss, so gebührt ihr auf die Dauer der Schwangerschaft ein monatlicher Übergangsbeitrag in der Höhe des Witwenversorgungsbezuges, auf den sie Anspruch hätte, wenn sie nach § 13 Abs. 2 oder 3 vom Anspruch auf Witwenversorgungsgenuss nicht ausgeschlossen wäre.
+§ 15. (1) Ist die Witwe im Zeitpunkt des Todes des Beamten oder der Beamtin, die gemäß § 144 des Allgemeinen bürgerlichen Gesetzbuches – ABGB, JGS Nr. 946/1811, anderer Elternteil ist, schwanger und hat sie nach § 13 Abs. 2 oder 3 keinen Anspruch auf Witwenversorgungsgenuss, so gebührt ihr auf die Dauer der Schwangerschaft ein monatlicher Übergangsbeitrag in der Höhe des Witwenversorgungsbezuges, auf den sie Anspruch hätte, wenn sie nach § 13 Abs. 2 oder 3 vom Anspruch auf Witwenversorgungsgenuss nicht ausgeschlossen wäre.
 (2) Die Bestimmungen der §§ 26 bis 37a sind sinngemäß anzuwenden.
 (3) Wird ein Kind nachgeboren, so ist der Übergangsbeitrag auf den gebührenden Witwenversorgungsbezug, ansonsten auf die gebührende Abfertigung anzurechnen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40224605","since":"2020-07-25","amended_by":"BGBl. I Nr. 85/2020"} -->
+<!-- {"label":"§ 16","id":"NOR40229514","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Anspruch auf Waisenversorgungsgenuss**
 § 16. (1) Dem Kind eines verstorbenen Beamten, das das 18. Lebensjahr noch nicht vollendet hat, gebührt ein monatlicher Waisenversorgungsgenuss, wenn der Beamte am Sterbetag Anspruch auf Ruhegenuss gehabt hat oder im Fall der mit Ablauf dieses Tages erfolgten Versetzung in den Ruhestand gehabt hätte. Ein Stiefkind hat nur dann Anspruch auf Waisenversorgungsgenuss, wenn es am Sterbetag des Beamten bei der Bemessung der Kinderzulage zu berücksichtigen gewesen ist.
@@ -333,7 +333,7 @@ Eine Studienbehinderung von jeweils drei Monaten bewirkt dabei eine Verlängerun
 - 2. eine andere Person für ein solches Kind gemäß § 2 Abs. 1 lit. b
 des Familienlastenausgleichsgesetzes, BGBl. Nr. 376/1967, Anspruch auf Familienbeihilfe, so gelten die Voraussetzungen des Abs. 2 als erfüllt. Abs. 1 letzter Satz wird dadurch nicht berührt.
 (8a) Dem Kind einer verstorbenen Beamtin oder eines verstorbenen Beamten, das das 18. Lebensjahr vollendet hat, gebührt auf Antrag ein monatlicher Waisenversorgungsgenuss, wenn und solange das Kind als Teilnehmer/in des Freiwilligen Sozialjahres, des Freiwilligen Umweltschutzjahres, des Gedenkdienstes oder des Friedens- und Sozialdienstes im Ausland tätig ist, längstens bis zur Vollendung des 27. Lebensjahres.
-(8b) Abweichend von Abs. 2 gebührt der Anspruch auf Waisenversorgungsgenuss – bei Vorliegen der weiteren Voraussetzungen – rückwirkend ab dem 11. März 2020 für die Dauer der COVID19Pandemie, längstens jedoch bis zum 31. Dezember 2020, längstens bis zur Vollendung des 27. Lebensjahres und sechs Monaten. Der Nachweiszeitraum nach den Abs. 3 und 4 verlängert sich im Zusammenhang mit der COVID19Krise, unabhängig von der Dauer der Beeinträchtigung durch diese Krise, um ein Semester oder ein Ausbildungsjahr, bei einem vor Erreichen der Altersgrenze begonnenen Studium.
+(8b) Abweichend von Abs. 2 gebührt der Anspruch auf Waisenversorgungsgenuss – bei Vorliegen der weiteren Voraussetzungen – rückwirkend ab dem 11. März 2020 für die Dauer der COVID19Pandemie, längstens jedoch bis zum 30. Juni 2021, längstens bis zur Vollendung des 27. Lebensjahres und sechs Monaten. Der Nachweiszeitraum nach den Abs. 3 und 4 verlängert sich im Zusammenhang mit der COVID19Krise, unabhängig von der Dauer der Beeinträchtigung durch diese Krise, um ein Semester oder ein Ausbildungsjahr, bei einem vor Erreichen der Altersgrenze begonnenen Studium.
 (9) Dem Kind eines verstorbenen Beamten, das das 18. Lebensjahr vollendet hat, gebührt auf Antrag ein monatlicher Waisenversorgungsgenuss, wenn es seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des im Abs. 2 genannten Zeitraumes infolge Krankheit oder Behinderung erwerbsunfähig ist.
 (10) Der Anspruch auf Waisenversorgungsgenuss nach den Abs. 2 und 9 ruht, wenn das Kind
 - a) Einkünfte bezieht, die zur Bestreitung seines angemessenen Lebensunterhaltes ausreichen,
@@ -352,7 +352,7 @@ Bei der Ermittlung der Einkünfte bleiben Bezüge außer Betracht, die ein Kind,
 (14) Der Waisenversorgungsgenuss und die nach diesem Bundesgesetz gebührenden Zulagen bilden zusammen den Waisenversorgungsbezug.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40020688","since":"2003-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40229515","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Ausmaß des Waisenversorgungsgenusses**
 § 17. (1) Der Waisenversorgungsgenuss beträgt
@@ -360,7 +360,7 @@ Bei der Ermittlung der Einkünfte bleiben Bezüge außer Betracht, die ein Kind,
 - b) für jede Vollwaise 24,9 vH
 der sich gemäß § 4 ergebenden Ruhegenussberechnungsgrundlage des Beamten. § 10 Abs. 2 bis 4 ist sinngemäß anzuwenden.
 (2) Ein Wahlkind ist Vollwaise, wenn seine Wahleltern gestorben sind; es ist Halbwaise, wenn nur ein Wahlelternteil gestorben ist. Ein Kind, das vom Beamten, nicht aber auch von dessen Ehegatten an Kindes statt angenommen worden ist, gilt nur als Halbwaise, wenn der Beamte zurzeit seines Todes mit seinem Ehegatten und seinem Wahlkind in häuslicher Gemeinschaft gelebt hat.
-(3) Ein Stiefkind ist Vollwaise, wenn beide Elternteile aus der das Stiefverhältnis begründenden Ehe gestorben sind; es ist Halbwaise, wenn nur einer dieser Elternteile gestorben ist.
+(3) Ein Stiefkind ist Vollwaise, wenn beide Elternteile aus der das Stiefverhältnis begründenden Ehe oder eingetragenen Partnerschaft gestorben sind; es ist Halbwaise, wenn nur einer dieser Elternteile gestorben ist.
 (4) Auf den Waisenversorgungsbezug eines Wahl- oder Stiefkindes sind wiederkehrende Unterhaltsleistungen anzurechnen, die das Kind von oder nach seinen leiblichen Eltern erhält. Erhält das Kind statt wiederkehrender Unterhalts- oder Versorgungsleistungen eine Kapitalabfindung, so ist auf den monatlichen Waisenversorgungsbezug ein Zwölftel des Betrages anzurechnen, der sich bei Annahme eines jährlichen Ertrages von 4 vH des Abfindungskapitals ergeben würde. Geht das Abfindungskapital ohne vorsätzliches Verschulden der Waise unter, so entfällt die Anrechnung.
 
 ## § 18
@@ -1029,7 +1029,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40224606","since":"2020-07-25","amended_by":"BGBl. I Nr. 85/2020"} -->
+<!-- {"label":"§ 62","id":"NOR40229516","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1112,6 +1112,10 @@ der Vollpension nicht überschreiten.
 (37) § 2b Abs. 3 in der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (38) § 1 Abs. 5 in der Fassung der 3. Dienstrechts-Novelle 2019, BGBl. I Nr. 112/2019, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (39) § 16 Abs. 8b in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(40) In der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, treten in Kraft:
+- 1. § 1b mit 1. Jänner 2019,
+- 2. § 2a Abs. 3 und § 14 Abs. 2 mit 1. Jänner 2021,
+- 3. § 15 Abs. 1, § 16 Abs. 8b und § 17 Abs. 3 mit dem der Kundmachung folgenden Tag.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40172018","since":"2016-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
