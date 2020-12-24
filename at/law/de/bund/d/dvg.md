@@ -139,14 +139,14 @@ angehört hat. Hat eine nachgeordnete Dienstbehörde einen Bescheid erlassen und
 § 17. Soweit in den §§ 1 bis 16 auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40185835","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 18","id":"NOR40229857","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Übergangsbestimmungen**
-§ 18. (1) Verordnungen, die gemäß § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 erlassen wurden, gelten weiter. Änderungen dieser Verordnungen bedürfen jedoch ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 6/2010 des Einvernehmens mit der Bundeskanzlerin oder dem Bundeskanzler.
+§ 18. (1) Verordnungen, die gemäß § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 erlassen wurden, gelten weiter. Änderungen dieser Verordnungen bedürfen jedoch ab Inkrafttreten der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, des Einvernehmens mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport.
 (2) Verordnungen, die gemäß § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2010 erlassen wurden, gelten weiter.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40205823","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40229858","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Inkrafttreten**
 § 19. (1) § 15a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 tritt mit 1. Jänner 1994 in Kraft.
@@ -161,6 +161,9 @@ angehört hat. Hat eine nachgeordnete Dienstbehörde einen Bescheid erlassen und
 (10) § 1 Abs. 3, § 2, § 5, § 9 Abs. 5, § 13 Abs. 4 und 5, § 18 Abs. 1 und § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (11) § 2 Abs. 2 bis 3a und 4, § 18 und § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (12) § 2 Abs. 3, 3a und 9 und § 20 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten mit 8. Jänner 2018 in Kraft.
+(13) In der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, treten in Kraft:
+- 1. § 2 Abs. 3, 3a und 9 sowie § 20 mit 29. Jänner 2020,
+- 2. § 18 Abs. 1 mit dem der Kundmachung folgenden Tag.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40229859","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
