@@ -82,7 +82,7 @@ Der Österreichische Rundfunk hat nach Maßgabe der technischen Entwicklung und 
 (8) Zum Versorgungsauftrag zählt auch die Veranstaltung eines Sport-Spartenprogramms gemäß § 4b, eines Informations- und Kulturspartenprogramms gemäß § 4c sowie die Ausstrahlung eines Fernsehprogramms gemäß § 4d.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40119445","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40229180","since":"2020-12-24","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Öffentlich-rechtlicher Kernauftrag**
 § 4. (1) Der Österreichische Rundfunk hat durch die Gesamtheit seiner gemäß § 3 verbreiteten Programme und Angebote zu sorgen für:
@@ -95,7 +95,7 @@ Der Österreichische Rundfunk hat nach Maßgabe der technischen Entwicklung und 
 - 7. die Vermittlung eines vielfältigen kulturellen Angebots;
 - 8. die Darbietung von Unterhaltung;
 - 9. die angemessene Berücksichtigung aller Altersgruppen;
-- 10. die angemessene Berücksichtigung der Anliegen behinderter Menschen;
+- 10. die angemessene Berücksichtigung der Anliegen von Menschen mit Behinderungen;
 - 11. die angemessene Berücksichtigung der Anliegen der Familien und der Kinder sowie der Gleichberechtigung von Frauen und Männern;
 - 12. die angemessene Berücksichtigung der Bedeutung der gesetzlich anerkannten Kirchen und Religionsgesellschaften;
 - 13. die Verbreitung und Förderung von Volks- und Jugendbildung unter besonderer Beachtung der Schul- und Erwachsenenbildung;
@@ -104,7 +104,7 @@ Der Österreichische Rundfunk hat nach Maßgabe der technischen Entwicklung und 
 - 16. die Information über die Bedeutung, Funktion und Aufgaben des Bundesstaates sowie die Förderung der regionalen Identitäten der Bundesländer;
 - 17. die Förderung des Verständnisses für wirtschaftliche Zusammenhänge;
 - 18. die Förderung des Verständnisses für Fragen der europäischen Sicherheitspolitik und der umfassenden Landesverteidigung;
-- 19. die angemessene Berücksichtigung und Förderung sozialer und humanitärer Aktivitäten, einschließlich der Bewusstseinsbildung zur Integration behinderter Menschen in der Gesellschaft und am Arbeitsmarkt.
+- 19. die angemessene Berücksichtigung und Förderung sozialer und humanitärer Aktivitäten, einschließlich der Bewusstseinsbildung zur Inklusion von Menschen mit Behinderungen in der Gesellschaft und am Arbeitsmarkt.
 Der Österreichische Rundfunk hat, soweit einzelne Aufträge den Spartenprogrammen gemäß §§ 4b bis 4d übertragen wurden, diese Aufgaben auch im Rahmen der Programme gemäß § 3 Abs. 1 wahrzunehmen; der öffentlich-rechtliche Kernauftrag bleibt durch die Spartenprogramme insoweit unberührt.
 (2) In Erfüllung seines Auftrages hat der Österreichische Rundfunk ein differenziertes Gesamtprogramm von Information, Kultur, Unterhaltung und Sport für alle anzubieten. Das Angebot hat sich an der Vielfalt der Interessen aller Hörer und Seher zu orientieren und sie ausgewogen zu berücksichtigen. Die Anteile am Gesamtprogramm haben in einem angemessenen Verhältnis zueinander zu stehen.
 (3) Das ausgewogene Gesamtprogramm muss anspruchsvolle Inhalte gleichwertig enthalten. Die Jahres- und Monatsschemata des Fernsehens sind so zu erstellen, dass jedenfalls in den Hauptabendprogrammen (20 bis 22 Uhr) in der Regel anspruchsvolle Sendungen zur Wahl stehen. Im Wettbewerb mit den kommerziellen Sendern ist in Inhalt und Auftritt auf die Unverwechselbarkeit des öffentlich-rechtlichen Österreichischen Rundfunks zu achten. Die Qualitätskriterien sind laufend zu prüfen.
@@ -1252,7 +1252,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (6) Soweit in diesem Bundesgesetz nicht Anderes bestimmt ist, bleiben das Mediengesetz, BGBl. Nr. 314/1981, und das E-Commerce-Gesetz, BGBl. I Nr. 152/2001, sowie die Werbebestimmungen des Arzneimittelgesetzes, BGBl. Nr. 185/1983, des Medizinproduktegesetzes, BGBl. Nr. 657/1996, und die in den Rechtsvorschriften für die Ausübung von Gesundheitsberufen bestehenden Werbebeschränkungen unberührt.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40222610","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 49","id":"NOR40229191","since":"2020-12-24","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **In-Kraft-Treten**
 § 49. (1) Der Titel und die Bestimmungen des § 20a, § 21 Abs. 1 Z 2, 3 und 5, § 22 Abs. 1 erster Satz und Abs. 2, § 23 Abs. 2 Z 2, 3 und 10, § 24, § 26, § 28, § 29b, § 30 Abs. 1 Z 2, § 44 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2001 treten mit 1. August 2001 in Kraft.
@@ -1275,6 +1275,8 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (17) § 28 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2017 tritt am 1. August 2017 in Kraft und findet erstmals auf die diesem Inkrafttreten folgende neue Funktionsperiode des Publikumsrates Anwendung.
 (18) § 4f Abs. 2 Z 23 und § 18 Abs. 4 zweiter Satz in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (19) § 20 Abs. 6a und § 29 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(Anm.: Abs. 20 wurde nicht vergeben)
+(20a) §§ 1a Z 1, 1a, 5, 6, 10 und 11, § 5 Abs. 2, 2a, 2b und 6, § 10, § 10a samt Überschrift, § 12, § 13 Abs. 4, 6, 8 und 8a, § 14 Abs. 6, § 15 Abs. 3, § 16, § 36 Abs. 1, § 38 Abs. 1, § 47 Abs. 1 und § 48 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2020 treten mit 1. Jänner 2021 in Kraft. § 38 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2020 findet nur auf Sachverhalte Anwendung, die sich nach seinem Inkrafttreten ereignet haben. Der in § 5 Abs. 2 vorgesehene Bericht ist erstmals für den Beobachtungszeitraum des Jahres 2021 zu erstellen und zu übermitteln.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40163064","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
