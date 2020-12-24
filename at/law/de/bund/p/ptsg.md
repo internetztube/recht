@@ -204,7 +204,7 @@ Anm. 1: ab 1.1.2020 BVAEB)
 § 23a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40215563","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 24","id":"NOR40229864","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Inkrafttreten**
 § 24. (1) Dieses Bundesgesetz tritt mit 1. Mai 1996 in Kraft. § 11 Abs. 3 und § 14 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 treten mit 1. Mai 1996 in Kraft.
@@ -224,3 +224,4 @@ Anm. 1: ab 1.1.2020 BVAEB)
 (11) § 17 Abs. 2, 7 und 8 sowie der Entfall von § 17 Abs. 7a treten mit 1. Jänner 2017 in Kraft. Im Zeitpunkt des Inkrafttretens anhängige Verfahren sind von der BVA weiterzuführen.
 (12) § 17 Abs. 1 und Abs. 7b Z 2 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten mit 8. Jänner 2018 in Kraft.
 (13) In der Fassung der 2. Dienstrechts-Novelle 2019, BGBl. I Nr. 58/2019, tritt § 17 Abs. 9 mit Ablauf des Tages der Kundmachung außer Kraft.
+(14) § 17 Abs. 1 und Abs. 7b Z 2 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, treten mit 29. Jänner 2020 in Kraft.
