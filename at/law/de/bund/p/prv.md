@@ -135,7 +135,7 @@ Sofern die Bemessung ergibt, dass ein Betrag gemäß Z 3 abzudecken ist, kann an
 § 6. Im Garantievertrag hat sich der Garant zur Erbringung jener Leistungen zu verpflichten, die dem Reisenden aus einem dem § 5 entsprechenden Versicherungsvertrag zustehen. Die Garantiesumme bestimmt sich nach § 4.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40208193","since":"2018-09-29"} -->
+<!-- {"label":"§ 7","id":"NOR40230092","since":"2020-12-24","amended_by":"BGBl. II Nr. 600/2020"} -->
 
 **3. Abschnitt**
 **Reiseinsolvenzabsicherungsverzeichnis (GISA)**
@@ -158,10 +158,13 @@ Die Angaben gemäß Z 1 und gemäß Z 3 müssen durch Nachweise belegt werden. H
 - 5. Informationen über die Zahlungsmodalitäten gemäß § 4 Abs. 5.
 Die Angaben gemäß Z 1 und gemäß Z 4 müssen durch Nachweise belegt werden, sofern diesbezüglich gegenüber der zuletzt abgegebenen Meldung eine Änderung eingetreten ist. Hinsichtlich der Angaben gemäß Z 2, 3 und 5 muss eine von einem Steuerberater unterfertigte Erklärung über die Richtigkeit der Angaben vorgelegt werden.
 (3) Im Fall des Nachweises einer betragsmäßig unbeschränkten Risikoabdeckung ist keine Folgemeldung erforderlich.
+(3a) Betreffend Haftungen gemäß § 2 Abs. 2 in Verbindung mit § 7 Abs. 2b des Bundesgesetzes über besondere Förderungen von kleinen und mittleren Unternehmen (KMU-Förderungsgesetz), BGBl. Nr.432/1996 in der jeweils geltenden Fassung, die von der Österreichische Hotel- und Tourismusbank Gesellschaft m.b.H. (ÖHT) für das Kalenderjahr 2021 übernommen werden, gelten § 4 Abs. 1 und 2 mit der Maßgabe, dass anstelle des prognostizierten Umsatzes des Kalenderjahres 2021 der Umsatz des Kalenderjahres 2019 die Bemessungsgrundlage für die zu ermittelnde Versicherungssumme bildet. Steht ein Jahresumsatz für das Kalenderjahr 2019 nicht zu Verfügung, so bildet subsidiär der Umsatz der ältesten vergangenen 12 Kalendermonate die Bemessungsgrundlage. Stehen auch keine 12 Kalendermonate zur Verfügung, so bilden die zur Verfügung stehenden vergangenen Umsatzmonate, arithmetisch hochgerechnet auf ein Kalenderjahr, die Bemessungsgrundlage.
+(3b) Betreffend Haftungen gemäß § 7 Abs. 2b KMU-Förderungsgesetz, die als Absicherung im Zuge einer Folgemeldung gemäß Abs. 2 oder als neue Abdeckung vorgelegt werden, bedarf es keiner von einem Steuerberater unterfertigten Erklärung über die Richtigkeit der Angaben.
 (4) Reiseleistungsausübungsberechtigte haben weiters unverzüglich folgende Meldungen an den Bundesminister für Digitalisierung und Wirtschaftsstandort zu erstatten:
 - 1. jede sich abzeichnende Änderung der zuletzt gemeldeten prognostizierten Umsatzdaten aus der Reiseleistungsausübungstätigkeit, sofern dies eine Erhöhung der gemäß § 4 ermittelten Versicherungssumme zur Folge hätte;
 - 2. jeden Wechsel des Abwicklers gemäß § 2 Abs. 14.
 (5) Wird die Dauer des Versicherungsvertrages oder der Garantie gemäß § 5 Z 4 durch Zeitablauf oder Kündigung beendet, hat der Reiseleistungsausübungsberechtigte dem Bundesminister für Digitalisierung und Wirtschaftsstandort spätestens einen Monat vor Beendigung nachzuweisen, dass eine Neuabdeckung des Risikos gemäß § 3 Abs. 3 für die Zeit nach der Beendigung erfolgt ist, wobei im Fall der Beendigung einer unbeschränkten Risikoabdeckung eine Meldung gemäß Abs. 1 zu erstatten ist.
+(5a) Hinsichtlich des Nachweises einer Neuabdeckung gemäß Abs. 5 gilt betreffend jene Abdeckungen, die bis Ablauf des 31. Jänner 2021 enden, dass der Nachweis der Neuabdeckung bis Ablauf des 31. Jänner 2021 zu erfolgen hat.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40208194","since":"2018-09-29"} -->
@@ -222,7 +225,7 @@ Die Angaben gemäß Z 1 und gemäß Z 4 müssen durch Nachweise belegt werden, s
 - 5. für den laufenden Geschäftsbetrieb ausreichende Kenntnisse einer Fremdsprache.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40208198","since":"2018-09-29"} -->
+<!-- {"label":"§ 12","id":"NOR40230091","since":"2020-12-24","amended_by":"BGBl. II Nr. 600/2020"} -->
 
 **6. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -235,6 +238,7 @@ Die Angaben gemäß Z 1 und gemäß Z 4 müssen durch Nachweise belegt werden, s
 (4) Die Behörde hat gemäß Abs. 2 übergeleitete Reiseleistungsausübungsberechtigungen nach Maßgabe des Abs. 3 in das Reiseinsolvenzabsicherungsverzeichnis (GISA) einzutragen.
 (5) Die erstmalige Bestellung des Beirats gemäß § 9 hat mit 1. März 2020 zu erfolgen, der bei seinem ersten Zusammentreten eine Geschäftsordnung gemäß § 9 Abs. 6 zu beschließen hat. Bis zur Neubestellung hat der Beirat gemäß § 10 der Reisebürosicherungsverordnung die im § 9 umschriebenen Aufgaben gemäß dem im § 9 festgelegten Verfahren wahrzunehmen.
 (6) § 4 Abs. 1 letzter Satz tritt mit Ablauf des Tages der Kundmachung, jedoch frühestens am 1. Oktober 2018, in Kraft.
+(7) § 7 Abs. 3a, 3b und 5a in der Fassung der Verordnung BGBl. II Nr. 600/2020 treten mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft und treten mit Ablauf des 31. Dezember 2021 mit der Maßgabe, dass § 5 für Absicherungen gemäß § 7 Abs. 3a weiter anzuwenden ist, außer Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40208199","since":"2018-09-29"} -->
