@@ -511,7 +511,7 @@ werden.
 (6) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 50/2010 bestehende Zulassungen für Satellitenhörfunk oder für digitale Hörfunkprogramme, die nach den bis zu diesem Zeitpunkt in Geltung stehenden Vorschriften des PrTV-G erteilt wurden, gelten für die verbleibende Zulassungsdauer als gemäß § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 erteilt. Bis zu diesem Zeitpunkt nach § 9 PrTV-G angezeigte Kabelhörfunkveranstaltungen gelten als gemäß § 6a PrR-G in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 angezeigt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40172742","since":"2015-07-31","amended_by":"BGBl. I Nr. 86/2015"} -->
+<!-- {"label":"§ 33","id":"NOR40229195","since":"2020-12-24","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Inkrafttreten**
 § 33. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft. Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz, mit dem Regelungen über regionalen und lokalen Hörfunk erlassen werden, BGBl. Nr. 506/1993, in der Fassung BGBl. I Nr. 51/2000 außer Kraft.
@@ -522,3 +522,4 @@ werden.
 (6) § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2009 tritt mit 1. März 2009 in Kraft.
 (7) Die Bestimmungen der §§ 1 bis 16, 19, 25 bis 28, 28b und 32 samt Abschnittsbezeichnungen, Abschnittsüberschriften, Paragraphenbezeichnungen und Paragraphenüberschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 treten mit 1. Oktober 2010 in Kraft.
 (8) § 5 Abs. 5, § 6 Abs. 1, § 9 Abs. 3, § 16 Abs. 4, die Überschrift zu § 19, § 19 Abs. 1, 2, 4 und 5, § 22 Abs. 4, § 27 Abs. 1, § 28b, § 28e samt Überschrift und § 29 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2015 treten mit 1. August 2015 in Kraft.
+(9) § 19 Abs. 1 und 1a sowie § 22 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2020 treten mit 1. Jänner 2021 in Kraft.
