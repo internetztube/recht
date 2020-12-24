@@ -8332,7 +8332,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40228003","since":"2020-11-16","amended_by":"BGBl. I Nr. 131/2020"} -->
+<!-- {"label":"§ 1503","id":"NOR40229403","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8396,6 +8396,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 (13) § 211 Abs. 2 in der Fassung des Gewaltschutzgesetzes 2019, BGBl. I Nr. 105/2019, tritt mit dem der Kundmachung folgenden Tag in Kraft. § 1494 Abs. 2 in der Fassung dieses Bundesgesetzes tritt mit 01.01.2020 in Kraft und ist auf alle Schadenersatzansprüche anzuwenden, die zu diesem Zeitpunkt noch nicht verjährt sind.
 (14) § 1155 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020, treten rückwirkend mit dem 15. März 2020 in Kraft und mit 31. Dezember 2020 außer Kraft.
 (15) Abweichend von Abs. 10 tritt § 1159 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, mit 1. Juli 2021 in Kraft und ist auf Beendigungen anzuwenden, die nach dem 30. Juni 2021 ausgesprochen werden. Mit diesem Zeitpunkt treten auch § 1158 Abs. 4 und § 1159a bis § 1159c dieses Bundesgesetzes sowie § 77 der Gewerbeordnung 1859, RGBl. Nr. 227/1859, außer Kraft. Sie sind jedoch weiterhin auf Beendigungen anzuwenden, die vor dem 1. Juli 2021 ausgesprochen wurden. Dies gilt auch für die Verlängerung der Kündigungsfristen in den Landarbeitsordnungen der Bundesländer und in Vorarlberg im Land- und Forstarbeitsgesetz, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in Kraft sind, soweit in diesen die Änderung der Kündigungsfristen durch das Bundesgesetz BGBl. I Nr. 153/2017 nachvollzogen wurde.
+(16) § 17a, § 20 und § 1328a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020, treten mit 1. Jänner 2021 in Kraft. § 20 Abs. 2 und § 1328a Abs. 2 sind auf Fälle anzuwenden, in denen die verletzende Handlung nach dem 31. Dezember 2020 gesetzt wurde.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->
@@ -8601,6 +8602,14 @@ Mit diesem Bundesgesetz werden die Richtlinie 2011/7/EU zur Bekämpfung von Zahl
 § 4. (1) Wurde ein Sachwalter gemäß § 281 Abs. 2 ABGB in der bisher geltenden Fassung bestellt, so geht die Sachwalterschaft mit dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 92/2006 auf den Verein über, der ihn namhaft gemacht hat. Der bisherige Sachwalter gilt als die vom Verein gemäß § 279 Abs. 2 ABGB in der Fassung dieses Bundesgesetzes bekannt gemachte Person, die mit der Wahrnehmung der Sachwalterschaft betraut ist (Vereinssachwalter).
 (2) § 279 ABGB in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2006 ist bei der erstmaligen Bestellung zum Sachwalter ab dem 1. Juli 2007 anzuwenden.
 (3) (Anm.: betrifft andere Rechtsvorschrift)
+
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR40229399","since":"2020-12-24"} -->
+
+**Artikel 12**
+**Notifikation**
+**(Anm.: aus BGBl. I Nr. 148/2020, zu den §§ 17a, 20 und 1328a, JGS Nr. 946/1811)**
+Der Inhalt dieser Vorschrift wurde nach den Bestimmungen der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft zu den Notifizierungsnummern 2020/547/A und 2020/548/A notifiziert.
 
 ## Art. 15
 <!-- {"label":"Art. 15","id":"NOR40181496","since":"2016-06-14"} -->

@@ -4690,6 +4690,13 @@ Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
 **Arbeitsrechtssachen**
 § 618. Für Schiedsverfahren in Arbeitsrechtssachen nach § 50 Abs. 1 ASGG gilt § 617 Abs. 2 bis Abs. 8 und Abs. 10 und 11 sinngemäß, wobei an die Stelle der die Gerichtsbarkeit in bürgerlichen Rechtssachen ausübenden Landesgerichte die Landesgerichte als Arbeits- und Sozialgerichte treten, an die Stelle des Handelsgerichts Wien das Arbeits- und Sozialgericht Wien; das Verfahren über die Klage auf Aufhebung eines Schiedsspruchs und die Klage auf Feststellung des Bestehens oder Nichtbestehens eines Schiedsspruchs richtet sich nach den Bestimmungen des Arbeits- und Sozialgerichtsgesetzes. Der Oberste Gerichtshof entscheidet durch einen nach den Grundsätzen der §§ 10 ff. ASGG zusammengesetzten Senat.
 
+## § 619
+<!-- {"label":"§ 619","id":"NOR40229298","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
+
+**Siebenter Teil**
+**Inkrafttreten, Schluss- und Übergangsbestimmungen**
+§ 619. Die §§ 502, 549 und die Änderungen der Abschnittsbezeichnungen in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020, treten mit 1. Jänner 2021 in Kraft. Die §§ 502 und 549 sind auf Klagen anzuwenden, die nach dem 31. Dezember 2020 eingebracht werden. § 502 Abs. 5 Z 5 in der Fassung des Bundesgesetzes 148/2020 tritt mit Ablauf des 31. Dezember 2030 außer Kraft und ist auf Verfahren, in denen die Klage nach dem 31. Dezember 2030 eingebracht wird, nicht mehr anzuwenden.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40152970","since":"2013-07-12"} -->
 
@@ -4785,6 +4792,14 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 (5) Art. II Z 51 und 52 (§§ 357, 359 ZPO) ist anzuwenden, wenn der Auftrag zur Gutachtenserstattung nach dem 31. Dezember 2002 erteilt worden ist.
 (6) Art. II Z 75 (§ 502 ZPO) und Art. III Z 5 und Z 6 (§§ 44 Abs. 1, 45 bis 47 ASGG) sind anzuwenden, wenn das Datum der Entscheidung zweiter Instanz nach dem 31. Dezember 2002 liegt.
 (Anm.: Abs. 7 bis 10 betreffen andere Rechtsvorschriften)
+
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR40229293","since":"2020-12-24"} -->
+
+**Artikel 12**
+**Notifikation**
+**(Anm.: aus BGBl. I Nr. 148/2020, zu den §§ 549 und 555, RGBl. Nr. 113/1895)**
+Der Inhalt dieser Vorschrift wurde nach den Bestimmungen der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft zu den Notifizierungsnummern 2020/547/A und 2020/548/A notifiziert.
 
 ## Art. 14
 <!-- {"label":"Art. 14","id":"NOR40105117","since":"2009-04-01"} -->

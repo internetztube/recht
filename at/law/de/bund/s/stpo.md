@@ -4570,7 +4570,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40222723","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 514","id":"NOR40229386","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4635,6 +4635,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (43) § 174 Abs. 1, § 239, § 286 Abs. 1a und § 471 treten mit dem der Kundmachung des bezeichneten Bundesgesetzes folgenden Tag in Kraft.
 (44) § 53 Abs. 2, § 58 Abs. 4, § 59 Abs. 5, § 61 Abs. 2, § 62 Abs. 2a, § 155 Abs. 1, § 160 Abs. 3 und § 171 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I. Nr. 20/2020 treten mit 1. Juni 2020 in Kraft.
 (45) § 294 Abs. 5 und § 296 Abs. 3 in der Fassung BGBl. I Nr. 24/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(46) Der Eintrag des Titels von § 66b im Inhaltsverzeichnis sowie § 30 Abs. 1 Z 3a, § 31 Abs. 1, § 49, § 66b, § 67 Abs. 7, § 70 Abs. 2, § 71, § 76a Abs. 1, § 381 Abs. 1 Z 9, § 390 Abs. 1a, § 393a Abs. 4a (Anm.: offensichtlich gemeint § 393 Abs. 4a), § 395 Abs. 1 und § 516a Abs. 12 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 148/2020 treten mit 1. Jänner 2021 in Kraft; gleichzeitig entfallen § 66 Abs. 2 und 4. § 390 Abs. 1a und § 393 Abs. 4a in der Fassung des Bundesgesetzblattes BGBl. I Nr. 148/2020 treten mit 31. Dezember 2023 wieder außer Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -4742,13 +4743,12 @@ Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen 
 Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR40023828","since":"2002-01-01"} -->
+<!-- {"label":"Art. 12","id":"NOR40229373","since":"2020-12-24"} -->
 
-**Artikel XII**
-**Übergangsbestimmung**
-**(Anm.: aus BGBl. I Nr. 130/2001, zu den §§ 46, 108, 119, 143, 149d, 149e, 149f, 149h, 149i, 149j, 149k, 149o, 159, 160, 233, 235, 236, 242, 260, 326, 376, 381, 388, 393, 393a, 408, 414a, 445a, 494a, 495 und 497, BGBl. Nr. 631/1975)**
-(1) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
-(2) (Anm.: betrifft das Strafgesetzbuch)
+**Artikel 12**
+**Notifikation**
+**(Anm.: aus BGBl. I Nr. 148/2020, zu den §§ 30, 31, 49, 66b, 67, 70, 71, 76a, 381, 390. 393, 395 und 516a, BGBl. Nr. 631/1975)**
+Der Inhalt dieser Vorschrift wurde nach den Bestimmungen der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft zu den Notifizierungsnummern 2020/547/A und 2020/548/A notifiziert.
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR40173781","since":"2015-08-14"} -->

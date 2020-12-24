@@ -3718,13 +3718,12 @@ Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen 
 Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR40023269","since":"2002-01-01"} -->
+<!-- {"label":"Art. 12","id":"NOR40229318","since":"2020-12-24"} -->
 
-**Artikel XII**
-**Übergangsbestimmung**
-**(Anm.: aus BGBl. I Nr. 130/2001, zu den §§ 19, 20a, 27, 45, 50, 53, 54, 81, 88, 89, 90, 126, 126a, 128, 132, 133, 134, 135, 136, 138, 147, 148a, 153, 153b, 156, 159, 162, 164, 165, 180, 201, 206, 233, 234, 275, 276, 278a, 302 und 304, BGBl. Nr. 60/1974)**
-(1) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
-(2) Die §§ 53 und 54 des Strafgesetzbuches in der Fassung dieses Bundesgesetzes sind auch auf vor dem In-Kraft-Treten begangene Taten anzuwenden, sofern die bedingte Entlassung nach dem In-Kraft-Treten ausgesprochen wird.
+**Artikel 12**
+**Notifikation**
+**(Anm.: aus BGBl. I Nr. 148/2020, zu den §§ 107c, 120a und 283, BGBl. Nr. 60/1974)**
+Der Inhalt dieser Vorschrift wurde nach den Bestimmungen der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft zu den Notifizierungsnummern 2020/547/A und 2020/548/A notifiziert.
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR40173749","since":"2015-08-14"} -->

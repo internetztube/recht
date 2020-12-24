@@ -1116,6 +1116,13 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 **Mehrheit von Bezirksgerichten an einem Orte.**
 § 122. Sind die zur nicht streitigen Gerichtsbarkeit gehörigen Rechtssachen bei dem Bezirksgericht an einem Ort anzubringen, für den mehrere Bezirksgerichte eingerichtet sind, so wird das zuständige Gericht durch den Wohnsitz, den gewöhnlichen Aufenthalt oder, wenn sie an diesem Ort keines von beiden hat, durch den Aufenthalt derjenigen Personen bestimmt, deren allgemeiner Gerichtsstand in Streitsachen für die Zuständigkeit entscheiden soll. Hat diese Person an diesem Ort weder Wohnsitz noch Aufenthalt, so kann die Rechtssache bei jedem der an diesem Ort befindlichen Bezirksgericht anhängig gemacht werden.
 
+## § 123
+<!-- {"label":"§ 123","id":"NOR40229289","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
+
+**Vierter Teil**
+**Inkrafttreten, Schluss- und Übergangsbestimmungen**
+§ 123. Die §§ 49 und 59a in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020, treten mit 1. Jänner 2021 in Kraft und sind auf Klagen anzuwenden, die nach dem 31. Dezember 2020 eingebracht werden.
+
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40216585","since":"2019-07-23"} -->
 
@@ -1134,12 +1141,12 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 (2) Die Gerichtstagsverordnung, BGBl. Nr. 174/1986, zuletzt geändert durch Verordnung BGBl. Nr. 757/1993, wird aufgehoben; sie tritt mit Ablauf des 30. September 2012 außer Kraft.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR40153157","since":"2013-07-12"} -->
+<!-- {"label":"Art. 12","id":"NOR40229290","since":"2020-12-24"} -->
 
 **Artikel 12**
-**Inkrafttretensbestimmung zu Art. 11**
-**(Anm.: aus BGBl. I Nr. 126/2013, zu § 53, RGBl. Nr. 111/1895)**
-§ 53 Jurisdiktionsnorm in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2013 tritt mit 1. Jänner 2014 in Kraft und ist auf Verfahren anzuwenden, bei denen die Klage nach dem 31. Dezember 2013 eingebracht wurde.
+**Notifikation**
+**(Anm.: aus BGBl. I Nr. 148/2020, zu den §§ 49 und 59a, RGBl. Nr. 111/1895)**
+Der Inhalt dieser Vorschrift wurde nach den Bestimmungen der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft zu den Notifizierungsnummern 2020/547/A und 2020/548/A notifiziert.
 
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40106052","since":"2009-06-18"} -->

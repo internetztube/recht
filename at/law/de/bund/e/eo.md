@@ -13,7 +13,7 @@ language_status: "official"
 # Exekutionsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40163849","since":"2014-10-01","amended_by":"BGBl. I Nr. 69/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40229300","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **Erster Theil.**
 **Execution.**
@@ -25,7 +25,7 @@ language_status: "official"
 **§. 1.**
 Executionstitel im Sinne des gegenwärtigen Gesetzes sind die nachfolgenden im Geltungsgebiete dieses Gesetzes errichteten Acte und Urkunden:
 - 1. Endurtheile und andere in Streitsachen ergangene Urtheile, Beschlüsse und Bescheide der Civilgerichte, wenn ein weiterer Rechtszug dawider ausgeschlossen oder doch ein die Execution hemmendes Rechtsmittel nicht gewährt ist;
-- 2. Zahlungsaufträge, die im Mandats- und Wechselverfahren sowie im Amtshaftungsverfahren erlassen wurden, wenn gegen sie nicht rechtzeitig Einwendungen erhoben worden sind;
+- 2. Zahlungsaufträge, die im Wechselverfahren erlassen wurden, wenn gegen sie nicht rechtzeitig Einwendungen erhoben worden sind, sowie Unterlassungsaufträge nach § 549 ZPO, gegen die nicht rechtzeitig Einwendungen erhoben oder denen vorläufige Vollstreckbarkeit zuerkannt wurde;
 - 3. die im Mahnverfahren erlassenen Zahlungsbefehle, welche einem Einspruch nicht mehr unterliegen;
 - 4. gerichtliche Aufkündigungen eines Bestandvertrages über Grundstücke, Gebäude und andere unbewegliche oder gesetzlich für unbeweglich erklärte Sachen, über Schiffmühlen und auf Schiffen errichtete Bauwerke, wenn gegen die Aufkündigung nicht rechtzeitig Einwendungen erhoben worden sind, sowie unter der gleichen Voraussetzung die gerichtlichen Aufträge zur Übergabe oder Übernahme des Bestandgegenstandes;
 - 5. Vergleiche, welche über privatrechtliche Ansprüche vor Civil- oder Strafgerichten abgeschlossen wurden;
@@ -4860,6 +4860,14 @@ auf deren Ersuchen zur Wahrnehmung der ihnen gesetzlich zukommenden Aufgaben im 
 
 **(Anm.: Zu § 308a, RGBl. Nr. 79/1896)**
 § 3. Die im § 308a Abs. 1 EO (Art. III Z 8) festgelegte Frist von drei Monaten beginnt für Forderungen, die vor dem 1. Jänner 1995 gepfändet, überwiesen und fällig wurden, am 1. Jänner 1995 zu laufen.
+
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR40229299","since":"2020-12-24"} -->
+
+**Artikel 12**
+**Notifikation**
+**(Anm.: aus BGBl. I Nr. 148/2020, zu § 1, RGBl. Nr. 79/1896)**
+Der Inhalt dieser Vorschrift wurde nach den Bestimmungen der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft zu den Notifizierungsnummern 2020/547/A und 2020/548/A notifiziert.
 
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40106043","since":"2009-06-18"} -->
