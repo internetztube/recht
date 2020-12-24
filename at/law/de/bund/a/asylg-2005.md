@@ -25,7 +25,7 @@ language_status: "official"
 - 4. die besonderen Verfahrensbestimmungen zur Erlangung einer Entscheidung gemäß Z 1 bis 3.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40205450","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40227009","since":"2020-12-24","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes ist
@@ -53,7 +53,11 @@ language_status: "official"
 - 20b. Drittstaatsangehöriger: ein Fremder, der nicht EWR-Bürger oder Schweizer Bürger ist;
 - 20c. begünstigter Drittstaatsangehöriger: der Ehegatte, eingetragene Partner, eigene Verwandte und Verwandte des Ehegatten oder eingetragenen Partners eines EWR-Bürgers oder Schweizer Bürgers oder Österreichers, die ihr unionsrechtliches oder das ihnen auf Grund des Freizügigkeitsabkommens EG-Schweiz zukommende Aufenthaltsrecht von mehr als drei Monaten in Anspruch genommen haben, in gerader absteigender Linie bis zur Vollendung des 21. Lebensjahres, darüber hinaus, sofern ihnen Unterhalt tatsächlich gewährt wird, sowie eigene Verwandte und Verwandte des Ehegatten oder eingetragenen Partners in gerader aufsteigender Linie, sofern ihnen Unterhalt tatsächlich gewährt wird, insofern dieser Drittstaatsangehörige den unionsrechtlich aufenthaltsberechtigten EWR-Bürger oder Schweizer Bürger, von dem sich seine unionsrechtliche Begünstigung herleitet, begleitet oder ihm nachzieht;
 - 21. EWR-Bürger: jedermann, der Staatsangehöriger eines EWR-Staates (Z 19) ist;
-- 22. Familienangehöriger: wer Elternteil eines minderjährigen Kindes, Ehegatte oder zum Zeitpunkt der Antragstellung minderjähriges lediges Kind eines Asylwerbers oder eines Fremden ist, dem der Status des subsidiär Schutzberechtigten oder des Asylberechtigten zuerkannt wurde, sofern die Ehe bei Ehegatten bereits vor der Einreise bestanden hat, sowie der gesetzliche Vertreter der Person, der internationaler Schutz zuerkannt worden ist, wenn diese minderjährig und nicht verheiratet ist, sofern dieses rechtserhebliche Verhältnis bereits vor der Einreise bestanden hat; dies gilt weiters auch für eingetragene Partner, sofern die eingetragene Partnerschaft bereits vor der Einreise bestanden hat;
+- 22. Familienangehöriger:
+  - a. der Elternteil eines minderjährigen Asylwerbers, Asylberechtigten oder subsidiär Schutzberechtigten;
+  - b. der Ehegatte oder eingetragene Partner eines Asylwerbers, Asylberechtigten oder subsidiär Schutzberechtigten, sofern die Ehe oder eingetragene Partnerschaft bereits vor der Einreise bestanden hat;
+  - c. ein zum Zeitpunkt der Antragstellung minderjähriges lediges Kind eines Asylwerbers, Asylberechtigten oder subsidiär Schutzberechtigten und
+  - d. der gesetzliche Vertreter eines minderjährigen ledigen Asylwerbers, Asylberechtigten oder subsidiär Schutzberechtigten sowie ein zum Zeitpunkt der Antragstellung minderjähriges lediges Kind, für das einem Asylwerber, Asylberechtigten oder subsidiär Schutzberechtigten die gesetzliche Vertretung zukommt, sofern die gesetzliche Vertretung jeweils bereits vor der Einreise bestanden hat.
 - 23. ein Folgeantrag: jeder einem bereits rechtskräftig erledigten Antrag nachfolgender weiterer Antrag;
 - 24. Zivilperson: jede Person, die Teil der Zivilbevölkerung im Sinne der Art. 50 Abs. 1 des Zusatzprotokolls vom 10. Dezember 1977, BGBl. Nr. 527/1982, zu den Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer internationaler bewaffneter Konflikte, BGBl. Nr. 155/1953, ist;
 - 25. multifaktorielle Untersuchungsmethodik: ein auf drei individuellen medizinischen Untersuchungen (insbesondere körperliche, zahnärztliche und Röntgenuntersuchung) basierendes Modell zur Altersdiagnose nach dem Stand der Wissenschaft;
@@ -881,7 +885,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40222989","since":"2020-05-06","amended_by":"BGBl. I Nr. 29/2020"} -->
+<!-- {"label":"§ 73","id":"NOR40229266","since":"2020-12-24","amended_by":"BGBl. I Nr. 146/2020"} -->
 
 **Zeitlicher Geltungsbereich**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
