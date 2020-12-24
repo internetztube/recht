@@ -23,7 +23,7 @@ language_status: "official"
 (3) Der KommAustria obliegt schließlich die Kontrolle der Bekanntgabepflicht von Medienkooperationen, Werbeaufträgen und Förderungen nach Maßgabe bundesgesetzlicher Vorschriften.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40172780","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40229151","since":"2020-12-24","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Aufgaben und Ziele der KommAustria**
 § 2. (1) Die Verwaltungsführung und Besorgung der Regulierungsaufgaben im Sinne des § 1 Abs. 1 umfasst die der KommAustria durch gesonderte bundesgesetzliche Vorschriften zugewiesenen Aufgaben, insbesondere:
@@ -32,8 +32,8 @@ language_status: "official"
 - 3. Vorbereitung, Einführung und Weiterentwicklung von digitalem Rundfunk,
 - 4. Erteilung von Bewilligungen zum Betrieb der für die Veranstaltung von Rundfunk notwendigen technischen Einrichtungen sowie Frequenzverwaltung nach dem TKG 2003, BGBl. I Nr. 70,
 - 5. sonstige Verfahren gemäß § 120 TKG 2003,
-- 6. Wahrnehmung der Rechtsaufsicht über private Rundfunkveranstalter und Mediendiensteanbieter sowie Verwaltungsstrafverfahren nach den Bestimmungen des PrR-G und des AMD-G,
-- 7. Beobachtung der Einhaltung der Bestimmungen des 3. Abschnitts des ORF-Gesetzes sowie der werberechtlichen Bestimmungen der §§ 9 bis 9b und 18 ORF-G durch den Österreichischen Rundfunk und seine Tochtergesellschaften sowie der Einhaltung der Bestimmungen der §§ 31 bis 38 und 42a bis 45 AMD-G und der §§ 19 und 20 PrR-G durch private Rundfunkveranstalter und Mediendiensteanbieter. Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest aber monatlichen Abständen bei allen Rundfunkveranstaltern und Mediendiensteanbietern Auswertungen von Sendungen und Mediendiensten, die kommerzielle Kommunikation beinhalten, durchzuführen. Im Fall des Österreichischen Rundfunks sind auch die Online-Angebote erfasst. Binnen vier Wochen, gerechnet vom Zeitpunkt der Ausstrahlung der Sendung oder der Bereitstellung, hat die Regulierungsbehörde jene Sachverhalte, bei denen der begründete Verdacht einer Verletzung der genannten Bestimmungen vorliegt, von Amts wegen weiter zu verfolgen,
+- 6. Wahrnehmung der Rechtsaufsicht einschließlich der Führung von Verwaltungsstrafverfahren nach den Bestimmungen des PrR-G und des AMD-G;
+- 7. Beobachtung der Einhaltung der Bestimmungen des 3. Abschnitts des ORF-Gesetzes sowie der werberechtlichen Bestimmungen der §§ 9 bis 9b und 18 ORF-G durch den Österreichischen Rundfunk und seine Tochtergesellschaften sowie der Einhaltung der Bestimmungen der § 31 bis 35 Abs. 1, § 36 Abs. 1 und 2, §§ 37 und 38 sowie 42 bis 45 AMD-G und der §§ 19 und 20 PrR-G durch private Rundfunkveranstalter und Mediendiensteanbieter. Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest aber monatlichen Abständen bei allen Rundfunkveranstaltern und Mediendiensteanbietern Auswertungen von Sendungen und Mediendiensten, die kommerzielle Kommunikation beinhalten, durchzuführen. Im Fall des Österreichischen Rundfunks sind auch die Online-Angebote erfasst. Binnen vier Wochen, gerechnet vom Zeitpunkt der Ausstrahlung der Sendung oder der Bereitstellung, hat die Regulierungsbehörde jene Sachverhalte, bei denen der begründete Verdacht einer Verletzung der genannten Bestimmungen vorliegt, von Amts wegen weiter zu verfolgen,
 - 8. Verfahren nach dem KartG 2005, BGBl. I Nr. 61, und dem WettbewerbsG, BGBl. I Nr. 62/2002, soweit der KommAustria die Stellung einer Amtspartei zukommt,
 - 9. Wahrnehmung der Rechtsaufsicht über den Österreichischen Rundfunk und seine Tochtergesellschaften sowie Führen von Verwaltungsstrafverfahren nach Maßgabe des ORF-Gesetzes,
 - 10. Wahrnehmung der Aufgaben nach dem FERG, BGBl. I Nr. 85/2001,
@@ -50,7 +50,9 @@ language_status: "official"
 - 4. die Sicherstellung der Einhaltung europäischer Mindeststandards durch die Anbieter von Inhalten, insbesondere zugunsten des Kinder-, Jugend- und Konsumentenschutzes;
 - 5. die Optimierung der Nutzung des Frequenzspektrums für Rundfunk;
 - 6. die Bereitstellung von Fachwissen im Bereich der Konvergenz von audiovisuellen Medien und Telekommunikation sowie die Förderung der Entwicklung der Märkte in den Branchen audiovisuelle Medien und Telekommunikation;
-- 7. die Schaffung und Bewahrung einer modernen und qualitativ hoch stehenden Kommunikationsinfrastruktur zur Förderung der Standortqualität auf hohem Niveau.
+- 7. die Schaffung und Bewahrung einer modernen und qualitativ hoch stehenden Kommunikationsinfrastruktur zur Förderung der Standortqualität auf hohem Niveau;
+- 8. die Förderung der Wirksamkeit der Instrumente der Selbstkontrolle;
+- 9. die Sicherstellung geeigneter Maßnahmen der Plattform-Anbieter (§ 2 Z 37a AMDG) zum Schutz der Allgemeinheit vor verbotenen und schädlichen Inhalten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40150507","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
@@ -155,7 +157,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (3) Die Geschäftsordnung und die Geschäftsverteilung sind in geeigneter Weise zu veröffentlichen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40172781","since":"2015-08-01","amended_by":"BGBl. I Nr. 86/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40229154","since":"2020-12-24","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Zuständigkeit**
 § 13. (1) Die KommAustria besorgt jene Aufgaben, die ihr in § 2 dieses Bundesgesetzes sowie auf Grund gesonderter bundesgesetzlicher Regelungen zugewiesen sind.
@@ -163,7 +165,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (3) Folgende Angelegenheiten sind jedenfalls durch Senate zu erledigen:
 - 1. Zuordnungs- und Zulassungsverfahren nach dem PrR-G und nach dem AMD-G, sofern es sich um Mehrparteienverfahren handelt;
 - 2. Verfahren zur Mitbenutzung von Sendeanlagen;
-- 3. Rechtsaufsicht über Rundfunkveranstalter, Mediendiendiensteanbieter (Anm.: richtig: Mediendiensteanbieter) und Multiplex-Betreiber, mit Ausnahme der Bestimmungen zur kommerziellen Kommunikation (§§ 31 bis 38 und 42a bis 45 AMDG sowie §§ 19 und 20 PrRG);
+- 3. Rechtsaufsicht über Mediendiensteanbieter und Multiplex-Betreiber in Zusammenhang mit Angelegenheiten, die nicht der Erledigung durch ein Einzelmitglied (Abs. 4) vorbehalten sind;
 - 4. Verfahren aufgrund von Beschwerden (§ 25 PrR-G, § 61 AMD-G);
 - 5. Angelegenheiten der Frequenzverwaltung im Bereich des Rundfunks, einschließlich Überprüfung von Zuordnungen und Entzugsverfahren;
 - 6. Planung und Umsetzung der Digitalisierung, einschließlich der Erarbeitung des Digitalisierungskonzepts und Erstellung des Digitalisierungsberichts;
@@ -173,6 +175,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 - 10. Wahrnehmung der Aufgaben in Verfahren nach dem KartellG und dem WettbewerbsG;
 - 11. Wahrnehmung der Aufgaben nach dem Verbraucherbehörden-Kooperationsgesetz;
 - 12. Wahrnehmung der behördlichen Aufgaben nach dem FERG;
+- 12a. Wahrnehmung der behördlichen Aufgaben zum Schutz Minderjähriger (§ 39 AMDG) einschließlich der Erstellung der Stellungnahme nach § 39 Abs. 5 und der Verordnungserlassung nach § 39 Abs. 6);
 - 13. Rechtsaufsicht über den Österreichischen Rundfunk und seine Tochtergesellschaften nach Maßgabe des ORF-Gesetzes mit Ausnahme der Bestimmungen zur kommerziellen Kommunikation (3. Abschnitt des ORFG, die werberechtlichen Bestimmungen der §§ 9 bis 9b und des § 18 sowie des § 31 Abs. 19 erster bis fünfter Satz ORF-G), insbesondere
   - a) Verfahren betreffend die Einhaltung der Programmgrundsätze und des Objektivitätsgebots;
   - b) Angelegenheiten des Unternehmensgegenstandes und der Erfüllung der gesetzlichen Aufträge;
@@ -232,7 +235,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (5) Dem Aufsichtsrat der RTR-GmbH haben je ein fachkundiger Vertreter des Bundeskanzleramtes und des Bundesministeriums für Verkehr, Innovation und Technologie sowie je ein vom Bundeskanzler und ein vom Bundesminister für Verkehr, Innovation und Technologie bestelltes weiteres Mitglied anzugehören. Ferner gehören jeweils ein von der Vollversammlung der KommAustria und ein von der Telekom-Control-Kommission bestimmtes Mitglied dem Aufsichtsrat an.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40182045","since":"2016-07-01","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 17","id":"NOR40229155","since":"2020-12-24","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Aufgaben der RTR-GmbH**
 § 17. (1) Die RTR-GmbH bildet den Geschäftsapparat der KommAustria im Bereich der elektronischen Audiomedien und elektronischen audiovisuellen Medien und der Förderungsverwaltung für Medien. Dabei unterstützt sie die KommAustria unter deren fachlicher Leitung und Weisung bei der Erfüllung der der KommAustria gesetzlich übertragenen Aufgaben und Ziele (§ 2). Die Tätigkeit der RTR-GmbH umfasst insbesondere:
@@ -250,6 +253,10 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 - 3. Verwaltung und Vergabe der Mittel aus dem Fonds zur Förderung des nichtkommerziellen Rundfunks;
 - 4. Verwaltung und Vergabe der Mittel aus dem Fonds zur Förderung des privaten Rundfunks.
 Die Finanzierung des bei den Tätigkeiten nach Z 1 bis 4 entstehenden Sach- und Personalaufwands erfolgt ausschließlich aus den Mitteln der jeweiligen Fonds.
+(6a) Die RTRGmbH hat ferner unter der Verantwortung des Geschäftsführers für den Fachbereich Medien folgende Aufgaben eigenständig wahrzunehmen:
+- 1. Servicestelle für Initiativen und Informationsangebote im Bereich der Medienkompetenz;
+- 2. Servicestelle für Beschwerden und Informationsangebote zum Thema Barrierefreiheit audiovisueller Mediendienste;
+- 3. Schlichtungsstelle nach dem 9b. Abschnitt des AMDG.
 (7) Die RTR-GmbH hat unter der gemeinsamen Verantwortung der beiden Geschäftsführer die Aufgabe des Aufbaus und der Führung eines Kompetenzzentrums gemäß § 20.
 
 ## § 17a
@@ -330,10 +337,10 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begr
 (6) Die Geschäftsführer haben dem Aufsichtsrat jährlich eine nach Fachbereichen getrennte und hinsichtlich der Tätigkeiten nach Abs. 4 gemeinsame Jahresplanung für die im Rahmen des Kompetenzzentrums durchzuführenden Tätigkeiten zur Genehmigung vorzulegen. Diese ist vom Aufsichtsrat insbesondere auf die Einhaltung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu prüfen. Die Geschäftsführer haben dem Aufsichtsrat regelmäßig über die Durchführung der Tätigkeiten im Rahmen des Kompetenzzentrums zu berichten.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40119386","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 21","id":"NOR40229158","since":"2020-12-24","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **3. Abschnitt**
-**Förderungen**
+**Förderungen und Selbstkontrolle**
 **Digitalisierungsfonds, Ziele, Aufbringung der Mittel**
 § 21. (1) Zur Förderung digitaler Übertragungstechniken und digitaler Anwendungen auf Basis europäischer Standards in Zusammenhang mit Rundfunkprogrammen sind der RTR-GmbH jährlich 0,5 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG per 30. Jänner zu überweisen. Die Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Digitalisierungsfonds“ nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe der folgenden Bestimmungen zu verwalten.
 (2) Die RTR-GmbH hat die Bücher in Bezug auf die Aufgaben nach den Bestimmungen des Abs. 1 und der §§ 22 bis 25 in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der Gesellschaft dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen.
@@ -442,12 +449,12 @@ Die Förderung ist hinsichtlich der Z 1 mit 80 %, hinsichtlich der Z 2 und 3 mit
 (3) Aus den Mitteln des Fonds können nur nichtkommerzielle Hörfunkveranstalter nach dem PrR-G und nichtkommerzielle Fernsehveranstalter nach dem AMD-G, die audiovisuelle Rundfunkprogramme im Sinne des Artikels I Abs. 1 des Bundesverfassungsgesetzes über die Sicherung der Unabhängigkeit des Rundfunks veranstalten (Veranstalter), gefördert werden, ebenso nichtkommerzielle Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Rundfunkprogramm ausstrahlen. Nichtkommerzielle Veranstalter sind solche, die nicht auf Gewinn ausgerichtet sind und deren Programm keine Werbung beinhaltet und die einen offenen Zugang der Allgemeinheit zur Gestaltung von Sendungen ihres Programms gewährleisten. Von der Förderung ausgeschlossen sind nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 AMD-G oder § 8 Z 4 PrR-G ausgeschlossen wären. Im Rahmen der Ausbildungsförderung können auch Rechtsträger von Veranstaltern gefördert werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40214448","since":"2019-06-01","amended_by":"BGBl. I Nr. 47/2019"} -->
+<!-- {"label":"§ 30","id":"NOR40229161","since":"2020-12-24","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **Fonds zur Förderung des privaten Rundfunks**
-§ 30. (1) Zur Förderung der Vielfalt der privaten Rundfunkprogramme und ihrer Inhalte sind der RTR-GmbH jährlich 20 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu überweisen, wobei 50 vH der Mittel per 30. Jänner und jeweils 25 vH der Mittel per 30. Juni und per 30. Dezember zu überweisen sind. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Fonds zur Förderung des privaten Rundfunks“ („Privatrundfunkfonds“) nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe dieser Bestimmung und der hierzu erlassenen Richtlinien zu verwenden.
+§ 30. (1) Zur Förderung der Vielfalt der privaten Rundfunkprogramme und ihrer Inhalte sind der RTR-GmbH jährlich 20 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu überweisen, wobei 50 vH der Mittel per 30. Jänner und jeweils 25 vH der Mittel per 30. Juni und per 30. Dezember zu überweisen sind. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Fonds zur Förderung des privaten Rundfunks“ („Privatrundfunkfonds“) nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Medien nach Maßgabe dieser Bestimmung und der hierzu erlassenen Richtlinien zu verwenden.
 (2) Die Mittel dienen der Förderung des österreichischen dualen Rundfunksystems, der Vielfalt des privaten, hierbei auch des lokalen und regionalen Programmangebots innerhalb der österreichischen Medienlandschaft sowie der Unterstützung der Erbringung eines vielfältigen und hochwertigen Programmangebots, welches insbesondere einen Beitrag zur Förderung der österreichischen Kultur, des österreichischen und europäischen Bewusstseins sowie der Information und Bildung und im Wege des Fernsehens auch zur Förderung der Medienkompetenz der Bevölkerung leistet. § 29 Abs. 2 zweiter Satz ist anzuwenden.
-(3) Aus den Mitteln des Privatrundfunkfonds können Hörfunkveranstalter nach dem PrR-G und Fernsehveranstalter nach dem AMD-G, die audiovisuelle Rundfunkprogramme im Sinne des Artikels I Abs. 1 des Bundesverfassungsgesetzes über die Sicherung der Unabhängigkeit des Rundfunks veranstalten (Veranstalter), gefördert werden, ebenso Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Rundfunkprogramm ausstrahlen. Von der Förderung ausgeschlossen sind Veranstalter im Sinne des § 29 Abs. 3 sowie nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 AMD-G oder § 8 Z 4 PrR-G ausgeschlossen wären. Im Rahmen der Ausbildungsförderung können auch Rechtsträger von Veranstaltern gefördert werden.
+(3) Aus den Mitteln des Privatrundfunkfonds können Hörfunkveranstalter nach dem PrR-G und Fernsehveranstalter nach dem AMD-G, die audiovisuelle Rundfunkprogramme im Sinne des Artikels I Abs. 1 des Bundesverfassungsgesetzes über die Sicherung der Unabhängigkeit des Rundfunks veranstalten (Veranstalter), sofern sie über eine Zulassung nach dem PrRG oder dem AMDG verfügen oder in einem Verzeichnis nach § 6a Abs. 4 PrRG oder § 3 Abs. 8 AMDG geführt werden, gefördert werden, ebenso Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Rundfunkprogramm ausstrahlen. Von der Förderung ausgeschlossen sind Veranstalter im Sinne des § 29 Abs. 3 sowie nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 AMD-G oder § 8 Z 4 PrR-G ausgeschlossen wären. Im Rahmen der Ausbildungsförderung können auch Rechtsträger von Veranstaltern gefördert werden.
 (4) Die Förderung in Bezug auf Programme und Sendungen,
 - 1. die Teleshopping- und Eigenwerbeprogramme im Sinne des § 45 AMD-G darstellen, oder
 - 2. die nicht im Sinne von § 3 Abs. 4 FERG frei zugänglich sind, oder
@@ -639,9 +646,9 @@ ist nicht zulässig.
 (8) Die Regulierungsbehörde kann die Akteneinsicht auch elektronisch gewähren.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40150516","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
+<!-- {"label":"§ 41","id":"NOR40229165","since":"2020-12-24","amended_by":"BGBl. I Nr. 150/2020"} -->
 
-**Verwaltungsstrafen**
+**Durchsetzung von Verpflichtungen**
 § 41. Wer der Verpflichtung zur Erteilung von Auskünften und zur Gewährung der Einschau in Aufzeichnungen und Bücher trotz Aufforderung nicht nachkommt, begeht eine Verwaltungsübertretung und ist, so weit es sich bei dem Unternehmen um einen Rundfunkveranstalter oder Mediendiensteanbieter handelt, von der KommAustria, so weit es sich bei dem Unternehmen um einen Anbieter von Telekommunikationsdiensten handelt, von der Telekom-Control-Kommission mit Geldstrafe bis zu 58 000 Euro zu bestrafen. Die Strafgelder fließen dem Bund zu.
 
 ## § 42
@@ -658,7 +665,7 @@ ist nicht zulässig.
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40222602","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 44","id":"NOR40229260","since":"2020-12-24","amended_by":"BGBl. I Nr. 151/2020"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -694,7 +701,7 @@ entfallen.
 (23) § 9 Abs. 1a und § 10 Abs. 5a, § 28 Abs. 5a und § 32 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40229957","since":"2020-04-05","amended_by":"BGBl. I Nr. 10/2021"} -->
+<!-- {"label":"§ 45","id":"NOR40229956","since":"2020-12-24","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 **Übergangsbestimmung**
 § 45. (1) Für den Zeitraum vom 20. August 2003 bis zum 31. Dezember 2004 sind der durch die Erfüllung von in § 5a Abs. 1 Z 1 und 2 und in § 5a Abs. 6 in Verbindung mit § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 genannten Aufgaben entstandene Aufwand der RTR-GmbH für den Fachbereich Rundfunk sowie der in diesem Zeitraum durch die Erfüllung von in § 2 Abs. 1 Z 1, 2 und Z 4 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 genannten Aufgaben entstandene Aufwand der KommAustria (§ 10a Abs. 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005) einerseits durch Finanzierungsbeiträge von in Österreich niedergelassenen Rundfunkveranstaltern (Beitragspflichtige) und andererseits durch Mittel aus dem Bundeshaushalt im Verhältnis 75:25 mit der Maßgabe zu bestreiten, dass Unternehmen, deren Umsatz im Jahr 2004 den Betrag von 45000 Euro unterschritten hat, nicht zur Leistung des Finanzierungsbeitrages heranzuziehen und ihre Umsätze im Jahr 2004 nicht bei der Berechnung des branchenspezifischen Gesamtumsatzes zu berücksichtigen sind.
