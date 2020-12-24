@@ -311,12 +311,13 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 (2) Den Sicherheitsbehörden obliegt das Aufsuchen von Gegenständen, die einem Menschen durch einen gefährlichen Angriff gegen das Vermögen entzogen worden sind oder die für die Klärung eines gefährlichen Angriffes (§ 22 Abs. 3) benötigt werden (Sachenfahndung).
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40202109","since":"2018-05-25","amended_by":"BGBl. I Nr. 29/2018"} -->
+<!-- {"label":"§ 25","id":"NOR40229126","since":"2020-12-24","amended_by":"BGBl. I Nr. 144/2020"} -->
 
 **Sicherheitspolizeiliche Beratung**
 § 25. (1) Den Sicherheitsbehörden obliegt zur Vorbeugung gefährlicher Angriffe gegen Leben, Gesundheit und Vermögen von Menschen die Förderung der Bereitschaft und Fähigkeit des Einzelnen, sich über eine Bedrohung seiner Rechtsgüter Kenntnis zu verschaffen und Angriffen entsprechend vorzubeugen. Zu diesem Zweck können die Sicherheitsbehörden Plattformen auf regionaler Ebene unter Beiziehung von Menschen, die an der Erfüllung von Aufgaben im öffentlichen Interesse mitwirken, einrichten, in deren Rahmen erforderliche Maßnahmen erarbeitet und koordiniert werden (Sicherheitsforen).
 (2) Darüber hinaus obliegt es den Sicherheitsbehörden, Vorhaben, die der Vorbeugung gefährlicher Angriffe auf Leben, Gesundheit oder Vermögen von Menschen dienen, zu fördern.
 (3) Der Bundesminister für Inneres ist ermächtigt, bewährte geeignete Opferschutzeinrichtungen vertraglich damit zu beauftragen, Menschen, die von Gewalt einschließlich beharrlicher Verfolgung (§ 107a StGB) bedroht sind, zum Zwecke ihrer Beratung und immateriellen Unterstützung anzusprechen (Interventionsstellen). Sofern eine solche Opferschutzeinrichtung überwiegend der Beratung und Unterstützung von Frauen dient, ist der Vertrag gemeinsam mit dem Bundesminister für Gesundheit und Frauen abzuschließen, sofern eine solche Einrichtung überwiegend der Beratung und Unterstützung von Kindern dient, gemeinsam mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz.
+(4) Der Bundesminister für Inneres ist ermächtigt, bewährte geeignete Einrichtungen für opferschutzorientierte Täterarbeit vertraglich damit zu beauftragen, Gefährder gemäß § 38a Abs. 8 zu beraten (Beratungsstellen für Gewaltprävention). Die Beratung dient der Hinwirkung auf die Abstandnahme von Gewaltanwendung im Umgang mit Menschen und soll mindestens sechs Beratungsstunden umfassen (Gewaltpräventionsberatung).
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12063328","since":"1993-05-01"} -->
@@ -902,13 +903,13 @@ sowie tat- und fallbezogene Informationen und Verwaltungsdaten verarbeiten.
 - 2. Maßnahmen zur Gewährleistung der nachträglichen Feststellbarkeit des Zuganges zu solchen Informationen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40217791","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 56","id":"NOR40229128","since":"2020-12-24","amended_by":"BGBl. I Nr. 144/2020"} -->
 
 **Zulässigkeit der Übermittlung**
 § 56. (1) Die Sicherheitsbehörden dürfen personenbezogene Daten nur übermitteln
 - 1. wenn der Betroffene in die Übermittlung – bei besonderen Kategorien personenbezogener Daten (§ 39 DSG) ausdrücklich – eingewilligt hat, wobei ein Widerruf jederzeit möglich ist und die Unzulässigkeit der weiteren Verarbeitung der Daten bewirkt;
 - 2. inländischen Behörden, soweit dies ausdrücklich gesetzlich vorgesehen ist oder für den Empfänger eine wesentliche Voraussetzung zur Wahrnehmung einer ihm gesetzlich übertragenen Aufgabe bildet;
-- 3. an Interventionsstellen (§ 25 Abs. 3) sowie Gewaltpräventionszentren (§ 25 Abs. 4), soweit dies zum Schutz gefährdeter Menschen oder zur Gewaltpräventionsberatung erforderlich ist, wobei nur die Dokumentation (§ 38a Abs. 6) und die darin enthaltenen personenbezogenen Daten zu übermitteln sind;
+- 3. an Interventionsstellen (§ 25 Abs. 3) sowie Beratungsstellen für Gewaltprävention (§ 25 Abs. 4), soweit dies zum Schutz gefährdeter Menschen oder zur Gewaltpräventionsberatung erforderlich ist, wobei nur die Dokumentation (§ 38a Abs. 6) und die darin enthaltenen personenbezogenen Daten zu übermitteln sind;
 - 3a. an den Österreichischen Fußballbund sowie die Österreichische Fußball-Bundesliga zur Prüfung und Veranlassung eines Sportstättenbetretungsverbotes, wenn der Betroffene einen gefährlichen Angriff gegen Leben, Gesundheit oder Eigentum unter Anwendung von Gewalt, nach dem Verbotsgesetz oder § 283 StGB im Zusammenhang mit einer Fußballsportgroßveranstaltung begangen hat. Dazu sind ausschließlich Namen, Geburtsdatum, Wohnanschrift, Angaben zum Grund und die maßgeblichen Umstände des Einschreitens und gegebenenfalls Informationen über den Ausgang des Strafverfahrens sowie auf begründete Nachfrage vorhandene Bilddaten des Betroffenen zu übermitteln;
 - 4. an einen Menschen, dessen Rechtsgut durch einen gefährlichen Angriff bedroht ist, soweit dies für seine Kenntnis von Art und Umfang der Bedrohung erforderlich ist (§ 22 Abs. 4);
 - 5. wenn lebenswichtige Interessen eines Menschen die Übermittlung erfordern;
@@ -1422,7 +1423,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (3) Der Verpflichtete gemäß Abs. 2 hat die örtlich zuständige Sicherheitsbehörde zu informieren, sobald die Bildaufnahme an öffentlichen Orten dauerhaft beendet wird.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40217794","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 94","id":"NOR40229131","since":"2020-12-24","amended_by":"BGBl. I Nr. 144/2020"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1473,7 +1474,10 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (44) Die §§ 84 Abs. 1 und 93a samt Überschrift sowie der Eintrag im Inhaltsverzeichnis zu § 93a in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2018 treten mit 1. März 2019 in Kraft.
 (45) § 24 Abs. 1 Z 3 sowie § 57 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (46) Die §§ 36b samt Überschrift, 38 Abs. 1a, 54 Abs. 7a, 81 Abs. 1a, 84 Abs. 1, 91 Abs. 2 (Anm.: richtig: 91c Abs. 2) und 94 Abs. 44 sowie der Eintrag im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2018 treten mit Ablauf des Tages der Kundmachung in Kraft.
-(47) Die §§ 22 Abs. 2, 35 Abs. 1 Z 8, 38a Abs. 1 bis 7 sowie Abs. 9 bis 12 samt Überschrift, 56 Abs. 1 Z 3 hinsichtlich der Interventionsstellen (§ 25 Abs. 3), Z 8 und 9, 58c Abs. 3, 84 Abs. 1, Abs. 1a, Abs. 1b Z 1 und 2 sowie Abs. 2 und 98 Abs. 2 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019 treten mit 1. Jänner 2020 in Kraft. Die §§ 25 Abs. 4, 38a Abs 8, 56 Abs. 1 Z 3 hinsichtlich der Gewaltpräventionszentren (§ 25 Abs. 4) und 84 Abs. 1b Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019 treten mit 1. Jänner 2021 in Kraft. § 97 Abs. 4 tritt mit Ablauf des 31. Dezember 2019 außer Kraft.
+(47) Die §§ 22 Abs. 2, 35 Abs. 1 Z 8, 38a Abs. 1 bis 7 sowie Abs. 9 bis 12 samt Überschrift, 56 Abs. 1 Z 3 hinsichtlich der Interventionsstellen (§ 25 Abs. 3), Z 8 und 9, 58c Abs. 3, 84 Abs. 1, Abs. 1a, Abs. 1b Z 1 und 2 sowie Abs. 2 und 98 Abs. 2 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019 treten mit 1. Jänner 2020 in Kraft. Die §§ 25 Abs. 4, 38a Abs 8, 56 Abs. 1 Z 3 hinsichtlich der Gewaltpräventionszentren (§ 25 Abs. 4) und 84 Abs. 1b Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019 treten mit 1. September 2021 in Kraft. § 97 Abs. 4 tritt mit Ablauf des 31. Dezember 2019 außer Kraft.
+(48) § 38a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2020 tritt mit 1. September 2021 in Kraft.
+(49) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 144/2020 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das Gewaltschutzgesetz 2019, BGBl. I Nr. 105/2019, erhalten würde.
+(50) Der Bundesminister für Inneres hat bis 30. August 2022 die durch das Gewaltschutzgesetz 2019 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2020 in diesem Bundesgesetz eingeführten Maßnahmen unter Einbeziehung der bestehenden Interventionsstellen, Gewaltschutzeinrichtungen und Beratungsstellen für Gewaltprävention zu evaluieren.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
