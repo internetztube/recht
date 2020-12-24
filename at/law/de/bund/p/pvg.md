@@ -150,7 +150,7 @@ bei der Anordnung von mehr als zwölf Überstunden für eine Bedienstete oder ei
 - f) die gewährten Belohnungen und Leistungsprämien;
 - g) die beabsichtigte Ausschreibung einer Funktion oder eines Arbeitsplatzes nach § 5 des Ausschreibungsgesetzes 1989 (AusG), BGBl. Nr. 85, sowie der Wortlaut der Ausschreibung;
 - h) die Verständigung von einer Ausschreibung nach § 23 AusG oder einer sonstigen Ausschreibung, mit der eine Aufnahme in den Bundesdienst herbeigeführt werden soll und die nicht von der lit. g erfasst ist, in Form einer Kopie des Ausschreibungstextes;
-- i) in jedem Kalenderjahr einmal das Personalverzeichnis oder die mit Hilfe automatisierter Verfahren aufgezeichneten Daten der Bediensteten im Umfang der im Personalverzeichnis enthaltenen Daten, soweit technisch möglich in Form eines elektronischen Datensatzes.
+- i) halbjährlich das Personalverzeichnis oder die mit Hilfe automatisierter Verfahren aufgezeichneten Daten der Bediensteten im Umfang der im Personalverzeichnis enthaltenen Daten, soweit technisch möglich in Form eines elektronischen Datensatzes.
 - j) die Bediensteten, die sich zur Leistung von über die zulässige Wochendienstzeit hinausgehenden längeren Diensten bereit erklärt haben;
 - k) die Verständigung vom Angebot eines Ersatzarbeitsplatzes bei einer wegen Bedarfsmangels möglichen Kündigung;
 - l) die beabsichtigte Ausgliederung, Auflassung oder Zusammenlegung von Dienststellen oder die beabsichtigte Auflassung von Arbeitsplätzen;
