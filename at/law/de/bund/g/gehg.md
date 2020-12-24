@@ -140,12 +140,19 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 (5) Die Hemmung nach Abs. 1 Z 5 tritt nicht ein, wenn die Freiheitsstrafe durch Anhaltung im elektronisch überwachten Hausarrest nach dem Fünften Abschnitt des Strafvollzugsgesetzes (STVG), BGBl. Nr. 144/1969, vollzogen wird.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40215744","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 12","id":"NOR40230196","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Besoldungsdienstalter**
 § 12. (1) Das Besoldungsdienstalter umfasst die Dauer der im Dienstverhältnis verbrachten für die Vorrückung wirksamen Zeiten zuzüglich der Dauer der anrechenbaren Vordienstzeiten, soweit die Dauer all dieser Zeiten das Ausmaß eines allfälligen Vorbildungsausgleichs übersteigt.
 (2) Als Vordienstzeiten auf das Besoldungsdienstalter anzurechnen sind die zurückgelegten Zeiten
 - 1. in einem Dienstverhältnis zu einer Gebietskörperschaft oder zu einem Gemeindeverband eines Mitgliedstaats des Europäischen Wirtschaftsraums, der Türkischen Republik oder der Schweizerischen Eidgenossenschaft;
+- 1a. einer gleichwertigen Berufstätigkeit oder eines gleichwertigen Verwaltungspraktikums; eine Berufstätigkeit oder ein Verwaltungspraktikum ist gleichwertig, wenn
+  - a) bei Verwendung auf einem Arbeitsplatz, für dessen Ausübung außerhalb eines öffentlichen Dienstverhältnisses eine im Inland gesetzlich geschützte Berufsbezeichnung vorgesehen ist, die rechtmäßige Ausübung der Berufstätigkeit unter dieser Berufsbezeichnung erfolgt ist oder erfolgt wäre,
+  - b) bei Verwendung als Lehrperson die Beamtin oder der Beamte als Lehrkraft an einer öffentlichen Schule oder an einer Privatschule mit Öffentlichkeitsrecht tätig war oder
+  - c) die mit der Berufstätigkeit oder dem Verwaltungspraktikum verbundenen Aufgaben
+    - aa) zu mindestens 75% den Aufgaben entsprechen, mit denen die Beamtin oder der Beamte betraut ist, und
+    - bb) für die Besorgung dieser entsprechenden Aufgaben eine Ausbildung auf gleicher fachlicher Ebene erforderlich ist;
+für den Vergleich ist der Arbeitsplatz maßgebend, mit dem die Beamtin oder der Beamte in den ersten sechs Monaten des öffentlich-rechtlichen Bundesdienstverhältnisses überwiegend betraut ist;
 - 2. in einem Dienstverhältnis zu einer Einrichtung der Europäischen Union oder zu einer zwischenstaatlichen Einrichtung, der Österreich angehört;
 - 3. in denen die Beamtin oder der Beamte aufgrund des bis 30. Juni 2016 in Geltung gestandenen Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, oder des Heeresentschädigungsgesetzes – HEG, BGBl. I Nr. 162/2015, Anspruch auf eine Beschädigten- oder Versehrtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90% hatte, sowie
 - 4. der Leistung
@@ -376,7 +383,7 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
 § 13d. Beamtinnen, die am 31. Dezember 2010 kein Dienstverhältnis zum Bund hatten, gebühren für die Zeit, während der sie nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 MSchG nicht beschäftigt werden dürfen, die Monatsbezüge in Höhe des Durchschnitts der in den letzten drei Monaten vor Eintritt des Beschäftigungsverbotes gebührenden Monatsbezüge. Sofern das Dienstverhältnis zum Zeitpunkt des Eintrittes des Beschäftigungsverbots gemäß MSchG karenziert ist, ist der Durchschnitt der letzten drei Monate vor Antritt der Karenz maßgebend.
 
 ## § 13e
-<!-- {"label":"§ 13e","id":"NOR40220158","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 13e","id":"NOR40230199","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Ansprüche bei Ausscheiden aus dem Dienst (Urlaubsersatzleistung)**
 § 13e. (1) Der Beamtin oder dem Beamten gebührt anlässlich des Ausscheidens aus dem Dienststand oder aus dem Dienstverhältnis eine Ersatzleistung für den noch nicht verbrauchten Erholungsurlaub, wenn sie oder er nicht unmittelbar in ein anderes Dienstverhältnis zum Bund übernommen wird (Urlaubsersatzleistung).
@@ -404,7 +411,7 @@ Samstage sind nur dann abzuziehen, wenn in der Schule oder den Schulen, an der o
 (9) Eine vor der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2016 bemessene Urlaubsersatzleistung, bei der die Beträge nach Abs. 5 Z 2 bis 4 nicht in die Bemessungsgrundlage eingerechnet wurden, ist nur auf Antrag neu zu bemessen.
 (10) Auf Antrag einer Beamtin oder eines Beamten ist ihre oder seine Urlaubsersatzleistung neuerlich zu bemessen, wenn
 - 1. über die Urlaubsersatzleistung vor 1. Jänner 2017 rechtskräftig entschieden wurde,
-- 2. aus einem der in Abs. 2 Z 1 bis 3 genannten Gründe keine Urlaubsersatzleistung zuerkannt wurde, und
+- 2. aus einem der in Abs. 2 Z 1 und 2 genannten Gründe keine Urlaubsersatzleistung zuerkannt wurde, und
 - 3. die Beamtin oder der Beamte in den zwölf Wochen vor dem Zeitpunkt des Ausscheidens aus dem Dienst zur Gänze oder teilweise durch Krankheit, Unfall oder Gebrechen an der Ausübung des Dienstes verhindert war.
 
 ## § 14
@@ -892,11 +899,11 @@ in unmittelbarer Ausübung ihrer oder seiner dienstlichen Pflichten erleidet, un
 - 3. der Beamtin oder dem Beamten dadurch Heilungskosten erwachsen oder ihre oder seine Erwerbsfähigkeit voraussichtlich durch mindestens zehn Kalendertage gemindert ist.
 
 ## § 23b
-<!-- {"label":"§ 23b","id":"NOR40212222","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 23b","id":"NOR40230215","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Vorschuss zur besonderen Hilfeleistung**
 § 23b. (1) Der Bund leistet als besondere Hilfeleistung einen Vorschuss (vorläufige Übernahme von Ansprüchen), wenn
-- 1. sich die Beamtin oder der Beamte im Zusammenhang mit einem Dienst- oder Arbeitsunfall im Sinne des § 23a Abs. 1 an einem Strafverfahren beteiligt, das nach Prüfung des Bestandes der Ansprüche mit einer rechtskräftigen Entscheidung über Ersatzansprüche der Beamtin oder des Beamten oder der Hinterbliebenen gegen den Täter abgeschlossen wird, oder
+- 1. sich die Beamtin oder der Beamte im Zusammenhang mit einem Dienst- oder Arbeitsunfall im Sinne des § 23a Z 1 an einem Strafverfahren beteiligt, das nach Prüfung des Bestandes der Ansprüche mit einer rechtskräftigen Entscheidung über Ersatzansprüche der Beamtin oder des Beamten oder der Hinterbliebenen gegen den Täter abgeschlossen wird, oder
 - 2. solche Ersatzansprüche der Beamtin oder des Beamten im Zivilrechtsweg nach Prüfung des Bestandes der Ansprüche rechtskräftig zugesprochen werden.
 (2) Ein Vorschuss nach Abs. 1 Z 1 und Z 2 ist höchstens bis zum 27-fachen Referenzbetrag gemäß § 3 Abs. 4 für Heilungskosten, Schmerzengeld sowie für jenes Einkommen, das der Beamtin oder dem Beamten wegen der erlittenen Körperverletzung oder Gesundheitsschädigung entgangen ist oder künftig entgeht, zu leisten.
 (3) Das Schmerzengeld und das Einkommen gemäß Abs. 2 umfassen auch die jeweils bis zur rechtskräftigen Entscheidung über Ersatzansprüche anfallenden Zinsen.
@@ -905,13 +912,13 @@ in unmittelbarer Ausübung ihrer oder seiner dienstlichen Pflichten erleidet, un
 (6) Die Ansprüche der Beamtin oder des Beamten gegen die Täterin oder den Täter gehen, soweit sie vom Bund bezahlt werden, durch Legalzession auf den Bund über.
 
 ## § 23c
-<!-- {"label":"§ 23c","id":"NOR40206524","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 23c","id":"NOR40230216","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Besondere Hilfeleistungen an Hinterbliebene**
 § 23c. (1) Der Bund hat eine besondere Hilfeleistung auch an Hinterbliebene zu erbringen, wenn
-- 1. eine Beamtin oder ein Beamter einen Dienst- oder Arbeitsunfall im Sinne des § 23a Abs. 1 Z 1 erleidet und
+- 1. eine Beamtin oder ein Beamter einen Dienst- oder Arbeitsunfall im Sinne des § 23a Z 1 erleidet und
 - 2. dieser Dienst- oder Arbeitsunfall den Tod der Beamtin oder des Beamten zur Folge hatte.
-(2) Hinterbliebene im Sinne der §§ 23a bis f sind die Ehegattin, der Ehegatte, die eingetragene Partnerin, der eingetragene Partner und Kinder, für die die Beamtin oder der Beamte zu sorgen hatte, wenn ihnen durch den Tod der Beamtin oder des Beamten der Unterhalt entgangen ist.
+(2) Hinterbliebene im Sinne der §§ 23a bis 23f sind die Ehegattin, der Ehegatte, die eingetragene Partnerin, der eingetragene Partner und Kinder, für die die Beamtin oder der Beamte zu sorgen hatte, wenn ihnen durch den Tod der Beamtin oder des Beamten der Unterhalt entgangen ist.
 (3) Kommen mehrere Hinterbliebene der Beamtin oder des Beamten in Betracht, ist die einmalige Geldleistung zur ungeteilten Hand zu zahlen.
 (4) Der Bund erbringt eine einmalige Geldleistung an die Hinterbliebenen in der Höhe des 45-fachen Referenzbetrages gemäß § 3 Abs. 4. Bevorschusste Bestattungskosten sind von der Höhe der einmaligen Geldleistung in Abzug zu bringen.
 (5) Der Bund hat die besondere Hilfeleistung an Beamtinnen und Beamte oder Hinterbliebene auch zu erbringen, wenn die Beamtin oder der Beamte einen Dienst- oder Arbeitsunfall im Zuge einer Ausbildung erleidet, der sie oder er sich im Hinblick auf die Notwendigkeit unterzieht, im Rahmen seines Dienstes Gefahr aufzusuchen oder im Gefahrenbereich zu verbleiben.
@@ -1862,12 +1869,12 @@ bei der Anwendung des § 12a als Beamtinnen und Beamte, die eine Hochschulbildun
 Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40220177","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 57","id":"NOR40230240","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Dienstzulagen**
 § 57. (1) Den Leitern von Unterrichtsanstalten gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Dienstzulagenstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister durch Verordnung festzusetzen.
 (2) Die Dienstzulage beträgt für Leiterinnen und Leiter
-| in der Dienst-zulagengruppe | in der Dienstzulagenstufe |
+| in der Dienstzulagengruppe | in der Dienstzulagenstufe |
 | 1 | 2 | 3 |
 | Euro |
 | a) in der Verwendungsgruppe L PH |
@@ -1921,7 +1928,7 @@ Es gebührt die jeweils höchste Dienstzulagenstufe, zumindest aber die Dienstzu
 Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung auf Leiter von Berufsschulen um jeweils 20. Soweit diese Erhöhung das Ausmaß von 15 vH übersteigt, ist sie bei der Bemessung von Dienstzulagenansprüchen für Inhaber der im § 58 Abs. 1 bis 3 (gegebenenfalls in Verbindung mit § 59 Abs. 1) und im § 59c angeführten Funktionen nicht zu berücksichtigen.
 (7) In ganztägigen Schulformen ist der Bemessung von Dienstzulagenansprüchen für Inhaber der im § 58 Abs. 1 bis 3 (gegebenenfalls in Verbindung mit § 59 Abs. 1) angeführten Funktionen jene Dienstzulagengruppe zugrunde zu legen, die sich ohne Einrechnung der Gruppen des Betreuungsteiles ergeben hätte.
 (8) Die Abs. 1 bis 7 sind auf die zu Direktoren ernannten fachlichen Leiter von Universitätsinstituten und auf die zu Direktoren ernannten Leiter von Bundeskonvikten sinngemäß anzuwenden.
-(9) Der Schulcluster-Leitung gemäß § 207o BDG 1979 gebührt eine Dienstzulage in der Höhe, wie sie gemäß Abs. 2 lit. b in Verbindung mit Abs. 2a in der Dienstzulagengruppe I in der jeweiligen Dienstzulagenstufe vorgesehen ist. Abs. 3 und 4 ist anzuwenden. Abs. 6 erster Satz ist mit der Maßgabe anzuwenden, dass bezüglich der Erhöhung der Dienstzulage um bis zu 15vH alle Merkmale heranzuziehen sind, die bei der Ermittlung der Dienstzulagen der Schulleitungen zu berücksichtigen wären. Abs. 6 zweiter Satz ist mit folgender Maßgabe anzuwenden: An die Stelle der für die Erhöhung der Dienstzulage erforderlichen Zahl von Klassen tritt die Zahl der Gruppen von jeweils 25 Schülerinnen und Schülern der jeweiligen Schule; bei der Berechnung der Zahl der Gruppen ist das Ergebnis der Division auf die nächste ganze Zahl aufzurunden; diese für jede Schule ermittelten Zahlen sind zu summieren; § 207n Abs. 3 letzter Satz BDG 1979 ist für die Ermittlung der Anzahl der Schülerinnen und Schüler anzuwenden.
+(9) Der Schulcluster-Leitung gemäß § 207o BDG 1979 gebührt eine Dienstzulage in der Höhe, wie sie gemäß Abs. 2 lit. b in Verbindung mit Abs. 2a in der Dienstzulagengruppe I in der jeweiligen Dienstzulagenstufe vorgesehen ist. Abs. 3 und 4 ist anzuwenden. Abs. 6 erster Satz ist mit der Maßgabe anzuwenden, dass bezüglich der Erhöhung der Dienstzulage um bis zu 15vH alle Merkmale heranzuziehen sind, die bei der Ermittlung der Dienstzulagen der Schulleitungen zu berücksichtigen wären. Abs. 6 ist mit folgender Maßgabe anzuwenden: An die Stelle der für die Erhöhung der Dienstzulage erforderlichen Zahl von Klassen tritt die Zahl der Gruppen von jeweils 25 Schülerinnen und Schülern der jeweiligen Schule; bei der Berechnung der Zahl der Gruppen ist das Ergebnis der Division auf die nächste ganze Zahl aufzurunden; diese für jede Schule ermittelten Zahlen sind zu summieren; § 207n Abs. 3 letzter Satz BDG 1979 ist für die Ermittlung der Anzahl der Schülerinnen und Schüler anzuwenden.
 (9a) Der Schulcluster-Leitung gemäß § 26d LDG 1984 gebührt eine Dienstzulage in der Höhe, wie sie gemäß § 106 Abs. 2 Z 9 LDG 1984 in Verbindung mit Abs. 2a vorgesehen ist, wobei Schulcluster mit mehr als 200 Schülerinnen und Schülern der Dienstzulagengruppe I sowie Schulcluster mit bis zu 200 Schülerinnen und Schülern der Dienstzulagengruppe IV zugeordnet werden. Abs. 3 und 4 ist anzuwenden. Abs. 6 zweiter Satz ist mit folgender Maßgabe anzuwenden:
 - 1. An die Stelle der für die Erhöhung der Dienstzulage erforderlichen Zahl von Klassen tritt die Zahl der Gruppen von jeweils 6,5 Schülerinnen und Schülern der Sonderschule und von je 20 Schülerinnen und Schülern der übrigen allgemein bildenden Pflichtschulen.
 - 2. Bei der Berechnung der Zahl der Gruppen ist das Ergebnis der Division auf die nächste ganze Zahl aufzurunden; diese für jede Schule ermittelten Zahlen sind zu summieren.
@@ -2095,7 +2102,7 @@ Bei der Verwendung mehrerer Lehrer in derselben Klasse gebührt die Dienstzulage
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59b
-<!-- {"label":"§ 59b","id":"NOR40230244","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 59b","id":"NOR40230327","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 59b. (1) An Polytechnischen Schulen gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache
@@ -4147,6 +4154,15 @@ solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. D
 (6) Abweichend von § 20b Abs. 1 gebührt der Fahrtkostenzuschuss in jenen Fällen, in denen eine Aufrollung gemäß § 124b Z 242 letzter Satz EStG 1988 in Verbindung mit § 77 Abs. 3 EStG 1988 erfolgt ist, ab dem Tag, an dem das Pendlerpauschale vom Dienstgeber auf Grund einer Erklärung der Beamtin oder des Beamten berücksichtigt worden ist, frühestens ab dem 1. Jänner 2013.
 (7) Abweichend von § 20b Abs. 1 gebührt der Fahrtkostenzuschuss ab dem Zeitpunkt der Erfüllung der Voraussetzungen nach § 16 Abs. 1 Z 6 lit. c, d oder e EStG 1988, frühestens ab dem 1. Jänner 2013, sofern die Erklärung der Beamtin oder des Beamten oder der Einkommensteuerbescheid der Beamtin oder des Beamten bis spätestens 31. Dezember des auf das Folgejahr nachfolgenden Jahres beim Arbeitgeber eingelangt ist.
 
+## § 113j
+<!-- {"label":"§ 113j","id":"NOR40230334","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+
+**Maßnahmen betreffend die Einrichtung von Bildungsdirektionen**
+§ 113j. (1) Wurde eine Beamtin oder ein Beamter eines bisherigen Landesschulrates oder des Stadtschulrates für Wien im Zuge der Einrichtung der Bildungsdirektionen gemäß dem Bildungsdirektionen-Einrichtungsgesetz – BDEG, BGBl. I Nr. 138/2017, mit einem niedriger bewerteten Arbeitsplatz betraut oder wurde ihr oder sein Arbeitsplatz einer niedrigeren Funktionsgruppe derselben Verwendungsgruppe zugeordnet, ist § 113e mit den Maßgaben anzuwenden, dass
+- 1. abweichend von § 113e Abs. 2 der Zeitraum des möglichen Fortbezugs der bisherigen Funktionszulage spätestens nach fünf Jahren endet und
+- 2. für die Bemessung der Ergänzungszulage nach § 113e Abs. 4 an die Stelle der in § 36 Abs. 1 Z 1 bis 3 genannten Prozentsätze der Prozentsatz 100 tritt.
+(2) Ansprüche nach Abs. 1 enden spätestens mit Ablauf des 31. Dezember 2026.
+
 ## § 115
 <!-- {"label":"§ 115","id":"NOR40220217","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
 
@@ -5681,7 +5697,7 @@ Ab der Vorrückung in die Überleitungsstufe wird eine solche Zulage für die Da
 - 3. für die Dauer des Verbleibs in der Überleitungsstufe der Vorrückungsbetrag jener Betrag ist, um den das Gehalt (einschließlich Wahrungszulage) den Überleitungsbetrag übersteigt.
 
 ## § 169f
-<!-- {"label":"§ 169f","id":"NOR40246061","since":"2019-12-28","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 169f","id":"NOR40246062","since":"2020-12-24","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Umsetzung der Richtlinie 2000/78/EG**
 § 169f. (1) Bei Beamtinnen und Beamten,
@@ -5706,7 +5722,7 @@ Abweichend von § 13b hat für Beamtinnen und Beamte nach Abs. 1, auf die Abs. 3
 (7) Vor der Neufestsetzung nach Abs. 1 und 2 ist der Beamtin oder dem Beamten das vorläufige Ergebnis der Ermittlungen aufgrund der Aktenlage mit der Aufforderung schriftlich mitzuteilen, binnen sechs Monaten allfällige weitere Zeiten geltend zu machen und die erforderlichen Nachweise zu erbringen, widrigenfalls diese nicht zu berücksichtigen sind. Diese Frist kann mit Zustimmung der Beamtin oder des Beamten verkürzt werden.
 
 ## § 169g
-<!-- {"label":"§ 169g","id":"NOR40215746","since":"2004-01-01","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 169g","id":"NOR40230313","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Vergleichsstichtag**
 § 169g. (1) Der Vergleichsstichtag wird dadurch ermittelt, dass die nach Erreichen des Mindestalters für eine Beschäftigung im Rahmen eines Systems der dualen Ausbildung nach Art. 4 Abs. 2 lit. b der Richtlinie 94/33/EG des Rates vom 22. Juni 1994 über den Jugendarbeitsschutz, in der Fassung ABl. Nr. L 216 vom 20.08.1994 S. 12, zurückgelegten Zeiten, die bei der Ermittlung des Vorrückungsstichtags voranzustellen waren oder bei Außerachtlassung der Altersgrenze von 18 Jahren voranzustellen gewesen wären, nach Maßgabe der Abs. 2 bis 6 dem Tag der Anstellung vorangestellt werden.
@@ -5723,10 +5739,10 @@ Maßgebend sind die Bestimmungen für jene Verwendungsgruppe, welcher die Beamti
   - a) zwischen dem Ablauf des 31. August jenes Kalenderjahres, in dem die Beamtin oder der Beamte die Aufnahme in die zwölfte Schulstufe erreicht hat, und
   - b) dem Ablauf des 30. Juni des nachfolgenden Kalenderjahres
 zurückgelegt wurden. Wenn die für die Beamtin oder den Beamten geltenden schulrechtlichen Vorschriften eine Regelstudiendauer von mehr als zwölf Schulstufen vorsehen, so verlängert sich der voranzustellende Zeitraum für jede weitere Schulstufe um ein Jahr;
-- 3. können sonstige Zeiten einer Tätigkeit oder eines Studiums, die nur deshalb nicht im öffentlichen Interesse vorangestellt wurden, weil sie
-  - a) das für die Verwendungsgruppe, welcher die Beamtin oder der Beamte angehört, zuvor gesetzlich vorgesehene Höchstausmaß übersteigen, oder
-  - b) vor Vollendung des 18. Lebensjahres zurückgelegt wurden,
-nach Maßgabe des § 169h Abs. 2 im öffentlichen Interesse mit Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport vorangestellt werden;
+- 3. sind mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport Zeiten einer gleichwertigen Berufstätigkeit nach § 12 Abs. 2 Z 1a zur Gänze zu berücksichtigen, die
+  - a) vor Vollendung des 18. Lebensjahres zurückgelegt wurden oder
+  - b) nach Vollendung des 18. Lebensjahres zurückgelegt wurden, wenn für die Voranstellung von sonstigen Zeiten im öffentlichen Interesse nach § 12 Abs. 3 in der damals geltenden Fassung eine Höchstgrenze gesetzlich vorgesehen war.
+Bei der Bemessung eines allfälligen Überstellungsverlusts gelten diese Zeiten als Zeiten in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft;
 - 4. sind sonstige Zeiten, die bis zum Höchstausmaß von drei Jahren zur Hälfte zu berücksichtigen sind, bis zum Höchstausmaß von sieben Jahren zur Hälfte zu berücksichtigen;
 - 5. sind Zeiten in einem Ausbildungsverhältnis zu einer inländischen Gebietskörperschaft als Lehrling nur dann voranzustellen, wenn die Beamtin oder der Beamte nach dem 31. März 2000 ins Dienstverhältnis eingetreten ist;
 - 6. sind Zeiten einer Tätigkeit als Wissenschaftlicher (Künstlerischer) Mitarbeiter (in Ausbildung) gemäß § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974, nur dann voranzustellen, wenn die Beamtin oder der Beamte nach dem 30. September 2001 ins Dienstverhältnis eingetreten ist.
@@ -5735,22 +5751,15 @@ nach Maßgabe des § 169h Abs. 2 im öffentlichen Interesse mit Zustimmung der B
 (6) Soweit die Abs. 3 bis 5 keine abweichenden Regelungen vorsehen, ist bei der Voranstellung von Zeiten von entschiedener Sache hinsichtlich der nach Vollendung des 18. Lebensjahres zurückgelegten Zeiten auszugehen, wenn diese bereits bei der Festsetzung des Vorrückungsstichtags (§ 169f Abs. 4 letzter Satz) nach den Bestimmungen gemäß Abs. 2 Z 1 bis 5 oder nach früher geltenden Fassungen dieser Bestimmungen zur Gänze vorangestellt oder nicht vorangestellt wurden.
 
 ## § 169h
-<!-- {"label":"§ 169h","id":"NOR40215747","since":"2004-01-01","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 169h","id":"NOR40230314","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Freizügigkeit der Arbeitnehmerinnen und Arbeitnehmer**
 § 169h. (1) Bei Beamtinnen und Beamten,
-- 1. deren erstmalige Festsetzung des Vorrückungsstichtags unter Berücksichtigung der Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, erfolgt ist, und
-- 2. bei denen Zeiten einer Tätigkeit oder eines Studiums nur deshalb nicht im öffentlichen Interesse vorangestellt wurden, weil sie das für die Verwendungsgruppe, welcher die Beamtin oder der Beamte im Zeitpunkt der Festsetzung nach Z 1 angehörte, zuvor gesetzlich vorgesehene Höchstausmaß übersteigen,
-kann auf Antrag das Besoldungsdienstalter mit Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport nach Maßgabe des Abs. 2 im öffentlichen Interesse um Zeiten einer Tätigkeit oder eines Studiums erhöht werden.
-(2) Ein öffentliches Interesse liegt vor, soweit
-- 1. die für den Arbeitsplatz erforderlichen Kenntnisse und Fähigkeiten nicht im Rahmen einer vom Dienstgeber vorgesehenen Aus- oder Fortbildung vermittelt werden oder
-- 2. die Besorgung der mit dem Arbeitsplatz verbundenen Aufgaben für die Dauer der vom Dienstgeber vorgesehenen Aus- oder Fortbildung nicht in vollem Umfang gewährleistet wäre
-und ein wichtiges Interesse an der Anstellung einer Person mit den erforderlichen Kenntnissen und Fähigkeiten besteht. Die Anrechnung erfolgt nach Maßgabe der für eine uneingeschränkte Verwendbarkeit auf dem zugewiesenen Arbeitsplatz unter Bedachtnahme auf die Kriterien des § 137 Abs. 3 Z 1 bis 3 BDG 1979 erforderlichen Verwendungszeit. Maßgebend ist die Verwendung in den ersten sechs Monaten des öffentlich-rechtlichen Bundesdienstverhältnisses.
-(3) Bei Beamtinnen und Beamten, deren anrechenbare Vordienstzeiten nach § 12 Abs. 5 in einer ab dem 12. Februar 2015 geltenden Fassung festgestellt wurden, sind zusätzliche Zeiten nach § 12 Abs. 3 auf Antrag anrechenbar, wenn diese bisher nur deshalb nicht angerechnet wurden, weil sie das zuvor gesetzlich vorgesehene Höchstausmaß von zehn Jahren übersteigen.
-(4) Die Voranstellung oder Anrechnung von Zeiten nach Abs. 1 oder 3
-- 1. ist nicht zulässig, wenn derselbe Zeitraum bereits bei der Festsetzung des Vorrückungsstichtags zur Gänze vorangestellt oder bei der Feststellung der auf das Besoldungsdienstalter anzurechnenden Vordienstzeiten zur Gänze angerechnet wurde und
-- 2. erfolgt nur zur Hälfte, wenn derselbe Zeitraum bereits bei der Festsetzung des Vorrückungsstichtags zur Hälfte berücksichtigt wurde.
-Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten nach den Bestimmungen über den Vorrückungsstichtag von einem Verlust wie im Fall einer Überstellung betroffen gewesen wären.
+- 1. deren erstmalige Festsetzung des Vorrückungsstichtags unter Berücksichtigung der Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, erfolgt ist, oder
+- 2. deren auf das Besoldungsdienstalter anrechenbare Vordienstzeiten nach § 12 Abs. 5 in einer ab dem 12. Februar 2015 geltenden Fassung festgestellt wurden,
+ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport auf Antrag das Besoldungsdienstalter in jenem Ausmaß um die Zeiten einer gleichwertigen Berufstätigkeit nach § 12 Abs. 2 Z 1a bescheidmäßig zu erhöhen, in dem diese Zeiten bei der Festsetzung nach Z 1 oder der Feststellung nach Z 2 nicht zur Gänze berücksichtigt wurden.
+(Anm.: Abs. 2 und 3 aufgehoben durch Art. 2 Z 32, BGBl. I Nr. 153/2020)
+(4) Die Erhöhung des Besoldungsdienstalters um Zeiten nach Abs. 1 ist nicht zulässig, soweit diese Zeiten nach den Bestimmungen über den Vorrückungsstichtag von einem Verlust wie im Fall einer Überstellung oder nach den Bestimmungen über das Besoldungsdienstalter von einem Vorbildungsausgleich betroffen gewesen wären. Bei der Bemessung eines allfälligen Überstellungsverlusts gelten diese Zeiten als Zeiten in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft.
 (5) Bei allfälligen Nachzahlungen wird der Zeitraum vom 8. Mai 2019 bis zum Ablauf des Tages der Kundmachung der 2. Dienstrechts-Novelle 2019, BGBl. I Nr. 58/2019, nicht in die Verjährungsfrist nach § 13b Abs. 1 eingerechnet.
 
 ## § 170
@@ -5805,7 +5814,7 @@ mit 1. Jänner 2020 um 2,25 v.H., mindestens jedoch um 50,0 € und werden sodan
 § 174a. Soweit dieses Bundesgesetz Mitwirkungsbefugnisse der Bundesregierung oder der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport bei Rechtsakten anderer Behörden vorsieht, beziehen sich diese nicht auf Rechtsakte der Bundespräsidentin oder des Bundespräsidenten, der Präsidentin oder des Präsidenten des Nationalrates, der Präsidentin oder des Präsidenten des Verfassungsgerichtshofes, der Präsidentin oder des Präsidenten des Verwaltungsgerichtshofes, der Präsidentin oder des Präsidenten des Rechnungshofes und der oder des Vorsitzenden der Volksanwaltschaft.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40223080","since":"2020-05-06","amended_by":"BGBl. I Nr. 31/2020"} -->
+<!-- {"label":"§ 175","id":"NOR40230318","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -6260,7 +6269,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 2. § 4 Abs. 1, § 17 Abs. 1 und 5 mit dem der Kundmachung folgenden Tag.
 (98) In der Fassung der 2. Dienstrechts-Novelle 2019, BGBl. I Nr. 58/2019, treten in Kraft:
 - 1. die §§ 169f bis 169h samt Überschriften mit 1. Jänner 2004;
-- 2. § 12 Abs. 2 Z 4 und der Entfall von § 169c Abs. 2a bis 2c mit 12. Februar 2015; bei Beamtinnen und Beamten, deren anrechenbare Vordienstzeiten nach § 12 Abs. 5 in einer ab dem 12. Februar 2015 geltenden Fassung festgestellt wurden, sind zusätzliche Zeiten nach § 12 Abs. 2 Z 4 auf Antrag anrechenbar, wobei auf allfällige Ansprüche auf Nachzahlungen § 13b Abs. 1 nicht anzuwenden ist;
+- 2. § 12 Abs. 2 Z 4 und der Entfall von § 169c Abs. 2a bis 2c mit 12. Februar 2015; bei Beamtinnen und Beamten, deren anrechenbare Vordienstzeiten nach § 12 Abs. 5 in einer ab dem 12. Februar 2015 geltenden Fassung festgestellt wurden, sind zusätzliche Zeiten nach § 12 Abs. 2 Z 4 auf Antrag anrechenbar, wobei bei Antragstellung bis zum Ablauf des 31. Dezember 2023 auf allfällige Ansprüche auf Nachzahlungen § 13b Abs. 1 nicht anzuwenden ist;
 - 3. § 175 Abs. 79 und der Entfall der Abs. 79a und 79b mit dem Ablauf des Tages der Kundmachung des Besoldungsrechtsanpassungsgesetzes, BGBl. I Nr. 104/2016;
 - 4. § 63 Abs. 1 mit 1. September 2019;
 - 5. § 12 Abs. 3 und 5 mit dem der Kundmachung folgenden Tag.
@@ -6272,7 +6281,20 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 5. § 12c Abs. 6, § 13e Abs. 1, 2, 4 und 8, § 61 Abs. 6, § 65 Abs. 4, Abschnitt VIa und § 175 Abs. 96 mit dem der Kundmachung folgenden Tag,
 - 6. § 169f Abs. 2 mit dem der Kundmachung folgenden Tag; über bereits eingebrachte Anträge hat die nach dem Inkrafttreten zuständige Dienstbehörde zu entscheiden, wobei die Frist nach § 73 Abs. 1 AVG mit dem Inkrafttreten unterbrochen wird.
 (100) § 61 Abs. 6 in der Fassung des 3. COVID-19-Gesetzes (Anm.: richtig 4. COVID-19-Gesetzes), BGBl. I Nr. 24/2020, tritt hinsichtlich der Wortfolge „am Dienstag nach Pfingsten sowie“ mit 28. Dezember 2019 in Kraft und mit Ablauf des 31. August 2020 außer Kraft.
-(101) § 12k samt Überschrift tritt mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 31/2020 folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(101) § 12k samt Überschrift tritt mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 31/2020 folgenden Tag in Kraft und mit Ablauf des 31. März 2021 außer Kraft. Dauert die COVID-19 Krisensituation über den 31. März 2021 hinaus an, so hat die Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport durch Verordnung den Endtermin 31. März 2021 (Anm. 1) zu verlängern, nicht jedoch über den 30. Juni 2021 hinaus.
+(102) In der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, treten in Kraft:
+- 1. § 2 Z 10, § 12a Abs. 2 Z 1 lit. h, die Überschrift zum Unterabschnitt D des Abschnitts XI, § 117a Abs. 1 und Abs. 2 in der Fassung des Art. 2 Z 1, § 117c Abs. 1 in der Fassung des Art. 2 Z 1 und Z 28 und Abs. 3 in der Fassung des Art. 2 Z 29, § 117d Abs. 1, § 117e Abs. 1 in der Fassung des Art. 2 Z 1, § 169c Abs. 7 Z 2 lit. e und § 169d Abs. 1 Z 10 mit 1. Jänner 2020,
+- 2. § 15 Abs. 2, 2a und 8, § 16a Abs. 3, § 17a Abs. 2, § 17b Abs. 4, § 18 Abs. 2, § 19a Abs. 2, § 19b Abs. 2, § 20a Abs. 2, § 20b Abs. 2, § 20d Abs. 2, § 21b Abs. 2, § 21g Abs. 3 und 4, § 21h Abs. 1, § 22a Abs. 3, Abs. 4 Z 2, Abs. 4a Z 2 und Abs. 5 Z 2, § 24 Abs. 1 und 2, § 24a Abs. 3 und 7, § 24b Abs. 7, § 25 Abs. 1, § 36b Abs. 1a, § 61 Abs. 19, § 61b Abs. 3, § 77a Abs. 1a, § 82 Abs. 3, § 94a Abs. 1a, § 112f Abs. 2, § 112h, § 113b Abs. 1, § 113c Abs. 2, § 171a und § 174a mit 29. Jänner 2020,
+- 3. § 58 Abs. 4 in der Fassung des Art. 2 Z 16 und Abs. 5 Z 1, Z 3 und Z 4, § 59 Abs. 5 Z 2, § 59a Abs. 4 Z 3 lit. a, Z 4 und Z 5, § 59b Abs. 1 in der Fassung des Art. 2 Z 18, Abs. 1a in der Fassung des Art. 2 Z 19, Abs. 2 in der Fassung des Art. 2 Z 18 und Abs. 4 in der Fassung des Art. 2 Z 20, § 60 Abs. 1 Z 1 lit. a, b und c, Z 2 lit. a, b und c sowie Abs. 3 Z 2 in der Fassung des Art 2 Z 16, § 61c Abs. 1 Z 2 in der Fassung des Art 2 Z 16 und § 63b Abs. 2 mit 1. September 2020,
+- 4. § 28 Abs. 1 und 3, § 29 Abs. 2, § 30 Abs. 1, § 31 Abs. 2, § 34 Abs. 1 und 1a, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 49 Abs. 2 und 2a, § 50 Abs. 3 und 4, § 52 Abs. 1, § 53b Abs. 1, § 54c Abs. 1 und 3, § 54d Abs. 2, § 55 Abs. 1, § 56, § 57 Abs. 2, § 58 Abs. 4 in der Fassung des Art. 2 Z 15a, Abs. 6 und 9, § 59 Abs. 2, § 59a Abs. 1 bis 3 und Abs. 5a Z 2, § 59b Abs. 1 in der Fassung des Art. 2 Z 16j, Abs. 1a in der Fassung des Art. 2 Z 19a, Abs. 2 in der Fassung des Art. 2 Z 19b, Abs. 3, Abs. 4 in der Fassung des Art. 2 Z 20a, Abs. 5 und 6, § 60 Abs. 1a, Abs. 3 in der Fassung des Art. 2 Z 24b und Abs. 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1 in der Fassung des Art. 2 Z 24h, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63 Abs. 2, § 63b Abs. 4 und 8, § 65 Abs. 1, § 66 Abs. 1, § 72, § 73 Abs. 2, § 74 Abs. 1, § 74a Abs. 1, § 75 Abs. 1 und 1a, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 86 Abs. 2, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 92 Abs. 1 und 1a, § 98 Abs. 2, § 101 Abs. 2 Z 2 bis Z 6, § 101a Abs. 5, § 109, § 110, § 111 Abs. 2, § 112 Abs. 1, § 115 Abs. 1, § 117a Abs. 2 in der Fassung des Art. 2 Z 27a, § 117b Abs. 2, § 117c Abs. 1 in der Fassung des Art. 2 Z 28a und Abs. 3 in der Fassung des Art. 2 Z 29a, § 117e Abs. 1 in der Fassung des Art. 2 Z 29b und Abs. 1a, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und Abs. 2 Z 1, § 138 Z 3, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 164 Abs. 1 und § 170a samt Überschrift mit 1. Jänner 2021,
+- 5. § 12 Abs. 3 und der Entfall des § 12 Abs. 5 letzter Satz mit 1. Jänner 2021; § 12 Abs. 3 und 5 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, ist auf Beamtinnen und Beamte anzuwenden, deren Dienstverhältnis nach dem 31. Dezember 2020 begründet wird,
+- 6. § 13d samt Überschrift mit 1. Jänner 2021; § 13d in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, ist auf Beamtinnen anzuwenden, deren erstes Beschäftigungsverbot anlässlich der jeweiligen Schwangerschaft nach dem 31. Dezember 2020 eintritt,
+- 7. § 54d Abs. 5 und 5a sowie § 59c Abs. 4 mit 1. September 2021,
+- 8. § 12 Abs. 2 Z 1a, § 13e Abs. 10 Z 2, § 23b Abs. 1 Z 1, § 23c Abs. 1 Z 1 und Abs. 2, § 57 Abs. 9, § 59b Abs. 1 Z 1 und Z 2 jeweils in der Fassung des Art. 2 Z 17, § 113j samt Überschrift, § 169f Abs. 8, § 169g Abs. 3 Z 3 und § 169h Abs. 1 und 4 sowie der Entfall von § 169h Abs. 2 und 3 mit dem der Kundmachung folgenden Tag.
+(________________
+Anm. 1: Endtermin verlängert:
+gemäß BGBl. II Nr. 136/2021 bis zum Ablauf des 31.5.2021);
+gemäß BGBl. II Nr. 238/2021 bis zum Ablauf des 30.6.2021)
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -6308,7 +6330,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 (7) Entschädigungen nach den Abs. 1 bis 6 dürfen jeweils nur für die Dauer der Durchführung des Schulversuches gewährt werden.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40220156","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"Art. 4","id":"NOR40230193","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Artikel IV**
 **(Anm.: aus BGBl. Nr. 662/1977, zu § 48 Abs. 1, BGBl. Nr. 54/1956)**
@@ -6358,6 +6380,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 (27) Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017 tritt mit 1. Jänner 2018 in Kraft.
 (28) Abs. 3 in der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018 tritt mit 1. Jänner 2019 in Kraft.
 (29) Abs. 3 in der Fassung der 3. Dienstrechts-Novelle 2019, BGBl. I Nr. 112/2019, tritt mit 1. Jänner 2020 in Kraft.
+(30) Abs. 3 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, tritt mit 1. Jänner 2021 in Kraft.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161511","since":"1988-09-01"} -->
@@ -6405,7 +6428,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 anzurechnen.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR40230194","since":"2020-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"Art. 15","id":"NOR40230320","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Artikel XV**
 **(Anm.: aus BGBl. Nr. 656/1983, zu den §§ 82a bis 82e, BGBl. Nr. 54/1956)**
