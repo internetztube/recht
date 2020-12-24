@@ -986,13 +986,13 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (4) Zwischen der Versicherungsanstalt und dem Dienstgeber kann, wenn dies der Verwaltungsvereinfachung dient, eine Vereinbarung getroffen werden, wonach der Anspruch des Dienstgebers nach Abs. 3 durch einen von der Versicherungsanstalt zu leistenden Pauschbetrag abgegolten wird. Die Vereinbarung hat auch sonstige die Kostenerstattung betreffende Fragen, wie die Fälligkeit der Pauschbeträge, die Geltungsdauer der Vereinbarung und die Auflösungsgründe zu regeln.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40161888","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 59","id":"NOR40230083","since":"2020-12-24","amended_by":"BGBl. I Nr. 158/2020"} -->
 
 **Erstattung der Kosten der Krankenbehandlung**
 § 59. (1) Nimmt der Anspruchsberechtigte nicht die Vertragspartner (§ 128) oder die eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt zur Erbringung der Sachleistungen der Krankenbehandlung (ärztliche Hilfe, Heilmittel, Heilbehelfe und Hilfsmittel) in Anspruch, so gebührt ihm der Ersatz der Kosten einer anderweitigen Krankenbehandlung in der Höhe des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner aufzuwenden gewesen wäre. Die Kosten einer Inanspruchnahme der Anstaltspflege außerhalb der allgemeinen Gebührenklasse sind nach Maßgabe der Bestimmungen der Satzung zu ersetzen. Bei der Festsetzung dieses Ersatzes ist auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen. Die Kostenerstattung ist um den Betrag zu vermindern, der vom Versicherten als Behandlungsbeitrag (§ 63 Abs. 4) bzw. als Rezeptgebühr (§ 64 Abs. 3) bei Inanspruchnahme der ärztlichen Hilfe bzw. von Heilmitteln als Sachleistung zu leisten gewesen wäre.
 (2) Die Erstattung von Kosten der Krankenbehandlung ist ausgeschlossen, wenn der Anspruchsberechtigte in demselben Versicherungsfall einen Vertragspartner oder eine eigene Einrichtung (Vertragseinrichtung) der Versicherungsanstalt in Anspruch nimmt.
 (3) Stehen eigene Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt nicht zur Verfügung, kann die nächstgelegene geeignete Einrichtung in Anspruch genommen werden. Das gleiche gilt bei im Inland eingetretenen Unfällen, plötzlichen Erkrankungen und ähnlichen Ereignissen. Die Versicherungsanstalt hat in solchen Fällen für die dem Versicherten tatsächlich erwachsenen Kosten (Arztkosten, Heilmittelkosten, Kosten der Anstaltspflege und Transportkosten) den in der Satzung festgesetzten Ersatz zu leisten; darüber hinaus können nach Maßgabe der Satzung auch die notwendigen Reise(Fahrt)kosten übernommen werden. Bei der Festsetzung des Ersatzes ist auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen. Abs. 1 letzter Satz gilt entsprechend. Für die weitere Behandlung ist, sofern der Versicherte nicht eine anderweitige Krankenbehandlung im Sinne des Abs. 1 in Anspruch nimmt, so bald wie möglich ein Vertragspartner oder eine eigene Einrichtung (Vertragseinrichtung) der Versicherungsanstalt heranzuziehen, wenn der Zustand des Erkrankten (Verletzten) dies ohne Gefahr einer Verschlimmerung zuläßt.
-(4) Für Leistungen eines approbierten Arztes (§ 44 Abs. 1 des Ärztegesetzes 1998) besteht nur dann Anspruch auf Kostenerstattung, wenn der Arzt gemäß Artikel 29 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.06.2013 S. 368 das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben.
+(4) Für Leistungen eines approbierten Arztes (§ 44 Abs. 1 des Ärztegesetzes 1998) besteht nur dann Anspruch auf Kostenerstattung, wenn der Arzt gemäß Artikel 29 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132 das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40071324","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
@@ -3147,6 +3147,12 @@ Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 105/2020**
 § 262. § 261 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2020 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
+
+## § 264
+<!-- {"label":"§ 264","id":"NOR40230088","since":"2020-12-24","amended_by":"BGBl. I Nr. 158/2020"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 158/2020**
+§ 264. Die §§ 257, 258 Abs. 2a und 3, 259 Abs. 3 bis 5 und 263 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2020 treten mit 1. Jänner 2021 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
