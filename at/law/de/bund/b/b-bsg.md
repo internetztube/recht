@@ -398,13 +398,13 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (2) Abs. 1 gilt nicht für Dienst- und Naturalwohnungen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40048791","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 30","id":"NOR40230427","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
-**Nichtraucherschutz**
-§ 30. (1) Es ist dafür zu sorgen, daß Nichtraucher vor den Einwirkungen von Tabakrauch am Arbeitsplatz geschützt sind, soweit dies nach der Art des Dienstbetriebes möglich ist.
-(2) Wenn aus dienstlichen Gründen Raucher und Nichtraucher gemeinsam in einem Büroraum oder einem vergleichbaren Raum arbeiten müssen, der nur durch Bedienstete genutzt wird, ist das Rauchen am Arbeitsplatz verboten.
-(3) Durch geeignete technische oder organisatorische Maßnahmen ist dafür zu sorgen, daß in den Aufenthaltsräumen und Bereitschaftsräumen Nichtraucher vor den Einwirkungen von Tabakrauch geschützt sind.
-(4) In Sanitätsräumen und Umkleideräumen ist das Rauchen verboten.
+**Schutz von nicht rauchenden Bediensteten**
+§ 30. (1) Der Dienstgeber hat dafür zu sorgen, dass nicht rauchende Bedienstete vor den Einwirkungen von Tabakrauch am Arbeitsplatz geschützt sind, soweit dies nach der Art des Dienstbetriebes möglich ist.
+(2) In Arbeitsstätten in Gebäuden ist das Rauchen für Bedienstete verboten, sofern nicht rauchende Bedienstete in der Arbeitsstätte beschäftigt werden.
+(3) Ist eine ausreichende Zahl von Räumlichkeiten in der Arbeitsstätte vorhanden, kann der Dienstgeber abweichend von Abs. 2 einzelne Räume einrichten, in denen das Rauchen gestattet ist, sofern es sich nicht um Arbeitsräume handelt und gewährleistet ist, dass der Tabakrauch nicht in die mit Rauchverbot belegten Bereiche der Arbeitsstätte dringt und das Rauchverbot dadurch nicht umgangen wird. Aufenthalts-, Bereitschafts-, Sanitäts- und Umkleideräume dürfen nicht als Räume für rauchende Bedienstete eingerichtet werden.
+(4) Abs. 1 bis 3 gelten auch für die Verwendung von verwandten Erzeugnissen und Wasserpfeifen im Sinn des Tabak- und Nichtraucherinnen- bzw. Nichtraucherschutzgesetzes – TNRSG, BGBl. Nr. 431/1995.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12117065","since":"1999-06-01"} -->
@@ -1455,7 +1455,7 @@ nach diesem Bundesgesetz übertragenen Tätigkeiten gilt als Dienstpflicht.
 § 105. Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze gelten als Verweisung auf die jeweils geltende Fassung, soweit in den einzelnen Verweisungen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40206031","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 107","id":"NOR40230433","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Inkrafttreten**
 § 107. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 69, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
@@ -1480,6 +1480,9 @@ nach diesem Bundesgesetz übertragenen Tätigkeiten gilt als Dienstpflicht.
 - 2. die die §§ 52a und 56 betreffenden Einträge des Inhaltsverzeichnisses, § 16 Abs. 1 Z 2 und 3, § 52a samt Überschrift, § 56 samt Überschrift, § 62, § 75 Abs. 4 Z 5 und § 78 Abs. 4 Z 5 mit 1. August 2017,
 - 3. § 63 Abs. 1 Z 2 und 4, § 73 Abs. 1 Z 3 und Abs. 2, § 76 Abs. 3, § 90, § 91 Abs. 4, § 92, § 101 Abs. 6 und § 108 Abs. 2 mit 8. Jänner 2018,
 - 4. § 10 Abs. 11, § 84 Abs. 5, § 91a samt Überschrift und § 101 Abs. 5 sowie der Entfall des den § 94 betreffenden Eintrages des Inhaltsverzeichnisses und des § 94 samt Überschrift mit dem der Kundmachung folgenden Tag.
+(15) In der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, treten in Kraft:
+- 1. § 63 Abs. 1 Z 2, § 73 Abs. 1 Z 3 und Abs. 2, § 76 Abs. 3, § 92, § 101 Abs. 6 und § 108 Abs. 2 mit 29. Jänner 2020,
+- 2. der den § 30 betreffende Eintrag im Inhaltsverzeichnis und § 30 samt Überschrift mit dem der Kundmachung folgenden Tag.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40230434","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
