@@ -101,7 +101,7 @@ Wer im Sinne dieses Bundesgesetzes als Leiterin oder Leiter der zusammengefasste
 (4) Bundesbedienstete (ausgenommen Lehrlinge des Bundes) gehören im Sinne dieses Bundesgesetzes jener Dienststelle an, der sie zur dauernden Dienstleistung zugewiesen sind. Vom Dienst befreite, enthobene, vorübergehend einer anderen Dienststelle zur Dienstleistung zugewiesene oder sonst abwesende Bundesbedienstete bleiben Angehörige dieser Dienststelle. Ein Lehrling gehört jener Dienststelle an, in der er überwiegend ausgebildet wird.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40241234","since":"2020-09-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40241244","since":"2020-12-24","amended_by":"BGBl. I Nr. 224/2021"} -->
 
 § 9. (1) Der Dienststellenausschuss ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung gemäß § 10 rechtzeitig und eingehend mit dem Dienststellenausschuss zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuss insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -280,22 +280,22 @@ innehaben, mit Ausnahme der Bediensteten der Finanzprokuratur, der Bundesfinanza
 (5) Auf die Berufung der Mitglieder des Zentralausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, dass eine Bedienstete oder ein Bediensteter, die oder der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Zentralausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Zentralausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40216070","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 14","id":"NOR40230405","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 14. (1) Aufgabe des Zentralausschusses ist es,
 - a) in Angelegenheiten im Sinne des § 9, die die Bediensteten des Ressorts betreffen, für die der Zentralausschuss errichtet ist, und die über den Wirkungsbereich der nachgeordneten Dienststellen- und Fachausschüsse hinausgehen, mitzuwirken;
 - b) Vorsorge für ein einheitliches Vorgehen der Dienststellenausschüsse (Vertrauenspersonen) zu treffen;
 - c) in den in § 10 Abs. 7 genannten Fällen tätig zu werden;
-- d) den Zentralwahlausschuss zu bestellen (§ 18 Abs. 2).
+- d) den Zentralwahlausschuss zu bestellen (§ 18 Abs. 2);
 - e) die Leiterin oder den Leiter der Zentralstelle im Falle des § 27 Abs. 4 zu beraten und ihr oder ihm zwischen dem sechsten und vierten Monat vor Ablauf einer befristeten Bestellungsdauer (§ 9 des Bundesministeriengesetzes 1986 (BMG), BGBl. Nr. 76) eine Stellungnahme darüber abzugeben, ob eine Weiterbestellung erfolgen soll;
 - f) in den Fällen der §§ 27 und 28 mitzuwirken;
-- g) bei der Erstellung von Vorschlägen für die Zuordnung von Arbeitsplätzen zu den Grundlaufbahnen und Funktionsgruppen der einzelnen Verwendungsgruppen jener Bediensteten des Ressorts, für die der Zentralausschuss errichtet ist, im Sinne des § 9 Abs. 1 mitzuwirken;
+- g) bei der Erstellung von Vorschlägen für die Zuordnung von Arbeitsplätzen zu den Grundlaufbahnen und Funktionsgruppen der einzelnen Verwendungsgruppen jener Bediensteten des Ressorts, für die der Zentralausschuss errichtet ist, im Sinne des § 9 Abs. 1 mitzuwirken.
 (Anm.: lit. h aufgehoben durch Art. 7 Z 9, BGBl. I Nr. 58/2019)
 (2) Im Falle des Abs. 1 lit. a und g ist § 10 anzuwenden.
 (3) Bei der Einführung von Kontrollmaßnahmen bezüglich des Umgangs von Bediensteten mit automatisierten Datenverarbeitungssystemen ist mit dem Zentralausschuss im Sinne des § 10 das Einvernehmen herzustellen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40216071","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 15","id":"NOR40230406","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Berufung der Mitglieder der Dienststellenausschüsse**
 § 15. (1) Die Mitglieder der Dienststellenausschüsse werden durch unmittelbare geheime Wahl auf die Dauer von fünf Jahren vom Tage der Wahl an gerechnet berufen. Die Wahl ist nach den Grundsätzen des Verhältniswahlrechtes durchzuführen.
@@ -308,13 +308,14 @@ innehaben, mit Ausnahme der Bediensteten der Finanzprokuratur, der Bundesfinanza
   - 3. a) die österreichische Staatsbürgerschaft oder
   - b) den unbeschränkten Zugang zum österreichischen Arbeitsmarkt
 besitzen.
-(5a) Im Fall des Abs. 5 Z 3 lit. b besteht die Wählbarkeit nicht für Organe, deren Wirkungsbereich zumindest eine Bedienstete oder einen Bediensteten in gemäß § 42a BDG 1979 oder § 6c Abs. 1 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, Inländerinnen oder Inländern vorbehaltener Verwendung umfasst.
+(5a) Wird eine Dienststelle durch Gesamtrechtsnachfolge des Bundes hinsichtlich einer eigenrechtsfähigen Gesellschaft oder Körperschaft neu geschaffen, so ist für das Erfordernis nach Abs. 5 Z 2 die von der oder dem Bediensteten zuvor verbrachte Zeit in jener Beschäftigung, die auf den Bund übergegangen ist, anzurechnen.
+(5b) Im Fall des Abs. 5 Z 3 lit. b besteht die Wählbarkeit nicht für Organe, deren Wirkungsbereich zumindest eine Bedienstete oder einen Bediensteten in gemäß § 42a BDG 1979 oder § 6c Abs. 1 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, Inländerinnen oder Inländern vorbehaltener Verwendung umfasst.
 (6) Vom passiven Wahlrecht sind ausgeschlossen:
 - a) die Mitglieder der Bundesregierung, die Staatssekretärinnen oder Staatssekretäre, die Präsidentin oder der Präsident des Rechnungshofes sowie die Mitglieder einer Landesregierung (des Wiener Stadtsenates),
 - b) anlässlich der Wahl der Dienststellenausschüsse die Leiterinnen oder Leiter jener Dienststellen, bei denen der Dienststellenausschuss errichtet ist, anlässlich der Wahl der Fachausschüsse die Leiter jener Dienststellen, bei denen die Fachausschüsse errichtet sind, und anlässlich der Wahl der Zentralausschüsse die Leiter jener Dienststellen, bei denen die Zentralausschüsse errichtet sind, sowie die ständigen Vertreterinnen oder Vertreter dieser Dienststellenleiterinnen oder Dienststellenleiter, weiters Bedienstete, die als Repräsentantinnen oder Repräsentanten der Dienstbehörde (des Dienstgebers) gegenüber den Dienststellenangehörigen fungieren (Personalreferentinnen oder Personalreferenten), alle diese, soweit sie maßgebenden Einfluss auf Personalangelegenheiten haben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40115501","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40230407","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Wahlausschüsse**
 § 16. (1) Vor jeder Wahl eines Dienststellenausschusses ist bei der Dienststelle ein Dienststellenwahlausschuss zu bilden.
@@ -322,7 +323,7 @@ besitzen.
 (3) Die Mitglieder des Dienststellenwahlausschusses sind vom Dienststellenausschuss zu bestellen. Bei der Bestellung der Mitglieder des Dienststellenwahlausschusses ist das Stärkeverhältnis der im Dienststellenausschuss vertretenen Wählergruppen zu berücksichtigen. Die Auswahl der zu bestellenden Bediensteten obliegt jeweils jenen Mitgliedern des Dienststellenausschusses, deren Wählergruppe zu berücksichtigen ist.
 (4) Die Mitglieder des Dienststellenwahlausschusses müssen zum Dienststellenausschuss wählbar sein. Eine Bedienstete oder ein Bediensteter darf nur einem Wahlausschuss angehören. Der Dienststellenwahlausschuss hat aus seiner Mitte die Vorsitzende oder den Vorsitzenden, deren oder dessen Stellvertreterin oder Stellvertreter und die Schriftführerin (Schriftführerinnen) oder den (die) Schriftführer zu wählen; die Bestimmung des § 22 Abs. 1 letzte drei Sätze findet sinngemäß Anwendung. Die Tätigkeit des Dienststellenwahlausschusses endet im Zeitpunkte des ersten Zusammentrittes des an seine Stelle tretenden neu bestellten Dienststellenwahlausschusses.
 (5) Jede für die Wahl des Dienststellen(Fach-, Zentral)ausschusses kandidierende Wählergruppe hat das Recht auf Entsendung einer Vertrauensperson (Wahlzeugin oder Wahlzeuge) in den Dienststellenwahlausschuss. Die Wahlzeugen müssen zum Dienststellen(Fach-, Zentral)ausschuss wählbar sein. Sie sind berechtigt, an den Sitzungen des Dienststellenwahlausschusses ohne Stimmrecht teilzunehmen.
-(6) Die Namen der Mitglieder der Wahlausschüsse sind öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststelle, bei der die Wahl stattfindet, von dem Ausschuss kundzumachen, dem die Bestellung des Wahlausschusses obliegt. § 22 Abs. 2 bis 4 findet mit der Maßgabe sinngemäße Anwendung, dass die erste Sitzung des Dienststellenwahlausschusses von seinem an Lebensjahren ältesten Mitglied, im Falle der Verhinderung oder Säumigkeit dieses Mitgliedes vom jeweils nächstältesten Mitglied, spätestens zwei Wochen nach der Bestellung des Wahlausschusses einzuberufen ist.
+(6) Die Namen der Mitglieder der Wahlausschüsse sind öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststelle, bei der die Wahl stattfindet, von dem Ausschuss kundzumachen, dem die Bestellung des Wahlausschusses obliegt. § 22 Abs. 2 bis 4 findet mit der Maßgabe sinngemäße Anwendung, dass die erste Sitzung des Dienststellenwahlausschusses von seinem an Lebensjahren ältesten Mitglied, im Falle der Verhinderung oder Säumigkeit dieses Mitgliedes vom jeweils nächstältesten Mitglied, spätestens zwei Wochen nach der Bestellung des Wahlausschusses einzuberufen ist und spätestens vier Wochen nach der Bestellung des Wahlausschusses stattzufinden hat.
 (7) Wenn es aus organisatorischen Gründen erforderlich ist, kann der Dienststellenausschuss für größere Dienststellen, vor allem für solche mit Aussenstellen, in sinngemäßer Anwendung der Abs. 1 bis 6 neben dem Dienststellenwahlausschuss auch Sprengelwahlkommissionen bestellen. § 23 Abs. 3 ist anzuwenden. Für Bundesbedienstete, die nicht an einer Dienststelle des Bundes verwendet werden und nur für die Wahl des Zentralausschusses wahlberechtigt sind, können Sprengelwahlkommissionen an der Einrichtung, der sie zur dauernden Dienstleistung zugewiesen sind, bestellt werden.
 
 ## § 17
@@ -430,14 +431,14 @@ besitzen.
 § 24b. Ist in einer Dienststelle, bei der bisher Vertrauenspersonen gewählt wurden, nunmehr gemäß § 8 Abs. 1 ein Dienststellenausschuss zu wählen, so sind die Aufgaben des Dienststellenwahlausschusses vom Dienststellenwahlausschuss bei der übergeordneten Dienststelle wahrzunehmen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40109106","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 25","id":"NOR40230412","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Rechte und Pflichten der Personalvertreterinnen oder Personalvertreter**
 § 25. (1) Die Personalvertreterinnen oder Personalvertreter sind in Ausübung ihrer Tätigkeit an keine Weisungen gebunden. Die Leiterinnen oder Leiter der Dienststellen dürfen die Personalvertreterinnen oder Personalvertreter in der Ausübung ihrer Tätigkeit nicht beschränken und sie aus diesem Grunde auch nicht benachteiligen. Die Personalvertreterinnen oder Personalvertreter dagegen haben ihre Tätigkeit möglichst ohne Beeinträchtigung des Dienstbetriebes auszuüben. Die Personalvertreterin oder der Personalvertreter darf, solange die Dienststelle, der sie oder er angehört, insbesondere bei drohender Gefahr oder in Katastrophenfällen, Sofortmaßnahmen durchzuführen hat, ihre oder seine Funktion nur insoweit ausüben, als sie oder er dadurch an der Erfüllung ihrer oder seiner Dienstpflichten nicht beeinträchtigt wird. Das Gleiche gilt für Personalvertreterinnen oder Personalvertreter, die einer Dienststelle angehören, die an einer Einsatz- oder Alarmübung des Bundesheeres teilnimmt.
 (1a) Die von einer Personalvertreterin oder einem Personalvertreter außerhalb ihrer oder seiner Dienstzeit erbrachte Personalvertretungstätigkeit gilt als Dienst, wenn sie über die übliche Betreuungstätigkeit der Personalvertretung hinausgeht und auch hinsichtlich ihrer zeitlichen Festlegung auf einer Initiative des Dienstgebers beruht.
 (2) Die Tätigkeit als Personalvertreterin oder Personalvertreter ist ein unbesoldetes Ehrenamt, das, soweit im folgenden nichts anderes bestimmt wird, neben den Berufspflichten auszuüben ist; dabei ist jedoch auf die zusätzliche Belastung aus der Tätigkeit als Personalvertreterin oder Personalvertreter Rücksicht zu nehmen. Aus ihrer oder seiner Tätigkeit als Personalvertreter darf einer oder einem Bediensteten bei der Leistungsfeststellung und der dienstlichen Laufbahn kein Nachteil erwachsen.
 (3) Die Bestimmungen der Abs. 1 und 2 finden auf die Mitglieder der Wahlausschüsse sinngemäße Anwendung.
-(4) Den Personalvertreterinnen oder Personalvertretern, den Mitgliedern der Wahlausschüsse und den nach § 22 Abs. 6 beigezogenen Bediensteten steht unter Fortzahlung ihrer Dienstbezüge die zur Erfüllung ihrer Obliegenheiten notwendige freie Zeit zu; die Inanspruchnahme ist dem Dienstvorgesetzten mitzuteilen. Auf Antrag des Zentralausschusses sind von der zuständigen Zentralstelle im Bereich eines jeden Zentralausschusses jedenfalls eine Bedienstete oder ein Bediensteter, bei mehr als 700 wahlberechtigten Bediensteten zwei, bei mehr als 3000 wahlberechtigten Bediensteten drei und für je weitere 3000 wahlberechtigte Bedienstete eine weitere Personalvertreterin oder ein weiterer Personalvertreter unter Fortzahlung der laufenden Bezüge, mit Ausnahme der in Bauschbeträgen festgesetzten Reisegebühren, vom Dienst freizustellen. Dabei ist auf das Stärkeverhältnis der Wählergruppen und auf die auszuübenden Funktionen Bedacht zu nehmen.
+(4) Den Personalvertreterinnen oder Personalvertretern, den Mitgliedern der Wahlausschüsse und den nach § 22 Abs. 6 beigezogenen Bediensteten steht unter Fortzahlung ihrer Dienstbezüge die zur Erfüllung ihrer Obliegenheiten notwendige freie Zeit zu; die Inanspruchnahme ist dem Dienstvorgesetzten mitzuteilen. Auf Antrag des Zentralausschusses sind von der zuständigen Zentralstelle im Bereich eines jeden Zentralausschusses jedenfalls eine Bedienstete oder ein Bediensteter, bei mehr als 700 wahlberechtigten Bediensteten zwei, bei mehr als 3000 wahlberechtigten Bediensteten drei und für je weitere 3000 wahlberechtigte Bedienstete eine weitere Personalvertreterin oder ein weiterer Personalvertreter unter Fortzahlung der laufenden Bezüge, mit Ausnahme der in Bauschbeträgen festgesetzten Reisegebühren, vom Dienst freizustellen. Dabei ist auf das Stärkeverhältnis der Wählergruppen und auf die auszuübenden Funktionen Bedacht zu nehmen. Die Beteiligung von davon selbst betroffenen Zentralausschussmitgliedern an der Beschlussfassung über Dienstfreistellungen ist keine Entscheidung in eigener Sache.
 (5) Durch Verordnung kann bestimmt werden, dass über die im Abs. 4 genannten Zahlen hinaus Bedienstete unter Fortzahlung der laufenden Bezüge mit Ausnahme von Entschädigungen für solche Aufwendungen, die durch die Dienstfreistellung in Wegfall kommen, vom Dienste freizustellen sind, wenn dies auf Grund des besonderen Arbeitsanfalles und der dadurch entstehenden besonderen Arbeitsbelastung der Personalvertreterinnen oder Personalvertreter notwendig ist.
 (6) Soweit es die dienstlichen Erfordernisse gestatten, hat die Dienststellenleiterin oder der Dienststellenleiter den Personalvertreterinnen oder Personalvertretern die Teilnahme an Fortbildungsveranstaltungen des Dienstgebers auf folgenden Gebieten zu ermöglichen:
 - 1. Personalvertretungsrecht,
@@ -576,11 +577,11 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 (6) (Verfassungsbestimmung) Die Mitglieder der Aufsichtsbehörde sind in Ausübung dieses Amtes weisungsfrei.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40149950","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
+<!-- {"label":"§ 40","id":"NOR40230416","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 40. (1) Zu Mitgliedern der Aufsichtsbehörde dürfen Beamtinnen oder Beamte, gegen die ein Disziplinarverfahren anhängig ist oder über die eine Disziplinarstrafe rechtskräftig verhängt wurde, nicht bestellt werden.
 (2) Außerdem dürfen Bedienstete, die vom passiven Wahlrecht gemäß § 15 Abs. 6 ausgeschlossen sind, nicht zu Mitgliedern der Aufsichtsbehörde bestellt werden.
-(3) Die Mitgliedschaft zur Aufsichtsbehörde ruht mit der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, der Suspendierung vom Dienst (Enthebung), der Außerdienststellung und der Erteilung eines Urlaubes von mehr als drei Monaten.
+(3) Die Mitgliedschaft zur Aufsichtsbehörde ruht mit der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, der (vorläufigen) Suspendierung vom Dienst (Enthebung), der Außerdienststellung und des Antritts eines Urlaubes oder einer Karenz von mehr als drei Monaten.
 (4) Die Mitgliedschaft zur Aufsichtsbehörde endet mit Ablauf der Bestellungsdauer, der rechtskräftigen Verhängung einer Disziplinarstrafe sowie der Versetzung ins Ausland. Außerdem verliert das Mitglied seine Mitgliedschaft zur Aufsichtsbehörde, wenn es vom passiven Wahlrecht gemäß § 15 Abs. 6 ausgeschlossen ist.
 (5) Die Bundespräsidentin oder der Bundespräsident hat ein Mitglied der Aufsichtsbehörde zu entheben, wenn es darum ansucht, aus gesundheitlichen Gründen sein Amt dauernd nicht mehr ausüben kann oder die ihm auf Grund dieses Bundesgesetzes obliegenden Amtspflichten verletzt hat.
 (6) Scheiden Mitglieder der Aufsichtsbehörde während der Bestellungsdauer aus, so sind, soweit erforderlich, für den Rest der Bestellungsdauer andere Aufsichtsbehördenmitglieder zu bestellen.
@@ -780,7 +781,7 @@ und die Bestimmung des § 4 bezüglich der Bildung mehrerer Personalvertretungen
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Landwirtschaft, Regionen und Tourismus betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40216075","since":"2019-07-09","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 45","id":"NOR40230419","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -868,6 +869,11 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 - 1. Abschnitt VI samt Überschrift, die neuen §§ 42a bis 42h und § 42i samt Überschrift sowie Abschnitt VII mit 1. April 2019; mit Ablauf des 31. März 2019 treten die bisherigen § 42a, § 42b, §§ 42d bis 42g, § 42i und die §§ 42j bis 42m jeweils samt Überschriften außer Kraft,
 - 2. der Titel, § 9 Abs. 1 lit. g, § 9 Abs. 2 lit. d, § 10 Abs. 3a, § 11 Abs. 1 Z 7, § 12 Abs. 1 und 2, § 14 Abs. 1 und 2, § 15 Abs. 2, § 20 Abs. 1 bis 4 und § 41 Abs. 8 mit dem der Kundmachung folgenden Tag; mit Ablauf des Tages der Kundmachung treten § 9 Abs. 2 lit. e, § 9 Abs. 3, § 12 Abs. 1 lit. e und § 14 Abs. 1 lit. h außer Kraft.
 - 3. § 11 Abs. 1 Z 10 bis 13 tritt mit dem der Kundmachung folgenden Tag in Kraft. Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die zum Zeitpunkt bestehenden Organe der Personalvertretung für die Bediensteten der Landesverteidigung bestehen.
+(47) In der Fassung der Dienstrechts-Novelle 2020 treten in Kraft:
+- 1. § 13 Abs. 1 Z 4 in der Fassung des Art. 19 Z 8 mit 1. Jänner 2020,
+- 2. § 11 Abs. 1 Z 10 und 12 mit 1. Februar 2020,
+- 3. § 11 Abs. 1 Z 6 und 9, § 13 Abs. 1 Z 2 und Z 4 in der Fassung des Art. 19 Z 7, § 35 Abs. 4 Z 1, § 36 Abs. 1, § 39 Abs. 1 und 5, § 41a, § 41b Abs. 1 bis 3, § 41d Abs. 3 und 4, § 41f, § 44 Abs. 2 und Artikel III mit 29. Jänner 2020,
+- 4. § 9 Abs. 3 lit. i, § 14 Abs. 1 lit. d und g, § 15 Abs. 5a und 5b, § 16 Abs. 6, § 25 Abs. 4 und § 40 Abs. 3 mit dem der Kundmachung folgenden Tag.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
