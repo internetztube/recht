@@ -1000,7 +1000,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
 § 1. Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Gleiches gilt für Richtlinien und sonstige organisatorische und technische Maßnahmen zur Vorbereitung der zeitgerechten Umsetzung dieses Bundesgesetzes. Die Verordnungen und Richtlinien dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Wirksamkeit gesetzt werden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40214124","since":"2019-05-23","amended_by":"BGBl. I Nr. 38/2019"} -->
+<!-- {"label":"Art. 6","id":"NOR40229317","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **ARTIKEL VI**
 **In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen**
@@ -1104,6 +1104,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
   - b) die Anmerkung 11 lit. g zu Tarifpost 12 in der Fassung der Z 3 mit 1. Juli 2018.
 - 69. § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 tritt mit 1. Juni 2018 in Kraft.
 - 70. § 10 Abs. 3 und die Tarifpost 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2019 treten mit 1. Juni 2019 in Kraft und sind auf Sachverhalte anzuwenden, in denen sich die Gebührenpflicht nach dem 31. Mai 2019 verwirklicht. Die Tarifpost 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2019 tritt mit 1. Juli 2019 in Kraft.
+- 71. § 16 Abs. 1, die Tarifpost 12 lit. c Z 1 und die Tarifpost 13 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020 treten mit 1. Jänner 2021 in Kraft. § 31a ist auf die mit diesem Bundesgesetz neu geschaffenen Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung die für März 2017 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex ist.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40137632","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
@@ -1143,15 +1144,12 @@ Mit diesem Bundesgesetz wird die Richtlinie 2009/109/EG zur Änderung der Richtl
 (Anm.: Z 2 bis Z 21 betreffen andere Rechtsvorschriften)
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12160363","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"Art. 12","id":"NOR40229314","since":"2020-12-24"} -->
 
-**Artikel XII**
-**Inkrafttreten, Übergangsbestimmungen**
-**(Anm.: aus BGBl. I Nr. 114/1997, zu den §§ 2, 6b, 22 und 32, BGBl. Nr. 501/1984)**
-(Anm.: Abs. 1 Inkrafttretensbestimmung)
-(Anm.: Abs. 2 bis Abs. 11 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
-(12) Art. VIII Z 1 bis 6 (§ 2 Z 1 lit. f, § 6b Abs. 1 und 4, § 22, Tarifpost 5 und Tarifpost 6 lit. a bis c GGG) und Z 8 (Anmerkung 6a zu Tarifpost 15 GGG) ist auf alle Schriften und Amtshandlungen anzuwenden, bei denen der Anspruch auf die Gebühr nach dem 30. September 1997 begründet wird. Art. VIII Z 7 (Tarifpost 10 GGG) ist anzuwenden, wenn das Firmenbuchgericht die Eintragung nach dem 31. Dezember 1994 vorgenommen hat; ist zudem die Eingabe vor dem 1. Oktober 1997 beim Firmenbuchgericht eingelangt, so dürfen die Gebühren insgesamt den Betrag nicht übersteigen, der nach Tarifpost 10 GGG in der im Zeitpunkt der Entstehung des Gebührenanspruchs (§ 2 Z 4 GGG) und vor Inkrafttreten des Art. VIII des Bundesgesetzes BGBl. I Nr. 114/1997 maßgebenden Fassung zu entrichten war. Rechtsmittel in Firmenbuchsachen unterliegen nicht der Eingabengebühr nach Tarifpost 10 I lit. a GGG in der Fassung des Art. VIII Z 7, wenn die angefochtene Entscheidung auf Grund eines vor dem 1. Oktober 1997 beim Firmenbuchgericht eingebrachten Antrags ergangen ist.
-(13) § 31a GGG ist für die in Art. VIII zahlenmäßig angeführten Beträge mit der Maßgabe anzuwenden, daß Ausgangsgrundlage für die Neufestsetzung der in dieser Gesetzesstelle angeführten Gebühren die für August 1994 verlautbarte Indexzahl des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 ist.
+**Artikel 12**
+**Notifikation**
+**(Anm.: aus BGBl. I Nr. 148/2020, zu den §§ 16 und 32, BGBl. Nr. 501/1984)**
+Der Inhalt dieser Vorschrift wurde nach den Bestimmungen der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft zu den Notifizierungsnummern 2020/547/A und 2020/548/A notifiziert.
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR40024004","since":"2002-01-01"} -->
