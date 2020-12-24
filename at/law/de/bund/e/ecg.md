@@ -287,13 +287,14 @@ zu veröffentlichen.
 (2) Ein Diensteanbieter ist wegen einer Verwaltungsübertretung nach § 26 Abs. 1 nicht zu bestrafen, wenn er den gesetzmäßigen Zustand innerhalb der von der Behörde gesetzten Frist herstellt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40168667","since":"2015-02-21","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 28","id":"NOR40229307","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 **9. Abschnitt**
 **Vollzugs- und Schlussbestimmungen**
 **In-Kraft-Treten**
 § 28. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2002 in Kraft.
 (2) § 21 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
+(3) § 18 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I. Nr. 148/2020 tritt mit 1. Jänner 2021 in Kraft und ist auf vor dem Inkrafttreten dieses Bundesgesetzes anhängig gewordene Streitigkeiten nicht anzuwenden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40025825","since":"2002-01-01"} -->
@@ -321,3 +322,11 @@ zu veröffentlichen.
 **Umsetzung von Richtlinien der Europäischen Union**
 **(Anm.: aus BGBl. I Nr. 34/2015, zu § 21, BGBl. I Nr. 152/2001)**
 Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.
+
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR40229305","since":"2020-12-24"} -->
+
+**Artikel 12**
+**Notifikation**
+**(Anm.: aus BGBl. I Nr. 148/2020, zu § 18, BGBl. I Nr. 152/2001)**
+Der Inhalt dieser Vorschrift wurde nach den Bestimmungen der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft zu den Notifizierungsnummern 2020/547/A und 2020/548/A notifiziert.
