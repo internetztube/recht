@@ -323,7 +323,7 @@ im Wirkungsbereich der jeweiligen Dienstbehörde 50% beträgt. § 11 Abs. 2 zwei
 § 16b. § 12 Abs. 3 ist mit der Maßgabe anzuwenden, dass der von der Bundeskanzlerin oder dem Bundeskanzler der Bundesregierung vorzulegende Bericht auch anonymisierte Angaben über die dieses Hauptstück betreffende Tätigkeit der Gleichbehandlungskommission zu enthalten hat.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40052838","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 17","id":"NOR40229498","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **3. Hauptstück**
 **Gemeinsame Bestimmungen für das 1. und 2. Hauptstück**
@@ -332,9 +332,9 @@ im Wirkungsbereich der jeweiligen Dienstbehörde 50% beträgt. § 11 Abs. 2 zwei
 **Begründung eines Dienst- oder Ausbildungsverhältnisses**
 § 17. (1) Ist das Dienst- oder Ausbildungsverhältnis wegen einer Verletzung des Gleichbehandlungsgebotes nach § 4 Z 1 oder § 13 Abs. 1 Z 1 nicht begründet worden, so ist der Bund der Bewerberin oder dem Bewerber zum Ersatz des Vermögensschadens und zu einer Entschädigung für die erlittene persönliche Beeinträchtigung verpflichtet.
 (2) Der Ersatzanspruch beträgt, wenn die Bewerberin oder der Bewerber
-- 1. bei diskriminierungsfreier Auswahl die zu besetzende Planstelle erhalten hätte, mindestens drei Monatsbezüge oder
-- 2. im Aufnahmeverfahren diskriminiert worden ist, aber die zu besetzende Planstelle wegen der besseren Eignung der aufgenommenen Bewerberin oder des aufgenommenen Bewerbers auch bei diskriminierungsfreier Auswahl nicht erhalten hätte, bis zu drei Monatsbezüge
-des für die Gehaltsstufe 2 der Dienstklasse V der Beamten der allgemeinen Verwaltung gebührenden Betrages.
+- 1. bei diskriminierungsfreier Auswahl die zu besetzende Planstelle erhalten hätte, mindestens das Dreifache oder
+- 2. im Aufnahmeverfahren diskriminiert worden ist, aber die zu besetzende Planstelle wegen der besseren Eignung der aufgenommenen Bewerberin oder des aufgenommenen Bewerbers auch bei diskriminierungsfreier Auswahl nicht erhalten hätte, höchstens das Dreifache
+des Referenzbetrages gemäß § 3 Abs. 4 des Gehaltsgesetzes 1956 – GehG, BGBl. Nr. 54/1956.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40052839","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -858,7 +858,7 @@ tritt.
 § 46a. Der Fortlauf einer am 16. März 2020 laufenden oder nach diesem Tag zu laufen beginnenden 14-tägigen Frist nach § 20 Abs. 1 oder 4 wird bis 30. April 2020 gehemmt.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40229504","since":"2020-03-16","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 47","id":"NOR40229505","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Inkrafttreten**
 § 47. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, § 21 mit 1. März 1993 in Kraft.
