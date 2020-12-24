@@ -74,10 +74,11 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (12) Das zur Aufnahme in die Entlohnungsgruppe pd erforderliche Lehramtsstudium hat die in Anlage 2 zum VBG festgelegten Wissensgebiete zu enthalten.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40197223","since":"2018-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 3a","id":"NOR40230358","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Ausschreibungspflicht**
 § 3a. (1) Der Besetzung einer freien Planstelle hat, soweit nicht eine Besetzung mit einer im Dienststand stehenden Landesvertragslehrperson in Aussicht genommen ist, ein Ausschreibungs- und Bewerbungsverfahren voranzugehen.
+(1a) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, dass zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens besetzt werden. Solche Landesvertragslehrpersonen dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur aufgrund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
 (2) Die Schulleitung ist von einer in Aussicht genommenen Besetzung der Planstelle mit einer im Dienststand stehenden Landesvertragslehrperson in Kenntnis zu setzen. Sie hat das Recht, sich begründet gegen die in Aussicht genommene Maßnahme auszusprechen. Nimmt die Bildungsdirektion die Maßnahme dennoch vor, so ist diese gegenüber der Schulleitung zu begründen.
 (3) Die Ausschreibung hat zu enthalten:
 - 1. die mit dem Arbeitsplatz verbundenen Aufgaben (insbesondere den Unterrichtsgegenstand oder die Unterrichtsgegenstände),
@@ -109,7 +110,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (3) § 4 Abs. 4 VBG ist nicht anzuwenden. Übersteigt die Dauer eines oder mehrerer mit einer Landesvertragslehrperson eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis, soweit nicht § 5 Abs. 7 letzter Satz entgegensteht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40214444","since":"2019-09-01","amended_by":"BGBl. I Nr. 51/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40230359","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Induktionsphase**
 § 5. (1) Die Induktionsphase dient der berufsbegleitenden Einführung in das Lehramt. Die Landesvertragslehrperson in der Induktionsphase ist durch eine Mentorin oder einen Mentor zu begleiten.
@@ -129,9 +130,10 @@ hat. Die Verlängerung des Dienstverhältnisses über die Dauer der Induktionsph
 (11) Auf Vertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 7 in Verbindung mit Artikel I Abs. 14a der Anlage zum LDG 1984 erfüllen, sind die Bestimmungen über die Induktionsphase nicht anzuwenden, sofern sie
 - 1. erfolgreich ein Unterrichtspraktikum nach den Bestimmungen des Unterrichtspraktikumsgesetzes, BGBl. Nr. 145/1988, absolviert haben oder
 - 2. bis zum Ablauf des 31. August 2019 eine gemäß § 27a des Unterrichtspraktikumsgesetzes dem Unterrichtspraktikum gleichzuhaltende Verwendung zurückgelegt haben.
+(12) Auf Landesvertragslehrpersonen, die als Landesvertragslehrpersonen zu einem anderen Bundesland oder als Vertragslehrperson die Induktionsphase abgeschlossen und dabei den zu erwartenden Verwendungserfolg zumindest aufgewiesen haben, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40220019","since":"2019-09-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 6","id":"NOR40230360","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Mentorinnen und Mentoren**
 § 6. (1) Voraussetzung für die Bestellung zur Mentorin oder zum Mentor ist eine mindestens fünfjährige Berufserfahrung als Lehrperson an einer Schule, deren Schulart im Schulorganisationsgesetz, BGBl. Nr. 242/1962, im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Berufsschulen, BGBl. Nr. 319/1975, oder im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen, BGBl. Nr. 320/1975, geregelt ist, und die Absolvierung des Hochschullehrganges „Mentoring, Berufseinstieg professionell begleiten“ im Umfang von mindestens 60 ECTS.
@@ -140,7 +142,7 @@ hat. Die Verlängerung des Dienstverhältnisses über die Dauer der Induktionsph
 (4) Bis zum Schuljahr 2029/2030 dürfen auch Lehrpersonen als Mentorinnen oder als Mentoren eingesetzt werden, die
 - 1. eine fünfjährige erfolgreiche Verwendung als Besuchs- oder Praxisschullehrkraft aufweisen oder
 - 2. einen einschlägigen Lehrgang im Umfang von mindestens 30 ECTS absolviert haben oder
-- 3. die für diese Tätigkeit auf Grund ihrer bisherigen Verwendung insbesondere in den Bereichen Team- und Personalentwicklung sowie auf Grund ihrer Kommunikationsfähigkeit besonders geeignet sind.
+- 3. für diese Tätigkeit auf Grund ihrer bisherigen Verwendung insbesondere in den Bereichen Team- und Personalentwicklung sowie auf Grund ihrer Kommunikationsfähigkeit besonders geeignet sind.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40197212","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -241,9 +243,9 @@ Eine volle Lehrverpflichtung (§ 8 Abs. 3; § 43, §§ 52 und 53 LDG 1984) entsp
 - 3. Während der Freistellung gebühren die in Z 2 angeführten Zulagen nicht.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40211717","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40230361","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
-**Ferien und Urlaub, Pflegefreistellung, Karenzurlaub**
+**Ferien und Urlaub, Pflegefreistellung, Karenzurlaub, Dienstfreistellung mit einem Gemeindemandat**
 § 12. (1) An Stelle der §§ 27 bis 28b VBG sind auf die Ferien und den Urlaub der Landesvertragslehrpersonen die folgenden Abs. 2 bis 5 anzuwenden.
 (2) Landesvertragslehrpersonen haben, wenn für die klaglose Erledigung dringender Amtsgeschäfte vorgesorgt ist und nicht besondere dienstliche Rücksichten (Abhaltung von Prüfungen u. dgl.) die persönliche Anwesenheit am Dienstort erfordern, Anspruch auf einen Urlaub während der Hauptferien, der frühestens nach Abwicklung der sie betreffenden Schlussgeschäfte beginnt und mit dem Montag vor Beginn des folgenden Schuljahres endet.
 (3) Während der sonstigen Ferien haben Landesvertragslehrpersonen gegen Meldung bei ihren Vorgesetzten die Befugnis zur Entfernung vom Dienstort, wenn nicht besondere dienstliche Verhältnisse ihre Anwesenheit an der Schule erfordern.
@@ -260,6 +262,13 @@ an Dienstleistung entfallen.
 - 5. § 29f Abs. 7 und 8 VBG sind nicht anzuwenden.
 (7) Eine Landesvertragslehrperson, die zur Bildungsdirektorin oder zum Bildungsdirektor gemäß § 7 des Bundesgesetzes über die Einrichtung von Bildungsdirektionen in den Ländern (Bildungsdirektionen-Einrichtungsgesetz – BD-EG), BGBl. I Nr. 138/2017, bestellt wird, ist für die Dauer der Funktion gegen Entfall des Monatsentgelts beurlaubt; diese Beurlaubung gilt als Beurlaubung im Sinne des § 29b Abs. 2 VBG. Verwendungen als Lehrkraft in Vollbeschäftigung an einer Schule im Ausland im Rahmen eines Lehrervermittlungs- und -austauschprogrammes aufgrund einer zwischenstaatlichen Vereinbarung sind Fällen des § 29c Abs. 4 Z 2 VBG gleichzuhalten.
 (8) § 13e GehG ist auf Landesvertragslehrpersonen mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des gesetzlichen Pensionsalters das Regelpensionsalter nach § 253 ASVG tritt.
+(9) § 29g VBG ist auf Landesvertragslehrpersonen mit folgenden Abweichungen anzuwenden:
+- 1. Durch die Gewährung der erforderlichen freien Zeit gemäß § 29g Abs. 2 Z 2 VBG dürfen nicht mehr als 36 Unterrichtsstunden und bei Bürgermeisterinnen und Bürgermeistern nicht mehr als 72 Unterrichtsstunden je Schuljahr entfallen.
+- 2. Die Gewährung der erforderlichen freien Zeit soll im Monatsdurchschnitt eines Semesters vier Unterrichtsstunden, bei Bürgermeisterinnen und Bürgermeistern acht Unterrichtsstunden nicht überschreiten.
+- 3. Die Dienstfreistellung darf das Ausmaß von 90 Unterrichtsstunden je Semester nicht übersteigen und ist in vollen Unterrichtsstunden zu gewähren. Sie soll im Monatsdurchschnitt innerhalb eines Semesters 20 Stunden nicht überschreiten. In einer Kalenderwoche darf höchstens die Hälfte der als Monatsdurchschnitt festgelegten Dienstfreistellung in Anspruch genommen werden.
+- 4. Für die Tätigkeit im Rahmen des Gemeindemandats darf eine über die Maßnahmen nach Z 1 bis 3 hinausgehende Lehrpflichtermäßigung nicht gewährt werden.
+- 5. Die datums- und uhrzeitmäßige Festlegung nach § 29g Abs. 5 VBG ist nicht erforderlich, wenn die Zeit der Dienstfreistellung auf Grund der Lehrfächerverteilung im Stundenplan bereits berücksichtigt ist.
+(10) § 29g VBG ist auf Landesvertragslehrpersonen, die eine im § 8 Abs. 1 BDG 1979 angeführte Leitungsfunktion ausüben, und auf Klassenlehrpersonen nicht anzuwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40159342","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -268,11 +277,11 @@ an Dienstleistung entfallen.
 § 13. Landesvertragslehrpersonen führen die Verwendungsbezeichnung Professorin oder Professor.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40220021","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 14","id":"NOR40230362","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Schulleitung**
 § 14. (1) Wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten (§ 8 Abs. 17 vorletzter Satz) mindestens zehn beträgt, ist eine Schulleitung einzurichten. Mit der Ausübung der Schulleitung in den übrigen Fällen hat die Personalstelle eine geeignete Lehrkraft zu betrauen (§ 8 Abs. 17).
-(2) Auf die Ausschreibung von Planstellen für die Schulcluster-Leitung oder die Schulleitung sind die §§ 26 bis 26d LDG 1984 sinngemäß anzuwenden.
+(2) Auf die Ausschreibung sowie die Besetzung von Planstellen für die Schulcluster-Leitung oder die Schulleitung sind die §§ 26 bis 26d LDG 1984 sinngemäß anzuwenden.
 (3) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes für die Schulleitung (Abs. 1 erster Satz) ausgewählt und bestellt, sind auf sie die §§ 15, 16 und 20 anzuwenden. Wird eine Lehrperson im Sinne des § 2 Z 4 Gehaltsgesetz 1956 – GehG, BGBl. Nr. 54, für die Schulleitung (Abs. 1 erster Satz) ausgewählt und ernannt, sind auf sie die Bestimmungen über die Besetzung von Planstellen für leitende Funktionen (§§ 26 und 26a LDG 1984) sowie die §§ 51 und 52 LDG 1984 und § 106 Abs. 2 Z 9 LDG 1984 anzuwenden. Wird eine Landesvertragslehrperson im Sinne des § 26 Abs. 1a für die Schulleitung (Abs. 1 erster Satz) ausgewählt und bestellt, sind auf sie § 26 Abs. 2 lit. j sowie die §§ 51 und 52 LDG 1984 und § 26 Abs. 2 lit. p anzuwenden.
 (4) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie § 8 Abs. 17 und gegebenenfalls § 19 Abs. 10 anzuwenden. Wird eine Lehrperson im Sinne des § 2 Z 4 GehG mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie §§ 51 und 52 LDG 1984 sowie § 106 Abs. 2 Z 9 LDG 1984 anzuwenden. Wird eine Landesvertragslehrperson im Sinne des § 26 Abs. 1a mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie § 106 Abs. 1 Z 1 LDG 1984 in Verbindung mit § 59 GehG und § 26 Abs. 2 lit. p anzuwenden.
 
@@ -387,7 +396,7 @@ an Dienstleistung entfallen.
 (11) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 bis 5 und gemäß Abs. 10 ist § 21 Abs. 1 VBG nicht anzuwenden. Wird die Landesvertragslehrperson nur mit einem Teil ihrer Unterrichtsverpflichtung in der Spezialfunktion „Sonder- und Heilpädagogik“ verwendet, so gebührt die Dienstzulage gemäß Abs. 1 Z 5 entsprechend dem Anteil der Verwendung im Bereich Sonder- und Heilpädagogik an der Unterrichtsverpflichtung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40220024","since":"2020-01-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 20","id":"NOR40230369","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Dienstzulage für Schulcluster-Leitung und Schulleitung**
 § 20. (1) Landesvertragslehrpersonen, die zur Schulcluster-Leiterin oder zum Schulcluster-Leiter, zur Schulleiterin oder zum Schulleiter bestellt oder mit der Schulcluster-Leitung oder mit der Schulleitung (§ 14 Abs. 1 erster Satz) provisorisch betraut sind, gebührt eine Dienstzulage. Die Schulen (Leitungsfunktionen) sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers den Kategorien A bis D zuzuweisen; dabei ist auf die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten und die Komplexität der Struktur der Schule (der Schulen) Bedacht zu nehmen.
@@ -405,7 +414,7 @@ an Dienstleistung entfallen.
   - b) im fünften Jahr auf 75% und
   - c) im sechsten Jahr auf 50%.
 - 3. Der Anspruch endet vorzeitig zu dem Zeitpunkt, mit dem eine der folgenden Maßnahmen wirksam wird:
-  - a) Bestellung in eine leitende Funktion im Sinne des § 43a Abs. 1 oder Betrauung mit einer solchen Funktion,
+  - a) Bestellung in eine leitende Funktion im Sinne des § 43a Abs. 1 VBG oder Betrauung mit einer solchen Funktion,
   - b) Betrauung mit einer Schulaufsichtsfunktion,
   - c) Betrauung der Lehrperson mit der Leitung einer Praxisschule gemäß § 22 Abs. 1 des Hochschulgesetzes 2005,
   - d) Überstellung in eine andere Entlohnungsgruppe.
@@ -480,7 +489,7 @@ betraut sind, gebührt eine Dienstzulage. In den Fällen des § 14a Abs. 1 gebü
 Auf die Fünfjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40230376","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 26","id":"NOR40230378","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **3. Abschnitt**
 **Übergangsbestimmungen**
@@ -560,7 +569,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 31. Auf Berufsschullehrpersonen, welche im Studienjahr 2017/18 die Ausbildung für das Bachelor-Studium „Lehramt an Berufsschulen“ im Rahmen des 180 ECTS-Lehramtsstudiums absolvieren, ist § 30 in der bis 31. August 2017 geltenden Fassung weiterhin anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40222679","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 32","id":"NOR40230379","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
@@ -633,6 +642,12 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 5. § 8 Abs. 6a und § 18 Abs. 1a mit 1. September 2020,
 - 6. § 14 Abs. 4 mit dem der Kundmachung folgenden Tag.
 (30) § 15 Abs. 6 in der Fassung des 3. COVID-19-Gesetzes (Anm.: richtig 4. COVID19Gesetzes), BGBl. I Nr. 24/2020, tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft.
+(31) In der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, treten in Kraft:
+- 1. § 3 Abs. 6 und § 33 Abs. 2 mit 29. Jänner 2020,
+- 2. der Langtitel, § 1, § 19 Abs. 1 Z 4, Abs. 4 und 7, § 26 Abs. 2 lit. p und Abs. 6 Z 2 sowie die Anlage zu § 8 Z 4 mit 1. September 2020,
+- 3. § 18 Abs. 1, § 19 Abs. 8 bis 10, § 20 Abs. 2, § 21 Abs. 2, § 21b, § 22 Abs. 2, § 23 Abs. 4 und § 24 mit 1. Jänner 2021,
+- 4. § 18 Abs. 3 mit 1. Jänner 2021; § 18 Abs. 3 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, ist auf Vertragsbedienstete im Pädagogischen Dienst anzuwenden, deren Dienstverhältnis nach dem 31. Dezember 2020 begründet wird,
+- 5. § 3a Abs. 1a, § 5 Abs. 12, § 6 Abs. 4 Z 3, die Überschrift zu § 12, § 12 Abs. 9 und 10, § 14 Abs. 2, § 20 Abs. 4 Z 3 lit. a und § 26 Abs. 2 lit. f, lit. h sublit. cc bis sublit. ff, lit. i und lit. l sowie Abs. 3, 4 und 7 sowie der Entfall von § 26 Abs. 5 mit dem der Kundmachung folgenden Tag.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40230380","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->

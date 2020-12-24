@@ -151,14 +151,14 @@ einzurichten.
 (8) Die Leiterin oder der Leiter der Zentralstelle hat das Recht, sich über alle Gegenstände der Geschäftsführung einer im Bereich ihres oder seines Ressorts eingerichteten Begutachtungskommission zu unterrichten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40211826","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40229860","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Ständige Begutachtungskommission**
 § 8. Für die ständigen Begutachtungskommissionen (§ 7 Abs. 1 Z 2) gilt ferner:
 - 1. Die Funktionsdauer beträgt fünf Jahre.
 - 2. Für jedes Mitglied ist für den Fall seiner Verhinderung und um eine dem § 7 Abs. 2 zweiter und dritter Satz entsprechende Zusammensetzung der Begutachtungskommission zu ermöglichen die erforderliche Zahl von Ersatzmitgliedern zu bestellen.
-- 3. Die Mitgliedschaft zur Begutachtungskommission ruht von der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluß, während der Zeit der Suspendierung, der Außerdienststellung, der Erteilung eines Urlaubes oder einer Dienstzuteilung in den Bereich einer anderen Dienstbehörde von mehr als drei Monaten und der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes.
-- 4. Die Mitgliedschaft zur Begutachtungskommission endet mit dem Ablauf der Funktionsdauer, mit der rechtskräftigen Verhängung einer Disziplinarstrafe, mit der Versetzung ins Ausland oder mit dem Wechsel der Dienstbehörde innerhalb desselben Ressorts sowie mit dem Ausscheiden aus dem Dienststand oder aus dem Personalstand des Ressorts.
+- 3. Die Mitgliedschaft zur Begutachtungskommission ruht von der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluß, während der Zeit der (vorläufigen) Suspendierung, der Außerdienststellung, des Antritts eines Urlaubes, einer Karenz oder einer Dienstzuteilung in den Bereich einer anderen Dienstbehörde von mehr als drei Monaten und der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes.
+- 4. Die Mitgliedschaft zur Begutachtungskommission endet mit dem Ablauf der Funktionsdauer, mit der rechtskräftigen Verhängung einer Disziplinarstrafe, mit der Versetzung ins Ausland oder mit dem Wechsel der Dienstbehörde innerhalb desselben Ressorts sowie mit dem Ausscheiden aus dem Dienststand, dem Dienstverhältnis oder aus dem Personalstand des Ressorts.
 - 5. Bei Bedarf ist die Begutachtungskommission durch Neubestellung von Kommissionsmitgliedern (Ersatzmitgliedern) für den Rest der Funktionsdauer zu ergänzen.
 
 ## § 9
@@ -457,23 +457,23 @@ entspricht.
 - 3. gegen wen ein Disziplinarverfahren eingeleitet ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40211828","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 34","id":"NOR40229861","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Mitgliedschaft zur Aufnahmekommission**
 § 34. (1) Die Mitglieder der Aufnahmekommission sind in Ausübung dieses Amtes selbständig und unabhängig.
 (2) Die Mitgliedschaft zur Aufnahmekommission ruht
 - 1. ab der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluß und
 - 2. während der Zeit
-  - a) der Suspendierung,
+  - a) der (vorläufigen) Suspendierung,
   - b) der Außerdienststellung,
-  - c) eines Urlaubes oder einer Dienstzuteilung zu einer anderen Dienstbehörde von mehr als drei Monaten und
+  - c) eines Urlaubes, einer Karenz oder einer Dienstzuteilung zu einer anderen Dienstbehörde von mehr als drei Monaten und
   - d) der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes.
 (3) Die Mitgliedschaft zur Aufnahmekommission endet
 - 1. mit dem Ablauf der Funktionsdauer,
 - 2. mit der rechtskräftigen Verhängung einer Disziplinarstrafe,
 - 3. mit der Versetzung ins Ausland,
 - 4. mit dem Wechsel der Dienstbehörde,
-- 5. mit dem Ausscheiden des Mitgliedes aus dem Dienststand oder aus dem Personalstand des Ressorts,
+- 5. mit dem Ausscheiden des Mitgliedes aus dem Dienststand, dem Dienstverhältnis oder aus dem Personalstand des Ressorts,
 - 6. sobald die Wählergruppe, die das betreffende Mitglied entsendet hat, nicht mehr zu den zwei stimmenstärksten Wählergruppen nach § 30 Abs. 3 oder 5 zählt.
 (4) Die Wählergruppe kann ein von ihr bestelltes Mitglied der Aufnahmekommission jederzeit abberufen und ersetzen.
 (4a) Die Leiterin oder der Leiter der Zentralstelle hat ein Mitglied einer Aufnahmekommission abzuberufen, wenn es
@@ -1041,7 +1041,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 (3) Ressorts im Sinne dieses Bundesgesetzes sind die Zentralstellen mit den ihnen nachgeordneten Dienststellen.
 
 ## § 88a
-<!-- {"label":"§ 88a","id":"NOR40229854","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 88a","id":"NOR40229855","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Datenverarbeitung und Datenaufbewahrung**
 § 88a. (1) Hinsichtlich des Bewerbungsmanagements und der Jobbörse (standardisierten IKT-Lösungen und IT-Verfahren im Sinne von § 280b Abs. 2 BDG 1979) sind die Leiterinnen und Leiter der Zentralstellen jeweils für den Wirkungsbereich ihres Ressorts zusammen mit der Bundeskanzlerin oder dem Bundeskanzler und der Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (im Folgenden: DSGVO), ABl. Nr. L 119 vom 04.05.2016, S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016, S. 72. Die Verantwortlichkeit der Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport besteht für das Bewerbungsmanagement und die Jobbörse im Zusammenhang mit der Rollenverwaltung, Bezug habenden Mitwirkungsbefugnissen gemäß § 280 Abs. 5 BDG 1979, der Unterstützung bei der Erfüllung der Informations- und Auskunftspflicht und der fachlich-inhaltlichen Neu- und Weiterentwicklung.
@@ -1055,7 +1055,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40211831","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 90","id":"NOR40229862","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Inkrafttreten**
 § 90. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 28, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
@@ -1129,6 +1129,10 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 - 2. § 20 Abs. 1 in der Fassung des Art. 18 Z 5, § 41 Abs. 4, § 66 Abs. 4 und § 88a samt Überschrift mit 25. Mai 2018,
 - 3. § 5 Abs. 1 sowie § 5 Abs. 4, § 20 Abs. 1 und § 23 Abs. 1 jeweils in der Fassung des Art. 18 Z 4 mit dem der Kundmachung folgenden Tag.
 (14) § 8 Z 3 und 4, § 25 Z 1, § 34 Abs. 2 Z 2 lit. c, § 83 Abs. 6 und § 85 samt Überschrift in der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(15) In der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, treten in Kraft:
+- 1. § 7 Abs. 1 mit 1. Juli 2015,
+- 2. § 3 samt Überschrift, § 4 Abs. 1a, § 5 Abs. 2 und 4, § 7 Abs. 1a, § 10 Abs. 1 Z 2, § 20 Abs. 1, § 23 Abs. 1, § 41 Abs. 1, § 42 Abs. 2 und 3, § 44 Abs. 1, § 49 Abs. 5, § 83 Abs. 1 Z 3 und Abs. 6 sowie § 88a Abs. 1 in der Fassung des Art. 18 Z 11 und Abs. 3 mit 29. Jänner 2020,
+- 3. § 8 Z 3 und 4, § 34 Abs. 2 und 3 sowie § 88a Abs. 1 in der Fassung des Art. 18 Z 12 mit dem der Kundmachung folgenden Tag.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12105113","since":"1991-07-11","amended_by":"BGBl. Nr. 366/1991"} -->
