@@ -121,12 +121,22 @@ ausgebildet werden.
 (5) Tritt nachträglich ein Umstand ein oder kommt hervor, auf Grund dessen der Rechtspraktikant nicht zur Gerichtspraxis zugelassen worden wäre, ist mit einer Ausschließung vorzugehen; Abs. 4 ist sinngemäß anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40152220","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40229918","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Freistellung**
 § 13. (1) Bezogen auf ein Ausbildungsjahr hat die Rechtspraktikantin oder der Rechtspraktikant Anspruch auf Freistellung im Ausmaß von 25 Arbeitstagen. Der Verbrauch des Freistellungsanspruches ist jedoch in den ersten drei Monaten der Gerichtspraxis auf zwei Arbeitstage für jeden in der Gerichtspraxis zurückgelegten Kalendermonat beschränkt.
 (2) Die Freistellung hat unter Bedachtnahme auf die Erfordernisse der Ausbildung durch die Leitung der jeweiligen Dienststelle, dem die Rechtspraktikantin oder der Rechtspraktikant zur Ausbildung zugewiesen ist, im Einvernehmen mit der Rechtspraktikantin oder dem Rechtspraktikanten zu erfolgen. Kommt ein Einvernehmen nicht zustande, entscheidet über die Freistellung die Präsidentin oder der Präsident des Oberlandesgerichts.
-(3) Aus wichtigen persönlichen Gründen kann der Rechtspraktikantin oder dem Rechtspraktikanten von der Leitung der jeweiligen Dienststelle über das im Abs. 1 angeführte Ausmaß hinaus eine dem Anlass angemessene Freistellung bis zu drei Arbeitstagen im Ausbildungsjahr gewährt werden.
+(3) Die Leitung der jeweiligen Dienststelle, dem die Rechtspraktikantin oder der Rechtspraktikant vor dem Ende ihrer oder seiner Zulassung zur Gerichtspraxis zur Ausbildung zugewiesen ist, hat rechtzeitig, unmissverständlich und nachweislich darauf hinzuwirken, dass die Rechtspraktikantin oder der Rechtspraktikant die Freistellung in Anspruch nehmen kann und auch in Anspruch nimmt.
+(4) Der Rechtspraktikantin oder dem Rechtspraktikanten gebührt zum Zeitpunkt der Beendigung der Gerichtspraxis eine Ersatzleistung als Abgeltung für den nicht verbrauchten Freistellungsanspruch.
+(5) Als Ersatzleistung gebührt der aliquote Teil des Ausbildungsbeitrags nach § 17 Abs. 1, der Sonderzahlung nach § 17 Abs. 2 und einer allfälligen Kinderzulage nach § 19 Abs. 1. Bei der Ermittlung des Betrags ist § 18 Abs. 1 sinngemäß anzuwenden.
+(6) Eine Ersatzleistung gebührt nicht, wenn die Rechtspraktikantin oder der Rechtspraktikant
+- 1. nach § 18 Abs. 4 keinen Anspruch auf den Ausbildungsbeitrag hat,
+- 2. ohne wichtigen Grund die Gerichtspraxis vor Ausschöpfung der im Zulassungsbescheid festgelegten Dauer durch Erklärung beendet,
+- 3. trotz rechtzeitigem, unmissverständlichem und nachweislichem Hinwirken entsprechend Abs. 3 den Freistellungsanspruch nicht verbraucht hat, es sei denn der Verbrauch war wegen einer Dienstverhinderung durch Krankheit, Unfall oder Gebrechen unmöglich, oder
+- 4. in ein Dienstverhältnis zum Bund übernommen wird.
+Bei einem bereits erfolgten Verbrauch des Freistellungsanspruchs über das aliquote Ausmaß hinaus sind die zuviel empfangenen Leistungen, außer im Fall der Z 2, von der Rechtspraktikantin oder dem Rechtspraktikanten nicht rückzuerstatten.
+(7) Die Ersatzleistung nach den Abs. 4 und 5 gebührt den Erbinnen und Erben, wenn die Gerichtspraxis durch Tod der Rechtspraktikantin oder des Rechtspraktikanten endet.
+(8) Aus wichtigen persönlichen Gründen kann der Rechtspraktikantin oder dem Rechtspraktikanten von der Leitung der jeweiligen Dienststelle über das im Abs. 1 angeführte Ausmaß hinaus eine dem Anlass angemessene Freistellung bis zu drei Arbeitstagen im Ausbildungsjahr gewährt werden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12039977","since":"1997-06-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -229,7 +239,7 @@ ausgebildet werden.
 § 28a. Auf Zulassungswerber, die bis spätestens 30. Juni 2011 einen Antrag auf Zulassung zur Gerichtspraxis gestellt und zum Zeitpunkt der Antragstellung sämtliche Zulassungsvoraussetzungen nach § 1 Abs. 1 und § 2 erfüllt haben, ist (auch im Fall späterer Unterbrechungen) die bis zum Ablauf des 30. Juni 2011 geltende Rechtslage weiter anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40211892","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 29","id":"NOR40229919","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Aufhebung von Rechtsvorschriften, Inkrafttreten und Vollziehung**
 § 29. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1988 in Kraft.
@@ -253,6 +263,7 @@ ausgebildet werden.
 (2k) § 2 Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2016 tritt mit 1. Jänner 2017 in Kraft.
 (2l) § 2 Abs. 3a in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft; gleichzeitig tritt § 26a samt Überschrift außer Kraft.
 (2m) § 6 Abs. 2 und § 26 Abs. 2 in der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, treten mit 1. Jänner 2019 in Kraft.
+(2n) § 13 Abs. 3 bis 8 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (3) Folgende Rechtsvorschriften werden aufgehoben:
 - 1. §§ 16 und 17 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896,
 - 2. das Gesetz RGBl. Nr. 1/1911 über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten und
