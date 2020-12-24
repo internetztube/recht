@@ -127,7 +127,7 @@ In den Fällen der Z 1 und 2 ist die Nichtigerklärung nur binnen drei Jahren na
 betrauen und als dezentrale Informationszentren bezeichnen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40198390","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40226992","since":"2020-12-24","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **3. Hauptstück**
 **Aufenthalts- und Niederlassungsberechtigungen**
@@ -144,7 +144,8 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 - 9. Aufenthaltstitel „Niederlassungsbewilligung – Künstler“, der zur befristeten Niederlassung und zur Ausübung einer unselbständigen Erwerbstätigkeit, für die eine schriftliche Mitteilung gemäß § 20d Abs. 1 Z 6 AuslBG erstellt wurde, oder einer selbständigen Erwerbstätigkeit berechtigt;
 - 10. Aufenthaltstitel „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“, der zur befristeten Niederlassung und zur Ausübung einer Erwerbstätigkeit, die gemäß § 1 Abs. 2 lit. b, c, d, f, g oder i AuslBG oder § 1 Z 1, 2, 4, 7, 8, 9 oder 12 Ausländerbeschäftigungsverordnung (AuslBVO), BGBl. Nr. 609/1990, vom Anwendungsbereich des AuslBG ausgenommen ist, berechtigt;
 - 11. Aufenthaltstitel „Niederlassungsbewilligung – Forscher“, der zur befristeten Niederlassung und zur Ausübung einer unselbständigen Erwerbstätigkeit für eine Forschungseinrichtung berechtigt;
-- 12. „Aufenthaltsbewilligung“ für einen vorübergehenden befristeten Aufenthalt im Bundesgebiet zu einem bestimmten Zweck (§§ 58 bis 69).
+- 12. „Aufenthaltsbewilligung“ für einen vorübergehenden befristeten Aufenthalt im Bundesgebiet zu einem bestimmten Zweck (§§ 58 bis 69);
+- 13. Aufenthaltstitel „Artikel 50 EUV“, der zur befristeten oder unbefristeten Niederlassung und zur Ausübung einer selbständigen sowie unselbständigen Erwerbstätigkeit berechtigt.
 (2) Der Bundesminister für Inneres legt das Aussehen und den Inhalt der Aufenthaltstitel nach Abs. 1 durch Verordnung fest. Die Aufenthaltstitel haben insbesondere Name, Vorname, Geburtsdatum, Lichtbild, ausstellende Behörde und Gültigkeitsdauer zu enthalten; sie gelten als Identitätsdokumente.
 (3) Die Aufenthaltsbewilligung (Abs. 1 Z 12) von Ehegatten, eingetragenen Partnern und minderjährigen ledigen Kindern hängt vom Bestehen der Aufenthaltsbewilligung des Zusammenführenden ab (§ 69).
 (4) Unbeschadet der §§ 32 und 33 ergibt sich der Berechtigungsumfang eines Aufenthaltstitels aus dem 2. Teil.
@@ -219,11 +220,11 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 (7) Der Fremde hat bei der Erstantragstellung ein Gesundheitszeugnis vorzulegen, wenn er auch für die Erlangung eines Visums (§ 21 FPG) ein Gesundheitszeugnis gemäß § 23 FPG benötigen würde.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40198593","since":"2019-01-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40226993","since":"2020-12-24","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **Quotenpflichtige Niederlassung**
 § 12. (1) Den Regelungen über die Quotenpflicht unterliegen gemäß § 13:
-- 1. die erstmalige Erteilung eines Aufenthaltstitels gemäß §§ 44 Abs. 1, 46 Abs. 1 Z 2, Abs. 4 und 5, 47 Abs. 4, 49 Abs. 1, 2 und 4 und 56 Abs. 3 und
+- 1. die erstmalige Erteilung eines Aufenthaltstitels gemäß §§ 44 Abs. 1, 46 Abs. 1 Z 2, Abs. 4 und 5, 47 Abs. 4 und 49 Abs. 1, 2 und 4 und
 - 2. die Zweckänderung eines gültigen Aufenthaltstitels, soweit der beantragte Aufenthaltstitel bei erstmaliger Erteilung quotenpflichtig wäre.
 (2) Anträge innerhalb eines Quotenjahres auf Erteilung eines der Quotenpflicht unterliegenden Aufenthaltstitels sind nach dem Datum und der Uhrzeit der Antragstellung bei der Behörde in ein nach Quotenjahren und Quotenarten zu führendes Register, das vom Landeshauptmann zu führen ist, aufzunehmen und diesem Quotenjahr zuzuordnen. Sofern ein Antrag abweichend von § 19 Abs. 1 nicht persönlich gestellt wird, ist im Falle der Behebung des Mangels für die Eintragung in das Register der Zeitpunkt des tatsächlichen persönlichen Erscheinens des Antragstellers bei der Behörde maßgeblich. In einem Quotenjahr gestellte Anträge sind unbeschadet des Erledigungszeitpunktes auf dieses Quotenjahr so lange anzurechnen, wie Quotenplätze im Register vorhanden sind.
 (3) Unbeschadet der sonstigen Voraussetzungen für die Erteilung des Aufenthaltstitels darf ein solcher nur dann erteilt werden, wenn ein aus dem Register nach Abs. 2 zugeordneter Quotenplatz zur Verfügung steht. Die Erteilung eines Aufenthaltstitels verringert die im Register nach Abs. 2 vorhandene Anzahl von Plätzen. Die konkrete Zuteilung eines Quotenplatzes erfolgt mit Erteilung des Aufenthaltstitels und in den Fällen des § 23 Abs. 2 mit Beauftragung der zuständigen Berufsvertretungsbehörde.
@@ -234,14 +235,14 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 (8) Aufenthaltstitel für Kinder, die gemäß § 31 Abs. 4 FPG rechtmäßig aufhältig sind, und Fremde, denen gemäß § 7 Abs. 1 Z 2 AsylG 2005 der Status eines Asylberechtigten rechtskräftig aberkannt wurde und die weiterhin im Bundesgebiet niedergelassen sind, unterliegen nicht der Quotenpflicht. Dies gilt ebenso für Kinder, die im Zeitraum zwischen der Antragstellung der Mutter und der Erteilung des Aufenthaltstitels geboren wurden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40211939","since":"2019-02-01","amended_by":"BGBl. I Nr. 14/2019"} -->
+<!-- {"label":"§ 13","id":"NOR40226994","since":"2020-12-24","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **Niederlassungsverordnung**
-§ 13. (1) Die Bundesregierung erlässt über Vorschlag des Bundesministers für Inneres im Einvernehmen mit dem Hauptausschuss des Nationalrates eine Verordnung, mit der für jeweils ein Kalenderjahr die Anzahl der Aufenthaltstitel gemäß §§ 44 Abs. 1, 46 Abs. 1 Z 2, Abs. 4 und 5, 47 Abs. 4, 49 Abs. 1, 2 und 4 und 56 Abs. 3 sowie die Höchstzahl der Beschäftigungsbewilligungen für befristet beschäftigte Fremde festgelegt werden (Niederlassungsverordnung).
+§ 13. (1) Die Bundesregierung erlässt über Vorschlag des Bundesministers für Inneres im Einvernehmen mit dem Hauptausschuss des Nationalrates eine Verordnung, mit der für jeweils ein Kalenderjahr die Anzahl der Aufenthaltstitel gemäß §§ 44 Abs. 1, 46 Abs. 1 Z 2, Abs. 4 und 5, 47 Abs. 4 und 49 Abs. 1, 2 und 4 sowie die Höchstzahl der Beschäftigungsbewilligungen für befristet beschäftigte Fremde festgelegt werden (Niederlassungsverordnung).
 (2) In der Niederlassungsverordnung ist getrennt nach Quotenarten die Anzahl der Aufenthaltstitel festzulegen, die
 - 1. Familienangehörigen gemäß § 46 Abs. 1 Z 2,
 - 2. Familienangehörigen von Drittstaatsangehörigen in den Fällen des § 46 Abs. 4,
-- 3. Drittstaatsangehörigen, die im Besitz einer „Niederlassungsbewilligung – Angehöriger“ sind und eine Zweckänderung auf einen Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ anstreben (§ 47 Abs. 4 und § 56 Abs. 3),
+- 3. Drittstaatsangehörigen, die im Besitz einer „Niederlassungsbewilligung – Angehöriger“ sind und eine Zweckänderung auf einen Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ anstreben (§ 47 Abs. 4),
 - 4. Drittstaatsangehörigen und deren Familienangehörigen, die sich ohne Erwerbsabsicht (§§ 44 Abs. 1 und 46 Abs. 5) auf Dauer in Österreich niederlassen dürfen und
 - 5. Drittstaatsangehörigen, die im Besitz eines Aufenthaltstitels „Daueraufenthalt – EU“ eines anderen Mitgliedstaates sind und zur Ausübung einer selbständigen oder unselbständigen Erwerbstätigkeit oder in den Fällen des § 49 Abs. 1 nach Österreich kommen wollen,
 in dem Kalenderjahr, für das die Verordnung erlassen wird (Quotenjahr), höchstens erteilt werden dürfen. Die Bundesregierung hat dabei die Entwicklung eines geordneten Arbeitsmarktes sicherzustellen und in der Niederlassungsverordnung die Aufenthaltstitel so auf die Länder aufzuteilen, wie es deren Möglichkeiten und Erfordernissen entspricht.
@@ -297,7 +298,7 @@ es sei denn, es wurde eine kürzere Dauer des Aufenthaltstitels beantragt oder d
 er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher mitgeteilt hat. Das Vorliegen der Voraussetzungen gemäß Z 1 oder 2 hat der Fremde nachzuweisen. Der Aufenthaltstitel „Daueraufenthalt – EU“ ist auch nach Aufgabe der Niederlassung auf Antrag zu verlängern.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40205359","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40226995","since":"2020-12-24","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **Verfahren bei Erstanträgen**
 § 21. (1) Erstanträge sind vor der Einreise in das Bundesgebiet bei der örtlich zuständigen Berufsvertretungsbehörde im Ausland einzubringen. Die Entscheidung ist im Ausland abzuwarten.
@@ -307,9 +308,9 @@ er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher
 - 3. Fremde bis längstens sechs Monate nach Verlust der österreichischen Staatsbürgerschaft, oder der Staatsangehörigkeit der Schweiz oder eines EWR-Staates;
 - 4. Kinder im Fall der Familienzusammenführung binnen sechs Monaten nach der Geburt, soweit der Zusammenführende, dem die Pflege und Erziehung zukommt, rechtmäßig aufhältig ist;
 - 5. Fremde, die zur visumfreien Einreise berechtigt sind, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
-- 6. Fremde, die eine „Niederlassungsbewilligung – Forscher“ (§ 43c) beantragen, und deren Familienangehörige sowie Fremde, die eine Aufenthaltsbewilligung „Student“ oder eine Aufenthaltsbewilligung „Freiwilliger“ beantragen, jeweils nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
+- 6. Fremde, die eine „Niederlassungsbewilligung – Forscher“ (§ 43c) beantragen, und deren Familienangehörige sowie Fremde, die eine Aufenthaltsbewilligung „Student“, eine Aufenthaltsbewilligung „Freiwilliger“ oder eine „Niederlassungsbewilligung“ gemäß § 56 Abs. 1 beantragen, jeweils nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
 - 7. Drittstaatsangehörige, die einen Aufenthaltstitel „Rot-Weiß-Rot – Karte“ gemäß § 41 Abs. 1 beantragen, während ihres rechtmäßigen Aufenthaltes im Bundesgebiet mit einem Visum gemäß § 24a FPG;
-- 8. Drittstaatsangehörige, die gemäß § 1 Abs. 2 lit. i oder j AuslBG oder § 1 Z 5, 7 oder 9 AuslBVO vom Anwendungsbereich des AuslBG ausgenommen sind oder die unter § 1 Z 4 Personengruppenverordnung 2014 – PersGV 2014, BGBl. II Nr. 340/2013, fallen und die eine „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“ oder eine Aufenthaltsbewilligung „Sonderfälle unselbständiger Erwerbstätigkeit“ beantragen, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
+- 8. Drittstaatsangehörige, die gemäß § 1 Abs. 2 lit. i oder j AuslBG oder § 1 Z 5, 7 oder 9 AuslBVO vom Anwendungsbereich des AuslBG ausgenommen sind oder die unter § 1 Z 4 Personengruppenverordnung 2018 – PersGV 2018, BGBl. II Nr. 63/2019, fallen und die eine „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“ oder eine Aufenthaltsbewilligung „Sonderfälle unselbständiger Erwerbstätigkeit“ beantragen, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
 - 9. Drittstaatsangehörige, die über ein österreichisches Reife-, Reifeprüfungs- oder Diplomprüfungszeugnis einer in- oder ausländischen Schule verfügen, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts und
 - 10. Drittstaatsangehörige, die über einen gültigen Aufenthaltstitel „ICT“ eines anderen Mitgliedstaates (§ 58a) oder einen gültigen Aufenthaltstitel „Forscher“ eines anderen Mitgliedstaates (§ 61) verfügen.
 (3) Abweichend von Abs. 1 kann die Behörde auf begründeten Antrag die Antragstellung im Inland zulassen, wenn kein Erteilungshindernis gemäß § 11 Abs. 1 Z 1, 2 oder 4 vorliegt und die Ausreise des Fremden aus dem Bundesgebiet zum Zweck der Antragstellung nachweislich nicht möglich oder nicht zumutbar ist:
@@ -536,15 +537,15 @@ notwendig und verhältnismäßig ist.
 (Anm.: Abs. 3 aufgehoben durch Art. 84 Z 19, BGBl. I Nr. 32/2018)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40198404","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 41","id":"NOR40226996","since":"2020-12-24","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **2. TEIL**
 **BESONDERER TEIL**
 **1. Hauptstück**
 **Niederlassung von Drittstaatsangehörigen**
 **Aufenthaltstitel „Rot-Weiß-Rot – Karte“**
-§ 41. (1) Drittstaatsangehörigen kann ein Aufenthaltstitel „Rot-Weiß-Rot – Karte“ erteilt werden, wenn sie die Voraussetzungen des 1. Teiles erfüllen und eine schriftliche Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß § 20d Abs. 1 Z 1 AuslBG vorliegt.
-(2) Drittstaatsangehörigen kann ein Aufenthaltstitel „Rot-Weiß-Rot – Karte“ erteilt werden, wenn sie die Voraussetzungen des 1. Teiles erfüllen und
+§ 41. (1) Drittstaatsangehörigen kann ein Aufenthaltstitel „Rot-Weiß-Rot – Karte“ erteilt werden, wenn sie die Voraussetzungen des 1. Teiles mit Ausnahme des § 11 Abs. 2 Z 2 erfüllen und eine schriftliche Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß § 20d Abs. 1 Z 1 AuslBG vorliegt.
+(2) Drittstaatsangehörigen kann ein Aufenthaltstitel „Rot-Weiß-Rot – Karte“ erteilt werden, wenn sie die Voraussetzungen des 1. Teiles mit Ausnahme des § 11 Abs. 2 Z 2 erfüllen und
 - 1. eine schriftliche Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß § 20d Abs. 1 Z 2 AuslBG,
 - 2. eine schriftliche Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß § 20d Abs. 1 Z 3 AuslBG,
 - 3. eine schriftliche Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß § 20d Abs. 1 Z 4 AuslBG,
@@ -558,7 +559,7 @@ vorliegt.
 (5) Der Aufenthaltstitel „Rot-Weiß-Rot – Karte“ ist für die Dauer von zwei Jahren auszustellen. Weist der Arbeitsvertrag im Falle des Abs. 1 oder Abs. 2 Z 1 bis 3 eine kürzere Dauer auf, ist der Aufenthaltstitel für einen um drei Monate über die Dauer des Arbeitsvertrags hinausgehenden Zeitraum, längstens jedoch für zwei Jahre auszustellen.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40206175","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 41a","id":"NOR40226997","since":"2020-12-24","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“**
 § 41a. (1) Drittstaatsangehörigen kann in einem Verfahren gemäß § 24 Abs. 4 oder § 26 ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ erteilt werden, wenn
@@ -566,7 +567,7 @@ vorliegt.
 - 2. sie die Voraussetzungen des 1. Teiles erfüllen und
 - 3. eine Mitteilung gemäß § 20e Abs. 1 Z 2 AuslBG vorliegt.
 (2) Drittstaatsangehörigen kann in einem Verfahren gemäß § 24 Abs. 4 oder § 26 ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ erteilt werden, wenn
-- 1. sie bereits zwei Jahre einen Aufenthaltstitel gemäß § 42 besitzen,
+- 1. sie bereits zwei Jahre einen Aufenthaltstitel gemäß § 42 oder § 50a Abs. 1 besitzen,
 - 2. sie die Voraussetzungen des 1. Teiles erfüllen und
 - 3. eine Mitteilung gemäß § 20e Abs. 1 Z 3 AuslBG vorliegt.
 (3) Drittstaatsangehörigen ist von Amts wegen ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ zu erteilen, wenn eine Mitteilung des Bundesamtes für Fremdenwesen und Asyl gemäß § 59 Abs. 4 AsylG 2005 vorliegt. Der Aufenthaltstitel ist unverzüglich, längstens jedoch binnen acht Wochen ab Zustellung der Mitteilung des Bundesamtes für Fremdenwesen und Asyl, zu erteilen. § 20 Abs. 2 gilt sinngemäß.
@@ -663,7 +664,7 @@ verfügen.
 (5) Die „Niederlassungsbewilligung – Forscher“ ist für die Dauer von zwei Jahren auszustellen, es sei denn, die Aufnahmevereinbarung weist eine kürzere Dauer auf. In diesen Fällen ist der Aufenthaltstitel für einen um drei Monate über die Dauer der Aufnahmevereinbarung hinausgehenden Zeitraum auszustellen.
 
 ## § 43d
-<!-- {"label":"§ 43d","id":"NOR40205362","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 43d","id":"NOR40226999","since":"2020-12-24","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **Aufnahmevereinbarung**
 § 43d. Die Forschungseinrichtung hat vor Abschluss einer Aufnahmevereinbarung die Qualifikation des Forschers für das konkrete Forschungsprojekt zu prüfen. Diese hat jedenfalls zu enthalten:
@@ -673,6 +674,7 @@ verfügen.
 - 4. die Zusage der Forschungseinrichtung zur Aufnahme des Drittstaatsangehörigen;
 - 5. die Zusage des Forschers, dass er sich bemühen wird, die Forschungstätigkeit abzuschließen;
 - 6. gegebenenfalls Angaben zu einem beabsichtigten Aufenthalt als Forscher in einem weiteren Mitgliedstaat, falls dieser zum Zeitpunkt der Antragstellung bereits bekannt ist.
+In der Aufnahmevereinbarung ist ferner vorzusehen, dass diese automatisch endet, wenn das Rechtsverhältnis zwischen dem Forscher und der Forschungseinrichtung beendet, der Antrag auf Erteilung einer „Niederlassungsbewilligung – Forscher“ rechtskräftig ab- oder zurückgewiesen oder die „Niederlassungsbewilligung – Forscher“ rechtskräftig entzogen wurde.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40198411","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
@@ -719,7 +721,7 @@ er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher
 Der Zeitraum zwischen Einbringung des Antrages auf internationalen Schutz (§ 17 Abs. 2 AsylG 2005) und Zuerkennung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten ist zur Hälfte, sofern dieser Zeitraum 18 Monate übersteigt zur Gänze, auf die Fünfjahresfrist anzurechnen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40205363","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 46","id":"NOR40227000","since":"2020-12-24","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **Bestimmungen über die Familienzusammenführung**
 § 46. (1) Familienangehörigen von Drittstaatsangehörigen ist ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ zu erteilen, wenn sie die Voraussetzungen des 1. Teiles erfüllen, und
@@ -728,8 +730,9 @@ Der Zeitraum zwischen Einbringung des Antrages auf internationalen Schutz (§ 17
 - 2. ein Quotenplatz vorhanden ist und der Zusammenführende
   - a) einen Aufenthaltstitel „Daueraufenthalt – EU“ innehat,
   - b) einen Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“, ausgenommen einen solchen gemäß § 41a Abs. 1, 4 oder 7a innehat,
-  - c) Asylberechtigter ist und § 34 Abs. 2 AsylG 2005 nicht gilt, oder
-  - d. als unionsrechtlich aufenthaltsberechtigter Drittstaatsangehöriger über eine Aufenthaltskarte gemäß § 54 oder eine Daueraufenthaltskarte gemäß § 54a verfügt.
+  - c) Asylberechtigter ist und § 34 Abs. 2 AsylG 2005 nicht gilt,
+  - d) als unionsrechtlich aufenthaltsberechtigter Drittstaatsangehöriger über eine Aufenthaltskarte gemäß § 54 oder eine Daueraufenthaltskarte gemäß § 54a verfügt oder
+  - e) einen Aufenthaltstitel „Artikel 50 EUV“ innehat.
 (2) Soll im Fall einer Familienzusammenführung gemäß Abs. 1 Z 2 oder Abs. 4 ein Aufenthaltstitel quotenfrei erteilt werden, hat die Behörde auch über einen gesonderten Antrag als Vorfrage zur Prüfung der Gründe nach § 11 Abs. 3 zu entscheiden und gesondert über diesen abzusprechen, wenn dem Antrag nicht Rechnung getragen wird. Ein solcher Antrag ist nur zulässig, wenn gleichzeitig ein Antrag in der Hauptfrage auf Familienzusammenführung eingebracht wird oder ein solcher bereits anhängig ist.
 (3) Familienangehörigen von Inhabern eines Aufenthaltstitels „Blaue Karte EU“ kann ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ ausgestellt werden, wenn sie die Voraussetzungen des 1. Teiles erfüllen. Gleiches gilt, wenn der nunmehrige Inhaber eines Aufenthaltstitels ursprünglich einen Aufenthaltstitel „Blaue Karte EU“ innehatte. Bei Familienangehörigen von Inhabern eines Aufenthaltstitels „Blaue Karte EU“ richtet sich die Geltungsdauer des Aufenthaltstitels „Rot-Weiß-Rot – Karte plus“ nach der Geltungsdauer des Aufenthaltstitels des Zusammenführenden.
 (4) Familienangehörigen von Drittstaatsangehörigen ist eine „Niederlassungsbewilligung“ zu erteilen, wenn
@@ -912,18 +915,14 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 (6) Erwächst eine Aufenthaltsbeendigung in Rechtskraft, ist ein nach diesem Bundesgesetz anhängiges Verfahren einzustellen. Das Verfahren ist im Fall der Aufhebung einer Aufenthaltsbeendigung fortzusetzen, wenn nicht neuerlich eine aufenthaltsbeendende Maßnahme gesetzt wird.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40149046","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 56","id":"NOR40227001","since":"2020-12-24","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **Sonderfälle der Niederlassung von Angehörigen von EWR-Bürgern**
-§ 56. (1) Drittstaatsangehörigen, die Angehörige im Sinne des § 52 Abs. 1 Z 4 und 5 von EWR-Bürgern gemäß § 51 sind, kann auf Antrag eine quotenfreie „Niederlassungsbewilligung – Angehöriger“ erteilt werden, wenn sie die Voraussetzungen des 1. Teiles erfüllen. Unbeschadet eigener Unterhaltsmittel, hat der zusammenführende EWR-Bürger gemäß § 51 jedenfalls auch eine Haftungserklärung abzugeben.
+§ 56. (1) Drittstaatsangehörigen, die Angehörige im Sinne des § 52 Abs. 1 Z 4 und 5 von EWR-Bürgern gemäß § 51 sind, kann auf Antrag eine quotenfreie „Niederlassungsbewilligung“ erteilt werden, wenn sie die Voraussetzungen des 1. Teiles mit Ausnahme des § 11 Abs. 2 Z 2 erfüllen. Unbeschadet eigener Unterhaltsmittel, hat der zusammenführende EWR-Bürger gemäß § 51 jedenfalls auch eine Haftungserklärung abzugeben.
 (2) Zum Nachweis dieses Rechts sind ein gültiger Personalausweis oder Reisepass, die Anmeldebescheinigung oder die Bescheinigung des Daueraufenthalts des zusammenführenden EWR-Bürgers sowie folgende Nachweise vorzulegen:
 - 1. nach § 52 Abs. 1 Z 4: der Nachweis des Bestehens einer dauerhaften Beziehung mit dem EWR-Bürger;
 - 2. nach § 52 Abs. 1 Z 5: ein urkundlicher Nachweis einer zuständigen Behörde des Herkunftsstaates über die Unterhaltsleistung des EWR-Bürgers oder des Lebens in häuslicher Gemeinschaft oder der Nachweis der schwerwiegenden gesundheitlichen Gründe, die die persönliche Pflege durch den EWR-Bürger zwingend erforderlich machen.
-(3) Angehörigen nach Abs. 1 kann ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ erteilt werden, wenn
-- 1. sie die Voraussetzungen des 1. Teiles erfüllt haben,
-- 2. ein Quotenplatz vorhanden ist und
-- 3. eine schriftliche Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß § 20e Abs. 1 Z 1 AuslBG vorliegt.
-§ 47 Abs. 5 gilt sinngemäß.
+(3) Entscheidungen über die Erteilung eines Aufenthaltstitels gemäß Abs. 1 sind von der zuständigen Niederlassungsbehörde unverzüglich, längstens jedoch binnen 90 Tagen zu treffen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40128795","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
@@ -932,10 +931,10 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 § 57. Die Bestimmungen der §§ 51 bis 56 finden auch auf Schweizer Bürger, die das ihnen auf Grund des Freizügigkeitsabkommens EG-Schweiz zukommende Aufenthaltsrecht von mehr als drei Monaten in Anspruch genommen haben, und deren Angehörige Anwendung. Für Angehörige von Österreichern gelten die Bestimmungen der §§ 52 bis 56 sinngemäß, sofern der Österreicher sein unionsrechtliches oder das ihm auf Grund des Freizügigkeitsabkommens EG-Schweiz zukommende Aufenthaltsrecht von mehr als drei Monaten in einem anderen EWR-Mitgliedstaat oder in der Schweiz in Anspruch genommen hat und im Anschluss an diesen Aufenthalt nach Österreich nicht bloß vorübergehend zurückkehrt.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR40205371","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 57a","id":"NOR40227002","since":"2020-12-24","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **Verordnungsermächtigung zur Durchführung eines Austrittsabkommens gemäß Art. 50 EUV**
-§ 57a. Der Bundesminister für Inneres ist ermächtigt, die zur Durchführung eines Austrittsabkommens gemäß Art. 50 EUV im Geltungsbereich dieses Bundesgesetzes erforderlichen Bestimmungen, insbesondere zum Verfahren, mit Verordnung festzulegen.
+§ 57a. Der Bundesminister für Inneres ist ermächtigt, die zur Durchführung eines Austrittsabkommens gemäß Art. 50 EUV erforderlichen Bestimmungen hinsichtlich Einreise, Aufenthalt und Aufenthaltsbeendigung mit Verordnung festzulegen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40198417","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
@@ -1148,14 +1147,14 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 § 79. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40198427","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 80","id":"NOR40227004","since":"2020-12-24","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **Verweisungen**
 § 80. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Soweit in diesem Bundesgesetz auf die AuslBVO oder die PersGV 2014 verwiesen wird, bezieht sich dies auf die Rechtsnorm zum Zeitpunkt des Inkrafttretens des Verweises nach diesem Bundesgesetz.
+(2) Soweit in diesem Bundesgesetz auf die AuslBVO oder die PersGV 2018 verwiesen wird, bezieht sich dies auf die Rechtsnorm zum Zeitpunkt des Inkrafttretens des Verweises nach diesem Bundesgesetz.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40205369","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 81","id":"NOR40227005","since":"2020-12-24","amended_by":"BGBl. I Nr. 145/2020"} -->
 
 **Übergangsbestimmungen**
 § 81. (1) Verfahren auf Erteilung von Aufenthalts- und Niederlassungsberechtigungen, die bei In-Kraft-Treten dieses Bundesgesetzes anhängig sind, sind nach den Bestimmungen dieses Bundesgesetzes zu Ende zu führen.
@@ -1214,9 +1213,10 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (45) Vor dem 1. Oktober 2017 ausgestellte Bestätigungen gemäß § 64 Abs. 4 gelten innerhalb ihrer Gültigkeitsdauer und ihres Berechtigungsumfanges als Bestätigungen gemäß § 64 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 145/2017 bis 31. März 2018 weiter. § 21 Abs. 2 Z 8 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 145/2017 gilt für Inhaber solcher Bestätigungen bis 31. März 2018 weiter.
 (46) Vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 56/2018, erteilte Aufenthaltsbewilligungen „Studierender“ gelten innerhalb ihrer Gültigkeitsdauer als Aufenthaltsbewilligungen „Student“ weiter.
 (47) Vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 56/2018, anhängige Verfahren zur Erteilung einer „Niederlassungsbewilligung – Forscher“ oder einer Aufenthaltsbewilligung „Studierender“ sind ehestmöglich, längstens jedoch binnen acht Wochen nach Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 56/2018, oder binnen sechs Monaten nach Antragstellung, je nachdem welcher Zeitpunkt früher Eintritt, zu Ende zu führen.
+(48) Für Drittstaatsangehörige, denen vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 145/2020 ein Aufenthaltstitel „Niederlassungsbewilligung – Angehöriger“ gemäß § 56 Abs. 1 erteilt wurde, gilt § 41a Abs. 7 sinngemäß mit der Maßgabe, dass anstelle der „Niederlassungsbewilligung“ die „Niederlassungsbewilligung – Angehöriger“ tritt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40222617","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 82","id":"NOR40229262","since":"2020-12-24","amended_by":"BGBl. I Nr. 146/2020"} -->
 
 **In-Kraft-Treten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
