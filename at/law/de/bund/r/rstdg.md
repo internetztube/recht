@@ -402,6 +402,14 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 (4) § 4 des Bundes-Gleichbehandlungsgesetzes ist mit der Maßgabe anzuwenden, daß von der „Herabsetzung der Wochendienstzeit“ auch die „Herabsetzung der Auslastung“ und von der „Teilbeschäftigung“ auch die „Teilauslastung“ erfaßt sind.
 (5) Der Personalsenat hat seinen Besetzungsvorschlag zu begründen und sich in der Begründung über das Maß der Eignung jedes einzelnen Bewerbers zu äußern.
 
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR40230496","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+
+**Einholung ergänzender Stellungnahmen**
+§ 33a. (1) Beabsichtigt die Bundesministerin oder der Bundesminister für Justiz, keinem der Besetzungsvorschläge der Personalsenate zu folgen, so ist dies unter Darlegung der dafür wesentlichen Erwägungen den Personalsenaten schriftlich mitzuteilen.
+(2) Jeder auf diese Weise befasste Personalsenat kann binnen einer Frist von 14 Tagen eine schriftliche Stellungnahme dazu abgeben.
+(3) Die Bundesministerin oder der Bundesminister für Justiz hat bei Vorlage ihres oder seines Ernennungsvorschlags an die Bundespräsidentin oder den Bundespräsidenten allfällige Stellungnahmen nach Abs. 2 sowie die Erwägungen nach Abs. 1, die zu einer Abweichung von der Reihung der Personalsenate geführt haben, anzuschließen. Die Personalsenate sind darüber schriftlich in Kenntnis zu setzen.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12117531","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
@@ -429,13 +437,14 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 (6) Im Fall der Verhinderung oder des Ausscheidens von Wahlmitgliedern oder im Fall des Eintretens eines Vizepräsidenten, der dem Personalsenat schon auf Grund der Wahl angehört, nach Abs. 4 haben die Ersatzmitglieder nach der Zahl ihrer Wahlpunkte einzutreten. Reicht die Zahl der Ersatzmitglieder nicht aus, so ist für den Rest der Funktionsdauer eine Ergänzungswahl durchzuführen, bei der unter sinngemäßer Anwendung der Bestimmungen über die Personalsenatswahl so viele weitere Ersatzmitglieder zu wählen sind, daß wiederum die nach Abs. 5 vorgesehene Zahl an Ersatzmitgliedern erreicht wird; die neugewählten Ersatzmitglieder haben nach den bisherigen Ersatzmitgliedern entsprechend der Zahl ihrer Wahlpunkte einzutreten.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR12107801","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 36a","id":"NOR40230449","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Bildung der Außensenate**
-§ 36a. (1) Bei jedem Oberlandesgericht und beim Obersten Gerichtshof ist neben dem Personalsenat nach § 36 ein weiterer Personalsenat als Außensenat zu bilden. Die Zuständigkeit des Außensenates ist dann gegeben, wenn sie im Gesetz ausdrücklich festgelegt ist. Soweit die §§ 46a und 46b nicht Sonderbestimmungen für die Außensenate enthalten, sind die Bestimmungen über die Personalsenatswahl mit Ausnahme der §§ 38, 39 Abs. 2 letzter Satz und 40 auch auf die Wahl der Außensenatsmitglieder anzuwenden.
-(2) Der Außensenat setzt sich aus den Mitgliedern kraft Amtes nach § 36 Abs. 3 und 4 und beim Oberlandesgericht aus drei, beim Obersten Gerichtshof aus fünf Außensenatsmitgliedern zusammen.
-(3) Die Außensenatsmitglieder (Außensenatsersatzmitglieder) des Personalsenates des Oberlandesgerichtes werden von den Wahlmitgliedern der Personalsenate der Gerichtshöfe erster Instanz dieses Oberlandesgerichtssprengels aus dem Kreis aller zum Stichtag (§ 37 Abs. 4) wählbaren Richter des Oberlandesgerichtssprengels gewählt.
-(4) Die Außensenatsmitglieder (Außensenatsersatzmitglieder) des Personalsenates des Obersten Gerichtshofes werden von den Wahlmitgliedern der Personalsenate der Oberlandesgerichte aus dem Kreis aller zum Stichtag (§ 37 Abs. 4) bei den Oberlandesgerichten und beim Obersten Gerichtshof wählbaren Richter gewählt.
+§ 36a. (1) Bei jedem Oberlandesgericht und beim Obersten Gerichtshof ist neben dem Personalsenat nach § 36 ein weiterer Personalsenat als Außensenat zu bilden. Die Zuständigkeit des Außensenates ist dann gegeben, wenn sie im Gesetz ausdrücklich festgelegt ist. Soweit die §§ 46a und 46b nicht Sonderbestimmungen für die Außensenate enthalten, sind die Bestimmungen über die Personalsenatswahl – mit Ausnahme der §§ 38 und 40 – auch auf die Wahl der Außensenatsmitglieder anzuwenden.
+(2) Der Außensenat besteht aus den Mitgliedern kraft Amtes nach § 36 Abs. 3 und 4 und beim Oberlandesgericht aus drei gewählten, beim Obersten Gerichtshof aus fünf gewählten Außensenatsmitgliedern.
+(2a) Für die drei gewählten Außensenatsmitglieder beim Oberlandesgericht sind sechs Außensenatsersatzmitglieder, für die fünf gewählten Außensenatsmitglieder beim Obersten Gerichtshof sind zehn Außensenatsersatzmitglieder zu wählen. Deren Funktionsdauer entspricht jener in § 36 Abs. 5 zweiter Satz.
+(3) Die Außensenatsmitglieder (Außensenatsersatzmitglieder) des Personalsenates des Oberlandesgerichtes werden von den Wahlmitgliedern der Personalsenate der Gerichtshöfe erster Instanz dieses Oberlandesgerichtssprengels aus dem Kreis aller zum Stichtag (§ 37 Abs. 4) wählbaren Richterinnen und Richter des Oberlandesgerichtssprengels gewählt.
+(4) Die Außensenatsmitglieder (Außensenatsersatzmitglieder) des Personalsenates des Obersten Gerichtshofes werden von den Wahlmitgliedern der Personalsenate der Oberlandesgerichte aus dem Kreis aller zum Stichtag (§ 37 Abs. 4) bei den Oberlandesgerichten und beim Obersten Gerichtshof wählbaren Richterinnen und Richter gewählt.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40031346","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -457,13 +466,13 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 (3) Bis zum Ablauf des zweiten Arbeitstages nach Ende der Einsichtsfrist kann jeder Richter gegen die Richtigkeit und Vollständigkeit des Verzeichnisses schriftlich Einspruch erheben. Über Einsprüche gegen das Verzeichnis der wahlberechtigten und der wählbaren Richter entscheidet die Wahlkommission.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40048368","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 39","id":"NOR40230450","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Wahlkommission**
 **Durchführung der Wahl**
-§ 39. (1) Zur Durchführung der Wahl ist eine Wahlkommission zu bilden, die aus dem Präsidenten als Vorsitzenden und den zwei vom Präsidenten abgesehen an Lebensjahren ältesten Richtern des Gerichtshofes, die an der persönlichen Ausübung des Wahlrechtes nicht verhindert sind, besteht.
-(2) Die Wahl ist geheim. Das Wahlrecht ist persönlich auszuüben. Der Richter, der infolge Erkrankung, Beurlaubung oder dienstlicher Abwesenheit an der persönlichen Ausübung des Wahlrechtes verhindert ist, kann einen wahlberechtigten Richter zur Ausübung des Stimmrechtes schriftlich bevollmächtigen; die Vollmacht ist zu den Wahlakten zu nehmen.
-(3) Das Wahlrecht ist durch Übergabe der in ein zur Verfügung gestelltes Wahlkuvert gesteckten amtlichen Stimmzettel an die Wahlkommission auszuüben. Die Richter derjenigen Bezirksgerichte, die nicht im selben Amtsgebäude wie der Gerichtshof erster Instanz untergebracht sind, haben am Wahltag die amtlichen Stimmzettel in verschlossenen Wahlkuverts dem Vorsteher des Bezirksgerichtes zu übergeben, der die ungeöffneten Kuverts mit einem Verzeichnis der Richter, die das Stimmrecht ausgeübt haben, unverzüglich der Wahlkommission vorzulegen hat.
+§ 39. (1) Zur Durchführung der Wahl ist eine Wahlkommission zu bilden, die aus der Präsidentin als Vorsitzender oder dem Präsidenten als Vorsitzendem und den zwei – von der Präsidentin oder vom Präsidenten abgesehen – an Lebensjahren ältesten Richterinnen oder Richtern des Gerichtshofs, die an der persönlichen Ausübung des Wahlrechtes nicht verhindert sind, besteht.
+(2) Die Wahl ist geheim. Das Wahlrecht ist persönlich auszuüben. Die Richterin oder der Richter kann eine wahlberechtigte Richterin oder einen wahlberechtigten Richter zur Ausübung des Wahlrechts gemäß Abs. 3 schriftlich bevollmächtigen; die Vollmacht ist zu den Wahlakten zu nehmen.
+(3) Das Wahlrecht ist durch Übergabe der in ein zur Verfügung gestelltes Wahlkuvert gesteckten amtlichen Stimmzettel an die Wahlkommission auszuüben. Die Richterinnen und Richter derjenigen Bezirksgerichte, die nicht im selben Amtsgebäude wie der Gerichtshof erster Instanz untergebracht sind, haben am Wahltag die amtlichen Stimmzettel in verschlossenen Wahlkuverts der Vorsteherin oder dem Vorsteher des Bezirksgerichtes zu übergeben, die oder der die ungeöffneten Kuverts mit einem Verzeichnis der Richterinnen und Richter, die das Stimmrecht ausgeübt haben, unverzüglich der Wahlkommission vorzulegen hat.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40171950","since":"2015-07-01","amended_by":"BGBl. I Nr. 65/2015"} -->
@@ -517,7 +526,7 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 (2) Über die Anfechtung einer bei einem Gerichtshof erster Instanz abgehaltenen Wahl entscheidet der Personalsenat des Oberlandesgerichtes, über die Anfechtung einer bei einem Oberlandesgericht oder beim Obersten Gerichtshof abgehaltenen Wahl entscheidet der Personalsenat des Obersten Gerichtshofes. Die Wahl ist neu durchzuführen, wenn es rechnerisch möglich ist, daß ohne den geltend gemachten Wahlanfechtungsgrund ein anderer Richter als Mitglied oder Ersatzmitglied gewählt gewesen wäre.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40230452","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 46a","id":"NOR40230497","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Sonderbestimmungen für die Außensenate bei den Oberlandesgerichten**
 § 46a. (1) Sobald die Wahlergebnisse bei allen Gerichtshöfen erster Instanz eines Oberlandesgerichtssprengels endgültig feststehen, hat der Präsident des Oberlandesgerichtes die Wahlkommission des Oberlandesgerichtes und die Wahlmitglieder der Personalsenate der Gerichtshöfe erster Instanz dieses Oberlandesgerichtssprengels – unter Anschluß der Wahlergebnisse dieser Gerichtshöfe und je einer Ausfertigung der beim Oberlandesgericht und bei den unterstellten Gerichtshöfen erster Instanz verwendeten Listen der wählbaren Richter – zu einer Sitzung beim Oberlandesgericht einzuberufen, die an einem Arbeitstag im Dezember abzuhalten ist und in der die drei Außensenatsmitglieder und die sechs Außensenatsersatzmitglieder des Außensenates des Oberlandesgerichtes zu wählen sind. Falls ein Wahlmitglied verhindert ist, hat das nächstberufene Ersatzmitglied des Personalsenates des betreffenden Gerichtshofes erster Instanz teilzunehmen.
@@ -531,10 +540,10 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 (9) § 46 ist mit der Maßgabe anzuwenden, daß jeder wählbare Richter anfechtungsberechtigt ist. Über die Anfechtung der Wahl entscheidet der Personalsenat des Obersten Gerichtshofes.
 
 ## § 46b
-<!-- {"label":"§ 46b","id":"NOR12107812","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 46b","id":"NOR40230453","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Sonderbestimmungen für den Außensenat des Obersten Gerichtshofes**
-§ 46b. (1) Sobald die Wahlergebnisse bei allen Oberlandesgerichten endgültig feststehen, hat der Präsident des Obersten Gerichtshofes die Wahlkommission des Obersten Gerichtshofes und die Wahlmitglieder der Personalsenate der Oberlandesgerichte unter Anschluß der Wahlergebnisse der Oberlandesgerichte und je einer Ausfertigung der bei den Oberlandesgerichten und beim Obersten Gerichtshof verwendeten Listen der wählbaren Richter zu einer Sitzung beim Obersten Gerichtshof einzuberufen, die an einem Arbeitstag im Dezember abzuhalten ist und in der die fünf Außensenatsmitglieder und die zehn Außensenatsersatzmitglieder des Personalsenates des Obersten Gerichtshofes (Außensenat) zu wählen sind. Falls ein Wahlmitglied verhindert ist, hat das nächstberufene Ersatzmitglied des Personalsenates des betreffenden Oberlandesgerichtes teilzunehmen.
+§ 46b. (1) Sobald die Wahlergebnisse bei allen Oberlandesgerichten endgültig feststehen, hat die Präsidentin oder der Präsident des Obersten Gerichtshofes die Wahlkommission des Obersten Gerichtshofes und die Wahlmitglieder der Personalsenate der Oberlandesgerichte – unter Anschluss der Wahlergebnisse der Oberlandesgerichte und je einer Ausfertigung der bei den Oberlandesgerichten und beim Obersten Gerichtshof verwendeten Listen der wählbaren Richterinnen und Richter – zu einer Sitzung beim Obersten Gerichtshof einzuberufen, die an einem Arbeitstag im Dezember abzuhalten ist und in der die fünf Außensenatsmitglieder und die zehn Außensenatsersatzmitglieder des Personalsenates des Obersten Gerichtshofes (Außensenat) zu wählen sind.
 (2) Wählbar sind alle Richter des Obersten Gerichtshofes und der Oberlandesgerichte, die in die bei den Personalsenatswahlen verwendeten Listen der wählbaren Richter eingetragen sind.
 (3) Gewählt sind die Richter mit den fünf höchsten Punktezahlen. Die zehn Richter mit den nächstniedrigeren Punktezahlen sind als Ersatzmitglieder gewählt.
 (4) § 46a Abs. 3, 8 und 9 ist anzuwenden, Abs. 3 mit der Maßgabe, daß Stimmzettel nach dem Muster in der Anlage 4 zu verwenden sind.
@@ -915,10 +924,10 @@ Ein festes Gehalt gebührt:
 - 2. alle übrigen Richter 45,1 Euro.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40171957","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 69","id":"NOR40230459","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Personalverzeichnis**
-§ 69. (1) Für die Richterinnen und Richter im Bereich einer Dienstbehörde erster Instanz ist ein Personalverzeichnis zu führen und den Richterinnen und Richtern, den Mitgliedern der Personalsenate sowie den ständig mit Personalangelegenheiten der Richter befassten Bediensteten möglichst in elektronischer Form zur Einsicht zur Verfügung zu stellen.
+§ 69. (1) Für die Richterinnen und Richter im Bereich einer Dienstbehörde erster Instanz ist ein Personalverzeichnis zu führen und den Richterinnen und Richtern, den Mitgliedern der Personalsenate sowie den ständig mit Personalangelegenheiten der Richter befassten Bediensteten in elektronischer Form zur Einsicht zur Verfügung zu stellen.
 (2) Die Richter sind nach Planstellen getrennt anzuführen. Folgende Personaldaten sind anzugeben:
 - 1. Name und Geburtsdatum,
 (Anm.: Z 2 aufgehoben durch BGBl. I Nr. 65/2015)
@@ -971,11 +980,12 @@ Ein festes Gehalt gebührt:
 (3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40206051","since":"2018-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 72","id":"NOR40230461","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Urlaubsausmaß**
 § 72. (1) In jedem Kalenderjahr gebührt ein Erholungsurlaub im Ausmaß von 200 Stunden. Das Urlaubsausmaß erhöht sich ab dem Kalenderjahr, in dem der 43. Geburtstag vor dem 1. Juli liegt, auf 240 Stunden. Liegt der 43. Geburtstag in diesem Kalenderjahr nach dem 30. Juni, erhöht sich das Urlaubsausmaß ab dem darauf folgenden Kalenderjahr.
 (2) In dem Kalenderjahr, in dem das öffentlich-rechtliche Dienstverhältnis begründet wird, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Erholungsurlaub. Ergeben sich bei der Ermittlung des Urlaubsanspruchs Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
+(2a) Ist dem Dienstverhältnis ein Dienst- oder Ausbildungsverhältnis zum Bund unmittelbar vorangegangen, ist bei der Anwendung des Abs. 2 so vorzugehen, als ob das Dienstverhältnis mit dem ersten Tag des früheren Dienst- oder Ausbildungsverhältnisses begonnen hätte. Der im vorangegangenen Dienst- oder Ausbildungsverhältnis zum Bund verbrauchte Erholungsurlaub oder vergleichbare Freistellungsanspruch ist vom gesamten Urlaubsanspruch abzuziehen.
 (3) Das in Abs. 1 und § 72a ausgedrückte Urlaubsausmaß ändert sich entsprechend, wenn die Auslastung einer Richterin oder eines Richters gemäß §§ 75d Abs. 3, 75e, 75g, 76a, 76b, 76e oder aufgrund einer Teilauslastung nach dem MSchG oder nach dem VKG ermäßigt ist.
 (4) Anlässlich jeder Verfügung einer Änderung im Sinne des Abs. 3 ist das gemäß Abs. 1 und § 72a ausgedrückte Urlaubsausmaß für das jeweilige Kalenderjahr entsprechend der über das gesamte Kalenderjahr gemessenen durchschnittlichen Auslastung neu zu berechnen. Nicht verfallene Ansprüche auf Erholungsurlaub aus vorangegangenen Kalenderjahren bleiben davon unberührt.
 (5) Fallen in ein Kalenderjahr Zeiten
@@ -1195,10 +1205,10 @@ bis auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (5) Soweit für eine neuerliche Herabsetzung der Auslastung nur mehr weniger als ein Jahr zur Verfügung steht, kann abweichend vom § 76a Abs. 2 die Auslastung für diesen kürzeren Zeitraum herabgesetzt werden.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR40185740","since":"2016-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 76d","id":"NOR40230464","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach den §§ 68c oder 170a gebühren im aliquoten Ausmaß, wenn
-- 1. seine Auslastung nach den §§ 75e, 75g, 76a, 76b oder 76e herabgesetzt worden ist oder
+- 1. seine Auslastung nach den §§ 75e, 75g, 76a, 76b, 76e oder 76f herabgesetzt worden ist oder
 - 2. er eine Teilauslastung nach dem MSchG oder nach dem VKG in Anspruch nimmt.
 Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Zeitraum wirksam, für den die Maßnahme nach der Z 1 oder 2 gilt.
 (2) Für den Zeitraum der Herabsetzung der Auslastung oder der Teilauslastung umfaßt die Bemessungsgrundlage des Pensionsbeitrages nach § 22 des Gehaltsgesetzes 1956 die nach Abs. 1 aliquotierten Bezüge, für den Zeitraum der gänzlichen Dienstfreistellung nach § 75e Abs. 1 Z 2 ist kein Pensionsbeitrag zu leisten.
@@ -1221,22 +1231,33 @@ Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Ze
 der oder des nahen Angehörigen.
 
 ## § 76f
-<!-- {"label":"§ 76f","id":"NOR40159746","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 76f","id":"NOR40230499","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
-**Verhalten bei Gefahr**
-§ 76f. Der Richter (Richteramtsanwärter), der bei ernster und unmittelbarer Gefahr für Leben und Gesundheit den Gefahrenbereich verläßt, darf deshalb dienstlich nicht benachteiligt werden. Das gleiche gilt, wenn er unter Berücksichtigung seiner Kenntnisse und der zur Verfügung stehenden technischen Mittel selbst Maßnahmen zur Abwehr der Gefahr trifft, weil er die sonst zuständigen Personen nicht erreicht, es sei denn, seine Handlungsweise war grob fahrlässig.
+**Herabsetzung der Auslastung aufgrund des Alters**
+§ 76f. (1) Der regelmäßige Dienst der Richterin oder des Richters kann auf ihren oder seinen Antrag herabgesetzt werden (Herabsetzung der Auslastung), soweit keine wichtigen dienstlichen Interessen entgegenstehen
+- 1. um ein Viertel, sobald die Richterin oder der Richter das 55. Lebensjahr vollendet hat;
+- 2. um ein Viertel oder um die Hälfte, sobald die Richterin oder der Richter das 60. Lebensjahr vollendet hat.
+(2) Die Herabsetzung der Auslastung kann frühestens mit dem Monatsersten jenes Monats, das auf das Monat folgt, in dem die Richterin oder der Richter das 55. (Abs. 1 Z 1) oder das 60. (Abs. 1 Z 2) Lebensjahr vollendet hat, gewährt werden.
+(3) Die Richterin oder der Richter hat den Antrag auf Herabsetzung der Auslastung spätestens zwei Monate vor dem gewollten Wirksamkeitsbeginn zu stellen.
+(4) Die Dienstbehörde kann mit Zustimmung der Richterin oder des Richters die Beendigung der Herabsetzung der Auslastung oder ihre Reduktion auf das in Abs. 1 Z 1 genannte Ausmaß verfügen (Reaktivierung), soweit dies zur Aufrechterhaltung des Dienstbetriebes unerlässlich ist. Ein Anspruch auf Reaktivierung besteht nicht.
 
 ## § 76g
-<!-- {"label":"§ 76g","id":"NOR40159747","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 76g","id":"NOR40230465","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
-**Sicherheitsvertrauenspersonen**
-§ 76g. Sicherheitsvertrauenspersonen dürfen wegen der Ausübung dieser Tätigkeit dienstlich nicht benachteiligt werden.
+**Verhalten bei Gefahr**
+§ 76g. Der Richter (Richteramtsanwärter), der bei ernster und unmittelbarer Gefahr für Leben und Gesundheit den Gefahrenbereich verläßt, darf deshalb dienstlich nicht benachteiligt werden. Das gleiche gilt, wenn er unter Berücksichtigung seiner Kenntnisse und der zur Verfügung stehenden technischen Mittel selbst Maßnahmen zur Abwehr der Gefahr trifft, weil er die sonst zuständigen Personen nicht erreicht, es sei denn, seine Handlungsweise war grob fahrlässig.
 
 ## § 76h
-<!-- {"label":"§ 76h","id":"NOR40159748","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 76h","id":"NOR40230466","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+
+**Sicherheitsvertrauenspersonen**
+§ 76h. Sicherheitsvertrauenspersonen dürfen wegen der Ausübung dieser Tätigkeit dienstlich nicht benachteiligt werden.
+
+## § 76i
+<!-- {"label":"§ 76i","id":"NOR40230467","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Kontrollmaßnahmen**
-§ 76h. Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig.
+§ 76i. Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40212323","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
@@ -1811,10 +1832,10 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 (2) Die Beschwerde hat keine aufschiebende Wirkung.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40145679","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 150","id":"NOR40230473","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Kürzung der Bezüge für die Dauer der Suspendierung**
-§ 150. Jede Suspendierung, auch eine einstweilige, hat die Kürzung des Monatsbezuges der oder des Beschuldigten auf zwei Drittel für die Dauer der Suspendierung zur Folge. Nimmt die Richterin oder der Richter während der Suspendierung eine erwerbsmäßige Nebenbeschäftigung auf oder weitet eine solche aus oder übt sie oder er während der Suspendierung eine unzulässige Nebenbeschäftigung aus, erhöht sich die Kürzung des Monatsbezugs um jenen Teil, um den ihre oder seine Einkünfte aus dieser Nebenbeschäftigung ein Drittel ihres oder seines Monatsbezugs übersteigen. Zu diesem Zweck hat die Richterin oder der Richter unverzüglich ihre oder seine Einkünfte aus dieser Nebenbeschäftigung bekannt zu geben. Kommt sie oder er dieser Pflicht nicht nach, so gilt der ihrer oder seiner besoldungsrechtlichen Stellung entsprechende Monatsbezug als monatliches Einkommen aus der Nebenbeschäftigung. Das Disziplinargericht kann auf Antrag der oder des Beschuldigten oder von Amts wegen die Kürzung vermindern oder aufheben, wenn und soweit das monatliche Gesamteinkommen der oder des Beschuldigten und ihrer oder seiner Familienangehörigen, für die sie oder er sorgepflichtig ist, die Höhe des Mindestsatzes im Sinne des § 26 Abs. 5 des Pensionsgesetzes 1965 nicht erreicht.
+§ 150. Jede Suspendierung, auch eine einstweilige, hat die Kürzung des Monatsbezuges der oder des Beschuldigten auf zwei Drittel für die Dauer der Suspendierung zur Folge. Für die Dauer der einstweiligen Suspendierung erfolgt eine Auszahlung ohne Kürzung. Nach Verfügung der Suspendierung durch das Disziplinargericht ist der über die gekürzten Bezüge hinausgehend ausbezahlte Betrag unter sinngemäßer Anwendung des § 13a Abs. 2 bis 4 GehG hereinzubringen. Nimmt die Richterin oder der Richter während der Suspendierung eine erwerbsmäßige Nebenbeschäftigung auf oder weitet eine solche aus oder übt sie oder er während der Suspendierung eine unzulässige Nebenbeschäftigung aus, erhöht sich die Kürzung des Monatsbezugs um jenen Teil, um den ihre oder seine Einkünfte aus dieser Nebenbeschäftigung ein Drittel ihres oder seines Monatsbezugs übersteigen. Zu diesem Zweck hat die Richterin oder der Richter unverzüglich ihre oder seine Einkünfte aus dieser Nebenbeschäftigung bekannt zu geben. Kommt sie oder er dieser Pflicht nicht nach, so gilt der ihrer oder seiner besoldungsrechtlichen Stellung entsprechende Monatsbezug als monatliches Einkommen aus der Nebenbeschäftigung. Das Disziplinargericht kann auf Antrag der oder des Beschuldigten oder von Amts wegen die Kürzung vermindern oder aufheben, wenn und soweit das monatliche Gesamteinkommen der oder des Beschuldigten und ihrer oder seiner Familienangehörigen, für die sie oder er sorgepflichtig ist, die Höhe des Mindestsatzes im Sinne des § 26 Abs. 5 des Pensionsgesetzes 1965 nicht erreicht.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40048454","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -2176,7 +2197,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (3) Wird eine Richteramtsanwärterin oder ein Richteramtsanwärter unter Nachsichterteilung nach Abs. 2 ernannt, gilt mit dieser das zeitliche Definitivstellungserfordernis (§ 11 Abs. 1 Z 2 BDG 1979) als erfüllt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40230477","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 175","id":"NOR40230500","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Planstellen und Amtstitel**
 § 175. (1) Für Staatsanwälte sind nachstehende Planstellen und Amtstitel vorgesehen:
@@ -2238,7 +2259,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (3) Die Dienstbehörde, von der die Ausschreibung veranlasst wurde, hat das Bewerbungsgesuch an die nach den Bestimmungen dieses Bundesgesetzes zuständige Personalkommission zur Begutachtung der Eignung der Bewerber weiterzuleiten.
 
 ## § 180
-<!-- {"label":"§ 180","id":"NOR40230481","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 180","id":"NOR40230501","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Personalkommissionen**
 § 180. (1) Beim Bundesministerium für Justiz, bei der Generalprokuratur und bei den Oberstaatsanwaltschaften ist je eine Kommission einzurichten, die die eingelangten Bewerbungsgesuche zu prüfen und sich – soweit erforderlich, im Rahmen einer persönlichen Aussprache mit dem Bewerber – einen Eindruck von der Gesamtpersönlichkeit des Bewerbers zu verschaffen hat (Personalkommission).
@@ -2567,12 +2588,6 @@ Es beträgt:
 (5) Die für die Funktionsgruppen 2 bis 6 der Verwendungsgruppe A 1 in Betracht kommenden Bestimmungen der §§ 35 und 36 des GehG und der §§ 137 und 141a BDG 1979 sind auf die im Abs. 1 angeführten Staatsanwälte mit der Maßgabe anzuwenden, dass Bezugnahmen auf die Funktionsgruppen 2, 3, 4, 5 oder 6 der Verwendungsgruppe A 1 auch die gemäß Abs. 1 der entsprechenden Funktionsgruppe zugeordneten Verwendungen umfassen.
 (6) § 175 ist auf Staatsanwälte, die auf Planstellen im Bundesministerium für Justiz ernannt sind, nicht anzuwenden.
 
-## § 206
-<!-- {"label":"§ 206","id":"NOR40212334","since":"2018-12-23"} -->
-
-**Ergänzende Bestimmungen**
-§ 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind die §§ 4, 17 bis 19, 22, 43, 43a, 53a, 65 und 78e BDG 1979.
-
 ## § 207
 <!-- {"label":"§ 207","id":"NOR40230493","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
 
@@ -2634,7 +2649,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40220264","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 212","id":"NOR40230494","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2825,6 +2840,11 @@ anzuwenden und
 - 2. § 66 Abs. 1 und 12, § 67, § 68, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2020,
 - 3. § 73 samt Überschrift mit dem der Kundmachung folgenden Tag,
 - 4. § 87a Abs. 2 und § 88a Abs. 4 mit dem vierten auf die Kundmachung dieses Bundesgesetzes folgenden Monatsersten.
+(74) In der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, treten in Kraft:
+- 1. § 75f Abs. 2 in der Fassung des Art. 4 Z 18 mit 1. Jänner 2019,
+- 2. § 3 Abs. 2, § 9 Abs. 3 und 4, § 18 Abs. 1, § 20 Abs. 1, § 25 Abs. 4, § 26 Abs. 3, § 30 Abs. 2 und 3, § 31 Abs. 3, § 32 Abs. 1 bis 4 und 7, § 45 Abs. 2 Z 2 und 3, § 46a Abs. 8, § 49 Abs. 9, § 50 Abs. 4, § 70 Abs. 5, § 78, § 85 Abs. 3, § 91 Abs. 3, § 112 Abs. 4, § 175 Abs. 3, § 177 Abs. 2 und 3, § 178 Abs. 3, § 179 Abs. 2, § 180 Abs. 1 bis 4, § 181 Abs. 1, § 182 Abs. 2 und Abs. 6 Z 1, § 185 Abs. 1, § 186 Abs. 6, § 203 Abs. 2 Z 3 und Abs. 4, die Überschrift zu § 205, § 205 Abs. 1, 4 und 6, § 207 Abs. 2 und 3 sowie § 213 Abs. 1 und 2 mit 29. Jänner 2020,
+- 3. § 66 Abs. 1 und 12, § 67, § 68, § 75c Abs. 4 Z 2, § 75f Abs. 1, Abs. 2 in der Fassung des Art. 4 Z 17 und Abs. 3, § 88a Abs. 3, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2021,
+- 4. Artikel IIa samt Überschrift, Artikel III Abs. 2, § 33a samt Überschrift, § 36a Abs. 1 bis 4, § 39, § 46a Abs. 1, § 46b Abs. 1, § 69 Abs. 1, § 72 Abs. 2a, § 76d Abs. 1 Z 1, § 76f samt Überschrift, §§ 76g bis 76i, § 150, § 175 Abs. 2, § 180 Abs. 4 bis 8 sowie der Entfall des § 206 samt Überschrift mit dem der Kundmachung folgenden Tag.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
@@ -2858,20 +2878,26 @@ anzuwenden und
 Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bundes-Verfassungsgesetzes zur Ausübung der Gerichtsbarkeit ernannten Organe.
 
 ## Art. 2a
-<!-- {"label":"Art. 2a","id":"NOR40212313","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"Art. 2a","id":"NOR40230438","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Artikel IIa**
-**Staatsanwälte**
-(1) Staatsanwälte im Sinne dieses Bundesgesetzes sind die in Art. 90a des Bundes-Verfassungsgesetzes genannten Organe.
-(2) Soweit dieses Bundesgesetz oder andere dienstrechtliche Bestimmungen nicht besondere Vorschriften für die Staatsanwälte enthalten, sind die für die Richter geltenden Vorschriften auf die Staatsanwälte sinngemäß anzuwenden; besondere Vorschriften für Staatsanwälte enthält insbesondere der 4. Teil dieses Bundesgesetzes. Nicht anzuwenden sind aus dem 1. Teil der III. Abschnitt mit Ausnahme der §§ 26 und 32b, der IV. Abschnitt, § 52, der VI. Abschnitt mit Ausnahme der §§ 57, 57a, 58a und 58b, der VII. Abschnitt mit Ausnahme der §§ 68a, 72 und 76f bis 76h, der VIII. Abschnitt mit Ausnahme des § 79, sowie der 3. Teil mit Ausnahme des § 170b.
+**Staatsanwältinnen und Staatsanwälte**
+(1) Staatsanwältinnen und Staatsanwälte im Sinne dieses Bundesgesetzes sind die in Art. 90a des Bundes-Verfassungsgesetzes genannten Organe.
+(2) Für Staatsanwältinnen und Staatsanwälte enthält der 4. Teil dieses Bundesgesetzes besondere Vorschriften. Darüber hinaus finden insbesondere folgende Bestimmungen dieses Bundesgesetzes auf Staatsanwältinnen und Staatsanwälte Anwendung:
+- 1. die Artikel I, IIa, IV, V und VII,
+- 2. im ersten Teil die Abschnitte I, II, im Abschnitt III die §§ 26 und 32b, Abschnitt V mit Ausnahme von § 52, im Abschnitt VI die §§ 57, 57a, 58a und 58b, im Abschnitt VII die §§ 68a, 72, 76g bis 76i, im Abschnitt VIII §§ 78a und 79,
+- 3. der 2. Teil,
+- 4. im 3. Teil § 170b sowie
+- 5. der 6. und 7. Teil.
+(3) Im Sinne des § 1 Abs. 3 Beamtendienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, gelten für Staatsanwältinnen und Staatsanwälte der Allgemeine Teil des BDG 1979 mit Ausnahme der §§ 4, 17 bis 19, 22, 43, 43a, 53a, 65 und 78e, des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40159734","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"Art. 3","id":"NOR40230439","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **ARTIKEL III**
 **Richteramtsanwärter**
 (1) Richteramtsanwärter sind die Bundesbeamten im richterlichen Vorbereitungsdienst.
-(2) Soweit dieses Bundesgesetz nicht besondere Vorschriften für die Richteramtsanwärter enthält, sind die für die Richter geltenden Vorschriften auf die Richteramtsanwärter anzuwenden; ausgenommen von einer sinngemäßen Anwendung sind jedoch insbesondere die §§ 25 Abs. 3 und 4, 29, 31 Abs. 2 und 3, 32, 33, 36 bis 49, 51 bis 56, 60, 70, 76b, 76e, 77 und 82 bis 99.
+(2) Soweit dieses Bundesgesetz nicht besondere Vorschriften für die Richteramtsanwärter enthält, sind die für die Richter geltenden Vorschriften auf die Richteramtsanwärter anzuwenden; ausgenommen von einer sinngemäßen Anwendung sind jedoch insbesondere die §§ 25 Abs. 3 und 4, 29, 31 Abs. 2 und 3, 32, 33, 36 bis 49, 51 bis 56, 60, 70, 76b, 76e, 76f, 77 und 82 bis 99.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 120/2012)
 
 ## Art. 4
