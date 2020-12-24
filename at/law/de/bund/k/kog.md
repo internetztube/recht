@@ -723,6 +723,7 @@ entfallen.
 (15) Abweichend von § 29 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2019 sind der RTR-GmbH im Jahr 2020 zusätzliche zwei Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu überweisen, wobei jeweils die Hälfte dieses zusätzlichen Betrags per 30. Juni und per 30. September zu überweisen ist.
 (16) Abweichend von § 30 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2019 sind der RTR-GmbH im Jahr 2020 zusätzlich weitere 15 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu überweisen, wobei jeweils die Hälfte dieses zusätzlichen Betrags per 30. Juni und per 30. September zu überweisen ist.
 (17) Das in § 27 Abs. 4 normierte Verbot, Förderungen zu kumulieren, findet im Zusammenhang mit aus Anlass und zur Abmilderung der Auswirkungen der COVID-19 Krise für das Jahr 2020 und das Jahr 2021 gewährten anderen Förderungen keine Anwendung.
+(17a) Abweichend von § 19 Abs. 4 können jene Teile des das Jahr 2021 betreffenden Berichts, die durch die Novelle BGBl. I Nr. 150/2020 neu hinzugetretene Aufgaben der KommAustria und der RTRGmbH im Fachbereich Medien betreffen, bis 30. September den in § 19 genannten Mitgliedern der Bundesregierung vorgelegt werden.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40119412","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
