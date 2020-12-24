@@ -13,7 +13,7 @@ language_status: "official"
 # Rechtsanwaltsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40221664","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40229635","since":"2020-12-24","amended_by":"BGBl. I Nr. 156/2020"} -->
 
 **Rechtsanwaltsordnung.**
 **I. Abschnitt.**
@@ -28,7 +28,10 @@ language_status: "official"
 - e) die mit Erfolg zurückgelegte Rechtsanwaltsprüfung;
 - f) die Teilnahme an den nach den Richtlinien für die Ausbildung von Rechtsanwaltsanwärtern erforderlichen Ausbildungsveranstaltungen im Ausmaß von mindestens 42 Halbtagen;
 - g) der Abschluß einer Haftpflichtversicherung nach § 21a.
-(3) Die Staatsangehörigkeit eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft ist der österreichischen Staatsbürgerschaft gleichzuhalten.
+(3) Die Staatsangehörigkeit eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft ist der österreichischen Staatsbürgerschaft gleichzuhalten. Entsprechendes gilt bei aufrechter Staatsangehörigkeit des Bewerbers zum Vereinigten Königreich Großbritannien und Nordirland (Vereinigtes Königreich) und bei Erfüllung der Voraussetzungen des Art. 10 des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und Europäischen Atomgemeinschaft (Austrittsabkommen zwischen der Europäischen Union und dem Vereinigten Königreich), ABl. Nr. L 029 vom 31.01.2020 S. 7, durch diesen, wenn er
+- 1. vor dem 1. Jänner 2021 in die Liste der Rechtsanwälte eingetragen worden ist,
+- 2. vor dem 1. Jänner 2021 in die Liste der Rechtsanwaltsanwärter eingetragen worden ist und längstens fünf Jahre nach dieser Eintragung seine Eintragung in die Liste der Rechtsanwälte begehrt oder
+- 3. die Voraussetzungen des § 1 Abs. 1a EIRAG erfüllt.
 (4) Der Rechtsanwalt kann sich nur dann in das Firmenbuch eintragen lassen, wenn er die Rechtsanwaltschaft in Form einer Rechtsanwalts-Gesellschaft ausübt.
 (5) Die Eintragung der Berufsbezeichnung „Rechtsanwalt“ in das Firmenbuch darf nur unter Nachweis der Zustimmung der Rechtsanwaltskammer erfolgen.
 
@@ -489,7 +492,7 @@ gewählt.
 (6) Für die Wahl zum Rechnungsprüfer und zum Prüfungskommissär zur Rechtsanwaltsprüfung sowie die Wahl in eine der in Abs. 1 Z 2 bis 4 angeführten Funktionen ist die einfache Mehrheit aller gültigen Stimmen der an der Wahl teilnehmenden Kammermitglieder erforderlich, die hinsichtlich der betreffenden Funktion abgegeben wurden.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40224120","since":"2020-07-03","amended_by":"BGBl. I Nr. 58/2020"} -->
+<!-- {"label":"§ 24a","id":"NOR40229637","since":"2020-12-24","amended_by":"BGBl. I Nr. 156/2020"} -->
 
 § 24a. (1) Die Geschäftsordnung der Rechtsanwaltskammer kann vorsehen, dass die Wahlen nach § 24 Abs. 1 auch im Weg der Übermittlung eines verschlossenen Kuverts an die Rechtsanwaltskammer erfolgen können (Briefwahl). Beabsichtigt ein Kammermitglied, sein Wahlrecht im Weg der Briefwahl auszuüben, so hat es davon die Rechtsanwaltskammer bis spätestens drei Wochen vor dem Tag der Plenarversammlung zu informieren. Diese hat an das Kammermitglied spätestens zehn Tage vor dem Wahltag den oder die Stimmzettel, ein verschließbares Wahlkuvert sowie ein mit der Anschrift der Rechtsanwaltskammer als Empfänger und dem Namen des betreffenden Kammermitglieds als Absender bedrucktes und verschließbares Rückkuvert zu übermitteln. Die Wahlkuverts für Rechtsanwälte und Rechtsanwaltsanwärter müssen verschiedenfarbig sein. Auf der Rückseite des Rückkuverts ist folgender Satz anzubringen: „Mit meiner Unterschrift erkläre ich eidesstattlich, dass ich den/die einliegenden Stimmzettel persönlich, unbeobachtet und unbeeinflusst ausgefüllt habe.“
 (2) Zur Ausübung seines Wahlrechts hat das Kammermitglied den oder die von ihm ausgefüllten Stimmzettel in das Wahlkuvert zu legen, dieses zu verschließen und in das Rückkuvert zu legen. Sodann hat es auf dem Rückkuvert durch Unterschrift eidesstattlich zu erklären, dass es den oder die Stimmzettel persönlich, unbeobachtet und unbeeinflusst ausgefüllt hat. Anschließend hat das Kammermitglied das Rückkuvert zu verschließen und dieses so rechtzeitig persönlich, durch einen Boten oder die Post an die Rechtsanwaltskammer zu übermitteln, dass es bei dieser spätestens einen Tag vor der Plenarversammlung, in deren Rahmen die Wahl stattfindet, einlangt.
@@ -498,7 +501,7 @@ gewählt.
 (5) Die Stimmenzähler haben im Anschluss aus den weiter zu behandelnden Rückkuverts die Wahlkuverts zu entnehmen und diese sodann in ungeöffnetem Zustand in eine gesonderte Wahlurne einzuwerfen, wobei für Rechtsanwälte und Rechtsanwaltsanwärter getrennte Wahlurnen vorzusehen sind. Die leeren Rückkuverts sind zum Wahlakt zu nehmen.
 (6) Wurde ein anderes als das von der Rechtsanwaltskammer ausgesandte Wahlkuvert verwendet oder finden sich auf diesem Vermerke, Zeichen oder ähnliches, so ist die Stimmabgabe im Weg der Briefwahl nichtig und das betreffende Wahlkuvert von jeder weiteren Behandlung ausgeschlossen. Dieses ist zum Wahlakt zu nehmen. Entsprechendes gilt, wenn sich der Stimmzettel nicht im Wahlkuvert, sondern direkt im Rückkuvert befindet.
 (7) Im Rahmen der Auszählung der Stimmen sind die in der Plenarversammlung und die im Weg der Briefwahl abgegebenen Stimmzettel gemeinsam auszuzählen. Im Übrigen gilt § 24.
-(8) Abweichend von Abs. 1 erster Satz können zur Verhinderung der Verbreitung von COVID19 über Beschluss des Ausschusses die in der Plenarversammlung vorzunehmenden Wahlen bis zum 31. Dezember 2020 auch dann im Weg der Briefwahl erfolgen, wenn die Geschäftsordnung der Rechtsanwaltskammer diese Möglichkeit nicht oder nur eingeschränkt eröffnet. Unabhängig von einer dazu gegebenenfalls bestehenden Regelung in der Geschäftsordnung kann diesfalls auch die ausschließliche Durchführung einer Briefwahl vorgesehen werden, ohne dass es zur Einberufung einer Plenarversammlung kommt. Wird eine solche ausschließliche Briefwahl durchgeführt, so sind die Abs. 1 bis 7 und § 24b sinngemäß mit folgenden Besonderheiten anzuwenden:
+(8) Abweichend von Abs. 1 erster Satz können zur Verhinderung der Verbreitung von COVID19 über Beschluss des Ausschusses die in der Plenarversammlung vorzunehmenden Wahlen bis zum 30. Juni 2021 auch dann im Weg der Briefwahl erfolgen, wenn die Geschäftsordnung der Rechtsanwaltskammer diese Möglichkeit nicht oder nur eingeschränkt eröffnet. Unabhängig von einer dazu gegebenenfalls bestehenden Regelung in der Geschäftsordnung kann diesfalls auch die ausschließliche Durchführung einer Briefwahl vorgesehen werden, ohne dass es zur Einberufung einer Plenarversammlung kommt. Wird eine solche ausschließliche Briefwahl durchgeführt, so sind die Abs. 1 bis 7 und § 24b sinngemäß mit folgenden Besonderheiten anzuwenden:
 - 1. die Rechtsanwaltskammer hat den Kammermitgliedern spätestens drei Wochen vor dem gleichzeitig bekanntzugebenden Wahltag den oder die Stimmzettel, das Wahlkuvert sowie das Rückkuvert (Abs. 1 dritter bis fünfter Satz) zu übermitteln;
 - 2. die Stimmenzähler sind vom Ausschuss gleichzeitig mit der Beschlussfassung auf ausschließliche Durchführung einer Briefwahl zu bestimmen und den Kammermitgliedern gleichzeitig mit der Übersendung der Wahlunterlagen mitzuteilen;
 - 3. anstelle des Tages der Plenarversammlung ist auf den Wahltag abzustellen;
@@ -537,7 +540,7 @@ in den Ausschuss zu wählen sind.
 (6) In dringenden Fällen können Beschlüsse des Ausschusses oder der Abteilung auch schriftlich, mittels Telefax oder auf elektronischem Weg unter Verwendung der elektronischen Anwaltssignatur gefasst werden, ohne dass der Ausschuss oder die Abteilung zu einer Sitzung zusammentritt (Umlaufverfahren), wenn alle stimmberechtigten Mitglieder des Ausschusses oder der Abteilung der Beschlussfassung in dieser Form vorab zugestimmt haben.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40224121","since":"2020-07-03","amended_by":"BGBl. I Nr. 58/2020"} -->
+<!-- {"label":"§ 27","id":"NOR40229639","since":"2020-12-24","amended_by":"BGBl. I Nr. 156/2020"} -->
 
 **§ 27.**
 (1) Der Plenarversammlung sind folgende Angelegenheiten zugewiesen:
@@ -553,7 +556,7 @@ in den Ausschuss zu wählen sind.
 (3) In der Plenarversammlung führen der Präsident und in seiner Verhinderung ein Präsidenten-Stellvertreter, bei deren Verhinderung das an Lebensjahren älteste anwesende Mitglied des Ausschusses den Vorsitz. Ist auch kein Mitglied des Ausschusses anwesend, führt das an Lebensjahren älteste anwesende Mitglied der Plenarversammlung den Vorsitz.
 (4) Die Plenarversammlung ist beschlußfähig, wenn mindestens ein Zehntel der Kammermitglieder an der Abstimmung teilnimmt; sie faßt ihre Beschlüsse mit einfacher Mehrheit. Zur Beschlußfassung über die Geschäftsordnungen der Rechtsanwaltskammer und des Ausschusses ist jedoch die Teilnahme von mindestens einem Fünftel der Kammermitglieder und eine Mehrheit von zwei Dritteln erforderlich. Der Vorsitzende hat nur bei Stimmengleichheit ein Stimmrecht.
 (5) Die Geschäftsordnung der Rechtsanwaltskammer kann vorsehen, dass Abstimmungen über die der Plenarversammlung zugewiesenen Angelegenheiten auch im Weg der Übermittlung eines verschlossenen Kuverts an die Rechtsanwaltskammer (Briefabstimmung) erfolgen können. Diesfalls ist § 24a sinngemäß anzuwenden.
-(5a) Abweichend von Abs. 5 können zur Verhinderung der Verbreitung von COVID19 über Beschluss des Ausschusses die von der Plenarversammlung vorzunehmenden Abstimmungen über die ihr zugewiesenen Angelegenheiten bis zum 31. Dezember 2020 auch dann im Weg der Briefabstimmung erfolgen, wenn die Geschäftsordnung der Rechtsanwaltskammer diese Möglichkeit nicht oder nur eingeschränkt eröffnet. Unabhängig von einer dazu bestehenden Regelung in der Geschäftsordnung kann diesfalls auch vorgesehen werden, dass die Abstimmungen ausschließlich im Weg der Briefabstimmungen erfolgen, ohne dass es zur Abhaltung einer Plenarversammlung kommt.
+(5a) Abweichend von Abs. 5 können zur Verhinderung der Verbreitung von COVID19 über Beschluss des Ausschusses die von der Plenarversammlung vorzunehmenden Abstimmungen über die ihr zugewiesenen Angelegenheiten bis zum 30. Juni 2021 auch dann im Weg der Briefabstimmung erfolgen, wenn die Geschäftsordnung der Rechtsanwaltskammer diese Möglichkeit nicht oder nur eingeschränkt eröffnet. Unabhängig von einer dazu bestehenden Regelung in der Geschäftsordnung kann diesfalls auch vorgesehen werden, dass die Abstimmungen ausschließlich im Weg der Briefabstimmungen erfolgen, ohne dass es zur Abhaltung einer Plenarversammlung kommt.
 (6) Die Geschäftsordnungen der Rechtsanwaltskammern und der Ausschüsse bedürfen zu ihrer Rechtswirksamkeit der Genehmigung durch den Bundesminister für Justiz. Sie sind diesem innerhalb eines Monats nach der Beschlußfassung vorzulegen. Die Genehmigung ist zu erteilen, wenn die Geschäftsordnungen dem Gesetz entsprechen. Wird die Genehmigung nicht innerhalb von drei Monaten versagt, so gilt sie als erteilt.
 
 ## § 27a
@@ -616,7 +619,7 @@ in den Ausschuss zu wählen sind.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 141/2009)
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40221724","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
+<!-- {"label":"§ 34","id":"NOR40229640","since":"2020-12-24","amended_by":"BGBl. I Nr. 156/2020"} -->
 
 **IV. Abschnitt.**
 **Erlöschung der Rechtsanwaltschaft.**
@@ -637,7 +640,7 @@ ohne dass es dazu einer gesonderten Entscheidung bedarf. Die Streichung von der 
 - 2. eines im Disziplinarverfahren ergehenden Beschlusses auf Untersagung der Ausübung der Rechtsanwaltschaft.
 (3) Gegen Entscheidungen nach Abs. 1 und 2, soweit sie nicht auf Grund eines Disziplinarerkenntnisses oder im Rahmen eines Disziplinarverfahrens ergehen, steht dem Rechtsanwalt das Recht der Berufung an den Obersten Gerichtshof (siebenter Abschnitt des Disziplinarstatuts für Rechtsanwälte und Rechtsanwaltsanwärter) zu. In den Fällen des Abs. 1 Z 2 und 4 und des Abs. 2 Z 1 lit. b und c hat die Berufung keine aufschiebende Wirkung. Im Übrigen sind die Bestimmungen des § 5a Abs. 1 letzter Satz und Abs. 2 anzuwenden.
 (4) Rechtsanwaltsanwärter, die die österreichische Staatsbürgerschaft verloren haben, sind in der Liste zu löschen.
-(5) Abs. 1 Z 1 und Abs. 4 gelten sinngemäß für den Verlust der Staatsangehörigkeit zu einem der in § 1 Abs. 3 und § 30 Abs. 1 genannten Staaten. Die mit dem Verlust der Staatsangehörigkeit verbundenen Rechtsfolgen treten nicht ein, wenn der Rechtsanwalt oder Rechtsanwaltsanwärter Staatsangehöriger eines der in § 1 Abs. 3 und § 30 Abs. 1 genannten Staaten bleibt.
+(5) Abs. 1 Z 1 und Abs. 4 gelten sinngemäß für den Verlust der Staatsangehörigkeit zu einem der in § 1 Abs. 3 und § 30 Abs. 1 genannten Staaten. Die mit dem Verlust der Staatsangehörigkeit verbundenen Rechtsfolgen treten nicht ein, wenn der Rechtsanwalt oder Rechtsanwaltsanwärter Staatsangehöriger eines der in § 1 Abs. 3 und § 30 Abs. 1 genannten Staaten bleibt. Entsprechendes gilt bei Erfüllung der Voraussetzungen des Art. 10 des Austrittsabkommens zwischen der Europäischen Union und dem Vereinigten Königreich, wenn es sich um einen Rechtsanwalt oder Rechtsanwaltsanwärter mit aufrechter Staatsangehörigkeit zum Vereinigten Königreich handelt und dessen Eintragung in die Liste der Rechtsanwälte oder der Rechtsanwaltsanwärter vor dem 1. Jänner 2021 erfolgt ist.
 
 ## § 34a
 <!-- {"label":"§ 34a","id":"NOR40221725","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
@@ -962,7 +965,7 @@ In der Umlagenordnung kann ferner vorgesehen werden, dass die Beiträge der Rech
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40224122","since":"2020-07-03","amended_by":"BGBl. I Nr. 58/2020"} -->
+<!-- {"label":"§ 60","id":"NOR40229642","since":"2020-12-24","amended_by":"BGBl. I Nr. 156/2020"} -->
 
 **X. Abschnitt**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2016**
@@ -983,7 +986,8 @@ In der Umlagenordnung kann ferner vorgesehen werden, dass die Beiträge der Rech
 - 2. das Gesetz über die Vereinbarkeit des Amtes eines Volksbeauftragten mit der Rechtsanwaltschaft und dem Notariate, StGBl. Nr. 598/1919,
 außer Kraft.
 (14) Auf Gesellschaften zur Ausübung der Rechtsanwaltschaft, denen am 31. März 2020 gemäß § 21c Z 1 lit. e in der bis zum 31. März 2020 geltenden Fassung eine Privatstiftung als Gesellschafterin angehört, ist § 21c Z 1 lit. e in seiner bis zum 31. März 2020 geltenden Fassung für die Dauer der aufrechten Gesellschafterstellung der Privatstiftung weiterhin anzuwenden.
-(15) § 24 Abs. 3 dritter Satz, § 24a Abs. 8 sowie § 27 Abs. 5 erster Satz und Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2020 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft und treten in dieser Fassung mit Ablauf des 31. Dezember 2020 außer Kraft, dies ausgenommen § 27 Abs. 5 erster Satz.
+(15) § 24 Abs. 3 dritter Satz, § 24a Abs. 8 sowie § 27 Abs. 5 erster Satz und Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2020 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft und treten in dieser Fassung mit Ablauf des 30. Juni 2021 außer Kraft, dies ausgenommen § 27 Abs. 5 erster Satz.
+(16) § 1 Abs. 3, § 24a Abs. 8 erster Satz, § 27 Abs. 5a erster Satz, § 34 Abs. 5a und § 60 Abs. 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2020 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft. § 48 Abs. 1 in der Fassung dieses Bundesgesetzes tritt mit 1. Jänner 2021 in Kraft. § 24a Abs. 8 erster Satz und § 27 Abs. 5a erster Satz in der Fassung dieses Bundesgesetzes treten mit Ablauf des 30. Juni 2021 außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40196807","since":"2017-09-16"} -->
