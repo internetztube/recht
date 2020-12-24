@@ -989,7 +989,7 @@ das Dienstverhältnis auflösen. Die Abfertigung nach der Z 2 kann für ein und 
 (6) Die Abs. 1 bis 5 sind nur auf Dienstnehmer anwendbar, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40213431","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
+<!-- {"label":"§ 93","id":"NOR40230365","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **8. ABSCHNITT**
 **Inkrafttreten**
@@ -1016,6 +1016,7 @@ Dienstverhinderungen anzuwenden, die nach dem 31. Dezember 2004 eingetreten sind
 (17) § 18 Abs. 1, 3, 4 und 8 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten mit 1. Jänner 2019 in Kraft und sind auf Dienstverhinderungen anzuwenden, die in nach dem 31. Dezember 2018 begonnenen Dienstjahren eingetreten sind. Für zu diesem Zeitpunkt laufende Dienstverhinderungen gelten § 18 Abs. 1 und 4 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, ab Beginn dieses Dienstjahres. § 18 Abs. 2, § 28 Abs. 1 Z 1 und § 94 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten mit 8. Jänner 2018 in Kraft. § 21 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, tritt mit 1. Jänner 2019 in Kraft und ist auf einvernehmliche Beendigungen von Dienstverhältnissen während einer Dienstverhinderung gemäß § 18 Abs. 1, 4 und 5 oder im Hinblick auf eine Dienstverhinderung gemäß § 18 Abs. 1, 4 und 5 anzuwenden, die eine Auflösung des Dienstverhältnisses nach dem 31. Dezember 2018 bewirken. § 25 samt Überschrift in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, tritt mit 1. Jänner 2021 in Kraft und ist auf Beendigungen anzuwenden, die nach dem 31. Dezember 2020 ausgesprochen werden. § 26 samt Überschrift und § 27 samt Überschrift treten mit Ablauf des 31. Dezember 2020 außer Kraft.
 (18) Bestimmungen in Normen der kollektiven Rechtsgestaltung, die nur für Dienstnehmer, die den evangelischen Kirchen AB und HB, der Altkatholischen Kirche oder der Evangelisch-methodistischen Kirche angehören, Sonderregelungen für den Karfreitag vorsehen, sind unwirksam und künftig unzulässig.
 (19) Binnen drei Monaten nach Inkrafttreten dieses Bundesgesetzes können Dienstnehmer einen Zeitpunkt für den Urlaubsantritt wählen, ohne die Frist gemäß § 50 Abs. 1a einzuhalten. In diesem Fall haben Dienstnehmer den Zeitpunkt des Urlaubsantrittes frühestmöglich, spätestens aber zwei Wochen vor diesem Zeitpunkt dem Dienstgeber bekannt zu geben.
+(20) § 18 Abs. 2, § 28 Abs. 1 Z 1 und § 94 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, treten mit 29. Jänner 2020 in Kraft.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40230366","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
