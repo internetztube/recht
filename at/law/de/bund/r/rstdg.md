@@ -529,7 +529,7 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 <!-- {"label":"§ 46a","id":"NOR40230497","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Sonderbestimmungen für die Außensenate bei den Oberlandesgerichten**
-§ 46a. (1) Sobald die Wahlergebnisse bei allen Gerichtshöfen erster Instanz eines Oberlandesgerichtssprengels endgültig feststehen, hat der Präsident des Oberlandesgerichtes die Wahlkommission des Oberlandesgerichtes und die Wahlmitglieder der Personalsenate der Gerichtshöfe erster Instanz dieses Oberlandesgerichtssprengels – unter Anschluß der Wahlergebnisse dieser Gerichtshöfe und je einer Ausfertigung der beim Oberlandesgericht und bei den unterstellten Gerichtshöfen erster Instanz verwendeten Listen der wählbaren Richter – zu einer Sitzung beim Oberlandesgericht einzuberufen, die an einem Arbeitstag im Dezember abzuhalten ist und in der die drei Außensenatsmitglieder und die sechs Außensenatsersatzmitglieder des Außensenates des Oberlandesgerichtes zu wählen sind. Falls ein Wahlmitglied verhindert ist, hat das nächstberufene Ersatzmitglied des Personalsenates des betreffenden Gerichtshofes erster Instanz teilzunehmen.
+§ 46a. (1) Sobald die Wahlergebnisse bei allen Gerichtshöfen erster Instanz eines Oberlandesgerichtssprengels endgültig feststehen, hat die Präsidentin oder der Präsident des Oberlandesgerichtes die Wahlkommission des Oberlandesgerichtes und die Wahlmitglieder der Personalsenate der Gerichtshöfe erster Instanz dieses Oberlandesgerichtssprengels – unter Anschluss der Wahlergebnisse dieser Gerichtshöfe und je einer Ausfertigung der beim Oberlandesgericht und bei den unterstellten Gerichtshöfen erster Instanz verwendeten Listen der wählbaren Richterinnen und Richter – zu einer Sitzung beim Oberlandesgericht einzuberufen, die an einem Arbeitstag im Dezember abzuhalten ist und in der die drei Außensenatsmitglieder und die sechs Außensenatsersatzmitglieder des Außensenates des Oberlandesgerichtes zu wählen sind.
 (2) Wählbar sind alle Richter des Oberlandesgerichtssprengels, die in die bei den Personalsenatswahlen verwendeten Listen der wählbaren Richter eingetragen sind.
 (3) Das Wahlrecht ist durch Übergabe des in ein zur Verfügung gestelltes Wahlkuvert gesteckten amtlichen Stimmzettels an die Wahlkommission auszuüben. Es sind Stimmzettel nach dem Muster in der Anlage 3 zu verwenden.
 (4) Gewählt sind die Richter mit den drei höchsten Punktezahlen. Die sechs Richter mit den nächstniedrigeren Punktezahlen sind als Ersatzmitglieder gewählt.
@@ -2213,7 +2213,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | 9. | Stellvertreter des Leiters der Generalprokuratur | Generalanwalt |
 | 10. | Erster Stellvertreter des Leiters der Generalprokuratur | Erster Generalanwalt |
 | 11. | Leiter der Generalprokuratur | Generalprokurator |
-(2) Die Zahl der Sprengelstaatsanwälte darf 5 vH der bei der Oberstaatsanwaltschaft und den unterstellten Staatsanwaltschaften systemisierten Staatsanwaltsplanstellen nicht übersteigen. Die Verwendung der Sprengelstaatsanwälte ist vom Leiter der Oberstaatsanwaltschaft zu bestimmen; sie sind bei den unterstellten Staatsanwaltschaften für folgende Aufgaben einzusetzen:
+(2) Die Zahl der Sprengelstaatsanwälte darf 7 vH der bei der Oberstaatsanwaltschaft und den unterstellten Staatsanwaltschaften systemisierten Staatsanwaltsplanstellen nicht übersteigen. Die Verwendung der Sprengelstaatsanwälte ist vom Leiter der Oberstaatsanwaltschaft zu bestimmen; sie sind bei den unterstellten Staatsanwaltschaften für folgende Aufgaben einzusetzen:
 - 1. Vertretung von krankheits- oder unfallsbedingt abwesenden Staatsanwälten,
 - 2. Entlastung von Staatsanwälten, in deren Referaten Rückstände bestehen oder zu entstehen drohen,
 - 3. Vertretung von Staatsanwälten hinsichtlich jener Aufgaben, die sie wegen Bearbeitung von Akten ungewöhnlichen Umfangs nicht wahrnehmen können,
@@ -2267,8 +2267,11 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (3) Unverzüglich nach Einlangen der Vorschläge sind auf der Internethomepage des Bundesministeriums für Justiz zu veröffentlichen:
 - 1. geschlechterweise aufgeschlüsselt die Anzahl der für die Ausübung der ausgeschriebenen Funktion oder die Erfüllung der Aufgaben des ausgeschriebenen Arbeitsplatzes als geeignet angesehenen Bewerberinnen und Bewerber und
 - 2. die Namen der Mitglieder der Personalkommission, die an diesem Vorschlag mitgewirkt haben.
-(4) Das Bundesministerium für Justiz hat die Veröffentlichung gemäß Abs. 3 durch die Angabe des Namens derjenigen Person zu ergänzen, die mit der ausgeschriebenen Funktion oder dem ausgeschriebenen Arbeitsplatz betraut wurde. Beide Veröffentlichungen haben gleichzeitig mindestens einen Monat auf der Internethomepage ersichtlich zu bleiben.
-(5) Die Mitglieder der Personalkommissionen sind in Ausübung dieses Amtes selbständig und unabhängig.
+(4) Beabsichtigt die Bundesministerin oder der Bundesminister für Justiz, dem Besetzungsvorschlag der Personalkommission nicht zu folgen, so ist dies unter Darlegung der dafür wesentlichen Erwägungen der Personalkommission schriftlich mitzuteilen.
+(5) Die Personalkommission kann binnen einer Frist von 14 Tagen eine schriftliche Stellungnahme dazu abgeben.
+(6) Die Bundesministerin oder der Bundesminister für Justiz hat bei Vorlage ihres oder seines Ernennungsvorschlags an die Bundespräsidentin oder den Bundespräsidenten allfällige Stellungnahmen nach Abs. 5 sowie die Erwägungen nach Abs. 4, die zu einer Abweichung von der Reihung der Personalkommission geführt haben, anzuschließen. Die Personalkommission ist darüber schriftlich in Kenntnis zu setzen.
+(7) Das Bundesministerium für Justiz hat die Veröffentlichung gemäß Abs. 3 durch die Angabe des Namens derjenigen Person zu ergänzen, die mit der ausgeschriebenen Funktion oder dem ausgeschriebenen Arbeitsplatz betraut wurde. Beide Veröffentlichungen haben gleichzeitig mindestens einen Monat auf der Internethomepage ersichtlich zu bleiben.
+(8) Die Mitglieder der Personalkommissionen sind in Ausübung dieses Amtes selbständig und unabhängig.
 
 ## § 181
 <!-- {"label":"§ 181","id":"NOR40230482","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
