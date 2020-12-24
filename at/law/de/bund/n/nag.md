@@ -1250,7 +1250,8 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (28) (Verfassungsbestimmung) § 13 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2019 tritt mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft.
 (29) Die §§ 21 Abs. 2 und 6, 21a Abs. 4, 41a Abs. 12 und 13, 45 Abs. 2a und 56 Abs. 4 in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 (30) § 60 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
-(31) § 19 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
+(31) § 19 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft.
+(32) Die §§ 8 Abs. 1 Z 12 und 13, 12 Abs. 1 Z 1, 13 Abs. 1 und 2 Z 3, 21 Abs. 2 Z 6 und 8, 41 Abs. 1 und 2, 41a Abs. 2 Z 1, 43d, 46 Abs. 1 Z 2, 56 Abs. 1 und 3, 57a sowie 80 Abs. 2 und 81 Abs. 48 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2020 treten mit Ablauf des Tages der Kundmachung in Kraft. Die §§ 8 Abs. 1 Z 10 sowie 43b und 62 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2020 treten drei Monate nach Kundmachung des Bundesgesetzes BGBl. I Nr. 145/2020 in Kraft.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40193329","since":"2017-10-01","amended_by":"BGBl. I Nr. 68/2017"} -->
