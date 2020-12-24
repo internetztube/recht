@@ -578,15 +578,6 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (4) Bei Programmen mit überwiegend lokalem Bezug soll ein angemessener Anteil der Sendungen redaktionell vom Rundfunkveranstalter selbst gestaltet sein.
 (5) Berichterstattung und Informationssendungen haben in allen Fernsehprogrammen den anerkannten journalistischen Grundsätzen zu entsprechen. Nachrichten sind vor ihrer Verbreitung mit der nach den Umständen gebotenen Sorgfalt auf Wahrheit und Herkunft zu prüfen.
 
-## § 42
-<!-- {"label":"§ 42","id":"NOR40119556","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
-
-**Schutz von Minderjährigen**
-§ 42. (1) Fernsehprogramme dürfen keine Sendungen enthalten, die die körperliche, geistige oder sittliche Entwicklung von Minderjährigen ernsthaft beeinträchtigen können, insbesondere solche, die Pornografie oder grundlose Gewalttätigkeiten zeigen.
-(2) Bei Fernsehsendungen, die die körperliche, geistige oder sittliche Entwicklung von Minderjährigen beeinträchtigen können, ist durch die Wahl der Sendezeit oder durch sonstige Maßnahmen sicherzustellen, dass diese Sendungen von Minderjährigen üblicherweise nicht wahrgenommen werden.
-(3) Die unverschlüsselte Ausstrahlung von Sendungen im Sinne des Abs. 2 ist durch akustische Zeichen anzukündigen oder durch optische Mittel während der gesamten Sendung kenntlich zu machen. Regelungen über die nähere Ausgestaltung optischer oder akustischer Kennzeichnungen können durch Verordnung der Bundesregierung getroffen werden.
-(4) Im Besonderen muss bei Fernsehsendungen im Sinne des Abs. 2, die sich überwiegend auf die unreflektierte Darstellung sexueller Handlungen beschränken, oder die Sendungsteile beinhalten, die auf die Darstellung derartiger Inhalte reduziert sind, sofern eine Ausstrahlung nicht bereits nach Abs. 1 untersagt ist, durch Maßnahmen der Zugangskontrolle sichergestellt werden, dass diese von Minderjährigen üblicherweise nicht wahrgenommen werden können.
-
 ## § 42a
 <!-- {"label":"§ 42a","id":"NOR40119577","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
@@ -843,7 +834,7 @@ nicht nachkommt.
 § 68. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40172772","since":"2015-07-31","amended_by":"BGBl. I Nr. 86/2015"} -->
+<!-- {"label":"§ 69","id":"NOR40229221","since":"2020-12-24","amended_by":"BGBl. I Nr. 150/2020"} -->
 
 **In-Kraft-Treten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. August 2001 in Kraft.
@@ -857,3 +848,4 @@ nicht nachkommt.
 (9) §§ 1 bis 23, 25 bis 45, 49 bis 54, 56, 59 bis 64 und 67 samt Abschnittsbezeichnungen, Abschnittsüberschriften, Paragraphenbezeichnungen und Paragraphenüberschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 treten mit 1. Oktober 2010 in Kraft.
 (10) §§ 1, 2, 4, 5, 6, 9, 11, 21, 23, 25, 25a und 64 sowie die Änderungen in den Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013 treten mit 1. Jänner 2014 in Kraft.
 (11) § 2, § 10 Abs. 7, § 20 Abs. 3, § 21 Abs. 6, § 31 Abs. 3, § 43 Abs. 3, § 45 Abs. 1 und Abs. 4 und § 64 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2015 treten mit 1. August 2015 in Kraft.
+(12) § 2 Z 2, 3, 4a, 26a, 26b, 27, 28a, 28b, 30, 30a, 32, 34a, 35a, 35b, 37a und 37b, § 2a samt Überschrift, § 3 Abs. 3 bis 6 und 8, § 9 Abs. 1, 2, 4 und 7, § 10 Abs. 7, § 11 Abs. 2 und 6, § 30 Abs. 2 und 3, § 30a samt Überschrift, § 30b samt Überschrift, § 33, § 34 Abs. 1 und 2, § 35 Abs. 1 und 2, § 36 Abs. 1 bis 3, § 38, § 39 samt Überschrift, die Bezeichnung und Überschrift des 8. Abschnitts, § 40 samt Überschrift, § 42, § 44 Abs. 3 und 4, § 45 Abs. 1 und 2, § 47 samt Überschrift, § 52, der 9a. Abschnitt, der 9b. Abschnitt, § 56 samt Überschrift, § 60 samt Überschrift, § 61 Abs. 1, § 62a samt Überschrift, § 64, § 65 samt Überschrift, § 66 sowie § 67 Abs. 5 und 11 in der Fassung der Novelle BGBl. I Nr. 150/2020 treten mit 1. Jänner 2021 in Kraft. Gleichzeitig treten die Abschnittsbezeichnung und die Abschnittsüberschrift vor § 39 sowie § 48 samt Überschrift außer Kraft. § 64 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2020 findet nur auf Sachverhalte Anwendung, die sich nach seinem Inkrafttreten ereignet haben. Die in § 30b Abs. 3 und 4, § 39 Abs. 5 und § 40 Abs. 4 vorgesehenen Berichte sind erstmals für den Beobachtungszeitraum des Jahres 2021 zu erstellen und zu übermitteln.
