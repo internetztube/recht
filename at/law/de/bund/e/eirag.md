@@ -13,11 +13,12 @@ language_status: "official"
 # Europäisches Rechtsanwaltsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40094946","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40229283","since":"2020-12-24","amended_by":"BGBl. I Nr. 157/2020"} -->
 
 **1. Teil**
 **Anwendungsbereich**
 § 1. (1) Dieses Bundesgesetz regelt in seinem 2., 3. und 4. Teil die Ausübung des freien Dienstleistungsverkehrs und die Niederlassung zur Ausübung der Rechtsanwaltschaft in Österreich durch Staatsangehörige der Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie der Schweizerischen Eidgenossenschaft, die berechtigt sind, als Rechtsanwältin oder Rechtsanwalt unter einer der in der Anlage zu diesem Bundesgesetz angeführten Bezeichnungen beruflich tätig zu sein (europäische Rechtsanwälte).
+(1a) Die Bestimmungen des 3. Teils sind auf Staatsangehörige des Vereinigten Königreichs Großbritannien und Nordirland (Vereinigtes Königreich) auch nach dessen Austritt aus der Europäischen Union anzuwenden, sofern diese Staatsangehörigen die Eintragung in die Liste der Rechtsanwälte nach dreijähriger effektiver und regelmäßiger Tätigkeit als niedergelassener europäischer Rechtsanwalt in Österreich oder die Ablegung der im 3. Hauptstück des 3. Teils geregelten Eignungsprüfung vor dem 1. Jänner 2021 beantragt haben und die Voraussetzungen des Art. 10 des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und Europäischen Atomgemeinschaft, ABl. Nr. L 029 vom 31.01.2020 S. 7, erfüllen; im Fall der Eignungsprüfung ist der Antrag auf Eintragung in die Liste der Rechtsanwälte längstens ein Jahr nach der erfolgreichen Ablegung der Prüfung zu stellen. Entsprechendes gilt für Staatsangehörige der Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie der Schweizerischen Eidgenossenschaft, die am 31. Dezember 2020 zur Ausübung der Rechtsanwaltschaft im Vereinigten Königreich unter der Berufsbezeichnung „Advocate“, „Barrister“ oder „Solicitor“ berechtigt waren oder bezogen auf die Eignungsprüfung zumindest über einen zum unmittelbaren Zugang zu einem dieser Berufe berechtigenden Ausbildungsnachweis verfügt haben.
 (2) Dieses Bundesgesetz regelt in seinem 5. Teil die Erbringung von Rechtsdienstleistungen durch Rechtsanwältinnen und Rechtsanwälte, die Staatsangehörige eines Mitgliedstaats des Allgemeinen Abkommens über den Handel mit Dienstleistungen (BGBl. Nr. 1/1995) sind und der Berufsorganisation dieses Mitgliedstaats angehören und in diesem Staat (Heimatstaat) zur Ausübung des Rechtsanwaltsberufs berechtigt sind (international tätige Rechtsanwälte).
 (3) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
@@ -212,14 +213,14 @@ language_status: "official"
 § 25. Die Eignungsprüfung ist eine ausschließlich die beruflichen Kenntnisse des Bewerbers betreffende staatliche Prüfung, mit der seine Fähigkeit, den Beruf eines Rechtsanwalts in Österreich auszuüben, beurteilt werden soll. Die Eignungsprüfung muß dem Umstand Rechnung tragen, dass der Bewerber in einem Staat, der Mitglied der Europäischen Union oder Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, über eine berufliche Qualifikation zur Ausübung eines Anwaltsberufs verfügt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40154442","since":"2013-07-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40229284","since":"2020-12-24","amended_by":"BGBl. I Nr. 157/2020"} -->
 
 **Prüfungskommission**
 § 26. (1) Die Eignungsprüfung ist vor einem Senat der Rechtsanwaltsprüfungskommission (§ 3 des Rechtsanwaltsprüfungsgesetzes – RAPG, BGBl. Nr. 556/1985) abzulegen.
 (2) Die Zuständigkeit der Rechtsanwaltsprüfungskommission richtet sich nach dem Herkunftsstaat des Bewerbers. Danach sind zuständig:
 - 1. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Wien für Bewerber aus dem Königreich Dänemark, aus der Bundesrepublik Deutschland, aus der Republik Finnland, aus der Republik Polen, aus dem Königreich Schweden, aus der Republik Ungarn, aus der Republik Island und aus dem Königreich Norwegen;
 - 2. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Graz für Bewerber aus der Griechischen Republik, aus der Italienischen Republik, aus der Republik Kroatien, aus der Republik Malta, aus der Portugiesischen Republik, aus der Republik Slowenien, aus dem Königreich Spanien und aus der Republik Zypern;
-- 3. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Linz für Bewerber aus der Republik Bulgarien, aus der Republik Estland, aus der Französischen Republik, aus der Republik Lettland, aus der Republik Litauen, aus Rumänien, aus der Slowakischen Republik, aus dem Vereinigten Königreich Großbritannien und Nordirland und aus Irland;
+- 3. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Linz für Bewerber aus der Republik Bulgarien, aus der Republik Estland, aus der Französischen Republik, aus der Republik Lettland, aus der Republik Litauen, aus Rumänien, aus der Slowakischen Republik und aus Irland;
 - 4. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Innsbruck für Bewerber aus dem Königreich Belgien, dem Großherzogtum Luxemburg, dem Königreich der Niederlande, der Tschechischen Republik, dem Fürstentum Liechtenstein und der Schweizerischen Eidgenossenschaft.
 
 ## § 27
@@ -360,7 +361,7 @@ elektronisch zugänglich sind und in regelmäßigen Abständen aktualisiert werd
 § 43. Die in diesem Bundesgesetz verwendete Bezeichnung „international tätiger Rechtsanwalt“ darf als Berufsbezeichnung und in der Werbung nicht verwendet werden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40221884","since":"2020-03-22","amended_by":"BGBl. I Nr. 19/2020"} -->
+<!-- {"label":"§ 44","id":"NOR40229285","since":"2020-12-24","amended_by":"BGBl. I Nr. 157/2020"} -->
 
 **6. Teil**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2016**
@@ -368,6 +369,7 @@ elektronisch zugänglich sind und in regelmäßigen Abständen aktualisiert werd
 (2) § 31 Abs. 3 in der Fassung des Berufsrechts-Änderungsgesetzes 2016, BGBl. I Nr. 10/2017, tritt mit 1. Jänner 2017 in Kraft.
 (3) §§ 1 Abs. 1a, 16 Abs. 5 und 26 Abs. 2 Z 3 sowie die Anpassung der Anlage zu § 1 in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019, treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt. Auf Personen, die die Voraussetzungen nach § 1 Abs. 1a in der Fassung des Brexit-Begleitgesetzes 2019 erfüllen, sind § 26 Abs. 2 Z 3 und die Anlage zu § 1 in der bis zu diesem Bundesgesetz geltenden Fassung weiterhin anzuwenden.
 (4) §§ 13, 37 Abs. 1 und 41 in der Fassung des Berufsrechts-Änderungsgesetzes 2020, BGBl. I Nr. 19/2020, treten mit 1. April 2020 in Kraft.
+(5) §§ 1 Abs. 1a und 26 Abs. 2 Z 3 sowie die Anpassung der Anlage zu § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2020 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft. Auf Personen, die die Voraussetzungen nach § 1 Abs. 1a in der Fassung dieses Bundesgesetzes erfüllen, sind § 26 Abs. 2 Z 3 und die Anlage zu § 1 in der bis zu diesem Bundesgesetz geltenden Fassung weiterhin anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40052546","since":"2004-06-22"} -->
@@ -429,19 +431,18 @@ Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland
 (Anm.: Z 12 bis 30 betreffen andere Rechtsvorschriften)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40154443","since":"2013-07-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40229286","since":"2020-12-24","amended_by":"BGBl. I Nr. 157/2020"} -->
 
 **Anlage zu § 1**
 **Rechtsanwaltsberufe in den Mitgliedstaaten der Europäischen Union, den anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweizerischen Eidgenossenschaft**
 | – | in Belgien: | Avocat/Advocaat/Rechtsanwalt |
-| – | in Bulgarien: | /Dokumente/Bundesnormen/NOR40154443/hauptdokument.img1is.jpg |
+| – | in Bulgarien: | /Dokumente/Bundesnormen/NOR40229286/hauptdokument.img1is.jpg |
 | – | in Dänemark: | Advokat |
 | – | in Deutschland: | Rechtsanwalt |
 | – | in Estland: | Vandeadvokaat |
 | – | in Finnland: | Asianajaja/Advokat |
 | – | in Frankreich: | Avocat |
 | – | in Griechenland: | Dikigóros |
-| – | in Großbritannien: | Advocate/Barrister/Solicitor |
 | – | in Irland: | Barrister/Solicitor |
 | – | in Italien: | Avvocato |
 | – | in Kroatien: | Odvjetnik/Odvjetnica |
