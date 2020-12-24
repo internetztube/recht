@@ -13,12 +13,12 @@ language_status: "official"
 # 2. COVID-19-Justiz-Begleitgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40222505","since":"2020-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40229279","since":"2020-12-24","amended_by":"BGBl. I Nr. 157/2020"} -->
 
 **I. Hauptstück**
 **Bürgerliche Rechtssachen**
 **Beschränkung der Rechtsfolgen von Mietzinsrückständen bei Wohnungsmietverträgen**
-§ 1. Wenn der Mieter einer Wohnung eine Mietzinszahlung, die im Zeitraum vom 1. April 2020 bis zum 30. Juni 2020 fällig wird, nicht oder nicht vollständig entrichtet, weil er als Folge der COVID-19-Pandemie in seiner wirtschaftlichen Leistungsfähigkeit erheblich beeinträchtigt ist, kann der Vermieter allein wegen dieses Zahlungsrückstands den Mietvertrag weder kündigen noch dessen Aufhebung nach § 1118 ABGB fordern. Der Vermieter kann den Zahlungsrückstand bis zum Ablauf des 31. Dezember 2020 nicht gerichtlich einfordern oder aus einer vom Mieter übergebenen Kaution abdecken.
+§ 1. Wenn der Mieter einer Wohnung eine Mietzinszahlung, die im Zeitraum vom 1. April 2020 bis zum 30. Juni 2020 fällig wird, nicht oder nicht vollständig entrichtet, weil er als Folge der COVID-19-Pandemie in seiner wirtschaftlichen Leistungsfähigkeit erheblich beeinträchtigt ist, kann der Vermieter allein wegen dieses Zahlungsrückstands den Mietvertrag weder kündigen noch dessen Aufhebung nach § 1118 ABGB fordern. Der Vermieter kann den Zahlungsrückstand bis zum Ablauf des 31. März 2021 nicht gerichtlich einfordern oder aus einer vom Mieter übergebenen Kaution abdecken.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40226680","since":"2020-10-15","amended_by":"BGBl. I Nr. 113/2020"} -->
@@ -80,12 +80,12 @@ language_status: "official"
 § 8. Solange die Fristen gemäß § 1 Abs. 1 1. COVID-19-JuBG, BGBl. I Nr. 16/2020, unterbrochen sind, kann eine besondere Zustellung an Gläubiger unterbleiben; der wesentliche Inhalt des zuzustellenden Schriftstücks ist in der Insolvenzdatei bekanntzumachen; doch ist auch in diesem Fall, wenn es sich um Entscheidungen handelt, den Gläubigern, die es verlangen, eine Ausfertigung zuzustellen. § 75 Abs. 1 Z 1 IO ist nicht anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40226681","since":"2020-10-15","amended_by":"BGBl. I Nr. 113/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40229280","since":"2020-12-24","amended_by":"BGBl. I Nr. 157/2020"} -->
 
 **Aussetzung der Insolvenzantragspflicht bei Überschuldung**
-§ 9. (1) Eine Verpflichtung des Schuldners, bei Überschuldung einen Antrag auf Eröffnung des Insolvenzverfahrens zu stellen, besteht nicht bei einer im Zeitraum von 1. März 2020 bis 31. Jänner 2021 eingetretenen Überschuldung.
+§ 9. (1) Eine Verpflichtung des Schuldners, bei Überschuldung einen Antrag auf Eröffnung des Insolvenzverfahrens zu stellen, besteht nicht bei einer im Zeitraum von 1. März 2020 bis 31. März 2021 eingetretenen Überschuldung.
 (2) Während des in Abs. 1 genannten Zeitraums ist ein Insolvenzverfahren auf Antrag eines Gläubigers nicht zu eröffnen, wenn der Schuldner überschuldet, aber nicht zahlungsunfähig ist.
-(3) Ist der Schuldner bei Ablauf des 31. Jänner 2021 überschuldet, so hat er die Eröffnung des Insolvenzverfahrens ohne schuldhaftes Zögern, spätestens aber innerhalb von 60 Tagen nach Ablauf des 31. Jänner 2021 oder 120 Tage nach Eintritt der Überschuldung, je nachdem welcher Zeitraum später endet, zu beantragen. Unberührt bleibt die Verpflichtung des Schuldners, bei Eintritt der Zahlungsunfähigkeit die Eröffnung des Insolvenzverfahrens zu beantragen.
+(3) Ist der Schuldner bei Ablauf des 31. März 2021 überschuldet, so hat er die Eröffnung des Insolvenzverfahrens ohne schuldhaftes Zögern, spätestens aber innerhalb von 60 Tagen nach Ablauf des 31. März 2021 oder 120 Tage nach Eintritt der Überschuldung, je nachdem welcher Zeitraum später endet, zu beantragen. Unberührt bleibt die Verpflichtung des Schuldners, bei Eintritt der Zahlungsunfähigkeit die Eröffnung des Insolvenzverfahrens zu beantragen.
 (4) Während des in Abs. 1 genannten Zeitraums entfällt die an die Überschuldung anknüpfende Haftung gemäß § 84 Abs. 3 Z 6 AktG.
 
 ## § 10
@@ -103,6 +103,13 @@ language_status: "official"
 (3) Die Stundung ist zu bewilligen, wenn die Mehrheit der stimmberechtigten Insolvenzgläubiger nach § 147 IO dem Antrag zustimmt oder wenn die Stundung nicht mit schweren persönlichen oder wirtschaftlichen Nachteilen eines der Stundung widersprechenden Gläubigers verbunden ist.
 (4) Wenn der Antrag spätestens binnen 14 Tagen nach Mahnung durch den Gläubiger gestellt wird, lebt die Forderung erst mit Eintritt der Rechtskraft des die Stundung abweisenden Beschlusses wieder auf.
 (5) Die Entscheidung über den Antrag ist in der Insolvenzdatei bekanntzumachen.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40229282","since":"2020-12-24","amended_by":"BGBl. I Nr. 157/2020"} -->
+
+**Erleichterter Sanierungsplan**
+§ 11a. (1) Die Zahlungsfristen nach § 141 Abs. 1 erster Satz und nach § 169 Abs. 1 Z 1 lit. a IO betragen jeweils drei Jahre.
+(2) Abs. 1 gilt für Anträge auf Abschluss eines Sanierungsplans, die bis 31. Dezember 2021 eingebracht werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40222516","since":"2020-04-05"} -->
@@ -142,13 +149,15 @@ language_status: "official"
 (2) Abs. 1 gilt auch für Pfandrechtseintragungen, die vor dem Inkrafttreten dieser Bestimmung beantragt wurden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40226683","since":"2020-10-15","amended_by":"BGBl. I Nr. 113/2020"} -->
+<!-- {"label":"§ 17","id":"NOR40229281","since":"2020-12-24","amended_by":"BGBl. I Nr. 157/2020"} -->
 
 **VII. Hauptstück**
 **Inkrafttreten und Außerkrafttreten**
 § 17. (1) Dieses Bundesgesetz tritt, sofern in den folgenden Absätzen nicht anderes angeordnet ist, mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (2) Die §§ 1 bis 5 treten mit 1. April 2020 in Kraft. Die §§ 1, 3 und 4 treten mit Ablauf des 30. Juni 2022 außer Kraft. § 5 tritt mit Ablauf des 31. Dezember 2020 außer Kraft. Für § 2 gilt die Regelung des Abs. 1 über das Außerkrafttreten nicht.
-(3) Ungeachtet des Abs. 1 über das Außerkrafttreten ist § 11 anzuwenden, wenn der Antrag auf Stundung vor dem Außerkrafttreten bei Gericht eingelangt ist.
+(3) Ungeachtet des Abs. 8 über das Außerkrafttreten ist § 11 anzuwenden, wenn der Antrag auf Stundung vor dem Außerkrafttreten bei Gericht eingelangt ist.
 (4) § 2 Abs. 1, § 2 Abs. 6, § 9 Abs. 1, § 9 Abs. 3 sowie § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2020 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 (5) § 2 Abs. 1, § 2 Abs. 6, § 9 Abs. 1, § 9 Abs. 3 sowie § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2020 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
-(6) §§ 9 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2020 treten mit Ablauf des 31. Jänner 2021 außer Kraft.
+(6) § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2020 tritt mit Ablauf des 31. Jänner 2021 außer Kraft.
+(7) §§ 1, 9, 11a samt Überschrift und § 17 Abs. 3 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2020 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
+(8) §§ 6, 7, 11 und 15 treten mit 30. Juni 2021 außer Kraft. § 9 tritt mit 31. März 2021 außer Kraft. § 11a tritt mit Ablauf des 31. Dezember 2021 außer Kraft.
