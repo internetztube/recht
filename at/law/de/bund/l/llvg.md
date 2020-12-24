@@ -205,9 +205,9 @@ auf die Unterrichtsverpflichtung anzurechnen.
 - 3. Während der Freistellung gebühren die in Z 2 angeführten Zulagen nicht.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40211729","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40229584","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
-**Ferien und Urlaub, Pflegefreistellung, Karenzurlaub**
+**Ferien und Urlaub, Pflegefreistellung, Karenzurlaub, Dienstfreistellung mit einem Gemeindemandat**
 § 12. (1) An Stelle der §§ 27 bis 28b VBG sind auf die Ferien und den Urlaub der Landesvertragslehrpersonen die folgenden Abs. 2 bis 5 anzuwenden.
 (2) Landesvertragslehrpersonen haben, wenn für die klaglose Erledigung dringender Amtsgeschäfte vorgesorgt ist und nicht besondere dienstliche Rücksichten (Abhaltung von Prüfungen und dergleichen) die persönliche Anwesenheit am Dienstort erfordern, Anspruch auf einen Urlaub während der Hauptferien, der frühestens nach Abwicklung der sie betreffenden Schlussgeschäfte beginnt und mit dem Montag vor Beginn des folgenden Schuljahres endet.
 (3) Während der sonstigen Ferien haben Landesvertragslehrpersonen gegen Meldung bei ihren Vorgesetzten die Befugnis zur Entfernung vom Dienstort, wenn nicht besondere dienstliche Verhältnisse ihre Anwesenheit an der Schule erfordern.
@@ -224,6 +224,13 @@ an Dienstleistung entfallen.
 - 5. § 29f Abs. 7 und 8 VBG sind nicht anzuwenden.
 (6a) Eine Landesvertragslehrperson, die zur Bildungsdirektorin oder zum Bildungsdirektor gemäß § 7 des Bundesgesetzes über die Einrichtung von Bildungsdirektionen in den Ländern (Bildungsdirektionen-Einrichtungsgesetz – BD-EG), BGBl. I Nr. 138/2017, bestellt wird, ist für die Dauer der Funktion gegen Entfall des Monatsentgelts beurlaubt; diese Beurlaubung gilt als Beurlaubung im Sinne des § 29b Abs. 2 VBG.
 (7) § 13e GehG ist auf Landesvertragslehrpersonen mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des gesetzlichen Pensionsalters das Regelpensionsalter nach § 253 ASVG tritt.
+(8) § 29g VBG ist auf Landesvertragslehrpersonen mit folgenden Abweichungen anzuwenden:
+- 1. Durch die Gewährung der erforderlichen freien Zeit gemäß § 29g Abs. 2 Z 2 VBG dürfen nicht mehr als 36 Unterrichtsstunden und bei Bürgermeisterinnen und Bürgermeistern nicht mehr als 72 Unterrichtsstunden je Schuljahr entfallen.
+- 2. Die Gewährung der erforderlichen freien Zeit soll im Monatsdurchschnitt eines Semesters vier Unterrichtsstunden, bei Bürgermeisterinnen und Bürgermeistern acht Unterrichtsstunden nicht überschreiten.
+- 3. Die Dienstfreistellung darf das Ausmaß von 90 Unterrichtsstunden je Semester nicht übersteigen und ist in vollen Unterrichtsstunden zu gewähren. Sie soll im Monatsdurchschnitt innerhalb eines Semesters 20 Stunden nicht überschreiten. In einer Kalenderwoche darf höchstens die Hälfte der als Monatsdurchschnitt festgelegten Dienstfreistellung in Anspruch genommen werden.
+- 4. Für die Tätigkeit im Rahmen des Gemeindemandats darf eine über die Maßnahmen nach Z 1 bis 3 hinausgehende Lehrpflichtermäßigung nicht gewährt werden.
+- 5. Die datums- und uhrzeitmäßige Festlegung nach § 29g Abs. 5 VBG ist nicht erforderlich, wenn die Zeit der Dienstfreistellung auf Grund der Lehrfächerverteilung im Stundenplan bereits berücksichtigt ist.
+(9) § 29g VBG ist auf Landesvertragslehrpersonen, die eine im § 8 Abs. 1 BDG 1979 angeführte Leitungsfunktion ausüben, und auf Klassenlehrpersonen nicht anzuwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40159393","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -407,7 +414,7 @@ an Dienstleistung entfallen.
 Auf die Fünfjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40205850","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 27","id":"NOR40229592","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **3. Abschnitt**
 **Übergangsbestimmungen**
@@ -424,14 +431,14 @@ Auf die Fünfjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 - d) sich die Zuständigkeiten als Dienstgeber nach § 28 richten und
 - e) abweichend von den Bestimmungen des § 91c Abs. 1 VBG sich der Erholungsurlaub der Landesvertragslehrpersonen nach den Urlaubsvorschriften für die unter die Bestimmungen des land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsüberleitungsgesetzes, BGBl. Nr. 176/1966, fallenden land- und forstwirtschaftlichen Landeslehrer bestimmt,
 - f) abweichend von § 90a VBG sich die Aufnahme von Landesvertragslehrpersonen für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen nach den für die Bewerbung und Auswahl im Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz 1985, BGBl. Nr. 296, vorgesehenen Regelungen bestimmt,
-- g) abweichend von § 35 Abs. 1 Z 2 VBG sich die Zuständigkeit für die Auswahl der Mitarbeitervorsorgekasse nach § 28 richtet,
+- g) abweichend von § 35 Abs. 1 Z 1 VBG sich die Zuständigkeit für die Auswahl der Mitarbeitervorsorgekasse nach § 28 richtet,
 - h) an die Stelle des Ausdrucks „Lehrer“ in den §§ 118 und 119 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296, der Ausdruck „Land- und forstwirtschaftliche Landesvertragslehrpersonen sowie Personen, die aufgrund eines Dienstverhältnisses nach dem Land- und forstwirtschaftlichen Landesvertragslehrergesetz eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, oder, wenn die Pension gemäß § 86 Abs. 3 Z 2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 ASVG versichert sind, Übergangsgeld gemäß § 306 ASVG beziehen“ tritt,
 - i) bezüglich
   - aa) der vorübergehenden Verwendung von Landesvertragslehrpersonen bei einer Dienststelle der Landesverwaltung (einschließlich des land- und forstwirtschaftlichen Förderungsdienstes) oder einer in der Verwaltung des Bundes stehenden Schule (einschließlich der Land- und forstwirtschaftlichen berufspädagogischen Akademie) § 22 Abs. 1 erster Satz,
   - bb) der Mitverwendung für Unterrichtstätigkeiten im Bereich der Lehreraus- und Lehrerfortbildung § 22 Abs. 1 zweiter Satz,
   - cc) der vorübergehenden Mitverwendung von Berufsschullehrpersonen an einer Berufsschule eines anderen Landes § 22 Abs. 1a,
 sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes anzuwenden sind,
-- j) bezüglich der Voraussetzungen für die Einreihung in die Entlohnungsgruppen Artikel II der Anlage zum Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz 1985 anzuwenden ist.
+- j) bezüglich der Voraussetzungen für die Einreihung in die Entlohnungsgruppen Artikel I und Artikel II der Anlage zum Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz 1985 anzuwenden sind.
 - k) abweichend von Abs. 2 lit. j sind einzureihen:
   - aa) Landesvertragslehrpersonen des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Fachschulen in allgemein bildenden Unterrichtsgegenständen verwendet werden,
     - 1. in die Entlohnungsgruppe l 2a 2, wenn sie die Voraussetzungen gemäß § 3 Abs. 2 Z 1 erfüllen;
@@ -469,7 +476,7 @@ sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienst
 § 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40220143","since":"2019-12-31","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 31","id":"NOR40229593","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 § 31. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -525,6 +532,10 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 2. § 31 Abs. 19 mit 31. Dezember 2019,
 - 3. § 19 Abs. 1, § 20 Abs. 4 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 sowie § 25 Abs. 1 und 2 mit 1. Jänner 2020,
 - 4. der Entfall des § 19 Abs. 3 mit Ablauf des 8. Juli 2019.
+(23) In der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, treten in Kraft:
+- 1. § 2 Abs. 13, § 3 Abs. 6 sowie § 32 Abs. 1 und 2 mit 29. Jänner 2020,
+- 2. § 19 Abs. 1 und 3, § 20 Abs. 4 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 und § 25 mit 1. Jänner 2021,
+- 3. die Überschrift zu § 12, § 12 Abs. 8 und 9 sowie § 27 Abs. 2 lit. g und j mit dem der Kundmachung folgenden Tag.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40229594","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
