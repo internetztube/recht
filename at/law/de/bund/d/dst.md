@@ -564,7 +564,7 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 79. Mit Ausnahme der im § 70 vorgesehenen Mitteilungen und Bekanntmachungen sind Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer nichtöffentlichen mündlichen Verhandlung und der Disziplinarentscheidungen untersagt. Die Bestimmungen über die Entscheidungsdokumentation Justiz (§ 15 OGH-Gesetz) bleiben unberührt. Der Rechtsanwalt, auf den sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als er damit nicht seine berufliche Verschwiegenheit verletzt.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40224114","since":"2020-07-03","amended_by":"BGBl. I Nr. 58/2020"} -->
+<!-- {"label":"§ 80","id":"NOR40229616","since":"2020-12-24","amended_by":"BGBl. I Nr. 156/2020"} -->
 
 **Dreizehnter Abschnitt**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2017**
@@ -574,7 +574,8 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (4) § 20 Abs. 4 und 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 (5) § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2019 tritt mit 1. August 2019 in Kraft.
 (6) § 7 Abs. 1, § 13, § 15 Abs. 1, § 16 Abs. 2 und 3, § 19 Abs. 1, 1a, 3 und 5, § 41 Abs. 2, § 69 und § 70 Abs. 1 in der Fassung des Berufsrechts-Änderungsgesetzes 2020, BGBl. I Nr. 19/2020, treten mit 1. April 2020 in Kraft. § 20a tritt mit Ablauf des Tages der Kundmachung des Berufsrechts-Änderungsgesetzes 2020 im Bundesgesetzblatt in Kraft. § 9 Abs. 1 in der Fassung des Berufsrechts-Änderungsgesetzes 2020 tritt mit 30. Juli 2020 in Kraft. § 16 Abs. 2 und 3 in der Fassung des Berufsrechts-Änderungsgesetzes 2020 ist auf Disziplinarvergehen anzuwenden, die nach dem 31. März 2020 begangen werden. § 39 tritt mit Ablauf des 31. März 2020 außer Kraft und ist weiter auf Disziplinarvergehen anzuwenden, die vor dem 1. April 2020 begangen wurden.
-(7) § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2020 tritt mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft und tritt hinsichtlich der Wendung „ , 5a“ mit Ablauf des 31. Dezember 2020 außer Kraft.
+(7) § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2020 tritt mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft und tritt hinsichtlich der Wendung „ , 5a“ mit Ablauf des 30. Juni 2021 außer Kraft.
+(8) § 80 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2020 tritt mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12160378","since":"1999-06-01"} -->
