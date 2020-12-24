@@ -72,12 +72,12 @@ language_status: "official"
 § 3a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40193176","since":"2019-01-01","amended_by":"BGBl. I Nr. 66/2017"} -->
+<!-- {"label":"§ 3b","id":"NOR40229980","since":"2020-12-24","amended_by":"BGBl. I Nr. 158/2020"} -->
 
 **Umsetzung von Unionsrecht**
 § 3b. Durch dieses Bundesgesetz werden umgesetzt:
 - 1. die Richtlinie 89/105/EWG betreffend die Transparenz von Maßnahmen zur Regelung der Preisfestsetzung bei Arzneimitteln für den menschlichen Gebrauch und ihre Einbeziehung in die staatlichen Krankenversicherungssysteme, ABl. Nr. L 40 vom 11.02.1989 S. 8;
-- 2. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.06.2013 S. 368;
+- 2. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132;
 - 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45;
 - 4. die Richtlinie 79/7/EWG zur schrittweisen Verwirklichung des Grundsatzes der Gleichbehandlung von Männern und Frauen im Bereich der sozialen Sicherheit, ABl. Nr. L 6 vom 10.01.1979 S. 24;
 - 5. die Richtlinie 96/34/EG zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Elternurlaub, ABl. Nr. L 145 vom 19.06.1996 S. 4, aufgehoben durch die Richtlinie 2010/18/EU, ABl. Nr. L 68 vom 18.03.2010 S. 13;
@@ -11768,7 +11768,7 @@ Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 - 2. die Beträge nach § 299a Abs. 3 Z 2 und Abs. 4 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,019 zu vervielfachen.
 
 ## § 746
-<!-- {"label":"§ 746","id":"NOR40230040","since":"2020-11-01","amended_by":"BGBl. I Nr. 158/2020"} -->
+<!-- {"label":"§ 746","id":"NOR40229989","since":"2020-12-24","amended_by":"BGBl. I Nr. 158/2020"} -->
 
 **(Anm.: Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 158/2020)**
 § 746. (Anm.: Abs. 1 bis 2 treten mit 24.12.2020 in Kraft)
