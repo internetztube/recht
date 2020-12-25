@@ -411,7 +411,7 @@ Diese Verwendungsbeschränkungen gelten auch im Verhältnis zwischen Bedienstete
 (3) Abs. 1 und 2 sind auf befristete Betrauungen mit einem Arbeitsplatz gemäß § 28 Abs. 4 und auf Verwendungen gemäß § 8 Abs. 1 und Abs. 2 Z 1 und 4 nicht anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40022400","since":"2020-04-17","amended_by":"LGBl. Nr. 25/2020"} -->
+<!-- {"label":"§ 33","id":"LBG40023223","since":"2020-12-25","amended_by":"LGBl. Nr. 83/2020"} -->
 
 **§ 33**
 **Telearbeit**
@@ -433,7 +433,7 @@ Diese Verwendungsbeschränkungen gelten auch im Verhältnis zwischen Bedienstete
   - d) strukturelle Veränderungen des Arbeitsablaufs oder eine Organisationsänderung es erfordern, oder
 - 2. durch Erklärung der oder des Bediensteten.
 (5) Vom Dienstgeber sind den Bediensteten die zur Verrichtung von Telearbeit erforderliche technische Ausstattung sowie die dafür notwendigen Arbeitsmittel zur Verfügung zu stellen.
-(6) Zur Verfolgung öffentlicher Interessen darf Telearbeit durch den Dienstgeber zeitlich befristet angeordnet werden, wenn dies aus zwingenden dienstlichen Gründen erforderlich ist und die erforderliche technische Ausstattung vorhanden ist.
+(6) Zur Verfolgung öffentlicher Interessen darf Telearbeit durch den Dienstgeber zeitlich befristet angeordnet werden, wenn dies aus zwingenden dienstlichen Gründen erforderlich ist und die erforderliche technische Ausstattung vorhanden ist..
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG40021781","since":"2020-01-01"} -->
