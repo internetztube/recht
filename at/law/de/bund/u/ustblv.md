@@ -32,6 +32,7 @@ language_status: "official"
 § 2. Eine vergleichbare Zielsetzung liegt nicht vor, wenn der Unternehmer nachweist, dass die Anwendung des § 1 Z 5 bis 9 zu Wettbewerbsverzerrungen führen würde. Voraussetzung dafür ist jedenfalls, dass die Bildungsleistungen überwiegend an Unternehmer erbracht werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40206432","since":"2019-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40229625","since":"2020-12-29","amended_by":"BGBl. II Nr. 614/2020"} -->
 
-§ 3. Diese Verordnung tritt mit 1. Jänner 2019 in Kraft und ist erstmals auf Umsätze und sonstige Sachverhalte anzuwenden, die nach dem 31. Dezember 2018 ausgeführt werden bzw. sich ereignen.
+- § 3. 1. Diese Verordnung tritt mit 1. Jänner 2019 in Kraft und ist erstmals auf Umsätze und sonstige Sachverhalte anzuwenden, die nach dem 31. Dezember 2018 ausgeführt werden bzw. sich ereignen.
+- 2. § 1 Z 2 und 3 idF BGBl. II Nr. 614/2020 treten mit 1. Jänner 2021 in Kraft und sind erstmals auf Umsätze und sonstige Sachverhalte anzuwenden, die nach dem 31. Dezember 2020 ausgeführt werden bzw. sich ereignen.
