@@ -585,17 +585,6 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 (8) Mitteilungen über Beratung und Abstimmung im Zusammenhang mit Besetzungsvorschlägen sind untersagt.
 (9) Das Bundesministerium für Justiz hat die Veröffentlichung gemäß § 32 Abs. 7 durch die Angabe des Namens derjenigen Person zu ergänzen, die mit der ausgeschriebenen Funktion oder dem ausgeschriebenen Arbeitsplatz betraut wurde. Beide Veröffentlichungen haben gleichzeitig mindestens einen Monat auf der Internethomepage ersichtlich zu bleiben.
 
-## § 50
-<!-- {"label":"§ 50","id":"NOR40230455","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
-
-**V. ABSCHNITT**
-**Standesausweis und Dienstbeschreibung**
-**Standesausweis**
-§ 50. (1) Über den Richter ist ein Standesausweis zu führen, in den alle für das Dienstverhältnis im allgemeinen und insbesondere für die Vorrückung und für die Bemessung des Ruhegenusses maßgebenden Umstände einzutragen sind.
-(2) Der Richter hat diese Umstände unmittelbar nach seinem Dienstantritt anzugeben und alle Veränderungen, soweit sie nicht auf Verfügungen einer vorgesetzten Stelle beruhen, anzuzeigen.
-(3) Der Richter hat das Recht, seinen Standesausweis einzusehen und abzuschreiben.
-(4) Nähere Bestimmungen über die Einrichtung des Standesausweises können durch Verordnung des Bundesministerium für Justiz getroffen werden.
-
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12107816","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
